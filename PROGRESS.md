@@ -1,5 +1,17 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · Cuánta materia necesita la alternativa de ocho dimensiones
+
+R2431–33. Cálculo simbólico condicionado, pendiente de réplica. Con niveles
+iguales para color y débil, hipercarga canónica, cuantización visible y
+emparejamiento eléctrico, el nivel uno no permite índice complejo en ocho
+dimensiones. En el dos, cinco índices familiares iguales deben ser múltiplos
+de 139 incluso con exóticos quirales. Si además vale la traslación modular
+del carácter completo, cinco índices de al menos tres cuestan como mínimo
+178 componentes netas. A nivel tres hay un testigo de 165 con los cinco
+índices iguales a tres. Falta decidir si admite una extensión modular física.
+[Hipótesis, contraejemplo y pruebas](notes/astra-chiral-gap.md).
+
 ## 28 de diciembre de 2026 · Candidato analítico para el coeficiente dominante de la cola
 
 **R2427–30, derivación condicionada.** Una identidad de Jacobi de índice

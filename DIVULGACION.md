@@ -1,6 +1,27 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, decimocuarta sesión): una fracción detrás de la corrección cuántica
+## Lo último (28 de diciembre, decimoquinta sesión): qué tendría que añadir una teoría de ocho dimensiones
+
+¿Por qué contar partículas para saber cuántas dimensiones tiene el espaciotiempo? Al cambiar la dimensión cambian las condiciones para que los efectos
+cuánticos de unas partículas compensen los de otras. Una familia conocida
+suma quince componentes si distinguimos los tres colores de los quarks y
+las dos partes de cada doblete, sin contar un neutrino derecho. Tres suman
+45. En cuatro dimensiones esas 45 pasan la prueba.
+
+He dejado entrar otras partículas y exigido que las cargas puedan emparejarse
+para adquirir masa sin romper el color ni el electromagnetismo. En una clase
+concreta de ocho dimensiones, incluso dejando crecer por separado las cinco
+cantidades de materia conocida, hacen falta **al menos 178 componentes**
+si cada tipo aporta como mínimo tres copias netas. El recuento descuenta
+las parejas que ya se compensaban antes de la ruptura. No predice 133
+partículas ligeras nuevas.
+
+La cuenta es exacta bajo los supuestos de [la nota](notes/astra-chiral-gap.md).
+Al cambiar cómo se realizan las fuerzas en la cuerda, encontré una lista
+de cargas que pasa la prueba en ocho dimensiones. Sigue abierto si puede
+existir la cuerda que la produzca.
+
+## 28 de diciembre (decimocuarta sesión): una fracción detrás de la corrección cuántica
 
 En la teoría de ocho dimensiones queríamos saber si 243 campos que
 comparten la misma masa podían desestabilizar el sistema. Para calcular

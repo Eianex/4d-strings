@@ -4,7 +4,7 @@ r"""Task origin-13, part 1: is there a compensated half turn in D = 8 without ta
 First the square.  sigma^2 is an ordinary shift S2.  In the sectors of sigma^2 the tachyons in classes that the exchange moves come in pairs {P, nu P}: one combination always
 survives sigma ("forced").  So S2 must have none.  `complete` lists every S2 of a given order (no draws); `climb` is a bounded descent for the larger cases, on S2 alone and then on
 the half shifts v of the squares that pass.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE complete CASE N | python FILE climb CASE N SECONDS SEED
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE complete CASE N | python FILE climb|roots CASE N SECONDS SEED
 """
 import itertools
 import sys
@@ -139,6 +139,31 @@ def climb(case, n, T, seed):
     return out
 
 
+def roots(case, n, T, seed):
+    """Squares without forced tachyons found by descent and, for each, how the levels of ALL its half shifts fail: Counter of (order of S2, {order or (order, order x level mod 1): number})."""
+    rng = np.random.default_rng(seed)
+    nm, e, g0, K = frame(case, n)
+    sh = coset(K, np.zeros(18), 4.01, 0.0)
+    sh = np.vstack([sh[(sh**2).sum(1) > 0.1], K, -K])
+    ok = lambda c: square_order(e, 2 * g0 / n + left(c * 2 / n), n // 2)  # noqa: E731
+    step = lambda c: next((d for d in (c + sh[rng.integers(len(sh))] + (rng.random() < 0.6) * sh[rng.integers(len(sh))] for _ in range(60)) if ok(d)), None)  # noqa: E731
+    base, out, t0 = ((g0 - n / 2 * e.beta) / n)[:18], Counter(), time.time()
+    while time.time() - t0 < T:
+        c = next(d for d in (rng.integers(0, n // 2, len(K)) @ K for _ in range(100000)) if ok(d))
+        b, c = descend(lambda d, lim: forced(e, 2 * g0 / n + left(d * 2 / n), ok(d), lim), c, step, 400, t0 + T, rng=rng)
+        if b:
+            continue
+        r = Counter()
+        for d in itertools.product((0, 1), repeat=len(K)):
+            o = e.order(e.shift(base + (c + n // 2 * np.array(d) @ K) / n), n)
+            r[o if isinstance(o, int) or o is None else (o[0], round(float(o[0] * o[2] % 1), 3))] += 1
+        out[ok(c), tuple(sorted(r.items(), key=str))] += 1
+    return nm, n, dict(out)
+
+
 if __name__ == "__main__":
     a = sys.argv
+    if a[1] == "roots":
+        print(roots(int(a[2]), int(a[3]), float(a[4]), int(a[5])), flush=True)
+        sys.exit()
     print(complete(int(a[2]), int(a[3])) if a[1] == "complete" else climb(int(a[2]), int(a[3]), float(a[4]), int(a[5])), flush=True)

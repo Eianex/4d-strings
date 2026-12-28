@@ -7,7 +7,7 @@
 | D = 8, el plano derecho de 120°, y media vuelta de ese plano sin compensar por la izquierda | es siempre inconsistente: los niveles fallan en 1/2 | una elección que cuadre | Es demostración. Además, 128 elecciones al azar: fallan todas |
 | Lo mismo, compensada, sobre SU(3)⁹ y SU(9)² × U(1)² | **existe**, es consistente y viola C | – | **Encontrado**: el falsador de la mitad «consistente» existe |
 | Lo mismo, sin taquiones, orden 4 | **no hay ninguna** | una sin taquiones | Sí, lista completa de cuadrados: 4096 + 131072 + 512 |
-| Lo mismo, órdenes 8 a 24 | no se deduce | una sin taquiones | Sí, búsqueda acotada: ninguna. **Queda abierto** |
+| Lo mismo, órdenes 8 a 24 | no se deduce (salvo un caso a orden 8, lista completa) | una sin taquiones | Sí, búsqueda acotada: ninguna. **Queda abierto** |
 | Tres familias = tres puntos de un plano; una media vuelta que no las separa | hacen falta **dos** planos internos, no tres | una media vuelta del mismo plano que no separe | Es demostración |
 | Tres familias + la protección W → −W | **D no queda acotada** si las tres copias son un triplete de fuerza | tres copias quirales en una clase con un solo plano | **Encontrado**, en D = 8 |
 
@@ -46,7 +46,7 @@ Miré tres casos: SU(3)⁹; SU(9)² × U(1)² reflejando una dirección izquierd
 
 - los niveles cuadran en todos los sectores
 - las sumas de cargas cumplen la ley de anomalías de D = 8: Σ±q = 0 y Σ±q⁵ = (5/6) Σ±q³
-- la violación de C sobrevive en general (Σ±q³ ≠ 0)
+- la violación de C sobrevive (Σ±q³ ≠ 0) en los dos primeros casos a los tres órdenes; en el tercero la vi solo a orden 8
 
 La primera parte del falsador del encargo está encontrada.
 
@@ -66,9 +66,19 @@ En los tres, el único que queda es (−1)^F puro, que es justo el prohibido por
 
 **Órdenes mayores, búsqueda acotada:**
 
-@@TABLA@@
+| caso | orden | cuadrados sin taquión forzado | qué pasa con ellos |
+|---|---|---|---|
+| SU(9)², intercambiados | 8 | solo (−1)^F, **lista completa** de 262144 | inconsistente |
+| SU(9)², intercambiados | 12 y 16 | sí (15 y 1 comprobados) | sus 512 mitades fallan **todas** en 1/2 |
+| SU(3)⁹ | 8, 16, 24 | ninguno en 109 descensos; el mínimo es 8 | – |
+| SU(3)⁹ | 12 | sí (2 comprobados) | sus 4096 mitades fallan **todas** en 1/2 |
+| SU(9)² × U(1)² | 8, 12, 16, 24 | sí, 11 en 157 descensos | consistentes, pero con taquiones: 48, 48, 45 y 47 como mínimo |
 
-*Numérico. «No encontrado» no es «no existe».* En SU(9)² sí hay cuadrados limpios de orden mayor, así que ahí el argumento de los forzados no basta: los taquiones que quedan están en los sectores impares.
+Los recuentos de taquiones suman momentos y cuentan uno de cada dos sectores conjugados.
+
+*Numérico. «No encontrado» no es «no existe».* En SU(9)² sí hay cuadrados limpios de orden mayor, así que ahí el argumento de los forzados no basta. Casi todos los taquiones que quedan están en los sectores impares.
+
+**Un patrón sin explicar.** En los otros dos casos, todo cuadrado limpio que encontré es inconsistente, y siempre falla en 1/2, igual que (−1)^F. No sé por qué. Si fuera un teorema, cerraría esos dos casos a todo orden. *Idea por comprobar.*
 
 **Una vía que no cierra.** Busqué relaciones enteras entre los recuentos de estados ligeros. Hay 9, exactas en 147 cuerdas. Permiten cero taquiones a orden general, así que no hay obstrucción por ese camino (R9044, *numérico*).
 
@@ -161,7 +171,7 @@ La que más trabaja es **que las familias nazcan de la geometría de un plano**.
 |---|---|---|
 | R9040 | symbolic | *D = 8: a half turn of the right plane whose square is exactly (-1)^F fails level matching by 1/2 in SU(3)^9 and SU(9)^2 x U(1)^2 (three left reflections; one integrality checked case by case)* |
 | R9041 | numerical | *D = 8: half turns compensated on the left are consistent on SU(3)^9 and SU(9)^2 x U(1)^2 and can violate C* |
-| R9042 | numerical | *D = 8, order 4: every compensated half turn of the three cases has a tachyon (complete list of 135680 squares)* |
+| R9042 | numerical | *D = 8, order 4: every compensated half turn of the three cases has a tachyon (complete list of 135680 squares); same at order 8 with the two SU(9) exchanged (262144 squares)* |
 | R9043 | numerical | *D = 8, orders 8 to 24: no compensated half turn without tachyons in a bounded search; not a proof* |
 | R9044 | numerical | *Nine integer relations between counts of light left states, exact on 147 strings, allow zero tachyons at general order* |
 | R9045 | symbolic | *In a supersymmetric orbifold a symmetry with W -> -W is never an element of the orbifold group* |
@@ -180,6 +190,7 @@ Cerrar o encontrar el caso SU(9)² × U(1)² a orden 8. Hay cuadrados limpios: l
 export PYTHONPATH=src:agents/opus-5.5-high/scripts OPENBLAS_NUM_THREADS=1
 python agents/opus-5.5-high/scripts/origin13_search.py complete 0 4   # casos 0, 1, 2
 python agents/opus-5.5-high/scripts/origin13_search.py climb 1 8 200 1  # caso, orden, segundos, semilla
+python agents/opus-5.5-high/scripts/origin13_search.py roots 2 12 25 1
 python agents/opus-5.5-high/scripts/origin13_planes.py
 python agents/opus-5.5-high/scripts/origin13_counts.py sample OUT.pkl   # y luego: solve OUT.pkl
 pytest -o addopts= agents/opus-5.5-high/scripts/origin13_test.py

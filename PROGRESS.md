@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · Los ciclos ocultos conservan una carga que restringe las masas
+
+**R2410, cálculo entero.** Los seis ciclos de cuatro, con o sin la
+reflexión oculta adicional, dejan solo órbitas completas neutras bajo
+el centro en las dos listas. Los índices exigen al menos cuatro y ocho
+parejas e extra sin masa bilineal invariante antes de romper la simetría
+electrodébil. Vale para todos los subconjuntos, sin decidir las masas de Q.
+[Hipótesis y certificado](notes/astra-family-duality.md).
+
 ## 28 de diciembre de 2026 · La paridad separa las parejas incluso tras restaurar el balance
 
 **R2408–09, cálculo entero sobre dos espectros extraídos.** El recorte

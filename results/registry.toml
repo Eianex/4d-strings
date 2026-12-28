@@ -36236,3 +36236,15 @@ date = "2026-12-28"
 depends_on = ["R2408"]
 assumptions = ["First-plane two plus one splitting on the extracted spectrum, odd W, exact compensated parity. Other mass sources and other supports open."]
 evidence = ["tests/test_astra_parity_balance.py::test_signed_indices", "tests/test_astra_parity_balance.py::test_light_doublet_compatibility", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2410"
+title = "All hidden four-cycles on subsets of the two original 314 supports preserve a central charge leaving at least four and eight extra charged singlet pairs without invariant bilinear masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["Pinned spectra c007e18c before electroweak breaking. Geometry preserves gauge weights, hidden four-cycle with diagonal phases and optional hidden A1 reflection. No new weights or condensates."]
+evidence = ["tests/test_astra_hidden_cycle.py::test_cycle_support", "tests/test_astra_hidden_cycle.py::test_center_index", "notes/astra-family-duality.md"]

@@ -36392,3 +36392,15 @@ date = "2026-12-28"
 depends_on = ["R2421"]
 assumptions = ["Shared kernel and common scalar mass of ede8990b. Float64, height 2.4 grid variation below 0.5. Infinite tail uncontrolled."]
 evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/twisted_curvature.py", "tests/test_astra_twisted_curvature.py::test_boost"]
+
+[[result]]
+id = "R2423"
+title = "Centered D8 twisted mass curvature integral through height five is about -134.6, including a further -6.08 to -6.10 above 3.2"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421", "R2422"]
+assumptions = ["Kernel ede8990b. Float64, two inverse-height quadratures differ by less than 0.013 in the added band. No certified bound at infinity."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/curvature_tail.py", "tests/test_astra_twisted_curvature.py::test_inverse_height"]

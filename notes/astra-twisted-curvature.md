@@ -81,3 +81,46 @@ git show ede8990b:$D/scripts/origin19_road.py > local/trace/$D/scripts/astra_ref
 export PYTHONPATH=src:local/trace/$D/scripts:local/trace/agents/dot/scripts:local
 OPENBLAS_NUM_THREADS=1 python agents/astra/scripts/twisted_curvature.py
 ```
+
+## R2423 · El tramo de 3,2 a 5 y la condición para invertir el signo
+
+**Numérico, doble precisión.** Se conserva el núcleo de R2421. Para
+repetir el cálculo con el entorno de la sección anterior se ejecuta
+`python -m agents.astra.scripts.curvature_tail`. Las alturas son partes
+imaginarias del parámetro modular, no distancias del espacio físico.
+
+En cada nodo se traslada la inserción a la celda centrada restando un
+periodo vertical si supera media altura y reduciendo la coordenada real
+módulo uno. En la suma completa es una permutación de las nueve imágenes
+módulo tres. Además se usa un orden par en la franja. Es un cambio de
+representante y cuadratura conjunto. No se ha aislado cuál corrige el
+fallo. Se mantienen los controles internos del núcleo. La malla antes
+rechazada (10,4,3.2,8) da ahora −128,50643 hasta 3,2, frente a −128,52588
+con la antigua (8,4,3.2,7).
+
+Llamemos v(y) al promedio horizontal a altura y, antes de la medida dy/y².
+Con u = 1/y la medida cambia a −du. Integramos entre 1/5 y 1/3,2 con
+cuatro nodos de Gauss, sin prolongar una ley desde el extremo.
+
+| Orden radial, corte de capas, nodos horizontales positivos | Aporte nuevo |
+|---|---:|
+| 8, 7, 3 | −6,08398 |
+| 6, 7, 6 | −6,09631 |
+
+Hasta 5 obtenemos así aproximadamente −134,6. Si esta parte tiene error
+absoluto menor que 0,59, basta que v(y) ≤ 670 para toda altura posterior
+para conservar el signo, pues 670/5 = 134. También basta y v(y) ≤ 6700,
+pues 6700/(2 × 5²) = 134. Estas condiciones son suficientes. No se han
+demostrado ni las cotas ni ese presupuesto de error. Una inversión
+requeriría un promedio ponderado posterior superior a 670 bajo la misma
+hipótesis de error.
+
+**Diagnóstico exploratorio de la cola.** Valores de y v(y) en 4, 5 y 6
+con (10,8,3) son −209,38, −201,47 y −196,31. Con (6,7,6) son −209,87,
+−202,42 y −199,14. Ajustar y v = a + b/y con los dos primeros predice
+−196,20 y −197,45 en el tercero. Es una comparación a posteriori.
+La cola a/50 + b/375 sería −3,82 o −3,85 y el total rondaría −138.
+La forma funcional se desconoce. A altura 7 la malla gruesa vuelve a
+−209,25, por lo que no se extrapola una tendencia monótona. Para llegar
+a una cota hacen falta el desarrollo del modo horizontal constante y
+control de las cancelaciones en la reconstrucción del periodo.

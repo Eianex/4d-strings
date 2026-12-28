@@ -628,3 +628,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 9a6c95e7 incluido, B 2a0dad5c y Dot d965ba89 sin cambios. High ba0e1494 integra hasta la 34. En M15 las 28 ecuaciones truncadas no garantizan control al añadir grados. El trabajo order6-hyper sigue aparte. Coordinado con el puesto de origen, que estudiará si es obligatorio un giro asimétrico.
 - R2405–06. Seis parámetros geométricos invariantes. Todas las elevaciones del intercambio tienen espectro simple en el triplete. El mínimo de dos parejas extra exige hipótesis sobre el triplete inicial y la simetría de las masas. No se acredita un vacío ni se infiere la dimensión. Cuatro comprobaciones exactas dirigidas.
 - Siguiente paso: calcular el carácter en el sector de cinco Q y dos conjugados del ejemplo de order6. Para cada autovalor restar las parejas posibles y comprobar que el índice ligero se concentra en una sola clase antes de ajustar masas.
+
+## 28 dic — segunda sesión, paridad de los dos hermanos (#130)
+
+- Dev 12b131e0 incluido. Sobre la versión c007e18c de order6-hyper he extraído las diez filas originales. El nuevo recuento de al menos 36 espectros no se ha repetido.
+- R2407. Ninguno de los dos soportes con dos parejas admite la media vuelta del primer plano compensada solo por una fase gauge diagonal. No confundir masa no nula con umbral alto. Tres pruebas dirigidas.
+- Siguiente paso: eliminar al menos un peso de cada relación impar y resolver de nuevo el equilibrio de cargas con la condición de compensación. No extrapolar a las elevaciones que mezclen pesos.

@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La proyección elimina el crecimiento exponencial en dos regímenes
+
+**R2425–26, derivación simbólica condicionada al núcleo de dos inserciones.**
+En las imágenes laterales a inserción fija regular se cancela la
+corrección relativa de un sexto. El polo restante lleva una fase que
+desaparece al sumar las tres imágenes horizontales. En la franja central
+móvil el crecimiento residual es a lo sumo lineal en la altura.
+Falta una cota uniforme en los extremos laterales y en las colisiones.
+[Derivación y controles](notes/astra-cusp-projector.md).
+
 ## 28 de diciembre de 2026 · La inversión local corrige una pérdida de precisión
 
 **R2424, numérico.** El residuo relativo máximo de un cociente de

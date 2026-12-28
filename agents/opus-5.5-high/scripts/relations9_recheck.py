@@ -5,7 +5,8 @@ relations7_hidden.masses accepted for each pair a mass from W or from K and neve
   W: pairs whose classes add up to 3 and whose unbroken U(1) charges add up to 0.   K: what is left, sums 0 and 0.
 The U(1)s are those that vanish on every field with a vev (exact, integer nullspace of the labels).  Unbroken nonabelian steps only forbid more, so the numbers of massive pairs are upper bounds.
 Yukawas: for each kind, the largest number of families (class and charges) that couple to one H_u and one H_d with total class 3 and charge 0.
-Run: python FILE DEFS CACHE LABELS      (data/relations9_recheck.json)
+LIFTS (output of relations7_order9.py): the four contents of R9126, where relations7_left.py also joined W and K.
+Run: python FILE DEFS CACHE LABELS [LIFTS]      (data/relations9_recheck.json)
 """
 
 import ast
@@ -18,7 +19,7 @@ from pathlib import Path
 import numpy as np
 import sympy as sp
 from relations3_hidden import load
-from relations3_order9 import HU, Content, D, E, L, Q, U, bar
+from relations3_order9 import HU, Content, D, E, L, Q, U, bar, flat
 from relations4_light import NAME
 from relations7_hidden import vev
 from relations7_index import prepare
@@ -75,7 +76,24 @@ def yukawas(c, lab, light):
     return {"up, down, lepton families that couple": best[0][1], "Hu": best[1], "Hd": best[2], "mu allowed in": best[3]}
 
 
-def main(defs, cache, tmp):
+def order9(cs, lifts):
+    res = {}
+    for r in map(json.loads, open(lifts)):
+        if r["key"] not in ("36ABA3070535", "55", "C14C91A0588D", "847A0ABC2637"):
+            continue
+        c = Content(cs[r["key"]])
+        for z in r["kept"]:
+            x = np.array(z["x"])
+            cl = (c.co[:, c.free] @ x + 3 * c.s * c.co[:, c.tors[0]]) % 9
+            f = flat(c, [i for i in c.neu if cl[i] == 0]) if z["mu from K"] else None
+            if f:
+                s, lab, n = spectrum(c, x, f[0])
+                o = {"key": r["key"], "declared from K": z["from K"], "unbroken U(1)s": n, "partners with no mass at all": {k: v["partners with no mass at all"] for k, v in s.items() if v.get("partners with no mass at all")}} | {k: v for k, v in yukawas(c, lab, s).items() if k[0] == "u"}
+                res[json.dumps(o, sort_keys=True)] = o
+    return list(res.values())
+
+
+def main(defs, cache, tmp, lifts=None):
     cs = {r["key"]: r for r in map(json.loads, open(cache))}
     res, seen = [], set()
     for r in json.loads((DATA / "relations7_hidden.json").read_text())["nu_H = 0"]:
@@ -91,7 +109,7 @@ def main(defs, cache, tmp):
             seen.add(k)
             res.append({"x": r["x"]} | o)
             print(json.dumps(o), flush=True)
-    (DATA / "relations9_recheck.json").write_text(json.dumps({"note": __doc__, "rows": res}, indent=0))
+    (DATA / "relations9_recheck.json").write_text(json.dumps({"note": __doc__, "rows": res, "order 9 (R9126)": order9(cs, lifts) if lifts else None}, indent=0))
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 {
-"note": "Masses with part of the hidden group unbroken, counting the class of the order 3 symmetry AND the unbroken charges together (task relations-9; the mistake found in relations-8).\n\nrelations7_hidden.masses accepted for each pair a mass from W or from K and never subtracted the light pairs that come from K.  Here, for the rows nu_H = 0 of data/relations7_hidden.json:\n  W: pairs whose classes add up to 3 and whose unbroken U(1) charges add up to 0.   K: what is left, sums 0 and 0.\nThe U(1)s are those that vanish on every field with a vev (exact, integer nullspace of the labels).  Unbroken nonabelian steps only forbid more, so the numbers of massive pairs are upper bounds.\nYukawas: for each kind, the largest number of families (class and charges) that couple to one H_u and one H_d with total class 3 and charge 0.\nRun: python FILE DEFS CACHE LABELS      (data/relations9_recheck.json)\n",
+"note": "Masses with part of the hidden group unbroken, counting the class of the order 3 symmetry AND the unbroken charges together (task relations-9; the mistake found in relations-8).\n\nrelations7_hidden.masses accepted for each pair a mass from W or from K and never subtracted the light pairs that come from K.  Here, for the rows nu_H = 0 of data/relations7_hidden.json:\n  W: pairs whose classes add up to 3 and whose unbroken U(1) charges add up to 0.   K: what is left, sums 0 and 0.\nThe U(1)s are those that vanish on every field with a vev (exact, integer nullspace of the labels).  Unbroken nonabelian steps only forbid more, so the numbers of massive pairs are upper bounds.\nYukawas: for each kind, the largest number of families (class and charges) that couple to one H_u and one H_d with total class 3 and charge 0.\nLIFTS (output of relations7_order9.py): the four contents of R9126, where relations7_left.py also joined W and K.\nRun: python FILE DEFS CACHE LABELS [LIFTS]      (data/relations9_recheck.json)\n",
 "rows": [
 {
 "x": [
@@ -661,6 +661,84 @@
 "Hu": "(0, 5, -4)",
 "Hd": "(0, -4, 2)",
 "mu allowed in": "neither"
+}
+],
+"order 9 (R9126)": [
+{
+"key": "55",
+"declared from K": {
+"Q": 1,
+"u": 1,
+"d": 1,
+"L": 7,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"unbroken U(1)s": 2,
+"partners with no mass at all": {
+"L": 3,
+"e": 2
+},
+"up, down, lepton families that couple": [
+2,
+2,
+4
+]
+},
+{
+"key": "847A0ABC2637",
+"declared from K": {
+"d": 2,
+"L": 1
+},
+"unbroken U(1)s": 6,
+"partners with no mass at all": {
+"d": 4,
+"L": 4,
+"e": 6
+},
+"up, down, lepton families that couple": [
+2,
+3,
+0
+]
+},
+{
+"key": "36ABA3070535",
+"declared from K": {
+"Q": 1,
+"d": 2,
+"L": 3,
+"e": 5
+},
+"unbroken U(1)s": 2,
+"partners with no mass at all": {
+"L": 2,
+"e": 2
+},
+"up, down, lepton families that couple": [
+2,
+2,
+3
+]
+},
+{
+"key": "C14C91A0588D",
+"declared from K": {
+"d": 3,
+"e": 2
+},
+"unbroken U(1)s": 4,
+"partners with no mass at all": {
+"d": 1,
+"L": 2,
+"e": 4
+},
+"up, down, lepton families that couple": [
+3,
+2,
+4
+]
 }
 ]
 }

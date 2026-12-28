@@ -1,6 +1,30 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, decimoquinta sesión): qué tendría que añadir una teoría de ocho dimensiones
+## Lo último (28 de diciembre, decimosexta sesión): cuándo la fuerza oculta tiene que actuar sobre la materia
+
+Una partícula podría tener una carga eléctrica extraña y permanecer ligada
+a otras por una fuerza que aún no conocemos. Por eso revisé la cuenta de
+ocho dimensiones permitiendo que una fuerza oculta intervenga en la
+cuantización de las cargas.
+
+He encontrado una distinción. Si los cinco tipos de materia de una familia
+aparecen con el mismo número neto de copias, la fuerza oculta tiene que
+actuar sobre parte de la materia quiral que empieza sin masa. Reservarla
+para excitaciones pesadas y parejas que se compensan sería insuficiente.
+Es una consecuencia exacta de las condiciones de [esta clase](notes/astra-hidden-gap.md).
+
+Al permitir cantidades distintas, dos repartos de 116 componentes pasan
+una prueba numérica que incluye las cuatro fuerzas ocultas. La cuenta
+anterior de 178 suponía que las cargas visibles se cuantizaban por sí
+solas. También encontré un reparto con tres copias netas de cada tipo conocido
+entre las partículas ajenas a las fuerzas ocultas. Suma 805 componentes
+contando toda la materia extra. Pasa las ecuaciones exactas de cancelación
+y la prueba numérica. Falta demostrar que existe la cuerda y que las
+cargas fraccionarias pueden quedar ligadas. En el reparto mínimo que
+representa esa cuenta, un solo acoplamiento directo al Higgs deja sin
+masa al menos tres de cuatro parejas con carga de magnitud 1,5.
+
+## 28 de diciembre (decimoquinta sesión): qué tendría que añadir una teoría de ocho dimensiones
 
 ¿Por qué contar partículas para saber cuántas dimensiones tiene el espaciotiempo? Al cambiar la dimensión cambian las condiciones para que los efectos
 cuánticos de unas partículas compensen los de otras. Una familia conocida

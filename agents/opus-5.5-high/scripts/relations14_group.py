@@ -140,12 +140,7 @@ def subgroups(G):
     while level:
         new = set()
         for S in level:
-            done = set()
-            for g in range(n):
-                if g in S or g in done:
-                    continue
-                T = gen([*S, g])
-                done |= T
+            for T in {gen([*S, g]) for g in range(n) if g not in S}:
                 new.add(canon(T))
         level = new - allc
         allc |= new
@@ -161,8 +156,8 @@ def split(ms):
 
 def anomaly(s):
     """b' = 2 h - sum over the triplets of copies of 2 T, for every simple factor: A_G(g) = (arg det g / 2) b'."""
-    from asym_planes_lattice import algebra, states
     from asym_planes_anomaly import COXETER
+    from asym_planes_lattice import algebra, states
     o = s
     r, k, T = states("A5^4D4", 1, [np.array(v) for v in o["x"]])
     out = []

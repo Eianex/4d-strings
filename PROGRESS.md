@@ -4,6 +4,331 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (decimocuarta entrada) · Frente B: la cuerda de cuatro familias aguanta y la de tres cae; el top y el Higgs no dan un acierto, pero sí dos límites
+
+**La idea.** Tres preguntas, y en las tres la respuesta sencilla es «no». ¿Aguanta la cuerda con tres familias que habíamos dejado a medias? No, cae. ¿Señalan el top, el Higgs y las fuerzas una misma energía, la de la cuerda? No. ¿Hay una razón para que el Higgs sea ligero en estas cuerdas? Tampoco, a primer orden. A cambio quedan una cuerda comprobada por dos métodos y un límite que no depende de ningún número elegido. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «A un lazo» es la primera corrección cuántica, con el dilatón, el campo que fija la intensidad de todo, aparte.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| estabilidad | cuatro dimensiones, media vuelta de los tres planos por la derecha | nada general: 54 espectros guardados con otros puntos caen todos | uno estable en esos puntos: mirados solo esos 54 |
+| top y Higgs | cuatro dimensiones, un tercio de vuelta, tres familias, un Higgs ligero | cada acoplo directo vale lo mismo que la fuerza; el freno del Higgs nunca es negativo | un acoplo de otro tamaño: excluido por cálculo |
+| Higgs ligero | un tercio de vuelta, supersimetría rota solo con cargas | sin campos encendidos, ninguna masa es cero | una relación exacta entre unas pocas constantes: buscada, no aparece |
+
+**1. Cuatro familias aguanta, tres cae (R9560 a R9569).**
+
+- **La de cuatro.** Un segundo método, que no comparte el cálculo de las masas con el primero, da los mismos dos valores: +25,9 y +101,9. No hay direcciones sueltas ni empujes de partida. *Numérico, dos métodos de la misma línea.* Es un ejemplo de «todo sujeto», no un candidato: en esa clase nada puede pesar.
+- **La de tres.** Cae. Sus peores campos tienen masa² −65, con un error de centésimas. El signo se había escrito como prueba antes de calcular.
+- **En general.** Caen los 54 espectros que teníamos en los dos puntos donde caben tres familias. Es una muestra, no una prueba de que no se pueda.
+- **Un recuento útil.** El número B, que se obtiene contando partículas sin masa, acierta en los casos claros: por debajo de −16 caen 205 de 205. En medio hay que calcular. *Numérico, sin demostrar.*
+- **Seis dimensiones.** Fallan las 34 candidatas, de una sola clase de giro. No excluye las seis dimensiones.
+
+**2. El top, el Higgs y las fuerzas (R9680 a R9690).**
+
+- **Lo exacto.** Con un tercio de vuelta y nada encendido, todo acoplo de tres campos vale g, la intensidad común de las fuerzas. *Demostrado para estados puros; una parte ya estaba publicada.*
+- **No cuadra.** Con solo las partículas conocidas, el top pide 10⁸ GeV, el Higgs 10⁴ o 10¹⁰ y las fuerzas 10¹⁶. Con materia de más, tampoco: 22 combinaciones, ningún acierto. Las comparaciones se escribieron antes de hacerlas.
+- **Un «no» útil.** Sin supersimetría, el top llega como mucho al 78 % de g en la escala de la cuerda. Vale si la materia nueva no trae otros acoplos con el Higgs ni portadores nuevos de color o de la fuerza débil. Así que ahí el top no puede ser un acoplo directo puro.
+- **Un límite sin nada que elegir.** El freno del Higgs, λ, no puede ser negativo en la escala de la cuerda. Si entre el Higgs y la cuerda no hay nada nuevo, sale −0,012 ± 0,003: falla por 3,8 desviaciones. **Con otra medida de la masa del top falla solo por 1,8. Esta alternativa la añadimos después de ver el resultado.**
+- **Lo que limita todo esto.** Pusimos todos los portadores de fuerza de más en la escala de la cuerda, y las correcciones de la propia cuerda no están calculadas. Con campos mezclados las dos constantes dejan de ser fijas.
+
+**3. Un Higgs ligero sería aquí una elección (R9700 a R9710).**
+
+- **Por qué no hay cero.** La masa es una suma de cuentas enteras por constantes fijas. Una de esas cuentas vale siempre uno. Para dar cero, las constantes tendrían que cancelarse en proporciones exactas. Con 45 cifras no aparece ninguna. *Numérico; no es una demostración.*
+- **La lista lo confirma.** 1 376 090 cargas en 14 939 cuerdas: ningún cero. El doblete más ligero tiene masa² 0,0104.
+- **Con campos encendidos** el argumento no lo prohíbe, pero en 536 cuerdas no aparece ninguno.
+- **Y no bastaría.** La corrección siguiente lo subiría hasta unas tres milésimas de la escala de la cuerda. *Estimación.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| 34 cuerdas de seis dimensiones con solo el dilatón neutro (R9532) | 10 de las 34 tienen otros campos neutros (R9569). El informe decía 21: contaba como campos los fermiones neutros de las supersimétricas; **visto al integrar** |
+| 2818 dobletes, 768 negativos, el menor 0,03 (R9589) | 2834, 770 y 0,0104: los números de partida fallaban hasta en 0,5 (R9706) |
+| el menor campo encendido vale 0,006 (R9588) | 0,003, rehecho al integrar; el reparto de las 193 cuerdas no cambia |
+| la cuerda 41 no se podía repetir desde aquí (R9591) | repetida al integrar: 176 de sus 264 campos caen, igual que decíamos |
+
+**Elegidos contra reproducidos.** Estabilidad y Higgs ligero: elegido, el giro; reproducido, nada. Top y Higgs: entran la intensidad g, la normalización de la hipercarga, las masas de más y las mezclas; reproducido, nada.
+
+**Cómo se sigue.** Mirar sobre papel, en la cuerda A₅⁴D₄ a 17, si el equilibrio ata la mezcla que baja el charm con la del top. Si la ata, vuelve a haber una igualdad que probar. En marcha, sin conclusiones aquí: `turn-theorem`, `origin-24` y `relations-13`.
+
+*Registro: 32 resultados nuevos y notas en otros dieciocho. Detalle técnico: secciones 358 a 360 de `notes/e6-transposition-331.md`.*
+
+## 28 de diciembre de 2026 (decimotercera entrada) · Frente B: poder pesar y no caer señala el tercio de vuelta, con condiciones; la fuerza fuerte no se deja predecir y M25 pasa a reserva
+
+**La idea.** Hace unas horas aprendimos que un mundo con todo sujeto es un mundo donde nada pesa. Ahora pedimos las dos cosas: que nada caiga **y** que algún campo se encienda y se pare. Entre los giros más sencillos solo quedan dos, y el segundo falla en casi todo lo construido. El que queda es el tercio de vuelta. **Es una pista, no una deducción: las tres familias siguen sin estar explicadas.** **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «A nivel árbol» es antes de contar correcciones cuánticas; «a un lazo», con la primera.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| giros | cuatro dimensiones, nada girado por la izquierda, y que el giro quite él solo los taquiones | solo el tercio de vuelta y (¼, ¼, ½) dejan campos con freno | un giro que no cumpla lo último y aun así aguante: **no se ha buscado** |
+| fuerzas | hipercarga 5/3, un axión que actúa igual en las tres fuerzas | si sobran parejas d, L y de otra clase, toda relación contiene una masa pesada sin medir | un contenido con relación libre: mirados 205, la tienen ocho y no la cumplen |
+| M25 | la cuerda, supersimetría, términos de tres y cuatro campos | un solo Higgs y un top separado **sí** caben juntos | encontrado: dos equilibrios que tumban lo que decíamos |
+
+**1. Frenarse y no caer (R9600 a R9613).**
+
+- **Quién tiene freno.** Un campo se frena si su plano gira un ángulo distinto de media vuelta. Eso descarta la media vuelta y deja dos giros: un tercio en los tres planos, y un cuarto, un cuarto y medio. *Demostrado, con las condiciones de la tabla.*
+- **El segundo giro ya está construido.** Hay 222 espectros sin taquión, con materia distinta de antimateria y sin campos neutros sueltos. De las 67 cuerdas que miramos a fondo, 63 caen a nivel árbol, tres a un lazo y una está sin decidir. *Numérico, en muestras cortas.*
+- **Por qué cae.** La ruptura de la supersimetría crea campos propios, y con ellos la energía de partida puede bajar de cero. Si no hay ninguno sin masa, nunca baja. *Demostrado.* Con el tercio de vuelta nunca los hay.
+- **«Dos más una son los tres planos» es falso.** Los dos planos de un cuarto dan dos copias iguales, pero el de media vuelta no da ninguna. La tercera, cuando sale, viene de la materia que crea el giro. Ocurre en 9 de 25 casos, y todos caen.
+
+**Qué falta para deducir tres copias.** Cuatro cosas:
+
+1. La condición «el giro quita él solo los taquiones» basta, pero no es necesaria. Quedan fuera muchos giros, y los de la izquierda.
+2. El segundo giro no está cerrado: no hallar una cuerda buena en unos 4600 intentos no prueba que no exista.
+3. Las cuatro dimensiones se ponen a mano.
+4. Tres copias de un campo no son tres familias del Modelo Estándar.
+
+**2. La fuerza fuerte: no se puede quitar la parte desconocida (R9645 a R9654).**
+
+J es el producto de masas pesadas que ata las masas a las fuerzas. Como ningún equilibrio lo fija, intentamos eliminarlo.
+
+- **No se puede** en esta clase, con un axión que actúa igual en las tres fuerzas. Hay dos ecuaciones, y cada clase de pareja pesada entra de una forma distinta. Solo d y L se van juntas. *Demostrado.*
+- **Ocho contenidos sí tienen una relación limpia, y la incumplen.** Fallan por 2,25 o más, con un límite de 0,5, pesen lo que pesen sus parejas. *Numérico, a un lazo.* **Al integrar vimos una salida que el informe no decía:** si un bosón de fuerza de más pesa unos 2·10¹² GeV, las fuerzas sí se juntan. Quedan apartados, no descartados.
+- **La prueba escrita antes de calcular ha fallado.** Pedíamos que en M15 la intensidad de la fuerza fuerte quedara en un margen de 0,05. Va de 0,09 a 0,5 o más. Lo medido es 0,118.
+- **Lo que queda.** Dos límites para modelos con una pareja Q ligera, que M15 cumple, y una segunda medida posible de J, a través del axión. El valor de referencia de esa medida, 8/3, ya estaba publicado.
+- **Decisión.** La vía pasa a reserva. **No damos ningún valor.**
+
+**3. M25: el dilema era falso, y aun así no es nuestro mundo (R9620 a R9627).**
+
+- **Corrección.** Decíamos que en M25 salía un solo Higgs o un top separado, nunca los dos. Es falso: hay dos equilibrios con ambas cosas. Solo ocurría porque poníamos cada campo encendido en una sola de sus tres copias. *Numérico; el equilibrio vale hasta cuatro campos y está abierto desde siete.*
+- **Lo que sí ata la cuerda** es el charm al top. En cuanto el charm pesa, la mezcla de los quarks de arriba vale √(m_c/m_t) ≈ 0,057. Lo medido para el total es 0,041, y falta la parte de abajo. *Demostrado a primer orden; no es una predicción.*
+- **Por qué no es nuestro mundo.** El top sale unas 250 veces flojo (*estimación*), quedan dos quarks d de más sin masa y ninguna simetría protege la materia.
+- **Pruebas reservadas.** El primer equilibrio falla dos de las cinco escritas antes. El segundo se construyó después de verlo, y su nota llegó a la rama con los resultados ya vistos: **no cuenta como prueba reservada**.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| M25: un Higgs o un top separado, nunca los dos (R9556) | cierto solo con cada campo en una copia (R9621, R9622) |
+| dos copias y una suelta, sin decir de dónde sale la suelta | nunca del tercer plano con el giro (¼, ¼, ½) (R9604) |
+| los ocho contenidos caen «con cualquier vacío» (informe) | con los bosones de fuerza de más en la escala de la cuerda (R9647) |
+
+**Elegidos contra reproducidos.** Giros: elegidos el giro, la red y las tres copias; reproducido, nada. Fuerzas: usadas las tres medidas; reproducido, nada. M25: elegidos la cuerda y los campos encendidos; reproducido, nada.
+
+**Cómo se sigue.** Decidir sobre papel si unas fuerzas del tamaño de las nuestras obligan a que aparezcan los campos que tumban el segundo giro. Si es así, el tercio de vuelta quedaría solo entre los giros sencillos. En marcha, sin conclusiones aquí: `origin-23`, `turn-theorem` y `relations-12`.
+
+*Registro: 32 resultados nuevos y notas en otros diez. Detalle técnico: secciones 355 a 357 de `notes/e6-transposition-331.md`.*
+
+## 28 de diciembre de 2026 (duodécima entrada) · Frente B: la cuerda que se sujeta del todo no puede encender un Higgs, y la fuerza fuerte sigue sin predicción
+
+**La idea.** Ayer buscábamos cuerdas en las que nada se moviera. Hoy sabemos el precio: **si todo está sujeto con media vuelta, ningún Higgs puede encenderse y nada puede pesar.** Esa clase queda cerrada como nuestro universo. La condición buena es más fina: lo que no tiene freno debe subir, y solo puede bajar lo que se frena solo. En lo demás, la relación entre masas y fuerzas sigue sin dar un número, y hemos corregido una cuenta nuestra. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor por informe y sin revisión externa. «A un lazo» es la primera corrección cuántica, con el dilatón, el campo que fija la intensidad de todo, aparte.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| media vuelta | cuatro dimensiones, media vuelta de los tres planos solo por la derecha | ningún Higgs encendido; ningún fermión gana masa | un campo con freno propio: mirados 260 espectros, ninguno |
+| tercio de vuelta | lo mismo con un tercio, Modelo Estándar y tres familias | algo sí se enciende, pero nunca queda justo color y electromagnetismo | una cuerda que lo deje: lista completa de una red, no la hay |
+| masas y fuerzas | las cargas de 1968DD53FF16 | en el mejor punto queda una dirección libre y el número cambia por ella | un punto aislado resuelto: buscado, sin éxito |
+| ocho dimensiones (revisión de Astra) | niveles iguales, hipercarga habitual | con una fuerza oculta que ate cargas, contar familias no la excluye | que esas ecuaciones no tengan solución: la tienen |
+
+**1. La media vuelta como nuestro universo, descartada (R9580 a R9592).**
+
+- **Qué hace falta.** Un Higgs útil tiene que caer un poco y pararse. Para pararse necesita un freno, y el freno lo pone su propia carga.
+- **Por qué aquí no lo hay.** Con media vuelta, cada campo lleva siempre pegado el de carga contraria. Las cargas se cancelan y el freno es cero. Si su masa al cuadrado es negativa, cae sin fin; si es positiva, se queda apagado. *Demostrado en teoría de perturbaciones, y comprobado en 164 456 estados.*
+- **Los fermiones tampoco pesan.** Ninguna pareja de fermiones sin masa puede formar un término de masa. *Parte demostrada, parte comprobada con código.*
+- **Tres familias sí caben.** Una de las 39 cuerdas guardadas en el único punto que las admite tiene el Modelo Estándar, cargas enteras y tres familias netas. Cae: 176 de sus 264 escalares bajan. Y sus quarks no pueden tener masa. *Numérico; el programa de masas es de otro estudio aún sin integrar.*
+- **Qué sigue en pie.** Vale como ejemplo de «todo sujeto en cuatro dimensiones». No cubre giros por la izquierda, mezclas con otros giros ni un equilibrio muy lejano.
+
+**2. Con un tercio de vuelta sí se enciende algo, pero lo que no toca.**
+
+De las 193 cuerdas con tres familias y sin caídas:
+
+| qué se enciende | cuerdas |
+|---|---:|
+| rompe el color | 110 |
+| rompe el electromagnetismo | 74 |
+| solo campos neutros | 7 |
+| nada (M22 y M23) | 2 |
+| **deja justo color y electromagnetismo** | **0** |
+
+- **El tamaño tampoco sale.** El campo mayor de cada cuerda vale entre 0,03 y 2,2 veces la escala de la cuerda. Haría falta 10⁻¹⁵.
+- **Higgs ligero.** De 2834 dobletes, el de masa² más pequeña tiene 0,01 y el típico, 29 (*corregido en la decimocuarta entrada; decíamos 2818 y 0,03*). El medido pide 10⁻²⁷. Si todo está fijado no queda nada que ajustar: haría falta una cancelación exacta, y no conocemos ninguna. *Argumento físico.*
+- **M22 y M23.** Toda su materia de más se queda sin masa, también la que tenía pareja de carga opuesta. Siguen en reserva.
+
+**Lo que enseña sobre el origen de las cuatro dimensiones.** Un criterio que exija que nada se mueva elige mundos donde nada pesa. Tiene que dejar que algo cargado se encienda y se frene.
+
+**3. Masas y fuerzas: el número no queda fijo (R9500 a R9510).**
+
+S es la suma de los logaritmos de las masas pesadas que necesitan las fuerzas. Si un equilibrio la fijara, saldría la fuerza fuerte.
+
+- **Corregimos una cuenta.** Los mejores puntos tenían 6, 8 y 7 direcciones libres, no 2, 5 y 7. La simetría oculta hace que algunas ecuaciones se repitan.
+- **Hay un punto mejor.** En 1968DD53FF16, un conjunto de 36 campos deja una sola dirección libre. Está resuelto con los términos de tres y cuatro campos calculados y el resto sorteado. **S cambia entre 3,0 y 3,6 a lo largo de ella.** *Numérico.*
+- **Los aislados no aparecen.** Nueve conjuntos lo parecían al contar, y en ninguno hay solución encontrada. No es una demostración.
+- **Hay un segundo obstáculo.** Los coeficientes de 5 a 9 campos no están calculados y mueven S entre 3 y 17 unidades. Ni un punto aislado daría hoy un número.
+- **Decisión.** La vía de los puntos aislados pasa a reserva mientras no se calculen esos coeficientes. **No damos ningún valor.**
+
+**4. Ocho dimensiones con materia de más: revisión de Astra (R9640 a R9644).**
+
+- **Se sostiene, con su hipótesis.** Astra obtuvo que, a nivel dos, el número común de familias debe ser múltiplo de 139, y que tres o más cuestan 178 componentes. Otro programa da lo mismo. Hace falta que no haya cargas fraccionarias atadas por una fuerza oculta.
+- **Sin esa hipótesis cae.** Con una fuerza oculta sencilla cabe **una** familia, y el mínimo baja a 116. Son condiciones necesarias; no hay ninguna cuerda construida.
+- **Astra ya ha respondido (R2434 a R2436).** Dos de esos contenidos pasan también un control modular conjunto. Y si toda la materia ligera de una sola mano fuera neutra bajo la fuerza oculta, el número común sería cero.
+- **En cuatro dimensiones** una familia cabe sola, y cualquier número también: esta vía no da el tres.
+- **El límite −512/3** de la cola en ocho dimensiones se confirma con 14 cifras. *Numérico.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| 2, 5 y 7 direcciones libres (R9331) | 6, 8 y 7 (R9501) |
+| en M22 y M23 las parejas de carga opuesta podrían pesar | ningún fermión puede, sin nada encendido (R9585) |
+| 1968DD53FF16, 895B777C7EE3 y M5, abiertos por igual | solo el primero; los otros dos, en reserva para esta relación |
+
+**Elegidos contra reproducidos.** Media vuelta y tercio de vuelta: elegidos el giro, la red y el filtro de tres familias; reproducido, nada. Relación de masas: elegidos el contenido, la simetría y los 36 campos; reproducido, nada.
+
+**Cómo se sigue.** Sin supersimetría queda una puerta: ver sobre papel si una simetría puede dar masa exactamente cero a un doblete de Higgs mientras todo lo demás sube. En las relaciones, cambiar la pregunta: buscar una combinación de la identidad que no contenga las masas pesadas. En marcha, sin conclusiones aquí: `origin-23`, `nosusy-quarter` y `m25-paper`.
+
+*Registro: 29 resultados (R9500 a R9510, R9580 a R9592 y R9640 a R9644). R9331 queda sustituido por R9501; notas en otros siete. Detalle técnico: secciones 352 a 354 de `notes/e6-transposition-331.md`.*
+
+## 28 de diciembre de 2026 (undécima entrada) · Frente B: la estabilidad no obliga a tres familias, y aparecen dos cuerdas estables con las fuerzas del Modelo Estándar, sin materia que pese
+
+**La idea.** Esperábamos que una sola exigencia, que la cuerda se sujete sola, diera a la vez las cuatro dimensiones y las tres familias. **No es así: hemos construido un contraejemplo con cuatro familias.** El tres lo ponemos nosotros al elegir el giro. La segunda noticia es buena a medias: hay dos cuerdas sin supersimetría con las fuerzas del Modelo Estándar, tres familias y ningún campo que caiga, pero les faltan masas. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor por informe y sin revisión externa. «Estable» quiere decir aquí a un lazo, la primera corrección cuántica, y dejando aparte el dilatón, el campo que fija la intensidad de todo y que sigue suelto.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| origen del tres | cuatro dimensiones, sin taquión, materia distinta de antimateria, todo sujeto a un lazo | ni el tercio de vuelta ni las tres copias | **encontrado:** media vuelta, cuatro familias |
+| cuerdas sin supersimetría | tercio de vuelta por la derecha, una red, ruptura solo con cargas | ninguna tiene a la vez contenido completo y estabilidad | una que lo tenga: lista completa, no la hay |
+| tres copias de los planos | supersimetría, el mismo giro, izquierda quieta | charm igual a top si todo sale de los planos | otra forma de acoplo: solo hay una |
+
+**1. El tres no sale de la estabilidad (R9520 a R9533).**
+
+- **El contraejemplo.** Damos media vuelta a los tres planos internos en vez de un tercio. Sale una cuerda sin taquión, que distingue materia de antimateria, sin ningún campo neutro salvo el dilatón y con sus 240 campos cargados hacia arriba. Tiene **cuatro** familias de SU(5), el grupo mayor en el que cabe una familia del Modelo Estándar. *Calculado con código.*
+- **No es rara ni es la norma.** En una muestra de 185 cuerdas así, 22 aguantan y 163 caen.
+- **Qué significa para el objetivo.** Tres planos girados igual dan tres copias, o cuatro si es media vuelta. Elegir el tercio es elegir el tres. *Demostrado para la materia sin girar.* En las cuerdas 1005 y 1114 toda la materia viene en tres copias por eso, y una copia no es una familia del Modelo Estándar.
+- **La selección de cuatro dimensiones no cambia (R9434).** Es condicional, no una ley, y gana un ejemplo. La cota de ocho dimensiones ha pasado una revisión nuestra; sigue siendo un certificado numérico.
+- **No es un candidato.** Un estudio posterior, sin integrar todavía, encuentra que en esta clase nada puede encenderse y ningún fermión puede ganar masa. Vale como ejemplo de «todo sujeto en cuatro dimensiones».
+- **Queda abierto.** La misma media vuelta en otro punto da tres familias, pero ahí solo tenemos el contenido, no las masas de 380 campos. En seis dimensiones hay unas 34 candidatas con masas sin calcular.
+
+**2. Primero estable, después lo demás (R9480 a R9493).**
+
+- **Por qué unas caen y otras no.** Cada grupo de fuerza tiene un saldo: el doble de su número característico menos el del grupo que lo contiene. Para SU(6) dentro de E₆ es 2·6 − 12 = 0, y todo lo demás resta: **cae siempre** si algo puede encenderse en él. Para SO(10) es 2·8 − 12 = +4 y puede subir. *Los signos, demostrados; los tamaños, ajustados.*
+- **El recuento.** De 14 939 cuerdas con las fuerzas del Modelo Estándar, 950 no caen por ninguna dirección plana de hasta tres clases de campos. Con contenido completo, **ninguna**. *Lista completa de una red, no una prueba general.*
+- **Por qué chocan.** Dar masas exige direcciones por las que encender campos, y cada una puede ir hacia abajo. Las 211 cuerdas con cargas enteras y masas permitidas tienen de media 5,9 grupos que pueden encenderse, y el 58 % cae. En la lista entera son 3,7 y el 48 %. *Explicación estadística, no demostración.*
+- **Las 211 con cargas enteras caen todas.** Antes era una estimación (R9212, sustituido por R9490).
+
+| | M22 = (3, 23, 23, 3, 3) | M23 = (23, 23, 23, 3, 18) |
+|---|---|---|
+| fuerzas del Modelo Estándar y tres familias netas | sí | sí |
+| campos que podrían caer | 120, todos suben | 90, todos suben |
+| campos encendidos | ninguno | ninguno |
+| masa para los quarks de abajo | **prohibida** | **prohibida** |
+| fuerzas de tipo eléctrico de más | 7 | 8 |
+| materia de más sin masa | más de 200 estados | más de 200 estados |
+
+No hay nada elegido a mano en ellas, y tampoco reproducen ningún número medido. Un estudio posterior, sin integrar todavía, encuentra que toda la materia de más se queda sin masa, porque nada se enciende. **Por eso van al mapa en reserva, como laboratorios.**
+
+**3. Tres copias de los planos: queda una cuerda (R9540 a R9556).**
+
+- **M20 y M21 caen.** Con el quark doble, el quark up y el Higgs salidos de los planos, charm y top pesan igual se encienda lo que se encienda. *Demostrado a primer orden.* Las fuerzas tampoco se juntan. La cuerda a 23 falla por lo mismo, y a 17 se aparta por las fuerzas.
+- **Una regla general.** Si los quarks de arriba y de abajo toman su masa del término más sencillo, la mezcla V_cb sale 0,0002. Se mide 0,04.
+- **La única que pasa las cuentas** es A₅⁴D₄ c 45, que llamamos **M25**. Son cuentas de cargas, no un éxito: en los equilibrios mirados sale un solo Higgs con el charm como el top, o un top separado con dos o tres Higgs. *Numérico, no demostrado.* ***Corregido (decimotercera entrada):** el dilema es falso; hay equilibrios con un solo Higgs y el top separado.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| la misma condición podría dar las cuatro dimensiones y el tres | el tres se impone al elegir el giro (R9531) |
+| M20 y M21, candidatos como esqueletos | descartados como nuestro mundo |
+| «23 pasan la prueba de los quarks» (informe asym-planes-2) | 25 de 129; las dos cuentas a la vez, igual que antes, solo c 45 |
+| «ningún espectro con media vuelta tiene campos neutros» (informe origin-22) | cierto en los 185 que distinguen materia de antimateria; los otros 21 sí tienen |
+
+**Un fallo de programa, encontrado por Astra (R2424).** Una función nuestra de ocho dimensiones perdía cifras cuando un cociente era muy pequeño. Está corregida y con prueba. Repetidas seis masas con la versión nueva y con más términos de la serie: ningún signo cambia y ninguna se mueve más de 0,1. Del campo que cae junto a SU(3)⁹ solo damos el signo: la cifra sigue abierta, y Astra la sitúa por ahora cerca de −138.
+
+**Elegidos contra reproducidos.** Media vuelta: elegidos el giro y la red; reproducido, nada. M22 y M23: tres familias como filtro; reproducido, nada. M25: la cuerda y qué campos se encienden; charm y top fallan.
+
+**Cómo se sigue.** Calcular las masas que faltan en la media vuelta con tres familias y en seis dimensiones, porque lo segundo puede debilitar la selección de cuatro. Y decidir sobre papel si en M25 «un solo Higgs» y «top separado» se excluyen siempre. En marcha, sin conclusiones aquí: `origin-23` y `relations-10`.
+
+*Registro: 45 resultados (R9480 a R9493, R9520 a R9533 y R9540 a R9556). R9212 queda sustituido por R9490; notas en otros veinte. Detalle técnico: secciones 349 a 351 de `notes/e6-transposition-331.md`.*
+
+## 28 de diciembre de 2026 (décima entrada) · Frente B: ocho dimensiones ya caen por una cota, y las tres copias de los quarks admiten el Modelo Estándar, con el charm tan pesado como el top
+
+**La idea.** Dos avances y dos cierres. **La media vuelta de ocho dimensiones cae en todos sus puntos por una cota calculada, ya no porque no hayamos encontrado uno mejor.** Y las tres copias de un quark doble en los tres planos internos caben con el color, la fuerza débil y la hipercarga por separado: hay dos esqueletos limpios, y los dos dan un charm igual al top. En lo demás, las siete cuerdas sin supersimetría que parecían prometer se caen, y seguimos sin poder predecir la fuerza fuerte. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor por informe y sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| ocho dimensiones | media vuelta sin girar la izquierda, sin taquión, materia distinta de antimateria, un lazo | siempre hay un campo que cae | un punto donde no caiga ninguno: la cota los cubre todos |
+| tres copias | cuerda con supersimetría, giro de un tercio solo por la derecha, color y fuerza débil simples | los quarks dobles de los planos son exactamente tres | otro reparto con otra cuenta: lista completa, no lo hay |
+| siete cuerdas sin supersimetría | giro de un tercio por la derecha, ruptura solo con cargas, tres familias | las siete caen, y lo decide el tipo de ruptura | una con todas las pendientes positivas: miradas las siete |
+| fijar J | equilibrio con D = 0 y F = 0 | qué condición exacta hace falta | un punto aislado con todas las masas: buscado, sin éxito |
+
+**1. Ocho dimensiones: de una búsqueda a una cota (R9420 a R9434).**
+
+- **Antes**, el mejor punto hallado sumaba −863 y no sabíamos si había otro mejor. **Ahora** se usan solo las condiciones de consistencia de la cuerda, que valen en todos los puntos a la vez. Con ellas, siempre hay un campo con masa² de **−6,9 o menos** en una clase y de **−8,2 o menos** en la otra. *Certificado numérico; no es una demostración formal.*
+- **Qué no cubre.** Las medias vueltas compensadas por el lado izquierdo, de órdenes 8 a 24: siguen abiertas y son la mejor vía para tumbar la selección. Tampoco las que no distinguen materia de antimateria, que no compiten.
+- **Los cuartos y sextos raros siguen abiertos.** Construimos 20 clases de cuartos y 9 de sextos, y todas tienen taquión. *No es una lista completa.*
+- **Una esperanza que se cae.** Hay una fórmula para la suma de las masas² en cualquier dimensión. Pensábamos que su signo podría elegir cuatro. No lo tiene fijo: con un círculo grande sale positiva en cualquier dimensión.
+- **Una razón a favor de tres planos.** En los sectores girados, tres es el primer número de planos con el que un giro que no sea media vuelta quita él solo todos los taquiones. *Demostrado, y es suficiente, no necesario.*
+
+La selección de cuatro dimensiones sale reforzada (R9434 sustituye a R9395) y **sigue siendo condicional, no una ley**. Lo más débil es suponer que basta la primera corrección cuántica.
+
+**2. Tres copias con las fuerzas del Modelo Estándar (R9440 a R9452).**
+
+En la entrada anterior, el único ejemplo tenía el color encerrado en un grupo mayor. **No lo obligaban las copias, sino la red elegida.** En las redes con piezas de tipo A (las de SU(5), SU(6)…) color y fuerza débil salen separados, y los quarks dobles de los planos son siempre tres. *Lista completa.*
+
+Hay 276 cuerdas de esta clase. Las dos mejores, con nombre nuevo:
+
+| | M20 (A₅⁴D₄ b, número 14) | M21 (A₅⁴D₄ a, número 16) |
+|---|---|---|
+| peso de la hipercarga, k_Y | 8/3 | **5/3**, el habitual |
+| tres familias exactas | sí | sí |
+| grupo que queda | **el del Modelo Estándar**, un SU(2)³ oculto y la paridad de materia | lo mismo con un U(1) de más y otro grupo oculto |
+| masa para todas las parejas de más | permitida | permitida |
+| vías rápidas del protón | prohibidas a todo orden | prohibidas a todo orden |
+| vías lentas del protón | permitidas desde 6 campos | permitidas desde 5 campos |
+| charm y top | **iguales** | **iguales** |
+| Higgs ligero | sin proteger | sin proteger |
+
+- **Por qué fallan las masas.** Quark doble, quark up y Higgs son los tres copias de los planos. Entonces la tabla de masas tiene por fuerza los valores 0, m y m. *Demostrado, a primer orden.* El charm medido pesa 0,0036 veces el top. Lo habíamos reservado antes de mirar, y falla.
+- **No son vacíos.** Resuelven D = 0, una de las dos condiciones de equilibrio. F = 0 no está resuelto y no hay ningún coeficiente calculado. «Permitido» no es un valor.
+- **Comprobado al integrar.** D = 0 se cumple también con todas las direcciones de las fuerzas ocultas, no solo con las que conmutan. En M21 basta con 31 de los 35 campos y se conservan las mismas masas. La paridad es exacta a todo orden, por ser parte de una fuerza, y no tiene anomalía con el color ni con la fuerza débil.
+- **Las fuerzas.** En M21, con 5/3, no se juntan a la escala de la cuerda con acoplo débil. En M20 no están calculadas las correcciones.
+- **La tensión.** Entre las 16 cuerdas con paridad y todas las masas, las de k_Y bajo tienen siempre ese top. Las que lo evitan tienen k_Y de 11/3 o más. *Observado, no demostrado: la búsqueda tenía límite de tiempo.*
+
+Es la misma causa que en las cuerdas 1005 y 1114, un tercio de vuelta solo por la derecha, pero no la misma cuerda: allí no caben estos quarks.
+
+**3. Siete cuerdas sin supersimetría: caben, y luego se caen (R9340 a R9350, R9460 a R9470).**
+
+Es una sola historia en tres pasos.
+
+- **Se abre la puerta.** En la octava entrada ninguna cuerda pasaba todos los filtros. La culpa era de pedir carga entera a cada partícula. Si las cargas fraccionarias van siempre atadas a una fuerza oculta, como los quarks al color, **pasan siete**.
+- **«Las fuerzas se juntan» no es un acierto.** Se consigue eligiendo de 20 a 65 masas para cumplir 2 condiciones. No reproduce ningún número. Solo informa al revés: otras cuerdas ni así lo logran.
+- **Se caen las siete.** Cada una tiene una dirección plana a primer orden por la que la energía cuántica baja. En seis la pendiente es exacta. La séptima rompe el color. Seguimos la bajada en 12 casos, seis por cada tipo de ruptura, y los 12 acaban en un taquión. *Numérico: 12 de 12 no demuestra que no haya un mínimo en otro sitio.*
+- **Quién decide.** No el contenido de partículas, sino el tipo de ruptura de la supersimetría. De nueve tipos posibles solo dos se libran de esta caída, y las siete no usan ninguno de los dos.
+
+**4. Predecir la fuerza fuerte: la condición exacta (R9320 a R9331).**
+
+J es el producto de masas pesadas del que depende α₃. Ya sabemos cuándo quedaría fijo y calculable: el equilibrio tiene que tender a un punto aislado, sin ninguna combinación neutra de campos encendida y con masa para todas las parejas de J.
+
+- **Tres contenidos cumplen la mitad:** 1968DD53FF16, 895B777C7EE3 y M5, contando cargas. Les quedan 2, 5 y 7 direcciones libres en los mejores puntos hallados, suponiendo coeficientes independientes. *(Corregido en la duodécima entrada: son 6, 8 y 7.)* **No damos ningún valor de α₃.**
+- **Cuatro equilibrios guardados se descartan:** los de F73D172E8E3C, 0F40EF42D72E, 3F54F075AE7B y 36ABA3070535. Contando a la vez clase y carga, tienen partículas de más sin masa posible.
+
+**Correcciones nuestras.**
+
+| decíamos | es |
+|---|---|
+| las masas de 36ABA3070535 podrían caber (R9126) | no caben: faltan dos parejas de leptones dobles y dos de electrones |
+| en F73D172E8E3C y 0F40EF42D72E «caben» (informe relations-7) | no caben |
+| un punto aislado nunca deja calcular J (R9285) | vale si hay combinaciones neutras encendidas; sin ellas, podría |
+| el cero de las cuerdas sin supersimetría (R9209) | vale con cargas enteras para todo |
+
+**5. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| M20 y M21 | la cuerda, tres familias, qué campos se encienden | cargas de tipo SO(10) en M21; charm y top fallan |
+| siete cuerdas | tres familias y de 20 a 65 masas | ninguno |
+| J | la materia ligera | ninguno |
+
+**Cómo se sigue.** En las cuerdas A₅⁴D₄ a 23 y a 17 (k_Y = 11/3), el quark up y el Higgs salen de otro sitio: ver si el charm baja. En marcha, sin conclusiones aquí: `origin-22` (si la propia estabilidad obliga al tercio de vuelta), `nosusy-htypes` (los dos tipos de ruptura que se libran) y `relations-10` (los acoplos de los tres contenidos).
+
+*Registro: 62 resultados (R9320 a R9331, R9340 a R9350, R9420 a R9434, R9440 a R9452 y R9460 a R9470). R9395 queda sustituido por R9434; notas en otros once. Detalle técnico: secciones 345 a 348 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (novena entrada) · Frente B: ocho dimensiones sí caen, y tres quarks iguales no caben con un Higgs protegido y las masas medidas
 
 **La idea.** Dos preguntas. ¿Por qué cuatro dimensiones y no ocho? ¿Y vienen las tres familias de los tres planos internos? **A la primera: en ocho dimensiones cada tipo de cuerda que hemos podido completar falla, y en cuatro hay dos cuerdas que aguantan. Es más prueba que antes, y sigue siendo una selección con condiciones, no una ley. A la segunda: con seis hipótesis juntas, no; está demostrado cuáles son.** **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -60,7 +385,7 @@ La idea era bonita: tres planos internos, tres quarks. Es una sola historia en c
 | 5 | un solo par de Higgs | dos pares: abierto en papel, sin ejemplo, y pide otra simetría para el protón |
 | 6 | ninguna partícula aislada de carga fraccionaria | abierto en papel, sin ejemplo |
 
-- **Dos copias y una suelta encaja con las masas y pierde el «por qué tres».** Una familia completa cancela sus anomalías sola, así que la cuenta sale igual con dos, tres o cinco. *Demostrado.*
+- **Dos copias y una suelta encaja con las masas y pierde el «por qué tres».** Una familia completa cancela sus anomalías sola, así que la cuenta sale igual con dos, tres o cinco. *Demostrado.* ***Precisado (28 de diciembre, decimotercera entrada):** las dos y la suelta no son los tres planos; con el giro (¼, ¼, ½) la suelta sale siempre de la materia que crea el giro.*
 - **La salida con tres:** la simetría debe girar media vuelta los tres planos **solo por la derecha** (R9405). Es la primera condición que *obliga* a una cuerda asimétrica, con sus hipótesis delante. Hay un ejemplo parcial con tres quarks exactos, todos de los planos. **No es un modelo:** solo tiene color, dentro de un grupo mayor.
 
 **Copias en tres puntos de un plano.** Con ellas sí conviven tres familias y un Higgs protegido, y ya teníamos cuerdas así. Elegimos una antes de mirar: el charm sale tan pesado como el top, cuando se mide 0,0036 de su masa. En la segunda, el top sale demasiado ligero. No hemos mirado las demás.

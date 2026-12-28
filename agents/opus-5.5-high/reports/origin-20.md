@@ -1,5 +1,7 @@
 # ORIGIN 20: en D = 8 la media vuelta siempre cae, viole C o no
 
+> **Nota (integración 42, 28 de diciembre de 2026).** La media vuelta que viola C descansa ya en una cota y no en la búsqueda de R9386 ([origin-21.md](origin-21.md), R9423, R9424). R9395 queda sustituido por R9434.
+
 > **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9380 a R9395. **R9386 entra como lo que es: el máximo de una búsqueda, no una cota.** Visto al integrar: la cuerda A ya está en ese valor. Sus 32 masas suman −873, −839, −863 y −878 con cortes 5, 5,5, 6 y 6,5: el error del corte allí es de 20 a 40, más que el 2 % que se da abajo. Sigue lejos de cero. **«La media vuelta entera» quiere decir sin girar nada por la izquierda:** las compensadas de órdenes 8 a 24 (R9043) no están en este espacio y siguen abiertas. R9392 entra como deducido de R8380, no como literatura, porque aquí no hay referencia.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9380 a R9399, solo propuestas. Revisa y continúa [origin-19.md](origin-19.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.

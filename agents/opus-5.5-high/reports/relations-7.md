@@ -1,5 +1,7 @@
 # El 3 de las familias es el orden de una simetría, y cuándo puede un vacío fijar J por sí solo
 
+> **Nota (integración 42, 28 de diciembre de 2026).** **Corrección de la tabla de §3.3:** en F73D172E8E3C y 0F40EF42D72E las masas **no** caben. Contando clase y carga a la vez faltan 2 e en el primero, y 1 d y 1 L en el segundo. En 3F54F075AE7B faltan 3 d, 3 L y 1 e, y en 36ABA3070535 (§2, R9126), 2 L y 2 e ([relations-9.md](relations-9.md), R9327). Son esos vacíos guardados los que caen. R9130 no cambia.
+
 > **Nota (integración 40, 28 de diciembre de 2026).** **Corrección: el contenido 56 con {2d, e} no vale.** §3.4 aceptaba una masa «de W o de K» sin decir cuál y contaba la clase y la carga por separado. Contándolas a la vez quedan sin masa dos parejas d y dos de dobletes, y las tres d ligeras no están en la misma clase ([relations-8.md](relations-8.md), R9280, R9281). R9133 y R9134 quedan sustituidos. La cuenta 25 = 25 se mantiene (R9282), pero J no se puede calcular con control (R9284). F73D172E8E3C y 0F40EF42D72E usaron el mismo criterio y no están revisados: no citarlos como candidatos.
 
 > **Nota (integración 39, 28 de diciembre de 2026).** Registrado como R9120 a R9134. Repetida la prueba dirigida: pasa. **Las dos cuentas de la regla de ν, juntas:** con el grupo oculto roto se cumple en 3445 de 3445 caracteres (otros 128 no admiten D = 0); con parte del grupo oculto sin romper, 12 de 5201 conjuntos no cuadran, 4829 sí y 360 no admiten D = 0. Los 12 tienen una causa probable, valores muy pequeños tomados por cero, pero no se han repetido.

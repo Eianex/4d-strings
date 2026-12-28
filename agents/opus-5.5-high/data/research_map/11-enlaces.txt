@@ -323,3 +323,34 @@
 ~q2mas1|nfamilias|otra vía que no da tres
 ~q6hip|wmenos|usa su media vuelta de los tres planos
 ~o6407|o6nueve|de las cuerdas Z₃ × Z₃ que seguían vivas
+~g3conf|g3e6|la misma lista con otra regla para las cargas
+~g3siete|g3lab|la misma prueba: allí no cae nada
+~g3tipos|g3lab|la misma razón por la que aguantan
+~m21|hga|mismo fallo: top y charm iguales
+~a5origen|g3lab|el mismo giro, otra red
+~a5c36|q6hip|la media vuelta que pedía el teorema
+~d8mediamas|d4fija|puede tumbar la selección
+~jotros|xE62FC0|es uno de los dos
+~jcaidos|c56j|el mismo error de cuenta
+~d4mitad|g3lab|la misma prueba con otro giro
+~d4mitad|d8mitad|el mismo giro: con un plano cae, con tres puede aguantar
+~d4obliga|nfamilias|otra vía que no da tres
+~m22|g3tipos|usa la ruptura que no hace caer
+~m22|g3lab|la misma prueba, ahora con familias
+~m25|m20|el mismo dilema entre charm y Higgs
+~a5veb|m25|lo que la cuerda tendría que cumplir
+~d4mitadnos|m22|el mismo motivo: nada se enciende y nada pesa
+~fijoluz|g3freno|la salida que queda
+~d8extra|d8mitad|otra vía contra las ocho dimensiones
+~d8extra|g3conf|la misma idea: cargas fraccionarias atadas
+~d4cuartos|g3freno|los dos giros que dejan campos con freno
+~d4dosuno|q2mas1|otra versión de la misma idea
+~d4cuartos|d4mitadnos|allí falta el freno; aquí falla la energía de partida
+~jqdl|pesadas|la misma escala, por otro camino
+~jsin|fuerzaprot|las mismas desigualdades
+~lambdapos|qasim|la misma condición, con supersimetría
+~mezclas|qasim|falta saber si el equilibrio fija la mezcla
+~reglab|d4puntos|el corte de abajo acierta en los 51 casos claros
+~g3cero|fijoluz|la cancelación que pedía
+~iguales|sincomp|las mismas fuerzas, otra prueba
+~desierto|pesadas|la otra salida: compañeras pesadas

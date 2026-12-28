@@ -1,5 +1,7 @@
 # ORIGIN 22: en D = 4 la condición no obliga al giro de 1/3. La media vuelta también vale, y da cuatro copias
 
+> **Nota (integración 43, 28 de diciembre de 2026).** Registrado como R9520 a R9533. Repetidas las 4 pruebas dirigidas: pasan. **Corregido:** la tabla de la sección 3 decía que ningún espectro tiene escalares neutros; es cierto en los 185 quirales, y los otros 21 sí los tienen. **Visto al integrar:** en la cuerda de cuatro familias todos los escalares están en el sector de h, y h³ = h no es la identidad; por la regla de R9060 no hay acoplos de tres campos. La lista de D = 6 no está guardada: se rehace con `origin22_six.py`. **Integración 44:** en esta clase nada puede encenderse y ningún fermión puede ganar masa (R9583, R9584). Queda como ejemplo de «todo fijado», no como candidato. **Integración 45:** el giro (¼,¼,½) ya está construido (`nosusy-quarter`, R9603 a R9611): dos copias sin girar, y ninguna cuerda viva. **Integración 46:** las masas que faltaban están calculadas (`origin-23`): la cuerda de tres familias **cae** (R9566) y ninguna de las 34 de D = 6 queda fijada (R9568). R9532 decía «solo el dilatón neutro»: es falso en 10 de las 34 (R9569). Los desplazamientos guardados están redondeados: usar `exact` de `origin23_torus.py`.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9520 a R9539, solo propuestas. Revisa y continúa [origin-21.md](origin-21.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Respuesta corta.** La hipótesis del encargo **cae**. Construí cuerdas de D = 4 con otro giro derecho, la **media vuelta de los tres planos**, que cumplen todo lo pedido: sin taquión, violan C, ningún escalar neutro salvo el dilatón, y todos los escalares cargados con masa² **positiva** a un lazo. La mejor tiene **exactamente cuatro familias de SU(5)**. Así que «tres» **no se deduce**: viene de elegir el giro de 1/3. Y ni siquiera va atado a él: con la misma media vuelta en otro punto derecho sale una cuerda con **tres** familias netas de SU(5), aunque de esa solo tengo el espectro. La selección de D = 4 no cambia. Gana ejemplos y no pierde ninguno.
@@ -106,7 +108,7 @@ Tres o más copias iguales exigen el **mismo** ángulo en los tres planos. Enton
 |---|---|
 | espectros sin taquión | 206 |
 | con materia quiral | 185 |
-| con escalares neutros | 0 |
+| con escalares neutros | 0 de los 185 quirales; los otros 21 los tienen (corregido en la integración 43) |
 | con todo neto múltiplo de 4 | 185 de 185 |
 | con **todas** las masas² positivas | **22** |
 | con algún escalar que cae | 163 (en tres de ellos por poco: −0,3) |

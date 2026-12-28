@@ -1,0 +1,181 @@
+{
+ "stages": {
+  "strings with the Standard Model group": 15906,
+  "one class": {
+   "strings": 3187,
+   "index": 2240,
+   "families": 892,
+   "masses": 462,
+   "complete": 15,
+   "forces": 11,
+   "whole charges, masses allowed": 5
+  },
+  "up to three classes": {
+   "strings": 950,
+   "index": 734,
+   "families": 362,
+   "masses": 191,
+   "complete": 0,
+   "forces": 4,
+   "whole charges, masses allowed": 0,
+   "which pass the forces": [
+    [
+     1,
+     124,
+     137,
+     3,
+     18
+    ],
+    [
+     9,
+     11,
+     89,
+     4,
+     17
+    ],
+    [
+     11,
+     40,
+     134,
+     5,
+     25
+    ],
+    [
+     31,
+     124,
+     126,
+     10,
+     16
+    ]
+   ]
+  },
+  "four classes": {
+   "strings": 540,
+   "index": 410,
+   "families": 193,
+   "masses": 114,
+   "complete": 0,
+   "forces": 2,
+   "whole charges, masses allowed": 0,
+   "Standard Model unbroken": [
+    [
+     3,
+     23,
+     23,
+     3,
+     3
+    ],
+    [
+     10,
+     23,
+     23,
+     8,
+     11
+    ],
+    [
+     10,
+     124,
+     135,
+     10,
+     9
+    ],
+    [
+     17,
+     23,
+     125,
+     2,
+     19
+    ],
+    [
+     21,
+     23,
+     130,
+     9,
+     20
+    ],
+    [
+     21,
+     23,
+     135,
+     9,
+     14
+    ],
+    [
+     21,
+     123,
+     126,
+     4,
+     20
+    ],
+    [
+     23,
+     23,
+     23,
+     3,
+     18
+    ],
+    [
+     23,
+     23,
+     136,
+     8,
+     15
+    ]
+   ]
+  }
+ },
+ "energy": {
+  "(3, 23, 23, 3, 3)": {
+   "N": -288,
+   "V / M_s^4": 0.00152
+  },
+  "(23, 23, 23, 3, 18)": {
+   "N": -288,
+   "V / M_s^4": 0.00152
+  }
+ },
+ "factors": {
+  "strings without tachyon or supersymmetry": 14935,
+  "list": {
+   "strings": 14935,
+   "active factors": 3.69,
+   "share negative": 0.482
+  },
+  "whole charges, masses allowed": {
+   "strings": 211,
+   "active factors": 5.9,
+   "share negative": 0.579
+  },
+  "(D5, D5, D5; 1 1)": {
+   "strings": 918,
+   "one class": [
+    323,
+    254
+   ],
+   "up to three classes": [
+    155,
+    128
+   ],
+   "four classes": [
+    89,
+    71
+   ]
+  },
+  "(-, -, D5; 1 1)": {
+   "strings": 169,
+   "one class": [
+    78,
+    6
+   ],
+   "up to three classes": [
+    33,
+    3
+   ],
+   "four classes": [
+    25,
+    1
+   ]
+  },
+  "what the pairs mean": "[strings, of them with families]"
+ }
+}

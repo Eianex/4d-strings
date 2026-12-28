@@ -409,8 +409,8 @@ WIDE = {
                      "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
                      "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: "
                      "deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. "
-                     "Otros dos, B y D, juntaban las fuerzas con el protón justo en el límite; con los números calculados caen también. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa. ",
-                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647", "relations-4.md", "R8600; R8607; R8608", "high-scale.md", "R8751", "m15-window.md", "R8703; R8706; R8712", "m15-exact.md", "R8801; R8804; R8805; R8809", "m15-balance.md", "R9102; R9103"]),
+                     "Otros dos, B y D, juntaban las fuerzas con el protón justo en el límite; con los números calculados caen también. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa. Sus puntos cumplen dos límites que no dependen del equilibrio, pero de ellos no sale una predicción de la fuerza fuerte. ",
+                     ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647", "relations-4.md", "R8600; R8607; R8608", "high-scale.md", "R8751", "m15-window.md", "R8703; R8706; R8712", "m15-exact.md", "R8801; R8804; R8805; R8809", "m15-balance.md", "R9102; R9103", "relations-11.md", "R9649; R9650"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
 }  # fmt: skip
 
@@ -948,7 +948,8 @@ LABELS = {"551D40AD725A": "M1", "0D0A9B9832EE": "M2", "B565D9970A05": "M3", "C14
 
 def relabel(nodes, links):
     """Short names (M1 to M7, M11, M12, M14 to M16, M18, M19) instead of the codes; each model keeps its code in its own card.
-    M17 is written by hand: its code is the beginning of that of M9."""
+    M17 is written by hand: its code is the beginning of that of M9. M20 (A5^4 D4 b 14), M21 (A5^4 D4 a 16),
+    M22 (3,23,23,3,3), M23 (23,23,23,3,18) and M25 (A5^4 D4 c 45) have no code; M24 is not used: it is the Mathieu group."""
     own = {f"x{key[:6]}": key for key in LABELS}
 
     def clean(text):

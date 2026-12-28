@@ -683,3 +683,53 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 03c555e6 incorporado. High a00b3f9f, B 2a0dad5c y Dot d965ba89 sin cambios. Prioricé la corrección provisional de origin-19 ede8990b sobre la continuación de R2420.
 - R2421–22. Derivada isotrópica por capas y cuadratura propia con núcleo compartido. Dos tests dirigidos, Ruff limpio y 3005 entradas sin errores. El signo negativo aguanta en tres mallas. La cuarta falla en blocks y queda excluida.
 - Siguiente paso: extraer el término constante horizontal del núcleo derivado en altura grande. Contrastar si y v(y) tiende a constante antes de usar una cola proporcional a 1/y en vez de 1/y². Resolver la pérdida de precisión en el último nodo a altura 3,126.
+
+## 28 dic — undécima sesión, continuación del cálculo transversal (#130)
+
+- Incorporado dev 00c9529f con los mapas 41–42. High fb285897 integra R2421–22 y la cota para la media vuelta en D8, distinta del tercio aquí estudiado. B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 57c1c02e explora otra simetría en D4, aún en borrador.
+- R2423. Recuperada la malla fallida sin quitar controles. Banda adicional −6,08 a −6,10. Hasta altura cinco, −134,6. Tres pruebas dirigidas y Ruff. El ajuste de dos potencias sugiere −138 en total, sin certificar la cola.
+- Siguiente paso: aislar por imágenes los términos que crecen antes de la media horizontal en altura 6–7, repetir con precisión ampliada y obtener una mayoración unilateral de v por debajo de 670 junto a un control del error previo inferior a 0,59.
+
+## 28 dic — duodécima sesión, inversión en la cúspide (#130)
+
+- Dev 9f50113f sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 en borrador incluye cuatro familias en D4 con otra simetría. No inferir el número de familias a partir de la estabilidad.
+- R2424. Error relativo del cociente al invertir y truncamiento de capas en imágenes desplazadas. Control en 7,25 dentro de 0,01. Cuatro tests dirigidos, Ruff limpio y 3007 resultados sin errores. La precisión ampliada cubre solo la inversión.
+- Siguiente paso: expandir las tres imágenes horizontales juntas antes del corte de capas, aislar el término creciente y comprobar si se cancela exactamente por la suma de fases. Mantener el rechazo de la malla de orden 8 a altura 8.
+
+## 28 dic — decimotercera sesión, proyección de las imágenes (#130)
+
+- Dev 0eb1d6b4 incorporado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 sigue fuera de la integración revisada.
+- R2425–26. Dos cancelaciones locales exactas bajo el núcleo compartido. Cuatro comprobaciones de exponentes y fases con fracciones y un control numérico separado. No se pasa el límite bajo la integral.
+- Siguiente paso: en las imágenes laterales estudiar primero el lado que se aproxima a la franja central. Expandir en dos variables, W y q^(1/3)/W, y clasificar los monomios polares bajo la rotación opuesta de ambas. Después tratar el otro extremo y los denominadores singulares.
+
+## 28 dic — decimocuarta sesión, dos extremos y coeficiente dominante (#130)
+
+- Dev 509c8723 sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-23 en borrador contrasta las masas en D4 con otra construcción. No se repite ese trabajo.
+- R2427–30. Identidad de Jacobi que elimina el denominador cuadrático, dos cartas móviles, argumento de convergencia para la derivada proyectada y candidato −512/3. Seis tests dirigidos, registro de 3013 sin errores y control del núcleo en 22 inserciones.
+- Revisar la sección 3 antes de considerar establecido el resultado. Siguiente paso: dominar uniformemente los cocientes incrementales de la deformación, en particular las dos capas de suma uno junto a las colisiones. Calcular el coeficiente subdominante y acotar el resto. Sigue sin certificarse el signo de la masa.
+
+## 28 de diciembre · Índices de carga y alternativa en ocho dimensiones
+
+Astra 2f6c2b6d, dev 4110fd7d incorporado. Sin cambio en High fb285897,
+B 2a0dad5c y dot d965ba89. Revisé aparte nosusy-half c19ef031,
+nosusy-htypes 2cc3554e, asym-planes-2 f1a3237b y origin-23 a76fb502.
+Los avances provisionales de estabilidad de M22/M23 no garantizan Higgs
+ni masas down. No impongo a esos ejemplos la cuantización de R2431.
+Tareas #130, #605 y #606. R2431–33 abordan la laguna de exóticos de
+R8300. Tres pruebas dirigidas y nota astra-chiral-gap. Siguiente paso
+preciso: extender el testigo de nivel tres de 165 componentes a un índice
+de Jacobi con polo de vacío único y caracteres afines integrables,
+o exhibir una relación entre coeficientes que lo excluya. Conservar
+explícitos los estados ocultos y distinguir excluir el testigo de excluir
+el nivel.
+
+## 28 de diciembre · Extensión con cuatro factores ocultos
+
+#130 y #606. High 27534a33 (integración 43, origin-22, nosusy-htypes,
+asym-planes-2), mapa dev 98aa077a incorporado, B 2a0dad5c y dot d965ba89
+sin cambios. La revisión de trabajo 85be2203 reprodujo el cálculo visible
+y abrió la compensación oculta. R2434–36. Identidad de anomalía mixta
+para singletes, dos extensiones numéricas de coste 116 y testigo de 805
+con tres copias netas entre singletes ocultos. Cinco pruebas propias.
+Rango a lo sumo uno de cuatro en carga 3/2 con un doblete. Pendiente el rango a dos inserciones para los estados fraccionarios
+del testigo de 805. No suponer confinamiento en ocho dimensiones.

@@ -4873,3 +4873,315 @@ def test_r9260_r9411_stored_data_of_integration_41():
     for name in (*reports, "copies-masses"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 41" in text
+
+
+def test_r9320_r9470_stored_data_of_integration_42():
+    """Integration 42: bound for D = 8, plane copies, the seven strings fall, J at limit points."""
+    from pathlib import Path
+
+    d = _stored("origin21")
+    bounds = {k: v["corrected"] for k, v in d["bounds"].items()}
+    assert bounds["roots 3, points 5x2"] == -6.88 and bounds["roots 7, points 5x2"] == -8.201
+    assert max(bounds.values()) < -2.5  # R9423, R9424
+    quarter = [x for x in d["quarter"] if x["k"] <= 8]
+    clean = [x["clean_shifts"] for x in quarter if x["clean_shifts"]]
+    assert (len(quarter), len(clean), sum(clean)) == (20, 11, 462)  # R9430
+    assert not any(x["clean_g2_too"] for x in quarter)
+    assert len(d["sixth"]) == 9 and min(x["least"] for x in d["sixth"]) == 22  # R9431
+    # R9465, R9466, R9468: slopes and descents of the seven strings
+    slopes = _stored("nosusy_fall_slopes")
+    exact = [min(x["slope"] for x in s["one line"]) for s in slopes]
+    assert sorted(exact) == [-11.25] * 4 + [-0.52] * 2 + [41.48]
+    seventh = next(s for s in slopes if s["V"] == [15, 23, 123, 8, 11])
+    assert seventh["two lines"][0]["slope"] == -26.2
+    neutral = [s for s in slopes if any(x["neutral"] and x["slope"] < 0 for x in s["one line"])]
+    assert len(neutral) == 4  # R9467
+    falls = _stored("nosusy_fall_descents")
+    assert len(falls) == 12 and all(x["monotone"] and x["dV"] < 0 for x in falls)
+    assert {0.23, 0.354} == {f(x["distance"] for x in falls) for f in (min, max)}
+    # R9327: class and charge together
+    recheck = {r["key"]: r for r in _stored("relations9_recheck")["rows"]}
+    lost = [recheck[k]["partners with no mass at all"] for k in ("F73D172E8E3C", "0F40EF42D72E")]
+    assert lost == [2, 2] and recheck["FC476E787E1E"]["partners with no mass at all"] == 0
+    nine = {
+        r["key"]: r["partners with no mass at all"]
+        for r in _stored("relations9_recheck")["order 9 (R9126)"]
+    }
+    assert nine["36ABA3070535"] == {"L": 2, "e": 2}
+    free = {
+        k: v["best (missing, F excess, free)"]
+        for k, v in _stored("relations9_isolated").items()
+        if k != "note"
+    }
+    assert sorted(free.values()) == [[0, 0, 2], [0, 0, 5], [0, 0, 7]]  # R9331
+    # R9442, R9451 and D = 0 for every hidden generator (R9444, R9452)
+    planes = _stored("asym_planes")
+    assert sum(planes["strings per case"].values()) == 276
+    assert len({(x["case"], x["kind"]) for x in planes["matter parities"]}) == 16
+    for name, on, rank in (("M20", 38, 15), ("M21", 31, 12)):
+        m = _stored("asym_planes_hidden_d")[name]
+        assert m["on with D = 0 for every hidden generator"] == on and m["rank"] == rank
+        assert m["masses [states, partners, rank]"] == m["masses before"]
+        assert m["odd colour triplets"] % 2 == 0 == m["odd weak doublets"] % 2
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("nosusy_confine_test.py", "asym_planes_test.py")
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )  # fmt: skip
+    assert run.returncode == 0 and "13 passed" in run.stdout, run.stdout[-2000:]
+    # origin21_test.py, nosusy_fall_test.py and relations9_test.py: run by hand (30 seconds)
+    for name in ("origin-21", "asym-planes", "nosusy-confine", "nosusy-fall", "relations-9"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 42" in text
+
+
+def test_r9480_r9556_stored_data_of_integration_43():
+    """Integration 43: half turn with four families, two stable strings, plane copies at c 45."""
+    from pathlib import Path
+
+    # R9524 to R9527: the half turn at the point D6
+    half = _stored("origin22_half")["strings"]
+    chiral = [x for x in half if x["net"]]
+    rises = [x for x in chiral if x["masses"] and min(m[2] for m in x["masses"]) > 0]
+    assert (len(half), len(chiral), len(rises)) == (206, 185, 22)
+    assert all(x["neutral"] == [0, 0] for x in chiral)
+    assert all(x["neutral"] != [0, 0] for x in half if not x["net"])  # corrected in R9526
+    assert all(n % 4 == 0 for x in chiral for n, _ in x["copies"])
+    best = [x for x in rises if x["group"] == "A5+A5+A4+A4"]
+    best = max(best, key=lambda x: min(m[2] for m in x["masses"]))
+    assert {m[2] for m in best["masses"]} == {25.94, 101.92} and best["scalars"] == 240
+    # R9530: three families at the point A1^6, masses not computed
+    three = [x for x in _stored("origin22_points") if 3 in x["families"].get("SU(5)", [])]
+    assert [(x["lattice"], x["scalars"], "masses" in x) for x in three] == [
+        ("A11D7E6", 380, False)
+    ]
+    # R9486 to R9491: tallies made again while integrating
+    tally = _stored("nosusy_htypes_tally")
+    stages = tally["stages"]
+    names = ("one class", "up to three classes", "four classes")
+    assert [stages[k]["strings"] for k in names] == [3187, 950, 540]
+    assert [stages[k]["complete"] for k in names] == [15, 0, 0]  # R9489
+    assert [stages[k]["whole charges, masses allowed"] for k in names] == [5, 0, 0]  # R9490
+    unbroken = stages["four classes"]["Standard Model unbroken"]
+    assert len(unbroken) == 9 and stages["four classes"]["families"] == 193  # R9488
+    m22, m23 = [3, 23, 23, 3, 3], [23, 23, 23, 3, 18]
+    vacua = _stored("nosusy_htypes_vacua")["Standard Model unbroken, three families"]
+    vacua = {tuple(x["V"]): x for x in vacua}
+    for v, scalars in ((m22, 120), (m23, 90)):  # R9487
+        x = vacua[tuple(v)]
+        assert v in unbroken and x["on"] == 0 and x["scalars"] == scalars
+        assert x["lightest at the origin"] > 14
+        assert tally["energy"][str(tuple(v))] == {"N": -288, "V / M_s^4": 0.00152}
+    factors = tally["factors"]
+    # 14939 in R9486; the class program skips four of them, whose v lies in L*
+    assert factors["strings without tachyon or supersymmetry"] == 14935
+    # R9547, R9551, R9552, R9555, R9556
+    planes = _stored("asym_planes2")
+    assert planes["mixing"]["with u and d measured"]["largest"] < 2e-4
+    forces = planes["forces: exact hypercharges"]
+    assert len(forces) == 222 and sum(x[5] is not None for x in forces) == 42
+    both = planes["both tests"]["strings"]
+    quarks = [x for x in both if x["quarks, top with 1 vev"] or x["quarks, top with 3 vevs"]]
+    joined = [x for x in both if x["joined at 1/a"]]
+    assert (len(both), len(quarks), len(joined)) == (129, 25, 18)
+    assert {(x["case"], x["kind"]) for x in quarks if x["joined at 1/a"]} == {("A5^4D4 c", 45)}
+    massless = [sum(m is None for m in x["masses mu"]) for x in planes["clean vacua c 45"]]
+    assert sorted(massless) == [1] * 35 + [4]
+    point = planes["c 45, point Higgs"]
+    assert len(point) == 32
+    assert {sum(m is None for m in x["masses mu"]) for x in point} == {2, 3}
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("origin22_test.py", "nosusy_htypes_test.py", "asym_planes2_test.py")
+    names += ("origin19_test.py",)
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )  # fmt: skip
+    assert run.returncode == 0 and "26 passed" in run.stdout, run.stdout[-2000:]
+    for name in ("origin-22", "nosusy-htypes", "asym-planes-2", "origin-19"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 43" in text
+
+
+def test_r9500_r9644_stored_data_of_integration_44():
+    """Integration 44: nothing turns on in the half turn, free directions of J, D = 8."""
+    from pathlib import Path
+
+    # R9587, R9588: what turns on in the 193 order-3 strings
+    vacua = _stored("nosusy_half_order3_vacua")
+    kinds = Counter(x["kind"] for x in vacua)
+    assert kinds == {"colour broken": 110, "electromagnetism broken": 74, "SM intact": 9}
+    on = [x for x in vacua if x["on"]]
+    assert len(on) == 191 and min(x["phi/M_s"][1] for x in on) == 0.03
+    assert sum(x["kind"] == "SM intact" for x in on) == 7
+    assert min(x["phi/M_s"][0] for x in on) == 0.006 and max(x["phi/M_s"][1] for x in on) < 2.2
+    # R9589: Higgs doublets
+    rows = _stored("nosusy_half_doublets")
+    for keep, want in ((rows, (846, 2818, 768, 0.03)), ([x for x in rows if x["stable"]], None)):
+        m = [y for x in keep for y in x["doublets"]]
+        got = (len(keep), len(m), sum(y < 0 for y in m), min(abs(y) for y in m))
+        assert got == (want or (184, 656, 121, 0.14))
+    # R9591: the string at A1^6 with the Standard Model and three families
+    content = _stored("nosusy_half_content")
+    three = [x for x in content if x["net 3"]]
+    whole = [x["index"] for x in three if any(y["Y"] for y in x["net 3"])]
+    assert (len(content), len(three), whole) == (39, 8, [206 + 41])
+    masses = _stored("nosusy_half_sm_masses")
+    assert sum(x[3] for x in masses) == 264 and sum(x[3] for x in masses if x[0] < 0) == 176
+    # R9501, R9506, R9509: free directions with the identities, bound I(y)
+    count = _stored("relations10_chamber")
+    free = {}
+    for key, runs in count.items():
+        if key != "note":
+            name = next(k for k in runs[0] if k.startswith("relations-9 sets"))
+            free[key] = runs[0][name]
+    best = {k: min(x[3] for x in v) for k, v in free.items()}
+    assert best == {"1968DD53FF16": 6, "895B777C7EE3": 8, "E62FC0CF2572": 7}
+    assert min(x[-1] for v in free.values() for x in v) == 4
+    sets = _stored("relations10_counted_isolated")["sets"]
+    assert len(sets) == 9 and {x[0] for x in sets} == {0}
+    # R9510
+    change = "change of S for a factor e in every drawn coefficient"
+    point = [x[change] for x in _stored("relations10_point")["rows"]]
+    family = _stored("relations10_family")["rows"]
+    family = [x[change] for x in family if float(x["V in 70 digits"]) < 1e-50]
+    assert 3 < min(point) and max(point) < 16 and 8 <= round(min(family)) and max(family) < 17
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("nosusy_half_test.py", "review_astra_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "10 passed"),
+        (["relations10_test.py"], "passes; S on the walks 7.5 26.4"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("nosusy-half", "relations-10", "review-astra", "relations-9"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 44" in text
+
+
+def test_r9600_r9654_stored_data_of_integration_45():
+    """Integration 45: the quarter turn, relations without J, two vacua of M25."""
+    from pathlib import Path
+
+    # R9607, R9608, R9611: what falls at tree level
+    quarter = _stored("nosusy_quarter")
+    cubic = [x["cubic"] > 0 for x in quarter["frustrated"]]
+    assert (len(cubic), sum(cubic)) == (40, 25)
+    low = [x["least quartic"] for x in quarter["frustrated"] if not x["cubic"]]
+    assert len(low) == 15 and (round(min(low), 3), round(max(low), 3)) == (-0.141, -0.056)
+    assert len(quarter["oriented"]) == 4 and len(quarter["three Q"]) == 23
+    assert not any(x["cubic"] for x in quarter["oriented"])
+    # R9645, R9647: contents with a relation free of heavy masses
+    data = _stored("relations11")
+    free = data["lines"]["relation without heavy masses"]
+    assert (data["lines"]["contents"], len(free)) == (205, 8)
+    assert all(set(x["heavy"]) == {"d", "L"} for x in free)
+    # R9650, R9651: floor of the d pairs, ceiling of the superpartners
+    light = data["contents with a light Q"]
+    kinds = Counter(
+        "none" if not x.get("largest m_S") else "dLe" if set(x["heavy"]) <= set("dLe") else "more"
+        for x in light
+    )
+    assert kinds == {"dLe": 11, "more": 7, "none": 16}
+    assert all(x["largest m_S"] < 2e9 for x in light if set(x["heavy"]) <= set("dLe"))
+    assert min(x["heavy"]["d"] for x in light if x.get("largest m_S")) == 4
+    # equal masses for every heavy kind but d and L, with one light Q: k + l of the kinds adds to 0
+    weight = {"Q": 2, "u": -1, "e": -1, "8": 1, "W": 1}
+    fit = [x["key"] for x in light if sum(weight.get(k, 0) * n for k, n in x["heavy"].items()) == 0]
+    m18, m17, m1 = "774B35277CC6", "A2875013B181", "551D40AD725A"
+    others = [k for k in fit if light[[x["key"] for x in light].index(k)]["heavy"].get("e")]
+    assert set(others) == {"50", "BD376B8C326D", m18, m17, m1}
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("nosusy_quarter_test.py", "m25_paper_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "17 passed"),
+        (["relations11_test.py"], "ok"),
+        (["relations11_vector.py"], "free: 0.00 at 2e+12 GeV"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("nosusy-quarter", "relations-11", "m25-paper", "asym-planes-2", "origin-22"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 45" in text
+
+
+def test_r9560_r9710_stored_data_of_integration_46():
+    """Integration 46: count B, D = 6, scales of the top and the Higgs, no zero at one loop."""
+    from pathlib import Path
+
+    # R9563, R9564, R9567: the count B against the fall
+    rows = _stored("origin23_rule")
+    least = {}
+    for x in rows:
+        b = 16 + 2 * x[3] + x[4] / 2 - x[5] / 2
+        old = least.get(x[0], (99, 1e9))
+        least[x[0]] = (min(old[0], b), min(old[1], x[6]))
+    assert (len(rows), len(least)) == (1235, 185)
+    low = [m for b, m in least.values() if b <= -16]
+    high = [m for b, m in least.values() if b >= 24]
+    middle = [m for b, m in least.values() if -16 < b < 24]
+    assert (len(low), max(low) < 0, len(high), min(high) > 0) == (154, True, 16, True)
+    assert (sum(m > 0 for m in middle), sum(m < 0 for m in middle)) == (6, 9)
+    points = _stored("origin23_points").values()
+    assert Counter(r["T"] for r in points) == {1: 15, 2: 39}
+    assert max(r["lowest"] for r in points) < -8
+    three = [r for r in points if 3 in r["families"].get("SU(5)", [])]
+    assert len(three) == 1 and round(three[0]["lowest"], 1) == -65.3
+    # R9568, R9569: the pair "neutral" is (scalars, fermions)
+    six = Counter((r["susy"], *r["neutral"]) for r in _stored("origin23_six"))
+    assert six == {(False, 0, 0): 13, (False, 4, 0): 10, (True, 0, 4): 11}
+    # R9683 to R9686, R9688, R9690
+    data = _stored("relations12")
+    alone, desert = data["scales"]["P1 log10 of the scale in GeV, error"], data["scales"]["P2"]
+    names = ("lambda = (g2^2 + gY^2)/8", "y_t = g2", "lambda = 0", "g2 = g3")
+    scales = [alone[k][0] for k in names]
+    assert [round(x, 1) for x in scales] == [4.1, 8.1, 10.4, 16.5]
+    assert min(b - a for a, b in zip(scales, scales[1:], strict=False)) > 0.5
+    assert round(desert["sigmas"], 1) == -3.8 and round(desert["y_t/g2, y_t/g3"][0], 2) == 0.78
+    met = [x for x in data["scales"]["P3"] if x["meets"]]
+    ratios = [x["y_t/g2, y_t/g3"][0] for x in met]
+    assert len(met) == 6 and 0.08 < min(ratios) and max(ratios) < 0.2
+    assert min(x["c2"] for x in met) > 0
+    plain = data["without supersymmetry, 603 hypercharges"]
+    assert (plain["with Q u H without vevs"], plain["one kind of Q and u"]) == (467, 71)
+    assert len(plain["r=0"]) == 94
+    # R9705, R9707
+    zero = _stored("higgs_zero_summary")
+    assert (zero["origin"]["exact zeros"], zero["origin"]["doublets"]) == (0, 2834)
+    assert (zero["origin"]["negative doublets"], zero["vacua"]["solved exactly"]) == (770, 536)
+    whole = zero["vacua"]["doublets in vacua with the Standard Model unbroken"]
+    assert len(whole) == 15 and min(x[0] for x in whole) > 4.5
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("origin23_test.py", "relations12_test.py", "higgs_zero_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "16 passed"),
+        (["origin23_neutral.py"], "10 strings: susy False neutral scalars 4 neutral fermions 0"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("origin-23", "relations-12", "higgs-zero", "nosusy-half", "origin-22"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 46" in text

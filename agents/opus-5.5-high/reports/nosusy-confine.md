@@ -1,5 +1,7 @@
 # Con cargas fraccionarias confinadas sí quedan cuerdas sin supersimetría con familias, masas y fuerzas; falla el vacío
 
+> **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9340 a R9350. Repetidas las 6 pruebas dirigidas: pasan. **Leer junto con [nosusy-fall.md](nosusy-fall.md):** ninguna de las siete cuerdas es un vacío, y las cuatro que aquí solo están estimadas caen también (R9470). El último filtro se añadió después de correr. «Las fuerzas se juntan» usa de 20 a 65 masas libres contra dos condiciones (R9461).
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9340 a R9353, solo propuestas. Continúa [nosusy-e6.md](nosusy-e6.md). Un autor, un código, sin revisar.
 
 **Palabras.** Todas las cuerdas tienen D = 4, un giro de orden 3 solo en el lado derecho y ninguna supersimetría. H es un grupo oculto que confina, como el color: de él solo salen partículas neutras bajo H. Las *mitades* son los estados sin girar o girados por h, el elemento que rompe la supersimetría. k_Y es la normalización de la hipercarga (5/3 en SU(5)); sen²θ = 1/(1 + k_Y) a la escala de cuerda M_s. Λ_H es la energía a la que H confina.

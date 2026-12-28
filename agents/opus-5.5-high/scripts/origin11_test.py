@@ -13,6 +13,7 @@ from origin10_roads import commuting, four_cycles
 from origin11_cubic import cubics
 from origin11_ray_tachyon import run
 from origin11_susy import Susy
+from origin11_v8 import Z, constant
 
 
 def test_triangle_is_the_torus():
@@ -54,3 +55,9 @@ def test_eight_dimensions_do_not_feel_the_size():
                 n += 1
                 assert g["nb"] - g["nf"] == -1476 and {x["bf"] for x in oe.rational((a, c)).values()} == {-1476}
     assert n == 1
+
+
+def test_eight_dimensions_closed_formula():
+    t = 0.21 + 0.93j
+    assert abs(Z(t) / t.imag**3 - Z(-1 / t) / (-1 / t).imag ** 3) < 1e-8
+    assert abs(Z(t) - Z(t + 1)) < 1e-8 and abs(constant(3.5) + 1476) < 1e-3

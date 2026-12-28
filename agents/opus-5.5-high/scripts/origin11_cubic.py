@@ -55,6 +55,8 @@ def walk(kind, seed, seconds):
 
     from origin9_walk import KIND, start
 
+    f = 4 / 3
+    KIND.update({"6b": (2, [(f, 0), (0, f)]), "2b": (4, [tuple(f * (i == j) for i in range(4)) for j in range(4)])})
     rng, k = np.random.default_rng(seed), KIND[kind][0]
     b, sig, nl = start(kind, rng)
     t0, cur, best, n, free = time.time(), 1e9, 1e9, 0, []

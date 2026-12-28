@@ -28,7 +28,7 @@ def strings():
 
 @pytest.fixture(scope="module")
 def points():
-    return np.load(DATA / "nosusy_nine_points.npz")
+    return {k: np.array(v) @ [1, 1j] for k, v in json.loads((DATA / "nosusy_nine_points.json").read_text()).items()}
 
 
 def test_stored_points_reach_the_bound(strings, points):

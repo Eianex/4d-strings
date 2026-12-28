@@ -43,7 +43,7 @@ def draw(d, l, seed):
     vl, sl, wl = svd(np.einsum("ijk,ia,jb,k->ab", ten("Y", ("L", "e", "Hd"), (4, 7, 2)), ll, el, hd))
     o = {"up": su * mw.GST, "down": sd * mw.GST, "lepton": sl[:3] * mw.GST}
     ckm = abs(vu.conj().T @ vd)
-    o["CKM: cb, ub, td"], o["CKM: us"] = [ckm[1, 2], ckm[0, 2], ckm[2, 0]], ckm[0, 1]
+    o["CKM: cb, ub, td"], o["CKM: us"] = [ckm[1, 0], ckm[2, 0], ckm[0, 2]], ckm[2, 1]  # largest first
     # Y = v s w^+  : left fields q = v^*, right fields w
     qu, qd, ur, dr, le, er = vu.conj(), vd.conj(), wu, dl @ wd, ll @ vl.conj(), el @ wl
     inv = lambda a: np.array([[complex(x) for x in r] for r in (mp.inverse(mp.matrix(a.tolist()))).tolist()])  # noqa: E731

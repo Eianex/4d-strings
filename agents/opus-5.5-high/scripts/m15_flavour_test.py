@@ -8,7 +8,9 @@ import json
 import sys
 
 import m15_flavour as mf
+import m15_flavour_check as mc
 import m15_flavour_rules as mr
+import mpmath as mp
 import numpy as np
 
 
@@ -26,6 +28,10 @@ def main(_labels, terms, data):
         assert np.abs(d.q @ np.exp(2 * x) - d.d0).max() < 1e-5, p["name"]
         v = mf.value(d, x, p["demands"], slack=5)
         assert abs(v[0] - p["violation"]) < 0.02, (p["name"], v[0], p["violation"])
+        if "forces" in p["demands"] and "cb" in p["demands"]:                   # the size of V_cb against matrices with numbers of order one
+            with mp.workdps(60):
+                r = np.median([np.log(mc.draw(d, x, k)["CKM: cb, ub, td"][0]) for k in range(5)])
+            assert abs(r - np.log(p["values"]["CKM: cb, ub, td"][0])) < np.log(5), p["name"]
     print("ok")
 
 

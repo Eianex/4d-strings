@@ -381,25 +381,36 @@ class Program:
             qu1, qd1 = [share("up", 2, skip_r=(i,)) for i in range(3)], [share("down", 2, skip_r=(i,)) for i in range(3)]
             qu1v, qd1v = [share_val("up", 2, skip_r=i) for i in range(3)], [share_val("down", 2, skip_r=i) for i in range(3)]
         if "ckm" in on:
-            c3u, c3d = [], []                                                  # components of t_L and b_L: minors with one Yukawa in the row i
-            u3v, d3v = np.full(3, NO), np.full(3, NO)
+            u3v, d3v = np.full(3, NO), np.full(3, NO)                          # components of t_L and b_L: they need ONE column (pair of columns of the d with the heavy line) shared with the largest row
             Wu, lu, vu, _, _ = sec["up"]
             Wd, ld, vd, _, _ = sec["down"]
+            two = [(j, g) for j in range(4) for g in range(j + 1, 4)]
+            y3u, y3d = P["up"][1][1][0], P["down"][1][1][0]
+            mu = np.array([[max(vd[i, j] + vd[3, g], vd[i, g] + vd[3, j]) for j, g in two] for i in range(3)])
+            mx = [[p.new() for _ in two] for _ in range(3)]
             for i in range(3):
-                a, b = p.new(), p.new()
-                for j in range(3):
-                    for x in Wu[i][j] or ():
-                        self.le(plus((x, 1), (px("up", 1), -1), (ONE(a), -1)), 0.0)
-                u3v[i] = vu[i].max() - P["up"][1][1][0]
-                for j in range(4):
-                    for g in range(4):
-                        if g != j:
-                            for x in Wd[i][j] or ():
-                                for y in Wd[3][g] or ():
-                                    self.le(plus((x, 1), (y, 1), (px("down", 1), -1), (ONE(b), -1)), 0.0)
-                            d3v[i] = max(d3v[i], vd[i, j] + vd[3, g] - P["down"][1][1][0])
-                c3u.append(ONE(a))
-                c3d.append(ONE(b))
+                for k, (j, g) in enumerate(two):
+                    for q, w in ((j, g), (g, j)):
+                        for x in Wd[i][q] or ():
+                            for y in Wd[3][w] or ():
+                                self.le(plus((x, 1), (y, 1), (ONE(mx[i][k]), -1)), 0.0)
+            c3u, c3d = [ONE(p.new()) for _ in range(3)], [ONE(p.new()) for _ in range(3)]
+            tu, td = int(vu.max(1).argmax()), int(mu.max(1).argmax())          # largest rows: component one
+            for i in range(3):
+                for o in range(3):
+                    if o != tu:                                          # mixing with the largest row, first order
+                        continue
+                    for j in range(3):
+                        for x in Wu[i][j] or ():
+                            for y in Wu[o][j] or ():
+                                self.le(plus((x, 1), (y, 1), (px("up", 1), -2), (c3u[i], -1)), 0.0)
+                        u3v[i] = max(u3v[i], vu[i, j] + vu[o, j] - 2 * y3u)
+                for o in range(3):
+                    if o != td:                                          # mixing with the largest row, first order
+                        continue
+                    for k in range(len(two)):
+                        self.le(plus((ONE(mx[i][k]), 1), (ONE(mx[o][k]), 1), (px("down", 1), -2), (c3d[i], -1)), 0.0)
+                        d3v[i] = max(d3v[i], mu[i, k] + mu[o, k] - 2 * y3d)
             cb = {(i, j): u3v[i] + d3v[j] for i in range(3) for j in range(3) if i != j}
             for i, j in cb:
                 self.le(plus((c3u[i], 1), (c3d[j], 1)), np.log(CKM["cb"]) + self.tol, "ckm")
@@ -407,9 +418,17 @@ class Program:
                 self.le(plus((c3u[i], 1), (qd1[i], 1)), np.log(CKM["td"]) + self.tol, "ckm")
                 self.le(plus((qu1[i], 1), (c3d[i], 1)), np.log(CKM["ub"]) + self.tol, "ckm")
             i, j = max(cb, key=cb.get)
-            a = int(vu[i].argmax())
-            b, g = max(((x, y) for x in range(4) for y in range(4) if x != y), key=lambda z: vd[j, z[0]] + vd[3, z[1]])
-            self.le(plus((lu[i][a], -1), (px("up", 1), 1), (ld[j][b], -1), (ld[3][g], -1), (px("down", 1), 1)), -np.log(CKM["cb"]) + self.tol, "ckm")
+            def tie(v, i):                                                     # largest (row o, line k) of the product of row i with another row
+                return max(((o, k) for o in [int(v.max(1).argmax())] for k in range(v.shape[1])), key=lambda z: v[i, z[1]] + v[z[0], z[1]])
+
+            ou, a = tie(vu, i)
+            od, k = tie(mu, j)
+
+            def low2(r):
+                q, w = max((two[k], two[k][::-1]), key=lambda z: vd[r, z[0]] + vd[3, z[1]])
+                return (ld[r][q], -1), (ld[3][w], -1)
+
+            self.le(plus((lu[i][a], -1), (lu[ou][a], -1), (px("up", 1), 2), *low2(j), *low2(od), (px("down", 1), 2)), -np.log(CKM["cb"]) + self.tol, "ckm")
             out["CKM: cb, ub, td"] = [float(np.exp(max(cb.values()))), float(np.exp(max(qu1v[i] + d3v[i] for i in range(3)))), float(np.exp(max(u3v[i] + qd1v[i] for i in range(3))))]
             out["CKM: components of u1, d1, t, b along Q25, Q38, Q64"] = [[float(np.exp(x)) for x in v] for v in (qu1v, qd1v, u3v, d3v)]
             out["CKM: us"] = float(np.exp(max(self.two(vu, vd, P, i, j, qu1v, qd1v) for i in range(3) for j in range(3) if i != j)))

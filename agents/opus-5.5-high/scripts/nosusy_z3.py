@@ -9,7 +9,6 @@ Run: python FILE
 import numpy as np
 from nosusy_torus import W, Z, energy
 
-
 N = np.arange(-9, 10)
 
 

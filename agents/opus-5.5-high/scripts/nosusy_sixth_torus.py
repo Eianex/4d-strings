@@ -318,8 +318,7 @@ class Torus:
 def third(v, u):
     """String with the order-3 turn (1/3, 1/3, 1/3) and a separate h, as control: attributes of Quarter."""
     from nosusy_sixth_right import grading
-    from turn_theorem_sixh import P6
-    from turn_theorem_sixh import Six
+    from turn_theorem_sixh import P6, Six
 
     class Third(Six):
         S0 = np.array([0, 1 / 3, 1 / 3, -2 / 3])

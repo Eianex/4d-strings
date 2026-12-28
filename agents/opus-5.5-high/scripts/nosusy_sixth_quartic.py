@@ -134,16 +134,44 @@ def study(kind, r, tries=40):
     return {"fields": len(w), "residual": res, "asymmetry": asym, "least": v, "single least": float(np.diag(lam).min()), "pair least": float(lam.min()), "support": {k: round(x, 3) for k, x in sorted(c.items())}, "sectors": dict(Counter(f"{a}{b}" for a, b in lab))}, (w, K, lab, lam)
 
 
+PAIR = {}
+
+
 def pairs(kind, r):
-    """Least lam_12 of the string, its sectors and w1.w2; only the pairs with an odd and an even sector, or two odd ones of different kind, can be irrational."""
+    """Least lam_12 between an odd scalar and any other: the right states are the same few in every string, so lam is a stored function of (K_1, K_2, w_1.w_2)."""
     w, K, lab = fields(kind, r)
-    if not len(w):
-        return {"fields": 0, "least pair": 0.}
     if "c" not in CUR:
         CUR["c"] = Current(LX["E6"].rho / 6, (1 / 6, 1 / 6, -1 / 3), 6)
-    lam, res, _ = quartic(w, K, CUR["c"])
-    i, j = np.unravel_index(lam.argmin(), lam.shape)
-    return {"fields": len(w), "odd": sum(b for _, b in lab), "least pair": float(lam[i, j]), "sectors": sorted([f"{lab[i][0]}{lab[i][1]}", f"{lab[j][0]}{lab[j][1]}"]), "w1.w2": round(float(w[i] @ w[j]), 4), "single": float(np.diag(lam).min()), "residual": res}
+    odd = np.array([b for _, b in lab], bool)
+    if not odd.any():
+        return {"fields": len(w), "odd": 0, "least pair": 0.}
+    W = np.round(DEN * w[odd] @ w.T).astype(int)
+    u, ix = np.unique(np.round(K, 5) + 0., axis=0, return_inverse=True)
+    ix, oi = ix.ravel(), np.flatnonzero(odd)
+    best = (0., None)
+    for x in np.unique(ix[odd]):
+        for y in np.unique(ix):
+            s, m = np.flatnonzero(ix[odd] == x), np.flatnonzero(ix == y)
+            z = W[np.ix_(s, m)]
+            for v in np.unique(z):
+                key = tuple(u[x]), tuple(u[y]), int(v)
+                if key not in PAIR:
+                    p, c = Counter(), mp.mpf(0)
+                    for k, a in CUR["c"].raise_(u[y]):
+                        p[round(DEN * float(u[x] @ k))] += abs(a)**2
+                    for n, a in p.items():
+                        c += mp.mpf(a) * one(v / DEN, n / DEN, float(u[x] @ u[y]))[0]
+                    PAIR[key] = -float(c)
+                if PAIR[key] < best[0] - 1e-9:
+                    q = np.argwhere(z == v)
+                    q = [(oi[s[a]], m[b]) for a, b in q if oi[s[a]] != m[b]]
+                    if q:
+                        best = PAIR[key], q[0]
+    out = {"fields": len(w), "odd": int(odd.sum()), "least pair": best[0]}
+    if best[1]:
+        a, b = best[1]
+        out |= {"sectors": sorted([f"{lab[a][0]}{lab[a][1]}", f"{lab[b][0]}{lab[b][1]}"]), "w1.w2": round(abs(float(w[a] @ w[b])), 4)}
+    return out
 
 
 if __name__ == "__main__":

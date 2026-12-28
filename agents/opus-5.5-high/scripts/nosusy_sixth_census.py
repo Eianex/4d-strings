@@ -51,7 +51,8 @@ def load(kind, r):
         J = np.zeros((2, 24))
         J[:, 16:] = np.linalg.svd(LX["E6"].S)[2][6:]
     else:
-        from nosusy_e6_engine import Left, vec as vv
+        from nosusy_e6_engine import Left
+        from nosusy_e6_engine import vec as vv
         from turn_theorem_e6four import RIGHT, ST, sector
         L = load.L = getattr(load, "L", None) or Left("E6E6E6A2A2")
         V2 = float(vv(L, r["V"]) @ vv(L, r["V"])) - ST.x @ ST.x - ST.s @ ST.s

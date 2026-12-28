@@ -51,3 +51,21 @@ def test_inverse_height():
         expected = -7 * (3.2 ** (-power - 1) - 5 ** (-power - 1)) / (power + 1)
         np.testing.assert_allclose(integral, expected, rtol=1e-13)
         np.testing.assert_allclose(envelope(-7 * 5 ** (-power - 1) / (power + 1), 5, power), 7)
+
+
+def test_cusp_period_against_theta():
+    import mpmath as mp
+    from agents.astra.scripts.cusp_images import cusp_period
+
+    with mp.workdps(65):
+        for s in (1e-12 + 2e-13j, -0.000003j, -0.019 + 0.002j):
+            u = mp.exp(2j * mp.pi * complex(cusp_period(s)) / 3)
+
+            def theta(k, u=u):
+                return sum(
+                    u ** (3 * (a * a - a * b + b * b + a * k) + k * k)
+                    for a in range(-5, 6)
+                    for b in range(-5, 6)
+                )
+
+            assert abs(theta(1) / theta(0) / s - 1) < 1e-13

@@ -36404,3 +36404,15 @@ date = "2026-12-28"
 depends_on = ["R2421", "R2422"]
 assumptions = ["Kernel ede8990b. Float64, two inverse-height quadratures differ by less than 0.013 in the added band. No certified bound at infinity."]
 evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/curvature_tail.py", "tests/test_astra_twisted_curvature.py::test_inverse_height"]
+
+[[result]]
+id = "R2424"
+title = "Local nome inversion and deeper translated shells remove the D8 height-seven upturn, with a two-power check at 7.25"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2423"]
+assumptions = ["Shared blocks ede8990b. Float64 integral, three local inversions checked against 65-digit sums. Same-grid residual below 0.01 at 7.25 does not bound discretization or the infinite tail."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/cusp_images.py", "tests/test_astra_twisted_curvature.py::test_cusp_period_against_theta"]

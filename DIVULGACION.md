@@ -1,6 +1,20 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, undécima sesión): se refuerza la señal de inestabilidad
+## Lo último (28 de diciembre, duodécima sesión): el repunte desaparece al afinar el cálculo
+
+La última parte de la suma nos preocupaba porque parecía cambiar de
+tendencia. Hemos encontrado dos problemas numéricos. Se perdían cifras
+al restar cantidades casi iguales y se cortaban demasiado pronto unas
+sumas cuyos términos se compensan.
+
+Tras corregirlos, la tendencia vuelve a ser regular. Usamos dos puntos
+para estimar cómo continúa la suma y acertamos en otro que habíamos
+dejado fuera. Eso refuerza el indicio de que los 243 campos de esta
+construcción de ocho dimensiones se vuelven inestables cerca del punto
+simétrico. El control comparte parte del método original. Todavía
+necesitamos demostrar qué ocurre en todo el tramo restante.
+
+## 28 de diciembre (undécima sesión): se refuerza la señal de inestabilidad
 
 En una de las teorías de ocho dimensiones, 243 campos comparten la
 misma masa. Queríamos saber si, al alejarnos un poco del punto más

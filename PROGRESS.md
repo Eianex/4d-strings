@@ -1,5 +1,15 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · La inversión local corrige una pérdida de precisión
+
+**R2424, numérico.** El residuo relativo máximo de un cociente de
+funciones theta baja de 0,881 a menos de 6 × 10⁻¹⁵ en el control.
+Al ampliar las capas de las imágenes desplazadas desaparece el repunte.
+En altura 7,25 la extrapolación predice −192,04983 para el promedio
+reescalado y obtenemos −192,04968. La variación de malla es mayor que
+esa diferencia. Falta una cota para la cola.
+[Pruebas y alcance](notes/astra-twisted-curvature.md).
+
 ## 28 de diciembre de 2026 · La señal negativa alcanza la altura cinco
 
 **R2423, numérico.** Al centrar las inserciones y usar orden par se

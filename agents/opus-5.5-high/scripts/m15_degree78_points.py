@@ -5,7 +5,7 @@ r"""The points B (cut 9) and D (cut 10) of m15-window with the calculated coeffi
 2. the calculated coefficients of degree 5 to 7 and the exact zeros to degree 8 put in, everything else as it was: residual WITHOUT moving the point, then solved again from there
 3. the largest terms of any degree above the cut that are not listed (integer programme): the same two numbers
 Reserved, never used to move the point: miss of the forces, pairs of d, proton.
-Run: M15_X=10 python FILE LABELS FIELDS CACHE LETTER OUT.json
+Run: M15_X=10 python FILE LABELS FIELDS CACHE LETTER OUT.json [LIMIT]     LIMIT: highest degree of a term looked for above the cut (17 for D: beyond it the hidden invariants need more than 5 GB)
 """
 
 import json
@@ -61,7 +61,8 @@ def state(p, y, y0, J=None):
     return o | (reserved(J, y) if J is not None else {})
 
 
-def main(labels, fields, cache, letter, out):
+def main(labels, fields, cache, letter, out, limit="99"):
+    limit = int(limit)
     t0 = time.time()
     pt = next(q for q in json.loads((mw.DATA / "m15_window_points.json").read_text())["points"] if q["letter"] == letter)
     top, seed = pt["highest degree"], pt["draw of the coefficients"]
@@ -100,6 +101,19 @@ def main(labels, fields, cache, letter, out):
     json.dump(res, open(out, "w"), indent=1, default=float)
     p.val = np.where(val == 0, 0, val)
     b = mx.Branch(p)
+    real, lost = b.real, []
+
+    def safe(f, e):                                                        # products with too many hidden components do not fit in memory: left out and counted
+        if sum(e) + 1 > limit:
+            lost.append((f, sum(e) + 1))
+            return False
+        try:
+            return real(f, e)
+        except MemoryError:
+            lost.append((f, sum(e) + 1))
+            return False
+
+    b.real = safe
     b.top = top + 1                                                        # Branch.real: up to the cut only what is listed
     for name, u in (("stored point", y), ("solved again", z)):
         if u is None:
@@ -122,8 +136,13 @@ def main(labels, fields, cache, letter, out):
                     new.append((f, s[1]))
                     big.setdefault(f, []).append([int(e.sum()) + 1, float(f"{np.exp(-e @ true - 2 * r.g) / size[i]:.2g}")])
         save = p.k, p.r, p.e, p.val, p.w, p.known, p.c, p.f
-        k = mz.add(p, new, seed)
-        o = {"terms added": k, "degree and size over the sum of the listed terms (law of sizes)": big, "point not moved": residual(p, u)}
+        k, skip = 0, 0
+        for a in new:                                                      # one by one: a term with too many hidden components is skipped, and counted
+            try:
+                k += mz.add(p, [a], seed)
+            except MemoryError:
+                skip += 1
+        o = {"terms added": k, "terms skipped (memory)": skip + len(lost), "degree and size over the sum of the listed terms (law of sizes)": big, "point not moved": residual(p, u)}
         log(name, o)
         how, v, c = again(p, u, np.r_[save[3], 1e-9 * p.val[len(save[3]) :]] if k else None)
         o["solved again"] = {"how": how, "sum of squares left": c} | ({} if v is None else state(p, v, u, J))

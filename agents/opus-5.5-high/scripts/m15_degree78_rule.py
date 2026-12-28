@@ -21,11 +21,93 @@ import numpy as np
 L3 = float(cr.lam())
 
 
+class Lazy(cv.Value):
+    """coefficient_rule_value.Value with some factors (z_i - z_j)^a left out of the stored polynomial and multiplied in only at the coefficients that the Cartier operator reads: p = 19 with five points then fits."""
+
+    lazy, room = 0, 3e8
+
+    def array(self, p):
+        n = self.n
+        m = {k: int((p - 1) * -v) for k, v in self.c.items() if v}
+        lead = [0] * n
+        for k, a in m.items():
+            if cz.origin(k, n):
+                lead[k[0] - 1] += a
+        fac = {k: a for k, a in m.items() if not cz.origin(k, n)}
+
+        def size(fs):
+            top = [1] * (n + 1)
+            for k, a in fs.items():
+                for i in k[:2]:
+                    top[i] += a
+            return math.prod(top[1:])
+
+        out = []
+        while size(fac) > self.room / 30 and math.prod(a + 1 for _, a in out) < 200 or size(fac) > self.room:
+            if len(out) == 5:
+                raise MemoryError
+            k = min(fac, key=lambda k: (size({q: a for q, a in fac.items() if q != k}), str(k)))
+            out.append((k, fac.pop(k)))
+        kind = np.uint16 if p < 41 else np.int64                             # a sum of at most p terms below p^2: p^3 < 65536 up to p = 37 after the reduction below
+        x = np.ones([1] * n, kind)
+        for k, a in sorted(fac.items(), key=str):
+            i, j, s = k[0], k[1], (k[2] if len(k) == 3 else 1)
+            y = np.zeros([d + (a if q + 1 in (i, j) else 0) for q, d in enumerate(x.shape)], kind)
+            for b in range(a + 1):
+                w = math.comb(a, b) * (-s) ** b % p
+                if w:
+                    d = [0] * n
+                    if i:
+                        d[i - 1] = a - b
+                    d[j - 1] = b
+                    y[tuple(slice(u, u + v) for u, v in zip(d, x.shape, strict=True))] += kind(w) * x
+            y %= kind(p)
+            x = y
+        off, wt = np.zeros((1, n), np.int64), np.ones(1, np.int64)
+        for k, a in out:
+            i, j, s = k[0], k[1], (k[2] if len(k) == 3 else 1)
+            o, w = [], []
+            for b in range(a + 1):
+                c = math.comb(a, b) * (-s) ** b % p
+                if c:
+                    d = np.zeros(n, np.int64)
+                    if i:
+                        d[i - 1] = a - b
+                    d[j - 1] = b
+                    o.append(off + d)
+                    w.append(wt * c % p)
+            off, wt = np.concatenate(o), np.concatenate(w)
+        full = np.array(x.shape) + off.max(0)
+        self.flat, self.shape, self.off, self.wt, self.full, self.lead, self.p = x.ravel(), np.array(x.shape), off, wt, full, lead, p
+        self.step = np.array([math.prod(x.shape[i + 1 :]) for i in range(n)], np.int64)
+
+    def cartier(self, P):
+        p, cols = self.p, {}
+        for k, v in P.items():
+            q = np.array([p - 1 - a - b for a, b in zip(k, self.lead, strict=True)])
+            lo, hi = np.maximum(0, -(q // p)), (self.full - 1 - q) // p
+            if (hi < lo).any():
+                continue
+            g = np.stack(np.meshgrid(*[np.arange(a, b + 1) for a, b in zip(lo, hi, strict=True)], indexing="ij"), -1).reshape(-1, self.n)
+            tot = np.zeros(len(g), np.int64)
+            t = p * g + q
+            for b in range(0, len(self.off), max(1, 2_000_000 // len(g))):
+                o, w = self.off[b : b + max(1, 2_000_000 // len(g))], self.wt[b : b + max(1, 2_000_000 // len(g))]
+                ix = t[:, None, :] - o[None]
+                good = ((ix >= 0) & (ix < self.shape)).all(-1)
+                a, c = np.nonzero(good)
+                tot += np.bincount(a, self.flat[ix[a, c] @ self.step].astype(np.int64) * w[c], len(g)).astype(np.int64) % p
+            for j in np.flatnonzero(tot % p):
+                key = tuple(int(u) for u in g[j])
+                cols[key] = (cols.get(key, 0) + v * int(tot[j])) % p
+        return {j: v for j, v in cols.items() if v}
+
+
 def setup(amp, o):
     tt, n = cz.forms(amp, o)
     if not tt:
         return None
-    r = cv.Value(tt, n)
+    r = Lazy(tt, n)
     H = cv.right_sum(r)
     return (tt, n, r, H) if H else None
 

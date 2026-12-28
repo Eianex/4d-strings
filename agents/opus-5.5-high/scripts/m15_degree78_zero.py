@@ -1,0 +1,96 @@
+# ruff: noqa: E402, E501, I001
+r"""The stored zero of m15-exact with the leading products of degree 7 and 8 calculated instead of drawn (task m15-degree78, item 2).
+
+The value of one term fixes a hidden invariant, and with it the partner terms of the same multiplets.  All other drawn coefficients stay exactly as they were.
+Residual WITHOUT moving the point; then solved again, apart.  Reserved: miss of the forces and pairs of d, computed with the masses of m15_window (charged coefficients to degree 9, drawn), never used to move the point.
+VALUES.json: {"rows": [{"F of", "vevs", "degree", "r", "error"}]}, r = d^k W / Lambda^(k-3) with the signs of the vertex operators.
+Run: python FILE LABELS FIELDS CACHE VALUES.json OUT.json
+"""
+
+import copy
+import json
+import sys
+from collections import Counter
+from math import factorial
+
+import m1_m4_vacuum as mv
+import m4_exact_zero as ez  # noqa: F401  before controlled_sets_zero
+import m15_window as mw
+import m15_exact_branch as br
+import m15_exact_box as xb
+import m15_exact_zero as mz
+import m15_degree78_points as pt
+import numpy as np
+
+
+def observables(p, seed):
+    """Joint object of m15_window on the terms of P, for reading only."""
+    q = copy.copy(p)
+    q.val, q.c = p.val.copy(), list(p.c)
+    m = mw.Masses(q, 9, seed)
+    J = mw.Joint.__new__(mw.Joint)
+    J.p, J.mass, J.n, J.ms, J.floors, J.roof, J.top, J.families, J.dress, J.dress_max = q, m, p.t.n, 1e6, {}, 0.5, True, 0, None, 0.5
+    J.now, J.margin, J.free, J.range, J.matter = None, 3.0, (1e3, 1e9), (0.75 * mw.XST, 1.25 * mw.XST), mw.Matter(m, 9)
+    return J
+
+
+def put(p, b, rows):
+    """[(row, old polynomial coefficient, new one, terms fixed)]; P.val, P.c and P.known changed.  With several hidden invariants in the product their numbers get the least change that gives the calculated value."""
+    g, s, out = xb.groups(p), p.ex.s, []
+    at = {k: i for i, k in enumerate(pt.keys(p))}
+    p.c, p.known, c = [list(z) for z in p.c], np.array(p.known, bool), p.t.c
+    vector = lambda i: c.vector([p.f[i], *(p.t.on[a] for a in np.repeat(np.arange(p.t.n), p.e[i].astype(int)))])  # noqa: E731
+    fixed = {}
+    for r in rows:
+        e = tuple(np.bincount([b.names.index(v) for v in r["vevs"]], minlength=b.n).tolist())
+        k = at[r["F of"], e]
+        f = [c.name.index(z) for z in (r["F of"], *r["vevs"])]
+        new = (mv.GST * mv.LAM) ** (len(f) - 3) * r["r"] * np.prod(s[f]) / np.prod([factorial(z) for z in Counter(f).values()])
+        q, old = np.flatnonzero(g == g[k]), p.val[k]
+        vs = {i: np.array(vector(i), float) for i in q}
+        done = fixed.setdefault(g[k], [])
+        done.append(vs[k])
+        d = np.linalg.pinv(np.array(done), rcond=1e-9)[:, -1] * (new - old)  # the values put before in the same product stay
+        assert abs(vs[k] @ d - (new - old)) < 1e-9 * abs(old) and all(abs(v @ d) < 1e-9 * abs(old) for v in done[:-1])
+        n = 0
+        for i in q:
+            p.val[i] += vs[i] @ d
+            # exact fractions only matter for more digits than a double has: the sum is kept with its new value on the first invariant
+            z = [v for _, v in p.c[i]]
+            p.c[i] = [(a + (p.val[i] - sum(u * float(v) for u, v in p.c[i])) / float(z[0]) if m == 0 else a, v) for m, (a, v) in enumerate(p.c[i])]
+            if np.linalg.matrix_rank(np.array([*done, vs[i]]), tol=1e-9) == np.linalg.matrix_rank(np.array(done), tol=1e-9):
+                p.known[i], n = True, n + 1
+        out.append((r, old, new, n))
+    return out
+
+
+def main(labels, fields, cache, values, out):
+    o = json.loads((mw.DATA / "m15_exact_zero.json").read_text())
+    rows = json.load(open(values))["rows"]
+    p, b = br.build((labels, fields, cache), o["seed"], o["added"])
+    n = p.t.n
+    y = np.array([o["vevs"][k] for k in b.names]).T.ravel()
+    J = observables(p, o["seed"])
+    res = {"as stored": pt.residual(p, y) | pt.state(p, y, y, J)}
+    print(res, flush=True)
+    keep = p.val.copy(), list(p.c), p.known.copy()
+    for name, some in (("degree 7", [r for r in rows if r["degree"] == 7]), ("degree 7 and 8", rows)):
+        p.val, p.c, p.known = keep[0].copy(), list(keep[1]), keep[2].copy()
+        done = put(p, b, some)
+        a = pt.residual(p, y)
+        zero = np.abs(p.val) < 1e-9 * np.abs(keep[0])
+        soft = np.where(zero, 1e-12 * keep[0], p.val)
+        p.val = soft
+        how, z, c = pt.again(p, y, keep[0])
+        p.val = np.where(zero, 0, soft)
+        z = None if z is None else p.newton(z)
+        res[name] = {"put": [{"F of": r["F of"], "vevs": " ".join(r["vevs"]), "drawn": abs(u), "calculated": abs(v), "ratio": abs(v / u), "terms": k} for r, u, v, k in done], "point not moved": a, "solved again": {"how": how, "sum of squares left": c} | ({} if z is None else pt.residual(p, z) | pt.state(p, z, y, J)), "vevs": None if z is None else {b.names[i]: [float(z[i]), float(z[n + i])] for i in range(n)}}
+        print(name, {k: v for k, v in res[name].items() if k != "vevs"}, flush=True)
+        if z is not None:                                                  # what the drop of these terms leaves uncontrolled: missing terms of any degree at the new point
+            eff = br.shift(p, z)
+            res[name]["largest move of a vev per unit of residual"] = float(f"{eff.max():.3g}")
+    json.dump(res, open(out, "w"), indent=1, default=float)
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

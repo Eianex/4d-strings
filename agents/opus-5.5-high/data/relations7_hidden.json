@@ -1,0 +1,1561 @@
+{
+"note": "Vacua that leave part of the hidden group unbroken: balance of the neutral moduli counted only among fields without charge under what is left (task relations-7).\n\nnu of relations7_index.py counts every singlet.  If H is unbroken, singlets charged under H have no vev and must not be counted: here n_c = fields of class c killed by every unbroken generator and b_c = broken generators projected on them,\n  nu_H = (n_0 - b_0) - (n_t - b_t).     An isolated vacuum with generic coefficients needs nu_H = 0.  The anomaly fixes nu mod 3, not nu_H: they differ by the singlets charged under H.\nmasses: with the U(1)s left, the largest number of pairs field-partner of total charge zero for each kind against the number needed, and the rank of the up couplings (as relations7_left.py).\nScan: characters of order 3 in the stored lists (184 contents with up to four pairs from K, 21 with up to three), sets that keep the light spectrum class by class.\nRun: python FILE DEFS CACHE SCRATCH OUT.json FOUND.jsonl ...      (data/relations7_hidden.json)\n",
+"sets": [
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"L\": 2}",
+"no D = 0",
+3
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"H broken",
+841
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"H broken, rule fails",
+1
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"H left",
+85
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"H left, nu_H = 0",
+4
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"H left, rule fails",
+2
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"(1, 1, 0, 0)\": 1, \"d\": 1}",
+"no D = 0",
+118
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"L\": 1, \"Q\": 1, \"e\": 1}",
+"H broken",
+58
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"L\": 1, \"Q\": 1, \"e\": 1}",
+"H left",
+10
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"d\": 1, \"e\": 2}",
+"H broken",
+18
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"d\": 1, \"e\": 2}",
+"H broken, nu_H = 0",
+3
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"d\": 1, \"e\": 2}",
+"H left",
+54
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"d\": 1, \"e\": 2}",
+"H left, nu_H = 0",
+4
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"e\": 1, \"u\": 1}",
+"H broken",
+30
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"e\": 1, \"u\": 1}",
+"H left",
+12
+],
+[
+"{\"(0, 0, 2, 0)\": 1, \"e\": 1, \"u\": 1}",
+"no D = 0",
+42
+],
+[
+"{\"(0, 0, 2, 0)\": 2, \"L\": 1, \"d\": 1}",
+"H broken",
+17
+],
+[
+"{\"(0, 0, 2, 0)\": 2}",
+"H broken",
+8
+],
+[
+"{\"(0, 0, 2, 0)\": 2}",
+"no D = 0",
+3
+],
+[
+"{\"(1, 1, 0, 0)\": 1, \"Q\": 1, \"e\": 1}",
+"H broken",
+3
+],
+[
+"{\"L\": 1, \"Q\": 1, \"d\": 1}",
+"H broken",
+574
+],
+[
+"{\"L\": 1, \"Q\": 1, \"d\": 1}",
+"H left",
+181
+],
+[
+"{\"L\": 1, \"Q\": 1, \"d\": 1}",
+"no D = 0",
+46
+],
+[
+"{\"L\": 1, \"d\": 2, \"u\": 1}",
+"H broken",
+4
+],
+[
+"{\"L\": 1, \"d\": 2, \"u\": 1}",
+"no D = 0",
+3
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"H broken",
+225
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"H broken, rule fails",
+1
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"H left",
+42
+],
+[
+"{\"L\": 1, \"e\": 1}",
+"no D = 0",
+29
+],
+[
+"{\"L\": 2, \"d\": 1, \"e\": 1}",
+"H broken",
+165
+],
+[
+"{\"L\": 2, \"d\": 1, \"e\": 1}",
+"H left",
+26
+],
+[
+"{\"L\": 2, \"d\": 1, \"e\": 1}",
+"no D = 0",
+1
+],
+[
+"{\"L\": 3, \"Q\": 1}",
+"H broken",
+11
+],
+[
+"{\"L\": 3, \"Q\": 1}",
+"H left",
+8
+],
+[
+"{\"L\": 3, \"Q\": 1}",
+"no D = 0",
+2
+],
+[
+"{\"Q\": 1, \"d\": 3}",
+"H broken",
+184
+],
+[
+"{\"Q\": 1, \"d\": 3}",
+"H left",
+164
+],
+[
+"{\"Q\": 1, \"d\": 3}",
+"H left, nu_H = 0",
+1
+],
+[
+"{\"Q\": 1, \"d\": 3}",
+"no D = 0",
+18
+],
+[
+"{\"Q\": 1, \"e\": 3}",
+"H broken",
+24
+],
+[
+"{\"Q\": 1, \"e\": 3}",
+"no D = 0",
+11
+],
+[
+"{\"Q\": 1}",
+"H broken",
+1171
+],
+[
+"{\"Q\": 1}",
+"H left",
+112
+],
+[
+"{\"Q\": 1}",
+"H left, rule fails",
+2
+],
+[
+"{\"Q\": 1}",
+"no D = 0",
+32
+],
+[
+"{\"Q\": 2, \"e\": 1, \"u\": 1}",
+"H broken",
+8
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"H broken",
+91
+],
+[
+"{\"d\": 1, \"u\": 1}",
+"no D = 0",
+4
+],
+[
+"{\"d\": 2, \"e\": 1}",
+"H broken",
+513
+],
+[
+"{\"d\": 2, \"e\": 1}",
+"H left",
+154
+],
+[
+"{\"d\": 2, \"e\": 1}",
+"H left, nu_H = 0",
+24
+],
+[
+"{\"d\": 2, \"e\": 1}",
+"H left, rule fails",
+6
+],
+[
+"{\"d\": 2, \"e\": 1}",
+"no D = 0",
+48
+]
+],
+"nu_H = 0": [
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+3,
+0,
+6,
+6,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+3,
+3,
+6,
+6,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+3,
+6,
+6,
+6,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+6,
+0,
+6,
+6,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+6,
+3,
+6,
+3,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+6,
+3,
+6,
+6,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+0,
+6,
+6,
+6,
+3,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+0,
+0,
+6,
+0,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -27,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+15,
+9,
+6,
+0
+],
+"dim H": 13,
+"unbroken U(1)": 3,
+"short of masses": {
+"(1, 0, 0, 2)": [
+6,
+8
+],
+"(0, 0, 1, -3)": [
+3,
+5
+]
+},
+"up couplings, largest rank": 4
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+0,
+6,
+3,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+0,
+6,
+6,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+3,
+6,
+3,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+3,
+6,
+6,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+6,
+6,
+3,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+3,
+6,
+6,
+6,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+0,
+6,
+3,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+0,
+6,
+6,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+3,
+6,
+3,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+3,
+6,
+6,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+6,
+6,
+3,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+3,
+6,
+6,
+6,
+6,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+6,
+3,
+6,
+6,
+6,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+6,
+6,
+3,
+6,
+3,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+6,
+6,
+3,
+6,
+6,
+0,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "56",
+"light pairs": {
+"d": 2,
+"e": 1
+},
+"x": [
+0,
+0,
+0,
+6,
+6,
+6,
+6,
+6,
+3,
+0,
+3,
+3,
+0,
+6
+],
+"nu": -6,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+38,
+13,
+31,
+6
+],
+"dim H": 1,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 5
+},
+{
+"key": "0F40EF42D72E",
+"light pairs": {
+"d": 1,
+"(0, 0, 2, 0)": 1,
+"(1, 1, 0, 0)": 1
+},
+"x": [
+3,
+6,
+0,
+0,
+6,
+3,
+0,
+3,
+3,
+6,
+6,
+0,
+0,
+3
+],
+"nu": -12,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+43,
+18,
+25,
+0
+],
+"dim H": 4,
+"unbroken U(1)": 2,
+"short of masses": {},
+"up couplings, largest rank": 4
+},
+{
+"key": "0F40EF42D72E",
+"light pairs": {
+"d": 1,
+"(0, 0, 2, 0)": 1,
+"(1, 1, 0, 0)": 1
+},
+"x": [
+3,
+6,
+0,
+0,
+6,
+6,
+0,
+6,
+3,
+6,
+6,
+0,
+0,
+3
+],
+"nu": -12,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+43,
+18,
+25,
+0
+],
+"dim H": 4,
+"unbroken U(1)": 2,
+"short of masses": {},
+"up couplings, largest rank": 4
+},
+{
+"key": "0F40EF42D72E",
+"light pairs": {
+"d": 1,
+"(0, 0, 2, 0)": 1,
+"(1, 1, 0, 0)": 1
+},
+"x": [
+3,
+6,
+0,
+0,
+6,
+3,
+3,
+3,
+6,
+6,
+6,
+0,
+0,
+3
+],
+"nu": -12,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+43,
+18,
+25,
+0
+],
+"dim H": 4,
+"unbroken U(1)": 2,
+"short of masses": {},
+"up couplings, largest rank": 4
+},
+{
+"key": "0F40EF42D72E",
+"light pairs": {
+"d": 1,
+"(0, 0, 2, 0)": 1,
+"(1, 1, 0, 0)": 1
+},
+"x": [
+3,
+6,
+0,
+0,
+6,
+6,
+3,
+6,
+6,
+6,
+6,
+0,
+0,
+3
+],
+"nu": -12,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+43,
+18,
+25,
+0
+],
+"dim H": 4,
+"unbroken U(1)": 2,
+"short of masses": {},
+"up couplings, largest rank": 4
+},
+{
+"key": "FC476E787E1E",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+0,
+3,
+6,
+6,
+6,
+0,
+0,
+3,
+6,
+3,
+0,
+3,
+3,
+6
+],
+"nu": 0,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+52,
+22,
+32,
+2
+],
+"dim H": 0,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "FC476E787E1E",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+0,
+3,
+6,
+6,
+6,
+6,
+0,
+3,
+6,
+3,
+3,
+3,
+6,
+6
+],
+"nu": 0,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+52,
+22,
+32,
+2
+],
+"dim H": 0,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "FC476E787E1E",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+6,
+3,
+0,
+6,
+6,
+0,
+6,
+3,
+6,
+3,
+3,
+3,
+0,
+3
+],
+"nu": 0,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+52,
+22,
+32,
+2
+],
+"dim H": 0,
+"unbroken U(1)": 0,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "F73D172E8E3C",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+6,
+3,
+0,
+3,
+3,
+3,
+0,
+0,
+3,
+0,
+6,
+0,
+0,
+3
+],
+"nu": -4,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+36,
+13,
+24,
+1
+],
+"dim H": 5,
+"unbroken U(1)": 3,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "F73D172E8E3C",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+6,
+3,
+0,
+6,
+6,
+6,
+0,
+0,
+3,
+0,
+6,
+3,
+0,
+3
+],
+"nu": -4,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+36,
+13,
+24,
+1
+],
+"dim H": 5,
+"unbroken U(1)": 3,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "F73D172E8E3C",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+6,
+3,
+0,
+3,
+3,
+3,
+0,
+6,
+3,
+0,
+6,
+0,
+0,
+3
+],
+"nu": -4,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+36,
+13,
+24,
+1
+],
+"dim H": 5,
+"unbroken U(1)": 3,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "F73D172E8E3C",
+"light pairs": {
+"d": 1,
+"e": 2,
+"(0, 0, 2, 0)": 1
+},
+"x": [
+6,
+3,
+0,
+6,
+6,
+6,
+0,
+6,
+3,
+0,
+6,
+3,
+0,
+3
+],
+"nu": -4,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+36,
+13,
+24,
+1
+],
+"dim H": 5,
+"unbroken U(1)": 3,
+"short of masses": {},
+"up couplings, largest rank": 3
+},
+{
+"key": "3F54F075AE7B",
+"light pairs": {
+"Q": 1,
+"d": 3
+},
+"x": [
+0,
+0,
+0,
+6,
+3,
+0,
+3,
+0,
+3,
+0,
+3,
+6,
+0,
+0
+],
+"nu": -3,
+"nu_H": 0,
+"neutral n0, b0, nt, bt": [
+44,
+16,
+28,
+0
+],
+"dim H": 2,
+"unbroken U(1)": 2,
+"short of masses": {
+"(1, 0, 0, 2)": [
+4,
+7
+],
+"(0, 0, 1, -3)": [
+2,
+3
+]
+},
+"up couplings, largest rank": 3
+}
+]
+}

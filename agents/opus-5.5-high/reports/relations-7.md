@@ -147,13 +147,13 @@ Con H totalmente roto:
 
 Así que **con los patrones mínimos sobra siempre al menos un módulo neutro, o no hay solución genérica**. Para escapar hace falta más contenido ligero, o un grupo oculto con dim H ≡ 2 módulo 3, por ejemplo SU(3), de dimensión 8, o dos U(1).
 
-COMPROBACION
+La regla se cumple en los 3445 caracteres guardados en los que hay D = 0 con los generadores ocultos incluidos, sin excepción. Otros 128 no admiten D = 0 y no se pueden evaluar. Antes de encender nada, la suma de la anomalía también se anula módulo 3 en los 55 contenidos mirados (*numerical*).
 
 ### 3.3. ¿Hay algún vacío guardado con ν = 0?
 
 De las soluciones guardadas con hasta cuatro parejas ligeras, H roto y el espectro ligero correcto, **un único contenido** llega a ν = 0: **FC476E787E1E**, con {W₃, d, 2e} y tres caracteres (*numerical*). Tiene 52 campos encendidos, 22 generadores rotos y 30 incógnitas. Hay 32 ecuaciones F con 2 identidades, es decir, 30 ecuaciones.
 
-SEGUNDO
+He mirado si esas ecuaciones pueden tener solución aislada con todos los campos encendidos. Un teorema conocido (Bernstein) lo reduce a una pregunta sobre exponentes: si de cada ecuación se puede sacar una dirección independiente de las demás. En los tres caracteres se puede, 32 de 32 (*numerical*, `relations7_isolated.py`). No hay, por tanto, obstáculo estructural. Los coeficientes se tratan como libres, aunque la simetría oculta relaciona algunos. **No he construido la solución**, ni sé si sus valores serían pequeños o compatibles con D = 0.
 
 Su k vale −2, no 1. Las fuerzas medidas le pedirían un J muy lejos de uno, del orden de cien unidades de logaritmo si se extiende la regla de R9023 (*heuristic*). Sirve como banco de pruebas del mecanismo, no como candidato.
 
@@ -190,7 +190,7 @@ No es un camino protegido. Por §3.2, con orden 3, H roto y un patrón mínimo s
 
 * `relations7.py`: 200 casos al azar con fracciones exactas para las dos igualdades (c = 3, 5, 7, 9); 441 casos de fórmula contra enumeración, 0 diferencias.
 * `relations7_order9.py`: 205 de 205 contenidos; en cinco de ellos coincide con el código antiguo dentro de su tope de cuatro parejas.
-* `relations7_index.py`, `relations7_fixed.py`, `relations7_left.py`, `relations7_dflat.py`: ejecutados completos.
+* `relations7_index.py`, `relations7_isolated.py`, `relations7_fixed.py`, `relations7_left.py`, `relations7_dflat.py`: ejecutados completos.
 * `relations7_test.py`: prueba dirigida, pasa. `ruff check agents/opus-5.5-high`: pasa.
 * No se han ejecutado pytest ni Lean.
 
@@ -220,7 +220,7 @@ Buscar ν = 0 con {Q, d, L} en M18, M19 y el resto de contenidos donde ya aparec
 
 ## 9. Archivos
 
-En `agents/opus-5.5-high/scripts/`: `relations7.py`, `relations7_order9.py`, `relations7_left.py`, `relations7_index.py`, `relations7_fixed.py`, `relations7_dflat.py`, `relations7_test.py`. Los datos llevan el mismo nombre en `agents/opus-5.5-high/data/`.
+En `agents/opus-5.5-high/scripts/`: `relations7.py`, `relations7_order9.py`, `relations7_left.py`, `relations7_index.py`, `relations7_isolated.py`, `relations7_fixed.py`, `relations7_isolated.py`, `relations7_dflat.py`, `relations7_test.py`. Los datos llevan el mismo nombre en `agents/opus-5.5-high/data/`.
 
 Las etiquetas de los contenidos se leyeron con una función antigua que escribió algunos archivos auxiliares nuevos en el directorio temporal de `relations-3`. No cambió ninguno existente.
 

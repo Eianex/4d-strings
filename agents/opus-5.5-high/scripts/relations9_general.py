@@ -89,7 +89,7 @@ def circuits(q, S, rng, tries=30):
 
 def hunt(q, g, mass, binary, seconds, step=None, log=False):
     """run() with the neutral products and long F products that its solutions break fed back, until a solution stands or time is over."""
-    step = step or max(6.0, seconds / 5)
+    step = step or max(8.0, seconds / 5)
     t0, rng, k, loops = time.time(), np.random.default_rng(3), 0, set(map(tuple, g.loops))
     while True:
         k += 1

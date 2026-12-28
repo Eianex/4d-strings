@@ -67,7 +67,7 @@ int main(int c, char** a) {
       double p = M[q][j]; V e = M[q]; for (auto& v : M) { double f = v[j] / p; for (int i = 0; i < r; i++) v[i] -= f * e[i]; v[j] = f; } used[j] = 1; inb[q] = 1; basis[j] = q; S |= bit(q); if (++kk == r) break; }
     size = r; double lf = 0.4 + 1.2 * U(g), lm = 0.4 + 1.2 * U(g), lo = 0.5 + U(g);
     auto en = [&](const O& o) { return 2.0 * o.bad + lo * min(o.loop, 12) + lf * o.over + lm * o.miss; };
-    O o = eval(); double e = en(o); int steps = 60000;
+    O o = eval(); double e = en(o); int steps = (int[]){60000, 200000, 600000}[g() % 3];
     for (int s = 0; s < steps; s++, it++) {
       if (s % 128 == 0 && el() > secs) break;
       double T = 1.5 * pow(0.08, double(s) / steps); double w = U(g); int k = g() % n; B128 S0 = S; int z0 = size, j = -1, old = -1;

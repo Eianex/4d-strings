@@ -207,4 +207,5 @@ if __name__ == "__main__":
                 break
             extra += cuts
         if b is not None:
+            print("   up to norm 60, coarser grid:", *(f"{x:.3g}" for x in verify(C, T, sol, top=60., dx=.05, target=tg)[0]), flush=True)
             print("   states of the extremal solution (class, u^2, u_R^2, number):", act[:14], flush=True)

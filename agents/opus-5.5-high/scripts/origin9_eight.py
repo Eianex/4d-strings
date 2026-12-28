@@ -74,7 +74,6 @@ def odd_theta():
     q, c = sp.symbols("q c")  # q = nome^(1/2) for theta3, powers count the norm
     th3 = 1 + 2 * q + 2 * q**4
     th4 = 1 - 2 * q + 2 * q**4
-    d8 = lambda: None
     # Delta8 = theta2^4 theta4^4 / 16 = q (1 + q^2 + ...)^4 ... with theta2^4 = 16 q (1 + 4 q^2 + ...)
     D = q * (1 + 4 * q**2) * th4**4
     f = sp.expand(th3**24 - 48 * th3**16 * D + c * th3**8 * D**2)

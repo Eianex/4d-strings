@@ -15,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 from origin9_frozen import fac, key, pairs_triangles
-from origin9_gamma import characteristic, check, classes, short, spectrum, yukawa
+from origin9_gamma import check, classes, spectrum, yukawa
 from scipy.optimize import linprog
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "origin9_models.json"

@@ -5012,3 +5012,63 @@ def test_r9480_r9556_stored_data_of_integration_43():
     for name in ("origin-22", "nosusy-htypes", "asym-planes-2", "origin-19"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 43" in text
+
+
+def test_r9500_r9644_stored_data_of_integration_44():
+    """Integration 44: nothing turns on in the half turn, free directions of J, D = 8."""
+    from pathlib import Path
+
+    # R9587, R9588: what turns on in the 193 order-3 strings
+    vacua = _stored("nosusy_half_order3_vacua")
+    kinds = Counter(x["kind"] for x in vacua)
+    assert kinds == {"colour broken": 110, "electromagnetism broken": 74, "SM intact": 9}
+    on = [x for x in vacua if x["on"]]
+    assert len(on) == 191 and min(x["phi/M_s"][1] for x in on) == 0.03
+    assert sum(x["kind"] == "SM intact" for x in on) == 7
+    assert min(x["phi/M_s"][0] for x in on) == 0.006 and max(x["phi/M_s"][1] for x in on) < 2.2
+    # R9589: Higgs doublets
+    rows = _stored("nosusy_half_doublets")
+    for keep, want in ((rows, (846, 2818, 768, 0.03)), ([x for x in rows if x["stable"]], None)):
+        m = [y for x in keep for y in x["doublets"]]
+        got = (len(keep), len(m), sum(y < 0 for y in m), min(abs(y) for y in m))
+        assert got == (want or (184, 656, 121, 0.14))
+    # R9591: the string at A1^6 with the Standard Model and three families
+    content = _stored("nosusy_half_content")
+    three = [x for x in content if x["net 3"]]
+    whole = [x["index"] for x in three if any(y["Y"] for y in x["net 3"])]
+    assert (len(content), len(three), whole) == (39, 8, [206 + 41])
+    masses = _stored("nosusy_half_sm_masses")
+    assert sum(x[3] for x in masses) == 264 and sum(x[3] for x in masses if x[0] < 0) == 176
+    # R9501, R9506, R9509: free directions with the identities, bound I(y)
+    count = _stored("relations10_chamber")
+    free = {}
+    for key, runs in count.items():
+        if key != "note":
+            name = next(k for k in runs[0] if k.startswith("relations-9 sets"))
+            free[key] = runs[0][name]
+    best = {k: min(x[3] for x in v) for k, v in free.items()}
+    assert best == {"1968DD53FF16": 6, "895B777C7EE3": 8, "E62FC0CF2572": 7}
+    assert min(x[-1] for v in free.values() for x in v) == 4
+    sets = _stored("relations10_counted_isolated")["sets"]
+    assert len(sets) == 9 and {x[0] for x in sets} == {0}
+    # R9510
+    change = "change of S for a factor e in every drawn coefficient"
+    point = [x[change] for x in _stored("relations10_point")["rows"]]
+    family = _stored("relations10_family")["rows"]
+    family = [x[change] for x in family if float(x["V in 70 digits"]) < 1e-50]
+    assert 3 < min(point) and max(point) < 16 and 8 <= round(min(family)) and max(family) < 17
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("nosusy_half_test.py", "review_astra_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "10 passed"),
+        (["relations10_test.py"], "passes; S on the walks 7.5 26.4"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("nosusy-half", "relations-10", "review-astra", "relations-9"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 44" in text

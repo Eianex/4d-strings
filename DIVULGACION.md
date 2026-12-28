@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, undécima entrada): el mundo que se sujeta solo puede tener cuatro familias
+## Lo último (28 de diciembre, duodécima entrada): un mundo donde nada se mueve es un mundo donde nada pesa
+
+**En una frase.** Buscábamos cuerdas con todo bien sujeto, y hemos demostrado que las de media vuelta están tan sujetas que el Higgs no puede hacer su trabajo.
+
+### 1. Por qué el Higgs tiene que caer un poco
+
+Un electrón pesa porque a su alrededor hay un campo **encendido**, el de Higgs, que vale lo mismo en todo el espacio. Si ese campo valiera cero, el electrón, los quarks y la partícula W no pesarían.
+
+¿Por qué está encendido? Porque así tiene menos energía. Llamemos x al valor del campo y V a su energía. El ejemplo más sencillo es
+
+V = −8x² + x⁴.
+
+- El primer trozo, **−8x²**, empuja hacia abajo: encenderse sale a cuenta.
+- El segundo, **x⁴**, empuja hacia arriba. Crece más deprisa y acaba ganando: es el **freno**.
+
+Pongamos números. Para x = 2: x² = 4 y x⁴ = 16, así que V = −8 · 4 + 16 = −32 + 16 = **−16**.
+
+| x | con freno: −8x² + x⁴ | sin freno: −8x² | cuesta arriba: +8x² |
+|---:|---:|---:|---:|
+| 0 | 0 | 0 | **0** |
+| 1 | −7 | −8 | 8 |
+| 2 | **−16** | −32 | 32 |
+| 3 | +9 | −72 | 72 |
+
+- **Con freno**, el campo cae, se para en x = 2 y se queda encendido. Es lo que hace nuestro Higgs.
+- **Sin freno**, cae y no para nunca. Ese mundo no aguanta.
+- **Cuesta arriba**, se queda en cero, apagado. Aguanta muy bien y nada pesa.
+
+El número que acompaña a x², aquí −8, es la **masa al cuadrado** del campo apagado. Un Higgs útil la necesita negativa **y** con freno.
+
+### 2. Con media vuelta no hay freno
+
+¿Quién pone el freno en una cuerda? La carga. Un campo encendido con carga llena el espacio de carga, y eso cuesta energía. Pero si se encienden a la vez una carga +1 y una −1, la suma es 1 − 1 = 0 y no cuesta nada.
+
+Ahora el giro. Dibuja una flecha y dale **media vuelta**: queda apuntando justo al revés. Por eso, en las cuerdas con media vuelta, un campo y el de carga contraria van siempre juntos. Encender uno es encender los dos. **El freno vale cero, siempre.**
+
+Con **un tercio de vuelta** la flecha pasa a otras dos posiciones y ninguna es la contraria. La carga queda sin compensar y el freno funciona.
+
+Así que con media vuelta solo hay las dos columnas malas: o el campo cae sin fin o se queda apagado. **No puede haber Higgs encendido.** Tampoco hay otra manera de que las partículas de materia ganen masa allí. La descartamos como nuestro universo.
+
+*Confianza: lo de los campos está demostrado, dentro de la aproximación habitual de fuerzas débiles, y comprobado en 260 cuerdas. Lo de las partículas de materia está en parte demostrado y en parte comprobado con programa. Quedan fuera giros más raros.*
+
+**Una pena, porque tenía cosas buenas.** Una de esas cuerdas tiene nuestras tres fuerzas, cargas enteras y tres familias. Pero 176 de sus 264 campos caen y sus quarks no pueden pesar.
+
+### 3. Con un tercio de vuelta se enciende algo, pero mal
+
+Repasamos 193 cuerdas con tres familias en las que nada cae sin freno. Queríamos ver qué enciende cada una:
+
+- en **110** se enciende algo con color, y se rompería la fuerza que une los quarks;
+- en **74** se rompe el electromagnetismo, y no habría luz como la nuestra;
+- en **7** solo se encienden campos neutros, que no hacen el papel del Higgs;
+- en **2**, que son M22 y M23, no se enciende nada.
+
+110 + 74 + 7 + 2 = 193. **Ninguna** deja lo que vemos: color y electromagnetismo intactos y el resto roto.
+
+**Y el tamaño.** El Higgs real vale una milésima de billonésima de la escala de la cuerda, 10⁻¹⁵. En estas cuerdas, lo más grande que se enciende vale al menos 0,03. Es la vieja pregunta de por qué el Higgs es tan ligero. Aquí aprieta más: si todo está fijado, no queda ningún mando que girar. Haría falta una simetría que diera cero exacto. *Calculado el reparto; lo del mando es un argumento físico.*
+
+**Lo que aprendemos sobre las cuatro dimensiones.** Nuestra pista era «en cuatro dimensiones todo puede quedar sujeto». A la letra, elige mundos donde nada pesa. La regla buena tiene que permitir que algo caiga un poco y se pare.
+
+### 4. La fuerza de los quarks: una cuenta corregida
+
+Queremos predecir la intensidad de la fuerza que une los quarks, que se mide en 0,118. Depende de una suma, S, hecha con las masas de partículas muy pesadas. Si el equilibrio fijara S, tendríamos un número.
+
+**Nos equivocamos al contar.** Dijimos que a los tres mejores modelos les quedaban 2, 5 y 7 direcciones libres. Son **6, 8 y 7**. Es como tener cuatro ecuaciones y no ver que una repite a otra: x + y = 3 y 2x + 2y = 6 son dos renglones y una sola condición. Una simetría repetía ecuaciones y no lo habíamos visto.
+
+**Después encontramos un punto mejor**, con una sola dirección libre. S cambia al recorrerla entre 3,0 y 3,6 unidades. Cada unidad mueve la intensidad unas 0,0019, así que 3,3 × 0,0019 ≈ 0,006. Lo medido se conoce con un error de una milésima: es demasiado.
+
+Y hay un segundo problema. Algunos números de la cuerda no los ha calculado nadie, y cambiarlos mueve S entre 3 y 17 unidades. **No damos ninguna predicción** y dejamos esta vía en reserva. *Calculado con programa; parte de los números están sorteados.*
+
+### 5. ¿Podría nuestro mundo tener ocho dimensiones?
+
+Astra encontró una cuenta llamativa: en ocho dimensiones, y con unas condiciones, el número de familias tendría que ser múltiplo de **139**. Tres familias no caben.
+
+La hemos rehecho con otro programa y es correcta. También hemos encontrado la salida. La cuenta supone que no hay cargas fraccionarias escondidas, y puede haberlas si una fuerza oculta las ata, igual que el color ata los quarks de carga 2/3. Con eso **cabe una sola familia**. Astra ha seguido desde ahí: entonces hace falta materia que sienta esa fuerza oculta.
+
+Así que contar familias no descarta las ocho dimensiones. En cuatro, una familia cabe sin añadir nada. *Calculado; son condiciones que una cuerda debe cumplir, no una cuerda construida.*
+
+### 6. Qué sigue
+
+- Con lápiz y papel: ¿puede una simetría dar masa exactamente cero a un Higgs mientras todo lo demás se queda sujeto?
+- Cambiar la pregunta sobre las fuerzas: buscar una relación en la que no entren las masas pesadas que no conocemos.
+- Terminar tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** El Higgs medido apunta a que su freno vale casi cero a energías muy altas, entre 10⁶ y 10¹⁸ GeV; hay quien lo relaciona con una simetría de la cuerda: arXiv:1204.2551 (hemos leído solo el resumen).
+
+## 28 de diciembre (undécima entrada): el mundo que se sujeta solo puede tener cuatro familias
 
 **En una frase.** Buscábamos una razón única para las cuatro dimensiones y las tres familias de partículas, y hemos construido una cuerda que cumple la exigencia y tiene cuatro; de paso han aparecido dos cuerdas estables con nuestras fuerzas, a las que les faltan masas.
 
@@ -172,7 +259,7 @@ La supersimetría dice que cada partícula tiene una compañera, y nadie ha vist
 
 Seguimos queriendo predecir su intensidad, que se mide en 0,118. Depende de un número, J, hecho con las masas de partículas muy pesadas. Ya sabemos qué haría falta: un equilibrio sin ninguna libertad y donde la cuenta no tenga infinitos términos.
 
-Tres modelos cumplen lo segundo y no lo primero: les quedan 2, 5 y 7 direcciones por las que moverse. Al moverse, J puede cambiar. **No damos ningún valor.**
+Tres modelos cumplen lo segundo y no lo primero: les quedan 2, 5 y 7 direcciones por las que moverse. *(Corregido después: son 6, 8 y 7.)* Al moverse, J puede cambiar. **No damos ningún valor.**
 
 De paso hemos repasado cuatro equilibrios antiguos con una cuenta mejor y los cuatro caen: tienen partículas de más sin masa, que ya se habrían visto.
 

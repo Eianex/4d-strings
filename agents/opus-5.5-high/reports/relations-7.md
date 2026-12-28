@@ -1,6 +1,6 @@
 # El 3 de las familias es el orden de una simetría, y cuándo puede un vacío fijar J por sí solo
 
-Tarea `relations-7`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9120 a R9132, solo propuestas (el registro no se ha tocado).
+Tarea `relations-7`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9120 a R9134, solo propuestas (el registro no se ha tocado).
 
 ## 0. Qué se impone, qué se deduce y qué lo tumbaría
 
@@ -11,12 +11,12 @@ Tarea `relations-7`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9
 | **A3.** Los operadores prohibidos siguen prohibidos si las familias tienen clases distintas | – | **Falso** | Tres familias en Z₉ con QQQL₂ permitido | Sí, encontrado (§2.4) |
 | **A4.** La clase A2³ prohíbe la solución de orden 9 con d ligera | Los 205 contenidos guardados | **No como teorema de clases.** En los 205 no hay ningún caso con D = 0 y todas las cargas rotas | Un contenido con D = 0 y sin U(1) sobrantes | Sí, en los 205 y sin tope de parejas; ninguno |
 | **B1.** Con el Higgs protegido por orden 3, el grupo oculto roto y los patrones ligeros mínimos queda siempre al menos un módulo neutro libre | Protección de orden 3; grupo oculto roto; todos los singletes son los del espectro | ν ≡ 1 módulo 3 | Un carácter con ν no congruente con dim H − 14 − 2d | Sí, en miles de caracteres guardados (§3.2); ninguno |
-| **B2.** Un vacío puede fijar J él solo | ν = 0 | Hace falta otro contenido ligero o un grupo oculto con dim H ≡ 2 módulo 3 | – | Sí. Solo un contenido guardado llega a ν = 0, y no tiene las fuerzas correctas |
+| **B2.** Un vacío puede fijar J él solo | Coeficientes de W genéricos; el contenido 56 con las parejas ligeras {2d, e} y un U(1) oculto sin romper | 25 ecuaciones independientes para 25 incógnitas; el U(1) resulta actuar como isospín derecho y quedan tres neutrinos derechos netos | Que F = D = 0 no tenga solución real en ese punto | **No resuelto.** Solo he comprobado el recuento y la independencia, no la solución |
 
 **Respuesta corta.**
 
 * **Familias, protón y Higgs.** La relación es cierta y ahora está demostrada, pero **no explica por qué hay tres familias**. El 3 es el orden de la simetría que protege al Higgs. Ese orden no hay que ponerlo a mano: sale de que la pareja ligera sea una d. Lo que sí se elige es que sea una d.
-* **J.** Un vacío con el Higgs protegido y los patrones ligeros más sencillos **no puede fijar todos sus parámetros**: una anomalía obliga a que sobre al menos uno. Sé qué haría falta para evitarlo y he encontrado un único contenido que cumple la cuenta, pero no es buen candidato para nuestras fuerzas.
+* **J.** Un vacío con el Higgs protegido, el grupo oculto roto y los patrones ligeros más sencillos **no puede fijar todos sus parámetros**: una anomalía obliga a que sobre al menos uno. Hay una salida, y aparece en los datos. El **contenido 56** conserva un U(1) y tiene tantas ecuaciones como incógnitas, con las fuerzas en el caso k = 1, el que pide J cercano a uno. Es un candidato a J fijo, no un ejemplo resuelto.
 
 ---
 
@@ -145,21 +145,49 @@ Con H totalmente roto:
 | {Q}, {d}, {L, e}, {u, d}, {W₃, W₃} | **1: nunca puede ser 0** |
 | {Q, d, L}, {2L, d, e}, {W₃, d, 2e}, {2W₃, L, d}, {octete, Q, e}, {L, 2d, u} | 0: permitido |
 
-Así que **con los patrones mínimos sobra siempre al menos un módulo neutro, o no hay solución genérica**. Para escapar hace falta más contenido ligero, o un grupo oculto con dim H ≡ 2 módulo 3, por ejemplo SU(3), de dimensión 8, o dos U(1).
+Así que **con el grupo oculto roto y los patrones mínimos sobra siempre al menos un módulo neutro, o no hay solución genérica**. Hay dos salidas: más contenido ligero, o dejar algo del grupo oculto sin romper.
+
+En el segundo caso hay que contar con cuidado. Los singletes cargados bajo H no pueden encenderse, así que la cuenta útil es la de los neutros bajo H; la llamo ν_H. La anomalía fija ν, no ν_H, y ambas difieren en los singletes quirales bajo H.
 
 La regla se cumple en los 3445 caracteres guardados en los que hay D = 0 con los generadores ocultos incluidos, sin excepción. Otros 128 no admiten D = 0 y no se pueden evaluar. Antes de encender nada, la suma de la anomalía también se anula módulo 3 en los 55 contenidos mirados (*numerical*).
 
-### 3.3. ¿Hay algún vacío guardado con ν = 0?
+### 3.3. Búsqueda en los contenidos guardados (*numerical*)
 
-De las soluciones guardadas con hasta cuatro parejas ligeras, H roto y el espectro ligero correcto, **un único contenido** llega a ν = 0: **FC476E787E1E**, con {W₃, d, 2e} y tres caracteres (*numerical*). Tiene 52 campos encendidos, 22 generadores rotos y 30 incógnitas. Hay 32 ecuaciones F con 2 identidades, es decir, 30 ecuaciones.
+He mirado los 205 contenidos: 184 con hasta cuatro parejas ligeras y los 21 restantes con hasta tres. Solo cuento conjuntos que dan masa, clase por clase, a todo lo que debe ser pesado.
 
-He mirado si esas ecuaciones pueden tener solución aislada con todos los campos encendidos. Un teorema conocido (Bernstein) lo reduce a una pregunta sobre exponentes: si de cada ecuación se puede sacar una dirección independiente de las demás. En los tres caracteres se puede, 32 de 32 (*numerical*, `relations7_isolated.py`). No hay, por tanto, obstáculo estructural. Los coeficientes se tratan como libres, aunque la simetría oculta relaciona algunos. **No he construido la solución**, ni sé si sus valores serían pequeños o compatibles con D = 0.
+**Con el grupo oculto roto**, solo FC476E787E1E llega a ν = 0, con {W₃, d, 2e}: 30 ecuaciones para 30 incógnitas. Su k es −2, y las fuerzas pedirían un J muy lejos de uno (del orden de cien unidades de logaritmo si se extiende R9023, *heuristic*). El patrón {Q, d, L}, que tiene las mismas fuerzas que {Q} y por anomalía podría llegar a cero, aparece en 24 contenidos, siempre con ν distinto de cero; los valores más cercanos son −3 y 6.
 
-Su k vale −2, no 1. Las fuerzas medidas le pedirían un J muy lejos de uno, del orden de cien unidades de logaritmo si se extiende la regla de R9023 (*heuristic*). Sirve como banco de pruebas del mecanismo, no como candidato.
+**Con parte del grupo oculto sin romper**, quedan cuatro contenidos más con ν_H = 0:
 
-El patrón interesante es **{Q, d, L}**. Tiene las mismas fuerzas que {Q} y ν = 0 está permitido. Aparece en unos veinte contenidos, entre ellos M18 (774B35277CC6) y M19 (1AC4FB002B50), con ν entre −30 y 6. Los valores más cercanos son −3 y 6; ninguno es cero.
+| Contenido | Parejas ligeras | k | Sin romper | Masas |
+|---|---|---|---|---|
+| **56** | {2d, e} | **1** | un U(1) | Todas caben por cargas |
+| 56 (otro vacío) | {2d, e} | 1 | dimensión 13 | Faltan de d y L |
+| F73D172E8E3C | {d, 2e, W₃} | −2 | dimensión 5 | Caben |
+| 0F40EF42D72E | {d, W₃, octete} | 4 | dimensión 4 | Caben |
+| 3F54F075AE7B | {Q, 3d} | 4 | dos U(1) | Faltan de d y L |
 
-### 3.4. El otro camino: que las cargas basten (*symbolic*)
+«Caben por cargas» solo tiene en cuenta los U(1) que quedan, no una parte no abeliana.
+
+### 3.4. El contenido 56: un candidato con J fijo
+
+Es el único con k = 1 y todas las masas permitidas. Aparece en 23 caracteres, todos con el mismo reparto de cargas.
+
+* **Recuento.** 38 campos encendidos, 13 cargas rotas y 25 incógnitas. Hay 31 ecuaciones F, de las que como mucho 25 pueden ser independientes, y **el rango encontrado es 25**. Uso el teorema de Bernstein: con coeficientes libres hay soluciones aisladas si de cada ecuación se puede sacar una dirección de exponentes independiente. No hay, pues, obstáculo estructural. La misma prueba sale bien en FC476E787E1E.
+* **D = 0** se cumple con el U(1) anómalo y los generadores ocultos incluidos (residuo por debajo de 10⁻²⁸ en diez arranques).
+* **Protón.** QQQL y uude quedan prohibidos en W por la clase de orden 3. Los contactos de K, mucho más débiles, no.
+
+Lo llamativo es el U(1) que sobra. No lo he elegido; sale del vacío. Normalizando la carga de u a 1:
+
+| Campo | Q | u | d | L | e | Hu | Hd | singletes netos |
+|---|---|---|---|---|---|---|---|---|
+| Carga | 0 | +1 | −1 | 0 | −1 | −1 | +1 | **tres con +1** |
+
+Es exactamente la tercera componente del **isospín derecho**, multiplicada por dos. Permite los tres Yukawas, también LHuN, y los tres singletes netos de carga +1 tienen las cargas de **tres neutrinos derechos**: hay 11 con +1 y 8 con −1. Prohíbe en cambio las masas de Majorana mientras no se rompa, de modo que ese U(1) debería romperse a menor energía. Que sean tres no es una predicción independiente: la anomalía de ese U(1) pide uno por familia.
+
+**Qué falta para llamarlo ejemplo de J fijo:** resolver F = D = 0. Los coeficientes se han tratado como libres, aunque la simetría oculta relaciona algunos, y no sé si los valores saldrían pequeños. Además, romper después el U(1) enciende campos nuevos y puede reabrir la cuenta. J no está calculado.
+
+### 3.5. El otro camino: que las cargas basten (*symbolic*)
 
 Si las cargas de los campos encendidos son independientes, no existe ninguna combinación neutra y J es constante sin necesidad de F: es un producto de coeficientes de W y K. Además D = 0 tiene solución única:
 
@@ -175,14 +203,15 @@ No es un camino protegido. Por §3.2, con orden 3, H roto y un patrón mínimo s
 
 * **R9024** (barrido): pasa a teorema con las hipótesis de §0. Conviene quitar «clase de orden 3» de sus hipótesis cuando hay una d ligera: se deduce.
 * **R9031** (184 contenidos, hasta cuatro parejas): lo completa el barrido de 205 sin tope. La conclusión de que la clase A2³ *prohíbe* esa solución no se sostiene como teorema.
-* **La escapatoria de juguete de relations-6 §6** sí se puede fijar: basta un singlete S de clase t con W ⊃ S(φχ + c(φχ)² + …). La anomalía de §3.2 cobra ese añadido: exige un grupo oculto sin romper o más contenido ligero.
+* **La escapatoria de juguete de relations-6 §6** sí se puede fijar: basta un singlete S de clase t con W ⊃ S(φχ + c(φχ)² + …). La anomalía de §3.2 cobra ese añadido: exige parte del grupo oculto sin romper o más contenido ligero.
 
 ## 5. Límites
 
 * Todo §2 supone SUSY, un axión universal, k_Y = 5/3 y una clase por tipo de campo. Los operadores permitidos podrían tener coeficiente pequeño; aquí solo se dice si la simetría los prohíbe.
 * ν es un balance para coeficientes genéricos. No prueba que exista solución de F = D = 0. No incluye efectos no perturbativos ni la ruptura de supersimetría, que también podrían fijar J.
 * La regla de ν está comprobada para caracteres con valores en Z₃. En los de Z₉ aparecen singletes netos en otras clases y hay que contarlos aparte.
-* La búsqueda de ν = 0 cubre soluciones ya guardadas con hasta cuatro parejas; no es un barrido nuevo.
+* La búsqueda de ν = 0 cubre 184 contenidos con hasta cuatro parejas y 21 con hasta tres (estos últimos calculados ahora).
+* En los vacíos con H sin romper el recuento usa rangos numéricos sobre un punto con D = 0. En 12 de 5201 conjuntos la regla de la anomalía no cuadra. En el 56 he visto la causa probable: valores muy pequeños tomados por cero en algunos arranques. No he repetido los 12 uno a uno, y por ese mismo ruido podría haberse escapado algún caso con ν_H = 0.
 * Contar campos con carga R frente a campos neutros es una idea conocida en la literatura de simetrías R. No he abierto esas referencias, así que no reclamo novedad para el criterio de §3.1.
 * No se ha ajustado α₃.
 
@@ -190,7 +219,7 @@ No es un camino protegido. Por §3.2, con orden 3, H roto y un patrón mínimo s
 
 * `relations7.py`: 200 casos al azar con fracciones exactas para las dos igualdades (c = 3, 5, 7, 9); 441 casos de fórmula contra enumeración, 0 diferencias.
 * `relations7_order9.py`: 205 de 205 contenidos; en cinco de ellos coincide con el código antiguo dentro de su tope de cuatro parejas.
-* `relations7_index.py`, `relations7_isolated.py`, `relations7_fixed.py`, `relations7_left.py`, `relations7_dflat.py`: ejecutados completos.
+* `relations7_index.py`, `relations7_isolated.py`, `relations7_hidden.py`, `relations7_56.py`, `relations7_fixed.py`, `relations7_left.py`, `relations7_dflat.py`: ejecutados completos.
 * `relations7_test.py`: prueba dirigida, pasa. `ruff check agents/opus-5.5-high`: pasa.
 * No se han ejecutado pytest ni Lean.
 
@@ -209,18 +238,22 @@ No es un camino protegido. Por §3.2, con orden 3, H roto y un patrón mínimo s
 | R9128 | Gravitational anomaly of the order 3 symmetry: nu = dim H − 14 − 2d modulo 3 | symbolic, numerical check |
 | R9129 | Minimal light patterns with the hidden group broken never have nu = 0 | symbolic |
 | R9130 | FC476E787E1E is the only stored content with nu = 0 and the hidden group broken; its forces have k = −2 | numerical |
+| R9133 | Content 56 with light {2d, e} (k = 1) leaves one U(1) and has 25 independent F equations for 25 unknowns: no structural obstacle to a fixed J, not solved | numerical |
+| R9134 | The U(1) left in content 56 acts as twice right isospin on the three families and the Higgs pair, with three net singlets of right-neutrino charge | numerical (integer charges) |
 | R9131 | Vevs with independent charges: J is constant and D = 0 gives \|phi_i\|^2 = M_i / (4 pi^2 k alpha') | symbolic |
 | R9132 | Tr q = 6 (2 A_3) for every anomalous U(1) in the 205 A2^3 contents | numerical |
 
-Dependencias: R9120 a R9124 de R8442; R9122 corrige la lectura de R9024; R9125 completa R9031; R9130 usa R9127, R9128 y R9023.
+Dependencias: R9120 a R9124 de R8442; R9122 corrige la lectura de R9024; R9125 completa R9031; R9130 y R9133 usan R9127, R9128 y R9023.
 
 ## 8. Siguiente paso
 
-Buscar ν = 0 con {Q, d, L} en M18, M19 y el resto de contenidos donde ya aparece. Hay que mirar sus caracteres de orden 3 con ese patrón y H roto, sin sorteos: es el único patrón de esta lista que combina las fuerzas de {Q} con la posibilidad de fijar J. Si alguno llega a cero, resolver F = D = 0 ahí y leer J. En paralelo, FC476E787E1E sirve para probar si el mecanismo funciona de verdad.
+Resolver F = D = 0 en el contenido 56, en el vacío del U(1). Son 25 incógnitas y los productos permitidos ya están identificados. Primero, comprobar con coeficientes genéricos si hay solución con valores pequeños. Si la hay, calcular J y ver si se acerca a uno sin ajustar nada. Después, encender un singlete de carga ±1 para romper el U(1) y volver a contar: ahí es donde J podría soltarse otra vez.
 
 ## 9. Archivos
 
-En `agents/opus-5.5-high/scripts/`: `relations7.py`, `relations7_order9.py`, `relations7_left.py`, `relations7_index.py`, `relations7_isolated.py`, `relations7_fixed.py`, `relations7_isolated.py`, `relations7_dflat.py`, `relations7_test.py`. Los datos llevan el mismo nombre en `agents/opus-5.5-high/data/`.
+En `agents/opus-5.5-high/scripts/`: `relations7.py`, `relations7_order9.py`, `relations7_left.py`, `relations7_index.py`, `relations7_isolated.py`, `relations7_fixed.py`, `relations7_isolated.py`, `relations7_hidden.py`, `relations7_56.py`, `relations7_dflat.py`, `relations7_test.py`. Los datos llevan el mismo nombre en `agents/opus-5.5-high/data/`.
+
+La lista de los 21 contenidos con tres parejas (54 MB) se ha borrado. Se rehace en unos 50 minutos con `relations3_order9.py CACHE SALIDA CLAVES 3`.
 
 Las etiquetas de los contenidos se leyeron con una función antigua que escribió algunos archivos auxiliares nuevos en el directorio temporal de `relations-3`. No cambió ninguno existente.
 

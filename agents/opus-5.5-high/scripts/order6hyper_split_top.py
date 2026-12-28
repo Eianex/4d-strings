@@ -12,12 +12,14 @@ from collections import Counter
 import numpy as np
 import order6_close as K
 import order6_full as f
+import order6_hyper as h6
 import order6_z3z3 as z
 import order6hyper_tree as tree
 import wminus_flags as W
 from origin8_twist import SIMPLE
 
 T = K.T
+h6.T = T                                                               # forms() keeps its own copy
 f.embed = lambda: (*T, None)                                          # flat() pads and cuts to 16
 
 
@@ -43,6 +45,15 @@ def signature(w, I, S):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "forms":                                        # forms OUT.pkl OUT.txt: only the tree input again for the stored representatives
+        with open(sys.argv[2], "rb") as fh:
+            reps = pickle.load(fh)
+        with open(sys.argv[3], "w") as out:
+            for n, (t, u, c, r, a, b) in enumerate(reps):
+                P = model(t, u, c, r)
+                w, I = z.chiral(*P, a, b)
+                out.write(tree.block(n, w, I, [2 * p for p in P]) + "\n")
+        sys.exit()
     with open(sys.argv[1], "rb") as fh:
         L = pickle.load(fh)
     with open(sys.argv[1] + ".tables", "rb") as fh:

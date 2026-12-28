@@ -14,6 +14,7 @@ import order6_class as cl
 import order6_close as K
 import order6_full as f
 import order6_residual as R
+import order6hyper_class as solver
 import order6hyper_forces as Fo
 from order6_z33_top import spec
 from order6_z36_end import prep
@@ -21,11 +22,13 @@ from order6_z36_end import prep
 T = K.T
 
 
-def row(rep, Y, cap=20_000_000):
+def row(rep, Y):
     P, _ = spec(*rep)
-    i, x, a, b, e = rep
-    if e:
-        a, b = -a, -b
+    a, b, e = rep[2:]
+    return {"id": list(rep), **numbers(P, *((-a, -b) if e else (a, b)), Y)}
+
+
+def numbers(P, a, b, Y):
     w, J, c, S, _, den = R.model(P, a, b, ["0"] * 16)
     v = w @ Y
     den = next(q for q in range(1, 2000) if np.abs(v * q - np.rint(v * q)).max() < 1e-7)
@@ -48,7 +51,7 @@ def row(rep, Y, cap=20_000_000):
             z["points" if sec in (1, 2) else "planes" if sec == 0 else "other"] += m
         where[k] = {p: m for p, m in z.items() if m}
     rows, sing, base = prep(w, J, c, S, Y * den, den)
-    so, _ = cl.solve(rows, sing, base, cap=cap, e_last=True)
+    so, _ = solver.solve(rows, sing, base)
     G, Ks = so["G"], so["Ks"]
     while G.shape[1] < Ks.shape[1]:
         G = np.c_[np.repeat(G, 4, 0), np.tile(np.arange(4), len(G))]
@@ -58,7 +61,7 @@ def row(rep, Y, cap=20_000_000):
     broken = 16 + len(roots) - 12
     n0, n2 = ((V == 0) * m).sum(1), ((V == 2) * m).sum(1)
     j = int(np.argmax(n0 - n2))
-    return {"id": list(rep), "group": f.group(S), "k_Y": str(Fr(2 * float(Y @ Y)).limit_denominator(1000)), "Y": [str(Fr(float(q)).limit_denominator(1000)) for q in Y], "pairs": n, "other charges": other, "families": where, "class 0, class 2, broken": [int(n0[j]), int(n2[j]), broken], "F count": int(n0[j] - n2[j] - broken + 3)}
+    return {"group": f.group(S), "k_Y": str(Fr(2 * float(Y @ Y)).limit_denominator(1000)), "Y": [str(Fr(float(q)).limit_denominator(1000)) for q in Y], "pairs": n, "other charges": other, "families": where, "class 0, class 2, broken": [int(n0[j]), int(n2[j]), broken], "F count": int(n0[j] - n2[j] - broken + 3)}
 
 
 if __name__ == "__main__":

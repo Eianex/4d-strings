@@ -15,10 +15,10 @@ from collections import Counter
 from fractions import Fraction
 
 import numpy as np
+import origin3_quarks as qk
 import origin16_masses as M
 import origin16_rules as R
 import origin16_whole as Wh
-import origin3_quarks as qk
 import wminus_charges as C
 import wminus_flags as W
 

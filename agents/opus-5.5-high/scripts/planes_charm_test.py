@@ -3,6 +3,7 @@
 
 import itertools
 import json
+from fractions import Fraction
 
 import numpy as np
 import planes_charm_rules as PR
@@ -97,3 +98,22 @@ def test_orders_of_213():
     assert m.all_orders(np.array([0] * 18 + [3, 0, -3]))
 
 
+
+
+def test_three_line_model():
+    """A stored model with a third line: spectrum, D = 0 with every extra boson broken, no light Higgs by itself, bottom row open for the three Q."""
+    import planes_charm_third_orders as O3
+
+    s = json.load(open(PR.DATA / "planes_charm.json"))["three lines"][0]
+    w, y = np.array(s["w"]) / 2, np.array([float(Fraction(v)) for v in s["Y"]])
+    assert T3.net(T3.contents(*(T3.raw(w)[i] for i in (0, 1, 2)), y)) == T3.GOAL and np.isclose(2 * y @ y, 17 / 3)
+    S = Z.Study(s)
+    S.z, S.a = np.zeros((len(S.p), 1), int), np.ones((1, 1), int)
+    on, rank, (fi, left) = S.flat(0)
+    assert (len(on), rank, bool(fi), left) == (120, 12, True, 0)
+    m = O3.Model3(s)
+    O3.group(m)
+    f = {k: m.fields(k) for k in ("Q", "d", "Hu", "Hd", "Hd_")}
+    H3 = next(x for a, x in f["Hu"] if a == 3)
+    assert PR.best(m, [(H3, z) for _, z in f["Hd_"]]) == (True, 4)
+    assert [PR.best(m, [(dict(f["Q"])[i], d, h) for _, d in f["d"] for _, h in f["Hd"]])[1] for i in (1, 2, 3)] == [4, 4, 4]

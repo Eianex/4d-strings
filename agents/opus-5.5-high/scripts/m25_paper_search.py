@@ -93,3 +93,33 @@ class Neutral:
         if r.x is None:
             return r.status, None
         return r.status, {**{k: (float(r.x[2 * n + i]), "core") for i, k in enumerate(on)}, **{free[i]: float(r.x[n + i]) for i in range(n) if r.x[i] > .5}}
+
+
+def single_copies(seconds=20):
+    """Every choice with ONE plane copy of psi, phi along copy 0, the two top vevs parallel and all other vevs in single copies: how many give one light pair with a point H_u, and how many of those have F = D = 0."""
+    from collections import Counter
+
+    from asym_planes2_tensors import EPS, C
+    from m25_paper_model import load, split
+    s, ch = load(0)
+    N, e, u, res = Neutral(s), np.eye(3), np.array([0, 1., 1.3]), Counter()
+    sets = {tuple(split(s, c)[0]) for c in ch if len(split(s, c)[1]) == 2}
+    bits = list(itertools.product((0, 1), repeat=3))
+    size = 1 + .3 * np.arange(3)
+    for live in sorted(sets):
+        psi, v2, de = (10, 33, 46) if 10 in live else (3, 35, 43)
+        for k, ph, dd, al, b, g in itertools.product(range(3), (1, 0), (0, 1), (0, 1), bits, bits):
+            if not al and any(b):
+                continue
+            h, a, be, ga = ph * e[0], al * e[-k % 3], np.array(b) * size, np.array(g) * size
+            M = np.block([[np.einsum("ahc,c", EPS, h), np.einsum("pxay,x,y->ap", C, a, be)], [np.einsum("ibhy,i,y->bh", C, e[k], ga), np.einsum("pbxy,x,y->bp", C, dd * u, ga)]])
+            if np.linalg.matrix_rank(M, tol=1e-9) < 5 or np.abs(M[:, 0]).max() > 1e-9:
+                res["not one light pair with a point H_u"] += 1
+                continue
+            fixed = {psi: e[k], 26: u, v2: .7 * u, de: dd * .6 * u, 53: h, 45: ga} | ({44: a, 54: be} if al else {})
+            res[f"one light pair, solver status {N.solve(live, fixed, seconds=seconds)[0]} (2 = no vacuum)"] += 1
+    return len(sets), dict(res)
+
+
+if __name__ == "__main__":
+    print(single_copies())

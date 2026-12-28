@@ -159,7 +159,7 @@ def solution(size=.01, start=seed, **k):
     s, _ = load(0)
     g = Gauge(s)
     x = start(**k)
-    y, err, t = g.solve({a: v * .1 for a, v in x.items()}, size / np.abs(g.A).max())
+    y, err, t = g.solve({a: v * size**.5 for a, v in x.items()}, size / np.abs(g.A).max())
     return s, g, y, err, t
 
 

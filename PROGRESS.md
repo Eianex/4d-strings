@@ -1,5 +1,14 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · La parte masiva decide el signo en 1005
+
+**R2420, numérico.** En 1005 el término sin masa aporta −131,83 a la
+integral, los masivos emparejados +190,62 y los niveles desajustados
+−49,01. El signo se invierte al convertir a energía. En 1114 la energía
+también es negativa aunque el término sin masa ya tenía ese signo.
+No se infiere estabilidad de estos valores.
+[Cuadratura y límites](notes/astra-flat-trace.md).
+
 ## 28 de diciembre de 2026 · Signo de la energía a un lazo por cortes de la integral
 
 **R2418–19.** En el dominio estándar, los niveles emparejados y los

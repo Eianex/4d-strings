@@ -17,7 +17,7 @@ import numpy as np
 from origin19_lp import setup
 from origin25_frames import FAM, lefts
 from origin25_shifts import Family
-from origin25_square import h_units, no_right, oscillators
+from origin25_square import h_units, no_right, oscillators, sector
 
 
 def counts(F, c, v):
@@ -57,9 +57,9 @@ def counts(F, c, v):
             E = (e + float(o)) * M
             if E < 1e-6:
                 assert abs(E - round(E)) < 1e-5
-                y = float(v @ x + float(p)) * M * 4
+                y = float(v @ x + float(p)) * M * GRID
                 assert abs(y - round(y)) < 1e-4
-                out[k][round(E), round(y) % (4 * M)] += z
+                out[k][round(E), round(y) % (GRID * M)] += z
     return out
 
 
@@ -69,17 +69,17 @@ def solve(F, v):
     idx = {u: i for i, u in enumerate(unk)}
     free = []
     for c in range(n + 1):
-        two = n == 6 and c == 3
+        two = n == 6 and c == 3 and abs(F.sector(3)[4] - 4) < 1e-6
         deg = 1 if c in (0, n) or two else round(float(np.sqrt(F.sector(c)[4])))
         for t in counts(F, c, v).values():
             uni = {}
-            for s in range(4 * M if c else 1):
+            for s in range(GRID * M if c else 1):
                 for sg in ((4, -4) if two else (0,)):
                     vec, ok = np.zeros(len(unk)), True
                     for (E, y), z in t.items():
                         for extra in ((0, sg) if two else (0,)):
-                            u = (c, E, ((y + s) // 4 + extra) % M)
-                            if (y + s) % 4 or u not in idx:
+                            u = (c, E, ((y + s) // GRID + extra) % M)
+                            if (y + s) % GRID or u not in idx:
                                 ok = False
                                 break
                             vec[idx[u]] += z * deg
@@ -102,6 +102,7 @@ def solve(F, v):
     return out
 
 
+GRID = 72                                                              # phases are whole multiples of 1/(72 N)
 SETUP = {}
 
 if __name__ == "__main__":
@@ -111,6 +112,9 @@ if __name__ == "__main__":
     for i in [int(x) for x in sys.argv[3:]] or range(len(d)):
         x = d[i]
         F = Family(fam[x[1], x[2]], x[5], FAM[kind][1])
+        if x[7][0] == "open" and sector(F, 2, x[6])[0] == "forced":
+            print(i, x[1], x[2], F.mult, "several ground states in sector 2: both signs of g, a tachyon stays")
+            continue
         r = solve(F, x[6])
         print(i, x[1], x[2], x[7], "units", h_units(F, x[6]), "| choices that solve the relations:", None if r is None else sum(b[0] < 1e-8 for b in r))
         for b in r or []:

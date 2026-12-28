@@ -4,6 +4,7 @@ from collections import Counter
 from math import gcd
 
 import numpy as np
+from origin20_room import short
 from origin25_frames import classes, lefts, right_action
 from origin25_scan import number
 from origin25_shifts import GEN, Family, right_levels
@@ -32,8 +33,40 @@ def levels(F, v):
     return True
 
 
+def six(rng, times=300):
+    """K = Z^(6,2) with any right plane kept by the quarter turn: largest value found of the least w_R^2 of the vectors of norm 1 and the null ones (the proof gives at most 1/2)."""
+    top = 0
+    J = np.array([[0, 1], [-1, 0]])
+    eta = np.diag([1.] * 6 + [-1.] * 2)
+    R = np.kron(np.eye(4), J)
+    for _ in range(times):
+        x = np.r_[rng.normal(size=6), 0, 0]
+        x *= rng.random()**.2 / np.linalg.norm(x)
+        x[6] = 1.
+        N = np.array([x, x @ R]) / np.sqrt(-(x @ eta @ x))
+        G = eta + 2 * (N @ eta).T @ (N @ eta)
+        w = short(G, 2.0 + 1e-9)
+        n = np.round(np.einsum("ij,jk,ik->i", w, eta, w)).astype(int)
+        r = ((w @ eta @ N.T)**2).sum(1)
+        # a vector of norm -1 with left part below 1/2 gives a unit of its complement
+        k = (n == 1) | (n == 0)
+        best = r[k].min() if k.any() else 9
+        if best > .5 + 1e-9:
+            for y in w[n == -1]:
+                c = short(G, 12.)
+                c = c[(np.abs(c @ eta @ y) < 1e-9) & (np.abs(c @ eta @ (y @ R)) < 1e-9)]
+                m = np.einsum("ij,jk,ik->i", c, eta, c)
+                q = ((c[np.abs(m - 1) < 1e-9] @ eta @ N.T)**2).sum(1)
+                best = min(best, q.min() if len(q) else 9)
+        top = max(top, best)
+    return top
+
+
 def main():
     rng = np.random.default_rng(0)
+    top = six(rng)
+    assert top <= .5 + 1e-9
+    print("Z^(6,2): largest least w_R^2 in 300 planes", round(top, 4))
     for M, n, kind, name, tr in (["D6"], 4, "quarter", "E8E8E8", 16), (["D6"], 4, "quarter", "D6D6D6D6", 4), (["D6"], 4, "quarter", "A11D7E6", 4), (["E6"], 6, "sixth", "E8E8E8", 0), (["E6"], 6, "sixth", "E6E6E6E6", None):
         L = next(x for x in lefts(M) if x.name == name)
         for m, _ in classes(L, L.autos()):

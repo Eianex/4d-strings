@@ -171,7 +171,7 @@ class Family:
             for c in itertools.product(range(m), repeat=r):
                 x = np.array(c) @ big
                 y = np.round((x @ inv) % 1, 6) % 1
-                pts.setdefault(tuple(y), y @ sm)
+                pts.setdefault(tuple(y), (x @ inv) @ sm)
                 if len(pts) == m:
                     break
             assert len(pts) == m
@@ -306,7 +306,7 @@ def lll_frame(B):
     return vt[s > 1e-8]
 
 
-GEN = {4: (1, 3), 6: (1, 5)}
+GEN = {3: (1, 5), 4: (1, 3), 6: (1, 5)}
 
 if __name__ == "__main__":
     kind = sys.argv[1]

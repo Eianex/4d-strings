@@ -285,6 +285,8 @@ def right_action(L, m, kind):
         h = np.flatnonzero(np.abs(n - .5) < 1e-6)
         assert len(h) == 2 and len(z) == 4, (L.label(), n)
         return (im[h[0]] == z[h[1]]).all()
+    if kind == "third":                                                # third turn with (-1)^F in the group
+        return (im == z).all()
     if kind == "sixth":
         return ((im + z) % d == 0).all()
     if kind == "quarter2":                                             # like i on Z[i]^2/2 with the form of U(2)^2
@@ -322,7 +324,7 @@ def model(z, im, n):
     return False
 
 
-FAM = {"quarter": (["D6"], 4), "quarter2": (["D4", "D4"], 4), "sixth": (["E6"], 6), "sixth2": (["D4", "A2"], 6)}
+FAM = {"third": (["E6"], 3), "quarter": (["D6"], 4), "quarter2": (["D4", "D4"], 4), "sixth": (["E6"], 6), "sixth2": (["D4", "A2"], 6)}
 
 
 def families(kind):

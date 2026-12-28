@@ -61,6 +61,8 @@ def sector(F, k, v):
                 if abs(e[i] + float(o) - float(l)) > 1e-6:
                     continue
                 any_ = True
+                if n == 6 and k == 2 and F.sector(2)[4] > 1.5:                    # several ground states: g acts on their finite Heisenberg group by x -> 1/x, so it is not a number and takes both signs
+                    return "forced", {}
                 if length > 1:
                     if length == s:
                         return "forced", {"moved": True}
@@ -90,16 +92,17 @@ def h_units(F, v):
 
 
 def no_right(F, d):
-    """Sector of h: momenta w = n v + d with w_R = 0.
-    n = 4: g^4 has the phase w.phi^2 w/2 = w_R^2 mod 1 on II_(18,2), so d is in the class of C*/C glued to (x + y)/2, the one of norm 1 mod 2.
-    n = 6: g^6 has the phase w.phi^3 w/2, a multiple of 1/2, so 2 d is in C."""
+    """Sector of h: momenta w = n v + d with w_R = 0.  g^n has the phase w.phi^(n/2) w/2 on II_(18,2), phi^(n/2) = -1 on the right plane: for a vector (c, p) it is (c.tau^(n/2) c + p^2)/2,
+    p^2 = c^2 mod 2.  This is b.c with b in the left space, so w_R = 0 when d - b is in C."""
     if not len(d):
         return np.zeros(0, bool)
-    if F.n == 6:
-        return np.abs(2 * d @ F.L.dual.T - np.round(2 * d @ F.L.dual.T)).max(1) < 1e-6
-    inside = np.abs(d @ F.L.dual.T - np.round(d @ F.L.dual.T)).max(1) < 1e-6
-    n = (d * d).sum(1) % 2
-    return ~inside & (np.abs(n - 1) < 1e-6)
+    D = F.L.dual
+    if F.n % 2:                                                        # phi^n = 1 without a sign
+        x = d @ D.T
+        return np.abs(x - np.round(x)).max(1) < 1e-6
+    b = np.einsum("ij,ij->i", D, D @ F.pw[F.n // 2] + D) / 2 @ F.L.C
+    x = (d - b) @ D.T
+    return np.abs(x - np.round(x)).max(1) < 1e-6
 
 
 if __name__ == "__main__":

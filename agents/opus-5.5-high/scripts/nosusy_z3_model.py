@@ -73,6 +73,9 @@ def shell(blocks, cap):
     return out
 
 
+RIGHT = {}
+
+
 class Model:
     def __init__(self, torus, v, delta, susy=False):
         """v, delta: 25 numbers (8 + 8 + 3 x 3)."""
@@ -82,7 +85,7 @@ class Model:
         self.r = np.array([[0, *PHI], [1, 0, 0, 0]])
         self.s = np.array([np.tile(SR, 3), np.zeros(9)])
         self.g = self.V @ self.V.T - self.r @ self.r.T - self.s @ self.s.T
-        self.susy = susy
+        self.susy, self.memo = susy, {}
         ok = [3 * self.g[0, 0] / 2, self.g[1, 1], self.g[0, 1] / 2]
         if susy:
             ok = ok[:1]
@@ -92,16 +95,22 @@ class Model:
 
     def left(self, a, c, cap=2.):
         s = a @ self.V
-        x = [E8 + short(s[8 * i:8 * i + 8]) for i in (0, 1)]
+        if tuple(a) not in self.memo:                                  # the E8 + E8 part does not depend on the class
+            self.memo[tuple(a)] = shell([y[(y * y).sum(1) <= 2 + 1e-9] for y in (E8 + short(s[8 * i:8 * i + 8]) for i in (0, 1))], 2.)
+        x = [self.memo[tuple(a)]]
         x += [plane(AL, WL, c[i], 12) + wrap(s[16 + 3 * i:19 + 3 * i]) for i in range(3)]
         return shell([y[(y * y).sum(1) <= cap + 1e-9] for y in x], cap)
 
     def right(self, a, c, cap, fermions):
+        k = tuple(a), c, cap, fermions
+        if k in RIGHT:
+            return RIGHT[k]
         s, t = a @ self.s, a @ self.r
         x = [plane(AR, WR, c[i], 8) + s[3 * i:3 * i + 3] for i in range(3)]
         n = np.array(list(itertools.product(np.arange(-2, 3) + (.5 if fermions else 0), repeat=4)))
         n = n[np.round((n - (.5 if fermions else 0)).sum(1)).astype(int) % 2 == (0 if fermions else 1)] + t
-        return shell([n, *x], cap)
+        RIGHT[k] = shell([n, *x], cap)                                 # the right side is the same for all models
+        return RIGHT[k]
 
     def states(self, cap, fermions, rcap):
         """[(sector, left vectors, right vectors)] with p^2 <= cap, R^2 <= rcap; every pair of the entry is kept by the projections and has p^2 - R^2 = cap - rcap."""

@@ -3,7 +3,7 @@ r"""All strings E8 x E8 x E6 (left), E6 (right) divided by g = turn of order 3 x
 
 A pure left shift V of order 6 fixes everything: v = 4V (order 3), delta = 3V (order 2).  Classes of V: Kac labels, sum m_i s_i = 6 in each factor, 6V in the root lattice.
 No draws: finite list.  Tachyons: only delta decides (turned sectors have none).
-For each model: gauge algebra, tachyons, N_b - N_f, and the index of (3, 2) for every pair of simple factors SU(3), SU(2): chiral states minus conjugates, hidden multiplicity included.
+For each model: gauge algebra, tachyons, N_b - N_f, and the net number of every representation (chiral states minus conjugates, hidden multiplicity included).
 Run: python FILE list | python FILE scan OUT
 """
 import itertools
@@ -16,10 +16,11 @@ from nosusy_z3_model import AL, E8, WL, Model, plane
 
 
 def simple(roots, rng):
+    """A positive root x is simple if no smaller positive root y has x.y = 1 (then x - y would be a positive root)."""
     f = roots @ rng
-    pos = roots[f > 0]
-    s = {tuple(np.round(x + y, 4) + 0.) for x, y in itertools.combinations(pos, 2)}
-    return np.array([x for x in pos if tuple(np.round(x, 4) + 0.) not in s])
+    pos, f = roots[f > 0], f[f > 0]
+    bad = (np.abs(pos @ pos.T - 1) < .01) & (f[None] < f[:, None])
+    return pos[~bad.any(1)]
 
 
 def algebra(roots, seed=8):
@@ -112,10 +113,27 @@ def triples():
     return out, len(k8), len(k6)
 
 
-def index(p, c, w):
-    """chiral (3, 2) minus (3bar, 2) for simple roots c (two) and w (one)."""
-    x, y = np.round(p @ c.T).astype(int), np.round(p @ w[0]).astype(int)
-    return int(((x == [1, 0]).all(1) & (y == 1)).sum() - ((x == [0, 1]).all(1) & (y == 1)).sum())
+def nets(p, al):
+    """Chiral minus conjugate states.  single: {factor: {norm of the fundamental weight x 60: net}}, pairs: {"i,j": net matrix} for the pairs of small factors.
+    A highest weight e_i counts +1 for the representation i, a lowest weight -e_i counts +1 for its conjugate."""
+    lab = [np.round(p @ s.T).astype(int) for _, s in al]
+    single, pair = {}, {}
+    for i, (_, s) in enumerate(al):
+        w = np.linalg.inv(s @ s.T).diagonal()
+        for k in range(len(s)):
+            e = np.eye(len(s), dtype=int)[k]
+            n = int((lab[i] == e).all(1).sum() - (lab[i] == -e).all(1).sum())
+            if n:
+                single.setdefault(str(i), {})[str(int(round(60 * w[k])))] = n
+    small = [i for i, (n, _) in enumerate(al) if n in ("A1", "A2", "A3", "D3")]
+    for i, j in itertools.permutations(small, 2):
+        if len(al[i][1]) < len(al[j][1]) or (len(al[i][1]) == len(al[j][1]) and i > j) or len(al[i][1]) == 1:
+            continue
+        a, b = np.eye(len(al[i][1]), dtype=int), np.eye(len(al[j][1]), dtype=int)
+        m = [[int(((lab[i] == x).all(1) & (lab[j] == y).all(1)).sum() - ((lab[i] == -x).all(1) & (lab[j] == -y).all(1)).sum()) for y in b] for x in a]
+        if np.any(m):
+            pair[f"{i},{j}"] = m
+    return single, pair
 
 
 def analyse(V):
@@ -125,12 +143,14 @@ def analyse(V):
     al = algebra(st["roots"])
     a, p, r = st["fe"]
     p = p[r[:, 0] > 0]
-    ix = {}
-    for i, (n, c) in enumerate(al):
-        for j, (k, w) in enumerate(al):
-            if n == "A2" and k == "A1":
-                ix[f"{i},{j}"] = index(p, c, w)
-    return {"algebra": [x[0] for x in al], "tachyons": st["tachyons"], "n": st["n"], "scalars": len(st["sc"][0]), "fermions": len(p), "index": ix, "v": v.tolist(), "delta": d.tolist()}
+    single, pair = nets(p, al)
+    zz = np.random.default_rng(1).normal(size=(3, 25))
+    zz[:, 16:] -= np.repeat(zz[:, 16:].reshape(3, 3, 3).mean(2), 3, 1)
+    ab = [((p @ z)**3).sum() - (p @ z).sum() * (z @ z) / 4 for z in zz]
+    return {"algebra": [x[0] for x in al], "tachyons": st["tachyons"], "n": st["n"], "scalars": len(st["sc"][0]), "fermions": len(p), "single": single, "pair": pair, "anomaly": float(np.abs(ab).max()), "T2": float((p.sum(0)**2).sum()), "v": v.tolist(), "delta": d.tolist()}
+
+
+R8 = E8[np.abs((E8 * E8).sum(1) - 2) < .1]
 
 
 if __name__ == "__main__":

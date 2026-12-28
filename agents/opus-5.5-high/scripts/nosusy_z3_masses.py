@@ -4,8 +4,9 @@ r"""One-loop masses of all massless scalars of a string of nosusy_z3_model  (tas
 Both sides are free bosons and every vertex is a pure exponential, so the torus two-point function is a lattice sum:
     F(z) = tau_2^-1 |eta|^-4 eta^-22 conj(eta^-10) |theta1'/theta1(z)|^4 (1/6) sum over (a, b) of phase x sum_lambda (-1)^F (1/3) sum_w e(z q.lambda_L) conj e(z w.lambda_R) ...
 m^2 = pole + smooth in units g_a^2 M_s^2/(48 pi^2), g_a^2 = g^2/2 (as e6_z6i_twopoint):
-    smooth = -(3/(4 pi^4)) int_F d^2tau/tau_2^2 Re tau_2 int d^2z F(z),    pole = -sum_i r_i q.D_i,   D_i = (3/pi) int_F d^2tau/tau_2^2 <lambda_L lambda_i>.
-Run: python FILE check | python FILE TORUS NAME   (models of `MODELS`)
+    smooth = -(3/(4 pi^4)) int_F d^2tau/tau_2^2 Re tau_2 int d^2z F(z),    pole = +sum_i r_i q.D_i,   D_i = (3/pi) int_F d^2tau/tau_2^2 <(-1)^F lambda_L lambda_i>
+(sign: with supersymmetry it is q.Tr q, the usual Fayet-Iliopoulos term).
+Run: python FILE check | python FILE TORUS NAME   (models of `MODELS`, or E and the number of a string in su5.json)
 """
 import json
 import pickle
@@ -137,14 +138,15 @@ def fields(M):
 
 def weights(y, roots):
     """Number of weights of the Weyl orbit (all the scalars have q^2 = 2 at level 1: the orbit is the whole multiplet)."""
-    seen, new = {tuple(np.round(y, 4) + 0.)}, [y]
+    if not len(roots):
+        return 1
+    seen, new = {tuple(np.round(roots @ y).astype(int))}, [y]          # a weight is known by its integer products with the roots
     while new:
-        x = np.array(new)
-        new = []
-        p = x @ roots.T
-        for i, j in zip(*np.nonzero(p > 1e-6), strict=True):
-            z = x[i] - p[i, j] * roots[j]
-            k = tuple(np.round(z, 4) + 0.)
+        x = new.pop()
+        p = roots @ x
+        for j in np.flatnonzero(p > .5):
+            z = x - np.round(p[j]) * roots[j]
+            k = tuple(np.round(roots @ z).astype(int))
             if k not in seen:
                 seen.add(k)
                 new.append(z)
@@ -178,12 +180,12 @@ def run(M, name, verbose=True):
     D = np.array([ms.integrate(c[:, k], nd)[0] for k in range(3)]) * 3 / PI
     rows = []
     fe = st["fe"]
-    sg = -(fe[2][:, 1:4] @ np.ones(3)) / 3
+    sg = fe[2][:, 1:4] @ np.ones(3) / 3
     sa = st["sc"][2][:, 1:4] @ np.ones(3) / 3
-    T = -(sa @ st["sc"][1] + sg @ fe[1])
+    T = sa @ st["sc"][1] - sg @ fe[1]
     for k, x in enumerate(fl):
         rows.append({"sector": [int(s) for s in x[0]], "dim": x[4], "copies": x[3], "q": q[k].round(6).tolist(), "smooth": float(tot[k]), "error": float(err[k]),
-                     "pole": float(-(x[2][1:4] @ D[:, k])), "pole from massless states": float(-(q[k] @ T))})
+                     "pole": float(x[2][1:4] @ D[:, k]), "pole from massless states": float(q[k] @ T)})
     return rows
 
 
@@ -199,8 +201,13 @@ if __name__ == "__main__":
     else:
         tor, name = sys.argv[1:3]
         susy = len(sys.argv) > 3
-        v = MODELS[name]
-        rows = run(Model(tor, v, fix(v, D16), susy), f"{tor}{name}{'s' if susy else ''}")
+        if tor == "E" and name not in MODELS:                          # number of a string in a list of nosusy_z3_class / nosusy_z3_su5
+            m = next(x for x in json.loads((TMP / "su5.json").read_text()) if x["i"] == int(name))
+            v, d = m["v"], m["delta"]
+        else:
+            v = MODELS[name]
+            d = fix(v, D16)
+        rows = run(Model(tor, v, d, susy), f"{tor}{name}{'s' if susy else ''}")
         (TMP / f"m_{tor}{name}{'s' if susy else ''}.json").write_text(json.dumps(rows))
         for r in rows:
             print(r["sector"], "dim", r["dim"], "x", r["copies"], "smooth", round(r["smooth"], 2), "+-", round(r["error"], 2), "pole", round(r["pole"], 2), round(r["pole from massless states"], 2), "total", round(r["smooth"] + r["pole"], 2))

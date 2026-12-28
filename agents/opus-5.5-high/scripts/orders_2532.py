@@ -7,11 +7,11 @@ Loops: the bosonised charges are conserved on every surface, so the same rule ho
 Weights that belong to the sextet and to the charged weak triplet are taken out of the lists of u and e.
 Everything is a NECESSARY condition: no amplitude is computed.
 Rule      orders with a set of vevs
-z3        class of the gauge neutral pairs in the group of all the rules (plane point)
+classes   charge of the gauge neutral mass terms under the discrete part of the rules (plane point)
 build     tables for three points and several sets of vevs -> data/orders_2532.json   (needs CACHE with orb0.pkl)
 masses, exponents   sizes x^n, or loop * x^n', of the masses, and powers of x of the couplings left on the three light families
 forces    least miss of the three forces at x (two loops, no_partners.fit), each mass free within a factor `slack`
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [--build CACHE]   (build: 10 minutes, 1 GB; without it 3 minutes)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [--build CACHE]   (build: 15 minutes, 1 GB; without it 7 minutes)
 """
 
 import argparse
@@ -246,8 +246,39 @@ def fit(fields, xs, slack, floor=1e3):
     return best
 
 
+def freed(t, free):
+    """(least miss, x, 1/g coupling) when the masses of the types in `free` are chosen freely and the rest follow x with coefficients one."""
+    from scipy.optimize import linprog
+    best = NO, None, None
+    for x in np.exp(np.arange(log(1e-4), 0, 0.1)):
+        fields = masses(t, x)
+        a = np.array([[4 / 6 * float(z) / 2 / np.pi for z in npa.slope(npa.TYPES[k])] for k, _ in fields]).T
+        A = np.block([[a, -np.ones((3, 1))], [-a, -np.ones((3, 1))]])
+        for c in np.arange(4, 25, 1.0):
+            top = log(tr.string_mass(c) / 1e3)
+            if any(v > top for k, v in fields if k not in free):
+                continue
+            r = npa.light(tr.string_mass(c), 2) - npa.LEVEL * c
+            q = linprog(np.r_[np.zeros(len(fields)), 1], A_ub=A, b_ub=np.r_[r, -r], bounds=[*((0, top) if k in free else (v, v) for k, v in fields), (0, None)], method="highs")
+            best = min(best, (float(q.fun), float(x), float(c)), key=lambda z: z[0])
+    return best
+
+
+def classes(m):
+    """{type: {(sector, sector): charge under the Z3 of the rules}} of the gauge neutral mass terms, at the plane point (e6_proton_masses_2532: the group of all the rules is Z^11 x Z12, and its torsion part acts on neutral terms as Z3)."""
+    import e6_proton_masses_2532 as pm
+    q, w, out = pm.Quotient(m), matter(m), {}
+    for k in KINDS:
+        for f, g in itertools.product((m.F[i] for i in w[k]), (m.F[j] for j in w[k + "b"])):
+            if not any(f["L"][:14] + g["L"][:14]):
+                c = q.cls([*(int(t) for t in f["L"] + g["L"]), f["a"] + g["a"], f["al"] + g["al"], -1])
+                assert not any(c[1:]) and c[0] % 4 == 0
+                out.setdefault(k, set()).add((f["k"], g["k"], c[0] // 4))
+    return out
+
+
 def scan(t, slacks=(1, 3), grid=None):
-    grid = np.exp(np.arange(log(1e-3), 0, 0.1)) if grid is None else grid
+    grid = np.exp(np.arange(log(1e-4), 0, 0.1)) if grid is None else grid
     return {s: [(float(x), *fit(masses(t, x), np.arange(4, 25, 0.5), s)[:2]) for x in grid] for s in slacks}
 
 
@@ -292,6 +323,7 @@ def measured(big=3.85e17):
 
 def analyse():
     d = json.loads(DATA.read_text())
+    print("Z3 charge of the neutral mass terms", classes(fi.model()))
     print("couplings at the string scale", {k: float(f"{v:.1e}") for k, v in measured().items()})
     goal = npa.target(tr.string_mass(16), 2)
     print("forces ask for Lam / K =", round(goal[1] / goal[0], 3))
@@ -306,6 +338,8 @@ def analyse():
                     x, e, inv = min(v, key=lambda z: z[1])
                     line.append(f"factor {s}: least miss {e:.2f} at x = {x:.3f}, 1/g coupling {inv}")
             print(*line, flush=True)
+            if point == "generic" and all(z < NO for _, z in c):
+                print("   one more mass chosen:", {" + ".join(f): [round(z, 3) for z in freed(t, f)] for f in (("Q",), ("O",), ("T",), ("d",), ("L",), ("S",), ("O", "T"))})
             if point == "generic":
                 for z, h in enumerate(t["yukawas"]["up"]):
                     print("   doublet", h["doublet"], exponents(t, {z: 0}))

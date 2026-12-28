@@ -1,5 +1,7 @@
 # M15 llega a la ventana del protón y las fuerzas en ceros completos de una W cortada; la serie aún no está bajo control
 
+> **Nota (integración 34, 28 de diciembre de 2026).** (1) **Higgs (R8711).** Las ecuaciones escritas de memoria se han comparado con las de [high-scale.md](high-scale.md), ya contrastadas con arXiv:1307.3536. Los términos escritos son correctos. Faltan los débiles a dos lazos, que suben λ unas 0,003. Por eso tan β en B pasa de 1,6 a 1,7 (entre 1,5 y 1,8 con errores y mezcla de stops), y en D es 1,55. **Es falso que a 10¹⁰ GeV no haya solución:** el límite de arriba es 5·10¹¹ GeV (R8740). El conflicto con la Yukawa del b sigue igual. (2) **Grado 6.** En A–F y S todo coeficiente desde grado 5 es sorteado: ni los valores antiguos ni los corregidos de `degree6-audit` entran. Ponerlos movería B y D; **no se han vuelto a resolver**. Es la tarea de `m15-exact`. (3) Los dos últimos grados pesan entre el 45 y el 68 %; el mensaje del tablero decía 42. (4) R8700 y R8707 se registran como *numerical*: son cuentas finitas de un programa. (5) La cuenta del protón en los cinco puntos de relations-4 no está guardada en el repositorio.
+
 Tarea `m15-window`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8700 a R8713, sin revisar. Continúa [d-couplings.md](d-couplings.md), [relations-4.md](relations-4.md) y [m16.md](m16.md). M15 = 3D9BBDB6B447.
 
 **Son ceros para coeficientes genéricos, no vacíos de la cuerda.** W se corta a grado 8, 9 o 10. Los coeficientes cúbicos y de cuarto grado son exactos; los demás, sorteados.

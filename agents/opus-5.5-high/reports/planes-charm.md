@@ -8,7 +8,7 @@
 | La media vuelta de los tres planos y ningún bosón (3, 2) | el número de tríos de Q de los planos es par: **tres Q es imposible**, con cualquier número de líneas | un modelo con un solo trío | Es demostración |
 | Simetría **ordinaria** (W no cambia), cargas eléctricas enteras, las tres familias con masa, un par de Higgs | no puede prohibir la masa del Higgs (ya era R7361 y R8722; aquí, otra derivación) | un elemento de orden 2, 3 o 4 que lo haga | Prueba, más barrido de cargas. Orden 2: 0 de 8192 en cada modelo de tres líneas |
 | Simetría ordinaria, un plano sin línea, un par de Higgs, u ligeras **no** copias | las tres u tienen cargas distintas: **solo una recibe masa**. No hay charm | tríos netos de u en puntos múltiplos de 3 | Demostración con esas hipótesis |
-| Lo mismo con **tres** pares de Higgs, orden 3 | la masa de todo pide que el término de Fayet-Iliopoulos se cancele solo | un juego de vevs con D = 0 | Sí, lista completa en los 27 modelos: @@FI@@ |
+| Lo mismo con **tres** pares de Higgs, orden 3 | la masa de todo pide que el término de Fayet-Iliopoulos se cancele solo | un juego de vevs con D = 0 | Sí, lista completa en los 27 modelos: 0 de 7503 |
 | Todos los singletes encendidos, ninguna simetría | **no hay ceros exactos**: el Higgs de 213 recibe masa a orden 8 y el charm con él llega a orden 9 | un cero a todo orden | Sí, 27 de 27 modelos: ninguno |
 | Tres Q copias, u no copias, cargas enteras | **k_Y ≥ 17/3**, y las tres fuerzas no se juntan sin pares de Q | k_Y = 5/3 sin SU(5) entero | Es relación, no accidente de la lista |
 
@@ -75,10 +75,10 @@ Hay una excepción posible en la cuenta: que los tríos netos de u y de d en pun
 **Tres pares de Higgs (R9304).** Lo busqué en los 27 modelos guardados: todas las simetrías ordinarias de orden 3 que tratan igual los puntos del plano sin línea.
 
 - Por cargas, el patrón existe en 9 clases, siempre con k_Y = 17/3.
-- **Ninguno admite D = 0.** @@FI2@@
+- **Ninguno admite D = 0.** Son 7503 juegos de vevs distintos y en todos el término de Fayet-Iliopoulos queda sin cancelar. Control: con todos los singletes encendidos, la misma rutina lo cancela en los 27 modelos.
 - Se entiende: con tres pares, si toda masa sale de W, la identidad de anomalías obliga a que esos mismos términos cancelen el Fayet-Iliopoulos. Si no se cancela, falta alguna masa.
 
-*Numérico, lista completa para el orden 3. No miré el orden 9.*
+*Numérico, lista completa para el orden 3 con fases de carga y de punto fijo. No miré el orden 9 ni simetrías que permuten campos.*
 
 ## 4. Los modelos guardados: retraso, no cero
 

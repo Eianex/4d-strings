@@ -6,7 +6,8 @@ the exchange of two letters IS the half turn of the plane.  On space-time fermio
 Lattice of states: P = (p_L (18) ; q/sqrt3 (3) ; r (3)), physical set Gamma0 + e_v, Gamma0 odd unimodular of signature (18, 6).  Bosons r integer, fermions r half integer.
 sigma: P -> nu P (nu = swap of the first two letters x isometry m of the left, m^2 = 1), phase e(v.P), v_R = (sqrt3/4, sqrt3/4, 0; 0), v_L free on the left torus fixed by m.
 Sectors (derived from (sigma,1) by T^-k and S):  even k = 2j: P in phys + j S2, S2 = 2v + beta, beta.x = ((1+nu)x)^2/4 mod 1 on Gamma0, r-part of beta zero;
-  sigma^2 acts as e(S2.P - j S2^2/2), sigma on fixed P as e(v.P - j v^2 - j (nL - nR)/8);  odd k: P in proj(phys) + k v + (k-1)/2 beta, ground energies nL/16, nR/16.
+  sigma^2 acts as e(S2.P - j S2^2/2), sigma on fixed P as e(v.P - j v^2 - j (nL - nR)/8);  odd k: P in proj(phys) + k v + (k-1)/2 beta, ground energies nL/16, nR/16,
+  sigma^2 acts as e(S2.P - k (S2.v - v^2 - (nL - nR)/8)), sigma^k as e(level): together they give sigma.
 Run: see origin13_test.py
 """
 import itertools
@@ -150,15 +151,13 @@ class Eight:
         rows = self.b @ f
         val = (((self.b @ (np.eye(24) + nu)) ** 2 * SIG).sum(1) / 4) % 1
         q = lll(generate(rows))
-        c = np.round(np.linalg.lstsq(rows.T, q.T, rcond=None)[0].T, 9)
-        # integer combinations giving q
+        # rows = M q, M integer
         M = np.round(np.linalg.lstsq(q.T, rows.T, rcond=None)[0].T).astype(int)
         t = self._solve(M, val)
         dual = np.linalg.pinv(q * SIG).T
         self.beta = t @ dual
         chk = (self.b * SIG) @ self.beta - val
         assert np.abs(chk - np.round(chk)).max() < 1e-6, "beta"
-        del c
         self.anom = ((self.beta**2 * SIG).sum() / 2 + (self.nL - 1) / 4) % 1
         ker = np.linalg.svd(np.eye(18) - m)[2][np.linalg.matrix_rank(np.eye(18) - m, tol=1e-8):]
         self.tor = ker  # orthonormal frame of the fixed left torus
@@ -202,10 +201,14 @@ class Eight:
                 return n if np.abs(lev - np.round(lev)).max() < 1e-5 and abs(z - round(z)) < 1e-5 else (n, "level", E % 1)
         return None
 
-    def odd(self, v, k, bl, br):
+    def odd(self, v, k, bl, br, all_levels=False):
         s = EV + k * v + (k - 1) // 2 * self.beta
-        s = s @ self.fix
-        return coset(self.proj, s, bl, br)
+        P = coset(self.proj, s @ self.fix, bl, br)
+        if all_levels:
+            return P
+        S = 2 * v + self.beta
+        ph = ((P * SIG) @ S - k * ((S * SIG) @ v - (v * SIG) @ v - (self.nL - 1) / 8)) % 1
+        return P[np.minimum(ph, 1 - ph) < 1e-5]
 
     def tach_odd(self, v, k=1):
         """Tachyons of the sector sigma^k, k odd (level matched): list of (2 level of the right side, number of momenta)."""
@@ -248,46 +251,81 @@ class Eight:
         return sorted((a, b) for a, b in out.items() if b)
 
     def affine(self, n):
-        """(g0, basis): vectors g of Gamma0 fixed by nu with r = 0 and the right part that makes v = (g - n/2 beta)/n have the right v_R; the basis spans the left ones."""
+        """(g0, basis): v = (g0 + span(basis) - n/2 beta)/n are all the shifts with n/2 S2 in Gamma0 and the right part v_R; the basis is the left lattice fixed by m."""
         from origin6_lattice import from_pari, pari, to_pari
 
-        A = np.c_[self.b @ (np.eye(24) - self.nu), 2 * self.b[:, 21:]]
-        rows, col = [], None
-        A = np.round(A @ np.random.default_rng(1).integers(-50, 50, (A.shape[1], A.shape[1])), 9)
-        d = np.linalg.matrix_rank(A, tol=1e-7)
-        # integer kernel through the Gram of differences (rational with small denominators)
-        g = np.round((np.c_[self.b @ (np.eye(24) - self.nu), 2 * self.b[:, 21:]] @ np.c_[self.b @ (np.eye(24) - self.nu), 2 * self.b[:, 21:]].T) * 2520).astype(int)
-        k = from_pari(pari.matkerint(to_pari(g))).T.astype(float) @ self.b
-        assert len(k) == 24 - d
-        want = n * np.array([S3 / 4, S3 / 4, 0]) + n / 2 * self.beta[18:21]
-        yr = np.round(k[:, 18:21] * S3).astype(int)
-        h, u = np.eye(1), None
-        del h, u, rows, col
-        # left ones: kernel of yr
-        kl = from_pari(pari.matkerint(to_pari(yr.T))).T.astype(float) @ k
-        kl = lll(kl)
-        w = np.round(want * S3, 6)
-        if np.abs(w - np.round(w)).max() > 1e-5:
-            return None, kl
-        w = np.round(w).astype(int)
-        sol = pari.matinverseimage(to_pari(yr.T), to_pari(w[:, None]))
-        for c in itertools.product(range(-3, 4), repeat=min(len(k), 6)):
-            pass
-            break
-        aug = from_pari(pari.matkerint(to_pari(np.c_[yr.T, -w[:, None]]))).T
-        last = aug[:, -1]
-        del sol
-        # combination with last = 1
-        G, co = 0, np.zeros(aug.shape[1], int)
-        for a in aug:
-            if a[-1]:
-                x, y, s, t = G, a[-1], (1, 0), (0, 1)
-                while y:
-                    q = x // y
-                    x, y = y, x - q * y
-                    s, t = (s[1], s[0] - q * s[1]), (t[1], t[0] - q * t[1])
-                G, co = x, s[0] * co + t[0] * a
-        if abs(G) != 1:
-            return None, kl
-        del last
-        return (G * co)[:-1].astype(float) @ k, kl
+        Z = np.c_[self.b @ (np.eye(24) - self.nu), self.b[:, 18:]]
+        want = np.r_[np.zeros(24), n * np.array([S3 / 4, S3 / 4, 0, 0, 0, 0]) + n / 2 * self.beta[18:]]
+        Z = np.vstack([Z, -want])
+        k = np.array(from_pari(pari.matkerint(to_pari(np.round((Z @ Z.T) * 5040).astype(int)))).T, dtype=int)
+        U, H, piv = echelon(k[:, -1:])
+        k = np.round(U @ k).astype(int)
+        if not piv or abs(k[0, -1]) != 1:
+            return None, lll(generate((k if not piv else k[1:])[:, :-1].astype(float) @ self.b))
+        return (k[0, -1] * k[0, :-1]).astype(float) @ self.b, lll(k[1:, :-1].astype(float) @ self.b)
+
+
+def echelon(Y):
+    """Unimodular U with U Y in row echelon form."""
+    n, m = Y.shape
+    Y, U = [[int(x) for x in r] for r in Y], [[int(i == j) for j in range(n)] for i in range(n)]
+    r, piv = 0, []
+    for c in range(m):
+        while True:
+            nz = [i for i in range(r, n) if Y[i][c]]
+            if len(nz) <= 1:
+                break
+            k = min(nz, key=lambda i: abs(Y[i][c]))
+            for i in nz:
+                if i != k:
+                    f = Y[i][c] // Y[k][c]
+                    Y[i] = [x - f * y for x, y in zip(Y[i], Y[k], strict=True)]
+                    U[i] = [x - f * y for x, y in zip(U[i], U[k], strict=True)]
+        if nz:
+            k = nz[0]
+            Y[r], Y[k], U[r], U[k] = Y[k], Y[r], U[k], U[r]
+            piv.append(c)
+            r += 1
+    return np.array(U, dtype=float), Y, piv
+
+
+def models():
+    """The three cases: (name, Niemeier lattice, isometry m of the 18 left coordinates)."""
+    cols = (1, 0, 2, 9, 10, 5, 6, 7, 11, 3, 4, 8)  # one of the six involutions of the Golay code that swap letters a, b and fix c with + signs
+    M = np.zeros((24, 24))
+    for i, c in enumerate(cols):
+        M[2 * i:2 * i + 2, 2 * c:2 * c + 2] = np.eye(2)
+    yield "SU(3)^9", "A2^12", M[6:, 6:]
+    m = np.eye(18)
+    m[0, 0] = -1  # the U(1) between the first two A2 of the A8 is reflected
+    yield "SU(9)^2 x U(1)^2", "A8^3", m
+    m = m.copy()
+    m[2:, 2:] = 0
+    m[2:10, 10:] = m[10:, 2:10] = np.eye(8)  # and the two SU(9) are exchanged
+    yield "SU(9)^2 x U(1)^2, SU(9) swapped", "A8^3", m
+
+
+def fermions(e, v, n):
+    """Massless fermions of the string divided by sigma: (charges on the torus fixed by m, hand, multiplicity, sector)."""
+    out = []
+    for j in range(n // 2):
+        P, fx, one = e.even(v, j, 2, 1)
+        for p, f, o in zip(P, fx, one, strict=True) if len(P) else ():
+            if round(2 * p[21]) % 2 and abs(p[18:] @ p[18:] - 1) < 1e-5 and p[:18] @ p[:18] > 1e-5:
+                assert abs(p[:18] @ p[:18] - 2) < 1e-5
+                out.append((p[:18] @ e.tor.T, np.sign(p[21] * p[22] * p[23]), (1 if o else 0) if f else 0.5, 2 * j))
+    N = lll(generate(e.b @ (np.eye(24) - e.nu) / 2))
+    D = np.sqrt(2 ** (e.nL + 1) * abs(np.linalg.det((N * SIG) @ N.T)))
+    assert abs(D - round(D)) < 1e-6
+    for k in range(1, n, 2):
+        for p in e.odd(v, k, 2 * (1 - e.nL / 16), 2 - 2 / 16):
+            d = -(p[:18] @ p[:18] + e.nL / 8 - 2)
+            if round(2 * p[21]) % 2 and abs(p[18:] @ p[18:] / 2 - 7 / 16) < 1e-5 and abs(d - round(d)) < 1e-5:
+                out.append((p[:18] @ e.tor.T, np.sign(p[21] * p[22] * p[23]), {0: 1, 1: e.nL}[round(d)] * D, k))
+    return out
+
+
+def charge_sums(F, z):
+    """t_n = sum of hand x charge^n, n = 0..7, along the direction z."""
+    c, w = np.array([f[0] for f in F]) @ z, np.array([f[1] * f[2] for f in F])
+    return [float((w * c**k).sum()) for k in range(8)]

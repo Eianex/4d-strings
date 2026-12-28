@@ -4696,3 +4696,51 @@ def test_r9040_r9174_stored_data_of_integration_38():
     for name in ("origin-13", "origin-14", "origin-15", "nosusy-z3", "nosusy-cubic"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 38" in text
+
+
+def test_r9120_r9250_stored_data_of_integration_39():
+    """Integration 39: order-3 strings in D = 8, order of the class of W, plane Q."""
+    from pathlib import Path
+
+    # R9120 to R9122: the congruences, for one light d pair (l = -1) and T = 3, by hand
+    for n in range(1, 40):
+        qqql, uude = (n + 2 - 1) % 3 == 0, (n - 2 + 1) % 3 == 0
+        assert (not qqql and not uude) == (n % 3 == 0)
+    # the same closed form with order 9 and l = -4 ({u, octet}) protects other family numbers
+    bad = {n for n in range(1, 10) for x in (n - 2, n + 2, n - 2 * (-4 + 2)) if x % 9 == 0}
+    assert set(range(1, 10)) - bad == {1, 3, 4, 6, 8, 9}
+    # R9128, R9129: nu modulo 3 with the hidden group broken; content 56 has {2 d, e} and one U(1)
+    weight = {"Q": 6, "u": 3, "d": 3, "L": 2, "e": 1}
+    nu = {s: (-14 - 2 * sum(weight[c] for c in s)) % 3 for s in ("Q", "d", "Le", "ud", "QdL")}
+    assert nu == {"Q": 1, "d": 1, "Le": 1, "ud": 1, "QdL": 0}
+    assert (1 - 14 - 2 * sum(weight[c] for c in "dde")) % 3 == 0
+    index, hidden = _stored("relations7_index"), _stored("relations7_hidden")
+    tally = {True: 0, False: 0, None: 0}
+    for r in index["rows"]:
+        tally[r["rule holds"]] += r["characters"]
+    assert tally == {True: 3445, False: 0, None: 128}
+    kinds = [("rule fails" in r[-2], "no D = 0" in r[-2], r[-1]) for r in hidden["sets"]]
+    assert sum(n for _, _, n in kinds) == 5201
+    assert sum(n for fails, _, n in kinds if fails) == 12  # told, not explained away
+    assert sum(n for _, none, n in kinds if none) == 360
+    # R9182, R9185: stored classes and models with three plane Q
+    plane = _stored("origin16")
+    assert len(plane["classes with three plane Q"]) == 374
+    assert 213 in {m["class"] for m in plane["models"] if m["k_Y"] == "17/3"}
+    # R9240: a turn that fixes nothing keeps a third of the roots
+    assert [n // 3 for n in (240, 72, 6)] == [80, 24, 2]
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ["origin16_test.py", "origin17_test.py", "origin18_test.py"]
+    for how, done in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "15 passed"),
+        (["relations7_test.py"], "all pass"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("origin-16", "origin-17", "origin-18", "relations-7", "relations-6"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 39" in text

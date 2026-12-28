@@ -1,5 +1,7 @@
 # El 3 de las familias es el orden de una simetría, y cuándo puede un vacío fijar J por sí solo
 
+> **Nota (integración 39, 28 de diciembre de 2026).** Registrado como R9120 a R9134. Repetida la prueba dirigida: pasa. **Las dos cuentas de la regla de ν, juntas:** con el grupo oculto roto se cumple en 3445 de 3445 caracteres (otros 128 no admiten D = 0); con parte del grupo oculto sin romper, 12 de 5201 conjuntos no cuadran, 4829 sí y 360 no admiten D = 0. Los 12 tienen una causa probable, valores muy pequeños tomados por cero, pero no se han repetido.
+
 Tarea `relations-7`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9120 a R9134, solo propuestas (el registro no se ha tocado).
 
 ## 0. Qué se impone, qué se deduce y qué lo tumbaría

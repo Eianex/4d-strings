@@ -1,5 +1,7 @@
 # ORIGIN 17: las cuerdas enrolladas frenan el espacio, pero no los planos que dan la mano
 
+> **Nota (integración 39, 28 de diciembre de 2026).** Registrado como R9220 a R9229. Repetida la prueba dirigida: pasa, 5 de 5. R8424 lleva ahora el matiz: el tope no actúa sobre los planos internos de una cuerda que distingue manos. Vía apartada como selección de la dimensión.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9220 a R9229, solo propuestas. Continúa [origin-4.md](origin-4.md), sección A. Un autor, sin revisar. Estimaciones a mano y cuentas enteras; ninguna simulación.
 
 **Corrección al encargo.** Pedía juntar por primera vez el tope de las cuerdas (D ≤ 4) con el suelo de los quarks (D = 4 u 8). Ya estaba hecho aquí: R8424, en origin-4. Lo nuevo de este informe es la pregunta que quedó abierta: qué hace la propia materia con las cuerdas enrolladas.

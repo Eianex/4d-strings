@@ -1,5 +1,7 @@
 # ORIGIN 16: tres Q copias de los planos y u de otro sitio. Existe como espectro, pero el charm y las tres fuerzas la frenan
 
+> **Nota (integración 39, 28 de diciembre de 2026).** Registrado como R9180 a R9189. Repetida la prueba dirigida: pasa, 6 de 6. (1) **R9184 no es nuevo:** la escalera 5/3, 17/3, 29/3… ya estaba en R2061 y R8720; aquí hay otra derivación. (2) R9180 completa a R9173: las parejas u de más son tres, no dos.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9180 a R9189, solo propuestas. Un autor, sin revisar. Cuerda heterótica E₈ × E₈, giro simétrico de orden 3, supersimetría, nivel árbol. **«Tres» es un dato en todo el informe: se impone una Q por plano.**
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

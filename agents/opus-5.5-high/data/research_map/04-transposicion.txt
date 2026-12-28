@@ -22,9 +22,37 @@ Quedan tres copias limpias del paquete de 27 partículas de E₆. Dos cargas nue
 Primeros modelos con tres familias, sin supersimetría y sin taquiones en un punto; ninguno se queda quieto.
 Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó.
 
-@giro3|nosusyT|class|O|M|Un tercio de vuelta en los tres planos, solo en un lado|SO(16) × SO(16) en el toro SU(3)³; 10 cuerdas|28 dic|agents/opus-5.5-high/reports/nosusy-cubic.md; R9064-R9067; R9070; R9071
-Abierto: es posible a nivel árbol, sin taquiones y sin acoplos de tres campos, pero no hay todavía un vacío estable.
-En los sectores que crea ese giro, el lado derecho basta para prohibir las dos cosas, sea cual sea el resto. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. A un lazo la energía es positiva y nada fija la intensidad de la cuerda. No contiene el Modelo Estándar; hay modelos publicados de este tipo con tres familias. Las masas a un lazo se están calculando.
+@giro3|nosusyT|class|O|M|Un tercio de vuelta en los tres planos, solo en un lado|3117 cuerdas en el punto E₆, lista completa; 15 con masas a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-cubic.md; R9064-R9067; R9070; R9071; agents/opus-5.5-high/reports/nosusy-z3.md; R9080-R9091
+Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón ni contiene el Modelo Estándar.
+En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. De 203 con color, fuerza débil y tres familias de quarks, ninguna admite una hipercarga sencilla con tres familias completas. Nada protege a un Higgs ligero. Falta el lado izquierdo N(E₆⁴).
+
+@g3tres|giro3|condition|S|D|Con el tercio de vuelta, las familias van de tres en tres en el punto E₆|15 351 números; en el punto SU(3)³ hay un 2|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9084-R9086
+Resultado: hay tres planos y se giran igual, y los puntos quietos también dan tres. Fuera de ese punto falla.
+El tercio de vuelta y las cuatro dimensiones los ponemos nosotros, así que no explica nuestras tres familias. En esa lista, el tres es el número más frecuente con SU(5): 144 cuerdas.
+
+@g3signo|giro3|condition|X|C|Una regla para saber qué escalares caen a un lazo|cuerda 2064: cuatro campos, los cuatro caen|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9080; R9081; R9083
+Descartada: decía que solo podían caer los campos unidos a los fermiones de la ruptura, y un caso hecho para probarla la refuta.
+Queda una regla exacta más modesta: la parte de la fuerza anómala se cancela en toda dirección en la que las fuerzas no frenan.
+
+@g3lab|giro3|model|V|C|Cuerdas 1005 y 1114|escalares a +40,6 y +62,4; energía −0,003 y −0,012|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9082
+Vivas como laboratorio: a un lazo todos los escalares suben. No tienen las familias del Modelo Estándar y el dilatón sigue suelto.
+Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. Falta ver dos lazos.
+
+@m1159|giro3|model|R|C|Cuerda 1159|tres familias de SU(5), nueve parejas de más; cuatro direcciones planas|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9087; R9090
+En reserva: tres familias y ningún escalar cargado que caiga a un lazo, pero SU(5) queda entero, las fuerzas fallan por 8,6 y el dilatón está suelto.
+Se han repasado los nueve tipos de escalar, todas las direcciones en las que las fuerzas no frenan y errores de ±8 en las masas. Corregido al integrar: no es un mínimo del todo, porque cuatro direcciones neutras siguen planas a este orden. Faltan dos lazos y otros mínimos, y los campos encendidos no son pequeños.
+
+@m3020|giro3|model|O|C|Cuerda 3020|masa² del campo que rompería SU(5): −4,5 ± 5,4|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9087; R9089
+Abierto: no se sabe si el campo que rompería SU(5) cae o sube; el error es mayor que el valor.
+Tiene tres familias de SU(5). Una búsqueda de hipercargas quedó a medias, con 23 soluciones.
+
+@m2826|giro3|model|A|C|Cuerdas 2826 y 3032|campos encendidos: 1,8 y 0,9 en unidades de la cuerda|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9087
+Apartadas: su punto más bajo cae donde la aproximación ya no es fiable, y SU(5) sigue entero.
+Tres familias de SU(5) y todas las direcciones planas hacia arriba, como la 1159.
+
+@m498|giro3|model|X|C|Cuerdas 498, 584, 2970 y 2064|498: 193 hipercargas, todas con cargas fraccionarias|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9080; R9083; R9089
+Descartadas: en la 498 y la 584 la energía cae sin límite, la 2970 pierde el color y en la 2064 caen todos los campos.
+La 498 es la única con hipercargas de tres familias exactas, pero usan fuerzas ocultas y dejan partículas sin masa con carga eléctrica fraccionaria. La 2064 se calculó para refutar una regla de signos.
 
 @m610|nosusyT|model|O|C|Modelo 610|352 bosones más que fermiones; 408 en otro punto|22–28 dic|agents/opus-5.5-high/reports/verify-610.md; agents/opus-5.5-high/reports/region-610.md; agents/opus-5.5-high/reports/no-scale-points.md; R6050-R6056; R6080-R6085; agents/opus-5.5-high/reports/no-partners.md; R8845-R8847; agents/opus-5.5-high/reports/nosusy-cubic.md; R9061; R9062; R9069
 Abierto en su otra región: tres familias completas sin supersimetría; el punto donde se halló no es un vacío y todavía no tiene uno estable.

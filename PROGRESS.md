@@ -4,6 +4,82 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (sexta entrada) · Frente B: tres familias iguales no explican las cuatro dimensiones, y una cuerda sin supercompañeras se queda casi quieta
+
+**La idea.** ¿Son «tres familias» y «cuatro dimensiones» el mismo hecho? Durante unas horas pareció que casi: hay una cota que, con tres copias idénticas, no deja pasar de cuatro dimensiones. **Pero la cota necesita una hipótesis que nadie ha observado, y sin ella hay una cuerda de ocho dimensiones con exactamente tres copias. No explica D = 4.** Aparte: ¿puede quedarse quieta una cuerda sin supersimetría cuando llegan las correcciones cuánticas? **Sus partículas, en algunos casos, sí; la intensidad de la cuerda, no.** **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+La cota tiene dos derivaciones y una revisión cruzada con Astra. Todo lo demás es de un autor y un código, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| copias y dimensión | N fermiones de la misma mano, con las mismas cargas, y **toda su energía izquierda es carga** (p² = 2) | N × (D − 2) ≤ 8 | demostrado bajo hipótesis técnicas; sin p² = 2 se buscó y **se encontró** |
+| sin supersimetría | cuatro dimensiones, un tercio de vuelta en los tres planos solo por la derecha, el punto E₆ del toro | las familias van de tres en tres | un número que no sea múltiplo de tres: ninguno entre 15 351; **fuera de ese punto sí existe** |
+| media vuelta en ocho dimensiones | que se compense por el lado izquierdo | es consistente, y con orden 4 siempre hay taquión | uno sin taquión: lista completa a orden 4; a orden mayor queda abierto |
+
+**1. Familias y dimensiones: la historia con su final (R2413 y R2414 de Astra; R9140 a R9149; R9160 a R9174).**
+
+**El principio.** Tomamos varias copias idénticas de una partícula: ninguna carga las distingue, ni siquiera las ocultas. Si toda su energía por el lado izquierdo es carga, queda una cuenta muy corta. N copias juntas disponen de una energía N/2, y alinear sus espines cuesta N² (D − 2)/16. De ahí sale **N (D − 2) ≤ 8**. La primera derivación es nuestra; la demostración corta es de Astra. *Argumento físico: el cálculo es exacto, pero descansa en hipótesis de la teoría que no se han demostrado para cada cuerda.*
+
+| dimensiones | copias de una mano, como mucho | materia fuera del multiplete de fuerza, con supersimetría |
+|---:|---:|---:|
+| 10 | 1 | 0 |
+| 8 | 1 | 0 |
+| 6 | 2 | 2 |
+| 4 | 4 | 3 |
+
+La tercera columna corrige la primera versión, que daba (10 − D)/2. Esa fórmula vale para los escalares. En diez y en ocho dimensiones el único fermión de ese tipo es el compañero de la fuerza, no materia.
+
+**El medio.** Tres copias así piden 3 × (D − 2) ≤ 8, y en dimensión par eso es D ≤ 4. Si además la materia distingue izquierda de derecha, D = 4. Parecía el enlace que buscábamos.
+
+**El final.** La hipótesis p² = 2 hace todo el trabajo, y **ninguna observación la enseña**. Si una parte de la energía no es carga, la cota desaparece:
+
+- **En ocho dimensiones** hay una cuerda con tres copias iguales de una mano, sin taquiones a primer orden. La anomalía obliga a que sean exactamente tres. Es una cuerda ya publicada (arXiv:2406.00185); lo nuevo es leerla así. *Comprobado por código.*
+- En seis dimensiones hay nueve y dieciséis copias. En cuatro, 27, y una cuenta algebraica que llega a 491.
+
+Por tanto, **«tres familias iguales, luego cuatro dimensiones» queda descartado como deducción de lo que observamos.** El mejor argumento sigue siendo el de los quarks (R8300), y ese dice dónde caben, no elige.
+
+**Las masas también apuntan en contra.** Si las tres familias enteras fueran esas copias, dos quarks pesarían lo mismo: 0, m, m. El charm pesaría como el top, y arreglarlo pide una corrección de media masa del top. *Demostrado con esas hipótesis.*
+
+**Lo único que sigue vivo.** Que solo los dobletes de quarks (Q) sean copias de los tres planos, y los demás no. Ahí salen una familia pesada y dos ligeras, que se parece a lo medido, y una vía del protón se retrasa. Es una estructura sin modelo; se está buscando (`origin-16`), sin conclusiones aquí. Una fuerza que distinguiera familias la tumbaría.
+
+**Matiz sobre «dos y una».** Decíamos que la media vuelta que protege al Higgs separa las tres copias de los planos en dos y una. Eso pasa con la media vuelta de *un* plano. La de los tres a la vez las trata igual, y hay un ejemplo con tres familias de SO(10). Al integrar vimos su límite: dentro de la clase ya listada, al romper SO(10) esa media vuelta deja los quarks en múltiplos de seis (R8563), nunca tres.
+
+**2. Sin supersimetría: el tercio de vuelta a un lazo (R9080 a R9091).**
+
+Faltaba saber qué hace la primera corrección cuántica con los escalares de estas cuerdas. Ahora sus masas se calculan sin elegir ningún coeficiente.
+
+- **Casi siempre algo cae.** De quince cuerdas calculadas, trece tienen algún escalar inestable.
+- **No siempre.** En dos, la 1005 y la 1114, todos suben. No llevan las familias del Modelo Estándar: son laboratorios. Su energía es negativa y mueve el dilatón, el campo que fija la intensidad de la cuerda, así que tampoco son vacíos.
+- **No hay una regla sencilla para el signo.** Propusimos una y un caso hecho para probarla la refutó.
+- **Las familias van de tres en tres, pero solo en el punto E₆ del toro.** En el punto SU(3)³ hay una cuerda con índice 2. El tercio de vuelta está puesto por nosotros, así que esto no explica el tres.
+
+**La cuerda 1159** tiene tres familias de SU(5) y, a un lazo, un punto donde ningún escalar cargado cae, **pero SU(5) se queda entero, las fuerzas fallan por 8,6 en 1/α y el dilatón sigue suelto**: no es nuestro universo.
+
+**Corrección hecha al integrar.** El informe la llama mínimo «salvo el dilatón». No llega a tanto:
+
+| 1159 | |
+|---|---|
+| comprobado | los nueve tipos de escalar sin masa, con sus tres copias; todas las direcciones donde las fuerzas no frenan (la energía sube); mover todas las masas ±8 |
+| hallado ahora | **cuatro direcciones neutras siguen planas**: mezclan las tres copias del campo que se enciende |
+| sin comprobar | el dilatón, dos lazos, otros mínimos y los términos cuárticos a un lazo; los campos encendidos no son pequeños (0,28 M_s² en total) |
+
+**Al Modelo Estándar no se llega por aquí, de momento.** De 203 cuerdas con el color, la fuerza débil y tres familias de quarks, ninguna admite una hipercarga sencilla con tres familias completas. Con hipercargas que usan fuerzas ocultas, una da 193 soluciones, todas con cargas eléctricas fraccionarias y en una cuerda que cae sin límite. Nada protege además a un Higgs ligero. A favor: sin supercompañeras desaparecen las vías rápidas del protón. *Estimación.*
+
+**3. La media vuelta también existe en ocho dimensiones (R9040 a R9047).**
+
+El intercambio de planos tiene un equivalente con un solo plano: su media vuelta. Es consistente y distingue izquierda de derecha, así que exigirla no elige cuatro dimensiones. Con orden 4 siempre trae taquiones, en lista completa para tres casos. Con órdenes de 8 a 24 no hemos encontrado ninguna limpia, pero es una búsqueda corta: **abierto**. Y contar planos («las familias gastan uno, la protección otro») da dos, no tres, y ninguno de más si las copias son un triplete de una fuerza.
+
+**4. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| cota de copias | que las cargas sean iguales, p² = 2 y el tres | ninguno |
+| 1159 | orden del giro, ruptura, punto E₆, E₈ × E₈, y SU(5) con tres familias como filtro | ninguno; la lista reservada antes de buscar falla en las fuerzas y en las cargas fraccionarias |
+
+**Cómo se sigue.** Buscar un modelo donde solo las Q sean copias de los planos y ver si su matriz de masas sale sin elegir números. Repetir la lista sin supersimetría con el lado izquierdo N(E₆⁴), pidiendo directamente el Modelo Estándar. En marcha, sin conclusiones aquí: `origin-16`, `relations-7` y `m15-balance`.
+
+*Registro: 45 resultados nuestros (R9040 a R9047, R9080 a R9091, R9140 a R9149 y R9160 a R9174) y dos de Astra (R2413 y R2414). R9140 entra ya corregido por R9162, R9071 queda corregido por R9091, y hay notas en otros seis. Detalle técnico: secciones 332 a 334 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (quinta entrada) · Frente B: una relación entre masas y fuerzas que solo da un número si el vacío ayuda, y M15 pierde sus dos puntos
 
 **La idea.** Cuatro preguntas. ¿Atan las masas, el Higgs y las fuerzas entre sí cuando hay supercompañeras? **Las cargas, sí y exactamente; los números medidos, solo si el vacío fija una cantidad que nuestros puntos guardados no fijan.** ¿Pueden los giros que intercambian planos unir la dimensión con las familias? **A primer orden cuántico, no.** ¿Está condenada la línea sin supersimetría por los acoplos de tres campos? **No.** ¿Aguantan los puntos B y D de M15 (3D9BBDB6B447) con los números calculados? **No: caen los dos.** **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -56,6 +132,8 @@ Era el hueco que dejó la entrada anterior, y la intuición de la que partió es
 **3. Sin supersimetría (R9060 a R9071).**
 
 Un acoplo de tres campos es como estar en una ladera: siempre hay una dirección cuesta abajo.
+
+> **Añadido (sexta entrada).** Las masas a un lazo que aquí faltan ya están calculadas: en dos cuerdas todos los escalares suben, y ninguna es el Modelo Estándar (R9082).
 
 - **No son obligatorios.** Hay cuerdas de cuatro dimensiones sin supersimetría, sin taquiones y sin esos acoplos. No contienen el Modelo Estándar: prueban que existen.
 - **Un giro lo garantiza en los sectores que él mismo crea:** un tercio de vuelta en los tres planos, solo en el lado derecho. El sector sin girar depende del resto de la cuerda; en las construidas no da problemas. Ahí, a nivel árbol, la energía es la de una cuerda con supersimetría. **No es un vacío:** a un lazo la energía es positiva y nada fija el dilatón. Faltan las masas a un lazo.

@@ -7,7 +7,7 @@
 | Cuerda heterótica cuyo lado derecho está hecho de bloques de orden 3 (sección 2); D cualquiera, par, de 2 a 10 | Un solo objeto: una red M de 4(14 − D) dimensiones con 3(10 − D)/2 copias de A₂ dentro | un modelo de ese tipo sin su red M | Es demostración |
 | Lo anterior, D = 8, sin taquiones y con violación de C | **el plano se puede abrir siempre**, hasta D = 10 | una cuerda de D = 8 así con todas las clases cerradas | Sí: demostración con fermiones de orden 3; con orden 6 se apoya en dos cuentas exactas en 1868 redes. Ninguno |
 | Lo mismo en D = 4 | **no** hay obligación: existen cerradas, con supersimetría y sin ella | – | Encontradas tres |
-| «Cerrada» quiere decir «aislada» | **falso** | una cerrada con otra dirección plana | Sí, y **existe**: 89 direcciones exactas en la primera |
+| «Cerrada» quiere decir «aislada» | **falso** | una cerrada con otra dirección plana | Sí, y **existe**: al menos 89 direcciones exactas en la primera |
 | Cargas enteras y nivel de color impar | W → −W prohíbe μ, en cualquier red y con cualquier giro | color de nivel par | Sí, y **existe** a nivel 2 |
 
 D = 4 no está en ninguna hipótesis. Sí está el tipo de lado derecho.
@@ -91,7 +91,9 @@ Hay algo más: en estas cuerdas los fermiones tienen las mismas cargas que los e
 - sin taquiones, las raíces de M serían 110 como mucho
 - la teoría de redes impares pide 128 como mínimo
 
-El 128 es *simbólico*. El 110 sale de dos identidades entre recuentos que se cumplen, sin error, en 1868 redes de 120 tipos (*numérico*). En un recorrido aparte de 7495 redes, ninguna carecía de taquiones.
+Si M tuviera vectores de longitud 1, habría un taquión directamente.
+
+El 128 es *simbólico*. El 110 sale de dos identidades entre recuentos que se cumplen, sin error, en 1868 redes de 120 tipos (*numérico*; la prueba dirigida repite doce). En un recorrido aparte de 7495 redes, ninguna carecía de taquiones.
 
 **Los taquiones no son un detalle.** A orden 6 hay cuerdas de D = 8 cerradas, con mano y con acoplos de masa. Por ejemplo, con 180 escalares y 86 vectores taquiónicos. Sin la condición «no hay taquiones» el criterio falla.
 
@@ -137,11 +139,11 @@ Tomo las clases escritas con solo cinco letras. Ningún término de W puede cubr
 
 En el modelo **a** hay 126 grupos de cinco letras:
 
-- en 89 existe una dirección plana exacta
+- en al menos 89 existe una dirección plana exacta
 - en 31 no
-- en 6 habría que mirar los generadores no abelianos
+- en el resto habría que mirar los generadores no abelianos
 
-*Simbólico la regla, numérico el recuento.* En los otros dos modelos solo lo hice en **c**, que tiene 72.
+*Simbólico la regla, numérico el recuento.* En los otros dos modelos solo lo hice en **c**, que tiene al menos 72.
 
 **Creo que es general con N = 1.** Quitando el giro de un plano queda una cuerda con el doble de supersimetría, y las 84 que salen de **a** tienen 74 grupos de campos de materia más que de fuerza. Sobran campos y siempre queda alguna dirección. *Argumento físico, no demostrado.*
 
@@ -182,7 +184,7 @@ Además, **a** y **c** tienen una U(1) anómala. Su vacío real no es este punto
 | R8911 | numerical | *D = 4: closed strings without tachyons and with C violation, one with N = 1 (312 net) and one without supersymmetry (352 net)* |
 | R8912 | numerical | *D = 4: a closed N = 1 string with SU(3) x SU(2)^3, one net quark doublet and no net colour* |
 | R8913 | symbolic | *C violation, no tachyon and no single class that opens a plane: within these right sides only D = 4 (uses R8908)* |
-| R8914 | numerical | *Closed is not isolated: 89 of 126 sets of five letters of the first closed string have an exact flat direction (F = 0 to all orders by letters)* |
+| R8914 | numerical | *Closed is not isolated: at least 89 of 126 sets of five letters of the first closed string have an exact flat direction (F = 0 to all orders by letters)* |
 | R8915 | heuristic | *Every N = 1, D = 4 string of this type has a flat direction that mixes classes* |
 
 R8913 debe quedar como `numerical`, porque depende de R8908. R8916 a R8919 quedan sin usar.

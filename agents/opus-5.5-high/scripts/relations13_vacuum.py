@@ -6,7 +6,7 @@ W = sum of the cubic terms + K times the quartic ones; physical Yukawa couplings
 import json
 
 import numpy as np
-from relations13_a17 import FILE, MASS, SHAPE, W, block, dW, slot
+from relations13_a17 import FILE, SHAPE, W, block, dW, slot
 from scipy.optimize import least_squares
 
 O = json.loads(FILE.read_text())
@@ -30,20 +30,13 @@ def su(n):
 
 
 def generators():
-    """Hermitian N x N matrices of the hidden group on the neutral fields and the Fayet-Iliopoulos vector (only the anomalous U(1))."""
+    """Hermitian N x N matrices of the hidden group on the neutral fields.  a 17 has no anomalous U(1): the trace vector A of the string is zero, so there is no Fayet-Iliopoulos term and the size of the vevs is a flat direction."""
     q = {k: np.array(O["charges"][k]) for k in NAMES}
     mean = np.array([q[k].mean(0) for k in NAMES])
-    A = np.array(O["A"])
+    assert np.abs(O["A"]).max() < 1e-6
     _, sv, vt = np.linalg.svd(mean, full_matrices=False)
     B = vt[sv > 1e-6]
-    assert np.linalg.norm(A - B.T @ (B @ A)) < 1e-6
-    a = B @ A / np.linalg.norm(A)
-    R = np.linalg.qr(np.c_[a, np.eye(len(a))])[0].T                      # first row along A
-    R[0] *= np.sign(R[0] @ a)
-    G, fi = [], []
-    for i, r in enumerate(R[:len(a)]):
-        G.append(np.diag(np.concatenate([np.full(int(np.prod(DIM[k])), m) for k, m in zip(NAMES, mean @ B.T @ r, strict=True)])).astype(complex))
-        fi.append(1. if i == 0 else 0.)
+    G = [np.diag(np.concatenate([np.full(int(np.prod(DIM[k])), m) for k, m in zip(NAMES, z, strict=True)])).astype(complex) for z in (mean @ B.T).T]
     for grp, n in (("2A", 2), ("2B", 2), ("3A", 3), ("3B", 3)):
         for t in su(n):
             M = np.zeros((N, N), complex)
@@ -54,11 +47,10 @@ def generators():
                 if any(r.replace("b", "") == grp for r in SHAPE[k]):
                     M[lo:hi, lo:hi] = m
             G.append(M)
-            fi.append(0.)
-    return np.array(G), np.array(fi)
+    return np.array(G)
 
 
-G, FI = generators()
+G = generators()
 
 
 def pack(x):
@@ -83,17 +75,18 @@ def hess(x, co=CO):
 
 
 def residual(r, xi, co=CO, mask=None):
+    """F, D and the chosen size xi = sum |v|^2 (a flat direction; it keeps the search away from v = 0)."""
     v = r[:N] + 1j * r[N:]
     F = pack(dW(unpack(v), co))
-    D = np.einsum("i,aij,j->a", v.conj(), G, v).real + xi * FI
-    return np.r_[F.real, F.imag, D]
+    D = np.einsum("i,aij,j->a", v.conj(), G, v).real
+    return np.r_[F.real, F.imag, D, np.vdot(v, v).real - xi]
 
 
 def jacobian(r, xi, co=CO, mask=None):
     v = r[:N] + 1j * r[N:]
     H = hess(unpack(v), co)
     d = 2 * np.einsum("aij,j->ai", G, v)
-    return np.block([[H.real, -H.imag], [H.imag, H.real], [d.real, d.imag]])
+    return np.block([[H.real, -H.imag], [H.imag, H.real], [d.real, d.imag], [2 * v.real, 2 * v.imag]])
 
 
 def vacuum(v0, xi, co=CO, free=None, tol=1e-15):
@@ -156,4 +149,9 @@ def ranks(v, co=CO, tol=1e-7):
     return r(block(x, co, ["ubar"], ["uU", "u2", "u0"])), r(block(x, co, ["dbar"], ["da", "db", "d1"])), r(block(x, co, ["L0", "L2"], ["P", "Ha", "Hb", "H2"]))
 
 
-assert MASS
+
+
+
+def force_and_d(v):
+    """Largest |dW| and largest |D| of the generators."""
+    return float(np.abs(pack(dW(unpack(v), CO))).max()), float(np.abs(np.einsum("i,aij,j->a", v.conj(), G, v)).max())

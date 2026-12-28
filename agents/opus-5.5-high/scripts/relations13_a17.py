@@ -3,7 +3,7 @@ r"""A5^4 D4 a 17 (k_Y = 11/3, whole charges, plane triangle Q u H_u), written in
 
 Hidden group SU(2)_A x SU(2)_B x SU(3)_A x SU(3)_B x SO(8) x U(1)^r (nothing massless feels SO(8)).  First index of every array = copy (plane or fixed point).
 planes  a b g (1)  c (3B)  d (2A)  e (2A,3bB)  f (2B);  T0  A0 B0 D0 (3A)  C0 (3B);  T1  X1 (2A,3bA)  B1 (3A)  D1 (2A)  E1 (2B)  S1;  T2  Y2 (2B,3bB)  C2 (3B)  S2  D2 (2A)  E2 (2B)  F2 (3A).
-The list of terms comes from the charges (`check_terms`), the tensors from asym_planes2_tensors.  The quartic coefficients are 1, -1/2 or 1 times one constant K, computed from the charges (gamma functions).
+The list of terms comes from the charges (`check_terms`), the tensors from asym_planes2_tensors.  Every quartic coefficient has size 1 in units of one constant K, computed from the charges (gamma functions); the relative signs of nine mass terms are not computed.
 Run: python relations13_a17.py            (prints the terms, checks them and the coefficients against the string; writes data/relations13_a17.json)
 """
 import itertools

@@ -1,10 +1,11 @@
 # ruff: noqa: E501, E741
-r"""D = 8, quarter turns: the absolute phase of g in the sectors of g^2 and h, from modular invariance  (task origin-25).
+r"""D = 8, turns by 1/4 and 1/6: the absolute phase of g in the sectors that do not generate the group, from modular invariance  (task origin-25).
 
-origin19_lp.setup(8) gives every linear relation among the numbers m_c(E, y) of left states (c = sector, E <= 0 in 1/8, y = phase in 1/8 relative to the right ground state).  Here the numbers are
+origin19_lp.setup(N) gives every linear relation among the numbers m_c(E, y) of left states (c = sector, E <= 0 in 1/N, y = phase in 1/N relative to the right ground state).  Here the numbers are
 counted in the string; the only unknowns are one constant for each class of momenta in the sectors 2 and 4.  All choices are tried and the residual is printed.
-Tachyon left in the sector of g^2: E = -2, y = 0 (the relation c y = E + c mod 8 leaves y = 0 or 4).
-Run: python FILE LEFT.pkl [index ...]
+Sixth turn, sector 3: the right plane gives two ground states, exchanged phases y and y + 4 or y - 4 (g has order 3 on P/2P); the sign is one more unknown.
+Printed: the choices with the least residual and, for them, the tachyons kept by g (E, y equal to those of a right state).
+Run: python FILE kind LEFT.pkl [index ...]
 """
 import itertools
 import pickle
@@ -18,11 +19,10 @@ from origin25_frames import FAM, lefts
 from origin25_shifts import Family
 from origin25_square import h_units, no_right, oscillators
 
-M = 8
-
 
 def counts(F, c, v):
     """{class: Counter{(E, y without the constant): number}} of the states with E <= 0 of sector c that g keeps in place (its trace), plain phases."""
+    M = F.N
     E0, C, beta, _, _ = F.sector(c)
     top = -E0
     out = defaultdict(Counter)
@@ -34,7 +34,7 @@ def counts(F, c, v):
         w = w[np.abs(d - np.round(d)).max(1) < 1e-6]                    # C itself: momenta with no right part
     else:
         w = C(c * v + beta, 2 * float(top))
-        if c == 4:                                                      # no right momentum
+        if c == F.n:                                                      # no right momentum
             w = w[no_right(F, w - c * v)]
     osc = oscillators(F, c, top)
     cat = Counter()
@@ -57,54 +57,61 @@ def counts(F, c, v):
             E = (e + float(o)) * M
             if E < 1e-6:
                 assert abs(E - round(E)) < 1e-5
-                out[k][round(E), round(float(v @ x + float(p)) * M * 4) % (4 * M)] += z
+                y = float(v @ x + float(p)) * M * 4
+                assert abs(y - round(y)) < 1e-4
+                out[k][round(E), round(y) % (4 * M)] += z
     return out
 
 
-def solve(F, v, verbose=True):
-    unk, tach, A, _ = setup(M)
+def solve(F, v):
+    M, n = F.N, F.n
+    unk, tach, A, _ = SETUP.setdefault(M, setup(M))
     idx = {u: i for i, u in enumerate(unk)}
-    base = np.zeros(len(unk))
     free = []
-    for c in range(0, 5):
-        cc = counts(F, c, v)
-        deg = round(float(np.sqrt(F.sector(c)[4]))) if c in (1, 2, 3) else 1
-        for _, t in cc.items():
-            opts = []
-            for s in range(4 * M):
-                vec, ok = np.zeros(len(unk)), True
-                for (E, y), z in t.items():
-                    yy = y + s
-                    if yy % 4 or (c, E, yy // 4 % M) not in idx:
-                        ok = False
-                        break
-                    vec[idx[c, E, yy // 4 % M]] += z * deg
-                if ok and (c or s == 0):
-                    opts.append((s, vec))
-            if not opts:
+    for c in range(n + 1):
+        two = n == 6 and c == 3
+        deg = 1 if c in (0, n) or two else round(float(np.sqrt(F.sector(c)[4])))
+        for t in counts(F, c, v).values():
+            uni = {}
+            for s in range(4 * M if c else 1):
+                for sg in ((4, -4) if two else (0,)):
+                    vec, ok = np.zeros(len(unk)), True
+                    for (E, y), z in t.items():
+                        for extra in ((0, sg) if two else (0,)):
+                            u = (c, E, ((y + s) // 4 + extra) % M)
+                            if (y + s) % 4 or u not in idx:
+                                ok = False
+                                break
+                            vec[idx[u]] += z * deg
+                    if ok:
+                        uni[vec.tobytes()] = vec
+            if not uni:
                 return None
-            # equal vectors once
-            uni = {o[1].tobytes(): o for o in opts}
             free.append((c, list(uni.values())))
+    # c = 0 and the generating sectors have one choice; the relations are linear, so the others are tried together
     best = []
     for ch in itertools.product(*[f[1] for f in free]):
-        m = base + sum(x[1] for x in ch)
-        best.append((np.abs(A @ m).max(), ch, m))
+        m = sum(ch)
+        best.append((np.abs(A @ m).max(), m))
     best.sort(key=lambda x: x[0])
-    res = [(b[0], {str(unk[i]): float(b[2][i]) for i in np.flatnonzero(b[2]) if unk[i][1] < 0}, {str(unk[i]): float(b[2][i]) for i in np.flatnonzero(b[2]) if unk[i][1] == 0}) for b in best[:3]]
-    return res, best[0][2], unk, tach
+    out = []
+    for r, m in best:
+        if r < 1e-8 or not out:
+            left = {(c, E, y): round(float(m[idx[c, E, y]])) for c in tach for E, y in tach[c] if (c, E, y) in idx and m[idx[c, E, y]] > 1e-9}
+            out.append((r, left, {unk[i]: round(float(m[i])) for i in np.flatnonzero(m) if unk[i][1] < 0}))
+    return out
 
+
+SETUP = {}
 
 if __name__ == "__main__":
-    d = pickle.load(open(sys.argv[1], "rb"))
-    fam = {(L.name, L.label()): L for L in lefts(FAM["quarter"][0])}
-    for i in [int(x) for x in sys.argv[2:]] or range(len(d)):
+    kind = sys.argv[1]
+    d = pickle.load(open(sys.argv[2], "rb"))
+    fam = {(L.name, L.label()): L for L in lefts(FAM[kind][0])}
+    for i in [int(x) for x in sys.argv[3:]] or range(len(d)):
         x = d[i]
-        F = Family(fam[x[1], x[2]], x[5], 4)
+        F = Family(fam[x[1], x[2]], x[5], FAM[kind][1])
         r = solve(F, x[6])
-        print(i, x[1], x[2], x[7], "units", h_units(F, x[6]))
-        if r is None:
-            print("   no constant fits")
-            continue
-        for b in r[0]:
-            print("   residual", f"{b[0]:.2e}", b[1], "massless", b[2])
+        print(i, x[1], x[2], x[7], "units", h_units(F, x[6]), "| choices that solve the relations:", None if r is None else sum(b[0] < 1e-8 for b in r))
+        for b in r or []:
+            print("   residual", f"{b[0]:.1e}", "tachyons kept by g:", b[1], "| states below zero:", b[2], flush=True)

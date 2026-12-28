@@ -3,7 +3,7 @@ r"""D = 8, turns by 1/4 and 1/6: the sectors that do not generate the group, for
 
 In sector k the states on a right tachyon level obey g^k = 1.  The phase of g is known up to one constant for all the momenta that differ by a vector of C kept by tau, and it is
 v.w - (r_1 + oscillators)/n for the right side, + the angle for each left oscillator.  With gcd(k, N) = s there are s possible values of g; if one class takes all of them, one state has g = 1:
-a tachyon that nothing removes.  Pairs of momenta exchanged by tau give both signs, so for s = 2 they are enough.
+a tachyon that nothing removes.  An orbit of s momenta under tau also gives all of them.
 Run: python FILE kind IN.pkl OUT.pkl
 """
 import pickle
@@ -51,24 +51,28 @@ def sector(F, k, v):
     osc = oscillators(F, k, top)
     I = F.I
     G = np.linalg.solve(I @ I.T, I)                                     # dual basis of I
-    seen, any_ = defaultdict(set), False
+    seen, any_, vx = defaultdict(set), False, w @ v
     for i, x in enumerate(w):
-        moved = np.abs(x @ F.T - x).max() > 1e-6
+        y, length = x @ F.T, 1
+        while np.abs(y - x).max() > 1e-6:
+            y, length = y @ F.T, length + 1
         for (o, p), _z in osc.items():
             for l, rs in lev.items():
                 if abs(e[i] + float(o) - float(l)) > 1e-6:
                     continue
                 any_ = True
-                if moved:
-                    if s == 2:
+                if length > 1:
+                    if length == s:
                         return "forced", {"moved": True}
                     continue
                 d = x - k * v - beta
                 # class of d modulo I:  products with a dual basis when d lies in the span of I (always), modulo 1
                 c = tuple(np.round((G @ d) % 1, 4) % 1)
                 for r1, j in rs:
-                    f = (float(v @ x) + float(p) - float(r1 + j) / n) % 1
+                    f = (vx[i] + float(p) - float(r1 + j) / n) % 1
                     seen[c].add(round(f * N * 4) % (4 * N))
+                if len(seen[c]) == s:
+                    return "forced", {}
     if not any_:
         return "none", {}
     for c, f in seen.items():
@@ -81,16 +85,18 @@ def sector(F, k, v):
 
 def h_units(F, v):
     """Sector of h: momenta with w_R = 0 and w^2 = 1:  number and phases."""
-    if F.n != 4:
-        return None
-    w = F.sector(4)[1](4 * v + F.sector(4)[2], 1.)
-    return int(no_right(F, w - 4 * v).sum())
+    w = F.sector(F.n)[1](F.n * v + F.sector(F.n)[2], 1.)
+    return int(no_right(F, w - F.n * v).sum())
 
 
 def no_right(F, d):
-    """n = 4, sector of h: momenta w = 4 v + d with w_R = 0.  g^4 has the phase w.phi^2 w/2 = w_R^2 mod 1 on II_(18,2), so d is in the class of C*/C glued to (x + y)/2, the one of norm 1 mod 2."""
+    """Sector of h: momenta w = n v + d with w_R = 0.
+    n = 4: g^4 has the phase w.phi^2 w/2 = w_R^2 mod 1 on II_(18,2), so d is in the class of C*/C glued to (x + y)/2, the one of norm 1 mod 2.
+    n = 6: g^6 has the phase w.phi^3 w/2, a multiple of 1/2, so 2 d is in C."""
     if not len(d):
         return np.zeros(0, bool)
+    if F.n == 6:
+        return np.abs(2 * d @ F.L.dual.T - np.round(2 * d @ F.L.dual.T)).max(1) < 1e-6
     inside = np.abs(d @ F.L.dual.T - np.round(d @ F.L.dual.T)).max(1) < 1e-6
     n = (d * d).sum(1) % 2
     return ~inside & (np.abs(n - 1) < 1e-6)
@@ -109,7 +115,11 @@ if __name__ == "__main__":
         F = Family(fam[o[1], o[2]], o[5], n, (Fr(1, 4), Fr(3, 4)) if kind == "quarter2" else ())
         res = Counter()
         for v in o[9]:
-            st = tuple(sector(F, k, v)[0] for k in ks)
+            st = ()
+            for k in ks:                                                # stops at the first sector with a tachyon that nothing removes
+                st += (sector(F, k, v)[0],)
+                if st[-1] == "forced":
+                    break
             res[st] += 1
             if "forced" not in st:
                 out.append((kind, o[1], o[2], F.ord, F.mult, o[5], v, st, h_units(F, v)))

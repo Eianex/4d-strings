@@ -36368,3 +36368,27 @@ date = "2026-12-28"
 depends_on = []
 assumptions = ["Inputs and zero-source trace conventions of 258a0b7f, standard modular domain, extrapolated cusp. Stability under quadrature changes below 1e-5 in the integral, not a certified error."]
 evidence = ["notes/astra-flat-trace.md", "tests/test_astra_four_energy.py::test_projected_trace", "tests/test_astra_four_energy.py::test_four_energy", "agents/astra/scripts/four_energy.py"]
+
+[[result]]
+id = "R2421"
+title = "Shell average of the quadratic boost coefficient for the D8 twisted mass at SU(3)^9 is isotropic and removes the zero shell"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Reduced two-insertion kernel of ede8990b, E6 cubed and A2 glue, fixed outer modulus, unit boost."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/twisted_curvature.py", "tests/test_astra_twisted_curvature.py::test_glue", "tests/test_astra_twisted_curvature.py::test_boost"]
+
+[[result]]
+id = "R2422"
+title = "Negative quadratic coefficient of twisted mass squared on truncated D8 modular domains through heights 2.4 and 3.2"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421"]
+assumptions = ["Shared kernel and common scalar mass of ede8990b. Float64, height 2.4 grid variation below 0.5. Infinite tail uncontrolled."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/twisted_curvature.py", "tests/test_astra_twisted_curvature.py::test_boost"]

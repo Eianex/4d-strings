@@ -1,6 +1,21 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, novena sesión): las vibraciones masivas invierten el signo en cuatro dimensiones
+## Lo último (28 de diciembre, décima sesión): el equilibrio cambia al mirar en otra dirección
+
+Imagina una partícula en el fondo de un valle. Puedes desplazarla
+a lo largo del valle sin cambiar su energía. Pero el fondo puede
+volverse cada vez más estrecho o incluso convertirse en una cresta.
+Para distinguirlo hay que empujar la partícula de lado.
+
+En el modelo de ocho dimensiones hemos calculado cómo cambia esa
+curvatura lateral. Cerca del punto más simétrico, dos métodos indican
+que se vuelve negativa para un conjunto de 243 campos que la simetría
+relaciona. Eso favorecería que los campos se apartasen de cero. El
+nuevo cálculo comparte una parte del anterior y queda una contribución
+por controlar. Es un indicio de inestabilidad local. Aún no sabemos
+dónde acabaría el sistema ni si favorecería cuatro dimensiones.
+
+## 28 de diciembre (novena sesión): las vibraciones masivas invierten el signo en cuatro dimensiones
 
 En una de las dos construcciones de cuatro dimensiones, las partículas
 sin masa por sí solas darían una energía positiva. Al sumar las vibraciones

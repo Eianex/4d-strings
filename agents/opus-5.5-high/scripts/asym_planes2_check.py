@@ -99,7 +99,7 @@ def report(label):
     M = -np.vstack([U, T])                                             # left-handed states, three copies each
     out = {"roots": len(r0), "U": len(U), "T": len(T)}
     hw = (M @ col.T > -.5).all(1) & (M @ wk > -.5)
-    out["content"] = {str(k): 3 * v for k, v in sorted(Counter((*np.round(p @ col.T).astype(int).tolist(), int(round(p @ wk)), round(float(6 * p @ Y), 2) + 0.) for p in M[hw]).items()) if k[3] or k[0] or k[1]}
+    out["content"] = {str(k): 3 * v for k, v in sorted(Counter((*np.round(p @ col.T).astype(int).tolist(), int(round(p @ wk)), round(float(6 * p @ Y), 2) + 0.) for p in M[hw]).items()) if any(k)}
     # anomalies: sum p_a p_b p_c = (A_a g_bc + ...) / 12 on the span
     _, s, vt = np.linalg.svd(M, full_matrices=False)
     q = M @ vt[s > 1e-6].T

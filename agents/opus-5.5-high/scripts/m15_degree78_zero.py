@@ -98,9 +98,32 @@ def settle(p, b, y, J, seed, rounds=6):
         how, z, c = pt.again(p, y)
         log.append({"missing terms": len(new), "terms added": k, "degrees": sorted({sum(e) + 1 for _, e in new}), "equations": sorted({f for f, _ in new}), "point not moved": a, "how": how})
         if z is None:
-            return log, None
+            return {"rounds": log, "lost": True}, None
         y = z
-    return log, y, bool(missing(p, b, y)), pt.state(p, y, y0, J)
+    return {"rounds": log, "still missing": len(missing(p, b, y)), "end": pt.residual(p, y) | pt.state(p, y, y0, J)}, y
+
+
+def leading(p, b, y, files):
+    """Products above 5 % of the largest term of an equation, as in m15_exact_branch.judge: numbers by (degree, twist fields) of the ones not calculated, and the short ones by name."""
+    from generic_count_zeros import Rule
+
+    ru, c = Rule(files[1], files[2]), p.t.c
+    w = np.abs(np.exp(p.e @ y[: p.t.n]) * p.val)
+    share = w / np.array([w[p.r == i].max() for i in range(p.ne)])[p.r]
+    g, zero = xb.groups(p), p.val == 0
+    out, short, known = Counter(), [], 0
+    for a in sorted(set(g[share > 0.05])):
+        k = max(np.flatnonzero((g == a) & ~zero), key=lambda k: share[k])
+        if p.known[k]:
+            known += 1
+            continue
+        f = [p.f[k], *(p.t.on[i] for i in np.repeat(np.arange(p.t.n), p.e[k].astype(int)))]
+        at = [ru.at.get(tuple(c.q[j].tolist())) for j in f]
+        t = sum(bool(ru.amp.al.tw[z[0]]) for z in at) if all(at) else -1
+        out[f"degree {int(p.k[k])}, {t} twist"] += 1
+        if p.k[k] <= 8 and t <= 2:
+            short.append([b.eqs[p.r[k]], b.word(p.e[k]), int(p.k[k]), t, round(float(share[k]), 3)])
+    return {"calculated": known, "drawn": sum(out.values()), "drawn, at most two twist fields": sum(v for k, v in out.items() if int(k.split()[-2]) <= 2), "drawn by degree and twist fields": dict(sorted(out.items(), key=lambda x: (int(x[0].split()[1][:-1]), x[0]))), "drawn of degree 7 and 8 with at most two twist fields": short}
 
 
 def main(labels, fields, cache, values, out):
@@ -129,8 +152,11 @@ def main(labels, fields, cache, values, out):
         if z is not None:                                                  # what the drop of these terms leaves uncontrolled: missing terms of any degree at the new point
             eff = br.shift(p, z)
             res[name]["largest move of a vev per unit of residual"] = float(f"{eff.max():.3g}")
-            res[name]["missing terms"] = settle(p, b, z, J, o["seed"])
-            print("missing terms", res[name]["missing terms"][0], res[name]["missing terms"][2:], flush=True)
+            res[name]["missing terms"], u = settle(p, b, z, J, o["seed"])
+            if u is not None:
+                res[name]["leading at the end"] = leading(p, b, u, (labels, fields, cache))
+                res[name]["vevs at the end"] = {b.names[i]: [float(u[i]), float(u[n + i])] for i in range(n)}
+            print("missing terms", res[name]["missing terms"], res[name].get("leading at the end"), flush=True)
     json.dump(res, open(out, "w"), indent=1, default=float)
 
 

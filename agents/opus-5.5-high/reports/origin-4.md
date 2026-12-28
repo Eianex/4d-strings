@@ -1,5 +1,7 @@
 # ORIGIN 4: ¿hay algo que elija cuatro dimensiones, y no solo que las permita?
 
+> **Nota (integración 39, 28 de diciembre de 2026).** El tope de las dos superficies (R8424) no actúa sobre los planos internos si la materia distingue manos: ahí no hay vueltas que se conserven sin límite (R9221, R9228, [origin-17.md](origin-17.md)).
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8420 a R8430, solo propuestas. Continúa [origin-2.md](origin-2.md), [origin-3.md](origin-3.md) y [origin-review.md](origin-review.md). Un autor, sin revisar.
 
 > **Corrección del 27 de diciembre de 2026 (integración 28).** Donde este informe dice que en T3 los planos internos «no pueden crecer» o que T3 está «congelado del todo», léase **solo por campos sin girar**. Los campos girados sí abren un plano hasta D = 6, con el Modelo Estándar intacto ([origin-5.md](origin-5.md), R8468 y R8469; comprobado con un segundo programa en [origin-6.md](origin-6.md)). Para M1 la pregunta sigue abierta (R8489). El punto 2 del argumento de las dos superficies cae para T3; el veredicto, que nada de esto elige D = 4, se mantiene.

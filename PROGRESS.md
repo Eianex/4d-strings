@@ -4,6 +4,78 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (séptima entrada) · Frente B: ocho dimensiones no caen, pero nada las sujeta; y el 3 de «3 divide a las familias» era el orden de una simetría
+
+**La idea.** Buscamos un hecho que no nombre la dimensión y que deje solo cuatro. Los quarks, tal como distinguen materia de antimateria, dejan cuatro u ocho, y ocho solo sin supersimetría. ¿Qué les pasa a las dos con la primera corrección cuántica? **Con giros de orden 3 y dejando aparte el dilatón (el campo que mide la intensidad de la cuerda), en ocho siempre quedan 18 direcciones sueltas y en cuatro hay dos cuerdas sin ninguna, la 1005 y la 1114; pero esas dos no son el Modelo Estándar y la mitad de cuatro dimensiones se está revisando.** Es una selección con condiciones, no una explicación. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+La parte plana de ocho dimensiones tiene dos demostraciones, una nuestra y otra de Astra. Todo lo demás es de un autor y un código, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| dimensiones | un tercio de vuelta en el lado derecho, sin taquión, materia distinta de antimateria, un lazo, dilatón aparte | en ocho, 18 direcciones planas siempre; en cuatro, dos cuerdas sin ninguna | una cuerda de ocho con otro giro que lo fije todo: giros de 1/4, 1/6 y 1/9 **abiertos** |
+| protón y familias | una pareja d ligera, Higgs protegido, una clase por tipo de materia | el protón queda protegido siempre si y solo si 3 divide a las familias | demostrado; y el 3 es el orden de la simetría: con orden 9 valen otros números |
+| el número J | Higgs protegido por orden 3, grupo oculto roto, materia ligera mínima | queda suelto al menos un campo neutro, o no hay equilibrio general | 3445 de 3445 casos la cumplen; **con parte del grupo oculto entero, 12 de 5201 no cuadran** |
+| quarks como copias de los planos | una Q por plano, orden 3 igual por los dos lados | existe como espectro, y las fuerzas no se juntan | un modelo que pase: 0 de 950 |
+
+**1. Cuatro y ocho dimensiones ante un lazo (R9240 a R9250; R2415 a R2417 de Astra).**
+
+- **Las dos cuerdas de ocho eran una.** SU(3)⁹ y SU(9)² × U(1)² son dos puntos del mismo espacio, que tiene 9 dimensiones complejas. Solo tiene un final: la cuerda E₈ × E₈ de diez dimensiones. *Demostrado, sobre la lista que ya teníamos.*
+- **Ocho no cae, en esos dos puntos.** Buscábamos un escalar inestable y no lo hay: todos valen cero, salvo los (9, 9), que suben (+84). *Calculado, y los ceros también demostrados.*
+- **Ocho tampoco se sujeta.** La energía es la misma en todo ese espacio, así que nada impide moverse hasta abrir dos dimensiones. Astra lo ha demostrado con otra cuenta, a dilatón fijo y solo dentro de la familia. El efecto siguiente, a tamaño grande, empuja a abrir (*estimación*).
+- **Cuatro puede sujetarse.** En la 1005 y la 1114 no hay escalares sin carga y todas las masas² son positivas. Lo normal es lo contrario: en 13 de 15 cuerdas algo cae.
+- **La razón.** Un escalar gana masa solo si algún sector sin supersimetría deja quieto su plano. En cuatro dimensiones eso cabe sin taquión. En ocho, con el tercio de vuelta, no.
+
+| | ocho dimensiones | cuatro: 1005 y 1114 |
+|---|---|---|
+| escalares que caen a un lazo | ninguno | ninguno |
+| direcciones planas | **18** | **0** |
+| dilatón | se mueve, hacia intensidad débil | se mueve, hacia intensidad fuerte (peor) |
+| ¿nuestras partículas? | no | no |
+
+**El punto abierto de ocho.** La masa de los (9, 9) solo se conoce en SU(9)² × U(1)². Si en otra parte del espacio fuera negativa, ocho dimensiones sí caerían.
+
+**Lo intentado que no funcionó: las cuerdas enrolladas (R9220 a R9229).** La idea clásica es que las cuerdas enrolladas frenan el espacio y solo sueltan tres direcciones. La materia que distingue manos quita ese freno justo en las direcciones internas, así que habría que añadir a mano que no crezcan.
+
+**2. «3 divide a las familias»: una corrección (R9120 a R9126).**
+
+En la quinta entrada lo contamos con más esperanza de la debida. Ahora está demostrado para todas las vías del protón que estudiamos, y también está claro qué significa: **el 3 es el orden de la simetría que protege al Higgs, disfrazado de número de familias. No explica por qué hay tres.**
+
+- El orden 3 no hay que ponerlo a mano: sale de que la única pareja ligera sea una d. Eso sí se elige.
+- Con otra materia ligera y una simetría de orden 9 quedan protegidas 1, 3, 4, 6, 8 o 9 familias. Con una pareja Q, justo las que no son múltiplo de tres.
+- Terminados los 205 contenidos A₂³: las reglas no prohíben la pareja d ligera, pero en ninguno se equilibran las cargas con todas las fuerzas de más rotas.
+
+**3. Qué fijaría el número J (R9127 a R9134).**
+
+J es el producto de masas que entra en las tres fuerzas. Para que sea una predicción, el equilibrio no debe dejarlo moverse. **Proteger al Higgs es justo lo que lo suelta:** una anomalía cuenta los campos neutros sobrantes módulo 3, y con los casos más sencillos sale 1, nunca 0. *Demostrado, con coeficientes generales.*
+
+- La regla se cumple en 3445 de 3445 casos con el grupo oculto roto. Con parte de él entero, 12 de 5201 no cuadran. Parece ruido numérico, pero no se han repetido uno a uno.
+- **El candidato es el contenido 56:** 25 condiciones para 25 incógnitas, con las fuerzas en el sitio bueno. Conserva una fuerza U(1) que actúa como el isospín de la mano derecha, con tres neutrinos derechos. **No está resuelto, y J no está calculado.**
+
+**4. Solo los quarks dobles como copias de los planos (R9180 a R9189).**
+
+Era lo que quedaba vivo de la cota de copias. **Existe como lista de partículas**, en once clases, todas con hipercarga 17/3. Con la habitual, 5/3, no: lista completa. Antes de mirar escribimos qué cantidades juzgarían la idea:
+
+| reservado | resultado en la clase 213, la más limpia |
+|---|---|
+| charm/top | falla: el Higgs que sale ligero solo no da charm hasta siete campos |
+| bottom/top | cuadra en orden de magnitud |
+| V_cb | sin explicar: es un cociente que se elige |
+| V_us | no lo da: cero hasta siete campos |
+
+**Y las tres fuerzas no se juntan** con cargas enteras: haría falta una pareja Q de más, y aquí no hay. Con partículas de carga fraccionaria pueden cuadrar (clases 216 y 221), pero el charm se retrasa. Solo se ha mirado el giro de orden 3 igual por los dos lados.
+
+**5. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| cuatro contra ocho dimensiones | orden del giro, un lazo, dilatón aparte | ninguna medida: compara mundos |
+| clase 213 | una Q por plano, hipercarga 17/3, 2 líneas | 1 de 4, en orden de magnitud |
+| contenido 56 | la materia ligera y el U(1) entero | ninguno todavía |
+
+**Cómo se sigue.** Hallar la masa de los (9, 9) lejos de su punto y mirar el giro de 1/6 en ocho dimensiones: es lo que puede tumbar o reforzar la comparación. Resolver el contenido 56 y calcular J. En marcha, sin conclusiones aquí: `origin-19` (revisión de cuatro dimensiones y otros giros), `nosusy-e6` (sin supersimetría, con el lado izquierdo N(E₆⁴)) y `m15-balance`.
+
+*Registro: 46 resultados nuestros (R9120 a R9134, R9180 a R9189 y R9220 a R9250, con huecos) y tres de Astra (R2415 a R2417). R9122 corrige la lectura de R9024 y R9025, R9125 completa R9031, y hay notas en otros once. Detalle técnico: secciones 335 a 338 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (sexta entrada) · Frente B: tres familias iguales no explican las cuatro dimensiones, y una cuerda sin supercompañeras se queda casi quieta
 
 **La idea.** ¿Son «tres familias» y «cuatro dimensiones» el mismo hecho? Durante unas horas pareció que casi: hay una cota que, con tres copias idénticas, no deja pasar de cuatro dimensiones. **Pero la cota necesita una hipótesis que nadie ha observado, y sin ella hay una cuerda de ocho dimensiones con exactamente tres copias. No explica D = 4.** Aparte: ¿puede quedarse quieta una cuerda sin supersimetría cuando llegan las correcciones cuánticas? **Sus partículas, en algunos casos, sí; la intensidad de la cuerda, no.** **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -41,6 +113,8 @@ Por tanto, **«tres familias iguales, luego cuatro dimensiones» queda descartad
 **Las masas también apuntan en contra.** Si las tres familias enteras fueran esas copias, dos quarks pesarían lo mismo: 0, m, m. El charm pesaría como el top, y arreglarlo pide una corrección de media masa del top. *Demostrado con esas hipótesis.*
 
 **Lo único que sigue vivo.** Que solo los dobletes de quarks (Q) sean copias de los tres planos, y los demás no. Ahí salen una familia pesada y dos ligeras, que se parece a lo medido, y una vía del protón se retrasa. Es una estructura sin modelo; se está buscando (`origin-16`), sin conclusiones aquí. Una fuerza que distinguiera familias la tumbaría.
+
+> **Añadido (séptima entrada).** Buscada: existe como espectro con hipercarga 17/3 y no con 5/3. Las fuerzas no se juntan y el charm hay que ajustarlo (R9183 a R9187).
 
 **Matiz sobre «dos y una».** Decíamos que la media vuelta que protege al Higgs separa las tres copias de los planos en dos y una. Eso pasa con la media vuelta de *un* plano. La de los tres a la vez las trata igual, y hay un ejemplo con tres familias de SO(10). Al integrar vimos su límite: dentro de la clase ya listada, al romper SO(10) esa media vuelta deja los quarks en múltiplos de seis (R8563), nunca tres.
 
@@ -103,6 +177,8 @@ Los estados de la cuerda llevan cargas, y las anomalías obligan a que se compen
 - **Por qué no es una predicción.** J solo es un número fijo si el vacío no deja mover ninguna combinación neutra de campos. Los conjuntos guardados dejan entre 13 y 18. En los seis puntos que nunca se ajustaron a las fuerzas J sale menor de lo que piden, y en M15 cambia hasta en 26 unidades de logaritmo al mover el punto.
 - **Aviso al integrar.** Cinco de esos seis puntos son los de M15 que ya habían caído con los números calculados (R8804). Valen como ejemplo de la cuenta, no como vacíos. El contraejemplo limpio es un modelo de campos, con todas las anomalías intactas.
 - **Con hipercarga 17/3** la cuenta de cargas se cumple en 38 de 38 casos, pero las masas empujan en sentido contrario al que piden las fuerzas.
+
+> **Corrección (séptima entrada).** Ese tres es el orden de la simetría, no una cuenta de familias (R9122). Y con una pareja d ligera el orden 3 no se impone: se deduce (R9121). El barrido es ya una demostración, y están mirados los 205 contenidos.
 
 **El protón y el número tres.** Aquí las hipótesis importan. Se impone una simetría de orden 3 que protege a la vez al Higgs y a una pareja extra de tipo d, con una sola clase para cada tipo de materia, las masas de quarks, leptones y neutrinos permitidas y un solo axión. Entonces, con n familias:
 

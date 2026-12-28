@@ -1,0 +1,883 @@
+{
+"note": "Families, order of the class of W and light pairs: closed form for every operator, with colours c and families n apart (task relations-7).\n\nConventions: superfield classes, t = class of W = 2 theta, one class per kind, Yukawas and LLHuHu in W (class t), mu = Hu + Hd, one universal axion with level ratio k_Y = (c^2 + 1) / (2 c).\nLight pairs (mass from K, class sum 0); all others from W (class sum t, no anomaly).  A_i counts 2 T(R) (class - theta) plus gauginos.\nanomaly   the two differences from the weights of every field, with random fractions: nothing imported from the older scripts.\n    weak - colour        n (B - t) = [(c - 1)(n / 2 + 1) + l] t - (n + 1) mu                 B = c Q + L\n    hypercharge          mu = [((c + 1) / 2)^2 - k] t\nforms     c = 3, mu = 0, X = L + Hu, 2 X = t:\n    QQQL - t = B - t, uude - t = 3 t - B, udd - t = -(QQD - t) = 2 t + X - B, QdL - t = LLe - t = X, LHu - t = X - t, ueD - t = -X, contacts in K: B - 2 t\n    so with T = order of t some solution allows   QQQL iff T | n + 2 + l;   uude iff T | n - 2 - l;   the contacts QQ(ue)+ and QL(ud)+ in K iff T | l + 2;\n    udd, QQD iff some X with 2 X = t, n X = (l + 2) t: T odd, T | n - 2 (l + 2); T even, n even and T | n / 2 - l - 2;   QdL, LLe, LHu, ueD never (T > 1).\nscan      the same by enumeration of every class in Z_N, N a multiple of T.\nlight     for each set of up to MOST light pairs: T must divide 4 - k; families with no operator in W whatever the solution.\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (data/relations7.json)\n",
+"random choices of the two identities": 200,
+"closed form against enumeration": {
+"cases": 441,
+"different": 0
+},
+"d light, T = 3, solutions and safe ones, N = 3, 6, 9, 18, 27, Q = 0": {
+"1": [
+7,
+0
+],
+"2": [
+11,
+2
+],
+"3": [
+12,
+12
+],
+"4": [
+11,
+4
+],
+"5": [
+7,
+0
+],
+"6": [
+18,
+18
+],
+"7": [
+7,
+0
+],
+"8": [
+11,
+2
+],
+"9": [
+9,
+9
+]
+},
+"light": [
+{
+"order of t": 2,
+"l mod T": 0,
+"light pairs": [
+"none",
+"Q+Q",
+"Q+d",
+"Q+L",
+"u+u",
+"u+8",
+"d+d",
+"d+L",
+"L+L",
+"e+e",
+"e+W3",
+"8+8",
+"W3+W3"
+],
+"families protected for every solution (W)": [
+1,
+3,
+5,
+7,
+9
+],
+"contacts in K possible": true
+},
+{
+"order of t": 2,
+"l mod T": 1,
+"light pairs": [
+"u",
+"8",
+"Q+e",
+"Q+W3",
+"d+e",
+"d+W3",
+"L+e",
+"L+W3"
+],
+"families protected for every solution (W)": [
+4,
+8
+],
+"contacts in K possible": false
+},
+{
+"order of t": 3,
+"l mod T": 0,
+"light pairs": [
+"8",
+"Q+u",
+"L+W3",
+"e+e"
+],
+"families protected for every solution (W)": [
+3,
+6,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 3,
+"l mod T": 1,
+"light pairs": [
+"Q",
+"u+d",
+"L+e",
+"W3+W3"
+],
+"families protected for every solution (W)": [
+1,
+2,
+4,
+5,
+7,
+8
+],
+"contacts in K possible": true
+},
+{
+"order of t": 3,
+"l mod T": 2,
+"light pairs": [
+"d",
+"u+8",
+"L+L",
+"e+W3"
+],
+"families protected for every solution (W)": [
+3,
+6,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 4,
+"l mod T": 0,
+"light pairs": [
+"none",
+"u+8",
+"d+L"
+],
+"families protected for every solution (W)": [
+1,
+3,
+5,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 4,
+"l mod T": 1,
+"light pairs": [
+"8",
+"Q+e",
+"d+W3"
+],
+"families protected for every solution (W)": [
+2,
+4,
+8
+],
+"contacts in K possible": false
+},
+{
+"order of t": 4,
+"l mod T": 2,
+"light pairs": [
+"Q+L",
+"u+u",
+"8+8"
+],
+"families protected for every solution (W)": [
+1,
+2,
+3,
+5,
+6,
+7,
+9
+],
+"contacts in K possible": true
+},
+{
+"order of t": 4,
+"l mod T": 3,
+"light pairs": [
+"u",
+"Q+W3",
+"d+e"
+],
+"families protected for every solution (W)": [
+4,
+6,
+8
+],
+"contacts in K possible": false
+},
+{
+"order of t": 6,
+"l mod T": 0,
+"light pairs": [
+"e+e"
+],
+"families protected for every solution (W)": [
+1,
+3,
+5,
+6,
+7,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 6,
+"l mod T": 1,
+"light pairs": [
+"L+e"
+],
+"families protected for every solution (W)": [
+1,
+2,
+4,
+5,
+7,
+8
+],
+"contacts in K possible": false
+},
+{
+"order of t": 6,
+"l mod T": 2,
+"light pairs": [
+"u+8",
+"L+L",
+"e+W3"
+],
+"families protected for every solution (W)": [
+1,
+3,
+5,
+6,
+7,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 6,
+"l mod T": 3,
+"light pairs": [
+"8",
+"L+W3"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+6,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 6,
+"l mod T": 4,
+"light pairs": [
+"W3+W3"
+],
+"families protected for every solution (W)": [
+1,
+2,
+3,
+4,
+5,
+7,
+8,
+9
+],
+"contacts in K possible": true
+},
+{
+"order of t": 8,
+"l mod T": 4,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 8,
+"l mod T": 5,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+8
+],
+"contacts in K possible": false
+},
+{
+"order of t": 9,
+"l mod T": 5,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+6,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 9,
+"l mod T": 6,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 12,
+"l mod T": 8,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 12,
+"l mod T": 9,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 16,
+"l mod T": 12,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 16,
+"l mod T": 13,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 18,
+"l mod T": 14,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 18,
+"l mod T": 15,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 24,
+"l mod T": 20,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 24,
+"l mod T": 21,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 27,
+"l mod T": 23,
+"light pairs": [
+"u+8"
+],
+"families protected for every solution (W)": [
+1,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+},
+{
+"order of t": 27,
+"l mod T": 24,
+"light pairs": [
+"8"
+],
+"families protected for every solution (W)": [
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9
+],
+"contacts in K possible": false
+}
+],
+"colours, one light d pair": [
+{
+"colours": 3,
+"order of t": 3,
+"families 1 to 15 protected for every solution": [
+3,
+6,
+9,
+12,
+15
+]
+},
+{
+"colours": 5,
+"order of t": 2,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 5,
+"order of t": 4,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 5,
+"order of t": 8,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 7,
+"order of t": 3,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 7,
+"order of t": 5,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+6,
+7,
+8,
+9,
+11,
+12,
+13,
+14
+]
+},
+{
+"colours": 7,
+"order of t": 15,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 2,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 3,
+"families 1 to 15 protected for every solution": [
+3,
+6,
+9,
+12,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 4,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 6,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 8,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 12,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+},
+{
+"colours": 9,
+"order of t": 24,
+"families 1 to 15 protected for every solution": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15
+]
+}
+],
+"family classes, example in Z9": [
+{
+"Q": 0,
+"L": [
+4,
+3,
+5
+],
+"Hu": 2,
+"Hd": 7,
+"t": 3
+},
+{
+"Q": 0,
+"L": [
+4,
+5,
+3
+],
+"Hu": 2,
+"Hd": 7,
+"t": 3
+},
+{
+"Q": 0,
+"L": [
+1,
+8,
+3
+],
+"Hu": 5,
+"Hd": 4,
+"t": 3
+},
+{
+"Q": 0,
+"L": [
+1,
+3,
+8
+],
+"Hu": 5,
+"Hd": 4,
+"t": 3
+},
+{
+"Q": 0,
+"L": [
+7,
+2,
+3
+],
+"Hu": 8,
+"Hd": 1,
+"t": 3
+},
+{
+"Q": 0,
+"L": [
+7,
+3,
+2
+],
+"Hu": 8,
+"Hd": 1,
+"t": 3
+}
+]
+}

@@ -2,6 +2,8 @@
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9240 a R9250, solo propuestas. Continúa [origin-10.md](origin-10.md), [origin-11.md](origin-11.md) y [nosusy-z3.md](nosusy-z3.md). Un autor, sin revisar. Teoría de perturbaciones.
 
+> **Corrección (origin-19, 28 de diciembre).** Los (9, 9) valen +78,6, no +84,0: la cola de la integral cae como 1/τ₂² en D = 8. Y fuera de ese punto no todo es ≥ 0: cerca de SU(3)⁹ hay 243 escalares girados con masa² negativa. D = 8 de orden 3 también cae. Ver [origin-19.md](origin-19.md).
+
 **Lo que no se controla.** El dilatón, el campo que fija la fuerza de todas las interacciones, se mueve a un lazo en las dos dimensiones. Aquí «fijado» quiere decir siempre «fijado salvo el dilatón».
 
 **Palabras.** *Un lazo* es la primera corrección cuántica. Un *taquión* es un escalar con masa² negativa. *Violar C* es distinguir materia de antimateria. Una *dirección plana* es un movimiento de los escalares que no cuesta energía. *Cuerda sin taquión* se refiere al nivel más bajo, antes de los lazos. Las masas² de D = 8 van en unidades de g²M_s⁶/(96π²)/(2π)⁴.

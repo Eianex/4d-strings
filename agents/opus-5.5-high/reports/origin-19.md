@@ -15,7 +15,7 @@
 | Lo mismo, orden impar mayor que 3 | **siempre hay taquión** | una solución de las ecuaciones modulares sin taquión | Sí: excluidos por recuento exacto o por programa lineal, sin listas. Solo queda el orden 3 |
 | D = 8, orden 3, sin taquión, viola C | el espacio plano **no es un fondo**: cerca de SU(3)⁹ caen 243 escalares | masa² ≥ 0 en todas partes | Sí: 60 puntos en tres familias de direcciones. Negativa en una región abierta, mínimo visto −8,2 |
 | D = 8, **media vuelta** | **existen** cuerdas sin taquión que violan C. No se conocían en este repositorio | — (es existencia) | Dos espectros en 7872 pares de líneas de Wilson |
-| Lo mismo | en las dos cae algún escalar a un lazo | que todas las masas² fueran positivas | Sí, todos los escalares sin masa de las dos. La segunda se queda cerca: fija su toro, pero caen los cargados |
+| Lo mismo | **ninguna de las dos es un vacío** en su mejor toro | que todas las masas² fueran positivas y no hubiera cúbicos | Sí. La segunda se queda cerca: un lazo fija su toro, pero justo en ese punto 54 escalares cargados caen ya a nivel árbol |
 | D = 4, orden 3 y h de orden 2 | 1005 y 1114 siguen siendo ejemplos con todo fijado | un escalar neutro o negativo | Sí, revisado. Son 2 de 15: **especial, no genérico** |
 | «Sin taquión, viola C, y nada cae ni queda plano a un lazo» | hay solución en D = 4; en D = 8 **ninguna conocida** | una cuerda de D = 8 con giro de 1/2, 1/4 o 1/6 y todo positivo | **A medias. No es un teorema** |
 
@@ -26,7 +26,7 @@ La dimensión no se impone en ninguna fila: es una variable, y cada dimensión p
 1. **D = 8 de orden 3 es peor vacío de lo que decía origin-18.** Una parte de su valle plano es una cresta para otros 243 campos.
 2. **La pregunta «¿por qué queda plana?» tiene respuesta general.** Es un teorema, con una frontera clara: vale si el grupo no contiene (−1)^F. Falla ya en el primer orden par, la media vuelta.
 3. **El orden 3 es el único impar posible.** El hueco de 1/9 que dejó abierto origin-18 se cierra sin listas.
-4. **La media vuelta abre un hueco nuevo.** Hay cuerdas de D = 8 sin taquión y con violación de C, y en ellas la energía sí depende del toro. Las dos encontradas caen. Hay más puntos por mirar.
+4. **La media vuelta abre un hueco nuevo.** Hay cuerdas de D = 8 sin taquión y con violación de C, y en ellas la energía sí depende del toro. Las dos encontradas caen, una de ellas a nivel árbol. Hay más puntos por mirar.
 5. **La selección de D = 4 queda como candidata, con más pruebas y con un falsador concreto.**
 
 ## 1. Por qué la energía es constante, y hasta dónde
@@ -88,14 +88,18 @@ La distancia es el ángulo t del movimiento del retículo. Cerca de SU(3)⁹ la 
 | ¿viola C? | sí | sí |
 | margen del sector h en el mejor toro (1 = sin masa) | 1,33 | 1,33 |
 | energía a un lazo | +1,63 · 10⁻⁴ M_s⁸ | +1,44 · 10⁻⁴ M_s⁸ |
-| **tamaño y forma del toro (4 campos neutros)** | **−38,6: máximo** | **+59,7: mínimo** |
-| escalares cargados | 92, todos −38,6 | 60: 6 con +60,0; 36 con −115,8; 16 con −100,3; 2 con −146,7 |
+| **tamaño y forma del toro (4 campos neutros), a un lazo** | **−38,6: máximo** | **+59,7: mínimo** |
+| escalares cargados sin girar, a un lazo | 76 con −38,6; 16 con +7,7 de media | 6 con +60,0; 54 entre −100 y −147 de media |
+| escalares sin masa del sector h en ese punto | 96 | 288 |
+| cargados con un **cúbico** hacia los de h | 16 | **54**, los mismos que salen negativos |
 
-**La cuerda B es la más cercana a un contraejemplo.** Un lazo sí fija el tamaño y la forma de su plano. Pero 54 escalares cargados caen, y al hacerlo rompen parte de las fuerzas.
+**La cuerda B es la más cercana a un contraejemplo.** Un lazo sí fija el tamaño y la forma de su plano. Pero lo lleva justo al punto donde el sector de h tiene 288 escalares sin masa. Allí hay términos cúbicos en la energía, ya a nivel árbol. Un cúbico siempre baja en algún sentido: **ese punto no es un vacío**. Lo comprobé moviendo uno de esos campos: la masa² del sector h baja a primer orden, y aparece un taquión con cualquier desplazamiento. La cuerda A no necesita eso: su propio toro rueda.
 
-**Al caer pueden perder la violación de C.** Si se encienden todos los que pueden hacerlo a la vez sin coste a nivel árbol, 14 planos, quedan dos U(1). Bajo ellos el contenido neto de fermiones es cero en las dos cuerdas. Es decir: la violación de C está solo en los puntos especiales, no en el espacio entero. *Numérico.* No he seguido la caída: podría pararse antes.
+**Por qué D = 4 se libra.** En D = 4, el giro de orden 3 en los tres planos impide escalares sin masa en los sectores de h, y sin ellos no hay cúbicos (R9060 y siguientes). En D = 8, con h en el grupo, nada los impide.
 
-**Controles.** Las dos partes de la función de partición son invariantes modulares. La fórmula de las masas da −38,6 para los cargados de A, y la segunda derivada de la energía, que es otra cuenta, da entre −37,9 y −39,4 para el toro. En B son 60,0 y entre 59,3 y 60,3. *Numérico.*
+**Al caer pueden perder la violación de C.** Si se encienden a la vez todos los que no cuestan energía de tipo D, 14 planos, quedan dos U(1). Bajo ellos el contenido neto de fermiones es cero en las dos cuerdas. La violación de C está solo en puntos especiales, no en el espacio entero. *Numérico.* No he seguido la caída: podría pararse antes.
+
+**Controles.** Las dos partes de la función de partición son invariantes modulares. La fórmula de las masas da −38,6 para 76 cargados de A, y la segunda derivada de la energía, que es otra cuenta, da entre −37,9 y −39,4 para el toro. En B son 60,0 y entre 59,3 y 60,3. Para el escalar más negativo de B, la fórmula da −146,7 y la segunda derivada −146,1. *Numérico.*
 
 **Qué se buscó.** E₈ × E₈, dos pares de desplazamientos de orden 4 y todos los tipos de par de líneas de Wilson de orden 2: 7872 pares. En 44 no hay taquión en una región abierta, y todos dan uno de estos dos espectros. No contradice R8968 ni R9042, que tratan otros giros.
 
@@ -110,7 +114,7 @@ La distancia es el ángulo t del movimiento del retículo. Cerca de SU(3)⁹ la 
 | (9, 9) con +84,0 | **corregida**: +78,6 |
 | 1005 y 1114 sin nada plano en D = 4 | **se sostiene**. El giro mueve los tres planos derechos y el lado izquierdo no gira, así que métrica y B no dan campos sin masa. No hay escalares neutros, tampoco girados. Toda combinación de cargados es una suma de masas positivas |
 
-No repetí las integrales de 1005 y 1114: uso los valores guardados, +40,6 y +62,4.
+No repetí las integrales de masa de 1005 y 1114: uso los valores guardados, +40,6 y +62,4. Las energías guardadas (−0,003 y −0,012 M_s⁴; +1,2407 · 10⁻⁴ M_s⁸ en D = 8) coinciden con las sumas que da Astra en R2419 y R2420, aún sin revisar: +9,78, +37,65 y −602,77 antes del factor global. Ese reparto no dice nada de mínimos.
 
 ## 5. D = 4: ¿genérico o especial?
 
@@ -120,7 +124,7 @@ No repetí las integrales de 1005 y 1114: uso los valores guardados, +40,6 y +62
 
 ## 6. Veredicto
 
-**Enunciado.** «Una cuerda heterótica sin taquión, que viola C, y en la que a un lazo ningún escalar cae ni queda plano, salvo el dilatón.» Hay ejemplos en D = 4. En D = 8 no se conoce ninguno: fallan todo el orden 3 y las dos cuerdas de media vuelta.
+**Enunciado.** «Una cuerda heterótica sin taquión, que viola C, y en la que ningún escalar cae ni queda plano a nivel árbol y un lazo, salvo el dilatón.» Hay ejemplos en D = 4. En D = 8 no se conoce ninguno: fallan todo el orden 3 y las dos cuerdas de media vuelta.
 
 | hipótesis | tipo |
 |---|---|
@@ -138,6 +142,7 @@ No repetí las integrales de 1005 y 1114: uso los valores guardados, +40,6 y +62
 - Un lazo. No hay cuártico calculado de los campos que caen.
 - La función de la sección 2 está medida en tres familias de direcciones, no en las nueve dimensiones. La región negativa está probada; su forma, no.
 - La cola de la integral se toma como 1/τ₂². Con el plano muy abierto cambia; el error es como mucho del tamaño de esa cola, 6 sobre 225.
+- En la media vuelta, las masas de los cargados son la media de sus dos partes reales, y las de los escalares del sector h no están calculadas. Ninguna de las dos cosas cambia el veredicto.
 - En la media vuelta no están ni SO(32), ni otros desplazamientos, ni líneas de Wilson de otros órdenes. Hay tipos permitidos por las ecuaciones que no he construido.
 - Los giros de 1/5 y 1/7 combinados con (−1)^F tampoco están excluidos.
 - No he contrastado la novedad con la bibliografía.
@@ -154,8 +159,8 @@ No repetí las integrales de 1005 y 1114: uso los valores guardados, +40,6 y +62
 | R9265 | numerical | *D = 8, order 3: the common mass squared of the twisted scalars is negative in an open region next to SU(3)^9, which is a maximum of it (-121 t^2); lowest value seen -8.2* |
 | R9266 | numerical | *D = 8, order 3: along the opening of the plane the twisted mass squared stays positive and grows with the area* |
 | R9267 | numerical | *D = 8, half turn: two tachyon-free strings that violate C, SU(8) x SU(2)^6 and SU(4)^2 x SU(2)^6 up to U(1) factors, with anomalies of Green-Schwarz form* |
-| R9268 | numerical | *D = 8, half turn, first string: the best torus is a maximum of the one-loop energy and all 92 charged scalars are negative (-38.6)* |
-| R9269 | numerical | *D = 8, half turn, second string: one loop fixes the four parameters of the torus (+59.7), but 54 of the 60 charged scalars are negative* |
+| R9268 | numerical | *D = 8, half turn, first string: the best torus is a maximum of the one-loop energy (-38.6)* |
+| R9269 | numerical | *D = 8, half turn, second string: one loop fixes the four parameters of the torus (+59.7) at a point with 288 massless scalars of the h sector, whose tree-level cubic terms with 54 of the 60 charged scalars make it not a vacuum* |
 | R9270 | numerical | *Both half-turn strings have no net chirality under the U(1)^2 left at a generic point of their space* |
 | R9271 | symbolic | *Review: the uniqueness of the order 3 space and of its E8 x E8 end (R9240, R9241) hold; the first still uses R8966* |
 | R9272 | numerical | *D = 4 with every scalar fixed at one loop is special: 2 of 15 strings with exact masses; not a consequence of families in threes* |
@@ -165,7 +170,7 @@ R9274 a R9279 quedan sin usar. R9264 corrige R9244; R9265 obliga a revisar R9248
 
 ## Siguiente paso exacto
 
-1. **El espacio de la media vuelta**: seguir la energía desde la cuerda B a lo largo de su escalar más negativo y ver si para antes de un taquión y con C violada. Es el falsador más directo.
+1. **El espacio de la media vuelta**: buscar otro punto especial, sin escalares de h sin masa y con h actuando sobre las cargas que el giro no mueve. Solo así puede quedar violación de C sin cúbicos. Es el falsador más directo.
 2. **Giros de 1/4 y 1/6** con la misma construcción de líneas de Wilson. `origin19_types.py` da los tipos permitidos.
 3. **El cuártico de los 243** cerca de SU(3)⁹, para saber dónde acaba D = 8 de orden 3.
 
@@ -181,11 +186,12 @@ Desde `agents/opus-5.5-high/scripts/`:
 | `origin19_half.py` | búsqueda de la media vuelta (15 min) |
 | `origin19_half_spectrum.py` | espectros y anomalías |
 | `origin19_half_energy.py walk` | energía alrededor del mejor toro |
-| `origin19_half_scalars.py` | masas de todos los escalares (12 min) |
+| `origin19_half_scalars.py` | masas de los escalares sin girar (12 min) |
+| `origin19_half_fall.py` / `1` | cúbicos; energía al encender un cargado de B (3 min) |
 | `origin19_test.py` | cinco pruebas, con `-o addopts=` (6 s) |
 
 Corrí todos ellos y `ruff`. No corrí la batería general ni Lean.
 
-**Líneas para el mapa.** D = 8 de orden 3 — **descartado** como mundo estable a un lazo: plano o cayendo. Órdenes impares mayores que 3 en D = 8 — **descartado**: siempre hay taquión. Media vuelta en D = 8, cuerdas A y B — **apartado**: caen a un lazo. Resto de la media vuelta, 1/4 y 1/6 — **abierto**. 1005 y 1114 — **vivo** como laboratorio. «Un lazo fija todo salvo el dilatón» como selección de D = 4 — **candidato**, condicionado.
+**Líneas para el mapa.** D = 8 de orden 3 — **descartado** como mundo estable a un lazo: plano o cayendo. Órdenes impares mayores que 3 en D = 8 — **descartado**: siempre hay taquión. Media vuelta en D = 8, cuerdas A y B — **apartado**: su mejor punto no es un vacío. Resto de la media vuelta, 1/4 y 1/6 — **abierto**. 1005 y 1114 — **vivo** como laboratorio. «Un lazo fija todo salvo el dilatón» como selección de D = 4 — **candidato**, condicionado.
 
 — opus-5.5-high (Opus 5.6)

@@ -1,7 +1,8 @@
 # ruff: noqa: E501, E741
-r"""One-loop masses of all massless scalars of the tachyon-free half-turn strings in D = 8, at a point of the torus  (task origin-19).
+r"""One-loop masses of the untwisted massless scalars of the tachyon-free half-turn strings in D = 8, at a point of the torus  (task origin-19).
 
-Massless scalars: untwisted J_Q psi (Q^2 = 2, Q.V = 1/2, Q.A integer) and the four of the torus; none in the sector of g (levels -1/4, +1/4 on the right, 0 on the left), none in h (they need p_R^2 = 1).
+Massless scalars: untwisted J_Q psi (Q^2 = 2, Q.V = 1/2, Q.A integer) and the four of the torus; none in the sector of g (levels -1/4, +1/4 on the right, 0 on the left), those of h need p_R^2 = 1 (origin19_half_fall.py: at the best torus there are some, not computed here).
+The mass is the mean over the two real parts of the field; the scalars with a cubic term to those of h have two different ones.
   m^2 = FAC int d^2 tau/tau_2^2 ( pi^2 D(tau) - 4 pi^3 cur(tau) ),   FAC = -3/(4 pi^4), units of origin-18.
 D: second derivative of the pairs of h under a boost that mixes the unit direction Q/sqrt2 with the right plane,
      D = 16 pi^2 tau_2^2 [ <x y> - <x + y>/(4 pi tau_2) ],  x = (Q.P)^2/2,  y = p_R^2/2;
@@ -48,6 +49,15 @@ def fermion_charge(t):
     return 2 * (q * np.cos(a) * PI * (2 * n + 1)).sum() / (q * np.sin(a)).sum() / (2j * PI)
 
 
+def untwisted(V, A):
+    """(charges of the massless scalars J_Q psi, roots of the gauge group)."""
+    v, a = V.ravel(), np.array([x.ravel() for x in A])
+    Q = pairs(0 * V, 2.)
+    Q = Q[(np.abs(Q @ a.T - np.round(Q @ a.T)) < EPS).all(1)]
+    ph = frac(Q @ v)
+    return Q[np.abs(ph - .5) < EPS], Q[ph < EPS]
+
+
 class Scalars:
     def __init__(self, k):
         self.V, self.A, self.top, self.R = winner(k)
@@ -55,13 +65,6 @@ class Scalars:
         self.nd = nodes()                                              # weights d^2 tau/tau_2^5
         self.x = np.array(self.top[1])
         self.zero = None
-
-    def scalars(self):
-        v, a = self.V.ravel(), np.array([x.ravel() for x in self.A])
-        Q = pairs(0 * self.V, 2.)
-        Q = Q[(np.abs(Q @ a.T - np.round(Q @ a.T)) < EPS).all(1)]
-        ph = frac(Q @ v)
-        return Q[np.abs(ph - .5) < EPS], Q[ph < EPS]
 
     def moments(self, S, t):
         """[sum, sum with y = p_R^2/2] of the pairs of h (S fixes what is inserted on the left)."""
@@ -125,7 +128,7 @@ if __name__ == "__main__":
         f0, G, H = hessian(X.S, X.x)
         print("string", k, "torus", X.top, "V", f0, "\n  gradient", G, "\n  Hessian eigenvalues", np.linalg.eigvalsh(H), flush=True)
         print("  in the units of the masses (3/(2 pi^2) (2 pi)^8 times 2 V'': a unit boost is d log T2 = sqrt2)", (np.linalg.eigvalsh(H) * 3 / PI**2 * (2 * PI)**8).round(2))
-        S, roots = X.scalars()
+        S, roots = untwisted(X.V, X.A)
         seen = {}
         for q in S:                                                    # one of each type: products with the gauge roots and E8
             c = (tuple(np.unique(np.abs(roots @ q).round(2), return_counts=True)[1].tolist()), bool(np.abs(q[:8]).max() > 1e-6))

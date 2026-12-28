@@ -7,6 +7,7 @@ from origin18_masses import A8, Golay, func
 from origin19_count import bound
 from origin19_half import SHIFT
 from origin19_half_energy import String
+from origin19_half_fall import cubics
 from origin19_half_scalars import fermion_charge
 from origin19_half_spectrum import anomalies, spectrum
 from origin19_road import FAC, Node, blocks, su39, su99, thetas, vectors
@@ -56,6 +57,7 @@ def test_half_turn_strings():
         assert (o["untwisted"], o["g"], o["h"]) == (n, [64] * 4, (h, h)) and abs(min(o["g below"]) - 1.75) < 1e-9
         t1, t3, rel = anomalies(c, s)
         assert t1 < 1e-9 and t3 > 1 and rel < 1e-9
+        assert cubics(V, A, BEST) == ((96, 16, 92), (288, 54, 60))[k]
         assert set(o["h, energy -1/2: phase P.V - V^2 (removed if 1/4)"]) == {.25}
 
 

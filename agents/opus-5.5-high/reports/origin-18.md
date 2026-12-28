@@ -1,5 +1,7 @@
 # ORIGIN 18: la única rival de D = 4 no cae a un lazo, pero se queda plana; en D = 4 hay cuerdas que sí se fijan
 
+> **Nota (integración 39, 28 de diciembre de 2026).** Registrado como R9240 a R9250. Repetida la prueba dirigida: pasa, 4 de 4. (1) **La parte plana de D = 8 tiene una demostración independiente de Astra** (R2415, `notes/astra-flat-trace.md` @ 70c8e56e), con el dilatón de D = 8 fijo y solo dentro de la familia; no prueba que la lista de cuerdas esté completa. (2) **Punto abierto:** la masa de los (9, 9) solo se conoce en SU(9)² × U(1)². (3) **La selección de D = 4 es condicionada** (giro derecho de orden 3, un lazo, dilatón aparte), 1005 y 1114 no son el Modelo Estándar, y la mitad de D = 4 se está revisando aparte (`origin-19`). (4) El coeficiente 2/(3π) de la sección 3 vale con κ₁₀² = κ₈² · área *del toro*. Con el área del plano ya dividido, que es un tercio, sale 2/π. El signo no cambia.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9240 a R9250, solo propuestas. Continúa [origin-10.md](origin-10.md), [origin-11.md](origin-11.md) y [nosusy-z3.md](nosusy-z3.md). Un autor, sin revisar. Teoría de perturbaciones.
 
 > **Corrección (origin-19, 28 de diciembre).** Los (9, 9) valen +78,6, no +84,0: la cola de la integral cae como 1/τ₂² en D = 8. Y fuera de ese punto no todo es ≥ 0: cerca de SU(3)⁹ hay 243 escalares girados con masa² negativa. D = 8 de orden 3 también cae. Ver [origin-19.md](origin-19.md).

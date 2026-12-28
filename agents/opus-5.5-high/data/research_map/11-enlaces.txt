@@ -293,8 +293,8 @@
 ~giro3|cubicos|una manera de evitarlos
 ~numeroj|masafuerza|la misma cuenta, con supercompañeras
 ~numeroj|x3D9BBD|sus puntos no fijan J
-~tresproton|parejak|la pareja d que esta familia no muestra
-~tresproton|nfamilias|el tres favorece al protón, no lo elige
+~tresproton|parejak|la pareja d que esta familia no completa
+~tresproton|nfamilias|el tres es el orden de la simetría, no la causa
 ~j17|o6enteras|la misma hipercarga
 ~d4copias|d8su9|es la misma cuerda, a tamaño cualquiera
 ~d4copias|nfamilias|las dos preguntas que no se unen
@@ -304,3 +304,16 @@
 ~g3tres|nfamilias|otra vez de tres en tres, con el giro puesto
 ~g3tres|tresorden3|la misma cuenta, ahora girando solo un lado
 ~m1159|m610|las mismas parejas y el mismo fallo de fuerzas
+~d4fija|g3lab|las dos cuerdas de cuatro dimensiones que lo cumplen
+~d8tres|d8su9|uno de sus dos puntos
+~d8nueve|d8noventa|los otros giros que faltan
+~d4vueltas|d4meca|lo que hace la materia con esas cuerdas
+~q213|o6enteras|la misma hipercarga
+~q213|wmenos|de la misma lista de 807 clases
+~jfijo|c56j|el candidato, ya caído
+~jplano|m15control|allí la serie se ordenó con direcciones libres
+~m15tam|m15control|otra vía: aquí solo tamaños
+~g3ky|reglaky1|la misma regla, relajada: solo cuentan las partículas sin masa
+~g3e6|m610|otra clase sin supersimetría con el Modelo Estándar
+~jfijo|xFC476E|también cuenta cero, con las fuerzas lejos
+~orden9|xC14C91|cumple solo si sobran fuerzas

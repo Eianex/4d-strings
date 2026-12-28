@@ -116,7 +116,7 @@ Los planos de espacio y los de carga entran en la cuenta como opuestos, y solo i
 
 @d8su9|d4quarks|model|S|C|Un mundo de ocho dimensiones que distingue izquierda de derecha|SU(9) × SU(9) × U(1)²; 414 estados; 45 modelos en 8, 6 y 4 dimensiones|27–28 dic|agents/opus-5.5-high/reports/origin.md; R8224; R8225; agents/opus-5.5-high/reports/origin-2.md; R8304; R8313; agents/opus-5.5-high/reports/origin-10.md; R8970; agents/opus-5.5-high/reports/origin-11.md; R8985-R8987
 Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia.
-Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra.
+Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra. El mismo día se vio que es un punto de un espacio más grande, donde también está SU(3)⁹.
 
 @d4contra|d4quarks|model|S|C|Dos cuerdas que rompen el argumento si se dice de otra manera|una en 10 dimensiones y otra en 6, sin taquiones|27 dic|agents/opus-5.5-high/reports/origin-review.md; R8382; R8383; R8301
 Resultado: si solo se pide que las dos manos del quark sientan distinta fuerza débil, también caben en seis y en diez dimensiones.
@@ -132,7 +132,7 @@ Con dos ajustes independientes como mucho, el múltiplo de tres está demostrado
 
 @d4tope|numeros|question|O|E|¿Por qué como mucho cuatro dimensiones?|el principio que falta: D ≤ 4|27 dic|agents/opus-5.5-high/reports/origin-4.md; R8424; R8430; agents/opus-5.5-high/reports/origin-7.md; R8507; agents/opus-5.5-high/reports/origin-8.md; R8540
 Abierto: con los quarks que se ven, un principio que dijera «como mucho cuatro» cerraría la pregunta. No lo hemos deducido de nada.
-Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas, el cierre por clase y el número de copias iguales; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo.
+Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas, el cierre por clase, el número de copias iguales y las cuerdas enrolladas; nada de eso da el tope. Lo único que separa cuatro de ocho, con condiciones, es que un lazo fije todos los campos menos uno. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo.
 
 @d4meca|d4tope|condition|S|M|Tres mecanismos que no eligen cuatro dimensiones|encuentro de cuerdas, campo B y condición interna|27 dic|agents/opus-5.5-high/reports/origin-4.md; R8420-R8423; R8425-R8429
 Resultado: ninguno selecciona el cuatro. Uno da un tope sin demostrar, otro no hace falta y en el tercero el cuatro ya estaba metido.
@@ -166,9 +166,9 @@ Juntar N copias da una energía N/2, y alinear sus espines cuesta N² × (D − 
 Apartado: el charm pesaría como el top, y arreglarlo pide una corrección de media masa del top.
 Hay cuerdas con las tres familias nacidas de los planos y otras con las tres en puntos fijos: lo que se ve no dice cuál. La media vuelta de los tres planos a la vez protegería al Higgs y trataría igual a las tres, pero en la clase ya listada, al romper SO(10), deja los quarks en múltiplos de seis.
 
-@copiasq|d4cota|question|O|E|¿Y si solo los dobletes de quarks son copias de los planos?|una idea, sin modelo|28 dic|agents/opus-5.5-high/reports/origin-15.md; R9168; R9170; R9173; R9174
-Abierto: así saldrían una familia pesada y dos ligeras, y una vía del protón se retrasaría. Ningún modelo lo realiza todavía.
-Los quarks up y down ligeros tendrían que venir de otro sitio, por ejemplo de puntos fijos. Una fuerza que distinguiera familias tumbaría la idea. Se está buscando en los modelos guardados.
+@copiasq|d4cota|question|O|M|¿Y si solo los dobletes de quarks son copias de los planos?|374 clases; 11 con cargas enteras y top directo|28 dic|agents/opus-5.5-high/reports/origin-15.md; R9168; R9170; R9173; R9174; agents/opus-5.5-high/reports/origin-16.md; R9180-R9189
+Abierto con reservas: existe como lista de partículas, pero ningún modelo da a la vez las fuerzas, el charm y cargas enteras.
+Los quarks up ligeros vienen de puntos fijos. El precio son tres parejas de más de quarks up. Con cargas enteras las tres fuerzas no se juntan, y la razón cabe en una línea: solo las parejas de quarks dobles empujan en el sentido que falta, y aquí no hay. Que haya tres copias está impuesto. Solo se ha mirado el giro de orden 3 igual por los dos lados.
 
 @d8media|d4tope|class|X|C|Ocho dimensiones divididas por una media vuelta compensada de orden 4|135 680 casos, lista completa|28 dic|agents/opus-5.5-high/reports/origin-13.md; R9040-R9042; R9044
 Descartada: es consistente y distingue izquierda de derecha, pero siempre tiene un taquión.
@@ -265,3 +265,39 @@ Que el top directo traiga esa fuerza cuando las familias salen del sector de un 
 @o6z6i|orden6|class|X|C|Z₆-I con su ajuste y la hipercarga habitual|33 394 modelos; 148 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8584
 Descartado dentro de su lista completa: las familias salen de los otros planos y vuelven a separarse en dos y una.
 Vale para color y fuerza débil en el mismo E₈, giros iguales por los dos lados e hipercarga de tipo SU(5).
+
+@d4fija|d4tope|condition|K|M|Que un lazo lo fije todo menos la intensidad de la cuerda|en ocho dimensiones, 18 direcciones sin sujetar; en cuatro, ninguna en 2 de 15 cuerdas|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9242; R9247; R9248; notes/astra-flat-trace.md; R2415
+Candidato, con condiciones: con giros de orden 3 y la primera corrección cuántica, esto separa cuatro dimensiones de ocho; no es una ley, y las dos cuerdas de cuatro no son el Modelo Estándar.
+Un campo solo gana masa si alguna parte de la cuerda sin supersimetría deja quieto su plano. En cuatro dimensiones eso se consigue sin taquión; en ocho, con este giro, no. Queda fuera el dilatón, que mide la intensidad de la cuerda y se mueve en las dos. En cuatro lo normal es que algo caiga: 13 de 15. La mitad de cuatro dimensiones se está revisando. Lo tumbaría una cuerda de ocho con otro giro que lo fije todo, o que lo hagan dos lazos.
+
+@d8tres|d4fija|class|R|M|Ocho dimensiones con un tercio de vuelta|SU(3)⁹ y SU(9)² × U(1)²: dos puntos de un mismo espacio de 9 dimensiones complejas|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9240-R9246; notes/astra-flat-trace.md; R2415-R2419
+En reserva: a primer orden cuántico no cae, pero nada la sujeta y está unida a la cuerda E₈ × E₈ de diez dimensiones.
+La energía es la misma en todo ese espacio: demostrado por nosotros y, con otra cuenta, por Astra, a intensidad fija y solo dentro de la familia. Punto abierto: la masa de los campos (9, 9), positiva en SU(9)² × U(1)², no se conoce en el resto; si en algún sitio fuera negativa, estas cuerdas caerían. Astra ha demostrado además que esa energía es positiva a un lazo, sin decir nada de cuatro dimensiones. El siguiente efecto empuja a abrir dos dimensiones (estimación).
+
+@d8nueve|d4fija|class|O|C|Ocho dimensiones con un noveno o un sexto de vuelta|un noveno: 1926 desplazamientos, todos con taquión; un sexto, sin mirar|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9249; R9250
+Abierto: una cuerda de estas sin taquión y con todo fijado tumbaría la diferencia entre cuatro y ocho dimensiones.
+Con un noveno de vuelta el plano puede no tener tamaño que mover, así que es un hueco de verdad. Solo está completo un caso pequeño. Con un sexto o un cuarto la energía sí ve el tamaño, y el argumento del tercio de vuelta no vale.
+
+@d4vueltas|d4tope|condition|A|M|Cuerdas enrolladas que frenan el crecimiento del espacio|siete espacios internos; T⁶/Z₃ puede abrir un plano|28 dic|agents/opus-5.5-high/reports/origin-17.md; R9220; R9221; R9224-R9229
+Apartada como selección: la materia que distingue manos quita el freno justo en las direcciones internas.
+Una cuerda enrollada en un círculo lo frena mientras no pueda soltarse. Pero en un plano girado un tercio la cuerda se corta con su propia imagen, haya las dimensiones que haya. Para llegar a cuatro habría que añadir a mano que ningún plano interno puede crecer. La parte de las vueltas está demostrada; la del corte es una estimación, y una simulación publicada con tres planos es más lenta.
+
+@d4torsion|d4vueltas|condition|X|D|Cuerdas estables de dos en dos o de tres en tres como freno|dos espacios con todos los tamaños probados|28 dic|agents/opus-5.5-high/reports/origin-17.md; R9222; R9223
+Descartado para un plano solo: estas cuerdas solo frenan que los tres planos crezcan a la vez.
+Demostrado para giros iguales por los dos lados, que conmutan y no intercambian planos.
+
+@d4doses|d4vueltas|condition|X|E|Que el 2 + 2 de las cuerdas y la regla de quark y antiquark sean lo mismo|dos doses distintos|28 dic|agents/opus-5.5-high/reports/origin-17.md; R9227
+Descartado como relación deducida: uno es un tamaño y el otro una paridad.
+Juntos dejan cuatro dimensiones, pero ninguno se sigue del otro.
+
+@q53|copiasq|class|X|C|Quarks dobles de los planos con la hipercarga habitual (5/3)|96 soluciones, lista completa|28 dic|agents/opus-5.5-high/reports/origin-16.md; R9182; R9183
+Descartada: los quarks up salen siempre de los mismos planos, y las masas vuelven a ser 0, m, m.
+Giro de orden 3 igual por los dos lados, dos ajustes como mucho. Es una lista completa, sin una prueba a mano.
+
+@q213|copiasq|model|O|C|Clase 213|top directo; Higgs ligero hasta siete campos; charm sin masa|28 dic|agents/opus-5.5-high/reports/origin-16.md; R9184-R9188
+Abierta con reservas: es la más limpia de once, pero ese Higgs no da masa al charm y las tres fuerzas no se juntan.
+Hipercarga 17/3. De cuatro cantidades reservadas antes de mirar, solo el cociente entre bottom y top sale en orden de magnitud. El charm pide ajustar el Higgs a mano, y la mezcla entre la segunda y la tercera familia es un número que se elige. No se ha resuelto ningún equilibrio.
+
+@q216|copiasq|model|O|C|Clases 216 y 221|hipercargas 22/7 a 79/24|28 dic|agents/opus-5.5-high/reports/origin-16.md; R9189
+Abiertas con reservas: las fuerzas pueden cuadrar, pero con partículas de carga fraccionaria y el charm retrasado.
+Hacen falta parejas entre medio millón y diez mil millones de veces más ligeras que la escala de la cuerda. Las listas con cargas fraccionarias no están completas.

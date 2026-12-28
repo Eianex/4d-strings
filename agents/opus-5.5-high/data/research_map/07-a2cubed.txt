@@ -614,21 +614,29 @@ Los presentamos como equilibrios con protón y fuerzas a la vez. Lo eran de una 
 Abierto, como laboratorio: el equilibrio aguanta al poner los catorce productos calculados de siete y ocho campos, pero 166 siguen sorteados y las fuerzas fallan por 4,1.
 Al ponerlos el punto se mueve: un campo cambia 48 veces y los demás menos de 3. Cada campo de más reduce un término a menos de la tercera parte, y lo calculado es bastante menor de lo que se suponía. Todo lo reservado falla: las fuerzas, una pareja de quarks d de 1,3·10⁸ GeV y la vida del protón. No reproduce nada medido. De los 53 productos que no se sabían calcular, 47 ya tienen fórmula, pero los de doce campos o más cuestan demasiado.
 
-@m15sabores|x3D9BBD|condition|O|C|Qué falla en M15 por el punto y qué no encaja|51 tamaños para 9 medidas; dos coeficientes son cero exacto|28 dic|agents/opus-5.5-high/reports/m15-flavour.md; R8880-R8889; agents/opus-5.5-high/reports/m15-degree78.md; R8949
-Abierto: las masas ligeras y el neutrino caben moviendo el punto; las fuerzas, una mezcla de quarks y el equilibrio de dos ecuaciones no se han encontrado juntos.
-Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación. Corregido el 28 de diciembre: decíamos que cuatro números debían dar un cociente de 67 o más; dos de ellos son cero exacto y ese arreglo no existe. Queda otro par de productos por probar, con la lista limpia de ceros. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera.
+@m15sabores|x3D9BBD|condition|O|C|Qué falla en M15 por el punto y qué no encaja|51 tamaños para 9 medidas; el choque dependía de una masa que es cero|28 dic|agents/opus-5.5-high/reports/m15-flavour.md; R8880-R8889; agents/opus-5.5-high/reports/m15-degree78.md; R8949; agents/opus-5.5-high/reports/m15-balance.md; R9100-R9102
+Abierto: las masas ligeras y el neutrino caben moviendo el punto. El choque que veíamos entre las fuerzas y el equilibrio era falso; las masas y las mezclas no se han vuelto a pedir a la vez.
+Solo son tamaños: no se ha resuelto ningún equilibrio. Corregido dos veces el 28 de diciembre. Decíamos que las fuerzas necesitaban un producto de campos que descompensa una ecuación, y que cuatro números debían dar un cociente de 67 o más. Dos de esos números son cero exacto, y la masa que hacía necesario ese producto también. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera.
 
 @m15balance|m15sabores|condition|X|C|Equilibrar M15 con el producto 41·68·80·103·104·113|coeficiente cero en F(88.0); también 41·80·87·100 en F(117.0)|28 dic|agents/opus-5.5-high/reports/m15-degree78.md; R8949; R8886
 Descartado: los dos números que harían falta son exactamente cero, con cualquier valor de los campos.
-Hay maneras de ordenar los campos en las que no queda ningún término permitido, y en las demás los términos se cancelan en cada punto. Se están probando los otros productos.
+Hay maneras de ordenar los campos en las que no queda ningún término permitido, y en las demás los términos se cancelan en cada punto. No hacía falta: las fuerzas y el equilibrio caben por otro camino.
+
+@m15tam|m15sabores|condition|O|C|M15: fuerzas y equilibrio juntos, en tamaños|28 ecuaciones sin fallo; con el protón, 1/α falla 0,74 y se admitía 0,5|28 dic|agents/opus-5.5-high/reports/m15-balance.md; R9101-R9105; R9107
+Abierto: caben juntos, pero son tamaños y no un equilibrio resuelto; el protón casi entra y el punto no aguanta términos más largos.
+Todo descansa en dos productos de nueve y once campos que no están calculados. Al añadir términos más largos sin mover el punto, el fallo pasa de 0,43 a 4,5. De ocho cantidades reservadas acierta dos, sin valor de señal. Se eligen 51 tamaños y la masa de las supercompañeras.
+
+@ceroorden|m15sabores|condition|S|C|Una prueba de segundos para los ceros exactos|400 de 400 órdenes sin ningún término en una masa de M15|28 dic|agents/opus-5.5-high/reports/m15-balance.md; R9100; R9106; agents/opus-5.5-high/reports/relations-8.md; R9288
+Resultado: si en un orden de los campos no queda ningún término permitido, el número es cero en todos, sin calcular ninguna integral.
+Vale con dos campos de punto fijo como mucho, y que la prueba no diga cero no garantiza que no lo sea. Hay que pasarla por las ecuaciones y por las masas antes de buscar un equilibrio.
 
 @numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032
-Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente, pero solo dan un número si el equilibrio fija J, y los puntos guardados no lo fijan.
+Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J, y el único candidato que lo fijaba ha caído.
 Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
 
-@tresproton|numeroj|condition|O|M|Con tres familias, dos vías del protón se cierran solas|432 de 432 combinaciones; ninguna en 184 contenidos|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031
-Abierto, idea sin modelo: si una pareja d queda protegida, las dos vías principales del protón se cierran siempre si y solo si las familias son múltiplo de tres.
-Esa equivalencia está demostrada con sus hipótesis: una simetría de orden 3 puesta a mano, una clase para cada tipo de materia y un solo axión. Las otras vías son un repaso con relojes de hasta 27 horas. No explica las tres familias: seis también pasan, con dos y cuatro hay combinaciones seguras, y con una pareja Q la regla se invierte. No aparece en ninguno de los 184 contenidos A₂³ mirados; faltan 21, M1 entre ellos.
+@tresproton|numeroj|condition|S|D|El protón se protege solo si 3 divide a las familias|441 casos sin fallo; ninguno de 205 contenidos lo cumple con todo roto|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031; agents/opus-5.5-high/reports/relations-7.md; R9120-R9126
+Resultado demostrado, pero no explica las tres familias: ese 3 es el orden de la simetría, disfrazado.
+Corregido el 28 de diciembre: lo presentamos con más esperanza de la debida. Si la única pareja ligera es una d, el orden 3 sale solo y las familias tienen que ser múltiplo de tres. Pero que sea una d se elige, seis familias también pasan, y con otra materia ligera y una simetría de orden 9 quedan protegidas 1, 3, 4, 6, 8 o 9. Supone supersimetría, un solo axión y una clase para cada tipo de materia.
 
 @j17|numeroj|class|A|C|La misma cuenta con hipercarga 17/3|38 de 38 la cumplen; 15 con masas estimadas|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9028
 Apartados por esta vía: la cuenta de cargas se cumple, pero las masas empujan en sentido contrario al que piden las fuerzas.
@@ -713,3 +721,19 @@ Dos fuerzas ocultas no pueden fijarla, porque todas las disponibles bajan igual.
 @su5oculta|indiceoculto|condition|O|C|La puerta que queda: una fuerza oculta de cinco colores|2 de 833 modelos la tienen; ninguno con la protección buena|28 dic|agents/opus-5.5-high/reports/hidden-index.md; R8826
 Abierta: una SU(5) oculta cumple la regla sin nada ligero, pero falta un modelo que la tenga junto con la protección del protón y una sola pareja Q ligera.
 La tienen 5795984B7C04 y 864CF24FB595. El primero solo deja ligeros un quark up y uno down de más, y el segundo un leptón doble y un electrón; en los dos queda abierta alguna vía del protón. Se decide con números enteros. Aun así, fijar la escala pediría otra fuerza oculta o masas que debiliten esta.
+
+@orden9|tresproton|class|A|C|Una pareja d ligera en los modelos A₂³|205 de 205 contenidos, con cualquier número de parejas|28 dic|agents/opus-5.5-high/reports/relations-7.md; R9125; R9126
+Apartada: las reglas no la prohíben, pero en ningún contenido se equilibran las cargas con todas las fuerzas de más rotas.
+Cuatro contenidos la admiten si sobra alguna fuerza: 847A0ABC2637, M4, el 55 y 36ABA3070535. A los tres primeros les faltan masas y el cuarto tiene muchas más condiciones que incógnitas.
+
+@jfijo|numeroj|question|A|M|Predecir J con un equilibrio aislado|3445 de 3445 casos cumplen la regla; con parte del grupo oculto entero, 12 de 5201 no|28 dic|agents/opus-5.5-high/reports/relations-7.md; R9127-R9132; agents/opus-5.5-high/reports/relations-8.md; R9284-R9287
+Apartado: un punto aislado puede fijar J, pero no deja nada libre con lo que hacer pequeñas las correcciones, así que el número no se puede calcular.
+Una anomalía cuenta los campos sueltos módulo 3 y sale 1, nunca 0. Se escapa con más materia ligera o dejando entera parte del grupo oculto. El contenido 56 tomaba la segunda salida y ha caído. F73D172E8E3C y 0F40EF42D72E la toman también, pero se midieron con el mismo criterio equivocado y no están revisados. Un punto así solo serviría si los números de la cuerda fueran por casualidad muy distintos entre sí. Los 12 casos que no cuadran parecen ruido numérico, pero no se han repetido.
+
+@c56j|n56|vacuum|X|C|Contenido 56 con un U(1) entero|29 de 30 intentos aislados; ρ entre 0,94 y 1,36|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9280-R9284; R9289; agents/opus-5.5-high/reports/relations-7.md; R9133; R9134
+Descartado como Modelo Estándar: dos parejas de quarks d y dos de dobletes no pueden tener masa, y el Higgs no encaja. Tampoco predice la fuerza fuerte.
+Corregido el 28 de diciembre: lo dimos como candidato porque mirábamos la clase y la carga por separado. Las tres condiciones escritas antes de resolverlo fallan: cada término nuevo pesa tanto como el anterior, y lo que no está calculado mueve el logaritmo de J en 20, que son 0,04 en α₃. La cuenta de 25 condiciones para 25 incógnitas sí era correcta.
+
+@jplano|numeroj|question|O|N|Una dirección que ordene la serie sin mover J|cuenta corta sobre exponentes guardados|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9285
+Abierto, en marcha: sería la salida al dilema entre fijar J y poder calcularlo.
+En M15 la serie se ordenó moviéndose por direcciones libres, y esas direcciones sueltan J. Que tenga que pasar siempre no está demostrado.

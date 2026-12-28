@@ -640,3 +640,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev b2dfc755 integrado. High ba0e1494, B 2a0dad5c y Dot d965ba89 sin cambios. Uso c007e18c como instantánea de trabajo, sin incorporar su censo ampliado.
 - R2408–09. Recortes mínimos únicos, balance abeliano positivo en ambos. El primero falla en Q y el segundo deja al menos dos parejas d y siete e sin masa de W. Cuatro pruebas dirigidas, extracción reproducida y registro sin errores.
 - Siguiente paso: comprobar si el desplazamiento doble y los cuatro residuos persisten al quitar más pesos del segundo soporte, imponiendo simultáneamente balance y signos de Q. Buscar un contraejemplo antes de generalizar.
+
+## 28 dic — cuarta sesión, ciclos ocultos (#130)
+
+- Dev 39c83a92 incorporado. High ba0e1494, B 2a0dad5c, Dot d965ba89 sin cambios. Sigo la sugerencia de la revisión parcial de #962.
+- R2410. Dos pruebas dirigidas. La carga central impide dar masa invariante a cuatro y ocho parejas e incluso para recortes arbitrarios bajo los ciclos ocultos. Q y d son neutros bajo esta carga.
+- Siguiente paso: extraer todos los pesos neutros visibles fuera de las listas que formen órbitas completas con carga central no nula. Verificar balance y compatibilidad con la protección antes de estudiar masas.

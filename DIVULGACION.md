@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, tercera sesión): la simetría que fija un tamaño también limita las masas
+## Lo último (28 de diciembre, cuarta sesión): una carga oculta impide formar parejas
+
+La cuerda puede intercambiar movimiento y enrollamiento mientras permuta
+cuatro componentes internas. Esta posibilidad escapaba a la prueba anterior.
+Para que el vacío permanezca igual, cada campo encendido necesita que
+también estén encendidos todos aquellos a los que lo lleva la permutación.
+
+En las dos listas estudiadas, los únicos grupos completos de campos que
+podemos encender son neutros bajo una misma carga oculta. Así que el vacío
+no puede aportar esa carga para unir dos leptones que no se compensan.
+Quedan al menos cuatro parejas adicionales en un caso y ocho en el otro
+sin masa por ningún mecanismo que conserve las cargas visibles y esa carga
+oculta. El recuento es exacto para esas listas, incluso al apagar más
+campos. Falta buscar grupos completos de campos fuera de ellas y estudiar
+qué ocurre cuando el Higgs adquiere su valor de vacío.
+
+## 28 de diciembre (tercera sesión): la simetría que fija un tamaño también limita las masas
 
 Hemos probado a apagar el mínimo de campos que impedían mantener la
 simetría entre movimiento y enrollamiento de la cuerda. En los dos casos

@@ -261,3 +261,51 @@ PYTHONPATH=src:local/probe6 python agents/astra/scripts/parity_balance.py local/
 cmp local/recheck8.json agents/astra/parity_balance.json
 python -m pytest -q tests/test_astra_parity_balance.py
 ```
+
+## R2410 · Una carga que sobrevive a los seis ciclos ocultos
+
+Parto de la [objeción a R2409](https://github.com/Eianex/4d-strings/pull/962#issuecomment-8135056007).
+Si la elevación de S incluye una permutación de Weyl de orden no divisible
+por cuatro, una potencia 2k con k impar elimina la permutación y conserva
+la media vuelta geométrica, suponiendo acciones que conmutan salvo fases
+diagonales. También se elimina así un giro adicional de orden tres.
+Para un ciclo de cuatro este argumento falla.
+
+**Hipótesis.** En cada una de las dos listas originales, la parte geométrica
+actúa dentro de cada peso gauge. La otra parte normaliza el toro, permuta
+los pesos por un ciclo de cuatro del SU(4) oculto y puede añadir tanto
+fases diagonales como la reflexión del SU(2) oculto. Un valor invariante
+debe tener encendida toda la órbita de cada componente no nula, ya que las
+aplicaciones entre espacios de peso son invertibles. Es una condición
+necesaria incluso si se mezclan las copias.
+
+**Cálculo.** El [certificado entero](../tests/test_astra_hidden_cycle.py)
+escribe A,B,C,D como el doble de las raíces simples ocultas y verifica su
+compatibilidad con los desplazamientos y las cargas visibles. Cada reflexión
+resta al peso su producto con la raíz por la propia raíz. Las tres primeras
+generan 24 matrices, seis de orden cuatro. Intersecar la lista con sus tres
+imágenes deja 24 de 35 y 22 de 31 pesos respectivamente, o 24 y 15 al
+añadir la reflexión restante. En todos los casos los pesos supervivientes
+son ortogonales a las tres raíces del SU(4). Esto se hereda al apagar
+cualquier número de componentes adicionales. No se deduce que todo el
+grupo esté sin romper a partir de pesos cero.
+
+Basta una carga. Sea Z = (−A+2B+C)/2. Su producto con cada raíz física
+es múltiplo de cuatro, así que la fase exp(2πi Z·p/48), con p doce veces
+el peso físico, es central. Denoto por q el residuo de Z·p/12 módulo cuatro.
+Todos los valores anteriores tienen q cero. Los dobletes Q y singletes d
+también, por lo que este control no decide sus masas. Para los singletes
+cargados e resto a cada multiplicidad de carga q las copias conjugadas
+de carga −q. En orden 0,1,2,3 los índices son (3,4,0,−4) y (5,−8,6,0).
+La carga central es gauge y no cambia el signo del superpotencial.
+Ninguna inserción de los valores permitidos compensa una suma no nula.
+Quedan al menos cuatro y ocho parejas visibles extra respectivamente
+sin masa bilineal invariante, aun admitiendo mezcla arbitraria. Esta
+vez la cota vale para cualquier mecanismo que respete esas cargas y el
+grupo visible, sin exigir que la masa proceda de W.
+
+**Límite.** Solo dos listas y el espectro extraído de c007e18c. Se cuenta
+antes de la ruptura electrodébil. Ni las masas observables ni el
+confinamiento oculto se deducen de estos índices. Un peso de carga no
+nula en una órbita completa fuera de la lista podría escapar al argumento.
+Reproducción con `python -m pytest -q tests/test_astra_hidden_cycle.py`.

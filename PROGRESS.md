@@ -4,6 +4,61 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (decimoquinta entrada) · Frente B: masas para los quarks y un vacío estable caben juntos, pero en una sola cuerda de la lista, y esa rompe el color
+
+**La idea.** Tres preguntas. ¿Hay algo que impida un mundo estable de seis dimensiones? No lo hemos encontrado, y tampoco un ejemplo. Si el top y el charm son mezclas, ¿los ata el equilibrio de la cuerda? No. Y sin supersimetría, ¿puede una cuerda ser estable y dar masa a todos los quarks? Sí, aunque la única que lo consigue en nuestra lista no conserva ni el color ni el electromagnetismo. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «A un lazo» es la primera corrección cuántica. El dilatón, el campo que fija la intensidad de todo, queda aparte y se mueve.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| dimensión | seis dimensiones, giros solo por la derecha | ninguno de los ocho casos queda prohibido por taquiones | una cuerda de seis dimensiones con todo sujeto: buscada en parte, no aparece |
+| top, charm y mezcla | cuatro dimensiones, un tercio de vuelta, una cuerda concreta (A₅⁴D₄ a 17) | no hay ninguna igualdad entre los tres | que se movieran juntos: se mueven por separado |
+| masas y estabilidad | cuatro dimensiones, un tercio de vuelta, tres familias | ninguna cuerda de las dos listas pasa todo | una con masas, estable y con color y luz: lista completa, no sale |
+
+**1. Seis dimensiones: ni prohibidas ni conseguidas (R9720 a R9729).**
+
+- **No hay una razón en contra.** El empuje que hacía caer 23 cuerdas de seis dimensiones es cosa de su giro, no de la dimensión. Con un tercio de vuelta en los dos planos es exactamente cero. *Demostrado.*
+- **Tampoco hay un ejemplo.** Hemos construido nueve con ese otro giro. No tienen taquiones ni campos neutros sueltos, y caen las nueve. *Calculado; búsqueda corta, no una exclusión.*
+- **Qué elige entonces las cuatro dimensiones.** Frente a seis, un hecho medido: la materia se distingue de la antimateria, y en seis dimensiones no puede. **No es la estabilidad.** La elección sigue siendo candidata y con condiciones. La más débil es suponer que basta la primera corrección cuántica, con el dilatón en marcha.
+
+**2. Mezclar no da una predicción (R9740 a R9750).**
+
+- **Los tres números quedan libres.** En la cuerda a 17 no queda ningún coeficiente por elegir. Aun así, con el top y la mezcla entre familias quietos, el charm baja de 0,05 a 0,003 veces el top sin salir del equilibrio. *Calculado, en una sola cuerda.*
+- **Un punto tiene los tres valores medidos, pero los pedimos.** De seis cantidades guardadas para comprobar fallan cinco. Elegidos, tres; reproducidos, ninguno.
+- **El freno del Higgs no elige cuerdas.** Que no pueda ser negativo es cierto. Pero los 27 contenidos que juntan las fuerzas lo pueden cumplir, y 25 lo cumplen siempre: la misma materia que junta las fuerzas sube el freno.
+- **Una frase nuestra, corregida.** Leíamos el fallo de 3,8 desviaciones como «hacen falta partículas nuevas». Vale solo si el Higgs no siente ningún otro portador de fuerza por debajo de la escala de la cuerda. Uno solo, a cualquier energía, lo evita. *Estimación.*
+
+**3. Quarks con masa y vacío estable (R9780 a R9794 y R9820 a R9833).** Es una sola historia, en dos pasos.
+
+- **Primer paso: las nueve cuerdas estables que conservan el Modelo Estándar entero.** Las nueve son mínimos de verdad. Pero en todas quedan quarks sin masa, entre 6 y 30, con cualquier Higgs elemental. Además les sobran fuerzas parecidas a la luz, y las tres fuerzas fallan por 13,8 o más. A ninguna le falta solo el Higgs.
+- **Por qué.** Los fermiones van en dos mitades, y una masa solo une a dos de la misma. La separación es exacta: es un giro del propio grupo de fuerzas, y ningún campo sin masa lo rompe. *Demostrado para toda la clase.*
+- **Segundo paso: ¿se excluyen las dos cosas?** No.
+
+| condición, sumando una cada vez | cuerdas |
+|---|---:|
+| tres familias y sin taquión | 5509 |
+| ningún quark ni leptón cargado se queda sin pareja | 495 |
+| además, estable | **1** |
+| además, con color y electromagnetismo | **0** |
+
+- **La que queda es (9, 13, 105, 1, 22).** Se le encienden 26 campos y rompen el color y el electromagnetismo. Por azar habrían quedado unas 17: el contenido que permite masas trae también más direcciones por las que caer.
+- **Lo que esto no dice.** Son dos listas de las 31 que tiene la clase. No es una prueba para todas.
+- **Una relación entre masas y protón, sin buscarla.** Donde van tres familias de quarks van también leptones, salvo que sobren dobletes o tripletes. Así que esa separación no puede proteger al protón por sí sola. *Demostrado; hallado después de mirar los datos.*
+- **La salida.** Romper la supersimetría de la única otra manera sencilla: media vuelta de dos planos. Permite unir las dos mitades, pero quita la garantía de que la energía de partida no baje de cero. Nadie la ha construido aquí.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| lo encendido vale entre 0,03 y 2,2 veces la escala de la cuerda (R9588) | entre 0,04 y 3,1: faltaba un factor √2. Fuera del alcance del cálculo quedan 101 cuerdas de 191, no 60. **Rehecho al integrar** |
+| ninguna de las 193 cuerdas estables permite masa a todos los quarks y leptones cargados (informe de las nueve) | una sí, la (9, 13, 105, 1, 22) |
+| masas de fermiones de una de las nueve | faltaba un signo: diez masas² cambian hasta un 12 %; los recuentos, no |
+
+**Cómo se sigue.** Construir una cuerda con esa otra ruptura y calcular lo primero sus acoplos de tres campos. Si nunca se anulan, cae y la vía se cierra. En marcha, sin conclusiones aquí: `turn-theorem`, `origin-25` y `relations-14`.
+
+*Registro: 50 resultados nuevos y notas en otros dieciocho. Detalle técnico: secciones 361 a 363 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (decimocuarta entrada) · Frente B: la cuerda de cuatro familias aguanta y la de tres cae; el top y el Higgs no dan un acierto, pero sí dos límites
 
 **La idea.** Tres preguntas, y en las tres la respuesta sencilla es «no». ¿Aguanta la cuerda con tres familias que habíamos dejado a medias? No, cae. ¿Señalan el top, el Higgs y las fuerzas una misma energía, la de la cuerda? No. ¿Hay una razón para que el Higgs sea ligero en estas cuerdas? Tampoco, a primer orden. A cambio quedan una cuerda comprobada por dos métodos y un límite que no depende de ningún número elegido. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -29,7 +84,7 @@ Un autor por informe, sin revisión externa. «A un lazo» es la primera correcc
 - **Lo exacto.** Con un tercio de vuelta y nada encendido, todo acoplo de tres campos vale g, la intensidad común de las fuerzas. *Demostrado para estados puros; una parte ya estaba publicada.*
 - **No cuadra.** Con solo las partículas conocidas, el top pide 10⁸ GeV, el Higgs 10⁴ o 10¹⁰ y las fuerzas 10¹⁶. Con materia de más, tampoco: 22 combinaciones, ningún acierto. Las comparaciones se escribieron antes de hacerlas.
 - **Un «no» útil.** Sin supersimetría, el top llega como mucho al 78 % de g en la escala de la cuerda. Vale si la materia nueva no trae otros acoplos con el Higgs ni portadores nuevos de color o de la fuerza débil. Así que ahí el top no puede ser un acoplo directo puro.
-- **Un límite sin nada que elegir.** El freno del Higgs, λ, no puede ser negativo en la escala de la cuerda. Si entre el Higgs y la cuerda no hay nada nuevo, sale −0,012 ± 0,003: falla por 3,8 desviaciones. **Con otra medida de la masa del top falla solo por 1,8. Esta alternativa la añadimos después de ver el resultado.**
+- **Un límite sin nada que elegir.** El freno del Higgs, λ, no puede ser negativo en la escala de la cuerda. Si entre el Higgs y la cuerda no hay nada nuevo, sale −0,012 ± 0,003: falla por 3,8 desviaciones (*salvo que el Higgs sienta otra fuerza por debajo de esa escala; ver la decimoquinta entrada*). **Con otra medida de la masa del top falla solo por 1,8. Esta alternativa la añadimos después de ver el resultado.**
 - **Lo que limita todo esto.** Pusimos todos los portadores de fuerza de más en la escala de la cuerda, y las correcciones de la propia cuerda no están calculadas. Con campos mezclados las dos constantes dejan de ser fijas.
 
 **3. Un Higgs ligero sería aquí una elección (R9700 a R9710).**
@@ -144,7 +199,7 @@ De las 193 cuerdas con tres familias y sin caídas:
 | nada (M22 y M23) | 2 |
 | **deja justo color y electromagnetismo** | **0** |
 
-- **El tamaño tampoco sale.** El campo mayor de cada cuerda vale entre 0,03 y 2,2 veces la escala de la cuerda. Haría falta 10⁻¹⁵.
+- **El tamaño tampoco sale.** El campo mayor de cada cuerda vale entre 0,04 y 3,1 veces la escala de la cuerda (*corregido en la decimoquinta entrada; decíamos 0,03 y 2,2*). Haría falta 10⁻¹⁵.
 - **Higgs ligero.** De 2834 dobletes, el de masa² más pequeña tiene 0,01 y el típico, 29 (*corregido en la decimocuarta entrada; decíamos 2818 y 0,03*). El medido pide 10⁻²⁷. Si todo está fijado no queda nada que ajustar: haría falta una cancelación exacta, y no conocemos ninguna. *Argumento físico.*
 - **M22 y M23.** Toda su materia de más se queda sin masa, también la que tenía pareja de carga opuesta. Siguen en reserva.
 

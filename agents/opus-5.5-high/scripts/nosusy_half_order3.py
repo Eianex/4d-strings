@@ -2,7 +2,7 @@
 r"""The right stability condition on the order-3 list: what turns on, what it breaks, how large it is, and the masses of all Higgs doublets  (task nosusy-half).
 
 V(t) = m^2.t + |sum w t|^2 / 2, t = |phi|^2 >= 0 for every weight.  V is bounded below exactly when no direction with sum w t = 0 has a negative slope (R9486); then a field turns on only if its own mass squared
-is negative and its size is fixed: |phi|^2 = t M_s^2 / (96 pi^2), whatever g is.
+is negative and its size is fixed: |phi|^2 = 2 t M_s^2 / (96 pi^2), whatever g is (the 2 was missing until integration 47, R9793).
 Run: python FILE vacua FLAT.json SCAN.json COEF.json OUT.json   |   python FILE doublets FLAT.json SCAN.json COEF.json OUT.json
 """
 import json
@@ -53,7 +53,7 @@ def vacua(L, mass, good, scan, path):
         n1 = W.shape[1] - W.shape[1] // 3 - sum(len(z) for _, z in algebra(st["roots"]))   # W.shape[1]/3 null directions of the A2 frame
         kind = next(k for k in ("SM intact", "only colour and electromagnetism left", "electromagnetism broken", "colour broken") if k in kinds)
         c["nothing on" if not len(on) else kind] += 1
-        out.append({"V": o["V"], "kind": kind, "on": len(on), "rank broken": rank(on), "U(1)": n1, "phi/M_s": [round(float(np.sqrt(z / (96 * np.pi**2))), 3) for z in ([x.min(), x.max()] if len(x) else [])]})
+        out.append({"V": o["V"], "kind": kind, "on": len(on), "rank broken": rank(on), "U(1)": n1, "phi/M_s": [round(float(np.sqrt(2 * z / (96 * np.pi**2))), 3) for z in ([x.min(), x.max()] if len(x) else [])]})
     print(len(out), dict(c))
     f = [r["phi/M_s"] for r in out if r["on"]]
     print("strings with something on", len(f), "| smallest |phi|/M_s", min(x[0] for x in f), "| largest per string: from", min(x[1] for x in f), "to", max(x[1] for x in f))

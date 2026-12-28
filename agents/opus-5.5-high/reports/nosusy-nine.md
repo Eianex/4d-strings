@@ -1,5 +1,7 @@
 # NOSUSY-NINE: los nueve vacíos sin supersimetría con el Modelo Estándar, uno por uno
 
+> **Nota (integración 47, 28 de diciembre de 2026).** Registrado como R9780 a R9794. Repetidas las 6 pruebas dirigidas: pasan. **Corregido por [nosusy-class.md](nosusy-class.md):** (a) una de las 193 cuerdas estables, (9,13,105,1,22), sí tiene a cero los conteos de quarks y de leptones; (b) faltaba un signo en los acoplos de fermiones: los nueve recuentos quedan igual y diez masas² de (17,23,125,2,19) cambian hasta un 12 %. **Rehecho al integrar el factor √2 (R9793):** la deducción sale igual por otro camino, y con las masas exactas el mayor valor de cada cuerda va de 0,042 a 3,108 M_s y el menor de todos es 0,004. **Bajados** R9789 y R9790 a *heuristic*: las cargas están contadas, la dinámica no.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9780 a R9794. Un solo autor, sin revisar.
 
 **Resultado.** Los nueve son mínimos de verdad en su potencial de un lazo hasta cuarto orden. Ninguno se parece a nuestro mundo, y a ninguno le falta solo el Higgs. En los nueve hay quarks que no pueden ganar masa con ningún Higgs elemental de la cuerda, fuerzas de tipo fotón de más que los quarks notan, y las tres fuerzas no se encuentran. Una de las nueve, (21,123,126,4,20), tiene una fuerza oculta que podría romper la fuerza débil sin tocar el electromagnetismo ni el color. Es la única vía al Higgs que he encontrado, y tal como está no da masas útiles.
@@ -50,7 +52,7 @@ Las tres familias netas se conservan en los nueve. Lo que sobra y sigue sin masa
 
 **Por qué hay quarks sin masa.** La cuerda reparte sus fermiones en dos mitades según el signo de la operación que quita la supersimetría. Todos los escalares sin masa a nivel árbol son pares. Un término de masa solo puede unir dos fermiones de la misma mitad. Si en una mitad hay más quarks de carga 2/3 que antiquarks, la diferencia se queda sin masa, a cualquier orden en los campos encendidos. En M22, por ejemplo, Q y su pareja de tipo abajo están en mitades distintas. Este conteo no depende del potencial. Vale en teoría de perturbaciones; un condensado de una fuerza fuerte puede saltárselo.
 
-Miré después, sin reservarlo, las 193 cuerdas estables de la misma lista. El conteo de quarks es cero en solo cuatro: (9,13,105,1,22), (23,23,26,8,11), (23,123,123,3,23) y (24,44,136,5,1). Las cuatro rompen el color o el electromagnetismo y conservan leptones cargados sin masa. En ninguna son cero los dos conteos.
+Miré después, sin reservarlo, las 193 cuerdas estables de la misma lista. El conteo de quarks es cero en solo cuatro: (9,13,105,1,22), (23,23,26,8,11), (23,123,123,3,23) y (24,44,136,5,1). Las cuatro rompen el color o el electromagnetismo. *Corregido en la integración 47: (9,13,105,1,22) tiene a cero los dos conteos; aquí se decía que ninguna.*
 
 ## El vacío
 

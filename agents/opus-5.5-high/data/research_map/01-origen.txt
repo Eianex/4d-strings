@@ -218,9 +218,9 @@ Le queda una fuerza de tipo eléctrico de más, con las cargas que tendría en S
 Descartada: uno de los dos tipos de quark sale solo de los planos, y dos de sus masas quedan iguales.
 Tampoco se le juntan las fuerzas.
 
-@a517|qasim|model|A|C|Cuerda A₅⁴D₄ a 17|k_Y = 11/3; 14 equilibrios pedidos|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554
-Apartada por las fuerzas: por cargas admite buenas masas de quarks, pero las tres fuerzas no se juntan.
-En los catorce equilibrios pedidos el charm tampoco baja.
+@a517|qasim|model|A|C|Cuerda A₅⁴D₄ a 17|k_Y = 11/3; 12 términos sin nada que elegir; 134 direcciones planas|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554; agents/opus-5.5-high/reports/relations-13.md; R9743-R9747
+Apartada por las fuerzas, que no se juntan. Sirve de laboratorio: no le queda ningún coeficiente por elegir.
+Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas.
 
 @a5c36|qasim|model|R|C|Cuerda A₅⁴D₄ c 36 con media vuelta|768 soluciones de D = 0; k_Y = 17/3|28 dic|agents/opus-5.5-high/reports/asym-planes.md; R9450
 En reserva: es la única que protege un solo Higgs, pero siempre sobran parejas sin masa.
@@ -342,9 +342,9 @@ Que el top directo traiga esa fuerza cuando las familias salen del sector de un 
 Descartado dentro de su lista completa: las familias salen de los otros planos y vuelven a separarse en dos y una.
 Vale para color y fuerza débil en el mismo E₈, giros iguales por los dos lados e hipercarga de tipo SU(5).
 
-@d4fija|d4tope|condition|K|M|Que un lazo lo fije todo menos la intensidad de la cuerda|en ocho dimensiones, ninguna cuerda conocida; en cuatro, tres ejemplos con nombre|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9242; R9247; R9248; agents/opus-5.5-high/reports/origin-19.md; R9260; R9272; agents/opus-5.5-high/reports/origin-20.md; R9391-R9395; agents/opus-5.5-high/reports/origin-21.md; R9432; R9434; agents/opus-5.5-high/reports/origin-22.md; R9520; R9531; R9533; agents/opus-5.5-high/reports/origin-23.md; R9560; R9568; notes/astra-flat-trace.md; R2415; R2420
+@d4fija|d4tope|condition|K|M|Que un lazo lo fije todo menos la intensidad de la cuerda|en ocho dimensiones, ninguna cuerda conocida; en cuatro, tres ejemplos con nombre|28 dic|agents/opus-5.5-high/reports/origin-18.md; R9242; R9247; R9248; agents/opus-5.5-high/reports/origin-19.md; R9260; R9272; agents/opus-5.5-high/reports/origin-20.md; R9391-R9395; agents/opus-5.5-high/reports/origin-21.md; R9432; R9434; agents/opus-5.5-high/reports/origin-22.md; R9520; R9531; R9533; agents/opus-5.5-high/reports/origin-23.md; R9560; R9568; notes/astra-flat-trace.md; R2415; R2420; agents/opus-5.5-high/reports/origin-24.md; R9725; R9727; R9729
 Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen al menos tres cuerdas; no es una ley, y ninguna es el Modelo Estándar. Tomada a la letra, elige mundos donde nada pesa.
-El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias y comprobada por dos métodos: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados.
+El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias y comprobada por dos métodos: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil: el dilatón se mueve. Las seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, un hecho medido, no porque sean inestables. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados.
 
 @d4mitad|d4fija|model|V|C|Cuatro dimensiones con media vuelta de los tres planos, como ejemplo|SU(6)² × SU(5)² × U(1)⁴; cuatro familias de SU(5); masas² +25,9 y +101,9 por dos métodos; 22 de 185 espectros con todo hacia arriba|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9521; R9524-R9527; agents/opus-5.5-high/reports/nosusy-half.md; R9581; agents/opus-5.5-high/reports/origin-23.md; R9560-R9562; R9565
 Vivo solo como ejemplo de cuerda de cuatro dimensiones con todo sujeto a un lazo menos el dilatón. No es candidato a nuestro mundo.
@@ -366,7 +366,7 @@ Un criterio que elija cuatro dimensiones exigiendo que nada se mueva elige mundo
 Descartado: la media vuelta también la cumple, y da cuatro copias.
 El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copias, y con la media vuelta, cuatro. En la 1005 y la 1114 los dos treses tienen causas distintas, y una copia no es una familia del Modelo Estándar. Si además se pide que algún campo se encienda y se pare, la media vuelta cae y quedan el tercio y el giro (1/4, 1/4, 1/2), pero solo entre los giros que quitan ellos solos los taquiones.
 
-@d4a16|d4fija|model|X|C|Media vuelta en otro punto, con tres familias|un espectro con tres familias de SU(5); 380 escalares; los peores, masa² −65|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9530; agents/opus-5.5-high/reports/nosusy-half.md; R9586; agents/opus-5.5-high/reports/origin-23.md; R9566
+@d4a16|d4fija|model|X|C|Media vuelta en otro punto, con tres familias|un espectro con tres familias de SU(5); 380 escalares; los peores, masa² −65|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9530; agents/opus-5.5-high/reports/nosusy-half.md; R9586; agents/opus-5.5-high/reports/origin-23.md; R9566; agents/opus-5.5-high/reports/origin-24.md; R9720
 Descartada: esa cuerda cae a primer orden cuántico, por un margen cientos de veces mayor que el error.
 Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un Higgs. Importa solo para la elección de cuatro dimensiones. Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Que caiga esta cuerda no prueba que las tres familias sean imposibles con media vuelta.
 
@@ -374,9 +374,9 @@ Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un
 En reserva: todo lo guardado cae, pero es una muestra, no una lista completa.
 Son los únicos puntos donde caben tres familias con este giro. La materia que hace falta para llegar a tres es la misma que empuja los campos hacia abajo: es una lectura, no una prueba. Se reabre si aparece un espectro nuevo con el recuento B alto.
 
-@reglab|d4mitad|condition|K|C|Un recuento que ordena qué cuerdas caen: el número B|B = 16 + 2V + S/2 − T/2; por debajo de −16 caen 205 de 205|28 dic|agents/opus-5.5-high/reports/origin-23.md; R9562-R9564
-Candidata a regla: separa los casos claros contando partículas sin masa, y en medio hay que calcular.
-V cuenta portadores de fuerza, S campos y T partículas de materia creadas por el giro. Los primeros sujetan y las últimas tiran. Falta acotar lo que hacen las partículas con masa. El corte de arriba, 24, no se ha podido probar fuera del punto D₆.
+@reglab|d4mitad|condition|R|C|Un recuento que ordena qué cuerdas caen: el número B|B = 16 + 2V + S/2 − T/2; por debajo de −16 caen 205 de 205|28 dic|agents/opus-5.5-high/reports/origin-23.md; R9562-R9564; agents/opus-5.5-high/reports/origin-24.md; R9728
+En reserva: acierta en los casos claros, pero las condiciones de consistencia solas no la demuestran.
+V cuenta portadores de fuerza, S campos y T partículas de materia creadas por el giro. Los primeros sujetan y las últimas tiran. Falta acotar lo que hacen las partículas con masa. El corte de arriba, 24, no se ha podido probar fuera del punto D₆. Con el mismo B, esas condiciones dejan masas² desde −1300 hasta +1200: harían falta conteos enteros o la red.
 
 @d4cuartos|d4fija|class|O|C|Cuatro dimensiones con el giro (1/4, 1/4, 1/2)|tres puntos posibles; 222 espectros; 67 mirados a fondo: 63 caen al árbol, 3 a un lazo, 1 sin decidir|28 dic|agents/opus-5.5-high/reports/origin-22.md; R9522; agents/opus-5.5-high/reports/nosusy-quarter.md; R9600-R9603; R9605-R9613
 Abierto en los puntos D₄A₁² y A₃²: ya construido, admite tres quarks dobles, pero todas las cuerdas halladas con tres caen antes de contar correcciones cuánticas.
@@ -414,9 +414,29 @@ Dos casos lo evitaban en el punto fijo, y al mover el toro aparece. Las cuerdas 
 Abierta: es lo que puede tumbar la selección de cuatro dimensiones.
 Una sola cuerda de aquí sin taquión, con materia distinta de antimateria y con todo sujeto bastaría. Las condiciones de consistencia no las prohíben. En 462 desplazamientos el taquión se esconde siempre en el mismo sitio, el giro repetido dos veces, y no se sabe por qué. Las listas no son completas.
 
-@d6fija|d4fija|question|O|M|¿Podría una cuerda de seis dimensiones sujetarse del todo?|34 candidatas en una muestra corta y de una sola clase de giro; fallan las 34|28 dic|agents/opus-5.5-high/reports/origin-20.md; R9392; agents/opus-5.5-high/reports/origin-21.md; R9433; agents/opus-5.5-high/reports/origin-22.md; R9532; agents/opus-5.5-high/reports/origin-23.md; R9568; R9569
-Abierta: seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, no porque caigan.
-Las 34 ya están calculadas. En 11, supersimétricas, nada queda sujeto. Las otras 23 caen, y ya antes de contar correcciones cuánticas tienen un término que las empuja. No es una exclusión: falta probar que ese término sea obligado. Si existiera un ejemplo, la elección de cuatro dimensiones descansaría solo en que la materia se distingue de la antimateria: es un hecho medido, pero lo ponemos nosotros.
+@d6fija|d4fija|question|O|M|¿Podría una cuerda de seis dimensiones sujetarse del todo?|ocho casos de giro, ninguno excluido por taquiones; 34 y 9 cuerdas calculadas, ninguna sujeta|28 dic|agents/opus-5.5-high/reports/origin-20.md; R9392; agents/opus-5.5-high/reports/origin-21.md; R9433; agents/opus-5.5-high/reports/origin-22.md; R9532; agents/opus-5.5-high/reports/origin-23.md; R9568; R9569; agents/opus-5.5-high/reports/origin-24.md; R9722; R9723; R9729
+Abierta: no hay ninguna razón conocida que lo impida, y tampoco un ejemplo.
+Seis dimensiones quedan fuera de la elección porque allí materia y antimateria no se distinguen, no porque las cuerdas caigan. Si existiera un ejemplo, la elección de cuatro dimensiones descansaría solo en ese hecho medido, que ponemos nosotros. Que las cuentas no prohíban un giro no asegura que exista una cuerda.
+
+@d6medias|d6fija|class|A|C|Seis dimensiones con dos medias vueltas|34 cuerdas de una muestra corta; 11 supersimétricas y 23 que caen|28 dic|agents/opus-5.5-high/reports/origin-23.md; R9568; R9569; agents/opus-5.5-high/reports/origin-24.md; R9721; R9726
+Apartada: fallan las 34 calculadas.
+Once son supersimétricas y no sujetan nada. Las otras 23 caen, y ya antes de contar correcciones cuánticas tienen un término que las empuja, el de tres campos. Está permitido, pero las condiciones de consistencia no obligan a que aparezca. No es una exclusión.
+
+@d6tercio|d6fija|class|O|C|Seis dimensiones con un tercio de vuelta en los dos planos|nueve espectros; caen los nueve; el mejor, masa² −33|28 dic|agents/opus-5.5-high/reports/origin-24.md; R9725; R9727
+Abierta: hay cuerdas sin taquión, sin campos neutros sueltos y sin término de tres campos, pero las nueve caen a primer orden cuántico.
+Es una búsqueda acotada en redes de 240 raíces, no una lista completa. El paso siguiente es clasificarlas por sus simetrías: o sale una con todo sujeto, o queda excluida esa clase en esas redes.
+
+@d6sexto|d6fija|class|R|C|Seis dimensiones con el giro (1/6, 1/2)|al menos 512 campos girados sin masa|28 dic|agents/opus-5.5-high/reports/origin-24.md; R9724
+En reserva: no se ha encontrado ninguna cuerda válida.
+Lo mejor que quedó tenía uno o dos taquiones. Vale para el giro que rompe la supersimetría él solo; con otra ruptura añadida está sin construir. La búsqueda no llegó a todas las redes.
+
+@d6otros|d6fija|class|O|N|Seis dimensiones con los demás giros|(1/3, 1/2), (1/4, 1/4), (1/4, 1/2) y (1/6, 1/2) con otra ruptura|28 dic|agents/opus-5.5-high/reports/origin-24.md; R9722; R9723
+Abierta: sin construir.
+Las condiciones de consistencia admiten que no haya taquión en ninguno. El primero que conviene mirar es (1/3, 1/2), porque tampoco tiene término de tres campos.
+
+@d6cubico|d6fija|condition|X|D|Que un empuje de tres campos excluya las seis dimensiones||28 dic|agents/opus-5.5-high/reports/origin-24.md; R9725
+Descartado: ese empuje depende del giro, no del número de dimensiones.
+Con dos medias vueltas está permitido; con un tercio de vuelta en los dos planos es exactamente cero.
 
 @d4vueltas|d4tope|condition|A|M|Cuerdas enrolladas que frenan el crecimiento del espacio|siete espacios internos; T⁶/Z₃ puede abrir un plano|28 dic|agents/opus-5.5-high/reports/origin-17.md; R9220; R9221; R9224-R9229
 Apartada como selección: la materia que distingue manos quita el freno justo en las direcciones internas.

@@ -22,7 +22,7 @@ Quedan tres copias limpias del paquete de 27 partículas de E₆. Dos cargas nue
 Primeros modelos con tres familias, sin supersimetría y sin taquiones en un punto; ninguno se queda quieto.
 Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó.
 
-@giro3|nosusyT|class|O|M|Un tercio de vuelta en los tres planos, solo en un lado|dos listas completas, 3117 y 29 130 cuerdas; 16 con masas a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-cubic.md; R9064-R9067; R9070; R9071; agents/opus-5.5-high/reports/nosusy-z3.md; R9080-R9091; agents/opus-5.5-high/reports/nosusy-e6.md; R9200-R9213; agents/opus-5.5-high/reports/nosusy-htypes.md; R9481; R9484; R9493
+@giro3|nosusyT|class|O|M|Un tercio de vuelta en los tres planos, solo en un lado|dos listas completas, 3117 y 29 130 cuerdas; 16 con masas a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-cubic.md; R9064-R9067; R9070; R9071; agents/opus-5.5-high/reports/nosusy-z3.md; R9080-R9091; agents/opus-5.5-high/reports/nosusy-e6.md; R9200-R9213; agents/opus-5.5-high/reports/nosusy-htypes.md; R9481; R9484; R9493; agents/opus-5.5-high/reports/nosusy-class.md; R9830
 Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón, y ninguna de las que contienen el Modelo Estándar da a la vez masas, fuerzas y estabilidad.
 En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. Nada protege a un Higgs ligero. Las masas a un lazo se obtienen ya contando, sin integrales, y desde el 28 de diciembre con números exactos. Solo se han mirado a fondo dos lados izquierdos de unos treinta.
 
@@ -34,17 +34,37 @@ Las 211 que admiten masas caen todas, ya calculado. Contiene las tres fuerzas, t
 Descartada mientras las masas vengan de campos que se encienden sin coste: ninguna cuerda es estable y tiene a la vez el contenido completo.
 Una partícula de carga 1/2 vale si una fuerza oculta la ata siempre, como el color a los quarks. Las direcciones que permiten dar masas son las mismas por las que la cuerda puede caer, y cada una cae más o menos la mitad de las veces. Es una lista completa de una sola red, no una prueba general. Quedan dos salidas: que la masa la dé una fuerza oculta, o un freno de cuatro clases de campos.
 
-@m22|g3conf|model|R|C|M22|(3, 23, 23, 3, 3); 120 escalares, masas² 16,683 y 28,074; k_Y = 19/6|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585
+@m22|g3conf|model|R|C|M22|(3, 23, 23, 3, 3); 120 escalares, masas² 16,683 y 28,074; k_Y = 19/6|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585; agents/opus-5.5-high/reports/nosusy-nine.md; R9780; R9784
 En reserva como laboratorio: tres familias, las fuerzas del Modelo Estándar y todos los escalares hacia arriba a un lazo, pero la materia de más no tiene masa.
-No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto.
+No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Doce quarks se quedan sin masa con cualquier Higgs elemental. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto.
 
-@m23|g3conf|model|R|C|M23|(23, 23, 23, 3, 18); 90 escalares, masas² 14,785 y 31,870; k_Y = 8/3 o 14/3|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585
+@m23|g3conf|model|R|C|M23|(23, 23, 23, 3, 18); 90 escalares, masas² 14,785 y 31,870; k_Y = 8/3 o 14/3|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585; agents/opus-5.5-high/reports/nosusy-nine.md; R9780; R9784
 En reserva por lo mismo que M22.
 Le sobran ocho fuerzas de tipo eléctrico y más de doscientos estados con carga y sin masa.
 
-@g3freno|giro3|class|V|M|Un tercio de vuelta con campos que se encienden y se frenan solos|193 cuerdas; 110 rompen el color, 74 el electromagnetismo, 7 solo encienden campos neutros, 2 nada|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9580; R9587-R9589; agents/opus-5.5-high/reports/nosusy-quarter.md; R9601; R9606
-Viva como clase, sin ningún modelo bueno: es donde se puede encender un Higgs sin que la energía de partida baje de cero, pero hoy ninguna cuerda deja justo color y electromagnetismo.
-Entre los tres giros que quitan ellos solos los taquiones es el único con las dos cosas aseguradas. Eso no excluye otros giros ni deduce las tres familias. La propia carga de un campo lo frena. Lo encendido vale entre centésimas y el doble de la escala de la cuerda, y haría falta 10⁻¹⁵. Ninguna simetría da masa cero a un Higgs a primer orden, así que aquí su ligereza sería una elección.
+@g3freno|giro3|class|R|M|Un tercio de vuelta con campos que se encienden y se frenan solos|5509 cuerdas con tres familias; 495 admiten todas las masas; 1 de ellas es estable y rompe el color|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9580; R9587-R9589; agents/opus-5.5-high/reports/nosusy-quarter.md; R9601; R9606; agents/opus-5.5-high/reports/nosusy-class.md; R9824-R9826; R9829
+En reserva: masas para todos los quarks y estabilidad caben juntas en una sola cuerda de la lista, y esa rompe el color y el electromagnetismo.
+Se puede encender un Higgs sin que la energía de partida baje de cero, pero ninguna cuerda listada pasa todo. La lista cubre dos lados izquierdos de los treinta y uno de la clase, así que no es una exclusión. De las 193 estables, 110 rompen el color, 74 el electromagnetismo y nueve conservan el Modelo Estándar entero. Lo encendido vale entre centésimas y el triple de la escala de la cuerda, y haría falta 10⁻¹⁵. Ninguna simetría da masa cero a un Higgs a primer orden.
+
+@g3exc|g3freno|condition|X|C|Que las masas de los quarks y la estabilidad se excluyan|495 cuerdas; sin caída en una, dos, tres y cuatro clases de campos: 24, 10, 2 y 1|28 dic|agents/opus-5.5-high/reports/nosusy-class.md; R9824-R9826
+Descartado: hay una cuerda, la (9, 13, 105, 1, 22), que tiene las dos cosas.
+Por azar habrían tocado unas 17. Hay solo una porque el contenido que permite masas trae más direcciones por las que caer. Es una explicación estadística, no un teorema.
+
+@g3nueve|g3freno|question|S|C|Los nueve equilibrios que conservan el Modelo Estándar entero|mínimos los nueve; de 6 a 30 quarks sin masa; las fuerzas fallan por 13,8 o más|28 dic|agents/opus-5.5-high/reports/nosusy-nine.md; R9780-R9794
+Resultado: aguantan los nueve, pero a ninguno le falta solo el Higgs.
+En todos hay quarks que no pueden ganar masa con ningún Higgs elemental, sobra al menos una fuerza parecida a la luz que los quarks notan, y las tres fuerzas no se encuentran.
+
+@g3h4|g3nueve|model|R|M|Cuerda (21, 123, 126, 4, 20)|k_Y = 11/3 o 14/3; 5 campos encendidos; 12 quarks sin masa|28 dic|agents/opus-5.5-high/reports/nosusy-nine.md; R9784; R9786; R9789
+En reserva: es la única con una vía para encender algo como el Higgs, una fuerza oculta SU(4) que se haría fuerte.
+Podría romper solo la fuerza débil. Que ocurra es un argumento, no un cálculo, y las masas que daría son inútiles, de unos 10⁻²⁶ GeV.
+
+@g3h17|g3nueve|model|R|C|Cuerda (17, 23, 125, 2, 19)|k_Y = 13/6; 14 campos encendidos; 18 quarks sin masa|28 dic|agents/opus-5.5-high/reports/nosusy-nine.md; R9781; R9783; R9788; agents/opus-5.5-high/reports/nosusy-class.md; R9833
+En reserva: es la que menos falla en las fuerzas, por 13,8, y solo le sobra una fuerza parecida a la luz.
+Tiene 48 partículas de carga fraccionaria que ninguna fuerza ata.
+
+@g3hcinco|g3nueve|model|A|C|Las otras cinco de los nueve equilibrios|(23, 23, 136, 8, 15), (21, 23, 135, 9, 14), (10, 23, 23, 8, 11), (21, 23, 130, 9, 20) y (10, 124, 135, 10, 9)|28 dic|agents/opus-5.5-high/reports/nosusy-nine.md; R9784; R9788; R9794
+Apartadas: son mínimos correctos, pero fallan antes que las otras.
+Quedan entre 6 y 30 quarks sin masa, sobran cargas fraccionarias en tres, y una no tiene ningún campo como el Higgs. Las otras dos de las nueve son M22 y M23.
 
 @g3cero|g3freno|condition|X|C|Un Higgs de masa cero sin encender nada|1 376 090 cargas en 14 939 cuerdas, ningún cero; el doblete más ligero, 0,0104|28 dic|agents/opus-5.5-high/reports/higgs-zero.md; R9700-R9706; R9708-R9710
 Descartado a primer orden: la masa es una suma de cuentas enteras por números fijos, y una de las cuentas vale siempre uno.
@@ -54,25 +74,33 @@ Para dar cero, esos números tendrían que cancelarse en proporciones exactas, y
 Abierto: aquí el argumento anterior no lo prohíbe, pero no aparece ninguno.
 Es una búsqueda sin éxito en una sola red, no una exclusión.
 
-@lambdapos|g3freno|condition|V|M|El freno del Higgs no puede ser negativo a la escala de la cuerda|solo con el Modelo Estándar sale −0,012 ± 0,003|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9681; R9682
-Vivo como condición necesaria: vale con cualquier mezcla de campos, con supersimetría y sin ella.
-En estas cuerdas la energía de partida es una suma de cuadrados. No dice por qué el Higgs es ligero ni cuánto vale su freno. Las correcciones de la cuerda, sin calcular, podrían cambiar el signo.
+@lambdapos|g3freno|condition|R|M|El freno del Higgs no puede ser negativo a la escala de la cuerda|solo con el Modelo Estándar sale −0,012 ± 0,003|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9681; R9682; agents/opus-5.5-high/reports/relations-13.md; R9748; R9749
+En reserva como filtro: es una condición necesaria y cierta, pero no elige entre cuerdas.
+En estas cuerdas la energía de partida es una suma de cuadrados. Los 27 contenidos que juntan las fuerzas la pueden cumplir, y 25 la cumplen con todas las masas halladas: la misma materia que junta las fuerzas sube el freno. No dice por qué el Higgs es ligero. Las correcciones de la cuerda, sin calcular, podrían cambiar el signo.
 
-@desierto|lambdapos|condition|A|M|Nada nuevo entre el Higgs y la cuerda|falla por 3,8 desviaciones, o por 1,8 con otra medida del top|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9683; R9684
-Apartado, no descartado: sin partículas nuevas, el freno del Higgs sale negativo antes de llegar a la cuerda.
-La segunda cifra se añadió después de hacer la prueba. Todos los portadores de fuerza de más están puestos en la escala de la cuerda. En las seis cuerdas con materia de más que juntan las fuerzas, el freno sale positivo.
+@desierto|lambdapos|condition|R|M|Ninguna materia nueva entre el Higgs y la cuerda|falla por 3,8 desviaciones, o por 1,8 con otra medida del top|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9683; R9684; agents/opus-5.5-high/reports/relations-13.md; R9750
+En reserva: sin nada nuevo, el freno del Higgs sale negativo antes de llegar a la cuerda, pero basta una fuerza de más que sienta el Higgs para evitarlo.
+Antes estaba apartado. La exclusión necesita que el Higgs no sienta ningún otro portador de fuerza por debajo de la escala de la cuerda. Con uno, a cualquier energía, desaparece: es una estimación. La segunda cifra se añadió después de hacer la prueba.
 
 @iguales|g3freno|condition|X|C|Que el top, el Higgs y las fuerzas señalen la misma escala, con estados puros y sin supersimetría|22 combinaciones, ningún acierto: 10⁸, 10⁴ y 10¹⁶ GeV|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9680; R9683; R9685; R9686; R9689; R9690
 Descartado: el top no llega a la intensidad que da la cuerda, ni con materia de más.
 Sin nada encendido, la cuerda da a cada acoplo de tres campos la intensidad común de las fuerzas. El top llega como mucho al 78 % si la materia nueva no trae otros acoplos con el Higgs ni portadores nuevos de color o de la fuerza débil. Forzarlo con un quark nuevo hunde el freno del Higgs. Con supersimetría y el contenido mínimo fallan las fuerzas.
 
-@mezclas|iguales|condition|R|M|La misma idea si el top y el Higgs son mezclas|ángulos de mezcla sin calcular|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9680-R9682; R9688
-En reserva: con mezclas las dos constantes pueden tomar cualquier valor hasta el puro, así que no predicen nada mientras no se calculen los ángulos.
-El primer sitio donde mirar es la cuerda A₅⁴D₄ a 17. La pregunta es si su equilibrio ata el top al charm.
+@mezclas|iguales|condition|R|M|La misma idea si el top y el Higgs son mezclas|dos tipos de quark up bastan para cualquier valor|28 dic|agents/opus-5.5-high/reports/relations-12.md; R9680-R9682; R9688; agents/opus-5.5-high/reports/relations-13.md; R9740-R9742
+En reserva: con mezclas el top y el charm pueden tomar cualquier valor hasta el puro, así que no predicen nada si algo no fija los ángulos.
+Lo único obligado es que el top no pase de la intensidad común, que el quark up no pese a primer orden y de qué está hecho el charm. Queda buscar una simetría que alinee los campos y clave los ángulos.
 
-@g3c|g3conf|model|A|C|Cuerda (9, 13, 105, 1, 22)|k_Y = 34/15; estable a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9492
-Apartada: tiene el contenido completo y no cae, pero su fuerza oculta no ata bien.
-En su equilibrio se rompen el color y la fuerza débil a la escala de la cuerda.
+@mezcla17|mezclas|condition|X|C|Que el equilibrio ate el top, el charm y su mezcla|tres cantidades, tres direcciones libres|28 dic|agents/opus-5.5-high/reports/relations-13.md; R9743-R9747
+Descartado en la única cuerda donde se puede calcular entero, la A₅⁴D₄ a 17.
+Con el top y la mezcla quietos, el charm baja de 0,05 a 0,003 veces el top sin salir del equilibrio. Es un contraejemplo a que siempre haya relación, no una prueba de que no la haya en ninguna.
+
+@g3c|g3conf|model|X|C|Cuerda (9, 13, 105, 1, 22)|k_Y = 34/15; estable a un lazo; 26 campos encendidos, el mayor a 0,62 de la escala de la cuerda|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9492; agents/opus-5.5-high/reports/nosusy-class.md; R9826; R9827
+Descartada como nuestro universo: es la única estable que admite masa para todos los quarks y leptones cargados, pero su equilibrio rompe el color y el electromagnetismo.
+Queda SU(4) × SU(2)² × U(1)², y ese SU(4) sale de una fuerza oculta. Es un mínimo, aunque no se puede asegurar que sea el más bajo.
+
+@g3cotras|g3conf|model|A|M|Cuerdas (13, 24, 137, 0, 23) y (23, 123, 123, 3, 23)|la primera cae por muy poco, −0,24; la segunda, k_Y = 13/3|28 dic|agents/opus-5.5-high/reports/nosusy-class.md; R9825; R9828; agents/opus-5.5-high/reports/nosusy-nine.md; R9785
+Apartadas: son las que más cerca quedan después de la (9, 13, 105, 1, 22).
+La primera admite todas las masas, pero cae, y su equilibrio probable rompe el color: es una estimación. La segunda es estable y conserva el color, pero pierde el electromagnetismo y deja seis leptones cargados sin masa.
 
 @g3cuatro|g3conf|question|O|C|Cuerdas (1, 124, 137, 3, 18) y (9, 11, 89, 4, 17)|dos cuerdas|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9485; R9469
 Abiertas: solo pueden caer usando cuatro clases de campos a la vez, y ahí puede haber un freno.
@@ -98,9 +126,17 @@ En 435 de las 510 ya sobran antitripletes de color que no se pueden emparejar. C
 Resultado: sale 3 o más, y por eso la fuerza de la hipercarga queda demasiado débil para unirse a las otras.
 Con 5/3 y cargas enteras aparecen bosones de fuerza de más y el grupo es SU(5). Ese argumento cubre la mayoría de las cuerdas; en las demás lo dice la enumeración, completa en estas dos listas y muda sobre otras. También sale que las familias vienen enteras, pero no cuántas.
 
-@g3mitad|giro3|condition|S|D|Los fermiones van en dos mitades que nunca se emparejan|842 de 10 105 soluciones sin materia de más protegida|28 dic|agents/opus-5.5-high/reports/nosusy-e6.md; R9206; R9207
+@g3mitad|giro3|condition|S|D|Los fermiones van en dos mitades que nunca se emparejan|842 de 10 105 soluciones sin materia de más protegida|28 dic|agents/opus-5.5-high/reports/nosusy-e6.md; R9206; R9207; agents/opus-5.5-high/reports/nosusy-class.md; R9820; R9821
 Resultado: las familias hay que contarlas en cada mitad por separado, no en total.
-Vale mientras solo se enciendan escalares sin masa. Es lo que deja fuera a casi todas las cuerdas con tres familias.
+La razón es exacta: las dos mitades se distinguen por un giro del propio grupo de fuerzas, y ningún campo sin masa lo rompe. Cada mitad lleva familias de tres en tres, nunca dos y una. Es lo que deja fuera a casi todas las cuerdas con tres familias.
+
+@g3leptones|g3mitad|condition|S|D|Donde van los quarks van también leptones|495 cuerdas, sin excepción|28 dic|agents/opus-5.5-high/reports/nosusy-class.md; R9822; R9823
+Resultado: una condición de consistencia obliga a que la mitad con los quarks lleve también leptones, así que esa separación no puede proteger al protón por sí sola.
+Vale con un número impar de familias de quarks en la mitad y sin dobletes ni tripletes de más sueltos. Se encontró después de mirar los datos.
+
+@g3dosplanos|giro3|class|O|M|Un tercio de vuelta, rompiendo la supersimetría con media vuelta de dos planos|las tres copias se parten en 2 + 1|28 dic|agents/opus-5.5-high/reports/nosusy-class.md; R9830-R9832
+Abierta y sin construir: es la única otra forma de orden 2 de romper la supersimetría por la derecha con este giro.
+Permitiría encender campos que unan las dos mitades, y con ellos dar masa a los quarks. A cambio se pierde la garantía de que la energía de partida no baje de cero. Lo primero es calcular sus acoplos de tres campos.
 
 @g3tres|giro3|condition|S|D|Con el tercio de vuelta, las familias van de tres en tres en el punto E₆|15 351 números; en el punto SU(3)³ hay un 2|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9084-R9086
 Resultado: hay tres planos y se giran igual, y los puntos quietos también dan tres. Fuera de ese punto falla.

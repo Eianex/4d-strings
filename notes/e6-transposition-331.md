@@ -6647,7 +6647,7 @@ Informe: `nosusy-half.md`. Continúa las secciones 349 y 350. Un lazo, dilatón 
 
 - **Por qué.** La media vuelta lleva k a −k y 2k está en el retículo derecho. Los estados que quedan traen siempre ±k juntos, y D² no los frena. Con orden 3, −k no está en la misma órbita: D² frena.
 - **Cuerda 41 de A₁⁶ (R9591):** SU(3)² SU(2)⁶ U(1)¹², k_Y = 29/3, cargas enteras, tres familias netas. 176 de 264 escalares negativos, hasta −52,9; Yukawas de quarks prohibidos. *Las masas usan `origin23_torus.py` (integrado en la sección 358).*
-- **Orden 3, las 193 (R9587):** color roto 110, electromagnetismo 74, solo neutros 7, nada 2, electrodébil correcto **0**. El mayor vev de cada una de las 191, entre 0,03 y 2,2 M_s (R9588).
+- **Orden 3, las 193 (R9587):** color roto 110, electromagnetismo 74, solo neutros 7, nada 2, electrodébil correcto **0**. El mayor vev de cada una de las 191, entre 0,04 y 3,1 M_s (R9588). *Corregido (sección 363): faltaba √2; decía 0,03 y 2,2.*
 - **Dobletes (R9589):** 2834 en 846 cuerdas, 770 negativos, mediana 29, mínimo 0,0104. *Corregido (sección 360): decía 2818, 768 y 0,03.* El Higgs medido pide 10⁻²⁷ (R9590, *heuristic*).
 - **M22 y M23 (R9585):** ninguna materia extra puede ganar masa. Estrecha R9487 y R9488.
 - **Cuártico nulo (R9592, *heuristic*):** en esta clase el acoplo cuártico de un doblete es cero en el árbol. Hallado después, no reservado.
@@ -6799,7 +6799,7 @@ Informe: `origin-23.md`. Continúa la sección 349. Media vuelta de los planos d
 | puntos D₄A₁² y A₁⁶ | nada probado: caen los 54 guardados (R9567) | solo esos 54 |
 | D = 6, dos medias vueltas, cinco retículos | nada probado: 34 de 34 fallan (R9568) | una sola clase de giro |
 
-- **Recuento B = 16 + 2V + S/2 − T/2 (R9563, R9564).** Cola sin masa = −4πB. Con B ≤ −16 caen 205 de 205 (154 en D₆, 51 fuera); con B ≥ 24 aguantan 16 de 16, solo en D₆. En medio, 6 y 9. Sin demostración: falta acotar la parte con masa.
+- **Recuento B = 16 + 2V + S/2 − T/2 (R9563, R9564).** Cola sin masa = −4πB. *La simetría modular sola no la prueba (R9728, sección 361).* Con B ≤ −16 caen 205 de 205 (154 en D₆, 51 fuera); con B ≥ 24 aguantan 16 de 16, solo en D₆. En medio, 6 y 9. Sin demostración: falta acotar la parte con masa.
 - **D = 6.** 11 supersimétricas con todo plano; 23 con cúbico de árbol y masas² de −142 o menos.
 - **Corregido al integrar (R9569).** Tienen escalares neutros 10 de las 34, no 21: la pareja guardada es (escalares, fermiones) y las 11 supersimétricas tienen (0, 4). Comprobado con `origin23_neutral.py`. R9532 queda corregida: 24 tienen solo el dilatón neutro.
 - **Datos.** Los desplazamientos de `origin22_half.json` están redondeados a 9 cifras: leer con `origin23_torus.exact`.
@@ -6817,7 +6817,7 @@ Informe: `relations-12.md`. Giro derecho (⅓,⅓,⅓), punto E₆, nivel 1, ord
 | sin supersimetría, sin Yukawas nuevos de Q₃, u₃, H ni vectores nuevos de color o débiles | y_t/g ≤ 0,78 (R9685, *numerical*): el top cúbico puro, excluido | monótono a un lazo |
 
 - **Solo Modelo Estándar (R9683):** y_t = g₂ en 10^8,1; λ de Higgs puro en 10^4,1; λ = 0 en 10^10,4; g₂ = g₃ en 10^16,5 GeV, con k_Y = 1,341.
-- **Desierto (R9684):** λ = −0,0117 ± 0,0031, a 3,8 σ. Con el top de secciones eficaces, 1,8 σ: **añadido después de la evaluación**. Una corrección de 26 g⁴/16π² lo salvaría.
+- **Desierto (R9684; solo si el Higgs no siente otro vector por debajo de M_s, sección 362):** λ = −0,0117 ± 0,0031, a 3,8 σ. Con el top de secciones eficaces, 1,8 σ: **añadido después de la evaluación**. Una corrección de 26 g⁴/16π² lo salvaría.
 - **Seis contenidos sin supersimetría (R9686):** y_t/g₂ de 0,08 a 0,19 y λ/g² de 0,065 a 0,082. Cumplen λ ≥ 0. Masas extra elegidas.
 - **Quark nuevo (R9687, *heuristic*):** y′ = 0,71 a 1 TeV lleva λ a −0,18.
 - **Con supersimetría mínima (R9688):** m_S ≈ 9·10⁸ GeV, tan β = 1,44; las fuerzas, reservadas, fallan por 1,74 (margen 1,5).
@@ -6838,7 +6838,7 @@ Informe: `higgs-zero.md`. Continúa la sección 352. Giro (⅓,⅓,⅓), h de or
 | campos encendidos, 536 cuerdas | ningún cero, salvo copias (R9707) | **no prohibido**: 1 pasa a 1 − Σaᵢ |
 
 - **Relaciones:** w₀₁ = 3 ln 3, s + k = −12 ln 3, s_z + k_z = 18 ln 3, a 10⁻⁴⁷.
-- **Corrección (R9706).** Los coeficientes de R9484 fallan hasta 0,5 en dobletes, con un cambio de signo. **Archivo que hay que usar: `higgs_zero_counting.json`.** R9589 pasa a 2834, 770 y 0,0104. Rehecho al integrar: en las 184 cuerdas sin caída, menor 0,11 (era 0,14); reparto de R9587 igual; menor vev de R9588, 0,003 M_s (era 0,006). Las 540 no cambian.
+- **Corrección (R9706).** Los coeficientes de R9484 fallan hasta 0,5 en dobletes, con un cambio de signo. **Archivo que hay que usar: `higgs_zero_counting.json`.** R9589 pasa a 2834, 770 y 0,0104. Rehecho al integrar: en las 184 cuerdas sin caída, menor 0,11 (era 0,14); reparto de R9587 igual; menor vev de R9588, 0,003 M_s (era 0,006; con el √2 de la sección 363, 0,004). Las 540 no cambian.
 - **Exactas:** M22, 16,683 y 28,074; M23, 14,785 y 31,870.
 - **Dos lazos (R9708, *heuristic*):** un cero a un lazo subiría a m_H ≈ 0,003 M_s. **M_s = 10 TeV** pediría α ≈ 3·10⁻³⁰ (R9709).
 - **Lectura:** en esta clase la ligereza del Higgs es una elección. R9590 deja de ser solo un argumento en su primera mitad.
@@ -6861,6 +6861,89 @@ Informe: `higgs-zero.md`. Continúa la sección 352. Giro (⅓,⅓,⅓), h de or
 
 **Vacíos buenos: ninguno.**
 
+## 361. R9720 a R9729: en D = 6 el cúbico no es obligado; ni exclusión ni ejemplo
+
+Informe: `origin-24.md`. Continúa la sección 358. D = 6, giro solo derecho, órdenes de 2 y 3, un lazo.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| ocho casos de giro (R9722, *heuristic*) | mínimo de taquiones 0 en los ocho (R9723): ninguno excluido | un mínimo positivo: no sale |
+| lo mismo | el cúbico es del giro, no de la dimensión (R9725): permitido en (½,½) con h, cero exacto en (⅓,⅓) con h, (⅓,½) y (1/6,½) sin h | enumeración |
+| (½,½), punto D₄ | la simetría modular no obliga al cúbico (R9726) | soluciones de las ecuaciones, no cuerdas |
+| (⅓,⅓) con h, retículos de 240 raíces | nueve espectros sin taquión, sin neutros, sin anomalía gravitatoria neta y sin cúbico; **caen los nueve**, el mejor con −33,3 (R9727) | uno con todo positivo: búsqueda acotada, no sale |
+| (1/6,½) en D₄ sin h | al menos 512 escalares girados (R9724) | cota; no excluye |
+| k planos girados | mejor energía derecha mínima −¼, 0, +¼ para k = 1, 2, 3 (R9729) | ángulos hasta denominador 24 |
+
+- **Regla de B (R9728).** Con la simetría modular y conteos ≥ 0, a B = −16 la masa² va de −1320 a +1196. No prueba nada; harían falta conteos enteros o la red.
+- **Revisión (R9720, R9721).** −65,341 con otra malla; 32π² por socio de carga −1.
+- **D = 4 frente a D = 6 (R9434, R9433): igual.** Lo que deja fuera D = 6 en la cadena es la violación de C, **observada**, no la estabilidad. La hipótesis más débil sigue siendo que un lazo baste: el dilatón se mueve.
+- **Sin mirar:** anomalías gauge y mixtas de los nueve; (¼,¼) y (1/6,½) con h, (¼,½) y (⅓,½).
+
+## 362. R9740 a R9750: la mezcla no ata y_t/g, m_c/m_t y V_cb; λ ≥ 0 no selecciona
+
+Informe: `relations-13.md`. Continúa la sección 359. Giro (⅓,⅓,⅓), punto E₆, orden árbol. Pruebas declaradas en f9e7a407.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| un tipo de Q, la terna de planos | Y = g [h]ₓ P: y_t ≤ g, y_u = 0, y_c y_t = g² abs(h) abs(cof(P)ᵀh) (R9740); plano del charm transversal a h ≤ m_c/m_t (R9741) | demostración |
+| dos tipos de u | se alcanza todo y_c ≤ y_t < g y todo giro izquierdo (R9742) | construcción explícita |
+| a 17, W₃ + W₄, F = D = 0, tres familias, un par de Higgs | **rango 3**: ninguna igualdad (R9746) | rango 2: declarado, no sale |
+| sin supersimetría, vectores extra en M_s | 27 de 27 contenidos que juntan fuerzas admiten λ(M_s) ≥ 0; 25 siempre (R9748) | λ < 0 en toda masa: ninguno |
+
+- **a 17 (R9743 a R9745).** 12 términos, los de cuatro campos del mismo tamaño; sin U(1) anómalo; 134 direcciones planas reales. Vacíos con residuo 2·10⁻¹⁴ en doble precisión, sin afinar. Nueve signos de masas sin calcular: rango 3 también con cuatro sorteos de ellos.
+- **Con y_t/g = 0,8 y V_cb = 0,044 fijos, m_c/m_t baja de 0,05 a 0,003.** El vacío con 0,77, 0,003 y 0,044 (R9747) tiene los tres **elegidos**; de seis reservados fallan cinco.
+- **R9684, estrechada (R9750, *heuristic*).** Un U(1) de más que sienta el Higgs, con r de 0,08 a 0,18 y a cualquier escala entre 1 TeV y 10¹⁷ GeV, quita la exclusión del desierto. Donde se leía «hacen falta partículas nuevas» hay que leer «materia nueva **o** un vector nuevo que sienta el Higgs».
+- **Una pareja Q** por debajo de 10⁵ GeV basta para λ ≥ 0 (R9749).
+- **Corregido al integrar.** Las dos cuerdas de k_Y = 5/3 ya caían por R9348 (el informe citaba R9347).
+
+## 363. R9780 a R9794 y R9820 a R9833: quarks con masa y vacío estable, sin supersimetría
+
+Informes: `nosusy-nine.md` y `nosusy-class.md`, que corrige al primero. Continúan las secciones 352 y 360. Giro (⅓,⅓,⅓), h = signo de los fermiones con desplazamiento, un lazo, dilatón suelto.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| los nueve vacíos con el Modelo Estándar entero | mínimos globales del potencial cuártico completo (R9780) | valor propio < 0 o punto bajo la cota: no |
+| lo mismo | de 6 a 30 multipletes con color sin masa, con cualquier Higgs elemental (R9784) | un conteo cero: ninguno en los nueve |
+| la clase, cualquier retículo | la paridad de las mitades es e(p·3ξ), una rotación de gauge que ningún escalar sin masa rompe (R9820); netos de tres en tres (R9821) | un escalar impar sin masa: demostrado que no |
+| h derecho puro | nada en el lado izquierdo de h lo cambia (R9830) | demostración |
+| N(E₆⁴) − A₂ | «masas y estabilidad se excluyen» es **falso** (R9826) | encontrado: (9,13,105,1,22) |
+| los dos retículos listados | conteo cero, estabilidad, color y electromagnetismo a la vez: **ninguna** (R9829) | lista completa de esos dos, no de los 31 |
+
+- **El embudo (R9824, R9825).** 5509 con tres familias; 495 con los dos conteos a cero; sin pendiente negativa hasta una, dos, tres y cuatro clases: 24, 10, 2 y **1**. Al 3,5 % de la lista entera (193 de 5509) tocarían 17.
+- **La que queda (R9827).** (9,13,105,1,22): mínimo local, sin alcanzar la cota; 26 pesos encendidos, el mayor con 0,62 M_s; queda SU(4) × SU(2)² × U(1)². Rompe color y electromagnetismo.
+- **(13,24,137,0,23) (R9828, *heuristic*).** Pendiente −0,244 en cuatro clases; su mínimo probable rompe el color. **(23,123,123,3,23):** mínimo global con color, sin electromagnetismo y con seis leptones cargados sin masa.
+- **Los nueve (R9781 a R9794).** Fermiones con masa a primer orden: 0, 16, 36, 116, 28, 66, 62, 0 y 30. De uno a siete U(1) de más que tocan a los quarks. Las fuerzas fallan por 13,8 o más. Yukawas cúbicos de quark solo en dos. A ninguno le falta solo el Higgs.
+- **Vía al Higgs (R9789, *heuristic*).** El SU(4) oculto de (21,123,126,4,20) podría romper solo la fuerza débil; daría masas de 10⁻²⁶ GeV.
+- **Masas y protón (R9822, R9823).** Anomalía de la paridad: quarks + leptones + dobletes extra + tripletes extra = par, en familias netas de una mitad. Con un número impar de familias de quarks y sin dobletes ni tripletes sueltos hay también leptones: esa paridad no protege por sí sola al protón. Hallado después, no reservado.
+- **La salida (R9831, R9832).** La otra acción derecha de orden 2 es media vuelta de dos planos: admite escalares impares, baja el riesgo derecho de −½ a −1/6 y parte las tres copias en 2 + 1. Pierde la garantía de R9606. **Sin construir;** los cúbicos, sin decidir.
+
+**Correcciones.**
+
+- **R9588 (R9793).** |φ|² = 2t M_s²/(96π²): todos los tamaños suben √2. Rehecho: el mayor de cada cuerda, de 0,042 a 3,108 M_s; el menor, 0,004; por encima de 0,3 hay 101 de 191, no 60.
+- **Aviso al integrar.** Esos tamaños cuentan solo el freno de las cargas. En (9,13,105,1,22) el freno completo baja el mayor de 1,5 a 0,62 M_s. En los nueve no cambia nada.
+- **`nosusy-nine`.** Decía que ninguna de las 193 tiene los dos conteos a cero; una sí. Un signo en los acoplos de fermiones: diez masas² de (17,23,125,2,19) cambian hasta un 12 % (R9833).
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| D = 6, (½,½) | apartado | 34 de 34 fallan |
+| D = 6, (⅓,⅓) con h | abierto | R9727 |
+| D = 6, (1/6,½) sin h | en reserva | sin cuerda válida |
+| D = 6, los otros cuatro casos | abierto | sin construir |
+| «el cúbico excluye D = 6» | descartado | R9725 |
+| regla de B | en reserva | R9728 |
+| «un lazo lo fija todo» para elegir D = 4 | candidato | condicional |
+| la mezcla ata y_t/g, m_c/m_t y V_cb | descartado en a 17 | R9746 |
+| a 17 | apartado, laboratorio exacto | sin cambios |
+| λ(M_s) ≥ 0 como filtro; desierto | en reserva | R9748; R9750 |
+| (21,123,126,4,20), (17,23,125,2,19), M22, M23 | en reserva | R9794 |
+| las otras cinco de los nueve | apartado | fallan antes |
+| giro (⅓)³ con h = signo de los fermiones | en reserva | R9829; faltan retículos |
+| (9,13,105,1,22) | descartado | R9827 |
+| (13,24,137,0,23) y (23,123,123,3,23) | apartado | R9828, R9785 |
+| giro (⅓)³ con h = media vuelta de dos planos | abierto | sin construir |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6873,7 +6956,9 @@ Informe: `higgs-zero.md`. Continúa la sección 352. Giro (⅓,⅓,⅓), h de or
 
 ## Siguiente paso
 
-**Lo primero (relaciones, sección 359, sobre papel; `relations-13`, en marcha).** En A₅⁴D₄ a 17, con un Q, tres tipos de u y los tensores hasta cuatro campos: con F = 0 y D = 0, ¿queda y_t/g como función de m_c/m_t? Si queda, hay una igualdad que probar; si no, esta vía da solo desigualdades. Repetir además la comparación con una escala intermedia para los vectores extra. **(Origen, sección 358, `origin-24`, en marcha)** Acotar la parte con masa para que «B ≤ −16 implica caer» sea una demostración, y decidir si en D = 6 el término cúbico es obligado sin supersimetría. **(Origen, `turn-theorem`, en marcha)** Los giros con S < 1 y el cierre de (¼,¼,½). **(Higgs, sección 360)** Un giro que deje suelto a un lazo un campo neutro del que dependa la masa del Higgs.
+**Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(En marcha, sin conclusiones)** `turn-theorem` y `origin-25`.
+
+Anteriores (28 de diciembre, decimocuarta entrada): **Lo primero (relaciones, sección 359, sobre papel; `relations-13`, en marcha).** En A₅⁴D₄ a 17, con un Q, tres tipos de u y los tensores hasta cuatro campos: con F = 0 y D = 0, ¿queda y_t/g como función de m_c/m_t? Si queda, hay una igualdad que probar; si no, esta vía da solo desigualdades. Repetir además la comparación con una escala intermedia para los vectores extra. **(Origen, sección 358, `origin-24`, en marcha)** Acotar la parte con masa para que «B ≤ −16 implica caer» sea una demostración, y decidir si en D = 6 el término cúbico es obligado sin supersimetría. **(Origen, `turn-theorem`, en marcha)** Los giros con S < 1 y el cierre de (¼,¼,½). **(Higgs, sección 360)** Un giro que deje suelto a un lazo un campo neutro del que dependa la masa del Higgs.
 
 Anteriores (28 de diciembre, decimotercera entrada): **Lo primero (origen y sin supersimetría, sección 355, sobre papel; `turn-theorem`, en marcha).** Con R9606: contar los escalares impares sin masa del giro (¼,¼,½) con las identidades modulares del lado izquierdo. ¿Obliga un grupo del tamaño del Modelo Estándar a que haya alguno? Si sí, el giro queda cerrado y (⅓,⅓,⅓) es el único con S ≥ 1 que frena y aguanta. Después, los giros con S < 1. **(Relaciones, sección 356, `relations-12`, en marcha)** Solo con cargas: ¿puede una simetría igualar las masas de Q, u, e, octeto y triplete en 50, BD376B8C326D, M18, M17 y M1? Poner en la cuenta el bosón de fuerza de más. **(M25, sección 357)** ¿Pueden D, E y v valer cerca de uno con la serie bajo control? Si no, M25 cae por el top. **(Origen)** Terminar `origin-23` y repetir R9591.
 

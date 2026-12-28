@@ -349,8 +349,13 @@
 ~jqdl|pesadas|la misma escala, por otro camino
 ~jsin|fuerzaprot|las mismas desigualdades
 ~lambdapos|qasim|la misma condición, con supersimetría
-~mezclas|qasim|falta saber si el equilibrio fija la mezcla
+~mezclas|qasim|falta una simetría que fije la mezcla
 ~reglab|d4puntos|el corte de abajo acierta en los 51 casos claros
 ~g3cero|fijoluz|la cancelación que pedía
 ~iguales|sincomp|las mismas fuerzas, otra prueba
 ~desierto|pesadas|la otra salida: compañeras pesadas
+~mezcla17|a517|la cuerda donde se calculó
+~d6cubico|d6medias|allí sí aparece
+~g3dosplanos|d4cuartos|el mismo riesgo: campos creados por la ruptura
+~g3exc|g3c|el contraejemplo
+~g3leptones|fuerzaprot|otra relación entre masas y protón

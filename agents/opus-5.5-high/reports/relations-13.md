@@ -1,5 +1,7 @@
 # Con mezcla no hay relación entre el top, el charm y V_cb: F = 0 y D = 0 los dejan libres en la cuerda a 17. Sin supersimetría, λ ≥ 0 sale casi gratis cuando las fuerzas se juntan
 
+> **Nota (integración 47, 28 de diciembre de 2026).** Registrado como R9740 a R9750. Repetidas las 7 pruebas dirigidas y los recuentos guardados (27 de 120, 25 y 2). **Cita corregida al integrar:** el motivo por el que ya caían las dos cuerdas de k_Y = 5/3 es R9348, no R9347, y no son las parejas (3,2,−5/6). **R9684 queda estrechada:** necesita que ningún otro vector sienta el Higgs por debajo de M_s. **No repetido:** la búsqueda del vacío de partida, que no tiene programa, ni la ventana de masas (6 min). El vacío es de doble precisión, residuo 2·10⁻¹⁴, sin afinar.
+
 Tarea `relations-13`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9740 a R9750, solo propuestas (R9751 a R9759 libres). Un autor, sin revisar. Declaración previa en el commit f9e7a407, anterior a cualquier observable (copiada al final). Continúa [relations-12.md](relations-12.md) y [asym-planes-2.md](asym-planes-2.md).
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |
@@ -117,7 +119,7 @@ Uno de seis es lo que se esperaba por azar. Aviso: en una parada anterior del re
 | el mínimo es −0,0002, compatible con cero (error 0,003) | 2 |
 | λ(M_s) < 0 para toda masa | **0** |
 
-- Los dos casos justos son los de k_Y = 5/3, (22,38,92,9,20) y (22,92,124,5,19), con el mismo contenido y 1/α = 30. Son los que menos materia necesitan. Pero ya caían por otro motivo: sus parejas (3,2,−5/6) no tienen masa (R9347).
+- Los dos casos justos son los de k_Y = 5/3, (22,38,92,9,20) y (22,92,124,5,19), con el mismo contenido y 1/α = 30. Son los que menos materia necesitan. Pero ya caían por otro motivo: un U(1) de más deja ligeros varios estados y las fuerzas fallan por 6,6 (R9348).
 - En los otros, el mínimo de λ está entre 0,027 y 0,23.
 - El mínimo y el máximo son locales, hallados con programas lineales sucesivos.
 - *No declarado:* sobre todas esas masas, λ/g₂² llega como mucho al 62 % de (1 + 1/k_Y)/8 y y_t/g₂ a 0,55 (máximos locales).

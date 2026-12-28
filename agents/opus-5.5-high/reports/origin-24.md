@@ -1,5 +1,7 @@
 # ORIGIN 24: en D = 6 el cúbico no es obligado. No hay una regla que excluya D = 6, ni un ejemplo que la salve
 
+> **Nota (integración 47, 28 de diciembre de 2026).** Registrado como R9720 a R9729. Repetidas las 4 pruebas dirigidas: pasan, y rehacen desde la red una de las nueve cuerdas, con sus masas. **No repetido:** la revisión con otra malla, las búsquedas y las otras ocho cuerdas. Los nueve espectros son una búsqueda acotada en retículos de 240 raíces: que caigan los nueve no excluye el giro (1/3, 1/3). Que el mínimo de taquiones sea cero tampoco asegura que exista la cuerda. La selección de D = 4 no cambia: sigue siendo condicional (R9434).
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9720 a R9739, solo propuestas. Revisa y continúa [origin-23.md](origin-23.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Respuesta corta.**

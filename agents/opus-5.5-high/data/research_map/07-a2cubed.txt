@@ -614,6 +614,10 @@ Después se ha visto que ninguna energía de M15 cortada a nueve campos o menos 
 Abierto, como laboratorio: es el primer equilibrio de M15 en que los términos largos se apagan, pero 159 de los productos que mandan son sorteados y las fuerzas fallan por unas 4 unidades.
 Cada campo de más reduce un término al menos a la cuarta parte. Aguanta cambiar todos los números sorteados a la vez, entre una décima y diez veces, y quitar cualquiera de los que mandan. Las dos pruebas que se guardaron sin usar fallan: las fuerzas, y una pareja de quarks d de solo 7·10⁷ GeV. No reproduce nada medido. De los 159, 53 no se saben calcular todavía.
 
+@m15sabores|x3D9BBD|condition|O|C|Qué falla en M15 por el punto y qué no encaja|51 tamaños para 9 medidas; cuatro números por calcular|28 dic|agents/opus-5.5-high/reports/m15-flavour.md; R8880-R8889
+Abierto: las masas ligeras y el neutrino caben moviendo el punto; las fuerzas, una mezcla de quarks y el equilibrio de dos ecuaciones no se han encontrado juntos.
+Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación, y arreglarlo pide que cuatro números sin calcular den un cociente de 67 o más. Es una búsqueda sin éxito, no una prohibición. Ningún punto aguanta quieto al añadir productos más largos. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera.
+
 @xDC325E|w290|model|O|C|Modelo DC325E|equilibrio con 47 campos hasta grado 12|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8452; agents/opus-5.5-high/reports/m15-physics.md; R8627; agents/opus-5.5-high/reports/m16.md; R8642; R8648
 Abierto: la misma materia ligera que M15, pero sus equilibrios piden campos de 0,45 o más, demasiado grandes para fiarse de la cuenta.
 Código DC325ED092F7. Un primer equilibrio con 53 campos se perdió a grado 10, y una búsqueda corta con campos menores no dio ninguno. Las fuerzas fallan por 5,4, y por 4,4 moviendo el punto. Tiene seis parejas de quarks d que pueden romper el protón. Contadas todas sus ecuaciones, le sobra una dirección.
@@ -636,7 +640,15 @@ Los fermiones de más no rompen el protón; solo un tipo de escalar, al que le b
 
 @criba14|sincomp|condition|S|D|Una criba de números enteros para las fuerzas sin supercompañeras|cociente −0,14; suma dividida por el mayor, 3,5 o más|28 dic|agents/opus-5.5-high/reports/orders-2532.md; R8862
 Resultado, a primer orden: si todas las masas son potencias de un mismo número pequeño, dos cuentas con enteros dicen si las fuerzas pueden juntarse, sin elegir ese número.
-Una simetría que retrase por igual a un grupo completo de la gran unificación no ayuda, aunque lo ponga en la escala correcta. No es una prohibición general: tres parejas Q, una d y un octeto con el mismo orden la pasan. Falta aplicarla a los 39 espectros Z₆-I guardados que cierran con masas libres.
+Una simetría que retrase por igual a un grupo completo de la gran unificación no ayuda, aunque lo ponga en la escala correcta. No es una prohibición general: tres parejas Q, una d y un octeto con el mismo orden la pasan. Aplicada a los 39 espectros Z₆-I guardados, no pasa ninguno.
+
+@masafuerza|sincomp|condition|V|M|Las masas ponen una condición a las fuerzas, sin supercompañeras|las fuerzas piden +118; con un solo signo salen −1|28 dic|agents/opus-5.5-high/reports/relations-5.md; R8920-R8926; R8929
+Vivo, como relación y no como modelo: las anomalías atan las parejas de más a las masas de los quarks down y los leptones, y descartan una clase entera de teorías.
+La clase descartada tiene una simetría de tipo U(1) y todas las masas con el mismo signo del campo. Supone un solo axión que actúa igual en las tres fuerzas, hipercarga 5/3 y tres familias. No depende de cuántas parejas haya. Con simetrías de restos la cuenta solo se cumple salvo múltiplos y sí hay salida: con 8, 9 y 12 salen masas, mezclas y fuerzas a la vez, pero con enteros elegidos mirando los datos. No es una predicción, y no se conoce ninguna cuerda con esas cargas.
+
+@z6iuna|masafuerza|class|A|C|Los 39 espectros Z₆-I con un solo número|0 de 39; el mejor falla por 3,2|28 dic|agents/opus-5.5-high/reports/relations-5.md; R8927; R8928
+Apartados para juntar las fuerzas con un solo tamaño de campo: ninguno lo consigue con las masas que le dan sus reglas, ni dejando un factor 10 en cada una.
+Falla el contenido: en 37 de los 39 las parejas de más empujan al revés. Con masas elegidas una a una siguen cerrando. Los órdenes guardados son mínimos, así que un término que valiera cero podría salvar alguno.
 
 @dacoplo|x3D9BBD|condition|S|C|Cuánto se acoplan las parejas d pesadas de M15|un cúbico por tipo; cociente 1 con la masa que comparte campo|27 dic|agents/opus-5.5-high/reports/d-couplings.md; R8680-R8687
 Resultado: el acoplo peligroso es de orden uno, no pequeño como la masa de los quarks ligeros. Lo habíamos supuesto mal.

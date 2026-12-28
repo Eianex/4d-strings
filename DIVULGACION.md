@@ -1,6 +1,83 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, tercera entrada): si todas las cargas son enteras, el Higgs queda protegido, y dos correcciones
+## Lo último (28 de diciembre, cuarta entrada): por qué un criterio no explica las cuatro dimensiones, y una cuenta que une masas y fuerzas
+
+**En una frase.** Un criterio que parecía señalar las cuatro dimensiones no las explica, porque los planos escondidos pueden abrirse por otro camino; y hemos encontrado una cuenta sencilla que ata las masas de los quarks y los leptones con la manera de juntarse las fuerzas.
+
+### 1. ¿Puede la materia mantener cerradas las dimensiones de más?
+
+En nuestras cuerdas hay direcciones internas, agrupadas en planos diminutos. Si uno de esos planos creciera sin freno, dejaría de haber cuatro dimensiones grandes y habría cinco, seis o más.
+
+Nuestra materia tiene **mano**: la fuerza débil trata distinto a las partículas izquierdas y a las derechas. La pregunta era si esa propiedad impide que los planos crezcan, y si lo impide solo en cuatro dimensiones.
+
+**Una regla sencilla.** Un plano puede crecer si hay campos que se encienden sin coste, y para eso sus cargas tienen que sumar cero. Los campos vienen en grupos, y miramos cada grupo por separado:
+
+- en ocho dimensiones, si la cuerda es estable y tiene mano, siempre hay un grupo que lo consigue;
+- en cuatro, hay cuerdas en las que ninguno lo consigue.
+
+Eso distingue el cuatro del ocho sin nombrarlo. Pero **no basta**. Astra señaló que los campos de grupos distintos también pueden encenderse a la vez, y construyó un ejemplo. Es como comprobar que ninguna persona sola puede levantar un piano: no dice nada de cuatro personas juntas.
+
+Aquí son literalmente cuatro campos. En las tres cuerdas de cuatro dimensiones que conocemos de este tipo hay cuartetos cuyas cargas suman cero. Encenderlos lleva muy lejos, y al final del camino aparece una dimensión nueva. En una de las cuerdas hay dos caminos independientes: 4 + 1 + 1 = 6 dimensiones.
+
+*La cuerda del final está calculada con números enteros exactos. Que el camino termine de verdad en ella es un argumento físico bien apoyado, no una demostración.*
+
+**La respuesta es no:** esta idea no explica por qué vivimos en cuatro dimensiones. Queda algo útil. Está demostrado que, a primer orden cuántico, lo que empuja el tamaño de un plano y lo que cuenta las familias son sumandos distintos, siempre que los giros internos muevan cada plano por separado. Falta el caso en que la cuerda **intercambia** unos planos con otros, que es la intuición de la que partió esta línea. Se está mirando.
+
+### 2. Una cuenta que une masas y fuerzas
+
+Aquí suponemos que no hay supercompañeras, algo compatible con que nadie las haya visto.
+
+**De dónde sale una masa.** Un quark pesa porque se acopla al Higgs. En nuestras cuerdas ese acoplo suele necesitar ayuda de otro campo, que vale una fracción x de la escala de la cuerda. Si hace falta usarlo n veces, el acoplo queda multiplicado por x·x·…·x = **xⁿ**. Con x = 0,1 y n = 3 sale 0,001. Así, unos pocos enteros pueden dar masas muy distintas.
+
+Como se multiplican, conviene usar logaritmos: el logaritmo de un producto es la suma de los logaritmos. A la escala de la cuerda, el logaritmo cambiado de signo de cada acoplo es:
+
+| quarks tipo down | | leptones | |
+|---|---:|---|---:|
+| bottom | 5,1 | tau | 4,7 |
+| strange | 9,0 | muon | 7,5 |
+| down | 11,9 | electrón | 12,9 |
+| **suma** | **26,0** | **suma** | **25,0** |
+
+La diferencia, leptones menos quarks, es 25,0 − 26,0 = **−1**. Guardemos ese número.
+
+**Qué piden las fuerzas.** Para que las tres fuerzas se junten a la energía de la cuerda hacen falta parejas de partículas de más. Cada una empuja con un entero k: +1 las de tipo Q o d, −1 las de tipo L o e, +4 un octeto de color. Su empuje es k por el logaritmo de cuántas veces es más ligera que la cuerda. En total hacen falta **+118**.
+
+Un ejemplo: tres parejas Q, una d y un octeto. Los enteros suman 3·1 + 1 + 4 = 8. Si todas pesan lo mismo, el logaritmo tiene que valer 118/8 = 14,75, o sea, tienen que ser unos dos millones y medio de veces más ligeras que la escala de la cuerda.
+
+**El choque.** Las cargas que deciden los enteros n no son libres. Si no se compensan entre sí, la mecánica cuántica rompe la simetría; a eso se le llama anomalía. Al exigir la compensación, los empujes de las parejas de más quedan atados a las masas conocidas:
+
+**empuje total = suma de leptones − suma de quarks down = −1**
+
+Vale si todas las masas usan el campo con el mismo signo y la simetría es del tipo de la carga eléctrica, llamada U(1). Las fuerzas piden +118 y las masas medidas dan −1. **Esa clase de teorías queda descartada**, añadamos las parejas que añadamos.
+
+*La relación está demostrada, con sus condiciones: un solo campo de tipo axión que repara igual las tres fuerzas, la hipercarga habitual de 5/3, tres familias y ninguna partícula cargada ligera sin contar. Los dos números están calculados.*
+
+**Las salidas.** Una es usar el campo con los dos signos. Otra, cambiar la simetría por una que solo cuente restos, como un reloj de 12 horas, donde 13 es lo mismo que 1. Con ese reloj hemos encontrado cargas que dan a la vez las nueve masas, las tres mezclas de quarks y las fuerzas, cada cosa dentro de un factor 3.
+
+**No es una predicción.** Elegimos unos quince enteros mirando los datos. En ese ejemplo x es 0,08, así que cada paso cambia la masa unas 12 veces, y quedar a menos de un factor 3 es casi automático. Y en nuestras cuerdas no ocurre: de 39 espectros guardados, ninguno junta las fuerzas con las masas que le dan sus reglas.
+
+Lo valioso es la prohibición: dice qué teorías no hace falta mirar.
+
+### 3. M15: piezas que caben sueltas y no juntas
+
+M15 es nuestro modelo de laboratorio. Sus puntos daban mal las masas ligeras y los neutrinos. ¿Es culpa del modelo o del punto?
+
+- **Las masas, del punto.** Hay otros valores de los campos que las dan bien, y también el neutrino. Pero son 51 valores ajustables para 9 cantidades medidas. Que quepan solo dice que el modelo no lo prohíbe.
+- **El conjunto, no lo sabemos.** No hemos encontrado un punto que junte las fuerzas, la mezcla entre las dos familias pesadas y el equilibrio de las ecuaciones. Es una búsqueda sin éxito, no una imposibilidad. Lo deciden cuatro números que aún no están calculados.
+
+Como prueba honesta guardamos ocho cantidades sin usarlas en el ajuste. No sale ninguna. **M15 no predice hoy ninguna masa ligera.**
+
+### 4. Qué sigue
+
+- Mirar las cuerdas que intercambian planos: es el único hueco que queda en la demostración del punto 1.
+- Repetir la cuenta de masas y fuerzas con supercompañeras.
+- Calcular los cuatro números de M15.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Cuerdas sin supersimetría ni taquiones en ocho, seis y cuatro dimensiones, entre ellas una de las nuestras: arXiv:2406.00185. Por qué una partícula que se vuelve infinitamente ligera señala una distancia infinita: arXiv:2405.00674.
+
+## 28 de diciembre (tercera entrada): si todas las cargas son enteras, el Higgs queda protegido, y dos correcciones
 
 **En una frase.** Hemos entendido por qué nuestros modelos con el Higgs protegido traían siempre un número raro, 17/3: sale de pedir que todas las cargas eléctricas sean enteras, y esa misma condición protege al Higgs; el precio se paga en las fuerzas.
 

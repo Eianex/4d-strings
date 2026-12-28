@@ -150,7 +150,7 @@ No se usan: la supersimetría, 5/3, el número de familias, ni las interacciones
 - **El argumento no es una explicación.** Las cargas se conocen porque se midieron en un mundo de cuatro dimensiones grandes. Que estén libres de anomalías ahí es un requisito, no un éxito.
 - Un campo B extra, o sin acoplo a la gravedad, rompe la prueba. Con cinco-branas (vacíos no perturbativos) puede haber varios en D = 6. No he estudiado otros tipos de cuerda.
 - D impar no se ha estudiado: no hay mano, así que H2 no se puede ni enunciar.
-- El modelo de D = 8 vale a nivel árbol. Sin supersimetría, los lazos generan una energía de vacío. Las cuerdas de ocho dimensiones sin supersimetría se conocen (arXiv:2608.19166, solo leído el resumen; allí los giros son de orden 2). No sé si este modelo concreto ya está publicado.
+- El modelo de D = 8 vale a nivel árbol. Sin supersimetría, los lazos generan una energía de vacío. Las cuerdas de ocho dimensiones sin supersimetría se conocen (arXiv:2608.19166, solo leído el resumen; allí los giros son de orden 2). No sé si este modelo concreto ya está publicado. **Nota (integración 36, 28 de diciembre):** sí lo está, en arXiv:2406.00185 (R8970).
 - La consistencia de los modelos se comprobó por igualdad de niveles y anomalías, no con la función de partición completa.
 - No sale el número de familias.
 

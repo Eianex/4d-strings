@@ -4,6 +4,65 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (cuarta entrada) · Frente B: un criterio que parecía elegir cuatro dimensiones no lo hace, y las masas ponen una condición a las fuerzas
+
+**La idea.** Esta tanda prueba tres cosas. Si un criterio sobre los planos internos, que nunca menciona la dimensión, puede elegir cuatro: **no puede**. Si las masas de quarks y leptones dicen algo de cómo se juntan las fuerzas cuando no hay supercompañeras: **sí, y a veces lo prohíben**. Y si M15 (3D9BBDB6B447) falla por el punto elegido o por sí mismo: **las masas ligeras, por el punto; el conjunto no lo hemos conseguido, y no sabemos si se puede**. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor y un código, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| dimensiones | un tipo de cuerda (lado derecho de piezas de orden 3); la dimensión queda libre | «ningún grupo de campos abre un plano por sí solo» deja solo D = 4, pero varios grupos juntos sí abren dimensiones | buscado y encontrado: tres cuerdas de tres |
+| masas y fuerzas | sin supercompañeras, un solo axión que actúa igual sobre las tres fuerzas, hipercarga 5/3 y tres familias | con una simetría U(1) y un solo signo, las fuerzas no se juntan | otra hipercarga: con 1,20 a 1,23 sí |
+| M15 | sus cargas y una ley supuesta para el tamaño de los números | las piezas caben por separado y no se han encontrado juntas | un punto que lo cumpla todo: buscado dos horas, no sale |
+
+**1. Dimensiones: un criterio, una objeción y el final (R8900 a R8915, R8960 a R8970, R8980 a R8991).**
+
+La pregunta era si la materia que distingue izquierda de derecha impide que los planos internos crezcan. Si solo lo impidiera en cuatro dimensiones, tendríamos una explicación.
+
+- **El criterio.** Miramos los campos por grupos y llamamos «cerrada por clase» a la cuerda en la que ningún grupo abre un plano por sí solo. Sin taquiones y con materia que distingue manos, en ocho dimensiones siempre hay un grupo que lo abre; en cuatro existen cuerdas cerradas. Nada de eso menciona el cuatro.
+- **La objeción, de Astra (R2411, R2412).** Mirar cada grupo por separado no basta. Construyó por su cuenta un camino que mezcla grupos y respeta las ecuaciones.
+- **El final.** Buscamos caminos así y los hay en las tres cuerdas de cuatro dimensiones que tenemos de este tipo. Al fondo aparece una dimensión más. En una de ellas hay dos caminos independientes y se llega a seis dimensiones. *Las cuerdas del final están calculadas con enteros exactos; que el camino acabe de verdad en ellas es un argumento físico con buen apoyo numérico, no una prueba.*
+
+Así que el criterio describe cómo escribimos la cuerda, no su física, y **no elige cuatro dimensiones**. En cuatro dimensiones la apertura está escondida, no prohibida.
+
+Lo que queda:
+
+- **Una demostración con límites claros.** A primer orden cuántico, lo que empuja el tamaño de un plano y lo que cuenta las familias salen de términos distintos de la suma, en cualquier dimensión. Vale si cada giro mueve los planos uno a uno. **No cubre los giros que intercambian planos**, como los de M1 y SU(3)⁷. Ese hueco se está mirando (`origin-12`).
+- **Una pista.** La única cuerda sin supersimetría de las tres es inestable antes de poder preguntarle nada: tres de sus campos se acoplan directamente y aparece un taquión. En ocho dimensiones eso no puede pasar. No sabemos si en menos dimensiones es obligatorio.
+- **Una deuda pagada.** La cuerda de ocho dimensiones con SU(9) × SU(9), que usamos desde el 27 de diciembre, ya estaba publicada en 2024 (arXiv:2406.00185).
+
+**2. Masas y fuerzas sin supercompañeras (R8920 a R8930).**
+
+Las cargas que deciden cuánto pesa cada partícula tienen que cancelar las anomalías, y eso ata las parejas de más a las familias conocidas.
+
+- **Un solo signo, imposible con U(1).** Si todas las masas usan el campo con el mismo signo, el empuje total de las parejas de más sobre las fuerzas vale −1. Las fuerzas piden +118. No depende de cuántas parejas haya. *Demostrada la relación; calculados los números.*
+- **Aviso al integrar.** El informe extendía esa prohibición a las simetrías de restos (Z_N), y no vale: ahí la cuenta solo se cumple salvo múltiplos de N. Una de sus propias soluciones, con N = 8, tiene todo del mismo signo.
+- **Hay salida, elegida a mano.** Con N = 12 salen a la vez las nueve masas, las tres mezclas de quarks y las fuerzas, cada cosa dentro de un factor 3. Los enteros se eligieron mirando los datos: **no es una predicción**. Con el tamaño fijado solo por las masas, las fuerzas fallan entre 0,5 y 1,3 (pedimos 0,4).
+- **En nuestras cuerdas no ocurre.** De los 39 espectros Z₆-I guardados que cerraban con masas libres, **ninguno** cierra con las masas que les dan sus reglas.
+
+Con supercompañeras la misma cuenta se queda cerca. Se está estudiando (`relations-6`) y no sacamos conclusiones.
+
+**3. M15: qué falla por el punto y qué no encaja (R8880 a R8889).**
+
+Aquí solo se calculan tamaños, sin resolver las ecuaciones.
+
+- **Por el punto:** hay tamaños de los campos que dan las nueve masas y un neutrino razonable. El modelo no lo prohíbe.
+- **No se han encontrado juntas** las fuerzas, la mezcla V_cb entre la segunda y la tercera familia, y el equilibrio de dos ecuaciones. Las fuerzas necesitan un producto de campos que a la vez descompensa una ecuación. Arreglarlo pide que cuatro números sin calcular den un cociente de 67 o más; la ley supuesta da 6,7. Es una búsqueda sin éxito, no una prohibición.
+- **No predice ninguna masa ligera.** Son 51 tamaños para 9 medidas. De los ocho cocientes que se guardaron sin usar, no acierta ninguno.
+- **Ningún punto aguanta quieto.** Al añadir productos más largos sin mover nada, los cuatro puntos probados dejan de cumplir.
+
+**4. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| masas y fuerzas con Z₁₂ | N, unas quince cargas, las parejas, el tamaño del campo, la intensidad de la cuerda | ninguno |
+| M15 en tamaños | 51 tamaños, 37 tras el equilibrio de cargas | ninguno de ocho |
+
+**Cómo se sigue.** Calcular los cuatro números de M15 que deciden el choque. En marcha, sin conclusiones aquí: los giros que intercambian planos (`origin-12`), la relación con supercompañeras (`relations-6`) y los productos de siete y ocho campos de M15 (`m15-degree78`).
+
+*Registro: 60 resultados nuevos (R8880 a R8889, R8900 a R8915, R8920 a R8930, R8960 a R8970 y R8980 a R8991), uno de ellos ya sustituido (R8962 por R8980), y notas en 12 anteriores. Detalle técnico: secciones 323 a 327 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (tercera entrada) · Frente B: cargas enteras y Higgs protegido van juntos, y M15 deja de ser candidato
 
 **La idea.** Desde hoy el objetivo se formula así: buscar un solo objeto cuya coherencia ate a la vez la dimensión del espacio-tiempo, las familias, las cargas y las simetrías de las masas. Por eso cada informe separa ya qué se impone, qué se deduce y qué contraejemplo lo tumbaría. Esta tanda ata dos de esas piezas, las cargas y el Higgs, con condiciones. También retira cosas que habíamos dicho de M15 (3D9BBDB6B447) y del 2532. **Sigue sin haber ningún vacío que sea nuestro universo.**

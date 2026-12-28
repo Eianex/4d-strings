@@ -4558,3 +4558,48 @@ def test_r8720_r8869_stored_data_of_integration_35():
     for name in ("m15-exact", "m15-window", "relations-4", "order6", "order6-hyper", "no-partners"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 35" in text
+
+
+def test_r8880_r8991_stored_data_of_integration_36():
+    """Integration 36: closed by class and its roads, masses and forces, M15 in sizes."""
+    from pathlib import Path
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    for names, done in (
+        (["origin9_test.py", "origin10_test.py", "origin11_test.py"], "17 passed"),
+        (["relations5_test.py"], "5 passed"),
+    ):
+        how = ["-m", "pytest", "-q", "-o", "addopts=", *names]
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    # the two numbers of R8921, in units of K ln(1/x): one half of those of the function
+    code = "import relations5 as r; print(*r.one_sign()['kappa: forces, one sign']['5/3'])"
+    run = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True)
+    ask, give = (float(v) / 2 for v in run.stdout.split())
+    assert 117 < ask < 118.5 and -1.1 < give < -0.9
+    # that no-go is for a U(1): a stored Z_8 solution has every mass with one sign
+    runs = _stored("relations5_joint")["runs"]
+    z = next(r for r in runs if r["N"] == 8 and r["factor"] == 5)["solutions"]["QQQLO"]
+    extra = [p for _, p in z["signed charges of the extra masses"]]
+    lepton = z["signed charges of the lepton masses"]
+    assert min(extra + lepton) > 0 and max(extra) == 4 and extra == z["orders"]
+    assert sum(z["q"]) + sum(z["d"]) == sum(lepton) == 6
+    assert all(0 <= q + c < 4 for q in z["q"] for c in z["u"] + z["d"])
+    # M15 in sizes: what fits apart and not together, and the held-out ratios
+    points = {p["name"]: p for p in _stored("m15_flavour_points")["points"]}
+    miss = {k: round(p["violation"], 2) for k, p in points.items()}
+    assert miss["masses of two families, no V_cb"] == 0 and miss["forces"] == 0.46
+    assert miss["forces and masses of two families, no balance of F"] == 0.01
+    assert miss["all, with the balance of F"] == 3.28
+    measured = {"m_tau/m_b": 1.4, "m_mu/m_tau": 0.06, "m_e/m_tau": 3e-4, "m_u/m_c": 2e-3}
+    measured |= {"m_d/m_s": 0.05, "V_us": 0.22, "V_ub": 4e-3, "V_td": 9e-3}
+    joint = ("all, with the balance of F", "all but the balance of F")
+    for name in (*joint, "masses of two families"):
+        got = points[name]["light families, mixings (reserved unless imposed)"]
+        assert all(max(got[k] / v, v / got[k]) > 3 for k, v in measured.items())
+    for name in ("origin-9", "origin-10", "origin-11", "relations-5", "m15-flavour"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 36" in text

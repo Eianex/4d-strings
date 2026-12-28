@@ -58,6 +58,11 @@ def plane(b, w, c, cap):
     return x[(x * x).sum(1) <= cap + 1e-9]
 
 
+def wrap(s):
+    """s modulo the left A2 root lattice, short enough for the box of `plane`."""
+    return s - np.round(np.linalg.lstsq(AL.T, s, rcond=None)[0]) @ AL
+
+
 def shell(blocks, cap):
     """All sums of one vector of each block (list of arrays) with norm <= cap."""
     out = np.zeros((1, 0))
@@ -88,7 +93,7 @@ class Model:
     def left(self, a, c, cap=2.):
         s = a @ self.V
         x = [E8 + short(s[8 * i:8 * i + 8]) for i in (0, 1)]
-        x += [plane(AL, WL, c[i], 12) + s[16 + 3 * i:19 + 3 * i] for i in range(3)]
+        x += [plane(AL, WL, c[i], 12) + wrap(s[16 + 3 * i:19 + 3 * i]) for i in range(3)]
         return shell([y[(y * y).sum(1) <= cap + 1e-9] for y in x], cap)
 
     def right(self, a, c, cap, fermions):

@@ -1,6 +1,6 @@
 # ORIGIN 22: en D = 4 la condición no obliga al giro de 1/3. La media vuelta también vale, y da cuatro copias
 
-> **Nota (integración 43, 28 de diciembre de 2026).** Registrado como R9520 a R9533. Repetidas las 4 pruebas dirigidas: pasan. **Corregido:** la tabla de la sección 3 decía que ningún espectro tiene escalares neutros; es cierto en los 185 quirales, y los otros 21 sí los tienen. **Visto al integrar:** en la cuerda de cuatro familias todos los escalares están en el sector de h, y h³ = h no es la identidad; por la regla de R9060 no hay acoplos de tres campos. La lista de D = 6 no está guardada: se rehace con `origin22_six.py`.
+> **Nota (integración 43, 28 de diciembre de 2026).** Registrado como R9520 a R9533. Repetidas las 4 pruebas dirigidas: pasan. **Corregido:** la tabla de la sección 3 decía que ningún espectro tiene escalares neutros; es cierto en los 185 quirales, y los otros 21 sí los tienen. **Visto al integrar:** en la cuerda de cuatro familias todos los escalares están en el sector de h, y h³ = h no es la identidad; por la regla de R9060 no hay acoplos de tres campos. La lista de D = 6 no está guardada: se rehace con `origin22_six.py`. **Integración 44:** en esta clase nada puede encenderse y ningún fermión puede ganar masa (R9583, R9584). Queda como ejemplo de «todo fijado», no como candidato.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9520 a R9539, solo propuestas. Revisa y continúa [origin-21.md](origin-21.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 

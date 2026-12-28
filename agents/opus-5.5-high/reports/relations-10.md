@@ -1,5 +1,7 @@
 # El mejor punto límite de 1968DD53FF16 conserva una dirección libre, y S varía a lo largo de ella: la relación sigue sin dar un α₃
 
+> **Nota (integración 44, 28 de diciembre de 2026).** Registrado como R9500 a R9510; R9331 queda sustituido por R9501. Repetidas la reconstrucción independiente y la prueba dirigida: pasan. La cuenta de M5 no cambia (7); cambian las de 1968DD53FF16 (2 a 6) y 895B777C7EE3 (5 a 8). R9501 entra como *numerical*: solo el primer contenido está rehecho con un segundo programa y resuelto; los otros dos son cuentas. De las 15 soluciones del punto de 42 campos, tres están afinadas a 70 dígitos. **En el mapa,** 1968DD53FF16 sigue abierto y los otros dos pasan a reserva para esta relación.
+
 Tarea `relations-10`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9500 a R9510, solo propuestas, sin revisar. Continúa [relations-9.md](relations-9.md) y corrige su R9331.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

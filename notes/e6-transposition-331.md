@@ -6510,6 +6510,8 @@ Informe: `relations-9.md`. Continúa las secciones 337 y 339.
 
 **La condición (R9320 a R9324, *symbolic*).** Si los productos neutros tienden a cero con D = 0, el vacío tiende a un punto p sin ninguno, y en p cada F es un polinomio finito. J queda fijo y bajo control si p está aislado y todas las parejas de J pesan en él. La U(1) anómala no lo impide. En una familia continua de puntos p, la parte holomorfa de J es constante o alguna pareja se queda sin masa.
 
+*Corregido (sección 353): son 6, 8 y 7; la cuenta de abajo no tenía las identidades de la simetría oculta.*
+
 | contenido | ligeros | direcciones libres del mejor punto |
 |---|---|---|
 | 1968DD53FF16 | {2d, e} | 2 |
@@ -6561,7 +6563,7 @@ Informe: `origin-22.md`. Continúa las secciones 343 y 345. Un lazo; «fijado» 
 - **D = 6 (R9532):** unas 34 candidatas en una muestra corta, con 512 o más escalares girados de masa sin calcular.
 - **Dilatón (R9533, *heuristic*):** masas² y caída del dilatón van con la misma potencia de g.
 
-**Selección de D = 4 (R9434): igual**, condicional. Gana un ejemplo. Lo que cae es que la dimensión y el tres salgan de una sola exigencia. *Un estudio posterior, sin integrar (`nosusy-half`), encuentra que con esta media vuelta nada puede encenderse ni ganar masa: es un ejemplo de «todo fijado», no un candidato.*
+**Selección de D = 4 (R9434): igual**, condicional. Gana un ejemplo. Lo que cae es que la dimensión y el tres salgan de una sola exigencia. *Con esta media vuelta nada puede encenderse ni ganar masa (sección 352): es un ejemplo de «todo fijado», no un candidato.*
 
 ## 350. R9480 a R9493: primero la estabilidad, después el contenido
 
@@ -6593,7 +6595,7 @@ Informe: `nosusy-htypes.md`. N(E₆⁴) − A₂, giro derecho de orden 3, h de 
 - **1005 y 1114 (R9493):** +41,94 y +62,48.
 - **Evidencia.** Los recuentos, los factores activos y V salían de guiones de un solo uso; se han rehecho con `nosusy_htypes_tally.py`. Siguen siéndolo las seis masas del ajuste y la lista de campos encendidos de la última cuerda. D = 0 se impone sobre las cargas; no afecta a M22 ni a M23. 950 y 540 llevan un margen de unas 50 cuerdas.
 
-*Un estudio posterior, sin integrar (`nosusy-half`), encuentra que en M22 y M23 ningún fermión sin masa puede ganarla en teoría de perturbaciones.* Por eso están en reserva.
+*En M22 y M23 ningún fermión sin masa puede ganarla en teoría de perturbaciones (R9585, sección 352).* Por eso están en reserva.
 
 ## 351. R9540 a R9556: tres copias de Q en los planos, reglas exactas y una sola cuerda abierta
 
@@ -6631,6 +6633,80 @@ Informe: `asym-planes-2.md`. Continúa la sección 346. Supersimétrico, orden �
 
 **Vacíos buenos: ninguno.**
 
+## 352. R9580 a R9592: con la media vuelta nada puede encenderse; la condición correcta de estabilidad
+
+Informe: `nosusy-half.md`. Continúa las secciones 349 y 350. Un lazo, dilatón suelto, teoría de perturbaciones. Masas² en g²M_s²/(96π²).
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| V = Σ mᵢ²tᵢ + D²/2, tᵢ ≥ 0 | hay suelo ⇔ toda dirección con D = 0 tiene pendiente ≥ 0 ⇔ existe ξ con mᵢ² + ξ·wᵢ ≥ 0 (R9580) | dualidad lineal |
+| D = 4, giro derecho (½,½,½), sin giro izquierdo | todo escalar sin masa es J × ψ, con ψ fermión libre **real**: exactamente marginal él solo (R9581) | 164 456 estados en 260 espectros, ninguno (R9582) |
+| lo mismo, y nada cae | ningún vev, ni Higgs ni rotura de U(1) salvo la anómala (R9583) | demostración |
+| lo mismo | ningún fermión sin masa la gana (R9584, *numerical*) | tres puntos y 260 espectros |
+| lo mismo, tres familias | punto A₁⁶ y neto girado ≡ 3 (mód 4) en cada especie (R9586) | puntos posibles: D₆, D₄A₁², A₁⁶ |
+
+- **Por qué.** La media vuelta lleva k a −k y 2k está en el retículo derecho. Los estados que quedan traen siempre ±k juntos, y D² no los frena. Con orden 3, −k no está en la misma órbita: D² frena.
+- **Cuerda 41 de A₁⁶ (R9591):** SU(3)² SU(2)⁶ U(1)¹², k_Y = 29/3, cargas enteras, tres familias netas. 176 de 264 escalares negativos, hasta −52,9; Yukawas de quarks prohibidos. *Las masas usan `origin23_torus.py`, sin integrar.*
+- **Orden 3, las 193 (R9587):** color roto 110, electromagnetismo 74, solo neutros 7, nada 2, electrodébil correcto **0**. El mayor vev de cada una de las 191, entre 0,03 y 2,2 M_s (R9588).
+- **Dobletes (R9589):** 2818 en 846 cuerdas, 768 negativos, mediana 29, mínimo 0,03 (dentro del error). El Higgs medido pide 10⁻²⁷ (R9590, *heuristic*).
+- **M22 y M23 (R9585):** ninguna materia extra puede ganar masa. Estrecha R9487 y R9488.
+- **Cuártico nulo (R9592, *heuristic*):** en esta clase el acoplo cuártico de un doblete es cero en el árbol. Hallado después, no reservado.
+- **Las 540 de R9486 ya usaban la condición correcta.** No se perdió ninguna cuerda.
+
+**Para el origen (R9434).** «Todo fijado» y «hay masas» tiran en sentidos opuestos. La condición tiene que admitir campos frenados por D². La comparación de D = 4 con D = 8 no cambia.
+
+**No cubre:** giros izquierdos, (¼,¼,½), Z₂ × Z₂, un mínimo a distancia de M_s, dinámica fuerte oculta.
+
+## 353. R9500 a R9510: S no queda fijo en los puntos límite
+
+Informe: `relations-10.md`. Corrige la sección 348. S = Σ w ln m es la parte pesada de J; las fuerzas solo piden S.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| raíces ocultas con la clase de W | identidades entre las F (R9500) | demostración |
+| los mejores puntos de R9325 | 6, 8 y 7 direcciones libres, no 2, 5 y 7 (R9501) | segundo programa y rango numérico en 1968DD53FF16; cuenta en los otros |
+| cúbicos y cuárticos calculados, grado 5 a 9 sorteado | el punto de 42 campos sobrevive (R9503); S de 7,5 a 26,4 (R9504) | S igual en puntos lejanos: no |
+| conjunto de 36 campos | una dirección libre, el mínimo de su cámara; S sube de 3,0 a 3,6 (R9508) | siete soluciones con V < 10⁻⁵⁰ |
+| 9 conjuntos con 0 libres por cuenta | sin solución encontrada (R9509) | ocho arranques; no es imposibilidad |
+
+- **Coeficientes (R9502):** 271 cúbicos y 560 cuárticos; seis cuárticos nulos.
+- **Cota (R9506):** I(y) = neutros con carga positiva − generadores rotos − F activas + identidades. Con I > 0 no hay punto aislado. No cierra la vía: hay cámaras con I < 0 (R9507; esos conjuntos no están guardados).
+- **J completo no es finito** en el punto de 42 campos: det Y_d = 0 (R9505).
+- **Segundo obstáculo (R9510):** los coeficientes no calculados mueven S entre 3 y 17 unidades. Los grados 7 a 9 pesan como el 5 y el 6.
+
+**La vía de los puntos aislados pasa a reserva** hasta que se calculen los grados 5 a 9. Ningún valor de α₃.
+
+## 354. R9640 a R9644: revisión de R2427 a R2433, D = 8
+
+Informe: `review-astra.md`. Notas revisadas: `astra-chiral-gap.md` y `astra-double-cusp.md`.
+
+| afirmación de Astra | revisión |
+|---|---|
+| nivel 1: N = 0 | se mantiene, también con SU(2)₁, SU(3)₁ o SU(2)₁⁴ ocultos |
+| nivel 2: 139 divide N; coste 178 | se mantiene **sin compensación oculta**, que es su hipótesis escrita (R9640) |
+| lo mismo con uno de esos grupos ocultos | N = 1 cabe; mínimo 116 con índices ≥ 3 (R9641) |
+| nivel 3: testigo de 165 | es el mínimo, y se completa a enteros en los órdenes 0 a 2 (R9642) |
+| lím y v(y) = −512/3 | pendiente igual en 1,2·10⁻¹⁴; siguiente término −154,90113927784/y (R9644) |
+
+- **En D = 4 no hay hueco (R9643):** N = 1 pasa solo. La vía compara dimensiones y no da el tres.
+- R9642 usa el criterio de Borcherds de memoria: referencia sin abrir.
+- **Respuesta de Astra (R2434 a R2436, en `dev`):** con SU(2)₁⁴, dos testigos de 116 y uno de 805 con tres copias pasan el ajuste modular conjunto truncado. Si el índice sin masa solo tiene singletes ocultos, 9L = 10Q + 4U − 7D y los índices iguales son cero. Sin unitariedad ni confinamiento. *No revisado por nosotros.*
+- No se aplica a M22 ni a M23, que son de D = 4.
+
+| clase | estado | motivo |
+|---|---|---|
+| media vuelta de los tres planos, como nuestro universo | descartado | R9583, R9584 |
+| la misma, como ejemplo de D = 4 | vivo | R9524 |
+| cuerda 41 de A₁⁶ | descartado | R9591 |
+| M22 y M23 | en reserva | R9585 |
+| orden 3 con campos frenados por D² | abierto | R9587, R9588 |
+| 1968DD53FF16 | abierto | una dirección libre, S no fijo |
+| 895B777C7EE3 y M5, para J | en reserva | 8 y 7 direcciones |
+| puntos límite aislados | en reserva | faltan los grados 5 a 9 |
+| D = 8 con materia extra de una mano | abierto | R9641, R2434 a R2436 |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6643,7 +6719,9 @@ Informe: `asym-planes-2.md`. Continúa la sección 346. Supersimétrico, orden �
 
 ## Siguiente paso
 
-**Lo primero (origen, sección 349, `origin-23`, en marcha).** Las masas² de los 380 escalares de la cuerda de tres familias en A₁⁶ y las de los 512 girados de D = 6. Si alguna de D = 6 los tiene todos positivos, la selección de D = 4 descansa solo en que la materia se distingue de la antimateria. **(Copias, sección 351)** En M25: ¿obliga F = 0 a que un H_u sin parte de planos traiga siempre un segundo par de Higgs? Es lógica sobre una matriz 6 × 6 con tensores conocidos, sin sorteos; si sí, la clase se cierra a primer orden. **(Sin supersimetría, sección 350)** Integrar `nosusy-half` y mirar si W = a b c x frena las dos cuerdas sin decidir. **(Relaciones)** `relations-10`, en marcha.
+**Lo primero (sin supersimetría, sección 352, sobre papel).** Con el giro de orden 3: ¿puede una simetría derecha obligar a que la masa² a un lazo de un doblete sea exactamente cero mientras las demás son positivas? Empezar por exigir que los recuentos de R9484 de ese doblete se anulen uno a uno. Si solo se anulan con supersimetría, no queda Higgs ligero en un punto fijo a este orden. **(Relaciones, sección 353, `relations-11`, encargo escrito)** Listar las identidades de cada contenido y ver qué combinación lineal cancela todas las masas pesadas: relación sin J. **(Origen)** Terminar `origin-23`: las 380 masas de la cuerda de SU(5) en A₁⁶ y las de D = 6; al integrarla, repetir R9591. En marcha: `origin-23`, `nosusy-quarter`, `m25-paper`.
+
+Anteriores (28 de diciembre, undécima entrada): **Lo primero (origen, sección 349, `origin-23`, en marcha).** Las masas² de los 380 escalares de la cuerda de tres familias en A₁⁶ y las de los 512 girados de D = 6. Si alguna de D = 6 los tiene todos positivos, la selección de D = 4 descansa solo en que la materia se distingue de la antimateria. **(Copias, sección 351)** En M25: ¿obliga F = 0 a que un H_u sin parte de planos traiga siempre un segundo par de Higgs? Es lógica sobre una matriz 6 × 6 con tensores conocidos, sin sorteos; si sí, la clase se cierra a primer orden. **(Sin supersimetría, sección 350)** Integrar `nosusy-half` y mirar si W = a b c x frena las dos cuerdas sin decidir. **(Relaciones)** `relations-10`, en marcha.
 
 Anteriores (28 de diciembre, décima entrada): **Lo primero (copias, sección 346).** A₅⁴D₄ a 23 y a 17 (k_Y = 11/3) con `asym_planes_sm.py` y `asym_planes_hidden_d.py`: Q en los planos, u y H_u en los puntos; escribir el tensor U·T·T·T con la simetría de los tres planos y ver si m_c/m_t queda fijado. En M20 y M21, buscar una solución de D = 0 cuyo H_u ligero sea de los puntos; si se demuestra que no la hay con k_Y ≤ 8/3, los dos se cierran. **(Unión con el origen)** Poner h en las 276 cuerdas y evaluar en ellas la condición de R9434. **(Origen, sección 345)** Medias vueltas compensadas de órdenes 8 a 24: poner el giro izquierdo en `origin21_sixth.py` y contar taquiones. En marcha: `origin-22`, `nosusy-htypes`, `relations-10`.
 

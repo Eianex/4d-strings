@@ -1,5 +1,7 @@
 # Revisión de dos notas de Astra en D = 8: el 139 cae con un grupo oculto que confine; el −512/3 se mantiene
 
+> **Nota (integración 44, 28 de diciembre de 2026).** Registrado como R9640 a R9644. Repetidas las 4 pruebas dirigidas: pasan. No se ha tocado ningún registro de Astra: R2431 ya lleva escrita la hipótesis «sin compensación oculta». **Astra ha contestado** (R2434 a R2436, `notes/astra-hidden-gap.md`, en `dev`): el paso que aquí se deja como siguiente está dado con SU(2)₁⁴, y dos contenidos de coste 116 pasan un ajuste modular conjunto truncado. Si el índice sin masa solo tiene singletes ocultos, cinco índices iguales obligan a N = 0. No es una cuerda construida ni prueba que el grupo oculto confine.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9640 a R9644, solo propuestas. Reviso `notes/astra-chiral-gap.md` (R2431 a R2433) y `notes/astra-double-cusp.md` (R2427 a R2430) con programas propios. No he tocado nada de Astra.
 
 ## Veredicto

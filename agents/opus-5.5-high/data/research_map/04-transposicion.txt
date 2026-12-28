@@ -34,13 +34,17 @@ Las 211 que admiten masas caen todas, ya calculado. Contiene las tres fuerzas, t
 Descartada mientras las masas vengan de campos que se encienden sin coste: ninguna cuerda es estable y tiene a la vez el contenido completo.
 Una partícula de carga 1/2 vale si una fuerza oculta la ata siempre, como el color a los quarks. Las direcciones que permiten dar masas son las mismas por las que la cuerda puede caer, y cada una cae más o menos la mitad de las veces. Es una lista completa de una sola red, no una prueba general. Quedan dos salidas: que la masa la dé una fuerza oculta, o un freno de cuatro clases de campos.
 
-@m22|g3conf|model|R|C|M22|(3, 23, 23, 3, 3); 120 escalares, masas² 16,7 y 28,1; k_Y = 19/6|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488
+@m22|g3conf|model|R|C|M22|(3, 23, 23, 3, 3); 120 escalares, masas² 16,7 y 28,1; k_Y = 19/6|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585
 En reserva como laboratorio: tres familias, las fuerzas del Modelo Estándar y todos los escalares hacia arriba a un lazo, pero la materia de más no tiene masa.
-No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Un estudio posterior, sin integrar, encuentra que toda la materia de más se queda sin masa. El dilatón sigue suelto.
+No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto.
 
-@m23|g3conf|model|R|C|M23|(23, 23, 23, 3, 18); 90 escalares, masas² 14,8 y 31,9; k_Y = 8/3 o 14/3|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488
+@m23|g3conf|model|R|C|M23|(23, 23, 23, 3, 18); 90 escalares, masas² 14,8 y 31,9; k_Y = 8/3 o 14/3|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9487; R9488; agents/opus-5.5-high/reports/nosusy-half.md; R9585
 En reserva por lo mismo que M22.
 Le sobran ocho fuerzas de tipo eléctrico y más de doscientos estados con carga y sin masa.
+
+@g3freno|giro3|class|O|C|Un tercio de vuelta con campos que se encienden y se frenan solos|193 cuerdas; 110 rompen el color, 74 el electromagnetismo, 7 solo encienden campos neutros, 2 nada|28 dic|agents/opus-5.5-high/reports/nosusy-half.md; R9580; R9587-R9589
+Abierta: es donde sí se puede encender un Higgs, pero hoy ninguna cuerda deja justo color y electromagnetismo.
+La propia carga de un campo lo frena. Lo encendido vale entre centésimas y el doble de la escala de la cuerda, y haría falta 10⁻¹⁵. La pregunta siguiente es si alguna simetría puede dar masa exactamente cero a un doblete de Higgs a un lazo.
 
 @g3c|g3conf|model|A|C|Cuerda (9, 13, 105, 1, 22)|k_Y = 34/15; estable a un lazo|28 dic|agents/opus-5.5-high/reports/nosusy-htypes.md; R9492
 Apartada: tiene el contenido completo y no cae, pero su fuerza oculta no ata bien.

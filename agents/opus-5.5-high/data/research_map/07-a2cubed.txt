@@ -630,7 +630,7 @@ Todo descansa en dos productos de nueve y once campos que no están calculados. 
 Resultado: si en un orden de los campos no queda ningún término permitido, el número es cero en todos, sin calcular ninguna integral.
 Vale con dos campos de punto fijo como mucho, y que la prueba no diga cero no garantiza que no lo sea. Hay que pasarla por las ecuaciones y por las masas antes de buscar un equilibrio.
 
-@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032; agents/opus-5.5-high/reports/relations-9.md; R9320-R9324; R9330
+@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032; agents/opus-5.5-high/reports/relations-9.md; R9320-R9324; R9330; agents/opus-5.5-high/reports/relations-10.md; R9504; R9505
 Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J; ya se sabe qué condición hace falta y ningún modelo la cumple entera.
 Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
 
@@ -734,13 +734,17 @@ Una anomalía cuenta los campos sueltos módulo 3 y sale 1, nunca 0. Se escapa c
 Descartado como Modelo Estándar: dos parejas de quarks d y dos de dobletes no pueden tener masa, y el Higgs no encaja. Tampoco predice la fuerza fuerte.
 Corregido el 28 de diciembre: lo dimos como candidato porque mirábamos la clase y la carga por separado. Las tres condiciones escritas antes de resolverlo fallan: cada término nuevo pesa tanto como el anterior, y lo que no está calculado mueve el logaritmo de J en 20, que son 0,04 en α₃. La cuenta de 25 condiciones para 25 incógnitas sí era correcta.
 
-@jplano|numeroj|question|O|M|Un punto aislado sin combinaciones neutras: J fijo y calculable|61 contenidos; tres cumplen la mitad|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9285; agents/opus-5.5-high/reports/relations-9.md; R9320-R9326; R9328; R9329; R9331
-Abierto: es la condición exacta para predecir la fuerza fuerte. Tres modelos tienen el punto con todas las masas pesadas, pero no está aislado.
-Antes lo planteábamos como una dirección que ordenara la serie sin mover J. En un punto donde ninguna combinación neutra de campos está encendida, la serie tiene un número finito de términos. Si además no queda nada libre, J es un número. La búsqueda es corta y a base de cargas: no encontrarlo no prueba que no exista. En M15 y M18 no ha salido. A los contenidos 2 y 72 les falta masa para una sola pareja, y ya estaban descartados por las fuerzas.
+@jplano|numeroj|question|R|M|Un punto aislado sin combinaciones neutras: J fijo y calculable|61 contenidos; tres con todas las masas; ninguno aislado|28 dic|agents/opus-5.5-high/reports/relations-8.md; R9285; agents/opus-5.5-high/reports/relations-9.md; R9320-R9326; R9328; R9329; agents/opus-5.5-high/reports/relations-10.md; R9500; R9506; R9507; R9509; R9510
+En reserva: no hay ningún punto aislado conocido, y aunque lo hubiera faltan por calcular los coeficientes que deciden el número.
+La condición es exacta y ha pasado la revisión: sin combinaciones neutras encendidas, la serie tiene un número finito de términos. Pero finita no es corta: los términos de 5 a 9 campos pesan tanto como los demás, y nadie los ha calculado. Cambiarlos por un factor de 2,7 mueve el resultado entre 3 y 17 unidades. No está demostrado que el punto no exista. Se reabre si esos coeficientes se calculan.
 
-@jtres|jplano|model|O|C|Los tres modelos más cercanos: 1968DD53FF16, 895B777C7EE3 y M5|2, 5 y 7 direcciones libres|28 dic|agents/opus-5.5-high/reports/relations-9.md; R9325; R9331
-Abiertos: por cargas tienen equilibrio y masa para todo lo pesado, pero les quedan direcciones libres y J puede moverse por ellas.
-La cuenta supone que los números de la cuerda son independientes entre sí, y se está revisando. No se ha resuelto el equilibrio con números, ni mirado masas de quarks, protón o fuerzas. No se da ningún valor de la fuerza fuerte.
+@j1968|jplano|model|O|C|1968DD53FF16: una sola dirección libre|36 campos encendidos; siete soluciones; S crece entre 3,0 y 3,6|28 dic|agents/opus-5.5-high/reports/relations-10.md; R9501-R9505; R9508; R9509; agents/opus-5.5-high/reports/relations-9.md; R9325
+Abierto: es el que más cerca está de fijar la relación entre masas y fuerzas, y aun así el número se mueve.
+Con todos los términos de tres y cuatro campos calculados y el resto sorteado, el equilibrio existe. La parte de J que necesitan las fuerzas cambia por la dirección que queda libre. Corregido el 28 de diciembre: su primer punto tenía seis direcciones libres, no dos. Nueve conjuntos parecían aislados por cuenta y en ninguno se ha encontrado solución. No se da ningún valor de la fuerza fuerte.
+
+@jotros|jplano|model|R|C|895B777C7EE3 y M5, para fijar J|8 y 7 direcciones libres; 6 en el mejor conjunto nuevo del primero|28 dic|agents/opus-5.5-high/reports/relations-10.md; R9501; R9507; agents/opus-5.5-high/reports/relations-9.md; R9325
+En reserva para esta relación: les quedan demasiadas direcciones libres.
+Corregido el 28 de diciembre: al primero le contábamos cinco. Faltaban igualdades que la simetría oculta impone entre las condiciones de equilibrio. Son cuentas de cargas: su equilibrio no se ha resuelto con números. M5 sigue abierto por lo demás, en su propia ficha.
 
 @jcaidos|jfijo|vacuum|X|C|Cuatro equilibrios guardados que caen al contar clase y carga juntas|F73D172E8E3C, 0F40EF42D72E, 3F54F075AE7B y 36ABA3070535|28 dic|agents/opus-5.5-high/reports/relations-9.md; R9327; agents/opus-5.5-high/reports/relations-7.md; R9126
 Descartados: en los cuatro hay partículas de más que no pueden tener masa.

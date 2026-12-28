@@ -1,5 +1,7 @@
 # Con la media vuelta de los tres planos ningún Higgs puede encenderse: la clase queda cerrada como nuestro universo
 
+> **Nota (integración 44, 28 de diciembre de 2026).** Registrado como R9580 a R9592. Repetidas las 6 pruebas dirigidas y todos los recuentos de las tablas sobre los datos guardados: coinciden. **Etiquetas:** la cuerda A es **M22** y la B es **M23**. **Bajados un escalón** R9584 y R9585, de *symbolic + numerical* a *numerical*: parte del argumento descansa en lo comprobado en espectros. R9591 usa el programa de masas de `origin-23`, todavía sin integrar: su recuento de 176 de 264 no se puede repetir aún desde esta rama. El cierre es en teoría de perturbaciones y no cubre giros izquierdos ni combinaciones con otros giros derechos.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9580 a R9592, solo propuestas. Continúa [origin-22.md](origin-22.md) y [nosusy-htypes.md](nosusy-htypes.md). Un autor, sin revisar. Un lazo, dilatón suelto.
 
 **Respuesta corta.** La media vuelta deja todo fijado, pero también lo deja muerto. Demuestro que en esa clase **cada** escalar sin masa es, él solo, una dirección plana. Si su masa² es negativa, la energía cae sin freno. Si es positiva, el campo se queda en cero. No hay caso intermedio, así que ningún Higgs da masa a W, Z, quarks ni leptones. Las tres familias sí caben: hay una cuerda con el Modelo Estándar y tres familias netas. Con giro de orden 3 el caso intermedio existe, pero lo que se enciende vale centésimas o décimas de la escala de cuerda M_s, no 10⁻¹⁵.

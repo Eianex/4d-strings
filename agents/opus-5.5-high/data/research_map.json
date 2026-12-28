@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "vivo": 15,
-  "en reserva": 115,
+  "vivo": 16,
+  "en reserva": 117,
   "resultado": 93,
-  "descartado": 198,
+  "descartado": 200,
   "apartado": 408,
-  "abierto": 184,
+  "abierto": 185,
   "candidato": 7,
   "fuera de alcance": 19
  },
@@ -567,6 +567,26 @@
    ],
    "reason": "Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia.",
    "text": "Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra. El mismo día se vio que es un punto de un espacio más grande, donde también está SU(3)⁹."
+  },
+  {
+   "id": "d8extra",
+   "parent": "d4quarks",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones con materia de más de una sola mano",
+   "cases": "coste 178 sin ayuda oculta; 116 con ella",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/review-astra.md",
+    "R9640-R9643",
+    "notes/astra-chiral-gap.md",
+    "R2431-R2433",
+    "notes/astra-hidden-gap.md",
+    "R2434-R2436"
+   ],
+   "reason": "Abierta: contar familias todavía no excluye las ocho dimensiones.",
+   "text": "Astra demostró que, si las cargas fraccionarias están prohibidas del todo, el número común de familias tiene que ser múltiplo de 139 a nivel dos. Nuestra revisión lo confirma y encuentra la salida: con una fuerza oculta que ate esas cargas cabe una sola familia en las ecuaciones. Astra añadió después que entonces hace falta materia de una sola mano con carga oculta. Son condiciones necesarias; no hay ninguna cuerda construida ni prueba de que la fuerza oculta ate. En cuatro dimensiones una familia cabe sola, sin nada de más."
   },
   {
    "id": "d4contra",
@@ -1612,25 +1632,79 @@
     "R2415",
     "R2420"
    ],
-   "reason": "Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen al menos tres cuerdas; no es una ley, y ninguna es el Modelo Estándar.",
+   "reason": "Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen al menos tres cuerdas; no es una ley, y ninguna es el Modelo Estándar. Tomada a la letra, elige mundos donde nada pesa.",
    "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados."
   },
   {
    "id": "d4mitad",
    "parent": "d4fija",
    "type": "model",
-   "state": "resultado",
+   "state": "vivo",
    "certainty": "calculado con código",
-   "name": "Cuatro dimensiones con media vuelta de los tres planos",
+   "name": "Cuatro dimensiones con media vuelta de los tres planos, como ejemplo",
    "cases": "SU(6)² × SU(5)² × U(1)⁴; cuatro familias de SU(5); 22 de 185 espectros con todo hacia arriba",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-22.md",
     "R9521",
-    "R9524-R9527"
+    "R9524-R9527",
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9581"
    ],
-   "reason": "Resultado: un ejemplo con todo sujeto a un lazo menos el dilatón y cuatro familias, no tres. No es candidato a nuestro mundo.",
-   "text": "Sus 240 escalares suben y no quedan campos sin carga. La sujeción es a primer orden cuántico y la energía no es cero, así que el dilatón se mueve. Es una muestra, no una lista completa. Un estudio posterior, sin integrar, encuentra que en esta clase nada puede encenderse ni ganar masa."
+   "reason": "Vivo solo como ejemplo de cuerda de cuatro dimensiones con todo sujeto a un lazo menos el dilatón. No es candidato a nuestro mundo.",
+   "text": "Tiene cuatro familias, no tres. Sus 240 escalares suben y no quedan campos sin carga. La sujeción es a primer orden cuántico y la energía no es cero, así que el dilatón se mueve. Es una muestra, no una lista completa. Lo que la hace tan firme es lo que la descarta como nuestro mundo: nada puede encenderse."
+  },
+  {
+   "id": "d4mitadnos",
+   "parent": "d4mitad",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La misma media vuelta, como nuestro universo",
+   "cases": "tres puntos posibles: D₆, D₄A₁² y A₁⁶; 260 espectros comprobados",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9580-R9584",
+    "R9586",
+    "R9592"
+   ],
+   "reason": "Descartada: ningún campo de Higgs puede encenderse y ningún fermión sin masa puede ganarla.",
+   "text": "Cada escalar es él solo una dirección sin freno: si su masa al cuadrado es negativa, cae sin fin, y si es positiva, se queda en cero. No hay caso intermedio. Demostrado en teoría de perturbaciones para los escalares; para los fermiones, parte demostrado y parte comprobado. No cubre giros por la izquierda, combinaciones con otros giros ni un equilibrio muy lejano."
+  },
+  {
+   "id": "d4a16sm",
+   "parent": "d4a16",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda 41: Modelo Estándar y tres familias con media vuelta",
+   "cases": "una de 39 guardadas; k_Y = 29/3; 176 de 264 escalares caen",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9591"
+   ],
+   "reason": "Descartada: cae, y sus quarks no pueden tener masa.",
+   "text": "Tiene las tres fuerzas, cargas enteras y tres familias completas, contadas en neto. Las masas de sus escalares salen de un programa todavía sin integrar."
+  },
+  {
+   "id": "fijoluz",
+   "parent": "d4fija",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "argumento físico o estimación",
+   "name": "Todo sujeto y un Higgs ligero no van juntos",
+   "cases": "2818 dobletes de Higgs en 846 cuerdas; el menor, 0,03; harían falta 10⁻²⁷",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9583",
+    "R9589",
+    "R9590"
+   ],
+   "reason": "Resultado, con un argumento físico: si no queda nada que ajustar, un Higgs tan ligero como el medido pide una cancelación exacta que no conocemos.",
+   "text": "Un criterio que elija cuatro dimensiones exigiendo que nada se mueva elige mundos sin masas. Tiene que permitir que algo cargado se encienda y se frene solo. Es el conocido problema de la jerarquía visto desde la cuerda."
   },
   {
    "id": "d4obliga",
@@ -1663,10 +1737,12 @@
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-22.md",
-    "R9530"
+    "R9530",
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9586"
    ],
    "reason": "Abierta: existe el contenido, pero no se sabe si cae.",
-   "text": "Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Sus masas se están calculando."
+   "text": "Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un Higgs. Importa solo para la elección de cuatro dimensiones. Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Sus masas se están calculando."
   },
   {
    "id": "d4cuartos",
@@ -1702,7 +1778,9 @@
     "notes/astra-flat-trace.md",
     "R2415-R2419",
     "notes/astra-twisted-curvature.md",
-    "R2421-R2430"
+    "R2421-R2430",
+    "agents/opus-5.5-high/reports/review-astra.md",
+    "R9644"
    ],
    "reason": "Descartado como mundo estable a primer orden cuántico: en una zona nada lo sujeta y en otra cae.",
    "text": "La energía es la misma en todo ese espacio, demostrado por nosotros y por Astra. Corregido el 28 de diciembre: habíamos dicho que no caía, mirando solo dos puntos. Al alejarse, 243 campos bajan junto a SU(3)⁹. Astra obtiene el mismo signo con parte de nuestro cálculo; la cifra exacta de la caída sigue abierta: hasta donde ha llegado, sale mayor que la nuestra. No se sabe dónde acaba."
@@ -4043,10 +4121,12 @@
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
     "R9487",
-    "R9488"
+    "R9488",
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9585"
    ],
    "reason": "En reserva como laboratorio: tres familias, las fuerzas del Modelo Estándar y todos los escalares hacia arriba a un lazo, pero la materia de más no tiene masa.",
-   "text": "No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Un estudio posterior, sin integrar, encuentra que toda la materia de más se queda sin masa. El dilatón sigue suelto."
+   "text": "No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto."
   },
   {
    "id": "m23",
@@ -4060,10 +4140,29 @@
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
     "R9487",
-    "R9488"
+    "R9488",
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9585"
    ],
    "reason": "En reserva por lo mismo que M22.",
    "text": "Le sobran ocho fuerzas de tipo eléctrico y más de doscientos estados con carga y sin masa."
+  },
+  {
+   "id": "g3freno",
+   "parent": "giro3",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Un tercio de vuelta con campos que se encienden y se frenan solos",
+   "cases": "193 cuerdas; 110 rompen el color, 74 el electromagnetismo, 7 solo encienden campos neutros, 2 nada",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-half.md",
+    "R9580",
+    "R9587-R9589"
+   ],
+   "reason": "Abierta: es donde sí se puede encender un Higgs, pero hoy ninguna cuerda deja justo color y electromagnetismo.",
+   "text": "La propia carga de un campo lo frena. Lo encendido vale entre centésimas y el doble de la escala de la cuerda, y haría falta 10⁻¹⁵. La pregunta siguiente es si alguna simetría puede dar masa exactamente cero a un doblete de Higgs a un lazo."
   },
   {
    "id": "g3c",
@@ -8972,7 +9071,10 @@
     "R9032",
     "agents/opus-5.5-high/reports/relations-9.md",
     "R9320-R9324",
-    "R9330"
+    "R9330",
+    "agents/opus-5.5-high/reports/relations-10.md",
+    "R9504",
+    "R9505"
    ],
    "reason": "Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente. Solo da un número si el equilibrio fija J; ya se sabe qué condición hace falta y ningún modelo la cumple entera.",
    "text": "Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995)."
@@ -9437,10 +9539,10 @@
    "id": "jplano",
    "parent": "numeroj",
    "type": "question",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Un punto aislado sin combinaciones neutras: J fijo y calculable",
-   "cases": "61 contenidos; tres cumplen la mitad",
+   "cases": "61 contenidos; tres con todas las masas; ninguno aislado",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/relations-8.md",
@@ -9449,27 +9551,54 @@
     "R9320-R9326",
     "R9328",
     "R9329",
-    "R9331"
+    "agents/opus-5.5-high/reports/relations-10.md",
+    "R9500",
+    "R9506",
+    "R9507",
+    "R9509",
+    "R9510"
    ],
-   "reason": "Abierto: es la condición exacta para predecir la fuerza fuerte. Tres modelos tienen el punto con todas las masas pesadas, pero no está aislado.",
-   "text": "Antes lo planteábamos como una dirección que ordenara la serie sin mover J. En un punto donde ninguna combinación neutra de campos está encendida, la serie tiene un número finito de términos. Si además no queda nada libre, J es un número. La búsqueda es corta y a base de cargas: no encontrarlo no prueba que no exista. En M15 y M18 no ha salido. A los contenidos 2 y 72 les falta masa para una sola pareja, y ya estaban descartados por las fuerzas."
+   "reason": "En reserva: no hay ningún punto aislado conocido, y aunque lo hubiera faltan por calcular los coeficientes que deciden el número.",
+   "text": "La condición es exacta y ha pasado la revisión: sin combinaciones neutras encendidas, la serie tiene un número finito de términos. Pero finita no es corta: los términos de 5 a 9 campos pesan tanto como los demás, y nadie los ha calculado. Cambiarlos por un factor de 2,7 mueve el resultado entre 3 y 17 unidades. No está demostrado que el punto no exista. Se reabre si esos coeficientes se calculan."
   },
   {
-   "id": "jtres",
+   "id": "j1968",
    "parent": "jplano",
    "type": "model",
    "state": "abierto",
    "certainty": "calculado con código",
-   "name": "Los tres modelos más cercanos: 1968DD53FF16, 895B777C7EE3 y M5",
-   "cases": "2, 5 y 7 direcciones libres",
+   "name": "1968DD53FF16: una sola dirección libre",
+   "cases": "36 campos encendidos; siete soluciones; S crece entre 3,0 y 3,6",
    "dates": "28 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/relations-10.md",
+    "R9501-R9505",
+    "R9508",
+    "R9509",
     "agents/opus-5.5-high/reports/relations-9.md",
-    "R9325",
-    "R9331"
+    "R9325"
    ],
-   "reason": "Abiertos: por cargas tienen equilibrio y masa para todo lo pesado, pero les quedan direcciones libres y J puede moverse por ellas.",
-   "text": "La cuenta supone que los números de la cuerda son independientes entre sí, y se está revisando. No se ha resuelto el equilibrio con números, ni mirado masas de quarks, protón o fuerzas. No se da ningún valor de la fuerza fuerte."
+   "reason": "Abierto: es el que más cerca está de fijar la relación entre masas y fuerzas, y aun así el número se mueve.",
+   "text": "Con todos los términos de tres y cuatro campos calculados y el resto sorteado, el equilibrio existe. La parte de J que necesitan las fuerzas cambia por la dirección que queda libre. Corregido el 28 de diciembre: su primer punto tenía seis direcciones libres, no dos. Nueve conjuntos parecían aislados por cuenta y en ninguno se ha encontrado solución. No se da ningún valor de la fuerza fuerte."
+  },
+  {
+   "id": "jotros",
+   "parent": "jplano",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "895B777C7EE3 y M5, para fijar J",
+   "cases": "8 y 7 direcciones libres; 6 en el mejor conjunto nuevo del primero",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-10.md",
+    "R9501",
+    "R9507",
+    "agents/opus-5.5-high/reports/relations-9.md",
+    "R9325"
+   ],
+   "reason": "En reserva para esta relación: les quedan demasiadas direcciones libres.",
+   "text": "Corregido el 28 de diciembre: al primero le contábamos cinco. Faltaban igualdades que la simetría oculta impone entre las condiciones de equilibrio. Son cuentas de cargas: su equilibrio no se ha resuelto con números. M5 sigue abierto por lo demás, en su propia ficha."
   },
   {
    "id": "jcaidos",
@@ -20945,9 +21074,9 @@
    "label": "puede tumbar la selección"
   },
   {
-   "a": "jtres",
+   "a": "jotros",
    "b": "xE62FC0",
-   "label": "es uno de los tres"
+   "label": "es uno de los dos"
   },
   {
    "a": "jcaidos",
@@ -20988,6 +21117,26 @@
    "a": "a5veb",
    "b": "m25",
    "label": "lo que la cuerda tendría que cumplir"
+  },
+  {
+   "a": "d4mitadnos",
+   "b": "m22",
+   "label": "el mismo motivo: nada se enciende y nada pesa"
+  },
+  {
+   "a": "fijoluz",
+   "b": "g3freno",
+   "label": "la salida que queda"
+  },
+  {
+   "a": "d8extra",
+   "b": "d8mitad",
+   "label": "otra vía contra las ocho dimensiones"
+  },
+  {
+   "a": "d8extra",
+   "b": "g3conf",
+   "label": "la misma idea: cargas fraccionarias atadas"
   }
  ]
 }

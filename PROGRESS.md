@@ -4,6 +4,77 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (duodécima entrada) · Frente B: la cuerda que se sujeta del todo no puede encender un Higgs, y la fuerza fuerte sigue sin predicción
+
+**La idea.** Ayer buscábamos cuerdas en las que nada se moviera. Hoy sabemos el precio: **si todo está sujeto con media vuelta, ningún Higgs puede encenderse y nada puede pesar.** Esa clase queda cerrada como nuestro universo. La condición buena es más fina: lo que no tiene freno debe subir, y solo puede bajar lo que se frena solo. En lo demás, la relación entre masas y fuerzas sigue sin dar un número, y hemos corregido una cuenta nuestra. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor por informe y sin revisión externa. «A un lazo» es la primera corrección cuántica, con el dilatón, el campo que fija la intensidad de todo, aparte.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| media vuelta | cuatro dimensiones, media vuelta de los tres planos solo por la derecha | ningún Higgs encendido; ningún fermión gana masa | un campo con freno propio: mirados 260 espectros, ninguno |
+| tercio de vuelta | lo mismo con un tercio, Modelo Estándar y tres familias | algo sí se enciende, pero nunca queda justo color y electromagnetismo | una cuerda que lo deje: lista completa de una red, no la hay |
+| masas y fuerzas | las cargas de 1968DD53FF16 | en el mejor punto queda una dirección libre y el número cambia por ella | un punto aislado resuelto: buscado, sin éxito |
+| ocho dimensiones (revisión de Astra) | niveles iguales, hipercarga habitual | con una fuerza oculta que ate cargas, contar familias no la excluye | que esas ecuaciones no tengan solución: la tienen |
+
+**1. La media vuelta como nuestro universo, descartada (R9580 a R9592).**
+
+- **Qué hace falta.** Un Higgs útil tiene que caer un poco y pararse. Para pararse necesita un freno, y el freno lo pone su propia carga.
+- **Por qué aquí no lo hay.** Con media vuelta, cada campo lleva siempre pegado el de carga contraria. Las cargas se cancelan y el freno es cero. Si su masa al cuadrado es negativa, cae sin fin; si es positiva, se queda apagado. *Demostrado en teoría de perturbaciones, y comprobado en 164 456 estados.*
+- **Los fermiones tampoco pesan.** Ninguna pareja de fermiones sin masa puede formar un término de masa. *Parte demostrada, parte comprobada con código.*
+- **Tres familias sí caben.** Una de las 39 cuerdas guardadas en el único punto que las admite tiene el Modelo Estándar, cargas enteras y tres familias netas. Cae: 176 de sus 264 escalares bajan. Y sus quarks no pueden tener masa. *Numérico; el programa de masas es de otro estudio aún sin integrar.*
+- **Qué sigue en pie.** Vale como ejemplo de «todo sujeto en cuatro dimensiones». No cubre giros por la izquierda, mezclas con otros giros ni un equilibrio muy lejano.
+
+**2. Con un tercio de vuelta sí se enciende algo, pero lo que no toca.**
+
+De las 193 cuerdas con tres familias y sin caídas:
+
+| qué se enciende | cuerdas |
+|---|---:|
+| rompe el color | 110 |
+| rompe el electromagnetismo | 74 |
+| solo campos neutros | 7 |
+| nada (M22 y M23) | 2 |
+| **deja justo color y electromagnetismo** | **0** |
+
+- **El tamaño tampoco sale.** El campo mayor de cada cuerda vale entre 0,03 y 2,2 veces la escala de la cuerda. Haría falta 10⁻¹⁵.
+- **Higgs ligero.** De 2818 dobletes, el de masa² más pequeña tiene 0,03 y el típico, 29. El medido pide 10⁻²⁷. Si todo está fijado no queda nada que ajustar: haría falta una cancelación exacta, y no conocemos ninguna. *Argumento físico.*
+- **M22 y M23.** Toda su materia de más se queda sin masa, también la que tenía pareja de carga opuesta. Siguen en reserva.
+
+**Lo que enseña sobre el origen de las cuatro dimensiones.** Un criterio que exija que nada se mueva elige mundos donde nada pesa. Tiene que dejar que algo cargado se encienda y se frene.
+
+**3. Masas y fuerzas: el número no queda fijo (R9500 a R9510).**
+
+S es la suma de los logaritmos de las masas pesadas que necesitan las fuerzas. Si un equilibrio la fijara, saldría la fuerza fuerte.
+
+- **Corregimos una cuenta.** Los mejores puntos tenían 6, 8 y 7 direcciones libres, no 2, 5 y 7. La simetría oculta hace que algunas ecuaciones se repitan.
+- **Hay un punto mejor.** En 1968DD53FF16, un conjunto de 36 campos deja una sola dirección libre. Está resuelto con los términos de tres y cuatro campos calculados y el resto sorteado. **S cambia entre 3,0 y 3,6 a lo largo de ella.** *Numérico.*
+- **Los aislados no aparecen.** Nueve conjuntos lo parecían al contar, y en ninguno hay solución encontrada. No es una demostración.
+- **Hay un segundo obstáculo.** Los coeficientes de 5 a 9 campos no están calculados y mueven S entre 3 y 17 unidades. Ni un punto aislado daría hoy un número.
+- **Decisión.** La vía de los puntos aislados pasa a reserva mientras no se calculen esos coeficientes. **No damos ningún valor.**
+
+**4. Ocho dimensiones con materia de más: revisión de Astra (R9640 a R9644).**
+
+- **Se sostiene, con su hipótesis.** Astra obtuvo que, a nivel dos, el número común de familias debe ser múltiplo de 139, y que tres o más cuestan 178 componentes. Otro programa da lo mismo. Hace falta que no haya cargas fraccionarias atadas por una fuerza oculta.
+- **Sin esa hipótesis cae.** Con una fuerza oculta sencilla cabe **una** familia, y el mínimo baja a 116. Son condiciones necesarias; no hay ninguna cuerda construida.
+- **Astra ya ha respondido (R2434 a R2436).** Dos de esos contenidos pasan también un control modular conjunto. Y si toda la materia ligera de una sola mano fuera neutra bajo la fuerza oculta, el número común sería cero.
+- **En cuatro dimensiones** una familia cabe sola, y cualquier número también: esta vía no da el tres.
+- **El límite −512/3** de la cola en ocho dimensiones se confirma con 14 cifras. *Numérico.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| 2, 5 y 7 direcciones libres (R9331) | 6, 8 y 7 (R9501) |
+| en M22 y M23 las parejas de carga opuesta podrían pesar | ningún fermión puede, sin nada encendido (R9585) |
+| 1968DD53FF16, 895B777C7EE3 y M5, abiertos por igual | solo el primero; los otros dos, en reserva para esta relación |
+
+**Elegidos contra reproducidos.** Media vuelta y tercio de vuelta: elegidos el giro, la red y el filtro de tres familias; reproducido, nada. Relación de masas: elegidos el contenido, la simetría y los 36 campos; reproducido, nada.
+
+**Cómo se sigue.** Sin supersimetría queda una puerta: ver sobre papel si una simetría puede dar masa exactamente cero a un doblete de Higgs mientras todo lo demás sube. En las relaciones, cambiar la pregunta: buscar una combinación de la identidad que no contenga las masas pesadas. En marcha, sin conclusiones aquí: `origin-23`, `nosusy-quarter` y `m25-paper`.
+
+*Registro: 29 resultados (R9500 a R9510, R9580 a R9592 y R9640 a R9644). R9331 queda sustituido por R9501; notas en otros siete. Detalle técnico: secciones 352 a 354 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (undécima entrada) · Frente B: la estabilidad no obliga a tres familias, y aparecen dos cuerdas estables con las fuerzas del Modelo Estándar, sin materia que pese
 
 **La idea.** Esperábamos que una sola exigencia, que la cuerda se sujete sola, diera a la vez las cuatro dimensiones y las tres familias. **No es así: hemos construido un contraejemplo con cuatro familias.** El tres lo ponemos nosotros al elegir el giro. La segunda noticia es buena a medias: hay dos cuerdas sin supersimetría con las fuerzas del Modelo Estándar, tres familias y ningún campo que caiga, pero les faltan masas. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -127,7 +198,7 @@ Es una sola historia en tres pasos.
 
 J es el producto de masas pesadas del que depende α₃. Ya sabemos cuándo quedaría fijo y calculable: el equilibrio tiene que tender a un punto aislado, sin ninguna combinación neutra de campos encendida y con masa para todas las parejas de J.
 
-- **Tres contenidos cumplen la mitad:** 1968DD53FF16, 895B777C7EE3 y M5, contando cargas. Les quedan 2, 5 y 7 direcciones libres en los mejores puntos hallados, suponiendo coeficientes independientes. **No damos ningún valor de α₃.**
+- **Tres contenidos cumplen la mitad:** 1968DD53FF16, 895B777C7EE3 y M5, contando cargas. Les quedan 2, 5 y 7 direcciones libres en los mejores puntos hallados, suponiendo coeficientes independientes. *(Corregido en la duodécima entrada: son 6, 8 y 7.)* **No damos ningún valor de α₃.**
 - **Cuatro equilibrios guardados se descartan:** los de F73D172E8E3C, 0F40EF42D72E, 3F54F075AE7B y 36ABA3070535. Contando a la vez clase y carga, tienen partículas de más sin masa posible.
 
 **Correcciones nuestras.**

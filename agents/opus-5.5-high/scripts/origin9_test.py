@@ -6,7 +6,7 @@ import origin9_mixed as mx
 import origin9_relation as rel
 import sympy as sp
 from origin9_frozen import G_E6, G_E8, cls_of, shifts
-from origin9_gamma import basis, classes, grades, neighbour, pairs_triangles, spectrum, yukawa
+from origin9_gamma import basis, classes, neighbour, pairs_triangles, spectrum, yukawa
 
 
 def test_relation():
@@ -50,8 +50,7 @@ def test_even():
 def test_odd():
     for b, _, nl in orders(6):
         x = np.array(e8.counts(b, nl))
-        if x[1:].any() and x[9]:
-            assert e8.I1 @ x == 0 and e8.I2 @ x == 0
+        assert e8.I1 @ x == 0 and e8.I2 @ x == 0
 
 
 def test_no_weight_one():
@@ -64,4 +63,24 @@ def test_four():
     d = mx.study(*mx.load("D4_closed_a"))
     assert d["closed"] and d["graded"] and d["tachyons"] == 0 and d["net complex"] == 312 and d["t3 / (t1 z^2)"] == 0.25
     assert d["sets of five letters"]["exact flat direction"] == 89
-    assert grades  # imported for interactive use
+
+
+def test_four_without_supersymmetry():
+    b, sig, nl = mx.load("D4_nosusy_closed")
+    s = spectrum(b, sig, nl)
+    assert not len(s["tach"]) and not len(s["ino"]) and len(s["fe"]) == 704
+    c = classes(s["sc"], nl)
+    assert all(pairs_triangles(p) == (0, 0) for p in c.values())
+    assert all(np.abs(p @ np.linalg.lstsq(p, np.ones(len(p)), rcond=None)[0] - 1).max() < 1e-6 for p in c.values())
+    d = np.round(((s["fe"] - s["fe"][0]) ** 2) @ sig).astype(int) % 2
+    left = s["fe"][d == 0][:, :nl]
+    have = {tuple(np.round(x, 4) + 0.0) for x in left}
+    assert not any(tuple(np.round(-x, 4) + 0.0) in have for x in left)
+    z = np.random.default_rng(0).normal(size=nl)
+    assert abs(((left @ z) ** 3).sum() / ((left.sum(0) @ z) * (z @ z)) - 0.25) < 1e-6
+
+
+def test_half_turn():
+    import origin9_half as h
+
+    assert all(h.right_parts().values()) and len(h.right_parts()) == 6

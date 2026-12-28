@@ -1,0 +1,224 @@
+{
+"orders with one common vev": {
+"up": [
+1.0,
+2.0,
+5.0
+],
+"down": [
+0.0,
+0.0,
+2.0
+],
+"lepton": [
+0.0,
+2.0,
+3.0
+],
+"V_cb, V_ub, V_td": [
+0.0,
+0.0,
+1.0
+],
+"V_us": [
+0.0
+]
+},
+"light b": {
+"least gap of the logarithms": -1.7763568394002505e-15,
+"cases with y_b < 0.03 g": {
+"A": 1,
+"B": 0,
+"neither": 0
+},
+"tries": 400
+},
+"empty to the listed degree": [
+"Y 38.0 27.0 94.0",
+"T 34.0 25.0 84.0",
+"T 34.0 38.0 84.0",
+"T 34.0 27.0 97.0",
+"T 91.0 25.0 38.0",
+"T 91.0 27.0 42.1",
+"T 91.0 43.0 26.1",
+"T 116.0 84.0 97.0",
+"T 116.0 85.0 44.0"
+],
+"twins": [
+[
+"T 93.0 21.0",
+"Hd 96.0 22.0"
+],
+[
+"T 107.0 55.0",
+"e 108.1 50.0"
+],
+[
+"Tb 15.0 91.0",
+"Hu 17.0 94.0"
+],
+[
+"Tb 15.0 92.0",
+"Hu 17.0 95.0"
+],
+[
+"Yukawa 25.0 43.0 95.0",
+"coupling of a d pair 93.0 25.0 45.0"
+],
+[
+"Yukawa 25.0 83.0 94.0",
+"coupling of a d pair 93.0 25.0 84.0"
+],
+[
+"Yukawa 25.0 83.0 95.0",
+"coupling of a d pair 93.0 25.0 85.0"
+],
+[
+"Yukawa 38.0 27.0 94.0",
+"coupling of a d pair 91.0 25.0 38.0"
+],
+[
+"Yukawa 38.0 27.0 95.0",
+"Yukawa 25.0 39.0 96.0",
+"Yukawa 64.0 97.0 3.0",
+"coupling of a d pair 93.0 27.0 39.0",
+"coupling of a d pair 92.0 25.0 38.0"
+],
+[
+"Yukawa 38.0 43.0 95.0",
+"coupling of a d pair 93.0 38.0 45.0",
+"coupling of a d pair 93.0 43.0 39.0"
+],
+[
+"Yukawa 38.0 83.0 94.0",
+"coupling of a d pair 93.0 38.0 84.0"
+],
+[
+"Yukawa 38.0 83.0 95.0",
+"coupling of a d pair 93.0 38.0 85.0",
+"coupling of a d pair 93.0 83.0 39.0"
+],
+[
+"Yukawa 64.0 27.0 94.0",
+"coupling of a d pair 91.0 25.0 64.0"
+],
+[
+"Yukawa 64.0 27.0 95.0",
+"coupling of a d pair 92.0 25.0 64.0"
+],
+[
+"Yukawa 64.0 43.0 95.0",
+"coupling of a d pair 93.0 64.0 45.0"
+],
+[
+"Yukawa 64.0 83.0 94.0",
+"coupling of a d pair 93.0 64.0 84.0"
+],
+[
+"Yukawa 64.0 83.0 95.0",
+"coupling of a d pair 93.0 64.0 85.0"
+],
+[
+"Yukawa 25.0 44.0 96.0",
+"coupling of a d pair 93.0 27.0 44.0"
+],
+[
+"Yukawa 25.0 72.0 96.0",
+"coupling of a d pair 93.0 27.0 72.0"
+],
+[
+"Yukawa 25.0 97.0 96.0",
+"coupling of a d pair 93.0 27.0 97.0"
+],
+[
+"Yukawa 64.0 39.0 96.0",
+"coupling of a d pair 92.0 38.0 64.0"
+],
+[
+"Yukawa 45.0 7.1 96.0",
+"coupling of a d pair 92.0 43.0 7.1"
+],
+[
+"Yukawa 45.0 19.0 96.0",
+"coupling of a d pair 92.0 43.0 19.0"
+],
+[
+"Yukawa 45.0 42.1 96.0",
+"coupling of a d pair 92.0 43.0 42.1"
+],
+[
+"Yukawa 45.0 78.0 96.0",
+"coupling of a d pair 92.0 43.0 78.0"
+],
+[
+"Yukawa 45.0 108.1 96.0",
+"coupling of a d pair 92.0 43.0 108.1"
+],
+[
+"Yukawa 84.0 7.1 96.0",
+"coupling of a d pair 91.0 83.0 7.1"
+],
+[
+"Yukawa 84.0 19.0 96.0",
+"coupling of a d pair 91.0 83.0 19.0"
+],
+[
+"Yukawa 84.0 26.1 96.0",
+"coupling of a d pair 91.0 27.0 82.1",
+"coupling of a d pair 91.0 83.0 26.1"
+],
+[
+"Yukawa 84.0 78.0 96.0",
+"coupling of a d pair 91.0 83.0 78.0"
+],
+[
+"Yukawa 84.0 82.1 96.0",
+"coupling of a d pair 91.0 83.0 82.1"
+],
+[
+"Yukawa 84.0 108.1 96.0",
+"coupling of a d pair 91.0 83.0 108.1"
+],
+[
+"Yukawa 85.0 7.1 96.0",
+"coupling of a d pair 92.0 83.0 7.1"
+],
+[
+"Yukawa 85.0 19.0 96.0",
+"coupling of a d pair 92.0 83.0 19.0"
+],
+[
+"Yukawa 85.0 78.0 96.0",
+"coupling of a d pair 92.0 83.0 78.0"
+],
+[
+"Yukawa 85.0 82.1 96.0",
+"coupling of a d pair 92.0 83.0 82.1"
+],
+[
+"Yukawa 85.0 108.1 96.0",
+"coupling of a d pair 92.0 83.0 108.1"
+],
+[
+"coupling of a d pair 34.0 38.0 45.0",
+"coupling of a d pair 34.0 43.0 39.0"
+],
+[
+"coupling of a d pair 34.0 38.0 85.0",
+"coupling of a d pair 34.0 83.0 39.0"
+],
+[
+"coupling of a d pair 107.0 38.0 45.0",
+"coupling of a d pair 107.0 43.0 39.0"
+],
+[
+"coupling of a d pair 107.0 38.0 85.0",
+"coupling of a d pair 107.0 83.0 39.0"
+],
+[
+"coupling of a d pair 91.0 27.0 42.1",
+"coupling of a d pair 91.0 43.0 26.1"
+]
+],
+"equal charges but different products": 5
+}

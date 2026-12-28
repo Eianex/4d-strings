@@ -7,7 +7,7 @@ the dual of an assignment, linear in l once the potentials are variables.
   lower bound on a size   ONE product above it: a choice.  Here the largest one at the current l (the feasible set of the programme is inside the true one, so the violation never grows); m15_flavour_milp.py leaves it to whole numbers
 Demands (names in ALL):
   D       D = 0 of the 22 charges with the anomalous term, linearised in a trust region, and the off-diagonal hidden generator
-  F       in each of the 28 equations the two largest products, neither a multiple of the other, within a factor SLACK
+  F       in each of the 28 equations the two largest products, neither a multiple of the other, within a factor SLACK; or every product below 1e-10 = m_S / M_s
   forces  one loop, |miss| <= 0.5 in each 1/alpha, x near that of the sizes, m_S free in MSR (1e5 to 6e8 GeV: the Higgs mass with tan beta between 1.5 and 3); every heavy pair above 3 m_S
   proton  the three channels of the d pairs below the limits, with the light states of each family, and p -> nu K by the extra Q pair at m_S
   up, down, lepton   the three Yukawas of each, at the string scale, tan beta about 1.6, within a factor TOL
@@ -39,6 +39,7 @@ FIT = ("D", "F", "forces", "proton", "up2", "down2", "cb", "nu", "order")     # 
 ALL = ("D", "F", "forces", "proton", "up", "down", "lepton", "ckm", "nu", "order")
 AMP = {k: float(np.sqrt(6.582e-25 / (v * 3.156e7) / (0.938 / 32 / np.pi)) / 0.1) for k, v in mw.LIMIT.items()}      # GeV^-2
 NO = -1e4
+TINY = float(np.log(1e-10))                                                    # F in string units that superpartners near 1e8 GeV allow: m_S / M_s
 SETS = mw.Matter.SETS
 
 
@@ -170,7 +171,7 @@ def assignment(w, heavy_r, heavy_c, k):
 class Program:
     """The programme at the point L; EVAL: the true value of every quantity there."""
 
-    def __init__(self, d, l, names=ALL, radius=1.0, tol=3.0, slack=3.0, roof=ROOF, dress=0.5, msr=(1e5, 6e8), low=-20.0, extra=None, free=False, force=None):
+    def __init__(self, d, l, names=ALL, radius=1.0, tol=3.0, slack=3.0, roof=ROOF, dress=0.5, msr=(1e5, 6e8), low=-26.0, extra=None, free=False, force=None):
         self.d, self.l, self.names, self.p, self.tol, self.slack = d, np.asarray(l, float), set(names), LP(), np.log(tol), np.log(slack)
         self.kw = {"radius": radius, "roof": roof, "dress": dress, "msr": msr, "low": low}
         p, n = self.p, d.n
@@ -199,7 +200,7 @@ class Program:
                 self.memo[tag] = None
             else:
                 v = e @ self.l + c
-                k = v + self.radius * e.sum(1) >= (v - self.radius * e.sum(1)).max()        # the others cannot be the largest inside the trust region
+                k = v + self.radius * e.sum(1) >= min((v - self.radius * e.sum(1)).max(), TINY if tag[0] == "F" else 99.0)        # the others cannot be the largest inside the trust region
                 x = self.p.new(lo=-600.0)
                 self.p.monomials(e[k], c[k], x)
                 self.memo[tag] = x
@@ -504,6 +505,12 @@ class Program:
             for i, j in ((0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2)):
                 self.le(({ms: 1.0, self.up(mass("Hu", i, j)): 1.0, self.D["Hu"][0]: -1.0}, 0.0), -floor, "forces", 0.2)
             self.le(plus((le_[2], 1), (ONE(le_[1]), -1), (ONE(ms), 1)), -floor, "forces", 0.2)
+        for br, i, j, k in (("A", 0, 1, 3), ("B", 1, 0, 0)):                     # the two ways to a light b (m15_flavour_milp.py)
+            if br in on:
+                self.le(plus((ONE(self.up(mass("Hd", i, 0))), 1), (self.mono(mass("Hd", j, 0)), -1)), np.log(0.03), br)
+                for o in range(4):
+                    if o != k:
+                        self.le(plus((ONE(self.up(mass("d71", o, 0))), 1), (self.mono(mass("d71", k, 0)), -1)), np.log(0.03), br)
         if "nu" in on:
             self.neutrinos(hu, hu_val, hu_low, Nu, nu_val, sec, P, share)
         if "F" in on:
@@ -515,6 +522,10 @@ class Program:
                 o = np.argsort(-v)[:2]
                 out["F: worst gap"][t[1]] = float(v[o[0]] - v[o[1]])
                 r = self.radius * e.sum(1)
+                if t[1] not in self.force and v[o[0]] < TINY + 5:              # an equation whose largest term is below m_S M_s needs no partner
+                    p.le([(x, 1.0)], TINY, "F", 0.5)
+                    out["F: worst gap"][t[1]] = 0.0
+                    continue
                 keep = np.flatnonzero(v + r >= np.sort(v - r)[-2] - self.slack - 3) if self.free else []
                 if len(keep) > 2:                                              # which two products lead is left to whole numbers
                     h, zs = p.new(lo=0.0, cost=0.5), []

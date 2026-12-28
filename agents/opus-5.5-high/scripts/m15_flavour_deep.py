@@ -60,6 +60,8 @@ class Deep:
         d, f, new = self.d, [self.at(x) for x in d.fields[tag]], []
         e = d.e[tag]
         top = float((e @ l + d.c[tag]).max()) if len(e) else -60.0
+        if tag[0] == "F" and top < mf.TINY + 1:
+            top, near = mf.TINY, 0.0
         bad = self.out.setdefault(tag, [])
         for _ in range(12):
             x = self.bare(f, l, [*bad, *new])

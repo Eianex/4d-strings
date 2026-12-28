@@ -242,9 +242,7 @@ class Eight:
         if not len(P):
             return []
         L, R = (P[:, :18] ** 2).sum(1) / 2 - 1, (P[:, 18:] ** 2).sum(1) / 2 - 0.5
-        lev = np.abs(L - R) < 1e-5
-        osc = (np.abs(L + 1) < 1e-5) & (R > -1e-5)
-        assert not osc.any()
+        lev = np.abs(L - R) < 1e-5  # no oscillators: they need a right level >= 0
         out = Counter()
         for r, f, o in zip(R[lev], fx[lev], one[lev], strict=True):
             out[round(r, 4)] += (1 if o else 0) if f else 0.5

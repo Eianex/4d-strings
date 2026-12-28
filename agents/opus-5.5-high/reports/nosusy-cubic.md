@@ -1,5 +1,7 @@
 # Sin supersimetría los acoplos cúbicos no son obligatorios, y solo un giro los prohíbe por sí mismo
 
+> **Nota (integración 37, 28 de diciembre de 2026).** Registrado como R9060 a R9071. Repetida la prueba dirigida: pasa, 6 de 6. R6103 y R6062 llevan ahora el matiz de la sección 2. El 2532 se registra como «no es un vacío»; el modelo queda apartado, porque el final de su caída no se conoce (R6106).
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9060 a R9079, solo propuestas. Continúa [origin-11.md](origin-11.md) y [cubics-2532.md](cubics-2532.md). Un autor, sin revisar.
 
 **Palabras.** Un *cúbico* es un término φ₁φ₂φ₃ en la energía de tres escalares sin masa. Es impar, así que siempre hay una dirección en la que la energía baja: el punto no es un vacío. *Nivel árbol* es el orden más bajo; *un lazo*, la primera corrección cuántica. Un *gravitino* es la partícula que acompaña a la supersimetría. h es el elemento que la rompe: signo menos a los fermiones y un desplazamiento en las cargas. Un *sector* es una clase de cuerdas cerradas salvo un giro. M_s es la escala de cuerda.

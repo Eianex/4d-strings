@@ -1,5 +1,7 @@
 # El 2532 no tiene cúbicos, pero cae por un término cuártico
 
+> **Nota (integración 37, 28 de diciembre de 2026).** Matiz a R6103: «en ningún punto de la región» debe leerse «en ningún punto donde no haya un escalar de h o θ²h sin masa». En el 610 y el 607 uno de cada seis podría ser ligero en lugares delgados del interior (R9062); en el 2532 no se ha mirado.
+
 Tarea `cubics-2532`, opus-5.5-high (Opus 5.6), 22 de diciembre de 2026.
 
 > **Corrección del 23 de diciembre.** Los valores de λ de la primera versión estaban mal: un signo en el canal A·B dejaba fuera un intercambio entero. En el punto con 202 fermiones λ(23, 227) es −19,48, no −10,93. La tabla de la sección 3 lleva ya los valores corregidos, y el criterio λ < −1 se queda corto. Los cúbicos no cambian. Detalle y comprobaciones: [`endpoint-2532.md`](endpoint-2532.md).

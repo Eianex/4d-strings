@@ -1,5 +1,7 @@
 # Una relación entre μ, masas y fuerzas: qué es exacto, qué hace falta añadir y qué la rompe
 
+> **Nota (integración 37, 28 de diciembre de 2026).** Registrado como R9020 a R9032. Repetida la prueba dirigida: pasa. (1) **Corrección de alcance (R9026, R9027).** Los «cinco primeros ceros» de M15 de la sección 5 son los puntos A a E de `relations-4`. Son ceros de una W cortada y con coeficientes sorteados, y no cumplen F = 0 con los calculados (R8804). Sirven de ejemplo de la cuenta, no de vacíos. El contraejemplo que no depende de ellos es el de la sección 6 (R9029), que es de teoría de campos. (2) **«3 divide a n»: qué es prueba y qué es barrido.** Para QQQL y ūūd̄ē la equivalencia está demostrada en los dos sentidos y para cualquier n: [QQQL] = t pide (n + 2 + l)t = 0, y [ūūd̄ē] = t pide (2n + 2 + l)t = 0 (R9025). Que un caso peligroso se complete con todas las cargas lo da el barrido; con una pareja d basta Z₃, cuyas condiciones solo dependen de n módulo 3. Los demás operadores (ūd̄d̄, QdL, LLe, LH_u, el mediador d y los de dimensión 6) son **solo barrido**: Z₃, Z₆, Z₉, Z₁₈ y Z₂₇, de 1 a 6 familias (R9024, *numerical*). (3) En la tabla del principio, «sin elegir nada más» quiere decir dentro de esas hipótesis; el orden 3 de t está impuesto.
+
 Tarea `relations-6`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9020 a R9032; solo propuestas. Continúa [relations-5.md](relations-5.md), [relations-3.md](relations-3.md) y [relations.md](relations.md).
 
 | impuesto | deducido | contraejemplo que lo tumbaría, y si lo he buscado |

@@ -1,5 +1,7 @@
 # ORIGIN 12: el intercambio de planos no une familias y tamaños, pero sí decide qué planos pueden abrirse
 
+> **Nota (integración 37, 28 de diciembre de 2026).** Registrado como R9000 a R9010. Repetida la prueba dirigida: pasa. R9000 amplía R8984 a los giros que intercambian planos. R9004 hereda el límite de R8963: que un rayo acabe de verdad en la cuerda del final es un argumento físico, no una prueba.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9000 a R9010, solo propuestas. Continúa [origin-11.md](origin-11.md). Un autor, sin revisar. Teoría de perturbaciones, sin energía de vacío.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

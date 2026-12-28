@@ -1,5 +1,7 @@
 # M15: los catorce productos dominantes de grado 7 y 8 están calculados, y el cero controlado aguanta
 
+> **Nota (integración 37, 28 de diciembre de 2026).** Registrado como R8940 a R8950. Repetida la prueba con los ficheros guardados: pasa. **De dónde sale cada cero exacto.** (1) 90.1·12·40·41·56.1·59.1·80·100 (R8942): de la regla de coeficientes, con restos 0 módulo 7, 13 y 19, **y** de integrales directas independientes, −0,003(2). (2) Los dos de `m15-flavour` (R8949): **ni de la regla ni de una integral**. En 8 de 10 y en 4 de 6 repartos no hay ningún término permitido; en los otros se cancelan en cada punto (10⁻¹⁵ en el primero, repetido al integrar). (3) 32.0·24·68·69·118 (R8948): cancelación punto por punto, sin regla ni integral. R8947 y R8949 entran como *numerical*, no *symbolic*: los repartos los lista un programa.
+
 Tarea `m15-degree78`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R8940 a R8950, sin revisar. Continúa [m15-exact.md](m15-exact.md). M15 = 3D9BBDB6B447.
 
 **No es un vacío de la cuerda.** Sigue siendo un cero de una W con 166 productos dominantes sorteados, de grado 9 a 18. Dilatón, tamaños internos y ruptura de la supersimetría están puestos a mano.

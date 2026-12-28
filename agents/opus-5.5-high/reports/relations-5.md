@@ -1,5 +1,7 @@
 # Sin supercompañeras: las mismas cargas ordenan masas y fuerzas, y con un solo signo no salen
 
+> **Nota (integración 37, 28 de diciembre de 2026).** La continuación con supercompañeras está hecha: R9020 a R9032, [relations-6.md](relations-6.md).
+
 > **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8920 a R8930; R8930 entra como *heuristic*. Los dos números del punto 1 están recalculados: las fuerzas piden +117,5 y las masas dan −0,99 (dos lazos, 1/α de cuerda 16). **Corrección de alcance (R8921): la prohibición con un solo signo vale para una simetría U(1).** En Z_N la identidad solo vale módulo N, y un solo signo puede bastar. Lo muestra una solución guardada aquí mismo: Z₈ con 3Q + L + O, cargas extra 3, 3, 3, 1, 4 y leptones 1, 2, 3, todas del mismo signo, con K = 24 y N_e − N_d = 0, iguales módulo 8. Por eso la frase «usa los dos signos, como exige la sección 1» del caso Z₁₂ describe esa solución, pero no es una exigencia. Las soluciones conjuntas encontradas son todas de Z_N; con U(1) y dos signos no se ha buscado ninguna.
 
 Tarea `relations-5`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R8920 a R8930; solo propuestas. Continúa [no-partners.md](no-partners.md), `orders-2532.md` (rama `opus-5.5-high/orders-2532`) y [relations-2.md](relations-2.md).

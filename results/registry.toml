@@ -39599,3 +39599,76 @@ date = "2026-12-28"
 depends_on = ["R8842", "R8849", "R8850", "R8854"]
 assumptions = ["compare R8660 to R8671 with superpartners", "a known idea; no claim of novelty", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/no-partners.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R2405"
+title = "In the factorised order6 family geometry the two order-three rotations and protective half turn leave three independent areas and three antisymmetric backgrounds"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Untwisted geometric sector with fixed discrete gauge data. No claim of flatness after turning on vevs or a quantum potential."]
+evidence = ["tests/test_astra_family_duality.py::test_invariant_background", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2406"
+title = "An elliptic Kahler duality moves the triangular family labels. Exact momentum-winding exchange and connected light quark mixing require at least two additional Q pairs for an initial invariant triplet."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2405"]
+assumptions = ["Factorised plane without Wilson line, standard action on the Weyl labels, unitary symmetry of both left mass squares, nondegenerate masses, exactly three light doublets with connected mixing. Necessary only."]
+evidence = ["tests/test_astra_family_duality.py::test_exchange_preserves_paired_lattice", "tests/test_astra_family_duality.py::test_all_label_actions_and_lifts", "tests/test_astra_family_duality.py::test_minimal_extra_doublets", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2407"
+title = "In the ten original order6 rows only the two 314 siblings have enough extra Q pairs, and both stored supports obstruct the geometric square of exchange with diagonal gauge compensation"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2406"]
+assumptions = ["Integer certificates on the extracted order6_live snapshot c007e18c. Standard first-plane parity on spectator fields up to a diagonal gauge character. Does not exclude alternative supports, lifts, broken symmetry or new spectra."]
+evidence = ["tests/test_astra_dual_support.py::test_initial_pairs", "tests/test_astra_dual_support.py::test_spectator_parity", "tests/test_astra_dual_support.py::test_minimal_pair_witnesses", "agents/astra/scripts/dual_support.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2408"
+title = "Unique minimal deletions for the relaxed parity test in each 314 support retain charge balance. The first forces opposite extra doublet signs."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2407"]
+assumptions = ["Pinned integer spectrum, first-plane geometric half turn and diagonal compensation, deletion only. Doublet conclusion uses R2406. No full vacuum claimed."]
+evidence = ["tests/test_astra_parity_balance.py::test_minimal_cuts", "tests/test_astra_parity_balance.py::test_doublet_sign", "agents/astra/scripts/parity_balance.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2409"
+title = "On the second minimal cut the parity indices leave at least two extra d pairs and seven extra e pairs without invariant vacuum superpotential masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["First-plane two plus one splitting on the extracted spectrum, odd W, exact compensated parity. Other mass sources and other supports open."]
+evidence = ["tests/test_astra_parity_balance.py::test_signed_indices", "tests/test_astra_parity_balance.py::test_light_doublet_compatibility", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2410"
+title = "All hidden four-cycles on subsets of the two original 314 supports preserve a central charge leaving at least four and eight extra charged singlet pairs without invariant bilinear masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["Pinned spectra c007e18c before electroweak breaking. Geometry preserves gauge weights, hidden four-cycle with diagonal phases and optional hidden A1 reflection. No new weights or condensates."]
+evidence = ["tests/test_astra_hidden_cycle.py::test_cycle_support", "tests/test_astra_hidden_cycle.py::test_center_index", "notes/astra-family-duality.md"]
+

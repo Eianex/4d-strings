@@ -2,7 +2,7 @@
 r"""Estimated one-loop slope along flat directions for every tachyon-free string of nosusy_z3_class  (task nosusy-z3).
 
 The D part of the mass, q.T with one T for all scalars, cancels on every D-flat direction, so the slope is the mean of the smooth parts, estimated as A S + B from the count S of
-nosusy_z3_count.  For each model: S of every multiplet, and the smallest mean of S over sets of multiplets whose U(1) charges can cancel (linear program).  The condition is relaxed:
+nosusy_z3_count.  For each different spectrum: S of every multiplet, and the smallest mean of S over sets of multiplets whose U(1) charges can cancel (linear program).  The condition is relaxed:
 non-abelian D-terms and F-terms are ignored, so a positive minimum is safe and a negative one is only a warning.
 Run: python FILE ALL.json OUT.json
 """
@@ -56,16 +56,22 @@ def slope(q, S, roots):
 
 
 if __name__ == "__main__":
-    out = []
+    out, seen = [], {}
     for i, m in enumerate(json.loads(open(sys.argv[1]).read())):
         if m["tachyons"] or not m["scalars"]:
             continue
+        k = json.dumps([m["algebra"], m["n"], m["scalars"], m["fermions"], round(m["T2"], 2), sorted(sorted(map(abs, v.values())) for v in m["single"].values()),
+                        sorted(sorted(abs(t) for r in v for t in r) for v in m["pair"].values())])
+        if k in seen:                                                  # same algebra, numbers and net content: counted, not repeated
+            out[seen[k]]["times"] += 1
+            continue
+        seen[k] = len(out)
         st = Model("E", m["v"], m["delta"]).massless()
         a, q, R = multiplets(st)
         S = sums(st, q, R)
         lo, x = slope(q, S, st["roots"])
-        out.append({"i": i, "n": m["n"], "S min": round(float(S.min()), 1), "S max": round(float(S.max()), 1), "slope": lo and round(lo, 1), "multiplets": len(S), "algebra": m["algebra"]})
-        if i % 100 == 0:
+        out.append({"i": i, "n": m["n"], "S min": round(float(S.min()), 1), "S max": round(float(S.max()), 1), "slope": lo and round(lo, 1), "multiplets": len(S), "algebra": m["algebra"], "times": 1})
+        if len(out) % 25 == 0:
             print(i, out[-1], flush=True)
             with open(sys.argv[2], "w") as f:
                 json.dump(out, f)

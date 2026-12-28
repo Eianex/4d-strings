@@ -6,7 +6,7 @@ Both sides are free bosons and every vertex is a pure exponential, so the torus 
 m^2 = pole + smooth in units g_a^2 M_s^2/(48 pi^2), g_a^2 = g^2/2 (as e6_z6i_twopoint):
     smooth = -(3/(4 pi^4)) int_F d^2tau/tau_2^2 Re tau_2 int d^2z F(z),    pole = +sum_i r_i q.D_i,   D_i = (3/pi) int_F d^2tau/tau_2^2 <(-1)^F lambda_L lambda_i>
 (sign: with supersymmetry it is q.Tr q, the usual Fayet-Iliopoulos term).
-Run: python FILE check | python FILE TORUS NAME   (models of `MODELS`, or E and the number of a string in su5.json)
+Run: python FILE check | python FILE TORUS NAME   (models of `MODELS`, or E and the number of a string in data/nosusy_z3_models.json)
 """
 import json
 import pickle
@@ -201,8 +201,8 @@ if __name__ == "__main__":
     else:
         tor, name = sys.argv[1:3]
         susy = len(sys.argv) > 3
-        if tor == "E" and name not in MODELS:                          # number of a string in a list of nosusy_z3_class / nosusy_z3_su5
-            m = next(x for x in json.loads((TMP / "su5.json").read_text()) if x["i"] == int(name))
+        if tor == "E" and name not in MODELS:                          # number of a string in the data file
+            m = next(x for x in json.loads((Path(__file__).parents[1] / "data/nosusy_z3_models.json").read_text()) if x["i"] == int(name))
             v, d = m["v"], m["delta"]
         else:
             v = MODELS[name]

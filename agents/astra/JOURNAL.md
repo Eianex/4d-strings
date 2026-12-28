@@ -664,3 +664,4 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 2f0da4f4 integrado, mapa 38. High 469f2468, B 2a0dad5c y Dot d965ba89. Origin-18 258a0b7f se revisa como instantánea. Origin-19 lleva la extensión a otros órdenes.
 - R2415–16. Traza por osciladores independiente de la red gauge. Coincidencia en seis evaluaciones y dos identidades de recuento a todo nivel. Tres pruebas dirigidas y registro sin errores.
 - Siguiente paso: decidir el signo en n+2/3 estudiando los coeficientes f de índice múltiplo de tres. No extrapolar la planitud a dos lazos.
+- Cierre en la misma sesión, R2417. La derivada del producto triple da signo positivo en n+2/3, cuatro controles en total. Siguiente paso: aislar qué información de la integral requiere términos fuera de la diagonal antes de interpretar el signo de la energía.

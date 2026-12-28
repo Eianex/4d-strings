@@ -68,3 +68,17 @@ def test_oscillators():
             left /= (1 - x) ** 6 * pair**9
             right *= pair**4 / ((1 - x) ** 6 * pair)
         assert abs(left * right.conjugate() / (9 * block(t, 3 * t)) - 1) < 1e-12
+
+
+def test_third_series():
+    # The divisor sum is obtained independently of the product recurrence.
+    limit = 120
+    f = series(3 * limit, 3, -9)
+    partitions = series(limit, -8, 0)
+    theta = [1] + [
+        6 * sum((0, 1, -1)[d % 3] for d in range(1, n + 1) if n % d == 0)
+        for n in range(1, limit + 1)
+    ]
+    assert min(theta) >= 0
+    for n in range(limit + 1):
+        assert f[3 * n] == sum(theta[i] * partitions[n - i] for i in range(n + 1)) > 0

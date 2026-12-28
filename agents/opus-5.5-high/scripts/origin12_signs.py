@@ -26,6 +26,21 @@ def stored():
     return Counter(key(lat.euclid(np.array(f["charge"]) / 432), f["r"]) for f in even), len(d) - len(even)
 
 
+def root_signs(roots, S):
+    """(roots of the parent fixed by the exchange, sign of sigma on each): + if and only if the root is a gauge boson of M1."""
+    import a2cubed_lattices as al
+
+    m = next(m for m in json.loads((DATA / "a2cubed_wide.json").read_text())["models"] if m["key"] == NAME)
+    lat = list(al.cases().values())[int(m["case"])]
+    d = json.loads((DATA / f"a2cubed_{NAME}_fields.json").read_text())["roots"]
+    have = {key(lat.euclid(np.array(x) / 432), ()) for x in d}
+    fix = [x for x in roots if np.abs(x @ S[:22, :22] - x).max() < 1e-5]
+    moved = {key((x + x @ S[:22, :22]) / 2, ()) for x in roots if np.abs(x @ S[:22, :22] - x).max() > 1e-5}
+    on = [key(x, ()) in have for x in fix]
+    assert len(have) == sum(on) + len(moved), (len(have), sum(on), len(moved))  # the even gauge bosons of M1, all of them
+    return np.array(fix), on
+
+
 def compare(P, R, lab, image, S, want, sign, swap):
     """Fields of the parent grouped by (projected charge, H-momentum) against the stored numbers."""
     Q = sign * (P + P @ S[:22, :22]) / 2

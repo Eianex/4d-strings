@@ -81,7 +81,7 @@ def main(terms, point, draws):
         out[k] = np.atleast_1d(t["proton: amplitude / limit"][k]), np.exp(np.median([np.log(r["proton: amplitude / limit"][k]) for r in rows], keepdims=True))
     out["neutrinos, eV"] = np.atleast_1d(t["neutrino, eV"]), med("neutrinos, eV")
     for k, (a, b) in out.items():
-        print(f"{k:22s} sizes", ["%.1e" % x for x in a], " drawn, median", ["%.1e" % x for x in b])
+        print(f"{k:22s} sizes", [f"{x:.1e}" for x in a], " drawn, median", [f"{x:.1e}" for x in b])
     print(rows[0]["heavy pairs, log"])
     return out
 

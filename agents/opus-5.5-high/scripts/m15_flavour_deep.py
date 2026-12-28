@@ -3,7 +3,7 @@ r"""Products of ANY degree at one point of m15_flavour.py: is some product that 
 
 Whole numbers: largest product at the sizes l among all that the charges, sectors and right-moving momenta allow (up to 40 of each vev).  The half turn and the hidden invariants are checked afterwards; a product that they forbid
 is excluded with its multiples and the search goes on.
-Run: python FILE LABELS.pkl TERMS.pkl POINT.pkl OUT.pkl NAMES|fit|all ROUNDS
+Run: python FILE LABELS.pkl TERMS.pkl POINT.pkl OUT.pkl NAMES|fit|all ROUNDS [TABLES.pkl|'' F,mass,..]
 """
 
 import pickle
@@ -49,7 +49,7 @@ class Deep:
             hi.append(np.r_[np.array(cut)[ix] + most, np.inf])
         c = -np.minimum(l + mf.GD, -1e-3)
         s = milp(np.r_[c, np.zeros(k + nb * n)], constraints=LinearConstraint(sp.vstack(rows), np.concatenate(lo), np.concatenate(hi)), integrality=np.ones(w + nb * n),
-                 bounds=Bounds(np.r_[np.zeros(n), np.full(k, -1e4), np.zeros(nb * n)], np.r_[np.full(n, most), np.full(k, 1e4), np.ones(nb * n)]), options={"time_limit": 20})
+                 bounds=Bounds(np.r_[np.zeros(n), np.full(k, -1e4), np.zeros(nb * n)], np.r_[np.full(n, most), np.full(k, 1e4), np.ones(nb * n)]), options={"time_limit": 4})
         if s.x is None:
             self.stop += s.status != 2
             return None
@@ -87,15 +87,17 @@ class Deep:
                 if new:
                     self.d.add(tag, np.array(new, float))
                     k[tag[0]] = k.get(tag[0], 0) + len(new)
+                    print(tag, [" ".join(self.d.names[i] for i in np.repeat(np.arange(self.n), x)) for x in new][:3], round(float(max(x @ l for x in new)), 1), f"{time.time() - t0:.0f} s", flush=True)
         print("added", k, "stopped", self.stop, f"{time.time() - t0:.0f} s", flush=True)
         return k
 
 
-def main(labels, terms, point, out, names, rounds, tables=""):
+def main(labels, terms, point, out, names, rounds, tables="", only=""):
     d, l = mf.Data(terms), pickle.load(open(point, "rb"))[1]
     names = {"all": mf.ALL, "fit": mf.FIT}.get(names) or names.split(",")
     D = Deep(labels, d)
     kinds = ("F", "mass", "Y", "T", "LNH", "LLHH", "NN") if "nu" in names else ("F", "mass", "Y", "T")
+    kinds = tuple(only.split(",")) if only else kinds
     for _ in range(int(rounds)):
         new = D.every(l, kinds=kinds)
         b = mf.descend(d, l, names, steps=1, radius=0.01)

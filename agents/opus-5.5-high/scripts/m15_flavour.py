@@ -807,9 +807,9 @@ def stored(d):
     return out
 
 
-def main(terms, out, starts, seed, names=",".join(ALL)):
+def main(terms, out, starts, seed, names="all"):
     d, t0, res = Data(terms), time.time(), []
-    names = names.split(",")
+    names = list(ALL) if names == "all" else names.split(",")
     rng = np.random.default_rng(int(seed))
     first = [(k, v[0]) for k, v in stored(d).items()]
     for s in range(int(starts)):

@@ -1,6 +1,90 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre): la fuerza oculta no puede quedarse sin materia ligera, y una pista nuestra se cae
+## Lo último (28 de diciembre, segunda entrada): protón y fuerzas a la vez en M15, en un punto hecho a medida
+
+**En una frase.** Por primera vez un equilibrio completo de uno de nuestros modelos deja vivir al protón y junta las tres fuerzas en el mismo punto, pero se lo pedimos al buscarlo, muchos de sus números son sorteados y la suma que lo define no se apaga: es un punto hecho a medida, no una predicción.
+
+### 1. Qué hay que juntar
+
+M15 es el modelo que más piezas reúne. Trae, además de las partículas conocidas, **parejas de más**: partículas pesadas que nadie ha visto. Dos cosas dependen de cuánto pesan.
+
+- **Las tres fuerzas.** Queremos que la del color, la débil y la electromagnética tengan la misma intensidad a la energía de la cuerda. Medimos el fallo en 1/α, la inversa de la intensidad, y aceptamos hasta 0,5.
+- **El protón.** Algunas parejas pesadas, las de tipo d, hacen de puente para que un protón se desintegre. Los experimentos dicen que vive más de 5,9·10³³ años en su vía más peligrosa.
+
+**Tiran en sentidos contrarios:** las fuerzas quieren parejas d ligeras y el protón las quiere pesadas.
+
+### 2. Una cuenta con el protón
+
+El puente es más débil cuanto más pesa la partícula que lo hace. Su fuerza es
+
+**A = (producto de dos acoplos) / M²**
+
+M es la masa de la partícula puente, en GeV. Los acoplos dicen con cuánta intensidad se une a los quarks y leptones. El límite de 5,9·10³³ años equivale a que A no pase de unos **2·10⁻³¹** (en 1/GeV²).
+
+- Si M = 10¹⁵ GeV, M² = 10³⁰. El producto de acoplos puede llegar a 2·10⁻³¹ × 10³⁰ = **0,2**.
+- Si M = 10¹⁴ GeV, M² = 10²⁸. Solo puede llegar a 2·10⁻³¹ × 10²⁸ = **0,002**.
+
+Diez veces menos masa, cien veces menos acoplo permitido. Y como la vida depende de 1/A², con los mismos acoplos una partícula diez veces más ligera acorta la vida del protón 10⁴ veces.
+
+En M15 algunos de esos acoplos son grandes, así que las parejas d que hacen de puente tienen que ser muy pesadas. Y entonces cuesta más juntar las fuerzas.
+
+### 3. Qué ha salido
+
+Hemos buscado equilibrios que cumplan sus 28 ecuaciones **y además** las dos condiciones. Hay dos. Los llamamos B y D:
+
+- las fuerzas fallan solo por **0,30**;
+- el protón queda **justo en el límite**, sin margen;
+- las supercompañeras pesan unos 8·10⁷ GeV en B y 3·10⁸ en D. Esa masa la dejamos libre. En B, con 10⁴ GeV el fallo sube a 4,0.
+
+*Es un cálculo con ordenador, de un solo autor.*
+
+### 4. Por qué no hay que celebrarlo todavía
+
+**La suma no se apaga.** Las ecuaciones de un equilibrio son sumas de términos con cada vez más campos. Para fiarse de cortarlas, los últimos tendrían que pesar poco, como en 1 + 0,1 + 0,01. En B, el reparto medio es este:
+
+| campos en el término | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| peso en la ecuación | 11 % | 3 % | 6 % | 13 % | 16 % | 28 % | 22 % |
+
+Los dos últimos suman 28 + 22 = **50 %**. Si añadimos los de diez campos, el equilibrio se mueve, las fuerzas vuelven a fallar y hay que buscar otra vez. Así salió D.
+
+**Los números son en parte de mentira.** Los de tres y cuatro campos son los verdaderos de la cuerda. Los demás están sorteados. No es todavía un equilibrio de la cuerda, sino uno de la forma que permiten sus cargas.
+
+**El resto no se parece a nuestro mundo.** En B:
+
+- el quark bottom se acopla al Higgs unas cuatro veces más que el top, cuando debería hacerlo mucho menos;
+- el segundo quark de tipo up, el charm, pesa unas 40 veces de más;
+- los neutrinos salen casi mil veces ligeros;
+- la masa del Higgs, con esas supercompañeras, también pide un bottom ligero.
+
+**Entonces, ¿qué hemos aprendido?** Que en este modelo salvar al protón y juntar las fuerzas no son cosas incompatibles, al menos en la versión recortada. Falta repetirlo con los números verdaderos y con una suma que se apague.
+
+### 5. ¿Y si no hubiera supercompañeras?
+
+Nadie las ha visto. Así que hemos hecho la misma cuenta sin ellas, y el problema cambia de forma.
+
+**El protón respira.** Las parejas de más que son fermiones (como los quarks) no pueden hacer de puente. Solo puede hacerlo un tipo de escalar, una partícula sin espín. Le basta con pesar 1,7·10¹⁵ GeV, y nada lo obliga a ser ligero. *Es una estimación.*
+
+**Las fuerzas se complican.** La desviación que hay que corregir sube de 38 unidades a 78, y cada pareja empuja 2/3 de lo que empujaba.
+
+**El lazo entre las dos cosas se deshace.** Ya no hay que elegir entre protón y fuerzas.
+
+**Por qué falla el modelo 610.** Cada tipo de pareja empuja las fuerzas con un número entero, que puede ser positivo o negativo. Una de las dos sumas que importan es así:
+
+- Q empuja +1, u empuja 0 y e empuja −1: el grupo completo da 1 + 0 − 1 = **0**;
+- d empuja +1 y L empuja −1: el grupo da 1 − 1 = **0**.
+
+La otra suma también da cero. Las parejas del 610, en la zona donde no es inestable, vienen justo en grupos completos. **Si las de un mismo grupo pesan parecido, es como si no estuvieran**, y las fuerzas fallan por 8,6. El modelo 2532 no tiene ese problema y puede juntarlas, pero eligiendo las masas a mano. Eso no es una predicción, y le queda además una inestabilidad sin resolver.
+
+**El precio.** Sin supercompañeras, que el Higgs sea tan ligero es una casualidad de una parte en 10³¹. Y no conocemos ningún modelo nuestro de este tipo que se quede quieto.
+
+### 6. Qué sigue
+
+Poner en M15 los números verdaderos de cinco y seis campos y repetir la búsqueda, pidiendo a la vez un bottom ligero y una suma que se apague. En el 2532, contar con enteros si sus reglas permiten la masa que hace falta. **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Las fuerzas con parejas de fermiones y sin todas las supercompañeras: arXiv:hep-ph/0406088. Qué cambia con otra normalización de la carga eléctrica: arXiv:hep-ph/0503226. El límite más fuerte sobre otra vía del protón, 2,4·10³⁴ años: arXiv:2010.16098.
+
+## 28 de diciembre (primera entrada): la fuerza oculta no puede quedarse sin materia ligera, y una pista nuestra se cae
 
 **En una frase.** La vez pasada contamos que una fuerza oculta podría explicar por qué las supercompañeras pesan mil millones de veces lo que un protón; hemos hecho la cuenta completa y no puede, por una regla de restos al dividir entre 3.
 

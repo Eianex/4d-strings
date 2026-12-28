@@ -22,9 +22,9 @@ Quedan tres copias limpias del paquete de 27 partículas de E₆. Dos cargas nue
 Primeros modelos con tres familias, sin supersimetría y sin taquiones en un punto; ninguno se queda quieto.
 Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó.
 
-@m610|nosusyT|model|A|C|Modelo 610|352 bosones más que fermiones; 408 en otro punto|22 dic|agents/opus-5.5-high/reports/verify-610.md; agents/opus-5.5-high/reports/region-610.md; agents/opus-5.5-high/reports/no-scale-points.md; R6050-R6056; R6080-R6085
+@m610|nosusyT|model|A|C|Modelo 610|352 bosones más que fermiones; 408 en otro punto|22 dic|agents/opus-5.5-high/reports/verify-610.md; agents/opus-5.5-high/reports/region-610.md; agents/opus-5.5-high/reports/no-scale-points.md; R6050-R6056; R6080-R6085; agents/opus-5.5-high/reports/no-partners.md; R8845-R8847
 Tres familias completas sin supersimetría, revisado por dos caminos; no tiene un punto estable.
-Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045).
+Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045). En su zona sin taquiones, sus partículas de más vienen en grupos completos: si pesan parecido dentro de cada grupo no ayudan a juntar las fuerzas, que fallan por 8,6.
 
 @m629|nosusyT|model|A|C|Modelo 629||22 dic|agents/opus-5.5-high/reports/no-susy-sweep.md; R6050
 Tres familias y buenas cargas, pero la fuerza débil está dentro de una SU(3) sin romper.
@@ -36,7 +36,11 @@ El 607 y el 42 están en el borde de una zona con taquiones en todas las direcci
 
 @m2532|nosusyT|model|A|C|Modelo 2532|28 tipos de escalar calculados; 226 y 202 fermiones|22–23 dic|agents/opus-5.5-high/reports/model-2532.md; agents/opus-5.5-high/reports/cubics-2532.md; agents/opus-5.5-high/reports/scalar-masses-2532.md; R6063-R6067; R6103-R6107; R6124
 Apartado: en su zona tranquila un campo con color quiere encenderse, y eso rompería la fuerza fuerte.
-Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color.
+Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas pueden cerrar con masas elegidas.
+
+@masas2532|m2532|condition|O|C|¿Permite el 2532 las masas que piden las fuerzas?|cuatro números elegidos para tres fuerzas|28 dic|agents/opus-5.5-high/reports/no-partners.md; R8845; R8848
+Abierta: las tres fuerzas cierran si una de tres piezas pesa unos 10⁹ GeV o menos. Falta saber si sus reglas lo permiten.
+Las piezas son la pareja Q, el octeto con un triplete débil y el otro triplete. Con las tres por encima de 10¹⁰ GeV el fallo es de 1,0 o más. Se decide con números enteros. Es solo la cuenta de las fuerzas: la inestabilidad del modelo sigue ahí.
 
 @m945|nosusyT|model|A|C|Modelo 945 (también llamado B)||22 dic|agents/opus-5.5-high/reports/frozen-model-a.md; R6064; R6069
 Se anunció como modelo sin deformaciones; era el 945 en otra descripción y sí las tiene.

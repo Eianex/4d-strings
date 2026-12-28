@@ -4456,3 +4456,59 @@ def test_r8750_r8831_stored_data_of_integration_33(capsys, monkeypatch):
     for name in ("high-scale", "hidden-su3", "m15-physics"):
         assert "integración 33" in (reports / f"{name}.md").read_text(encoding="utf8")
     capsys.readouterr()
+
+
+def test_r8700_r8855_stored_data_of_integration_34(monkeypatch):
+    """Integration 34: M15 inside its window, and forces, proton and Higgs without superpartners."""
+    from pathlib import Path
+
+    import numpy as np
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    root = scripts.parents[2]
+    env = os.environ | {"M15_X": "10", "PYTHONPATH": f"{root / 'src'}:{scripts}"}
+    for name, done in (("m15_window_test", "all checks passed"), ("no_partners_test", "ok ")):
+        # own process: the modules of the scripts keep the last model in memory
+        run = subprocess.run(
+            [sys.executable, f"{name}.py"], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stderr[-2000:]
+    # M15: equations, forces, proton and weight of the last two degrees at every stored point
+    pts = {p["letter"]: p for p in _stored("m15_window_points")["points"]}
+    assert all(p["equations F"] == 28 and float(p["V"]) < 1e-129 for p in pts.values())
+    assert all(p["real directions left"] - 16 == 20 for p in pts.values())
+    miss = {k: round(p["forces: miss, x, m_S"][0], 2) for k, p in pts.items()}
+    assert miss == {"A": 0.27, "B": 0.3, "C": 0.53, "S": 1.27, "E": 0.79, "F": 0.36, "D": 0.3}
+    assert all(min(p["years / limit"].values()) >= 1 for p in pts.values())
+    q = {k: p["extra Q pair at m_S"]["years, p to nu K, nu pi"][0] for k, p in pts.items()}
+    assert {k for k, v in q.items() if v < 5.9e33} == {"A", "F"}
+    last = {k: sum(list(p["share by degree"].values())[-2:]) for k, p in pts.items() if k != "S"}
+    assert round(min(last.values()), 2) == 0.45 and round(max(last.values()), 2) == 0.68
+    assert pts["B"]["highest degree"] == 9 and pts["B"]["miss at m_S"]["1e+04"] == 4.03
+    assert pts["D"]["highest degree"] == 10 and pts["D"]["share by degree"]["10"] == 0.31
+    # Higgs: the short equations of m15-window against the complete two loops of high-scale
+    monkeypatch.syspath_prepend(str(scripts))
+    high, short = pytest.importorskip("high_scale_higgs"), pytest.importorskip("m15_window_higgs")
+    full = high.standard(high.MT, high.MH, high.AS)
+    for scale, want in ((7.8e7, 1.71), (3.1e8, 1.55)):
+        z = full(np.log(scale))
+        c = 8 * z[4] / (z[1] ** 2 + 0.6 * z[0] ** 2)
+        assert abs(np.tan(np.arccos(-np.sqrt(c)) / 2) - want) < 0.01
+        assert 0.002 < z[4] - short.at(scale)[0] < 0.004
+    assert short.at(1e10)[0] < 0 < full(np.log(1e10))[4]
+    # without superpartners: targets, one common mass, complete multiplets of 610, tied 2532
+    d = _stored("no_partners")
+    assert next(t for t in d["targets"] if t["x"] == 16)["T two loops"] == [78.4, -10.8]
+    one = d["integers: fermions, at most five"]
+    assert one["tried"] == 791 and len(one["third force within 0.4"]) == 3
+    assert d["models"]["610 gauge"]["K, Lam of the fermions"] == ["0", "0"]
+    assert d["models"]["610 rational"]["K, Lam of the fermions"] == ["-24", "24"]
+    six = d["ties"]["610, region"]["least miss by largest ratio inside a group, 10^n"]
+    assert six["0"] == 8.59 and six["10"] == 0.71 and six["11"] == 0
+    low = d["ties"]["2532, inner point"]["equal masses, only Q, T and O above"]
+    assert low["1e+08"] == 0 and low["1e+10"] == 1.03
+    quartic = [v["lambda"] for v in d["higgs"]["with the extra fermions of question 1"].values()]
+    assert (round(min(quartic), 4), round(max(quartic), 4)) == (-0.0066, 0.0027)
+    for name in ("m15-window", "no-partners", "relations-4"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 34" in text

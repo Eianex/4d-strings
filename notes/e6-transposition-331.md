@@ -5729,6 +5729,83 @@ Todos: rangos 3, 3, 3 y solo la Q ligera en lo visible. La última columna es *h
 
 **Identificadores sin usar:** R8792 a R8799 y R8832 a R8839.
 
+## 315. R8700 a R8713: M15 dentro de la ventana, con W cortada
+
+Informe: `m15-window.md`. M15 = 3D9BBDB6B447. Un autor, un código. Coeficientes exactos en grados 3 y 4, **sorteados desde grado 5**.
+
+**Condición de las fuerzas (R8701, un lazo).** Con D, E, L, W = Σ ln(M_s/m) de cada tipo y la pareja Q a m_S,
+
+D = d₀(m_S) + L + 2W,  E = e₀(m_S) + W.
+
+De 10⁴ a 10⁸ GeV, d₀ baja de 43,9 a 33,2 y e₀ de 37,1 a 6,4.
+
+| punto | sorteo, grado | fallo | m_S (GeV) | νK⁺ por d / límite | νK⁺ por Q (años) | dos últimos grados |
+|---|---|---:|---:|---:|---:|---:|
+| A | 3, 8 | 0,27 | 2·10⁶ | 1,0 | 5·10²⁸, falla | 47 % |
+| **B** | 3, 9 | **0,30** | 8·10⁷ | 1,0 | 7·10³⁷ | 50 % |
+| C | 3, 9 | 0,53 | 4·10⁷ | 1,0 | 2·10⁴¹ | 48 % |
+| **D** | 3, 10 | **0,30** | 3·10⁸ | 1,1 | 6·10³⁶ | 45 % |
+| E | 2, 8 | 0,79 | 2·10⁸ | 1,8 | 7·10³⁵ | 52 % |
+| F | 1, 8 | 0,36 | 3·10⁶ | 1,0 | 3·10²⁸, falla | 68 % |
+| S | 1, términos dominantes hasta 44 | 1,27 | 2·10⁸ | 1,1 | 7·10³⁹ | no aplicable |
+
+- **Impuesto en la búsqueda:** protón por d, top ≥ 0,4 y fuerzas. m_S, libre. Ninguna cantidad medida queda reproducida.
+- **Cuenta (R8700, R8704).** 28 F, 25 independientes, 35 incógnitas complejas: 10 direcciones complejas libres. Grado 7 no basta; grado 8, sí.
+- **Serie (R8705, R8706).** Al añadir un grado el fallo sube a 1,1–2,5. No es un vacío de la cuerda.
+- **Obstáculo parcial (R8707).** Todo término de F(35.0) hasta grado 9 lleva v12 v41 v74, y todo término de F(102.1) hasta grado 8 lleva v74 v114. O los productos neutros suman −1 (serie sin orden), o v12 y v114 son diminutos y L46 y W tienden a ser ligeras. Con la segunda salida se llegó a S. Búsqueda fallida, no imposibilidad (R8713).
+- **Falla en B (R8712).** y_b = 1,6; segunda y primera Yukawas up, unas 40 y 100 veces grandes; m_ν = 6·10⁻⁵ eV.
+- **Puntos de relations-4 (R8709).** p → νK⁺ falla en los cinco, entre 10² y 10¹⁴ en la vida. Estimación; la ejecución no está en el repositorio.
+
+## 316. R8711 y el grado 6: dos comprobaciones al integrar
+
+**Higgs.** `m15_window_higgs.py` se escribió de memoria. Término a término coincide con `sm_rhs` de `e6_high_scale.py`, contrastado con arXiv:1307.3536, salvo que le faltan a dos lazos los términos con g y g′. Faltan ≈ 0,003 en λ:
+
+| m_S (GeV) | λ corta | λ completa | tan β corta | tan β completa | con un error y mezcla de stops |
+|---|---:|---:|---:|---:|---|
+| 8·10⁷ (B) | 0,0118 | 0,0147 | 1,60 | 1,70 | 1,5–1,8 |
+| 3·10⁸ (D) | 0,0074 | 0,0105 | 1,44 | 1,55 | 1,4–1,7 |
+| 10¹⁰ | −0,0015 | 0,0018 | ninguna | 1,19 | 1,0–1,4 |
+
+Se corrige «hacia 10¹⁰ no hay solución». Los límites de m_S son los de R8740. El conflicto con y_b no cambia (R8751).
+
+**Grado 6.** En los siete puntos todo coeficiente de grado ≥ 5 es sorteado: ni ±2,745 ni ±0,0119 (R8761) entran. Con los valores calculados B y D se moverían. **No rehecho**; lo lleva `m15-exact`.
+
+## 317. R8840 a R8848: las fuerzas sin supercompañeras
+
+Informe: `no-partners.md`. Un lazo, k_Y/k₂ = 5/3:
+
+Σ N k ln(M_s/m)/6 = T₁,  Σ N l ln(M_s/m)/6 = T₂,  N = 4 (pareja de fermiones), 1 (escalar complejo), −21 (vector pesado); con supersimetría, 6.
+
+Los enteros (k, l) son los de R8446 y R8660. T₁ = 78,4 y T₂ = −10,8 (x = 16, dos lazos), frente a 38,3 y −12,8 con compañeras a 3 TeV. **La regla es de Giudice y Romanino (hep-ph/0406088): sin novedad.**
+
+| modelo | (K, Λ) de los fermiones | solo fermiones, masas libres > 1 TeV | con masas atadas |
+|---|---|---|---|
+| 610, región | (0, 0) | cierra si algo pesa ≤ 10⁷ GeV | **falta 8,6**; pide razones de 10¹¹ dentro de un multiplete |
+| 2532, interior | (−8, 8) | cierra con algo ≤ 10⁹ GeV | cierra; falta 1,0 si Q, T y O pasan de 10¹⁰ |
+| P, P3 | (−8, 0) | faltan 8,0 | – |
+| P2 | (0, 0) | faltan 2,7 | – |
+
+- **Por qué cae el 610 (R8846, R8847).** 10 + 10 × 5 + 24 de SU(5), con iguales etiquetas en los términos de masa de cada multiplete. Etiquetas iguales son órdenes iguales, no masas iguales: «parecidas» es *heuristic*. **Solo en la región:** en el punto racional, que es una silla, (K, Λ) = (−24, 24).
+- **Contenidos pequeños (R8843).** 3 de 791 cierran con una sola masa; ninguno es de un modelo nuestro.
+- **2532.** Cuatro números elegidos para tres fuerzas. La inestabilidad de R6124 sigue.
+
+## 318. R8849 a R8855: protón, Higgs y costes sin supercompañeras
+
+- **Protón (R8849, R8850).** Los 40 acoplos renormalizables de los once tipos de fermión con un Higgs conservan B. Solo media el escalar (3,1)₋₂: ≥ 1,7·10¹⁵ GeV con producto g₂², 3,2·10¹⁴ con 0,01; la unidad a un lazo es 9·10¹⁵ GeV. *Heuristic.*
+- **Higgs (R8851 a R8853).** λ(3,85·10¹⁷) = −0,0117; con materia extra, de −0,0066 a +0,0027. Un solo doblete da g₂²/2: excluido a nivel árbol. Hace falta una mezcla casi igual de dos dobletes de momento opuesto; hay 4, 1, 2, 1 y 2 parejas así en 610, 2532, P, P2 y P3. Nada calculado fija la mezcla.
+- **Costes (R8854, R8855).** Jerarquía de 10⁻³¹. Ningún modelo guardado sin supersimetría tiene un vacío quieto conocido a un lazo; 40 de las 45 filas Z₆-I son estimaciones.
+
+| clase | estado | motivo |
+|---|---|---|
+| M15 | candidato | ventana alcanzada con coeficientes sorteados; serie sin control; familias, neutrinos y Higgs mal |
+| relación masas–protón–fuerzas sin supercompañeras | resultado | el lazo desaparece |
+| 610 | apartado | en su región las fuerzas no cierran con masas parecidas |
+| 2532, solo como pregunta de masas | abierta | orden permitido de las masas de Q, (O, T) y T |
+
+**Vacíos buenos: ninguno.**
+
+**Estados cambiados al registrar.** R8700, R8707 y R8849 entran como *numerical*, no *symbolic*; R8853 y R8854 como *heuristic*.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5741,7 +5818,9 @@ Todos: rangos 3, 3, 3 y solo la Q ligera en lo visible. La última columna es *h
 
 ## Siguiente paso
 
-**Lo primero (relaciones, sección 313).** Por enteros, sin coeficientes: buscar un contenido con SU(5)₁ oculta ortogonal a Y y t de orden 3 que deje solo {Q} de K, con las familias neutras bajo ella (`hidden_index_rule.py` para el grupo y la clase, `hidden_index_count.py` para D = 0, margen y rangos). Si no aparece, x y m_S son datos elegidos y no se piden a un condensado. **(Viabilidad, sección 307, `m15-window` y `m15-exact`, en marcha)** M15 dentro de su ventana y con sus números exactos. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 314)** Un cero de M18 o D5399B351EE1 con su SU(2) conservada, solo si vevs desiguales acercan antes las fuerzas en la cuenta de tamaños (`hidden_index_masses.py`).
+**Lo primero (viabilidad, secciones 315 y 316; `m15-exact`, en marcha).** Poner en W de M15 los coeficientes calculados de grado 5 y 6 (`degree6_audit_m15.json`) y repetir el paseo a grado 9 desde el punto C de `m15_window_points.json`, exigiendo desde el principio y_b y y_τ pequeñas, la pareja Q extra y menos de un cuarto en los dos últimos grados. Si el control no baja al mover el punto, M15 no se decide con W cortada. **(Relaciones, sección 317; `orders-2532`, en marcha)** Por enteros: el menor orden que permite masa a Q, (O, T) y T en el 2532. **(Origen; `order6-hyper`, en marcha)** Las fuerzas de los nueve modelos con k_Y = 17/3.
+
+Anteriores (28 de diciembre, primera entrada): **Lo primero (relaciones, sección 313).** Por enteros, sin coeficientes: buscar un contenido con SU(5)₁ oculta ortogonal a Y y t de orden 3 que deje solo {Q} de K, con las familias neutras bajo ella (`hidden_index_rule.py` para el grupo y la clase, `hidden_index_count.py` para D = 0, margen y rangos). Si no aparece, x y m_S son datos elegidos y no se piden a un condensado. **(Viabilidad, sección 307, `m15-window` y `m15-exact`, en marcha)** M15 dentro de su ventana y con sus números exactos. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 314)** Un cero de M18 o D5399B351EE1 con su SU(2) conservada, solo si vevs desiguales acercan antes las fuerzas en la cuenta de tamaños (`hidden_index_masses.py`).
 
 Anteriores (27 de diciembre, décima entrada): **Lo primero (viabilidad, sección 307, `m15-window`, en marcha).** M15 con sus 28 ecuaciones: resolver otra vez el cero con los valores de `data/degree6_audit_m15.json`, calcular protón y neutrinos en los puntos A y D con `m15_physics_*.py`, corregidas las potencias de 2,5, y pedir a la vez T93 ≥ 4·10¹⁴ y T̄92 ≥ 1,3·10¹⁵ GeV. **(Relaciones, sección 308, `hidden-su3`, en marcha)** Por enteros, en los cinco contenidos con ventana y SU(3) oculta: vevs neutros bajo ella y de clase 0, ¿D = 0, todas las F y masa para toda su materia? **(Todo vacío con m_S alta)** Exigir y_b unas 50 veces menor que y_t. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 307)** 9099763C47ED a grado 11, donde aparecen sus 20 ecuaciones.
 

@@ -3,10 +3,10 @@
  "counts": {
   "vivo": 11,
   "en reserva": 111,
-  "resultado": 80,
+  "resultado": 81,
   "descartado": 161,
   "apartado": 391,
-  "abierto": 162,
+  "abierto": 164,
   "candidato": 7,
   "fuera de alcance": 19
  },
@@ -24,7 +24,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, cuatro candidatos (M1, M2, M14 y M15) y varios abiertos; ninguno pasa todas las pruebas.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -2894,10 +2894,12 @@
     "agents/opus-5.5-high/reports/region-610.md",
     "agents/opus-5.5-high/reports/no-scale-points.md",
     "R6050-R6056",
-    "R6080-R6085"
+    "R6080-R6085",
+    "agents/opus-5.5-high/reports/no-partners.md",
+    "R8845-R8847"
    ],
    "reason": "Tres familias completas sin supersimetría, revisado por dos caminos; no tiene un punto estable.",
-   "text": "Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045)."
+   "text": "Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045). En su zona sin taquiones, sus partículas de más vienen en grupos completos: si pesan parecido dentro de cada grupo no ayudan a juntar las fuerzas, que fallan por 8,6."
   },
   {
    "id": "m629",
@@ -2950,7 +2952,24 @@
     "R6124"
    ],
    "reason": "Apartado: en su zona tranquila un campo con color quiere encenderse, y eso rompería la fuerza fuerte.",
-   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color."
+   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas pueden cerrar con masas elegidas."
+  },
+  {
+   "id": "masas2532",
+   "parent": "m2532",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "¿Permite el 2532 las masas que piden las fuerzas?",
+   "cases": "cuatro números elegidos para tres fuerzas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/no-partners.md",
+    "R8845",
+    "R8848"
+   ],
+   "reason": "Abierta: las tres fuerzas cierran si una de tres piezas pesa unos 10⁹ GeV o menos. Falta saber si sus reglas lo permiten.",
+   "text": "Las piezas son la pareja Q, el octeto con un triplete débil y el otro triplete. Con las tres por encima de 10¹⁰ GeV el fallo es de 1,0 o más. Se decide con números enteros. Es solo la cuenta de las fuerzas: la inestabilidad del modelo sigue ahí."
   },
   {
    "id": "m945",
@@ -7344,10 +7363,28 @@
     "R8600",
     "R8603",
     "R8605",
-    "R8607-R8610"
+    "R8607-R8610",
+    "agents/opus-5.5-high/reports/m15-window.md",
+    "R8709"
    ],
    "reason": "Abierto: hay equilibrio con todas las ecuaciones, pero desde cinco campos por término casi todos los números son sorteados, y las fuerzas no encajan en ninguno.",
-   "text": "Sale en tres sorteos de tres y se sigue hasta grado 11. Los números de tres y cuatro campos son ya los verdaderos. En dos puntos los quarks up salen escalonados: la segunda familia demasiado ligera venía de nueve campos apagados, no de la simetría. Los puntos se movieron a propósito: están ajustados, no predichos. En tres de los cinco los términos largos pesan demasiado para fiarse de la serie. La vida del protón no está calculada en ellos. Compañeras elegidas a 10 TeV."
+   "text": "Sale en tres sorteos de tres y se sigue hasta grado 11. Los números de tres y cuatro campos son ya los verdaderos. En dos puntos los quarks up salen escalonados: la segunda familia demasiado ligera venía de nueve campos apagados, no de la simetría. Los puntos se movieron a propósito: están ajustados, no predichos. En tres de los cinco los términos largos pesan demasiado para fiarse de la serie. Estimada después, la vida del protón falla en los cinco, entre 100 y 10¹⁴ veces. Compañeras elegidas a 10 TeV."
+  },
+  {
+   "id": "m15ventana",
+   "parent": "x3D9BBD",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "M15 con protón y fuerzas a la vez: puntos B y D",
+   "cases": "28 ecuaciones; fallo de 0,30; términos de hasta nueve y diez campos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m15-window.md",
+    "R8700-R8713"
+   ],
+   "reason": "Abierto: primeros equilibrios completos con el protón y las fuerzas dentro de los límites en el mismo punto, pero impuestos al buscarlos, con números sorteados desde cinco campos y una serie que no se apaga.",
+   "text": "Los dos últimos grados pesan la mitad de cada ecuación, y al añadir otro hay que mover el punto. El protón queda justo en el límite. Las supercompañeras pesan 8·10⁷ y 3·10⁸ GeV, sin que nada fije esa masa. El bottom sale demasiado acoplado, las familias ligeras demasiado pesadas en B y los neutrinos mal; la masa del Higgs pide un bottom ligero. Donde los términos se ordenan mejor, las fuerzas fallan por 1,27: búsqueda sin éxito, no imposibilidad. Quedan diez direcciones libres. No se ha rehecho con los números corregidos de seis campos."
   },
   {
    "id": "xDC325E",
@@ -7425,6 +7462,23 @@
    "text": "La suma de los logaritmos de cuánto se aligeran debe llegar a 25,6, o a 45,8 si hay además una pareja Q ligera. Vale a primer orden, con supercompañeras a 3 TeV y sin otras parejas que ayuden. La salida es una pareja Q hacia 7·10¹³ GeV y un octeto de color hacia 4·10¹⁴: seis modelos nuestros tienen las dos piezas. Puntos de M1 y M3 con masas elegidas demuestran que la relación se puede esquivar. La idea central ya se conocía (Hisano, Murayama y Yanagida, 1992)."
   },
   {
+   "id": "sincomp",
+   "parent": "fuerzaprot",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Esa relación, sin supercompañeras",
+   "cases": "la desviación que corregir pasa de 38 a 78; 5 modelos y 45 espectros",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/no-partners.md",
+    "R8840-R8844",
+    "R8849-R8855"
+   ],
+   "reason": "Resultado: el protón se vuelve fácil, las fuerzas el doble de difíciles, y lo que ataba las dos cosas desaparece.",
+   "text": "Los fermiones de más no rompen el protón; solo un tipo de escalar, al que le basta con pesar 1,7·10¹⁵ GeV (estimación). Las desigualdades de las fuerzas conservan sus números enteros, una regla ya publicada por Giudice y Romanino en 2004. El precio sigue sin pagar: el Higgs ligero es una casualidad de una parte en 10³¹, tiene que ser una mezcla casi igual de dos, y no se conoce ningún modelo nuestro de este tipo que se quede quieto."
+  },
+  {
    "id": "dacoplo",
    "parent": "x3D9BBD",
    "type": "condition",
@@ -7438,7 +7492,7 @@
     "R8680-R8687"
    ],
    "reason": "Resultado: el acoplo peligroso es de orden uno, no pequeño como la masa de los quarks ligeros. Lo habíamos supuesto mal.",
-   "text": "Solo dos de las cinco parejas peligrosas llegan a la materia ligera casi sin freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV y las otras cuatro rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV. Los tamaños directos son exactos; qué campo es cada quark y las masas necesarias son estimaciones. Ningún equilibrio cumple todavía esas condiciones."
+   "text": "Solo dos de las cinco parejas peligrosas llegan a la materia ligera casi sin freno. Si pesan más de 4·10¹⁴ y 1,3·10¹⁵ GeV y las otras cuatro rondan 7·10¹³, las fuerzas cierran con compañeras a 10 TeV. Los tamaños directos son exactos; qué campo es cada quark y las masas necesarias son estimaciones. Los puntos B y D de M15 dejan el protón justo en el límite, pero con compañeras de 10⁸ GeV y números sorteados."
   },
   {
    "id": "x774B35",
@@ -7533,7 +7587,7 @@
     "R8646-R8649"
    ],
    "reason": "Apartados: con el protón a salvo el mejor falla por 1,37 en las fuerzas; sin mirarlo, por 0,81. Hacen falta unas décimas.",
-   "text": "Son de cinco modelos: M18, M15, M17, D5399B y B33DCE. Energía cortada a grado 9 o 10 y números altos sorteados. Los siete de M15 cumplen a ese grado sus 28 ecuaciones, que antes estaban a medias. Son búsquedas locales: no prueban que no se pueda."
+   "text": "Son de cinco modelos: M18, M15, M17, D5399B y B33DCE. Energía cortada a grado 9 o 10 y números altos sorteados. Los siete de M15 cumplen a ese grado sus 28 ecuaciones, que antes estaban a medias. Son búsquedas locales: no prueban que no se pueda. Después, M15 ha dado dos puntos con las dos cosas, con números sorteados."
   },
   {
    "id": "pesadas",
@@ -7554,7 +7608,7 @@
     "R8645"
    ],
    "reason": "Abierto, con condiciones: las tres fuerzas y la masa del Higgs caben con una misma escala, pero no la predicen. Entran seis números y salen cinco.",
-   "text": "La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos, pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas; ningún equilibrio la realiza."
+   "text": "La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos, pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas. Dos puntos de M15 juntan las fuerzas con compañeras de unos 10⁸ GeV, pero su bottom no es el que pide el Higgs."
   },
   {
    "id": "techoprot",
@@ -11029,10 +11083,14 @@
     "R8607",
     "R8608",
     "agents/opus-5.5-high/reports/high-scale.md",
-    "R8751"
+    "R8751",
+    "agents/opus-5.5-high/reports/m15-window.md",
+    "R8703",
+    "R8706",
+    "R8712"
    ],
-   "reason": "Candidato con reservas: tres familias, un Higgs protegido y un equilibrio con todas sus ecuaciones, aunque casi todos los números desde cinco campos son sorteados. Las fuerzas no encajan en ningún punto.",
-   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. Otros cinco, seguidos hasta grado 11, dan una segunda familia razonable en dos casos, y las fuerzas fallan entre 2,7 y 4,4. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
+   "reason": "Candidato con reservas: tres familias, un Higgs protegido y un equilibrio con todas sus ecuaciones, aunque casi todos los números desde cinco campos son sorteados. Dos puntos cumplen a la vez protón y fuerzas, pero se les impuso y la serie no está controlada.",
+   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. Otros cinco, seguidos hasta grado 11, dan una segunda familia razonable en dos casos, y las fuerzas fallan entre 2,7 y 4,4. Dos puntos posteriores, a grado 9 y 10, sí juntan las fuerzas (fallo de 0,30) con el protón justo en el límite, porque se pidió al buscarlos; fallan el bottom, los neutrinos y las familias ligeras. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
   },
   {
    "id": "x42CA9A",
@@ -18771,6 +18829,36 @@
    "a": "cadena",
    "b": "xD5399B",
    "label": "pasa los enteros"
+  },
+  {
+   "a": "m15ventana",
+   "b": "dacoplo",
+   "label": "la ventana que había que alcanzar"
+  },
+  {
+   "a": "m15ventana",
+   "b": "m15cinco",
+   "label": "sale de uno de esos puntos"
+  },
+  {
+   "a": "m15ventana",
+   "b": "pesadas",
+   "label": "pide compañeras de unos 10⁸ GeV"
+  },
+  {
+   "a": "sincomp",
+   "b": "m610",
+   "label": "falla con masas parecidas"
+  },
+  {
+   "a": "sincomp",
+   "b": "masas2532",
+   "label": "la pregunta que queda"
+  },
+  {
+   "a": "sincomp",
+   "b": "nosusyT",
+   "label": "los modelos a los que se aplica"
   }
  ]
 }

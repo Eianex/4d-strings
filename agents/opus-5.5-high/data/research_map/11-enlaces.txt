@@ -264,3 +264,10 @@
 ~cadena|x1AC4FB|el que tiene equilibrio
 ~cadena|x774B35|pasa los enteros
 ~cadena|xD5399B|pasa los enteros
+
+~m15ventana|dacoplo|la ventana que había que alcanzar
+~m15ventana|m15cinco|sale de uno de esos puntos
+~m15ventana|pesadas|pide compañeras de unos 10⁸ GeV
+~sincomp|m610|falla con masas parecidas
+~sincomp|masas2532|la pregunta que queda
+~sincomp|nosusyT|los modelos a los que se aplica

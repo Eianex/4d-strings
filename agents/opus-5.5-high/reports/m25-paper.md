@@ -15,3 +15,5 @@ Hallado hasta aquí: hay una configuración de vevs con F = 0 hasta los término
 | O3. m_u frente a m_c | falla si sale m_u = m_c |
 | O4. tripletes d extra sin masa con uno o dos vevs | pasa solo si son cero |
 | O5. orden de la masa del par de Higgs ligero | informativo |
+
+**Cambio de vacío, escrito antes de calcular O1 a O5.** El primer vacío de la búsqueda no cumple D = 0 con los generadores ocultos que no conmutan (los cuatro estados del SU(4)' están en la misma copia). En lugar de seguir la lista he construido uno con los tensores completos (`m25_paper_vacuum.py`, función `solution()` con sus valores por defecto): F = 0 hasta cuatro campos y D = 0 con todos los generadores. Las O se calculan en ese y no se reajusta.

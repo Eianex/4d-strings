@@ -722,3 +722,14 @@ de Jacobi con polo de vacío único y caracteres afines integrables,
 o exhibir una relación entre coeficientes que lo excluya. Conservar
 explícitos los estados ocultos y distinguir excluir el testigo de excluir
 el nivel.
+
+## 28 de diciembre · Extensión con cuatro factores ocultos
+
+#130 y #606. High 27534a33 (integración 43, origin-22, nosusy-htypes,
+asym-planes-2), mapa dev 98aa077a incorporado, B 2a0dad5c y dot d965ba89
+sin cambios. La revisión de trabajo 85be2203 reprodujo el cálculo visible
+y abrió la compensación oculta. R2434–36. Identidad de anomalía mixta
+para singletes, dos extensiones numéricas de coste 116 y testigo de 805
+con tres copias netas entre singletes ocultos. Cinco pruebas propias.
+Rango a lo sumo uno de cuatro en carga 3/2 con un doblete. Pendiente el rango a dos inserciones para los estados fraccionarios
+del testigo de 805. No suponer confinamiento en ocho dimensiones.

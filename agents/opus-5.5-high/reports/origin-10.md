@@ -4,7 +4,7 @@
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |
 |---|---|---|---|
-| Lectura física de R8913: «en D = 4 los planos pueden quedar cerrados» | **cae**: la cuerda a, «cerrada», tiene un camino al final del cual se abren dos dimensiones | – | **Encontrado**, es este |
+| Lectura física de R8913: «en D = 4 los planos pueden quedar cerrados» | **cae** (*heurístico*): la cuerda a, «cerrada», tiene un camino al final del cual se abren dos dimensiones | – | **Encontrado**, es este, salvo el paso de la fila siguiente |
 | Lo anterior, paso final (el camino tiene longitud infinita) | argumento físico con siete números exactos que cuadran | que el extremo del camino sea una cuerda normal, a distancia finita | No. Es el punto débil |
 | D = 8, giro de orden 3, sin taquión, viola C; lado izquierdo **cualquiera** | siempre se abre hasta D = 10 | otra teoría izquierda con tres SU(3) de nivel 1 | Sí: cuatro candidatas por recuento, ninguna en la lista publicada |
 | D = 8, giro de 90°, plano cuadrado mínimo, giro de orden 8, cuatro redes de partida | ninguna sin taquión en la muestra | una sin taquión y cerrada | Sí, 6000 sorteos y una familia completa de 2056. Ninguna |
@@ -13,7 +13,7 @@ D = 4 no está en ninguna hipótesis.
 
 ## Resultado
 
-1. **La versión física del criterio es falsa.** «Ninguna clase abre un plano por sí sola» no impide que varias clases juntas lo hagan. En la cuerda a de origin-9 se abren así dos dimensiones, y la cuerda pasa a verse como una de D = 6.
+1. **La versión física del criterio cae, con un paso que es argumento físico y no prueba** (final de la sección 2). «Ninguna clase abre un plano por sí sola» no impide que varias clases juntas lo hagan. En la cuerda a de origin-9 se abren así dos dimensiones, y la cuerda pasa a verse como una de D = 6.
 2. **Tampoco salva la falta de supersimetría.** La cuerda b, sin ella, tiene un camino del mismo tipo, que abre una dimensión.
 3. **Lo que queda en pie es una propiedad de la presentación.** La llamo «cerrada por clase», como propuso Astra. Sigue separando D = 4 de D = 8 entre los lados derechos de orden 3, pero no habla de dimensiones grandes.
 4. **En una frase:** en D = 8 solo hay un plano derecho y todo escalar es, en otros ejes, el tamaño de ese plano; en D = 4 hay tres, y un campo puede mezclar partes de los tres. Eso **esconde** la apertura, no la impide.
@@ -71,7 +71,7 @@ Para que las cargas centrales cuadren, el acoplo tiene que ser constante a lo la
 **Controles del método, con casos conocidos:**
 
 - *Tres letras.* El mismo análisis da el plano de siempre: dos direcciones nulas en la anomalía, dos dimensiones que se abren. Coincide con la prueba de origin-7.
-- *Cuatro letras en z = 1.* Ahí también hay una región infinita, con cinco líneas, pero con pendiente 1/3. No es una apertura.
+- *Cuatro letras en z = 1.* Ahí también hay una región infinita, con cinco líneas, pero con pendiente distinta de cero (su cuadrado es 1/3). No es una apertura.
 
 La distancia infinita no es un supuesto suelto: si el peso de algún campo tiende a cero, la distancia es infinita (arXiv:2405.00674, leído solo el resumen).
 
@@ -102,7 +102,10 @@ Esto cierra el hueco de los lados izquierdos con intercambio, para D = 8 y orden
 
 | red de partida | sorteos | sin taquión | cerradas |
 |---|---|---|---|
-| (en curso) | | | |
+| E₈ × E₈ y cuadrado | 1500 (396 espectros) | 0 | 0 |
+| SO(32) y cuadrado | 1500 (192) | 0 | 0 |
+| E₈ × SO(20) | 1500 (517) | 0 | 0 |
+| SO(36) | 1500 (89) | 0 | 0 |
 
 Además, una enumeración completa de 2056 desplazamientos de orden 8 en la primera red: ninguna sin taquión y ninguna cerrada. *Numérico.* El control es la ley de sumas de origin-3: se cumple en todas, con error menor que 10⁻¹³.
 

@@ -1,0 +1,1399 @@
+{
+ "units": "g^2 M_s^6/(96 pi^2)/(2 pi)^4, as in origin-18 and origin-19",
+ "sum_of_masses_half_turn": {
+  "note": "largest sum of the 32 masses^2 found from each start, sliding along the edge; the 8 starts with seven fixed roots end between -1432 and -1405 (not listed)",
+  "runs": [
+   {
+    "start": "all",
+    "seed": 13,
+    "before": -1048.1,
+    "after": -876.9,
+    "after_cut_5_5": -865.5,
+    "roots": "?7,72 A3",
+    "degree": "3",
+    "spinors": 38
+   },
+   {
+    "start": "all",
+    "seed": 2,
+    "before": -1052.0,
+    "after": -877.6,
+    "after_cut_5_5": -862.6,
+    "roots": "A2 A3 E7",
+    "degree": "3",
+    "spinors": 56
+   },
+   {
+    "start": "all",
+    "seed": 11,
+    "before": -1207.1,
+    "after": -1162.2,
+    "after_cut_5_5": -1153.0,
+    "roots": "?3,10 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 5,
+    "before": -1290.5,
+    "after": -1162.1,
+    "after_cut_5_5": -1153.2,
+    "roots": "?3,10 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 4,
+    "before": -1362.1,
+    "after": -1284.5,
+    "after_cut_5_5": -1274.1,
+    "roots": "?3,10 ?4,14 A1 A1",
+    "degree": "3",
+    "spinors": 12
+   },
+   {
+    "start": "all",
+    "seed": 12,
+    "before": -1367.1,
+    "after": -1284.5,
+    "after_cut_5_5": -1274.2,
+    "roots": "?3,6 ?6,24 A1 A1",
+    "degree": "3",
+    "spinors": 16
+   },
+   {
+    "start": "all",
+    "seed": 0,
+    "before": -1420.4,
+    "after": -1281.9,
+    "after_cut_5_5": -1274.7,
+    "roots": "A2 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 8,
+    "before": -1433.2,
+    "after": -1385.6,
+    "after_cut_5_5": -1384.5,
+    "roots": "?3,10 A1 A1 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 3,
+    "before": -1435.0,
+    "after": -1162.0,
+    "after_cut_5_5": -1153.2,
+    "roots": "?6,50 A3 A3",
+    "degree": "3",
+    "spinors": 30
+   },
+   {
+    "start": "all",
+    "seed": 9,
+    "before": -1445.0,
+    "after": -1384.6,
+    "after_cut_5_5": -1385.1,
+    "roots": "?6,58 A1 A1 A3",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 10,
+    "before": -1446.0,
+    "after": -1414.4,
+    "after_cut_5_5": -1398.8,
+    "roots": "A6 D2",
+    "degree": "3",
+    "spinors": 28
+   },
+   {
+    "start": "all",
+    "seed": 7,
+    "before": -1447.4,
+    "after": -1414.7,
+    "after_cut_5_5": -1398.9,
+    "roots": "A1 A1 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 1,
+    "before": -1616.8,
+    "after": -1615.6,
+    "after_cut_5_5": -1603.3,
+    "roots": "A2 A2 D4 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "all",
+    "seed": 6,
+    "before": -1635.8,
+    "after": -1607.0,
+    "after_cut_5_5": -1599.2,
+    "roots": "?5,28 ?5,28 A1",
+    "degree": "3",
+    "spinors": 40
+   },
+   {
+    "start": "three",
+    "seed": 2,
+    "before": -1171.5,
+    "after": -877.5,
+    "after_cut_5_5": -862.6,
+    "roots": "A3 E7",
+    "degree": "3",
+    "spinors": 56
+   },
+   {
+    "start": "three",
+    "seed": 4,
+    "before": -1171.5,
+    "after": -881.4,
+    "after_cut_5_5": -864.0,
+    "roots": "?7,48 A2",
+    "degree": "3",
+    "spinors": 28
+   },
+   {
+    "start": "three",
+    "seed": 7,
+    "before": -1236.1,
+    "after": -877.5,
+    "after_cut_5_5": -864.4,
+    "roots": "?7,96 A3",
+    "degree": "3",
+    "spinors": 52
+   },
+   {
+    "start": "three",
+    "seed": 11,
+    "before": -1268.0,
+    "after": -877.6,
+    "after_cut_5_5": -862.8,
+    "roots": "?3,8 A3 E7",
+    "degree": "3",
+    "spinors": 56
+   },
+   {
+    "start": "three",
+    "seed": 10,
+    "before": -1354.1,
+    "after": -877.3,
+    "after_cut_5_5": -863.7,
+    "roots": "A1 A3 E7",
+    "degree": "3",
+    "spinors": 56
+   },
+   {
+    "start": "three",
+    "seed": 3,
+    "before": -1404.7,
+    "after": -1279.7,
+    "after_cut_5_5": -1274.5,
+    "roots": "A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "three",
+    "seed": 9,
+    "before": -1439.9,
+    "after": -1384.7,
+    "after_cut_5_5": -1384.9,
+    "roots": "?6,44 A3",
+    "degree": "3",
+    "spinors": 28
+   },
+   {
+    "start": "three",
+    "seed": 1,
+    "before": -1443.3,
+    "after": -1380.0,
+    "after_cut_5_5": -1384.8,
+    "roots": "A1 A1 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "three",
+    "seed": 0,
+    "before": -1446.2,
+    "after": -1384.6,
+    "after_cut_5_5": -1384.9,
+    "roots": "?6,32 A1 A3",
+    "degree": "3",
+    "spinors": 18
+   },
+   {
+    "start": "three",
+    "seed": 6,
+    "before": -1463.2,
+    "after": -1261.2,
+    "after_cut_5_5": -1236.6,
+    "roots": "A1 A3 D6",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "three",
+    "seed": 8,
+    "before": -1473.6,
+    "after": -1427.7,
+    "after_cut_5_5": -1412.9,
+    "roots": "?6,54 A1 A1 D2",
+    "degree": "3",
+    "spinors": 32
+   },
+   {
+    "start": "three",
+    "seed": 5,
+    "before": -1688.3,
+    "after": -1623.4,
+    "after_cut_5_5": -1614.7,
+    "roots": "?5,26 A5",
+    "degree": "3",
+    "spinors": 40
+   }
+  ]
+ },
+ "room_by_unit_vectors": {
+  "16 odd": 0.4176,
+  "16 even": 0.6667,
+  "15": 0.26,
+  "14": 0.3333,
+  "13": 0.3503,
+  "12": 0.4045,
+  "11": 0.5333,
+  "10": 0.6667,
+  "9": 1.0,
+  "8 odd": 0.6667,
+  "8 even": 1.0787,
+  "7": 0.5667,
+  "6": 1.0,
+  "5": 1.0,
+  "4": 1.0787,
+  "3": 1.0,
+  "2": 1.0787,
+  "1": 1.0787
+ },
+ "geometric_even_turns": [
+  {
+   "M": 8,
+   "parent": "E8xE8",
+   "matched": 254,
+   "left": 0
+  },
+  {
+   "M": 8,
+   "parent": "SO(32)",
+   "matched": 658,
+   "left": 2,
+   "then": "Wilson lines: best least w_R^2 0.5"
+  },
+  {
+   "M": 12,
+   "parent": "E8xE8",
+   "matched": 3094,
+   "left": 0
+  },
+  {
+   "M": 12,
+   "parent": "SO(32)",
+   "matched": 6856,
+   "left": 0
+  }
+ ],
+ "same_string_D8_D6_D4": [
+  {
+   "D": 8,
+   "right": "A2",
+   "shift": "(1, E7, D1 U1)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A2",
+   "shift": "(1, D8, A2)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A2",
+   "shift": "(E7, E7, A2)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A2",
+   "shift": "(E7, D8, D1 U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A2",
+   "shift": "(D8, D8, A2)",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-115 [62 -79 -18 -79]",
+    "D8 (2)": "-115 [62 -79 -18 -79]",
+    "A2 (M)": "148 [-40 81 26 81]"
+   }
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(1, 1, D1 D1')",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "charged tachyon",
+    "E8 (2)": "charged tachyon",
+    "A1 (M)": "charged tachyon",
+    "A1' (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(1, E7, A1 D1)",
+   "norm": 1,
+   "least_wR2_h": 0.5,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(1, D8, A1 A1')",
+   "norm": 1,
+   "least_wR2_h": 0.5,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(1, D8, D1 D1')",
+   "norm": 2,
+   "least_wR2_h": 0.5,
+   "note": "TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(E7, E7, A1 A1')",
+   "norm": 1,
+   "least_wR2_h": 0.5,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(E7, E7, D1 D1')",
+   "norm": 2,
+   "least_wR2_h": 0.5,
+   "note": "TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(E7, D8, A1 D1)",
+   "norm": 2,
+   "least_wR2_h": 0.5,
+   "note": "TACHYON"
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(D8, D8, A1 A1')",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-114 [62 -80 -16 -80]",
+    "D8 (2)": "-114 [62 -80 -16 -80]",
+    "A1 (M)": "118 [-42 70 19 70]",
+    "A1' (M)": "118 [-42 70 19 70]"
+   }
+  },
+  {
+   "D": 8,
+   "right": "A1+A1",
+   "shift": "(D8, D8, D1 D1')",
+   "norm": 3,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-158 [67 -75 -179 28]",
+    "D8 (2)": "-158 [67 -75 -179 28]",
+    "A1 (M)": "223 [-50 62 175 36]",
+    "A1' (M)": "223 [-50 62 175 36]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(1, 1, D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "charged tachyon",
+    "E8 (2)": "charged tachyon",
+    "D4 (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(1, E7, A1 A1' D1 D1')",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "664 [238 14 399 14]",
+    "E7 (2)": "-1049 [136 -89 -1008 -89]",
+    "A1 (2)": "charged tachyon",
+    "A1 (M)": "charged tachyon",
+    "A1' (M)": "-1049 [-26 -8 -1008 -8]",
+    "A1'' (M)": "-1049 [-26 -8 -1008 -8]",
+    "A1''' (M)": "-1049 [-26 -8 -1008 -8]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(1, E7, D1 D1' D1'' D1''')",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "664 [238 14 399 14]",
+    "E7 (2)": "-1049 [136 -89 -1008 -89]",
+    "A1 (2)": "charged tachyon",
+    "A1 (M)": "charged tachyon",
+    "A1' (M)": "123551 [-26 -8 123593 -8]",
+    "A1'' (M)": "-177261 [-26 -8 -177220 -8]",
+    "A1''' (M)": "-772142 [-26 -8 -772100 -8]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(1, D8, D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "559 [215 -10 363 -10]",
+    "D8 (2)": "charged tachyon",
+    "D4 (M)": "-1428 [-1 18 -1463 18]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(1, D8, D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "699 [246 21 411 21]",
+    "D8 (2)": "-923 [100 -124 -856 -43]",
+    "D4 (M)": "-923 [19 38 -856 -124]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(E7, E7, D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E7 (1)": "10 [129 -96 72 -96]",
+    "A1 (1)": "charged tachyon",
+    "E7 (2)": "10 [129 -96 72 -96]",
+    "A1 (2)": "charged tachyon",
+    "D4 (M)": "-263 [16 35 -347 35]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(E7, E7, D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "-90 [141 -84 -167 21]",
+    "A1 (1)": "-1713 [-5 -230 -1434 -44]",
+    "E7 (2)": "-90 [141 -84 -167 21]",
+    "A1 (2)": "-1713 [-5 -230 -1434 -44]",
+    "D4 (M)": "1 [16 35 -27 -23]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(E7, D8, A1 A1' D1 D1')",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "263 [138 -86 193 18]",
+    "A1 (1)": "-2022 [2 -223 -1683 -118]",
+    "D8 (2)": "-308 [104 -120 -276 -16]",
+    "A1 (M)": "-35 [-26 -7 143 -146]",
+    "A1' (M)": "-399 [-15 4 -416 28]",
+    "A1'' (M)": "-399 [-15 4 -416 28]",
+    "A1''' (M)": "-399 [-15 4 -416 28]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(E7, D8, D1 D1' D1'' D1''')",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "263 [138 -86 193 18]",
+    "A1 (1)": "-2022 [2 -223 -1683 -118]",
+    "D8 (2)": "-308 [104 -120 -276 -16]",
+    "A1 (M)": "-35 [-26 -7 143 -146]",
+    "A1' (M)": "-399 [-15 4 -416 28]",
+    "A1'' (M)": "-399 [-15 4 -416 28]",
+    "A1''' (M)": "-399 [-15 4 -416 28]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(D8, D8, D4)",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-173 [101 -124 -25 -124]",
+    "D8 (2)": "-173 [101 -124 -25 -124]",
+    "D4 (M)": "126 [21 40 24 40]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "D4",
+   "shift": "(D8, D8, D4)",
+   "norm": 3,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-353 [105 -119 -360 21]",
+    "D8 (2)": "-353 [105 -119 -360 21]",
+    "D4 (M)": "309 [15 34 249 11]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(1, 1, D1 D1' U1)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(1, E7, A2 D1 U1)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(1, D8, A2 A2')",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(1, D8, D1 D1' U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(E7, E7, A2 A2')",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(E7, E7, D1 D1' U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(E7, D8, A2 D1 U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(D8, D8, A2 A2')",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-175 [104 -128 -22 -128]",
+    "D8 (2)": "-175 [104 -128 -22 -128]",
+    "A2 (M)": "68 [1 28 11 28]",
+    "A2' (M)": "68 [1 28 11 28]"
+   }
+  },
+  {
+   "D": 6,
+   "right": "A2+A2",
+   "shift": "(D8, D8, D1 D1' U1)",
+   "norm": 3,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-49 [109 -123 -47 13]",
+    "D8 (2)": "-49 [109 -123 -47 13]",
+    "A1 (M)": "103 [-11 16 79 19]",
+    "A1' (M)": "103 [-11 16 79 19]",
+    "U1 (M)": "-100 [-24 3 -90 11]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(1, 1, D5 U1)",
+   "norm": 1,
+   "least_wR2_h": 1.333,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "380 [460 6 -91 6]",
+    "E8 (2)": "380 [460 6 -91 6]",
+    "D5 (M)": "charged tachyon",
+    "U1 (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(1, E7, D1 D5)",
+   "norm": 1,
+   "least_wR2_h": 1.333,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "668 [466 12 179 12]",
+    "E7 (2)": "-281 [274 -181 -193 -181]",
+    "A1 (2)": "charged tachyon",
+    "A1 (M)": "charged tachyon",
+    "A5 (M)": "-281 [69 -79 -193 -79]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(1, E7, A1 D5)",
+   "norm": 1,
+   "least_wR2_h": 1.333,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "668 [466 12 179 12]",
+    "E7 (2)": "-281 [274 -181 -193 -181]",
+    "A1 (2)": "charged tachyon",
+    "A5 (M)": "charged tachyon",
+    "A1 (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(1, D8, E6)",
+   "norm": 1,
+   "least_wR2_h": 1.333,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "581 [450 -5 141 -5]",
+    "D8 (2)": "charged tachyon",
+    "E6 (M)": "-99 [158 11 -278 11]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(1, D8, D5 U1)",
+   "norm": 2,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "E8 (1)": "697 [472 17 191 17]",
+    "D8 (2)": "-342 [210 -245 -164 -143]",
+    "D5 (M)": "-342 [107 -40 -164 -245]",
+    "U1 (M)": "-342 [-29 -177 -164 28]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(E7, E7, E6)",
+   "norm": 1,
+   "least_wR2_h": 1.333,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E7 (1)": "-96 [269 -186 7 -186]",
+    "A1 (1)": "charged tachyon",
+    "E7 (2)": "-96 [269 -186 7 -186]",
+    "A1 (2)": "charged tachyon",
+    "E6 (M)": "173 [170 22 -41 22]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(E7, E7, D5 U1)",
+   "norm": 2,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "E7 (1)": "126 [277 -177 10 16]",
+    "A1 (1)": "-913 [15 -439 -345 -144]",
+    "E7 (2)": "126 [277 -177 10 16]",
+    "A1 (2)": "-913 [15 -439 -345 -144]",
+    "D5 (M)": "36 [106 -42 26 -54]",
+    "U1 (M)": "-417 [-21 -168 -253 25]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(E7, D8, D1 D5)",
+   "norm": 2,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "E7 (1)": "187 [276 -179 77 14]",
+    "A1 (1)": "-1078 [19 -436 -418 -243]",
+    "D8 (2)": "-129 [212 -243 -47 -50]",
+    "A1 (M)": "-398 [3 -144 1 -259]",
+    "A5 (M)": "-39 [76 -71 -63 19]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(E7, D8, A1 D5)",
+   "norm": 2,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "E7 (1)": "187 [276 -179 77 14]",
+    "A1 (1)": "-1078 [19 -436 -418 -243]",
+    "D8 (2)": "-129 [212 -243 -47 -50]",
+    "A5 (M)": "-39 [76 -71 -63 19]",
+    "A1 (M)": "-398 [3 -144 1 -259]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(D8, D8, E6)",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-322 [208 -246 -38 -246]",
+    "D8 (2)": "-322 [208 -246 -38 -246]",
+    "E6 (M)": "264 [173 26 38 26]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "E6",
+   "shift": "(D8, D8, D5 U1)",
+   "norm": 3,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-65 [213 -242 -50 15]",
+    "D8 (2)": "-65 [213 -242 -50 15]",
+    "D5 (M)": "162 [105 -42 90 10]",
+    "U1 (M)": "-442 [-18 -165 -283 24]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(1, 1, A2 D1 D1' U1)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(1, E7, D1 D1' D1'' U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(1, E7, A2 A2' D1 U1)",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(1, D8, A2 A2' A2'')",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(1, D8, A2 D1 D1' U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(E7, E7, A2 A2' A2'')",
+   "norm": 1,
+   "least_wR2_h": 0.667,
+   "note": "1/2-tachyon without momentum TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(E7, E7, A2 D1 D1' U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(E7, D8, D1 D1' D1'' U1)",
+   "norm": 3,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "E7 (1)": "148 [292 -191 43 5]",
+    "A1 (1)": "-696 [29 -454 -287 17]",
+    "D8 (2)": "-63 [226 -257 -40 8]",
+    "A1 (M)": "4 [29 -10 -32 16]",
+    "A1' (M)": "4 [29 -10 -32 16]",
+    "A1'' (M)": "4 [29 -10 -32 16]",
+    "U1 (M)": "-85 [-4 -43 -43 5]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(E7, D8, A2 A2' D1 U1)",
+   "norm": 2,
+   "least_wR2_h": 0.667,
+   "note": "TACHYON"
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(D8, D8, A2 A2' A2'')",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-331 [220 -263 -26 -263]",
+    "D8 (2)": "-331 [220 -263 -26 -263]",
+    "A2 (M)": "52 [41 2 6 2]",
+    "A2' (M)": "52 [41 2 6 2]",
+    "A2'' (M)": "52 [41 2 6 2]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "A2+A2+A2",
+   "shift": "(D8, D8, A2 D1 D1' U1)",
+   "norm": 3,
+   "least_wR2_h": 1.333,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-67 [225 -257 -40 5]",
+    "D8 (2)": "-67 [225 -257 -40 5]",
+    "A1 (M)": "92 [24 -15 72 9]",
+    "A1' (M)": "92 [24 -15 72 9]",
+    "A2 (M)": "77 [44 5 35 -7]",
+    "U1 (M)": "-119 [-3 -42 -77 3]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, 1, A6)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "charged tachyon",
+    "E8 (2)": "charged tachyon",
+    "D6 (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, 1, A1 D1 D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "469 [462 4 -1 4]",
+    "E8 (2)": "469 [462 4 -1 4]",
+    "D4 (M)": "charged tachyon",
+    "A1 (M)": "-1507 [-5 -124 -1253 -124]",
+    "A1' (M)": "-1507 [-5 -124 -1253 -124]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, 1, D1 D1' D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "469 [462 4 -1 4]",
+    "E8 (2)": "469 [462 4 -1 4]",
+    "D4 (M)": "charged tachyon",
+    "A1 (M)": "-1507 [-5 -124 -1253 -124]",
+    "A1' (M)": "-1507 [-5 -124 -1253 -124]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, 1, A1 A1' D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "469 [462 4 -1 4]",
+    "E8 (2)": "469 [462 4 -1 4]",
+    "D4 (M)": "charged tachyon",
+    "A1 (M)": "-1507 [-5 -124 -1253 -124]",
+    "A1' (M)": "-1507 [-5 -124 -1253 -124]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, 1, D6)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "charged tachyon",
+    "E8 (2)": "charged tachyon",
+    "D6 (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, E7, D6)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "662 [474 16 161 11]",
+    "E7 (2)": "143 [271 -187 42 17]",
+    "A1 (2)": "-2888 [11 -447 -2210 -243]",
+    "D6 (M)": "-912 [140 21 -959 -114]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, E7, D1 D1' D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "856 [467 9 372 9]",
+    "E7 (2)": "-1475 [276 -182 -1387 -182]",
+    "A1 (2)": "charged tachyon",
+    "A1 (M)": "charged tachyon",
+    "A1' (M)": "-3586 [14 -106 -3388 -106]",
+    "D4 (M)": "-419 [69 -51 -387 -51]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, E7, A1 D1 D4)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "856 [467 9 372 9]",
+    "E7 (2)": "-1475 [276 -182 -1387 -182]",
+    "A1 (2)": "charged tachyon",
+    "D4 (M)": "-419 [69 -51 -387 -51]",
+    "A1 (M)": "charged tachyon",
+    "A1' (M)": "charged tachyon"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, D6)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E8 (1)": "856 [450 -8 421 -8]",
+    "D8 (2)": "charged tachyon",
+    "D6 (M)": "-1712 [129 9 -1859 9]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, A6)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "856 [470 12 355 19]",
+    "D8 (2)": "-2100 [215 -243 -1897 -175]",
+    "D6 (M)": "11 [139 20 104 -251]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, A1 D1 D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "856 [473 15 355 12]",
+    "D8 (2)": "-1044 [211 -247 -897 -111]",
+    "D4 (M)": "-2100 [80 -40 -1897 -243]",
+    "A1 (M)": "11 [4 -116 104 20]",
+    "A1' (M)": "11 [4 -116 104 20]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, D1 D1' D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "856 [473 15 355 12]",
+    "D8 (2)": "-1044 [211 -247 -897 -111]",
+    "D4 (M)": "-2100 [80 -40 -1897 -243]",
+    "A1 (M)": "11 [4 -116 104 20]",
+    "A1' (M)": "11 [4 -116 104 20]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, A1 A1' D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "856 [473 15 355 12]",
+    "D8 (2)": "-1044 [211 -247 -897 -111]",
+    "D4 (M)": "-2100 [80 -40 -1897 -243]",
+    "A1 (M)": "11 [4 -116 104 20]",
+    "A1' (M)": "11 [4 -116 104 20]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(1, D8, D6)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E8 (1)": "856 [470 12 355 19]",
+    "D8 (2)": "-2100 [215 -243 -1897 -175]",
+    "D6 (M)": "11 [139 20 104 -251]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, D6)",
+   "norm": 1,
+   "least_wR2_h": 1.0,
+   "note": "1/2-tachyon without momentum",
+   "masses": {
+    "E7 (1)": "-27 [270 -188 79 -188]",
+    "A1 (1)": "charged tachyon",
+    "E7 (2)": "-27 [270 -188 79 -188]",
+    "A1 (2)": "charged tachyon",
+    "D6 (M)": "-264 [139 19 -441 19]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, A6)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "-999 [278 -180 -1114 17]",
+    "A1 (1)": "-3955 [23 -435 -3366 -178]",
+    "E7 (2)": "-999 [278 -180 -1114 17]",
+    "A1 (2)": "-3955 [23 -435 -3366 -178]",
+    "D6 (M)": "487 [138 18 394 -63]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, A1 D1 D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "176 [279 -179 64 12]",
+    "A1 (1)": "-1723 [17 -441 -1188 -111]",
+    "E7 (2)": "176 [279 -179 64 12]",
+    "A1 (2)": "-1723 [17 -441 -1188 -111]",
+    "D4 (M)": "-448 [76 -44 -429 -51]",
+    "A1 (M)": "-149 [12 -107 -69 15]",
+    "A1' (M)": "-149 [12 -107 -69 15]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, D1 D1' D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "176 [279 -179 64 12]",
+    "A1 (1)": "-1723 [17 -441 -1188 -111]",
+    "E7 (2)": "176 [279 -179 64 12]",
+    "A1 (2)": "-1723 [17 -441 -1188 -111]",
+    "D4 (M)": "-448 [76 -44 -429 -51]",
+    "A1 (M)": "-149 [12 -107 -69 15]",
+    "A1' (M)": "-149 [12 -107 -69 15]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, A1 A1' D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "176 [279 -179 64 12]",
+    "A1 (1)": "-1723 [17 -441 -1188 -111]",
+    "E7 (2)": "176 [279 -179 64 12]",
+    "A1 (2)": "-1723 [17 -441 -1188 -111]",
+    "D4 (M)": "-448 [76 -44 -429 -51]",
+    "A1 (M)": "-149 [12 -107 -69 15]",
+    "A1' (M)": "-149 [12 -107 -69 15]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, E7, D6)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "-999 [278 -180 -1114 17]",
+    "A1 (1)": "-3955 [23 -435 -3366 -178]",
+    "E7 (2)": "-999 [278 -180 -1114 17]",
+    "A1 (2)": "-3955 [23 -435 -3366 -178]",
+    "D6 (M)": "487 [138 18 394 -63]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, D8, D6)",
+   "norm": 3,
+   "least_wR2_h": 1.5,
+   "note": "",
+   "masses": {
+    "E7 (1)": "86 [281 -177 -32 13]",
+    "A1 (1)": "-606 [11 -447 -191 21]",
+    "D8 (2)": "-87 [214 -244 -72 15]",
+    "D6 (M)": "238 [142 22 61 13]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, D8, D1 D1' D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "267 [276 -181 160 12]",
+    "A1 (1)": "-2840 [22 -435 -2185 -242]",
+    "D8 (2)": "-510 [213 -245 -426 -52]",
+    "A1 (M)": "-273 [5 -114 95 -259]",
+    "A1' (M)": "-1996 [14 -105 -1933 28]",
+    "D4 (M)": "115 [78 -42 67 12]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(E7, D8, A1 D1 D4)",
+   "norm": 2,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "E7 (1)": "267 [276 -181 160 12]",
+    "A1 (1)": "-2840 [22 -435 -2185 -242]",
+    "D8 (2)": "-510 [213 -245 -426 -52]",
+    "D4 (M)": "115 [78 -42 67 12]",
+    "A1 (M)": "-273 [5 -114 95 -259]",
+    "A1' (M)": "-1996 [14 -105 -1933 28]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, D6)",
+   "norm": 2,
+   "least_wR2_h": 2.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-321 [210 -248 -34 -248]",
+    "D8 (2)": "-321 [210 -248 -34 -248]",
+    "D6 (M)": "219 [142 23 31 23]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, A6)",
+   "norm": 3,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-1618 [214 -244 -1603 16]",
+    "D8 (2)": "-1618 [214 -244 -1603 16]",
+    "D6 (M)": "645 [137 18 490 -1]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, A1 D1 D4)",
+   "norm": 3,
+   "least_wR2_h": 1.5,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-50 [214 -244 -33 13]",
+    "D8 (2)": "-50 [214 -244 -33 13]",
+    "D4 (M)": "102 [75 -45 60 12]",
+    "A1 (M)": "-202 [15 -104 -126 13]",
+    "A1' (M)": "-202 [15 -104 -126 13]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, D1 D1' D4)",
+   "norm": 3,
+   "least_wR2_h": 1.5,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-50 [214 -244 -33 13]",
+    "D8 (2)": "-50 [214 -244 -33 13]",
+    "D4 (M)": "102 [75 -45 60 12]",
+    "A1 (M)": "-202 [15 -104 -126 13]",
+    "A1' (M)": "-202 [15 -104 -126 13]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, A1 A1' D4)",
+   "norm": 3,
+   "least_wR2_h": 1.5,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-50 [214 -244 -33 13]",
+    "D8 (2)": "-50 [214 -244 -33 13]",
+    "D4 (M)": "102 [75 -45 60 12]",
+    "A1 (M)": "-202 [15 -104 -126 13]",
+    "A1' (M)": "-202 [15 -104 -126 13]"
+   }
+  },
+  {
+   "D": 4,
+   "right": "D6",
+   "shift": "(D8, D8, D6)",
+   "norm": 3,
+   "least_wR2_h": 1.0,
+   "note": "",
+   "masses": {
+    "D8 (1)": "-1618 [214 -244 -1603 16]",
+    "D8 (2)": "-1618 [214 -244 -1603 16]",
+    "D6 (M)": "645 [137 18 490 -1]"
+   }
+  }
+ ],
+ "warning": "same_string entries with a 1/2-tachyon without momentum have large cancellations and are not reliable"
+}

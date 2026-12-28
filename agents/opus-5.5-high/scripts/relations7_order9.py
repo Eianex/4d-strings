@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, E741
 r"""Order 9 in the 205 stored A2^3 contents with ANY number of pairs from K (task relations-7).
 
 Class t of W of order 3, one class per kind of matter, three families, B = class of QQQL: 3 B = (k + l + 1) t (k, l of R8442).  If k + l is not 2 mod 3, B has order 9 and reduces mod 3 to an ordinary baryon triality (z = 1 or 2 of relations3_order9.pattern).
@@ -6,8 +6,8 @@ Every pair, from W or from K, has class sum 0 mod 3, so step 1 is exact for any 
   1. characters mod 3 with z != 0: three net families of one class per kind, nothing else net; D = 0 by charges on the neutral fields of class 0;
   2. all lifts mod 9 with class of W = 3 where every pair can be massive from W or from K without limit, Yukawas and LLHuHu in W, mu neutral or in W;
   3. D = 0 again on the neutral fields of class 0 mod 9 (linear programme), with every charge broken or with charges left.
-Z27 part: ordinary characters mod 9 (class of W zero) with z = 0 mod 3 and B != 0 mod 9; without them no lift to Z27 can have 3 B = +-t with B in a class divisible by 3.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CACHE.jsonl OUT.jsonl [KEY,KEY]     then     python FILE table OUT.jsonl   (data/relations7_order9.json)
+Not covered: B divisible by 3 in the group of classes (a character with values in Z27).
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CACHE.jsonl OUT.jsonl [KEY,KEY]     then     python FILE table OUT.jsonl DATA.json   (data/relations7_order9.json)
 """
 
 import itertools
@@ -81,23 +81,7 @@ def lifts(c, tree, a0):
                 yield y[h], [int(v) for v in (qq, uu, dd, ll, ee, hu, hd)], bool((hu + hd) % 9 == 0), {k: v for k, v in n.items() if v}, [k for k, v in op.items() if (v - 3) % 9 == 0]
 
 
-def nine(c, tree, p):
-    """Ordinary characters mod 9 over the z = 0 ones mod 3 (class of W zero): how many, and how many with B != 0."""
-    n = m = 0
-    for a0 in p:
-        base = {k: tuple((x[:, c.free] @ a0) % 9 for x in c.cols(k)) for k in {*c.kinds, *(bar(k) for k in c.kinds)}}
-
-        def price(k, ab):
-            d = ab[0] - ab[1]
-            return np.where(((d != 0).sum(1) == 1) & (d.max(1) == 3) if k in FAM else (d == 0).all(1), 0, 1)
-        for y in a0 + 3 * tree.grow(9, 0, price, 0, base).astype(np.int64):
-            v = classes(c, y, 9)
-            n += 1
-            m += (3 * v[0] + v[3]) % 9 != 0
-    return n, m
-
-
-def main(cache, out, keys="", part="lifts"):
+def main(cache, out, keys=""):
     for r in map(json.loads, open(cache)):
         if keys and r["key"] not in keys.split(","):
             continue
@@ -106,10 +90,7 @@ def main(cache, out, keys="", part="lifts"):
         p = scan3(c, tree).astype(np.int64)
         z = [pattern(classes(c, a, 3)) for a in p]
         res = {"key": c.key, "mod 3": len(p), "z": dict(Counter(str(v and v[1]) for v in z)), "D mod 3": Counter(), "rows": Counter(), "kept": []}
-        if part == "nine":
-            res["ordinary mod 9 over z = 0, and with B != 0"] = nine(c, tree, [a for a, v in zip(p, z, strict=True) if v and not v[1]])
-            p = []
-        for a0, v in zip(p, z, strict=False):
+        for a0, v in zip(p, z, strict=True):
             if not v or not v[1]:
                 continue
             f = flat(c, [i for i in c.neu if not c.co[i, c.free] @ a0 % 3])
@@ -121,14 +102,34 @@ def main(cache, out, keys="", part="lifts"):
                 if g:
                     res["kept"].append({"x": y.tolist(), "classes Q u d L e Hu Hd": cl, "mu from K": mu, "from K": n, "allowed": op, "D": word(g), "zero": int((w == 0).sum()), "vevs": g[0]})
         res["rows"] = [[*k, v] for k, v in sorted(res["rows"].items())]
-        res["kept"] = sorted(res["kept"], key=lambda s: (not s["mu from K"], sum(s["from K"].values())))[:20]
+        res["kept"] = sorted(res["kept"], key=lambda s: (not s["mu from K"], sum(s["from K"].values())))[:400]
         res["seconds"] = round(time.time() - t0, 1)
-        print(c.key, res["mod 3"], res["z"], dict(res["D mod 3"]), res.get("ordinary mod 9 over z = 0, and with B != 0"), "solutions", sum(v[-1] for v in res["rows"]), "mu K", sum(v[-1] for v in res["rows"] if v[1] == "mu K"), "with D = 0", sum(v[-1] for v in res["rows"] if v[3] != "none"), res["seconds"], flush=True)
+        print(c.key, res["mod 3"], res["z"], dict(res["D mod 3"]), "solutions", sum(v[-1] for v in res["rows"]), "mu K", sum(v[-1] for v in res["rows"] if v[1] == "mu K"), "with D = 0", sum(v[-1] for v in res["rows"] if v[3] != "none"), res["seconds"], flush=True)
         with open(out, "a") as f:
             f.write(json.dumps(res) + "\n")
 
 
+def table(found, out):
+    """Every solution by k, l mod 3 and D; the contents with some D = 0."""
+    tab, d0, n, three = Counter(), [], 0, []
+    for r in map(json.loads, open(found)):
+        n += 1
+        if r["D mod 3"]:
+            three.append(r["key"])
+        for p, mu, op, d, m in r["rows"]:
+            x = json.loads(p)
+            assert not op and not set(x) - set(KW), "with mu neutral or not, no operator"
+            k, l = (sum(KW[a][i] * b for a, b in x.items()) for i in (0, 1))
+            tab[mu, k % 3, l % 3, d] += m
+            if d != "none":
+                d0.append({"key": r["key"], "from K": x, "k, l": [k, l], "mu": mu, "D": d, "characters": m})
+    res = {"note": __doc__, "contents": n, "with an ordinary triality mod 3": three, "rows (mu, k mod 3, l mod 3, D, characters)": [[*a, b] for a, b in sorted(tab.items())], "with D = 0 by charges": d0}
+    json.dump(res, open(out, "w"), indent=0)
+    print(n, len(three), *res["rows (mu, k mod 3, l mod 3, D, characters)"], *d0, sep="\n")
+
+
+KW = {"Q": (1, 1), "u": (0, -1), "d": (1, -1), "L": (-1, 1), "e": (-1, 0), "(0, 0, 2, 0)": (-1, 2), "(1, 1, 0, 0)": (4, -3)}
 assert HU == bar(L)
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    table(*sys.argv[2:]) if sys.argv[1] == "table" else main(*sys.argv[1:])

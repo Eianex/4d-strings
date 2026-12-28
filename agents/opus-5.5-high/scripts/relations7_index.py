@@ -1,12 +1,12 @@
 # ruff: noqa: E501
 r"""Net number of neutral moduli left by a set of vevs that keeps the class t of W of order 3 (task relations-7).
 
-Classes mod 3 of the character: vevs have class 0, W class t = 1, the gaugino theta = 2 t.  On a generic vev of the neutral fields of class 0 (of the largest D = 0 support when charges are left):
+Classes mod 3 of the character: vevs have class 0, W class t = 1, the gaugino theta = 2 t.  On a vev of the neutral fields of class 0 with D = 0 for the charges and every hidden generator (least squares from a random start):
   nu = (n_0 - b_0) - (n_t - b_t),    n_c neutral fields of class c, b_c broken generators whose image on the vev has class c.
 A field of class 0 can only take a mass with one of class t, so nu is an index: it does not depend on W, only on the classes.  Gravitational anomaly of the Z3 (gravitino -21, dilatino -1, 12 + dim H gauginos, 4 Higgsinos, d components of light extra pairs):
   nu = dim H - 14 - 2 d   mod 3       (d = 6 Q + 3 u + 3 d + 2 L + e, 4 per octet, 3/2 per weak triplet)
+Only characters whose values have order 3 on every neutral field: otherwise net singlets of other classes enter the sum.
 F = 0 leaves at least nu directions free on any solution; an isolated vacuum with generic coefficients needs nu = 0.
-The unbroken group must be the one of a D = 0 vev: in FOUND files of relations3_order9.py D = 0 was only solved for the charges, and the rule may fail there; relations3_hidden.py checks every generator.
 Also the same sum before any vev (raw): sum over all fields of (class - theta) plus theta times (number of roots) plus theta (rank - 22), which must vanish mod 3.
 Run: python FILE DEFS CACHE SCRATCH OUT.json FOUND.jsonl ...      (data/relations7_index.json)
 """
@@ -16,7 +16,7 @@ import sys
 from collections import Counter
 
 import numpy as np
-from relations3_hidden import load
+from relations3_hidden import dterms, load
 from relations3_order9 import Content
 
 DIM = {"Q": 6, "u": 3, "d": 3, "L": 2, "e": 1, "(1, 1, 0, 0)": 4, "(0, 0, 2, 0)": 1.5}
@@ -27,7 +27,7 @@ def dim(t):
 
 
 def rank(z):
-    return int(np.linalg.matrix_rank(np.array(z), 1e-8)) if len(z) else 0
+    return int(np.linalg.matrix_rank(np.array(z), 1e-7)) if len(z) else 0
 
 
 def prepare(ct):
@@ -36,13 +36,19 @@ def prepare(ct):
     return ct
 
 
-def index(ct, zero, tee, on=None):
+def index(ct, zero, tee):
+    """None if D = 0 has no solution on ZERO with every hidden generator; the vev is the solution found from a random start."""
     neu = [int(j) for j in ct.neu]
     at = {j: k for k, j in enumerate(neu)}
-    rng = np.random.default_rng(0)
     v = np.zeros(len(neu), complex)
-    on = zero if on is None else on
-    v[[at[j] for j in on]] = rng.normal(size=len(on)) + 1j * rng.normal(size=len(on))
+    for seed in range(12):                                                      # fields that D = 0 forces to zero go there slowly: take a run with a clear gap
+        b = dterms(ct, [at[j] for j in zero], seed=seed)
+        if b[0] > 1e-20:
+            return None
+        a = np.abs(b[1])
+        if not ((a > 3e-6) & (a < 2e-3)).any():
+            break
+    v[[at[j] for j in zero]] = np.where(a > 1e-3, b[1], 0) / a.max()
     in0, inT = np.isin(neu, zero), np.isin(neu, tee)
     every = [m * v for m in ct.charges] + [e @ v for e in ct.steps]
     b0, bT = rank([w * in0 for w in every]), rank([w * inT for w in every])
@@ -61,7 +67,7 @@ def raw(ct, c):
 def main(defs, cache, tmp, out, *found):
     cs = {r["key"]: r for r in map(json.loads, open(cache))}
     rows, seen, raws, ready = Counter(), set(), {}, {}
-    best = {}
+    best, memo = {}, {}
     for f in found:
         for h in map(json.loads, open(f)):
             key = h["key"]
@@ -85,8 +91,17 @@ def main(defs, cache, tmp, out, *found):
                     continue
                 seen.add(k)
                 cl = (c.co[c.neu][:, c.free] @ np.array(z["x"]) + 3 * c.s * c.co[c.neu][:, c.tors[0]]) % 9
+                if (cl % 3).any():
+                    rows[None, 0, 0, 0, "a character with values of order 9, not used"] += 1
+                    continue
                 zero, tee = ([i for i, u in zip(c.neu, cl, strict=True) if u == w] for w in (0, 3))
-                o = index(ct, zero, tee, z.get("vevs") if z["D"] == "charges left" else None)
+                if (key, *zero) not in memo:
+                    memo[key, *zero] = index(ct, zero, tee)
+                o = memo[key, *zero]
+                if o is None:
+                    rows[None, 0, 0, 0, "no D = 0 with the hidden generators"] += 1
+                    continue
+                z["D"] = "charges left" if o["charges left"] else "every charge broken"
                 d = sum(DIM[a] * n for a, n in z["from K"].items())
                 ok = (o["nu"] - o["dim H"] + 14 + round(2 * d)) % 3 == 0
                 rows[ok, o["dim H"], o["charges left"], o["nu"], z["D"]] += 1

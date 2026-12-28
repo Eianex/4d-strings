@@ -1,5 +1,15 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · A17 en 4D admite un ajuste conjunto del sabor
+
+R2437–39. En el potencial hasta grado cuatro, un punto con rangos 6, 6 y
+17 y residuos inferiores a 10⁻¹¹ ajusta cinco Yukawa y la mezcla compleja
+con el Higgs inferior dominante. Otro conserva los ángulos y anula el
+invariante de CP. Solo son ajustes. Persisten acoplamientos a los demás
+dobletes. Un bloque homogéneo de 75 por 27 mantiene nula la masa up
+localmente. Siguiente paso, proyectar las fuentes y Yukawa de grado seis.
+[Nota y comprobaciones](notes/astra-a17-flavor.md).
+
 ## 28 de diciembre de 2026 · La compensación oculta cambia la prueba dimensional
 
 R2434–36. A nivel dos, si el índice sin masa solo contiene singletes

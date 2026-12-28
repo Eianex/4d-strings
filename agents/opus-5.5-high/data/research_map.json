@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "vivo": 14,
-  "en reserva": 111,
-  "resultado": 84,
-  "descartado": 170,
-  "apartado": 397,
-  "abierto": 168,
+  "vivo": 15,
+  "en reserva": 112,
+  "resultado": 86,
+  "descartado": 175,
+  "apartado": 399,
+  "abierto": 171,
   "candidato": 6,
   "fuera de alcance": 19
  },
@@ -24,7 +24,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo con nuestras partículas (el contenido 27), tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -654,7 +654,7 @@
     "R8540"
    ],
    "reason": "Abierto: con los quarks que se ven, un principio que dijera «como mucho cuatro» cerraría la pregunta. No lo hemos deducido de nada.",
-   "text": "Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas y el cierre por clase; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo."
+   "text": "Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas, el cierre por clase y el número de copias iguales; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo."
   },
   {
    "id": "d4meca",
@@ -743,6 +743,133 @@
    ],
    "reason": "Descartado como manera de elegir cuatro dimensiones: grupo a grupo deja solo el cuatro, pero varios grupos juntos sí abren dimensiones.",
    "text": "Entre cuerdas estables que distinguen manos, con el lado derecho hecho de piezas de orden 3, en ocho dimensiones siempre hay un grupo que abre el plano y en cuatro no siempre. Astra objetó que eso no basta y dio un camino propio que mezcla grupos. Después se hallaron caminos de cuatro campos en las tres cuerdas de cuatro dimensiones: su final es una cuerda de cinco, y en una de ellas, con dos caminos, de seis. Las cuerdas del final son enteros exactos; que el camino acabe en ellas es un argumento físico con apoyo numérico, no una prueba."
+  },
+  {
+   "id": "d4copias",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Que tres familias iguales obliguen a cuatro dimensiones",
+   "cases": "cuerdas con más copias en 8, 6 y 4 dimensiones",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-15.md",
+    "R9162",
+    "R9164-R9166",
+    "R9169"
+   ],
+   "reason": "Descartado como deducción de lo que se ve: en ocho dimensiones hay una cuerda con exactamente tres copias iguales de una mano.",
+   "text": "La cota de la ficha de abajo deja cuatro dimensiones con tres copias, pero pide que toda la energía de un lado de la cuerda sea carga, y ninguna medida lo dice. Sin eso no hay cota: hay tres copias en ocho dimensiones, nueve y dieciséis en seis, y 27 o más en cuatro. La cuerda de ocho no tiene taquiones a primer orden y ya estaba publicada. Sus copias no son quarks: el argumento de los quarks sigue en pie."
+  },
+  {
+   "id": "d4cota",
+   "parent": "d4copias",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "argumento físico o estimación",
+   "name": "La cota: copias × (dimensiones − 2) ≤ 8",
+   "cases": "10, 8, 6 y 4 dimensiones: como mucho 1, 1, 2 y 4 copias",
+   "dates": "28 dic",
+   "sources": [
+    "notes/astra-spin-budget.md",
+    "R2413",
+    "R2414",
+    "agents/opus-5.5-high/reports/origin-14.md",
+    "R9140-R9143",
+    "agents/opus-5.5-high/reports/origin-15.md",
+    "R9160-R9163",
+    "R9174"
+   ],
+   "reason": "Resultado, con hipótesis: si las copias tienen las mismas cargas y toda su energía izquierda es carga, tres solo caben en cuatro dimensiones o menos.",
+   "text": "Juntar N copias da una energía N/2, y alinear sus espines cuesta N² × (D − 2)/16. La prueba corta es de Astra; la primera derivación es nuestra. Descansa en hipótesis técnicas de la teoría, por eso se cuenta como argumento físico. Con supersimetría, los fermiones que no son compañeros de una fuerza son como mucho 0, 0, 2 y 3 en 10, 8, 6 y 4 dimensiones: la primera versión daba uno en ocho y se corrigió. En cuatro dimensiones, el máximo de tres o cuatro ya se conocía para otro tipo de cuerda."
+  },
+  {
+   "id": "copiasenteras",
+   "parent": "d4cota",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Las tres familias enteras como copias de los tres planos",
+   "cases": "masas 0, m, m",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-14.md",
+    "R9144-R9149",
+    "agents/opus-5.5-high/reports/origin-15.md",
+    "R9170-R9172"
+   ],
+   "reason": "Apartado: el charm pesaría como el top, y arreglarlo pide una corrección de media masa del top.",
+   "text": "Hay cuerdas con las tres familias nacidas de los planos y otras con las tres en puntos fijos: lo que se ve no dice cuál. La media vuelta de los tres planos a la vez protegería al Higgs y trataría igual a las tres, pero en la clase ya listada, al romper SO(10), deja los quarks en múltiplos de seis."
+  },
+  {
+   "id": "copiasq",
+   "parent": "d4cota",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "argumento físico o estimación",
+   "name": "¿Y si solo los dobletes de quarks son copias de los planos?",
+   "cases": "una idea, sin modelo",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-15.md",
+    "R9168",
+    "R9170",
+    "R9173",
+    "R9174"
+   ],
+   "reason": "Abierto: así saldrían una familia pesada y dos ligeras, y una vía del protón se retrasaría. Ningún modelo lo realiza todavía.",
+   "text": "Los quarks up y down ligeros tendrían que venir de otro sitio, por ejemplo de puntos fijos. Una fuerza que distinguiera familias tumbaría la idea. Se está buscando en los modelos guardados."
+  },
+  {
+   "id": "d8media",
+   "parent": "d4tope",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones divididas por una media vuelta compensada de orden 4",
+   "cases": "135 680 casos, lista completa",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-13.md",
+    "R9040-R9042",
+    "R9044"
+   ],
+   "reason": "Descartada: es consistente y distingue izquierda de derecha, pero siempre tiene un taquión.",
+   "text": "Con un solo plano, intercambiar dos de sus tres letras es darle media vuelta. Hay que compensarla por el otro lado de la cuerda; sin eso no cuadra. Que exista quiere decir que pedir una media vuelta no elige cuatro dimensiones por consistencia. Vale para tres maneras de reflejar el lado izquierdo."
+  },
+  {
+   "id": "d8mediamas",
+   "parent": "d8media",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Lo mismo con órdenes de 8 a 24",
+   "cases": "búsqueda de unos minutos por caso",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-13.md",
+    "R9042",
+    "R9043"
+   ],
+   "reason": "Abierto: todas las encontradas tienen taquiones, pero la búsqueda es corta y no prueba que no haya ninguna limpia.",
+   "text": "Solo un caso de orden 8 está listado entero, y no deja ninguna. En SU(9)² × U(1)² hay candidatas que pasan la primera criba."
+  },
+  {
+   "id": "d4gasto",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Que las familias y la protección gasten planos y fijen la dimensión",
+   "cases": "contraejemplo con un solo plano",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-13.md",
+    "R9045-R9047"
+   ],
+   "reason": "Descartado: la cuenta da dos planos, no tres, y ninguno de más si las tres copias son un triplete de una fuerza.",
+   "text": "Vale si las familias son los tres puntos quietos de un plano, que es una suposición. Además, la simetría que protege al Higgs nunca forma parte de los giros con los que se construye la cuerda, así que tampoco obliga a intercambiar planos."
   },
   {
    "id": "d4camino",
@@ -3162,16 +3289,136 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Un tercio de vuelta en los tres planos, solo en un lado",
-   "cases": "SO(16) × SO(16) en el toro SU(3)³; 10 cuerdas",
+   "cases": "3117 cuerdas en el punto E₆, lista completa; 15 con masas a un lazo",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-cubic.md",
     "R9064-R9067",
     "R9070",
-    "R9071"
+    "R9071",
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9080-R9091"
    ],
-   "reason": "Abierto: es posible a nivel árbol, sin taquiones y sin acoplos de tres campos, pero no hay todavía un vacío estable.",
-   "text": "En los sectores que crea ese giro, el lado derecho basta para prohibir las dos cosas, sea cual sea el resto. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. A un lazo la energía es positiva y nada fija la intensidad de la cuerda. No contiene el Modelo Estándar; hay modelos publicados de este tipo con tres familias. Las masas a un lazo se están calculando."
+   "reason": "Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón ni contiene el Modelo Estándar.",
+   "text": "En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. De 203 con color, fuerza débil y tres familias de quarks, ninguna admite una hipercarga sencilla con tres familias completas. Nada protege a un Higgs ligero. Falta el lado izquierdo N(E₆⁴)."
+  },
+  {
+   "id": "g3tres",
+   "parent": "giro3",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Con el tercio de vuelta, las familias van de tres en tres en el punto E₆",
+   "cases": "15 351 números; en el punto SU(3)³ hay un 2",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9084-R9086"
+   ],
+   "reason": "Resultado: hay tres planos y se giran igual, y los puntos quietos también dan tres. Fuera de ese punto falla.",
+   "text": "El tercio de vuelta y las cuatro dimensiones los ponemos nosotros, así que no explica nuestras tres familias. En esa lista, el tres es el número más frecuente con SU(5): 144 cuerdas."
+  },
+  {
+   "id": "g3signo",
+   "parent": "giro3",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Una regla para saber qué escalares caen a un lazo",
+   "cases": "cuerda 2064: cuatro campos, los cuatro caen",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9080",
+    "R9081",
+    "R9083"
+   ],
+   "reason": "Descartada: decía que solo podían caer los campos unidos a los fermiones de la ruptura, y un caso hecho para probarla la refuta.",
+   "text": "Queda una regla exacta más modesta: la parte de la fuerza anómala se cancela en toda dirección en la que las fuerzas no frenan."
+  },
+  {
+   "id": "g3lab",
+   "parent": "giro3",
+   "type": "model",
+   "state": "vivo",
+   "certainty": "calculado con código",
+   "name": "Cuerdas 1005 y 1114",
+   "cases": "escalares a +40,6 y +62,4; energía −0,003 y −0,012",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9082"
+   ],
+   "reason": "Vivas como laboratorio: a un lazo todos los escalares suben. No tienen las familias del Modelo Estándar y el dilatón sigue suelto.",
+   "text": "Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. Falta ver dos lazos."
+  },
+  {
+   "id": "m1159",
+   "parent": "giro3",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Cuerda 1159",
+   "cases": "tres familias de SU(5), nueve parejas de más; cuatro direcciones planas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9087",
+    "R9090"
+   ],
+   "reason": "En reserva: tres familias y ningún escalar cargado que caiga a un lazo, pero SU(5) queda entero, las fuerzas fallan por 8,6 y el dilatón está suelto.",
+   "text": "Se han repasado los nueve tipos de escalar, todas las direcciones en las que las fuerzas no frenan y errores de ±8 en las masas. Corregido al integrar: no es un mínimo del todo, porque cuatro direcciones neutras siguen planas a este orden. Faltan dos lazos y otros mínimos, y los campos encendidos no son pequeños."
+  },
+  {
+   "id": "m3020",
+   "parent": "giro3",
+   "type": "model",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Cuerda 3020",
+   "cases": "masa² del campo que rompería SU(5): −4,5 ± 5,4",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9087",
+    "R9089"
+   ],
+   "reason": "Abierto: no se sabe si el campo que rompería SU(5) cae o sube; el error es mayor que el valor.",
+   "text": "Tiene tres familias de SU(5). Una búsqueda de hipercargas quedó a medias, con 23 soluciones."
+  },
+  {
+   "id": "m2826",
+   "parent": "giro3",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas 2826 y 3032",
+   "cases": "campos encendidos: 1,8 y 0,9 en unidades de la cuerda",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9087"
+   ],
+   "reason": "Apartadas: su punto más bajo cae donde la aproximación ya no es fiable, y SU(5) sigue entero.",
+   "text": "Tres familias de SU(5) y todas las direcciones planas hacia arriba, como la 1159."
+  },
+  {
+   "id": "m498",
+   "parent": "giro3",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas 498, 584, 2970 y 2064",
+   "cases": "498: 193 hipercargas, todas con cargas fraccionarias",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-z3.md",
+    "R9080",
+    "R9083",
+    "R9089"
+   ],
+   "reason": "Descartadas: en la 498 y la 584 la energía cae sin límite, la 2970 pierde el color y en la 2064 caen todos los campos.",
+   "text": "La 498 es la única con hipercargas de tres familias exactas, pero usan fuerzas ocultas y dejan partículas sin masa con carga eléctrica fraccionaria. La 2064 se calculó para refutar una regla de signos."
   },
   {
    "id": "m610",
@@ -19443,6 +19690,46 @@
    "a": "j17",
    "b": "o6enteras",
    "label": "la misma hipercarga"
+  },
+  {
+   "a": "d4copias",
+   "b": "d8su9",
+   "label": "es la misma cuerda, a tamaño cualquiera"
+  },
+  {
+   "a": "d4copias",
+   "b": "nfamilias",
+   "label": "las dos preguntas que no se unen"
+  },
+  {
+   "a": "copiasenteras",
+   "b": "wmenos",
+   "label": "otra media vuelta: la de los tres planos"
+  },
+  {
+   "a": "d8media",
+   "b": "d8su9",
+   "label": "se parte de ella"
+  },
+  {
+   "a": "d4gasto",
+   "b": "orden6",
+   "label": "familias en un plano y protección en otro"
+  },
+  {
+   "a": "g3tres",
+   "b": "nfamilias",
+   "label": "otra vez de tres en tres, con el giro puesto"
+  },
+  {
+   "a": "g3tres",
+   "b": "tresorden3",
+   "label": "la misma cuenta, ahora girando solo un lado"
+  },
+  {
+   "a": "m1159",
+   "b": "m610",
+   "label": "las mismas parejas y el mismo fallo de fuerzas"
   }
  ]
 }

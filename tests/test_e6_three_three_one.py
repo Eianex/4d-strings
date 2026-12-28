@@ -4653,3 +4653,46 @@ def test_r8940_r9071_stored_data_of_integration_37():
     for name in ("origin-12", "relations-6", "nosusy-cubic", "m15-degree78", "m15-window"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 37" in text
+
+
+def test_r9040_r9174_stored_data_of_integration_38():
+    """Integration 38: bound on equal copies, order-3 strings, half turns in D = 8."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    # R2413, R9140, R9162: the arithmetic of the bound, both columns, without the scripts
+    raw, matter = {}, {}
+    for d in (10, 8, 6, 4):
+        planes = (d - 2) // 2
+        assert Fraction(planes, 8) + Fraction(10 - d, 16) == Fraction(1, 2)
+        # N copies aligned: weight N / 2, spin cost N^2 n / 8
+        raw[d] = max(n for n in range(1, 20) if Fraction(n, 2) >= Fraction(n * n * planes, 8))
+        assert raw[d] == 8 // (d - 2)
+        # with supersymmetry: D = 10 and 8 have vector multiplets only; D = 4 loses one place
+        matter[d] = {10: 0, 8: 0, 6: raw[d], 4: raw[d] - 1}[d]
+    assert raw == {10: 1, 8: 1, 6: 2, 4: 4} and matter == {10: 0, 8: 0, 6: 2, 4: 3}
+    assert [d for d in (4, 6, 8, 10) if 3 * (d - 2) <= 8] == [4]
+    # counterexamples without p^2 = 2: (D, copies)
+    assert all(n * (d - 2) > 8 for d, n in ((8, 3), (6, 9), (6, 16), (4, 27), (4, 491)))
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ["origin13_test.py", "origin14_test.py", "origin15_test.py", "nosusy_z3_test.py"]
+    zero = "import nosusy_z3_copies as c; r = c.zero_modes(); print(r['zero modes'], r['eaten'])"
+    for how, done in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "20 passed"),
+        (["-c", zero], "38 34"),  # R9087: four neutral directions stay flat
+    ):
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    # R9080, R9082: signs in the fifteen strings (E1s is the supersymmetric control)
+    rows = _stored("nosusy_z3_masses")
+    good = {k for k, v in rows.items() if k != "E1s" and min(r["smooth"] for r in v) > 0}
+    assert len(rows) == 16 and good == {"E1005", "E1114"}
+    search = _stored("origin13_search")
+    assert all(x["least"] is None or x["least"] >= 45 for x in search)
+    for name in ("origin-13", "origin-14", "origin-15", "nosusy-z3", "nosusy-cubic"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 38" in text

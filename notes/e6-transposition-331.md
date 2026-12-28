@@ -6059,7 +6059,7 @@ Informe: `nosusy-cubic.md`.
 
 **No son obligatorios (R9064).** Hay 11 espectros D = 4 sin supersimetría, taquiones ni cúbicos, 9 quirales; ninguno es el Modelo Estándar.
 
-**El giro derecho (R9065, R9066).** E₁ = −½ + Σa/2. Con h = signo de fermiones y cargas *impuesto*, Σa ≥ 1 en todo sector girado solo cabe en D ≤ 6; si además no puede haber escalares malos sin masa, para D ≥ 4 queda D = 4 con (⅓, ⅓, ⅓). Son cotas por arriba: D = 2 tiene más casos. No selecciona D = 4. A un lazo V ≈ +0,2 M_s⁴ (R9070): no hay vacío.
+**El giro derecho (R9065, R9066).** E₁ = −½ + Σa/2. Con h = signo de fermiones y cargas *impuesto*, Σa ≥ 1 en todo sector girado solo cabe en D ≤ 6; si además no puede haber escalares malos sin masa, para D ≥ 4 queda D = 4 con (⅓, ⅓, ⅓). Son cotas por arriba: D = 2 tiene más casos. No selecciona D = 4. A un lazo V ≈ +0,2 M_s⁴ (R9070): no hay vacío. *(Masas a un lazo: sección 333.)*
 
 ## 331. R8940 a R8950: M15 con grado 7 y 8 calculados
 
@@ -6104,6 +6104,85 @@ Ninguno tiene una demostración por simetría.
 
 **Vacíos buenos: ninguno.**
 
+## 332. R2413, R2414, R9140 a R9149 y R9160 a R9174: la cota de copias y su final
+
+Informes: `origin-14.md`, `origin-15.md`; demostración principal: `notes/astra-spin-budget.md` (Astra). H es p² = 2: toda la energía izquierda es carga.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| H, N copias de una mano con el mismo p, D par, localidad de R2413 | N (D − 2) ≤ 8 | dos derivaciones; *heuristic* por las hipótesis de CFT |
+| lo mismo sin H (h_L > 0) | **no hay cota** (R9164 a R9166) | **encontrado**: 3 en D = 8; 9 y 16 en D = 6; 27 y 491 en D = 4 |
+| tres copias y violación de C | **no se deduce D = 4** (R9169) | SU(9)² en D = 8, sin taquión a nivel árbol |
+
+**Prueba corta (R2413).** n = (D − 2)/2 planos. El producto de los N modos de peso 1/2 pesa N/2 y lleva espín N s, con s² = n/4: N/2 ≥ N² n/8, luego N n ≤ 4.
+
+| D | n | N, sin descontar | fermiones de materia con supersimetría (R9162) | escalares, (10 − D)/2 |
+|---:|---:|---:|---:|---:|
+| 10 | 4 | 1 | 0 | 0 |
+| 8 | 3 | 1 | 0 | 1 |
+| 6 | 2 | 2 | 2 | 2 |
+| 4 | 1 | 4 | 3 | 3 |
+
+R9140 daba (10 − D)/2 para todo. En D = 10 y 8 el único fermión es el gaugino. En D = 4 se descuenta la supercarga, salvo si p es una raíz, donde ya *es* el gaugino. Las dos copias de D = 6 pueden ser dos hipermultipletes (120 de U(16)).
+
+**Con otras hipótesis.** Vale para cualquier resto izquierdo cuyo producto con su conjugado solo contenga la identidad (R9163). El color de nivel 2 abre más canales, así que M1 no está cubierto. En D = 5 la parte entera de n deja hasta 4: «D ≤ 4» es para D par.
+
+**El caso de D = 8 (R9164).** p²/2 = 8/9, h_L = 1/9; (84,1) + (1,84) + N (9,9); anomalías 9N = 27 y 10N = 30. Es R8224 leída a radio genérico. En el radio SU(3) las tres llevan cargas distintas con p² = 2 (R9168).
+
+**Masas (R9145, R9170 a R9172).** Q en los planos: matriz cúbica ε_ijk h_k, masas 0, m, m; ya visto en SU(3)⁷ (R7966). Distancia a toda matriz antisimétrica ≥ (m₁ − m₂)/2. m_c/m_t ≥ (c₂c₃)_Q (c₂c₃)_u. Si solo las Q son copias, W = ε Q u h + ε u ū s da columna h × s: una familia pesada (R9173). Sin modelo.
+
+**Media vuelta de los tres planos (R9147, R9148).** λ³ = −1 con la misma fase en los tres. Ejemplo Z₃ con tres 16 de los planos; signos girados sin comprobar. **Límite visto al integrar:** conserva SO(10); sin bosones (3,2) y con dos líneas como mucho, R8563 deja los dobletes en múltiplos de 6.
+
+**Sin supersimetría (R9143).** X → −X sobre E₈ × E₈ en D = 4 tiene cuatro copias: el tres como máximo pide supersimetría o bloques de orden 3. Antecedente de 3 y 4 en D = 4: hep-th/0005067, para branas.
+
+## 333. R9080 a R9091: masas a un lazo con el giro derecho de orden 3
+
+Informe: `nosusy-z3.md`. Unidades g²M_s²/(96π²).
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| D = 4, giro (⅓,⅓,⅓) derecho, h de orden 2 con (−1)^F y cargas | los signos a un lazo no son universales (R9080, R9083) | 13 de 15 con un escalar negativo; 1005 y 1114 con todos positivos (R9082) |
+| además, punto E₆ | todo índice es múltiplo de 3 (R9084) | 15 351 índices, ninguno; en SU(3)³ hay un índice 2 |
+
+**Masa² = parte suave + q·T.** La segunda se anula en toda dirección con D = 0 (R9081). Copias: 3 sin girar, √(27/d) giradas; d = 3 en E₆, 27 en SU(3)³. Con k planos, entre D = 4, 6 y 8 solo D = 4 puede igualar las dos en un número mayor que uno (R9085): el orden 3 está impuesto, D = 2 queda abierto y no se han construido cuerdas en D = 6 ni 8. No selecciona D = 4.
+
+**1159, auditada (R9087).** SU(5) × SU(2) × SU(3) × SU(6) × SU(7) × U(1)⁴, tres familias de SU(5), nueve parejas 5 + 5̄.
+
+- *Comprobado y repetido:* los 152 pesos de los nueve tipos de escalar (× 3 copias); pendiente mínima +40,6 con todos ellos en la condición de Cartan, que acota por abajo cualquier dirección con D = 0; punto con Σ|φ|² = 131 (0,28 M_s²), menor masa no condensada +40,6; con las masas movidas ±8, 48,6 y 32,6.
+- ***Corrección.*** `nosusy_z3_vacuum.py` no ve las copias. Con los (7) y el neutro enteros, 48 campos reales: 38 modos cero, 34 comidos y **4 planos** (`nosusy_z3_copies.py`): el neutro lleva tres copias y V solo ve Σ|φ_c|².
+- *Sin comprobar:* dilatón, dos lazos, otros mínimos, cuárticos a un lazo, y qué levanta los cuatro. Tampoco si pasa lo mismo en 2826, 2970 y 3032.
+
+**Modelo Estándar.** 203 cuerdas con índice 3 en (3,2): 0 hipercargas con solo los U(1) (R9088). 498 con sector oculto: 193, todas con cargas fraccionarias y V sin fondo (R9089). Parejas solo 5 + 5̄: Λ/K = −1, fallo de 8,6 (R9090).
+
+**Corrección a R9071 (R9091):** +0,561 y −0,116 en vez de +0,543 y −0,136. Sigue siendo una silla.
+
+## 334. R9040 a R9047: la media vuelta en D = 8
+
+Informe: `origin-13.md`.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| media vuelta del plano derecho sin compensar | falla en 1/2 (R9040) | demostrado en tres casos |
+| compensada, orden 4 | existe (R9041) y siempre tiene taquión (R9042) | 135 680 cuadrados, lista completa |
+| compensada, órdenes 8 a 24 | nada (R9043) | búsqueda acotada sin éxito: **abierto** |
+| familias = tres puntos de un plano, protección que no las separa | dos planos, D ≤ 6 (R9046) | sin esa hipótesis: (3, 3, 2) en D = 8 con un plano (R9047, con taquiones) |
+
+W → −W no es nunca un elemento del grupo por el que se divide (R9045): la protección no obliga al intercambio de la sección 328.
+
+| clase | estado | motivo |
+|---|---|---|
+| «tres familias iguales ⇒ D = 4» | descartado | sin p² = 2 hay tres copias en D = 8 |
+| cota N (D − 2) ≤ 8 | resultado, con hipótesis | dos derivaciones |
+| familias enteras como copias de los planos | apartado | masas 0, m, m |
+| solo las Q como copias | abierto | sin modelo; en marcha |
+| 1005 y 1114 | vivo, como laboratorio | escalares positivos a un lazo; dilatón suelto |
+| 1159 | en reserva | SU(5) entero, fuerzas mal, cuatro direcciones planas |
+| 3020 / 2826, 3032 / 498, 584, 2970, 2064 | abierto / apartado / descartado | sección 333 y su informe |
+| D = 8, media vuelta compensada: orden 4 / 8 a 24 | descartado / abierto | taquión / búsqueda corta |
+| «familias + protección cuentan planos» | descartado | da dos, y con contraejemplo |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6116,7 +6195,9 @@ Ninguno tiene una demostración por simetría.
 
 ## Siguiente paso
 
-**Lo primero (relaciones, sección 329).** Decidir si A₂³ prohíbe el patrón de una d ligera: demostrar que l ≡ 1 módulo 3 siempre que μ, las parejas y D = 0 van por el Z₃ de W, partiendo de los 26 patrones de `relations6_order9.json`, o terminar los 21 contenidos que faltan. Después, en M15 y en los contenidos de patrón {Q}, buscar un conjunto de vevs con D = 0, todas las parejas con masa y una sola combinación neutra: ahí J es un número y la relación, una prueba. En marcha: `origin-13` (origen), `nosusy-z3` (masas a un lazo con el giro derecho de orden 3) y `m15-balance` (74.1·90 en F(88.0) y 41·74.1·90·100 en F(117.0), con la lista limpia).
+**Lo primero (origen, sección 332).** En los modelos Z₃ supersimétricos guardados, buscar Q en los tres planos y u ligeras en puntos fijos; escribir la matriz de orden 4, Q u h s, y ver si su rango y sus masas salen de los puntos ocupados, sin coeficientes elegidos. Si ninguna u ligera puede estar en puntos con Q en los planos, p² = 2 cae también para las Q. **(Sin supersimetría, sección 333)** La lista completa de `nosusy_z3_class.py` con el lado izquierdo N(E₆⁴), pidiendo SU(3) × SU(2) con tres familias, pendiente positiva y alguna pareja que no sea 5 + 5̄; y, en la 1159, qué levanta las cuatro direcciones planas. **(D = 8, sección 334)** SU(9)² × U(1)² a orden 8: los cuadrados limpios y sus 2¹⁷ mitades. En marcha: `origin-16`, `relations-7`, `m15-balance`.
+
+Anteriores (28 de diciembre, quinta entrada): **Lo primero (relaciones, sección 329).** Decidir si A₂³ prohíbe el patrón de una d ligera: demostrar que l ≡ 1 módulo 3 siempre que μ, las parejas y D = 0 van por el Z₃ de W, partiendo de los 26 patrones de `relations6_order9.json`, o terminar los 21 contenidos que faltan. Después, en M15 y en los contenidos de patrón {Q}, buscar un conjunto de vevs con D = 0, todas las parejas con masa y una sola combinación neutra: ahí J es un número y la relación, una prueba. En marcha: `origin-13` (origen), `nosusy-z3` (masas a un lazo con el giro derecho de orden 3) y `m15-balance` (74.1·90 en F(88.0) y 41·74.1·90·100 en F(117.0), con la lista limpia).
 
 Anteriores (28 de diciembre, cuarta entrada): **Lo primero (viabilidad, sección 327).** Calcular los cuatro coeficientes de M15 que deciden R8886: 80·87 y 41·68·80·103·104·113 en F(88.0), y 68·80 y 41·80·87·100 en F(117.0). Si (c₂/c₁)(c₄/c₃) es menor que 67, esa vía pide vevs mayores que 0,5. **(Origen, sección 325)** Con giros que intercambian planos, ¿hay un sector (g, h) que dé a la vez el tamaño y la mano? **(Origen, sección 324)** Una cuerda con mano y sin taquión sin ningún camino que abra dimensiones: un ejemplo basta para tumbar la pregunta abierta. **(Relaciones, sección 326)** La identidad con supercompañeras y μ. **(Sin supersimetría)** Contar los acoplos cúbicos del 610, el 607 y el 2532 con `origin11_cubic.py`. En marcha: `origin-12`, `relations-6`, `m15-degree78`.
 

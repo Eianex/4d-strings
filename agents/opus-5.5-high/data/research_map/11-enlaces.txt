@@ -296,3 +296,11 @@
 ~tresproton|parejak|la pareja d que esta familia no muestra
 ~tresproton|nfamilias|el tres favorece al protón, no lo elige
 ~j17|o6enteras|la misma hipercarga
+~d4copias|d8su9|es la misma cuerda, a tamaño cualquiera
+~d4copias|nfamilias|las dos preguntas que no se unen
+~copiasenteras|wmenos|otra media vuelta: la de los tres planos
+~d8media|d8su9|se parte de ella
+~d4gasto|orden6|familias en un plano y protección en otro
+~g3tres|nfamilias|otra vez de tres en tres, con el giro puesto
+~g3tres|tresorden3|la misma cuenta, ahora girando solo un lado
+~m1159|m610|las mismas parejas y el mismo fallo de fuerzas

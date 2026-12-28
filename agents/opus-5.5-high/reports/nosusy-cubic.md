@@ -1,5 +1,7 @@
 # Sin supersimetría los acoplos cúbicos no son obligatorios, y solo un giro los prohíbe por sí mismo
 
+> **Nota (integración 38, 28 de diciembre de 2026).** R9071 corregido: las segundas derivadas son +0,561 y −0,116 (R9091). Sigue siendo una silla.
+
 > **Nota (integración 37, 28 de diciembre de 2026).** Registrado como R9060 a R9071. Repetida la prueba dirigida: pasa, 6 de 6. R6103 y R6062 llevan ahora el matiz de la sección 2. El 2532 se registra como «no es un vacío»; el modelo queda apartado, porque el final de su caída no se conoce (R6106).
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9060 a R9079, solo propuestas. Continúa [origin-11.md](origin-11.md) y [cubics-2532.md](cubics-2532.md). Un autor, sin revisar.

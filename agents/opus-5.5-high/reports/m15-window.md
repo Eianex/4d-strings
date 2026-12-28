@@ -8,21 +8,21 @@ Tarea `m15-window`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs pro
 
 **Lo que falla.**
 
-* **La serie no está bajo control en los puntos que cumplen la ventana.** Los dos últimos grados aportan alrededor de la mitad del tamaño de cada ecuación. Al añadir un grado, el fallo de las fuerzas sube a entre 1,1 y 2,5 y hay que volver a mover el punto.
+* **La serie no está bajo control en los puntos que cumplen la ventana.** Los dos últimos grados aportan alrededor de la mitad del tamaño de cada ecuación. Al añadir un grado, el fallo de las fuerzas sube a entre 1,1 y 2,5 y hay que volver a mover el punto. A grado 10, el último grado aporta él solo un 31 %: no se ve que los términos se apaguen.
 * **En la zona donde la serie se ordena mejor, la ventana no se alcanza.** El mejor punto falla las fuerzas por 1,27. Eso es una búsqueda fallida, no una imposibilidad.
 * **Ningún punto cumple todas las pruebas.** Fallan las familias ligeras, los neutrinos y la masa del Higgs.
 
 **Lo que sale.**
 
-* **Existe un cero completo con protón y fuerzas a la vez, a grado 9 (punto B).** Las 28 ecuaciones F y todas las D se anulan (V = 5·10⁻¹³⁹). Las fuerzas fallan por 0,30 en 1/α. Los tres canales del protón por parejas d quedan justo en el límite, y la pareja Q extra queda muy lejos de él.
+* **Existen ceros completos con protón y fuerzas a la vez, a grado 9 (punto B) y a grado 10 (punto D).** Lo que sigue es B. Las 28 ecuaciones F y todas las D se anulan (V = 5·10⁻¹³⁹). Las fuerzas fallan por 0,30 en 1/α. Los tres canales del protón por parejas d quedan justo en el límite, y la pareja Q extra queda muy lejos de él.
 * **Pide compañeras pesadas: 8·10⁷ GeV en B.** Con m_S = 10 TeV el mismo punto falla por 4,0.
 * **El intercambio de parejas d y las fuerzas ya no se excluyen entre sí en M15.** Se alcanzó menos de 0,5 en dos de los tres sorteos a grado 8; el tercero quedó en 0,79 y seguía bajando.
 
 | pregunta | respuesta | estado |
 |---|---|---|
 | ¿Qué vevs faltaban? | los nueve que no estaban entre los 42 | *symbolic*, enteros |
-| ¿Hay ceros con la ventana dentro? | sí, con W cortada a grado 8 o 9 | *numerical*, V < 10⁻¹³⁰, coeficientes sorteados |
-| ¿Persisten con más grados? | a grado 10 el fallo es 0,87 tras cinco minutos de búsqueda | *numerical*, abierto |
+| ¿Hay ceros con la ventana dentro? | sí, con W cortada a grado 8, 9 o 10 | *numerical*, V < 10⁻¹³⁰, coeficientes sorteados |
+| ¿Persisten con más grados? | la ventana sí, a 8, 9 y 10, moviendo el punto cada vez; el punto no se queda quieto | *numerical*, un sorteo |
 | ¿Hay ceros con la ventana y la serie controlada? | no encontrados | búsqueda fallida |
 | ¿Hay una razón por cargas que lo impida? | hay un obstáculo parcial, no una prohibición | *symbolic* hasta grado 9 |
 
@@ -73,14 +73,14 @@ Condiciones impuestas durante la búsqueda, no después: protón por encima del 
 | A | 3, 8 | 0,27 | 2·10⁶ | pasa (1 veces el límite) | 5·10²⁸ (**falla**) | 0,4; 1,4; 0,14 | 47 % |
 | B | 3, 9 | 0,30 | 8·10⁷ | pasa (1 veces el límite) | 7·10³⁷ | 0,4; 1,6; 0,3 | 50 % |
 | C | 3, 9 | 0,53 | 4·10⁷ | pasa (1 veces el límite) | 2·10⁴¹ | 0,4; 0,17; 0,03 | 48 % |
-| D | 3, 10 | 0,87 | 3·10⁸ | pasa (1 veces el límite) | 2·10³⁸ | 0,4; 2,4; 1,2 | 42 % |
+| D | 3, 10 | 0,30 | 3·10⁸ | pasa (1 veces el límite) | 6·10³⁶ | 1; 2,2; 1,5 | 45 % |
 | E | 2, 8 | 0,79 | 2·10⁸ | pasa (1,8 veces el límite) | 7·10³⁵ | 2,1; 2,2; 0,49 | 52 % |
 | F | 1, 8 | 0,36 | 3·10⁶ | pasa (1 veces el límite) | 3·10²⁸ (**falla**) | 4,6; 6,3; 2,7 | 68 % |
 | S | 1, todos | 1,27 | 2·10⁸ | pasa (1,1 veces el límite) | 7·10³⁹ | 0,035; 0,51; 2,2 | no aplicable |
 
 * «Fallo» es el mayor error en 1/α de las tres fuerzas. Pido menos de 0,5.
 * La pareja Q extra es la exigencia que descarta A y F: con m_S en unos 2·10⁶ GeV da vidas por debajo del límite. No estaba impuesta en la búsqueda.
-* El neutrino más pesado va de 3·10⁻⁶ eV (C) a 160 eV (E) y 3·10⁹ eV (F). No está predicho.
+* El neutrino más pesado va de 3·10⁻⁶ eV (C) a 6·10⁴ eV (D) y 3·10⁹ eV (F). No está predicho.
 * En S, W no está cortada: lleva los términos dominantes de cualquier grado (hasta 44) de cada ecuación y de cada masa.
 
 **Los cinco puntos completos de `relations-4`** (allí A a E; no son los de esta tabla). Medí su protón con los tamaños exactos de los cúbicos y cuárticos, y los coeficientes altos de esta tarea. **p → νK⁺ falla en los cinco, entre 10² y 10¹⁴ veces, en los tres sorteos.** Las fuerzas fallan por 1,8 o más con cualquier m_S de la lista. Sus coeficientes altos son otros, así que en ellos F no se anula con mi W: es una estimación de tamaños. Uno de ellos, resuelto de nuevo, fue la salida de las búsquedas de A a F: su punto C.
@@ -125,7 +125,7 @@ El punto S explora la segunda. Tiene v12 = 8·10⁻⁵, pero v13 = 0,3 mantiene 
 * **Impuesto:** protón, top y fuerzas.
 * **Reproducido:** ningún número medido.
 
-**Búsqueda declarada.** Tres sorteos. Por cada uno, un paseo aleatorio de 4 a 20 minutos desde un solo punto. Los pasos van por la familia de ceros, y un programa lineal acerca las fuerzas. Antes hice unos 180 arranques al azar con m_S = 10 TeV. Ninguno cumplió la ventana de forma estable: el mejor quedó en 0,7 y se perdió a grado 9.
+**Búsqueda declarada.** Tres sorteos. Por cada uno, uno o varios paseos aleatorios seguidos, de 4 a 20 minutos en total, desde un solo punto. Los pasos van por la familia de ceros, y un programa lineal acerca las fuerzas. Antes hice unos 180 arranques al azar con m_S = 10 TeV. Ninguno cumplió la ventana de forma estable: el mejor quedó en 0,7 y se perdió a grado 9.
 
 ## 7. Lo que falta para un cálculo completo
 
@@ -143,7 +143,7 @@ El punto S explora la segunda. Tiene v12 = 8·10⁻⁵, pero v13 = 0,3 mantiene 
 * R8703 (numerical, drawn coefficients): *At degree 9 one such zero also passes the extra Q pair, at m_S = 8e7 GeV*.
 * R8704 (numerical): *Those zeros belong to families of ten complex dimensions*.
 * R8705 (numerical): *At those zeros the last two degrees carry about half of every F equation: the series is not controlled*.
-* R8706 (numerical, open): *At degree 10 the same walk reaches a force miss of 0.87*.
+* R8706 (numerical, one draw): *The window is reached again at a cut of degree 10 after moving along the zeros; the last degree carries 31 percent*.
 * R8707 (symbolic to degree 9 and 8): *All terms of F(35.0) contain v12 v41 v74 and all of F(102.1) contain v74 v114*.
 * R8708 (numerical, leading terms of any degree): *A complete zero of M15 with leading terms to degree 44 passes the d-pair proton limits and misses the forces by 1.27*.
 * R8709 (numerical, sizes): *The five stored complete zeros of relations-4 all fail p to nu K+*.

@@ -216,7 +216,7 @@ def main(labels, deg_f, deg_m, r_dress, roof, ms, seconds, rounds, out, forces="
             res.append({"round": it, "status": int(o.status)})
             break
         x = o.x
-        l = x[: t.n]
+        l = x[: t.n]  # noqa: E741
         det = {b: round(float(x[name["det", b]] + len(mw.BLOCKS[b][2] if b != "Hu" else mw.BLOCKS[b][1]) * np.log(mw.GST)), 1) for b in mw.BLOCKS}
         k = t.deeper(l)
         res.append({"round": it, "status": int(o.status), "miss": float(x[name["miss"]]), "bound": float(o.mip_dual_bound), "x": float(x[name["x"]]), "log det": det, "vevs": {v: float(f"{np.exp(z):.2g}") for v, z in zip(t.nm, l, strict=True)}, "added": k})

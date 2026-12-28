@@ -156,7 +156,7 @@ def study(name, x, kmax, st):
     rank = np.linalg.matrix_rank(P, tol=1e-6)
     a, b = np.round(T @ c.T).astype(int), np.round(T @ w).astype(int)
     q = lambda z, d: int(((a == z).all(1) & (b == d)).sum())
-    out = {"x": [(3 * np.r_[v] * 32).round().astype(int).tolist() for v in x], "algebra": [n for n, _ in al], "rank of the massless charges": int(rank), "points Q, Qb, 3, 3b": [q((1, 0), 1), q((0, 1), 1), q((1, 0), 0), q((0, 1), 0)], "U": int((k == 1).sum()), "T": len(T)}
+    out = {"x": [np.round(v, 9).tolist() for v in x], "algebra": [n for n, _ in al], "rank of the massless charges": int(rank), "points Q, Qb, 3, 3b": [q((1, 0), 1), q((0, 1), 1), q((1, 0), 0), q((0, 1), 0)], "U": int((k == 1).sum()), "T": len(T)}
     W = hypercharges(P, c, w, hid, (kmax + 7 / 3) / 2)
     out["sol"] = []
     for y in W:

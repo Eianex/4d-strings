@@ -129,7 +129,8 @@ class LP:
 
 
 class Tree:
-    def __init__(self, L, K=5.0, roof=0.5, dress=0.5, miss=0.5, msr=(1e5, 6e8), xr=(0.75, 1.25), low=-30.0, forces=True, eqs=None, blocks=tuple(HARD), curve=True, tol=2e-3, strict=True, tiny=mf.TINY):
+    def __init__(self, L, K=5.0, roof=0.5, dress=0.5, miss=0.5, msr=(1e5, 6e8), xr=(0.75, 1.25), low=-30.0, forces=True, eqs=None, blocks=tuple(HARD), curve=True, tol=2e-3, strict=True, tiny=mf.TINY, late=False):
+        self.late = late                                                       # the curve is looked at only when every other choice is met
         self.strict, self.tiny = strict, tiny
         self.L, self.d, self.n, self.K, self.p = L, L.d, L.d.n, float(np.log(K)), LP()
         p, n, d = self.p, self.n, L.d
@@ -148,7 +149,7 @@ class Tree:
         self.y, self.S = {}, {}
         if forces:
             self.forces(miss, msr, xr)
-        self.path, self.seen, self.leaf = [], 0, None
+        self.path, self.seen, self.leaf, self.goal = [], 0, None, {}
         g = roof * np.array([0, 0.03, 0.1, 0.2, 0.35, 0.55, 0.77, 1.0])
         self.grid, self.tol = [g], tol
         for _ in range(2):
@@ -183,6 +184,15 @@ class Tree:
     def match(self, b):
         t = [t for t in self.L.e if t[0] == "mass" and t[1] == b and len(self.L.e[t])]
         return [m for m in itertools.combinations(t, HARD[b]) if len({x[2] for x in m}) == HARD[b] == len({x[3] for x in m})]
+
+    def near(self, l0, weight=20.0):
+        """Every programme gives its solution closest to L0 (sum of |l - l0| and of the |v|^2): fewer choices are left open near a good point.  The verdicts do not change."""
+        for i in range(self.n):
+            for v, z, w in ((self.l[i], max(float(l0[i]), -12.0), 1.0 if l0[i] > -5 else 0.1), (self.v2[i], float(np.exp(2 * l0[i])), weight)):
+                t = self.p.new(0.0, 100.0)
+                self.p.row([(v, 1.0), (t, -1.0)], z)
+                self.p.row([(v, -1.0), (t, -1.0)], -z)
+                self.goal[t] = w
 
     # choices --------------------------------------------------------------------
     def rows_of(self, o):
@@ -240,7 +250,7 @@ class Tree:
             g = x[self.y[t]] - v.max()
             if g > eps:
                 out.append((g, ("y", t), [("y", t, j) for j in range(len(v))]))
-        if self.grid:                                                          # |v|^2 against e^(2 l): interval of the vev that is farthest from its curve
+        if self.grid and (not self.late or not out):                           # |v|^2 against e^(2 l): interval of the vev that is farthest from its curve
             g = x[self.v2] - np.exp(2 * np.maximum(l, -20))
             for i in np.argsort(-g)[:3]:
                 k = sum(1 for _, o, _ in self.path if o[0] == "B" and o[1] == i)
@@ -277,7 +287,7 @@ class Tree:
                 out.append(o)
                 if len(out) >= limit:
                     break
-        self.p.aim({})
+        self.p.aim(self.goal)
         return out
 
     def why(self):
@@ -312,6 +322,8 @@ class Tree:
         """True: a leaf that meets every choice (LEAF, PATH); False: EMPTY; None: out of time."""
         self.stop, self.dead, self.active, self.reason, self.last = time.time() + seconds, {}, set(), {}, 0
         self.fail = {}                                                         # how often each choice ended empty: those are looked at first
+        self.p.ok()
+        self.p.aim(self.goal)
         self.p.ok()
         budget = 150
         while True:                                                            # start again with what was learned: which choices fail, which options are dead for no reason at all

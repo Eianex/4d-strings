@@ -121,3 +121,66 @@ Hay que calcular la acción en los cinco dobletes y sus dos conjugados y
 verificar los valores de vacío. Si la dualidad se rompe, si se intercambian
 planos, si hay mezcla con otros bloques o si el triplete no es invariante,
 este argumento no excluye el modelo. Nada de lo anterior selecciona D=4.
+
+## R2407 · Contraste en los soportes originales
+
+**Resultado condicionado, con certificado entero.** Ninguna de las diez
+filas originales pasa simultáneamente los dos filtros de abajo. No se
+excluyen los nueve modelos ni otros soportes. Tampoco se extiende la
+cuenta a los nuevos espectros de order6-hyper.
+
+**Hipótesis adicional.** Los valores de vacío deben preservar el intercambio
+S aun si rompen la simetría de sabor original. Pruebo la elevación cuyo
+cuadrado en los escalares sin giro del primer plano es la media vuelta
+geométrica de ese plano, hasta un carácter gauge diagonal. En la red,
+S² = −I sobre momento y enrollamiento. La acción sobre operadores es
+una hipótesis adicional, no se deduce solo de esa igualdad. Uso la regla
+de order6_z3z3.half_turn en el primer plano en lugar del segundo.
+No incluyo transformaciones que mezclen estados de distinto peso, otras
+fases de la elevación ni simetrías rotas al generar masas.
+
+**Primer filtro.** Al extraer de nuevo los dobletes de los diez registros
+de order6_live, las cantidades de parejas extra son 1, 2, 2, 1, 1, 0,
+0, 0, 0, 1. Solo las filas segunda y tercera cumplen la cota de R2406
+para un triplete inicial invariante con tres ligeros y mezcla conexa.
+
+**Segundo filtro.** Retengo únicamente pesos encendidos cuyas copias
+proceden todas del sector sin giro o de (0,1) y (0,2). Todos sus estados
+con el mismo peso dan el mismo signo en el primer plano. Si p es el
+vector de 16 cargas en unidades de 1/12 y h la paridad (cero o uno), se
+necesita un carácter χ con χ(p) = (−1)^h para cada peso. Una combinación
+entera de peso cero y paridad impar lo impide, pues χ(0) = 1. Sumo la
+columna (0,2) a las columnas (p,h) y compruebo si añadir (0,1) deja
+invariante la forma normal de Hermite. Esto ocurre en nueve filas. En
+la séptima, la fila de paridades ya pertenece al espacio racional generado
+por las filas de cargas, de rango nueve. Este control parcial no la
+excluye, pero carece de parejas Q adicionales.
+
+**Dos certificados cortos.** En el modelo [314,1424,0,1,0] los índices
+1,27,31 de la lista de pesos encendidos (numeración desde cero) suman
+cero en las 16 componentes. En [314,1424,1,0,0] lo mismo ocurre en
+3,18,25. En cada terna un solo campo cambia de signo. Ninguna rotación
+diagonal lo compensa en las tres patas a la vez. No se necesita que el
+producto sea una interacción permitida. Basta que los tres valores sean
+no nulos. Se podría intentar un soporte que apague al menos un campo de
+cada terna y vuelva a satisfacer las ecuaciones de equilibrio.
+
+**Escalas.** Dar masa a las dos parejas no exige masas cercanas a la de la
+cuerda. Si una pareja tiene masa intermedia puede contribuir al recorrido
+de las fuerzas y a la vez quedar fuera de las tres familias observadas.
+No hay contradicción directa con la desigualdad a un bucle de order6-hyper.
+La obstrucción aquí ocurre antes de elegir las masas.
+
+**Reproducción.** Datos y motor del commit c007e18c. El filtro posterior
+es exacto sobre los pesos enteros extraídos. No se certifica el generador
+del espectro ni que las configuraciones sean vacíos completos.
+
+```bash
+D=agents/opus-5.5-high
+mkdir -p local/probe6
+git archive c007e18c "$D/scripts" | tar -x -C local/probe6 --strip-components=3
+git show c007e18c:"$D/data/order6_live.json" > local/ord-live.json
+PYTHONPATH=src:local/probe6 python agents/astra/scripts/dual_support.py local/ord-live.json > local/recheck.json
+cmp local/recheck.json agents/astra/dual_support.json
+python -m pytest -q tests/test_astra_dual_support.py
+```

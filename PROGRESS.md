@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · Los dos soportes mínimos fallan por paridad
+
+**R2407, cálculo entero sobre datos de order6.** Solo dos de las diez
+filas originales alcanzan la cota de R2406. En ambas, tres pesos activos
+suman cero con paridad impar en el primer plano. Si el cuadrado del
+intercambio actúa como la media vuelta geométrica en los campos analizados,
+una compensación gauge diagonal no basta. No se excluyen otros soportes.
+[Certificados y límites](notes/astra-family-duality.md).
+
 ## 28 de diciembre de 2026 · La geometría restringe qué quarks pueden quedar ligeros
 
 **R2405–06, álgebra exacta.** Los dos giros de orden tres y la media

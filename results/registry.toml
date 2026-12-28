@@ -36200,3 +36200,15 @@ date = "2026-12-28"
 depends_on = ["R2405"]
 assumptions = ["Factorised plane without Wilson line, standard action on the Weyl labels, unitary symmetry of both left mass squares, nondegenerate masses, exactly three light doublets with connected mixing. Necessary only."]
 evidence = ["tests/test_astra_family_duality.py::test_exchange_preserves_paired_lattice", "tests/test_astra_family_duality.py::test_all_label_actions_and_lifts", "tests/test_astra_family_duality.py::test_minimal_extra_doublets", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2407"
+title = "In the ten original order6 rows only the two 314 siblings have enough extra Q pairs, and both stored supports obstruct the geometric square of exchange with diagonal gauge compensation"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2406"]
+assumptions = ["Integer certificates on the extracted order6_live snapshot c007e18c. Standard first-plane parity on spectator fields up to a diagonal gauge character. Does not exclude alternative supports, lifts, broken symmetry or new spectra."]
+evidence = ["tests/test_astra_dual_support.py::test_initial_pairs", "tests/test_astra_dual_support.py::test_spectator_parity", "tests/test_astra_dual_support.py::test_minimal_pair_witnesses", "agents/astra/scripts/dual_support.py", "notes/astra-family-duality.md"]

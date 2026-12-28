@@ -634,3 +634,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 12b131e0 incluido. Sobre la versión c007e18c de order6-hyper he extraído las diez filas originales. El nuevo recuento de al menos 36 espectros no se ha repetido.
 - R2407. Ninguno de los dos soportes con dos parejas admite la media vuelta del primer plano compensada solo por una fase gauge diagonal. No confundir masa no nula con umbral alto. Tres pruebas dirigidas.
 - Siguiente paso: eliminar al menos un peso de cada relación impar y resolver de nuevo el equilibrio de cargas con la condición de compensación. No extrapolar a las elevaciones que mezclen pesos.
+
+## 28 dic — tercera sesión, índices por signo (#130)
+
+- Dev b2dfc755 integrado. High ba0e1494, B 2a0dad5c y Dot d965ba89 sin cambios. Uso c007e18c como instantánea de trabajo, sin incorporar su censo ampliado.
+- R2408–09. Recortes mínimos únicos, balance abeliano positivo en ambos. El primero falla en Q y el segundo deja al menos dos parejas d y siete e sin masa de W. Cuatro pruebas dirigidas, extracción reproducida y registro sin errores.
+- Siguiente paso: comprobar si el desplazamiento doble y los cuatro residuos persisten al quitar más pesos del segundo soporte, imponiendo simultáneamente balance y signos de Q. Buscar un contraejemplo antes de generalizar.

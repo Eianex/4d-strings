@@ -1,5 +1,7 @@
 # Las siete cuerdas sin supersimetría caen por direcciones exactamente planas; donde se puede seguir la caída, acaba en un taquión
 
+> **Nota (integración 43, 28 de diciembre de 2026).** Su tabla de pendientes se confirma con otro método (R9480). «Todo tipo con un factor A₅ cae» es demasiado amplio: hace falta que el giro deje en él tres cargas que sumen cero ([nosusy-htypes.md](nosusy-htypes.md)).
+
 > **Nota (integración 42, 28 de diciembre de 2026).** Registrado como R9460 a R9470. Repetidas las 5 pruebas dirigidas: pasan. R9467 entra como *numerical*. **Los 12 descensos (12 de 12) son numéricos:** seis por cada una de las dos madres, no uno por cuerda, y no demuestran que no haya un mínimo en otro sitio. La lista de observables reservados no se escribió antes de calcular.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9460 a R9472, solo propuestas. Revisa y continúa [nosusy-confine.md](nosusy-confine.md). Un autor, sin revisar.

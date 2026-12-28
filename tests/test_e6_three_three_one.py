@@ -4939,3 +4939,76 @@ def test_r9320_r9470_stored_data_of_integration_42():
     for name in ("origin-21", "asym-planes", "nosusy-confine", "nosusy-fall", "relations-9"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 42" in text
+
+
+def test_r9480_r9556_stored_data_of_integration_43():
+    """Integration 43: half turn with four families, two stable strings, plane copies at c 45."""
+    from pathlib import Path
+
+    # R9524 to R9527: the half turn at the point D6
+    half = _stored("origin22_half")["strings"]
+    chiral = [x for x in half if x["net"]]
+    rises = [x for x in chiral if x["masses"] and min(m[2] for m in x["masses"]) > 0]
+    assert (len(half), len(chiral), len(rises)) == (206, 185, 22)
+    assert all(x["neutral"] == [0, 0] for x in chiral)
+    assert all(x["neutral"] != [0, 0] for x in half if not x["net"])  # corrected in R9526
+    assert all(n % 4 == 0 for x in chiral for n, _ in x["copies"])
+    best = [x for x in rises if x["group"] == "A5+A5+A4+A4"]
+    best = max(best, key=lambda x: min(m[2] for m in x["masses"]))
+    assert {m[2] for m in best["masses"]} == {25.94, 101.92} and best["scalars"] == 240
+    # R9530: three families at the point A1^6, masses not computed
+    three = [x for x in _stored("origin22_points") if 3 in x["families"].get("SU(5)", [])]
+    assert [(x["lattice"], x["scalars"], "masses" in x) for x in three] == [
+        ("A11D7E6", 380, False)
+    ]
+    # R9486 to R9491: tallies made again while integrating
+    tally = _stored("nosusy_htypes_tally")
+    stages = tally["stages"]
+    names = ("one class", "up to three classes", "four classes")
+    assert [stages[k]["strings"] for k in names] == [3187, 950, 540]
+    assert [stages[k]["complete"] for k in names] == [15, 0, 0]  # R9489
+    assert [stages[k]["whole charges, masses allowed"] for k in names] == [5, 0, 0]  # R9490
+    unbroken = stages["four classes"]["Standard Model unbroken"]
+    assert len(unbroken) == 9 and stages["four classes"]["families"] == 193  # R9488
+    m22, m23 = [3, 23, 23, 3, 3], [23, 23, 23, 3, 18]
+    vacua = _stored("nosusy_htypes_vacua")["Standard Model unbroken, three families"]
+    vacua = {tuple(x["V"]): x for x in vacua}
+    for v, scalars in ((m22, 120), (m23, 90)):  # R9487
+        x = vacua[tuple(v)]
+        assert v in unbroken and x["on"] == 0 and x["scalars"] == scalars
+        assert x["lightest at the origin"] > 14
+        assert tally["energy"][str(tuple(v))] == {"N": -288, "V / M_s^4": 0.00152}
+    factors = tally["factors"]
+    # 14939 in R9486; the class program skips four of them, whose v lies in L*
+    assert factors["strings without tachyon or supersymmetry"] == 14935
+    # R9547, R9551, R9552, R9555, R9556
+    planes = _stored("asym_planes2")
+    assert planes["mixing"]["with u and d measured"]["largest"] < 2e-4
+    forces = planes["forces: exact hypercharges"]
+    assert len(forces) == 222 and sum(x[5] is not None for x in forces) == 42
+    both = planes["both tests"]["strings"]
+    quarks = [x for x in both if x["quarks, top with 1 vev"] or x["quarks, top with 3 vevs"]]
+    joined = [x for x in both if x["joined at 1/a"]]
+    assert (len(both), len(quarks), len(joined)) == (129, 25, 18)
+    assert {(x["case"], x["kind"]) for x in quarks if x["joined at 1/a"]} == {("A5^4D4 c", 45)}
+    massless = [sum(m is None for m in x["masses mu"]) for x in planes["clean vacua c 45"]]
+    assert sorted(massless) == [1] * 35 + [4]
+    point = planes["c 45, point Higgs"]
+    assert len(point) == 32
+    assert {sum(m is None for m in x["masses mu"]) for x in point} == {2, 3}
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("origin22_test.py", "nosusy_htypes_test.py", "asym_planes2_test.py")
+    names += ("origin19_test.py",)
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )  # fmt: skip
+    assert run.returncode == 0 and "26 passed" in run.stdout, run.stdout[-2000:]
+    for name in ("origin-22", "nosusy-htypes", "asym-planes-2", "origin-19"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 43" in text

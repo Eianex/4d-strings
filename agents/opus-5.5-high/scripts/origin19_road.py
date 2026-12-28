@@ -6,7 +6,7 @@ runs with a new modulus T(z), the period of the triple cover:
     F(z) = (1/3) sum_{a,b mod 3} G(z + a tau + b),   G = U(z) sum_{p in N} q_T^{p_L^2/2} conj( q_T^{p_R^2/2} (c0 + c1 p_R^2 + c2 p_R^4) ).
 U and c do not know the point of the space.  They follow from the letters at SU(9)^2 x U(1)^2, where N = E8 + E8 + (A2 + A2(-1)); then the point SU(3)^9 is a prediction (control).
 T: c(T)/a(T) = Theta_{A2+1}(z p)/Theta_{A2}(z p), a and c the cubic theta functions.
-Run: python FILE [check | masses | nine]
+Run: python FILE [check | masses | nine | shells]
 """
 import itertools
 import sys
@@ -39,8 +39,28 @@ def cubic(T):
     return out
 
 
+def cusp_period(s):
+    """T from a small s = c(T)/a(T), in the nome u = exp(2 pi i T/3): s = u (3 + 3 u^3 + 6 u^6 + 6 u^12)/(1 + 6 u^3 + 6 u^9 + 6 u^12)  (inversion proposed by Astra, R2424)."""
+    u = s / 3
+    for _ in range(4):
+        u = s * (1 + 6 * u**3 + 6 * u**9 + 6 * u**12) / (3 + 3 * u**3 + 6 * u**6 + 6 * u**12)
+    return 3 * np.log(u) / (2j * PI)
+
+
 def modulus(s):
-    """T from s = c(T)/a(T) (c with 3 q^(1/3) + ...), modulo Gamma(3)."""
+    """T from s = c(T)/a(T) (c with 3 q^(1/3) + ...), modulo Gamma(3), and the RELATIVE residual of s.
+    For |s| < .02 the hypergeometric formula loses the digits of 1 - (1 - s^3), so there the nome is inverted directly (R2424, corrected in integration 43)."""
+    s = np.asarray(s, complex)
+    small = np.abs(s) < .02
+    T = np.empty(s.shape, complex)
+    if small.any():
+        T[small] = cusp_period(s[small])
+    if not small.all():
+        T[~small] = far_period(s[~small])
+    return T, np.abs(ratio(T) / s - 1)
+
+
+def far_period(s):
     x = s**3
     T = 1j / np.sqrt(3) * hyp2f1(1 / 3, 2 / 3, 1, 1 - x) / hyp2f1(1 / 3, 2 / 3, 1, x)
     # cube root: T -> T + n; the series is safe after T -> -1/T for small Im T, so compare there
@@ -53,7 +73,7 @@ def modulus(s):
         f = ratio(best) - s
         step = f * 2 * h / (ratio(best + h) - ratio(best - h))
         best = best - np.where(np.abs(step) < .2 * best.imag, step, 0)
-    return best, np.abs(ratio(best) - s)
+    return best
 
 
 def ratio(T):
@@ -76,7 +96,7 @@ def blocks(z, tau):
     z = np.asarray(z, complex).ravel()
     pl = plane(AL, WL, z[:, None] * RHO, tau, Z3, Z3)
     T, err = modulus(pl[1] / pl[0])
-    assert err.max() < 1e-5, err.max()
+    assert err.max() < 1e-7, err.max()                                 # relative residual
     th = thetas(T)
     det = th[0][0] * th[1][1] - th[1][0] * th[0][1]
     J = ((0, 1), (0, -1), (.5, 1))
@@ -170,7 +190,8 @@ def reduced(z, tau):
 
 
 def a2(k, cap):
-    m = np.arange(-9, 10)
+    n = max(9, int(np.ceil(np.sqrt(2 * cap / 3))) + 1)
+    m = np.arange(-n, n + 1)
     a, b = (x.ravel() for x in np.meshgrid(m, m, indexing="ij"))
     x = a[:, None] * AL[0] + b[:, None] * AL[1] + k * WL
     e1 = AL[0] / np.sqrt(2)
@@ -299,9 +320,10 @@ class Node:
             f = f + (np.exp(2j * PI * x[:, None] * a) * np.conj(np.exp(2j * PI * x[:, None] * b) * sum(c[:, None] * (2 * b)**i for i, c in enumerate(co)))) @ k
         return U * f
 
-    def value(self, A, B, m, split=False):
-        """tau_2 int d^2z F, by analytic continuation of the powers at z = 0."""
-        t = sum(w @ self.sum(q, A, B, m) for w, q in self.out)
+    def value(self, A, B, m, split=False, wide=None):
+        """tau_2 int d^2z F, by analytic continuation of the powers at z = 0.  wide: the vectors up to a higher shell (12 or more) for the images translated by tau and 2 tau, where
+        large terms cancel (R2424)."""
+        t = sum(w @ self.sum(q, *(wide if wide and i >= 3 else (A, B, m))) for i, (w, q) in enumerate(self.out))
         t = t + self.disc[0] @ self.sum(self.disc[1], A, B, m)
         z, n, near = self.start * self.ph, np.arange(self.nc), []
         for x, U, co in self.cusp:
@@ -341,13 +363,13 @@ def grid(n=5, top=4., m=6):
     return out
 
 
-def masses(points, top=3.4, n=5, m=7, start=.2):
+def masses(points, top=3.4, n=5, m=7, start=.2, wide=None):
     """m^2 in the units of origin-18 at each point (A, B, m), and its tail above top, with the integrand falling as tau_2^-2 (exact for massless loops only)."""
     tot, last = np.zeros(len(points)), np.zeros(len(points))
     nd = grid(n, top, m)
     for i, (tau, w) in enumerate(nd):
         N = Node(tau, start)
-        v = np.array([N.value(*p).real for p in points]) * FAC
+        v = np.array([N.value(*p, wide=wide and wide[j]).real for j, p in enumerate(points)]) * FAC
         tot += w * v
         if i >= len(nd) - 3:
             last += v / 3
@@ -359,6 +381,12 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["check"]:
         check()
         print("the two classes give the same coefficients, relative error", blocks.err)
+    elif sys.argv[1:] == ["shells"]:                                   # six points of the two tables again, with shells up to 12 in the translated images
+        c = PI / 3
+        pts = [("size", .001, 0), ("size", 1.4, c), ("nine", 0., 0), ("nine", .05, 0), ("nine", .3, 0), ("nine", .8, 0)]
+        a, b = (masses([vectors(*p) for p in pts], wide=x)[0] for x in (None, [vectors(*p, cap=12) for p in pts]))
+        for p, x, y in zip(pts, a, b, strict=True):
+            print(p[0], "boost", p[1], "phase", round(p[2], 3), "m^2, shells up to 5 and up to 12:", x.round(4), y.round(4), flush=True)
     elif sys.argv[1:2] in (["masses"], ["nine"]):
         c = PI / 3                                                     # "size": phase 0 goes to the square torus (t = .2747), 60 degrees opens the plane
         pts = [("size", .001, 0), ("size", .15, 0), ("size", .2747, 0)] + [("size", t, c / 2) for t in (.2, .4)] + [("size", t, c) for t in (.2, .4, .6, .8, 1., 1.2, 1.4)]

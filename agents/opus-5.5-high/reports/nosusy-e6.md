@@ -1,5 +1,7 @@
 # Sin supersimetría cabe el Modelo Estándar en el propio punto, pero ninguna cuerda de la lista da a la vez masas y fuerzas
 
+> **Nota (integración 43, 28 de diciembre de 2026).** R9212, que era una estimación, queda sustituido por R9490: las 211 cuerdas caen, calculado ([nosusy-htypes.md](nosusy-htypes.md)).
+
 > **Nota (integración 42, 28 de diciembre de 2026).** El cero de R9209 depende de pedir carga entera a cada estado sin masa. Con cargas fraccionarias confinadas pasan siete cuerdas ([nosusy-confine.md](nosusy-confine.md)), y ninguna es un vacío ([nosusy-fall.md](nosusy-fall.md)).
 
 > **Nota (integración 40, 28 de diciembre de 2026).** Registrado como R9200 a R9213. Repetidas las 7 pruebas dirigidas: pasan. **Cuánto cubre la demostración de «k_Y nunca es 5/3»:** los porcentajes de la sección 1 (94 % y 97 %) son de las listas completas. Entre las cuerdas con SU(3) × SU(2) × U(1), que son las que importan, cubre 846 de 873 (96,9 %) en E₈ × E₈ × E₆ y 15 426 de 15 906 (97,0 %) en E₆⁴. En el resto lo dice solo la enumeración, que es completa en estos dos retículos. R9203 entra como *numerical*: la implicación es algebraica, el recuento no. La tabla de parejas Q va en pasos de un cuarto; a mano salen 1,45, 1,8, 2,1 y 2,7.

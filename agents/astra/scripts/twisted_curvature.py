@@ -9,8 +9,8 @@ import numpy as np
 @lru_cache(None)
 def layers(cap):
     """Shell counts without the stationary origin, in units of half squared length."""
-    if not 1 <= cap <= 8:
-        raise ValueError("supported cutoffs: 1 to 8")
+    if not 1 <= cap <= 14:
+        raise ValueError("supported cutoffs: 1 to 14")
     n = 3 * cap
     t, c = np.zeros((2, n + 1), dtype=np.int64)
     for k, v in enumerate((t, c)):
@@ -51,9 +51,8 @@ def curvature(q, cap=6):
     )
 
 
-def polar(tau, n, cap=6):
-    """Integrate the nine translates using radial triangles and a strip."""
-    import astra_ref19 as r
+def cell_nodes(tau, n, *, centered=False):
+    """Build normalized nodes using radial triangles and a strip."""
 
     g, w = np.polynomial.legendre.leggauss(n)
     h = min(1.0, tau.imag)
@@ -67,12 +66,23 @@ def polar(tau, n, cap=6):
         ws.extend((w[:, None] * w * rad[:, None] * h / tau.imag / 8).ravel())
     if tau.imag > 1:
         H = tau.imag - 1
-        u, v = np.polynomial.legendre.leggauss(int(n * H) + 4)
+        u, v = np.polynomial.legendre.leggauss((2 * int(n * H / 2) if centered else int(n * H)) + 4)
         m = 2 * n
         z.extend(((np.arange(m) + 0.5) / m + 1j * (0.5 + H * (u[:, None] + 1) / 2)).ravel())
         ws.extend(np.repeat(v * H / (2 * tau.imag * m), m))
     assert abs(sum(ws) - 1) < 1e-10
     z = np.array(z)
+    if centered:
+        # Relabel the nine images modulo three to keep their arguments small.
+        z = np.where(z.imag > tau.imag / 2, z - tau, z)
+        z -= np.round(z.real)
+    return z, np.array(ws)
+
+
+def polar(tau, n, cap=6, *, centered=False):
+    import astra_ref19 as r
+
+    z, ws = cell_nodes(tau, n, centered=centered)
     v = sum(
         np.dot(curvature(r.reduced(z + a * tau + b, tau), cap).real, ws)
         for a in (-1, 0, 1)
@@ -81,18 +91,20 @@ def polar(tau, n, cap=6):
     return v * r.FAC / (3 * tau.imag)
 
 
-def integrate(n, outer, top, cap):
+def integrate(n, outer, top, cap, *, centered=False):
     g, w = np.polynomial.legendre.leggauss(outer)
     low = 0
     for a, wa in zip((g + 1) / 4, w / 2, strict=True):
         b = np.sqrt(1 - a * a)
         for y, wy in zip(b + (g + 1) * (1 - b) / 2, w * (1 - b) / 2, strict=True):
-            low += wa * wy * polar(a + 1j * y, n, cap) / y**2
+            low += wa * wy * polar(a + 1j * y, n, cap, centered=centered) / y**2
     print("low", low, flush=True)
     g, w = np.polynomial.legendre.leggauss(outer + 2)
     total = low
     for y, wy in zip(1 + (g + 1) * (top - 1) / 2, w * (top - 1) / 2, strict=True):
-        v = np.mean([polar(a + 1j * y, n, cap) for a in (1 / 12, 3 / 12, 5 / 12)])
+        v = np.mean(
+            [polar(a + 1j * y, n, cap, centered=centered) for a in (1 / 12, 3 / 12, 5 / 12)]
+        )
         total += wy * v / y**2
         print(y, v, v * y * y, total, flush=True)
     return total, total + v * y * y / (3 * top**3)

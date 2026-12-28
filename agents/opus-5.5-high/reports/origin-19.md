@@ -1,5 +1,7 @@
 # ORIGIN 19: D = 8 sí cae a un lazo, y aparece una segunda clase de cuerdas en D = 8 que también cae
 
+> **Nota (integración 43, 28 de diciembre de 2026).** **El −121 t² no se cita:** Astra lo alarga hasta altura 5 (−134,6) y estima −138 en total, sin cota de la cola (R2423, R2424). Solo está registrado el signo. **Programa corregido:** `origin19_road.modulus` perdía cifras cuando el cociente de funciones theta es pequeño (R2424, de Astra); ahora invierte allí directamente y el control es relativo. Seis masas repetidas con capas hasta 12 en vez de 5 (`origin19_road.py shells`): ningún signo cambia y ninguna se mueve más de 0,1. En SU(3)⁹, donde el valor exacto es 0, el error pasa de 0,12 a 0,04: a t pequeño es del tamaño del resultado.
+
 > **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9260 a R9273. **R9260 entra restringido a los escalares neutros no girados** (R9393): los 243 girados también son neutros en un punto cualquiera y sí ganan masa. **El −121 t² junto a SU(3)⁹ no está certificado:** Astra obtiene el mismo signo y entre −120 y −140 según el corte y la cola, que sigue abierta (R2421, R2422; comparte núcleo y masa común, no es del todo independiente). Se registra el signo. R9273 queda sustituido por R9395. Pasan las 5 pruebas dirigidas.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9260 a R9274, solo propuestas. Revisa y continúa [origin-18.md](origin-18.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
@@ -74,7 +76,7 @@ La dimensión no se impone en ninguna fila: es una variable, y cada dimensión p
 | SU(9)² × U(1)² | línea de Wilson | 78,5 → mínimo 40,7 → sube |
 | **SU(3)⁹** | un plano de E₆, tres ángulos | 0 → **−1,3 → −3,9 → −6,3 → −8,2**; en un ángulo vuelve a subir hasta +49, en otro sigue negativa |
 
-La distancia es el ángulo t del movimiento del retículo. Cerca de SU(3)⁹ la masa² es **−121 t²**. Por la simetría de ese punto, el número es el mismo en sus 18 direcciones reales: **SU(3)⁹ es un máximo de la función**. *Numérico; la igualdad en las 18 direcciones, por simetría.*
+La distancia es el ángulo t del movimiento del retículo. Cerca de SU(3)⁹ la masa² es **−121 t²** (cifra **no certificada**, solo el signo: ver las notas de arriba). Por la simetría de ese punto, el número es el mismo en sus 18 direcciones reales: **SU(3)⁹ es un máximo de la función**. *Numérico; la igualdad en las 18 direcciones, por simetría.*
 
 **Qué significa.** El valle de energía constante existe, pero no es un fondo. En una región abierta que toca SU(3)⁹, 243 campos bajan. Son neutros en un punto cualquiera, así que ninguna fuerza los sujeta. No he calculado dónde acaban: hace falta su cuártico. D = 8 de orden 3 **o queda plana o cae**, nunca queda fija.
 
@@ -160,7 +162,7 @@ No repetí las integrales de masa de 1005 y 1114: uso los valores guardados, +40
 | R9262 | numerical | *D = 8: every odd order above 3 of the right turn has a tachyon, for any left side from a Narain parent (exact count of zeros; linear program for order 15)* |
 | R9263 | symbolic | *D = 8, order 3: the 243 twisted scalars share one mass at every point of the nine-dimensional space* |
 | R9264 | numerical | *Correction of R9244: the (9,9) at SU(9)^2 x U(1)^2 have mass squared +78.6, not +84.0; the integrand falls as tau_2^-2 in D = 8* |
-| R9265 | numerical | *D = 8, order 3: the common mass squared of the twisted scalars is negative in an open region next to SU(3)^9, which is a maximum of it (-121 t^2); lowest value seen -8.2* |
+| R9265 | numerical | *D = 8, order 3: the common mass squared of the twisted scalars is negative in an open region next to SU(3)^9, which is a maximum of it (-121 t^2); lowest value seen -8.2* (registrado solo con el signo) |
 | R9266 | numerical | *D = 8, order 3: along the opening of the plane the twisted mass squared stays positive and grows with the area* |
 | R9267 | numerical | *D = 8, half turn: two tachyon-free strings that violate C, SU(8) x SU(2)^6 and SU(4)^2 x SU(2)^6 up to U(1) factors, with anomalies of Green-Schwarz form* |
 | R9268 | numerical | *D = 8, half turn, first string: the best torus is a maximum of the one-loop energy (-38.6)* |

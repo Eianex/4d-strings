@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 from origin22_half import TOL, Model, components, factors, frames, solve_mod, summary
-from origin23_torus import Integrator, Torus, scalar_masses
+from origin23_torus import Integrator, scalar_masses
 
 NAMES = ["D4D4D4D4D4D4", "E6E6E6E6", "A5A5A5A5D4", "A7A7D5D5", "A9A9D6"]
 

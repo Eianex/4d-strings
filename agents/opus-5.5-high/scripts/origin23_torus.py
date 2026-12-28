@@ -9,6 +9,7 @@ Left sums: p in cosets delta of L_inv; sum over delta of 1, m, m^2 are modular f
 and by the covariance under tau -> -1/tau of the whole set.  Units: MASS of origin22_mass.
 """
 import itertools
+from functools import lru_cache
 from math import comb
 
 import numpy as np
@@ -157,6 +158,7 @@ class Torus:
         assert np.abs(self.E @ self.E.conj().T - np.eye(self.D)).max() < 1e-4, "the dual cosets"
         self.n4 = np.round((self.rep**2).sum(1) * 2).astype(int) % 4            # norm = n4/2 mod 2
         self.norm = [np.round((v**2).sum(1) * 2).astype(int) if len(v) else np.zeros(0, int) for v in self.vec]
+        self.cache = {}
         self.top, self.nl = int(2 * top), len(L.L)                     # 22 left directions in D = 4, 20 in D = 6
 
     def forms(self, val, d, tol=1e-13):
@@ -210,13 +212,13 @@ class Torus:
         self.steps = it
         return c * b, np.abs((u - y) / sc).max(), np.abs(v).max() / np.abs(c).max()
 
-    def left(self, w):
+    def left(self, w, odd=True):
         one = [np.ones(len(v)) for v in self.vec]
         m = [v @ w if len(v) else np.zeros(0) for v in self.vec]
         P = [x * x / 2 - n / (2 * self.nl) for x, n in zip(m, self.norm, strict=True)]     # m^2/2 - p^2/22, p^2 = norm/2
         if not hasattr(self, "F0"):
             self.F0 = self.forms(one, 0)
-        F, D, H = self.F0, self.forms(m, 1), self.forms(P, 2)
+        F, D, H = self.F0, self.forms(m, 1) if odd else (np.zeros((self.D, self.nl + 3)), 0., 0.), self.forms(P, 2)
         self.w = w
         # delta + w
         sh = self.find(self.rep + w)
@@ -238,61 +240,89 @@ class Torus:
         return out
 
     # ------------------------------------------------------------ right side
-    def right(self, k, top=10.):
-        """Histogram of the right vectors: rows (delta of the left, n mod 4 in halves, (p_R^2 - n^2/2) * 4) with sign."""
-        M, acc = self.M, {}
-        g = M.g
+    def right(self, k):
+        """Histogram of the right vectors: rows (delta of the left, n mod 4 in halves, (p_R^2 - n^2/2) * 8, number with sign)."""
+        M = self.M
         key0 = tuple(np.round(4 * k).astype(int))
-        self.cache = getattr(self, "cache", {})
         if key0 in self.cache:
             return self.cache[key0]
+        tab, n = right_table(tuple(M.ord), tuple(tuple(np.r_[x[1], x[2]].tolist()) for x in M.sh), key0), len(M.ord)
+        a, lab = tab[:, 1:1 + n], tab[:, 1 + n:1 + 2 * n]
+        q = 4 * (a @ M.g)                                              # p_L.S_i = right label + (g a)_i / 2, in eighths
+        assert np.abs(q - np.round(q)).max() < 1e-4
+        lab = (lab + np.round(q).astype(int)) % 8
+        look = np.full((4, *M.ord, *([8] * n)), -1)
+        for (c, x, y), i in self.ix.items():
+            look[(c, *x, *y)] = i
+        d = look[(tab[:, 0], *a.T, *lab.T)]
+        assert (d >= 0).all() or len(self.ix) < 4 * int(np.prod(M.ord))**2, "no partner"   # projected out only by a shift trivial on the left
+        out = np.c_[d, tab[:, 1 + 2 * n:]][d >= 0]
+        if len(self.ix) > self.D:                                      # cosets counted once: bosons and fermions may cancel
+            z, ix = np.unique(out[:, :3], axis=0, return_inverse=True)
+            v = np.bincount(ix.ravel(), out[:, 3]).round().astype(int)
+            out = np.c_[z, v][v != 0]
+        self.cache[key0] = out
+        return out
+
+    def first(self, b, top=10.):
+        """(sum of (+-) b.p_R by left coset and p_R^2, list of p_R^2): first moment of the right vectors."""
+        M, out = self.M, np.zeros((self.D, int(8 * top) + 1))
         for a in itertools.product(*(range(o) for o in M.ord)):
-            aa = np.array(a)
-            s = [sum(x * y[i] for x, y in zip(aa, M.sh, strict=True)) for i in (1, 2)]
+            s = [sum(x * y[i] for x, y in zip(a, M.sh, strict=True)) for i in (1, 2)]
+            sh = (M.g @ np.array(a)) / 2
             for c in range(4):
                 U = dvec(M.n, c, s[0], top)
                 for cl, sg in ((1, 1), (2, -1)):
                     R = dvec(4, cl, s[1], top)
-                    if not len(R) or not len(U):
-                        continue
-                    nn = (U * U).sum(1)[:, None] + (R * R).sum(1)[None]
-                    n = (U @ k[:M.n])[:, None] + (R @ k[M.n:])[None]
-                    ok = (nn <= top + TOL) & (n > -2 + TOL) & (n < 2 + TOL)       # one vector for every orthogonal part; the others are in theta_mu
-                    ch = [((U @ x[1])[:, None] + (R @ x[2])[None]) for x in M.sh]
-                    key = np.round(8 * n[ok] / 4).astype(int) % 8                 # n in halves mod 8
-                    assert np.abs(2 * n[ok] - np.round(2 * n[ok])).max() < 1e-6
-                    ln = np.round(8 * (nn[ok] - n[ok]**2 / 2)).astype(int)
-                    lab = 0
-                    for i, h in enumerate(ch):
-                        q = (h[ok] + (g @ aa)[i] / 2) * 8                         # p_L.S_i must be this mod 1
-                        assert np.abs(q - np.round(q)).max() < 1e-4
-                        lab = lab * 8 + np.round(q).astype(int) % 8
-                    cnt = np.bincount((lab * 8 + key) * 200 + ln)
-                    for z in np.flatnonzero(cnt):
-                        (l, kk), x, v = divmod(z // 200, 8), z % 200, cnt[z]
-                        chi = []
-                        for _ in M.sh:
-                            chi.append(int(l % 8))
-                            l //= 8
-                        d = self.ix.get((c, a, tuple(chi[::-1])))
-                        if d is None:                                  # projected out: a shift trivial on the left acts on the right alone
-                            assert len(self.ix) < 4 * int(np.prod(M.ord))**2, "no partner"
-                            continue
-                        acc[d, int(kk), int(x)] = acc.get((d, int(kk), int(x)), 0) + sg * int(v)
-        self.cache[key0] = np.array([(*k, v) for k, v in acc.items() if v])
-        return self.cache[key0]
+                    nn = np.add.outer((U * U).sum(1), (R * R).sum(1))
+                    i, j = np.nonzero(nn <= top + TOL)
+                    ch = np.array([np.round(8 * (U[i] @ x[1] + R[j] @ x[2] + sh[q])).astype(int) % 8 for q, x in enumerate(M.sh)]).T
+                    code = ch @ 8**np.arange(ch.shape[1])
+                    for z in np.unique(code):
+                        k = code == z
+                        d = self.ix.get((c, a, tuple(int(x) for x in ch[k][0])))
+                        if d is not None:
+                            np.add.at(out[d], np.round(8 * nn[i, j][k]).astype(int), sg * (U[i][k] @ b[:M.n] + R[j][k] @ b[M.n:]))
+        return out, np.arange(out.shape[1]) / 8
 
-    def rho(self, H, t):
-        out = np.zeros((self.D, 8), complex)
-        np.add.at(out, (H[:, 0], H[:, 1]), H[:, 3] * np.exp(1j * PI * t * H[:, 2] / 8))
-        return out
+
+@lru_cache(maxsize=None)
+def right_table(ords, shifts, key, top=10.):
+    """Rows (class, sector a.., charges with the shifts in eighths.., n mod 4 in halves, 8 (p_R^2 - n^2/2), bosons - fermions) of the right vectors: the same for every string of a family."""
+    k, X, nu, out = np.array(key) / 4, np.array(shifts), len(key) - 4, []
+    for a in itertools.product(*(range(o) for o in ords)):
+        s = np.array(a) @ X
+        for c in range(4):
+            acc, U = {}, dvec(nu, c, s[:nu], top)
+            for cl, sg in ((1, 1), (2, -1)):
+                R = dvec(4, cl, s[nu:], top)
+                if not len(R) or not len(U):
+                    continue
+                nn = np.add.outer((U * U).sum(1), (R * R).sum(1))
+                n = np.add.outer(U @ k[:nu], R @ k[nu:])
+                ok = (nn <= top + TOL) & (n > -2 + TOL) & (n < 2 + TOL)   # one vector for every orthogonal part; the others are in theta_mu
+                n, nn, lab = n[ok], nn[ok], 0
+                assert np.abs(2 * n - np.round(2 * n)).max(initial=0) < 1e-6
+                for x in X:
+                    q = 8 * np.add.outer(U @ x[:nu], R @ x[nu:])[ok]
+                    assert np.abs(q - np.round(q)).max(initial=0) < 1e-4
+                    lab = lab * 8 + np.round(q).astype(int) % 8
+                cnt = np.bincount((lab * 8 + np.round(2 * n).astype(int) % 8) * 200 + np.round(8 * (nn - n * n / 2)).astype(int))
+                for z in np.flatnonzero(cnt):
+                    acc[int(z)] = acc.get(int(z), 0) + sg * int(cnt[z])
+            for z, v in acc.items():
+                if v:
+                    l, x = divmod(z, 200)
+                    l, kk = divmod(l, 8)
+                    out.append([c, *a, *[(l // 8**i) % 8 for i in range(len(X) - 1, -1, -1)], kk, x, v])
+    return np.array(out)
 
 
 def eta(t):
     return np.exp(1j * PI * t / 12) * np.prod(1 - np.exp(2j * PI * t * np.arange(1, 60)))
 
 
-def scalar_masses(M, I, T=None, verbose=False, one=False):
+def scalar_masses(M, I, T=None, verbose=False, one=False, mean=False):
     """Rows (a, k0, number of real scalars, [m^2 for each k], tail misfit, count misfit, covariance), one per different scalar of M.  one: only one k0 of each scalar (all equal at the point D6)."""
     T = T or Torus(M)
     P, rows = pairs(M), {}
@@ -312,7 +342,7 @@ def scalar_masses(M, I, T=None, verbose=False, one=False):
             continue
         ks = pieces(k0, P)[:1 if one else None]
         assert len(ks), k0
-        rows[key] = [a, k0.tolist(), 2, *I.mass(T, w, ks)]
+        rows[key] = [a, k0.tolist(), 2, *I.mass(T, w, ks, mean)]
         if verbose:
             print("   ", a, k0, np.round(rows[key][3], 3), "tail", np.round(rows[key][4], 1), rows[key][5:], flush=True)
     rows.pop("seen", None)
@@ -341,6 +371,21 @@ def pieces(k0, PAIRS):
             if abs(f @ k0 + 1) < TOL:
                 out.append(k0 + f)
     return out
+
+
+def snap(L, x, n):
+    """The stored shifts have 9 digits: back to the exact vector of L / n."""
+    c = np.linalg.solve(L.G, L.L @ x) * n
+    assert np.abs(c - np.round(c)).max() < 1e-4
+    return np.round(c) @ L.L / n
+
+
+def exact(r):
+    """String of origin22_half.json with its shift restored: with the 9 stored digits origin22_mass loses up to 60 units in a mass."""
+    from origin21_quarter import niemeier
+    from origin22_half import Left, half4
+    L = Left(niemeier(r["lattice"])[0], np.array(r["frame"]))
+    return half4(L, snap(L, np.array(r["v"]), 4))
 
 
 def pairs(M):
@@ -452,14 +497,20 @@ class Integrator:
             return np.zeros(len(self.t))
         lev, ix = np.unique(H[:, 2], return_inverse=True)
         R = np.zeros((T.D * 8, len(lev)))
-        np.add.at(R, (H[:, 0] * 8 + H[:, 1], ix), H[:, 3])
+        np.add.at(R, ((H[:, 0] * 8 + H[:, 1]).astype(int), ix), H[:, 3])
         rho = R @ np.exp(1j * PI * np.outer(lev / 8, self.t))
         return ((aJ.reshape(len(self.t), -1) * rho.T.conj()).sum(1) * self.pre).real
 
-    def mass(self, T, w, ks):
-        """m^2 (units MASS) of the scalar with left vector w for each right vector k, massless tails A, misfit of the tails, misfit of the counts, of the covariance."""
-        data = T.left(w)
+    def mass(self, T, w, ks, mean=False):
+        """mean: only the average over ks; if the set is closed under k -> -k the first moments of the left vectors drop out.   m^2 (units MASS) of the scalar with left vector w for each right vector k, massless tails A, misfit of the tails, misfit of the counts, of the covariance."""
+        closed = all(any(np.abs(x + y).max() < TOL for y in ks) for x in ks)
+        data = T.left(w, odd=not (mean and closed))
         a = self.left(T, data)
+        if mean:
+            H = np.concatenate([T.right(k) for k in ks]).astype(float)
+            H[:, 3] /= len(ks)
+            r = [self.total(self.value(T, a, H), 3 if T.M.n == 6 else 4)]
+            return [-.5 * x[0] * MASS for x in r], [x[1] for x in r], max(x[2] for x in r), max(x[1] for x in data[:3]), max(x[2] for x in data[:3]), [x[3] for x in r]
         r = [self.total(self.value(T, a, T.right(k)), 3 if T.M.n == 6 else 4) for k in ks]
         return [-.5 * x[0] * MASS for x in r], [x[1] for x in r], max(x[2] for x in r), max(x[1] for x in data[:3]), max(x[2] for x in data[:3]), [x[3] for x in r]
 

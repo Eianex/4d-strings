@@ -8,8 +8,7 @@ import sys
 from pathlib import Path
 
 import numpy as np
-from origin22_scan import load
-from origin23_torus import Integrator, Torus, scalar_masses
+from origin23_torus import Integrator, Torus, exact, scalar_masses
 
 DATA = Path(__file__).parents[1] / "data"
 
@@ -24,7 +23,7 @@ if __name__ == "__main__":
         r = S[i]
         if str(i) in done or not r["net"] or not r["masses"]:
             continue
-        T = Torus(load(r))
+        T = Torus(exact(r))
         rows, T = scalar_masses(T.M, I, T, one=True)
         V, n0 = I.energy(T)
         new = sorted({round(float(np.mean(x[3])), 2) for x in rows})

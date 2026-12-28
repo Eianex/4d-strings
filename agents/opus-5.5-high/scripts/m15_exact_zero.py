@@ -1,14 +1,12 @@
-# ruff: noqa: E402, E501, I001
+# ruff: noqa: E402, E501, E741, I001
 r"""Zeros of F and D of M15 with everything calculated to degree 7, moved along their flat directions to where the series of W is under control (task m15-exact).
 
 rho       the growth of the series does not depend on the largest vev but on the products of vevs without any charge: rho = min over the shifts s that leave all products of W alike of max_j g_st Lambda |v_j| e^(q_j s).
           A linear programme; its dual is the neutral product with the largest geometric mean, over all degrees.  A term with k more fields is smaller by rho^k at least.
 control   steps in the tangent space of the zeros that lower rho (one linear programme in the step, s and rho together), Newton after each step
-Run: python FILE LABELS.pkl FIELDS.pkl CACHE.json DEGREE SEED OUT.json [SECONDS]
 """
 
 import json
-import sys
 import time
 from collections import Counter
 from fractions import Fraction
@@ -16,7 +14,6 @@ from itertools import combinations_with_replacement, product
 from math import factorial
 
 import m15_exact as mx  # before controlled_sets_zero, which puts an empty table in the place of the exact coefficients
-import controlled_sets_zero as cz
 import m1_m4_vacuum as mv
 import numpy as np
 from scipy.optimize import linprog
@@ -90,7 +87,7 @@ class Rho:
         return None if s.x is None else nul @ s.x[:q]
 
 
-def control(p, y, seconds=300, width=0.6, low=np.log(1e-12), roof=np.log(0.6), goal=-9.0):
+def control(p, y, seconds=300, width=0.6, low=-27.6, roof=-0.51, goal=-9.0):
     """Zeros with smaller and smaller rho: [(log rho, y)]."""
     r, t0, n = Rho(p), time.time(), p.t.n
     now, path = r(y[:n])[0], []
@@ -181,32 +178,3 @@ def load(p, i):
     o = json.loads(ZEROS.read_text())[i]
     v = dict(zip(o["on"], o["tuned"]["vevs"], strict=True))
     return np.array([v[p.t.c.name[j]] for j in p.t.on]).T.ravel()
-
-
-def main(labels, fields, cache, top, seed, out, seconds="300"):
-    t0 = time.time()
-    p = scaled(mx.problem(labels, fields, cache, int(top), int(seed)))
-    r, n, nm = Rho(p), p.t.n, [p.t.c.name[j] for j in p.t.on]
-    print("terms", len(p.k), "known", int(p.known.sum()), f"misfit {p.worst:.3f}", flush=True)
-    res = []
-    for i in range(5):
-        y0 = load(p, i)
-        a, e = r(y0[:n])
-        print("ABCDE"[i], "stored: rho", round(float(np.exp(a)), 3), {nm[j]: round(float(e[j]), 2) for j in np.flatnonzero(e > 1e-6)}, flush=True)
-        y = p.newton(y0)
-        if y is None:
-            ok, c, y = cz.start(p, 0.6, 0, 500, y0)
-            y = p.newton(y)
-        if y is None:
-            print("  no zero near it", flush=True)
-            continue
-        print("  solved again: rho", round(float(np.exp(r(y[:n])[0])), 3), "largest change of a vev", round(float(np.exp(np.abs(y - y0)[:n].max())), 2), flush=True)
-        now, z, path = control(p, y, float(seconds))
-        x = np.exp(z[:n])
-        print("  moved: rho", f"{np.exp(now):.3g}", len(path), "largest vev", round(float(x.max()), 3), {nm[j]: float(f"{x[j]:.1e}") for j in np.argsort(-x)}, f"{time.time() - t0:.0f} s", flush=True)
-        res.append({"point": "ABCDE"[i], "rho": float(np.exp(now)), "vevs": {nm[j]: [float(z[j]), float(z[n + j])] for j in range(n)}, "path": [round(float(np.exp(q[0])), 4) for q in path]})
-        json.dump(res, open(out, "w"), indent=0)
-
-
-if __name__ == "__main__":
-    main(*sys.argv[1:])

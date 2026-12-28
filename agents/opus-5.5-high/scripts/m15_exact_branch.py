@@ -6,7 +6,7 @@ down      the leading terms of ANY degree that are missing (integer programme, m
 complete  at one point: every missing term of any degree whose effect on the logarithm of a vev, |J^+| times its share, passes EFFECT; exact zeros of the closed rule are left out by hand (OUT)
 judge     70 digits; residual when terms are added WITHOUT moving the point, by degree and by size; box of the drawn coefficients; every drawn coefficient taken away one at a time; masses with drawn coefficients
 State files: JSON {seed, rho, vevs {name: [log, phase]}, added [[equation, "vevs"]]}.  Law of sizes for what is not calculated: (g_st Lambda)^(k - 3), one drawn number per hidden invariant.
-Run: python FILE pool LABELS FIELDS CACHE SEED STARTS OUT.pkl | down LABELS FIELDS CACHE POOL.pkl START ROUNDS OUT.pkl | complete LABELS FIELDS CACHE PATH.pkl NUMBER EFFECT OUT.json | judge LABELS FIELDS CACHE STATE.json OUT.json DRAWS
+Run: python FILE pool LABELS FIELDS CACHE SEED STARTS OUT.pkl | down LABELS FIELDS CACHE POOL.pkl START ROUNDS OUT.pkl | complete LABELS FIELDS CACHE PATH.pkl NUMBER EFFECT OUT.json | judge LABELS FIELDS CACHE STATE.json OUT.json DRAWS | store LABELS FIELDS CACHE STATE.json JUDGED.json OUT.json
 """
 
 import json
@@ -199,6 +199,57 @@ def judge(files, state, out, draws=20):
     json.dump(res, open(out, "w"), indent=0)
 
 
+BLOCK = {"d": ("T", "Tb", "d71"), "e": ("e",), "L": ("Hu", "Hd", "L46"), "W": ("W",)}
+
+
+def moves(p, y, mass=None):
+    """Change of the logarithms of the vevs and of the mass determinants per unit change of log c, for every product of multiplets: dG + J dy = 0, smallest dy."""
+    g = xb.groups(p)
+    f, j = p.every(y)
+    inv = np.linalg.pinv(j, rcond=1e-9)
+    w = np.exp(p.e @ (y[: p.t.n] + 1j * y[p.t.n :])) * p.val * p.w
+    size = np.bincount(p.r, np.abs(w), p.ne)
+    grad = {} if mass is None else {k: sum(mass.logdet(b, y)[1] for b in v) for k, v in BLOCK.items()}
+    names, out = [p.t.c.name[i] for i in p.t.on], []
+    for a in range(g.max() + 1):
+        s = np.flatnonzero(g == a)
+        d = np.bincount(p.r[s], w[s].real, p.ne) + 1j * np.bincount(p.r[s], w[s].imag, p.ne)
+        d /= size
+        rhs = np.zeros((len(f), 2))
+        rhs[: p.ne] = np.c_[d.real, -d.imag]
+        rhs[p.ne : 2 * p.ne] = np.c_[d.imag, d.real]
+        dy = -inv @ rhs
+        big = s[np.argmax(np.abs(w[s]) / size[p.r[s]])]
+        out.append({"F": p.t.c.name[p.f[big]], "vevs": " ".join(names[i] for i in np.repeat(np.arange(p.t.n), p.e[big].astype(int))), "degree": int(p.k[big]), "calculated": bool(p.known[s].all()),
+                    "share": float(np.abs(w[big]) / size[p.r[big]]), "vev": float(np.linalg.norm(dy[: p.t.n], axis=1).max()), "which": names[int(np.argmax(np.linalg.norm(dy[: p.t.n], axis=1)))],
+                    "masses": {k: float(np.linalg.norm(v @ dy)) for k, v in grad.items()}, "group": a})
+    return sorted(out, key=lambda o: -o["vev"])
+
+
+def store(files, state, judged, out):
+    """The zero with 50 digits, all terms of F (a second program can check it), the judgement and the products that move it most."""
+    import copy
+
+    import m15_window as mw                                                # scripts/m15_window.py of task m15-window (branch opus-5.5-high/m15-window) must be in PYTHONPATH
+
+    o, j = json.load(open(state)), json.load(open(judged))
+    p, b = build(files, o["seed"], o["added"])
+    n = p.t.n
+    y = p.newton(np.array([o["vevs"][k] for k in b.names]).T.ravel())
+    good, p.every = p.every, types.MethodType(type(p).every, p)
+    v, y = p.sharp(y)
+    check = mv.export(p, p.last, 50)
+    p.every = good
+    q = copy.copy(p)
+    q.val, q.c = p.val.copy(), list(p.c)
+    m = mw.Masses(q, 9, o["seed"])
+    masses = {k: [float(f"{x:.2g}") for x in np.linalg.svd(m.matrix(k, y)[0], compute_uv=False)] for k in mw.BLOCKS}
+    s = moves(p, y, m)
+    print("masses in units of g_st M_s", masses)
+    print("products that move a vev by more than 0.5 / 0.1 per unit of log c: calculated", *(sum(a["calculated"] and a["vev"] > x for a in s) for x in (0.5, 0.1)), "drawn", *(sum(not a["calculated"] and a["vev"] > x for a in s) for x in (0.5, 0.1)), "of", len(s))
+    json.dump({"model": "3D9BBDB6B447 (M15)", "seed": o["seed"], "V": mp.nstr(v, 4), "rho": o["rho"], "vevs": {b.names[i]: [float(y[i]), float(y[n + i])] for i in range(n)}, "added": o["added"], "judged": j, "masses": masses, "moves": s[:40], "check": check}, open(out, "w"), separators=(",", ":"))
+
+
 def main(what, labels, fields, cache, *a):
     f = labels, fields, cache
     if what == "pool":
@@ -207,6 +258,8 @@ def main(what, labels, fields, cache, *a):
         down(f, a[0], int(a[1]), int(a[2]), a[3])
     elif what == "complete":
         complete(f, a[0], int(a[1]), float(a[2]), a[3], forbid=json.load(open(a[4])) if len(a) > 4 else ())
+    elif what == "store":
+        store(f, *a)
     else:
         judge(f, a[0], a[1], int(a[2]))
 

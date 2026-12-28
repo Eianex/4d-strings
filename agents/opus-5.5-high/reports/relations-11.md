@@ -1,5 +1,7 @@
 # J no se puede eliminar; la única relación sin J falla con los datos, y quedan dos límites que no dependen del vacío
 
+> **Nota (integración 45, 28 de diciembre de 2026).** Registrado como R9645 a R9654. Repetida la prueba dirigida: pasa. Repetidos los recuentos sobre los datos guardados (8 y 197; 11, 3, 4 y 16; los cinco de la sección 7): coinciden. **Corregido:** A2875013B181 es **M17**, no M9 (M9 es A2875013B181:0:2). **Antecedente nuestro que faltaba:** el techo de 2·10⁹ GeV es el de R8743 (6·10⁸, y 1,6·10⁹ con margen), con un margen mayor y 11 contenidos en vez de seis. **Visto al integrar, y estrecha el alcance:** en estos contenidos el Modelo Estándar sale de un grupo mayor, y el informe pone los bosones de fuerza de más en la escala de la cuerda sin decirlo. Si uno pesa unos 2·10¹² GeV, los ocho contenidos de solo d y L **sí** juntan las fuerzas (`relations11_vector.py`). Por eso quedan apartados, no descartados, y «con cualquier vacío» se lee «con cualquier masa de las parejas». El techo de las compañeras y el suelo de las d piden lo mismo. **La prueba declarada antes de calcular, un ancho de α₃ menor de 0,05, falló.**
+
 Tarea `relations-11`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9645 a R9654, solo propuestas, sin revisar. Continúa [relations-10.md](relations-10.md) y se apoya en [triangle.md](triangle.md) y [relations.md](relations.md). La declaración previa está en el commit 3699f80a, anterior a cualquier cálculo.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |
@@ -182,7 +184,7 @@ Los números empeoran. Sin compañeras, y con 1/α = 16, T₁ = 73 y T₂ = −6
 2. Una simetría que iguale las masas de Q, u y e dentro de cada trío pesado. Los tres juntos no mueven las fuerzas, así que d y L pueden quedar libres. Con una Q ligera se llega al mismo número de m_S que en el punto 1. Sin pareja ligera falla, como los 8 contenidos: la simetría sola no basta.
 3. Una medida de E/N distinta de 8/3.
 
-**He mirado ya el recuento del punto 2** (*numerical*, enteros): de los 34 contenidos con una Q ligera, **ninguno** tiene el mismo número de Q, u y e pesadas. Aun con una simetría más fuerte, que igualara las masas de todas las parejas pesadas que no son d ni L, solo cuadran 5: 50, BD376B8C326D, M18 (774B35277CC6), M9 (A2875013B181) y M1 (551D40AD725A). No he buscado esa simetría.
+**He mirado ya el recuento del punto 2** (*numerical*, enteros): de los 34 contenidos con una Q ligera, **ninguno** tiene el mismo número de Q, u y e pesadas. Aun con una simetría más fuerte, que igualara las masas de todas las parejas pesadas que no son d ni L, solo cuadran 5: 50, BD376B8C326D, M18 (774B35277CC6), M17 (A2875013B181) y M1 (551D40AD725A). No he buscado esa simetría.
 
 **Siguiente paso exacto.** Mirar en esos contenidos, solo con cargas, si las masas de Q, u, e, octeto y triplete débil pueden estar igualadas. Es difícil: en general no hay motivo para que una e y un triplete débil pesen lo mismo. Si no, la vía queda cerrada en A2³ y hace falta otra construcción con multipletes de diez completos.
 

@@ -1,0 +1,118 @@
+# ruff: noqa: E501, E741
+r"""D = 8, turns by 1/4 and 1/6: the sectors that do not generate the group, for the shifts left by origin25_scan.py  (task origin-25).
+
+In sector k the states on a right tachyon level obey g^k = 1.  The phase of g is known up to one constant for all the momenta that differ by a vector of C kept by tau, and it is
+v.w - (r_1 + oscillators)/n for the right side, + the angle for each left oscillator.  With gcd(k, N) = s there are s possible values of g; if one class takes all of them, one state has g = 1:
+a tachyon that nothing removes.  Pairs of momenta exchanged by tau give both signs, so for s = 2 they are enough.
+Run: python FILE kind IN.pkl OUT.pkl
+"""
+import pickle
+import sys
+from collections import Counter, defaultdict
+from fractions import Fraction as Fr
+from math import gcd
+
+import numpy as np
+from origin25_frames import FAM, lefts
+from origin25_shifts import Family, right_levels
+
+
+def oscillators(F, k, top):
+    """{(energy, g phase): number} of the left oscillators of sector k with fractional modes, energy <= top."""
+    out = Counter({(Fr(0), Fr(0)): 1})
+    ang = [Fr(a, F.ord) for a in range(F.ord) for _ in range(F.mult[a])] + [Fr(x) for x in F.extra]
+    for al in ang:
+        t = k * al % 1
+        if t == 0:
+            t = Fr(1)
+        new = Counter()
+        for (e, p), z in out.items():
+            i = 0
+            while e + i * t <= top:
+                new[e + i * t, (p + i * al) % 1] += z
+                i += 1
+        out = new
+    return out
+
+
+def sector(F, k, v):
+    """(state of sector k at a tachyon level: none / forced / open, details)."""
+    n, N = F.n, F.N
+    s = gcd(k, N)
+    lev = right_levels(k, n)
+    E0, C, beta, _, _ = F.sector(k)
+    top = max(lev) - E0
+    if top < 0:
+        return "none", {}
+    w = C(k * v + beta, 2 * float(top))
+    if not len(w):
+        return "none", {}
+    e = float(E0) + (w * w).sum(1) / 2
+    osc = oscillators(F, k, top)
+    I = F.I
+    G = np.linalg.solve(I @ I.T, I)                                     # dual basis of I
+    seen, any_ = defaultdict(set), False
+    for i, x in enumerate(w):
+        moved = np.abs(x @ F.T - x).max() > 1e-6
+        for (o, p), _z in osc.items():
+            for l, rs in lev.items():
+                if abs(e[i] + float(o) - float(l)) > 1e-6:
+                    continue
+                any_ = True
+                if moved:
+                    if s == 2:
+                        return "forced", {"moved": True}
+                    continue
+                d = x - k * v - beta
+                # class of d modulo I:  products with a dual basis when d lies in the span of I (always), modulo 1
+                c = tuple(np.round((G @ d) % 1, 4) % 1)
+                for r1, j in rs:
+                    f = (float(v @ x) + float(p) - float(r1 + j) / n) % 1
+                    seen[c].add(round(f * N * 4) % (4 * N))
+    if not any_:
+        return "none", {}
+    for c, f in seen.items():
+        f = sorted(f)
+        assert all((s * (a - f[0])) % (4 * N) == 0 for a in f), (k, f)
+        if len(f) == s:
+            return "forced", {}
+    return "open", {c: sorted(f) for c, f in seen.items()}
+
+
+def h_units(F, v):
+    """Sector of h: momenta with w_R = 0 and w^2 = 1:  number and phases."""
+    if F.n != 4:
+        return None
+    w = F.sector(4)[1](4 * v + F.sector(4)[2], 1.)
+    return int(no_right(F, w - 4 * v).sum())
+
+
+def no_right(F, d):
+    """n = 4, sector of h: momenta w = 4 v + d with w_R = 0.  g^4 has the phase w.phi^2 w/2 = w_R^2 mod 1 on II_(18,2), so d is in the class of C*/C glued to (x + y)/2, the one of norm 1 mod 2."""
+    if not len(d):
+        return np.zeros(0, bool)
+    inside = np.abs(d @ F.L.dual.T - np.round(d @ F.L.dual.T)).max(1) < 1e-6
+    n = (d * d).sum(1) % 2
+    return ~inside & (np.abs(n - 1) < 1e-6)
+
+
+if __name__ == "__main__":
+    kind, out = sys.argv[1], []
+    data = pickle.load(open(sys.argv[2], "rb"))
+    n = FAM[kind][1]
+    N = 2 * n
+    ks = [k for k in range(2, n) if gcd(k, N) > 1]
+    fam = {(L.name, L.label()): L for L in lefts(FAM[kind][0])}
+    for o in data:
+        if not o[9]:
+            continue
+        F = Family(fam[o[1], o[2]], o[5], n, (Fr(1, 4), Fr(3, 4)) if kind == "quarter2" else ())
+        res = Counter()
+        for v in o[9]:
+            st = tuple(sector(F, k, v)[0] for k in ks)
+            res[st] += 1
+            if "forced" not in st:
+                out.append((kind, o[1], o[2], F.ord, F.mult, o[5], v, st, h_units(F, v)))
+        print(o[1], "|", o[2], "order", F.ord, "angles", F.mult, "| shifts", len(o[9]), "| sectors", ks, dict(res), flush=True)
+    pickle.dump(out, open(sys.argv[3], "wb"))
+    print("not decided by these sectors:", len(out), Counter((x[1], x[2], x[7], x[8]) for x in out))

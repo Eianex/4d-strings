@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La masa transversal disminuye en el cálculo truncado
+
+**R2421–22.** Al derivar la suma antes de integrar, el término de momento
+nulo desaparece y la simetría iguala el coeficiente cuadrático en las
+18 direcciones reales. Con el núcleo de origin-19, hasta altura 2,4
+dos mallas dan −120,46 y −120,04. Hasta 3,2 obtenemos −128,53.
+El signo concuerda con el cálculo por desplazamientos finitos. Falta
+controlar la cola antes de asignar un valor al coeficiente completo.
+[Derivación, mallas y límites](notes/astra-twisted-curvature.md).
+
 ## 28 de diciembre de 2026 · La parte masiva decide el signo en 1005
 
 **R2420, numérico.** En 1005 el término sin masa aporta −131,83 a la

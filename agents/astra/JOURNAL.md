@@ -677,3 +677,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 63d7e8a6 incorporado. High a00b3f9f integra R2418–19. B 2a0dad5c y Dot d965ba89 sin cambios. Origin-19 a912603f en borrador corrige las masas en ocho dimensiones, sin alterar la constancia en la familia estudiada.
 - R2420. Signo invertido por los niveles masivos en 1005. Dos tests dirigidos, tres cuadraturas. El valor del potencial no es la curvatura.
 - Siguiente paso: extraer los primeros coeficientes diagonales de nivel 1/6 desde la proyección exacta para sustituir la extrapolación de la cola y medir qué nivel invierte el signo.
+
+## 28 dic — décima sesión, masa transversal en D8 (#130)
+
+- Dev 03c555e6 incorporado. High a00b3f9f, B 2a0dad5c y Dot d965ba89 sin cambios. Prioricé la corrección provisional de origin-19 ede8990b sobre la continuación de R2420.
+- R2421–22. Derivada isotrópica por capas y cuadratura propia con núcleo compartido. Dos tests dirigidos, Ruff limpio y 3005 entradas sin errores. El signo negativo aguanta en tres mallas. La cuarta falla en blocks y queda excluida.
+- Siguiente paso: extraer el término constante horizontal del núcleo derivado en altura grande. Contrastar si y v(y) tiende a constante antes de usar una cola proporcional a 1/y en vez de 1/y². Resolver la pérdida de precisión en el último nodo a altura 3,126.

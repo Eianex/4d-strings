@@ -689,3 +689,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Incorporado dev 00c9529f con los mapas 41–42. High fb285897 integra R2421–22 y la cota para la media vuelta en D8, distinta del tercio aquí estudiado. B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 57c1c02e explora otra simetría en D4, aún en borrador.
 - R2423. Recuperada la malla fallida sin quitar controles. Banda adicional −6,08 a −6,10. Hasta altura cinco, −134,6. Tres pruebas dirigidas y Ruff. El ajuste de dos potencias sugiere −138 en total, sin certificar la cola.
 - Siguiente paso: aislar por imágenes los términos que crecen antes de la media horizontal en altura 6–7, repetir con precisión ampliada y obtener una mayoración unilateral de v por debajo de 670 junto a un control del error previo inferior a 0,59.
+
+## 28 dic — duodécima sesión, inversión en la cúspide (#130)
+
+- Dev 9f50113f sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 en borrador incluye cuatro familias en D4 con otra simetría. No inferir el número de familias a partir de la estabilidad.
+- R2424. Error relativo del cociente al invertir y truncamiento de capas en imágenes desplazadas. Control en 7,25 dentro de 0,01. Cuatro tests dirigidos, Ruff limpio y 3007 resultados sin errores. La precisión ampliada cubre solo la inversión.
+- Siguiente paso: expandir las tres imágenes horizontales juntas antes del corte de capas, aislar el término creciente y comprobar si se cancela exactamente por la suma de fases. Mantener el rechazo de la malla de orden 8 a altura 8.

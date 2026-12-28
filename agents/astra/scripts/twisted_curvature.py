@@ -9,8 +9,8 @@ import numpy as np
 @lru_cache(None)
 def layers(cap):
     """Shell counts without the stationary origin, in units of half squared length."""
-    if not 1 <= cap <= 8:
-        raise ValueError("supported cutoffs: 1 to 8")
+    if not 1 <= cap <= 14:
+        raise ValueError("supported cutoffs: 1 to 14")
     n = 3 * cap
     t, c = np.zeros((2, n + 1), dtype=np.int64)
     for k, v in enumerate((t, c)):
@@ -51,9 +51,8 @@ def curvature(q, cap=6):
     )
 
 
-def polar(tau, n, cap=6, *, centered=False):
-    """Integrate the nine translates using radial triangles and a strip."""
-    import astra_ref19 as r
+def cell_nodes(tau, n, *, centered=False):
+    """Build normalized nodes using radial triangles and a strip."""
 
     g, w = np.polynomial.legendre.leggauss(n)
     h = min(1.0, tau.imag)
@@ -77,6 +76,13 @@ def polar(tau, n, cap=6, *, centered=False):
         # Relabel the nine images modulo three to keep their arguments small.
         z = np.where(z.imag > tau.imag / 2, z - tau, z)
         z -= np.round(z.real)
+    return z, np.array(ws)
+
+
+def polar(tau, n, cap=6, *, centered=False):
+    import astra_ref19 as r
+
+    z, ws = cell_nodes(tau, n, centered=centered)
     v = sum(
         np.dot(curvature(r.reduced(z + a * tau + b, tau), cap).real, ws)
         for a in (-1, 0, 1)

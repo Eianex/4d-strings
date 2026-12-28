@@ -1,4 +1,7 @@
-"""Focused checks of origin17_winding.py. Run: pytest agents/opus-5.5-high/scripts/origin17_test.py -o addopts="""
+"""Focused checks of origin17_winding.py.
+
+Run: pytest agents/opus-5.5-high/scripts/origin17_test.py -o addopts="""
+
 import itertools
 
 import origin17_winding as w
@@ -6,7 +9,7 @@ import pytest
 
 
 def test_known_groups():
-    # controls: torus windings; fundamental groups of the types listed in arXiv:1209.3906, sec. 5.1.3
+    # controls: torus windings; groups of the types in arXiv:1209.3906, sec. 5.1.3
     got = {k: w.classes(*v) for k, v in w.MODELS.items()}
     assert got["circle directions only (T2, no turn)"] == ((2, []), (2, []))
     assert got["T4/Z3 x T2"][1] == (2, [])
@@ -23,7 +26,7 @@ def test_stable_strings_brake_only_all_planes_at_once(name, m):
     sizes = list(itertools.product((1, 50), repeat=3))
     _, got = w.lengths(*w.MODELS[name], m, sizes)
     base = got[0]
-    for s, x in zip(sizes, got):
+    for s, x in zip(sizes, got, strict=False):
         assert abs(x - base * (50 if s == (50, 50, 50) else 1)) < 1e-9
 
 
@@ -34,7 +37,7 @@ def test_chains_and_crossings():
 
 
 def test_supersymmetry_leaves_one_plane():
-    # with one supercharge kept no element turns a single plane, so at most two of three open in a chain
+    # with one supercharge no element turns a single plane: at most two of three open
     for v in w.MODELS.values():
         turns = [t for _, t, _ in w.group(v[0])]
         if len(turns[0]) == 3:

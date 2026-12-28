@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "vivo": 11,
+  "vivo": 12,
   "en reserva": 111,
   "resultado": 84,
-  "descartado": 161,
-  "apartado": 396,
-  "abierto": 163,
+  "descartado": 165,
+  "apartado": 397,
+  "abierto": 167,
   "candidato": 6,
   "fuera de alcance": 19
  },
@@ -552,17 +552,21 @@
    "certainty": "calculado con código",
    "name": "Un mundo de ocho dimensiones que distingue izquierda de derecha",
    "cases": "SU(9) × SU(9) × U(1)²; 414 estados; 45 modelos en 8, 6 y 4 dimensiones",
-   "dates": "27 dic",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin.md",
     "R8224",
     "R8225",
     "agents/opus-5.5-high/reports/origin-2.md",
     "R8304",
-    "R8313"
+    "R8313",
+    "agents/opus-5.5-high/reports/origin-10.md",
+    "R8970",
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8985-R8987"
    ],
    "reason": "Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia.",
-   "text": "Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos, sin calcular su energía. No sabemos si ya estaba publicado."
+   "text": "Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra."
   },
   {
    "id": "d4contra",
@@ -650,7 +654,7 @@
     "R8540"
    ],
    "reason": "Abierto: con los quarks que se ven, un principio que dijera «como mucho cuatro» cerraría la pregunta. No lo hemos deducido de nada.",
-   "text": "Balance del 27 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento y el sitio que ocupan las fuerzas; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo."
+   "text": "Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas y el cierre por clase; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo."
   },
   {
    "id": "d4meca",
@@ -716,6 +720,117 @@
    ],
    "reason": "Descartado como tope: las tres fuerzas medidas ocupan entre 4 y 12 unidades, y en diez dimensiones hay 16.",
    "text": "Con una familia entera y el Higgs basta un bloque que ocupa 8. Para excluir seis dimensiones haría falta una fuerza oculta grande que nadie ha medido, y aun así solo valdría para un equilibrio concreto. La cuenta sí sirve modelo a modelo: por su dirección pendiente, M1 no puede llegar a ocho ni a diez dimensiones. Un autor, sin revisar."
+  },
+  {
+   "id": "d4clase",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Que ningún grupo de campos abra un plano, como razón del cuatro",
+   "cases": "24 redes en ocho dimensiones; tres cuerdas en cuatro",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-9.md",
+    "R8904-R8914",
+    "agents/opus-5.5-high/reports/origin-10.md",
+    "R8960-R8966",
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8980-R8983",
+    "notes/astra-mixed-closure.md",
+    "R2411",
+    "R2412"
+   ],
+   "reason": "Descartado como manera de elegir cuatro dimensiones: grupo a grupo deja solo el cuatro, pero varios grupos juntos sí abren dimensiones.",
+   "text": "Entre cuerdas estables que distinguen manos, con el lado derecho hecho de piezas de orden 3, en ocho dimensiones siempre hay un grupo que abre el plano y en cuatro no siempre. Astra objetó que eso no basta y dio un camino propio que mezcla grupos. Después se hallaron caminos de cuatro campos en las tres cuerdas de cuatro dimensiones: su final es una cuerda de cinco, y en una de ellas, con dos caminos, de seis. Las cuerdas del final son enteros exactos; que el camino acabe en ellas es un argumento físico con apoyo numérico, no una prueba."
+  },
+  {
+   "id": "d4camino",
+   "parent": "d4clase",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Toda cuerda con mano y sin taquión tiene un camino que abre dimensiones?",
+   "cases": "tres de tres en cuatro dimensiones",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-10.md",
+    "R8964",
+    "R8965",
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8963"
+   ],
+   "reason": "Abierto: lo tienen las tres cuerdas conocidas de este tipo. Una sola sin camino tumbaría la idea.",
+   "text": "En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. No se ha mirado en M1 ni en SU(3)⁷."
+  },
+  {
+   "id": "d8noventa",
+   "parent": "d4clase",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones con un cuarto de vuelta",
+   "cases": "2056 desplazamientos listados y 6000 sorteados, cuatro redes de partida",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-10.md",
+    "R8967-R8969"
+   ],
+   "reason": "Abierto: todas las miradas tienen taquión, pero es una muestra y no hay un argumento que lo obligue.",
+   "text": "Aquí las clases de campos son independientes, así que mirar grupo a grupo sí bastaría. Faltan el giro de 60 grados, planos mayores, órdenes por encima de 8 y otras redes."
+  },
+  {
+   "id": "d4lazo",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Que la energía cuántica una el tamaño de un plano con las familias",
+   "cases": "cualquier dimensión, giros que mueven los planos uno a uno",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8984",
+    "R8991"
+   ],
+   "reason": "Descartado a primer orden cuántico si cada giro mueve los planos por separado: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos.",
+   "text": "Está demostrado con sus hipótesis: planos en toros, fermiones derechos libres, giros que conmutan. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Queda fuera el caso en que la cuerda intercambia unos planos con otros, como en M1 y SU(3)⁷. Ese hueco se está mirando."
+  },
+  {
+   "id": "cuerdab",
+   "parent": "d4clase",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "La cuerda de cuatro dimensiones sin supersimetría cerrada por clase",
+   "cases": "498 acoplos de tres campos; 14 taquiones al final del camino",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-9.md",
+    "R8911",
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8988",
+    "R8989"
+   ],
+   "reason": "Descartada como vacío: tres de sus campos se acoplan directamente y al moverla aparece un taquión a primer orden.",
+   "text": "No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría."
+  },
+  {
+   "id": "cubicos",
+   "parent": "cuerdab",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "¿Obliga la falta de supersimetría a esa inestabilidad con dos planos o más?",
+   "cases": "mínimo hallado: 258 acoplos en 5728 pasos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-11.md",
+    "R8988",
+    "R8990"
+   ],
+   "reason": "Abierto: en ocho dimensiones no puede pasar, porque hacen falta al menos dos planos. En seis y en cuatro siempre ha aparecido.",
+   "text": "Se han hecho dos búsquedas de ocho minutos. Un solo ejemplo sin esos acoplos bastaría para decir que no. Falta contarlos en los modelos 610, 607 y 2532. No favorece a las cuatro dimensiones: en esta clase lo estable es ocho."
   },
   {
    "id": "tresorden3",
@@ -805,6 +920,22 @@
    ],
    "reason": "Demostrado con condiciones: si todas las cargas son enteras y hay tres familias, una simetría que cambie de signo la energía prohíbe siempre la masa directa del Higgs.",
    "text": "Con L = 2 sale 5/3, pero queda una fuerza de más de tipo SU(5) que nada rompe; el siguiente valor es 17/3. Esa parte ya la teníamos desde el 18 de diciembre; lo nuevo es el enlace con el Higgs. Al revés no vale: hay nueve elecciones protegidas con otra hipercarga, aunque ninguna llega a un vacío limpio. Hace falta suponer cuatro dimensiones, cuerda E₈ × E₈, color y fuerza débil de nivel 1, anomalía universal, y que la simetría exista, que es una elección."
+  },
+  {
+   "id": "o6nivel2",
+   "parent": "o6enteras",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Lo mismo con el color a nivel 2",
+   "cases": "cualquier red y cualquier giro",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-9.md",
+    "R8900-R8902"
+   ],
+   "reason": "Descartada la protección en ese caso: con el color a nivel 2 las anomalías dejan pasar la masa directa del Higgs.",
+   "text": "Con nivel impar la prohibición se mantiene. M1 tiene el color a nivel 2, así que no hereda esta protección. Que esté permitida no quiere decir que aparezca: no se ha mirado en ningún modelo."
   },
   {
    "id": "o6nueve",
@@ -7489,6 +7620,22 @@
    "text": "Cada campo de más reduce un término al menos a la cuarta parte. Aguanta cambiar todos los números sorteados a la vez, entre una décima y diez veces, y quitar cualquiera de los que mandan. Las dos pruebas que se guardaron sin usar fallan: las fuerzas, y una pareja de quarks d de solo 7·10⁷ GeV. No reproduce nada medido. De los 159, 53 no se saben calcular todavía."
   },
   {
+   "id": "m15sabores",
+   "parent": "x3D9BBD",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Qué falla en M15 por el punto y qué no encaja",
+   "cases": "51 tamaños para 9 medidas; cuatro números por calcular",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m15-flavour.md",
+    "R8880-R8889"
+   ],
+   "reason": "Abierto: las masas ligeras y el neutrino caben moviendo el punto; las fuerzas, una mezcla de quarks y el equilibrio de dos ecuaciones no se han encontrado juntos.",
+   "text": "Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación, y arreglarlo pide que cuatro números sin calcular den un cociente de 67 o más. Es una búsqueda sin éxito, no una prohibición. Ningún punto aguanta quieto al añadir productos más largos. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera."
+  },
+  {
    "id": "xDC325E",
    "parent": "w290",
    "type": "model",
@@ -7594,7 +7741,41 @@
     "R8862"
    ],
    "reason": "Resultado, a primer orden: si todas las masas son potencias de un mismo número pequeño, dos cuentas con enteros dicen si las fuerzas pueden juntarse, sin elegir ese número.",
-   "text": "Una simetría que retrase por igual a un grupo completo de la gran unificación no ayuda, aunque lo ponga en la escala correcta. No es una prohibición general: tres parejas Q, una d y un octeto con el mismo orden la pasan. Falta aplicarla a los 39 espectros Z₆-I guardados que cierran con masas libres."
+   "text": "Una simetría que retrase por igual a un grupo completo de la gran unificación no ayuda, aunque lo ponga en la escala correcta. No es una prohibición general: tres parejas Q, una d y un octeto con el mismo orden la pasan. Aplicada a los 39 espectros Z₆-I guardados, no pasa ninguno."
+  },
+  {
+   "id": "masafuerza",
+   "parent": "sincomp",
+   "type": "condition",
+   "state": "vivo",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Las masas ponen una condición a las fuerzas, sin supercompañeras",
+   "cases": "las fuerzas piden +118; con un solo signo salen −1",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-5.md",
+    "R8920-R8926",
+    "R8929"
+   ],
+   "reason": "Vivo, como relación y no como modelo: las anomalías atan las parejas de más a las masas de los quarks down y los leptones, y descartan una clase entera de teorías.",
+   "text": "La clase descartada tiene una simetría de tipo U(1) y todas las masas con el mismo signo del campo. Supone un solo axión que actúa igual en las tres fuerzas, hipercarga 5/3 y tres familias. No depende de cuántas parejas haya. Con simetrías de restos la cuenta solo se cumple salvo múltiplos y sí hay salida: con 8, 9 y 12 salen masas, mezclas y fuerzas a la vez, pero con enteros elegidos mirando los datos. No es una predicción, y no se conoce ninguna cuerda con esas cargas."
+  },
+  {
+   "id": "z6iuna",
+   "parent": "masafuerza",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Los 39 espectros Z₆-I con un solo número",
+   "cases": "0 de 39; el mejor falla por 3,2",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-5.md",
+    "R8927",
+    "R8928"
+   ],
+   "reason": "Apartados para juntar las fuerzas con un solo tamaño de campo: ninguno lo consigue con las masas que le dan sus reglas, ni dejando un factor 10 en cada una.",
+   "text": "Falla el contenido: en 37 de los 39 las parejas de más empujan al revés. Con masas elegidas una a una siguen cerrando. Los órdenes guardados son mínimos, así que un término que valiera cero podría salvar alguno."
   },
   {
    "id": "dacoplo",
@@ -19012,6 +19193,46 @@
    "a": "criba14",
    "b": "masas2532",
    "label": "la aplica y falla"
+  },
+  {
+   "a": "d4clase",
+   "b": "d4aisla",
+   "label": "la prueba que miraba cada clase por separado"
+  },
+  {
+   "a": "d4clase",
+   "b": "d4quarks",
+   "label": "la idea que habría explicado el cuatro"
+  },
+  {
+   "a": "d4lazo",
+   "b": "nfamilias",
+   "label": "no hay un término que una las dos cosas"
+  },
+  {
+   "a": "cubicos",
+   "b": "m610",
+   "label": "falta contarlos aquí"
+  },
+  {
+   "a": "o6nivel2",
+   "b": "x551c37",
+   "label": "no hereda esa protección"
+  },
+  {
+   "a": "masafuerza",
+   "b": "criba14",
+   "label": "añade la condición de las anomalías"
+  },
+  {
+   "a": "m15sabores",
+   "b": "m15ventana",
+   "label": "explica por qué fallaban las masas"
+  },
+  {
+   "a": "m15sabores",
+   "b": "m15control",
+   "label": "otra vía: aquí solo tamaños"
   }
  ]
 }

@@ -114,9 +114,9 @@ En una cuerda heterótica en su versión habitual. Las dimensiones 2, 6 y 10 las
 Resultado: una familia ocupa cinco planos de carga y eso pide un solo plano de espacio, D = 4. Ya no hace falta suponer que el mismo giro actúa en los dos lados.
 Los planos de espacio y los de carga entran en la cuenta como opuestos, y solo importa la diferencia. El 4 sale de las energías mínimas de los dos lados de la cuerda. Vale con el grupo SO(10) a nivel 1 o 2 y con la misma hipótesis que la ficha de arriba. M1 no es un intercambio de dos juegos de cinco planos: su giro solo cambia de signo cuatro direcciones.
 
-@d8su9|d4quarks|model|S|C|Un mundo de ocho dimensiones que distingue izquierda de derecha|SU(9) × SU(9) × U(1)²; 414 estados; 45 modelos en 8, 6 y 4 dimensiones|27 dic|agents/opus-5.5-high/reports/origin.md; R8224; R8225; agents/opus-5.5-high/reports/origin-2.md; R8304; R8313
+@d8su9|d4quarks|model|S|C|Un mundo de ocho dimensiones que distingue izquierda de derecha|SU(9) × SU(9) × U(1)²; 414 estados; 45 modelos en 8, 6 y 4 dimensiones|27–28 dic|agents/opus-5.5-high/reports/origin.md; R8224; R8225; agents/opus-5.5-high/reports/origin-2.md; R8304; R8313; agents/opus-5.5-high/reports/origin-10.md; R8970; agents/opus-5.5-high/reports/origin-11.md; R8985-R8987
 Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia.
-Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos, sin calcular su energía. No sabemos si ya estaba publicado.
+Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra.
 
 @d4contra|d4quarks|model|S|C|Dos cuerdas que rompen el argumento si se dice de otra manera|una en 10 dimensiones y otra en 6, sin taquiones|27 dic|agents/opus-5.5-high/reports/origin-review.md; R8382; R8383; R8301
 Resultado: si solo se pide que las dos manos del quark sientan distinta fuerza débil, también caben en seis y en diez dimensiones.
@@ -132,7 +132,7 @@ Con dos ajustes independientes como mucho, el múltiplo de tres está demostrado
 
 @d4tope|numeros|question|O|E|¿Por qué como mucho cuatro dimensiones?|el principio que falta: D ≤ 4|27 dic|agents/opus-5.5-high/reports/origin-4.md; R8424; R8430; agents/opus-5.5-high/reports/origin-7.md; R8507; agents/opus-5.5-high/reports/origin-8.md; R8540
 Abierto: con los quarks que se ven, un principio que dijera «como mucho cuatro» cerraría la pregunta. No lo hemos deducido de nada.
-Balance del 27 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento y el sitio que ocupan las fuerzas; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo.
+Balance del 28 de diciembre: compatibilidad con los quarks, tres mecanismos, un objeto común, el aislamiento, el sitio que ocupan las fuerzas y el cierre por clase; nada de eso da el tope. Es el añadido más débil que hemos encontrado, no el único posible. Los quarks dejan cuatro u ocho dimensiones, y el tope quita la ocho. La idea conocida que lo daría es que dos cuerdas solo se encuentran con facilidad si 2 + 2 llega a la dimensión del espacio-tiempo; así solo crecerían tres direcciones de espacio. Depende de una época muy caliente del universo que nadie controla, y las cuentas publicadas no la confirman del todo.
 
 @d4meca|d4tope|condition|S|M|Tres mecanismos que no eligen cuatro dimensiones|encuentro de cuerdas, campo B y condición interna|27 dic|agents/opus-5.5-high/reports/origin-4.md; R8420-R8423; R8425-R8429
 Resultado: ninguno selecciona el cuatro. Uno da un tope sin demostrar, otro no hace falta y en el tercero el cuatro ya estaba metido.
@@ -149,6 +149,30 @@ Hay una regla exacta para saber si un plano interno puede crecer sin límite. Co
 @d4sitio|d4tope|condition|X|D|Que las fuerzas no quepan en más dimensiones|cualquier nivel de las tres fuerzas|27 dic|agents/opus-5.5-high/reports/origin-8.md; R8540-R8542
 Descartado como tope: las tres fuerzas medidas ocupan entre 4 y 12 unidades, y en diez dimensiones hay 16.
 Con una familia entera y el Higgs basta un bloque que ocupa 8. Para excluir seis dimensiones haría falta una fuerza oculta grande que nadie ha medido, y aun así solo valdría para un equilibrio concreto. La cuenta sí sirve modelo a modelo: por su dirección pendiente, M1 no puede llegar a ocho ni a diez dimensiones. Un autor, sin revisar.
+
+@d4clase|d4tope|condition|X|M|Que ningún grupo de campos abra un plano, como razón del cuatro|24 redes en ocho dimensiones; tres cuerdas en cuatro|28 dic|agents/opus-5.5-high/reports/origin-9.md; R8904-R8914; agents/opus-5.5-high/reports/origin-10.md; R8960-R8966; agents/opus-5.5-high/reports/origin-11.md; R8980-R8983; notes/astra-mixed-closure.md; R2411; R2412
+Descartado como manera de elegir cuatro dimensiones: grupo a grupo deja solo el cuatro, pero varios grupos juntos sí abren dimensiones.
+Entre cuerdas estables que distinguen manos, con el lado derecho hecho de piezas de orden 3, en ocho dimensiones siempre hay un grupo que abre el plano y en cuatro no siempre. Astra objetó que eso no basta y dio un camino propio que mezcla grupos. Después se hallaron caminos de cuatro campos en las tres cuerdas de cuatro dimensiones: su final es una cuerda de cinco, y en una de ellas, con dos caminos, de seis. Las cuerdas del final son enteros exactos; que el camino acabe en ellas es un argumento físico con apoyo numérico, no una prueba.
+
+@d4camino|d4clase|question|O|M|¿Toda cuerda con mano y sin taquión tiene un camino que abre dimensiones?|tres de tres en cuatro dimensiones|28 dic|agents/opus-5.5-high/reports/origin-10.md; R8964; R8965; agents/opus-5.5-high/reports/origin-11.md; R8963
+Abierto: lo tienen las tres cuerdas conocidas de este tipo. Una sola sin camino tumbaría la idea.
+En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. No se ha mirado en M1 ni en SU(3)⁷.
+
+@d8noventa|d4clase|class|O|C|Ocho dimensiones con un cuarto de vuelta|2056 desplazamientos listados y 6000 sorteados, cuatro redes de partida|28 dic|agents/opus-5.5-high/reports/origin-10.md; R8967-R8969
+Abierto: todas las miradas tienen taquión, pero es una muestra y no hay un argumento que lo obligue.
+Aquí las clases de campos son independientes, así que mirar grupo a grupo sí bastaría. Faltan el giro de 60 grados, planos mayores, órdenes por encima de 8 y otras redes.
+
+@d4lazo|d4tope|condition|X|D|Que la energía cuántica una el tamaño de un plano con las familias|cualquier dimensión, giros que mueven los planos uno a uno|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8984; R8991
+Descartado a primer orden cuántico si cada giro mueve los planos por separado: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos.
+Está demostrado con sus hipótesis: planos en toros, fermiones derechos libres, giros que conmutan. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Queda fuera el caso en que la cuerda intercambia unos planos con otros, como en M1 y SU(3)⁷. Ese hueco se está mirando.
+
+@cuerdab|d4clase|model|X|C|La cuerda de cuatro dimensiones sin supersimetría cerrada por clase|498 acoplos de tres campos; 14 taquiones al final del camino|28 dic|agents/opus-5.5-high/reports/origin-9.md; R8911; agents/opus-5.5-high/reports/origin-11.md; R8988; R8989
+Descartada como vacío: tres de sus campos se acoplan directamente y al moverla aparece un taquión a primer orden.
+No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría.
+
+@cubicos|cuerdab|question|O|C|¿Obliga la falta de supersimetría a esa inestabilidad con dos planos o más?|mínimo hallado: 258 acoplos en 5728 pasos|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8988; R8990
+Abierto: en ocho dimensiones no puede pasar, porque hacen falta al menos dos planos. En seis y en cuatro siempre ha aparecido.
+Se han hecho dos búsquedas de ocho minutos. Un solo ejemplo sin esos acoplos bastaría para decir que no. Falta contarlos en los modelos 610, 607 y 2532. No favorece a las cuatro dimensiones: en esta clase lo estable es ocho.
 
 @tresorden3|nfamilias|condition|S|M|Tercio de vuelta: 3, 6, 9… y con supersimetría solo 3|61 desplazamientos de orden 6, 5 de orden 3; cuenta de fuerzas a primer orden|27 dic|agents/opus-5.5-high/reports/origin-8.md; R8543-R8547; R8551-R8553
 Resultado: el múltiplo de tres está demostrado con cuatro dimensiones, giro de orden 3 y como mucho dos ajustes. Que solo quede el tres es una estimación que pide supersimetría.
@@ -169,6 +193,10 @@ Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege
 @o6enteras|orden6|condition|S|D|Cargas enteras: de ahí sale 17/3 y queda protegido el Higgs|k_Y = 2L − 7/3 con L par: 5/3, 17/3, 29/3…|28 dic|agents/opus-5.5-high/reports/order6-hyper.md; R8720-R8723; R2061
 Demostrado con condiciones: si todas las cargas son enteras y hay tres familias, una simetría que cambie de signo la energía prohíbe siempre la masa directa del Higgs.
 Con L = 2 sale 5/3, pero queda una fuerza de más de tipo SU(5) que nada rompe; el siguiente valor es 17/3. Esa parte ya la teníamos desde el 18 de diciembre; lo nuevo es el enlace con el Higgs. Al revés no vale: hay nueve elecciones protegidas con otra hipercarga, aunque ninguna llega a un vacío limpio. Hace falta suponer cuatro dimensiones, cuerda E₈ × E₈, color y fuerza débil de nivel 1, anomalía universal, y que la simetría exista, que es una elección.
+
+@o6nivel2|o6enteras|condition|X|D|Lo mismo con el color a nivel 2|cualquier red y cualquier giro|28 dic|agents/opus-5.5-high/reports/origin-9.md; R8900-R8902
+Descartada la protección en ese caso: con el color a nivel 2 las anomalías dejan pasar la masa directa del Higgs.
+Con nivel impar la prohibición se mantiene. M1 tiene el color a nivel 2, así que no hereda esta protección. Que esté permitida no quiere decir que aparezca: no se ha mirado en ningún modelo.
 
 @o6nueve|orden6|class|R|C|Modelos Z₃ × Z₃ con k_Y = 17/3 y una pareja Q de más|15 elecciones en 13 espectros|27–28 dic|agents/opus-5.5-high/reports/order6.md; R8589-R8594; agents/opus-5.5-high/reports/order6-hyper.md; R8724; R8725; R8727; R8731-R8733
 En reserva: las fuerzas solo pueden cerrar con una pareja Q muy ligera y una cuerda fuertemente acoplada, donde la cuenta ya no es fiable.

@@ -278,3 +278,12 @@
 ~m15control|m15cinco|sale de no cortar la serie
 ~m15control|m15ventana|está ordenado, pero fuera de esa ventana
 ~criba14|masas2532|la aplica y falla
+
+~d4clase|d4aisla|la prueba que miraba cada clase por separado
+~d4clase|d4quarks|la idea que habría explicado el cuatro
+~d4lazo|nfamilias|no hay un término que una las dos cosas
+~cubicos|m610|falta contarlos aquí
+~o6nivel2|x551c37|no hereda esa protección
+~masafuerza|criba14|añade la condición de las anomalías
+~m15sabores|m15ventana|explica por qué fallaban las masas
+~m15sabores|m15control|otra vía: aquí solo tamaños

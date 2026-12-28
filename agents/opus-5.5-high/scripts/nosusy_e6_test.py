@@ -60,3 +60,15 @@ def test_partition_function_is_invariant():
     z = [(lam(M, o, w, x) * nm.etas(x)).ravel()[0] for x in (t, t + 1, -1 / t)]
     assert max(abs(z[1] / z[0] - 1), abs(z[2] / z[0] - 1)) < 1e-8
     assert abs(3 * vec(L6, M.label) @ vec(L6, M.label) - round(3 * vec(L6, M.label) @ vec(L6, M.label))) < 1e-9
+
+
+def test_only_standard_species_means_whole_families():
+    """Net numbers of the five species of the Standard Model with the Green-Schwarz relation sum (p.z)^3 = 3 z^2 (t.z), sum p.z = 12 t.z: one solution, whole families, for any k_Y except 17/3."""
+    import sympy as sp
+    a, d, u, v, e, T, k = sp.symbols("a d u v e T k")
+    r = sp.Rational
+    eq = [2 * a - d - u, a / 3 + d / 3 - 2 * u / 3 - T, a / 2 - v / 2 - T, a + d - 2 * u - v + e - 12 * T, a / 36 + d / 9 - r(8, 9) * u - v / 4 + e - r(3, 2) * k * T]
+    s = sp.solve(eq, [d, u, v, e, T], dict=True)[0]
+    assert s == {d: a, u: a, v: a, e: a, T: 0}
+    m = sp.Matrix([[sp.diff(x, y) for y in (d, u, v, e, T)] for x in eq])
+    assert sp.solve(m.det(), k) == [r(17, 3)]

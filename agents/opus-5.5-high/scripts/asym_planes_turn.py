@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E731, E741
 r"""Exact half turns that keep a hypercharge, and what they do to the families at the fixed points  (task asym-planes, part 3)
 
 s = left part of the half turn: s x = x mod 3 L, s w = w (hypercharge), s = 1 on the A_n of colour and weak SU(2), s = -1 on the A2 that was removed.
@@ -12,7 +12,7 @@ import sys
 from collections import Counter
 
 import numpy as np
-from asym_planes_lattice import NIEMEIER, states
+from asym_planes_lattice import states
 from asym_planes_scan import colour
 
 PATTERN = {"A5^4D4 a": ("+", "-", ("s", 3, -1), None, "odd"), "A5^4D4 b": ("+", "-", ("s", 3, -1), None, "A2"), "A5^4D4 c": ("+", "+", "+", "+", "A2 odd"),
@@ -62,7 +62,7 @@ def reflection(x, w, S):
 
 def half_turn(case, x, w):
     """Matrix of s, or None."""
-    types = NIEMEIER[case.split()[0]][0]
+
     i2 = {"a": 1, "b": 4, "c": 4}[case[-1]] if case.startswith("A5") else {"A7^2D5^2 a": 2, "A7^2D5^2 b": 3, "A7^2D5^2 c": 1, "A9^2D6": 2, "A11D7E6": 1, "A15D9": 1}[case]
     off = np.cumsum([0, *[len(v) for v in x]])
     M = np.zeros((off[-1], off[-1]))

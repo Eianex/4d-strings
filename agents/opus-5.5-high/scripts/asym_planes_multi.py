@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E731, E741
 r"""The half turn g together with one gauge element of order m = 2 or 3 that protects the proton, D = 0 and all masses allowed  (task asym-planes, part 5)
 
 Gauge element h of order m, classes modulo m with Q at 0 (hypercharge freedom), W at 0: u = -hu, d = -hd, e = -l - hd, hu + hd = 0 (one light pair, mass allowed by h).
@@ -14,11 +14,11 @@ import sys
 from collections import Counter
 
 import numpy as np
-from asym_planes_classes import Affine, items, search_colour, table
+from asym_planes_classes import items, search_colour, start, table
 from asym_planes_flat import flat
 from asym_planes_turn import half_turn
 
-GAUGE = {"T": (3, dict(Q=0, u=2, d=1, L=1, e=0, hu=1, hd=2)), "B3": (3, dict(Q=0, u=2, d=1, L=2, e=2, hu=1, hd=2)), "P": (2, dict(Q=1, u=1, d=1, L=1, e=1, hu=0, hd=0))}
+GAUGE = {"g alone": (1, dict(Q=0, u=0, d=0, L=0, e=0, hu=0, hd=0)), "T": (3, dict(Q=0, u=2, d=1, L=1, e=0, hu=1, hd=2)), "B3": (3, dict(Q=0, u=2, d=1, L=2, e=2, hu=1, hd=2)), "P": (2, dict(Q=1, u=1, d=1, L=1, e=1, hu=0, hd=0))}
 
 
 def state_items(rows, sp):
@@ -52,7 +52,7 @@ def assign(sy, todo, need, m):
 
 
 def gauge(rows, f, m, c, species=("Q", "u", "d", "L")):
-    sy = [Affine(m, f)]
+    sy = [start(rows, f, m)]
     for sp in species:
         sy = [b for a in sy for b in assign(a, state_items(rows, sp), target(sp, c, m), m)]
     return sy

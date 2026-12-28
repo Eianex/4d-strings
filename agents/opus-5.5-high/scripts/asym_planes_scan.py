@@ -1,10 +1,10 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E731, E741
 r"""All strings of asym_planes_lattice: group, net Q of the fixed points, hypercharges, families  (task asym-planes, part 2)
 
 Colour = numbers 1 to 3 of the first A_n, weak SU(2) = numbers 4 and 5.  Plane Q: roots e_c - e_w, net three.
 Hypercharge: w = Q_em + colour part, orthogonal to the hidden non-abelian roots, w.p integer for every massless p.  k_Y = 2 w^2 - 7/3.
 M = lattice of all massless charge vectors; w runs over the dual of M, w^2 <= CAP (complete below the bound).
-Run: python FILE OUT.json [k_Y maximum]
+Run: python FILE OUT.json [k_Y maximum] [D: electric charges in units 1/D; D = 1 whole charges]
 """
 import json
 import sys
@@ -84,13 +84,14 @@ def close_vectors(B, t, cap):
     return t + X @ B
 
 
-def hypercharges(P, c, w, hidden, cap):
-    """All w-vectors: w.c = (0, 1) or its conjugate form (1, 0) -> here e_c - e_w = Q, so w.c1 = 0, w.c2 = 1, w.weak = 1."""
+def hypercharges(P, c, w, hidden, cap, frac=1):
+    """All w-vectors: w.c = (0, 1) or its conjugate form (1, 0) -> here e_c - e_w = Q, so w.c1 = 0, w.c2 = 1, w.weak = 1.  frac = D: charges in units 1/D."""
     B = basis(P)
     D = np.linalg.pinv(B).T                                            # dual basis (rows), in the span of P
     S = np.vstack([c, w[None], *hidden])
     want = np.r_[0, 1, 1, np.zeros(len(S) - 3)]
     A = np.round(D @ S.T).astype(int)                                  # n A = want
+    want, D = frac * want, D / frac                                    # n (D / frac) = w
     m = pari.matrix(A.shape[1], A.shape[0], [int(x) for x in A.T.ravel()])
     sol = m.matsolvemod(0, pari([int(x) for x in want]).Col(), 1)
     if sol.type() != "t_VEC":
@@ -146,7 +147,7 @@ def print_of(name, st):
     return tuple(sorted(Counter(zip(lab.tolist(), np.round(h, 3).tolist(), strict=True)).items()))
 
 
-def study(name, x, kmax, st):
+def study(name, x, kmax, st, frac=1):
     r, k, T = st
     c, w = colour(name)
     al = algebra(r[k == 0])
@@ -157,10 +158,11 @@ def study(name, x, kmax, st):
     a, b = np.round(T @ c.T).astype(int), np.round(T @ w).astype(int)
     q = lambda z, d: int(((a == z).all(1) & (b == d)).sum())
     out = {"x": [np.round(v, 9).tolist() for v in x], "algebra": [n for n, _ in al], "rank of the massless charges": int(rank), "points Q, Qb, 3, 3b": [q((1, 0), 1), q((0, 1), 1), q((1, 0), 0), q((0, 1), 0)], "U": int((k == 1).sum()), "T": len(T)}
-    W = hypercharges(P, c, w, hid, (kmax + 7 / 3) / 2)
+    W = hypercharges(P, c, w, hid, (kmax + 7 / 3) / 2, frac)
     out["sol"] = []
     for y in W:
-        n = net(content(r, k, T, c, w, y))
+        cont = content(r, k, T, c, w, y)
+        n = net(cont)
         miss = {str(z): n.get(z, 0) - SM.get(z, 0) for z in {*n, *SM} if n.get(z, 0) != SM.get(z, 0)}
         out["sol"].append({"kY": round(float(2 * y @ y - 7 / 3), 4), "miss": sum(abs(v) for v in miss.values()), "what": miss, "w": y.round(5).tolist()})
     out["sol"].sort(key=lambda z: (z["miss"], z["kY"]))
@@ -169,6 +171,7 @@ def study(name, x, kmax, st):
 
 if __name__ == "__main__":
     kmax = float(sys.argv[2]) if len(sys.argv) > 2 else 29 / 3
+    frac = int(sys.argv[3]) if len(sys.argv) > 3 else 1
     out, t0 = {}, time.time()
     for case in CASES:
         name, i2, xs = choices(case)
@@ -179,7 +182,7 @@ if __name__ == "__main__":
             if key in seen:
                 continue
             seen[key] = 1
-            out[case].append(study(name, x, kmax, st))
+            out[case].append(study(name, x, kmax, st, frac))
         z = out[case]
         print(case, "vectors", len(xs), "kinds", len(z), "net Q at the points", dict(Counter(3 * (s["points Q, Qb, 3, 3b"][1] - s["points Q, Qb, 3, 3b"][0]) for s in z)),
               "with a hypercharge", sum(bool(s["sol"]) for s in z), "exact", sum(any(q["miss"] == 0 for q in s["sol"]) for s in z), "k_Y", dict(Counter(q["kY"] for s in z for q in s["sol"])), "exact k_Y", dict(Counter(q["kY"] for s in z for q in s["sol"] if q["miss"] == 0)), round(time.time() - t0), "s", flush=True)

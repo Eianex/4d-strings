@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E731, E741
 r"""Strings with a right turn of order 3 of the three planes, no left turn, and an exact half turn of the right planes  (task asym-planes, part 2)
 
 N = Niemeier lattice, L = complement of an A2 in N (rank 22, L*/L = Z3), right lattice E6.  Twist: right (1, 1, 1)/3 and left shift V = x/3 with x in L, x^2 = 0 mod 6.
@@ -290,7 +290,7 @@ def glue_check():
         opts = []
         for t in types:
             if t[0] == "A":
-                opts.append([(1, lambda g: g, "+"), (-1, lambda g, o=order_of(t): -g % o, "-")])
+                opts.append([(1, lambda g: g, "+"), (-1, lambda g, t=t: -g % order_of(t), "-")])
             elif t[0] == "D":
                 if t == "D4":
                     opts.append([(1, (lambda g, p=p: (0, *p)[g]), "+" if p == (1, 2, 3) else "x") for p in itertools.permutations((1, 2, 3)) if p in ((1, 2, 3), (3, 2, 1), (1, 3, 2), (2, 1, 3))])

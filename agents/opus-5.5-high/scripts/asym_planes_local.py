@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: E501, E731, E741
 r"""Which root systems hold colour and weak SU(2) as separate simple factors and one triplet of plane Q  (task asym-planes, part 1)
 
 Strings whose left side does not turn: gauge group at level 1, plane matter = roots r of the left lattice with r.V = 1/3 (three copies, one for each right plane).

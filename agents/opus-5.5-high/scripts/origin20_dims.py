@@ -9,16 +9,18 @@ Control: strings 1005 and 1114 (D = 4, k = 3, M = E6): +40.6 and +62.4 (nosusy-z
 Run: python FILE
 """
 import itertools
+import sys
 
 import numpy as np
-from nosusy_z3_model import E8
+from nosusy_z3_model import e8
 from numpy.polynomial.legendre import leggauss
 
 PI = np.pi
 MASS = 3 / (2 * PI**2)
 ROOT = np.array([1., 1, 0, 0, 0, 0, 0, 0])
 DELTA = {"1": 0 * ROOT, "E7": ROOT / 2, "D8": np.array([1., 0, 0, 0, 0, 0, 0, 0])}
-CAP = 8.01
+E8 = e8(8)
+CAP = 8.01                                                             # largest norm kept in each block
 
 
 def cartan(t):
@@ -84,7 +86,7 @@ def split(roots, dim):
     return out
 
 
-def shifted_series(x, cl, nc, d, cap=6.01):
+def shifted_series(x, cl, nc, d, cap=CAP):
     """Vectors x (classes cl) and x + d: ({(shift, phase): [Series(count, x_a for each factor) for each class]}, factors)."""
     x0 = x[np.abs((x * x).sum(1) - 2) < 1e-6]
     zero = cl[np.flatnonzero((x * x).sum(1) < 1e-9)[0]]
@@ -113,7 +115,8 @@ def th(k, t):
     return ((-1.)**n if k == 4 else 1 + 0 * n) @ np.exp(1j * PI * t * m * m)
 
 
-def nodes(n=8, top=9.):
+def nodes(D, n=8, top=9.):
+    """(tau, weight); the tail above top with the power tau_2^(1 - (D + 2)/2) of massless states."""
     g, w = leggauss(n)
     out = []
     for a, wa in zip((g + 1) / 4, w / 4, strict=True):
@@ -123,6 +126,8 @@ def nodes(n=8, top=9.):
     g, w = leggauss(14)
     for u, wu in zip((g + 1) / 2 * (1 - 1 / top) + 1 / top, w / 2 * (1 - 1 / top), strict=True):  # u = 1/tau_2
         out += [(complex((j + .5) / 12, 1 / u), wu / u**2 / 6) for j in range(6)]
+    if D > 2:
+        out += [(complex((j + .5) / 12, top), top / ((D + 2) / 2 - 2) / 6) for j in range(6)]
     return out
 
 
@@ -144,7 +149,7 @@ def shifts(M):
 
 def masses(d1, d2, M, D, dM=None):
     """({factor: mass^2 of the whole string}, parts, least w_R^2 of the scalars of h, is there a scalar of h of energy -1/2 without momentum)."""
-    v, cl, nc = dual_vectors(M, 6.01)
+    v, cl, nc = dual_vectors(M, CAP)
     assert v.shape[1] == 10 - D
     dM = np.zeros(10 - D) if dM is None else dM
     one = np.zeros(len(E8), int)
@@ -163,7 +168,7 @@ def masses(d1, d2, M, D, dM=None):
         g, gi = (np.array([sum(x[j] * y[k] for x, y in zip(L, R, strict=True)) for j in range(len(f3) + 1)]) for k in (0, 1))
         xa = [(x * b[0] * g[0], x * b[0] * gi[0]) for x in a[1:]] + [(a[0] * x * g[0], a[0] * x * gi[0]) for x in b[1:]] + [(a[0] * b[0] * x, a[0] * b[0] * y) for x, y in zip(g[1:], gi[1:], strict=True)]
         return np.array([[x, a[0] * b[0] * gi[0], y] for x, y in xa])
-    for t, w in nodes():                                               # sums at tau + 1: each vector times e(p^2/2)
+    for t, w in nodes(D):                                               # sums at tau + 1: each vector times e(p^2/2)
         E = 1 / (eta(t)**24 * np.conj(eta(t))**12)
         S8 = np.conj(th(2, t)**4 / 2)
         O8 = np.conj((th(3, t)**4 + th(4, t)**4) / 2)                  # V8 = S8 (Jacobi)
@@ -184,7 +189,14 @@ def masses(d1, d2, M, D, dM=None):
     return dict(zip(names, res.sum(0), strict=True)), dict(zip(names, res.T, strict=True)), lo, free
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and sys.argv[1:] == ["check"]:                # strings 1005 and 1114 of nosusy-z3: +40.63 +- 1.16 and +62.4 +- 1.2 for their scalars, all in the E7 factors
+    sh = shifts("E6")
+    for (m, g), dM in sh.items():
+        d2 = "E7" if abs(m - 1) < 1e-6 else "D8"
+        if m:
+            r, parts, lo, _ = masses("E7", d2, "E6", 4, dM)
+            print("E6 shift", m, g, "with E7 and", d2, {k: round(v / 3, 2) for k, v in r.items()}, "least w_R^2", lo)
+elif __name__ == "__main__":
     print("masses^2 of the whole string (factor 1/k for a quotient of order 2k); [parts: V8, S8, O8 = scalars of h, C8]")
     for M, D in (("A2", 8), ("A1+A1", 8), ("D4", 6), ("A2+A2", 6), ("E6", 4), ("A2+A2+A2", 4), ("D6", 4)):
         sh = shifts(M)

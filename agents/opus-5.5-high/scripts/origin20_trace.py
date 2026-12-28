@@ -2,16 +2,64 @@
 r"""Sum of the masses^2 of the 32 scalars J psi (Laplacian of the one-loop energy) over the tachyon-free region of the D = 8 half-turn strings: is it ever positive?  (task origin-20)
 
 Lap V = sum of psi_(w^2)(w_R^2), again one function of one variable; `descend` of origin20_minima.py on -Lap V finds its largest values inside the region w_R^2 >= 1.
-Run: python FILE check | FILE all|seven|three first last
+Run: python FILE check | FILE all|seven|three first last | FILE slide 14 all
 """
+import glob
 import sys
 import time
 
 import numpy as np
 from origin20_energy import MASS, Psi
 from origin20_minima import descend, describe, seven, three, whole
+from scipy.optimize import linprog
 
-if __name__ == "__main__":
+
+def slide(S, N, steps=40, h=.1, cut=4.5):
+    """Goes on along the edge: linear programs that lower S.value and keep w_R^2 >= 1."""
+    v = S.value(N, 0, cut)[0]
+    for _ in range(steps):
+        E = S.left(N)
+        s = S.value(N, 1, cut, E)[1]
+        w, n, r = S.vectors(N, 1.6)
+        k = (n == 1) | (n == 0)
+        r, l = r[k], w[k] @ S.g @ E.T
+        D = 2 * np.einsum("ai,aj->aij", r, l).reshape(len(l), -1)
+        f = (r * r).sum(1)
+        while h > 1e-4:
+            x = linprog(s, A_ub=-D, b_ub=f - 1, bounds=[(-h, h)] * len(s), method="highs").x
+            x = None if x is None else x.reshape(2, -1)
+            if x is not None:
+                M = S.ortho(S.move(N, x, E))
+                if S.room(M, 1.2) < 1:                                 # back inside
+                    M, b = S.climb(M, steps=6, cap=1.0005)
+                if S.room(M, 1.2) >= 1 - 1e-6:
+                    u = S.value(M, 0, cut)[0]
+                    if u < v - 1e-2:
+                        break
+            h /= 2
+        else:
+            break
+        N, v, h = M, u, min(.15, 1.5 * h)
+    return N, v
+
+
+if __name__ == "__main__" and sys.argv[1] == "slide":                   # from the stored ends of the runs, best first
+    S = seven() if sys.argv[3] == "seven" else whole()
+    res = []
+    S.cls, S.sign = Psi, -1
+    for f in sorted(glob.glob(f"/tmp/origin-20/trace_{sys.argv[3]}*.npy")):
+        N = np.load(f)
+        res.append((S.value(N, 0, 4.5)[0], f, N))
+    res.sort(key=lambda x: x[0])
+    for v0, f, N in res[:int(sys.argv[2])]:
+        t = time.time()
+        N, v = slide(S, N, steps=200)
+        np.save(f.replace("trace_", "slide_"), N)
+        c = -S.value(N, 0, 5.5)[0] * MASS
+        S.cls, S.sign = type(S).cls, 1
+        print(f.split("/")[-1], "from", round(-v0 * MASS, 1), "to", round(-v * MASS, 1), "(cut 5.5:", round(c, 1), ")", describe(S, N), f"{time.time() - t:.0f} s", flush=True)
+        S.cls, S.sign = Psi, -1
+elif __name__ == "__main__":
     kind = sys.argv[1]
     if kind == "check":
         S = whole()

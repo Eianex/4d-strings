@@ -2,6 +2,8 @@
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9260 a R9274, solo propuestas. Revisa y continúa [origin-18.md](origin-18.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
+**Corrección posterior** ([origin-20.md](origin-20.md)): donde R9260 dice «todo escalar neutro» debe decir «todo escalar neutro **no girado**». Los 243 escalares girados de la sección 2 son neutros y sí tienen masa a un lazo. Además, la cuerda B cae también a un lazo, por líneas de Wilson que aquí no se miraron.
+
 **Dos correcciones a origin-18, primero.**
 
 1. La masa² de los (9, 9) en el punto SU(9)² × U(1)² es **+78,6, no +84,0**. El programa suponía una cola constante a τ₂ grande. En D = 8 la cola cae como 1/τ₂². El signo no cambia.

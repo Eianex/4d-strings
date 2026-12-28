@@ -64,6 +64,45 @@ def put(p, b, rows):
     return out
 
 
+def missing(p, b, y, near=2.5, tries=8):
+    """[(equation, exponents)] not listed, of any degree, within e^NEAR of the largest NON-ZERO term of their equation at Y.  Multiples of a found product by a neutral one are not looked for, as in m15_exact_zero.renew."""
+    r = mz.Rho(p)
+    r(y[: p.t.n])
+    cost, new = np.maximum(r.even, 1e-3), []
+    for i, j in enumerate(p.rows):
+        f, s = p.t.c.name[j], p.r == i
+        listed, live = {tuple(e) for e in p.e[s].astype(int).tolist()}, s & (np.abs(p.val) > 0)
+        if not live.any():
+            print("no term left in", f)
+            continue
+        u, cuts = (p.e[live] @ cost).min(), []
+        for _ in range(tries):
+            z = b.least(f, cost, cuts)
+            if z is None or z[0] > u + near:
+                break
+            cuts.append(z[1])
+            if tuple(z[1]) not in listed:
+                new.append((f, z[1]))
+    return new
+
+
+def settle(p, b, y, J, seed, rounds=6):
+    """Missing terms put in (drawn, law of sizes) and Newton in turn: the record of the rounds and the last point."""
+    log, y0 = [], y
+    for _ in range(rounds):
+        new = missing(p, b, y)
+        if not new:
+            break
+        k = mz.add(p, new, seed)
+        a = pt.residual(p, y)
+        how, z, c = pt.again(p, y)
+        log.append({"missing terms": len(new), "terms added": k, "degrees": sorted({sum(e) + 1 for _, e in new}), "equations": sorted({f for f, _ in new}), "point not moved": a, "how": how})
+        if z is None:
+            return log, None
+        y = z
+    return log, y, bool(missing(p, b, y)), pt.state(p, y, y0, J)
+
+
 def main(labels, fields, cache, values, out):
     o = json.loads((mw.DATA / "m15_exact_zero.json").read_text())
     rows = json.load(open(values))["rows"]
@@ -75,7 +114,8 @@ def main(labels, fields, cache, values, out):
     print(res, flush=True)
     keep = p.val.copy(), list(p.c), p.known.copy()
     for name, some in (("degree 7", [r for r in rows if r["degree"] == 7]), ("degree 7 and 8", rows)):
-        p.val, p.c, p.known = keep[0].copy(), list(keep[1]), keep[2].copy()
+        p, b = br.build((labels, fields, cache), o["seed"], o["added"])
+        J = observables(p, o["seed"])
         done = put(p, b, some)
         a = pt.residual(p, y)
         zero = np.abs(p.val) < 1e-9 * np.abs(keep[0])
@@ -89,6 +129,8 @@ def main(labels, fields, cache, values, out):
         if z is not None:                                                  # what the drop of these terms leaves uncontrolled: missing terms of any degree at the new point
             eff = br.shift(p, z)
             res[name]["largest move of a vev per unit of residual"] = float(f"{eff.max():.3g}")
+            res[name]["missing terms"] = settle(p, b, z, J, o["seed"])
+            print("missing terms", res[name]["missing terms"][0], res[name]["missing terms"][2:], flush=True)
     json.dump(res, open(out, "w"), indent=1, default=float)
 
 

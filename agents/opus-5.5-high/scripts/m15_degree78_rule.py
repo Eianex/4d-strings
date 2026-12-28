@@ -127,7 +127,7 @@ def rational(x, primes=(7, 13, 19, 31)):
     if not out:
         return None, {}, 1.0
     if not any(a for a, _ in out):
-        return Fr(0), dict((p, a) for a, p in out), 0.0
+        return Fr(0), dict((p, a) for a, p in out), 1 / math.prod(p for _, p in out)      # one prime is no proof of a zero: 1/19 at p = 19
     f, _ = cv.ratio(out)
     return f, dict((p, a) for a, p in out), 1.0 if f is None else cv.chance(f, out)
 

@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "vivo": 12,
+  "vivo": 14,
   "en reserva": 111,
   "resultado": 84,
-  "descartado": 165,
+  "descartado": 170,
   "apartado": 397,
-  "abierto": 167,
+  "abierto": 168,
   "candidato": 6,
   "fuera de alcance": 19
  },
@@ -751,17 +751,19 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Toda cuerda con mano y sin taquión tiene un camino que abre dimensiones?",
-   "cases": "tres de tres en cuatro dimensiones",
+   "cases": "tres de tres en cuatro dimensiones; también M1 y SU(3)⁷",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-10.md",
     "R8964",
     "R8965",
     "agents/opus-5.5-high/reports/origin-11.md",
-    "R8963"
+    "R8963",
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9003-R9005"
    ],
-   "reason": "Abierto: lo tienen las tres cuerdas conocidas de este tipo. Una sola sin camino tumbaría la idea.",
-   "text": "En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. No se ha mirado en M1 ni en SU(3)⁷."
+   "reason": "Abierto: lo tienen las tres cuerdas conocidas de este tipo, y también M1 y SU(3)⁷. Una sola sin camino tumbaría la idea.",
+   "text": "En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. En M1 hay dos caminos que llevan a seis dimensiones sin romper el intercambio de planos; no se ha comprobado que quepan en su equilibrio real."
   },
   {
    "id": "d8noventa",
@@ -786,15 +788,69 @@
    "state": "descartado",
    "certainty": "demostrado",
    "name": "Que la energía cuántica una el tamaño de un plano con las familias",
-   "cases": "cualquier dimensión, giros que mueven los planos uno a uno",
+   "cases": "cualquier dimensión y cualquier giro, también con intercambio; 360 pares repasados en M1 y SU(3)⁷",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-11.md",
     "R8984",
-    "R8991"
+    "R8991",
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9000",
+    "R9002",
+    "R9009",
+    "R9010"
    ],
-   "reason": "Descartado a primer orden cuántico si cada giro mueve los planos por separado: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos.",
-   "text": "Está demostrado con sus hipótesis: planos en toros, fermiones derechos libres, giros que conmutan. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Queda fuera el caso en que la cuerda intercambia unos planos con otros, como en M1 y SU(3)⁷. Ese hueco se está mirando."
+   "reason": "Descartado a primer orden cuántico: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos, también si la cuerda intercambia planos.",
+   "text": "Está demostrado con sus hipótesis: giros de una red, fermiones derechos libres, un lazo y sin partículas entrando o saliendo. El hueco de los giros que intercambian planos, como en M1 y SU(3)⁷, se cerró el 28 de diciembre. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Quedan dos lazos y los efectos que no se ven término a término."
+  },
+  {
+   "id": "d4espacio",
+   "parent": "d4tope",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Intercambiar el plano del espacio-tiempo con uno interno",
+   "cases": "cualquier dimensión",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9001"
+   ],
+   "reason": "Descartado como simetría: en nuestro plano una partícula lleva cualquier velocidad y en uno enrollado solo valores a saltos.",
+   "text": "Demostrado. Solo sería posible si nuestro plano también se cerrara sobre sí mismo. Contar los cuatro planos como iguales sigue valiendo para las vibraciones de la cuerda, que es de donde salió la idea, pero no como una simetría que los mezcle."
+  },
+  {
+   "id": "d4cierre",
+   "parent": "d4lazo",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Que el intercambio de planos mantenga cerradas M1 y SU(3)⁷",
+   "cases": "M1: 2 caminos de 48; SU(3)⁷: 72 parejas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9003-R9005",
+    "R9010"
+   ],
+   "reason": "Descartado: las dos tienen caminos que abren dimensiones con el intercambio intacto. Los modelos siguen como estaban.",
+   "text": "El intercambio sí poda: quita casi todos los caminos y en SU(3)⁷ obliga a que dos planos crezcan a la vez. Las cuerdas del final de M1 están calculadas; que el camino acabe en ellas es un argumento físico. No sirve para elegir cuatro dimensiones, porque M1 las tiene y se abre."
+  },
+  {
+   "id": "d4doble",
+   "parent": "d4lazo",
+   "type": "condition",
+   "state": "vivo",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Intercambiar dos bloques deja direcciones que nunca abren un plano",
+   "cases": "9 clases de campos; cociente 2",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9006-R9008"
+   ],
+   "reason": "Vivo, clase a clase: el intercambio duplica una longitud, y el 2 no se puede escribir como a² − ab + b².",
+   "text": "Es exacto para planos que giran un tercio o un sexto de vuelta. Vale para un grupo de campos cada vez, no para la cuerda entera, así que no elige cuatro dimensiones. La pregunta que sigue: si hay una cuerda, en cualquier dimensión, donde pase en todos los grupos a la vez."
   },
   {
    "id": "cuerdab",
@@ -810,27 +866,33 @@
     "R8911",
     "agents/opus-5.5-high/reports/origin-11.md",
     "R8988",
-    "R8989"
+    "R8989",
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9063"
    ],
    "reason": "Descartada como vacío: tres de sus campos se acoplan directamente y al moverla aparece un taquión a primer orden.",
-   "text": "No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría."
+   "text": "No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría. Los 498 acoplos son todos distintos de cero."
   },
   {
    "id": "cubicos",
    "parent": "cuerdab",
    "type": "question",
-   "state": "abierto",
+   "state": "descartado",
    "certainty": "calculado con código",
-   "name": "¿Obliga la falta de supersimetría a esa inestabilidad con dos planos o más?",
-   "cases": "mínimo hallado: 258 acoplos en 5728 pasos",
+   "name": "Que sin supersimetría haya siempre esa inestabilidad con dos planos o más",
+   "cases": "11 cuerdas de cuatro dimensiones sin esos acoplos; 9 distinguen manos",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-11.md",
     "R8988",
-    "R8990"
+    "R8990",
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9060",
+    "R9063",
+    "R9064"
    ],
-   "reason": "Abierto: en ocho dimensiones no puede pasar, porque hacen falta al menos dos planos. En seis y en cuatro siempre ha aparecido.",
-   "text": "Se han hecho dos búsquedas de ocho minutos. Un solo ejemplo sin esos acoplos bastaría para decir que no. Falta contarlos en los modelos 610, 607 y 2532. No favorece a las cuatro dimensiones: en esta clase lo estable es ocho."
+   "reason": "Descartado: hay contraejemplos construidos, sin supersimetría, sin taquiones y sin esos acoplos.",
+   "text": "La regla: un acoplo de tres campos solo puede existir si los tres juntos no respetan ninguna supersimetría. Los ejemplos no contienen el Modelo Estándar; solo prueban que existen. Queda abierta una clase estrecha, un giro separado en cada plano, donde el mínimo hallado fue 258 acoplos."
   },
   {
    "id": "tresorden3",
@@ -1969,10 +2031,13 @@
     "R8421",
     "agents/opus-5.5-high/reports/origin-7.md",
     "R8501",
-    "R8503"
+    "R8503",
+    "agents/opus-5.5-high/reports/origin-12.md",
+    "R9005",
+    "R9007"
    ],
    "reason": "En reserva: tres familias y tres equilibrios sin ajustar nada con las fuerzas del Modelo Estándar, pero el top no pesa en ninguno. Con campos pequeños no hay más en la lectura estudiada.",
-   "text": "Tres bloques E6 y dos planos (E₆³A₂²); el giro intercambia dos bloques y los dos planos. No tiene la fuerza de más que obliga a los otros modelos a alejarse del punto exacto. Las partículas sin masa se han contado otra vez sin el programa principal y coinciden: 56 mensajeras y 302 de materia. En la mejor lectura el color es la suma de dos de las siete fuerzas y las tres familias son los tres «colores» de otra de ellas: el 3 no es una resta, es el tamaño de un grupo. De los cuatro tipos de término de tres campos que parecían permitidos, dos son cero exacto. El primer término de masa del top entre las tres familias da masas 1 : 1 : 0, así que un top pesado y solo tiene que venir de otras partículas del modelo. La red, el giro, el desplazamiento, la lectura y las cuatro dimensiones se eligen. Solo se ha mirado a fondo una lectura. Recontados los 47 conjuntos de campos que dejan las fuerzas correctas: con campos pequeños y números genéricos solo valen tres. Trece casos con campos grandes siguen sin decidir, porque ahí cuentan todos los términos. Uno de sus planos internos cambia de tamaño sin tocar el Modelo Estándar, pero no puede crecer sin límite por esa vía, y ya se sabe la razón: es una ecuación de números enteros sin solución. Por otra dirección, la de unos campos ocultos, sigue sin decidirse."
+   "text": "Tres bloques E6 y dos planos (E₆³A₂²); el giro intercambia dos bloques y los dos planos. No tiene la fuerza de más que obliga a los otros modelos a alejarse del punto exacto. Las partículas sin masa se han contado otra vez sin el programa principal y coinciden: 56 mensajeras y 302 de materia. En la mejor lectura el color es la suma de dos de las siete fuerzas y las tres familias son los tres «colores» de otra de ellas: el 3 no es una resta, es el tamaño de un grupo. De los cuatro tipos de término de tres campos que parecían permitidos, dos son cero exacto. El primer término de masa del top entre las tres familias da masas 1 : 1 : 0, así que un top pesado y solo tiene que venir de otras partículas del modelo. La red, el giro, el desplazamiento, la lectura y las cuatro dimensiones se eligen. Solo se ha mirado a fondo una lectura. Recontados los 47 conjuntos de campos que dejan las fuerzas correctas: con campos pequeños y números genéricos solo valen tres. Trece casos con campos grandes siguen sin decidir, porque ahí cuentan todos los términos. Uno de sus planos internos cambia de tamaño sin tocar el Modelo Estándar, pero no puede crecer sin límite por esa vía, y ya se sabe la razón: es una ecuación de números enteros sin solución. Por otra dirección, la de unos campos ocultos, sigue sin decidirse. Precisión del 28 de diciembre: eso vale por esa dirección; hay otros caminos en los que dos planos crecen a la vez."
   },
   {
    "id": "su3exacto",
@@ -3091,14 +3156,32 @@
    "text": "Se añade una operación que cambia el signo de los fermiones según su carga. En el punto más simétrico hay una razón exacta por la que toda deformación crea un taquión. En otras zonas no los hay, pero la energía empuja hacia el borde. Los modelos con nombre están debajo. El censo completo de las órbitas 0, 2, 3, 4 y 6 no se terminó."
   },
   {
+   "id": "giro3",
+   "parent": "nosusyT",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Un tercio de vuelta en los tres planos, solo en un lado",
+   "cases": "SO(16) × SO(16) en el toro SU(3)³; 10 cuerdas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9064-R9067",
+    "R9070",
+    "R9071"
+   ],
+   "reason": "Abierto: es posible a nivel árbol, sin taquiones y sin acoplos de tres campos, pero no hay todavía un vacío estable.",
+   "text": "En los sectores que crea ese giro, el lado derecho basta para prohibir las dos cosas, sea cual sea el resto. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. A un lazo la energía es positiva y nada fija la intensidad de la cuerda. No contiene el Modelo Estándar; hay modelos publicados de este tipo con tres familias. Las masas a un lazo se están calculando."
+  },
+  {
    "id": "m610",
    "parent": "nosusyT",
    "type": "model",
-   "state": "apartado",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo 610",
    "cases": "352 bosones más que fermiones; 408 en otro punto",
-   "dates": "22 dic",
+   "dates": "22–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/verify-610.md",
     "agents/opus-5.5-high/reports/region-610.md",
@@ -3106,10 +3189,14 @@
     "R6050-R6056",
     "R6080-R6085",
     "agents/opus-5.5-high/reports/no-partners.md",
-    "R8845-R8847"
+    "R8845-R8847",
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9061",
+    "R9062",
+    "R9069"
    ],
-   "reason": "Tres familias completas sin supersimetría, revisado por dos caminos; no tiene un punto estable.",
-   "text": "Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045). En su zona sin taquiones, sus partículas de más vienen en grupos completos: si pesan parecido dentro de cada grupo no ayudan a juntar las fuerzas, que fallan por 8,6."
+   "reason": "Abierto en su otra región: tres familias completas sin supersimetría; el punto donde se halló no es un vacío y todavía no tiene uno estable.",
+   "text": "Sus cargas son normales a cualquier masa. En el punto donde se halló, moverse crea un taquión. Tiene otra zona sin taquiones, junto a un borde supersimétrico, y un punto con energía del vacío casi nula (−1,5·10⁻⁸), que es un paso de montaña y no un valle. Trae además un quark raro de carga −4/3. Es el modelo que refutó una regla nuestra anterior (R6045). En su zona sin taquiones, sus partículas de más vienen en grupos completos: si pesan parecido dentro de cada grupo no ayudan a juntar las fuerzas, que fallan por 8,6. Repasado el 28 de diciembre: en el punto de partida hay 9496 acoplos de tres campos permitidos, así que no puede quedarse quieto. En la otra zona, en un punto genérico, no queda ninguno y el término siguiente es casi nulo. A un lazo solo se conocen puntos de silla."
   },
   {
    "id": "m629",
@@ -3135,14 +3222,17 @@
    "certainty": "calculado con código",
    "name": "Modelos 607, 42 y 3099",
    "cases": "40 representantes; 9 espectros",
-   "dates": "22 dic",
+   "dates": "22–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/no-susy-sweep.md",
     "agents/opus-5.5-high/reports/yukawa-610.md",
-    "R6061"
+    "R6061",
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9061",
+    "R9062"
    ],
    "reason": "Vecinos del 610 sin taquiones en el punto de partida; todos caen al deformar el espacio.",
-   "text": "El 607 y el 42 están en el borde de una zona con taquiones en todas las direcciones. No pasan a la vez las pruebas de familias, proporción de fuerzas y cargas."
+   "text": "El 607 y el 42 están en el borde de una zona con taquiones en todas las direcciones. No pasan a la vez las pruebas de familias, proporción de fuerzas y cargas. El punto de partida del 607 no es un vacío: 9432 acoplos de tres campos. Tiene además cargas fraccionarias."
   },
   {
    "id": "m2532",
@@ -3152,17 +3242,19 @@
    "certainty": "calculado con código",
    "name": "Modelo 2532",
    "cases": "28 tipos de escalar calculados; 226 y 202 fermiones",
-   "dates": "22–23 dic",
+   "dates": "22–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/model-2532.md",
     "agents/opus-5.5-high/reports/cubics-2532.md",
     "agents/opus-5.5-high/reports/scalar-masses-2532.md",
     "R6063-R6067",
     "R6103-R6107",
-    "R6124"
+    "R6124",
+    "agents/opus-5.5-high/reports/nosusy-cubic.md",
+    "R9061"
    ],
-   "reason": "Apartado: en su zona tranquila un campo con color quiere encenderse, y eso rompería la fuerza fuerte.",
-   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas solo pueden cerrar con varias masas elegidas a mano."
+   "reason": "Apartado: no es un vacío. En su punto de partida cae por acoplos de tres campos, y en su zona tranquila un campo con color quiere encenderse.",
+   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas solo pueden cerrar con varias masas elegidas a mano. Decíamos que en su zona no hay acoplos de tres campos en ningún punto; hay que excluir los lugares donde un campo pesado se haga ligero, que no se han mirado."
   },
   {
    "id": "masas2532",
@@ -7588,7 +7680,7 @@
    "id": "m15ventana",
    "parent": "x3D9BBD",
    "type": "vacuum",
-   "state": "abierto",
+   "state": "descartado",
    "certainty": "calculado con código",
    "name": "M15 con protón y fuerzas a la vez: puntos B y D",
    "cases": "energía cortada a nueve y diez campos; fallo de 0,30",
@@ -7597,10 +7689,12 @@
     "agents/opus-5.5-high/reports/m15-window.md",
     "R8700-R8713",
     "agents/opus-5.5-high/reports/m15-exact.md",
-    "R8801"
+    "R8801",
+    "agents/opus-5.5-high/reports/m15-degree78.md",
+    "R8940"
    ],
-   "reason": "Abierto y corregido el 28 de diciembre: no son equilibrios completos de M15, sino de una energía cortada y con números sorteados desde cinco campos.",
-   "text": "Después se ha visto que ninguna energía de M15 cortada a nueve campos o menos puede tener un equilibrio fiable: a una ecuación le falta un segundo término que la compense. En estos puntos la serie no se apaga. No se han vuelto a resolver con los números calculados. El protón y las fuerzas se impusieron al buscarlos; fallan el bottom, los neutrinos y las familias ligeras. Lo que enseñan es que las dos condiciones no se excluyen en la versión recortada."
+   "reason": "Descartados el 28 de diciembre: con los números calculados B y D no cumplen las ecuaciones, y los equilibrios cercanos pierden el protón o las fuerzas.",
+   "text": "Los presentamos como equilibrios con protón y fuerzas a la vez. Lo eran de una energía cortada y con números sorteados. Al poner los calculados sin mover nada, la peor ecuación falla en un 66 % y un 44 %. Al resolver otra vez la serie crece en lugar de apagarse. Solo se ha buscado cerca de cada punto."
   },
   {
    "id": "m15control",
@@ -7609,15 +7703,18 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "M15 con la serie ordenada: el primer punto controlado",
-   "cases": "28 ecuaciones; 1228 productos, 116 calculados; 60 variaciones de 60",
+   "cases": "28 ecuaciones; todo lo dominante hasta ocho campos, calculado; 166 productos sorteados",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/m15-exact.md",
     "R8800-R8803",
-    "R8805-R8809"
+    "R8805-R8809",
+    "agents/opus-5.5-high/reports/m15-degree78.md",
+    "R8941-R8948",
+    "R8950"
    ],
-   "reason": "Abierto, como laboratorio: es el primer equilibrio de M15 en que los términos largos se apagan, pero 159 de los productos que mandan son sorteados y las fuerzas fallan por unas 4 unidades.",
-   "text": "Cada campo de más reduce un término al menos a la cuarta parte. Aguanta cambiar todos los números sorteados a la vez, entre una décima y diez veces, y quitar cualquiera de los que mandan. Las dos pruebas que se guardaron sin usar fallan: las fuerzas, y una pareja de quarks d de solo 7·10⁷ GeV. No reproduce nada medido. De los 159, 53 no se saben calcular todavía."
+   "reason": "Abierto, como laboratorio: el equilibrio aguanta al poner los catorce productos calculados de siete y ocho campos, pero 166 siguen sorteados y las fuerzas fallan por 4,1.",
+   "text": "Al ponerlos el punto se mueve: un campo cambia 48 veces y los demás menos de 3. Cada campo de más reduce un término a menos de la tercera parte, y lo calculado es bastante menor de lo que se suponía. Todo lo reservado falla: las fuerzas, una pareja de quarks d de 1,3·10⁸ GeV y la vida del protón. No reproduce nada medido. De los 53 productos que no se sabían calcular, 47 ya tienen fórmula, pero los de doce campos o más cuestan demasiado."
   },
   {
    "id": "m15sabores",
@@ -7626,14 +7723,87 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Qué falla en M15 por el punto y qué no encaja",
-   "cases": "51 tamaños para 9 medidas; cuatro números por calcular",
+   "cases": "51 tamaños para 9 medidas; dos coeficientes son cero exacto",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/m15-flavour.md",
-    "R8880-R8889"
+    "R8880-R8889",
+    "agents/opus-5.5-high/reports/m15-degree78.md",
+    "R8949"
    ],
    "reason": "Abierto: las masas ligeras y el neutrino caben moviendo el punto; las fuerzas, una mezcla de quarks y el equilibrio de dos ecuaciones no se han encontrado juntos.",
-   "text": "Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación, y arreglarlo pide que cuatro números sin calcular den un cociente de 67 o más. Es una búsqueda sin éxito, no una prohibición. Ningún punto aguanta quieto al añadir productos más largos. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera."
+   "text": "Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación. Corregido el 28 de diciembre: decíamos que cuatro números debían dar un cociente de 67 o más; dos de ellos son cero exacto y ese arreglo no existe. Queda otro par de productos por probar, con la lista limpia de ceros. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera."
+  },
+  {
+   "id": "m15balance",
+   "parent": "m15sabores",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Equilibrar M15 con el producto 41·68·80·103·104·113",
+   "cases": "coeficiente cero en F(88.0); también 41·80·87·100 en F(117.0)",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m15-degree78.md",
+    "R8949",
+    "R8886"
+   ],
+   "reason": "Descartado: los dos números que harían falta son exactamente cero, con cualquier valor de los campos.",
+   "text": "Hay maneras de ordenar los campos en las que no queda ningún término permitido, y en las demás los términos se cancelan en cada punto. Se están probando los otros productos."
+  },
+  {
+   "id": "numeroj",
+   "parent": "relacion",
+   "type": "condition",
+   "state": "vivo",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Masas, Higgs y fuerzas con supercompañeras: el número J",
+   "cases": "α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-6.md",
+    "R9020-R9023",
+    "R9026",
+    "R9027",
+    "R9029",
+    "R9032"
+   ],
+   "reason": "Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente, pero solo dan un número si el equilibrio fija J, y los puntos guardados no lo fijan.",
+   "text": "Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995)."
+  },
+  {
+   "id": "tresproton",
+   "parent": "numeroj",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Con tres familias, dos vías del protón se cierran solas",
+   "cases": "432 de 432 combinaciones; ninguna en 184 contenidos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-6.md",
+    "R9024",
+    "R9025",
+    "R9031"
+   ],
+   "reason": "Abierto, idea sin modelo: si una pareja d queda protegida, las dos vías principales del protón se cierran siempre si y solo si las familias son múltiplo de tres.",
+   "text": "Esa equivalencia está demostrada con sus hipótesis: una simetría de orden 3 puesta a mano, una clase para cada tipo de materia y un solo axión. Las otras vías son un repaso con relojes de hasta 27 horas. No explica las tres familias: seis también pasan, con dos y cuatro hay combinaciones seguras, y con una pareja Q la regla se invierte. No aparece en ninguno de los 184 contenidos A₂³ mirados; faltan 21, M1 entre ellos."
+  },
+  {
+   "id": "j17",
+   "parent": "numeroj",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "La misma cuenta con hipercarga 17/3",
+   "cases": "38 de 38 la cumplen; 15 con masas estimadas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-6.md",
+    "R9028"
+   ],
+   "reason": "Apartados por esta vía: la cuenta de cargas se cumple, pero las masas empujan en sentido contrario al que piden las fuerzas.",
+   "text": "Son órdenes de magnitud con un tamaño común para todos los campos. No toca las deformaciones de la forma interna, que estudia Astra."
   },
   {
    "id": "xDC325E",
@@ -11393,8 +11563,8 @@
     "R8805",
     "R8809"
    ],
-   "reason": "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 159 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades.",
-   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. Otros dos juntan las fuerzas con el protón justo en el límite, porque se pidió al buscarlos, y no se han vuelto a resolver. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
+   "reason": "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades.",
+   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. Otros dos, B y D, juntaban las fuerzas con el protón justo en el límite; con los números calculados caen también. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
   },
   {
    "id": "x42CA9A",
@@ -19212,7 +19382,7 @@
   {
    "a": "cubicos",
    "b": "m610",
-   "label": "falta contarlos aquí"
+   "label": "contados aquí: 9496 en su punto de partida"
   },
   {
    "a": "o6nivel2",
@@ -19233,6 +19403,46 @@
    "a": "m15sabores",
    "b": "m15control",
    "label": "otra vía: aquí solo tamaños"
+  },
+  {
+   "a": "d4doble",
+   "b": "d4aisla",
+   "label": "explica por qué SU(3)⁷ no se abre por una dirección"
+  },
+  {
+   "a": "d4cierre",
+   "b": "d4camino",
+   "label": "dos casos más"
+  },
+  {
+   "a": "giro3",
+   "b": "cubicos",
+   "label": "una manera de evitarlos"
+  },
+  {
+   "a": "numeroj",
+   "b": "masafuerza",
+   "label": "la misma cuenta, con supercompañeras"
+  },
+  {
+   "a": "numeroj",
+   "b": "x3D9BBD",
+   "label": "sus puntos no fijan J"
+  },
+  {
+   "a": "tresproton",
+   "b": "parejak",
+   "label": "la pareja d que esta familia no muestra"
+  },
+  {
+   "a": "tresproton",
+   "b": "nfamilias",
+   "label": "el tres favorece al protón, no lo elige"
+  },
+  {
+   "a": "j17",
+   "b": "o6enteras",
+   "label": "la misma hipercarga"
   }
  ]
 }

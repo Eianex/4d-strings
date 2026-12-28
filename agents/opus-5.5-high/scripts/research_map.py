@@ -401,11 +401,11 @@ WIDE = {
                      "Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la "
                      "cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve. ",
                      ["m16.md", "R8642", "m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
-    "3D9BBDB6B447": ("O", "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 159 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades.",
+    "3D9BBDB6B447": ("O", "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades.",
                      "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
                      "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: "
                      "deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. "
-                     "Otros dos juntan las fuerzas con el protón justo en el límite, porque se pidió al buscarlos, y no se han vuelto a resolver. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa. ",
+                     "Otros dos, B y D, juntaban las fuerzas con el protón justo en el límite; con los números calculados caen también. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa. ",
                      ["relations-3.md", "R8449-R8451", "m15-physics.md", "R8622; R8624; R8629; R8630; R8632", "d-couplings.md", "R8687", "m16.md", "R8647", "relations-4.md", "R8600; R8607; R8608", "high-scale.md", "R8751", "m15-window.md", "R8703; R8706; R8712", "m15-exact.md", "R8801; R8804; R8805; R8809"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
 }  # fmt: skip

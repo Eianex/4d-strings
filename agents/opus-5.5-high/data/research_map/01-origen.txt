@@ -154,25 +154,37 @@ Con una familia entera y el Higgs basta un bloque que ocupa 8. Para excluir seis
 Descartado como manera de elegir cuatro dimensiones: grupo a grupo deja solo el cuatro, pero varios grupos juntos sí abren dimensiones.
 Entre cuerdas estables que distinguen manos, con el lado derecho hecho de piezas de orden 3, en ocho dimensiones siempre hay un grupo que abre el plano y en cuatro no siempre. Astra objetó que eso no basta y dio un camino propio que mezcla grupos. Después se hallaron caminos de cuatro campos en las tres cuerdas de cuatro dimensiones: su final es una cuerda de cinco, y en una de ellas, con dos caminos, de seis. Las cuerdas del final son enteros exactos; que el camino acabe en ellas es un argumento físico con apoyo numérico, no una prueba.
 
-@d4camino|d4clase|question|O|M|¿Toda cuerda con mano y sin taquión tiene un camino que abre dimensiones?|tres de tres en cuatro dimensiones|28 dic|agents/opus-5.5-high/reports/origin-10.md; R8964; R8965; agents/opus-5.5-high/reports/origin-11.md; R8963
-Abierto: lo tienen las tres cuerdas conocidas de este tipo. Una sola sin camino tumbaría la idea.
-En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. No se ha mirado en M1 ni en SU(3)⁷.
+@d4camino|d4clase|question|O|M|¿Toda cuerda con mano y sin taquión tiene un camino que abre dimensiones?|tres de tres en cuatro dimensiones; también M1 y SU(3)⁷|28 dic|agents/opus-5.5-high/reports/origin-10.md; R8964; R8965; agents/opus-5.5-high/reports/origin-11.md; R8963; agents/opus-5.5-high/reports/origin-12.md; R9003-R9005
+Abierto: lo tienen las tres cuerdas conocidas de este tipo, y también M1 y SU(3)⁷. Una sola sin camino tumbaría la idea.
+En ocho dimensiones, con giros de orden 3, está demostrado que siempre se puede. En cuatro solo hay ejemplos. En M1 hay dos caminos que llevan a seis dimensiones sin romper el intercambio de planos; no se ha comprobado que quepan en su equilibrio real.
 
 @d8noventa|d4clase|class|O|C|Ocho dimensiones con un cuarto de vuelta|2056 desplazamientos listados y 6000 sorteados, cuatro redes de partida|28 dic|agents/opus-5.5-high/reports/origin-10.md; R8967-R8969
 Abierto: todas las miradas tienen taquión, pero es una muestra y no hay un argumento que lo obligue.
 Aquí las clases de campos son independientes, así que mirar grupo a grupo sí bastaría. Faltan el giro de 60 grados, planos mayores, órdenes por encima de 8 y otras redes.
 
-@d4lazo|d4tope|condition|X|D|Que la energía cuántica una el tamaño de un plano con las familias|cualquier dimensión, giros que mueven los planos uno a uno|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8984; R8991
-Descartado a primer orden cuántico si cada giro mueve los planos por separado: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos.
-Está demostrado con sus hipótesis: planos en toros, fermiones derechos libres, giros que conmutan. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Queda fuera el caso en que la cuerda intercambia unos planos con otros, como en M1 y SU(3)⁷. Ese hueco se está mirando.
+@d4lazo|d4tope|condition|X|D|Que la energía cuántica una el tamaño de un plano con las familias|cualquier dimensión y cualquier giro, también con intercambio; 360 pares repasados en M1 y SU(3)⁷|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8984; R8991; agents/opus-5.5-high/reports/origin-12.md; R9000; R9002; R9009; R9010
+Descartado a primer orden cuántico: lo que ve el tamaño y lo que cuenta la mano son sumandos distintos, también si la cuerda intercambia planos.
+Está demostrado con sus hipótesis: giros de una red, fermiones derechos libres, un lazo y sin partículas entrando o saliendo. El hueco de los giros que intercambian planos, como en M1 y SU(3)⁷, se cerró el 28 de diciembre. No quiere decir que las dos cosas sean independientes en cualquier lista de modelos: los mismos giros fijan las dos sumas. Quedan dos lazos y los efectos que no se ven término a término.
 
-@cuerdab|d4clase|model|X|C|La cuerda de cuatro dimensiones sin supersimetría cerrada por clase|498 acoplos de tres campos; 14 taquiones al final del camino|28 dic|agents/opus-5.5-high/reports/origin-9.md; R8911; agents/opus-5.5-high/reports/origin-11.md; R8988; R8989
+@d4espacio|d4tope|condition|X|D|Intercambiar el plano del espacio-tiempo con uno interno|cualquier dimensión|28 dic|agents/opus-5.5-high/reports/origin-12.md; R9001
+Descartado como simetría: en nuestro plano una partícula lleva cualquier velocidad y en uno enrollado solo valores a saltos.
+Demostrado. Solo sería posible si nuestro plano también se cerrara sobre sí mismo. Contar los cuatro planos como iguales sigue valiendo para las vibraciones de la cuerda, que es de donde salió la idea, pero no como una simetría que los mezcle.
+
+@d4cierre|d4lazo|condition|X|M|Que el intercambio de planos mantenga cerradas M1 y SU(3)⁷|M1: 2 caminos de 48; SU(3)⁷: 72 parejas|28 dic|agents/opus-5.5-high/reports/origin-12.md; R9003-R9005; R9010
+Descartado: las dos tienen caminos que abren dimensiones con el intercambio intacto. Los modelos siguen como estaban.
+El intercambio sí poda: quita casi todos los caminos y en SU(3)⁷ obliga a que dos planos crezcan a la vez. Las cuerdas del final de M1 están calculadas; que el camino acabe en ellas es un argumento físico. No sirve para elegir cuatro dimensiones, porque M1 las tiene y se abre.
+
+@d4doble|d4lazo|condition|V|M|Intercambiar dos bloques deja direcciones que nunca abren un plano|9 clases de campos; cociente 2|28 dic|agents/opus-5.5-high/reports/origin-12.md; R9006-R9008
+Vivo, clase a clase: el intercambio duplica una longitud, y el 2 no se puede escribir como a² − ab + b².
+Es exacto para planos que giran un tercio o un sexto de vuelta. Vale para un grupo de campos cada vez, no para la cuerda entera, así que no elige cuatro dimensiones. La pregunta que sigue: si hay una cuerda, en cualquier dimensión, donde pase en todos los grupos a la vez.
+
+@cuerdab|d4clase|model|X|C|La cuerda de cuatro dimensiones sin supersimetría cerrada por clase|498 acoplos de tres campos; 14 taquiones al final del camino|28 dic|agents/opus-5.5-high/reports/origin-9.md; R8911; agents/opus-5.5-high/reports/origin-11.md; R8988; R8989; agents/opus-5.5-high/reports/nosusy-cubic.md; R9063
 Descartada como vacío: tres de sus campos se acoplan directamente y al moverla aparece un taquión a primer orden.
-No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría.
+No tenía taquiones en el punto de partida. No era candidata a nuestro mundo: no tiene tres familias. Servía para comparar con ocho dimensiones sin suponer supersimetría. Los 498 acoplos son todos distintos de cero.
 
-@cubicos|cuerdab|question|O|C|¿Obliga la falta de supersimetría a esa inestabilidad con dos planos o más?|mínimo hallado: 258 acoplos en 5728 pasos|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8988; R8990
-Abierto: en ocho dimensiones no puede pasar, porque hacen falta al menos dos planos. En seis y en cuatro siempre ha aparecido.
-Se han hecho dos búsquedas de ocho minutos. Un solo ejemplo sin esos acoplos bastaría para decir que no. Falta contarlos en los modelos 610, 607 y 2532. No favorece a las cuatro dimensiones: en esta clase lo estable es ocho.
+@cubicos|cuerdab|question|X|C|Que sin supersimetría haya siempre esa inestabilidad con dos planos o más|11 cuerdas de cuatro dimensiones sin esos acoplos; 9 distinguen manos|28 dic|agents/opus-5.5-high/reports/origin-11.md; R8988; R8990; agents/opus-5.5-high/reports/nosusy-cubic.md; R9060; R9063; R9064
+Descartado: hay contraejemplos construidos, sin supersimetría, sin taquiones y sin esos acoplos.
+La regla: un acoplo de tres campos solo puede existir si los tres juntos no respetan ninguna supersimetría. Los ejemplos no contienen el Modelo Estándar; solo prueban que existen. Queda abierta una clase estrecha, un giro separado en cada plano, donde el mínimo hallado fue 258 acoplos.
 
 @tresorden3|nfamilias|condition|S|M|Tercio de vuelta: 3, 6, 9… y con supersimetría solo 3|61 desplazamientos de orden 6, 5 de orden 3; cuenta de fuerzas a primer orden|27 dic|agents/opus-5.5-high/reports/origin-8.md; R8543-R8547; R8551-R8553
 Resultado: el múltiplo de tres está demostrado con cuatro dimensiones, giro de orden 3 y como mucho dos ajustes. Que solo quede el tres es una estimación que pide supersimetría.

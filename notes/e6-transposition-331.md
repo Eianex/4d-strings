@@ -5984,7 +5984,7 @@ Informe: `m15-flavour.md`. **Impuesto:** D = 0, cargas, ley de tamaños supuesta
 
     (c₂/c₁)(c₄/c₃) · v₄₁² v₁₀₀ v₁₀₃ v₁₀₄ v₁₁₃ ≈ 1,   con el producto ≤ 0,0148
 
-Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. Los cuatro coeficientes no están calculados. R8887 es una búsqueda sin éxito, no una prohibición.
+Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. *(Corregido en la sección 331: dos son cero exacto y el cociente es 0.)* R8887 es una búsqueda sin éxito, no una prohibición.
 
 **Estabilidad y reservados (R8889).** Ninguno de cuatro puntos aguanta productos más largos sin moverse. 0 de 24 comparaciones dentro de un factor 3. 51 tamaños para 9 medidas: no se predice ninguna masa ligera.
 
@@ -6000,6 +6000,110 @@ Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. Los
 
 **Vacíos buenos: ninguno.**
 
+## 328. R9000 a R9010: el intercambio de planos no une familias y tamaños
+
+Informe: `origin-12.md`. Cierra el hueco de la sección 325 (R8984).
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| giro cualquiera de la red, con intercambio o sin él; un lazo, sin patas | un par (g, h) que ve la métrica o B no cuenta mano, y al revés (R9000) | demostrado; 324 pares de M1 y 36 de SU(3)⁷, 0 fallos (R9002) |
+| D dimensiones no compactas | ninguna simetría intercambia el plano del espacio-tiempo con uno interno (R9001) | demostrado |
+| M1 con su intercambio | 2 de 48 triángulos sobreviven y abren D = 6 (R9003, R9004) | M1 es el contraejemplo a «el intercambio deja D = 4» |
+
+**Prueba de R9000.** V es el espacio de direcciones derechas quietas bajo g y h. Los módulos entran por p_L·p_R. Si V = 0, todo momento del par tiene p_R = 0. Si V ≠ 0, el fermión derecho de V tiene un modo cero y la traza con (−1)^F se anula. No se usa que g respete los planos. Es conocimiento común; no se cita referencia.
+
+**Planos que no se abren (R9006, R9007).** Con giro derecho de orden 3 o 6 y m planos izquierdos iguales: m ≥ 2 abre siempre; m = 1 abre si y solo si el cociente de normas es a² − ab + b². El intercambio de dos A₂ da 2, que no lo es. Vale clase a clase; varias clases juntas no están cubiertas (R2412).
+
+**Condicional (R9008).** Un intercambio con j medias vueltas derechas tiene cuadrado (−1)^(jF). Si se *impone* cuadrado 1 sin ayuda izquierda, D ≤ 6. No es una derivación de D = 4 y el contraejemplo en D = 8 no se ha buscado.
+
+**Límites.** Que el rayo acabe en la cuerda del final es R8963 (*heuristic*). No se ha comprobado que los rayos quepan en el vacío de M1 con su término FI.
+
+## 329. R9020 a R9032: el producto neutro J
+
+Informe: `relations-6.md`. κ = k_Y/k₂. Antecedente: Nir, hep-ph/9504312.
+
+    J = μ^m det Y_u^a det Y_d^b det Y_e ∏ m_p^(w_p),   κ = 5/3:  a = 0, b = −1, m = 1
+    J = 1  ⇔  M_U¹⁰ = M_s⁹ μ det Y_e / det Y_d          (un lazo, R9022)
+
+| impuesto | deducido | contraejemplo |
+|---|---|---|
+| U(1) exactas, un axión universal, supersimetría, masas de W | J es neutro bajo toda carga (R9020) | 300 juegos de cargas, ninguno |
+| además J = 1 | α₃ = 0,119 a 0,129 ± 0,009 con m_S de 1 a 3 TeV (R9021). **Suposición, no ciega, y con contraejemplo de J libre** | R9029: dos parejas d de cargas k y −k, anomalías intactas, J libre |
+| solo una Z_N | J = φ^(jN), j entero libre (R9032) | – |
+
+**Precisión al integrar (R9026, R9027).** Los «cinco primeros ceros» de M15 son A a E de `relations-4`: ceros de una W cortada y sorteada, que no resuelven F = 0 con los coeficientes calculados (R8804). Valen como ejemplo. Que J no está fijo se sigue también de las 13 a 18 combinaciones neutras (R8252).
+
+**Familias (R9024, R9025).** Hipótesis: μ neutro; t de orden 3, *impuesto*; una clase por tipo; Yukawas y LLH_uH_u en W; un axión universal. Con l el entero de R8442:
+
+    n X = (2n + 2 + l) t,   X = [QQQL],   [ūūd̄ē] = 4t − X
+    X = t  ⇒  (n + 2 + l) t = 0        [ūūd̄ē] = t  ⇒  X = 0  ⇒  (2n + 2 + l) t = 0
+
+Con 3t = 0 y t ≠ 0, los dos imposibles ⇔ 3 | n si l ≡ 0, −1; ⇔ 3 ∤ n si l ≡ 1. **Demostrado en los dos sentidos para estas ecuaciones y cualquier n.** Que el caso peligroso se complete con todas las cargas: con una d ligera (l = −1) existe ya en Z₃ para todo n no múltiplo de 3, porque sus condiciones solo dependen de n módulo 3; con una Q ligera, visto hasta n = 6. Los demás operadores son **barrido** en Z₃, Z₆, Z₉, Z₁₈, Z₂₇: 432 de 432 con n = 3, 48 de 270 con n = 2, 96 de 270 con n = 4, 648 de 648 con n = 6. No elige tres. Ningún contenido lo tiene: 0 de 184 (R9031), 21 sin terminar.
+
+**κ = 17/3 (R9028).** 38 de 38 cumplen la identidad; los órdenes dan el signo contrario al pedido.
+
+## 330. R9060 a R9071: cúbicos sin supersimetría
+
+Informe: `nosusy-cubic.md`.
+
+**Regla (R9060).** A nivel árbol, si los sectores de unos escalares generan un grupo con un gravitino invariante, su potencial es el de una teoría supersimétrica y el cúbico es cero. *Symbolic*, giros que conmutan.
+
+| | cúbicos permitidos en el punto racional | en su región, punto genérico |
+|---|---:|---|
+| 610 | 9496, todos con un escalar de h, θ²h o θ⁴h (R9061) | 0; cuártico −0,032 (R9069): **abierto** |
+| 607 | 9432 | 0 (R9062): sin explorar, apartado |
+| 2532 | 1272 | 0; no es un vacío (R6104, R6124) |
+| cuerda b | 498, λ² = 1/3, todos no nulos (R9063) | – |
+
+**Matiz a R6103 y R6062.** 254 de 1614 vectores del 610 y 252 de 1620 del 607 no tienen parte izquierda móvil: pueden ser ligeros en lugares delgados del interior. En el 2532 no se ha mirado.
+
+**No son obligatorios (R9064).** Hay 11 espectros D = 4 sin supersimetría, taquiones ni cúbicos, 9 quirales; ninguno es el Modelo Estándar.
+
+**El giro derecho (R9065, R9066).** E₁ = −½ + Σa/2. Con h = signo de fermiones y cargas *impuesto*, Σa ≥ 1 en todo sector girado solo cabe en D ≤ 6; si además no puede haber escalares malos sin masa, para D ≥ 4 queda D = 4 con (⅓, ⅓, ⅓). Son cotas por arriba: D = 2 tiene más casos. No selecciona D = 4. A un lazo V ≈ +0,2 M_s⁴ (R9070): no hay vacío.
+
+## 331. R8940 a R8950: M15 con grado 7 y 8 calculados
+
+Informe: `m15-degree78.md`.
+
+| punto | residuo sin mover | cero vecino | dictamen |
+|---|---:|---|---|
+| B (R8703, sustituido) | 0,66 | ρ = 1,41; protón a 5·10⁻⁴ del límite | descartado (R8940) |
+| D (R8706, sustituido) | 0,44 | ρ = 1,73; fuerzas a 2,4 | descartado |
+| ordenado (R8805) | 0,73 | ρ = 0,28; 166 productos sorteados | sigue, abierto (R8945) |
+
+R8712 sigue en pie: es una frase negativa sobre siete puntos que ya fallaban con la W sorteada.
+
+**De dónde sale cada cero exacto.**
+
+| coeficiente | regla de coeficientes | integral independiente | otra vía |
+|---|---|---|---|
+| 90.1·12·40·41·56.1·59.1·80·100 (R8942) | 0 módulo 7, 13, 19 | −0,003(2) | – |
+| 41·68·80·103·104·113 en F(88.0) y 41·80·87·100 en F(117.0) (R8949) | no usada | no usada | ningún término permitido en 8 de 10 y 4 de 6 repartos; en los demás se cancelan en cada punto |
+| 24·68·69·118 en F(32.0) (R8948) | no usada | no usada | cancelación punto por punto; signo relativo de `twist-phase` |
+
+Ninguno tiene una demostración por simetría.
+
+**Corrección a la sección 327 (R8886).** (c₂/c₁)(c₄/c₃) = 0, no ≥ 67. El equilibrio por esos productos es imposible. Quedan 74.1·90 en F(88.0) y 41·74.1·90·100 (r = 0,2884) en F(117.0). La lista de productos de `m15-flavour` puede llevar otros ceros exactos: R8884, R8885, R8887 y R8889 llevan aviso.
+
+**Ley de tamaños (R8944).** Medianas 0,45, 0,15 y 0,06 a grados 5, 6 y 7: la ley es una cota aproximada, no un tamaño típico.
+
+**Reservados (R8950).** Fuerzas 4,1; pareja d 1,3·10⁸ GeV; protón 10⁻¹⁶ del límite. Nada reproducido.
+
+| clase | estado | motivo |
+|---|---|---|
+| intercambio como enlace entre familias y tamaños, a un lazo | descartado | sumandos distintos |
+| intercambio con el plano del espacio-tiempo | descartado | momento continuo |
+| M1 y SU(3)⁷ «cerrados por el intercambio» | descartado | rayos que abren; los modelos siguen como estaban |
+| nivel 2 y planos de 120° | vivo, clase a clase | 2 no es a² − ab + b² |
+| una d ligera con tres familias | abierto, idea sin modelo | 0 de 184 contenidos |
+| J como predicción | abierto | falta un vacío que lo fije |
+| «sin supersimetría siempre hay cúbicos» | descartado | contraejemplos |
+| giro derecho de orden 3 | abierto | a nivel árbol sí; a un lazo falta |
+| 610 / 607 / 2532 | abierto / apartado / no es un vacío | tabla de la sección 330 |
+| M15; puntos B y D | abierto; descartados | tabla de arriba |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6012,7 +6116,9 @@ Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. Los
 
 ## Siguiente paso
 
-**Lo primero (viabilidad, sección 327).** Calcular los cuatro coeficientes de M15 que deciden R8886: 80·87 y 41·68·80·103·104·113 en F(88.0), y 68·80 y 41·80·87·100 en F(117.0). Si (c₂/c₁)(c₄/c₃) es menor que 67, esa vía pide vevs mayores que 0,5. **(Origen, sección 325)** Con giros que intercambian planos, ¿hay un sector (g, h) que dé a la vez el tamaño y la mano? **(Origen, sección 324)** Una cuerda con mano y sin taquión sin ningún camino que abra dimensiones: un ejemplo basta para tumbar la pregunta abierta. **(Relaciones, sección 326)** La identidad con supercompañeras y μ. **(Sin supersimetría)** Contar los acoplos cúbicos del 610, el 607 y el 2532 con `origin11_cubic.py`. En marcha: `origin-12`, `relations-6`, `m15-degree78`.
+**Lo primero (relaciones, sección 329).** Decidir si A₂³ prohíbe el patrón de una d ligera: demostrar que l ≡ 1 módulo 3 siempre que μ, las parejas y D = 0 van por el Z₃ de W, partiendo de los 26 patrones de `relations6_order9.json`, o terminar los 21 contenidos que faltan. Después, en M15 y en los contenidos de patrón {Q}, buscar un conjunto de vevs con D = 0, todas las parejas con masa y una sola combinación neutra: ahí J es un número y la relación, una prueba. En marcha: `origin-13` (origen), `nosusy-z3` (masas a un lazo con el giro derecho de orden 3) y `m15-balance` (74.1·90 en F(88.0) y 41·74.1·90·100 en F(117.0), con la lista limpia).
+
+Anteriores (28 de diciembre, cuarta entrada): **Lo primero (viabilidad, sección 327).** Calcular los cuatro coeficientes de M15 que deciden R8886: 80·87 y 41·68·80·103·104·113 en F(88.0), y 68·80 y 41·80·87·100 en F(117.0). Si (c₂/c₁)(c₄/c₃) es menor que 67, esa vía pide vevs mayores que 0,5. **(Origen, sección 325)** Con giros que intercambian planos, ¿hay un sector (g, h) que dé a la vez el tamaño y la mano? **(Origen, sección 324)** Una cuerda con mano y sin taquión sin ningún camino que abra dimensiones: un ejemplo basta para tumbar la pregunta abierta. **(Relaciones, sección 326)** La identidad con supercompañeras y μ. **(Sin supersimetría)** Contar los acoplos cúbicos del 610, el 607 y el 2532 con `origin11_cubic.py`. En marcha: `origin-12`, `relations-6`, `m15-degree78`.
 
 Anteriores (28 de diciembre, tercera entrada): **Lo primero (viabilidad, sección 322).** Calcular los once productos dominantes de M15 de grado 7 y 8 con dos campos twist o menos, empezando por 32.0·24·41·101·102·103·104 y 77.1·0.2·2·13·48·86·89·108; después 81.1·0.2·2·13·48·48·56·86·108 y su compañero con 2·110, que son los que más mueven las masas. Con ellos dentro de `m15_exact_coefficients.json`, repetir `m15_exact_branch.py complete` desde el punto guardado y mirar solo los reservados. **(Relaciones, sección 321)** Pasar la criba Σnl/Σnk ≈ −0,14 y Σnk/n_max ≥ 3,5 por las 39 filas Z₆-I de `no-partners` que cierran con masas libres. **(Origen, sección 319)** ¿Sobrevive (1 − 2s) μ = t en una red par cualquiera, con giros asimétricos? Contraejemplo a buscar: cargas enteras con μ permitido. En marcha: `origin-9`, `relations-5`, `m15-flavour`.
 

@@ -282,8 +282,17 @@
 ~d4clase|d4aisla|la prueba que miraba cada clase por separado
 ~d4clase|d4quarks|la idea que habría explicado el cuatro
 ~d4lazo|nfamilias|no hay un término que una las dos cosas
-~cubicos|m610|falta contarlos aquí
+~cubicos|m610|contados aquí: 9496 en su punto de partida
 ~o6nivel2|x551c37|no hereda esa protección
 ~masafuerza|criba14|añade la condición de las anomalías
 ~m15sabores|m15ventana|explica por qué fallaban las masas
 ~m15sabores|m15control|otra vía: aquí solo tamaños
+
+~d4doble|d4aisla|explica por qué SU(3)⁷ no se abre por una dirección
+~d4cierre|d4camino|dos casos más
+~giro3|cubicos|una manera de evitarlos
+~numeroj|masafuerza|la misma cuenta, con supercompañeras
+~numeroj|x3D9BBD|sus puntos no fijan J
+~tresproton|parejak|la pareja d que esta familia no muestra
+~tresproton|nfamilias|el tres favorece al protón, no lo elige
+~j17|o6enteras|la misma hipercarga

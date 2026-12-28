@@ -87,7 +87,7 @@ Busqué en P productos de cualquier grado (hasta 40 veces cada vev) tan grandes 
 **No aguanta.** Lo que se rompe:
 
 * **F:** solo F(53.0), que era casi nula y recibe términos de 10⁻⁶ sin socio.
-* **Fuerzas:** la pareja d71 y una T, cuyas masas estaban en 10⁻⁷ o menos y las llenan productos de 11 a 20 vevs. 1/α pasa a fallar 1,75.
+* **Fuerzas:** sobre todo la pareja d71, cuya masa estaba en 10⁻¹¹ y sube a 10⁻⁵ por productos de 11 a 20 vevs. También e75 y una T, menos. 1/α pasa a fallar 1,75.
 
 Lo que sí aguanta: **en F(88.0) y F(117.0) no aparece ningún producto nuevo.** El equilibrio que se preguntaba sigue en pie.
 

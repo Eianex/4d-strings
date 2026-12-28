@@ -33,8 +33,8 @@ def problem(labels, fields, cache, top=8, seed=1, on=None, gst=None):
 
 
 class Branch:
-    def __init__(self, p):
-        self.p, self.n, self.m = p, p.t.n, p.ct.m
+    def __init__(self, p, rule=None):
+        self.p, self.n, self.m, self.rule, self.top = p, p.t.n, p.ct.m, rule, int(p.k.max())   # RULE: generic_count_zeros.Rule
         self.names = [p.t.c.name[j] for j in p.t.on]
         self.eqs = [p.t.c.name[j] for j in p.rows]
         self.T = {f: {} for f in self.eqs}                                # {equation: {exponents: calculated (not zero)?}}
@@ -89,10 +89,14 @@ class Branch:
         return float(e @ cost), tuple(e.tolist())
 
     def real(self, f, e):
-        """Do all the selection rules allow this term, with a hidden invariant?"""
-        c = self.p.t.c
+        """Do all the selection rules allow this term, with a hidden invariant?  To the degree of the list: is it listed (the list knows the exact zeros); above: also the closed rule of the coefficients, 5 s each."""
+        c, e = self.p.t.c, tuple(map(int, e))
+        if e in self.T[f] or sum(e) < self.top:
+            return e in self.T[f]
         g = [c.name.index(f), *(self.p.t.on[a] for a in np.repeat(np.arange(self.n), e))]
-        return bool(c.allowed(g)) and (v := c.vector(g)) is not None and np.abs(v).max(initial=0) > 1e-9
+        if not (c.allowed(g) and (v := c.vector(g)) is not None and np.abs(v).max(initial=0) > 1e-9):
+            return False
+        return self.rule is None or self.rule([tuple(c.q[j].tolist()) for j in g]) != "zero"
 
     def least(self, f, cost, cuts=(), tries=12):
         """The same with the rules that are not charges (half turn, hidden invariants) checked; a product that fails is left out with its multiples."""

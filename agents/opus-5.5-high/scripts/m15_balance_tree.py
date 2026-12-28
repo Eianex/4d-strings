@@ -7,7 +7,9 @@ Unknowns: l = ln |v| of 51 vevs, p = |v|^2, m_S, x, and S = -(sum of the logarit
   forces  three equations of one loop within MISS of 1/alpha, x in XR times the value of the sizes, m_S in MSR; pairs without partner of the same charge above 3 m_S
   masses  entry y >= each of its products, S <= -(each matching)
 Choices, one node each, until the solution of the programme meets them all:
-  F       the largest product with a calculated coefficient needs another product of its equation, no multiple of it, at least 1 / K as large
+  F       the largest product needs another one of its equation, no multiple of it, at least 1 / K as large, or it is below m_S M_s; with STRICT = False only products with a calculated coefficient ask for this
+  hidden  the same for the products v_i v_j of the hidden generator off the diagonal
+  curve   |v|^2 = e^(2 l) in one of the intervals of GRID (tangents and chord: error up to TOL per vev)
   mass    S >= -(one matching); y <= one of its products
 A node dies when its programme has no solution; no draw anywhere.  Sizes of coefficients: m15_flavour.law and the calculated values of F.
 """
@@ -127,7 +129,8 @@ class LP:
 
 
 class Tree:
-    def __init__(self, L, K=5.0, roof=0.5, dress=0.5, miss=0.5, msr=(1e5, 6e8), xr=(0.75, 1.25), low=-30.0, forces=True, eqs=None, blocks=tuple(HARD)):
+    def __init__(self, L, K=5.0, roof=0.5, dress=0.5, miss=0.5, msr=(1e5, 6e8), xr=(0.75, 1.25), low=-30.0, forces=True, eqs=None, blocks=tuple(HARD), curve=True, tol=2e-3, strict=True, tiny=mf.TINY):
+        self.strict, self.tiny = strict, tiny
         self.L, self.d, self.n, self.K, self.p = L, L.d, L.d.n, float(np.log(K)), LP()
         p, n, d = self.p, self.n, L.d
         self.l = [p.new(low, np.log(roof)) for _ in range(n)]
@@ -145,7 +148,13 @@ class Tree:
         self.y, self.S = {}, {}
         if forces:
             self.forces(miss, msr, xr)
-        self.path, self.seen, self.leaf, self.stop = [], 0, None, None
+        self.path, self.seen, self.leaf = [], 0, None
+        g = roof * np.array([0, 0.03, 0.1, 0.2, 0.35, 0.55, 0.77, 1.0])
+        self.grid, self.tol = [g], tol
+        for _ in range(2):
+            g = np.sort(np.r_[g, (g[1:] + g[:-1]) / 2])
+            self.grid.append(g)
+        self.grid = self.grid if curve else []
 
     def forces(self, miss, msr, xr):
         p, L = self.p, self.L
@@ -161,8 +170,9 @@ class Tree:
                         p.lazy([*((i, e[i]) for i in np.flatnonzero(e)), (y, -1.0)], -c)
             for m in self.match(b):
                 p.row([(self.S[b], 1.0), *((self.y[t], 1.0) for t in m)], 0.0)
-            if HARD[b] == 1:
-                p.row([(self.S[b], 1.0), (self.ms, 1.0)], np.log(mw.MS / 3e8) + mf.LG)
+            small = [()] if HARD[b] == 1 else [m for m in itertools.combinations([t for t in self.y if t[1] == b], HARD[b] - 1) if len({x[2] for x in m}) == len({x[3] for x in m}) == HARD[b] - 1]
+            for m in small:                                                    # lightest mass = determinant over the largest minor below it
+                p.row([(self.S[b], 1.0), (self.ms, 1.0), *((self.y[t], 1.0) for t in m)], np.log(mw.MS / 3e8) + mf.LG)
         base, k1 = np.array(mw.balance({}, 1e8)[0], float), np.asarray(mw.rt.SUSY) / 2 / np.pi + mw.B["Q"]
         for a in range(3):
             f = {b: float(mw.B[mw.BLOCKS[b][0]][a]) for b in HARD}
@@ -181,11 +191,23 @@ class Tree:
         if o[0] == "F":
             _, f, i, j = o
             t = "F", f
+            if j < 0:
+                return [(int(k), L.e[t][i][k]) for k in np.flatnonzero(L.e[t][i])], self.tiny - L.c[t][i]
             a = L.e[t][i] - L.e[t][j]
             return [(int(k), a[k]) for k in np.flatnonzero(a)], self.K + L.c[t][j] - L.c[t][i]
         if o[0] == "S":
             _, b, m = o
             return [(self.S[b], -1.0), *((self.y[t], -1.0) for t in m)], 0.0
+        if o[0] == "H":
+            w = self.d.pairs[o[1]]
+            return [*((int(k), 1.0) for k in w[o[2]]), *((int(k), -1.0) for k in (w[o[3]] if o[3] >= 0 else ()))], self.K if o[3] >= 0 else self.tiny
+        if o[0] == "B":                                                        # chord of e^(2 l) between two ends: with the tangents it leaves only the interval
+            _, i, k, j = o
+            a, b = self.grid[k][j : j + 2]
+            if a == 0:
+                return [(self.v2[i], 1.0)], b**2
+            q = (b**2 - a**2) / np.log(b / a)
+            return [(self.v2[i], 1.0), (self.l[i], -q)], a**2 - q * np.log(a)
         _, t, j = o
         e = L.e[t][j]
         return [(self.y[t], 1.0), *((int(k), -e[k]) for k in np.flatnonzero(e))], L.c[t][j]
@@ -195,44 +217,62 @@ class Tree:
         l, L, out = x[: self.n], self.L, []
         for t in self.eqs:
             v, k = L.e[t] @ l + L.c[t], L.known[t[1]]
-            i = int(np.where(k, v, -1e9).argmax())
+            i = int(np.where(k | self.strict, v, -1e9).argmax())
             o = np.flatnonzero(self.anti[t][i])
-            g = v[i] - v[o].max() - self.K
+            g = min(v[i] - v[o].max() - self.K, v[i] - self.tiny)
             if g > eps:
-                out.append((g, ("F", t[1], i), [("F", t[1], i, int(j)) for j in o]))
+                out.append((g, ("F", t[1], i), [("F", t[1], i, int(j)) for j in o] + [("F", t[1], i, -1)]))
+        for a, w in enumerate(self.d.pairs if self.grid else ()):              # hidden generator off the diagonal: the largest v_i v_j needs another one
+            v = l[w].sum(1)
+            i = int(v.argmax())
+            g = min(v[i] - np.delete(v, i).max() - self.K, v[i] - self.tiny)
+            if g > eps:
+                out.append((g, ("H", a, i), [("H", a, i, j) for j in range(-1, len(w)) if j != i]))
         for b in self.blocks:
             m = self.match(b)
             z = [sum(x[self.y[t]] for t in q) for q in m]
             g = -x[self.S[b]] - max(z)
             if g > eps:
                 out.append((g, ("S", b), [("S", b, q) for q in m]))
-        need = {t for o in self.path if o[0] == "S" for t in o[2]}
+        need = {t for _, o, _ in self.path if o[0] == "S" for t in o[2]}
         for t in need:
             v = L.e[t] @ l + L.c[t]
             g = x[self.y[t]] - v.max()
             if g > eps:
                 out.append((g, ("y", t), [("y", t, j) for j in range(len(v))]))
+        if self.grid:                                                          # |v|^2 against e^(2 l): interval of the vev that is farthest from its curve
+            g = x[self.v2] - np.exp(2 * np.maximum(l, -20))
+            for i in np.argsort(-g)[:3]:
+                k = sum(1 for _, o, _ in self.path if o[0] == "B" and o[1] == i)
+                if g[i] > self.tol and k < len(self.grid):
+                    out.append((g[i] * 20, ("B", int(i), k), [("B", int(i), k, j) for j in range(len(self.grid[k]) - 1)]))
         return sorted(out, key=lambda z: -z[0])
 
     def alive(self, options, limit=10**9):
-        """Options that leave the programme with a solution: least value of the left side of the row (the basis stays primal feasible); every solution met on the way is tried on the others."""
-        out, left = [], list(options)
+        """Options that leave the programme with a solution.  Least value of the left side of the row; every solution met on the way is tried on the others.
+        A dead option keeps its reason: the decisions whose rows carry the bound (dual values), so that it is dead wherever those decisions stand."""
+        out, left = [], []
+        for o in options:
+            r = self.dead.get(o)
+            if r is None or not r <= self.active:
+                left.append(o)
         rows = [self.rows_of(o) for o in left]
         good = [any(sum(a * x[v] for v, a in r) <= b + 1e-7 for x in self.pool) for r, b in rows]
         for k, (o, (r, b)) in enumerate(zip(left, rows, strict=True)):
             if not good[k]:
-                c = {}
-                for v, a in r:
-                    c[v] = c.get(v, 0.0) + a
+                c = self.p.sum_(r)
                 self.p.aim(c)
-                yes = self.p.ok()
-                if yes:
-                    x = self.p.sol
-                    good[k] = sum(a * x[v] for v, a in r) <= b + 1e-7
-                    if good[k]:
-                        self.pool = [x, *self.pool[:40]]
-                        for q in range(k + 1, len(left)):
-                            good[q] = good[q] or sum(a * x[v] for v, a in rows[q][0]) <= rows[q][1] + 1e-7
+                if not self.p.ok():
+                    self.dead[o] = frozenset(self.active)
+                    continue
+                x = self.p.sol
+                good[k] = sum(a * x[v] for v, a in c.items()) <= b + 1e-6
+                if good[k]:
+                    self.pool = [x, *self.pool[:40]]
+                    for q in range(k + 1, len(left)):
+                        good[q] = good[q] or sum(a * x[v] for v, a in rows[q][0]) <= rows[q][1] + 1e-7
+                else:
+                    self.dead[o] = self.why()
             if good[k]:
                 out.append(o)
                 if len(out) >= limit:
@@ -240,17 +280,61 @@ class Tree:
         self.p.aim({})
         return out
 
-    def run(self, seconds, dead=None, width=4, say=2, depth=1):
-        """Depth first.  True: a leaf that meets every choice; False: EMPTY; None: out of time."""
-        if self.stop is None:
-            self.stop = time.time() + seconds
-        if time.time() > self.stop:
-            return None
+    def why(self):
+        y = np.array(self.p.h.getSolution().col_value)
+        t = np.array(self.p.tag)
+        k = np.flatnonzero((t > 0) & (np.abs(y) > 1e-9))
+        return frozenset().union(*(self.reason[i] for i in set(t[k].tolist())))
+
+    def close(self, opts):
+        """Reason of an exhausted choice: every option is dead."""
+        return frozenset().union(*(self.dead[o] for o in opts))
+
+    def put(self, o, reason, new):
+        """Row of an option with a tag of its own; NEW: a decision."""
+        self.last += 1
+        self.reason[self.last] = frozenset([self.last]) if new else reason
+        if new:
+            self.active.add(self.last)
+        self.p.row(*self.rows_of(o), tag=self.last)
+        self.path.append((self.last, o, new))
+        return self.last
+
+    def back(self, tag):
+        """Undo everything after TAG."""
+        self.p.cut(tag)
+        while self.path and self.path[-1][0] > tag:
+            t, _, new = self.path.pop()
+            self.active.discard(t)
+        return None
+
+    def run(self, seconds, width=4, say=2):
+        """True: a leaf that meets every choice (LEAF, PATH); False: EMPTY; None: out of time."""
+        self.stop, self.dead, self.active, self.reason, self.last = time.time() + seconds, {}, set(), {}, 0
+        self.fail = {}                                                         # how often each choice ended empty: those are looked at first
+        self.p.ok()
+        budget = 150
+        while True:                                                            # start again with what was learned: which choices fail, which options are dead for no reason at all
+            self.budget = self.seen + budget
+            r = self.node(width, say, 1)
+            if r != "again":
+                return r if r in (True, None) else False
+            self.back(0)
+            self.dead = {o: v for o, v in self.dead.items() if not v}
+            if say:
+                print("start again after", self.seen, "nodes; dead at the root", len(self.dead), sorted(self.fail.items(), key=lambda z: -z[1])[:8], f"{self.stop - time.time():.0f} s left", flush=True)
+            budget *= 1.5
+
+    def node(self, width, say, depth):
+        """True, None, or the reason (set of decisions) of the emptiness."""
         self.seen += 1
-        dead = dict(dead or {})                                                # {key: options already dead above}
         while True:
+            if time.time() > self.stop:
+                return None
+            if self.seen > self.budget:
+                return "again"
             if not self.p.ok():
-                return False
+                return frozenset(self.active)
             x = self.p.sol
             self.pool = [x]
             br = self.broken(x)
@@ -258,40 +342,73 @@ class Tree:
                 self.leaf = x
                 return True
             best, forced = None, False
+            br.sort(key=lambda z: -self.fail.get(z[1][:2], 1) * min(z[0], 5.0))
             for _, key, opts in br[:width]:
-                opts = [o for o in opts if o not in dead.get(key, ())]
-                a = self.alive(opts, 10**9 if best is None else len(best[1]))
-                if best is None or len(a) < len(best[1]):
-                    dead[key] = set(dead.get(key, ())) | (set(opts) - set(a))
-                    best = key, a
+                f = self.fail.get(key[:2], 1)
+                a = self.alive(opts, 10**9 if best is None else max(2, int(best[3] * f) + 1))
+                if best is None or len(a) / f < best[3]:
+                    best = key, a, opts, len(a) / f
                 if len(a) == 0:
-                    return False
+                    self.fail[key[:2]] = f + 1
+                    return self.close(opts)
                 if len(a) == 1:                                                # no choice: put it in and look again
-                    self.p.row(*self.rows_of(a[0]), tag=depth)
-                    self.path.append(a[0])
+                    self.put(a[0], self.close([o for o in opts if o != a[0]]), False)
                     forced = True
                     break
             if not forced:
                 break
-        key, a = best
+        key, a, opts, _ = best
         x0 = x[: self.n]
         a.sort(key=lambda o: sum(c * x0[v] for v, c in self.rows_of(o)[0] if v < self.n) - self.rows_of(o)[1])
-        m = len(self.path)
+        mark = self.last
         for q, o in enumerate(a):
-            self.p.row(*self.rows_of(o), tag=depth + 1)
-            self.path.append(o)
+            if o in self.dead and self.dead[o] <= self.active:
+                continue
+            t = self.put(o, None, True)
             if depth <= say:
-                print("  " * depth, m, key, f"{q + 1}/{len(a)}", self.word(o), "nodes", self.seen, "programmes", self.p.count, f"{self.stop - time.time():.0f} s left", flush=True)
-            r = self.run(seconds, dead, width, say, depth + 1)
-            if r is not False:
+                print("  " * depth, key, f"{q + 1}/{len(a)}", self.word(o), "nodes", self.seen, "programmes", self.p.count, f"{self.stop - time.time():.0f} s left", flush=True)
+            r = self.node(width, say, depth + 1)
+            if r is True or r is None or r == "again":
                 return r
-            self.p.cut(depth)
-            del self.path[m:]
-        return False
+            self.back(mark)
+            if t not in r:                                                     # the option was not needed for the emptiness: the node is empty for the same reason
+                return r
+            self.dead[o] = r - {t}
+        self.fail[key[:2]] = self.fail.get(key[:2], 1) + 1
+        return self.close(opts)
+
+    def exact(self, x, steps=40, tol=1e-7):
+        """After a leaf: D = 0 with p = |v|^2 itself: from X, programmes that lower sum (p - e^(2 l)) with e^(2 l) replaced by its tangent; the choices made stay.  (l, gap, does it still meet every choice?)"""
+        n, best = self.n, None
+        for k in range(steps):
+            l = x[:n]
+            w = np.maximum(x[self.v2], 1e-6) if k < 10 else np.exp(2 * l)         # first raise l towards ln(p) / 2, then the tangent programme
+            c = {self.v2[i]: 1.0 for i in range(n)} | {self.l[i]: -2 * float(w[i]) for i in range(n)}
+            for i in range(n):                                                 # finer tangents of the logarithm where the point is
+                q = max(float(x[self.v2[i]]), 1e-7)
+                self.p.column({self.l[i]: 1.0, self.v2[i]: -0.5 / q}, 0.5 * (np.log(q) - 1), 0)
+            self.p.aim(c)
+            if not self.p.ok():
+                break
+            x = self.p.sol
+            gap = float(np.abs(self.d.q @ np.exp(2 * x[:n]) - self.d.d0).max())
+            if best is None or gap < best[0] - 1e-12:
+                best = gap, x
+            elif k > 12:
+                break
+            if gap < tol:
+                break
+        self.p.aim({})
+        gap, x = best
+        return x, gap, not self.broken(x)
 
     def word(self, o):
         if o[0] == "F":
-            return self.L.word(self.L.e["F", o[1]][o[2]]) + " ~ " + self.L.word(self.L.e["F", o[1]][o[3]])
+            return self.L.word(self.L.e["F", o[1]][o[2]]) + " ~ " + (self.L.word(self.L.e["F", o[1]][o[3]]) if o[3] >= 0 else "nothing (below m_S M_s)")
         if o[0] == "S":
             return str([t[1:] for t in o[2]])
+        if o[0] == "H":
+            return f"hidden D {self.d.pairs[o[1]][o[2]]} ~ {self.d.pairs[o[1]][o[3]] if o[3] >= 0 else 0}"
+        if o[0] == "B":
+            return f"{self.d.names[o[1]]} in {self.grid[o[2]][o[3]]:.3f} .. {self.grid[o[2]][o[3] + 1]:.3f}"
         return str(o[1][1:]) + " " + self.L.word(self.L.e[o[1]][o[2]])

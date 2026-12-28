@@ -533,17 +533,25 @@
    "degree": 8,
    "twist fields": 4,
    "closed value": null,
-   "r": 0.0,
-   "error": 0.05,
+   "r": -0.06415222043170556,
+   "error": 0.0111,
    "integrals": [
     [
-     0.0,
-     0.05
+     -0.096,
+     0.0454
+    ],
+    [
+     -0.0361,
+     0.0132
+    ],
+    [
+     -0.0719,
+     0.0073
     ]
    ],
    "mean of the integrals": [
-    0.0,
-    0.05
+    -0.0642,
+    0.0111
    ],
    "how": "direct integral on the covering torus"
   }

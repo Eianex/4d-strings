@@ -4,7 +4,71 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 28 de diciembre de 2026 · Frente B: la pista de la fuerza oculta cae, y la razón es una regla
+## 28 de diciembre de 2026 (segunda entrada) · Frente B: M15 junta protón y fuerzas en un mismo punto, todavía sin control
+
+**La idea.** Por primera vez un equilibrio completo de M15 (3D9BBDB6B447) tiene en el mismo punto el protón y las tres fuerzas dentro de los límites, pero esos límites se impusieron al buscarlo, los números desde los términos de cinco campos son sorteados y la serie de términos no se apaga. Es un punto ajustado, no una predicción. Aparte, hemos mirado qué pasa sin supercompañeras: el protón se vuelve fácil, las fuerzas difíciles, y lo que ataba las dos cosas desaparece. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor, sin revisión externa.
+
+**1. M15: qué se ha conseguido y qué falla (R8700 a R8713).**
+
+W es la función de la que salen las masas: una suma de términos con cada vez más campos. Aquí se corta a nueve campos (punto B) o a diez (punto D).
+
+| | punto B | punto D |
+|---|---|---|
+| sus 28 ecuaciones | se cumplen | se cumplen |
+| fallo de las tres fuerzas en 1/α (pedimos menos de 0,5) | 0,30 | 0,30 |
+| protón, por las parejas d pesadas | justo en el límite medido, **sin margen** | justo en el límite, sin margen |
+| protón, por la pareja Q de más | 7·10³⁷ años: pasa | 6·10³⁶ años: pasa |
+| masa de las supercompañeras, dejada libre | 8·10⁷ GeV | 3·10⁸ GeV |
+| peso de los dos últimos grados en cada ecuación | **50 %** | **45 %** |
+| quark bottom y neutrinos | **mal** | **mal** |
+
+*Es un cálculo con código, a primer orden en las fuerzas.* Lo que hay que saber para no leerlo de más:
+
+- **La serie no está controlada.** En los puntos que cumplen fuerzas y protón, o casi, los dos últimos grados aportan del 45 al 68 %. Al añadir un grado, las fuerzas vuelven a fallar entre 1,1 y 2,5 y hay que mover el punto otra vez.
+- **Donde los términos se ordenan mejor, no llega.** El mejor punto falla por 1,27. Es una búsqueda sin éxito, no una prueba de que no se pueda. Las cargas dan un obstáculo parcial, no una prohibición.
+- **No está nuestro mundo.** En B el quark bottom sale con un acoplo de 1,6. El segundo y el primer quark up salen unas 40 y 100 veces grandes. El neutrino más pesado da 6·10⁻⁵ eV, y hacen falta unos 0,05.
+- **El Higgs también protesta.** Con esas supercompañeras pide un bottom mucho más ligero que el top.
+- **Con supercompañeras a 10 TeV, B falla por 4,0.**
+
+Lo que sí enseña: en M15 las fuerzas y el protón no se excluyen, al menos en esta versión recortada. Queda sitio para moverse, diez direcciones complejas libres.
+
+**2. Sin supercompañeras (R8840 a R8855).**
+
+La relación entre masas, protón y fuerzas era esta: para juntar las fuerzas hacían falta parejas d ligeras, y esas parejas rompen el protón. Sin supercompañeras cambia así:
+
+| | con supercompañeras | sin ellas |
+|---|---|---|
+| protón | difícil: varias vías | **más fácil**: solo lo rompe un escalar de tipo d, y le basta con pesar 1,7·10¹⁵ GeV (*estimación*) |
+| fuerzas | hay que corregir 38 unidades | **más difícil**: 78, y cada pareja ayuda 2/3 de lo que ayudaba |
+| lazo entre las dos | sí | **desaparece**: la materia ligera son fermiones, y no rompen el protón |
+
+Los números enteros de la relación son los mismos; cambian el objetivo y el peso de cada pareja. Esa regla ya la publicaron Giudice y Romanino en 2004.
+
+- **El 610 no pasa** en su zona sin taquiones, si sus partículas de más pesan parecido dentro de cada grupo. Vienen en grupos completos que empujan las tres fuerzas por igual. Faltan 8,6, como si no estuvieran.
+- **El 2532 cierra las fuerzas, con masas elegidas.** Una de tres (la pareja Q, el octeto con un triplete débil, o el otro triplete) tiene que rondar los 10⁹ GeV o menos. Son cuatro números elegidos para tres medidos: no hay predicción. Su problema anterior, escalares con color que quieren encenderse, sigue ahí.
+- **P y P3 fallan por 8,0 y P2 por 2,7**, solo con fermiones.
+
+**El precio no está pagado.** El Higgs ligero es un ajuste de una parte en 10³¹. No conocemos ningún equilibrio quieto en estos modelos; en 40 de los 45 espectros de la clase Z₆-I eso es una estimación. Y a la escala de la cuerda el autoacoplo del Higgs sale −0,012 con el Modelo Estándar solo: el Higgs tendría que ser una mezcla casi igual de dos, y nada de lo calculado lo obliga.
+
+**3. Dos comprobaciones antes de registrar.**
+
+- **La masa del Higgs en M15 estaba calculada con fórmulas escritas de memoria.** Las hemos comparado con el programa de la entrada del 27 de diciembre, contrastado con un artículo. Lo escrito es correcto, pero faltaban términos pequeños. Para B, tan β pasa de 1,6 a 1,7. Una frase era falsa: a 10¹⁰ GeV sí hay solución. La conclusión sobre el bottom no cambia.
+- **Los números corregidos de seis campos** (la fracción falsa del 27 de diciembre) no entran en B ni en D, donde todo desde cinco campos es sorteado. Ponerlos movería los puntos. **No se han vuelto a resolver.**
+
+**4. Elegidos contra reproducidos.**
+
+| | elegidos, ajustados o impuestos | reproducidos |
+|---|---|---|
+| M15, puntos B y D | contenido, simetría, 51 campos, la masa de las supercompañeras y 20 direcciones reales; protón, fuerzas y top, impuestos | ninguna cantidad medida |
+| 2532 | tres masas y la intensidad de la cuerda | ninguna; tres fuerzas ajustadas |
+
+**Cómo se sigue.** Poner en M15 los números verdaderos de cinco y seis campos y repetir el camino, pidiendo desde el principio un bottom ligero y que los últimos grados pesen menos de un cuarto. En marcha, sin conclusiones aquí: M15 con sus números exactos, las masas del 2532 y las fuerzas de los nueve modelos de orden 6.
+
+*Registro: 30 resultados nuevos (R8700 a R8713 y R8840 a R8855) y notas en nueve anteriores. Detalle técnico: secciones 315 a 318 de `notes/e6-transposition-331.md`.*
+
+## 28 de diciembre de 2026 (primera entrada) · Frente B: la pista de la fuerza oculta cae, y la razón es una regla
 
 **La idea.** La entrada anterior dejó una pista: una fuerza oculta de tipo SU(3) daría ella sola unas supercompañeras de unos 10⁹ GeV, justo donde las quieren las otras fuerzas. **Esa pista cae.** Suponía que toda la materia de esa fuerza era pesada, y la misma simetría que protege al Higgs y al protón lo impide. Con lo que queda ligero, la escala baja a entre 10⁴ y 10⁷ GeV. **Sigue sin haber ningún vacío que sea nuestro universo.**
 

@@ -258,7 +258,7 @@ def scan(case, path):
                     c["net three, no odd scalar"] += 1
             rows[f"{i},{j},{m}"] = r
     print(dict(c), "| largest anomaly", max((r["anomaly"] for r in rows.values()), default=0))
-    json.dump({"count": dict(c), "rows": list(rows.values())}, open(path, "w"))
+    json.dump({"count": dict(c), "rows": list(rows.values())}, open(path, "w"), default=int)
 
 
 def tachyons(st, a):

@@ -1,0 +1,51 @@
+{
+ "Z3xZ3, 8248 spectra, whole charges, k_Y = 17/3 (lattice, complete)": {
+  "class test": 5815,
+  "no cubic top": 2867,
+  "D = 0 fails": 97,
+  "passes classes, no clean vacuum": 89,
+  "LIVE": 41,
+  "class: size": 83
+ },
+ "of the 83 too large ones, done again with a larger budget": {
+  "decided": 10,
+  "live": 5,
+  "left open": 73
+ },
+ "Z3xZ3, 8248 spectra, tree of every hypercharge in the U(1) directions": {
+  "complete": 8248,
+  "cut": 0,
+  "hypercharges": 6882,
+  "all charges whole": 2205,
+  "whole only on massless states": 144,
+  "fractional": 4533
+ },
+ "Z3xZ3, the 4677 with some fractional charge": {
+  "class test": 3300,
+  "D = 0 fails": 1368,
+  "passes classes, no clean vacuum": 9
+ },
+ "of these k_Y = 5/3": {
+  "class test": 188,
+  "D = 0 fails": 149,
+  "passes classes, no clean vacuum": 1
+ },
+ "Z3xZ6, 2573 spectra (tree and lattice up to 41/3)": {
+  "D = 0 fails": 1247,
+  "class test": 5056,
+  "no cubic top": 540
+ },
+ "Z6-II, 92 models with a (3,2) boson": {
+  "D = 0 fails": 5128,
+  "no cubic top": 1468
+ },
+ "split Z3xZ3: models, spectra, with cubic top": [
+  215040,
+  48111,
+  19235
+ ],
+ "split, k_Y <= 5/3 (tree, complete)": {
+  "class test": 285,
+  "D = 0 fails": 47
+ }
+}

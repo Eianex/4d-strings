@@ -14133,7 +14133,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-18"
 depends_on = ["R1921", "R1924"]
-assumptions = ["shift-frame heterotic models (Narain lattice even and self-dual), Y acting on the left only", "integrality required on the full string spectrum (massive states included); on massless states alone it is a numerical observation (R2060), not a theorem"]
+assumptions = ["2026-12-28, integration 35: derived again, with the condition on twists and lines, in R8720 and R8721; R8722 adds that whole charges make W -> -W forbid mu", "shift-frame heterotic models (Narain lattice even and self-dual), Y acting on the left only", "integrality required on the full string spectrum (massive states included); on massless states alone it is a numerical observation (R2060), not a theorem"]
 evidence = ["tests/test_front_a23.py::test_r2061_charge_vector_norms", "tests/test_front_a23.py::test_r2060_lattice_minimum_model_a", "notes/front-a-23.md"]
 
 [[result]]
@@ -37233,7 +37233,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8284"]
-assumptions = ["counted by hand; nothing else rests on it", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: k_Y = 3 would need L = 8/3, so such models have fractional charges (R8720)", "counted by hand; nothing else rests on it", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/wminus_hyper.py", "agents/opus-5.5-high/reports/w-minus.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38025,19 +38025,19 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8580"]
-assumptions = ["symmetric twists, separable planes, colour and weak force at level 1 in the same E8, supersymmetry; D = 4, the order of the twist and the lines are imposed", "the search of the hypercharge was cut by steps in 169 of 1804 cases", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: the hypercharge search cut in 169 cases is complete on the U(1) directions: none live (R8728)", "symmetric twists, separable planes, colour and weak force at level 1 in the same E8, supersymmetry; D = 4, the order of the twist and the lines are imposed", "the search of the hypercharge was cut by steps in 169 of 1804 cases", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8580_r8694_stored_data_of_integration_31", "agents/opus-5.5-high/scripts/order6_z36_hyper.py", "agents/opus-5.5-high/scripts/order6_z36_end.py", "agents/opus-5.5-high/scripts/order6_test.py", "agents/opus-5.5-high/data/order6.json", "agents/opus-5.5-high/reports/order6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R8590"
-title = "Z3 x Z3 with one line and general hypercharge: nine models have an exact W -> -W with one class for each kind and a D = 0 direction to SU(3) x SU(2) x U(1)_Y"
+title = "Z3 x Z3 with one line and general hypercharge: at least nine models have an exact W -> -W with one class for each kind and a D = 0 direction to SU(3) x SU(2) x U(1)_Y"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8580"]
-assumptions = ["symmetric twists, separable planes, colour and weak force at level 1 in the same E8, supersymmetry; D = 4, the order of the twist and the lines are imposed", "the search of the hypercharge was cut by steps in 4491 of 7935 spectra, 18 choices undecided: there can be more", "D = 0 checked in the charges, not in every generator", "F = 0 only counted (R8594); one model has two hypercharges, ten choices stored", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: the search was cut and nine was not the total. Completed, it gives 46 live choices in at least 36 spectra, all with k_Y = 17/3 (R8727); the ten stored choices are among them", "symmetric twists, separable planes, colour and weak force at level 1 in the same E8, supersymmetry; D = 4, the order of the twist and the lines are imposed", "the search of the hypercharge was cut by steps in 4491 of 7935 spectra, 18 choices undecided: there can be more", "D = 0 checked in the charges, not in every generator", "F = 0 only counted (R8594); one model has two hypercharges, ten choices stored", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8580_r8694_stored_data_of_integration_31", "agents/opus-5.5-high/scripts/order6_live.py", "agents/opus-5.5-high/scripts/order6_residual.py", "agents/opus-5.5-high/scripts/order6_test.py", "agents/opus-5.5-high/data/order6_live.json", "agents/opus-5.5-high/reports/order6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38049,7 +38049,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8590"]
-assumptions = ["allowed means that no symmetry looked at forbids it; no coefficient calculated", "added while integrating: this holds for every pattern in six of the ten stored choices and for 12 of 24, 12 of 15, 108 of 109 and 32 of 64 in the others", "read operator by operator with k_Y = 17/3; it is not a corollary of R8284, whose normalisation is 5/3", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: a statement on the first nine only; the list has at least 36 spectra (R8727)", "allowed means that no symmetry looked at forbids it; no coefficient calculated", "added while integrating: this holds for every pattern in six of the ten stored choices and for 12 of 24, 12 of 15, 108 of 109 and 32 of 64 in the others", "read operator by operator with k_Y = 17/3; it is not a corollary of R8284, whose normalisation is 5/3", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8580_r8694_stored_data_of_integration_31", "agents/opus-5.5-high/scripts/order6_residual.py", "agents/opus-5.5-high/scripts/order6_test.py", "agents/opus-5.5-high/data/order6_live.json", "agents/opus-5.5-high/reports/order6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38073,7 +38073,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8590"]
-assumptions = ["with three families, one Higgs pair and supersymmetry the measured forces ask for about 1.7 where the weak force and colour meet (one loop, by hand): a serious tension, not quantified with the extra pairs", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: explained: with whole charges and no SU(5) boson 17/3 is the least value (R8721); four of the nine have no extra Q pair and miss the forces at one loop (R8725)", "with three families, one Higgs pair and supersymmetry the measured forces ask for about 1.7 where the weak force and colour meet (one loop, by hand): a serious tension, not quantified with the extra pairs", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8580_r8694_stored_data_of_integration_31", "agents/opus-5.5-high/scripts/order6_test.py", "agents/opus-5.5-high/data/order6_live.json", "agents/opus-5.5-high/reports/order6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38085,7 +38085,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8590"]
-assumptions = ["a count, neither a solution nor a no-go; every state of class 2 is supposed to give an equation", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: counted degree by degree for the 15 choices with an extra Q pair in R8733", "a count, neither a solution nor a no-go; every state of class 2 is supposed to give an equation", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/order6_fterms.py", "agents/opus-5.5-high/data/order6_live.json", "agents/opus-5.5-high/reports/order6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38661,7 +38661,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8603"]
-assumptions = ["2026-12-28, integration 34: more points of these families, moved on purpose until proton and forces fit: R8702 to R8706. The five points stored here fail on p to nu K+ (R8709)", "GENERIC, not a string vacuum: cubic sizes exact, and from degree 5 almost every coefficient is DRAWN", "V between 1e-142 and 1e-116 for W cut at the degree given", "largest vev 0.42 to 0.50; at three of the five points (B, C, E) the terms of degree 9 are a third to a half of the cubics: series not under control. In the best behaved one (A) a quarter", "10 complex directions stay free", "one author, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: a zero only of the W with DRAWN coefficients cut at the degree given. With the coefficients calculated since then (degree 5 to 7) none of the five stored points solves F = 0 and no zero was found near them (R8804)", "2026-12-28, integration 34: more points of these families, moved on purpose until proton and forces fit: R8702 to R8706. The five points stored here fail on p to nu K+ (R8709)", "GENERIC, not a string vacuum: cubic sizes exact, and from degree 5 almost every coefficient is DRAWN", "V between 1e-142 and 1e-116 for W cut at the degree given", "largest vev 0.42 to 0.50; at three of the five points (B, C, E) the terms of degree 9 are a third to a half of the cubics: series not under control. In the best behaved one (A) a quarter", "10 complex directions stay free", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8600_r8766_stored_data_of_integration_32", "agents/opus-5.5-high/scripts/relations4_test.py", "agents/opus-5.5-high/scripts/relations4_full.py", "agents/opus-5.5-high/data/relations4_full.json", "agents/opus-5.5-high/reports/relations-4.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38673,7 +38673,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8607"]
-assumptions = ["2026-12-28, integration 34: the proton is now estimated at these points: p to nu K+ fails at the five (R8709)", "one loop, superpartners at 10 TeV; the points were moved on purpose towards forces and families: fitted, not predicted", "orders of magnitude with coefficient one; the bottom Yukawa is 1, no mixing calculated", "the proton was not calculated at these points", "R8647 has other zeros of the same equations, at degree 9 and with m_S free", "one author, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: these five points do not solve F = 0 with the calculated coefficients (R8804): the forces and Yukawas are those of the points, not of zeros of M15", "2026-12-28, integration 34: the proton is now estimated at these points: p to nu K+ fails at the five (R8709)", "one loop, superpartners at 10 TeV; the points were moved on purpose towards forces and families: fitted, not predicted", "orders of magnitude with coefficient one; the bottom Yukawa is 1, no mixing calculated", "the proton was not calculated at these points", "R8647 has other zeros of the same equations, at degree 9 and with m_S free", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8600_r8766_stored_data_of_integration_32", "agents/opus-5.5-high/scripts/relations4_test.py", "agents/opus-5.5-high/scripts/relations4_full.py", "agents/opus-5.5-high/data/relations4_full.json", "agents/opus-5.5-high/reports/relations-4.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -38711,6 +38711,174 @@ date = "2026-12-27"
 depends_on = ["R8760", "R8761"]
 assumptions = ["CORRECTED before registering: relations-4 found two of them, put aside all eleven closed values and did not know the cause; four are false and seven stand", "its estimate of about 0.06 for the right value was wrong too", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8600_r8766_stored_data_of_integration_32", "agents/opus-5.5-high/scripts/degree6_audit_test.py", "agents/opus-5.5-high/data/relations4_3D9BBDB6B447_coefficients.json", "agents/opus-5.5-high/data/degree6_audit_m15.json", "agents/opus-5.5-high/reports/relations-4.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8720"
+title = "All electric charges of the heterotic string are whole, at every mass, iff lambda = Y + weak weight - colour weight is in E8 x E8 and lambda.P = 0 mod N for every twist and line; then k_Y = 2 lambda^2 - 7/3 is 5/3, 17/3, 29/3, ..."
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2061"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "NOT NEW: the formula and the ladder are those of R2061 (18 December) and R720, which the report does not cite; the link between levels and fractional charges is Schellekens, cited through hep-th/9602045. Added here: the condition on the twists and lines", "counterexample looked for in 6882 hypercharges of Z3 x Z3: none", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_statement.py", "arXiv:hep-th/9602045", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8721"
+title = "With whole charges k_Y = 5/3 leaves a (3,2) gauge boson that no neutral vev breaks; without it k_Y >= 17/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8720", "R2061"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "NOT NEW: already in R2061 for lattices; here for twists with lines of order N", "lambda^2 = 2 is a root and no twist or line removes it", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_statement.py", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8722"
+title = "Three families and universal anomalies: (1 - 2 sin^2 theta) mu = t once cleared of denominators, that is (3L - 5) mu = (3L - 2) t; with whole charges L is even and a symmetry W -> -W forbids mu always"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8720", "R8285"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "HYPOTHESES: whole charges, exactly three families, universal anomaly, one class for each kind of matter, and that the symmetry W -> -W exists: its existence is a choice, not deduced", "a symmetry of order 3 never protects mu here, for any k_Y", "exact symmetry of W; nothing is said once supersymmetry is broken", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_statement.py", "agents/opus-5.5-high/scripts/order6hyper_relation.py", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8723"
+title = "Protection alone does not force whole charges: nine choices with k_Y = 5/3, 11/3 or 14/3 pass the class test, none of them reaches a clean vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8722"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "the controlled COUNTEREXAMPLE to 'protection forces 17/3'", "no clean vacuum: in the finite list of Z3 x Z3 with one line, not a theorem", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_judge.py", "agents/opus-5.5-high/data/order6hyper_counts.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8724"
+title = "One loop: b2 + (2/3) b3 - bY is positive only for Q pairs, octets and weak triplets, so l_Q >= const + pi (L - 2) / alpha_string, with l_Q the sum of ln(M_s/m) over the extra Q pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8720", "R8660"]
+assumptions = ["one loop, supersymmetry from m_S up; the measured forces are input", "no octets or triplets in the last form; const is 13 to 16 with partners at 3 TeV", "the factor exp(-2 pi / alpha) looks like an instanton: an idea, not checked", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_relation.py", "agents/opus-5.5-high/data/order6hyper_relation.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8725"
+title = "k_Y = 17/3 with one extra Q pair needs 1/alpha_string <= 3.1 (6.5 with any content); without Q pairs the best miss of the three forces is 5.3 in 1/alpha"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8724"]
+assumptions = ["one loop, partners at 3 TeV, no string thresholds. With alpha of 0.2 to 0.3 one loop is not reliable: 'does not close at one loop', not 'excluded'", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_forces.py", "agents/opus-5.5-high/scripts/order6hyper_relation.py", "agents/opus-5.5-high/data/order6hyper_relation.json", "agents/opus-5.5-high/data/order6hyper_forces.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8726"
+title = "Z3 x Z3 with one line: every hypercharge on the U(1) directions found for the 8248 spectra, no search cut; no choice with fractional charges is live"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8590"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "directions inside hidden non-abelian groups are covered only for whole charges", "one representative for each spectrum; the smallest k_Y where a free parameter is left; 29/3 and 41/3 not judged", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_tree.py", "agents/opus-5.5-high/scripts/order6hyper_tree.cpp", "agents/opus-5.5-high/data/order6hyper_counts.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8727"
+title = "Z3 x Z3 with one line, k_Y = 17/3 and whole charges: 46 live choices of 8992 in at least 36 spectra, 73 undecided; replaces the count of nine models of R8590"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8590", "R8720", "R8726"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "'live': three families, cubic top, D = 0 to SU(3) x SU(2) x U(1)_Y and mu forbidden; F = 0 is only counted (R8733), no vacuum is known", "15 choices in 13 spectra have an extra Q pair; the others miss the forces at one loop (R8725)", "38 choices different in their numbers are stored (33 spectra); the five found later, in three more spectra, are only counted", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_live.py", "agents/opus-5.5-high/data/order6hyper_live.json", "agents/opus-5.5-high/data/order6hyper_counts.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8728"
+title = "Z3 x Z6 (2573 spectra) and the 92 Z6-II models with a (3,2) boson: hypercharges complete on the U(1) directions, none live"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8589", "R8583"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "closes the searches that order6 had cut; same limits as R8726", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_z36.py", "agents/opus-5.5-high/scripts/order6hyper_z6ii.py", "agents/opus-5.5-high/data/order6hyper_counts.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8729"
+title = "Colour and weak force in different E8 with whole charges need k_Y >= 17/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8720"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "lambda has a non-zero part of even norm in each E8, so L >= 4", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_statement.py", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8730"
+title = "Z3 x Z3 with one line and colour and weak force in different E8: only SU(9) with E6 x SU(3) gives quark doublets at the points, and k_Y <= 5/3 has no live choice"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8729"]
+assumptions = ["IMPOSED: D = 4, perturbative E8 x E8, order of the twist, colour and weak force at level 1; none of this explains why there are four dimensions", "215040 models, 48111 spectra, 19235 with cubic top; three Q at the three points", "k_Y = 17/3 there is a sample of 575 spectra (five live choices, none with an extra Q pair)", "one spectrum had 38736 hypercharges at 5/3; 1550 were looked at, three different cases", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_split.py", "agents/opus-5.5-high/scripts/order6hyper_split_judge.py", "agents/opus-5.5-high/data/order6hyper_split_live.json", "agents/opus-5.5-high/data/order6hyper_counts.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8731"
+title = "In 11 of the 15 live choices with an extra Q pair that pair can get a mass at degree 3; in one, 434:747, not before degree 15"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8727"]
+assumptions = ["selection rules with every neutral state that D = 0 allows on; no coefficient calculated", "natural is then a heavy Q pair, the opposite of what R8725 asks", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_pairs.py", "agents/opus-5.5-high/data/order6hyper_pairs.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8732"
+title = "One size for all vevs and coefficients 1: the forces miss by about 18 in 1/alpha in those 15 choices"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8731", "R8725"]
+assumptions = ["order of magnitude; one loop", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_pairs.py", "agents/opus-5.5-high/data/order6hyper_pairs.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8733"
+title = "Counting F = 0 degree by degree in those 15 choices: the equations never outnumber the unknowns in 407:707, and do so from degree 3 to 16 in the others"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8727", "R8594"]
+assumptions = ["a count, not a solution nor a no-go; small groups of equations were not checked", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/order6hyper_test.py", "agents/opus-5.5-high/scripts/order6hyper_fcount.py", "agents/opus-5.5-high/data/order6hyper_fcount.json", "agents/opus-5.5-high/reports/order6-hyper.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R8740"
@@ -39097,6 +39265,126 @@ assumptions = ["W = 0 is symbolic: W has class t and every product of these vevs
 evidence = ["agents/opus-5.5-high/scripts/hidden_su3_condensate.py", "agents/opus-5.5-high/reports/hidden-su3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
+id = "R8800"
+title = "3D9BBDB6B447 (M15): coefficients of W calculated to degree 7 on its 51 neutral fields, 172 terms of F of degree 5 to 7; 189 identities of the hidden symmetry hold"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8610", "R8761"]
+assumptions = ["left out: 5 products of degree 5, 25 of degree 6 and 95 of degree 7, almost all with four or more twist fields", "errors of the degree-7 integrals multiplied by three; values compatible with zero are not counted as calculated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_coefficients.py", "agents/opus-5.5-high/data/m15_exact_coefficients.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8801"
+title = "3D9BBDB6B447 (M15): F of 35.0 has a single independent term up to degree 9, so no zero of W cut at degree 9 or less is controlled"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8707", "R8800"]
+assumptions = ["the report says symbolic; registered as numerical like R8707: exact whole numbers listed by one programme", "a term that is another one times a neutral product cannot cancel it unless the corrections add to -1", "COUNTEREXAMPLE that would falsify it: a second independent term at degree 9 or less; the complete list has none", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_table.py", "agents/opus-5.5-high/data/m15_exact_table.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8802"
+title = "3D9BBDB6B447 (M15): on the 51 vevs three of the 28 F equations follow from the others by the hidden gauge symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8603"]
+assumptions = ["checked with numbers at random points; leaves 25 conditions on 35 complex unknowns, ten free directions", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact.py", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8803"
+title = "The growth of the W series is set by the neutral products of vevs, not by the largest vev; a linear programme gives the rate rho per field"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["a complex gauge change makes some vevs larger and others smaller without touching W", "a bound on the products, with the sizes (g_st Lambda)^(k-3) assumed for the coefficients", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_zero.py", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8804"
+title = "3D9BBDB6B447 (M15): the five zeros A to E stored by relations-4 do not solve F = 0 with the calculated coefficients, and Newton finds no zero near them; in four of them terms of degree 12 to 19 exceed the listed ones"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8607", "R8800", "R8803"]
+assumptions = ["these are points A to E of relations4_full.json, NOT the points B and D of m15-window, which have the same letters (R8702 to R8706)", "rho 0.85 to 1.04; the size of the terms left out rests on the assumed law of sizes", "no zero found near is a failed local search", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_zero.py", "agents/opus-5.5-high/data/relations4_full.json", "agents/opus-5.5-high/data/m15_exact_coefficients.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8805"
+title = "3D9BBDB6B447 (M15): a complete zero (28 F, all D, V = 1e-140, largest vev 0.21) with the W series under control, rho = 0.257, once leading terms of any degree are included; 159 of its 188 leading products are drawn"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8801", "R8803"]
+assumptions = ["NOT A STRING VACUUM: a zero of a W with 116 calculated and 1112 drawn invariant products; dilaton, inner sizes and supersymmetry breaking put by hand", "held-out observables fail there (R8809)", "one of 20 starts went down without a stop; the other three followed stopped at 0.65 to 0.70", "rho = 0.36 with g_st = 1.585; the growth of the coefficients at high degree is assumed", "no certificate of existence that covers the errors", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_branch.py", "agents/opus-5.5-high/data/m15_exact_zero.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8806"
+title = "3D9BBDB6B447 (M15): that zero survives 60 of 60 joint variations of all drawn coefficients (up to 0.1 to 10 times, free phase) and the removal of any one of its 188 leading products"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8805"]
+assumptions = ["NOT A STRING VACUUM: a zero of a W with 116 calculated and 1112 drawn invariant products; dilaton, inner sizes and supersymmetry breaking put by hand", "the zero is followed, the point moves: a vev changes by up to 24 times", "removal is a division by 1000, one product at a time", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_box.py", "agents/opus-5.5-high/data/m15_exact_zero.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8807"
+title = "3D9BBDB6B447 (M15): adding the missing leading terms of any degree without moving that point leaves a residual of 0.019 in the last round"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8805"]
+assumptions = ["NOT A STRING VACUUM: a zero of a W with 116 calculated and 1112 drawn invariant products; dilaton, inner sizes and supersymmetry breaking put by hand", "only terms that would move a vev by more than 10 percent; six for each equation at most, four equations could have more", "cutting by degree is bad: 0.86 from degree 12 to 13", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_branch.py", "agents/opus-5.5-high/data/m15_exact_zero.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8808"
+title = "3D9BBDB6B447 (M15): of the 159 drawn products that lead at that zero 106 have at most two twist fields, eleven of them of degree 7 or 8, and 53 have four or more, with no known method"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8805"]
+assumptions = ["leading: more than 5 percent of some equation; one was found to be an exact zero, taken out, and the point moved by 1.05", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_branch.py", "agents/opus-5.5-high/data/m15_exact_zero.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8809"
+title = "3D9BBDB6B447 (M15): the held-out observables fail at that zero: the forces miss by about 4 units of 1/alpha and one d pair is near 7e7 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8805", "R8701"]
+assumptions = ["HELD OUT: neither was used in the search, so this is the only test of the point", "masses to degree 9, one loop; one e pair near 3 TeV sets the superpartners at 1e5 GeV; proton not calculated", "nothing measured is reproduced", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/m15_exact_test.py", "agents/opus-5.5-high/scripts/m15_exact_branch.py", "agents/opus-5.5-high/data/m15_exact_zero.json", "agents/opus-5.5-high/reports/m15-exact.md", "notes/e6-transposition-331.md"]
+
+[[result]]
 id = "R8820"
 title = "Rule for any level k and order of the class t of W: 2 C_eff(hidden) = k C_eff(colour), with C_eff = C minus the light pairs weighted by the powers of m_3/2 in their mass"
 owner = "opus-5.5-high"
@@ -39266,14 +39554,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_i
 
 [[result]]
 id = "R8702"
-title = "3D9BBDB6B447 (M15) has complete zeros of its 28 F equations and all D, for W cut at degree 8 and 9, with the forces within 0.5 and proton decay by the heavy d pairs at or above the limits"
+title = "3D9BBDB6B447 (M15) has uncontrolled zeros of its 28 F equations and all D, for W cut at degree 8 and 9 with drawn coefficients, with the forces within 0.5 and proton decay by the heavy d pairs at or above the limits"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8607", "R8687", "R8701"]
-assumptions = ["GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "V below 1e-130; degree 8: miss 0.27, 0.79 and 0.36 in three draws, the second above 0.5; degree 9 in one draw", "most of these lives are at the limit, with no margin", "the extra Q pair rules out the two degree-8 points that close the forces (R8710)", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: 'zero' means of a W cut at that degree with DRAWN coefficients. No W of M15 cut at degree 9 or less has a controlled zero (R8801); at the stored points of this family rho goes from 0.84 to 1.75, so the series does not go down. Not solved again with the calculated coefficients. R8804 is about other points, A to E of relations-4", "GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "V below 1e-130; degree 8: miss 0.27, 0.79 and 0.36 in three draws, the second above 0.5; degree 9 in one draw", "most of these lives are at the limit, with no margin", "the extra Q pair rules out the two degree-8 points that close the forces (R8710)", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_integration_34", "agents/opus-5.5-high/scripts/m15_window_test.py", "agents/opus-5.5-high/scripts/m15_window.py", "agents/opus-5.5-high/data/m15_window_points.json", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39285,7 +39573,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8702"]
-assumptions = ["GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "with partners at 10 TeV the same point misses the forces by 4.0", "p to nu K+ and one channel of p to e+ pi0 are exactly at the limit: the search stops there", "the corrected degree-6 values (R8761) are not used and the point was NOT solved again with them", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: 'zero' means of a W cut at that degree with DRAWN coefficients. No W of M15 cut at degree 9 or less has a controlled zero (R8801); at the stored points of this family rho goes from 0.84 to 1.75, so the series does not go down. Not solved again with the calculated coefficients. R8804 is about other points, A to E of relations-4", "GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "with partners at 10 TeV the same point misses the forces by 4.0", "p to nu K+ and one channel of p to e+ pi0 are exactly at the limit: the search stops there", "the corrected degree-6 values (R8761) are not used and the point was NOT solved again with them", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_integration_34", "agents/opus-5.5-high/scripts/m15_window_final.py", "agents/opus-5.5-high/data/m15_window_points.json", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39321,7 +39609,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8703"]
-assumptions = ["GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "one draw", "the heaviest neutrino comes out at 6e4 eV and the three down Yukawas above 0.5", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: 'zero' means of a W cut at that degree with DRAWN coefficients. No W of M15 cut at degree 9 or less has a controlled zero (R8801); at the stored points of this family rho goes from 0.84 to 1.75, so the series does not go down. Not solved again with the calculated coefficients. R8804 is about other points, A to E of relations-4", "GENERIC, not a string vacuum: cubics and quartics exact, every coefficient from degree 5 DRAWN, W cut at the degree given", "fitted, not predicted: proton limits, top Yukawa and forces were imposed in the search, and m_S was left free", "one draw", "the heaviest neutrino comes out at 6e4 eV and the three down Yukawas above 0.5", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_integration_34", "agents/opus-5.5-high/scripts/m15_window_final.py", "agents/opus-5.5-high/data/m15_window_points.json", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39333,7 +39621,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8700"]
-assumptions = ["registered as numerical, not symbolic: exponents listed by one programme and checked for degree 8", "not a prohibition: the neutral products may add to -1, or v12 and v114 may be tiny", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: extended: F(35.0) gets its second independent term at degree 10 (R8801)", "registered as numerical, not symbolic: exponents listed by one programme and checked for degree 8", "not a prohibition: the neutral products may add to -1, or v12 and v114 may be tiny", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_integration_34", "agents/opus-5.5-high/scripts/m15_window_test.py", "agents/opus-5.5-high/scripts/m15_window.py", "agents/opus-5.5-high/scripts/m15_window_tropical.py", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39357,7 +39645,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8607"]
-assumptions = ["an estimate of sizes with other drawn coefficients than those of the zeros", "the forces miss by 1.8 or more there with any m_S of the list", "the run is not stored in the repository: only the report", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: the five points are not zeros once the calculated coefficients are put in (R8804)", "an estimate of sizes with other drawn coefficients than those of the zeros", "the forces miss by 1.8 or more there with any m_S of the list", "the run is not stored in the repository: only the report", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/m15_window_final.py", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39405,7 +39693,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8708"]
-assumptions = ["A FAILED SEARCH, NOT A NO-GO: about nine minutes and 24 starts; the whole-number programme that could decide did not finish", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: a zero with an ordered series exists (R8805), OUTSIDE the window: the forces miss by about 4 there and a d pair is too light (R8809)", "A FAILED SEARCH, NOT A NO-GO: about nine minutes and 24 starts; the whole-number programme that could decide did not finish", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/m15_window_branch.py", "agents/opus-5.5-high/scripts/m15_window_tropical.py", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39506,14 +39794,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_i
 
 [[result]]
 id = "R8848"
-title = "2532 meets the forces with O and T tied and every extra pair above 1e8 GeV, and misses by 1.0 if Q, T and O are all above 1e10; P and P3 miss by 8.0 and P2 by 2.7 with fermions only"
+title = "2532 meets the forces with O and T taken as tied (the rules do not tie them, R8869) and every extra pair above 1e8 GeV, and misses by 1.0 if Q, T and O are all above 1e10; P and P3 miss by 8.0 and P2 by 2.7 with fermions only"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8845", "R8841"]
-assumptions = ["CHOSEN masses: four chosen numbers against three measured forces, no prediction", "one of Q, the tied (O, T) and the other T must lie near 1e9 GeV or below; the order at which the rules allow those masses is not calculated", "the instability of its coloured scalars (R6124) stands: this record is on the forces only", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 35: CORRECTED: the tie of O and T fails, because the two triplets give each other mass with one vev (R8869). The orders are now calculated (R8860): with one ratio x for all vevs no x closes the forces (R8863). What is left is a fit with several chosen masses", "CHOSEN masses: four chosen numbers against three measured forces, no prediction", "one of Q, the tied (O, T) and the other T must lie near 1e9 GeV or below; the order at which the rules allow those masses is not calculated", "the instability of its coloured scalars (R6124) stands: this record is on the forces only", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8700_r8855_stored_data_of_integration_34", "agents/opus-5.5-high/scripts/no_partners_test.py", "agents/opus-5.5-high/scripts/no_partners.py", "agents/opus-5.5-high/data/no_partners.json", "agents/opus-5.5-high/reports/no-partners.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -39599,3 +39887,195 @@ date = "2026-12-28"
 depends_on = ["R8842", "R8849", "R8850", "R8854"]
 assumptions = ["compare R8660 to R8671 with superpartners", "a known idea; no claim of novelty", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/no-partners.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8860"
+title = "Model 2532 at a generic point: orders in the vevs of the masses of Q, u, d, L, e, T, O, S', E for six sets of vevs; with every neutral field on, Q, O, S', E wait for four vevs, the three d pairs for six and the two triplets for one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R6063", "R8845"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "orders to 6 (5 at the other two points); 'never' uses the whole group of rules", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8861"
+title = "A discrete Z3 of the selection rules, left once every gauge charge is counted, delays the masses of Q, O, S', E, T and of one u and one e pair of model 2532"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "the same rules with loops: a physical argument", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8862"
+title = "Without superpartners and with fermion pairs of masses x^n, the force conditions fix sum(n l) / sum(n k) = -0.14 whatever x is and ask sum(n k) / n_max >= 3.5; complete SU(5) multiplets of one order drop out"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8840", "R8841"]
+assumptions = ["IMPOSED: one single x, coefficients of order one; one loop, target between -0.13 and -0.16", "a filter in integers, NOT a general exclusion. The counterexample was looked for and found: 3 Q + d + O at one common order passes", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8863"
+title = "In model 2532 no single ratio x makes the forces meet: least miss 8.3, 8.5 and 5.9 for three sets of vevs, 7.2, 7.4 and 4.6 with factors 1/3 to 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8860", "R8862"]
+assumptions = ["x from 1e-4 to 1, three points and three sets of vevs; two loops in the Standard Model part, one in the extra matter", "without any extra matter the miss is 8.6", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8864"
+title = "One more free mass does not close the forces of model 2532 (least miss 3.7); with O and the triplets chosen besides x it still misses by 1.9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8863"]
+assumptions = ["it stays possible with several tuned masses (R8848)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8865"
+title = "With right-handed sneutrino vevs the top coupling of model 2532 needs no vev; for a mixture of doublets the orders are 0,1,1 / 1,1,1 / 1,1,2 and x near 0.006 gives the size of top, bottom and tau, not the second family"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "the orders are numerical, the sizes heuristic: charm off by 4, muon by 11, strange by 45", "CHOSEN: x, the set of vevs, the mixture of doublets and the string coupling; three orders of magnitude reproduced, one of which fixes x", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8866"
+title = "The mediators of proton decay of model 2532 have couplings of orders 1 and 1, or 1 and 3 without the field of W = 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8850", "R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "fields of the family sectors before mixing with the extra pairs; at x = 0.006 the least mass of the mediator falls to about 1e13 GeV, an order of magnitude", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8867"
+title = "The field of W = 6 of model 2532 gives the triplets their mass and, with the set A, opens QQu*e*; alone it does not, so the relation between that mass and proton decay is not forced"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "a controlled counterexample to a necessary relation", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8868"
+title = "The vevs that forbid all four decay contacts of the families at every order (set A) leave every extra pair of model 2532 at the generic point massless at every order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "not shown to be unavoidable in other models", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R8869"
+title = "The tie between O and T of R8848 is lost at first order through the mixing of the two weak triplets of model 2532"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8848", "R8860"]
+assumptions = ["selection rules: necessary conditions, no amplitude or vacuum calculated; which scalars are on is a choice", "their own mass terms do carry the same labels, as R8848 supposed; the mixed term comes first", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r8720_r8869_stored_data_of_integration_35", "agents/opus-5.5-high/scripts/orders_2532_test.py", "agents/opus-5.5-high/scripts/orders_2532.py", "agents/opus-5.5-high/data/orders_2532.json", "agents/opus-5.5-high/reports/orders-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R2405"
+title = "In the factorised order6 family geometry the two order-three rotations and protective half turn leave three independent areas and three antisymmetric backgrounds"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Untwisted geometric sector with fixed discrete gauge data. No claim of flatness after turning on vevs or a quantum potential."]
+evidence = ["tests/test_astra_family_duality.py::test_invariant_background", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2406"
+title = "An elliptic Kahler duality moves the triangular family labels. Exact momentum-winding exchange and connected light quark mixing require at least two additional Q pairs for an initial invariant triplet."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2405"]
+assumptions = ["Factorised plane without Wilson line, standard action on the Weyl labels, unitary symmetry of both left mass squares, nondegenerate masses, exactly three light doublets with connected mixing. Necessary only."]
+evidence = ["tests/test_astra_family_duality.py::test_exchange_preserves_paired_lattice", "tests/test_astra_family_duality.py::test_all_label_actions_and_lifts", "tests/test_astra_family_duality.py::test_minimal_extra_doublets", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2407"
+title = "In the ten original order6 rows only the two 314 siblings have enough extra Q pairs, and both stored supports obstruct the geometric square of exchange with diagonal gauge compensation"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2406"]
+assumptions = ["Integer certificates on the extracted order6_live snapshot c007e18c. Standard first-plane parity on spectator fields up to a diagonal gauge character. Does not exclude alternative supports, lifts, broken symmetry or new spectra."]
+evidence = ["tests/test_astra_dual_support.py::test_initial_pairs", "tests/test_astra_dual_support.py::test_spectator_parity", "tests/test_astra_dual_support.py::test_minimal_pair_witnesses", "agents/astra/scripts/dual_support.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2408"
+title = "Unique minimal deletions for the relaxed parity test in each 314 support retain charge balance. The first forces opposite extra doublet signs."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2407"]
+assumptions = ["Pinned integer spectrum, first-plane geometric half turn and diagonal compensation, deletion only. Doublet conclusion uses R2406. No full vacuum claimed."]
+evidence = ["tests/test_astra_parity_balance.py::test_minimal_cuts", "tests/test_astra_parity_balance.py::test_doublet_sign", "agents/astra/scripts/parity_balance.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2409"
+title = "On the second minimal cut the parity indices leave at least two extra d pairs and seven extra e pairs without invariant vacuum superpotential masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["First-plane two plus one splitting on the extracted spectrum, odd W, exact compensated parity. Other mass sources and other supports open."]
+evidence = ["tests/test_astra_parity_balance.py::test_signed_indices", "tests/test_astra_parity_balance.py::test_light_doublet_compatibility", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2410"
+title = "All hidden four-cycles on subsets of the two original 314 supports preserve a central charge leaving at least four and eight extra charged singlet pairs without invariant bilinear masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["Pinned spectra c007e18c before electroweak breaking. Geometry preserves gauge weights, hidden four-cycle with diagonal phases and optional hidden A1 reflection. No new weights or condensates."]
+evidence = ["tests/test_astra_hidden_cycle.py::test_cycle_support", "tests/test_astra_hidden_cycle.py::test_center_index", "notes/astra-family-duality.md"]

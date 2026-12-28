@@ -4512,3 +4512,49 @@ def test_r8700_r8855_stored_data_of_integration_34(monkeypatch):
     for name in ("m15-window", "no-partners", "relations-4"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 34" in text
+
+
+def test_r8720_r8869_stored_data_of_integration_35():
+    """Integration 35: whole charges, one vev ratio in 2532, controlled zero of M15."""
+    from pathlib import Path
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    root = scripts.parents[2]
+    env = os.environ | {"PYTHONPATH": f"{root / 'src'}:{scripts}"}
+    for name, done in (
+        ("order6hyper_test", "6 passed"),
+        ("orders_2532_test", "6 passed"),
+        ("m15_exact_test", "identities of the hidden group: 2 hold"),
+    ):
+        # own process: the modules of the scripts keep the last model in memory
+        how = [f"{name}.py"] if name == "m15_exact_test" else ["-m", "pytest", "-q", f"{name}.py"]
+        how += [] if name == "m15_exact_test" else ["-o", "addopts="]
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    # 46 live choices, 38 different ones stored in 33 spectra, 15 with an extra Q pair in 13
+    n = _stored("order6hyper_counts")
+    whole = n["Z3xZ3, 8248 spectra, whole charges, k_Y = 17/3 (lattice, complete)"]
+    again = n["of the 83 too large ones, done again with a larger budget"]
+    assert whole["LIVE"] + again["live"] == 46 and again["left open"] == 73
+    assert sum(whole.values()) == 8992
+    live = _stored("order6hyper_live")
+    pair = [e for e in live if e["pairs"]["Q"]]
+    assert len(live) == 38 and len({str(e["id"]) for e in live}) == 33
+    assert len(pair) == 15 and len({str(e["id"]) for e in pair}) == 13
+    # M15: the new zero, what leads there and the held-out masses; the points A to E are others
+    z = _stored("m15_exact_zero")
+    j = z["judged"]
+    assert float(z["V"]) < 1e-139 and round(z["rho"], 3) == 0.257
+    assert (j["drawn products above 5 %"], j["calculated products above 5 %"]) == (159, 29)
+    assert len(j["away"]) == 188 and all(a["kept"] for a in j["away"])
+    assert sum(len(v) for v in j["box"].values()) == 60 and all(
+        r[0] for v in j["box"].values() for r in v
+    )
+    assert z["masses"]["T"][-1] < 2e-10 and z["masses"]["e75"][0] < 1e-14
+    t = _stored("m15_exact_table")["35.0"]
+    assert t["second"] is None and t["independent"] == {"4": [1, 1]}
+    for name in ("m15-exact", "m15-window", "relations-4", "order6", "order6-hyper", "no-partners"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 35" in text

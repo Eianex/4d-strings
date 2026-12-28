@@ -1,5 +1,5 @@
-@raiz||question|V|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 3000 resultados registrados|7–27 dic|MANDATE.md; docs/origin/conversacion-original.md
-Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, cuatro candidatos (M1, M2, M14 y M15) y varios abiertos; ninguno pasa todas las pruebas.
+@raiz||question|V|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 3000 resultados registrados|7–28 dic|MANDATE.md; docs/origin/conversacion-original.md
+Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.
 Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
 
 @numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
@@ -160,23 +160,39 @@ El plano que repite tres veces las familias es el que da la simetría que cambia
 
 @wmenosy|wmenos|class|A|C|Lo mismo con otra hipercarga|33 modelos, los 33 cerrados|27 dic|agents/opus-5.5-high/reports/w-minus.md; R8571-R8573
 Apartado: los 33 modelos con media vuelta de un plano con ajuste se cierran, por cinco motivos distintos. Falta un caso por mirar.
-Quince no dan masa directa al top, tres dejan sin protección al Higgs, tres no pueden romper las fuerzas de más, dos no admiten ninguna hipercarga con tres familias y en diez las cargas no cuadran. Queda sin mirar la media vuelta del plano sin ajuste, sola, con parejas Q de más; es una lista finita. Tampoco se han mirado el color y la fuerza débil en E₈ distintos, ni tres ajustes. Cálculo con programas, un autor.
+Quince no dan masa directa al top, tres dejan sin protección al Higgs, tres no pueden romper las fuerzas de más, dos no admiten ninguna hipercarga con tres familias y en diez las cargas no cuadran. Queda sin mirar la media vuelta del plano sin ajuste, sola, con parejas Q de más; es una lista finita. Tampoco se han mirado tres ajustes. Cálculo con programas, un autor.
 
-@orden6|nfamilias|class|O|M|Giros de orden 6: familias en un plano y protección en otro|cuatro geometrías: 982 472 modelos listados|27 dic|agents/opus-5.5-high/reports/order6.md; R8580; R8591; agents/opus-5.5-high/reports/origin-8.md; R8545
-Abierto: los dos papeles sí se pueden separar, y está demostrado. Quedan nueve modelos, con una hipercarga que choca con las fuerzas medidas.
-Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Todo dentro de una clase: color y fuerza débil en el mismo E₈ y giros iguales por los dos lados. Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra. Un autor, sin revisar.
+@orden6|nfamilias|class|O|M|Giros de orden 6: familias en un plano y protección en otro|cuatro geometrías: 982 472 modelos listados|27–28 dic|agents/opus-5.5-high/reports/order6.md; R8580; R8591; agents/opus-5.5-high/reports/order6-hyper.md; R8720-R8733; agents/opus-5.5-high/reports/origin-8.md; R8545
+Abierto: los dos papeles sí se pueden separar, y está demostrado. Lo que queda tiene una hipercarga que cuesta caro en las fuerzas.
+Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Terminadas las búsquedas que estaban cortadas, todo lo vivo tiene k_Y = 17/3 (k_Y mide cuánto pesa la hipercarga frente a las otras fuerzas). Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra: esto no explica por qué hay cuatro dimensiones. Un autor, sin revisar.
 
-@o6nueve|orden6|class|O|C|Nueve modelos Z₃ × Z₃ con tres familias iguales|k_Y = 17/3 en los nueve; en tres, familias enteras en tres puntos|27 dic|agents/opus-5.5-high/reports/order6.md; R8589-R8594
-Abiertos, no candidatos: su hipercarga da sin²θ = 3/20 en la escala de la cuerda, y las fuerzas medidas piden otra cosa si no hay partículas que lo corrijan.
-Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio hasta las fuerzas del Modelo Estándar, y el Higgs y las vías principales del protón prohibidos en la energía. La otra condición de equilibrio solo está contada, y en casi todos sobran ecuaciones. Masas sin calcular. En cuatro de las diez elecciones guardadas solo parte de los patrones deja que todo lo sobrante pese. La búsqueda de hipercargas se cortó en más de la mitad de los casos: puede haber más.
+@o6enteras|orden6|condition|S|D|Cargas enteras: de ahí sale 17/3 y queda protegido el Higgs|k_Y = 2L − 7/3 con L par: 5/3, 17/3, 29/3…|28 dic|agents/opus-5.5-high/reports/order6-hyper.md; R8720-R8723; R2061
+Demostrado con condiciones: si todas las cargas son enteras y hay tres familias, una simetría que cambie de signo la energía prohíbe siempre la masa directa del Higgs.
+Con L = 2 sale 5/3, pero queda una fuerza de más de tipo SU(5) que nada rompe; el siguiente valor es 17/3. Esa parte ya la teníamos desde el 18 de diciembre; lo nuevo es el enlace con el Higgs. Al revés no vale: hay nueve elecciones protegidas con otra hipercarga, aunque ninguna llega a un vacío limpio. Hace falta suponer cuatro dimensiones, cuerda E₈ × E₈, color y fuerza débil de nivel 1, anomalía universal, y que la simetría exista, que es una elección.
 
-@o6z36|orden6|class|R|C|Z₃ × Z₆ sin ajustes|474 606 modelos; 748 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8585; R8586; R8589
-En reserva: los quarks d se reparten mal ante la simetría, y ninguno pasa. Con otra hipercarga la búsqueda se cortó en 169 de 1804 casos.
-Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos.
+@o6nueve|orden6|class|R|C|Modelos Z₃ × Z₃ con k_Y = 17/3 y una pareja Q de más|15 elecciones en 13 espectros|27–28 dic|agents/opus-5.5-high/reports/order6.md; R8589-R8594; agents/opus-5.5-high/reports/order6-hyper.md; R8724; R8725; R8727; R8731-R8733
+En reserva: las fuerzas solo pueden cerrar con una pareja Q muy ligera y una cuerda fuertemente acoplada, donde la cuenta ya no es fiable.
+Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio, y el Higgs y las vías principales del protón prohibidos en la energía. Con una sola pareja Q la cuerda necesita 1/α de 3,1 o menos. En 11 de las 15 esa pareja puede ganar masa con un solo campo encendido, lo contrario de lo que hace falta. Corregido el 28 de diciembre: antes hablábamos de nueve modelos porque la búsqueda estaba cortada; son al menos 36 espectros, estos y los de la ficha vecina, y quedan 73 elecciones sin decidir. El equilibrio completo solo está contado.
 
-@o6z6ii|orden6|class|A|C|Z₆-II sin el ajuste de orden 3|76 834 modelos; 174 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8581-R8583
-Apartado con la hipercarga habitual: si el top es directo, queda siempre una fuerza de más que nada rompe.
-Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 modelos quedaron sin terminar, así que no están excluidos.
+@o6sinq|orden6|class|A|C|Modelos Z₃ × Z₃ con k_Y = 17/3 sin esa pareja|al menos 23 de los 36 espectros vivos|28 dic|agents/opus-5.5-high/reports/order6-hyper.md; R8724; R8725; R8727
+Apartados por las fuerzas: a primer orden fallan por 5,3 o más en 1/α, por muchas parejas de otros tipos que se añadan.
+Las parejas u, d, L y e nunca empujan en la dirección que falta; solo lo hacen Q, un octeto de color o un triplete débil. Cuatro de los nueve modelos del 27 de diciembre están aquí. Es una cuenta a un lazo, sin las correcciones de la cuerda.
+
+@o6dos|orden6|class|A|C|Color y fuerza débil en E₈ distintos|48 111 espectros; 19 235 con top directo|28 dic|agents/opus-5.5-high/reports/order6-hyper.md; R8729; R8730
+Apartado con la hipercarga habitual: ninguna elección pasa. Con cargas enteras vuelve a exigir 17/3 o más.
+Los pesos no lo prohíben: hace falta SU(9) en un lado y E₆ × SU(3) en el otro. Para 17/3 solo se miró una muestra de 575 espectros, con cinco elecciones vivas y ninguna con pareja Q de más.
+
+@o6dual|orden6|condition|S|M|¿Puede una simetría fijar el tamaño del plano de las familias? (Astra)|dos modelos hermanos, 314|28 dic|notes/astra-family-duality.md; R2405-R2410
+Resultado de Astra, con condiciones: fijarlo cambiando momento por enrollamiento obliga a tener al menos dos parejas Q de más si los quarks se han de mezclar.
+Los giros dejan libres tres tamaños. La simetría que fijaría uno mueve las tres copias y las hace distintas. Solo dos de las diez elecciones del 27 de diciembre, los hermanos 314, tienen esas dos parejas, y los dos fallan con los campos encendidos que estaban guardados. Con otros campos encendidos sigue abierto. Nada de esto elige cuatro dimensiones.
+
+@o6z36|orden6|class|A|C|Z₃ × Z₆ sin ajustes|474 606 modelos; 748 con tres familias exactas|27–28 dic|agents/opus-5.5-high/reports/order6.md; R8585; R8586; R8589; agents/opus-5.5-high/reports/order6-hyper.md; R8728
+Apartado: los quarks d se reparten mal ante la simetría, y ninguno pasa con ninguna hipercarga mirada.
+Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos. Los 169 casos que se habían cortado ya están terminados: ninguno vivo. Faltan las direcciones dentro de fuerzas ocultas cuando hay cargas fraccionarias.
+
+@o6z6ii|orden6|class|A|C|Z₆-II sin el ajuste de orden 3|76 834 modelos; 174 con tres familias exactas|27–28 dic|agents/opus-5.5-high/reports/order6.md; R8581-R8583; agents/opus-5.5-high/reports/order6-hyper.md; R8728
+Apartado: si el top es directo, queda siempre una fuerza de más que nada rompe, y otra hipercarga no lo arregla.
+Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 ya están terminados: fallan todos por el equilibrio de cargas o por el top.
 
 @o6z6i|orden6|class|X|C|Z₆-I con su ajuste y la hipercarga habitual|33 394 modelos; 148 con tres familias exactas|27 dic|agents/opus-5.5-high/reports/order6.md; R8584
 Descartado dentro de su lista completa: las familias salen de los otros planos y vuelven a separarse en dos y una.

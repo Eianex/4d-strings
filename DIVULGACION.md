@@ -1,6 +1,97 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, segunda entrada): protón y fuerzas a la vez en M15, en un punto hecho a medida
+## Lo último (28 de diciembre, tercera entrada): si todas las cargas son enteras, el Higgs queda protegido, y dos correcciones
+
+**En una frase.** Hemos entendido por qué nuestros modelos con el Higgs protegido traían siempre un número raro, 17/3: sale de pedir que todas las cargas eléctricas sean enteras, y esa misma condición protege al Higgs; el precio se paga en las fuerzas.
+
+Desde hoy tenemos una meta más clara. No queremos acertar un modelo entre millones, sino encontrar **un solo objeto matemático que obligue a la vez a la dimensión del espacio-tiempo, a las familias, a las cargas y al orden de las masas**. Lo de hoy ata dos de esas piezas. No dice nada todavía de por qué hay cuatro dimensiones.
+
+### 1. Qué es ese 17/3
+
+La fuerza electromagnética es una mezcla de otras dos: la débil y la **hipercarga**, que llamamos Y. Llamamos **k_Y** a cuánto pesa la hipercarga en la mezcla, comparada con las demás fuerzas. Las teorías clásicas de gran unificación dan k_Y = 5/3.
+
+De k_Y sale un número que se mide en los aceleradores, el ángulo de mezcla. A la energía de la cuerda vale
+
+**sin²θ = 1 / (1 + k_Y)**
+
+- con 5/3: 1 / (1 + 5/3) = 1 / (8/3) = 3/8 = 0,375;
+- con 17/3: 1 / (1 + 17/3) = 1 / (20/3) = 3/20 = 0,15.
+
+A nuestras energías se mide 0,231. Ese número cambia con la energía, así que hay que hacer el viaje completo antes de comparar. Con 5/3 el viaje sale bien parado; con 17/3, no.
+
+### 2. De dónde sale, paso a paso
+
+**El dato de partida.** Nunca se ha visto suelta una partícula con un tercio o media carga del electrón. Los quarks sí tienen cargas de 2/3 y −1/3, pero van siempre encerrados. Si a la carga de cada partícula le quitamos la parte que viene de su color, en los quarks también queda un número entero.
+
+**La traducción a la cuerda.** En la cuerda que usamos, las cargas son flechas de una red de puntos en 16 dimensiones. «Todas las cargas son enteras» equivale a que cierta flecha, λ, caiga justo en un punto de esa red. λ tiene tres trozos perpendiculares: hipercarga, fuerza débil y color. Su longitud al cuadrado, L, es la suma de tres cuadrados, como en Pitágoras:
+
+**L = k_Y/2 + 1/2 + 2/3**
+
+El 1/2 es la parte débil y el 2/3 la del color. Juntos suman 7/6. Despejando k_Y:
+
+**k_Y = 2·L − 7/3**
+
+**La clave.** La coherencia de la cuerda exige que en esa red toda longitud al cuadrado sea **par**. Así que L solo puede ser 2, 4, 6…
+
+- L = 2: 2·2 − 7/3 = 12/3 − 7/3 = **5/3**
+- L = 4: 2·4 − 7/3 = 24/3 − 7/3 = **17/3**
+- L = 6: 2·6 − 7/3 = 36/3 − 7/3 = **29/3**
+
+¿Por qué no quedarse con el primero? Porque una flecha de L = 2 es siempre una partícula portadora de fuerza. Con cargas enteras, nada de lo que hacemos la elimina. Quedaría una fuerza de más que convierte quarks en leptones y que no se ha visto. El siguiente valor es 17/3.
+
+*Está demostrado, para color y fuerza débil del tipo más sencillo.* No es un descubrimiento de hoy: la relación entre estos números y las cargas la estudió Schellekens en 1990, y nosotros teníamos esta fórmula apuntada desde el 18 de diciembre.
+
+### 3. Lo nuevo: el Higgs
+
+El Higgs tiende a ser pesadísimo. Para que sea ligero queremos una simetría que prohíba su masa directa. La nuestra es sencilla: cambia de signo W, la función de la que salen las masas.
+
+Para que esa simetría sobreviva a la mecánica cuántica, sus efectos sobre las tres fuerzas tienen que encajar. Con tres familias, la condición contiene justamente a L. **Cuando L es par, solo tiene solución si la masa del Higgs está prohibida.**
+
+La cadena queda así: coherencia de la cuerda → longitudes pares → L par → Higgs protegido. *Demostrado, con sus condiciones:* cargas enteras, tres familias exactas y que la simetría exista. Que exista lo elegimos nosotros.
+
+**¿Y al revés?** Un Higgs protegido no obliga a tener 17/3. Buscamos ejemplos en contra y hay nueve, aunque ninguno llega a un vacío limpio.
+
+### 4. El precio
+
+Con 17/3, para que las tres fuerzas se junten hacen falta dos cosas incómodas:
+
+- una pareja de quarks de más, la Q, mucho más ligera que la cuerda;
+- una cuerda muy intensa, con α entre 0,2 y 0,3. Nuestras cuentas suponen que α es pequeño, así que ahí dejan de ser de fiar.
+
+Por eso estos modelos quedan **en reserva**, no como candidatos. Los que no traen esa Q fallan por 5,3 o más en 1/α y quedan apartados.
+
+**Corrección.** Contamos que quedaban nueve modelos de este tipo. La búsqueda estaba cortada. Terminada, son al menos 36.
+
+**Lo que aporta Astra.** Astra ha mirado si una simetría puede fijar el tamaño del plano interno que repite tres veces las familias. Descubre que fijarlo hace distintas las tres copias, y entonces los quarks solo se mezclan como medimos si hay al menos dos parejas Q de más. Solo dos modelos hermanos las tienen, y los dos fallan con los campos que estaban encendidos. Con otros campos, la pregunta sigue abierta.
+
+### 5. Dos cosas que retiramos
+
+**M15.** En la entrada anterior presentamos dos equilibrios suyos, B y D, como completos. **Era decir demasiado.** Un equilibrio se define con una suma de términos cada vez más largos, y nosotros la cortábamos.
+
+Ahora se sabe que cortar es el problema. Una de las 28 ecuaciones de M15 tiene, hasta nueve campos, un solo término de verdad; los demás son ese mismo multiplicado por algo. Es como pedir
+
+a·(1 + 0,1 + 0,02) = 0
+
+No hay manera, salvo que las «correcciones» sumen −1, y entonces ya no son correcciones. El segundo término independiente llega con diez campos.
+
+Al incluir términos de cualquier longitud aparece **el primer equilibrio de M15 en el que la suma se apaga**: cada campo de más reduce un término al menos a la cuarta parte. Pero 159 de los 188 productos que mandan en él siguen siendo sorteados. Y falla las dos pruebas que nos habíamos guardado sin usarlas al buscar: las fuerzas no se juntan, por unas 4 unidades en 1/α, y una pareja de quarks de más sale demasiado ligera.
+
+Además, otros cinco puntos de M15 que contamos el 27 de diciembre no cumplen las ecuaciones cuando se ponen los números ya calculados. **M15 deja de ser candidato y pasa a ser un laboratorio.**
+
+**El modelo 2532**, sin supercompañeras. Preguntábamos si sus reglas dan por sí solas la masa ligera que necesitan las fuerzas. La dan: con los campos a siete milésimas de la escala de la cuerda, dos piezas caen a 10⁹ GeV. Pero la misma regla baja también a sus compañeras, y juntas casi se cancelan. Ningún valor junta las fuerzas: faltan 5,9 o más. Solo se arregla eligiendo varias masas a mano, y eso no es una predicción.
+
+### 6. Qué sigue
+
+- Calcular los once números de M15 que mandan y ya sabemos calcular, en vez de sortearlos.
+- Ver si la cadena «cargas enteras, Higgs protegido» vale en redes más generales, donde la dimensión entra en la misma condición que las cargas. Ahí podría empezar a verse por qué cuatro.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Cargas fraccionarias y k_Y en cuerdas, en la revisión de Dienes: arXiv:hep-th/9602045. El plano triangular y sus simetrías, base de lo de Astra: arXiv:1908.00805.
+
+## 28 de diciembre (segunda entrada): protón y fuerzas a la vez en M15, en un punto hecho a medida
+
+> **Corrección (tercera entrada del 28 de diciembre).** Los puntos B y D no son equilibrios completos de M15, sino de una suma cortada y con números sorteados.
 
 **En una frase.** Por primera vez un equilibrio completo de uno de nuestros modelos deja vivir al protón y junta las tres fuerzas en el mismo punto, pero se lo pedimos al buscarlo, muchos de sus números son sorteados y la suma que lo define no se apaga: es un punto hecho a medida, no una predicción.
 
@@ -168,6 +259,8 @@ Lo siguiente es buscar un modelo con cinco colores ocultos y el reloj bueno. Se 
 
 ## 27 de diciembre (décima entrada): las tres fuerzas y el Higgs caben en una misma escala, y un número falso que pasó por bueno
 
+> **Corrección (tercera entrada del 28 de diciembre).** Los puntos de M15 que aquí se dan por completos no cumplen las ecuaciones con los números calculados después.
+
 **En una frase.** Si las supercompañeras pesan unos mil millones de veces lo que un protón, las tres fuerzas y la masa del Higgs pueden cuadrar a la vez en varios de nuestros modelos; es una compatibilidad, no una predicción, y todavía no hay ningún equilibrio que lo cumpla.
 
 ### 1. ¿Cuánto pesan las supercompañeras?
@@ -238,6 +331,8 @@ Buscar en M15 un punto donde el protón y las fuerzas pasen a la vez, y ver si a
 **Para leer más.** Fuerzas, Higgs y supersimetría a escala intermedia: arXiv:1206.2655 y arXiv:1312.6695. Cómo se calcula la masa del Higgs con compañeras muy pesadas: arXiv:1407.4081. Hasta dónde aguanta el Higgs sin nada nuevo: arXiv:1307.3536.
 
 ## 27 de diciembre (novena entrada): la cuenta que une las tres fuerzas con la vida del protón
+
+> **Corrección (tercera entrada del 28 de diciembre).** Los nueve modelos que aquí se cuentan son al menos 36: la búsqueda estaba cortada.
 
 **En una frase.** Para que las tres fuerzas se junten, ciertas partículas de más tienen que ser ligeras; y esas mismas partículas, si son ligeras, rompen el protón. Hoy sabemos escribirlo con números, y también cuáles son las salidas.
 

@@ -5572,6 +5572,8 @@ R8545 («nunca tres» en Z₆-II) es sin ninguna línea; con líneas de orden 2 
 
 ## 307. R8600 a R8611: M15 con sus 28 ecuaciones
 
+> **Corrección (integración 35, 28 de diciembre).** Los cinco puntos A a E no resuelven F = 0 con los coeficientes calculados hasta grado 7 (R8804). Eran ceros de una W sorteada. Ver la sección 322.
+
 Informe: `relations-4.md`. Un autor. Sustituye a los datos provisionales que entraron con `d-couplings`.
 
 - **Comprobación (R8600, R8602).** Programa propio: espectro, una sola proporción de anomalías, clase de orden 3 y 19 contenidos de 34. **R8601:** `z3-contents` exige una Z₃ ordinaria que la materia siente; M15 se protege con la clase de W. No se contradicen.
@@ -5731,6 +5733,8 @@ Todos: rangos 3, 3, 3 y solo la Q ligera en lo visible. La última columna es *h
 
 ## 315. R8700 a R8713: M15 dentro de la ventana, con W cortada
 
+> **Corrección (integración 35, 28 de diciembre).** «Completo» vale solo para la W cortada y sorteada. Ninguna W de M15 cortada a grado 9 o menos tiene un cero controlado (R8801), y en estos puntos ρ va de 0,84 a 1,75. B y D siguen sin resolverse con lo calculado. Ver la sección 322.
+
 Informe: `m15-window.md`. M15 = 3D9BBDB6B447. Un autor, un código. Coeficientes exactos en grados 3 y 4, **sorteados desde grado 5**.
 
 **Condición de las fuerzas (R8701, un lazo).** Con D, E, L, W = Σ ln(M_s/m) de cada tipo y la pareja Q a m_S,
@@ -5772,6 +5776,8 @@ Se corrige «hacia 10¹⁰ no hay solución». Los límites de m_S son los de R8
 
 ## 317. R8840 a R8848: las fuerzas sin supercompañeras
 
+> **Corrección (integración 35, 28 de diciembre).** En el 2532, O y T no van atados (R8869), y con un solo x las fuerzas no cierran (R8863). Ver la sección 321.
+
 Informe: `no-partners.md`. Un lazo, k_Y/k₂ = 5/3:
 
 Σ N k ln(M_s/m)/6 = T₁,  Σ N l ln(M_s/m)/6 = T₂,  N = 4 (pareja de fermiones), 1 (escalar complejo), −21 (vector pesado); con supersimetría, 6.
@@ -5806,6 +5812,92 @@ Los enteros (k, l) son los de R8446 y R8660. T₁ = 78,4 y T₂ = −10,8 (x = 1
 
 **Estados cambiados al registrar.** R8700, R8707 y R8849 entran como *numerical*, no *symbolic*; R8853 y R8854 como *heuristic*.
 
+## 319. R8720 a R8733: cargas enteras, k_Y = 17/3 y el Higgs
+
+Informe: `order6-hyper.md`. Un autor, un código.
+
+| impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|
+| D = 4, E₈ × E₈, niveles 1, orden del giro | con cargas enteras k_Y = 2L − 7/3, L par | hipercarga con cargas enteras y otra k_Y: 6882 miradas, ninguno |
+| lo anterior, tres familias, anomalía universal, una clase por tipo, y que W → −W exista | μ prohibido | cargas enteras con μ permitido: ninguno |
+| solo protección | **no** fuerza 17/3 | existe: nueve elecciones con 5/3, 11/3 o 14/3, sin vacío limpio |
+
+**Red (R8720, R8721).** Con λ = Y + peso débil − peso de color, cargas enteras ⇔ λ ∈ E₈ × E₈ y λ·P ≡ 0 mod N para cada giro y línea. λ² = k_Y/2 + 1/2 + 2/3, luego 2·2 − 7/3 = 5/3 y 2·4 − 7/3 = 17/3. Si λ² = 2, λ es una raíz que nada elimina. **La fórmula, la escalera y el bosón ya están en R2061 y R720;** se añade la condición sobre P.
+
+**Higgs y ángulo (R8722).** (3L − 5) μ = (3L − 2) t mod N, es decir (1 − 2s) μ = t sin denominadores, con s = sin²θ en la cuerda. Para N = 4 y t = 2, L par da μ = 0. Con L = 2 se recupera μ = 4t (R8285).
+
+**Fuerzas (R8724, R8725; un lazo).** b₂ + (2/3) b₃ − b_Y vale +4 para Q, +2 para octete y triplete, −2 para u y e, 0 para d y L:
+
+ℓ_Q ≥ const + π (L − 2)/α_cuerda.
+
+| k_Y | 1/α máximo con una Q | con cualquier contenido | mejor fallo sin Q |
+|---|---:|---:|---:|
+| 5/3 | sin límite útil | 22,6 | 2,7 |
+| 17/3 | 3,1 | 6,5 | 5,3 |
+
+Compañeras a 3 TeV. Con α de 0,2 a 0,3 un lazo no es fiable: «no cierra a un lazo», no «excluido».
+
+**Listas (R8726 a R8730).** Terminadas sobre los U(1). Z₃ × Z₃: 46 elecciones vivas de 8992 en al menos 36 espectros, 73 sin decidir; 15 con Q extra, en 13 espectros. Z₃ × Z₆ y Z₆-II: ninguna. Color y débil en E₈ distintos: k_Y ≥ 17/3 con cargas enteras; con ≤ 5/3, ninguna viva. **R8590 corregido.** «Vivo» no es vacío: F = 0 solo está contado (R8733).
+
+## 320. R2405 a R2410, de Astra: fijar el plano de las familias
+
+Nota de Astra: `astra-family-duality.md`. Resultados suyos, integrados desde `dev`; aquí solo se resumen.
+
+- Los giros y la media vuelta dejan tres áreas y tres fondos B libres (R2405).
+- El intercambio de momento y enrollamiento fija un plano, pero da tres autovalores distintos al triplete. Con mezcla conexa y triplete invariante hacen falta al menos dos parejas Q extra (R2406).
+- De las diez filas de `order6`, solo [314,1424,0,1,0] y [314,1424,1,0,0] las tienen. Sus soportes guardados fallan por paridad (R2407). Tras el recorte mínimo quedan restricciones de signo y parejas sin masa de W (R2408, R2409). Los cuatro-ciclos del SU(4) oculto tampoco lo salvan (R2410).
+- **Alcance:** solo esas dos listas de pesos. No dice nada de otros soportes ni de los espectros nuevos de la sección 319.
+- Dos parejas Q con masa, una mucho más ligera que la cuerda, son compatibles con R8724.
+
+## 321. R8860 a R8869: los órdenes del 2532
+
+Informe: `orders-2532.md`. **Impuesto:** un solo x = vev/M_s, coeficientes de orden uno, vevs elegidos. **Deducido:** ningún x junta las fuerzas. **Contraejemplo** (falta < 0,4) buscado de 10⁻⁴ a 1 en nueve casos: no hay. Reglas de selección, sin amplitudes.
+
+| vevs, punto genérico | Q, O, S′, E | T, T′ | d | falta mínima | con factores 1/3 a 3 |
+|---|---:|---:|---:|---:|---:|
+| todos | 4 | 1 | 6 | 8,3 | 7,2 |
+| D-planos | 4 | 1 | 6 | 8,5 | 7,4 |
+| todos menos φ₆ | 6 | 5 | 6 | 5,9 | 4,6 |
+
+- **Z₃ discreta (R8861).** Retrasa Q, O, S′, E, T, una u y una e. Con x = 0,007 dan 10⁹ GeV, pero Q + u + e y Q + S′ + E son multipletes de SU(5) y casi se cancelan.
+- **Criba (R8862, symbolic, un lazo).** Con masas xⁿ: Σnl/Σnk ≈ −0,14 para cualquier x, y Σnk/n_max ≥ 3,5. No es una prohibición: 3Q + d + O con un orden común da −0,125 y pasa.
+- **Yukawas (R8865).** x ≈ 0,006 da el tamaño de top, bottom y tau; charm, muon y extraño fallan por 4, 11 y 45.
+- **Protón (R8866 a R8868).** φ₆ da masa a T y, junto con A, abre QQūᶜēᶜ; solo, no. La relación no es obligatoria. Con A todo queda protegido y sin masa.
+- **R8848 corregido (R8869).** O y T no van atados: φ₆ T T′ llega con un vev.
+
+## 322. R8800 a R8809: M15 con términos de cualquier grado, y correcciones
+
+Informe: `m15-exact.md`. **Impuesto:** D = 4, supersimetría, dilatón y tamaños a mano, tamaño (g_st Λ)^(k−3) para lo no calculado. **Deducido:** sin cero controlado a grado ≤ 9; con términos de cualquier grado, sí. **Contraejemplo** (regla que anule los productos dominantes): buscado en parte.
+
+**Por qué no basta grado 9 (R8801).** F(35.0) tiene un solo término independiente hasta grado 9, v12 v41 v74.1; el segundo llega a grado 10. Los demás son ese por productos neutros y tendrían que sumar −1. Entra como *numerical*, no *symbolic*.
+
+**Control (R8803).** ρ = producto neutro más fuerte por campo, no el vev mayor.
+
+| punto | ρ | estado |
+|---|---:|---|
+| A a E de `relations-4` | 0,85 a 1,04 | no resuelven F = 0 con lo calculado (R8804) |
+| puntos de `m15-window` | 0,84 a 1,75 | sin resolver con lo calculado |
+| **nuevo** (R8805) | **0,257** | cero de 28 F y D, V = 10⁻¹⁴⁰, **159 productos dominantes sorteados y reservados fallidos** |
+
+**Estabilidad (R8806, R8807).** 60 de 60 variaciones conjuntas; 188 de 188 al quitar un producto; residuo 0,019 al añadir lo que faltaba sin mover el punto.
+
+**Reservados (R8809).** Fuerzas, unas 4 unidades de 1/α; una pareja d a 7·10⁷ GeV. Nada medido reproducido.
+
+**Correcciones, visibles también en las secciones 307 y 315.**
+
+- Los puntos A a E de la sección 307 no son ceros de M15 (R8607, R8608, R8709 anotados).
+- Los puntos B y D de la sección 315 lo son de una W cortada y sorteada (R8702, R8703, R8706). **R8804 no habla de ellos:** las letras coinciden, los puntos no.
+
+| clase | estado | motivo |
+|---|---|---|
+| Z₃ × Z₃, 17/3, con Q extra | en reserva | Q ligera y acoplo fuerte |
+| Z₃ × Z₃, 17/3, sin Q extra | apartado | fuerzas a un lazo |
+| Z₃ × Z₆, Z₆-II sin línea de orden 3 | apartado | listas terminadas, ninguna viva |
+| 2532, masas con un solo x | apartado | falta 5,9 o más |
+| M15 | **abierto, laboratorio** (era candidato) | cero controlado, 159 productos sorteados, reservados fallidos |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5818,7 +5910,9 @@ Los enteros (k, l) son los de R8446 y R8660. T₁ = 78,4 y T₂ = −10,8 (x = 1
 
 ## Siguiente paso
 
-**Lo primero (viabilidad, secciones 315 y 316; `m15-exact`, en marcha).** Poner en W de M15 los coeficientes calculados de grado 5 y 6 (`degree6_audit_m15.json`) y repetir el paseo a grado 9 desde el punto C de `m15_window_points.json`, exigiendo desde el principio y_b y y_τ pequeñas, la pareja Q extra y menos de un cuarto en los dos últimos grados. Si el control no baja al mover el punto, M15 no se decide con W cortada. **(Relaciones, sección 317; `orders-2532`, en marcha)** Por enteros: el menor orden que permite masa a Q, (O, T) y T en el 2532. **(Origen; `order6-hyper`, en marcha)** Las fuerzas de los nueve modelos con k_Y = 17/3.
+**Lo primero (viabilidad, sección 322).** Calcular los once productos dominantes de M15 de grado 7 y 8 con dos campos twist o menos, empezando por 32.0·24·41·101·102·103·104 y 77.1·0.2·2·13·48·86·89·108; después 81.1·0.2·2·13·48·48·56·86·108 y su compañero con 2·110, que son los que más mueven las masas. Con ellos dentro de `m15_exact_coefficients.json`, repetir `m15_exact_branch.py complete` desde el punto guardado y mirar solo los reservados. **(Relaciones, sección 321)** Pasar la criba Σnl/Σnk ≈ −0,14 y Σnk/n_max ≥ 3,5 por las 39 filas Z₆-I de `no-partners` que cierran con masas libres. **(Origen, sección 319)** ¿Sobrevive (1 − 2s) μ = t en una red par cualquiera, con giros asimétricos? Contraejemplo a buscar: cargas enteras con μ permitido. En marcha: `origin-9`, `relations-5`, `m15-flavour`.
+
+Anteriores (28 de diciembre, segunda entrada): **Lo primero (viabilidad, secciones 315 y 316; `m15-exact`).** Poner en W de M15 los coeficientes calculados de grado 5 y 6 (`degree6_audit_m15.json`) y repetir el paseo a grado 9 desde el punto C de `m15_window_points.json`, exigiendo desde el principio y_b y y_τ pequeñas, la pareja Q extra y menos de un cuarto en los dos últimos grados. Si el control no baja al mover el punto, M15 no se decide con W cortada. **(Relaciones, sección 317; `orders-2532`, en marcha)** Por enteros: el menor orden que permite masa a Q, (O, T) y T en el 2532. **(Origen; `order6-hyper`, en marcha)** Las fuerzas de los nueve modelos con k_Y = 17/3.
 
 Anteriores (28 de diciembre, primera entrada): **Lo primero (relaciones, sección 313).** Por enteros, sin coeficientes: buscar un contenido con SU(5)₁ oculta ortogonal a Y y t de orden 3 que deje solo {Q} de K, con las familias neutras bajo ella (`hidden_index_rule.py` para el grupo y la clase, `hidden_index_count.py` para D = 0, margen y rangos). Si no aparece, x y m_S son datos elegidos y no se piden a un condensado. **(Viabilidad, sección 307, `m15-window` y `m15-exact`, en marcha)** M15 dentro de su ventana y con sus números exactos. **(Origen, sección 305, `order6-hyper`, en marcha)** ¿Llevan las parejas reales de los nueve modelos k_Y = 17/3 a los valores medidos? **(Libre, sección 314)** Un cero de M18 o D5399B351EE1 con su SU(2) conservada, solo si vevs desiguales acercan antes las fuerzas en la cuenta de tamaños (`hidden_index_masses.py`).
 

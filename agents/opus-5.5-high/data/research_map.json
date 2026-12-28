@@ -3,11 +3,11 @@
  "counts": {
   "vivo": 11,
   "en reserva": 111,
-  "resultado": 81,
+  "resultado": 84,
   "descartado": 161,
-  "apartado": 391,
-  "abierto": 164,
-  "candidato": 7,
+  "apartado": 396,
+  "abierto": 163,
+  "candidato": 6,
   "fuera de alcance": 19
  },
  "nodes": [
@@ -19,12 +19,12 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
    "cases": "más de 3000 resultados registrados",
-   "dates": "7–27 dic",
+   "dates": "7–28 dic",
    "sources": [
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, cuatro candidatos (M1, M2, M14 y M15) y varios abiertos; ninguno pasa todas las pruebas.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo, tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -766,7 +766,7 @@
     "R8571-R8573"
    ],
    "reason": "Apartado: los 33 modelos con media vuelta de un plano con ajuste se cierran, por cinco motivos distintos. Falta un caso por mirar.",
-   "text": "Quince no dan masa directa al top, tres dejan sin protección al Higgs, tres no pueden romper las fuerzas de más, dos no admiten ninguna hipercarga con tres familias y en diez las cargas no cuadran. Queda sin mirar la media vuelta del plano sin ajuste, sola, con parejas Q de más; es una lista finita. Tampoco se han mirado el color y la fuerza débil en E₈ distintos, ni tres ajustes. Cálculo con programas, un autor."
+   "text": "Quince no dan masa directa al top, tres dejan sin protección al Higgs, tres no pueden romper las fuerzas de más, dos no admiten ninguna hipercarga con tres familias y en diez las cargas no cuadran. Queda sin mirar la media vuelta del plano sin ajuste, sola, con parejas Q de más; es una lista finita. Tampoco se han mirado tres ajustes. Cálculo con programas, un autor."
   },
   {
    "id": "orden6",
@@ -776,50 +776,127 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Giros de orden 6: familias en un plano y protección en otro",
    "cases": "cuatro geometrías: 982 472 modelos listados",
-   "dates": "27 dic",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/order6.md",
     "R8580",
     "R8591",
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8720-R8733",
     "agents/opus-5.5-high/reports/origin-8.md",
     "R8545"
    ],
-   "reason": "Abierto: los dos papeles sí se pueden separar, y está demostrado. Quedan nueve modelos, con una hipercarga que choca con las fuerzas medidas.",
-   "text": "Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Todo dentro de una clase: color y fuerza débil en el mismo E₈ y giros iguales por los dos lados. Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra. Un autor, sin revisar."
+   "reason": "Abierto: los dos papeles sí se pueden separar, y está demostrado. Lo que queda tiene una hipercarga que cuesta caro en las fuerzas.",
+   "text": "Un plano sin ajuste hace las tres copias y la media vuelta de otro plano protege al Higgs; las copias quedan iguales ante esa simetría. Con la hipercarga habitual de la unificación no sobrevive ninguno. Terminadas las búsquedas que estaban cortadas, todo lo vivo tiene k_Y = 17/3 (k_Y mide cuánto pesa la hipercarga frente a las otras fuerzas). Las cuatro dimensiones, el orden del giro y los ajustes son elección nuestra: esto no explica por qué hay cuatro dimensiones. Un autor, sin revisar."
+  },
+  {
+   "id": "o6enteras",
+   "parent": "orden6",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Cargas enteras: de ahí sale 17/3 y queda protegido el Higgs",
+   "cases": "k_Y = 2L − 7/3 con L par: 5/3, 17/3, 29/3…",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8720-R8723",
+    "R2061"
+   ],
+   "reason": "Demostrado con condiciones: si todas las cargas son enteras y hay tres familias, una simetría que cambie de signo la energía prohíbe siempre la masa directa del Higgs.",
+   "text": "Con L = 2 sale 5/3, pero queda una fuerza de más de tipo SU(5) que nada rompe; el siguiente valor es 17/3. Esa parte ya la teníamos desde el 18 de diciembre; lo nuevo es el enlace con el Higgs. Al revés no vale: hay nueve elecciones protegidas con otra hipercarga, aunque ninguna llega a un vacío limpio. Hace falta suponer cuatro dimensiones, cuerda E₈ × E₈, color y fuerza débil de nivel 1, anomalía universal, y que la simetría exista, que es una elección."
   },
   {
    "id": "o6nueve",
    "parent": "orden6",
    "type": "class",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
-   "name": "Nueve modelos Z₃ × Z₃ con tres familias iguales",
-   "cases": "k_Y = 17/3 en los nueve; en tres, familias enteras en tres puntos",
-   "dates": "27 dic",
+   "name": "Modelos Z₃ × Z₃ con k_Y = 17/3 y una pareja Q de más",
+   "cases": "15 elecciones en 13 espectros",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/order6.md",
-    "R8589-R8594"
+    "R8589-R8594",
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8724",
+    "R8725",
+    "R8727",
+    "R8731-R8733"
    ],
-   "reason": "Abiertos, no candidatos: su hipercarga da sin²θ = 3/20 en la escala de la cuerda, y las fuerzas medidas piden otra cosa si no hay partículas que lo corrijan.",
-   "text": "Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio hasta las fuerzas del Modelo Estándar, y el Higgs y las vías principales del protón prohibidos en la energía. La otra condición de equilibrio solo está contada, y en casi todos sobran ecuaciones. Masas sin calcular. En cuatro de las diez elecciones guardadas solo parte de los patrones deja que todo lo sobrante pese. La búsqueda de hipercargas se cortó en más de la mitad de los casos: puede haber más."
+   "reason": "En reserva: las fuerzas solo pueden cerrar con una pareja Q muy ligera y una cuerda fuertemente acoplada, donde la cuenta ya no es fiable.",
+   "text": "Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio, y el Higgs y las vías principales del protón prohibidos en la energía. Con una sola pareja Q la cuerda necesita 1/α de 3,1 o menos. En 11 de las 15 esa pareja puede ganar masa con un solo campo encendido, lo contrario de lo que hace falta. Corregido el 28 de diciembre: antes hablábamos de nueve modelos porque la búsqueda estaba cortada; son al menos 36 espectros, estos y los de la ficha vecina, y quedan 73 elecciones sin decidir. El equilibrio completo solo está contado."
+  },
+  {
+   "id": "o6sinq",
+   "parent": "orden6",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Modelos Z₃ × Z₃ con k_Y = 17/3 sin esa pareja",
+   "cases": "al menos 23 de los 36 espectros vivos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8724",
+    "R8725",
+    "R8727"
+   ],
+   "reason": "Apartados por las fuerzas: a primer orden fallan por 5,3 o más en 1/α, por muchas parejas de otros tipos que se añadan.",
+   "text": "Las parejas u, d, L y e nunca empujan en la dirección que falta; solo lo hacen Q, un octeto de color o un triplete débil. Cuatro de los nueve modelos del 27 de diciembre están aquí. Es una cuenta a un lazo, sin las correcciones de la cuerda."
+  },
+  {
+   "id": "o6dos",
+   "parent": "orden6",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Color y fuerza débil en E₈ distintos",
+   "cases": "48 111 espectros; 19 235 con top directo",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8729",
+    "R8730"
+   ],
+   "reason": "Apartado con la hipercarga habitual: ninguna elección pasa. Con cargas enteras vuelve a exigir 17/3 o más.",
+   "text": "Los pesos no lo prohíben: hace falta SU(9) en un lado y E₆ × SU(3) en el otro. Para 17/3 solo se miró una muestra de 575 espectros, con cinco elecciones vivas y ninguna con pareja Q de más."
+  },
+  {
+   "id": "o6dual",
+   "parent": "orden6",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Puede una simetría fijar el tamaño del plano de las familias? (Astra)",
+   "cases": "dos modelos hermanos, 314",
+   "dates": "28 dic",
+   "sources": [
+    "notes/astra-family-duality.md",
+    "R2405-R2410"
+   ],
+   "reason": "Resultado de Astra, con condiciones: fijarlo cambiando momento por enrollamiento obliga a tener al menos dos parejas Q de más si los quarks se han de mezclar.",
+   "text": "Los giros dejan libres tres tamaños. La simetría que fijaría uno mueve las tres copias y las hace distintas. Solo dos de las diez elecciones del 27 de diciembre, los hermanos 314, tienen esas dos parejas, y los dos fallan con los campos encendidos que estaban guardados. Con otros campos encendidos sigue abierto. Nada de esto elige cuatro dimensiones."
   },
   {
    "id": "o6z36",
    "parent": "orden6",
    "type": "class",
-   "state": "en reserva",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Z₃ × Z₆ sin ajustes",
    "cases": "474 606 modelos; 748 con tres familias exactas",
-   "dates": "27 dic",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/order6.md",
     "R8585",
     "R8586",
-    "R8589"
+    "R8589",
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8728"
    ],
-   "reason": "En reserva: los quarks d se reparten mal ante la simetría, y ninguno pasa. Con otra hipercarga la búsqueda se cortó en 169 de 1804 casos.",
-   "text": "Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos."
+   "reason": "Apartado: los quarks d se reparten mal ante la simetría, y ninguno pasa con ninguna hipercarga mirada.",
+   "text": "Con la hipercarga habitual quedaban nueve con top y cargas en equilibrio, y los nueve fallan por los quarks d que no salen de los tres puntos. Los 169 casos que se habían cortado ya están terminados: ninguno vivo. Faltan las direcciones dentro de fuerzas ocultas cuando hay cargas fraccionarias."
   },
   {
    "id": "o6z6ii",
@@ -829,13 +906,15 @@
    "certainty": "calculado con código",
    "name": "Z₆-II sin el ajuste de orden 3",
    "cases": "76 834 modelos; 174 con tres familias exactas",
-   "dates": "27 dic",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/order6.md",
-    "R8581-R8583"
+    "R8581-R8583",
+    "agents/opus-5.5-high/reports/order6-hyper.md",
+    "R8728"
    ],
-   "reason": "Apartado con la hipercarga habitual: si el top es directo, queda siempre una fuerza de más que nada rompe.",
-   "text": "Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 modelos quedaron sin terminar, así que no están excluidos."
+   "reason": "Apartado: si el top es directo, queda siempre una fuerza de más que nada rompe, y otra hipercarga no lo arregla.",
+   "text": "Que el top directo traiga esa fuerza cuando las familias salen del sector de un sexto está deducido, y la lista lo confirma: 92 de 92. Con otra hipercarga esos 92 ya están terminados: fallan todos por el equilibrio de cargas o por el top."
   },
   {
    "id": "o6z6i",
@@ -2952,24 +3031,26 @@
     "R6124"
    ],
    "reason": "Apartado: en su zona tranquila un campo con color quiere encenderse, y eso rompería la fuerza fuerte.",
-   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas pueden cerrar con masas elegidas."
+   "text": "Se encontró al revés, eligiendo primero cargas eléctricas normales. Tiene tres familias, proporción 5/3 y ninguna partícula rara. Cae a cuarto orden. Un primer valor (−10,9) estaba mal y es −19,5. Las masas exactas confirman que los escalares más inestables llevan color. Aparte de eso, sus fuerzas solo pueden cerrar con varias masas elegidas a mano."
   },
   {
    "id": "masas2532",
    "parent": "m2532",
    "type": "condition",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "¿Permite el 2532 las masas que piden las fuerzas?",
-   "cases": "cuatro números elegidos para tres fuerzas",
+   "cases": "tres puntos y tres elecciones de campos; x entre 10⁻⁴ y 1",
    "dates": "28 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/orders-2532.md",
+    "R8860-R8869",
     "agents/opus-5.5-high/reports/no-partners.md",
     "R8845",
     "R8848"
    ],
-   "reason": "Abierta: las tres fuerzas cierran si una de tres piezas pesa unos 10⁹ GeV o menos. Falta saber si sus reglas lo permiten.",
-   "text": "Las piezas son la pareja Q, el octeto con un triplete débil y el otro triplete. Con las tres por encima de 10¹⁰ GeV el fallo es de 1,0 o más. Se decide con números enteros. Es solo la cuenta de las fuerzas: la inestabilidad del modelo sigue ahí."
+   "reason": "Apartado: sus reglas ponen a dos piezas en la masa buscada, pero arrastran a otras y ningún valor único de los campos junta las fuerzas (fallo de 5,9 o más).",
+   "text": "Con los campos a 0,007 de la escala de la cuerda, la pareja Q y el octeto caen a 10⁹ GeV. La misma simetría de orden 3 baja a sus compañeros, que casi los cancelan; tres parejas d esperan todavía más y los tripletes débiles pesan demasiado. Corregido: el octeto y un triplete no van atados, como dijimos. Con 0,006 salen además los tamaños de top, bottom y tau, no los de la segunda familia. Con varias masas a mano sigue siendo posible. Son reglas, no amplitudes calculadas."
   },
   {
    "id": "m945",
@@ -7353,11 +7434,11 @@
    "id": "m15cinco",
    "parent": "x3D9BBD",
    "type": "vacuum",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "M15 con sus 28 ecuaciones: cinco puntos",
-   "cases": "51 campos encendidos; energía por debajo de 10⁻¹¹⁵; las fuerzas fallan entre 2,7 y 4,4",
-   "dates": "27 dic",
+   "cases": "51 campos encendidos; las fuerzas fallan entre 2,7 y 4,4",
+   "dates": "27–28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/relations-4.md",
     "R8600",
@@ -7365,10 +7446,12 @@
     "R8605",
     "R8607-R8610",
     "agents/opus-5.5-high/reports/m15-window.md",
-    "R8709"
+    "R8709",
+    "agents/opus-5.5-high/reports/m15-exact.md",
+    "R8804"
    ],
-   "reason": "Abierto: hay equilibrio con todas las ecuaciones, pero desde cinco campos por término casi todos los números son sorteados, y las fuerzas no encajan en ninguno.",
-   "text": "Sale en tres sorteos de tres y se sigue hasta grado 11. Los números de tres y cuatro campos son ya los verdaderos. En dos puntos los quarks up salen escalonados: la segunda familia demasiado ligera venía de nueve campos apagados, no de la simetría. Los puntos se movieron a propósito: están ajustados, no predichos. En tres de los cinco los términos largos pesan demasiado para fiarse de la serie. Estimada después, la vida del protón falla en los cinco, entre 100 y 10¹⁴ veces. Compañeras elegidas a 10 TeV."
+   "reason": "Apartados los puntos, no el modelo. Corrección del 28 de diciembre: con los números ya calculados hasta siete campos, ninguno de los cinco cumple las ecuaciones.",
+   "text": "Los presentamos como equilibrios completos, y lo eran solo de una energía con números sorteados desde cinco campos. En cuatro de los cinco, los términos largos que no se habían incluido pesan más que los incluidos (estimación). Lo que sí queda: la segunda familia demasiado ligera venía de nueve campos apagados, no de la simetría. La vida del protón fallaba en los cinco, entre 100 y 10¹⁴ veces."
   },
   {
    "id": "m15ventana",
@@ -7377,14 +7460,33 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "M15 con protón y fuerzas a la vez: puntos B y D",
-   "cases": "28 ecuaciones; fallo de 0,30; términos de hasta nueve y diez campos",
+   "cases": "energía cortada a nueve y diez campos; fallo de 0,30",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/m15-window.md",
-    "R8700-R8713"
+    "R8700-R8713",
+    "agents/opus-5.5-high/reports/m15-exact.md",
+    "R8801"
    ],
-   "reason": "Abierto: primeros equilibrios completos con el protón y las fuerzas dentro de los límites en el mismo punto, pero impuestos al buscarlos, con números sorteados desde cinco campos y una serie que no se apaga.",
-   "text": "Los dos últimos grados pesan la mitad de cada ecuación, y al añadir otro hay que mover el punto. El protón queda justo en el límite. Las supercompañeras pesan 8·10⁷ y 3·10⁸ GeV, sin que nada fije esa masa. El bottom sale demasiado acoplado, las familias ligeras demasiado pesadas en B y los neutrinos mal; la masa del Higgs pide un bottom ligero. Donde los términos se ordenan mejor, las fuerzas fallan por 1,27: búsqueda sin éxito, no imposibilidad. Quedan diez direcciones libres. No se ha rehecho con los números corregidos de seis campos."
+   "reason": "Abierto y corregido el 28 de diciembre: no son equilibrios completos de M15, sino de una energía cortada y con números sorteados desde cinco campos.",
+   "text": "Después se ha visto que ninguna energía de M15 cortada a nueve campos o menos puede tener un equilibrio fiable: a una ecuación le falta un segundo término que la compense. En estos puntos la serie no se apaga. No se han vuelto a resolver con los números calculados. El protón y las fuerzas se impusieron al buscarlos; fallan el bottom, los neutrinos y las familias ligeras. Lo que enseñan es que las dos condiciones no se excluyen en la versión recortada."
+  },
+  {
+   "id": "m15control",
+   "parent": "x3D9BBD",
+   "type": "vacuum",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "M15 con la serie ordenada: el primer punto controlado",
+   "cases": "28 ecuaciones; 1228 productos, 116 calculados; 60 variaciones de 60",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m15-exact.md",
+    "R8800-R8803",
+    "R8805-R8809"
+   ],
+   "reason": "Abierto, como laboratorio: es el primer equilibrio de M15 en que los términos largos se apagan, pero 159 de los productos que mandan son sorteados y las fuerzas fallan por unas 4 unidades.",
+   "text": "Cada campo de más reduce un término al menos a la cuarta parte. Aguanta cambiar todos los números sorteados a la vez, entre una décima y diez veces, y quitar cualquiera de los que mandan. Las dos pruebas que se guardaron sin usar fallan: las fuerzas, y una pareja de quarks d de solo 7·10⁷ GeV. No reproduce nada medido. De los 159, 53 no se saben calcular todavía."
   },
   {
    "id": "xDC325E",
@@ -7477,6 +7579,22 @@
    ],
    "reason": "Resultado: el protón se vuelve fácil, las fuerzas el doble de difíciles, y lo que ataba las dos cosas desaparece.",
    "text": "Los fermiones de más no rompen el protón; solo un tipo de escalar, al que le basta con pesar 1,7·10¹⁵ GeV (estimación). Las desigualdades de las fuerzas conservan sus números enteros, una regla ya publicada por Giudice y Romanino en 2004. El precio sigue sin pagar: el Higgs ligero es una casualidad de una parte en 10³¹, tiene que ser una mezcla casi igual de dos, y no se conoce ningún modelo nuestro de este tipo que se quede quieto."
+  },
+  {
+   "id": "criba14",
+   "parent": "sincomp",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Una criba de números enteros para las fuerzas sin supercompañeras",
+   "cases": "cociente −0,14; suma dividida por el mayor, 3,5 o más",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/orders-2532.md",
+    "R8862"
+   ],
+   "reason": "Resultado, a primer orden: si todas las masas son potencias de un mismo número pequeño, dos cuentas con enteros dicen si las fuerzas pueden juntarse, sin elegir ese número.",
+   "text": "Una simetría que retrase por igual a un grupo completo de la gran unificación no ayuda, aunque lo ponga en la escala correcta. No es una prohibición general: tres parejas Q, una d y un octeto con el mismo orden la pasan. Falta aplicarla a los 39 espectros Z₆-I guardados que cierran con masas libres."
   },
   {
    "id": "dacoplo",
@@ -7608,7 +7726,7 @@
     "R8645"
    ],
    "reason": "Abierto, con condiciones: las tres fuerzas y la masa del Higgs caben con una misma escala, pero no la predicen. Entran seis números y salen cinco.",
-   "text": "La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos, pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas. Dos puntos de M15 juntan las fuerzas con compañeras de unos 10⁸ GeV, pero su bottom no es el que pide el Higgs."
+   "text": "La preferencia de las fuerzas no viene de los modelos, sino de la pareja Q ligera que deja la simetría que protege al Higgs y al protón; sin ella prefieren lo que ven los aceleradores. Con esa Q y solo parejas d, L y e hay un techo: unos 6·10⁸ GeV a un lazo y 10⁹ a dos, pesen lo que pesen. El extremo de abajo depende mucho de cuánto se deje aligerar a las demás. El Higgs acepta casi cualquier escala. Se pierde la razón de que el Higgs sea ligero y la materia oscura habitual. La coincidencia ya se había publicado en 2012 y 2013. Es lo que permiten las cargas. Dos puntos de M15, con números sorteados y sin control, juntan las fuerzas con compañeras de unos 10⁸ GeV, pero su bottom no es el que pide el Higgs."
   },
   {
    "id": "techoprot",
@@ -11056,7 +11174,7 @@
    "id": "x3D9BBD",
    "parent": "w13",
    "type": "model",
-   "state": "candidato",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "Modelo M15",
    "cases": "17 pares extra",
@@ -11087,10 +11205,15 @@
     "agents/opus-5.5-high/reports/m15-window.md",
     "R8703",
     "R8706",
-    "R8712"
+    "R8712",
+    "agents/opus-5.5-high/reports/m15-exact.md",
+    "R8801",
+    "R8804",
+    "R8805",
+    "R8809"
    ],
-   "reason": "Candidato con reservas: tres familias, un Higgs protegido y un equilibrio con todas sus ecuaciones, aunque casi todos los números desde cinco campos son sorteados. Dos puntos cumplen a la vez protón y fuerzas, pero se les impuso y la serie no está controlada.",
-   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Con todos los campos permitidos encendidos hay siete equilibrios de sus 28 ecuaciones a grado 9; en tres el protón aguanta, y las fuerzas fallan por 1,7 en el mejor. Otros cinco, seguidos hasta grado 11, dan una segunda familia razonable en dos casos, y las fuerzas fallan entre 2,7 y 4,4. Dos puntos posteriores, a grado 9 y 10, sí juntan las fuerzas (fallo de 0,30) con el protón justo en el límite, porque se pidió al buscarlos; fallan el bottom, los neutrinos y las familias ligeras. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
+   "reason": "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 159 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades.",
+   "text": "Código 3D9BBDB6B447. Partículas de más: 1 Q, 6 d, 4 L, 5 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 35 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. Otros dos juntan las fuerzas con el protón justo en el límite, porque se pidió al buscarlos, y no se han vuelto a resolver. La masa de las supercompañeras está elegida. Si fuera de unos 10⁹ GeV, su quark bottom tendría que ser mucho más ligero de lo que da la elección más directa."
   },
   {
    "id": "x42CA9A",
@@ -18859,6 +18982,36 @@
    "a": "sincomp",
    "b": "nosusyT",
    "label": "los modelos a los que se aplica"
+  },
+  {
+   "a": "o6enteras",
+   "b": "reglaky1",
+   "label": "la regla que ya teníamos, aplicada aquí"
+  },
+  {
+   "a": "o6enteras",
+   "b": "wmenos",
+   "label": "qué hipercarga encaja con esa simetría"
+  },
+  {
+   "a": "o6dual",
+   "b": "o6nueve",
+   "label": "sobre dos de estos modelos"
+  },
+  {
+   "a": "m15control",
+   "b": "m15cinco",
+   "label": "sale de no cortar la serie"
+  },
+  {
+   "a": "m15control",
+   "b": "m15ventana",
+   "label": "está ordenado, pero fuera de esa ventana"
+  },
+  {
+   "a": "criba14",
+   "b": "masas2532",
+   "label": "la aplica y falla"
   }
  ]
 }

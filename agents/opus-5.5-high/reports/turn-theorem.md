@@ -22,7 +22,7 @@
 | Lo mismo, más energía de árbol nunca negativa, freno y masas para fermiones | **no** se deduce el giro ni «tres» | (1/6, 1/6, 1/3), grupo SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷, con tres familias completas | **Encontrado** |
 | Lo mismo, más un Higgs que dé masa a esas tres familias | **no lo sé** | otro giro que además tenga el doblete | No encontrado: de las 8 cuerdas con tres Q y sin escalares impares, solo esta (en dos presentaciones) tiene familias completas, y le falta el Higgs |
 | Giro (⅓ ⅓ ⅓), punto E₆ | todo neto es múltiplo de 3; el número de familias **no** queda fijo | un par color-débil con neto distinto de 3 | **Encontrado**: van de 0 a 33 |
-| (¼ ¼ ½), retículo E₈ × E₈ × punto derecho, sin escalares impares | @@QUARTER@@ | una con tres Q | Lista completa de esa clase |
+| (¼ ¼ ½), retículo E₈ × E₈ × punto derecho, sin escalares impares | **ninguna** tiene tres Q, con SU(3) y SU(2) como factores | una con tres Q | Lista completa de esa clase |
 
 **Impuestos y no deducidos:** D = 4, cuerda heterótica débil, lado derecho de giros, y las tres familias cuando se piden.
 
@@ -121,7 +121,21 @@ Sale |G| ≤ 1 en D = 8, 2 en D = 6 y **4 en D = 4**. No supone que G sea conmut
 
 ## 3. El giro (¼, ¼, ½): ¿obliga un grupo del Modelo Estándar a escalares impares?
 
-@@QSEC@@
+**No obliga por sí solo, pero ninguna cuerda de la lista sirve.** Hice las listas completas sobre E₈ × E₈ × punto derecho, con g de orden 4 y h de orden 2.
+
+| punto derecho | consistentes | con taquión o escalar impar | sin ninguno | de ellas quirales | con SU(3) × SU(2) | neto de Q |
+|---|---:|---:|---:|---:|---:|---|
+| A₃² | 102 251 | 101 791 | 460 | 444 | 248 | siempre **0** |
+| D₄A₁² | 230 615 | 229 544 | 1071 | 775 | **0** | – |
+| D₆ | – | – | – | – | – | siempre par (R9604, R9605): tres es imposible |
+
+- Hay cuerdas quirales sin taquión ni escalares impares. Así que los escalares impares **no** son forzosos.
+- En A₃² también las hay con SU(3) × SU(2). Pero entonces la materia de color y débil sale siempre equilibrada: ninguna Q neta.
+- En D₄A₁², quitar los escalares impares elimina todos los grupos con SU(3) × SU(2).
+- Tampoco sale ninguna familia neta de SU(5).
+
+Por tanto, en esta clase: **tres familias con SU(3) × SU(2) como factores ⇒ taquión o escalar impar**. *Numérico, lista completa, no demostrado.* No miré si el Modelo Estándar puede salir rompiendo después un grupo mayor, como SU(4) o SU(6). La paridad no lo prohíbe: hay multiplicidades impares.
+
 
 **Por qué un grupo pequeño trae escalares impares.** En el punto D₆ hay una identidad exacta para la cuerda antes de girar:
 
@@ -220,7 +234,8 @@ Escritos antes de calcular (commit 8fba09cb).
 | R9666 | numerical | *REFUTES "tree stability, brakes and fermion masses force the third turn": string (105,121,183), right turn (1/6,1/6,1/3), no left turn, no tachyon, no odd scalar, three complete Standard Model families, k_Y = 8/3; no massless Higgs doublet, fractional charges present* |
 | R9667 | numerical | *Exactly three net SU(5) families with the right turns (1/6,1/6,1/3) and (1/9,2/9,4/9), no left turn, no tachyon* |
 | R9668 | symbolic | *The SO(16) x SO(16) shift removes every tachyon for any supersymmetric right turn when the other shifts act outside E8 x E8, but then no massless fermion is chiral* |
-@@REG@@
+| R9669 | numerical | *Right turn (1/4,1/4,1/2), complete lists on E8 x E8 x right point with h of order two: 444 chiral presentations at A3^2 and 775 at D4 A1^2 have neither a tachyon nor a massless odd scalar; none has a net quark doublet of SU(3) x SU(2) factors, nor a net SU(5) family* |
+| R9670 | numerical | *D6 point before the turn: s + f = 144 + 4(r+ - r-) - 60(t + y) - 12z between odd scalars, h-sector fermions, roots kept and broken, tachyons and short vectors; exact in 57 cases, not proved; it does not force s > 0* |
 | R9671 | numerical | *Third turn at E6, 14950 tachyon-free strings on N(E6^4) minus an A2: of 29882 colour-weak pairs with net three quark doublets 35 per cent have them all untwisted, 63 per cent all twisted, 2 per cent mixed; the net number is any multiple of three from 0 to 33* |
 | R9672 | symbolic | *An untwisted flat direction gets a one-loop slope only if some element that breaks supersymmetry leaves its plane at rest; with one generator of (1/6,1/6,1/3) the two planes of 1/6 stay flat* |
 
@@ -240,7 +255,7 @@ R9673 a R9679: libres. Dependencias: R9660 y R9661 generalizan R9065 y R9522; R9
 | Teorema \|G\| ≤ 8/(D − 2) | vivo | demostración corta; condicional a que el lado derecho quite el taquión él solo |
 | Giro (1/6, 1/6, 1/3) sin giro izquierdo, h de tipo (E₇A₁, E₇A₁, D₅) | abierto | tres familias completas y árbol estable; faltan masas a un lazo; sin Higgs |
 | Giro (1/9, 2/9, 4/9) sin giro izquierdo | abierto | tres familias de SU(5); árbol sin decidir |
-| Giro (¼, ¼, ½) | @@MAPQ@@ |
+| Giro (¼, ¼, ½) | apartado | 0 cuerdas con Q neta y sin escalares impares en las listas completas E₈ × E₈ × punto; otros retículos sin mirar |
 | Z₂ × Z₂ derecho | abierto | cabe en el teorema; sin construir aquí |
 
 ## 10. Qué se ejecutó
@@ -255,7 +270,7 @@ python turn_theorem_sixh.py scan OUT.json 1 1 1               # 15 min;  2 2 0: 
 python turn_theorem_all.py SIX.json                           # origen de las Q, hipercarga, direcciones planas
 python turn_theorem_families.py SIX.json 105 121 183          # recuento independiente de las familias
 python turn_theorem_origin.py LIST.json OUT.json              # sección 4, 8 min
-python turn_theorem_quarter.py A3A3 OUT.json                  # 20 min;  D4A1A1: hora y media
+python turn_theorem_quarter.py A3A3 OUT.json                  # 20 min;  D4A1A1: 40 min
 python -m pytest -o addopts= -q turn_theorem_test.py
 ```
 

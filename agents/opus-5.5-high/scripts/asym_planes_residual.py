@@ -3,7 +3,7 @@ r"""Whole unbroken abelian group of a vacuum, by the Smith form: lattice of all 
 
 Generators act on every state; those of the confining hidden factors, colour, weak SU(2) and hypercharge are of course unbroken too and appear mixed in.
 A term is forbidden to all orders in the vevs (gauge symmetry, exact) when its charge is not in the lattice of the vevs; it is allowed by charges when it is in the cone of non-negative integer combinations.
-Run: python FILE CONFINED.json SCAN.json INDEX VACUUM.json (output of asym_planes_sm.py)
+Run: python FILE CONFINED.json SCAN.json INDEX VACUUM.json (output of asym_planes_sm.py) [N]
 """
 import itertools
 import json
@@ -41,7 +41,7 @@ if __name__ == "__main__":
     s = json.loads(open(sys.argv[2]).read())[o["case"]][o["kind"]]
     m = json.loads(open(sys.argv[4]).read())
     st, on, A, S, f = prepare(o["case"], s, np.array(o["w"]))
-    N = 2
+    N = int(sys.argv[5]) if len(sys.argv) > 5 else 2
     chi = np.array(m["delta"])
     P, V = zip(*[(p, n) for n, p in on if n @ chi % N == 0], strict=True)
     P, i = np.unique(np.round(P, 9), axis=0, return_index=True)

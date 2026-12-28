@@ -2,8 +2,9 @@
 r"""The string A5^4 D4 a, kind 16, k_Y = 5/3: all residual Z2 with the classes of matter parity, D = 0, masses, and the first terms of every coupling  (task asym-planes, part 6)
 
 Kinds only (three copies each).  Rule written before looking: the vacuum with most directions on, then most states on, then the first in the list.
+With PROTON.json (output of asym_planes_proton.py) only the element stored there for the same hypercharge is studied, not the whole list.
 k = least number of vevs allowed by the gauge charges; no coefficient, no F = 0.
-Run: python FILE CONFINED.json SCAN.json INDEX OUT.json [h l N [number of the class pattern, 0 = the rule]]
+Run: python FILE CONFINED.json SCAN.json INDEX OUT.json [h l N [number of the class pattern, 0 = the rule [PROTON.json]]]
 """
 import itertools
 import json
@@ -15,15 +16,18 @@ from asym_planes_all import Cone
 from asym_planes_flat import flat
 from asym_planes_free import content
 from asym_planes_model import Monomials
-from asym_planes_proton import MIRROR, elements, higgs, prepare
+from asym_planes_proton import MIRROR, PATTERNS, elements, higgs, prepare
 
 
-def vacua(o, s, N, h, l):
+def vacua(o, s, N, h, l, stored=None):
     st, on, A, S, f = prepare(o["case"], s, np.array(o["w"]))
     V = np.array([n for n, _ in on])
     P = np.array([p for _, p in on])
     seen = {}
-    for z in elements(st, S, f, N, h, l):
+    if stored is not None:
+        m = V @ stored % N == 0
+        seen[m.tobytes()] = (stored, np.flatnonzero(m))
+    for z in elements(st, S, f, N, h, l) if stored is None else ():
         if not higgs(st, z, N, h):
             continue
         for t in itertools.product(range(N), repeat=z.size()):
@@ -53,7 +57,11 @@ if __name__ == "__main__":
     o = json.loads(open(sys.argv[1]).read())[int(sys.argv[3])]
     s = json.loads(open(sys.argv[2]).read())[o["case"]][o["kind"]]
     h, l, N = (int(v) for v in sys.argv[5:8]) if len(sys.argv) > 5 else (1, 0, 2)
-    st, tried, vac = vacua(o, s, N, h, l)
+    stored = None
+    if len(sys.argv) > 9:
+        p = next(p for p in json.loads(open(sys.argv[9]).read()) if (p["case"], p["kind"], p["w"]) == (o["case"], o["kind"], o["w"]))
+        stored = np.array(p["patterns"][next(a for a, v in PATTERNS.items() if v == (N, h, l))]["best"][2])
+    st, tried, vac = vacua(o, s, N, h, l, stored)
     print("sets of neutral states", tried, "with D = 0", len(vac), "(rank, massless pairs of kinds):", dict(Counter((v[0], str(v[4])) for v in vac)))
     vac = [v for v in vac if not any(v[4].values())]
     key = lambda v: str([[int(m @ v[2] % N) for m, *_ in st[a]] for a in ("H_u", "L or H_d", "d", "~d") if a in st])

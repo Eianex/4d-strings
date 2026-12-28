@@ -4,7 +4,7 @@ r"""Residual gauge Z_N of every string with exact families: which proton operato
 The element is e(delta.p), no half turn, W class 0.  Every kind comes three times, so classes are counted in kinds: Q at 0 (hypercharge freedom), H_d at h, H_u at -h, d at -h, u at h, L at l, e at -l - h.
 So a gauge element ALWAYS allows mu: a triplet of kinds cannot single out one Higgs pair (that needs the half turn).  Forbidden when non-zero: udd: h, QLd and LLe: l - h, QQQL and uude: l, L H_u: l - h.
 All homomorphisms of the charge lattice are solved exactly; then D = 0 with neutral states of class 0 (singlets of the factors that confine the half charges), then the masses with the same vevs.
-Run: python FILE SCAN.json OUT.json [largest number of elements tried per pattern]
+Run: python FILE SCAN.json OUT.json [largest number of elements tried per pattern [largest k_Y [cases separated by commas [numbers of the patterns]]]]
 The list of elements is cut after LIMIT seconds (then the number tried is negative): a positive answer is exact, a negative one is not a proof.
 """
 import json
@@ -23,6 +23,7 @@ from asym_planes_turn import species
 
 PATTERNS = {"Z2 (h, l) = (1, 0): udd, QLd, LLe": (2, 1, 0), "Z3 (1, 1): udd, QQQL, uude": (3, 1, 1), "Z3 (1, 2): udd, QLd, LLe, QQQL, uude": (3, 1, 2), "Z3 (1, 0): udd, QLd, LLe": (3, 1, 0), "Z4 (1, 2): all five": (4, 1, 2), "Z4 (1, 3): all five": (4, 1, 3), "Z4 (2, 1): all five": (4, 2, 1)}
 WANT = {"Q": lambda h, l: 0, "u": lambda h, l: h, "d": lambda h, l: -h, "e": lambda h, l: -l - h}
+BUDGET = 15.                                                         # seconds for D = 0 and the masses, checked between two sets of neutral states
 LIMIT = 3.                                                            # seconds for each pattern of each string
 MIRROR = (("Q", "~Q"), ("u", "~u"), ("d", "~d"), ("e", "~e"), ("L or H_d", "H_u"))
 
@@ -128,6 +129,8 @@ def search(out, st, on, A, S, f, N, h, l, top, rng):
             key = q.tobytes()
             if key in done or not len(q):
                 continue
+            if time.time() > CLOCK[0] + BUDGET:
+                raise Stop
             done.add(key)
             out[0] += 1
             q = np.unique(np.round(q, 9), axis=0)
@@ -154,11 +157,14 @@ def search(out, st, on, A, S, f, N, h, l, top, rng):
 if __name__ == "__main__":
     d = json.loads(open(sys.argv[1]).read())
     top = int(sys.argv[3]) if len(sys.argv) > 3 else 200
+    kmax = float(sys.argv[4]) if len(sys.argv) > 4 else 99.
+    cases = sys.argv[5].split(",") if len(sys.argv) > 5 else list(d)
+    pats = {a: v for i, (a, v) in enumerate(PATTERNS.items()) if len(sys.argv) < 7 or str(i) in sys.argv[6]}
     res = []
     for case, kinds in d.items():
         for j, s in enumerate(kinds):
             for z in s["sol"]:
-                if z["miss"]:
+                if z["miss"] or z["kY"] > kmax or case not in cases:
                     continue
                 o = prepare(case, s, np.array(z["w"]))
                 if o is None or "H_u" not in o[0]:
@@ -167,7 +173,7 @@ if __name__ == "__main__":
                 if np.abs(A).max() > 1e-6 and (not on or not flat(np.unique(np.round([p for _, p in on], 9), axis=0), A)[0]):
                     continue
                 rng = np.random.default_rng(0)
-                r = {nm: study(st, on, A, S, f, N, h, l, top, rng) for nm, (N, h, l) in PATTERNS.items()}
+                r = {nm: study(st, on, A, S, f, N, h, l, top, rng) for nm, (N, h, l) in pats.items()}
                 res.append({"case": case, "kind": j, "kY": z["kY"], "w": z["w"], "algebra": s["algebra"], "patterns": {a: {"elements tried": b[0], "best": b[1]} for a, b in r.items()}})
                 print(case, j, z["kY"], "".join(s["algebra"]), {a.split(":")[0]: (b[0], b[1] and b[1][:2]) for a, b in r.items() if b[1]}, flush=True)
                 with open(sys.argv[2], "w") as fh:

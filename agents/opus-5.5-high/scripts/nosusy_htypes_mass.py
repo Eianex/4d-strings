@@ -9,7 +9,7 @@ the exact slopes of nosusy_htypes_classes (mean over three charges with sum zero
 from collections import Counter
 
 import numpy as np
-from nosusy_htypes_classes import Vectors, glue, whole
+from nosusy_htypes_classes import glue, whole
 
 
 def table(X):

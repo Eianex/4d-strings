@@ -47,6 +47,8 @@ def scalars(L, V):
             w = p["outer"][whole(p["outer"] @ d)]
             W.append(w)
             C.append(np.full(len(w), i))
+    if not W:
+        return np.zeros((0, len(d))), np.zeros(0, int), X, ps
     return np.vstack(W), np.concatenate(C), X, ps
 
 
@@ -57,6 +59,8 @@ def low(m, W):
 
 def study(L, V, mass):
     W, C, X, _ = scalars(L, V)
+    if not len(W):
+        return {"V": V, "scalars": 0, "known": True, "min smooth": None, "all": None, "classes": [], "two": None}
     T, m, known = table(X), np.zeros(len(W)), np.zeros(len(W), bool)
     for i in range(4):
         k = C == i
@@ -79,7 +83,7 @@ def study(L, V, mass):
 if __name__ == "__main__":
     L, mass = Left(sys.argv[1]), Mass(sys.argv[4])
     sm = {tuple(x) for x in json.loads(open(sys.argv[3]).read())["sm"]}
-    todo = [o["V"] for o in json.loads(open(sys.argv[2]).read()) if o["rows"] and o["rows"] != "susy" and not any(r[2] and r[3] < 0 for r in o["rows"])]
+    todo = [o["V"] for o in json.loads(open(sys.argv[2]).read()) if o["rows"] is not None and o["rows"] != "susy" and not any(r[2] and r[3] < 0 for r in o["rows"])]
     todo.sort(key=lambda v: tuple(v) not in sm)
     out, t0 = [], time.time()
     print(len(todo), "strings,", sum(tuple(v) in sm for v in todo), "with SU(3) x SU(2) x U(1)", flush=True)

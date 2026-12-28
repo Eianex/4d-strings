@@ -27,7 +27,7 @@ def picks(p, y):
     def at(*h):
         return np.flatnonzero((q == [1000 * z for z in h]).all(1))
 
-    return {"Q": at(1, 0, 1, 1), "u": at(-1, 0, 0, -4), "d": at(-1, 0, 0, 2), "Hu": at(0, 0, -1, 3), "Hd": at(0, 0, -1, -3), "ub": at(1, 0, 0, 4), "db": at(1, 0, 0, -2), "u_": at(-1, 0, 0, -4), "s": at(0, 0, 0, 0)}
+    return {"Q": at(1, 0, 1, 1), "u": at(-1, 0, 0, -4), "d": at(-1, 0, 0, 2), "Hu": at(0, 0, -1, 3), "Hd": at(0, 0, -1, -3), "ub": at(1, 0, 0, 4), "db": at(1, 0, 0, -2), "u_": at(-1, 0, 0, -4), "Hd_": at(0, 0, 1, -3), "s": at(0, 0, 0, 0)}
 
 
 def show(z):
@@ -55,7 +55,7 @@ def study(e, y):
         out["ubar3"] = sum(tuple(np.rint(-6 * (p[j] + p[i])).astype(int)) in have for i in pl["u"] for j in pl["ub"])
     if any(tw[i] for i in g["ub"]):
         out["u4"] = [show(R.quartic(p, tw, f, r, p[i], g["ub"], g["s"], g["s"])) for i in pl["u"]]
-    cnt = {k: (sum(tw[i] == 0 for i in v), sum((3 if tw[i] == 1 else 9) for i in v if tw[i])) for k, v in g.items() if k != "u_"}
+    cnt = {k: (sum(tw[i] == 0 for i in v), sum((3 if tw[i] == 1 else 9) for i in v if tw[i])) for k, v in g.items() if k[-1] != "_"}
     out["planes/3, points"] = cnt
     return out
 

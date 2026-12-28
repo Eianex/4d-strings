@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E731, UP031
 """Export of definitions only for the review (task review-nosusy): lattice of each component, code words and V of each string.
 
 Nothing about slopes, masses or potentials is taken from here.  Run: python FILE OUT.pkl

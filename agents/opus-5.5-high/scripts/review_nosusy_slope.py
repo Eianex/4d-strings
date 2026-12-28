@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E731, UP031
 """Second derivation and code of the one-loop slope (task review-nosusy, part A), written before reading the scripts under test.
 
 Three scalars of one class with charges a1 + a2 + a3 = 0 and equal sizes are, after a gauge rotation, a boost of the parent

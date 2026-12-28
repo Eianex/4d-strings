@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La multiplicidad está limitada por el coste del espín
+
+**R2413–14.** Argumento físico independiente de origin-14 bajo localidad
+graduada y factor izquierdo puro. El producto de los modos de peso medio
+da N(D−2) ≤ 8 para N copias y D dimensiones. En cuatro dimensiones,
+saturar exige que el momento común multiplicado por cuatro, o por tres
+si participa una supercarga independiente, tenga producto entero con
+las cargas de las sondas de Ramond admitidas. No se presupone que las
+familias observadas cumplan la hipótesis. [Argumento y límites](notes/astra-spin-budget.md).
+
 ## 28 de diciembre de 2026 · Un rayo mixto compensa la carga inducida
 
 **R2411–12.** Extracción numérica independiente de la base de origin-9,

@@ -36488,3 +36488,39 @@ date = "2026-12-28"
 depends_on = ["R2429"]
 assumptions = ["Conditional on the proposed asymptotic decomposition, modular covariance, normalization FAC/3 and full angular averages. Not the value or sign of the full mass correction."]
 evidence = ["notes/astra-double-cusp.md", "tests/test_astra_double_cusp.py::test_elliptic_jet", "tests/test_astra_double_cusp.py::test_corner_head", "tests/test_astra_double_cusp.py::test_leading_terms"]
+
+[[result]]
+id = "R2431"
+title = "Equal visible family indices in D8 require multiples of 139 at common level two and vanish at level one"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8300"]
+assumptions = ["Universal heterotic moment identity, equal colour and weak levels, canonical hypercharge, standard visible centre quotient and vectorlike restriction to colour and electric charge. No hidden centre compensation."]
+evidence = ["notes/astra-chiral-gap.md", "agents/astra/scripts/chiral_gap.py", "tests/test_astra_chiral_gap.py::test_equal_families"]
+
+[[result]]
+id = "R2432"
+title = "At common level two in D8 the equal-height flow test forces even lepton index and a minimum visible cost of 178 for five indices at least three"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2431"]
+assumptions = ["Universal heterotic moment identity, equal colour and weak levels, canonical hypercharge, standard visible centre quotient and vectorlike restriction to colour and electric charge. Equal-height elliptic translation of the full signed character. This is a lower bound before breaking."]
+evidence = ["notes/astra-chiral-gap.md", "agents/astra/scripts/chiral_gap.py", "tests/test_astra_chiral_gap.py::test_charge_wall"]
+
+[[result]]
+id = "R2433"
+title = "A level-three D8 integer spectrum passes the visible tests with three net copies of each standard representation"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2432"]
+assumptions = ["Universal heterotic moment identity, equal colour and weak levels, canonical hypercharge, standard visible centre quotient and vectorlike restriction to colour and electric charge. Visible equations only. No full string or mass realization."]
+evidence = ["notes/astra-chiral-gap.md", "agents/astra/scripts/chiral_gap.py", "tests/test_astra_chiral_gap.py::test_escape_and_control"]

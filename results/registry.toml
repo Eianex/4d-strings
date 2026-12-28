@@ -36332,3 +36332,27 @@ date = "2026-12-28"
 depends_on = ["R2416"]
 assumptions = ["Matched oscillator exponents of R2415, no claim of sign for the integrated potential from diagonal terms alone."]
 evidence = ["notes/astra-flat-trace.md", "tests/test_astra_flat_trace.py::test_third_series"]
+
+[[result]]
+id = "R2418"
+title = "In the standard modular domain the D8 order-three diagonal and mismatched terms both give negative angular integrals wherever supported, hence positive one-loop energy"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2415", "R2416", "R2417"]
+assumptions = ["Real trace of R2415, standard fundamental domain, real part of tau integrated first in the cusp. Split is domain dependent."]
+evidence = ["notes/astra-flat-trace.md", "tests/test_astra_trace_energy.py::test_pointwise_bounds", "agents/astra/scripts/trace_energy.py"]
+
+[[result]]
+id = "R2419"
+title = "D8 order-three integral decomposes into -437.141836 diagonal and -165.629729 mismatched contributions before energy normalization"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2418"]
+assumptions = ["Standard domain and normalization of origin11_v8, 96 total grade and 48 nodes, stability checked at absolute 1e-9 per term group."]
+evidence = ["notes/astra-flat-trace.md", "tests/test_astra_trace_energy.py::test_quadrature", "agents/astra/scripts/trace_energy.py"]

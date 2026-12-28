@@ -5898,6 +5898,108 @@ Informe: `m15-exact.md`. **Impuesto:** D = 4, supersimetría, dilatón y tamaño
 
 **Vacíos buenos: ninguno.**
 
+## 323. R8900 a R8915: cuerdas cerradas por clase
+
+Informe: `origin-9.md`. Se lee junto a la sección 324: **esto no elige D = 4**.
+
+| impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|
+| lado derecho de bloques de orden 3; D libre | red unimodular de rango 4(14 − D) con 3(10 − D)/2 copias de A₂ (R8904) | demostración |
+| D = 8, sin taquión, viola C | alguna clase abre el plano hasta D = 10 (R8906, R8908, R8910) | una cerrada: no sale; con orden 6 se apoya en dos identidades vistas en 1868 redes |
+| D = 4, lo mismo | hay cerradas por clase, con N = 1 y sin supersimetría (R8911) | – |
+| «cerrada» = «aislada» | falso (R8914, R2412, R8964) | existe |
+
+**Prueba por clase (R8905).** Una clase reúne los escalares con igual parte derecha. Tiene dirección plana si y solo si contiene p₁ + p₂ + p₃ = 0, o p y −p. No ve direcciones que mezclan clases.
+
+**D = 8.** De las 24 redes de Niemeier solo A₂¹² y A₈³ evitan el taquión con violación de C: SU(3)⁹ y SU(9)² × U(1)². La segunda está publicada (arXiv:2406.00185, R8970).
+
+**Higgs (R8900 a R8902).** (3L − 5k₃) μ = (3L − 2k₃) t. Con cargas enteras y nivel de color impar, W → −W prohíbe μ. A nivel 2 no: M1 no hereda la protección de R8722.
+
+## 324. R8960 a R8970, R8980 a R8983, y R2411 y R2412 de Astra: los caminos que mezclan clases
+
+Informes: `origin-10.md`, `origin-11.md`; nota de Astra: `astra-mixed-closure.md`.
+
+**Astra.** En la cuerda a, con traza FI positiva y momentos canónicos, ninguno de los 126 soportes de cinco letras sirve (R2411), pero hay un rayo de seis letras con D = F = 0 (R2412). No afirma distancia infinita ni torre.
+
+**Rayos de cuatro campos (R8960).** Cuatro letras, cuatro tríos, cargas que suman cero: 14, 2 y 14 en las cuerdas a, b y c. En a hay dos independientes. Productos −1/3 y −4/3: es la familia (0,2) x_i² + λ x_j x_k (R8961).
+
+**Final (R8980; sustituye a R8962).** Izquierda: línea + SU(2) + SU(2) + U(1). Derecha: círculo plano, su fermión y una letra. Pendiente cero.
+
+| comprobación | resultado | estado |
+|---|---|---|
+| red del final, 14 casos (R8981) | entera, unimodular, D = 5, gravitinos dobles con N = 1 | numerical |
+| dos rayos de a (R8982) | D = 6, 16 supercargas, 72 raíces, 576 = 8 · 72 | numerical |
+| peso más ligero en espacio truncado (R8983) | de 2/3 a 0,12–0,15 en g = 0,8; exponente no visto | numerical |
+| el final está a distancia infinita, con una torre (R8963) | identificación física | **heuristic** |
+| a llega a D = 6 (R8964); un rayo cabe con FI (R8965) | hereda la anterior | **heuristic** |
+
+**D = 8 (R8966 a R8969).** Orden 3 con cualquier lado izquierdo: las mismas dos cuerdas. Giro de 90°: ninguna sin taquión en 2056 desplazamientos listados y 6000 sorteados; es una muestra.
+
+## 325. R8984 a R8991: el lazo, el tamaño y la mano
+
+**Sectores disjuntos (R8984, symbolic).** *Hipótesis:* un lazo; orbifold toroidal con fermiones derechos libres; giros que conmutan y actúan a la derecha como una rotación por plano, más desplazamientos y (−1)^F; el tamaño es un módulo con corriente derecha en ese plano; índice = traza con (−1)^F en Ramond derecho. *Prueba:*
+
+1. El tamaño del plano i entra en (g, h) solo por momentos con componente en él. Si g o h lo gira, no los hay.
+2. Si ni g ni h lo gira, su fermión derecho tiene modos cero y la traza se anula.
+
+Ningún sumando da las dos cosas, en ninguna D. Los mismos giros fijan ambas sumas: no prueba que sean independientes en una lista. **Hueco:** giros que intercambian planos (M1, SU(3)⁷). En estudio.
+
+**D = 8, orden 3.** Energía independiente del tamaño (R8985); N_b − N_f = −1476 + 18t en 85 cuerdas (R8986); V₈ = +1,2407 · 10⁻⁴ M_s⁸ (R8987).
+
+**D = 4, cuerda b.** 498 acoplos cúbicos permitidos por cargas; a y c, ninguno (R8988). El rayo da taquiones a primer orden y su final tiene 14 (R8989). No es un vacío. En D = 8 no puede haber cúbicos: hacen falta cuatro letras (R8990).
+
+## 326. R8920 a R8930: masas y fuerzas sin supercompañeras
+
+Informe: `relations-5.md`. p es la carga con signo de cada masa; n = |p| potencias de x.
+
+**Identidades (R8920).** Con un axión universal, k_Y/k₂ = 5/3 y niveles iguales:
+
+    Σ k p = N_e − N_d        Σ l p = N_u + N_d − Σ (3q + l)
+
+| impuesto | deducido | contraejemplo |
+|---|---|---|
+| **U(1)**, todas las masas con un signo del vev | K ln(1/x) = ln(det Y_d/det Y_e) = −1; las fuerzas piden +118 (R8921) | otro nivel: k_Y/k₂ = 1,20 a 1,23 (R8922) |
+| Z_N con un x, hasta 5 parejas, factor 5 (3) | N ≥ 2n + s (R8925); hay solución en 8 y 9 (12) (R8926) | – |
+| órdenes guardados de las 39 filas Z₆-I | 0 de 39, incluso con factor 10 (R8927) | – |
+
+**Precisión al integrar.** En Z_N la identidad vale módulo N. La solución guardada Z₈, 3Q + L + O, tiene todas las cargas del mismo signo: K = 24 ≡ 0 = N_e − N_d. Un solo signo solo está prohibido para U(1).
+
+**No es una predicción.** Se eligen N, unas quince cargas, el contenido, x y el acoplo mirando los datos. Con x fijado por las masas, las fuerzas fallan entre 0,5 y 1,3 en las 16 soluciones.
+
+**Con supercompañeras (R8930, heuristic).** El higgsino pone 32 de las 38 unidades. En estudio aparte, sin conclusión.
+
+## 327. R8880 a R8889: M15 en tamaños
+
+Informe: `m15-flavour.md`. **Impuesto:** D = 0, cargas, ley de tamaños supuesta. **No se resuelve F = 0.**
+
+| condiciones, con D = 0 y serie ordenada | violación |
+|---|---:|
+| equilibrio de F, masas de dos familias | 0 |
+| lo mismo con V_cb | 0,59 |
+| fuerzas, dos familias y V_cb, sin F | 0,01 |
+| fuerzas y F, sin masas | 0,46 |
+| todo a la vez, con el protón | **3,28** |
+
+**Motivo (R8886).** Las fuerzas necesitan 80·87, que es el término mayor de F(88.0). Equilibrarlo arrastra a F(117.0), y las dos piden
+
+    (c₂/c₁)(c₄/c₃) · v₄₁² v₁₀₀ v₁₀₃ v₁₀₄ v₁₁₃ ≈ 1,   con el producto ≤ 0,0148
+
+Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. Los cuatro coeficientes no están calculados. R8887 es una búsqueda sin éxito, no una prohibición.
+
+**Estabilidad y reservados (R8889).** Ninguno de cuatro puntos aguanta productos más largos sin moverse. 0 de 24 comparaciones dentro de un factor 3. 51 tamaños para 9 medidas: no se predice ninguna masa ligera.
+
+| clase | estado | motivo |
+|---|---|---|
+| cierre por clase como selección de D = 4 | descartado | varias clases juntas abren dimensiones |
+| ¿toda cuerda con mano y sin taquión tiene un camino así? | abierto | lo tienen las tres conocidas de D = 4 |
+| lazo como enlace entre tamaño y familias | descartado con giros por planos | sectores disjuntos; falta el intercambio |
+| cuerda b (sin supersimetría) | descartado | acoplos cúbicos y taquión |
+| masas y fuerzas sin supercompañeras | vivo, como relación | U(1) de un signo no; Z₈, Z₉, Z₁₂ con cargas elegidas |
+| Z₆-I con un solo número | apartado | 0 de 39 |
+| M15 | abierto, laboratorio | piezas que caben por separado y no juntas |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -5910,7 +6012,9 @@ Informe: `m15-exact.md`. **Impuesto:** D = 4, supersimetría, dilatón y tamaño
 
 ## Siguiente paso
 
-**Lo primero (viabilidad, sección 322).** Calcular los once productos dominantes de M15 de grado 7 y 8 con dos campos twist o menos, empezando por 32.0·24·41·101·102·103·104 y 77.1·0.2·2·13·48·86·89·108; después 81.1·0.2·2·13·48·48·56·86·108 y su compañero con 2·110, que son los que más mueven las masas. Con ellos dentro de `m15_exact_coefficients.json`, repetir `m15_exact_branch.py complete` desde el punto guardado y mirar solo los reservados. **(Relaciones, sección 321)** Pasar la criba Σnl/Σnk ≈ −0,14 y Σnk/n_max ≥ 3,5 por las 39 filas Z₆-I de `no-partners` que cierran con masas libres. **(Origen, sección 319)** ¿Sobrevive (1 − 2s) μ = t en una red par cualquiera, con giros asimétricos? Contraejemplo a buscar: cargas enteras con μ permitido. En marcha: `origin-9`, `relations-5`, `m15-flavour`.
+**Lo primero (viabilidad, sección 327).** Calcular los cuatro coeficientes de M15 que deciden R8886: 80·87 y 41·68·80·103·104·113 en F(88.0), y 68·80 y 41·80·87·100 en F(117.0). Si (c₂/c₁)(c₄/c₃) es menor que 67, esa vía pide vevs mayores que 0,5. **(Origen, sección 325)** Con giros que intercambian planos, ¿hay un sector (g, h) que dé a la vez el tamaño y la mano? **(Origen, sección 324)** Una cuerda con mano y sin taquión sin ningún camino que abra dimensiones: un ejemplo basta para tumbar la pregunta abierta. **(Relaciones, sección 326)** La identidad con supercompañeras y μ. **(Sin supersimetría)** Contar los acoplos cúbicos del 610, el 607 y el 2532 con `origin11_cubic.py`. En marcha: `origin-12`, `relations-6`, `m15-degree78`.
+
+Anteriores (28 de diciembre, tercera entrada): **Lo primero (viabilidad, sección 322).** Calcular los once productos dominantes de M15 de grado 7 y 8 con dos campos twist o menos, empezando por 32.0·24·41·101·102·103·104 y 77.1·0.2·2·13·48·86·89·108; después 81.1·0.2·2·13·48·48·56·86·108 y su compañero con 2·110, que son los que más mueven las masas. Con ellos dentro de `m15_exact_coefficients.json`, repetir `m15_exact_branch.py complete` desde el punto guardado y mirar solo los reservados. **(Relaciones, sección 321)** Pasar la criba Σnl/Σnk ≈ −0,14 y Σnk/n_max ≥ 3,5 por las 39 filas Z₆-I de `no-partners` que cierran con masas libres. **(Origen, sección 319)** ¿Sobrevive (1 − 2s) μ = t en una red par cualquiera, con giros asimétricos? Contraejemplo a buscar: cargas enteras con μ permitido. En marcha: `origin-9`, `relations-5`, `m15-flavour`.
 
 Anteriores (28 de diciembre, segunda entrada): **Lo primero (viabilidad, secciones 315 y 316; `m15-exact`).** Poner en W de M15 los coeficientes calculados de grado 5 y 6 (`degree6_audit_m15.json`) y repetir el paseo a grado 9 desde el punto C de `m15_window_points.json`, exigiendo desde el principio y_b y y_τ pequeñas, la pareja Q extra y menos de un cuarto en los dos últimos grados. Si el control no baja al mover el punto, M15 no se decide con W cortada. **(Relaciones, sección 317; `orders-2532`, en marcha)** Por enteros: el menor orden que permite masa a Q, (O, T) y T en el 2532. **(Origen; `order6-hyper`, en marcha)** Las fuerzas de los nueve modelos con k_Y = 17/3.
 

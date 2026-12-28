@@ -1,5 +1,7 @@
 # ORIGIN 11: el final del rayo es una dimensión más, y la materia no decide si se abre
 
+> **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8980 a R8991. R8963 sigue como *heuristic*: tiene apoyo numérico (R8981 a R8983), no una prueba. **Hipótesis completas de la sección 2 (R8984), que aquí estaban a medias:** orden de un lazo en perturbaciones; orbifold toroidal con fermiones derechos libres; giros que conmutan; cada uno actúa en el lado derecho como una rotación por plano, más desplazamientos y (−1)^F, sin intercambiar planos; el tamaño es un módulo cuya corriente derecha está en ese plano; el índice es la traza con (−1)^F en el sector de Ramond derecho. Con ellas la prueba es: si g o h gira el plano, ningún momento con componente en él contribuye y su tamaño no entra; si ninguno lo gira, su fermión derecho tiene modos cero y la traza se anula. **Alcance:** ningún sumando da las dos cosas. Los mismos giros y desplazamientos siguen fijando las dos sumas, así que «la materia no decide si se abre» se lee «no hay un término que las una», no «son independientes en cualquier lista». Los giros que intercambian planos quedan fuera.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R8980 a R8991, solo propuestas. Continúa [origin-10.md](origin-10.md). Un autor, sin revisar. Teoría de perturbaciones.
 
 **Lo que no se controla:** a un lazo el dilatón, el campo que fija la fuerza de todas las interacciones, no tiene mínimo. Aquí «se queda» o «se abre» se refiere solo al plano, con el dilatón fijado a mano.

@@ -1,5 +1,7 @@
 # ORIGIN 9: ¿la materia con mano impide que crezcan los planos internos?
 
+> **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8900 a R8915. **El criterio de este informe no elige D = 4.** «Cerrada» quiere decir solo **cerrada por clase**: mira una clase de campos cada vez. Astra lo objetó con un rayo propio (R2411, R2412), y [origin-10.md](origin-10.md) y [origin-11.md](origin-11.md) encuentran, en las tres cuerdas de la sección 4, caminos que mezclan clases y abren dimensiones (R8964, *heuristic*). R8913 entra como *numerical* y se lee junto a R8964. **Antecedente que faltaba:** la cuerda SU(9)² × U(1)² de D = 8 está publicada en arXiv:2406.00185 (R8970). Las 89 direcciones de R8914 son sin término FI; con él Astra excluye los 126 soportes de cinco letras.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R8900 a R8915, solo propuestas. Continúa [origin-7.md](origin-7.md) y `order6-hyper`. Un autor, sin revisar. Todo es a nivel de perturbaciones.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

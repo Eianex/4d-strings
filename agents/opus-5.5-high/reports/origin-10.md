@@ -1,5 +1,7 @@
 # ORIGIN 10: el criterio de origin-9 no elige D = 4
 
+> **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8960 a R8970. **Corrección:** la región lejana de la sección 2 no es «línea × esfera × fermiones libres». Los siete números cuadran, pero una corriente quedaba repartida entre los dos lados. La correcta está en [origin-11.md](origin-11.md) (R8980), y R8962 queda sustituida. La línea, los pesos y la pendiente cero no cambian. R8963 sigue como *heuristic*.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R8960 a R8970, solo propuestas. Revisa [origin-9.md](origin-9.md) como lector ajeno. Todo es a nivel de perturbaciones y sin energía de vacío.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

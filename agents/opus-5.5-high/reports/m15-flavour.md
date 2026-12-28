@@ -1,5 +1,7 @@
 # M15: ¿falla el modelo o falla el punto?
 
+> **Nota (integración 36, 28 de diciembre de 2026).** Registrado como R8880 a R8889. Repetida la prueba dirigida: pasa, con `M15_X=10` (el informe no lo dice; sin eso los tamaños se calculan con otra constante y falla). Usa dos tablas que no están guardadas, etiquetas y productos. Repetida también la cota de 0,0148 y el 7,7 del punto 3. «Culpa del punto, no del modelo» es una lectura en tamaños: dice que M15 no prohíbe las masas, no que las tenga. El neutrino del punto guardado con las nueve masas es de 0,18 eV, algo por encima del 0,15 del texto.
+
 Tarea `m15-flavour`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R8880 a R8899, solo propuestas. M15 = 3D9BBDB6B447. Todo es de **tamaños**: los factores de orden uno no se predicen. No se ha resuelto F = 0 en ningún punto.
 
 ## Impuesto, deducido y qué lo refutaría

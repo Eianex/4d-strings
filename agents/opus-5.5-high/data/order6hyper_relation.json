@@ -1,0 +1,186 @@
+{
+ "weights in (B)": {
+  "Q": "4",
+  "u": "-2",
+  "d": "0",
+  "L": "0",
+  "e": "-2",
+  "8": "2",
+  "W": "2",
+  "f": "-1/2",
+  "t": "1/2",
+  "n": "1"
+ },
+ "L = 2": {
+  "k_Y": "5/3",
+  "sin^2 theta": "3/8",
+  "m_S 1000": {
+   "need on l_Q at x = 1, 3, 5": [
+    15.1,
+    13.5,
+    12.7
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "largest 1/alpha for any content": 22.14
+  },
+  "m_S 3000": {
+   "need on l_Q at x = 1, 3, 5": [
+    15.9,
+    14.2,
+    13.5
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "largest 1/alpha for any content": 22.58
+  },
+  "m_S 100000": {
+   "need on l_Q at x = 1, 3, 5": [
+    18.2,
+    16.6,
+    15.8
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "largest 1/alpha for any content": 24.01
+  }
+ },
+ "L = 4": {
+  "k_Y": "17/3",
+  "sin^2 theta": "3/20",
+  "m_S 1000": {
+   "need on l_Q at x = 1, 3, 5": [
+    21.4,
+    32.3,
+    44.1
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    3.38,
+    8.96,
+    14.38
+   ],
+   "largest 1/alpha for any content": 6.32
+  },
+  "m_S 3000": {
+   "need on l_Q at x = 1, 3, 5": [
+    22.2,
+    33.1,
+    44.9
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    3.07,
+    8.49,
+    13.74
+   ],
+   "largest 1/alpha for any content": 6.45
+  },
+  "m_S 100000": {
+   "need on l_Q at x = 1, 3, 5": [
+    24.5,
+    35.4,
+    47.2
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    2.08,
+    6.98,
+    11.69
+   ],
+   "largest 1/alpha for any content": 6.87
+  }
+ },
+ "L = 6": {
+  "k_Y": "29/3",
+  "sin^2 theta": "3/32",
+  "m_S 1000": {
+   "need on l_Q at x = 1, 3, 5": [
+    27.7,
+    51.2,
+    75.6
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    1.63,
+    4.45,
+    7.19
+   ],
+   "largest 1/alpha for any content": 3.65
+  },
+  "m_S 3000": {
+   "need on l_Q at x = 1, 3, 5": [
+    28.4,
+    51.9,
+    76.3
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    1.48,
+    4.22,
+    6.87
+   ],
+   "largest 1/alpha for any content": 3.73
+  },
+  "m_S 100000": {
+   "need on l_Q at x = 1, 3, 5": [
+    30.8,
+    54.3,
+    78.6
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    0.98,
+    3.46,
+    5.85
+   ],
+   "largest 1/alpha for any content": 3.98
+  }
+ },
+ "L = 8": {
+  "k_Y": "41/3",
+  "sin^2 theta": "3/44",
+  "m_S 1000": {
+   "need on l_Q at x = 1, 3, 5": [
+    34.0,
+    70.0,
+    107.0
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    1.07,
+    2.96,
+    4.79
+   ],
+   "largest 1/alpha for any content": 2.56
+  },
+  "m_S 3000": {
+   "need on l_Q at x = 1, 3, 5": [
+    34.7,
+    70.8,
+    107.7
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    0.96,
+    2.8,
+    4.58
+   ],
+   "largest 1/alpha for any content": 2.62
+  },
+  "m_S 100000": {
+   "need on l_Q at x = 1, 3, 5": [
+    37.1,
+    73.1,
+    110.0
+   ],
+   "largest 1/alpha with 1, 2, 3 pairs of Q": [
+    0.63,
+    2.3,
+    3.9
+   ],
+   "largest 1/alpha for any content": 2.79
+  }
+ }
+}

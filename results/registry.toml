@@ -36176,3 +36176,27 @@ date = "2026-12-27"
 depends_on = ["R2403"]
 assumptions = ["Same universal matter and flux conventions but with K bilinears, neutral Higgs pair and W class of order three. Selection rules only. No vacuum, contact coefficient or lifetime inferred."]
 evidence = ["tests/test_astra_proton_classes.py::test_k_mass_units", "tests/test_astra_proton_classes.py::test_cyclic_lifts_and_contacts", "notes/astra-proton-classes.md"]
+
+[[result]]
+id = "R2405"
+title = "In the factorised order6 family geometry the two order-three rotations and protective half turn leave three independent areas and three antisymmetric backgrounds"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Untwisted geometric sector with fixed discrete gauge data. No claim of flatness after turning on vevs or a quantum potential."]
+evidence = ["tests/test_astra_family_duality.py::test_invariant_background", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2406"
+title = "An elliptic Kahler duality moves the triangular family labels. Exact momentum-winding exchange and connected light quark mixing require at least two additional Q pairs for an initial invariant triplet."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2405"]
+assumptions = ["Factorised plane without Wilson line, standard action on the Weyl labels, unitary symmetry of both left mass squares, nondegenerate masses, exactly three light doublets with connected mixing. Necessary only."]
+evidence = ["tests/test_astra_family_duality.py::test_exchange_preserves_paired_lattice", "tests/test_astra_family_duality.py::test_all_label_actions_and_lifts", "tests/test_astra_family_duality.py::test_minimal_extra_doublets", "notes/astra-family-duality.md"]

@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 28 de diciembre de 2026 · La compensación oculta cambia la prueba dimensional
+
+R2434–36. A nivel dos, si el índice sin masa solo contiene singletes
+ocultos, la anomalía mixta obliga a 9L=10Q+4U−7D. Cinco índices iguales
+no nulos requieren quiralidad oculta. Dos testigos con índices desiguales
+de coste 116 superan el ajuste modular conjunto a nueve y doce capas.
+Un testigo de 805 con quiralidad oculta pasa ambas pruebas con tres
+copias netas por tipo entre los singletes ocultos. Rango máximo uno de cuatro para
+una inserción de Higgs en carga 3/2 sin pares adicionales.
+[Hipótesis, precisión y límites](notes/astra-hidden-gap.md).
+
 ## 28 de diciembre de 2026 · Cuánta materia necesita la alternativa de ocho dimensiones
 
 R2431–33. Cálculo simbólico condicionado, pendiente de réplica. Con niveles

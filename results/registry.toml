@@ -36524,3 +36524,39 @@ date = "2026-12-28"
 depends_on = ["R2432"]
 assumptions = ["Universal heterotic moment identity, equal colour and weak levels, canonical hypercharge, standard visible centre quotient and vectorlike restriction to colour and electric charge. Visible equations only. No full string or mass realization."]
 evidence = ["notes/astra-chiral-gap.md", "agents/astra/scripts/chiral_gap.py", "tests/test_astra_chiral_gap.py::test_escape_and_control"]
+
+[[result]]
+id = "R2434"
+title = "Equal nonzero standard indices at visible level two in D8 require chiral hidden matter under joint quantization"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2431"]
+assumptions = ["Universal heterotic moments, canonical hypercharge, vectorlike electric restriction, visible level two, joint centre with four hidden SU(2) factors at level one. Symmetric numerical fits at nine and twelve layers only where applicable. No confinement or full string claimed."]
+evidence = ["notes/astra-hidden-gap.md", "agents/astra/scripts/hidden_gap.py", "tests/test_astra_hidden_gap.py::test_hidden_singlet_identity"]
+
+[[result]]
+id = "R2435"
+title = "Two cost-116 spectra pass a truncated joint D8 modular fit with four hidden level-one factors"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2434"]
+assumptions = ["Universal heterotic moments, canonical hypercharge, vectorlike electric restriction, visible level two, joint centre with four hidden SU(2) factors at level one. Symmetric numerical fits at nine and twelve layers only where applicable. No confinement or full string claimed."]
+evidence = ["notes/astra-hidden-gap.md", "agents/astra/scripts/hidden_gap.py", "tests/test_astra_hidden_gap.py::test_two_hidden_extensions"]
+
+[[result]]
+id = "R2436"
+title = "D8 cost-805 spectrum with three net copies among hidden singlets passes joint moments and truncated modular fit"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2435"]
+assumptions = ["Universal heterotic moments, canonical hypercharge, vectorlike electric restriction, visible level two, joint centre with four hidden SU(2) factors at level one. Symmetric numerical fits at nine and twelve layers only where applicable. No confinement or full string claimed."]
+evidence = ["notes/astra-hidden-gap.md", "agents/astra/scripts/hidden_gap.py", "tests/test_astra_hidden_gap.py::test_three", "tests/test_astra_hidden_gap.py::test_fractional_bottleneck"]

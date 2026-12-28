@@ -1,6 +1,6 @@
 # Con la media vuelta de los tres planos ningún Higgs puede encenderse: la clase queda cerrada como nuestro universo
 
-> **Nota (integración 44, 28 de diciembre de 2026).** Registrado como R9580 a R9592. Repetidas las 6 pruebas dirigidas y todos los recuentos de las tablas sobre los datos guardados: coinciden. **Etiquetas:** la cuerda A es **M22** y la B es **M23**. **Bajados un escalón** R9584 y R9585, de *symbolic + numerical* a *numerical*: parte del argumento descansa en lo comprobado en espectros. R9591 usa el programa de masas de `origin-23`, todavía sin integrar: su recuento de 176 de 264 no se puede repetir aún desde esta rama. El cierre es en teoría de perturbaciones y no cubre giros izquierdos ni combinaciones con otros giros derechos. **Integración 45:** la demostración pasa una revisión de la misma línea, con forma general (R9600). **Integración 46:** `origin23_torus.py` ya está en la rama, y con él se repite el recuento de 176 de 264, con las mismas 61 filas (R9591). **Corregidas las masas de los dobletes** (R9706): son 2834, 770 negativos, y el menor vale 0,0104, no 0,03; en las 184 cuerdas sin direcciones que caen, el menor es 0,11, no 0,14. El reparto de las 193 no cambia; el menor campo encendido es 0,003 M_s, no 0,006.
+> **Nota (integración 44, 28 de diciembre de 2026).** Registrado como R9580 a R9592. Repetidas las 6 pruebas dirigidas y todos los recuentos de las tablas sobre los datos guardados: coinciden. **Etiquetas:** la cuerda A es **M22** y la B es **M23**. **Bajados un escalón** R9584 y R9585, de *symbolic + numerical* a *numerical*: parte del argumento descansa en lo comprobado en espectros. R9591 usa el programa de masas de `origin-23`, todavía sin integrar: su recuento de 176 de 264 no se puede repetir aún desde esta rama. El cierre es en teoría de perturbaciones y no cubre giros izquierdos ni combinaciones con otros giros derechos. **Integración 45:** la demostración pasa una revisión de la misma línea, con forma general (R9600). **Integración 46:** `origin23_torus.py` ya está en la rama, y con él se repite el recuento de 176 de 264, con las mismas 61 filas (R9591). **Corregidas las masas de los dobletes** (R9706): son 2834, 770 negativos, y el menor vale 0,0104, no 0,03; en las 184 cuerdas sin direcciones que caen, el menor es 0,11, no 0,14. El reparto de las 193 no cambia; el menor campo encendido es 0,003 M_s, no 0,006. **Integración 47 (R9793):** a todos los tamaños les faltaba un factor √2. Con él y las masas exactas, el mayor de cada cuerda va de 0,04 a 3,1 M_s y el menor de todos es 0,004; pasan de 0,3, fuera del alcance del cálculo, 101 cuerdas de 191. Las conclusiones no cambian.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9580 a R9592, solo propuestas. Continúa [origin-22.md](origin-22.md) y [nosusy-htypes.md](nosusy-htypes.md). Un autor, sin revisar. Un lazo, dilatón suelto.
 
@@ -24,7 +24,7 @@ Las masas² van en unidades de g²M_s²/(96π²).
 | Lo mismo, y un vacío donde nada cae | **nada está encendido**: ni Higgs, ni masas de quarks y leptones, ni rotura de los U(1) de más | un escalar negativo con freno cuártico propio | Es demostración |
 | Lo mismo | **ningún** fermión sin masa puede ganarla en teoría de perturbaciones, tampoco la materia extra | un término de masa invariante | Sí: ninguno en los tres puntos ni en los 260 espectros |
 | Lo mismo, y tres familias exactas | punto **A₁⁶**, y cada especie con un neto girado de 3 módulo 4 | tres familias en D₆ o D₄A₁² | Es demostración; lista de puntos completa |
-| Orden 3, lista de N(E₆⁴) − A₂ con familias | en cada una de las 191 cuerdas donde algo se enciende, algo vale 0,03 M_s o más | una con todos sus valores muy pequeños | Sí: lista completa |
+| Orden 3, lista de N(E₆⁴) − A₂ con familias | en cada una de las 191 cuerdas donde algo se enciende, algo vale 0,04 M_s o más | una con todos sus valores muy pequeños | Sí: lista completa |
 
 **Impuestos y no deducidos:** D = 4, el tipo de giro, el Modelo Estándar y las tres familias.
 
@@ -60,7 +60,7 @@ Hay dos clases de escalar, y solo una mata.
 
 En las 7 el rango baja entre 1 y 10. Eso rompe algunos U(1) de más, pero queda materia extra sin masa. *Numérico; las masas tienen error de 0,1 a 1.*
 
-**El tamaño.** El valor mayor de cada cuerda va de 0,03 a 2,2 M_s; el menor de todos es 0,006. No depende de g. Los de más de 0,3 ya están fuera del cálculo.
+**El tamaño.** El valor mayor de cada cuerda va de 0,04 a 3,1 M_s; el menor de todos es 0,004 (*corregido, ver la nota*). No depende de g. Los de más de 0,3 ya están fuera del cálculo.
 
 ## 2. Un Higgs ligero no sale de un punto fijo
 
@@ -170,7 +170,7 @@ Escritos antes de calcular (commit 16fa4e8a).
 |---|---|
 | orden 3: qué rompe lo encendido en las 193 | color en 110, electromagnetismo en 74, solo U(1) de más en 7, nada en 2; electrodébil correcto en **0** |
 | orden 3: menor abs(masa²) de un doblete | 0,03, dentro del error; ningún cero exacto identificado |
-| orden 3: valor/M_s | el mayor de cada cuerda, de 0,03 a 2,2. H3 falla a la letra: algunos campos sueltos bajan a 0,006 |
+| orden 3: valor/M_s | el mayor de cada cuerda, de 0,04 a 3,1 (*corregido*). H3 falla a la letra: algunos campos sueltos bajan a 0,004 |
 | media vuelta: U(1) en las 22 positivas | de 1 a 6 |
 | media vuelta en A₁⁶: tres familias completas | 1 de 39 |
 | signo de sus dobletes | tres negativos y tres positivos |

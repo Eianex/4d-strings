@@ -1,6 +1,89 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, decimocuarta entrada): preguntamos al top y al Higgs a qué energía vive la cuerda, y no se ponen de acuerdo
+## Lo último (28 de diciembre, decimoquinta entrada): por qué a un quark le puede faltar la pareja, y qué pasa cuando todos la tienen
+
+**En una frase.** De 5509 cuerdas con tres familias, 495 permiten que todos los quarks pesen; de esas solo una es estable, y en ella no hay color ni luz como los nuestros.
+
+### 1. Para pesar hacen falta dos
+
+Un electrón que gira hacia la izquierda y uno que gira hacia la derecha son, para la física, dos partículas distintas. La masa es lo que las une: cambia la una en la otra sin parar. **Si a un quark izquierdo le falta su compañero derecho, no puede pesar.**
+
+En las cuerdas que miramos hay un obstáculo más. Para que no haya supersimetría añadimos una operación que cambia el signo de la mitad de los estados. Eso reparte los quarks y los leptones en dos cajas:
+
+- caja A: los que no cambian;
+- caja B: los que cambian.
+
+**Una masa solo une dos partículas de la misma caja.** Sería cambiar de signo solo un lado de la igualdad. Lo podría arreglar un campo de Higgs que también cambiara de signo, pero en estas cuerdas ninguno ligero lo hace. *Demostrado para toda la clase.*
+
+### 2. Una cuenta con números
+
+Tomemos M22, una de las cuerdas estables. Contamos los quarks de carga 2/3, el tipo del up y el top. A cada quark izquierdo le ponemos +1 y a cada compañero que espera pareja, −1.
+
+| | caja A | caja B | total |
+|---|---:|---:|---:|
+| quarks de carga 2/3 | −3 | +3 | 0 |
+| quarks de carga −1/3 | +3 | −3 | 0 |
+
+El total da cero: −3 + 3 = 0. Parece que todos tienen pareja. Pero están en cajas distintas y no se pueden juntar. Se quedan solos
+
+3 + 3 + 3 + 3 = **12**.
+
+Doce quarks sin masa, encienda uno lo que encienda. En nuestro mundo no hay ninguno. (Un quark cuenta aquí una vez, sin multiplicar por sus tres colores.)
+
+Hay nueve cuerdas estables que conservan enteras las fuerzas conocidas. Las hemos calculado una por una. Las nueve son equilibrios de verdad, como una bola en el fondo de un cuenco. Y en las nueve quedan entre 6 y 30 quarks sin masa.
+
+### 3. ¿Y si pedimos las dos cosas?
+
+Podría ser que «todos pesan» y «nada cae» fueran incompatibles. Lo hemos mirado en una lista completa.
+
+| pedimos | quedan |
+|---|---:|
+| tres familias | 5509 |
+| que nadie se quede sin pareja, ni quarks ni leptones cargados | 495 |
+| que además sea estable | **1** |
+
+**No son incompatibles: hay una.** Pero hay menos de las esperadas. En la lista entera son estables 193 de 5509, el 3,5 %. El 3,5 % de 495 son unas 17, y sale una. La razón probable es que los campos que permiten dar masa abren también caminos por los que caer.
+
+¿Es nuestro mundo? No. En su equilibrio se encienden 26 grupos de campos. El más intenso se calcula así:
+
+tamaño² = 2 × 180,8 / (96 × π²) = 361,6 / 947,5 = 0,382, y tamaño = √0,382 = **0,62**.
+
+(180,8 sale de buscar el fondo del cuenco; 96π² es el factor de la primera corrección cuántica. La unidad es la escala de la cuerda.) Es enorme: el Higgs real vale una milésima de billonésima de esa escala. Y esos campos llevan color y carga eléctrica, así que **rompen la fuerza de color y el electromagnetismo**. Sin color no hay protones, y sin electromagnetismo no hay luz como la nuestra.
+
+Así que ninguna cuerda de nuestras listas pasa todo. *Calculado, a la primera corrección cuántica.* La clase tiene 31 listas posibles y hemos hecho dos: **no es una prueba para todas.**
+
+**Un factor que faltaba.** El 2 de esa cuenta no estaba en nuestro programa. Los tamaños que dimos hace tres entradas hay que multiplicarlos por √2 = 1,41. Las conclusiones quedan igual.
+
+**Una sorpresa sobre el protón.** Una condición de consistencia obliga a que la caja con las tres familias de quarks lleve también leptones, si no sobran otras partículas. El protón se desharía cambiando quarks por leptones, así que las cajas no lo impiden. Hay que protegerlo de otra manera.
+
+### 4. Top y charm: mezclar no predice
+
+La entrada anterior acababa con una pregunta: si el top y el charm son mezclas, ¿los ata el equilibrio de la cuerda? Tenemos una cuerda donde se puede calcular todo sin elegir ningún coeficiente. La respuesta es **no**. Dejamos el top quieto y el charm se mueve libre, desde 0,05 hasta 0,003 veces el top. Uno de esos puntos acierta con los valores medidos, pero lo buscamos a propósito, y falla en cinco de las otras seis cantidades. *Calculado, en una sola cuerda.*
+
+También corregimos una lectura. Dijimos que el freno del Higgs sale negativo si no hay nada nuevo hasta la cuerda. Sigue siendo así, pero para arreglarlo no hacen falta por fuerza partículas de materia: basta otra fuerza que sienta el Higgs. *Estimación.*
+
+### 5. ¿Por qué cuatro dimensiones y no seis?
+
+Creíamos ver un motivo: las cuerdas de seis dimensiones caían todas por el mismo empuje. Era por el giro elegido. Con otro giro ese empuje es cero. Hemos construido nueve así, y también caen, por otro motivo.
+
+O sea: **no sabemos de nada que prohíba un mundo estable de seis dimensiones, ni tenemos uno.** Lo que hoy lo deja fuera es algo que se mide: la materia y la antimateria se comportan distinto, y en seis dimensiones no podrían. Eso lo ponemos nosotros; la cuerda no lo explica. Además suponemos que basta la primera corrección cuántica, y es el punto más débil.
+
+### 6. El tercio de vuelta no es obligatorio
+
+Hace dos entradas contamos que, para pesar sin caer, el mejor giro era un tercio de vuelta, que da tres copias de la materia. ¿Era obligatorio? **No.** Hemos encontrado una cuerda con otro giro, de un sexto, un sexto y un tercio, con tres familias completas y que no cae antes de contar correcciones cuánticas.
+
+No es nuestro mundo: le falta un campo como el Higgs, y sus quarks no pueden pesar. Pero basta para tumbar la deducción. Además, con el tercio de vuelta no salen siempre tres familias: sale 3 × m, y m puede ser 0, 1, 2 y hasta 11. **Por qué hay tres familias sigue sin explicar.** *Calculado.*
+
+### 7. Qué sigue
+
+- Hay una sola manera sencilla más de quitar la supersimetría con este giro. Permitiría unir las dos cajas. El precio es que la energía de partida podría bajar de cero. Hay que construir una y mirar eso primero.
+- Buscar una simetría que deje quietos los ángulos entre el top y el charm.
+- Ver si la cuerda de los sextos aguanta la primera corrección cuántica.
+- Hay dos estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 28 de diciembre (decimocuarta entrada): preguntamos al top y al Higgs a qué energía vive la cuerda, y no se ponen de acuerdo
 
 **En una frase.** La cuerda dice con qué fuerza debería sentir el top al Higgs; lo comparamos con lo medido y no encaja en la versión más sencilla, y de paso cae la cuerda de tres familias que teníamos a medias.
 
@@ -249,7 +332,7 @@ Repasamos 193 cuerdas con tres familias en las que nada cae sin freno. Queríamo
 
 110 + 74 + 7 + 2 = 193. **Ninguna** deja lo que vemos: color y electromagnetismo intactos y el resto roto.
 
-**Y el tamaño.** El Higgs real vale una milésima de billonésima de la escala de la cuerda, 10⁻¹⁵. En estas cuerdas, lo más grande que se enciende vale al menos 0,03. Es la vieja pregunta de por qué el Higgs es tan ligero. Aquí aprieta más: si todo está fijado, no queda ningún mando que girar. Haría falta una simetría que diera cero exacto. *Calculado el reparto; lo del mando es un argumento físico.*
+**Y el tamaño.** El Higgs real vale una milésima de billonésima de la escala de la cuerda, 10⁻¹⁵. En estas cuerdas, lo más grande que se enciende vale al menos 0,04 (*corregido: decíamos 0,03*). Es la vieja pregunta de por qué el Higgs es tan ligero. Aquí aprieta más: si todo está fijado, no queda ningún mando que girar. Haría falta una simetría que diera cero exacto. *Calculado el reparto; lo del mando es un argumento físico.*
 
 **Lo que aprendemos sobre las cuatro dimensiones.** Nuestra pista era «en cuatro dimensiones todo puede quedar sujeto». A la letra, elige mundos donde nada pesa. La regla buena tiene que permitir que algo caiga un poco y se pare.
 

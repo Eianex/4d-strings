@@ -5023,9 +5023,9 @@ def test_r9500_r9644_stored_data_of_integration_44():
     kinds = Counter(x["kind"] for x in vacua)
     assert kinds == {"colour broken": 110, "electromagnetism broken": 74, "SM intact": 9}
     on = [x for x in vacua if x["on"]]
-    assert len(on) == 191 and min(x["phi/M_s"][1] for x in on) == 0.03
+    assert len(on) == 191 and min(x["phi/M_s"][1] for x in on) == 0.042
     assert sum(x["kind"] == "SM intact" for x in on) == 7
-    assert min(x["phi/M_s"][0] for x in on) == 0.006 and max(x["phi/M_s"][1] for x in on) < 2.2
+    assert min(x["phi/M_s"][0] for x in on) == 0.004 and max(x["phi/M_s"][1] for x in on) < 3.2
     # R9589: Higgs doublets
     rows = _stored("nosusy_half_doublets")
     for keep, want in ((rows, (846, 2818, 768, 0.03)), ([x for x in rows if x["stable"]], None)):
@@ -5185,3 +5185,80 @@ def test_r9560_r9710_stored_data_of_integration_46():
     for name in ("origin-23", "relations-12", "higgs-zero", "nosusy-half", "origin-22"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 46" in text
+
+
+def test_r9660_r9833_stored_data_of_integration_47():
+    """Integration 47: D = 6 without a cubic, mixing, quark masses against stability."""
+    from pathlib import Path
+
+    # R9727: nine spectra of D = 6 with turn (1/3, 1/3), all fall
+    six = _stored("origin24_third")
+    lowest = sorted(min(m[1] for m in x["masses"]) for x in six)
+    assert (len(six), lowest[0], lowest[-1]) == (9, -151.6, -33.3)
+    assert all(x["neutral"] == 0 == x["anomaly"] and abs(x["cubic"]) < 20 for x in six)
+    # R9748 to R9750
+    window = _stored("relations13_window")
+    least = sorted(x["least"]["lambda"] for x in window["B1"] if x.get("least"))
+    assert (len(window["B1"]), len(least)) == (120, 27)
+    assert -0.0003 < least[0] and least[1] < 0 and least[2] > 0.02
+    felt = [x["r"] for x in window["B3"]]
+    assert round(min(felt), 2) == 0.08 and round(max(felt), 2) == 0.18
+    key = "log10 of the largest mass with lambda >= 0"
+    assert round(window["B2"]["1 Q"][key], 1) == 5.0
+    assert window["B2"]["5 e"][key] is None and round(window["B2"]["10 e"][key], 1) == 7.6
+    # R9780, R9781, R9783, R9784, R9788
+    nine = _stored("nosusy_nine_vacuum")
+    assert all(x["negative"] == 0 and x["V at the point"] - x["bound"] < 1e-4 for x in nine)
+    assert [x["left without mass"] for x in nine] == [0, 8, 4, 44, 12, 8, 8, 0, 4]
+    heavy = [
+        sum(v[1] for k, v in x.items() if k.endswith("first order"))
+        for x in _stored("nosusy_nine_matter")
+    ]
+    assert heavy == [0, 16, 36, 116, 28, 66, 62, 0, 30]
+    rows = [r for x in _stored("nosusy_nine_forces") for r in x["rows"]]
+    quarks = [r["massless coloured by the index"] for r in rows]
+    assert (min(quarks), max(quarks)) == (6, 30)
+    assert min(r["C"][0] for r in rows) > 13.7 and min(r["A"][0] for r in rows) > 100
+    # R9824 to R9827, R9829, R9822, R9823
+    strings = _stored("nosusy_class_strings")
+    both = [x["slopes"] for x in strings if x["both"]]
+    assert (len(strings), len(both)) == (664, 495)
+    assert [sum(min(s[:n]) >= 0 for s in both) for n in (1, 2, 3, 4)] == [24, 10, 2, 1]
+    good = [x["V"] for x in strings if min(x["slopes"]) >= 0]
+    assert len(good) == 4 and [9, 13, 105, 1, 22] in good
+    vacua = {tuple(x["V"]): x for x in _stored("nosusy_class_vacua")}
+    c = vacua[9, 13, 105, 1, 22]
+    assert c["group left"] == ["D3 A1 A1", 2] and c["negative"] == 0 and c["V at the point"] > -7000
+    assert vacua[23, 123, 123, 3, 23]["group left"][0] == "A1 A2 A1 A2 A2"
+    parity = _stored("nosusy_class_anomaly")
+    assert sum(x[-1] for x in parity["anomaly"]) == 5509
+    assert all(x[1] == "True" for x in parity["anomaly"])
+    assert parity["strings with quarks in a half without leptons"] == 0
+    # R9664, R9665, R9669, R9671
+    turn = _stored("turn_theorem")
+    assert [turn[k]["count"]["chiral"] for k in ("z6i", "z9", "e6four")] == [396, 214, 613]
+    six = [turn["sixh"][k]["count"] for k in ("220", "111")]
+    assert [(x["chiral"], x["no odd scalar"]) for x in six] == [(4969, 796), (8268, 214)]
+    quarter = [turn["quarter"][k]["count"] for k in ("A3A3", "D4A1A1")]
+    assert [x["no odd scalar, chiral"] for x in quarter] == [444, 775]
+    net = dict(turn["origin"]["net Q of every pair"])
+    assert (net[3], max(net), all(k % 3 == 0 for k in net)) == (29882, 33, True)
+    assert turn["origin"]["count"] == {"tachyon": 956, "strings": 14950, "with net three Q": 11079}
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("relations13_test.py", "nosusy_nine_test.py", "nosusy_class_test.py")
+    names += ("origin24_test.py::test_energies", "origin24_test.py::test_third")
+    names += ("turn_theorem_test.py::test_counterexample", "turn_theorem_test.py::test_three_turns")
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "26 passed" in run.stdout, run.stdout[-2000:]
+    reports = ("origin-24", "relations-13", "nosusy-nine", "nosusy-class", "nosusy-half")
+    for name in (*reports, "turn-theorem"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 47" in text

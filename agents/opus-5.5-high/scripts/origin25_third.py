@@ -10,7 +10,6 @@ Run: python FILE LEFT.pkl [starts]
 import pickle
 import sys
 
-
 import numpy as np
 from origin20_room import short
 from origin21_quarter import basis

@@ -14,7 +14,7 @@ import tempfile
 
 import numpy as np
 import origin21_quarter as q
-from origin20_energy import coset, lll
+from origin20_energy import lll
 from origin20_room import enum, pari
 
 q.GLUE["D24"] = ["1"]
@@ -86,7 +86,7 @@ def rtype(n, r):
 def simple(R):
     rho = np.random.default_rng(5).normal(size=R.shape[1])
     P = R[R @ rho > 0]
-    S = [a for a in P if not (np.abs(np.round((P @ a)) - 1) < .1).any() or not any(((P - (a - b)) ** 2).sum(1).min() < 1e-9 for b in P[np.round(P @ a) == 1])]
+    S = [a for a in P if not (np.abs(np.round(P @ a) - 1) < .1).any() or not any(((P - (a - b)) ** 2).sum(1).min() < 1e-9 for b in P[np.round(P @ a) == 1])]
     return np.array(S), P
 
 

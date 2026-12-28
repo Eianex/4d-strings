@@ -1,13 +1,18 @@
 # ruff: noqa: E501
 """Short checks of the task origin-25.  Run: python FILE"""
 from collections import Counter
+from itertools import combinations
 from math import gcd
 
 import numpy as np
 from origin20_room import short
+from origin25_bound import Even
+from origin25_escape import Point, climb
 from origin25_frames import classes, lefts, right_action
 from origin25_scan import number
 from origin25_shifts import GEN, Family, right_levels
+from origin25_square import h_units
+from origin25_third import Ball, lattice, planes
 
 
 def mark(F, v):
@@ -62,8 +67,45 @@ def six(rng, times=300):
     return top
 
 
+def escape():
+    """The string of origin25_escape.py: slope and second derivative by differences, trace with the code of origin-21, bound, anomaly."""
+    L = next(x for x in lefts(["E6"]) if x.label() == "A2 E8^2 ")
+    F = Family(L, np.eye(L.rank, dtype=int), 3)
+    for v in F.shifts():
+        if h_units(F, v) == 16 and not any(number(F, k, v, right_levels(k, 3)) for k in (1, 5)):
+            break
+    B, eta = lattice(L, v)
+    P = Point(Ball(B, eta, planes(L, v)))
+    G = P.gram()
+    assert len(G) == 12 and round(np.linalg.det(G)) == 1 and (np.diag(G) % 2 == 0).all()
+    P, b = climb(P, np.random.default_rng(0))
+    P = P.moved(.02 * np.array([1, 1j, 0, .5, 0]))
+    V, s, h = P.value(6.)
+    e = 1e-3
+    for i in (0, 6, 9):
+        y = np.zeros(10)
+        y[i] = e
+        y = y[:5] + 1j * y[5:]
+        a, c = P.moved(y).value(6.), P.moved(-y).value(6.)
+        assert abs((a[0] - c[0]) / 2 / e - s[i]) < 2e-2 and abs((a[0] + c[0] - 2 * V) / e**2 - h[i, i]) < .05 * abs(h[i, i]), (i, (a[0] - c[0]) / 2 / e, s[i], (a[0] + c[0] - 2 * V) / e**2, h[i, i])
+    C = Even()
+    _, _, x, n = P.vectors(6.)
+    t = 2 * sum(C.psi("e", float(m), x[n == m])[1].sum() for m in np.unique(n)) / 3
+    f = sum(2 * C.functionals("w", float(m), x[n == m], [np.exp(1.2j), 1.1j]).sum(1) for m in np.unique(n)) + C.functionals("w", 0., np.zeros(1), [np.exp(1.2j), 1.1j])[:, 0]
+    # fermions of one hand: 1 + 28bar + 56bar without turn, 27 (8bar + singlets) turned:  tr F^5 of SU(8)
+    A = []                                                             # tr F^5 and tr F^2 tr F^3 parts, from two choices of F
+    for T in (np.r_[np.ones(7), -7.], np.r_[np.ones(6), -2., -4.]):
+        w = [sum(sum(T[list(c)])**5 for c in combinations(range(8), k)) for k in (6, 5, 7)]
+        A.append(([(T**5).sum(), (T**2).sum() * (T**3).sum()], w[0] + w[1] + 27 * w[2]))
+    q = np.linalg.solve(np.array([x[0] for x in A]), np.array([x[1] for x in A]))
+    assert abs(q[0]) < 1e-6
+    print("escaping string: room", round(b, 4), "| trace of the second derivative", round(np.trace(h), 1), "code of origin-21", round(t, 1), "| modular equations", f"{np.abs(f).max():.1e}", "| tr F^5 of SU(8): 28bar + 56bar + 27 x 8bar = 0")
+    assert abs(t / np.trace(h) - 1) < 5e-3
+
+
 def main():
     rng = np.random.default_rng(0)
+    escape()
     top = six(rng)
     assert top <= .5 + 1e-9
     print("Z^(6,2): largest least w_R^2 in 300 planes", round(top, 4))

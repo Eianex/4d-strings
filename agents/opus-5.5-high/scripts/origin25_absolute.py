@@ -11,7 +11,6 @@ import itertools
 import pickle
 import sys
 from collections import Counter, defaultdict
-from fractions import Fraction as Fr
 
 import numpy as np
 from origin19_lp import setup

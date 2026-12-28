@@ -11,12 +11,11 @@ import itertools
 import sys
 from collections import defaultdict
 from fractions import Fraction as Fr
-from math import gcd
 
 import numpy as np
 from origin20_energy import lll
-from origin25_frames import FAM, families, order
 from origin21_quarter import basis
+from origin25_frames import FAM, families, order
 from scipy.optimize import linprog
 
 TOL = 1e-6

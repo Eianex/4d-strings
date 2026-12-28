@@ -14,7 +14,6 @@ import sys
 import time
 from collections import Counter
 
-import m1_m4_vacuum as mv
 import m4_exact_zero as ez  # noqa: F401  before controlled_sets_zero, which empties the table of exact coefficients
 import m15_window as mw
 import m15_exact as mx

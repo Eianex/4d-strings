@@ -346,8 +346,8 @@ def bad(x):
             names += ([(s, None)] if m > 1 else []) + [(s, 0), (s, n + 1), (s, "oo")]
     out = {}
     for _, le, ri in tt:
-        l, r = fix(le), fix(ri)
-        w, spin = (l + r) @ a.T + c, np.rint((l - r) @ a.T).astype(int)
+        a_, b_ = fix(le), fix(ri)
+        w, spin = (a_ + b_) @ a.T + c, np.rint((a_ - b_) @ a.T).astype(int)
         for k in np.flatnonzero(w < 0.01):
             if spin[k] % 4 == 0:
                 return None

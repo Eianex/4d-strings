@@ -5,7 +5,7 @@ twist_phase_five.Five has one untwisted field.  With several, V_1(y_1) ... V_m(y
   (y_i - y_j)^(e_i.e_j) [theta_1(nu_i - nu_j) / theta_1(nu_i + nu_j)]^(o_i.o_j),   y_i - y_j = (th4 th2 / th3)^2 theta_1(nu_i - nu_j) theta_1(nu_i + nu_j) / (theta_4(nu_i) theta_4(nu_j))^2,
 e_i, o_i the N-even and N-odd parts of the momentum, and the operator signs eps(n_i, n_j) / 2 for i < j.
 Pictures: twist fields -1/2, -1/2, 0, -1, every untwisted field 0; only assignments without excited twist field.
-Controls: m = 1 against Five; the three channels at the same points; different assignments of the four twist fields give the same integral.
+Controls: m = 1 against Five; every piece against the genus 0 formula at small x (`Many.sew0`: this fixed one sign per pair that crossing does not see); the three channels at the same points; different assignments of the four twist fields give the same integral.
 """
 
 import itertools
@@ -77,6 +77,36 @@ class Many:
         pair = {(i, j): (ip(es[i], es[j]), ip(os[i], os[j])) for i, j in itertools.combinations(range(len(es)), 2)}
         return {"ex": np.array([ip(c[0], d[0]), ip(b[0], c[0])]), "key": key[keep] / 144, "co": tot[keep], "al": als, "con": con, "pair": pair, "o2": sum(ip(oe, oe).sum() for oe in os)}
 
+    def sew0(self, x, ys):
+        """Small x and y ~ x: the genus 0 formula, two twist fields and the lattice states between, state by state (every phase from Algebra)."""
+        al, (a, b, c, d) = self.al, (self.kets[i] for i in "abcd")
+        nl, nr = al.nodd
+        ip = lambda v, w: np.array([al.ip(v, w, al.metl), al.ip(v, w, al.metr)])  # noqa: E731
+        ns, vs = [n for n, _ in self.pieces], [v for _, v in self.pieces]
+        es = [al.e(v) for v in vs]
+        os, N, E = [v - e for v, e in zip(vs, es, strict=True)], sum(ns), sum(es)
+        rows = self.tool.kernel(self.amp.section(c[0] + d[0] + E))
+        m = al.coef(self.amp.K0) - rows
+        f = self.tool.phases(rows, b[0]) + self.tool.phases(m + N, d[0]) + ((m @ al.M % 2) * N).sum(1) % 2 / 2 + ((m @ al.M % 2) * rows).sum(1) % 2 / 2
+        f = f + float(self.form.kappa(a[0]) + a[1] + b[1] + self.form.kappa(c[0]) + c[1] + d[1]) + sum(al.eps(p, q) for p, q in itertools.combinations(ns, 2)) / 2
+        p = rows @ al.b
+        o, mv = (p - p @ al.N) / 2, self.amp.K0 - p
+        base = ip(c[0], d[0]) + ip(E, c[0] + d[0]) + ip(E, E) / 2 - np.array([nl, nr]) / 8 + len(vs)
+        g = geometry(x, ys)
+        w = [1j * g["c"][1] / g["c"][2] * t[0] / t[1] for t in g["t"]]
+        tot = 0
+        for k in range(len(p)):
+            n2 = ip(o[k], o[k])
+            if n2.sum() > 3:
+                continue
+            q = np.exp(2j * np.pi * f[k]) * 2.0 ** (-2 * n2.sum() - sum(ip(z, z).sum() for z in os)) * power(x, *(base + n2 / 2))
+            for y, z, v, e, oe in zip(ys, w, vs, es, os, strict=True):
+                q = q * np.abs(y - x) ** -4 * power(z, *(2 * ip(e, d[0]) - ip(oe, oe))) * power(1 - z, *ip(mv[k], v)) * power(1 + z, *ip(mv[k], v @ al.N))
+            for i, j in itertools.combinations(range(len(vs)), 2):
+                q = q * power(w[i] - w[j], *ip(vs[i], vs[j])) * power(w[i] + w[j], *ip(vs[i], vs[j] @ al.N))
+            tot = tot + q
+        return tot
+
     def value(self, bl, g):
         """The correlator at the points G = geometry(x, ys)."""
         if not len(bl["co"]):
@@ -89,13 +119,15 @@ class Many:
         c2, c3, c4 = g["c"]
         a = bl["ex"] - np.array([nl, nr]) / 8
         out = out * np.exp(a[0, 0] * g["lx"] + a[0, 1] * np.conj(g["lx"]) + a[1, 0] * g["l1"] + a[1, 1] * np.conj(g["l1"])) / c3**nl / np.conj(c3) ** nr * 2.0 ** -bl["o2"]
-        con = bl["con"].copy()
+        con, turn = bl["con"].copy(), np.zeros(2)
         als = [np.array(q) for q in bl["al"]]
         for (i, j), (ee, oo) in bl["pair"].items():
             out = out * power(g["minus"][i, j], *(ee + oo)) * power(g["plus"][i, j], *(ee - oo))
             als[i][3] -= 2 * ee
             als[j][3] -= 2 * ee
             con += [2 * ee, -2 * ee, 2 * ee]
+            turn += ee
+        out = out * 1j ** round(2 * (turn[0] - turn[1]))                    # (-1)^(e_i.e_j) of the map z -> z / (z - x): fixed by `sew0`
         for i, q in enumerate(als):
             out = out * 1j ** round(q[0][0] - q[0][1])
             for fn, ex in zip(g["t"][i], q, strict=True):
@@ -125,6 +157,25 @@ def terms(form, twist, others, cut=12.0):
                 return None
             out.append((math.prod(complex(p[2]) for p in ps) * f.weight, f))
     return out
+
+
+def merged(ts, m, seed=9):
+    """The same sum with the pieces that are multiples of each other put together."""
+    rng = np.random.default_rng(seed)
+    x, ys = rng.normal(size=5) * 0.3 + 0.4 + 0.5j, [rng.normal(size=5) + 0.6j * rng.normal(size=5) for _ in range(m)]
+    out = []
+    for w, f in ts:
+        g = correlator([(1, f)], x, ys)
+        if np.abs(g).max() < 1e-12:
+            continue
+        for t in out:
+            r = g / t[2]
+            if np.abs(r / r[0] - 1).max() < 1e-3:
+                t[0] += w * np.round(r[0], 6)
+                break
+        else:
+            out.append([w, f, g])
+    return [(w, f) for w, f, _ in out if abs(w) > 1e-6]
 
 
 ORDERS = ("abcd", "adcb", "dbca")
@@ -207,12 +258,14 @@ def direct(ts, m, samples, seed, blocks=20, lam=1.0, chunk=20000, spin=(), turns
             q = np.flatnonzero(r < far / 2)
             t = w[q].copy()
             for k in range(1, turns):
-                t += g([z[l][q] if l != j else z[i][q] + (z[j][q] - z[i][q]) * np.exp(2j * np.pi * k / turns) for l in range(n)])
+                t += g([z[u][q] if u != j else z[i][q] + (z[j][q] - z[i][q]) * np.exp(2j * np.pi * k / turns) for u in range(n)])
             w[q] = np.where(r[q] > 1e-7, t / turns, 0)
         w = w / d
         for pts, c, r in drop:
             w[np.max([1 / np.abs(z[k]) if c == "oo" else np.abs(z[k] - c) for k in pts], 0) < r] = 0
         w = np.where(np.isfinite(w), w, 0)
+        for i, j in itertools.combinations(range(n), 2):                       # closer than this the rounding of the cancellation between pieces is all that is left; what is dropped is of order 1e-6^margin
+            w[np.abs(z[i] - z[j]) < 1e-6 * np.minimum(np.abs(z[i]), 1)] = 0
         v.append(w.mean())
         big += sorted(np.abs(w))[-10:]
     v = np.array(v) / (2 * np.pi) ** n / lam**n

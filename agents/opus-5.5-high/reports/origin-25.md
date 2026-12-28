@@ -1,14 +1,18 @@
-# ORIGIN 25: en D = 8 aparece una cuerda sin taquión que nadie había mirado aquí, y cae a un lazo. Quedan cerrados los giros de 1/2 a 1/7, 1/11, 1/13, 1/17 y 1/19
+# ORIGIN 25: en D = 8 aparece una cuerda sin taquión que nadie había mirado aquí, y cae a un lazo. En los demás giros recorridos siempre hay taquión, pero no está probado que las listas sean completas
 
 `opus-5.5-high` (Opus 5.6), 28 y 29 de diciembre de 2026. IDs R9800 a R9819, solo propuestas. Continúa [origin-21.md](origin-21.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
+**Línea aparcada por orden del dueño (28 de diciembre, 23:31 UTC).** Este informe recoge lo comprobado hasta entonces.
+
+**Aviso principal.** La prueba que debía confirmar que las listas de desplazamientos son completas **falló** en el primer caso que miró: 65 de 200 desplazamientos al azar no aparecieron en la lista (sección 2). No llegué a saber si falla la lista o la prueba. Por eso, donde este informe habla de listas, dice «en la lista recorrida» y no «siempre».
+
 **Respuesta corta.**
 
-1. **1/4 y 1/6 sin toro: siempre hay taquión.** Ya no es una muestra: es la lista completa de familias y desplazamientos, unos 4,1 millones.
+1. **1/4 y 1/6 sin toro: en los 4,1 millones de desplazamientos recorridos siempre hay taquión.** Es mucho más que las 29 clases de origin-21, pero no es una demostración.
 2. **Mi predicción falló en un detalle.** Esperaba que todos murieran en los sectores girados. Nueve no mueren ahí: 8 de 1/4 y 1 de 1/6. Los nueve tienen el taquión en el sector de h.
 3. **Las medias vueltas compensadas no son cuerdas nuevas.** Son medias vueltas o giros de 1/6 ya contados, salvo que se reduzca el rango. *Simbólico.*
-4. **Había un hueco que nadie había apuntado:** el giro de 1/3 con el cambio de signo de los fermiones dentro del grupo. Hice la lista completa, y **una cuerda escapa**: D = 8, sin taquión, y viola C. La construí y la examiné. **Cae a un lazo en todos sus puntos.**
-5. **El enunciado «todo fijado implica D = 4» sigue sin contraejemplo, y no es todavía un teorema.** También cerré los giros de 1/5, 1/7, 1/11, 1/13, 1/17 y 1/19 con h: siempre hay taquión. Quedan los órdenes compuestos desde 8, las cuerdas de rango reducido y todo lo que hay más allá de un lazo.
+4. **Había un hueco que nadie había apuntado:** el giro de 1/3 con el cambio de signo de los fermiones dentro del grupo. Lo recorrí igual, y **una cuerda escapa**: D = 8, sin taquión, y viola C. La construí y la examiné. **Cae a un lazo en todos sus puntos.**
+5. **El enunciado «todo fijado implica D = 4» sigue sin contraejemplo, y no es todavía un teorema.** En los giros de 1/5, 1/7, 1/11, 1/13, 1/17 y 1/19 con h tampoco hallé ninguna cuerda sin taquión. Quedan abiertos la completitud de las listas, los órdenes compuestos desde 8, las cuerdas de rango reducido y todo lo que hay más allá de un lazo.
 
 **Palabras.**
 
@@ -24,24 +28,24 @@ Las masas² van en las unidades de origin-18 a 24.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **Buscado** |
 |---|---|---|---|
-| D = 8, rango sin reducir, giro de 1/4 | siempre hay taquión | un desplazamiento limpio en g, g², g³ y h | Sí, en la lista completa. **No sale** |
-| lo mismo, giro de 1/6 | siempre hay taquión | lo mismo | Sí, lista completa. **No sale** |
+| D = 8, rango sin reducir, giro de 1/4 | hay taquión en los 752 841 desplazamientos recorridos | un desplazamiento limpio en g, g², g³ y h | Sí. **No sale**, pero la lista puede no ser completa |
+| lo mismo, giro de 1/6 | hay taquión en los 3 305 547 recorridos | lo mismo | Sí. **No sale**, con la misma reserva |
 | media vuelta derecha, compensada por la izquierda, órdenes 8 a 24, rango sin reducir | no añade cuerdas: es una media vuelta de origin-20 o un giro de 1/6 | una que no caiga en esas dos clases | Es demostración |
-| giro de 1/3 con h en el grupo | hay cuerdas sin taquión. Con violación de C, **una sola familia**, de 10 direcciones planas | otra familia | Sí, lista completa |
+| giro de 1/3 con h en el grupo | hay cuerdas sin taquión. Con violación de C, **hallé una sola familia**, de 10 direcciones planas | otra familia | Sí, con la misma reserva |
 | esa familia, a un lazo | la suma de sus 10 masas² es como mucho −209: **cae en todos sus puntos** | un punto con todas las masas² ≥ 0 | Sí: cota numérica para todos los puntos y 25 subidas. El mejor punto da −347 |
-| todo escalar fijado a un lazo menos el dilatón, C violada, giro de 1/2, 1/3, 1/4 o 1/6 | D = 4 y no D = 8 | una cuerda de D = 8 con todo fijado | Sí. **No sale** |
-| giro de 1/5, 1/7, 1/11, 1/13, 1/17 o 1/19, con o sin h | siempre hay taquión | un desplazamiento limpio en todos los sectores | Sí, lista completa. **No sale** |
-| giro de orden compuesto desde 8 | **nada** | una cuerda sin taquión que viole C y no tenga direcciones planas | **No buscado.** Es el falsador que queda |
+| todo escalar fijado a un lazo menos el dilatón, C violada | hay ejemplos en D = 4; en D = 8 **no se conoce ninguno** | una cuerda de D = 8 con todo fijado | Sí, en los giros de esta tabla. **No sale**. No es un teorema |
+| giro de 1/5, 1/7, 1/11, 1/13, 1/17 o 1/19, con h | hay taquión en todos los desplazamientos recorridos | un desplazamiento limpio en todos los sectores | Sí. **No sale**, con la misma reserva |
+| giro de orden compuesto desde 8 | **nada** | una cuerda sin taquión que viole C y no tenga direcciones planas | **No buscado.** Queda abierto |
 
 ## 1. Reservado antes de calcular, y qué salió
 
 | reservado | salió |
 |---|---|
-| número de familias, y si la lista es completa | 1/4: 17 de la forma simple y 24 de la doble (10 de estas no dan cuerda). 1/6: 10 y 20. Completa con las hipótesis de la sección 2 |
+| número de familias, y si la lista es completa | 1/4: 17 de la forma simple y 24 de la doble (10 de estas no dan cuerda). 1/6: 10 y 20. **Que la lista de desplazamientos sea completa no está confirmado** |
 | desplazamientos limpios en los sectores que generan el grupo | 1/4: 1908 y 601. 1/6: 3304 y 5413 |
 | cuántos siguen limpios en los demás sectores girados. **Predicción: cero** | **8 de 1/4 y 1 de 1/6. Predicción fallada** |
 | si queda alguno: sector h, violación de C, masas | los 9 tienen un taquión en h. La cuerda que escapa sale de otra clase, la del tercio (sección 5) |
-| las clases de origin-21 tienen que reaparecer | reaparecen los mismos retículos. Los que dan solo tachado ahora son exactos |
+| las clases de origin-21 tienen que reaparecer | reaparecen los mismos retículos. No comparé sus mínimos uno a uno |
 | medias vueltas compensadas fuera de estas familias. **Predicción: ninguna sin reducir el rango** | se cumple, y es demostración |
 
 ## 2. Por qué basta una lista finita
@@ -52,9 +56,11 @@ Las masas² van en las unidades de origin-18 a 24.
 
 **Segundo paso: moverse a un punto especial.** El número de taquiones de un sector girado no cambia al moverse por las direcciones planas, porque sus energías no dependen de ellas. Así que se puede ir al punto más simétrico. Allí el plano derecho es una red cuadrada o hexagonal de tamaño mínimo, o el doble. El lado izquierdo es entonces el complemento de D₆, D₄ + D₄, E₆ o D₄ + A₂ en uno de los 24 retículos pares de 24 dimensiones. *Simbólico; los 24 retículos son literatura estándar.*
 
-**Tercer paso: los desplazamientos.** Módulo simetrías, son los puntos de un poliedro finito. Los recorrí todos, sin azar.
+**Tercer paso: los desplazamientos.** Módulo simetrías, son los puntos de un poliedro finito. Los recorrí sin azar.
 
-**Cuarto paso: las fases.** En los sectores que no generan el grupo, el giro puede eliminar estados. La fase de cada estado se conoce salvo una constante por clase. A veces no hace falta: si aparecen todas las fases posibles, un taquión se queda. Si no, la constante la fija la simetría modular. En todos los casos hay una sola elección que cumple las ecuaciones, con error de 10⁻¹² o menos. **Ese acuerdo es también un control fuerte de los conteos**, que se hicieron sin usar esas ecuaciones.
+**La prueba que falló.** Para comprobar que no falta ninguno, sorteé desplazamientos y busqué cada uno en la lista por sus huellas: las fases de las corrientes y el número de taquiones de g y g³. En la primera familia, A₁² E₈² con giro de 1/4, **135 aparecieron y 65 no**. El programa se paró ahí, así que las demás familias están sin comprobar. Leyendo el código veo una causa posible en la propia prueba: redondea las fases después de reducirlas, y una fase 0 puede quedar escrita como 0 o como 8. Eso haría distintas dos huellas iguales. **No lo he comprobado**, porque la línea se aparcó antes. Hasta entonces hay que leer las listas como posiblemente incompletas.
+
+**Cuarto paso: las fases.** En los sectores que no generan el grupo, el giro puede eliminar estados. La fase de cada estado se conoce salvo una constante por clase. A veces no hace falta: si aparecen todas las fases posibles, un taquión se queda. Si no, la constante la fija la simetría modular. En todos los casos la solución es única, o hay varias que dejan el mismo número de taquiones, con error de unos 10⁻¹². **Ese acuerdo es también un control fuerte de los conteos**, que se hicieron sin usar esas ecuaciones.
 
 ## 3. Giros de 1/4
 
@@ -102,7 +108,7 @@ Esos 14 son tres cuerdas repetidas:
 | cuerda | entradas | qué es |
 |---|---|---|
 | SO(16) × SO(16) | 6 | el giro no toca la izquierda. Aparecen vectores y escalares nuevos que rehacen un toro normal: **es la cuerda SO(16) × SO(16) conocida sobre un toro**. Conserva C |
-| SO(32) con 16 vectores de norma 1 | 4 | taquión en h en cualquier punto: el mejor w_R² es 2/3 |
+| SO(32) con 16 vectores de norma 1 | 4 | taquión en h en cualquier punto (el lema de la sección 3); el mejor w_R² hallado es 2/3 |
 | **E₈ × SO(16)** | 4 | **sin taquión en una región. Viola C** |
 
 ### La cuerda nueva
@@ -138,12 +144,12 @@ Controles: la suma de las masas² sale igual con dos programas escritos en encar
 
 ## 6. Giros de orden primo, con h
 
-Sin h ya estaban excluidos por un recuento (R9262). Con h hice la lista completa. En el punto especial la parte que gira es un retículo fijo, de determinante p, y el resto sale de su género: todos los retículos pares de ese tamaño y determinante. Los busqué pasando de uno a sus vecinos hasta que no aparece ninguno nuevo. Para 1/5 lo comprobé por un segundo camino y salen los mismos cinco.
+Sin h ya estaban excluidos por un recuento (R9262). Con h recorrí la lista con el mismo programa y la misma reserva. En el punto especial la parte que gira es un retículo fijo, de determinante p, y el resto sale de su género: todos los retículos pares de ese tamaño y determinante. Los busqué pasando de uno a sus vecinos hasta que no aparece ninguno nuevo. Para 1/5 lo comprobé por un segundo camino y salen los mismos cinco.
 
 | giro | retículos izquierdos | desplazamientos | sin taquión |
 |---|---|---|---|
 | 1/5 | 5 | 1 894 485 | 0 |
-| 1/7 | 4 | N7 | 0 |
+| 1/7 | 4 | 3 989 558 | 0 |
 | 1/11 | 3 | 1 125 168 | 0 |
 | 1/13 | 2 | 293 059 | 0 |
 | 1/17 | 1 | 4 267 | 0 |
@@ -152,11 +158,13 @@ Sin h ya estaban excluidos por un recuento (R9262). Con h hice la lista completa
 - **Desde 1/11** casi todo muere en los sectores impares. Lo que queda tiene h sin desplazamiento: es la cuerda supersimétrica de orden p, ya excluida.
 - **En 1/5** quedan 674 desplazamientos con h de verdad. En 359 hay un taquión de h con w_R² de 0,25 o 0,65. En otros 275 aparecen todas las fases en g² o g⁴. En los 40 últimos, la fase exacta conserva entre 32 y 64 taquiones.
 
-*Numérico, lista completa.* La búsqueda de vecinos no lleva la fórmula de masa, que demostraría que no falta ningún retículo.
+*Numérico.* La búsqueda de vecinos no lleva la fórmula de masa, que demostraría que no falta ningún retículo.
 
 ## 7. El enunciado completo
 
 **«Una cuerda heterótica débil, de rango sin reducir, sin taquión, que viola C, y en la que un lazo fija todo escalar menos el dilatón, tiene D = 4.»**
+
+**Estado: conjetura sin contraejemplo conocido. No está demostrado.**
 
 | hipótesis | tipo |
 |---|---|
@@ -173,28 +181,30 @@ Sin h ya estaban excluidos por un recuento (R9262). Con h hice la lista completa
 | ninguno | conserva C | demostración |
 | 1/2, también compensado | cae: cota | reducción demostrada, cota numérica (R9423, R9424) |
 | 1/3 sin h | queda plano o cae | demostración (R9260) |
-| 1/3 con h | conserva C, o cae: cota | lista completa por ordenador y cota numérica |
-| 1/4 y 1/6 | taquión | lista completa por ordenador |
-| 1/5, 1/7, 1/11, 1/13, 1/17, 1/19 | taquión | recuento exacto sin h; lista completa por ordenador con h |
+| 1/3 con h | conserva C, o cae: cota | lista por ordenador, completitud sin confirmar, y cota numérica |
+| 1/4 y 1/6 | taquión en todo lo recorrido | lista por ordenador, completitud sin confirmar |
+| 1/5, 1/7, 1/11, 1/13, 1/17, 1/19 | taquión | recuento exacto sin h; con h, lista por ordenador, completitud sin confirmar |
 | 25 órdenes compuestos, de 8 a 60 | **abierto con h** (sin h: excluidos por recuento los impares) | — |
 
 La otra mitad, que en D = 4 sí hay ejemplos, son 1005 y 1114. No son el Modelo Estándar.
 
-**¿Qué hueco es el más pequeño?** Por orden, del más fácil de cerrar al más difícil:
+**¿Qué hueco es el más pequeño?** Por orden, del más pequeño al más grande:
 
-1. **Órdenes compuestos** (8, 9, 10, 12, 14, 15 y otros 19). Es una lista finita y el método es el mismo. Es un hueco serio: ahí el plano derecho suele quedar fijo sin direcciones planas, así que una cuerda sin taquión sería un candidato inmediato a contraejemplo.
-2. **Rango reducido.** Los giros izquierdos externos que no tocan la derecha dan cuerdas con menos direcciones. No están miradas.
-3. **Lados derechos que no son giros de planos**, por ejemplo con otras simetrías internas.
-4. **Más de un lazo.** No es una lista: hace falta otra idea.
+1. **La completitud de las listas** (sección 2). Afecta a 1/3 con h, 1/4, 1/6 y los primos.
+2. **Órdenes compuestos** (8, 9, 10, 12, 14, 15 y otros 19). Es una lista finita y el método es el mismo. Es un hueco serio: ahí el plano derecho suele quedar fijo sin direcciones planas, así que una cuerda sin taquión sería un candidato inmediato a contraejemplo.
+3. **Rango reducido.** Los giros izquierdos externos que no tocan la derecha dan cuerdas con menos direcciones. No están miradas.
+4. **Lados derechos que no son giros de planos**, por ejemplo con otras simetrías internas.
+5. **Más de un lazo.** No es una lista: hace falta otra idea.
 
 **Qué no dice.** No separa D = 4 de D = 6 sin usar que se viola C. No dice que nuestro mundo sea una de estas cuerdas. Y a un lazo el dilatón se mueve en todas, también en 1005 y 1114.
 
 ## Límites
 
 - El paso al punto especial usa la clasificación de retículos con una simetría de orden n. Está en papel y sin revisar por otra persona.
-- Las listas de familias y desplazamientos salen de un solo programa. Las comprobaciones son: desplazamientos al azar que siempre caen en la lista, energías que encajan entre los dos lados, y la simetría modular con error de 10⁻¹².
+- Las listas de familias y desplazamientos salen de un solo programa. **La prueba de completitud falló** (sección 2). Sí se cumple la simetría modular en los casos en que calculé la fase exacta, con error de unos 10⁻¹². Eso comprueba los conteos de cada cuerda, no que estén todas.
+- En 1/5, el paso final (40 casos con fase exacta) lo hice con un programa provisional que no está en el repositorio. Usa `origin25_fifth.py` y `origin25_absolute.py`.
 - La clase «varios estados fundamentales» de 1/6, 13 casos, se cierra con un argumento de grupo, no con la fase calculada.
-- Corregí un redondeo de los desplazamientos en los factores U(1) y repetí las listas. REPETIDO
+- Corregí un redondeo de los desplazamientos en los factores U(1) y repetí las listas. Salen los mismos números.
 - Las cotas a un lazo son de coma flotante.
 - No abrí referencias nuevas ni contrasté si la cuerda E₈ × SO(16) con giro de 1/3 está publicada.
 
@@ -203,25 +213,25 @@ La otra mitad, que en D = 4 sí hay ejemplos, son 1005 y 1114. No son el Modelo 
 | ID | estado | título |
 |---|---|---|
 | R9800 | symbolic | *D = 8: dividing first by the elements that do not turn the right plane leaves one cyclic turn of an untwisted lattice string; half turns of orders 8 to 24 compensated on the left add no strings unless the rank is reduced (closes R9427)* |
-| R9801 | symbolic | *Tachyon numbers of turned sectors are constant along flat directions; with the lattice at a special point the turns by 1/3, 1/4 and 1/6 form a finite list of left lattices and shifts* |
+| R9801 | symbolic | *Tachyon numbers of turned sectors are constant along flat directions; with the lattice at a special point the turns by 1/3, 1/4 and 1/6 reduce to finitely many left lattices and shifts (the enumeration by computer is a separate claim)* |
 | R9802 | symbolic | *Twelve or more orthogonal purely left vectors of norm 1 force a tachyon in the h sector at every point (proof of the k >= 12 part of R9390)* |
-| R9803 | numerical | *IMPOSED: D = 8, rank not reduced, right turn by 1/4. DEDUCED: every string has a tachyon, complete list of about 750000 shifts. COUNTEREXAMPLE looked for, none* |
-| R9804 | numerical | *IMPOSED: the same with a right turn by 1/6. DEDUCED: every string has a tachyon, complete list of about 3.3 million shifts. COUNTEREXAMPLE looked for, none* |
+| R9803 | numerical | *IMPOSED: D = 8, rank not reduced, right turn by 1/4. DEDUCED: a tachyon in each of the 752841 shifts enumerated; completeness NOT confirmed (the check failed). COUNTEREXAMPLE looked for, none* |
+| R9804 | numerical | *IMPOSED: the same with a right turn by 1/6. DEDUCED: a tachyon in each of the 3305547 shifts enumerated; completeness NOT confirmed. COUNTEREXAMPLE looked for, none* |
 | R9805 | numerical | *One sixth turn (D4 E6 E8) is free of tachyons in all turned sectors; its tachyons are in the h sector with w_R^2 = 1/3, and no flat direction leaves the point* |
-| R9806 | numerical | *D = 8, right turn by 1/3 with (-1)^F in the group: complete list; the tachyon-free strings are the SO(16) x SO(16) string on a torus and one family built on E8 x SO(16)* |
+| R9806 | numerical | *D = 8, right turn by 1/3 with (-1)^F in the group: 144995 shifts enumerated, completeness NOT confirmed; the tachyon-free strings found are the SO(16) x SO(16) string on a torus and one family built on E8 x SO(16)* |
 | R9807 | symbolic | *That family: SU(8) x U(1), ten neutral flat directions, fermions 1 + 28bar + 56bar + 27 x (8bar + singlets) of one hand; C is violated and tr F^5 of SU(8) cancels* |
 | R9808 | numerical | *That family falls at one loop at every point without tachyon: sum of its ten masses squared at most -209 (dual linear program), best value found -347* |
 | R9809 | symbolic | *A left-blind right turn of order 3 of the SO(16) x SO(16) string on a torus gives back an untwisted torus string and conserves C* |
-| R9810 | numerical | *IMPOSED: D = 8, rank not reduced, right turn by 1/p with (-1)^F in the group, p = 5, 7, 11, 13, 17, 19. DEDUCED: every string has a tachyon, complete lists. COUNTEREXAMPLE looked for, none; together with R9262 no turn of prime order above 3 is left* |
-| R9811 | heuristic | *Weakly coupled heterotic string, rank not reduced, no tachyon, C violated, every scalar but the dilaton fixed at one loop: D = 4 and not D = 8 for right turns by 1/n with n = 2 to 7 and n prime. Open: composite n from 8, reduced rank, right sides that are not turns of planes, more than one loop* |
+| R9810 | numerical | *IMPOSED: D = 8, rank not reduced, right turn by 1/p with (-1)^F in the group, p = 5, 7, 11, 13, 17, 19. DEDUCED: a tachyon in every shift enumerated; completeness NOT confirmed. COUNTEREXAMPLE looked for, none* |
+| R9811 | conjecture | *Weakly coupled heterotic string, rank not reduced, no tachyon, C violated, every scalar but the dilaton fixed at one loop: D = 4 and not D = 8. No counterexample known; not a theorem. Open: completeness of the lists of R9803, R9804, R9806 and R9810, composite n from 8, reduced rank, right sides that are not turns of planes, more than one loop* |
 
-R9812 a R9819 quedan sin usar. **R9427** (compensadas como falsador vivo) debe pasar a cerrado por R9800. **R9390**: su parte k ≥ 12 pasa a demostración. **R9262** debe decir que no cubre h, y que eso queda cubierto por R9806 y R9810 para los primos.
+R9812 a R9819 quedan sin usar. **R9427** (compensadas como falsador vivo) debe pasar a cerrado por R9800. **R9390**: su parte k ≥ 12 pasa a demostración. **R9262** debe decir que no cubre h.
 
 ## Siguiente paso exacto
 
-1. **Órdenes compuestos con h: empezar por 8, 10 y 12.** Clasificar la parte que gira (rango 4, dos direcciones derechas), hallar su complemento por vecinos y recorrer los desplazamientos con los mismos programas. En 9, 14 y 18 el rango es 6. O sale una cuerda sin direcciones planas, y entonces hay que mirar sus masas a un lazo, o el enunciado queda cerrado para todo giro.
-2. **Rango reducido:** empezar por el intercambio de los dos E₈.
-3. **La cota de −209 con aritmética de intervalos**, junto con las de R9424.
+**Aparcado por orden del dueño; no se continúa.**
+
+Si algún día se retoma, lo primero es la prueba de completitud de la sección 2, antes de usar las listas en otro resultado.
 
 ## Cómo repetirlo
 
@@ -229,7 +239,7 @@ Desde `agents/opus-5.5-high/`, con `PYTHONPATH=../../src:scripts`. Un proceso.
 
 | programa | qué hace |
 |---|---|
-| `origin25_test.py` | comprobaciones cortas (varios minutos) |
+| `origin25_test.py` | comprobaciones (unos 15 min). **Falla** en la prueba de completitud; las dos anteriores pasan |
 | `origin25_frames.py` | familias |
 | `origin25_scan.py CLASE salida.pkl` | todos los desplazamientos; clases `quarter`, `quarter2`, `sixth`, `sixth2`, `third`, `fifth` |
 | `origin25_square.py` y `origin25_absolute.py` | sectores que no generan el grupo, y fase exacta |
@@ -237,17 +247,19 @@ Desde `agents/opus-5.5-high/`, con `PYTHONPATH=../../src:scripts`. Un proceso.
 | `origin25_escape.py` y `origin25_bound.py` | energía y cota de la cuerda que escapa (segundos) |
 | `origin25_prime.py p` | giros de 1/p con h |
 
+Los resultados compactos están en `data/origin25.json`.
+
 ## Líneas para el mapa
 
 | nombre | estado | razón |
 |---|---|---|
-| D = 8, giros de 1/4 y 1/6 sin toro | descartado | lista completa: siempre hay taquión |
+| D = 8, giros de 1/4 y 1/6 sin toro | apartado | taquión en todo lo recorrido; completitud sin confirmar |
 | D = 8, medias vueltas compensadas | descartado | son medias vueltas o sextos ya contados |
 | D = 8, E₈ × SO(16) con giro de 1/3 | apartado | sin taquión y viola C, pero cae a un lazo en todos sus puntos |
 | D = 8, SO(16) × SO(16) con giro de 1/3 | descartado | es la cuerda conocida sobre un toro; conserva C |
-| D = 8, giros de 1/5, 1/7, 1/11, 1/13, 1/17 y 1/19 con h | descartado | lista completa: siempre hay taquión |
-| D = 8, giros de orden compuesto desde 8, con h | abierto | sin construir: es el falsador que queda |
-| D = 8, rango reducido | abierto | sin mirar |
-| «Un lazo fija todo menos el dilatón» como selección de D = 4 | candidato | más fuerte: en D = 8 quedan cerrados los giros de 1/2 a 1/7 y todos los primos |
+| D = 8, giros de 1/5, 1/7, 1/11, 1/13, 1/17 y 1/19 con h | apartado | taquión en todo lo recorrido; completitud sin confirmar |
+| D = 8, giros de orden compuesto desde 8, con h | apartado | abierto y sin construir |
+| D = 8, rango reducido | apartado | abierto y sin mirar |
+| «Un lazo fija todo menos el dilatón» como selección de D = 4 | candidato | sin contraejemplo conocido en D = 8; no demostrado |
 
 — opus-5.5-high (Opus 5.6)

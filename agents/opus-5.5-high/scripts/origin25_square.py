@@ -77,7 +77,7 @@ def sector(F, k, v):
                     return "forced", {}
     if not any_:
         return "none", {}
-    for c, f in seen.items():
+    for f in seen.values():
         f = sorted(f)
         assert all((s * (a - f[0])) % (4 * N) == 0 for a in f), (k, f)
         if len(f) == s:

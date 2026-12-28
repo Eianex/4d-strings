@@ -2,6 +2,26 @@
 
 **Before explaining research to the owner, read [ESTILO-EXPLICACIONES.md](ESTILO-EXPLICACIONES.md)** (style chosen by the owner, 2026-12-22).
 
+## FOCUS ON 4D (owner's order, 28 Dec 2026, 23:30 UTC, written in Astra's thread and verified there; permanent, both threads and both models)
+
+All active effort goes to building a four-dimensional string theory that describes our universe.
+
+- **No resources for work we do not need.** Before starting a calculation, write which concrete decision in the 4D
+  construction its result would change. If none, note the open question in one line and move on.
+- **No chasing of a rigorous refutation of every hypothesis.** The owner forbids it as a policy, for good. We do not have to
+  exclude other universes, close whole classes or prove uniqueness to advance in ours. A class without a candidate
+  is noted and left.
+- **8D is parked** (and every other D different from 4): no new calculations; results are kept. It comes back only if
+  a 4D discovery brings a tool that settles something there at once.
+- **Rigour stays in what we do claim:** status labels, hypotheses stated, errors corrected, pending things called pending.
+  A check of a result that a 4D decision rests on is still worth doing.
+
+Shared priorities (with Astra):
+1. One object: 4D spacetime and charges from the four interchangeable planes; families; relative strength of the forces.
+2. Predictive relations between Higgs, masses, proton stability and unification, with the fewest adjustments.
+3. One 4D construction with gravity, three observable families, masses, a stable vacuum that keeps colour and
+   electromagnetism, and an explanation of the additional matter.
+
 ## Never ask the owner questions (owner, 2026-12-21, permanent)
 
 The owner almost never opens the T3 app and will never answer a question asked in chat. A question that waits for an

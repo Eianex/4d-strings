@@ -10,6 +10,14 @@ theory as our spacetime, following the owner's directions there, and keep `PROGR
 `DIVULGACION.md` at your branch root up to date (see below). The motivation is the
 D = 4 intuition in [docs/origin/conversacion-original.md](docs/origin/conversacion-original.md).
 
+## Focus on 4D (owner, 2026-12-28, permanent, all models)
+
+All active effort goes to building a four-dimensional string theory that describes our universe. Before starting a
+calculation, name the decision in the 4D construction that its result would change; if there is none, note the open
+question and move on. Do not spend resources on excluding other universes, on other numbers of dimensions (8D is parked,
+its results are kept) or on a rigorous refutation of every hypothesis. What is claimed keeps its status label, and errors
+are corrected.
+
 ## How to read previous work
 
 Treat research plans in journals as proposals from their date. Check what

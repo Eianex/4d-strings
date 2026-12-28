@@ -695,3 +695,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 9f50113f sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 en borrador incluye cuatro familias en D4 con otra simetría. No inferir el número de familias a partir de la estabilidad.
 - R2424. Error relativo del cociente al invertir y truncamiento de capas en imágenes desplazadas. Control en 7,25 dentro de 0,01. Cuatro tests dirigidos, Ruff limpio y 3007 resultados sin errores. La precisión ampliada cubre solo la inversión.
 - Siguiente paso: expandir las tres imágenes horizontales juntas antes del corte de capas, aislar el término creciente y comprobar si se cancela exactamente por la suma de fases. Mantener el rechazo de la malla de orden 8 a altura 8.
+
+## 28 dic — decimotercera sesión, proyección de las imágenes (#130)
+
+- Dev 0eb1d6b4 incorporado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 sigue fuera de la integración revisada.
+- R2425–26. Dos cancelaciones locales exactas bajo el núcleo compartido. Cuatro comprobaciones de exponentes y fases con fracciones y un control numérico separado. No se pasa el límite bajo la integral.
+- Siguiente paso: en las imágenes laterales estudiar primero el lado que se aproxima a la franja central. Expandir en dos variables, W y q^(1/3)/W, y clasificar los monomios polares bajo la rotación opuesta de ambas. Después tratar el otro extremo y los denominadores singulares.

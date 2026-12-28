@@ -282,6 +282,12 @@ def factors(R):
     for S in components(R) if len(R) else []:
         m, r = np.abs(np.linalg.lstsq(S.T, R.T, rcond=None)[0].T @ S - R).max(1) < 1e-6, len(S)
         m = int(m.sum())
+        if m == r * (r + 1):                                           # along the chain
+            C = np.abs(np.round(S @ S.T)).astype(int) - 2 * np.eye(r, dtype=int)
+            o = [int(np.argmin(C.sum(1)))]
+            while len(o) < r:
+                o.append(next(int(j) for j in np.flatnonzero(C[o[-1]]) if int(j) not in o))
+            S = S[o]
         out.append((f"A{r}" if m == r * (r + 1) else f"E{r}" if (r, m) in ((6, 72), (7, 126), (8, 240)) else f"D{r}", S))
     return sorted(out, key=lambda x: (x[0][0], -len(x[1])))
 

@@ -166,7 +166,7 @@ def check(co, t=.13 + 1.07j):
 
 
 def integral(f, power=3, top=4.):
-    """int_F d^2 tau y^-power f(tau), f(-conj tau) = conj f; massless tail ~ y;  returns (value, coefficient of the tail, y^2 part)."""
+    """int_F d^2 tau y^-power f(tau), f(-conj tau) = conj f; massless tail ~ y;  returns (value, coefficient of the tail, residual of the fit of the tail: a y^2 term would be a massless pole)."""
     g, w = leggauss(20)
     tot = 0
     for u, wu in zip((g + 1) / 4, w / 4, strict=True):
@@ -180,10 +180,86 @@ def integral(f, power=3, top=4.):
         for x, wb in zip(g[::1], w, strict=True):
             y = r0 + (r1 - r0) * (x + 1) / 2
             tot = tot + wb * (r1 - r0) / 2 * line(y) / y**power
-    p, q = line(top), line(top - .4)
-    A2 = (p / top - q / (top - .4)) / .4                               # f = A y + A2 y^2
-    A = p / top - A2 * top
-    return tot + A / top, A, A2
+    # level matched part above y = 2.4:  A y + sum over E = 1/4, 1/2, 3/4 of (c1 y + c2 y^2) exp(-4 pi E y);  fitted, then integrated above top
+    ys = np.linspace(2.4, top, 12)
+    C = np.array([np.r_[y, y * y * 1e-6, *[[y * np.exp(-PI * k * (y - 2.4)), y * y * np.exp(-PI * k * (y - 2.4))] for k in (1, 2, 3)]] for y in ys]) / ys[:, None]
+    v = np.array([line(y) for y in ys]) / ys[:, None]
+    k = np.linalg.lstsq(C[:, [0, 2, 3, 4, 5, 6, 7]], v, rcond=None)[0]
+    A, tail = k[0], k[0] / top
+    f0, w0 = leggauss(40)
+    z = top + 3 * (f0 + 1)
+    for i in (1, 2, 3):
+        for p in (0, 1):
+            tail = tail + 3 * (w0 * z**(1 + p - power) * np.exp(-PI * i * (z - 2.4))).sum() * k[2 * i - 1 + p]
+    res = np.abs(C[:, [0, 2, 3, 4, 5, 6, 7]] @ k - v).max()
+    return tot + tail, A, res
+
+
+def poly_k(k, t, deg=5):
+    """The six images of K_43 = theta4^2 sum k_m theta3^(4 m) theta4^(4 (deg - m)), each times conj(theta_A^6 theta_B^4)."""
+    (t2, t3, t4), _, _ = thetas(t)
+    th = (t2, t3, t4)
+    out = 0
+    for i, j, s, sa, sb in ((2, 1, 1, 1, 1), (1, 2, -1, 1, 1), (0, 1, 1, 1, 1), (0, 2, 1, -1, 1), (1, 0, -1, 1, 1), (2, 0, -1, 1, -1)):
+        A, B = th[i], th[j]
+        out += s * sum(c * A**(2 + 4 * (deg - m)) * B**(4 * m) * sa**(deg - m) * sb**m for m, c in enumerate(k)) * np.conj(A**6 * B**4)
+    return out
+
+
+def vacuum(M, m=None):
+    """(V in M_s^4, massless N_b - N_f read from the partition function, covariance): the three splittings of the 20 fermions 12 + 8 and the four equal spin structures."""
+    m = m or Mass(M)
+    a, _, kE, _ = m.fit("E", m.vec[0] * 0)[0]
+    kO = m.fit("O", m.vec[0] * 0)[0][2]
+    L, v = M.left, M.sh[0][0]
+    tw = []
+    for s in (0, 1):                                                   # bosons with (y, w) in a spinor class
+        for c in (2, 3):
+            W = L.near(L.rep[c] + 2 * s * v, 2.5)
+            u = dual_classes(6)[c] + s * np.r_[1, 1, 1, 0, 0, 0]
+            r = np.r_[1., 0, 0, 0] + s * np.r_[0., 1, 1, 1]
+            ph = W @ (2 * v) - u[:3].sum() - r[1:].sum() - s * (4 * v @ v - 6) / 2
+            tw += list(W[np.abs(ph - np.round(ph)) < 1e-6])
+    kP = fit_k(m.vec, m.pc * 1., np.array(tw))
+
+    def Z(t):
+        th, eta, _ = thetas(t)
+        o = 0
+        for i, o1, o2, s, sg in ((1, 0, 2, 1, 1), (2, 0, 1, -1, -1), (0, 1, 2, -1, -1)):
+            X = (th[o1] * th[o2])**4 / 16 * s
+            o += sg * sum(c * th[i]**(22 - 8 * j) * X**j for j, c in enumerate(a)) * np.conj(th[i]**10)
+        o += sum(poly_k(k, t) for k in (kP, kE, kO))
+        return o / 2 / (eta**24 * np.conj(eta)**12)
+    t = .13 + 1.07j
+    cov = abs(Z(t) / t.imag - Z(-1 / t) / (-1 / t).imag) + abs(Z(t) - Z(t + 1))
+    g, w = leggauss(20)
+    val = 0
+    for u, wu in zip((g + 1) / 4, w / 4, strict=True):
+        lo = np.sqrt(1 - u * u)
+        for x, wb in zip(g, w, strict=True):
+            y = lo + (1 - lo) * (x + 1) / 2
+            val += 2 * wu * wb * (1 - lo) / 2 * Z(complex(u, y)).real / y**3
+    line = lambda y: np.mean([Z(complex(u, y)).real for u in (np.arange(24) + .5) / 48])   # noqa: E731
+    top = 3.8
+    for r0, r1 in ((1, 1.7), (1.7, 2.7), (2.7, top)):
+        for x, wb in zip(g, w, strict=True):
+            y = r0 + (r1 - r0) * (x + 1) / 2
+            val += wb * (r1 - r0) / 2 * line(y) / y**3
+    n0 = line(top)
+    return -.5 * (val + n0 / (2 * top**2)) / (2 * PI)**4, n0, cov
+
+
+def fit_k(vec, ww, tq):
+    """k_m of K_43 from sum of ww over vec (norms 0 .. 3) and the vectors tq of norm 1/2, 3/2, 5/2."""
+    t2, t3, t4 = poly(2), poly(3), poly(4)
+    r1 = np.array([conv(t4(22 - 4 * m), t3(4 * m)) for m in range(6)]).T[:4]
+    r2 = np.array([2.**(22 - 4 * m) * np.r_[np.zeros(5 - m), conv(t2(22 - 4 * m), t3(4 * m))][:8] for m in range(6)]).T[:3]
+    y = np.r_[series(vec, ww, [0, 1, 2, 3]), series(tq, np.ones(len(tq)), [.5, 1.5, 2.5])]
+    C = np.r_[r1, r2]
+    sc = np.abs(C).max(0)
+    k = np.linalg.lstsq(C / sc, y, rcond=None)[0] / sc
+    assert np.abs(C @ k - y).max() < 1e-6, C @ k - y
+    return k
 
 
 def orbits(roots, W):
@@ -206,7 +282,7 @@ def orbits(roots, W):
 
 
 def scalars(M, m=None):
-    """One row per multiplet: type, dimension, m^2 (units MASS), massless tail, y^2 part, residual of the fits, covariance."""
+    """One row per multiplet: type, dimension, m^2 (units MASS), massless tail, residual of the tail, residual of the fits, covariance."""
     m = m or Mass(M)
     n = (m.vec**2).sum(1)
     a, c = np.array([x[0] for x in m.W]), np.array([x[1] for x in m.W])
@@ -220,6 +296,6 @@ def scalars(M, m=None):
         k = tuple(np.round(np.concatenate(co), 6))
         if k not in seen:
             v, A, A2 = integral(lambda t, co=co: integrand(t, co))
-            seen[k] = (-.5 * v.sum() * MASS, (-.5 * v * MASS).round(3).tolist(), float(A.sum()), float(A2.sum()), res, check(co))
+            seen[k] = (-.5 * v.sum() * MASS, (-.5 * v * MASS).round(3).tolist(), float(A.sum()), float(A2), res, check(co))
         out.append((typ, len(o), *seen[k]))
     return out

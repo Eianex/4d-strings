@@ -79,8 +79,19 @@ class Data:
                     self.known[t, int(k[0])] = r["r"]
         k = np.abs(self.q).max(1) > 1e-12
         self.q, self.d0 = self.q[k], self.d0[k]
+        keep = []                                                              # independent charges
+        for i in range(len(self.q)):
+            if np.linalg.matrix_rank(self.q[[*keep, i]], 1e-9) > len(keep):
+                keep.append(i)
+        assert np.linalg.matrix_rank(np.c_[self.q, self.d0], 1e-9) == len(keep)
+        self.q, self.d0 = self.q[keep], self.d0[keep]
+        self.scale = 1 / 3e-3                                                  # a residue of 0.003 (string units) counts as one unit
         self.pairs = [np.argwhere(np.abs(np.triu(g)) > 1e-9) for g in self.g]
         self.pairs = [a for a in self.pairs if len(a)]
+
+    def dterm(self, l):
+        """Violation of D = 0 at the point itself."""
+        return float(3 * np.maximum(np.abs(self.q @ np.exp(2 * np.asarray(l)) - self.d0) * self.scale - 0.1, 0).sum())
 
     def add(self, tag, e):
         self.e[tag] = np.vstack([self.e[tag], e])
@@ -526,8 +537,9 @@ class Program:
                     p.le([(x, 1.0)], TINY, "F", 0.5)
                     out["F: worst gap"][t[1]] = 0.0
                     continue
-                keep = np.flatnonzero(v + r >= np.sort(v - r)[-2] - self.slack - 3) if self.free else []
+                keep = np.flatnonzero(v + r >= np.sort(v - r)[-2] - self.slack - 3) if self.free is True or self.free and t[1] in self.free else []
                 if len(keep) > 2:                                              # which two products lead is left to whole numbers
+                    keep = keep[np.argsort(-v[keep])][:14]
                     h, zs = p.new(lo=0.0, cost=0.5), []
                     p.soft.setdefault("F", []).append(h)
                     for i in keep:
@@ -543,10 +555,9 @@ class Program:
         if "D" in on:
             v2 = np.exp(2 * self.l)
             self.dres = d.q @ v2 - d.d0
-            self.scale = 1 / 3e-3                                               # a residue of 0.003 (string units) counts as one unit
             for a, r in zip(d.q, self.dres, strict=True):
                 k = np.flatnonzero(np.abs(a) > 1e-12)
-                e = {int(i): float(2 * a[i] * v2[i] * self.scale) for i in k}, float((r - 2 * a @ (v2 * self.l)) * self.scale)
+                e = {int(i): float(2 * a[i] * v2[i] * d.scale) for i in k}, float((r - 2 * a @ (v2 * self.l)) * d.scale)
                 self.between(e, -0.1, 0.1, "D", 3.0)
             for a in d.pairs:
                 v = np.array([self.l[i] + self.l[j] for i, j in a])
@@ -554,8 +565,10 @@ class Program:
                 x = p.new()
                 for i, j in a:
                     p.le([(int(i), 1.0), (int(j), 1.0), (x, -1.0)], 0.0)
-                for k in o[:2]:
-                    p.le([(x, 1.0), (int(a[k][0]), -1.0), (int(a[k][1]), -1.0)], self.slack, "D", 0.5)
+                if v[o[0]] < TINY + 3:
+                    p.le([(x, 1.0)], TINY, "hidden D", 0.5)
+                for k in () if v[o[0]] < TINY + 3 else o[:2]:
+                    p.le([(x, 1.0), (int(a[k][0]), -1.0), (int(a[k][1]), -1.0)], self.slack, "hidden D", 0.5)
                 out["hidden D: gap"] = float(v[o[0]] - v[o[1]])
         if "order" in on:
             for e in d.dress:
@@ -730,31 +743,59 @@ class Program:
         return s.fun, s.x[: self.d.n], v, float(1e8 * np.exp(s.x[self.ms]))
 
 
-def descend(d, l, names, steps=40, radius=1.0, say=False, **kw):
-    """Programmes one after another from L: (violation, l, per demand, m_S, last evaluation)."""
-    best, stall = None, 0
+def restore(d, l, roof):
+    """Newton steps on D = 0 (smallest change of the logarithms, no vev above the roof)."""
+    l, top = l.copy(), np.log(roof)
+    for _ in range(12):
+        v2 = np.exp(2 * l)
+        res = d.q @ v2 - d.d0
+        if np.abs(res).max() < 1e-7:
+            break
+        free = np.ones(d.n, bool)
+        for _ in range(4):
+            s = np.zeros(d.n)
+            s[free] = np.linalg.lstsq(2 * d.q[:, free] * v2[free], -res, rcond=1e-10)[0]
+            out = free & (l + s > top + 1e-9)
+            if not out.any():
+                break
+            free &= ~out
+        l = np.minimum(l + np.clip(s, -1, 1), top)
+    return l
+
+
+def value(d, l, names, **kw):
+    """(violation at the point itself, l, per demand, m_S)"""
+    kw = {k: v for k, v in kw.items() if k not in ("free", "force")}
+    r = Program(d, l, names, 1e-3, **kw).solve()
+    if r is None:
+        return None
+    dd = d.dterm(l) if "D" in names else 0.0
+    return r[0] - r[2].get("D", 0.0) + dd, np.asarray(l), {**r[2], "D": dd}, r[3]
+
+
+def descend(d, l, names, steps=40, radius=1.0, say=False, cut=None, **kw):
+    """Programmes one after another from L; after each step D = 0 is restored and the violation is measured at the point itself: (violation, l, per demand, m_S)."""
+    roof = kw.get("roof", ROOF)
+    fix = (lambda x: restore(d, x, roof)) if "D" in names else (lambda x: x)
+    best, stall = value(d, fix(np.minimum(np.asarray(l, float), np.log(roof))), names, **kw), 0
+    if best is None:
+        return None
     for it in range(steps):
-        pr = Program(d, l, names, radius, **kw)
-        r = pr.solve()
-        if r is None:
-            radius /= 2
-            if radius < 0.02:
+        r = Program(d, best[1], names, radius, **kw).solve()
+        if cut is not None and it >= 3 and best[0] - (it + 1) ** -1.0 * 8 > cut or r is not None and r[0] > best[0] - 0.02:      # hopeless, or nothing left to win
+            break
+        q = None if r is None else value(d, fix(r[1]), names, **kw)
+        if say and q is not None:
+            print(it, round(r[0], 3), "->", round(q[0], 3), {k: round(v, 2) for k, v in q[2].items() if v > 1e-3}, f"m_S {q[3]:.1e} r {radius:.2f}", flush=True)
+        if q is None or q[0] > best[0] - 1e-6:                                  # the step was too long
+            radius /= 3
+            if radius < 0.02 or r is not None and r[0] > best[0] - 1e-3:
                 break
             continue
-        if best is None or r[0] < best[0] - 0.02:
-            stall = 0
-        else:
-            stall += 1
-            radius = max(radius / 2, 0.05)
-        if best is None or r[0] < best[0]:
-            best = r
-        l = r[1]
-        if say:
-            print(it, round(r[0], 3), {k: round(v, 2) for k, v in r[2].items() if v > 1e-3}, f"m_S {r[3]:.1e} r {radius}", flush=True)
-        if r[0] < 1e-6 and radius <= 0.5 or stall >= 4:
+        stall = stall + 1 if q[0] > best[0] - 0.01 else 0
+        best, radius = q, min(radius * 1.5, 3.0)
+        if best[0] < 1e-6 or stall >= 3:
             break
-        if r[0] < 1e-6:
-            radius /= 2
     return best
 
 

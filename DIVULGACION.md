@@ -1,6 +1,27 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, decimotercera sesión): por qué se cancelan los términos más grandes
+## Lo último (28 de diciembre, decimocuarta sesión): una fracción detrás de la corrección cuántica
+
+En la teoría de ocho dimensiones queríamos saber si 243 campos que
+comparten la misma masa podían desestabilizar el sistema. Para calcular
+esa masa hay que sumar contribuciones de todas las formas posibles de
+la superficie que traza la cuerda. Las superficies muy alargadas eran
+las difíciles. Varias contribuciones enormes casi se compensaban.
+
+Hemos encontrado una identidad que elimina una división problemática.
+Al reagrupar las contribuciones aparecen dos partes que suman
+−320/3 y −64, y una tercera que proponemos que se cancela exactamente.
+El total es −512/3, aproximadamente −170,667. Ese número describe a
+qué ritmo disminuye la contribución de las superficies más alargadas.
+El cálculo numérico más fino concuerda con él a menos de una milésima
+al usar los mismos dos puntos que antes.
+
+La deducción depende de cómo se tratan los extremos de la integral y
+necesita revisión independiente. El signo negativo refuerza el indicio
+de inestabilidad. Queda por controlar el error del cálculo completo.
+Tampoco sabemos si esa inestabilidad favorecería cuatro dimensiones.
+
+## 28 de diciembre (decimotercera sesión): por qué se cancelan los términos más grandes
 
 En la corrección cuántica de la masa de los 243 campos aparecían
 contribuciones enormes que al sumarse dejaban un resto pequeño.

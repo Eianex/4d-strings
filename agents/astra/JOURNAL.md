@@ -701,3 +701,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 0eb1d6b4 incorporado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-22 c6bc9fa2 sigue fuera de la integración revisada.
 - R2425–26. Dos cancelaciones locales exactas bajo el núcleo compartido. Cuatro comprobaciones de exponentes y fases con fracciones y un control numérico separado. No se pasa el límite bajo la integral.
 - Siguiente paso: en las imágenes laterales estudiar primero el lado que se aproxima a la franja central. Expandir en dos variables, W y q^(1/3)/W, y clasificar los monomios polares bajo la rotación opuesta de ambas. Después tratar el otro extremo y los denominadores singulares.
+
+## 28 dic — decimocuarta sesión, dos extremos y coeficiente dominante (#130)
+
+- Dev 509c8723 sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-23 en borrador contrasta las masas en D4 con otra construcción. No se repite ese trabajo.
+- R2427–30. Identidad de Jacobi que elimina el denominador cuadrático, dos cartas móviles, argumento de convergencia para la derivada proyectada y candidato −512/3. Seis tests dirigidos, registro de 3013 sin errores y control del núcleo en 22 inserciones.
+- Revisar la sección 3 antes de considerar establecido el resultado. Siguiente paso: dominar uniformemente los cocientes incrementales de la deformación, en particular las dos capas de suma uno junto a las colisiones. Calcular el coeficiente subdominante y acotar el resto. Sigue sin certificarse el signo de la masa.

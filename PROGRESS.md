@@ -1,5 +1,16 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · Candidato analítico para el coeficiente dominante de la cola
+
+**R2427–30, derivación condicionada.** Una identidad de Jacobi de índice
+diez elimina la división por el momento cuadrático. Dos cartas cubren los
+extremos móviles. Proponemos una expansión del promedio horizontal en
+dos potencias con resto exponencial y coeficiente principal −512/3.
+Los cortes más finos a alturas 5 y 6 dan −170,66756. Pendientes de
+revisión la uniformidad en las colisiones y los cambios de carta.
+Faltan una cota efectiva y justificar el intercambio de derivada e integral.
+[Argumento, certificados y límites](notes/astra-double-cusp.md).
+
 ## 28 de diciembre de 2026 · La proyección elimina el crecimiento exponencial en dos regímenes
 
 **R2425–26, derivación simbólica condicionada al núcleo de dos inserciones.**

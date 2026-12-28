@@ -12,7 +12,7 @@ parte del cálculo que contiene ese giro.
 ¿Se compensan entonces todos los bosones y fermiones? Al separar los niveles
 de excitación encontramos algo más preciso. En los niveles enteros siempre
 hay más estados fermiónicos. En los niveles que añaden un tercio a un
-entero hay empate. La regla vale para ambas series completas bajo las
+entero hay empate. En los que añaden dos tercios predominan los bosones. La regla vale para las tres series completas bajo las
 hipótesis del modelo. La energía puede permanecer constante sin ser cero.
 Falta comprobar qué ocurre en la siguiente corrección cuántica.
 

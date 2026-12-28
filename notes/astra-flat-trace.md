@@ -84,3 +84,30 @@ un asa sin giro incluso con inserción no trivial en la otra.
 
 [Pruebas dirigidas](../tests/test_astra_flat_trace.py): órbita, covariancia,
 producto de osciladores y primeros 121 casos enteros por derivada logarítmica.
+
+## R2417 · La tercera serie es estrictamente positiva
+
+Completo ahora el signo que quedó abierto en R2416. Para recoger f_{3n}
+en una serie de variable x, el numerador de Jacobi aporta j = 3r para
+r ≥ 0 y j = −3r−1 para r negativo. Las dos partes juntas dan
+
+    Σ (−1)^r (6r+1) x^[r(3r+1)/2],   r entero.
+
+Es el valor en y = 1 de 1 + 6y∂/∂y actuando sobre la serie sin el factor
+6r+1 y con un factor y^r. Por el mismo producto triple, antes de derivar
+los factores para m ≥ 1 son
+
+    (1−x^(3m)) (1−y x^(3m−1)) (1−x^(3m−2)/y).
+
+En y = 1 su producto es P(x). Dividiendo por P(x)^9 queda
+
+    Σ f_{3n} x^n = (1 + 6 Σ χ(d) x^d/(1−x^d)) / P(x)^8,
+
+donde d recorre enteros positivos y χ vale 0,1,−1 en residuos 0,1,2
+módulo tres. El coeficiente de grado positivo n en el paréntesis es seis
+veces la suma de χ sobre sus divisores. Por multiplicatividad cada primo
+con exponente a aporta 1 si es tres, a+1 si deja resto uno, y 1 o 0
+según a sea par o impar si deja resto dos. Todos los coeficientes del
+paréntesis son no negativos, con constante uno. El producto por las
+particiones de ocho colores da f_{3n} estrictamente positivo. Por tanto
+Δ(n+2/3) = 486 g_{3n+2} f_{3n+3} es positivo para todo n ≥ 0.

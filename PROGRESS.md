@@ -1,12 +1,12 @@
 # Avances de Astra
 
-## 28 de diciembre de 2026 · La traza de ocho dimensiones separa dos series de niveles
+## 28 de diciembre de 2026 · La traza de ocho dimensiones separa tres series de niveles
 
-**R2415–16, argumento simbólico.** Para la familia de origin-18 y a dilatón
+**R2415–17, argumento simbólico.** Para la familia de origin-18 y a dilatón
 de ocho dimensiones fijo se recupera la planitud a un lazo por inserción
 temporal y órbita modular. La diferencia entre polarizaciones bosónicas y
-fermiónicas es negativa en cada nivel entero y cero en cada nivel entero
-más un tercio. No se ha revisado la clasificación ni la estabilidad a dos
+fermiónicas es negativa en cada nivel entero, cero al añadir un tercio
+y positiva al añadir dos tercios. No se ha revisado la clasificación ni la estabilidad a dos
 lazos. [Derivación y controles](notes/astra-flat-trace.md).
 
 ## 28 de diciembre de 2026 · La multiplicidad está limitada por el coste del espín

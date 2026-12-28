@@ -19,7 +19,7 @@ El argumento da además una prueba para descartar candidatos usando las
 cargas de otras partículas. Es una deducción bajo hipótesis. Ignoramos
 si las tres familias observadas cumplen las condiciones iniciales.
 
-## Lo último (28 de diciembre, quinta sesión): varios campos juntos mantienen el equilibrio
+## 28 de diciembre (quinta sesión): varios campos juntos mantienen el equilibrio
 
 En una construcción de cuatro dimensiones, los campos se agrupan según
 qué tres de nueve componentes internas llevan. Ninguna clase por separado

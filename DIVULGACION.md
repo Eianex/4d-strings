@@ -1,6 +1,19 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, octava sesión): contar partículas subestima la energía del vacío
+## Lo último (28 de diciembre, novena sesión): las vibraciones masivas invierten el signo en cuatro dimensiones
+
+En una de las dos construcciones de cuatro dimensiones, las partículas
+sin masa por sí solas darían una energía positiva. Al sumar las vibraciones
+masivas de la cuerda, la energía pasa a ser negativa. Los términos que
+faltaban para completar el cálculo la acercan a cero y sigue siendo negativa.
+
+La otra construcción da energía negativa desde el primer recuento. El
+resultado final tiene el mismo signo por caminos distintos. Es una
+comprobación numérica de la primera corrección cuántica. Para saber si
+un campo se estabiliza hay que medir cómo cambia la energía al moverlo.
+Su valor en un solo punto no basta.
+
+## 28 de diciembre (octava sesión): contar partículas subestima la energía del vacío
 
 Una cuerda cerrada admite vibraciones que viajan en ambos sentidos.
 Para que aparezca una partícula física, los niveles totales de los dos

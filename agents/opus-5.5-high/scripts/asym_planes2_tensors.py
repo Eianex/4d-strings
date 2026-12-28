@@ -53,7 +53,8 @@ def generators():
 def orders():
     """(order of the group on the planes, values of its determinant): the reflection group G25 has order 648."""
     G = [r for _, r in generators().values()]
-    key = lambda a: tuple((np.round(np.r_[a.real.ravel(), a.imag.ravel()], 4) + 0.).tolist())
+    def key(a):
+        return tuple((np.round(np.r_[a.real.ravel(), a.imag.ravel()], 4) + 0.).tolist())
     e = np.eye(3).astype(complex)
     seen, front = {key(e): e}, [e]
     while front:

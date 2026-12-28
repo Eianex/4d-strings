@@ -55,12 +55,13 @@ if __name__ == "__main__":
             if not yes:
                 continue
             live = [live[i] for i in sup]
-            up = couplings(s, X, live, chi, N, h, "u", "H_u", -1, 1)
+            up = couplings(s, X, live, chi, N, h, "u", "H_u", -1, 3)
             dn = couplings(s, X, live, chi, N, h, "d", "L or H_d", 1, 3)
             tab = {"up": dict(Counter(f"{q} {len(v)}" for q, v in up)), "down": dict(Counter(f"{q} {len(v)}" for q, v in dn))}
             print(p["case"], p["kind"], p["kY"], a[:12], tab, flush=True)
-            # the pair that the fit allows first: up TT with 1 vev, down TU with 3 vevs; then down TT
-            good = [(x, y) for want in (("TU", 3), ("TT", 1), ("TT", 3)) for x in up if x[0] == "TT" and x[1] for y in dn if (y[0], len(y[1])) == want]
+            # the pair that the fit allows first: up TT with 1 vev or UT with 3, down TU or TT with 3 vevs; last down TT with 1
+            pair = [(a, b) for a in (("TT", 1), ("UT", 3)) for b in (("TU", 3), ("TT", 3))] + [(("TT", 1), ("TT", 1))]
+            good = [(x, y) for a2, b2 in pair for x in up if (x[0], len(x[1])) == a2 for y in dn if (y[0], len(y[1])) == b2]
             step = max(1, len(good) // many)
             m = monomials(X, live)
             for x, y in good[::step][:many] or [(None, None)]:

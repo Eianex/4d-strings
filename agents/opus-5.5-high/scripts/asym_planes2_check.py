@@ -34,7 +34,8 @@ def niemeier():
         v = [Fr(0)] * 28
         v[24 + i], v[24 + j] = Fr(1), Fr(s)
         rows.append(v)
-    a5 = lambda g: [Fr(-g, 6)] * (6 - g) + [Fr(6 - g, 6)] * g
+    def a5(g):
+        return [Fr(-g, 6)] * (6 - g) + [Fr(6 - g, 6)] * g
     h = Fr(1, 2)
     d4 = {0: [Fr(0)] * 4, 1: [h] * 4, 2: [Fr(0)] * 3 + [Fr(1)], 3: [h, h, h, -h]}
     for g in ((2, 0, 2, 4, 0), (2, 2, 4, 0, 0), (2, 4, 0, 2, 0), (3, 3, 0, 0, 2), (3, 0, 3, 0, 1), (3, 0, 0, 3, 3)):
@@ -80,7 +81,8 @@ def rebuild(label):
     del Ld
     K = pari.matrix(24, 2, [int(round(x)) for x in (N @ a2.T).ravel()]).mattranspose().matkerint()
     L = np.array([[int(K[i, j]) for i in range(24)] for j in range(K.ncols())]) @ N
-    dual = lambda p: np.abs(p @ L.T - np.round(p @ L.T)).max(1) < 1e-6
+    def dual(p):
+        return np.abs(p @ L.T - np.round(p @ L.T)).max(1) < 1e-6
     n2 = np.abs((X * X).sum(1) - 2) < 1e-6
     U0 = X[n2 & dual(X)]
     U0 = U0[np.abs(U0 @ N.T - np.round(U0 @ N.T)).max(1) < 1e-6]       # N is its own dual: the roots of L

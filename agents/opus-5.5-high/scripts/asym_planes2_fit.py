@@ -41,11 +41,16 @@ def fit(up, down, starts):
     m = 3 * (KIND[up][1] + KIND[down][1])
     best = (1e9, None)
     rng = np.random.default_rng(0)
-    f = lambda x: (np.log(numbers(x, up, down) + 1e-12) - np.log(want))[use] / .1
+    def f(x):
+        return (np.log(numbers(x, up, down) + 1e-12) - np.log(want))[use] / .1
     for k in range(starts):
         w = (.03, .1, .3)[k % 3]                                       # distance from the corners
         c = np.eye(3)[rng.integers(3, size=m // 3)] + w * rng.normal(size=(m // 3, 3))
-        x = np.r_[c.ravel(), w * rng.normal(size=m)]
+        if up == "UT K6" and k % 3 == 0:                               # M_u = p diag(phi) - S offdiag(phi): light block of rank one when p^2 phi1 phi2 = S^2
+            y = MEASURED["c/t"] * rng.uniform(.2, .8)
+            q = (y * (MEASURED["c/t"] - y))**.5
+            c[0], c[1], c[2], c[3] = (1, y, MEASURED["c/t"] - y), (1, 0, 0), (0, 1, q), (0, q, 1)
+        x = np.r_[c.ravel(), (w if k % 3 else 1e-4) * rng.normal(size=m)]
         try:
             r = least_squares(lambda y: np.arcsinh(f(y) / 10), x, max_nfev=80)          # flattened first, then the true distance
             r = least_squares(f, r.x, max_nfev=80)

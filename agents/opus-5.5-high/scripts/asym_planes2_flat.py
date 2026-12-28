@@ -25,8 +25,8 @@ def singlets(s):
     return s.st["N"]
 
 
-def monomials(X, live):
-    """Monomials of dW/dX with 3 and 4 fields: sets of (kind, copy) of live fields."""
+def monomials(X, live, parallel=()):
+    """Monomials of dW/dX with 3 and 4 fields: sets of (kind, copy) of live fields.  parallel: pairs of kinds of one class whose vevs point in the same direction, so that eps v v = 0 without any factor off."""
     q = np.array([X[k][1] for k in live])
     look = {}
     for j, v in enumerate(q):
@@ -36,7 +36,7 @@ def monomials(X, live):
     for x in X:
         for a, b in pairs:
             r = -(x[1] + X[a][1] + X[b][1])
-            if np.abs(r).max() < 1e-6:
+            if np.abs(r).max() < 1e-6 and (a, b) not in parallel:
                 F = tensor([x[2], X[a][2], X[b][2]])
                 for i in np.argwhere(np.abs(F) > .5):
                     out.add(frozenset({(a, int(i[1])), (b, int(i[2]))}))
@@ -49,11 +49,12 @@ def monomials(X, live):
     return [m for m in out if not any(o < m for o in out if len(o) < len(m))] if len(out) < 4000 else list(out)
 
 
-def solve(X, live, mono, A, seconds=60, need=(), weight=None, forbid=()):
-    """Largest clean support.  need: list of lists of (kind, copy) of which one at least must be on; forbid: supports already found."""
+def solve(X, live, mono, A, seconds=60, need=(), weight=None, forbid=(), cover=()):
+    """Largest clean support.  need: list of lists of (kind, copy) of which one at least must be on; forbid: supports already found.  cover: list of lists of monomials, at least one of each list must be on."""
     n = 3 * len(live)
     pos = {k: i for i, k in enumerate(live)}
-    ix = lambda f: 3 * pos[f[0]] + f[1]
+    def ix(f):
+        return 3 * pos[f[0]] + f[1]
     q = np.array([X[k][1] for k in live])
     _, sv, vt = np.linalg.svd(np.vstack([q, A[None]]), full_matrices=False)
     B = vt[sv > 1e-6]
@@ -98,9 +99,27 @@ def solve(X, live, mono, A, seconds=60, need=(), weight=None, forbid=()):
         lo.append(1)
         hi.append(np.inf)
         row += 1
-    M = coo_matrix((V, (R, Cc)), shape=(row, 2 * n)).tocsr()
+    aux = sorted({f for c in cover for f in c}, key=sorted)             # one binary per monomial, at most each of its factors
+    where = {f: 2 * n + i for i, f in enumerate(aux)}
+    for f in aux:
+        for x in f:
+            R += [row, row]
+            Cc += [where[f], ix(x)]
+            V += [1, -1]
+            lo.append(-np.inf)
+            hi.append(0)
+            row += 1
+    for c in cover:
+        R += [row] * len(c)
+        Cc += [where[f] for f in c]
+        V += [1] * len(c)
+        lo.append(1)
+        hi.append(np.inf)
+        row += 1
+    e = len(aux)
+    M = coo_matrix((V, (R, Cc)), shape=(row, 2 * n + e)).tocsr()
     w = np.ones(n) if weight is None else weight
-    r = milp(-np.r_[w, np.zeros(n)], constraints=LinearConstraint(M, lo, hi), integrality=np.r_[np.ones(n), np.zeros(n)], bounds=Bounds(0, np.r_[np.ones(n), np.full(n, 3)]), options={"time_limit": seconds})
+    r = milp(-np.r_[w, np.zeros(n + e)], constraints=LinearConstraint(M, lo, hi), integrality=np.r_[np.ones(n), np.zeros(n), np.ones(e)], bounds=Bounds(0, np.r_[np.ones(n), np.full(n, 3), np.ones(e)]), options={"time_limit": seconds})
     if r.x is None:
         return r.status, None
     return r.status, [(live[i // 3], i % 3) for i in range(n) if r.x[i] > .5]

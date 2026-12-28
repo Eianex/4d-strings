@@ -47,7 +47,10 @@ def svd(M):
     return [mp.sqrt(abs(w[k])) for k in i], mp.matrix([[U[r, k] for k in i] for r in range(U.rows)])
 
 
-def slope(f, a=mp.mpf(10)**-3, b=mp.mpf(10)**-4):
+E1, E2 = mp.mpf(10)**-3, mp.mpf(10)**-4
+
+
+def slope(f, a=E1, b=E2):
     x, y = f(a), f(b)
     return [None if min(p, q) < mp.mpf(10)**-26 else round(float((mp.log(p) - mp.log(q)) / mp.log(a / b)), 2) for p, q in zip(x, y, strict=True)]
 
@@ -97,7 +100,8 @@ def observables(s, chi, N, h, l, on, X, top=6):
             res.append(svd(S * light(a, e)))
         (mu, Vu), (md, Vd) = res
         W = Vu.H * Vd
-        z = lambda x: abs(x) + mp.mpf(10)**-40
+        def z(x):
+            return abs(x) + mp.mpf(10)**-40
         return [z(mu[0]), z(mu[1]) / z(mu[0]), z(mu[2]) / z(mu[0]), z(md[0]), z(md[1]) / z(md[0]), z(md[2]) / z(md[0]), z(W[1, 0]), z(W[2, 0]), z(W[2, 1])]
     if len(Hd) and len(Hu) and len(Hd) == len(Hu):
         out["t, c/t, u/t, b, s/b, d/b, V_cb, V_ub, V_us"] = slope(flavour)

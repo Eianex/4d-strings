@@ -84,7 +84,8 @@ def six():
 def check():
     z = np.zeros(1)
     o = Orders([(z, 0, 0)], 0)
-    f = lambda cl, F: all((o([(z, g, int(a)) for g, a in zip(cl, ix, strict=True)]) == 0) == (abs(F[ix]) > .1) for ix in itertools.product(range(3), repeat=len(cl)))
+    def f(cl, F):
+        return all((o([(z, g, int(a)) for g, a in zip(cl, ix, strict=True)]) == 0) == (abs(F[ix]) > .1) for ix in itertools.product(range(3), repeat=len(cl)))
     return {"UUU": f((-1, -1, -1), EPS), "TTT": f((1, 1, 1), EPS), "TTT different": f((0, 1, 2), np.zeros((3, 3, 3))), "UTTT": f((-1, 0, 1, 2), C), "UUUTTT": f((-1, -1, -1, 0, 0, 0), six())}
 
 

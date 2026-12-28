@@ -68,7 +68,7 @@ Tampoco hay taquiones en el camino. Sin girar, la red par los prohíbe. Con giro
 | | tres neutros bajo SU(9)², con carga U(1)² | 0 | 0 | **0** |
 | | tres (9, 9) | +28,0 | +56,0 | **+84,0** |
 
-La integración directa daba 0,27 ± 0,01 para los ceros y 28,3 ± 1,1 para los (9, 9). El 0,27 es error de la malla en z, no una masa: la fórmula de abajo da cero exacto. *Los ceros, simbólico y numérico; el +84, numérico.* La suma de los U(1) no es aquí la de una corriente del espacio-tiempo como en D = 4: es la misma cuenta de dos puntos, con la parte derecha completa del escalar.
+La integración directa daba 0,27 ± 0,01 para los ceros y 28,3 ± 1,1 para los (9, 9). El 0,27 es error de la malla en z, no una masa: la fórmula de abajo da cero exacto. Por redondeo, el programa da además −0,06 en la parte U(1) de los (84), que es cero por simetría. *Los ceros, simbólico y numérico; el +84, numérico.* La suma de los U(1) no es aquí la de una corriente del espacio-tiempo como en D = 4: es la misma cuenta de dos puntos, con la parte derecha completa del escalar.
 
 **Por qué salen cero.** Todo escalar de estas cuerdas es un producto J(z)·ψ(z̄): un campo izquierdo J y el fermión ψ del plano derecho, escrito en sus tres letras con uno de cuatro juegos de signos. En el lazo, ψ se convierte en ∂̄Z̄, la derivada de la coordenada del plano.
 

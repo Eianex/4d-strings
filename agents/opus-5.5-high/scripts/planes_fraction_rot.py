@@ -99,13 +99,12 @@ class Rot:
         base = self.base @ np.array(turn) % 3
         exo = [("x", a) for a in self.types if a > conj(a) and a not in Z.FAM and conj(a) not in Z.FAM]
         X = np.zeros((1, 0), int)                                                    # values of the independent forms chosen so far
-        E = np.array([r for r in self.need if r.any()])                               # chosen forms (echelon through coordinates below)
         basis = Basis(20)
-        for r in E:
+        for r in self.need:
             if basis.add(r):
                 X = np.c_[X, np.zeros((len(X), 1), int)]
-        ex, cut = {}, False
-        for step, (k, a) in enumerate([(k, NAME[k]) for k in "QudLe"] + exo):
+        ex = {}
+        for k, a in [(k, NAME[k]) for k in "QudLe"] + exo:
             rows = {}
             for b, s in ((a, 1), (conj(a), -1)):
                 for j in self.types.get(b, ()):
@@ -138,7 +137,7 @@ class Rot:
             X, ex = X[ok], {n: v[ok] for n, v in ex.items()}
             if not len(X):
                 break
-        return X, ex, basis, base, step, cut
+        return X, ex, basis, base
 
     def vevs(self, zero):
         """D = 0 with the neutral copies in the mask zero: (fields on, rank, Fayet-Iliopoulos cancelled, extra charged bosons left)."""
@@ -228,7 +227,7 @@ if __name__ == "__main__":
                 line.append((p, turn, "too many"))
                 tab["cut"] += 1
                 continue
-            X, ex, basis, base, step, _ = r
+            X, ex, basis, base = r
             if not len(X):
                 continue
             # remaining freedom: forms of the neutral fields

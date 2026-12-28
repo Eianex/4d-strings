@@ -1,6 +1,25 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, cuarta sesión): una carga oculta impide formar parejas
+## Lo último (28 de diciembre, quinta sesión): varios campos juntos mantienen el equilibrio
+
+En una construcción de cuatro dimensiones, los campos se agrupan según
+qué tres de nueve componentes internas llevan. Ninguna clase por separado
+permite agrandar un plano por el mecanismo estudiado. ¿Qué ocurre si
+varias cambian a la vez?
+
+Al incluir la carga que induce el conjunto de partículas, ninguna de las
+126 elecciones de cinco componentes mantiene el equilibrio. Con seis
+aparece una posibilidad nueva. Solo un campo con las tres componentes
+restantes podría estropear la cancelación de las interacciones estudiadas,
+y ese campo falta en el espectro.
+
+Así se puede variar de forma continua la intensidad conjunta de los campos
+sin perder el equilibrio. La cuenta es exacta sobre las cargas extraídas
+en la aproximación usada. Aún falta comprobar si al avanzar aparecen
+partículas cada vez más próximas en masa, como esperaríamos si creciera
+un plano interno.
+
+## 28 de diciembre (cuarta sesión): una carga oculta impide formar parejas
 
 La cuerda puede intercambiar movimiento y enrollamiento mientras permuta
 cuatro componentes internas. Esta posibilidad escapaba a la prueba anterior.

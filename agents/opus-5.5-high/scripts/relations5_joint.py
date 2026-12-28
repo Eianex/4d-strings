@@ -4,7 +4,7 @@ r"""One discrete symmetry Z_N and one ratio x for family masses, quark mixing, e
 Charges are integers modulo N, the vev has charge -1, a term of charge p costs min(p, N - p) powers of x; N = 0 means U(1), cost |p|.  Coefficients are one up to a stated factor; nothing is drawn.
 light      charges (q, u, d) of the three families, q_3 = 0, whose six quark masses and three mixings lie within the factor (orders of the masses: least weight of the minors; mixing: |q_i - q_j|)
 extra      charges (b of R-bar, a of R) of the extra pairs with the orders that close the forces.  R-bar also couples to the light R: an order n survives only if every light R stays at distance n or more from -b,
-           so N >= 2 n + spread of the light charges; if the mixing is to stay, a tie is allowed only with the charge a itself and N >= 2 n + spread + 1
+           so N >= 2 n + spread of the light charges.  A tie can spoil the quark mixing: it is read again from the matrices (`direct`)
 full       orders of the light quark masses again with the extra pairs in the matrix
 identities both, modulo N, with the signed charges; the second one fixes the sum of the three QQQL charges
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (output data/relations5_joint.json)
@@ -75,11 +75,11 @@ def light(N, lx, s, span=None):
     return out
 
 
-def extra(N, lights, orders, span=0, strict=False):
-    """Charges [(b, a)] for extra pairs of one kind with these orders next to light fields of charges `lights`: every coupling of a b to another field costs no less than its own mass; strict: and more, unless the light field has the charge a."""
+def extra(N, lights, orders, span=0):
+    """Charges [(b, a)] for extra pairs of one kind with these orders next to light fields of charges `lights`: every coupling of a b to another field costs no less than its own mass."""
     R = range(N) if N else range(-span, span + 1)
     n0 = Counter(orders)                                                       # keeps the order of appearance
-    one = {n: [(b, p - b) for b in R for p in {n, -n} if all(cost(b + c, N) >= n + (strict and (c - p + b) % (N or 10**6) != 0) for c in lights)] for n in n0}
+    one = {n: [(b, p - b) for b in R for p in {n, -n} if all(cost(b + c, N) >= n for c in lights)] for n in n0}
     for c in itertools.product(*(one[n] for n in n0)):
         pairs = [(z, n) for z, n in zip(c, n0, strict=True) for _ in range(n0[n])]
         if all(cost(b + a2, N) >= n for (b, _), n in pairs for (_, a2), _ in pairs):
@@ -166,7 +166,7 @@ def joint(N, L, lep, by, lx, s, span):
     m, passed = r5.measured(), set()
     lepton = {sum(z): z for le in itertools.product(*lep) for z in itertools.product(*((n, -n) for n in le))}
     for q, us, ds in L:
-        for Q in extra(N, q, by["Q"], 2 * span, strict=True):
+        for Q in extra(N, q, by["Q"], 2 * span):
             passed.add("extra Q pairs fit beside the light Q")
 
             def side(cs, t, names, Q=Q, q=q):
@@ -232,7 +232,7 @@ def direct(z, N, big=16, digits=130):
 
 def main():
     out = {"note": __doc__, "runs": []}
-    for factor, tops in ((5, (4, 6, 8, 9)), (3, (6, 8, 9, 12, 16))):
+    for factor, tops in ((5, (4, 6, 8, 9)), (3, (6, 8, 9, 12))):
         for N in tops:
             z = search(N, factor, step=0.2 if N > 12 else 0.1)
             out["runs"].append(z)

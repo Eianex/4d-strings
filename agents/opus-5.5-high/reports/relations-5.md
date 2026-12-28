@@ -8,14 +8,14 @@ Tarea `relations-5`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs pr
 |---|---|---|
 | anomalías canceladas por un solo axión (o nulas), niveles 5/3, sin supercompañeras; toda masa usa el campo con **el mismo signo** | **las fuerzas no se juntan**: piden 118 donde las masas medidas dan −1 | un conjunto de cargas con un solo signo que cierre. No cabe: es una identidad. Sí hay salida con otro nivel de hipercarga, k_Y/k₂ ≈ 1,20 a 1,23 |
 | lo mismo, un solo φ y los dos signos | una regla de paridad: K, D y E, contados en potencias de x, suman un número par (con U(1) o N par) | con N impar no hay regla. *Encontrado*: N = 9 |
-| una sola Z_N y un solo x para masas, mezcla y fuerzas; como mucho 5 parejas extra; coeficientes dentro de un factor 5 (o 3) | N ≥ 2n + s + 1 (sección 3); caen 4 y 6, y con factor 3 también 8, 9 y 12 | una obstrucción general. *Buscado y falso*: N = 8, 9 y 16 tienen solución |
+| una sola Z_N y un solo x para masas, mezcla y fuerzas; como mucho 5 parejas extra; coeficientes dentro de un factor 5 (o 3) | N ≥ 2n + s (sección 3); caen 4 y 6, y con factor 3 también 8 y 9 | una obstrucción general. *Buscado; no la hay*: N = 8, 9 y 12 tienen solución |
 | los órdenes guardados de las 39 filas Z6-I | **pasan 0 de 39** solo con las fuerzas, así que también 0 con las masas | una fila con falta < 0,4. *Buscado* con factores 1, 3 y 10. No hay |
 
 # Resultado
 
 **1. Hay una relación necesaria entre masas y fuerzas, y vale para una clase de teorías.** Las anomalías atan las cargas de las parejas extra a las de las familias. Si todas las masas salen del campo con un solo signo, lo que las parejas extra aportan a una combinación de las fuerzas queda fijado: es ln(det Y_d/det Y_e). Las fuerzas piden 118 y lo medido es −1. No depende de x, ni del número de parejas, ni de cuáles sean.
 
-**2. No hay obstrucción general si se usan los dos signos.** He encontrado cargas explícitas que lo hacen todo a la vez con un solo número. Con **Z₈ y x = 0,018**, tres parejas Q, una d y un octeto cierran las fuerzas, y salen las nueve masas y las tres mezclas de quarks, cada cosa dentro de un factor 5. **No es una predicción:** los enteros están elegidos mirando los datos, y con pasos de un factor 55 acertar dentro de un factor 5 es casi automático.
+**2. No hay obstrucción general si se usan los dos signos.** He encontrado cargas explícitas que lo hacen todo a la vez con un solo número. Con **Z₁₂ y x = 0,08**, tres parejas Q, una d y un octeto cierran las fuerzas, y salen las nueve masas y las tres mezclas de quarks, cada cosa dentro de un factor 3. Con Z₈ sale dentro de un factor 5. **No es una predicción:** los enteros están elegidos mirando los datos, y con pasos de un factor 12 entre órdenes acertar dentro de un factor 3 es casi automático.
 
 **3. El protón no aprieta en este caso.** Sin supercompañeras la segunda identidad solo fija la suma de cargas de tres operadores QQQL. No impone ninguna cota. El triángulo se queda en un lado: masas y fuerzas.
 
@@ -94,43 +94,45 @@ Entre los contenidos de hasta 8 parejas que cumplen los enteros de las fuerzas, 
 
 y lo mismo con Λ: (n_Q − n_u), −(n_d − n_L) y (−3n_O + 2n_T + n_X). Si la simetría conmuta con SU(5), todo es cero: **las fuerzas fallan por 8,6 aunque la escala sea la buena**. Para ayudar tiene que retrasar Q, d y O respecto a e, L y X, y además no igual en signo, por I1. *Symbolic.*
 
-**El choque nuevo.** Las mismas cargas distinguen a las tres familias, y eso limita cuánto pueden esperar las parejas extra. El compañero Q̄ también se acopla a las Q ligeras. Para que la pareja se quede en el orden n, todas las Q ligeras tienen que estar más lejos que ella. En un círculo de N cargas:
+**El choque nuevo.** Las mismas cargas distinguen a las tres familias, y eso limita cuánto pueden esperar las parejas extra. El compañero Q̄ también se acopla a las Q ligeras. Para que la pareja se quede en el orden n, todas las Q ligeras tienen que estar al menos tan lejos como ella. En un círculo de N cargas:
 
-    N ≥ 2n + s + 1        s = separación entre las cargas de las Q ligeras
+    N ≥ 2n + s        s = separación entre las cargas de las Q ligeras
 
-(s ≥ 1, porque la mezcla entre familias es pequeña.) *Symbolic; comprobado con listas.* Con un empate la masa se mantiene, pero la mezcla de quarks se vuelve de orden uno.
+*Symbolic; comprobado con listas para N de 3 a 13.* Se deduce para la Q, que es la que lleva la mezcla; vale igual para d, u, L y e con sus cargas. En una U(1) no hay tope. Cuando hay empate, la mezcla de quarks puede estropearse, así que la he vuelto a leer de las matrices completas.
 
-**La búsqueda.** Enumeración completa de cargas de quarks, sin sorteos. Contenidos de 2 a 5 parejas de tipos Q, u, d, L, e, T, O con al menos una Q. Cada masa puede llevar un factor hasta el indicado.
+**La búsqueda.** Enumeración de cargas de quarks, sin sorteos. Contenidos de 2 a 5 parejas de tipos Q, u, d, L, e, T, O con al menos una Q. Cada masa puede llevar un factor hasta el indicado.
 
 | N | factor 5 | factor 3 |
 |---|---|---|
 | 4 | no: ni las masas y la mezcla | – |
 | 6 | no: hay masas y mezcla, no fuerzas | no: ni las masas y la mezcla |
-| 8 | **sí**, 4 contenidos; I1 quita 9 de los 13 que llegaban | no, ídem |
-| 9 | **sí**, 7 contenidos; I1 no quita nada | no, ídem |
-| 12 | no lo terminé (basta con 8 y 9) | no: las fuerzas cierran en 24 casos, pero las Q no caben en el círculo |
-| 16 | – | **sí**, 11 contenidos; I1 quita 27 de 38 |
+| 8 | **sí**, 4 contenidos; I1 quita 9 de los 13 casos que llegaban | no, ídem |
+| 9 | **sí**, 10 contenidos; I1 no quita nada | no, ídem |
+| 12 | – | **sí**, 2 contenidos: 3Q + d + O y 3Q + 2O |
 
-El «no» vale dentro de estas hipótesis y de una rejilla de 0,1 en ln(1/x) (0,2 en N = 16). *Numerical.* Solo miré N hechos con 2 y 3.
+El guion es «no mirado». El «no» vale dentro de estas hipótesis y de una rejilla de 0,1 en ln(1/x). *Numerical.* Solo miré N hechos con 2 y 3.
 
-**El caso más sencillo, Z₈ con ln(1/x) = 4,0:**
+**Un error mío, corregido.** La primera versión exigía N ≥ 2n + s + 1 para conservar la mezcla, y daba un «no» falso en N = 12. Al quitar esa condición y releer la mezcla en las matrices, los dos casos de N = 12 la conservan.
+
+**El mejor caso, Z₁₂ con ln(1/x) = 2,5:**
 
 | | cargas | orden de las masas |
 |---|---|---|
-| Q ligeras | 1, 1, 0 | – |
-| u; d (conjugados) | 0, 1, 2; 1, 1, 2 | up 0, 2, 3; down 1, 2, 3 |
-| leptones | cargas de sus masas −1, −2, 3 | 1, 2, 3 |
-| tres parejas Q | 3 y 0 | 3: **el mismo que u, d y electrón** |
-| pareja d; octeto | 0 y 1; masa 4 | 1 y 4 |
+| Q ligeras | 2, 1, 0 | mezclas 1, 1, 2 |
+| u; d (conjugados) | 0, 2, 3; 2, 3, 3 | up 0, 3, 5; down 2, 4, 5 |
+| leptones | cargas de sus masas 2, 3, 5 | 2, 3, 5 |
+| tres parejas Q | 5 y −10; masa −5 | 5: **el mismo que u, d y electrón** |
+| pareja d; octeto | 0 y 2; masa 6 | 2 y 6 |
 
-* I1: 9 + 1 + 16 = 26 y N_e − N_d = 0 − 6 = −6; coinciden módulo 8.
-* Las masas y la mezcla (órdenes 0, 1, 1) están releídas de las matrices completas, con parejas extra dentro y 130 cifras. Coinciden.
-* Con coeficientes 1 las fuerzas faltan por 1,1; se cierran moviendo masas dentro del factor.
+* I1: −15 + 2 + 24 = 11, y N_e − N_d = 10 − 11 = −1; coinciden módulo 12.
+* **Usa los dos signos**, como exige la sección 1: las Q van con −5, y las familias y la d con signo positivo. El octeto está en 6, que es su propio opuesto.
+* Las masas y la mezcla están releídas de las matrices completas, con las parejas extra dentro y 130 cifras. Coinciden.
+* Con coeficientes 1 las fuerzas faltan por 1,0; se cierran moviendo cada masa dentro del factor 3.
 * *No comprobado:* la anomalía mixta hipercarga–Z_N–Z_N, la de gravedad, y si algún modelo de cuerdas tiene estas cargas.
 
 **Por qué el contenido 3Q + d + O sale tanto.** Su masa común pide un factor 10⁻⁶, el tamaño de las Yukawas de la primera familia. *Puede ser casualidad:* el contenido se eligió entre 791.
 
-**El protón.** I2 fija la suma de 3q + l sobre familias (7 módulo 8 en ese caso), y nada más. El contacto a M_s, sin suprimir, ya da 7·10⁴³ años (R8850), y los fermiones extra no lo desintegran (R8849). El único mediador es el escalar de tipo d, cuya masa no fija ninguna de estas cargas. **Las tres cosas son compatibles.** *Heuristic en la vida media.*
+**El protón.** I2 fija la suma de 3q + l sobre familias (6 módulo 12 en ese caso), y nada más. El contacto a M_s, sin suprimir, ya da 7·10⁴³ años (R8850), y los fermiones extra no lo desintegran (R8849). El único mediador es el escalar de tipo d, cuya masa no fija ninguna de estas cargas. **Las tres cosas son compatibles.** *Heuristic en la vida media.*
 
 ## 4. La prueba con las 39 filas Z6-I
 
@@ -155,10 +157,10 @@ No es ciega: R6267 ya decía que con coeficientes 1 fallan. Las reglas del filtr
 | reservado | resultado |
 |---|---|
 | fuerzas con x fijado solo por las nueve masas, 39 filas | fallan: falta entre 7,4 y 16,2 (5,7 o más con factor 3) |
-| lo mismo en los 22 casos de la sección 3 | falta entre 0,45 y 1,2; **ninguno llega a 0,4**. Sin materia extra es 8,6, pero esos órdenes se eligieron con las fuerzas |
+| lo mismo en los 16 casos de la sección 3 | falta entre 0,5 y 1,3; **ninguno llega a 0,4**. Sin materia extra es 8,6, pero esos órdenes se eligieron con las fuerzas |
 | las tres mezclas de quarks | **las usé para elegir cargas, así que ya no son una prueba.** Lo declaro como desvío de las reglas. De las cargas Z₈ que dan las seis masas, el 5 % da también la mezcla |
 
-**Cuenta honesta.** Elegidos: N, unas quince cargas, el contenido, x y el acoplo de cuerda. Reproducidos dentro de un factor 5: nueve masas, tres mezclas y dos condiciones de fuerzas. No sobra ninguna predicción.
+**Cuenta honesta.** Elegidos: N, unas quince cargas, el contenido, x y el acoplo de cuerda. Reproducidos dentro de un factor 3: nueve masas, tres mezclas y dos condiciones de fuerzas. No sobra ninguna predicción.
 
 ## 6. Con supercompañeras
 
@@ -179,7 +181,7 @@ El par de higgsinos entra en I1 como una pareja L más, con masa μ. Con un solo
 
 | afirmación | estado |
 |---|---|
-| I1, I2, κ general, paridad, N ≥ 2n + s + 1 | *symbolic* |
+| I1, I2, κ general, paridad, N ≥ 2n + s | *symbolic* |
 | 118 contra −1 | *numerical*: dos lazos el Modelo Estándar, uno lo extra |
 | tabla de Z_N | *numerical*, enumeración dentro de los límites dichos |
 | 0 de 39 | *numerical*, con órdenes que son cotas inferiores |
@@ -197,8 +199,8 @@ El par de higgsinos entra en I1 como una pareja L más, con masa μ. Con un solo
 * R8922 (numerical): *The two agree only at k_Y/k_2 = 1.20 (two loops) or 1.23 (one loop)*
 * R8923 (symbolic): *With one vev and a U(1) or Z_N of even N, K + N_d + N_e and Lam + N_u + N_d + the QQQL sum are even; nothing remains for odd N*
 * R8924 (numerical): *Of the three fermion contents of R8843 only 3Q d O admits signs with sum k p = 0 at one common |p|*
-* R8925 (symbolic): *In Z_N an extra Q pair of order n beside light Q charges of spread s keeps mass and quark mixing only if N >= 2n + s + 1*
-* R8926 (numerical): *One Z_N and one x fit nine masses, three quark mixings and the forces within a factor 5 for N = 8 and 9 and within 3 for N = 16, not for N = 4, 6 (factor 5) nor 6, 8, 9, 12 (factor 3), with at most five extra pairs*
+* R8925 (symbolic): *In Z_N an extra Q pair keeps a mass of order n beside light Q charges of spread s only if N >= 2n + s*
+* R8926 (numerical): *One Z_N and one x fit nine masses, three quark mixings and the forces within a factor 5 for N = 8 and 9 and within 3 for N = 12, not for N = 4, 6 (factor 5) nor 6, 8, 9 (factor 3), with at most five extra pairs*
 * R8927 (numerical): *None of the 39 Z6-I spectra closes the forces with its stored mass orders and one x, even with a factor 10 in each mass; best 3.2, row 65; 0.01 expected by chance*
 * R8928 (numerical): *In those 39 spectra the colour, weak and hypercharge anomalies are universal to 5e-6 for every charge*
 * R8929 (symbolic): *A symmetry that commutes with SU(5) gives K = Lam = 0; K is the sum of n_Q - n_e, n_d - n_L and 4 n_O - n_T - 3 n_X over multiplets*
@@ -207,8 +209,8 @@ El par de higgsinos entra en I1 como una pareja L más, con masa μ. Con un solo
 
 ## 9. Archivos y siguiente paso
 
-[relations5.py](../scripts/relations5.py) (dos minutos), [relations5_joint.py](../scripts/relations5_joint.py) (unos 18), datos [relations5.json](../data/relations5.json) y [relations5_joint.json](../data/relations5_joint.json). Prueba dirigida [relations5_test.py](../scripts/relations5_test.py): **pasa, 5 de 5**. `ruff` pasa. No ejecuté pytest.
+[relations5.py](../scripts/relations5.py) (dos minutos), [relations5_joint.py](../scripts/relations5_joint.py) (minuto y medio), datos [relations5.json](../data/relations5.json) y [relations5_joint.json](../data/relations5_joint.json). Prueba dirigida [relations5_test.py](../scripts/relations5_test.py): **pasa, 5 de 5**. `ruff` pasa. No ejecuté pytest.
 
-**Siguiente paso exacto:** en los espectros guardados sin supersimetría, contar qué combinaciones neutras de vevs tienen los escalares que se encienden. La identidad general dice que el producto de masas es una de ellas y que tiene que valer e^(−118). Con ln(1/x) = 4 son unas 30 potencias de x. Un modelo cuyas combinaciones neutras no lleguen ahí queda descartado sin elegir ningún punto. Empezar por la fila 65 y el 2532.
+**Siguiente paso exacto:** en los espectros guardados sin supersimetría, contar qué combinaciones neutras de vevs tienen los escalares que se encienden. La identidad general dice que el producto de masas es una de ellas y que tiene que valer e^(−118). Con x = 0,08 son unas 47 potencias de x. Un modelo cuyas combinaciones neutras no lleguen ahí queda descartado sin elegir ningún punto. Empezar por la fila 65 y el 2532.
 
-**Línea para el mapa:** relación masas–fuerzas sin supercompañeras: **vivo**; prohíbe unir fuerzas con masas de un solo signo, permite Z₈, Z₉ y Z₁₆ con cargas elegidas. Filas Z6-I como unificación con un solo número: **apartado**, 0 de 39.
+**Línea para el mapa:** relación masas–fuerzas sin supercompañeras: **vivo**; prohíbe unir fuerzas con masas de un solo signo, permite Z₈, Z₉ y Z₁₂ con cargas elegidas. Filas Z6-I como unificación con un solo número: **apartado**, 0 de 39.

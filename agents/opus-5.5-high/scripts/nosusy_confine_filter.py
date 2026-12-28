@@ -26,6 +26,16 @@ def dual_coxeter(n):
     return {"A": k + 1, "D": 2 * k - 2}.get(n[0]) or {6: 12, 7: 18, 8: 30}[k]
 
 
+def unpaired(p, blocks, Y):
+    """Weights without mirror inside one half (mask): they have no mass term before H condenses."""
+    lab = np.round(np.hstack([p @ np.vstack(blocks).T, (p @ Y)[:, None]]), 3) + 0.
+    n, used, out = Counter(map(tuple, lab.tolist())), Counter(), np.zeros(len(p), bool)
+    for i, k in enumerate(map(tuple, lab.tolist())):
+        used[k] += 1
+        out[i] = used[k] > n.get(tuple(-z + 0. for z in k), 0)
+    return out
+
+
 def bound(p, c, a, Y, H):
     """Matter charged under H: {(SM species, factors of H it feels): [Dirac pairs, index under each factor]}; H = [simple roots]."""
     tri, wk, y = np.round(p @ (c[0] + 2 * c[1])).astype(int) % 3, np.abs(np.round(p @ a[0])).astype(int), p @ Y
@@ -66,11 +76,16 @@ def pairs(n, fam):
     return {k: v for k, v in out.items() if v}
 
 
-def forces(neu, chg, h, kY, xs=None, tev=1e3):
+def forces(neu, chg, h, kY, xs=None, tev=1e3, held=None):
     """Smallest gap of the three forces.  Unknowns: ln(M_s / m) of each species, and t_f = ln(M_s / Lambda_f) of each factor of H (dual Coxeter number h_f), with
-    2 pi x = 11/3 h_f t_f - 2/3 sum_i T_f,i l_i, l_i <= t_f if i feels f, everything above 1 TeV.  Returns (gap, x, [Lambda_f])."""
-    n, m, F = len(neu), len(chg), len(h)
-    kc = list(chg.items())
+    2 pi x = 11/3 h_f t_f - 2/3 sum_i T_f,i l_i, l_i <= t_f if i feels f, everything above 1 TeV.
+    held: the same table for matter that only H can make massive: l_i = t_f of the first of its factors to confine (every choice of that factor is tried).  Returns (gap, x, [Lambda_f])."""
+    held = held or {}
+    n, m, F = len(neu), len(chg) + len(held), len(h)
+    kc = list(chg.items()) + list(held.items())
+    opts = [[]]
+    for i, (k, _) in enumerate(held.items()):
+        opts = [[*o, (n + len(chg) + i, n + m + f)] for o in opts for f in range(F) if k[1][f]]
     B = np.array([v * beta(k) for k, v in neu.items()] + [e[0] * beta(k[0]) for k, e in kc]).reshape(-1, 3) / (2 * np.pi)
     M = np.hstack([B.T, np.zeros((3, F)), np.ones((3, 1))])                # columns: l neutral, l charged, t, gap
     G = np.zeros((F, n + m + F + 1))
@@ -93,9 +108,14 @@ def forces(neu, chg, h, kY, xs=None, tev=1e3):
         lo[:, -1] = -1
         hi = -M
         hi[:, -1] = -1
-        r = linprog(np.r_[np.zeros(n + m + F), 1], A_ub=np.vstack([lo, hi, R]), b_ub=np.r_[need, -need, np.zeros(len(R))], A_eq=G if F else None, b_eq=np.full(F, 2 * np.pi * x) if F else None,
-                    bounds=[(0, np.log(Ms / tev))] * (n + m + F) + [(0, None)], method="highs")
-        if r.status == 0:
+        for o in opts:
+            E = np.zeros((len(o), n + m + F + 1))
+            for q, (i, f) in enumerate(o):
+                E[q, i], E[q, f] = 1, -1
+            r = linprog(np.r_[np.zeros(n + m + F), 1], A_ub=np.vstack([lo, hi, R]), b_ub=np.r_[need, -need, np.zeros(len(R))], A_eq=np.vstack([G, E]) if F else None, b_eq=np.r_[np.full(F, 2 * np.pi * x), np.zeros(len(o))] if F else None,
+                        bounds=[(0, np.log(Ms / tev))] * (n + m + F) + [(0, None)], method="highs")
+            if r.status:
+                continue
             best = min(best, (round(float(r.fun), 3), float(x), [float(f"{z:.3g}") for z in Ms * np.exp(-r.x[n + m:n + m + F])]))
     return best
 
@@ -132,31 +152,38 @@ if __name__ == "__main__":
             neu = np.ones(len(p), bool)
             for f in e["H"]:
                 neu &= np.abs(p @ al[f][1].T).max(1) < .5
-            N, C = pairs(content(p[neu], c, a, Y), FAMC), bound(p[~neu], c, a, Y, [al[f][1] for f in e["H"]])
+            sH = [al[f][1] for f in e["H"]]
+            un = np.zeros(len(p), bool)
+            for t in (0, 1):
+                k = ~neu & (h == t)
+                un[k] = unpaired(p[k], [c, a, *sH], Y)
+            N, C, U = pairs(content(p[neu], c, a, Y), FAMC), bound(p[~neu & ~un], c, a, Y, sH), bound(p[un], c, a, Y, sH)
             n0, n1 = nets(p[neu & (h == 0)], c, a, Y), nets(p[neu & (h == 1)], c, a, Y)
             half = tuple("".join(sorted({(3, 2, .167): "Q", (3, 1, .667): "u", (3, 1, -.333): "d", (1, 2, .5): "L", (1, 1, 1.): "e"}.get(k, "*") for k in n)) for n in (n0, n1))
             out.append({"V": o["V"], "algebra": o["algebra"], "c": r["c"], "w": r["w"], "HN": "+".join(o["algebra"][f] for f in e["H"]), **{k: e[k] for k in ("H", "node", "kY", "kY2", "z2", "Y", "charged", "fractional")},
-                        "b": [[round(11 / 3 * dual_coxeter(o["algebra"][f]), 1), round(11 / 3 * dual_coxeter(o["algebra"][f]) - 2 / 3 * sum(v[1][i] for v in C.values()), 1)] for i, f in enumerate(e["H"])], "halves": half, "extra": light(n0, n1), "neutral pairs": [[*k, v] for k, v in N.items()], "charged pairs": [[*k[0], k[1], round(v[0], 3), v[1].round(3).tolist()] for k, v in C.items()]})
+                        "b (gauge; with matter held massless)": [[round(11 / 3 * dual_coxeter(o["algebra"][f]), 1), round(11 / 3 * dual_coxeter(o["algebra"][f]) - 2 / 3 * sum(v[1][i] for v in U.values()), 1)] for i, f in enumerate(e["H"])], "halves": half, "extra": light(n0, n1), "neutral pairs": [[*k, v] for k, v in N.items()], "charged pairs": [[*k[0], k[1], round(v[0], 3), v[1].round(3).tolist()] for k, v in C.items()], "held pairs": [[*k[0], k[1], round(v[0], 3), v[1].round(3).tolist()] for k, v in U.items()]})
     seen = {}
     for x in out:
         x["single"] = len(x["H"]) == 1
         x["masses"] = "Qdu" in {"".join(c for c in h if c in "Qdu") for h in x["halves"]} and "Le" in {"".join(c for c in h if c in "Le") for h in x["halves"]}
         h = [dual_coxeter(x["algebra"][f]) for f in x["H"]]
-        k = json.dumps([x["neutral pairs"], sorted(x["charged pairs"]), x["kY"], h])
+        k = json.dumps([x["neutral pairs"], sorted(x["charged pairs"]), sorted(x["held pairs"]), x["kY"], h])
+        if not x["masses"]:
+            x["gap"] = None
+            continue
         if k not in seen:
-            seen[k] = forces({tuple(t[:3]): t[3] for t in x["neutral pairs"]}, {(tuple(t[:3]), t[3]): (t[4], t[5]) for t in x["charged pairs"]}, h, x["kY"])
+            z = {tuple(t[:3]): t[3] for t in x["neutral pairs"]}, {(tuple(t[:3]), t[3]): (t[4], t[5]) for t in x["charged pairs"]}, h, x["kY"]
+            held = {(tuple(t[:3]), tuple(t[3])): (t[4], np.array(t[5])) for t in x["held pairs"]}
+            seen[k] = forces(*z, xs=range(2, 48, 3), held=held)
+            if 0 < seen[k][0] < 5:                                      # finer steps near a meeting
+                seen[k] = forces(*z, held=held)
         x["gap"] = seen[k]
-        tests = [("4 one simple H, confined above 1 TeV", x["single"] and x["gap"][0] < 99), ("5 masses allowed (one half)", x["masses"]), ("6 no protected extra matter", x["extra"] == 0), ("7 forces", x["gap"][0] < .4)]
-        ok = True
-        for n, t in tests:
-            ok &= t
-            if ok:
-                add(n, x)
-                kY.setdefault(n, Counter())[x["kY"], x["HN"]] += 1
-        for n, t in (("any H: masses", x["masses"]), ("any H: masses, no protected", x["masses"] and x["extra"] == 0), ("any H: masses, forces", x["masses"] and x["gap"][0] < .4), ("any H: masses, no protected, forces", x["masses"] and x["extra"] == 0 and x["gap"][0] < .4), ("any H: forces", x["gap"][0] < .4)):
-            if t:
-                add(n, x)
-                kY.setdefault(n, Counter())[x["kY"], x["HN"]] += 1
+        ok = x["gap"][0] < 99
+        for n, t in (("one", x["single"]), ("any", True)):
+            for m, u in (("4 masses allowed (families in one half)", True), ("5 and H confines above 1 TeV", ok), ("6 and no protected extra matter", ok and x["extra"] == 0), ("7a forces, protected matter ignored", x["gap"][0] < .4), ("7b forces, no protected matter", x["gap"][0] < .4 and x["extra"] == 0)):
+                if t and u:
+                    add(f"{m}; {n} factor in H", x)
+                    kY.setdefault(f"{m}; {n} factor in H", Counter())[x["kY"], x["HN"]] += 1
     for k in sorted(st):
         print(k, len(st[k]), kY.get(k, Counter()).most_common(12))
     print("k_Y at the first filter (any family content):", sorted(Counter({k: sum(v for (a, _), v in kall.items() if a == k) for k in {a for a, _ in kall}}).items()))

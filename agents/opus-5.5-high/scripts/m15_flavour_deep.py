@@ -57,7 +57,8 @@ class Deep:
 
     def largest(self, tag, l, near):
         """New products of the entry within NEAR of the largest listed one."""
-        d, f, new = self.d, [self.at(x) for x in d.fields[tag]], []
+        d, new = self.d, []
+        f = [self.at(x) for x in d.fields[tag]]
         e = d.e[tag]
         top = float((e @ l + d.c[tag]).max()) if len(e) else -60.0
         if tag[0] == "F" and top < mf.TINY + 1:

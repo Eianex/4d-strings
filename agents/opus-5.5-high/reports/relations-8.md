@@ -26,3 +26,13 @@ J es el producto de las masas de W de las parejas pesadas y de los determinantes
 3. Las ramas (soluciones distintas de las mismas ecuaciones) no reparten ln J en más de 5.
 
 **Qué cuenta como fallo.** Si las tres se cumplen y ln J queda a más de 2 errores de lo pedido (0,5 a 5,7), el contenido 56 queda refutado para compañeras de 1 a 3 TeV. Si alguna no se cumple, **no hay predicción**, acierte o no el número.
+
+## 1. Borrador: lo que decide la estructura (antes de resolver)
+
+Con el U(1) h sin romper, las clases del orden 3 y las cargas h **no encajan** en el contenido 56 (`relations8_index.py`, enteros, vale para cualquier coeficiente):
+
+* d: quedan dos parejas sin masa ni desde W ni desde K; las tres d ligeras están en clases distintas (0, 0 y 6).
+* Dobletes: quedan dos parejas, con H_u de clase (0, −1) y H_d de clase (6, +1): μ no cabe ni en W ni en K.
+* Singletes con carga: sin masa solo quedan de clase t; ninguno de clase 0 puede encenderse para romper h.
+
+relations-7 aceptaba masas «desde W o desde K» sin mirar cuál, y contaba h sumando todas las clases. R9133 y R9134 necesitan corrección.

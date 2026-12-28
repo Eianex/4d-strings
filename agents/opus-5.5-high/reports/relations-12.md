@@ -1,5 +1,7 @@
 # La cuerda fija y_top = g y un cuártico entre 0 y g²/2; sin supersimetría esos valores no encajan con lo medido, y ninguna combinación (c1, c2) junta las tres escalas
 
+> **Nota (integración 46, 28 de diciembre de 2026).** Registrado como R9680 a R9690. Repetidas las 5 pruebas dirigidas: pasan. **Bajado** R9685 a *numerical*: el argumento es simbólico a un lazo, pero el 0,78 es un número a dos lazos. **Dos avisos que hay que leer con el titular:** el fallo de 3,8 σ baja a 1,8 σ con otra medida del top, añadida **después** de evaluar; y todos los vectores extra están en M_s, sin umbrales de cuerda. Las masas extra de las seis cuerdas de P3 están elegidas por un programa. Sin repetir: los recuentos de cargas de la sección 5.
+
 Tarea `relations-12`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9680 a R9690, solo propuestas. Un autor, sin revisar. Declaración previa en el commit 4fba589f, anterior a cualquier número de las secciones 3 y 4 (copiada al final). Usa [asym-planes-2.md](asym-planes-2.md), [nosusy-quarter.md](nosusy-quarter.md) y [high-scale.md](high-scale.md).
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

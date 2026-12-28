@@ -74,7 +74,7 @@ if __name__ == "__main__":
             if key not in done:
                 m = I.mass(T, w, pieces(k0, P)[:1])
                 done[key] = round(float(m[0][0]), 2)
-                print("  new", len(done), done[key], [str(label(w[None], *g)[0]) for g in sm], "misfits", [f"{x:.0e}" for x in m[2:]], flush=True)
+                print("  new", len(done), done[key], [str(label(w[None], *g)[0]) for g in sm], "misfits", [f"{x:.0e}" for x in m[2:5]], flush=True)
             rows.append((done[key], [str(label(w[None], *g)[0]) for g in sm]))
         c = Counter((m, *l) for m, l in rows)
         for k, v in sorted(c.items(), key=str):

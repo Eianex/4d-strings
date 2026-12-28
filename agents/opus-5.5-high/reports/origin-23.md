@@ -1,5 +1,7 @@
 # ORIGIN 23: la cuerda de cuatro familias aguanta, la de tres cae, y en D = 6 no se sostiene ninguna
 
+> **Nota (integración 46, 28 de diciembre de 2026).** Registrado como R9560 a R9569. Repetidas las 5 pruebas dirigidas: pasan. **Corregido con los datos guardados:** los escalares neutros de D = 6 están en **10** de las 34 cuerdas, no en 21. El programa guarda la pareja (escalares, fermiones), y las 11 supersimétricas tienen (0, 4): cuatro fermiones neutros y ningún escalar neutro (`origin23_neutral.py`). Que las 11 no fijen nada no cambia: sus masas² son cero. **El giro (¼, ¼, ½) ya está construido** (`nosusy-quarter`, sección 355 de la nota): donde aquí se dice «sin construir», léase eso. Sin repetir: las dos horas y media de masas en D₄A₁² y A₁⁶ y las de D = 6. En D = 6 se miró una sola clase de giros. El corte B ≥ 24 no está probado fuera de D₆.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9560 a R9579, solo propuestas. Revisa y continúa [origin-22.md](origin-22.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Respuesta corta.**

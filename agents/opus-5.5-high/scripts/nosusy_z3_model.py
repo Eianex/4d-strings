@@ -68,7 +68,7 @@ def shell(blocks, cap):
     out = np.zeros((1, 0))
     for x in blocks:
         n = (out * out).sum(1)[:, None] + (x * x).sum(1)[None]
-        i, j = np.nonzero(n <= cap + 1e-9)
+        i, j = np.nonzero(n <= cap + 1e-7)
         out = np.hstack([out[i], x[j]])
     return out
 
@@ -80,7 +80,8 @@ class Model:
     def __init__(self, torus, v, delta, susy=False):
         """v, delta: 25 numbers (8 + 8 + 3 x 3)."""
         self.glue = GLUE[torus]
-        self.v, self.d = np.array(v, float), np.array(delta, float)
+        assert max(np.abs(np.array(x) * 72 - np.round(np.array(x) * 72)).max() for x in (v, delta)) < 1e-4
+        self.v, self.d = (np.round(np.array(x, float) * 72) / 72 for x in (v, delta))   # stored values are rounded
         self.V = np.stack([self.v, self.d])
         self.r = np.array([[0, *PHI], [1, 0, 0, 0]])
         self.s = np.array([np.tile(SR, 3), np.zeros(9)])

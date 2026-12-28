@@ -19,3 +19,5 @@ La lista de modelos se filtra solo por: grupo con SU(3) × SU(2) × U(1), 0 taqu
 
 * Programa exacto (`nosusy_z3_masses.py`): las masas a un lazo de todos los escalares, con ambos lados como bosones libres. Controles: caso supersimétrico, todo cero; normalización y signo contra la segunda derivada de la energía (264,9 ± 1,5 frente a 265,8; −54,9 ± 0,9 frente a −55,0).
 * Primer ejemplo (punto E₆, SO(16) × SO(16), v = (1,1,−2)/3): tres clases de masa² iguales a −107,5 y dos a +232,3, en g_a²M_s²/(48π²). **No todas son positivas.** Sin U(1) anómalo.
+* Lista completa del punto E₆ con E₈ × E₈ (3117 desplazamientos de orden 6, sin sorteo): todo índice quiral es múltiplo de 3; 144 casos con SU(5) y exactamente tres familias.
+* **Modelo 1159**, SU(5) × SU(2) × SU(3) × SU(6) × SU(7) × U(1)⁴, tres familias: ninguna dirección plana baja a un lazo (pendiente +40,6), y el mínimo tiene todas las masas positivas. Pendiente de repasar. SU(5) queda sin romper.

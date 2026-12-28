@@ -1,22 +1,7 @@
-# (borrador) Sin supersimetría, giro de orden 3: ¿cabe el grupo del Modelo Estándar en el propio punto?
+# Sin supersimetría sí cabe el Modelo Estándar en el propio punto, pero ninguna cuerda junta las fuerzas y conserva las masas
 
-`opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9200 a R9219, solo propuestas. Borrador: nada de esto está comprobado todavía.
+`opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9200 a R9213, solo propuestas. Continúa [nosusy-z3.md](nosusy-z3.md). Un autor, un código, sin revisar.
 
-## Observables reservados (escritos antes de mirar ningún modelo)
+**Palabras.** Todas las cuerdas de este informe tienen D = 4, un giro de orden 3 solo en el lado derecho y sin supersimetría. L es el retículo izquierdo, de rango 22. V es el vector que define la cuerda: 4V acompaña al giro y 3V a h, el elemento que rompe la supersimetría. Una *mitad* es la parte de la cuerda sin girar por h (mitad 0) o girada por h (mitad 1). Una *pareja extra* es un fermión de más con su compañero de carga opuesta. k_Y es la normalización de la hipercarga: 5/3 es la de SU(5), y en la escala de cuerda sen²θ = 1/(1 + k_Y). «Cargas enteras» quiere decir que toda partícula **sin masa** tiene la carga eléctrica que corresponde a su color.
 
-Se pide solo: grupo SU(3) × SU(2) × U(1), tres familias netas exactas y cargas eléctricas enteras de lo que no tiene masa ni color. Lo demás es prueba, no filtro:
-
-1. k_Y (¿sale 5/3?).
-2. Número y tipo de parejas extra, y Λ/K contra el filtro de las fuerzas (entre −0,22 y −0,06, K > 0).
-3. Si las parejas extra pueden ganar masa sin escalares encendidos.
-4. Número de dobletes de Higgs escalares y signo de su masa a un lazo.
-5. Signo de la masa² de todos los demás escalares y direcciones planas (con las copias).
-6. Escalares de color que desintegren el protón.
-7. N_b − N_f y energía del vacío.
-8. Grupo oculto.
-
-## Plan sobre papel
-
-* Bosones de gauge solo en el sector sin girar: G = raíces de L que conservan v y delta.
-* Contenido quiral = contenido supersimétrico de (L, v) menos el de (L', v), con L' el vecino de L por delta.
-* Todas las raíces de L dan algún estado sin masa; por eso el vector w de la carga eléctrica está en el dual del retículo de raíces de L.
+@@TABLE@@

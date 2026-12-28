@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741
 """Summary of the searches of pointed vacua (task relations-9): lines of relations9_general.py and relations9_vertex.py put in one small table.
 
 Per content (one character): heavy pairs, the best set that STANDS (F solvable for generic coefficients, no neutral product, every charge broken,

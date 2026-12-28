@@ -1,6 +1,25 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, quinta sesión): varios campos juntos mantienen el equilibrio
+## Lo último (28 de diciembre, sexta sesión): el espín limita el número de copias
+
+Imaginemos tres fermiones que tienen las mismas cargas, incluso las que
+no hemos medido. Suponemos además que en uno de los dos sentidos en que
+viajan las excitaciones de la cuerda toda la energía interna disponible
+se dedica a esas cargas. En el otro sentido podemos reunir las tres
+copias en un cálculo y sumar sus espines.
+
+La energía disponible en ese cálculo crece en proporción al número de
+copias. La que exige el espín crece con su cuadrado. Cuantas más
+dimensiones espaciales hay, más cuesta mantener los espines alineados.
+En seis dimensiones caben como máximo dos copias de este tipo. En cuatro
+caben hasta cuatro. Si una plaza la ocupa la simetría que relaciona
+bosones y fermiones, quedan como máximo tres para la materia.
+
+El argumento da además una prueba para descartar candidatos usando las
+cargas de otras partículas. Es una deducción bajo hipótesis. Ignoramos
+si las tres familias observadas cumplen las condiciones iniciales.
+
+## 28 de diciembre (quinta sesión): varios campos juntos mantienen el equilibrio
 
 En una construcción de cuatro dimensiones, los campos se agrupan según
 qué tres de nueve componentes internas llevan. Ninguna clase por separado

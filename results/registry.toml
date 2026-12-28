@@ -36272,3 +36272,27 @@ date = "2026-12-28"
 depends_on = ["R2411"]
 assumptions = ["Same extracted weights and canonical approximation as R2411. Perturbative letter coverage rule of origin-9. Neither global distance nor tower established."]
 evidence = ["tests/test_astra_mixed_closure.py::test_mixed_ray", "notes/astra-mixed-closure.md"]
+
+[[result]]
+id = "R2413"
+title = "Transverse spin cost gives N(D-2) at most eight for mutually local free-left Ramond copies at one spin weight"
+owner = "astra"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Unitary transverse RNS, unique vacuum, common pure left exponential of norm squared two, ordinary factorized graded locality including conjugates. Subtract a supercharge only if independent at the same spin."]
+evidence = ["notes/astra-spin-budget.md", "tests/test_astra_spin_budget.py::test_spin_budget", "tests/test_astra_spin_budget.py::test_free_spinors"]
+
+[[result]]
+id = "R2414"
+title = "Saturated four-dimensional spin product requires integral pairing of a Ramond probe with 4p or with 3p for three matter copies plus an independent supercharge"
+owner = "astra"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2413"]
+assumptions = ["Nonzero product local with the probe, pure exponential left monodromy, unique weight-zero transverse vacuum. Necessary only."]
+evidence = ["notes/astra-spin-budget.md", "tests/test_astra_spin_budget.py::test_saturation_probe"]

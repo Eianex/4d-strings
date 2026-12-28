@@ -8,8 +8,8 @@ the dual of an assignment, linear in l once the potentials are variables.
 Demands (names in ALL):
   D       D = 0 of the 22 charges with the anomalous term, linearised in a trust region, and the off-diagonal hidden generator
   F       in each of the 28 equations the two largest products, neither a multiple of the other, within a factor SLACK
-  forces  one loop, |miss| <= 0.5 in each 1/alpha, x near that of the sizes, m_S free in MSR; every heavy pair above 3 m_S
-  proton  the three channels of the d pairs below the limits, with the light states of each family
+  forces  one loop, |miss| <= 0.5 in each 1/alpha, x near that of the sizes, m_S free in MSR (1e5 to 6e8 GeV: the Higgs mass with tan beta between 1.5 and 3); every heavy pair above 3 m_S
+  proton  the three channels of the d pairs below the limits, with the light states of each family, and p -> nu K by the extra Q pair at m_S
   up, down, lepton   the three Yukawas of each, at the string scale, tan beta about 1.6, within a factor TOL
   ckm     V_cb, V_ub, V_td not above TOL times the measured value; V_cb not below it / TOL
   nu      heaviest neutrino 0.05 eV within a factor TOL (seesaw with the 47 neutral fields and the direct term)
@@ -22,22 +22,41 @@ import os
 import pickle
 import sys
 import time
+from math import factorial
 
 import m15_window as mw
 import numpy as np
 import scipy.sparse as sp
-from scipy.optimize import linear_sum_assignment, linprog
+from scipy.optimize import Bounds, LinearConstraint, linear_sum_assignment, linprog, milp
 
 G, LG = float(np.log(mw.GST * mw.mv.LAM)), float(np.log(mw.GST))
-SHIFT = {"F": -2, "mass": -1, "Y": 0, "T": 0, "NN": -1, "LNH": 0, "LLHH": 1}
+SHIFT = {"F": -2, "mass": -1, "Y": 0, "T": 0, "NN": -1, "LNH": 0, "LLHH": 1, "XQQH": 1, "XbudH": 1}
 Y0 = {"up": np.array([0.56, 0.56 * 2.6e-3, 0.56 * 5e-6]), "down": 0.011 * np.array([1, 1.8e-2, 9e-4]), "lepton": 0.015 * np.array([1, 6e-2, 2.9e-4])}
 CKM = {"cb": 0.04, "ub": 0.0037, "td": 0.0086}
 NU = 0.05                                                                   # eV
 VU = 174 * np.sin(np.arctan(1.6))
+FIT = ("D", "F", "forces", "proton", "up2", "down2", "cb", "nu", "order")     # RESERVED, never imposed: y_tau / y_b, the ratios of the leptons, u / c, d / s, V_us, V_ub, V_td
 ALL = ("D", "F", "forces", "proton", "up", "down", "lepton", "ckm", "nu", "order")
 AMP = {k: float(np.sqrt(6.582e-25 / (v * 3.156e7) / (0.938 / 32 / np.pi)) / 0.1) for k, v in mw.LIMIT.items()}      # GeV^-2
 NO = -1e4
 SETS = mw.Matter.SETS
+
+
+# Size of a coefficient of degree k in units of g_st^(k-2): "drawn" = the law (g_st Lambda)^(k-3) of the older tasks; "measured" = the median of the calculated coefficients of F (172 of degree 5, 6 and 7, task m15-exact): it stops growing at degree 4
+LAW = os.environ.get("M15_LAW", "measured")
+COEF = mw.DATA / "m15_flavour_known.json"
+STEPS = np.array([0, 0.9, 0.45, 0.147, 0.06])
+
+
+def law(k):
+    k = np.asarray(k, float)
+    if LAW != "measured":
+        return (k - 3) * G
+    t = np.log(np.r_[1, STEPS[1:]]) + np.arange(5) * G
+    return t[np.minimum(k - 3, 4).astype(int)]
+
+
+GD, ROOF = (0.0, 0.5) if LAW == "measured" else (G, 0.4)                       # growth in a neutral product, largest vev allowed
 
 
 class Data:
@@ -47,7 +66,16 @@ class Data:
         self.n = len(self.names)
         self.fields = {t: f for t, (f, _) in z["terms"].items()}
         self.e = {t: e.astype(float) for t, (_, e) in z["terms"].items()}
-        self.c = {t: (e.sum(1) + SHIFT[t[0]]) * G for t, e in self.e.items()}
+        self.c = {t: law(e.sum(1) + SHIFT[t[0]] + 3) for t, e in self.e.items()}
+        self.known = {}
+        if LAW == "measured":                                                  # calculated coefficients of F (cubic and quartic ones are within a factor 2 of the law)
+            for r in json.load(open(COEF))["rows"]:
+                x = np.bincount([self.names.index(v) for v in r["vevs"]], minlength=self.n)
+                t = "F", r["F of"]
+                k = np.flatnonzero((self.e[t] == x).all(1))
+                if r["r"] is not None and len(k):
+                    self.c[t][k[0]] = np.log(max(abs(r["r"]), r["error"]) / np.prod([float(factorial(int(a))) for a in x])) + (r["degree"] - 3) * G
+                    self.known[t, int(k[0])] = r["r"]
         k = np.abs(self.q).max(1) > 1e-12
         self.q, self.d0 = self.q[k], self.d0[k]
         self.pairs = [np.argwhere(np.abs(np.triu(g)) > 1e-9) for g in self.g]
@@ -55,13 +83,14 @@ class Data:
 
     def add(self, tag, e):
         self.e[tag] = np.vstack([self.e[tag], e])
-        self.c[tag] = (self.e[tag].sum(1) + SHIFT[tag[0]]) * G
+        self.c[tag] = np.r_[self.c[tag], law(e.sum(1) + SHIFT[tag[0]] + 3)]
 
 
 class LP:
     """Variables, rows a x <= b with an optional violation, minimal sum of the violations."""
 
     def __init__(self):
+        self.whole = []
         self.lo, self.hi, self.cost, self.r, self.v, self.a, self.b, self.tags, self.soft = [], [], [], [], [], [], [], [], {}
 
     def new(self, n=1, lo=-np.inf, hi=np.inf, cost=0.0):
@@ -94,6 +123,10 @@ class LP:
         self.b += (-c).tolist()
 
     def solve(self, seconds=120):
+        if self.whole:
+            z = np.zeros(len(self.lo))
+            z[self.whole] = 1
+            return milp(self.cost, constraints=LinearConstraint(sp.csr_matrix((self.a, (self.r, self.v)), shape=(len(self.b), len(self.lo))), -np.inf, self.b), bounds=Bounds(self.lo, self.hi), integrality=z, options={"time_limit": seconds, "mip_rel_gap": 0.02})
         A = sp.csr_matrix((self.a, (self.r, self.v)), shape=(len(self.b), len(self.lo)))
         s = linprog(self.cost, A_ub=A, b_ub=self.b, bounds=np.c_[self.lo, self.hi], method="highs-ipm" if os.environ.get("IPM") else "highs", options={"time_limit": seconds})
         return s
@@ -137,11 +170,11 @@ def assignment(w, heavy_r, heavy_c, k):
 class Program:
     """The programme at the point L; EVAL: the true value of every quantity there."""
 
-    def __init__(self, d, l, names=ALL, radius=1.0, tol=3.0, slack=3.0, roof=0.4, dress=0.5, msr=(4e7, 6e8), low=-20.0, extra=None):
+    def __init__(self, d, l, names=ALL, radius=1.0, tol=3.0, slack=3.0, roof=ROOF, dress=0.5, msr=(1e5, 6e8), low=-20.0, extra=None, free=False, force=None):
         self.d, self.l, self.names, self.p, self.tol, self.slack = d, np.asarray(l, float), set(names), LP(), np.log(tol), np.log(slack)
         self.kw = {"radius": radius, "roof": roof, "dress": dress, "msr": msr, "low": low}
         p, n = self.p, d.n
-        self.memo = {}
+        self.memo, self.free, self.force = {}, free, force or {}
         self.lv = p.new(n)
         p.lo[:n], p.hi[:n] = np.maximum(self.l - radius, low).tolist(), np.minimum(self.l + radius, np.log(roof)).tolist()
         p.lo[:n] = np.minimum(p.lo[:n], p.hi[:n]).tolist()
@@ -215,7 +248,14 @@ class Program:
         return x, a
 
     def build(self, dress, msr, extra):
-        d, p, on = self.d, self.p, self.names
+        d, p, on = self.d, self.p, set(self.names)
+        part = {"up": range(3), "down": range(3), "lepton": range(3)}
+        for s in ("up", "down"):                                               # up2, down2: third and second family only; cb: V_cb only
+            if s + "2" in on:
+                on.add(s)
+                part[s] = range(2)
+        only_cb = "cb" in on
+        on |= {"ckm"} if only_cb else set()
         U = lambda t: None if (x := self.up(t)) is None else [ONE(x)]  # noqa: E731
         mass = lambda b, i, j: ("mass", b, i, j)  # noqa: E731
         # Higgs components
@@ -308,7 +348,7 @@ class Program:
         px = lambda s, k: ({}, 0.0) if P[s][k][0] is None else ONE(P[s][k][0])  # noqa: E731
         for s in ("up", "down", "lepton"):
             if s in on:
-                for k in range(3):
+                for k in part[s]:
                     y = np.log(Y0[s][k]) - LG
                     self.between(plus((px(s, k + 1), 1), (px(s, k), -1)), y - self.tol, y + self.tol, s)
 
@@ -351,7 +391,7 @@ class Program:
             cb = {(i, j): u3v[i] + d3v[j] for i in range(3) for j in range(3) if i != j}
             for i, j in cb:
                 self.le(plus((c3u[i], 1), (c3d[j], 1)), np.log(CKM["cb"]) + self.tol, "ckm")
-            for i in range(3):
+            for i in () if only_cb else range(3):
                 self.le(plus((c3u[i], 1), (qd1[i], 1)), np.log(CKM["td"]) + self.tol, "ckm")
                 self.le(plus((qu1[i], 1), (c3d[i], 1)), np.log(CKM["ub"]) + self.tol, "ckm")
             i, j = max(cb, key=cb.get)
@@ -359,6 +399,7 @@ class Program:
             b, g = max(((x, y) for x in range(4) for y in range(4) if x != y), key=lambda z: vd[j, z[0]] + vd[3, z[1]])
             self.le(plus((lu[i][a], -1), (px("up", 1), 1), (ld[j][b], -1), (ld[3][g], -1), (px("down", 1), 1)), -np.log(CKM["cb"]) + self.tol, "ckm")
             out["CKM: cb, ub, td"] = [float(np.exp(max(cb.values()))), float(np.exp(max(qu1v[i] + d3v[i] for i in range(3)))), float(np.exp(max(u3v[i] + qd1v[i] for i in range(3))))]
+            out["CKM: components of u1, d1, t, b along Q25, Q38, Q64"] = [[float(np.exp(x)) for x in v] for v in (qu1v, qd1v, u3v, d3v)]
             out["CKM: us"] = float(np.exp(max(self.two(vu, vd, P, i, j, qu1v, qd1v) for i in range(3) for j in range(3) if i != j)))
         blocks = {}
         if on & {"forces", "proton"}:                                          # square blocks of the d pairs with inverses
@@ -428,6 +469,8 @@ class Program:
                 v = float(np.exp((Z[a][1] + Z[b][1]).max() - lim))
                 out["proton: amplitude / limit"][name] = max(v, out["proton: amplitude / limit"].get(name, 0))
         ms = self.ms = p.new(lo=np.log(msr[0] / 1e8), hi=np.log(msr[1] / 1e8))      # ln(m_S / 1e8 GeV)
+        if "proton" in on:
+            self.squark(ms, u1, d12, d1, qd12, qd1x, qu1x, L_any, V, hu, hu_val, Nu, nu_val, hd, hd_val, Nd, nd_val)
         if "forces" in on:
             self.D |= {"d71": (P["down"][0][0], 1), "L46+e": (P["lepton"][0][0], 4)}
             for b in ("e75", "W"):
@@ -448,6 +491,9 @@ class Program:
                     f = float(mw.B[mw.BLOCKS[b][0]][a])
                     e = plus((e, 1), (({x: 1.0}, r * LG), f))
                 self.between(e, -0.5, 0.5, "forces")
+            dv = {"Hu": nu_val, "Hd": nd_val, "T": blocks["T"][2][0], "Tb": blocks["Tb"][2][0], "d71": P["down"][0][1][0], "L46": float(sec["lepton"][2][:4, 7].max()), "e": P["lepton"][0][1][0] - float(sec["lepton"][2][:4, 7].max()), "e75": self.top(mass("e75", 0, 0))[0], "W": self.top(mass("W", 0, 0))[0]}
+            out["ln(M_s / mass), sum by block"] = {b: round(-v - self.D[b][1] * LG, 1) for b, v in dv.items()}
+            out["forces, miss, x, m_S"] = self.miss(dv, msr)
             floor = np.log(3e8 / mw.MS) - LG                                    # at m_S = 1e8, plus ln(m_S / 1e8)
             for b in ("d71", "L46", "e75", "W", "Hd"):
                 self.le(({ms: 1.0, self.D[b][0]: -1.0}, 0.0), -floor, "forces", 0.2)
@@ -468,7 +514,20 @@ class Program:
                 x = self.up(t)
                 o = np.argsort(-v)[:2]
                 out["F: worst gap"][t[1]] = float(v[o[0]] - v[o[1]])
-                for i in o:
+                r = self.radius * e.sum(1)
+                keep = np.flatnonzero(v + r >= np.sort(v - r)[-2] - self.slack - 3) if self.free else []
+                if len(keep) > 2:                                              # which two products lead is left to whole numbers
+                    h, zs = p.new(lo=0.0, cost=0.5), []
+                    p.soft.setdefault("F", []).append(h)
+                    for i in keep:
+                        z = p.new(lo=0.0, hi=1.0)
+                        p.whole.append(z)
+                        zs.append(z)
+                        big = float((v + r).max() - (v - r)[i])
+                        self.le(plus((ONE(x), 1), (({int(j): float(e[i, j]) for j in np.flatnonzero(e[i])}, float(c[i])), -1), (ONE(h), -1), (ONE(z), big)), self.slack + big)
+                    p.le([(z, -1.0) for z in zs], -2.0)
+                    continue
+                for i in self.force.get(t[1], o):
                     self.le(plus((ONE(x), 1), (({int(j): float(e[i, j]) for j in np.flatnonzero(e[i])}, float(c[i])), -1)), self.slack, "F", 0.5)
         if "D" in on:
             v2 = np.exp(2 * self.l)
@@ -490,10 +549,54 @@ class Program:
         if "order" in on:
             for e in d.dress:
                 k = np.flatnonzero(e)
-                p.le([(int(i), float(e[i])) for i in k], np.log(dress) - e.sum() * G, "order")
-            out["largest neutral product"] = float(np.exp((d.dress @ self.l + d.dress.sum(1) * G).max()))
+                p.le([(int(i), float(e[i])) for i in k], np.log(dress) - e.sum() * GD, "order")
+            out["largest neutral product"] = float(np.exp((d.dress @ self.l + d.dress.sum(1) * GD).max()))
         for name, (e, lo, hi) in extra.items():
             self.between(e, lo, hi, name)
+
+    def squark(self, ms, u1, d12, d1, qd12, qd1, qu1, La, V, hu, hu_val, Nu, nu_val, hd, hd_val, Nd, nd_val):
+        """p -> nu K through the scalar of the extra Q pair at m_S: (X L d) (X Q Q H_d)* v_d / (M m_S^2) and (X L d) (Xb u d H_u) v_u / (M m_S^2) (the second needs the mixing of X and Xb, taken of size m_S^2)."""
+        p, r = self.p, {}
+        for name, w, wv in (("s", d12, V["d12"]), ("d", d1, V["d1"])):             # X L d with an s or a d
+            x, b = p.new(lo=-600.0), NO
+            for i in range(4):
+                for j in range(4):
+                    t = "T", "X", "L", "d", 0, i, j
+                    if self.up(t) is not None:
+                        self.le(plus((ONE(self.up(t)), 1), (La[i], 1), (w[j], 1), (ONE(x), -1)), 0.0)
+                        b = max(b, self.top(t)[0] + V["La"][i] + wv[j])
+            r[name] = x, b
+        for name, w, wv, ww, wwv in (("s", qd12, V["qd12"], d12, V["d12"]), ("d", qd1, V["qd1"], d1, V["d1"])):    # the other end: u d or u s
+            x, b = p.new(lo=-600.0), NO
+            for i, j in ((i, j) for i in range(3) for j in range(3) if i != j):
+                for k in range(2):
+                    t = "XQQH", min(i, j), max(i, j), k
+                    if self.up(t) is not None:
+                        c = float(np.log(VU / 1.6))
+                        self.le(plus((ONE(self.up(t)), 1), (qu1[i], 1), (w[j], 1), (ONE(hd[k]), 1), (ONE(Nd), -1), (ONE(x), -1)), -c)
+                        b = max(b, self.top(t)[0] + V["qu1"][i] + wv[j] + hd_val[k] - nd_val + c)
+            for i in range(3):
+                for j in range(4):
+                    for k in range(3):
+                        t = "XbudH", i, j, k
+                        if self.up(t) is not None:
+                            c = float(np.log(VU))
+                            self.le(plus((ONE(self.up(t)), 1), (u1[i], 1), (ww[j], 1), (ONE(hu[k]), 1), (ONE(Nu), -1), (ONE(x), -1)), -c)
+                            b = max(b, self.top(t)[0] + V["u1"][i] + wwv[j] + hu_val[k] - nu_val + c)
+            r["end " + name] = x, b
+        lim = np.log(AMP["T: p to nu K"]) + np.log(mw.MS * 1e16) - 3 * LG
+        for a, b in (("s", "end d"), ("d", "end s")):
+            self.le(({r[a][0]: 1.0, r[b][0]: 1.0, ms: -2.0}, 0.0), lim, "proton")
+        self.out["extra Q pair: least m_S for the proton"] = float(1e8 * np.exp(0.5 * (max(r["s"][1] + r["end d"][1], r["d"][1] + r["end s"][1]) - lim)))
+
+    def miss(self, dv, msr):
+        """Least largest |miss| of the three 1/alpha with x and m_S free in their ranges."""
+        k1, r = np.asarray(mw.rt.SUSY) / 2 / np.pi + mw.B["Q"], np.array(mw.balance({}, 1e8)[0], float)
+        for b, v in dv.items():
+            r = r + mw.B[mw.BLOCKS[b][0]] * (v + self.D[b][1] * LG)
+        rows = np.vstack([np.c_[-sg * mw.rt.K, sg * k1, -np.ones(3)] for sg in (1, -1)])
+        s = linprog([0, 0, 1], A_ub=rows, b_ub=np.r_[-r, r], bounds=[(0.75 * mw.XST, 1.25 * mw.XST), tuple(np.log(np.array(msr) / 1e8)), (0, None)], method="highs").x
+        return [float(s[2]), float(s[0]), float(1e8 * np.exp(s[1]))]
 
     def reduced(self, v, hr, hc, k, skip_r, skip_c):
         keep_r, keep_c = [i for i in range(v.shape[0]) if i != skip_r], [j for j in range(v.shape[1]) if j != skip_c]
@@ -659,7 +762,7 @@ def main(terms, out, starts, seed, names=",".join(ALL)):
     first = [(k, v[0]) for k, v in stored(d).items()]
     for s in range(int(starts)):
         name, l = first[s] if s < len(first) else (f"random {s}", np.log(rng.uniform(0.02, 0.4, d.n)))
-        b = descend(d, np.clip(l, -19, np.log(0.4)), names)
+        b = descend(d, np.clip(l, -19, np.log(ROOF)), names)
         if b is None:
             continue
         e = Program(d, b[1], names).out

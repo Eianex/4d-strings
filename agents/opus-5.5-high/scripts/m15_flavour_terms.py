@@ -16,7 +16,7 @@ import m15_window as mw
 import numpy as np
 from generic_count_lib import inside
 
-VEVS = {"F": 9, "mass": 9, "Y": 8, "T": 8, "NN": 8, "LNH": 8, "LLHH": 7}
+VEVS = {"F": 9, "mass": 9, "Y": 8, "T": 8, "NN": 8, "LNH": 8, "LLHH": 7, "XQQH": 7, "XbudH": 7}
 
 
 def minimal(rows, n):
@@ -43,6 +43,11 @@ def fields(p):
             f = [s[k][i] for k, i in zip(kinds, ix, strict=True)]
             if len(set(f)) == 3 and (kinds != ("Tb", "Q", "Q") or ix[1] < ix[2]):
                 out["Y" if kinds[-1] in ("Hu", "Hd") else "T", *kinds, *ix] = f
+    for i, j, k in itertools.product(range(3), range(3), range(2)):            # exchange of the extra Q pair: X Q Q H_d and Xb u d H_u
+        if i < j:
+            out["XQQH", i, j, k] = ["116.0", s["Q"][i], s["Q"][j], s["Hd"][k]]
+    for i, j, k in itertools.product(range(3), range(4), range(3)):
+        out["XbudH", i, j, k] = ["98.0", s["u"][i], s["d"][j], s["Hu"][k]]
     b = m.lattice(p.t.on)
     N = [nm[j] for j, t in enumerate(m.type) if t == "1" and not inside(b, m.x[j]) and not inside(b, m.t - m.x[j])]
     for i, j in itertools.combinations_with_replacement(range(len(N)), 2):

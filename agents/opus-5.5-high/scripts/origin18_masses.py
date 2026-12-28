@@ -95,7 +95,7 @@ class A8:
                         continue
                     e = tuple(1 if t % 3 == 1 else -1 for t in third)
                     if e in SIGNS:
-                        s.append((e, q, "(%s,%s)" % tuple({1: "9", 8: "9b", 0: "1"}[d] for d in (d1, d2)), 81 if d1 else 1))
+                        s.append((e, q, "(" + ",".join({1: "9", 8: "9b", 0: "1"}[d] for d in (d1, d2)) + ")", 81 if d1 else 1))
         seen = {}
         for x in s:
             seen.setdefault(tuple(np.round(x[1], 6) + 0.), x)
@@ -179,11 +179,11 @@ if __name__ == "__main__":
             pick = [next(x for x in sc if x[0] == e) for e in SIGNS] if S.name == "SU(3)^9" else sc
             for x, y, _ in ms.nodes():
                 chk, tau = [], complex(x, y)
-                v.append(ms.zint(lambda z, tau=tau: func(S, pick, z, tau), tau, check=chk))
+                v.append(ms.zint(lambda z, tau=tau, S=S, pick=pick: func(S, pick, z, tau), tau, check=chk))
                 cur.append(current(S, pick, tau))
                 if "-v" in sys.argv:
                     print("  tau", np.round(tau, 3), "tau2 int F", v[-1].real.round(3).tolist(), "current", cur[-1].round(4).tolist(), "|z|^-4", abs(chk[0][0]).round(2).tolist()[:1], "|z|^-2", abs(chk[0][1]).max().round(6), flush=True)
             v, cur, nd = np.array(v), np.array(cur), ms.nodes()
             sm, err, pole = ms.integrate(v, nd)[0] * FAC, ms.spread(v, nd) * abs(FAC), ms.integrate(cur, nd)[0] * 3 / PI
             for x, a, b, c in zip(pick, sm, err, pole, strict=True):
-                print("  ", x[2], x[0], "smooth", round(float(a), 3), "+-", round(float(b), 3), "pole", round(float(c), 3), "total", round(float(a + c), 3), flush=True)
+                print("  ", x[2], x[0], "smooth", round(float(a), 3), "+-", round(float(b), 3), "pole", round(float(c), 3), "total", round(float(a + c), 3), "| by the lemma: smooth = pole / 2, total", round(float(1.5 * c), 2), flush=True)

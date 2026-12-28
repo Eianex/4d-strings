@@ -14,7 +14,7 @@ import numpy as np
 from nosusy_z3_masses import theta1
 from origin11_v8 import FS
 from origin11_v8 import F as FT
-from origin18_masses import FAC, SIGNS, A8, Golay, current, func
+from origin18_masses import A8, FAC, SIGNS, Golay, current, func
 
 PI = np.pi
 US = [(0, 1), (1, 0), (1, 1), (1, 2)]

@@ -120,7 +120,7 @@ El orden es un juicio mío, sobre cuántas puertas quedan abiertas. Común a los
 - Segundo programa (`nosusy_nine_check.py`), con otra construcción del espectro y otra regla de acoplos, en tres cuerdas: (10,124,135,10,9), (21,123,126,4,20) y (23,23,136,8,15). Coinciden espectro, energía, número de fermiones con masa, todas sus masas y generadores sin romper.
 - La anomalía se anula: en las nueve, la suma de cubos de las cargas factoriza con la misma razón 1/4 y la hipercarga es ortogonal al U(1) anómalo. El vector del término lineal de los escalares **no** es paralelo al de la anomalía; sin supersimetría no tienen por qué serlo.
 - Invariancia gauge del potencial (1e-14) y gradiente (1e-6 o mejor).
-- Integración directa de la masa en (21,23,130,9,20), independiente del conteo: en curso para el resto; en tres campos difiere en −0,10, −0,10 y −0,04, así que el escalar de 0,28 sigue siendo positivo.
+- Integración directa de la masa de un lazo, independiente del conteo, en ocho campos de (21,23,130,9,20), (21,123,126,4,20) y (10,124,135,10,9). Las diferencias van de −0,14 a −0,03, siempre del mismo signo. Es el error conocido de esa integral, que higgs-zero ya midió en 0,1. Ningún signo cambia: el escalar de 0,28 sigue siendo positivo.
 - `nosusy_nine_test.py`: 6 pruebas pasan. `ruff` limpio. No se han lanzado pytest completo ni Lean.
 
 ## Límites

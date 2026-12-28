@@ -12,7 +12,7 @@ import numpy as np
 from origin21_quarter import niemeier
 from origin22_half import Left
 from origin22_points import model
-from origin23_torus import Integrator, Torus, scalar_masses
+from origin23_torus import Integrator, Torus, pairs, physical, pieces, scalar_masses
 
 DATA = Path(__file__).parents[1] / "data"
 
@@ -47,10 +47,11 @@ if __name__ == "__main__":
         V, n0 = I.energy(T)
         n = sum(x[2] for x in rows)
         assert n == r["scalars"], (n, r["scalars"])
-        done[str(i)] = {"lattice": r["lattice"], "group": r["group"], "T": len(r["T"]), "families": r["families"], "V": float(V), "tail": float(n0),
+        ph = [physical(np.array(x[1]), pieces(np.array(x[1]), pairs(M)), x[3]) for x in rows]
+        done[str(i)] = {"lattice": r["lattice"], "group": r["group"], "T": len(r["T"]), "families": r["families"], "lowest": round(float(min(x[0] for x in ph)), 3), "V": float(V), "tail": float(n0),
                         "masses": sorted([list(x[0]), x[1], x[2], [round(float(z), 3) for z in x[3]], [round(float(z), 2) for z in x[4]]] for x in rows),
                         "errors": [float(max(x[j] for x in rows)) for j in (5, 6, 7)]}
         path.write_text(json.dumps(done))
-        lo = min(min(x[3]) for x in rows)
-        print(i, r["lattice"], r["group"], r["families"].get("SU(5)"), "scalars", n, "lowest", round(float(lo), 2), "highest", round(float(max(max(x[3]) for x in rows)), 2), "V", round(float(V), 4),
+        lo = done[str(i)]["lowest"]
+        print(i, r["lattice"], r["group"], r["families"].get("SU(5)"), "scalars", n, "lowest", round(float(lo), 2), "highest", round(float(max(x[1] for x in ph)), 2), "V", round(float(V), 4),
               "errors", done[str(i)]["errors"], round(time.time() - t0), "s", flush=True)

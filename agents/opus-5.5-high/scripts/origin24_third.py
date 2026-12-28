@@ -3,7 +3,7 @@ r"""D = 6, turn (1/3, 1/3) with h: search of the shifts v (order 3) and d (order
 
 v in the dual of L is excluded: there g would act on the right side only, and w = 0 in its sectors brings back neutral scalars.
 Conditions: no left vector of norm 5/3 in L* + d and L* + v + d, none of norm 1 with whole v.w in L + d, v whole on every root with whole d.alpha.
-Run: python FILE LEFTS.pkl OUT.pkl [SECONDS PER LATTICE] [strict | any] [NUMBERS OF ROOTS] [WANTED]      (any: charged untwisted scalars allowed)
+Run: python FILE LEFTS.pkl OUT.pkl [SECONDS PER LATTICE] [strict | any] [NUMBERS OF ROOTS] [WANTED] [SEED]      (any: charged untwisted scalars allowed)
 """
 import pickle
 import sys
@@ -119,7 +119,7 @@ def search(L, limit, rng, steps=60, want=3, strict=True):
 
 
 if __name__ == "__main__":
-    C, rng, out = Class("1/3,1/3 A2^2"), np.random.default_rng(0), []
+    C, rng, out = Class("1/3,1/3 A2^2"), np.random.default_rng(int(sys.argv[7]) if len(sys.argv) > 7 else 0), []
     with open(sys.argv[1], "rb") as f:
         Ls = sorted(pickle.load(f), key=lambda L: abs(len(L.roots()) - 240))
     for L in Ls:

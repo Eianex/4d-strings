@@ -121,6 +121,15 @@ def flat(p, y):
     return w[int((s > 1e-8 * s[0]).sum()) :]
 
 
+def sharp(p, y):
+    """(V, y) in 70 digits.  Zero.sharp wants the matrix with the D of the hidden roots not rescaled (m15_exact_zero.scaled rescales them: then V stops near 1e-38)."""
+    old, p.every = p.every, lambda z: type(p).every(p, z)
+    try:
+        return p.sharp(y, steps=12)
+    finally:
+        p.every = old
+
+
 def walk(P, y, sign, steps=120, width=0.25, floor=1e-6, roof=0.6):
     """Along the zeros of F and D towards larger (sign 1) or smaller S: [(S, lightest heavy pair, largest vev)]."""
     p, n = P.p, P.n
@@ -174,7 +183,7 @@ def report(top, seeds, starts, walks, out="relations10_point.json", names=None):
             r = {"draw": seed, "S": s, "|dS| on the flat directions": float(np.linalg.norm(N @ g)), "dS/dln|v| of the last two fields": t, "real flat directions": p.flat(y)[0], "change of S for a factor e in every drawn coefficient": float(np.sqrt((pull**2).sum())),
                  "the same by degree": {k: round(float(np.sqrt(sum(b**2 for a, b in q.items() if len(a) == k))), 2) for k in sorted({len(a) for a in q})}, "terms of F by degree": r8.ez.series(p, y), "yukawas to 6 vevs": {a: b.tolist() for a, b in yuk.items()}, "lightest heavy pair": min(float(v.min()) for v in m.values()), "vevs least, largest": [float(np.exp(y[: P.n].min())), float(np.exp(y[: P.n].max()))]}
             if k < int(walks):
-                V, z = p.sharp(y)
+                V, z = sharp(p, y)
                 r["V in 70 digits"] = mv.mp.nstr(V, 3)
                 for name, sg in (("up", 1), ("down", -1)):
                     w = walk(P, y, sg)

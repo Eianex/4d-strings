@@ -86,6 +86,26 @@ class Chamber:
         a = {w: sum((v @ y > 0) if w == 0 else (v @ y < 0) for u, v, _ in self.roots if u == w) for w in (0, 3)}
         return int((self.C @ y > 0).sum()) - self.r - a[0] - int((self.f @ y < 0).sum()) + a[3]
 
+    def implied(self, S, on, rng):
+        """One equation per identity, by elimination: it follows from the others where every field of S is on."""
+        A = np.zeros((0, len(self.F)))
+        for w, _, h in self.roots:
+            if w == 3:
+                v = np.zeros(len(self.F))
+                for i, j in h:
+                    if S[i] and on[j]:
+                        v[j] = rng.normal()
+                if v.any():
+                    A = np.vstack([A, v])
+        out = set()
+        for r in range(len(A)):
+            c = int(np.argmax(np.abs(A[r])))
+            if abs(A[r, c]) > 1e-9:
+                out.add(c)
+                for k in range(r + 1, len(A)):
+                    A[k] -= A[k, c] / A[r, c] * A[r]
+        return out
+
     def count(self, y, off):
         """(missing masses, lonely F, free directions, excess of F inside the set, dimension inside, index)"""
         up = self.C @ y > 0
@@ -107,12 +127,15 @@ class Chamber:
                 gauge += bool(hit) and all(S[j] for j in hit)
                 move += bool(hit) and not all(S[j] for j in hit)
         short = 0
-        if not miss and not lonely:                                              # Rado: one random combination of the differences of exponents per equation; the identities may lower the rank
+        if not miss and not lonely:                                              # Rado: one random combination of the differences of exponents per equation, without the equations implied by the identities
             rng, D = np.random.default_rng(1), []
             for X in np.flatnonzero(on):
                 e = self.ex[X][(self.F[X][0] & out) == 0]
                 D.append(rng.normal(size=len(e) - 1) @ (e[1:] - e[0]))
-            short = max(0, int(on.sum()) - ident - int(np.linalg.matrix_rank(np.array(D), 1e-8))) if D else 0
+            if D:
+                tied = self.implied(S, on, rng)                                  # equations that follow from the others by the identities
+                left = [d for d, X in zip(D, np.flatnonzero(on), strict=True) if X not in tied]
+                short = len(left) - int(np.linalg.matrix_rank(np.array(left), 1e-8)) if left else 0
         dim = int(S.sum()) - gauge - (int(on.sum()) - ident)
         t = np.flatnonzero(up & off)
         held = 0

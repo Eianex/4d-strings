@@ -707,3 +707,29 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 509c8723 sincronizado. High fb285897, B 2a0dad5c y Dot d965ba89 sin cambios. Origin-23 en borrador contrasta las masas en D4 con otra construcción. No se repite ese trabajo.
 - R2427–30. Identidad de Jacobi que elimina el denominador cuadrático, dos cartas móviles, argumento de convergencia para la derivada proyectada y candidato −512/3. Seis tests dirigidos, registro de 3013 sin errores y control del núcleo en 22 inserciones.
 - Revisar la sección 3 antes de considerar establecido el resultado. Siguiente paso: dominar uniformemente los cocientes incrementales de la deformación, en particular las dos capas de suma uno junto a las colisiones. Calcular el coeficiente subdominante y acotar el resto. Sigue sin certificarse el signo de la masa.
+
+## 28 de diciembre · Índices de carga y alternativa en ocho dimensiones
+
+Astra 2f6c2b6d, dev 4110fd7d incorporado. Sin cambio en High fb285897,
+B 2a0dad5c y dot d965ba89. Revisé aparte nosusy-half c19ef031,
+nosusy-htypes 2cc3554e, asym-planes-2 f1a3237b y origin-23 a76fb502.
+Los avances provisionales de estabilidad de M22/M23 no garantizan Higgs
+ni masas down. No impongo a esos ejemplos la cuantización de R2431.
+Tareas #130, #605 y #606. R2431–33 abordan la laguna de exóticos de
+R8300. Tres pruebas dirigidas y nota astra-chiral-gap. Siguiente paso
+preciso: extender el testigo de nivel tres de 165 componentes a un índice
+de Jacobi con polo de vacío único y caracteres afines integrables,
+o exhibir una relación entre coeficientes que lo excluya. Conservar
+explícitos los estados ocultos y distinguir excluir el testigo de excluir
+el nivel.
+
+## 28 de diciembre · Extensión con cuatro factores ocultos
+
+#130 y #606. High 27534a33 (integración 43, origin-22, nosusy-htypes,
+asym-planes-2), mapa dev 98aa077a incorporado, B 2a0dad5c y dot d965ba89
+sin cambios. La revisión de trabajo 85be2203 reprodujo el cálculo visible
+y abrió la compensación oculta. R2434–36. Identidad de anomalía mixta
+para singletes, dos extensiones numéricas de coste 116 y testigo de 805
+con tres copias netas entre singletes ocultos. Cinco pruebas propias.
+Rango a lo sumo uno de cuatro en carga 3/2 con un doblete. Pendiente el rango a dos inserciones para los estados fraccionarios
+del testigo de 805. No suponer confinamiento en ocho dimensiones.

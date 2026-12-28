@@ -41,8 +41,8 @@ def quarks(a, h, t, N, tag):
 
 
 @functools.lru_cache(None)
-def leptons(hu, hd, t, N):
-    """Set of (sum l, sum e, l, e) that pass."""
+def leptons(hu, hd, t, N, dirac=False):
+    """Set of (sum l, sum e, l, e) that pass.  dirac: light right-handed neutrinos of any charge instead of L L H_u H_u."""
     out = set()
     for l in itertools.combinations_with_replacement(range(N), 3):
         if any((x + h - t) % N == 0 for x in l for h in hu):
@@ -51,15 +51,16 @@ def leptons(hu, hd, t, N):
         A = rnd("nu") * m
         A = A + A.T
         w, U = np.linalg.eigh(A @ A.conj().T)
-        if min(np.diff(w)) < EPS:
-            continue
+        U = [U] if min(np.diff(w)) > EPS else []
+        if dirac:
+            U = list(quarks(l, hu, t, N, "n").values())
         for e, V in quarks(l, hd, t, N, "e").items():
-            if np.abs(V.conj().T @ U).min() > EPS:
+            if any(np.abs(V.conj().T @ x).min() > EPS for x in U):
                 out.add((sum(l), sum(e), l, e))
     return out
 
 
-def solutions(a, N, p):
+def solutions(a, N, p, dirac=False):
     """Every pattern with colour = weak force; third entry: the values of L mod N allowed by the hypercharge identity."""
     t = sum(a) % N
     for hu in itertools.combinations_with_replacement(range(N), p):
@@ -68,7 +69,7 @@ def solutions(a, N, p):
         if not up:
             continue
         for hd in itertools.combinations_with_replacement(free, p):
-            lep = leptons(hu, hd, t, N)
+            lep = leptons(hu, hd, t, N, dirac)
             if not lep:
                 continue
             for d, D in quarks(a, hd, t, N, "d").items():

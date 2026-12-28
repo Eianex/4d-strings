@@ -36212,3 +36212,27 @@ date = "2026-12-28"
 depends_on = ["R2406"]
 assumptions = ["Integer certificates on the extracted order6_live snapshot c007e18c. Standard first-plane parity on spectator fields up to a diagonal gauge character. Does not exclude alternative supports, lifts, broken symmetry or new spectra."]
 evidence = ["tests/test_astra_dual_support.py::test_initial_pairs", "tests/test_astra_dual_support.py::test_spectator_parity", "tests/test_astra_dual_support.py::test_minimal_pair_witnesses", "agents/astra/scripts/dual_support.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2408"
+title = "Unique minimal deletions for the relaxed parity test in each 314 support retain charge balance. The first forces opposite extra doublet signs."
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2407"]
+assumptions = ["Pinned integer spectrum, first-plane geometric half turn and diagonal compensation, deletion only. Doublet conclusion uses R2406. No full vacuum claimed."]
+evidence = ["tests/test_astra_parity_balance.py::test_minimal_cuts", "tests/test_astra_parity_balance.py::test_doublet_sign", "agents/astra/scripts/parity_balance.py", "notes/astra-family-duality.md"]
+
+[[result]]
+id = "R2409"
+title = "On the second minimal cut the parity indices leave at least two extra d pairs and seven extra e pairs without invariant vacuum superpotential masses"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2408"]
+assumptions = ["First-plane two plus one splitting on the extracted spectrum, odd W, exact compensated parity. Other mass sources and other supports open."]
+evidence = ["tests/test_astra_parity_balance.py::test_signed_indices", "tests/test_astra_parity_balance.py::test_light_doublet_compatibility", "notes/astra-family-duality.md"]

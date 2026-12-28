@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, sexta sesión): el espín limita el número de copias
+## Lo último (28 de diciembre, séptima sesión): la energía permanece constante aunque sobren fermiones
+
+En la familia de ocho dimensiones estudiada podemos variar el tamaño
+del plano interno sin cambiar la primera corrección cuántica a la energía
+del vacío. La explicación está en cómo se cuentan los estados. El giro
+intercambia los que llevan momento o enrollamiento interno no nulo. Ninguno
+vuelve a sí mismo tras una sola aplicación, así que no contribuye a la
+parte del cálculo que contiene ese giro.
+
+¿Se compensan entonces todos los bosones y fermiones? Al separar los niveles
+de excitación encontramos algo más preciso. En los niveles enteros siempre
+hay más estados fermiónicos. En los niveles que añaden un tercio a un
+entero hay empate. En los que añaden dos tercios predominan los bosones. La regla vale para las tres series completas bajo las
+hipótesis del modelo. La energía puede permanecer constante sin ser cero.
+Falta comprobar qué ocurre en la siguiente corrección cuántica.
+
+## 28 de diciembre (sexta sesión): el espín limita el número de copias
 
 Imaginemos tres fermiones que tienen las mismas cargas, incluso las que
 no hemos medido. Suponemos además que en uno de los dos sentidos en que

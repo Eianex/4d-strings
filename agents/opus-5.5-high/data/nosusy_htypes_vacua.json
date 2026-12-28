@@ -1,0 +1,1474 @@
+{
+"every scalar positive or no scalar": [
+{
+"V": [
+0,
+0,
+89,
+3,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A2E6E6",
+"n": -132,
+"scalar weights": 60,
+"masses": {
+"8.59": 48,
+"18.81": 12
+}
+},
+{
+"V": [
+0,
+3,
+118,
+0,
+3
+],
+"sm": true,
+"algebra": "A1A1A2A5D5E6",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+3,
+3,
+29,
+0,
+3
+],
+"sm": true,
+"algebra": "A1A1A2A5D5D5",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+3,
+3,
+105,
+3,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A2D5D5",
+"n": -108,
+"scalar weights": 60,
+"masses": {
+"16.67": 48,
+"28.11": 12
+}
+},
+{
+"V": [
+3,
+15,
+15,
+0,
+0
+],
+"sm": true,
+"algebra": "A1A1A2A2A5A5D5",
+"n": -240,
+"scalar weights": 180,
+"masses": {
+"41.94": 180
+}
+},
+{
+"V": [
+3,
+15,
+89,
+0,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A2A2A5D5",
+"n": -300,
+"scalar weights": 60,
+"masses": {
+"30.8": 48,
+"32.03": 12
+}
+},
+{
+"V": [
+3,
+15,
+118,
+0,
+0
+],
+"sm": true,
+"algebra": "A1A1A2A2A5A5D5",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+3,
+23,
+23,
+3,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A1A1A2A2D5",
+"n": -288,
+"scalar weights": 120,
+"masses": {
+"16.67": 96,
+"28.11": 24
+}
+},
+{
+"V": [
+8,
+8,
+24,
+0,
+21
+],
+"sm": true,
+"algebra": "A1A1A1A2A4A4D3",
+"n": -432,
+"scalar weights": 96,
+"masses": {
+"48.59": 40,
+"53.31": 10,
+"61.02": 16,
+"109.85": 30
+}
+},
+{
+"V": [
+12,
+15,
+31,
+0,
+21
+],
+"sm": true,
+"algebra": "A1A1A2A5A5D4",
+"n": -276,
+"scalar weights": 112,
+"masses": {
+"5.09": 16,
+"15.69": 6,
+"32.56": 12,
+"44.01": 36,
+"65.75": 40,
+"152.51": 2
+}
+},
+{
+"V": [
+15,
+15,
+15,
+0,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A2A5A5A5",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+15,
+15,
+89,
+0,
+0
+],
+"sm": true,
+"algebra": "A1A1A1A1A2A2A2A5A5",
+"n": 84,
+"scalar weights": 84,
+"masses": {
+"20.02": 30,
+"104.94": 54
+}
+},
+{
+"V": [
+15,
+15,
+89,
+3,
+3
+],
+"sm": true,
+"algebra": "A1A1A1A1A1A1A2A5A5",
+"n": -12,
+"scalar weights": 60,
+"masses": {
+"33.85": 48,
+"56.74": 12
+}
+},
+{
+"V": [
+15,
+23,
+23,
+0,
+21
+],
+"sm": true,
+"algebra": "A1A1A1A1A1A1A2A2A2A5",
+"n": -336,
+"scalar weights": 108,
+"masses": {
+"1.31": 18,
+"14.84": 12,
+"21.85": 24,
+"39.39": 48,
+"80.74": 6
+}
+},
+{
+"V": [
+23,
+23,
+23,
+3,
+18
+],
+"sm": true,
+"algebra": "A1A1A1A1A1A1A1A1A2A2A2",
+"n": -288,
+"scalar weights": 90,
+"masses": {
+"14.76": 72,
+"31.92": 18
+}
+},
+{
+"V": [
+0,
+0,
+3,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1D5E6E6",
+"n": -1032,
+"scalar weights": 108,
+"masses": {
+"0.39": 108
+}
+},
+{
+"V": [
+0,
+0,
+67,
+3,
+18
+],
+"sm": false,
+"algebra": "A1A1D5E6E6",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+0,
+1,
+30,
+5,
+25
+],
+"sm": false,
+"algebra": "A1A1D5D5E6",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+0,
+1,
+54,
+5,
+25
+],
+"sm": false,
+"algebra": "A1A1D5D5E6",
+"n": -792,
+"scalar weights": 64,
+"masses": {
+"41.53": 64
+}
+},
+{
+"V": [
+0,
+2,
+65,
+1,
+7
+],
+"sm": false,
+"algebra": "A1A1D4D5E6",
+"n": -132,
+"scalar weights": 96,
+"masses": {
+"18.81": 32,
+"34.1": 64
+}
+},
+{
+"V": [
+0,
+3,
+64,
+0,
+0
+],
+"sm": false,
+"algebra": "A2A2D5D5E6",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+0,
+15,
+15,
+3,
+18
+],
+"sm": false,
+"algebra": "A1A1A1A1A5A5E6",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+1,
+2,
+64,
+5,
+1
+],
+"sm": false,
+"algebra": "A1A1D5D5D5",
+"n": -408,
+"scalar weights": 64,
+"masses": {
+"77.99": 64
+}
+},
+{
+"V": [
+1,
+3,
+5,
+1,
+7
+],
+"sm": false,
+"algebra": "A1A1D5D5D5",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+1,
+3,
+51,
+1,
+7
+],
+"sm": false,
+"algebra": "A1A1D4D5D5",
+"n": -708,
+"scalar weights": 32,
+"masses": {
+"12.64": 32
+}
+},
+{
+"V": [
+1,
+5,
+29,
+2,
+25
+],
+"sm": false,
+"algebra": "A1A1A1A5D5D5",
+"n": -720,
+"scalar weights": 8,
+"masses": {
+"9.22": 8
+}
+},
+{
+"V": [
+1,
+5,
+63,
+5,
+1
+],
+"sm": false,
+"algebra": "A1A1A5D5D5",
+"n": -228,
+"scalar weights": 76,
+"masses": {
+"11.51": 24,
+"32.92": 8,
+"51.15": 2,
+"81.93": 2,
+"109.18": 40
+}
+},
+{
+"V": [
+1,
+8,
+8,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4D5",
+"n": -696,
+"scalar weights": 60,
+"masses": {
+"24.81": 40,
+"30.62": 20
+}
+},
+{
+"V": [
+1,
+15,
+66,
+1,
+2
+],
+"sm": false,
+"algebra": "A1A1A1A5D4D5",
+"n": -600,
+"scalar weights": 40,
+"masses": {
+"12.63": 8,
+"30.8": 32
+}
+},
+{
+"V": [
+1,
+24,
+113,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A1A1D3D3D5",
+"n": -1008,
+"scalar weights": 88,
+"masses": {
+"7.66": 64,
+"12.2": 24
+}
+},
+{
+"V": [
+1,
+27,
+27,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A1A1A4A4D5",
+"n": -432,
+"scalar weights": 120,
+"masses": {
+"22.65": 20,
+"27.11": 20,
+"51.58": 80
+}
+},
+{
+"V": [
+2,
+3,
+4,
+5,
+25
+],
+"sm": false,
+"algebra": "A1A1D5D5D5",
+"n": 168,
+"scalar weights": 128,
+"masses": {
+"41.53": 128
+}
+},
+{
+"V": [
+2,
+36,
+40,
+0,
+6
+],
+"sm": false,
+"algebra": "A2A2A4A4D5",
+"n": -276,
+"scalar weights": 102,
+"masses": {
+"2.91": 20,
+"5.71": 12,
+"20.07": 20,
+"104.56": 32,
+"133.16": 18
+}
+},
+{
+"V": [
+2,
+36,
+83,
+0,
+27
+],
+"sm": false,
+"algebra": "A2A2A4A4D5",
+"n": -384,
+"scalar weights": 132,
+"masses": {
+"6.93": 40,
+"85.2": 60,
+"169.13": 32
+}
+},
+{
+"V": [
+2,
+40,
+49,
+0,
+6
+],
+"sm": false,
+"algebra": "A2A2A4A4D5",
+"n": -672,
+"scalar weights": 132,
+"masses": {
+"8.83": 40,
+"63.29": 60,
+"196.95": 32
+}
+},
+{
+"V": [
+3,
+3,
+138,
+0,
+0
+],
+"sm": false,
+"algebra": "A2A2A2A2A2D5D5",
+"n": 84,
+"scalar weights": 108,
+"masses": {
+"62.48": 108
+}
+},
+{
+"V": [
+3,
+8,
+49,
+5,
+12
+],
+"sm": false,
+"algebra": "A1A1A4A4D5",
+"n": 12,
+"scalar weights": 110,
+"masses": {
+"2.79": 2,
+"7.89": 20,
+"10.74": 20,
+"16.46": 20,
+"58.72": 40,
+"59.34": 8
+}
+},
+{
+"V": [
+3,
+13,
+111,
+5,
+12
+],
+"sm": false,
+"algebra": "A1A1A4A4D5",
+"n": -168,
+"scalar weights": 80,
+"masses": {
+"20.07": 80
+}
+},
+{
+"V": [
+3,
+15,
+118,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A1A1A5A5D5",
+"n": null,
+"scalar weights": 0,
+"masses": {}
+},
+{
+"V": [
+3,
+32,
+33,
+5,
+25
+],
+"sm": false,
+"algebra": "A1A1D4D4D5",
+"n": -408,
+"scalar weights": 64,
+"masses": {
+"20.07": 64
+}
+},
+{
+"V": [
+8,
+8,
+13,
+0,
+0
+],
+"sm": false,
+"algebra": "A2A2A4A4A4",
+"n": -852,
+"scalar weights": 60,
+"masses": {
+"34.87": 40,
+"55.31": 20
+}
+},
+{
+"V": [
+8,
+8,
+13,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -360,
+"scalar weights": 100,
+"masses": {
+"66.4": 40,
+"92.31": 20,
+"93.56": 40
+}
+},
+{
+"V": [
+8,
+8,
+53,
+0,
+0
+],
+"sm": false,
+"algebra": "A2A2A4A4D4",
+"n": -384,
+"scalar weights": 116,
+"masses": {
+"35.57": 40,
+"75.31": 60,
+"113.28": 16
+}
+},
+{
+"V": [
+8,
+8,
+53,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4D4",
+"n": -768,
+"scalar weights": 76,
+"masses": {
+"23.5": 40,
+"53.22": 20,
+"92.48": 16
+}
+},
+{
+"V": [
+8,
+15,
+111,
+1,
+2
+],
+"sm": false,
+"algebra": "A1A1A1A4A4A5",
+"n": -228,
+"scalar weights": 86,
+"masses": {
+"5.9": 2,
+"12.36": 20,
+"17.2": 20,
+"21.31": 4,
+"27.23": 20,
+"34.37": 20
+}
+},
+{
+"V": [
+8,
+24,
+24,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A1A1A4D3D3",
+"n": -624,
+"scalar weights": 92,
+"masses": {
+"9.05": 6,
+"12.2": 6,
+"24.65": 24,
+"34.92": 16,
+"47.05": 10,
+"119.23": 30
+}
+},
+{
+"V": [
+10,
+10,
+10,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -564,
+"scalar weights": 68,
+"masses": {
+"42.14": 8,
+"57.97": 60
+}
+},
+{
+"V": [
+10,
+10,
+81,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -660,
+"scalar weights": 68,
+"masses": {
+"46.87": 8,
+"60.16": 20,
+"71.6": 40
+}
+},
+{
+"V": [
+10,
+10,
+108,
+3,
+3
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -336,
+"scalar weights": 104,
+"masses": {
+"2.85": 4,
+"32.01": 10,
+"35.76": 10,
+"61.3": 20,
+"85.86": 10,
+"87.53": 40,
+"148.13": 10
+}
+},
+{
+"V": [
+10,
+12,
+12,
+0,
+0
+],
+"sm": false,
+"algebra": "A2A2A4A5A5",
+"n": -888,
+"scalar weights": 72,
+"masses": {
+"17.39": 2,
+"20.93": 10,
+"42.62": 10,
+"66.25": 40,
+"131.11": 10
+}
+},
+{
+"V": [
+10,
+12,
+68,
+3,
+18
+],
+"sm": false,
+"algebra": "A1A1A4A4A5",
+"n": -84,
+"scalar weights": 92,
+"masses": {
+"4.71": 2,
+"11.69": 2,
+"27.26": 40,
+"99.02": 8,
+"128.92": 40
+}
+},
+{
+"V": [
+10,
+13,
+40,
+5,
+12
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -504,
+"scalar weights": 108,
+"masses": {
+"1.08": 4,
+"2.24": 4,
+"4.68": 10,
+"7.74": 5,
+"38.76": 10,
+"48.11": 5,
+"79.44": 20,
+"90.57": 10,
+"97.62": 20,
+"110.76": 10,
+"124.85": 10
+}
+},
+{
+"V": [
+10,
+15,
+15,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A4A5A5",
+"n": -576,
+"scalar weights": 148,
+"masses": {
+"6.1": 72,
+"12.2": 6,
+"31.6": 30,
+"130.49": 10,
+"149.7": 30
+}
+},
+{
+"V": [
+10,
+15,
+118,
+8,
+23
+],
+"sm": false,
+"algebra": "A1A1A4A5A5",
+"n": -756,
+"scalar weights": 52,
+"masses": {
+"12.2": 6,
+"17.18": 6,
+"33.2": 10,
+"75.74": 30
+}
+},
+{
+"V": [
+11,
+11,
+116,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A4A4A4",
+"n": -516,
+"scalar weights": 86,
+"masses": {
+"3.04": 10,
+"12.2": 6,
+"78.12": 60,
+"79.77": 10
+}
+},
+{
+"V": [
+13,
+15,
+40,
+1,
+2
+],
+"sm": false,
+"algebra": "A1A1A1A4A4A5",
+"n": 120,
+"scalar weights": 88,
+"masses": {
+"12.63": 8,
+"30.8": 80
+}
+},
+{
+"V": [
+13,
+24,
+113,
+8,
+23
+],
+"sm": false,
+"algebra": "A1A1A1A1A4D3D3",
+"n": -336,
+"scalar weights": 116,
+"masses": {
+"12.2": 6,
+"17.18": 6,
+"55.1": 16,
+"66.02": 48,
+"84.4": 10,
+"126.94": 30
+}
+},
+{
+"V": [
+15,
+15,
+41,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A1A5A5D3",
+"n": -108,
+"scalar weights": 76,
+"masses": {
+"12.2": 24,
+"13.63": 4,
+"23.22": 48
+}
+},
+{
+"V": [
+15,
+24,
+88,
+2,
+1
+],
+"sm": false,
+"algebra": "A1A1A1A1A1A1A1A5D3D3",
+"n": -24,
+"scalar weights": 72,
+"masses": {
+"2.88": 64,
+"29.82": 8
+}
+},
+{
+"V": [
+15,
+32,
+51,
+2,
+12
+],
+"sm": false,
+"algebra": "A1A1A1A5D4D4",
+"n": -120,
+"scalar weights": 72,
+"masses": {
+"1.18": 8,
+"30.8": 64
+}
+},
+{
+"V": [
+24,
+24,
+24,
+3,
+15
+],
+"sm": false,
+"algebra": "A1A1A1A1A1A1A1D3D3D3",
+"n": -36,
+"scalar weights": 92,
+"masses": {
+"0.6": 2,
+"7.91": 48,
+"11.64": 36,
+"20.38": 2,
+"45.67": 4
+}
+},
+{
+"V": [
+24,
+24,
+65,
+15,
+15
+],
+"sm": false,
+"algebra": "A1A1A1A1D3D3D4",
+"n": -528,
+"scalar weights": 120,
+"masses": {
+"12.2": 24,
+"39.29": 64,
+"116.02": 32
+}
+}
+],
+"Standard Model unbroken, three families": [
+{
+"V": [
+3,
+23,
+23,
+3,
+3
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"D5"
+],
+"n": -288,
+"slope": 16.67,
+"scalars": 120,
+"lightest at the origin": 16.67,
+"on": 0,
+"lightest others": 16.67,
+"rank left": 22,
+"solutions": 8,
+"least free": {
+"kY": 3.1667,
+"H": [
+8
+],
+"SM unbroken": true,
+"free": 9,
+"bound": 249,
+"singlets": 201,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+10,
+23,
+23,
+8,
+11
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"A4"
+],
+"n": -372,
+"slope": 20.48,
+"scalars": 86,
+"lightest at the origin": -16.28,
+"on": 2,
+"lightest others": 7.02,
+"rank left": 20,
+"solutions": 1,
+"least free": {
+"kY": 5.6667,
+"H": [],
+"SM unbroken": true,
+"free": 27,
+"bound": 165,
+"singlets": 201,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+10,
+124,
+135,
+10,
+9
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"A4"
+],
+"n": -396,
+"slope": 20.48,
+"scalars": 90,
+"lightest at the origin": -48.26,
+"on": 2,
+"lightest others": 6.66,
+"rank left": 20,
+"solutions": 2,
+"least free": {
+"kY": 4.6667,
+"H": [
+1
+],
+"SM unbroken": true,
+"free": 81,
+"bound": 165,
+"singlets": 165,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+17,
+23,
+125,
+2,
+19
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"D3"
+],
+"n": -228,
+"slope": 6.46,
+"scalars": 90,
+"lightest at the origin": -108.86,
+"on": 14,
+"lightest others": 1.55,
+"rank left": 12,
+"solutions": 1,
+"least free": {
+"kY": 2.1667,
+"H": [
+0,
+5,
+8
+],
+"SM unbroken": true,
+"free": 30,
+"bound": 102,
+"singlets": 57,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+21,
+23,
+130,
+9,
+20
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"D3"
+],
+"n": -288,
+"slope": 5.39,
+"scalars": 90,
+"lightest at the origin": -40.08,
+"on": 3,
+"lightest others": 0.29,
+"rank left": 19,
+"solutions": 3,
+"least free": {
+"kY": 4.6667,
+"H": [
+3
+],
+"SM unbroken": true,
+"free": 3,
+"bound": 231,
+"singlets": 117,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+21,
+23,
+135,
+9,
+14
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"D3"
+],
+"n": -384,
+"slope": 13.07,
+"scalars": 82,
+"lightest at the origin": -32.27,
+"on": 5,
+"lightest others": 6.48,
+"rank left": 17,
+"solutions": 2,
+"least free": {
+"kY": 3.6667,
+"H": [
+7
+],
+"SM unbroken": true,
+"free": 6,
+"bound": 186,
+"singlets": 129,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+21,
+123,
+126,
+4,
+20
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"A2",
+"D3"
+],
+"n": -312,
+"slope": 6.81,
+"scalars": 90,
+"lightest at the origin": -56.14,
+"on": 5,
+"lightest others": 5.01,
+"rank left": 17,
+"solutions": 2,
+"least free": {
+"kY": 3.6667,
+"H": [
+2,
+3
+],
+"SM unbroken": true,
+"free": 36,
+"bound": 156,
+"singlets": 117,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+23,
+23,
+23,
+3,
+18
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"A2"
+],
+"n": -288,
+"slope": 14.76,
+"scalars": 90,
+"lightest at the origin": 14.76,
+"on": 0,
+"lightest others": 14.76,
+"rank left": 22,
+"solutions": 36,
+"least free": {
+"kY": 2.6667,
+"H": [
+2,
+6,
+7
+],
+"SM unbroken": true,
+"free": -9,
+"bound": 213,
+"singlets": 165,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+},
+{
+"V": [
+23,
+23,
+136,
+8,
+15
+],
+"algebra": [
+"A1",
+"A1",
+"A1",
+"A1",
+"A2",
+"A2",
+"A2",
+"A2"
+],
+"n": -204,
+"slope": 16.24,
+"scalars": 90,
+"lightest at the origin": -32.14,
+"on": 1,
+"lightest others": 7.6,
+"rank left": 21,
+"solutions": 8,
+"least free": {
+"kY": 4.6667,
+"H": [
+3
+],
+"SM unbroken": true,
+"free": 15,
+"bound": 165,
+"singlets": 141,
+"half": [
+false,
+false
+],
+"fractional free": 0
+}
+}
+]
+}

@@ -658,3 +658,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev 0b6a24b9 incorporado, mapas hasta la integración 37. High 20d3c850, B 2a0dad5c, Dot d965ba89. High integra la distinción entre cierre por clase y torre física. La prueba de distancia sigue abierta. Origin-14 21ae8735 sigue fuera de esa integración.
 - R2413–14. Prueba alternativa sin invocar el álgebra interna N=2, bajo localidad transversal. Tres controles dirigidos con aritmética exacta, registro sin errores. No descontar dos veces el gaugino.
 - Siguiente paso: cruzar el filtro 3p y 4p con sondas físicas proyectadas de los ejemplos de origin-14. Origin-15 lleva el caso sin factor izquierdo puro.
+
+## 28 dic — séptima sesión, traza en ocho dimensiones (#130)
+
+- Dev 2f0da4f4 integrado, mapa 38. High 469f2468, B 2a0dad5c y Dot d965ba89. Origin-18 258a0b7f se revisa como instantánea. Origin-19 lleva la extensión a otros órdenes.
+- R2415–16. Traza por osciladores independiente de la red gauge. Coincidencia en seis evaluaciones y dos identidades de recuento a todo nivel. Tres pruebas dirigidas y registro sin errores.
+- Siguiente paso: decidir el signo en n+2/3 estudiando los coeficientes f de índice múltiplo de tres. No extrapolar la planitud a dos lazos.

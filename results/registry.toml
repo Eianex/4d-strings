@@ -36296,3 +36296,27 @@ date = "2026-12-28"
 depends_on = ["R2413"]
 assumptions = ["Nonzero product local with the probe, pure exponential left monodromy, unique weight-zero transverse vacuum. Necessary only."]
 evidence = ["notes/astra-spin-budget.md", "tests/test_astra_spin_budget.py::test_saturation_probe"]
+
+[[result]]
+id = "R2415"
+title = "Fixed-point-free order-three action on the full internal parent lattice removes moduli from the D8 one-loop trace before integration"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["Supersymmetric toroidal parent, modular covariant orbifold, order-three spin lift, no invariant internal vector, fixed D8 dilaton. Family of origin-18 at 258a0b7f, not a classification."]
+evidence = ["notes/astra-flat-trace.md", "tests/test_astra_flat_trace.py::test_modular_orbit", "tests/test_astra_flat_trace.py::test_oscillators"]
+
+[[result]]
+id = "R2416"
+title = "D8 order-three diagonal supertrace vanishes at every level n+1/3 and is strictly negative at every integer level n starting at zero"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2415"]
+assumptions = ["Bosons minus fermions at matched oscillator exponents of R2415, not a mass formula or an all-loop pairing."]
+evidence = ["notes/astra-flat-trace.md", "tests/test_astra_flat_trace.py::test_dissection_and_diagonal"]

@@ -6189,6 +6189,8 @@ W → −W no es nunca un elemento del grupo por el que se divide (R9045): la pr
 
 Informes: `origin-18.md`, `notes/astra-flat-trace.md` (Astra, @ 70c8e56e). Todo «fijado» es salvo el dilatón.
 
+> **Corregido en la sección 342 (integración 41).** (1) Los (9, 9) valen +78,6, no +84,0. (2) D = 8 de orden 3 **sí cae** fuera de los dos puntos: junto a SU(3)⁹ hay 243 escalares girados con masa² negativa. (3) 1/9 y los demás impares quedan cerrados. La planitud de las 18 direcciones no giradas se mantiene.
+
 | impuesto | deducido | contraejemplo, ¿buscado? |
 |---|---|---|
 | D = 8, giro derecho de orden 3, sin taquión, viola C (R8966) | SU(3)⁹ y SU(9)² × U(1)² son dos puntos de un espacio conexo de dimensión compleja 9 (R9240), con un solo final, E₈ × E₈ en D = 10 (R9241) | demostrado sobre la lista de R8966 |
@@ -6234,6 +6236,8 @@ Con H roto y {Q}, {d}, {L, e}, {u, d} o {W₃, W₃}, ν ≡ 1: nunca 0. **Compr
 **Contenido 56 (R9133, R9134).** {2d, e}: ν ≡ 1 − 14 − 14 = −27 ≡ 0. 38 vevs, 13 cargas rotas, 25 incógnitas; 31 ecuaciones F, rango 25. El U(1) que queda es 2T₃R sobre las familias y el Higgs, con tres singletes netos +1. **F = D = 0 sin resolver; J sin calcular.** FC476E787E1E también da ν = 0, con H roto y k = −2, lejos de las fuerzas (R9130).
 
 ## 338. R9180 a R9189: solo las Q como copias de los planos
+
+> **Sigue en la sección 344 (integración 41):** con un Higgs protegido y cargas enteras o confinadas, esta idea queda descartada por un teorema de seis hipótesis (R9374).
 
 Informe: `origin-16.md`. Z₃ simétrico, dos líneas como mucho, tres Q de los planos **impuestas**. 374 clases, ninguna con Q en puntos fijos (R9182).
 
@@ -6355,6 +6359,79 @@ Informe: `m15-balance.md`. **Solo tamaños:** F = 0 sin resolver, ningún vacío
 
 **Vacíos buenos: ninguno.**
 
+## 342. R9260 a R9273: D = 8 de orden 3 también cae, y la media vuelta entra en el examen
+
+Informe: `origin-19.md`; contraste de Astra en `notes/astra-twisted-curvature.md` (R2421, R2422). Todo «fijado» es salvo el dilatón. Corrige la sección 335.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| un plano derecho, grupo sin (−1)^F salvo en los elementos que lo giran | energía a un lazo constante en todo escalar neutro **no girado** (R9260, R9393) | demostración; falla en todo orden par (R9261) |
+| orden impar > 3, madre de Narain | taquión siempre (R9262) | recuento exacto; orden 15 por programa lineal, 0 de 20 tipos |
+| D = 8, orden 3 | los 243 escalares girados comparten masa² (R9263), **negativa junto a SU(3)⁹** (R9265) | 60 puntos en tres familias de direcciones |
+| D = 8, media vuelta | dos cuerdas sin taquión que violan C (R9267); ninguna es un vacío (R9268, R9269) | 7872 pares de líneas de Wilson |
+
+- **Correcciones.** (9, 9): +78,6 y no +84,0 (R9264); la cola cae como 1/τ₂². R9244 sustituido. En R9248 la comparación se mantiene y cambia la razón: D = 8 no solo es plana.
+- **El coeficiente junto a SU(3)⁹ no se registra.** El informe da −121 t². Astra, con el mismo núcleo y la misma hipótesis de masa común: −120,5 y −120,0 hasta altura 2,4, −128,5 hasta 3,2, y entre −134 y −139 al prolongar. La cola parece caer como 1/y. **Signo, sí; cifra, no.** Tampoco ha revisado el +78,6.
+- **Energías.** Sus sumas en D = 4 antes de normalizar (R2420): 1005, −131,83 + 190,62 − 49,01 = +9,78; 1114, +46,14 + 96,09 − 104,58 = +37,65. La energía de la 1005 y la 1114 es negativa y la de D = 8, positiva. El reparto no dice nada de mínimos.
+- **D = 4 es especial, no genérico:** 2 de 15 (R9272).
+
+## 343. R9380 a R9395: la media vuelta de D = 8 es un solo espacio, y cae donde se ha mirado
+
+Informe: `origin-20.md`. Hipótesis: h de orden 2, rango 18, nada girado por la izquierda.
+
+**Un espacio (R9380 a R9382).** Sin taquión, el retículo impar es ℤ² ⊕ K, K = ℤ^(16,2), y la media vuelta es −1 en K: 2 × 16 = 32 direcciones, todas planas a nivel árbol. Sin taquión ⇔ w_R² ≥ 1 en los vectores de norma 1 y en los nulos. Viola C ⇔ un vector característico es suma de raíces izquierdas módulo 2K; mínimo 3 o 7.
+
+| pregunta | respuesta |
+|---|---|
+| ¿violar C obliga a escalares de h sin masa? | no (R9383): w_R² hasta 1,0787 |
+| ¿los descensos acaban siempre ahí? | 15 de 15, sin demostración (R9385) |
+| ¿y ahí hay cúbico? | sí, si w_L ≠ 0 (R9384) |
+| ¿cae siempre? | la suma de las 32 masas² sale negativa en 40 subidas y 34 recorridos; máximo hallado −863 (R9386, *numerical*, **no es una cota**) |
+
+*Visto al integrar:* la cuerda A ya está en ese valor: −873, −839, −863 y −878 con cortes 5, 5,5, 6 y 6,5. El error del corte allí es de 20 a 40, no del 2 %. Lejos de cero igualmente.
+
+**Pares (R9388 a R9390).** 1/4 y 1/6 de un toro: 10 862 desplazamientos, siempre taquión. Sin toro: abierto. Hay sitio con w_R² > 1 solo para k = 1, 2, 4 y 8 vectores unidad izquierdos; k = 0 sin hacer.
+
+**Por qué pasan 1005 y 1114 (R9391).** w_R² ≥ 4/3, y el giro derecho de 1/3 quita los factores de masa² negativa. Masas recalculadas: +41,9 y +62,5 (antes +40,6 y +62,4, error 1,2). La media vuelta no quita ninguno: (−1)(−1) = 1.
+
+**Selección (R9395, sustituye a R9273 y amplía R9248).** Condicionada, no ley. Falsadores abiertos: 1/4 y 1/6 sin toro, otros órdenes pares, **medias vueltas compensadas por la izquierda de órdenes 8 a 24** (R9043; no están en el espacio de R9380, visto al integrar), dos lazos. D = 6 queda fuera por C (R9392), no porque caiga: C2 no está estudiada allí.
+
+## 344. R9300 a R9308, R9360 a R9374 y R9400 a R9411: las familias como copias de los planos
+
+Informes: `planes-charm.md`, `planes-fraction.md`, `copies-masses.md`. L = k_Y/2 + 7/6; t es la clase de W y μ la de H_uH_d.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| tres Q de los planos, un par de Higgs, μ prohibido por la clase de W | una familia sin mezcla a todo orden (R9300); falsado por V_us = 0,22 | la media vuelta de los tres planos: da un número par de tríos (R9301, amplía R8563) |
+| lo mismo con simetría ordinaria | (3L − 6 + p) D² μ = 0 mód N (R9360); con cargas enteras o confinadas, μ permitido (R9365) | D par, tres líneas y cargas fraccionarias sin confinar: abierto, sin ejemplo |
+| copias por simetría exacta | 3 masas iguales, o m₁, m₂, m₂, o sin mezcla (R9400, Koide) | demostración |
+| n familias, una clase por tipo | (1 + n(L − 2)) μ = (3L − 2) t (R9407); con 5/3, n desaparece | demostración |
+
+**Teorema (R9374, *symbolic*, sin revisar).** Incompatibles a la vez: (1) Z₃ simétrico en E₈ × E₈, supersimetría, nivel 1; (2) las tres Q netas son las tres copias de los planos; (3) todas las masas y mezclas distintas de cero y el resto emparejado; (4) una simetría exacta de orden 2ᵃ3ᵇ prohíbe la masa del Higgs; (5) un solo par ligero; (6) sin partículas aisladas de carga fraccionaria. Usa R9300, R9301, R9302 y R9365.
+
+- **Se suelta (2):** 2 + 1 encaja con los datos y no explica el tres (R9407).
+- **Se suelta (5):** 45 repartos con μ prohibido y V_us permitido (R9366); QLd siempre permitido (R9367). En las 31 cuerdas solo hay D = 0 con las tres Q en tres clases (R9370), y esos ceros dan χ² ≥ 92 (R9371).
+- **Se suelta (6):** orden 2, solución única, u y H_u impares (R9364); 1110 de 1232 terceras líneas **sin decidir** (R9373).
+- **Se suelta (1):** con cargas enteras y orden 2ᵃ3ᵇ, la media vuelta **derecha** de los tres planos tiene que ser simetría exacta (R9405), y eso pide actuar distinto a izquierda y derecha. Ejemplo parcial en N(E₆⁴) (R9406): tres Q netas de los planos, solo color, con bosones (3, 1) de más en los 212 casos.
+- **27 modelos guardados:** ningún cero exacto; el Higgs de la 213 pesa a orden 8 (R9305). Una tercera línea abre charm y mezclas a orden 4, con el Higgs ajustado y sin fuerzas (R9307).
+- **R9308** demuestra R9183. **R9301** vale con cualquier número de líneas.
+- **Tres puntos de un plano:** la protección cabe si conmuta con el grupo de familias; con Majorana, orden 4, materia 1, Higgs 0, W 2 (R9402). En 407·707, m_c = m_t y m_s = m_b salvo ε⁷ (R9410); en 1471·1204 el top pide 14 vevs (R9411). Las demás, sin mirar.
+
+*Corregido al integrar:* en R9361 son cuatro, no cinco, las entradas con cargas fraccionarias que no protegen nada (149/39, 127/33, 293/75, 277/87).
+
+| clase | estado | motivo |
+|---|---|---|
+| D = 8: orden 3 / impares > 3 / media vuelta sin girar la izquierda / 1/4 y 1/6 de un toro | descartado | cae / taquión / cae (numérico) / taquión |
+| D = 8: pares sin toro; compensadas de órdenes 8 a 24 | abierto | falsadores |
+| 1005 y 1114 | vivo, como laboratorio | pasan las dos condiciones |
+| «un lazo fija todo salvo el dilatón» ⇒ D = 4 | candidato, condicionado | R9395 |
+| Q de los planos, un par, cargas enteras o confinadas | descartado | R9374 |
+| lo mismo con cargas fraccionarias y tres líneas / dos pares de Higgs / cuerda asimétrica | abierto | sin ejemplo / sin ejemplo / solo color |
+| 407·707 y 1471·1204 | apartado | charm y top iguales / top demasiado ligero |
+| 2 + 1 como origen del tres | descartado | R9407 |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6367,7 +6444,9 @@ Informe: `m15-balance.md`. **Solo tamaños:** F = 0 sin resolver, ningún vacío
 
 ## Siguiente paso
 
-**Lo primero (relaciones, sección 339).** En los vacíos guardados de M15, buscar una dirección plana que baje ρ y a lo largo de la cual J no cambie: un programa lineal sobre exponentes, sin sorteos (`relations-9`, en marcha). Repetir la cuenta por clase **y** carga en F73D172E8E3C y 0F40EF42D72E antes de volver a citarlos. **(Sin supersimetría, sección 340)** En papel: ¿se puede evitar k_Y ≥ 3 con cargas fraccionarias confinadas? Exigir 5/3, tres familias en una mitad y que toda carga fraccionaria lleve carga del mismo grupo oculto. No ampliar la lista a más retículos antes. **(M15, sección 341)** Calcular 2·2·13·37·48.1²·86·110 en F(117.0) (grado 9) y el mismo por 69·87 en F(88.0) (grado 11); y pasar la regla de órdenes por las masas de los demás modelos. En marcha: `origin-19`, `relations-9`, `planes-charm`.
+**Lo primero (origen, sección 343, `origin-21`, en marcha).** Giros de 1/4 y 1/6 de D = 8 que no vengan de un toro: lista finita de clases de simetrías del retículo con k = 1, 2, 4 u 8 vectores unidad izquierdos (`origin20_units.py`, `origin20_even.py`), y cerrar k = 0. Pedir w_R² > 1, violación de C y toda masa² positiva. Después, una cota demostrada del signo de R9386. **(Copias, sección 344)** En el ejemplo de R9406 (`copies_masses_asym.py`): ¿obliga la simetría a los bosones (3, 1)? Si sí, «tres = planos» queda descartado con Higgs protegido; si no, buscar hipercarga para ese único caso, sin lista. **(Relaciones)** Contar por clase **y** carga F73D172E8E3C y 0F40EF42D72E, todavía sin revisar. En marcha: `origin-21`, `relations-9`, `nosusy-confine`.
+
+Anteriores (28 de diciembre, octava entrada): **Lo primero (relaciones, sección 339).** En los vacíos guardados de M15, buscar una dirección plana que baje ρ y a lo largo de la cual J no cambie: un programa lineal sobre exponentes, sin sorteos (`relations-9`, en marcha). Repetir la cuenta por clase **y** carga en F73D172E8E3C y 0F40EF42D72E antes de volver a citarlos. **(Sin supersimetría, sección 340)** En papel: ¿se puede evitar k_Y ≥ 3 con cargas fraccionarias confinadas? Exigir 5/3, tres familias en una mitad y que toda carga fraccionaria lleve carga del mismo grupo oculto. No ampliar la lista a más retículos antes. **(M15, sección 341)** Calcular 2·2·13·37·48.1²·86·110 en F(117.0) (grado 9) y el mismo por 69·87 en F(88.0) (grado 11); y pasar la regla de órdenes por las masas de los demás modelos. En marcha: `origin-19`, `relations-9`, `planes-charm`.
 
 Anteriores (28 de diciembre, séptima entrada): **Lo primero (origen, sección 335).** La función de dos puntos de los (9, 9) de D = 8 a tamaño cualquiera del plano, con SU(9)² × U(1)² (+84,0) como control: un valor negativo haría caer a D = 8 a un lazo. Después, el giro de 1/6 en D = 8 con el recuento de `origin18_nine.py`. **(Relaciones, sección 337)** F = D = 0 en el contenido 56, en el vacío del U(1): 25 incógnitas; ver si los valores son pequeños, calcular J y encender un singlete ±1; repetir los 12 conjuntos que no cuadran. **(Q de los planos, sección 338)** En papel: ¿puede dar masa al charm el mismo Higgs que sale ligero solo? Oscilador en el plano sin línea o tercera línea. En marcha: `origin-19`, `nosusy-e6`, `m15-balance`.
 

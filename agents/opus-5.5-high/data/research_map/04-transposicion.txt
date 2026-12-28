@@ -50,9 +50,9 @@ El tercio de vuelta y las cuatro dimensiones los ponemos nosotros, así que no e
 Descartada: decía que solo podían caer los campos unidos a los fermiones de la ruptura, y un caso hecho para probarla la refuta.
 Queda una regla exacta más modesta: la parte de la fuerza anómala se cancela en toda dirección en la que las fuerzas no frenan.
 
-@g3lab|giro3|model|V|C|Cuerdas 1005 y 1114|escalares a +40,6 y +62,4; energía −0,003 y −0,012|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9082; agents/opus-5.5-high/reports/origin-18.md; R9247
+@g3lab|giro3|model|V|C|Cuerdas 1005 y 1114|escalares a +41,9 y +62,5, con dos programas; energía −0,003 y −0,012|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9082; agents/opus-5.5-high/reports/origin-18.md; R9247; agents/opus-5.5-high/reports/origin-20.md; R9391
 Vivas como laboratorio: a un lazo todos los escalares suben. No tienen las familias del Modelo Estándar y el dilatón sigue suelto.
-Distinguen materia de antimateria y no tienen ningún campo sin carga. Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. Falta ver dos lazos.
+Distinguen materia de antimateria y no tienen ningún campo sin carga. Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. El giro quita los campos que caerían. Falta ver dos lazos.
 
 @m1159|giro3|model|R|C|Cuerda 1159|tres familias de SU(5), nueve parejas de más; cuatro direcciones planas|28 dic|agents/opus-5.5-high/reports/nosusy-z3.md; R9087; R9090
 En reserva: tres familias y ningún escalar cargado que caiga a un lazo, pero SU(5) queda entero, las fuerzas fallan por 8,6 y el dilatón está suelto.

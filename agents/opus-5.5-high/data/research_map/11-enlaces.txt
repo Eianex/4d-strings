@@ -306,7 +306,7 @@
 ~m1159|m610|las mismas parejas y el mismo fallo de fuerzas
 ~d4fija|g3lab|las dos cuerdas de cuatro dimensiones que lo cumplen
 ~d8tres|d8su9|uno de sus dos puntos
-~d8nueve|d8noventa|los otros giros que faltan
+~d8pares|d8noventa|los otros giros que faltan
 ~d4vueltas|d4meca|lo que hace la materia con esas cuerdas
 ~q213|o6enteras|la misma hipercarga
 ~q213|wmenos|de la misma lista de 807 clases
@@ -317,3 +317,9 @@
 ~g3e6|m610|otra clase sin supersimetría con el Modelo Estándar
 ~jfijo|xFC476E|también cuenta cero, con las fuerzas lejos
 ~orden9|xC14C91|cumple solo si sobran fuerzas
+~d8mitad|d8media|allí la vuelta se compensa por la izquierda: es otro caso
+~d8mitad|g3lab|la misma prueba: allí el giro sí quita los que caen
+~qasim|g3lab|también gira solo un lado
+~q2mas1|nfamilias|otra vía que no da tres
+~q6hip|wmenos|usa su media vuelta de los tres planos
+~o6407|o6nueve|de las cuerdas Z₃ × Z₃ que seguían vivas

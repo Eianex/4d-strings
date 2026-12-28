@@ -86,7 +86,7 @@ La distancia es el ángulo t del movimiento del retículo. Cerca de SU(3)⁹ la 
 | fermiones cargados: sin girar, girados, sector h | 64; 4 × 64; 64 + 64 | 48; 4 × 64; 48 + 48 |
 | suma de cargas; relación entre quinto y tercer orden | 0; se cumple con error 10⁻¹³ | 0; se cumple con error 10⁻¹³ |
 | ¿viola C? | sí | sí |
-| margen del sector h en el mejor toro (1 = sin masa) | 1,33 | 1,33 |
+| margen de los estados de h que podrían ser taquiones al mover el toro (taquión si baja de 1) | 1,33 | 1,33 |
 | energía a un lazo | +1,63 · 10⁻⁴ M_s⁸ | +1,44 · 10⁻⁴ M_s⁸ |
 | **tamaño y forma del toro (4 campos neutros), a un lazo** | **−38,6: máximo** | **+59,7: mínimo** |
 | escalares cargados sin girar, a un lazo | 76 con −38,6; 16 con +7,7 de media | 6 con +60,0; 54 entre −100 y −147 de media |

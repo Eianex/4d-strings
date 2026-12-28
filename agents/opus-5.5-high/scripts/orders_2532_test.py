@@ -71,6 +71,16 @@ def test_couplings():
     assert e["up"] == [0, 1, 1] and e["down"] == [1, 1, 1] and e["lepton"][:2] == [1, 1]
 
 
+def test_triplet_mass_and_proton():
+    """Counterexample to 'a mass of the charged-under-W triplet opens a decay contact': the field with W = 6 alone gives the first and none of the second; with the fifteen fields A it opens QQu*e*."""
+    f, w = fi.fields(M), o.matter(M)
+    r = o.Rule(M)
+    r.use(fi.closed(M, f["odd"]))
+    assert min(r.order([M.F[i], M.F[j]], 2)[0] for i in w["T"] for j in w["Tb"]) == 1
+    assert not any(fi.proton(M, f["odd"]).values())
+    assert [k for k, v in fi.proton(M, sorted(f["odd"] + f["A"])).items() if v] == ["QQu*e*"]
+
+
 if __name__ == "__main__":
     for name, f in list(globals().items()):
         if name.startswith("test_"):

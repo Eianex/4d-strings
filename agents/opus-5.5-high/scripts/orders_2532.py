@@ -246,20 +246,21 @@ def fit(fields, xs, slack, floor=1e3):
     return best
 
 
-def freed(t, free):
-    """(least miss, x, 1/g coupling) when the masses of the types in `free` are chosen freely and the rest follow x with coefficients one."""
+def freed(t, free=(), above=None, slack=1):
+    """(least miss, x, 1/g coupling) when the masses of the types in `free` are chosen freely and the rest follow x within the factor `slack`; with `above`, the charged scalars of the inner point are free between that mass and M_s."""
     from scipy.optimize import linprog
-    best = NO, None, None
+    best, s = (NO, None, None), log(slack)
+    scalars = [(k, n) for (k, z), n in npa.contents()["2532 inner"].items() if z == "scalar"] if above else []
     for x in np.exp(np.arange(log(1e-4), 0, 0.1)):
         fields = masses(t, x)
-        a = np.array([[4 / 6 * float(z) / 2 / np.pi for z in npa.slope(npa.TYPES[k])] for k, _ in fields]).T
+        a = np.array([[n / 6 * float(z) / 2 / np.pi for z in npa.slope(npa.TYPES[k])] for k, n in [*((k, 4) for k, _ in fields), *scalars]]).T
         A = np.block([[a, -np.ones((3, 1))], [-a, -np.ones((3, 1))]])
         for c in np.arange(4, 25, 1.0):
             top = log(tr.string_mass(c) / 1e3)
-            if any(v > top for k, v in fields if k not in free):
+            if any(v - s > top for k, v in fields if k not in free):
                 continue
             r = npa.light(tr.string_mass(c), 2) - npa.LEVEL * c
-            q = linprog(np.r_[np.zeros(len(fields)), 1], A_ub=A, b_ub=np.r_[r, -r], bounds=[*((0, top) if k in free else (v, v) for k, v in fields), (0, None)], method="highs")
+            q = linprog(np.r_[np.zeros(a.shape[1]), 1], A_ub=A, b_ub=np.r_[r, -r], bounds=[*((0, top) if k in free else (max(0, v - s), min(top, v + s)) for k, v in fields), *((0, log(tr.string_mass(c) / above)) for _ in scalars), (0, None)], method="highs")
             best = min(best, (float(q.fun), float(x), float(c)), key=lambda z: z[0])
     return best
 
@@ -340,6 +341,7 @@ def analyse():
             print(*line, flush=True)
             if point == "generic" and all(z < NO for _, z in c):
                 print("   one more mass chosen:", {" + ".join(f): [round(z, 3) for z in freed(t, f)] for f in (("Q",), ("O",), ("T",), ("d",), ("L",), ("S",), ("O", "T"))})
+                print("   scalars free above 1.7e15 GeV, factor 3:", freed(t, above=npa.SAFE, slack=3), "| factor 100, no scalars:", freed(t, slack=100))
             if point == "generic":
                 for z, h in enumerate(t["yukawas"]["up"]):
                     print("   doublet", h["doublet"], exponents(t, {z: 0}))

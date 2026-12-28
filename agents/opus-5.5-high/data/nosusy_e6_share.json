@@ -1,0 +1,11 @@
+{
+ "note": "How many strings with SU(3) x SU(2) x U(1) the argument of nosusy_e6_theorem.py (option sm) covers: the massless states force the charge vector into the invariant lattice. Counted at integration 40; the other strings are only enumerated (nosusy_e6_integer.py).",
+ "E8E8E6": {
+  "strings": 873,
+  "covered": 846
+ },
+ "E6E6E6A2A2": {
+  "strings": 15906,
+  "covered": 15426
+ }
+}

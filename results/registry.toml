@@ -39698,7 +39698,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8708"]
-assumptions = ["2026-12-28, integration 37: about zeros of a cut and drawn W; points B and D do not survive the calculated coefficients (R8940). The statement on the drawn W stands", "2026-12-28, integration 36: a search in sizes, with F balanced only in its two leading terms, does not find it either; the obstacle has a name, F(88.0) against F(117.0) (R8886, R8887)", "2026-12-28, integration 35: a zero with an ordered series exists (R8805), OUTSIDE the window: the forces miss by about 4 there and a d pair is too light (R8809)", "A FAILED SEARCH, NOT A NO-GO: about nine minutes and 24 starts; the whole-number programme that could decide did not finish", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: the obstacle named here, F(88.0) against F(117.0), falls (R9102): without the zeros they balance in sizes. The proton still misses by a little (R9103)", "2026-12-28, integration 37: about zeros of a cut and drawn W; points B and D do not survive the calculated coefficients (R8940). The statement on the drawn W stands", "2026-12-28, integration 36: a search in sizes, with F balanced only in its two leading terms, does not find it either; the obstacle has a name, F(88.0) against F(117.0) (R8886, R8887)", "2026-12-28, integration 35: a zero with an ordered series exists (R8805), OUTSIDE the window: the forces miss by about 4 there and a d pair is too light (R8809)", "A FAILED SEARCH, NOT A NO-GO: about nine minutes and 24 starts; the whole-number programme that could decide did not finish", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/scripts/m15_window_branch.py", "agents/opus-5.5-high/scripts/m15_window_tropical.py", "agents/opus-5.5-high/reports/m15-window.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -40202,7 +40202,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8880", "R8882"]
-assumptions = ["2026-12-28, integration 37: the list of products was made with charges only and may hold products whose coefficient is exactly zero, as the two of R8949; to be done again with the clean list", "SIZES ONLY: orders of magnitude with an assumed law of sizes for the coefficients, fitted to 172 calculated ones; cancellations are not seen and F = 0 is not solved at any point", "the balance of F and the forces are NOT imposed at that point: it is not a vacuum", "51 sizes (37 after D = 0) for 9 measured values: that it fits only says that the model does not forbid it", "the point does not survive products of higher degree without moving (R8889)", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: NOT done again with the list of products without exact zeros; the W mass is not used at that point", "2026-12-28, integration 37: the list of products was made with charges only and may hold products whose coefficient is exactly zero, as the two of R8949; to be done again with the clean list", "SIZES ONLY: orders of magnitude with an assumed law of sizes for the coefficients, fitted to 172 calculated ones; cancellations are not seen and F = 0 is not solved at any point", "the balance of F and the forces are NOT imposed at that point: it is not a vacuum", "51 sizes (37 after D = 0) for 9 measured values: that it fits only says that the model does not forbid it", "the point does not survive products of higher degree without moving (R8889)", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8880_r8991_stored_data_of_integration_36", "agents/opus-5.5-high/scripts/m15_flavour_search.py", "agents/opus-5.5-high/data/m15_flavour_points.json", "agents/opus-5.5-high/scripts/m15_flavour_test.py", "agents/opus-5.5-high/scripts/m15_flavour.py", "agents/opus-5.5-high/reports/m15-flavour.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -40211,7 +40211,9 @@ title = "3D9BBDB6B447 (M15): balancing F(88.0) and F(117.0) through the product 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R9102"
+reason = "CORRECTED 2026-12-28 (integration 40): the bound is right as arithmetic and has no object. Two of its four coefficients are zero (R8949), and the forces did not need 80 87: that came from a W mass term whose coefficient is exactly zero (R9100)"
 date = "2026-12-28"
 depends_on = ["R8884"]
 assumptions = ["2026-12-28, integration 37: the bound of 67 stands as arithmetic; coefficients c1 = 1, c2 = 0, c3 = -1, c4 = 0. Balances with 74.1 90 and 41 74.1 90 100 stay open", "exact bound 0.0148 on the neutral product 41 41 100 103 104 113 under D = 0; done again while integrating", "none of the four coefficients is calculated; the assumed law of sizes gives 6.7", "if 80 87 is switched off the forces are lost (search, violation 7.7); other ways of balancing were searched, not excluded", "one author, one code, unreviewed"]
@@ -40223,7 +40225,9 @@ title = "3D9BBDB6B447 (M15): no vev sizes were found that meet forces, proton, t
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R9102"
+reason = "CORRECTED 2026-12-28 (integration 40): the search used products whose coefficient is zero, one of them in the W mass. With the clean list its points do not survive (0.46 becomes 18.7) and forces, D and the balance of F do fit together in sizes. The part with two families and V_cb was NOT done again"
 date = "2026-12-28"
 depends_on = ["R8885", "R8886"]
 assumptions = ["2026-12-28, integration 37: the list of products was made with charges only and may hold products whose coefficient is exactly zero, as the two of R8949; to be done again with the clean list", "A FAILED SEARCH OF ABOUT TWO HOURS, NOT A NO-GO: the whole-number programme that could decide did not finish", "SIZES ONLY: orders of magnitude with an assumed law of sizes for the coefficients, fitted to 172 calculated ones; cancellations are not seen and F = 0 is not solved at any point", "forces and V_cb without the balance of F, or the balance of F without forces and V_cb, do fit", "one author, one code, unreviewed"]
@@ -40250,8 +40254,9 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8885", "R8887"]
-assumptions = ["2026-12-28, integration 37: the list of products was made with charges only and may hold products whose coefficient is exactly zero, as the two of R8949; to be done again with the clean list", "SIZES ONLY: orders of magnitude with an assumed law of sizes for the coefficients, fitted to 172 calculated ones; cancellations are not seen and F = 0 is not solved at any point", "HELD OUT before the joint fit: m_tau/m_b, m_mu/m_tau, m_e/m_tau, m_u/m_c, m_d/m_s, V_us, V_ub, V_td; 0 of 24 comparisons within a factor three. The model predicts no light mass today", "two of the four recover almost completely after moving once; those with V_cb do not", "between 6 and 47 whole-number searches at each point were cut", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: the four points were fitted with products whose coefficient is zero; with the clean list one goes from 0.46 to 18.7 (R9102). New points fail the same exam (R9104, R9105)", "2026-12-28, integration 37: the list of products was made with charges only and may hold products whose coefficient is exactly zero, as the two of R8949; to be done again with the clean list", "SIZES ONLY: orders of magnitude with an assumed law of sizes for the coefficients, fitted to 172 calculated ones; cancellations are not seen and F = 0 is not solved at any point", "HELD OUT before the joint fit: m_tau/m_b, m_mu/m_tau, m_e/m_tau, m_u/m_c, m_d/m_s, V_us, V_ub, V_td; 0 of 24 comparisons within a factor three. The model predicts no light mass today", "two of the four recover almost completely after moving once; those with V_cb do not", "between 6 and 47 whole-number searches at each point were cut", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8880_r8991_stored_data_of_integration_36", "agents/opus-5.5-high/scripts/m15_flavour_deep.py", "agents/opus-5.5-high/data/m15_flavour_points.json", "agents/opus-5.5-high/reports/m15-flavour.md", "notes/e6-transposition-331.md"]
+survives = [{ id = "R8887", why = "a negative statement about four stored points: with the clean list of products they do worse, not better (0.46 becomes 18.7)", evidence = "agents/opus-5.5-high/reports/m15-balance.md" }]
 
 [[result]]
 id = "R8900"
@@ -40972,7 +40977,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8800"]
-assumptions = ["NOT from the coefficient rule nor from an integral: in 8 of 10 and 4 of 6 orderings of the points no piece is allowed at all; in the others the pieces cancel at every point (1e-15 for the first, done again while integrating)", "symbolic in the report; entered as numerical because one programme lists the orderings", "other balances stay open: 74.1 90 in F(88.0) and 41 74.1 90 100 in F(117.0)", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: the same rule gives zero for three terms of the W mass (R9100); 74.1 90 is not needed: a composite value of field 80 balances both equations in sizes (R9107)", "NOT from the coefficient rule nor from an integral: in 8 of 10 and 4 of 6 orderings of the points no piece is allowed at all; in the others the pieces cancel at every point (1e-15 for the first, done again while integrating)", "symbolic in the report; entered as numerical because one programme lists the orderings", "other balances stay open: 74.1 90 in F(88.0) and 41 74.1 90 100 in F(117.0)", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8940_r9071_stored_data_of_integration_37", "agents/opus-5.5-high/scripts/m15_degree78_check.py", "agents/opus-5.5-high/reports/m15-degree78.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -41164,7 +41169,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9020", "R8442"]
-assumptions = ["k = 1.02 to 1.26 for superpartners at 1 to 10 TeV, error 0.15", "may be chance: another way to see that mu from W almost works", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: content 56, the case with k = 1 where J could have been fixed, fails (R9280, R9284)", "k = 1.02 to 1.26 for superpartners at 1 to 10 TeV, error 0.15", "may be chance: another way to see that mu from W almost works", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8940_r9071_stored_data_of_integration_37", "agents/opus-5.5-high/data/relations6.json", "agents/opus-5.5-high/scripts/relations6.py", "agents/opus-5.5-high/scripts/relations6_test.py", "agents/opus-5.5-high/reports/relations-6.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -41896,7 +41901,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9064"]
-assumptions = ["order 3 right turn, order 2 breaking element with the fermion sign and charges, left side E8 x E8 x E6: all IMPOSED", "the scan is not stored, only 84 strings of it", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: reproduced by a second engine: same groups, tachyons, scalars and fermions (R9200)", "order 3 right turn, order 2 breaking element with the fermion sign and charges, left side E8 x E8 x E6: all IMPOSED", "the scan is not stored, only 84 strings of it", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9040_r9174_stored_data_of_integration_38", "agents/opus-5.5-high/scripts/nosusy_z3_class.py", "agents/opus-5.5-high/scripts/nosusy_z3_su5.py", "agents/opus-5.5-high/scripts/nosusy_z3_test.py", "agents/opus-5.5-high/reports/nosusy-z3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -41920,7 +41925,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9086"]
-assumptions = ["order 3 right turn, order 2 breaking element with the fermion sign and charges, left side E8 x E8 x E6: all IMPOSED", "colour and weak force as simple factors, not diagonal ones", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: confirmed by a second programme of the same line (R9211)", "order 3 right turn, order 2 breaking element with the fermion sign and charges, left side E8 x E8 x E6: all IMPOSED", "colour and weak force as simple factors, not diagonal ones", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9040_r9174_stored_data_of_integration_38", "agents/opus-5.5-high/scripts/nosusy_z3_sm.py", "agents/opus-5.5-high/reports/nosusy-z3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42076,7 +42081,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9125"]
-assumptions = ["masses judged by the U(1) charges only", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: uses the OLD mass criterion (W or K together, charge apart from class): a necessary condition only. The three contents that lack masses still fail; that the masses of 36ABA3070535 fit is not shown, and it falls by its equations anyway", "masses judged by the U(1) charges only", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/relations7_left.py", "agents/opus-5.5-high/scripts/relations7_dflat.py", "agents/opus-5.5-high/scripts/relations7_test.py", "agents/opus-5.5-high/reports/relations-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42088,7 +42093,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R8442"]
-assumptions = ["generic coefficients: nu is a balance, it does not prove that F = D = 0 has a solution; non-perturbative effects and supersymmetry breaking not included", "counting fields with R charge against neutral ones is a known idea; no reference was opened and no novelty is claimed", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: nu = 0 fixes J but does not make it calculable: an isolated point has no parameter that orders the series (R9285)", "generic coefficients: nu is a balance, it does not prove that F = D = 0 has a solution; non-perturbative effects and supersymmetry breaking not included", "counting fields with R charge against neutral ones is a known idea; no reference was opened and no novelty is claimed", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/relations7_index.py", "agents/opus-5.5-high/scripts/relations7_test.py", "agents/opus-5.5-high/reports/relations-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42100,7 +42105,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9127"]
-assumptions = ["checked in the 3445 stored characters with D = 0 that could be evaluated, 0 exceptions (3573 in all: 128 have no D = 0)", "SECOND CHECK, with part of the hidden group H unbroken: 12 of 5201 sets do NOT fit, 4829 fit and 360 have no D = 0. Probable cause: very small vevs read as zero by the minimiser; the 12 were not repeated one by one", "characters with values in Z_9 not covered", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: F73D172E8E3C and 0F40EF42D72E, with part of H unbroken and nu_H = 0, are in the stored table with masses that \"fit\" by the OLD criterion: not rechecked, do not cite them as candidates", "checked in the 3445 stored characters with D = 0 that could be evaluated, 0 exceptions (3573 in all: 128 have no D = 0)", "SECOND CHECK, with part of the hidden group H unbroken: 12 of 5201 sets do NOT fit, 4829 fit and 360 have no D = 0. Probable cause: very small vevs read as zero by the minimiser; the 12 were not repeated one by one", "characters with values in Z_9 not covered", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/relations7_index.py", "agents/opus-5.5-high/scripts/relations7_hidden.py", "agents/opus-5.5-high/scripts/relations7_test.py", "agents/opus-5.5-high/reports/relations-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42112,7 +42117,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9128"]
-assumptions = ["generic coefficients: nu is a balance, it does not prove that F = D = 0 has a solution; non-perturbative effects and supersymmetry breaking not included", "more light content, or part of the hidden group unbroken, evades it", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: the least evasion looked at, content 56 with a U(1) left, is not the Standard Model there (R9280); breaking that U(1) gives back at least one modulus (R9286)", "generic coefficients: nu is a balance, it does not prove that F = D = 0 has a solution; non-perturbative effects and supersymmetry breaking not included", "more light content, or part of the hidden group unbroken, evades it", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/relations7_index.py", "agents/opus-5.5-high/scripts/relations7_test.py", "agents/opus-5.5-high/reports/relations-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42124,7 +42129,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9127", "R9023"]
-assumptions = ["184 contents with up to four light pairs, 21 with up to three", "the distance to the forces extends R9023 and is heuristic; F = D = 0 not solved", "one author, one code, unreviewed"]
+assumptions = ["2026-12-28, integration 40: not touched by the mass criterion corrected in R9280: every charge is broken there and only the class counts", "184 contents with up to four light pairs, 21 with up to three", "the distance to the forces extends R9023 and is heuristic; F = D = 0 not solved", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/relations7_isolated.py", "agents/opus-5.5-high/scripts/relations7_fixed.py", "agents/opus-5.5-high/scripts/relations7_test.py", "agents/opus-5.5-high/reports/relations-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -42157,7 +42162,9 @@ title = "Content 56 with light {2 d, e} (k = 1) and one U(1) unbroken has 25 ind
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R9280"
+reason = "CORRECTED 2026-12-28 (integration 40): {2 d, e} is not the light set. Class of the order 3 symmetry and charge of the U(1) were counted apart; together, two d pairs and two doublet pairs have no mass from W. The count of 25 equations for 25 unknowns stands (R9282) and J is not under control (R9284)"
 date = "2026-12-28"
 depends_on = ["R9127", "R9128", "R9023"]
 assumptions = ["NOT SOLVED: F = D = 0 was not solved, J is not computed and the size of the vevs is unknown", "coefficients taken as free although the hidden symmetry relates some", "D = 0 alone holds, hidden generators included (residual below 1e-28 in ten starts)", "breaking the U(1) later turns on new fields and may free J again", "QQQL and uude forbidden in W; the contacts in K are not", "one author, one code, unreviewed"]
@@ -42169,7 +42176,9 @@ title = "The U(1) left in content 56 acts on the three families and the Higgs pa
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R9281"
+reason = "CORRECTED 2026-12-28 (integration 40): the charges of the U(1) stand as whole numbers, but the three light d and the three net right neutrinos do not share a class, so they are not three equal families, and mu fits neither W nor K"
 date = "2026-12-28"
 depends_on = ["R9133"]
 assumptions = ["integer charges; not chosen, read from the vacuum candidate", "three is not an independent prediction: the anomaly of that U(1) asks for one per family", "forbids Majorana masses while unbroken", "one author, one code, unreviewed"]
@@ -42546,3 +42555,387 @@ date = "2026-12-28"
 depends_on = ["R8966"]
 assumptions = ["complete for this one case (90 x 195 shifts); other left sides are open", "in sector 3 the count is an upper bound; the least total is 33", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9120_r9250_stored_data_of_integration_39", "agents/opus-5.5-high/scripts/origin18_nine.py", "agents/opus-5.5-high/scripts/origin18_test.py", "agents/opus-5.5-high/reports/origin-18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9100"
+title = "3D9BBDB6B447 (M15): the coefficients of 13 13 (80 87)^2, 13 13 74.1 80 87 90 and 13 13 (74.1 90)^2 in the mass of the W pair are exactly zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8949"]
+assumptions = ["IMPOSED: the coefficient does not depend on the order in which the fields are written; one order without any allowed piece makes it zero", "400 of 400 orderings have no piece (rule run again while integrating for the first product)", "COUNTEREXAMPLE that would refute it: an ordering with an integral different from zero; NOT looked for in these three (it was for the two of R8949)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance_zero.py", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9101"
+title = "3D9BBDB6B447 (M15): with D = 0, vevs up to 0.5 and 74.1 90 switched off, the size law bounds 80 87 in F(88.0) by about 0.09: no other partner exceeds exp(-3.99)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R8944"]
+assumptions = ["IMPOSED: charges, D = 0, vevs up to 0.5 and an assumed law of sizes for what is not calculated. SIZES ONLY: F = 0 is not solved and there is no vacuum", "the convex bound is exact for each product; the coefficient is the assumed law when it is not calculated, and calculated ones fall below it", "COUNTEREXAMPLE looked for in the 145 listed products, up to degree 11", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance_partners.py", "agents/opus-5.5-high/data/m15_balance_partners.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9102"
+title = "3D9BBDB6B447 (M15): with the exact zeros removed there are vev sizes that meet forces, D = 0 and the balance of all F together: the clash told in R8886 and R8887 rested on a mass term whose coefficient is zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9100", "R8949"]
+assumptions = ["IMPOSED: charges, D = 0, vevs up to 0.5 and an assumed law of sizes for what is not calculated. SIZES ONLY: F = 0 is not solved and there is no vacuum", "violation 0.0 with a factor 5 allowed between the two leading terms; 9 of the 28 F are on and balanced, in the other 19 every term is below 1e-10", "the proton is NOT asked for here: it fails by 7e8 in amplitude", "the partners that hold the point have degree 9 and 11 and are not calculated", "COUNTEREXAMPLE that would refute it: those two partners much smaller than the law; NOT looked for", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance.py", "agents/opus-5.5-high/data/m15_balance_point.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9103"
+title = "3D9BBDB6B447 (M15): with the proton added the best sizes miss 1/alpha by 0.74 instead of the allowed 0.5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9102"]
+assumptions = ["IMPOSED: charges, D = 0, vevs up to 0.5 and an assumed law of sizes for what is not calculated. SIZES ONLY: F = 0 is not solved and there is no vacuum", "A FAILED SEARCH of about 40 minutes, no certificate", "superpartners at 2e6 GeV, chosen", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance.py", "agents/opus-5.5-high/data/m15_balance_point.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9104"
+title = "3D9BBDB6B447 (M15): the balanced sizes do not keep their agreement when products of any degree are added at the same point (0.43 to 4.54), while F(88.0) and F(117.0) get no new product"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9103"]
+assumptions = ["IMPOSED: charges, D = 0, vevs up to 0.5 and an assumed law of sizes for what is not calculated. SIZES ONLY: F = 0 is not solved and there is no vacuum", "what breaks is F(53.0) and the forces, through the mass of one d pair", "24 searches at the point were cut before the end; nothing was added to the Yukawas nor to the proton channels", "a second point goes from 0.37 to 10.2", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance_deep.py", "agents/opus-5.5-high/data/m15_balance_point.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9105"
+title = "3D9BBDB6B447 (M15): two of the eight reserved flavour ratios fall within a factor three at the balanced sizes; b, c, tau and the mixings fail"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9103"]
+assumptions = ["IMPOSED: charges, D = 0, vevs up to 0.5 and an assumed law of sizes for what is not calculated. SIZES ONLY: F = 0 is not solved and there is no vacuum", "RESERVED before the search (list of m15-flavour); one pass", "the two hits are not a signal: at the previous point of the same search one of them was outside", "51 sizes chosen, nothing reproduced that holds", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/data/m15_balance_point.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9106"
+title = "3D9BBDB6B447 (M15): the ordering rule finds the zeros of F(88.0), F(117.0) and the W mass in seconds, before any search"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9100"]
+assumptions = ["only for products with at most two twist fields", "a product that the rule leaves free can still be zero", "the masses were screened up to degree 8 only", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance_zero.py", "agents/opus-5.5-high/scripts/m15_balance_lead.py", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9107"
+title = "3D9BBDB6B447 (M15): one composite value of field 80 balances both leading terms of F(88.0) and F(117.0) and leaves a factor of about 4 to four coefficients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9102"]
+assumptions = ["selection rules to the listed degree", "the factor 4 is measured at one stored point, with the size law", "2 2 13 37 48.1 48.1 86 110 in F(117.0) and the same through 69 87 in F(88.0) are NOT calculated: they decide the point", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/data/m15_balance_point.json", "agents/opus-5.5-high/scripts/m15_balance_test.py", "agents/opus-5.5-high/reports/m15-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9200"
+title = "Finite list of the order-3 right-twisted strings without supersymmetry on N(E6^4) minus an A2: 29130 up to symmetry, 15906 with SU(3) x SU(2) x U(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9086"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "two left lattices out of about thirty", "the list is not stored; it is made again in one minute", "the engine also reproduces the 3117 strings of R9086", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_engine.py", "agents/opus-5.5-high/scripts/nosusy_e6_list.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9201"
+title = "In the order-3 right-twisted class the gauge group lies in the untwisted sector at level 1 and every root of the left lattice is a massless state, so the electric charge vector is in the dual of its root lattice"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9086"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "any left lattice of rank 22", "COUNTEREXAMPLE that would refute it: a gauge boson in a twisted sector; excluded by the right-moving energy", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_integer.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9202"
+title = "With integer charges for the massless states and k_Y up to 17/3 the Standard Model at the point never has k_Y = 5/3 in 16779 strings on two lattices; 17/3, 3 and 13/3 occur"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9200", "R9201"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "IMPOSED too: hypercharge inside the U(1) factors, integer charges of the MASSLESS states only", "873 strings on E8 x E8 x E6 and 15906 on N(E6^4) minus an A2, a finite and complete enumeration; the proof of R9203 covers 846 of 873 and 15426 of 15906 of them, the rest is enumerated only", "with paired fractional charges 5/3 is not excluded: not searched", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_integer.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9203"
+title = "If the massless classes force the charge vector into the invariant lattice, k_Y = 5/3 mod 4, and 5/3 means SU(5); this holds for 2940 of 3117 and 28229 of 29130 strings, and for 846 of 873 and 15426 of 15906 of those with SU(3) x SU(2) x U(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9201"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "the implication is symbolic; how many strings meet its hypothesis is a count by one programme, so the record is numerical", "the shares among the strings with SU(3) x SU(2) x U(1) were counted while integrating: in the rest the argument leaves room for 5/3 and only the enumeration of R9202 excludes it", "at level 1, k_Y = 5/3 with every charge whole at every mass means SU(5): known (Schellekens 1990, cited from memory, not opened)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_theorem.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9204"
+title = "At level 1 the Green-Schwarz relation with only the five fermion species of the Standard Model allows whole families only, for every k_Y except 17/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["the number of families is free: THREE DOES NOT COME OUT OF THIS", "determinant (3 k_Y - 17)/4", "checked in the list: 1021 of 1021 cases with k_Y = 3 are 0, 3, 6, 9, 12, 15 or 18 whole families", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9205"
+title = "3343 tachyon-free strings without supersymmetry have the Standard Model group at the point, three exact families and integer charges of the massless states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9200", "R9202"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "IMPOSED as filters: the group, quark index three, integer charges, k_Y up to 17/3", "tree level only; no tachyon at the point says nothing of one loop", "none passes masses and forces together (R9209)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_integer.py", "agents/opus-5.5-high/scripts/nosusy_e6_good.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9206"
+title = "The dual Z2 of the breaking element is exact while only massless scalars condense: fermions of the two halves never pair, so net families are counted in each half"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9201"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "COUNTEREXAMPLE that would refute it: an odd massless scalar; excluded, the odd ones have right-moving energy above zero or are tachyons", "it ends if a heavy odd scalar condenses", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_parity.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9207"
+title = "Of 10105 exact solutions 842 have no extra matter protected by the halves and 603 (211 strings) allow all quark and lepton masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9205", "R9206"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "a solution is a string with a choice of factors and hypercharge", "allowed by the halves only: the masses are not calculated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_parity.py", "agents/opus-5.5-high/scripts/nosusy_e6_good.py", "agents/opus-5.5-high/data/nosusy_e6_good.json", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9208"
+title = "Without superpartners and with k_Y of 3 or more the forces need at least two extra Q pairs above 1 TeV, whatever the other pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["one loop, string scale 5.27e17 g GeV, extra pairs anywhere between 1 TeV and that scale, no string thresholds", "needed: 2.0 at k_Y = 3, 2.25 at 17/3, 2.75 at 29/3 (1.5 at 5/3), in steps of a quarter; done again by hand while integrating: 1.8, 2.1, 2.7 and 1.45", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_forces.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9209"
+title = "No string of the E6^4 list has unprotected extra matter, allowed fermion masses and one-loop unification together: 211 to 0; the closest misses by 4.35 in 1/alpha"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9207", "R9208"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "complete in this list, not in other lattices", "74 of the 3343 can join the forces, and none of those is among the 211: why is not known, a fact of the list", "string thresholds not calculated: they would have to exceed 4 units", "COUNTEREXAMPLE that would refute it: one string left; looked for in the whole list", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_forces.py", "agents/opus-5.5-high/scripts/nosusy_e6_good.py", "agents/opus-5.5-high/data/nosusy_e6_good.json", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9210"
+title = "With no scalar condensed every one of the 5369 exact choices keeps at least 102 extra chiral multiplets charged under the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9205"]
+assumptions = ["IMPOSED: D = 4, order 3 right turn, order 2 breaking element with the fermion sign and charges only, E6 point of the right torus; left side N(E6^4) minus an A2 unless said", "between 102 and 570, protected by the U(1) charges and the hidden group", "a hidden force that confines them was not explored", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_vacuum.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9211"
+title = "R9088 confirmed by a second programme without a bound on k_Y: no exact three families with the hypercharge in the U(1) factors in 510 choices on E8 x E8 x E6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9088"]
+assumptions = ["second programme of the same line, not another author", "in 435 of the 510 the colour antitriplets already fail", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_scan.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9212"
+title = "All 211 strings that allow the masses have an estimated negative one-loop slope along a D-flat direction"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9207", "R9080"]
+assumptions = ["estimate with the massless states, fitted to 89 exact masses, typical error 23; 54 strings lie within the error", "median -33, from -98 to -0.1, in units of g^2 M_s^2 / (96 pi^2); F terms not looked at there", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_vacuum.py", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9213"
+title = "In the string closest to unification all 35 scalar multiplets have negative one-loop mass squared and a tree-flat direction with colour has slope -55: not a vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9209", "R9080"]
+assumptions = ["k_Y = 3, V = (0, 17, 47, 9, 20); from -176.7 +- 6.9 to -5.2 +- 2.7 in units of g^2 M_s^2 / (96 pi^2)", "the slope is -52.3 with every mass raised by one error", "the flat direction is a tree-level argument (rule of the three planes)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/nosusy_e6_masses.py", "agents/opus-5.5-high/scripts/nosusy_e6_slope.py", "agents/opus-5.5-high/data/nosusy_e6_masses.json", "agents/opus-5.5-high/scripts/nosusy_e6_test.py", "agents/opus-5.5-high/reports/nosusy-e6.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9280"
+title = "Content 56 with h unbroken: two d pairs and two doublet pairs stay without mass from W for every coefficient; the light set is not {2 d, e}"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9127"]
+assumptions = ["content 56 of A2^3 in the vacuum of relations-7: 38 fields on, one U(1) h unbroken, class of W of order 3 (IMPOSED)", "CORRECTS R9133: class of the order 3 symmetry and charge h have to be counted TOGETHER; relations-7 took a mass from W or from K without saying which and summed h over all classes", "the two d pairs have no mass from K either: about 1e-11 GeV by mixing, excluded by experiment", "whole-number bound on the rank; the numerical rank reaches it at degree 10 in the five kinds", "a light singlet of class 3 with a vev at the superpartner scale was not studied", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_index.py", "agents/opus-5.5-high/data/relations8_index.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9281"
+title = "In content 56 the three light d and the three net right neutrinos sit in different classes of the order 3 symmetry, and mu fits neither W nor K"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9280"]
+assumptions = ["content 56 of A2^3 in the vacuum of relations-7: 38 fields on, one U(1) h unbroken, class of W of order 3 (IMPOSED)", "so the proton protection of relations-7, which assumed one class per kind, does not apply", "the U(1) charges read in R9134 stand; that they describe three equal families does not", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_index.py", "agents/opus-5.5-high/data/relations8_index.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9282"
+title = "Content 56 has isolated zeros of F and D with W to degree 10: 25 independent equations for 25 unknowns, 29 of 30 starts"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9280"]
+assumptions = ["content 56 of A2^3 in the vacuum of relations-7: 38 fields on, one U(1) h unbroken, class of W of order 3 (IMPOSED)", "coefficients calculated up to degree 6 where possible; ALL of degree 9 and 10 (1669 terms of F) and 184 of degree 7 and 8 are DRAWN", "keeps the count of R9133 and only that", "zeros of a cut W without control of the series (R9283): NOT string vacua", "COUNTEREXAMPLE looked for: a flat direction left; none in the 29", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_zero.py", "agents/opus-5.5-high/data/relations8_zeros.json", "agents/opus-5.5-high/data/relations8_56_quartic.json", "agents/opus-5.5-high/data/relations8_56_coefficients.json", "agents/opus-5.5-high/data/a2cubed_56_fields.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9283"
+title = "At the zeros found in content 56 the series is not under control: rho from 0.94 to 1.36, and a residual of 0.22 to 0.69 when degree 10 is added to a zero of degree 9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9282"]
+assumptions = ["content 56 of A2^3 in the vacuum of relations-7: 38 fields on, one U(1) h unbroken, class of W of order 3 (IMPOSED)", "coefficients calculated up to degree 6 where possible; ALL of degree 9 and 10 (1669 terms of F) and 184 of degree 7 and 8 are DRAWN", "declared before solving: rho below 0.5 and residual below 0.1", "60 starts; that no controlled zero was found does not prove that there is none", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_zero.py", "agents/opus-5.5-high/data/relations8_zeros.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9284"
+title = "In content 56 the heavy part of ln J moves by 20 (median, 5.9 to 75) for a factor e in each drawn coefficient: the possible prediction of alpha_3 fails, no value is given"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9282", "R9283"]
+assumptions = ["content 56 of A2^3 in the vacuum of relations-7: 38 fields on, one U(1) h unbroken, class of W of order 3 (IMPOSED)", "coefficients calculated up to degree 6 where possible; ALL of degree 9 and 10 (1669 terms of F) and 184 of degree 7 and 8 are DRAWN", "DECLARED BEFORE solving (commit f571cd41): control of the series, change below 5 and branches within 5; the three fail", "alpha_3 moves by -0.0019 for each unit of ln J, so 20 units are 0.04", "J is not fully defined there: d masses are missing and the Higgs does not fit", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_zero.py", "agents/opus-5.5-high/data/relations8_zeros.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9285"
+title = "An isolated zero of F and D carries no continuous parameter that lowers rho, and the dilaton drops out of neutral products: what fixes J also takes away the control of the series"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9127"]
+assumptions = ["coefficients in a closed region where the solutions stay isolated and finite", "a small rho can still come from string numbers that are hierarchical by chance: how far they must go was not solved", "dilaton checked numerically: rho 0.9405 with g_st halved", "in the cases seen, flat directions order the series and set J free; a flat direction with constant J is a linear condition on exponents, being tested (relations-9)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_zero.py", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9286"
+title = "Breaking a leftover U(1) of an isolated vacuum with class 0 vevs leaves nu' = I+ + I- - 1 >= 1 moduli"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9128", "R9285"]
+assumptions = ["generic coefficients; no constant term in the D of that U(1)", "if it breaks far below the string scale that modulus hardly moves J (1e-4 to 1e-2): the rule alone does not forbid a prediction", "COUNTEREXAMPLE that would refute it: a pair of fields +- that turns on without a flat direction; not looked for beyond the argument", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9287"
+title = "With one class for families and right neutrinos and the least light patterns, the anomalies give I+ = I- = 1 modulo 3 singlets of the leftover U(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9128", "R9129"]
+assumptions = ["the least case is one pair +-, just what is needed to break the U(1), and it leaves one modulus", "content 56 does not meet the hypotheses: there I+ = -2 and I- = -4", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9288"
+title = "Coefficients of W of content 56 up to degree 6; 20 terms of F up to degree 8 are exactly zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9100"]
+assumptions = ["the report says symbolic and numerical; entered as numerical because one programme lists the orderings (rule of R9106)", "25 hidden symmetry identities hold; integrated coefficients with errors up to 7 percent, not propagated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/scripts/m15_balance_zero.py", "agents/opus-5.5-high/data/relations8_56_quartic.json", "agents/opus-5.5-high/data/relations8_56_coefficients.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9289"
+title = "In content 56 the equations F(0.1) and F(1.0) cancel the leading calculated pair of terms in F(9.1), F(72.2) and F(77.8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R9288"]
+assumptions = ["leading order only; it does not change the count of equations but pushes the balance to high degrees", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9100_r9289_stored_data_of_integration_40", "agents/opus-5.5-high/data/relations8_56_coefficients.json", "agents/opus-5.5-high/scripts/relations8_test.py", "agents/opus-5.5-high/reports/relations-8.md", "notes/e6-transposition-331.md"]

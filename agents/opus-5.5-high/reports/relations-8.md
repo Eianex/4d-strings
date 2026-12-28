@@ -1,5 +1,7 @@
 # Contenido 56: el vacío aislado existe, pero ni es el Modelo Estándar ni predice J
 
+> **Nota (integración 40, 28 de diciembre de 2026).** Registrado como R9280 a R9289. Repetida la prueba dirigida: pasa (V = 6,5·10⁻¹⁴¹, ρ = 0,9405). **R9133 y R9134 ya estaban registrados cuando se escribió este informe:** están corregidos y sustituidos por R9280 y R9281. R9288 entra como *numerical*, no *symbolic*: los órdenes los lista un programa. **Quién más usó el criterio de masas de relations-7:** R9126 (solo para el cuarto contenido, 36ABA3070535, que cae igual por sus ecuaciones) y las filas de F73D172E8E3C y 0F40EF42D72E de `relations7_hidden.json`, sin revisar. R9130 no: allí todas las cargas están rotas y solo cuenta la clase. Un detalle de por qué falló: en el 56 aquel barrido no encontró ningún U(1) sin romper (el que queda mezcla el grupo oculto no abeliano), así que no miró ninguna carga.
+
 Tarea `relations-8`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9280 a R9289, solo propuestas, sin revisar. Continúa [relations-7.md](relations-7.md).
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

@@ -4744,3 +4744,62 @@ def test_r9120_r9250_stored_data_of_integration_39():
     for name in ("origin-16", "origin-17", "origin-18", "relations-7", "relations-6"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 39" in text
+
+
+def test_r9100_r9289_stored_data_of_integration_40():
+    """Integration 40: M15 without its false zeros, E6^4 without supersymmetry, content 56."""
+    from math import log, pi
+    from pathlib import Path
+
+    # R9284: one unit of ln J moves alpha_3 by about -0.0019 near 0.124 (k_Y = 5/3)
+    slope = 1 / (8 * pi / 3 / 0.124**2 - 4 / 0.124)
+    assert abs(slope - 0.0019) < 1e-4
+    zeros = _stored("relations8_zeros")
+    rows = zeros["zeros"]
+    assert len(rows) == 29 and all(r["flat"] == 0 for r in rows)  # R9282
+    assert min(r["rho"] for r in rows) > 0.93 and max(r["rho"] for r in rows) < 1.37  # R9283
+    pull = sorted(r["pull"] for r in rows)
+    assert pull[0] > 5 and 19 < pull[14] < 21  # R9284: every declared condition fails
+    # R9280, R9281: partners left without mass, class and charge counted together
+    light = _stored("relations8_index")["spectrum"]
+    assert light["d"]["massless partners (class,h)"] == {"0,0": 2}
+    assert sum(light["L"]["massless partners (class,h)"].values()) == 2
+    assert len(light["d"]["massless (class,h)"]) == 3
+    # R9101 to R9105: the stored sizes of M15
+    a, b = _stored("m15_balance_point")["points"]
+    assert a["violation, listed products"] == 0 and 0.4 < b["violation, listed products"] < 0.5
+    assert b["products of any degree, same point"]["violation at the same point"] > 4
+    # R9208: least number of Q pairs from 1 TeV, others free, 1/alpha of the string at least 2
+    # (each other colour pair costs 2/3 in hypercharge, each weak one 1)
+    need = {}
+    for k in (5 / 3, 3, 17 / 3, 29 / 3):
+        least = []
+        for x in range(2, 60):
+            top = 5.27e17 * (4 * pi / x) ** 0.5
+            up, pair = log(top / 91.19) / (2 * pi), log(top / 1e3) / (2 * pi)
+            y, w, c = 98.4 - 41 / 6 * up - k * x, 29.6 + 19 / 6 * up - x, 8.47 + 7 * up - x
+            least.append((w + 2 / 3 * c - y) / (pair * (2 + 8 / 9 - 2 / 9)))
+        need[round(k, 2)] = min(least)
+    assert 1.4 < need[1.67] < 1.5 and 1.7 < need[3] < 2
+    assert 2 < need[5.67] < 2.25 < need[9.67] < 2.75
+    # R9207, R9209: 603 solutions in 211 strings, none closer than 4.35 in 1/alpha
+    good = _stored("nosusy_e6_good")
+    assert len(good) == 603 and len({tuple(r["V"]) for r in good}) == 211
+    assert min(r["gap"] for r in good) == 4.35 and min(r["kY"] for r in good) == 3
+    scalars = _stored("nosusy_e6_masses")["rows"]
+    assert len(scalars) == 35 and max(r["smooth"] for r in scalars) < 0  # R9213
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", "nosusy_e6_test.py"],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "7 passed" in run.stdout, run.stdout[-2000:]
+    # relations8_test.py and m15_balance_test.py need tables that are not stored: run by hand
+    for name in ("m15-balance", "relations-8", "nosusy-e6", "relations-7", "m15-flavour"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 40" in text

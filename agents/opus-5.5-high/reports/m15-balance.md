@@ -1,5 +1,7 @@
 # M15: el equilibrio de F(88.0) y F(117.0) es posible; el muro era un cero mal contado
 
+> **Nota (integración 40, 28 de diciembre de 2026).** Registrado como R9100 a R9107 (la cabecera dice R9108; ese número no se usa). Repetida la prueba dirigida con las tablas guardadas fuera del repositorio: pasa. R8886 y R8887 quedan sustituidos por R9102. Las masas W se comprobaron con la regla de órdenes; nadie ha buscado en ellas un orden con integral distinta de cero.
+
 Tarea `m15-balance`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9100 a R9108, sin revisar. Continúa [m15-flavour.md](m15-flavour.md) y [m15-degree78.md](m15-degree78.md). M15 = 3D9BBDB6B447.
 
 Todo es de **tamaños**: factores de orden uno sin predecir. **No se ha resuelto F = 0 y no hay ningún vacío nuevo.**

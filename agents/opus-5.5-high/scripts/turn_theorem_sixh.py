@@ -32,22 +32,12 @@ X6 = LX["E6"].rho / 6
 
 class Six(T.Quarter):
     S0 = np.array([0, 1 / 6, 1 / 6, -1 / 3])
-    right_cache = {}
+    right_cache, order = {}, 6
 
     def __init__(self, v, u):
         self.name, self.p, self.x, self.v, self.u = "E6", P6, X6, v, u
         self.V, self.U = np.concatenate(v), np.concatenate(u)
         self.VV, self.UU, self.VU = self.V @ self.V - X6 @ X6 - self.S0 @ self.S0, self.U @ self.U - 1, self.V @ self.U
-
-    def odd(self):
-        t = s = 0
-        for a in (0, 1, 3, 2):
-            for x in self.states(a, 1, lambda bos, r, e: bos and abs(r[0]) < .4):
-                t += x[4] < -TOL
-                s += abs(x[4]) < TOL
-            if t:
-                break
-        return t, s
 
 
 def kind(L, u):
@@ -121,5 +111,6 @@ if __name__ == "__main__":
             c["net three"] += three
             c["net three, no odd scalar"] += three and not s
             rows.append({"i": i, "v": [x[0].tolist() for x in z], "u": [x[1].tolist() for x in z], "group": "+".join(x for x, _ in fac), "weyl": len(fer), "scalars": sca, "neutral": neu, "copies": sorted(Counter(n.values()).items()), "families": fam, "anomaly": anomaly(fer)[0]})
+            assert rows[-1]["anomaly"] < 1e-6
         print(k, dict(c), "largest anomaly", max([r["anomaly"] for r in rows], default=0))
         json.dump({"kind": k, "count": dict(c), "rows": rows}, open(sys.argv[2], "w"), default=int)

@@ -3,7 +3,7 @@ r"""D = 4 strings with a right turn of a root lattice X of rank 6 and no left tu
 
 Narain lattice {(p8, p8', p; k)}: p - k in X, p, k in X*.   One generator g = e(v.p) x (right turn), the right turn written as the shift x of X (inner, elliptic) and s on the four right fermion pairs.
 V = (v; x, s), N V in the lattice, N V^2 / 2 whole.  Sector a: P = lambda + a V, kept when P.V - a V^2/2 is whole.  E_L = p^2/2 + n - 1, E_R = (k^2 + r^2)/2 + n' - 1/2.
-Cases:  z6i  = (1/6, 1/6, 1/3), X = E6, x = rho/6;   z6ii = (1/6, 1/3, 1/2), X = A5 + A1, x = (rho/6, rho/2);   z9 = (1/9, 2/9, 4/9), X = E6, x = rho/9.
+Cases:  z6i  = (1/6, 1/6, 1/3), X = E6, x = rho/6;   z9 = (1/9, 2/9, 4/9), X = E6, x = rho/9.
 """
 import itertools
 import json
@@ -80,8 +80,7 @@ class Lattice:
 
 
 L8 = Lattice("E8")
-CASES = {"z6i": ("E6", 6, [1, 1 / 6, 1 / 6, -1 / 3], lambda L: L.rho / 6), "z9": ("E6", 9, [1, 1 / 9, 2 / 9, 4 / 9], lambda L: L.rho / 9),
-         "z6ii": ("A5A1", 6, [0, 1 / 6, 1 / 3, -1 / 2], lambda L: L.S[:5].T @ np.linalg.solve(L.S[:5] @ L.S[:5].T, np.ones(5)) / 6 + L.S[5] / 4)}
+CASES = {"z6i": ("E6", 6, [1, 1 / 6, 1 / 6, -1 / 3], lambda L: L.rho / 6), "z9": ("E6", 9, [1, 1 / 9, 2 / 9, 4 / 9], lambda L: L.rho / 9)}
 D4 = {}
 
 

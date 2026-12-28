@@ -12,7 +12,7 @@ Run: python FILE
 import itertools
 from fractions import Fraction as Fr
 
-from origin22_turns import crystal, fold, order
+from origin22_turns import crystal, fold
 
 HALF = Fr(1, 2)
 DENS = (2, 3, 4, 6, 8, 9, 12, 18, 24)

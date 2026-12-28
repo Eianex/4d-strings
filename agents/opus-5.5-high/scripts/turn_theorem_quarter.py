@@ -49,8 +49,12 @@ class Point:
         self.classes = [min(self.X + w, key=lambda y: round(y @ y, 6)) for w in self.classes]
 
     def near(self, y, top):
-        z = self.X + y
-        y = z[(z * z).sum(1).argmin()]
+        while True:                                                                                              # one step is not enough far from the origin
+            m = self.R @ y
+            i = int(m.argmax())
+            if m[i] <= 1 + 1e-9:
+                break
+            y = y - self.R[i]
         z = self.X + y
         return z[(z * z).sum(1) <= top + TOL]
 
@@ -108,7 +112,7 @@ def small(L, y):
 
 class Quarter:
     S0, F = np.array([0, .25, .25, -.5]), np.array([1., 0, 0, 0])
-    right_cache = {}
+    right_cache, order = {}, 4
 
     def __init__(self, name, v, u):
         self.name, self.p = name, POINTS[name]
@@ -157,15 +161,15 @@ class Quarter:
                 out.append((np.zeros(len(self.V)), k, r, bos, e))
         return out
 
-    def odd(self):
-        """(tachyons, massless scalars) of the sectors of h."""
+    def odd(self, stop=False):
+        """(tachyons, massless scalars) of the sectors of h;  stop: end at the first sector that has any."""
         t = s = 0
-        for a in (0, 2, 1):
+        for a in range(self.order // 2 + 1):
             for x in self.states(a, 1, lambda bos, r, e: bos and abs(r[0]) < .4):
                 t += x[4] < -TOL
                 s += abs(x[4]) < TOL
-            if t:
-                return t, s
+            if t or stop and s:
+                break
         return t, s
 
 
@@ -196,7 +200,7 @@ def scan(name, path):
     c0 = x @ x + .375
     q = [np.array([(v @ v, u @ u, v @ u) for v, u in Z]) for Z in (E, X)]
     print(name, "pairs on E8", len(E), "on", name, len(X), flush=True)
-    c, rows, lone = Counter(), [], []
+    c, rows = Counter(), []
     for i, j in itertools.combinations_with_replacement(range(len(E)), 2):
         z = q[0][i] + q[0][j] + q[1]
         ok = np.abs(2 * (z[:, 0] - c0) - np.round(2 * (z[:, 0] - c0))) < 1e-5
@@ -207,14 +211,8 @@ def scan(name, path):
             if not np.concatenate(M.u).any():
                 continue
             c["consistent"] += 1
-            t, s = M.odd()
-            if t:
-                c["tachyon"] += 1
-                continue
-            c["tachyon free"] += 1
-            if s:
-                c["odd scalars"] += 1
-                lone.append(s)
+            if any(M.odd(stop=True)):
+                c["tachyon or odd scalar"] += 1
                 continue
             fer, vec, sca, neu = spectrum(M)
             if neu.get("gravitino"):
@@ -233,9 +231,10 @@ def scan(name, path):
             if any(k == 3 for y in fam.values() for k in y):
                 c["no odd scalar, net three"] += 1
             rows.append({"i": [i, j, int(m)], "v": [y.tolist() for y in M.v], "u": [y.tolist() for y in M.u], "group": "+".join(y for y, _ in fac), "weyl": len(fer), "scalars": sca, "neutral": neu, "copies": sorted(Counter(n.values()).items()), "families": fam, "anomaly": anomaly(fer)[0]})
+            assert rows[-1]["anomaly"] < 1e-6
         if j == len(E) - 1:
             print(i, dict(c), flush=True)
-            json.dump({"count": dict(c), "odd scalars": sorted(Counter(lone).items()), "rows": rows}, open(path, "w"), default=int)
+            json.dump({"count": dict(c), "rows": rows}, open(path, "w"), default=int)
 
 
 if __name__ == "__main__":

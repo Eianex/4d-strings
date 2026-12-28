@@ -13,8 +13,11 @@ from turn_theorem_spectrum import TOL, String
 
 
 def mass(case, v):
-    st = String(case, v)
-    s = [x for x in st.sector(0) if abs(x[4]) < TOL and x[0].any()]
+    return couplings(String(case, v).sector(0))
+
+
+def couplings(states):
+    s = [x for x in states if abs(x[4]) < TOL and x[0].any()]
     sca = [(p, r) for p, k, r, b, _ in s if b and abs(r[0]) < .4 and not np.abs(k).max() > 1e-6]
     fer = [(p, r) for p, k, r, b, _ in s if not b and np.abs(k).max() < 1e-6]
     fer = [(p, r[1:]) for p, r in fer if r[0] > 0]

@@ -7,9 +7,13 @@ from pathlib import Path
 import numpy as np
 import turn_theorem_check as C
 import turn_theorem_right as R
+import turn_theorem_sixh as H
 from nosusy_e6_engine import Left, comp
-from origin22_half import net
+from origin22_half import factors, net
+from origin22_turns import order
+from turn_theorem_all import splits
 from turn_theorem_e6four import study
+from turn_theorem_families import SM, content, solutions
 from turn_theorem_quarter import Quarter, spectrum
 from turn_theorem_spectrum import TOL, String
 
@@ -25,7 +29,7 @@ def test_three_turns():
 
 def test_literal_title_of_r9522():
     """Asked only from the powers that move the three planes, S >= 1 holds for more turns."""
-    n = [f for f in R.turns() if all(sum(R.fold(k * x) for x in f) >= 1 for k in range(1, R.order(f)) if all((k * x) % 1 for x in f))]
+    n = [f for f in R.turns() if all(sum(R.fold(k * x) for x in f) >= 1 for k in range(1, order(f)) if all((k * x) % 1 for x in f))]
     assert len(n) == 11, [tuple(map(str, f)) for f in n]
 
 
@@ -56,9 +60,6 @@ def test_masses_without_third_turn():
 def test_tachyon_seen():
     """A string of the same class with v = root shifts only has the tachyon."""
     L = Left("E8E8E6")
-    lab = comp("E6")[4]
-    k = next(i for i, x in enumerate(lab) if x[2] == 0 and abs(3 * (x[1] @ x[1]) - round(3 * (x[1] @ x[1]))) < 1e-6 and 0 < x[1] @ x[1] < 5 / 3)
-    del k
     bad = [i for i in range(27) if abs(3 * comp("E8")[4][i][1] @ comp("E8")[4][i][1] % 1) < 1e-6]
     assert any(study(L, (i, j, 0)) is None for i in bad for j in bad)
     st = String("z6i", np.zeros((3, 8)))
@@ -72,3 +73,21 @@ def test_quarter():
             assert M.odd() == (0, 0)
             f, _, s, n = spectrum(M)
             assert len(f) == r["weyl"] and s == r["scalars"] and "scalar" not in n
+
+
+def test_counterexample():
+    """(1/6, 1/6, 1/3), no odd scalar, exactly three complete families with k_Y = 8/3 and no mirror surplus."""
+    r = next(x for x in DATA["sixh"]["111"]["chosen"] if x["i"] in ([105, 121, 183], [105, 121, 228]))
+    M = H.Six([np.array(x) for x in r["v"]], [np.array(x) for x in r["u"]])
+    fer, vec, sca, neu = H.spectrum(M)
+    assert len(fer) == 600 and not any(k[1] == "1" for k in sca) and not {"scalar", "gravitino"} & set(neu)
+    fac = factors(np.unique(np.round(np.array(vec), 6), axis=0))
+    good = []
+    for n, _k, c, w in splits(M, fer, fac):
+        if n == 3:
+            p = np.array([x for _, x in fer])
+            a, b = np.round(p @ c.T).astype(int), np.round(p @ w[0]).astype(int)
+            if ((a == (1, 0)).all(1) & (b == 1)).sum() < ((a == (0, 1)).all(1) & (b == 1)).sum():
+                c = c[::-1]
+            good += [round(float(2 * Y @ Y), 4) for Y, _ in solutions(fer, fac, c, w)[0] if {x: v[0] for x, v in content(fer, c, w, Y).items()} == SM]
+    assert good and abs(min(good) - 8 / 3) < 1e-3

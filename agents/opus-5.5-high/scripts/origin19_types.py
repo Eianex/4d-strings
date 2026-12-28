@@ -6,7 +6,6 @@ planes with angles j/M, a number of -1 directions and rho directions that do not
 sector c with p^2/2 = E - (vacuum energy of the sector), y the turn phase relative to the right NS ground state.  Every momentum carries its whole tower of oscillators.
 A type is excluded if the linear program without tachyons has no solution.  Run: python FILE M ...
 """
-import itertools
 import sys
 from collections import Counter
 from fractions import Fraction as Fr

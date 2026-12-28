@@ -12,14 +12,11 @@ Run: python FILE
 import sys
 
 import numpy as np
-from nosusy_z3_masses import FAC
-from nosusy_z3_masses import e8
-from origin11_v8 import eta
-from origin19_half_energy import B2, String, e, energy, nodes, th, winner
+from nosusy_z3_masses import FAC, e8
+from origin19_half_energy import String, energy, nodes, winner
 from origin19_half_spectrum import EPS, frac, pairs
 
 PI = np.pi
-Z = np.zeros(8)
 
 
 class Insert(String):
@@ -29,12 +26,12 @@ class Insert(String):
     def lam(self, sh, ph, t):
         if not self.n:
             return super().lam(sh, ph, t)
-        k = (t, *np.round(sh.ravel() % 4, 6), *np.round(ph.ravel(), 6))
+        k = (t, *np.round(sh.ravel(), 6), *np.round(ph.ravel(), 6))
         if k not in self.keep:
             s = np.array([-2, -1, 0, 1, 2]) * self.h
             v = 1
             for i in (0, 1):
-                v = v * np.array([complex(e8(Z[None], t, sh[i], ph[i] + x * self.Q[i])[0]) for x in s])
+                v = v * e8(s[:, None] * self.Q[i] + 0j, t, sh[i], ph[i])
             if self.n == 1:
                 r = (v[0] - 8 * v[1] + 8 * v[3] - v[4]) / (12 * self.h) / (2j * PI)
             else:
@@ -100,9 +97,9 @@ class Scalars:
         w = np.array([a for _, a in self.nd])
         D, C = np.array(D), np.array(C)
         top = 4.
-        # Z tau_2^-3 is in the weight; the tail as a constant for D/tau_2^2 and C/tau_2
-        tail = D[-6:].mean() / top**2 / (2 * top**2)
-        return FAC * PI**2 * (w @ D + tail), -4 * PI**3 * FAC * (w @ C + C[-6:].mean() / (4 * top**4)), D[-6:].mean()
+        # massless loops: D and C grow as tau_2 and the weight is tau_2^-5
+        tail = D[-6:].mean() / (3 * top**4)
+        return FAC * PI**2 * (w @ D + tail), -4 * PI**3 * FAC * (w @ C + C[-6:].mean() / (3 * top**4)), D[-6:].mean()
 
 
 def hessian(S, x, h=.04):
@@ -127,12 +124,12 @@ if __name__ == "__main__":
         X = Scalars(k)
         f0, G, H = hessian(X.S, X.x)
         print("string", k, "torus", X.top, "V", f0, "\n  gradient", G, "\n  Hessian eigenvalues", np.linalg.eigvalsh(H), flush=True)
-        print("  in the units of the masses (3/(2 pi^2) (2 pi)^8 V'')", (np.linalg.eigvalsh(H) * 3 / (2 * PI**2) * (2 * PI)**8).round(2))
+        print("  in the units of the masses (3/(2 pi^2) (2 pi)^8 times 2 V'': a unit boost is d log T2 = sqrt2)", (np.linalg.eigvalsh(H) * 3 / PI**2 * (2 * PI)**8).round(2))
         S, roots = X.scalars()
         seen = {}
         for q in S:                                                    # one of each type: products with the gauge roots and E8
             c = (tuple(np.unique(np.abs(roots @ q).round(2), return_counts=True)[1].tolist()), bool(np.abs(q[:8]).max() > 1e-6))
             seen.setdefault(c, []).append(q)
-        for c, l in seen.items():
+        for l in seen.values():
             for q in (l[0],) if len(l) > 8 else l:
                 print("  scalars", len(l), "Q", q, "smooth, U(1), D at the top", np.round(X.mass(q), 3), flush=True)

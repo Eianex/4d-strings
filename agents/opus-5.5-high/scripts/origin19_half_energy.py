@@ -70,15 +70,16 @@ class String:
         out = []
         for ep, w, j in self.classes(box):
             sh = ep * V2 + w[0] * self.A[0] + w[1] * self.A[1]
+            sr = ep * V2 + w[0] % 2 * self.A[0] + w[1] % 2 * self.A[1]                       # the same class: 2 A_i is in E8 + E8
             f = np.array(j) / 2 - self.gram @ np.array(w) / 2 + self.beta
             c = 0
             for s_ in B2:                                                                    # projector on Q.A_i = -j_i/2: 1/4 sum e(s.(Q.A + j/2)), Q = P - sh
                 ph = s_[0] * self.A[0] + s_[1] * self.A[1]
                 g = e(np.dot(s_, j) / 2 - (ph * sh).sum()) / 4
                 if ep == 0:                                                                  # e(p.delta) = e(P.2V + w.beta)
-                    c += g * self.lam(sh, ph + V2, t) * e(np.dot(w, self.beta)) * r[0]
+                    c += g * self.lam(sr, ph + V2, t) * e(np.dot(w, self.beta)) * r[0]
                 else:                                                                        # and the same with e(p^2/2)
-                    c += g * (self.lam(sh, ph, t) * r[1] + self.lam(sh, ph, t + 1) * e(np.dot(f, w)) * r[2])
+                    c += g * (self.lam(sr, ph, t) * r[1] + self.lam(sr, ph, t + 1) * e(np.dot(f, w)) * r[2])
             out.append(c)
         self.co[t] = np.array(out) / E**24
         self.keep = {}
@@ -166,7 +167,7 @@ elif __name__ == "__main__":
         x = np.array(top[1])
         t = .13 + 1.07j
         print("string", k, "best torus", top)
-        for n, f in (("turned", S.zg), ("h", lambda y: S.zh(x, y))):
+        for n, f in (("turned", S.zg), ("h", lambda y, S=S, x=x: S.zh(x, y))):
             print("  ", n, "Z", np.round(f(t), 6), "tau + 1", np.round(f(t + 1), 6), "-1/tau", np.round(f(-1 / t) / abs(t)**-6, 6))
         for y in (1.5, 2.2, 3.):
             print("   tau_2", y, "mean of Z over tau_1:", np.round(np.mean([S.total(x, (i + .5) / 12 + 1j * y) for i in range(12)]), 4), flush=True)

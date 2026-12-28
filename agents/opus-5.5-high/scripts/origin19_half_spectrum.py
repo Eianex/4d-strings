@@ -88,7 +88,7 @@ if __name__ == "__main__":
     seen = Counter()
     V = np.array([SHIFT["7/8"]] * 2)
     print("4 (V^2 - 1/4) =", 4 * ((V * V).sum() - .25))
-    for (k1, a), (k2, b) in itertools.product(T.items(), T.items()):
+    for a, b in itertools.product(T.values(), repeat=2):
         A = [np.array([a[i], b[i]]) for i in range(2)]
         if any(abs(2 * (x * y).sum() - round(2 * (x * y).sum())) > 1e-6 for x in A for y in A):
             continue

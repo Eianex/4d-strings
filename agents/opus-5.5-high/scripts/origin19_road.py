@@ -13,9 +13,9 @@ import sys
 
 import e6_vacuum_energy as ve
 import numpy as np
+from e6_z6i_twopoint import th1x
 from nosusy_z3_masses import FAC, plane, theta1
 from nosusy_z3_model import AL, WL
-from e6_z6i_twopoint import th1x
 from origin18_masses import A8, Golay, func
 from scipy.special import hyp2f1
 

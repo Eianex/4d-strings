@@ -4,9 +4,88 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (quinta entrada) · Frente B: una relación entre masas y fuerzas que solo da un número si el vacío ayuda, y M15 pierde sus dos puntos
+
+**La idea.** Cuatro preguntas. ¿Atan las masas, el Higgs y las fuerzas entre sí cuando hay supercompañeras? **Las cargas, sí y exactamente; los números medidos, solo si el vacío fija una cantidad que nuestros puntos guardados no fijan.** ¿Pueden los giros que intercambian planos unir la dimensión con las familias? **A primer orden cuántico, no.** ¿Está condenada la línea sin supersimetría por los acoplos de tres campos? **No.** ¿Aguantan los puntos B y D de M15 (3D9BBDB6B447) con los números calculados? **No: caen los dos.** **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor y un código, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| masas y fuerzas | supersimetría, cargas U(1) exactas, un axión que actúa igual en las tres fuerzas | un producto J de masas es neutro, y las fuerzas dicen cuánto vale | un modelo donde J sea libre: buscado y **encontrado** |
+| protón y familias | una simetría de orden 3, una pareja d protegida, una clase por tipo de materia | si las familias son múltiplo de tres, dos vías del protón quedan cerradas solas | un caso con tres familias y una vía abierta: 432 de 432 seguros. Pero 2 y 4 familias también tienen casos seguros |
+| origen | un giro cualquiera de la red, también con intercambio | el tamaño de un plano y las familias salen de sumandos distintos | demostrado; además 360 pares de M1 y SU(3)⁷, ninguno falla |
+| sin supersimetría | que el giro sirva sea cual sea el lado izquierdo | en cuatro dimensiones o más solo queda el giro de orden 3 en los tres planos | demostrado dentro de esas condiciones |
+| M15 | cargas, 51 campos, 166 productos sorteados | B y D no se sostienen | un cero vecino con la serie ordenada: solo buscado cerca |
+
+**1. Masas, Higgs y fuerzas con supercompañeras (R9020 a R9032).**
+
+Los estados de la cuerda llevan cargas, y las anomalías obligan a que se compensen. De ahí sale que un producto concreto, **J**, no tiene carga: la masa μ del Higgs, por las masas de los leptones, dividido por las de los quarks down, y corregido por las parejas de más. Como J no tiene carga, puede ser un número fijo. Y las tres fuerzas medidas dicen cuánto debería valer.
+
+- **Lo exacto:** la cuenta de cargas. *Demostrada; comprobada en fracciones con 300 juegos de cargas.* El núcleo es de Nir (hep-ph/9504312).
+- **El número:** suponiendo J = 1, sale α₃(M_Z) = 0,119 a 0,129, con error 0,009, para supercompañeras de 1 a 3 TeV (medido: 0,118), **pero J = 1 es una suposición, existe un contraejemplo con J libre y la comparación no era ciega: ya sabíamos que saldría cerca.** A 10 TeV el valor medido queda fuera del error.
+- **Por qué no es una predicción.** J solo es un número fijo si el vacío no deja mover ninguna combinación neutra de campos. Los conjuntos guardados dejan entre 13 y 18. En los seis puntos que nunca se ajustaron a las fuerzas J sale menor de lo que piden, y en M15 cambia hasta en 26 unidades de logaritmo al mover el punto.
+- **Aviso al integrar.** Cinco de esos seis puntos son los de M15 que ya habían caído con los números calculados (R8804). Valen como ejemplo de la cuenta, no como vacíos. El contraejemplo limpio es un modelo de campos, con todas las anomalías intactas.
+- **Con hipercarga 17/3** la cuenta de cargas se cumple en 38 de 38 casos, pero las masas empujan en sentido contrario al que piden las fuerzas.
+
+**El protón y el número tres.** Aquí las hipótesis importan. Se impone una simetría de orden 3 que protege a la vez al Higgs y a una pareja extra de tipo d, con una sola clase para cada tipo de materia, las masas de quarks, leptones y neutrinos permitidas y un solo axión. Entonces, con n familias:
+
+| familias | combinaciones | seguras del todo |
+|---:|---:|---:|
+| 1 | 174 | 0 |
+| 2 | 270 | 48 |
+| **3** | **432** | **432** |
+| 4 | 270 | 96 |
+| 5 | 174 | 0 |
+| 6 | 648 | 648 |
+
+- *Demostrado*, en los dos sentidos y para cualquier n: las dos vías principales (las de dimensión 5) quedan prohibidas en todas las combinaciones si y solo si 3 divide a n.
+- *Solo barrido*, con grupos cíclicos hasta Z₂₇ y de 1 a 6 familias: las demás vías.
+- **No explica que haya tres familias.** El orden 3 está puesto, seis familias también pasan y con 2 y 4 hay casos seguros. Si la pareja ligera es de tipo Q, la regla se invierte.
+- **Ningún modelo nuestro la tiene todavía.** En 184 de los 205 contenidos A₂³ no aparece la pareja d; faltan 21, M1 entre ellos.
+
+**2. Origen: el intercambio de planos (R9000 a R9010).**
+
+Era el hueco que dejó la entrada anterior, y la intuición de la que partió esta línea.
+
+- **Cerrado a un lazo.** También con intercambio, y en cualquier dimensión, lo que mueve el tamaño de un plano y lo que cuenta las familias son sumandos distintos. *Demostrado.*
+- **El plano de nuestro espacio-tiempo no se puede intercambiar con uno interno**, salvo que se cierre en un toro. *Demostrado.* Contar los cuatro planos como iguales sigue valiendo para los osciladores, no como simetría.
+- **M1 y SU(3)⁷ tienen caminos que abren dimensiones** sin romper el intercambio. En M1 llevan a seis dimensiones. *Las cuerdas del final están calculadas; que el camino acabe en ellas es un argumento físico. No se ha comprobado que esos caminos quepan en el vacío real de M1.*
+- **Lo que queda en pie, con condiciones.** Intercambiar dos bloques duplica una longitud, y hay direcciones que por eso no abren nunca su plano: 2 no se puede escribir como a² − ab + b². Es exacto, pero vale para una clase de campos, no para la cuerda entera, y no elige cuatro dimensiones.
+
+**3. Sin supersimetría (R9060 a R9071).**
+
+Un acoplo de tres campos es como estar en una ladera: siempre hay una dirección cuesta abajo.
+
+- **No son obligatorios.** Hay cuerdas de cuatro dimensiones sin supersimetría, sin taquiones y sin esos acoplos. No contienen el Modelo Estándar: prueban que existen.
+- **Un giro lo garantiza en los sectores que él mismo crea:** un tercio de vuelta en los tres planos, solo en el lado derecho. El sector sin girar depende del resto de la cuerda; en las construidas no da problemas. Ahí, a nivel árbol, la energía es la de una cuerda con supersimetría. **No es un vacío:** a un lazo la energía es positiva y nada fija el dilatón. Faltan las masas a un lazo.
+- **610, 607 y 2532.** Sus puntos racionales no son vacíos: tienen 9496, 9432 y 1272 de esos acoplos permitidos. El 610 en su otra región sigue **abierto**: ahí no hay ninguno en un punto genérico, y el siguiente término es casi nulo (−0,032), aunque a un lazo solo se conocen puntos de silla. El 607 queda apartado. El 2532 no es un vacío en ninguna de sus regiones estudiadas.
+- **Matiz a R6103.** Decíamos «en ningún punto de la región». En el 610 y el 607 puede haber lugares delgados donde un campo se haga ligero y el argumento falle; en el 2532 no se ha mirado.
+
+**4. M15: dos puntos fuera y un número mal planteado (R8940 a R8950).**
+
+- **B y D, descartados.** Los presentamos como los puntos con protón y fuerzas a la vez. Con los coeficientes calculados la peor ecuación falla en un 66 % y un 44 %. Cerca hay otros ceros, con la serie descontrolada: en B se pierde el protón y en D las fuerzas.
+- **Corrección: «un cociente de 67 o más».** Dijimos que cuatro números sin calcular decidían si M15 encajaba. Dos son **cero exacto**, así que el cociente es 0 y ese arreglo es imposible. Quedan otros dos productos por probar, y hay que rehacer la búsqueda con la lista limpia.
+- **El cero ordenado aguanta.** Con los catorce productos que mandaban de siete y ocho campos ya calculados se mueve y sigue en pie. Pero depende de 166 productos sorteados, y todo lo reservado falla: fuerzas por 4,1, una pareja d a 1,3·10⁸ GeV, el protón muy por debajo del límite.
+- **La ley de tamaños exagera.** Lo calculado mide 0,45, 0,15 y 0,06 veces lo supuesto, con cinco, seis y siete campos. Es buena señal para que la serie se apague.
+- **De dónde salen los ceros.** El que más pesaba sale de nuestra regla de coeficientes y, aparte, de integrales independientes. Los dos del cociente no usan ninguna de las dos cosas: hay maneras de ordenar los campos en las que no queda ningún término permitido.
+
+**5. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| J = 1 | escala de las supercompañeras, μ, intensidad de la cuerda, y J = 1 | α₃, sin ser ciega |
+| cero ordenado de M15 | 166 productos, 10 direcciones y la intensidad de la cuerda | ninguno |
+
+**Cómo se sigue.** Decidir si los contenidos A₂³ prohíben la pareja d ligera o solo no la han mostrado, y buscar un conjunto de campos con una única combinación neutra: ahí J sería un número y la relación, una prueba de verdad. En marcha, sin conclusiones aquí: el origen (`origin-13`), el giro de orden 3 sin supersimetría (`nosusy-z3`) y las otras maneras de equilibrar M15 (`m15-balance`).
+
+*Registro: 47 resultados nuevos (R8940 a R8950, R9000 a R9010, R9020 a R9032 y R9060 a R9071). R8703 y R8706 quedan sustituidos, R8886 corregido, y hay notas en otros 19. Detalle técnico: secciones 328 a 331 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (cuarta entrada) · Frente B: un criterio que parecía elegir cuatro dimensiones no lo hace, y las masas ponen una condición a las fuerzas
 
 **La idea.** Esta tanda prueba tres cosas. Si un criterio sobre los planos internos, que nunca menciona la dimensión, puede elegir cuatro: **no puede**. Si las masas de quarks y leptones dicen algo de cómo se juntan las fuerzas cuando no hay supercompañeras: **sí, y a veces lo prohíben**. Y si M15 (3D9BBDB6B447) falla por el punto elegido o por sí mismo: **las masas ligeras, por el punto; el conjunto no lo hemos conseguido, y no sabemos si se puede**. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+> **Corrección (28 de diciembre, quinta entrada).** El «cociente de 67 o más» del apartado 3 vale 0: dos de los cuatro números son cero exacto (R8949). El intercambio de planos ya está mirado y tampoco une tamaño y familias (R9000).
 
 Cada cálculo es de un autor y un código, sin revisión externa.
 
@@ -106,7 +185,7 @@ Lo bueno es que no depende de un sorteo afortunado: aguanta 60 variaciones de 60
 **Lo que retiramos:**
 
 - **Los cinco puntos A a E del 27 de diciembre** (décima entrada) los presentamos como equilibrios con todas las ecuaciones. Con los números calculados después, ninguno las cumple (R8804).
-- **Los puntos B y D de la entrada anterior** son otros, aunque compartan letras. Los llamamos equilibrios completos; lo eran de una suma cortada y con números sorteados. Ahora se sabe que cortando a nueve campos o menos no puede haber un equilibrio fiable (R8801). No se han vuelto a resolver con los números calculados.
+- **Los puntos B y D de la entrada anterior** son otros, aunque compartan letras. Los llamamos equilibrios completos; lo eran de una suma cortada y con números sorteados. Ahora se sabe que cortando a nueve campos o menos no puede haber un equilibrio fiable (R8801). No se han vuelto a resolver con los números calculados. *(Quinta entrada: ya se ha hecho, y caen; R8940.)*
 - **M15 pasa de candidato a abierto**, como laboratorio.
 
 **4. Elegidos contra reproducidos.**
@@ -124,6 +203,8 @@ Lo bueno es que no depende de un sorteo afortunado: aguanta 60 variaciones de 60
 ## 28 de diciembre de 2026 (segunda entrada) · Frente B: M15 junta protón y fuerzas en un mismo punto, todavía sin control
 
 > **Corrección (28 de diciembre, tercera entrada).** B y D no son equilibrios completos de M15: lo son de una suma cortada y con números sorteados. Cortando a nueve campos o menos no puede haber un equilibrio fiable (R8801). M15 ya no es candidato. Y en el 2532 el octeto y el triplete no van atados (R8869).
+>
+> **Segunda corrección (quinta entrada).** **B y D quedan descartados:** con los números calculados no cumplen las ecuaciones, y los ceros cercanos pierden el protón o las fuerzas (R8940).
 
 **La idea.** Por primera vez un equilibrio completo de M15 (3D9BBDB6B447) tiene en el mismo punto el protón y las tres fuerzas dentro de los límites, pero esos límites se impusieron al buscarlo, los números desde los términos de cinco campos son sorteados y la serie de términos no se apaga. Es un punto ajustado, no una predicción. Aparte, hemos mirado qué pasa sin supercompañeras: el protón se vuelve fácil, las fuerzas difíciles, y lo que ataba las dos cosas desaparece. **Sigue sin haber ningún vacío que sea nuestro universo.**
 

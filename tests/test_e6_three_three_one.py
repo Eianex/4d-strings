@@ -4603,3 +4603,53 @@ def test_r8880_r8991_stored_data_of_integration_36():
     for name in ("origin-9", "origin-10", "origin-11", "relations-5", "m15-flavour"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 36" in text
+
+
+def test_r8940_r9071_stored_data_of_integration_37():
+    """Integration 37: exchange of planes, J and families, cubics, M15 calculated."""
+    from pathlib import Path
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    for how, done in (
+        (["-m", "pytest", "-q", "-o", "addopts=", "nosusy_test.py", "origin12_test.py"], "11 pas"),
+        (["relations6_test.py"], "all pass"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *how], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and done in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    # R9025: both ways, for any number n of families: x = [QQQL], [uude] = 4 t - x, 3 t = 0
+    for n in range(1, 40):
+        for pairs, clean in ((-1, n % 3 == 0), (0, n % 3 == 0), (1, n % 3 != 0)):
+            qqql = (n + 2 + pairs) % 3 == 0
+            uude = (2 * n + 2 + pairs) % 3 == 0
+            assert clean == (not qqql and not uude)
+    # R9024: the scan, and that a full set of charges exists in Z3 when 3 does not divide n
+    scan = _stored("relations6_model")["discrete, by number of families"]
+    count = {int(n): (r["safe"], r["solutions"]) for n, r in scan.items()}
+    assert count == {1: (0, 174), 2: (48, 270), 3: (432, 432), 4: (96, 270), 5: (0, 174)} | {
+        6: (648, 648)
+    }
+    assert [scan[str(n)]["N"].get("3", 0) for n in range(1, 7)] == [6, 6, 0, 6, 6, 0]
+    # R9031: no light d pattern
+    order9 = _stored("relations6_order9")
+    assert order9["contents scanned"] == 184 and order9["patterns of order 9"] == []
+    # M15: values, points B and D, the ordered zero
+    rows = _stored("m15_degree78_values")["rows"]
+    closed = [r for r in rows if r["closed value"] is not None]
+    assert len(rows) == 14 and len(closed) == 5
+    for r in closed:
+        mean, error = r["mean of the integrals"]
+        assert abs(mean - r["r"]) < 4 * error
+    zero = [r for r in closed if r["r"] == 0]
+    assert [r["F of"] for r in zero] == ["90.1"]
+    assert max(abs(r["r"]) for r in rows if r["closed value"] is None) < 0.14
+    for name, still, rho in (("B", 0.663, 1.413), ("D", 0.436, 1.727)):
+        point = _stored(f"m15_degree78_point_{name}")
+        assert point["calculated coefficients, point not moved"]["largest"] == still
+        assert point["calculated coefficients, solved again"]["rho"] == rho
+    for name in ("origin-12", "relations-6", "nosusy-cubic", "m15-degree78", "m15-window"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 37" in text

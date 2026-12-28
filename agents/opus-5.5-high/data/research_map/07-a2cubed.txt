@@ -606,17 +606,33 @@ Corregido: un programa medía los acoplos 2,5 veces pequeños. El protón dura e
 Apartados los puntos, no el modelo. Corrección del 28 de diciembre: con los números ya calculados hasta siete campos, ninguno de los cinco cumple las ecuaciones.
 Los presentamos como equilibrios completos, y lo eran solo de una energía con números sorteados desde cinco campos. En cuatro de los cinco, los términos largos que no se habían incluido pesan más que los incluidos (estimación). Lo que sí queda: la segunda familia demasiado ligera venía de nueve campos apagados, no de la simetría. La vida del protón fallaba en los cinco, entre 100 y 10¹⁴ veces.
 
-@m15ventana|x3D9BBD|vacuum|O|C|M15 con protón y fuerzas a la vez: puntos B y D|energía cortada a nueve y diez campos; fallo de 0,30|28 dic|agents/opus-5.5-high/reports/m15-window.md; R8700-R8713; agents/opus-5.5-high/reports/m15-exact.md; R8801
-Abierto y corregido el 28 de diciembre: no son equilibrios completos de M15, sino de una energía cortada y con números sorteados desde cinco campos.
-Después se ha visto que ninguna energía de M15 cortada a nueve campos o menos puede tener un equilibrio fiable: a una ecuación le falta un segundo término que la compense. En estos puntos la serie no se apaga. No se han vuelto a resolver con los números calculados. El protón y las fuerzas se impusieron al buscarlos; fallan el bottom, los neutrinos y las familias ligeras. Lo que enseñan es que las dos condiciones no se excluyen en la versión recortada.
+@m15ventana|x3D9BBD|vacuum|X|C|M15 con protón y fuerzas a la vez: puntos B y D|energía cortada a nueve y diez campos; fallo de 0,30|28 dic|agents/opus-5.5-high/reports/m15-window.md; R8700-R8713; agents/opus-5.5-high/reports/m15-exact.md; R8801; agents/opus-5.5-high/reports/m15-degree78.md; R8940
+Descartados el 28 de diciembre: con los números calculados B y D no cumplen las ecuaciones, y los equilibrios cercanos pierden el protón o las fuerzas.
+Los presentamos como equilibrios con protón y fuerzas a la vez. Lo eran de una energía cortada y con números sorteados. Al poner los calculados sin mover nada, la peor ecuación falla en un 66 % y un 44 %. Al resolver otra vez la serie crece en lugar de apagarse. Solo se ha buscado cerca de cada punto.
 
-@m15control|x3D9BBD|vacuum|O|C|M15 con la serie ordenada: el primer punto controlado|28 ecuaciones; 1228 productos, 116 calculados; 60 variaciones de 60|28 dic|agents/opus-5.5-high/reports/m15-exact.md; R8800-R8803; R8805-R8809
-Abierto, como laboratorio: es el primer equilibrio de M15 en que los términos largos se apagan, pero 159 de los productos que mandan son sorteados y las fuerzas fallan por unas 4 unidades.
-Cada campo de más reduce un término al menos a la cuarta parte. Aguanta cambiar todos los números sorteados a la vez, entre una décima y diez veces, y quitar cualquiera de los que mandan. Las dos pruebas que se guardaron sin usar fallan: las fuerzas, y una pareja de quarks d de solo 7·10⁷ GeV. No reproduce nada medido. De los 159, 53 no se saben calcular todavía.
+@m15control|x3D9BBD|vacuum|O|C|M15 con la serie ordenada: el primer punto controlado|28 ecuaciones; todo lo dominante hasta ocho campos, calculado; 166 productos sorteados|28 dic|agents/opus-5.5-high/reports/m15-exact.md; R8800-R8803; R8805-R8809; agents/opus-5.5-high/reports/m15-degree78.md; R8941-R8948; R8950
+Abierto, como laboratorio: el equilibrio aguanta al poner los catorce productos calculados de siete y ocho campos, pero 166 siguen sorteados y las fuerzas fallan por 4,1.
+Al ponerlos el punto se mueve: un campo cambia 48 veces y los demás menos de 3. Cada campo de más reduce un término a menos de la tercera parte, y lo calculado es bastante menor de lo que se suponía. Todo lo reservado falla: las fuerzas, una pareja de quarks d de 1,3·10⁸ GeV y la vida del protón. No reproduce nada medido. De los 53 productos que no se sabían calcular, 47 ya tienen fórmula, pero los de doce campos o más cuestan demasiado.
 
-@m15sabores|x3D9BBD|condition|O|C|Qué falla en M15 por el punto y qué no encaja|51 tamaños para 9 medidas; cuatro números por calcular|28 dic|agents/opus-5.5-high/reports/m15-flavour.md; R8880-R8889
+@m15sabores|x3D9BBD|condition|O|C|Qué falla en M15 por el punto y qué no encaja|51 tamaños para 9 medidas; dos coeficientes son cero exacto|28 dic|agents/opus-5.5-high/reports/m15-flavour.md; R8880-R8889; agents/opus-5.5-high/reports/m15-degree78.md; R8949
 Abierto: las masas ligeras y el neutrino caben moviendo el punto; las fuerzas, una mezcla de quarks y el equilibrio de dos ecuaciones no se han encontrado juntos.
-Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación, y arreglarlo pide que cuatro números sin calcular den un cociente de 67 o más. Es una búsqueda sin éxito, no una prohibición. Ningún punto aguanta quieto al añadir productos más largos. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera.
+Solo son tamaños: no se ha resuelto ningún equilibrio. Las fuerzas necesitan un producto de campos que descompensa una ecuación. Corregido el 28 de diciembre: decíamos que cuatro números debían dar un cociente de 67 o más; dos de ellos son cero exacto y ese arreglo no existe. Queda otro par de productos por probar, con la lista limpia de ceros. De ocho cocientes guardados sin usar no sale ninguno: M15 no predice hoy ninguna masa ligera.
+
+@m15balance|m15sabores|condition|X|C|Equilibrar M15 con el producto 41·68·80·103·104·113|coeficiente cero en F(88.0); también 41·80·87·100 en F(117.0)|28 dic|agents/opus-5.5-high/reports/m15-degree78.md; R8949; R8886
+Descartado: los dos números que harían falta son exactamente cero, con cualquier valor de los campos.
+Hay maneras de ordenar los campos en las que no queda ningún término permitido, y en las demás los términos se cancelan en cada punto. Se están probando los otros productos.
+
+@numeroj|relacion|condition|V|M|Masas, Higgs y fuerzas con supercompañeras: el número J|α₃ entre 0,119 y 0,129 si J = 1; medido, 0,118|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9020-R9023; R9026; R9027; R9029; R9032
+Vivo, como relación: las cargas atan esas masas a las fuerzas exactamente, pero solo dan un número si el equilibrio fija J, y los puntos guardados no lo fijan.
+Que J valga 1 es una suposición; con ella la intensidad del color casi acierta, pero sabíamos que saldría cerca y hay un contraejemplo con J libre. Hace falta un modelo con una sola combinación neutra de campos. Supone cargas U(1) exactas, un axión que actúa igual en las tres fuerzas y supersimetría. La idea central es de Nir (1995).
+
+@tresproton|numeroj|condition|O|M|Con tres familias, dos vías del protón se cierran solas|432 de 432 combinaciones; ninguna en 184 contenidos|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031
+Abierto, idea sin modelo: si una pareja d queda protegida, las dos vías principales del protón se cierran siempre si y solo si las familias son múltiplo de tres.
+Esa equivalencia está demostrada con sus hipótesis: una simetría de orden 3 puesta a mano, una clase para cada tipo de materia y un solo axión. Las otras vías son un repaso con relojes de hasta 27 horas. No explica las tres familias: seis también pasan, con dos y cuatro hay combinaciones seguras, y con una pareja Q la regla se invierte. No aparece en ninguno de los 184 contenidos A₂³ mirados; faltan 21, M1 entre ellos.
+
+@j17|numeroj|class|A|C|La misma cuenta con hipercarga 17/3|38 de 38 la cumplen; 15 con masas estimadas|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9028
+Apartados por esta vía: la cuenta de cargas se cumple, pero las masas empujan en sentido contrario al que piden las fuerzas.
+Son órdenes de magnitud con un tamaño común para todos los campos. No toca las deformaciones de la forma interna, que estudia Astra.
 
 @xDC325E|w290|model|O|C|Modelo DC325E|equilibrio con 47 campos hasta grado 12|27 dic|agents/opus-5.5-high/reports/relations-3.md; R8452; agents/opus-5.5-high/reports/m15-physics.md; R8627; agents/opus-5.5-high/reports/m16.md; R8642; R8648
 Abierto: la misma materia ligera que M15, pero sus equilibrios piden campos de 0,45 o más, demasiado grandes para fiarse de la cuenta.

@@ -1,8 +1,102 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, cuarta entrada): por qué un criterio no explica las cuatro dimensiones, y una cuenta que une masas y fuerzas
+## Lo último (28 de diciembre, quinta entrada): una cuenta que casi acierta la fuerza del color, y por qué todavía no es una predicción
+
+**En una frase.** Las masas del Higgs, de los leptones y de los quarks down están atadas a las tres fuerzas por una cuenta exacta de cargas; con una suposición más, esa cuenta da casi la intensidad medida del color, pero hoy ninguno de nuestros modelos justifica esa suposición.
+
+### 1. Una cantidad sin carga
+
+**Las cargas tienen que cuadrar.** En una cuerda, cada partícula lleva cargas de varios tipos, parecidas a la eléctrica. Si no se compensan entre todas, la mecánica cuántica rompe la simetría; eso es una anomalía. Exigir que no pase da ecuaciones entre las cargas.
+
+Una masa también tiene carga: la de los campos que la producen. Si multiplicamos masas, sus cargas se suman. Las ecuaciones dicen que hay un producto especial cuya carga total es cero:
+
+**J = μ × (masas de los tres leptones) ÷ (masas de los tres quarks down) × (parejas de más)**
+
+Todas las masas van medidas en unidades de la escala de la cuerda, M_s. μ es la masa que el Higgs tiene por sí mismo en las teorías con supercompañeras. Las parejas de más son partículas pesadas que nuestros modelos traen siempre.
+
+*Esa parte está demostrada, con sus condiciones: supersimetría, un solo campo que repara las tres fuerzas por igual y masas nacidas de la función habitual.* La idea central la publicó Yosef Nir en 1995.
+
+**Qué tiene que ver con las fuerzas.** Las tres fuerzas cambian de intensidad con la energía. Con supercompañeras y nada más, se juntan cerca de M_U = 1,6·10¹⁶ GeV. La escala de la cuerda es unas veinte veces mayor. ¿Por qué esa diferencia? La misma cuenta de cargas dice que, **si J vale 1**:
+
+**M_U¹⁰ = M_s⁹ × μ × (leptones ÷ quarks down)**
+
+**Con números.** Tomamos M_s = 3,8·10¹⁷ GeV, μ = 1000 GeV y el cociente de masas a esa energía, que es 2,7. Como todo se multiplica, sumamos logaritmos en base 10:
+
+| pieza | logaritmo | veces | total |
+|---|---:|---:|---:|
+| M_s | 17,581 | 9 | 158,23 |
+| μ | 3 | 1 | 3,00 |
+| leptones ÷ quarks down | 0,43 | 1 | 0,43 |
+| **suma** | | | **161,66** |
+
+Dividimos por 10 y sale 16,17. Es decir, M_U = 1,5·10¹⁶ GeV. Lo que piden las fuerzas medidas es 1,6·10¹⁶.
+
+Dicho de otra manera: **si suponemos J = 1, la intensidad del color sale entre 0,119 y 0,129, con error 0,009, y la medida es 0,118; pero J = 1 es una suposición, conocemos un contraejemplo en el que J puede valer cualquier cosa, y no fue una prueba a ciegas, porque sabíamos de antemano que saldría cerca.** Además, si la cuerda interactúa con más intensidad, la fórmula de arriba da 3,3·10¹⁶, el doble.
+
+### 2. Qué falta para que sea una predicción
+
+Que J no tenga carga le **permite** ser un número fijo. No obliga. Imagina dos campos con cargas +1 y −1. Su producto tampoco tiene carga, y puede valer 0,1 o 0,001. Si J depende de ese producto, J puede valer cualquier cosa.
+
+En nuestros modelos hay entre 13 y 18 productos así, y los puntos guardados no los fijan. En los seis que nunca ajustamos a las fuerzas, J sale por debajo de lo necesario. Varios de esos puntos, además, ya sabemos que no cumplen sus ecuaciones con los números buenos: sirven para ver cómo varía J, no como mundos posibles.
+
+Lo que hay que buscar está claro: un modelo donde solo quede una combinación, o donde algo la fije. Entonces la comparación sería una prueba de verdad.
+
+### 3. El protón y el número tres
+
+El protón no se desintegra, que sepamos. En nuestras teorías hay dos vías principales que lo romperían, y hace falta que algo las prohíba.
+
+**La herramienta** es una simetría que cuenta restos, como un reloj. Un reloj de tres horas vuelve al cero al dar tres pasos. Llamamos t a la hora que debe marcar un término para estar permitido. Que t sea «de orden 3» quiere decir que t no es cero, pero 3·t sí.
+
+Suponemos que esa simetría protege al Higgs y a una pareja extra de quarks d, y que cada tipo de materia tiene una sola hora. Con n familias, las anomalías dicen que la hora X de la primera vía cumple:
+
+**n · X = (2n + 1) · t**
+
+- **Con tres familias:** 3·X = 7·t. Como 3·t = 0, queda 3·X = t. Si la vía estuviera permitida, X sería t y saldría 3·t = t, o sea t = 0. Imposible. **La vía está cerrada sin elegir nada más.**
+- **Con dos familias:** 2·X = 5·t = 2·t. X = t cumple la ecuación. **La vía puede estar abierta.**
+
+La segunda vía funciona igual. *Está demostrado: las dos quedan siempre cerradas si y solo si el número de familias es múltiplo de tres.* El resto de vías conocidas las hemos repasado con un programa, en relojes de hasta 27 horas: con tres familias, 432 combinaciones de 432 son seguras.
+
+**Cuidado con lo que esto no dice.** No explica por qué hay tres familias. El reloj de orden 3 lo pusimos nosotros. Con dos y con cuatro familias también hay combinaciones seguras, solo que hay que elegirlas: 48 de 270 y 96 de 270. Seis familias pasan igual que tres. Si la pareja extra es de otro tipo, la regla se da la vuelta. Y **ninguno de los modelos que hemos podido mirar la tiene todavía**.
+
+### 4. ¿Y si los planos se intercambian?
+
+Esta investigación empezó con una imagen: cuatro planos iguales, uno de ellos el nuestro. Faltaba mirar las cuerdas que intercambian planos entre sí.
+
+- **No unen las familias con el tamaño de los planos** a primer orden cuántico. Está demostrado, en cualquier dimensión.
+- **Nuestro plano no se puede intercambiar con uno interno.** En el nuestro una partícula puede llevar cualquier velocidad; en uno enrollado, solo valores a saltos. No son iguales.
+- **Algo queda.** Intercambiar dos bloques iguales duplica una longitud al cuadrado. Para que ciertos planos se abran, ese 2 tendría que escribirse como a² − a·b + b² con fracciones. Con enteros salen 0, 1, 3, 4, 7, 9, 12…, nunca 2, y con fracciones tampoco. Esas direcciones no se abren jamás. Pero es una propiedad de algunas direcciones, no de la cuerda entera: M1 y SU(3)⁷ tienen otros caminos por los que sí aparecen dimensiones nuevas.
+
+### 5. Sin supersimetría: se puede estar quieto a primera vista
+
+Nadie ha visto supercompañeras, así que seguimos mirando cuerdas sin ellas. El problema es quedarse quieto. Si tres campos se acoplan directamente, la energía contiene un término como x³. A un lado de x = 0 baja siempre. No hay valle.
+
+Temíamos que eso fuera obligatorio. **No lo es:** hay ejemplos sin ese término. Y girar un tercio de vuelta los tres planos, solo en una de las dos mitades de la cuerda, lo impide en todos los estados nuevos que crea ese giro. No es todavía un mundo estable: la primera corrección cuántica da energía positiva y empuja a que la cuerda deje de interactuar. Tampoco contiene nuestras partículas.
+
+Nuestro modelo 610 sigue abierto, pero no en el punto donde lo encontramos. Ese no es un vacío.
+
+### 6. Corrección: dos puntos de M15 se caen
+
+El 28 de diciembre (segunda entrada) presentamos dos puntos de M15, B y D, con el protón a salvo y las fuerzas juntas. Usaban números sorteados. Con los calculados **sus ecuaciones ya no se cumplen**: la peor falla en un 66 % y un 44 %. Al buscar el equilibrio más cercano, uno pierde el protón y el otro, las fuerzas. **Quedan descartados.**
+
+También dijimos que cuatro números sin calcular decidirían si M15 encaja, y que su cociente tendría que llegar a 67. Dos de ellos son exactamente cero. El cociente es 0 y ese camino no existe. Quedan otros dos por probar.
+
+La parte buena: los números calculados son bastante menores que los supuestos, así que los términos largos molestan menos de lo que creíamos.
+
+### 7. Qué sigue
+
+- Saber si nuestros modelos prohíben la pareja d ligera o solo no la hemos encontrado.
+- Buscar un equilibrio donde J no pueda moverse.
+- Calcular las primeras correcciones cuánticas en las cuerdas con el tercio de vuelta.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** Masas, anomalías y Higgs con un solo parámetro pequeño: Y. Nir, hep-ph/9504312. Modelos sin supersimetría con tres familias y giros de orden 3: arXiv:1407.6362.
+
+## 28 de diciembre (cuarta entrada): por qué un criterio no explica las cuatro dimensiones, y una cuenta que une masas y fuerzas
 
 **En una frase.** Un criterio que parecía señalar las cuatro dimensiones no las explica, porque los planos escondidos pueden abrirse por otro camino; y hemos encontrado una cuenta sencilla que ata las masas de los quarks y los leptones con la manera de juntarse las fuerzas.
+
+> **Corrección (quinta entrada del 28 de diciembre).** De los cuatro números de M15 que faltaban, dos son exactamente cero: ese arreglo no existe. Y las cuerdas que intercambian planos ya están miradas: tampoco unen tamaño y familias.
 
 ### 1. ¿Puede la materia mantener cerradas las dimensiones de más?
 
@@ -169,6 +263,8 @@ Además, otros cinco puntos de M15 que contamos el 27 de diciembre no cumplen la
 ## 28 de diciembre (segunda entrada): protón y fuerzas a la vez en M15, en un punto hecho a medida
 
 > **Corrección (tercera entrada del 28 de diciembre).** Los puntos B y D no son equilibrios completos de M15, sino de una suma cortada y con números sorteados.
+>
+> **Segunda corrección (quinta entrada).** **B y D quedan descartados.** Con los números calculados ya no cumplen sus ecuaciones.
 
 **En una frase.** Por primera vez un equilibrio completo de uno de nuestros modelos deja vivir al protón y junta las tres fuerzas en el mismo punto, pero se lo pedimos al buscarlo, muchos de sus números son sorteados y la suma que lo define no se apaga: es un punto hecho a medida, no una predicción.
 

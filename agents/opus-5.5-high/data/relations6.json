@@ -1,0 +1,1179 @@
+{
+"note": "One relation between forces, d and lepton masses, mu and the superpartner scale when the neutral number J1 is of order one (task relations-6).\n\nkappa = k_Y / k_2, colour and weak force at the same level.  c = (- (1 + kappa), 1, 1) is the combination of (colour, weak, Y) that loses the axion; a = (5 - 3 kappa) / 6, d = - (1 + 3 kappa) / 6, m = 3 (kappa - 1) / 2:\n  charges   sum_a c_a A_a = a N_u + d N_d + N_e + m x(mu) + sum_pairs w_p x_p - 2 r t                                             (N_f: charge of det Y_f; w = -k at kappa = 5/3)\n  exact     pi sum c / alpha + ln(g2^2/gs^2) - 3 (1 + kappa)/2 ln(g3^2/gs^2) = 3 (5 + kappa)/2 ln(M_s/p) + a ln det Yu + d ln det Yd + ln det Ye + m ln(mu/M_s) - ln J          at p >= m_S, mu(p) running\n  J = mu^m det Yu^a det Yd^d det Ye  prod_p m_p^(w_p)     of the values at M_s, masses in units of M_s; gs = string coupling, M_s = 5.27e17 GeV gs, so that the three couplings are gs at M_s when J = 1.\n      Up to numbers and powers of gs, J is holomorphic and neutral under every broken charge.\nFunctions: check (charge identity in fractions), need (ln J that the measured forces ask for), alpha3 (alpha_3(M_Z) if J = 1; the reserved number), split (superpartners at different masses), programme (extra pairs that meet all three forces and J = 1), orders (W of order 2^a 3^b).\nRun: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE   (data/relations6.json)\n",
+"identity checked": 300,
+"x mu = y t": {
+"5/3": [
+"1",
+"4"
+],
+"8/3": [
+"5/2",
+"11/2"
+],
+"11/3": [
+"4",
+"7"
+],
+"17/3": [
+"7",
+"10"
+],
+"29/3": [
+"13",
+"16"
+]
+},
+"change of ln J per e-fold": {
+"gluino": 2.667,
+"wino": -0.667,
+"higgsino": 0.333,
+"second Higgs": -0.167,
+"sfermions": -0.0
+},
+"kappa = 5/3": [
+{
+"mu from K": false,
+"m_S": 1000.0,
+"x": 4,
+"ln J asked": 3.2
+},
+{
+"mu from K": false,
+"m_S": 1000.0,
+"x": 8,
+"ln J asked": 2.2
+},
+{
+"mu from K": false,
+"m_S": 1000.0,
+"x": 16,
+"ln J asked": 1.1
+},
+{
+"mu from K": false,
+"m_S": 1000.0,
+"x": 24,
+"ln J asked": 0.5
+},
+{
+"mu from K": false,
+"m_S": 3000.0,
+"x": 4,
+"ln J asked": 5.7
+},
+{
+"mu from K": false,
+"m_S": 3000.0,
+"x": 8,
+"ln J asked": 4.7
+},
+{
+"mu from K": false,
+"m_S": 3000.0,
+"x": 16,
+"ln J asked": 3.7
+},
+{
+"mu from K": false,
+"m_S": 3000.0,
+"x": 24,
+"ln J asked": 3.0
+},
+{
+"mu from K": false,
+"m_S": 10000.0,
+"x": 4,
+"ln J asked": 8.5
+},
+{
+"mu from K": false,
+"m_S": 10000.0,
+"x": 8,
+"ln J asked": 7.4
+},
+{
+"mu from K": false,
+"m_S": 10000.0,
+"x": 16,
+"ln J asked": 6.4
+},
+{
+"mu from K": false,
+"m_S": 10000.0,
+"x": 24,
+"ln J asked": 5.8
+},
+{
+"mu from K": false,
+"m_S": 100000.0,
+"x": 4,
+"ln J asked": 13.7
+},
+{
+"mu from K": false,
+"m_S": 100000.0,
+"x": 8,
+"ln J asked": 12.6
+},
+{
+"mu from K": false,
+"m_S": 100000.0,
+"x": 16,
+"ln J asked": 11.6
+},
+{
+"mu from K": false,
+"m_S": 100000.0,
+"x": 24,
+"ln J asked": 11.0
+},
+{
+"mu from K": false,
+"m_S": 10000000.0,
+"x": 4,
+"ln J asked": 24.0
+},
+{
+"mu from K": false,
+"m_S": 10000000.0,
+"x": 8,
+"ln J asked": 23.0
+},
+{
+"mu from K": false,
+"m_S": 10000000.0,
+"x": 16,
+"ln J asked": 21.9
+},
+{
+"mu from K": false,
+"m_S": 10000000.0,
+"x": 24,
+"ln J asked": 21.3
+},
+{
+"mu from K": true,
+"m_S": 1000.0,
+"x": 4,
+"ln J asked": 37.7
+},
+{
+"mu from K": true,
+"m_S": 1000.0,
+"x": 8,
+"ln J asked": 36.3
+},
+{
+"mu from K": true,
+"m_S": 1000.0,
+"x": 16,
+"ln J asked": 34.9
+},
+{
+"mu from K": true,
+"m_S": 1000.0,
+"x": 24,
+"ln J asked": 34.1
+},
+{
+"mu from K": true,
+"m_S": 3000.0,
+"x": 4,
+"ln J asked": 39.1
+},
+{
+"mu from K": true,
+"m_S": 3000.0,
+"x": 8,
+"ln J asked": 37.7
+},
+{
+"mu from K": true,
+"m_S": 3000.0,
+"x": 16,
+"ln J asked": 36.3
+},
+{
+"mu from K": true,
+"m_S": 3000.0,
+"x": 24,
+"ln J asked": 35.5
+},
+{
+"mu from K": true,
+"m_S": 10000.0,
+"x": 4,
+"ln J asked": 40.6
+},
+{
+"mu from K": true,
+"m_S": 10000.0,
+"x": 8,
+"ln J asked": 39.2
+},
+{
+"mu from K": true,
+"m_S": 10000.0,
+"x": 16,
+"ln J asked": 37.9
+},
+{
+"mu from K": true,
+"m_S": 10000.0,
+"x": 24,
+"ln J asked": 37.0
+},
+{
+"mu from K": true,
+"m_S": 100000.0,
+"x": 4,
+"ln J asked": 43.5
+},
+{
+"mu from K": true,
+"m_S": 100000.0,
+"x": 8,
+"ln J asked": 42.1
+},
+{
+"mu from K": true,
+"m_S": 100000.0,
+"x": 16,
+"ln J asked": 40.8
+},
+{
+"mu from K": true,
+"m_S": 100000.0,
+"x": 24,
+"ln J asked": 39.9
+},
+{
+"mu from K": true,
+"m_S": 10000000.0,
+"x": 4,
+"ln J asked": 49.3
+},
+{
+"mu from K": true,
+"m_S": 10000000.0,
+"x": 8,
+"ln J asked": 47.9
+},
+{
+"mu from K": true,
+"m_S": 10000000.0,
+"x": 16,
+"ln J asked": 46.5
+},
+{
+"mu from K": true,
+"m_S": 10000000.0,
+"x": 24,
+"ln J asked": 45.7
+}
+],
+"error of ln J (coefficients, 0.4 in 1/alpha)": {
+"5/3": [
+2.9,
+3.8
+],
+"17/3": [
+10.5,
+8.6
+]
+},
+"alpha_3": [
+{
+"m_S": 1000.0,
+"x": 4,
+"alpha_3 for ln J = 0, +e, -e": [
+0.124,
+0.1153,
+0.1342
+]
+},
+{
+"m_S": 1000.0,
+"x": 8,
+"alpha_3 for ln J = 0, +e, -e": [
+0.122,
+0.1136,
+0.1318
+]
+},
+{
+"m_S": 1000.0,
+"x": 16,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1201,
+0.1119,
+0.1295
+]
+},
+{
+"m_S": 1000.0,
+"x": 24,
+"alpha_3 for ln J = 0, +e, -e": [
+0.119,
+0.111,
+0.1282
+]
+},
+{
+"m_S": 3000.0,
+"x": 4,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1291,
+0.1197,
+0.1402
+]
+},
+{
+"m_S": 3000.0,
+"x": 8,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1269,
+0.1178,
+0.1376
+]
+},
+{
+"m_S": 3000.0,
+"x": 16,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1248,
+0.116,
+0.1352
+]
+},
+{
+"m_S": 3000.0,
+"x": 24,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1236,
+0.115,
+0.1338
+]
+},
+{
+"m_S": 10000.0,
+"x": 4,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1353,
+0.1249,
+0.1475
+]
+},
+{
+"m_S": 10000.0,
+"x": 8,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1329,
+0.1229,
+0.1447
+]
+},
+{
+"m_S": 10000.0,
+"x": 16,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1306,
+0.1209,
+0.1419
+]
+},
+{
+"m_S": 10000.0,
+"x": 24,
+"alpha_3 for ln J = 0, +e, -e": [
+0.1292,
+0.1198,
+0.1404
+]
+}
+],
+"other kappa, x = 4, 8, 24": {
+"4/3": {
+"3e+03": [
+-12.5,
+-13.9,
+-16.1
+],
+"1e+07": [
+-3.8,
+-5.2,
+-7.4
+]
+},
+"5/3": {
+"3e+03": [
+5.7,
+4.7,
+3.0
+],
+"1e+07": [
+24.0,
+23.0,
+21.3
+]
+},
+"8/3": {
+"3e+03": [
+60.4,
+60.4,
+60.4
+],
+"1e+07": [
+107.5,
+107.5,
+107.5
+]
+},
+"11/3": {
+"3e+03": [
+115.0,
+116.1,
+117.7
+],
+"1e+07": [
+191.0,
+192.1,
+193.7
+]
+},
+"17/3": {
+"3e+03": [
+224.3,
+227.5,
+232.4
+],
+"1e+07": [
+358.1,
+361.2,
+366.1
+]
+},
+"29/3": {
+"3e+03": [
+442.9,
+450.2,
+461.7
+],
+"1e+07": [
+692.1,
+699.4,
+710.9
+]
+}
+},
+"m_S, x, M_s, M_U from the data, M_U if ln J = 0": [
+[
+1000.0,
+4,
+9.34e+17,
+1.63e+16,
+3.28e+16
+],
+[
+1000.0,
+8,
+6.6e+17,
+1.63e+16,
+2.4e+16
+],
+[
+1000.0,
+16,
+4.67e+17,
+1.63e+16,
+1.76e+16
+],
+[
+1000.0,
+24,
+3.81e+17,
+1.63e+16,
+1.47e+16
+],
+[
+3000.0,
+4,
+9.34e+17,
+1.43e+16,
+3.66e+16
+],
+[
+3000.0,
+8,
+6.6e+17,
+1.43e+16,
+2.68e+16
+],
+[
+3000.0,
+16,
+4.67e+17,
+1.43e+16,
+1.96e+16
+],
+[
+3000.0,
+24,
+3.81e+17,
+1.43e+16,
+1.64e+16
+],
+[
+10000.0,
+4,
+9.34e+17,
+1.24e+16,
+4.13e+16
+],
+[
+10000.0,
+8,
+6.6e+17,
+1.24e+16,
+3.03e+16
+],
+[
+10000.0,
+16,
+4.67e+17,
+1.24e+16,
+2.22e+16
+],
+[
+10000.0,
+24,
+3.81e+17,
+1.24e+16,
+1.85e+16
+]
+],
+"m_S for ln J = 0": {
+"4": 245.0,
+"8": 385.0,
+"16": 606.0,
+"24": 790.0
+},
+"kappa for J = 1 at 3 TeV": {
+"4": 1.562,
+"8": 1.582,
+"16": 1.602,
+"24": 1.614
+},
+"pairs that meet the forces": [
+{
+"light": "",
+"x": 2,
+"logs": {
+"Q": 48.2,
+"u": 69.8,
+"W": 3.0
+},
+"ln J": 10.5
+},
+{
+"light": "",
+"x": 4,
+"logs": {
+"Q": 44.4,
+"u": 63.9,
+"W": 2.6
+},
+"ln J": 7.4
+},
+{
+"light": "",
+"x": 6,
+"logs": {
+"Q": 41.1,
+"u": 57.3,
+"W": 1.4
+},
+"ln J": 5.6
+},
+{
+"light": "",
+"x": 8,
+"logs": {
+"Q": 37.9,
+"u": 50.4,
+"8": 0.1
+},
+"ln J": 4.3
+},
+{
+"light": "",
+"x": 10,
+"logs": {
+"Q": 33.7,
+"u": 43.5,
+"8": 0.9
+},
+"ln J": 3.3
+},
+{
+"light": "",
+"x": 12,
+"logs": {
+"Q": 29.6,
+"u": 36.6,
+"8": 1.7
+},
+"ln J": 2.5
+},
+{
+"light": "",
+"x": 14,
+"logs": {
+"Q": 25.4,
+"u": 29.5,
+"8": 2.5
+},
+"ln J": 1.8
+},
+{
+"light": "",
+"x": 16,
+"logs": {
+"Q": 21.3,
+"u": 22.5,
+"8": 3.4
+},
+"ln J": 1.2
+},
+{
+"light": "",
+"x": 18,
+"logs": {
+"Q": 17.1,
+"u": 15.4,
+"8": 4.3
+},
+"ln J": 0.6
+},
+{
+"light": "",
+"x": 20,
+"logs": {
+"Q": 12.9,
+"u": 8.3,
+"8": 5.2
+},
+"ln J": 0.2
+},
+{
+"light": "",
+"x": 22,
+"logs": {
+"Q": 8.7,
+"u": 1.1,
+"8": 6.1
+},
+"ln J": -0.3
+},
+{
+"light": "d",
+"x": 2,
+"logs": {
+"Q": 34.8,
+"u": 63.1,
+"W": 23.2
+},
+"ln J": 10.5
+},
+{
+"light": "d",
+"x": 4,
+"logs": {
+"Q": 31.1,
+"u": 57.2,
+"W": 22.6
+},
+"ln J": 7.4
+},
+{
+"light": "d",
+"x": 6,
+"logs": {
+"Q": 27.9,
+"u": 50.6,
+"W": 21.3
+},
+"ln J": 5.6
+},
+{
+"light": "d",
+"x": 8,
+"logs": {
+"Q": 24.9,
+"u": 43.8,
+"W": 19.6
+},
+"ln J": 4.3
+},
+{
+"light": "d",
+"x": 10,
+"logs": {
+"Q": 22.0,
+"u": 36.8,
+"W": 17.7
+},
+"ln J": 3.3
+},
+{
+"light": "d",
+"x": 12,
+"logs": {
+"Q": 19.1,
+"u": 29.7,
+"W": 15.7
+},
+"ln J": 2.5
+},
+{
+"light": "d",
+"x": 14,
+"logs": {
+"Q": 16.4,
+"u": 22.5,
+"W": 13.6
+},
+"ln J": 1.8
+},
+{
+"light": "d",
+"x": 16,
+"logs": {
+"Q": 13.6,
+"u": 15.3,
+"W": 11.4
+},
+"ln J": 1.2
+},
+{
+"light": "d",
+"x": 18,
+"logs": {
+"Q": 10.9,
+"u": 8.0,
+"W": 9.3
+},
+"ln J": 0.6
+},
+{
+"light": "d",
+"x": 20,
+"logs": {
+"Q": 8.2,
+"u": 0.7,
+"W": 7.0
+},
+"ln J": 0.2
+},
+{
+"light": "Q",
+"x": 2,
+"logs": {
+"Q": 14.5,
+"u": 69.8,
+"W": 3.0
+},
+"ln J": 10.5
+},
+{
+"light": "Q",
+"x": 4,
+"logs": {
+"Q": 11.0,
+"u": 63.9,
+"W": 2.6
+},
+"ln J": 7.4
+},
+{
+"light": "Q",
+"x": 6,
+"logs": {
+"Q": 8.0,
+"u": 57.3,
+"W": 1.4
+},
+"ln J": 5.6
+},
+{
+"light": "Q",
+"x": 8,
+"logs": {
+"Q": 4.9,
+"u": 50.4,
+"8": 0.1
+},
+"ln J": 4.3
+},
+{
+"light": "Q",
+"x": 10,
+"logs": {
+"Q": 0.8,
+"u": 43.5,
+"8": 0.9
+},
+"ln J": 3.3
+}
+],
+"nu of the forces (m_S, x, nu, error)": {
+"5/3": [
+[
+1000.0,
+4,
+1.09,
+0.14
+],
+[
+1000.0,
+8,
+1.06,
+0.14
+],
+[
+1000.0,
+16,
+1.03,
+0.14
+],
+[
+1000.0,
+24,
+1.02,
+0.14
+],
+[
+3000.0,
+4,
+1.17,
+0.14
+],
+[
+3000.0,
+8,
+1.14,
+0.14
+],
+[
+3000.0,
+16,
+1.11,
+0.15
+],
+[
+3000.0,
+24,
+1.09,
+0.15
+],
+[
+10000.0,
+4,
+1.26,
+0.15
+],
+[
+10000.0,
+8,
+1.23,
+0.15
+],
+[
+10000.0,
+16,
+1.2,
+0.15
+],
+[
+10000.0,
+24,
+1.18,
+0.15
+],
+[
+10000000.0,
+4,
+1.95,
+0.19
+],
+[
+10000000.0,
+8,
+1.92,
+0.19
+],
+[
+10000000.0,
+16,
+1.89,
+0.19
+],
+[
+10000000.0,
+24,
+1.87,
+0.2
+]
+],
+"17/3": [
+[
+1000.0,
+4,
+12.98,
+0.39
+],
+[
+1000.0,
+8,
+13.13,
+0.4
+],
+[
+1000.0,
+16,
+13.29,
+0.4
+],
+[
+1000.0,
+24,
+13.38,
+0.4
+],
+[
+3000.0,
+4,
+13.72,
+0.41
+],
+[
+3000.0,
+8,
+13.89,
+0.41
+],
+[
+3000.0,
+16,
+14.06,
+0.41
+],
+[
+3000.0,
+24,
+14.16,
+0.42
+],
+[
+10000.0,
+4,
+14.59,
+0.42
+],
+[
+10000.0,
+8,
+14.77,
+0.43
+],
+[
+10000.0,
+16,
+14.96,
+0.43
+],
+[
+10000.0,
+24,
+15.07,
+0.43
+],
+[
+10000000.0,
+4,
+21.17,
+0.54
+],
+[
+10000000.0,
+8,
+21.5,
+0.54
+],
+[
+10000000.0,
+16,
+21.83,
+0.55
+],
+[
+10000000.0,
+24,
+22.03,
+0.56
+]
+]
+},
+"mu from W or K by order of t": {
+"1": [
+"WK"
+],
+"2": [
+"K"
+],
+"3": [
+"W"
+],
+"4": [
+"K"
+],
+"6": [
+""
+],
+"8": [
+""
+],
+"9": [
+""
+],
+"12": [
+""
+],
+"16": [
+""
+],
+"18": [
+""
+],
+"24": [
+""
+],
+"27": [
+""
+],
+"32": [
+""
+],
+"36": [
+""
+],
+"48": [
+""
+],
+"54": [
+""
+],
+"64": [
+""
+],
+"72": [
+""
+]
+},
+"operators left at order 3, by families": {
+"1 families, mu from W": [
+174,
+[
+"udd"
+]
+],
+"1 families, mu and d from K": [
+174,
+[
+"uude"
+]
+],
+"1 families, mu and Q from K": [
+174,
+[]
+],
+"2 families, mu from W": [
+270,
+[]
+],
+"2 families, mu and d from K": [
+270,
+[
+"QQQL",
+"udd"
+]
+],
+"2 families, mu and Q from K": [
+270,
+[]
+],
+"3 families, mu from W": [
+432,
+[]
+],
+"3 families, mu and d from K": [
+432,
+[]
+],
+"3 families, mu and Q from K": [
+522,
+[
+"QQQL",
+"udd",
+"uude"
+]
+],
+"4 families, mu from W": [
+270,
+[
+"udd"
+]
+],
+"4 families, mu and d from K": [
+270,
+[
+"uude"
+]
+],
+"4 families, mu and Q from K": [
+270,
+[]
+],
+"5 families, mu from W": [
+174,
+[]
+],
+"5 families, mu and d from K": [
+174,
+[
+"QQQL",
+"udd"
+]
+],
+"5 families, mu and Q from K": [
+174,
+[]
+],
+"6 families, mu from W": [
+648,
+[]
+],
+"6 families, mu and d from K": [
+648,
+[]
+],
+"6 families, mu and Q from K": [
+810,
+[
+"QQQL",
+"udd",
+"uude"
+]
+]
+}
+}

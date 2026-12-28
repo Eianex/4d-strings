@@ -1,5 +1,7 @@
 # ORIGIN 15: la cota de copias aguanta la revisión, pero no sobrevive sin «toda la energía izquierda es carga»
 
+> **Nota (integración 38, 28 de diciembre de 2026).** Registrado como R9160 a R9174. R9161, R9163 y R9170 entran como *heuristic*, un escalón por debajo de lo propuesto, porque usan las hipótesis de localidad de R2413. Repetidas la prueba dirigida y, aparte, la aritmética de la cota y de las dos columnas de la tabla. Los únicos valores de N que admite la anomalía en D = 8 son 3.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9160 a R9179, solo propuestas. Continúa y corrige [origin-14.md](origin-14.md). La prueba corta de la sección 1 es de **Astra** (R2413 y R2414, `notes/astra-spin-budget.md` @ 05be6f35). Un autor, sin revisar. Teoría de perturbaciones, nivel árbol.
 
 Notación: **H** es la hipótesis p² = 2, es decir, toda la energía izquierda de la partícula es carga. h_L es la energía izquierda que *no* es carga: p²/2 + h_L = 1.

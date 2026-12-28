@@ -1,5 +1,7 @@
 # ORIGIN 14: ¿son «tres familias» y «cuatro dimensiones» el mismo entero?
 
+> **Nota (integración 38, 28 de diciembre de 2026).** Registrado como R9140 a R9149. **Léase con [origin-15.md](origin-15.md) y R2413 (Astra).** (1) La cuenta (10 − D)/2 con supersimetría vale para escalares; para fermiones de materia es 0, 0, 2, 3 en D = 10, 8, 6, 4 (R9162). (2) Las dos copias de D = 6 sí pueden ser dos familias (120 de U(16)). (3) Sin p² = 2 no hay cota: tres copias iguales caben en D = 8 (R9164). (4) R9140 se registra como *heuristic*, igual que R2413, porque usa las mismas hipótesis. (5) El antecedente de las masas 0, m, m en un modelo nuestro es R7966, no R6119. (6) El ejemplo de la sección 6 (R9148) conserva SO(10). Al quitar los bosones (3,2) con dos líneas como mucho, la misma media vuelta deja los dobletes de quark en múltiplos de 6 (R8563): por ahí no llega al Modelo Estándar.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9140 a R9149, solo propuestas. Continúa [origin-13.md](origin-13.md). Un autor, sin revisar. Teoría de perturbaciones, nivel árbol. Sin energía de vacío.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

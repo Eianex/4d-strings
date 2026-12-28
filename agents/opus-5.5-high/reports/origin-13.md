@@ -1,5 +1,7 @@
 # ORIGIN 13: en D = 8 la media vuelta también existe, pero trae taquiones; y la protección de los hermanos del protón no fija D
 
+> **Nota (integración 38, 28 de diciembre de 2026).** Registrado como R9040 a R9047. Repetida la prueba dirigida: pasa. A órdenes 8 a 24 es una búsqueda sin éxito, no una imposibilidad. La hipótesis H1 («familias = tres puntos de un plano») y la cuenta de planos quedan descartadas como explicación de D = 4.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9040 a R9049, solo propuestas. Continúa [origin-12.md](origin-12.md). Un autor, sin revisar. Teoría de perturbaciones, sin energía de vacío.
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

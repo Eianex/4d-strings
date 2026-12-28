@@ -5,7 +5,7 @@
 **Respuesta corta.**
 
 1. **Cuatro familias: aguanta.** Un segundo método, que no comparte el cálculo con el primero, da las mismas dos masas²: +25,9 y +101,9. No encontré ninguna dirección neutra o plana, ni término cúbico.
-2. **Tres familias: cae.** De sus 380 escalares, los peores tienen masa² ≈ −63. Tampoco se sostiene @@PTS@@.
+2. **Tres familias: cae.** De sus 380 escalares, los peores tienen masa² ≈ −65. Tampoco se sostiene ninguno de los otros 53 espectros guardados en los puntos D₄A₁² y A₁⁶.
 3. **Hay un número que ordena los casos, pero no es una regla demostrada.** Lo llamo B. Se cuenta con los estados sin masa. Separa los casos claros y deja una franja en la que hay que calcular.
 4. **D = 6: ninguna de las 34 candidatas sirve.** 11 son supersimétricas, con todo plano. Las otras 23 tienen un término cúbico y escalares que caen. Es una muestra, no una exclusión.
 
@@ -27,8 +27,8 @@ Las masas² van en unidades de g²M_s⁶/(96π²)/(2π)⁴, como en origin-18 a 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **Buscado** |
 |---|---|---|---|
 | D = 4, media vuelta, punto D₆, retículo A₇²D₅² | sin taquión, viola C, todo fijado a un lazo, cuatro familias netas | un escalar neutro, una masa² ≤ 0 con otro método, un cúbico | Sí, con otro método. **No sale** |
-| D = 4, media vuelta, punto A₁⁶, espectro con tres familias (A₁₁D₇E₆) | **cae** | que todas sus masas² fueran positivas | Sí. La menor es −63 |
-| D = 4, media vuelta, puntos D₄A₁² y A₁⁶ | nada probado. @@PTS2@@ | un espectro estable en esos puntos | Solo en los 52 guardados |
+| D = 4, media vuelta, punto A₁⁶, espectro con tres familias (A₁₁D₇E₆) | **cae** | que todas sus masas² fueran positivas | Sí. La menor es −65 |
+| D = 4, media vuelta, puntos D₄A₁² y A₁⁶ | nada probado. Los 54 espectros guardados caen | un espectro estable en esos puntos | Solo en los 54 guardados |
 | Media vuelta en D = 4 | ningún término cúbico entre escalares sin masa, en el árbol | tres escalares sin masa con carga de giro total nula | Prohibido por la regla de suma. Simbólico |
 | Cualquier punto derecho de la media vuelta | un estado con carga semientera respecto al escalar no cambia su masa² | un bloque semientero con contribución no nula | Simbólico, y comprobado con números |
 | D = 6, dos medias vueltas, sin taquión | nada probado. 34 de 34 fallan | una con todo fijado | Solo en la muestra de origin-22 |
@@ -40,7 +40,7 @@ Las masas² van en unidades de g²M_s⁶/(96π²)/(2π)⁴, como en origin-18 a 
 |---|---|
 | 1. Dos masas² por otro método | coinciden: 25,945 y 101,942 |
 | 2. Signo de la menor masa² con tres familias | **negativo** |
-| 3. Cuántos espectros de D₄A₁² y A₁⁶ son estables | @@R3@@ |
+| 3. Cuántos espectros de D₄A₁² y A₁⁶ son estables | **0 de 54**. No hay, por tanto, familias que contar en los estables |
 | 4. Un número que separe los 22 estables y acierte fuera | a medias: acierta en los extremos, no en el centro |
 | 5. Signo de la menor masa² girada en D = 6 | negativo en 23, cero en las 11 supersimétricas |
 
@@ -80,14 +80,19 @@ Grupo SU(6) × SU(5) × SU(4) × U(1)¹⁰, punto A₁⁶.
 | anomalías | se cancelan, error 10⁻¹¹ |
 | cúbicos en el árbol | ninguno |
 | escalares cargados | 380 |
-| masas² más bajas | **−62,7, −50,4 y −10,6** |
-| masa² más alta | ≈ +41 |
+| masas² más bajas | **−65,3, −62,7 y −51,3** (4 escalares cada una) |
+| masa² más alta | +56,9 |
 
 **Cae.** El margen es de decenas de unidades y el error de centésimas. Es la respuesta limpia que pedía el encargo: no.
 
 **Los demás espectros guardados.**
 
-@@PTTABLE@@
+| punto derecho | espectros | estables | caen | la peor masa² | la cuerda que menos cae |
+|---|---|---|---|---|---|
+| D₄A₁² | 15 | **0** | 15 | −219 | −9 de media, −13 al separar la mezcla |
+| A₁⁶ | 39 | **0** | 39 | −79 | −13 |
+
+Aquí no hay casos dudosos: la que menos cae está a cientos de veces el error. Entre los 39 hay siete factores SU(5), con netos 0, 0, 1, 3, 4, 7 y 7. Los que tienen algún neto de 3 en (3, 2) de SU(3) × SU(2) también caen.
 
 *Numérico. Son los espectros que ya existían. No sorteé ninguno nuevo. Son pocos y no son una lista completa.*
 
@@ -124,7 +129,12 @@ Los bosones suben la masa². Los fermiones girados la bajan. La integral lo conf
 
 **Fuera de la muestra.** Los cortes se fijaron en D₆. En los otros puntos:
 
-@@BTABLE@@
+| punto | menor B ≤ −16 | menor B entre −16 y 24 | masa² y B | acierta el signo |
+|---|---|---|---|---|
+| D₄A₁² | 14 caen, 0 estables | 1 cae | correlación 0,985, pendiente 1,26 | 95 % de 312 |
+| A₁⁶ | 37 caen, 0 estables | 2 caen | correlación 0,979, pendiente 1,25 | 81 % de 1511 |
+
+La recta vale casi igual en los tres puntos. El corte B ≤ −16 no falla nunca: 205 de 205. El corte B ≥ 24 **no se ha puesto a prueba** fuera de D₆, porque ninguna cuerda llega. El signo escalar a escalar acierta peor en A₁⁶, donde muchas masas² son pequeñas.
 
 *Numérico. No tengo una demostración de «B ≤ −16 implica caer». Haría falta acotar la parte de los estados con masa.*
 
@@ -195,8 +205,8 @@ Regeneré las cadenas de origin-22 con la misma semilla y en el mismo orden. Sal
 | R9563 | numerical | *Massless tail of the one-loop scalar mass in the half-turn family: -4 pi B with B = 16 + 2V + S/2 - T/2, checked on 1235 scalars* |
 | R9564 | numerical | *At the point D6 the least B of a string separates the clear cases: 154 of 154 fall for B <= -16, 16 of 16 are stable for B >= 24, 6 stable and 9 falling in between* |
 | R9565 | symbolic | *D = 4 half turn of three planes: no tree-level cubic coupling among massless scalars* |
-| R9566 | numerical | *The D = 4 half-turn string with three net families of SU(5) (A11 D7 E6, point A1^6) is unstable at one loop: lowest scalar mass squared about -63* |
-| R9567 | numerical | @@R9567@@ |
+| R9566 | numerical | *The D = 4 half-turn string with three net families of SU(5) (A11 D7 E6, point A1^6) is unstable at one loop: lowest scalar mass squared about -65* |
+| R9567 | numerical | *All 54 stored tachyon-free spectra of the half turn at the points D4 + A1^2 (15) and A1^6 (39) have a scalar with negative one-loop mass squared (at most -8); fixed-seed sample, not a full list* |
 | R9568 | numerical | *D = 6, two half turns, the 34 tachyon-free strings of R9532: 11 are supersymmetric with flat scalars, 23 have a tree-level cubic term and negative one-loop masses; bounded sample* |
 | R9569 | numerical | *Correction of R9532: 21 of the 34 strings have neutral scalars besides the dilaton* |
 
@@ -218,7 +228,7 @@ Desde `agents/opus-5.5-high/scripts/`. Un proceso, menos de 2,5 GB.
 | `origin23_torus.py` | el segundo método (la primera vez tarda 150 s en hacer sus tablas, en `/tmp/origin-23`) |
 | `origin23_checks.py` | espectro, anomalías, neutros |
 | `origin23_review.py` | las 22 estables y 7 que caen |
-| `origin23_points.py SALIDA` | masas² en D₄A₁² y A₁⁶ (unas 2 h) |
+| `origin23_points.py SALIDA` | masas² en D₄A₁² y A₁⁶ (unas 2 h y media) |
 | `origin23_rule.py show ../data/origin23_rule.json ../data/origin23_points.json` | B frente a masa² |
 | `origin23_six.py` | las 34 de D = 6 |
 
@@ -228,7 +238,7 @@ Desde `agents/opus-5.5-high/scripts/`. Un proceso, menos de 2,5 GB.
 |---|---|---|
 | D = 4, media vuelta, punto D₆, cuatro familias | vivo | confirmada con otro método |
 | D = 4, media vuelta, punto A₁⁶, tres familias | descartado | esa cuerda cae a un lazo |
-| D = 4, media vuelta, puntos D₄A₁² y A₁⁶ en general | en reserva | @@MAP@@; no es una lista completa |
+| D = 4, media vuelta, puntos D₄A₁² y A₁⁶ en general | en reserva | los 54 espectros guardados caen; no es una lista completa |
 | D = 6 con todo fijado | abierto | 34 de 34 fallan; falta una prueba |
 | Regla de B | candidato | separa los extremos; falta la cota |
 | D = 4, giro (¼, ¼, ½) | abierto | sin construir |

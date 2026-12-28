@@ -1,6 +1,6 @@
-# Tres contenidos tienen vacíos con la serie bajo control y todas las parejas pesadas con masa, pero les quedan módulos que pueden mover J
+# Tres contenidos tienen, contando cargas, puntos con la serie bajo control y todas las parejas pesadas con masa; les quedan direcciones libres y J no está fijado
 
-Tarea `relations-9`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9320 a R9330, solo propuestas, sin revisar. Continúa [relations-8.md](relations-8.md).
+Tarea `relations-9`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9320 a R9331, solo propuestas, sin revisar. Continúa [relations-8.md](relations-8.md).
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |
 |---|---|---|

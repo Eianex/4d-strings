@@ -204,11 +204,15 @@ def split(L):
     return np.where(r == 0, L, 0), np.where(r != 0, L, 0), r
 
 
-def slope(S, a, x, parts=False, nodes=60):
+TACH = [0.]                             # coefficient of exp(+2 pi tau2)/tau2^2 left over by the last call
+
+
+def slope(S, a, x, parts=False, nodes=30):
     s, g = S.comps["E6"]
     rk = (tuple(map(tuple, s)), tuple(map(tuple, g)))
     pi = np.pi
     total, mass0 = 0., 0.
+    TACH[0], k0 = 0., -3 / (2 * pi ** 2) / 6
     for tw in (False, True):
         L, R, vac = element(S, a, x, tw, rk)
         L0, L1, r = split(L)
@@ -230,8 +234,10 @@ def slope(S, a, x, parts=False, nodes=60):
                 if abs(aa) + abs(bb) < 1e-9:
                     continue
                 z = 4 * pi * hh
-                if hh < -1e-9:
-                    raise ValueError("tachyon")
+                if hh < -1e-9:                      # tachyon of the parent: must cancel against the elements with the right turn
+                    assert abs(aa) < 1e-6
+                    TACH[0] += k0 * w * bb * (abs(hh + .5) < 1e-9 or np.nan)
+                    continue
                 if hh < 1e-9:
                     assert abs(aa) < 1e-6
                     total += w * bb

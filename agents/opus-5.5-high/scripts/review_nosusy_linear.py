@@ -17,6 +17,7 @@ import numpy as np
 from review_nosusy_slope import (
     NMAX,
     SIZE,
+    TACH,
     D,
     String,
     eta_power,
@@ -139,9 +140,10 @@ def lseries(P, star, shift, phase):
 
 
 _R = {}
+LTACH = [0.]
 
 
-def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=40):
+def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=30):
     """int d2tau/tau2^2 over F and its translates 0..width-1 of  i * norm * left * conj(right)."""
     key = (tuple(signs.items()), Sflag)
     if key not in _R:
@@ -157,8 +159,10 @@ def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=40):
         v = L[:, pos] * np.conj(n) * width
         if np.abs(v).max() < 1e-7:
             continue
-        if h < -1e-9:
-            raise ValueError("tachyon", h)
+        if h < -1e-9:                              # cancels against the elements without the turn when the string has no tachyon
+            assert abs(h + .5) < 1e-9
+            LTACH[0] = LTACH[0] + v
+            continue
         from scipy.special import expn
         out += v * (expn(2, 4 * PI * h) if h > 1e-9 else 1.)
     gx, gw = np.polynomial.legendre.leggauss(nodes)
@@ -180,6 +184,7 @@ def linear(P, susy_only=False):
 
     def sw(g):
         return {SW[a]: b for a, b in g.items()}
+    LTACH[0] = 0 * z
     susy = piece(P, False, z, w, G["0"], False, 1, 1) + piece(P, True, w, z, sw(G["0"]), True, 3, nS)
     if susy_only:
         return k * 2 / 3 * susy.real
@@ -201,6 +206,7 @@ def masses(S):
             continue
         P = Parent(S, c, None if c == 0 else sc[0])
         T, _ = linear(P)
+        tl = (LTACH[0] * (3 / (2 * PI ** 2)) * 2 / 6).real
         sm = np.zeros(len(s))
         whole = np.vstack([m0, sc, -sc])
         ev = whole[np.abs(frac(whole @ S.d + 1e-9)) < 1e-5]
@@ -215,6 +221,7 @@ def masses(S):
             grp = ev[reach]
             hit = (np.round(s @ grp.T) == 2).any(1)
             sm[hit] = slope(S, a, x)
+            assert np.abs(np.real(TACH[0]) + s[hit] @ tl).max() < 1e-5, ("tachyon", TACH, s[hit] @ tl)
         out.append((s, sm, s @ T, T))
     return out
 

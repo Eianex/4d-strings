@@ -20,6 +20,7 @@ from review_nosusy_slope import (
     TACH,
     D,
     String,
+    arc,
     eta_power,
     factors,
     frac,
@@ -143,7 +144,7 @@ _R = {}
 LTACH = [0.]
 
 
-def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=30):
+def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=16):
     """int d2tau/tau2^2 over F and its translates 0..width-1 of  i * norm * left * conj(right)."""
     key = (tuple(signs.items()), Sflag)
     if key not in _R:
@@ -165,13 +166,10 @@ def piece(S, star, shift, phase, signs, Sflag, width, norm, nodes=30):
             continue
         from scipy.special import expn
         out += v * (expn(2, 4 * PI * h) if h > 1e-9 else 1.)
-    gx, gw = np.polynomial.legendre.leggauss(nodes)
-    for t1, w1 in zip(gx / 2, gw / 2, strict=True):
-        lo = np.sqrt(1 - t1 * t1)
-        for t2, w2 in zip((1 + lo) / 2 + gx * (1 - lo) / 2, gw * (1 - lo) / 2, strict=True):
-            for n in range(width):
-                tau = t1 + n + 1j * t2
-                out += w1 * w2 / t2 ** 2 * (L @ np.exp(2j * PI * tau * eL)) * np.conj(c @ np.exp(2j * PI * tau * eR))
+    t1, t2, w = arc(nodes)
+    for n in range(width):
+        tau = t1 + n + 1j * t2
+        out += (L @ np.exp(2j * PI * eL[:, None] * tau) * np.conj(c @ np.exp(2j * PI * eR[:, None] * tau))) @ (w / t2 ** 2)
     return out
 
 

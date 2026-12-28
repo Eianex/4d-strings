@@ -204,10 +204,20 @@ def split(L):
     return np.where(r == 0, L, 0), np.where(r != 0, L, 0), r
 
 
+@lru_cache(None)
+def arc(nodes):
+    """Nodes and weights of the part of the fundamental domain below tau2 = 1."""
+    gx, gw = np.polynomial.legendre.leggauss(nodes)
+    t1 = np.repeat(gx / 2, nodes)
+    lo = np.sqrt(1 - t1 * t1)
+    x, w = np.tile(gx, nodes), np.repeat(gw / 2, nodes) * np.tile(gw, nodes)
+    return t1, (1 + lo) / 2 + x * (1 - lo) / 2, w * (1 - lo) / 2
+
+
 TACH = [0.]                             # coefficient of exp(+2 pi tau2)/tau2^2 left over by the last call
 
 
-def slope(S, a, x, parts=False, nodes=30):
+def slope(S, a, x, parts=False, nodes=16):
     s, g = S.comps["E6"]
     rk = (tuple(map(tuple, s)), tuple(map(tuple, g)))
     pi = np.pi
@@ -244,18 +254,13 @@ def slope(S, a, x, parts=False, nodes=30):
                     mass0 += w * bb
                 else:
                     total += w * (aa * exp1(z) + bb * (np.exp(-z) - z * exp1(z)))
-        # below the arc
-        gx, gw = np.polynomial.legendre.leggauss(nodes)
-        for t1, w1 in zip(gx / 2, gw / 2, strict=True):
-            lo = np.sqrt(1 - t1 * t1)
-            for t2, w2 in zip((1 + lo) / 2 + gx * (1 - lo) / 2, gw * (1 - lo) / 2, strict=True):
-                for sh in ((0, 1) if tw else (0,)):
-                    tau = t1 + sh + 1j * t2
-                    qL = np.exp(2j * pi * tau * eL / D)
-                    qR = np.exp(-2j * pi * np.conj(tau) * eR / D)
-                    for Lc, Rc in ((L0, R[0]), (L1, R[1])):
-                        l0, l2, r0, r2 = Lc[0] @ qL, Lc[1] @ qL, Rc[0] @ qR, Rc[1] @ qR
-                        total += w1 * w2 / t2 ** 3 * (2 * pi ** 2 * t2 ** 2 * l2 * r2 - pi * t2 * (l2 * r0 + l0 * r2))
+        t1, t2, wt = arc(nodes)
+        for sh in ((0, 1) if tw else (0,)):
+            tau = t1 + sh + 1j * t2
+            qL, qR = np.exp(2j * pi * eL[:, None] / D * tau), np.exp(-2j * pi * eR[:, None] / D * np.conj(tau))
+            for Lc, Rc in ((L0, R[0]), (L1, R[1])):
+                l0, l2, r0, r2 = Lc[0] @ qL, Lc[1] @ qL, Rc[0] @ qR, Rc[1] @ qR
+                total += (wt / t2 ** 3) @ (2 * pi ** 2 * t2 ** 2 * l2 * r2 - pi * t2 * (l2 * r0 + l0 * r2))
     k = -3 / (2 * pi ** 2) / 6
     assert abs(np.imag(total)) < 1e-6 * (1 + abs(total))
     return (k * np.real(total), k * np.real(mass0)) if parts else k * np.real(total)

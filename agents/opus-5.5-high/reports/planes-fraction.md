@@ -111,7 +111,7 @@ Además, con k_Y = 22/7 casi ningún grupo puede confinarlas. Entre productos de
 
 - Control: con tres pares y simetría ordinaria recupero los 7503 juegos de vevs de R9304, con otro programa. Ninguno tiene D = 0.
 - **Giro de un solo plano: ningún caso,** ni por cargas. Es el único patrón 2 + 1.
-- **Giro relativo de dos planos: sí hay, en las cuatro de tres líneas.** La más pequeña con dos pares extiende la clase 225. Tiene D = 0 con 60 singletes encendidos y sin bosones cargados sobrantes. k_Y = 17/3.
+- **Giro relativo de dos planos: sí hay, en las cuatro de tres líneas.** La más pequeña con dos pares extiende la clase 225. Tiene D = 0 con 60 cargas neutras distintas encendidas y sin bosones cargados sobrantes. k_Y = 17/3.
 - Pero ahí las tres Q están en tres clases. **Los ceros que quedan no dan los quarks medidos.** No resolví F = 0: los ceros la excluyen antes.
 
 **Por qué fallan esos ceros.** En esa cuerda la matriz de u es diagonal, y la de d tiene ceros tales que dos filas son perpendiculares. Eso exige Σ_j m_j² V_aj V*_bj = 0, con j = d, s, b. Con los datos, el caso más favorable es a = u, b = c: los términos de s y b miden 0,64 y 1,26 (en 10⁻³ GeV²) y la suma, 1,6. No se cancelan. El ajuste con todos los coeficientes libres da χ² ≥ 92 en los cuatro dibujos posibles. Los once dibujos de tipo 2 + 1 u ordinarios encajan sin problema. *Numérico; mínimos de 60 a 250 arranques por dibujo.* La simetría es exacta, así que los ceros no cambian con la escala.
@@ -124,7 +124,7 @@ Además, con k_Y = 22/7 casi ningún grupo puede confinarlas. Entre productos de
 | ningún elemento sirve, para ninguna hipercarga | 108 |
 | hay elementos que pasan color y fuerza débil | 1110 |
 
-De esos 1110 **no sé** si alguno admite una hipercarga compatible. Hice un intento corto: PENDIENTE_TRY
+De esos 1110 **no sé** si alguno admite una hipercarga compatible. Hice un intento corto, con k_Y ≤ 4, en un modelo de cada una de las clases 216, 221, 223 y 234, y un elemento por tipo de contenido. De 64 casos, 22 terminan sin solución y 42 se cortan por número de pasos. **No aparece ninguna solución, pero no es una lista completa.**
 
 ## 6. El teorema de la clase
 
@@ -199,6 +199,6 @@ python agents/opus-5.5-high/scripts/planes_fraction_try.py even.json try.json 22
 
 Datos: [planes_fraction.json](../data/planes_fraction.json).
 
-PENDIENTE_CHECKS
+Ejecutado hoy: la prueba dirigida (7 de 7), todos los programas de arriba y `ruff check` de la carpeta, en verde. No ejecuté la batería completa ni Lean.
 
 **Para el mapa:** «Solo las Q son copias de los planos, Z₃ simétrico, un par de Higgs, cargas enteras o confinadas»: descartada, por teorema. «La misma, cargas fraccionarias sin confinar y tres líneas»: abierta, sin ejemplo. «La misma, dos pares de Higgs y un plano aparte»: abierta en papel, sin ejemplo. «Extensión de la clase 225 con dos pares de Higgs»: descartada; sus ceros no dan los quarks medidos.

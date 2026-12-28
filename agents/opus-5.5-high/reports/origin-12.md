@@ -51,7 +51,7 @@ No he usado que g respete los planos, ni cuántas dimensiones hay. *Simbólico.*
 | | triángulos en P (sin conjugados) | sobreviven al intercambio |
 |---|---|---|
 | M1 | 48 | **2** fijos, más 5 parejas que comparten una letra (final sin identificar) |
-| SU(3)⁷ | 324 | **36 parejas** independientes: dos planos a la vez, L₂ = L₃ |
+| SU(3)⁷ | 648 | **72 parejas** independientes: dos planos a la vez, L₂ = L₃ |
 
 M1 conserva además 3 de los ciclos de cuatro letras de origin-10. Todos los rayos fijos de M1 usan la misma letra, así que no hay dos independientes.
 
@@ -115,7 +115,7 @@ Con patas externas el argumento de la sección 1 no aplica. Probé lo más senci
 
 ## 6. Qué hipótesis queda por soltar
 
-La prueba usa cuatro cosas: un lazo, ninguna pata externa, un giro de una red, y teoría de perturbaciones. Que los planos estén factorizados **no** hacía falta, y por eso esta ruta se cierra. Soltar «árbol o un lazo» es lo más concreto: a dos lazos hay ciclos con giros distintos, y un tamaño puede entrar aunque ningún plano quede quieto para todos. Pero el número de familias tampoco cambia ahí; lo que podría atarse es la *energía* con el contenido, no las familias con D. Soltar «sin patas» da relaciones entre acoplos y materia, como la que probé, no una cuenta de dimensiones. Lo único que de verdad cambiaría el resultado es salir de la teoría de perturbaciones, donde la mano puede cambiar en transiciones, o exigir desde fuera una simetría que haga m = 0, o m = 1 sin ceros, en **todas** las clases a la vez. Esto último es una pregunta finita y sin D.
+La prueba usa cuatro cosas: un lazo, ninguna pata externa, un giro de una red, y teoría de perturbaciones. Que los planos estén factorizados **no** hacía falta, y por eso esta ruta se cierra. Lo que sigue es *argumento físico*. Soltar «árbol o un lazo» es lo más concreto: a dos lazos hay ciclos con giros distintos, y un tamaño puede entrar aunque ningún plano quede quieto para todos. Pero el número de familias tampoco cambia ahí; lo que podría atarse es la *energía* con el contenido, no las familias con D. Soltar «sin patas» da relaciones entre acoplos y materia, como la que probé, no una cuenta de dimensiones. Lo único que de verdad cambiaría el resultado es salir de la teoría de perturbaciones, donde la mano puede cambiar en transiciones, o exigir desde fuera una simetría que haga m = 0, o m = 1 sin ceros, en **todas** las clases a la vez. Esto último es una pregunta finita y sin D.
 
 ## Límites
 
@@ -135,7 +135,7 @@ La prueba usa cuatro cosas: un lazo, ninguna pata externa, un giro de una red, y
 | R9002 | numerical | *M1 (324 pairs) and the SU(3)^7 model (36 pairs): the 52 and 4 pairs with a fixed right direction have zero net matter at every charge, all the others have net matter* |
 | R9003 | numerical | *M1 is a nine-letter lattice string divided by an exchange whose signs, read from 168 fields and 16 roots, form one homomorphism; 2 of the 48 plane-opening triangles survive* |
 | R9004 | numerical | *The two surviving rays of M1 open two dimensions with the exchange intact; the parent goes to D = 6 (H - V = 244), 8 and 10 (480 roots)* |
-| R9005 | numerical | *In the SU(3)^7 model the exchange ties two planes: 36 pairs of commuting rays with equal sizes* |
+| R9005 | numerical | *In the SU(3)^7 model the exchange ties two planes: 72 pairs of commuting rays with equal sizes* |
 | R9006 | symbolic | *A right plane turned by order 3 or 6 with m left planes of the same angle opens with the twist imposed iff m >= 2, or m = 1 and the ratio of norms is a^2 - ab + b^2; an exchange of two A2 blocks gives 2, which is not* |
 | R9007 | numerical | *M1 at its D = 6 end and the SU(3)^7 model have classes with a flat direction that never opens a plane while the exchange is imposed (ratios 1/2 times norms)* |
 | R9008 | symbolic | *An exchange with right half turns of j planes squares to (-1)^(jF): without left compensation it needs two internal planes, D <= 6* |
@@ -163,6 +163,6 @@ R9011 a R9019 quedan sin usar.
 | `origin12_pairs.py`, `origin12_pairs_m1.py` | tablas de parejas (35 s y 3 min) |
 | `origin12_anomaly.py` | la relación de la sección 5 |
 
-La comparación de los 54 signos de SU(3)⁷ con su espectro la hice contra `/tmp/a2-11-build/second_Z6I-swap_0.pkl`, que regenera `a2_11_second.py run Z6I-swap 0`; el programa de comparación no está en el repositorio, los signos entran en `origin12_norm.py`.
+`origin12_su37_signs.py` compara los 54 signos de SU(3)⁷ con su espectro. Necesita `/tmp/a2-11-build/second_Z6I-swap_0.pkl`, que regenera `a2_11_second.py run Z6I-swap 0`.
 
 **Líneas para el mapa.** «El intercambio une familias y tamaños a un lazo» — **descartado**, con demostración. «Intercambio con el plano del espacio-tiempo como simetría» — **descartado**. M1 y SU(3)⁷ «cerrados por el intercambio» — **descartado**: tienen caminos que abren dimensiones; los modelos siguen **abiertos** como estaban. «Nivel 2 impide abrir un plano de 120°» — **vivo**, clase a clase.

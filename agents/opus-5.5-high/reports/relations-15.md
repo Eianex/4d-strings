@@ -1,6 +1,6 @@
 # relations-15: borrador. Declaración previa
 
-`opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026 (hora de Madrid). IDs R9860 a R9879. Escrita antes de calcular ninguna dimensión, tamaño o cota. Solo se ha leído de datos anteriores: 13 cuerdas con 42 hipercargas pueden juntar las fuerzas a un lazo (R9551), y siete de ellas tienen D = 0 con los campos neutros permitidos.
+`opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026 (hora de Madrid). IDs R9860 a R9879. Escrita antes de calcular ninguna dimensión, tamaño o cota. Solo se ha leído de datos anteriores: 13 cuerdas con 42 hipercargas pueden juntar las fuerzas a un lazo (R9551), y siete de ellas tienen D = 0 con los campos neutros permitidos.
 
 ## Declarado 1. Qué se cuenta
 
@@ -24,3 +24,14 @@ Si en una cuerda todos los vevs que dan masa a los tripletes d, ~d con un térmi
 - **protón:** masa eficaz del triplete mayor que 7,6·10¹⁶ GeV, la cota del SU(5) mínimo con supercompañeras cerca del TeV (hep-ph/0108104). Solo orientativa: los acoplos de aquí no son los de SU(5).
 
 Contraejemplo que tumba la cota: una dirección D = 0 a lo largo de la cual esos vevs crecen sin límite. Se busca con un programa lineal exacto en cada campo.
+
+## Segunda declaración, escrita después de ver una cota inesperada y antes de usarla
+
+Lo que ya se ha visto: el programa lineal dice que en la cuerda c 28 el único campo que da masa a tripletes d con un término cúbico tiene |v|² ≥ 0,0760/α' en **todo** el conjunto D = 0. Yo esperaba que no hubiera cota para ningún campo concreto. No he mirado todavía si pasa lo mismo con las parejas que las fuerzas necesitan ligeras.
+
+**Prueba C (una sola vez, las ocho cuerdas con D = 0).** Para cada campo neutro, el menor |v|² posible con D = 0. Si es mayor que cero y ese campo da masa a una pareja extra con un término cúbico, al menos dos parejas de ese tipo pesan M ≥ g|v|min, porque el bloque ε tiene dos valores iguales y añadir filas y columnas no los baja. Repito la cuenta a un lazo de R9551 (margen 0,3, supercompañeras en M_Z, 1/α de 40 a 1) poniendo esas parejas en M_s. Como M_s = 5,27·10¹⁷ g GeV y g|v|min puede ser algo menor, uso el umbral ln(M_s/M) que permita la cota, no cero.
+
+- Una cuerda queda **excluida** si no hay solución para ningún 1/α de la lista.
+- Se compara además el mayor 1/α posible con y sin la cota.
+- Espero que ninguna quede excluida: las parejas d no entran en la combinación decisiva. Lo que puede excluir es que las obligadas a pesar sean las que ayudan, sobre todo (1,2) sin hipercarga.
+- Contraejemplo que tumbaría la cota: un punto con D = 0 y ese campo apagado.

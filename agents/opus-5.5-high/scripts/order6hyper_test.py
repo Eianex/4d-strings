@@ -14,6 +14,7 @@ import order6_close as K
 import order6_residual as R
 import order6hyper_forces as force
 import order6hyper_judge as judge
+import order6hyper_relation as rel
 import order6hyper_split as split
 import order6hyper_statement as st
 from order6_z33_top import spec
@@ -68,3 +69,16 @@ def test_forces():
 def test_split_points():
     """Colour and weak in different E8: a quark doublet at a Z3 point needs SU(9) on one side and E6 x SU(3) on the other."""
     assert {tuple(x[:2]) for x in split.points() if x[2]} == {("E6 SU3", "SU9"), ("SU9", "E6 SU3")}
+
+
+def test_relation_between_higgs_angle_and_forces():
+    """(1 - 2 s) mu = t, and the hand-made bound on the light Q pairs agrees with the linear programme."""
+    for L in (2, 4, 6, 8):
+        s = rel.angle(L)
+        assert (1 - 2 * s) * Fr(3) / (2 * s) == 3 * L - 5 and 1 / s - 1 == st.k_y(L)
+    top = rel.largest_x(4, 1, 3e3)[0]
+    free = {"Q": 1, **dict.fromkeys("udLe")}
+    assert 3 < top < 3.1
+    assert force.miss(Fr(17, 3), free, 3e3, xs=(top - 0.02,))[0] < 1e-6 < force.miss(Fr(17, 3), free, 3e3, xs=(top + 0.05,))[0]
+    need = rel.rhs(4, 2.0, 3e3)[0] / 4
+    assert force.fewest(Fr(17, 3), {"Q": None, **dict.fromkeys("udLe")}, 3e3, xs=(2.0,))[2]["Q"] > need - 1e-6

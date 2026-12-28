@@ -36440,3 +36440,51 @@ date = "2026-12-28"
 depends_on = ["R2421", "R2424"]
 assumptions = ["Kernel ede8990b, central vertical image only, large absolute imaginary insertion bounded by half height. No numerical constant or global integral bound."]
 evidence = ["notes/astra-cusp-projector.md", "agents/astra/scripts/cusp_projector.py", "tests/test_astra_cusp_projector.py::test_moving_strip", "tests/test_astra_cusp_projector.py::test_horizontal_character"]
+
+[[result]]
+id = "R2427"
+title = "Index-ten Jacobi identity removes the quadratic moment denominator of the order-three twisted two-insertion kernel"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421"]
+assumptions = ["Kernel ede8990b. Theta conventions and valence bound in section 1. Independent review pending."]
+evidence = ["notes/astra-double-cusp.md", "agents/astra/scripts/cusp_kernel.py", "tests/test_astra_double_cusp.py::test_jacobi_certificate", "tests/test_astra_double_cusp.py::test_moment_certificates"]
+
+[[result]]
+id = "R2428"
+title = "The two moving corners of the projected D8 curvature have at most logarithmic growth in the first chart and bounded growth in the second"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2425", "R2427"]
+assumptions = ["Exact untruncated projected kernel, regular modular charts, small bidiscs. Conditional analytic derivation, no effective bound."]
+evidence = ["notes/astra-double-cusp.md", "tests/test_astra_double_cusp.py::test_corner_orders"]
+
+[[result]]
+id = "R2429"
+title = "Projected derivative integral has a two-power cusp expansion conditional on modular covariance and uniform collision estimates"
+owner = "astra"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2426", "R2428"]
+assumptions = ["Proposed uniformity argument in section 3 pending independent review. No exchange of boost derivative with untruncated integration, no effective remainder."]
+evidence = ["notes/astra-double-cusp.md", "agents/astra/scripts/double_cusp.py"]
+
+[[result]]
+id = "R2430"
+title = "Candidate leading coefficient of the projected D8 cusp average is -512/3 with a vanishing mixed elliptic jet"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2429"]
+assumptions = ["Conditional on the proposed asymptotic decomposition, modular covariance, normalization FAC/3 and full angular averages. Not the value or sign of the full mass correction."]
+evidence = ["notes/astra-double-cusp.md", "tests/test_astra_double_cusp.py::test_elliptic_jet", "tests/test_astra_double_cusp.py::test_corner_head", "tests/test_astra_double_cusp.py::test_leading_terms"]

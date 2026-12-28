@@ -4,6 +4,79 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (novena entrada) · Frente B: ocho dimensiones sí caen, y tres quarks iguales no caben con un Higgs protegido y las masas medidas
+
+**La idea.** Dos preguntas. ¿Por qué cuatro dimensiones y no ocho? ¿Y vienen las tres familias de los tres planos internos? **A la primera: en ocho dimensiones cada tipo de cuerda que hemos podido completar falla, y en cuatro hay dos cuerdas que aguantan. Es más prueba que antes, y sigue siendo una selección con condiciones, no una ley. A la segunda: con seis hipótesis juntas, no; está demostrado cuáles son.** **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Todo es de un autor. Astra ha comprobado un signo, con parte del mismo cálculo. El resto no tiene revisión externa.
+
+**Primero, tres correcciones nuestras.**
+
+| decíamos | es |
+|---|---|
+| los campos (9, 9) de ocho dimensiones suben con +84,0 (R9244) | **+78,6** (R9264): el programa trataba mal la cola de una integral |
+| «ocho dimensiones no caen» (R9244, R9248, séptima entrada) | **sí caen** al alejarse del punto conocido: junto a SU(3)⁹ bajan 243 campos (R9265) |
+| la energía es constante a lo largo de todo campo neutro (informe origin-19) | solo de los **no girados** (R9260, R9393): esos 243 también son neutros y sí la notan |
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| ocho dimensiones | cuerda heterótica débil, un lazo, sin taquión, materia distinta de antimateria, dilatón aparte | ninguna cuerda conocida lo sujeta todo | un giro de 1/4 o 1/6 que no venga de girar un toro, u otro orden par: **sin construir ni excluir** |
+| cuatro dimensiones | lo mismo | la 1005 y la 1114 lo sujetan todo menos el dilatón | una masa² negativa: recalculadas con otro programa, siguen positivas |
+| quarks como copias de los planos | seis hipótesis (abajo) | no caben a la vez | un modelo con las seis: demostrado que no lo hay |
+| dos copias y una suelta | cargas enteras | encaja con los datos, y nada obliga a que sean tres | una anomalía que cuente familias: demostrado que cada familia se cancela sola |
+
+**1. Ocho dimensiones, caso por caso (R9260 a R9273, R9380 a R9395).**
+
+| giro en ocho dimensiones | qué pasa | confianza |
+|---|---|---|
+| 1/3 | en una zona es plana; en otra caen 243 campos | *signo calculado; Astra obtiene el mismo (R2421, R2422)* |
+| impar mayor que 3 | siempre hay taquión | *recuento exacto; el orden 15, con un programa numérico* |
+| 1/2 | la suma de las 32 masas² sale negativa, así que algo cae | *numérico: el valor más alto hallado ronda −860; no es una cota* |
+| 1/4 y 1/6 girando un toro | siempre hay taquión | *lista completa, 10 862 casos* |
+| 1/4, 1/6 y otros pares sin toro; medias vueltas compensadas por la izquierda, órdenes 8 a 24 | **no se sabe** | *abierto* |
+
+- **El caso que casi lo tumba.** Hay cuerdas de media vuelta sin taquión y que distinguen materia de antimateria. En una de ellas la corrección cuántica fija el tamaño y la forma del plano. Pero lo hace justo donde otros campos pierden su masa y empujan hacia abajo, y además caen otras 21 direcciones.
+- **Que cayera en ese sitio es casualidad; que caiga, parece que no.** Todas esas cuerdas forman un solo espacio (*demostrado*), y en todo punto mirado la suma es negativa (*74 recorridos*).
+- **Al integrar vimos** que la primera cuerda de media vuelta está ya en ese valor máximo, y que el error allí es de 20 a 40 sobre unos 860, mayor de lo escrito. No cambia el signo.
+- **Cuánto cae el orden 3 no está fijado.** Registramos el signo. El coeficiente va de −120 a −140 según cómo se corte la integral, y la cola está abierta.
+
+**Por qué cuatro se libra.** La 1005 y la 1114 tienen campos que caerían, y su giro de un tercio los elimina. La media vuelta de ocho dimensiones no elimina ninguno. Pero son 2 de 15, y no son el Modelo Estándar.
+
+**Seis dimensiones** quedan fuera porque allí materia y antimateria no se pueden distinguir, no porque caigan. Si sabrían sujetarse, no lo hemos estudiado.
+
+**2. Las familias como copias de los planos (R9300 a R9308, R9360 a R9374, R9400 a R9411).**
+
+La idea era bonita: tres planos internos, tres quarks. Es una sola historia en cuatro pasos.
+
+- **El Higgs protegido borra la mezcla.** La simetría que lo mantiene ligero trata distinto a un plano, y los tres quarks *son* los planos. Una familia queda sin mezclarse. Se mide 0,22. *Demostrado.*
+- **Lo que no puede ir junto (R9374, *demostrado, sin revisar*):**
+
+| | hipótesis | si se quita |
+|---|---|---|
+| 1 | cuerda E₈ × E₈, giro de orden 3 igual por los dos lados, supersimetría, nivel 1 | una cuerda distinta a izquierda y derecha: **abierto** |
+| 2 | los tres quarks dobles son los tres planos | dos copias y uno suelto |
+| 3 | todas las masas y mezclas son distintas de cero | contradice lo medido |
+| 4 | una simetría exacta, de orden hecho de 2 y 3, protege al Higgs | Higgs ajustado a mano |
+| 5 | un solo par de Higgs | dos pares: abierto en papel, sin ejemplo, y pide otra simetría para el protón |
+| 6 | ninguna partícula aislada de carga fraccionaria | abierto en papel, sin ejemplo |
+
+- **Dos copias y una suelta encaja con las masas y pierde el «por qué tres».** Una familia completa cancela sus anomalías sola, así que la cuenta sale igual con dos, tres o cinco. *Demostrado.*
+- **La salida con tres:** la simetría debe girar media vuelta los tres planos **solo por la derecha** (R9405). Es la primera condición que *obliga* a una cuerda asimétrica, con sus hipótesis delante. Hay un ejemplo parcial con tres quarks exactos, todos de los planos. **No es un modelo:** solo tiene color, dentro de un grupo mayor.
+
+**Copias en tres puntos de un plano.** Con ellas sí conviven tres familias y un Higgs protegido, y ya teníamos cuerdas así. Elegimos una antes de mirar: el charm sale tan pesado como el top, cuando se mide 0,0036 de su masa. En la segunda, el top sale demasiado ligero. No hemos mirado las demás.
+
+**3. Elegidos contra reproducidos.**
+
+| | elegidos | reproducidos sin haberlos usado |
+|---|---|---|
+| cuatro contra ocho | un lazo, dilatón aparte, tipo de cuerda | ninguna medida: compara mundos |
+| copias de los planos | tres copias, cuatro dimensiones, un par de Higgs | ninguno; la mezcla V_us falla |
+| cuerdas 407·707 y 1471·1204 | qué campos se encienden, un solo tamaño | las vías del protón quedan cerradas; las masas fallan |
+
+**Cómo se sigue.** Buscar el giro de 1/4 o 1/6 sin toro en ocho dimensiones: es el que puede tumbar la selección. Entender por qué en el ejemplo asimétrico el color queda siempre dentro de un grupo mayor. En marcha, sin conclusiones aquí: `origin-21`, `relations-9` y `nosusy-confine`.
+
+*Registro: 66 resultados nuestros y tres de Astra (R2420 a R2422). R9244 queda sustituido por R9264; R9248 lleva la corrección y R9395 lo amplía; R9273 queda sustituido por R9395. Notas en otros quince. Detalle técnico: secciones 342 a 344 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (octava entrada) · Frente B: la predicción de la fuerza fuerte falla, y sin supersimetría el Modelo Estándar cabe pero no funciona
 
 **La idea.** Había un modelo, el contenido 56, donde el equilibrio podía fijar por sí solo la intensidad de la fuerza fuerte, α₃. Habría sido una predicción de verdad. **Escribimos antes tres condiciones para creernos el número, y no cumple ninguna. Además, ese modelo no tiene la materia del Modelo Estándar: nos equivocamos al decir que sí.** Queda una lección con más alcance que el modelo: en lo visto, el equilibrio que fija el número no deja calcularlo, y el que deja calcularlo no lo fija. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -87,6 +160,8 @@ La parte plana de ocho dimensiones tiene dos demostraciones, una nuestra y otra 
 | protón y familias | una pareja d ligera, Higgs protegido, una clase por tipo de materia | el protón queda protegido siempre si y solo si 3 divide a las familias | demostrado; y el 3 es el orden de la simetría: con orden 9 valen otros números |
 | el número J | Higgs protegido por orden 3, grupo oculto roto, materia ligera mínima | queda suelto al menos un campo neutro, o no hay equilibrio general | 3445 de 3445 casos la cumplen; **con parte del grupo oculto entero, 12 de 5201 no cuadran** |
 | quarks como copias de los planos | una Q por plano, orden 3 igual por los dos lados | existe como espectro, y las fuerzas no se juntan | un modelo que pase: 0 de 950 |
+
+> **Corregido (novena entrada).** Ocho dimensiones **sí caen** al alejarse de los dos puntos conocidos: junto a SU(3)⁹ hay 243 campos que bajan. Y los (9, 9) valen +78,6, no +84. Lo demás de este punto se mantiene.
 
 **1. Cuatro y ocho dimensiones ante un lazo (R9240 a R9250; R2415 a R2417 de Astra).**
 

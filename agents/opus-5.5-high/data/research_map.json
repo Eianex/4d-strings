@@ -2,11 +2,11 @@
  "date": "2026-12-28",
  "counts": {
   "vivo": 15,
-  "en reserva": 113,
+  "en reserva": 112,
   "resultado": 90,
-  "descartado": 181,
-  "apartado": 402,
-  "abierto": 175,
+  "descartado": 188,
+  "apartado": 406,
+  "abierto": 178,
   "candidato": 7,
   "fuera de alcance": 19
  },
@@ -809,7 +809,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Y si solo los dobletes de quarks son copias de los planos?",
-   "cases": "374 clases; 11 con cargas enteras y top directo",
+   "cases": "374 clases; 31 cuerdas guardadas; seis hipótesis incompatibles",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-15.md",
@@ -818,10 +818,139 @@
     "R9173",
     "R9174",
     "agents/opus-5.5-high/reports/origin-16.md",
-    "R9180-R9189"
+    "R9180-R9189",
+    "agents/opus-5.5-high/reports/planes-charm.md",
+    "R9300-R9308",
+    "agents/opus-5.5-high/reports/planes-fraction.md",
+    "R9360-R9374",
+    "agents/opus-5.5-high/reports/copies-masses.md",
+    "R9405"
    ],
-   "reason": "Abierto con reservas: existe como lista de partículas, pero ningún modelo da a la vez las fuerzas, el charm y cargas enteras.",
-   "text": "Los quarks up ligeros vienen de puntos fijos. El precio son tres parejas de más de quarks up. Con cargas enteras las tres fuerzas no se juntan, y la razón cabe en una línea: solo las parejas de quarks dobles empujan en el sentido que falta, y aquí no hay. Que haya tres copias está impuesto. Solo se ha mirado el giro de orden 3 igual por los dos lados."
+   "reason": "Abierto solo si se suelta alguna hipótesis: con un Higgs protegido, cargas enteras y la misma cuerda a izquierda y derecha es imposible.",
+   "text": "La simetría que protege al Higgs separa un plano, y como los quarks son los planos, separa también una familia: no se mezcla, y se mide 0,22. Las fichas de abajo dicen qué se abre al soltar cada hipótesis. Que haya tres copias está impuesto."
+  },
+  {
+   "id": "q6hip",
+   "parent": "copiasq",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Con un solo Higgs protegido y cargas enteras o confinadas",
+   "cases": "teorema con seis hipótesis",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/planes-charm.md",
+    "R9300-R9303",
+    "R9308",
+    "agents/opus-5.5-high/reports/planes-fraction.md",
+    "R9360",
+    "R9363",
+    "R9365",
+    "R9374"
+   ],
+   "reason": "Descartada por un teorema: las seis condiciones no pueden cumplirse a la vez. Un autor, sin revisar.",
+   "text": "Son: la cuerda E₈ × E₈ con el mismo giro de orden 3 a los dos lados, tres quarks copias de los planos, todas las masas y mezclas distintas de cero, una simetría exacta que protege al Higgs, un solo par de Higgs y ninguna partícula aislada de carga fraccionaria."
+  },
+  {
+   "id": "q3linea",
+   "parent": "copiasq",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "La misma idea con una tercera línea y el Higgs ajustado a mano",
+   "cases": "22 extensiones, un solo contenido",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/planes-charm.md",
+    "R9307"
+   ],
+   "reason": "Apartada: el charm y la mezcla caben, pero el Higgs hay que ajustarlo y las tres fuerzas no se juntan.",
+   "text": "La mezcla queda permitida, no predicha. No se ha calculado ningún coeficiente."
+  },
+  {
+   "id": "qfrac",
+   "parent": "copiasq",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Con tres líneas y partículas de carga fraccionaria",
+   "cases": "1110 de 1232 casos sin decidir",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/planes-fraction.md",
+    "R9361",
+    "R9362",
+    "R9364",
+    "R9372",
+    "R9373"
+   ],
+   "reason": "Abierta en papel, sin ningún ejemplo. Pide una partícula estable de carga fraccionaria que nadie ha visto.",
+   "text": "La única protección posible más sencilla cierra una vía de desintegración del protón y deja abiertas otras."
+  },
+  {
+   "id": "q2higgs",
+   "parent": "copiasq",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Con dos pares de Higgs y un plano aparte",
+   "cases": "45 repartos de cargas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/planes-fraction.md",
+    "R9366-R9370"
+   ],
+   "reason": "Abierta en papel, sin ningún ejemplo: la mezcla de quarks cabe, pero el protón necesita otra simetría.",
+   "text": "En las 31 cuerdas guardadas no aparece este reparto. Dos Higgs suelen cambiar el tipo de quark sin cambiar la carga, y eso está muy limitado."
+  },
+  {
+   "id": "q225",
+   "parent": "q2higgs",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "La extensión de la clase 225 con dos pares de Higgs",
+   "cases": "cuatro dibujos de ceros, ajuste con todo libre",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/planes-fraction.md",
+    "R9370",
+    "R9371"
+   ],
+   "reason": "Descartada: sus ceros no permiten las masas y mezclas medidas de los quarks.",
+   "text": "Las cargas se equilibran, pero las tres familias quedan en tres clases distintas."
+  },
+  {
+   "id": "qasim",
+   "parent": "copiasq",
+   "type": "construction",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Con una cuerda distinta a izquierda y derecha",
+   "cases": "un ejemplo parcial; 212 casos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/copies-masses.md",
+    "R9404-R9406"
+   ],
+   "reason": "Abierta: es lo que las hipótesis obligan a usar si las tres copias son los planos. El ejemplo solo tiene color.",
+   "text": "Tiene tres quarks dobles exactos, todos de los planos. El color queda dentro de un grupo mayor en los 212 casos, y no se sabe por qué. Faltan hipercarga, leptones y masas."
+  },
+  {
+   "id": "q2mas1",
+   "parent": "copiasq",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Dos copias más una como razón del número tres",
+   "cases": "de una a siete familias",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/copies-masses.md",
+    "R9407"
+   ],
+   "reason": "Descartada como explicación: encaja con las masas, pero vale igual con dos, tres o cinco familias.",
+   "text": "Una familia completa cancela sus anomalías sola, así que nada obliga a añadir la tercera."
   },
   {
    "id": "d8media",
@@ -855,7 +984,7 @@
     "R9043"
    ],
    "reason": "Abierto: todas las encontradas tienen taquiones, pero la búsqueda es corta y no prueba que no haya ninguna limpia.",
-   "text": "Solo un caso de orden 8 está listado entero, y no deja ninguna. En SU(9)² × U(1)² hay candidatas que pasan la primera criba."
+   "text": "Solo un caso de orden 8 está listado entero, y no deja ninguna. Es otro caso que la media vuelta sin compensar, ya descartada. En SU(9)² × U(1)² hay candidatas que pasan la primera criba."
   },
   {
    "id": "d4gasto",
@@ -1150,6 +1279,39 @@
    "text": "Tres familias exactas, un par de Higgs, top permitido, cargas en equilibrio, y el Higgs y las vías principales del protón prohibidos en la energía. Con una sola pareja Q la cuerda necesita 1/α de 3,1 o menos. En 11 de las 15 esa pareja puede ganar masa con un solo campo encendido, lo contrario de lo que hace falta. Corregido el 28 de diciembre: antes hablábamos de nueve modelos porque la búsqueda estaba cortada; son al menos 36 espectros, estos y los de la ficha vecina, y quedan 73 elecciones sin decidir. El equilibrio completo solo está contado."
   },
   {
+   "id": "o6407",
+   "parent": "orden6",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda 407·707: familias en los tres puntos de un plano",
+   "cases": "masas con 2 campos; diferencia entre copias con 9",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/copies-masses.md",
+    "R9408",
+    "R9410"
+   ],
+   "reason": "Apartada: el charm sale tan pesado como el top, y el strange como el bottom.",
+   "text": "Elegida antes de mirar. Sus dos Higgs ligeros están fuera del plano de las familias, y entonces las tres copias pesan igual. Las vías del protón miradas quedan cerradas. No se ha resuelto el equilibrio."
+  },
+  {
+   "id": "o61471",
+   "parent": "orden6",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda 1471·1204",
+   "cases": "el top necesita 14 campos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/copies-masses.md",
+    "R9411"
+   ],
+   "reason": "Apartada: rompe la igualdad entre copias, pero el top sale demasiado ligero.",
+   "text": "Las demás cuerdas de la lista no se han mirado por este lado."
+  },
+  {
    "id": "o6sinq",
    "parent": "orden6",
    "type": "class",
@@ -1261,53 +1423,136 @@
    "state": "candidato",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Que un lazo lo fije todo menos la intensidad de la cuerda",
-   "cases": "en ocho dimensiones, 18 direcciones sin sujetar; en cuatro, ninguna en 2 de 15 cuerdas",
+   "cases": "en ocho dimensiones, ninguna cuerda conocida; en cuatro, 2 de 15",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-18.md",
     "R9242",
     "R9247",
     "R9248",
+    "agents/opus-5.5-high/reports/origin-19.md",
+    "R9260",
+    "R9272",
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9391-R9395",
     "notes/astra-flat-trace.md",
-    "R2415"
+    "R2415",
+    "R2420"
    ],
-   "reason": "Candidato, con condiciones: con giros de orden 3 y la primera corrección cuántica, esto separa cuatro dimensiones de ocho; no es una ley, y las dos cuerdas de cuatro no son el Modelo Estándar.",
-   "text": "Un campo solo gana masa si alguna parte de la cuerda sin supersimetría deja quieto su plano. En cuatro dimensiones eso se consigue sin taquión; en ocho, con este giro, no. Queda fuera el dilatón, que mide la intensidad de la cuerda y se mueve en las dos. En cuatro lo normal es que algo caiga: 13 de 15. La mitad de cuatro dimensiones se está revisando. Lo tumbaría una cuerda de ocho con otro giro que lo fije todo, o que lo hagan dos lazos."
+   "reason": "Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen dos cuerdas; no es una ley, y esas dos no son el Modelo Estándar.",
+   "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. Lo tumbaría una sola cuerda de ocho que apruebe: faltan los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos."
   },
   {
    "id": "d8tres",
    "parent": "d4fija",
    "type": "class",
-   "state": "en reserva",
+   "state": "descartado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Ocho dimensiones con un tercio de vuelta",
-   "cases": "SU(3)⁹ y SU(9)² × U(1)²: dos puntos de un mismo espacio de 9 dimensiones complejas",
+   "cases": "SU(3)⁹ y SU(9)² × U(1)²: dos puntos de un mismo espacio; 243 campos que caen",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-18.md",
     "R9240-R9246",
+    "agents/opus-5.5-high/reports/origin-19.md",
+    "R9263-R9266",
+    "R9271",
     "notes/astra-flat-trace.md",
-    "R2415-R2419"
+    "R2415-R2419",
+    "notes/astra-twisted-curvature.md",
+    "R2421",
+    "R2422"
    ],
-   "reason": "En reserva: a primer orden cuántico no cae, pero nada la sujeta y está unida a la cuerda E₈ × E₈ de diez dimensiones.",
-   "text": "La energía es la misma en todo ese espacio: demostrado por nosotros y, con otra cuenta, por Astra, a intensidad fija y solo dentro de la familia. Punto abierto: la masa de los campos (9, 9), positiva en SU(9)² × U(1)², no se conoce en el resto; si en algún sitio fuera negativa, estas cuerdas caerían. Astra ha demostrado además que esa energía es positiva a un lazo, sin decir nada de cuatro dimensiones. El siguiente efecto empuja a abrir dos dimensiones (estimación)."
+   "reason": "Descartado como mundo estable a primer orden cuántico: en una zona nada lo sujeta y en otra cae.",
+   "text": "La energía es la misma en todo ese espacio, demostrado por nosotros y por Astra. Corregido el 28 de diciembre: habíamos dicho que no caía, mirando solo dos puntos. Al alejarse, 243 campos bajan junto a SU(3)⁹. Astra obtiene el mismo signo con parte de nuestro cálculo; la cifra exacta de la caída sigue abierta. No se sabe dónde acaba."
   },
   {
    "id": "d8nueve",
    "parent": "d4fija",
    "type": "class",
-   "state": "abierto",
-   "certainty": "calculado con código",
-   "name": "Ocho dimensiones con un noveno o un sexto de vuelta",
-   "cases": "un noveno: 1926 desplazamientos, todos con taquión; un sexto, sin mirar",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Ocho dimensiones con giros impares mayores que un tercio",
+   "cases": "todos los órdenes impares, con cualquier toro de partida",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-18.md",
     "R9249",
-    "R9250"
+    "R9250",
+    "agents/opus-5.5-high/reports/origin-19.md",
+    "R9262"
    ],
-   "reason": "Abierto: una cuerda de estas sin taquión y con todo fijado tumbaría la diferencia entre cuatro y ocho dimensiones.",
-   "text": "Con un noveno de vuelta el plano puede no tener tamaño que mover, así que es un hueco de verdad. Solo está completo un caso pequeño. Con un sexto o un cuarto la energía sí ve el tamaño, y el argumento del tercio de vuelta no vale."
+   "reason": "Descartada: siempre hay un taquión.",
+   "text": "Se demuestra contando energías mínimas con fracciones exactas, sin listas. El orden 15 es la excepción: lo cierra un programa numérico. Vale si el lado izquierdo viene de E₈ × E₈ o SO(32) en un toro."
+  },
+  {
+   "id": "d8mitad",
+   "parent": "d4fija",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Ocho dimensiones con media vuelta",
+   "cases": "un solo espacio de 32 direcciones; 74 recorridos",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-19.md",
+    "R9267-R9270",
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9380-R9387",
+    "R9394"
+   ],
+   "reason": "Descartada como mundo estable: la suma de las 32 masas al cuadrado sale siempre negativa, así que algo cae.",
+   "text": "Que todas estas cuerdas formen un solo espacio está demostrado. El signo es numérico: el valor más alto hallado ronda −860, lejos de cero, pero no es una cota. Dos cuerdas, A y B, parecían cerca de aprobar; en B la corrección cuántica fija el tamaño del plano, justo donde otros campos empujan hacia abajo. No incluye las medias vueltas compensadas por el lado izquierdo."
+  },
+  {
+   "id": "d8toro46",
+   "parent": "d4fija",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones con un cuarto o un sexto de vuelta de un toro",
+   "cases": "10 862 desplazamientos, lista completa",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9388",
+    "R9389"
+   ],
+   "reason": "Descartada: siempre hay un taquión, con cualquier tamaño del toro.",
+   "text": "Dos casos lo evitaban en el punto fijo, y al mover el toro aparece. Las cuerdas de partida son E₈ × E₈ y SO(32)."
+  },
+  {
+   "id": "d8pares",
+   "parent": "d4fija",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones con giros pares que no vienen de un toro",
+   "cases": "hay sitio solo para 1, 2, 4 u 8 vectores especiales; el caso 0, sin hacer",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9390",
+    "R9395"
+   ],
+   "reason": "Abierta: es lo que puede tumbar la selección de cuatro dimensiones.",
+   "text": "Una sola cuerda de aquí sin taquión, con materia distinta de antimateria y con todo sujeto bastaría. No se ha construido ni excluido ninguna."
+  },
+  {
+   "id": "d6fija",
+   "parent": "d4fija",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Podría una cuerda de seis dimensiones sujetarse del todo?",
+   "cases": "un punto simétrico mirado",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9392"
+   ],
+   "reason": "Abierta: seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, no porque caigan.",
+   "text": "En el punto mirado unos campos suben y otros bajan; faltaría ver si un giro quita los que bajan."
   },
   {
    "id": "d4vueltas",
@@ -1372,26 +1617,31 @@
    "sources": [
     "agents/opus-5.5-high/reports/origin-16.md",
     "R9182",
-    "R9183"
+    "R9183",
+    "agents/opus-5.5-high/reports/planes-charm.md",
+    "R9308"
    ],
    "reason": "Descartada: los quarks up salen siempre de los mismos planos, y las masas vuelven a ser 0, m, m.",
-   "text": "Giro de orden 3 igual por los dos lados, dos ajustes como mucho. Es una lista completa, sin una prueba a mano."
+   "text": "Giro de orden 3 igual por los dos lados, dos ajustes como mucho. Lista completa y, desde el 28 de diciembre, también una prueba corta."
   },
   {
    "id": "q213",
    "parent": "copiasq",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Clase 213",
-   "cases": "top directo; Higgs ligero hasta siete campos; charm sin masa",
+   "cases": "top directo; Higgs ligero solo hasta ocho campos; charm con nueve",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-16.md",
-    "R9184-R9188"
+    "R9184-R9188",
+    "agents/opus-5.5-high/reports/planes-charm.md",
+    "R9305",
+    "R9306"
    ],
-   "reason": "Abierta con reservas: es la más limpia de once, pero ese Higgs no da masa al charm y las tres fuerzas no se juntan.",
-   "text": "Hipercarga 17/3. De cuatro cantidades reservadas antes de mirar, solo el cociente entre bottom y top sale en orden de magnitud. El charm pide ajustar el Higgs a mano, y la mezcla entre la segunda y la tercera familia es un número que se elige. No se ha resuelto ningún equilibrio."
+   "reason": "Apartada: su Higgs no está protegido, solo retrasado, y con él se retrasan el charm y la mezcla. Las tres fuerzas no se juntan.",
+   "text": "Era la más limpia de once. Hipercarga 17/3. De cuatro cantidades reservadas antes de mirar, solo el cociente entre bottom y top sale en orden de magnitud. No se ha resuelto ningún equilibrio."
   },
   {
    "id": "q216",
@@ -1407,7 +1657,7 @@
     "R9189"
    ],
    "reason": "Abiertas con reservas: las fuerzas pueden cuadrar, pero con partículas de carga fraccionaria y el charm retrasado.",
-   "text": "Hacen falta parejas entre medio millón y diez mil millones de veces más ligeras que la escala de la cuerda. Las listas con cargas fraccionarias no están completas."
+   "text": "Hacen falta parejas entre medio millón y diez mil millones de veces más ligeras que la escala de la cuerda. Las listas con cargas fraccionarias no están completas. Con 22/7 un Higgs protegido no está prohibido, pero haría falta una tercera línea."
   },
   {
    "id": "hetero",
@@ -3574,16 +3824,18 @@
    "state": "vivo",
    "certainty": "calculado con código",
    "name": "Cuerdas 1005 y 1114",
-   "cases": "escalares a +40,6 y +62,4; energía −0,003 y −0,012",
+   "cases": "escalares a +41,9 y +62,5, con dos programas; energía −0,003 y −0,012",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-z3.md",
     "R9082",
     "agents/opus-5.5-high/reports/origin-18.md",
-    "R9247"
+    "R9247",
+    "agents/opus-5.5-high/reports/origin-20.md",
+    "R9391"
    ],
    "reason": "Vivas como laboratorio: a un lazo todos los escalares suben. No tienen las familias del Modelo Estándar y el dilatón sigue suelto.",
-   "text": "Distinguen materia de antimateria y no tienen ningún campo sin carga. Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. Falta ver dos lazos."
+   "text": "Distinguen materia de antimateria y no tienen ningún campo sin carga. Son la prueba de que sin supersimetría las correcciones cuánticas no obligan a caer. Nada se elige a mano salvo el giro, la ruptura y el punto del toro. El giro quita los campos que caerían. Falta ver dos lazos."
   },
   {
    "id": "m1159",
@@ -20095,7 +20347,7 @@
    "label": "uno de sus dos puntos"
   },
   {
-   "a": "d8nueve",
+   "a": "d8pares",
    "b": "d8noventa",
    "label": "los otros giros que faltan"
   },
@@ -20148,6 +20400,36 @@
    "a": "orden9",
    "b": "xC14C91",
    "label": "cumple solo si sobran fuerzas"
+  },
+  {
+   "a": "d8mitad",
+   "b": "d8media",
+   "label": "allí la vuelta se compensa por la izquierda: es otro caso"
+  },
+  {
+   "a": "d8mitad",
+   "b": "g3lab",
+   "label": "la misma prueba: allí el giro sí quita los que caen"
+  },
+  {
+   "a": "qasim",
+   "b": "g3lab",
+   "label": "también gira solo un lado"
+  },
+  {
+   "a": "q2mas1",
+   "b": "nfamilias",
+   "label": "otra vía que no da tres"
+  },
+  {
+   "a": "q6hip",
+   "b": "wmenos",
+   "label": "usa su media vuelta de los tres planos"
+  },
+  {
+   "a": "o6407",
+   "b": "o6nueve",
+   "label": "de las cuerdas Z₃ × Z₃ que seguían vivas"
   }
  ]
 }

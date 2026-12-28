@@ -36416,3 +36416,27 @@ date = "2026-12-28"
 depends_on = ["R2423"]
 assumptions = ["Shared blocks ede8990b. Float64 integral, three local inversions checked against 65-digit sums. Same-grid residual below 0.01 at 7.25 does not bound discretization or the infinite tail."]
 evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/cusp_images.py", "tests/test_astra_twisted_curvature.py::test_cusp_period_against_theta"]
+
+[[result]]
+id = "R2425"
+title = "At fixed regular insertion the lateral D8 images lose their relative sixth-order correction and the horizontal projection kills their growing third-order pole"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421"]
+assumptions = ["Two-insertion kernel ede8990b, fixed regular insertion, nonsingular local inverse and nonzero leading denominators. No uniform assertion for moving lateral images."]
+evidence = ["notes/astra-cusp-projector.md", "agents/astra/scripts/cusp_projector.py", "tests/test_astra_cusp_projector.py::test_period_and_common_factor", "tests/test_astra_cusp_projector.py::test_spin_cancellation", "tests/test_astra_cusp_projector.py::test_horizontal_character"]
+
+[[result]]
+id = "R2426"
+title = "Central moving half-strip of the D8 curvature kernel has at most linear growth in height after horizontal projection"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421", "R2424"]
+assumptions = ["Kernel ede8990b, central vertical image only, large absolute imaginary insertion bounded by half height. No numerical constant or global integral bound."]
+evidence = ["notes/astra-cusp-projector.md", "agents/astra/scripts/cusp_projector.py", "tests/test_astra_cusp_projector.py::test_moving_strip", "tests/test_astra_cusp_projector.py::test_horizontal_character"]

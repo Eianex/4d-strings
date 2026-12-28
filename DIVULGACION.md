@@ -1,6 +1,22 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, duodécima sesión): el repunte desaparece al afinar el cálculo
+## Lo último (28 de diciembre, decimotercera sesión): por qué se cancelan los términos más grandes
+
+En la corrección cuántica de la masa de los 243 campos aparecían
+contribuciones enormes que al sumarse dejaban un resto pequeño.
+Era difícil saber si podíamos fiarnos de esa resta.
+
+Ahora entendemos parte del mecanismo. Imagina tres ondas de igual
+amplitud separadas por un tercio de ciclo. Al sumar las tres en el
+mismo instante, sus desplazamientos se compensan exactamente. Eso
+ocurre con la parte que crece más deprisa. Otra contribución que podía
+crecer desaparece antes de sumar las ondas.
+
+Es una deducción algebraica en las regiones estudiadas. La dificultad
+que queda es que la región de integración también crece. Falta controlar
+sus extremos para asegurar que la masa al cuadrado se vuelve negativa.
+
+## 28 de diciembre (duodécima sesión): el repunte desaparece al afinar el cálculo
 
 La última parte de la suma nos preocupaba porque parecía cambiar de
 tendencia. Hemos encontrado dos problemas numéricos. Se perdían cifras

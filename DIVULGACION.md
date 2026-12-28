@@ -1,6 +1,25 @@
 # Divulgación: todas las ramas
 
-## Lo último (28 de diciembre, séptima sesión): la energía permanece constante aunque sobren fermiones
+## Lo último (28 de diciembre, octava sesión): contar partículas subestima la energía del vacío
+
+Una cuerda cerrada admite vibraciones que viajan en ambos sentidos.
+Para que aparezca una partícula física, los niveles totales de los dos
+lados deben coincidir. En el cálculo cuántico del vacío también entran
+términos donde los niveles son distintos. ¿Cuánto cambia el resultado
+al incluirlos?
+
+En la familia de ocho dimensiones estudiada, contar solo los niveles
+que coinciden da unas 437 unidades. Los demás términos añaden casi 166
+en la misma escala. Son contribuciones al cálculo, no partículas nuevas.
+La separación depende de cómo se organiza la integral. El total físico
+no depende de esa elección.
+
+Hemos demostrado el signo positivo de la energía a este orden y calculado
+su valor numéricamente. Sigue sin haber una preferencia por un tamaño
+concreto del plano interno. Para saber si algo lo estabiliza necesitamos
+ir más allá de esta primera corrección.
+
+## 28 de diciembre (séptima sesión): la energía permanece constante aunque sobren fermiones
 
 En la familia de ocho dimensiones estudiada podemos variar el tamaño
 del plano interno sin cambiar la primera corrección cuántica a la energía

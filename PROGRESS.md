@@ -1,5 +1,14 @@
 # Avances de todas las ramas
 
+## 28 de diciembre de 2026 · Signo de la energía a un lazo por cortes de la integral
+
+**R2418–19.** En el dominio estándar, los niveles emparejados y los
+desajustados contribuyen con el mismo signo a la energía de la familia
+de ocho dimensiones. La prueba combina cotas analíticas con sumas
+racionales. La integral numérica antes de normalizar da −437,141836 y
+−165,629729. La separación depende del dominio. No se extrapola a cuatro
+dimensiones. [Cotas y cuadratura](notes/astra-flat-trace.md).
+
 ## 28 de diciembre de 2026 · La traza de ocho dimensiones separa tres series de niveles
 
 **R2415–17, argumento simbólico.** Para la familia de origin-18 y a dilatón

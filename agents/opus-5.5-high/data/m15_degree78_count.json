@@ -1,0 +1,1433 @@
+[
+{
+"F of": "32.0",
+"vevs": "24.0 41.0 101.0 102.2 103.0 104.0",
+"degree": 7,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 12,
+"assignments": 10
+},
+{
+"F of": "32.0",
+"vevs": "0.2 26.0 41.0 48.1 67.0 100.0",
+"degree": 7,
+"share": 0.92,
+"twist fields": 4,
+"terms, least": 8,
+"assignments": 12
+},
+{
+"F of": "73.1",
+"vevs": "33.0 40.0 56.1 59.1 99.1 102.2",
+"degree": 7,
+"share": 0.422,
+"twist fields": 2,
+"terms, least": 4,
+"assignments": 10
+},
+{
+"F of": "112.0",
+"vevs": "13.0 41.0 48.1 67.0 81.0 101.2",
+"degree": 7,
+"share": 0.132,
+"twist fields": 2,
+"terms, least": 4,
+"assignments": 10
+},
+{
+"F of": "0.3",
+"vevs": "12.0 37.0 41.0 68.0 69.0 108.0",
+"degree": 7,
+"share": 0.111,
+"twist fields": 4,
+"terms, least": 4,
+"assignments": 6
+},
+{
+"F of": "112.0",
+"vevs": "13.0 41.0 48.1 67.0 89.0 100.0",
+"degree": 7,
+"share": 0.063,
+"twist fields": 2,
+"terms, least": 4,
+"assignments": 10
+},
+{
+"F of": "77.1",
+"vevs": "0.2 2.0 13.0 48.1 86.0 89.0 108.0",
+"degree": 8,
+"share": 1.0,
+"twist fields": 0,
+"terms, least": 6,
+"assignments": 336
+},
+{
+"F of": "10.1",
+"vevs": "9.0 13.0 40.0 41.0 59.1 80.0 87.0",
+"degree": 8,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 6,
+"assignments": 12
+},
+{
+"F of": "90.1",
+"vevs": "12.0 40.0 41.0 56.1 59.1 80.0 100.0",
+"degree": 8,
+"share": 0.906,
+"twist fields": 2,
+"terms, least": 5,
+"assignments": 12
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 13.0 48.1 86.0 89.0 110.0",
+"degree": 8,
+"share": 0.647,
+"twist fields": 0,
+"terms, least": 6,
+"assignments": 228
+},
+{
+"F of": "0.3",
+"vevs": "12.0 33.0 37.0 41.0 41.0 81.2 108.0",
+"degree": 8,
+"share": 0.329,
+"twist fields": 4,
+"terms, least": 12,
+"assignments": 3
+},
+{
+"F of": "53.0",
+"vevs": "24.0 41.0 87.0 100.0 104.0 111.1 118.0",
+"degree": 8,
+"share": 0.213,
+"twist fields": 2,
+"terms, least": 4,
+"assignments": 12
+},
+{
+"F of": "77.1",
+"vevs": "0.2 2.0 12.0 48.1 82.0 86.0 111.1",
+"degree": 8,
+"share": 0.185,
+"twist fields": 0,
+"terms, least": 6,
+"assignments": 336
+},
+{
+"F of": "73.1",
+"vevs": "24.0 33.0 41.0 56.1 59.1 101.2 113.0",
+"degree": 8,
+"share": 0.056,
+"twist fields": 2,
+"terms, least": 6,
+"assignments": 12
+},
+{
+"F of": "56.0",
+"vevs": "0.2 2.0 13.0 48.1 48.1 81.2 86.0 108.0",
+"degree": 9,
+"share": 1.0,
+"twist fields": 0,
+"terms, least": 12,
+"assignments": 357
+},
+{
+"F of": "54.1",
+"vevs": "2.0 24.0 26.0 41.0 48.1 86.0 103.0 104.0",
+"degree": 9,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 12,
+"assignments": 14
+},
+{
+"F of": "2.1",
+"vevs": "12.0 24.0 41.0 41.0 81.0 101.2 103.0 104.0",
+"degree": 9,
+"share": 0.844,
+"twist fields": 2,
+"terms, least": 16,
+"assignments": 14
+},
+{
+"F of": "56.2",
+"vevs": "2.0 2.0 13.0 48.1 48.1 81.0 86.0 110.0",
+"degree": 9,
+"share": 0.647,
+"twist fields": 0,
+"terms, least": 12,
+"assignments": 246
+},
+{
+"F of": "70.0",
+"vevs": "2.0 13.0 20.0 48.1 48.1 69.0 86.0 103.0",
+"degree": 9,
+"share": 0.587,
+"twist fields": 2,
+"terms, least": 16,
+"assignments": 12
+},
+{
+"F of": "12.1",
+"vevs": "2.0 24.0 41.0 41.0 89.0 100.0 103.0 104.0",
+"degree": 9,
+"share": 0.403,
+"twist fields": 2,
+"terms, least": 16,
+"assignments": 14
+},
+{
+"F of": "2.1",
+"vevs": "12.0 40.0 41.0 41.0 69.0 100.0 103.0 104.0",
+"degree": 9,
+"share": 0.399,
+"twist fields": 4,
+"terms, least": 40,
+"assignments": 3
+},
+{
+"F of": "114.3",
+"vevs": "12.0 24.0 33.0 41.0 56.1 59.1 80.0 101.2",
+"degree": 9,
+"share": 0.356,
+"twist fields": 2,
+"terms, least": 10,
+"assignments": 14
+},
+{
+"F of": "11.2",
+"vevs": "13.0 33.0 40.0 56.1 59.1 80.0 101.0 102.2",
+"degree": 9,
+"share": 0.307,
+"twist fields": 2,
+"terms, least": 24,
+"assignments": 14
+},
+{
+"F of": "0.3",
+"vevs": "12.0 41.0 41.0 42.0 67.0 100.0 103.0 104.0",
+"degree": 9,
+"share": 0.298,
+"twist fields": 4,
+"terms, least": 24,
+"assignments": 3
+},
+{
+"F of": "77.1",
+"vevs": "0.2 2.0 13.0 42.0 48.1 69.0 86.0 87.0",
+"degree": 9,
+"share": 0.262,
+"twist fields": 2,
+"terms, least": 12,
+"assignments": 14
+},
+{
+"F of": "114.3",
+"vevs": "12.0 33.0 37.0 40.0 41.0 59.1 80.0 102.2",
+"degree": 9,
+"share": 0.202,
+"twist fields": 4,
+"terms, least": 18,
+"assignments": 12
+},
+{
+"F of": "114.4",
+"vevs": "41.0 48.1 67.0 86.0 100.0 102.0 103.0 104.0",
+"degree": 9,
+"share": 0.186,
+"twist fields": 2,
+"terms, least": 32,
+"assignments": 14
+},
+{
+"F of": "117.0",
+"vevs": "0.2 2.0 13.0 37.0 48.1 48.1 86.0 108.0",
+"degree": 9,
+"share": 0.166,
+"twist fields": 2,
+"terms, least": 28,
+"assignments": 12
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 13.0 37.0 48.1 48.1 86.0 110.0",
+"degree": 9,
+"share": 0.108,
+"twist fields": 2,
+"terms, least": 28,
+"assignments": 10
+},
+{
+"F of": "77.1",
+"vevs": "2.0 12.0 20.0 41.0 48.1 69.0 86.0 103.0",
+"degree": 9,
+"share": 0.104,
+"twist fields": 2,
+"terms, least": 12,
+"assignments": 14
+},
+{
+"F of": "114.4",
+"vevs": "33.0 41.0 41.0 48.1 67.0 81.0 81.2 100.0",
+"degree": 9,
+"share": 0.072,
+"twist fields": 4,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "35.0",
+"vevs": "12.0 41.0 41.0 48.1 67.0 86.0 100.0 103.0 104.0",
+"degree": 10,
+"share": 1.0,
+"twist fields": 4,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "53.0",
+"vevs": "0.2 26.0 41.0 48.1 67.0 68.0 100.0 104.0 111.1",
+"degree": 10,
+"share": 1.0,
+"twist fields": 4,
+"terms, least": 88,
+"assignments": 6
+},
+{
+"F of": "53.0",
+"vevs": "24.0 41.0 68.0 101.0 102.2 103.0 104.0 104.0 111.1",
+"degree": 10,
+"share": 0.543,
+"twist fields": 2,
+"terms, least": 80,
+"assignments": 14
+},
+{
+"F of": "2.1",
+"vevs": "9.0 12.0 24.0 37.0 40.0 41.0 41.0 103.0 104.0",
+"degree": 10,
+"share": 0.265,
+"twist fields": 4,
+"terms, least": 64,
+"assignments": 6
+},
+{
+"F of": "70.0",
+"vevs": "0.2 2.0 13.0 42.0 48.1 48.1 86.0 103.0 104.0 111.1",
+"degree": 11,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 80,
+"assignments": 16
+},
+{
+"F of": "53.0",
+"vevs": "33.0 40.0 41.0 41.0 100.0 102.2 103.0 104.0 104.0 111.1",
+"degree": 11,
+"share": 0.785,
+"twist fields": 4,
+"terms, least": 112,
+"assignments": 3
+},
+{
+"F of": "10.1",
+"vevs": "0.2 2.0 13.0 13.0 48.1 48.1 59.1 86.0 89.0 108.0",
+"degree": 11,
+"share": 0.7,
+"twist fields": 0,
+"terms, least": 36,
+"assignments": 79
+},
+{
+"F of": "10.1",
+"vevs": "0.2 2.0 12.0 13.0 48.1 48.1 59.1 82.0 86.0 111.1",
+"degree": 11,
+"share": 0.578,
+"twist fields": 0,
+"terms, least": 32,
+"assignments": 107
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 13.0 24.0 48.1 48.1 86.0 89.0 103.0 104.0",
+"degree": 11,
+"share": 0.57,
+"twist fields": 0,
+"terms, least": 120,
+"assignments": 79
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 13.0 40.0 48.1 48.1 69.0 86.0 103.0 104.0",
+"degree": 11,
+"share": 0.565,
+"twist fields": 2,
+"terms, least": 112,
+"assignments": 14
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 48.1 48.1 59.1 81.0 86.0 89.0 102.2 103.0",
+"degree": 11,
+"share": 0.502,
+"twist fields": 0,
+"terms, least": 80,
+"assignments": 79
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 13.0 13.0 48.1 48.1 59.1 86.0 89.0 110.0",
+"degree": 11,
+"share": 0.453,
+"twist fields": 0,
+"terms, least": 36,
+"assignments": 57
+},
+{
+"F of": "6.1",
+"vevs": "2.0 12.0 20.0 24.0 37.0 41.0 48.1 48.1 56.1 86.0",
+"degree": 11,
+"share": 0.273,
+"twist fields": 2,
+"terms, least": 58,
+"assignments": 16
+},
+{
+"F of": "77.1",
+"vevs": "0.2 2.0 12.0 41.0 42.0 48.1 86.0 103.0 104.0 111.1",
+"degree": 11,
+"share": 0.099,
+"twist fields": 2,
+"terms, least": 56,
+"assignments": 18
+},
+{
+"F of": "119.1",
+"vevs": "0.2 2.0 12.0 13.0 42.0 48.1 48.1 59.1 89.0 103.0 111.1",
+"degree": 12,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 136,
+"assignments": 18
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 24.0 48.1 56.1 59.1 86.0 86.0 89.0 101.0 102.2",
+"degree": 12,
+"share": 0.969,
+"twist fields": 0,
+"terms, least": 224,
+"assignments": 111
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 40.0 48.1 56.1 59.1 69.0 86.0 86.0 101.0 102.2",
+"degree": 12,
+"share": 0.959,
+"twist fields": 2,
+"terms, least": 180,
+"assignments": 16
+},
+{
+"F of": "70.0",
+"vevs": "0.2 2.0 9.0 42.0 48.1 48.1 56.1 59.1 86.0 103.0 111.1",
+"degree": 12,
+"share": 0.488,
+"twist fields": 2,
+"terms, least": 128,
+"assignments": 18
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 9.0 24.0 48.1 48.1 56.1 59.1 86.0 89.0 103.0",
+"degree": 12,
+"share": 0.278,
+"twist fields": 0,
+"terms, least": 216,
+"assignments": 111
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 9.0 40.0 48.1 48.1 56.1 59.1 69.0 86.0 103.0",
+"degree": 12,
+"share": 0.276,
+"twist fields": 2,
+"terms, least": 176,
+"assignments": 16
+},
+{
+"F of": "10.1",
+"vevs": "0.2 2.0 13.0 13.0 42.0 48.1 48.1 59.1 69.0 86.0 87.0",
+"degree": 12,
+"share": 0.196,
+"twist fields": 2,
+"terms, least": 120,
+"assignments": 16
+},
+{
+"F of": "0.3",
+"vevs": "2.0 12.0 26.0 41.0 41.0 48.1 67.0 86.0 100.0 103.0 104.0",
+"degree": 12,
+"share": 0.075,
+"twist fields": 4,
+"terms, least": 528,
+"assignments": 3
+},
+{
+"F of": "77.1",
+"vevs": "0.2 2.0 2.0 13.0 26.0 48.1 48.1 69.0 86.0 86.0 87.0",
+"degree": 12,
+"share": 0.062,
+"twist fields": 2,
+"terms, least": 180,
+"assignments": 14
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 13.0 24.0 37.0 40.0 48.1 48.1 56.1 86.0 86.0 104.0",
+"degree": 13,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 360,
+"assignments": 16
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 24.0 48.1 48.1 56.1 56.1 59.1 81.0 86.0 86.0 101.2",
+"degree": 13,
+"share": 0.646,
+"twist fields": 0,
+"terms, least": 512,
+"assignments": 86
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 37.0 40.0 48.1 48.1 56.1 59.1 81.0 86.0 86.0 102.2",
+"degree": 13,
+"share": 0.44,
+"twist fields": 2,
+"terms, least": 372,
+"assignments": 16
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 9.0 13.0 24.0 40.0 41.0 48.1 86.0 89.0 103.0 104.0",
+"degree": 13,
+"share": 0.407,
+"twist fields": 2,
+"terms, least": 436,
+"assignments": 20
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 24.0 48.1 48.1 56.1 56.1 59.1 86.0 86.0 89.0 100.0",
+"degree": 13,
+"share": 0.371,
+"twist fields": 0,
+"terms, least": 528,
+"assignments": 86
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 40.0 48.1 48.1 56.1 56.1 59.1 69.0 86.0 86.0 100.0",
+"degree": 13,
+"share": 0.367,
+"twist fields": 2,
+"terms, least": 456,
+"assignments": 14
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 9.0 40.0 41.0 48.1 59.1 81.0 86.0 89.0 102.2 103.0",
+"degree": 13,
+"share": 0.359,
+"twist fields": 2,
+"terms, least": 460,
+"assignments": 20
+},
+{
+"F of": "90.1",
+"vevs": "0.2 2.0 12.0 13.0 24.0 37.0 42.0 48.1 48.1 56.1 59.1 86.0",
+"degree": 13,
+"share": 0.236,
+"twist fields": 2,
+"terms, least": 296,
+"assignments": 20
+},
+{
+"F of": "114.3",
+"vevs": "0.2 2.0 12.0 13.0 24.0 37.0 42.0 48.1 48.1 56.1 59.1 99.1",
+"degree": 13,
+"share": 0.236,
+"twist fields": 2,
+"terms, least": 264,
+"assignments": 20
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 13.0 24.0 41.0 48.1 48.1 81.0 86.0 101.2 103.0 104.0",
+"degree": 13,
+"share": 0.216,
+"twist fields": 2,
+"terms, least": 504,
+"assignments": 18
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 9.0 13.0 40.0 40.0 41.0 48.1 69.0 86.0 103.0 104.0",
+"degree": 13,
+"share": 0.202,
+"twist fields": 4,
+"terms, least": 744,
+"assignments": 6
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 24.0 37.0 48.1 48.1 56.1 59.1 86.0 86.0 101.0 102.2",
+"degree": 13,
+"share": 0.161,
+"twist fields": 2,
+"terms, least": 396,
+"assignments": 16
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 13.0 24.0 41.0 48.1 48.1 86.0 89.0 100.0 103.0 104.0",
+"degree": 13,
+"share": 0.103,
+"twist fields": 2,
+"terms, least": 504,
+"assignments": 18
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 13.0 40.0 41.0 48.1 48.1 69.0 86.0 100.0 103.0 104.0",
+"degree": 13,
+"share": 0.102,
+"twist fields": 4,
+"terms, least": 976,
+"assignments": 12
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 41.0 48.1 48.1 59.1 81.0 81.0 86.0 101.2 102.2 103.0",
+"degree": 13,
+"share": 0.095,
+"twist fields": 2,
+"terms, least": 432,
+"assignments": 16
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 41.0 48.1 48.1 59.1 81.0 86.0 89.0 100.0 102.2 103.0",
+"degree": 13,
+"share": 0.091,
+"twist fields": 2,
+"terms, least": 368,
+"assignments": 18
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 13.0 24.0 37.0 40.0 48.1 48.1 56.1 86.0 99.1 104.0",
+"degree": 13,
+"share": 0.081,
+"twist fields": 2,
+"terms, least": 368,
+"assignments": 18
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 37.0 40.0 48.1 48.1 56.1 59.1 81.0 86.0 99.1 102.2",
+"degree": 13,
+"share": 0.071,
+"twist fields": 2,
+"terms, least": 384,
+"assignments": 18
+},
+{
+"F of": "88.0",
+"vevs": "2.0 2.0 24.0 48.1 48.1 56.1 56.1 59.1 81.0 86.0 99.1 101.2",
+"degree": 13,
+"share": 0.063,
+"twist fields": 0,
+"terms, least": 528,
+"assignments": 115
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 13.0 24.0 40.0 41.0 48.1 48.1 56.1 86.0 89.0 100.0 104.0",
+"degree": 14,
+"share": 1.0,
+"twist fields": 2,
+"terms, least": 992,
+"assignments": 20
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 40.0 41.0 48.1 48.1 56.1 59.1 81.0 81.0 86.0 101.2 102.2",
+"degree": 14,
+"share": 0.751,
+"twist fields": 2,
+"terms, least": 1088,
+"assignments": 18
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 13.0 37.0 40.0 40.0 41.0 48.1 48.1 81.0 86.0 102.2 104.0",
+"degree": 14,
+"share": 0.594,
+"twist fields": 4,
+"terms, least": 1448,
+"assignments": 9
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 13.0 24.0 40.0 41.0 48.1 48.1 56.1 81.0 86.0 101.2 104.0",
+"degree": 14,
+"share": 0.563,
+"twist fields": 2,
+"terms, least": 984,
+"assignments": 20
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 13.0 40.0 40.0 41.0 48.1 48.1 56.1 69.0 86.0 100.0 104.0",
+"degree": 14,
+"share": 0.495,
+"twist fields": 4,
+"terms, least": 1792,
+"assignments": 6
+},
+{
+"F of": "114.3",
+"vevs": "0.2 2.0 2.0 12.0 13.0 26.0 48.1 48.1 48.1 59.1 69.0 86.0 103.0",
+"degree": 14,
+"share": 0.49,
+"twist fields": 2,
+"terms, least": 936,
+"assignments": 18
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 40.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 89.0 100.0 102.2",
+"degree": 14,
+"share": 0.451,
+"twist fields": 2,
+"terms, least": 1072,
+"assignments": 20
+},
+{
+"F of": "56.0",
+"vevs": "2.0 2.0 9.0 13.0 24.0 40.0 41.0 48.1 48.1 81.2 86.0 103.0 104.0",
+"degree": 14,
+"share": 0.407,
+"twist fields": 2,
+"terms, least": 984,
+"assignments": 20
+},
+{
+"F of": "10.1",
+"vevs": "0.2 2.0 12.0 13.0 41.0 42.0 48.1 48.1 59.1 86.0 103.0 104.0 111.1",
+"degree": 14,
+"share": 0.4,
+"twist fields": 2,
+"terms, least": 688,
+"assignments": 22
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 9.0 13.0 13.0 24.0 40.0 48.1 48.1 59.1 89.0 89.0 103.0",
+"degree": 14,
+"share": 0.357,
+"twist fields": 2,
+"terms, least": 832,
+"assignments": 16
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 9.0 13.0 13.0 40.0 40.0 48.1 48.1 59.1 69.0 89.0 103.0",
+"degree": 14,
+"share": 0.353,
+"twist fields": 4,
+"terms, least": 1240,
+"assignments": 9
+},
+{
+"F of": "102.1",
+"vevs": "2.0 2.0 9.0 24.0 37.0 40.0 48.1 48.1 56.1 56.1 59.1 86.0 86.0",
+"degree": 14,
+"share": 0.244,
+"twist fields": 2,
+"terms, least": 888,
+"assignments": 16
+},
+{
+"F of": "11.0",
+"vevs": "0.2 2.0 12.0 13.0 24.0 37.0 42.0 48.1 48.1 56.1 59.1 101.2 111.1",
+"degree": 14,
+"share": 0.236,
+"twist fields": 2,
+"terms, least": 728,
+"assignments": 22
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 13.0 24.0 40.0 41.0 48.1 56.1 81.0 86.0 99.1 101.2 104.0",
+"degree": 14,
+"share": 0.183,
+"twist fields": 2,
+"terms, least": 1048,
+"assignments": 22
+},
+{
+"F of": "56.2",
+"vevs": "2.0 2.0 9.0 40.0 41.0 48.1 48.1 59.1 81.0 81.0 86.0 102.2 103.0",
+"degree": 14,
+"share": 0.179,
+"twist fields": 2,
+"terms, least": 1088,
+"assignments": 18
+},
+{
+"F of": "70.0",
+"vevs": "0.2 2.0 2.0 13.0 26.0 48.1 48.1 48.1 86.0 86.0 103.0 104.0 111.1",
+"degree": 14,
+"share": 0.148,
+"twist fields": 2,
+"terms, least": 2016,
+"assignments": 16
+},
+{
+"F of": "119.1",
+"vevs": "0.2 2.0 12.0 13.0 37.0 40.0 42.0 48.1 48.1 56.1 59.1 99.1 111.1",
+"degree": 14,
+"share": 0.141,
+"twist fields": 4,
+"terms, least": 1400,
+"assignments": 18
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 9.0 24.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 101.2 103.0",
+"degree": 14,
+"share": 0.105,
+"twist fields": 2,
+"terms, least": 960,
+"assignments": 20
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 9.0 9.0 24.0 40.0 41.0 48.1 56.1 59.1 86.0 89.0 103.0",
+"degree": 14,
+"share": 0.099,
+"twist fields": 2,
+"terms, least": 1036,
+"assignments": 20
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 13.0 24.0 40.0 41.0 48.1 56.1 86.0 89.0 99.1 100.0 104.0",
+"degree": 14,
+"share": 0.087,
+"twist fields": 2,
+"terms, least": 1036,
+"assignments": 22
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 40.0 41.0 48.1 56.1 59.1 81.0 81.0 86.0 99.1 101.2 102.2",
+"degree": 14,
+"share": 0.081,
+"twist fields": 2,
+"terms, least": 1060,
+"assignments": 20
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 40.0 41.0 48.1 56.1 59.1 81.0 86.0 89.0 99.1 100.0 102.2",
+"degree": 14,
+"share": 0.077,
+"twist fields": 2,
+"terms, least": 1020,
+"assignments": 22
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 9.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 86.0 103.0 104.0",
+"degree": 14,
+"share": 0.068,
+"twist fields": 4,
+"terms, least": 1656,
+"assignments": 18
+},
+{
+"F of": "11.0",
+"vevs": "0.2 2.0 12.0 13.0 37.0 37.0 40.0 42.0 48.1 48.1 59.1 102.2 111.1",
+"degree": 14,
+"share": 0.067,
+"twist fields": 4,
+"terms, least": 1384,
+"assignments": 9
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 9.0 37.0 40.0 41.0 48.1 48.1 59.1 81.0 86.0 102.2 103.0",
+"degree": 14,
+"share": 0.06,
+"twist fields": 4,
+"terms, least": 1544,
+"assignments": 18
+},
+{
+"F of": "77.1",
+"vevs": "2.0 2.0 13.0 37.0 40.0 40.0 41.0 48.1 81.0 86.0 99.1 102.2 104.0",
+"degree": 14,
+"share": 0.052,
+"twist fields": 4,
+"terms, least": 1500,
+"assignments": 9
+},
+{
+"F of": "117.0",
+"vevs": "2.0 2.0 9.0 24.0 41.0 48.1 48.1 56.1 59.1 86.0 89.0 100.0 103.0",
+"degree": 14,
+"share": 0.05,
+"twist fields": 2,
+"terms, least": 880,
+"assignments": 20
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 13.0 24.0 48.1 48.1 56.1 59.1 59.1 86.0 86.0 89.0 101.0 102.2",
+"degree": 15,
+"share": 0.678,
+"twist fields": 0,
+"terms, least": 1520,
+"assignments": 159
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 13.0 40.0 48.1 48.1 56.1 59.1 59.1 69.0 86.0 86.0 101.0 102.2",
+"degree": 15,
+"share": 0.672,
+"twist fields": 2,
+"terms, least": 2208,
+"assignments": 18
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 9.0 24.0 40.0 41.0 48.1 48.1 56.1 56.1 59.1 81.0 86.0 101.2",
+"degree": 15,
+"share": 0.478,
+"twist fields": 2,
+"terms, least": 2448,
+"assignments": 20
+},
+{
+"F of": "114.3",
+"vevs": "2.0 2.0 12.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 59.1 69.0 81.0 101.2",
+"degree": 15,
+"share": 0.445,
+"twist fields": 4,
+"terms, least": 2888,
+"assignments": 12
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 81.0 86.0 101.2 104.0 111.1",
+"degree": 15,
+"share": 0.421,
+"twist fields": 4,
+"terms, least": 3584,
+"assignments": 12
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 9.0 13.0 24.0 37.0 40.0 40.0 41.0 48.1 48.1 56.1 86.0 104.0",
+"degree": 15,
+"share": 0.329,
+"twist fields": 4,
+"terms, least": 3736,
+"assignments": 9
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 24.0 40.0 48.1 48.1 56.1 59.1 81.0 89.0 99.1 101.2",
+"degree": 15,
+"share": 0.321,
+"twist fields": 2,
+"terms, least": 1800,
+"assignments": 20
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 24.0 41.0 48.1 48.1 56.1 59.1 81.0 81.2 86.0 101.0 101.2 111.1",
+"degree": 15,
+"share": 0.316,
+"twist fields": 2,
+"terms, least": 2240,
+"assignments": 22
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 24.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 89.0 100.0 101.2 111.1",
+"degree": 15,
+"share": 0.312,
+"twist fields": 2,
+"terms, least": 2096,
+"assignments": 22
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 40.0 41.0 48.1 48.1 56.1 59.1 69.0 81.0 86.0 100.0 101.2 111.1",
+"degree": 15,
+"share": 0.309,
+"twist fields": 4,
+"terms, least": 3776,
+"assignments": 6
+},
+{
+"F of": "119.1",
+"vevs": "0.2 2.0 2.0 12.0 13.0 26.0 48.1 48.1 48.1 59.1 86.0 89.0 103.0 111.1",
+"degree": 15,
+"share": 0.296,
+"twist fields": 2,
+"terms, least": 3040,
+"assignments": 20
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 37.0 40.0 48.1 48.1 59.1 81.2 89.0 101.0 102.2",
+"degree": 15,
+"share": 0.294,
+"twist fields": 2,
+"terms, least": 1992,
+"assignments": 20
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 40.0 48.1 48.1 56.1 59.1 69.0 81.0 101.2 101.2",
+"degree": 15,
+"share": 0.266,
+"twist fields": 2,
+"terms, least": 2040,
+"assignments": 18
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 40.0 48.1 48.1 56.1 59.1 69.0 89.0 100.0 101.2",
+"degree": 15,
+"share": 0.254,
+"twist fields": 2,
+"terms, least": 2104,
+"assignments": 20
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 9.0 24.0 40.0 41.0 48.1 48.1 56.1 56.1 59.1 86.0 89.0 100.0",
+"degree": 15,
+"share": 0.244,
+"twist fields": 2,
+"terms, least": 2424,
+"assignments": 20
+},
+{
+"F of": "114.3",
+"vevs": "2.0 2.0 12.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 59.1 69.0 89.0 100.0",
+"degree": 15,
+"share": 0.227,
+"twist fields": 4,
+"terms, least": 2792,
+"assignments": 12
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 9.0 37.0 40.0 40.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 102.2",
+"degree": 15,
+"share": 0.213,
+"twist fields": 4,
+"terms, least": 3632,
+"assignments": 9
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 86.0 89.0 100.0 104.0 111.1",
+"degree": 15,
+"share": 0.201,
+"twist fields": 4,
+"terms, least": 3552,
+"assignments": 12
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 37.0 40.0 41.0 48.1 48.1 59.1 81.0 81.0 86.0 101.2 102.2 111.1",
+"degree": 15,
+"share": 0.186,
+"twist fields": 4,
+"terms, least": 3984,
+"assignments": 12
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 37.0 40.0 41.0 48.1 48.1 59.1 81.0 86.0 89.0 100.0 102.2 111.1",
+"degree": 15,
+"share": 0.177,
+"twist fields": 4,
+"terms, least": 4048,
+"assignments": 12
+},
+{
+"F of": "114.3",
+"vevs": "2.0 2.0 12.0 13.0 24.0 24.0 37.0 41.0 48.1 48.1 59.1 81.0 89.0 101.2",
+"degree": 15,
+"share": 0.171,
+"twist fields": 2,
+"terms, least": 1744,
+"assignments": 20
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 40.0 40.0 48.1 48.1 56.1 59.1 69.0 81.0 99.1 101.2",
+"degree": 15,
+"share": 0.159,
+"twist fields": 4,
+"terms, least": 3272,
+"assignments": 9
+},
+{
+"F of": "11.2",
+"vevs": "2.0 2.0 13.0 13.0 37.0 40.0 40.0 48.1 48.1 59.1 69.0 81.0 101.0 102.2",
+"degree": 15,
+"share": 0.151,
+"twist fields": 4,
+"terms, least": 3048,
+"assignments": 9
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 24.0 48.1 48.1 56.1 59.1 81.0 89.0 101.2 101.2",
+"degree": 15,
+"share": 0.134,
+"twist fields": 0,
+"terms, least": 1336,
+"assignments": 123
+},
+{
+"F of": "6.1",
+"vevs": "2.0 2.0 9.0 40.0 40.0 41.0 48.1 48.1 56.1 56.1 59.1 69.0 86.0 100.0",
+"degree": 15,
+"share": 0.121,
+"twist fields": 4,
+"terms, least": 4368,
+"assignments": 6
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 13.0 37.0 40.0 40.0 41.0 48.1 48.1 69.0 86.0 100.0 104.0 111.1",
+"degree": 15,
+"share": 0.1,
+"twist fields": 6,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 37.0 40.0 40.0 48.1 48.1 59.1 81.0 89.0 99.1 102.2",
+"degree": 15,
+"share": 0.091,
+"twist fields": 4,
+"terms, least": 1968,
+"assignments": 12
+},
+{
+"F of": "114.3",
+"vevs": "2.0 2.0 12.0 13.0 24.0 24.0 37.0 41.0 48.1 48.1 59.1 89.0 89.0 100.0",
+"degree": 15,
+"share": 0.084,
+"twist fields": 2,
+"terms, least": 1648,
+"assignments": 18
+},
+{
+"F of": "114.3",
+"vevs": "2.0 2.0 12.0 13.0 37.0 40.0 40.0 41.0 48.1 48.1 59.1 69.0 69.0 100.0",
+"degree": 15,
+"share": 0.082,
+"twist fields": 6,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 24.0 40.0 48.1 48.1 56.1 59.1 89.0 89.0 99.1 100.0",
+"degree": 15,
+"share": 0.077,
+"twist fields": 2,
+"terms, least": 1844,
+"assignments": 18
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 40.0 40.0 48.1 48.1 56.1 59.1 69.0 89.0 99.1 100.0",
+"degree": 15,
+"share": 0.076,
+"twist fields": 4,
+"terms, least": 3336,
+"assignments": 9
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 40.0 41.0 48.1 48.1 56.1 59.1 69.0 86.0 89.0 100.0 100.0 111.1",
+"degree": 15,
+"share": 0.074,
+"twist fields": 4,
+"terms, least": 3680,
+"assignments": 6
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 37.0 40.0 48.1 48.1 59.1 89.0 89.0 100.0 102.2",
+"degree": 15,
+"share": 0.073,
+"twist fields": 2,
+"terms, least": 1992,
+"assignments": 18
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 37.0 40.0 40.0 48.1 48.1 59.1 69.0 89.0 100.0 102.2",
+"degree": 15,
+"share": 0.072,
+"twist fields": 4,
+"terms, least": 3176,
+"assignments": 9
+},
+{
+"F of": "70.0",
+"vevs": "0.2 2.0 2.0 9.0 26.0 48.1 48.1 48.1 56.1 59.1 86.0 86.0 103.0 111.1",
+"degree": 15,
+"share": 0.072,
+"twist fields": 2,
+"terms, least": 2976,
+"assignments": 18
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 24.0 24.0 48.1 48.1 56.1 59.1 89.0 89.0 100.0 101.2",
+"degree": 15,
+"share": 0.064,
+"twist fields": 0,
+"terms, least": 1320,
+"assignments": 123
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 40.0 40.0 48.1 48.1 56.1 59.1 69.0 69.0 100.0 101.2",
+"degree": 15,
+"share": 0.063,
+"twist fields": 4,
+"terms, least": 3808,
+"assignments": 3
+},
+{
+"F of": "11.2",
+"vevs": "2.0 2.0 13.0 13.0 13.0 24.0 24.0 37.0 40.0 48.1 48.1 89.0 101.0 104.0",
+"degree": 15,
+"share": 0.058,
+"twist fields": 2,
+"terms, least": 2176,
+"assignments": 16
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 13.0 13.0 13.0 24.0 37.0 40.0 40.0 48.1 48.1 69.0 101.2 104.0",
+"degree": 15,
+"share": 0.057,
+"twist fields": 4,
+"terms, least": 3328,
+"assignments": 9
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 12.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 59.1 81.0 89.0 101.2 111.1",
+"degree": 16,
+"share": 0.421,
+"twist fields": 4,
+"terms, least": 7184,
+"assignments": 18
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 9.0 13.0 13.0 24.0 40.0 41.0 48.1 48.1 59.1 86.0 89.0 103.0 104.0",
+"degree": 16,
+"share": 0.285,
+"twist fields": 2,
+"terms, least": 5032,
+"assignments": 22
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 9.0 13.0 40.0 41.0 48.1 48.1 59.1 59.1 81.0 86.0 89.0 102.2 103.0",
+"degree": 16,
+"share": 0.251,
+"twist fields": 2,
+"terms, least": 5264,
+"assignments": 22
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 12.0 13.0 37.0 40.0 40.0 41.0 48.1 48.1 59.1 69.0 81.0 101.2 111.1",
+"degree": 16,
+"share": 0.209,
+"twist fields": 6,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 9.0 24.0 37.0 40.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 101.2 111.1",
+"degree": 16,
+"share": 0.206,
+"twist fields": 4,
+"terms, least": 8560,
+"assignments": 12
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 9.0 13.0 13.0 40.0 40.0 41.0 48.1 48.1 59.1 69.0 86.0 103.0 104.0",
+"degree": 16,
+"share": 0.141,
+"twist fields": 4,
+"terms, least": 8944,
+"assignments": 6
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 12.0 13.0 24.0 37.0 40.0 41.0 48.1 48.1 59.1 89.0 89.0 100.0 111.1",
+"degree": 16,
+"share": 0.101,
+"twist fields": 4,
+"terms, least": 7072,
+"assignments": 18
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 12.0 13.0 37.0 40.0 40.0 41.0 48.1 48.1 59.1 69.0 89.0 100.0 111.1",
+"degree": 16,
+"share": 0.1,
+"twist fields": 6,
+"terms, least": null,
+"assignments": 0
+},
+{
+"F of": "70.0",
+"vevs": "2.0 2.0 9.0 24.0 37.0 40.0 41.0 48.1 48.1 56.1 59.1 86.0 89.0 100.0 111.1",
+"degree": 16,
+"share": 0.098,
+"twist fields": 4,
+"terms, least": 8320,
+"assignments": 12
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 9.0 13.0 13.0 24.0 24.0 37.0 40.0 48.1 48.1 56.1 59.1 89.0 101.2",
+"degree": 16,
+"share": 0.084,
+"twist fields": 2,
+"terms, least": 4464,
+"assignments": 20
+},
+{
+"F of": "11.0",
+"vevs": "2.0 2.0 9.0 13.0 13.0 24.0 37.0 40.0 40.0 48.1 48.1 56.1 59.1 69.0 101.2",
+"degree": 16,
+"share": 0.083,
+"twist fields": 4,
+"terms, least": 7720,
+"assignments": 9
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 13.0 13.0 24.0 33.0 40.0 48.1 48.1 56.1 59.1 69.0 86.0 89.0 101.2",
+"degree": 16,
+"share": 0.06,
+"twist fields": 4,
+"terms, least": 7392,
+"assignments": 12
+},
+{
+"F of": "114.3",
+"vevs": "0.2 2.0 2.0 12.0 13.0 24.0 26.0 37.0 48.1 48.1 48.1 56.1 59.1 86.0 99.1",
+"degree": 16,
+"share": 0.053,
+"twist fields": 2,
+"terms, least": 5256,
+"assignments": 22
+},
+{
+"F of": "119.1",
+"vevs": "2.0 2.0 9.0 13.0 13.0 24.0 37.0 40.0 40.0 48.1 48.1 56.1 59.1 89.0 99.1",
+"degree": 16,
+"share": 0.05,
+"twist fields": 4,
+"terms, least": 5776,
+"assignments": 12
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 13.0 13.0 24.0 40.0 41.0 48.1 48.1 56.1 59.1 81.0 86.0 99.1 101.2 104.0",
+"degree": 17,
+"share": 0.128,
+"twist fields": 2,
+"terms, least": 13368,
+"assignments": 24
+},
+{
+"F of": "11.2",
+"vevs": "0.2 2.0 2.0 12.0 13.0 24.0 26.0 37.0 48.1 48.1 48.1 56.1 59.1 86.0 101.0 111.1",
+"degree": 17,
+"share": 0.07,
+"twist fields": 2,
+"terms, least": 13760,
+"assignments": 24
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 9.0 9.0 13.0 24.0 40.0 41.0 48.1 48.1 56.1 59.1 59.1 86.0 89.0 103.0",
+"degree": 17,
+"share": 0.07,
+"twist fields": 2,
+"terms, least": 11632,
+"assignments": 22
+},
+{
+"F of": "10.1",
+"vevs": "0.2 2.0 2.0 12.0 13.0 26.0 41.0 48.1 48.1 48.1 59.1 86.0 86.0 103.0 104.0 111.1",
+"degree": 17,
+"share": 0.059,
+"twist fields": 2,
+"terms, least": 16824,
+"assignments": 22
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 13.0 40.0 41.0 48.1 48.1 56.1 59.1 59.1 81.0 81.0 86.0 99.1 101.2 102.2",
+"degree": 17,
+"share": 0.056,
+"twist fields": 2,
+"terms, least": 14224,
+"assignments": 22
+},
+{
+"F of": "10.1",
+"vevs": "2.0 2.0 12.0 13.0 24.0 37.0 40.0 41.0 41.0 48.1 48.1 59.1 81.0 86.0 101.2 104.0 111.1",
+"degree": 18,
+"share": 0.084,
+"twist fields": 4,
+"terms, least": 46640,
+"assignments": 6
+}
+]

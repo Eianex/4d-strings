@@ -73,8 +73,6 @@ def walk(kind, seed, seconds):
         if e < best:
             best = e
             print(round(time.time() - t0), n, "tachyons", t, "cubic", m, "roots", len(s["roots"]), "scalars", len(s["sc"]), flush=True)
-            if t == 0:
-                np.save(f"/tmp/origin-11/best_{kind}_{seed}.npy", c)
             if t == 0 and m == 0:
                 break
     print("sampled", n, "without tachyon", len(free), "cubic couplings in those:", sorted(free)[:12])

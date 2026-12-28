@@ -10,7 +10,7 @@
 | Dos rayos independientes en la cuerda a | D = 6 con 16 supercargas: la cuerda heterótica en un toro | que los estados no llenaran multipletes completos | Sí. Los llenan: 576 = 8 × 72 |
 | Giros planos, cualquier dimensión | la fuerza a un lazo sobre un plano y la materia con mano salen de **sumandos distintos** | un sumando que dé las dos cosas | Es demostración |
 | D = 8, orden 3, sin taquión | la energía a un lazo es **el mismo número** para todo tamaño del plano | una con otro N_b − N_f | Sí, 85 cuerdas. Ninguna |
-| D = 4, cuerda b, sin supersimetría | el rayo da un taquión **desde el primer paso** | otra cuerda de su clase sin acoplos cúbicos | Sí, búsqueda corta. No apareció. **Abierto** |
+| D = 4, cuerda b, sin supersimetría | el rayo da un taquión **desde el primer paso** | otra cuerda de su clase sin acoplos cúbicos | Sí, dos búsquedas de 8 minutos. El mínimo fue 258 acoplos. **Abierto** |
 
 D no se impone en ningún enunciado.
 
@@ -128,7 +128,7 @@ Así que b no es un vacío. Es un punto sin taquiones con pendiente cúbica, com
 |---|---|---|
 | 8 | 3 | 0, siempre |
 | 6 | 6 | 6088 el que menos, en 7 |
-| 4 | 9 | 296 el que menos (búsqueda en curso) |
+| 4 | 9 | 258 el que menos, en 5728 pasos sin taquión de dos búsquedas de 8 minutos (puede haber cuerdas repetidas) |
 
 Esto **no favorece D = 4**. Dentro de esta clase, lo que es estable sin supersimetría es D = 8, y se abre hasta D = 10 sin coste.
 

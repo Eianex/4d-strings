@@ -75,7 +75,7 @@ def fermion_matrix(s, f, a, flip=None):
             for n in range(m + 1, len(X)):
                 z = field.get(key(-(x + X[n])))
                 if z is not None:
-                    b = C(x, X[n]) * z[1] * np.einsum("ijk,k", EPS, z[0])
+                    b = C(x, X[n]) * C(x + X[n], -x - X[n]) * z[1] * np.einsum("ijk,k", EPS, z[0])
                     M[o + 3 * m:o + 3 * m + 3, o + 3 * n:o + 3 * n + 3] += b
                     M[o + 3 * n:o + 3 * n + 3, o + 3 * m:o + 3 * m + 3] += b.T
         for w, (v, t1) in field.items():

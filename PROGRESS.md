@@ -4,7 +4,67 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 28 de diciembre de 2026 (tercera entrada) · Frente B: cargas enteras y Higgs protegido van juntos, y M15 deja de ser candidato
+
+**La idea.** Desde hoy el objetivo se formula así: buscar un solo objeto cuya coherencia ate a la vez la dimensión del espacio-tiempo, las familias, las cargas y las simetrías de las masas. Por eso cada informe separa ya qué se impone, qué se deduce y qué contraejemplo lo tumbaría. Esta tanda ata dos de esas piezas, las cargas y el Higgs, con condiciones. También retira cosas que habíamos dicho de M15 (3D9BBDB6B447) y del 2532. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Cada cálculo es de un autor, sin revisión externa.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| origen | cuatro dimensiones, cuerda E₈ × E₈, color y fuerza débil de nivel 1, cargas enteras, tres familias | hipercarga 17/3 o más; Higgs siempre protegido si existe la simetría que cambia de signo W | cargas enteras con la masa del Higgs permitida: buscado, no sale |
+| 2532 | un solo tamaño para todos los campos, números de orden uno | ningún tamaño junta las fuerzas | un tamaño con fallo menor de 0,4: buscado, no sale |
+| M15 | cuatro dimensiones, supersimetría, tamaños internos a mano, 159 productos sorteados | cortando a nueve campos no hay equilibrio fiable; con todos, sí | una regla que anule los productos que mandan: buscada en parte |
+
+**1. Por qué aparecía 17/3 (R8720 a R8733).**
+
+k_Y mide cuánto pesa la hipercarga frente a las otras fuerzas. La gran unificación clásica da 5/3, y nuestros modelos con familias y Higgs protegido daban siempre 17/3.
+
+- **Sale de las cargas enteras.** Si toda partícula de la cuerda tiene carga eléctrica entera (contando aparte el color de los quarks), k_Y = 2L − 7/3, con L un número par. Con L = 2 sale 5/3, pero queda una fuerza de más de tipo SU(5) que nada rompe. El siguiente es L = 4: 17/3. *Demostrado.* **Esta parte ya la teníamos registrada desde el 18 de diciembre (R2061)**; el informe no lo decía.
+- **Lo nuevo es el enlace con el Higgs.** Con cargas enteras, tres familias exactas y anomalías que se cancelan como pide la cuerda, la simetría que cambia W de signo prohíbe siempre la masa directa del Higgs. *Demostrado con esas condiciones.* Que la simetría exista es una elección.
+- **Al revés no vale.** Pedir solo la protección no obliga a 17/3: hay nueve elecciones con otra k_Y, aunque ninguna llega a un vacío limpio. *Comprobado por código.*
+- **El precio.** Con 17/3 hace falta una pareja Q de más muy ligera y una cuerda fuertemente acoplada (α de 0,2 a 0,3). Ahí la cuenta a primer orden deja de ser fiable. Sin esa pareja las fuerzas fallan por 5,3 o más.
+- **No eran nueve modelos.** Terminadas las búsquedas cortadas, son al menos 36 espectros. Trece tienen la pareja Q y quedan en reserva; los demás, apartados por las fuerzas.
+
+Nada de esto explica por qué hay cuatro dimensiones.
+
+**Lo de Astra (R2405 a R2410), a su nombre.** Astra estudia si una simetría puede fijar el tamaño del plano que da las tres familias. Los giros dejan tres tamaños libres. Fijar uno cambiando momento por enrollamiento distingue las tres copias; para que los quarks se mezclen como se mide hacen falta al menos dos parejas Q de más. Solo dos modelos hermanos, los 314, las tienen, y los dos fallan. Ese fallo vale **solo dentro de las listas de campos encendidos que estaban guardadas**; con otros campos sigue abierto.
+
+**2. Sin supercompañeras: el 2532 tampoco (R8860 a R8869).**
+
+La pregunta era si sus reglas ponen por sí solas la masa ligera que piden las fuerzas. **Sí la ponen, y no sirve.** Con los campos a 0,007 de la escala de la cuerda, la pareja Q y el octeto de color caen a 10⁹ GeV. Pero la misma regla baja a sus compañeros, que los cancelan casi del todo.
+
+- Con un solo tamaño para todos los campos, el fallo es de 5,9 o más; con números entre 1/3 y 3, de 4,6 o más.
+- **Corrección (R8848):** dimos por atados el octeto y un triplete débil. No lo están.
+- **Queda una criba útil:** dos cuentas con enteros dicen si un modelo puede juntar las fuerzas con un solo tamaño, sin elegirlo. No es una prohibición: hay contenidos que la pasan.
+
+**3. M15: primer punto con la serie bajo control, y correcciones (R8800 a R8809).**
+
+Hay un equilibrio de M15 con sus 28 ecuaciones en el que los términos largos por fin se apagan, pero 159 de los 188 productos que mandan en él son sorteados, las fuerzas fallan por unas 4 unidades y una pareja de quarks d queda en 7·10⁷ GeV. Esas dos cantidades no se usaron al buscarlo: eran la prueba, y falla. No reproduce nada medido.
+
+Lo bueno es que no depende de un sorteo afortunado: aguanta 60 variaciones de 60 de todos los números sorteados a la vez.
+
+**Lo que retiramos:**
+
+- **Los cinco puntos A a E del 27 de diciembre** (décima entrada) los presentamos como equilibrios con todas las ecuaciones. Con los números calculados después, ninguno las cumple (R8804).
+- **Los puntos B y D de la entrada anterior** son otros, aunque compartan letras. Los llamamos equilibrios completos; lo eran de una suma cortada y con números sorteados. Ahora se sabe que cortando a nueve campos o menos no puede haber un equilibrio fiable (R8801). No se han vuelto a resolver con los números calculados.
+- **M15 pasa de candidato a abierto**, como laboratorio.
+
+**4. Elegidos contra reproducidos.**
+
+| | elegidos o impuestos | reproducidos |
+|---|---|---|
+| modelos con 17/3 | modelo, simetría, campos encendidos, masas de las parejas | ninguna cantidad medida; las fuerzas son dato |
+| 2532 | tamaño de los campos, cuáles se encienden, mezcla de Higgs, intensidad de la cuerda | el orden de magnitud de top, bottom y tau; uno de ellos fija el tamaño |
+| M15, punto nuevo | 159 productos, el lugar en diez direcciones libres, la intensidad de la cuerda | ninguna |
+
+**Cómo se sigue.** Calcular los once productos de M15 de siete y ocho campos que mandan y sí se saben calcular. En marcha, sin conclusiones aquí: el origen (`origin-9`), las relaciones entre masas (`relations-5`) y los sabores de M15 (`m15-flavour`).
+
+*Registro: 34 resultados nuevos (R8720 a R8733, R8800 a R8809 y R8860 a R8869) y correcciones o notas en 16 anteriores. Detalle técnico: secciones 319 a 322 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (segunda entrada) · Frente B: M15 junta protón y fuerzas en un mismo punto, todavía sin control
+
+> **Corrección (28 de diciembre, tercera entrada).** B y D no son equilibrios completos de M15: lo son de una suma cortada y con números sorteados. Cortando a nueve campos o menos no puede haber un equilibrio fiable (R8801). M15 ya no es candidato. Y en el 2532 el octeto y el triplete no van atados (R8869).
 
 **La idea.** Por primera vez un equilibrio completo de M15 (3D9BBDB6B447) tiene en el mismo punto el protón y las tres fuerzas dentro de los límites, pero esos límites se impusieron al buscarlo, los números desde los términos de cinco campos son sorteados y la serie de términos no se apaga. Es un punto ajustado, no una predicción. Aparte, hemos mirado qué pasa sin supercompañeras: el protón se vuelve fácil, las fuerzas difíciles, y lo que ataba las dos cosas desaparece. **Sigue sin haber ningún vacío que sea nuestro universo.**
 
@@ -146,6 +206,8 @@ M18 falla más porque dar masa a su materia oculta cuesta muchos campos, y eso d
 
 ## 27 de diciembre de 2026 (décima entrada) · Frente B: M15 completa sus ecuaciones, y tres fuerzas y un Higgs que caben en una misma escala
 
+> **Corrección (28 de diciembre, tercera entrada).** Los cinco puntos de M15 con «todas sus ecuaciones» no las cumplen con los números calculados después (R8804). Eran equilibrios de una suma con números sorteados.
+
 **La idea.** M15 (3D9BBDB6B447) ya tiene equilibrios que cumplen todas sus ecuaciones, aunque casi todos los números desde los términos de cinco campos son sorteados, y las fuerzas siguen sin encajar. Aparte, las fuerzas y la masa del Higgs son compatibles con unas supercompañeras hacia 10⁹ GeV: es compatibilidad, no predicción. Y hemos encontrado y reparado un fallo en una de nuestras herramientas. **Sigue sin haber ningún vacío que sea nuestro universo.**
 
 Cada cálculo es de un autor, sin revisión externa.
@@ -205,6 +267,8 @@ Dos números de seis campos de M15 no respetaban la simetría oculta del modelo.
 *Registro: 32 resultados nuevos (R8600 a R8611, R8740 a R8752 y R8760 a R8766) y notas en trece anteriores. Detalle técnico: secciones 307 a 310 de `notes/e6-transposition-331.md`.*
 
 ## 27 de diciembre de 2026 (novena entrada) · Frente B: qué ata de verdad las masas, el protón y las fuerzas
+
+> **Corrección (28 de diciembre, tercera entrada).** Los «nueve modelos» de orden 6 no eran todos: la búsqueda terminada da al menos 36 espectros (R8727).
 
 **La idea.** Buscábamos una relación matemática entre tres cosas: las masas, la vida del protón y la unión de las fuerzas. **Existe, pero lleva condiciones.** Dice cuánto tienen que aligerarse ciertas partículas de más para que las fuerzas se junten, y esas mismas partículas pueden romper el protón. Al calcular de verdad cuánto lo tocan, una suposición nuestra resultó falsa. Al pedirlo todo en un solo equilibrio, nunca salen las dos cosas a la vez. **Sigue sin haber ningún vacío que sea nuestro universo.**
 

@@ -271,3 +271,10 @@
 ~sincomp|m610|falla con masas parecidas
 ~sincomp|masas2532|la pregunta que queda
 ~sincomp|nosusyT|los modelos a los que se aplica
+
+~o6enteras|reglaky1|la regla que ya teníamos, aplicada aquí
+~o6enteras|wmenos|qué hipercarga encaja con esa simetría
+~o6dual|o6nueve|sobre dos de estos modelos
+~m15control|m15cinco|sale de no cortar la serie
+~m15control|m15ventana|está ordenado, pero fuera de esa ventana
+~criba14|masas2532|la aplica y falla

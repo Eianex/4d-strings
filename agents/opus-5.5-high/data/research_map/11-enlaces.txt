@@ -310,6 +310,10 @@
 ~d4vueltas|d4meca|lo que hace la materia con esas cuerdas
 ~q213|o6enteras|la misma hipercarga
 ~q213|wmenos|de la misma lista de 807 clases
-~jfijo|n56|el candidato, sin resolver
+~jfijo|c56j|el candidato, ya caído
+~jplano|m15control|allí la serie se ordenó con direcciones libres
+~m15tam|m15control|otra vía: aquí solo tamaños
+~g3ky|reglaky1|la misma regla, relajada: solo cuentan las partículas sin masa
+~g3e6|m610|otra clase sin supersimetría con el Modelo Estándar
 ~jfijo|xFC476E|también cuenta cero, con las fuerzas lejos
 ~orden9|xC14C91|cumple solo si sobran fuerzas

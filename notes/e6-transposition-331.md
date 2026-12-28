@@ -5984,7 +5984,7 @@ Informe: `m15-flavour.md`. **Impuesto:** D = 0, cargas, ley de tamaños supuesta
 
     (c₂/c₁)(c₄/c₃) · v₄₁² v₁₀₀ v₁₀₃ v₁₀₄ v₁₁₃ ≈ 1,   con el producto ≤ 0,0148
 
-Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. *(Corregido en la sección 331: dos son cero exacto y el cociente es 0.)* R8887 es una búsqueda sin éxito, no una prohibición.
+Hace falta un cociente de coeficientes de 67 o más. La ley supuesta da 6,7. *(Corregido en la sección 331: dos son cero exacto y el cociente es 0. Y en la 341: las fuerzas no necesitan 80·87; esa masa W también es cero.)* R8887 es una búsqueda sin éxito, no una prohibición.
 
 **Estabilidad y reservados (R8889).** Ninguno de cuatro puntos aguanta productos más largos sin moverse. 0 de 24 comparaciones dentro de un factor 3. 51 tamaños para 9 medidas: no se predice ninguna masa ligera.
 
@@ -6227,6 +6227,8 @@ Informe: `relations-7.md`. Hipótesis: supersimetría, un axión universal, k_Y 
 
 Con H roto y {Q}, {d}, {L, e}, {u, d} o {W₃, W₃}, ν ≡ 1: nunca 0. **Comprobación, las dos cuentas:** 3445 de 3445 caracteres con H roto (128 más sin D = 0); con parte de H sin romper, 12 de 5201 conjuntos **no** cuadran, 4829 sí y 360 no tienen D = 0. Causa probable de los 12, valores pequeños leídos como cero; sin repetir.
 
+> **Corregido en la sección 339 (integración 40): {2d, e} no es el contenido ligero del 56.** Clase y carga h hay que contarlas a la vez.
+
 **Contenido 56 (R9133, R9134).** {2d, e}: ν ≡ 1 − 14 − 14 = −27 ≡ 0. 38 vevs, 13 cargas rotas, 25 incógnitas; 31 ecuaciones F, rango 25. El U(1) que queda es 2T₃R sobre las familias y el Higgs, con tres singletes netos +1. **F = D = 0 sin resolver; J sin calcular.** FC476E787E1E también da ν = 0, con H roto y k = −2, lejos de las fuerzas (R9130).
 
 ## 338. R9180 a R9189: solo las Q como copias de los planos
@@ -6253,8 +6255,101 @@ Informe: `origin-16.md`. Z₃ simétrico, dos líneas como mucho, tres Q de los 
 | D = 8 con 1/4, 1/6, 1/9 | abierto | sin decidir |
 | cuerdas enrolladas eligen D = 4 / estables como freno de un plano / 2 + 2 y C | apartado / descartado / descartado | sección 336 |
 | «3 divide a las familias» explica el tres | resultado negativo | es el orden de la simetría |
-| contenido 56 / FC476E787E1E | abierto / abierto | J fijo posible, sin resolver / k = −2 |
+| contenido 56 / FC476E787E1E | ~~abierto~~ ver sección 339 / abierto | corregido / k = −2 |
 | Q de los planos: 5/3 / 213 / 216 y 221 | descartado / abierto / abierto | 0, m, m / fuerzas y charm / cargas fraccionarias |
+
+**Vacíos buenos: ninguno.**
+
+## 339. R9280 a R9289: el contenido 56 cae, y fijar J quita el control
+
+Informe: `relations-8.md`. Corrige R9133 y R9134 (sección 337).
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| clase de orden 3 de W y U(1) h sin romper | dos parejas d y dos de dobletes sin masa de W, para todo coeficiente (R9280) | un producto permitido que las una: cota de rango entera, alcanzada a grado 10 |
+| W a grado 10; de 5 a 8 lo que hay calculado, el resto sorteado | 29 de 30 arranques dan cero aislado (R9282), con ρ de 0,94 a 1,36 (R9283) | un cero con ρ < 0,5: 60 arranques, ninguno; sin demostración |
+| coeficientes en una región cerrada con soluciones aisladas | ningún parámetro continuo baja ρ; el dilatón tampoco (R9285) | una dirección plana: entonces ya no es aislado |
+
+**El error.** Una masa de W pide clases que sumen 3 (mód 9) y h que sume 0; una de K, las dos sumas 0. En relations-7 se pedía «suma de clases 0 o 3» y h se sumaba sobre todas las clases. Contado a la vez:
+
+| tipo | masas de W | campos sin masa (clase, h) | compañeros sin masa |
+|---|---:|---|---|
+| Q | 3 | 3 × (6, 0) | – |
+| u | 2 | 3 × (6, +1) | – |
+| d | 6 | 2 × (0, −1), 2 × (6, 0), 1 × (6, −1) | 2 × (0, 0) |
+| L, H_d | 4 | 2 × (0, 0), 1 × (6, 0), 2 × (6, +1) | (0, −1), (3, −1) |
+| e | 9 | 3 × (6, −1), 1 × (0, −1) | (0, +1) |
+
+Las parejas d tampoco reciben masa de K: ≈ 10⁻¹¹ GeV por mezcla. μ no cabe ni en W ni en K, y las tres d no comparten clase (R9281).
+
+**Otros resultados con el criterio antiguo.** R9126: solo para decir que las masas de 36ABA3070535 «caben»; cae por sus ecuaciones. F73D172E8E3C y 0F40EF42D72E (filas de `relations7_hidden.json`, sin ID propio): **sin revisar**. R9130 no lo usa de verdad: todas las cargas están rotas y basta la clase.
+
+**Declarado antes de resolver** (commit f571cd41), con α₃(M_Z) reservado:
+
+| condición | resultado | ¿pasa? |
+|---|---|---|
+| ρ < 0,5 y residuo < 0,1 al añadir un grado | ρ ≥ 0,94; 0,22 a 0,69 | no |
+| cambio de ln J por coeficientes < 5 | mediana 20 (5,9 a 75) | no |
+| reparto entre ramas < 5 | 5,4 a 16,3 | no |
+
+δα₃ ≈ −0,0019 δ ln J: 20 unidades son 0,04. **No hay predicción de α₃** (R9284).
+
+**El dilema (R9285).** Con F y D aislados, los productos neutros son función de los coeficientes y de nada más: J queda fijo y ρ también. Con direcciones planas ρ baja (M15, ρ = 0,26) y J se suelta. Es lo visto en estos casos, no un teorema para todos: falta mirar una dirección plana con J constante.
+
+**U(1) sobrante (R9286, R9287).** Al romper h con campos de clase 0, ν' = I₊ + I₋ − 1 ≥ 1. Si se rompe a ⟨φ⟩ ≪ M_s, J cambia en |φ|²/M_s² ≈ 10⁻⁴ a 10⁻²: esa regla sola no impide predecir J.
+
+## 340. R9200 a R9213: N(E₆⁴) sin supersimetría, con el Modelo Estándar en el punto
+
+Informe: `nosusy-e6.md`. Hipótesis: D = 4, giro (⅓,⅓,⅓) derecho, h de orden 2 con (−1)^F y cargas, punto E₆; cargas enteras de los estados **sin masa**; Y en los U(1).
+
+| filtro | cuerdas |
+|---|---:|
+| lista completa, salvo simetría (R9200) | 29 130 |
+| con SU(3) × SU(2) × U(1) | 15 906 |
+| índice 3 en (3,2) | 11 137 |
+| tres familias exactas, cargas enteras, k_Y ≤ 17/3, sin taquión (R9205) | 3343 |
+| sin materia extra protegida por las mitades | 339 |
+| y con masas permitidas (R9207) | 211 |
+| y con las tres fuerzas (R9209) | **0** |
+
+- **k_Y (R9201 a R9203).** w² = 7/6 + k_Y/2, con w en el dual de las raíces de L. Si los estados sin masa llevan w a L₀₀ (la parte de L que V respeta), w² es par, k_Y ≡ 5/3 (mód 4), y 5/3 significa w² = 2: una raíz de gauge, SU(5). **Alcance del argumento, contado al integrar en las cuerdas con SU(3) × SU(2) × U(1):**
+
+| lado izquierdo | cuerdas | demostrado | solo enumerado |
+|---|---:|---:|---:|
+| E₈ × E₈ × E₆ | 873 | 846 (96,9 %) | 27 |
+| N(E₆⁴) menos A₂ | 15 906 | 15 426 (97,0 %) | 480 |
+
+  La enumeración es exacta y completa en los dos: 5/3 no sale en ninguna. Con cargas fraccionarias emparejadas no se ha buscado.
+- **Familias enteras (R9204).** Con Q, u, d, L, e y Green–Schwarz a nivel 1, determinante (3k_Y − 17)/4: n familias, con n libre. El tres no sale de aquí.
+- **Mitades (R9206).** Todo escalar sin masa es par bajo el Z₂ dual de h: las dos mitades no forman masas entre sí.
+- **Fuerzas (R9208).** Parejas Q necesarias, en pasos de ¼: 2 (k_Y = 3), 2,25 (17/3), 2,75 (29/3). *Repetido a mano al integrar:* 1,8, 2,1 y 2,7. La lista tiene 0, 1, 3 o 4, y las de 3 o 4 dejan siempre algo prohibido. La mejor falla por 4,35 en 1/α.
+- **Vacío (R9210, R9212, R9213).** En el origen, al menos 102 multipletes de más sin masa. En la cuerda (0, 17, 47, 9, 20), 35 de 35 escalares negativos y pendiente −55 en una dirección con color.
+- **R9088 confirmado** por un segundo programa de la misma línea (R9211).
+
+## 341. R9100 a R9107: M15, el choque venía de una masa que es cero
+
+Informe: `m15-balance.md`. **Solo tamaños:** F = 0 sin resolver, ningún vacío. Corrige R8886 y R8887 (sección 327).
+
+- **El cero (R9100).** 13·13·(80·87)² y sus dos variantes, en la masa de la pareja W: 400 de 400 órdenes sin ninguna pieza. De ahí salía «las fuerzas necesitan 80·87».
+- **El punto (R9102, R9107).** 80 ≈ 2·2·13·37·48.1²·86·110 / 68 equilibra a la vez F(117.0) (contra 68·80) y F(88.0) (por 69·87, contra 80·87). Queda un factor 4 para cuatro coeficientes; antes, 67. Los dos productos son de grado 9 y 11 y no están calculados.
+
+| condiciones | violación |
+|---|---:|
+| fuerzas, D y las 28 F | 0,0 |
+| y el protón (R9103) | 0,43: 1/α falla 0,74, admitido 0,5 |
+| lo mismo, con productos de cualquier grado y sin mover el punto (R9104) | 4,54 |
+
+- **Reservados (R9105):** 2 de 8 dentro de un factor 3, sin valor de señal.
+- **La prueba barata (R9106).** Si un orden de los campos no deja ninguna pieza, el coeficiente es cero: segundos. Vale con dos campos twist como mucho. Hay que pasarla por F **y por las masas** antes de buscar.
+
+| clase | estado | motivo |
+|---|---|---|
+| contenido 56 con {2d, e} y un U(1) | descartado como Modelo Estándar | sección 339 |
+| «un vacío aislado predice J» | apartado | sin control de la serie |
+| dirección plana con J constante | abierto | en marcha |
+| giro derecho de orden 3 sobre N(E₆⁴), cargas enteras | descartado para el Modelo Estándar | fuerzas contra mitades |
+| lo mismo sobre E₈ × E₈ × E₆ | descartado, sin cambios | R9088, R9211 |
+| M15 | abierto, como laboratorio | protón por poco; no estable en grado |
 
 **Vacíos buenos: ninguno.**
 
@@ -6270,7 +6365,9 @@ Informe: `origin-16.md`. Z₃ simétrico, dos líneas como mucho, tres Q de los 
 
 ## Siguiente paso
 
-**Lo primero (origen, sección 335).** La función de dos puntos de los (9, 9) de D = 8 a tamaño cualquiera del plano, con SU(9)² × U(1)² (+84,0) como control: un valor negativo haría caer a D = 8 a un lazo. Después, el giro de 1/6 en D = 8 con el recuento de `origin18_nine.py`. **(Relaciones, sección 337)** F = D = 0 en el contenido 56, en el vacío del U(1): 25 incógnitas; ver si los valores son pequeños, calcular J y encender un singlete ±1; repetir los 12 conjuntos que no cuadran. **(Q de los planos, sección 338)** En papel: ¿puede dar masa al charm el mismo Higgs que sale ligero solo? Oscilador en el plano sin línea o tercera línea. En marcha: `origin-19`, `nosusy-e6`, `m15-balance`.
+**Lo primero (relaciones, sección 339).** En los vacíos guardados de M15, buscar una dirección plana que baje ρ y a lo largo de la cual J no cambie: un programa lineal sobre exponentes, sin sorteos (`relations-9`, en marcha). Repetir la cuenta por clase **y** carga en F73D172E8E3C y 0F40EF42D72E antes de volver a citarlos. **(Sin supersimetría, sección 340)** En papel: ¿se puede evitar k_Y ≥ 3 con cargas fraccionarias confinadas? Exigir 5/3, tres familias en una mitad y que toda carga fraccionaria lleve carga del mismo grupo oculto. No ampliar la lista a más retículos antes. **(M15, sección 341)** Calcular 2·2·13·37·48.1²·86·110 en F(117.0) (grado 9) y el mismo por 69·87 en F(88.0) (grado 11); y pasar la regla de órdenes por las masas de los demás modelos. En marcha: `origin-19`, `relations-9`, `planes-charm`.
+
+Anteriores (28 de diciembre, séptima entrada): **Lo primero (origen, sección 335).** La función de dos puntos de los (9, 9) de D = 8 a tamaño cualquiera del plano, con SU(9)² × U(1)² (+84,0) como control: un valor negativo haría caer a D = 8 a un lazo. Después, el giro de 1/6 en D = 8 con el recuento de `origin18_nine.py`. **(Relaciones, sección 337)** F = D = 0 en el contenido 56, en el vacío del U(1): 25 incógnitas; ver si los valores son pequeños, calcular J y encender un singlete ±1; repetir los 12 conjuntos que no cuadran. **(Q de los planos, sección 338)** En papel: ¿puede dar masa al charm el mismo Higgs que sale ligero solo? Oscilador en el plano sin línea o tercera línea. En marcha: `origin-19`, `nosusy-e6`, `m15-balance`.
 
 Anteriores (28 de diciembre, sexta entrada): **Lo primero (origen, sección 332).** En los modelos Z₃ supersimétricos guardados, buscar Q en los tres planos y u ligeras en puntos fijos; escribir la matriz de orden 4, Q u h s, y ver si su rango y sus masas salen de los puntos ocupados, sin coeficientes elegidos. Si ninguna u ligera puede estar en puntos con Q en los planos, p² = 2 cae también para las Q. **(Sin supersimetría, sección 333)** La lista completa de `nosusy_z3_class.py` con el lado izquierdo N(E₆⁴), pidiendo SU(3) × SU(2) con tres familias, pendiente positiva y alguna pareja que no sea 5 + 5̄; y, en la 1159, qué levanta las cuatro direcciones planas. **(D = 8, sección 334)** SU(9)² × U(1)² a orden 8: los cuadrados limpios y sus 2¹⁷ mitades. En marcha: `origin-16`, `relations-7`, `m15-balance`.
 

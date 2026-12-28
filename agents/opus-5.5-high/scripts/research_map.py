@@ -154,6 +154,9 @@ VERDICT = {
     "55": ("O", "Pasa los tres filtros a la vez, pero aun con todos los campos encendidos le quedan cuatro pares sin masa. Sin decidir.",
            "Su punto de equilibrio con la trialidad bariónica existe, pero hay que encender dos componentes del mismo campo oculto. "
            "Al exigir las condiciones una a una quedan de 9 a 11 pares sin masa. ", "R7098; R7102"),
+    "56": ("O", "Abierto, candidato sin resolver: es el único con las fuerzas en su sitio donde un equilibrio podría fijar el número J.",
+           "Con dos parejas d y una e ligeras tiene 25 condiciones para 25 incógnitas y conserva una fuerza U(1), que actúa como la mano derecha del isospín, con tres neutrinos derechos. "
+           "No se ha resuelto el equilibrio ni se ha calculado J. ", "R9133; R9134"),
     "65": ("X", "Descartado por cálculo: aun con todos los campos encendidos deja seis pares sin masa, contando términos de hasta seis campos.",
            "Se comprobó en las doce variantes de su simetría. Términos con más campos no se han mirado. ", "R7098; R7204"),
 }  # fmt: skip
@@ -255,6 +258,7 @@ def contents():
             refs += [REP + "local-wide-proton.md"] * (key == "37")
             refs += [REP + "local-a2cubed-37.md"] * (key == "37")
             refs += [REP + "local-triality-old.md"] * (key == "47")
+            refs += [REP + "relations-7.md"] * (key == "56")
             refs += [REP + "local-plane-exchange.md"] * (key == "10")
             refs += [REP + "relations-2.md"] * (key == "10")
             refs += [REP + "local-z4r-scan.md", "R7473", "R7474"] * (key == "10")
@@ -283,7 +287,7 @@ def contents():
                 refs,
                 reason,
                 text.strip(),
-                "24–27 dic" if key == "10" else "24–25 dic" if key in ("26", "30", "31", "37", "47") else "24 dic",
+                "24–27 dic" if key == "10" else "24–28 dic" if key == "56" else "24–25 dic" if key in ("26", "30", "31", "37", "47") else "24 dic",
             )
         )
     for g, (state, name, reason, text) in groups.items():
@@ -326,7 +330,8 @@ WIDE = {
                      "búsqueda sin éxito, no una prueba. " + FORCES.format("2,51"),
                      ["lr-protected.md", "R7241; R7245", *WALK, "R7220; R7225", "local-tuned-higgs.md", "R7325", "local-wide-tests.md", "R6891", "local-wide-proton.md", "R6975"]),
     "FC476E787E1E": ("O", "Abierto: pasa la prueba del techo solo con siete u ocho campos por término, y nadie ha buscado aún su vacío.",
-                     FORCES.format("2,30"), [*WALK, "R7220", "local-wide-tests.md", "R6891"]),
+                     FORCES.format("2,30") + "Es el único contenido guardado con tantas condiciones como incógnitas y todo su grupo oculto roto, pero con la materia ligera que pide las fuerzas quedan muy lejos (estimación). ",
+                     ["relations-7.md", "R9130", *WALK, "R7220", "local-wide-tests.md", "R6891"]),
     "1D979620E344": ("A", "Apartado: no pasa la prueba del techo con el Higgs del top ligero, hasta ocho campos.", CEILING + FORCES.format("2,06"),
                      [*WALK, "R7221", "local-wide-tests.md", "R6891", "local-wide-proton.md", "R6973"]),
     "B8CDD4279DA2": ("A", "Apartado, con el motivo por repetir: resuelto el equilibrio hasta grado 8, siempre queda alguna pareja sin masa; pero ese cálculo usó una regla que quitaba términos verdaderos.",

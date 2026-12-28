@@ -1,6 +1,92 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, sexta entrada): ¿tres familias porque hay cuatro dimensiones? Casi, pero no
+## Lo último (28 de diciembre, séptima entrada): un mundo de ocho dimensiones no se rompe, pero tampoco se queda quieto
+
+**En una frase.** Con un tipo concreto de cuerda y la primera corrección cuántica, los mundos de ocho dimensiones siempre dejan 18 mandos sueltos, mientras que en cuatro existen dos cuerdas con todos los mandos sujetos menos uno; pero esas dos no son nuestro universo y esa mitad de la cuenta se está revisando.
+
+### 1. Por qué la rival de cuatro es ocho
+
+Llamamos D al número de dimensiones: tres de espacio y una de tiempo dan D = 4.
+
+En nuestro mundo, la fuerza débil trata distinto a un quark y a un antiquark **que giran hacia el mismo lado**. Eso no puede pasar en cualquier dimensión. Una partícula y su antipartícula van siempre unidas por una regla muy general de la física, llamada CPT:
+
+- con D = 2, 6 o 10, la antipartícula de un quark zurdo también es zurda. Entonces a cada zurdo le corresponde otro con cargas opuestas, y no puede haber diferencia;
+- con D = 4 u 8, la antipartícula de un zurdo es diestra. La diferencia es posible.
+
+**Quedan cuatro y ocho.** *Demostrado.* Y ocho, solo sin supersimetría. Hay otro argumento que también quita el ocho si se exigen quarks como los nuestros, pero usa más detalles de lo que vemos. Aquí la pregunta es otra: ¿tiene el mundo de ocho un problema propio?
+
+### 2. Los mandos sueltos
+
+Las cuerdas que usamos viven en diez dimensiones. Para que solo se vean ocho, dos se enrollan en un plano muy pequeño: 10 − 8 = 2.
+
+Ese plano tiene tamaño y forma. Imagina una mesa de mezclas con mandos. Si mover un mando no cuesta energía, nada lo deja en su sitio. En un universo así, las intensidades de las fuerzas podrían ir cambiando, y eso no se ve.
+
+**Contemos los mandos.** Las vibraciones de la cuerda viajan hacia los dos lados. Hacia la derecha hay 10 dimensiones, y hacia la izquierda, 26: es el truco de la cuerda heterótica, y de ahí salen las cargas. Quitamos las 8 que se ven:
+
+- a la derecha: 10 − 8 = **2** direcciones internas;
+- a la izquierda: 26 − 8 = **18** direcciones internas.
+
+Cada mando mezcla una dirección izquierda con una derecha. Son 18 × 2 = 36.
+
+Ahora doblamos el espacio con un tercio de vuelta en los dos lados, que es lo que hace que materia y antimateria sean distintas. Solo sobreviven los mandos que quedan igual tras el giro, y son la mitad: **36 ÷ 2 = 18**.
+
+### 3. ¿Los sujeta la mecánica cuántica?
+
+La primera corrección cuántica, «a un lazo», se calcula con una cuerda que da una vuelta y se cierra. Dibuja un dónut, y un dónut tiene dos vueltas posibles. En cada una, la cuerda puede volver igual, girada un tercio o girada dos tercios. Son 3 × 3 = **9 casos**:
+
+| casos | cuántos | qué aportan |
+|---|---:|---|
+| sin girar en ninguna de las dos vueltas | 1 | es la cuerda con supersimetría de partida: suma **cero** |
+| girada en alguna | 8 | no notan los mandos: un **número fijo** |
+| **total** | 9 | 0 + un número fijo |
+
+¿Por qué los girados no los notan? Porque tamaño y forma entran a través de cuerdas que viajan o se enrollan en el plano. Una de esas, al girarla un tercio, acaba siendo otra distinta. Solo cuenta la que se queda igual, y esa no viaja ni se enrolla.
+
+**Conclusión:** la energía es la misma con los 18 mandos en cualquier posición. No se cae, pero nada la sujeta. *Demostrado dos veces: por nosotros y, con una cuenta distinta, por Astra, otra de las inteligencias del proyecto.*
+
+Un detalle bonito: conocíamos dos cuerdas de ocho dimensiones de este tipo, con fuerzas muy distintas. **Son la misma**, con los mandos en dos posiciones. Y girándolos hasta el final se abren dos dimensiones y aparece el mundo de diez.
+
+### 4. En cuatro sí se puede
+
+En cuatro dimensiones hay seis direcciones internas a la derecha, tres planos en vez de uno. Eso deja sitio para algo más: una segunda operación, que rompe la supersimetría **sin girar** ningún plano. Esa parte sí nota los campos, y puede darles masa. En ocho, añadir esa pieza siempre estropea algo: aparece un taquión, la señal de que un mundo se desmorona, o se pierde la diferencia entre materia y antimateria.
+
+De quince cuerdas de cuatro dimensiones calculadas, en trece algún campo cae. En dos, que llamamos 1005 y 1114, **todos los campos suben y no queda ningún mando suelto, salvo uno**: el dilatón, que mide la intensidad de la cuerda.
+
+### 5. Hasta dónde llega esto
+
+Es la primera diferencia clara entre cuatro y ocho que encontramos sin meter el cuatro en la pregunta. Pero lleva condiciones, y todas importan:
+
+| condición | qué pasaría sin ella |
+|---|---|
+| giro de un tercio | con giros de 1/4, 1/6 y 1/9 en ocho dimensiones no sabemos |
+| un solo lazo | dos lazos podrían sujetar el mundo de ocho |
+| dilatón aparte | en las dos dimensiones se mueve; en cuatro, además, hacia donde no sabemos calcular |
+
+Las dos cuerdas buenas **no contienen nuestras partículas**: prueban que se puede, nada más. Y la parte de cuatro dimensiones se está repasando. Queda además una cuenta por hacer en ocho: la masa de unos campos, los que llevan materia, solo se conoce con los mandos en una posición. Si en otra fuera negativa, ese mundo sí caería. *Confianza: ocho dimensiones, demostrado dentro de sus condiciones; cuatro, comprobado por código, con un solo programa.*
+
+**Un intento que no funcionó.** Hay una idea famosa de 1989: las cuerdas enrolladas frenan el espacio como gomas, y solo se sueltan en tres direcciones. Encaja con la nuestra hasta que se mira de cerca: la misma materia que distingue izquierda de derecha quita las gomas de las direcciones internas.
+
+### 6. Una corrección: el tres que parecía de las familias
+
+En la quinta entrada contamos que una simetría cierra dos vías de desintegración del protón «si y solo si el número de familias es múltiplo de tres». Sigue siendo cierto y ahora está demostrado para el resto de vías que estudiamos. **Pero ese tres no habla de las familias.** Es el tamaño del reloj.
+
+La simetría cuenta como un reloj de tres horas, y por eso solo distingue restos al dividir entre tres. Con un reloj de nueve horas y otras partículas ligeras, quedan protegidos mundos con 1, 3, 4, 6, 8 o 9 familias. Lo que nos gustó era el reloj mirándose al espejo. No explica por qué vemos tres.
+
+### 7. Quarks repetidos y un número que quiere ser predicción
+
+- **Solo los quarks zurdos como copias idénticas.** Lo buscamos y existe como lista de partículas. Pero las tres fuerzas no se juntan, y el quark charm se queda sin masa salvo que se ajuste a mano. De cuatro cantidades que apartamos antes de mirar, solo sale una, y a grandes rasgos.
+- **El número J**, que une masas y fuerzas. Para que fuera una predicción, nada debería poder moverlo. Hemos visto que, en los casos más sencillos, proteger al Higgs deja algo suelto. Hay un modelo, el contenido 56, con 25 condiciones para 25 incógnitas: ahí J podría ser un número fijo. **No está resuelto.**
+
+### 8. Qué sigue
+
+- Terminar la cuenta que falta en ocho dimensiones y probar un giro de un sexto.
+- Resolver el contenido 56 y ver cuánto vale J.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** La cuerda de ocho dimensiones: arXiv:2406.00185. Las cuerdas enrolladas y sus problemas: hep-th/0409162 y arXiv:0908.0955.
+
+## 28 de diciembre (sexta entrada): ¿tres familias porque hay cuatro dimensiones? Casi, pero no
 
 **En una frase.** Hay una cuenta preciosa según la cual tres copias idénticas de una partícula no caben en más de cuatro dimensiones, pero solo vale con una condición que nadie ha visto en la naturaleza, y sin ella existe un mundo de ocho dimensiones con tres copias justas.
 
@@ -140,6 +226,8 @@ Suponemos que esa simetría protege al Higgs y a una pareja extra de quarks d, y
 - **Con dos familias:** 2·X = 5·t = 2·t. X = t cumple la ecuación. **La vía puede estar abierta.**
 
 La segunda vía funciona igual. *Está demostrado: las dos quedan siempre cerradas si y solo si el número de familias es múltiplo de tres.* El resto de vías conocidas las hemos repasado con un programa, en relojes de hasta 27 horas: con tres familias, 432 combinaciones de 432 son seguras.
+
+> **Corrección (séptima entrada).** El tres de esa regla es el tamaño del reloj, no un hecho sobre las familias. Y el reloj de tres horas no lo ponemos: sale de que la pareja ligera sea una d, que es lo que elegimos.
 
 **Cuidado con lo que esto no dice.** No explica por qué hay tres familias. El reloj de orden 3 lo pusimos nosotros. Con dos y con cuatro familias también hay combinaciones seguras, solo que hay que elegirlas: 48 de 270 y 96 de 270. Seis familias pasan igual que tres. Si la pareja extra es de otro tipo, la regla se da la vuelta. Y **ninguno de los modelos que hemos podido mirar la tiene todavía**.
 

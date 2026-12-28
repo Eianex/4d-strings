@@ -5,7 +5,6 @@ Run: python FILE kind OUT.pkl     (kinds: see origin25_frames.FAM)
 """
 import pickle
 import sys
-from fractions import Fraction as Fr
 from itertools import islice
 
 import numpy as np

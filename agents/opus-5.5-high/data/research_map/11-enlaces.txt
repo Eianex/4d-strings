@@ -348,3 +348,9 @@
 ~d4cuartos|d4mitadnos|allí falta el freno; aquí falla la energía de partida
 ~jqdl|pesadas|la misma escala, por otro camino
 ~jsin|fuerzaprot|las mismas desigualdades
+~lambdapos|qasim|la misma condición, con supersimetría
+~mezclas|qasim|falta saber si el equilibrio fija la mezcla
+~reglab|d4puntos|el corte de abajo acierta en los 51 casos claros
+~g3cero|fijoluz|la cancelación que pedía
+~iguales|sincomp|las mismas fuerzas, otra prueba
+~desierto|pesadas|la otra salida: compañeras pesadas

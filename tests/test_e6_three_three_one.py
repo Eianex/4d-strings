@@ -5122,3 +5122,66 @@ def test_r9600_r9654_stored_data_of_integration_45():
     for name in ("nosusy-quarter", "relations-11", "m25-paper", "asym-planes-2", "origin-22"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 45" in text
+
+
+def test_r9560_r9710_stored_data_of_integration_46():
+    """Integration 46: count B, D = 6, scales of the top and the Higgs, no zero at one loop."""
+    from pathlib import Path
+
+    # R9563, R9564, R9567: the count B against the fall
+    rows = _stored("origin23_rule")
+    least = {}
+    for x in rows:
+        b = 16 + 2 * x[3] + x[4] / 2 - x[5] / 2
+        old = least.get(x[0], (99, 1e9))
+        least[x[0]] = (min(old[0], b), min(old[1], x[6]))
+    assert (len(rows), len(least)) == (1235, 185)
+    low = [m for b, m in least.values() if b <= -16]
+    high = [m for b, m in least.values() if b >= 24]
+    middle = [m for b, m in least.values() if -16 < b < 24]
+    assert (len(low), max(low) < 0, len(high), min(high) > 0) == (154, True, 16, True)
+    assert (sum(m > 0 for m in middle), sum(m < 0 for m in middle)) == (6, 9)
+    points = _stored("origin23_points").values()
+    assert Counter(r["T"] for r in points) == {1: 15, 2: 39}
+    assert max(r["lowest"] for r in points) < -8
+    three = [r for r in points if 3 in r["families"].get("SU(5)", [])]
+    assert len(three) == 1 and round(three[0]["lowest"], 1) == -65.3
+    # R9568, R9569: the pair "neutral" is (scalars, fermions)
+    six = Counter((r["susy"], *r["neutral"]) for r in _stored("origin23_six"))
+    assert six == {(False, 0, 0): 13, (False, 4, 0): 10, (True, 0, 4): 11}
+    # R9683 to R9686, R9688, R9690
+    data = _stored("relations12")
+    alone, desert = data["scales"]["P1 log10 of the scale in GeV, error"], data["scales"]["P2"]
+    names = ("lambda = (g2^2 + gY^2)/8", "y_t = g2", "lambda = 0", "g2 = g3")
+    scales = [alone[k][0] for k in names]
+    assert [round(x, 1) for x in scales] == [4.1, 8.1, 10.4, 16.5]
+    assert min(b - a for a, b in zip(scales, scales[1:], strict=False)) > 0.5
+    assert round(desert["sigmas"], 1) == -3.8 and round(desert["y_t/g2, y_t/g3"][0], 2) == 0.78
+    met = [x for x in data["scales"]["P3"] if x["meets"]]
+    ratios = [x["y_t/g2, y_t/g3"][0] for x in met]
+    assert len(met) == 6 and 0.08 < min(ratios) and max(ratios) < 0.2
+    assert min(x["c2"] for x in met) > 0
+    plain = data["without supersymmetry, 603 hypercharges"]
+    assert (plain["with Q u H without vevs"], plain["one kind of Q and u"]) == (467, 71)
+    assert len(plain["r=0"]) == 94
+    # R9705, R9707
+    zero = _stored("higgs_zero_summary")
+    assert (zero["origin"]["exact zeros"], zero["origin"]["doublets"]) == (0, 2834)
+    assert (zero["origin"]["negative doublets"], zero["vacua"]["solved exactly"]) == (770, 536)
+    whole = zero["vacua"]["doublets in vacua with the Standard Model unbroken"]
+    assert len(whole) == 15 and min(x[0] for x in whole) > 4.5
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("origin23_test.py", "relations12_test.py", "higgs_zero_test.py")
+    for args, said in (
+        (["-m", "pytest", "-q", "-o", "addopts=", *names], "16 passed"),
+        (["origin23_neutral.py"], "10 strings: susy False neutral scalars 4 neutral fermions 0"),
+    ):
+        run = subprocess.run(
+            [sys.executable, *args], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("origin-23", "relations-12", "higgs-zero", "nosusy-half", "origin-22"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 46" in text

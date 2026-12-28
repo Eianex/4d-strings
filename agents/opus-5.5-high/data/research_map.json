@@ -1,13 +1,13 @@
 {
  "date": "2026-12-28",
  "counts": {
-  "vivo": 17,
-  "en reserva": 119,
+  "vivo": 18,
+  "en reserva": 121,
   "resultado": 93,
-  "descartado": 201,
-  "apartado": 410,
+  "descartado": 204,
+  "apartado": 411,
   "abierto": 185,
-  "candidato": 7,
+  "candidato": 8,
   "fuera de alcance": 19
  },
  "nodes": [
@@ -1633,12 +1633,15 @@
     "R9520",
     "R9531",
     "R9533",
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9560",
+    "R9568",
     "notes/astra-flat-trace.md",
     "R2415",
     "R2420"
    ],
    "reason": "Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen al menos tres cuerdas; no es una ley, y ninguna es el Modelo Estándar. Tomada a la letra, elige mundos donde nada pesa.",
-   "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados."
+   "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias y comprobada por dos métodos: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados."
   },
   {
    "id": "d4mitad",
@@ -1647,17 +1650,20 @@
    "state": "vivo",
    "certainty": "calculado con código",
    "name": "Cuatro dimensiones con media vuelta de los tres planos, como ejemplo",
-   "cases": "SU(6)² × SU(5)² × U(1)⁴; cuatro familias de SU(5); 22 de 185 espectros con todo hacia arriba",
+   "cases": "SU(6)² × SU(5)² × U(1)⁴; cuatro familias de SU(5); masas² +25,9 y +101,9 por dos métodos; 22 de 185 espectros con todo hacia arriba",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-22.md",
     "R9521",
     "R9524-R9527",
     "agents/opus-5.5-high/reports/nosusy-half.md",
-    "R9581"
+    "R9581",
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9560-R9562",
+    "R9565"
    ],
    "reason": "Vivo solo como ejemplo de cuerda de cuatro dimensiones con todo sujeto a un lazo menos el dilatón. No es candidato a nuestro mundo.",
-   "text": "Tiene cuatro familias, no tres. Sus 240 escalares suben y no quedan campos sin carga. La sujeción es a primer orden cuántico y la energía no es cero, así que el dilatón se mueve. Es una muestra, no una lista completa. Lo que la hace tan firme es lo que la descarta como nuestro mundo: nada puede encenderse."
+   "text": "Tiene cuatro familias, no tres. Sus 240 escalares suben y no quedan campos sin carga; un segundo método de la misma línea da las mismas masas. La sujeción es a primer orden cuántico y la energía no es cero, así que el dilatón se mueve. Es una muestra, no una lista completa. Lo que la hace tan firme es lo que la descarta como nuestro mundo: nada puede encenderse."
   },
   {
    "id": "d4mitadnos",
@@ -1693,24 +1699,27 @@
     "R9591"
    ],
    "reason": "Descartada: cae, y sus quarks no pueden tener masa.",
-   "text": "Tiene las tres fuerzas, cargas enteras y tres familias completas, contadas en neto. Las masas de sus escalares salen de un programa todavía sin integrar."
+   "text": "Tiene las tres fuerzas, cargas enteras y tres familias completas, contadas en neto. Las masas de sus escalares se han repetido el 28 de diciembre y salen iguales."
   },
   {
    "id": "fijoluz",
    "parent": "d4fija",
    "type": "condition",
    "state": "resultado",
-   "certainty": "argumento físico o estimación",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Todo sujeto y un Higgs ligero no van juntos",
-   "cases": "2818 dobletes de Higgs en 846 cuerdas; el menor, 0,03; harían falta 10⁻²⁷",
+   "cases": "2834 dobletes de Higgs en 846 cuerdas; el menor, 0,01; harían falta 10⁻²⁷",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-half.md",
     "R9583",
     "R9589",
-    "R9590"
+    "R9590",
+    "agents/opus-5.5-high/reports/higgs-zero.md",
+    "R9704",
+    "R9705"
    ],
-   "reason": "Resultado, con un argumento físico: si no queda nada que ajustar, un Higgs tan ligero como el medido pide una cancelación exacta que no conocemos.",
+   "reason": "Resultado: si no queda nada que ajustar, un Higgs tan ligero como el medido pide una cancelación exacta, y con el tercio de vuelta no la hay a primer orden.",
    "text": "Un criterio que elija cuatro dimensiones exigiendo que nada se mueva elige mundos sin masas. Tiene que permitir que algo cargado se encienda y se frene solo. Es el conocido problema de la jerarquía visto desde la cuerda."
   },
   {
@@ -1738,20 +1747,55 @@
   {
    "id": "d4a16",
    "parent": "d4fija",
-   "type": "question",
-   "state": "abierto",
+   "type": "model",
+   "state": "descartado",
    "certainty": "calculado con código",
    "name": "Media vuelta en otro punto, con tres familias",
-   "cases": "un espectro con tres familias de SU(5); 380 escalares sin masa calculada",
+   "cases": "un espectro con tres familias de SU(5); 380 escalares; los peores, masa² −65",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-22.md",
     "R9530",
     "agents/opus-5.5-high/reports/nosusy-half.md",
-    "R9586"
+    "R9586",
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9566"
    ],
-   "reason": "Abierta: existe el contenido, pero no se sabe si cae.",
-   "text": "Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un Higgs. Importa solo para la elección de cuatro dimensiones. Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Sus masas se están calculando."
+   "reason": "Descartada: esa cuerda cae a primer orden cuántico, por un margen cientos de veces mayor que el error.",
+   "text": "Aunque aguantara, no sería nuestro mundo: en esta clase no se puede encender un Higgs. Importa solo para la elección de cuatro dimensiones. Se encontró buscándolo. En la misma muestra salen también 0, 1, 4 y 7 familias, así que el tres no es especial ahí. Que caiga esta cuerda no prueba que las tres familias sean imposibles con media vuelta."
+  },
+  {
+   "id": "d4puntos",
+   "parent": "d4fija",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Media vuelta en los puntos D₄A₁² y A₁⁶, en general",
+   "cases": "54 espectros guardados: 15 y 39; caen los 54",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9564",
+    "R9567"
+   ],
+   "reason": "En reserva: todo lo guardado cae, pero es una muestra, no una lista completa.",
+   "text": "Son los únicos puntos donde caben tres familias con este giro. La materia que hace falta para llegar a tres es la misma que empuja los campos hacia abajo: es una lectura, no una prueba. Se reabre si aparece un espectro nuevo con el recuento B alto."
+  },
+  {
+   "id": "reglab",
+   "parent": "d4mitad",
+   "type": "condition",
+   "state": "candidato",
+   "certainty": "calculado con código",
+   "name": "Un recuento que ordena qué cuerdas caen: el número B",
+   "cases": "B = 16 + 2V + S/2 − T/2; por debajo de −16 caen 205 de 205",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9562-R9564"
+   ],
+   "reason": "Candidata a regla: separa los casos claros contando partículas sin masa, y en medio hay que calcular.",
+   "text": "V cuenta portadores de fuerza, S campos y T partículas de materia creadas por el giro. Los primeros sujetan y las últimas tiran. Falta acotar lo que hacen las partículas con masa. El corte de arriba, 24, no se ha podido probar fuera del punto D₆."
   },
   {
    "id": "d4cuartos",
@@ -1934,7 +1978,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Podría una cuerda de seis dimensiones sujetarse del todo?",
-   "cases": "unas 34 candidatas en una muestra corta",
+   "cases": "34 candidatas en una muestra corta y de una sola clase de giro; fallan las 34",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-20.md",
@@ -1942,10 +1986,13 @@
     "agents/opus-5.5-high/reports/origin-21.md",
     "R9433",
     "agents/opus-5.5-high/reports/origin-22.md",
-    "R9532"
+    "R9532",
+    "agents/opus-5.5-high/reports/origin-23.md",
+    "R9568",
+    "R9569"
    ],
    "reason": "Abierta: seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, no porque caigan.",
-   "text": "Las candidatas tienen 512 campos girados o más cuya masa se está calculando. En el punto mirado antes unos campos suben y otros bajan; faltaría ver si un giro quita los que bajan. Si existiera un ejemplo, la elección de cuatro dimensiones descansaría solo en que la materia se distingue de la antimateria: es un hecho medido, pero lo ponemos nosotros."
+   "text": "Las 34 ya están calculadas. En 11, supersimétricas, nada queda sujeto. Las otras 23 caen, y ya antes de contar correcciones cuánticas tienen un término que las empuja. No es una exclusión: falta probar que ese término sea obligado. Si existiera un ejemplo, la elección de cuatro dimensiones descansaría solo en que la materia se distingue de la antimateria: es un hecho medido, pero lo ponemos nosotros."
   },
   {
    "id": "d4vueltas",
@@ -4106,7 +4153,7 @@
     "R9493"
    ],
    "reason": "Abierto: a un lazo algunas de estas cuerdas tienen todos sus escalares hacia arriba, pero ninguna sujeta el dilatón, y ninguna de las que contienen el Modelo Estándar da a la vez masas, fuerzas y estabilidad.",
-   "text": "En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. Nada protege a un Higgs ligero. Las masas a un lazo se obtienen ya contando, sin integrales. Solo se han mirado a fondo dos lados izquierdos de unos treinta."
+   "text": "En los sectores que crea ese giro, el lado derecho basta para prohibir taquiones y acoplos de tres campos. De cuatro dimensiones en adelante es el único giro que lo consigue, si se impone que la supersimetría se rompa con el signo de los fermiones. No elige cuatro dimensiones: en dos hay más casos. De 15 cuerdas con masas calculadas, 13 tienen algún escalar que cae. Nada protege a un Higgs ligero. Las masas a un lazo se obtienen ya contando, sin integrales, y desde el 28 de diciembre con números exactos. Solo se han mirado a fondo dos lados izquierdos de unos treinta."
   },
   {
    "id": "g3e6",
@@ -4163,7 +4210,7 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M22",
-   "cases": "(3, 23, 23, 3, 3); 120 escalares, masas² 16,7 y 28,1; k_Y = 19/6",
+   "cases": "(3, 23, 23, 3, 3); 120 escalares, masas² 16,683 y 28,074; k_Y = 19/6",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
@@ -4182,7 +4229,7 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M23",
-   "cases": "(23, 23, 23, 3, 18); 90 escalares, masas² 14,8 y 31,9; k_Y = 8/3 o 14/3",
+   "cases": "(23, 23, 23, 3, 18); 90 escalares, masas² 14,785 y 31,870; k_Y = 8/3 o 14/3",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
@@ -4212,7 +4259,112 @@
     "R9606"
    ],
    "reason": "Viva como clase, sin ningún modelo bueno: es donde se puede encender un Higgs sin que la energía de partida baje de cero, pero hoy ninguna cuerda deja justo color y electromagnetismo.",
-   "text": "Entre los tres giros que quitan ellos solos los taquiones es el único con las dos cosas aseguradas. Eso no excluye otros giros ni deduce las tres familias. La propia carga de un campo lo frena. Lo encendido vale entre centésimas y el doble de la escala de la cuerda, y haría falta 10⁻¹⁵. La pregunta siguiente es si alguna simetría puede dar masa exactamente cero a un doblete de Higgs a un lazo."
+   "text": "Entre los tres giros que quitan ellos solos los taquiones es el único con las dos cosas aseguradas. Eso no excluye otros giros ni deduce las tres familias. La propia carga de un campo lo frena. Lo encendido vale entre centésimas y el doble de la escala de la cuerda, y haría falta 10⁻¹⁵. Ninguna simetría da masa cero a un Higgs a primer orden, así que aquí su ligereza sería una elección."
+  },
+  {
+   "id": "g3cero",
+   "parent": "g3freno",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Un Higgs de masa cero sin encender nada",
+   "cases": "1 376 090 cargas en 14 939 cuerdas, ningún cero; el doblete más ligero, 0,0104",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/higgs-zero.md",
+    "R9700-R9706",
+    "R9708-R9710"
+   ],
+   "reason": "Descartado a primer orden: la masa es una suma de cuentas enteras por números fijos, y una de las cuentas vale siempre uno.",
+   "text": "Para dar cero, esos números tendrían que cancelarse en proporciones exactas, y con 45 cifras no aparece ninguna. Es numérico, no una demostración. Aunque hubiera un cero, la corrección siguiente lo estropearía: el Higgs saldría a tres milésimas de la escala de la cuerda."
+  },
+  {
+   "id": "g3ceroon",
+   "parent": "g3freno",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Un Higgs de masa cero con otros campos encendidos",
+   "cases": "536 cuerdas, ninguno; en las nueve con el Modelo Estándar entero, 4,5 o más",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/higgs-zero.md",
+    "R9707"
+   ],
+   "reason": "Abierto: aquí el argumento anterior no lo prohíbe, pero no aparece ninguno.",
+   "text": "Es una búsqueda sin éxito en una sola red, no una exclusión."
+  },
+  {
+   "id": "lambdapos",
+   "parent": "g3freno",
+   "type": "condition",
+   "state": "vivo",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El freno del Higgs no puede ser negativo a la escala de la cuerda",
+   "cases": "solo con el Modelo Estándar sale −0,012 ± 0,003",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-12.md",
+    "R9681",
+    "R9682"
+   ],
+   "reason": "Vivo como condición necesaria: vale con cualquier mezcla de campos, con supersimetría y sin ella.",
+   "text": "En estas cuerdas la energía de partida es una suma de cuadrados. No dice por qué el Higgs es ligero ni cuánto vale su freno. Las correcciones de la cuerda, sin calcular, podrían cambiar el signo."
+  },
+  {
+   "id": "desierto",
+   "parent": "lambdapos",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Nada nuevo entre el Higgs y la cuerda",
+   "cases": "falla por 3,8 desviaciones, o por 1,8 con otra medida del top",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-12.md",
+    "R9683",
+    "R9684"
+   ],
+   "reason": "Apartado, no descartado: sin partículas nuevas, el freno del Higgs sale negativo antes de llegar a la cuerda.",
+   "text": "La segunda cifra se añadió después de hacer la prueba. Todos los portadores de fuerza de más están puestos en la escala de la cuerda. En las seis cuerdas con materia de más que juntan las fuerzas, el freno sale positivo."
+  },
+  {
+   "id": "iguales",
+   "parent": "g3freno",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Que el top, el Higgs y las fuerzas señalen la misma escala, con estados puros y sin supersimetría",
+   "cases": "22 combinaciones, ningún acierto: 10⁸, 10⁴ y 10¹⁶ GeV",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-12.md",
+    "R9680",
+    "R9683",
+    "R9685",
+    "R9686",
+    "R9689",
+    "R9690"
+   ],
+   "reason": "Descartado: el top no llega a la intensidad que da la cuerda, ni con materia de más.",
+   "text": "Sin nada encendido, la cuerda da a cada acoplo de tres campos la intensidad común de las fuerzas. El top llega como mucho al 78 % si la materia nueva no trae otros acoplos con el Higgs ni portadores nuevos de color o de la fuerza débil. Forzarlo con un quark nuevo hunde el freno del Higgs. Con supersimetría y el contenido mínimo fallan las fuerzas."
+  },
+  {
+   "id": "mezclas",
+   "parent": "iguales",
+   "type": "condition",
+   "state": "en reserva",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La misma idea si el top y el Higgs son mezclas",
+   "cases": "ángulos de mezcla sin calcular",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-12.md",
+    "R9680-R9682",
+    "R9688"
+   ],
+   "reason": "En reserva: con mezclas las dos constantes pueden tomar cualquier valor hasta el puro, así que no predicen nada mientras no se calculen los ángulos.",
+   "text": "El primer sitio donde mirar es la cuerda A₅⁴D₄ a 17. La pregunta es si su equilibrio ata el top al charm."
   },
   {
    "id": "g3c",
@@ -21288,6 +21440,36 @@
    "a": "jsin",
    "b": "fuerzaprot",
    "label": "las mismas desigualdades"
+  },
+  {
+   "a": "lambdapos",
+   "b": "qasim",
+   "label": "la misma condición, con supersimetría"
+  },
+  {
+   "a": "mezclas",
+   "b": "qasim",
+   "label": "falta saber si el equilibrio fija la mezcla"
+  },
+  {
+   "a": "reglab",
+   "b": "d4puntos",
+   "label": "el corte de abajo acierta en los 51 casos claros"
+  },
+  {
+   "a": "g3cero",
+   "b": "fijoluz",
+   "label": "la cancelación que pedía"
+  },
+  {
+   "a": "iguales",
+   "b": "sincomp",
+   "label": "las mismas fuerzas, otra prueba"
+  },
+  {
+   "a": "desierto",
+   "b": "pesadas",
+   "label": "la otra salida: compañeras pesadas"
   }
  ]
 }

@@ -1,6 +1,105 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, decimotercera entrada): para pesar sin caer, el mejor giro es un tercio de vuelta
+## Lo último (28 de diciembre, decimocuarta entrada): preguntamos al top y al Higgs a qué energía vive la cuerda, y no se ponen de acuerdo
+
+**En una frase.** La cuerda dice con qué fuerza debería sentir el top al Higgs; lo comparamos con lo medido y no encaja en la versión más sencilla, y de paso cae la cuerda de tres familias que teníamos a medias.
+
+### 1. Dos números que se miden
+
+El **quark top** pesa 172,6 GeV. Un GeV es, más o menos, la masa de un protón. El top pesa porque siente al campo de Higgs, y lo que pesa se calcula así:
+
+masa del top = y × v / √2.
+
+- **v** es lo que vale el campo de Higgs en todo el espacio: 246 GeV.
+- **y** dice con qué intensidad siente el top a ese campo. Es un número sin unidades.
+
+Lo despejamos: y = 172,6 × 1,414 / 246 = **0,99**.
+
+El segundo número es el **freno** del Higgs, λ. Es lo que acompaña al término x⁴ de la energía, el que impide que el campo caiga sin fin. Sale de la masa del Higgs, 125,1 GeV:
+
+λ = masa² / (2 × v²) = 15 650 / 121 032 = **0,129**.
+
+### 2. Los números cambian con la energía
+
+La intensidad de una interacción no es fija. Alrededor de una partícula aparecen y desaparecen otras, y tapan o refuerzan su efecto. Mirar de más cerca, con más energía, da otro valor. Las ecuaciones de ese cambio son conocidas y están comprobadas en los aceleradores.
+
+Si las seguimos hasta la energía de la cuerda, unos 3·10¹⁷ GeV, y suponemos que por el camino no hay nada nuevo, sale:
+
+| | a la energía del top | a la de la cuerda |
+|---|---:|---:|
+| y, el top con el Higgs | cerca de 0,9 | 0,40 |
+| g, la fuerza débil | 0,65 | 0,515 |
+| λ, el freno del Higgs | 0,13 | −0,012 |
+
+(El primer valor de y es algo menor que 0,99 porque se descuentan correcciones de la fuerza fuerte.)
+
+### 3. Lo que dice la cuerda
+
+En las cuerdas con un tercio de vuelta hemos demostrado dos cosas, si no se enciende ni se mezcla nada:
+
+- **y = g.** El top y la fuerza débil tienen que empezar con la misma intensidad. No es del todo nuestro: en otra geometría ya se había publicado.
+- **λ no puede ser negativo.** La energía de partida es una suma de cuadrados, y un cuadrado nunca es menor que cero.
+
+Comparemos.
+
+**El top.** A la energía de la cuerda, y / g = 0,40 / 0,515 = **0,78**. Debería ser 1. Falta un 22 %. ¿Y si hay partículas nuevas por el camino? Lo empeoran: hacen crecer las fuerzas, y las fuerzas frenan al top. En seis ejemplos el cociente baja a entre 0,08 y 0,19. Hay salidas, como un quark nuevo que también sienta al Higgs, pero ese quark hunde el freno λ.
+
+**¿A qué energía se cumple cada condición?** Si la idea fuera cierta, las tres respuestas coincidirían:
+
+| condición | energía |
+|---|---:|
+| el top iguala a la fuerza débil | 10⁸ GeV |
+| el freno del Higgs vale lo que da la cuerda | 10⁴ GeV |
+| la fuerza débil y la fuerte se igualan | 10¹⁶ GeV |
+
+No coinciden. Probamos 22 combinaciones, escritas antes de calcular, y ninguna acierta. *Confianza: lo de y = g, demostrado para partículas sin mezclar; lo demás, calculado.*
+
+**El freno.** Sale −0,012 con un error de 0,003, y no puede ser negativo. Son 0,0117 / 0,0031 = **3,8** veces el error. Parece mucho. Pero la masa del top se mide de más de una manera, y con otra, que da 172,1 GeV, sale solo **1,8** veces el error. Esta segunda cuenta la hicimos **después** de ver la primera, y hay que decirlo: elegir después de mirar siempre favorece a alguien.
+
+**Qué aprendemos.** Si nuestro mundo es una de estas cuerdas sin supersimetría, el top o el Higgs no son estados puros, sino **mezclas**. Es lo mismo que ya pedía el quark charm, que pesa unas 300 veces menos que el top si se comparan a la misma energía. Pero las mezclas traen ángulos que no sabemos calcular, así que **hoy no hay predicción**. Tampoco están calculadas las correcciones de la propia cuerda, y supusimos que los portadores de fuerza de más pesan todos lo mismo que ella.
+
+### 4. ¿Por qué es tan ligero el Higgs?
+
+Buscamos una cuerda que diera masa cero al Higgs por una razón exacta. Antes calculábamos esas masas con error; ahora salen con nueve decimales, porque son una suma de cuentas.
+
+Un ejemplo con M22. Todos sus campos parten de 20,480, y a cada uno se le suma algo proporcional a su carga. Hay un campo doble y uno sencillo:
+
+- 20,480 − 3,797 = **16,683**, dos veces;
+- 20,480 + 7,594 = **28,074**, una vez.
+
+Los añadidos se compensan: −3,797 − 3,797 + 7,594 = 0.
+
+¿Podría salir justo cero en alguna cuerda? La masa es una suma de números enteros por unas constantes que son las mismas en todas las cuerdas de la clase. Uno de esos enteros es siempre 1, y su constante es −8,5689. Para anularla, las otras tendrían que combinarse en una proporción exacta. La hemos buscado con 45 cifras y no aparece. También hemos mirado una lista completa: **1 376 090** casos y ningún cero. *Calculado; no es una demostración.*
+
+Así que en estas cuerdas un Higgs ligero sería una elección, no una consecuencia. Con otros campos encendidos el argumento ya no lo prohíbe, pero en 536 cuerdas tampoco sale.
+
+### 5. Cuatro familias aguanta, tres cae
+
+Hace tres entradas contamos que había una cuerda con todo bien sujeto y **cuatro** familias, y otra, con **tres**, sin calcular.
+
+- **La de cuatro** se ha comprobado por un segundo método. Las masas al cuadrado coinciden: 25,9 y 101,9. Todas positivas.
+- **La de tres cae.** Sus peores campos dan −65.
+
+Hemos encontrado además una cuenta que casi siempre adivina el resultado:
+
+B = 16 + 2 × V + S / 2 − T / 2.
+
+V cuenta portadores de fuerza, S cuenta campos y T cuenta partículas de materia creadas por el giro. En la cuerda de cuatro familias, para uno de sus campos, V = 24, S = 0 y T = 64: B = 16 + 48 + 0 − 32 = **32**, y ese campo aguanta. Cuando B baja de −16, la cuerda cae: 205 de 205 veces. Entre medias hay que calcular.
+
+**La ironía.** En estas cuerdas, para llegar a tres familias hace falta materia creada por el giro, que es la que resta. *Es una lectura nuestra, no una prueba.*
+
+En seis dimensiones hemos mirado 34 cuerdas, de una sola clase de giro, y ninguna queda sujeta. No basta para descartar las seis dimensiones.
+
+### 6. Qué sigue
+
+- En una cuerda concreta, con lápiz y papel: ¿el mismo equilibrio que hace ligero al charm fija la intensidad del top? Si es así, volveríamos a tener un número que comparar.
+- Terminar tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+**Para leer más.** La relación y = g en otra geometría: arXiv:0905.3323. Cómo cambian con la energía el top y el freno del Higgs: arXiv:1307.3536. La idea de que el freno del Higgs valga cero a la escala de la cuerda: arXiv:1204.2551 (leído solo el resumen).
+
+## 28 de diciembre (decimotercera entrada): para pesar sin caer, el mejor giro es un tercio de vuelta
 
 **En una frase.** Pedimos a la cuerda que nada caiga y que algo pueda encenderse, como el Higgs, y entre los giros sencillos el tercio de vuelta es el que mejor lo hace; todavía no explica por qué hay tres familias.
 

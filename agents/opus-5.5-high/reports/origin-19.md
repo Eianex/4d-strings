@@ -1,5 +1,7 @@
 # ORIGIN 19: D = 8 sí cae a un lazo, y aparece una segunda clase de cuerdas en D = 8 que también cae
 
+> **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9260 a R9273. **R9260 entra restringido a los escalares neutros no girados** (R9393): los 243 girados también son neutros en un punto cualquiera y sí ganan masa. **El −121 t² junto a SU(3)⁹ no está certificado:** Astra obtiene el mismo signo y entre −120 y −140 según el corte y la cola, que sigue abierta (R2421, R2422; comparte núcleo y masa común, no es del todo independiente). Se registra el signo. R9273 queda sustituido por R9395. Pasan las 5 pruebas dirigidas.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9260 a R9274, solo propuestas. Revisa y continúa [origin-18.md](origin-18.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Corrección posterior** ([origin-20.md](origin-20.md)): donde R9260 dice «todo escalar neutro» debe decir «todo escalar neutro **no girado**». Los 243 escalares girados de la sección 2 son neutros y sí tienen masa a un lazo. Además, la cuerda B cae también a un lazo, por líneas de Wilson que aquí no se miraron.

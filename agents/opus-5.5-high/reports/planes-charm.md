@@ -1,5 +1,7 @@
 # PLANES-CHARM: si las tres Q son copias de los planos, el Higgs que la simetría protege deja V_us en cero. En Z₃ simétrico la hipótesis se cierra con cargas enteras
 
+> **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9300 a R9308. La excepción de R9303 la cierra R9363. R9302 no es nuevo para un par de Higgs. Todo queda reunido en R9374.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9300 a R9319, solo propuestas. Un autor, sin revisar. Cuerda heterótica E₈ × E₈, giro simétrico de orden 3, supersimetría, nivel árbol. Continúa [origin-16.md](origin-16.md).
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

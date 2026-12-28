@@ -4803,3 +4803,73 @@ def test_r9100_r9289_stored_data_of_integration_40():
     for name in ("m15-balance", "relations-8", "nosusy-e6", "relations-7", "m15-flavour"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "integración 40" in text
+
+
+def test_r9260_r9411_stored_data_of_integration_41():
+    """Integration 41: D = 8 at one loop beyond order 3, and families as copies of the planes."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    d = _stored("origin20")
+    runs = d["sum_of_masses_half_turn"]["runs"]
+    top = [r["after_cut_5_5"] for r in runs]
+    assert len(runs) == 26 and max(top) < -860 and sum(x > -866 for x in top) == 7  # R9386
+    # strings A and B, printed by origin20_map.py: 32 directions, sums negative (R9268, R9394)
+    a = [(-39.8, 2), (-39.7, 1), (-39, 3), (-38.9, 1), (-38.6, 2), (-38.3, 14), (-38.2, 1)]
+    a += [(6.6, 8)]
+    b = [(-313, 1), (-186, 4), (-118, 12), (-21, 4), (16, 1), (60, 10)]
+    assert sum(n for _, n in a) == sum(n for _, n in b) == 32
+    assert -880 < sum(m * n for m, n in a) < -860 and sum(m * n for m, n in b) < -1900
+    assert sum(n for m, n in b if m < 0) == 21
+    turns = d["geometric_even_turns"]
+    assert sum(x["matched"] for x in turns) == 10862 and sum(x["left"] for x in turns) == 2  # R9389
+    room = d["room_by_unit_vectors"]
+    assert {k for k, v in room.items() if v > 1} == {"1", "2", "4", "8 even"}  # R9390
+    # R9305: least orders in the 27 stored models, class 213
+    charm = _stored("planes_charm")
+    two = charm["two lines: least orders"]
+    row = next(r for r in two if r["class"] == 213)
+    assert len(two) == 27 and row["mu H_i"] == [4, 5, 8] and row["Q_i u_pt H_3"] == [9, 9, 9]
+    # R9361: (3L - 5) D^2 mu = 0; four of the sixteen fractional entries protect nothing
+    orders = _stored("planes_fraction")["orders of mu, stored hypercharges"]
+    broken = [r for r in orders if r["D"] > 1]
+    assert len(broken) == 16
+    none = []
+    for r in orders:
+        lam = Fraction(r["L"])
+        assert lam == Fraction(r["k_Y"]) / 2 + Fraction(7, 6) and (lam * r["D"] ** 2) % 2 == 0
+        n, parts = abs((3 * lam - 5) * r["D"] ** 2), []
+        for p in (2, 3):
+            q = 1
+            while n % (q * p) == 0:
+                q *= p
+            parts.append(q)
+        assert parts == r["order of mu divides (2-part, 3-part)"]
+        none += [r["k_Y"]] if parts == [1, 1] and r["D"] > 1 else []
+    assert sorted(none) == ["127/33", "149/39", "277/87", "293/75"]
+    fits = _stored("planes_fraction")["zeros against data"]
+    assert sum(r["chi2"] < 1 for r in fits) == 11  # R9371
+    assert sum(r["chi2"] > 92 for r in fits) == 4
+    copies = _stored("copies_masses")
+    assert copies["right turns"] == [1, 2, 3, 4, 6, 8, 9, 12, 18, 24]  # R9404
+    first = copies["strings"][0]
+    assert first["u"] == [2, 2, 2] and first["u first term that tells the points apart"] == 9
+    part = _stored("copies_masses_asym")["example"]  # R9406
+    assert part["net from the planes and from the fixed points"]["(3,2)"] == [3, 0]
+    assert part["gauge bosons"]["(3,1)"] == 2
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", "origin19_test.py"],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "5 passed" in run.stdout, run.stdout[-2000:]
+    # origin20, planes_charm, planes_fraction and copies_masses tests: run by hand (2 minutes)
+    reports = ("origin-18", "origin-19", "origin-20", "planes-charm", "planes-fraction")
+    for name in (*reports, "copies-masses"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "integración 41" in text

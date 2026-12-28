@@ -1,5 +1,7 @@
 # PLANES-FRACTION: las dos esquinas siguen abiertas en papel, pero ninguna cuerda de las listas las realiza. La hipótesis queda reducida a un teorema con seis supuestos
 
+> **Nota (integración 41, 28 de diciembre de 2026).** Registrado como R9360 a R9374. **Corrección a R9361:** de las 16 entradas guardadas con cargas fraccionarias, las que no protegen nada son cuatro, no cinco (149/39, 127/33 y 293/75 en la clase 212; 277/87 en la 221). La tabla de la sección 1 estaba bien.
+
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9360 a R9379, solo propuestas. Un autor, sin revisar. Cuerda heterótica E₈ × E₈, giro simétrico de orden 3, supersimetría, nivel árbol. Continúa [planes-charm.md](planes-charm.md).
 
 | **Impuesto** | **Deducido** | **Contraejemplo que lo tumbaría** | **¿Buscado?** |

@@ -17,3 +17,5 @@ Hallado hasta aquí: hay una configuración de vevs con F = 0 hasta los término
 | O5. orden de la masa del par de Higgs ligero | informativo |
 
 **Cambio de vacío, escrito antes de calcular O1 a O5.** El primer vacío de la búsqueda no cumple D = 0 con los generadores ocultos que no conmutan (los cuatro estados del SU(4)' están en la misma copia). En lugar de seguir la lista he construido uno con los tensores completos (`m25_paper_vacuum.py`, función `solution()` con sus valores por defecto): F = 0 hasta cuatro campos y D = 0 con todos los generadores. Las O se calculan en ese y no se reajusta.
+
+**Segundo vacío.** En el vacío 1 el argumento de cargas da O1 = orden cero: P tiene la misma carga que h D E v, así que el Higgs ligero lleva una parte de P del mismo orden que el top. Falla O1. La fuente es proporcional a β₀ E_a v_a. Por eso construí un vacío 2 con β₀ = 0 (`start=second`), con F = 0, D = 0 y rango 8 de 9. **Aviso:** este párrafo se escribió antes de calcular O1 a O5 en el vacío 2, pero la subida falló y salió después de ver los órdenes. En el vacío 2 los criterios son los mismos, pero no cuentan como reservados de verdad.

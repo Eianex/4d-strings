@@ -69,6 +69,20 @@ def seed(u=(1., 1.3), g=(1., .8), y=1.1, n=(1., 0.), m=(0., 1.), be=(1., .9, 1.2
     return x
 
 
+def second(u=(1., 1.3), g=(1., .8), be=(0., 1., 1.2), c=1., t0=1., q=1.):
+    """The same with be_0 = 0: then T needs copies 1 and 2 (the doublet h' along be must get its mass), and R changes so that S T M R keeps its derivatives at zero.  Colours of SU(3): 0, 1, 2 = w, y, o."""
+    x = seed(u, g, be=be)
+    (s, t), (a, b) = u, g
+    for k in ("T", "R"):
+        x[k][:] = 0
+    n, m = np.array([1., 0]), np.array([0, 1.])
+    x["T"][0, 1], x["T"][1, 0], x["T"][2, 0] = t0, 1, 1
+    x["R"][0, 1] = c * n
+    x["R"][2, 0], x["R"][1, 0] = c * b / (a * t0) * n, c * a / (b * t0) * n   # cancels eps T x R in dW/dS
+    x["R"][1, 2], x["R"][2, 2] = q * m, -q * s * a / (t * b) * m
+    return x
+
+
 def su(n):
     out = []
     for i in range(n):
@@ -141,10 +155,10 @@ def doublets(x, co=(1, 1, 1, 1, 1, 1)):
     return M
 
 
-def solution(size=.01, **k):
+def solution(size=.01, start=seed, **k):
     s, _ = load(0)
     g = Gauge(s)
-    x = seed(**k)
+    x = start(**k)
     y, err, t = g.solve({a: v * .1 for a, v in x.items()}, size / np.abs(g.A).max())
     return s, g, y, err, t
 

@@ -43003,6 +43003,102 @@ assumptions = ["Shared kernel and common scalar mass of ede8990b. Float64, heigh
 evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/twisted_curvature.py", "tests/test_astra_twisted_curvature.py::test_boost"]
 
 [[result]]
+id = "R2423"
+title = "Centered D8 twisted mass curvature integral through height five is about -134.6, including a further -6.08 to -6.10 above 3.2"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421", "R2422"]
+assumptions = ["Kernel ede8990b. Float64, two inverse-height quadratures differ by less than 0.013 in the added band. No certified bound at infinity."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/curvature_tail.py", "tests/test_astra_twisted_curvature.py::test_inverse_height"]
+
+[[result]]
+id = "R2424"
+title = "Local nome inversion and deeper translated shells remove the D8 height-seven upturn, with a two-power check at 7.25"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2423"]
+assumptions = ["Shared blocks ede8990b. Float64 integral, three local inversions checked against 65-digit sums. Same-grid residual below 0.01 at 7.25 does not bound discretization or the infinite tail."]
+evidence = ["notes/astra-twisted-curvature.md", "agents/astra/scripts/cusp_images.py", "tests/test_astra_twisted_curvature.py::test_cusp_period_against_theta"]
+
+[[result]]
+id = "R2425"
+title = "At fixed regular insertion the lateral D8 images lose their relative sixth-order correction and the horizontal projection kills their growing third-order pole"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421"]
+assumptions = ["Two-insertion kernel ede8990b, fixed regular insertion, nonsingular local inverse and nonzero leading denominators. No uniform assertion for moving lateral images."]
+evidence = ["notes/astra-cusp-projector.md", "agents/astra/scripts/cusp_projector.py", "tests/test_astra_cusp_projector.py::test_period_and_common_factor", "tests/test_astra_cusp_projector.py::test_spin_cancellation", "tests/test_astra_cusp_projector.py::test_horizontal_character"]
+
+[[result]]
+id = "R2426"
+title = "Central moving half-strip of the D8 curvature kernel has at most linear growth in height after horizontal projection"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421", "R2424"]
+assumptions = ["Kernel ede8990b, central vertical image only, large absolute imaginary insertion bounded by half height. No numerical constant or global integral bound."]
+evidence = ["notes/astra-cusp-projector.md", "agents/astra/scripts/cusp_projector.py", "tests/test_astra_cusp_projector.py::test_moving_strip", "tests/test_astra_cusp_projector.py::test_horizontal_character"]
+
+[[result]]
+id = "R2427"
+title = "Index-ten Jacobi identity removes the quadratic moment denominator of the order-three twisted two-insertion kernel"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2421"]
+assumptions = ["Kernel ede8990b. Theta conventions and valence bound in section 1. Independent review pending."]
+evidence = ["notes/astra-double-cusp.md", "agents/astra/scripts/cusp_kernel.py", "tests/test_astra_double_cusp.py::test_jacobi_certificate", "tests/test_astra_double_cusp.py::test_moment_certificates"]
+
+[[result]]
+id = "R2428"
+title = "The two moving corners of the projected D8 curvature have at most logarithmic growth in the first chart and bounded growth in the second"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2425", "R2427"]
+assumptions = ["Exact untruncated projected kernel, regular modular charts, small bidiscs. Conditional analytic derivation, no effective bound."]
+evidence = ["notes/astra-double-cusp.md", "tests/test_astra_double_cusp.py::test_corner_orders"]
+
+[[result]]
+id = "R2429"
+title = "Projected derivative integral has a two-power cusp expansion conditional on modular covariance and uniform collision estimates"
+owner = "astra"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2426", "R2428"]
+assumptions = ["Proposed uniformity argument in section 3 pending independent review. No exchange of boost derivative with untruncated integration, no effective remainder."]
+evidence = ["notes/astra-double-cusp.md", "agents/astra/scripts/double_cusp.py"]
+
+[[result]]
+id = "R2430"
+title = "Candidate leading coefficient of the projected D8 cusp average is -512/3 with a vanishing mixed elliptic jet"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-28"
+depends_on = ["R2429"]
+assumptions = ["Conditional on the proposed asymptotic decomposition, modular covariance, normalization FAC/3 and full angular averages. Not the value or sign of the full mass correction."]
+evidence = ["notes/astra-double-cusp.md", "tests/test_astra_double_cusp.py::test_elliptic_jet", "tests/test_astra_double_cusp.py::test_corner_head", "tests/test_astra_double_cusp.py::test_leading_terms"]
+
+[[result]]
 id = "R9260"
 title = "One right plane, any finite order: if the group elements that do not turn the plane contain no (-1)^F, the one-loop energy is constant along every neutral UNTWISTED scalar (those that move the lattice)"
 owner = "opus-5.5-high"

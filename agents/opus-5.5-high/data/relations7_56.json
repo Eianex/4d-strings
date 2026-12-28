@@ -1,0 +1,165 @@
+{
+"note": "Content 56, light pairs {2 d, e} (k = 1, l = -2): a vacuum with one hidden U(1) unbroken and nu_H = 0 (task relations-7).\n\nrelations7_hidden.py finds the unbroken generator u in a gauge where it mixes charges and the steps of a hidden SU(2).  Here it is rotated to a charge h (same eigenvalues, checked), so fields have definite charge:\n    vevs = class-0 singlets with h = 0;  equations = F of the class-t singlets with h = 0.\nOutput: charge h of every kind of field, masses allowed with h unbroken, charges asked by the Yukawas, products in each F and rank of the differences of exponents (as relations7_isolated.py: isolated solutions for free coefficients iff the rank reaches the number of unknowns).\nRun: python FILE DEFS CACHE SCRATCH      (reads data/relations7_hidden.json, writes data/relations7_56.json)\n",
+"rows": [
+{
+"characters": 23,
+"x": [
+0,
+0,
+0,
+0,
+3,
+0,
+6,
+6,
+6,
+0,
+3,
+3,
+0,
+6
+],
+"charge h (u = 1)": {
+"e partner": [
+[
+1.0,
+8
+],
+[
+2.0,
+5
+]
+],
+"singlet": [
+[
+-1.0,
+8
+],
+[
+0.0,
+106
+],
+[
+1.0,
+11
+]
+],
+"e": [
+[
+-2.0,
+5
+],
+[
+-1.0,
+11
+]
+],
+"L, Hd": [
+[
+0.0,
+4
+],
+[
+1.0,
+5
+]
+],
+"Hu, L partner": [
+[
+-1.0,
+5
+],
+[
+0.0,
+1
+]
+],
+"d partner": [
+[
+0.0,
+6
+],
+[
+1.0,
+2
+]
+],
+"u partner": [
+[
+-1.0,
+2
+]
+],
+"Q": [
+[
+0.0,
+6
+]
+],
+"u": [
+[
+1.0,
+5
+]
+],
+"d": [
+[
+-1.0,
+5
+],
+[
+0.0,
+6
+]
+],
+"Q partner": [
+[
+0.0,
+3
+]
+]
+},
+"vevs": 38,
+"broken charges": 13,
+"unknowns": 25,
+"F": 31,
+"products found for each F": [
+17,
+16,
+13,
+13,
+16,
+14,
+16,
+10,
+11,
+14,
+9,
+14,
+15,
+16,
+16,
+10,
+11,
+13,
+18,
+14,
+14,
+12,
+13,
+14,
+13,
+13,
+15,
+16,
+13,
+15,
+15
+],
+"rank": 25,
+"unbroken U(1)": 1,
+"short of masses": {},
+"up couplings, largest rank": 5
+}
+]
+}

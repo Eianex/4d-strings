@@ -6,12 +6,15 @@ on L, turning the right plane by 1/n (report, section 3);  L = Z^k + K, and the 
 g keeps every lambda_i with a phase e(a_i/n), a_i = 1 .. n/2.  No other tachyon: K has no purely left vector of norm 1 (origin-20).
 Linear program of origin19_types.py (M = 2 n, one left vacuum, whole multiplicities >= 0, no tachyon) with the momenta split in (class of D_k, lambda charges) times (momentum in the rest):
     sector 0 below or at zero: the vacuum, E = 0;   sector h: the lambda states with their phases, E = 0;   twisted sectors: unknown numbers.
+The same for every power g^t that still turns the plane (t = 2, 3): momenta that g permutes in orbits of size s give s states with phases y + M j/s; they do not appear in the
+trace of g, they do in that of g^t.  All traces of g, g^2, g^3 together are one linear program.
 Types: planes {j: a} (left planes turned by j/M), number of -1 directions.   Run: python FILE M [k ...]
 """
 import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as Fr
 from itertools import combinations_with_replacement
+from math import gcd
 
 import numpy as np
 from origin19_lp import setup
@@ -50,20 +53,24 @@ def charges(M, c, a):
     return out
 
 
-def program(M, planes, neg, a, chiral=False):
-    """(feasible, columns, solution)."""
+def setup_(M):
     if M not in SETUP:
-        SETUP[M] = setup(M)
-    unk, tach, A, _ = SETUP[M]
+        unk, tach, A, _ = setup(M)
+        SETUP[M] = {u: i for i, u in enumerate(unk)}, tach, A
+    return SETUP[M]
+
+
+def program(M, planes, neg, a, powers=True):
+    """None if excluded at once, else (solution or None, names)."""
+    tach = setup_(M)[1]
     k, n = len(a), M // 2
     rho = 18 - 2 * len(planes) - neg - k
     if rho < 0:
         return None
-    idx = {u: i for i, u in enumerate(unk)}
-    cols, names, bounds = [], [], []
+    cols, names, bounds = [], [], []                                   # columns: {(c, E, y): number}
     for c in range(n + 1):
         osc, vac = tower(M, c, planes, neg, rho + k, M)
-        for cl, (e0, ch, f0) in (charges(M, c, a) if k else {0: (Fr(0), {(0, 0): 1}, Fr(0)), }).items():
+        for cl, (e0, ch, f0) in (charges(M, c, a) if k else {0: (Fr(0), {(0, 0): 1}, Fr(0))}).items():
             full = Counter()
             for (x, y), z in osc.items():
                 for (x2, y2), z2 in ch.items():
@@ -91,23 +98,46 @@ def program(M, planes, neg, a, chiral=False):
                         fix = 1
                     if c == n and not k and E < 0:
                         continue
-                    v, bad = np.zeros(len(unk)), 0
-                    for (x, ph), z in full.items():
-                        if E + x > 0:
-                            continue
-                        key = (c, E + x, (y + ph) % M)
-                        if key in idx:
-                            v[idx[key]] += z
-                        bad += (E + x, (y + ph) % M) in tach[c]
+                    v = {(c, E + x, (y + ph) % M): z for (x, ph), z in full.items() if E + x <= 0}
+                    bad = any((x, ph) in tach[c] for _, x, ph in v)
                     if bad and fix:
                         return None
-                    cols.append(v)
-                    names.append((c, cl, E, y, float(p2)))
-                    bounds.append((0, 0) if bad else (fix, fix) if fix else (0, None))
-    C = np.array(cols).T
-    B = A @ C
-    R = linprog(np.zeros(len(names)), A_eq=B, b_eq=np.zeros(len(B)), bounds=bounds, method="highs")
-    return R.status == 0, names, R.x, B, bounds
+                    if not bad:
+                        cols.append(v)
+                        names.append((c, cl, E, y, float(p2)))
+                        bounds.append((fix, fix) if fix else (0, None))
+    ts = [t for t in range(1, n) if n % t == 0 and (t == 1 or powers)]
+    if powers:                                                         # orbits of momenta
+        for c in range(n + 1):
+            g = gcd(c % n, n) or n
+            for s in range(2, n + 1):
+                if g % s or n % s:
+                    continue
+                for E in range(-M + 1, 1):
+                    if c in (0, n) and E < 0:
+                        continue
+                    for y in range(M // s):
+                        v = {(c, E, y + M // s * j): 1 for j in range(s)}
+                        if any((c * z - E - c) % M for _, _, z in v) or any((E, z) in tach[c] for _, _, z in v):
+                            continue
+                        cols.append(v)
+                        names.append((c, "orbit", E, y, s))
+                        bounds.append((0, None))
+    rows = []
+    for t in ts:
+        idx, _, A = setup_(M // t)
+        C = np.zeros((len(idx), len(cols)))
+        for i, v in enumerate(cols):
+            for (c, E, y), z in v.items():
+                if c % t == 0:
+                    key = (c // t, E // t, y % (M // t))
+                    if E % t == 0 and key in idx:
+                        C[idx[key], i] += z
+        rows.append(A @ C)
+    B = np.concatenate(rows)
+    B = B[np.abs(B).max(1) > 1e-12]
+    R = linprog(np.zeros(len(cols)), A_eq=B, b_eq=np.zeros(len(B)), bounds=bounds, method="highs")
+    return (R.x if R.status == 0 else None), names
 
 
 if __name__ == "__main__":
@@ -124,6 +154,6 @@ if __name__ == "__main__":
                 if r is None:
                     continue
                 tot += 1
-                if r[0]:
+                if r[0] is not None:
                     good.append((dict(Counter(planes)), neg, a))
         print("M", M, "k", k, "cases", tot, "left", len(good), good[:60], flush=True)

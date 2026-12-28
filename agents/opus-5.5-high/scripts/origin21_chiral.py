@@ -138,10 +138,10 @@ class Chiral:
         return np.array(rows)
 
 
-def solve(C, T, top=16., dx=.02, target=(1, 2), drop=1e-9, verbose=True, y0=None):
+def solve(C, T, top=16., dx=.02, target=(1, 2), drop=1e-9, verbose=True, y0=None, extra=()):
     """Least upper bound of a mean of the targets (weights >= 0 with sum 1, chosen by the program); with y0: of the sum of exp(-pi y0 (u^2 + 2 u_R^2)) instead."""
     F, P, tag = [], [], []
-    for j, n, x in C.points(top, dx):
+    for j, n, x in [*C.points(top, dx), *extra]:
         F.append(C.functionals(j, n, x, T))
         P.append(C.psi(j, n, x)[list(target)] if y0 is None else np.exp(-PI * y0 * (n + 2 * x))[None])
         tag += [(j, n, y) for y in x]
@@ -169,30 +169,42 @@ def solve(C, T, top=16., dx=.02, target=(1, 2), drop=1e-9, verbose=True, y0=None
     return R.fun, act, (Q.T @ R.x[:r], np.flatnonzero(k), R.x[r:])
 
 
-def verify(C, T, sol, top=26., dx=.005, y0=.8, target=(1, 2)):
-    """Largest value of (targets + constraints) exp(pi y0 (u^2 + 2 u_R^2)) on a finer and longer grid, split at u^2 + 2 u_R^2 = 16: the bound moves by at most this times sum exp(-pi y0 (u^2 + 2 u_R^2))."""
+def verify(C, T, sol, top=26., dx=.0031, y0=.8, target=(1, 2)):
+    """Largest value of (targets + constraints) exp(pi y0 (u^2 + 2 u_R^2)) on a finer and longer grid, split at u^2 + 2 u_R^2 = 16, and the states where it is positive.
+    The bound moves by at most the first number times sum exp(-pi y0 (u^2 + 2 u_R^2)) plus the second times the same sum over norms > 16."""
     c, k, wt = sol
-    worst = [0., 0.]
+    worst, cuts = [0., 0.], []
     for j, n, x in C.points(top, dx):
-        v = c @ C.functionals(j, n, x, T)[k] + wt @ C.psi(j, n, x)[list(target)]
         e = n + 2 * x
+        v = (c @ C.functionals(j, n, x, T)[k] + wt @ C.psi(j, n, x)[list(target)]) * np.exp(PI * y0 * e)
         for i, q in enumerate((e <= 16, e > 16)):
             if q.any():
-                worst[i] = max(worst[i], (v * np.exp(PI * y0 * e))[q].max())
-    return worst
+                worst[i] = max(worst[i], v[q].max())
+        w = np.r_[-np.inf, v, -np.inf]
+        i = np.flatnonzero((v > 1e-6) & (w[1:-1] >= w[:-2]) & (w[1:-1] >= w[2:]))    # local maxima
+        if len(i):
+            cuts.append((j, n, x[i]))
+    return worst, cuts
 
 
 if __name__ == "__main__":
     d = int(sys.argv[1])
     C = Chiral(d)
     tg = [int(x) for x in sys.argv[2].split(",")] if len(sys.argv) > 2 else [1, 2]
-    for n1, n2 in ((4, 2), (5, 2), (6, 3)):
-        T = taus(n1, n2)
-        b, act, sol = solve(C, T, target=tg)
-        if b is None:
-            continue
-        v = verify(C, T, sol, target=tg)
-        print("d", d, "points", n1, n2, "| some scalar has mass^2 <=", round(b, 2), act[:12], "\n   largest violation on a finer grid, tail:", v, flush=True)
-        if n1 == 4:
-            z = solve(C, T, y0=.8, verbose=False)[0]
-            print("   sum of exp(-pi 0.8 (u^2 + 2 u_R^2)) <=", round(z, 2), "so the bound with the finer grid:", round(b + v[0] * z, 2), flush=True)
+    T = taus(4, 2)
+    z8, z4 = (solve(C, T, y0=y, verbose=False)[0] for y in (.8, .6))
+    print("d", d, "sum of exp(-pi y (u^2 + 2 u_R^2)) at y = 0.8 and 0.6 <=", round(z8, 2), round(z4, 2), flush=True)
+    for n1, n2 in ((4, 2), (5, 2)):
+        T, extra = taus(n1, n2), []
+        for step in range(6):
+            b, act, sol = solve(C, T, target=tg, extra=extra)
+            if b is None:
+                break
+            v, cuts = verify(C, T, sol, target=tg)
+            total = b + v[0] * z8 + v[1] * np.exp(-PI * .2 * 16) * z4
+            print("points", n1, n2, "round", step, "| bound on the grid", round(b, 3), "| violation on the fine grid, tail:", *(f"{x:.3g}" for x in v), "| corrected bound", round(total, 3), flush=True)
+            if v[0] * z8 < .02:
+                break
+            extra += cuts
+        if b is not None:
+            print("   states of the extremal solution (class, u^2, u_R^2, number):", act[:14], flush=True)

@@ -481,3 +481,28 @@
 ~leyseleccion|leylados|los tres hechos observados que usa la ley
 ~leysusy|m27|aquí el Higgs paga siempre 1/6
 ~leysusy|m610|aquí la regla del 1/6 falla
+~leytercio|leydos|dos caminos a las mismas dos direcciones
+~leytercio|leypasos|los mismos cuatro números, con otra lectura
+~leyminimo|leyhiper|el mismo elemento
+~leydesdefuerzas|leydos|dos caminos independientes al 4
+~leydesdefuerzas|leyminimo|parte de ese elemento
+~leymaneras|ciclo6a|los lazos dejan 8 movimientos, y la cuenta dice por qué
+~leyhiggs|m30|su top usa el sector de los tercios
+~leyhiggs|m27|su Higgs del top nace en otro sector
+~leypareja|m30|aquí la pesada es la suelta
+~leypareja|m43|el contraejemplo: pesan las dos de la pareja
+~leycuerda|m48|la misma cuerda, con una operación más
+~leycuerda|m49|la misma cuerda, con una operación más
+~m49|x551D40|los mismos niveles, 2, 2 y 10/3
+~leyfuerzas|nfamilias|la pregunta de fondo
+~leyreglas|m30|permite una vía que su hija prohíbe
+~m50|fso16|una versión suya de cuatro dimensiones
+~m50|m48|otra manera de tener tres familias
+~leyd6|m20|el mismo lado izquierdo
+~leyd6|leydos|lo que no pueden tener
+~leytorres|leycuerda|la cuenta se hace en esta cuerda
+~leytorres|leypasos|los mismos cuatro números, leídos en los estados
+~leytorres|leydoslados|la otra lectura: aquí suman, allí se cancelan
+~leyescritura|leycuerda|tres maneras de escribir esta cuerda
+~leyescritura|leymaneras|esa cuenta depende de la escritura
+~leydos|d4quarks|la misma regla, contada desde los quarks

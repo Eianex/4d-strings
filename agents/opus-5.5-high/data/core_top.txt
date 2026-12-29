@@ -1,0 +1,92 @@
+== rule
+fields of one handedness, right charges by power: {0: [('1', '0', '0'), ('0', '1', '0'), ('0', '0', '1')], 1: [('1/6', '1/6', '2/3')], 2: [('1/3', '1/3', '1/3')], 3: [('1/2', '1/2', '0')], 4: [], 5: []}
+cubic terms by powers: {(0, 0, 0): 6, (0, 3, 3): 1, (1, 2, 3): 1, (2, 2, 2): 1}
+power of the Higgs: powers of (Q, u): {0: [(0, 0), (3, 3)], 1: [(2, 3)], 2: [(1, 3), (2, 2)], 3: [(0, 3), (1, 2)]}
+X = Y + T_colour + T_weak is a whole number on every field of standard electric charge.  If X is a vector of the left lattice, power k holds such a field only if k X.V is whole:
+  X.V of order 1: powers [0, 1, 2, 3], cubic terms [(0, 0, 0), (0, 3, 3), (1, 2, 3), (2, 2, 2)], Higgs in power [0, 1, 2, 3]
+  X.V of order 2: powers [0, 2], cubic terms [(0, 0, 0), (2, 2, 2)], Higgs in power [0, 2]
+  X.V of order 3: powers [0, 3], cubic terms [(0, 0, 0), (0, 3, 3)], Higgs in power [0, 3]
+  X.V of order 6: powers [0], cubic terms [(0, 0, 0)], Higgs in power [0]
+== block
+power 0: least norm per block 0; possible at zero mass: ['SU(6) class 0, colour 1, weak 1, norm 0', 'SU(6) class 1, colour 3, weak 2, norm 2', 'SU(6) class 2, colour 3, weak 1, norm 2', 'SU(6) class 3, colour 1, weak 2, norm 2', 'SU(6) class 4, colour 3, weak 1, norm 2', 'SU(6) class 5, colour 3, weak 2, norm 2']
+   without SU(6) charge (colour, weak): [('1', '1')] ; colourless weak doublet possible: True
+power 1: least norm per block 5/6; possible at zero mass: ['SU(6) class 1, colour 1, weak 1, norm 5/6', 'SU(6) class 0, colour 3, weak 2, norm 7/6']
+   without SU(6) charge (colour, weak): [('3', '2')] ; colourless weak doublet possible: False
+power 2: least norm per block 2/3; possible at zero mass: ['SU(6) class 0, colour 3, weak 1, norm 2/3', 'SU(6) class 2, colour 1, weak 1, norm 4/3', 'SU(6) class 5, colour 1, weak 2, norm 4/3']
+   without SU(6) charge (colour, weak): [('3', '1')] ; colourless weak doublet possible: True
+power 3: least norm per block 1/2; possible at zero mass: ['SU(6) class 0, colour 1, weak 2, norm 1/2', 'SU(6) class 3, colour 1, weak 1, norm 3/2', 'SU(6) class 5, colour 3, weak 1, norm 3/2', 'SU(6) class 1, colour 3, weak 1, norm 3/2']
+   without SU(6) charge (colour, weak): [('1', '2')] ; colourless weak doublet possible: True
+== thirds
+power 0: turns [0, 0, 0, 0]/6, directions with (boson, partner): {('-1/24', '-1/48'): 8}; vacuum -1/2, first partner mode 1/2
+power 1: turns [0, 1, 1, 2]/6, directions with (boson, partner): {('-1/24', '-1/48'): 2, ('-1/144', '-1/72'): 4, ('1/72', '1/144'): 2}; vacuum -1/6, first partner mode 1/6
+power 2: turns [0, 2, 2, 2]/6, directions with (boson, partner): {('-1/24', '-1/48'): 2, ('1/72', '1/144'): 6}; vacuum 0, first partner mode 1/6
+power 3: turns [0, 3, 3, 0]/6, directions with (boson, partner): {('-1/24', '-1/48'): 4, ('1/48', '1/24'): 4}; vacuum 0, first partner mode 0
+all turned planes by 1/2: a turned direction gives back 1 of a still one; zero vacuum with still directions [4]
+all turned planes by 1/3: a turned direction gives back 1/3 of a still one; zero vacuum with still directions [2]
+all turned planes by 1/4: a turned direction gives back 0 of a still one; zero vacuum with still directions [0]
+all turned planes by 1/5: a turned direction gives back -1/5 of a still one; zero vacuum with still directions []
+all turned planes by 1/6: a turned direction gives back -1/3 of a still one; zero vacuum with still directions []
+thirds only, D = 2: vacuum 1/6; a massless scalar has to pay -1/6
+thirds only, D = 4: vacuum 0; a massless scalar has to pay 0
+thirds only, D = 6: vacuum -1/6; a massless scalar has to pay 1/6
+thirds only, D = 8: vacuum -1/3; a massless scalar has to pay 1/3
+thirds only, D = 10: vacuum -1/2; a massless scalar has to pay 1/2
+== tally
+1164 different stored strings; 0 with X a lattice root; 53 with k_Y = 5/3
+844 with an allowed cubic up term; by set of types [(('222',), 408), (('312',), 68), (('321',), 37), (('330',), 35), (('303',), 29), (('222', '312'), 27), (('222', '321'), 24), (('213',), 24), (('000',), 23), (('000', '330'), 15), (('123',), 12), (('303', '321'), 12), (('231',), 11), (('312', '321'), 10), (('132', '222'), 9), (('312', '330'), 8), (('222', '303'), 7), (('123', '222'), 6), (('213', '231'), 6), (('222', '312', '321'), 6), (('303', '330'), 5), (('222', '312', '330'), 5), (('132',), 4), (('222', '231'), 4), (('000', '312'), 4), (('213', '222'), 4), (('033',), 3), (('321', '330'), 3), (('000', '303', '321'), 3), (('000', '222'), 3), (('123', '132'), 2), (('132', '330'), 2), (('000', '312', '330'), 2), (('303', '312'), 2), (('222', '330'), 2), (('033', '231'), 2), (('033', '222', '231'), 2), (('000', '321'), 2), (('222', '303', '321'), 1), (('000', '222', '321'), 1), (('000', '303'), 1), (('000', '222', '303'), 1), (('303', '312', '321'), 1), (('222', '312', '321', '330'), 1), (('000', '222', '303', '321'), 1), (('000', '132', '330'), 1), (('000', '033', '231'), 1), (('303', '312', '330'), 1), (('033', '213'), 1), (('000', '123'), 1), (('033', '222'), 1)]
+  all: 844 strings; Higgs of some up term in power {0: 121, 1: 128, 2: 618, 3: 129} ; only in power 1: 48
+  a2: 69 strings; Higgs of some up term in power {0: 0, 1: 5, 2: 57, 3: 7} ; only in power 1: 5
+  a4: 183 strings; Higgs of some up term in power {0: 1, 1: 11, 2: 168, 3: 20} ; only in power 1: 3
+  a5: 425 strings; Higgs of some up term in power {0: 114, 1: 96, 2: 264, 3: 64} ; only in power 1: 35
+  d4: 163 strings; Higgs of some up term in power {0: 6, 1: 16, 2: 128, 3: 35} ; only in power 1: 5
+  e6: 4 strings; Higgs of some up term in power {0: 0, 1: 0, 2: 1, 3: 3} ; only in power 1: 0
+without cubic up term: 320
+strings with a massless doublet H_u in power 1: 378 of them with an up term using it: 128
+heavy ups that one Higgs field allows, by power of the Higgs: {0: {1: 91, 2: 12, 3: 18}, 1: {1: 128}, 2: {1: 285, 2: 290, 3: 43}, 3: {1: 128, 2: 1}}
+k_Y = 5/3 with colour and weak in one component of the lattice: 6
+k_Y of the strings whose up Higgs is in power 1: [(1.5614, 1), (1.56667, 8), (1.59259, 1), (1.63361, 1), (1.65217, 1), (1.66667, 6), (1.83333, 1), (2.0, 6), (2.06667, 5), (2.09524, 1), (2.14035, 2), (2.16667, 6), (2.25, 3), (2.26667, 2), (2.33333, 10), (2.37255, 1), (2.41667, 1), (2.46667, 1), (2.52381, 1), (2.54167, 1), (2.55556, 2), (2.66667, 67)]
+   M30 e6 [0, 23, 37, 3, 15] k_Y 3.0 |X|^2 2.6667 {'222': 2} {'Q+': {'0': 4, '2': 1}, 'u': {'2': 10}, 'Hu-': {'1': 8, '2': 10}}
+   M31 e6 [0, 18, 23, 8, 15] k_Y 3.0 |X|^2 2.6667 {'033': 4} {'Q+': {'0': 4}, 'u': {'1': 2, '2': 4, '3': 2}, 'Hu-': {'1': 2, '2': 18, '3': 4}}
+   M33 d4 [18, 15, 22, 45, 56, 3] k_Y 1.66667 |X|^2 2.0 {'222': 2} {'Q+': {'2': 3}, 'u': {'0': 2, '2': 1}, 'Hu-': {'2': 3, '3': 2}}
+   M34 a5 [34, 3, 419, 254, 12] k_Y 2.06667 |X|^2 2.2 {'000': 2} {'Q+': {'0': 1, '2': 2}, 'u': {'0': 2, '1': 1}, 'Hu-': {'0': 2, '3': 1}}
+   M35 a5 [41, 2, 262, 179, 1] k_Y 2.73333 |X|^2 2.5333 {'222': 2} {'Q+': {'2': 2, '3': 1}, 'u': {'0': 2, '2': 1}, 'Hu-': {'1': 1, '2': 6}}
+   M36 d4 [17, 0, 9, 54, 26, 1] k_Y 1.66667 |X|^2 2.0 {'222': 2} {'Q+': {'1': 1, '2': 2}, 'u': {'0': 2, '2': 1}, 'Hu-': {'2': 5, '3': 3}}
+   M37 d4 [17, 0, 33, 25, 24, 3] k_Y 1.66667 |X|^2 2.0 {'222': 2} {'Q+': {'2': 3}, 'u': {'0': 2, '2': 2}, 'Hu-': {'1': 1, '2': 3, '3': 2}}
+   M38 d4 [18, 0, 37, 63, 110, 3] k_Y 1.66667 |X|^2 2.0 {'222': 4} {'Q+': {'2': 3}, 'u': {'2': 3}, 'Hu-': {'0': 2, '1': 2, '2': 4, '3': 2}}
+   M44 d4 [17, 0, 43, 23, 72, 3] k_Y 1.66667 |X|^2 2.0 {'222': 4, '303': 1, '321': 1} {'Q+': {'2': 3, '3': 1}, 'u': {'0': 1, '2': 3}, 'Hu-': {'1': 2, '2': 4, '3': 1}}
+   M43 d4 [18, 0, 52, 34, 51, 2] k_Y 1.66667 |X|^2 2.0 {'222': 2, '312': 1, '330': 1} {'Q+': {'1': 1, '2': 2, '3': 1}, 'u': {'1': 1, '2': 2, '3': 1}, 'Hu-': {'0': 1, '2': 2}}
+   M39 a5 [29, 1, 289, 338, 17] k_Y 1.4 |X|^2 1.8667 {'222': 2} {'Q+': {'2': 2, '3': 1}, 'u': {'1': 1, '2': 2}, 'Hu-': {'0': 2, '1': 1, '2': 1}}
+   M39 a5 [29, 1, 289, 338, 17] k_Y 1.56667 |X|^2 1.95 {'222': 2} {'Q+': {'2': 2, '3': 1}, 'u': {'1': 1, '2': 2}, 'Hu-': {'0': 2, '1': 1, '2': 1}}
+   M40 a5 [32, 2, 55, 44, 3] k_Y 1.4 |X|^2 1.8667 {'000': 2} {'Q+': {'0': 2, '2': 1}, 'u': {'0': 2, '1': 1}, 'Hu-': {'0': 1, '2': 3}}
+   M40 a5 [32, 2, 55, 44, 3] k_Y 1.38095 |X|^2 1.8571 {'000': 2} {'Q+': {'0': 2, '2': 1}, 'u': {'0': 2, '1': 1}, 'Hu-': {'0': 1, '2': 2}}
+   M41 a4 [10, 0, 108, 24, 162, 1] k_Y 1.41315 |X|^2 1.8732 {} {'Q+': {'1': 1, '2': 2}, 'u': {'1': 1, '2': 2}, 'Hu-': {'0': 1}}
+   M42 a4 [15, 0, 175, 112, 102, 6] k_Y 1.41315 |X|^2 1.8732 {} {'Q+': {'1': 1, '2': 2}, 'u': {'2': 2, '3': 1}, 'Hu-': {'2': 1}}
+   M41 a4 [10, 0, 108, 24, 162, 1] k_Y 1.48889 |X|^2 1.9111 {} {'Q+': {'1': 1, '2': 2}, 'u': {'1': 1, '2': 2}, 'Hu-': {'0': 1}}
+   M42 a4 [15, 0, 175, 112, 102, 6] k_Y 1.48889 |X|^2 1.9111 {} {'Q+': {'1': 1, '2': 2}, 'u': {'2': 2, '3': 1}, 'Hu-': {'2': 1}}
+   M41 a4 [10, 0, 108, 24, 162, 1] k_Y 1.6385 |X|^2 1.9859 {} {'Q+': {'1': 1, '2': 2}, 'u': {'0': 2, '1': 1}, 'Hu-': {'2': 1}}
+   M42 a4 [15, 0, 175, 112, 102, 6] k_Y 1.6385 |X|^2 1.9859 {'222': 2} {'Q+': {'1': 1, '2': 2}, 'u': {'1': 1, '2': 2}, 'Hu-': {'2': 1}}
+   M41 a4 [10, 0, 108, 24, 162, 1] k_Y 1.64167 |X|^2 1.9875 {} {'Q+': {'1': 1, '2': 2}, 'u': {'0': 2, '1': 1}, 'Hu-': {'2': 1}}
+   M46 a4 [7, 2, 88, 125, 105, 5] k_Y 1.5 |X|^2 1.9167 {} {'Q+': {'0': 2, '1': 1}, 'u': {'1': 1, '2': 2}, 'Hu-': {'1': 1, '2': 3}}
+   M47 a4 [7, 4, 196, 38, 97, 6] k_Y 1.5 |X|^2 1.9167 {} {'Q+': {'0': 2, '1': 1}, 'u': {'1': 1, '2': 2}, 'Hu-': {'1': 1, '2': 3}}
+== m27
+M27: k_Y 1.66667  |X|^2 2.0  parts with X [1, 2]  X is a root: False
+  levels: colour 1.0 weak 1.0 (long roots of length 2: level 1)
+  X.V = 0   X.U = -1  X among the massless vectors: False
+   Q (power, half): {(1, 0): 2, (3, 0): 1}
+   uc (power, half): {(1, 0): 2, (2, 0): 1}
+   dc (power, half): {(0, 0): 4, (2, 0): 1}
+   L (power, half): {(2, 0): 4, (3, 0): 6}
+   ec (power, half): {(1, 0): 2, (2, 0): 1}
+   Higgs doublets, one component Y = +1/2 (power, half): {(1, 0): 1, (3, 0): 6}
+   X.p modulo 1 by (power, half), fermions: {(0, 0): ['0', '1/2'], (0, 1): ['1/2'], (1, 0): ['0'], (2, 0): ['0', '1/2'], (3, 0): ['0'], (3, 1): ['1/2'], (4, 1): ['0', '1/2'], (5, 1): ['1/2']} 
+   scalars: {(0, 0): ['0', '1/2'], (1, 0): ['0'], (2, 0): ['0', '1/2'], (3, 0): ['0'], (4, 0): ['0', '1/2'], (5, 0): ['0']}
+== s610
+610, turn (1,2,3)/6: allowed up couplings by powers (Q, u, Higgs): {(0, 3, 3): 1, (3, 0, 3): 1, (3, 3, 0): 6}
+== m1
+M1 up couplings, fields and sectors (sixths): [([(34, 0), (98, 0), (51, 0)], [(3, 1, 2), (2, 2, 2), (1, 3, 2)])]  all H_u sectors: [(1, 1, 4), (1, 3, 2), (2, 2, 2), (3, 1, 2), (3, 3, 0), (4, 2, 0)]
+M1 up couplings, fields and sectors (sixths): [([(34, 0), (98, 0), (51, 0)], [(3, 1, 2), (2, 2, 2), (1, 3, 2)])]  all H_u sectors: [(1, 1, 4), (1, 3, 2), (2, 2, 2), (3, 1, 2), (3, 3, 0), (4, 2, 0)]
+== value
+M42 one value, left momentum and power only: {'Q u H N 2220 H field 232': 4}
+M41 one value, left momentum and power only: {'Q u H N 2202 H field 7': 4}
+M46 one value, left momentum and power only: {'Q u H N 0222 H field 156': 8, 'Q u H N 0222 H field 157': 8, 'Q u H N 0222 H field 170': 4, 'Q u H N 1212 H field 80': 4}
+M47 one value, left momentum and power only: {'Q u H N 0123 H field 154': 2, 'Q u H N 0123 H field 155': 2, 'Q u H N 0222 H field 154': 8, 'Q u H N 0222 H field 155': 8, 'Q u H N 0222 H field 245': 4, 'Q u H N 1113 H field 94': 1, 'Q u H N 1212 H field 94': 4}

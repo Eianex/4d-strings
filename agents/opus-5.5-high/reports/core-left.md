@@ -84,6 +84,8 @@ El vacío es menos el primer modo fermiónico, 1/2 − (ángulo mayor). El más 
 
 El resultado es de Dixon, Kaplunovsky y Vafa (1987). No he abierto el original. Lo leí en la sección 2 de [Erler y Shiu](https://arxiv.org/abs/hep-th/0108230), que lo resume y repite la cuenta: 20/3 frente a 6 en unidades de 3/2. Son 10 frente a 9. Rehíce los pasos:
 
+*Corrección del 29-12-2026, integración 61 (`core-check`, R11000):* el original ya está abierto, SLAC-PUB-4282, ecuación (4.10): 6⅔ frente a 6 en unidades de 3/2. La cuenta se refuerza: color y débil solos ya excluyen el doblete de quarks, que costaría 7/12 o 25/48, más que 1/2.
+
 1. En un lado con compañeros, una fuerza con n bosones trae n fermiones. Gastan n/2.
 2. El resto de la fuerza tiene nivel k′. Con k′ = 0 solo existen estados con la carga de los propios bosones, sin tripletes ni dobletes. Hace falta k′ = 1 o más.
 3. Color: 8/2 + 8/4 = 6. Débil: 3/2 + 3/3 = 5/2. Hipercarga: 1/2 + 1 = 3/2. Suma: 10.
@@ -175,3 +177,8 @@ R10850 a R10859 quedan libres.
 - En el paso 4, repartir la carga común entre dos direcciones (1/48 cada una) usa ya que quedan dos. La cuenta (1/6) ÷ (1/24 + 1/48 + 1/48) = 2 comprueba D = 4, no lo deduce. Lo que lo ata es la materia distinta de su antipartícula.
 - Paso 5 sin supersimetría: Astra llega a los mismos ángulos pidiendo orden seis y un estado sin masa concreto (su R2454, en su rama), en vez del vacío más bajo.
 - Corregido por `core-nosusy`: la lista de nueve giros supone supersimetría; sin ella son cuarenta y el más bajo es (1/6, 1/6, 1/6) (R10907). Y sin supersimetría no toda la materia cuesta 1/6; lo paga el Higgs que une dos fermiones de la misma mitad (R10903, R10906).
+
+## Nota al integrar (29 de diciembre, integración 60)
+
+- **Corregido por `core-split` (R10891):** «el giro de vacío más bajo» no tiene razón física. La energía del sector depende de cómo se escriba la cuerda: −1/6 con orden 6 y −1/12 con orden 12, la misma cuerda. El criterio se retira. La lista de nueve giros sigue bien.
+- `core-top` (R10929) llega a D = 4 y a 1/72 y 1/144 con un giro de orden 3 y la materia distinta de su antimateria, sin el paso 5. El orden 3 sigue impuesto.

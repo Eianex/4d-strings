@@ -190,4 +190,9 @@ En una cuerda con el giro de orden 2 × 3 están las dos. En M20 y M21, que gira
 
 R10930 a R10939 quedan libres.
 
+## Nota al integrar (29 de diciembre, integración 60)
+
+- `core-three` (R11021): el vacío cero no es propio de los tercios. El giro (0, 1, 1, 2)/4 tiene la misma energía total y el mismo número de maneras de cerrar. Lo propio del 3 es que una dirección girada devuelva justo un tercio.
+- El orden seis en espinores del puente de Astra lo da la red si la izquierda no gira (R11029).
+
 **Siguiente paso.** Una pregunta: ¿qué obliga a un giro de orden 3 en el lado de 8 direcciones? Primera prueba concreta: ver si la carga común W, A, Ā (el 3 que ya existe en toda cuerda de 4D con supersimetría a la derecha) y el giro de orden 3 son el mismo 3, usando M1 y M20, que lo tienen de las dos formas, y R9591, que no lo tiene.

@@ -1,0 +1,53 @@
+== group
+Weyl group 51840  commuting with the turn 72  (order, turn of W in thirds): number {(1, 0): 1, (2, 0): 1, (3, 0): 2, (3, 1): 12, (3, 2): 12, (4, 0): 6, (6, 0): 2, (6, 1): 12, (6, 2): 12, (12, 0): 12}
+leave W and the 1/3 plane alone: 8 elements of orders {1: 1, 2: 1, 4: 6}
+on the two 1/6 planes these eight act as the quaternion group, one irreducible doublet (norm of its character 1.0 )
+every one is trivial on the three classes shared with the left side; -1 is not, and turns W by a half
+== number
+M30
+  smallest step of the power seen by the left lattice: 1 sixth
+  6 z.P = power mod 6 for all 448 massless fields: the power is a gauge charge
+  Standard Model neutral fields by power: {0: 15, 1: 14, 2: 82, 3: 20}
+  sum of the power over colour triplets 90  over weak doublets 84  mod 6: 0 0
+M43
+  smallest step of the power seen by the left lattice: 1 sixth
+  6 z.P = power mod 6 for all 368 massless fields: the power is a gauge charge
+  Standard Model neutral fields by power: {0: 14, 1: 27, 2: 81, 3: 37}
+  sum of the power over colour triplets 60  over weak doublets 66  mod 6: 0 0
+M27
+  smallest step of the power seen by the left lattice: 1 sixth
+  z.U in halves: 0.0
+  6 z.P - power - (part of h) mod 6 over 604 fermions: {0: 604}
+== halves
+all in half 0 : proton contacts allowed at tree level: ('QQu*e*', 'QLu*d*')  charge of the Higgs of up, down, lepton: 1 1 1 -> leptons with the down doublet
+all in half 1 : proton contacts allowed at tree level: ('QQu*e*', 'QLu*d*')  charge of the Higgs of up, down, lepton: -1 -1 -1 -> leptons with the down doublet
+one doublet can feed up and down at tree level only if u and d are both in the half opposite to Q, and then all four contacts vanish (Q u d L e): [(0, 1, 1, 0, 0), (0, 1, 1, 0, 1), (0, 1, 1, 1, 0), (0, 1, 1, 1, 1), (1, 0, 0, 0, 0), (1, 0, 0, 0, 1), (1, 0, 0, 1, 0), (1, 0, 0, 1, 1)]
+   2 ('leptons with the down doublet', ('QQu*e*', 'QLu*d*'))
+   2 ('leptons with the up doublet', ())
+   4 ('one doublet', ())
+   4 ('other', ('QLu*d*',))
+   2 ('other', ('QQu*e*', 'QLu*d*'))
+   4 ('other', ('QQu*e*',))
+   4 ('other', ('uude', 'QLu*d*'))
+   4 ('other', ('uude',))
+   6 ('other', ())
+== powers
+choices of powers (0 to 3) for Q u d L e Hu Hd with the three Yukawas: 97
+  of them allow: {'QQQL': 27, 'uude': 18, 'udd': 21, 'QLd': 26, 'LLe': 26, 'QQu*e*': 19, 'QLu*d*': 19, 'LLHuHu': 39, 'mu HuHd': 20}
+  patterns of proton terms allowed in W: {'none': 35, 'QLd': 14, 'QQQL': 11, 'QQQL+QLd': 3, 'QQQL+udd': 1, 'QQQL+uude': 5, 'QQQL+uude+QLd': 2, 'QQQL+uude+udd': 2, 'QQQL+uude+udd+QLd': 3, 'udd': 12, 'udd+QLd': 3, 'uude': 5, 'uude+QLd': 1}
+  all seven baryon or lepton terms forbidden: 25 [(0, 3, 3, 1, 2, 3, 3), (0, 3, 3, 2, 1, 3, 3), (1, 2, 3, 1, 3, 3, 2), (1, 3, 2, 0, 3, 2, 3)]
+== meson
+mixed hands, (ud)R uL  rate(e eta)/rate(e pi0) = 0.001
+one hand, (ud)L uL  rate(e eta)/rate(e pi0) = 0.3221
+lowest-order formula: 0.0045 0.3818
+mixed hands, value plus both errors added: 0.0032
+== contacts
+M30 {'Q': 30, 'u': 30, 'd': 48, 'L': 42, 'e': 31}  contacts allowed by all charges at tree level: {'QQQL': 0, 'uude': 0, 'QQu*e*': 0, 'QLu*d*': 144}
+M43 {'Q': 24, 'u': 12, 'd': 15, 'L': 12, 'e': 4}  contacts allowed by all charges at tree level: {'QQQL': 0, 'uude': 0, 'QQu*e*': 0, 'QLu*d*': 0}
+M27: Q by half {0: 18}
+M27: net number by common charge of the left-handed state {'Q': {-0.5: '3'}, 'u': {-0.5: '3'}, 'd': {-0.5: '3'}, 'L': {-0.5: '3'}, 'e': {-0.5: '3'}}
+M27 {'Q': 18, 'u': 9, 'd': 15, 'L': 20, 'e': 3}  contacts allowed by all charges at tree level: {'QQQL': 0, 'uude': 0, 'QQu*e*': 0, 'QLu*d*': 0}
+== quartic
+M30, four-field terms of W that pass charges, power, H-momentum with one picture change and the coarse root rule: True  powers: {(0, 0, 3, 3): 243, (0, 1, 2, 3): 13218, (0, 2, 2, 2): 45900, (1, 1, 1, 3): 1008, (1, 1, 2, 2): 14862}
+  example (0, 4, 418, 423) [('3', 1, -2), ('3', 2, 1), ('3', 1, 4), ('1', 2, -3)] common charge 4 = 3 + 1: matter classes add to 1 mod 3, not 0
+done

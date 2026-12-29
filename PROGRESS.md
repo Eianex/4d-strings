@@ -4,6 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (decimotercera entrada) · El (1 + 3) de la fórmula ya tiene lectura física: una dirección quieta por cada tres que giran un tercio de vuelta. Y aparecen las tres familias, con una operación más que aún ponemos nosotros
+
+**La idea.** El último paso de la ley era 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El (1 + 2) se entendía: una vibración y su compañero, que cuesta la mitad. El (1 + 3) era una cuenta. Ahora se puede señalar con el dedo: **una dirección que no gira y tres que giran un tercio de vuelta se compensan exactamente.** Sigue sin ser una ley completa, porque nadie obliga a la cuerda a dar ese giro.
+
+Un autor por informe, sin revisión externa. Al integrar se han repetido los programas y dan lo mismo.
+
+**1. El paso 3, por pasos.**
+
+1. Partimos del paso 2: en un lado de la cuerda vibran 8 direcciones, cada una con su compañero.
+2. Una dirección quieta debe 1/24 + 1/48 = **1/16**.
+3. Una dirección girada un tercio de vuelta devuelve 1/72 + 1/144 = **1/48**. Es justo la tercera parte.
+4. Tres giradas pagan una quieta. Las 8 se reparten en grupos de 1 + 3: quedan quietas 8 ÷ (1 + 3) = **2**, y D = 2 + 2 = 4 (R10928).
+
+Entre todos los giros de 1/p de vuelta, solo p = 3 devuelve exactamente 1/p. *Cuenta exacta, comprobada a mano.* Para que ese equilibrio sea el de nuestro mundo hacen falta dos cosas: que haya un giro de tercios actuando solo, **puesto por nosotros**, y que la materia sea distinta de su antimateria de igual mano, **observado** (R10929). No hace falta supersimetría.
+
+**2. Los tres pasos, con una sola cuenta (R11020 a R11022).** Una cuerda que da una vuelta en el tiempo dibuja un tubo cerrado. Los campos pueden volver iguales o cambiados por la operación, en el sentido del espacio y en el del tiempo. Cada combinación es una manera de cerrar.
+
+1. Sin operación hay 1 manera: 24 ÷ 1 = **24** direcciones.
+2. Con una de orden 2 hay 1 + 2 maneras: 24 ÷ (1 + 2) = **8**.
+3. Se añade una de orden 3, y multiplica por 1 + 3: 24 ÷ [(1 + 2) × (1 + 3)] = **2**.
+
+En los tres pasos la condición es la misma: la única energía por debajo de cero es la de la cuerda sin girar. *Identidad exacta.* No escoge por sí sola las cuatro dimensiones: nadie exige esa condición, y un giro de cuartos, sin ningún 3, también la cumple y da 2.
+
+**3. Cómo entra el 2: el puente de Astra.** Este resultado es suyo. Pide una operación que, aplicada dos veces, dé el giro de tercios, y que se repita cada seis veces tanto para flechas como para espines. De los tres giros posibles solo queda 1/6, 1/6 y 1/3, con energía −1/6: el coste de 1/6 sale, no se supone. Si el lado de las cargas no gira, la condición sobre los espines sobra, porque los otros dos giros no caben en ninguna red (R11029). Sigue puesto a mano que esa operación exista.
+
+**4. De dónde pueden venir el 2 y el 3: un segundo camino al 4, desde las fuerzas** (R10885 a R10889 y R11026 a R11031).
+
+1. El color necesita el 3. La fuerza débil necesita el 2.
+2. En un bloque E₈, donde caben todas las fuerzas, la operación más corta que deja separadas las dos se repite cada 2 × 3 veces. Es única, y es la hipercarga conocida.
+3. Si actúa en los dos bloques, no gira el lado de las cargas y las fuerzas finales son justo las que ella deja, el 2 y el 3 tienen que actuar también en el lado del espacio.
+4. Entonces 10, 8 y 6 dimensiones fallan: o no existe la red de la cuerda, o aparece un taquión, una partícula que delata inestabilidad. **Con 4 funciona.**
+
+Este camino no usa la supersimetría ni la diferencia entre materia y antimateria. Y necesita los dos primos juntos: con el 3 solo, o con el 2 solo, hay cuerdas de 6 dimensiones que pasan las pruebas. **Lo más débil es el punto 3**, que esa operación sea la de la cuerda. Las cargas observadas no lo obligan: M20 y M21 tienen tres familias y no la usan.
+
+**5. Las tres familias (R10820 a R10832).** La operación de la ley, ella sola, da familias de 6 en 6. Al añadir otra de orden 3, que llamamos h, aparece el tres. Dos cuerdas quedan como laboratorio:
+
+| | M48, «dos y una» | M49, «dos copias» |
+|---|---|---|
+| familias | 3: una pareja y una suelta | 3: las tres caras de una fuerza oculta |
+| quarks dobles reflejados de más | ninguno | ninguno |
+| las tres energías de la ley | sí | no: el sector de orden 3 empieza en 0 |
+| masa directa | solo la suelta | ninguna |
+| hipercarga frente a la débil | 17/3, **mal** | 5/3, **bien** |
+| equilibrio | sin comprobar entero | sin comprobar entero |
+
+**h está elegida** entre 441 maneras, y también qué fuerzas son las nuestras. No es una deducción del tres. Astra tiene un criterio que escoge h sin contar familias: pide el mismo coste en las tres piezas de la red, las tres energías completas, un E₆ entero y los dos bloques distintos. Queda una sola h y su inversa, y las dos dan tres familias. Lo escribió conociendo los ejemplos, así que es una pista y no una predicción.
+
+**6. Qué rastro deja partir 1/48 en 1/72 + 1/144.** La energía es la misma. Cambian los estados: hay dos planos que giran igual y uno distinto, y las copias salen **en pareja o sueltas**.
+
+- Pareja con suelto: masa cero. Pareja con pareja: dos masas iguales. Vale a todo orden mientras solo se enciendan campos sueltos (R10961).
+- Una familia pesada y dos ligeras **cabe y no es obligada**. M30 lo cumple en los quarks dobles. **M43 es el contraejemplo**: pesan los dos de la pareja (R10966).
+
+**7. Sin supersimetría.** Quarks y electrones no pagan nada en ese lado de la cuerda. El 1/6 lo paga el Higgs, y solo cuando une dos partículas de la misma mitad. ¿Obliga el quark top, tan pesado, a que el Higgs nazca en el sector del 1/6? **No.** En M30 nace en el de los tercios, donde la energía ya es cero (R10920 a R10926).
+
+**8. Predicciones: ninguna universal.** No hemos encontrado nada que valga para toda cuerda de este giro y que un experimento pueda desmentir. Para el protón, M30 permite una vía peligrosa y una hija suya, con el mismo giro, la prohíbe (R10951). Con hipótesis añadidas hay una prueba, el cociente entre dos desintegraciones del protón, pero la comparten las teorías unificadas y sería demasiado lenta para verla.
+
+**9. Correcciones.**
+
+| decíamos | es |
+|---|---|
+| el giro es el de energía de vacío más baja | se retira: no hay razón física, y esa energía cambia con la manera de escribir la misma cuerda (R10891) |
+| toda la materia cuesta 1/6 | solo con supersimetría |
+| en la cuerda del elemento común salen cero familias | solo en una de las lecturas; otras dan 6, 12 o 24 (R10821) |
+| tres familias piden dos orígenes | no: M49 las tiene en un solo sector (R10769, título cambiado) |
+| la cuerda de R9591 tiene tres clases: fuerzas, materia y antimateria | tiene dos; su media vuelta junta fuerzas y materia (R11025) |
+| en M43 el charm podía aligerarse, a·b = 0,18 | los dos términos que lo harían valen cero; queda 0,006, y haría falta 1 (R10583, R10967) |
+
+**Números elegidos y reproducidos.** Elegidos: el giro de tercios, su unión con el 2, h y la lectura de las fuerzas. Usado como dato: electrones, quarks y materia distinta de antimateria. Predichas: ninguna medida.
+
+**Lo que queda abierto**, en este orden: por qué hay un giro de tercios; por qué el 2 se une a él, es decir, por qué la operación de las fuerzas es la de la cuerda; por qué h y su orientación; y cómo se hace grande el plano quieto. En marcha, sin conclusiones: `core-one` (qué obliga a que solo la cuerda sin girar tenga energía negativa), `core-level2` (una cuerda que junte lo bueno de M48 y M49) y `core-check` (comprobación independiente de cinco piezas de la ley).
+
+**Estado.** M48 y M49, candidatos como laboratorio. M27 sigue apartado. M43, M30 y M2, sin cambio.
+
+*Registro: 75 resultados nuevos (R10820 a R10832, R10880 a R10891, R10913 a R10915, R10920 a R10929, R10940 a R10953, R10960 a R10970 y R11020 a R11031) y notas en otros dieciocho. R2449 a R2458 son de Astra y están en su rama. Detalle técnico: secciones 417 a 422 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (duodécima entrada) · La ley 26 → 10 → 4 se escribe ya a partir de tres hechos observados, y llega a 4 sin pedir supersimetría. Sigue sin causa el giro que usa a la vez el 2 y el 3
 
 **La idea.** Hasta hoy la ley era una cuenta con un giro puesto a mano. Ahora empieza en cosas que se ven: hay electrones, hay quarks, y la materia no es igual a la antimateria. Con eso y una cuerda cerrada salen 26, 10 y 4. **No es todavía una ley completa.** Los datos se midieron en un mundo de cuatro dimensiones, así que dicen que las dos cosas van juntas, no por qué. Y el último detalle, partir la energía en 1/72 y 1/144, sigue pidiendo una elección nuestra.

@@ -6994,3 +6994,17 @@ def test_r11260_r11431_stored_data_of_integration_64():
     assert sum(w * s * n for _, w, s, _, n in dims) == 0
     assert sum(w * abs(s) * y * n for _, w, s, y, n in dims) == 0
     assert sum(c * (w == 2) * y * n for c, w, _, y, n in dims) == 0
+
+    # core-heavy, R11401: SU(9) cut in 3 of colour | 2 weak + 1 | 3 of up charge
+    block_of = {i: i // 3 for i in range(9)}
+    arrows = [
+        (i, j) for i, j in product(range(9), repeat=2) if (block_of[j] - block_of[i]) % 3 == 1
+    ]
+    assert len(arrows) == 27 == 9 + 9 + 9 and 9 * 8 - 2 * 27 == 18
+    kinds = Counter((block_of[i], i == 5 or j == 5) for i, j in arrows)
+    assert kinds[(0, False)] == 6 and kinds[(1, False)] == 6 and kinds[(2, False)] == 9
+    # R11400: E6 cut in SU(3)^3, 18 of phase 0 and 27 of phase 1/3, each a colour triplet
+    assert 72 - 2 * 27 == 3 * 6 and 6 * 3 + 3 * 3 == 27
+    # R11405, R11406: rows of the counts
+    assert sum((2496, 48, 31, 813)) == sum((2410, 66, 50, 862)) == 3388
+    assert sum((123, 86, 62, 19)) == 290

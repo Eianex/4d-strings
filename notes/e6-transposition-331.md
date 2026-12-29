@@ -8173,6 +8173,7 @@ El −1 pide 2 = −1 módulo 3 y un número impar de planos girados. Rehecho en
 | (10, 2, 4)/9 | sí | no hay signo | +0,0274 |
 
 - Clase: E₈ × E₈ con desplazamientos, toro girado igual en los dos lados, una operación; lista completa (R11327). Espectros sin contar.
+- **Integración 64: la tensión cero se retira como argumento (sección 443); las cuentas siguen.**
 - En ella, tensión cero y nada bajo cero eligen signo por tercio (R11330). **La tensión cero está IMPUESTA** (R11326, heurístico): no es inconsistencia, los módulos sin girar no la cambian (R11323), el campo que hincha el punto fijo no recibe empuje a primer orden (R11324) y la energía total pequeña prefiere los órdenes 8 y 9 (R11331) o tensión negativa, 0,076 frente a 0,116.
 - **Cadena más corta (R11332, veredicto):** dato de materia y antimateria → D = 4; signo como paso propio y nada bajo cero (impuesto) → órdenes 4 y 2 × 3; tensión cero o techo tocado (impuesto) → 2 × 3.
 
@@ -8238,7 +8239,7 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 
 - No hay correspondencia natural: cambiar la lectura del toro de la hoja baraja los cierres y deja quieta cada madre; cambiar las etiquetas hace lo contrario (R11342). El cuarto viene de la red derecha, con parte de orden 27 (R11343, R11344).
 - **M30, por qué un solo up pesado (R11348).** Los dos Q ligeros están en la línea A, sin ningún u ni H_u; el pesado, en la D. 16 de 18 parejas Q u no tienen masa cúbica en ninguna escritura. Impuesto: el desplazamiento. **Contraejemplo a una regla general:** en M51 las líneas permitirían las masas ligeras (R11349).
-- Regla necesaria, no suficiente: alguna línea tiene que contener ese Q, un u y un H_u.
+- Regla necesaria, no suficiente: alguna línea tiene que contener ese Q, un u y un H_u. Causa y recuento en la sección 445: es de M30, no de la ley.
 - **Fallos:** seis familias; los ocho Q pesan igual a primer orden (R11310). Mecanismo conocido: hep-ph/0511035, arXiv:0905.3323, hep-th/9704113.
 
 ## 439. La ley, estado a 29 de diciembre (integración 63)
@@ -8261,9 +8262,130 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 | 342, 344, 354, 355, 366 | apartadas | 17/3, sin up directo |
 | exp(2πiY) en los dos E₈ | en reserva, laboratorio | seis familias, sin jerarquía |
 
+## 440. El balance: qué se reparte (R11380 a R11393)
+
+`core_share.py`, repetido. Lado izquierdo de la cuerda; bloques que se cierran con fases.
+
+- **Por vibración (R11380, simbólico):** la media de su energía mínima sobre las maneras de cerrar es −1/24 si la operación no la toca y 0 si la gira. −1/24 + 2 × 1/48 = 0; −1/24 + 3 × 1/72 = 0. Rehecho en la prueba.
+- **Total (R11381, simbólico):** suma de profundidades × maneras = (D − 2) × maneras/24 + ceros, con ceros ≥ 0. De ahí el techo de R11285.
+- **En el techo:** 1 = 24 × 1 × 1/24 = 8 × (1 + 2) × 1/24 = 2 × (1 + 2) × (1 + 3) × 1/24.
+- **Planos (R11382, simbólico):** clase del signo en cero, 8 planos; clase del tercio, 9; clase doble, 6 con los dos. 8 + 9 − 6 = 11 y uno quieto. Impuesto: las tres clases empiezan en cero.
+
+| cuerda | profundidad por maneras | espacio | ceros |
+|---|---|---|---|
+| bosónica; SO(16) × SO(16); M50 | 1 | 1 | 0 |
+| E₈ × E₈, D = 10, sin operación | 1 | 1/3 | 2/3 |
+| exp(2πiY); M30 | 4 | 1 | 3 |
+| M51, clases de g | 6 | 1 | 5 |
+
+- **1/72 y 1/144 en el techo (R11383):** parte de una dirección quieta en cada clase, con el divisor 6 arriba y abajo: signo y tercio 6 maneras, 1/24; tercio 3, 1/48; signo 2, 1/72; sin girar 1, 1/144. La lectura de R11060 y R11061 (torres de paso 1/3 y 1/6) vale en exp(2πiY), que no toca el techo.
+- **Espacio frente a cargas:** la suma sobre las cargas devuelve su 1/24, subiendo clases o anulando recuentos; el impulso del espacio solo da un factor común.
+- **Ajuste (R11387):** con el signo en los dos E₈, tercios en el toro y en K planos de carga, 2 E(doble) + E(tercio) = 0. Quedan K = 0, 3 y 6; solo 6 no baja de cero. Sin razón conocida para elegirlo.
+- **Contenido en el techo (R11388, R11389):** paso 2, 240 fuerzas y 256 + 256 pesos fermiónicos; paso 3 con (1, 1, 1)/3, 84 fuerzas, 896 fermiones de Weyl, 369 + 9 escalares complejos, en las 186 clases. Trazas −8 y +1 de Astra (R2463).
+
+## 441. Nada bajo cero = las menos fuerzas (R11390 a R11392, R11420 a R11431)
+
+`core_least.py`.
+
+1. F = 1/q + T + …, peso −s/2, s = D − 2 > 0. Se multiplica por la serie de Eisenstein H de peso 2 + s/2 que vale 1 en la punta sin girar y 0 en las otras.
+2. Los términos constantes de un producto de peso 2 suman cero: T = número fijo + suma sobre los estados izquierdos bajo cero (R11420, simbólico).
+3. El número de fuerzas junta las trazas, y ahí todos los términos son positivos.
+
+| caso | fuerzas | alcance |
+|---|---|---|
+| D = 10 con signo (R11421) | 240 + 8 × taquiones | las siete cuerdas conocidas |
+| (1, 1, 1)/3 y signo (R11422) | 84 + 6, 24, 54, 96, 144 por estado de la clase doble; 30/24 y 66/96 en la del tercio; 2/3 en la del signo | 705 + 64 clases, estado a estado |
+| con líneas de orden 3 (R11424) | (P + 12)/3 + media de lo añadido | 705 + 112 |
+| (1, 1, 2)/6 solo a la derecha, E₆ (R11426) | 18 + términos positivos: 170, 118, 118, 92 | exp(2πiY), M30, M31, M51; numérico |
+
+- **R11390 y R11391, demostrados** para órdenes 2, 3 y 2 × 3 con (1, 1, 1)/3 (R11423). En los demás giros siguen siendo listas completas.
+- **Paso 2: es estabilidad. Paso 3: no (R11428).** Los estados bajo cero de la clase doble y del tercio no son taquiones. Falta la causa.
+- **M30, M31, M51 y exp(2πiY) no pueden tocar el techo (R11427):** rango 22 y número fijo 18. No es un defecto.
+- **No elige D (R11429):** el orden 9 deja 56 en D = 4. E₈ × E₈ y SO(32) no son rivales en el paso 2: el signo no actúa a su izquierda. Minimizar también sobre las líneas lleva hacia 16 fuerzas, sin color.
+- La energía a un lazo no favorece las menos fuerzas (R11430).
+
+## 442. Por qué 2 y luego 3: la escalera y los rivales (R11360 a R11367)
+
+`core_nine.py`. Un primo nuevo multiplica las maneras por 1 + p; uno repetido, por p (R11367).
+
+| camino | techos de D |
+|---|---|
+| 2, 3 | 26, 10, 4 |
+| 3, 3 | 26, 8, 4 |
+| 2, 2, 2 | 26, 10, 6, 4 |
+
+Espectros completos de las ocho cuerdas de R11327 y R11329 (R11360): anomalías, taquiones y bosones menos fermiones, comprobados. Una operación, sin líneas, nivel 1:
+
+- **Orden 9, (10, 2, 4)/9:** SU(3)⁶ × SU(2)² × U(1)², 388 fermiones. Con color y débil separados, cero familias (R11362). Con la débil dentro de un SU(3), 0, 3 o 6 dobletes netos, y con tres **ninguna hipercarga** (R11363): sumas de potencias 2 a 8, base de Gröbner = 1; rehecho en la prueba. Sin mirar: una línea de orden 3.
+- **Orden 8, (9, 3, 2)/8:** dobletes netos siempre pares (R11364).
+- **2 × 3:** M50 y (7, 1, 2)/6 dan tres (R11366). El tres está permitido, no forzado.
+
+**M52 (R11365), laboratorio.** Giro (7, 1, 2)/6, exp(2πiY) en un E₈ y el elemento de M50 en el otro. SU(6)² × SU(3) × SU(2)³, 668 fermiones. Sin taquión a ningún tamaño del toro. Energía +0,0132 M_s⁴, toda en los puntos fijos. Tres familias, cargas enteras, términos u, d y e; 384 fermiones cargados de más. **Primer fallo: k_Y = 17/3.**
+
+## 443. Se retira la tensión cero como argumento (R11368 a R11371)
+
+V = a v + b, con v el volumen interno y b el peso de los puntos fijos.
+
+- Al crecer v, b pierde frente a a v en cualquier unidad (R11368). Si a = 0, b es todo (R11369).
+- M50: b = 0 y total +0,116. Órdenes 8 y 9 y M52: a = 0 y b = 0,0281, 0,0274 y 0,0132.
+- **Lo observado pide una suma casi nula, no b = 0 (R11370, veredicto).** R11330 sigue siendo cierta como lista; R11332 pierde ese eslabón. Precisión: «signo por tercio» quiere decir signo como paso propio, porque M52 también es 2 × 3.
+
+## 444. El número de familias no elige el 3 (R11260 a R11271)
+
+`core_four.py`, `core_four_more.py`. Un giro solo a la derecha y un elemento sobre E₈ × E₈, cargas enteras:
+
+| giro y red | cuerdas | familias | ¿tres? |
+|---|---|---|---|
+| (1, 1, 1)/3, E₆ | 20 | 9, 12, 18, 36 | no |
+| (1, 1, 1)/3, A₂³ | 20 | 9, 10, 12, 18, 24, 36 | no |
+| (1, 1, 2)/4, D₆ | 141 | pares | no |
+| (1, 1, 2)/4, A₃² | 79 | 2, 4, 5, 6, 8, 10… | no |
+| (1, 1, 2)/4, D₄ + 2A₁ | 208 | 2, 4, 5, 6, 8, 10… | no |
+
+- **Contraejemplo (R11263):** (1, 1, 2)/4 sobre D₄ + 2A₁, raíces izquierdas E₇² × SO(8)². Tres Q sin espejos, tres familias, cargas enteras, sin U(1) anómala, D = 0 con SU(3) × SU(2) × U(1)_Y y un SO(8) oculto. Un programa; la tabla de multipletes, con sus anomalías y familias, rehecha en la prueba. k_Y = 17/3; F sin estudiar. **Control.**
+- Orden 3: también necesita otra red izquierda (M20, M21) o un desplazamiento de orden 2 (R11267). exp(2πiY) con uno de orden 2 da siempre pares; ahí h tiene que ser de orden 3 (R11268).
+- «Pareja y suelta» sale igual con el orden 4 (R11266).
+- **Corrige `core-short`, sección 4:** su dato a favor del 3 solo compara E₆ con D₆ (R11271).
+
+## 445. Una pesada y dos ligeras: M30, no la ley (R11400 a R11410)
+
+`core_heavy.py`.
+
+- **El Q pesado de M30 (R11401):** SU(9) → SU(3)³, con grupos [3 de color], [2 débiles + 1] y [3 con la carga del u]. Tres trozos de 1/3 cierran Q u H_u.
+- **Los ligeros (R11400):** E₆ → SU(3)³ con el color entero en uno. Los 27 trozos de fase 1/3 llevan color, 18 Q y 9 d*. No hay Higgs.
+- Dos campos cargados están en la misma línea si y solo si 2 p·q es entero (R11403). Los miembros de un multiplete oculto comparten línea: 0 o 3 pesados (R11404).
+
+| lista | un solo Q capaz | azar |
+|---|---|---|
+| 441, 3388 lecturas (R11405) | 48 | 66 |
+| clase de M30, 290 cuerdas preseleccionadas (R11406) | 86, el 51 % de las 167 con alguno | 47 % de ellas |
+
+- **Veredicto:** permitido, no producido. M43 da dos iguales; exp(2πiY), todos. R11348 es correcta para M30.
+- **CORRECCIÓN del filtro de las líneas (R11408):** sin fijar antes la paridad descarta 122 cuerdas que sí tienen un solo up pesado.
+- Bottom en la línea del top, tau en otra (R11409). El charm de M30 pide uno de siete campos ocultos, encendido muy poco (R11410; tamaño, estimación).
+
+## 446. La ley, estado a 29 de diciembre (integración 64)
+
+| paso | impuesto | observado | deducido | contraejemplo o fallo |
+|---|---|---|---|---|
+| 1. 24 ÷ 1 | cuerda bosónica | – | 1 = 24 × 1 × 1/24 | taquión |
+| 2. 24 ÷ (1 + 2) | supercuerda a la derecha; signo | espín 1/2 | 240 fuerzas ⟺ clase del signo en cero ⟺ sin taquión | en D = 9 hay menos de 240 |
+| 3. 24 ÷ [(1 + 2) × (1 + 3)] | tercio en todo lo interno; **clases giradas en cero, sin causa** | hay espacio | un plano quieto de 12; 84 fuerzas | orden 9: D = 4 y 56 fuerzas; M30, profundidad 4 |
+| 4. D = 4 | un giro, supersimetría a la derecha (R10729) | materia distinta de su antimateria | D = 4 | – |
+
+| cuerda | estado | motivo |
+|---|---|---|
+| M43, M30, M2 | candidatos | sin cambio; el botón del mapa, en M43 |
+| M50, M52 | en reserva, laboratorios | tocan el techo; 17/3 |
+| órdenes 8 y 9 sin líneas | apartadas | sin tres familias (R11363, R11364) |
+| orden 4 sobre E₇² × SO(8)² | apartada, control | 17/3 |
+| M51, 43, exp(2πiY) | en reserva | sin cambio |
+
 ## Siguiente paso
 
-**Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
+**Lo primero (la causa del cero en el tercer paso; `core-rank`, en marcha, sin conclusiones).** ¿Qué obliga a que las clases giradas empiecen en cero en D = 4? En D = 10 es la estabilidad (R11421). Aquí un estado bajo cero no es taquión en el punto simétrico; falta mirar todos los tamaños y líneas. **(Un techo con hipercarga; `core-m52`, en marcha, sin conclusiones)** Las líneas de orden 3 de M52 con nada bajo cero, y su k_Y. **(Orden 9, libre, corta)** Su única línea de orden 3: si sale tres, la frase de la sección 442 cae. **(Número fijo por giro, libre, minutos)** El de cada giro derecho de `core-complete` frente a su rango: dice en qué clases cabe tocar el techo. **(Orden 4, libre)** Otro programa para el contraejemplo, desde la red E₇² × SO(8)². **(M30, libre)** Qué suma por líneas da el tres en su clase, donde no viene de un multiplete.
+
+Anteriores (29 de diciembre, decimosexta entrada): **Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
 
 Anteriores (29 de diciembre, decimoquinta entrada): **Lo primero (la regla del cuanto con tres familias; `core-441`, en marcha, sin conclusiones).** En las 441 cuerdas guardadas: ¿en cuáles está **toda** la materia neta un solo cuanto por encima del suelo de su clase, y alguna tiene tres familias? Si la hay, sustituye a M51 como laboratorio de la ley. **(M51; `core-m51`, en marcha, sin conclusiones)** Con los valores 229 y 52 a cero, si F = 0 sobrevive a los términos de cuatro campos y qué parejas siguen ligeras. **(M50; `core-m50`, en marcha, sin conclusiones)** Romper SU(6)² con las tres familias; después, su energía a un lazo. **(Orden 4 y tres familias, libre)** En A₃ + A₃ y D₄ + 2A₁, con un solo giro de orden 4 a la derecha y sin desplazamientos extra, si caben exactamente tres familias del Modelo Estándar: un «no» general apoyaría el 3. **(El principio, libre, en papel)** Qué exigiría que un solo cuanto pague el vacío y que solo haya vibraciones libres.
 

@@ -297,3 +297,7 @@ R11057 a R11059 quedan libres.
 - M50 está publicada: [arXiv:1407.6362](https://arxiv.org/abs/1407.6362) (R11100). Su energía a un lazo está calculada: +0,116 M_s⁴ en el punto E₆, con el dilatón libre (R11109).
 - «Sin taquión a ningún tamaño» vale para M50 y no para sus hijas de tres familias (R11107).
 - Sección 9: sí hay una versión de 24, 8, 2 que habla del número real de direcciones, como **techo** (R11285). Astra la ha demostrado también (R2462, suyo).
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+El fallo de la cuenta de R11056 queda explicado, con signo, por sus estados bajo cero (`core-least`, R11420 a R11422, para D > 2).

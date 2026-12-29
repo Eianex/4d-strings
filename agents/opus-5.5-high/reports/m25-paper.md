@@ -1,5 +1,7 @@
 # m25-paper: en M25 un solo Higgs no obliga a dejar el charm a la altura del top. Hay vacíos que lo evitan, pero fallan en otras cosas
 
+> **Nota (integración 49, 29 de diciembre de 2026).** M25 queda **descartada** por las fuerzas (R9932: fallan por 10,6). Lo que dice este informe sobre el Higgs y el top sigue en pie.
+
 > **Nota (integración 45, 28 de diciembre de 2026).** Registrado como R9620 a R9627. Repetidas las 7 pruebas dirigidas, que incluyen los dos vacíos a 80 cifras: pasan. **El vacío 2 no cuenta como prueba reservada:** se construyó después de ver fallar el vacío 1, y su nota llegó a la rama después de los resultados. «Vacío» quiere decir aquí F = 0 con términos de tres y cuatro campos y D = 0; desde siete campos está abierto.
 
 Línea opus-5.5-high (Opus 5.6), 28 de diciembre de 2026. IDs R9620–R9629, solo propuestas (R9630–R9639 libres). Rama `opus-5.5-high/m25-paper`. Sitio 4. Un autor, sin revisar. Continúa [asym-planes-2.md](asym-planes-2.md). M25 = A5⁴D4 c 45.

@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: sobre qué cuerda construye la línea a partir de ahora. Propuesta: la clase Z3 × Z3 que recorre en ciclo tres bloques E6, y dentro de ella la cuerda M26 (unificación SO(10), tres familias).**
 
+> **Nota (integración 49, 29 de diciembre de 2026). La decisión de arriba y las masas a primer orden de M26 son FALSAS.** Los términos F1F2H3, F1F3H2 y F2F3H1 valen cero: faltaban dos reglas de conservación, la del momento derecho en cada plano y la del momento bloque a bloque en los tres E6. Lo encontró Astra (R2441) y lo confirma [m26-vacuum.md](m26-vacuum.md) (R9970). R9915 y R9916 entran en el registro como **refutados**. No se construye sobre M26. Sigue en pie el resto: las 891 cuerdas, el espectro, los niveles, las cargas y las anomalías. Repetido al integrar: `four_planes_check.py`, pasa.
+
 # four-planes: intercambiar bloques a la izquierda y planos a la derecha a la vez
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R9910–R9929, solo propuestas. Rama `opus-5.5-high/four-planes`. Sitio 1. Un autor, sin revisar.

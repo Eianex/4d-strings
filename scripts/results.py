@@ -239,7 +239,7 @@ def dependents(results: dict[str, dict], rid: str) -> list[str]:
             if cur in r.get("depends_on", []) and k not in seen:
                 seen.append(k)
                 todo.append(k)
-    return sorted(seen)
+    return sorted(seen, key=lambda i: int(i[1:]))
 
 
 def next_id(results: dict[str, dict]) -> str:

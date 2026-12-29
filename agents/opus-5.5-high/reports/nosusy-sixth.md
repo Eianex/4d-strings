@@ -1,5 +1,7 @@
 # NOSUSY-SIXTH: una cuerda 4D sin supersimetría con tres familias, Higgs y masas permitidas, y rueda por el Higgs
 
+> **Nota (integración 49, 29 de diciembre de 2026).** Registrado como R9840 a R9849. La candidata se llama **M27**. Repetidas las 4 pruebas dirigidas: pasan.
+
 `opus-5.5-high` (Opus 5.6), 28 y 29 de diciembre de 2026. IDs R9840 a R9859. Todo es de un solo código; las pendientes son de un lazo.
 
 ## 1. Resultado

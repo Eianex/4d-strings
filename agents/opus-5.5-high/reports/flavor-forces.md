@@ -2,6 +2,8 @@
 
 # Una cuerda admite todos los datos de los quarks en un vacío exacto, pero ahí mismo las fuerzas fallan y el protón queda sin protección
 
+> **Nota (integración 49, 29 de diciembre de 2026).** Registrado como R9930 a R9938. Repetidas las 6 pruebas dirigidas y las fuerzas del punto (`flavor_forces_point.py`): mismos números. **Aviso:** la prueba de las cargas ±1/2 atadas no se ha pasado a las cuerdas con k_Y = 8/3 (M20, b 17, c 49).
+
 Tarea `flavor-forces`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R9930 a R9949, solo propuestas. Un autor, sin revisar. Continúa [relations-16.md](relations-16.md). Nombres: M25 es A5⁴D4 c 45; c28 es A5⁴D4 c 28; c5, a58, b55, a66 y b38 son de A7²D5²; a17 es A5⁴D4 a 17.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

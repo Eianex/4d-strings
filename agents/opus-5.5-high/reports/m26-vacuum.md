@@ -2,6 +2,8 @@
 
 # m26-vacuum: M26, su lista hermana y qué debe tener la siguiente cuerda
 
+> **Nota (integración 49, 29 de diciembre de 2026).** Registrado como R9970 a R9978. La cuerda 122 se llama **M28**. Repetidos al integrar la regla (32 de 37), su control, el punto de la 122 con una semilla, las masas con ocho y las fuerzas con una: mismos números.
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R9970–R9989, solo propuestas. Rama `opus-5.5-high/m26-vacuum`. Un autor, sin revisar.
 
 **Lo que falla, primero.** (1) El término que daba masa al top en M26 vale cero. Lo avisó Astra, lo confirmé por otra vía y tumba dos resultados míos. (2) En la cuerda 122 encontré un vacío con un solo par de Higgs ligero y ningún triplete ligero, pero sus campos de sobra pesan demasiado poco: las fuerzas se hacen infinitas antes de la escala de la cuerda. (3) Ese mismo vacío da un charm entre 0,05 y 0,7 veces el top, cuando hace falta alrededor de 0,003, y no tiene paridad de materia.

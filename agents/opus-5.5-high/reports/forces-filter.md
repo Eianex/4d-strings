@@ -2,6 +2,8 @@
 
 # FORCES-FILTER: dos filtros rápidos antes de abrir un vacío
 
+> **Nota (integración 55, 29 de diciembre de 2026).** Registrado como R10380 a R10392. Las candidatas 1, 2 y 3 se llaman **M36, M37 y M38**. **Corregido al integrar (R10392):** el «de regalo» del apartado 3 es falso cuando hay un U(1) anómalo. No quedar ninguna U(1) sin masa no implica que se permitan masas de Majorana: en M37, 4 de las 128 paridades que pasan la prueba las prohíben a todo orden, porque D = 0 deja compensar la carga anómala con un signo y no con el otro (`forces_filter_majorana.py`). Las listas no cambian: el programa mira los neutrinos aparte. **En el mapa:** M33 y M30 son *candidatas*, no «vivas»; M36 y M37 quedan *abiertas* hasta que cierre `colour-24`, y M38, en reserva. La regla de las fuerzas supone masas libres.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10380 a R10399. Rama `opus-5.5-high/forces-filter`. Una sola persona autora, sin revisar. No he resuelto ningún vacío ni construido cuerdas nuevas.
 
 **Palabras.** x = 1/α en la escala de la cuerda. m_S = masa común de las supercompañeras. M = 5,27·10¹⁷·g GeV, escala de la cuerda. k_Y = normalización de la hipercarga (5/3 es la de SU(5)). «Pareja extra» = materia de más, fuera de las tres familias, que puede tener masa. Q, u, d, e, H = parejas con los números de esas partículas. «Pareja fraccionaria» = pareja con carga eléctrica fraccionaria. «Oculto» = grupo que no actúa sobre las partículas conocidas. A₁, A₂, A₃ = 1/α de hipercarga, fuerza débil y fuerte, llevadas a M sin parejas extra. V = desplazamiento, en las coordenadas de `sixth-lattices`. «Orden n» = el término pide n campos neutros encendidos.

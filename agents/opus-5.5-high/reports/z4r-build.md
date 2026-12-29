@@ -2,6 +2,8 @@
 
 # Z4R-BUILD: la simetría que cambia el signo de W, buscada dentro del propio giro
 
+> **Nota (integración 55, 29 de diciembre de 2026).** Registrado como R10240 a R10246. Recontado desde los datos: 28 297 y 28 257 clases, 1 091 y 747 con tres familias, 229 casos, 207 examinados y 0 limpios; 51 y 108 por origen de los Q. El fichero de datos guarda cuatro de las cinco cuerdas con familias iguales; la quinta, SU(3) × SU(2)² × SU(2)₄ × SO(10)₂, sale de `z4r_build_near.py` y se ha leído en su registro. No es una exclusión de la clase: faltan tres redes, 3 666 desplazamientos y parte de las hipercargas.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10240 a R10246 (R10247-R10259 libres). Rama `opus-5.5-high/z4r-build`. Sitios 1 y 3. Un autor, sin revisión.
 
 ## 1. Resultado

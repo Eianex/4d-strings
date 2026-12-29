@@ -2,6 +2,8 @@
 
 # M34-BASE: ¿sirve M34 como base?
 
+> **Nota (integración 55, 29 de diciembre de 2026).** Registrado como R10420 a R10429. Repetidos `m34_engine.py`, `m34_quartic.py`, `m34_bl.py`, `m34_colour.py`, `m34_forces.py` y `m34_light.py`: mismos números, y los tres ficheros de datos iguales byte a byte. **Dos precisiones.** El enlace entre protón y neutrinos se ha encontrado en M34; no es una ley, y cuánto se extiende es lo que mira `b-plus-l`. «No hay solución con los seis apagados» lo dice un programa entero en coma flotante: es *numerical*, sin certificado. Lo que el apartado 9 corrige de M32 no toca a M30, que no tiene U(1) anómalo (traza 8·10⁻¹³, comprobado al integrar).
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10420 a R10439. Rama `opus-5.5-high/m34-base`. Una sola persona autora, sin revisar. M34 = giro supersimétrico 1/6 sobre N(A5⁴D4) − A2, V = (34, 3, 419, 254, 12), k_Y = 31/15.
 
 **Palabras.** «Valor» = campo neutro encendido; v198 es el del campo 198 (numeración propia, `m34_engine.py`). X = 4π²α′|v|², tamaño de un valor en unidades de la cuerda. «Orden n» = el término pide n valores. «Pareja extra» = materia de más, fuera de las tres familias. B y L = número bariónico y leptónico. m_S = masa común de las supercompañeras. x = 1/α en la escala de la cuerda.

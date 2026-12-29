@@ -263,3 +263,10 @@ Lo demás queda igual. En particular, D = 8 y 6 siguen cayendo a mano, y D = 4 s
 - R11488 se ha registrado con el título cambiado para recoger el punto 1.
 - La pregunta final de la sección 6 está contestada, que no, para la clase de M52 (`core-m52`, R11446 a R11453). Para las 404 clases de dos líneas de M50 sigue abierta (`core-hyper`, en marcha).
 - `core_chain.py` se ha repetido entero al integrar: misma salida.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **Corrección.** La sección 6 dice «M30 y M51 tienen 5/3». **M30 tiene k_Y = 3.** M51 sí tiene 5/3.
+- **La pregunta de la sección 6 está contestada, que sí** (`core-hyper`, R11543 y R11544): 44 hijas de M50 cumplen las cinco frases, con tres familias, color y fuerza débil separados y k_Y = 5/3. A todas les sobra una fuerza sin masa sobre la materia (`core-m53`, R11645), así que ninguna sirve. La mejor era M53, apartada.
+- «La hipercarga es demasiado débil en todas» vale solo con cargas enteras y fuerzas de una sola copia. Con dos copias de color y de débil sale 5/3 con cargas enteras, en M55 (`core-diag`, R11584).
+- Esta es ahora la **versión A** de la ley. La versión B (`core-replace`, R11604) deja también solo D = 4, sin Cero, pero impone el 2 × 3.

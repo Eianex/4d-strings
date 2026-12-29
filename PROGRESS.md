@@ -1,5 +1,19 @@
 # Avances de todas las ramas
 
+## 29 de diciembre de 2026 · M26 en 4D admite una vía condicional de rango uno
+
+R2440–42. Un segundo recuento por sector y carga reproduce siete familias
+y cuatro conjugadas usando las fases originales. Tanto el pegado de los
+tres bloques como la conservación de momento del segundo plano anulan
+F1 F3 H2. Sobreviven al filtro 32 de 37 candidatos.
+
+En la teoría cúbica con coeficientes libres, dos cancelaciones entre
+singlete y adjunto y un menor nulo del bloque de Higgs dejan un doblete
+con Yukawa up de rango uno. Ejemplo racional comprobado por código.
+Sobreviven cinco combinaciones por lado en la materia y tripletes extra.
+La siguiente decisión depende de las razones de los correladores con
+N8 y S1 en G2 F6, G4 F4 y H1 H7. [Nota](notes/astra-m26-current.md).
+
 ## 28 de diciembre de 2026 · A17 en 4D admite un ajuste conjunto del sabor
 
 R2437–39. En el potencial hasta grado cuatro, un punto con rangos 6, 6 y

@@ -36596,3 +36596,39 @@ date = "2026-12-28"
 depends_on = ['R2438']
 assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
 evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_up_lock"]
+
+[[result]]
+id = "R2440"
+title = "M26 shell counts reproduce sector and abelian charge totals for seven families and four conjugates"
+owner = "astra"
+claim_issue = 857
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_counts']
+
+[[result]]
+id = "R2441"
+title = "M26 common sector cubic F1 F3 H2 fails both sheet glue and right current conservation"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2440']
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_currents']
+
+[[result]]
+id = "R2442"
+title = "M26 conditional cubic texture admits one short up Higgs with rank one after tuned matter projection"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2441']
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_short_kernel', 'tests/test_astra_m26_current.py::test_matter_projection', 'tests/test_astra_m26_current.py::test_rank_one_witness']

@@ -36632,3 +36632,39 @@ date = "2026-12-29"
 depends_on = ['R2441']
 assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
 evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_short_kernel', 'tests/test_astra_m26_current.py::test_matter_projection', 'tests/test_astra_m26_current.py::test_rank_one_witness']
+
+[[result]]
+id = "R2443"
+title = "Broken 3B minus 9L permits Majorana and requires baryon changes and family counts divisible by three under pair assumptions"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["4D effective theory only. Exact remnant, ordinary final states, no compensating axion, pair mass charges +/-18. Common visible threshold at one loop for the running only. See note for intervals."]
+evidence = ['notes/astra-remnant.md', 'agents/astra/scripts/remnant.py', 'tests/test_astra_remnant.py::test_remnant']
+
+[[result]]
+id = "R2444"
+title = "Nine-pair 4D effective target cancels six local anomalies and leaves three charged families with a large Abelian level cost"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2443']
+assumptions = ["4D effective theory only. Exact remnant, ordinary final states, no compensating axion, pair mass charges +/-18. Common visible threshold at one loop for the running only. See note for intervals."]
+evidence = ['notes/astra-remnant.md', 'agents/astra/scripts/remnant.py', 'tests/test_astra_remnant.py::test_anomalies', 'tests/test_astra_remnant.py::test_mass_projection', 'tests/test_astra_remnant.py::test_level_envelope']
+
+[[result]]
+id = "R2445"
+title = "Two of 103 signed contents meet the one-loop common threshold target at each of 5/3 and 7/5"
+owner = "astra"
+claim_issue = 857
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2444']
+assumptions = ["4D effective theory only. Exact remnant, ordinary final states, no compensating axion, pair mass charges +/-18. Common visible threshold at one loop for the running only. See note for intervals."]
+evidence = ['notes/astra-remnant.md', 'agents/astra/scripts/remnant.py', 'tests/test_astra_remnant.py::test_common_threshold', 'tests/test_astra_remnant.py::test_lower_hypercharge']

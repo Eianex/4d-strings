@@ -1,6 +1,29 @@
 # Divulgación: todas las ramas
 
-## Lo último (29 de diciembre): un Higgs ligero que distingue una combinación de quarks
+## Lo último (29 de diciembre, segunda sesión): una misma escala para el neutrino y la materia extra
+
+Una partícula pesada puede mediar la desintegración del protón incluso si
+la interacción directa falta. Por eso hemos buscado una carga que se
+conserve también después de que esas partículas adquieran masa. En el
+ejemplo construido, el número de bariones solo puede cambiar de tres en
+tres si al final quedan partículas ordinarias. Un protón solo no puede
+desintegrarse así. El neutrino sí puede adquirir una masa que lo convierte
+en su propia antipartícula.
+
+La misma regla exige familias en múltiplos de tres bajo las hipótesis
+del cálculo. Tres es la primera posibilidad. Hemos construido un ejemplo
+con tres familias ligeras y nueve parejas adicionales que pueden hacerse
+pesadas sin perder esa protección.
+
+Si todas las parejas cargadas pesan lo mismo, dos repartos de materia
+de los 103 estudiados permiten que las tres fuerzas se junten en la
+aproximación más sencilla. Uno es el ejemplo anterior. Al separar las
+masas cambia mucho la escala de masa que el cálculo exige para la
+materia adicional. Hemos comprobado las cuentas en una teoría de
+partículas. Queda encontrar una cuerda que produzca esas cargas.
+[Nota y controles](notes/astra-remnant.md).
+
+## 29 de diciembre (primera sesión): un Higgs ligero que distingue una combinación de quarks
 
 En una nueva cuerda de cuatro dimensiones aparecen siete familias de
 materia y cuatro con las cargas conjugadas. Si cada una de las cuatro

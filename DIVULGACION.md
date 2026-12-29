@@ -1,6 +1,81 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, segunda entrada): una cuerda en la que lo primero que cae es el Higgs
+## Lo último (29 de diciembre, tercera entrada): el quark top pasa el examen completo
+
+**En una frase.** Hemos comprobado con la regla completa que nuestras mejores cuerdas permiten de verdad un quark top pesado, y ya sabemos con cuál seguir: M14.
+
+### 1. De dónde sale la masa de un quark
+
+Un quark pesa porque choca sin parar con el Higgs, el campo que llena el espacio. Cuanto más fuerte lo nota, más pesa:
+
+masa = y × 174 GeV.
+
+Los 174 GeV son lo que vale el Higgs en nuestro universo (se escribe a veces 246, que es 174 × √2). El número y dice cuánto lo nota cada quark. El top pesa 173 GeV, así que
+
+y = 173 / 174 ≈ **1**.
+
+Es el único quark con un número tan grande. El siguiente, el bottom, tiene un y unas cuarenta veces menor.
+
+### 2. Un contacto de tres
+
+En una cuerda, y no se elige: es la intensidad de un contacto entre tres partículas, el quark que gira a la izquierda, el que gira a la derecha y el Higgs. Las reglas de la cuerda dicen si ese contacto existe.
+
+- **Si existe**, y sale de tamaño normal. En M14 el mayor vale 1,12 × g, donde g es la fuerza del color a la energía de la cuerda. Con g = 0,7: 1,12 × 0,7 = **0,78**. Al bajar a nuestra energía el número cambia, pero sigue siendo del orden de 1. Bien.
+- **Si no existe**, el top tiene que pedir ayuda a otros campos encendidos, y cada uno multiplica por lo que vale. Con tres ayudantes de tamaño 0,1: 0,1 × 0,1 × 0,1 = 0,001. Entonces la masa es 0,001 × 174 = **0,17 GeV**, mil veces menos de lo medido. Solo se salva si los ayudantes son grandes.
+
+Por eso buscamos cuerdas con **top directo**: uno que pese sin ayuda.
+
+### 3. Por qué no basta con mirar las cargas
+
+Lo primero es sumar las cargas de los tres. Tienen que dar cero, como en cualquier choque. Para el top y su Higgs sale bien:
+
+2/3 (el top) − 2/3 (su antipartícula) + 0 (el Higgs) = 0.
+
+Pero una partícula de cuerda es una onda que da vueltas en dos sentidos, y lleva una flecha en cada uno. **Las flechas de los dos sentidos también tienen que sumar cero.** Las de la izquierda traen dentro las cargas. Las de la derecha no se ven en las cargas. Así que tres partículas pueden tener las cargas perfectas y, aun así, no poder tocarse: su contacto vale cero exacto.
+
+Eso nos pasó ayer con M26. Las cargas cuadraban, las flechas no, y anunciamos una masa que no existía.
+
+### 4. El repaso
+
+La duda era si el mismo error se había colado en las cuerdas en las que llevamos más tiempo. Hemos vuelto a pasar 43, con dos programas distintos:
+
+- mirando solo las cargas y los giros había **10 730** contactos de tres;
+- con todas las flechas quedan **9468**. Caen 10 730 − 9468 = 1262, más o menos uno de cada ocho;
+- de los 9468 hemos calculado 9412, y **ninguno vale cero**. Los 56 que faltan son de una sola cuerda, y ninguno es su top.
+
+**42 de las 43 cuerdas conservan un top directo.** La que no, ya la conocíamos. El error de M26 no estaba aquí. *Calculado; los dos programas son del mismo autor.*
+
+### 5. M14, la primera de la lista
+
+| cuerda | lo mejor que tiene | lo que le falta |
+|---|---|---|
+| **M14** | un equilibrio que aguanta por muchos términos que se añadan, y tres fuerzas que pueden juntarse | el protón dura muchísimo menos de lo medido, y las familias ligeras no pesan |
+| **M1** | todo lo que sobra se vuelve pesado | las fuerzas no se juntan, los neutrinos pesan demasiado poco, y su top necesita ayudantes |
+| **M2** | un top directo y un solo Higgs | el equilibrio se rompe al afinar la cuenta |
+
+El protón de M14 tiene dos contactos peligrosos. Uno estaba sin calcular, y quedaba la esperanza de que valiera cero. No vale cero. Es una mala noticia, pero útil: ya no hay que esperar un milagro, sino encontrar una **simetría** que lo prohíba. Hay dos por mirar en esa cuerda.
+
+### 6. ¿Sale gratis proteger al protón?
+
+Una simetría puede prohibir que el protón se deshaga. ¿A cambio de qué? Hemos encontrado dos respuestas.
+
+En una clase de cuerdas, las tres familias son **tres copias idénticas**. Allí hay una cuenta que lo ata todo: la carga del proceso que rompe el protón es, cambiada de signo, la suma de las cargas de unas partículas de más. Un ejemplo con un reloj de tres horas, donde 3 es lo mismo que 0. Si el proceso vale 1, está prohibido, porque solo se permite lo que suma 0. Entonces esas partículas suman −1. Y las que pesan van en parejas de cargas opuestas, que suman 0. Como −1 no es 0, **alguna se queda sin pareja y sin masa**. Ligera, estropea la unión de las fuerzas. Es lo que pasa en M25.
+
+En la clase de M14, cada familia lleva **sus propias cargas**, y esa cuenta no obliga a nada. Una de sus cuerdas, el contenido 27, protege al protón y deja pesar a todo lo que sobra. No le conocemos ningún equilibrio, y por eso no es la elegida, pero enseña que se puede.
+
+### 7. Dos cuerdas que se apartan
+
+- **M29** tenía casi todo: un solo Higgs, tres familias y un top fuerte, con dos números ajustados a mano. Pero su Higgs lleva las mismas cargas que un leptón, y la cuerda no los distingue. El mismo contacto que hace pesar al quark bottom deshace el protón. Haría falta que fuera 10¹⁶ veces más débil, como poco.
+- **M27** era la cuerda sin supersimetría en la que el Higgs rodaba cuesta abajo. Ya sabemos dónde acaba: en ningún valle. Rueda hasta que se abre otra inestabilidad. Y la bajada más honda rompe el electromagnetismo, que en nuestro mundo está intacto. Ayer dijimos que siempre se podía elegir una bajada que lo respetara. **Era verdad solo a medias, y queda corregido.**
+
+### 8. Qué sigue
+
+- En M14, mirar las dos simetrías que quedan: cuántas fuerzas de más dejan y qué partículas no podrían pesar nunca.
+- Hay tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (segunda entrada): una cuerda en la que lo primero que cae es el Higgs
 
 **En una frase.** Hemos encontrado una cuerda de cuatro dimensiones, sin supersimetría, con tres familias y Higgs, en la que la física cuántica empuja sobre todo al Higgs; y hemos retirado un anuncio que era falso.
 

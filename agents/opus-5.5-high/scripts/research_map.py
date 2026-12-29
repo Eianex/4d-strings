@@ -147,7 +147,7 @@ VERDICT = {
            "simetría, con el número de neutrinos correcto, deja tres pares sin masa hasta ocho campos. Las fuerzas fallan por unas 9 unidades. ",
            "R7098; R6976; R6979; R7190-R7196"),
     "40": ("A", "Apartado: con la trialidad bariónica, el equilibrio más simple es imposible y en los vacíos hallados quedan ocho pares sin masa.",
-           "Se miró un solo tipo de simetría, así que no es una prueba. Al andar por los vacíos se pierde el top. ", "R7098; R7205"),
+           "Se miró un solo tipo de simetría, así que no es una prueba. Al andar por los vacíos se pierde el top. Con la regla completa conserva uno de sus tres acoplos directos. ", "R7098; R7205; R10060"),
     "47": ("R", "En reserva: ningún conjunto da masa a todo lo que sobra y retrasa la del Higgs, contando términos de hasta ocho campos.",
            "Lo dice un cálculo exacto, con un solo programa: el segundo par Q no gana masa hasta orden 9. Al buscar el mínimo de la "
            "energía, 10 de 10 sorteos acababan con muchos pares extra ligeros. ", "R7103; R7104; R7340; R7341"),
@@ -185,10 +185,10 @@ def contents():
                "entre 0,75 y 1,5. Exigir que sea directo es una suposición nuestra: desde el 25 de diciembre quedan en reserva, no apartados."),
         "cp": ("O", "Fuerzas y top, sin protector del protón", "Pasan las fuerzas y el top; no se conoce una simetría exacta que salve al protón.",
                "Es la misma situación que el contenido 28. El protón dependería de que ciertos términos sean pequeños. Nadie ha buscado su vacío."),
-        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; hoy solo sigue vivo el 27.",
+        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; hoy ninguno es candidato.",
                "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, fallan "
                "al pedir el top y una simetría exacta del protón al mismo tiempo: el 26 vuelve a estar abierto y el 31 queda en reserva. El 65 "
-               "ha caído después, el 37 y el 40 están apartados y el 47 queda en reserva."),
+               "ha caído después, el 37 y el 40 están apartados y el 27 y el 47 quedan en reserva."),
     }  # fmt: skip
     out, count = [], Counter()
     for key, c in rows.items():
@@ -405,7 +405,7 @@ WIDE = {
                      "Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la "
                      "cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve. ",
                      ["m16.md", "R8642", "m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
-    "3D9BBDB6B447": ("O", "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades. En tamaños, fuerzas y equilibrio caben juntos.",
+    "3D9BBDB6B447": ("R", "En reserva, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades. En tamaños, fuerzas y equilibrio caben juntos.",
                      "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
                      "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: "
                      "deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. "
@@ -981,7 +981,7 @@ def main():
         n | {"state": STATES[n["state"]], "certainty": CERTAINTY[n["certainty"]]} for n in nodes
     ]
     text = {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "counts": counts,
         "nodes": full,
         "links": [dict(zip(("a", "b", "label"), x, strict=True)) for x in links],

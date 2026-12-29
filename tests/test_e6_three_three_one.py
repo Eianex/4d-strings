@@ -5937,7 +5937,7 @@ def test_r10460_r10641_stored_data_of_integration_57():
     assert m42["with the right masses, medians"]["neutrino masses (eV)"][0] < 30
 
 
-def test_r10560_r10750_stored_data_of_integration_58():
+def test_r10560_r10772_stored_data_of_integration_58():
     """Integration 58: the 1/6 state and the rule of the steps in fractions; root part of D = 0."""
     from fractions import Fraction as F
     from itertools import combinations_with_replacement, product
@@ -6028,3 +6028,17 @@ def test_r10560_r10750_stored_data_of_integration_58():
     for x in _stored("m46_children")["step 1"].values():
         good = x["right on the known kinds"]
         assert good and good == x["with a U(1) left on the odd matter, all even neutral fields on"]
+    # R10760 to R10769: the element of order 6 is exp(2 pi i Y)
+    norm = sum(F(d * d - 1, 12 * d) for d in (2, 3, 6))
+    assert norm == F(5, 6) and -1 + 2 * norm / 2 == F(-1, 6)
+    y = {"Q": F(1, 6), "u": F(-2, 3), "d": F(1, 3), "L": F(-1, 2), "e": F(1)}
+    assert {k for k, v in y.items() if (3 * v) % 1} == {"Q", "L"}  # the cube sees the doublets
+    assert {k for k, v in y.items() if (2 * v) % 1} == {"Q", "u", "d"}  # the square sees colour
+    bridge = _stored("core_bridge")
+    assert bridge["element"]["eigenspaces"] == [46, 36, 45, 40, 45, 36]
+    left = bridge["element"]["groups of g, g^2, g^3 (ranks)"]
+    assert left == {"1": [5, 2, 1], "2": [6, 2], "3": [7, 1]}
+    good = [" ".join(x["angles"]) for x in bridge["turns"] if x["susy"]]
+    assert good == ["0 1/3 1/3", "1/6 1/6 1/3"]
+    assert bridge["planes"]["turn present"] is False and bridge["string"]["chirals"] == 692
+    assert [max(bridge["copies"][k]) for k in "0123"] == [2, 1, 2, 1]

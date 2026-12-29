@@ -83,3 +83,7 @@ Libres: R10683–R10699.
 ## 9. Siguiente paso, si se retoma
 
 Ejecutar `m46_tests.py` sobre C1 (`m46_children.json`) con m_S = 10¹⁰ GeV y gauginos a 3 TeV, y buscar una paridad que deje enteros los dos SU(4). Antes de seguir con la lista, bajar el tope de cada búsqueda de 100 000 a 5 000 pasos: M46 entera costaría cerca de media hora más el filtro.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+En C1, D = 0 y «B−L roto» están mirados solo por cargas. Hay que repetirlos con todos los generadores ocultos (R10642) antes de ejecutar `m46_tests.py`. El resultado sobre M46 y M47 no cambia: es una negativa por cargas.

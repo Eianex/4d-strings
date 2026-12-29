@@ -144,3 +144,7 @@ Calcular el coeficiente de Q163·u129·H169·335·351 y el de Q163·u129·H169·
 ## 9. Reproducir
 
 Programas en `agents/opus-5.5-high/scripts/`: `m43_proton.py`, `m43_hop.py` (búsqueda), `m43_final.py` (otras escalas), `m43_tests.py`, `m43_colour.py`, `m43_scales.py`, `m43_parities.py`. Datos: `agents/opus-5.5-high/data/m43_proton.json`. Comprobado con esos programas y `ruff`; sin pytest ni Lean.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+**«Fuerzas y protón a la vez» no queda establecido.** Los conjuntos de este informe cumplen la parte de D = 0 que solo mira las cargas. Falta la parte de cada raíz oculta: la suma de v̄ᵢ vⱼ entre dos componentes de un mismo multiplete. En los 18 conjuntos ajustados hay parejas así encendidas a la vez (R10644, dos códigos). En el conjunto final son dos, 121 con 125 y 229 con 237, de una misma raíz, con tamaños 2,0 y 4,9: ninguna fase las cancela, así que D no es cero. El conjunto de 7 escalas libres tampoco está comprobado. Los números de las tablas siguen siendo los que da el programa; lo que cae es leerlos como un punto con D = 0. Ver `m42-few-values.md` y R10580.

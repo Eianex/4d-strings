@@ -51598,7 +51598,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10549", "R10021"]
 assumptions = ["equal coefficients of the copies rest on equal momentum products and right charges, as in R10547 (heuristic part)", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_rule.py", "agents/opus-5.5-high/data/one_heavy_rule.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_rule.py", "agents/opus-5.5-high/data/one_heavy_rule.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10561"
@@ -51610,7 +51610,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10560"]
 assumptions = ["linear programme on the charge part of D = 0, which is necessary, with the parities stored; the root part (R10642) can only cut more", "first correction about 4 per cent (R10547)", "so M41 and M42 are set aside", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_bound.py", "agents/opus-5.5-high/scripts/one_heavy_off.py", "agents/opus-5.5-high/data/one_heavy_bound.json", "agents/opus-5.5-high/data/one_heavy_off.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_bound.py", "agents/opus-5.5-high/scripts/one_heavy_off.py", "agents/opus-5.5-high/data/one_heavy_bound.json", "agents/opus-5.5-high/data/one_heavy_off.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10562"
@@ -51622,7 +51622,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["every such shift is equivalent to one that acts only on the left side (sixth-shifts); the projection then sees only the left momentum and the sector", "a daughter can only replace both copies by new fields", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_rule.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_rule.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10563"
@@ -51634,7 +51634,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10465"]
 assumptions = ["massless spectrum of both strings", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_look.py", "agents/opus-5.5-high/data/one_heavy_parents.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_look.py", "agents/opus-5.5-high/data/one_heavy_parents.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10564"
@@ -51646,7 +51646,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10560", "R10383"]
 assumptions = ["CORRECTED while integrating: only the charge part of D = 0 was used; with the complete D = 0 M41 and M42 do not break it (R10642) and N1 was not checked", "N1 = N(A4^6)-A2, V (14,5,162,80,30,6), k_Y 3/2; its up masses are equal at zeroth order", "not a general rule: R10662", "up to 200 parities per row; hypercharges with a free direction read at the shortest point", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_screen.py", "agents/opus-5.5-high/scripts/one_heavy_count.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_screen.py", "agents/opus-5.5-high/scripts/one_heavy_count.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10565"
@@ -51658,7 +51658,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10560", "R10641"]
 assumptions = ["M46 = N(A4^6)-A2, V (7,2,88,125,105,5); M47 = same lattice, (7,4,196,38,97,6) (N2 and N3 in the report)", "D = 0 only by charges; F = 0 not solved: NO VACUUM", "one loop, no string thresholds", "in reserve as parents (R10680)", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_look.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_look.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10566"
@@ -51670,7 +51670,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10564", "R10562"]
 assumptions = ["search without success, NOT an exclusion: at most two children per signature in M42 and one in M41, 60 parities each, 46 and 85 cut searches", "children with the same numbers as the parent not built; M39 not looked at", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "agents/opus-5.5-high/scripts/one_heavy_children.py", "agents/opus-5.5-high/scripts/one_heavy_children_screen.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "agents/opus-5.5-high/scripts/one_heavy_children.py", "agents/opus-5.5-high/scripts/one_heavy_children_screen.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10567"
@@ -51682,7 +51682,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10564"]
 assumptions = ["up to 60 characters per content; charge part of D = 0; not looked for in the children", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_triality.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/one-heavy-lowky.md", "agents/opus-5.5-high/scripts/one_heavy_triality.py", "agents/opus-5.5-high/data/one_heavy_lists.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10580"
@@ -51694,7 +51694,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10521", "R10641"]
 assumptions = ["CORRECTED while integrating: NOT ESTABLISHED for a vacuum. The sets satisfy only the charge part of D = 0: all 18 stored ones have two components of one hidden multiplet on together (R10644), and in the final set the condition of that root is not zero", "so 'forces and proton together' is not established in M43; the sets without that defect found so far miss the forces by 1.76 (R10646)", "compatibility, not prediction: 9 free scales for two numbers", "charm, light leptons and neutrinos fail on that set (R10582, R10586)", "all mixings 1 in the proton; one loop; F looked at to three fields", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_hop.py", "agents/opus-5.5-high/scripts/m43_final.py", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_hop.py", "agents/opus-5.5-high/scripts/m43_final.py", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10581"
@@ -51706,7 +51706,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10521", "R10641"]
 assumptions = ["best of a search, not a minimum", "charge part of D = 0 only: a complete D = 0 can only make it harder", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_hop.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_hop.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10582"
@@ -51718,7 +51718,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10520"]
 assumptions = ["complete list of parities, 15 patterns", "FIRST OBSTACLE of M43: two equal heavy up quarks", "the two pairs are copies (R10660)", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_parities.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_parities.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10583"
@@ -51730,7 +51730,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10582"]
 assumptions = ["the coefficients of those terms are not calculated and decide", "on the one-scale set a b is zero (R10645)", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_parities.py", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_parities.py", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10584"
@@ -51742,7 +51742,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10580"]
 assumptions = ["CORRECTED while integrating: NOT ESTABLISHED for a vacuum. The sets satisfy only the charge part of D = 0: all 18 stored ones have two components of one hidden multiplet on together (R10644), and in the final set the condition of that root is not zero", "the set with 7 scales has such a pair too, and its complete D = 0 is unchecked", "draws: they do not prove that a better one does not exist", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_scales.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_scales.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10585"
@@ -51754,7 +51754,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10580", "R10600"]
 assumptions = ["a necessary relation: it does not hit the two forces separately", "the set has 9 free scales, so it is not a test of R10600", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10586"
@@ -51766,7 +51766,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10580"]
 assumptions = ["orders of magnitude, coefficients 1", "set with the defect of R10644", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-proton.md", "agents/opus-5.5-high/scripts/m43_proton.py", "agents/opus-5.5-high/data/m43_proton.json", "agents/opus-5.5-high/scripts/m43_tests.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10620"
@@ -51778,7 +51778,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10480"]
 assumptions = ["146, 81 and 132; one string per spectrum signature", "balanced is necessary, not sufficient", "closed half way: k_Y above 5/3 and hypercharges with a free parameter not read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_filter.py", "agents/opus-5.5-high/scripts/z4r_mothers_cheap.py", "agents/opus-5.5-high/data/z4r_mothers.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_filter.py", "agents/opus-5.5-high/scripts/z4r_mothers_cheap.py", "agents/opus-5.5-high/data/z4r_mothers.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10621"
@@ -51790,7 +51790,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10482"]
 assumptions = ["374 fields without exception; the 1/2 comes from the parent", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_half.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_half.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10622"
@@ -51802,7 +51802,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["if all charges are multiples of 1/2: three times a half-integer is a half-integer", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_half.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_half.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10623"
@@ -51814,7 +51814,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10483"]
 assumptions = ["N + 1 flavours, eq. 4.20 of hep-th/9509066", "so the own ways out of M45 looked at are closed; it stays in reserve", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "arXiv:hep-th/9509066", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "arXiv:hep-th/9509066", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10624"
@@ -51826,7 +51826,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10620"]
 assumptions = ["NOT an exclusion: 80 strings of parent 4 and the 227 of parents 2 and 3 are not examined", "the 52 have a balanced SU(5) and went first: not a random sample", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_classes.py", "agents/opus-5.5-high/data/z4r_mothers.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/z4r-mothers.md", "agents/opus-5.5-high/scripts/z4r_mothers_classes.py", "agents/opus-5.5-high/data/z4r_mothers.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10642"
@@ -51838,7 +51838,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["fields by code, last step by group theory: only two quartets and two antiquartets of the hidden SU(4) feel that U(1), with charges +1 and -1; with two and two the only invariants are quartet x antiquartet, of charge 0; (L H_u)^2 has charge 4", "second code of the same line while integrating (root_d_term.py): same two and two, same charges, in the stored parities", "refutes R10545 and R10546, which used only the charge part of D = 0", "odd quartets would break it and lose the matter parity", "one author, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values.py", "agents/opus-5.5-high/scripts/few_values_faces.py", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values.py", "agents/opus-5.5-high/scripts/few_values_faces.py", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10643"
@@ -51850,7 +51850,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10642"]
 assumptions = ["complete list of faces up to dimension 3, X up to 6, hidden SU(4) and SU(5) as in the report", "the six sets passed through the forces leave 5 or 6 pairs without mass at any order", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values.py", "agents/opus-5.5-high/scripts/few_values_faces.py", "agents/opus-5.5-high/scripts/few_values_m42_test.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values.py", "agents/opus-5.5-high/scripts/few_values_faces.py", "agents/opus-5.5-high/scripts/few_values_m42_test.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10644"
@@ -51862,7 +51862,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["second code of the same line while integrating (root_d_term.py): 2 to 33 such pairs per set; in the final set both pairs belong to one root, with products of X 4.07 and 23.9, sizes 2.0 and 4.9, that cannot cancel for any phases", "the sets of 82 and 42 values of M43 and M44 (R10521, R10522) have 110 and 14 such pairs, not studied", "one author, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "agents/opus-5.5-high/data/m43_proton.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/root_d_term.py", "agents/opus-5.5-high/data/root_d_term.json", "agents/opus-5.5-high/data/m43_proton.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10645"
@@ -51874,7 +51874,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10520", "R10644"]
 assumptions = ["integer programme, optimum proved by the solver (numerical); W to three fields: 14 values; to four: 15", "pairs along a root never on together: IMPOSED", "few_values_m43_ilp.py is the committed clean copy of the program that gave the table and was NEVER RUN", "F = 0 not solved: NO VACUUM; two equal up quarks stay", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_ilp.py", "agents/opus-5.5-high/scripts/few_values_m43_ilp.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_ilp.py", "agents/opus-5.5-high/scripts/few_values_m43_ilp.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10646"
@@ -51886,7 +51886,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10645", "R10641"]
 assumptions = ["search stopped early, 381 swaps; 0.34 with a factor 10", "the least number of scales with forces and proton is undecided, between 1 and 7", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m43.py", "agents/opus-5.5-high/scripts/few_values_swap.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m43.py", "agents/opus-5.5-high/scripts/few_values_swap.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10647"
@@ -51898,7 +51898,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10480"]
 assumptions = ["57 cases; W to three fields; forces and masses not calculated on it", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m45.py", "agents/opus-5.5-high/scripts/few_values_m45_data.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m45.py", "agents/opus-5.5-high/scripts/few_values_m45_data.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10648"
@@ -51910,7 +51910,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10647"]
 assumptions = ["solver infeasible: numerical, not a proof", "supports R10485", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m45.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m42-few-values.md", "agents/opus-5.5-high/data/few_values.json", "agents/opus-5.5-high/scripts/few_values_m45.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10660"
@@ -51922,7 +51922,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10582", "R10562"]
 assumptions = ["a daughter helps only if it replaces one of the pairs", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_screen.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_screen.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10661"
@@ -51934,7 +51934,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10660"]
 assumptions = ["67 searches cut; shifts that break the SO(8) not looked at", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "agents/opus-5.5-high/scripts/m43_shift_signs.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "agents/opus-5.5-high/scripts/m43_shift_signs.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10662"
@@ -51946,7 +51946,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10661"]
 assumptions = ["LIMIT: only the charge part of D = 0. The same shortcut gave a false broken U(1) in M41 and M42 (R10642); not checked here", "21 per cent of the rows; 40 parities per content; the report says 18 and 3, the stored file marks 19 and 2", "a counterexample, by charges, to 'B - L broken always comes with two equal up quarks'", "forces, proton, light masses, fractional charges and F = 0 not calculated: laboratory, no base", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_screen.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_screen.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10663"
@@ -51958,7 +51958,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10662"]
 assumptions = ["164, 172, 156, 51, 110, 43, 122 with SO(8), 37 with SO(10); charge part of D = 0", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_hidden.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_hidden.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10680"
@@ -51970,7 +51970,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10565"]
 assumptions = ["complete: 524288 elements each, 384 and 768 good ones", "negative by charges, so the complete D = 0 does not change it", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_parity.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_parity.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10681"
@@ -51982,7 +51982,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10680"]
 assumptions = ["LIMIT: only the charge part of D = 0 (see R10642)", "about 7 per cent of the classes of M46 looked at, not a random sample; M47 not looked at", "m46_tests.py is written and was NEVER RUN: no forces, proton or neutrinos", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_screen.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_screen.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10682"
@@ -51994,7 +51994,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["the inverse of the generator, torsions k and -k; checked in 8 random cases", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_neg.py", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m46-children.md", "agents/opus-5.5-high/data/m46_children.json", "agents/opus-5.5-high/scripts/m46_neg.py", "agents/opus-5.5-high/scripts/one_heavy_child.cpp", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10700"
@@ -52005,8 +52005,8 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = []
-assumptions = ["IMPOSED: the critical superstring, three internal planes, right turn (1/6,1/6,1/3), supersymmetric; run again while integrating", "it corrects the lead: the plane that gives +1/72 and +1/144 makes the state, not the one with -1/72 and -1/144", "one side of the string; the charge comes from the left side (R10708)", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
+assumptions = ["IMPOSED: the critical superstring, three internal planes, right turn (1/6,1/6,1/3), supersymmetric; run again while integrating", "it corrects the lead: the plane that gives +1/72 and +1/144 makes the state, not the one with -1/72 and -1/144", "one side of the string; the charge comes from the left side (R10708)", "one author, one code, unreviewed", "2026-12-29, integration 58: after projection; the graviton is in another sector, the untwisted one (R10721)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10701"
@@ -52018,7 +52018,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10700"]
 assumptions = ["IMPOSED: the critical superstring, three internal planes, right turn (1/6,1/6,1/3), supersymmetric; run again while integrating", "a single helicity holds for any turn that leaves no internal plane still, not only for 1/6", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10702"
@@ -52030,7 +52030,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["(1/7,2/7,3/7) does it with 1/14", "one line of algebra; 3183 triples checked", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10703"
@@ -52042,7 +52042,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10700"]
 assumptions = ["two 3-cycles on the right side; at zero internal momentum they carry no charge", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10704"
@@ -52054,7 +52054,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10700"]
 assumptions = ["IMPOSED: the critical superstring, three internal planes, right turn (1/6,1/6,1/3), supersymmetric; run again while integrating", "the massless scalar comes from the +1/144 term, which cancels between planes", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10705"
@@ -52066,7 +52066,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10700"]
 assumptions = ["alpha' M^2 / 4 = 1/6; left partners in M30 counted without left oscillator only", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "agents/opus-5.5-high/scripts/core_mode_heavy.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_sectors.py", "agents/opus-5.5-high/scripts/core_mode_heavy.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10706"
@@ -52078,7 +52078,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10701", "R10021", "R10520"]
 assumptions = ["net in M43: one Q, one u, two d, one L, one e; in M30: two anti-Q, two anti-d, two anti-e, six anti-L", "two examples; run again while integrating: same tables", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10707"
@@ -52090,7 +52090,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10706"]
 assumptions = ["234 of 640 cubic terms in M30, 130 of 264 in M43; no other type contains the 1/6 sector", "run again while integrating", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10708"
@@ -52102,7 +52102,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10706"]
 assumptions = ["0 neutral of 78 and of 73", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_matter.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10710"
@@ -52114,7 +52114,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["IMPOSED: the unit added in step 3 is a cubic field (N = 2 minimal model, c = 1, first weight 1/6)", "3n/2 + m = 4 with n > 0 has the only solution n = 2, m = 1", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10711"
@@ -52126,7 +52126,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10710"]
 assumptions = ["IMPOSED: the unit added in step 3 is a cubic field (N = 2 minimal model, c = 1, first weight 1/6)", "the minus sign also hits scalars: not a theory by itself", "one candidate of size 4 tested; matrix checked to 1e-16", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "arXiv:hep-th/9907131", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "arXiv:hep-th/9907131", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10712"
@@ -52138,7 +52138,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10711"]
 assumptions = ["FIRST FAILURE: gravity needs the frozen part in its vacuum and matter needs it at 1/3", "keeping the 8 units gives back the usual superstring with an interior of c = 9", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "arXiv:hep-th/0203098", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-mode.md", "agents/opus-5.5-high/scripts/core_mode_freeze.py", "arXiv:hep-th/0203098", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10740"
@@ -52150,7 +52150,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "IMPOSED: that turn and type change together; it is an identity, not yet a law", "rule rechecked by hand: 1/24 -> (2) 1/48 -> (3) 1/144, and 1/24 -> (3) 1/72", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10741"
@@ -52162,7 +52162,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10740"]
 assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "it carries a spacetime index, so it CANNOT be imposed as a constraint like the supersymmetry of step 2", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10742"
@@ -52173,8 +52173,8 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10740"]
-assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "(1/3) / (1/12) = 4 directions: FAILURE of the four terms alone as a law for D = 4", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "(1/3) / (1/12) = 4 directions: FAILURE of the four terms alone as a law for D = 4", "one author, one code, unreviewed", "2026-12-29, integration 58: D = 6 is then excluded with an observed input, not by consistency (R10729)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10743"
@@ -52185,8 +52185,8 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10742"]
-assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "D = 4 is IMPOSED here; two more planes of zero energy are needed and nothing yet forces them", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "D = 4 is IMPOSED here; two more planes of zero energy are needed and nothing yet forces them", "one author, one code, unreviewed", "2026-12-29, integration 58: R10729 reaches the same turn with order 6 and vacuum -1/6 from two still directions"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10744"
@@ -52198,7 +52198,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10743"]
 assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10745"
@@ -52210,7 +52210,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["triality is an exchange of descriptions; part of the argument is literature", "so it does not explain 1/72 and 1/144", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "arXiv:hep-th/9612254", "arXiv:1906.07199", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "arXiv:hep-th/9612254", "arXiv:1906.07199", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10746"
@@ -52222,7 +52222,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10740"]
 assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "seen on one side; not proved that the other side could not mend it", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10747"
@@ -52234,7 +52234,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10743"]
 assumptions = ["a turn is a discrete symmetry and has no ghosts; the interior keeps c = 9", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10748"
@@ -52246,7 +52246,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = []
 assumptions = ["free fermion h = c = 1/2; cubic field h = 1/6, c = 1", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10749"
@@ -52258,7 +52258,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10712", "R10740"]
 assumptions = ["FREE ghosts only; currents of spin 4/3 are not covered", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10750"
@@ -52270,4 +52270,280 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10711", "R10745"]
 assumptions = ["the useful three for matter is the first", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10750_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10720"
+title = "With the 6A permutation on the left and the right turn (0,1,1,2)/6, two of the eight collective left motions pair with the right plane as spacetime and the other six are charges (levels 2, 3, 6 on A2^11); with 6A on both sides all eight are translations and D can reach 10"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R7921"]
+assumptions = ["IMPOSED: 24 left bosons, superstring on the right, one turn", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10721"
+title = "The graviton of the third step comes only from the untwisted sector; the 1/6 excitation carries no right spacetime index, so Lorentz invariance does not force it to be massless as it does in steps 1 and 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10700"]
+assumptions = ["FIRST FAILURE of step 3 as a copy of steps 1 and 2: supersymmetry, not relativity, gives the zero mass", "graviton unique and compatible with the 1/6 states", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10722"
+title = "A turn of Spin(8) has equal characters on the vector and both spinors iff it lies in the torus of G2, iff it fixes a vector in each spinor; it then leaves 8, 4 or 2 directions still, never 6 or 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["proof by hand; checked on 12472 classes and again in the test of integration 58 with steps of 1/6, 1/8 and 1/12", "a single turn: several that do not commute can leave one direction", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10723"
+title = "If a single right turn keeps one kinematical and one dynamical light-cone supercharge, a still transverse plane is forced by {S, Q} = p, common to all sectors; which of 8, 4 or 2 is not fixed by this"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10722"]
+assumptions = ["IMPOSED: that one charge of each kind survives; the reading of the two spinors as S and Q is the author's, from the light-cone algebra of hep-th/0202109", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "arXiv:hep-th/0202109", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10724"
+title = "The balance rule 'first fermion mode = minus the vacuum' (R2449 of Astra) fixes one kind of supercharge only: (1,1,1,3)/8 passes it with no still plane; 'no cheaper boson' is not a consistency condition (T4/Z6), and triality with order 6 and vacuum -1/6 replaces it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10722"]
+assumptions = ["R2449 is Astra's and stays true with its hypotheses, order 6 among them; it lives on her branch", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "arXiv:hep-th/0612030", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10725"
+title = "The left 6A and the right turn (0,1,1,2)/6 share the angles 1/6 and 1/3: 16 real untwisted flat directions, and on the Z6-I model of A2^11 four of the six inner directions can decompactify"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R7921", "R10720"]
+assumptions = ["so the cycle of six and rigidity work against each other", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "arXiv:hep-th/9405002", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10726"
+title = "In M30, M31, M42 and M44 the untwisted fields of the 1/3 plane have commuting flat directions that decompactify it; in M43 one direction exists and that one alone has no infinite-size limit"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10021", "R10520"]
+assumptions = ["CORRECTS the idea that the asymmetric turn always stops the inner directions from growing", "sets of three roots only; twisted fields not examined", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10727"
+title = "In M36 and M41 no untwisted field gives a flat direction; in all seven strings looked at the two 1/6 planes have none"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10726"]
+assumptions = ["exact in the charges (linear programme without solution); says nothing of twisted fields", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10728"
+title = "No supersymmetric turn of order 6 with one still plane keeps all three inner planes moving in every twisted sector (odd + odd is even)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10722"]
+assumptions = ["so 'no spare translation in any sector' cannot be the criterion; the control D = 6 with (1,1)/6 passes it", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10729"
+title = "SELECTION PRINCIPLE: heterotic string, right side acted on by the powers of one turn that keeps one light-cone supercharge of each kind, and matter whose charges differ from those of its antiparticle at equal handedness: exactly two still directions, both large, D = 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10723", "R8380"]
+assumptions = ["the last hypothesis is an OBSERVED INPUT, and the superstring, the single turn and the two charges are IMPOSED: it ties that fact to D = 4, it does not derive four dimensions from consistency (R7914 stands)", "proof by hand, uses R2451 of Astra, extended here to any still plane", "necessary, not sufficient: A2^11 without shift has that turn and equal charges for both hands (R7922)", "2 x 3 does not choose the two directions, (0,1,1,1)/3 leaves them too; with vacuum -1/6 it chooses the angles", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-two.md", "agents/opus-5.5-high/scripts/core_two.py", "agents/opus-5.5-high/data/core_two.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10760"
+title = "Among lattice rotations of three planes with NS vacuum -1/6, only (0,1/3,1/3) and (1/6,1/6,1/3) are supersymmetric or have first fermion mode 1/6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["complete list of six; order 6 and equal planes not assumed, a lattice is", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10761"
+title = "No symmetry of A2 x D4, the lattice of the four interchangeable planes of Leech, has angles (0,1/6,1/6,1/3); with the glue untouched the right determinant is at most 3, so the right lattice is E6 and the spacetime plane A2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10760"]
+assumptions = ["NEGATIVE: the four planes of Leech do not admit this turn; four equal planes glued into E8 = A2 + E6 do, on both sides", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10762"
+title = "The turn acts on A2^3 in E6 by turning one plane and exchanging the other two"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10761"]
+assumptions = ["if it respects the three planes; here the 2 + 1 of the right side is born", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10763"
+title = "The equal frame 1, i, j, k of D4 and the frame 1, i-j, i+j+k, i+j-2k of norms 1, 2, 3, 6: the terms 1/48, 1/72, 1/144 are normal modes of three equal planes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["a relation of frames up to a global scale, not a physical equivalence", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10764"
+title = "THE STEPS IN FORCES: the product of cycles 2, 3 and 6 in E8 is conjugate to exp(2 pi i Y) with Y the SU(5) hypercharge; its cube (order 2) leaves E7 x SU(2), its square (order 3) E6 x SU(3), and itself SU(6) x SU(3) x SU(2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["IMPOSED: E8 and that element", "norm by hand: 1/8 + 2/9 + 35/72 = 5/6 = Y^2, k_Y = 5/3; eigenspaces 46, 36, 45, 40, 45, 36", "R1210, about the Z6 that counts sectors in Leech orbifolds, stands", "the surviving SU(2) is conjugate to that of the cycle of 2, not the same subgroup", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10765"
+title = "The string E8 x E8 x E6 with that element in both E8 and right turn (1/6,1/6,1/3) has vacua -1/6 on both sides, 692 chiral fields, no anomaly and no tachyon"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10764", "R10760"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "tree level; no second program", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10766"
+title = "In it the sector number equals the SU(6) class, so 6 x 15 x 20 neutral is the rule 1 + 2 + 3 = 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "same rule as R10707, read in the charges", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10767"
+title = "In it charges in sector a are shifted by -a/6 when the forces live in one block at k_Y = 5/3; whole charges need k_Y = 17/3 or both blocks"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "in one block 18 net colour doublets, in sextets, not three; that the second block confines the loose charges is not shown", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10768"
+title = "With the forces on both blocks (levels 2, 2, 10/3) charges are whole and the exchange of the blocks makes the matter vector-like: zero net families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "FIRST FAILURE: three families and whole charges do not come together", "the zero belongs to this string, not to those levels: M1 has them and three families", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10769"
+title = "Every string of this turn without left turn has at most two equal copies of a field, so three families need at least two origins"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10760"]
+assumptions = ["complete list of the right side: 2, 1, 2 and 1 copies in sectors 0 to 3; a copy has the same sector and the same left charge, hidden included", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10770"
+title = "In it the quark doublets are 2 + 1 sextets and only the single one, from sector 1, has a first-order mass term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765", "R10769"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "the shape of one heavy and two light, not the number; other left charges can change it (M42 had two equal heavy ones)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10771"
+title = "In it no massless state is charged under the E6 of the three internal planes; the first ones are at level 1/6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765"]
+assumptions = ["string E8 x E8 x E6 with the element of order 6 in both E8 and right turn (1/6,1/6,1/3); chosen by structure, IMPOSED; not a candidate for our universe", "states with E6 charge at level 1/6 counted without oscillators", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10772"
+title = "The change of frame of R10763 has the squares of tri-bimaximal mixing; a link with leptons is not established"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10763"]
+assumptions = ["exact form excluded: it gives sin^2 theta_13 = 0 against 0.022 measured (NuFIT 6.0); in this string the planes carry no light matter", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-bridge.md", "agents/opus-5.5-high/scripts/core_bridge.py", "agents/opus-5.5-high/data/core_bridge.json", "arXiv:hep-ph/0202074", "arXiv:2410.05380", "notes/e6-transposition-331.md"]

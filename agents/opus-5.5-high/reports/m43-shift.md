@@ -107,3 +107,7 @@ Libres: R10664–R10679.
 ## 10. Reproducir
 
 Desde `agents/opus-5.5-high/scripts/`: `one_heavy_children.py table` (tabla), `m43_shift_signs.py` (clases que conservan el SO(8)), `one_heavy_child.cpp` (lista; el sexto argumento es nuevo y opcional), `m43_shift_screen.py` (criba) y `m43_shift_hidden.py` (grupo oculto entero). Datos: `agents/opus-5.5-high/data/m43_shift.json`, con desplazamiento, torsión, Y y paridad de cada hija. La tabla intermedia de 29 MB está borrada; se rehace en 12 segundos.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+D = 0 y «B−L roto» se miraron aquí solo por cargas. Ese mismo atajo dio por roto en M41 y M42 un U(1) que sigue entero (R10642). En las hijas 164, 110 y 51 es lo primero que hay que comprobar, antes que las fuerzas. El archivo de datos marca 19 hijas con la regla «uno solo» y 2 con «anti-Q o anti-u», y el informe dice 18 y 3; no cambia el total de 21.

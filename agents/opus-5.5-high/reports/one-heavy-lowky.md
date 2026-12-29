@@ -161,3 +161,7 @@ Quedan libres R10568–R10579.
 3. No resolver F = 0 en M41, M42 ni N1.
 
 **Datos** (en `agents/opus-5.5-high/data/`): `one_heavy_lists.json` (filas de entrada y veredicto), `one_heavy_rule.json`, `one_heavy_bound.json`, `one_heavy_off.json`, `one_heavy_parents.json`. **Programas:** `one_heavy_*.py` y `one_heavy_child.cpp`.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+«B−L roto» en M41, M42 y N1 se dedujo con la parte de D = 0 que solo mira las cargas. Con D = 0 entero, M41 y M42 **no** rompen su último U(1) (R10642, dos códigos). N1 no se ha comprobado. La cota X ≥ 1 de los quarks up se mantiene, porque la parte de cargas es una condición necesaria. N1 queda apartado, no descartado. N2 y N3 se llaman M46 y M47.

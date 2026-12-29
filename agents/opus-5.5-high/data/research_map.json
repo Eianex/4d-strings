@@ -3,8 +3,8 @@
  "counts": {
   "abierto": 223,
   "resultado": 162,
-  "en reserva": 177,
-  "apartado": 450,
+  "en reserva": 176,
+  "apartado": 451,
   "descartado": 221,
   "candidato": 5,
   "fuera de alcance": 20
@@ -23,7 +23,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Los candidatos sirven de laboratorio: M43, M30 y M2. M53, la primera que nace de la ley con tres familias y la hipercarga en 5/3, quedó apartada porque le sobra una fuerza. El mejor situado es M43, y ninguno tiene un equilibrio que valga. M50, M51, M52, M54 y M55, construidas con las operaciones de la propia ley, están en reserva.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Los candidatos sirven de laboratorio: M43, M30 y M2. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza. El mejor situado es M43, y ninguno tiene un equilibrio que valga. M50, M51, M52 y M54, construidas con las operaciones de la propia ley, están en reserva.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -218,10 +218,10 @@
    "id": "m55",
    "parent": "leyhipercarga",
    "type": "model",
-   "state": "en reserva",
+   "state": "apartado",
    "certainty": "calculado con código",
-   "name": "M55, cargas enteras y 5/3 con dos copias de cada fuerza",
-   "cases": "tres familias netas; k_Y/k₂ = 5/3; color y fuerza débil iguales; 1 de 138 cuerdas",
+   "name": "M55, cargas enteras y 5/3, con una fuerza de más",
+   "cases": "tres familias netas; k_Y/k₂ = 5/3 con dos copias de cada fuerza; 1 de 138 cuerdas",
    "dates": "30 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-diag.md",
@@ -229,8 +229,8 @@
     "R11594",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "En reserva: encender el campo que une las dos fuerzas débiles cuesta energía. Solo sirve si la primera corrección cuántica lo empuja, y no está calculado.",
-   "text": "Es la hija 171 de M50 con una línea. Cumple las cinco frases de la versión A y no tiene cargas sueltas. Con n copias la fuerza común es n veces más floja, y con cargas enteras k_Y = 8 − 4m/3 − n para m colores y n débiles: dos y dos dan 10/3 entre 2. Con dos masas elegidas cuadran las fuerzas, sin partículas nuevas al alcance del LHC (estimación). A primer orden quedan ligeras 13 parejas de tipo d, 6 de leptones y 6 de tipo e, y un Higgs da masa a dos quarks up o a ninguno. Le queda un U(1) de más, y falta ver sobre qué actúa. En marcha, sin conclusiones: el signo de esa corrección."
+   "reason": "Apartada: conserva una fuerza sin masa sobre protones y neutrones, y ningún campo neutro sin masa puede apagarla.",
+   "text": "Es la hija 171 de M50 con una línea. Cumple las cinco frases de la versión A y no tiene cargas sueltas. Con n copias la fuerza común es n veces más floja, y con cargas enteras k_Y = 8 − 4m/3 − n para m colores y n débiles: dos y dos dan 10/3 entre 2. Con dos masas elegidas cuadran las fuerzas, sin partículas nuevas al alcance del LHC (estimación). A primer orden quedan ligeras 13 parejas de tipo d, 6 de leptones y 6 de tipo e, y un Higgs da masa a dos quarks up o a ninguno. La fuerza de más nota el número bariónico de los quarks (informe core-m55, con un solo programa y pendiente de integrar). Además, encender el campo que une las dos débiles cuesta energía."
   },
   {
    "id": "leyd6control",

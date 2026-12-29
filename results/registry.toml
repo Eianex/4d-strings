@@ -36728,3 +36728,15 @@ date = "2026-12-29"
 depends_on = ["R2449"]
 assumptions = ["Single NS oscillator vacuum, no ground phase or projections. Bosonic comparison with two cycles each of lengths 1,2,3,6."]
 evidence = ["notes/astra-prime-phases.md", "agents/astra/scripts/prime_phases.py", "tests/test_astra_prime_phases.py::test_character", "tests/test_astra_prime_phases.py::test_powers"]
+
+[[result]]
+id = "R2451"
+title = "Ramond helicities pair by phase for sixths 001-1 while 011-2 distinguishes them even in the half-turn sector under the full generator"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2449"]
+assumptions = ["Free right Ramond ground states, reference 4D helicity, specified spin lift, one cyclic generator and no independent projection distinguishing the two quiet signs. Relative phases only, left spectrum unspecified."]
+evidence = ["notes/astra-chiral-phases.md", "agents/astra/scripts/chiral_phases.py", "tests/test_astra_chiral_phases.py::test_minima", "tests/test_astra_chiral_phases.py::test_quiet_pair", "tests/test_astra_chiral_phases.py::test_charge_resolved"]

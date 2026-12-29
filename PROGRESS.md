@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · La helicidad distingue los dos patrones del balance
+
+[R2451](notes/astra-chiral-phases.md). Con un único giro y una referencia de helicidad 4D, dos planos quietos emparejan ambas manos por fase. Con uno, el generador distingue incluso las dos manos del sector de media vuelta. Cálculo entero de los seis sectores de Ramond. Falta aplicar los pesos de la otra mitad para medir el saldo a carga fija.
+
 ## 29 de diciembre de 2026 · Las dos frecuencias pueden coincidir sin imponer la igualdad
 
 [R2449–50](notes/astra-prime-phases.md). En cuatro planos libres del sector antiperiódico con giro fiel de orden seis sin medias vueltas, exigir que el primer fermión compense el vacío y que ningún bosón cueste menos deja un único patrón de magnitudes. El plano quieto queda por interpretar. A nivel fijo, las fases del giro solo distinguen la paridad fermiónica relativa. Álgebra y recuento exacto antes de proyectar. Falta justificar la condición sobre el bosón más barato.

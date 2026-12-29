@@ -193,3 +193,8 @@ R11432 a R11439 quedan libres.
 
 - El número 18 de R11426 y R11427 es ya una fracción exacta (`core-rank`, R11461), y vale también para los demás toros mirados con signo y tercio (R11462).
 - La causa del paso 3 no es la estabilidad, ni siquiera pedida en todos los puntos (R11470, R11472).
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **Corrección (`core-replace`, R11609).** «Las cuerdas más parecidas a nuestro universo la incumplen por fuerza» es falso para la clase del giro solo a la derecha. M30, M43 y M51 la incumplen: se ve en sus niveles. Pero otras de la misma clase la cumplen, tres de ellas con tres familias (R11623).
+- Un estado bajo cero añade siempre fuerzas, pero no siempre energía (`core-min`, R11503).

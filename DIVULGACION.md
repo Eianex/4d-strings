@@ -1,6 +1,124 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, decimoctava entrada): cinco frases que solo dejan 10 y 4 dimensiones
+## Lo último (30 de diciembre, primera entrada): el 2 y el 3 juntos solo dejan un plano para el espacio
+
+**En una frase.** Hay otra manera de deducir las cuatro dimensiones: si la cuerda gira por dentro con el 2 y el 3 a la vez, solo queda sitio para un plano de espacio; y por primera vez tenemos cuerdas de la ley con tres familias y una hipercarga creíble, aunque a casi todas les sobra una fuerza que no existe.
+
+### 1. Cuántas direcciones deja quietas un giro
+
+Partimos de la cuerda de 10 dimensiones. Quitemos dos, el tiempo y la dirección en que se avanza. Quedan 10 − 2 = **8**. Van de dos en dos, así que son **4 planos**.
+
+Un plano que gira no puede ser espacio de los de andar: no tiene las direcciones fijas. Los planos quietos sí. Cada plano que gira quita 2 direcciones:
+
+- giran dos planos: 8 − 4 = 4 quietas, y D = 4 + 2 = **6**;
+- giran tres planos: 8 − 6 = 2 quietas, y D = 2 + 2 = **4**.
+
+¿Por qué no uno, o los cuatro? Pedimos que el giro respete una simetría de la superficie de la cuerda. Eso obliga a que los giros de los planos **se compensen**: sumando unos y restando otros, tiene que salir cero o una vuelta entera. Uno solo no se compensa. Y se demuestra que siempre queda al menos un plano quieto. *Demostrado a mano hace unos días.*
+
+### 2. Probemos con el 2 y con el 3
+
+- **Medias vueltas (el 2).** Con dos planos: 1/2 − 1/2 = 0. Vale. Con tres: 1/2 + 1/2 + 1/2 = 3/2, y cambiando signos siempre sobra media vuelta. No vale. **El 2 solo da D = 6.**
+- **Tercios (el 3).** Con dos: 1/3 − 1/3 = 0. Vale. Con tres: 1/3 + 1/3 + 1/3 = 1, una vuelta entera. Vale. **El 3 da D = 6 o D = 4.**
+- **Los dos juntos, 2 × 3 = 6: sextos.** Con dos: 1/6 − 1/6 = 0. Con tres: 1/6 + 1/6 − 1/3 = 0. Por esta cuenta caben los dos.
+
+Pero en el último caso, el de dos planos **falla por otra razón**. Esa razón es el resultado de hoy.
+
+### 3. Por qué dos planos con sextos no caben
+
+En la cuerda, el movimiento interno no puede valer cualquier cosa. Solo vale los puntos de una **red**, como los cruces de una cuadrícula.
+
+Tomemos una flecha de la red y giremos su punta. Queda otra flecha. Restemos las dos. ¿Cuánto mide la diferencia, si la flecha mide 1?
+
+| giro | flecha − flecha girada | su cuadrado |
+|---|---|---|
+| 1/2 | da la vuelta, la diferencia es doble: 2 | **4** |
+| 1/3 | √3 | **3** |
+| 1/6 | con las dos flechas forma un triángulo de lados iguales: 1 | **1** |
+
+Pedimos también que el giro no mueva las cargas. Entonces esas diferencias tienen que formar, ellas solas, una red propia. El número de la última columna dice cuánta holgura tiene esa red. Con varios planos se multiplica:
+
+- dos planos con medias vueltas: 4 × 4 = 16. Hay red.
+- dos planos con tercios: 3 × 3 = 9. Hay red.
+- dos planos con sextos: 1 × 1 = **1**. Holgura mínima: haría falta una red *perfecta*, sin ningún hueco.
+- tres planos, 1/6, 1/6 y 1/3: 1 × 1 × 3 = **3**. Hay red.
+
+Las redes perfectas del tipo que pide la cuerda existen solo en 8, 16, 24… dimensiones. Es un teorema conocido. Dos planos son 4 dimensiones: **no hay ninguna**. Ese caso desaparece, y queda el otro:
+
+- el 2 solo: D = 6;
+- el 3 solo: D = 6 o 4;
+- **el 2 y el 3 juntos: D = 4 y nada más.**
+
+*Demostrado a mano y comprobado con dos programas.*
+
+### 4. Qué gana y qué pierde esta versión
+
+Ahora la ley tiene dos versiones. La **A** es la de ayer, con las cinco frases y el reparto de energía. La **B** es la de hoy.
+
+- **B gana** que no necesita la frase más dudosa, «nada girado empieza en deuda». Y la cumplen nuestras cuerdas más parecidas al mundo, porque se construyeron con ese giro.
+- **B pierde** la explicación del 3. En A salía solo. En B ponemos nosotros el 2 × 3 y sale el 4. Y no es el único: con giros de orden 7, 8 o 12 también queda solo el 4. El 6 es el primero.
+
+Ninguna de las dos es todavía una ley de la naturaleza. ¿Son incompatibles? No: hemos encontrado una cuerda, **M54**, que cumple la versión B y también la frase dudosa de la A, y tiene tres familias. Pero en ella el quark top, el más pesado, no tiene masa directa, y tres quarks ligeros sí. Es al revés de lo que se mide.
+
+### 5. La pregunta de ayer: sí, pero sobra una fuerza
+
+Preguntábamos si alguna cuerda con las cinco frases puede tener tres familias y una hipercarga de 5/3 o menos. **Hay 44.** La que parecía mejor la llamamos **M53**.
+
+Con solo las partículas conocidas haría falta cerca de 1,3. Las partículas de más cambian la cuenta: eligiendo sus masas, 5/3 también encaja. *Es una estimación.*
+
+Lo primero que preocupa son las **medias cargas**. La carga de un electrón es −1. Un protón tiene +1. Los quarks tienen 2/3 y −1/3, pero la fuerza del color los encierra siempre en grupos de carga entera: 2/3 + 2/3 − 1/3 = 1. Por eso todo lo que vemos suelto tiene carga entera.
+
+M53 tiene además 116 partículas de carga +1/2 o −1/2 que **ninguna fuerza encierra**. Podrían ir sueltas. Y la más ligera duraría para siempre: para desintegrarse tendría que dejar media carga en lo que queda, y todo lo demás más ligero tiene carga entera. Sumando enteros no sale 1/2.
+
+¿Se ha visto alguna? No. El acelerador LHC las descarta hasta unos 640 GeV, casi 700 veces la masa de un protón, para cargas entre 1/3 y 0,9. En una muestra de aceite de 70 miligramos tampoco apareció ninguna.
+
+Eso no prueba que no existan. Pide que pesen mucho y que queden poquísimas. Aquí una partícula gana masa al tocar campos encendidos. En M53, con 3 campos pueden pesar 96; con 5, 104; con 7, **las 116**. Esa prueba la pasa. *Está permitido; cuánto pesarían no está calculado.*
+
+La que no pasa es otra. M53 trae una fuerza de más, que tira de una cantidad llamada **B − L**: bariones menos leptones.
+
+1. Un quark tiene 1/3. Un neutrón son tres quarks: 1/3 + 1/3 + 1/3 = **1**.
+2. Un electrón tiene −1. En un átomo de hidrógeno, protón y electrón suman 1 − 1 = 0.
+3. Un átomo de helio tiene 2 protones, 2 neutrones y 2 electrones: 2 + 2 − 2 = **2**. Quedan los neutrones.
+
+Así que dos trozos de hierro se repelerían, y unas 10³⁵ veces más fuerte de lo que se atraen por gravedad. No habría planetas. Para apagar una fuerza hay que encender un campo que la note, como hace el Higgs con la fuerza débil. En M53, todos los que notan B − L tienen color o carga eléctrica, y apagarían también esas. **M53 queda descartada como nuestro mundo**, salvo que la rompa una partícula compuesta. Y a las otras 43 les sobra también una fuerza así.
+
+### 6. Otra salida, sin medias cargas
+
+Una cuerda puede tener **dos fuerzas débiles iguales**. Si un campo las ata, dejan de actuar por separado y vemos una sola, el doble de floja. Lo mismo con el color.
+
+Lo que comparan los datos es la hipercarga *dividida* por la fuerza débil. Con cargas enteras sale:
+
+1. una copia de cada: 17/3 ÷ 1 = 5,7. Demasiado;
+2. dos débiles y un color: 14/3 ÷ 2 = 2,3. Mejor, pero el color queda el doble de fuerte que la débil, y a esa energía deberían ser iguales;
+3. dos de cada: 10/3 ÷ 2 = **5/3**, y las dos iguales.
+
+De 138 cuerdas, una lo hace con tres familias: **M55**. Su problema es otro. El campo que ata las dos fuerzas débiles no quiere encenderse: hacerlo cuesta energía. Quizá la primera corrección cuántica lo empuje. Es un solo signo, más o menos, y se está calculando.
+
+### 7. ¿Qué partícula trae el 1/6?
+
+Cada paso se puede contar como una deuda que se paga con la primera vibración:
+
+1. −1 + 1 = 0. Sale el gravitón, la partícula de la gravedad.
+2. −1/2 + 1/2 = 0. Salen el gravitón y las fuerzas.
+3. −1/6 + 1/6 = 0. En nuestra cuerda M52 sale una partícula **sin espín y con carga**, de la familia del Higgs por su forma.
+
+Sería bonito que fuera el Higgs que da masa a los quarks. **No lo es:** en M52 no se une a ellos de forma directa. Y tampoco es una señal que buscar: la siguiente partícula del mismo tipo pesaría unos 7 × 10¹⁷ GeV, y el LHC choca a 1,4 × 10⁴. Además, esa partícula es de M52. Otras cuerdas con el mismo 2 × 3 no la tienen.
+
+### 8. La energía no elige, y M52 no está quieta
+
+¿Y si la naturaleza cumple la frase dudosa porque así gasta menos? Lo hemos probado con once cuerdas de la clase de M52. **No.** Las dos que la cumplen están en medio: tres tienen menos energía, una más, y cinco tienen exactamente la misma.
+
+De paso hemos sabido que M52 está como una bola en el centro de una **silla de montar**: hacia unos lados no se mueve, hacia otros cae. *Calculado con la primera corrección cuántica.* No sabemos dónde acaba.
+
+### 9. Lo que corregimos
+
+- Un informe nuestro decía que M30 tiene la hipercarga en 5/3. Es **3**.
+- Dijimos que las cuerdas que giran por un solo lado no pueden cumplir nunca la frase dudosa. Algunas sí: 30 en nuestras listas.
+- Creíamos que lo primero que fallaba en M53 eran las medias cargas. Es la fuerza de más.
+- Dijimos que en todas las cuerdas con esa frase la hipercarga es demasiado débil. Solo si no se admiten medias cargas ni fuerzas repetidas.
+
+**Qué viene.** Mirar el último caso de la versión A, con tres líneas en vez de dos, pidiendo que queden solo nuestras fuerzas. Y el signo de M55. Y buscar una razón para lo que cada versión pone a mano: en A, que nada girado empiece en deuda; en B, por qué el 2 y el 3.
+
+## 29 de diciembre (decimoctava entrada): cinco frases que solo dejan 10 y 4 dimensiones
 
 **En una frase.** Hemos juntado toda la ley 26 → 10 → 4 en una sola cadena: si se aceptan cinco frases, el espacio-tiempo solo puede tener 10 o 4 dimensiones, pero las cuerdas que las cumplen todavía no tienen nuestras fuerzas.
 
@@ -80,7 +198,7 @@ Es el tercer paso escrito tal cual, y el 1/6 es una energía de verdad de esa cu
 | las 17 que cumplen la frase 5 | ninguna | sí |
 | las otras 424 | 41, y cinco con la hipercarga habitual, 5/3 | no, ninguna de esas 41 |
 
-O una cosa o la otra. *Lista completa con un solo programa, y solo para esta clase de cuerdas: no es una ley general.*
+O una cosa o la otra. *Lista completa con un solo programa, y solo para esta clase de cuerdas: no es una ley general.* *(Añadido el 30 de diciembre: «estable a primer orden» no es la última palabra. Con la primera corrección cuántica, M52 cae como una bola desde una silla de montar.)*
 
 **Qué viene.** Una pregunta concreta: ¿existe alguna cuerda que cumpla las cinco frases, tenga tres familias y una hipercarga de 5/3 o menos? Ya se está calculando en otra clase. Si la hay, tendremos una candidata nacida de la ley. Si no, habrá que cambiar alguna frase, y la quinta es la primera sospechosa.
 
@@ -185,9 +303,9 @@ Aquí toca ser honestos, porque dos argumentos bonitos se han caído.
 |---|---|
 | tres familias y cargas enteras | la hipercarga: sale 17/3 y hace falta cerca de 1,3 |
 | masas directas para quarks y electrón | le sobran 384 partículas cargadas |
-| ningún taquión, se mueva lo que se mueva de sus campos sin girar; en esto gana a M50 | su energía de vacío, 0,013, sigue siendo enorme |
+| ningún taquión, se mueva lo que se mueva de sus campos sin girar; en esto gana a M50. *(A primer orden; con la primera corrección cuántica está en una silla.)* | su energía de vacío, 0,013, sigue siendo enorme |
 
-Es un laboratorio, como M50. Y otras cuerdas nuestras, M30, con un solo quark up pesado, y M51, con la hipercarga en su sitio, **no pueden** cumplir la condición del reparto: su tipo de cuerda pide al menos 22 fuerzas y la condición dejaría 18. No están mal. Es que la ley y los quarks más parecidos a los nuestros salen, por ahora, de cuerdas distintas. Juntarlos es el problema.
+Es un laboratorio, como M50. Y otras cuerdas nuestras, M30, con un solo quark up pesado, y M51, con la hipercarga en su sitio, **no pueden** cumplir la condición del reparto: su tipo de cuerda pide al menos 22 fuerzas y la condición dejaría 18. *(Corregido el 30 de diciembre: ellas no la cumplen, pero otras cuerdas del mismo tipo sí; la cuenta no lo prohíbe.)* No están mal. Es que la ley y los quarks más parecidos a los nuestros salen, por ahora, de cuerdas distintas. Juntarlos es el problema.
 
 **Lo que ponemos a mano**, en resumen: la supercuerda en un lado, las operaciones 2 y 3, y que lo girado empiece en cero. Que el espacio esté entre las direcciones quietas es un hecho observado.
 

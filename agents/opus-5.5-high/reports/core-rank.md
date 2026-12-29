@@ -236,3 +236,8 @@ R11473 a R11479 quedan libres.
 **Mapa.** M50: **laboratorio**, con un aviso nuevo, taquión en parte de sus campos cargados. M52: **laboratorio**, estable a nivel árbol en todos sus campos sin girar. M30 y M51: sin cambio de estado; no llegan al techo.
 
 **Siguiente paso.** Calcular, en M52, la masa a un lazo de los campos sin girar y sin masa, para saber si su punto simétrico es un mínimo o una silla. Es la única de las dos cuerdas del techo con tres familias que no tiene taquiones cerca. Eso decidiría si la ley deja al menos una cuerda de laboratorio estable de verdad.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **Corrección (`core-replace`, `core-depths`; R11609, R11622, R11623).** «Una cuerda que solo gira a la derecha no llega nunca al techo» **es falso como frase sobre la clase**. El estado bajo cero que pide la cuenta puede estar en la clase *sin* girar. Hay 12 cuerdas en E8 × E8 × E6 y 18 en N(E6⁴) − A2 con todo lo girado en cero o más. La cuenta 18 < 22 es correcta. Tampoco hace falta entonces que gire el lado izquierdo.
+- M52 no tiene taquión a nivel árbol. A un lazo, su punto simétrico es una **silla** (`core-min`, R11508).

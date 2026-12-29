@@ -201,3 +201,11 @@ R11554 a R11559 quedan libres.
 **Mapa.** M53: **candidato** a comprobar, cumple la ley y tiene k_Y = 5/3; falla la carga 1/2 suelta. Clases 28 y 31 (8/3): **apartadas**, las fuerzas no cuadran. Clases 10, 14, 25, 34 (7/6): **en reserva**, falta el escalar que une los colores.
 
 **Siguiente paso.** En M53: buscar los términos con cuatro y cinco campos que den masa a los 20 fermiones de carga fraccionaria que quedan, y ver si basta un conjunto pequeño de campos neutros encendidos que conserve la hipercarga. Si alguno queda ligero siempre, M53 cae.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- Se ha repetido solo `run`: misma salida. La búsqueda y los espectros no se han repetido. La prueba rehace a mano k_Y = 5/3, las 116 cargas 1/2 y la suma de hipercargas de M53 a partir de la salida guardada.
+- Las 44 clases cumplen la **versión A** de la ley. No la B: su lado izquierdo también gira (R11604).
+- **M53, apartada (`core-m53`, R11640 a R11653).** Lo primero que falla no es la carga 1/2: con siete campos pueden pesar las 116. Es una fuerza B − L sin masa que nada apaga. A las 44 clases con 5/3 les sobra siempre una fuerza sobre la materia.
+- **Alcance de R11551 (`core-diag`, R11585).** Vale cuando cada fuerza débil es un factor SU(2) entero. Si una es un trozo de un SU(3) oculto, hay una cuerda con los dos campos que juntan, M55.
+- «Cero» se lee en los puntos fijos. Con el toro pequeño, estas hijas tienen un taquión.

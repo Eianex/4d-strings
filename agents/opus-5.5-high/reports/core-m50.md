@@ -218,3 +218,7 @@ R11112 a R11119 quedan libres.
 
 - **Precisión (`core-rank`, R11470, R11471):** M50 no tiene taquión a ningún tamaño del toro, pero sí en algún punto de sus campos cargados sin girar (líneas de Wilson continuas).
 - El mínimo de R11109 es respecto al toro. No está calculado si los campos cargados empujan hacia esa zona.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **Alcance de R11104 (`core-hyper`, R11552).** Las 480 hipercargas probadas eran solo de tipo SU(5). Hay otras formas de 5/3, y con dos líneas dan tres familias.

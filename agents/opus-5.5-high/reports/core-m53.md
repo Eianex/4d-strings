@@ -196,3 +196,9 @@ R11654 a R11659 quedan libres.
 **Mapa.** M53: **apartada**, le queda sin apagar la fuerza B − L. Clases 28 y 31 (8/3): **apartadas**, las fuerzas no cuadran y sobra una. Las otras 43 clases con 5/3: **apartadas**, siempre sobra una fuerza sobre quarks y electrón.
 
 **Siguiente paso.** Añadir esta criba al principio de cualquier búsqueda: *¿hay un escalar neutro sin masa que note B − L?* Es barata, unos segundos por cuerda. Con ella, volver a las cuerdas de la versión B que ya apagan todo a nivel de cargas (M51, M43), o mirar tres líneas de M50 pidiendo desde el principio que solo queden nuestras fuerzas.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- Se ha repetido `core_m53.py all`: misma salida. La prueba rehace el valor de B − L de las partículas conocidas y los recuentos guardados.
+- **Signo.** El vector de B − L va con las cargas de mano contraria: aquí 6Y es menos la de `core-hyper`. Con el mismo criterio, B − L · Y = 2/3.
+- La criba «¿queda una fuerza de más sobre la materia?» no se ha pasado aquí a M54 ni a M55. En M55 queda un U(1) además de la hipercarga (R11589), y no se ha mirado sobre qué actúa.

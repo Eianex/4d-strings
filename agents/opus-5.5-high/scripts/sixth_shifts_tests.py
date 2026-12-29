@@ -12,7 +12,7 @@ from collections import Counter
 
 import numpy as np
 from sixth_shifts_engine import Shifted
-from sixth_shifts_rclass import W, Classes, rank3
+from sixth_shifts_rclass import Classes, W, rank3
 from sixth_shifts_scan import BASE, L, SModel
 from sixth_susy_vacuum import centre
 

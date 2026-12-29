@@ -90,7 +90,7 @@ def quarks(S, c, w):
     order = first + [i for i in range(5) if i not in first]
     for a in range(6):
         rows = {}
-        for j, k, r, b, e, ph in RIGHT[a]:
+        for j, _k, r, b, e, ph in RIGHT[a]:
             if abs(e) < TOL and not b and r[0] > 0:
                 if a == 0 and (r[1:] + .5).sum() > 2.9:
                     continue

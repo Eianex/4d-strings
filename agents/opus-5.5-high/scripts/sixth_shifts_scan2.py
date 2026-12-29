@@ -47,7 +47,7 @@ def content(p, c, w, Y):
 
 def same(al, s):
     """Index of the simple factor with exactly the simple roots s (up to its Weyl group), or None."""
-    for i, (n, t) in enumerate(al):
+    for i, (_n, t) in enumerate(al):
         if len(t) == len(s) and np.linalg.norm(s - s @ np.linalg.pinv(t) @ t) < 1e-6:
             return i
     return None

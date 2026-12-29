@@ -1,0 +1,65 @@
+== ten
+classes (left; right) of the string: [('cc', 'c'), ('cv', 'o'), ('oo', 'v'), ('os', 's'), ('so', 's'), ('ss', 'v'), ('vc', 'o'), ('vv', 'c')]
+   parent SO(16) x SO(16)  supersymmetric False tachyon True  | fewest charge directions still 16 | operation's sector: lowest left -1/2, lowest right -1/2
+   parent SO(16) x SO(16)  supersymmetric False tachyon True  | fewest charge directions still 16 | operation's sector: lowest left -1/2, lowest right -1/2
+   parent SO(32)           supersymmetric True  tachyon False | fewest charge directions still  0 | operation's sector: lowest left 0, lowest right -1/2
+   parent SO(16) x SO(16)  supersymmetric False tachyon False | fewest charge directions still 16 | operation's sector: lowest left -1/2, lowest right -1/2
+   parent SO(16) x SO(16)  supersymmetric False tachyon False | fewest charge directions still 16 | operation's sector: lowest left -1, lowest right -1/2
+   parent E8 x E8          supersymmetric True  tachyon False | fewest charge directions still  0 | operation's sector: lowest left 0, lowest right -1/2
+   parent SO(16) x SO(16)  supersymmetric False tachyon False | fewest charge directions still 16 | operation's sector: lowest left -1/2, lowest right -1/2
+   in the finished string: lowest left energy apart from the class of the vacuum: 0 ; lowest right energy: -1/2
+   E8 x E8 (oo+ss+os+so) and Spin(32)/Z2 (oo+ss+vv+cc) share oo+ss: the first is the second divided by -1 on the 16 charges, right side untouched; energy of that left sector 0
+== thirty2
+   the operation on the vector of SO(32), eigenvalue exp(2 pi i k/6): count {0: 4, 1: 6, 2: 6, 3: 4, 4: 6, 5: 6}
+   charge directions that can be left still when written from Spin(32)/Z2: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] ; fewest with cycles [('+2[1]', 2), ('-3', 4)]
+   from E8 x E8: minus the turn of thirds in each block, no charge direction still (R11047); invariant dimension per block 42
+   lowest left energy (space 2 still, torus 6 by thirds) of the sectors k = 1, 2, 3
+     E8 x E8: ['0', '0', '0']
+     Spin(32)/Z2: ['0', '0', '0']
+   lowest right energy of the same sectors (sign of the spinors + thirds): 1: 0  2: 0  3 (the sign alone, class o of SO(8)): -1/2
+   states in sector 1 by charge norm / 2, E8 x E8 : {'2/3': 4, '5/6': 24, '1': 84, '7/6': 240, '4/3': 600, '3/2': 1368}
+   states in sector 1 by charge norm / 2, SO(32)  : {'2/3': 4, '5/6': 24, '1': 84, '7/6': 240, '4/3': 600, '3/2': 1368} equal: True
+== splits
+   SU(6): energy 35/144; cuts (cycles, energy of the turn, energy of the shift): [([1, 1, 1, 1, 1, 1], '0', '35/144'), ([2, 1, 1, 1, 1], '1/16', '13/72'), ([2, 1, 1, 1, 1], '1/16', '13/72'), ([2, 2, 1, 1], '1/8', '17/144'), ([3, 1, 1, 1], '1/9', '19/144'), ([2, 1, 1, 1, 1], '1/16', '13/72'), ([2, 2, 1, 1], '1/8', '17/144'), ([2, 2, 1, 1], '1/8', '17/144'), ([2, 2, 2], '3/16', '1/18'), ([3, 1, 1, 1], '1/9', '19/144'), ([3, 3], '2/9', '1/48'), ([6], '35/144', '0')]
+   SU(3): energy 1/9; cuts (cycles, energy of the turn, energy of the shift): [([1, 1, 1], '0', '1/9'), ([3], '1/9', '0')]
+   SU(2): energy 1/16; cuts (cycles, energy of the turn, energy of the shift): [([1, 1], '0', '1/16'), ([2], '1/16', '0')]
+   one E8: 48 writings, always 5/12 = 0 + 5/12, 1/16 + 17/48, 1/9 + 11/36, 1/8 + 7/24, 25/144 + 35/144, 3/16 + 11/48, 2/9 + 7/36, 17/72 + 13/72, 35/144 + 25/144, 1/4 + 1/6, 41/144 + 19/144, 43/144 + 17/144, 11/36 + 1/9, 1/3 + 1/12, 17/48 + 1/16, 13/36 + 1/18, 19/48 + 1/48, 5/12 + 0
+   vacuum with two blocks: -1 + 5/12 + 5/12 = -1/6
+   lightest state of one block, energy by surviving force SU(6), SU(3), SU(2): ['5/24', '-1/12', '-1/24'] ; by cycles 6, 3, 2: ['5/144', '1/36', '1/48'] ; both add 1/12
+== count
+   exp(2 pi i Y): numbers by level (steps of 1/6) [6, 6, 18, 30, 60, 90, 156, 234, 378], checked to level 27/6
+      = 6 x product of free towers; number of towers by step {'1/6': 1, '1/3': 1, '1/2': 1, '1': -3}; -sum(towers x step)/24 = 1/12 = 5/12 - 8/24
+      whole left side, two blocks with space and torus: {'1/6': 2, '1/3': 2, '1/2': 2, '1': 2} ; terms of the vacuum: {'1/6': '-1/72', '1/3': '-1/36', '1/2': '-1/24', '1': '-1/12'} sum -1/6
+   minus the turn of thirds (M50): numbers by level (steps of 1/6) [2, 6, 12, 24, 42, 72, 120, 192, 300], checked to level 28/6
+      = 2 x product of free towers; number of towers by step {'1/6': 3, '1/3': -3, '1/2': -1, '1': 1}; -sum(towers x step)/24 = 0 = 1/3 - 8/24
+      whole left side, two blocks with space and torus: {'1/6': 6, '1/3': -3, '1/2': -2, '1': 1} ; terms of the vacuum: {'1/6': '-1/24', '1/3': '1/24', '1/2': '1/24', '1': '-1/24'} sum 0
+   whole left side with exp(2 pi i Y), no E6 charge: 36 x [1, 2, 7, 16, 39, 80, 175] = [36, 72, 252, 576, 1404, 2880, 6300] at energies -1/6, 0, 1/6, ...
+   first step = (sum of steps) / 24: {'24 towers of 1': '1', '8 x (1 + 1/2)': '1/2', '2 x (1 + 1/2 + 1/3 + 1/6)': '1/6'}
+   Dirichlet: a product of (1 - x^m)^(-a(m)) fixes every a(m), so the towers are unique
+   other face, trace of the phase exp(2 pi i Y) on the untwisted states: towers {1: -3, 2: 1, 3: 1, 6: 1} per block; at each of the four ends of its modular group (widths 1, 2, 3, 6) vacuum x width = ['-1', '-1', '-1', '-1']
+== right
+   (1, 1, 2)/6: sector vacua before projections {1: '-1/6', 2: '0', 3: '0'}
+      states of the finished string: lowest right energy 0, levels ['0', '1/6', '1/3', '1/2']
+   (1, 2, 3)/6: sector vacua before projections {1: '0', 2: '-1/6', 3: '0'}
+      states of the finished string: lowest right energy 0, levels ['0', '1/6', '1/3', '1/2']
+   (1, 4, 5)/12: sector vacua before projections {1: '-1/12', 2: '-1/6', 3: '-1/4', 4: '0', 5: '-1/12', 6: '0'}
+      states of the finished string: lowest right energy 0, levels ['0', '1/6', '1/3', '1/2']
+   left energies of the charge classes of the turned sectors (same left side in the three writings): ['-1/2', '-1/3', '-1/6', '0', '1/6', '1/3']
+   the class with left -1/6 (a 6 of each SU(6)) needs right energy -1/6 + whole number and none is negative: at least 5/6, a massive state
+== ways
+   (0, 1, 1, 2)/6: ways 36, negative energy 3, 24 x 3 / 36 = 2
+   (0, 1, 2, 3)/6: ways 24, negative energy 2, 24 x 2 / 24 = 2
+   (0, 1, 4, 5)/12: ways 144, negative energy 12, 24 x 12 / 144 = 2
+   (0, 1, 1, 2)/3: ways 12, negative energy 1, 24 x 1 / 12 = 2
+   (0, 0, 1, 2)/3: ways 12, negative energy 2, 24 x 2 / 12 = 4
+   steps by powers: (1,1,2)/6 -> order 2: 4 still, order 3: 2; (1,2,3)/6 -> order 2: 4, order 3: 4; both together 2
+   left element: orders 1, 2, 3, 6 -> (1 + 2)(1 + 3) = 12 ways, energies 1 x 1, 2 x 1/2, 3 x 1/3, 6 x 1/6: total 4, still 24 x 4 / 12 = 8 (two of space, six charges of E6)
+== parents
+   gluings: 16
+   16 with 480 roots; sector of a 6 of each SU(6): lowest left energy -1/6, class weights ('5/6', '1', '7/6', '4/3', '3/2', '5/3', '11/6', '2', '13/6', '7/3', '5/2')
+   different counts of charge vectors by norm in that sector, up to norm / 2 = 8/3 : 1 ; parents [{'E8 x E8': 16}]
+       {'5/6': 36, '1': 72, '7/6': 252, '4/3': 576, '3/2': 1404, '5/3': 2880, '11/6': 5436, '2': 10368}
+== copies
+   (1, 1, 2)/6: symmetries of E6 that keep the glue and commute with the turn 72, commuting among themselves False; eigenvalue -> (planes' directions, irreducible pieces) {1: (2, 1), 2: (1, 1), 4: (1, 1), 5: (2, 1)}
+   (1, 2, 3)/6: symmetries of E6 that keep the glue and commute with the turn 36, commuting among themselves False; eigenvalue -> (planes' directions, irreducible pieces) {1: (1, 1), 2: (1, 1), 3: (2, 1), 4: (1, 1), 5: (1, 1)}
+   (1, 4, 5)/12: symmetries of E6 that keep the glue and commute with the turn 12, commuting among themselves True; eigenvalue -> (planes' directions, irreducible pieces) {1: (1, 1), 4: (1, 1), 5: (1, 1), 7: (1, 1), 8: (1, 1), 11: (1, 1)}

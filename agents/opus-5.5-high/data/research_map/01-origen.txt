@@ -2,45 +2,73 @@
 Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Quedan tres candidatos, que sirven de laboratorio: M43, M30 y M2. Ninguno tiene un equilibrio que valga. M42 dejó la lista ese mismo día.
 Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
 
-@numeros|raiz|question|O|M|La ley 26 → 10 → 4|tres pasos con los primos 2 y 3; cuatro preguntas abiertas|7–29 dic|CONSTRUCCION.md; notes/prime-intercept-rule.md; R001; agents/opus-5.5-high/reports/core-order3.md; R10740; agents/opus-5.5-high/reports/core-bridge.md; R10764; notes/e6-transposition-331.md
-Abierta, y es el centro del trabajo: los dos primeros pasos son física conocida; el tercero es una hipótesis. Falta un principio que obligue a darlo.
-Cada dirección que vibra debe una energía, y la primera excitación tiene que pagarla. Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. La primera excitación cuesta 1, luego 1/2, luego 1/6. La deuda por dirección es 1/24, luego se añade 1/48, luego 1/72 y 1/144. La misma operación, mirada en las fuerzas, separa primero la débil y después el color, y es la hipercarga. Lo que falla hoy: no salen tres familias, y la gravedad se pierde si el tercer paso se da como el segundo.
+@numeros|raiz|question|O|M|La ley 26 → 10 → 4|tres pasos con los primos 2 y 3; cinco preguntas abiertas|7–29 dic|CONSTRUCCION.md; notes/prime-intercept-rule.md; R001; agents/opus-5.5-high/reports/core-left.md; R10844-R10849; agents/opus-5.5-high/reports/core-order3.md; R10740; agents/opus-5.5-high/reports/core-bridge.md; R10764; notes/e6-transposition-331.md
+Abierta, y es el centro del trabajo: ya se escribe por pasos a partir de hechos observados, pero el último paso sigue eligiendo el giro.
+Cada dirección que vibra debe una energía, y la primera excitación tiene que pagarla. Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los hechos: hay electrones, y piden que un lado de la cuerda dé el paso 2. Hay quarks, y no caben en ese lado, así que el otro se queda en el paso 1. La materia y la antimateria de igual mano son distintas, y eso deja cuatro dimensiones. La materia cuesta entonces 1/6. Lo que se sigue poniendo a mano: que el espín del electrón nazca en la superficie de la cuerda, la supersimetría de un lado y el giro que usa a la vez el 2 y el 3. Tampoco salen tres familias.
 
-@leyporque|numeros|question|O|M|¿Qué principio obliga al tercer paso?|el giro sigue puesto a mano|29 dic|agents/opus-5.5-high/reports/core-order3.md; R10741; R10743; R10747; CONSTRUCCION.md
-Abierta: la operación existe y es exacta, pero no se puede imponer como la supersimetría del segundo paso.
-El operador que lleva unos términos de energía a otros apunta en una dirección del espacio, así que imponerlo rompería la relatividad. Tampoco cambia el número crítico de la cuerda. Falta otra razón que obligue a la cuerda a girar.
+@leyporque|numeros|question|O|M|¿Qué obliga a usar a la vez el 2 y el 3?|en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-left.md; R10846; R10847; agents/opus-5.5-high/reports/core-order3.md; R10741; R10743; R10747; CONSTRUCCION.md
+Abierta: es lo que sigue impuesto. Ningún hecho observado que hayamos probado obliga a que el giro lleve los dos primos.
+Con el 2 solo hay cuerdas de cuatro dimensiones con materia de una sola mano. De los nueve giros posibles, el de 1/6, 1/6 y 1/3 es el de energía de vacío más baja; escoger el más bajo es una elección. Astra llega a los mismos ángulos sin supersimetría, pidiendo orden seis y un estado sin masa concreto, que también son peticiones. El operador que lleva unos términos a otros apunta en una dirección del espacio y no se puede imponer. Se busca qué se notaría en la naturaleza si 1/48 no estuviera partido en 1/72 y 1/144.
 
 @leypasos|leyporque|condition|S|D|Una regla da los cuatro términos: 1/24, 1/48, 1/72 y 1/144|vale giro a giro solo para 2 y 3|29 dic|agents/opus-5.5-high/reports/core-order3.md; R10740
 Resultado: girar un campo 1/p de vuelta más y cambiarlo de bosón a fermión, o al revés, divide su energía de vacío entre p.
 Con el 2, de 1/24 sale 1/48. Con el 3, de esos dos salen 1/72 y 1/144. Con 5 o 7 cada giro da un número distinto y solo la media sale bien. Es una identidad; no dice que la cuerda tenga que girar.
 
-@leyseis|leyporque|condition|S|D|Los cuatro términos solos dan 6 dimensiones, no 4||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10742; R10743; R10744
+@leyfin|leyporque|condition|S|D|La escalera termina en el tercer paso|1, luego 1 × 2, luego 1 × 2 × 3, y nada más|29 dic|agents/opus-5.5-high/reports/core-complete.md; R10780; R10781
+Resultado: la regla de los pasos solo admite el 2 y el 3, una vez cada uno. Después de 1/6 no hay otro primo que valga.
+Es una cuenta exacta: el primo tiene que dividir a 6. No dice por qué hay que usar los dos. Con el 3 solo, la misma cuenta daría 8 dimensiones.
+
+@leynueve|leyporque|condition|S|D|Nueve giros posibles, y uno con el vacío más bajo|giros de una red con un solo plano quieto|29 dic|agents/opus-5.5-high/reports/core-left.md; R10846; R10847
+Resultado: solo (1/6, 1/6, 1/3) tiene el vacío en −1/6. Los otros ocho también dan materia sin masa.
+Los giros de orden cuatro y ocho dan 24 familias netas en la construcción más sencilla, sin usar el 3. Por eso la materia de una sola mano no explica el 3.
+
+@leyseis|leyporque|condition|S|D|Los cuatro términos solos dan 6 dimensiones, no 4||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10742; R10743; R10744; agents/opus-5.5-high/reports/core-complete.md; R10787
 Resultado, y es un fallo de la versión más simple: hacen falta dos planos más, que no aporten energía.
-El signo que quita el taquión en el segundo paso quita también el bosón de 1/6. Pedir cuatro dimensiones, energía cero en el resto y un fermión de 1/6 fija los giros de los otros planos: 1/6 y 1/3. Ese 4 está pedido, no deducido.
+El signo que quita el taquión en el segundo paso quita también el bosón de 1/6. Pedir cuatro dimensiones, energía cero en el resto y un fermión de 1/6 fija los giros de los otros planos: 1/6 y 1/3. Ese 4 está pedido, no deducido. Los dos términos nuevos, en las dos direcciones, suman lo mismo que debe la carga común de los tres planos internos: 1/24.
 
 @leytrialidad|leyporque|condition|X|D|La trialidad de SO(8) como operación del tercer paso||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10745; R10750
 Descartada: junto con el signo de orden dos no forma ninguna operación de orden seis.
 Es un cambio de descripción entre dos maneras de escribir la misma cuerda. La regla de los pasos necesita que el 2 y el 3 se puedan aplicar en cualquier orden, y aquí no se puede.
 
-@leygravedad|numeros|question|O|M|¿Cómo se conserva la gravedad en el tercer paso?|en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-mode.md; R10710-R10712; agents/opus-5.5-high/reports/core-order3.md; R10749
-Abierta: si se da el tercer paso como el segundo, congelando una parte de la cuerda, la materia queda y se pierden el gravitón y el fotón.
-Quedan tres clases de estados en vez de dos. Las dos de materia siguen sin masa y la del fotón se vuelve pesada. Añadir campos auxiliares libres no lo arregla. En la cuerda entera sí hay un gravitón, que viene del sector sin girar.
+@leygravedad|numeros|condition|S|D|La gravedad y la materia de 1/6 están en la misma cuerda|cada una en su sector|29 dic|agents/opus-5.5-high/reports/core-complete.md; R10782; R10787; R10788; agents/opus-5.5-high/reports/core-mode.md; R10710-R10712; agents/opus-5.5-high/reports/core-order3.md; R10749
+Resultado: en la cuerda cerrada completa el gravitón está en el sector sin girar y la materia de 1/6 en el girado. Si existe el segundo, existe el primero.
+Lo que perdía la gravedad era una versión recortada, que congelaba una parte de la cuerda. Lo que añade el tercer paso es una sola carga: el giro común de los tres planos internos. Su resto al dividir entre 3 separa fuerzas, materia y antimateria. La supersimetría de ese lado está impuesta.
+
+@leyunlado|leygravedad|condition|X|D|El tercer paso dado en un solo lado de la cuerda||29 dic|agents/opus-5.5-high/reports/core-complete.md; R10783
+Descartado: si se completa usando solo la mitad derecha, la solución es única y es la supercuerda de diez dimensiones.
+El tercer paso necesita los dos lados. La cuenta pide que la suma no cambie al recorrer el dónut de otra manera, sin fases; con fases, el otro lado tiene que compensarlas.
+
+@leylados|numeros|condition|S|M|Por qué un lado de la cuerda sube al paso 2 y el otro no|los quarks piden 10 y solo hay 9|29 dic|agents/opus-5.5-high/reports/core-left.md; R10844; R10845
+Resultado: el electrón necesita un signo al dar una vuelta entera, y un lado tiene que darlo. Los quarks no caben en ese lado, así que el otro conserva sus 24 vibraciones.
+En cuatro dimensiones un lado con compañeros fermiónicos tiene 9 unidades libres. El color pide 6, la fuerza débil 2,5 y la hipercarga 1,5: suman 10. En el otro lado hay 22 y las mismas fuerzas piden 4. La cota es de Dixon, Kaplunovsky y Vafa, leída en un artículo posterior; la suma la hemos rehecho. Está impuesto que el espín del electrón nazca de esos compañeros. No cubre D-branas ni cuerdas de acoplo fuerte.
+
+@leysololado|leylados|class|R|M|Girar solo el lado derecho|det = 1 en seis dimensiones, 3 en cuatro|29 dic|agents/opus-5.5-high/reports/core-complete.md; R10789-R10791; R10793; agents/opus-5.5-high/reports/core-left.md; R10840-R10842; R10849
+En reserva: es una clase útil, no una condición de la ley. M1 gira también el lado izquierdo y tiene cuatro dimensiones, gravedad y tres familias.
+Dentro de la clase, el giro de seis dimensiones no cabe en ninguna red y el de cuatro sí, con tres clases compartidas. La izquierda es entonces una red de 24 a la que se quita un plano hexagonal. Con un solo giro, la izquierda puede girar como mucho con orden 2 si no se quieren tamaños internos libres.
 
 @leymodo|leygravedad|condition|S|D|La excitación de 1/6 es materia|130 de 264 contactos de M43 y 234 de 640 de M30|29 dic|agents/opus-5.5-high/reports/core-mode.md; R10700-R10702; R10706-R10708
 Resultado: da un fermión que gira en un solo sentido, como los quarks y los leptones, y un compañero sin espín. No es un fotón ni un gravitón.
 La crea el fermión del plano que gira 1/3; los bosones de 1/6 se eliminan. La carga la pone el otro lado de la cuerda. En M43 ese sector da en neto un quark doble, un u, dos d, un doblete de leptones y un e. Sus contactos de tres partículas son siempre 1/6 + 1/3 + 1/2 = 1.
 
-@leydos|numeros|question|O|M|¿Por qué quedan justo dos direcciones quietas?|quedan 8, 4 o 2, nunca 6 ni 0; en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-two.md; R10720-R10724; CONSTRUCCION.md
-Abierta: hay dos respuestas parciales, y las dos usan una condición añadida.
-Astra cuenta los giros de seis pasos en los que la primera excitación paga la deuda y nada cuesta menos: queda uno, con un plano quieto. Que nada cueste menos es una elección, porque hay una cuerda conocida que no lo cumple. Por el otro camino, conservar las dos clases de carga supersimétrica deja 8, 4 o 2 direcciones.
+@leydos|numeros|question|O|M|¿Por qué quedan justo dos direcciones quietas?|quedan 8, 4 o 2, nunca 6 ni 0|29 dic|agents/opus-5.5-high/reports/core-two.md; R10720-R10724; agents/opus-5.5-high/reports/core-left.md; R10848; CONSTRUCCION.md
+Abierta: la mejor respuesta usa un hecho observado, que la materia y la antimateria de igual mano son distintas. No es una deducción desde cero.
+Con dos direcciones quietas quedan tres planos internos, y la materia usa un tercio de su carga común: (1/2) ÷ 3 = 1/6. La cuenta cierra: (1/6) ÷ (1/24 + 1/48 + 1/48) = 2. Es una comprobación, porque al repartir la carga común entre dos direcciones ya se usa el 2. El dato se midió en cuatro dimensiones: dice que van juntos, no por qué.
 
 @leyseleccion|leydos|condition|S|D|Las cuatro dimensiones, atadas a que partícula y antipartícula sean distintas|para cuerdas heteróticas con un solo giro|29 dic|agents/opus-5.5-high/reports/core-two.md; R10722; R10723; R10729
 Resultado, demostrado a mano y sin revisar: con las dos clases de carga supersimétrica y la materia que se observa, solo sirven cuatro dimensiones grandes.
 El hecho observado es que una partícula y su antipartícula, girando en el mismo sentido, tienen cargas distintas. En 10 y en 6 dimensiones serían iguales. Usa un resultado de Astra. No deduce las cuatro dimensiones de la nada: las ata a otro hecho medido.
 
-@leycrece|leydos|condition|S|C|Qué direcciones internas pueden crecer|siete cuerdas miradas|29 dic|agents/opus-5.5-high/reports/core-two.md; R10725-R10727
-Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42 y M44. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en las siete.
-En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Corrige algo que decíamos: girar distinto cada lado no impide siempre que las direcciones internas crezcan.
+@leysusy|leydos|question|O|M|¿Se sostiene la ley sin supersimetría?|en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-left.md; R10847; R10848; CONSTRUCCION.md
+Abierta: no vemos supersimetría en la naturaleza, y varios pasos la usan.
+Astra ha encontrado un camino que no la pide para llegar al giro (R2454, en su rama): un giro de orden seis, un estado sin masa que use una vibración positiva, y materia distinta de su antipartícula. Quedan entonces tres planos girados, 1/6, 1/6 y 1/3. El orden seis y ese estado siguen impuestos.
+
+@leygrande|leydos|question|O|M|¿Por qué son grandes las direcciones quietas?|48 tamaños libres en el plano quieto, 0 en cada uno de los girados|29 dic|agents/opus-5.5-high/reports/core-large.md; R10860-R10871
+Abierta: la ley dice cuántas pueden ser grandes, no que lo sean. Nada de lo mirado impide cerrar el plano quieto en cualquier tamaño.
+Moverse por el espacio pide que los dos lados de la cuerda vayan a la vez, y eso solo pasa donde ninguno gira. El tamaño libre es el propio gravitón cuando es igual en todas partes. Que haya crecido pide una expansión inicial, que se impone. Otro argumento conocido, el de los choques entre cuerdas, permite tres direcciones de espacio en cualquier paso; el nuestro permite 25, luego 9, luego 3. Coinciden solo en el tercero, sin causa conocida. Las simulaciones de ese argumento se contradicen.
+
+@leycrece|leydos|condition|S|C|Qué direcciones internas pueden crecer|siete cuerdas miradas|29 dic|agents/opus-5.5-high/reports/core-two.md; R10725-R10727; agents/opus-5.5-high/reports/core-large.md; R10861; R10862; R10870
+Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42 y M44, pero como un cono con punta. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en las siete.
+Un plano que gira igual en los dos lados puede ser enorme sin ser un espacio uniforme. En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Si solo gira el lado derecho y no se encienden campos con carga, el movimiento interno más ligero pesa 0,82 veces el primer nivel de la cuerda: no habría dimensiones extra que medir.
 
 @leyfuerzas|numeros|question|O|M|¿Cómo salen las cargas y las tres familias de la misma operación?|las cargas, sí; las familias, no; en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10764-R10770
 Abierta: la operación da la fuerza débil, el color y la hipercarga. No da tres familias.
@@ -50,9 +78,13 @@ Es la pregunta que más ha avanzado. Hay que conservar la operación y evitar qu
 Resultado: la parte de orden 2 deja E₇ × SU(2); al añadir la de orden 3 queda SU(6) × SU(3) × SU(2). La operación entera es la exponencial de la hipercarga conocida.
 Paso 1: las 248 fuerzas de E₈ juntas. Paso 2: aparece la débil. Paso 3: aparece el color. Los quarks de giro izquierdo son los únicos que sienten los dos primos, y su hipercarga es 1/6. Está impuesto que las fuerzas viven en E₈ y dónde actúa la operación.
 
-@leycuerda|leyfuerzas|class|R|C|La cuerda del elemento común|vacío −1/6 en los dos lados; 692 campos; sin anomalía ni taquión|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10765-R10768; R10770-R10772
-En reserva: hace lo mismo en los dos lados y es consistente, pero no tiene tres familias.
-Red E₈ × E₈ × E₆, con la operación en los dos bloques E₈. Con cargas enteras el número neto de familias es cero, porque los bloques se intercambian. En un solo bloque quedan 18 quarks dobles y cargas sueltas en sextos. Es de donde parte la búsqueda siguiente.
+@leycuerda|leyfuerzas|class|O|C|La cuerda del elemento común|vacío −1/6 en los dos lados; 692 campos; sin anomalía ni taquión|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10765-R10768; R10770-R10772; agents/opus-5.5-high/reports/core-both.md; R10803-R10805; R10811
+Abierta: es donde mejor se ve el tercer paso en los dos lados. La excitación de 1/6 da materia con carga y de una sola mano, sin añadir nada. Le faltan las tres familias.
+Red E₈ × E₈ × E₆, con la operación en los dos bloques E₈. El estado que paga 1/6 a cada lado aparece en 36 puntos por 2 vibraciones, 72 estados con color y fuerza débil. Con cargas enteras el número neto de familias es cero, porque los bloques se intercambian. En un solo bloque quedan 18 quarks dobles y cargas sueltas en sextos. Es de donde parte la búsqueda de familias.
+
+@leydospasos|leycuerda|condition|S|D|El 2 que trae los fermiones no es el 2 del giro||29 dic|agents/opus-5.5-high/reports/core-both.md; R10800; R10801
+Resultado, y es el primer fallo de la lectura literal: las cuentas 26, 10 y 4 se leen en el lado izquierdo; el derecho empieza ya en el paso 2.
+A la izquierda quedan sueltas 24 vibraciones; con la parte de orden 2 quedan 8, y al añadir la de orden 3 quedan 2. A la derecha, la parte de orden 2 deja vacío 0 y no −1/2. Los fermiones entraron antes, con otro signo de orden 2.
 
 @leydosuno|leyfuerzas|condition|S|C|Tres familias solo pueden salir como 2 + 1|toda cuerda de este giro, sin giro en el lado izquierdo|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10769; R10770
 Resultado: una partícula se repite como mucho dos veces, así que tres piden dos orígenes distintos.
@@ -158,9 +190,9 @@ Para cada equilibrio comprobado se cuenta cuántos números se ponen a mano y cu
 Cuatro dimensiones se eligen, no se derivan: la forma 6A existe en todas las dimensiones de la familia y las condiciones de consistencia miradas dan lo mismo en todas.
 Se buscó un giro de orden 6 con la forma 6A sobre las 24 vibraciones en la familia de redes del mejor modelo. Existe, con un código explícito, en los 15 tipos de red de 10, 8, 6 y 4 dimensiones, y en 6 de 9 con 2 (3 sin buscar). La igualdad de niveles y la energía del vacío girado dependen solo de la forma. Leer «la parte quieta es el espacio-tiempo» da 10 dimensiones de una manera y 4 por definición de la otra. Las cargas de 551D40 no caben con la forma 6A en ninguno de los 5636 modelos. Solo 10 de ellos tienen la propiedad que hace de la forma algo propio de la teoría. Sigue en pie: lo nuevo del 27 de diciembre usa la materia observada, no solo la consistencia. Aritmética exacta sobre redes sin desplazar; un programa, sin revisar.
 
-@perm236|numeros|construction|R|C|6A como permutación de once planos: ciclos de 2, 3 y 6|24 maneras de pegarlos, dos distintas; 3 modelos sin desplazar; 9 desplazamientos de orden 18 por red|26 dic|agents/opus-5.5-high/reports/d4-left-order6.md; R7912; agents/opus-5.5-high/reports/a2-11-build.md; R7920-R7923; R7925; R7928
-En reserva: construida, es una teoría de cuerdas consistente en cuatro dimensiones y la única realización literal de la regla de cuatro en esta familia; sin desplazamiento no distingue izquierda de derecha. Un programa, sin revisar.
-El giro mueve planos enteros: 1 + 2 + 3 + 6 = 12 planos, con el del espacio-tiempo quieto. Los tres modelos sin desplazar cumplen todo lo que sabemos comprobar: cuentas enteras, ningún taquión, ninguna anomalía, y coinciden al cortar el dónut de cualquier manera. Quedan tres fuerzas como la del color, una por ciclo. No pueden distinguir izquierda de derecha porque cambiar de signo todas las cargas no estorba al giro (argumento a mano). Con un desplazamiento sí, y el primer orden que sirve es 18: se han mirado todos los de orden 6, 12 y 18. Con el giro derecho más sencillo, los desplazados no se han calculado. Elegir cuatro dimensiones sigue siendo una elección.
+@perm236|numeros|construction|R|C|6A como permutación de once planos: ciclos de 2, 3 y 6|24 maneras de pegarlos, dos distintas; 3 modelos sin desplazar; 9 desplazamientos de orden 18 por red|26 dic|agents/opus-5.5-high/reports/d4-left-order6.md; R7912; agents/opus-5.5-high/reports/a2-11-build.md; R7920-R7923; R7925; R7928; agents/opus-5.5-high/reports/core-both.md; R10800-R10802; R10806-R10810
+En reserva: explica el tercer paso en los dos lados, pero no distingue manos por sí sola ni contiene el color. Construida, es una teoría de cuerdas consistente en cuatro dimensiones y la única realización literal de la regla de cuatro en esta familia; sin desplazamiento no distingue izquierda de derecha. Un programa, sin revisar.
+El giro mueve planos enteros: 1 + 2 + 3 + 6 = 12 planos, con el del espacio-tiempo quieto. Los tres modelos sin desplazar cumplen todo lo que sabemos comprobar: cuentas enteras, ningún taquión, ninguna anomalía, y coinciden al cortar el dónut de cualquier manera. Quedan tres fuerzas como la del color, una por ciclo. No pueden distinguir izquierda de derecha porque cambiar de signo todas las cargas no estorba al giro (argumento a mano). Con un desplazamiento sí, y el primer orden que sirve es 18: se han mirado todos los de orden 6, 12 y 18. Con el giro derecho más sencillo, los desplazados no se han calculado. Elegir cuatro dimensiones sigue siendo una elección. En esta cuerda la vibración de 1/6 es neutra, y si se añade el desplazamiento que distingue izquierda de derecha deja de tener masa cero. Las tres copias iguales vienen de la parte de orden 3 con una fase cúbica.
 
 @perm236q|perm236|model|A|C|El modelo de los once planos que distingue izquierda de derecha|todas las maneras de elegir el color|26 dic|agents/opus-5.5-high/reports/a2-11-build.md; R7924; R7929
 Apartado como Modelo Estándar: se elija como se elija el color, sobran partículas ligeras de seis, diez o quince colores, o no queda ningún quark. Como teoría de cuerdas es consistente.
@@ -598,7 +630,7 @@ Se pidió la materia de más que ayuda a las fuerzas: una pareja de quarks doble
 Candidato, y sirve de laboratorio para la ley. No es un modelo de nuestro universo: no está establecido que las fuerzas y el protón vayan bien a la vez, y el charm sale tan pesado como el top.
 Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Corregido: hay conjuntos de campos que juntan las fuerzas y guardan al protón con gauginos cerca de 3000 GeV, pero solo cumplen una parte de la condición de equilibrio D = 0. Con la condición entera, el mejor conjunto con un solo tamaño libre guarda al protón y falla en las fuerzas por 1,76 unidades; se tolera 0,5. A un lazo y sin correcciones de la cuerda. Los dos quarks up iguales son copias del mismo sitio, así que ningún desplazamiento más los separa. Los neutrinos salen unas 35 veces ligeros (estimación) y quedan sueltas partículas de carga 1/2.
 
-@m43hijas|m43|class|O|C|Hijas de M43 con un solo quark up pesado|9187 cuerdas; en las primeras 1894, 21 pasan por cargas y al menos 18 tienen un solo up pesado|29 dic|agents/opus-5.5-high/reports/m43-shift.md; R10661-R10663
+@m43hijas|m43|class|O|C|Hijas de M43 con un solo quark up pesado|9187 cuerdas; en las primeras 1894, 21 pasan por cargas y 19 tienen un solo up pesado|29 dic|agents/opus-5.5-high/reports/m43-shift.md; R10661-R10663
 Abierta: cumplen por cargas lo que pedíamos, y falta casi todo lo demás. Lo primero es la condición de equilibrio entera, que es donde cayó M42.
 Se obtienen con un desplazamiento más de orden 3. Tienen paridad de materia, neutrinos que pueden ser ligeros y todas las parejas de más con masa. Las filas 164, 110 y 51 son las primeras de la lista. Ocho de las 16 probadas conservan entera una fuerza oculta grande. Sin fuerzas, protón ni equilibrio.
 

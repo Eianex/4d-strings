@@ -303,3 +303,8 @@ R11057 a R11059 quedan libres.
 El fallo de la cuenta de R11056 queda explicado, con signo, por sus estados bajo cero (`core-least`, R11420 a R11422, para D > 2).
 
 **Precisión (`core-rank`, R11470, R11471):** «M50 no tiene taquión a ningún tamaño» sigue bien para el toro. Con líneas de Wilson continuas, es decir, con campos cargados sin girar encendidos, sí lo tiene en algún punto.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+- **Corrección (`core-right`, R11522).** Los totales derechos con supersimetría cuentan compañeros libres. Con los estados que la supercuerda conserva, el total es 0, como ya decía la sección 9.
+- «Solo D = 10 y 4» vuelve en `core-chain` (R11480) con otras hipótesis, sin usar las direcciones quietas de la izquierda. Sigue hablando de una cuerda junto con su operación.

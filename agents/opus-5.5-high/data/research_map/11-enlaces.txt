@@ -538,3 +538,12 @@
 ~leycuatro|leydosuno|también reparte en pareja y suelto
 ~leyunapesada|m30|la causa de su quark pesado
 ~leyunapesada|leylineas|la regla que lo decide
+~leycadena|m50|cumple las cinco frases
+~leycadena|leytecho|de ese tope parte la demostración
+~leycadena|leybajocero|la quinta frase, sin causa
+~leycadena|leydos|aquí sale lo que allí se ponía
+~leycadena|leycopias|qué separa el tercio de la media vuelta
+~leyhipercarga|m51|tiene 5/3, pero no cumple la quinta frase
+~leyhipercarga|m50hija|la lista que se está mirando
+~leyderecha|m52|el tercer paso, al pie de la letra
+~m52hijas|leyhipercarga|aquí la respuesta es no

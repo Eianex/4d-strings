@@ -194,3 +194,8 @@ R11372 a R11379 quedan libres.
 **Para el mapa.** Cuerda de orden 9: **apartada** en su forma sin líneas, porque ninguna hipercarga da tres familias. Cuerda de orden 8: **apartada**, dobletes siempre pares. Cuerda (7, 1, 2)/6 (etiqueta propuesta, M52): **laboratorio**, tres familias y ángulos de la ley, k_Y 17/3. M50: **laboratorio**, sin cambios.
 
 **Siguiente paso.** Añadir una línea de Wilson de orden 3 a la cuerda de orden 9 y contar los dobletes netos. El toro solo admite una, así que la lista es corta. Si nunca salen tres familias, el 3 × 3 cae del todo en esta clase. Si salen, la frase de la sección 1 se rompe.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+- «Falla k_Y = 17/3» en M52 **supone cargas enteras**. Sin pedirlas se llega a 8/3, y no menos (`core-m52`, R11447).
+- El giro de M52 está publicado desde 2002: [hep-th/0202057](https://arxiv.org/abs/hep-th/0202057), tabla 1 (R11442).

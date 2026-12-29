@@ -1,0 +1,67 @@
+{
+"1 same matrix, 2 x 2: Y_ij Y_kl = Y_il Y_kj": {
+"members": 27,
+"independent relations up to here": 12,
+"only unit pivots": true
+},
+"2 up and down share Q: Yu_ia Yd_jb = Yu_ja Yd_ib": {
+"members": 27,
+"independent relations up to here": 14,
+"only unit pivots": true
+},
+"3 neutrinos and leptons share L: (LH)(LH)_ij Ye_ka = (LH)(LH)_kj Ye_ia": {
+"members": 27,
+"independent relations up to here": 19,
+"only unit pivots": true
+},
+"4 QQQL x uude x mu^2 = Yu Yu Yd Ye": {
+"members": 567,
+"independent relations up to here": 66,
+"only unit pivots": true
+},
+"5 families of QQQL follow the mass matrices": {
+"members": 150,
+"independent relations up to here": 66,
+"only unit pivots": true
+},
+"6 (LH)_i (LH)_j = (LH LH)_ij": {
+"members": 6,
+"independent relations up to here": 69,
+"only unit pivots": true
+},
+"7 QLd x mu = Yd x LH": {
+"members": 27,
+"independent relations up to here": 96,
+"only unit pivots": true
+},
+"8 LLe x mu = Ye x LH": {
+"members": 9,
+"independent relations up to here": 105,
+"only unit pivots": true
+},
+"9 udd x QQQL x mu^2 = Yu Yd Yd LH": {
+"members": 189,
+"independent relations up to here": 114,
+"only unit pivots": true
+},
+"all": {
+"terms": 130,
+"rank of the charges": 16,
+"independent relations": 114,
+"with a matter parity": [
+82,
+16
+]
+},
+"low energy": {
+"rank of masses, mixings, neutrinos, mu": 15,
+"free directions": 2,
+"baryon number is free there": true,
+"F1 along baryon number": 18.0,
+"F2 along baryon number": 3.552713678800501e-15,
+"F2 is a combination of the masses and mu": true,
+"F1 is not": true
+},
+"neutrino scale from masses, forces, without mu and proton": false,
+"neutrino scale from everything that keeps a matter parity": false
+}

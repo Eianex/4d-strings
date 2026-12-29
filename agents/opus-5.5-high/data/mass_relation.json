@@ -1,0 +1,1513 @@
+{
+"check of the running, Standard Model": {
+"1e+05": {
+"g', g, g_s": [
+0.3722,
+0.6163,
+0.8711
+],
+"masses": [
+[
+0.00089,
+0.45,
+130.0
+],
+[
+0.0019,
+0.039,
+2.0
+],
+[
+0.0005,
+0.1,
+1.8
+]
+]
+},
+"1e+08": {
+"g', g, g_s": [
+0.3888,
+0.5868,
+0.7182
+],
+"masses": [
+[
+0.00073,
+0.37,
+110.0
+],
+[
+0.0016,
+0.032,
+1.6
+],
+[
+0.0005,
+0.1,
+1.8
+]
+]
+},
+"1e+12": {
+"g', g, g_s": [
+0.4148,
+0.5531,
+0.6016
+],
+"masses": [
+[
+0.0006,
+0.3,
+90.0
+],
+[
+0.0013,
+0.026,
+1.3
+],
+[
+0.00049,
+0.1,
+1.7
+]
+]
+}
+},
+"k_Y at mu": {
+"gauginos 3 TeV, m_S = 1e+04": {
+"9e+01": 1.62,
+"1e+03": 1.61,
+"1e+04": 1.601
+},
+"gauginos 3 TeV, m_S = 1e+05": {
+"9e+01": 1.634,
+"1e+03": 1.623,
+"1e+04": 1.614,
+"1e+05": 1.606
+},
+"gauginos 3 TeV, m_S = 1e+06": {
+"9e+01": 1.646,
+"1e+03": 1.635,
+"1e+04": 1.626,
+"1e+06": 1.609
+},
+"gauginos 3 TeV, m_S = 1e+07": {
+"9e+01": 1.657,
+"1e+03": 1.645,
+"1e+04": 1.636,
+"1e+06": 1.619,
+"1e+07": 1.611
+},
+"gauginos 3 TeV, m_S = 1e+08": {
+"9e+01": 1.666,
+"1e+03": 1.655,
+"1e+04": 1.645,
+"1e+06": 1.628,
+"1e+08": 1.613
+},
+"gauginos 3 TeV, m_S = 1e+09": {
+"9e+01": 1.675,
+"1e+03": 1.663,
+"1e+04": 1.653,
+"1e+06": 1.636,
+"1e+08": 1.621,
+"1e+09": 1.615
+},
+"gauginos 3 TeV, m_S = 1e+10": {
+"9e+01": 1.682,
+"1e+03": 1.671,
+"1e+04": 1.661,
+"1e+06": 1.643,
+"1e+08": 1.628,
+"1e+10": 1.616
+},
+"gauginos 3 TeV, m_S = 1e+11": {
+"9e+01": 1.689,
+"1e+03": 1.678,
+"1e+04": 1.668,
+"1e+06": 1.65,
+"1e+08": 1.635,
+"1e+10": 1.622,
+"1e+11": 1.616
+},
+"gauginos 3 TeV, m_S = 1e+12": {
+"9e+01": 1.696,
+"1e+03": 1.684,
+"1e+04": 1.674,
+"1e+06": 1.657,
+"1e+08": 1.641,
+"1e+10": 1.628,
+"1e+12": 1.617
+},
+"all at m_S, m_S = 3e+03": {
+"9e+01": 1.613,
+"1e+03": 1.603,
+"3e+03": 1.598
+},
+"all at m_S, m_S = 1e+05": {
+"9e+01": 1.507,
+"1e+03": 1.504,
+"1e+04": 1.502,
+"1e+05": 1.499
+},
+"all at m_S, m_S = 1e+07": {
+"9e+01": 1.403,
+"1e+03": 1.406,
+"1e+04": 1.408,
+"1e+06": 1.411,
+"1e+07": 1.413
+},
+"all at m_S, m_S = 1e+09": {
+"9e+01": 1.324,
+"1e+03": 1.33,
+"1e+04": 1.335,
+"1e+06": 1.343,
+"1e+08": 1.351,
+"1e+09": 1.354
+},
+"all at m_S, m_S = 1e+11": {
+"9e+01": 1.263,
+"1e+03": 1.27,
+"1e+04": 1.277,
+"1e+06": 1.288,
+"1e+08": 1.298,
+"1e+10": 1.307,
+"1e+11": 1.311
+}
+},
+"mu (GeV) at k_Y": {
+"gauginos 3 TeV, m_S = 1e+04": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+05": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+06": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+07": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+08": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+09": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [
+480.0
+],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+10": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [
+2600.0
+],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+11": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [
+13000.0
+],
+"2": [],
+"3 (M30)": []
+},
+"gauginos 3 TeV, m_S = 1e+12": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [
+66000.0
+],
+"2": [],
+"3 (M30)": []
+},
+"all at m_S, m_S = 3e+03": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"all at m_S, m_S = 1e+05": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"all at m_S, m_S = 1e+07": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"all at m_S, m_S = 1e+09": {
+"1.3": [],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+},
+"all at m_S, m_S = 1e+11": {
+"1.3": [
+230000000.0
+],
+"7/5 (M39, M40)": [],
+"67/45 (M41, M42)": [],
+"1.55": [],
+"5/3 (M33, M43)": [],
+"2": [],
+"3 (M30)": []
+}
+},
+"band of k_Y": {
+"gauginos 3 TeV, m_S = 1e+04": {
+"9e+01": {
+"exact coefficients": [
+1.563,
+1.587,
+1.618,
+1.651,
+1.678
+],
+"factor 3 in the light terms": [
+1.542,
+1.58,
+1.621,
+1.666,
+1.712
+]
+},
+"1e+04": {
+"exact coefficients": [
+1.55,
+1.572,
+1.599,
+1.627,
+1.651
+],
+"factor 3 in the light terms": [
+1.532,
+1.566,
+1.602,
+1.641,
+1.681
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+05": {
+"9e+01": {
+"exact coefficients": [
+1.579,
+1.602,
+1.632,
+1.664,
+1.69
+],
+"factor 3 in the light terms": [
+1.559,
+1.595,
+1.635,
+1.678,
+1.723
+]
+},
+"1e+05": {
+"exact coefficients": [
+1.559,
+1.579,
+1.604,
+1.63,
+1.652
+],
+"factor 3 in the light terms": [
+1.542,
+1.573,
+1.606,
+1.642,
+1.679
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+06": {
+"9e+01": {
+"exact coefficients": [
+1.593,
+1.615,
+1.645,
+1.675,
+1.7
+],
+"factor 3 in the light terms": [
+1.574,
+1.609,
+1.647,
+1.688,
+1.732
+]
+},
+"1e+06": {
+"exact coefficients": [
+1.566,
+1.584,
+1.607,
+1.631,
+1.651
+],
+"factor 3 in the light terms": [
+1.551,
+1.579,
+1.61,
+1.643,
+1.676
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+07": {
+"9e+01": {
+"exact coefficients": [
+1.605,
+1.627,
+1.655,
+1.685,
+1.709
+],
+"factor 3 in the light terms": [
+1.587,
+1.621,
+1.658,
+1.697,
+1.74
+]
+},
+"1e+07": {
+"exact coefficients": [
+1.572,
+1.589,
+1.61,
+1.632,
+1.651
+],
+"factor 3 in the light terms": [
+1.557,
+1.584,
+1.612,
+1.643,
+1.674
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+08": {
+"9e+01": {
+"exact coefficients": [
+1.617,
+1.637,
+1.665,
+1.693,
+1.716
+],
+"factor 3 in the light terms": [
+1.598,
+1.631,
+1.668,
+1.705,
+1.747
+]
+},
+"1e+08": {
+"exact coefficients": [
+1.576,
+1.592,
+1.612,
+1.632,
+1.65
+],
+"factor 3 in the light terms": [
+1.563,
+1.587,
+1.614,
+1.642,
+1.671
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+09": {
+"9e+01": {
+"exact coefficients": [
+1.627,
+1.647,
+1.674,
+1.701,
+1.723
+],
+"factor 3 in the light terms": [
+1.609,
+1.641,
+1.676,
+1.713,
+1.752
+]
+},
+"1e+09": {
+"exact coefficients": [
+1.58,
+1.595,
+1.613,
+1.633,
+1.649
+],
+"factor 3 in the light terms": [
+1.567,
+1.59,
+1.615,
+1.642,
+1.669
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+10": {
+"9e+01": {
+"exact coefficients": [
+1.636,
+1.655,
+1.681,
+1.708,
+1.729
+],
+"factor 3 in the light terms": [
+1.619,
+1.65,
+1.684,
+1.719,
+1.758
+]
+},
+"1e+10": {
+"exact coefficients": [
+1.583,
+1.597,
+1.614,
+1.632,
+1.648
+],
+"factor 3 in the light terms": [
+1.571,
+1.593,
+1.616,
+1.641,
+1.667
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+11": {
+"9e+01": {
+"exact coefficients": [
+1.645,
+1.663,
+1.689,
+1.714,
+1.735
+],
+"factor 3 in the light terms": [
+1.628,
+1.658,
+1.691,
+1.725,
+1.762
+]
+},
+"1e+11": {
+"exact coefficients": [
+1.585,
+1.599,
+1.615,
+1.632,
+1.647
+],
+"factor 3 in the light terms": [
+1.574,
+1.595,
+1.617,
+1.64,
+1.664
+]
+}
+},
+"gauginos 3 TeV, m_S = 1e+12": {
+"9e+01": {
+"exact coefficients": [
+1.652,
+1.67,
+1.695,
+1.72,
+1.74
+],
+"factor 3 in the light terms": [
+1.636,
+1.665,
+1.697,
+1.731,
+1.767
+]
+},
+"1e+12": {
+"exact coefficients": [
+1.588,
+1.6,
+1.616,
+1.632,
+1.646
+],
+"factor 3 in the light terms": [
+1.577,
+1.596,
+1.617,
+1.64,
+1.662
+]
+}
+},
+"all at m_S, m_S = 3e+03": {
+"9e+01": {
+"exact coefficients": [
+1.554,
+1.579,
+1.61,
+1.643,
+1.671
+],
+"factor 3 in the light terms": [
+1.533,
+1.572,
+1.613,
+1.659,
+1.706
+]
+},
+"3e+03": {
+"exact coefficients": [
+1.545,
+1.568,
+1.596,
+1.626,
+1.651
+],
+"factor 3 in the light terms": [
+1.526,
+1.561,
+1.599,
+1.64,
+1.682
+]
+}
+},
+"all at m_S, m_S = 1e+05": {
+"9e+01": {
+"exact coefficients": [
+1.455,
+1.478,
+1.504,
+1.532,
+1.557
+],
+"factor 3 in the light terms": [
+1.438,
+1.471,
+1.505,
+1.545,
+1.582
+]
+},
+"1e+05": {
+"exact coefficients": [
+1.454,
+1.474,
+1.496,
+1.52,
+1.541
+],
+"factor 3 in the light terms": [
+1.44,
+1.468,
+1.497,
+1.531,
+1.563
+]
+}
+},
+"all at m_S, m_S = 1e+07": {
+"9e+01": {
+"exact coefficients": [
+1.359,
+1.378,
+1.399,
+1.423,
+1.445
+],
+"factor 3 in the light terms": [
+1.344,
+1.371,
+1.4,
+1.433,
+1.467
+]
+},
+"1e+07": {
+"exact coefficients": [
+1.377,
+1.392,
+1.409,
+1.428,
+1.446
+],
+"factor 3 in the light terms": [
+1.365,
+1.387,
+1.41,
+1.437,
+1.464
+]
+}
+},
+"all at m_S, m_S = 1e+09": {
+"9e+01": {
+"exact coefficients": [
+1.285,
+1.302,
+1.32,
+1.341,
+1.361
+],
+"factor 3 in the light terms": [
+1.273,
+1.296,
+1.321,
+1.349,
+1.379
+]
+},
+"1e+09": {
+"exact coefficients": [
+1.324,
+1.337,
+1.351,
+1.367,
+1.382
+],
+"factor 3 in the light terms": [
+1.314,
+1.332,
+1.351,
+1.373,
+1.396
+]
+}
+},
+"all at m_S, m_S = 1e+11": {
+"9e+01": {
+"exact coefficients": [
+1.227,
+1.243,
+1.259,
+1.277,
+1.294
+],
+"factor 3 in the light terms": [
+1.217,
+1.237,
+1.259,
+1.284,
+1.309
+]
+},
+"1e+11": {
+"exact coefficients": [
+1.285,
+1.296,
+1.309,
+1.322,
+1.335
+],
+"factor 3 in the light terms": [
+1.277,
+1.293,
+1.309,
+1.327,
+1.346
+]
+}
+}
+},
+"proton, log10": {
+"gauginos 3 TeV, m_S = 1e+04": {
+"9e+01": {
+"QQQL": 11.0,
+"uude": 8.6,
+"bound QQQL": -6.5,
+"bound uude": -4.0,
+"both": 19.6,
+"a d pair can make QQQL only below (GeV)": 4700000.0,
+"T_3": 109.7,
+"entropy": -16.0,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.8,
+"uude": 6.8,
+"bound QQQL": -6.5,
+"bound uude": -4.0,
+"both": 15.6,
+"a d pair can make QQQL only below (GeV)": 820000000.0,
+"T_3": 123.7,
+"entropy": -2.0,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+05": {
+"9e+01": {
+"QQQL": 11.0,
+"uude": 8.5,
+"bound QQQL": -4.5,
+"bound uude": -2.0,
+"both": 19.5,
+"a d pair can make QQQL only below (GeV)": 4400000.0,
+"T_3": 114.1,
+"entropy": -11.6,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.8,
+"uude": 6.7,
+"bound QQQL": -4.5,
+"bound uude": -2.0,
+"both": 15.5,
+"a d pair can make QQQL only below (GeV)": 770000000.0,
+"T_3": 128.1,
+"entropy": 2.5,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+06": {
+"9e+01": {
+"QQQL": 11.1,
+"uude": 8.4,
+"bound QQQL": -2.5,
+"bound uude": -0.0,
+"both": 19.5,
+"a d pair can make QQQL only below (GeV)": 4100000.0,
+"T_3": 118.5,
+"entropy": -7.1,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.8,
+"uude": 6.6,
+"bound QQQL": -2.5,
+"bound uude": -0.0,
+"both": 15.4,
+"a d pair can make QQQL only below (GeV)": 720000000.0,
+"T_3": 132.6,
+"entropy": 6.9,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.6,
+"uude": 4.8,
+"bound QQQL": -2.5,
+"bound uude": -1.3,
+"both": 11.4,
+"a d pair can make QQQL only below (GeV)": 120000000000.0,
+"T_3": 146.5,
+"entropy": 20.8,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+07": {
+"9e+01": {
+"QQQL": 11.1,
+"uude": 8.3,
+"bound QQQL": -0.5,
+"bound uude": 2.0,
+"both": 19.4,
+"a d pair can make QQQL only below (GeV)": 3900000.0,
+"T_3": 123.0,
+"entropy": -2.7,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.9,
+"uude": 6.5,
+"bound QQQL": -0.5,
+"bound uude": 2.0,
+"both": 15.3,
+"a d pair can make QQQL only below (GeV)": 680000000.0,
+"T_3": 137.0,
+"entropy": 11.4,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.6,
+"uude": 4.7,
+"bound QQQL": -0.5,
+"bound uude": 0.7,
+"both": 11.3,
+"a d pair can make QQQL only below (GeV)": 120000000000.0,
+"T_3": 151.0,
+"entropy": 25.3,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+08": {
+"9e+01": {
+"QQQL": 11.1,
+"uude": 8.2,
+"bound QQQL": 1.5,
+"bound uude": 4.0,
+"both": 19.3,
+"a d pair can make QQQL only below (GeV)": 3600000.0,
+"T_3": 127.5,
+"entropy": 1.8,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.9,
+"uude": 6.4,
+"bound QQQL": 1.5,
+"bound uude": 4.0,
+"both": 15.2,
+"a d pair can make QQQL only below (GeV)": 640000000.0,
+"T_3": 141.5,
+"entropy": 15.9,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.6,
+"uude": 4.6,
+"bound QQQL": 1.5,
+"bound uude": 2.7,
+"both": 11.2,
+"a d pair can make QQQL only below (GeV)": 110000000000.0,
+"T_3": 155.5,
+"entropy": 29.8,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 4.4,
+"uude": 2.8,
+"bound QQQL": 1.5,
+"bound uude": 0.7,
+"both": 7.2,
+"a d pair can make QQQL only below (GeV)": 18000000000000.0,
+"T_3": 169.4,
+"entropy": 43.7,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+09": {
+"9e+01": {
+"QQQL": 11.1,
+"uude": 8.1,
+"bound QQQL": 3.5,
+"bound uude": 5.9,
+"both": 19.2,
+"a d pair can make QQQL only below (GeV)": 3400000.0,
+"T_3": 132.0,
+"entropy": 6.3,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.9,
+"uude": 6.3,
+"bound QQQL": 3.5,
+"bound uude": 5.9,
+"both": 15.2,
+"a d pair can make QQQL only below (GeV)": 600000000.0,
+"T_3": 146.0,
+"entropy": 20.4,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.7,
+"uude": 4.5,
+"bound QQQL": 3.5,
+"bound uude": 4.7,
+"both": 11.1,
+"a d pair can make QQQL only below (GeV)": 100000000000.0,
+"T_3": 160.0,
+"entropy": 34.3,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 4.4,
+"uude": 2.7,
+"bound QQQL": 3.5,
+"bound uude": 2.8,
+"both": 7.1,
+"a d pair can make QQQL only below (GeV)": 17000000000000.0,
+"T_3": 173.9,
+"entropy": 48.2,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+10": {
+"9e+01": {
+"QQQL": 11.2,
+"uude": 8.0,
+"bound QQQL": 5.5,
+"bound uude": 7.9,
+"both": 19.2,
+"a d pair can make QQQL only below (GeV)": 3200000.0,
+"T_3": 136.5,
+"entropy": 10.8,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.9,
+"uude": 6.2,
+"bound QQQL": 5.5,
+"bound uude": 7.9,
+"both": 15.1,
+"a d pair can make QQQL only below (GeV)": 570000000.0,
+"T_3": 150.5,
+"entropy": 24.9,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.7,
+"uude": 4.4,
+"bound QQQL": 5.5,
+"bound uude": 6.8,
+"both": 11.1,
+"a d pair can make QQQL only below (GeV)": 97000000000.0,
+"T_3": 164.5,
+"entropy": 38.8,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 4.5,
+"uude": 2.6,
+"bound QQQL": 5.5,
+"bound uude": 4.8,
+"both": 7.0,
+"a d pair can make QQQL only below (GeV)": 16000000000000.0,
+"T_3": 178.4,
+"entropy": 52.7,
+"2 pi x": 125.7
+},
+"1e+10": {
+"QQQL": 2.2,
+"uude": 0.8,
+"bound QQQL": 5.5,
+"bound uude": 2.8,
+"both": 3.0,
+"a d pair can make QQQL only below (GeV)": 2800000000000000.0,
+"T_3": 192.3,
+"entropy": 66.7,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+11": {
+"9e+01": {
+"QQQL": 11.2,
+"uude": 7.9,
+"bound QQQL": 7.5,
+"bound uude": 9.9,
+"both": 19.1,
+"a d pair can make QQQL only below (GeV)": 3100000.0,
+"T_3": 141.0,
+"entropy": 15.3,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 9.0,
+"uude": 6.1,
+"bound QQQL": 7.5,
+"bound uude": 9.9,
+"both": 15.0,
+"a d pair can make QQQL only below (GeV)": 540000000.0,
+"T_3": 155.0,
+"entropy": 29.4,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.7,
+"uude": 4.3,
+"bound QQQL": 7.5,
+"bound uude": 8.8,
+"both": 11.0,
+"a d pair can make QQQL only below (GeV)": 91000000000.0,
+"T_3": 169.0,
+"entropy": 43.3,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 4.5,
+"uude": 2.5,
+"bound QQQL": 7.5,
+"bound uude": 6.8,
+"both": 7.0,
+"a d pair can make QQQL only below (GeV)": 15000000000000.0,
+"T_3": 182.9,
+"entropy": 57.3,
+"2 pi x": 125.7
+},
+"1e+10": {
+"QQQL": 2.3,
+"uude": 0.7,
+"bound QQQL": 7.5,
+"bound uude": 4.8,
+"both": 2.9,
+"a d pair can make QQQL only below (GeV)": 2600000000000000.0,
+"T_3": 196.9,
+"entropy": 71.2,
+"2 pi x": 125.7
+}
+},
+"gauginos 3 TeV, m_S = 1e+12": {
+"9e+01": {
+"QQQL": 11.2,
+"uude": 7.8,
+"bound QQQL": 9.5,
+"bound uude": 11.9,
+"both": 19.1,
+"a d pair can make QQQL only below (GeV)": 2900000.0,
+"T_3": 145.5,
+"entropy": 19.8,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 9.0,
+"uude": 6.0,
+"bound QQQL": 9.5,
+"bound uude": 11.9,
+"both": 15.0,
+"a d pair can make QQQL only below (GeV)": 500000000.0,
+"T_3": 159.5,
+"entropy": 33.9,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 6.8,
+"uude": 4.2,
+"bound QQQL": 9.5,
+"bound uude": 10.8,
+"both": 10.9,
+"a d pair can make QQQL only below (GeV)": 86000000000.0,
+"T_3": 173.5,
+"entropy": 47.8,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 4.5,
+"uude": 2.4,
+"bound QQQL": 9.5,
+"bound uude": 8.8,
+"both": 6.9,
+"a d pair can make QQQL only below (GeV)": 15000000000000.0,
+"T_3": 187.4,
+"entropy": 61.8,
+"2 pi x": 125.7
+},
+"1e+10": {
+"QQQL": 2.3,
+"uude": 0.6,
+"bound QQQL": 9.5,
+"bound uude": 6.8,
+"both": 2.9,
+"a d pair can make QQQL only below (GeV)": 2500000000000000.0,
+"T_3": 201.4,
+"entropy": 75.7,
+"2 pi x": 125.7
+},
+"1e+12": {
+"QQQL": 0.1,
+"uude": -1.2,
+"bound QQQL": 9.6,
+"bound uude": 4.9,
+"both": -1.2,
+"a d pair can make QQQL only below (GeV)": 4.2e+17,
+"T_3": 215.3,
+"entropy": 89.6,
+"2 pi x": 125.7
+}
+},
+"all at m_S, m_S = 3e+03": {
+"9e+01": {
+"QQQL": 11.0,
+"uude": 8.7,
+"bound QQQL": -7.6,
+"bound uude": -5.0,
+"both": 19.7,
+"a d pair can make QQQL only below (GeV)": 4800000.0,
+"T_3": 107.4,
+"entropy": -18.3,
+"2 pi x": 125.7
+}
+},
+"all at m_S, m_S = 1e+05": {
+"9e+01": {
+"QQQL": 10.6,
+"uude": 8.9,
+"bound QQQL": -6.0,
+"bound uude": -3.5,
+"both": 19.5,
+"a d pair can make QQQL only below (GeV)": 12000000.0,
+"T_3": 121.9,
+"entropy": -3.8,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 8.4,
+"uude": 7.1,
+"bound QQQL": -6.0,
+"bound uude": -3.5,
+"both": 15.5,
+"a d pair can make QQQL only below (GeV)": 2000000000.0,
+"T_3": 135.9,
+"entropy": 10.2,
+"2 pi x": 125.7
+}
+},
+"all at m_S, m_S = 1e+07": {
+"9e+01": {
+"QQQL": 10.1,
+"uude": 9.2,
+"bound QQQL": -4.0,
+"bound uude": -1.5,
+"both": 19.4,
+"a d pair can make QQQL only below (GeV)": 35000000.0,
+"T_3": 140.8,
+"entropy": 15.1,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 7.9,
+"uude": 7.4,
+"bound QQQL": -4.0,
+"bound uude": -1.5,
+"both": 15.3,
+"a d pair can make QQQL only below (GeV)": 6000000000.0,
+"T_3": 154.8,
+"entropy": 29.1,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 5.7,
+"uude": 5.6,
+"bound QQQL": -4.0,
+"bound uude": -1.5,
+"both": 11.3,
+"a d pair can make QQQL only below (GeV)": 990000000000.0,
+"T_3": 168.6,
+"entropy": 42.9,
+"2 pi x": 125.7
+}
+},
+"all at m_S, m_S = 1e+09": {
+"9e+01": {
+"QQQL": 9.7,
+"uude": 9.5,
+"bound QQQL": -2.0,
+"bound uude": 0.4,
+"both": 19.2,
+"a d pair can make QQQL only below (GeV)": 99000000.0,
+"T_3": 159.6,
+"entropy": 33.9,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 7.5,
+"uude": 7.7,
+"bound QQQL": -2.0,
+"bound uude": 0.4,
+"both": 15.2,
+"a d pair can make QQQL only below (GeV)": 17000000000.0,
+"T_3": 173.6,
+"entropy": 47.9,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 5.2,
+"uude": 5.9,
+"bound QQQL": -2.0,
+"bound uude": 0.4,
+"both": 11.2,
+"a d pair can make QQQL only below (GeV)": 2800000000000.0,
+"T_3": 187.4,
+"entropy": 61.8,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 3.0,
+"uude": 4.1,
+"bound QQQL": -2.0,
+"bound uude": 0.4,
+"both": 7.2,
+"a d pair can make QQQL only below (GeV)": 460000000000000.0,
+"T_3": 201.2,
+"entropy": 75.6,
+"2 pi x": 125.7
+}
+},
+"all at m_S, m_S = 1e+11": {
+"9e+01": {
+"QQQL": 9.3,
+"uude": 9.8,
+"bound QQQL": 0.0,
+"bound uude": 2.4,
+"both": 19.1,
+"a d pair can make QQQL only below (GeV)": 270000000.0,
+"T_3": 178.4,
+"entropy": 52.7,
+"2 pi x": 125.7
+},
+"1e+04": {
+"QQQL": 7.0,
+"uude": 8.0,
+"bound QQQL": 0.0,
+"bound uude": 2.4,
+"both": 15.0,
+"a d pair can make QQQL only below (GeV)": 47000000000.0,
+"T_3": 192.4,
+"entropy": 66.7,
+"2 pi x": 125.7
+},
+"1e+06": {
+"QQQL": 4.8,
+"uude": 6.2,
+"bound QQQL": 0.1,
+"bound uude": 2.4,
+"both": 11.0,
+"a d pair can make QQQL only below (GeV)": 7700000000000.0,
+"T_3": 206.2,
+"entropy": 80.5,
+"2 pi x": 125.7
+},
+"1e+08": {
+"QQQL": 2.6,
+"uude": 4.4,
+"bound QQQL": 0.1,
+"bound uude": 2.4,
+"both": 7.0,
+"a d pair can make QQQL only below (GeV)": 1200000000000000.0,
+"T_3": 220.0,
+"entropy": 94.3,
+"2 pi x": 125.7
+},
+"1e+10": {
+"QQQL": 0.4,
+"uude": 2.7,
+"bound QQQL": 0.1,
+"bound uude": 2.4,
+"both": 3.0,
+"a d pair can make QQQL only below (GeV)": 2e+17,
+"T_3": 233.8,
+"entropy": 108.2,
+"2 pi x": 125.7
+}
+}
+},
+"gaugino mass": {
+"1e+03": {
+"m_S = 1e+07": [
+1.699,
+1.643
+],
+"m_S = 1e+09": [
+1.714,
+1.643
+],
+"m_S = 1e+11": [
+1.727,
+1.641
+]
+},
+"3e+03": {
+"m_S = 1e+07": [
+1.657,
+1.611
+],
+"m_S = 1e+09": [
+1.675,
+1.615
+],
+"m_S = 1e+11": [
+1.689,
+1.616
+]
+},
+"1e+04": {
+"m_S = 1e+07": [
+1.613,
+1.578
+],
+"m_S = 1e+09": [
+1.634,
+1.585
+],
+"m_S = 1e+11": [
+1.65,
+1.59
+]
+},
+"1e+05": {
+"m_S = 1e+07": [
+1.537,
+1.519
+],
+"m_S = 1e+09": [
+1.561,
+1.533
+],
+"m_S = 1e+11": [
+1.581,
+1.543
+]
+},
+"1e+06": {
+"m_S = 1e+07": [
+1.467,
+1.464
+],
+"m_S = 1e+09": [
+1.494,
+1.484
+],
+"m_S = 1e+11": [
+1.518,
+1.499
+]
+},
+"1e+07": {
+"m_S = 1e+07": [
+1.403,
+1.413
+],
+"m_S = 1e+09": [
+1.433,
+1.438
+],
+"m_S = 1e+11": [
+1.46,
+1.457
+]
+},
+"1e+08": {
+"m_S = 1e+09": [
+1.377,
+1.395
+],
+"m_S = 1e+11": [
+1.405,
+1.418
+]
+},
+"1e+09": {
+"m_S = 1e+09": [
+1.324,
+1.354
+],
+"m_S = 1e+11": [
+1.355,
+1.381
+]
+}
+},
+"extra pairs of M43": {
+"m_S = 1e10, mu = 1e+03": {
+"factor 3 in every term": [
+1.582,
+1.624,
+1.671,
+1.72,
+1.77
+],
+"factor 10": [
+1.495,
+1.582,
+1.671,
+1.775,
+1.851
+]
+},
+"m_S = 1e10, mu = 1e+10": {
+"factor 3 in every term": [
+1.549,
+1.581,
+1.616,
+1.651,
+1.685
+],
+"factor 10": [
+1.485,
+1.551,
+1.616,
+1.691,
+1.745
+]
+}
+},
+"M42 as built": {
+"1e+13": {
+"k_Y asked": 1.533,
+"log10 of the neutral product that would repair it": 4.0
+},
+"1e+14": {
+"k_Y asked": 1.516,
+"log10 of the neutral product that would repair it": 2.5
+}
+}
+}

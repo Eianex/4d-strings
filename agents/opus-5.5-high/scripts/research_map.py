@@ -147,7 +147,7 @@ VERDICT = {
            "simetría, con el número de neutrinos correcto, deja tres pares sin masa hasta ocho campos. Las fuerzas fallan por unas 9 unidades. ",
            "R7098; R6976; R6979; R7190-R7196"),
     "40": ("A", "Apartado: con la trialidad bariónica, el equilibrio más simple es imposible y en los vacíos hallados quedan ocho pares sin masa.",
-           "Se miró un solo tipo de simetría, así que no es una prueba. Al andar por los vacíos se pierde el top. ", "R7098; R7205"),
+           "Se miró un solo tipo de simetría, así que no es una prueba. Al andar por los vacíos se pierde el top. Con la regla completa conserva uno de sus tres acoplos directos. ", "R7098; R7205; R10060"),
     "47": ("R", "En reserva: ningún conjunto da masa a todo lo que sobra y retrasa la del Higgs, contando términos de hasta ocho campos.",
            "Lo dice un cálculo exacto, con un solo programa: el segundo par Q no gana masa hasta orden 9. Al buscar el mínimo de la "
            "energía, 10 de 10 sorteos acababan con muchos pares extra ligeros. ", "R7103; R7104; R7340; R7341"),
@@ -185,10 +185,10 @@ def contents():
                "entre 0,75 y 1,5. Exigir que sea directo es una suposición nuestra: desde el 25 de diciembre quedan en reserva, no apartados."),
         "cp": ("O", "Fuerzas y top, sin protector del protón", "Pasan las fuerzas y el top; no se conoce una simetría exacta que salve al protón.",
                "Es la misma situación que el contenido 28. El protón dependería de que ciertos términos sean pequeños. Nadie ha buscado su vacío."),
-        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; hoy solo sigue vivo el 27.",
+        "c3": ("O", "Pasan los tres filtros", "Fuerzas, top y protón pasan por separado. Cinco de estos siete también los pasaban a la vez; hoy ninguno es candidato.",
                "Con los contenidos 27 y 51, que tienen ficha propia, son siete los que pasan todo junto. Los otros dos, 26 y 31, fallan "
                "al pedir el top y una simetría exacta del protón al mismo tiempo: el 26 vuelve a estar abierto y el 31 queda en reserva. El 65 "
-               "ha caído después, el 37 y el 40 están apartados y el 47 queda en reserva."),
+               "ha caído después, el 37 y el 40 están apartados y el 27 y el 47 quedan en reserva."),
     }  # fmt: skip
     out, count = [], Counter()
     for key, c in rows.items():
@@ -378,8 +378,9 @@ WIDE = {
                      "La masa del Higgs aparece con siete campos encendidos, más tarde que en ningún otro contenido medido hasta ahí. Los números de tres y cuatro campos son los verdaderos; el resto, sorteados. No se han calculado protón ni neutrinos. La cuenta de las fuerzas es sencilla: supone que cada partícula de más pesa entre la centésima parte y una vez la escala de la cuerda, y no incluye las correcciones de la cuerda. No es una prueba en contra. ", ["controlled-sets.md", "R8190", "m12-higher.md", "R8130-R8139", "sign-fix.md", "R8106-R8109", "local-parity-ceiling.md", "R7870"]),
     "1DA63C5D8ADB": ("R", "En reserva: no puede conservar una paridad de materia exacta con las cargas en equilibrio (32 de 32 casos, con certificado). Sin exigirla exacta no se ha mirado.",
                      "Su equilibrio de cargas existe si se encienden varias componentes del mismo campo oculto, pero rompe la paridad. ", ["local-parity-ceiling.md", "R7867", "chosen-review.md", "R7600", "local-wide-check-all.md", "R7172"]),
-    "551D40AD725A": ("K", "Candidato: con 35 campos encendidos hay equilibrio en todos los sorteos, un Higgs ligero sin ajustar y ninguna partícula de más; no da las fuerzas ni los neutrinos. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos.",
-                     "Se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y "
+    "551D40AD725A": ("R", "En reserva: tiene buenos equilibrios, pero en los 80 conjuntos completos mirados su propia simetría impide dos neutrinos con masa, mezcla de quarks y tres familias a la vez.",
+                     "Fue candidato hasta el 29 de diciembre. Lo decide una cuenta de cargas, no un punto, así que mover el equilibrio no lo arregla; quedan conjuntos sin recorrer. Fuerzas y protón juntos fallan en 8 casos de 8. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos. "
+                     "Al principio se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y "
                      "siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis "
                      "clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él "
                      "la masa del Higgs, pero esa misma simetría anula la constante. "
@@ -388,8 +389,8 @@ WIDE = {
                      "Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). "
                      "Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. "
                      "No está demostrado si sus planos internos pueden crecer, como los de T3. La dirección pendiente no es el tamaño de un plano corriente y no lleva a ocho ni a diez dimensiones; contra seis solo hay un argumento físico. "
-                     "Sube a candidato el 27 de diciembre con el mismo criterio que M12: equilibrio resuelto y materia sin nada de más en el mismo punto. Desde ese mismo día lo sostiene un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar. ",
-                     ["m1-exact.md", "R8170-R8179", "origin-7.md", "R8503-R8505", "origin-6.md", "R8489", "m4-exact.md", "R8146", "m1-m4-lists.md", "R8093-R8097", "k-masses.md", "R8153; R8154; R8157", "sym-coefficients.md", "R8085; R8087", "goldstone-review.md", "R8063-R8065", "generic-count.md", "R8031", "551d-joint.md", "R7930-R7937", "551d-real.md", "R7680-R7689", "local-551d-levers.md", "R7820-R7837", "551d-rsym.md", "R7900-R7906", "551d-origin.md", "R7690-R7695", "551d-structure.md", "R7670-R7678", "551d-climb.md", "R7650-R7659", "local-551d-unify.md", "R7766-R7775; R7790-R7798", "local-551d-thresholds.md", "R7746-R7753", "551d-chosen.md", "R7610-R7619", "local-551d-second.md", "R7710-R7719; R7740-R7745", "chosen-review.md", "R7601; R7604", "551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
+                     "Subió a candidato el 27 de diciembre por un equilibrio resuelto y materia sin nada de más en el mismo punto: un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar. ",
+                     ["m1-joint.md", "R10160-R10168", "m1-exact.md", "R8170-R8179", "origin-7.md", "R8503-R8505", "origin-6.md", "R8489", "m4-exact.md", "R8146", "m1-m4-lists.md", "R8093-R8097", "k-masses.md", "R8153; R8154; R8157", "sym-coefficients.md", "R8085; R8087", "goldstone-review.md", "R8063-R8065", "generic-count.md", "R8031", "551d-joint.md", "R7930-R7937", "551d-real.md", "R7680-R7689", "local-551d-levers.md", "R7820-R7837", "551d-rsym.md", "R7900-R7906", "551d-origin.md", "R7690-R7695", "551d-structure.md", "R7670-R7678", "551d-climb.md", "R7650-R7659", "local-551d-unify.md", "R7766-R7775; R7790-R7798", "local-551d-thresholds.md", "R7746-R7753", "551d-chosen.md", "R7610-R7619", "local-551d-second.md", "R7710-R7719; R7740-R7745", "chosen-review.md", "R7601; R7604", "551d-su3.md", "R7520-R7527", "hidden-condense.md", "R7263; R7266", "local-light-pairs.md", "R7425; R7426", "local-tuned-higgs.md", "R7326",
                       "local-wide-tests.md", "R6892; R6895-R6897"]),
     "2AD64AE1B09D": ("R", "En reserva: puede proteger al Higgs y dar masa a todos los pares, pero no a las tres familias: como mucho a dos quarks up, dos down y un leptón.",
                      "Corrección del 27 de diciembre: decíamos que con el Higgs protegido no cabía el equilibrio; era un signo. Un conjunto de 32 campos no tiene ninguna ecuación imposible hasta seis campos. No está resuelto. La simetría que cuida de su protón es de un tipo que se rompe al romperse la supersimetría. ", ["old-checks.md", "R8182", "local-wide-proton.md", "R6974; R6977"]),
@@ -405,7 +406,7 @@ WIDE = {
                      "Dos de sus cinco parejas de quarks d pueden romper el protón. Con masas libres las fuerzas encajan aunque esas dos pesen una centésima de la escala de la "
                      "cuerda, pero no se conoce ningún equilibrio. La búsqueda con campos apagados se paró sin decidir: si aparece uno, vuelve. ",
                      ["m16.md", "R8642", "m15-physics.md", "R8621; R8627", "local-wide-tests.md"]),
-    "3D9BBDB6B447": ("O", "Abierto, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades. En tamaños, fuerzas y equilibrio caben juntos.",
+    "3D9BBDB6B447": ("R", "En reserva, como laboratorio: tres familias, un Higgs protegido y un punto que cumple todas las ecuaciones con la serie bajo control, pero con 166 de los productos que mandan sorteados y las fuerzas mal por unas 4 unidades. En tamaños, fuerzas y equilibrio caben juntos.",
                      "Con el Higgs protegido, una pareja de quarks dobles de más queda ligera y se desintegra enseguida: por ahí no cae. Cinco de sus seis parejas pesadas de quarks d "
                      "sirven de puente para romper el protón, pero solo dos llegan casi sin freno a la materia ligera, y con un acoplo grande. Corrección del 28 de diciembre: "
                      "deja de ser candidato. Los puntos anteriores eran equilibrios de una energía cortada y con números sorteados. Con los calculados después, cinco de ellos no cumplen las ecuaciones; y cortando a nueve campos o menos no puede haber ninguno fiable. "
@@ -981,7 +982,7 @@ def main():
         n | {"state": STATES[n["state"]], "certainty": CERTAINTY[n["certainty"]]} for n in nodes
     ]
     text = {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "counts": counts,
         "nodes": full,
         "links": [dict(zip(("a", "b", "label"), x, strict=True)) for x in links],

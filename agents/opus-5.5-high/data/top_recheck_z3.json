@@ -1,0 +1,750 @@
+{
+ "27": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.14814814814814814
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 68
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, none": 2,
+   "B+L-2Y, net odd N 12, Cartan D = 0": 1,
+   "baryon triality, net odd N -9, D = 0, proof": 2,
+   "baryon triality, net odd N -9, none": 2,
+   "baryon triality, net odd N 0, D = 0, proof": 3,
+   "baryon triality, net odd N 0, none": 4,
+   "baryon triality, net odd N 9, D = 0, proof": 1
+  },
+  "seconds": 13
+ },
+ "551D40AD725A": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.16666666666666666
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "0D0A9B9832EE": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3888888888888889
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 9
+ },
+ "40658D881442": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4444444444444444
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 49
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 3,
+   "B+L-2Y, net odd N 12, Cartan D = 0": 2,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 4,
+   "baryon triality, net odd N 0, Cartan D = 0": 4,
+   "baryon triality, net odd N 0, none": 8,
+   "baryon triality, net odd N 9, Cartan D = 0": 6
+  },
+  "seconds": 5
+ },
+ "C14C91A0588D": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.5370370370370371
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 3, Cartan D = 0": 97,
+   "B+L-2Y, net odd N 3, D = 0, proof": 12,
+   "B+L-2Y, net odd N 3, none": 134,
+   "baryon triality, net odd N 0, Cartan D = 0": 173,
+   "baryon triality, net odd N 0, none": 70
+  },
+  "seconds": 37
+ },
+ "B8CDD4279DA2": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.7142857142857143
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 3, D = 0, proof": 32,
+   "B+L-2Y, net odd N 3, none": 8,
+   "baryon triality, net odd N 9, D = 0, proof": 16
+  },
+  "seconds": 9
+ },
+ "36ABA3070535": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.28703703703703703
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "baryon triality, net odd N 0, Cartan D = 0": 45,
+   "baryon triality, net odd N 0, D = 0, proof": 18,
+   "baryon triality, net odd N 0, none": 18
+  },
+  "seconds": 8
+ },
+ "9096D4D703C8": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.7222222222222222
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 4,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 2,
+   "baryon triality, net odd N -9, Cartan D = 0": 1,
+   "baryon triality, net odd N -9, D = 0, proof": 6,
+   "baryon triality, net odd N 0, Cartan D = 0": 2,
+   "baryon triality, net odd N 0, D = 0, proof": 4,
+   "baryon triality, net odd N 0, none": 2,
+   "baryon triality, net odd N 18, D = 0, proof": 2,
+   "baryon triality, net odd N 9, none": 1
+  },
+  "seconds": 6
+ },
+ "EE9FA312E5A0": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.25925925925925924
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 52
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 3, Cartan D = 0": 6
+  },
+  "seconds": 3
+ },
+ "C4FEBEC13A70": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.6666666666666666
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 18,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 18,
+   "B+L-2Y, net odd N 3, D = 0, proof": 18
+  },
+  "seconds": 6
+ },
+ "37": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.8928571428571429
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 71
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 7,
+   "B+L-2Y, net odd N -6, D = 0, proof": 1,
+   "B+L-2Y, net odd N -6, none": 2,
+   "B+L-2Y, net odd N 12, D = 0, proof": 1,
+   "B+L-2Y, net odd N 12, none": 1,
+   "B+L-2Y, net odd N 21, D = 0, proof": 1,
+   "B+L-2Y, net odd N 3, D = 0, proof": 2,
+   "baryon triality, net odd N -9, none": 1,
+   "baryon triality, net odd N 9, D = 0, proof": 2
+  },
+  "seconds": 9
+ },
+ "40": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.7222222222222222
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 70
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, D = 0, proof": 6,
+   "baryon triality, net odd N 9, D = 0, proof": 6
+  },
+  "seconds": 3
+ },
+ "47": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.14814814814814814
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 75
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "baryon triality, net odd N 0, D = 0, proof": 24
+  },
+  "seconds": 10
+ },
+ "51": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.25925925925925924
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 73
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 12, none": 2,
+   "B+L-2Y, net odd N 3, D = 0, proof": 2,
+   "baryon triality, net odd N 9, D = 0, proof": 1
+  },
+  "seconds": 3
+ },
+ "55": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3888888888888889
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 76
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "baryon triality, net odd N -9, Cartan D = 0": 3,
+   "baryon triality, net odd N 0, Cartan D = 0": 12
+  },
+  "seconds": 5
+ },
+ "65": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   1.4444444444444444
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 91
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "baryon triality, net odd N 9, D = 0, proof": 12
+  },
+  "seconds": 5
+ },
+ "7F5B675CA9CA": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3425925925925926
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 50
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 2,
+   "B+L-2Y, net odd N 12, D = 0, proof": 2,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 4,
+   "B+L-2Y, net odd N 3, D = 0, proof": 1
+  },
+  "seconds": 2
+ },
+ "FC476E787E1E": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.25
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 50
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -15, Cartan D = 0": 9,
+   "B+L-2Y, net odd N -6, D = 0, proof": 45,
+   "B+L-2Y, net odd N 12, D = 0, proof": 9,
+   "B+L-2Y, net odd N 12, none": 3,
+   "B+L-2Y, net odd N 3, D = 0, proof": 18
+  },
+  "seconds": 5
+ },
+ "1D979620E344": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.5555555555555556
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 52
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 12, D = 0, proof": 2,
+   "B+L-2Y, net odd N 21, none": 1
+  },
+  "seconds": 2
+ },
+ "847A0ABC2637": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.16666666666666666
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 47
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, Cartan D = 0": 4,
+   "B+L-2Y, net odd N 12, Cartan D = 0": 2,
+   "B+L-2Y, net odd N 12, none": 1,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 2,
+   "baryon triality, net odd N 0, Cartan D = 0": 2,
+   "baryon triality, net odd N 0, D = 0, proof": 3,
+   "baryon triality, net odd N 18, D = 0, proof": 2,
+   "baryon triality, net odd N 9, Cartan D = 0": 7,
+   "baryon triality, net odd N 9, D = 0, proof": 4
+  },
+  "seconds": 5
+ },
+ "28": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.8611111111111112
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 64,
+   "2": 2
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 4
+ },
+ "66": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   1.5833333333333333
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 68,
+   "2": 9
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 4
+ },
+ "B565D9970A05": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4027777777777778
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 47
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "1DA63C5D8ADB": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.2962962962962963
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 6
+ },
+ "CAE4CEBD2AE1": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.2777777777777778
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 49
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 12, Cartan D = 0": 7,
+   "B+L-2Y, net odd N 12, D = 0, proof": 3,
+   "B+L-2Y, net odd N 12, none": 12,
+   "B+L-2Y, net odd N 21, Cartan D = 0": 1,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 3,
+   "B+L-2Y, net odd N 3, none": 1,
+   "baryon triality, net odd N 0, Cartan D = 0": 13,
+   "baryon triality, net odd N 0, none": 14
+  },
+  "seconds": 6
+ },
+ "BA989B046878": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4722222222222222
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 49
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "E62FC0CF2572": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4642857142857143
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 43
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N 3, D = 0, proof": 36
+  },
+  "seconds": 3
+ },
+ "E16B8B00F3E2": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3611111111111111
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 49,
+   "2": 1
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "0EF54B38C4FD": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.5555555555555556
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 46
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 4
+ },
+ "A2875013B181": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.48148148148148145
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 6
+ },
+ "ADE85C047396": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   1.1111111111111112
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 50
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -15, Cartan D = 0": 1,
+   "B+L-2Y, net odd N -6, Cartan D = 0": 2
+  },
+  "seconds": 5
+ },
+ "5FFD60EB0115": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4270833333333333
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 61
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -15, Cartan D = 0": 6,
+   "B+L-2Y, net odd N -6, Cartan D = 0": 12,
+   "B+L-2Y, net odd N -6, none": 1,
+   "B+L-2Y, net odd N 12, Cartan D = 0": 28,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 22,
+   "B+L-2Y, net odd N 3, none": 4,
+   "B+L-2Y, net odd N 30, Cartan D = 0": 8,
+   "baryon triality, net odd N -18, Cartan D = 0": 6,
+   "baryon triality, net odd N -9, Cartan D = 0": 12,
+   "baryon triality, net odd N -9, none": 1,
+   "baryon triality, net odd N 0, Cartan D = 0": 26,
+   "baryon triality, net odd N 27, Cartan D = 0": 8,
+   "baryon triality, net odd N 9, Cartan D = 0": 24,
+   "baryon triality, net odd N 9, none": 4
+  },
+  "seconds": 19
+ },
+ "681DC3917E31": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3888888888888889
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 52
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 4
+ },
+ "3D9BBDB6B447": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.2777777777777778
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 50
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 4
+ },
+ "B5D572C08D8E": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.8888888888888888
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 51
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 7
+ },
+ "1AC4FB002B50": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3333333333333333
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 57
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "774B35277CC6": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.8333333333333334
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -15, D = 0, proof": 8,
+   "B+L-2Y, net odd N -24, D = 0, proof": 4,
+   "B+L-2Y, net odd N -6, Cartan D = 0": 3,
+   "B+L-2Y, net odd N -6, D = 0, proof": 1,
+   "B+L-2Y, net odd N -6, none": 1,
+   "B+L-2Y, net odd N 12, Cartan D = 0": 3,
+   "B+L-2Y, net odd N 12, D = 0, proof": 4,
+   "B+L-2Y, net odd N 3, Cartan D = 0": 5,
+   "B+L-2Y, net odd N 3, D = 0, proof": 8,
+   "B+L-2Y, net odd N 3, none": 2,
+   "baryon triality, net odd N 0, D = 0, proof": 16,
+   "baryon triality, net odd N 9, D = 0, proof": 8
+  },
+  "seconds": 5
+ },
+ "5": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.2222222222222222
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 55
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "2": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.3888888888888889
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 53
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "16": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.4444444444444444
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 61,
+   "2": 2
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "B+L-2Y, net odd N -6, D = 0, proof": 1,
+   "B+L-2Y, net odd N 3, D = 0, proof": 1
+  },
+  "seconds": 3
+ },
+ "18": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.5555555555555556
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 50,
+   "2": 6
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {
+   "baryon triality, net odd N 0, D = 0, proof": 2
+  },
+  "seconds": 3
+ },
+ "10": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.7222222222222222
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 49,
+   "2": 6
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 3
+ },
+ "56": {
+  "identity: largest |colour - weak|, |weak - Y|, largest side (units of the largest charge)": [
+   0.0,
+   0.0,
+   0.8055555555555556
+  ],
+  "copies of charged fields with equal charges: {size: groups}": {
+   "1": 79
+  },
+  "fractional": 0,
+  "exotic charged fields": {},
+  "Z3 with every charged pair allowed to weigh": {},
+  "seconds": 6
+ }
+}

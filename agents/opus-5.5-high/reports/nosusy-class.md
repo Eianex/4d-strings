@@ -1,5 +1,7 @@
 # NOSUSY-CLASS: masas para todos los quarks y estabilidad no se excluyen, pero caben juntas en una sola cuerda, y esa rompe el color
 
+> **Nota (integración 48, 29 de diciembre de 2026).** **Corregido (R9886):** la paridad de las mitades es exacta en teoría de perturbaciones. Los instantones la respetan solo si el número de modos cero en una mitad es par, y es impar en 1800 de las 5509 cuerdas. Ninguna decisión cambia. Las masas a un lazo de (9,13,105,1,22), y que su vacío rompe el color, están confirmadas con un segundo código (R9880, R9885).
+
 > **Nota (integración 47, 28 de diciembre de 2026).** Registrado como R9820 a R9833. Repetidas las 9 pruebas dirigidas y los recuentos de las tablas sobre los datos guardados (664, 495; 24, 10, 2 y 1): coinciden. **Precisado al integrar (R9823):** «la mitad con los quarks lleva también leptones» pide un número impar de familias de quarks y un número par de dobletes **más tripletes** extra. **Bajado** R9828 a *heuristic*. En C el freno de las raíces importa mucho: contando solo cargas el mayor campo valdría 1,5 M_s, y con todo vale 0,62. Ese aviso afecta a los tamaños de R9588, que solo cuentan cargas. **No repetido:** el barrido (38 min) ni los vacíos. «Ninguna cuerda pasa todo» vale para dos retículos de los 31 de la clase.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs propuestos R9820 a R9833. Continúa [nosusy-nine.md](nosusy-nine.md). Un autor, sin revisar.

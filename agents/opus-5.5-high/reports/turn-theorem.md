@@ -1,5 +1,9 @@
 # «Estabilidad y masas obligan a tres copias»: refutado, salvo dentro de una clase pequeña que elegimos nosotros
 
+> **Nota (integración 49, 29 de diciembre de 2026).** La lista corregida del giro (1/6,1/6,1/3) ya está: 296 332 ternas y dos torsiones (R9845), con M27 dentro (R9846). La de (1/4,1/4,1/2) no se ha rehecho. **(105,121,183) cae a un lazo** (pendiente −80,2, R9844) y su paridad deja sin masa a todos los quarks (R9841): vale solo como contraejemplo a nivel árbol.
+
+> **Nota (integración 48, 29 de diciembre de 2026).** **Corregido:** las listas con h aparte, la del giro (1/6,1/6,1/3) (R9665) y la de (1/4,1/4,1/2) (R9669), **no son completas**. El programa pide V·U entero sobre los representantes más cortos, y al sumar a u un vector del retículo V·U cambia en fracciones sin cambiar la cuerda. Lo avisó `nosusy-sixth`, con una prueba (91 de 200); el argumento se ha releído al integrar. El contraejemplo (105,121,183) no depende de ello.
+
 > **Nota (integración 47, 28 de diciembre de 2026).** Registrado como R9660 a R9672. Repetidas las 8 pruebas dirigidas: pasan, y rehacen la cuerda del contraejemplo con sus tres familias. Releídos los tres pasos del teorema |G| ≤ 8/(D − 2): correctos. **Aviso retirado para las 3343:** ese recuento (R9205) no usa el buscador de hipercargas que falla, sino una enumeración sobre el retículo dual, repetida con otro programa. El aviso sí toca a R9591. **Las 14 950 cuerdas** son 11 más que las 14 939 de R9486: aquel programa quita las supersimétricas, con h igual al signo de los fermiones, y este no. **No repetido:** las listas completas (hasta 40 min cada una). El contraejemplo es de nivel árbol: no se sabe si cae a un lazo.
 
 `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9660 a R9672, solo propuestas. Continúa [nosusy-quarter.md](nosusy-quarter.md), [nosusy-half.md](nosusy-half.md) y [origin-22.md](origin-22.md). Un autor, sin revisar. Nivel árbol, dilatón suelto.

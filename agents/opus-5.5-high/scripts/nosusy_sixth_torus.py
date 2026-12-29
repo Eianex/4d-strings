@@ -104,8 +104,9 @@ class ZTable:
 
     def __call__(self, chi):
         """chi: (.., 2) with entries in [0, 1); returns J, B of shape (.., 2, 2)."""
-        x, ix = np.unique(np.round(chi.reshape(-1, 2), 7), axis=0, return_inverse=True)
-        J, B = self.many(x)
+        c = chi.reshape(-1, 2)
+        _, i0, ix = np.unique(np.round(c, 7), axis=0, return_index=True, return_inverse=True)
+        J, B = self.many(c[i0])                                                # full precision: the rounded value (used before nosusy-flipped) leaves an error that grows like e^(2 pi y)
         return J[ix.ravel()].reshape(*chi.shape[:-1], 2, 2), B[ix.ravel()].reshape(*chi.shape[:-1], 2, 2)
 
     def many(self, x):

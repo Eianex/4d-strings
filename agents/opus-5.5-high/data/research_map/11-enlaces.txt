@@ -361,3 +361,38 @@
 ~g3leptones|fuerzaprot|otra relación entre masas y protón
 ~d4grupo|d6fija|la misma cuenta deja dos giros en seis dimensiones
 ~d4sextos|g3freno|estable al árbol con otro giro, sin Higgs
+~a5c5|fuerzaprot|proteger al protón cuesta la unión de las fuerzas
+~a5peso|fuerzaprot|aquí el peso no basta
+~a5copias|a517|donde se buscó un punto fijo
+~a5siete|m25|la misma clase, sin la atadura que tumba a M25
+~a5libres|mezcla17|la misma pregunta en una sola cuerda
+~g3dos|g3nueve|otro final para las estables
+~d8e8so16|d4fija|la que casi escapa
+~m27|d4sextos|el mismo giro: esta sí tiene Higgs
+~m27|fijoluz|el problema de siempre: un Higgs de tamaño cuerda
+~sexto|d4obliga|otro giro, también con tres familias
+~a5c5q|a5c5|la misma cuerda con otra fuerza oculta
+~a5c5q|a517|el mismo tipo de ajuste
+~a5once|m25|la misma atadura
+~m28|m26|lo que queda con el filtro bueno
+~momento|t3|estas sí pasaron la regla completa
+~ciclo3|e64|otro uso de los bloques E₆
+~espejo|fuerzaprot|un modo de aflojar el choque
+~a2top|momento|la misma regla, en otra familia
+~a2top|x40658D|conserva sus tres
+~a2top|x551D40|conserva el suyo
+~a2top|x0D0A9B|conserva el suyo
+~a2top|c18|la única sin top
+~preciop|m25|aquí sí se paga
+~preciop|a5c5q|aquí también
+~preciop|c27|el contraejemplo
+~m14z3|preciop|otro precio: dos fuerzas de más
+~m29|m28|la hermana con un solo campo adjunto
+~m29|fuerzaprot|falla por el protón, no por las fuerzas
+~m27|sexsu5|la otra vía de la lista, ya mirada
+~m1clases|x551n35|aquí falla
+~m1clases|x40658D|la prueba que le toca ahora
+~m1clases|relsu5|otra simetría que prohíbe de más
+~relsu5|c56|por esto falla su protón
+~relsu5|m28|la misma cuenta, con SO(10)
+~planotaq|m27|sus dos parejas, una sube y otra cae

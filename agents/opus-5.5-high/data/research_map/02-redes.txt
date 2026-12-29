@@ -1,5 +1,5 @@
-@hetero|raiz|family|V|M|Cuerda heterótica con giros distintos a cada lado||7–24 dic|notes/heterotic-six-a.md; PROGRESS.md
-Aquí está el modelo que sigue vivo, el 27, y casi todos los abiertos.
+@hetero|raiz|family|O|M|Cuerda heterótica con giros distintos a cada lado||7–24 dic|notes/heterotic-six-a.md; PROGRESS.md
+Aquí están los dos candidatos, M14 y M2, y casi todos los abiertos.
 En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto.
 
 @niemeier|hetero|family|R|M|Las 24 redes de Niemeier, a nivel 1|382 fondos, 4411 modelos|7–18 dic|notes/rigid-lattice-census.md; R073; R069
@@ -114,7 +114,7 @@ La hipercarga se puede leer de más de una manera. Si respeta una fuerza oculta,
 Conserva las tres copias, pero o no hay color o las familias salen incompletas.
 Se comporta como la de Leech y además tiene fuerzas. En el barrido completo con tres puntos fijos no hay color visible que las familias sientan. Con otra elección cada familia es un doblete de quarks más tripletes, sin los antiquarks.
 
-@e64|hetero|family|V|M|Red E₆⁴|27 combinaciones de giros|9–24 dic|notes/niemeier-e6-z6ii.md; notes/e6-transposition-331.md
+@e64|hetero|family|O|M|Red E₆⁴|27 combinaciones de giros|9–24 dic|notes/niemeier-e6-z6ii.md; notes/e6-transposition-331.md
 De ella salen, girando o intercambiando bloques, los modelos más avanzados del proyecto.
 Son cuatro copias de E6, un grupo que contiene tres SU(3), pegadas con el tetracódigo (un código de cuatro cifras). Aquí están los modelos de nivel 1; los que intercambian dos bloques tienen su propia rama.
 

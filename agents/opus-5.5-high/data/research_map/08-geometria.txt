@@ -1,5 +1,5 @@
 @geo|raiz|family|A|M|Espacios curvos y mundos de seis dimensiones||8–18 dic|notes/front-b-5.md; notes/front-b-6.md; notes/core-15.md
-Se exploraron para entender de dónde sale el 24 y si la geometría da tres familias; no las da.
+Se exploraron para entender de dónde sale el 24 y si la geometría da tres familias; no las da. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.
 Aquí las direcciones internas forman un espacio con curvatura, o se sustituyen por una teoría exacta sin geometría. La superficie K3, de cuatro direcciones, tiene un número característico de 24, el mismo 24 de las vibraciones de la cuerda.
 
 @cyz|geo|construction|X|M|Calabi–Yau hecho con K3 y un toro, dividido por el giro de orden 6|24 familias; número característico 48|17 dic|notes/front-b-5.md; notes/front-b-6.md; R1236; R1240-R1246
@@ -35,11 +35,11 @@ Otra forma de orden 6 que también vale; no tiene un dual sencillo con espacio K
 Sirvió como contraejemplo: cumple las condiciones propuestas para seleccionar 6A y no es 6A. Tampoco tiene materia quiral.
 
 @seisd|geo|class|S|C|Dos mundos de seis dimensiones consistentes|dos modelos; H − V + 29 T = 273 en ambos|16 dic|notes/core-15.md; R182
-La alternativa de seis dimensiones pasa todas las pruebas de coherencia, así que no se puede descartar por anomalías.
+La alternativa de seis dimensiones pasa todas las pruebas de coherencia, así que no se puede descartar por anomalías. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.
 La fórmula es la condición de anomalías en seis dimensiones. Los dos modelos la cumplen exactamente. Por eso «D = 4 sale solo» necesita una hipótesis más.
 
 @r172|geo|model|X|B|Modelo E₇ × SU(2) × SU(9) en seis dimensiones|216 fuerzas y 460 pares|16 dic|notes/core-15.md; R172; R272
-Correcto, pero resultó ser un modelo ya publicado por otros con otro nombre.
+Correcto, pero resultó ser un modelo ya publicado por otros con otro nombre. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.
 Se había construido desde la forma 6A y parecía nuevo. La búsqueda bibliográfica lo identificó con un orbifold conocido de E8 × E8. Es un control útil del método, no una vía propia.
 
 @gepner|geo|construction|A|M|Modelos de Gepner: espacio interno sin geometría|productos permitidos: 3683 en D = 2, 168 en D = 4, 17 en D = 6 y 3 en D = 8|15–16 dic|notes/core-9.md; R084; R123; R190

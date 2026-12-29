@@ -5262,3 +5262,261 @@ def test_r9660_r9833_stored_data_of_integration_47():
     for name in (*reports, "turn-theorem"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 47" in text
+
+
+def test_r9760_r9899_stored_data_of_integration_48():
+    """Integration 48: residual symmetry, D = 0 against the forces, second code, D = 8 parked."""
+    from pathlib import Path
+
+    # R9764 to R9766
+    isolated = _stored("relations14_isolated")
+    assert (isolated["count"]["nodes"], isolated["left"]) == (329162, [])
+    assert len(isolated["not decisive"]) == 9
+    mixing = _stored("relations14_mixing")
+    assert len(mixing["matrices"]) == 34
+    assert round(min(x for x in mixing["elements"] if x > 1e-6), 2) == 0.11
+    # R9890, R9892 to R9896
+    sixteen = _stored("relations16")
+    rows = [x for x in sixteen["whole or confinable (relations16_forced.py)"] if x["all"]]
+    assert (len(rows), sum(not x["D = 0"] for x in rows)) == (222, 92)
+    assert len(sixteen["strings without anomalous U(1)"]) == 276 - 264
+    free, forced = "forces, free masses", "forces, forced pairs"
+    window = [x for x in sixteen["window (relations16_window.py)"] if x[free]["least error"] < 0.3]
+    lost = {
+        (x["case"], x["kind"], x["kY"]): round(x[forced]["least error"])
+        for x in window
+        if x[forced]["least error"] > 0.3 and x["all"]
+    }
+    assert lost == {
+        ("A5^4D4 b", 17, 2.6667): 6,
+        ("A5^4D4 c", 49, 2.6667): 6,
+        ("A7^2D5^2 a", 58, 2.6667): 6,
+        ("A7^2D5^2 b", 55, 2.6667): 6,
+        ("A7^2D5^2 c", 5, 4.6667): 56,
+    }
+    light = [
+        x["lightest d pair at most (GeV, at 1/a)"][0]
+        for x in window
+        if x[forced]["least error"] < 0.3
+    ]
+    assert 300 < min(light) < 400 and 8e12 < max(light) < 9e12
+    # R9882, R9883, R9886
+    verdict = _stored("review_nosusy_verdict")
+    kinds = [x["kind"] for x in verdict]
+    names = ("colour broken", "electromagnetism broken", "colour and electromagnetism left")
+    assert [kinds.count(k) for k in (*names, "SM intact", "nothing on")] == [109, 73, 2, 7, 2]
+    sizes = [x["largest full"] for x in verdict if x["kind"] != "nothing on"]
+    assert (round(min(sizes), 3), round(max(sizes), 2)) == (0.046, 2.31)
+    slopes = _stored("review_nosusy_slopes")
+    assert (len(slopes), sum(x["weights"] for x in slopes)) == (195, 17290)
+    odd = [x[-1] for x in _stored("nosusy_class_anomaly")["anomaly"] if x[3] == "1"]
+    assert odd == [1800]
+    # R9803, R9804, R9806: what was scanned in D = 8, not a complete list
+    eight = _stored("origin25")
+    kinds = ("quarter", "quarter2", "sixth", "sixth2")
+    scanned = {k: sum(x["shifts"] or 0 for x in eight[k]) for k in kinds}
+    assert scanned["quarter"] + scanned["quarter2"] == 752841
+    assert scanned["sixth"] + scanned["sixth2"] == 3305547
+    assert sum(x["shifts"] or 0 for x in eight["third"]) == 144995
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("relations14_test.py", "relations15_test.py", "relations16_test.py")
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "31 passed" in run.stdout, run.stdout[-2000:]
+    reports = ("relations-15", "relations-16", "asym-planes-2", "nosusy-half", "nosusy-class")
+    for name in (*reports, "turn-theorem", "origin-21"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 48" in text
+
+
+def test_r9840_r9978_stored_data_of_integration_49():
+    """Integration 49: M27 without supersymmetry, the level-3 cycle, quark fit of c 5."""
+    import math
+    from pathlib import Path
+
+    # R9843 to R9849
+    six = _stored("nosusy_sixth")
+    assert six["search"]["strings"] == 263258 and six["search"]["net three"] == 105
+    assert [six["census"][k]["alone: three families"] for k in ("e6four", "six220", "six111")] == [
+        39,
+        4,
+        86,
+    ]
+    assert six["census"]["even"]["chain: no odd scalar"] == 1
+    model = next(r for r in six["shifts"] if r["i"] == [14, 76, 94, 1])
+    assert model["weyl"] == 604 and model["anomaly"] < 3e-12
+    slopes = {d["set"]: d["slope"] for d in six["candidate"]["directions"]}
+    assert round(slopes["singlets"], 1) == 73.7 and round(slopes["all"], 1) == -105.3
+    assert round((-slopes["all"] / (96 * math.pi**2)) ** 0.5, 2) == 0.33
+    assert round(six["control 105"]["least slope"], 1) == -80.2
+    # R9910 to R9918
+    cycle = _stored("four_planes_cycle")
+    assert (cycle["level_matched"], cycle["stats"]["models"]) == (297, 891)
+    nets = {eval(k): n for k, n in cycle["nets"].items()}
+    assert all(k[1] % 3 == 0 for k in nets) and sum(nets.values()) == 891
+    assert nets[("families", 3)] + nets[("families", -3)] == 240
+    parity = _stored("four_planes_parity")["net_quark_doublets"]
+    assert sum(parity.values()) == 2 * 3820 and all(int(k) % 2 == 0 for k in parity)
+    # R9971: right-moving momentum in the 25 spectra
+    sweep = _stored("m26_sweep")
+    assert len(sweep) == 25 and all(x["exact"] < x["old"] for x in sweep)
+    assert [x["group"][0] for x in sweep if x["exact"] == 0] == ["E6_3"]
+    # R9932, R9934, R9936
+    forces = _stored("flavor_forces_forces")
+    tied = forces["confining groups (flavor_forces_confine.py)"]
+    lost = {(x["case"], x["kind"]) for x in tied if x["error 0.3"]["best"] is None}
+    assert lost == {("A5^4D4 c", 45), ("A7^2D5^2 a", 58), ("A7^2D5^2 b", 55)}
+    assert all(x["gain available minus needed, best 1/a"] < -10 for x in tied if "gain" in str(x))
+    assert float(_stored("flavor_forces_points")["quarks"]["sum of squares"]) < 1e-50
+    # R9970 and its control, and the point of R9973
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": "."}
+    for script, said in (
+        ("m26_labels.py", "32 survive"),
+        ("m26_control.py", "|a - b| = 1.4610"),
+        ("m26_s122.py", "F and D vanish in closed form"),
+    ):
+        run = subprocess.run(
+            [sys.executable, script], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("four-planes", "relations-16", "asym-planes-2", "turn-theorem", "m25-paper"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 49" in text
+
+
+def test_r9950_r10066_stored_data_of_integration_50():
+    """Integration 50: the tops of A2^3 under the whole rule, M25, M27 and M29."""
+    from pathlib import Path
+
+    # R10060, R10061, R10066
+    first, second = _stored("top_recheck_cubic")["first program"], _stored("top_recheck_second")
+    assert len(first) == 43
+    assert [k for k, v in first.items() if not v["Q u H_u"]["+ images"]] == ["18"]
+    m14 = "40658D881442"
+    tops = {k: first[k]["Q u H_u"]["+ images"] for k in ("27", m14, "551D40AD725A", "0D0A9B9832EE")}
+    assert list(tops.values()) == [2, 3, 1, 1]
+    assert sum(second[k]["cubics by charges, sectors, H"] for k in first) == 10730
+    assert sum(second[k]["cubics"] for k in first) == 9468
+    assert not any(second[k]["cubics in one list only"] for k in first)
+    vacua = _stored("top_recheck_vacua")
+    counts = {
+        k: [
+            vacua[k][f"number of equations, terms by degree, {f}"][0] for f in ("weak", "complete")
+        ]
+        for k in ("27", "M1", "M2", "M14")
+    }
+    assert counts == {"27": [37, 35], "M1": [55, 18], "M2": [26, 6], "M14": [13, 1]}
+    # R10062 to R10065
+    assert _stored("top_recheck_udd")["udd with two light d, largest entry (coefficient 1)"] > 0.05
+    pay = _stored("top_recheck_pay")
+    rows = [x for v in pay.values() for x in v]
+    hidden = [x for x in rows if x["missing"]["mu absent at every order"]]
+    assert (len(pay), len(rows), len(hidden)) == (21, 72, 25)
+    assert all(x["extra U(1) left"] and x["missing"]["e"] for x in hidden)
+    assert [x["extra U(1) left"] for x in pay[m14]] == [2, 2]
+    assert (pay[m14][1]["missing"]["d"], pay[m14][1]["missing"]["e"]) == (2, 1)
+    assert all(not x["extra U(1) left"] and len(x["missing"]) == 1 for x in pay["27"])
+    # R9952, R9955 to R9957
+    rel = _stored("relations17")
+    kept = {
+        (r["case"], r["kind"])
+        for r in rel["remnants"]
+        if any(p["and Yukawas"] for p in r["patterns"].values())
+    }
+    assert len(rel["join (index, case, kind, k_Y, confining, 1/alpha from, to)"]) == 51
+    assert kept == {("A5^4D4 b", 14), ("A5^4D4 c", 45)} and rel["c 5 (A1), index 556"]["good"] == 16
+    miss = {k: round(v["1e+03 GeV"][0], 2) for k, v in rel["chiral"]["forces"].items()}
+    assert list(miss.values()) == [6.92, 7.41, 0.54, 7.14, 3.91, 4.46]
+    # R10002, R10005, R10007 to R10009
+    m27 = _stored("m27_higgs")
+    by_charge = m27["energy"]["fermions by charge and |p.r1|"]
+    heavy = [by_charge[k]["1.0"] for k in ("colour 0.667", "colour 0.333", "- 1.000")]
+    assert m27["energy"]["roots of the right algebra"] == 24 and heavy == [6, 24, 4]
+    free = [x for x in m27["extra (free minimum, tachyon, su5)"] if "singular values" in x]
+    assert len(free) == 9 and all("rank one" in x for x in free)
+    assert all(row[1] < 0 for m in m27["masses"] if m["colour"] for row in m["curve"])
+    # R10044 to R10047
+    points = _stored("su5su2_points")
+    assert len(_stored("su5su2_supports")["supports"]) == 12 and len(points) == 6
+    assert all(0.15 < p["up"][0] < 0.8 and p["light doublet pairs"] == 1 for p in points)
+    assert all(p["log10 V with 60 digits, largest move of a vev"][0] < -89 for p in points)
+    product = "largest product with the first up quark and one common dc"
+    assert min(p[product] for p in points) > 4e-9
+    for name in ("top-recheck", "relations-17", "su5su2", "m27-higgs", "nosusy-sixth"):
+        text = (
+            Path(__file__).resolve().parents[1] / f"agents/opus-5.5-high/reports/{name}.md"
+        ).read_text(encoding="utf8")
+        assert "ntegración 50" in text
+
+
+def test_r10080_r10168_stored_data_of_integration_51():
+    """Integration 51: M1 by classes, SU(5) x SU(2) strings, the eight SU(5) strings."""
+    from itertools import product
+    from pathlib import Path
+
+    # R10164 to R10166, R10168: the classes of the vev sets of M1
+    m1 = _stored("m1_joint")
+    parts = [p["higgs"][0] | {"allowed": p["allowed"]} for p in m1["80 parts, classes"]]
+    seesaw = [h["seesaw rank"] >= 2 and not any(h["N without partner"]) for h in parts]
+    mixing = [h["classes of the three light Q"] < 3 for h in parts]
+    both = [h for h, a, b in zip(parts, seesaw, mixing, strict=True) if a and b]
+    assert [len(parts), sum(seesaw), sum(mixing), len(both)] == [80, 15, 21, 2]
+    assert all("QdL" in h["allowed"] for h in both)
+    late = m1["sets of R8031, classes"]
+    ranks = [sum(h["ranks (u, d, e)"]) + h["neutrino rank"] for h in parts]
+    assert max(ranks) == 8 and len(late) == 2
+    assert all(sum(p["higgs"][0]["ranks (u, d, e)"]) + 2 <= 8 for p in late)
+    # R10160 to R10163, R10165: forces and proton along its flat directions
+    flat = m1["35-vev set, flat directions"]
+    assert len(flat) == 8 and all(min(f["its singular values"]) > 0.025 for f in flat)
+    miss = {}
+    for r in m1["35-vev set, descents"] + m1["35-vev set, common octet and triplet factor free"]:
+        miss.setdefault(r["asked"], []).append(r["end"]["miss"])
+    asked = ("forces alone", "all, flavour factor", "all, largest coupling", "m_S free")
+    assert [sum(x <= 0.5 for x in miss[k]) for k in asked] == [1, 0, 0, 8]
+    assert [round(min(miss[k]), 1) for k in asked[1:3]] == [2.6, 4.5]
+    chosen = [miss["proton, flavour factor"], miss["proton, largest coupling"]]
+    assert [sum(x <= 0.5 for x in v) for v in chosen] == [2, 1]
+    ends = m1["35-vev set, reserved checks at the ends"]
+    assert len(ends) == 24
+    assert all(abs(e["V_us"] - 1) < 1e-6 and abs(e["V_cb"]) < 1e-6 for e in ends)
+    # R10082: the relation, for every charge of 10, 5bar, H_u, H_d modulo 6
+    for a, f, h, k, w in product(range(6), repeat=5):
+        if not ((2 * a + h - w) % 6 or (a + f + k - w) % 6 or (h + k - w) % 6):
+            assert (3 * a + f - w) % 6 == 0
+    # R10083 to R10087, R10089
+    sets = _stored("su5su2b_flats")
+    assert [len(v) for v in sets.values()] == [36, 72, 64]
+    assert [sum(r["rank"] == 4 for r in v) for v in sets.values()] == [12, 40, 32]
+    assert not any(r["octets"] for r in sets["219 (24,12)"])
+    stored = _stored("su5su2b_points")
+    points = [p for p in stored["points"] if p["doublets"][0] < 1e-9]
+    assert len(stored["points"]) == 7 and len(points) == 6
+    assert min(p["triplets"][0] for p in points) > 2e-4
+    heavy = [p["24"][k] for p in points for k in ("octet", "triplet")]
+    assert 0.03 < min(heavy) and max(heavy) < 0.27
+    charm = [r["up"][1] / r["up"][0] for r in stored["reserved"]]
+    assert 0.3 < min(charm) and max(charm) < 0.83
+    # R10103, R10105, R10108, R10109
+    flipped = _stored("nosusy_flipped")
+    slopes = {k: v["slopes"] for k, v in flipped["one loop"].items()}
+    least = [round(v["all"]["slope"], 1) for v in slopes.values()]
+    assert least == [-25.4, -35.0, -9.1, -58.4, -66.0]
+    assert all(slopes[k]["neutral under the SM, a 10 on"]["slope"] is None for k in "ACD")
+    exact = flipped["exact pairs"]
+    assert exact["B"]["curvature"] < 0 < exact["M27 singlets"]["curvature"]
+    assert exact["M27 singlets"]["tachyon"]["30"] is None
+    # R9844 was computed before the phases of nosusy_sixth_torus.py were corrected: its tail fit
+    # is as good as that of M27, so it does not have the fault found in string C
+    assert max(r["misfit"] for r in _stored("nosusy_sixth")["control 105"]["rows"]) < 0.006
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in ("m1-joint", "su5su2-b", "nosusy-flipped", "su5su2", "m27-higgs", "m1-exact"):
+        assert "ntegración 51" in (reports / f"{name}.md").read_text(encoding="utf8")

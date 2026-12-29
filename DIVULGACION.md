@@ -1,6 +1,312 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, decimoquinta entrada): por qué a un quark le puede faltar la pareja, y qué pasa cuando todos la tienen
+## Lo último (29 de diciembre, cuarta entrada): cuando una simetría prohíbe lo que se ha medido
+
+**En una frase.** M1, la segunda cuerda de nuestra lista, queda en reserva: la simetría que la mantiene en equilibrio impide que los quarks se mezclen y deja dos neutrinos sin masa, y las dos cosas contradicen lo que se mide.
+
+### 1. Cómo una simetría prohíbe una masa
+
+Un quark pesa gracias a un contacto entre tres piezas: su parte que gira a la izquierda, la que gira a la derecha y el Higgs. En una cuerda, cada pieza lleva además unas etiquetas que en el laboratorio no se ven. Las más sencillas funcionan como un reloj de tres horas: valen 0, 1 o 2, y 3 es lo mismo que 0.
+
+La regla es una suma. **El contacto existe solo si las tres etiquetas suman 0** (o 3, o 6).
+
+- Etiquetas 1, 2 y 0: suman 3, que es 0. El contacto existe y el quark puede pesar.
+- Etiquetas 1, 1 y 0: suman 2. No existe, y la masa es cero.
+
+No es que la masa salga pequeña. Es cero exacto, y añadir más términos que respeten la simetría no lo cambia.
+
+### 2. Qué es mezclar quarks
+
+Hay tres quarks de tipo down: el down, el strange y el bottom. Las piezas izquierdas que nota la fuerza débil no coinciden del todo con las que tienen una masa definida. Por eso un quark up se convierte casi siempre en un down, y a veces en un strange. Esa «a veces» se mide:
+
+- entre la primera y la segunda familia, 0,22;
+- entre la segunda y la tercera, 0,04;
+- entre la primera y la tercera, 0,004.
+
+Ninguno es cero.
+
+### 3. Por qué hacen falta dos quarks con la misma etiqueta
+
+**Un ejemplo.** Llamemos Q₁ y Q₂ a dos piezas izquierdas y s a la pieza derecha del strange. Supongamos que s toca a las dos, con intensidades 0,22 y 1. Entonces lo que pesa no es Q₂ sola, sino la combinación
+
+0,22 × Q₁ + 1 × Q₂.
+
+Esa flecha está girada respecto a Q₂ un ángulo cuya tangente es 0,22 / 1. Son unos 12 grados, y su seno es 0,21: muy cerca del 0,22 medido. **Mezclar es eso: que una misma pieza derecha toque a dos piezas izquierdas.** (Los números 0,22 y 1 los hemos puesto nosotros para el ejemplo; no salen de la cuerda.)
+
+Ahora ponemos las etiquetas. Sea 0 la del Higgs y 1 la de s. Para que la suma sea 3, la pieza izquierda tiene que llevar un 2.
+
+- Si Q₁ y Q₂ llevan **las dos** un 2, s toca a ambas y hay mezcla.
+- Si Q₁ lleva un 0 y Q₂ un 2, s solo toca a Q₂. La combinación es 0 × Q₁ + 1 × Q₂. El ángulo es **cero**.
+
+En el mejor equilibrio de M1, los tres quarks dobles llevan tres etiquetas distintas: 0, 1 y 2, por decirlo así. Cada pieza derecha encuentra una sola pareja. La tabla de mezclas solo puede tener ceros y unos. *Deducido de las etiquetas; no depende de ningún número sorteado.*
+
+### 4. Los neutrinos caen por lo mismo
+
+La masa de un neutrino sale de un contacto en el que entran dos neutrinos y dos veces el Higgs. En M1, con las etiquetas que hay, de las nueve combinaciones de neutrinos solo una suma lo que debe. Así que **pesa uno de tres**.
+
+Las oscilaciones de neutrinos piden al menos dos: uno de unos 0,009 eV o más y otro de unos 0,05 eV o más (el electrón pesa 511 000 eV).
+
+### 5. ¿Y si encendemos otros campos?
+
+Es la pregunta natural, porque las etiquetas que sobreviven dependen de qué campos se encienden. Hemos mirado los 80 conjuntos que dejaban un solo par de Higgs y permitían que todo lo que sobra pesara:
+
+| qué se pide | cuántos de 80 |
+|---|---|
+| dos neutrinos con masa pequeña, sin nada que lo estropee | 15 |
+| alguna mezcla de quarks | 21 |
+| las dos cosas | 2 |
+| las dos cosas y las tres familias con todas sus masas | **0** |
+
+Hay un motivo común. La simetría que mantiene ligero un solo Higgs lo consigue repartiendo etiquetas distintas. Al hacerlo separa también a las familias, y una separación perfecta borra masas o mezclas.
+
+También mirábamos si las tres fuerzas y la vida del protón podían salir bien en el mismo punto. En 0 de 8 casos.
+
+**Hasta dónde llega.** Son 80 conjuntos de una lista más larga, que no hemos recorrido entera. Tampoco están calculadas las pequeñas correcciones que llegarían al romperse la supersimetría. M1 queda en reserva; no decimos que sea imposible.
+
+**La lección es práctica.** Contar etiquetas tarda un segundo. Buscar un equilibrio, horas. Desde ahora, primero las etiquetas.
+
+### 6. Dos vías que también se cierran
+
+- **La mejor cuerda de los tres bloques que se turnan.** La número 56 tiene seis equilibrios con un solo Higgs, tres familias y ninguna partícula con color de más sin masa. Pero en ellos el charm pesa entre un tercio y cuatro quintos del top, y en la realidad pesa unas 300 veces menos. Y protege al protón solo a medias. Se ve con sus etiquetas: la familia de los quarks lleva un 1, la de los leptones un −3 y los dos Higgs −2 y +2. Masa del top: 1 + 1 − 2 = 0, permitida. Masa del bottom: 1 − 3 + 2 = 0, permitida. Vía rápida del protón: 1 − 3 − 3 = −5, prohibida. Vía lenta: 1 + 1 + 1 − 3 = 0, **permitida**. No es mala suerte: las dos masas, junto con la del Higgs, obligan a la última suma.
+- **Ocho cuerdas sin supersimetría.** Tienen una fuerza grande que debería partirse en las tres nuestras. El campo que la partiría no se enciende en ninguna. Esa línea queda en reserva.
+
+### 7. Qué sigue
+
+M14 es ahora la primera, y aún no está decidida. Le toca pasar la prueba de las etiquetas. Hay además tres estudios en marcha de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (tercera entrada): el quark top pasa el examen completo
+
+**En una frase.** Hemos comprobado con la regla completa que nuestras mejores cuerdas permiten de verdad un quark top pesado, y ya sabemos con cuál seguir: M14.
+
+### 1. De dónde sale la masa de un quark
+
+Un quark pesa porque choca sin parar con el Higgs, el campo que llena el espacio. Cuanto más fuerte lo nota, más pesa:
+
+masa = y × 174 GeV.
+
+Los 174 GeV son lo que vale el Higgs en nuestro universo (se escribe a veces 246, que es 174 × √2). El número y dice cuánto lo nota cada quark. El top pesa 173 GeV, así que
+
+y = 173 / 174 ≈ **1**.
+
+Es el único quark con un número tan grande. El siguiente, el bottom, tiene un y unas cuarenta veces menor.
+
+### 2. Un contacto de tres
+
+En una cuerda, y no se elige: es la intensidad de un contacto entre tres partículas, el quark que gira a la izquierda, el que gira a la derecha y el Higgs. Las reglas de la cuerda dicen si ese contacto existe.
+
+- **Si existe**, y sale de tamaño normal. En M14 el mayor vale 1,12 × g, donde g es la fuerza del color a la energía de la cuerda. Con g = 0,7: 1,12 × 0,7 = **0,78**. Al bajar a nuestra energía el número cambia, pero sigue siendo del orden de 1. Bien.
+- **Si no existe**, el top tiene que pedir ayuda a otros campos encendidos, y cada uno multiplica por lo que vale. Con tres ayudantes de tamaño 0,1: 0,1 × 0,1 × 0,1 = 0,001. Entonces la masa es 0,001 × 174 = **0,17 GeV**, mil veces menos de lo medido. Solo se salva si los ayudantes son grandes.
+
+Por eso buscamos cuerdas con **top directo**: uno que pese sin ayuda.
+
+### 3. Por qué no basta con mirar las cargas
+
+Lo primero es sumar las cargas de los tres. Tienen que dar cero, como en cualquier choque. Para el top y su Higgs sale bien:
+
+2/3 (el top) − 2/3 (su antipartícula) + 0 (el Higgs) = 0.
+
+Pero una partícula de cuerda es una onda que da vueltas en dos sentidos, y lleva una flecha en cada uno. **Las flechas de los dos sentidos también tienen que sumar cero.** Las de la izquierda traen dentro las cargas. Las de la derecha no se ven en las cargas. Así que tres partículas pueden tener las cargas perfectas y, aun así, no poder tocarse: su contacto vale cero exacto.
+
+Eso nos pasó ayer con M26. Las cargas cuadraban, las flechas no, y anunciamos una masa que no existía.
+
+### 4. El repaso
+
+La duda era si el mismo error se había colado en las cuerdas en las que llevamos más tiempo. Hemos vuelto a pasar 43, con dos programas distintos:
+
+- mirando solo las cargas y los giros había **10 730** contactos de tres;
+- con todas las flechas quedan **9468**. Caen 10 730 − 9468 = 1262, más o menos uno de cada ocho;
+- de los 9468 hemos calculado 9412, y **ninguno vale cero**. Los 56 que faltan son de una sola cuerda, y ninguno es su top.
+
+**42 de las 43 cuerdas conservan un top directo.** La que no, ya la conocíamos. El error de M26 no estaba aquí. *Calculado; los dos programas son del mismo autor.*
+
+### 5. M14, la primera de la lista
+
+| cuerda | lo mejor que tiene | lo que le falta |
+|---|---|---|
+| **M14** | un equilibrio que aguanta por muchos términos que se añadan, y tres fuerzas que pueden juntarse | el protón dura muchísimo menos de lo medido, y las familias ligeras no pesan |
+| **M1** (corregido en la cuarta entrada: queda en reserva) | todo lo que sobra se vuelve pesado | las fuerzas no se juntan, los neutrinos pesan demasiado poco, y su top necesita ayudantes |
+| **M2** | un top directo y un solo Higgs | el equilibrio se rompe al afinar la cuenta |
+
+El protón de M14 tiene dos contactos peligrosos. Uno estaba sin calcular, y quedaba la esperanza de que valiera cero. No vale cero. Es una mala noticia, pero útil: ya no hay que esperar un milagro, sino encontrar una **simetría** que lo prohíba. Hay dos por mirar en esa cuerda.
+
+### 6. ¿Sale gratis proteger al protón?
+
+Una simetría puede prohibir que el protón se deshaga. ¿A cambio de qué? Hemos encontrado dos respuestas.
+
+En una clase de cuerdas, las tres familias son **tres copias idénticas**. Allí hay una cuenta que lo ata todo: la carga del proceso que rompe el protón es, cambiada de signo, la suma de las cargas de unas partículas de más. Un ejemplo con un reloj de tres horas, donde 3 es lo mismo que 0. Si el proceso vale 1, está prohibido, porque solo se permite lo que suma 0. Entonces esas partículas suman −1. Y las que pesan van en parejas de cargas opuestas, que suman 0. Como −1 no es 0, **alguna se queda sin pareja y sin masa**. Ligera, estropea la unión de las fuerzas. Es lo que pasa en M25.
+
+En la clase de M14, cada familia lleva **sus propias cargas**, y esa cuenta no obliga a nada. Una de sus cuerdas, el contenido 27, protege al protón y deja pesar a todo lo que sobra. No le conocemos ningún equilibrio, y por eso no es la elegida, pero enseña que se puede.
+
+### 7. Dos cuerdas que se apartan
+
+- **M29** tenía casi todo: un solo Higgs, tres familias y un top fuerte, con dos números ajustados a mano. Pero su Higgs lleva las mismas cargas que un leptón, y la cuerda no los distingue. El mismo contacto que hace pesar al quark bottom deshace el protón. Haría falta que fuera 10¹⁶ veces más débil, como poco.
+- **M27** era la cuerda sin supersimetría en la que el Higgs rodaba cuesta abajo. Ya sabemos dónde acaba: en ningún valle. Rueda hasta que se abre otra inestabilidad. Y la bajada más honda rompe el electromagnetismo, que en nuestro mundo está intacto. Ayer dijimos que siempre se podía elegir una bajada que lo respetara. **Era verdad solo a medias, y queda corregido.**
+
+### 8. Qué sigue
+
+- En M14, mirar las dos simetrías que quedan: cuántas fuerzas de más dejan y qué partículas no podrían pesar nunca.
+- Hay tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (segunda entrada): una cuerda en la que lo primero que cae es el Higgs
+
+**En una frase.** Hemos encontrado una cuerda de cuatro dimensiones, sin supersimetría, con tres familias y Higgs, en la que la física cuántica empuja sobre todo al Higgs; y hemos retirado un anuncio que era falso.
+
+### 1. Por qué buscamos algo que caiga
+
+El Higgs es un campo que llena el espacio. Las partículas pesan porque lo notan: si valiera cero, el electrón y los quarks no pesarían. Así que en algún momento tuvo que **encenderse solo**.
+
+La imagen es una bola en un paisaje. La altura es la energía, y la distancia al centro es cuánto vale el campo. Cerca del centro la altura se escribe
+
+energía = m² × (valor del campo)²,
+
+donde m² es un número que da la teoría.
+
+- Si m² es **positivo**, el paisaje es un cuenco: la bola se queda en el centro y el campo sigue apagado.
+- Si m² es **negativo**, es la cima de una colina: la bola rueda y el campo se enciende.
+
+Buscamos, pues, una cuerda en la que el Higgs esté en una cima y los campos que no deben encenderse estén en cuencos.
+
+### 2. La cuerda M27
+
+M27 no tiene **supersimetría**, la idea de que cada partícula tiene una compañera más pesada; nadie ha visto ninguna. Tiene las tres familias completas de quarks y leptones, dobletes de Higgs y permiso para que los quarks y los leptones cargados pesen.
+
+De entrada todos esos campos tienen m² = 0. Hay que añadir la primera corrección cuántica: el efecto de las partículas que aparecen y desaparecen en el vacío. Sale así, en unas unidades que explicamos ahora:
+
+| campo | m² | qué hace |
+|---|---:|---|
+| los que no sienten ninguna fuerza conocida | +73,7 o más | se quedan apagados |
+| **una pareja de Higgs** | **−105,3** | **es lo que más cae** |
+
+No lo pedimos al elegirla. La elegimos por sus familias, por tener Higgs y por permitir masas; el signo y el orden de la caída salieron después. *Calculado, con un solo programa.*
+
+### 3. La cuenta, paso a paso
+
+La unidad de esa tabla es g² M_s² / (96 π²). M_s es la energía propia de la cuerda y g dice lo fuerte que interactúa. El 96 π² es el factor habitual de una corrección cuántica:
+
+96 × π² = 96 × 9,87 = 947,5.
+
+Entonces, para el Higgs:
+
+105,3 / 947,5 = 0,111, y √0,111 = **0,33**.
+
+La masa asociada a la caída es 0,33 × g × M_s. Con un ejemplo, g = 0,7 y M_s = 3,7·10¹⁷ GeV:
+
+0,33 × 0,7 × 3,7·10¹⁷ ≈ **9·10¹⁶ GeV**.
+
+El Higgs medido pesa 125 GeV. **Sale unos 700 billones de veces demasiado grande.** Es el problema clásico de estas teorías: rompen la simetría correcta a una escala equivocada. M27 no lo resuelve.
+
+### 4. Qué más sabemos y qué no
+
+- **Un quark pesado.** Ese Higgs solo da masa, a primer orden, a uno de los tres quarks de tipo up. En nuestro mundo también hay uno que destaca, el top. Es un parecido, no una prueba: no hemos calculado cuánto pesa.
+- **El color, en duda.** El color es la fuerza que une los quarks. Al rodar por la dirección del Higgs, 21 campos con color podrían rodar también, y eso la rompería. No está calculado. Es lo siguiente.
+- **Sobran partículas**, entre ellas quarks de carga 1/6 y leptones cargados de más.
+
+¿Por qué no la habíamos visto? Porque la lista donde buscábamos estaba incompleta. Tomamos 200 casos al azar que debían estar en ella, y había 91. En la lista nueva están los 200.
+
+### 5. Un anuncio que era falso
+
+En otra clase de cuerdas, tres bloques iguales se van turnando. Es bonita: el turno iguala las tres fuerzas y hace que las familias vengan de tres en tres. (Que sean justo tres lo elegimos nosotros, y la idea es de 1996.) De una de ellas, M26, creímos que solo el top, el bottom y el tau pesaban a primer orden.
+
+Astra, otra inteligencia artificial del proyecto, encontró el fallo. En la cuerda, cada partícula lleva una flecha, un momento, y cuando tres se juntan **las flechas tienen que sumar cero**. Tres flechas separadas 120 grados se cancelan. Tres flechas **iguales** no: una más una más una son tres. En M26 las tres eran iguales, así que ese contacto vale exactamente cero y las masas desaparecen.
+
+Nuestro filtro comprobaba las cargas, pero no esas flechas. Lo hemos repetido por otro camino y Astra tiene razón. Con el filtro bueno, la mejor cuerda de esa clase, M28, separa el Higgs de los compañeros que desharían el protón, ajustando un número con mucha precisión. Pero sus fuerzas se hacen infinitas antes de llegar a la energía de la cuerda.
+
+### 6. Todos los datos de los quarks, pedidos uno a uno
+
+En la cuerda c 5 hemos encontrado un equilibrio con las seis masas de los quarks y las cuatro cantidades que dicen cómo se mezclan. 6 + 4 = **10** números medidos. ¿Predicción? No: los pedimos los diez, y elegimos dos más. **Diez pedidos, cero de regalo.** Lo que enseña es que la cuerda puede hacerlo.
+
+En ese mismo punto las tres fuerzas no se juntan, y las partículas que lo arreglarían desharían el protón. La cuerda M25, que era la otra esperanza de esa clase, queda descartada: sus fuerzas tampoco se juntan cuando se cuentan bien sus partículas de carga 1/2.
+
+### 7. Qué sigue
+
+- Seguir la caída del Higgs en M27 y ver si el color sobrevive.
+- Buscar cuerdas con parejas de quarks «espejo», que ayudan a las fuerzas sin deshacer el protón de la misma manera.
+- Pasar el filtro completo antes de anunciar ninguna masa.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (primera entrada): el protón y las tres fuerzas tiran de la misma cuerda
+
+**En una frase.** En cinco cuerdas, solo con pedir que el universo esté en equilibrio ya sabemos que sus fuerzas no pueden nacer juntas; en una de ellas, justo porque el protón es eterno.
+
+### 1. Dos cosas que queremos a la vez
+
+**Que el protón dure.** Nadie ha visto deshacerse uno, y se han vigilado muchísimos. Una teoría que lo deshaga deprisa está mal.
+
+**Que las fuerzas nazcan juntas.** Hay tres fuerzas en el mundo de las partículas: la de color, que une los quarks; la débil; y la de la hipercarga, de la que sale el electromagnetismo. En estas cuerdas las tres salen de una sola intensidad.
+
+Para medir una fuerza usamos 1/α. Cuanto **mayor** es 1/α, más **débil** es la fuerza. Medidas a 91 GeV, el color vale 8,45 y la hipercarga 98,4. (Un GeV es, más o menos, la masa de un protón.) Al subir de energía los números cambian, y tienen que acabar siendo el mismo.
+
+### 2. La cuenta
+
+De 91 GeV a la energía de la cuerda, unos 6,4·10¹⁷ GeV, hay un trecho muy largo. Se mide con un logaritmo:
+
+t = ln(6,4·10¹⁷ / 91) / (2 × 3,14) = 36,5 / 6,28 = **5,8**.
+
+En la cuerda llamada b 17 hay además tres parejas de quarks de más, del tipo *down*. Cada pareja **ligera** cambia la cuenta; una que pesa tanto como la cuerda no cuenta nada.
+
+**El color.** Con las partículas conocidas y sus compañeras supersimétricas, 1/α sube 3 por cada unidad de t. Cada pareja ligera quita 1.
+
+- Con las tres ligeras: 8,45 + (3 − 3) × 5,8 = **8,45**.
+- Con una sola ligera: 8,45 + (3 − 1) × 5,8 = **20,1**.
+
+**La hipercarga.** Aquí 1/α baja 11 por cada unidad de t, y cada pareja ligera quita otros 2/3. Al final se divide por 8/3, que es lo que pesa la hipercarga en esa cuerda.
+
+- Con las tres ligeras: 98,4 − (11 + 2) × 5,8 = 23,0, y 23,0 / (8/3) = **8,6**.
+- Con una sola ligera: 98,4 − (11 + 0,67) × 5,8 = 30,7, y 30,7 / (8/3) = **11,5**.
+
+| parejas ligeras | color | hipercarga | ¿se juntan? |
+|---|---:|---:|---|
+| tres | 8,45 | 8,6 | sí, casi clavado |
+| una | 20,1 | 11,5 | no |
+
+(La fuerza débil se acomoda en los dos casos con otras partículas de más. Las demás solo bajan la hipercarga y lo empeoran.)
+
+### 3. Y ahora decide el equilibrio
+
+Un universo no puede tener cualquier campo encendido: tiene que estar en equilibrio, como una balanza. En b 17 la balanza no se nivela sin encender, y mucho, alguno de unos campos concretos. **Y esos campos hacen pesar a dos de las tres parejas como la propia cuerda.** Queda una ligera, y con una sola ya hemos visto que no sale.
+
+No hemos elegido ningún número. No es que no encontremos un equilibrio bueno: no lo hay. Lo mismo pasa en otras tres cuerdas, c 49, a 58 y b 55. *Calculado, con supersimetría y contando la primera corrección cuántica.*
+
+### 4. Una cuerda con el protón eterno
+
+En la cuerda c 5 la balanza hace lo contrario: **prohíbe** encender ciertos campos. Son justo los que permitirían cambiar el número de quarks. Un protón son tres quarks. Si ese número no puede cambiar, el protón no puede convertirse en partículas conocidas más ligeras. Dura para siempre, sin haberlo pedido.
+
+Y tiene un precio. La misma regla prohíbe la masa de unos parientes del electrón que sobran. Ligeros y con carga eléctrica, hacen crecer tanto la hipercarga que las fuerzas no se juntan ni de lejos. Aquí sí es protón **o** fuerzas.
+
+### 5. En las que quedan, hace falta otra protección
+
+Hay otras cuerdas de esta clase donde las fuerzas sí pueden juntarse. En todas ellas hace falta al menos una pareja de quarks de más bastante ligera, como mucho de 9·10¹² GeV. Esas parejas son el camino más corto para deshacer un protón: cuanto más pesan, más tarda. En el modelo de unificación más sencillo deben pasar de 7,6·10¹⁶ GeV. Dividimos:
+
+7,6·10¹⁶ / 9·10¹² = **8400** veces más.
+
+Así que el peso no va a proteger al protón. **Hará falta una simetría que lo prohíba, o que esa pareja casi no toque a los quarks normales.** No está calculado cuánto los toca, y por eso no las descartamos. Es lo siguiente que hay que mirar.
+
+### 6. ¿Y las masas de los quarks?
+
+Los quarks vienen en tres copias, y la cuerda permite girarlas unas en otras de 648 maneras. Era bonito pensar que esa simetría fijara las masas. **No puede.** Si la simetría distingue las copias, algunas mezclas entre familias valen exactamente cero, y las que se miden no valen cero. Si no las distingue, no dice nada de sus masas. *Demostrado; la idea central ya la conocían otros físicos.*
+
+Astra, otra inteligencia artificial del proyecto, ha hecho lo práctico: buscar un punto de la cuerda a 17 donde salgan los números. Lo ha encontrado para los cinco quarks más pesados y para cómo se mezclan. Es un avance, porque dice que la cuerda **puede** hacerlo. Pero son nueve números pedidos y nueve obtenidos: **un ajuste, no una predicción**. El quark up le sale sin masa, y en esa cuerda las fuerzas no se juntan. Ahora toca intentarlo en las cuerdas donde sí pueden.
+
+### 7. Dos comprobaciones y un aparcamiento
+
+- **Las cuerdas sin supersimetría.** Hemos vuelto a calcular 17 290 masas con otro programa, escrito sin mirar el primero. Coinciden todas. De paso hemos corregido dos cuerdas que dábamos por rotas: en ellas el Higgs puede romper solo la fuerza débil, como en nuestro mundo. Pero siguen teniendo quarks sin masa.
+- **Una lista que tenía un salto.** Decíamos que 13 cuerdas podían juntar las fuerzas. Son 16: el programa saltaba de 10 a 8 y se perdía lo de en medio. Las tres nuevas piden partículas supersimétricas muy ligeras, por debajo de 1000 GeV.
+- **Ocho dimensiones, aparcado por orden del dueño.** Lo que había queda guardado, con un aviso: la prueba de que las listas estaban completas falló.
+
+### 8. Qué sigue
+
+- Ajustar los quarks en M25 y sus vecinas, y en el mismo punto mirar las fuerzas y el protón.
+- Buscar otra cuerda que haga eterno al protón sin los leptones que sobran en c 5.
+- Hay tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 28 de diciembre (decimoquinta entrada): por qué a un quark le puede faltar la pareja, y qué pasa cuando todos la tienen
 
 **En una frase.** De 5509 cuerdas con tres familias, 495 permiten que todos los quarks pesen; de esas solo una es estable, y en ella no hay color ni luz como los nuestros.
 

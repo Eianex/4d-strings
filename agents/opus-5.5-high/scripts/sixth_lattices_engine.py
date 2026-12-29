@@ -81,8 +81,8 @@ def klass(t, x):
 
 E.lattice, E.comp, E.klass = lattice, comp, klass                       # before any other module binds them
 
-import sixth_susy_scan as SCAN                                          # noqa: E402
-from sixth_susy_engine import FLOW, RIGHT, ST, TOL                      # noqa: E402
+import sixth_susy_scan as SCAN  # noqa: E402
+from sixth_susy_engine import FLOW, RIGHT, ST, TOL  # noqa: E402
 
 NCLASS = {"D4": 4, "K": 12, "A5": 6}
 EXTRA = {}                                                              # name: (types, star, automorphisms)

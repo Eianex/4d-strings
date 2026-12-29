@@ -10,8 +10,6 @@ import time
 
 import numpy as np
 import sixth_lattices_engine as Q
-from sixth_susy_look import cubic_ranks
-from sixth_susy_parity import Even, higgs, pairs, parities
 from sixth_susy_vacuum import Vac, centre, forces
 from sixth_susy_yukawa import Model
 

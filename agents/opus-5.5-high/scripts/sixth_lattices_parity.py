@@ -13,7 +13,8 @@ import time
 import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
-from sixth_lattices_tests import cubic_ranks, model
+from sixth_lattices_tests import model
+from sixth_susy_look import cubic_ranks
 from sixth_susy_parity import Even, higgs, pairs, parities
 from sixth_susy_signs import Cocycle
 from sixth_susy_vacuum import forces, key

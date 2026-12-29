@@ -19,7 +19,7 @@ def build(i, all_on=False):
     return case(s["case"], s["x"], s["w"], all_on), s
 
 
-@pytest.mark.parametrize("i", (288, 381, 441))
+@pytest.mark.parametrize("i", (288, 381, 441, 556))
 def test_weak_and_colour_sums_agree(i):
     assert identity(build(i, True)[0]) < 1e-7
 
@@ -65,3 +65,17 @@ def test_stored_forces():
     m25 = f["M25, 12 chiral doublets and 24 singlets, separate masses"]
     assert m25["1e+03 GeV"][0] > 5 and m25["1e+17 GeV"][0] < .3
     assert f["M20, 12 doublets (hexality)"]["1e+03 GeV"][0] > 5
+
+
+def test_c5_triality_leaves_doublets_and_a_singlet():
+    """Stored element of c 5 (A1): nothing on breaks it; odd doublets add to -l, odd singlets to 2 l, so neither kind can be paired completely."""
+    c, _ = build(556)
+    j = DATA["c 5 (A1), index 556"]["sets"][0]
+    chi, st = np.array(j["chi"]), c.s.st
+    assert not any(int(c.S[i][0] @ chi) % 3 for i in j["on"]) and not any(j["massless kinds"].values())
+    v = {a: [int(t[0] @ chi) % 3 for t in st[a]] for a in st if a.startswith("(1,")}
+    assert sum(sum(z) for a, z in v.items() if a.startswith("(1,2)")) % 3 == 2
+    assert sum(sum(z) for a, z in v.items() if a.startswith("(1,1)")) % 3 == 2
+    assert {int(t[0] @ chi) % 3 for t in st["L or H_d"]} >= {1}
+    f = DATA["chiral"]["forces"]["c 5 (A1), 6 doublets and 12 singlets"]
+    assert f["1e+03 GeV"][0] > 3 and f["1e+13 GeV"][0] < .3

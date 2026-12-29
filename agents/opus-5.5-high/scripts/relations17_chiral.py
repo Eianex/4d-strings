@@ -65,8 +65,8 @@ def chiral(name, x, w, c):
     return {str(k): 3 * v for k, v in n.items() if v}, charged
 
 
-def forces(kY, extra, fixed, light, err=.3):
-    """Least error of the meeting over 1/alpha and the superpartner scale; fixed = rows (b_Y, b_2, b_3), one for each group of states with one common mass at or below `light`."""
+def forces(kY, extra, fixed, light, superpartners=None):
+    """Least error of the meeting over 1/alpha and the superpartner scale (or with that scale given); fixed = rows (b_Y, b_2, b_3), one for each group of states with one common mass at or below `light`."""
     S = np.array([shifts(a) for a in extra]).reshape(-1, 3)
     fixed = np.atleast_2d(fixed)
     n = np.array(list(extra.values()), float)
@@ -74,7 +74,7 @@ def forces(kY, extra, fixed, light, err=.3):
     for x in GRID[::2]:
         t = np.log(5.27e17 * (4 * np.pi / x)**.5 / 91.19) / 2 / np.pi
         tl = np.log(light / 91.19) / 2 / np.pi
-        for ts in np.linspace(0, t, 25):
+        for ts in np.linspace(0, t, 25) if superpartners is None else [np.log(superpartners / 91.19) / 2 / np.pi]:
             run = lambda a: max(t - max(a, ts), 0) + 2 / 3 * max(ts - a, 0)   # noqa: E731, B023
             rhs = np.array(ALPHA) - ts * LOW - (t - ts) * np.array(B) - x * np.array([kY, 1, 1])
             top = run(0.)
@@ -87,7 +87,7 @@ def forces(kY, extra, fixed, light, err=.3):
     return best
 
 
-def light_doublets(r, n, singlets, m, tied=False):
+def light_doublets(r, n, singlets, m, tied=False, superpartners=None):
     """The forces with n odd doublets (and `singlets` odd singlets of each sign) at or below m GeV."""
     left = {}
     for a, k in r["extra"].items():                                    # "-0.0" and "0.0" are one kind
@@ -97,7 +97,7 @@ def light_doublets(r, n, singlets, m, tied=False):
             assert left[a] >= k
             left[a] -= k
     rows = np.array([n * shifts("(1,2) 0.0"), 2 * singlets * shifts("(1,1) 3.0")])
-    return forces(r["kY"], left, rows.sum(0) if tied else rows, m)
+    return forces(r["kY"], left, rows.sum(0) if tied else rows, m, superpartners)
 
 
 if __name__ == "__main__":
@@ -114,5 +114,10 @@ if __name__ == "__main__":
         print(out["strings"][-1], flush=True)
     for lab, i, n, k, tied in (("M25, 12 chiral doublets and 24 singlets, separate masses", 441, 12, 12, False), ("M25, one common mass", 441, 12, 12, True), ("M20, 6 doublets (triality)", 288, 6, 0, False), ("M20, 12 doublets (hexality)", 288, 12, 0, False)):
         out["forces"][lab] = {f"{m:.0e} GeV": light_doublets(F[i], n, k, m, tied) for m in (300., 1e3, 1e5, 1e8, 1e11, 1e13, 1e15, 1e16, 1e17)}
+        print(lab, {a: [round(v[0], 2), *v[1:]] for a, v in out["forces"][lab].items()}, flush=True)
+    G = (1e3, 1e5, 1e7, 1e9, 1e10, 1e11, 1e12, 1e13, 1e14, 1e15, 1e16)
+    out["forces"]["c 5 (A1), 6 doublets and 12 singlets"] = {f"{m:.0e} GeV": light_doublets(F[556], 6, 6, m) for m in G}
+    out["forces"]["c 5 (A1), the same, superpartners at that mass"] = {f"{m:.0e} GeV": light_doublets(F[556], 6, 6, m, superpartners=m) for m in G}
+    for lab in list(out["forces"])[-2:]:
         print(lab, {a: [round(v[0], 2), *v[1:]] for a, v in out["forces"][lab].items()}, flush=True)
     json.dump(out, open(sys.argv[4], "w"))

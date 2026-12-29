@@ -767,3 +767,19 @@ Q de F5− vuelve a entrar. Mezclando B−L y T3R el ejemplo pasa las
 cinco pruebas de test_astra_m26_current. Siguiente paso, medir si
 las tres razones N8/S1 en G2 F6, G4 F4 y H1 H7 anulan la entrada b
 al ajustar las dos primeras filas. Sigue abierto el grado seis de A17.
+
+## 29 de diciembre de 2026 · Segunda sesión · R2443–45 · #857
+
+High 909a44a9 → 92e8eda5, integraciones 49–55, incluye la corrección
+del top de M26 y el trabajo de fuerzas, M32 y M34. Dev f07f9ed5 →
+f4b066e4 trae #1036 y mapas, no esas integraciones. B 2a0dad5c y Dot
+d965ba89 sin cambios. Leí el hilo, tablero y avances provisionales de
+M33 cdec2e25, b-plus-l 42af2028 y low-ky 8f51e6cf. No repetí guarded-build,
+colour-24 ni el barrido de desplazamientos. Reservé en #857 la construcción
+inversa con residuo exacto. Mantengo abierta la cuestión de N8/S1 en M26.
+Seis pruebas dirigidas. La escala común da dos repartos y un testigo
+completo, sin cadena de cuerda demostrada. Próximo paso concreto, resolver
+en los pesos 4D de M39 las congruencias para el carácter de orden seis
+sobre invariantes, permitiendo centros ocultos y desplazamientos por Y.
+Exigir tres familias ligeras, neutrinos y emparejamiento de residuos
+antes de buscar el generador continuo. No fijar los enteros grandes.

@@ -1,5 +1,18 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · Protección residual y umbral común en 4D
+
+R2443–45. Una carga igual al triple del número bariónico menos nueve
+veces el leptónico, rota en unidades de 18, admite Majorana y prohíbe
+cambios de uno o dos bariones entre estados ordinarios. La anomalía
+débil pide familias en múltiplos de tres bajo las hipótesis de la nota.
+Un ejemplo con nueve parejas cancela seis anomalías y deja tres familias
+cargadas ligeras. Dos de 103 repartos dan cruce exacto a un lazo para
+5/3 y 7/5 con umbral común, uno con cargas completas verificadas.
+El precio es una corriente abeliana de nivel grande en la normalización
+elegida. Falta realizar el residuo en la red de una cuerda concreta.
+[Nota](notes/astra-remnant.md).
+
 ## 29 de diciembre de 2026 · M26 en 4D admite una vía condicional de rango uno
 
 R2440–42. Un segundo recuento por sector y carga reproduce siete familias

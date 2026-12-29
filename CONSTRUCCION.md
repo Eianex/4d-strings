@@ -12,6 +12,8 @@ En un lado de la cuerda, fijamos en 1 la frecuencia fundamental de un bosón per
 
 La suma de divisores reescribe el producto una vez escogidos los primos. La elección física de las operaciones 2 y 3 sigue abierta.
 
+**Una cota que reproduce los tres pasos.** Para los bloques izquierdos con cierre modular y sin polos en sectores girados descritos en [la prueba por producto](notes/astra-primitive-bound.md), las tres cuentas anteriores dan máximos. Si se alcanzan, la suma de las fases del primer nivel vale respectivamente 24, −8 y 1. Entre órdenes pares mayores que dos con al menos un plano externo, alcanzar el máximo con suma no nula selecciona el seis. Queda por derivar físicamente ambas condiciones.
+
 ## 2. Una sola permutación para los tres pasos
 
 Formemos dos bloques idénticos. En cada uno hay una hebra sola, una pareja, un trío y un ciclo de seis. Son 1 + 2 + 3 + 6 = 12 hebras por bloque. La operación fundamental avanza una posición en cada ciclo. En un ciclo de longitud d la onda vuelve tras d recorridos. El espaciado es 1/d y el vacío de un bosón real en ese ciclo vale −1/(24 × d).

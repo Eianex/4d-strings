@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · La traza del primer nivel distingue al seis
+
+[R2462–63](notes/astra-primitive-bound.md). Revisión condicional de la cota de core-zero sin promediar. Al multiplicar los bloques primitivos se cuentan todos los polos y en igualdad se determina el carácter completo. Para orden par mayor que dos con al menos un plano externo, saturación y traza izquierda de peso uno no nula, queda el seis y se deduce D = 4. No hemos derivado las dos últimas condiciones. Comprobaciones exactas de órdenes y órbitas.
+
 ## 29 de diciembre de 2026 · El sexto genera el tercio y el álgebra completa de cargas
 
 [R2460–61](notes/astra-spin-towers.md). Cálculo exacto antes de proyectar. Las 36 corrientes del primer salto de cada bloque generan por conmutadores las 45 de fase un tercio y finalmente las 240 raíces. Cada tercio tiene cuatro descomposiciones. La cuenta de torres pierde las cargas individuales. Al separar las polarizaciones externas quedan 4 − D torres enteras, cuya positividad sería una condición adicional. Falta cruzar los canales con los estados derechos.

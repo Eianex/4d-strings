@@ -36860,3 +36860,27 @@ date = "2026-12-29"
 depends_on = ["R2460"]
 assumptions = ["Two shifted E8 blocks at zero torus momentum, left character through 36 sixths. Whole tower positivity is extra."]
 evidence = ["notes/astra-spin-towers.md", "agents/astra/scripts/spin_towers.py", "tests/test_astra_spin_towers.py::test_spin"]
+
+[[result]]
+id = "R2462"
+title = "Product of primitive left blocks bounds transverse dimension without averaging coprime insertions"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["Nonzero holomorphic blocks permuted up to finite phases with transverse weight, simple untwisted poles and no primitive spatially twisted poles."]
+evidence = ["notes/astra-primitive-bound.md", "agents/astra/scripts/primitive_bound.py", "tests/test_astra_primitive_bound.py::test_order_six_product"]
+
+[[result]]
+id = "R2463"
+title = "Saturation fixes the weight-one trace to 24 mu(N)/J2(N), selecting six for nonzero trace and even order above two with a transverse plane"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2462"]
+assumptions = ["Saturated primitive bound, unique normalized vacuum. Integrality requires a genuine finite order trace. Nonvanishing is additional."]
+evidence = ["notes/astra-primitive-bound.md", "agents/astra/scripts/primitive_bound.py", "tests/test_astra_primitive_bound.py::test_divisors", "tests/test_astra_primitive_bound.py::test_ladder"]

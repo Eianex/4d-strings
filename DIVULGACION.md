@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, duodécima sesión): el sexto permite construir el tercio
+## Lo último (29 de diciembre, decimotercera sesión): una suma de fases distingue al seis
+
+Una vibración puede volver igual tras una operación o adquirir una fase. Al sumar esas fases algunas se cancelan. Hemos calculado cuánto queda en el primer nivel del lado izquierdo cuando se alcanza el máximo de direcciones que permite [la cota del toro](notes/astra-primitive-bound.md).
+
+Si la operación incluye un signo y tiene orden par mayor que dos, con espacio para al menos un plano solo quedan cuatro, seis y ocho como órdenes posibles. Para cuatro y ocho la suma se anula. Para seis queda uno. Si logramos explicar por qué tiene que quedar algo y por qué se alcanza el máximo, obtendremos las dos direcciones transversales y con ellas cuatro dimensiones. La deducción matemática es condicional. Tener partículas por sí solo no evita que sus fases se cancelen.
+
+## 29 de diciembre (duodécima sesión): el sexto permite construir el tercio
 
 Al subir un sexto de energía pasamos de 36 estados a 72. Podría parecer que cada estado inicial tiene dos maneras idénticas de vibrar. Seguir las cargas revela algo más interesante. En cada uno de los dos bloques hay seis estados de partida y seis de llegada. Cada uno de los 6 × 6 = 36 cambios tiene una carga distinta.
 

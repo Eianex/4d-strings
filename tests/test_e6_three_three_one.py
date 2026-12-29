@@ -5935,3 +5935,110 @@ def test_r10460_r10641_stored_data_of_integration_57():
     before, after = m42["miss factor 10, 3 at m_S, m_f: before, after"]["1e+10, 3e+03"]
     assert before[1] > 0.7 and after[1] == 0
     assert m42["with the right masses, medians"]["neutrino masses (eV)"][0] < 30
+
+
+def test_r10560_r10772_stored_data_of_integration_58():
+    """Integration 58: the 1/6 state and the rule of the steps in fractions; root part of D = 0."""
+    from fractions import Fraction as F
+    from itertools import combinations_with_replacement, product
+
+    # R10740: energy of one real field whose modes start at a fraction x of a turn
+    def boson(x):
+        return F(-1, 24) + x * (1 - x) / 4
+
+    def fermion(x):
+        return -boson(x)
+
+    assert [boson(F(0)), fermion(F(1, 2))] == [F(-1, 24), F(-1, 48)]
+    assert [fermion(F(1, 3)), boson(F(5, 6))] == [F(-1, 72), F(-1, 144)]
+    for p in (2, 3, 5, 7):  # turn by turn only for 2 and 3, on average always
+        turns = [fermion(F(j, p)) for j in range(1, p)]
+        assert all(e == F(-1, 24) / p for e in turns) == (p < 5)
+        assert (sum(turns) + fermion(F(0))) / p == F(1, 24) / p**2
+    # R10700, R10702, R10742, R10743: planes of angle t, energy -1/8 + t/2, modes t and 1/2 - t
+    angles = [F(0), F(1, 6), F(1, 6), F(1, 3)]
+    vacuum = sum(F(-1, 8) + t / 2 for t in angles)
+    assert vacuum == F(-1, 6) and F(1, 2) - max(angles) == F(1, 6) == -vacuum
+    assert F(-1, 8) + F(1, 12) == F(-1, 24)  # a plane of 1/6 weighs a third of a still one
+    assert F(1, 3) / (F(1, 24) + F(1, 48) + F(1, 72) + F(1, 144)) == 4  # alone: D = 6
+    assert F(1, 6) / (F(1, 24) + F(1, 48) + F(1, 72) + F(1, 144)) == 2
+    grid = [F(k, 24) for k in range(12)]
+    rest = [(a, b) for a in grid for b in grid if a <= b and F(-1, 4) + (a + b) / 2 == 0]
+    assert [x for x in rest if F(1, 2) - x[1] == F(1, 6)] == [(F(1, 6), F(1, 3))]
+    # R10710: size 3n/2 + m = 24/6 with n > 0
+    assert [(n, m) for n in range(1, 9) for m in range(9) if 3 * n + 2 * m == 8] == [(2, 1)]
+    # R10749: x + s = -1/3 and -x/3 + s = 0 ask for a negative x
+    assert F(-1, 4) + F(-1, 12) == F(-1, 3) and F(1, 12) + F(-1, 12) == 0
+
+    # R10722, R10724: a turn (a, b, c, d) / n that keeps one charge in each spinor
+    def still(t, n):  # still directions of the vector and of the two spinors
+        kinds = [[2 * x for x in t], [], []]
+        for s in product((1, -1), repeat=3):
+            half = t[0] + sum(a * b for a, b in zip(s, t[1:], strict=True))
+            kinds[1 + (s.count(-1) % 2)].append(half)
+        return [2 * sum(x % (2 * n) == 0 for x in k) for k in kinds]
+
+    for n in (6, 8, 12):
+        found = set()
+        for t in combinations_with_replacement(range(n), 4):
+            v, s, c = still(t, n)
+            if s and c:
+                assert v == s == c
+                found.add(v)
+        assert found == {2, 4, 8}
+    assert still((0, 1, 1, 2), 6) == [2, 2, 2] and still((0, 0, 1, 1), 6) == [4, 4, 4]
+    assert still((1, 1, 1, 3), 8)[0] == 0 and sorted(still((1, 1, 1, 3), 8)[1:]) == [0, 2]
+
+    # R10642, R10644
+    root = _stored("root_d_term")
+    assert [x["name"] for x in root["leftover"]] == ["M41", "M42", "M42"]
+    for x in root["leftover"]:
+        feel = [v for k, v in x.items() if k.startswith("hidden factor") and len(v) > 4]
+        assert len(feel) == 1 and feel[0]["U(1)s left by the values neutral under it"] == 1
+        assert sorted(feel[0]["multiplets (charge, components on the list): how many"].items()) == [
+            ("(-1.0, 4)", 2),
+            ("(1.0, 4)", 2),
+        ]
+        assert abs(abs(2 * (feel[0]["charges of L"][0] + feel[0]["charges of H_u"][0])) - 4) < 0.01
+    runs = [x for x in root["stored sets"] if "run" in x]
+    assert len(runs) == 18 and all(x["pairs along a root"] >= 2 for x in runs)
+    final = next(x["by root"] for x in runs if "by root" in x)
+    assert len(final) == 1
+    small, large = sorted(p[2] ** 0.5 for p in final[0])
+    assert large - small > 2  # no choice of phases cancels it
+    # R10580, R10645 to R10647
+    proton = _stored("m43_proton")["runs"]
+    assert proton["a3_10_s1"]["error (free 1, 3, 10)"][1][0] < 0.1
+    assert proton["g10_s1"]["error (free 1, 3, 10)"][1][0] > 1.9
+    few = _stored("few_values")
+    one = few["M43 one free scale, after swaps (few_values_swap.py, stopped after 381 tries)"][0]
+    assert one["free scales"] == 1 and 1.7 < one["error (free 1, 3, 10)"][1][0] < 1.8
+    cases = few["M45 integer programmes (few_values_m45.py)"]
+    assert [(x["values"], x["free"]) for x in cases if x.get("X")] == [(19, 4)]
+    # R10561, R10564, R10620, R10624, R10662, R10680
+    assert all(x["least X"] == 1 for x in _stored("one_heavy_bound") if x["class"] == "up")
+    lists = _stored("one_heavy_lists")
+    assert sum(len(v) for v in lists["screens"].values()) == 1784
+    mothers = _stored("z4r_mothers")["rows"]
+    assert sum(x["parent"] in (2, 3, 4) for x in mothers) == 359
+    assert sum(bool(x["class test"]) for x in mothers) == 52
+    shift = _stored("m43_shift")
+    assert [shift["rows screened"], shift["contents"], len(shift["daughters"])] == [1894, 225, 21]
+    assert sum(x["rule"] == "one" for x in shift["daughters"]) >= 18
+    for x in _stored("m46_children")["step 1"].values():
+        good = x["right on the known kinds"]
+        assert good and good == x["with a U(1) left on the odd matter, all even neutral fields on"]
+    # R10760 to R10769: the element of order 6 is exp(2 pi i Y)
+    norm = sum(F(d * d - 1, 12 * d) for d in (2, 3, 6))
+    assert norm == F(5, 6) and -1 + 2 * norm / 2 == F(-1, 6)
+    y = {"Q": F(1, 6), "u": F(-2, 3), "d": F(1, 3), "L": F(-1, 2), "e": F(1)}
+    assert {k for k, v in y.items() if (3 * v) % 1} == {"Q", "L"}  # the cube sees the doublets
+    assert {k for k, v in y.items() if (2 * v) % 1} == {"Q", "u", "d"}  # the square sees colour
+    bridge = _stored("core_bridge")
+    assert bridge["element"]["eigenspaces"] == [46, 36, 45, 40, 45, 36]
+    left = bridge["element"]["groups of g, g^2, g^3 (ranks)"]
+    assert left == {"1": [5, 2, 1], "2": [6, 2], "3": [7, 1]}
+    good = [" ".join(x["angles"]) for x in bridge["turns"] if x["susy"]]
+    assert good == ["0 1/3 1/3", "1/6 1/6 1/3"]
+    assert bridge["planes"]["turn present"] is False and bridge["string"]["chirals"] == 692
+    assert [max(bridge["copies"][k]) for k in "0123"] == [2, 1, 2, 1]

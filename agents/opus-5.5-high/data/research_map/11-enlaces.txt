@@ -437,7 +437,7 @@
 ~bmasl|m33|lo que conviene pedirle a la próxima
 ~m34|m33|cae por parejas con color; M33, por parejas de carga 1/2
 ~m42|m30|mismo giro, otra red
-~m42|m33|toma su sitio
+~m42|m33|tomó su sitio, y cayó el mismo día
 ~m42|sexmismas|su primer obstáculo
 ~m41|sexmismas|el mismo obstáculo
 ~kybajo|ayuda|menos hipercarga pide menos ayuda
@@ -450,15 +450,26 @@
 ~sexa2|a2c|la misma clase, sin el segundo giro
 ~sexa2|z4rmeta|existe, y no sale limpia
 ~sexiguales|z4e|lo que tienen los dos que la llevan limpia
-~m43|m42|los dos primeros: aquí el protón, allí dos familias iguales
+~m43|m42|el mismo descuido en la condición de equilibrio
 ~m43|bmaslcolor|nace de esa lista de deseos
 ~m43|sexmismas|también le salen dos quarks up iguales
 ~relaciony|m43|le pide gauginos de unos miles de GeV
 ~relaciony|m42|le pide gauginos de alrededor de 10⁶ GeV
 ~relaciony|pliego|el nivel de hipercarga y los gauginos no se eligen por separado
 ~relacionp|protontres|ata las dos vías directas
-~m31k2|m42|el truco para quitar un quark up que sobra
+~m31k2|m43|un truco que allí no se puede usar
 ~m31k2|m31|es hija suya
 ~z4rmas|z4rmeta|la cumplen once cuerdas
 ~z4rmas|z4e|los que ya la tenían
 ~m45|dosocultas|donde falla
+~leymodo|m43|el sector de 1/6 da materia
+~leymodo|m30|el sector de 1/6 da materia
+~leymodo|sextos|la misma suma, vista en los contactos
+~leycrece|m30|su plano de 1/3 puede crecer
+~leyseleccion|d4quarks|dos argumentos que parten de la materia observada
+~leyseis|d6cierre|el mismo rival
+~leydosuno|nfamilias|la forma 2 + 1, no el número
+~leycuerda|sexe8|la misma red, con otro desplazamiento
+~leyfuerzas|ciclo6a|los mismos lazos, en las cargas
+~leyporque|padre10|el intento anterior
+~m43hijas|m42|hay que mirar antes lo que la hizo caer

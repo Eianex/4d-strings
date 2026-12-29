@@ -153,3 +153,7 @@ Quedan libres R10549–R10559.
 3. Resolver F = 0 en L2 no compensa mientras las dos familias pesadas sean iguales.
 
 **Datos** (en `agents/opus-5.5-high/data/`): `low_ky2_m39.json`, `low_ky2_split.json`, `low_ky2_base.json`, `low_ky2_a4_screen.json`, `low_ky2_hits.json`, `low_ky2_best.json`, `low_ky2_masses.json`, `low_ky2_triality.json`. **Programas:** `low_ky2_*.py`.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+**M41 y M42 quedan apartadas.** R10545 y R10546 caen: solo se había comprobado la parte de D = 0 de las cargas. Con las condiciones de todos los generadores ocultos, el último U(1) sigue entero y prohíbe las masas de Majorana (R10642, dos códigos de la misma línea). Además D = 0 obliga a que charm y top pesen lo mismo (R10561). Las cuerdas con dos neutrinos de Majorana por cargas eran dos, no tres.

@@ -133,3 +133,7 @@ El desplazamiento tiene dos formas: con giro derecho (1/3, −1/3, 0), como en M
 | R10487 | numerical | Shifts without a right turn on the fifth string: 37 cases examined, none clean |
 
 Programas: `z4r_shift_list.py`, `z4r_shift_scan.py`, `z4r_shift_count.cpp`, `z4r_shift_index.py`, `z4r_shift_classes.py`, `z4r_shift_hit.py`, `z4r_shift_vacuum.py`. Datos: `data/z4r_shift.json`.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+El conjunto de 39 valores de M45 no se comprobó con la parte de D = 0 de las raíces ocultas, ni se buscaron en él términos F solos. Con las dos condiciones queda un caso, de 19 valores y 4 escalas libres, que rompe el SU(4) oculto (R10647).

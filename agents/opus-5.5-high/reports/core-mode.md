@@ -181,3 +181,7 @@ R10709, R10713 y R10714 quedan libres.
 ## 9. Siguiente paso exacto
 
 Buscar un álgebra de la superficie con las tres clases W, A y Ā en la que W baje de +1/3 a 0 sin añadir a mano las 8 unidades. Primera prueba, barata: escribir las condiciones de ligadura de esa álgebra y ver si sus fantasmas aportan −1/3 en la clase W y 0 en A. Si aportan lo mismo en las tres clases, esta vía queda descartada. Encaja con core-order3.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+R10709, R10713 y R10714 siguen libres. La parte 5 pedía saber si los fantasmas de un álgebra de orden tres pueden bajar la clase W: con fantasmas libres, no (R10749, `core-order3.md`).

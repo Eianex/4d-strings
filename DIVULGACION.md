@@ -43,13 +43,23 @@ Con las 2 de siempre, el tiempo y la dirección de la marcha: 2 + 2 = **4**. La 
 
 ¿Pasaría con otro giro? Con media vuelta, una girada devuelve la deuda entera. Con un cuarto, nada. Con un quinto, ya no devuelve: debe. **Solo el tercio devuelve justo un tercio.** *Es una cuenta exacta; la hemos rehecho a mano.*
 
-### 4. Qué es nuestro y qué es del mundo
+### 4. La misma cuenta en los tres pasos
+
+Hay otra manera de contar que vale para los tres pasos a la vez. Dibuja el camino de una cuerda que sale y vuelve al punto de partida: es un tubo cerrado, un dónut. Tiene dos sentidos, a lo largo de la cuerda y a lo largo del tiempo. En cada uno, la vibración puede volver igual o cambiada por la operación. Contemos **maneras de cerrar el dónut**.
+
+1. No hay operación. Solo hay 1 manera. 24 ÷ 1 = 24 direcciones, y D = 26.
+2. Hay una operación que se repite cada 2. Una manera si solo cambia en el tiempo, y 2 si cambia a lo largo de la cuerda: 1 + 2. Quedan 24 ÷ (1 + 2) = 8, y D = 10.
+3. Se añade otra que se repite cada 3. Una manera si solo cambia en el tiempo, y 3 si cambia a lo largo de la cuerda: 1 + 3. Quedan 24 ÷ [(1 + 2) × (1 + 3)] = 2, y D = 4.
+
+La regla que lleva de un paso al siguiente es siempre la misma. Se cumple mientras la única energía por debajo de cero sea la de la cuerda que no gira. *Es exacto, pero es una identidad.* No conocemos una ley que exija esa condición, y un giro de cuartos de vuelta también la cumple y también deja 2.
+
+### 5. Qué es nuestro y qué es del mundo
 
 La cuenta dice qué pasa **si** la cuerda gira tercios. No dice que tenga que hacerlo. Ese giro lo ponemos nosotros, y hay cuerdas de cuatro dimensiones que giran cuartos de vuelta y también tienen materia.
 
 Lo que sí es del mundo: un electrón y un positrón de la misma mano sienten fuerzas distintas. Si quedaran más planos quietos, cada partícula aparecería con las dos manos y las mismas cargas, y eso no se ve. Con el giro de tercios y ese hecho, salen cuatro dimensiones. Sin suponer supersimetría, la pareja entre partículas que nadie ha observado.
 
-### 5. ¿Y el 2?
+### 6. ¿Y el 2?
 
 El 2 ya trabajó una vez: trajo a los compañeros. Pero en la ley aparece también un coste de 1/6, y 6 es 2 × 3. ¿Cómo se juntan?
 
@@ -68,9 +78,16 @@ Pide además que al repetirla seis veces todo vuelva a su sitio, **también los 
 
 Queda uno. Su energía es −1/2 + (2/3) ÷ 2 = −1/6: el 1/6 de la ley sale, no se pone. *Demostrado, con esas dos peticiones.* Que la naturaleza las haga sigue siendo una suposición.
 
-Hay otra pista, en las fuerzas. El color va con el 3 y la fuerza débil con el 2. Dentro del bloque matemático donde caben todas, la operación más corta que las deja separadas se repite cada seis veces, y es la hipercarga, la carga que conocemos. Es bonito, pero hay cuerdas con nuestras cargas que no la usan.
+**Otro camino, desde las fuerzas.** Vamos por pasos.
 
-### 6. Las tres familias
+1. El color va con el 3 y la fuerza débil con el 2.
+2. Dentro del bloque matemático donde caben todas las fuerzas, la operación más corta que deja separadas esas dos se repite cada 2 × 3 veces. Es una sola, y es la hipercarga, una carga que conocemos.
+3. Supongamos que la cuerda gira justo con ella. Si el espacio no notase el 2 o el 3, las fuerzas volverían a juntarse. Así que los nota los dos.
+4. Probamos dimensiones. Con 10, 8 y 6, la cuerda no existe o es inestable. **Con 4 existe y es estable en la primera aproximación.**
+
+Con el 2 solo, o con el 3 solo, caben 6 dimensiones. Hacen falta los dos. *En parte demostrado a mano y en parte calculado; un autor, sin revisar.* Lo que suponemos es el punto 3: hay cuerdas con tres familias y nuestras cargas que no giran con la hipercarga.
+
+### 7. Las tres familias
 
 El electrón tiene dos hermanos más pesados, el muón y el tau. Los quarks, igual. Son las tres **familias**.
 
@@ -83,7 +100,7 @@ El electrón tiene dos hermanos más pesados, el muón y el tau. Los quarks, igu
 
 *Calculado con dos programas del mismo autor.* **h la hemos elegido nosotros** entre 441 maneras: no hemos explicado el tres. Astra ha escrito un criterio que elige h sin mirar las familias, y acierta. Lo escribió después de ver los ejemplos, así que aún no cuenta como predicción.
 
-### 7. ¿Se nota en las masas?
+### 8. ¿Se nota en las masas?
 
 El giro de la ley tiene dos planos que giran igual y uno distinto. Por eso las copias de una partícula salen en **pareja** o **sueltas**. De ahí salen dos reglas:
 
@@ -92,16 +109,16 @@ El giro de la ley tiene dos planos que giran igual y uno distinto. Por eso las c
 
 ¿Explica eso una pesada y dos ligeras? Lo permite, no lo obliga. En M30, el quark doble pesado es el suelto. En M43 ocurre lo contrario: pesan los dos de la pareja, y saldría un quark charm tan pesado como el top. *Regla exacta mientras no se enciendan campos que también vayan en pareja.*
 
-### 8. ¿Qué podría desmentirlo?
+### 9. ¿Qué podría desmentirlo?
 
 Hoy, ningún experimento. Hemos buscado una predicción que valga para toda cuerda con este giro y no la hemos encontrado. El protón es el ejemplo: una cuerda le deja abierta una vía peligrosa para desintegrarse y otra, con el mismo giro, se la cierra. No haberla encontrado no demuestra que no exista.
 
-### 9. Lo que corregimos
+### 10. Lo que corregimos
 
 - Decíamos que la naturaleza escogería el giro con la energía de vacío más baja. **Lo retiramos.** La misma cuerda, escrita de otra manera, da otro número.
 - Decíamos que toda la materia paga 1/6. Eso necesita supersimetría. Sin ella, quarks y electrones no pagan nada y el 1/6 lo paga el Higgs, y no siempre. Tampoco un top tan pesado obliga al Higgs a nacer donde se paga.
 
-**Qué viene.** Cuatro preguntas, en orden. ¿Quién obliga a girar un tercio? ¿Por qué se le une el 2? ¿Por qué existe h? ¿Y cómo se hicieron enormes las dos direcciones quietas?
+**Qué viene.** Cuatro preguntas, en orden. ¿Quién obliga a girar un tercio? ¿Por qué se le une el 2, o sea, por qué giraría la cuerda con la hipercarga? ¿Por qué existe h? ¿Y cómo se hicieron enormes las dos direcciones quietas?
 
 ## 29 de diciembre (duodécima entrada): lo que nos dicen un electrón, un quark y un positrón sobre las dimensiones
 

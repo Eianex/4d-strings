@@ -6158,7 +6158,7 @@ def test_r10780_r10912_stored_data_of_integration_59():
     assert best["never massive"] == 0 and best["hidden never massive"] == 0
 
 
-def test_r10820_r10970_stored_data_of_integration_60():
+def test_r10820_r11031_stored_data_of_integration_60():
     """Integration 60: one still direction per three turned, pairs and singles, three families."""
     from fractions import Fraction as F
     from itertools import combinations_with_replacement, product
@@ -6201,6 +6201,25 @@ def test_r10820_r10970_stored_data_of_integration_60():
         ((1, 1, 2), True, F(-1, 6)),
         ((1, 2, 2), False, F(-1, 12)),
     ]
+
+    # R11020, R11021: still directions = 24 x negative energy / ways to close the torus.
+    # Partners: two antiperiodic ways with vacuum -1/2 at eight directions, one periodic with 0.
+    def ways_and_energy(planes):  # number of planes turned by thirds, 0 to 4; None: no turn
+        plain = 2 * F(1, 2)
+        if planes is None:
+            return 3, plain
+        return 3 * (1 + 3), plain + 3 * 2 * (F(1, 2) - F(planes, 6))  # width three, 2 x vacuum
+
+    for planes, still_left in ((None, 8), (3, 2), (2, 4), (1, 6)):
+        ways, energy = ways_and_energy(planes)
+        assert 24 * energy / ways == still_left
+    assert [ways_and_energy(x)[1] for x in (None, 3, 2)] == [1, 1, 2]
+    # R11029: det(1 - g) for a turn in sixths; one class shared by both sides has no lattice
+    size = {1: 1, 2: 3, 3: 4}
+    dets = [size[a] * size[b] * size[c] for a, b, c in ((1, 1, 1), (1, 1, 2), (1, 2, 2), (2, 2, 2))]
+    assert dets == [1, 3, 9, 27]
+    # R11027: gravity in six dimensions asks for H - V = 244
+    assert 432 - 188 == 544 - 300 == 244
 
     # R10920: right charges of the fields by power, a cubic term adds to (1, 1, 1)
     fields = [(0, (6, 0, 0)), (0, (0, 6, 0)), (0, (0, 0, 6))]
@@ -6321,5 +6340,7 @@ def test_r10820_r10970_stored_data_of_integration_60():
     rules = (base / "core_rules.txt").read_text()
     assert "6 z.P = power mod 6 for all 448 massless fields" in rules
     assert "'QLu*d*': 144}" in rules
+    steps = (base / "core_three.txt").read_text()
+    assert "turn (0, 1, 1, 2)/4: T = 6 x 3 - 6 = 12" in steps  # the same 2 without the prime 3
     halves = (base / "core_nosusy.txt").read_text()
     assert "(1, 0, 5): 2, (1, 2, 3): 2, (3, 0, 3): 4" in halves  # R10915

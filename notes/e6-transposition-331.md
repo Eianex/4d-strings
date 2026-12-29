@@ -7857,7 +7857,7 @@ En todo D = 4 con supersimetría derecha, espacio + compañeros + carga común =
 4. **Giro de orden 3, él solo.** Por dirección, con su compañero: quieta −(1/24 + 1/48) = −1/16; girada 1/3, +(1/72 + 1/144) = +1/48. Un tercio exacto, y 4/p − 1 = 1/p solo con p = 3. Vacío de un sector con giros de 1/3: −(D − 4)/12. Es cero si y solo si hay una quieta por cada tres giradas: **8 ÷ (1 + 3) = 2** (R10928).
 5. Con cargas distintas a igual helicidad (R8380) y un solo generador, dos o más planos quietos no valen (R2451, de Astra, con cualquier fase): queda D = 4 y aparecen 1/72 y 1/144 (R10929). Sin supersimetría, orden 6 ni estado sin masa. **Impuesto: el orden 3 y que actúe solo.** Contraejemplos sin él: (0, 1, 1, 2)/4 y R9591.
 
-**Puente de Astra al 2 (suyo, #130; lista rehecha en la prueba).** Si g² tiene orden 3 y vacío 0, queda un plano quieto. Los giros de g son 1/6 o 1/3: (1, 1, 1), (1, 1, 2) y (1, 2, 2) sobre 6. Sobre espinores, orden seis pide suma par: solo (1, 1, 2)/6, vacío −1/6. Los otros tienen orden 12 y vacíos −1/4 y −1/12. El orden seis exacto se impone.
+**Puente de Astra al 2 (suyo, #130; lista rehecha en la prueba).** Si g² tiene orden 3 y vacío 0, queda un plano quieto. Los giros de g son 1/6 o 1/3: (1, 1, 1), (1, 1, 2) y (1, 2, 2) sobre 6. Sobre espinores, orden seis pide suma par: solo (1, 1, 2)/6, vacío −1/6. Los otros tienen orden 12 y vacíos −1/4 y −1/12. Sin giro izquierdo, det(1 − g) = 1, 3 y 9 en rango 6 y solo el segundo tiene red: el orden seis en espinores no es allí una hipótesis más (R11029).
 
 | potencia | vacío | lo que ve |
 |---|---|---|
@@ -7870,11 +7870,13 @@ En todo D = 4 con supersimetría derecha, espacio + compañeros + carga común =
 - M27 no contradice R2455 de Astra: sus cargas ya son fraccionarias sin girar (R10924).
 - R10913 a R10915: el único estado observado que podría ser el de R2454 es el doblete de Higgs, y no está obligado a estar en el sector del generador. En M27 el up usa el de la potencia 3.
 
-## 418. El 2 y el 3 desde las fuerzas (R10880 a R10891)
+## 418. El 2 y el 3 desde las fuerzas (R10880 a R10891, R11026 a R11031)
 
 - El elemento de orden mínimo de E₈ que deja SU(3) y SU(2) separados tiene orden 6 y es único, exp(2πiY) (R10885; lista rehecha en el diagrama afín). Única también por energía: R2452, de Astra.
 - Una potencia que actúa solo a la izquierda devuelve las 480 cargas de E₈ × E₈ (R10886). Con el elemento en los dos E₈, sin giro izquierdo, un generador y fuerzas finales iguales a su centralizador: giro derecho de orden 6, (1, 1, 2)/6 o (1, 2, 3)/6 (R10888). (1, 4, 5)/12 es la misma cuerda que la primera hasta donde se ha mirado (R10887). Dos Q iguales sin girar eligen la primera (R10889).
-- **Primer fallo:** las cargas observadas no obligan. M20 y M21 giran con orden 3.
+- **Segunda ruta a D = 4 (`core_three.py`, R11026).** Impuesto: supercuerda a la derecha, exp(2πiY) en los dos E₈ y nada más a la izquierda, ninguna potencia sola a la izquierda, sin taquiones y un plano de espacio. D = 10: una potencia queda sola. D = 8 y D = 6 con orden múltiplo de 6: o no hay red, o taquión (R11028: −1/6 y −1/3 en (1/2, 1/6); −1/4 y −1/3 en (1/2, 1/3)). Con el 2 solo como signo de los espinores, taquión de −1/2 (R11030). D = 4 con (1, 1, 2)/6: ninguno, si se conserva la supersimetría (R11031). Ni supersimetría ni violación de C son entradas.
+- **Hacen falta los dos primos.** Con uno solo hay D = 6: H − V = 432 − 188 = 544 − 300 = 244 (R11027; controles).
+- **Primer fallo:** las cargas observadas no obligan a ese elemento. M20 y M21 giran con orden 3, y R180 es D = 6 con otro. Astra encuentra por su cuenta los taquiones de −1/6 y −1/3; su certificado está pendiente.
 - **Corrección:** «el vacío más bajo» no tiene razón física (R10891). Cambia R10847 y R10907 en lo que se lee de ellos, no en sus listas.
 
 ## 419. Pareja y suelta (R10881 a R10884, R10960 a R10970)
@@ -7922,9 +7924,28 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 | M27 | apartado, sin cambio | sirve de laboratorio |
 | M30, M43, M2 | candidatos, sin cambio | |
 
+## 422. Una cuenta para los tres pasos (R11020 a R11025)
+
+`core_three.py`. **Quietas = 24 × (energía negativa sumada sobre las maneras de cerrar el toro) ÷ (número de maneras que no se anulan)** (R11020). Una operación de orden primo p = 2 o 3 multiplica las maneras por 1 + p.
+
+| lado | maneras | energía negativa | quietas |
+|---|---|---|---|
+| 24 bosones | 1 | 1 | 24 |
+| con compañeros | 1 + 2 | 1 | 8 |
+| y (0, 1, 1, 1)/3 | (1 + 2) × (1 + 3) | 1 | 2 |
+| y (0, 0, 1, 1)/3 | 12 | 2 | 4 |
+| y (0, 1, 1, 2)/6 | 36 | 3 | 2 |
+| y (0, 1, 1, 2)/4 | 12 | 1 | 2 |
+| bosones en ciclos 1, 2, 3 y 6 | 12 | 4 | 8 |
+
+- Es una identidad. Lo que elige es «energía negativa total 1», que se impone; (0, 1, 1, 2)/4 la cumple sin el 3 (R11021). De los nueve giros, solo esos dos no tienen sector girado bajo cero (R11023). M30 y M43 lo tienen y son consistentes.
+- Con 24 bosones y orden 2 × 3 sin sector bajo cero: 2, 4, 6 y 12 direcciones de orden 1, 2, 3 y 6, única (R11022). Sin espín.
+- El 3 de las clases es el número de planos; el giro de tercios es el único que trata igual los tres y sus mezclas, y su fase es la clase (R11024). Va de D = 4 al 3, no al revés.
+- **Corrección:** R9591 tiene dos clases, no tres (R11025).
+
 ## Siguiente paso
 
-**Lo primero (el tres; `core-three`, en marcha, sin conclusiones).** Qué obliga a un giro de orden 3 en el lado de 8 direcciones: ver si la carga común W, A, Ā y ese giro son el mismo 3 con M1, M20 y R9591. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Entre las 441: cargas enteras, k_Y/k₂ = 5/3, tres familias, campos que unan las copias y masa up a primer orden. **(Comprobación; `core-check`, en marcha, sin conclusiones)** Cinco enunciados de la ley, con un tercer programa. **(h, libre)** Partir del pegado de E₆³ × A₂² con su S₃ (Astra, R2457) y poner g, sin suponer h. **(Masas, libre, corta)** En la cuerda de 692 campos, si un término con campos sueltos une la pareja de Q del sector 0 con una de tripletes del sector 2. **(Mitades, libre)** Si algo obliga a que las tres familias caigan en una sola mitad.
+**Lo primero (qué exige «energía negativa total 1»; `core-one`, en marcha, sin conclusiones).** Un principio que lo pida, o el caso que lo tumbe. **(El elemento de la cuerda, libre)** Cambiar exp(2πiY) por el elemento izquierdo de M20 y buscar una cuerda de D = 6 sin taquiones: si no la hay, la segunda ruta deja de depender de ese elemento. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Entre las 441: cargas enteras, k_Y/k₂ = 5/3, tres familias, campos que unan las copias y masa up a primer orden. **(Comprobación; `core-check`, en marcha, sin conclusiones)** Cinco enunciados de la ley, con un tercer programa. **(h, libre)** Partir del pegado de E₆³ × A₂² con su S₃ (Astra, R2457) y poner g, sin suponer h. **(Masas, libre, corta)** En la cuerda de 692 campos, si un término con campos sueltos une la pareja de Q del sector 0 con una de tripletes del sector 2. **(Mitades, libre)** Si algo obliga a que las tres familias caigan en una sola mitad.
 
 Anteriores (29 de diciembre, duodécima entrada): **Lo primero (la partición; `core-split`, en marcha, sin conclusiones).** En las cuerdas de D = 4 con el giro (1/6, 1/6, 1/3) y con (1/3, 1/3, 1/3), qué observable distingue 1/72 + 1/144 del 1/48 sin partir. Si ninguno, la ley termina en el paso 4. **(Familias; `core-families`, en marcha, sin conclusiones)** Tres como 2 + 1 con cargas enteras en E₈ × E₈ × E₆. **(Sin supersimetría, libre)** Con cargas distintas a igual mano, ¿puede un Higgs del sector sin girar dar masa directa a tres familias de sectores girados? Si la suma de potencias lo impide, el paso 5 tendría un hecho físico detrás. **(Los dos lados, libre, en papel)** Qué tipos de red de D = 4 de R7911 admiten en un mismo elemento un bloque interno y un trío intercambiado; después, un solo espectro. **(Tamaños, libre)** Una causa común para «dos transversales» y «dos hojas llenan cuatro». **(Hijas de M43, laboratorio, libre)** La parte de raíces de D = 0 con `root_d_term.py`.
 

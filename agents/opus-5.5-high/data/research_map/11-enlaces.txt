@@ -484,6 +484,9 @@
 ~leytercio|leydos|dos caminos a las mismas dos direcciones
 ~leytercio|leypasos|los mismos cuatro números, con otra lectura
 ~leyminimo|leyhiper|el mismo elemento
+~leydesdefuerzas|leydos|dos caminos independientes al 4
+~leydesdefuerzas|leyminimo|parte de ese elemento
+~leymaneras|ciclo6a|los lazos dejan 8 movimientos, y la cuenta dice por qué
 ~leyhiggs|m30|su top usa el sector de los tercios
 ~leyhiggs|m27|su Higgs del top nace en otro sector
 ~leypareja|m30|aquí la pesada es la suelta

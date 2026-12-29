@@ -7655,9 +7655,128 @@ Neutrinos medianos: M41, 1200 y 67 eV; M42, 29 y 2,7 eV. Con tantas escalas libr
 
 **Vacíos buenos: ninguno.**
 
+## 403. La ley 26 → 10 → 4: qué está en marcha
+
+Centro desde el 29 de diciembre (`CONSTRUCCION.md`). Notación: energías de vacío por dirección; una dirección transversal son un bosón y su fermión.
+
+| paso | primera excitación | deuda por dirección | cociente | D |
+|---|---|---|---|---|
+| 1 | 1 | 1/24 | 24 | 26 |
+| 2 | 1/2 | 1/24 + 1/48 = 1/16 | 8 | 10 |
+| 3 | 1/6 | 1/24 + 1/48 + 1/72 + 1/144 = 1/12 | 2 | 4 (hipótesis) |
+
+Cuatro informes: `core-mode`, `core-order3`, `core-two`, `core-bridge`. Un autor cada uno, sin revisión externa; al integrar se han vuelto a correr sus programas y coinciden. El tercer paso **no** es todavía una ley: el giro está impuesto.
+
+## 404. R10740 a R10750: la regla de los pasos y dónde se acaba
+
+`core_order3.py`. Un campo libre con modos desplazados t de vuelta tiene energía e(t) = −1/24 + t(1 − t)/4 si es bosón y −e(t) si es fermión (por dirección real).
+
+**Regla (R10740).** Girar 1/p más y cambiar de tipo multiplica e por 1/p. Giro a giro, solo p = 2 y 3; para 5 y 7, solo en promedio sobre los giros.
+
+- p = 2: bosón −1/24 → fermión −1/48.
+- p = 3: bosón −1/24 → fermión −1/72; fermión −1/48 → bosón −1/144.
+
+**Límites.**
+- El operador S que lleva 1/24 y 1/48 a 1/72 y 1/144 cierra un álgebra N = 2 con c = 6, pero lleva índice de espacio-tiempo: no puede imponerse como ligadura (R10741).
+- Los cuatro términos solos dan D = 6, con el fermión de 1/3 (R10742). D = 4 pide además dos planos (1/6, 1/3) de energía cero (R10743, R10744).
+- La trialidad de SO(8) con (−1)^F genera A₄, sin elementos de orden seis (R10745). La regla de suma de las clases W, A, Ā tampoco es trialidad (R10750).
+- El número crítico sigue en 15 = 6 + 3 + 6: los fantasmas no fijan D = 4 (R10747), y fantasmas libres de orden tres no devuelven la gravedad (R10749).
+
+## 405. R10700 a R10712: qué es la excitación de 1/6 y por qué se pierde la gravedad
+
+`core_mode_*.py`, sector torcido (1/6, 1/6, 1/3), vacío NS −1/6.
+
+- El estado sin masa es el modo **fermiónico del plano de 1/3**. Los dos modos bosónicos de 1/6 y el taquión se eliminan (R10700). Con el fundamental de Ramond, de una helicidad, forma un multiplete quiral (R10701).
+- Que el vacío sea menos el primer modo fermiónico equivale a t₃ = t₁ + t₂, la condición de supersimetría: **no singulariza 1/6** (R10702).
+- Primer nivel masivo: 1/√6 del primer nivel de la cuerda, en dos copias, una por plano de 1/6 (R10705).
+- La helicidad la fija el lado derecho; la carga, el izquierdo (R10706, R10708). M43: Q, u, 2 d, L, e netos. M30: 2 Q̄, 2 d̄, 2 ē.
+- Acoplos cúbicos de esos estados: solo 1/6 + 1/3 + 1/2 = 1; 130 de 264 en M43 y 234 de 640 en M30 (R10707).
+- **Primer fallo (R10712).** Si el tercer paso congela c = 8 a peso 1/3, como 26 → 10 congela 16, quedan tres clases, W (+1/3), A y Ā (0). Sobrevive un multiplete quiral y el vector sin masa se va a +1/3.
+
+## 406. R10720 a R10729: por qué queda un plano quieto
+
+Dos argumentos distintos.
+
+**La cuenta de Astra (R2449, suya).** Sobre los elementos de orden seis sin medias vueltas, exigir que el primer modo fermiónico pague el vacío y que ningún bosón cueste menos deja (0, 1/6, 1/6, 1/3). Lo segundo no es una condición de consistencia: T⁴/Z₆ no la cumple. Lo primero, solo, admite (1,1,1,3)/8, sin plano quieto (R10724).
+
+**R10722, R10723, R10729.** Un giro de Spin(8) que fija un vector en cada espinor está en el toro de G₂, y deja 8, 4 o 2 direcciones quietas, nunca 6 ni 0. Con las dos clases de supercarga, {S, Q} = p obliga a un plano quieto común a todos los sectores.
+
+> **Principio de selección (R10729).** Heterótica, lado derecho girado por las potencias de un solo giro que conserva una supercarga de cada clase, y materia con cargas distintas de las de su antipartícula de igual helicidad ⇒ dos direcciones quietas, las dos grandes: D = 4.
+
+La última hipótesis es un hecho observado. Usa R2451, de Astra. No es una deducción de D = 4 desde la consistencia: 10 y 6 son consistentes, sin esa materia.
+
+**Límites.** El gravitón viene solo del sector sin girar, y al 1/6 la relatividad no le obliga a no tener masa (R10721). El plano de 1/3 puede crecer sin límite en M30, M31, M42 y M44; en M36 y M41 ningún campo no torcido da una dirección plana; los de 1/6 no la tienen en ninguna de las siete (R10726, R10727).
+
+## 407. R10760 a R10772: los tres pasos, en fuerzas
+
+`core_bridge.py`. **Es la pieza central.**
+
+**Dentro de E₈ (R10764, simbólico).** El producto de los ciclos de 2, 3 y 6 es conjugado de exp(2πiY), con Y la hipercarga de SU(5). Los ciclos pares llevan la fase exp(πi/d) que los mete en SU(d) (precisión de Astra, R2452, en su rama). Ella encuentra también que es la única clase de orden seis de E₈ con energía 5/12 por bloque (suyo, preliminar).
+
+| paso | elemento | queda | aparece | vacío izquierdo |
+|---|---|---|---|---|
+| 1 | 1 | E₈ | – | −1 |
+| 2 | su cubo, de orden 2 | E₇ × SU(2) | la débil | −1/2 |
+| 3 | él mismo, de orden 6 | SU(6) × SU(3) × SU(2) | el color | −1/6 |
+
+Solo con la parte de orden 3, su cuadrado, queda E₆ × SU(3). El doblete de quarks siente los dos primos, y su hipercarga es 1/6. La cuenta del vacío: 1/8 + 2/9 + 35/72 = 5/6 y −1 + 5/6 = −1/6. Rehecha a mano.
+
+**La cuerda (R10765, R10766).** Izquierda E₈ × E₈ × E₆, el elemento en los dos E₈; derecha (1/6, 1/6, 1/3). Vacío −1/6 en los dos lados, 692 campos quirales, sin anomalía ni taquión. El número de sector es la clase de SU(6): 6 · 15 · 20 neutro es 1 + 2 + 3 = 6.
+
+**Los planos (R10760 a R10763).** Entre las rotaciones de red de tres planos con vacío −1/6 solo (0, 1/3, 1/3) y (1/6, 1/6, 1/3) son supersimétricas. La red de los cuatro planos intercambiables de Leech, A₂ × D₄, no admite el giro; A₂⁴ dentro de E₈ sí: gira un plano e intercambia los otros dos.
+
+**Primer fallo: las familias.**
+- Fuerzas en los dos bloques (niveles 2, 2, 10/3): cargas enteras, y el intercambio de los bloques deja **cero familias netas** (R10768).
+- Fuerzas en un bloque, k_Y = 5/3: 18 Q netos, con cargas desplazadas −a/6 en el sector a (R10767). Cargas enteras en un bloque pedirían k_Y = 17/3.
+- En toda cuerda de este giro sin giro izquierdo hay como mucho dos copias iguales: tres familias piden dos orígenes, 2 + 1 (R10769). Aquí son sextetes 2 + 1 y solo el solitario, del sector 1, tiene masa de primer orden (R10770).
+- El cambio de marco de R10763 tiene los cuadrados de la mezcla tribimáxima. Sin enlace con leptones establecido, y esa mezcla con θ₁₃ = 0 está excluida (R10772, heurístico).
+
+| | impuesto | deducido | contraejemplo o fallo |
+|---|---|---|---|
+| regla de los pasos | girar y cambiar de tipo | 1/48, 1/72, 1/144; solo 2 y 3 | D = 6 con los cuatro términos solos |
+| un plano quieto | heterótica, un giro, dos clases de supercarga, materia observada | D = 4 | sin la materia, 10 y 6 |
+| fuerzas | E₈ × E₈ × E₆ y dónde actúa el elemento | SU(2), SU(3), hipercarga | familias |
+| gravedad | congelar c = 8 | materia quiral | se pierde el gravitón |
+
+## 408. R10560 a R10567 y R10642 a R10644: M41 y M42, apartados
+
+**Corrección (R10642; refuta R10545 y R10546, sustituye R10548).** La condición D = 0 tiene una ecuación por cada generador oculto, no solo por los de Cartan. Con todas, ningún conjunto par de M41 o M42 rompe el último U(1): (L H_u)² tiene carga 4 y las masas de Majorana quedan prohibidas. Segundo código, al integrar: `root_d_term.py`. En cada una queda exactamente un U(1), que solo sienten dos cuartetes (+1) y dos anticuartetes (−1).
+
+- D = 0 fuerza además el valor que hace charm = top a primer orden (R10561), y no hay ū ni Q̄ que se lleven una copia (R10563).
+- **Regla de las copias (R10562, simbólico).** Un desplazamiento añadido que conmuta con el giro conserva o quita juntas dos copias con igual momento izquierdo y sector.
+- En 1784 filas con k_Y ≤ 1,665, M41, M42 y N1 son las únicas que rompen B − L, y solo por la parte de cargas (R10564). R10544 pasa de tres cuerdas a dos.
+- M46 y M47 (k_Y = 3/2): una familia pesada, sin cargas sueltas; B − L intacta (R10565) para toda paridad de orden dos del toro (R10680).
+
+## 409. R10580 a R10586, R10644 a R10646 y R10660 a R10663: M43 y sus hijas
+
+- **Corrección.** Hay conjuntos con la parte de cargas de D = 0 que cumplen fuerzas (0,5, factor 3) y protón a 10¹⁰ y 3·10¹⁰ GeV, con gauginos y higgsinos cerca de 3 TeV (R10580). Pero los 18 guardados encienden dos componentes de un mismo multiplete oculto; en el final, la parte de raíces de D no es cero (R10644; tamaños 2,0 y 4,9 en `root_d_term.py`). **«Fuerzas y protón juntos» no está establecido.**
+- Con SO(8) oculta entera y D = 0 completa hay conjuntos con una escala libre, ninguno con cero (R10645). El mejor cumple el protón y falla las fuerzas por 1,76 (R10646).
+- Las 384 paridades dejan los mismos tres Q y tres u, con dos quarks up iguales (R10582). Son copias (R10660).
+- Hijas con un desplazamiento de orden 3: 9187 filas (R10661). En las primeras 1894, 21 cumplen por cargas paridad, neutrinos, parejas con masa y B − L rota, y al menos 18 tienen un solo quark up pesado (R10662). El informe dice 18 + 3; el fichero, 19 + 2. Ocho de 16 conservan SO(8) o SO(10) oculta (R10663). Falta la parte de raíces de D = 0.
+- C1, hija de M46: k_Y = 5/3, por cargas todo menos 88 estados fraccionarios sin confinar (R10681).
+
+## 410. R10620 a R10624, R10647 y R10648: la simetría Z4R
+
+359 espectros de las madres 2, 3 y 4 con SU(3) o SU(5) oculta compensada carga a carga (R10620). En la madre 4, 52 de 132 examinadas: ninguna con Z4R limpia, diez sin decidir (R10624). Madres 2 y 3, sin mirar. M45: su SU(3) con cuatro sabores confina con W = 0 (R10623, heurístico); su único caso con D = 0 completa rompe la SU(4) (R10647), y ninguno conserva una SU(3) (R10648).
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| ley 26 → 10 → 4 | **abierto, centro del trabajo** | gravedad, familias y un principio que imponga el giro |
+| cuerda de R10765 | en reserva | familias |
+| M43 | candidato, como laboratorio | dos up iguales; fuerzas con D = 0 completa |
+| M30, M2 | candidatos, sin cambio | |
+| M42, M41, N1 | apartados | R10642, R10561 |
+| hijas de M43, C1 | abiertas | parte de raíces de D = 0 |
+| M45, M46, M47 | en reserva | R10647, R10680 |
+| Z4R con un desplazamiento más | abierto | madres 2 y 3 |
+
+**Vacíos buenos: ninguno.**
+
 ## Siguiente paso
 
-**Lo primero (`m43-proton`, en marcha, sin conclusiones).** En el conjunto de M43 que salga: valores menos rango de cargas (`first_value.py`). Si da 0 o 1, T_em/T₃ con sus masas frente a 8/3; si da más, un subconjunto con D = 0 y 0 o 1 escalas libres antes de resolver nada. **(Z4R; `z4r-mothers`, en marcha, sin conclusiones)** Madres 2, 3 y 4, con un filtro previo: SU(3) o SU(5) oculto con la materia compensada carga a carga. **(k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en marcha, sin conclusiones)**. **(M42, libre, corta)** ¿Hay un anti-u impar que se lleve uno de los dos up iguales con un valor, como el 373 en la hija de M31 (R10465)?
+**Lo primero (familias; `core-families`, en marcha, sin conclusiones).** Conservar el elemento de R10764 y romper el intercambio de los dos bloques E₈, que es lo que da cero familias netas: buscar tres como 2 + 1, con cargas enteras. Punto de partida posible: los pares de elementos distintos, uno por bloque, que Astra lista en R2453 (en su rama; consistencia sin comprobar). **(Gravedad y tercer paso; `core-complete`, en marcha, sin conclusiones)** Qué completa las clases W, A y Ā sin perder el vector ni el gravitón. **(Los dos lados a la vez; `core-both`, en marcha, sin conclusiones)** **(Hijas de M43, laboratorio, libre)** Antes que nada, la parte de raíces de D = 0 con `root_d_term.py`.
+
+Anteriores (29 de diciembre, décima entrada): **Lo primero (`m43-proton`, en marcha, sin conclusiones).** En el conjunto de M43 que salga: valores menos rango de cargas (`first_value.py`). Si da 0 o 1, T_em/T₃ con sus masas frente a 8/3; si da más, un subconjunto con D = 0 y 0 o 1 escalas libres antes de resolver nada. **(Z4R; `z4r-mothers`, en marcha, sin conclusiones)** Madres 2, 3 y 4, con un filtro previo: SU(3) o SU(5) oculto con la materia compensada carga a carga. **(k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en marcha, sin conclusiones)**. **(M42, libre, corta)** ¿Hay un anti-u impar que se lleve uno de los dos up iguales con un valor, como el 373 en la hija de M31 (R10465)?
 
 Anteriores (29 de diciembre, novena entrada): **Lo primero (k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en cola).** Sobre las 449 hipercargas guardadas de N(A₄⁶) − A₂ y después las otras colocaciones de color y SU(5): (1) sector de cada copia de Q y u, y fuera las que tengan dos en el mismo con un solo H_u (R10549); (2) contar los términos de menor orden del top con `equal_families` de `low_ky2_masses.py`; (3) solo entonces D = 0, (L H_u)² permitido y fuerzas con gauginos a 3 TeV. **(M42, libre, corta)** ¿Permite D = 0 los valores un poco mayores que bajan sus neutrinos a 1 eV? **(`colour-24`, `z4r-shift` y `guarded-build`, en marcha, sin conclusiones)** **(Simetría residual, de Astra)** El carácter de orden 6 entero en los pesos de una cuerda con dos parejas Q.
 

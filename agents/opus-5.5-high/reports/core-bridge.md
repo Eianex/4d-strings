@@ -220,3 +220,9 @@ Conservar g y romper el intercambio de los dos bloques, que es lo que da cero fa
 ## 10. Estado para el mapa
 
 - Cuerda del elemento común (E8 × E8 × E6, g en los dos E8): **en reserva**. Explica las cargas; no da tres familias.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+- **Paso 1 de 3.1, precisión de Astra (R2452, en su rama).** Para un ciclo de longitud par d, la permutación sola tiene determinante −1 y no está en SU(d). Hay que tomar el levantamiento con la fase exp(πi/d). Con él, los valores propios son los del desplazamiento ρ/d que usa el informe, y el resto de la cuenta no cambia.
+- Astra encuentra además que, entre las 20 clases de E8 de orden exactamente seis, solo la de R10764 tiene energía 5/12 por bloque. Es suyo y preliminar. Que el elemento sea único no fija cómo se lee Y sobre la materia.
+- `core_bridge.py` se ha repetido y da el mismo fichero de datos. La suma 1/8 + 2/9 + 35/72 = 5/6 está rehecha a mano.

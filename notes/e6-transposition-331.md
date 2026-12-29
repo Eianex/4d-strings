@@ -7752,7 +7752,7 @@ Solo con la parte de orden 3, su cuadrado, queda E₆ × SU(3). El doblete de qu
 - **Corrección.** Hay conjuntos con la parte de cargas de D = 0 que cumplen fuerzas (0,5, factor 3) y protón a 10¹⁰ y 3·10¹⁰ GeV, con gauginos y higgsinos cerca de 3 TeV (R10580). Pero los 18 guardados encienden dos componentes de un mismo multiplete oculto; en el final, la parte de raíces de D no es cero (R10644; tamaños 2,0 y 4,9 en `root_d_term.py`). **«Fuerzas y protón juntos» no está establecido.**
 - Con SO(8) oculta entera y D = 0 completa hay conjuntos con una escala libre, ninguno con cero (R10645). El mejor cumple el protón y falla las fuerzas por 1,76 (R10646).
 - Las 384 paridades dejan los mismos tres Q y tres u, con dos quarks up iguales (R10582). Son copias (R10660).
-- Hijas con un desplazamiento de orden 3: 9187 filas (R10661). En las primeras 1894, 21 cumplen por cargas paridad, neutrinos, parejas con masa y B − L rota, y al menos 18 tienen un solo quark up pesado (R10662). El informe dice 18 + 3; el fichero, 19 + 2. Ocho de 16 conservan SO(8) o SO(10) oculta (R10663). Falta la parte de raíces de D = 0.
+- Hijas con un desplazamiento de orden 3: 9187 filas (R10661). En las primeras 1894, 21 cumplen por cargas paridad, neutrinos, parejas con masa y B − L rota, y 19 tienen un solo quark up pesado (R10662; recuento en la sección 416). Ocho de 16 conservan SO(8) o SO(10) oculta (R10663). Falta la parte de raíces de D = 0.
 - C1, hija de M46: k_Y = 5/3, por cargas todo menos 88 estados fraccionarios sin confinar (R10681).
 
 ## 410. R10620 a R10624, R10647 y R10648: la simetría Z4R
@@ -7772,9 +7772,87 @@ Solo con la parte de orden 3, su cuadrado, queda E₆ × SU(3). El doblete de qu
 
 **Vacíos buenos: ninguno.**
 
+## 411. La ley en su mejor forma (R10844 a R10849, R10909)
+
+`core_left.py`, `core_nosusy.py`. Repetidos al integrar. Un autor, sin revisar.
+
+1. Cuerda cerrada: 24 a cada lado, D = 26.
+2. Electrones: exp(2πiJ) = −1 pide una operación de orden 2. Un lado recibe compañeros en la hoja de mundo, D = 10. Impuesto: que el espín 1/2 nazca de ellos.
+3. Quarks: un lado con compañeros tiene c = 3(10 − D)/2 interno, 9 en D = 4 y menos por encima. SU(3) con tripletes pide 8/2 + 8/4 = 6, SU(2) con dobletes 3/2 + 3/3 = 5/2, U(1) 3/2: **10** (Dixon, Kaplunovsky y Vafa, leído en hep-th/0108230; cuenta rehecha). El otro lado se queda con 24 (R10844, R10845).
+4. Cargas distintas a igual helicidad (violación de C): D = 4 por R8220/R8380, sin supersimetría, o por R10729 con un solo giro que conserva las dos supercargas. Ninguna de las dos rutas pone condición al lado izquierdo (R10849).
+5. Giro (0, 1/6, 1/6, 1/3): impuesto. Tres maneras de llegar, y ninguna lo deduce de un hecho observado:
+   - el vacío más bajo de los nueve giros supersimétricos (R10847);
+   - sin supersimetría, giro solo derecho y vacío más bajo entre cuarenta (R10907); sin lo primero gana (1/6, 1/6, 1/6), con −1/4;
+   - **Astra, R2454 (suyo, en su rama):** generador de orden vectorial seis, un estado NS sin masa con un oscilador positivo y sin momento interno, violación de C y generador cíclico único (R2451) ⇒ (0, 1, 1, 2)/6 y vacío −1/6. Sin supersimetría y sin fijar el vacío. El orden y ese estado son hipótesis.
+
+En todo D = 4 con supersimetría derecha, espacio + compañeros + carga común = −1/6 y la materia cuesta 1/(2·3) (R10848). **(1/6)/(1/12) = 2 es una comprobación**: repartir 1/24 entre dos direcciones usa que son dos. Ningún hecho probado pide los dos primos en el giro: (1, 1, 2)/4 y los de orden 8 dan 24 familias netas en la construcción estándar (R10846).
+
+## 412. R10780 a R10793: el final de la escalera y la carga común
+
+- B(a + k/p) = −B(a)/p obliga a que p divida a 6k²: 0 → 1/2, 0 → 1/3, 1/2 → 1/6, 1/3 → 1/6 y nada más (R10780).
+- V₈ − S₈ = W χ₁ + A χ₃ + Ā χ₃̄. El campo cúbico de R10710 es la carga común de los tres planos (R10782); A − Ā = −η θ₁ cuenta materia menos antimateria, y los escalares se cancelan (R10785).
+- Completar W, A, Ā con un solo lado tiene solución única, la supercuerda de D = 10 (R10783). Con los dos, 9 = 1 + 8 y los 8 no son únicos (R10784).
+- El vector sin masa solo está en el sector 0, la materia en los seis. El sector torcido implica el no torcido: gravitón y materia de 1/6 en la misma cuerda (R10788).
+- **Giro solo derecho.** |R*/R| divide a det(1 − g): 1 para (0, 0, 1/6, 1/6), sin red a ningún desplazamiento (R10789); 3 para (0, 1/6, 1/6, 1/3), R = E₆ e izquierda = Niemeier menos A₂ (R10790). **No es condición de la ley:** M1 tiene rango 18, gira la izquierda con orden 2, y cumple D = 4, tres familias y c = 0, 0, 0 (R10840). Con un solo giro y sin tamaños neutros, la izquierda gira con orden 2 como mucho (R10841).
+
+## 413. R10900 a R10910: sin supersimetría
+
+- Ramond da 0 plano a plano: el fermión sin masa no fija D, y 3/8 = (10 − D)/16 es D = 4 reescrito (R10900). En la carga común la materia gasta (m − 2)²/(8m), 1/24 solo con m = 3 (R10901).
+- q = ±1/2 si y solo si los giros suman un entero (R10902). Contraejemplo a que tengan que sumarlo: R9591, con 3/2.
+- Higgs entre dos fermiones de la misma mitad de h: |q| = 1, gasta 1/6. De mitades distintas: 0 (R10903).
+- **Primer fallo (R10906).** «La materia cuesta 1/6» cae: en 610, 7 de los 8 acoplos up permitidos usan q = 0. En M27 los 740 estados escalares gastan 1/6 (R10905).
+- El vacío −1/6 permitido a la derecha en la mitad 1 es un taquión posible, que solo quita la izquierda (R10908). La ley no dice nada de la energía del vacío a un lazo.
+
+## 414. R10800 a R10812: el tercer paso en los dos lados
+
+| potencia | ciclos izquierdos | vacío izq. | sueltas | vacío der. | quietas der. |
+|---|---|---|---|---|---|
+| 1 | 24 de 1 | −1 | 24 | −1/2 | 8 |
+| g³ | 8 de 1, 8 de 2 | −1/2 | 8 | **0** | 4 |
+| g² | 6 de 1, 6 de 3 | −1/3 | 6 | 0 | 2 |
+| g | 2 de 1, 2, 3 y 6 | −1/6 | 2 | −1/6 | 2 |
+
+- **Primer fallo:** el orden 2 del generador no es el que trae los fermiones (R10800).
+- Estado 1/6 × 1/6. En E₈ × E₈ × E₆: 36 puntos × 2 osciladores = 72 = (3, 2; 6) + (6; 3, 2), quiral, sin desplazamiento añadido; 612 de 692 campos sin conjugado (R10804, R10811). En A₂¹¹: los dos osciladores son los neutros del octeto de SU(3) a nivel 6, y el contenido es autoconjugado (R10802).
+- (puntos)² × det I = 3888 en las dos, con det 3888 y 3: no las une ninguna dirección plana sin torcer (R10805).
+- En A₂¹¹ el oscilador neutro sin masa y la quiralidad se excluyen (R10810). Las tres copias iguales vienen de la fase cúbica de g⁶ (R10808, R10809).
+- **R7922, título corregido:** «vectorial» vale para las cargas de la red fija.
+
+## 415. R10860 a R10871: qué puede ser grande
+
+- Momento continuo conservado = quieto en los dos lados (R10860). Tamaños neutros: 24 × 2 = 48 en el plano quieto, 0 en los girados solo a la derecha (R10864).
+- Cerrar el plano quieto es consistente a todo tamaño (R10863): **«quieta» implica «puede ser grande», no «es grande»** (R10865).
+- Un plano girado igual a los dos lados puede ser grande como cono: el par (0, 0) es su propia órbita modular (R10862). Corrige la frase de `core-two`.
+- 2 + 2 = 4 (encuentros) y 2 + 24/12 = 4 son cuentas independientes: 3, 3, 3 frente a 25, 9, 3 (R10866). La dinámica está discutida en la bibliografía.
+- Movimiento interno más ligero: α′M²/4 = 2/3, a todo valor de los 48 tamaños (R10870).
+
+## 416. Impuesto, deducido y estados
+
+| | impuesto | deducido | contraejemplo o fallo |
+|---|---|---|---|
+| D = 10 en un lado | espín 1/2 de compañeros en la hoja | 8 direcciones | – |
+| el otro lado, 24 | fuerzas en la cuerda cerrada, acoplo débil | 10 > 9 | D-branas, sin cubrir |
+| D = 4 | violación de C observada e hipótesis de R8220 | 2 direcciones, 3 planos | solo con violación de P: R8382, R8383 |
+| 1/72 + 1/144 | orden seis y un estado NS (Astra), o vacío más bajo | los ángulos | orden 4 y 8 dan materia de una mano |
+| grande | expansión inicial | – | plano quieto en un toro de cualquier tamaño |
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| ley 26 → 10 → 4 | **abierta, centro del trabajo** | causa del paso 5; familias |
+| giro solo derecho | en reserva | clase útil, no condición |
+| tercer paso en un solo lado | descartado | R10783 |
+| cuerda E₈ × E₈ × E₆ | abierta | familias |
+| permutación de A₂¹¹ | en reserva | sin quiralidad propia ni color |
+| M1 | abierta, laboratorio | R10840; siguen sus dos neutrinos sin masa |
+| M43, M30, M2 | candidatos, sin cambio | |
+
+**R10662, recuento cerrado: 19 y 2.** El contenido 156 estaba contado por la paridad guardada como mejor. Con la que conserva su SO(8) tiene un solo quark up pesado.
+
 ## Siguiente paso
 
-**Lo primero (familias; `core-families`, en marcha, sin conclusiones).** Conservar el elemento de R10764 y romper el intercambio de los dos bloques E₈, que es lo que da cero familias netas: buscar tres como 2 + 1, con cargas enteras. Punto de partida posible: los pares de elementos distintos, uno por bloque, que Astra lista en R2453 (en su rama; consistencia sin comprobar). **(Gravedad y tercer paso; `core-complete`, en marcha, sin conclusiones)** Qué completa las clases W, A y Ā sin perder el vector ni el gravitón. **(Los dos lados a la vez; `core-both`, en marcha, sin conclusiones)** **(Hijas de M43, laboratorio, libre)** Antes que nada, la parte de raíces de D = 0 con `root_d_term.py`.
+**Lo primero (la partición; `core-split`, en marcha, sin conclusiones).** En las cuerdas de D = 4 con el giro (1/6, 1/6, 1/3) y con (1/3, 1/3, 1/3), qué observable distingue 1/72 + 1/144 del 1/48 sin partir. Si ninguno, la ley termina en el paso 4. **(Familias; `core-families`, en marcha, sin conclusiones)** Tres como 2 + 1 con cargas enteras en E₈ × E₈ × E₆. **(Sin supersimetría, libre)** ¿Qué condición de consistencia pone las tres familias en la misma mitad de h, como en M27 y 610? **(Los dos lados, libre, en papel)** Qué tipos de red de D = 4 de R7911 admiten en un mismo elemento un bloque interno y un trío intercambiado; después, un solo espectro. **(Tamaños, libre)** Una causa común para «dos transversales» y «dos hojas llenan cuatro». **(Hijas de M43, laboratorio, libre)** La parte de raíces de D = 0 con `root_d_term.py`.
+
+Anteriores (29 de diciembre, undécima entrada): **Lo primero (familias; `core-families`, en marcha, sin conclusiones).** Conservar el elemento de R10764 y romper el intercambio de los dos bloques E₈, que es lo que da cero familias netas: buscar tres como 2 + 1, con cargas enteras. Punto de partida posible: los pares de elementos distintos, uno por bloque, que Astra lista en R2453 (en su rama; consistencia sin comprobar). **(Gravedad y tercer paso; `core-complete`, en marcha, sin conclusiones)** Qué completa las clases W, A y Ā sin perder el vector ni el gravitón. **(Los dos lados a la vez; `core-both`, en marcha, sin conclusiones)** **(Hijas de M43, laboratorio, libre)** Antes que nada, la parte de raíces de D = 0 con `root_d_term.py`.
 
 Anteriores (29 de diciembre, décima entrada): **Lo primero (`m43-proton`, en marcha, sin conclusiones).** En el conjunto de M43 que salga: valores menos rango de cargas (`first_value.py`). Si da 0 o 1, T_em/T₃ con sus masas frente a 8/3; si da más, un subconjunto con D = 0 y 0 o 1 escalas libres antes de resolver nada. **(Z4R; `z4r-mothers`, en marcha, sin conclusiones)** Madres 2, 3 y 4, con un filtro previo: SU(3) o SU(5) oculto con la materia compensada carga a carga. **(k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en marcha, sin conclusiones)**. **(M42, libre, corta)** ¿Hay un anti-u impar que se lleve uno de los dos up iguales con un valor, como el 373 en la hija de M31 (R10465)?
 

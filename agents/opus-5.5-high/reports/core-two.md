@@ -1,8 +1,8 @@
-**Decisión del 4D que cambia:** qué hay que pedir a la tercera cuerda para que queden dos direcciones. No hace falta poner el 2: sale de pedir que sobrevivan las **dos clases** de carga supersimétrica con el **mínimo** posible. Lo que sigue puesto a mano es ese mínimo y que el plano quieto sea grande.
+**Decisión del 4D que cambia:** qué hay que pedir a la tercera cuerda para que queden dos direcciones. No hace falta poner el 2. Sale de dos peticiones: que sobrevivan las **dos clases** de carga supersimétrica, y que la materia de una mano lleve cargas distintas de las de su antipartícula. La segunda es un hecho observado, no una ley deducida.
 
 # CORE-2: por qué solo dos traslaciones
 
-`opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10720 a R10728. Rama `opus-5.5-high/core-two`. Un autor, nadie lo ha revisado. Los criterios de selección previos (dos mínimos; R2449) son de Astra; la pista de la trialidad, del coordinador.
+`opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10720 a R10729. Rama `opus-5.5-high/core-two`. Un autor, nadie lo ha revisado. Los criterios de selección previos (dos mínimos; R2449) son de Astra; la pista de la trialidad, del coordinador.
 
 ## 1. Una página
 
@@ -33,17 +33,19 @@ La supercuerda de Green y Schwarz tiene dos clases de carga supersimétrica: 8 *
 
 El 2 es entonces la menor cantidad de supersimetría completa. Es la propuesta de la trialidad del coordinador, demostrada, con su significado físico.
 
+4. Para elegir el 2 entre 8, 4 y 2 basta un hecho observado: **a igual mano, partícula y antipartícula llevan cargas distintas**. Con 8 o 4 direcciones quietas eso no puede pasar (apartado 6). Con 2, sí.
+
 ### Impuesto y deducido
 
 | Enunciado | Tipo | Confianza |
 |---|---|---|
 | Partir de la supercuerda (8 a la derecha) y de un solo giro | IMPUESTO | – |
 | Que sobreviva una carga de cada clase | IMPUESTO | – |
-| Que sobreviva el mínimo, en vez de 4 u 8 | IMPUESTO | – |
-| Que el plano quieto sea grande y no un círculo pequeño | IMPUESTO | – |
+| Partícula y antipartícula de igual mano llevan cargas distintas | IMPUESTO, observado | – |
+| Quedan 2 direcciones y no 4 u 8, y esas 2 son grandes | DEDUCIDO de lo anterior | *demostrado a mano, sin revisar* |
 | Existe un plano sin girar, el mismo en todos los sectores | DEDUCIDO | *demostrado a mano y comprobado con código* |
 | Direcciones quietas: 8, 4 o 2; nunca 6 ni 0 | DEDUCIDO | ídem |
-| Con orden 6, el mínimo y vacío −1/6 (dentro de esa clase): solo (0, 1, 1, 2)/6 | DEDUCIDO | *comprobado con código* |
+| Con orden 6, dos direcciones y vacío −1/6 (dentro de esa clase): solo (0, 1, 1, 2)/6 | DEDUCIDO | *comprobado con código* |
 | Las otras seis no son traslaciones en el sector girado | DEDUCIDO del giro | *comprobado con código* |
 | Las otras seis no pueden crecer nunca | **FALSO en general** | *comprobado con código*: ver 5 |
 
@@ -116,7 +118,8 @@ En el sector 3 el plano de 1/3 no gira (3 × 1/3 = 1). Hay cuatro direcciones qu
 | Una carga de cada clase | – | sí | **no** | sí | sí |
 | Y además el mínimo | – | no | no | **no** | **sí** |
 | Gravitón que se propaga | sí | sí | sí | sí | sí, y es el menor: con 1 dirección no hay |
-| Quiralidad | – | sí | – | sí | sí: no separa 4 de 2 |
+| Las dos manos distintas | – | sí | – | sí | sí: no separa 4 de 2 |
+| Cargas distintas a igual mano (apartado 6) | – | **no** | – | **no** | **sí** |
 | Sin traslación sobrante en todos los sectores, orden 6 | – | sin giro | – | sí, (1, 1)/6 | **no** |
 
 La última fila es el control que más cuesta: esa regla elegiría D = 6. La tercera fila sale de la función de partición: los momentos continuos dan una potencia de Im τ, y el intercambio de los dos ciclos del toro mezcla sectores, así que la potencia es la misma en todos. Por eso D − 2 no pasa del menor número de quietas comunes a los dos lados.
@@ -146,18 +149,58 @@ La última fila es el control que más cuesta: esa regla elegiría D = 6. La ter
 
 ## 6. Veredicto
 
-**Principio de selección, con sus hipótesis.** (i) Supercuerda a la derecha; (ii) un solo giro; (iii) sobrevive al menos una carga de cada clase; (iv) sobrevive el mínimo; (v) lo que puede ser grande es grande. Entonces D − 2 = 2.
+### El principio (R10729)
 
-- (iii) da el plano, y es física: el álgebra {S, Q} = p completa.
-- **El 2 sigue entrando en (iv) y (v).** (iv) es «N = 1 en vez de N = 2», y sin él D = 6 vale igual. (v) es el tamaño del plano quieto, que en la cuerda es un número libre.
-- **La izquierda no participa.** Son 24 bosones sin espinores: la trialidad no le dice nada. Solo necesita no girar el mismo plano. Que su permutación deje 2 hebras sueltas es compatible, pero no lo exige nadie.
+**Hipótesis.**
 
-**Qué añade a la ley.** El paso 2 → 3 no es «el vector sin masa» otra vez. Es: 8 → 2, el menor número que mantiene vivas a la vez las dos clases de carga y la traslación que forman. El orden 6 con vacío −1/6 da entonces los ángulos (0, 1/6, 1/6, 1/3), y con ellos los cuatro términos.
+1. Cuerda heterótica, con la supercuerda a la derecha.
+2. A la derecha actúan solo las potencias de un giro (y, si se quiere, el signo (−1)^F, que no gira planos).
+3. Ese giro conserva una carga S y una carga Q.
+4. Hay materia que, a igual mano, lleva cargas distintas de las de su antipartícula.
 
-**Prueba que lo tumbaría.** Un giro único que conserve una carga de cada clase y deje 0 o 6 direcciones quietas. Buscado en 12 472 clases: no hay. La demostración lo excluye.
+**Conclusión.** Hay exactamente dos direcciones transversales quietas y las dos son grandes: **D = 4**.
+
+**Prueba, por pasos.**
+
+1. Por 3, las direcciones quietas son 8, 4 o 2.
+2. **Ningún plano quieto puede ser pequeño.** Si lo fuera, se podría cambiar a la vez el signo del espín en ese plano y el de la mano en el espacio. El número de signos cambiados es par, así que GSO lo admite. La masa, las cargas izquierdas y la fase del giro no cambian, porque el giro no actúa en ese plano. Cada estado tendría un gemelo de la otra mano con las mismas cargas, en contra de 4. Astra lo probó con (0, 0, 1, 1)/6 (R2451); aquí se usa para cualquier plano quieto, y esa extensión es mía.
+3. Quedan D = 10, 6 o 4, según sean 8, 4 o 2.
+4. En D = 10 y D = 6 la antipartícula tiene la **misma** mano, por CPT (R8380, `origin.md`). Las cargas de una mano son entonces iguales a sus conjugadas, en contra de 4. Queda D = 4. Hacer pequeño el único plano quieto (D = 2) cae por la misma razón.
+
+El paso 4 es necesario. «Materia de una sola helicidad» se dice mirando desde cuatro dimensiones. En D = 6, con el segundo plano grande, (0, 0, 1, 1)/6 sí tiene materia con mano. Lo que no tiene es partícula y antipartícula distintas a igual mano.
+
+**Qué no hace falta.** Ni el mínimo ni «lo que puede ser grande es grande»: los dos salen de 4.
+
+**Qué papel tiene el 2 × 3.** No elige las dos direcciones: (0, 1, 1, 1)/3, de orden 3, también las deja y también admite materia con mano. Elige **los ángulos**. Con dos direcciones quietas y orden 6 quedan (0, 1, 1, 2)/6 y (0, 1, 2, 3)/6. El vacío −1/6 se queda con el primero, y con él vienen los cuatro términos.
+
+**Es necesario, no suficiente.** Que quede un solo plano permite la materia con mano; no la garantiza. La cuerda de A₂¹¹ sin desplazar tiene ese giro y sus dos manos llevan las mismas cargas (R7922).
+
+### Comparación de candidatos
+
+| Candidato | ¿Descarta D = 6? | ¿Descarta cero planos quietos? | Qué le falta |
+|---|---|---|---|
+| Los cuatro términos solos (R10742) | no: (0, 0, 1, 1)/6 | – | elegir entre 4 y 6 |
+| Compensación y ningún bosón más barato (R2449) | sí, en orden 6 | solo en orden 6 | un motivo físico: no es de consistencia |
+| Dos mínimos iguales (Astra) | sí, con 1/6 | solo con 1/6 | depende del lenguaje |
+| Trialidad, o una carga de cada clase | no | sí | elegir el menor |
+| Rigidez: nada interno crece | no | no | no elige, y no siempre se cumple |
+| **Una carga de cada clase + cargas distintas a igual mano** | **sí** | **sí** | el segundo punto es un dato |
+
+Con el teorema anterior (R8220) comparte el hecho observado y la conclusión. Allí D = 8 caía por una anomalía y hacía falta suponer materia de quarks. Aquí cae sola, porque un giro que conserva las dos clases no puede dejar seis direcciones quietas. A cambio se pide supersimetría al giro; R8220 no la pedía.
+
+### Dónde el 2 sigue siendo una entrada
+
+- **En la hipótesis 4.** La materia con mano es un dato del mundo, medido ya en cuatro dimensiones. El principio dice que ese dato y D = 4 van juntos, no por qué el mundo es así. R7914 sigue en pie: ninguna condición de consistencia elige D = 4 por sí sola.
+- **En la hipótesis 3.** Nada obliga a que el giro conserve las dos clases de carga. Un segundo elemento puede romper la supersimetría después.
+- **La izquierda no participa.** Son 24 bosones sin espinores: la trialidad no le dice nada. Solo necesita no girar el mismo plano. Que su permutación deje 2 hebras sueltas es compatible, pero nada lo exige.
+
+**Qué añade a la ley.** El paso 2 → 3 no es «el vector sin masa» otra vez. Es 8 → 2: el único número de direcciones quietas que mantiene las dos clases de carga y permite distinguir materia de antimateria a igual mano.
+
+**Prueba que lo tumbaría.** Una cuerda con las hipótesis 1 a 3, D distinta de 4 y cargas distintas a igual mano. En los 12 472 giros mirados ninguno conserva las dos clases con 0 o 6 direcciones quietas; el resto lo excluye la prueba de arriba.
 
 ## 7. Límites
 
+- El principio de R10729 es una prueba a mano, de un autor. R2451, R8380 y R10742 se citan, no se han rehecho.
 - Un solo generador; vacíos a nivel árbol; puntos racionales.
 - El apartado 5 usa solo campos sin torcer. El tamaño infinito se decide con ternas, en siete cuerdas elegidas.
 - El producto de octoniones y el álgebra del cono de luz son literatura; la equivalencia con «una carga de cada clase» es deducción mía, sin revisar. No sé si está publicada en esta forma.
@@ -170,18 +213,20 @@ La última fila es el control que más cuesta: esa regla elegiría D = 6. La ter
 | R10720 | numerical | *With the 6A permutation on the left and the right turn (0,1,1,2)/6, two of the eight collective left motions pair with the right plane as spacetime and the other six are charges (levels 2, 3, 6 on A2^11); with 6A on both sides all eight are translations and D can reach 10* |
 | R10721 | symbolic | *The graviton of the third step comes only from the untwisted sector; the 1/6 excitation carries no right spacetime index, so Lorentz invariance does not force it to be massless as it does in steps 1 and 2* |
 | R10722 | symbolic | *A turn of Spin(8) has equal characters on the vector and both spinors iff it lies in the torus of G2, iff it fixes a vector in each spinor; it then leaves 8, 4 or 2 directions still, never 6 or 0* |
-| R10723 | heuristic | *Selection principle for D − 2 = 2: one kinematical and one dynamical light-cone supercharge survive a single turn, and the minimum of them; minimality and the large size of the still plane remain inputs* |
+| R10723 | symbolic | *If a single right turn keeps one kinematical and one dynamical light-cone supercharge, a still transverse plane is forced by {S, Q} = p, common to all sectors; which of 8, 4 or 2 is not fixed by this* |
 | R10724 | symbolic | *The balance rule of R2449 fixes one kind of supercharge only: (1,1,1,3)/8 passes it with no still plane. "No cheaper boson" is not a consistency condition (T4/Z6); triality with order 6 and vacuum −1/6 replaces it* |
 | R10725 | numerical | *The left 6A and the right turn (0,1,1,2)/6 share the angles 1/6 and 1/3: 16 real untwisted flat directions, and on the Z6-I model of A2^11 four of the six inner directions can decompactify* |
 | R10726 | numerical | *In M30, M31, M42 and M44 the untwisted fields of the 1/3 plane have commuting flat directions that decompactify it; in M43 one direction exists and that one alone has no infinite-size limit* |
 | R10727 | numerical | *In M36 and M41 no untwisted field gives a flat direction; in all seven strings looked at the two 1/6 planes have none* |
 | R10728 | symbolic | *No supersymmetric turn of order 6 with one still plane keeps all three inner planes moving in every twisted sector (odd + odd is even)* |
 
-R10729 a R10739 quedan libres.
+| R10729 | symbolic | *Heterotic string, right side acted on by the powers of one turn that keeps one light-cone supercharge of each kind, and matter whose charges differ from those of its antiparticle at equal handedness: exactly two still directions, both large, D = 4. The last hypothesis is an observed input (uses R2451, R8380)* |
+
+R10730 a R10739 quedan libres.
 
 ## 9. Siguiente paso exacto
 
-Buscar qué obliga al **mínimo** (hipótesis iv). Candidato concreto: el control (0, 0, 1, 1)/6 deja un segundo plano quieto, y al hacerlo pequeño las familias salen con sus espejos. Comprobar si «materia distinta de su espejo tras hacer pequeño todo lo que no es espacio» se puede escribir como una condición sobre las cargas S y Q, sin nombrar D. Si se puede, (iii) y (iv) serían una sola condición. Si no, el 2 entra por la quiralidad, que es un dato.
+Quitar la hipótesis 4 como dato. Pregunta concreta: en la cuerda de A₂¹¹ con el giro (0, 1, 1, 2)/6, qué condición sobre el lado izquierdo obliga a que las dos manos lleven cargas distintas. Sin desplazamiento no ocurre, y el primer desplazamiento que lo permite es de orden 18 (R7922, R7923). Si alguna condición de consistencia exigiera ese desplazamiento, D = 4 saldría sin mirar la materia.
 
 ## 10. Comprobaciones hechas
 

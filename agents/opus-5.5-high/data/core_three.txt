@@ -1,0 +1,99 @@
+== steps
+still directions n = 24 x E / T.  T = ways to close the torus, E = minus the sum of the vacuum energies over those ways
+bosons only:
+   step 1, nothing turned: T = 1, E = 1, n = 24
+   cycles 1 and 2, eight of each: T = 3, E = 2, n = 16
+   cycles 1, 2, 3, 6, two of each: T = 12, E = 4, n = 8
+superstring side, eight directions with their partners:
+   turn (0, 0, 0, 0)/1: T = 1 x 3 - 0 = 3, energies {'not turned': '-1'}, n = 24 x 1 / 3 = 8
+   turn (0, 1, 1, 1)/3: T = 4 x 3 - 0 = 12, energies {'not turned': '-1', 'power 1': '0'}, n = 24 x 1 / 12 = 2
+   turn (0, 0, 1, 1)/3: T = 4 x 3 - 0 = 12, energies {'not turned': '-1', 'power 1': '-1'}, n = 24 x 2 / 12 = 4
+   turn (0, 0, 0, 1)/3: T = 4 x 3 - 0 = 12, energies {'not turned': '-1', 'power 1': '-2'}, n = 24 x 3 / 12 = 6
+   turn (0, 1, 1, 2)/6: T = 12 x 3 - 0 = 36, energies {'not turned': '-1', 'power 1': '-2', 'power 2': '0', 'power 3': '0'}, n = 24 x 3 / 36 = 2
+   turn (0, 1, 2, 3)/6: T = 12 x 3 - 12 = 24, energies {'not turned': '-1', 'power 1': '0', 'power 2': '-1', 'power 3': '0'}, n = 24 x 2 / 24 = 2
+   turn (0, 1, 1, 2)/4: T = 6 x 3 - 6 = 12, energies {'not turned': '-1', 'power 1': '0', 'power 2': '0'}, n = 24 x 1 / 12 = 2
+   turn (0, 0, 1, 1)/2: T = 3 x 3 - 3 = 6, energies {'not turned': '-1', 'power 1': '0'}, n = 24 x 1 / 6 = 4
+ways for a prime p: {2: 3, 3: 4, 5: 6, 7: 8} (1 with only time turned + p with space turned)
+== bosons
+   order 1: directions by order of their turn {1: 24}; still 24, D = 26
+   order 2: directions by order of their turn {1: 8, 2: 16}; still 8, D = 10
+   order 3: directions by order of their turn {1: 6, 3: 18}; still 6, D = 8
+   order 4: directions by order of their turn {1: 4, 2: 4, 4: 16}; still 4, D = 6
+   order 5: directions by order of their turn {1: 4, 5: 20}; still 4, D = 6
+   order 6: directions by order of their turn {1: 2, 2: 4, 3: 6, 6: 12}; still 2, D = 4
+   order 8: directions by order of their turn {1: 2, 2: 2, 4: 4, 8: 16}; still 2, D = 4
+   order 9: directions by order of their turn {1: 2, 3: 4, 9: 18}; still 2, D = 4
+   order 16: directions by order of their turn {1: 1, 2: 1, 4: 2, 8: 4, 16: 16}; still 1, D = 3
+   three E8, thirds in each, minus sign on two of them: {1: 2, 2: 4, 3: 6, 6: 12}
+== zero
+one whole turn shared by 1 equal planes, 1/1 each: vacuum -1/2, still directions 6, D = 8
+one whole turn shared by 2 equal planes, 1/2 each: vacuum 0, still directions 4, D = 6
+one whole turn shared by 3 equal planes, 1/3 each: vacuum 0, still directions 2, D = 4
+one whole turn shared by 4 equal planes, 1/4 each: vacuum 0, still directions 0, D = 2
+   (0,1,1,1)/3: vacuum of the turned sectors {1: '0'}  none below zero: True
+   (0,1,1,2)/4: vacuum of the turned sectors {1: '0', 2: '0'}  none below zero: True
+   (0,1,2,3)/6: vacuum of the turned sectors {1: '0', 2: '-1/6', 3: '0'}  none below zero: False
+   (0,1,1,2)/6: vacuum of the turned sectors {1: '-1/6', 2: '0', 3: '0'}  none below zero: False
+   (0,1,2,3)/7: vacuum of the turned sectors {1: '-1/14', 2: '-1/14', 3: '-1/14'}  none below zero: False
+   (0,1,2,3)/8: vacuum of the turned sectors {1: '-1/8', 2: '0', 3: '-1/8', 4: '0'}  none below zero: False
+   (0,1,3,4)/8: vacuum of the turned sectors {1: '0', 2: '-1/4', 3: '0', 4: '0'}  none below zero: False
+   (0,1,4,5)/12: vacuum of the turned sectors {1: '-1/12', 2: '-1/6', 3: '-1/4', 4: '0', 5: '-1/12', 6: '0'}  none below zero: False
+   (0,1,5,6)/12: vacuum of the turned sectors {1: '0', 2: '-1/3', 3: '0', 4: '-1/6', 5: '0', 6: '0'}  none below zero: False
+   thirds only, by number of still planes: {0: '1/6', 1: '0', 2: '-1/6', 3: '-1/3', 4: '-1/2'}
+   two half turns (0,1,1,0)/2, (0,0,1,1)/2, (0,1,0,1)/2: 0
+== classes
+plain states of the untwisted sector (fermions, charges +-1/2 in the three planes, q = their sum):  forces q = 3/2, matter q = -1/2, antimatter q = 1/2
+   (1,1,1)/3, sum 1: phases {'matter': ['1/3', '1/3', '1/3'], 'antimatter': ['2/3', '2/3', '2/3'], 'forces': ['0']}; matter apart from antimatter True, one phase per class True; massless scalars by power {1: 'matter', 2: 'antimatter'}
+   (1,1,2)/4, sum 0: phases {'matter': ['1/2', '1/4', '1/4'], 'antimatter': ['3/4', '3/4', '1/2'], 'forces': ['0']}; matter apart from antimatter False, one phase per class False; massless scalars by power {1: 'matter', 2: 'antimatter+matter', 3: 'antimatter'}
+   (1,2,3)/6, sum 0: phases {'matter': ['1/2', '1/3', '1/6'], 'antimatter': ['5/6', '2/3', '1/2'], 'forces': ['0']}; matter apart from antimatter False, one phase per class False; massless scalars by power {1: 'matter', 2: 'antimatter+matter', 3: 'antimatter+matter', 4: 'antimatter+matter', 5: 'antimatter'}
+   (1,1,2)/6, sum 0: phases {'matter': ['2/3', '1/6', '1/6'], 'antimatter': ['5/6', '5/6', '1/3'], 'forces': ['0']}; matter apart from antimatter True, one phase per class False; massless scalars by power {1: 'matter', 2: 'matter', 3: 'antimatter+matter', 4: 'antimatter', 5: 'antimatter'}
+   (1,2,3)/7, sum 0: phases {'matter': ['4/7', '2/7', '1/7'], 'antimatter': ['6/7', '5/7', '3/7'], 'forces': ['0']}; matter apart from antimatter True, one phase per class False; massless scalars by power {1: 'matter', 2: 'matter', 3: 'antimatter', 4: 'matter', 5: 'antimatter', 6: 'antimatter'}
+   (1,2,3)/8, sum 0: phases {'matter': ['5/8', '1/4', '1/8'], 'antimatter': ['7/8', '3/4', '3/8'], 'forces': ['0']}; matter apart from antimatter True, one phase per class False; massless scalars by power {1: 'matter', 2: 'matter', 3: 'antimatter', 4: 'antimatter+matter', 5: 'matter', 6: 'antimatter', 7: 'antimatter'}
+   (1,3,4)/8, sum 0: phases {'matter': ['1/2', '3/8', '1/8'], 'antimatter': ['7/8', '5/8', '1/2'], 'forces': ['0']}; matter apart from antimatter False, one phase per class False; massless scalars by power {1: 'matter', 2: 'antimatter+matter', 3: 'matter', 4: 'antimatter+matter', 5: 'antimatter', 6: 'antimatter+matter', 7: 'antimatter'}
+   (1,4,5)/12, sum 0: phases {'matter': ['7/12', '1/3', '1/12'], 'antimatter': ['11/12', '2/3', '5/12'], 'forces': ['0']}; matter apart from antimatter True, one phase per class False; massless scalars by power {1: 'matter', 2: 'matter', 3: 'antimatter+matter', 4: 'matter', 5: 'antimatter', 6: 'antimatter+matter', 7: 'matter', 8: 'antimatter', 9: 'antimatter+matter', 10: 'antimatter', 11: 'antimatter'}
+   (1,5,6)/12, sum 0: phases {'matter': ['1/2', '5/12', '1/12'], 'antimatter': ['11/12', '7/12', '1/2'], 'forces': ['0']}; matter apart from antimatter False, one phase per class False; massless scalars by power {1: 'matter', 2: 'antimatter+matter', 3: 'matter', 4: 'antimatter+matter', 5: 'matter', 6: 'antimatter+matter', 7: 'antimatter', 8: 'antimatter+matter', 9: 'antimatter', 10: 'antimatter+matter', 11: 'antimatter'}
+   (1,0,1)/2, sum 0: phases {'matter': ['1/2', '0', '1/2'], 'antimatter': ['1/2', '0', '1/2'], 'forces': ['0']}; matter apart from antimatter False, one phase per class False; massless scalars by power {1: 'antimatter+matter'}
+   (1,1,1)/2, sum 3/2: phases {'matter': ['0', '0', '0'], 'antimatter': ['1/2', '1/2', '1/2'], 'forces': ['0']}; matter apart from antimatter True, one phase per class False; massless scalars by power {1: '-'}
+   half turn of the three planes: phase of q = 3/2, -1/2, 1/2, -3/2: ['3/4', '3/4', '1/4', '1/4'] -> 3/2 with -1/2: forces and matter in ONE class (3 + 1 = 4)
+   M1, common charge of its 272 stored left-handed fields (sum of the right charges, in sixths): {6: 272} -> all matter
+   turns of SU(3) that commute with every mixing of the three planes: diag(z, z, z) with z^3 = 1 -> 1, 1/3, 2/3 of a turn; its phase on q is q/3
+== join
+R = lattice of the purely right momenta of the turned planes.  Without left turn |R*/R| divides det(1 - g), and det / |R*/R| is a square (number of vacua squared)
+  even lattices with |R*/R| = 1 need rank 0 mod 8; |R*/R| = 3 needs rank 2 or 6 mod 8; 3 x 3 needs rank 0 or 4 mod 8; Z9 needs rank 0 mod 8 (Gauss sums, below)
+     classes 1: rank mod 8 in [0]
+     classes Z3: rank mod 8 in [2, 6]
+     classes Z3 x Z3: rank mod 8 in [0, 4]
+     classes Z9: rank mod 8 in [0]
+   (0,1,1,1)/6: det 1, |R*/R| allowed by the square [1], by the rank []; vacuum -1/4; order on spinors 12 (Astra)
+   (0,1,1,2)/6: det 3, |R*/R| allowed by the square [3], by the rank [3]; vacuum -1/6; order on spinors 6 (Astra)
+   (0,1,2,2)/6: det 9, |R*/R| allowed by the square [1, 9], by the rank []; vacuum -1/12; order on spinors 12 (Astra)
+   (0,2,2,2)/6: det 27, |R*/R| allowed by the square [3, 27], by the rank [3, 27]; vacuum 0; order on spinors 3 (Astra)
+== six
+   D = 8, turned planes ('1/6',), order 6: det(1 - g) = 1, keeps supersymmetry False; NO lattice: |R*/R| = 1 at rank 2
+   D = 6, turned planes ('1/2', '1/3'), order 6: det(1 - g) = 12, keeps supersymmetry False; lattice exists
+   D = 6, turned planes ('1/2', '1/6'), order 6: det(1 - g) = 4, keeps supersymmetry False; lattice exists
+   D = 6, turned planes ('1/3', '1/4'), order 12: det(1 - g) = 6, keeps supersymmetry False; NO lattice: the quarter-turn plane splits off, |R*/R| = 1 or 2 at rank 2
+   D = 6, turned planes ('1/3', '1/6'), order 6: det(1 - g) = 3, keeps supersymmetry False; NO lattice: |R*/R| = 3 at rank 4
+   D = 6, turned planes ('1/4', '1/6'), order 12: det(1 - g) = 2, keeps supersymmetry False; NO lattice: the plane of 1/6 splits off, |R*/R| = 1 at rank 2
+   D = 6, turned planes ('1/6', '1/6'), order 6: det(1 - g) = 1, keeps supersymmetry True; NO lattice: |R*/R| = 1 at rank 4
+   D = 6, turned planes ('1/12', '5/12'), order 12: det(1 - g) = 1, keeps supersymmetry False; NO lattice: |R*/R| = 1 at rank 4
+   and if the other left directions are allowed to turn (no extra shift), exp(2 pi i Y) in both E8:
+     D = 8, right turn ('1/6',): left turns that match the levels []
+     D = 6, right turn ('1/6', '1/6'): left turns that match the levels [('cannot share classes: no lattice',), ('1/5', '2/5', 'cannot share classes: no lattice')]
+== hyper
+one prime alone, supersymmetric turn:
+   only the 3: exp(4 pi i Y) in both E8, right turn (0,0,1,1)/3 on A2 + A2: classes 9, tachyons 0, vector fields 188, matter fields by sector {0: 162.0, 1: 135.0, 2: 135.0}, H = 432, H - V = 244 (anomaly-free with one tensor: 244); neutral 0
+   only the 2: exp(6 pi i Y) in both E8, right turn (0,0,1,1)/2 on D4: classes 4, tachyons 0, vector fields 300, matter fields by sector {0: 224.0, 1: 320.0}, H = 544, H - V = 244 (anomaly-free with one tensor: 244); neutral 0
+both primes, exp(2 pi i Y) in both E8, the two turns of D = 6 that have a lattice (none keeps supersymmetry), with both signs of the spinors:
+   (0,0,1/2,1/6) on D4, sign 0: level matching True, tachyons (sector, energy) {(1, '-1/6'): 36, (2, '-1/3'): 9, (4, '-1/3'): 9, (5, '-1/6'): 36}, vector fields 120
+   (0,0,1/2,1/6) on D4, sign 1: level matching True, tachyons (sector, energy) {(1, '-1/6'): 36, (2, '-1/3'): 9, (4, '-1/3'): 9, (5, '-1/6'): 36}, vector fields 120
+   (0,0,1/2,1/3) on A2 + A1 + A1, sign 0: level matching True, tachyons (sector, energy) {(3, '-1/4'): 16, (4, '-1/3'): 9, (8, '-1/3'): 9, (9, '-1/4'): 16}, vector fields 106
+   (0,0,1/2,1/3) on A2 + A1 + A1, sign 1: level matching True, tachyons (sector, energy) {(3, '-1/4'): 16, (4, '-1/3'): 9, (8, '-1/3'): 9, (9, '-1/4'): 16}, vector fields 106
+order three on the right vectors and the 2 only as the sign of the spinors:
+   D = 8, (0,0,0,1)/3 on A2: level matching True, tachyons (sector, energy) {(1, '-1/6'): 36, (2, '-1/3'): 9, (3, '-1/2'): 4, (3, '-1/6'): 24, (4, '-1/3'): 9, (5, '-1/6'): 36}
+   D = 6, (0,0,1,1)/3 on A2 + A2: level matching True, tachyons (sector, energy) {(1, '-1/6'): 36, (3, '-1/2'): 4, (3, '-1/6'): 48, (5, '-1/6'): 36}
+== sign
+   exp(2 pi i Y) in both E8, thirds, keeps supersymmetry: tachyons (sector, energy) {}; charged gauge bosons by sector {0: 148, 3: 80}, total 228
+   exp(2 pi i Y) in both E8, thirds and the 2 only as the sign of the spinors: tachyons (sector, energy) {(3, -0.5): 4}; charged gauge bosons by sector {0: 148}, total 148
+   exp(2 pi i Y) in both E8, (1,1,2)/6, keeps supersymmetry: tachyons (sector, energy) {}; charged gauge bosons by sector {0: 148}, total 148
+   exp(2 pi i Y) in both E8, (1,1,2)/6 with the extra sign: tachyons (sector, energy) {(1, -0.1667): 36, (5, -0.1667): 36}; charged gauge bosons by sector {0: 148}, total 148

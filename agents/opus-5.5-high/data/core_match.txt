@@ -1,0 +1,69 @@
+== nodes
+   forces left | order | simple forces | trace on the 248 | lowest energy added by the block | towers by step, one block
+   E8 | 1 | 1 | 248 | 0 | no product of free towers; first exponents ['248', '-26752']
+   E7 x SU(2) | 2 | 2 | 24 | 1/4 | no product of free towers; first exponents ['28', '-272', '4124', '-71552']
+   SO(16) | 2 | 1 | -8 | 1/2 | 16 x free towers {'1/2': 8, '1': -8}
+   E6 x SU(3) | 3 | 2 | 5 | 1/3 | no product of free towers; first exponents ['9', '-18', '78', '-342', '1737', '-8904']
+   SU(9) | 3 | 1 | -4 | 4/9 | 9 x free towers {'1/3': 4, '1': -4}
+   SO(10) x SU(4) | 4 | 2 | 0 | 3/8 | 4 x free towers {'1/4': 4, '1/2': -4}
+   SU(8) x SU(2) | 4 | 2 | -4 | 7/16 | 8 x free towers {'1/4': 2, '1/2': 2, '1': -4}
+   SU(5) x SU(5) | 5 | 2 | -2 | 2/5 | 5 x free towers {'1/5': 2, '1': -2}
+   SU(6) x SU(3) x SU(2) | 6 | 3 | -3 | 5/12 | 6 x free towers {'1/6': 1, '1/3': 1, '1/2': 1, '1': -3}
+== pairs
+   net number of step 1 = 8 + trace + trace.  Pairs with 24, 8 or 2, and pairs with lowest energy -1/(order):
+     E8 + E8: net 504, lowest left energy -1, order 1, left alone matches levels: True, towers not free
+     E8 + SO(16): net 248, lowest left energy -1/2, order 2, left alone matches levels: True, towers not free
+     E7 x SU(2) + E7 x SU(2): net 56, lowest left energy -1/2, order 2, left alone matches levels: True, towers not free
+     E7 x SU(2) + SO(16): net 24, lowest left energy -1/4, order 2, left alone matches levels: False, towers not free
+     SO(16) + E6 x SU(3): net 5, lowest left energy -1/6, order 6, left alone matches levels: True, towers not free
+     SO(16) + SU(5) x SU(5): net -2, lowest left energy -1/10, order 10, left alone matches levels: True, towers {'1': -2, '1/2': 8, '1/5': 2}
+     E6 x SU(3) + E6 x SU(3): net 18, lowest left energy -1/3, order 3, left alone matches levels: True, towers not free
+     SU(9) + SU(5) x SU(5): net 2, lowest left energy -7/45, order 15, left alone matches levels: False, towers {'1': 2, '1/3': 4, '1/5': 2}
+     SO(10) x SU(4) + SO(10) x SU(4): net 8, lowest left energy -1/4, order 4, left alone matches levels: True, towers {'1': 8, '1/2': -8, '1/4': 8}
+     SU(8) x SU(2) + SU(5) x SU(5): net 2, lowest left energy -13/80, order 20, left alone matches levels: False, towers {'1': 2, '1/2': 2, '1/4': 2, '1/5': 2}
+     SU(5) x SU(5) + SU(5) x SU(5): net 4, lowest left energy -1/5, order 5, left alone matches levels: True, towers {'1': 4, '1/5': 4}
+     SU(6) x SU(3) x SU(2) + SU(6) x SU(3) x SU(2): net 2, lowest left energy -1/6, order 6, left alone matches levels: True, towers {'1': 2, '1/2': 2, '1/3': 2, '1/6': 2}
+== powers
+   power 1: forces left per block 46, trace per block -3, 8 + 2 x trace = 2, lowest left energy -1/6; directions of space: 2 in every power (D = 4)
+   power 2: forces left per block 86, trace per block 5, 8 + 2 x trace = 18, lowest left energy -1/3; directions of space: 2 in every power (D = 4)
+   power 3: forces left per block 136, trace per block 24, 8 + 2 x trace = 56, lowest left energy -1/2; directions of space: 2 in every power (D = 4)
+   power 4: forces left per block 86, trace per block 5, 8 + 2 x trace = 18, lowest left energy -1/3; directions of space: 2 in every power (D = 4)
+   power 5: forces left per block 46, trace per block -3, 8 + 2 x trace = 2, lowest left energy -1/6; directions of space: 2 in every power (D = 4)
+   power 6: forces left per block 248, trace per block 248, 8 + 2 x trace = 504, lowest left energy -1; directions of space: 2 in every power (D = 4)
+== poles
+   powers 6, 3, 2, 1 with lowest energies ['-1', '-1/2', '-1/3', '-1/6'] -> numbers of towers of steps 1, 1/2, 1/3, 1/6: [2, 2, 2, 2] ; determinant 1/20736
+   modular weight of the class: 8 charges per block, minus 12 for 24 vibrations = -4 = -(number of towers)/2: D does not enter
+== strands
+   cycle lengths dividing N, numbers >= 0, 24 strands in all, lowest energy -1/N:
+     N = 1: [{1: 24}]
+     N = 2: [{1: 8, 2: 8}]
+     N = 3: [{1: 6, 3: 6}]
+     N = 4: [{1: 2, 2: 7, 4: 2}, {1: 4, 2: 2, 4: 4}]
+     N = 5: [{1: 4, 5: 4}]
+     N = 6: [{1: 2, 2: 2, 3: 2, 6: 2}]
+     N = 7: [{1: 3, 7: 3}]
+     N = 8: [{1: 2, 2: 1, 4: 1, 8: 2}]
+     N = 9: []
+     N = 10: []
+     N = 11: [{1: 2, 11: 2}]
+     N = 12: []
+== sextets
+   level 0 (left energy -1/6): 1 x 36 = 36; quanta by tower {'none': 1}; a physical state needs right energy -1/6 + whole number >= 0; mass^2 in units 4/alpha' at least 5/6
+   level 1 (left energy 0): 2 x 36 = 72; quanta by tower {'1/6': 2}; a physical state needs right energy 0 + whole number >= 0; mass^2 in units 4/alpha' at least 0
+   level 2 (left energy 1/6): 7 x 36 = 252; quanta by tower {'1/3': 2, '1/6': 2, '1/6 + 1/6': 3}; a physical state needs right energy 1/6 + whole number >= 0; mass^2 in units 4/alpha' at least 1/6
+   level 3 (left energy 1/3): 16 x 36 = 576; quanta by tower {'1/2': 2, '1/3 + 1/6': 4, '1/6': 2, '1/6 + 1/6': 4, '1/6 + 1/6 + 1/6': 4}; a physical state needs right energy 1/3 + whole number >= 0; mass^2 in units 4/alpha' at least 1/3
+   level 4 (left energy 1/2): 39 x 36 = 1404; quanta by tower {'1/2 + 1/6': 4, '1/3': 2, '1/3 + 1/3': 3, '1/3 + 1/6': 4, '1/3 + 1/6 + 1/6': 6, '1/6': 2, '1/6 + 1/6': 7, '1/6 + 1/6 + 1/6': 6, '1/6 + 1/6 + 1/6 + 1/6': 5}; a physical state needs right energy 1/2 + whole number >= 0; mass^2 in units 4/alpha' at least 1/2
+== strings
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+   M30: currents 250, trace on them and space 94.0000; without the charges of forces the element does not touch (72 roots): 22.0000; class of the element: levels {'-1/3': 2, '-1/6': 7, '0': 29}
+   M31: currents 250, trace on them and space 94.0000; without the charges of forces the element does not touch (72 roots): 22.0000; class of the element: levels {'-1/3': 2, '-1/6': 7, '0': 29}
+   M36: currents 142, trace on them and space 58.0000; without the charges of forces the element does not touch (24 roots): 34.0000; class of the element: levels {'-1/3': 1, '-1/6': 8, '0': 17}
+   M43: currents 142, trace on them and space 54.0000; without the charges of forces the element does not touch (24 roots): 30.0000; class of the element: levels {'-1/2': 1, '-1/3': 1, '-1/6': 3, '0': 15}
+   M44: currents 142, trace on them and space 57.0000; without the charges of forces the element does not touch (24 roots): 33.0000; class of the element: levels {'-1/3': 1, '-1/6': 2, '0': 21}
+   M41: currents 124, trace on them and space 52.0000; without the charges of forces the element does not touch (20 roots): 32.0000; class of the element: levels {'-1/3': 1, '-1/6': 5, '0': 10}
+   M42: currents 124, trace on them and space 46.0000; without the charges of forces the element does not touch (20 roots): 26.0000; class of the element: levels {'-1/6': 10, '0': 8}
+   M48: currents 250, trace on them and space 34.0000; without the charges of forces the element does not touch (24 roots): 10.0000; class of the element: levels {'-1/6': 18, '0': 12}
+   M49: currents 250, trace on them and space 17.0000; without the charges of forces the element does not touch (6 roots, 6 roots): 5.0000; class of the element: levels {'-1/6': 9, '0': 36}
+   M51: currents 196, trace on them and space 50.0000; without the charges of forces the element does not touch (30 roots): 20.0000; class of the element: levels {'-1/6': 15, '0': 12}
+   M20: currents 142, trace on them and space 9.0000; without the charges of forces the element does not touch (none): 9.0000; class of the element: levels {'0': 27}
+   M50 (turned torus on the left): 2 of space - 3 of torus + 1 + 1 of the blocks = 1 (R11065: towers 1, -2, -3, 6)

@@ -5590,3 +5590,76 @@ def test_r10020_r10229_stored_data_of_integration_52():
     names = "sixth-susy m14-vacuum light-masses target-symmetry m1-joint controlled-sets"
     for name in names.split():
         assert "ntegración 52" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10140_r10309_stored_data_of_integration_53():
+    """Integration 53: charges of the 43 A2^3 strings and what the hidden groups can fix."""
+    from pathlib import Path
+
+    # R10142, R10143: 20 of 43 pass by charges, five with small neutrino masses and no excess
+    table = _stored("charges_first")
+    good = {k for k, v in table.items() if any(c["mu allowed"] == "yes" for c in v["classes"])}
+    failed = {k: v["characters"] for k, v in table.items() if k not in good}
+    top = "no cubic top with the light phases"
+    assert (len(table), len(good)) == (43, 20)
+    assert sum(not v for v in failed.values()) == 18
+    assert sum(set(v) == {"characters", top} for v in failed.values()) == 3
+    assert sum("a U(1) left" in v for v in failed.values()) == 2
+    small = {
+        k
+        for k in good
+        for c in table[k]["classes"]
+        if (c["kind"], c["net N"], c["mu allowed"]) == ("baryon triality", 0, "yes")
+    }
+    assert small == {"27", "47", "36ABA3070535", "C14C91A0588D", "847A0ABC2637"}
+    # R10144, R10145
+    sizes = _stored("charges_first_sizes")
+    both = []
+    for row in sizes["M2 class tests"]:
+        for h in row["higgs"]:
+            if h["seesaw rank"] == 2 and h["classes of the three light Q"] < 3:
+                both.append((len(row["names"]), h["ranks (u, d, e)"]))
+    assert both == [(19, [2, 3, 3])]
+    ends = {
+        (k, x["fields"]): x.get("with forces", x["without forces"])[0]
+        for k, v in sizes["sizes"].items()
+        for x in v
+    }
+    assert {k for k, v in ends.items() if v == "none"} == {
+        ("847A0ABC2637", 39),
+        ("847A0ABC2637", 45),
+        ("36ABA3070535", 35),
+    }
+    assert "yes" not in ends.values()
+    # R10260 to R10268
+    hidden = _stored("hidden_scale")
+    for name, miss in (("M30", 0.0), ("M31", 5.3)):
+        e6 = [f for f in hidden["groups"][name]["factors"] if f["C"] == 12]
+        assert len(e6) == 1 and e6[0]["2T"] == 0 and e6[0]["level"] == 1
+        curve = hidden["window"][name]["c = 1"]["least miss of the forces anywhere on the curve"]
+        assert curve["miss"] == miss
+    join = hidden["window"]["M30"]["c = 1"]["forces within 0.3"]
+    assert join["x"][1] == 7.5 and join["log10 m_S"][0] == 16.6
+    points = [x["c = 1, last octet at m_S"] for x in hidden["string 56"]["points"]]
+    assert len(points) == 6 and min(x[0] for x in points) > 3.3
+    assert 12 < min(x[2] for x in points) and max(x[2] for x in points) < 13.4
+    one = {c: hidden["higgs"]["groups"]["M30"][f"C {c}, c 1, forces within 0.3"] for c in (5, 6)}
+    assert one[5] and not one[6]
+    samples = [x for x in hidden["higgs"]["higgs"]["M30"] if x["points"]]
+    assert sum(x["points"] for x in samples) == 105
+    assert all(x["points"] == x["Higgs mass possible"] for x in samples)
+    # R10300, R10303, R10304, R10308
+    dilaton = _stored("dilaton_target")
+    lists = [v for v in dilaton["filter"].values() if isinstance(v, list)]
+    pairs = [x for v in lists for x in v if "least T2" in x]
+    assert len({(x["fast"], x["slow"]) for x in pairs}) == 112
+    assert all(abs(t / x["3 (C2 - C1)"] - 1) < 0.01 for x in pairs for t in x["least T2"])
+    for x in dilaton["checks of the minimum"].values():
+        assert abs(x["V / m_3/2^2 M_P^2"] + 3) < 1e-9 and min(x["masses of S / m_3/2"]) > 0
+        assert 0.005 < x["lifted to V = 0"]["gaugino mass / m_3/2 from F_S"] < 0.009
+    spectra = dilaton["S2 and S4, exact spectrum (dilaton_target_strings.py)"]
+    ten = [f["2T"] / 2 for k in ("S2", "S4") for f in spectra[k]["factors"] if f["C"] == 8]
+    assert ten == [3, 1]
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in "charges-first hidden-scale dilaton-target target-symmetry light-masses".split():
+        assert "ntegración 53" in (reports / f"{name}.md").read_text(encoding="utf8")

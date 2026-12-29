@@ -1,8 +1,8 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, séptima entrada): por qué el top no puede pesar lo que quiera, y dos cuentas rápidas que van antes que el equilibrio
+## Lo último (29 de diciembre, séptima entrada): por qué el top no puede pesar lo que quiera, y una cuerda nueva que pasa dos exámenes a la vez
 
-**En una frase.** En M30, la cuerda que va primera, el contacto que da masa al top vale como mucho lo mismo que la fuerza con la que un quark emite un gluon, y eso pone un tope a su masa.
+**En una frase.** En la cuerda M30, el contacto que da masa al top vale como mucho lo mismo que la fuerza con la que un quark emite un gluon, y eso pone un tope a su masa; y una cuerda nueva, M33, es la primera de su clase en la que las tres fuerzas pueden juntarse y no sobra un segundo fotón.
 
 ### 1. Una masa es un contacto
 
@@ -67,11 +67,31 @@ Y hay más. La forma habitual de explicar que los neutrinos pesen tan poco cambi
 
 Hemos mirado las 888 versiones de esa simetría en la lista de M32. **Todas las que dejan pesar al top dejan también una fuerza de más.**
 
-### 6. Qué hemos aprendido
+M32 pasa a la reserva.
 
-M32 pasa a la reserva y M30 sigue primera, como candidata. Le falta mucho: el protón se rompería demasiado deprisa, su E₆ sigue entera y no tiene ningún equilibrio resuelto.
+### 6. M33: la primera que pasa los dos exámenes
 
-Lo más útil es el orden. Buscar un equilibrio lleva días; estas dos cuentas, segundos. **Primero las fuerzas y el segundo fotón, y después el equilibrio.** Eso es lo que estamos haciendo ahora con el resto de las cuerdas de esta clase.
+Las dos cuentas tardan segundos, y buscar un equilibrio, días. Así que las hemos puesto delante y las hemos pasado a 621 cuerdas del mismo giro, hechas sobre otras redes. Veinte pasan la primera, 59 la segunda (hecha en unas 300), y **solo dos pasan las dos: M33 y M34**.
+
+Veamos la primera cuenta en M33. Le sobran 3 parejas de tipo d y otras 2 con color y carga rara:
+
+3 × 1 + 2 × 1 = **5**.
+
+El mínimo depende también de cómo reparte la cuerda la carga eléctrica. En M33 el reparto es el de la unificación clásica, el más favorable, y con supercompañeras de 10⁹ GeV basta con **2,6**. Le sobra margen. Las tres fuerzas pueden valer lo mismo, con 1/α entre 20 y 26. A 91 GeV el inverso de la fuerza de color es 8,5, y sube con la energía. Son fuerzas suaves, y eso es bueno: nuestras cuentas solo son fiables si las fuerzas son débiles.
+
+La segunda: en M33 sí hay campos que frenan a todas las fuerzas de más. No queda un segundo fotón, y los neutrinos pueden tener su masa pequeña.
+
+**¿Es nuestro universo? No lo sabemos.** Le falta casi todo lo difícil:
+
+- no hay ningún equilibrio resuelto, solo la lista de lo que está permitido;
+- pesa de entrada un solo quark, el top; el bottom y el tau necesitan un ayudante cada uno;
+- nada prohíbe todavía que el Higgs reciba una masa enorme;
+- una de las vías que rompen el protón sigue abierta;
+- las dos fuerzas ocultas distintas que pedíamos en la entrada anterior no están. Aquel requisito es una estimación, así que la cuerda no se descarta por eso.
+
+### 7. El orden, desde hoy
+
+M33 va primera y M34, segunda. M30 sigue en la lista: su protón se rompería demasiado deprisa y su E₆ sigue entera. Lo siguiente es una pregunta corta sobre M33: ¿se puede cerrar la vía del protón sin que ninguna partícula de más se quede sin peso? Está en marcha y todavía no contamos nada.
 
 ## 29 de diciembre (sexta entrada): cómo una fuerza que no vemos puede decidir cuánto pesan las partículas
 

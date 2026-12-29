@@ -427,3 +427,9 @@
 ~filtros|pliego|van antes que las tres condiciones
 ~sexr3|m14c61|el choque que aquí no aparece
 ~m30tope|m30dir|por qué bottom y tau tienen que caber juntos
+~m33|filtros|las pasa las dos
+~m34|filtros|las pasa las dos
+~m33|dosocultas|lo que le falta
+~m35|dosocultas|la cumple, y falla en las fuerzas
+~m33|m30|mismo giro, otra red
+~sexredes|sexz4r|aquí sí hay dos con el cuarto de vuelta

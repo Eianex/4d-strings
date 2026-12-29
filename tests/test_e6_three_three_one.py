@@ -5666,7 +5666,7 @@ def test_r10140_r10309_stored_data_of_integration_53():
 
 
 def test_r10200_r10369_stored_data_of_integration_54():
-    """Integration 54: one more shift on M30, its cubic couplings, its third family, and M32."""
+    """Integration 54: cubic couplings of M30, its daughter M32, and M33 and M34."""
     from collections import Counter
     from pathlib import Path
 
@@ -5723,7 +5723,21 @@ def test_r10200_r10369_stored_data_of_integration_54():
     limit = {x["string"]: x["largest m_S"] for x in forces["stored strings of sixth-shifts"]}
     assert all(limit[k] < 1.2e8 for k in ("M32", "SU(5) x SU(4)", "SU(6)", "4", "5"))
     assert limit["M30"] > 8e11 and 3e9 < limit["8"] < 5e9
+    # R10284 to R10286, R10289, R10290
+    lattices = _stored("sixth_lattices")
+    counts = lattices["counts"].values()
+    keys = ("D = 0, pairs massive", "forces at 1e+09", "test 2", "tests 1 (1e9) and 2")
+    assert [sum(x[k] for x in counts) for k in keys] == [621, 20, 59, 2]
+    both = [x for x in lattices["survivors"] if x["test 1"] and x["test 2"]]
+    assert [x["V"] for x in both] == [[18, 15, 22, 45, 56, 3], [34, 3, 419, 254, 12]]
+    assert [round(3 * x["k_Y"], 1) for x in both] == [5.0, 6.2]
+    assert all(10.8 < x["log10 largest m_S"] < 11.1 for x in both)
+    assert not any(x["two hidden groups"]["vacuum"] for x in both)
+    for x in both:
+        assert ["(3,1)", 1.0, 2, 0] in x["pairs"]
+    assert [x["counts"]["different"] for x in lattices["Z4R"]] == [1536, 1536]
+    assert lattices["Z4R"][0]["counts"]["no U(1) left"] == 0
     reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
-    names = "sixth-shifts m30-couplings m30-direction m32-vacuum sixth-susy"
+    names = "sixth-lattices sixth-shifts m30-couplings m30-direction m32-vacuum sixth-susy"
     for name in names.split():
         assert "ntegración 54" in (reports / f"{name}.md").read_text(encoding="utf8")

@@ -7385,7 +7385,7 @@ Informe: `m32-vacuum.md` (y `m30-direction.md`, sección 6). **Supera el veredic
 
 | clase o cuerda | estado | motivo |
 |---|---|---|
-| M30 | candidato, el primero | R10321, R10341; la frenan u u d e (R10343) y su E₆ |
+| M30 | candidato, detrás de M33 y M34 (sección 390) | R10321, R10341; la frenan u u d e (R10343) y su E₆ |
 | M32 | en reserva | R10363, R10367 |
 | M31 | en reserva | sin cambios |
 | hijas SU(5) × SU(4) y SU(6), n.º 4 y 5 | en reserva | R10369: m_S ≤ 1,2·10⁸ GeV |
@@ -7393,13 +7393,46 @@ Informe: `m32-vacuum.md` (y `m30-direction.md`, sección 6). **Supera el veredic
 | S1a, S1b, S1c de M30 | apartados como descripción de la tercera familia | R10322 |
 | D2 y D4 de M30 | en reserva | no son vacíos |
 
+## 390. R10280 a R10292: el giro 1/6 en otras redes; M33, M34 y M35
+
+Informe: `sixth-lattices.md` (cuerdas A, B y C). **M33** = N(D₄⁶) − A₂, V = (18, 15, 22, 45, 56, 3), k_Y = 5/3. **M34** = N(A₅⁴D₄) − A₂, (34, 3, 419, 254, 12), 31/15. **M35** = misma red, (41, 2, 262, 179, 1), 41/15.
+
+- **Listas (R10280, R10281, *numerical*).** 195 838 desplazamientos en N(A₂¹²), 152 123 en N(D₄⁶), 248 655 en la parte con SU(5) oculto de N(A₅⁴D₄). Un solo up, sin cargas sueltas y k_Y ≤ 3,05: 320 + 404 + 322; con D = 0 y todo con masa, 254 + 205 + 162 = 621. *Sin probar:* k_Y > 3,05 (3435 cuerdas), Y con direcciones libres.
+- **2 + 1 (R10282, R10283).** El reparto es del giro; que pese **un** up, una regla de cada cuerda. Q y u en el par de planos iguales y H_u solo: dos up iguales. **Precisa la sección 379.**
+- **Fuerzas y paridad (R10284 a R10286).** 20 pasan con m_S = 10⁹ GeV; 59 tienen paridad con top cúbico, sin U(1) de más y con Majorana; las dos cosas, **M33 y M34**.
+
+| | M33 | M34 | M35 |
+|---|---|---|---|
+| extra [Q, u, d, e] | [0, 0, 3, 0] | [0, 0, 6, 2] | [0, 0, 8, 3] |
+| otras parejas con color (Y = 1/6) | 2 | 2 | 0 |
+| n_c; mínimo a 10⁹ GeV | 5; 2,6 | 8; 4,3 | 8; 6,1 |
+| m_S máximo (GeV) | 1,1·10¹¹ | 7·10¹⁰ | 10⁷ |
+| 1/α a m_S = 10⁹ GeV | 20–26 | 10–18,5 | no se juntan |
+| rangos cúbicos (u, d, e) | (1, 0, 0) | (1, 1, 0) | (1, 1, 0) |
+| u u d e; QQQL directos | > 14 en 45 de 54; 4 | 1; 3 | 2; 2 |
+| ocultos enteros | SU(2)⁴ | SU(5) × SU(2)² | SU(5) × SU(3) |
+
+- *Al integrar:* m_S máximo y ventanas de 1/α con `m32_forces.py`, otro programa: coinciden. Las dos parejas de color con carga fraccionaria cuentan en n_c y no están en la lista [Q, u, d, e] del informe.
+- **Protón de M33 (R10287).** Abierto el intercambio de d pares: QQd̄ sin vevs, QLd con uno.
+- **Acoplo (R10292, *heuristic*).** Ninguna pasa además la carrera de la sección 385. En M33, 1/α de 20 a 26 pide C ≥ 7 (R10302) y solo quedan SU(2). A M34 le falta el compañero del SU(5). M35 (R10288) la pasa y falla en las fuerzas.
+- **Z₄ᴿ exacta (R10289, R10290).** En dos hipercargas de (17, 1, 22, 86, 82, 0), N(D₄⁶), k_Y = 3. Una sin D = 0; otra con un U(1), nueve parejas sin masa y fuerzas a 12,7. **R10189 queda para N(E₆⁴).**
+- **Hipercargas (R10291).** La búsqueda de `sixth_susy` pierde soluciones (2 de 25).
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M33 | candidato, el primero | R10286; sin vacío; μ permitida, d pares, acoplo sin fijar |
+| M34 | candidato, el segundo | R10286; además u u d e con un vev |
+| M35 | en reserva | R10288 |
+| las otras 74 que pasan una sola prueba | en reserva | R10284, R10285 |
+| las dos con Z₄ᴿ exacta | apartadas | R10290 |
+
 **Orden de los filtros, desde hoy.** Fuerzas con m_S ≥ 10⁹ GeV; paridad con top cúbico que no deje U(1) de más; dobletes de b y τ en un mismo Higgs; después, vacío.
 
 **Vacíos buenos: ninguno.**
 
 ## Siguiente paso
 
-**Lo primero (`forces-filter`, en marcha, sin conclusiones).** Sobre las listas de `sixth-shifts` y `sixth-lattices`, M30 y M31: (1) la cuenta entera de `m32_forces.py` para m_S de 10⁹ a 5·10¹¹ GeV, con n_c como primer corte; (2) una paridad con top cúbico cuyos neutros pares rompan todos los U(1) de más. Solo lo que pase los dos: enlace de b y τ en un Higgs (R10323), filtro oculto de la sección 385 y, al final, D = F = 0. **(`sixth-lattices` y `z4r-build`, en marcha, sin conclusiones)** Lo mismo a sus cuerdas. **(M30, libre)** Los términos de siete y ocho campos de D4 (`m30_direction.py`): ¿tienen solución con los otros apagados? Solo si `forces-filter` no da nada mejor, porque su E₆ sigue entera. **(R8260, libre, corta)** Qué hipótesis deja de valer con k_Y = 3 (R10204).
+**Lo primero (M33; `m33-base`, en marcha, sin conclusiones).** Dos cuentas sin resolver el vacío: (1) ¿hay un subconjunto de campos con D = 0 que deje fuera QQd̄ o QLd y mantenga con masa las tres parejas d y las dos de color con Y = 1/6? (2) ¿Puede quedar entero su SU(4), con otra de las 64 paridades o menos campos? Si las dos fallan, M34. **(`forces-filter`, en marcha, sin conclusiones)** Los dos filtros a las listas de `sixth-shifts`, M30 y M31. **(`z4r-build`, en marcha, sin conclusiones)** **(N(A₅⁴D₄), libre)** Color y A₂ quitado en otros sitios: SU(3) × SU(5) con k_Y < 2,1, lo que le falta a M35. **(N(E₆⁴), libre)** Repetir los 949 desplazamientos cortados con `sixth_lattices_charge.h`. **(R8260, libre, corta)** Qué hipótesis deja de valer con k_Y = 3 (R10204).
 
 Anteriores (29 de diciembre, sexta entrada): **Lo primero (`sixth-shifts`, `sixth-lattices` y `z4r-build`, en marcha, sin conclusiones).** En cada lista, por este orden y en segundos por cuerda: factores ocultos con su nivel, C y T; el filtro de la sección 385; con `hidden_scale_groups.string`, si toda la materia del grupo mayor puede pesar con D = 0 y los dos grupos enteros; después W → −W y rango uno. Fuerzas (`hidden_scale_window.py`, con el C₁ de la cuerda) solo para lo que pase. **(M30 con E₆ → SU(3)³, libre)** ¿A qué orden aparece el primer término de W hecho solo de vevs? Hacen falta de 9 a 12. **(Si vuelve el giro 1/3, libre)** La 27, clase de 48 campos, con `charges_first_sizes.py`. **(16379E18B17C, carácter 1, libre)** ¿Hay una parte de sus 40 campos con cuenta cero o positiva? **(Nivel 3, libre)** Doblete y triplete del Higgs en sectores distintos y μ prohibida (R10082). **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
 

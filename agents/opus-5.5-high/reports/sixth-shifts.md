@@ -2,7 +2,7 @@
 
 # SIXTH-SHIFTS: M30 y M31 con un desplazamiento más
 
-> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10200 a R10210. La «cuerda 7/3» se llama **M32**. **Su primera línea y su apartado 11 quedan superados por [m32-vacuum.md](m32-vacuum.md):** M32 pasa a la reserva y M30 sigue primera, como candidata. **Corregido.** (1) El balancín de M32 no está permitido: ese término N N es una masa de Dirac (R10362). (2) Sus fuerzas se juntan solo con supercompañeras de hasta 8·10⁶ GeV (R10367). (3) «u u d e desde 2 vevs» es el mínimo entre todas las copias, no entre los quarks ligeros. Las cuerdas 1 a 5 no admiten 10⁹ GeV (R10369). Recontado desde los datos: 164, 867, 166 y 582 cuerdas con tres familias, y 143 y 27 roturas de E₆.
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10200 a R10210. La «cuerda 7/3» se llama **M32**. **Su primera línea y su apartado 11 quedan superados por [m32-vacuum.md](m32-vacuum.md):** M32 pasa a la reserva; M30 sigue de candidata, detrás de M33 y M34 ([sixth-lattices.md](sixth-lattices.md)). **Corregido.** (1) El balancín de M32 no está permitido: ese término N N es una masa de Dirac (R10362). (2) Sus fuerzas se juntan solo con supercompañeras de hasta 8·10⁶ GeV (R10367). (3) «u u d e desde 2 vevs» es el mínimo entre todas las copias, no entre los quarks ligeros. Las cuerdas 1 a 5 no admiten 10⁹ GeV (R10369). Recontado desde los datos: 164, 867, 166 y 582 cuerdas con tres familias, y 143 y 27 roturas de E₆.
 
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10200 a R10210 (R10211 a R10219 libres). Rama `opus-5.5-high/sixth-shifts`. Un autor, sin revisar.
 

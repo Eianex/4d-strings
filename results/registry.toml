@@ -49023,7 +49023,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = []
-assumptions = ["IMPOSED: D = 4, supersymmetric right turn (1/6,1/6,1/3), one generator, E6 point, no left turn; whole or confinable charges, k_Y up to 11/3, a mirror Q pair and a massless Higgs pair", "200 of 200 random shifts found in each list", "PARTIAL afterwards: the hypercharge search was cut in 949 shifts and 416 more have hypercharges with free directions, not studied", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4, supersymmetric right turn (1/6,1/6,1/3), one generator, E6 point, no left turn; whole or confinable charges, k_Y up to 11/3, a mirror Q pair and a massless Higgs pair", "200 of 200 random shifts found in each list", "PARTIAL afterwards: the hypercharge search was cut in 949 shifts and 416 more have hypercharges with free directions, not studied", "one author, one code, unreviewed", "2026-12-29, integration 54: the hypercharge search used here misses solutions besides those of the 949 cut shifts: 2 of 25 strings compared gave more with a better one (R10291)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/sixth-susy.md", "agents/opus-5.5-high/scripts/sixth_susy_engine.py", "agents/opus-5.5-high/scripts/sixth_susy_scan.py", "agents/opus-5.5-high/data/sixth_susy.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49311,7 +49311,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10181", "R10187"]
-assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "every element of order 4 gone through for each half turn; control: 15 of 15 planted elements found", "pairs with a mass from K not covered; F = 0 not looked at", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "every element of order 4 gone through for each half turn; control: 15 of 15 planted elements found", "pairs with a mass from K not covered; F = 0 not looked at", "one author, one code, unreviewed", "2026-12-29, integration 54: holds for these strings on N(E6^4), not for the turn: on N(D4^6) minus an A2 two solutions have the exact classes, and neither is viable (R10289, R10290)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/target-symmetry.md", "agents/opus-5.5-high/scripts/target_symmetry_flip.py", "agents/opus-5.5-high/scripts/target_symmetry_count.cpp", "agents/opus-5.5-high/data/target_symmetry_scan.json", "agents/opus-5.5-high/data/target_symmetry_solutions.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49695,7 +49695,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10301"]
-assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "with colour at level 3 the visible 1/alpha is three times larger and SU(3) is enough", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "with colour at level 3 the visible 1/alpha is three times larger and SU(3) is enough", "one author, one code, unreviewed", "2026-12-29, integration 54: M33 (k_Y = 5/3) joins its forces at 1/alpha of 20 to 26 and keeps only hidden SU(2) groups whole (R10286, R10292)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49913,6 +49913,162 @@ date = "2026-12-29"
 depends_on = ["R10201", "R10202", "R10205"]
 assumptions = ["lists cut: at order 3 only shifts that keep a first-order up mass of the parent (in M31 also a lepton mass); 7 to 9 % of the hypercharge searches cut by size; no class is closed", "t of order 3 with z of order 3 (2 in some cases); parities up to 400 per string at order 2 from M30 and 60 elsewhere", "a search without success, not an impossibility", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-shifts.md", "agents/opus-5.5-high/scripts/sixth_shifts_safe.py", "agents/opus-5.5-high/scripts/sixth_shifts_tests.py", "agents/opus-5.5-high/scripts/sixth_shifts_short.py", "agents/opus-5.5-high/data/sixth_shifts.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10280"
+title = "Order-6 shifts of the supersymmetric turn (1/6,1/6,1/3) up to symmetry: 195838 on N(A2^12)-A2 and 152123 on N(D4^6)-A2, complete, and 248655 in the hidden SU(5) part of N(A5^4 D4)-A2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["IMPOSED: D = 4, supersymmetric right turn (1/6,1/6,1/3) at the E6 point, one shift of order 6, colour and weak force at level one, k_Y up to 11/3, three net Q; on N(A5^4 D4) also colour in one A5, a hidden SU(5) in another and the A2 taken from the D4", "300 of 300, 300 of 300 and 200 of 200 random shifts found in the lists", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_scan.cpp", "agents/opus-5.5-high/scripts/sixth_lattices_orbits.cpp", "agents/opus-5.5-high/scripts/sixth_lattices_engine.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10281"
+title = "Three net families with k_Y up to 11/3, a Higgs and a cubic up mass exist on all three lattices; k_Y = 5/3 occurs on each"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10280"]
+assumptions = ["IMPOSED: D = 4, supersymmetric right turn (1/6,1/6,1/3) at the E6 point, one shift of order 6, colour and weak force at level one, k_Y up to 11/3, three net Q; on N(A5^4 D4) also colour in one A5, a hidden SU(5) in another and the A2 taken from the D4", "hypercharge searches cut in 591, 516 and 953 choices; solutions with free directions not studied", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_tests.py", "agents/opus-5.5-high/scripts/sixth_lattices_engine.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10282"
+title = "In the sampled strings of this turn two of the three quark doublets form a pair of the two equal planes and the third sits in another sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10281", "R10324"]
+assumptions = ["a sample: 45 strings of N(A2^12) and 60 of each of the other two lattices; there are exceptions", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_reason.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10283"
+title = "One heavy up quark is a selection rule of each string, not of the 1/6 turn: with Q and u both in the pair of equal planes and a single H_u two up quarks get equal masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10282"]
+assumptions = ["the turn gives the 2 + 1 split; where Q, u and H_u sit decides one, two or three", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_reason.py", "agents/opus-5.5-high/scripts/sixth_lattices_rank.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10284"
+title = "Of the 621 tested strings with D = 0 and every extra pair massive by charges, 20 let the three forces meet with m_S = 1e9 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10281"]
+assumptions = ["tested only: exactly one heavy up quark at three fields, at most one down and one lepton, no loose fractional charge, k_Y up to 3.05 (1282, 1030 and 1123 more strings above that not tested)", "one loop, no string thresholds, one free mass per extra pair, miss below 0.5; counted again: 254 + 205 + 162 and 2 + 13 + 5", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_forces.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10285"
+title = "59 strings of the same lists have a matter parity with a cubic top, no extra U(1), every pair massive and Majorana neutrino masses allowed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10281"]
+assumptions = ["tested only: exactly one heavy up quark at three fields, at most one down and one lepton, no loose fractional charge, k_Y up to 3.05 (1282, 1030 and 1123 more strings above that not tested)", "by charges; tried in the 306 strings whose forces meet with m_S at the Z mass, up to 400 parities each", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_parity.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10286"
+title = "Exactly two strings of the lists pass both tests: M33 on N(D4^6)-A2 with k_Y = 5/3, up to m_S of about 1e11 GeV, and M34 on N(A5^4 D4)-A2 with k_Y = 31/15, up to 7e10 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10284", "R10285"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; M34 = N(A5^4 D4)-A2, (34,3,419,254,12), k_Y 31/15; M35 = same lattice, (41,2,262,179,1), k_Y 41/15 (A, B and C in the report)", "NO VACUUM solved: D = 0, charges and selection rules only; mu allowed with one or two vevs", "the largest m_S found again while integrating with m32_forces.py: 1.1e11, 7e10 and, for M35, 1e7 GeV; at 1e9 GeV 1/alpha is 20 to 26 in M33 and 10 to 18.5 in M34", "1e11 is an edge: a miss of 0.43 with 0.5 allowed", "besides [0Q,0u,3d,0e] and [0,0,6,2] each has two coloured pairs of fractional charge (hypercharge 1/6), which count for the forces", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_final.py", "agents/opus-5.5-high/scripts/sixth_lattices_forces.py", "agents/opus-5.5-high/scripts/sixth_lattices_parity.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10287"
+title = "In M33 the direct uude does not appear up to 14 vevs in 45 of 54 combinations tried and QQQL asks for four, but the exchange of the even d pairs stays open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10286"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; M34 = N(A5^4 D4)-A2, (34,3,419,254,12), k_Y 31/15; M35 = same lattice, (41,2,262,179,1), k_Y 41/15 (A, B and C in the report)", "least over all copies with every even neutral field on; 9 of 54 combinations not tried", "QQdbar without vevs and QLd with one; u e dbar asks for 7 and udd for 10", "bottom and tau with one vev each; in M34 bottom with none, tau with three and uude with ONE", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_final.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10288"
+title = "M35 keeps hidden SU(3) x SU(5) whole with matter of index 7 in SU(5), all allowed a mass, but its forces need m_S below 1e7 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10281", "R10300"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; M34 = N(A5^4 D4)-A2, (34,3,419,254,12), k_Y 31/15; M35 = same lattice, (41,2,262,179,1), k_Y 41/15 (A, B and C in the report)", "the needed index is 6 (R10300, HEURISTIC)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_final.py", "agents/opus-5.5-high/scripts/sixth_lattices_forces.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10289"
+title = "Two hypercharges of one shift of N(D4^6)-A2, (17,1,22,86,82,0) with k_Y = 3, have elements with the exact classes of Z4R"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10280", "R10180"]
+assumptions = ["1571 solutions with k_Y up to 3.05 looked at, 128 with the whole half turn; on N(A2^12) only 14 finalists, on N(A5^4 D4) none looked at", "so R10189 holds for its strings on N(E6^4), not for the turn", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_z4r.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10290"
+title = "Neither of the two strings with exact Z4R is viable: one has no D = 0 and the other keeps a U(1), nine pairs without mass and forces that never meet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10289"]
+assumptions = ["for the 1536 elements of each; least miss of the forces 12.7 with m_S at the Z mass (one loop)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_z4vac.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10291"
+title = "The capped hypercharge search of sixth-susy misses solutions; pruning by k_Y finds more in 2 of 25 strings compared"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10020"]
+assumptions = ["the 949 cut shifts of N(E6^4) were not repeated with the new search", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_charge.h", "agents/opus-5.5-high/scripts/sixth_lattices_engine.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10292"
+title = "No string of these lists passes the forces, no extra U(1) and the condition of two hidden groups together"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10286", "R10300", "R10302"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; M34 = N(A5^4 D4)-A2, (34,3,419,254,12), k_Y 31/15; M35 = same lattice, (41,2,262,179,1), k_Y 41/15 (A, B and C in the report)", "M33 keeps only SU(2) groups whole and M34 lacks a partner for its SU(5); three other strings pass the last two and fail the forces", "M33 joins the forces at 1/alpha of 20 to 26, where R10302 asks for a hidden group of Coxeter number 7 or more: an SU(2) is far too weak", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10200_r10369_stored_data_of_integration_54", "agents/opus-5.5-high/reports/sixth-lattices.md", "agents/opus-5.5-high/scripts/sixth_lattices_forces.py", "agents/opus-5.5-high/scripts/sixth_lattices_final.py", "agents/opus-5.5-high/data/sixth_lattices.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10320"

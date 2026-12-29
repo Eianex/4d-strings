@@ -2,7 +2,7 @@
 
 # M30-DIRECTION: un solo Higgs para top, bottom y tau
 
-> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10340 a R10346. **Se escribió antes de cerrar [m32-vacuum.md](m32-vacuum.md): quedan superados «se pasa a M32», «M32 candidato» y el siguiente paso.** M32 está en reserva (R10363, R10367), y M30 sigue primera como **candidata**, no «viva». Recontado desde los datos: 34 de 100 conjuntos con margen de tres órdenes o más, y uno con los tres acoplos a orden 0. El coeficiente que pide el apartado 6 ya está calculado: b/tau sale de 2,4 a 6 (R10365).
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10340 a R10346. **Se escribió antes de cerrar [m32-vacuum.md](m32-vacuum.md): quedan superados «se pasa a M32», «M32 candidato» y el siguiente paso.** M32 está en reserva (R10363, R10367), y M30 es **candidata**, no «viva», detrás de M33 y M34 ([sixth-lattices.md](sixth-lattices.md)). Recontado desde los datos: 34 de 100 conjuntos con margen de tres órdenes o más, y uno con los tres acoplos a orden 0. El coeficiente que pide el apartado 6 ya está calculado: b/tau sale de 2,4 a 6 (R10365).
 
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10340 a R10346 (R10347 a R10359 libres). Rama `opus-5.5-high/m30-direction`. Una sola persona autora, sin revisar.
 

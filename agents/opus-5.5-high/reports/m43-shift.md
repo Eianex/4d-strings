@@ -1,4 +1,4 @@
-**Decisión de la construcción en 4D que cambia:** la igualdad charm = top de M43 deja de cerrar esta familia. Un solo desplazamiento de orden 3 la quita en 18 hijas sin perder la rotura de B−L. **Ninguna es todavía una base:** fuerzas, protón y masas ligeras no se han calculado en ellas.
+**Decisión de la construcción en 4D que cambia:** la igualdad charm = top de M43 deja de cerrar esta familia. Un solo desplazamiento de orden 3 la quita en 19 hijas sin perder la rotura de B−L. **Ninguna es todavía una base:** fuerzas, protón y masas ligeras no se han calculado en ellas.
 
 # M43 con un desplazamiento de orden 3 (R10660–R10679)
 
@@ -8,7 +8,7 @@
 
 - **Falta casi toda la viabilidad.** No se han calculado en ninguna hija las fuerzas, el protón, bottom, tau, charm, el tamaño de los neutrinos, mu ni el estado de carga ±1/2 más ligero.
 - **La lista está incompleta.** De 9 187 filas (cuerda con su hipercarga) se cribaron las primeras 1 894, el 21 %. Los números de abajo son de esa parte.
-- **Lo que sí sale** (*numérico*): de 225 contenidos distintos, 21 tienen a la vez regla de familias, paridad de materia con D = 0, B−L roto, dos o más neutrinos con masa de Majorana permitida y masa permitida para toda pareja extra. En 18 hay un Higgs con **un solo** quark up pesado a tres campos. Las otras 3 dependen de un anti-Q o un anti-u impar.
+- **Lo que sí sale** (*numérico*): de 225 contenidos distintos, 21 tienen a la vez regla de familias, paridad de materia con D = 0, B−L roto, dos o más neutrinos con masa de Majorana permitida y masa permitida para toda pareja extra. En 19 hay un Higgs con **un solo** quark up pesado a tres campos. Las otras 2 dependen de un anti-Q o un anti-u impar.
 - **En 8 de 16 probadas, un grupo oculto SO(8) o SO(10) queda entero** con todo lo anterior, y su materia puede recibir masa. *Numérico, por cargas.*
 
 ### Impuesto y deducido
@@ -19,7 +19,7 @@
 | Q163/Q164 son copias, y u129/u130 también | DEDUCIDO | numérico | – |
 | Ningún desplazamiento separa dos copias | DEDUCIDO antes (R10562) | simbólico | – |
 | Hay hijas con un solo up pesado a tres campos y B−L roto | DEDUCIDO | numérico, por cargas | F = 0 sin resolver |
-| «B−L roto va siempre con dos up iguales» (observación de `one-heavy-lowky`) | **CAE** | numérico | las 18 hijas |
+| «B−L roto va siempre con dos up iguales» (observación de `one-heavy-lowky`) | **CAE** | numérico | las 19 hijas |
 
 ## 2. Por qué los dos acoplos eran iguales
 
@@ -40,7 +40,7 @@ La regla de la criba sale de ahí: en el término de tres campos, Q o u tiene qu
 | Filas con tres familias y k_Y ≤ 1,70 | 9 187 (9 181 con 5/3 y 6 con 19/12) |
 | Filas cribadas; contenidos distintos | 1 894; 225 |
 | Cumplen la regla de familias | 76 (66 con uno solo, 10 con anti-Q o anti-u) |
-| Además, todo lo del apartado 1 | **21** (18 y 3) |
+| Además, todo lo del apartado 1 | **21** (19 y 2) |
 
 67 búsquedas de hipercarga quedaron cortadas. Se construyeron como mucho dos filas por firma y se miraron 40 paridades por contenido, así que un contenido que falla no queda excluido.
 
@@ -88,7 +88,7 @@ Extra = parejas de más [Q, u, d, e] y número de Higgs up. Todas tienen k_Y = 5
 |---|---|---|
 | R10660 | numerical | In M43 Q163/Q164 and u129/u130 are copies (same sector and left momentum), so no added shift that commutes with the turn separates the two equal up couplings |
 | R10661 | numerical | One order-3 shift on M43 that keeps colour, weak and the hidden SO(8) gives 9187 three-family rows with k_Y <= 1.70, all but six at 5/3 (67 searches cut) |
-| R10662 | numerical | In the first 1894 rows (225 contents), 18 daughters have one cubic heavy up quark for some Higgs, a matter parity with D = 0, B - L broken, two Majorana masses and every extra pair massive by charges; three more rely on an odd anti-Q or anti-u |
+| R10662 | numerical | In the first 1894 rows (225 contents), 19 daughters have one cubic heavy up quark for some Higgs, a matter parity with D = 0, B - L broken, two Majorana masses and every extra pair massive by charges; two more rely on an odd anti-Q or anti-u |
 | R10663 | numerical | Eight of 16 daughters tested keep a hidden SO(8) or SO(10) whole with the same conditions and all its matter massive by charges |
 
 Libres: R10664–R10679.
@@ -110,4 +110,4 @@ Desde `agents/opus-5.5-high/scripts/`: `one_heavy_children.py table` (tabla), `m
 
 ## Nota al integrar (29 de diciembre, integración 58)
 
-D = 0 y «B−L roto» se miraron aquí solo por cargas. Ese mismo atajo dio por roto en M41 y M42 un U(1) que sigue entero (R10642). En las hijas 164, 110 y 51 es lo primero que hay que comprobar, antes que las fuerzas. El archivo de datos marca 19 hijas con la regla «uno solo» y 2 con «anti-Q o anti-u», y el informe dice 18 y 3; no cambia el total de 21.
+D = 0 y «B−L roto» se miraron aquí solo por cargas. Ese mismo atajo dio por roto en M41 y M42 un U(1) que sigue entero (R10642). En las hijas 164, 110 y 51 es lo primero que hay que comprobar, antes que las fuerzas. Corregido en la integración 59: son 19 y 2, como marca el archivo, y no 18 y 3. La diferencia es la hija 156. Con la paridad que se guardó como mejor depende de un anti-Q; con la que conserva entera su SO(8) tiene un solo quark up pesado.

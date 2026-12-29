@@ -169,3 +169,8 @@ Un plano interno puede cambiar de tamaño por dos vías sin girar: un campo neut
 R10850 a R10859 quedan libres.
 
 **Siguiente paso.** Buscar una razón física para el paso 5. Pregunta concreta: en las cuerdas de 4D con el giro (1/6, 1/6, 1/3) y con el (1/3, 1/3, 1/3), ¿qué observable distingue el reparto 1/72 + 1/144 de la carga común sin repartir? Si ninguno lo hace, los cuatro términos son una descripción de la carga común y la ley termina en el paso 4.
+
+## Nota al integrar (29 de diciembre, integración 59)
+
+- En el paso 4, repartir la carga común entre dos direcciones (1/48 cada una) usa ya que quedan dos. La cuenta (1/6) ÷ (1/24 + 1/48 + 1/48) = 2 comprueba D = 4, no lo deduce. Lo que lo ata es la materia distinta de su antipartícula.
+- Paso 5 sin supersimetría: Astra llega a los mismos ángulos pidiendo orden seis y un estado sin masa concreto (su R2454, en su rama), en vez del vacío más bajo.

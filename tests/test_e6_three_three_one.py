@@ -6042,3 +6042,91 @@ def test_r10560_r10772_stored_data_of_integration_58():
     assert good == ["0 1/3 1/3", "1/6 1/6 1/3"]
     assert bridge["planes"]["turn present"] is False and bridge["string"]["chirals"] == 692
     assert [max(bridge["copies"][k]) for k in "0123"] == [2, 1, 2, 1]
+
+
+def test_r10780_r10871_stored_data_of_integration_59():
+    """Integration 59: the end of the ladder, the common charge, quarks and sizes."""
+    from fractions import Fraction as F
+    from math import gcd
+    from pathlib import Path
+
+    # R10780: B(a) = a^2 - a + 1/6; a turn by k/p more with change of type divides the energy by p
+    def b(a):
+        a %= 1
+        return a * a - a + F(1, 6)
+
+    moves = {}
+    for a in (F(0), F(1, 2), F(1, 3), F(1, 6)):
+        moves[a] = {
+            (p, min(x, 1 - x))
+            for p in range(2, 40)
+            for k in range(1, p)
+            if gcd(k, p) == 1
+            for x in [(a + F(k, p)) % 1]
+            if b(x) == -b(a) / p
+        }
+    assert moves[F(0)] == {(2, F(1, 2)), (3, F(1, 3))}
+    assert moves[F(1, 2)] == {(3, F(1, 6))} and moves[F(1, 3)] == {(2, F(1, 6))}
+    assert moves[F(1, 6)] == set()
+    assert F(1, 3) / (F(1, 24) + F(1, 72)) == 6  # the 3 alone: D = 8
+
+    # R10786, R10787, R10848: n directions, partners and one common charge pay for matter
+    def pays(n, m):
+        return n * (F(1, 24) + F(1, 48)) + F(1, 24) == F(1, 2 * m)
+
+    assert [(n, m) for n in range(1, 25) for m in range(1, 25) if pays(n, m)] == [(2, 3)]
+    assert F(1, 72) + F(1, 144) == F(1, 48)
+    assert F(1, 6) / (F(1, 24) + F(1, 48) + F(1, 48)) == 2
+    assert [(3 - m) == 0 for m in (1, 2, 3, 4)] == [False, False, True, False]
+
+    # R10789, R10790, R10847: det(1 - g) is 1, 2, 3 or 4 for orders 6, 4, 3, 2 of one plane
+    def plane(k, n):  # norm of 1 - exp(2 pi i k / n), an integer for these orders
+        return {2: 4, 3: 3, 4: 2, 6: 1}[n // gcd(k, n)]
+
+    assert plane(1, 6) ** 2 == 1 and plane(1, 6) ** 2 * plane(2, 6) == 3
+    turns = [(1, 1, 1, 3), (1, 1, 2, 4), (1, 1, 2, 6), (1, 2, 3, 6), (1, 2, 3, 7), (1, 2, 3, 8)]
+    turns += [(1, 3, 4, 8), (1, 4, 5, 12), (1, 5, 6, 12)]
+    vacua = {t: F(-1, 2) + F(sum(t[:3]), 2 * t[3]) for t in turns}
+    assert min(vacua.values()) == F(-1, 6)
+    assert [t for t, v in vacua.items() if v == F(-1, 6)] == [(1, 1, 2, 6)]
+
+    # R10844: size of a level-one force with its fermions, dim / 2 + dim / (1 + h), against c = 9
+    need = (F(8, 2) + F(8, 4)) + (F(3, 2) + F(3, 3)) + F(3, 2)
+    assert need == 10 > 9
+    assert F(8, 4) + F(3, 3) + 1 == 4  # the same forces without partners, of 22
+    # R10846: Euler number of (1,1,2)/4 and of (1,1,1)/3, half of it in families
+    assert F(12 * 16, 4) / 2 == 24 and F(8 * 27, 3) / 2 == 36
+
+    # R10800: powers of the generator, cycles on the left and planes on the right
+    seen = []
+    for power in (0, 3, 2, 1):
+        cycles = [d // gcd(d, power) for d in (1, 2, 3, 6) for _ in range(2 * gcd(d, power))]
+        assert sum(cycles) == 24
+        angles = [F(a * power, 6) % 1 for a in (0, 1, 1, 2)]
+        angles = [min(x, 1 - x) for x in angles]
+        right = sum(F(-1, 8) + x / 2 for x in angles)
+        seen.append((-sum(F(1, 24 * d) for d in cycles), cycles.count(1), right))
+    assert seen == [(-1, 24, F(-1, 2)), (F(-1, 2), 8, 0), (F(-1, 3), 6, 0), (F(-1, 6), 2, F(-1, 6))]
+    # R10805: (fixed points)^2 x det I, and the 72 states of R10804
+    assert 36**2 * 3 == 3888 == (2 * 3 * 6) ** 2 * 3 and 36 * 2 == 72 == 2 * (3 * 2 * 6)
+
+    # R10864, R10869: left x right products kept by a right-only turn with two still directions
+    assert [24 * r for r in (24, 8, 2)] == [576, 192, 48] and 2 * 2 + 22 * 2 == 48
+    # R10866: space directions allowed by the count of energies, and by 2 + 2 = 4
+    assert [2 + 24 // s - 1 for s in (1, 3, 12)] == [25, 9, 3]
+
+    # stored outputs of the four programs
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    both = (base / "core_both.txt").read_text()
+    assert "net chiral over the 22 charges: 612" in both and "chiral fields 692" in both
+    left = (base / "core_left.txt").read_text()
+    m1 = next(x for x in left.splitlines() if x.startswith("M1: "))
+    assert "rank 18;" in m1 and m1.endswith("[(9, 0), (9, 0), (3, 0)]")
+    assert "[576, 192, 48]" in (base / "core_large.txt").read_text()
+    # R10662: 19 and 2; content 156 has a parity with one heavy up quark and the hidden SO(8) whole
+    rows = {x["content"]: x for x in _stored("m43_shift")["daughters"]}
+    assert sum(x["rule"] == "one" for x in rows.values()) == 19
+    assert [k for k, x in rows.items() if x["rule"] == "one" != x["model"]["rule"]] == [156]
+    best = next(x["best"] for x in rows[156]["hidden groups"] if x["factor"].startswith("D4"))
+    assert best["rule"] == "one" and best["Majorana"] == 6 and best["U(1) left"] == 0
+    assert best["never massive"] == 0 and best["hidden never massive"] == 0

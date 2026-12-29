@@ -43,6 +43,13 @@ def bare(x, ms):
     return bare0(x, ms) - d / 2 / np.pi
 
 
+LOW = {}                                                                # {field: least X}, empty for M43 (used by m46_tests.py)
+
+
+def low(on):
+    return np.array([LOW.get(f, LO) for f in on])
+
+
 sizes.bare = bare                                                       # used by error()
 
 
@@ -226,12 +233,12 @@ def step(M, C, on, X, sp, c0, kY, ms, x, free, top_, rad, weight):
         row(-v, g, **{f"v{s0 + 4}": -1})
     P = M.P[on]
     z = linprog(np.r_[np.zeros(n + K), 1, np.zeros(6), np.full(5, weight)], A_ub=np.array(A), b_ub=h, A_eq=np.c_[B @ (P.T * X), np.zeros((len(B), N - n))], b_eq=-B @ (P.T @ X + M.P.sum(0) / 12),
-                bounds=[*[(max(-rad, LO / q - 1), min(rad, 6 / q - 1)) for q in X], *[(0, q) for q in hi], (0, None), *[(None, None)] * 6, *[(0, None)] * 5])
+                bounds=[*[(max(-rad, w / q - 1), min(rad, 6 / q - 1)) for q, w in zip(X, low(on), strict=True)], *[(0, q) for q in hi], (0, None), *[(None, None)] * 6, *[(0, None)] * 5])
     return (float(z.fun), X * (1 + z.x[:n])) if z.status == 0 else (9e9, X)
 
 
 def ascend(M, on, K, C, kY, ms, free, steps=200, weight=.5, X=None):
-    X = np.clip(np.array([recentre(M, on)[f] for f in on]) if X is None else X, LO, 6)
+    X = np.clip(np.array([recentre(M, on)[f] for f in on]) if X is None else X, low(on), 6)
 
     def value(X, x0=None):
         sp, c = K.at(X), C.at(X)
@@ -245,7 +252,7 @@ def ascend(M, on, K, C, kY, ms, free, steps=200, weight=.5, X=None):
         t = [(*step(M, C, on, best[3], best[4], best[5], kY, ms, y, free, K.top, rad, weight), y) for y in (best[2] - 1, best[2], best[2] + 1)]
         ok = False
         for _, Y, y in sorted(t, key=lambda q: q[0]):
-            o = value(np.clip(Y, LO, 6), y)
+            o = value(np.clip(Y, low(on), 6), y)
             if o[0] < best[0] - 1e-4:
                 best, ok = o, True
                 break

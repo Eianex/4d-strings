@@ -1,6 +1,7 @@
 // Children of one string by one added left shift d = l / 3 with torsion k = 0, 1, 2: colour and weak kept, net (3,2) = 3, hypercharges with three net families and k_Y <= KMAX (task one-heavy-lowky, step 2).
 // Sector (a, b): p in L* + a V' + b d, V' = V + k u (u.d = 1/3), massless p^2 = 2; kept when (p - a V').d is whole and p.V' + right phase - a V'^2 / 2 is whole.  Components in orthonormal coordinates.
 // Input: file written by one_heavy_children.py table.   Usage: child TABLE KMAX CAP PART PARTS > out.   Output: l indices | k | k_Y, free directions + 10 cut | chirals | Y | free directions
+// Sixth argument (optional, m46_neg.py): index of the class of -l in every component; the shifts d and -d give the same strings (k and -k), so only one of the two classes is looked at.
 // Build: g++ -O2 -o child one_heavy_child.cpp
 #include <cmath>
 #include <cstdio>
@@ -35,6 +36,7 @@ int main(int argc, char** argv) {
   int nl; f >> nl; vector<vector<int>> WL(nl, vector<int>(nc)); for (auto& w : WL) for (int& x : w) f >> x;
   if (!f) { fprintf(stderr, "table\n"); return 1; }
   vector<vector<int>> of(6); for (int a = 0; a < 6; a++) { of[a].assign(3, 0); for (auto& x : r) if (x.a == a) of[a][x.c] = 1; }
+  vector<vector<int>> neg; if (argc > 6) { ifstream h(argv[6]); neg.resize(nc); for (int i = 0; i < nc; i++) { neg[i].resize(C[i].size()); for (int& x : neg[i]) h >> x; } if (!h) { fprintf(stderr, "neg\n"); return 1; } }
   long all = 0, done = 0, nou = 0, big = 0, no3 = 0, three = 0, sols = 0, cut = 0; Dfs D; vector<Hit> P; D.out = &P;
   for (auto& wl : WL) {
     vector<vector<int>> I(nc); bool ok = true; for (int i = 0; i < nc; i++) { for (size_t j = 0; j < C[i].size(); j++) if (C[i][j].cls == wl[i]) I[i].push_back(j); ok &= !I[i].empty(); }
@@ -43,7 +45,8 @@ int main(int argc, char** argv) {
     while (true) {
       double l2 = 0, vd = 0; for (int i = 0; i < nc; i++) { auto& v = C[i][I[i][it[i]]].v[0]; l2 += v.l2; vd += v.vd; }
       // l2 = d^2: 3 d^2 even;  6 V.d whole
-      if (whole(3 * l2 / 2) && whole(6 * vd) && l2 > 1e-9 && all++ % parts == part) {
+      bool first = true; if (!neg.empty()) for (int i = 0; i < nc; i++) { int j = I[i][it[i]]; if (j != neg[i][j]) { first = j < neg[i][j]; break; } }
+      if (first && whole(3 * l2 / 2) && whole(6 * vd) && l2 > 1e-9 && all++ % parts == part) {
         int m = ((int)lround(3 * l2 / 2) % 3 + 3) % 3, var[8] = {0}, iu = -1; bool fine = m == 0;      // d^2 even: m = 0 after the change of one component
         for (int i = 0; i < nc && !fine; i++) for (size_t j = 1; j < C[i][I[i][it[i]]].v.size() && !fine; j++) { double x = l2 - C[i][I[i][it[i]]].v[0].l2 + C[i][I[i][it[i]]].v[j].l2; if (whole(x / 2)) var[i] = j, fine = true; }
         const Var* X[8]; l2 = vd = 0; for (int i = 0; i < nc; i++) { X[i] = &C[i][I[i][it[i]]].v[var[i]]; l2 += X[i]->l2; vd += X[i]->vd; if (iu < 0 && X[i]->ur) iu = i; }

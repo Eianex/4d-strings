@@ -2,7 +2,7 @@
 
 # core-pairs: ¿se ve el «dos planos iguales y uno suelto» en las masas?
 
-Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10960 a R10969, solo propuestas. Rama `opus-5.5-high/core-pairs`. Un autor, sin revisar. Programa: [core_pairs.py](../scripts/core_pairs.py); salida: [core_pairs.txt](../data/core_pairs.txt). Parte de [core-split](core-split.md).
+Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10960 a R10970, solo propuestas. Rama `opus-5.5-high/core-pairs`. Un autor, sin revisar. Programa: [core_pairs.py](../scripts/core_pairs.py); salida: [core_pairs.txt](../data/core_pairs.txt). Parte de [core-split](core-split.md).
 
 ## 1. En una página
 
@@ -130,15 +130,29 @@ El informe daba 0,18 contando de forma algo distinta. Los dos up iguales se qued
 
 La regla que usan los programas de órdenes solo conoce una parte de la simetría, la de fases. **Puede dar por permitidos términos nulos.** Los órdenes publicados son cotas inferiores.
 
-## 6. Qué añade a la ley 26 → 10 → 4
+## 6. Junto con core-top: qué sectores dan una sola masa
+
+[core-top](https://github.com/Eianex/4d-strings/blob/opus-5.5-high/core-top/agents/opus-5.5-high/reports/core-top.md) llama potencia al sector. Con las copias, cada tipo de término a primer orden queda así:
+
+| Sectores de los tres campos | Copias | Masas |
+|---|---|---|
+| 1-2-3 y 0-3-3 | todos sueltos | una por término |
+| 0-0-0 | pareja, pareja, suelto | una si el Higgs es de pareja; **dos iguales** si es el suelto |
+| 2-2-2 | pareja, pareja, suelto | lo mismo |
+
+1. **Ayuda a explicar una regularidad suya.** Con el Higgs en la potencia 1, Q y u vienen de la 2 y la 3 y son sueltos. No puede haber dos masas por copias. Allí sale una sola en 128 de 128. No es una demostración completa: dos términos distintos podrían sumar dos masas.
+2. **En la cuerda de exp(2πiY) la pareja no puede dar dos masas a primer orden.** Según core-top, entre campos girados y sin carga del SU(6) solo cabe Q en 1, triplete en 2 y doblete en 3. Los tres son sueltos. Sin girar, Q es la pareja y el triplete es el suelto. Ahí **la pesada es la suelta, y sale deducido**, a primer orden y con esa lectura del color. Lo había visto core-bridge (R10770); esta es la razón.
+3. **Límite.** Esa cuerda tiene 18 Q netos, no tres.
+
+## 7. Qué añade a la ley 26 → 10 → 4
 
 1. **El tercer paso tiene un rastro propio:** parejas y sueltos, con una regla exacta. El 1/48 sin partir no lo tiene.
-2. **Ese rastro es compatible con lo observado y no lo predice.** Falta una razón para que Q y u no vayan los dos en pareja.
+2. **Ese rastro es compatible con lo observado y no lo predice.** La razón para que Q y u no vayan los dos en pareja solo existe, a primer orden, en la cuerda de exp(2πiY).
 3. **Frente a los otros giros:** los datos hablan contra (1,1,1)/3 en su punto simétrico. No separan (1,1,2)/6 de (1,2,3)/6. El tercer paso sigue elegido por hipótesis, no por las masas.
 
 **Veredicto.** Un 2 + 1 de copias no es «una pesada y dos ligeras». Es una condición que lo hace fácil. El número de familias sigue sin explicación.
 
-## 7. Correcciones y límites
+## 8. Correcciones y límites
 
 - **Matiza a core-split:** «una familia pesada y dos ligeras es lo natural si se reparten 2 + 1» necesita añadir «y Q y u no van los dos en pareja con un Higgs suelto».
 - **Corrige a m43-proton (R10583):** a·b = 0,18 incluye términos nulos; su siguiente paso queda resuelto.
@@ -147,10 +161,10 @@ La regla que usan los programas de órdenes solo conoce una parte de la simetrí
 - El cero de los términos de cinco campos es un argumento de simetría. No he calculado la integral. La comprobación numérica es de cuatro campos.
 - Pareja y suelto llevan cargas distintas. No son tres copias de lo mismo.
 - No busqué bibliografía nueva. Los modelos de sabor con 2 + 1 son conocidos (referencia en core-split).
-- `core-top` no estaba publicado al terminar.
+- El apartado 6 usa la lista de sectores de `core-top` sin repetirla.
 - Ejecutado: `core_pairs.py` con todas sus opciones y `ruff` sobre ese archivo. Ni pytest ni Lean.
 
-## 8. Registro propuesto
+## 9. Registro propuesto
 
 | ID | Título | Estado |
 |---|---|---|
@@ -164,7 +178,8 @@ La regla que usan los programas de órdenes solo conoce una parte de la simetrí
 | R10967 | The terms Q163 u129 H169 with 335 351 or 346 352 of M43 vanish exactly; without the terms of single fields only, a b of the final set drops from 0.20 to 0.006 with unit coefficients | symbolic argument, numerical sizes |
 | R10968 | Of 334 stored three-family strings with a first-order up mass, 27 have no paired Q: 2 + 1 is not forced by the turn | numerical, preselected list |
 | R10969 | The phase rule used for the orders of mass terms keeps some terms that vanish by the quaternion part, so published orders are lower bounds | symbolic argument |
+| R10970 | First-order terms of sectors 1-2-3 and 0-3-3 use single copies only; in the string of exp(2 pi i Y) in both E8 the twisted Q, triplet, doublet term without SU(6) charge is of that kind, so paired copies cannot give two equal masses at first order there | symbolic, uses the sector list of core-top |
 
-R10970 a R10979 quedan libres.
+R10971 a R10979 quedan libres.
 
-**Siguiente paso.** Buscar una razón, no un filtro, para que Q y u no vayan los dos en pareja con el mismo Higgs. El sitio concreto es el sector 2, donde nacen las dos parejas de M41, M42 y M43. La pregunta es si exp(2πiY) en los dos E8 lo prohíbe por cargas. Es una cuenta corta con los 692 campos guardados.
+**Siguiente paso.** En la cuerda de exp(2πiY), ver si un término con campos sueltos encendidos une la pareja de Q del sector 0 con una pareja de tripletes del sector 2. Si lo hay, dos de las familias ligeras pesan lo mismo. Si las cargas lo prohíben siempre, el dibujo «una pesada, dos ligeras» queda deducido en esa cuerda a todo orden en campos sueltos. Es una cuenta corta con los 692 campos guardados.

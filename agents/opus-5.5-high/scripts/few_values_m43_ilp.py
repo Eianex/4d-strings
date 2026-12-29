@@ -1,3 +1,4 @@
+# ruff: noqa: E501
 """Least number of values of M43 for every choice of hidden groups kept whole (few_values_ilp.py).  Run: python FILE OUT.json WINDOW.json"""
 import json
 import sys

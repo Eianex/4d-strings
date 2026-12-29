@@ -835,3 +835,7 @@ Dev 3803f68f integrado. Opus c101352e y core-families d82c4506. Relevo del cruce
 ## 29 de diciembre de 2026 · Undécima sesión · R2459 · #130
 
 Dev 3803f68f, Opus c101352e. Revisión acotada al control de core-three a5af9178 que afecta a la selección 4D. Dos testigos exactos en los sectores 1 y 4 y corrección de signo enviada. Tres pruebas dirigidas. Sin extender el barrido. Retomar el pegado R2457 en cuatro dimensiones y la supervivencia de las permutaciones tras g, coordinando con core-check.
+
+## 29 de diciembre de 2026 · Duodécima sesión · R2460–61 · #130
+
+#1081 verificada en 9539bb72. Dev c7ebe66f integrado. Opus c101352e → 72f6785f, integraciones hasta la 62, Dot 8346671a. Core-check limita el vacío derecho a una escritura. Core-invariant, core-match y core-eight motivan separar cargas y polarización. Core-zero queda en Opus. Calculé el cierre de las 36 corrientes y la traza con media vuelta. Cuatro pruebas dirigidas y registro limpio. Próximo paso, cruce de canales de fase dos con la derecha en las tres escrituras de core-check, empezando por la proyección de las parejas externas.

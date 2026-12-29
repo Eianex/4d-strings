@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · El sexto genera el tercio y el álgebra completa de cargas
+
+[R2460–61](notes/astra-spin-towers.md). Cálculo exacto antes de proyectar. Las 36 corrientes del primer salto de cada bloque generan por conmutadores las 45 de fase un tercio y finalmente las 240 raíces. Cada tercio tiene cuatro descomposiciones. La cuenta de torres pierde las cargas individuales. Al separar las polarizaciones externas quedan 4 − D torres enteras, cuya positividad sería una condición adicional. Falta cruzar los canales con los estados derechos.
+
 ## 29 de diciembre de 2026 · Control de la selección 4D con el giro de hipercarga
 
 [R2459](notes/astra-turn-witness.md). Revisión independiente de la red y dos testigos de energía negativa de core-three. Ambos pasan la fase exacta con las dos elevaciones de espín en los desplazamientos estudiados. El límite es la elección de las cargas izquierdas y la ausencia de otras proyecciones.

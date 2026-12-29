@@ -108,7 +108,11 @@ Suma: 36 + 45 + 40 + 45 + 36 + 38 = **240**. El sexto es la semilla.
 
 Un quark sería un trozo de una fuerza mayor que el giro ha roto. La idea se conoce desde hace décadas. Lo que hemos visto es hasta dónde llega: en nuestra cuerda de prueba, una sola fuerza de origen da 234 de los 692 campos de materia. Hacen falta cuatro, que son cuatro maneras de abrir la misma cuerda, y entre las cuatro no se queda ninguno fuera. *Contado con código, un solo programa.*
 
-**No explica las tres familias.** Esa cuerda tiene seis, y a primer orden todos sus quarks pesan igual.
+Ese cuatro nos recordaba al 1 + 3 = 4 de la ley. Lo hemos comprobado y **no es el mismo**: el 1 + 3 cuenta maneras de cerrar la cuerda, y el otro cambia si se enrolla en un espacio distinto.
+
+Pero deja una pista sobre las masas. El tercio de vuelta reparte la materia en cuatro grupos, y una masa directa pide que los dos quarks y el Higgs sean del mismo grupo. En M30, uno de nuestros candidatos, el quark pesado está en un grupo y los dos ligeros en otro, donde no hay ningún Higgs que les sirva. Por eso solo pesa mucho uno de tipo up, como el top. El reparto depende de una elección nuestra, y en otras cuerdas esto no basta.
+
+**No explica las tres familias.** La cuerda de prueba tiene seis, y a primer orden todos sus quarks pesan igual.
 
 ### 6. Lo que corregimos
 

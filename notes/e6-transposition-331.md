@@ -8212,7 +8212,7 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 - Todo campo cargado sin masa es una corriente rota de alguna de las ocho madres (R11245).
 - **CORRECCIÓN de la lectura de R10821 (R11250):** cinco cuerdas (25, 37, 43, 116, 229) con tres familias y **una** operación, que también toca E₆. La 43, en reserva: dos up y un down directos, k_Y = 17/3 (R11251).
 
-## 438. Gravedad, fuerzas y materia en una tabla (R11300 a R11312)
+## 438. Gravedad, fuerzas y materia en una tabla (R11300 a R11312, R11340 a R11350)
 
 `core_source.py all`, repetido. Cuerda de exp(2πiY) en los dos E₈, 692 campos.
 
@@ -8223,10 +8223,22 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 | fuerza, fase 1 o 2 | plano girado, fase contraria | 468 | 234 campos de materia |
 
 - Fases de las 496 direcciones: 92, 72, 90, 80, 90, 72. Astra (R2460, suyo; [#1091](https://github.com/Eianex/4d-strings/pull/1091)): en cada E₈ las 36 corrientes de fase 1 generan 45, 40, 45, 36 y 38; rehecho en la prueba. Antes de proyectar.
-- **Ninguna madre sola da toda la materia.** Cuatro fuerzas de origen E₈ × E₈ bastan: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692 (R11306). Que sean el mínimo no está probado. Los 2880 términos cúbicos son 4 × 720 (R11307). No confundir con las cuatro líneas: estas cuatro madres son dos líneas por las dos opciones de orden 2.
+- **Ninguna madre sola da toda la materia.** Cuatro fuerzas de origen E₈ × E₈ bastan: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692 (R11306). Entre las ocho madres no sobra ninguna: sin una faltan 144, 144, 72 o 72 campos (R11341). Los 2880 términos cúbicos son 4 × 720 (R11307). No confundir con las cuatro líneas: estas cuatro madres son dos líneas por las dos opciones de orden 2.
 - Las tres escrituras coinciden también en las interacciones: red comprobada en generadores (R11302, numérico) y supercorriente única a mano (R11303, R11304). Cierra lo que dejaba abierto R11003.
 - Lo que paga un campo depende de la madre: los 72 que pagan 1/6 en una pagan 1 en otra (R11309). El suelo −1/6 y sus torres siguen siendo de la cuerda (R11060).
 - SO(16) × SO(16): dos fuerzas de origen, E₈ × E₈ y SO(32), 256 + 256 (R11311). Dos y cuatro son dos ejemplos, no una ley.
+- **CORRECCIÓN de una sospecha nuestra (R11350): las cuatro madres no son el 1 + 3 de la ley.** `core_lines.py all`, repetido.
+
+| | maneras de cerrar | madres |
+|---|---|---|
+| orden 2 | 1 + 2 = 3 | 2; la tercera etiqueta da una red impar (R11346) |
+| orden 3, toro E₆ | 1 + 3 = 4 | 4 |
+| orden 3, toro SU(3)³ | 1 + 3 = 4 | 1 sin giro, de 40 líneas (R11345) |
+| orden 2 × 3, toro E₆ | 3 × 4 = 12 | 2 × 4 = 8 (R11347) |
+
+- No hay correspondencia natural: cambiar la lectura del toro de la hoja baraja los cierres y deja quieta cada madre; cambiar las etiquetas hace lo contrario (R11342). El cuarto viene de la red derecha, con parte de orden 27 (R11343, R11344).
+- **M30, por qué un solo up pesado (R11348).** Los dos Q ligeros están en la línea A, sin ningún u ni H_u; el pesado, en la D. 16 de 18 parejas Q u no tienen masa cúbica en ninguna escritura. Impuesto: el desplazamiento. **Contraejemplo a una regla general:** en M51 las líneas permitirían las masas ligeras (R11349).
+- Regla necesaria, no suficiente: alguna línea tiene que contener ese Q, un u y un H_u.
 - **Fallos:** seis familias; los ocho Q pesan igual a primer orden (R11310). Mecanismo conocido: hep-ph/0511035, arXiv:0905.3323, hep-th/9704113.
 
 ## 439. La ley, estado a 29 de diciembre (integración 63)
@@ -8251,7 +8263,7 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 
 ## Siguiente paso
 
-**Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro fuerzas de origen; `core-lines`, en marcha, sin conclusiones)** **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
+**Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
 
 Anteriores (29 de diciembre, decimoquinta entrada): **Lo primero (la regla del cuanto con tres familias; `core-441`, en marcha, sin conclusiones).** En las 441 cuerdas guardadas: ¿en cuáles está **toda** la materia neta un solo cuanto por encima del suelo de su clase, y alguna tiene tres familias? Si la hay, sustituye a M51 como laboratorio de la ley. **(M51; `core-m51`, en marcha, sin conclusiones)** Con los valores 229 y 52 a cero, si F = 0 sobrevive a los términos de cuatro campos y qué parejas siguen ligeras. **(M50; `core-m50`, en marcha, sin conclusiones)** Romper SU(6)² con las tres familias; después, su energía a un lazo. **(Orden 4 y tres familias, libre)** En A₃ + A₃ y D₄ + 2A₁, con un solo giro de orden 4 a la derecha y sin desplazamientos extra, si caben exactamente tres familias del Modelo Estándar: un «no» general apoyaría el 3. **(El principio, libre, en papel)** Qué exigiría que un solo cuanto pague el vacío y que solo haya vibraciones libres.
 

@@ -515,3 +515,14 @@
 ~leytres|leytercio|de ahí sale ese giro
 ~leygrupos|perm236|donde el 2 sí se puede leer como espacio
 ~leyporque|leycopias|un dato a medio camino
+~leytecho|leymaneras|los denominadores son esas maneras de cerrar
+~leytecho|leydos|el techo y el hecho observado dan el mismo 4
+~leytecho|m30|no cumple la condición: su techo es 8
+~leypeso|leyordenes|el peso es lo que las separa
+~leyordenes|leyorden48|otras cuerdas sin el par 2 × 3
+~leycierre|leyhiper|la misma operación
+~leylineas|m51|sus campos también se reparten así
+~leymadres|m48|parten de la misma cuerda
+~f43|m50|otra con tres familias y k_Y = 17/3
+~m50|leydoslados|cumple las tres frases a los dos lados
+~leylineas|m30|por qué solo pesa un quark up

@@ -6616,7 +6616,7 @@ def test_r10980_r11232_stored_data_of_integration_62():
     assert sum(net) == 612 and all(f"massless chiral states {n}" in text["eight"] for n in net)
 
 
-def test_r11100_r11332_stored_data_of_integration_63():
+def test_r11100_r11350_stored_data_of_integration_63():
     """Integration 63: the ceiling of space, turned sectors with no energy, M51, matter."""
     from fractions import Fraction as F
     from itertools import product
@@ -6756,11 +6756,16 @@ def test_r11100_r11332_stored_data_of_integration_63():
     # R11306: four parents and their overlaps
     assert 234 + 242 + 242 + 234 - 90 - 80 - 90 == 692 and 4 * 720 == 2880
 
+    # R11343 to R11345: zero lines for three and five labels of order 3
+    for n, expected in ((3, 4), (5, 40)):
+        zero = sum(sum(t * t for t in v) % 3 == 0 for v in product(range(3), repeat=n))
+        assert (zero - 1) // 2 == expected
+
     # stored outputs
     base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
     text = {n: (base / f"core_{n}.txt").read_text()
             for n in ("zero", "m50", "source", "441", "441_writings", "m51_recount",
-                      "m51_point", "tension")}
+                      "m51_point", "tension", "lines")}
     rows = [ln for ln in text["zero"].splitlines() if ln.startswith("floors")]
     number = [(int(ln.split(" classes")[0].split()[-1]), float(ln.split("= ")[-1])) for ln in rows]
     assert sum(n for n, _ in number) == 705 and [n for n, v in number if abs(v) < 1e-7] == [186]
@@ -6774,6 +6779,8 @@ def test_r11100_r11332_stored_data_of_integration_63():
     assert text["source"].count("whole lattice of states onto that of (1,1,2)/6: True") == 12
     assert "{'000': 720, '033': 720, '345': 720, '444': 720}" in text["source"]
     assert "'strings': 88, 'fields': 41190, 'terms': 91760" in text["441_writings"]
+    seven = [int(ln.split()[-1]) for ln in text["lines"].splitlines() if "the other seven" in ln]
+    assert [692 - n for n in seven] == [144, 144, 72, 72]
     best = _stored("core_m50")
     assert {"one line", "two lines"} <= set(best) and len(best["two lines"]) == 112
     point = _stored("core_m51_point")  # R11145 to R11148

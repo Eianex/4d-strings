@@ -59,11 +59,15 @@ La cadena más corta queda así:
 **4. La materia es la parte rota de las fuerzas (R11240 a R11252, R11300 a R11312).** Se han mirado las cuerdas con el giro (1/6, 1/6, 1/3).
 
 - **Una sola tabla.** En la cuerda de la hipercarga (692 campos) la gravedad y las fuerzas son lo que la operación deja quieto, y la materia es un trozo de fuerza que gira junto con un plano interno. *Mecanismo conocido.*
-- **Con una sola fuerza de origen no basta.** Da 234, 242 o 90 campos según cómo se abra la cuerda. Con cuatro salen todos: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692. Cada término de masa de tres campos es de una de ellas. No está probado que cuatro sea el mínimo.
+- **Con una sola fuerza de origen no basta.** Da 234, 242 o 90 campos según cómo se abra la cuerda. Con cuatro salen todos: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692. Cada término de masa de tres campos es de una de ellas. Entre las ocho posibles no sobra ninguna (R11341).
 - **Cuatro líneas.** El tercio reparte toda partícula cargada sin masa en cuatro líneas, y un término de tres campos no sale de la suya (*demostrado a mano y comprobado en 91 760 términos de 88 cuerdas*). Un quark Q y un u en líneas distintas no tienen masa directa.
 - **Retiramos** que «estar un cuanto por encima del suelo» sea una propiedad de cada partícula. La misma cuerda da 612 de 612, 612, 0 y 0 según de qué cuerda madre se escriba.
 
-**No explica las tres familias.** Esa cuerda tiene seis, y sus ocho quarks dobles pesan igual a primer orden.
+- **No es el mismo cuatro que el de la ley.** Lo sospechábamos y es falso (`core-lines`, R11340 a R11350). El 1 + 3 cuenta maneras de cerrar la cuerda. Las fuerzas de origen son 2 × 2, y con otro toro queda una sola mientras las maneras siguen siendo cuatro. En el paso 2 son tres maneras y dos fuerzas de origen.
+
+**Y sirve para algo: por qué M30 tiene un solo quark up pesado.** Su quark Q pesado está en una línea y los dos ligeros en otra, donde no hay ningún u ni ningún Higgs de los up. De 18 parejas de Q y u, 16 no pueden tener masa a primer orden, se escriba la cuerda como se escriba (*calculado con código sobre la lista completa*). El reparto en líneas lo decide el desplazamiento, que elegimos nosotros. No es general: en M51 las líneas sí permitirían masa a los ligeros.
+
+**No explica las tres familias.** La cuerda de la hipercarga tiene seis, y sus ocho quarks dobles pesan igual a primer orden.
 
 **5. M50 y M51.** M50 **está publicada** desde 2014 ([arXiv:1407.6362](https://arxiv.org/abs/1407.6362)). Queda como laboratorio. Con dos líneas de orden 3 da tres familias y Higgs, pero la hipercarga sigue en 17/3 y aparece un taquión si el toro es pequeño.
 
@@ -86,11 +90,11 @@ Entre las 441 cuerdas, cinco con tres familias cumplen la regla del cuanto medid
 | M51 falla porque sus energías no son las de la ley | se retira: desde otra madre lo son. Los otros dos fallos quedan |
 | las tres escrituras de la cuerda, sin comparar interacciones | coinciden también en eso (R11302, R11303; una parte a mano) |
 
-**Lo que queda abierto**, en este orden: por qué los puntos fijos no pesarían, o por qué una cuerda llegaría al techo; por qué nada girado empezaría bajo cero; cómo se descartan los órdenes 4, 8 y 9 sin imponerlo; y por qué existe la segunda operación h. En marcha, sin conclusiones: `core-four`, `core-lines` y `core-nine`, que cuenta las partículas de la cuerda de orden 9.
+**Lo que queda abierto**, en este orden: por qué los puntos fijos no pesarían, o por qué una cuerda llegaría al techo; por qué nada girado empezaría bajo cero; cómo se descartan los órdenes 4, 8 y 9 sin imponerlo; y por qué existe la segunda operación h. En marcha, sin conclusiones: `core-four` y `core-nine`, que cuenta las partículas de la cuerda de orden 9.
 
 **Estado.** Candidatos: M43, M30 y el equilibrio de M2. El mejor situado sigue siendo **M43**: tres familias y la hipercarga en 5/3, aunque hace pesar igual a dos quarks up y no tiene un equilibrio resuelto. En reserva: M50 (laboratorio), su hija con dos líneas, M51, la cuerda 43 y la de la hipercarga en los dos bloques. Abierta: la de orden 9. Apartadas: las cuerdas 342, 344, 354, 355 y 366. Ninguna está viva.
 
-*Registro: 72 resultados nuevos (R11100 a R11111, R11140 a R11149, R11240 a R11252, R11280 a R11290, R11300 a R11312 y R11320 a R11332) y notas en diecisiete anteriores; ninguno cae. Detalle técnico: secciones 433 a 439 de `notes/e6-transposition-331.md`.*
+*Registro: 83 resultados nuevos (R11100 a R11111, R11140 a R11149, R11240 a R11252, R11280 a R11290, R11300 a R11312, R11320 a R11332 y R11340 a R11350) y notas en diecisiete anteriores; ninguno cae. Detalle técnico: secciones 433 a 439 de `notes/e6-transposition-331.md`.*
 
 ## 29 de diciembre de 2026 (decimoquinta entrada) · Por qué el 2 × 3: es uno de los dos únicos repartos que pagan el vacío con un solo cuanto. Y una razón para que aparezca un 3: es la primera operación que distingue materia de antimateria
 

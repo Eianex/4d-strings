@@ -62,3 +62,7 @@ D = 4: inner units on a side with partners 9, needed 10
 D = 6: inner units on a side with partners 6, needed 10
 D = 8: inner units on a side with partners 3, needed 10
 D = 10: inner units on a side with partners 0, needed 10
+== balance
+first positive fermion mode pays the vacuum, largest turn < 1/2: solutions by number of turned planes {2: 45, 3: 179, 4: 361}
+largest turn = 1/2: solutions with a positive mode [] ; S = 2M then means vacuum 0 and only zero modes
+a massless scalar of that kind exists exactly if S = 2M or S = 1: {'S = 2M': 179, 'both': 23, 'S = 1': 68} ; its common charge is 1 (0 or 1 with a half turn)

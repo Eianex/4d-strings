@@ -50572,7 +50572,7 @@ state = "active"
 date = "2026-12-29"
 depends_on = ["R10383", "R10387"]
 assumptions = ["found while integrating; in those 4 the needed charge is in the span of the fields on but not in their cone: D = 0 with an anomalous charge A puts -A in the cone and not +A", "without an anomalous U(1) the cone is a linear space and some power of the term is allowed; a discrete remnant could still forbid the term itself", "the lists of R10384 and R10385 stand: they test the Majorana masses one by one", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/scripts/forces_filter_majorana.py", "agents/opus-5.5-high/data/forces_filter_majorana.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/forces-filter.md", "agents/opus-5.5-high/scripts/forces_filter_majorana.py", "agents/opus-5.5-high/data/forces_filter_majorana.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R10420"
@@ -50588,14 +50588,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of
 
 [[result]]
 id = "R10421"
-title = "In M34 all even neutral fields but two (charges -2 and +2) preserve an anomaly-free gauged B + L, so every term that breaks baryon number carries at least one of the two values at every order"
+title = "In M34 all even neutral fields but two (charges -2 and +2) preserve an anomaly-free gauged B + L, so uude, QQQL and every other term that changes B and L together by one carries at least one of the two values at every order"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10420"]
-assumptions = ["M34 = N(A5^4 D4)-A2, shift (34,3,419,254,12), k_Y 31/15; IMPOSED: its hypercharge, matter parity and whole hidden SU(5) x SU(2)^2", "44 of 46 fields neutral under it; by charges; anomalies below 1e-12, run again while integrating", "B + L cannot stay exact: it would be an extra massless force; D = 0 asks |v85| = |v198| and leaves their common size FREE", "FOUND IN M34, not a law of strings: R10440-R10459 is the open study of how general it is", "one author, one code, unreviewed"]
+assumptions = ["M34 = N(A5^4 D4)-A2, shift (34,3,419,254,12), k_Y 31/15; IMPOSED: its hypercharge, matter parity and whole hidden SU(5) x SU(2)^2", "44 of 46 fields neutral under it; by charges; anomalies below 1e-12, run again while integrating", "B + L cannot stay exact: it would be an extra massless force; D = 0 asks |v85| = |v198| and leaves their common size FREE", "CORRECTED while integrating: the report said every term that breaks baryon number; terms with opposite changes of B and L, such as u d d L H_u, keep B + L and are allowed (R10430)", "FOUND IN M34, not a law of strings: R10440-R10459 is the open study of how general it is", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/m34-base.md", "agents/opus-5.5-high/scripts/m34_bl.py", "agents/opus-5.5-high/data/m34_bl.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50684,7 +50684,7 @@ evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of
 
 [[result]]
 id = "R10429"
-title = "In M34 the proton amplitude is proportional to the value v that breaks B + L and the seesaw neutrino mass to 1/v, so their product does not depend on v"
+title = "In M34 the proton amplitude through uude and QQQL is proportional to the value v that breaks B + L and the seesaw neutrino mass to 1/v, so their product does not depend on v"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
@@ -50693,3 +50693,15 @@ date = "2026-12-29"
 depends_on = ["R10421", "R10423"]
 assumptions = ["amplitude x mass = kappa y^2 v_H^2 / (g M_s^2); kappa and y have coefficients of five fields or more, not computed: a relation of structure, NOT a number", "with m_S = 1e9 GeV the exchange of the light d pair asks v below about 4e13 to 1.6e14 GeV and a neutrino of 0.05 eV asks g v of about 2e12 GeV if its Dirac coupling is about 0.06", "v is CHOSEN: one number chosen for one quantity", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/m34-base.md", "agents/opus-5.5-high/scripts/m34_light.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10430"
+title = "In M34 the baryon-number-violating term u d d L H_u keeps B + L and selection rules allow it from three values with that symmetry exact"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10420", "R10421"]
+assumptions = ["found while integrating; with fields 85 and 198 off: 770 of 1134 choices of fields allowed with up to six values, 36 of them with three; under the same conditions uude and QQQL never appear", "orders are a necessary condition; no coefficient computed", "HEURISTIC size: it carries one more Higgs than uude, a factor 174 GeV over the string scale, about 3e-16, against about 5e-6 for the value that breaks B + L; its version through the exchange of a light pair was not looked at", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/m34-base.md", "agents/opus-5.5-high/scripts/m34_bminusl.py", "agents/opus-5.5-high/data/m34_bminusl.json", "notes/e6-transposition-331.md"]

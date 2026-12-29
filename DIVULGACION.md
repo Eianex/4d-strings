@@ -1,6 +1,111 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, séptima entrada): por qué el top no puede pesar lo que quiera, y una cuerda nueva que pasa dos exámenes a la vez
+## Lo último (29 de diciembre, octava entrada): una misma simetría puede hacer durar al protón y dejar casi sin peso a los neutrinos
+
+**En una frase.** En la cuerda M34 un solo valor decide a la vez lo despacio que se rompe el protón y lo poco que pesan los neutrinos; aun así M34 pasa a la reserva, porque sus partículas de más pesan demasiado y las tres fuerzas no se juntan.
+
+### 1. Dos cosas raras del mundo
+
+**El protón no se rompe.** Nadie ha visto morir uno, y se han vigilado tanques enormes de agua durante años. Su vida media supera los 10³⁴ años en la vía más buscada.
+
+**Los neutrinos casi no pesan.** Sabemos que alguno pesa al menos 0,05 eV. El electrón pesa 511 000 eV, diez millones de veces más.
+
+No parece que una cosa tenga que ver con la otra. En M34 sí tiene que ver.
+
+### 2. Contar bariones y leptones
+
+Demos a cada quark el número B = 1/3, y a cada electrón o neutrino, L = 1. Las antipartículas llevan el signo contrario.
+
+Un protón son tres quarks: B = 1/3 + 1/3 + 1/3 = 1, y L = 0. Así que **B + L = 1**.
+
+La rotura más buscada es protón → positrón + pion. El positrón es un antielectrón: B = 0, L = −1. El pion es un quark y un antiquark: 1/3 − 1/3 = 0. El final suma **B + L = −1**.
+
+La cuenta pasa de 1 a −1: **cambia en 2**.
+
+Ahora los neutrinos. La explicación más usada de su poco peso empareja a cada neutrino con un compañero muy pesado, el neutrino derecho. La masa grande de ese compañero consiste en juntar dos neutrinos derechos en un mismo contacto. Dos leptones de golpe, 1 + 1: L **cambia en 2**, y B + L también.
+
+El mismo salto. Una simetría que conserve B + L prohíbe las dos cosas a la vez.
+
+### 3. Qué pasa en M34
+
+En M34, B + L no es solo una cuenta: hay una fuerza que la nota, como el electromagnetismo nota la carga. Mientras esté intacta, el protón no puede romperse por las vías habituales, las que cambian la cuenta en 2.
+
+Pero intacta no puede quedar. Sería otra fuerza de largo alcance, y no se ha visto ninguna. Hay que frenarla con campos encendidos, igual que el Higgs frena a la fuerza débil.
+
+La cuerda tiene 46 campos que se pueden encender. Hemos mirado cuáles notan B + L: **44 no la notan y 2 sí**, uno con +2 y otro con −2. El equilibrio obliga a que esos dos valgan lo mismo. Llamemos v a ese valor. *Calculado con las cargas, que son exactas.*
+
+De ahí salen dos efectos:
+
+- **romper el protón cuesta un v.** Las vías habituales necesitan el salto de 2, y solo esos dos campos lo dan;
+- **la masa del neutrino derecho es M = g × v,** donde g, cerca de 1, es la intensidad de las fuerzas en la cuerda.
+
+### 4. Un ejemplo con números
+
+**El neutrino.** Se llama balancín: cuanto más pesa un compañero, menos pesa el otro. La fórmula es
+
+masa del neutrino = m² / M,
+
+donde m es la masa que tendría por el Higgs, como cualquier partícula: m = y × 174 GeV. En M34 la y de un neutrino necesita dos campos encendidos, y un tamaño razonable es y = 0,06. Entonces
+
+m = 0,06 × 174 = 10,4 GeV, y m² = 108 GeV².
+
+Si elegimos M = 2 × 10¹² GeV:
+
+108 / (2 × 10¹²) = 5,4 × 10⁻¹¹ GeV = **0,054 eV**.
+
+Justo la escala medida.
+
+**El protón.** Con g cerca de 1, v es también de unos 2 × 10¹² GeV. La energía natural de la cuerda es unas 200 000 veces mayor. La intensidad del contacto que rompe al protón lleva ese factor, 1 / 200 000. La probabilidad de que ocurra es el cuadrado:
+
+(1 / 200 000)² = 1 / (4 × 10¹⁰).
+
+El protón vive **unas 40 000 millones de veces más** que si v fuera tan grande como la cuerda, con todo lo demás igual.
+
+**El tira y afloja.** Si bajamos v diez veces, el protón vive cien veces más, pero los neutrinos pesan diez veces más, 0,54 eV, y los experimentos ya no lo permiten. Si lo subimos diez veces, los neutrinos se quedan cortos y el protón vive cien veces menos. El valor no puede irse a cualquier parte.
+
+### 5. Lo que esto no dice
+
+- **No es una predicción.** El 2 × 10¹² lo hemos elegido para que el neutrino salga bien. Un número elegido y un número acertado: empate.
+- **El 0,06 es una estimación.** No sabemos calcular esos contactos con tantos campos.
+- **Lo que sí es de la cuerda es la relación:** al multiplicar la rapidez del contacto que rompe al protón por la masa del neutrino, v desaparece. Si algún día calculamos los contactos, ahí habrá un número que comparar.
+- **Queda una vía rara.** Un neutrón podría acabar en un electrón y un pion positivo: antes, B + L = 1; después, 0 + 1 = 1. La cuenta no cambia, y esta simetría no lo prohíbe. En M34 está permitida, pero necesita tocar además al Higgs, y eso la frena: 174 GeV entre los 5 × 10¹⁷ de la cuerda son 3 × 10⁻¹⁶. *El tamaño es una estimación.*
+- **Lo hemos visto en una cuerda.** No es una ley. Estamos mirando si otras lo tienen.
+- **B + L no es una idea nuestra.** Lo nuevo aquí es encontrarla como fuerza en una de estas cuerdas y rota por un solo valor.
+
+### 6. Entonces, ¿por qué cae M34?
+
+Porque esa simetría tiene un precio, y porque las partículas de más de M34 pesan al revés de lo que hace falta.
+
+**El precio.** Con solo las tres familias, la fuerza de B + L sería contradictoria al meterla en las reglas cuánticas. En M34 la arreglan nueve parejas de partículas de más. Esas parejas no pesan nada hasta que B + L se rompe, y como v es pequeño, se quedan ligeras.
+
+**Las fuerzas.** Queremos que las tres valgan lo mismo a la energía de la cuerda. Cada pareja de más empuja en un sentido o en otro. Hoy tenemos una regla sencilla para saber cuánto ayuda cada una:
+
+- una pareja Q, los quarks dobles: **+4**;
+- un doblete sin hipercarga (la carga que se mezcla con la fuerza débil para dar el electromagnetismo): **+1**;
+- un triplete de color con hipercarga 1/6: **+1/2**;
+- una pareja d o un Higgs: **0**;
+- una pareja u o e: **−2**.
+
+Esa ayuda se multiplica por lo ligera que sea la pareja, con un número que va de 0, si pesa como la cuerda, a unos 3,2, si pesa como las supercompañeras de 10⁹ GeV.
+
+Hagamos la cuenta de M33. Tiene ocho dobletes y dos tripletes de esos:
+
+8 × 1 + 2 × 1/2 = **9**, y como mucho 9 × 3,2 = **29**.
+
+Hacen falta unos **14**. Hay de sobra, y por eso M33 pasó. *La regla está deducida, a la primera aproximación y sin las correcciones finas de la cuerda. Hay otras dos condiciones, que M33 también puede cumplir.*
+
+En M34 también había de sobra… si las parejas pudieran pesar lo que nos conviene. **No pueden.** El equilibrio obliga a una pareja con color a pesar casi como la cuerda. Al poner las masas que salen de los contactos, las fuerzas se quedan a entre 8,5 y 23 unidades de juntarse, y toleramos media. Esos tamaños son estimados, pero el fallo es muy grande.
+
+M34 pasa a la reserva. M33 sigue la primera, con la misma pregunta pendiente.
+
+### 7. Lo demás de hoy
+
+- **Hay suplentes.** Con la regla nueva, 24 cuerdas guardadas pasan las dos cuentas rápidas, si sus masas fueran libres. En la entrada anterior dijimos que en las redes nuevas solo pasaban dos; son nueve. Las dos mejores suplentes se llaman M36 y M37.
+- **La simetría que protegería al Higgs se resiste.** La buscamos en un punto donde los tres planos ocultos van por separado. La simetría está, pero de 207 cuerdas examinadas ninguna trata igual a las tres familias y deja a la vez un Higgs protegido. La razón se entiende con un dibujo: las tres copias de un quark viven en tres puntos de un triángulo, y la media vuelta deja uno quieto e intercambia los otros dos.
+
+**¿Es alguna nuestro universo? Todavía no.** Ninguna de estas tiene un equilibrio resuelto. Lo siguiente es preguntar a M33 cuánto pesan de verdad sus partículas de más. Está en marcha y no contamos nada hasta que acabe.
+
+## 29 de diciembre (séptima entrada): por qué el top no puede pesar lo que quiera, y una cuerda nueva que pasa dos exámenes a la vez
 
 **En una frase.** En la cuerda M30, el contacto que da masa al top vale como mucho lo mismo que la fuerza con la que un quark emite un gluon, y eso pone un tope a su masa; y una cuerda nueva, M33, es la primera de su clase en la que las tres fuerzas pueden juntarse y no sobra un segundo fotón.
 
@@ -91,7 +196,7 @@ La segunda: en M33 sí hay campos que frenan a todas las fuerzas de más. No que
 
 ### 7. El orden, desde hoy
 
-M33 va primera y M34, segunda. M30 sigue en la lista: su protón se rompería demasiado deprisa y su E₆ sigue entera. Lo siguiente es una pregunta corta sobre M33: ¿se puede cerrar la vía del protón sin que ninguna partícula de más se quede sin peso? Está en marcha y todavía no contamos nada.
+*(Corregido en la octava entrada: M34 ya no es candidata, y las que pasan las dos cuentas en esas redes son nueve, no dos.)* M33 va primera y M34, segunda. M30 sigue en la lista: su protón se rompería demasiado deprisa y su E₆ sigue entera. Lo siguiente es una pregunta corta sobre M33: ¿se puede cerrar la vía del protón sin que ninguna partícula de más se quede sin peso? Está en marcha y todavía no contamos nada.
 
 ## 29 de diciembre (sexta entrada): cómo una fuerza que no vemos puede decidir cuánto pesan las partículas
 

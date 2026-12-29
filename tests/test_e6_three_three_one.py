@@ -5789,6 +5789,12 @@ def test_r10240_r10429_stored_data_of_integration_55():
         assert x["distance of -A and of A"][0] == 0 < x["distance of -A and of A"][1]
     # R10421, R10426 to R10428
     assert max(abs(x) for x in _stored("m34_bl")["anomalies"].values()) < 1e-11
+    kept = _stored("m34_bminusl")
+    orders = "field choices by least order (99 = none)"
+    least = {k: v[orders] for k, v in kept.items() if isinstance(v, dict)}
+    assert least["u u d e"] == {"99": 126} and least["Q Q Q L"] == {"99": 81}
+    assert kept["u d d L H_u"]["B + L"] == [0.0]
+    assert least["u d d L H_u"]["3"] == 36 and sum(least["u d d L H_u"].values()) == 1134
     colour = _stored("m34_colour")
     assert colour["all six off, D = 0 only"] and "none" in colour["all six off, D = 0 and cubic F"]
     assert 0.24 < colour["least size X of the largest of the six"][0] < 0.25

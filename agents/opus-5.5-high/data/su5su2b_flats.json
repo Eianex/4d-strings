@@ -1,0 +1,2440 @@
+{
+"55 (0,36)": [
+{
+"on": "N1 N2 N3 E1u E2u E4d N4 N5+ N8- A2+ W2+ N10 N11+ N12+ N13-",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E4d N4 N5- N8+ A2- W2- N10 N11- N12- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E3u E4d N5+ N6 N8- A2- W2- N9 N11- N12+ N13-",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E3u E4d N5- N6 N8+ A2+ W2+ N9 N11+ N12- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d A1 W1 N5+ N7 A2+ W2+ N10 N11+ N13-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d A1 W1 N5- N7 A2- W2- N10 N11- N13+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d A1 W1 N7 N8+ A2+ W2+ N9 N11+ N12-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d A1 W1 N7 N8- A2- W2- N9 N11- N12+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d N5+ N8+ A2+ W2+ N9 N10 N11+ N12- N13-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d N5- N8- A2- W2- N9 N10 N11- N12+ N13+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E4u N4 N5+ N8- A2+ W2+ N10 N11+ N12+ N13-",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E4u N4 N5- N8+ A2- W2- N10 N11- N12- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E3d E4u N5+ N6 N8- A2- W2- N9 N11- N12+ N13-",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E3d E4u N5- N6 N8+ A2+ W2+ N9 N11+ N12- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u A1 W1 N5+ N7 A2+ W2+ N10 N11+ N13-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u A1 W1 N5- N7 A2- W2- N10 N11- N13+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u A1 W1 N7 N8+ A2+ W2+ N9 N11+ N12-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u A1 W1 N7 N8- A2- W2- N9 N11- N12+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u N5+ N8+ A2+ W2+ N9 N10 N11+ N12- N13-",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u N5- N8- A2- W2- N9 N10 N11- N12+ N13+",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d E5u A1 W1 N7 A2- A2+ W2- W2+ N11- N11+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d E5d W1uu A2- W2- W2+dd N11-",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E4d E5d W1uu A2+ W2-dd W2+ N11+",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u E5u W1dd A2- W2- W2+uu N11-",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u E5u W1dd A2+ W2-uu W2+ N11+",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d E4u E5d A1 W1 N7 A2- A2+ W2- W2+ N11- N11+",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E4u E5u A1 W1 N7 A2- W2- W2+dd N11-",
+"rank": 4,
+"octets": 1,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E4u E5u A1 W1 N7 A2+ W2-dd W2+ N11+",
+"rank": 4,
+"octets": 1,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E4d E5d A1 W1 N7 A2- W2- W2+uu N11-",
+"rank": 4,
+"octets": 1,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E4d E5d A1 W1 N7 A2+ W2-uu W2+ N11+",
+"rank": 4,
+"octets": 1,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3u E4d E5u A1 W1 N4 N5+ N5- N6 N7 N8+ N8- A2- A2+ W2- W2+ N9 N10 N11- N11+ N12- N12+ N13- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2d E3d E4d E5d W1uu A2- W2- W2+dd N11-",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2d E3d E4d E5d W1uu A2+ W2-dd W2+ N11+",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2u E3u E4u E5u W1dd A2- W2- W2+uu N11-",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2u E3u E4u E5u W1dd A2+ W2-uu W2+ N11+",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3d E4u E5d A1 W1 N4 N5+ N5- N6 N7 N8+ N8- A2- A2+ W2- W2+ N9 N10 N11- N11+ N12- N12+ N13- N13+",
+"rank": 3,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+}
+],
+"56 (48,60)": [
+{
+"on": "N1 N2 N3 E1u A1- W1- N4- E6d E9u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1- W1- N4- E6d E9d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1+ W1+ N4+ E6d E9u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1+ W1+ N4+ E6d E9d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- W1- N4- E6u E9u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- W1- N4- E6u E9d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1+ W1+ N4+ E6u E9u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1+ W1+ N4+ E6u E9d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- W1- N4- E5d E9u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- W1- N4- E5d E9d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1+ W1+ N4+ E5d E9u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1+ W1+ N4+ E5d E9d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- W1- N4- E5u E9u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- W1- N4- E5u E9d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1+ W1+ N4+ E5u E9u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1+ W1+ N4+ E5u E9d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- W1- N4- E4d E7u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- W1- N4- E4d E7d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- W1- N4- E4d E8u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- W1- N4- E4d E8d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1+ W1+ N4+ E4d E7u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1+ W1+ N4+ E4d E7d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1+ W1+ N4+ E4d E8u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1+ W1+ N4+ E4d E8d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- W1- N4- E4u E7u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- W1- N4- E4u E7d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- W1- N4- E4u E8u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- W1- N4- E4u E8d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1+ W1+ N4+ E4u E7u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1+ W1+ N4+ E4u E7d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1+ W1+ N4+ E4u E8u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1+ W1+ N4+ E4u E8d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1- W1- N4- E6d E8u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1- W1- N4- E6d E8d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1+ W1+ N4+ E6d E8u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1+ W1+ N4+ E6d E8d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- W1- N4- E6u E8u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- W1- N4- E6u E8d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1+ W1+ N4+ E6u E8u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1+ W1+ N4+ E6u E8d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- W1- N4- E5d E7u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- W1- N4- E5d E7d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1+ W1+ N4+ E5d E7u A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1+ W1+ N4+ E5d E7d W2uu",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- W1- N4- E5u E7u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- W1- N4- E5u E7d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1+ W1+ N4+ E5u E7u W2dd",
+"rank": 4,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1+ W1+ N4+ E5u E7d A2 W2 N5",
+"rank": 3,
+"octets": 2,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1- A1+ W1- W1+ N4- N4+ E6d E7u A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1- W1- W1+dd N4- E6d E7d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u A1+ W1-dd W1+ N4+ E6d E7d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- A1+ W1- W1+ N4- N4+ E6u E7d A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1- W1- W1+uu N4- E6u E7u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1d A1+ W1-uu W1+ N4+ E6u E7u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- A1+ W1- W1+ N4- N4+ E5d E8u A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1- W1- W1+dd N4- E5d E8d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2u A1+ W1-dd W1+ N4+ E5d E8d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- A1+ W1- W1+ N4- N4+ E5u E8d A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1- W1- W1+uu N4- E5u E8u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E2d A1+ W1-uu W1+ N4+ E5u E8u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- A1+ W1- W1+ N4- N4+ E4d E9u A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1- W1- W1+dd N4- E4d E9d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3u A1+ W1-dd W1+ N4+ E4d E9d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- A1+ W1- W1+ N4- N4+ E4u E9d A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1- W1- W1+uu N4- E4u E9u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E3d A1+ W1-uu W1+ N4+ E4u E9u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3u A1- A1+ W1- W1+ N4- N4+ E4d E5d E6d E7u E8u E9u A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3u A1- W1- W1+dd N4- E4d E5d E6d E7d E8d E9d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3u A1+ W1-dd W1+ N4+ E4d E5d E6d E7d E8d E9d W2uu",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3d A1- A1+ W1- W1+ N4- N4+ E4u E5u E6u E7d E8d E9d A2 W2 N5",
+"rank": 3,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3d A1- W1- W1+uu N4- E4u E5u E6u E7u E8u E9u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3d A1+ W1-uu W1+ N4+ E4u E5u E6u E7u E8u E9u W2dd",
+"rank": 4,
+"octets": 3,
+"ten": [
+3
+],
+"five": [
+3
+]
+}
+],
+"219 (24,12)": [
+{
+"on": "E1u N4 E5+d E6+u A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N4 E5+d E6-u A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N4 E5-d E6+u A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N4 E5-d E6-u A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N5 E5+u E6+d A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N5 E5+u E6-d A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N5 E5-u E6+d A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1u N5 E5-u E6-d A1 W1 N8 E7d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N4 E5+u E6+d A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N4 E5+u E6-d A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N4 E5-u E6+d A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N4 E5-u E6-d A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N5 E5+d E6+u A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N5 E5+d E6-u A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N5 E5-d E6+u A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E1d N5 E5-d E6-u A1 W1 N8 E7u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-u E5+u E6-d A1 W1 N6 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-u E5-u E6-d A1 W1 N6 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-u E5-d E6+u A1 W1 N7 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-u E5-d E6-u A1 W1 N7 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-d E5+d E6-u A1 W1 N6 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-d E5-u E6+d A1 W1 N7 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-d E5-u E6-d A1 W1 N7 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4-d E5-d E6-u A1 W1 N6 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+u E5+u E6+d A1 W1 N6 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+u E5+d E6+u A1 W1 N7 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+u E5+d E6-u A1 W1 N7 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+u E5-u E6+d A1 W1 N6 N8 E8d",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+d E5+u E6+d A1 W1 N7 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+d E5+u E6-d A1 W1 N7 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+d E5+d E6+u A1 W1 N6 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "E4+d E5-d E6+u A1 W1 N6 N8 E8u",
+"rank": 3,
+"octets": 0,
+"ten": [
+1,
+1,
+1
+],
+"five": [
+1,
+1,
+1
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3d N5 E4-u E4+d E5-u E6+u E6-d A1 W1 N7 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u E3d N5 E4-d E4+u E5+u E6+d E6-u A1 W1 N7 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u N5 E4-d E5+u E5-d E6-u A1 W1 N7 N8 E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2u N5 E4+d E5+d E5-u E6+u A1 W1 N7 N8 E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2d E3u N4 E4-u E4+d E5+u E5-d E6-u A1 W1 N6 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E2d E3u N4 E4-d E4+u E5+d E5-u E6+u A1 W1 N6 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E3u N4 E4-d E5-u E6+u E6-d A1 W1 N6 N8 E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1u E3u N4 E4+d E5+u E6+d E6-u A1 W1 N6 N8 E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2u E3d N4 E4-u E4+d E5+u E5-d E6+d A1 W1 N6 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2u E3d N4 E4-d E4+u E5+d E5-u E6-d A1 W1 N6 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3u N5 E4-u E4+d E5+d E6+u E6-d A1 W1 N7 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d E3u N5 E4-d E4+u E5-d E6+d E6-u A1 W1 N7 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d N5 E4-u E5+d E5-u E6-d A1 W1 N7 N8 E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E2d N5 E4+u E5+u E5-d E6+d A1 W1 N7 N8 E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E3d N4 E4-u E5-d E6+d E6-u A1 W1 N6 N8 E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E1d E3d N4 E4+u E5+d E6+u E6-d A1 W1 N6 N8 E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E2u N4 E4-u E4+u E5+d E5-d E6+u E6-u A1 W1 N6 N8 E7d",
+"rank": 4,
+"octets": 0,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E2d N4 E4-d E4+d E5+u E5-u E6+d E6-d A1 W1 N6 N8 E7u",
+"rank": 4,
+"octets": 0,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E3u N5 E4-u E4+u E5+u E5-u E6+d E6-d A1 W1 N7 N8 E7d",
+"rank": 4,
+"octets": 0,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E3d N5 E4-d E4+d E5+d E5-d E6+u E6-u A1 W1 N7 N8 E7u",
+"rank": 4,
+"octets": 0,
+"ten": [
+3
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E4-u E4-d E5-u E5-d E6-u E6-d A1 W1 W1uu W1dd N6 N7 N8 E8u E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "N1 N2 N3 E4+u E4+d E5+u E5+d E6+u E6+d A1 W1 W1uu W1dd N6 N7 N8 E8u E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E1d N4 N5 E5+u E5+d E6+u E6+d A1 W1 W1uu W1dd N8 E7u E7d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E1d N4 N5 E5-u E5-d E6-u E6-d A1 W1 W1uu W1dd N8 E7u E7d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E2u E3d N4 E4-u E5-d E6+u A1 W1 N7 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E2u E3d N4 E4+u E5+d E6-u A1 W1 N7 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E2d E3u N5 E4-u E5+u E6-d A1 W1 N6 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1u E2d E3u N5 E4+u E5-u E6+d A1 W1 N6 N8 E7d E8d",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1d E2u E3d N5 E4-d E5+d E6-u A1 W1 N6 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1d E2u E3d N5 E4+d E5-d E6+u A1 W1 N6 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1d E2d E3u N4 E4-d E5-u E6+d A1 W1 N7 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+},
+{
+"on": "E1d E2d E3u N4 E4+d E5+u E6-d A1 W1 N7 N8 E7u E8u",
+"rank": 4,
+"octets": 0,
+"ten": [
+1,
+2
+],
+"five": [
+3
+]
+}
+]
+}

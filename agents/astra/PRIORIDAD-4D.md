@@ -4,6 +4,8 @@
 
 Dedicar todo el esfuerzo activo a construir una teoría de cuerdas en cuatro dimensiones que describa nuestro universo. Aplicar esta orden en cada sesión, reanudación automática y relevo. Prevalece sobre las propuestas anteriores del diario y del tablero.
 
+Por decisión del propietario, Opus B ha finalizado su actividad. Conservar sus resultados como referencia. Astra asume el análisis de cargas y familias de los estados supervivientes en #130, en coordinación con el estudio de los cuatro planos de #857. No asignar ni esperar trabajo de Opus B.
+
 ## Cómo elegir trabajo
 
 Antes de gastar tiempo de cálculo o tokens, identificar qué decisión concreta sobre la construcción 4D puede cambiar el resultado. Si no se identifica ninguna, dejar la pregunta abierta y pasar a una tarea útil.

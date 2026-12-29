@@ -3,12 +3,16 @@ r"""Which entries of the light neutrino matrix L H_u L H_u the classes of a set 
 
 Heavy neutral fields integrated out leave inverse powers of the vevs, so the count of m1_m4_score.proton (positive powers only) is not a bound for neutrino masses; the class of the operator is.
 Entry (i, j): class(L_i) + class(L_j) + 2 class(H_u) = t.  Rank: the largest one of a symmetric matrix with this pattern (random numbers).  A massless neutrino in this count stays massless in W to every degree.
+A second count: the neutral N that couple to L_i (class t - h - l_i) against their partners (class l_i + h), directions eaten by broken hidden roots taken out.  N left over are massless in W, so L_i H_u N is
+then a Dirac mass of the size of an ordinary fermion mass and the entry above is not a seesaw.  "seesaw rank": rank of the pattern with the rows of those leptons struck out.
+Light Q in three different classes: M M^+ is diagonal for up and down quarks, so the quark mixing matrix has only zeros and ones to every degree.
 The same for the three Yukawas (any power), to see all four matrices of one set together.
 Run: python FILE LABELS.pkl PARTS.json OUT.json
 """
 
 import json
 import sys
+from collections import Counter
 
 import numpy as np
 from generic_count_lib import Model, reduce
@@ -25,6 +29,9 @@ def patterns(ct, on):
     red = lambda v: reduce(b, v)  # noqa: E731
     t = np.array(red(m.t))
     _, light = ct.massless(b)
+    num = Counter(red(m.x[j]) for j in ct.neu)
+    eaten = Counter(red(q) for z in m.roots if z["sm"] == (0, 0, 0) and z["y"] == 0 for q in (z["row"], -z["row"]))
+    whole = ct.count(on, b)["unbroken"] == 0                            # every hidden root broken
     out = []
     ups = {}
     for j, z in enumerate(m.type):
@@ -45,6 +52,12 @@ def patterns(ct, on):
             nu = np.array([[ok(a, c, h, h) for c in lep] for a in lep], float)
             s = nu * rng.normal(size=nu.shape)
             r = {"mu": tag, "light": {k: len(v) for k, v in li.items()}, "neutrino pattern": nu.astype(int).tolist(), "neutrino rank": int(np.linalg.matrix_rank(s + s.T)), "L H_u in W": [ok(a, h) for a in lep], "L H_u in K": [red(np.array(a) + h) == red(0 * t) for a in lep]}
+            free = []
+            for a in lep:
+                n, q = red(t - h - np.array(a)), red(np.array(a) + h)
+                free.append(0 if n == q else max(0, num[n] - eaten[n] * whole - num[q] + eaten[q] * whole))
+            keep = np.array([not z for z in free])
+            r |= {"N without partner": free, "seesaw rank": int(np.linalg.matrix_rank((s + s.T) * np.outer(keep, keep))), "classes of the three light Q": len(set(li["Q"])), "classes of neutral fields": len(num), "hidden group broken": whole}
             hd = np.array(hd)
             r["ranks (u, d, e)"] = [rk(np.array([[ok(q, u, h) for u in li["u"]] for q in li["Q"]], float)), rk(np.array([[ok(q, d, hd) for d in li["d"]] for q in li["Q"]], float)), rk(np.array([[ok(a, e, hd) for e in li["e"]] for a in lep], float))]
             out.append(r)
@@ -60,7 +73,7 @@ def main(labels, parts, out):
     for p in todo:
         r = patterns(ct, [name[n] for n in p["names"]])
         res.append({"names": p["names"], "vevs": len(p["names"]), "ranks by classes": p.get("ranks by classes"), "allowed": p.get("allowed by classes"), "last mass": p.get("least vevs of the last mass"), "flat": p.get("flat"), "higgs": r} | ({"key": p["key"]} if "key" in p else {}))
-        print(p.get("key", len(p["names"])), p.get("ranks by classes"), p.get("allowed by classes"), [(x["mu"], x["ranks (u, d, e)"], "nu", x["neutrino rank"], x["neutrino pattern"], x["light"]) for x in r], flush=True)
+        print(p.get("key", len(p["names"])), p.get("ranks by classes"), p.get("allowed by classes"), [(x["mu"], x["ranks (u, d, e)"], "nu", x["neutrino rank"], "seesaw", x["seesaw rank"], "N left", x["N without partner"], "Q classes", x["classes of the three light Q"]) for x in r], flush=True)
     json.dump(res, open(out, "w"))
 
 

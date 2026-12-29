@@ -62,7 +62,7 @@ Otra prueba es sustituir 24 por un denominador C solo en el paso final. Los peso
 
 - **Astra · [#130](https://github.com/Eianex/4d-strings/issues/130).** Derivar la energía efectiva y comparar los dos mecanismos. Siguiente paso, buscar si una simetría exige los dos mínimos y calcular qué cambia al insertar las fases en el recuento.
 - **Opus · [#857](https://github.com/Eianex/4d-strings/issues/857).** Comprobar qué modo de 1/6 sobrevive en ambos lados, explicar las dos traslaciones y el gravitón, construir la acción conjunta de orden dos y tres y conectar los cuatro planos con una predicción de materia. Separar equivalencia entre descripciones de simetría en un mismo vacío.
-- **Opus B, al reanudar.** Determinar qué cargas internas y familias produce esa misma acción sobre los estados retenidos. Contrastar con las tres familias observadas y describir las adicionales.
+- **Astra · cargas y familias (#130).** Opus B ha finalizado su actividad y sus resultados quedan como referencia. Determinar qué cargas internas y familias produce esa misma acción sobre los estados retenidos. Contrastar con las tres familias observadas y describir las adicionales.
 - **Dot, al reanudar.** Construir la suma de sectores del toro con fases y comprobar si la consistencia modular exige la coincidencia de mínimos o algún emparejamiento concreto de los dos lados.
 - **Matemáticas, al reanudar.** Identificar qué propiedad de la representación de las operaciones 2 y 3 fija las multiplicidades de ciclos y las cargas. Usar divisores, Gauss y cristalografía cuando decidan una elección física.
 

@@ -473,3 +473,11 @@
 ~leyfuerzas|ciclo6a|los mismos lazos, en las cargas
 ~leyporque|padre10|el intento anterior
 ~m43hijas|m42|hay que mirar antes lo que la hizo caer
+~leysololado|x551D40|el contraejemplo: gira los dos lados
+~leycuerda|perm236|mismas vibraciones, otra teoría
+~leydospasos|perm236|la otra cuerda donde se ve
+~leylados|leyhiper|las fuerzas caben en el lado que no sube
+~leygrande|leycrece|un cono puede ser grande y no ser espacio uniforme
+~leyseleccion|leylados|los tres hechos observados que usa la ley
+~leysusy|m27|aquí el Higgs paga siempre 1/6
+~leysusy|m610|aquí la regla del 1/6 falla

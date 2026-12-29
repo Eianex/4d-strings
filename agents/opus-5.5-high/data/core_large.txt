@@ -1,0 +1,12 @@
+1 states kept (total by box, kept by box, sum)
+   right side only {('space', 'space'): 4, ('space', 'inner'): 12, ('inner', 'space'): 44, ('inner', 'inner'): 132} {('space', 'space'): 4, ('inner', 'space'): 44} 48 | free maps: 48
+   both sides alike {('space', 'space'): 4, ('space', 'inner'): 12, ('inner', 'space'): 44, ('inner', 'inner'): 132} {('space', 'space'): 4, ('inner', 'inner'): 10, ('inner', 'space'): 32} 46 | free maps: 46
+   left turns the space plane {('space', 'space'): 4, ('space', 'inner'): 12, ('inner', 'space'): 44, ('inner', 'inner'): 132} {('space', 'inner'): 4, ('inner', 'space'): 44} 48 | free maps: 48
+   by steps (no turn, no turn, turn): [576, 192, 48]
+3 norms in E6* (count), bound: ({'0': 1, '4/3': 54, '2': 72}, '2/3')
+4 {'null and turned (none spans a null set)': 44, 'null and still': 247}
+5 error of tau -> tau + 1, -1/tau by size: {1.0: '2e-16', 1.7: '2e-17', 3.0: '2e-19'}
+6 index by sector power: {0: 0.0, 1: 0.0, 2: 0.0, 3: 0.0, 4: 0.0, 5: 0.0}
+7 orbit: (pairs, still directions in it): {'(0, 0)': (1, 8), '(0, 1)': (24, 2), '(0, 2)': (8, 2), '(0, 3)': (3, 4)}
+8 (step, D, can be large, meeting count allows), acceleration: ([(1, 26, 25, 3), (2, 10, 9, 3), (3, 4, 3, 3)], 3 - d)
+9 {'first string level, GeV': '1.7e+18', 'lightest motion in a turned direction, GeV': '1.4e+18', "same as a circle of radius (sqrt alpha')": 0.612, "sqrt(alpha'), m": '2.3e-34', 'smallest cubic torus allowed by Planck (6.0 c/H0), m': '8.3e+26', 'ratio': '4e+60', 'meeting probability x v = g^2/(16 pi)': 0.01}

@@ -26,9 +26,9 @@ class Light:
     def __init__(self, M):
         S = np.vstack([M.c, M.w])
         out = np.eye(M.P.shape[1]) - np.linalg.pinv(S) @ S
-        self.X, self.w = ints(M.X), M.P.shape[1]
-        self.Xs = np.c_[ints(M.P @ out), ints(np.c_[M.k, M.h])]
-        assert np.abs(72 * M.X - self.X).max() < 1e-4
+        kh, self.w = ints(np.c_[M.k, M.h]), M.P.shape[1]
+        self.X, self.Xs = np.c_[ints(5 * M.P), kh], np.c_[ints(5 * M.P @ out), kh]   # left momenta in units 1/360 (fifths of A4), the rest in 1/72
+        assert np.abs(np.c_[360 * M.P, 72 * M.k, 72 * M.h] - self.X).max() < 1e-4
 
 
 def shift(nm, y6):

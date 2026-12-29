@@ -24,7 +24,7 @@ REP = {"Q": "(3,2)", "~Q": "(3b,2)", "3b": "(3b,1)", "3": "(3,1)", "2": "(1,2)",
 
 
 def key(v):
-    return tuple(np.round(72 * v).astype(int).tolist())
+    return tuple(np.round(360 * v).astype(int).tolist())             # 360: also exact for the fifths of A4
 
 
 def centre(M):

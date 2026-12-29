@@ -43,8 +43,8 @@ def orders(M, odd, on, v):
     return out
 
 
-def programme(M, E, need, sign=1, floor=.05, xmax=6.):
-    """Fewest (sign 1) or most (-1) fields with D = 0 (Cartan part), no lonely cubic F term, and at least one monomial of every list in need on."""
+def programme(M, E, need, sign=1, floor=.05, xmax=6., deg=3, limit=60):
+    """Fewest (sign 1) or most (-1) fields with D = 0 (Cartan part), no lonely cubic F term, and at least one monomial of every list in need on.  deg > 3: the terms of W up to that degree count (a term may be cancelled by one of higher degree)."""
     n, P, A = len(E), M.P, M.P.sum(0)
     at = {f: i for i, f in enumerate(E)}
     w = np.linalg.svd(np.vstack([P[E], A]), full_matrices=False)
@@ -74,8 +74,8 @@ def programme(M, E, need, sign=1, floor=.05, xmax=6.):
         add({n + i: 1, i: -floor}, 0, np.inf)
     N = [int(i) for i in M.at["N"]]
     F = {}
-    for m in Terms(Light(M), N, 3).coupled((), lo=3).get(3, []):
-        for k in m:
+    for m in [m for ms in Terms(Light(M), N, deg).coupled((), lo=3).values() for m in ms if sum(i not in at for i in m) < 2]:
+        for k in set(m):
             r = list(m)
             r.remove(k)
             if set(r) <= set(E):
@@ -94,7 +94,7 @@ def programme(M, E, need, sign=1, floor=.05, xmax=6.):
     K = coo_matrix(([t[2] for t in r], ([t[0] for t in r], [t[1] for t in r])), shape=(len(rows), nv)).tocsr()
     ub, integ = np.ones(nv), np.ones(nv)
     ub[n:2 * n], integ[n:2 * n] = xmax, 0
-    z = milp(np.r_[np.full(n, float(sign)), np.full(n, 1e-3), np.zeros(nv - 2 * n)], constraints=LinearConstraint(K, lo, hi), integrality=integ, bounds=Bounds(np.zeros(nv), ub), options={"time_limit": 60})
+    z = milp(np.r_[np.full(n, float(sign)), np.full(n, 1e-3), np.zeros(nv - 2 * n)], constraints=LinearConstraint(K, lo, hi), integrality=integ, bounds=Bounds(np.zeros(nv), ub), options={"time_limit": limit})
     return z.status, None if z.x is None else {E[i]: round(float(z.x[n + i]), 2) for i in range(n) if z.x[i] > .5}
 
 

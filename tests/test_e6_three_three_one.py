@@ -6614,3 +6614,159 @@ def test_r10980_r11232_stored_data_of_integration_62():
     assert "left-handed fields 720, without an opposite 0" in text["eight"]
     net = [234, 72, 234, 72]
     assert sum(net) == 612 and all(f"massless chiral states {n}" in text["eight"] for n in net)
+
+
+def test_r11100_r11312_stored_data_of_integration_63():
+    """Integration 63: the ceiling of space, turned sectors with no energy, M51, matter."""
+    from fractions import Fraction as F
+    from itertools import product
+    from math import gcd
+    from pathlib import Path
+
+    import numpy as np
+
+    # R11285, R11290: ceiling 24/psi(N), and hers: count of primitive pairs (R2462), trace (R2463)
+    def primes(n):
+        return [p for p in range(2, n + 1) if n % p == 0 and all(p % q for q in range(2, p))]
+
+    def count(n):  # primitive pairs, and those with nothing turned in space
+        pairs = [(a, b) for a in range(n) for b in range(n) if gcd(gcd(a, b), n) == 1]
+        return len(pairs), sum(a == 0 for a, _ in pairs)
+
+    def moebius(n):
+        ps = primes(n)
+        return 0 if any(n % (p * p) == 0 for p in ps) else (-1) ** len(ps)
+
+    ceiling, trace = {}, {}
+    for n in range(1, 31):
+        j, phi = count(n)
+        psi = F(n)
+        for p in primes(n):
+            psi *= F(p + 1, p)
+        assert j == phi * psi
+        ceiling[n], trace[n] = 24 / psi, F(24 * moebius(n), j)
+    assert [ceiling[n] for n in (1, 2, 6)] == [24, 8, 2]
+    assert [n for n in ceiling if ceiling[n] == 2] == [6, 8, 9, 11]
+    even = [n for n in ceiling if ceiling[n] >= 2 and n % 2 == 0 and n > 2]
+    assert even == [4, 6, 8] and [n for n in even if ceiling[n] == 2 and trace[n]] == [6]
+    assert [trace[n] for n in (1, 2, 6, 8, 9, 11)] == [24, -8, 1, 0, 0, F(-1, 5)]
+    # R11286: a sign and a turn of prime order
+    assert [p for p in (3, 7) if (1 + 2) * (1 + p) <= 12] == [3]
+
+    # R11280, R11281: orders of the eta products at the four ends
+    # end 6: nothing turned in space, 3: only the sign, 2: only the third, 1: both
+    f0, g = {1: -1, 2: 2, 3: 3, 6: -6}, {1: 2, 2: -1, 3: -6, 6: 3}
+
+    def orders(eta):
+        width = {c: F(6, gcd(c * c, 6)) for c in (6, 3, 2, 1)}
+        return {c: width[c] * sum(F(gcd(c, d) ** 2, 24 * d) * r for d, r in eta.items())
+                for c in width}
+
+    assert orders(f0) == {6: -1, 3: 0, 2: 0, 1: 0} and orders(g) == {6: 0, 3: -1, 2: 0, 1: 0}
+    assert sum(f0.values()) == sum(g.values()) == -2  # weight -1
+    hers = {6 // d: F(-24 * 6 * moebius(d), d * count(6)[0]) for d in (1, 2, 3, 6)}
+    assert hers == f0
+
+    # R11282: the exchange and the zero of the integral, with a program of the test
+    def eta(tau):
+        q = np.exp(2j * np.pi * tau)
+        return np.exp(2j * np.pi * tau / 24) * np.prod([1 - q**n for n in range(1, 200)], axis=0)
+
+    def value(e, tau):
+        return np.prod([eta(d * tau) ** r for d, r in e.items()], axis=0)
+
+    for tau in (0.37 + 0.41j, 0.21 + 0.33j):
+        w = (2 * tau - 1) / (6 * tau - 2)
+        a = value(f0, w) * (6 * tau - 2) / value(g, tau)
+        b = value(g, w) * (6 * tau - 2) / value(f0, tau)
+        assert abs(a - 4) < 1e-9 and abs(b + 0.5) < 1e-9 and abs(a * b / 2 + 1) < 1e-9
+    cosets, seen = [], []
+    for c, d in product(range(6), repeat=2):  # bottom rows modulo 6 up to units
+        if gcd(gcd(c, d), 6) == 1 and not any((c * y - d * x) % 6 == 0 for x, y in seen):
+            seen.append((c, d))
+            cosets += [next((a, b, c, d + s) for s in (0, -6, 6) if gcd(c, d + s) == 1
+                            for a, b in product(range(-9, 10), repeat=2)
+                            if a * (d + s) - b * c == 1)]
+    assert len(cosets) == 12 == (1 + 2) * (1 + 3)
+
+    def h(tau):
+        total = 0
+        for a, b, c, d in cosets:
+            t = (a * tau + b) / (c * tau + d)
+            total = total + value(f0, t) * np.conj(value(g, t)) / t.imag
+        return total  # invariant under SL(2, Z)
+
+    assert abs(h(np.array([0.2 + 1.1j])) - h(np.array([-1 / (0.2 + 1.1j)])))[0] < 1e-6
+    x, wx = np.polynomial.legendre.leggauss(40)
+    x, wx, top = x / 2, wx / 2, 2.0
+    low = np.sqrt(1 - x * x)
+    integral = 0
+    for lo, hi in ((low, 1.0 + 0 * low), (1.0 + 0 * low, top + 0 * low)):
+        y = lo[:, None] + (hi - lo)[:, None] * (x + 0.5)[None, :]
+        weight = wx[:, None] * (hi - lo)[:, None] * wx[None, :]
+        integral += np.sum(weight * h(x[:, None] + 1j * y) / y**2)
+    line = (np.arange(48) + 0.5) / 48
+
+    def mean(y):  # 240 and corrections exp(-4 pi y / 6), the last one put by hand from y = 4.5 on
+        if y > 4.5:
+            return 240 + (mean(4.5) - 240) * np.exp(-4 * np.pi * (y - 4.5) / 6)
+        return np.mean(h(line + 1j * y)).real * y
+
+    assert abs(mean(4.5) - 240) < 1
+    for lo, hi in ((top, 4.5), (4.5, 12.0)):
+        for w, y in zip(wx, lo + (hi - lo) * (x + 0.5), strict=True):
+            integral += w * (hi - lo) * mean(y) / y**3
+    assert abs(integral + 240 / (2 * 12**2)) < 1e-4
+
+    # Astra's closure (R2460), redone: the currents of phase 1/6 give the whole E8
+    roots = {tuple(s * 2 * (i == a) + t * 2 * (i == b) for i in range(8))
+             for a in range(8) for b in range(a) for s in (1, -1) for t in (1, -1)}
+    roots |= {v for v in product((1, -1), repeat=8) if v.count(-1) % 2 == 0}
+    y6 = (-2, -2, -2, 3, 3, 0, 0, 0)
+    phase = {r: sum(a * b for a, b in zip(r, y6, strict=True)) // 2 % 6 for r in roots}
+    layers = {k: {r for r in roots if phase[r] == k} for k in range(6)}
+    assert [len(layers[k]) for k in (1, 2, 3, 4, 5, 0)] == [36, 45, 40, 45, 36, 38]
+    reached = layers[1]
+    for k in (2, 3, 4, 5, 0):
+        sums = {tuple(a + b for a, b in zip(r, s, strict=True)) for r in reached for s in layers[1]}
+        reached = sums & roots
+        assert reached == layers[k]
+    # R11300: phases of the 496 and matter without turn
+    force = {k: 2 * (len(layers[k]) + 8 * (k == 0)) for k in range(6)}
+    assert force == {0: 92, 1: 72, 2: 90, 3: 80, 4: 90, 5: 72}
+    assert 2 * force[1] + force[2] == 234 and 4 + 2 * 78 + 2 * force[0] + 2 * 234 == 812
+
+    # R11241, R11244: labels of order 3; four isotropic lines, and no zero sum across lines
+    labels = [v for v in product(range(3), repeat=3) if any(v) and sum(t * t for t in v) % 3 == 0]
+    lines = {frozenset((v, tuple(-t % 3 for t in v))) for v in labels}
+    assert len(labels) == 8 and len(lines) == 4
+    line = {v: ln for ln in lines for v in ln}
+    for u, v in product(labels, repeat=2):
+        last = tuple(-(a + b) % 3 for a, b in zip(u, v, strict=True))
+        if last in line:
+            assert line[u] == line[v] == line[last]
+    # R11306: four parents and their overlaps
+    assert 234 + 242 + 242 + 234 - 90 - 80 - 90 == 692 and 4 * 720 == 2880
+
+    # stored outputs
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = {n: (base / f"core_{n}.txt").read_text()
+            for n in ("zero", "m50", "source", "441", "441_writings", "m51_recount", "m51_point")}
+    rows = [ln for ln in text["zero"].splitlines() if ln.startswith("floors")]
+    number = [(int(ln.split(" classes")[0].split()[-1]), float(ln.split("= ")[-1])) for ln in rows]
+    assert sum(n for n, _ in number) == 705 and [n for n, v in number if abs(v) < 1e-7] == [186]
+    assert "V(M50) 0.11578" in text["m50"] and "vectors 1916019 ; classes 1829" in text["m50"]
+    assert "[(3, 112), (6, 5)]" in text["m50"]
+    assert "252 ; with twisted sectors >= 0: 25" in text["m50"]
+    assert text["source"].count("whole lattice of states onto that of (1,1,2)/6: True") == 12
+    assert "{'000': 720, '033': 720, '345': 720, '444': 720}" in text["source"]
+    assert "'strings': 88, 'fields': 41190, 'terms': 91760" in text["441_writings"]
+    best = _stored("core_m50")
+    assert {"one line", "two lines"} <= set(best) and len(best["two lines"]) == 112
+    point = _stored("core_m51_point")  # R11145 to R11148
+    assert len(point["P"]["off"]) == 18 and point["P"]["violation"] < 1e-30
+    light = {k: v["mirrors"] - v["with three or more values, at most"]["8"]
+             for k, v in point["pairs"].items() if k in ("Q", "u", "d", "e")}
+    assert light == {"Q": 1, "u": 1, "d": 4, "e": 1}
+    assert point["proton"]["u d d"][0] == point["proton"]["Q L d"][0] == 0
+    assert set(point["proton"]["invariant factors"]) == {1}

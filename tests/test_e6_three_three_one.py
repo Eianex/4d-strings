@@ -5940,6 +5940,7 @@ def test_r10460_r10641_stored_data_of_integration_57():
 def test_r10560_r10750_stored_data_of_integration_58():
     """Integration 58: the 1/6 state and the rule of the steps in fractions; root part of D = 0."""
     from fractions import Fraction as F
+    from itertools import combinations_with_replacement, product
 
     # R10740: energy of one real field whose modes start at a fraction x of a turn
     def boson(x):
@@ -5968,6 +5969,25 @@ def test_r10560_r10750_stored_data_of_integration_58():
     assert [(n, m) for n in range(1, 9) for m in range(9) if 3 * n + 2 * m == 8] == [(2, 1)]
     # R10749: x + s = -1/3 and -x/3 + s = 0 ask for a negative x
     assert F(-1, 4) + F(-1, 12) == F(-1, 3) and F(1, 12) + F(-1, 12) == 0
+
+    # R10722, R10724: a turn (a, b, c, d) / n that keeps one charge in each spinor
+    def still(t, n):  # still directions of the vector and of the two spinors
+        kinds = [[2 * x for x in t], [], []]
+        for s in product((1, -1), repeat=3):
+            half = t[0] + sum(a * b for a, b in zip(s, t[1:], strict=True))
+            kinds[1 + (s.count(-1) % 2)].append(half)
+        return [2 * sum(x % (2 * n) == 0 for x in k) for k in kinds]
+
+    for n in (6, 8, 12):
+        found = set()
+        for t in combinations_with_replacement(range(n), 4):
+            v, s, c = still(t, n)
+            if s and c:
+                assert v == s == c
+                found.add(v)
+        assert found == {2, 4, 8}
+    assert still((0, 1, 1, 2), 6) == [2, 2, 2] and still((0, 0, 1, 1), 6) == [4, 4, 4]
+    assert still((1, 1, 1, 3), 8)[0] == 0 and sorted(still((1, 1, 1, 3), 8)[1:]) == [0, 2]
 
     # R10642, R10644
     root = _stored("root_d_term")

@@ -1,0 +1,1594 @@
+{
+"D(x) = a + (k_Y - 5/3) x": [
+{
+"m_S": 3000.0,
+"x = 2": {
+"T": 5.366473573599272,
+"A_Y, A_2, A_3": [
+35.569488575544206,
+25.97417862597176,
+28.461388740902205
+],
+"D at k_Y = 5/3": 9.378949211029024
+},
+"x = 5": {
+"T": 5.293557473955741,
+"A_Y, A_2, A_3": [
+36.371565671623046,
+26.047094725615292,
+28.242640441971613
+],
+"D at k_Y = 5/3": 8.503956015306656
+},
+"x = 10": {
+"T": 5.238398573917578,
+"A_Y, A_2, A_3": [
+36.97831357204284,
+26.102253625653454,
+28.07716374185712
+],
+"D at k_Y = 5/3": 7.842049214848693
+}
+},
+{
+"m_S": 1000000000.0,
+"x = 2": {
+"T": 3.3425163532440183,
+"A_Y, A_2, A_3": [
+44.00264366035776,
+34.407333710785316,
+36.557217622323215
+],
+"D at k_Y = 5/3": 14.776168465309695
+},
+"x = 5": {
+"T": 3.2696002536004873,
+"A_Y, A_2, A_3": [
+44.8047207564366,
+34.480249810428845,
+36.33846932339262
+],
+"D at k_Y = 5/3": 13.90117526958732
+},
+"x = 10": {
+"T": 3.2144413535623246,
+"A_Y, A_2, A_3": [
+45.41146865685639,
+34.53540871046701,
+36.172992623278134
+],
+"D at k_Y = 5/3": 13.239268469129371
+}
+},
+{
+"m_S": 10000000000.0,
+"x = 2": {
+"T": 2.976048553804305,
+"A_Y, A_2, A_3": [
+45.52959282468991,
+35.93428287511746,
+38.02308882008208
+],
+"D at k_Y = 5/3": 15.75341593048227
+},
+"x = 5": {
+"T": 2.9031324541607737,
+"A_Y, A_2, A_3": [
+46.331669920768746,
+36.00719897476099,
+37.80434052115148
+],
+"D at k_Y = 5/3": 14.878422734759894
+},
+"x = 10": {
+"T": 2.8479735541226106,
+"A_Y, A_2, A_3": [
+46.938417821188544,
+36.062357874799154,
+37.63886382103699
+],
+"D at k_Y = 5/3": 14.216515934301938
+}
+},
+{
+"m_S": 100000000000.0,
+"x = 2": {
+"T": 2.609580754364591,
+"A_Y, A_2, A_3": [
+47.05654198902205,
+37.46123203944959,
+39.488960017840924
+],
+"D at k_Y = 5/3": 16.730663395654823
+},
+"x = 5": {
+"T": 2.5366646547210596,
+"A_Y, A_2, A_3": [
+47.8586190851009,
+37.534148139093126,
+39.27021171891033
+],
+"D at k_Y = 5/3": 15.855670199932447
+},
+"x = 10": {
+"T": 2.4815057546828965,
+"A_Y, A_2, A_3": [
+48.465366985520696,
+37.589307039131285,
+39.10473501879584
+],
+"D at k_Y = 5/3": 15.193763399474484
+}
+},
+{
+"m_S": 500000000000.0,
+"x = 2": {
+"T": 2.353430755001203,
+"A_Y, A_2, A_3": [
+48.12383365303616,
+38.52852370346371,
+40.51356001529449
+],
+"D at k_Y = 5/3": 17.413730060623877
+},
+"x = 5": {
+"T": 2.280514655357672,
+"A_Y, A_2, A_3": [
+48.925910749115,
+38.60143980310725,
+40.294811716363895
+],
+"D at k_Y = 5/3": 16.538736864901516
+},
+"x = 10": {
+"T": 2.2253557553195087,
+"A_Y, A_2, A_3": [
+49.532658649534795,
+38.656598703145406,
+40.1293350162494
+],
+"D at k_Y = 5/3": 15.876830064443539
+}
+}
+],
+"least pairs": [
+{
+"k_Y": 1.6666666666666667,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 25.25,
+"1 Q pairs": {
+"x >= 1": {
+"largest x": 25.25,
+"least n_u + n_d": 1.4
+},
+"x >= 4": {
+"largest x": 25.25,
+"least n_u + n_d": 1.4
+},
+"x >= 6": {
+"largest x": 25.25,
+"least n_u + n_d": 1.4
+},
+"x >= 8": {
+"largest x": 25.25,
+"least n_u + n_d": 1.4
+},
+"x >= 10": {
+"largest x": 25.25,
+"least n_u + n_d": 1.4
+}
+},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 25.25,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 1.6666666666666667,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 26.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 26.0,
+"least n_u + n_d": 0.1
+},
+"x >= 4": {
+"largest x": 26.0,
+"least n_u + n_d": 0.1
+},
+"x >= 6": {
+"largest x": 26.0,
+"least n_u + n_d": 0.1
+},
+"x >= 8": {
+"largest x": 26.0,
+"least n_u + n_d": 0.1
+},
+"x >= 10": {
+"largest x": 26.0,
+"least n_u + n_d": 0.1
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 26.0,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 26.0,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 26.0,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 26.0,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 26.0,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 1.6666666666666667,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 26.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 26.75,
+"least n_u + n_d": 1.0
+},
+"x >= 4": {
+"largest x": 26.75,
+"least n_u + n_d": 1.0
+},
+"x >= 6": {
+"largest x": 26.75,
+"least n_u + n_d": 1.0
+},
+"x >= 8": {
+"largest x": 26.75,
+"least n_u + n_d": 1.0
+},
+"x >= 10": {
+"largest x": 26.75,
+"least n_u + n_d": 1.0
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 26.75,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 26.75,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 26.75,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 26.75,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 26.75,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 1.6666666666666667,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 27.5,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 27.5,
+"least n_u + n_d": 1.8
+},
+"x >= 4": {
+"largest x": 27.5,
+"least n_u + n_d": 1.8
+},
+"x >= 6": {
+"largest x": 27.5,
+"least n_u + n_d": 1.8
+},
+"x >= 8": {
+"largest x": 27.5,
+"least n_u + n_d": 1.8
+},
+"x >= 10": {
+"largest x": 27.5,
+"least n_u + n_d": 1.8
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 27.5,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 27.5,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 27.5,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 27.5,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 27.5,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 2,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 20.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 20.0,
+"least n_u + n_d": 1.1
+},
+"x >= 4": {
+"largest x": 20.0,
+"least n_u + n_d": 1.1
+},
+"x >= 6": {
+"largest x": 20.0,
+"least n_u + n_d": 1.1
+},
+"x >= 8": {
+"largest x": 20.0,
+"least n_u + n_d": 1.1
+},
+"x >= 10": {
+"largest x": 20.0,
+"least n_u + n_d": 1.1
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 20.0,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 20.0,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 20.0,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 20.0,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 20.0,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 2,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 20.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 20.75,
+"least n_u + n_d": 2.0
+},
+"x >= 4": {
+"largest x": 20.75,
+"least n_u + n_d": 2.0
+},
+"x >= 6": {
+"largest x": 20.75,
+"least n_u + n_d": 2.0
+},
+"x >= 8": {
+"largest x": 20.75,
+"least n_u + n_d": 2.0
+},
+"x >= 10": {
+"largest x": 20.75,
+"least n_u + n_d": 2.0
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 20.75,
+"least n_u + n_d": 0.0
+},
+"x >= 4": {
+"largest x": 20.75,
+"least n_u + n_d": 0.0
+},
+"x >= 6": {
+"largest x": 20.75,
+"least n_u + n_d": 0.0
+},
+"x >= 8": {
+"largest x": 20.75,
+"least n_u + n_d": 0.0
+},
+"x >= 10": {
+"largest x": 20.75,
+"least n_u + n_d": 0.0
+}
+}
+},
+{
+"k_Y": 2,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 21.25,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 14.25,
+"least n_u + n_d": 6.1
+},
+"x >= 4": {
+"largest x": 14.25,
+"least n_u + n_d": 6.1
+},
+"x >= 6": {
+"largest x": 14.25,
+"least n_u + n_d": 6.1
+},
+"x >= 8": {
+"largest x": 14.25,
+"least n_u + n_d": 6.1
+},
+"x >= 10": {
+"largest x": 14.25,
+"least n_u + n_d": 6.1
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 21.25,
+"least n_u + n_d": 1.3
+},
+"x >= 4": {
+"largest x": 21.25,
+"least n_u + n_d": 1.3
+},
+"x >= 6": {
+"largest x": 21.25,
+"least n_u + n_d": 1.3
+},
+"x >= 8": {
+"largest x": 21.25,
+"least n_u + n_d": 1.3
+},
+"x >= 10": {
+"largest x": 21.25,
+"least n_u + n_d": 1.3
+}
+}
+},
+{
+"k_Y": 2,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 21.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 5.0,
+"least n_u + n_d": 11.5
+},
+"x >= 4": {
+"largest x": 5.0,
+"least n_u + n_d": 11.5
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 21.75,
+"least n_u + n_d": 2.4
+},
+"x >= 4": {
+"largest x": 21.75,
+"least n_u + n_d": 2.4
+},
+"x >= 6": {
+"largest x": 21.75,
+"least n_u + n_d": 2.4
+},
+"x >= 8": {
+"largest x": 21.75,
+"least n_u + n_d": 2.4
+},
+"x >= 10": {
+"largest x": 21.75,
+"least n_u + n_d": 2.4
+}
+}
+},
+{
+"k_Y": 2.3333333333333335,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 16.5,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 16.5,
+"least n_u + n_d": 2.2
+},
+"x >= 4": {
+"largest x": 16.5,
+"least n_u + n_d": 2.2
+},
+"x >= 6": {
+"largest x": 16.5,
+"least n_u + n_d": 2.2
+},
+"x >= 8": {
+"largest x": 16.5,
+"least n_u + n_d": 2.2
+},
+"x >= 10": {
+"largest x": 16.5,
+"least n_u + n_d": 2.2
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 16.5,
+"least n_u + n_d": 0.2
+},
+"x >= 4": {
+"largest x": 16.5,
+"least n_u + n_d": 0.2
+},
+"x >= 6": {
+"largest x": 16.5,
+"least n_u + n_d": 0.2
+},
+"x >= 8": {
+"largest x": 16.5,
+"least n_u + n_d": 0.2
+},
+"x >= 10": {
+"largest x": 16.5,
+"least n_u + n_d": 0.2
+}
+}
+},
+{
+"k_Y": 2.3333333333333335,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 17.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 12.75,
+"least n_u + n_d": 4.8
+},
+"x >= 4": {
+"largest x": 12.75,
+"least n_u + n_d": 4.8
+},
+"x >= 6": {
+"largest x": 12.75,
+"least n_u + n_d": 4.8
+},
+"x >= 8": {
+"largest x": 12.75,
+"least n_u + n_d": 4.8
+},
+"x >= 10": {
+"largest x": 12.75,
+"least n_u + n_d": 4.8
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 17.0,
+"least n_u + n_d": 1.3
+},
+"x >= 4": {
+"largest x": 17.0,
+"least n_u + n_d": 1.3
+},
+"x >= 6": {
+"largest x": 17.0,
+"least n_u + n_d": 1.3
+},
+"x >= 8": {
+"largest x": 17.0,
+"least n_u + n_d": 1.3
+},
+"x >= 10": {
+"largest x": 17.0,
+"least n_u + n_d": 1.3
+}
+}
+},
+{
+"k_Y": 2.3333333333333335,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 17.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 6.75,
+"least n_u + n_d": 8.9
+},
+"x >= 4": {
+"largest x": 6.75,
+"least n_u + n_d": 8.9
+},
+"x >= 6": {
+"largest x": 6.75,
+"least n_u + n_d": 8.9
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 17.75,
+"least n_u + n_d": 2.7
+},
+"x >= 4": {
+"largest x": 17.75,
+"least n_u + n_d": 2.7
+},
+"x >= 6": {
+"largest x": 17.75,
+"least n_u + n_d": 2.7
+},
+"x >= 8": {
+"largest x": 17.75,
+"least n_u + n_d": 2.7
+},
+"x >= 10": {
+"largest x": 17.75,
+"least n_u + n_d": 2.7
+}
+}
+},
+{
+"k_Y": 2.3333333333333335,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 18.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 2.0,
+"least n_u + n_d": 12.4
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 16.0,
+"least n_u + n_d": 5.0
+},
+"x >= 4": {
+"largest x": 16.0,
+"least n_u + n_d": 5.0
+},
+"x >= 6": {
+"largest x": 16.0,
+"least n_u + n_d": 5.0
+},
+"x >= 8": {
+"largest x": 16.0,
+"least n_u + n_d": 5.0
+},
+"x >= 10": {
+"largest x": 16.0,
+"least n_u + n_d": 5.0
+}
+}
+},
+{
+"k_Y": 2.6666666666666665,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 14.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 12.5,
+"least n_u + n_d": 3.4
+},
+"x >= 4": {
+"largest x": 12.5,
+"least n_u + n_d": 3.4
+},
+"x >= 6": {
+"largest x": 12.5,
+"least n_u + n_d": 3.4
+},
+"x >= 8": {
+"largest x": 12.5,
+"least n_u + n_d": 3.4
+},
+"x >= 10": {
+"largest x": 12.5,
+"least n_u + n_d": 3.4
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 14.0,
+"least n_u + n_d": 0.9
+},
+"x >= 4": {
+"largest x": 14.0,
+"least n_u + n_d": 0.9
+},
+"x >= 6": {
+"largest x": 14.0,
+"least n_u + n_d": 0.9
+},
+"x >= 8": {
+"largest x": 14.0,
+"least n_u + n_d": 0.9
+},
+"x >= 10": {
+"largest x": 14.0,
+"least n_u + n_d": 0.9
+}
+}
+},
+{
+"k_Y": 2.6666666666666665,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 14.5,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 8.5,
+"least n_u + n_d": 6.2
+},
+"x >= 4": {
+"largest x": 8.5,
+"least n_u + n_d": 6.2
+},
+"x >= 6": {
+"largest x": 8.5,
+"least n_u + n_d": 6.2
+},
+"x >= 8": {
+"largest x": 8.5,
+"least n_u + n_d": 6.2
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 14.5,
+"least n_u + n_d": 2.2
+},
+"x >= 4": {
+"largest x": 14.5,
+"least n_u + n_d": 2.2
+},
+"x >= 6": {
+"largest x": 14.5,
+"least n_u + n_d": 2.2
+},
+"x >= 8": {
+"largest x": 14.5,
+"least n_u + n_d": 2.2
+},
+"x >= 10": {
+"largest x": 14.5,
+"least n_u + n_d": 2.2
+}
+}
+},
+{
+"k_Y": 2.6666666666666665,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 15.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 4.25,
+"least n_u + n_d": 9.8
+},
+"x >= 4": {
+"largest x": 4.25,
+"least n_u + n_d": 9.8
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 14.5,
+"least n_u + n_d": 4.0
+},
+"x >= 4": {
+"largest x": 14.5,
+"least n_u + n_d": 4.0
+},
+"x >= 6": {
+"largest x": 14.5,
+"least n_u + n_d": 4.0
+},
+"x >= 8": {
+"largest x": 14.5,
+"least n_u + n_d": 4.0
+},
+"x >= 10": {
+"largest x": 14.5,
+"least n_u + n_d": 4.0
+}
+}
+},
+{
+"k_Y": 2.6666666666666665,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 15.25,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 1.25,
+"least n_u + n_d": 12.5
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 10.75,
+"least n_u + n_d": 7.2
+},
+"x >= 4": {
+"largest x": 10.75,
+"least n_u + n_d": 7.2
+},
+"x >= 6": {
+"largest x": 10.75,
+"least n_u + n_d": 7.2
+},
+"x >= 8": {
+"largest x": 10.75,
+"least n_u + n_d": 7.2
+},
+"x >= 10": {
+"largest x": 10.75,
+"least n_u + n_d": 7.2
+}
+}
+},
+{
+"k_Y": 3,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 12.25,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 9.25,
+"least n_u + n_d": 4.4
+},
+"x >= 4": {
+"largest x": 9.25,
+"least n_u + n_d": 4.4
+},
+"x >= 6": {
+"largest x": 9.25,
+"least n_u + n_d": 4.4
+},
+"x >= 8": {
+"largest x": 9.25,
+"least n_u + n_d": 4.4
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 12.25,
+"least n_u + n_d": 1.5
+},
+"x >= 4": {
+"largest x": 12.25,
+"least n_u + n_d": 1.5
+},
+"x >= 6": {
+"largest x": 12.25,
+"least n_u + n_d": 1.5
+},
+"x >= 8": {
+"largest x": 12.25,
+"least n_u + n_d": 1.5
+},
+"x >= 10": {
+"largest x": 12.25,
+"least n_u + n_d": 1.5
+}
+}
+},
+{
+"k_Y": 3,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 12.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 6.25,
+"least n_u + n_d": 6.9
+},
+"x >= 4": {
+"largest x": 6.25,
+"least n_u + n_d": 6.9
+},
+"x >= 6": {
+"largest x": 6.25,
+"least n_u + n_d": 6.9
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 12.75,
+"least n_u + n_d": 2.8
+},
+"x >= 4": {
+"largest x": 12.75,
+"least n_u + n_d": 2.8
+},
+"x >= 6": {
+"largest x": 12.75,
+"least n_u + n_d": 2.8
+},
+"x >= 8": {
+"largest x": 12.75,
+"least n_u + n_d": 2.8
+},
+"x >= 10": {
+"largest x": 12.75,
+"least n_u + n_d": 2.8
+}
+}
+},
+{
+"k_Y": 3,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 13.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 3.0,
+"least n_u + n_d": 10.1
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 10.75,
+"least n_u + n_d": 5.4
+},
+"x >= 4": {
+"largest x": 10.75,
+"least n_u + n_d": 5.4
+},
+"x >= 6": {
+"largest x": 10.75,
+"least n_u + n_d": 5.4
+},
+"x >= 8": {
+"largest x": 10.75,
+"least n_u + n_d": 5.4
+},
+"x >= 10": {
+"largest x": 10.75,
+"least n_u + n_d": 5.4
+}
+}
+},
+{
+"k_Y": 3,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 13.25,
+"1 Q pairs": {},
+"2 Q pairs": {},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 8.0,
+"least n_u + n_d": 8.3
+},
+"x >= 4": {
+"largest x": 8.0,
+"least n_u + n_d": 8.3
+},
+"x >= 6": {
+"largest x": 8.0,
+"least n_u + n_d": 8.3
+},
+"x >= 8": {
+"largest x": 8.0,
+"least n_u + n_d": 8.3
+}
+}
+},
+{
+"k_Y": 3.3333333333333335,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 10.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 7.25,
+"least n_u + n_d": 5.0
+},
+"x >= 4": {
+"largest x": 7.25,
+"least n_u + n_d": 5.0
+},
+"x >= 6": {
+"largest x": 7.25,
+"least n_u + n_d": 5.0
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 10.75,
+"least n_u + n_d": 1.9
+},
+"x >= 4": {
+"largest x": 10.75,
+"least n_u + n_d": 1.9
+},
+"x >= 6": {
+"largest x": 10.75,
+"least n_u + n_d": 1.9
+},
+"x >= 8": {
+"largest x": 10.75,
+"least n_u + n_d": 1.9
+},
+"x >= 10": {
+"largest x": 10.75,
+"least n_u + n_d": 1.9
+}
+}
+},
+{
+"k_Y": 3.3333333333333335,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 11.25,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 5.0,
+"least n_u + n_d": 7.3
+},
+"x >= 4": {
+"largest x": 5.0,
+"least n_u + n_d": 7.3
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 11.25,
+"least n_u + n_d": 3.3
+},
+"x >= 4": {
+"largest x": 11.25,
+"least n_u + n_d": 3.3
+},
+"x >= 6": {
+"largest x": 11.25,
+"least n_u + n_d": 3.3
+},
+"x >= 8": {
+"largest x": 11.25,
+"least n_u + n_d": 3.3
+},
+"x >= 10": {
+"largest x": 11.25,
+"least n_u + n_d": 3.3
+}
+}
+},
+{
+"k_Y": 3.3333333333333335,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 11.5,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 2.5,
+"least n_u + n_d": 10.3
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 8.75,
+"least n_u + n_d": 6.2
+},
+"x >= 4": {
+"largest x": 8.75,
+"least n_u + n_d": 6.2
+},
+"x >= 6": {
+"largest x": 8.75,
+"least n_u + n_d": 6.2
+},
+"x >= 8": {
+"largest x": 8.75,
+"least n_u + n_d": 6.2
+}
+}
+},
+{
+"k_Y": 3.3333333333333335,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 11.75,
+"1 Q pairs": {},
+"2 Q pairs": {},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 6.25,
+"least n_u + n_d": 9.0
+},
+"x >= 4": {
+"largest x": 6.25,
+"least n_u + n_d": 9.0
+},
+"x >= 6": {
+"largest x": 6.25,
+"least n_u + n_d": 9.0
+}
+}
+},
+{
+"k_Y": 3.6666666666666665,
+"m_S": 1000000000.0,
+"largest x with any content of Q, d, H": 9.75,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 6.0,
+"least n_u + n_d": 5.3
+},
+"x >= 4": {
+"largest x": 6.0,
+"least n_u + n_d": 5.3
+},
+"x >= 6": {
+"largest x": 6.0,
+"least n_u + n_d": 5.3
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 9.75,
+"least n_u + n_d": 2.2
+},
+"x >= 4": {
+"largest x": 9.75,
+"least n_u + n_d": 2.2
+},
+"x >= 6": {
+"largest x": 9.75,
+"least n_u + n_d": 2.2
+},
+"x >= 8": {
+"largest x": 9.75,
+"least n_u + n_d": 2.2
+}
+}
+},
+{
+"k_Y": 3.6666666666666665,
+"m_S": 10000000000.0,
+"largest x with any content of Q, d, H": 10.0,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 4.0,
+"least n_u + n_d": 7.6
+},
+"x >= 4": {
+"largest x": 4.0,
+"least n_u + n_d": 7.6
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 9.75,
+"least n_u + n_d": 3.8
+},
+"x >= 4": {
+"largest x": 9.75,
+"least n_u + n_d": 3.8
+},
+"x >= 6": {
+"largest x": 9.75,
+"least n_u + n_d": 3.8
+},
+"x >= 8": {
+"largest x": 9.75,
+"least n_u + n_d": 3.8
+}
+}
+},
+{
+"k_Y": 3.6666666666666665,
+"m_S": 100000000000.0,
+"largest x with any content of Q, d, H": 10.25,
+"1 Q pairs": {},
+"2 Q pairs": {
+"x >= 1": {
+"largest x": 2.0,
+"least n_u + n_d": 10.4
+}
+},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 7.25,
+"least n_u + n_d": 6.7
+},
+"x >= 4": {
+"largest x": 7.25,
+"least n_u + n_d": 6.7
+},
+"x >= 6": {
+"largest x": 7.25,
+"least n_u + n_d": 6.7
+}
+}
+},
+{
+"k_Y": 3.6666666666666665,
+"m_S": 500000000000.0,
+"largest x with any content of Q, d, H": 10.5,
+"1 Q pairs": {},
+"2 Q pairs": {},
+"3 Q pairs": {
+"x >= 1": {
+"largest x": 5.25,
+"least n_u + n_d": 9.4
+},
+"x >= 4": {
+"largest x": 5.25,
+"least n_u + n_d": 9.4
+}
+}
+}
+],
+"ceiling": [],
+"few light pairs": [],
+"needs": [
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 10.0,
+"help": 12.0,
+"colour": 23.8,
+"weak": 22.3
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 20.0,
+"help": 11.4,
+"colour": 14.6,
+"weak": 13.3
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 25.0,
+"help": 11.2,
+"colour": 10.0,
+"weak": 8.7
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 2,
+"x": 10.0,
+"help": 15.1,
+"colour": 23.8,
+"weak": 22.3
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 2,
+"x": 20.0,
+"help": 17.5,
+"colour": 14.6,
+"weak": 13.3
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 2.3333333333333335,
+"x": 10.0,
+"help": 18.1,
+"colour": 23.8,
+"weak": 22.3
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 3,
+"x": 4.0,
+"help": 17.7,
+"colour": 29.5,
+"weak": 27.7
+},
+{
+"eps": 0.001,
+"m_S": 1000000000.0,
+"k_Y": 3,
+"x": 10.0,
+"help": 24.2,
+"colour": 23.8,
+"weak": 22.3
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 10.0,
+"help": 13.8,
+"colour": 26.5,
+"weak": 25.1
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 20.0,
+"help": 13.2,
+"colour": 17.2,
+"weak": 16.0
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 25.0,
+"help": 13.0,
+"colour": 12.6,
+"weak": 11.5
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 2,
+"x": 10.0,
+"help": 16.9,
+"colour": 26.5,
+"weak": 25.1
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 2,
+"x": 20.0,
+"help": 19.3,
+"colour": 17.2,
+"weak": 16.0
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 2.3333333333333335,
+"x": 10.0,
+"help": 19.9,
+"colour": 26.5,
+"weak": 25.1
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 3,
+"x": 4.0,
+"help": 19.5,
+"colour": 32.1,
+"weak": 30.5
+},
+{
+"eps": 0.001,
+"m_S": 100000000000.0,
+"k_Y": 3,
+"x": 10.0,
+"help": 25.9,
+"colour": 26.5,
+"weak": 25.1
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 10.0,
+"help": 18.1,
+"colour": 35.7,
+"weak": 33.5
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 20.0,
+"help": 17.2,
+"colour": 21.8,
+"weak": 19.9
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 25.0,
+"help": 16.9,
+"colour": 14.9,
+"weak": 13.1
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 2,
+"x": 10.0,
+"help": 22.6,
+"colour": 35.7,
+"weak": 33.5
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 2,
+"x": 20.0,
+"help": 26.3,
+"colour": 21.8,
+"weak": 19.9
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 2.3333333333333335,
+"x": 10.0,
+"help": 27.2,
+"colour": 35.7,
+"weak": 33.5
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 3,
+"x": 4.0,
+"help": 26.5,
+"colour": 44.2,
+"weak": 41.6
+},
+{
+"eps": 0.01,
+"m_S": 1000000000.0,
+"k_Y": 3,
+"x": 10.0,
+"help": 36.3,
+"colour": 35.7,
+"weak": 33.5
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 10.0,
+"help": 20.7,
+"colour": 39.7,
+"weak": 37.6
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 20.0,
+"help": 19.8,
+"colour": 25.8,
+"weak": 24.1
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 1.6666666666666667,
+"x": 25.0,
+"help": 19.5,
+"colour": 18.9,
+"weak": 17.3
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 2,
+"x": 10.0,
+"help": 25.3,
+"colour": 39.7,
+"weak": 37.6
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 2,
+"x": 20.0,
+"help": 28.9,
+"colour": 25.8,
+"weak": 24.1
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 2.3333333333333335,
+"x": 10.0,
+"help": 29.8,
+"colour": 39.7,
+"weak": 37.6
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 3,
+"x": 4.0,
+"help": 29.2,
+"colour": 48.2,
+"weak": 45.7
+},
+{
+"eps": 0.01,
+"m_S": 100000000000.0,
+"k_Y": 3,
+"x": 10.0,
+"help": 38.9,
+"colour": 39.7,
+"weak": 37.6
+}
+]
+}

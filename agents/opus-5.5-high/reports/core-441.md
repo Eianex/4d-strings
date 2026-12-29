@@ -225,3 +225,8 @@ R11253 a R11259 quedan libres.
 **Siguiente paso.** Aplicar la regla de las líneas a M51 y M30: en cada línea, qué Q, u, d, L y Higgs hay. Da de una vez qué masas pueden existir a primer orden y cuáles no, en cualquier escritura.
 
 **Mapa.** M51: candidato, sin cambios; su fallo «suelos distintos de los de la ley» se retira. Fila 342 y sus cuatro hermanas: apartadas, sin up pesado y con k_Y = 17/3. Fila 43 (una sola operación): en reserva, k_Y = 17/3.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- Sección 5 y mapa: M51 no sigue de candidata. `core-m51`, cerrado a la vez, la deja **en reserva** por el Higgs y el protón.
+- «No he comparado las interacciones» (sección 10): `core-source` las compara para las tres escrituras de la cuerda de los 612 (R11302, R11303).

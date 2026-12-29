@@ -1,6 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, decimoquinta entrada): por qué el 2 y el 3 juntos, y por qué el 3 es el primero que distingue la materia de la antimateria
+## Lo último (29 de diciembre, decimosexta entrada): por qué no caben más de 24, 8 y 2 direcciones de espacio
+
+**En una frase.** Al contar de cuántas maneras se puede cerrar una cuerda sobre sí misma aparece un tope para el espacio, que baja de 24 a 8 y a 2, es decir, de 26 dimensiones a 10 y a 4; es un tope demostrado con condiciones, y algunas las ponemos nosotros.
+
+### 1. Cerrar una cuerda sobre sí misma
+
+Una cuerda cerrada es un aro. Si el aro se mueve y vuelve a quedar como estaba, dibuja un tubo con los extremos pegados: un **dónut**. En un dónut hay dos recorridos:
+
+- a lo largo del aro, de un punto al mismo punto;
+- a lo largo del tiempo, desde que sale hasta que vuelve.
+
+Ahora viene la parte importante. Al terminar un recorrido, lo que vibra en la cuerda puede volver **igual** o **cambiado por una operación**. ¿Cuántas maneras hay?
+
+**Paso 1. Ninguna operación.** Todo vuelve igual. Hay **1** manera.
+
+**Paso 2. Una operación que se deshace al repetirla: un signo.** Es la que trae los electrones, porque al dar una vuelta entera un electrón cambia de signo. Hay que decir dónde actúa:
+
+- solo en el tiempo, y el aro queda sin signo: 1 manera;
+- en el aro, y en el tiempo sí o no: 2 maneras.
+
+Total, **1 + 2 = 3**.
+
+**Paso 3. Se añade una operación que se deshace a la tercera: un tercio de vuelta.** Contamos igual, sin distinguir girar un tercio hacia un lado o hacia el otro:
+
+- solo en el tiempo: 1 manera;
+- en el aro, y en el tiempo cero, uno o dos tercios: 3 maneras.
+
+Son 1 + 3 = 4. Cada una se combina con las tres del paso 2: **(1 + 2) × (1 + 3) = 12**.
+
+Puedes seguir tú: con una operación de orden 5 se multiplicaría por 1 + 5.
+
+### 2. Por qué eso limita el espacio
+
+Una vibración corriente tiene en reposo una energía de **−1/24**. Llamémosla deuda. Miramos un solo lado de la cuerda, el que lleva las cargas. La cuerda sin girar tiene 24 vibraciones y debe 24 × 1/24 = **1**.
+
+Hay dos clases de vibraciones:
+
+- **Las del espacio en el que nos movemos.** Ninguna operación las gira. Cada una debe 1/24 **en todas** las maneras de cerrar.
+- **Las internas**, las que giran o llevan cargas. En unas maneras deben y en otras les sobra. Sumadas todas las maneras, lo que sobra nunca gana: su deuda es **cero o más**.
+
+Y ponemos una condición: solo la cuerda sin girar puede tener deuda. Entonces la deuda sumada en todas las maneras no pasa de 1. Vamos a repartirla.
+
+1. **Paso 1, una manera.** Cada dirección del espacio debe 1/24. Caben 1 ÷ (1/24) = **24**.
+2. **Paso 2, tres maneras.** Cada una debe 3 × 1/24 = 1/8. Caben 1 ÷ (1/8) = **8**.
+3. **Paso 3, doce maneras.** Cada una debe 12 × 1/24 = 1/2. Caben 1 ÷ (1/2) = **2**.
+
+¿Y con el siguiente primo? Setenta y dos maneras: cada dirección debería 72 ÷ 24 = 3. No cabe ninguna. La escalera se acaba.
+
+A esas direcciones hay que sumarles 2 para tener las dimensiones: el tiempo y la dirección en la que se avanza, donde no hay vibración propia.
+
+| paso | direcciones, como mucho | dimensiones, como mucho | una cuerda que lo alcanza |
+|---|---|---|---|
+| 1 | 24 | 26 | la bosónica, la primera que se estudió; es inestable |
+| 2 | 8 | 10 | una cuerda de 1986, sin supersimetría |
+| 3 | 2 | **4** | M50, esa misma con un tercio de vuelta en tres planos |
+
+*Demostrado a mano, dos veces: por nosotros y, de otra manera, por Astra.* Lo nuevo es que habla del espacio de verdad. En entradas anteriores estos números dependían de cómo escribiéramos la cuerda.
+
+### 3. Lo que todavía ponemos a mano
+
+1. **La condición de la deuda.** Que nada girado empiece bajo cero no lo exige ninguna ley conocida. Hay cuerdas consistentes que no la cumplen, como M30.
+2. **La supercuerda.** El lado que trae los electrones se elige así desde el principio.
+3. **Que giren todas las direcciones internas**, en ese lado.
+4. **Las operaciones.** El 2 y el 3 los elegimos nosotros. Con operaciones de orden 8 o 9 también salen doce maneras y el mismo 2.
+5. **Tocar el techo.** «Como mucho 2» no es «exactamente 2». Nada empuja a la cuerda hasta ahí.
+
+Astra ha encontrado una pista sobre el punto 4. Si se suma cuánto gira cada estado del primer escalón, sale 24 en el paso 1, −8 en el paso 2 y +1 en el paso 3. Con los órdenes 8 y 9 sale 0. El 2 × 3 es distinto. Falta saber por qué la naturaleza pediría que no fuera cero.
+
+### 4. Una energía que se anula sola
+
+El vacío de una cuerda sin supersimetría tiene energía. En M50 esa energía tiene dos partes: la de la cuerda sin girar y la que añaden los giros. La segunda es **exactamente cero**.
+
+La razón se parece a este truco. Tienes un número x y encuentras una manera de mirar la cuenta, cambiando de sitio sus dos mitades, en la que sale −x. Pero la cuenta es la misma. Así que x = −x, y solo puede ser 0. Aquí el signo menos sale de tener a la vez el 2 y el 3, y de que giren tres planos, un número impar.
+
+Eso le da un sentido físico a la condición de la deuda: en los puntos del espacio interno que el giro deja fijos **no hay peso**. *Demostrado en la aproximación de un lazo, la primera corrección cuántica.*
+
+**Dónde no llega.** En el paso 2 no pasa: el signo sí añade energía. Y la otra parte, la de la cuerda sin girar, sigue ahí y es enormemente mayor que la del universo real. M50 no es nuestro mundo.
+
+### 5. La materia como fuerza rota
+
+Un bloque de fuerzas tiene 240 piezas con carga. La operación las clasifica por cuánto las gira, en sextos de vuelta. Las que giran un sexto son 36. Astra ha visto que con ellas se forman todas, añadiendo un sexto cada vez:
+
+1. un sexto: 36;
+2. dos sextos, uno más uno: 45;
+3. tres sextos: 40;
+4. cuatro sextos: 45;
+5. cinco sextos: 36;
+6. seis sextos, una vuelta entera, que es no girar: 38.
+
+Suma: 36 + 45 + 40 + 45 + 36 + 38 = **240**. El sexto es la semilla.
+
+¿Y qué pasa con cada pieza? La operación deja en la cuerda lo que acaba sin girar.
+
+- Una vibración del espacio que no gira: **gravedad**.
+- Una pieza de fuerza que no gira: sigue siendo **fuerza**, como el color o la débil.
+- Una pieza de fuerza que gira, unida a un plano interno que gira al revés: se compensan, y queda **materia**.
+
+Un quark sería un trozo de una fuerza mayor que el giro ha roto. La idea se conoce desde hace décadas. Lo que hemos visto es hasta dónde llega: en nuestra cuerda de prueba, una sola fuerza de origen da 234 de los 692 campos de materia. Hacen falta cuatro, que son cuatro maneras de abrir la misma cuerda, y entre las cuatro no se queda ninguno fuera. *Contado con código, un solo programa.*
+
+**No explica las tres familias.** Esa cuerda tiene seis, y a primer orden todos sus quarks pesan igual.
+
+### 6. Lo que corregimos
+
+- **«Cada partícula está un peldaño por encima del suelo».** Lo contamos como propiedad de las partículas y no lo es. La misma cuerda cumple la regla entera o no la cumple nada, según de qué cuerda madre se parta.
+- **M50 no es nueva.** Está publicada desde 2014 ([Blaszczyk y otros](https://arxiv.org/abs/1407.6362)). Nos sirve de laboratorio.
+- **M51 pasa a la reserva.** Sus tres familias están confirmadas. Pero el Higgs que puede quedar ligero no da masa a los quarks de tipo up, y nada impide que el protón se deshaga.
+- **El tres y una sola operación.** Dijimos que hacían falta dos operaciones para tener tres familias. Hay cinco cuerdas que lo consiguen con una. Aún fallan en la hipercarga.
+
+**Qué viene.** Dos preguntas. ¿Por qué una cuerda llegaría hasta el techo? ¿Y por qué los puntos fijos no pesarían?
+
+## 29 de diciembre (decimoquinta entrada): por qué el 2 y el 3 juntos, y por qué el 3 es el primero que distingue la materia de la antimateria
 
 **En una frase.** Si pedimos que un solo «escalón» pague la energía del vacío, de 186 repartos posibles solo quedan dos, y uno es el del 2 × 3; y el 3 tiene además un papel propio, porque es la vuelta más corta que no es igual a su contraria.
 

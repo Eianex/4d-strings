@@ -186,3 +186,9 @@ En la fila 271, con los valores 229 y 52 a cero: listar los términos de cuatro 
 - Fila 271 (g con h, red de niveles 2, 2, 10/3): **candidato**. Grupo exacto y up a primer orden; sobran parejas y falta el vacío −1/6.
 - M48 «dos y una»: **apartado** como universo por k_Y = 17/3; queda como ejemplo de 2 + 1.
 - M49 «dos copias»: **apartado**. La lectura publicada no cumple D = 0.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- M51 pasa a **en reserva** (`core-m51`): el último Higgs ligero no toca al up y el protón no está protegido (R11147, R11148).
+- El punto con F = 0 vale solo a orden cúbico; con términos de cuatro campos hacen falta otros (R11143).
+- Se retira el fallo «vacíos distintos de los de la ley»: una de sus madres los tiene (R11243).

@@ -4,6 +4,77 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (decimosexta entrada) · Hay un techo para el espacio: como mucho 24, 8 y 2 direcciones en los tres pasos, y cada techo lo toca una cuerda de verdad. No es todavía una ley: el techo depende de condiciones que ponemos nosotros
+
+**La idea.** Hasta ahora los números 24, 8 y 2 salían de cuentas hechas dentro de una manera de escribir la cuerda. Ahora hay un enunciado sobre las direcciones reales del espacio, las que se pueden recorrer, y tiene dos demostraciones independientes. Dice cuántas caben **como mucho**. Los denominadores son los de siempre: 1, luego 1 + 2, luego (1 + 2) × (1 + 3).
+
+Un autor por informe, sin revisión externa salvo el techo, que Astra ha demostrado por otro camino. Aquí todo es a primer orden (nivel árbol) o a un lazo, y se dice cuál.
+
+**1. El techo (R11285, R11286, R11290; Astra, R2462 y R2463, suyos).** D son las dimensiones del espacio y el tiempo juntas, y D − 2 las direcciones en las que una cuerda puede vibrar. Una cuerda cerrada que vuelve a su punto de partida dibuja un dónut. Una operación da varias *maneras de cerrarlo*, según se aplique o no al recorrer cada uno de sus dos sentidos.
+
+| paso | operación | maneras de cerrar | D − 2, como mucho | D, como mucho | cuerda que toca el techo |
+|---|---|---|---|---|---|
+| 1 | ninguna | 1 | 24 ÷ 1 = 24 | 26 | la bosónica, que es inestable |
+| 2 | un signo, orden 2 | 1 + 2 = 3 | 24 ÷ (1 + 2) = 8 | 10 | SO(16) × SO(16), conocida desde 1986 |
+| 3 | signo y tercio, orden 2 × 3 | (1 + 2) × (1 + 3) = 12 | 24 ÷ [(1 + 2) × (1 + 3)] = 2 | 4 | M50 |
+
+*Por qué, en una frase:* una dirección del espacio no gira nunca y debe 1/24 de energía en cada manera de cerrar; lo que gira o lleva cargas debe, de promedio, cero o más; y, si nada girado empieza bajo cero, la deuda total no puede pasar de 1. *Demostrado a mano por nosotros y, sin promediar, por Astra; las cuentas se han rehecho aparte al integrar.*
+
+**Lo impuesto**, todo a la vez:
+
+- en los pasos 2 y 3, la supercuerda en el lado derecho, y que la operación mueva allí todas las direcciones internas;
+- que ninguna de las clases giradas empiece por debajo de cero **en el lado izquierdo**. Es más que pedir que no haya taquión, y se refiere a la pareja cuerda y operación;
+- que las piezas del dónut se transformen unas en otras cambiando solo una fase. No es automático.
+
+**Lo primero que falla:** es un techo, no una igualdad. Nada obliga a una cuerda a llegar a él. Y no elige solo el 2 × 3: los órdenes 8, 9 y 11 dan el mismo 2, y el 4 da 4. Astra ha encontrado qué los separa cuando el techo se toca: la suma de fases de la operación sobre el primer nivel del lado izquierdo.
+
+1. Paso 1: 24.
+2. Paso 2: −8.
+3. Paso 3: +1.
+
+Los órdenes 8 y 9 dan 0, y el 11 daría −1/5, que es imposible. Pedir orden par mayor que 2 y al menos un plano de espacio deja 4, 6 y 8; pedir además techo tocado y suma distinta de cero deja solo el 6, y con él D = 4, sin haberlo supuesto. Las dos últimas peticiones no tienen aún una razón física.
+
+**2. Los trozos girados no pesan (R11280 a R11289).** M50 no tiene supersimetría, así que su vacío tiene energía a un lazo. Esa energía es la de la cuerda sin girar entre 3, y **los sectores girados añaden exactamente cero**. La razón es un cambio de variable que intercambia las dos partes de la cuenta y la deja igual a menos ella misma. Hacen falta los dos primos y un número impar de planos girados. *Demostrado a mano a un lazo; el cero se ha repetido con otro programa al integrar.* De las 705 variantes con una línea de orden 3, da cero en las 186 en las que nada girado baja de cero y en ninguna de las otras 519 (*lista completa, numérica*).
+
+Leído en la cuerda final: los puntos fijos del toro no pesan. **Los límites son serios.** No sabemos por qué debería ser así. En el paso 2 no vale: allí el signo pone toda la energía. A M50 le queda +0,116 en unidades de la cuerda, enorme frente a la observada, y la intensidad de la cuerda se escapa. Con supersimetría la condición no distingue nada. `core-tension` lo está comprobando, sin conclusiones.
+
+**3. De dónde salen las fuerzas del 1/6 (Astra, R2460 y R2461, suyos).** En cada bloque E₈ hay 36 corrientes con fase de un sexto de vuelta. Componiéndolas de una en una se obtienen las 240 del bloque: 36, luego 45, luego 40, 45, 36 y 38. La cuenta se ha rehecho aparte. Es antes de quedarse con los estados de la cuerda final, y no prueba que solo el orden 6 lo haga.
+
+**4. La materia es la parte rota de las fuerzas (R11240 a R11252, R11300 a R11312).** Se han mirado las cuerdas con el giro (1/6, 1/6, 1/3).
+
+- **Una sola tabla.** En la cuerda de la hipercarga (692 campos) la gravedad y las fuerzas son lo que la operación deja quieto, y la materia es un trozo de fuerza que gira junto con un plano interno. *Mecanismo conocido.*
+- **Con una sola fuerza de origen no basta.** Da 234, 242 o 90 campos según cómo se abra la cuerda. Con cuatro salen todos: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692. Cada término de masa de tres campos es de una de ellas. No está probado que cuatro sea el mínimo.
+- **Cuatro líneas.** El tercio reparte toda partícula cargada sin masa en cuatro líneas, y un término de tres campos no sale de la suya (*demostrado a mano y comprobado en 91 760 términos de 88 cuerdas*). Un quark Q y un u en líneas distintas no tienen masa directa.
+- **Retiramos** que «estar un cuanto por encima del suelo» sea una propiedad de cada partícula. La misma cuerda da 612 de 612, 612, 0 y 0 según de qué cuerda madre se escriba.
+
+**No explica las tres familias.** Esa cuerda tiene seis, y sus ocho quarks dobles pesan igual a primer orden.
+
+**5. M50 y M51.** M50 **está publicada** desde 2014 ([arXiv:1407.6362](https://arxiv.org/abs/1407.6362)). Queda como laboratorio. Con dos líneas de orden 3 da tres familias y Higgs, pero la hipercarga sigue en 17/3 y aparece un taquión si el toro es pequeño.
+
+M51 pasa **a reserva**. Un segundo programa confirma sus tres familias, la hipercarga en 5/3 y solo las fuerzas conocidas, y hay un punto con las condiciones de equilibrio cumplidas hasta términos de siete campos. Falla en dos cosas: el último Higgs que puede quedar ligero no toca a los quarks up, y nada protege al protón.
+
+Entre las 441 cuerdas, cinco con tres familias cumplen la regla del cuanto medida desde E₈ × E₈ × E₆, pero tienen 17/3 y ningún up pesado: apartadas. Otras cinco tienen tres familias con **una sola** operación, si también toca el tercer bloque.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| no hay versión de 24, 8 y 2 que no dependa de la escritura | la hay para las direcciones reales, como techo (`core-one`, sección 9) |
+| M50, sin saber si está publicada y sin energía de vacío | publicada; +0,116 a un lazo, con la intensidad libre |
+| «sin taquión a ningún tamaño» | vale para M50, no para sus hijas de tres familias |
+| la tabla de energías de `core-m50` | faltaban tres valores; ahora cubre las 705 (R11289) |
+| toda la materia, a un cuanto del suelo (R11230); los quarks de M51 no pagan 1/6 (R11231) | depende de la cuerda madre elegida |
+| el tres no sale de una sola operación (R10821) | sale si esa operación también toca el tercer bloque (R11250) |
+| M51 tiene F = 0 a orden cúbico (R10986) | sigue siendo cierto, pero ese punto no aguanta los términos de cuatro campos; otros sí |
+| M51 falla porque sus energías no son las de la ley | se retira: desde otra madre lo son. Los otros dos fallos quedan |
+| las tres escrituras de la cuerda, sin comparar interacciones | coinciden también en eso (R11302, R11303; una parte a mano) |
+
+**Lo que queda abierto**, en este orden: por qué una cuerda llegaría al techo; por qué nada girado empezaría bajo cero; cómo se descartan los órdenes 4 y 8; y por qué existe la segunda operación h. En marcha, sin conclusiones: `core-tension`, `core-four` y `core-lines`.
+
+**Estado.** Candidatos: M43, M30 y el equilibrio de M2. El mejor situado sigue siendo **M43**: tres familias y la hipercarga en 5/3, aunque hace pesar igual a dos quarks up y no tiene un equilibrio resuelto. En reserva: M50 (laboratorio), su hija con dos líneas, M51 y la cuerda 43. Apartadas: las cuerdas 342, 344, 354, 355 y 366. Ninguna está viva.
+
+*Registro: 59 resultados nuevos (R11100 a R11111, R11140 a R11149, R11240 a R11252, R11280 a R11290 y R11300 a R11312) y notas en diecisiete anteriores; ninguno cae. Detalle técnico: secciones 433 a 439 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (decimoquinta entrada) · Por qué el 2 × 3: es uno de los dos únicos repartos que pagan el vacío con un solo cuanto. Y una razón para que aparezca un 3: es la primera operación que distingue materia de antimateria
 
 **La idea.** La cuenta de los tres pasos dice que el primer escalón de energía es la suma de los pasos entre 24. Faltaba saber por qué el tercer paso usa 1, 1/2, 1/3 y 1/6 y no otra lista. Ahora hay una respuesta con condiciones: si se pide que toda la escalera la hagan vibraciones libres y que un solo cuanto pague la energía del vacío, casi todo se cae y quedan dos listas. Una es la del 2 × 3. **Esas dos condiciones las ponemos nosotros. Sigue sin ser una ley.**
@@ -24,7 +95,7 @@ Un autor por informe, a primer orden (nivel árbol), sin revisión externa. Al i
 
 El orden 5 cae además por un hecho observado: en seis dimensiones la materia no puede distinguirse de su antimateria de la misma mano. **Lo impuesto:** la supercuerda en un lado, los dos bloques E₈, una sola operación que no gira el toro en el lado de las cargas, y las dos condiciones. M30 y M51 no las cumplen, y eso no es un defecto suyo. Las cuatro dimensiones se leen en el giro del otro lado; la cuenta no las deduce.
 
-En la cuerda que gira con la hipercarga la regla vale para **toda** su materia: sus 612 estados netos están un solo cuanto por encima del suelo de su clase (R11230). Le faltan las tres familias. Las cuerdas con tres familias que hemos mirado, M30 y M51, pierden la regla.
+En la cuerda que gira con la hipercarga la regla vale para **toda** su materia: sus 612 estados netos están un solo cuanto por encima del suelo de su clase (R11230). Le faltan las tres familias. Las cuerdas con tres familias que hemos mirado, M30 y M51, pierden la regla. *(Corregido en la decimosexta entrada: cuántos estados la cumplen depende de la cuerda madre desde la que se escriba.)*
 
 **2. Por qué un 3 (R11160 a R11171, R11200 a R11212).** La operación multiplica cada partícula por una fase, una fracción de vuelta. La antipartícula lleva la fase contraria.
 
@@ -64,7 +135,7 @@ Por eso la cuenta de vibraciones y el hecho observado siguen siendo **dos piezas
 
 **Lo que queda abierto**, en este orden: por qué un solo cuanto pagaría el vacío; por qué solo vibraciones libres; por qué la operación más corta; por qué h; y cómo se hace grande el plano quieto. En marcha, sin conclusiones: `core-441` (si alguna de las 441 junta la regla del cuanto y tres familias), `core-m51` y `core-m50`.
 
-**Estado.** M51, candidato. M50, candidato como laboratorio. M48 y M49, apartadas. La permutación de A₂¹¹ y SU(3)⁷, en reserva. Las cuerdas de orden 4 y 8, apartadas: son controles. Ninguna está viva.
+**Estado** *(M51 y M50 pasan a reserva en la decimosexta entrada)*. M51, candidato. M50, candidato como laboratorio. M48 y M49, apartadas. La permutación de A₂¹¹ y SU(3)⁷, en reserva. Las cuerdas de orden 4 y 8, apartadas: son controles. Ninguna está viva.
 
 *Registro: 76 resultados nuevos (R10980 a R10989, R11010, R11011, R11120 a R11132, R11160 a R11171, R11180 a R11192, R11200 a R11212 y R11220 a R11232) y notas en veintiocho anteriores; ninguno cae. Detalle técnico: secciones 427 a 432 de `notes/e6-transposition-331.md`.*
 
@@ -123,7 +194,7 @@ Ahí están el 24, el 1 + 2 y el 1 + 3. Vale en cualquier dimensión y también 
 
 *Demostrado a mano y contado con código; la serie se ha rehecho aparte al integrar.* **Primer fallo:** los grupos son 24, 8 y 2, pero en el tercer paso nadie ha mostrado que esos 2 sean las dos direcciones del espacio. La misma lista sale en seis dimensiones. *(Resuelto en la decimoquinta entrada: en esta cuerda es una coincidencia.)*
 
-**6. M50, la cuerda que sale de las tres frases (R11049, R11050).** Es la cuerda SO(16) × SO(16), conocida desde 1986, con un tercio de vuelta en los tres planos internos y en los dos bloques de cargas. No tiene supersimetría ni taquión a primer orden, sea cual sea el tamaño del toro. Todo sale de tres en tres, y tiene tres familias netas con cargas enteras en algunas lecturas. **Lo que falla:** sus fuerzas son demasiado grandes, SU(6) dos veces; la hipercarga sale 17/3 y no 5/3; y su energía de vacío, que podría tumbarla, no está calculada. Además es otra lectura del tercer paso: ahí los cuatro términos se cancelan y la materia no paga 1/6, paga 0. No hemos comprobado si está publicada.
+**6. M50, la cuerda que sale de las tres frases (R11049, R11050).** Es la cuerda SO(16) × SO(16), conocida desde 1986, con un tercio de vuelta en los tres planos internos y en los dos bloques de cargas. No tiene supersimetría ni taquión a primer orden, sea cual sea el tamaño del toro. Todo sale de tres en tres, y tiene tres familias netas con cargas enteras en algunas lecturas. **Lo que falla:** sus fuerzas son demasiado grandes, SU(6) dos veces; la hipercarga sale 17/3 y no 5/3; y su energía de vacío, que podría tumbarla, no está calculada. Además es otra lectura del tercer paso: ahí los cuatro términos se cancelan y la materia no paga 1/6, paga 0. No hemos comprobado si está publicada. *(Lo está: decimosexta entrada.)*
 
 **Impuesto, observado y elegido.** Impuesto: cuerda cerrada, supercuerda en un lado y la operación de la hipercarga. Observado: electrones, quarks y la diferencia entre materia y antimateria. Elegido: qué fuerzas son las nuestras y, en M48 y M49, la segunda operación h. Predichas: ninguna medida.
 

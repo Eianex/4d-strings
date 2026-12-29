@@ -291,3 +291,9 @@ R11057 a R11059 quedan libres.
 - **Corregido por `core-invariant` (R11068):** la frase 3 debe decir «ninguna potencia que **gire direcciones** empieza bajo cero». A la derecha, el sector del signo solo empieza en −1/2. Está en la cuerda y no da taquión, porque su lado izquierdo no baja de cero.
 - «Las cuerdas E8 × E8 no cumplen la frase 2» vale para su escritura corriente. Desde Spin(32)/Z2 se pueden escribir sin ninguna dirección de carga quieta.
 - M50 escrita desde Spin(32)/Z2 deja quietas al menos dos direcciones de carga (R11069): refuerza que la frase 2 es de la escritura.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- M50 está publicada: [arXiv:1407.6362](https://arxiv.org/abs/1407.6362) (R11100). Su energía a un lazo está calculada: +0,116 M_s⁴ en el punto E₆, con el dilatón libre (R11109).
+- «Sin taquión a ningún tamaño» vale para M50 y no para sus hijas de tres familias (R11107).
+- Sección 9: sí hay una versión de 24, 8, 2 que habla del número real de direcciones, como **techo** (R11285). Astra la ha demostrado también (R2462, suyo).

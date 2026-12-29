@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · La energía selecciona la clase de hipercarga por bloque
+
+[R2452–53](notes/astra-unique-six.md). Entre 20 clases de orden seis de E8 solo una aporta 5/12. Confirmado el giro de core-bridge con la corrección del determinante de los ciclos pares. En dos bloques queda una alternativa asimétrica con todas las energías iguales a las del par simétrico. Su media vuelta da 16 momentos mínimos frente a 4. Cálculo exacto antes de proyectar. Falta calcular el espectro cargado.
+
 ## 29 de diciembre de 2026 · La helicidad distingue los dos patrones del balance
 
 [R2451](notes/astra-chiral-phases.md). Con un único giro y una referencia de helicidad 4D, dos planos quietos emparejan ambas manos por fase. Con uno, el generador distingue incluso las dos manos del sector de media vuelta. Cálculo entero de los seis sectores de Ramond. Falta aplicar los pesos de la otra mitad para medir el saldo a carga fija.

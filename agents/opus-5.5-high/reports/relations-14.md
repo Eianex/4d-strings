@@ -1,5 +1,7 @@
 # Ninguna simetría residual de la cuerda puede fijar las masas de los quarks: la que gira las copias borra la mezcla, y la que no la borra no dice nada de ellas
 
+> **Nota (integración 48, 29 de diciembre de 2026).** Registrado como R9760 a R9766. Repetidas las 6 pruebas dirigidas: pasan. R9760 entra como *numerical*, un escalón por debajo. Las 13 cuerdas de la sección 6 son 16 (R9896).
+
 Tarea `relations-14`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9760 a R9766, solo propuestas (R9767 a R9779 libres). Un autor, sin revisar. Declaración previa en el commit 5a00523f, anterior a cualquier búsqueda, masa o mezcla (copiada al final). Continúa [relations-13.md](relations-13.md). a 17 = A5⁴D4 a 17, k_Y = 11/3.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

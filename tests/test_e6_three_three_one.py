@@ -5262,3 +5262,75 @@ def test_r9660_r9833_stored_data_of_integration_47():
     for name in (*reports, "turn-theorem"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 47" in text
+
+
+def test_r9760_r9899_stored_data_of_integration_48():
+    """Integration 48: residual symmetry, D = 0 against the forces, second code, D = 8 parked."""
+    from pathlib import Path
+
+    # R9764 to R9766
+    isolated = _stored("relations14_isolated")
+    assert (isolated["count"]["nodes"], isolated["left"]) == (329162, [])
+    assert len(isolated["not decisive"]) == 9
+    mixing = _stored("relations14_mixing")
+    assert len(mixing["matrices"]) == 34
+    assert round(min(x for x in mixing["elements"] if x > 1e-6), 2) == 0.11
+    # R9890, R9892 to R9896
+    sixteen = _stored("relations16")
+    rows = [x for x in sixteen["whole or confinable (relations16_forced.py)"] if x["all"]]
+    assert (len(rows), sum(not x["D = 0"] for x in rows)) == (222, 92)
+    assert len(sixteen["strings without anomalous U(1)"]) == 276 - 264
+    free, forced = "forces, free masses", "forces, forced pairs"
+    window = [x for x in sixteen["window (relations16_window.py)"] if x[free]["least error"] < 0.3]
+    lost = {
+        (x["case"], x["kind"], x["kY"]): round(x[forced]["least error"])
+        for x in window
+        if x[forced]["least error"] > 0.3 and x["all"]
+    }
+    assert lost == {
+        ("A5^4D4 b", 17, 2.6667): 6,
+        ("A5^4D4 c", 49, 2.6667): 6,
+        ("A7^2D5^2 a", 58, 2.6667): 6,
+        ("A7^2D5^2 b", 55, 2.6667): 6,
+        ("A7^2D5^2 c", 5, 4.6667): 56,
+    }
+    light = [
+        x["lightest d pair at most (GeV, at 1/a)"][0]
+        for x in window
+        if x[forced]["least error"] < 0.3
+    ]
+    assert 300 < min(light) < 400 and 8e12 < max(light) < 9e12
+    # R9882, R9883, R9886
+    verdict = _stored("review_nosusy_verdict")
+    kinds = [x["kind"] for x in verdict]
+    names = ("colour broken", "electromagnetism broken", "colour and electromagnetism left")
+    assert [kinds.count(k) for k in (*names, "SM intact", "nothing on")] == [109, 73, 2, 7, 2]
+    sizes = [x["largest full"] for x in verdict if x["kind"] != "nothing on"]
+    assert (round(min(sizes), 3), round(max(sizes), 2)) == (0.046, 2.31)
+    slopes = _stored("review_nosusy_slopes")
+    assert (len(slopes), sum(x["weights"] for x in slopes)) == (195, 17290)
+    odd = [x[-1] for x in _stored("nosusy_class_anomaly")["anomaly"] if x[3] == "1"]
+    assert odd == [1800]
+    # R9803, R9804, R9806: what was scanned in D = 8, not a complete list
+    eight = _stored("origin25")
+    kinds = ("quarter", "quarter2", "sixth", "sixth2")
+    scanned = {k: sum(x["shifts"] or 0 for x in eight[k]) for k in kinds}
+    assert scanned["quarter"] + scanned["quarter2"] == 752841
+    assert scanned["sixth"] + scanned["sixth2"] == 3305547
+    assert sum(x["shifts"] or 0 for x in eight["third"]) == 144995
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": f"{scripts.parents[2] / 'src'}:{scripts}"}
+    env["OPENBLAS_NUM_THREADS"] = "1"
+    names = ("relations14_test.py", "relations15_test.py", "relations16_test.py")
+    run = subprocess.run(
+        [sys.executable, "-m", "pytest", "-q", "-o", "addopts=", *names],
+        cwd=scripts,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert run.returncode == 0 and "31 passed" in run.stdout, run.stdout[-2000:]
+    reports = ("relations-15", "relations-16", "asym-planes-2", "nosusy-half", "nosusy-class")
+    for name in (*reports, "turn-theorem", "origin-21"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 48" in text

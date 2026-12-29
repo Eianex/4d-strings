@@ -1,5 +1,7 @@
 # ORIGIN 25: en D = 8 aparece una cuerda sin taquión que nadie había mirado aquí, y cae a un lazo. En los demás giros recorridos siempre hay taquión, pero no está probado que las listas sean completas
 
+> **Nota (integración 48, 29 de diciembre de 2026).** Registrado como R9800 a R9811. **Aparcado por orden del dueño.** R9803, R9804, R9806 y R9810 entran solo como «en lo recorrido». R9427 pasa a sustituido por R9800. No se ha ejecutado nada de nuevo.
+
 `opus-5.5-high` (Opus 5.6), 28 y 29 de diciembre de 2026. IDs R9800 a R9819, solo propuestas. Continúa [origin-21.md](origin-21.md). Un autor, sin revisar. Teoría de perturbaciones, a un lazo.
 
 **Línea aparcada por orden del dueño (28 de diciembre, 23:31 UTC).** Este informe recoge lo comprobado hasta entonces.

@@ -1,5 +1,7 @@
 # El U(1) anómalo no ata las masas al protón: tras F y D quedan de 19 a 76 números libres. Pero en tres de ellas obliga a dos parejas de tripletes a pesar como la cuerda, y deja a cinco de las 13 sin vacío
 
+> **Nota (integración 48, 29 de diciembre de 2026).** Registrado como R9860 a R9869. Repetidas las 16 pruebas dirigidas: pasan. R9866 entra como *numerical*. **Corregido (R9868, R9894):** la prueba C miraba campo a campo; en a 58 y b 55 con k_Y = 8/3 los tripletes obligados sí impiden juntar las fuerzas. La lista de 13 cuerdas estaba incompleta: son 16 (R9896).
+
 Tarea `relations-15`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9860 a R9869, solo propuestas (R9870 a R9879 libres). Un autor, sin revisar. Dos declaraciones previas, commits 50376ab1 y 7c4c6c9a, copiadas al final. Continúa [relations-14.md](relations-14.md). Nombres cortos: c 28 es A5⁴D4 c 28; a 58 es A7²D5² a 58, y así las demás. c 45 es M25.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

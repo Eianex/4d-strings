@@ -2,6 +2,10 @@
 
 # M33 como base: qué falla y qué lo quitaría (R10400–R10419)
 
+> **Nota (integración 57, 29 de diciembre de 2026).** **Corregido.** El primer valor de cada masa llevaba un factor 0,317·g que no le toca, y **todas las masas salían 4,4 veces pequeñas** (R10641, `first_value.py`). Los fallos pasan a 5,4–10,6 a 10¹⁰ GeV y a 4,5–10,2 a 10⁹ (`colour-24`). La cota de R10407 pasa de 2,5·10¹⁶ a **1,1·10¹⁷ GeV** (R10466): basta a 10⁹ y queda al borde a 10¹⁰. M33 sigue sin juntar las fuerzas; pasa de en reserva a apartada.
+
+> **Nota (integración 56, 29 de diciembre de 2026).** Registrado como R10400 a R10407. Repetidos `m33_checks.py`, `m33_half.py`, `m33_colour.py` y `m33_forces.py`: mismos datos. **En el mapa M33 pasa a la reserva, no a «descartada»:** la cota de las parejas ±1/2 es *heuristic*, todo es a un lazo y los 22 conjuntos son hallados, no todos. La primera de reserva ya no es otra cuerda con k_Y = 5/3: véase [low-ky-2.md](low-ky-2.md).
+
 M33 es la cuerda A de `sixth-lattices.md`: giro supersimétrico de orden 6 sobre N(D4⁶) menos A2, V = (18,15,22,45,56,3), k_Y = 5/3. Comentario de inicio en #857. Fecha: 29-12-2026.
 
 ## 1. Resultado

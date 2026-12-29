@@ -4,6 +4,154 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (décima entrada) · Frente B: la simetría que protege al Higgs y al protón cabe en M45, una relación ata la hipercarga a la masa de los gauginos, y entra M43
+
+**La idea.** Tres avances y ningún equilibrio resuelto. Primero, un desplazamiento más da once cuerdas con el cuarto de vuelta exacto, la simetría que impide a la vez la masa grande del Higgs y las vías conocidas del protón. La mejor, **M45**, solo falla por su fuerza oculta, que no puede romper la supersimetría. Segundo, hemos encontrado qué ata la hipercarga de la cuerda a las masas: una igualdad en la que las partículas de más desaparecen. Tercero, hemos construido una lista con la materia que piden el protón y las fuerzas, y de ahí sale **M43**. **M42 sigue primera.**
+
+Un autor por informe, sin revisión externa. «Encender un campo» es darle un valor en el vacío. k_Y dice cuánto cuenta la hipercarga en la cuerda; 5/3 es el de la unificación clásica. Las fuerzas se comparan con 1/α y se tolera un fallo de 0,5. Gauginos, squarks y sleptones son supercompañeras.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| M45 | la cuerda madre, un desplazamiento de orden 3, el cuarto de vuelta | simetría exacta con todas las parejas de más pesadas; su SU(3) oculto no se vacía | un contacto de tres campos que la viole: ninguno en 298 |
+| la relación de k_Y | valores con cargas independientes; una sola masa para los gauginos | k_Y fija la masa de los gauginos | una cuerda que cumpla la hipótesis y no la igualdad |
+| M43 | la red, el espectro pedido, la paridad | las fuerzas se juntan, con un factor 10 por masa | que ningún conjunto de campos proteja además al protón: se está mirando |
+
+**1. El cuarto de vuelta exacto, y dónde cae M45 (R10480 a R10487).**
+
+- **Qué hace la simetría.** Cada partícula de materia gira un cuarto de vuelta, los Higgs nada, y todo término permitido debe sumar media vuelta. Las masas de los quarks y la de los neutrinos derechos la suman. La masa del Higgs y las vías del protón, no.
+- **Qué se ha hecho.** Las cinco cuerdas del informe anterior trataban igual a las tres familias, pero no protegían a ningún Higgs. Con un desplazamiento de orden 3 aparecen **once** que cumplen las dos cosas. En siete, las fuerzas pueden juntarse. *Calculado, con las masas de más libres.*
+- **M45 cumple casi todo a la vez.** k_Y = 5/3; la condición D = 0 con 39 campos; ninguna fuerza de más; un solo quark up con masa directa; y fuerzas juntas con supercompañeras de hasta 2,5·10¹¹ GeV.
+- **Dónde falla.** Para romper la supersimetría sin estropear esta simetría, la fuerza oculta tiene que tener un número impar de colores. M45 tiene cuatro y puede quedarse en tres. Pero a esos tres les quedan cuatro partículas de carga eléctrica ±1/2 frente a cuatro neutras, y ninguna pareja suma cero: no pueden pesar nunca. *Lo de las cargas, calculado; que entonces la fuerza no sirva es un argumento físico.*
+- **Precisión al integrar.** No son las primeras nuestras con esta simetría: M6 y el contenido 10 la tenían ya. Ninguna de las dos daba masa directa a un quark up; M45 sí.
+- **No es una exclusión.** Faltan por examinar las listas de tres de las cinco cuerdas madre. Está en marcha (`z4r-mothers`).
+
+**2. Una relación entre la hipercarga, las masas y las fuerzas (R10461, R10462 y R10600 a R10607).**
+
+- **Paso 1.** La masa de una partícula es un producto de campos encendidos. Cuanta más carga hay que compensar, más factores.
+- **Paso 2.** Al sumar los logaritmos de todas las masas, da igual quién se empareja con quién: queda la suma de las cargas.
+- **Paso 3.** Las parejas de más también mueven las fuerzas, y con el mismo peso. Se sustituyen por lo que se mide, y desaparecen salvo por sus coeficientes.
+- **Paso 4.** La cuerda obliga a que esa suma sea la misma para las tres fuerzas. Queda **1 + k_Y = (suma eléctrica) / (suma de color)**. *Deducido con álgebra por dos caminos de esta rama; comprobado en cuatro cuerdas con masas formales.*
+
+Lo que ata, con todos los gauginos a una masa y squarks de 10⁸ a 10¹¹ GeV:
+
+| k_Y | cuerdas | masa que pide a los gauginos |
+|---|---|---|
+| 5/3 | M43, M45 | de 300 a 6000 GeV |
+| 67/45 | M42 | de medio millón a 3 millones de GeV |
+| 7/5 | M39, M40 | de 20 a 300 millones de GeV |
+| 31/15 y 3 | M34, M30 | ninguna sirve |
+
+- **Todavía no es una predicción.** La masa de los gauginos la elegimos nosotros. Y la hipótesis, que no haya más campos encendidos que cargas, no la cumple ningún conjunto guardado. Al integrar lo hemos contado: M42 tiene 32 campos para 14 cargas; M43, 82 para 18. Sobran 18 y 64 números libres, así que ahí la relación no obliga a nada.
+- **Con 5/3 y gauginos de 3000 GeV sale la fuerza fuerte medida**, 0,116 ± 0,003. No nos lo apuntamos: la unificación clásica con supersimetría ya lo daba.
+- **Otra relación, sin fuerzas ni parejas de más.** Las dos vías directas del protón, multiplicadas entre sí y por el cuadrado de la masa del Higgs μ, valen cuatro masas de quarks y leptones. Con μ pequeña, una de las dos vías tiene que ser enorme, y como un producto de valores menores que 1 no puede serlo, lo normal es que esté prohibida. *Los tamaños son estimaciones.*
+
+**3. Una lista hecha a medida: M43 (R10520 a R10526).**
+
+- **El pedido.** Tres familias, un top directo y una pareja de más de quarks dobles, que es la que más ayuda a las fuerzas. Salen 400 cuerdas.
+- **La prueba que más elimina** es pedir una fuerza que guarde al protón: la tienen 7 de las 400, y el equilibrio o las masas las tumban a todas. Tampoco sirve una simetría de orden 3. *En esta lista; diez cuerdas quedan sin decidir.*
+- **M43**, con k_Y = 5/3, es la única de las tres mejores en que dar peso a la pareja peligrosa no estropea las fuerzas en la cota favorable.
+- **Primer obstáculo.** En los conjuntos hallados una pareja de quarks d se queda ligera y destruye el protón. Haría falta que las supercompañeras pesaran de 10¹⁴ a 10¹⁷ GeV. *Estimación pesimista.* Se busca un conjunto elegido también por el protón (`m43-proton`), sin conclusiones aún.
+- **Segundo.** Las fuerzas solo se juntan si cada masa puede moverse un factor 10; con un factor 3 fallan por 1,5 o más. Y dos quarks up salen igual de pesados.
+
+**4. Las 24 cuerdas que esperaban: ninguna merece el próximo equilibrio (R10460 y R10463 a R10466).**
+
+- Con las masas de la cuerda, **M36 y M37** fallan por 1,8 y 0,6, y solo si se rompen los grupos que encierran las cargas 1/2. Con esos grupos enteros no hay equilibrio.
+- **Un truco que sirve.** En una hija de M31 había dos quarks up iguales. Un solo campo encendido se lleva uno a una pareja pesada y queda uno. Es justo lo que necesitan M42 y M43. *Calculado en esa cuerda.*
+
+**5. Un error común en nuestras masas, corregido (R10641).** El primer campo de cada masa llevaba un factor que no le toca, y todas salían 4,4 veces pequeñas en los informes de M33, M39, M41, M42 y M43. Lo vio `colour-24` en M33 y al integrar ha aparecido en los demás.
+
+| | antes | ahora |
+|---|---|---|
+| M42, squarks 10¹⁰ GeV y gauginos 3000: fallo con un factor 3 por masa | 0,77 | **0,00** |
+| M42, los dos neutrinos más pesados | 120 y 12 eV | 29 y 3 eV; siguen siendo demasiado |
+| M43, todas las supercompañeras iguales: hasta dónde llega | 3·10¹⁰ GeV | 10¹⁰ GeV, justo |
+
+**Por qué M42 sigue primera.** Sus obstáculos son tres: las dos familias pesadas iguales, los neutrinos y una μ que se cancela a mano. M43 tiene cuatro: el protón, las fuerzas con poco margen, dos quarks up iguales y unos neutrinos derechos muy ligeros, sin estudiar. Las dos tienen el equilibrio sin resolver y cargas fraccionarias sueltas.
+
+**Números elegidos y reproducidos.** En M42, como en la entrada anterior. En M43, 82 tamaños, la paridad, la masa de las supercompañeras y hasta un factor 10 por pareja. Reproducidos como predicción: ninguno.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| las fuerzas quieren k_Y entre 1,05 y 1,4 | si todas las supercompañeras pesan lo mismo. Con gauginos a 3000 GeV y las masas atadas, la relación pide de 1,60 a 1,70 |
+| conviene k_Y por debajo de 5/3 (`colour-24`) | la misma condición |
+| M36 y M37 pasan las dos cuentas | con masas libres; con las suyas, no |
+| las parejas de carga 1/2 de M33 llegan a 2,5·10¹⁶ GeV | a 1,1·10¹⁷; el veredicto no cambia |
+| la búsqueda de `guarded-build` era generosa | su tope de masas se quedaba corto: lo que no pasó no está excluido |
+
+**Cómo se sigue.** El protón de M43 con los campos elegidos para él; las madres que faltan, filtrando antes la fuerza oculta (`z4r-mothers`); y una sola familia pesada con k_Y bajo (`one-heavy-lowky`). Las tres en marcha, sin conclusiones.
+
+*Registro: 32 resultados nuevos (R10460 a R10466, R10480 a R10487, R10520 a R10526, R10600 a R10607, R10640 y R10641) y notas en otros dieciséis. Repetidas las cuentas de la relación, la segunda comprobación de M43 y las fuerzas de M41 a M44 con las masas corregidas. Detalle técnico: secciones 398 a 402 de `notes/e6-transposition-331.md`.*
+
+## 29 de diciembre de 2026 (novena entrada) · Frente B: M33 cae; las tres fuerzas piden una hipercarga menor que la clásica, y de ahí sale M42, con neutrinos que pueden ser ligeros y dos familias demasiado iguales
+
+**La idea.** Llevábamos semanas buscando cuerdas con la hipercarga de la unificación clásica, el número 5/3. Hoy hemos preguntado al revés: qué número piden las fuerzas medidas si las supercompañeras son pesadas. La respuesta es menor, entre 1,05 y 1,46 según lo que se suponga, y nuestras búsquedas lo tiraban sin querer. *(Condición añadida en la décima entrada: con todas las supercompañeras a una misma masa. Con gauginos a 3000 GeV y las parejas de más atadas a las mismas cargas, sale de 1,60 a 1,70.)* Al rehacerlas aparece **M42**, que pasa a ser la primera candidata: reúne en un mismo conjunto de campos varias cosas que antes salían por separado. Su primer fallo está claro: las dos familias más pesadas pesan lo mismo. **No hay ningún equilibrio resuelto, ni en ella ni en ninguna otra de esta clase.**
+
+Un autor por informe, sin revisión externa. «Encender un campo» es darle un valor en el vacío. Las fuerzas se comparan con el inverso de su intensidad, 1/α; se tolera un fallo de 0,5. k_Y es el número que dice cuánto cuenta la hipercarga en la cuerda.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| M33 | la cuerda, su hipercarga y sus paridades | o pierde el top o las fuerzas fallan por 6 a 12 | correcciones de la cuerda de seis unidades o más |
+| el k_Y que piden las fuerzas | un lazo, sin correcciones de la cuerda; las masas de las supercompañeras | menos de 5/3 | correcciones grandes de la cuerda |
+| M42 | el giro, la red, tres familias, la paridad, parte de las supercompañeras a 3000 GeV | sin fuerza de más que note la materia conocida, tres neutrinos con masa permitida, fuerzas juntas | que el equilibrio completo no exista con esos campos |
+| protón y neutrinos | una fuerza de más rota por un solo valor | vida del protón ÷ (masa del neutrino)² no depende de ese valor | que la masa de los neutrinos venga de otro sitio |
+
+**1. M33 pasa a la reserva (R10400 a R10407).**
+
+- **Primer paso, el top.** Con la paridad que teníamos, el equilibrio (D = 0) enciende dos campos cuyo producto hace pesado al Higgs del top. El top se queda sin masa. *Calculado.*
+- **Segundo paso, las otras paridades.** De 896 con top directo, 88 lo conservan con todo lo demás en regla.
+- **Tercer paso, las fuerzas.** En esas 88 fallan por 6,3 a 11,9 unidades con supercompañeras de 10¹⁰ GeV. La culpa es sobre todo de 32 parejas de carga eléctrica 1/2, que salen demasiado ligeras. *El fallo está calculado en 22 conjuntos de campos; que no haya otro mejor es una estimación.*
+- **La pregunta que quedaba pendiente tiene respuesta:** M33 no está obligada a dar mucho peso a una pareja con color, como M34. Cae por otro lado.
+
+**2. Las fuerzas no quieren 5/3 (R10500 a R10507).**
+
+- **La cuenta.** Se sube cada fuerza medida hasta la energía de la cuerda y se mira qué k_Y las iguala. Con todas las supercompañeras a una misma masa sale 1,40 si pesan 3000 GeV y 1,29 si pesan 10¹² GeV. Las parejas ligeras lo bajan más, hasta 1,05 en un caso concreto. *Calculado a un lazo.*
+- **No lo arregla todo.** Entre la fuerza débil y la fuerte faltan entre 1 y 1,7 unidades, y eso no depende de k_Y: hace falta alguna pareja con color.
+- **Por qué no lo habíamos visto.** Dos filtros de nuestras búsquedas, «sin cargas fraccionarias sueltas» y «un solo quark up pesado», quitaban justo esos valores.
+- **M39 (7/5).** Es la primera en que la mejora se ve: en su cota más favorable el fallo baja de 4,3 unidades, las de M33, a 0,5.
+- **Lo que le falta a M39.** Conserva una fuerza ligada a bariones menos leptones, y sin romperla los neutrinos no pueden ser ligeros. Les pasa a las 255 paridades miradas en esas redes.
+
+**3. Una red más: M41 y M42 (R10540 a R10549).**
+
+- **Primero se descarta M39.** Si un neutrino derecho rompe esa fuerza, el protón aguanta, pero los neutrinos pesan varios GeV.
+- **Después, otra red.** De 309 contenidos estudiados, tres permiten masa pequeña para dos neutrinos o más. Dos sirven: M41 y M42, con k_Y = 67/45, que es 1,49.
+- **Lo que cumple M42 a la vez, con 32 campos encendidos:** la condición D = 0, ninguna fuerza de más que note la materia conocida, los tres neutrinos con masa pequeña permitida, todas las parejas de más con masa permitida, una fuerza oculta SU(5) entera y las tres fuerzas juntas.
+- **Con qué condiciones.** Los gauginos y los higgsinos, unas supercompañeras, a 3000 GeV; las demás hasta 10¹⁰ GeV. Lo hemos elegido nosotros, y cada masa puede moverse un factor 10. A 31 de sus 80 parejas de más les hemos supuesto la masa.
+- **Primer obstáculo.** El charm pesa de entrada como el top, el strange como el bottom y el muon como el tau. En la naturaleza el top pesa más de cien veces lo que el charm. Cambiar los tamaños no lo arregla. *Que los contactos sean iguales es un argumento de simetría; los términos están calculados.*
+- **Segundo obstáculo.** Los neutrinos salen de 120 y 12 eV; hace falta 0,05. *Estimación, con un factor 15 de margen.* En M41 salen de 5300 y 290 eV, y por eso queda en reserva.
+- **Visto al integrar.** Las dos copias iguales del quark doble y del quark up viven en el mismo sector de la cuerda, y la tercera en otro. Es la hermana de una regla que ya teníamos (R10283). Mirar en qué sector cae cada copia puede servir de filtro antes de calcular nada.
+
+**4. El protón y los neutrinos, atados en general (R10440 a R10448).**
+
+- **La relación no era un accidente de M34.** Si un mismo valor da la masa grande a los neutrinos derechos y acompaña a la rotura del protón, al dividir la vida del protón entre el cuadrado de la masa del neutrino ese valor se va. *Deducido con álgebra.* **Todavía no es un número:** los tamaños son estimaciones.
+- **Prohibir la vía directa no basta.** De 696 cuerdas de la lista, 56 tienen una fuerza así; en 47 de ellas una pareja de quarks de más abre otra puerta al protón. Solo M34 cumple todo menos las fuerzas.
+- **Qué pedir.** Proteger al protón exige parejas de más que noten la fuerza débil. Si además llevan color, ayudan a juntar las fuerzas. El mejor trío es una pareja Q, una u y una d. *Es aritmética, no una cuerda.*
+
+**5. La propuesta de Astra (R2443 a R2448, suyos).**
+
+- **La idea.** Una simetría que cuenta tres veces los bariones menos nueve veces los leptones, y que se rompe de 18 en 18. Deja que los neutrinos tengan masa y solo permite cambiar los bariones de tres en tres: un protón solo no puede deshacerse. Con sus hipótesis, las familias vienen en múltiplos de tres. *Deducido en teoría de campos.*
+- **Qué resolvería.** Quitaría a la vez el problema del protón y el de los neutrinos.
+- **Dónde está en cuerdas.** Entera, en ninguna. M39 no la tiene, comprobado por dos caminos. M40, la otra con 7/5, lleva una parte, y ahí Astra cumple las condiciones de equilibrio a todo orden con 15 campos, con las hipótesis de su nota; a cambio tres parejas de dobletes se quedan sin masa.
+
+**Números elegidos y reproducidos en M42.** Elegidos: la red, el desplazamiento, la paridad, las dos masas de supercompañeras, un Higgs ligero y 32 tamaños atados por D = 0. Reproducidos como predicción: ninguno.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| M33 pasa las dos cuentas (R10286) | con las masas libres; con las de la cuerda, no |
+| conviene k_Y = 5/3 | conviene menos, y las parejas de más deciden cuánto |
+| las listas de esas redes eran completas (R10281) | faltaban las hipercargas por debajo de 5/3 |
+| M39 solo admite supercompañeras de 10⁷ GeV (`low-ky`) | si todas pesan lo mismo; con gauginos ligeros llega a 10¹⁰ GeV |
+| para dar masa a los neutrinos hace falta un campo que cuente dos leptones | basta con varios que sumen dos |
+| en M37 el protón está prohibido (`forces-filter`) | solo por la vía directa |
+| 696 cuerdas miradas (`b-plus-l`) | 696 en la lista; 111 paran antes de probar una paridad |
+
+**Cómo se sigue.** Buscar otra cuerda con hipercarga baja y con una sola familia pesada, poniendo ese filtro el primero. En marcha, sin conclusiones: las 24 cuerdas de la lista anterior (`colour-24`), un desplazamiento más para la simetría del Higgs (`z4r-shift`) y una cuerda con el trío Q, u, d (`guarded-build`).
+
+*Registro: 35 resultados nuevos (R10400 a R10407, R10440 a R10448, R10500 a R10507 y R10540 a R10549) y notas en otros once. Repetidas las cuentas de M33 sobre datos guardados, la regla de k_Y, el conjunto de campos y las masas de M41 y M42, y el álgebra del protón. Detalle técnico: secciones 394 a 397 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (octava entrada) · Frente B: M34 cae porque sus partículas de más pesan lo que no deben, y nos deja una simetría que frena al protón y da masa a los neutrinos; M33 sigue primera, sin equilibrio
 
 **La idea.** En la entrada anterior dos cuerdas, M33 y M34, pasaban las cuentas rápidas con una suposición: que cada partícula de más pueda pesar lo que convenga. Hoy hemos preguntado a M34 cuánto pesan de verdad, y con esas masas las tres fuerzas no se juntan. **M34 pasa a la reserva.** Al desmontarla ha aparecido algo que vale la pena pedir a las siguientes: una sola simetría que protege al protón y hace ligeros a los neutrinos. Sigue sin haber ningún equilibrio resuelto, ni en M33 ni en ninguna otra de esta clase.

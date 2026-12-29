@@ -47,19 +47,19 @@ class Model:
         self.at = {n: pick(self.P, self.c, self.w, self.Y, q) for n, q in KIND.items()}
 
     def index(self, H):
-        return {tuple(np.round(self.X[l] * 72).astype(int).tolist()): int(l) for l in H}
+        return {tuple(np.round(self.X[l] * 360).astype(int).tolist()): int(l) for l in H}
 
     def cubic(self, A, B, H):
         """[(i, j, l)] positions in the lists A, B, H."""
         goal = np.r_[np.zeros(self.X.shape[1] - 3), 1, 1, 1]
         at = {}
         for n, l in enumerate(H):
-            at.setdefault(tuple(np.round(self.X[l] * 72).astype(int).tolist()), []).append(n)
+            at.setdefault(tuple(np.round(self.X[l] * 360).astype(int).tolist()), []).append(n)
         out = []
         if not len(H) or not len(A) or not len(B):
             return out
-        S = np.round((goal - self.X[A][:, None] - self.X[B][None]) * 72).astype(int)
-        lo, hi = np.round(self.X[H].min(0) * 72), np.round(self.X[H].max(0) * 72)
+        S = np.round((goal - self.X[A][:, None] - self.X[B][None]) * 360).astype(int)
+        lo, hi = np.round(self.X[H].min(0) * 360), np.round(self.X[H].max(0) * 360)
         for i, j in np.argwhere(((S >= lo) & (S <= hi)).all(2)):
             for l in at.get(tuple(S[i, j].tolist()), []):
                 out.append((int(i), int(j), int(l)))

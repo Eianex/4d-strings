@@ -2,6 +2,8 @@
 
 # SIXTH-LATTICES: otras redes para el giro 1/6
 
+> **Nota (integración 56, 29 de diciembre de 2026).** **Corregido.** (1) «M33 pasa las dos pruebas» suponía masas libres y no miraba si D = 0 hace pesado al Higgs del top: con su paridad el top se pierde, y con las 88 que lo conservan las fuerzas no se juntan (R10401, R10402, R10406, [m33-base.md](m33-base.md)). **M33 pasa a la reserva.** (2) Las listas no eran completas por debajo de k_Y = 5/3: dos filtros tiraban esos valores (R10502, [low-ky.md](low-ky.md)).
+
 > **Nota (integración 55, 29 de diciembre de 2026).** **Corregido.** (1) «Dos cuerdas pasan las dos pruebas» vale para la primera búsqueda; con otras paridades y más rangos pasan nueve (R10385, [forces-filter.md](forces-filter.md)). (2) El m_S de M34, 7·10¹⁰ GeV, suponía masas libres; con las que obligan D = 0 y F cúbica es 1,3·10⁹ GeV como mucho, y con las estimadas las fuerzas no se juntan (R10427, R10428, [m34-base.md](m34-base.md)). **M34 pasa a la reserva.** (3) Hay dos cuerdas con dos grupos ocultos que pasan los filtros uno a uno, no a la vez (R10388, R10389).
 
 > **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10280 a R10292. A, B y C se llaman **M33, M34 y M35**; M33 y M34 son candidatas, sin vacío. Recontado desde los datos: 254, 205 y 162 cuerdas; 20 con fuerzas, 59 con paridad, 2 con las dos. El m_S máximo de las tres sale igual con `m32_forces.py`. **Precisión:** la fila «parejas extra [Q, u, d, e]» no lo cuenta todo. A y B tienen además dos parejas con color de hipercarga 1/6, que cuentan en las fuerzas. Y a la intensidad donde se juntan las fuerzas de A (1/α de 20 a 26) haría falta un grupo oculto de número de Coxeter 7 o más, no de 3 a 5 (R10302).

@@ -2,7 +2,7 @@
 // Usage: scan TABLES < labels (one V per line) > out.   Output for each choice of colour and weak factor with |net Q| = 3:
 // at least one cubic term (3,2)(3b,1)(1,2), one line per isolated hypercharge with three net families, k_Y <= KMAX (second argument, default 11/3), an H_u and a cubic up mass.  Colour is always the factor at position 0 (the lists put it there):
 //   labels | colour comp, factor | weak comp, factor | Q  ~Q | k_Y, cut | mirror Q, extra u, d, e pairs, L, H_u, neutral | ranks (generic, one Higgs component) up, down, lepton | fractional states, those without hidden non-abelian charge | chirals, anomalous U(1) | Y on the simple roots
-// Optional third argument: cap of the hypercharge search (default 50000); fourth argument (free | no): free = print also solutions with free directions, at their shortest point; second number of the k_Y field = cut + 10 x free directions, and the directions themselves after Y; fifth argument: number of positions where colour may sit (default 1).
+// Optional third argument: cap of the hypercharge search (default 50000); fourth argument (free | no): free = print also solutions with free directions, at their shortest point; second number of the k_Y field = cut + 10 x free directions, and the directions themselves after Y; fifth argument: number of positions where colour may sit (default 1); sixth argument (anything): cubic up mass not asked.  Environment MINQB: least number of mirror (3,2).
 // Build: g++ -O2 -o scan sixth_lattices_scan.cpp
 #include <array>
 #include <cmath>
@@ -88,7 +88,7 @@ int main(int argc, char** argv) {
   off.assign(1, 0); for (int c : C) off.push_back(off.back() + T[c].n); N = off.back();
   int nw; f >> nw; W.resize(nw); for (auto& w : W) { w.first.resize(nc); for (int& x : w.first) f >> x; f >> w.second; }
   if (!f) { fprintf(stderr, "tables\n"); return 1; }
-  VI V(nc); long cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3; long CAP = argc > 3 ? atol(argv[3]) : 0; bool FREE = argc > 4 && string(argv[4]) != "no"; int NCOL = argc > 5 ? atoi(argv[5]) : 1;
+  VI V(nc); long cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3; long CAP = argc > 3 ? atol(argv[3]) : 0; bool FREE = argc > 4 && string(argv[4]) != "no"; int NCOL = argc > 5 ? atoi(argv[5]) : 1; bool NOTOP = argc > 6;
   while (true) {
     for (int& x : V) if (!(cin >> x)) { fprintf(stderr, "shifts %ld\nchoices (colour at 0, weak) with three net Q: %ld, with a cubic term Q T D %ld, search cut %ld\nwith a hypercharge up to KMAX %ld; hypercharges %ld, with free directions %ld, isolated with H_u %ld, and a cubic up mass %ld\n", cnt, c_notop + c_top, c_top, c_cut, c_sol, c_all, c_free, c_h, hit); return 0; }
     cnt++;
@@ -113,7 +113,7 @@ int main(int argc, char** argv) {
           for (int k = 0; k < 6; k++) buf[N + k] = -r.k[k] - s.k[k];
           for (int k = 0; k < 3; k++) buf[N + 6 + k] = 6 - r.h[k] - s.h[k];
           auto g = H.find(key(buf, N + 9)); if (g != H.end()) for (int l : g->second) { t++; trip.push_back({x, y, l}); } }
-        if (!t) { c_notop++; continue; }
+        if (!t && !NOTOP) { c_notop++; continue; }
         static const int MINQB = getenv("MINQB") ? atoi(getenv("MINQB")) : 0;    // environment: least number of mirror (3,2), before any hypercharge search
         if (qb < MINQB) continue;
         // hypercharges: U(1) space = complement of all unbroken simple roots; vectors in the frame of the simple roots
@@ -144,7 +144,7 @@ int main(int argc, char** argv) {
           for (auto& g : trip) { if (h6[g[0]] != 100) continue; if (h6[g[1]] == -400 && h6[g[2]] == 300) up++; }
           c_all++; c_free += so.second > 0; if (so.second && !FREE) continue;
           if (!nHu) continue;
-          c_h++; if (!up) continue;
+          c_h++; if (!up && !NOTOP) continue;
           hit++;
           vector<array<int, 3>> tu, td, tl; for (auto& g : trip) { if (h6[g[0]] != 100) continue; if (h6[g[1]] == -400 && h6[g[2]] == 300) tu.push_back(g); if (h6[g[1]] == 200 && h6[g[2]] == -300) td.push_back(g); }
           unordered_map<string, vector<int>> Hp; vector<int> Ee, Le; int nu = 0, nd2 = 0, ne = 0, nL = 0, nf = 0, nn = 0, nN = 0;

@@ -1,6 +1,262 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, octava entrada): una misma simetría puede hacer durar al protón y dejar casi sin peso a los neutrinos
+## Lo último (29 de diciembre, décima entrada): un reloj que guarda al Higgs y al protón, y una suma que delata a la hipercarga
+
+**En una frase.** Hemos encontrado once cuerdas con una regla que protege a la vez al Higgs y al protón, y hemos visto por qué el número de la hipercarga y las masas de las partículas no se pueden elegir por separado; seguimos sin una cuerda que lo cumpla todo.
+
+### 1. Un reloj de cuatro horas
+
+Hay dos cosas que nuestro universo hace y que a una teoría le cuestan mucho. El Higgs es ligero, cuando lo natural sería que pesara como la cuerda. Y el protón no se rompe. Una sola regla puede explicar las dos.
+
+Imaginemos un reloj con cuatro horas: 0, 1, 2 y 3. Después del 3 vuelve el 0. A cada partícula le damos una hora:
+
+- toda la **materia** (quarks, electrones, neutrinos): **1**;
+- los **Higgs**: **0**.
+
+La regla dice que un contacto entre partículas solo está permitido si sus horas suman **2**. Probemos.
+
+1. **La masa de un quark** junta dos piezas de materia y un Higgs: 1 + 1 + 0 = 2. Permitida.
+2. **La masa grande de un neutrino derecho** junta dos piezas de materia: 1 + 1 = 2. Permitida.
+3. **La masa propia del Higgs** junta dos Higgs: 0 + 0 = 0. **Prohibida.** Por eso puede ser ligero.
+4. **Romper el protón con tres piezas de materia**: 1 + 1 + 1 = 3. **Prohibido.**
+5. **Romperlo con cuatro**: 1 + 1 + 1 + 1 = 4, que en este reloj es 0. **Prohibido.**
+
+Pasa justo lo que tiene que pasar. La regla no es idea nuestra: se conoce hace años y se suele poner a mano. Lo que buscamos es una cuerda que la traiga puesta.
+
+### 2. Once cuerdas la traen, y la mejor es M45
+
+Teníamos cinco cuerdas en las que las tres familias marcaban la misma hora, pero todos sus Higgs marcaban una hora mala. Les hemos añadido un paso más, un desplazamiento que se cierra al darlo tres veces. Salen **once** cuerdas con las tres familias iguales y un solo par de Higgs protegido. *Calculado con un programa.* Dos modelos nuestros anteriores ya tenían la regla, pero en ellos ningún quark up tomaba masa por la vía directa.
+
+La mejor, **M45**, tiene además tres fuerzas que pueden juntarse y un solo quark pesado.
+
+**Dónde falla.** Falta explicar por qué no vemos supercompañeras. Lo habitual es que una fuerza oculta, que nosotros no notamos, se vuelva muy intensa y les dé masa. El reloj pone una condición: esa fuerza debe tener un número **impar** de colores. La de M45 tiene 4. Se puede dejar en 3, que es impar. Pero entonces quedan sueltas cuatro partículas con carga eléctrica +1/2 o −1/2, y las únicas con las que podrían emparejarse son neutras.
+
+- Para que una pareja tenga masa, sus cargas deben sumar 0.
+- Aquí suman +1/2 + 0 = +1/2, o −1/2 + 0 = −1/2.
+- Nunca suman 0: esas partículas no pueden pesar.
+
+Con materia ligera así, la fuerza oculta no hace su trabajo. *Las cargas están calculadas; lo que hace entonces la fuerza es un argumento físico.* M45 queda en reserva. Buscamos una hermana con la fuerza oculta limpia.
+
+### 3. Una masa es un producto
+
+Cambiemos de pregunta: ¿de dónde sale la masa de cada partícula en una cuerda?
+
+Sale de campos que están encendidos en el vacío. Un campo encendido tiene un tamaño, por ejemplo 0,1, y una carga, por ejemplo −1. Una partícula solo puede tomar masa si los campos compensan su carga. Si la carga es 1, basta un campo. Si es 2, hacen falta dos, y sus tamaños se multiplican.
+
+| carga que hay que compensar | masa, en unidades de la cuerda |
+|---|---|
+| 1 | 0,1 |
+| 2 | 0,1 × 0,1 = 0,01 |
+| 3 | 0,1 × 0,1 × 0,1 = 0,001 |
+
+El paso de una fila a la siguiente es siempre el mismo: una unidad más de carga, un 0,1 más. Así puede un quark pesar cien mil veces menos que otro sin que nadie escriba un número raro.
+
+### 4. Sumar en vez de multiplicar
+
+Multiplicar es incómodo. Contemos **ceros**: 0,1 tiene uno, 0,01 tiene dos, 0,001 tiene tres. Multiplicar masas es sumar ceros. (Eso es un logaritmo.) Y la tabla se resume en una línea: ceros = carga.
+
+Ahora viene lo bonito. Tomemos dos quarks. Cada uno tiene dos mitades, izquierda y derecha, y su masa las une. Las izquierdas tienen carga 2 y 0; las derechas, 1 y 0.
+
+- Si emparejamos en orden: 2 + 1 = 3 ceros y 0 + 0 = 0 ceros. En total, **3**.
+- Si las cruzamos: 2 + 0 = 2 ceros y 0 + 1 = 1 cero. En total, **3**.
+
+Da igual quién va con quién. El total de ceros es la suma de todas las cargas: 2 + 0 + 1 + 0 = 3.
+
+### 5. Por qué desaparecen las partículas de más
+
+Nuestras cuerdas traen decenas de parejas de partículas de más, y no sabemos cuánto pesa cada una. Pero las tres fuerzas sí lo notan: una pareja con *n* ceros mueve la intensidad de cada fuerza *n* veces una cantidad fija. O sea, **las fuerzas también cuentan ceros.**
+
+1. La cuerda exige, para ser coherente, que la suma de cargas sea la misma vista por la fuerza fuerte y por la débil. Vista por la hipercarga es k_Y veces mayor. (k_Y es el cambio de unidades de la hipercarga, el de la entrada anterior.)
+2. Esa suma son los ceros de las partículas conocidas más los de las desconocidas.
+3. Los de las desconocidas los leemos en las fuerzas medidas.
+4. Los sustituimos, y las desconocidas se van.
+
+La electricidad es débil más hipercarga, así que ve la suma 1 + k_Y veces. Queda
+
+**1 + k_Y = (total eléctrico) / (total de color).**
+
+### 6. La cuenta con números
+
+Pongamos los squarks en 10¹⁰ GeV, los gauginos en 3000 GeV y los higgsinos en 1000 GeV. (Son las supercompañeras de los quarks, de las fuerzas y del Higgs.) Contamos en ceros:
+
+| | color | eléctrico |
+|---|---|---|
+| masas de up, charm y top | 8,0 | 21,2 |
+| masas de down, strange y bottom | 9,6 | 6,4 |
+| masas de electrón, muon y tau | 0 | 18,7 |
+| masa del Higgs | −44,1 | −88,1 |
+| fuerzas medidas, llevadas hasta la cuerda | 88,9 | 208,4 |
+| **total** | **62,4** | **166,6** |
+
+El 8,0, por ejemplo, dice que los contactos de esos tres quarks con el Higgs, multiplicados, valen 0,00000001: ocho ceros. En la columna eléctrica cada partícula cuenta según el cuadrado de su carga, por sus dos lados y sus tres colores: (2/3)² × 2 × 3 = 8/3, y 8,0 × 8/3 da 21,2 si no se redondea antes. La masa del Higgs, 1000 GeV, tiene 14,7 ceros por debajo de la cuerda. Resta tres veces en el color y seis en lo eléctrico, porque los Higgs aparecen dentro de las masas de todos los demás.
+
+Dividimos: 166,6 / 62,4 = **2,67**. Restamos 1: **k_Y = 1,67**. El número clásico es 5/3 = 1,667.
+
+**¿Qué es lo que ata?** Si subimos la masa de los gauginos, el total de color crece más deprisa que el eléctrico, y k_Y baja:
+
+- con 3000 GeV sale **1,67**, el de M43 y M45;
+- con 1,6 millones de GeV sale **1,49**, el de M42.
+
+Elegir la cuerda es elegir dónde están esas supercompañeras, y al revés.
+
+**Por qué no es todavía una predicción.** La masa de los gauginos la hemos elegido nosotros. Que con 5/3 salga bien la fuerza fuerte ya lo sabía la unificación clásica. Y la regla «ceros = carga» pide que no haya más campos encendidos que cargas. En M42 hay 32 campos para 14 cargas, y en M43, 82 para 18. Con campos de sobra se puede compensar una carga de varias maneras, y la igualdad deja de obligar. *La igualdad está deducida y comprobada en cuatro cuerdas con ejemplos formales.* Encontrar un vacío que la cumpla de verdad es ahora un objetivo.
+
+**Se corrige la entrada anterior.** Allí decíamos que las fuerzas prefieren un número menor que 5/3. Es cierto si todas las supercompañeras pesan lo mismo. Con los gauginos ligeros y las partículas de más atadas de esta manera, el 5/3 vuelve a encajar.
+
+### 7. M43, una cuerda hecha por encargo
+
+Esta vez hemos empezado por la lista de la compra: tres familias, un quark pesado y una pareja de más de quarks dobles, la que más ayuda a juntar las fuerzas. Hay 400 cuerdas así, y la mejor es **M43**, con k_Y = 5/3.
+
+Sus fuerzas se juntan si dejamos que cada masa se equivoque en un factor 10. Con un factor 3 ya no. Y tiene un problema más serio: una pareja de quarks de más sale demasiado ligera, y el protón la usa como puerta. Rompería los protones mucho antes de lo que se observa. *Es una estimación pesimista.* Quizá se arregle eligiendo de otra manera qué campos se encienden, y es lo que se está calculando.
+
+### 8. Cómo queda la lista
+
+| cuerda | a favor | primer obstáculo |
+|---|---|---|
+| **M42**, primera | fuerzas juntas y neutrinos con masa pequeña permitida | dos familias que pesan lo mismo |
+| **M43**, candidata | mucha ayuda para las fuerzas | el protón se rompe demasiado pronto |
+| **M45**, en reserva | el reloj de cuatro horas, exacto | su fuerza oculta no puede actuar |
+
+Además hemos corregido un error nuestro: en varias cuerdas todas las masas calculadas salían 4,4 veces pequeñas. Al arreglarlo, las fuerzas de M42 se juntan mejor, y sus dos neutrinos más pesados bajan de 120 y 12 eV a 29 y 3. Hace falta 0,05: siguen pesando demasiado.
+
+En ninguna está resuelto el equilibrio completo. **Lo siguiente** es buscar hermanas de M45 con la fuerza oculta limpia y un vacío de M43 que respete al protón.
+
+## 29 de diciembre (novena entrada): el número que decide si las tres fuerzas se juntan
+
+**En una frase.** Llevábamos semanas buscando mundos con un número clásico, el 5/3; al echar la cuenta hacia atrás desde lo que se mide, sale uno más pequeño, y con él aparece M42, una cuerda donde las tres fuerzas pueden juntarse y los neutrinos pueden ser ligeros, aunque sus dos familias más pesadas pesan lo mismo.
+
+### 1. Tres fuerzas que cambian con la energía
+
+Hay tres fuerzas entre partículas: la fuerte, la débil y la de la **hipercarga** (Y), la carga que, mezclada con la débil, da el electromagnetismo.
+
+Su intensidad se escribe con un número, α. Aquí usamos su inverso, 1/α: cuanto mayor, más floja la fuerza. A la energía del bosón Z, unos 91 GeV, se mide:
+
+- hipercarga: **98,4**;
+- débil: **29,6**;
+- fuerte: **8,5**.
+
+Esos números cambian con la energía, porque el vacío está lleno de parejas de partículas que tapan o refuerzan las cargas. La regla es sencilla: cada vez que la energía se multiplica por 10, a 1/α se le suma siempre la misma cantidad.
+
+| al multiplicar la energía por 10 | hipercarga | débil | fuerte |
+|---|---|---|---|
+| con las partículas conocidas | −2,50 | +1,16 | +2,57 |
+| cuando ya cuentan las supercompañeras | −4,03 | −0,37 | +1,10 |
+
+En una cuerda, las tres deben salir de una sola intensidad.
+
+### 2. Pero la hipercarga hay que medirla con su regla
+
+Comparar 48 con 37 no dice nada si uno está en metros y otro en pies. La hipercarga necesita un factor de cambio. Se llama **k_Y**, y lo que tiene que coincidir es
+
+(1/α de la hipercarga) / k_Y = 1/α de la débil = 1/α de la fuerte.
+
+**De dónde sale el 5/3.** En la unificación clásica, cinco partículas van en la misma caja: un antiquark down en sus tres colores, con Y = 1/3 cada uno, y la pareja de electrón y neutrino, con Y = −1/2 cada uno.
+
+1. Sumamos los cuadrados de sus hipercargas: tres veces 1/9, más dos veces 1/4. Es 1/3 + 1/2 = **5/6**.
+2. Hacemos lo mismo con la carga débil. Solo la notan los dos últimos, con +1/2 y −1/2: 1/4 + 1/4 = **1/2**.
+3. Dividimos: (5/6) / (1/2) = **5/3**.
+
+Si todas van en la misma caja, las dos sumas tienen que valer lo mismo, y 5/3 es el cambio de unidades.
+
+**En una cuerda no es obligatorio.** Allí la hipercarga es una flecha en un espacio de muchas direcciones, y k_Y es dos veces el cuadrado de su longitud. La caja de cinco da una longitud concreta. Si la flecha apunta en parte hacia direcciones ocultas, puede medir otra cosa. Hay un precio: por debajo de 5/3 aparecen partículas con cargas eléctricas fraccionarias, que tienen que ser muy pesadas o quedar encerradas. Y hay un suelo: la mitad derecha del electrón tiene hipercarga 1, sin contar el signo, y para que no pese de entrada hace falta que 1/k_Y no pase de 1. Así que **k_Y no baja de 1**.
+
+### 3. La cuenta, paso a paso
+
+Pongamos las supercompañeras en 10¹⁰ GeV, muy pesadas, y subamos hasta la energía de la cuerda, 3 × 10¹⁷ GeV.
+
+**Primer tramo, de 91 GeV a 10¹⁰ GeV.** La energía se multiplica por 10 unas 8,04 veces:
+
+- hipercarga: 98,4 − 8,04 × 2,50 = **78,3**;
+- débil: 29,6 + 8,04 × 1,16 = **38,9**;
+- fuerte: 8,5 + 8,04 × 2,57 = **29,1**.
+
+**Segundo tramo, de 10¹⁰ GeV a la cuerda.** Otras 7,49 veces, con la segunda fila:
+
+- hipercarga: 78,3 − 7,49 × 4,03 = **48,1**;
+- débil: 38,9 − 7,49 × 0,37 = **36,2**;
+- fuerte: 29,1 + 7,49 × 1,10 = **37,3**.
+
+La débil y la fuerte casi se tocan, en torno a 36,7. ¿Y la hipercarga?
+
+- con 5/3: 48,1 / 1,667 = **28,8**. Falla por 8;
+- para llegar a 36,7 hace falta k_Y = 48,1 / 36,7 = **1,31**.
+
+*(Condición añadida en la décima entrada: esto vale si todas las supercompañeras pesan lo mismo. Con los gauginos en 3000 GeV y las partículas de más atadas a las mismas cargas, el número que sale es de 1,60 a 1,70.)*
+
+**Por qué ahora hace falta menos.** Las supercompañeras hacen caer deprisa la línea de la hipercarga: 4,03 por paso, en vez de 2,50. Si son pesadas, esa caída rápida empieza tarde y el número llega alto a la cuerda. Pero las otras dos llegan altas también, y suben más en proporción. El cociente baja.
+
+*Calculado a la primera aproximación y sin las correcciones finas de la cuerda. La línea débil y la fuerte no se tocan del todo: falta alguna partícula de más con color que las cierre.*
+
+Nuestras búsquedas pedían 5/3 o más. Dos filtros puestos por otras razones tiraban los valores bajos antes de mirarlos.
+
+### 4. M42, paso a paso
+
+Buscando sin esos filtros, y en una red de cargas nueva, sale M42, con k_Y = 67/45 = **1,49**. Es el valor que conviene cuando una parte de las supercompañeras se queda ligera, en 3000 GeV, y las demás suben hasta 10¹⁰ GeV. Entonces las tres llegan a la cuerda en 46,4, 31,4 y 32,6, y 46,4 / 1,489 = **31,1**. Las tres, entre 31 y 33, antes de contar sus partículas de más.
+
+Con 32 campos encendidos, M42 tiene a la vez:
+
+- las tres familias y las tres fuerzas, que pueden juntarse contando también las partículas de más;
+- ninguna fuerza sobrante que note la materia conocida;
+- permiso para que los tres neutrinos sean ligeros;
+- permiso para que todas las partículas de más pesen mucho.
+
+*Calculado con un programa.* «Permiso» quiere decir que las cargas no lo prohíben. En 31 de sus 80 parejas de más hemos supuesto cuánto pesan. Y las condiciones de equilibrio solo están resueltas en parte.
+
+**Dónde falla.** De entrada, el quark charm pesa igual que el top, el strange igual que el bottom y el muon igual que el tau. Lo medido es muy distinto: el top pesa 173 GeV y el charm, 1,3; más de cien veces menos.
+
+La razón se puede imaginar. Las tres copias de un quark viven en sitios distintos de la cuerda. En M42, dos viven en el mismo tipo de sitio y tocan al Higgs exactamente igual. La tercera vive en otro. Dos gemelas y una distinta, cuando la naturaleza tiene una pesada y dos ligeras. *Que el contacto sea idéntico es un argumento de simetría.*
+
+Además, sus neutrinos pesan demasiado: 120 y 12 eV, cuando la escala medida es de unos 0,05. *Es una estimación.*
+
+M42 es la primera de la lista, y aun así **no es nuestro universo**. La búsqueda siguiente empieza por descartar las gemelas.
+
+### 5. Qué fue de M33 y de M34
+
+**M33** era la primera en la entrada anterior, y pasa a la reserva. Primero vimos que el equilibrio le quitaba la masa al top. Después probamos otras 88 versiones que la conservan. En ellas, 32 parejas de carga eléctrica 1/2 salen demasiado ligeras, y las tres fuerzas se quedan a entre 6 y 12 unidades de juntarse. Toleramos media.
+
+**M34** ya había caído, pero dejó una idea: un solo valor, v, que decide a la vez el protón y los neutrinos. Hoy sabemos que no es una rareza suya. Veámoslo doblando v cada vez:
+
+| | v | el doble | el doble otra vez |
+|---|---|---|---|
+| masa del neutrino | 1 | 1/2 | 1/4 |
+| vida del protón | 1 | 1/4 | 1/16 |
+| vida ÷ (masa)² | 1 | (1/4) / (1/4) = 1 | (1/16) / (1/16) = 1 |
+
+La última fila no se mueve: v desaparece. *Es álgebra, y vale para cualquier cuerda en que las dos cosas dependan del mismo valor.* Todavía no es una predicción, porque el «1» de la primera columna no sabemos calcularlo.
+
+El problema es encontrarla junto a lo demás. De 696 cuerdas de nuestra lista, 56 prohíben con una fuerza así las vías directas de rotura del protón. En 47 de esas 56, una pareja de quarks de más abre una puerta trasera.
+
+### 6. La idea de Astra: contar de 18 en 18
+
+Astra, que investiga en otra rama, propone una regla distinta. Se cuenta el número
+
+X = 3 × (bariones) − 9 × (leptones),
+
+y solo se permite que cambie de 18 en 18: 18, 36, 54…
+
+1. **Masa de los neutrinos.** Cambia los leptones en 2. X cambia en 9 × 2 = **18**. Permitido.
+2. **Protón que se rompe en positrón y pion.** Antes hay un barión: X = 3. Después hay un positrón, que cuenta como −1 leptón: X = +9. Cambia en **6**. Prohibido.
+3. **Cualquier rotura de un solo barión.** El cambio de X es un 3 más o menos varios 9: siempre 3, 12, 21… o 6, 15, 24… Nunca 18. **Prohibida**, sea cual sea la vía.
+
+Una sola regla, neutrinos ligeros y protón a salvo. Y con sus hipótesis sobre las partículas de más, las familias tienen que venir de tres en tres. *Deducido en una teoría de partículas, no en una cuerda.*
+
+Lo que falta es una cuerda que la tenga. Ninguna de las miradas la lleva entera. Una, M40, lleva una parte, y esa misma parte obliga a dejar sin masa tres parejas de partículas de más.
+
+### 7. Lo que queda claro y lo que no
+
+| | estado |
+|---|---|
+| con supercompañeras pesadas las fuerzas prefieren un número menor que 5/3 | calculado, a la primera aproximación |
+| hay cuerdas con ese número y tres familias | calculado |
+| M42 permite a la vez fuerzas juntas y neutrinos ligeros | calculado, con masas elegidas |
+| una sola familia pesada | falla en M42 |
+| peso correcto de los neutrinos | falla en M42; estimación |
+| equilibrio completo | sin resolver |
+| el protón a salvo por una regla exacta | en teoría de partículas; en una cuerda, no |
+
+**Lo siguiente** es buscar otra cuerda con el número bajo, con una condición puesta la primera: una familia pesada y dos ligeras.
+
+## 29 de diciembre (octava entrada): una misma simetría puede hacer durar al protón y dejar casi sin peso a los neutrinos
 
 **En una frase.** En la cuerda M34 un solo valor decide a la vez lo despacio que se rompe el protón y lo poco que pesan los neutrinos; aun así M34 pasa a la reserva, porque sus partículas de más pesan demasiado y las tres fuerzas no se juntan.
 

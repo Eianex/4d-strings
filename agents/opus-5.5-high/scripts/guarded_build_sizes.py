@@ -22,6 +22,7 @@ from sixth_susy_engine import cubics
 from sixth_susy_parity import Even, parities
 
 C0, LO = np.log(.317 * G0), 1e-8
+UNIT = 1.94e17                                                       # GeV / g^2.  It gives the first value of a mass term one factor 0.317 g too many: see first_value.py (R10641)
 
 
 class Masses:
@@ -87,7 +88,7 @@ def error(sp, kY, ms, free=1., top_=5, x0=None):
     best = (9e9, 0, None)
     U = np.array([np.array(shifts(f"{s[0]} {s[1]:g}")) * 2 for s in sp])
     for x in np.arange(3, 36, 1.) if x0 is None else np.arange(x0 - 2, x0 + 2.1, .5):
-        t, M0 = top(x), 1.94e17 * 4 * np.pi / x
+        t, M0 = top(x), UNIT * 4 * np.pi / x
         m = np.array([M0 * (np.exp(s[3]) if s[3] is not None else np.exp((top_ + 1) * C0)) for s in sp])
         f = lambda z: np.maximum(0., np.log(t / np.clip(z, ms, t)) / 2 / np.pi)   # noqa: E731, B023
         lo, hi = f(m * free), f(np.array([z if q[3] is not None else ms for z, q in zip(m / free, sp, strict=True)]))   # no term up to top_: free below
@@ -101,7 +102,7 @@ def error(sp, kY, ms, free=1., top_=5, x0=None):
 def step(M, on, X, sp, kY, ms, x, free, top_, rad):
     """One linear programme: sizes X (1 + d), |d| <= rad, D = 0 kept, log masses linear in d; the masses then anywhere within the factor free.  Returns (predicted error, new X)."""
     n, K, B = len(on), len(sp), flat(M, on)
-    t, M0 = np.log(top(x)), np.log(1.94e17 * 4 * np.pi / x)
+    t, M0 = np.log(top(x)), np.log(UNIT * 4 * np.pi / x)
     U = np.array([np.array(shifts(f"{s[0]} {s[1]:g}")) * 2 for s in sp])
     cap, A, h = (t - np.log(ms)) / 2 / np.pi, [], []
     r = bare(x, ms) - x * np.array([kY, 1, 1])

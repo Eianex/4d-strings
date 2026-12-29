@@ -7992,7 +7992,7 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 
 - **Alcance: es sobre cuerdas que se pueden escribir así, no una ley de la cuerda** (R11053, R11054). Totales 3/36, 2/24 y 12/144 para la misma cuerda. En los estados que la supercuerda conserva, todos los sectores de las tres escrituras empiezan en 0. No cuenta contra M30.
 - **Lo que no depende de la escritura (R11055, R11056):** V + V′ = 24 + (1 + p) × F, si nada girado está bajo cero. 744 + 744 = 24 + 3 × 488; 744 + 312 = 24 + 4 × 258. Para 2 × 3, V′ = 24 + 12 F₁ − 4 F₂ − 3 F₃ + V. Vale en cualquier D y también para el 5: **no da D = 4**. Teorema relacionado: arXiv:1910.04947, solo resumen.
-- **M50, «signo y tercios» (R11049, R11050):** SO(16) × SO(16) en el toro con tercios en los tres planos y en los dos E₈. SU(6)² × SU(2)⁴ × U(1)², sin supersimetría, sin taquión a nivel árbol para ningún tamaño del toro, números netos múltiplos de 3, tres familias netas con cargas enteras en algunas lecturas. **Falla:** SU(6)² es demasiado; k_Y = 17/3; energía a un lazo sin calcular. El estado sin masa paga 0, no 1/6.
+- **M50, «signo y tercios» (R11049, R11050):** SO(16) × SO(16) en el toro con tercios en los tres planos y en los dos E₈. SU(6)² × SU(2)⁴ × U(1)², sin supersimetría, sin taquión a nivel árbol para ningún tamaño del toro, números netos múltiplos de 3, tres familias netas con cargas enteras en algunas lecturas. **Falla:** SU(6)² es demasiado; k_Y = 17/3; energía a un lazo, en la sección 434. El estado sin masa paga 0, no 1/6.
 - Con (1, 1, 2)/6 a la derecha: 1, 2, 4 o 5 familias (R11051). Una izquierda que no baja de cero excluye taquiones girados con cualquier derecha (R11052).
 
 | | impuesto | deducido u observado | contraejemplo o fallo |
@@ -8006,7 +8006,7 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 
 | cuerda | estado | motivo |
 |---|---|---|
-| M50 | candidato, laboratorio | fallos de arriba |
+| M50 | candidato entonces, laboratorio; en reserva en la sección 435 | fallos de arriba |
 | M50 con (1, 1, 2)/6 | en reserva | no da tres |
 | M20 y c 36 en D = 6 | apartadas | controles |
 | M48, M49 | candidatos entonces; apartados en la sección 431 | con lecturas corregidas |
@@ -8049,7 +8049,7 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 
 - De las 465 parejas de rotaciones completas de E₈, 31 tienen solo torres que suman y tres cumplen (b): SU(5)² dos veces, exp(2πiY) dos veces y la pareja de SU(9) con otro elemento de orden seis (R11225).
 - **Una regla para los tres pasos** con datos (torres, longitud) = (24, 24), (8, 12) y (8, 24). Con 8 y 12 no hay solución de torres que sumen: el paso 2 necesita fermiones (R11229).
-- **La materia (R11230, R11231):** en la cuerda de exp(2πiY) los 612 netos están un cuanto de fuerza rota por encima del suelo de su clase: 1, 1/6, 1/3, 1/2 en las clases 0, 1, 2, 3. En M51, 124 de 326; en M30, 280 de 424; ningún quark de las familias paga 1/6.
+- **La materia (R11230, R11231):** en la cuerda de exp(2πiY) los 612 netos están un cuanto de fuerza rota por encima del suelo de su clase: 1, 1/6, 1/3, 1/2 en las clases 0, 1, 2, 3. En M51, 124 de 326; en M30, 280 de 424; ningún quark de las familias paga 1/6. **CORRECCIÓN (sección 437): depende de la madre desde la que se escribe; en otras dos madres de esa cuerda, 0 de 612.**
 
 ## 428. Por qué un 3 (R11160 a R11171)
 
@@ -8110,16 +8110,162 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 
 | cuerda | estado | motivo |
 |---|---|---|
-| M51 | candidato | sección 431 |
-| M50 | candidato, laboratorio | sin cambio; `core-m50` en marcha |
+| M51 | candidato entonces; en reserva en la sección 436 | sección 431 |
+| M50 | candidato entonces, laboratorio; en reserva en la sección 435 | – |
 | M48, M49 | apartadas | k_Y; D = 0 |
 | A₂¹¹ 2·3·6 | en reserva | ilustración |
 | SU(3)⁷ | en reserva | top sin masa |
 | orden 4 y orden 8 (R11166, R11167, R11227) | apartadas | controles |
 
+## 433. Un techo para el espacio (R11285, R11286, R11290)
+
+`core_zero.py ladder`, repetido. Una operación g de orden N; ψ(N) = N ∏(1 + 1/p) maneras de cerrar.
+
+**Enunciado.** D − 2 ≤ 24 ÷ ψ(N), con D las dimensiones con movimiento libre en los dos lados. No cuenta hebras quietas.
+
+**Hipótesis, todas:** (a) g mueve todas las direcciones internas derechas (en los pasos 2 y 3, supercuerda a la derecha); (b) ninguna clase de g empieza bajo cero **a la izquierda**, antes de juntar los lados: más que no tener taquión; (c) los bloques del toro se transforman entre sí con una fase de orden finito. (b) es de la pareja cuerda y operación, no solo de la cuerda final.
+
+**Prueba nuestra.** El bloque izquierdo con g en el tiempo tiene peso −(D − 2)/2; lo interno, peso cero. Polos − ceros = (D − 2) ψ(N)/24. El vacío sin girar da un polo y solo uno. En palabras: cada dirección del espacio debe 1/24 en cada manera de cerrar, y la deuda total no pasa de 1.
+
+**Prueba de Astra (R2462, suya; [#1092](https://github.com/Eianex/4d-strings/pull/1092), `notes/astra-primitive-bound.md` en su rama).** Producto de los J bloques de pares primitivos, φ de ellos con el vacío: D − 2 ≤ 24 φ/J. Solo pide (b) a los pares primitivos y no promedia. J = φ ψ, rehecho en la prueba hasta N = 30.
+
+| orden | maneras | D − 2 ≤ | traza en el techo, 24 μ(N)/J (R2463, suya) | quién llega |
+|---|---|---|---|---|
+| 1 | 1 | 24 | 24 | bosónica, con taquión |
+| 2 | 3 | 8 | −8 | SO(16) × SO(16) |
+| 2 × 3 | 12 | 2 | +1 | M50 |
+| 4 | 6 | 4 | 0 | ninguna conocida aquí; en D = 4 hay una que no lo toca (R11327) |
+| 8, 9 | 12 | 2 | 0 | una de cada orden (R11327), sin espectro contado |
+| 11 | 12 | 2 | −1/5, imposible | ninguna |
+
+- La traza es la suma de fases en el primer nivel izquierdo. El +1 de M50 es su única torre neta de paso 1 (R11127).
+- Astra: orden par mayor que 2 y al menos un plano externo dejan 4, 6 y 8; techo tocado y traza distinta de cero dejan solo el 6, y D = 4 sin suponerlo. Las dos últimas están impuestas.
+- Con un signo y un giro primo de las seis direcciones que conserva una supercarga: 3 o 7, y (1 + 2)(1 + p) ≤ 12 deja el 3 (R11286).
+- **Primer fallo:** es un techo, no una igualdad.
+- **Si la clase a empieza en −E, el techo sube (R11322):** D − 2 ≤ (24/ψ)(1 + Σ veces × E), con veces 6, 3 y 2 para g, g² y g³ en orden seis. M30: 2 × 4 = 8. Contraejemplo a la versión «sin taquión»: E₈ × E₈ sobre T⁴/Z₆, clases −5/6, −2/3, −1/2, techo 18 y D = 6.
+- **Orden 8 con el signo como potencia de la operación: imposible (R11328).** Techo de g², o 61 bosones de fuerza con rango 16 u 8, que tiene que tener la misma paridad. Con el signo mezclado, (9, 3, 2)/8, existe.
+
+## 434. Los sectores girados suman cero (R11108, R11280 a R11289, R11320 a R11332)
+
+`core_zero.py` y `core_m50_energy.py`, repetidos. M50 y sus parientes: SO(16) × SO(16), tercios en los tres planos, un lazo.
+
+1. Los 24 términos girados con signo son imágenes de uno, sobre Γ₀(6): V_girada ∝ ∫ F Ḡ τ₂⁻³ (R11280).
+2. G = η₁² η₆³/(η₂ η₃⁶), un solo polo, donde el signo está en el espacio.
+3. Si nada girado baja de cero a la izquierda, F = F₀ = η₂² η₃³/(η₁ η₆⁶), un solo polo, el vacío (R11281).
+4. W: τ → (2τ − 1)/(6τ − 2) da F₀ → 4G, G → −F₀/2. Producto ÷ determinante = −1. La integral es menos ella misma: **cero** (R11282).
+
+El −1 pide 2 = −1 módulo 3 y un número impar de planos girados. Rehecho en la prueba con otro programa: órdenes en las puntas, intercambio e integral, cero con error < 10⁻⁴.
+
+- **Lista (R11283, numérico):** de 705 clases de una línea, 186 sin nada bajo cero y V_girada = 0; 519 con algo bajo cero y ninguna nula. Corrige la tabla de R11108: faltaban +0,0303, +0,1212 y +0,1189 M_s⁴ (R11289).
+- **Lectura (R11284, heurístico):** los puntos fijos no tienen tensión a un lazo. Sin razón conocida para exigirlo.
+- **Límites:** en D = 10 el factor es +1 y el signo pone toda la energía, +3,785 × 10⁻⁶ M_s¹⁰ (R11287). V(M50) = V(sin girar)/3 = +0,116 M_s⁴ en el punto E₆, dilatón libre (R11109). Con supersimetría la condición no distingue nada; M30 tiene sectores en −1/3 (R11288). Nada sobre dos lazos ni sobre (1, 1, 2)/6 sin supersimetría.
+- Antecedente: simetría de Atkin–Lehner, Moore 1987 (sin abrir); hep-th/9201028 y arXiv:2602.07113, abiertos: no puede tenerla la función entera. Aquí la tiene la parte girada. Sin búsqueda que permita decir que es nuevo.
+
+**Segunda revisión y otros órdenes (R11320 a R11332).** `core_tension.py`; otro agente de la línea, otra deducción. Confirma las dos pruebas. **CORRECCIÓN (R11321):** (D − 2)/2 impar no basta; la constante del intercambio tiene que ser real. En los órdenes 8 y 9 es imaginaria y no se anula nada.
+
+| giro | ¿techo? | ¿signo como paso propio? | tensión, M_s⁴ (R11329) |
+|---|---|---|---|
+| (2, 2, 2)/4 | no | sí | +0,0281 |
+| **(2, 2, 2)/6, M50** | **sí** | **sí** | **0** |
+| (7, 1, 2)/6 | sí | no | +0,0132 |
+| (2, 3, 3)/6 y (8, 3, 3)/6 | sí | no | +0,0202, solo la parte constante |
+| (9, 3, 2)/8 | sí | no | +0,0281 |
+| (10, 2, 4)/9 | sí | no hay signo | +0,0274 |
+
+- Clase: E₈ × E₈ con desplazamientos, toro girado igual en los dos lados, una operación; lista completa (R11327). Espectros sin contar.
+- En ella, tensión cero y nada bajo cero eligen signo por tercio (R11330). **La tensión cero está IMPUESTA** (R11326, heurístico): no es inconsistencia, los módulos sin girar no la cambian (R11323), el campo que hincha el punto fijo no recibe empuje a primer orden (R11324) y la energía total pequeña prefiere los órdenes 8 y 9 (R11331) o tensión negativa, 0,076 frente a 0,116.
+- **Cadena más corta (R11332, veredicto):** dato de materia y antimateria → D = 4; signo como paso propio y nada bajo cero (impuesto) → órdenes 4 y 2 × 3; tensión cero o techo tocado (impuesto) → 2 × 3.
+
+## 435. M50, publicada, y sus hijas (R11100 a R11111)
+
+`core_m50.py`: repetida la lista de 705 clases; las lecturas, los supervivientes y las dos líneas, no.
+
+- **M50 = arXiv:1407.6362, tabla Z₃, segunda fila** (R11100): 896 fermiones de Weyl y 369 escalares complejos en los dos.
+- Una línea de orden 3: 705 clases, 252 con color y débil separados, cargas enteras y tres familias, 25 de ellas sin nada girado bajo cero (R11101). Dos líneas con esa condición: 1829 y 112 (R11102).
+- La mejor: SU(3) × SU(2) × SU(2) × U(1)¹², seis dobletes de Higgs, masas directas de u, d y e; 102 fermiones cargados de más (R11103).
+- **Falla k_Y = 17/3** (hacen falta cerca de 1,3 con solo lo conocido, a un lazo); con cargas enteras y las dos fuerzas separadas a nivel 1 es la más corta (R11104).
+- Toda línea baja de cero el sector del signo enrollado (R11106): las hijas de tres familias tienen taquión con el toro pequeño (R11107).
+
+## 436. M51, en reserva (R11140 a R11149)
+
+Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confirma 358 campos, 326 netos, tres familias a niveles (2, 2, 10/3) y 12 bosones de fuerza.
+
+| campos por término | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|
+| invariantes de los 87 neutros | 3 | 4 | 0 | 18 como mucho | – | – |
+| F = 0 en el punto P | sí | sí, exacto | sí | sí, regla | sí, regla | sin calcular |
+
+- El punto de R10986 no aguanta los términos de cuatro campos; otros sí (R11143). Con seis, 235 = 0 en el único juego de números probado (R11144). P tiene 18 valores a cero.
+- Parejas ligeras en P: Q 1, u 1, d 5, e 4, dobletes 4 (exacto, hasta cuatro campos); Q 1, u 1, d 4, e 1, dobletes 1 como mínimo con hasta ocho valores (R11146).
+- **Fallo 1 (R11147):** el H_u que puede quedar ligero es el 17, sin girar; su primer término Q u H pide ocho valores.
+- **Fallo 2 (R11148):** ninguna carga discreta; u d d y Q L d con tres campos.
+- Ningún Q, u o d en la clase de g (R11149). El fallo «vacíos −1/2, −1/3, −1/2» **se retira**: una de sus madres tiene −1/6, −1/3, −1/2 (R11243). `core-441` la dejaba candidata; manda el resultado de `core-m51`.
+
+## 437. La regla del cuanto es de la escritura; las cuatro líneas, no (R11240 a R11252)
+
+`core_441.py run` y las partes `run`, `why` y `cubic` de `core_441_writings.py`, repetidas; el resto (`single`, `three`, `lines`, `best`), no.
+
+- **Cuatro madres con el mismo giro (0, 1, 1, 2)/6:** las líneas isótropas de sus 27 clases de orden 3 (R11241). Con dos opciones de orden 2, ocho madres. Las 441 filas son 88 cuerdas como poco.
+- **CORRECCIÓN de R11230 (R11242):** la cuerda de exp(2πiY) cumple la regla en 612, 612, 0 y 0 estados según la madre. R11231 vale solo para la madre guardada; desde E₈ × E₈ × E₆ M51 da 244 de 326.
+- Medida desde la madre dividida por h: 62 de 441 filas la cumplen, ninguna con tres familias (R11240). Desde E₈ × E₈ × E₆: 19 cuerdas, cinco con tres familias, 342, 344, 354, 355 y 366 (R11246), con k_Y = 17/3 y sin up directo (R11247): **apartadas**.
+- **Lo que es de la cuerda (R11244, simbólico, red E₆ con ese giro):** p² = 2 obliga a la etiqueta de orden 3 a ser nula o estar en una de cuatro líneas. Dos líneas distintas nunca suman cero: los tres campos de un término cúbico están en la misma. Prueba rehecha; 41 190 campos y 91 760 términos.
+- Todo campo cargado sin masa es una corriente rota de alguna de las ocho madres (R11245).
+- **CORRECCIÓN de la lectura de R10821 (R11250):** cinco cuerdas (25, 37, 43, 116, 229) con tres familias y **una** operación, que también toca E₆. La 43, en reserva: dos up y un down directos, k_Y = 17/3 (R11251).
+
+## 438. Gravedad, fuerzas y materia en una tabla (R11300 a R11312, R11340 a R11350)
+
+`core_source.py all`, repetido. Cuerda de exp(2πiY) en los dos E₈, 692 campos.
+
+| mitad izquierda | mitad derecha | quedan | qué son |
+|---|---|---|---|
+| espacio, fase 0 | plano quieto | 4 | gravitón, dilatón, axión |
+| fuerza, fase 0 | plano quieto | 340 | fuerzas |
+| fuerza, fase 1 o 2 | plano girado, fase contraria | 468 | 234 campos de materia |
+
+- Fases de las 496 direcciones: 92, 72, 90, 80, 90, 72. Astra (R2460, suyo; [#1091](https://github.com/Eianex/4d-strings/pull/1091)): en cada E₈ las 36 corrientes de fase 1 generan 45, 40, 45, 36 y 38; rehecho en la prueba. Antes de proyectar.
+- **Ninguna madre sola da toda la materia.** Cuatro fuerzas de origen E₈ × E₈ bastan: 234 + 242 + 242 + 234 − 90 − 80 − 90 = 692 (R11306). Entre las ocho madres no sobra ninguna: sin una faltan 144, 144, 72 o 72 campos (R11341). Los 2880 términos cúbicos son 4 × 720 (R11307). No confundir con las cuatro líneas: estas cuatro madres son dos líneas por las dos opciones de orden 2.
+- Las tres escrituras coinciden también en las interacciones: red comprobada en generadores (R11302, numérico) y supercorriente única a mano (R11303, R11304). Cierra lo que dejaba abierto R11003.
+- Lo que paga un campo depende de la madre: los 72 que pagan 1/6 en una pagan 1 en otra (R11309). El suelo −1/6 y sus torres siguen siendo de la cuerda (R11060).
+- SO(16) × SO(16): dos fuerzas de origen, E₈ × E₈ y SO(32), 256 + 256 (R11311). Dos y cuatro son dos ejemplos, no una ley.
+- **CORRECCIÓN de una sospecha nuestra (R11350): las cuatro madres no son el 1 + 3 de la ley.** `core_lines.py all`, repetido.
+
+| | maneras de cerrar | madres |
+|---|---|---|
+| orden 2 | 1 + 2 = 3 | 2; la tercera etiqueta da una red impar (R11346) |
+| orden 3, toro E₆ | 1 + 3 = 4 | 4 |
+| orden 3, toro SU(3)³ | 1 + 3 = 4 | 1 sin giro, de 40 líneas (R11345) |
+| orden 2 × 3, toro E₆ | 3 × 4 = 12 | 2 × 4 = 8 (R11347) |
+
+- No hay correspondencia natural: cambiar la lectura del toro de la hoja baraja los cierres y deja quieta cada madre; cambiar las etiquetas hace lo contrario (R11342). El cuarto viene de la red derecha, con parte de orden 27 (R11343, R11344).
+- **M30, por qué un solo up pesado (R11348).** Los dos Q ligeros están en la línea A, sin ningún u ni H_u; el pesado, en la D. 16 de 18 parejas Q u no tienen masa cúbica en ninguna escritura. Impuesto: el desplazamiento. **Contraejemplo a una regla general:** en M51 las líneas permitirían las masas ligeras (R11349).
+- Regla necesaria, no suficiente: alguna línea tiene que contener ese Q, un u y un H_u.
+- **Fallos:** seis familias; los ocho Q pesan igual a primer orden (R11310). Mecanismo conocido: hep-ph/0511035, arXiv:0905.3323, hep-th/9704113.
+
+## 439. La ley, estado a 29 de diciembre (integración 63)
+
+| paso | impuesto | observado | deducido | contraejemplo o fallo |
+|---|---|---|---|---|
+| 1. 24 ÷ 1 | cuerda bosónica | – | D ≤ 26 | taquión |
+| 2. 24 ÷ (1 + 2) | supercuerda a la derecha; nada bajo cero; todo lo interno gira | espín 1/2 | D ≤ 10 | el signo sí añade energía |
+| 3. 24 ÷ [(1 + 2) × (1 + 3)] | lo mismo, y las operaciones 2 y 3, o tensión cero | – | D ≤ 4; los tercios no añaden energía | órdenes 8 y 9, el mismo techo con tensión distinta de cero |
+| 4. D = 4 | un giro, supersimetría en el lado derecho (R10729) | materia distinta de su antimateria | D = 4 | M30 y M51 tienen clases bajo cero |
+
+| cuerda | estado | motivo |
+|---|---|---|
+| M43 | candidato, el mejor situado | tres familias, k_Y 5/3; dos up iguales, sin equilibrio resuelto |
+| M50 | en reserva, laboratorio | publicada; SU(6)², 17/3, dilatón libre |
+| hija de M50 con dos líneas | en reserva | 17/3; taquión con toro pequeño |
+| M51 | en reserva | sección 436 |
+| 43 | en reserva | 17/3 |
+| orden 9, SU(3)³ × SU(2) en cada E₈ | abierta | sin espectro; tensión +0,0274 |
+| 342, 344, 354, 355, 366 | apartadas | 17/3, sin up directo |
+| exp(2πiY) en los dos E₈ | en reserva, laboratorio | seis familias, sin jerarquía |
+
 ## Siguiente paso
 
-**Lo primero (la regla del cuanto con tres familias; `core-441`, en marcha, sin conclusiones).** En las 441 cuerdas guardadas: ¿en cuáles está **toda** la materia neta un solo cuanto por encima del suelo de su clase, y alguna tiene tres familias? Si la hay, sustituye a M51 como laboratorio de la ley. **(M51; `core-m51`, en marcha, sin conclusiones)** Con los valores 229 y 52 a cero, si F = 0 sobrevive a los términos de cuatro campos y qué parejas siguen ligeras. **(M50; `core-m50`, en marcha, sin conclusiones)** Romper SU(6)² con las tres familias; después, su energía a un lazo. **(Orden 4 y tres familias, libre)** En A₃ + A₃ y D₄ + 2A₁, con un solo giro de orden 4 a la derecha y sin desplazamientos extra, si caben exactamente tres familias del Modelo Estándar: un «no» general apoyaría el 3. **(El principio, libre, en papel)** Qué exigiría que un solo cuanto pague el vacío y que solo haya vibraciones libres.
+**Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
+
+Anteriores (29 de diciembre, decimoquinta entrada): **Lo primero (la regla del cuanto con tres familias; `core-441`, en marcha, sin conclusiones).** En las 441 cuerdas guardadas: ¿en cuáles está **toda** la materia neta un solo cuanto por encima del suelo de su clase, y alguna tiene tres familias? Si la hay, sustituye a M51 como laboratorio de la ley. **(M51; `core-m51`, en marcha, sin conclusiones)** Con los valores 229 y 52 a cero, si F = 0 sobrevive a los términos de cuatro campos y qué parejas siguen ligeras. **(M50; `core-m50`, en marcha, sin conclusiones)** Romper SU(6)² con las tres familias; después, su energía a un lazo. **(Orden 4 y tres familias, libre)** En A₃ + A₃ y D₄ + 2A₁, con un solo giro de orden 4 a la derecha y sin desplazamientos extra, si caben exactamente tres familias del Modelo Estándar: un «no» general apoyaría el 3. **(El principio, libre, en papel)** Qué exigiría que un solo cuanto pague el vacío y que solo haya vibraciones libres.
 
 Anteriores (29 de diciembre, decimocuarta entrada): **Lo primero (los dos grupos y el espacio; `core-match`, en marcha, sin conclusiones).** ¿Qué obliga a que las torres de paso 1 que sobran, 8 − 3 − 3 = 2, sean las direcciones del espacio? Si nada, el 2 del tercer paso es una coincidencia. **(M50; `core-m50`, en marcha, sin conclusiones)** ¿Puede una línea de Wilson de orden 3 romper SU(6)² hasta el color y la fuerza débil sin bajar de cero ningún sector izquierdo y con las tres familias? Después, su energía a un lazo. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Tres familias, k_Y/k₂ = 5/3, campos que unan las copias y masa up a primer orden. **(2 × 3 frente a 3, libre)** Un hecho observado que separe M20 de M30 y M48; empezar por charm distinto de top (R9446). **(Regla de fuerzas, libre, en papel)** Una versión de R11055 que distinga las direcciones de espacio de las de carga.
 

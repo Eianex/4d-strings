@@ -254,3 +254,7 @@ En paralelo, en papel: ¿alguna condición pide el segundo elemento de orden 3?
 - **Corrección de `core-level2` (R10982): M49 no llega a las fuerzas conocidas.** En la sección 5.3 solo se comprobó D = 0 para las cargas conmutantes. Con el grupo entero, los campos que unen las dos copias de la fuerza débil valen cero. M49 pasa a **apartada**.
 - M48 tiene puntos con D = 0 completo y F = 0 a orden cúbico con solo las fuerzas conocidas (R10981). Pasa a **apartada** porque con k_Y = 17/3 y sin parejas Q de más los acoplos no casan (R10980).
 - La fila 271 de la misma lista, M51, es la candidata (R10986).
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- **Corrección de `core-441` (R11250):** «el tres no sale de g» vale si g no toca el E₆. Cinco cuerdas con tres familias salen de una sola operación que también lo toca.

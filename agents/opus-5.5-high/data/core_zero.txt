@@ -1,0 +1,52 @@
+== forms
+F0 {2: 2, 1: -1, 6: -6, 3: 3} weight -1 {'unturned, sign in time (oo)': '-1', 'turned and sign (0)': '0', 'turned, no sign (1/2)': '0', 'sign only (1/3)': '0'}
+G {1: 2, 2: -1, 3: -6, 6: 3} weight -1 {'unturned, sign in time (oo)': '0', 'turned and sign (0)': '0', 'turned, no sign (1/2)': '0', 'sign only (1/3)': '-1'}
+P0 {3: 2, 6: -1, 1: -6, 2: 3} weight -1 {'unturned, sign in time (oo)': '0', 'turned and sign (0)': '-1', 'turned, no sign (1/2)': '0', 'sign only (1/3)': '0'}
+P1/2 {6: 2, 3: -1, 2: -6, 1: 3} weight -1 {'unturned, sign in time (oo)': '0', 'turned and sign (0)': '0', 'turned, no sign (1/2)': '-1', 'sign only (1/3)': '0'}
+M50 left block / F0: [1.+0.j 1.+0.j 1.+0.j]
+right block / G: [-2.+0.j -2.-0.j -2.+0.j]
+F0(W t)(6t - 2)/G(t) = [4.-0.j 4.-0.j 4.-0.j]  G(W t)(6t - 2)/F0(t) = [-0.5+0.j -0.5-0.j -0.5-0.j]  product / det = [-1.+0.j -1.-0.j -1.-0.j]
+== zero
+constant terms [240.000293  15.        24.      ]
+30 nodes: L(F0), L(P0), L(P1/2) = [1.09719211e-06+6.47158443e-08j 7.86920080e+00-1.69297643e-12j
+ 2.05935434e+01+1.01825318e-11j]
+44 nodes: L(F0), L(P0), L(P1/2) = [1.09996519e-06+5.46266301e-08j 7.86920080e+00+9.45881395e-13j
+ 2.05935434e+01-2.67960507e-12j]
+M50: V_turned / M_s^4 = 2.3525464817995974e-10
+== classes
+basis: F0; pole of order 1..4 at 0 (left energy -1/6 .. -2/3, sector 1); order 1, 2 at 1/2 (-1/3, -2/3, sector 2)
+constants [240.  15.   7.   6.   5.  24.  34.] 
+L [1.0000000e-06 7.8692010e+00 3.2276920e+00 2.5734970e+00 2.3015910e+00
+ 2.0593543e+01 1.5277648e+01]
+largest misfit (fit, leading 1, whole poles) 9.301204133177276e-10
+floors ('-1/2', '0'): poles (216, -1458, 1458, 0, 0, 0): 7 classes, constant -1348, V_turned / M_s^4 = +0.159536
+floors ('-1/3', '-1/3'): poles (-180, 324, 0, 0, 9, 0): 7 classes, constant -16, V_turned / M_s^4 = -0.039640
+floors ('-1/3', '0'): poles (-90, 162, 0, 0, 0, 0): 22 classes, constant -16, V_turned / M_s^4 = -0.039640
+floors ('-1/3', '0'): poles (-72, 162, 0, 0, 0, 0): 45 classes, constant -196, V_turned / M_s^4 = -0.009346
+floors ('-1/3', '0'): poles (-18, 162, 0, 0, 0, 0): 19 classes, constant -736, V_turned / M_s^4 = +0.081538
+floors ('-1/6', '-1/3'): poles (36, 0, 0, 0, -9, 0): 45 classes, constant -376, V_turned / M_s^4 = +0.020949
+floors ('-1/6', '-1/3'): poles (144, 0, 0, 0, -9, 0): 7 classes, constant -1456, V_turned / M_s^4 = +0.202715
+floors ('-1/6', '0'): poles (18, 0, 0, 0, 0, 0): 121 classes, constant -340, V_turned / M_s^4 = +0.030294
+floors ('-1/6', '0'): poles (36, 0, 0, 0, 0, 0): 85 classes, constant -520, V_turned / M_s^4 = +0.060589
+floors ('-1/6', '0'): poles (72, 0, 0, 0, 0, 0): 35 classes, constant -880, V_turned / M_s^4 = +0.121178
+floors ('0', '-1/3'): poles (0, 0, 0, 0, 9, 0): 80 classes, constant -304, V_turned / M_s^4 = +0.039640
+floors ('0', '-1/3'): poles (0, 0, 0, 0, 27, 0): 3 classes, constant -592, V_turned / M_s^4 = +0.118920
+floors ('0', '0'): poles (0, 0, 0, 0, 0, 0): 186 classes, constant -160, V_turned / M_s^4 = +0.000000
+floors ('1/3', '-2/3'): poles (0, 0, 0, 0, 63, -81): 1 classes, constant 668, V_turned / M_s^4 = +0.012812
+floors ('1/6', '-1/3'): poles (0, 0, 0, 0, -9, 0): 42 classes, constant -16, V_turned / M_s^4 = -0.039640
+classes with a turned sector below zero and V_turned = 0: 0
+== ladder
+largest D with no class of the operation below zero on the left: D - 2 <= 24/psi(N)
+  order 1: psi 1, D - 2 <= 24
+  order 2: psi 3, D - 2 <= 8
+  order 3: psi 4, D - 2 <= 6
+  order 4: psi 6, D - 2 <= 4
+  order 5: psi 6, D - 2 <= 4
+  order 6: psi 12, D - 2 <= 2
+  order 8: psi 12, D - 2 <= 2
+  order 9: psi 12, D - 2 <= 2
+  order 10: psi 18, D - 2 <= 4/3
+  order 11: psi 12, D - 2 <= 2
+  order 14: psi 24, D - 2 <= 1
+D = 10: product of the two exchange factors / det^4 = [1.-0.j 1.+0.j] (+1: no zero; D = 4 gives -1)
+D = 10: N_b - N_f = -2112.0  integral (-725.967176-0j)  V / M_s^10 = 3.7851954194254077e-06

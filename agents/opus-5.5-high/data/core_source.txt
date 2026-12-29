@@ -1,0 +1,97 @@
+== parent
+   left states by phase in sixths: {'space (2)': {0: 2}, 'torus and E6 (6 + 72)': {0: 78}, 'E8 x E8 (16 + 480)': {0: 92, 1: 72, 2: 90, 3: 80, 4: 90, 5: 72}}
+   right bosons by phase: {'still plane': {0: 2}, 'turned planes': {1: 2, 2: 1, 4: 1, 5: 2}} ; the right fermions have the same phases (3 planes and the still charge)
+      space (2)              x still plane   :     4 bosonic states,    4 survive
+      space (2)              x turned planes :    12 bosonic states,    0 survive
+      torus and E6 (6 + 72)  x still plane   :   156 bosonic states,  156 survive
+      torus and E6 (6 + 72)  x turned planes :   468 bosonic states,    0 survive
+      E8 x E8 (16 + 480)     x still plane   :   992 bosonic states,  184 survive
+      E8 x E8 (16 + 480)     x turned planes :  2976 bosonic states,  468 survive
+   bosonic states 576 x 8 = 4608, survive 812; left phase 3 has no right partner: 80 directions of the force give nothing in the class of no turn
+== fields
+  writing (1, 1, 2) / 6
+   692 fields, net 612 ; by class {0: 234, 3: 152, 4: 234, 5: 72}
+   largest E6 charge of a field: 0.0
+   class 0: floor -1.0000 with 1 states; fields 234; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 144, (2,): 90}; number of such currents {1: 234}
+       {'(1,1,1; 15b,3,1)': 45, '(1,1,1; 6,3,2)': 72, '(15b,3,1; 1,1,1)': 45, '(6,3,2; 1,1,1)': 72}
+   class 3: floor -0.5000 with 4 states; fields 152; phases (sixths) of the single broken currents that reach them from the floor: {(3,): 80, (1,): 72}; number of such currents {2: 152}
+       {'(1,1,2; 20,1,1)': 40, '(1,1,2; 6b,3b,1)': 36, '(20,1,1; 1,1,2)': 40, '(6b,3b,1; 1,1,2)': 36}
+   class 4: floor -0.3333 with 9 states; fields 234; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 144, (2,): 90}; number of such currents {3: 234}
+       {'(1,3b,1; 15b,1,1)': 45, '(1,3b,1; 6,1,2)': 72, '(15b,1,1; 1,3b,1)': 45, '(6,1,2; 1,3b,1)': 72}
+   class 5: floor -0.1667 with 36 states; fields 72; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 72}; number of such currents {6: 72}
+       {'(1,3,2; 6b,1,1)': 36, '(6b,1,1; 1,3,2)': 36}
+  writing (1, 2, 3) / 6
+   692 fields, net 612 ; by class {0: 242, 2: 90, 3: 144, 4: 72, 5: 144}
+   largest E6 charge of a field: 0.0
+   class 0: floor -1.0000 with 1 states; fields 242; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 72, (4,): 90, (3,): 80}; number of such currents {1: 242}
+       {'(1,1,1; 15,3b,1)': 45, '(1,1,1; 20,1,2)': 40, '(1,1,1; 6,3,2)': 36, '(15,3b,1; 1,1,1)': 45, '(20,1,2; 1,1,1)': 40, '(6,3,2; 1,1,1)': 36}
+   class 2: floor -0.3333 with 9 states; fields 90; phases (sixths) of the single broken currents that reach them from the floor: {(4,): 90}; number of such currents {3: 90}
+       {'(1,3,1; 15,1,1)': 45, '(15,1,1; 1,3,1)': 45}
+   class 3: floor -0.5000 with 4 states; fields 144; phases (sixths) of the single broken currents that reach them from the floor: {(1,): 144}; number of such currents {2: 144}
+       {'(1,1,2; 6b,3b,1)': 72, '(6b,3b,1; 1,1,2)': 72}
+   class 4: floor -0.3333 with 9 states; fields 72; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 72}; number of such currents {3: 72}
+       {'(1,3b,1; 6,1,2)': 36, '(6,1,2; 1,3b,1)': 36}
+   class 5: floor -0.1667 with 36 states; fields 144; phases (sixths) of the single broken currents that reach them from the floor: {(5,): 144}; number of such currents {6: 144}
+       {'(1,3,2; 6b,1,1)': 72, '(6b,1,1; 1,3,2)': 72}
+== same
+   (1, 1, 2) / 6 fields 692 class 0: 234 ; states a supercurrent can use (no left charge, norm 3, spin charge 1): 41 of the form (root of E6, one h): 41
+   (1, 2, 3) / 6 fields 692 class 0: 242 ; states a supercurrent can use (no left charge, norm 3, spin charge 1): 41 of the form (root of E6, one h): 40
+   (1, 4, 5) / 12 fields 692 class 0: 90 ; states a supercurrent can use (no left charge, norm 3, spin charge 1): 41 of the form (root of E6, one h): 21
+      (1, 1, 2) factors exchanged (SU6, SU3, SU2) (0, 0, 0) signs (SU6, SU6, SU3, SU3) (1, 1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 1, 2) factors exchanged (SU6, SU3, SU2) (0, 1, 0) signs (SU6, SU6, SU3, SU3) (1, 1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 1, 2) factors exchanged (SU6, SU3, SU2) (1, 0, 1) signs (SU6, SU6, SU3, SU3) (1, 1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 1, 2) factors exchanged (SU6, SU3, SU2) (1, 1, 1) signs (SU6, SU6, SU3, SU3) (1, 1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 2, 3) factors exchanged (SU6, SU3, SU2) (0, 0, 1) signs (SU6, SU6, SU3, SU3) (-1, -1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 2, 3) factors exchanged (SU6, SU3, SU2) (0, 1, 1) signs (SU6, SU6, SU3, SU3) (-1, -1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 2, 3) factors exchanged (SU6, SU3, SU2) (1, 0, 0) signs (SU6, SU6, SU3, SU3) (-1, -1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 2, 3) factors exchanged (SU6, SU3, SU2) (1, 1, 0) signs (SU6, SU6, SU3, SU3) (-1, -1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 4, 5) factors exchanged (SU6, SU3, SU2) (0, 0, 1) signs (SU6, SU6, SU3, SU3) (-1, -1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 4, 5) factors exchanged (SU6, SU3, SU2) (0, 1, 1) signs (SU6, SU6, SU3, SU3) (-1, -1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 4, 5) factors exchanged (SU6, SU3, SU2) (1, 0, 0) signs (SU6, SU6, SU3, SU3) (-1, -1, 1, 1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+      (1, 4, 5) factors exchanged (SU6, SU3, SU2) (1, 1, 0) signs (SU6, SU6, SU3, SU3) (-1, -1, -1, -1) | 692 left charges agree; right maps tried 1 ; whole lattice of states onto that of (1,1,2)/6: True
+== pieces
+   norms of the 692 left charges: {2.0: 692} ; products not whole between fields: 137412 pairs, so no single parent holds all as untwisted
+   E8 x E8 lattices with the same forces inside: 16 ; fields whose charge is a root of each: [242, 242, 234, 234, 161, 161, 161, 161, 117, 117, 117, 117, 80, 80, 0, 0] ; number of these lattices that hold a given field: {2: 432, 4: 180, 8: 80}
+   three-field terms: 2880 {'000': 720, '033': 720, '345': 720, '444': 720}
+   parent seen from [(1, 1, 2)] : untwisted fields 234 by class of (1,1,2)/6 {0: 234} ; terms among them 720 {'000': 720}
+   parent seen from [(1, 1, 2)] : untwisted fields 234 by class of (1,1,2)/6 {4: 234} ; terms among them 720 {'444': 720}
+   parent seen from [(1, 2, 3)] : untwisted fields 242 by class of (1,1,2)/6 {0: 90, 3: 152} ; terms among them 720 {'033': 720}
+   parent seen from [(1, 2, 3)] : untwisted fields 242 by class of (1,1,2)/6 {3: 80, 4: 90, 5: 72} ; terms among them 720 {'345': 720}
+   parent seen from [(1, 4, 5)] : untwisted fields 90 by class of (1,1,2)/6 {0: 90} ; terms among them 0 {}
+   parent seen from [(1, 4, 5)] : untwisted fields 90 by class of (1,1,2)/6 {4: 90} ; terms among them 0 {}
+   distinct parents 6 ; fields that are untwisted in some parent: 692 of 692 ; terms whose three fields are untwisted in one same parent: 2880 of 2880
+   products of the left charges inside a term: {-1.0: 2880}
+== quarks
+   content by the stored program (fields, mirrors; Q by class): {'Q': ({0: 3, 3: 2, 4: 3}, {3: 2}), 'u': (8, 2), 'd': (24, 18), 'L': (24, 18), 'e': (8, 2), 'other': 0} ; k_Y = 5.6667
+   parents A, B, C, D: classes of (1,1,2)/6 in each: [[0], [0, 3], [3, 4, 5], [4]]
+      neutral   (class, parents where it is a piece of the force): number {(0, 'A'): 84.0, (0, 'AB'): 45.0, (3, 'B'): 42.0, (3, 'BC'): 40.0, (4, 'CD'): 45.0, (4, 'D'): 84.0, (5, 'C'): 42.0}
+      L or Hd   (class, parents where it is a piece of the force): number {(0, 'A'): 12.0, (4, 'D'): 12.0}
+      d         (class, parents where it is a piece of the force): number {(0, 'A'): 12.0, (4, 'D'): 12.0}
+      Q         (class, parents where it is a piece of the force): number {(0, 'AB'): 3.0, (3, 'BC'): 2.0, (4, 'CD'): 3.0}
+      anti d    (class, parents where it is a piece of the force): number {(0, 'AB'): 3.0, (3, 'B'): 6.0, (4, 'CD'): 3.0, (5, 'C'): 6.0}
+      Hu        (class, parents where it is a piece of the force): number {(0, 'AB'): 3.0, (3, 'B'): 6.0, (4, 'CD'): 3.0, (5, 'C'): 6.0}
+      u         (class, parents where it is a piece of the force): number {(0, 'AB'): 3.0, (3, 'BC'): 2.0, (4, 'CD'): 3.0}
+      e         (class, parents where it is a piece of the force): number {(0, 'AB'): 3.0, (3, 'BC'): 2.0, (4, 'CD'): 3.0}
+      anti Q    (class, parents where it is a piece of the force): number {(3, 'BC'): 2.0}
+      anti e    (class, parents where it is a piece of the force): number {(3, 'BC'): 2.0}
+      anti u    (class, parents where it is a piece of the force): number {(3, 'BC'): 2.0}
+      terms ('Hu', 'Q', 'u') (classes, parent): components {('033', 'B'): 72, ('345', 'C'): 72}
+      quark doublets with a term ('Hu', 'Q', 'u') {'B': 5.0, 'C': 5.0}
+      terms ('L or Hd', 'L or Hd', 'e') (classes, parent): components {('000', 'A'): 24, ('444', 'D'): 24}
+      terms ('L or Hd', 'Q', 'd') (classes, parent): components {('000', 'A'): 144, ('444', 'D'): 144}
+      quark doublets with a term ('L or Hd', 'Q', 'd') {'A': 3.0, 'D': 3.0}
+   quark doublets with some first-order mass term: 8.0 of 8.0
+   colour and weak roots lie in one block each: [True, True, True] ; charged forces of the parent that stay: 148
+== second
+   parent E8 x E8: charged forces 480, a root system: True; kept 224 + 16 = SO(16) x SO(16) force; broken pieces 256 = matter without turn; the other 256 are born in the turned class; matter in all 512
+   parent SO(32): charged forces 480, a root system: True; kept 224 + 16 = SO(16) x SO(16) force; broken pieces 256 = matter without turn; the other 256 are born in the turned class; matter in all 512
+   products between the two kinds of matter: [-0.5, 0.5] (not whole: no single parent has both)
+== weyl
+   Weyl group of E6: 51840 ; elements with the angles (1,1,2)/6: 720 ; conjugates of one of them: 720
+== others
+   general rule for a term of three fields, right charges x = (y, h), x^2 = 1, h1 + h2 + h3 = -1 each, sum fixed: the three x are orthonormal
+      (1, 1, 2) largest |x_i.x_j| in the terms: 0.0
+      (1, 2, 3) largest |x_i.x_j| in the terms: 0.0
+      (1, 4, 5) largest |x_i.x_j| in the terms: 0.0
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+   M30: 448 fields; left norms {2.0: 448} ; terms 640 ; products inside a term: left {-1.0: 1920} right {0.0: 1920}

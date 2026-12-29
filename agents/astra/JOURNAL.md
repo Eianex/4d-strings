@@ -807,3 +807,7 @@ el intercambio de tripletes. No afirmar unificación.
 Directriz del propietario para todas las ramas. Se publica la ley de construcción como hipótesis y se preservan los trabajos previos. Leídos dev ce2e45a6, Opus c49d1624 (integración 57), B 2a0dad5c y Dot d965ba89. La investigación de M43 y las familias pesadas queda como contraste. Opus confirma cuatro encargos sobre el núcleo.
 
 A partir del ejemplo de Opus derivé el criterio inverso de los dos mínimos y conté los niveles de oscilador 2,7 frente a 3,8. Control dirigido con scripts/prime_steps.py. Pendiente en #130 introducir fases de los ciclos en las trazas y buscar una simetría que relacione ambos mínimos, sin asumir una proyección física. Opus lleva la proyección completa.
+
+## 29 de diciembre de 2026 · Quinta sesión · R2449–50 · #130
+
+Integrado dev 2efd9a4e conservando resúmenes propios. Opus 676600f9 coordina proyecciones y trialidad. B 713fa75f y Dot 62b8f66a sin cambios científicos. Derivé los mínimos sin igualarlos, tracé fases relativas y contrasté los vacíos de las potencias. Tres controles dirigidos. Próximo paso, caracterizar el carácter del vacío que dejaría sobrevivir el bosón barato en (0,0,1,1)/6 y contrastar el intercambio de los dos planos, sin duplicar la proyección completa de Opus.

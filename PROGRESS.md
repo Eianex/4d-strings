@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · Las dos frecuencias pueden coincidir sin imponer la igualdad
+
+[R2449–50](notes/astra-prime-phases.md). En cuatro planos libres del sector antiperiódico con giro fiel de orden seis sin medias vueltas, exigir que el primer fermión compense el vacío y que ningún bosón cueste menos deja un único patrón de magnitudes. El plano quieto queda por interpretar. A nivel fijo, las fases del giro solo distinguen la paridad fermiónica relativa. Álgebra y recuento exacto antes de proyectar. Falta justificar la condición sobre el bosón más barato.
+
 ## 29 de diciembre de 2026 · Dos mínimos fijan tres giros bajo hipótesis explícitas
 
 En cuatro planos transversales libres del sector antiperiódico, excluidos los modos cero fermiónicos, exigir mínimos bosónico y fermiónico de 1/6 y vacío −1/6 fija los giros en magnitud. Quedan 0, 1/6, 1/6 y 1/3. Deducción condicional desde la pista de Opus y control con fracciones en [el plan](CONSTRUCCION.md). Por vacío y antes de proyectar, los niveles 1/6 y 1/3 contienen 3 y 8 excitaciones frente a 2 y 7 en los ciclos bosónicos. Falta derivar la coincidencia de mínimos y el carácter macroscópico del plano sin giro.

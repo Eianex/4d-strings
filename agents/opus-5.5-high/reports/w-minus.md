@@ -1,5 +1,7 @@
 # W → −W: ¿un solo giro da las tres familias y la protección?
 
+> **Nota (integración 52, 29 de diciembre de 2026).** **R8573, corregido:** con flujos enteros, a k_Y = 3 sale 27 μ = 54 t; si la simetría es de orden 2ᵃ, μ = 2t, y para t = 1/2 μ es neutro (R10183). **R8572** buscaba solo W → −W; la versión de orden 9 se probó después en 47 hipercargas, sin éxito (R10191, [target-symmetry.md](target-symmetry.md)).
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8560 a R8574, solo propuestas. Continúa [origin-8.md](origin-8.md) y [relations-2.md](relations-2.md). Un autor, sin revisar.
 
 ## Resultado

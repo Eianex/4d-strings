@@ -5520,3 +5520,146 @@ def test_r10080_r10168_stored_data_of_integration_51():
     reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
     for name in ("m1-joint", "su5su2-b", "nosusy-flipped", "su5su2", "m27-higgs", "m1-exact"):
         assert "ntegración 51" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10020_r10229_stored_data_of_integration_52():
+    """Integration 52: M30, the protected classes of M14, light masses and the wanted symmetry."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    # R10020 to R10023: funnel, first-order ranks and the forces with every mass fixed
+    six = _stored("sixth_susy")
+    assert six["funnel E8xE8xE6"]["three net complete families"] == 0
+    assert six["funnel N(E6^4)-A2 (shifts V)"]["three net complete families"] == 2592
+    ranks = {s["label"]: s["ranks"] for s in six["strings"]}
+    assert ranks == {"S1": [1, 1, 1], "S2": [1, 0, 1], "S3": [1, 0, 1], "S4": [1, 0, 0]}
+    assert six["strings"][0]["V"] == [0, 23, 37, 3, 15]
+    misses = six["forces with all masses fixed by the vacuum, misses in 1/alpha"]
+    assert min(abs(x) for x in misses["S1"]["best"]) > 2
+    # R10120 to R10123: classes 61 and 69 of M14 with every field on
+    orders = _stored("m14_vacuum_orders")
+    for name in ("class 61, every field on", "class 69, every field on"):
+        r = orders[name]
+        assert r["extra U(1) left (acting on matter, all)"] == [0, 0]
+        assert r["fields on"] == r["fields that D = 0 keeps on"]
+    classes = _stored("m14_vacuum_classes")
+    found = {s["key"]: s["higgs"][0] for s in classes["sets of M14"]}
+    assert found["class 61, all 46"]["ranks (u, d, e)"] == [3, 3, 1]
+    assert found["class 69, all 44"]["ranks (u, d, e)"] == [2, 2, 1]
+    assert all(h["seesaw rank"] == 1 for h in found.values())
+    table = [t for v in classes["characters"].values() for t in v["table"]]
+    assert sum(t[-1] for t in table) == 489 and max(sum(t[1:5]) for t in table) == 10
+    assert not any(t[1:4] == [3, 3, 3] for t in table)
+    # R10125 to R10127
+    control = [r for r in _stored("m14_vacuum_control") if r["every pair of"] == "Q"]
+    assert control and all(r["result"] == "no set" for r in control)
+    runs = [r for r in _stored("m14_vacuum_search")["runs"] if r["run"] == "full"]
+    assert len(runs) == 5 and all(r["result"] == "none" for r in runs)
+    points = _stored("m14_vacuum_points")
+    assert all(float(d["V"]) < 1e-138 for d in points["class 61, families, H_u 68.1"]["draws"])
+    # R10220, R10226, R10228, R10229: powers of m_S / M
+    light = _stored("light_masses_classes")
+    rows = [(k, r) for k, v in light["strings"].items() for r in v["rows"]]
+    one = [x for x in rows if max(map(max, x[1]["powers of the masses"].values())) <= 1]
+    safe = {(k, r["character"]): r for k, r in one if r["p of the d exchange"] >= 1}
+    assert [len(rows), len(one), len(safe)] == [348, 40, 4]
+    r61 = safe["40658D881442", 61]
+    powers = {"up": [0, 0, 0], "down": [0, 0, 0], "leptons": [0, 1, 1]}
+    assert r61["powers of the masses"] == powers
+    assert [r61["least k of udd"], r61["least k of QdL"]] == [1, 0]
+    whole = dict.fromkeys(powers, [0, 0, 0])
+    assert safe["16379E18B17C", 1]["powers of the masses"] == whole | {"down": [0, 0, 1]}
+    m1 = light["M1 sets of m1-joint"]
+    charged = [max(max(s["powers of the masses"][k]) for k in powers) for s in m1]
+    assert len(m1) == 80 and min(charged) == 2
+    assert sum(s["least k of udd"] == s["least k of QdL"] == 9 for s in m1) == 53
+    # R10223: the bound on lambda' from the limits used by the line (GeV)
+    assert abs(8e-33 * 4e17 * 5e11 / 1.6e-3 - 1) < 0.01
+    # R10180 to R10182: a neutral mu asks for B t whole
+    b = {"5/3": 4, "2": 162, "8/3": 22, "3": 54, "11/3": 28, "14/3": 34, "17/3": 10}
+    assert [k for k, x in b.items() if (Fraction(x, 3)).denominator == 1] == ["2", "3"]
+    algebra = [x for x in _stored("target_symmetry_algebra") if not x["pairs"]]
+    small = {(x["N"], x["t"], x["SU(5) form"]) for x in algebra if x["N"] <= 6}
+    assert small == {(4, "1/2", True)} and {x["kY"] for x in algebra} == set(b)
+    assert {x["kY"] for x in algebra if x["N"] == 9} == {"2", "3"}
+    # R10189, R10191
+    scan, nine = _stored("target_symmetry_scan"), _stored("target_symmetry_order9")
+    assert len(scan) == 217 and not any(x["good"] for x in scan)
+    assert len(nine) == 47 and {x["whole-number problem"] for x in nine} == {"unsat"}
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    names = "sixth-susy m14-vacuum light-masses target-symmetry m1-joint controlled-sets"
+    for name in names.split():
+        assert "ntegración 52" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10140_r10309_stored_data_of_integration_53():
+    """Integration 53: charges of the 43 A2^3 strings and what the hidden groups can fix."""
+    from pathlib import Path
+
+    # R10142, R10143: 20 of 43 pass by charges, five with small neutrino masses and no excess
+    table = _stored("charges_first")
+    good = {k for k, v in table.items() if any(c["mu allowed"] == "yes" for c in v["classes"])}
+    failed = {k: v["characters"] for k, v in table.items() if k not in good}
+    top = "no cubic top with the light phases"
+    assert (len(table), len(good)) == (43, 20)
+    assert sum(not v for v in failed.values()) == 18
+    assert sum(set(v) == {"characters", top} for v in failed.values()) == 3
+    assert sum("a U(1) left" in v for v in failed.values()) == 2
+    small = {
+        k
+        for k in good
+        for c in table[k]["classes"]
+        if (c["kind"], c["net N"], c["mu allowed"]) == ("baryon triality", 0, "yes")
+    }
+    assert small == {"27", "47", "36ABA3070535", "C14C91A0588D", "847A0ABC2637"}
+    # R10144, R10145
+    sizes = _stored("charges_first_sizes")
+    both = []
+    for row in sizes["M2 class tests"]:
+        for h in row["higgs"]:
+            if h["seesaw rank"] == 2 and h["classes of the three light Q"] < 3:
+                both.append((len(row["names"]), h["ranks (u, d, e)"]))
+    assert both == [(19, [2, 3, 3])]
+    ends = {
+        (k, x["fields"]): x.get("with forces", x["without forces"])[0]
+        for k, v in sizes["sizes"].items()
+        for x in v
+    }
+    assert {k for k, v in ends.items() if v == "none"} == {
+        ("847A0ABC2637", 39),
+        ("847A0ABC2637", 45),
+        ("36ABA3070535", 35),
+    }
+    assert "yes" not in ends.values()
+    # R10260 to R10268
+    hidden = _stored("hidden_scale")
+    for name, miss in (("M30", 0.0), ("M31", 5.3)):
+        e6 = [f for f in hidden["groups"][name]["factors"] if f["C"] == 12]
+        assert len(e6) == 1 and e6[0]["2T"] == 0 and e6[0]["level"] == 1
+        curve = hidden["window"][name]["c = 1"]["least miss of the forces anywhere on the curve"]
+        assert curve["miss"] == miss
+    join = hidden["window"]["M30"]["c = 1"]["forces within 0.3"]
+    assert join["x"][1] == 7.5 and join["log10 m_S"][0] == 16.6
+    points = [x["c = 1, last octet at m_S"] for x in hidden["string 56"]["points"]]
+    assert len(points) == 6 and min(x[0] for x in points) > 3.3
+    assert 12 < min(x[2] for x in points) and max(x[2] for x in points) < 13.4
+    one = {c: hidden["higgs"]["groups"]["M30"][f"C {c}, c 1, forces within 0.3"] for c in (5, 6)}
+    assert one[5] and not one[6]
+    samples = [x for x in hidden["higgs"]["higgs"]["M30"] if x["points"]]
+    assert sum(x["points"] for x in samples) == 105
+    assert all(x["points"] == x["Higgs mass possible"] for x in samples)
+    # R10300, R10303, R10304, R10308
+    dilaton = _stored("dilaton_target")
+    lists = [v for v in dilaton["filter"].values() if isinstance(v, list)]
+    pairs = [x for v in lists for x in v if "least T2" in x]
+    assert len({(x["fast"], x["slow"]) for x in pairs}) == 112
+    assert all(abs(t / x["3 (C2 - C1)"] - 1) < 0.01 for x in pairs for t in x["least T2"])
+    for x in dilaton["checks of the minimum"].values():
+        assert abs(x["V / m_3/2^2 M_P^2"] + 3) < 1e-9 and min(x["masses of S / m_3/2"]) > 0
+        assert 0.005 < x["lifted to V = 0"]["gaugino mass / m_3/2 from F_S"] < 0.009
+    spectra = dilaton["S2 and S4, exact spectrum (dilaton_target_strings.py)"]
+    ten = [f["2T"] / 2 for k in ("S2", "S4") for f in spectra[k]["factors"] if f["C"] == 8]
+    assert ten == [3, 1]
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in "charges-first hidden-scale dilaton-target target-symmetry light-masses".split():
+        assert "ntegración 53" in (reports / f"{name}.md").read_text(encoding="utf8")

@@ -266,6 +266,18 @@ Eran los más prometedores del grupo sin gemelos. Se dejaron por cambio de prior
 Con superpartículas a 10¹⁰ GeV, el producto de los dos acoplos peligrosos debe ser menor que 3·10⁻¹².
 Equivale a unos 17 campos encendidos de tamaño 0,2 en total. La tabla sirve para cualquier modelo. Es la razón por la que se busca una simetría exacta y no solo términos pequeños.
 
-@dilaton|trans|condition|O|M|¿Qué fija la intensidad de la cuerda (el dilatón)?|78 + 3 + 6 modelos mirados|24 dic|agents/opus-5.5-high/reports/local-dilaton.md; agents/opus-5.5-high/reports/local-a2cubed-dilaton.md; agents/opus-5.5-high/reports/local-z3xz6-dilaton.md; R6390-R6397; R6610-R6615; R6710-R6715
+@dilaton|trans|condition|O|M|¿Qué fija la intensidad de la cuerda (el dilatón)?|78 + 3 + 6 modelos, y cinco cuerdas más|24–29 dic|agents/opus-5.5-high/reports/local-dilaton.md; agents/opus-5.5-high/reports/local-a2cubed-dilaton.md; agents/opus-5.5-high/reports/local-z3xz6-dilaton.md; R6390-R6397; R6610-R6615; R6710-R6715; agents/opus-5.5-high/reports/dilaton-target.md; R10300-R10309
 Ninguno de los modelos mirados la fija con sus fuerzas ocultas; es un problema común a todas las ramas.
-El dilatón es el campo cuyo valor decide lo fuerte que es la cuerda. Una fuerza oculta que se hace intensa podría sujetarlo. En S5c, en los modelos sobre las redes de Dot, en los Z3 × Z6 y en los 78 de A₂³ no hay ninguna adecuada. Sin este paso ningún candidato está terminado.
+El dilatón es el campo cuyo valor decide lo fuerte que es la cuerda. Una fuerza oculta que se hace intensa podría sujetarlo. En S5c, en los modelos sobre las redes de Dot, en los Z3 × Z6 y en los 78 de A₂³ no hay ninguna adecuada. Sin este paso ningún candidato está terminado. El 29 de diciembre se hizo la pregunta al revés: qué fuerzas ocultas harían falta.
+
+@escalaoc|dilaton|condition|O|E|La fuerza oculta decide el peso de las supercompañeras|cinco cuerdas; ninguna pasa|29 dic|agents/opus-5.5-high/reports/hidden-scale.md; R10260-R10268
+Abierto: el mecanismo sirve y deja sin fijar un factor de 0,01 a 100. En M30 y M31 sale demasiado alto, en M2 y M6 no hay fuerza que sirva, y la cuerda 56 se acerca pero falla en las fuerzas.
+Una fuerza que se hace intensa crea su propia escala, como el color crea la masa del protón. El número de colores la decide casi solo. Son órdenes de magnitud. De paso se afina un límite que usábamos: que las supercompañeras no pasen de 5·10¹¹ GeV supone que por debajo solo están las partículas conocidas.
+
+@dosocultas|dilaton|condition|O|E|Dos fuerzas ocultas distintas para fijar la intensidad|112 parejas de fuerzas; cinco cuerdas leídas, ninguna la tiene|29 dic|agents/opus-5.5-high/reports/dilaton-target.md; R10300-R10306; R10308; R10309
+Abierto: funciona en el papel si la mayor lleva bastante materia pesada. El equilibrio tiene energía negativa y supersimetría intacta; lo que lo arregle está supuesto.
+Una sola fuerza oculta, o varias iguales, empujan la intensidad de todas a cero. Dos distintas se frenan. Con el Higgs y el protón protegidos por el cuarto de vuelta, las más sencillas son 3 y 5 colores, o 5 y 7. El mecanismo se conoce desde 1992. Los tamaños son estimaciones.
+
+@unaconstante|dilaton|condition|O|E|Una fuerza oculta y una constante pequeña en W|de 2 a 4 colores; constante de 2·10⁻⁵ a 2·10⁻⁹|29 dic|agents/opus-5.5-high/reports/dilaton-target.md; R10307
+Abierto: bastaría una fuerza oculta, pero la constante no está calculada en ninguna cuerda y la simetría que protege al Higgs la prohíbe.
+La constante saldría de un término con unos 7 a 12 campos encendidos, siempre que falten todos los más cortos. Sería la vía para M30 con su E₆ partida en tres.

@@ -1,9 +1,9 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "abierto": 200,
-  "en reserva": 154,
-  "resultado": 111,
+  "abierto": 201,
+  "en reserva": 156,
+  "resultado": 114,
   "descartado": 218,
   "apartado": 429,
   "candidato": 4,
@@ -2153,15 +2153,19 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría",
-   "cases": "2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo",
+   "cases": "2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo; una hija, M32, en reserva",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/sixth-susy.md",
     "R10020",
-    "R10021"
+    "R10021",
+    "agents/opus-5.5-high/reports/sixth-shifts.md",
+    "R10203-R10205",
+    "agents/opus-5.5-high/reports/m30-couplings.md",
+    "R10324"
    ],
    "reason": "Abierta, y es donde se trabaja ahora: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.",
-   "text": "Red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto."
+   "text": "Red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto. Aquí no aparece el choque entre masas y Higgs que apartó a M14, aunque por esa vía solo queda un neutrino con masa pequeña."
   },
   {
    "id": "m30",
@@ -2170,7 +2174,7 @@
    "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo M30",
-   "cases": "tres familias; k_Y = 3; un up, un down y un leptón pesados; ningún equilibrio resuelto",
+   "cases": "tres familias; k_Y = 3; una familia pesada, con un tope calculado a sus masas; ningún equilibrio resuelto",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/sixth-susy.md",
@@ -2180,28 +2184,141 @@
     "agents/opus-5.5-high/reports/hidden-scale.md",
     "R10260-R10262",
     "agents/opus-5.5-high/reports/dilaton-target.md",
-    "R10309"
+    "R10309",
+    "agents/opus-5.5-high/reports/m30-couplings.md",
+    "R10320-R10323",
+    "agents/opus-5.5-high/reports/m30-direction.md",
+    "R10340-R10343"
    ],
    "reason": "Candidato, y hoy el primero de la lista, porque da una sola familia pesada por su estructura. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.",
-   "text": "Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, apunte a donde apunte el Higgs. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Los puntos probados anulan F solo hasta términos de cinco campos. Su E₆ oculta no tiene materia, así que ningún campo la rompe, y daría supercompañeras unas cien mil veces más pesadas de lo que admite el Higgs (estimación). Romperla hace falta y no basta: una fuerza oculta sola no fija la intensidad de las demás."
+   "text": "Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, para una dirección genérica del Higgs (corregido: el bottom y el tau usan piezas distintas de él). Cada contacto directo vale lo mismo que las fuerzas, y eso pone un tope a top, bottom y tau; el top medido cabe. Hay conjuntos de campos con los tres en un solo Higgs ligero y las condiciones cumplidas hasta seis campos; no son equilibrios. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada; en el mejor conjunto, entre los quarks ligeros, empieza con cinco campos. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Ningún punto anula F más allá de los términos de seis campos. Su E₆ oculta no tiene materia, así que ningún campo la rompe, y daría supercompañeras unas cien mil veces más pesadas de lo que admite el Higgs (estimación). Romperla hace falta y no basta: una fuerza oculta sola no fija la intensidad de las demás."
+  },
+  {
+   "id": "m30tope",
+   "parent": "m30",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "En M30 un contacto directo vale lo mismo que las fuerzas",
+   "cases": "640 contactos directos; 448 campos; dos programas",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m30-couplings.md",
+    "R10320-R10324"
+   ],
+   "reason": "Resultado: el top, el bottom y el tau no pueden acoplarse al Higgs con más fuerza que la que une a los quarks. Es un tope, no una predicción.",
+   "text": "El top medido, llevado a la energía de la cuerda, pide entre el 52 % y el 90 % de ese máximo. El bottom y el tau comparten un mismo Higgs: la suma de los cuadrados de sus contactos no pasa del cuadrado de g. El cociente entre los dos queda libre. En las tres direcciones guardadas antes, el bottom se quedaba sin masa hasta términos de cuatro campos."
+  },
+  {
+   "id": "m30dir",
+   "parent": "m30",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Un solo Higgs ligero para top, bottom y tau en M30",
+   "cases": "100 conjuntos de campos; en 34 el Higgs queda ligero sin ajuste",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m30-direction.md",
+    "R10340-R10343"
+   ],
+   "reason": "Abierto: hay conjuntos que lo dan, pero ninguno es un equilibrio. Faltan por resolver los términos de siete y ocho campos.",
+   "text": "En el mejor, la masa del Higgs no aparece hasta diez campos y la vía u u d e del protón empieza con cinco, pero el quark up y una pareja de quarks de más se quedan sin masa hasta donde se ha mirado. Es una muestra, no una lista completa. La fuerza oculta E₆ sigue entera."
   },
   {
    "id": "m30e6",
    "parent": "m30",
    "type": "condition",
    "state": "abierto",
-   "certainty": "demostrado",
+   "certainty": "calculado con código",
    "name": "Romper la fuerza oculta E₆ de M30",
-   "cases": "dos maneras con orden 2 y cinco con orden 3",
+   "cases": "dos maneras con orden 2 y cinco con orden 3; 1779 casos con tres familias desde M30 y M31",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/hidden-scale.md",
     "R10267",
     "agents/opus-5.5-high/reports/dilaton-target.md",
-    "R10309"
+    "R10309",
+    "agents/opus-5.5-high/reports/sixth-shifts.md",
+    "R10200-R10202",
+    "R10207",
+    "R10210"
    ],
-   "reason": "Abierto: hace falta un desplazamiento más. Los de orden 3 pueden dejar tres fuerzas de tres colores, o una de cinco y otra de dos.",
-   "text": "La lista de lo que puede quedar es completa. Lo que no dice es si la cuerda conserva sus tres familias. Tres fuerzas iguales actúan como una sola: bajan el peso de las supercompañeras a un valor posible, pero no fijan la intensidad de las fuerzas. Se está mirando."
+   "reason": "Abierto: se puede romper sin perder las tres familias, pero ninguna de las cuerdas que salen lo reúne todo.",
+   "text": "Se añadió un desplazamiento más, de orden 2 o 3. Falta siempre algo entre tres cosas: el protón a salvo por una simetría, dos neutrinos con masa pequeña y peso para todas las parejas de más. Las listas están recortadas, así que no es una prueba de que no exista. Tres fuerzas iguales actúan como una sola y no fijan la intensidad."
+  },
+  {
+   "id": "m32",
+   "parent": "m30e6",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M32",
+   "cases": "hija de M30 con un desplazamiento de orden 3; k_Y = 7/3; sobran 1 Q, 4 d, 4 e y 8 Higgs",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-shifts.md",
+    "R10208",
+    "R10209",
+    "agents/opus-5.5-high/reports/m32-vacuum.md",
+    "R10360-R10369",
+    "agents/opus-5.5-high/reports/m30-direction.md",
+    "R10344-R10346"
+   ],
+   "reason": "En reserva: es la más limpia de su familia, pero sus fuerzas solo se juntan con supercompañeras de 8·10⁶ GeV o menos, y le queda una fuerza sin masa de más.",
+   "text": "No tiene E₆ y conserva dos fuerzas ocultas distintas, de 3 y 4 colores. Con todas las masas libres, a un lazo y sin correcciones de la cuerda, no admite las supercompañeras que piden el protón y su sector oculto (esto último, estimado). Todas las paridades de su lista que dejan pesar al top conservan una fuerza ligada a bariones menos leptones, y con ella los neutrinos no pueden tener masa pequeña. Bottom entre tau sale de 2,4 a 6; lo medido ronda 0,7. Volvería con otras correcciones de la cuerda, o si otra paridad rompiera esa fuerza."
+  },
+  {
+   "id": "sexhijas",
+   "parent": "m30e6",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Las otras siete hijas de M30 y M31",
+   "cases": "k_Y de 2,8 a 3,7; SU(5) × SU(4), SU(6) y otras cinco",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-shifts.md",
+    "R10206",
+    "R10210",
+    "agents/opus-5.5-high/reports/m32-vacuum.md",
+    "R10369"
+   ],
+   "reason": "En reserva: cuatro no admiten supercompañeras de más de 1,2·10⁸ GeV; las otras tres tienen de dos a tres quarks up pesados o la masa del Higgs permitida.",
+   "text": "Una de ellas protege al protón del todo, con tres quarks up pesados de entrada y neutrinos que pesan como quarks. Dos admiten supercompañeras de casi 10¹² GeV."
+  },
+  {
+   "id": "filtros",
+   "parent": "sextosusy",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Dos cuentas de segundos antes de buscar un equilibrio",
+   "cases": "un mínimo de parejas con color para cada nivel de hipercarga; 888 paridades en M32",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m32-vacuum.md",
+    "R10363",
+    "R10367-R10369"
+   ],
+   "reason": "Regla de trabajo: primero, que las tres fuerzas se junten con supercompañeras pesadas; segundo, que no quede una fuerza sin masa de más. Solo después se busca el equilibrio.",
+   "text": "Menos materia de más no siempre es mejor: con supercompañeras de 10¹¹ GeV hacen falta 3,8, 7,4, 9,3 o 10,5 parejas con color para niveles 5/3, 7/3, 3 y 11/3, contando dos por cada pareja Q. M32 tiene 6 y M30, 24. Es una condición necesaria, a un lazo y sin correcciones de la cuerda. Se está pasando a las demás cuerdas de la clase."
+  },
+  {
+   "id": "sexr3",
+   "parent": "sextosusy",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una simetría de orden 3 que viene del propio giro",
+   "cases": "1248 maneras en M30 y 1158 en M31",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-shifts.md",
+    "R10203-R10205"
+   ],
+   "reason": "Resultado: existe en toda la clase y deja pesar a las tres familias, pero sola no protege al protón y a la vez deja ligeros a los neutrinos.",
+   "text": "Gira la energía W un tercio de vuelta. Con ella no se pueden prohibir juntas las vías del protón y la masa del Higgs si los neutrinos han de tener la masa pequeña habitual: se deduce de las anomalías, suponiendo que todo lo demás pesa. Queda por saber qué hipótesis de la cuenta de M14 deja de valer aquí."
   },
   {
    "id": "pliego",
@@ -2210,7 +2327,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Lo que pedimos a la próxima cuerda",
-   "cases": "tres condiciones y dos exámenes",
+   "cases": "tres condiciones, dos filtros y dos exámenes",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/charges-first.md",
@@ -2218,10 +2335,13 @@
     "agents/opus-5.5-high/reports/hidden-scale.md",
     "agents/opus-5.5-high/reports/dilaton-target.md",
     "R10300",
-    "R10305"
+    "R10305",
+    "agents/opus-5.5-high/reports/m32-vacuum.md",
+    "R10363",
+    "R10368"
    ],
    "reason": "Abierta: una simetría exacta que cambie el signo de W, dos fuerzas ocultas pequeñas y distintas, y una sola familia pesada por estructura.",
-   "text": "La primera protege al Higgs y al protón. Las ocultas: la menor, de tres a cinco colores; la mayor, con al menos tres parejas pesadas por cada color de diferencia; con esa simetría, los dos números impares. Después vienen dos exámenes: que las fuerzas medidas se junten donde lo digan las ocultas, y que algo calculado suba a cero la energía del vacío. Vale para la vía con supersimetría, que es una elección nuestra. Las condiciones sobre las fuerzas ocultas son estimaciones."
+   "text": "La primera protege al Higgs y al protón. Las ocultas: la menor, de tres a cinco colores; la mayor, con al menos tres parejas pesadas por cada color de diferencia; con esa simetría, los dos números impares. Después vienen dos exámenes: que las fuerzas medidas se junten donde lo digan las ocultas, y que algo calculado suba a cero la energía del vacío. Vale para la vía con supersimetría, que es una elección nuestra. Las condiciones sobre las fuerzas ocultas son estimaciones. Desde M32 hay dos filtros que van antes que todo: las fuerzas y la fuerza sin masa de más."
   },
   {
    "id": "m31",
@@ -23311,6 +23431,36 @@
    "a": "escalaoc",
    "b": "indiceoculto",
    "label": "la misma fuerza, vista por sus simetrías"
+  },
+  {
+   "a": "m32",
+   "b": "dosocultas",
+   "label": "cumple esa condición, y falla por otras"
+  },
+  {
+   "a": "m32",
+   "b": "filtros",
+   "label": "de aquí salen las dos cuentas"
+  },
+  {
+   "a": "m32",
+   "b": "m30dir",
+   "label": "aquí el bottom y el tau ya comparten Higgs"
+  },
+  {
+   "a": "filtros",
+   "b": "pliego",
+   "label": "van antes que las tres condiciones"
+  },
+  {
+   "a": "sexr3",
+   "b": "m14c61",
+   "label": "el choque que aquí no aparece"
+  },
+  {
+   "a": "m30tope",
+   "b": "m30dir",
+   "label": "por qué bottom y tau tienen que caber juntos"
   }
  ]
 }

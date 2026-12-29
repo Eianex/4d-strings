@@ -421,3 +421,9 @@
 ~dosocultas|sexotras|dos fuerzas distintas, pero no las que hacen falta
 ~dosocultas|z4rmeta|juntas piden números de colores impares
 ~escalaoc|indiceoculto|la misma fuerza, vista por sus simetrías
+~m32|dosocultas|cumple esa condición, y falla por otras
+~m32|filtros|de aquí salen las dos cuentas
+~m32|m30dir|aquí el bottom y el tau ya comparten Higgs
+~filtros|pliego|van antes que las tres condiciones
+~sexr3|m14c61|el choque que aquí no aparece
+~m30tope|m30dir|por qué bottom y tau tienen que caber juntos

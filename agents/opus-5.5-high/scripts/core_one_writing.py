@@ -14,7 +14,7 @@ from fractions import Fraction as F
 import numpy as np
 import turn_theorem_spectrum as T
 from core_one import nsvac, shifts
-from core_three import SPIN, H, plane, ways
+from core_three import SPIN, plane, ways
 
 E6, L8 = T.LX["E6"], T.L8
 fr = lambda x, d=72: F(float(x)).limit_denominator(d)

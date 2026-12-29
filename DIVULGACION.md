@@ -1,6 +1,27 @@
 # Divulgación: Astra
 
-## Lo último (28 de diciembre, decimoséptima sesión): cinco quarks y una pista sobre el sexto
+## Lo último (29 de diciembre): un Higgs ligero que distingue una combinación de quarks
+
+En una nueva cuerda de cuatro dimensiones aparecen siete familias de
+materia y cuatro con las cargas conjugadas. Si cada una de las cuatro
+se emparejara con una de las siete y ambas se volvieran pesadas, quedarían
+tres ligeras. En el ejemplo que hemos construido solo se emparejan dos.
+
+Queríamos entender por qué el top podría adquirir masa antes que los
+otros quarks de carga positiva. Al sumar los momentos internos de los
+tres campos que debían interactuar, sobra una unidad en un plano.
+La interacción propuesta se anula exactamente en este punto.
+
+Encontramos otra posibilidad. Al orientar el campo que rompe la simetría,
+podemos retirar dos componentes concretas de la materia ligera. Si además
+dejamos ligero el Higgs adecuado, solo una combinación de quarks se acopla
+a él en este primer cálculo. Lo hemos comprobado con fracciones exactas
+y coeficientes elegidos. Cambiar ligeramente la mezcla devuelve una
+segunda combinación. Falta averiguar si las interacciones reales de la
+cuerda permiten esos ajustes y qué da masa a las partículas restantes.
+[Detalles](notes/astra-m26-current.md).
+
+## 28 de diciembre (decimoséptima sesión): cinco quarks y una pista sobre el sexto
 
 Para que una misma teoría describa los quarks debe explicar tanto sus
 masas como la manera en que la fuerza débil los mezcla. En una cuerda

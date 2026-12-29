@@ -4,6 +4,59 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (cuarta entrada) · Frente B: M1 deja la lista corta, porque su propia simetría prohíbe mezclar quarks y dar masa a dos neutrinos; se apartan la clase de tres bloques y las ocho cuerdas SU(5) sin supersimetría
+
+**La idea.** Hasta ahora buscábamos primero un equilibrio y después mirábamos si se parecía a nuestro mundo. Con M1, la segunda de la lista, el orden correcto era el contrario. Los campos que hay que encender para tener equilibrio dejan viva una simetría, y esa simetría decide de antemano qué masas y qué mezclas pueden existir. En M1 prohíbe cosas que se han medido, y ningún ajuste lo arregla. Las otras dos vías que se cierran hoy enseñan lo mismo por otro camino. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «Vev» es un campo encendido, y «conjunto», la lista de campos encendidos.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| M1 | la cuerda, supersimetría, los 80 conjuntos con un par de Higgs y todo lo que sobra con masa permitida | ninguno admite a la vez dos neutrinos ligeros con masa, mezcla de quarks y tres familias con masa | un conjunto con las cuatro tablas de masas completas: mirados los 80, no está; quedan otros sin recorrer |
+| cuerda 56 | la clase de tres bloques E₆, simetrías que respetan SU(5) | si el protón se protege de la vía rápida, la lenta queda abierta | ninguno mientras el Higgs pueda tener masa: es una suma de cargas |
+| ocho cuerdas SU(5) | sin supersimetría, una corrección cuántica | ninguna se rompe hasta el Modelo Estándar | una dirección plana y neutra con un 10 encendido: buscada, no aparece |
+
+**1. M1 pasa a la reserva (R10160 a R10168).** Lo que decide no es el punto, es la simetría.
+
+- **Neutrinos.** En su mejor conjunto, de 35 campos, solo uno de los tres neutrinos puede recibir masa, por muchos términos que se añadan a la energía W. Los datos piden al menos dos. *Deducido de las cargas.*
+- **Mezcla de quarks.** Los tres quarks dobles llevan tres cargas distintas. La tabla de mezclas solo puede tener ceros y unos; se miden 0,22, 0,04 y 0,004. *Deducido de las cargas.*
+- **No es solo ese conjunto.** De los 80 completos, 15 permiten dos neutrinos con masa pequeña y 21 alguna mezcla. Solo 2 cumplen las dos cosas, y en ellos el protón puede deshacerse por una vía rápida. En ninguno las tres familias tienen todas sus masas.
+- **Fuerzas y protón juntos: 0 de 8 casos.** El mejor falla por 2,6 y se tolera 0,5. Las fuerzas solas sí se juntan en un caso, con un fallo de 0,17, pero por una cancelación de mil a uno en una masa. Es un ajuste, no una predicción. *Búsqueda acotada con coeficientes sorteados.*
+
+*Alcance.* Son 80 conjuntos, sacados de 1925 de los 3123 de la lista. La clase no está cerrada, y los puntos más antiguos de M1 no han pasado estas pruebas. Al romperse la supersimetría podrían aparecer entradas pequeñas donde hoy hay ceros; para los neutrinos hay una estimación en contra, sin calcular.
+
+**La lección:** dos pruebas que tardan un segundo van desde ahora **antes** de resolver ningún equilibrio. (a) ¿Hay dos quarks dobles con la misma carga? Si no, no hay mezcla. (b) ¿Pueden pesar dos neutrinos por la vía habitual, sin que sobre ninguno derecho? El siguiente en pasarlas es M14.
+
+**2. La clase de tres bloques: la cuerda 56 llega más lejos que ninguna y tampoco basta (R10080 a R10089).**
+
+- **Lo que tiene.** Seis puntos con las dos condiciones de equilibrio, F = 0 y D = 0, y con un solo par de Higgs, ningún triplete ligero y tres familias. La vía más rápida del protón está prohibida del todo. *Calculado con 60 cifras; W hasta términos de seis campos, coeficientes sorteados y un número afinado.*
+- **Lo que falla.** El charm sale entre 0,30 y 0,82 veces el top, y hace falta 0,003. La segunda vía del protón queda abierta. Los neutrinos pesarían como el top.
+- **Una relación útil fuera de aquí.** Si una simetría respeta SU(5) y deja pesar al top, al bottom y al Higgs, sus cargas cumplen 3a + f = w. Eso es justo lo que permite la segunda vía, QQQL. **No se pueden prohibir las dos vías con una simetría así.** La salida es que el doblete y el triplete del Higgs vengan de sitios distintos.
+- **La 221 y la 219 (M29), apartadas.** En la 221 nada protege al protón. En la 219, protegerlo deja sin masa un octeto que sobra.
+
+**3. Sin supersimetría: las ocho cuerdas SU(5) no llegan (R10100 a R10110).** Son cinco distintas y tres imágenes en el espejo.
+
+- Tres de ellas tienen familias completas si la hipercarga se lee de otra manera, la «volteada». Para llegar al Modelo Estándar hay que encender dos campos llamados 10 y 10bar, y eso no ocurre en ninguna.
+- Además, en las tres queda algún quark up sin masa. En dos lo impone una paridad exacta; en la tercera, la hipercarga elegida. *No cubre efectos no perturbativos.*
+- La línea sin supersimetría queda **en reserva**. No se cierra la clase.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| M1 es la segunda candidata (tercera entrada de hoy) | en reserva |
+| las fuerzas de M1 fallan por 3,1 a 3,5 (R8178) | ese es el fallo de un punto; el mínimo hallado es 0,17, con una cancelación |
+| dos conjuntos de M1, de 30 y 31 campos, tenían equilibrio (R8031) | se calculó con un signo mal; con el bueno no reaparecen hasta términos de 12 campos, en una búsqueda corta |
+| los octetos de más de la clase de tres bloques pesan pronto (R10048) | dos de tres; el tercero, con diez campos encendidos |
+| las ocho SU(5) tienen de tres a nueve parejas 10 + 10bar (R10009) | contaba también las antipartículas; nunca forman pareja exacta |
+| un programa de masas sin supersimetría redondeaba demasiado | corregido; las masas de M27 y las de (105, 121, 183) no cambian |
+
+**El orden de trabajo ahora.** M14 primero. Es un candidato, sin decidir. Después, lo que diga la prueba de cargas de todas las cuerdas A₂³ guardadas. M2 sigue como candidato.
+
+**Cómo se sigue.** En M14, pasar las dos pruebas de un segundo a su conjunto de 21 campos y a las simetrías 61 y 69, antes de buscar otro equilibrio. En marcha, sin conclusiones aquí: `m14-vacuum`, `charges-first` y `sixth-susy`.
+
+*Registro: 30 resultados nuevos (R10080 a R10089, R10100 a R10110, R10160 a R10168) y notas en otros doce. Detalle técnico: secciones 376 a 378 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (tercera entrada) · Frente B: el top de nuestras mejores cuerdas aguanta la regla completa, y la línea se concentra en M14; M27 y M29 se apartan
 
 **La idea.** Ayer un error nuestro tumbó las masas de M26: un filtro miraba las cargas y olvidaba una regla de conservación. La pregunta de hoy era si ese error había pasado también a las cuerdas en las que llevamos más tiempo, M1, M2 y M14. **No ha pasado.** Así que volvemos a ellas, con M14 la primera. De paso se cierran dos caminos: la cuerda sin supersimetría en la que caía el Higgs (M27) acaba mal, y la mejor de la clase de tres bloques (M29) no protege al protón. **Sigue sin haber ningún vacío que sea nuestro universo.**
@@ -24,7 +77,7 @@ Un autor por informe, sin revisión externa. «Vev» es un campo encendido, y «
 - **M14, más firme y con un problema más claro.** Su equilibrio dependía de que dos números no fueran cero; ya están calculados, y no lo son. Pero tampoco es cero el término que deshace el protón. Ese fallo es real.
 - **Una salida cerrada en M14.** Una simetría exacta de orden 3 protegería al protón, pero deja siempre dos fuerzas de más que nadie ha visto. Quedan dos simetrías de otro tipo, la 61 y la 69, sin mirar.
 
-El orden de trabajo, que es un juicio nuestro:
+El orden de trabajo, que es un juicio nuestro *(corregido en la cuarta entrada: M1 pasa a la reserva)*:
 
 | | qué tiene | qué le falta |
 |---|---|---|

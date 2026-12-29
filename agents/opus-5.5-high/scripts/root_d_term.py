@@ -41,13 +41,13 @@ def leftover(M, odd):
     even = np.flatnonzero((np.abs(M.P @ visible(M).T) < 1e-6).all(1) & ~odd)
     H, L = ([int(f) for f in M.at[k] if odd[f] == o] for k, o in (("Hu+", False), ("L+", True)))
     R, out = np.round(np.c_[M.k, M.h], 4) + 0., {"even values": len(even)}
+    quiet = [s for i, (_, s) in enumerate(M.al) if np.abs(M.P[even] @ s.T).max() < 1e-6]        # hidden groups no even value feels: whole
     for i, (_, s) in enumerate(M.al):
         if i in (M.ic, M.iw):
             continue
         feel = np.abs(M.P[even] @ s.T).max(1) > 1e-6
-        U = null(np.vstack([visible(M), s, M.P[even[~feel]]]))
-        U = [u for u in U if np.abs(M.P[np.r_[H, L]] @ u).max() > 1e-6] if len(U) == 1 else U
-        r = {"rank": int(np.linalg.matrix_rank(s, tol=1e-6)), "roots": 2 * len(s), "even values that feel it": int(feel.sum()), "U(1)s on matter left by the others": len(U)}
+        U = null(np.vstack([visible(M), s, *quiet, M.P[even[~feel]], null(M.P)]))    # null(M.P): directions outside the lattice
+        r = {"rank": int(np.linalg.matrix_rank(s, tol=1e-6)), "roots": 2 * len(s), "even values that feel it": int(feel.sum()), "U(1)s left by the values neutral under it": len(U)}
         if len(U) == 1 and feel.any():
             q, off = M.P @ U[0], np.eye(M.P.shape[1]) - np.linalg.pinv(s) @ s
             q = q / np.abs(q[even[feel]]).max()

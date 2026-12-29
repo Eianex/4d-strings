@@ -164,7 +164,7 @@ def main(src, exe, path, kind, *which):
     zs.co.vectors = zs.vectors
     res = []
     for r in json.load(open(src))["rows"]:
-        if not any(t.get("good") for t in r["tests"]) or (which and str(r["row"]) not in which):
+        if not any(t.get("good") for t in r.get("tests") or []) or (which and str(r["row"]) not in which):
             continue
         print(r["row"], r["parent"], r["algebra"], "k_Y", r["kY"], r.get("extra pairs [Q, u, d, H, e], others"), r.get("forces"), flush=True)
         o = study(r, exe)

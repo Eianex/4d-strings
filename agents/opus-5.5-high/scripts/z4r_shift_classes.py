@@ -12,7 +12,6 @@ from collections import Counter
 from fractions import Fraction as Fr
 
 import a2cubed_index as ai
-import a2cubed_lattices as al
 import numpy as np
 
 if "z4r_build_engine" not in sys.modules:                                      # keep the engine with 18 elements: z4r_build_engine.py replaces it by one with 6

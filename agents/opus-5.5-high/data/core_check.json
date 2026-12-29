@@ -169,7 +169,7 @@
 "chiral": 352,
 "net": 312,
 "A": 72.0,
-"residual": 2e-06,
+"residual": 1e-06,
 "C": 0.25,
 "sectors": {
 "0": 66,

@@ -1,0 +1,24 @@
+1. levels (colour, weak) without the fermions; c with their fermions, with hypercharge; h of the doublet
+   (1, 1) c = 17/2 / 10  h = 7/12  fits without U(1): False
+   (1, 2) c = 9 / 21/2  h = 25/48  fits without U(1): False
+   (1, 3) c = 93/10 / 54/5  h = 29/60  fits without U(1): False
+   (2, 1) c = 97/10 / 56/5  h = 31/60  fits without U(1): False
+   (2, 2) c = 51/5 / 117/10  h = 109/240  fits without U(1): False
+   (2, 3) c = 21/2 / 12  h = 5/12  fits without U(1): False
+   (3, 1) c = 21/2 / 12  h = 17/36  fits without U(1): False
+   (3, 2) c = 11 / 25/2  h = 59/144  fits without U(1): False
+   (3, 3) c = 113/10 / 64/5  h = 67/180  fits without U(1): False
+2. still transverse directions of the turns (steps of 1/24) that keep one S and one Q: {8: 1, 4: 35, 2: 360}
+3. exp(2 pi i Y) in both E8, right lattice E6
+   (1, 1, 2) / 6 vacuum of sector 1 = -1/6 ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)'] fields 692 net 612 by sector {0: 234, 3: 152, 4: 234, 5: 72} classes 108
+   (1, 2, 3) / 6 vacuum of sector 1 = 0 ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)'] fields 692 net 612 by sector {0: 242, 2: 90, 3: 144, 4: 72, 5: 144} classes 108
+   (1, 4, 5) / 12 vacuum of sector 1 = -1/12 ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)'] fields 692 net 612 by sector {0: 90, 3: 72, 5: 72, 6: 152, 8: 90, 9: 72, 10: 72, 11: 72} classes 108
+   (1, 1, 2) / 3, order 6 on the left: ['E6', 'E6', 'E6', 'SU(3)', 'SU(3)'] 972
+   (1, 1, 2) linear maps of the 108 classes onto (1, 1, 2)/6 that keep every state with P_R^2 + r^2 <= 3: 48 [([[1, 0], [0, 1]], [[0, 0, 1], [1, 1, 2], [1, 0, 0]])]
+   (1, 2, 3) linear maps of the 108 classes onto (1, 1, 2)/6 that keep every state with P_R^2 + r^2 <= 3: 48 [([[1, 0], [1, 1]], [[0, 0, 1], [1, 1, 2], [1, 0, 0]])]
+   (1, 4, 5) linear maps of the 108 classes onto (1, 1, 2)/6 that keep every state with P_R^2 + r^2 <= 3: 48 [([[1, 0], [1, 1]], [[0, 0, 1], [1, 1, 2], [1, 0, 0]])]
+   (1, 1, 2) same massless charges as (1, 1, 2)/6 with  sign 1
+   (1, 2, 3) same massless charges as (1, 1, 2)/6 with SU(2) exchanged sign -1
+   (1, 4, 5) same massless charges as (1, 1, 2)/6 with SU(2) exchanged sign -1
+   (k, b) mod 2 before and after the exchange: [((0, 0), (0, 0)), ((0, 1), (1, 1)), ((1, 1), (0, 1))]
+   |6V|^2 per block = 30

@@ -1,0 +1,482 @@
+# core_m52.py, 29 December 2026
+
+### recheck
+left floors k = 1..5: ['0', '0', '0', '0', '0']
+   k = 1: a supercharge of the string without turn survives g^1: False
+   k = 2: a supercharge of the string without turn survives g^2: True
+   k = 3: a supercharge of the string without turn survives g^3: True
+   k = 4: a supercharge of the string without turn survives g^4: True
+   k = 5: a supercharge of the string without turn survives g^5: False
+   planes still under both g^k and g^b, pairs with some plane still: [(0, 0), (0, 3), (3, 0), (3, 3)] - all inside {1, g^3}, which keeps a supercharge
+   anomaly SU(6)a: 0  SU(3)a: 0  SU(6)b: 0
+   place 1, conjugate fields, net: {'3bar 2 at -1/6': 3, '1 2 at 1/2': 3, '3 at -1/3': 3, '3 at 2/3': 3, '1 at 1': -3}
+   k_Y = 2 |Y|^2 = 8/3
+
+### scan M52 (places with net (3,2) = 0 omitted)
+E8 number 1: 64 orbits of lines, sizes add up to 6561
+E8 number 2: 112 orbits of lines, sizes add up to 6561
+consistent classes of one line: 441 ; lowest energy of the classes 1 and 2: [(-0.6667, 2), (-0.5, 38), (-0.3333, 281), (-0.1667, 103), (-0.0, 17)]
+at the ceiling: 17 ; number of roots left [(16, 3), (18, 1), (20, 1), (28, 3), (30, 1), (32, 1), (42, 1), (46, 3), (48, 1), (50, 1), (54, 1)]
+
+== M52 line 1: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 32400, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x U(1)^8; Weyl 324, complex scalars 314.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [0.0, 0.0] winding alone: -0.333
+
+== M52 line 2: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 32400, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x U(1)^8; Weyl 324, complex scalars 314.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.0, 0.0] winding alone: -0.333
+
+== M52 line 3: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 32400, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x U(1)^8; Weyl 324, complex scalars 314.0, N_b - N_f 48; anomaly left 3e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [0.0, 0.0] winding alone: -0.333
+
+== M52 line 4: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 28800, forces SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x U(1)^9; Weyl 356, complex scalars 344.0, N_b - N_f 48; anomaly left 1e-13, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.333
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 42}
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) -2, net (3,1) 4 {('17/3', True, 2, 0): 42}
+
+== M52 line 5: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 21600, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(4) x U(1)^9; Weyl 388, complex scalars 374.0, N_b - N_f 48; anomaly left 4e-13, |trace| 24.000
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.333
+   colour SU(4)b1 (inside), weak SU(2)a1: net (3,2) -1, net (3,1) 2 {('17/3', False, 1, 162): 72, ('17/3', False, 1, 0): 156, ('17/3', True, 1, 0): 52}
+
+== M52 line 6: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 3600, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x U(1)^5; Weyl 324, complex scalars 302.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [-0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.333
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a1, weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a1, weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a2, weak SU(2)b2: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a2, weak SU(2)b3: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a3, weak SU(2)b2: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a3, weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+
+== M52 line 7: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 3600, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x U(1)^5; Weyl 324, complex scalars 302.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [-0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.333
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -5, net (3,1) 10 {('17/3', True, 5, 0): 60}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a2, weak SU(2)b3: net (3,2) 5, net (3,1) -10 {('17/3', True, 5, 0): 60}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a3, weak SU(2)b2: net (3,2) -5, net (3,1) 10 {('17/3', True, 5, 0): 60}
+
+== M52 line 8: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 3600, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x U(1)^5; Weyl 360, complex scalars 338.0, N_b - N_f 48; anomaly left 3e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -5, net (3,1) 10
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -5, net (3,1) 10
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a2, weak SU(2)b2: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a2, weak SU(2)b3: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a2, weak SU(2)b4: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a3, weak SU(2)b2: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a3, weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a3, weak SU(2)b5: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+
+== M52 line 9: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 3200, forces SU(3) x SU(3) x SU(3) x SU(3) x SU(3) x U(1)^6; Weyl 392, complex scalars 368.0, N_b - N_f 48; anomaly left 2e-13, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -5, net (3,1) 10
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 39}
+   colour SU(3)a2, weak SU(3)b1 (inside): net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 36}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 39}
+   colour SU(3)a3, weak SU(3)b2 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b1, weak SU(3)a2 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 39}
+   colour SU(3)b2, weak SU(3)a3 (inside): net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) -2, net (3,1) 4 {('17/3', True, 2, 0): 39}
+
+== M52 line 10: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 2400, forces SU(2) x SU(3) x SU(3) x SU(3) x SU(4) x U(1)^6; Weyl 388, complex scalars 362.0, N_b - N_f 48; anomaly left 3e-13, |trace| 24.000
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.5, -0.5] winding alone: -0.333
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 14}
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 14}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 14}
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 14}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 14}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 14}
+   colour SU(4)b1 (inside), weak SU(2)a1: net (3,2) -1, net (3,1) 2 {('17/3', False, 1, 162): 108, ('17/3', False, 1, 0): 174, ('17/3', True, 1, 0): 58}
+
+== M52 line 11: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 180, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(6) x U(1)^5; Weyl 560, complex scalars 524.0, N_b - N_f 48; anomaly left 1e-13, |trace| 29.394
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [0.167, 0.167] winding alone: -0.667
+   colour SU(6)b1 (inside), weak SU(2)a1: net (3,2) 1, net (3,1) -2 {('17/3', False, 1, 0): 216, ('17/3', True, 1, 0): 48}
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 4, net (3,1) -8 {('5/3', True, 4, 0): 1, ('17/3', False, 4, 0): 234, ('17/3', True, 4, 0): 38}
+   colour SU(6)b1 (inside), weak SU(2)b1: net (3,2) -2, net (3,1) 4
+   colour SU(6)b1 (inside), weak SU(2)b2: net (3,2) -5, net (3,1) 10 {('17/3', False, 5, 0): 216, ('17/3', True, 5, 0): 48}
+
+== M52 line 12: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 180, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x U(1)^4; Weyl 432, complex scalars 392.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 34}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 2, net (3,1) -4
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) -3, net (3,1) 6 {('17/3', True, 3, 0): 48}
+   colour SU(6)a1 (inside), weak SU(2)b2: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 48}
+   colour SU(6)a1 (inside), weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 48}
+   colour SU(6)a1 (inside), weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 48}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 10, net (3,1) -20
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 6, net (3,1) -12
+
+== M52 line 13: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 180, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x U(1)^4; Weyl 432, complex scalars 392.0, N_b - N_f 48; anomaly left 1e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 16}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 2, net (3,1) -4
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) -3, net (3,1) 6 {('17/3', True, 3, 0): 12}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 10, net (3,1) -20
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 6, net (3,1) -12
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -5, net (3,1) 10
+   colour SU(3)a1, weak SU(2)b2: net (3,2) -5, net (3,1) 10
+   colour SU(3)a1, weak SU(2)b3: net (3,2) -5, net (3,1) 10
+
+== M52 line 14: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 180, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x U(1)^4; Weyl 360, complex scalars 320.0, N_b - N_f 48; anomaly left 2e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, 0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 16}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 4, net (3,1) -8
+   colour SU(6)a1 (inside), weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 12}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 8, net (3,1) -16
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -5, net (3,1) 10
+   colour SU(3)a1, weak SU(2)b2: net (3,2) -2, net (3,1) 4
+   colour SU(3)a1, weak SU(2)b4: net (3,2) -1, net (3,1) 2
+   colour SU(3)a1, weak SU(2)b5: net (3,2) -1, net (3,1) 2
+
+== M52 line 15: local shifts (roots left) ['38x34', '36x36', '36x36'], orbit 160, forces SU(3) x SU(3) x SU(3) x SU(6) x U(1)^5; Weyl 392, complex scalars 350.0, N_b - N_f 48; anomaly left 2e-13, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.5, -0.5] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 34}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 4, net (3,1) -8
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 8, net (3,1) -16
+   colour SU(3)a1, weak SU(3)b1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)a1, weak SU(3)b2 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)b1, weak SU(3)a1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 21}
+   colour SU(3)b2, weak SU(3)a1 (inside): net (3,2) 1, net (3,1) -2
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) -2, net (3,1) 4 {('17/3', True, 2, 0): 21}
+
+== M52 line 16: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 120, forces SU(2) x SU(3) x SU(4) x SU(6) x U(1)^5; Weyl 496, complex scalars 452.0, N_b - N_f 48; anomaly left 3e-13, |trace| 24.000
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 36}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 2, net (3,1) -4
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) -3, net (3,1) 6 {('17/3', True, 3, 0): 36}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 10, net (3,1) -20
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 6, net (3,1) -12
+   colour SU(4)b1 (inside), weak SU(2)a1: net (3,2) -1, net (3,1) 2 {('17/3', False, 1, 0): 120, ('17/3', True, 1, 0): 40}
+
+== M52 line 17: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 20, forces SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x SU(6) x U(1)^2; Weyl 560, complex scalars 512.0, N_b - N_f 48; anomaly left 3e-13, |trace| 29.394
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [-0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -5, net (3,1) 10
+   colour SU(3)a1, weak SU(2)b2: net (3,2) -2, net (3,1) 4
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -6, net (3,1) 12
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12
+   colour SU(3)a2, weak SU(2)b1: net (3,2) 5, net (3,1) -10
+   colour SU(3)a2, weak SU(2)b2: net (3,2) 2, net (3,1) -4
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a3, weak SU(2)b1: net (3,2) -5, net (3,1) 10
+   colour SU(3)a3, weak SU(2)b2: net (3,2) -2, net (3,1) 4
+   colour SU(6)b1 (inside), weak SU(2)a1: net (3,2) 1, net (3,1) -2 {('17/3', False, 1, 0): 324, ('17/3', True, 1, 0): 12}
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 4, net (3,1) -8 {('5/3', True, 4, 0): 1, ('17/3', True, 4, 0): 26, ('17/3', False, 4, 0): 270}
+   colour SU(6)b1 (inside), weak SU(2)b1: net (3,2) -2, net (3,1) 4
+   colour SU(6)b1 (inside), weak SU(2)b2: net (3,2) -5, net (3,1) 10 {('17/3', False, 5, 0): 324, ('17/3', True, 5, 0): 12}
+
+== M52 line 18: local shifts (roots left) ['38x34', '38x34', '38x34'], orbit 1, forces SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6) x U(1)^1; Weyl 668, complex scalars 602.0, N_b - N_f 48; anomaly left 1e-13, |trace| 29.394
+   floors (k=1,2) at f=0,1,2: [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [0, 0] winding alone: 0
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 112}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 2, net (3,1) -4
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) -3, net (3,1) 6 {('17/3', True, 3, 0): 120}
+   colour SU(6)a1 (inside), weak SU(2)b2: net (3,2) -3, net (3,1) 6 {('17/3', True, 3, 0): 120}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 10, net (3,1) -20
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 6, net (3,1) -12
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -15, net (3,1) 30
+   colour SU(6)b1 (inside), weak SU(2)a1: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 120}
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 4, net (3,1) -8 {('5/3', True, 4, 0): 1, ('17/3', True, 4, 0): 116}
+   colour SU(6)b1 (inside), weak SU(2)b1: net (3,2) -2, net (3,1) 4
+   colour SU(6)b1 (inside), weak SU(2)b2: net (3,2) -5, net (3,1) 10 {('17/3', True, 5, 0): 120}
+
+### scan second (places with net (3,2) = 0 omitted)
+E8 number 1: 96 orbits of lines, sizes add up to 6561
+E8 number 2: 90 orbits of lines, sizes add up to 6561
+consistent classes of one line: 512 ; lowest energy of the classes 1 and 2: [(-0.6667, 3), (-0.5, 45), (-0.3333, 341), (-0.1667, 109), (-0.0, 14)]
+at the ceiling: 14 ; number of roots left [(16, 2), (18, 1), (20, 1), (28, 2), (30, 1), (32, 1), (42, 1), (46, 2), (48, 1), (50, 1), (54, 1)]
+
+== second line 1: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 25920, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x U(1)^8; Weyl 324, complex scalars 314.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.0, -0.0] winding alone: -0.333
+
+== second line 2: local shifts (roots left) ['36x36', '38x34', '36x36'], orbit 25920, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x U(1)^8; Weyl 324, complex scalars 314.0, N_b - N_f 48; anomaly left 5e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.0, -0.0] winding alone: -0.333
+
+== second line 3: local shifts (roots left) ['36x36', '38x34', '36x36'], orbit 23040, forces SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x U(1)^9; Weyl 356, complex scalars 344.0, N_b - N_f 48; anomaly left 1e-12, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.333
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 42}
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 42}
+
+== second line 4: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 17280, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(4) x U(1)^9; Weyl 388, complex scalars 374.0, N_b - N_f 48; anomaly left 3e-13, |trace| 86.533
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [-0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.333
+
+== second line 5: local shifts (roots left) ['36x36', '36x36', '38x34'], orbit 2880, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x U(1)^5; Weyl 360, complex scalars 338.0, N_b - N_f 48; anomaly left 2e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a1, weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a1, weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -7, net (3,1) 14
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -7, net (3,1) 14
+   colour SU(3)a2, weak SU(2)b5: net (3,2) 5, net (3,1) -10
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 24}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a3, weak SU(2)b1: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a3, weak SU(2)b2: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+   colour SU(3)a3, weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 30}
+
+== second line 6: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 2880, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x U(1)^5; Weyl 324, complex scalars 302.0, N_b - N_f 48; anomaly left 2e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [-0.0, 0.0], [0.0, 0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.333
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a1, weak SU(2)b1: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a1, weak SU(2)b3: net (3,2) 1, net (3,1) -2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a2, weak SU(2)b1: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a2, weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 13}
+   colour SU(3)a3, weak SU(2)b3: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+   colour SU(3)a3, weak SU(2)b4: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 18}
+
+== second line 7: local shifts (roots left) ['36x36', '36x36', '38x34'], orbit 2560, forces SU(3) x SU(3) x SU(3) x SU(3) x SU(3) x U(1)^6; Weyl 392, complex scalars 368.0, N_b - N_f 48; anomaly left 5e-13, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 39}
+   colour SU(3)a1, weak SU(3)b1 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) -7, net (3,1) 14
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -7, net (3,1) 14
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 39}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a3, weak SU(3)b2 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b1, weak SU(3)a1 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 39}
+   colour SU(3)b2, weak SU(3)a3 (inside): net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 36}
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 39}
+
+== second line 8: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 1920, forces SU(2) x SU(3) x SU(3) x SU(3) x SU(4) x U(1)^6; Weyl 388, complex scalars 362.0, N_b - N_f 48; anomaly left 3e-13, |trace| 86.533
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [-0.0, -0.0]] class 3 with winding: [-0.5, -0.5] winding alone: -0.333
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a1, weak SU(2)b1: net (3,2) 1, net (3,1) -2
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a2, weak SU(2)b1: net (3,2) -1, net (3,1) 2
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12 {('17/3', True, 6, 0): 7}
+   colour SU(3)a3, weak SU(2)b1: net (3,2) -1, net (3,1) 2
+
+== second line 9: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 180, forces SO(8) x SU(2) x SU(2) x SU(2) x SU(4) x U(1)^6; Weyl 560, complex scalars 524.0, N_b - N_f 48; anomaly left 2e-13, |trace| 121.194
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [0.167, 0.167] winding alone: -0.667
+   colour SU(4)b1 (inside), weak SO(8)b1 (inside): net (3,2) -2, net (3,1) 4
+
+== second line 10: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 144, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x U(1)^4; Weyl 432, complex scalars 392.0, N_b - N_f 48; anomaly left 1e-13, |trace| 16.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, 0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 10, ('17/3', False, 6, 0): 20}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -2, net (3,1) 4
+   colour SU(3)a1, weak SU(2)b3: net (3,2) -2, net (3,1) 4
+   colour SU(3)a1, weak SU(2)b4: net (3,2) -2, net (3,1) 4
+
+== second line 11: local shifts (roots left) ['36x36', '38x34', '36x36'], orbit 144, forces SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x U(1)^4; Weyl 360, complex scalars 320.0, N_b - N_f 48; anomaly left 1e-13, |trace| 69.971
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 16}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 4, net (3,1) -8
+   colour SU(6)a1 (inside), weak SU(2)b5: net (3,2) -1, net (3,1) 2 {('17/3', True, 1, 0): 12}
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 8, net (3,1) -16
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -1, net (3,1) 2
+   colour SU(3)a1, weak SU(2)b2: net (3,2) -2, net (3,1) 4
+   colour SU(3)a1, weak SU(2)b3: net (3,2) -5, net (3,1) 10
+   colour SU(3)a1, weak SU(2)b4: net (3,2) -1, net (3,1) 2
+
+== second line 12: local shifts (roots left) ['36x36', '38x34', '36x36'], orbit 128, forces SU(3) x SU(3) x SU(3) x SU(6) x U(1)^5; Weyl 392, complex scalars 350.0, N_b - N_f 48; anomaly left 6e-13, |trace| 58.788
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [-0.5, -0.5] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 34}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 4, net (3,1) -8
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 8, net (3,1) -16
+   colour SU(3)a1, weak SU(3)b1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)a1, weak SU(3)b2 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)b1, weak SU(3)a1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 21}
+   colour SU(3)b2, weak SU(3)a1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) 2, net (3,1) -4 {('17/3', True, 2, 0): 21}
+
+== second line 13: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 96, forces SU(2) x SU(3) x SU(4) x SU(6) x U(1)^5; Weyl 496, complex scalars 452.0, N_b - N_f 48; anomaly left 3e-13, |trace| 86.533
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, 0.0]] class 3 with winding: [-0.333, -0.333] winding alone: -0.667
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 14, ('17/3', False, 6, 0): 16}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -3, net (3,1) 6
+
+== second line 14: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 20, forces SO(8) x SU(3) x SU(3) x SU(3) x SU(4) x U(1)^3; Weyl 560, complex scalars 512.0, N_b - N_f 48; anomaly left 2e-13, |trace| 121.194
+   floors (k=1,2) at f=0,1,2: [[0.0, -0.0], [0.0, -0.0], [0.0, -0.0]] class 3 with winding: [-0.167, -0.167] winding alone: -0.667
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) -6, net (3,1) 12
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12
+   colour SU(3)a1, weak SU(4)b1 (inside): net (3,2) 1, net (3,1) -2
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a2, weak SU(4)b1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12
+   colour SU(3)a3, weak SU(4)b1 (inside): net (3,2) -1, net (3,1) 2
+   colour SU(4)b1 (inside), weak SU(3)a1 (inside): net (3,2) 1, net (3,1) -2
+   colour SU(4)b1 (inside), weak SU(3)a2 (inside): net (3,2) 1, net (3,1) -2
+   colour SU(4)b1 (inside), weak SU(3)a3 (inside): net (3,2) 1, net (3,1) -2
+   colour SU(4)b1 (inside), weak SO(8)b1 (inside): net (3,2) -2, net (3,1) 4
+
+== second line 15: local shifts (roots left) ['36x36', '36x36', '36x36'], orbit 1, forces SO(8) x SU(3) x SU(4) x SU(6) x U(1)^2; Weyl 668, complex scalars 602.0, N_b - N_f 48; anomaly left 2e-13, |trace| 121.194
+   floors (k=1,2) at f=0,1,2: [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]] class 3 with winding: [0, 0] winding alone: 0
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12 {('5/3', True, 6, 0): 1, ('17/3', True, 6, 0): 36, ('17/3', False, 6, 0): 48}
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 5, net (3,1) -10
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 7, net (3,1) -14
+   colour SU(3)a1, weak SU(4)b1 (inside): net (3,2) -3, net (3,1) 6
+   colour SU(4)b1 (inside), weak SU(3)a1 (inside): net (3,2) 3, net (3,1) -6
+   colour SU(4)b1 (inside), weak SO(8)b1 (inside): net (3,2) -2, net (3,1) 4
+
+### anyy
+M52 12: SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6); colour SU(6)a1 (inside), weak SU(2)a1: smallest k_Y 14/3, nodes 211, stopped at None; W readings ['17/3 whole']
+M52 13: SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6); colour SU(6)a1 (inside), weak SU(2)a1: smallest k_Y 14/3, nodes 99, stopped at None; W readings ['17/3 whole']
+M52 16: SU(2) x SU(3) x SU(4) x SU(6); colour SU(6)a1 (inside), weak SU(2)a1: smallest k_Y 19/6, nodes 79, stopped at None; W readings ['17/3 whole']
+M52 18: SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6); colour SU(6)a1 (inside), weak SU(2)a1: smallest k_Y 8/3, nodes 20, stopped at None; W readings ['17/3 whole']
+M52 18: SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6); colour SU(6)a1 (inside), weak SU(2)b2: smallest k_Y 8/3, nodes 322, stopped at None; W readings ['17/3 whole']
+second 13: SU(2) x SU(3) x SU(4) x SU(6); colour SU(3)a1, weak SU(2)b1: smallest k_Y None, nodes 5000, stopped at None; W readings []
+second 15: SO(8) x SU(3) x SU(4) x SU(6); colour SU(4)b1 (inside), weak SU(3)a1 (inside): smallest k_Y None, nodes 4660, stopped at None; W readings []
+
+### triplets
+M52 12: SU(6)a1, SU(2)a1: 3 doublet charges, 18 triplet charges with net copies [-2, -2, -2, -1, -1, -1, -1, -1, -1, 2, 2, 2, 2, 2, 2, 2, 2, 2], 11 unknowns
+    a solution ; cases 9 ; seconds 0
+second 13: SU(3)a1, SU(2)b1: 3 doublet charges, 30 triplet charges with net copies [-4, -4, -4, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], 10 unknowns
+    no hypercharge at all ; cases 2410 ; seconds 1
+second 15: SU(3)a1, SU(4)b1: 1 doublet charges, 24 triplet charges with net copies [-12, -3, -3, -1, -1, -1, -1, -1, -1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], 9 unknowns
+    no hypercharge at all ; cases 69898 ; seconds 16
+second 15: SU(4)b1, SU(3)a1: 1 doublet charges, 20 triplet charges with net copies [-3, -2, -1, -1, -1, -1, -1, -1, -1, -1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2], 8 unknowns
+    a solution ; cases 14 ; seconds 0
+
+### masses
+
+M52 12: SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6), colour SU(6)a1, weak SU(2)a1
+   shortest: 4.666666666666666 6Y = [0.0, 0.0, -3.0, -1.0, -1.0, 3.0, 3.0, 1.0, 3.0, 3.0, 3.0, -3.0, 0.0, 0.0, 3.0, 3.0]
+      {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4)}, 'e': {0: (12, 6), 1: (3, 6)}}, 'higgs': 18, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 220, 'fractional': 72}
+   whole charges, 17/3, 48 hypercharges: {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (11, 11)}, 'e': {0: (19, 13), 1: (3, 6)}}, 'higgs': 38, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 208, 'fractional': 0}
+
+M52 13: SU(2) x SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(6), colour SU(6)a1, weak SU(2)a1
+   shortest: 4.6666666666666625 6Y = [-0.0, -0.0, 3.0, -1.0, -1.0, -3.0, 3.0, 1.0, -0.0, 3.0, 3.0, -3.0, -3.0, 0.0, 3.0, 3.0]
+      {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4)}, 'e': {0: (6, 0), 1: (3, 6)}}, 'higgs': 18, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 184, 'fractional': 48}
+   whole charges, 17/3, 12 hypercharges: {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (11, 11)}, 'e': {0: (7, 1), 1: (3, 6)}}, 'higgs': 38, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 184, 'fractional': 0}
+
+M52 16: SU(2) x SU(3) x SU(4) x SU(6), colour SU(6)a1, weak SU(2)a1
+   shortest: 3.166666666666664 6Y = [-0.0, -0.0, 3.0, -1.0, -1.0, -3.0, 3.0, 1.0, -0.75, 0.75, 0.75, -0.75, 2.25, 0.75, 3.75, 2.25]
+      {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4)}, 'e': {0: (6, 0), 1: (3, 6)}}, 'higgs': 18, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 364, 'fractional': 228}
+   whole charges, 17/3, 36 hypercharges: {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (27, 27)}, 'e': {0: (19, 13), 1: (3, 6)}}, 'higgs': 70, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30, (3, 0, 3): 12}}, 'extra': 272, 'fractional': 0}
+
+M52 18: SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6), colour SU(6)a1, weak SU(2)a1
+   shortest: 2.6666666666666665 6Y = [0.0, 0.0, -3.0, -1.0, -1.0, 3.0, 3.0, 1.0, 0.0, -0.0, -0.0, -0.0, 0.0, 0.0, 3.0, 3.0]
+      {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (10, 10)}, 'e': {0: (6, 0), 1: (3, 6)}}, 'higgs': 42, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30}}, 'extra': 408, 'fractional': 232}
+   whole charges, 17/3, 120 hypercharges: {'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (43, 43)}, 'e': {0: (43, 37), 1: (3, 6)}}, 'higgs': 102, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30, (3, 0, 3): 36}}, 'extra': 384, 'fractional': 0}
+
+M52 18: SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6), colour SU(6)a1, weak SU(2)b2
+   shortest: 2.666666666666658 6Y = [-3.0, -3.0, 3.0, -1.0, -1.0, -3.0, 3.0, 1.0, 0.0, 0.0, 0.0, -0.0, -0.0, -0.0, 0.0, -0.0]
+      {'fields': {'Q': {1: (3, 0)}, 'u': {0: (8, 5)}, 'd': {0: (15, 12)}, 'L': {1: (6, 3), 3: (10, 10)}, 'e': {0: (10, 7)}}, 'higgs': 42, 'terms': {'Qu': {}, 'Qd': {}, 'Le': {}}, 'extra': 406, 'fractional': 232}
+   whole charges, 17/3, 120 hypercharges: {'fields': {'Q': {1: (3, 0)}, 'u': {0: (8, 5)}, 'd': {0: (15, 12)}, 'L': {0: (24, 24), 1: (6, 3), 3: (10, 10)}, 'e': {0: (22, 19), 3: (33, 33)}}, 'higgs': 66, 'terms': {'Qu': {}, 'Qd': {}, 'Le': {(0, 0, 0): 84, (0, 3, 3): 12, (3, 3, 0): 6}}, 'extra': 364, 'fractional': 0}
+
+second 13: SU(2) x SU(3) x SU(4) x SU(6), colour SU(3)a1, weak SU(2)b1
+
+second 15: SO(8) x SU(3) x SU(4) x SU(6), colour SU(4)b1, weak SU(3)a1
+
+### below
+E8 number 1: 64 orbits of lines, sizes add up to 6561
+E8 number 2: 112 orbits of lines, sizes add up to 6561
+consistent classes of one line: 441 ; lowest energy of the classes 1 and 2: [(-0.6667, 2), (-0.5, 38), (-0.3333, 281), (-0.1667, 103), (-0.0, 17)]
+below it: 424 ; number of roots left [(18, 5), (20, 20), (22, 9), (24, 18), (26, 24), (28, 39), (30, 25), (32, 56), (34, 42), (36, 23), (38, 18), (40, 18), (42, 11), (44, 21), (46, 30), (48, 12), (50, 29), (54, 9), (62, 6), (66, 5), (72, 4)]
+1 floor -0.167 orbit 20 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(6) tachyons 24 {'three net doublets': 2}
+24 floor -0.333 orbit 480 SU(2)xSU(3)xSU(3)xSU(6) tachyons 24 {'three net doublets': 2, '17/3': 120}
+35 floor -0.333 orbit 20 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(6) tachyons 20 {'three net doublets': 1}
+57 floor -0.167 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 6 {'three net doublets': 1, '17/3': 12}
+63 floor -0.167 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 6 {'three net doublets': 1}
+80 floor -0.333 orbit 2160 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1}
+81 floor -0.167 orbit 1080 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 12 {'three net doublets': 1}
+87 floor -0.167 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 12 {'three net doublets': 1, '5/3': 1, '17/3': 2}
+99 floor -0.333 orbit 2160 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 24 {'three net doublets': 1}
+104 floor -0.333 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1, '17/3': 10}
+105 floor -0.333 orbit 2160 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1}
+111 floor -0.333 orbit 8640 SU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1, '17/3': 11}
+134 floor -0.5 orbit 120 SU(2)xSU(3)xSU(4)xSU(6) tachyons 28 {'three net doublets': 1}
+161 floor -0.333 orbit 7200 SU(2)xSU(2)xSU(3)xSU(3)xSU(4) tachyons 16 {'three net doublets': 2}
+185 floor -0.333 orbit 2400 SU(2)xSU(3)xSU(3)xSU(3)xSU(4) tachyons 14 {'three net doublets': 1}
+196 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 18 {'three net doublets': 1}
+197 floor -0.333 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 12 {'three net doublets': 1}
+201 floor -0.333 orbit 21600 SU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 12 {'three net doublets': 1, '5/3': 1, '17/3': 2}
+209 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 16 {'three net doublets': 1, '17/3': 1}
+214 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 16 {'three net doublets': 1, '17/3': 4}
+232 floor -0.333 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 8 {'three net doublets': 1}
+233 floor -0.333 orbit 2700 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1}
+237 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '5/3': 1, '17/3': 26}
+257 floor -0.167 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '17/3': 8}
+262 floor -0.167 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '17/3': 8}
+267 floor -0.167 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '17/3': 4}
+269 floor -0.333 orbit 21600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 8 {'three net doublets': 1, '17/3': 3}
+270 floor -0.167 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '17/3': 8}
+271 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 10 {'three net doublets': 1, '17/3': 22}
+272 floor -0.333 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 14 {'three net doublets': 1}
+273 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 10 {'three net doublets': 1, '17/3': 11}
+274 floor -0.167 orbit 86400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 4 {'three net doublets': 1, '17/3': 9}
+275 floor -0.167 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1, '17/3': 4}
+276 floor -0.333 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 14 {'three net doublets': 1}
+277 floor -0.167 orbit 8640 SU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1, '17/3': 6}
+278 floor -0.333 orbit 21600 SU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 14 {'three net doublets': 1, '17/3': 14}
+279 floor -0.333 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 4 {'three net doublets': 1}
+280 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 8 {'three net doublets': 2, '5/3': 1, '17/3': 14}
+281 floor -0.167 orbit 21600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 2 {'three net doublets': 2}
+283 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 0 {'three net doublets': 1}
+284 floor -0.333 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 24 {'three net doublets': 1, '17/3': 15}
+285 floor -0.167 orbit 21600 SU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 8 {'three net doublets': 1}
+286 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 8 {'three net doublets': 1, '17/3': 4}
+287 floor -0.167 orbit 86400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 2 {'three net doublets': 2, '17/3': 8}
+288 floor -0.333 orbit 8640 SU(2)xSU(2)xSU(3)xSU(5) tachyons 10 {'three net doublets': 1, '17/3': 5}
+289 floor -0.333 orbit 4320 SU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 6 {'three net doublets': 1}
+290 floor -0.333 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 18 {'three net doublets': 1, '17/3': 4}
+291 floor -0.333 orbit 2160 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(5) tachyons 24 {'three net doublets': 2, '17/3': 22}
+293 floor -0.167 orbit 21600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 4 {'three net doublets': 1, '17/3': 14}
+298 floor -0.333 orbit 5400 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(4) tachyons 12 {'three net doublets': 2, '17/3': 32}
+299 floor -0.167 orbit 21600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 4 {'three net doublets': 1, '17/3': 14}
+317 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 6 {'three net doublets': 1, '17/3': 14}
+323 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 6 {'three net doublets': 1, '17/3': 1}
+328 floor -0.333 orbit 21600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 10 {'three net doublets': 1, '17/3': 6}
+329 floor -0.167 orbit 10800 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 12 {'three net doublets': 1, '17/3': 8}
+335 floor -0.167 orbit 43200 SU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 12 {'three net doublets': 1, '5/3': 1, '17/3': 6}
+339 floor -0.333 orbit 20 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(6) tachyons 20 {'three net doublets': 2}
+340 floor -0.5 orbit 400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(3)xSU(3) tachyons 14 {'three net doublets': 2}
+341 floor -0.333 orbit 400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(3)xSU(3) tachyons 32 {'three net doublets': 1, '17/3': 18}
+342 floor -0.333 orbit 3600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3) tachyons 20 {'three net doublets': 2, '17/3': 30}
+343 floor -0.5 orbit 400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(3)xSU(3) tachyons 26 {'three net doublets': 2}
+344 floor -0.333 orbit 20 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(6) tachyons 32 {'three net doublets': 2}
+345 floor -0.333 orbit 20 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(6) tachyons 20 {'three net doublets': 1}
+346 floor -0.5 orbit 2400 SU(2)xSU(3)xSU(3)xSU(3)xSU(4) tachyons 14 {'three net doublets': 2, '17/3': 30}
+347 floor -0.333 orbit 3600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3) tachyons 20 {'three net doublets': 2, '17/3': 24}
+348 floor -0.333 orbit 2400 SU(2)xSU(3)xSU(3)xSU(3)xSU(4) tachyons 20 {'three net doublets': 2, '17/3': 24}
+349 floor -0.333 orbit 2400 SU(2)xSU(3)xSU(3)xSU(3)xSU(4) tachyons 32 {'three net doublets': 1, '17/3': 12}
+384 floor -0.167 orbit 400 SU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3)xSU(3)xSU(3) tachyons 24 {'three net doublets': 2}
+406 floor -0.167 orbit 3600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3) tachyons 24 {'three net doublets': 2}
+412 floor -0.333 orbit 3600 SU(2)xSU(2)xSU(2)xSU(2)xSU(2)xSU(3)xSU(3)xSU(3) tachyons 16 {'three net doublets': 2}
+summary:
+   ('no separate SU(3) and SU(2)', 149)
+   (('no tachyon', 'not three', '', ''), 9)
+   (('no tachyon', 'three net doublets', '', ''), 1)
+   (('tachyon', 'not three', '', ''), 196)
+   (('tachyon', 'three net doublets', '', ''), 28)
+   (('tachyon', 'three net doublets', '', '17/3'), 36)
+   (('tachyon', 'three net doublets', '5/3', '17/3'), 5)
+
+### rest
+283 SU(2) x SU(2) x SU(2) x SU(2) x SU(3) x SU(4) floors [[0.0, -0.0], [0.0, -0.333], [0.0, -0.0]] SU(3)a1 SU(2)a2 smallest k_Y None nodes 35 stopped at None

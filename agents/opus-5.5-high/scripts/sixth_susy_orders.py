@@ -111,3 +111,29 @@ def terms(M, N, n):
             if not v[:w].any() and REACH.ok(v[w:w + 8], v[w + 8:]):
                 out.add((*A[i].tolist(), *B[j].tolist()))
     return sorted(out)
+
+
+def exact(O, fields, top=30, strip=None, cost=None):
+    """Least number of values for which fields x (on)^m passes the whole rule, by an integer programme over the values and the 27 roots of the picture changes; None if there is none up to `top`.
+    cost: weights of the values; then the exponents of the cheapest product are returned."""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    M, on, n = O.M, O.on, O.n
+    f = M.X[list(fields)].sum(0)
+    if strip is not None:
+        f = np.r_[f[:n] @ strip, f[n:]]
+    U = np.linalg.svd(M.P, full_matrices=False)
+    U = U[2][U[1] > 1e-6]
+    R = np.vstack(CLASS)
+    a, b = len(on), len(R)
+    A = np.vstack([np.c_[U @ M.P[on].T, np.zeros((len(U), b))],
+                   np.c_[M.k[on].T, R.T],
+                   np.r_[M.h[on][:, 0] + M.h[on][:, 1], -np.ones(14), np.zeros(13)][None],
+                   np.r_[M.h[on][:, 2], np.zeros(14), -np.ones(13)][None]])
+    r = np.r_[-U @ f[:n], -f[n:n + 8], 2 - f[n + 8] - f[n + 9], 1 - f[n + 10]]
+    A2 = np.c_[M.h[on].T, np.zeros((3, b))]                             # each plane: at least one, whole steps follow from the class
+    e = 1e-5
+    c = np.r_[np.ones(a), np.zeros(b)]
+    z = milp(c if cost is None else np.r_[cost, np.zeros(b)], constraints=[LinearConstraint(A, r - e, r + e), LinearConstraint(A2, 1 - f[n + 8:] - e, np.inf), LinearConstraint(c[None], max(0, 3 - len(fields)), top)], integrality=np.ones(a + b), bounds=Bounds(0, top), options={"time_limit": 20})
+    if z.x is None:
+        return None
+    return int(round(z.fun)) if cost is None else np.round(z.x[:a]).astype(int)

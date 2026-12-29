@@ -35,7 +35,7 @@ def cubic_ranks(M, odd, signs=None):
 def vacuum(M, odd, conf, top=4, time_=30., **k):
     N, cuts = M.at["N"], []
     N = N[~odd[N]]
-    for step in range(60):                                              # until no F term with up to `top` + 1 fields is left
+    for _ in range(60):                                              # until no F term with up to `top` + 1 fields is left
         r = problem(M, odd, conf, time=time_, cuts=cuts, **k)
         if r is None:
             return None
@@ -44,7 +44,7 @@ def vacuum(M, odd, conf, top=4, time_=30., **k):
         if not bad:
             break
         cuts += list(bad)
-    r["rounds"], r["cuts"] = step + 1, len(cuts)
+    r["cuts"] = len(cuts)
     r["pairs by order"] = {}
     for nm, y, I, J in mirrors(M):
         T = {q: O.table(I[odd[I] == q], J[odd[J] == q]) for q in (True, False)}
@@ -71,5 +71,5 @@ if __name__ == "__main__":
                 continue
             out.append({k: d[k] for k in ("V", "c", "w", "kY", "Y", "algebra", "confining")} | {"z": m["z"], "even doublets": m["even doublets"], "cubic": c} | r)
             left = {k: v[0] - v[1][-1] for k, v in r["pairs by order"].items()}
-            print(d["V"], d["kY"], {k: v[:2] for k, v in c.items()}, "even H", m["even doublets"], "on", len(r["on"]), "left", left, "F", r["F terms"], "rounds", r["rounds"], round(time.time() - t0), flush=True)
+            print(d["V"], d["kY"], {k: v[:2] for k, v in c.items()}, "even H", m["even doublets"], "on", len(r["on"]), "left", left, "F", r["F terms"], round(time.time() - t0), flush=True)
             json.dump(out, open(sys.argv[3], "w"))

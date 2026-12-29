@@ -8,7 +8,7 @@ import numpy as np
 from asym_planes2_forces import ALPHA, B, shifts
 from scipy.optimize import linprog
 from sixth_susy_flat import mirrors
-from sixth_susy_orders import REACH, Orders
+from sixth_susy_orders import REACH, Orders, exact
 
 UNIT = .3677
 
@@ -20,8 +20,26 @@ def rays(M, on, tries=400, seed=0):
     n = len(on)
     for _ in range(tries):
         r = linprog(rng.normal(size=n), A_eq=np.vstack([Q.T, np.ones(n)]), b_eq=np.r_[np.zeros(Q.shape[1]), 1], bounds=(0, None), method="highs-ds")
+        if r.x is None:
+            return np.zeros((0, n))
         x = r.x / r.x.max()
         out[tuple(np.round(x, 6))] = x
+    return np.array(list(out.values()))
+
+
+def corners(M, on, tries=400, seed=0):
+    """Corners of {X >= 0, sum X p = - A / 12}: every D-flat point is a mean of them plus rays.  One corner X = 0 without an anomalous U(1)."""
+    A = M.P.sum(0)
+    if np.abs(A).max() < 1e-6:
+        return np.zeros((1, len(on)))
+    S = np.vstack([M.P[on], A])
+    U = np.linalg.svd(S, full_matrices=False)
+    U = U[2][U[1] > 1e-6]
+    rng, out = np.random.default_rng(seed), {}
+    for _ in range(tries):
+        r = linprog(rng.uniform(0, 1, len(on))**3, A_eq=U @ M.P[on].T, b_eq=-U @ A / 12, bounds=(0, None), method="highs-ds")
+        assert r.x is not None
+        out[tuple(np.round(r.x, 6))] = r.x
     return np.array(list(out.values()))
 
 
@@ -31,12 +49,14 @@ class Point:
         self.O, self.C = Orders(M, on, top), C
         self.rng = np.random.default_rng(seed)
         self.R = rays(M, self.on)
+        self.corner = corners(M, self.on)
+        self.kept = {}
         self.blocks = []
         for nm, y, I, J in mirrors(M):
             for q in (True, False):
                 a, b = I[odd[I] == q], J[odd[J] == q]
                 if len(a) and len(b):
-                    self.blocks.append((nm, y, q, self.entries(a, b), len(a), len(b)))
+                    self.blocks.append((nm, y, q, self.fixed(a, b), len(a), len(b)))
 
     def entries(self, A, B_, extra=()):
         """(rows, columns, exponents, sign): one row for every allowed product; signs beyond three fields are fixed draws."""
@@ -56,6 +76,13 @@ class Point:
                     else:
                         s.append(float(self.rng.choice([-1, 1]) * self.rng.uniform(.7, 1.3)))
         return np.array(r, int), np.array(c, int), np.array(E, float).reshape(-1, len(self.on)), np.array(s)
+
+    def fixed(self, A, B_, extra=()):
+        """entries, computed once: the assumed coefficients are the same at every point of the vacuum."""
+        k = tuple(map(int, A)), tuple(map(int, B_)), tuple(map(int, extra))
+        if k not in self.kept:
+            self.kept[k] = self.entries(A, B_, extra)
+        return self.kept[k]
 
     def matrix(self, e, na, nb, X):
         r, c, E, s = e
@@ -99,7 +126,7 @@ def yukawas(P, X, g=1.):
     M, a, odd = P.M, P.M.at, P.odd
     pick = lambda k, o: a[k][odd[a[k]] == o]                            # noqa: E731
     Hu, Hd = pick("Hu+", False), pick("L-", False)
-    H = P.matrix(P.entries(Hu, Hd), len(Hu), len(Hd), X)
+    H = P.matrix(P.fixed(Hu, Hd), len(Hu), len(Hd), X)
     U, s, Vt = np.linalg.svd(H)
     hu, hd, mu = U[:, -1], Vt[-1], s[-1]
     # the same directions on the other weak component
@@ -111,7 +138,7 @@ def yukawas(P, X, g=1.):
         A, B_ = pick(x, True), pick(xm, True)
         if not len(B_):
             return A, np.eye(len(A))
-        v = np.linalg.svd(P.matrix(P.entries(B_, A), len(B_), len(A), X))[2]
+        v = np.linalg.svd(P.matrix(P.fixed(B_, A), len(B_), len(A), X))[2]
         return A, v[len(B_):].T if len(A) - len(B_) == 3 else v[-3:].T
     out = {}
     Qp, Qm = pick("Q+", True), pick("Q-", True)
@@ -120,12 +147,45 @@ def yukawas(P, X, g=1.):
     e, Le = light("e", "~e")
     L = pick("L-", True)
     Lh = pick("Hu+", True)
-    Ll = np.linalg.svd(P.matrix(P.entries(Lh, L), len(Lh), len(L), X))[2][-3:].T
+    Ll = np.linalg.svd(P.matrix(P.fixed(Lh, L), len(Lh), len(L), X))[2][-3:].T
     mat = {}
     for n, A, B_, R, Lft, hs, w in (("up", Qp, u, Lu, np.eye(len(Qp)), Hum, hu), ("down", Qm, d, Ld, np.eye(len(Qm)), Hdp, hd), ("lepton", L, e, Le, Ll, Hdp, hd)):
-        Y = sum(c * P.matrix(P.entries(A, B_, (h,)), len(A), len(B_), X) for c, h in zip(w, hs, strict=True) if abs(c) > 1e-9)
+        Y = sum(c * P.matrix(P.fixed(A, B_, (h,)), len(A), len(B_), X) for c, h in zip(w, hs, strict=True) if abs(c) > 1e-9)
         mat[n] = Lft.T @ Y @ R
         out[n] = np.linalg.svd(mat[n], compute_uv=False).tolist()
     if len(Qp) == 3:
         out["V"] = np.abs(np.linalg.svd(mat["up"])[0].T @ np.linalg.svd(mat["down"])[0]).tolist()
     return out | {"mu": float(mu), "next Higgs mass": float(s[-2]), "hu": dict(zip(map(int, Hu), hu.round(3).tolist(), strict=True)), "hd": dict(zip(map(int, Hd), hd.round(3).tolist(), strict=True))}, mat
+
+
+class Full(Point):
+    """Point with every mass and Yukawa entry present: entries without products up to `top` values get their cheapest products of any order (integer programme, `looks` different weightings), so no mass is left free."""
+
+    def __init__(self, M, odd, on, C=None, top=4, looks=6, deepest=16, seed=0):
+        self.looks, self.deepest, self.memo = looks, deepest, {}
+        self.W = np.vstack([np.ones(len(on)), np.random.default_rng(1).uniform(.15, 1.5, (looks - 1, len(on)))])
+        super().__init__(M, odd, on, C, top, seed)
+
+    def entries(self, A, B_, extra=()):
+        r, c, E, s = super().entries(A, B_, extra)
+        have = set(zip(r.tolist(), c.tolist(), strict=True))
+        r, c, E, s = r.tolist(), c.tolist(), E.tolist(), s.tolist()
+        for i, a in enumerate(A):
+            for j, b in enumerate(B_):
+                if (i, j) in have:
+                    continue
+                k = tuple(np.round(72 * self.M.X[[a, b, *extra]].sum(0)).astype(int).tolist())
+                if k not in self.memo:
+                    z = set()
+                    for w in self.W:
+                        n = exact(self.O, (a, b, *extra), self.deepest, cost=w)
+                        if n is None:
+                            break
+                        z.add(tuple(n.tolist()))
+                    self.memo[k] = sorted(z)
+                for n in self.memo[k]:
+                    r.append(i)
+                    c.append(j)
+                    E.append(list(map(float, n)))
+                    s.append(float(self.rng.choice([-1, 1]) * self.rng.uniform(.7, 1.3)))
+        return np.array(r, int), np.array(c, int), np.array(E, float).reshape(-1, len(self.on)), np.array(s)

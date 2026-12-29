@@ -56,8 +56,8 @@ def pairs_of(M, odd, I, J, N):
     return out
 
 
-def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, force=(), off=(), least=1e-3, cuts=(), terms=(), deep=False, zero=()):
-    """Best clean vacuum.  cuts: sets of fields that must not all be on (terms of higher order found before);  terms: allowed products of neutral fields (sixth_susy_orders.terms);  deep: masses with two neutral values count too;  zero: charged fields that must keep no mass term at all at these orders;  want: {(name, 6Y): required number of massive pairs}; spare: Higgs pairs left out of the count.  Returns dict or None."""
+def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, force=(), off=(), least=1e-3, cuts=(), terms=(), deep=False, zero=(), scale=1e-2):
+    """Best clean vacuum.  cuts: sets of fields that must not all be on (terms of higher order found before);  terms: allowed products of neutral fields (sixth_susy_orders.terms);  deep: masses with two neutral values count too;  zero: charged fields that must keep no mass term at all at these orders;  want: {(name, 6Y): required number of massive pairs}; spare: Higgs pairs left out of the count;  scale = 1: with an anomalous U(1), sizes X <= 1 in true units (4 pi^2 alpha' |v|^2);  weight: {(name, 6Y) or (name, 6Y, odd): value of one massive pair}.  Returns dict or None."""
     N = neutral(M, odd, confined)
     n = len(N)
     pos = {int(f): i for i, f in enumerate(N)}
@@ -145,21 +145,23 @@ def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, forc
         for c, z in d.items():
             M_[r, c] = z
     lb, ub = np.zeros(nv), np.ones(nv)
-    lb[-1], ub[-1] = (0, 0) if free else (1e-2, 1)
+    lb[-1], ub[-1] = (0, 0) if free else (scale, 1)
     for f in force:
         lb[pos[int(f)]] = 1
     for f in off:
         ub[pos[int(f)]] = 0
     c = np.zeros(nv)
     for e, z in enumerate(m):
-        c[2 * n + e] = -(weight or {}).get((S[z[0]][0], S[z[0]][1]), 1.)
+        w = weight or {}
+        c[2 * n + e] = -w.get((S[z[0]][0], S[z[0]][1], bool(odd[z[1]])), w.get((S[z[0]][0], S[z[0]][1]), 1.))
     c[:n] = 1e-3
     integ = np.r_[np.ones(n), np.zeros(n + len(m) + len(aux) + 1)]
     r = milp(c, constraints=LinearConstraint(M_.tocsr(), lo, hi), integrality=integ, bounds=Bounds(lb, ub), options={"time_limit": time, "mip_rel_gap": 1e-3})
     if r.x is None:
         return None
     on = [int(N[i]) for i in range(n) if r.x[i] > .5]
-    out = {"on": on, "X": [float(r.x[n + i]) for i in range(n) if r.x[i] > .5], "status": int(r.status), "neutral": n, "terms": len(trip), "pairs": {}}
+    got = [(z, r.x[2 * n + e]) for e, z in enumerate(m)]
+    out = {"even": {f"{S[q][0]} {S[q][1]:g}": round(sum(float(v) for z, v in got if z[0] == q and not odd[z[1]]), 1) for q in range(len(S))}, "on": on, "X": [float(r.x[n + i]) for i in range(n) if r.x[i] > .5], "status": int(r.status), "neutral": n, "terms": len(trip), "pairs": {}}
     s = set(on)
     for q, (nm, y, k) in enumerate(S):
         got = sum(r.x[2 * n + e] for e, z in enumerate(m) if z[0] == q)

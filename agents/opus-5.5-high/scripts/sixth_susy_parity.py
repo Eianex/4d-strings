@@ -12,7 +12,7 @@ import time
 
 import numpy as np
 from asym_planes_scan import basis
-from sixth_susy_vacuum import Vac, centre, forces
+from sixth_susy_vacuum import Vac, forces
 from sixth_susy_yukawa import Model
 
 

@@ -199,3 +199,8 @@ R11372 a R11379 quedan libres.
 
 - «Falla k_Y = 17/3» en M52 **supone cargas enteras**. Sin pedirlas se llega a 8/3, y no menos (`core-m52`, R11447).
 - El giro de M52 está publicado desde 2002: [hep-th/0202057](https://arxiv.org/abs/hep-th/0202057), tabla 1 (R11442).
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- Los términos de masa de M52 dejaban fuera los escalares con vibración. Añadidos en `core-sixth` (R11567): no cambia ninguno para fermiones cargados.
+- El punto simétrico de M52 es una silla a un lazo (`core-min`, R11508).

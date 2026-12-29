@@ -528,8 +528,8 @@
 ~leylineas|m30|por qué solo pesa un quark up
 ~leybalance|leytorres|otra lectura de 1/72 y 1/144, en otra cuerda
 ~leybalance|leymaneras|las maneras de cerrar que se cuentan
-~leymenos|m30|nunca puede cumplirlo
-~leymenos|m51|nunca puede cumplirlo
+~leymenos|m30|no lo cumple; otras de su clase sí
+~leymenos|m51|no lo cumple; otras de su clase sí
 ~leymenos|leycuerda|su suma es 4, no 1
 ~leybajocero|m50|no tiene nada girado bajo cero y aun así puede hacerse inestable
 ~m52|leyordenes|una de las dos con tres familias
@@ -544,6 +544,19 @@
 ~leycadena|leydos|aquí sale lo que allí se ponía
 ~leycadena|leycopias|qué separa el tercio de la media vuelta
 ~leyhipercarga|m51|tiene 5/3, pero no cumple la quinta frase
-~leyhipercarga|m50hija|la lista que se está mirando
+~leyhipercarga|m50hija|la lista en la que está
 ~leyderecha|m52|el tercer paso, al pie de la letra
 ~m52hijas|leyhipercarga|aquí la respuesta es no
+~m54|leycadena|cumple también su frase dudosa
+~leyversionb|leycadena|dos maneras de llegar al 4
+~leyversionb|m30|la cumple, por construcción
+~leyversionb|m43|la cumple, por construcción
+~leyversionb|m51|la cumple, por construcción
+~m53|m50|es hija suya, con dos líneas
+~m53|leycadena|cumple las cinco frases
+~m53hermanas|m53|la misma lista
+~m55|leycadena|cumple las cinco frases
+~m55|m50|es hija suya, con una línea
+~m55|m50copias|la misma idea
+~m52sexto|m30|allí el 1/6 es otra cosa
+~m52sexto|leymodo|la otra manera de tener un 1/6

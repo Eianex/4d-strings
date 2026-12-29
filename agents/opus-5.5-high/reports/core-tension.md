@@ -211,3 +211,7 @@ R11333 a R11339 quedan libres.
 ## Nota al integrar (29 de diciembre, integración 64)
 
 «Los puntos fijos no pesan» se retira como argumento a favor del 2 × 3: lo observado es la energía total (`core-nine`, R11370). La lista es correcta, con dos precisiones. «Solo el 2 × 3 pesa cero» quiere decir signo como paso propio, porque (7, 1, 2)/6 también es 2 × 3 y pesa 0,0132. Y la cuerda de orden 9, con color y fuerza débil separados, tiene cero familias netas (R11362, R11363).
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **Alcance (`core-min`, R11500).** Poner en fila las energías de cuerdas distintas no dice cuál elige la naturaleza: por los campos sin girar no hay camino entre cuerdas de energía distinta.

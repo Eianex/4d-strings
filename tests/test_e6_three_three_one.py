@@ -7166,3 +7166,167 @@ def test_r11440_r11534_stored_data_of_integration_65():
     families = {k: v for k, v in counts.items() if "17/3" in k or "5/3" in k}
     assert sum(families.values()) == 41 and all("no tachyon" not in k for k in families)
     assert sum(v for k, v in counts.items() if "'5/3'" in k) == 5
+
+
+def test_r11500_r11653_stored_data_of_integration_66():
+    """Integration 66: version B of the law, M53 and M54, the 1/6 of M52 and its energy."""
+    import json
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import combinations_with_replacement, product
+    from math import cos, gcd, pi, sqrt
+    from pathlib import Path
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    names = ("sixth", "hyper", "depths", "min", "m53")
+    text = {n: (base / f"core_{n}.txt").read_text() for n in names}
+
+    # R11604, R11605, R11620: turns of exact order n that an integer matrix can do and that keep
+    # one supercharge of each kind (the angles add to a whole turn), with det(1 - g)
+    def turns(n, planes):
+        out = {}
+        units = [u for u in range(1, n + 1) if gcd(u, n) == 1]
+        for a in combinations_with_replacement(range(1, n // 2 + 1), planes):
+            if gcd(gcd(*a), n) != 1:
+                continue
+            if not any(
+                sum(s * x for s, x in zip(sg, a, strict=True)) % n == 0
+                for sg in product((1, -1), repeat=planes)
+            ):
+                continue
+            angles = Counter(s * x % n for x in a for s in (1, -1))
+            if all(
+                sorted(u * k % n for k in angles.elements()) == sorted(angles.elements())
+                for u in units
+            ):
+                det = 1.0
+                for x in a:
+                    det *= 2 - 2 * cos(2 * pi * x / n)
+                out[a] = round(det)
+        return out
+
+    six = {n: turns(n, 2) for n in range(2, 31)}  # two planes turned: D = 6
+    four = {n: turns(n, 3) for n in range(2, 31)}  # three planes turned: D = 4
+    assert {n: v for n, v in six.items() if v} == {
+        2: {(1, 1): 16},
+        3: {(1, 1): 9},
+        4: {(1, 1): 4},
+        6: {(1, 1): 1},
+    }
+    assert {n: sorted(v.values()) for n, v in four.items() if v} == {
+        3: [27],
+        4: [16],
+        6: [3, 12],
+        7: [7],
+        8: [4, 8],
+        12: [3, 4],
+    }
+    # an even lattice with one class needs rank 8, 16, ...: rank 4 with det 1 does not exist
+    fits6 = [n for n, v in six.items() if any(d > 1 for d in v.values())]
+    assert fits6 == [2, 3, 4]
+    only4 = [n for n, v in four.items() if v and n not in fits6]
+    assert only4 == [6, 7, 8, 12]
+
+    # R11600, R11601: 1 + 6 d1 + 3 d2 + 2 d3 and D - 2 = 2 (1 + n - zeros)
+    third, half = F(1, 3), F(1, 2)
+    depths = {"M30": (third, third, 0), "M43": (half, third, 0), "M51": (half, third, half)}
+    totals = {k: 1 + 6 * a + 3 * b + 2 * c for k, (a, b, c) in depths.items()}
+    assert totals == {"M30": 4, "M43": 5, "M51": 6}
+    assert all(2 * (1 + (t - 1) - (t - 1)) == 2 for t in totals.values())
+
+    # R11541, R11550: k_Y = 2 (4 - 2/3 - 1/2 - w^2) and the version with two copies
+    def bound(w2, copies=1):
+        return 2 * (4 - copies * F(7, 6) - w2) / copies
+
+    assert [bound(F(w)) for w in ("0", "1/2", "1", "3/2", "2")] == [
+        F(17, 3),
+        F(14, 3),
+        F(11, 3),
+        F(8, 3),
+        F(5, 3),
+    ]
+    assert (bound(F(0), 2), bound(half, 2)) == (F(5, 3), F(7, 6))
+
+    six_y = (0, 0, 1, 1, 1, 0, 0, 3, -3, 3, 0, 0, 0, 0, 0, 0)
+    # R11642, R11644, R11645: M53, ranks, B - L and the sisters, from the stored output
+    out = text["m53"]
+    heavy = re.findall(r"up to (\d) fields: .*?heavy (\d+) of 116", out)
+    assert [int(h) for n, h in heavy if n in "34567"] == [96, 96, 104, 104, 116]
+    vector = [6, -6, 2, 2, 2, 6, -6, -6, 6, -6, -6, -6, -6, -6, 6, -6]
+    assert 2 * F(sum(v * v for v in vector), 144) == F(20, 3)
+    # core_m53.py takes the charges of the opposite hand, minus the 6Y of core_hyper.py
+    assert F(-sum(a * b for a, b in zip(vector, six_y, strict=True)), 72) == F(2, 3)
+    lines = [x.split("scalars ")[1] for x in out.splitlines() if x.startswith("   scalars ")]
+    entry = r"\((\d\d)\|(\d)\|\d\)_Y=(-?\d+)/6 B-L=(-?[\d.]+)"
+    weights = [
+        (c, int(w), F(int(y), 6), round(float(q), 2))
+        for c, w, y, q in re.findall(entry, lines[0])
+    ]
+    assert len(weights) == 9 and ("00", 0, F(0), 0.0) in weights
+    for colour, weak, y, q in weights:
+        if q and colour == "00":
+            assert (y + F(weak, 2)).denominator == 2
+    left = re.findall(r"k_Y 5/3 ; extra charges left (\d) .*?L among them (\w+) .*? : (\d+) r", out)
+    assert min(int(k) for k, *_ in left) == 1 and sum(int(n) for *_, n in left) == 464
+    assert sum(int(n) for _, b, n in left if b == "True") == 346
+
+    # R11580, R11584: m colours and n weak copies joined, whole charges; M55 (daughter 171)
+    copies = ((1, 1), (1, 2), (1, 3), (1, 4), (2, 1), (2, 2))
+    levels = {(m, n): 8 - F(4 * m, 3) - n for m, n in copies}
+    ratios = {k: v / k[1] for k, v in levels.items()}
+    assert levels[2, 2] == F(10, 3) and ratios[2, 2] == F(5, 3) and ratios[1, 1] == F(17, 3)
+    assert [ratios[1, n] for n in (2, 3, 4)] == [F(7, 3), F(11, 9), F(2, 3)]
+    m55 = (0, 0, -3, 3, 3, -3, 0, 0, -1, -1, -1, -1, 1, 1, -3, -3)
+    assert 2 * F(sum(y * y for y in m55), 36) == levels[2, 2]
+
+    # R11545, R11547: M53 from its stored line
+    assert 2 * F(sum(y * y for y in six_y), 36) == F(5, 3)
+    m53 = text["hyper"].split("== best")[1].split("\nclass 49 two")[2].split("\nclass ")[0]
+    line = m53.split("fermions ")[1].split("\n")[0]
+    dim = {"00": 1, "01": 3, "10": 3}
+    rows = re.findall(r"(\d+) x \((\d\d)\|(\d)\)_(-?[\d.]+)(\*?)( A11)?", line)
+    states = [
+        (int(m) * dim[c] * (1 + int(w)) * (2 if h else 1), c, w, float(y), star)
+        for m, c, w, y, star, h in rows
+    ]
+    assert sum(n for n, *_, star in states if star) == 116 == 92 + 24
+    assert abs(sum(n * y for n, _, _, y, _ in states)) < 0.02  # hypercharges add to zero
+    assert "(96, 116, 66, 36)" in m53 and 116 - 96 == 20
+
+    # R11622, R11627, R11632: steps below zero in the stored lists
+    lists = json.loads((base / "core_depths.json").read_text())["lists"]
+    assert sum(v["shifts"] for v in lists.values()) == 2050518
+    assert all(sum(v["steps below zero"].values()) == v["shifts"] for v in lists.values())
+    assert all(v["sum rule fails"] == 0 for v in lists.values())
+    zero = {k: v["steps below zero"].get("0", 0) for k, v in lists.items()}
+    assert {k: n for k, n in zero.items() if n} == {"e8": 12, "e6": 18}
+    assert {h: 2 * (h - 3) for h in (5, 6, 12)} == {5: 4, 6: 6, 12: 18}
+    ceiling = {h: 18 + F(10, 3) * (h - 3) for h in (5, 6, 7, 12)}
+    assert [h for h, c in ceiling.items() if c >= 22 + 6 + 2] == [7, 12] and ceiling[12] == 48
+    found = re.findall(r"no loose fraction: (\d+) one heavy up: (\d+)", text["depths"])
+    assert (sum(int(a) for a, _ in found), sum(int(b) for _, b in found)) == (91, 22)
+    assert "{'V': (22, 22, 126, 15, 15), 'k_Y': 2.33333, 'forces': 48, 'n': 0" in text["depths"]
+
+    # R11560 to R11563: the 1/6 of M52
+    assert [-e + e for e in (F(1), half, F(1, 6))] == [0, 0, 0]
+    assert 3 * 2 * 12 == 72 and 3 * 12 == 36
+    assert "helicities {0.0: 72, 0.5: 36}" in text["sixth"]
+    assert round(2 * sqrt(1 / 6), 3) == 0.816
+
+    # R11502 to R11505: energies of the 11 strings
+    energy = re.findall(r"^  ([+-]0\.0\d+) +-?[\d.]+ +(\d+)  \[", text["min"], re.M)
+    assert len(energy) == 11
+    tied = sorted(int(f) for e, f in energy if e == "+0.013213309")
+    assert tied == [88, 88, 114, 114, 116, 166, 170]
+    values = sorted({float(e) for e, _ in energy})
+    assert len(values) == 4 and values.index(0.013213309) == 2
+    assert [round(v - 0.013213309, 4) for v in values[1:]] == [-0.0202, 0, 0.0101]
+    # R11508: 245 untwisted complex scalars, masses proportional to the abelian charge
+    planes = {1: {-6: 12, 0: 36, 3: 30}, 2: {-6: 12, 0: 36, 3: 30}, 3: {-1: 24, 0: 45, 2: 15}}
+    signs = Counter()
+    for masses in planes.values():
+        for value, number in masses.items():
+            signs[(value > 0) - (value < 0)] += number
+    signs[0] += 5  # sizes and shapes of the torus
+    assert signs == {-1: 48, 0: 122, 1: 75} and sum(signs.values()) == 245

@@ -1,0 +1,85 @@
+== joined
+  first coefficients of the left trace of g, g^2, g^3 (levels -1, 0, 1, 2): an untwisted field cannot change them if the power turns the three planes (g, g^2)
+  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 1, 0, 0, 0, 0, 1): SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6) x U(1)^1, forces 88; left floors {1: '0', 2: '0', 3: '0'}; traces g [1.0, 1.0, 0.0, -2.0], g^2 [1.0, 9.0, 0.0, -82.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 12.0}, 2: {'0': 9.0}}
+  (0, 0, 1, 0, 0, 0, 0, 1, 0) (0, 1, 0, 0, 0, 0, 1, 0, 0): SO(8) x SU(3) x SU(4) x SU(6) x U(1)^2, forces 88; left floors {1: '0', 2: '0', 3: '0'}; traces g [1.0, 1.0, 0.0, -2.0], g^2 [1.0, 9.0, 0.0, -82.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 12.0}, 2: {'0': 9.0}}
+  (0, 1, 0, 0, 0, 0, 1, 0, 0) (0, 2, 0, 0, 0, 0, 0, 0, 1): SO(12) x SO(8) x SU(2) x SU(4) x U(1)^2, forces 114; left floors {1: '0', 2: '-1/3', 3: '0'}; traces g [1.0, -2.0, 9.0, -20.0], g^2 [1.0, 90.0, 1701.0, 15956.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 8.0}, 2: {'-1/3': 1.0, '0': 18.0}}
+  (0, 1, 0, 1, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0): SU(7) x SU(8) x U(1)^3, forces 114; left floors {1: '0', 2: '-1/3', 3: '0'}; traces g [1.0, -2.0, 9.0, -20.0], g^2 [1.0, 90.0, 1701.0, 15956.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 8.0}, 2: {'-1/3': 1.0, '0': 18.0}}
+  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 1, 0, 1, 0, 0, 0, 0, 0): SO(10) x SU(2) x SU(2) x SU(8) x U(1)^2, forces 116; left floors {1: '0', 2: '-1/3', 3: '0'}; traces g [1.0, 4.0, -9.0, 16.0], g^2 [1.0, 90.0, 1701.0, 15956.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 16.0}, 2: {'-1/3': 1.0, '0': 18.0}}
+  (0, 0, 2, 0, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0): SU(7) x SU(9) x U(1)^2, forces 130; left floors {1: '0', 2: '0', 3: '-1/2'}; traces g [1.0, -1.0, 4.0, -2.0], g^2 [1.0, 9.0, 0.0, -82.0], g^3 [1.0, 272.0, 10108.0, 141952.0]; states at or below zero {1: {'0': 9.0}, 2: {'0': 9.0}}
+  (0, 0, 0, 0, 0, 0, 0, 2, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0): E6 x SU(2) x SU(3) x SU(3) x SU(6) x U(1)^0, forces 132; left floors {1: '0', 2: '0', 3: '-1/2'}; traces g [1.0, 5.0, -8.0, -2.0], g^2 [1.0, 9.0, 0.0, -82.0], g^3 [1.0, 272.0, 10108.0, 141952.0]; states at or below zero {1: {'0': 18.0}, 2: {'0': 9.0}}
+  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 0, 2, 0, 0, 0, 0, 0, 0): SO(10) x SU(2) x SU(2) x SU(9) x U(1)^1, forces 132; left floors {1: '0', 2: '0', 3: '-1/2'}; traces g [1.0, 5.0, -8.0, -2.0], g^2 [1.0, 9.0, 0.0, -82.0], g^3 [1.0, 272.0, 10108.0, 141952.0]; states at or below zero {1: {'0': 18.0}, 2: {'0': 9.0}}
+  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0): SO(16) x SU(2) x SU(3) x SU(6) x U(1)^0, forces 166; left floors {1: '1/6', 2: '-1/3', 3: '0'}; traces g [1.0, -8.0, 27.0, -56.0], g^2 [1.0, 252.0, 5103.0, 48032.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {}, 2: {'-1/3': 3.0, '0': 36.0}}
+  (1, 1, 0, 0, 0, 0, 0, 1, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0): SO(10) x SO(16) x SU(2) x U(1)^2, forces 170; left floors {1: '0', 2: '-1/3', 3: '0'}; traces g [1.0, 4.0, -9.0, 16.0], g^2 [1.0, 252.0, 5103.0, 48032.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 16.0}, 2: {'-1/3': 3.0, '0': 36.0}}
+  (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 3, 0, 0, 0, 0, 0, 0, 0): E7 x SO(16) x SU(2) x U(1)^0, forces 256; left floors {1: '0', 2: '-2/3', 3: '0'}; traces g [1.0, 19.0, -81.0, 295.0], g^2 [1.0, 495.0, 69255.0, 2044763.0], g^3 [1.0, 16.0, -132.0, 640.0]; states at or below zero {1: {'0': 32.0}, 2: {'-2/3': 1.0, '-1/3': 3.0, '0': 9.0}}
+  different traces of g: 7 Counter({(1.0, 1.0, 0.0, -2.0): 2, (1.0, -2.0, 9.0, -20.0): 2, (1.0, 4.0, -9.0, 16.0): 2, (1.0, 5.0, -8.0, -2.0): 2, (1.0, -1.0, 4.0, -2.0): 1, (1.0, -8.0, 27.0, -56.0): 1, (1.0, 19.0, -81.0, 295.0): 1})
+== energy
+  V in M_s^4; N_b - N_f of the whole string; forces; lowest left energy in g, g^2, g^3
+  -0.033251771    300.000000   256  ['0', '-2/3', '0']  trace of g [1.0, 19.0, -81.0]  (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  -0.006982960    168.000000   132  ['0', '0', '-1/2']  trace of g [1.0, 5.0, -8.0]  (0, 0, 0, 0, 0, 0, 0, 2, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0)
+  -0.006982960    168.000000   132  ['0', '0', '-1/2']  trace of g [1.0, 5.0, -8.0]  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 0, 2, 0, 0, 0, 0, 0, 0)
+  +0.013213309     48.000000    88  ['0', '0', '0']  trace of g [1.0, 1.0, -0.0]  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 1, 0, 0, 0, 0, 1)
+  +0.013213309     48.000000    88  ['0', '0', '0']  trace of g [1.0, 1.0, -0.0]  (0, 0, 1, 0, 0, 0, 0, 1, 0) (0, 1, 0, 0, 0, 0, 1, 0, 0)
+  +0.013213309     48.000000   114  ['0', '-1/3', '0']  trace of g [1.0, -2.0, 9.0]  (0, 1, 0, 0, 0, 0, 1, 0, 0) (0, 2, 0, 0, 0, 0, 0, 0, 1)
+  +0.013213309     48.000000   114  ['0', '-1/3', '0']  trace of g [1.0, -2.0, 9.0]  (0, 1, 0, 1, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0)
+  +0.013213309     48.000000   116  ['0', '-1/3', '0']  trace of g [1.0, 4.0, -9.0]  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 1, 0, 1, 0, 0, 0, 0, 0)
+  +0.013213309     48.000000   166  ['1/6', '-1/3', '0']  trace of g [1.0, -8.0, 27.0]  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  +0.013213309     48.000000   170  ['0', '-1/3', '0']  trace of g [1.0, 4.0, -9.0]  (1, 1, 0, 0, 0, 0, 0, 1, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  +0.023311444    -12.000000   130  ['0', '0', '-1/2']  trace of g [1.0, -1.0, 4.0]  (0, 0, 2, 0, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0)
+== zero
+  forces 88: (ceiling - left trace) / h = [-0.+0.j  0.+0.j  0.-0.j]  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 1, 0, 0, 0, 0, 1)
+  forces 88: (ceiling - left trace) / h = [-0.+0.j  0.+0.j  0.-0.j]  (0, 0, 1, 0, 0, 0, 0, 1, 0) (0, 1, 0, 0, 0, 0, 1, 0, 0)
+  forces 114: (ceiling - left trace) / h = [3.+0.j 3.-0.j 3.-0.j]  (0, 1, 0, 0, 0, 0, 1, 0, 0) (0, 2, 0, 0, 0, 0, 0, 0, 1)
+  forces 114: (ceiling - left trace) / h = [3.+0.j 3.+0.j 3.-0.j]  (0, 1, 0, 1, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0)
+  forces 116: (ceiling - left trace) / h = [-3.+0.j -3.+0.j -3.-0.j]  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 1, 0, 1, 0, 0, 0, 0, 0)
+  forces 130: (ceiling - left trace) / h = [2.00844935+0.00875711j 1.99960993-0.0009895j  1.98531639+0.01102509j]  (0, 0, 2, 0, 0, 0, 0, 0, 0) (1, 1, 1, 0, 0, 0, 0, 0, 0)
+  forces 132: (ceiling - left trace) / h = [-4.01689869-0.01751421j -3.99921985+0.00197899j -3.97063279-0.02205018j]  (0, 0, 0, 0, 0, 0, 0, 2, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0)
+  forces 132: (ceiling - left trace) / h = [-4.01689869-0.01751421j -3.99921985+0.00197899j -3.97063279-0.02205018j]  (0, 0, 0, 0, 0, 0, 1, 0, 1) (0, 0, 2, 0, 0, 0, 0, 0, 0)
+  forces 166: (ceiling - left trace) / h = [9.+0.j 9.-0.j 9.-0.j]  (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  forces 170: (ceiling - left trace) / h = [-3.+0.j -3.-0.j -3.-0.j]  (1, 1, 0, 0, 0, 0, 0, 1, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  forces 256: (ceiling - left trace) / h = [-17.88590257+0.11722612j -18.00526042-0.01336342j
+ -18.19885601+0.15104384j]  (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 3, 0, 0, 0, 0, 0, 0, 0)
+  s = [-1.-0.j -1.-0.j -1.-0.j]
+  order 2 x 3 exchange, control: h conj(R) under W3 over (ceiling left trace) conj(R under W3) has constant modulus: [0.11111111 0.11111111 0.11111111]
+== control
+  covariance of the pieces: T 4.261692980870855e-18  S 3.7159287217584364e-29
+  M52: V = +0.013213309 (core-tension +0.013213309), N_b - N_f = 48.000000 (core-nine 48)
+  pieces of g^2: largest value 1.8539421508630344e-29
+  pieces of g^3, right side: largest value 2.046300565911438e-34  with one turn inserted (planes 1, 2, 3) [5.252143759341072e-35, 5.029292937496942e-35, 1.8998288183433038e-35]
+  Z3 (1, 0, 0, 0, 0, 0, 0, 0, 1) (1, 1, 0, 0, 0, 0, 0, 0, 0): insertion constant to 5.3e-31, equal in the three planes to 5.8e-32; length 305.470129, by hand (305.47012947258855, 132.27244611029164)
+  Z3 (0, 0, 1, 0, 0, 0, 0, 0, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0): insertion constant to 3.2e-31, equal in the three planes to 3.4e-32; length 216.000000, by hand (216.0, 108.0)
+  Z3 (1, 1, 0, 0, 0, 0, 0, 0, 0) (1, 0, 0, 0, 0, 0, 0, 0, 1): insertion constant to 5.5e-31, equal in the three planes to 4.7e-32; length 305.470129, by hand (305.47012947258855, 132.27244611029164)
+  Z3 (1, 1, 0, 0, 0, 0, 0, 0, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0): insertion constant to 3.2e-31, equal in the three planes to 3.4e-32; length 216.000000, by hand (216.0, 108.0)
+== mass
+  M52 ((0, 0, 0, 0, 1, 0, 0, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0, 1)): roots kept 72, abelian directions 1; roots kept by g^2 156, rank 16
+    part of the insertion outside the abelian directions: 2.3e-13
+    left side with the charge [-0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.2041, 0.2041, 0.2041, 0.2041, 0.2041, 0.2041, -0.6124, 0.6124] inserted: largest change between two tau, every piece 3.4e-32 (largest value 4.899); sum over pieces, planes 1, 2, 3, at the two tau [[88.18163074, 88.18163074], [88.18163074, 88.18163074], [29.393876913, 29.393876913]]
+    abelian direction [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.2041, 0.2041, 0.2041, 0.2041, 0.2041, 0.2041, -0.6124, 0.6124]
+      plane 1: integral of the pieces of order six +92.34358777 = +88.1816307 pi/3 (massless part +88.181631); pieces of g^2 +0.000000 pi/3
+        12 complex scalars in each of the planes 1 and 2 with charge -0.81650: m^2 = -0.07599089 g^2 M_s^2 = -6.00000 / (8 pi^2)
+        36 complex scalars in each of the planes 1 and 2 with charge +0.00000: m^2 = +0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+        30 complex scalars in each of the planes 1 and 2 with charge +0.40825: m^2 = +0.03799544 g^2 M_s^2 = +3.00000 / (8 pi^2)
+      plane 3: integral of the pieces of order six +30.78119592 = +29.3938769 pi/3 (massless part +29.393877); pieces of g^2 -0.000000 pi/3
+        24 complex scalars with charge -0.40825: m^2 = -0.01266515 g^2 M_s^2 = -1.00000 / (8 pi^2)
+        45 complex scalars with charge +0.00000: m^2 = +0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+        15 complex scalars with charge +0.81650: m^2 = +0.02533030 g^2 M_s^2 = +2.00000 / (8 pi^2)
+  the other left side at the ceiling ((0, 0, 1, 0, 0, 0, 0, 1, 0), (0, 1, 0, 0, 0, 0, 1, 0, 0)): roots kept 72, abelian directions 2; roots kept by g^2 156, rank 15
+    part of the insertion outside the abelian directions: 1.2e-12
+    left side with the charge [-0.3536, -0.3536, -0.3536, -0.3536, -0.3536, 0.3536, 0.3536, -0.3536, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] inserted: largest change between two tau, every piece 2.2e-32 (largest value 2.828); sum over pieces, planes 1, 2, 3, at the two tau [[-50.911688245, -50.911688245], [-50.911688245, -50.911688245], [-16.970562748, -16.970562748]]
+    left side with the charge [-0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, 0.5, 0.5, 0.5, -0.5] inserted: largest change between two tau, every piece 4.5e-32 (largest value 2.000); sum over pieces, planes 1, 2, 3, at the two tau [[-36.0, -36.0], [-36.0, -36.0], [-12.0, -12.0]]
+    abelian direction [-0.3536, -0.3536, -0.3536, -0.3536, -0.3536, 0.3536, 0.3536, -0.3536, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      plane 1: integral of the pieces of order six -53.31459526 = -50.9116882 pi/3 (massless part -50.911688); pieces of g^2 -0.000000 pi/3
+        20 complex scalars in each of the planes 1 and 2 with charge -0.70711: m^2 = +0.03799544 g^2 M_s^2 = +3.00000 / (8 pi^2)
+        40 complex scalars in each of the planes 1 and 2 with charge +0.00000: m^2 = -0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+        18 complex scalars in each of the planes 1 and 2 with charge +0.70711: m^2 = -0.03799544 g^2 M_s^2 = -3.00000 / (8 pi^2)
+      plane 3: integral of the pieces of order six -17.77153175 = -16.9705627 pi/3 (massless part -16.970563); pieces of g^2 +0.000000 pi/3
+        1 complex scalars with charge -1.41421: m^2 = +0.02533030 g^2 M_s^2 = +2.00000 / (8 pi^2)
+        83 complex scalars with charge +0.00000: m^2 = -0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+    abelian direction [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.5, 0.5, 0.5, -0.5]
+      plane 1: integral of the pieces of order six -37.69911184 = -36.0000000 pi/3 (massless part -36.000000); pieces of g^2 +108.000000 pi/3
+        8 complex scalars in each of the planes 1 and 2 with charge -1.00000: m^2 = -0.07599089 g^2 M_s^2 = -6.00000 / (8 pi^2)
+        38 complex scalars in each of the planes 1 and 2 with charge +0.00000: m^2 = +0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+        32 complex scalars in each of the planes 1 and 2 with charge +0.50000: m^2 = +0.03799544 g^2 M_s^2 = +3.00000 / (8 pi^2)
+      plane 3: integral of the pieces of order six -12.56637061 = -12.0000000 pi/3 (massless part -12.000000); pieces of g^2 -108.000000 pi/3
+        32 complex scalars with charge -0.50000: m^2 = +0.06332574 g^2 M_s^2 = +5.00000 / (8 pi^2)
+        46 complex scalars with charge +0.00000: m^2 = -0.00000000 g^2 M_s^2 = +0.00000 / (8 pi^2)
+        6 complex scalars with charge +1.00000: m^2 = -0.12665148 g^2 M_s^2 = -10.00000 / (8 pi^2)

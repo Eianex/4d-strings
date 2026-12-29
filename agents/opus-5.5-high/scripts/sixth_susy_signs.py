@@ -41,7 +41,7 @@ class Cocycle:
 
 def invariance(M, C, n=6):
     """Largest violation of E_alpha W = 0 over n simple roots of the unbroken group, for couplings f f b: a test of filter and signs together."""
-    key = lambda x: tuple(np.round(72 * x).astype(int).tolist())    # noqa: E731
+    key = lambda x: tuple(np.round(360 * x).astype(int).tolist())    # noqa: E731
     at = {key(x): i for i, x in enumerate(M.X)}
     assert len(at) == len(M.X)
     goal, worst, count = np.r_[np.zeros(M.X.shape[1] - 3), 1, 1, 1], 0, 0

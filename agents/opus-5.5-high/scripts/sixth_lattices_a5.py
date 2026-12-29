@@ -3,7 +3,7 @@ r"""Input of sixth_lattices_orbits.cpp for N(A5^4 D4) minus an A2 of the D4: fou
 
 Only the strings with colour in the first A5 and an unbroken hidden SU(5) in the second one: the case where two odd hidden groups, SU(5) and SU(3), are possible.
 Symmetries: Weyl groups, translations by L*, permutations and conjugations of the A5 that keep the glue code (with triality on K), the turns of K.
-Run: python FILE OUT.txt   (then ./orbits OUT.txt > LIST)  |  python FILE test LIST
+Run: python FILE OUT.txt [KIND]  (then ./orbits OUT.txt > LIST)  |  python FILE test LIST        KIND: simple factor asked in the second A5 (default A4 = SU(5); A5 = SU(6), D3 = SU(4), any = no condition)
 """
 import itertools
 import sys
@@ -27,7 +27,7 @@ def rot(t, y):
     return np.array([label(t, x[1] + y) for x in E.comp(t)[4]])
 
 
-def group():
+def group(second=True):
     G = s3()
     cm = [class_map(g) for g in G]
     H = sorted({(*w[:4], w[4] // 3) for w, _ in Q.EXTRA["A5^4"][1]})
@@ -43,7 +43,7 @@ def group():
                 if all((*(s[i] * h[p[i]] % 6 for i in range(4)), cm[m][h[4]]) in Hs for h in H):
                     auts.append((p, s, m))
     for p, s, m in auts:
-        if p[0] != 0 or p[1] != 1:
+        if p[0] != 0 or second and p[1] != 1:
             continue
         for e in range(2):
             for w, _ in Q.EXTRA["A5^4"][1]:
@@ -85,9 +85,9 @@ if __name__ == "__main__":
     if sys.argv[1] == "test":
         print(test(sys.argv[2]))
         sys.exit()
-    auts, G = group()
-    kd = kinds()
-    print("automorphisms", len(auts), "group that keeps the first two", len(G), "colour labels", sum("A2" in k for k in kd), "SU(5) labels", sum("A4" in k for k in kd))
+    kd, second = kinds(), sys.argv[2] if len(sys.argv) > 2 else "A4"
+    auts, G = group(second != "any")
+    print("automorphisms", len(auts), "group that keeps the first two", len(G), "colour labels", sum("A2" in k for k in kd), f"{second} labels", sum(second in k for k in kd))
     with open(sys.argv[1], "w") as f:
         print(5, file=f)
         print(0, 1, 4, 2, 3, file=f)
@@ -95,7 +95,7 @@ if __name__ == "__main__":
             lab = LAB if i < 4 else KL
             print(len(lab), file=f)
             for k, x in enumerate(lab):
-                c = x[2] if i != 1 or "A4" in kd[k] else 99               # the second A5 must keep SU(5)
+                c = x[2] if i != 1 or second == "any" or second in kd[k] else 99             # the second A5 must keep SU(5), or KIND
                 print(c, x[1] @ x[1], int(i < 4 and "A1" in kd[k]), file=f)
         c = [i for i, k in enumerate(kd) if "A2" in k]
         print(len(c), *c, file=f)

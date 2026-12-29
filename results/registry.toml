@@ -49323,7 +49323,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10180"]
-assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "so a pure hidden E6, SO(10), SU(2) or SU(4) excludes an exact Z4R; SU(3) and SU(5) do not", "M30 and M31 have a pure hidden E6", "2026-12-29, integration 53: extended by R10305: this is visible level 1 or 3 and hidden level 1. At visible level 2 no pure level-one group is allowed; at hidden level 2 the parity of C is the opposite one", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "so a pure hidden E6, SO(10), SU(2) or SU(4) excludes an exact Z4R; SU(3) and SU(5) do not", "M30 and M31 have a pure hidden E6", "2026-12-29, integration 53: extended by R10305: this is visible level 1 or 3 and hidden level 1. At visible level 2 no pure level-one group is allowed; at hidden level 2 the parity of C is the opposite one", "one author, one code, unreviewed", "2026-12-29, integration 57: M45 is the first case where the group left is odd, SU(3), and still fails: its matter cannot get a mass (R10483)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/target-symmetry.md", "agents/opus-5.5-high/scripts/target_symmetry_algebra.py", "agents/opus-5.5-high/data/target_symmetry_algebra.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50439,7 +50439,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10241", "R10181"]
-assumptions = ["of the 229 cases, 19 have a half turn that moves colour, weak force or Y and 3 are undecided", "an exact search per case; control: a planted element found in 299 of 299 tries where one could be planted", "elements of order 4 only; pairs that weigh with the superpartners looked at only up to 3 d pairs and 4 doublets", "NOT an exclusion of the class: lattices, shifts and hypercharges are missing (R10240, R10241)", "one author, one code, unreviewed"]
+assumptions = ["of the 229 cases, 19 have a half turn that moves colour, weak force or Y and 3 are undecided", "an exact search per case; control: a planted element found in 299 of 299 tries where one could be planted", "elements of order 4 only; pairs that weigh with the superpartners looked at only up to 3 d pairs and 4 doublets", "NOT an exclusion of the class: lattices, shifts and hypercharges are missing (R10240, R10241)", "one author, one code, unreviewed", "2026-12-29, integration 57: the count is of the stored list only: one more order-3 shift gives eleven strings with that element (R10480)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/z4r-build.md", "agents/opus-5.5-high/scripts/z4r_build_classes.py", "agents/opus-5.5-high/scripts/z4r_build_phases.py", "agents/opus-5.5-high/scripts/z4r_build_summary.py", "agents/opus-5.5-high/data/z4r_build.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50463,7 +50463,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10242"]
-assumptions = ["four with k_Y = 5/3 and one with 11/3; what is left without a mass from W is d pairs and doublets of class 1/2, or one d pair", "a doublet of class 1/2 is not a Higgs: Q u H_u would have class 1 and W has 1/2", "all five have spare copies of Q, u or e to choose from", "the data file holds four of them; the fifth, SU(3) x SU(2)^2 x SU(2)_4 x SO(10)_2, comes from z4r_build_near.py and was read in its log while integrating", "one author, one code, unreviewed"]
+assumptions = ["four with k_Y = 5/3 and one with 11/3; what is left without a mass from W is d pairs and doublets of class 1/2, or one d pair", "a doublet of class 1/2 is not a Higgs: Q u H_u would have class 1 and W has 1/2", "all five have spare copies of Q, u or e to choose from", "the data file holds four of them; the fifth, SU(3) x SU(2)^2 x SU(2)_4 x SO(10)_2, comes from z4r_build_near.py and was read in its log while integrating", "one author, one code, unreviewed", "2026-12-29, integration 57: one more order-3 shift on two of the five gives eleven strings with a protected Higgs pair (R10480)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/z4r-build.md", "agents/opus-5.5-high/scripts/z4r_build_near.py", "agents/opus-5.5-high/scripts/z4r_build_classes.py", "agents/opus-5.5-high/data/z4r_build.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50559,7 +50559,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10380", "R10383", "R10281"]
-assumptions = ["IMPOSED: one loop, no string thresholds, one mass m_S for all superpartners, miss up to 0.5 in each 1/alpha, masses of the extra pairs FREE between m_S and the string scale", "corrects R10286, which said exactly two: its search asked for one heavy up, at most one down and one lepton, and looked first at the parities with most even fields", "the nine pass with the functions of sixth_lattices_*.py too; same author", "partial: 800 of 5956 strings of N(A2^12)-A2; parities tried only where the forces pass at 1e10 GeV", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: one loop, no string thresholds, one mass m_S for all superpartners, miss up to 0.5 in each 1/alpha, masses of the extra pairs FREE between m_S and the string scale", "corrects R10286, which said exactly two: its search asked for one heavy up, at most one down and one lepton, and looked first at the parities with most even fields", "the nine pass with the functions of sixth_lattices_*.py too; same author", "partial: 800 of 5956 strings of N(A2^12)-A2; parities tried only where the forces pass at 1e10 GeV", "one author, one code, unreviewed", "2026-12-29, integration 57: with masses by orders none of the nine passes robustly (R10460)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/forces-filter.md", "agents/opus-5.5-high/scripts/forces_filter_lists.py", "agents/opus-5.5-high/scripts/forces_filter_parity.py", "agents/opus-5.5-high/scripts/forces_filter_columns.py", "agents/opus-5.5-high/data/forces_filter.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50571,7 +50571,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10385"]
-assumptions = ["extra [Q,u,d,H,e] = [0,0,5,7,0] and four doublet pairs of Y = 0 and four triplet pairs of Y = 1/6; m_S up to 2.8e11 GeV with FREE pair masses", "uude from order 5 and QQQL from 6, least over the fields; mu from order 1; one large hidden group only, SO(8)", "V_tb close to one would have to come from mixings of higher order, not computed", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed"]
+assumptions = ["extra [Q,u,d,H,e] = [0,0,5,7,0] and four doublet pairs of Y = 0 and four triplet pairs of Y = 1/6; m_S up to 2.8e11 GeV with FREE pair masses", "uude from order 5 and QQQL from 6, least over the fields; mu from order 1; one large hidden group only, SO(8)", "V_tb close to one would have to come from mixings of higher order, not computed", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed", "2026-12-29, integration 57: the 2.8e11 GeV holds with free masses only; with the confining groups whole no D = 0 set survives the cubic F terms in the 74 parities seen (R10463); from open to reserve"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/forces-filter.md", "agents/opus-5.5-high/scripts/forces_filter_columns.py", "agents/opus-5.5-high/data/forces_filter.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50583,7 +50583,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10385"]
-assumptions = ["extra [0,1,4,5,1], six doublet pairs of Y = 0 and two triplet pairs of Y = 1/6; m_S up to 5.6e11 GeV with FREE pair masses", "the parity of the orders is another one than the parity that keeps SO(8) whole and gives every pair a mass: they must be repeated with that one", "the exchange of d pairs stays open; one large hidden group only", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed", "2026-12-29, integration 56: no direct uude does not protect the proton here: the exchange of a d pair stays open and grows as the inverse of the breaking value (R10444)"]
+assumptions = ["extra [0,1,4,5,1], six doublet pairs of Y = 0 and two triplet pairs of Y = 1/6; m_S up to 5.6e11 GeV with FREE pair masses", "the parity of the orders is another one than the parity that keeps SO(8) whole and gives every pair a mass: they must be repeated with that one", "the exchange of d pairs stays open; one large hidden group only", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed", "2026-12-29, integration 56: no direct uude does not protect the proton here: the exchange of a d pair stays open and grows as the inverse of the breaking value (R10444)", "2026-12-29, integration 57: the 5.6e11 GeV holds with free masses only; with the confining groups whole no D = 0 set survives the cubic F terms (R10463); from open to reserve"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/forces-filter.md", "agents/opus-5.5-high/scripts/forces_filter_columns.py", "agents/opus-5.5-high/data/forces_filter.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50595,7 +50595,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10385"]
-assumptions = ["m_S up to 4e12 GeV with FREE pair masses; two heavy up quarks", "corrects the reading of R10292 that nothing passes the three conditions; see R10389 for why they do not work together", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed"]
+assumptions = ["m_S up to 4e12 GeV with FREE pair masses; two heavy up quarks", "corrects the reading of R10292 that nothing passes the three conditions; see R10389 for why they do not work together", "NO VACUUM: charges and D = 0 only", "one author, one code, unreviewed", "2026-12-29, integration 57: the 4e12 GeV holds with free masses only: with masses by orders the best set found of M38 misses by 3.5 at 1e9 GeV and the twin fails with its stored parity (R10460); apartado"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10240_r10429_stored_data_of_integration_55", "agents/opus-5.5-high/reports/forces-filter.md", "agents/opus-5.5-high/scripts/forces_filter_columns.py", "agents/opus-5.5-high/scripts/forces_filter_joint.py", "agents/opus-5.5-high/data/forces_filter.json", "agents/opus-5.5-high/data/forces_filter_joint.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50859,7 +50859,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10402"]
-assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; IMPOSED: the string, its hypercharge, the parity and the fields that are on", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "largest term of each mass, coefficients not known beyond four fields; pairs without a term up to eight values left free from m_S", "string thresholds of 6 units or more, not computed, would be needed", "sets found, not all the possible ones; no draws of coefficients", "one author, one code, unreviewed"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; IMPOSED: the string, its hypercharge, the parity and the fields that are on", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "largest term of each mass, coefficients not known beyond four fields; pairs without a term up to eight values left free from m_S", "string thresholds of 6 units or more, not computed, would be needed", "sets found, not all the possible ones; no draws of coefficients", "one author, one code, unreviewed", "2026-12-29, integration 57: every mass was 4.4 times too small (R10641); corrected, the misses are 5.4 to 10.6 at 1e10 GeV and 4.5 to 10.2 at 1e9; same verdict"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/m33-base.md", "agents/opus-5.5-high/scripts/m33_masses.py", "agents/opus-5.5-high/scripts/m33_sets.py", "agents/opus-5.5-high/data/m33_masses.json", "agents/opus-5.5-high/data/m33_masses_directed.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50871,7 +50871,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10402", "R10380"]
-assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; IMPOSED: the string, its hypercharge, the parity and the fields that are on", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "asked mean mass 1.2e17 GeV at m_S = 1e10; at most about 2.5e16 GeV by the orders with every field on at X = 6; run again while integrating: same data", "0.56 for each value; at 1e9 GeV the margin is only 1.4 and does not decide", "M33 goes from candidate to reserve, not to discarded, for this reason", "one author, one code, unreviewed"]
+assumptions = ["M33 = N(D4^6)-A2, shift (18,15,22,45,56,3), k_Y 5/3; IMPOSED: the string, its hypercharge, the parity and the fields that are on", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "asked mean mass 1.2e17 GeV at m_S = 1e10; at most about 2.5e16 GeV by the orders with every field on at X = 6; run again while integrating: same data", "0.56 for each value; at 1e9 GeV the margin is only 1.4 and does not decide", "M33 goes from candidate to reserve, not to discarded, for this reason", "one author, one code, unreviewed", "2026-12-29, integration 57: the bound of 2.5e16 GeV is 1.1e17 with the right factor (R10466): enough at 1e9 GeV, on the edge at 1e10; the title no longer holds as firmly"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/m33-base.md", "agents/opus-5.5-high/scripts/m33_half.py", "agents/opus-5.5-high/data/m33_half.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -50991,7 +50991,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10380"]
-assumptions = ["one loop, no string thresholds, one mass for all superpartners, string scale 5.27e17 g GeV; error 0.03 to 0.05 for 0.5 in each 1/alpha", "1/alpha_2 - 1/alpha_3 still misses by 1.0 to 1.7, whatever k_Y is: some coloured pair is needed", "light pairs lower the value, down to 1.05 with the masses of a set of M39 (R10506); gauginos at 3 TeV raise it to 1.44 to 1.46 (R10543)", "agrees with R371 for the Standard Model alone; run again while integrating: same data", "one author, one code, unreviewed"]
+assumptions = ["one loop, no string thresholds, one mass for all superpartners, string scale 5.27e17 g GeV; error 0.03 to 0.05 for 0.5 in each 1/alpha", "1/alpha_2 - 1/alpha_3 still misses by 1.0 to 1.7, whatever k_Y is: some coloured pair is needed", "light pairs lower the value, down to 1.05 with the masses of a set of M39 (R10506); gauginos at 3 TeV raise it to 1.44 to 1.46 (R10543)", "agrees with R371 for the Standard Model alone; run again while integrating: same data", "one author, one code, unreviewed", "2026-12-29, integration 57: holds for ONE common superpartner mass; with gauginos at 3 TeV and pairs tied by independent charges the relation asks 1.60 to 1.70 (R10602)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky.md", "agents/opus-5.5-high/scripts/low_ky_rule.py", "agents/opus-5.5-high/data/low_ky_rule.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51063,7 +51063,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10505", "R10500"]
-assumptions = ["M39 = N(A5^4 D4)-A2, shift (29,1,289,338,17), k_Y 7/5; M40 = same lattice, (32,2,55,44,3), k_Y 7/5", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "coefficients 1; these masses prefer k_Y of 1.05 to 1.10", "CORRECTED by low-ky-2: with gauginos at 3 TeV the same set reaches scalars of 1e10 GeV (R10541)", "the optimistic bound (every value at its largest) misses 0.5 at 1e10 GeV, against 4.3 for M33", "one author, one code, unreviewed"]
+assumptions = ["M39 = N(A5^4 D4)-A2, shift (29,1,289,338,17), k_Y 7/5; M40 = same lattice, (32,2,55,44,3), k_Y 7/5", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "coefficients 1; these masses prefer k_Y of 1.05 to 1.10", "CORRECTED by low-ky-2: with gauginos at 3 TeV the same set reaches scalars of 1e10 GeV (R10541)", "the optimistic bound (every value at its largest) misses 0.5 at 1e10 GeV, against 4.3 for M33", "one author, one code, unreviewed", "2026-12-29, integration 57: masses 4.4 times too small (R10641); not run again, M39 is apartado for another reason"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky.md", "agents/opus-5.5-high/scripts/low_ky_m39.py", "agents/opus-5.5-high/scripts/low_ky_pinned.py", "agents/opus-5.5-high/data/low_ky_m39.json", "agents/opus-5.5-high/data/low_ky_orders.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51099,7 +51099,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10505", "R10543"]
-assumptions = ["M39 = N(A5^4 D4)-A2, shift (29,1,289,338,17), k_Y 7/5; M40 = same lattice, (32,2,55,44,3), k_Y 7/5", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "m_S: squarks and sleptons; m_f: gauginos and higgsinos; 4e10 to 1.8e12 GeV in 90 per cent of the draws", "with gauginos at 3 TeV the forces of M39 meet up to m_S = 1e10 GeV with a factor 10 per mass", "a light gaugino is IMPOSED, not deduced", "one author, one code, unreviewed"]
+assumptions = ["M39 = N(A5^4 D4)-A2, shift (29,1,289,338,17), k_Y 7/5; M40 = same lattice, (32,2,55,44,3), k_Y 7/5", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "m_S: squarks and sleptons; m_f: gauginos and higgsinos; 4e10 to 1.8e12 GeV in 90 per cent of the draws", "with gauginos at 3 TeV the forces of M39 meet up to m_S = 1e10 GeV with a factor 10 per mass", "a light gaugino is IMPOSED, not deduced", "one author, one code, unreviewed", "2026-12-29, integration 57: masses 4.4 times too small (R10641); not run again"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_m39.py", "agents/opus-5.5-high/scripts/low_ky2_split.py", "agents/opus-5.5-high/data/low_ky2_m39.json", "agents/opus-5.5-high/data/low_ky2_split.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51123,7 +51123,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10500"]
-assumptions = ["one loop, no string thresholds; the light gauginos are IMPOSED", "run again while integrating: same data", "one author, one code, unreviewed"]
+assumptions = ["one loop, no string thresholds; the light gauginos are IMPOSED", "run again while integrating: same data", "one author, one code, unreviewed", "2026-12-29, integration 57: without extra pairs; with pairs tied by independent charges R10602 asks 1.60 to 1.70"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_split.py", "agents/opus-5.5-high/data/low_ky2_split.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51147,7 +51147,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10544", "R10543"]
-assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "NO VACUUM: F = 0 not solved; a factor 10 free in each mass; with a factor 3 the miss at gauginos of 3 TeV is 0.45 to 0.55 in M41 and 0.69 to 0.84 in M42", "pairs with no term up to three values are ASSUMED to get one with four: 31 of 80 in M42", "with all superpartners at 1e9 GeV the miss is 0.59 and 1.04", "mu comes at 1e13 to 1e14 GeV and must be cancelled by hand; loose fractional pairs", "M42 is the leading candidate, M41 in reserve", "one author, one code, unreviewed"]
+assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "one loop, no string thresholds, miss up to 0.5 in each 1/alpha", "NO VACUUM: F = 0 not solved; a factor 10 free in each mass; with a factor 3 the miss at gauginos of 3 TeV is 0.45 to 0.55 in M41 and 0.69 to 0.84 in M42", "pairs with no term up to three values are ASSUMED to get one with four: 31 of 80 in M42", "with all superpartners at 1e9 GeV the miss is 0.59 and 1.04", "mu comes at 1e13 to 1e14 GeV and must be cancelled by hand; loose fractional pairs", "M42 is the leading candidate, M41 in reserve", "one author, one code, unreviewed", "2026-12-29, integration 57: masses 4.4 times too small (R10641): with a factor 3 the miss at gauginos of 3 TeV and m_S = 1e10 GeV is 0.04 in M41 and 0.00 in M42; with all superpartners at 1e9 GeV 0.57 and 0.71"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_best.py", "agents/opus-5.5-high/scripts/low_ky2_hit.py", "agents/opus-5.5-high/data/low_ky2_best.json", "agents/opus-5.5-high/data/low_ky2_hits.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51171,7 +51171,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10545", "R10283"]
-assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "each has exactly two leading terms with the same value in front and the same momentum products (numerical); equal coefficients follow by symmetry (heuristic)", "first correction about 4 per cent, against 100 times between charm and top; the mixing of the two families also comes out large, 0.7", "FIRST OBSTACLE of both: the next search must reject such strings at once", "one author, one code, unreviewed"]
+assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "each has exactly two leading terms with the same value in front and the same momentum products (numerical); equal coefficients follow by symmetry (heuristic)", "first correction about 4 per cent, against 100 times between charm and top; the mixing of the two families also comes out large, 0.7", "FIRST OBSTACLE of both: the next search must reject such strings at once", "one author, one code, unreviewed", "2026-12-29, integration 57: a value that carries off one of the two up quarks worked in another string (R10465); to be tried in M42"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_masses.py", "agents/opus-5.5-high/data/low_ky2_masses.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51183,7 +51183,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10545"]
-assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "400 draws of coefficients between 1/3 and 3, fixed seed, on estimates by order; a factor of about 15 up and down", "with every exponent 30 per cent smaller M42 gives 1.4 and 0.09 eV, but whether D = 0 allows those sizes was not checked", "at the string scale, no running of the Yukawa couplings", "one author, one code, unreviewed"]
+assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "400 draws of coefficients between 1/3 and 3, fixed seed, on estimates by order; a factor of about 15 up and down", "with every exponent 30 per cent smaller M42 gives 1.4 and 0.09 eV, but whether D = 0 allows those sizes was not checked", "at the string scale, no running of the Yukawa couplings", "one author, one code, unreviewed", "2026-12-29, integration 57: with the right masses the medians are 1200 and 67 eV in M41 and 29 and 2.7 eV in M42, still too heavy, and m_S^2/m_f above 5.5e10 and 9.6e10 GeV (R10641)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_masses.py", "agents/opus-5.5-high/data/low_ky2_masses.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51197,3 +51197,387 @@ date = "2026-12-29"
 depends_on = ["R10547", "R10283"]
 assumptions = ["M41 = N(A4^6)-A2, shift (10,0,108,24,162,1); M42 = same lattice, (15,0,175,112,102,6); both k_Y 67/45 (L1 and L2 in the report)", "found while integrating; third copies in (1/6,1/6,2/3) or (1/2,1/2,0)", "sister of R10283, where the pair sits in the two equal planes; there the earlier search asked for exactly one heavy up quark, the filter that low-ky removed to reach low k_Y", "two strings: a cheap filter to try, not a theorem", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10400_r10549_stored_data_of_integration_56", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/scripts/low_ky2_masses.py", "agents/opus-5.5-high/scripts/low_ky2_planes.py", "agents/opus-5.5-high/data/low_ky2_planes.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10460"
+title = "With pair masses by orders none of the 24 strings of forces-filter was found to meet the three forces robustly at m_S of 1e9 GeV or more; the k_Y = 2 daughter of M31 (row 39) passes with a factor 10 per mass, and with one heavy up quark it fails with a factor 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10385"]
+assumptions = ["24 strings of forces-filter; rows 12 to 42 had one short pass each: partial search, closed early by order", "one loop, no string thresholds, one mass for all superpartners, miss up to 0.5 in each 1/alpha", "sets found by an integer programme with a time limit: not finding a better one is not an exclusion", "sizes from five fields on are an extrapolation", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_test.py", "agents/opus-5.5-high/scripts/colour24_sets.py", "agents/opus-5.5-high/scripts/colour24_joint.py", "agents/opus-5.5-high/scripts/colour24_high.py", "agents/opus-5.5-high/data/colour24_tests.json", "agents/opus-5.5-high/data/colour24_sets.json", "agents/opus-5.5-high/data/colour24_joint.json", "agents/opus-5.5-high/data/colour24_high.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10461"
+title = "When the values have independent charges, equal anomalies tie the three forces to the light Higgs mass term, and the extra pairs drop out up to the coefficients of their masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R8240"]
+assumptions = ["CORRECTED by mass-relation: the report asked D = 0 too, which is not needed (R10600)", "IMPOSED: values with independent charges; no stored set satisfies it (R10640)", "equal anomalies per level checked in the 24 strings (numerical)", "one loop", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_identity.py", "agents/opus-5.5-high/data/colour24_identity.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10462"
+title = "Light Higgs mass term asked by R10461 at m_S = 1e9 GeV with every superpartner there: about 1e-4 GeV at k_Y = 5/3 and 130 GeV at k_Y = 67/45"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10461"]
+assumptions = ["ONLY with gauginos and higgsinos at m_S: with gauginos at 3 TeV the advice to lower k_Y is reversed (R10602)", "0.5 in each 1/alpha moves it by a factor 1000 at k_Y = 5/3; with two loops and other quark masses mass-relation gets 7e-6 and 3 GeV", "one loop, no string thresholds, tan beta 10", "run again while integrating: same data", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_identity.py", "agents/opus-5.5-high/data/colour24_identity.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10463"
+title = "M36 and M37 have no D = 0 set compatible with the cubic F terms while the groups that confine charges 1/2 stay whole, in every parity looked at"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10386", "R10387"]
+assumptions = ["M37: the 64 parities that pass the earlier tests, complete; M36: 74, list CUT", "M36: D = 0 forces 190 and 319, and g v190 v319 is alone in an F term up to five fields", "does not depend on the forces", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_test.py", "agents/opus-5.5-high/scripts/colour24_parities.py", "agents/opus-5.5-high/data/colour24_tests.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10464"
+title = "With those groups broken the best sets found of M36 and M37 miss the forces by 1.8 and 0.6 in 1/alpha at m_S = 1e9 GeV, a factor 10 free in each mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10463"]
+assumptions = ["one loop, one mass for all superpartners; sets found, no minimum proved", "loose particles of charge 1/2 stay, as in M33", "with a factor 3 M37 misses by 1.7", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_classes.py", "agents/opus-5.5-high/scripts/colour24_sets.py", "agents/opus-5.5-high/scripts/colour24_columns.py", "agents/opus-5.5-high/data/colour24_sets.json", "agents/opus-5.5-high/data/colour24_columns.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10465"
+title = "In the k_Y = 2 daughter of M31 one value takes one of the two up quarks of cubic coupling into a heavy pair with an odd anti-u, and one heavy up quark is left"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10460"]
+assumptions = ["shift (2,0) of the list S3 of sixth-shifts; terms of three fields only", "bottom comes out too light against the tau", "not tried yet in M42 nor M43", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/colour24_joint.py", "agents/opus-5.5-high/scripts/colour24_columns.py", "agents/opus-5.5-high/data/colour24_joint.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10466"
+title = "The order bound on the mean mass of the 32 pairs of charge 1/2 of M33 is about 1.1e17 GeV, not 2.5e16"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10407", "R10641"]
+assumptions = ["corrects R10407: the first value of a mass carries no factor 0.317 g", "enough at m_S = 1e9 GeV and on the edge at 1e10; the forces of M33 still miss by 4.5 to 10.6 in its 22 sets", "checked by hand while integrating: 2.5e16 x 4.36 = 1.1e17", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/colour-24.md", "agents/opus-5.5-high/scripts/m33_half.py", "agents/opus-5.5-high/scripts/first_value.py", "agents/opus-5.5-high/data/m33_half.json", "agents/opus-5.5-high/data/first_value.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10480"
+title = "One more order-3 shift on two of the five one-turn A2^3 strings gives eleven strings with an exact Z4R: three families alike, one protected Higgs pair and every extra pair allowed a mass by class"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10244"]
+assumptions = ["NOT a complete list: the class test covers one turned shift list of the first and fifth parents and shifts without a turn on the fifth; parents 2, 3 and 4 are cut (z4r-mothers)", "IMPOSED: matter 1/4, Higgs 0, W -> -W; colour and weak force at the same level", "exact in every coupling of three fields of the eleven; 20 cases of the first parent undecided", "not the first of ours with a clean Z4R: M6 and content 10 have one (R7384, R7440, R8288), without a cubic up mass", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_list.py", "agents/opus-5.5-high/scripts/z4r_shift_scan.py", "agents/opus-5.5-high/scripts/z4r_shift_index.py", "agents/opus-5.5-high/scripts/z4r_shift_classes.py", "agents/opus-5.5-high/scripts/z4r_shift_count.cpp", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10481"
+title = "In seven of the eleven strings the three forces can meet for m_S of at least 1e9 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10480"]
+assumptions = ["one loop, no string thresholds, one mass for all superpartners, miss up to 0.5, pair masses FREE", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_list.py", "agents/opus-5.5-high/scripts/z4r_shift_scan.py", "agents/opus-5.5-high/scripts/z4r_shift_index.py", "agents/opus-5.5-high/scripts/z4r_shift_classes.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10482"
+title = "M45 has sets with D = 0 and no extra U(1), one cubic up coupling with the light Higgs, and forces that meet up to m_S = 2.5e11 GeV with its cubic pair masses at the string scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10480"]
+assumptions = ["M45 = one-turn parent 1 with one more order-3 shift, row 159, k_Y 5/3, hidden SU(4) x SU(2) x SU(2)_4", "NO VACUUM: F = 0 not solved (R10485)", "other pairs free; 39 values on", "only allowed by charges: sector rules at high order not applied", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_hit.py", "agents/opus-5.5-high/scripts/z4r_shift_vacuum.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10483"
+title = "The hidden SU(3) left by the SU(4) of M45 keeps four flavours that electric charge forbids to get a mass at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10482"]
+assumptions = ["triplets of charge 1/2 against neutral antitriplets: no pair has charge 0", "by charges, so firm for this hypercharge", "the same happens in row 802", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_vacuum.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10484"
+title = "Hence the hidden SU(3) of M45 gives no condensate with W -> -W and leaves light states of charge 1/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10483", "R10184"]
+assumptions = ["physical argument; other ways to break supersymmetry are not looked at", "M45 in reserve, not discarded, for this reason", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_vacuum.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10485"
+title = "With that SU(3) whole the F conditions of M45 exceed the free class-0 values by at least two in the sets found; one more parity balances them but forbids the down masses of one family"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10482"]
+assumptions = ["a count, not a proof that F = 0 has no solution", "that parity also leaves coloured pairs without mass", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_vacuum.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10486"
+title = "No hypercharge below k_Y = 5/3 appears with three families among the turned shifts of the five parents"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10244"]
+assumptions = ["hypercharges with a free parameter not read (69 in the first parent); 329 searches stopped by size", "turned order-3 shifts only, k_Y up to 2.75", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_scan.py", "agents/opus-5.5-high/scripts/z4r_shift_index.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10487"
+title = "Among shifts without a right turn on the fifth parent, 37 cases were examined and none has a clean Z4R"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10480"]
+assumptions = ["the same shifts on parents 1 to 4 are cut", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/z4r-shift.md", "agents/opus-5.5-high/scripts/z4r_shift_list.py", "agents/opus-5.5-high/scripts/z4r_shift_scan.py", "agents/opus-5.5-high/scripts/z4r_shift_index.py", "agents/opus-5.5-high/scripts/z4r_shift_classes.py", "agents/opus-5.5-high/data/z4r_shift.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10520"
+title = "Order-6 shifts of turn (1/6,1/6,1/3) on four Niemeier lattices minus A2, with a cubic up mass, k_Y up to 2.7 and an extra Q pair with u + d or d + d + e, give 400 strings whose forces meet at 1e9 GeV with free masses; 42 have a matter parity with cubic up, D = 0 and no extra U(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10386"]
+assumptions = ["IMPOSED: lattice, turn, visible level 1, spectrum asked", "cut: families of hypercharges read at one point; colour in the D4 of A5^4 D4 and other lattices not looked at", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_lists.py", "agents/opus-5.5-high/scripts/guarded_build_parity.py", "agents/opus-5.5-high/scripts/guarded_build_search.py", "agents/opus-5.5-high/data/guarded_build_lists.json", "agents/opus-5.5-high/data/guarded_build_results.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10521"
+title = "M43 has explicit value sets with D = 0, no lone cubic F term and the cubic up mass kept, whose masses by order meet the forces within 0.5 for m_S up to about 1e10 GeV when each mass may move by 10; with 3 they fail"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10520", "R10641"]
+assumptions = ["M43 = V (18,0,52,34,51,2) on N(D4^6)-A2, k_Y 5/3", "CORRECTED while integrating: the report said 3e10 GeV with masses 4.4 times too small; with the right sizes the best miss is 0.00 at 1e9, 0.51 at 1e10 and 0.82 at 3e10 GeV", "with a factor 3 the miss is 1.5 at 1e9 GeV; with gauginos at 3 TeV 0.00 and 1.6 at 1e10", "NO VACUUM: F = 0 not solved; 82 values for 18 charges, sizes fitted to the forces", "second engine: 368 of 368 fields and the same 264 cubic terms, run again while integrating", "two equal heavy up quarks; loose fractional pairs", "CANDIDATE next to M42", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_best.py", "agents/opus-5.5-high/scripts/guarded_build_sizes.py", "agents/opus-5.5-high/scripts/guarded_build_engine.py", "agents/opus-5.5-high/scripts/first_value.py", "agents/opus-5.5-high/data/guarded_build_results.json", "agents/opus-5.5-high/data/first_value.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10522"
+title = "M44 has sets that do the same only up to about 1e9 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10520", "R10641"]
+assumptions = ["M44 = V (17,0,43,23,72,3) on N(D4^6)-A2, k_Y 5/3", "right sizes: miss 0.29 at 1e9 and 0.59 at 1e10 GeV with a factor 10; 2.1 at 1e9 with a factor 3; with gauginos at 3 TeV 0.00 and 1.65 at 1e10", "NO VACUUM; in reserve", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_best.py", "agents/opus-5.5-high/scripts/guarded_build_sizes.py", "agents/opus-5.5-high/scripts/first_value.py", "agents/opus-5.5-high/data/guarded_build_results.json", "agents/opus-5.5-high/data/first_value.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10523"
+title = "In the 400 strings no U(1) that forbids QQQL and uude is both spared by D = 0 and compatible with massive extra pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10520", "R10440"]
+assumptions = ["seven have such a U(1); D = 0 breaks it in five; the other two keep eight pairs of charge 1/2 without mass", "in this list, not a general theorem", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_search.py", "agents/opus-5.5-high/scripts/guarded_build_proton.py", "agents/opus-5.5-high/data/guarded_build_results.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10524"
+title = "Exact order-3 symmetries that forbid QQQL and uude were found in 18 of the 400 strings; with a cubic up mass and D = 0 five remain, all with an extra U(1) and massless pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10520"]
+assumptions = ["ten strings undecided by time; the three families are assumed to carry one charge", "in 276 stored strings of sixth-lattices: 36, 30 and 3, with 55 undecided", "idea of Astra (R2443 to R2445)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_z3.py", "agents/opus-5.5-high/scripts/guarded_build_triality.py", "agents/opus-5.5-high/data/guarded_build_results.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10525"
+title = "Without a guard the exchange of a parity-even d pair is the first obstacle of the best strings for the proton; M43 is the only one of the three whose favourable force window survives that pair at its largest mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10521"]
+assumptions = ["coefficients 1 and every family mixing 1: pessimistic; it asks m_S of 3e14 to 1e17 GeV in the sets found", "the sets were chosen by the forces alone; no search with the proton yet (m43-proton)", "the cap on the masses was CALLED generous and is not: it lies below the right one for values of full size (R10641), so strings that failed the window are not excluded", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_tension.py", "agents/opus-5.5-high/scripts/guarded_build_proton.py", "agents/opus-5.5-high/scripts/guarded_build_window.py", "agents/opus-5.5-high/data/guarded_build_results.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10526"
+title = "Three strings of these lists have k_Y below 5/3, a cubic up mass and an extra Q pair: two have no matter parity and one has no D = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10520"]
+assumptions = ["k_Y 1.476, 1.567 and 1.593, all on N(A5^4 D4)-A2", "in what was enumerated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/guarded_build_lists.py", "agents/opus-5.5-high/scripts/guarded_build_parity.py", "agents/opus-5.5-high/data/guarded_build_results.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10600"
+title = "With values of independent charges and equal anomalies, 1 + k_Y equals the ratio of an electric and a colour sum made only of the measured forces, the three Yukawa determinants and mu"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10461"]
+assumptions = ["IMPOSED: values with independent charges and one common gaugino mass; no stored set satisfies the first (R10640), so it binds none of our strings yet", "D = 0 not needed; the extra pairs cancel only up to their coefficients", "mu is the one given by the values, before any cancellation by hand", "run again while integrating: same data; the sum repeated by hand in powers of ten, 1.671", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_algebra.py", "agents/opus-5.5-high/scripts/mass_relation.py", "agents/opus-5.5-high/data/mass_relation_algebra.json", "agents/opus-5.5-high/data/mass_relation.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10601"
+title = "R10600 reads back k_Y in four strings (M37, M38, V (18,12,72,15,52,3), M34) with D = 0 value sets of independent charges, within 5e-7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10600"]
+assumptions = ["one loop; formal masses that check the count and the signs, not a realistic spectrum", "subsets of 4 to 11 values that may leave a U(1) unbroken; none found for row 39", "run again while integrating: same data", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_string.py", "agents/opus-5.5-high/data/mass_relation_string.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10602"
+title = "With gauginos at 3 TeV R10600 asks k_Y between 1.60 and 1.70 for every m_S from 1e4 to 1e12 GeV and mu from 94 GeV to m_S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10600"]
+assumptions = ["IMPOSED: values with independent charges and one common gaugino mass; no stored set satisfies the first (R10640), so it binds none of our strings yet", "error 0.015 to 0.03, or 0.025 to 0.045 with a factor 3 in each light term", "at k_Y = 5/3, mu = 1 TeV and m_S = 1e10 GeV it asks alpha_3 = 0.116 +- 0.003: NOT counted as a prediction, supersymmetric unification already gave it", "string threshold estimated, not computed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation.py", "agents/opus-5.5-high/scripts/mass_relation_numbers.py", "agents/opus-5.5-high/data/mass_relation.json", "agents/opus-5.5-high/data/mass_relation_numbers.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10603"
+title = "Common gaugino mass asked by R10600 for m_S from 1e8 to 1e11 GeV: 0.3 to 6 TeV at k_Y = 5/3, 5e5 to 3e6 GeV at 67/45, 2e7 to 3e8 GeV at 7/5, none at 31/15 and 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10600"]
+assumptions = ["IMPOSED: values with independent charges and one common gaugino mass; no stored set satisfies the first (R10640), so it binds none of our strings yet", "M43 and M45 have 5/3, M42 67/45, M39 and M40 7/5, M34 31/15, M30 3; none is discarded by it", "run again while integrating: same data", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_numbers.py", "agents/opus-5.5-high/data/mass_relation_numbers.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10604"
+title = "Nine kinds of relations generate the 114 independent relations among the sizes of the 130 terms with Standard Model fields; none that keeps a matter parity fixes the neutrino scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10600"]
+assumptions = ["exact integers; ten kinds of terms, 16 visible charges", "sizes, not coefficients; assumes every term exists", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_algebra.py", "agents/opus-5.5-high/data/mass_relation_algebra.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10605"
+title = "In sizes, QQQL x uude x mu^2 equals the product of four Yukawa couplings, independently of the forces and of the extra pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10604"]
+assumptions = ["with values of independent charges; with neutral products it holds only if both sides carry the same ones", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_algebra.py", "agents/opus-5.5-high/data/mass_relation_algebra.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10606"
+title = "With independent charges and values below one, a light mu forbids direct QQQL, and a d pair can create it only below a mass that grows with mu"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10605"]
+assumptions = ["at m_S = 1e10 GeV: 3e6 GeV for mu = 94 GeV, 6e8 for 1e4, 1e11 for 1e6", "coefficients 1 up to a few units; exchange of one pair only", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation.py", "agents/opus-5.5-high/data/mass_relation.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10607"
+title = "With D = 0 the common anomaly part equals minus the sum of X ln v over the values"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10600"]
+assumptions = ["title of the report: sum of X ln(1/v), the same", "checked in the four strings of R10601", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/mass_relation_string.py", "agents/opus-5.5-high/data/mass_relation_string.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10640"
+title = "The stored sets of M41 to M44 have more values than independent charges: 32 for 14 in M41 and M42, 82 for 18 in M43 and 42 for 16 in M44"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10545", "R10521", "R10522"]
+assumptions = ["found while integrating; another stored set of M43 has 69 for 18", "so R10600 asks nothing of these sets yet; a set with zero or one free scale would have to be found first", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/reports/mass-relation.md", "agents/opus-5.5-high/scripts/first_value.py", "agents/opus-5.5-high/data/first_value.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10641"
+title = "The first value of a mass was given a factor 0.317 g that it does not carry in the reports on M33, M39, M41, M42, M43 and M44, so every mass was 4.4 times too small; corrected, no verdict changes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10407"]
+assumptions = ["seen by colour-24 in M33 and found in the others while integrating", "M42 at m_S = 1e10 GeV and gauginos at 3 TeV: miss with a factor 3 from 0.77 to 0.00; median neutrinos from 120 and 12 eV to 29 and 2.7 eV", "M41: from 0.44 to 0.04, neutrinos 1200 and 67 eV", "M43 falls from 3e10 to about 1e10 GeV (R10521)", "value sets kept as stored; for M43 and M44 the sizes were chosen again", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10460_r10641_stored_data_of_integration_57", "agents/opus-5.5-high/reports/low-ky-2.md", "agents/opus-5.5-high/reports/guarded-build.md", "agents/opus-5.5-high/scripts/first_value.py", "agents/opus-5.5-high/data/first_value.json", "notes/e6-transposition-331.md"]

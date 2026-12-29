@@ -79,7 +79,7 @@ class Setting:
                         out[k] = min(out[k], int(sum(n) + m - det))
         return [None if n == 99 else n for n in out]
 
-    def solve(self, cover=None, cap=None, F=True, limit=60, off=()):
+    def solve(self, cover=None, cap=None, F=True, limit=60, off=(), cost=None, need=()):
         on, at = self.on, {i: n for n, i in enumerate(self.on)}
         N = len(on)
         R, lo, hi, n = [], [], [], 2 * N
@@ -132,10 +132,12 @@ class Setting:
         if cap is not None:
             for k in {k for ks in self.mass.values() for k in ks}:
                 add({N + at[k]: 1}, 0, cap)
+        for q in need:                                                   # at least one of these fields on
+            add({at[i]: 1 for i in q if i in at}, 1, np.inf)
         E = [(a, b, v) for a, c in enumerate(R) for b, v in c.items()]
         G = coo_matrix(([e[2] for e in E], ([e[0] for e in E], [e[1] for e in E])), shape=(len(R), n)).tocsr()
         c = np.zeros(n)
-        c[:N] = 1
+        c[:N] = 1 if cost is None else cost
         ub, integ = np.ones(n), np.ones(n)
         ub[N:2 * N], integ[N:2 * N] = HI, 0
         ub[[at[i] for i in off if i in at]] = 0

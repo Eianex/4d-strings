@@ -5873,3 +5873,65 @@ def test_r10400_r10549_stored_data_of_integration_56():
         for n in ("Q+", "u"):
             same = [z for z in x["sectors"][n].values() if abs(z[0] - z[2]) < 1e-3]
             assert len(same) == 2 and len(x["sectors"][n]) == 3
+
+
+def test_r10460_r10641_stored_data_of_integration_57():
+    """Integration 57: exact Z4R and M45, relation for k_Y, M43, the 24 strings, factor 4.4."""
+    import math
+
+    # R10480 to R10487
+    shift = _stored("z4r_shift")
+    clean = {(x["parent"], x["row"]): x for x in shift["clean strings"]}
+    assert len(clean) == 11 and {p for p, _ in clean} == {0, 4}
+    top = [(x["forces"] or {}).get("largest m_S") or 0 for x in clean.values() if x.get("forces")]
+    assert sum(v >= 1e9 for v in top) == 7
+    assert shift["class tests"]["turn, parent 0"]["clean"] == 9
+    m45 = shift["second round"]["159"]
+    hidden = m45["hidden SU(3) content"]["colourless singlets by (6 Y, hidden SU(3)): states,"
+                                         " by class; allowed masses with the conjugate"]
+    assert hidden["(3, '3')"][0] + hidden["(-3, '3')"][0] == 12  # four flavours of charge 1/2
+    assert hidden["(3, '3')"][2] == hidden["(-3, '3')"][2] == 0
+    assert "(3, '3b')" not in hidden and "(-3, '3b')" not in hidden  # no partner of opposite charge
+    # R10460 to R10465
+    seen = {x["row"]: x for x in _stored("colour24_tests")["all parities, rows 0, 1, 9"]}
+    assert seen[1]["status"] == {"weak none": 64} and "cut" not in seen[1]["counts"]
+    assert seen[0]["status"] == {"weak none": 74} and seen[0]["counts"]["cut"] == 1
+    mu = _stored("colour24_identity")["L_mu"]
+    assert mu["1.667"]["1e+09"][1] < 2e-4 < 100 < mu["1.489"]["1e+09"][1] < 200
+    # R10600 to R10604: the ratio by hand in powers of ten, one loop, mu = 1 TeV, m_S = 1e10
+    colour = 7.95 + 9.61 - 44.06 + 88.86
+    electric = 21.19 + 6.40 + 18.67 - 88.12 + 208.38
+    relation = _stored("mass_relation")["k_Y at mu"]
+    three = {k: v for k, v in relation.items() if k.startswith("gauginos 3 TeV")}
+    assert abs(electric / colour - 1 - three["gauginos 3 TeV, m_S = 1e+10"]["1e+03"]) < 0.005
+    every = [v for x in three.values() for v in x.values()]
+    assert len(three) == 9 and min(every) > 1.6 and max(every) < 1.7
+    masses = _stored("mass_relation_numbers")["b: gaugino mass (GeV) at mu = 94 GeV and mu = m_S"]
+    assert all(300 < v < 6100 for x in masses["1.667"].values() for v in x)
+    assert all(5e5 < v < 3.2e6 for x in masses["1.489"].values() for v in x)
+    assert all(v is None for k in ("2.067", "3.000") for x in masses[k].values() for v in x)
+    count = _stored("mass_relation_algebra")["all"]
+    assert [count["terms"], count["rank of the charges"]] == [130, 16]
+    assert count["independent relations"] == 130 - 16
+    # QQQL x uude x mu^2 = Yu Yu Yd Ye, by the fields on each side
+    left = sorted("QQQL" + "uude" + "HhHh")
+    assert left == sorted("QuH" + "QuH" + "Qdh" + "Leh")
+    # R10520 to R10526
+    lists = _stored("guarded_build_lists")
+    assert len(lists["rows"]) == 400
+    built = _stored("guarded_build_results")
+    assert built["order 3 alone, new list"]["symmetries"] == 18
+    assert built["order 3 alone, new list"]["D = 0"] == 5
+    assert len(built["k_Y below 5/3 with a Q pair"]) == 3
+    # R10466, R10640, R10641
+    first = _stored("first_value")
+    factor = first["factor on every mass"]
+    g = math.sqrt(4 * math.pi / 24)
+    assert abs(1 / (0.317 * g) - factor) < 0.01
+    assert 1.0e17 < 2.5e16 * factor < 1.15e17
+    free = {x["name"]: (x["values"], x["rank"]) for x in first["strings"] if not x.get("seed")}
+    assert free == {"M41": (32, 14), "M42": (32, 14), "M43": (82, 18), "M44": (42, 16)}
+    m42 = next(x for x in first["strings"] if x["name"] == "M42")
+    before, after = m42["miss factor 10, 3 at m_S, m_f: before, after"]["1e+10, 3e+03"]
+    assert before[1] > 0.7 and after[1] == 0
+    assert m42["with the right masses, medians"]["neutrino masses (eV)"][0] < 30

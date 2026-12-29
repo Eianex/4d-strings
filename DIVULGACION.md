@@ -1,6 +1,127 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, novena entrada): el número que decide si las tres fuerzas se juntan
+## Lo último (29 de diciembre, décima entrada): un reloj que guarda al Higgs y al protón, y una suma que delata a la hipercarga
+
+**En una frase.** Hemos encontrado once cuerdas con una regla que protege a la vez al Higgs y al protón, y hemos visto por qué el número de la hipercarga y las masas de las partículas no se pueden elegir por separado; seguimos sin una cuerda que lo cumpla todo.
+
+### 1. Un reloj de cuatro horas
+
+Hay dos cosas que nuestro universo hace y que a una teoría le cuestan mucho. El Higgs es ligero, cuando lo natural sería que pesara como la cuerda. Y el protón no se rompe. Una sola regla puede explicar las dos.
+
+Imaginemos un reloj con cuatro horas: 0, 1, 2 y 3. Después del 3 vuelve el 0. A cada partícula le damos una hora:
+
+- toda la **materia** (quarks, electrones, neutrinos): **1**;
+- los **Higgs**: **0**.
+
+La regla dice que un contacto entre partículas solo está permitido si sus horas suman **2**. Probemos.
+
+1. **La masa de un quark** junta dos piezas de materia y un Higgs: 1 + 1 + 0 = 2. Permitida.
+2. **La masa grande de un neutrino derecho** junta dos piezas de materia: 1 + 1 = 2. Permitida.
+3. **La masa propia del Higgs** junta dos Higgs: 0 + 0 = 0. **Prohibida.** Por eso puede ser ligero.
+4. **Romper el protón con tres piezas de materia**: 1 + 1 + 1 = 3. **Prohibido.**
+5. **Romperlo con cuatro**: 1 + 1 + 1 + 1 = 4, que en este reloj es 0. **Prohibido.**
+
+Pasa justo lo que tiene que pasar. La regla no es idea nuestra: se conoce hace años y se suele poner a mano. Lo que buscamos es una cuerda que la traiga puesta.
+
+### 2. Once cuerdas la traen, y la mejor es M45
+
+Teníamos cinco cuerdas en las que las tres familias marcaban la misma hora, pero todos sus Higgs marcaban una hora mala. Les hemos añadido un paso más, un desplazamiento que se cierra al darlo tres veces. Salen **once** cuerdas con las tres familias iguales y un solo par de Higgs protegido. *Calculado con un programa.* Dos modelos nuestros anteriores ya tenían la regla, pero en ellos ningún quark up tomaba masa por la vía directa.
+
+La mejor, **M45**, tiene además tres fuerzas que pueden juntarse y un solo quark pesado.
+
+**Dónde falla.** Falta explicar por qué no vemos supercompañeras. Lo habitual es que una fuerza oculta, que nosotros no notamos, se vuelva muy intensa y les dé masa. El reloj pone una condición: esa fuerza debe tener un número **impar** de colores. La de M45 tiene 4. Se puede dejar en 3, que es impar. Pero entonces quedan sueltas cuatro partículas con carga eléctrica +1/2 o −1/2, y las únicas con las que podrían emparejarse son neutras.
+
+- Para que una pareja tenga masa, sus cargas deben sumar 0.
+- Aquí suman +1/2 + 0 = +1/2, o −1/2 + 0 = −1/2.
+- Nunca suman 0: esas partículas no pueden pesar.
+
+Con materia ligera así, la fuerza oculta no hace su trabajo. *Las cargas están calculadas; lo que hace entonces la fuerza es un argumento físico.* M45 queda en reserva. Buscamos una hermana con la fuerza oculta limpia.
+
+### 3. Una masa es un producto
+
+Cambiemos de pregunta: ¿de dónde sale la masa de cada partícula en una cuerda?
+
+Sale de campos que están encendidos en el vacío. Un campo encendido tiene un tamaño, por ejemplo 0,1, y una carga, por ejemplo −1. Una partícula solo puede tomar masa si los campos compensan su carga. Si la carga es 1, basta un campo. Si es 2, hacen falta dos, y sus tamaños se multiplican.
+
+| carga que hay que compensar | masa, en unidades de la cuerda |
+|---|---|
+| 1 | 0,1 |
+| 2 | 0,1 × 0,1 = 0,01 |
+| 3 | 0,1 × 0,1 × 0,1 = 0,001 |
+
+El paso de una fila a la siguiente es siempre el mismo: una unidad más de carga, un 0,1 más. Así puede un quark pesar cien mil veces menos que otro sin que nadie escriba un número raro.
+
+### 4. Sumar en vez de multiplicar
+
+Multiplicar es incómodo. Contemos **ceros**: 0,1 tiene uno, 0,01 tiene dos, 0,001 tiene tres. Multiplicar masas es sumar ceros. (Eso es un logaritmo.) Y la tabla se resume en una línea: ceros = carga.
+
+Ahora viene lo bonito. Tomemos dos quarks. Cada uno tiene dos mitades, izquierda y derecha, y su masa las une. Las izquierdas tienen carga 2 y 0; las derechas, 1 y 0.
+
+- Si emparejamos en orden: 2 + 1 = 3 ceros y 0 + 0 = 0 ceros. En total, **3**.
+- Si las cruzamos: 2 + 0 = 2 ceros y 0 + 1 = 1 cero. En total, **3**.
+
+Da igual quién va con quién. El total de ceros es la suma de todas las cargas: 2 + 0 + 1 + 0 = 3.
+
+### 5. Por qué desaparecen las partículas de más
+
+Nuestras cuerdas traen decenas de parejas de partículas de más, y no sabemos cuánto pesa cada una. Pero las tres fuerzas sí lo notan: una pareja con *n* ceros mueve la intensidad de cada fuerza *n* veces una cantidad fija. O sea, **las fuerzas también cuentan ceros.**
+
+1. La cuerda exige, para ser coherente, que la suma de cargas sea la misma vista por la fuerza fuerte y por la débil. Vista por la hipercarga es k_Y veces mayor. (k_Y es el cambio de unidades de la hipercarga, el de la entrada anterior.)
+2. Esa suma son los ceros de las partículas conocidas más los de las desconocidas.
+3. Los de las desconocidas los leemos en las fuerzas medidas.
+4. Los sustituimos, y las desconocidas se van.
+
+La electricidad es débil más hipercarga, así que ve la suma 1 + k_Y veces. Queda
+
+**1 + k_Y = (total eléctrico) / (total de color).**
+
+### 6. La cuenta con números
+
+Pongamos los squarks en 10¹⁰ GeV, los gauginos en 3000 GeV y los higgsinos en 1000 GeV. (Son las supercompañeras de los quarks, de las fuerzas y del Higgs.) Contamos en ceros:
+
+| | color | eléctrico |
+|---|---|---|
+| masas de up, charm y top | 8,0 | 21,2 |
+| masas de down, strange y bottom | 9,6 | 6,4 |
+| masas de electrón, muon y tau | 0 | 18,7 |
+| masa del Higgs | −44,1 | −88,1 |
+| fuerzas medidas, llevadas hasta la cuerda | 88,9 | 208,4 |
+| **total** | **62,4** | **166,6** |
+
+El 8,0, por ejemplo, dice que los contactos de esos tres quarks con el Higgs, multiplicados, valen 0,00000001: ocho ceros. En la columna eléctrica cada partícula cuenta según el cuadrado de su carga, por sus dos lados y sus tres colores: (2/3)² × 2 × 3 = 8/3, y 8,0 × 8/3 da 21,2 si no se redondea antes. La masa del Higgs, 1000 GeV, tiene 14,7 ceros por debajo de la cuerda. Resta tres veces en el color y seis en lo eléctrico, porque los Higgs aparecen dentro de las masas de todos los demás.
+
+Dividimos: 166,6 / 62,4 = **2,67**. Restamos 1: **k_Y = 1,67**. El número clásico es 5/3 = 1,667.
+
+**¿Qué es lo que ata?** Si subimos la masa de los gauginos, el total de color crece más deprisa que el eléctrico, y k_Y baja:
+
+- con 3000 GeV sale **1,67**, el de M43 y M45;
+- con 1,6 millones de GeV sale **1,49**, el de M42.
+
+Elegir la cuerda es elegir dónde están esas supercompañeras, y al revés.
+
+**Por qué no es todavía una predicción.** La masa de los gauginos la hemos elegido nosotros. Que con 5/3 salga bien la fuerza fuerte ya lo sabía la unificación clásica. Y la regla «ceros = carga» pide que no haya más campos encendidos que cargas. En M42 hay 32 campos para 14 cargas, y en M43, 82 para 18. Con campos de sobra se puede compensar una carga de varias maneras, y la igualdad deja de obligar. *La igualdad está deducida y comprobada en cuatro cuerdas con ejemplos formales.* Encontrar un vacío que la cumpla de verdad es ahora un objetivo.
+
+**Se corrige la entrada anterior.** Allí decíamos que las fuerzas prefieren un número menor que 5/3. Es cierto si todas las supercompañeras pesan lo mismo. Con los gauginos ligeros y las partículas de más atadas de esta manera, el 5/3 vuelve a encajar.
+
+### 7. M43, una cuerda hecha por encargo
+
+Esta vez hemos empezado por la lista de la compra: tres familias, un quark pesado y una pareja de más de quarks dobles, la que más ayuda a juntar las fuerzas. Hay 400 cuerdas así, y la mejor es **M43**, con k_Y = 5/3.
+
+Sus fuerzas se juntan si dejamos que cada masa se equivoque en un factor 10. Con un factor 3 ya no. Y tiene un problema más serio: una pareja de quarks de más sale demasiado ligera, y el protón la usa como puerta. Rompería los protones mucho antes de lo que se observa. *Es una estimación pesimista.* Quizá se arregle eligiendo de otra manera qué campos se encienden, y es lo que se está calculando.
+
+### 8. Cómo queda la lista
+
+| cuerda | a favor | primer obstáculo |
+|---|---|---|
+| **M42**, primera | fuerzas juntas y neutrinos con masa pequeña permitida | dos familias que pesan lo mismo |
+| **M43**, candidata | mucha ayuda para las fuerzas | el protón se rompe demasiado pronto |
+| **M45**, en reserva | el reloj de cuatro horas, exacto | su fuerza oculta no puede actuar |
+
+Además hemos corregido un error nuestro: en varias cuerdas todas las masas calculadas salían 4,4 veces pequeñas. Al arreglarlo, las fuerzas de M42 se juntan mejor, y sus dos neutrinos más pesados bajan de 120 y 12 eV a 29 y 3. Hace falta 0,05: siguen pesando demasiado.
+
+En ninguna está resuelto el equilibrio completo. **Lo siguiente** es buscar hermanas de M45 con la fuerza oculta limpia y un vacío de M43 que respete al protón.
+
+## 29 de diciembre (novena entrada): el número que decide si las tres fuerzas se juntan
 
 **En una frase.** Llevábamos semanas buscando mundos con un número clásico, el 5/3; al echar la cuenta hacia atrás desde lo que se mide, sale uno más pequeño, y con él aparece M42, una cuerda donde las tres fuerzas pueden juntarse y los neutrinos pueden ser ligeros, aunque sus dos familias más pesadas pesan lo mismo.
 
@@ -59,6 +180,8 @@ La débil y la fuerte casi se tocan, en torno a 36,7. ¿Y la hipercarga?
 
 - con 5/3: 48,1 / 1,667 = **28,8**. Falla por 8;
 - para llegar a 36,7 hace falta k_Y = 48,1 / 36,7 = **1,31**.
+
+*(Condición añadida en la décima entrada: esto vale si todas las supercompañeras pesan lo mismo. Con los gauginos en 3000 GeV y las partículas de más atadas a las mismas cargas, el número que sale es de 1,60 a 1,70.)*
 
 **Por qué ahora hace falta menos.** Las supercompañeras hacen caer deprisa la línea de la hipercarga: 4,03 por paso, en vez de 2,50. Si son pesadas, esa caída rápida empieza tarde y el número llega alto a la cuerda. Pero las otras dos llegan altas también, y suben más en proporción. El cociente baja.
 

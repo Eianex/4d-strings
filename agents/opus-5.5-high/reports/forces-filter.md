@@ -2,6 +2,8 @@
 
 # FORCES-FILTER: dos filtros rápidos antes de abrir un vacío
 
+> **Nota (integración 57, 29 de diciembre de 2026).** **Corregido por [colour-24.md](colour-24.md).** Las 24 cuerdas pasaban con masas libres. Con las masas por órdenes no se ha hallado ninguna que pase con holgura (R10460). M36 y M37, además, no tienen solución con los grupos que confinan enteros (R10463); pasan de abiertas a en reserva. La búsqueda es parcial.
+
 > **Nota (integración 56, 29 de diciembre de 2026).** **M37:** que u u d e y Q Q Q L directos estén prohibidos no protege al protón; el intercambio de una pareja d crece al bajar el valor que rompe la simetría (R10444). M33, el control, pasa a la reserva (R10406).
 
 > **Nota (integración 55, 29 de diciembre de 2026).** Registrado como R10380 a R10392. Las candidatas 1, 2 y 3 se llaman **M36, M37 y M38**. **Corregido al integrar (R10392):** el «de regalo» del apartado 3 es falso cuando hay un U(1) anómalo. No quedar ninguna U(1) sin masa no implica que se permitan masas de Majorana: en M37, 4 de las 128 paridades que pasan la prueba las prohíben a todo orden, porque D = 0 deja compensar la carga anómala con un signo y no con el otro (`forces_filter_majorana.py`). Las listas no cambian: el programa mira los neutrinos aparte. **En el mapa:** M33 y M30 son *candidatas*, no «vivas»; M36 y M37 quedan *abiertas* hasta que cierre `colour-24`, y M38, en reserva. La regla de las fuerzas supone masas libres.

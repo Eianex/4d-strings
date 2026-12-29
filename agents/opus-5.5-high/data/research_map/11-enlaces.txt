@@ -450,3 +450,15 @@
 ~sexa2|a2c|la misma clase, sin el segundo giro
 ~sexa2|z4rmeta|existe, y no sale limpia
 ~sexiguales|z4e|lo que tienen los dos que la llevan limpia
+~m43|m42|los dos primeros: aquí el protón, allí dos familias iguales
+~m43|bmaslcolor|nace de esa lista de deseos
+~m43|sexmismas|también le salen dos quarks up iguales
+~relaciony|m43|le pide gauginos de unos miles de GeV
+~relaciony|m42|le pide gauginos de alrededor de 10⁶ GeV
+~relaciony|pliego|el nivel de hipercarga y los gauginos no se eligen por separado
+~relacionp|protontres|ata las dos vías directas
+~m31k2|m42|el truco para quitar un quark up que sobra
+~m31k2|m31|es hija suya
+~z4rmas|z4rmeta|la cumplen once cuerdas
+~z4rmas|z4e|los que ya la tenían
+~m45|dosocultas|donde falla

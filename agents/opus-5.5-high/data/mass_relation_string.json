@@ -1,0 +1,203 @@
+[
+{
+"row": 3,
+"V": [
+18,
+0,
+37,
+63,
+110,
+3
+],
+"k_Y": 1.66667,
+"stored set: values, rank": [
+16,
+11
+],
+"corner: values, rank": [
+7,
+7
+],
+"error of lambda(p_i) = ln v_i": 2.55351295663786e-15,
+"X": [
+1.0,
+6.0,
+4.0,
+5.0,
+1.0,
+1.0,
+1.0
+],
+"a: mass terms, largest error of ln(mass)": [
+4,
+1.5543122344752192e-15
+],
+"index sums / level - A / 12": [
+-2.814290557040522e-05,
+-5.1514348342607263e-14,
+1.2434497875801753e-14
+],
+"c: A / 12 + sum X ln(1/v)": 8.881784197001252e-15,
+"b: k_Y read back, largest error in 20 choices of the light fields": 3.356701891998881e-07
+},
+{
+"row": 7,
+"V": [
+18,
+12,
+72,
+15,
+52,
+3
+],
+"k_Y": 1.66667,
+"stored set: values, rank": [
+20,
+14
+],
+"corner: values, rank": [
+4,
+4
+],
+"error of lambda(p_i) = ln v_i": 5.551115123125783e-16,
+"X": [
+3.0,
+3.0,
+1.0,
+1.0
+],
+"a: mass terms, largest error of ln(mass)": [
+2,
+4.440892098500626e-16
+],
+"index sums / level - A / 12": [
+-1.5507615541920927e-05,
+6.217248937900877e-15,
+6.217248937900877e-15
+],
+"c: A / 12 + sum X ln(1/v)": 1.7763568394002505e-15,
+"b: k_Y read back, largest error in 20 choices of the light fields": 1.9372325232858145e-07
+},
+{
+"row": 10,
+"V": [
+34,
+3,
+419,
+254,
+12
+],
+"k_Y": 2.06667,
+"stored set: values, rank": [
+14,
+12
+],
+"corner: values, rank": [
+4,
+4
+],
+"error of lambda(p_i) = ln v_i": 8.881784197001252e-16,
+"X": [
+1.0,
+1.0,
+1.0,
+1.0
+],
+"a: mass terms, largest error of ln(mass)": [
+2,
+2.1316282072803006e-14
+],
+"index sums / level - A / 12": [
+-8.906724561441592e-06,
+-4.973799150320701e-14,
+-7.993605777301127e-15
+],
+"c: A / 12 + sum X ln(1/v)": 9.769962616701378e-15,
+"b: k_Y read back, largest error in 20 choices of the light fields": 1.4031150241677892e-07
+},
+{
+"row": 39,
+"V": null,
+"k_Y": 2.0,
+"stored set: values, rank": [
+14,
+11
+],
+"corner": null
+},
+{
+"row": 39,
+"V": null,
+"k_Y": 2.0,
+"stored set: values, rank": [
+24,
+11
+],
+"corner": null
+},
+{
+"row": 39,
+"V": null,
+"k_Y": 2.0,
+"stored set: values, rank": [
+16,
+11
+],
+"corner": null
+},
+{
+"row": 39,
+"V": null,
+"k_Y": 2.0,
+"stored set: values, rank": [
+16,
+11
+],
+"corner": null
+},
+{
+"row": 1,
+"V": [
+17,
+0,
+33,
+25,
+24,
+3
+],
+"k_Y": 1.66667,
+"stored set: values, rank": [
+19,
+14
+],
+"corner: values, rank": [
+11,
+11
+],
+"error of lambda(p_i) = ln v_i": 3.3306690738754696e-15,
+"X": [
+3.0,
+6.0,
+2.0,
+1.0,
+1.0,
+3.0,
+2.0,
+4.0,
+1.0,
+1.0,
+2.0
+],
+"a: mass terms, largest error of ln(mass)": [
+5,
+7.105427357601002e-15
+],
+"index sums / level - A / 12": [
+-4.4776410344837814e-05,
+-4.547473508864641e-13,
+1.4210854715202004e-14
+],
+"c: A / 12 + sum X ln(1/v)": -1.1013412404281553e-13,
+"b: k_Y read back, largest error in 20 choices of the light fields": 5.040629138530761e-07
+}
+]

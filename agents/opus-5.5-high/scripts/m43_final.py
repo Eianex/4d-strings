@@ -18,7 +18,8 @@ if __name__ == "__main__":
     on, _ = S.s.solve(off=S.kill, limit=30, cost=-np.ones(len(S.s.on)) if not seed else -np.random.default_rng(seed).uniform(0, 1, len(S.s.on)))
     X = np.clip([o["X"][str(i)] for i in on], LO, 6)
     K, C = Q.Bound(S, on, 5), Q.Couplings(S, on, 5)
-    sp, c, out = K.at(X), C.at(X), {"set": o, "lone cubic F terms": len(S.lone(on)), "scan": [], "couplings, no mixing angles": {k: float(f"{np.exp(v):.2g}") for k, v in c.items()}}
+    sp, c, main = K.at(X), C.at(X), [f for f, x in zip(on, X, strict=True) if x > 1e-6]
+    out = {"set": o, "lone cubic F terms": len(S.lone(on)), "the same with only the values above 1e-6": {int(k): v for k, v in S.lone(main).items()}, "rank of the charges, all allowed fields and these": [S.full, S.rank(main)], "scan": [], "couplings, no mixing angles": {k: float(f"{np.exp(v):.2g}") for k, v in c.items()}}
     for ms in (1e10, 3e10, 1e11):
         for g, h in ((1e3, 1e3), (3e3, 1e3), (3e3, 3e3), (3e3, ms), (6e3, 3e3), (3e4, 3e4), (1e6, 1e6), (ms, ms)):
             Q.GAUGINO, Q.HIGGSINO = g, h

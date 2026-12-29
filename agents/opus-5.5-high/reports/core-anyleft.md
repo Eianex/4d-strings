@@ -168,3 +168,7 @@ R11088 a R11099 quedan libres.
 **Siguiente paso.** Buscar qué distingue el paso 5 dentro de D = 4. Pregunta concreta: comparar M20 (orden 3, sin exp(2πiY)) con M30 y M48 (orden 2 × 3) en un hecho observado que no sea la dimensión. El primero que mirar es charm distinto de top: con (1, 1, 1)/3 y las tres copias en los planos salen iguales (R9446), y el reparto dos y uno del giro (1, 1, 2)/6 lo permite distinto. Hay que decir si queda alguna salida a orden 3.
 
 **Mapa.** M20 a D = 6 y c 36 a D = 6: apartadas, controles que no pueden distinguir quark de antiquark.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+Para quitar D = 8 no hacen falta anomalías ni supersimetría si se acepta que el signo es un paso propio y que nada girado empieza bajo cero por la izquierda (`core-chain`, R11481). Son dos condiciones impuestas.

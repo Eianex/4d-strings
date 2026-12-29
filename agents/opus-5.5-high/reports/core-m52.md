@@ -228,3 +228,8 @@ R11454 a R11459 quedan libres.
 **Para el mapa.** M52: **laboratorio**, sin cambio de estado; ni ella ni sus 17 hijas en el techo dan nuestras fuerzas. Las cinco hijas con k_Y = 5/3 y taquión: **abiertas**, sin vacío buscado.
 
 **Siguiente paso.** Una sola pregunta, a mano antes de contar: ¿por qué en las 41 líneas con tres familias y fuerzas separadas alguna clase de g baja de cero por la izquierda? Si la razón es que las familias en la clase de g necesitan ese hueco, techo y materia observada son incompatibles, y la condición «todo empieza en cero» debe salir de la ley.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+- Se ha repetido `recheck`: misma salida. No se han repetido `scan`, `anyy`, `triplets`, `masses`, `below` ni `rest`; la prueba rehace sus sumas y el recuento de dobletes a partir de la salida guardada.
+- Alcance: techo y fuerzas separadas con tres familias se excluyen **en esta clase**: una operación, una línea, nivel 1 y toro producto.

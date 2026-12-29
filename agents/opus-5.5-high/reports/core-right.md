@@ -226,3 +226,8 @@ R11535 a R11539 quedan libres.
 **Mapa.** M52: **laboratorio**, sin cambio de estado; la cuerda en la que el tercer paso se lee entero a la derecha. M50: **laboratorio**, sin cambios.
 
 **Siguiente paso.** Una pregunta corta: ¿qué partículas pesadas forma en M52 el estado derecho de −1/6 con su primera pareja izquierda, y qué cargas llevan? Es el candidato natural a «la partícula del paso 3», como el escalar de −1/2 lo es del paso 2.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+- `core_right.py` se ha repetido entero: misma salida. El balance, las profundidades y el orden de cada giro se han rehecho aparte en la prueba, con fracciones exactas.
+- **M52 no es una cuerda de la cadena** de `core-chain`: su signo no es un paso propio. Que su lado derecho dé la ley al pie de la letra no la convierte en el tercer paso de esa cadena.

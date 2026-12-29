@@ -174,3 +174,4 @@ R10850 a R10859 quedan libres.
 
 - En el paso 4, repartir la carga común entre dos direcciones (1/48 cada una) usa ya que quedan dos. La cuenta (1/6) ÷ (1/24 + 1/48 + 1/48) = 2 comprueba D = 4, no lo deduce. Lo que lo ata es la materia distinta de su antipartícula.
 - Paso 5 sin supersimetría: Astra llega a los mismos ángulos pidiendo orden seis y un estado sin masa concreto (su R2454, en su rama), en vez del vacío más bajo.
+- Corregido por `core-nosusy`: la lista de nueve giros supone supersimetría; sin ella son cuarenta y el más bajo es (1/6, 1/6, 1/6) (R10907). Y sin supersimetría no toda la materia cuesta 1/6; lo paga el Higgs que une dos fermiones de la misma mitad (R10903, R10906).

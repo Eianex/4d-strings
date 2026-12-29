@@ -18,9 +18,9 @@ Con el 2, de 1/24 sale 1/48. Con el 3, de esos dos salen 1/72 y 1/144. Con 5 o 7
 Resultado: la regla de los pasos solo admite el 2 y el 3, una vez cada uno. Después de 1/6 no hay otro primo que valga.
 Es una cuenta exacta: el primo tiene que dividir a 6. No dice por qué hay que usar los dos. Con el 3 solo, la misma cuenta daría 8 dimensiones.
 
-@leynueve|leyporque|condition|S|D|Nueve giros posibles, y uno con el vacío más bajo|giros de una red con un solo plano quieto|29 dic|agents/opus-5.5-high/reports/core-left.md; R10846; R10847
-Resultado: solo (1/6, 1/6, 1/3) tiene el vacío en −1/6. Los otros ocho también dan materia sin masa.
-Los giros de orden cuatro y ocho dan 24 familias netas en la construcción más sencilla, sin usar el 3. Por eso la materia de una sola mano no explica el 3.
+@leynueve|leyporque|condition|S|D|Nueve giros posibles, y uno con el vacío más bajo|nueve con supersimetría, cuarenta sin ella|29 dic|agents/opus-5.5-high/reports/core-left.md; R10846; R10847; agents/opus-5.5-high/reports/core-nosusy.md; R10907
+Resultado: con supersimetría solo (1/6, 1/6, 1/3) tiene el vacío en −1/6. Los otros ocho también dan materia sin masa.
+Sin supersimetría hay cuarenta y el más bajo es otro, con tres giros de 1/6. Vuelve a ganar el mismo si se pide que gire solo el lado derecho. Los giros de orden cuatro y ocho dan 24 familias netas en la construcción más sencilla, sin usar el 3: la materia de una sola mano no explica el 3.
 
 @leyseis|leyporque|condition|S|D|Los cuatro términos solos dan 6 dimensiones, no 4||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10742; R10743; R10744; agents/opus-5.5-high/reports/core-complete.md; R10787
 Resultado, y es un fallo de la versión más simple: hacen falta dos planos más, que no aporten energía.
@@ -58,9 +58,9 @@ Con dos direcciones quietas quedan tres planos internos, y la materia usa un ter
 Resultado, demostrado a mano y sin revisar: con las dos clases de carga supersimétrica y la materia que se observa, solo sirven cuatro dimensiones grandes.
 El hecho observado es que una partícula y su antipartícula, girando en el mismo sentido, tienen cargas distintas. En 10 y en 6 dimensiones serían iguales. Usa un resultado de Astra. No deduce las cuatro dimensiones de la nada: las ata a otro hecho medido.
 
-@leysusy|leydos|question|O|M|¿Se sostiene la ley sin supersimetría?|en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-left.md; R10847; R10848; CONSTRUCCION.md
-Abierta: no vemos supersimetría en la naturaleza, y varios pasos la usan.
-Astra ha encontrado un camino que no la pide para llegar al giro (R2454, en su rama): un giro de orden seis, un estado sin masa que use una vibración positiva, y materia distinta de su antipartícula. Quedan entonces tres planos girados, 1/6, 1/6 y 1/3. El orden seis y ese estado siguen impuestos.
+@leysusy|leydos|question|O|M|¿Se sostiene la ley sin supersimetría?|las dimensiones, sí; el coste de 1/6 pasa al Higgs|29 dic|agents/opus-5.5-high/reports/core-nosusy.md; R10900-R10910; CONSTRUCCION.md
+Abierta: 26, 10, 4 y el reparto de los dos lados no usan la supersimetría. Lo que se pierde es que toda la materia cueste 1/6.
+Un fermión sin masa tiene energía cero en ese lado gire como gire, así que él solo no fija el número de direcciones. El 1/6 lo paga el Higgs, y solo cuando une dos partículas que vienen de la misma mitad de la cuerda. En M27 ocurre siempre. En el modelo 610, siete de los ocho contactos directos del quark up usan un Higgs que no gasta nada: ahí la regla falla. Astra llega al giro sin supersimetría pidiendo orden seis y un estado sin masa concreto (R2454, en su rama): las dos peticiones siguen impuestas. La ley no dice nada del tamaño de la energía del vacío ni de por qué el Higgs es ligero.
 
 @leygrande|leydos|question|O|M|¿Por qué son grandes las direcciones quietas?|48 tamaños libres en el plano quieto, 0 en cada uno de los girados|29 dic|agents/opus-5.5-high/reports/core-large.md; R10860-R10871
 Abierta: la ley dice cuántas pueden ser grandes, no que lo sean. Nada de lo mirado impide cerrar el plano quieto en cualquier tamaño.

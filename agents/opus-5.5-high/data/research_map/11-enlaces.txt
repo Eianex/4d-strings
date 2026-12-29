@@ -479,3 +479,5 @@
 ~leylados|leyhiper|las fuerzas caben en el lado que no sube
 ~leygrande|leycrece|un cono puede ser grande y no ser espacio uniforme
 ~leyseleccion|leylados|los tres hechos observados que usa la ley
+~leysusy|m27|aquí el Higgs paga siempre 1/6
+~leysusy|m610|aquí la regla del 1/6 falla

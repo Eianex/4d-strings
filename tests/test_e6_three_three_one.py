@@ -6044,8 +6044,8 @@ def test_r10560_r10772_stored_data_of_integration_58():
     assert [max(bridge["copies"][k]) for k in "0123"] == [2, 1, 2, 1]
 
 
-def test_r10780_r10871_stored_data_of_integration_59():
-    """Integration 59: the end of the ladder, the common charge, quarks and sizes."""
+def test_r10780_r10910_stored_data_of_integration_59():
+    """Integration 59: the end of the ladder, the common charge, quarks, Higgs and sizes."""
     from fractions import Fraction as F
     from math import gcd
     from pathlib import Path
@@ -6097,6 +6097,23 @@ def test_r10780_r10871_stored_data_of_integration_59():
     # R10846: Euler number of (1,1,2)/4 and of (1,1,1)/3, half of it in families
     assert F(12 * 16, 4) / 2 == 24 and F(8 * 27, 3) / 2 == 36
 
+    assert [(10 - d) * F(3, 2) for d in (4, 6, 8, 10)] == [9, 6, 3, 0]  # never ten units
+
+    # R10900, R10901, R10903: a massless fermion and a Higgs in the common charge, q^2 / (2 m)
+    for t in (F(0), F(1, 6), F(1, 3), F(1, 2)):
+        bosons = F(-1, 12) + t * (1 - t) / 2
+        assert bosons + -bosons == 0  # periodic partners share the modes of the bosons
+    assert [m for m in range(1, 9) if F(m - 2, 2) ** 2 / (2 * m) == F(1, 24)] == [3]
+    assert [F(q * q, 6) for q in (1, 0)] == [F(1, 6), 0]
+    # R10902: charge of the turned ground state, sum of 1/2 - t
+    twelfths = [(a, b, c) for a in range(7) for b in range(a, 7) for c in range(b, 7) if a]
+    for turn in twelfths:
+        signs = [(1, 1, 1), (1, 1, -1), (1, -1, 1), (-1, 1, 1)]
+        whole = any(sum(s * x for s, x in zip(sg, turn, strict=True)) % 12 == 0 for sg in signs)
+        qs = {abs(sum(s * (6 - x) for s, x in zip(sg, turn, strict=True))) for sg in signs}
+        if max(turn) < 6:
+            assert whole == (6 in qs)
+
     # R10800: powers of the generator, cycles on the left and planes on the right
     seen = []
     for power in (0, 3, 2, 1):
@@ -6123,6 +6140,9 @@ def test_r10780_r10871_stored_data_of_integration_59():
     m1 = next(x for x in left.splitlines() if x.startswith("M1: "))
     assert "rank 18;" in m1 and m1.endswith("[(9, 0), (9, 0), (3, 0)]")
     assert "[576, 192, 48]" in (base / "core_large.txt").read_text()
+    halves = (base / "core_nosusy.txt").read_text()
+    assert "'0 +1': 370, '0 -1': 370" in halves and "'1 +0': 668" in halves
+    assert "up: (half, half, |q| of the Higgs): {'00 1': 1, '01 0': 4, '10 0': 3}" in halves
     # R10662: 19 and 2; content 156 has a parity with one heavy up quark and the hidden SO(8) whole
     rows = {x["content"]: x for x in _stored("m43_shift")["daughters"]}
     assert sum(x["rule"] == "one" for x in rows.values()) == 19

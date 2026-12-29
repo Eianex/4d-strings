@@ -177,3 +177,4 @@ Queda D − 2 = 2. Los números impares no entran, porque un giro de 1/6 necesit
 
 - «Que gire solo el lado derecho» no es una condición de la ley (corregido por `core-left`): M1 gira también a la izquierda y tiene D = 4, gravitón, tres familias y ningún plano que se mueva con campos sin girar (R10840). La cuenta det(1 − g) sigue bien dentro de su clase.
 - El mínimo de tres clases compartidas no distingue D = 4: la salida del programa da también tres en D = 8 (R10793).
+- Sección 7: decía que al romper la supersimetría el giro deja de sumar cero y las tres clases se mezclan. En nuestras cuerdas no pasa (R10904).

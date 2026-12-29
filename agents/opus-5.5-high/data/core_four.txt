@@ -1,0 +1,106 @@
+E6-3     order 3: V3 4, elements of one E8 5, strings after level matching 20
+A222-3   order 3: V3 4, elements of one E8 5, strings after level matching 20
+D6-4     order 4: V3 10, elements of one E8 10, strings after level matching 141
+A33-4    order 4: V3 6, elements of one E8 10, strings after level matching 79
+D411-4   order 4: V3 15, elements of one E8 10, strings after level matching 208
+A33-8    order 8: V3 1, elements of one E8 10, strings after level matching 31
+E6-6     order 6: V3 18, elements of one E8 27, strings after level matching 1137
+== E6-3.json: strings 20, with net matter 19, largest anomaly 4e-07
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 17, 9: 4, 12: 3, 18: 3, 36: 1}
+   families, k_Y = 17/3: number: strings {0: 19, 9: 4, 12: 3, 18: 3, 36: 1}
+   the same with colour and weak in different simple forces {0: 19}
+== A222-3.json: strings 20, with net matter 19, largest anomaly 2e-07
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 15, 9: 4, 10: 1, 12: 3, 18: 2, 24: 1, 36: 1}
+   families, k_Y = 17/3: number: strings {0: 19, 9: 4, 12: 3, 18: 2, 24: 1, 36: 1}
+   the same with colour and weak in different simple forces {0: 19}
+== D6-4.json: strings 141, with net matter 129, largest anomaly 2e-13
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 113, 4: 31, 6: 4, 8: 21, 10: 1, 12: 13, 16: 4, 24: 4, 48: 1}
+   families, k_Y = 17/3: number: strings {0: 129, 2: 5, 4: 37, 6: 4, 8: 38, 10: 1, 12: 13, 16: 9, 24: 4, 32: 1, 48: 1}
+   the same with colour and weak in different simple forces {0: 129, 2: 5, 4: 18, 8: 24, 16: 5, 32: 1}
+== A33-4.json: strings 79, with net matter 79, largest anomaly 1e-13
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 65, 4: 23, 5: 1, 6: 4, 8: 11, 10: 2, 12: 6, 16: 1, 18: 1, 24: 3}
+   families, k_Y = 17/3: number: strings {0: 78, 2: 5, 4: 25, 5: 1, 6: 4, 8: 22, 10: 2, 12: 6, 16: 4, 18: 1, 24: 3}
+   the same with colour and weak in different simple forces {0: 78, 2: 5, 4: 6, 8: 16, 10: 1, 16: 3}
+== A33-8.json: strings 31, with net matter 25, largest anomaly 1e-13
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 23, 4: 4, 6: 1, 8: 6, 16: 2, 48: 1}
+   families, k_Y = 17/3: number: strings {0: 25, 4: 3, 6: 1, 8: 8, 16: 3, 32: 1, 48: 1}
+   the same with colour and weak in different simple forces {0: 25, 4: 3, 8: 3, 16: 1, 32: 1}
+== D411-4.json: strings 208, with net matter 190, largest anomaly 1e-13
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 155, 4: 50, 5: 2, 6: 12, 8: 25, 10: 3, 12: 20, 16: 4, 18: 1, 24: 7, 48: 1}
+   families, k_Y = 17/3: number: strings {0: 188, 2: 14, 4: 62, 5: 2, 6: 12, 8: 51, 10: 3, 12: 20, 16: 12, 18: 1, 24: 7, 32: 1, 48: 1}
+   the same with colour and weak in different simple forces {0: 187, 2: 14, 4: 19, 8: 37, 10: 1, 16: 8, 32: 1}
+== E6-6.json: strings 64, with net matter 56, largest anomaly 3e-07
+   families, k_Y = 5/3 (SU(5) unbroken): number: strings {0: 56, 2: 3, 4: 13, 6: 9, 8: 7, 10: 2, 12: 5, 18: 1}
+   families, k_Y = 17/3: number: strings {0: 56, 2: 4, 4: 17, 6: 9, 8: 8, 10: 2, 12: 6, 18: 1}
+   the same with colour and weak in different simple forces {0: 56, 2: 3, 4: 4, 6: 1, 8: 1, 12: 1}
+A222-3 base (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [6, 5, 32]
+7s tried 10: E6 x SU(3) x SU(4) x SU(7) net 684 5/3: [3, 11] 17/3 three: [[3, 'SU(7)', 'SU(7)', True, 100]]
+8s tried 17: E6 x SU(3) x SU(4) x SU(7) net 684 5/3: [3, 9] 17/3 three: [[3, 'SU(7)', 'SU(7)', True, 88]]
+11s tried 26: E6 x SU(3) x SU(3) x SU(3) x SU(6) net 648 5/3: [9] 17/3 three: [[3, 'SU(3)', 'SU(3)', False, 72]]
+E6-6 base (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0) classes of h per block [12, 12, 3]
+100s end: strings 238, different contents 88, families: contents {0: 88, 2: 59, 4: 60, 6: 26, 8: 28, 10: 9, 12: 17, 14: 2, 16: 1, 18: 1}
+A33-4 78 79 251s {'1,2': {'0': 792}, '2,1': {'0': 494}, '2,2': {'0': 272}}
+A33-4 strings per number of families {'1,2': {'0': 78, '2': 4, '4': 25, '5': 1, '6': 6, '8': 22, '10': 2, '12': 7, '16': 13, '18': 1, '24': 3}, '2,1': {'0': 78, '4': 21, '5': 1, '6': 5, '8': 15, '10': 2, '12': 6, '16': 4, '18': 1, '24': 3}, '2,2': {'0': 79, '2': 1, '4': 13, '6': 5, '8': 22, '10': 2, '12': 8, '14': 1, '16': 10, '18': 1, '24': 3}}
+D411-4 207 208 564s {'1,2': {'0': 796}, '2,1': {'0': 496}, '2,2': {'0': 272}}
+D411-4 strings per number of families {'1,2': {'0': 188, '2': 13, '4': 62, '5': 2, '6': 14, '8': 56, '10': 3, '12': 21, '16': 36, '18': 1, '24': 7, '32': 2, '48': 1}, '2,1': {'0': 189, '4': 45, '5': 2, '6': 15, '8': 33, '10': 3, '12': 21, '16': 11, '18': 1, '24': 7, '32': 1, '48': 1}, '2,2': {'0': 190, '2': 2, '4': 26, '6': 13, '8': 42, '10': 2, '12': 23, '14': 2, '16': 22, '18': 1, '24': 10, '32': 1, '48': 1}}
+E6-3 base (0, 0, 0, 0, 0, 0, 0, 1, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0) classes of h per block [6, 7, 7]
+10s tried 11: E6 x SU(12) x SU(3) net 918 5/3: [3, 15] 17/3 three: [[3, 'SU(12)', 'SU(12)', True, 142]]
+17s tried 23: E6 x SU(7) x SU(7) net 756 5/3: [6] 17/3 three: [[3, 'SU(7)', 'SU(7)', False, 100]]
+E6-3 base (0, 0, 0, 0, 0, 0, 0, 1, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0) classes of h per block [24, 27, 30]
+Terminated
+A222-3 base (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [6, 5, 32]
+5s tried 10: E6 x SU(3) x SU(4) x SU(7) net 684 5/3: [3, 11] 17/3 three: [[3, 'SU(7)', 'SU(7)', True, 100]]
+6s tried 17: E6 x SU(3) x SU(4) x SU(7) net 684 5/3: [3, 9] 17/3 three: [[3, 'SU(7)', 'SU(7)', True, 88]]
+9s tried 26: E6 x SU(3) x SU(3) x SU(3) x SU(6) net 648 5/3: [9] 17/3 three: [[3, 'SU(3)', 'SU(3)', False, 72]]
+A222-3 base (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [24, 21, 324]
+Terminated
+A33-4 base (1, 0, 0, 0, 0, 0, 0, 1, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [9, 9, 25]
+15s tried 71: E6 x SU(2) x SU(2) x SU(3) x SU(4) x SU(5) net 484 5/3: [5, 9] 17/3 three: [[3, 'SU(5)', 'SU(3)', False, 12]]
+D411-4 base (1, 0, 1, 0, 0, 0, 0, 0, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [9, 9, 20]
+64s tried 401: SO(8) x SU(3) x SU(3) x SU(4) x SU(5) x SU(5) net 492 5/3: [9] 17/3 three: [[3, 'SU(5)', 'SU(3)', False, 360], [3, 'SU(5)', 'SU(5)', False, 216]]
+A33-4 base (0, 0, 0, 1, 0, 0, 0, 0, 0) (0, 0, 0, 1, 0, 0, 0, 0, 0) classes of h per block [9, 9, 20]
+44s tried 265: SU(2) x SU(2) x SU(3) x SU(4) x SU(4) x SU(6) net 268 5/3: [2] 17/3 three: [[3, 'SU(4)', 'SU(2)', False, 240]]
+D411-4 base (1, 0, 0, 0, 0, 0, 0, 1, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [9, 9, 36]
+25s tried 129: E6 x SU(2) x SU(3) x SU(4) x SU(5) net 444 5/3: [5, 9] 17/3 three: [[3, 'SU(5)', 'SU(3)', False, 18]]
+D411-4 base (0, 0, 0, 1, 0, 0, 0, 0, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0) classes of h per block [9, 9, 20]
+54s tried 301: SO(8) x SU(2) x SU(3) x SU(3) x SU(5) x SU(6) net 392 5/3: [2, 8] 17/3 three: [[3, 'SU(3)', 'SU(2)', False, 100], [3, 'SU(3)', 'SU(6)', False, 120]]
+E6-3: 3 classes, R[b, -a] = -i S R[a, b] with error 1e-13
+A222-3: 27 classes, R[b, -a] = -i S R[a, b] with error 2e-14
+D6-4: 4 classes, R[b, -a] = -i S R[a, b] with error 1e-13
+D411-4: 16 classes, R[b, -a] = -i S R[a, b] with error 2e-13
+A33-8: 16 classes, R[b, -a] = -i S R[a, b] with error 2e-13
+E6-6: 3 classes, R[b, -a] = -i S R[a, b] with error 1e-13
+base [[0, 0, 0, 1, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.25, -0.25]] h [[-0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.5, -0.5, 0.5, -0.5]] phase 0
+left lattice made by h: roots E7 x E7 x SO(8) x SO(8) rank of the roots 22 of 22
+forces SO(8) x SU(2) x SU(3) x SU(3) x SU(5) x SU(6) | rank 22 | net states of one hand 392
+anomalous direction: none | cubic check 4e-15
+   example with only the Standard Model forces charged: left-handed multiplets (colour labels, weak label, 6 Y): number {(0, 0, 0, -6): 44, (0, 0, 0, 0): 127, (0, 0, 0, 6): 41, (0, 0, 1, -9): 1, (0, 0, 1, -3): 15, (0, 0, 1, 3): 18, (0, 0, 1, 9): 1, (0, 1, 0, -8): 1, (0, 1, 0, -2): 18, (0, 1, 0, 4): 12, (0, 1, 1, 1): 0, (1, 0, 0, -4): 9, (1, 0, 0, 2): 15, (1, 0, 0, 8): 1, (1, 0, 1, -1): 3}
+   net quark doublets by sector of the turn {1: -3}
+readings with three families {('SU(3)', 'SU(6)', False): 120, ('SU(3)', 'SU(2)', False): 100}
+   colour in SU(3) weak in SU(6) different | only 6 + 2 charged roots left with D = 0: True | forces left SO(8) x SU(2) x SU(3) | readings 120
+   colour in SU(3) weak in SU(2) different | only 6 + 2 charged roots left with D = 0: True | forces left SO(8) x SU(2) x SU(3) | readings 100
+base [[1, 0, 1, 0, 0, 0, 0, 0, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5]] h [[0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.5, -0.5, 0.5, -0.5]] phase 0
+left lattice made by h: roots E7 x E7 x SO(8) x SO(8) rank of the roots 22 of 22
+forces SO(8) x SU(3) x SU(3) x SU(4) x SU(5) x SU(5) | rank 22 | net states of one hand 492
+anomalous direction: one | cubic check 1e-14
+   example with only the Standard Model forces charged: left-handed multiplets (colour labels, weak label, 6 Y): number {(0, 0, 0, -6): 47, (0, 0, 0, 0): 191, (0, 0, 0, 6): 44, (0, 0, 1, -3): 21, (0, 0, 1, 3): 24, (0, 1, 0, -2): 17, (0, 1, 0, 4): 7, (0, 1, 1, 1): 3, (1, 0, 0, -4): 4, (1, 0, 0, 2): 14, (1, 0, 1, -1): 6}
+   net quark doublets by sector of the turn {0: -2, 1: -1}
+readings with three families {('SU(5)', 'SU(3)', False): 360, ('SU(5)', 'SU(5)', False): 216}
+   colour in SU(5) weak in SU(3) different | only 6 + 2 charged roots left with D = 0: True | forces left SU(2) x SU(3) | readings 360
+   colour in SU(5) weak in SU(5) different | only 6 + 2 charged roots left with D = 0: True | forces left SU(2) x SU(3) | readings 216
+base [[1, 0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0.375, 0.125, 0.125, -0.625, 0.375, 0.125, 0.125, -0.625]] h [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5]] phase 0
+left lattice made by h: roots E7 x E8 x SO(10) x SU(2) rank of the roots 21 of 22
+forces E6 x SU(2) x SU(2) x SU(3) x SU(4) x SU(5) | rank 22 | net states of one hand 484
+anomalous direction: one | cubic check 3e-14
+   example with only the Standard Model forces charged: left-handed multiplets (colour labels, weak label, 6 Y): number {(0, 0, 0, -6): 23, (0, 0, 0, 0): 297, (0, 0, 0, 6): 20, (0, 0, 1, -3): 17, (0, 0, 1, 3): 20, (0, 1, 0, -2): 15, (0, 1, 0, 4): 5, (0, 1, 1, 1): 3, (1, 0, 0, -4): 2, (1, 0, 0, 2): 12, (1, 0, 1, -1): 6}
+   net quark doublets by sector of the turn {0: -2, 1: -1}
+readings with three families {('SU(5)', 'SU(3)', False): 12}
+   colour in SU(5) weak in SU(3) different | only 6 + 2 charged roots left with D = 0: True | forces left SU(2) x SU(3) | readings 12
+base [[1, 0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 1, 0, 0, 0, 0, 0, 0], [0.5, 0.5, 0.25, 0.25, 0.5, -0.5, 0.5, -0.5]] h [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.5, -0.5, 0.0, 0.5, -0.5, 0.5, -0.5]] phase 0
+left lattice made by h: roots E7 x E8 x SO(8) x SU(2) x SU(2) x SU(2) rank of the roots 22 of 22
+forces E6 x SU(2) x SU(3) x SU(4) x SU(5) | rank 22 | net states of one hand 444
+anomalous direction: one | cubic check 3e-14
+   example with only the Standard Model forces charged: left-handed multiplets (colour labels, weak label, 6 Y): number {(0, 0, 0, -6): 29, (0, 0, 0, 0): 299, (0, 0, 0, 6): 26, (0, 0, 1, -3): 21, (0, 0, 1, 3): 24, (0, 1, 0, -2): 17, (0, 1, 0, 4): 7, (0, 1, 1, 1): 3, (1, 0, 0, -4): 4, (1, 0, 0, 2): 14, (1, 0, 1, -1): 6}
+   net quark doublets by sector of the turn {0: -2, 1: -1}
+readings with three families {('SU(5)', 'SU(3)', False): 18}
+   colour in SU(5) weak in SU(3) different | only 6 + 2 charged roots left with D = 0: True | forces left SU(2) x SU(3) | readings 18

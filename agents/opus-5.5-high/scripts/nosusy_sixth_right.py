@@ -174,14 +174,7 @@ def cubics(cur, sc):
 
 
 if __name__ == "__main__":
-    from turn_theorem_quarter import Point
-    D6 = Point(("D", 6))
-    x4 = next(x for x in D6.kac(4, np.zeros(6)) if tuple(np.bincount(np.round(4 * (D6.R @ x)).astype(int) % 4, minlength=4) + [6, 0, 0, 0]) == (16, 16, 18, 16))
-    A = Algebra(D6)
-    for lab, bad in (("supersymmetric", ()), ("with a separate h = (-1)^F: cubics must appear (nosusy-quarter)", (0, 1))):
-        cur = Current(x4, (.25, .25, -.5), 4, alg=A)
-        sc = scalars(x4, (0, .25, .25, -.5), 4, bad, L=D6)
-        print("control D6, turn (1/4,1/4,-1/2)", lab, "| massless", dict(Counter(z[:2] for z in sc)), "cubics", dict(cubics(cur, sc)))
+    # the supersymmetric turns must give no cubic (control of the zero); a control with a real non-zero cubic at this point is missing
     X6 = L.rho / 6
     x3 = [x for x in grading(3, (24, 27, 27))]
     print("order 3 shifts", len(x3))

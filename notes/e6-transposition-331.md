@@ -7114,8 +7114,6 @@ Informe: `flavor-forces.md`. Continúa la sección 365.
   reaparecer, así que la estabilidad del protón no está demostrada.
 * Salvo las secciones 23 y 24, solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
-## Siguiente paso
-
 ## 372. R10060 a R10066: los cúbicos de A₂³ con la regla completa, y M14 al frente
 
 Informe: `top-recheck.md`. Continúa las secciones 370 (regla) y las de M14 (R8191 a R8194, R8260 a R8263). 43 cuerdas de las listas guardadas.
@@ -7168,7 +7166,7 @@ Informe: `m27-higgs.md`. Continúa la sección 369 y **corrige R9847**.
 
 | clase o cuerda | estado | motivo |
 |---|---|---|
-| M14, M1, M2 | candidatos, en ese orden | R10060, R10062, R10066 |
+| M14, M1, M2 | candidatos, en ese orden (corregido en la sección 376: M1, en reserva) | R10060, R10062, R10066 |
 | contenido 27 | en reserva (era vivo) | sin vacío, R7344 |
 | M15, M4 | en reserva | laboratorio; fuerzas |
 | M14 con Z₃ exacta | apartado | R10063 |
@@ -7182,7 +7180,61 @@ Informe: `m27-higgs.md`. Continúa la sección 369 y **corrige R9847**.
 
 **Vacíos buenos: ninguno.** El mapa ya no marca nada como vivo: la palabra queda para un modelo con nuestras partículas y un vacío que ninguna prueba haya tumbado.
 
-**Lo primero (M14, sección 372).** Clases R 61 y 69 de R8261, con `top_recheck_vacua.Set` y sus campos invariantes, en este orden: (1) cuántos U(1) quedan con D = 0; (2) con el programa lineal, qué parejas no pesan a ningún orden; (3) solo si salen cero y ninguna, contar ecuaciones F contra direcciones planas. **(Clase de nivel 3, sección 374; `su5su2-b`, en marcha)** 55 (0, 36) y 56 (48, 60): una clase con top y sin familias 5̄ de sobra. **(Con supersimetría; `sixth-susy`, en marcha)** y **(sin ella; `nosusy-flipped`, en marcha)**, sin conclusiones. **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
+## 376. R10160 a R10168: M1 por clases, y por qué deja la lista corta
+
+Informe: `m1-joint.md`. Continúa las secciones de M1 (R8093 a R8097, R8170 a R8179) y corrige el orden de la sección 372. M1 = 551D40AD725A, conjunto de 35 vevs de R8173.
+
+- **Clases (R10164, R10165, *symbolic*).** Los vevs dejan una simetría de orden 6 (3 sobre W, por 2) y 6 clases de campos neutros. L_i L_j H_u H_u: una sola entrada permitida, con potencias de cualquier signo. Q ligeros en tres clases: M M⁺ diagonal para up y down, V con ceros y unos (V_us = 1, V_cb = V_ub = 0).
+- **Los 80 conjuntos (R10166).** Balancín con dos masas y ningún N sin pareja: 15. Dos Q en una clase: 21. Las dos cosas: 2, con QdL permitido. Suma de rangos (u, d, e, ν) ≤ 8; hacen falta 11. *Recontado al integrar.* Otros seis tienen dos masas y mezcla, pero les sobra un N: tercer neutrino de Dirac, del tamaño de un quark.
+- **Fuerzas (R10160 a R10163).** Rango 2 de (ln J₁, ln J₂) en las 4 direcciones planas reales, 8 de 8. Descenso: solas, 0,17 en 1 de 8 (V = 1,5·10⁻¹¹⁸, cancelación de mil a uno en el octeto); con la cota del protón de dimensión 5, 0 de 8 (2,6 y 4,5). Con la masa del octeto elegida: 8 de 8 solas, 2 y 1 de 8 con el protón.
+- **Búsquedas sin éxito (R10167, R10168).** Tres de los 15 (32, 30, 30 vevs): 0 de 96 con las ecuaciones tardías. Conjuntos de R8031 con el signo de R8100: 31 vevs, 0 de 12 a grado 8, 10 y 12, y QdL cúbico; 30 vevs, una ecuación de un término. No repetido a grado 13.
+- **Notas en R8031, R8170, R8173, R8177, R8178 y R8179.**
+
+*Alcance:* los 80 salen de 1925 de 3123 conjuntos con μ en K; ni la clase ni los puntos antiguos de M1 (paridad de materia, otra rama) quedan cerrados. La ruptura de supersimetría puede llenar los ceros: para los neutrinos, < 10⁻³ eV (*heuristic*).
+
+**Regla de trabajo.** Antes de resolver un vacío, por clases: (1) dos Q ligeros en la misma; (2) dos entradas de L L H_u H_u y ningún N sin pareja.
+
+## 377. R10080 a R10089: SU(5) × SU(2) de nivel 3 sin U(1) anómalo
+
+Informe: `su5su2-b.md`. Continúa la sección 374.
+
+- **Lista completa de subgrupos de cargas (R10080, R10081).** 55: 135 487, con 202 buenos; 56: 76 507, con 132. Protege el U(1) de SO(10), con la paridad de materia dentro; quedan tres νᶜ. Ningún estado cargado obligado a no pesar.
+- **Relación (R10082, *symbolic*).** 2a + h = w, a + f + h′ = w, h + h′ = w ⟹ **3a + f = w**: con top, bottom y μ permitidos, QQQL también, si la simetría conmuta con SU(5). Vale para simetrías R. Salida: μ prohibida, o doblete y triplete en sectores distintos.
+- **Ese U(1) no se rompe arriba (R10083, *numerical*).** En los 52 conjuntos que lo romperían, D = 0 enciende un producto cúbico con pendiente no nula.
+- **Cuerda 56 (R10084 a R10087).** Seis puntos, F² + D² < 10⁻¹²³ con W hasta orden 6, un ajuste fino. Dos de tres octetos y tripletes a 0,03–0,26 (el informe decía 0,1–0,3); el tercero, con diez vevs. Fuerzas: ≥ 0,7 a 3 TeV; 3 de 6 se juntan con dos masas elegidas. Reservados: charm/top 0,30–0,82, strange/bottom 0,25–0,66: **fallan**.
+- **221 (R10088, *symbolic*):** ningún subgrupo separa el Higgs y prohíbe udd. **219 = M29 (R10089, *numerical*):** en los 64 que prohíben udd, el octeto no pesa.
+
+*Repetido al integrar:* las listas de 56, 219 y 221, las cuentas de QQQL y del cuarto U(1), los puntos con 60 cifras y las fuerzas.
+
+## 378. R10100 a R10110: las ocho SU(5) sin supersimetría
+
+Informe: `nosusy-flipped.md`. Continúa la sección 375 y **corrige R10009**.
+
+- **Cinco distintas y tres imágenes (R10100).** Familias volteadas completas en A, C y D; k_Y = 17/3, 11/3 y, con un generador del SU(4) oculto, 5/3 (elegida entre 289) (R10101).
+- **10 + 10bar (R10102, R10103).** Nunca comparten estado derecho. Solo C tiene 10(1) y 10bar(−1): suben a un lazo (+69,5, +34,6) y se frenan a nivel árbol. Ninguna dirección D- y F-plana neutra con un 10 encendido en A, C, D, a orden cuártico.
+- **Mitades (R10104, *symbolic*).** Con h exacta, hacen falta tantos 10 como 5bar en cada mitad. Fallan A, C y E. No cubre instantones (R9886).
+- **Pendientes mínimas (R10105):** −25,4 (rompe la carga), −35,0 (10 + 10bar, sin hipercarga), −9,1 (rompe el color), −58,4, −66,0.
+- **Pares exactos (R10107 a R10110).** El de B cae hasta un taquión (x = 0,436–0,549), como el Higgs de M27. Los singletes de M27 suben (+101,7) y a 30° no hay taquión hasta x = 1,2: ser plano no basta para acabar en taquión.
+- **Fallo numérico.** `nosusy_sixth_torus.py` redondeaba fases a siete cifras. Corregido. M27 y (105, 121, 183) no cambian: control de cola ≤ 0,006 en los dos.
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M14 | candidato, el primero | `m14-vacuum`, en marcha |
+| M2 | candidato | sin cambio |
+| M1 | en reserva (era candidato) | R10164 a R10166 |
+| 56 y su tipo; 55 y su tipo | en reserva | R10082, R10087; en la 55 no se buscó punto |
+| 219 (M29), 221 | apartado | R10088, R10089 |
+| ciclo de tres bloques E₆ | apartado como base | sin candidata |
+| ocho SU(5) sin supersimetría | apartado | R10103, R10104 |
+| sin supersimetría, giro (1/6, 1/6, 1/3) | en reserva | clase no cerrada |
+
+**Vacíos buenos: ninguno.**
+
+## Siguiente paso
+
+**Lo primero (M14; `m14-vacuum`, en marcha).** Las dos pruebas por clases de la sección 376 en su conjunto de 21 vevs y en las clases R 61 y 69 de R8261; en estas, además, U(1) de más con D = 0 y parejas sin masa a ningún orden, antes de F = 0. `m1_joint_classes.py` lee hoy los ficheros de etiquetas de `generic_count_labels.py`: hay que generarlos para M14. **(Todas las A₂³ guardadas; `charges-first`, en marcha)** La misma criba por cargas antes de cualquier vacío. **(Con supersimetría; `sixth-susy`, en marcha)** Sin conclusiones. **(Nivel 3, libre)** Una cuerda con doblete y triplete del Higgs en sectores distintos y μ prohibida (R10082). **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
+
+Anteriores (29 de diciembre, tercera entrada): **Lo primero (M14, sección 372).** Clases R 61 y 69 de R8261, con `top_recheck_vacua.Set` y sus campos invariantes, en este orden: (1) cuántos U(1) quedan con D = 0; (2) con el programa lineal, qué parejas no pesan a ningún orden; (3) solo si salen cero y ninguna, contar ecuaciones F contra direcciones planas. **(Clase de nivel 3, sección 374; `su5su2-b`, en marcha)** 55 (0, 36) y 56 (48, 60): una clase con top y sin familias 5̄ de sobra. **(Con supersimetría; `sixth-susy`, en marcha)** y **(sin ella; `nosusy-flipped`, en marcha)**, sin conclusiones. **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
 
 Anteriores (29 de diciembre, segunda entrada): **Lo primero (sin supersimetría, sección 369; `m27-higgs`, en marcha).** En M27, seguir la pareja de Higgs de potencia 3 fuera del origen: energía a un lazo y masas de los 21 escalares con color y los 28 cargados sobre esa dirección. Decide si el color y la carga aguantan y a qué escala. **(Clase de nivel 3, sección 370)** Los dos espectros SU(5) × SU(2) con un solo 24, desplazamientos 219 y 221 con torsión (24, 12): antes de buscar vacío, top cúbico con la regla exacta, restos del 24 por encima del 1 % de M_s, y dobletes y tripletes con F = 0. **(Con supersimetría, sección 371; `sixth-susy`, en marcha)** Tres familias netas de Q con alguna pareja Q espejo, k_Y ≤ 11/3 y las d sin acoplo a u e. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7. **(En marcha, sin conclusiones)** `relations-17`.
 

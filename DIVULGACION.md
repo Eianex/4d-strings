@@ -1,6 +1,82 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, tercera entrada): el quark top pasa el examen completo
+## Lo último (29 de diciembre, cuarta entrada): cuando una simetría prohíbe lo que se ha medido
+
+**En una frase.** M1, la segunda cuerda de nuestra lista, queda en reserva: la simetría que la mantiene en equilibrio impide que los quarks se mezclen y deja dos neutrinos sin masa, y las dos cosas contradicen lo que se mide.
+
+### 1. Cómo una simetría prohíbe una masa
+
+Un quark pesa gracias a un contacto entre tres piezas: su parte que gira a la izquierda, la que gira a la derecha y el Higgs. En una cuerda, cada pieza lleva además unas etiquetas que en el laboratorio no se ven. Las más sencillas funcionan como un reloj de tres horas: valen 0, 1 o 2, y 3 es lo mismo que 0.
+
+La regla es una suma. **El contacto existe solo si las tres etiquetas suman 0** (o 3, o 6).
+
+- Etiquetas 1, 2 y 0: suman 3, que es 0. El contacto existe y el quark puede pesar.
+- Etiquetas 1, 1 y 0: suman 2. No existe, y la masa es cero.
+
+No es que la masa salga pequeña. Es cero exacto, y añadir más términos que respeten la simetría no lo cambia.
+
+### 2. Qué es mezclar quarks
+
+Hay tres quarks de tipo down: el down, el strange y el bottom. Las piezas izquierdas que nota la fuerza débil no coinciden del todo con las que tienen una masa definida. Por eso un quark up se convierte casi siempre en un down, y a veces en un strange. Esa «a veces» se mide:
+
+- entre la primera y la segunda familia, 0,22;
+- entre la segunda y la tercera, 0,04;
+- entre la primera y la tercera, 0,004.
+
+Ninguno es cero.
+
+### 3. Por qué hacen falta dos quarks con la misma etiqueta
+
+**Un ejemplo.** Llamemos Q₁ y Q₂ a dos piezas izquierdas y s a la pieza derecha del strange. Supongamos que s toca a las dos, con intensidades 0,22 y 1. Entonces lo que pesa no es Q₂ sola, sino la combinación
+
+0,22 × Q₁ + 1 × Q₂.
+
+Esa flecha está girada respecto a Q₂ un ángulo cuya tangente es 0,22 / 1. Son unos 12 grados, y su seno es 0,21: muy cerca del 0,22 medido. **Mezclar es eso: que una misma pieza derecha toque a dos piezas izquierdas.** (Los números 0,22 y 1 los hemos puesto nosotros para el ejemplo; no salen de la cuerda.)
+
+Ahora ponemos las etiquetas. Sea 0 la del Higgs y 1 la de s. Para que la suma sea 3, la pieza izquierda tiene que llevar un 2.
+
+- Si Q₁ y Q₂ llevan **las dos** un 2, s toca a ambas y hay mezcla.
+- Si Q₁ lleva un 0 y Q₂ un 2, s solo toca a Q₂. La combinación es 0 × Q₁ + 1 × Q₂. El ángulo es **cero**.
+
+En el mejor equilibrio de M1, los tres quarks dobles llevan tres etiquetas distintas: 0, 1 y 2, por decirlo así. Cada pieza derecha encuentra una sola pareja. La tabla de mezclas solo puede tener ceros y unos. *Deducido de las etiquetas; no depende de ningún número sorteado.*
+
+### 4. Los neutrinos caen por lo mismo
+
+La masa de un neutrino sale de un contacto en el que entran dos neutrinos y dos veces el Higgs. En M1, con las etiquetas que hay, de las nueve combinaciones de neutrinos solo una suma lo que debe. Así que **pesa uno de tres**.
+
+Las oscilaciones de neutrinos piden al menos dos: uno de unos 0,009 eV o más y otro de unos 0,05 eV o más (el electrón pesa 511 000 eV).
+
+### 5. ¿Y si encendemos otros campos?
+
+Es la pregunta natural, porque las etiquetas que sobreviven dependen de qué campos se encienden. Hemos mirado los 80 conjuntos que dejaban un solo par de Higgs y permitían que todo lo que sobra pesara:
+
+| qué se pide | cuántos de 80 |
+|---|---|
+| dos neutrinos con masa pequeña, sin nada que lo estropee | 15 |
+| alguna mezcla de quarks | 21 |
+| las dos cosas | 2 |
+| las dos cosas y las tres familias con todas sus masas | **0** |
+
+Hay un motivo común. La simetría que mantiene ligero un solo Higgs lo consigue repartiendo etiquetas distintas. Al hacerlo separa también a las familias, y una separación perfecta borra masas o mezclas.
+
+También mirábamos si las tres fuerzas y la vida del protón podían salir bien en el mismo punto. En 0 de 8 casos.
+
+**Hasta dónde llega.** Son 80 conjuntos de una lista más larga, que no hemos recorrido entera. Tampoco están calculadas las pequeñas correcciones que llegarían al romperse la supersimetría. M1 queda en reserva; no decimos que sea imposible.
+
+**La lección es práctica.** Contar etiquetas tarda un segundo. Buscar un equilibrio, horas. Desde ahora, primero las etiquetas.
+
+### 6. Dos vías que también se cierran
+
+- **La mejor cuerda de los tres bloques que se turnan.** La número 56 tiene seis equilibrios con un solo Higgs, tres familias y ninguna partícula con color de más sin masa. Pero en ellos el charm pesa entre un tercio y cuatro quintos del top, y en la realidad pesa unas 300 veces menos. Y protege al protón solo a medias. Se ve con sus etiquetas: la familia de los quarks lleva un 1, la de los leptones un −3 y los dos Higgs −2 y +2. Masa del top: 1 + 1 − 2 = 0, permitida. Masa del bottom: 1 − 3 + 2 = 0, permitida. Vía rápida del protón: 1 − 3 − 3 = −5, prohibida. Vía lenta: 1 + 1 + 1 − 3 = 0, **permitida**. No es mala suerte: las dos masas, junto con la del Higgs, obligan a la última suma.
+- **Ocho cuerdas sin supersimetría.** Tienen una fuerza grande que debería partirse en las tres nuestras. El campo que la partiría no se enciende en ninguna. Esa línea queda en reserva.
+
+### 7. Qué sigue
+
+M14 es ahora la primera, y aún no está decidida. Le toca pasar la prueba de las etiquetas. Hay además tres estudios en marcha de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (tercera entrada): el quark top pasa el examen completo
 
 **En una frase.** Hemos comprobado con la regla completa que nuestras mejores cuerdas permiten de verdad un quark top pesado, y ya sabemos con cuál seguir: M14.
 
@@ -50,7 +126,7 @@ La duda era si el mismo error se había colado en las cuerdas en las que llevamo
 | cuerda | lo mejor que tiene | lo que le falta |
 |---|---|---|
 | **M14** | un equilibrio que aguanta por muchos términos que se añadan, y tres fuerzas que pueden juntarse | el protón dura muchísimo menos de lo medido, y las familias ligeras no pesan |
-| **M1** | todo lo que sobra se vuelve pesado | las fuerzas no se juntan, los neutrinos pesan demasiado poco, y su top necesita ayudantes |
+| **M1** (corregido en la cuarta entrada: queda en reserva) | todo lo que sobra se vuelve pesado | las fuerzas no se juntan, los neutrinos pesan demasiado poco, y su top necesita ayudantes |
 | **M2** | un top directo y un solo Higgs | el equilibrio se rompe al afinar la cuenta |
 
 El protón de M14 tiene dos contactos peligrosos. Uno estaba sin calcular, y quedaba la esperanza de que valiera cero. No vale cero. Es una mala noticia, pero útil: ya no hay que esperar un milagro, sino encontrar una **simetría** que lo prohíba. Hay dos por mirar en esa cuerda.

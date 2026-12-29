@@ -1,0 +1,20 @@
+{
+ "task": "m1-joint", "model": "551D40AD725A (M1)", "frozen": "before any descent; written on 2026-12-29",
+ "asked in the descent": {
+  "forces": "largest error of 1/alpha at most 0.5 (one loop plus the two-loop shift without extras, a2cubed_28_joint.Forces), every pair at its own mass, no mass free",
+  "extra pairs": "every one above 1e10 GeV",
+  "proton": "dimension 5: kappa / (M_s m_S) x 2.7e-3 <= 1e-31 GeV^-2 with the string's own allowed operators and the same m_S as the forces; dimension 6: uude and QQQL already inside kappa, gauge bosons at the string scale",
+  "neutrinos": "at least two masses, the largest between 0.03 and 0.5 eV",
+  "vacuum": "F = D = 0, largest vev at most 0.6, terms of degree 5 and more at most 0.3 of those of degree 3 and 4",
+  "top": "largest up Yukawa between 0.3 and 1.2 at the string scale"
+ },
+ "reserved checks, not used by the descent, computed only afterwards": {
+  "y_c / y_t": [0.003, "factor 3"], "y_u / y_t": [7e-6, "factor 3"],
+  "y_s / y_b": [0.02, "factor 3"], "y_d / y_b": [0.001, "factor 3"],
+  "y_mu / y_tau": [0.06, "factor 3"], "y_e / y_tau": [0.0003, "factor 3"],
+  "y_tau / y_b": [1.5, "factor 2"],
+  "V_us": [0.225, "factor 2"], "V_cb": [0.037, "factor 2"], "V_ub": [0.0035, "factor 2"]
+ },
+ "values": "ratios at the string scale, rounded from the running of the Standard Model or its supersymmetric extension; from memory, not from a reference opened for this task, hence the wide windows",
+ "known before freezing": "m1-exact.md had already printed y_c/y_t, y_s/y_b and y_tau/y_b at other points of the same set, and that u, d, e and mu are massless in W: these are not blind there"
+}

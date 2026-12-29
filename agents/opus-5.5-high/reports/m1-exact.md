@@ -1,5 +1,7 @@
 # M1 = 551D40AD725A: el mejor conjunto de vevs y qué queda sin saber
 
+> **Nota (integración 51, 29 de diciembre de 2026).** M1 pasa de candidato a **en reserva** (R10164 a R10166, [m1-joint.md](m1-joint.md)). La simetría del conjunto de 35 campos deja dos neutrinos sin masa en W y prohíbe mezclar quarks a cualquier orden. El fallo de las fuerzas, de 3,1 a 3,5, era el de un punto y no el mínimo del conjunto (R10161).
+
 Tarea `m1-exact`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8170 a R8179. Sin PR.
 
 ## Resultado

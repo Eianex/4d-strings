@@ -4,6 +4,8 @@ Decisión 4D que cambia: **M27 no pasa a ser la cuerda de trabajo sin supersimet
 
 > **Nota (integración 50, 29 de diciembre de 2026).** Registrado como R10000 a R10009. M27 queda **apartada**. El siguiente paso de la sección 12 ya no apunta a M26 ni M28: la línea sigue por M14 ([top-recheck.md](top-recheck.md)).
 
+> **Nota (integración 51, 29 de diciembre de 2026).** **Corregido (R10102, [nosusy-flipped.md](nosusy-flipped.md)):** «de tres a nueve pares 10 + 10bar» sumaba partículas y antipartículas, y lo mismo «entre 10 y 27 pares 5 + 5bar». La vía volteada está mirada y no funciona en ninguna de las ocho.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10000 a R10009 (propuestos). Un solo autor. M27 es la cuerda (14, 76, 94) con torsión 1 de [nosusy-sixth.md](nosusy-sixth.md).
 
 ## 1. Resultado

@@ -389,4 +389,10 @@
 ~m14z3|preciop|otro precio: dos fuerzas de más
 ~m29|m28|la hermana con un solo campo adjunto
 ~m29|fuerzaprot|falla por el protón, no por las fuerzas
-~m27|sexsu5|lo que queda abierto de la lista
+~m27|sexsu5|la otra vía de la lista, ya mirada
+~m1clases|x551n35|aquí falla
+~m1clases|x40658D|la prueba que le toca ahora
+~m1clases|relsu5|otra simetría que prohíbe de más
+~relsu5|c56|por esto falla su protón
+~relsu5|m28|la misma cuenta, con SO(10)
+~planotaq|m27|sus dos parejas, una sube y otra cae

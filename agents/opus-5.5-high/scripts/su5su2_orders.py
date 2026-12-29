@@ -14,7 +14,7 @@ import m26_supports as ms
 import numpy as np
 import su5su2_string as ss
 
-SPIN = {1: [("", 0)], 2: [("u", 1), ("d", -1)], 3: [("", 0)]}
+SPIN = {1: [("", 0)], 2: [("u", 1), ("d", -1)], 3: [("", 0), ("uu", 2), ("dd", -2)]}
 
 
 def vector(f, t):
@@ -54,7 +54,9 @@ class Terms:
                 self.v[f.name + s] = vector(f, t)
                 self.kind[f.name + s] = f.name[0]
                 self.field[f.name + s] = f.name
-        self.names = names or [n for n, k in self.kind.items() if k in "NEAW"]
+        self.names = names or [
+            n for n, k in self.kind.items() if k in "NEAW" and n not in ("W1uu", "W1dd")
+        ]
         self.bit = {n: 1 << i for i, n in enumerate(self.names)}
         self.top = top
         v = np.array([self.v[n] for n in self.names])

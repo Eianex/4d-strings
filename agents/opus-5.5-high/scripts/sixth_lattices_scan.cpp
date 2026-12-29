@@ -2,7 +2,7 @@
 // Usage: scan TABLES < labels (one V per line) > out.   Output for each choice of colour and weak factor with |net Q| = 3:
 // at least one cubic term (3,2)(3b,1)(1,2), one line per isolated hypercharge with three net families, k_Y <= KMAX (second argument, default 11/3), an H_u and a cubic up mass.  Colour is always the factor at position 0 (the lists put it there):
 //   labels | colour comp, factor | weak comp, factor | Q  ~Q | k_Y, cut | mirror Q, extra u, d, e pairs, L, H_u, neutral | ranks (generic, one Higgs component) up, down, lepton | fractional states, those without hidden non-abelian charge | chirals, anomalous U(1) | Y on the simple roots
-// Optional third argument: cap of the hypercharge search (default 50000); fourth argument (free | no): free = print also solutions with free directions, at their shortest point; second number of the k_Y field = cut + 10 x free directions, and the directions themselves after Y; fifth argument: number of positions where colour may sit (default 1); sixth argument (anything): cubic up mass not asked.
+// Optional third argument: cap of the hypercharge search (default 50000); fourth argument (free | no): free = print also solutions with free directions, at their shortest point; second number of the k_Y field = cut + 10 x free directions, and the directions themselves after Y; fifth argument: number of positions where colour may sit (default 1); sixth argument (anything): cubic up mass not asked.  Environment MINQB: least number of mirror (3,2).
 // Build: g++ -O2 -o scan sixth_lattices_scan.cpp
 #include <array>
 #include <cmath>
@@ -114,6 +114,8 @@ int main(int argc, char** argv) {
           for (int k = 0; k < 3; k++) buf[N + 6 + k] = 6 - r.h[k] - s.h[k];
           auto g = H.find(key(buf, N + 9)); if (g != H.end()) for (int l : g->second) { t++; trip.push_back({x, y, l}); } }
         if (!t && !NOTOP) { c_notop++; continue; }
+        static const int MINQB = getenv("MINQB") ? atoi(getenv("MINQB")) : 0;    // environment: least number of mirror (3,2), before any hypercharge search
+        if (qb < MINQB) continue;
         // hypercharges: U(1) space = complement of all unbroken simple roots; vectors in the frame of the simple roots
         int D = N; vector<vector<double>> B;                               // orthonormal: roots first, then the rest
         auto add = [&](vector<double> v) { for (int z = 0; z < 2; z++) for (auto& e : B) { double s = 0; for (int k = 0; k < D; k++) s += e[k] * v[k]; for (int k = 0; k < D; k++) v[k] -= s * e[k]; } double s = 0; for (double y : v) s += y * y; if (s < 1e-9) return false; for (double& y : v) y /= sqrt(s); B.push_back(v); return true; };

@@ -13,7 +13,6 @@ from pathlib import Path
 import four_planes_cycle as cy
 import four_planes_cycle_scan as scan
 import four_planes_spectrum as sp
-import m26_labels as lab
 import m26_orders as mo
 import m26_supports as ms
 import m26_sweep as sw

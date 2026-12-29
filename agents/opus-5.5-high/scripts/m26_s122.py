@@ -118,7 +118,9 @@ class Theory:
                 self.add(c["d"], hsh, f"h{i}", "S1" + s, f"Hb{i}{s}")
                 self.add(c["i"], one[:, :, None], f"g{i}", "F8" + s, f"Nn{i}{s}")
                 self.add(c["n"], yuk, f"F{i}", "F8" + o, f"Hb{i}{s}")
-                self.add(d["a"], np.eye(45)[:, :, None, None], "S1" + o, "S2", f"Nn{i}{s}", f"Nv{i}")
+                self.add(
+                    d["a"], np.eye(45)[:, :, None, None], "S1" + o, "S2", f"Nn{i}{s}", f"Nv{i}"
+                )
                 self.add(d["b"], np.ones((1, 1, 1, 1)), "N4" + o, "N11", f"Nn{i}{s}", f"Nv{i}")
             self.add(c["g"], one[:, :, None], f"g{i}", f"f{i}", "N11")
             self.add(c["h"], gsf, f"g{i}", "S2", f"f{i}")
@@ -307,9 +309,35 @@ def main(seed=0):
         hit = [k for k in by if np.allclose(k[0], key[0], atol=2e-3) and k[1:] == key[1:]]
         n, z, e, s = by[hit[0]] if hit else (0, 0, 0, np.zeros(0))
         low = sorted(float(v) for v in s if v > 1e-10)[:3]
-        print(f"  {text:18s} fields {n:3d} massless {z - e:2d} eaten {e} lightest masses",
-              " ".join(f"{v:.1e}" for v in low))
+        print(
+            f"  {text:18s} fields {n:3d} massless {z - e:2d} eaten {e} lightest masses",
+            " ".join(f"{v:.1e}" for v in low),
+        )
     return th, phi, hb, basis, q
+
+
+def exact():
+    """The conditions F = 0 and D = 0 in closed form; all must simplify to zero."""
+    import sympy as sp
+
+    r, two = 8 ** sp.Rational(1, 4), sp.sqrt(2)
+    n, f, v = (1, -1, r), (1, 1, 0), (two, -two, -r)
+    y = {0: (-1, 0), 1: (0, -1), 2: (1, 1)}
+    out = [
+        sum(a * b for a, b in zip(n, v, strict=True)),
+        sum(a * b for a, b in zip(f, v, strict=True)),
+    ]
+    out.append(4 * sum(a**2 for a in v) - 4 * sum(a**2 for a in n) - sum(a**2 for a in f) - 3 * 2)
+    for k in (0, 1):
+        out.append(sum(y[i][k] * (n[i] ** 2 + f[i] ** 2 - v[i] ** 2) for i in range(3)))
+    out.append(sum(a**2 for a in f) - 2)
+    a, b, t1, t2, b2, n4, n11 = sp.symbols("a b t1 t2 b2 n4 n11", nonzero=True)
+    b1 = -(b / a * n4 * n11 + t1 * t2 / 2) * sp.Rational(3, 4) / b2
+    out.append(a * (t1 * t2 / 2 + sp.Rational(4, 3) * b1 * b2) + b * n4 * n11)
+    out = [sp.simplify(x) for x in out]
+    if any(x != 0 for x in out):
+        raise ValueError(out)
+    return "F and D vanish in closed form"
 
 
 def rank(m, tol=1e-9):
@@ -317,4 +345,5 @@ def rank(m, tol=1e-9):
 
 
 if __name__ == "__main__":
+    print(exact())
     main(int(sys.argv[1]) if len(sys.argv) > 1 else 0)

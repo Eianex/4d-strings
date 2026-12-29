@@ -35,7 +35,7 @@ def by_class(g, model, alg, total):
     for labels, dims, free, n in total:
         rest[labels, dims, free] += n
     for c in (1, 2):
-        for labels, dims, free, n in out[c]:
+        for labels, _, free, n in out[c]:
             key = next(
                 k for k in rest if k[0] == labels and np.abs(np.subtract(k[2], free)).max() < 2e-3
             )
@@ -53,7 +53,9 @@ def resolve(model, alg, fs):
     for g, some in sectors.items():
         if g != (0, 0) and not g[0]:
             split = by_class(g, model, alg, [f[2:] for f in some])
-            some = [(g, some[0][1], *m[:3], 1, c) for c in split for m in split[c] for _ in range(m[3])]
+            some = [
+                (g, some[0][1], *m[:3], 1, c) for c in split for m in split[c] for _ in range(m[3])
+            ]
         else:
             new = []
             for f in some:
@@ -99,10 +101,13 @@ def pattern(fields, t):
 
 
 def main(path):
-    first = (np.array([1, 0, 0, 0, 0, 0]) / 3, scan.ZERO2, scan.ZERO2), (
-        np.zeros(6),
-        scan.ZERO2,
-        scan.ZERO2,
+    first = (
+        (np.array([1, 0, 0, 0, 0, 0]) / 3, scan.ZERO2, scan.ZERO2),
+        (
+            np.zeros(6),
+            scan.ZERO2,
+            scan.ZERO2,
+        ),
     )
     tab = cy.table(first)
     models = scan.shifts()

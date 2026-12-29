@@ -10,7 +10,6 @@ SO(10) invariant (one per way to split the S between the chain and the traces): 
 import itertools
 import pickle
 import sys
-from collections import defaultdict
 
 import four_planes_best as best
 import m26_labels as lab
@@ -85,13 +84,18 @@ class Model:
         cache = self.__dict__.setdefault("_tab", {})
         if key not in cache:
             cache[key] = {
-                m: sum(self.v[x] for x in m) for m in itertools.combinations_with_replacement(vevs, n)
+                m: sum(self.v[x] for x in m)
+                for m in itertools.combinations_with_replacement(vevs, n)
             }
         return cache[key]
 
 
 def adjoints(m):
     return sum(x == "S1" for x in m), sum(x[:2] == "S2" for x in m)
+
+
+def show(z):
+    return f"{len(z[0])}: " + " ".join("*".join(m) for m in z if len(m) == len(z[0])) if z else "-"
 
 
 def main():
@@ -102,8 +106,12 @@ def main():
     print("W of the vevs alone and with one more singlet:")
     for x in [None] + [n for n in model.v if n[0] in "NS"]:
         t = model.terms([x] if x else [], vevs, top + 1)
-        t = [m for m in t if adjoints(m + ((x,) if x else ()))[0] % 2 == 0
-             and adjoints(m + ((x,) if x else ()))[1] % 2 == 0]
+        t = [
+            m
+            for m in t
+            if adjoints(m + ((x,) if x else ()))[0] % 2 == 0
+            and adjoints(m + ((x,) if x else ()))[1] % 2 == 0
+        ]
         if t:
             print("  ", x, *["*".join(m) for m in t[:8]], len(t))
     for a, b in itertools.combinations_with_replacement(tens, 2):
@@ -111,13 +119,22 @@ def main():
         if t:
             d = [m for m in t if adjoints(m)[1] % 2 == 0]
             c = [m for m in t if adjoints(m)[0] % 2 == 0]
-            show = lambda z: f"{len(z[0])}: " + " ".join("*".join(m) for m in z if len(m) == len(z[0])) if z else "-"
             print(a, b, "| D", show(d), "| T", show(c))
-    for a, b in itertools.product([n for n in model.v if n[0] == "G"], [n for n in model.v if n[0] == "F"]):
+    for a, b in itertools.product(
+        [n for n in model.v if n[0] == "G"], [n for n in model.v if n[0] == "F"]
+    ):
         t = model.terms([a, b], vevs, top)
         if t:
             q = [m for m in t if adjoints(m)[0] % 2 == 0]
-            print(a, b, "| u", len(t[0]), "*".join(t[0]), "| Q", (len(q[0]), "*".join(q[0])) if q else "-")
+            print(
+                a,
+                b,
+                "| u",
+                len(t[0]),
+                "*".join(t[0]),
+                "| Q",
+                (len(q[0]), "*".join(q[0])) if q else "-",
+            )
 
 
 if __name__ == "__main__":

@@ -1,4 +1,4 @@
-"""Search of supports of M26: which singlets on, with D = 0 and F = 0 possible, and what stays light.
+"""Search of supports of M26: which singlets on, with D = 0 and F = 0 possible, what stays light.
 
 S1 along T3R, S2+ and/or S2- along B-L.  Terms with up to TOP vevs.  D = 0: a positive combination
 of the U(1) charges is zero.  F = 0: every derivative of W is either empty or has two monomials or
@@ -50,8 +50,7 @@ class Terms:
         v = np.array([model.v[n] for n in self.names])
         w, mask, odd1, odd2, order, count = [], [], [], [], [], []
         for n in range(top + 1):
-            c = np.array(
-                list(itertools.combinations_with_replacement(range(len(v)), n)), int)
+            c = np.array(list(itertools.combinations_with_replacement(range(len(v)), n)), int)
             c = c.reshape(len(c) if n else 1, n)
             w.append(v[c].sum(1) if n else np.zeros((1, v.shape[1]), int))
             mask.append(np.bitwise_or.reduce(1 << c, axis=1) if n else np.zeros(1, int))
@@ -93,7 +92,9 @@ class Matrices:
         self.hh = {}
         for a, b in itertools.combinations_with_replacement(range(len(self.h)), 2):
             self.hh[a, b] = terms.of(self.h[a], self.h[b])
-        self.gf = {(a, b): terms.of(x, y) for a, x in enumerate(self.g) for b, y in enumerate(self.f)}
+        self.gf = {
+            (a, b): terms.of(x, y) for a, x in enumerate(self.g) for b, y in enumerate(self.f)
+        }
         self.ff = {x: terms.of(x) for x in terms.names}
 
     def on(self, idx, support):
@@ -182,7 +183,9 @@ def main(top, size, path):
                     stat["fflat"] += 1
                     d = [11 - rank(mats.tens(sup, p, rng)) for p in "DT"]
                     f = [7 - rank(mats.families(sup, o, rng)) for o in (False, True)]
-                    rows.append({"on": names, "cancel": need, "D": d[0], "T": d[1], "Q": f[0], "u": f[1]})
+                    rows.append(
+                        {"on": names, "cancel": need, "D": d[0], "T": d[1], "Q": f[0], "u": f[1]}
+                    )
     rows.sort(key=lambda x: (x["T"], x["Q"] + x["u"], x["D"], len(x["on"])))
     print(stat)
     for r in rows[:40]:

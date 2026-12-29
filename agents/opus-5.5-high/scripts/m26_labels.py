@@ -1,4 +1,4 @@
-"""Right-moving momentum of every massless field of the Z3 x Z3 cycle strings, and exact selection rules.
+"""Right-moving momentum of every massless field of the Z3 x Z3 cycle strings, and exact rules.
 
 Each right plane is the lattice A2 turned by a third.  That turn is an inner element of SU(3), so it
 is conjugate to a shift by a_0 = (highest root)/3 and every right-moving operator is an exponential.

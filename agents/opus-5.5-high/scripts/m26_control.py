@@ -1,10 +1,11 @@
-"""Positive control of the right-moving rule of m26_labels.py, with the sums over world-sheet instantons.
+"""Positive control of the right-moving rule of m26_labels.py: instanton sums.
 
 A plane A2|A2 with both sides turned (the symmetric Z3 orbifold at the radius of SU(3)): three twist
 fields s_f at the fixed points f.  Known couplings: a = Y(f,f,f) = sum over A2 of q^(x^2/2),
 b = Y(three different points) = the same sum over a shifted lattice, q = exp(2 pi i T).
 Fields of definite class c are the Fourier transforms, so (0,0,0) = 3 (a + 2b), (0,1,2) = 3 (a - b).
-The rule says: at the radius of SU(3), T = 3/2 + i sqrt(3)/2, the first is zero and the second is not.
+The rule says: at the radius of SU(3),
+T = 3/2 + i sqrt(3)/2, the first is zero and the second is not.
 Second control: turn (1,1,1)/3 of the lattice E6: three ground states in the trivial class; the rule
 must give the known W proportional to epsilon_ijk (one state of each kind, never two equal).
 """

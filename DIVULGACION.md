@@ -1,6 +1,99 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, sexta entrada): cómo una fuerza que no vemos puede decidir cuánto pesan las partículas
+## Lo último (29 de diciembre, séptima entrada): por qué el top no puede pesar lo que quiera, y una cuerda nueva que pasa dos exámenes a la vez
+
+**En una frase.** En la cuerda M30, el contacto que da masa al top vale como mucho lo mismo que la fuerza con la que un quark emite un gluon, y eso pone un tope a su masa; y una cuerda nueva, M33, es la primera de su clase en la que las tres fuerzas pueden juntarse y no sobra un segundo fotón.
+
+### 1. Una masa es un contacto
+
+El campo de Higgs llena el espacio vacío y vale 174 GeV. Una partícula pesa según cuánto lo nota:
+
+masa = y × 174 GeV,
+
+donde y es la fuerza de su contacto con el Higgs. Para el top, y = 173 / 174, casi 1. Para el bottom, y = 0,02. El Modelo Estándar no dice de dónde salen esos números: los medimos y los copiamos.
+
+Las fuerzas también tienen su número. La probabilidad de que un quark emita un gluon la fija α, y la intensidad del contacto es g, con
+
+α = g² / (4 × 3,14), o sea g = √(12,57 × α).
+
+En el Modelo Estándar, y y g no tienen nada que ver. ¿Y en una cuerda?
+
+### 2. En una cuerda los dos contactos son el mismo dibujo
+
+Un quark que emite un gluon es **una cuerda que se parte en dos**. Un quark que toca al Higgs y cambia es también una cuerda que se parte en dos. La forma es la misma: tres tubos que se juntan. Solo cambia qué vibración viaja por cada tubo.
+
+En M30 esas vibraciones resultan ser ondas puras, las más sencillas que hay. Al juntar tres ondas puras solo caben dos resultados: o el contacto está prohibido, o vale un número común a todos. Ese número es g. Así que **cada contacto directo de M30 vale g o cero**, salvo el signo. *Lo hemos deducido con un argumento general y hemos comprobado los signos por código, en los 640 contactos directos.*
+
+### 3. El tope, con números
+
+Falta un paso: el Higgs que vemos. En M30 hay ocho piezas distintas que podrían formar parte de él, y el Higgs ligero es una mezcla. Es como una flecha de longitud 1: si tiene una parte a a lo largo de una pieza y una parte b a lo largo de otra, a² + b² + … = 1. Ninguna parte puede pasar de 1. Por eso
+
+y_top = g × (la parte del Higgs que toca al top) ≤ g.
+
+Hagamos la cuenta a la energía de la cuerda, unos 3 × 10¹⁷ GeV. Con supercompañeras de 3000 GeV y ninguna pareja de más, la fuerza de color ha bajado allí hasta α = 1 / 27,75 = 0,036. Entonces
+
+g = √(12,57 × 0,036) = √0,453 = **0,67**.
+
+El top medido, llevado a esa misma energía, pide y = **0,61**. Y 0,61 / 0,67 = 0,90. **Cabe, usando el 90 % del máximo.** Con otras suposiciones sobre las supercompañeras pide entre el 52 % y el 90 %.
+
+El bottom y el tau reciben su masa de otro Higgs, y en M30 tocan dos piezas distintas de él. Entonces comparten la misma flecha:
+
+y_bottom² + y_tau² ≤ g².
+
+Un ejemplo de una de nuestras direcciones: la parte del bottom es 0,81 y la del tau, 0,58. Los cuadrados: 0,66 + 0,34 = 1. Si uno sube, el otro baja.
+
+### 4. Lo que este tope no dice
+
+- **No es una predicción.** Dice que el top no puede pasar de ahí, no que tenga que valer 0,61. La parte de la flecha depende de los campos encendidos, y no la hemos calculado con un equilibrio resuelto.
+- **Vale a la energía de la cuerda.** Al bajar hasta nosotros, la fuerza de color hace crecer el contacto del top. Por eso allí es 0,61 y aquí casi 1. No se puede poner 0,67 × 174 y llamarlo masa máxima.
+- **Explica una partícula de cada tipo.** Las familias ligeras necesitan ayudantes, campos encendidos que se cuelan en el contacto, y para ellas esta cuenta no sirve.
+- **Bottom y tau no salen.** En el ejemplo, 0,81 / 0,58 = 1,4. Lo medido, a esa energía, es de 0,64 a 0,77.
+
+También hay que corregir algo que dijimos: que la familia pesada sale apunte a donde apunte el Higgs. **No es así.** Si la flecha no tiene parte a lo largo de la pieza del bottom, el bottom se queda sin masa directa. Pasaba en las tres direcciones que teníamos guardadas. Hemos encontrado otras donde la flecha toca las tres piezas, pero ninguna es todavía un equilibrio.
+
+### 5. Una hija más limpia: M32
+
+M30 arrastra una fuerza oculta enorme, E₆, que estropea la masa de las supercompañeras. Añadiendo un desplazamiento más, de un tercio, esa fuerza se rompe. La mejor hija es **M32**: casi no le sobra materia y tiene dos fuerzas ocultas pequeñas y distintas, justo lo que pedíamos. Parecía la candidata. Dos cuentas de segundos dicen que no.
+
+**Primera cuenta: las tres fuerzas.** Queremos que las tres valgan lo mismo a la energía de la cuerda. Las partículas de más con color ayudan, porque frenan la caída de la fuerza de color. Si las supercompañeras son muy pesadas, todo ocurre en menos recorrido y hacen falta más. Cada pareja de tipo d cuenta 1; cada pareja de tipo Q cuenta 2, porque lleva dos quarks. En M32:
+
+2 × 1 + 1 × 4 = **6**.
+
+Con supercompañeras de 10¹¹ GeV, lo que pide el protón según nuestra estimación, harían falta al menos **7,4**. No llega. Con la cuenta completa, M32 solo admite supercompañeras de hasta 8 × 10⁶ GeV: más de diez mil veces menos. *Calculado sin las correcciones finas de la cuerda.* Es curioso: **M32 falla por tener poca materia de más.**
+
+**Segunda cuenta: un segundo fotón.** Demos a cada quark 1/3 y a cada leptón −1. Es el número «bariones menos leptones», B − L. En un protón, tres quarks: 1/3 + 1/3 + 1/3 = 1. En M32, B − L no es solo una cuenta: hay una fuerza que lo nota. Para que esa fuerza no se vea, algún campo encendido debe llevar B − L y frenarla, como el Higgs frena a la fuerza débil. Pero los 70 campos que se pueden encender tienen B − L = 0. La fuerza se queda libre, como un segundo fotón que nadie ha visto.
+
+Y hay más. La forma habitual de explicar que los neutrinos pesen tan poco cambia B − L en 2. Con B − L intacto, está prohibida. Los neutrinos de M32 pesarían alrededor de 1 GeV, y pesan menos de una milmillonésima parte de eso.
+
+Hemos mirado las 888 versiones de esa simetría en la lista de M32. **Todas las que dejan pesar al top dejan también una fuerza de más.**
+
+M32 pasa a la reserva.
+
+### 6. M33: la primera que pasa los dos exámenes
+
+Las dos cuentas tardan segundos, y buscar un equilibrio, días. Así que las hemos puesto delante y las hemos pasado a 621 cuerdas del mismo giro, hechas sobre otras redes. Veinte pasan la primera, 59 la segunda (hecha en unas 300), y **solo dos pasan las dos: M33 y M34**.
+
+Veamos la primera cuenta en M33. Le sobran 3 parejas de tipo d y otras 2 con color y carga rara:
+
+3 × 1 + 2 × 1 = **5**.
+
+El mínimo depende también de cómo reparte la cuerda la carga eléctrica. En M33 el reparto es el de la unificación clásica, el más favorable, y con supercompañeras de 10⁹ GeV basta con **2,6**. Le sobra margen. Las tres fuerzas pueden valer lo mismo, con 1/α entre 20 y 26. A 91 GeV el inverso de la fuerza de color es 8,5, y sube con la energía. Son fuerzas suaves, y eso es bueno: nuestras cuentas solo son fiables si las fuerzas son débiles.
+
+La segunda: en M33 sí hay campos que frenan a todas las fuerzas de más. No queda un segundo fotón, y los neutrinos pueden tener su masa pequeña.
+
+**¿Es nuestro universo? No lo sabemos.** Le falta casi todo lo difícil:
+
+- no hay ningún equilibrio resuelto, solo la lista de lo que está permitido;
+- pesa de entrada un solo quark, el top; el bottom y el tau necesitan un ayudante cada uno;
+- nada prohíbe todavía que el Higgs reciba una masa enorme;
+- una de las vías que rompen el protón sigue abierta;
+- las dos fuerzas ocultas distintas que pedíamos en la entrada anterior no están. Aquel requisito es una estimación, así que la cuerda no se descarta por eso.
+
+### 7. El orden, desde hoy
+
+M33 va primera y M34, segunda. M30 sigue en la lista: su protón se rompería demasiado deprisa y su E₆ sigue entera. Lo siguiente es una pregunta corta sobre M33: ¿se puede cerrar la vía del protón sin que ninguna partícula de más se quede sin peso? Está en marcha y todavía no contamos nada.
+
+## 29 de diciembre (sexta entrada): cómo una fuerza que no vemos puede decidir cuánto pesan las partículas
 
 **En una frase.** Ya sabemos qué tres cosas pedirle a la próxima cuerda, y una de ellas es que tenga dos fuerzas ocultas pequeñas y distintas, porque una fuerza que se hace intensa puede fijar una masa sin que la elijamos nosotros.
 
@@ -137,7 +230,7 @@ Además hay cuerdas que solo se cierran después de girar. Se clasifican por cu�
 
 En M30, los tres quarks dobles (las piezas que contienen un up y un down) llevan los números **0, 0 y 2**. Los dos ceros viven en los planos iguales, así que no les sirve el tercer caso, y en esta cuerda tampoco encuentran las compañeras que pide el último. El que lleva un 2 sí encuentra pareja: con otro 2 y un Higgs de tipo 2 pesa el quark up; con un 3 y un 1 pesa el down.
 
-Resultado: **un solo up pesado, un solo down pesado y un solo leptón pesado.** No depende de hacia dónde apunte el Higgs. *Calculado con todas las reglas y con los signos exactos.* Para que salga así hemos elegido una simetría, la paridad de materia, entre 34 posibles.
+Resultado: **un solo up pesado, un solo down pesado y un solo leptón pesado.** Vale para casi cualquier dirección del Higgs, no para todas (corregido en la séptima entrada). *Calculado con todas las reglas y con los signos exactos.* Para que salga así hemos elegido una simetría, la paridad de materia, entre 34 posibles.
 
 ### 4. Las familias ligeras
 

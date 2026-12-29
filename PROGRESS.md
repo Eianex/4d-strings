@@ -4,6 +4,88 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (séptima entrada) · Frente B: dos cuerdas nuevas, M33 y M34, pasan a la vez la cuenta de las fuerzas y la del «segundo fotón»; M33 va ahora primera, sin equilibrio todavía
+
+**La idea.** Hoy la lista cambia de cabeza. Empezamos mirando M30 por dentro: cuánto valen los contactos que dan masa a su familia pesada. Luego le añadimos un desplazamiento y salió una hija más limpia, M32, que cae en dos cuentas de segundos. Pasamos esas dos cuentas a otras tres redes, y ahí hay dos cuerdas que las superan juntas. La mejor, **M33**, tiene además la hipercarga de siempre, la de la unificación clásica. **No hay ningún equilibrio resuelto, ni en ella ni en ninguna:** M33 es una candidata que ha pasado las pruebas baratas.
+
+Un autor por informe, sin revisión externa. «Orden n» quiere decir que un término necesita n campos encendidos. g es la intensidad de las fuerzas a la energía de la cuerda.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| el tope de masas de M30 | la cuerda, su hipercarga y una paridad de materia | top, bottom y tau se acoplan con g o menos | un contacto directo que no valga g: 640 mirados, ninguno |
+| un solo Higgs en M30 | tres campos encendidos que enlazan bottom y tau | caben top, bottom y tau, con el Higgs ligero sin ajustar nada | los términos de siete campos, sin resolver |
+| M33 y M34 | la red, el desplazamiento, la hipercarga y la paridad, elegidos de listas | las fuerzas pueden juntarse con supercompañeras de 10⁹ GeV y no sobra ninguna fuerza sin masa | que al buscar el equilibrio haya que apagar justo los campos que hacen falta |
+| M32 | un desplazamiento más, de orden 3 | sus fuerzas y su paridad fallan antes de buscar equilibrio | correcciones de la cuerda de varias unidades, o una paridad fuera de la lista |
+
+**1. En M30, los contactos directos valen g (R10320 a R10324).**
+
+- **Comprobado con otro programa.** Los 448 campos y los 640 contactos de tres campos de M30 salen iguales. *Calculado con dos programas.*
+- **Todos valen lo mismo:** g, salvo el signo. *Deducido; los signos, comprobados por código.* De ahí sale un tope sin ajustes: ni el top, ni el bottom ni el tau pueden acoplarse con más de g, y los cuadrados de bottom y tau suman como mucho g².
+- **La medida cabe.** Llevado a esa energía, el top medido pide entre 0,52 y 0,90 veces la intensidad del color. **Es un tope, no una predicción:** cuánto vale cada uno depende de qué parte del Higgs le toca.
+- **Una corrección nuestra.** Dijimos que la familia pesada sale «apunte a donde apunte el Higgs». No: sale para una dirección **genérica**. El bottom y el tau usan piezas distintas del Higgs, y en las tres direcciones guardadas el bottom se quedaba sin masa hasta términos de cuatro campos.
+
+**2. Hay direcciones de M30 donde un solo Higgs lleva a los tres (R10340 a R10343).**
+
+- **Lo bueno.** Existen conjuntos de campos sin fuerzas de más, con las condiciones de equilibrio cumplidas hasta términos de seis campos, y con top, bottom y tau en el mismo Higgs ligero. En 34 de 100 conjuntos probados el Higgs queda ligero sin cancelaciones; en los dos mejores, su masa no aparece hasta orden 10 y 13. *Calculado, sobre una muestra.*
+- **No es un equilibrio.** Con siete y ocho campos aparecen términos que no hemos resuelto.
+- **Lo que frena a M30.** Dos quarks up, un down y un electrón pueden tocarse y romper el protón: a orden 5 en el mejor conjunto y a orden 1 en el otro. En el primero, además, el quark up y una pareja de quarks de más no reciben masa hasta donde hemos mirado. Y su fuerza oculta E₆ sigue entera.
+
+**3. Una hija sin E₆, M32, y por qué no sirve de base (R10200 a R10210, R10344 a R10346, R10360 a R10369).**
+
+- **La búsqueda.** Un desplazamiento más, de orden 2 o 3, sobre M30 y M31 deja 1779 casos con tres familias, algunos repetidos. La E₆ se puede romper sin perderlas. Ninguna reúne protón protegido, dos neutrinos con masa pequeña y todas las parejas de más pesadas. *Calculado, en listas recortadas: que no aparezca no quiere decir que no exista.*
+- **Una buena noticia de la clase.** El choque que apartó a M14, entre las masas y el Higgs, no aparece con el giro de un sexto: en M30 y M31 las cargas permiten todas las masas a la vez. Queda un solo neutrino con masa pequeña por esta vía. *Calculado por cargas.*
+- **M32 era la más limpia.** Sobra muy poca materia, no tiene E₆ y conserva dos fuerzas ocultas distintas, la condición que pedíamos en la entrada anterior. También pone top, bottom y tau en un mismo Higgs.
+- **Primer fallo, las fuerzas.** Solo se juntan si las supercompañeras pesan **8·10⁶ GeV o menos**, sea cual sea la masa de las parejas de más. *Calculado, sin las correcciones de la cuerda.* Su fuerza oculta pide de 10⁹ a 5·10¹¹ GeV y el protón, unos 10¹¹. *Estos dos son estimaciones.*
+- **Segundo fallo, una fuerza de más.** Ninguno de los campos que se pueden encender lleva «bariones menos leptones». Queda un segundo «fotón», y los neutrinos no pueden tener la masa pequeña que medimos. De las 888 paridades de su lista, todas las que conservan el top directo dejan una fuerza así. *Calculado, exacto por cargas.*
+- **Y un tercero:** bottom/tau sale de 2,4 a 6; lo medido, llevado a esa energía, ronda 0,7.
+
+M32 queda **en reserva**.
+
+**La lección.** Las dos cuentas que apartan a M32 no necesitan ningún equilibrio. Desde ahora van delante. Y una sorpresa: menos materia de más no es siempre mejor. Para que las fuerzas se junten con supercompañeras muy pesadas hace falta un mínimo de parejas con color (R10368); M32 cuenta 6 y necesitaría más de 7.
+
+**4. Otras redes: M33 y M34 pasan las dos cuentas (R10280 a R10292).** Mismo giro que M30, con otra red en el lado izquierdo. *Calculado con listas de desplazamientos completas en dos redes y parciales en la tercera; de 621 cuerdas probadas, 20 pasan las fuerzas; la otra cuenta la pasan 59 de las 306 en que se hizo; las dos, solo 2.*
+
+| | M33 | M34 |
+|---|---|---|
+| nivel de hipercarga | 5/3, el de la unificación clásica | 31/15 |
+| supercompañeras, como mucho | 10¹¹ GeV | 7·10¹⁰ GeV |
+| intensidad 1/α donde se juntan (a 10⁹ GeV) | de 20 a 26 | de 10 a 18,5 |
+| masas directas | un quark up | un quark up y un down |
+| fuerza sin masa de más | ninguna | ninguna |
+| neutrinos con masa pequeña permitida | sí | sí |
+| vía directa u u d e del protón | no aparece hasta 14 campos (45 de 54 casos mirados) | con un solo campo |
+| fuerzas ocultas que quedan enteras | cuatro de 2 colores | una de 5 colores y dos de 2 |
+
+El límite de las fuerzas lo hemos repetido con un segundo programa y coincide. El 10¹¹ de M33 es el borde, no un valor cómodo.
+
+**Lo que les falta, y no es poco.**
+
+- **Ningún equilibrio.** Solo se han mirado las cargas y una parte de las condiciones (D = 0). F = 0 no se ha tocado.
+- **La intensidad de las fuerzas sigue sin explicación.** Pedíamos dos fuerzas ocultas distintas, y las dos cuerdas fallan ahí. *Es una condición estimada, no una prueba.* En M33 solo quedan fuerzas de dos colores, demasiado débiles para fijar nada.
+- **La masa del Higgs no está prohibida:** aparece con uno o dos campos.
+- **El protón.** En M33 queda abierta la vía que pasa por las parejas de quarks de más. En M34, además, la directa.
+- **Traen partículas de carga fraccionaria,** que tienen que pesar o quedar encerradas por una fuerza oculta. Dos parejas de ellas llevan color y cuentan en las fuerzas.
+
+Una tercera, **M35**, sí conserva las dos fuerzas ocultas que pedíamos, de 3 y 5 colores, pero sus fuerzas visibles fallan: queda en reserva. Y dos cuerdas tienen por fin exacto el cuarto de vuelta que buscábamos; ninguna sirve, porque les sobra una fuerza o no tienen equilibrio posible.
+
+**El orden de trabajo.** M33 primera, M34 segunda. M30 y M2 siguen de candidatas, detrás.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| una familia pesada en M30, apunte a donde apunte el Higgs (R10021) | para una dirección genérica |
+| M30 no tiene una simetría de orden 3 que ayude al protón (R10024) | no la hay entre las fuerzas; hay otra, del giro, que tampoco basta (R10203) |
+| M32 permite neutrinos ligeros y junta las fuerzas (informe `sixth-shifts`) | no a lo primero; lo segundo, solo con supercompañeras de hasta 8·10⁶ GeV |
+| el giro de un sexto da siempre una sola familia pesada (se entendía de la quinta entrada) | lo que da el giro es el reparto «dos iguales y una distinta»; que pese una sola depende de cada cuerda (R10283) |
+| ninguna cuerda de este giro tiene el cuarto de vuelta exacto (R10189) | eso vale para la red de M30; en otra hay dos, y no sirven |
+| la lista de hipercargas de `sixth-susy` solo se cortaba por tamaño | además pierde soluciones: 2 de 25 cuerdas comparadas tenían más (R10291) |
+| en M30 hay que apagar nueve campos para salvar el bottom (informe `m30-couplings`) | basta con no encender juntas ocho parejas |
+
+**Cómo se sigue.** En M33, dos preguntas cortas antes de resolver nada: si se puede cerrar la vía del protón sin dejar sin masa a las parejas de más, y si puede conservar entera su fuerza oculta de 4 colores. Si las dos fallan, M34. Ese estudio, `m33-base`, y otros dos, `forces-filter` y `z4r-build`, están en marcha; de ellos no contamos conclusiones.
+
+*Registro: 46 resultados nuevos (R10200 a R10210, R10280 a R10292, R10320 a R10324, R10340 a R10346, R10360 a R10369) y notas en otros once. Detalle técnico: secciones 386 a 390 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (sexta entrada) · Frente B: ya sabemos qué pedirle a la próxima cuerda; ninguna de las guardadas que hemos leído lo cumple, y M30 sigue primera con una condición más
 
 **La idea.** Hoy no hay un modelo nuevo. Hay algo que hacía falta antes de construir otro: la lista de lo que tiene que traer. Sale de tres preguntas. ¿Por qué las cuerdas del giro de un tercio no consiguen a la vez un Higgs ligero y todo lo demás? ¿Puede la propia cuerda fijar cuánto pesan las supercompañeras, en vez de elegirlo nosotros? ¿Y qué hace falta para que fije también la intensidad de las fuerzas? **Sigue sin haber ningún equilibrio que sea nuestro universo.**
@@ -66,14 +148,14 @@ Un autor por informe, sin revisión externa. «Vev» es un campo encendido; W, l
 
 | | impuesto | deducido | contraejemplo que lo tumbaría |
 |---|---|---|---|
-| M30 | supersimetría, el giro (1/6, 1/6, 1/3), una paridad de materia elegida entre 34 | un solo up, un down y un leptón con masa directa, apunte a donde apunte el Higgs | otra paridad: con una de ellas salen uno, dos y uno |
+| M30 | supersimetría, el giro (1/6, 1/6, 1/3), una paridad de materia elegida entre 34 | un solo up, un down y un leptón con masa directa, para una dirección genérica del Higgs (corregido el mismo día) | otra paridad: con una de ellas salen uno, dos y uno |
 | M14 | la cuerda y una simetría de orden 3 que protege al protón | si pesan todas las parejas de más, dos leptones se quedan sin masa | una simetría que lo evite: 489 miradas en siete cuerdas, ninguna |
 | masas y protón | supersimetría rota a una sola escala | en M14 las dos cosas llegan con la misma potencia | otra cuerda: hay una, 16379E, sin equilibrio conocido |
 | la simetría buscada | tres familias, un par de Higgs, las demás parejas pesadas | un cuarto de vuelta para la materia, en siete niveles de hipercarga | que un giro con parte de orden 2 bastara para tenerla: no basta |
 
 **1. M30: una familia pesada, y tres cosas que fallan (R10020 a R10024).** Es la cuerda (0, 23, 37, 3, 15); en su informe se llama S1.
 
-- **De dónde sale.** De 2592 desplazamientos con tres familias completas, cuatro cuerdas dan masa directa a un solo quark up. M30 es la única que completa la familia, con un down y un leptón. No depende de la dirección del Higgs. *Calculado con la regla completa y los signos exactos; repetido al integrar.*
+- **De dónde sale.** De 2592 desplazamientos con tres familias completas, cuatro cuerdas dan masa directa a un solo quark up. M30 es la única que completa la familia, con un down y un leptón. *Corregido en la séptima entrada:* vale para una dirección genérica del Higgs, no para cualquiera. *Calculado con la regla completa y los signos exactos; repetido al integrar.*
 - **Las otras dos familias** pesan solo con ayuda de otros campos: de 4 a 8 en los dos casos medidos. Que salgan ligeras depende además de que el Higgs no se mezcle con otros dobletes, y eso hay que pedírselo al equilibrio.
 - **Las fuerzas no se juntan.** Con todas las masas atadas al mismo punto, el mejor ajuste falla entre 2 y 3 unidades en cada fuerza; se toleran 0,3. *Es un indicio serio, no una prueba: los números de los términos largos están supuestos.*
 - **El protón no está a salvo.** Una de sus vías, la que junta dos quarks up, un down y un electrón, está abierta sin encender nada. No hay una simetría de orden 3 de las fuerzas que la cierre junto con la otra vía lenta.

@@ -18,6 +18,20 @@ question and move on. Do not spend resources on excluding other universes, on ot
 its results are kept) or on a rigorous refutation of every hypothesis. What is claimed keeps its status label, and errors
 are corrected.
 
+## Prioridad central del propietario · 29 de diciembre de 2026 · todas las ramas
+
+Leer [CONSTRUCCION.md](CONSTRUCCION.md) antes de elegir trabajo en cada sesión, relevo o reanudación. Esta prioridad sustituye las colas científicas anteriores. El objetivo es deducir la ley 26 → 10 → 4 de los primos 2 y 3, con el coste de la primera excitación y la energía de vacío por vibración calculados juntos.
+
+- Paso 1. D = 2 + 24 ÷ 1 = 26
+- Paso 2. D = 2 + 24 ÷ (1 + 2) = 10
+- Paso 3. D = 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4 (hipótesis)
+
+Antes de calcular, indicar qué eslabón se va a construir y comprobar en #857 y #130 quién lo cubre. Conservar los resultados parciales. Redirigir el trabajo activo al origen del 24, los modos de 1/3 y 1/6, las dos traslaciones, gravedad, cargas y materia en la misma construcción. Aplicar también a los encargos ya abiertos. El reparto por línea está en el plan.
+
+Cada entrega explicará qué se impone, qué se deduce, qué estado físico sobrevive y qué decisión permite tomar. Separar frecuencia, energía del vacío, nivel físico y espín. Contar ciclos fijos, combinaciones invariantes y momentos continuos por separado. Marcar expresamente si se eligieron de antemano cuatro dimensiones o seis coordenadas compactas.
+
+Los divisores, Gauss y la cristalografía quedan como herramientas auxiliares. Aparcar los censos, ajustes de masas y refutaciones extensas que no decidan un paso de la construcción. Mantener el rigor de lo afirmado y usar controles dirigidos.
+
 ## How to read previous work
 
 Treat research plans in journals as proposals from their date. Check what

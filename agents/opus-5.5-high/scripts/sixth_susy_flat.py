@@ -56,8 +56,8 @@ def pairs_of(M, odd, I, J, N):
     return out
 
 
-def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, force=(), off=(), least=1e-3, cuts=(), terms=(), deep=False):
-    """Best clean vacuum.  cuts: sets of fields that must not all be on (terms of higher order found before);  terms: allowed products of neutral fields (sixth_susy_orders.terms);  deep: masses with two neutral values count too;  want: {(name, 6Y): required number of massive pairs}; spare: Higgs pairs left out of the count.  Returns dict or None."""
+def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, force=(), off=(), least=1e-3, cuts=(), terms=(), deep=False, zero=()):
+    """Best clean vacuum.  cuts: sets of fields that must not all be on (terms of higher order found before);  terms: allowed products of neutral fields (sixth_susy_orders.terms);  deep: masses with two neutral values count too;  zero: charged fields that must keep no mass term at all at these orders;  want: {(name, 6Y): required number of massive pairs}; spare: Higgs pairs left out of the count.  Returns dict or None."""
     N = neutral(M, odd, confined)
     n = len(N)
     pos = {int(f): i for i, f in enumerate(N)}
@@ -83,7 +83,13 @@ def problem(M, odd, confined=(), want=None, spare=1, time=60., weight=None, forc
             for a, b in t:
                 aux.setdefault((min(a, b), max(a, b)), len(aux))
                 T.setdefault((x, z), []).append((min(a, b), max(a, b)))
-        m += [(q, x, z, ls) for (x, z), ls in T.items()]
+        for (x, z), ls in T.items():
+            if x in zero or z in zero:
+                for l in ls:
+                    t = set(l) if isinstance(l, tuple) else {l}
+                    add({i: 1 for i in t}, 0, len(t) - 1)
+            else:
+                m.append((q, x, z, ls))
     na = 2 * n + len(m)
     nv = na + len(aux) + 1                                            # s, X, m, lambda
     for t in trip:

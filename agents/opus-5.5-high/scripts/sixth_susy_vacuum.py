@@ -117,7 +117,7 @@ class Vac:
 
     def quarks(self):
         """For every kind of light Higgs: all up (down) quarks and mirrors massive?  leptons too."""
-        M, a, P = self.M, self.M.at, self.M.P
+        a, P = self.M.at, self.M.P
 
         def full(rows, cols, F, h):
             A = np.block([[self.table(a[rows[0]], a[cols[0]], h), self.table(a[rows[0]], a[cols[1]])], [self.table(a[rows[1]], a[cols[0]]), np.zeros((len(a[rows[1]]), len(a[cols[1]])), bool)]])

@@ -11,7 +11,6 @@ import sys
 import time
 from collections import Counter
 
-import a2cubed_index as ai
 import a2cubed_lattices as al
 import numpy as np
 import z4r_shift_index as zi

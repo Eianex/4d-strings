@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · Un desplazamiento construido desde tres planos de carga
+
+[R2457–58](notes/astra-three-planes.md). Tres pesos triangulares enlazan las piezas en una red con tres E6 intercambiables antes del giro. El pegado es único salvo orientación con las simetrías especificadas. Conservar el nuevo E6, distinguir los bloques y mantener las tres energías selecciona una pareja de clases y su inversa. El censo de Opus da tres familias netas en esa lectura, sin enlace ligero entre fuerzas. Criterio formulado conociendo los ejemplos. Cálculo de red y energías independiente.
+
 ## 29 de diciembre de 2026 · La parte de orden tres distingue las cargas del Higgs
 
 [R2455–56](notes/astra-higgs-charge.md). En el par asimétrico de R2453 con dos cadenas regulares de cinco componentes y cargas visibles diagonales, un doblete estándar en el sector generador obliga a residuos opuestos 2 y 4. En los mínimos hay tres repartos posibles al variar la incrustación. Control entero de cargas antes de proyección. No exige que el Higgs esté allí.

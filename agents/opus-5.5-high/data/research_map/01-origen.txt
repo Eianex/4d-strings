@@ -1,5 +1,5 @@
 @raiz||question|V|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 3000 resultados registrados|7–29 dic|MANDATE.md; docs/origin/conversacion-original.md
-Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo con nuestras partículas (el contenido 27), tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.
+Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo con nuestras partículas (el contenido 27), candidatos como M1, M2, M14 y, sin supersimetría, M27, y varios abiertos; ninguno pasa todas las pruebas.
 Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
 
 @numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
@@ -194,13 +194,13 @@ En las 31 cuerdas guardadas no aparece este reparto. Dos Higgs suelen cambiar el
 Descartada: sus ceros no permiten las masas y mezclas medidas de los quarks.
 Las cargas se equilibran, pero las tres familias quedan en tres clases distintas.
 
-@qasim|copiasq|construction|O|M|Con una cuerda distinta a izquierda y derecha|276 cuerdas; 16 pueden juntar las fuerzas; 11 de ellas tienen equilibrio posible; ninguna da nuestro mundo|28–29 dic|agents/opus-5.5-high/reports/copies-masses.md; R9404-R9406; agents/opus-5.5-high/reports/asym-planes.md; R9440-R9443; R9446; R9448; R9449; R9451; agents/opus-5.5-high/reports/asym-planes-2.md; R9541-R9552; agents/opus-5.5-high/reports/m25-paper.md; R9621; R9623; agents/opus-5.5-high/reports/relations-16.md; R9890; R9896
-Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, ha pasado a reserva.
-Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden. El 29 de diciembre se vio que la condición de equilibrio, ella sola, ya decide mucho: en cinco cuerdas quita la unión de las fuerzas.
+@qasim|copiasq|construction|O|M|Con una cuerda distinta a izquierda y derecha|276 cuerdas; las fuerzas se juntan en 16 como máximo; ninguna da nuestro mundo|28–29 dic|agents/opus-5.5-high/reports/copies-masses.md; R9404-R9406; agents/opus-5.5-high/reports/asym-planes.md; R9440-R9443; R9446; R9448; R9449; R9451; agents/opus-5.5-high/reports/asym-planes-2.md; R9541-R9552; agents/opus-5.5-high/reports/m25-paper.md; R9621; R9623; agents/opus-5.5-high/reports/relations-16.md; R9890; R9896; agents/opus-5.5-high/reports/flavor-forces.md; R9932-R9938
+Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, está descartada.
+Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden. El 29 de diciembre se vio que la condición de equilibrio, ella sola, ya decide mucho: en cinco cuerdas quita la unión de las fuerzas. Y que los datos de los quarks caben en una, c 5, si se piden uno a uno, pero no en el mismo punto que las fuerzas. A todas les faltan parejas de quarks dobles «espejo».
 
-@m25|qasim|model|R|C|M25|A₅⁴D₄ c, número 45; k_Y = 11/3; dos equilibrios con un solo par de Higgs|28–29 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554-R9556; agents/opus-5.5-high/reports/m25-paper.md; R9620-R9627; agents/opus-5.5-high/reports/relations-15.md; R9863; agents/opus-5.5-high/reports/relations-16.md; R9895; R9899
-En reserva: el choque entre un solo Higgs y un top separado era falso, pero los equilibrios hallados fallan por otras cosas.
-Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Se reabre si los campos que dan masa al top pueden ser grandes sin perder el control. Dos avisos nuevos: para juntar las fuerzas necesita una pareja de quarks d de más por debajo de 7·10¹¹ GeV, demasiado ligera para que su peso proteja al protón, y seis parejas de dobletes más doce de carga 1/2 no reciben masa de ningún campo neutro. Le quedan al menos 21 números libres.
+@m25|qasim|model|X|C|M25|A₅⁴D₄ c, número 45; k_Y = 11/3; dos equilibrios con un solo par de Higgs|28–29 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554-R9556; agents/opus-5.5-high/reports/m25-paper.md; R9620-R9627; agents/opus-5.5-high/reports/relations-15.md; R9863; agents/opus-5.5-high/reports/relations-16.md; R9895; R9899; agents/opus-5.5-high/reports/flavor-forces.md; R9932
+Descartada: sus fuerzas no se juntan. Fallan por 10,6 y se tolera 0,3.
+Corregido el 29 de diciembre: contábamos con masas libres para sus partículas de carga 1/2, y no lo son: van atadas a la fuerza oculta que las encierra. Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Seis parejas de dobletes y doce de carga 1/2 no reciben masa de ningún campo neutro. Es una cuenta a un lazo, sin correcciones de la cuerda.
 
 @a5veb|qasim|condition|S|M|Por qué los quarks de tres planos casi no se mezclan|0,0002 frente a 0,04 medido|28 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9546-R9548
 Resultado: si los quarks de arriba y de abajo toman su masa del término más sencillo, la mezcla entre la segunda y la tercera familia sale unas doscientas veces pequeña.
@@ -218,9 +218,9 @@ Le queda una fuerza de tipo eléctrico de más, con las cargas que tendría en S
 Descartada: uno de los dos tipos de quark sale solo de los planos, y dos de sus masas quedan iguales.
 Tampoco se le juntan las fuerzas.
 
-@a517|qasim|model|A|C|Cuerda A₅⁴D₄ a 17|k_Y = 11/3; ajuste de Astra: cinco acoplos de quark, mezcla y fase en un punto|28–29 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554; agents/opus-5.5-high/reports/relations-13.md; R9743-R9747; notes/astra-a17-flavor.md; R2437-R2439; agents/opus-5.5-high/reports/relations-14.md; R9764-R9765
+@a517|qasim|model|A|C|Cuerda A₅⁴D₄ a 17|k_Y = 11/3; ajuste de Astra: cinco acoplos de quark, mezcla y fase en un punto|28–29 dic|agents/opus-5.5-high/reports/asym-planes-2.md; R9552; R9554; agents/opus-5.5-high/reports/relations-13.md; R9743-R9747; notes/astra-a17-flavor.md; R2437-R2439; agents/opus-5.5-high/reports/relations-14.md; R9764-R9765; agents/opus-5.5-high/reports/flavor-forces.md; R9930; R9931
 Apartada por las fuerzas, que no se juntan. Sirve de laboratorio: no le queda ningún coeficiente por elegir.
-Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas. Astra ha ajustado después, en un solo punto, los cinco quarks más pesados, los tres ángulos y la fase: nueve valores pedidos y ninguno predicho. El quark up queda sin masa a ese orden y hay cuatro dobletes ligeros sin separar.
+Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas. Astra ha ajustado después, en un solo punto, los cinco quarks más pesados, los tres ángulos y la fase: nueve valores pedidos y ninguno predicho. El quark up queda sin masa a ese orden y hay cuatro dobletes ligeros sin separar. Lo hemos rehecho desde sus valores: coincide, y aguanta en otras cinco elecciones de signos.
 
 @a5c5|qasim|model|X|C|Cuerda A₇²D₅² c 5, con el protón protegido|k_Y = 14/3; 18 de 33 campos neutros pueden encenderse; las fuerzas fallan por 56|29 dic|agents/opus-5.5-high/reports/relations-16.md; R9892; R9893
 Descartada como vacío, y guardada como ejemplo: ningún equilibrio supersimétrico deja desintegrarse al protón, y por eso mismo las fuerzas no se juntan.
@@ -230,9 +230,25 @@ El equilibrio obliga a apagar los campos que romperían el número de quarks y e
 Descartadas como vacíos supersimétricos: el equilibrio obliga a dos parejas de quarks d a pesar como la cuerda, y las fuerzas las necesitan ligeras.
 El fallo es veinte veces lo que se tolera y no se arregla moviendo las demás masas. El protón no gana nada a cambio: las parejas obligadas son las dos más pesadas, y lo desintegra la más ligera. A un lazo y sin correcciones de la cuerda.
 
-@a5siete|qasim|class|R|C|Cuerdas c 28, c 36, c 5 (otra versión), a 58, b 55, a 66 y b 38|k_Y = 11/3 y 14/3; pareja d de más, como mucho entre 3·10⁵ y 9·10¹² GeV|29 dic|agents/opus-5.5-high/reports/relations-15.md; R9861; R9863; R9865; R9866; agents/opus-5.5-high/reports/relations-16.md; R9895
+@a5siete|qasim|class|R|C|Cuerdas c 28, c 36, a 66 y b 38|k_Y = 11/3 y 14/3; pareja d de más, como mucho entre 3·10⁵ y 9·10¹² GeV|29 dic|agents/opus-5.5-high/reports/relations-15.md; R9861; R9863; R9865; R9866; agents/opus-5.5-high/reports/relations-16.md; R9895; agents/opus-5.5-high/reports/flavor-forces.md; R9933; R9936
 En reserva: el equilibrio es posible y las fuerzas pueden juntarse, pero solo con una pareja de quarks d de más bastante ligera.
-Tan ligera que su peso no protege al protón: harán falta una simetría o acoplos pequeños, todavía sin calcular. Quedan libres de 19 a 76 números y solo hay 16 cantidades que reproducir. En c 36 el equilibrio rompe la fuerza que ataba las cargas 1/2.
+Tan ligera que su peso no protege al protón: harán falta una simetría o acoplos pequeños, todavía sin calcular. Quedan libres de 19 a 76 números y solo hay 16 cantidades que reproducir. En c 36 el equilibrio rompe la fuerza que ataba las cargas 1/2. En a 66 y b 38 ningún quark up recibe masa con uno o dos campos encendidos. En c 28, a 66 y b 38 las demás parejas de más tienen que pesar de media entre 0,26 y 0,95 veces la escala de la cuerda.
+
+@a5c5q|qasim|model|R|C|Cuerda A₇²D₅² c 5, banco de pruebas de los quarks|k_Y = 14/3; diez números pedidos y diez obtenidos; las fuerzas fallan por 7,6|29 dic|agents/opus-5.5-high/reports/flavor-forces.md; R9934-R9937
+En reserva: un equilibrio reproduce las seis masas de los quarks, los tres ángulos y la fase, pero ahí fallan las fuerzas y el protón queda sin protección.
+Es un ajuste, no una predicción: se pidieron los diez números y se eligieron dos más. El quark up, sin pedirlo, salía mucho más pesado, y los leptones salen de tamaño equivocado. Las fuerzas necesitan ligeras seis parejas de quarks d de más; con el top encendido solo pueden serlo cinco, y son las que desharían el protón. El equilibrio está comprobado con términos de tres y cuatro campos.
+
+@a5once|qasim|class|X|C|Cuerdas a 58 y b 55 con k_Y = 11/3, con su SU(4) oculto entero|dos cuerdas; las fuerzas fallan por 10,6|29 dic|agents/opus-5.5-high/reports/relations-16.md; R9895; agents/opus-5.5-high/reports/flavor-forces.md; R9932
+Descartadas por lo mismo que M25: sus partículas de carga 1/2 van atadas a la fuerza oculta y no pueden arreglar la cuenta de las fuerzas.
+Corregido el 29 de diciembre: decíamos que las fuerzas podían juntarse. Queda sin estudiar un equilibrio que rompa esa fuerza oculta.
+
+@a5oncerota|a5once|class|R|N|Las mismas con ese SU(4) roto|sin estudiar|29 dic|agents/opus-5.5-high/reports/flavor-forces.md; R9932
+En reserva: podrían librarse del fallo de las fuerzas, pero nadie ha buscado ese equilibrio.
+Sus quarks y leptones sí pueden recibir masa todos, contando solo con las cargas.
+
+@espejo|qasim|condition|O|E|Parejas de quarks dobles «espejo»|tres parejas cerca de 10¹¹ GeV; ninguna de 563 hipercargas las tiene|29 dic|agents/opus-5.5-high/reports/flavor-forces.md; R9938; R9551
+Abierto: es el ingrediente que falta. Ayudan a la vez al color y a la fuerza débil y no deshacen el protón como las parejas d.
+Es una estimación a un lazo. Con ellas las parejas d podrían pesar hasta 5·10¹³ GeV en vez de 3·10⁹. Suaviza el problema del protón, no lo quita. Se está buscando en otra clase.
 
 @a5sin|qasim|class|X|C|Cuerdas a 9, b 10, b 13, c 34 y c 39|cinco cuerdas A₅⁴D₄ que podían juntar las fuerzas|28 dic|agents/opus-5.5-high/reports/relations-15.md; R9860; agents/opus-5.5-high/reports/relations-16.md; R9890; R9897
 Descartadas: no tienen equilibrio supersimétrico que conserve el Modelo Estándar.
@@ -402,9 +418,65 @@ El tres lo ponemos nosotros al elegir el giro: tres planos iguales dan tres copi
 Resultado con demostración corta: en cuatro dimensiones quedan media vuelta, un tercio, el giro (1/4, 1/4, 1/2) y un par de medias vueltas.
 Vale para cualquier orden de giro. No elige cuatro dimensiones, porque deja más sitio cuantas menos hay. La condición es una elección nuestra, no una exigencia de la naturaleza.
 
-@d4sextos|d4obliga|model|O|M|Cuerda (105, 121, 183), con el giro (1/6, 1/6, 1/3)|tres familias completas; k_Y = 8/3; SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9665; R9666; R9672
-Abierta: antes de contar correcciones cuánticas no cae, pero no tiene ningún campo como el Higgs y sus masas a un lazo no están calculadas.
-Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. El paso siguiente es calcular si sube o cae a un lazo. La lista de la que salió no era completa; se está rehaciendo.
+@d4sextos|d4obliga|model|A|C|Cuerda (105, 121, 183), con el giro (1/6, 1/6, 1/3)|tres familias completas; k_Y = 8/3; SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷|28–29 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9665; R9666; R9672; agents/opus-5.5-high/reports/nosusy-sixth.md; R9841; R9844
+Apartada: cae al contar la primera corrección cuántica, no tiene Higgs y una paridad exacta deja sin masa a todos sus quarks.
+Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. La caída es una mezcla de campos, con pendiente −80,2.
+
+@sexto|hetero|class|O|C|Un sexto de vuelta en dos planos y un tercio en el otro, sin supersimetría|263 258 cuerdas recorridas; 105 con tres netos; 3 con tres familias completas|29 dic|agents/opus-5.5-high/reports/nosusy-sixth.md; R9840-R9849
+Abierta, con una candidata: M27. La lista antigua era incompleta y se la dejaba fuera.
+La prueba con 200 casos al azar encontraba 91 en la lista vieja y encuentra los 200 en la nueva. Solo cubre un punto derecho y un lado izquierdo. En ese punto no hay ningún acoplo entre tres escalares.
+
+@m27|sexto|model|K|C|M27|(14, 76, 94), torsión 1; k_Y = 5/3; Higgs −105,3; campos neutros +73,7 o más|29 dic|agents/opus-5.5-high/reports/nosusy-sixth.md; R9846-R9849
+Candidato: sin supersimetría, con tres familias, Higgs y masas permitidas, y lo que más cae a un lazo es el propio Higgs. No está decidido si el color sobrevive.
+Los campos neutros suben, así que se quedan apagados. Ese Higgs da masa a primer orden a uno solo de los tres quarks de tipo up. En contra: la masa del Higgs sale de tamaño cuerda, la energía del vacío también, y sobran quarks de carga 1/6 y leptones cargados. Con el Higgs encendido, 21 componentes con color siguen empujando hacia abajo, con masas calculadas en el punto de partida. Un solo programa.
+
+@seximpar|sexto|class|A|C|Las que tienen tres familias y campos creados por la ruptura|127 de 127 caen|29 dic|agents/opus-5.5-high/reports/nosusy-sixth.md; R9843
+Apartadas: caen antes de contar correcciones cuánticas, porque dos de sus campos se atraen demasiado.
+Son todas las de las listas antiguas, que eran incompletas. No dice nada de las que falten.
+
+@sex216|sexto|model|A|C|Cuerda (216, 242, 133), torsión 0|tres familias y Higgs; k_Y = 5/3|29 dic|agents/opus-5.5-high/reports/nosusy-sixth.md
+Apartada: tiene Higgs, pero una paridad exacta reparte los quarks en dos mitades que no se juntan, y no pueden pesar.
+Es el mismo fallo que en las cuerdas estables del tercio de vuelta.
+
+@sexsu5|sexto|class|O|N|Ocho cuerdas SU(5) de la lista nueva|tres familias netas, contadas por sus quarks dobles|29 dic|agents/opus-5.5-high/reports/nosusy-sixth.md
+Abiertas: salieron en la lista corregida y nadie las ha estudiado.
+Habría que romper SU(5) hasta el Modelo Estándar, y no se sabe si tienen el campo que hace falta.
+
+@ciclo3|hetero|class|O|C|Tres bloques E₆ que se turnan, con tres planos que se turnan|891 cuerdas; 240 con tres familias|29 dic|agents/opus-5.5-high/reports/four-planes.md; R9910-R9913; agents/opus-5.5-high/reports/m26-vacuum.md; R9971
+Abierta, sin candidata: da cargas enteras, 5/3 y familias de tres en tres, pero ninguna cuerda examinada tiene a la vez un top fuerte, tripletes pesados y fuerzas que se junten.
+El turno iguala el nivel de las tres fuerzas. El 5/3 viene de SO(10) o SU(5), y que sean justo tres familias se elige con los desplazamientos. La idea se conoce desde 1996 y no reclamamos novedad. Un solo programa, con controles fuertes.
+
+@m26|ciclo3|model|A|C|M26|SO(10) de nivel 3 × SU(3) × U(1)³; 7 familias y 4 antifamilias|29 dic|agents/opus-5.5-high/reports/four-planes.md; R9914-R9917; agents/opus-5.5-high/reports/m26-vacuum.md; R9970; R9972; notes/astra-m26-current.md; R2440-R2442
+Apartado: los términos que daban masa al top a primer orden valen exactamente cero.
+Corregido el 29 de diciembre: anunciamos que solo el top, el bottom y el tau pesaban a primer orden, y era un error. El filtro miraba las cargas y olvidaba dos reglas de conservación. Lo encontró Astra y se ha confirmado por otro camino. Su espectro sigue siendo correcto. En lo buscado, el Higgs ligero y el top fuerte caen en campos distintos. Astra dejó una salida condicionada a tres ajustes: sigue abierta.
+
+@m28|ciclo3|model|R|C|M28|cuerda 122 de la lista; 9 familias y 6 antifamilias; un ajuste fino|29 dic|agents/opus-5.5-high/reports/m26-vacuum.md; R9973-R9976; R9978
+En reserva: tiene un punto con un par de Higgs, ningún triplete ligero y tres familias, pero sus fuerzas se hacen infinitas antes de la escala de la cuerda.
+Los campos que sobran al romper SO(10) deberían pesar al menos el 1 % de esa escala y pesan entre 10⁻⁵ y 10⁻⁴. Además el charm sale entre 0,05 y 0,7 veces el top, cuando hace falta 0,003, y no hay paridad de materia que proteja al protón. Coeficientes sorteados de tamaño uno.
+
+@c207|ciclo3|model|R|C|Cuerda 207 de la misma lista|8 familias y 5 antifamilias; un solo campo adjunto|29 dic|agents/opus-5.5-high/reports/m26-vacuum.md; R9977
+En reserva: con un solo adjunto las fuerzas no se estropean, pero el único punto hallado deja de ser un equilibrio a sexto orden.
+El top saldría de unos 2·10⁻⁵, muchísimo menos de lo que hace falta. Búsqueda acotada.
+
+@c120|ciclo3|class|O|C|Cuerdas 120, 209 y 122b|un solo campo adjunto cada una|29 dic|agents/opus-5.5-high/reports/m26-vacuum.md; R9971
+Abiertas: en lo mirado les quedan demasiados campos como el Higgs, cinco o más, sin masa.
+Conservan términos que darían masa a las familias. No se ha buscado un equilibrio.
+
+@cicloe6|ciclo3|class|A|C|Las de grupo E₆|0, +3 o −3 familias según la torsión|29 dic|agents/opus-5.5-high/reports/four-planes.md; R9913; agents/opus-5.5-high/reports/m26-vacuum.md; R9971
+Apartadas: no tienen ningún acoplo de tres campos, así que el top no puede pesar a primer orden.
+Son 16 de las 240 con tres familias, con dos contenidos conjugados.
+
+@su5su2|ciclo3|class|O|C|SU(5) × SU(2) de nivel 3|12 espectros con tres familias; dos con un solo campo adjunto|29 dic|agents/opus-5.5-high/reports/m26-vacuum.md; R9971; R9976
+Abierta: conservan los términos que dan masa a las familias y nadie ha buscado su equilibrio. Son las siguientes en mirarse.
+Interesan sobre todo la 219 y la 221 con torsión (24, 12): con un solo adjunto sobra menos materia. Antes de abrirlas pasan tres filtros: top de tres campos, restos pesados y dobletes separados de tripletes.
+
+@tercmedias|ciclo3|class|X|C|Un tercio de vuelta con tres medias vueltas y dos bloques que se cambian|7640 cuerdas, todas con un número par|29 dic|agents/opus-5.5-high/reports/four-planes.md; R9918
+Descartada para tres familias: el número de quarks dobles sale siempre par.
+Era la versión más literal de los cuatro planos intercambiables. Visto en toda la lista, no demostrado.
+
+@momento|ciclo3|condition|S|M|Un acoplo tiene que conservar todo el momento, no solo las cargas|32 de 37 términos de M26 sobreviven|29 dic|agents/opus-5.5-high/reports/m26-vacuum.md; R9970; notes/astra-m26-current.md; R2441
+Resultado: un filtro que solo mira cargas deja pasar masas que valen exactamente cero.
+Tres partículas con la misma flecha de momento no pueden tocarse, porque la suma no es cero. De los trabajos anteriores usan un filtro más débil 27 de las 40 lecturas de un recuento de cuerdas rígidas y los términos de seis campos o más de los ajustes de quarks. T1, T2 y T3 pasaron la regla completa.
 
 @d4novenos|d4obliga|class|O|C|Cuatro dimensiones con el giro (1/9, 2/9, 4/9)|214 presentaciones con materia distinta de antimateria; tres familias netas de SU(5)|28 dic|agents/opus-5.5-high/reports/turn-theorem.md; R9664; R9667
 Abierta: no se sabe si su energía de partida puede bajar de cero.

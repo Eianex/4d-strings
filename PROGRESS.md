@@ -4,7 +4,57 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 29 de diciembre de 2026 · Frente B: en cinco cuerdas el equilibrio, él solo, impide que las fuerzas se junten; en las demás, el protón necesita otra protección
+## 29 de diciembre de 2026 (segunda entrada) · Frente B: una cuerda sin supersimetría en la que lo primero que cae es el Higgs; las masas anunciadas para M26 eran un error
+
+**La idea.** Tres intentos de construir nuestro universo de cuatro dimensiones, con tres finales distintos. El primero es el mejor que tenemos sin supersimetría: una cuerda, M27, con tres familias, Higgs y masas permitidas, que al contar la primera corrección cuántica se mueve justo en la dirección del Higgs. El segundo parecía dar un top único sin ajustar nada, y era un error nuestro. El tercero reproduce todos los datos de los quarks en una cuerda, pero porque los pedimos, y ahí mismo fallan las fuerzas y el protón. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «A un lazo» es la primera corrección cuántica; M_s es la escala de la cuerda y g su intensidad.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| M27 | cuatro dimensiones, el giro (1/6, 1/6, 1/3), sin supersimetría; elegida en una lista por sus familias y su Higgs | a un lazo, lo que más cae es el Higgs; los campos neutros suben | que el color se rompa al seguir la caída: sin calcular |
+| ciclo de tres bloques | cuatro dimensiones, tres bloques E₆ que se turnan y tres planos | cargas enteras, 5/3 y familias de tres en tres | para las masas de M26: encontrado por Astra |
+| datos de los quarks | una cuerda con supersimetría y diez números pedidos | caben en un vacío; las fuerzas y el protón, no ahí | otro punto de la misma cuerda con las seis parejas d ligeras: hay un argumento en contra |
+
+**1. M27: sin supersimetría, y el Higgs es lo que más cae (R9840 a R9849).** M27 es la cuerda (14, 76, 94) con torsión 1.
+
+- **Qué tiene.** Tres familias completas, dobletes de Higgs sin masa de partida, la hipercarga con el peso habitual (5/3), ningún taquión y permiso para que pesen los quarks y los leptones cargados. Es la primera que encontramos sin supersimetría que reúne todo eso y cuya caída más fuerte es el propio Higgs. *Calculado.*
+- **Qué pasa a un lazo.** Los campos neutros suben (pendiente +73,7 o más): se quedan apagados. **La caída más fuerte es una pareja de Higgs (−105,3).** Eso rompe la fuerza débil, como en nuestro mundo. *Calculado con un solo programa.*
+- **Qué da masa.** A primer orden, ese Higgs hace pesar a uno solo de los tres quarks de tipo up. Recuerda al top; es una lectura, no una prueba. No hay valores de masas.
+- **Qué no se sabe.** Si el color sobrevive. Con el Higgs encendido, 21 componentes con color siguen empujando hacia abajo, con masas calculadas en el punto de partida. Tampoco se sabe dónde acaba la caída.
+- **Qué está mal.** La masa del Higgs sale de tamaño cuerda, 0,33·g·M_s. La energía del vacío también es enorme, 0,028 M_s⁴. Y sobran quarks de carga 1/6 y leptones cargados.
+- **Por qué no la vimos antes.** Nuestras listas de este giro estaban incompletas: una prueba al azar encontró dentro 91 de 200. La nueva acierta 200 de 200. En las viejas, las 127 cuerdas con tres familias y campos creados por la ruptura caen antes de contar correcciones cuánticas.
+
+**2. Tres bloques que se turnan: una clase buena y un anuncio falso (R9910 a R9920, R9970 a R9978).** Es una sola historia en tres pasos.
+
+- **La clase.** Tres bloques E₆ iguales giran en ciclo a la izquierda y tres planos a la derecha. Salen 891 cuerdas, todas consistentes. El ciclo iguala el nivel de las tres fuerzas y hace que las familias vengan de tres en tres. El 5/3 viene de SO(10) o SU(5), y que sean justo tres, de nuestra elección. Son 240 cuerdas con tres familias. La idea se conoce desde 1996.
+- **El error.** De una de ellas, M26, dijimos que solo el top, el bottom y el tau pesaban a primer orden. **Es falso.** Nuestro filtro miraba las cargas y los giros, y olvidaba dos reglas de conservación. Astra vio que esos términos valen exactamente cero, y otro cálculo nuestro lo confirma: quedan 32 de 37. R9915 y R9916 entran en el registro como refutados. M26 ya no es la base.
+- **Lo que queda.** Con el filtro bueno, M28 (la cuerda 122) tiene un punto con un solo par de Higgs, ningún triplete ligero y tres familias. Pide un ajuste fino. Fallan dos cosas: el charm sale entre 0,05 y 0,7 veces el top (hace falta 0,003), y los campos que sobran pesan tan poco que las fuerzas se hacen infinitas antes de la escala de la cuerda. *Calculado con coeficientes sorteados de tamaño uno.*
+
+**3. Todos los datos de los quarks en una cuerda, pero no con las fuerzas (R9930 a R9938).**
+
+- **Quarks.** En la cuerda c 5 (k_Y = 14/3) hay un vacío con las seis masas, los tres ángulos y la fase. **Son diez números pedidos y diez obtenidos, más dos elegidos: ninguno es una predicción.**
+- **Fuerzas y protón.** En ese mismo punto las fuerzas fallan por 7,6 (se tolera 0,3). Las parejas d ligeras que harían falta se acoplan con 0,6·g a u y e, y ninguna simetría prohíbe la otra mitad del proceso que deshace el protón.
+- **M25, descartada.** Contábamos con masas libres para sus partículas de carga 1/2. No lo son: van atadas a la fuerza oculta que las encierra, y las fuerzas fallan por 10,6. Lo mismo en a 58 y b 55 con k_Y = 11/3, mientras esa fuerza esté entera.
+- **El ajuste de Astra en a 17** se ha rehecho desde sus valores: coincide, y aguanta en otras cinco elecciones de signos.
+- **Qué pedir a la siguiente clase:** parejas de quarks dobles «espejo», k_Y de 11/3 o menos, pocos leptones de más y parejas d que no se acoplen a u y e. En esta lista ninguna cuerda tiene esos quarks espejo.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| en M26 solo t, b y tau pesan a primer orden | esos términos son cero (R9915 y R9916, refutados) |
+| M25 puede juntar las fuerzas (R9551, R9552, R9895) | no; las 51 hipercargas «que pueden» son un máximo |
+| las listas del giro (1/6, 1/6, 1/3) (R9665) | rehecha: 296 332 ternas y dos versiones de cada una (R9845). La del giro (1/4, 1/4, 1/2) sigue parcial (R9669) |
+| (105, 121, 183), sin mirar a un lazo (R9666) | cae (−80,2), y ningún quark puede pesar |
+
+**La lección.** Un filtro de acoplos tiene que usar todo el momento de la red, a izquierda y a derecha, no solo las cargas. De lo anterior usan un filtro más débil, y no lo hemos rehecho: 27 de las 40 lecturas de R8010, los recuentos de R8012 y los términos con seis o más campos de `flavor-forces` y de los recuentos «por cargas» de la clase de M25. T1, T2 y T3 sí pasaron la regla completa.
+
+**Cómo se sigue.** En marcha, sin conclusiones aquí: `m27-higgs` sigue la caída de M27 y mira si el color aguanta; `sixth-susy` busca con el mismo giro una cuerda con supersimetría y quarks espejo; `relations-17`. Después, las dos cuerdas SU(5) × SU(2) con un solo campo adjunto (219 y 221), con tres filtros baratos antes de abrirlas.
+
+*Registro: 39 resultados nuevos, dos de ellos refutados al entrar, tres de Astra que llegan desde `dev` y notas en otros once. Detalle técnico: secciones 369 a 371 de `notes/e6-transposition-331.md`. Aparte, en `math/main` hay una nota sobre el problema del círculo de Gauss (PR #1037).*
+
+## 29 de diciembre de 2026 (primera entrada) · Frente B: en cinco cuerdas el equilibrio, él solo, impide que las fuerzas se junten; en las demás, el protón necesita otra protección
 
 **La idea.** Desde ayer todo el trabajo va a construir nuestro universo de cuatro dimensiones, por orden del dueño. En la clase de cuerdas que más se le acerca preguntamos qué obliga ya la condición de equilibrio, antes de elegir ningún número. Resulta que decide bastante. En una cuerda protege al protón para siempre, y por la misma razón pierde la unión de las fuerzas. En otras cuatro la pierde sin ganar nada. En las que quedan, las fuerzas se juntan solo con un quark de más bastante ligero, así que el protón tendrá que protegerse de otra manera. **Sigue sin haber ningún vacío que sea nuestro universo.**
 

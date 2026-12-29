@@ -2,12 +2,12 @@
  "date": "2026-12-28",
  "counts": {
   "vivo": 16,
-  "en reserva": 136,
-  "resultado": 96,
-  "descartado": 215,
-  "apartado": 416,
-  "abierto": 183,
-  "candidato": 7,
+  "en reserva": 139,
+  "resultado": 97,
+  "descartado": 218,
+  "apartado": 421,
+  "abierto": 188,
+  "candidato": 8,
   "fuera de alcance": 20
  },
  "nodes": [
@@ -24,7 +24,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo con nuestras partículas (el contenido 27), tres candidatos (M1, M2 y M14) y varios abiertos; ninguno pasa todas las pruebas.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy hay un modelo vivo con nuestras partículas (el contenido 27), candidatos como M1, M2, M14 y, sin supersimetría, M27, y varios abiertos; ninguno pasa todas las pruebas.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -947,7 +947,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Con una cuerda distinta a izquierda y derecha",
-   "cases": "276 cuerdas; 16 pueden juntar las fuerzas; 11 de ellas tienen equilibrio posible; ninguna da nuestro mundo",
+   "cases": "276 cuerdas; las fuerzas se juntan en 16 como máximo; ninguna da nuestro mundo",
    "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/copies-masses.md",
@@ -965,16 +965,18 @@
     "R9623",
     "agents/opus-5.5-high/reports/relations-16.md",
     "R9890",
-    "R9896"
+    "R9896",
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9932-R9938"
    ],
-   "reason": "Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, ha pasado a reserva.",
-   "text": "Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden. El 29 de diciembre se vio que la condición de equilibrio, ella sola, ya decide mucho: en cinco cuerdas quita la unión de las fuerzas."
+   "reason": "Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, está descartada.",
+   "text": "Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden. El 29 de diciembre se vio que la condición de equilibrio, ella sola, ya decide mucho: en cinco cuerdas quita la unión de las fuerzas. Y que los datos de los quarks caben en una, c 5, si se piden uno a uno, pero no en el mismo punto que las fuerzas. A todas les faltan parejas de quarks dobles «espejo»."
   },
   {
    "id": "m25",
    "parent": "qasim",
    "type": "model",
-   "state": "en reserva",
+   "state": "descartado",
    "certainty": "calculado con código",
    "name": "M25",
    "cases": "A₅⁴D₄ c, número 45; k_Y = 11/3; dos equilibrios con un solo par de Higgs",
@@ -989,10 +991,12 @@
     "R9863",
     "agents/opus-5.5-high/reports/relations-16.md",
     "R9895",
-    "R9899"
+    "R9899",
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9932"
    ],
-   "reason": "En reserva: el choque entre un solo Higgs y un top separado era falso, pero los equilibrios hallados fallan por otras cosas.",
-   "text": "Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Se reabre si los campos que dan masa al top pueden ser grandes sin perder el control. Dos avisos nuevos: para juntar las fuerzas necesita una pareja de quarks d de más por debajo de 7·10¹¹ GeV, demasiado ligera para que su peso proteja al protón, y seis parejas de dobletes más doce de carga 1/2 no reciben masa de ningún campo neutro. Le quedan al menos 21 números libres."
+   "reason": "Descartada: sus fuerzas no se juntan. Fallan por 10,6 y se tolera 0,3.",
+   "text": "Corregido el 29 de diciembre: contábamos con masas libres para sus partículas de carga 1/2, y no lo son: van atadas a la fuerza oculta que las encierra. Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Seis parejas de dobletes y doce de carga 1/2 no reciben masa de ningún campo neutro. Es una cuenta a un lazo, sin correcciones de la cuerda."
   },
   {
    "id": "a5veb",
@@ -1088,10 +1092,13 @@
     "notes/astra-a17-flavor.md",
     "R2437-R2439",
     "agents/opus-5.5-high/reports/relations-14.md",
-    "R9764-R9765"
+    "R9764-R9765",
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9930",
+    "R9931"
    ],
    "reason": "Apartada por las fuerzas, que no se juntan. Sirve de laboratorio: no le queda ningún coeficiente por elegir.",
-   "text": "Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas. Astra ha ajustado después, en un solo punto, los cinco quarks más pesados, los tres ángulos y la fase: nueve valores pedidos y ninguno predicho. El quark up queda sin masa a ese orden y hay cuatro dobletes ligeros sin separar."
+   "text": "Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas. Astra ha ajustado después, en un solo punto, los cinco quarks más pesados, los tres ángulos y la fase: nueve valores pedidos y ninguno predicho. El quark up queda sin masa a ese orden y hay cuatro dobletes ligeros sin separar. Lo hemos rehecho desde sus valores: coincide, y aguanta en otras cinco elecciones de signos."
   },
   {
    "id": "a5c5",
@@ -1135,7 +1142,7 @@
    "type": "class",
    "state": "en reserva",
    "certainty": "calculado con código",
-   "name": "Cuerdas c 28, c 36, c 5 (otra versión), a 58, b 55, a 66 y b 38",
+   "name": "Cuerdas c 28, c 36, a 66 y b 38",
    "cases": "k_Y = 11/3 y 14/3; pareja d de más, como mucho entre 3·10⁵ y 9·10¹² GeV",
    "dates": "29 dic",
    "sources": [
@@ -1145,10 +1152,80 @@
     "R9865",
     "R9866",
     "agents/opus-5.5-high/reports/relations-16.md",
-    "R9895"
+    "R9895",
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9933",
+    "R9936"
    ],
    "reason": "En reserva: el equilibrio es posible y las fuerzas pueden juntarse, pero solo con una pareja de quarks d de más bastante ligera.",
-   "text": "Tan ligera que su peso no protege al protón: harán falta una simetría o acoplos pequeños, todavía sin calcular. Quedan libres de 19 a 76 números y solo hay 16 cantidades que reproducir. En c 36 el equilibrio rompe la fuerza que ataba las cargas 1/2."
+   "text": "Tan ligera que su peso no protege al protón: harán falta una simetría o acoplos pequeños, todavía sin calcular. Quedan libres de 19 a 76 números y solo hay 16 cantidades que reproducir. En c 36 el equilibrio rompe la fuerza que ataba las cargas 1/2. En a 66 y b 38 ningún quark up recibe masa con uno o dos campos encendidos. En c 28, a 66 y b 38 las demás parejas de más tienen que pesar de media entre 0,26 y 0,95 veces la escala de la cuerda."
+  },
+  {
+   "id": "a5c5q",
+   "parent": "qasim",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Cuerda A₇²D₅² c 5, banco de pruebas de los quarks",
+   "cases": "k_Y = 14/3; diez números pedidos y diez obtenidos; las fuerzas fallan por 7,6",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9934-R9937"
+   ],
+   "reason": "En reserva: un equilibrio reproduce las seis masas de los quarks, los tres ángulos y la fase, pero ahí fallan las fuerzas y el protón queda sin protección.",
+   "text": "Es un ajuste, no una predicción: se pidieron los diez números y se eligieron dos más. El quark up, sin pedirlo, salía mucho más pesado, y los leptones salen de tamaño equivocado. Las fuerzas necesitan ligeras seis parejas de quarks d de más; con el top encendido solo pueden serlo cinco, y son las que desharían el protón. El equilibrio está comprobado con términos de tres y cuatro campos."
+  },
+  {
+   "id": "a5once",
+   "parent": "qasim",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas a 58 y b 55 con k_Y = 11/3, con su SU(4) oculto entero",
+   "cases": "dos cuerdas; las fuerzas fallan por 10,6",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9895",
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9932"
+   ],
+   "reason": "Descartadas por lo mismo que M25: sus partículas de carga 1/2 van atadas a la fuerza oculta y no pueden arreglar la cuenta de las fuerzas.",
+   "text": "Corregido el 29 de diciembre: decíamos que las fuerzas podían juntarse. Queda sin estudiar un equilibrio que rompa esa fuerza oculta."
+  },
+  {
+   "id": "a5oncerota",
+   "parent": "a5once",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "no comprobado",
+   "name": "Las mismas con ese SU(4) roto",
+   "cases": "sin estudiar",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9932"
+   ],
+   "reason": "En reserva: podrían librarse del fallo de las fuerzas, pero nadie ha buscado ese equilibrio.",
+   "text": "Sus quarks y leptones sí pueden recibir masa todos, contando solo con las cargas."
+  },
+  {
+   "id": "espejo",
+   "parent": "qasim",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "argumento físico o estimación",
+   "name": "Parejas de quarks dobles «espejo»",
+   "cases": "tres parejas cerca de 10¹¹ GeV; ninguna de 563 hipercargas las tiene",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/flavor-forces.md",
+    "R9938",
+    "R9551"
+   ],
+   "reason": "Abierto: es el ingrediente que falta. Ayudan a la vez al color y a la fuerza débil y no deshacen el protón como las parejas d.",
+   "text": "Es una estimación a un lazo. Con ellas las parejas d podrían pesar hasta 5·10¹³ GeV en vez de 3·10⁹. Suaviza el problema del protón, no lo quita. Se está buscando en otra clase."
   },
   {
    "id": "a5sin",
@@ -1938,19 +2015,257 @@
    "id": "d4sextos",
    "parent": "d4obliga",
    "type": "model",
-   "state": "abierto",
-   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "state": "apartado",
+   "certainty": "calculado con código",
    "name": "Cuerda (105, 121, 183), con el giro (1/6, 1/6, 1/3)",
    "cases": "tres familias completas; k_Y = 8/3; SU(8) × SU(4) × SU(3) × SU(2)³ × U(1)⁷",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/turn-theorem.md",
     "R9665",
     "R9666",
-    "R9672"
+    "R9672",
+    "agents/opus-5.5-high/reports/nosusy-sixth.md",
+    "R9841",
+    "R9844"
    ],
-   "reason": "Abierta: antes de contar correcciones cuánticas no cae, pero no tiene ningún campo como el Higgs y sus masas a un lazo no están calculadas.",
-   "text": "Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. El paso siguiente es calcular si sube o cae a un lazo. La lista de la que salió no era completa; se está rehaciendo."
+   "reason": "Apartada: cae al contar la primera corrección cuántica, no tiene Higgs y una paridad exacta deja sin masa a todos sus quarks.",
+   "text": "Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. La caída es una mezcla de campos, con pendiente −80,2."
+  },
+  {
+   "id": "sexto",
+   "parent": "hetero",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Un sexto de vuelta en dos planos y un tercio en el otro, sin supersimetría",
+   "cases": "263 258 cuerdas recorridas; 105 con tres netos; 3 con tres familias completas",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-sixth.md",
+    "R9840-R9849"
+   ],
+   "reason": "Abierta, con una candidata: M27. La lista antigua era incompleta y se la dejaba fuera.",
+   "text": "La prueba con 200 casos al azar encontraba 91 en la lista vieja y encuentra los 200 en la nueva. Solo cubre un punto derecho y un lado izquierdo. En ese punto no hay ningún acoplo entre tres escalares."
+  },
+  {
+   "id": "m27",
+   "parent": "sexto",
+   "type": "model",
+   "state": "candidato",
+   "certainty": "calculado con código",
+   "name": "M27",
+   "cases": "(14, 76, 94), torsión 1; k_Y = 5/3; Higgs −105,3; campos neutros +73,7 o más",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-sixth.md",
+    "R9846-R9849"
+   ],
+   "reason": "Candidato: sin supersimetría, con tres familias, Higgs y masas permitidas, y lo que más cae a un lazo es el propio Higgs. No está decidido si el color sobrevive.",
+   "text": "Los campos neutros suben, así que se quedan apagados. Ese Higgs da masa a primer orden a uno solo de los tres quarks de tipo up. En contra: la masa del Higgs sale de tamaño cuerda, la energía del vacío también, y sobran quarks de carga 1/6 y leptones cargados. Con el Higgs encendido, 21 componentes con color siguen empujando hacia abajo, con masas calculadas en el punto de partida. Un solo programa."
+  },
+  {
+   "id": "seximpar",
+   "parent": "sexto",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Las que tienen tres familias y campos creados por la ruptura",
+   "cases": "127 de 127 caen",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-sixth.md",
+    "R9843"
+   ],
+   "reason": "Apartadas: caen antes de contar correcciones cuánticas, porque dos de sus campos se atraen demasiado.",
+   "text": "Son todas las de las listas antiguas, que eran incompletas. No dice nada de las que falten."
+  },
+  {
+   "id": "sex216",
+   "parent": "sexto",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda (216, 242, 133), torsión 0",
+   "cases": "tres familias y Higgs; k_Y = 5/3",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-sixth.md"
+   ],
+   "reason": "Apartada: tiene Higgs, pero una paridad exacta reparte los quarks en dos mitades que no se juntan, y no pueden pesar.",
+   "text": "Es el mismo fallo que en las cuerdas estables del tercio de vuelta."
+  },
+  {
+   "id": "sexsu5",
+   "parent": "sexto",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "no comprobado",
+   "name": "Ocho cuerdas SU(5) de la lista nueva",
+   "cases": "tres familias netas, contadas por sus quarks dobles",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/nosusy-sixth.md"
+   ],
+   "reason": "Abiertas: salieron en la lista corregida y nadie las ha estudiado.",
+   "text": "Habría que romper SU(5) hasta el Modelo Estándar, y no se sabe si tienen el campo que hace falta."
+  },
+  {
+   "id": "ciclo3",
+   "parent": "hetero",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Tres bloques E₆ que se turnan, con tres planos que se turnan",
+   "cases": "891 cuerdas; 240 con tres familias",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/four-planes.md",
+    "R9910-R9913",
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9971"
+   ],
+   "reason": "Abierta, sin candidata: da cargas enteras, 5/3 y familias de tres en tres, pero ninguna cuerda examinada tiene a la vez un top fuerte, tripletes pesados y fuerzas que se junten.",
+   "text": "El turno iguala el nivel de las tres fuerzas. El 5/3 viene de SO(10) o SU(5), y que sean justo tres familias se elige con los desplazamientos. La idea se conoce desde 1996 y no reclamamos novedad. Un solo programa, con controles fuertes."
+  },
+  {
+   "id": "m26",
+   "parent": "ciclo3",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "M26",
+   "cases": "SO(10) de nivel 3 × SU(3) × U(1)³; 7 familias y 4 antifamilias",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/four-planes.md",
+    "R9914-R9917",
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9970",
+    "R9972",
+    "notes/astra-m26-current.md",
+    "R2440-R2442"
+   ],
+   "reason": "Apartado: los términos que daban masa al top a primer orden valen exactamente cero.",
+   "text": "Corregido el 29 de diciembre: anunciamos que solo el top, el bottom y el tau pesaban a primer orden, y era un error. El filtro miraba las cargas y olvidaba dos reglas de conservación. Lo encontró Astra y se ha confirmado por otro camino. Su espectro sigue siendo correcto. En lo buscado, el Higgs ligero y el top fuerte caen en campos distintos. Astra dejó una salida condicionada a tres ajustes: sigue abierta."
+  },
+  {
+   "id": "m28",
+   "parent": "ciclo3",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M28",
+   "cases": "cuerda 122 de la lista; 9 familias y 6 antifamilias; un ajuste fino",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9973-R9976",
+    "R9978"
+   ],
+   "reason": "En reserva: tiene un punto con un par de Higgs, ningún triplete ligero y tres familias, pero sus fuerzas se hacen infinitas antes de la escala de la cuerda.",
+   "text": "Los campos que sobran al romper SO(10) deberían pesar al menos el 1 % de esa escala y pesan entre 10⁻⁵ y 10⁻⁴. Además el charm sale entre 0,05 y 0,7 veces el top, cuando hace falta 0,003, y no hay paridad de materia que proteja al protón. Coeficientes sorteados de tamaño uno."
+  },
+  {
+   "id": "c207",
+   "parent": "ciclo3",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Cuerda 207 de la misma lista",
+   "cases": "8 familias y 5 antifamilias; un solo campo adjunto",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9977"
+   ],
+   "reason": "En reserva: con un solo adjunto las fuerzas no se estropean, pero el único punto hallado deja de ser un equilibrio a sexto orden.",
+   "text": "El top saldría de unos 2·10⁻⁵, muchísimo menos de lo que hace falta. Búsqueda acotada."
+  },
+  {
+   "id": "c120",
+   "parent": "ciclo3",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Cuerdas 120, 209 y 122b",
+   "cases": "un solo campo adjunto cada una",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9971"
+   ],
+   "reason": "Abiertas: en lo mirado les quedan demasiados campos como el Higgs, cinco o más, sin masa.",
+   "text": "Conservan términos que darían masa a las familias. No se ha buscado un equilibrio."
+  },
+  {
+   "id": "cicloe6",
+   "parent": "ciclo3",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Las de grupo E₆",
+   "cases": "0, +3 o −3 familias según la torsión",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/four-planes.md",
+    "R9913",
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9971"
+   ],
+   "reason": "Apartadas: no tienen ningún acoplo de tres campos, así que el top no puede pesar a primer orden.",
+   "text": "Son 16 de las 240 con tres familias, con dos contenidos conjugados."
+  },
+  {
+   "id": "su5su2",
+   "parent": "ciclo3",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "SU(5) × SU(2) de nivel 3",
+   "cases": "12 espectros con tres familias; dos con un solo campo adjunto",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9971",
+    "R9976"
+   ],
+   "reason": "Abierta: conservan los términos que dan masa a las familias y nadie ha buscado su equilibrio. Son las siguientes en mirarse.",
+   "text": "Interesan sobre todo la 219 y la 221 con torsión (24, 12): con un solo adjunto sobra menos materia. Antes de abrirlas pasan tres filtros: top de tres campos, restos pesados y dobletes separados de tripletes."
+  },
+  {
+   "id": "tercmedias",
+   "parent": "ciclo3",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Un tercio de vuelta con tres medias vueltas y dos bloques que se cambian",
+   "cases": "7640 cuerdas, todas con un número par",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/four-planes.md",
+    "R9918"
+   ],
+   "reason": "Descartada para tres familias: el número de quarks dobles sale siempre par.",
+   "text": "Era la versión más literal de los cuatro planos intercambiables. Visto en toda la lista, no demostrado."
+  },
+  {
+   "id": "momento",
+   "parent": "ciclo3",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Un acoplo tiene que conservar todo el momento, no solo las cargas",
+   "cases": "32 de 37 términos de M26 sobreviven",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m26-vacuum.md",
+    "R9970",
+    "notes/astra-m26-current.md",
+    "R2441"
+   ],
+   "reason": "Resultado: un filtro que solo mira cargas deja pasar masas que valen exactamente cero.",
+   "text": "Tres partículas con la misma flecha de momento no pueden tocarse, porque la suma no es cero. De los trabajos anteriores usan un filtro más débil 27 de las 40 lecturas de un recuento de cuerdas rígidas y los términos de seis campos o más de los ajustes de quarks. T1, T2 y T3 pasaron la regla completa."
   },
   {
    "id": "d4novenos",
@@ -22122,7 +22437,7 @@
   {
    "a": "a5siete",
    "b": "m25",
-   "label": "la misma condición: una pareja d ligera"
+   "label": "la misma clase, sin la atadura que tumba a M25"
   },
   {
    "a": "a5libres",
@@ -22138,6 +22453,56 @@
    "a": "d8e8so16",
    "b": "d4fija",
    "label": "la que casi escapa"
+  },
+  {
+   "a": "m27",
+   "b": "d4sextos",
+   "label": "el mismo giro: esta sí tiene Higgs"
+  },
+  {
+   "a": "m27",
+   "b": "fijoluz",
+   "label": "el problema de siempre: un Higgs de tamaño cuerda"
+  },
+  {
+   "a": "sexto",
+   "b": "d4obliga",
+   "label": "otro giro, también con tres familias"
+  },
+  {
+   "a": "a5c5q",
+   "b": "a5c5",
+   "label": "la misma cuerda con otra fuerza oculta"
+  },
+  {
+   "a": "a5c5q",
+   "b": "a517",
+   "label": "el mismo tipo de ajuste"
+  },
+  {
+   "a": "a5once",
+   "b": "m25",
+   "label": "la misma atadura"
+  },
+  {
+   "a": "m28",
+   "b": "m26",
+   "label": "lo que queda con el filtro bueno"
+  },
+  {
+   "a": "momento",
+   "b": "t3",
+   "label": "estas sí pasaron la regla completa"
+  },
+  {
+   "a": "ciclo3",
+   "b": "e64",
+   "label": "otro uso de los bloques E₆"
+  },
+  {
+   "a": "espejo",
+   "b": "fuerzaprot",
+   "label": "un modo de aflojar el choque"
   }
  ]
 }

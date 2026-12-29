@@ -7051,6 +7051,59 @@ Informe: `origin-25.md`. **La prueba de completitud falló** (65 de 200 desplaza
 
 **Vacíos buenos: ninguno.**
 
+## 369. R9840 a R9849: M27, sin supersimetría, y la caída por el Higgs
+
+Informe: `nosusy-sixth.md`. Continúa la sección 364. M27 = (14, 76, 94), torsión 1; giro derecho (1/6, 1/6, 1/3), h aparte, punto E₆, izquierda sobre E₈ × E₈ × E₆.
+
+- **Lista corregida (R9845).** La condición sobre clases es V·U ∈ Z/6; la paridad del entero es la torsión. 296 332 ternas, dos cuerdas por terna; 200 de 200 desplazamientos al azar (la vieja, 91). Recorridas 131 794 ternas (263 258 cuerdas) sin taquión ni escalar impar: 105 con tres netos, 3 con tres familias completas, una con Higgs y recuentos nulos. 165 ternas sin representante.
+- **M27 (R9846).** SU(8) × SU(4)² × SU(3) × SU(2)² × U(1)⁵; 604 fermiones de Weyl, 740 escalares, todos pares. k_Y = 5/3 sin usarlo en la elección. Z invariante a 10⁻¹⁴, anomalías por debajo de 3·10⁻¹².
+- **Un lazo (R9847),** en g²M_s²/(96π²): singletes del Modelo Estándar ≥ +73,7; planos de 1/6, +31,2; plano de 1/3, +35,5; potencia 2, −25,4; **todos, −105,3: dos dobletes de Higgs**. |m| = 0,33 g M_s. V ≈ +0,028 M_s⁴. *Sin decidir:* con ese Higgs quedan 21 componentes con color y 28 sin color cargadas con m² < 0 en el origen y sin masa de árbol.
+- **Masas (R9848).** Rango 1 de 3 en up; 4 de 6 en down y 2 de 10 en leptones cargados, a nivel árbol y con coeficientes genéricos.
+- **Cargas (R9849).** Fracción = (n₈ + n₄ + n₄′)/2 en los 1344 estados. Con toda la materia sin masa solo SU(8) es asintóticamente libre.
+- **Árbol (R9842, R9843).** Cúbicos nulos en el punto E₆. Con escalares impares caen 127 de 127 de las listas viejas, por λ₁₂ = −1,209 < −1.
+- **(105, 121, 183) (R9841, R9844).** Paridad exacta en perturbaciones, quarks sin masa; pendiente −80,2.
+
+## 370. R9910 a R9920 y R9970 a R9978: el ciclo de tres E₆, y el top de M26 que no existe
+
+Informes: `four-planes.md` y `m26-vacuum.md`; de Astra, `notes/astra-m26-current.md` (R2440 a R2442).
+
+- **Clase (R9910 a R9913).** E₆³A₂² | A₂³, Z₃ × Z₃, φ: ciclo de los E₆ y (0, 1, −1)/3. 297 desplazamientos × 3 torsiones = 891, todas consistentes. Niveles (3, 3, 5). Q neto múltiplo de 3: 0, 3, 6, 9, 12. Tres familias en 240: 16 en E₆, 112 en SO(10), 112 en SU(5) × SU(2). El intercambio da el nivel y el múltiplo de tres; el 5/3 es de SO(10) o SU(5). Antecedentes: hep-th/9605221, hep-th/9610106, arXiv:1012.1690.
+- **Primera construcción (R9918):** tercio de vuelta con tres medias vueltas, Q neto par en 7640 cuerdas.
+- **Refutados: R9915 y R9916.** Un término de tres campos pide que las tres etiquetas de momento derecho sumen cero, sin operador que aporte una raíz. En F1F2H3, F1F3H2 y F2F3H1 los tres campos llevan el mismo a₀ en el segundo plano, y 3a₀ ≠ 0. Segunda causa independiente: el momento bloque a bloque de los E₆. Caen además G4F1S2 y G4F1N14; quedan 32 de 37 (R9970, igual que R2441). Control: |a + 2b| = 1,6·10⁻¹⁶ y |a − b| = 1,461.
+- **M26, apartada (R9972).** En los 12 soportes con un par de Higgs y sin tripletes, el Higgs cae en H1 y H3, sin top cúbico. **La salida condicional de Astra (R2442) sigue abierta:** faltan los cocientes N8/S1 en G2F6, G4F4 y H1H7.
+- **M28 = cuerda 122, en reserva (R9973 a R9975, R9978).** n = (1, −1, r)x, F = (1, 1, 0)x, ν = (√2, −√2, −r)x, G1 = √2 x, r² = 2√2: F = D = 0 en forma cerrada, W hasta orden cuatro. Un par de Higgs con N4 ajustado, triplete más ligero 6,5·10⁻³ M_s, tres familias. Charm/top 0,05–0,7. Sobrantes de los 45: Δb = (19, 21, 22), masa necesaria > 1 % de M_s y disponible 10⁻⁵–10⁻⁴. Paridad de materia rota.
+- **R9976.** Con W cuadrático en los adjuntos y sin fuente de los 16, F = 0 con dos direcciones independientes deja al menos dos adjuntos sin masa. Por eso interesa **un solo** adjunto.
+- **207, en reserva (R9977).** F ≠ 0 a sexto orden.
+
+**Filtros más débiles en lo anterior** (lista, sin rehacer): R8010, 27 de 40 lecturas sin la regla del momento derecho; R8012, recuento por carga, giro y momento H; términos de seis campos o más de `flavor-forces` y recuentos «por cargas» de R9552 y R9933. En la clase de (⅓,⅓,⅓) los acoplos de tres y cuatro campos sí son exactos, y T1 a T3 pasaron la regla.
+
+## 371. R9930 a R9938: los datos de los quarks en c 5, y por qué cae M25
+
+Informe: `flavor-forces.md`. Continúa la sección 365.
+
+- **a 17 (R9930, R9931).** R2437 y R2438 rehechos desde los valores neutros. Nueve signos físicos (rango 27 de 36); el ajuste sobrevive en 5 clases de 511.
+- **M25, a 58 y b 55 a 11/3 (R9932), corrige R9551, R9552 y R9895.** Los (1,2)₀ y los (1,1)±½ llenan el 4 y el 4̄ del SU(4) que confina: sin masa libre, solo la escala común, con aporte 6 − 12/2 = 0. Fallan por 10,6. *No revisado a k_Y = 8/3 (M20, b 17, c 49).*
+- **c 5, A₁, 14/3 (R9934).** Diez números pedidos y obtenidos, un complejo elegido; ΣF² + D² = 1,9·10⁻⁵³. Reservados: up 0,097 g en el primer ajuste (falla), leptones de tamaño equivocado.
+- **Mismo punto (R9935, R9937).** Fuerzas: faltan 7,6 a 1/α = 3. Como mucho cinco de seis parejas d ligeras con N0c ≠ 0. u e d: 0,6 g; u d d y QQ~d permitidos. El número bariónico de R9892 es de la versión A₁ + A₃ + A₃.
+- **Peso medio (R9936).** Las demás parejas, entre 0,26 y 0,95 M_s.
+- **Ingrediente (R9938, *heurístico*).** Tres parejas Q espejo a 10¹¹ GeV suben la cota de las d a 5·10¹³ GeV.
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M27 | candidato | R9846, R9847; color sin decidir |
+| (105, 121, 183); tres familias con escalares impares a (1/6, 1/6, 1/3); (216, 242, 133) torsión 0 | apartado | R9844; R9843; paridad que impide las masas |
+| ocho SU(5) con tres 10 de la lista corregida | abierto | sin estudiar |
+| M26 | apartado | R9970, R9972; R2442 abierta |
+| M28 y 207 | en reserva | R9974, R9975; R9977 |
+| 120, 209, 122b; SU(5) × SU(2), 12 espectros | abierto | vacíos sin estudiar |
+| E₆ n.º 1 | apartado | ningún término cúbico |
+| Tercio con tres medias vueltas | descartado para tres familias | R9918 |
+| M25; a 58 y b 55 (11/3) con SU(4) entero | descartado | R9932 |
+| a 58 y b 55 con ese SU(4) roto; c 28, a 66, b 38 | en reserva | R9933, R9936 |
+| c 5 (A₁) | en reserva, banco de pruebas de los quarks | R9934, R9935 |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -7063,7 +7116,9 @@ Informe: `origin-25.md`. **La prueba de completitud falló** (65 de 200 desplaza
 
 ## Siguiente paso
 
-**Lo primero (viabilidad conjunta, secciones 365 y 366; `flavor-forces`, en marcha).** En M25, c 28, c 5 (A₁), a 58 y b 55 (11/3), a 66 y b 38: ajustar los quarks con F = 0 y D = 0, y **en ese mismo punto** correr las fuerzas con las masas de las parejas de más y calcular los acoplos QQ~d, QLd y u d d de la pareja d ligera. **(Relaciones)** Buscar en otras clases (Z₆-II, Z₃ × Z₆) una cuerda en la que D = 0 apague todo campo con número bariónico sin dejar parejas cargadas sin masa: un programa lineal por cuerda. **(Origen, `four-planes`, en marcha)** Qué cargas, k_Y, familias y masas salen juntas del intercambio de los cuatro planos en una cuerda explícita de cuatro dimensiones. **(Sin supersimetría, `nosusy-sixth`, en marcha)**
+**Lo primero (sin supersimetría, sección 369; `m27-higgs`, en marcha).** En M27, seguir la pareja de Higgs de potencia 3 fuera del origen: energía a un lazo y masas de los 21 escalares con color y los 28 cargados sobre esa dirección. Decide si el color y la carga aguantan y a qué escala. **(Clase de nivel 3, sección 370)** Los dos espectros SU(5) × SU(2) con un solo 24, desplazamientos 219 y 221 con torsión (24, 12): antes de buscar vacío, top cúbico con la regla exacta, restos del 24 por encima del 1 % de M_s, y dobletes y tripletes con F = 0. **(Con supersimetría, sección 371; `sixth-susy`, en marcha)** Tres familias netas de Q con alguna pareja Q espejo, k_Y ≤ 11/3 y las d sin acoplo a u e. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7. **(En marcha, sin conclusiones)** `relations-17`.
+
+Anteriores (29 de diciembre, primera entrada):  **Lo primero (viabilidad conjunta, secciones 365 y 366; `flavor-forces`, en marcha).** En M25, c 28, c 5 (A₁), a 58 y b 55 (11/3), a 66 y b 38: ajustar los quarks con F = 0 y D = 0, y **en ese mismo punto** correr las fuerzas con las masas de las parejas de más y calcular los acoplos QQ~d, QLd y u d d de la pareja d ligera. **(Relaciones)** Buscar en otras clases (Z₆-II, Z₃ × Z₆) una cuerda en la que D = 0 apague todo campo con número bariónico sin dejar parejas cargadas sin masa: un programa lineal por cuerda. **(Origen, `four-planes`, en marcha)** Qué cargas, k_Y, familias y masas salen juntas del intercambio de los cuatro planos en una cuerda explícita de cuatro dimensiones. **(Sin supersimetría, `nosusy-sixth`, en marcha)**
 
 Anteriores (28 de diciembre, decimoquinta entrada; las partes de D = 6 y D = 8, aparcadas por orden del dueño): **Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(Giros, sección 364)** Pendientes a un lazo de (105,121,183): primero el plano de ⅓, con los elementos 1, h, g³ y hg³; después las potencias 2, 3 y 4. **(En marcha, sin conclusiones)** `origin-25`.
 

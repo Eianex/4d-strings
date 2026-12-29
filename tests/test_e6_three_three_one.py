@@ -5520,3 +5520,73 @@ def test_r10080_r10168_stored_data_of_integration_51():
     reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
     for name in ("m1-joint", "su5su2-b", "nosusy-flipped", "su5su2", "m27-higgs", "m1-exact"):
         assert "ntegración 51" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10020_r10229_stored_data_of_integration_52():
+    """Integration 52: M30, the protected classes of M14, light masses and the wanted symmetry."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    # R10020 to R10023: funnel, first-order ranks and the forces with every mass fixed
+    six = _stored("sixth_susy")
+    assert six["funnel E8xE8xE6"]["three net complete families"] == 0
+    assert six["funnel N(E6^4)-A2 (shifts V)"]["three net complete families"] == 2592
+    ranks = {s["label"]: s["ranks"] for s in six["strings"]}
+    assert ranks == {"S1": [1, 1, 1], "S2": [1, 0, 1], "S3": [1, 0, 1], "S4": [1, 0, 0]}
+    assert six["strings"][0]["V"] == [0, 23, 37, 3, 15]
+    misses = six["forces with all masses fixed by the vacuum, misses in 1/alpha"]
+    assert min(abs(x) for x in misses["S1"]["best"]) > 2
+    # R10120 to R10123: classes 61 and 69 of M14 with every field on
+    orders = _stored("m14_vacuum_orders")
+    for name in ("class 61, every field on", "class 69, every field on"):
+        r = orders[name]
+        assert r["extra U(1) left (acting on matter, all)"] == [0, 0]
+        assert r["fields on"] == r["fields that D = 0 keeps on"]
+    classes = _stored("m14_vacuum_classes")
+    found = {s["key"]: s["higgs"][0] for s in classes["sets of M14"]}
+    assert found["class 61, all 46"]["ranks (u, d, e)"] == [3, 3, 1]
+    assert found["class 69, all 44"]["ranks (u, d, e)"] == [2, 2, 1]
+    assert all(h["seesaw rank"] == 1 for h in found.values())
+    table = [t for v in classes["characters"].values() for t in v["table"]]
+    assert sum(t[-1] for t in table) == 489 and max(sum(t[1:5]) for t in table) == 10
+    assert not any(t[1:4] == [3, 3, 3] for t in table)
+    # R10125 to R10127
+    control = [r for r in _stored("m14_vacuum_control") if r["every pair of"] == "Q"]
+    assert control and all(r["result"] == "no set" for r in control)
+    runs = [r for r in _stored("m14_vacuum_search")["runs"] if r["run"] == "full"]
+    assert len(runs) == 5 and all(r["result"] == "none" for r in runs)
+    points = _stored("m14_vacuum_points")
+    assert all(float(d["V"]) < 1e-138 for d in points["class 61, families, H_u 68.1"]["draws"])
+    # R10220, R10226, R10228, R10229: powers of m_S / M
+    light = _stored("light_masses_classes")
+    rows = [(k, r) for k, v in light["strings"].items() for r in v["rows"]]
+    one = [x for x in rows if max(map(max, x[1]["powers of the masses"].values())) <= 1]
+    safe = {(k, r["character"]): r for k, r in one if r["p of the d exchange"] >= 1}
+    assert [len(rows), len(one), len(safe)] == [348, 40, 4]
+    r61 = safe["40658D881442", 61]
+    powers = {"up": [0, 0, 0], "down": [0, 0, 0], "leptons": [0, 1, 1]}
+    assert r61["powers of the masses"] == powers
+    assert [r61["least k of udd"], r61["least k of QdL"]] == [1, 0]
+    whole = dict.fromkeys(powers, [0, 0, 0])
+    assert safe["16379E18B17C", 1]["powers of the masses"] == whole | {"down": [0, 0, 1]}
+    m1 = light["M1 sets of m1-joint"]
+    charged = [max(max(s["powers of the masses"][k]) for k in powers) for s in m1]
+    assert len(m1) == 80 and min(charged) == 2
+    assert sum(s["least k of udd"] == s["least k of QdL"] == 9 for s in m1) == 53
+    # R10223: the bound on lambda' from the limits used by the line (GeV)
+    assert abs(8e-33 * 4e17 * 5e11 / 1.6e-3 - 1) < 0.01
+    # R10180 to R10182: a neutral mu asks for B t whole
+    b = {"5/3": 4, "2": 162, "8/3": 22, "3": 54, "11/3": 28, "14/3": 34, "17/3": 10}
+    assert [k for k, x in b.items() if (Fraction(x, 3)).denominator == 1] == ["2", "3"]
+    algebra = [x for x in _stored("target_symmetry_algebra") if not x["pairs"]]
+    small = {(x["N"], x["t"], x["SU(5) form"]) for x in algebra if x["N"] <= 6}
+    assert small == {(4, "1/2", True)} and {x["kY"] for x in algebra} == set(b)
+    assert {x["kY"] for x in algebra if x["N"] == 9} == {"2", "3"}
+    # R10189, R10191
+    scan, nine = _stored("target_symmetry_scan"), _stored("target_symmetry_order9")
+    assert len(scan) == 217 and not any(x["good"] for x in scan)
+    assert len(nine) == 47 and {x["whole-number problem"] for x in nine} == {"unsat"}
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    names = "sixth-susy m14-vacuum light-masses target-symmetry m1-joint controlled-sets"
+    for name in names.split():
+        assert "ntegración 52" in (reports / f"{name}.md").read_text(encoding="utf8")

@@ -506,9 +506,9 @@ Energía 3·10⁻¹⁴⁰, comprobada con otro programa del mismo autor. El equi
 Apartado este conjunto, no el modelo: deja una pareja de partículas con color de pocos GeV, que los aceleradores ya habrían visto.
 Su equilibrio es bueno: mandan los números conocidos y aguanta términos de diez campos. Es un choque que se repite en lo mirado de M1: con el top directo, o queda una pareja casi sin masa o no aparece equilibrio. Otro conjunto de 32 campos deja también dos parejas casi sin masa; la contradicción que se había señalado en sus números era solo el error de tres integrales.
 
-@m1clases|x551D40|condition|S|C|Las 80 maneras completas de encender campos en M1, por sus cargas|80 conjuntos: 15 con dos neutrinos, 21 con mezcla de quarks, 2 con las dos cosas, 0 con todo|29 dic|agents/opus-5.5-high/reports/m1-joint.md; R10164-R10167
+@m1clases|x551D40|condition|S|C|Las 80 maneras completas de encender campos en M1, por sus cargas|80 conjuntos: 15 con dos neutrinos, 21 con mezcla de quarks, 2 con las dos cosas, 0 con todo|29 dic|agents/opus-5.5-high/reports/m1-joint.md; R10164-R10167; agents/opus-5.5-high/reports/light-masses.md; R10226
 Resultado: ninguna da a la vez dos neutrinos ligeros con masa, quarks que se mezclan y tres familias completas. Por eso M1 deja la lista de candidatos.
-La simetría que mantiene ligero un solo Higgs reparte las familias en clases distintas, y al separarlas borra masas o mezclas. No depende de ningún número sorteado. Deja dos pruebas de un segundo para cualquier otra cuerda, antes de buscar equilibrio: que dos quarks dobles compartan clase, y que puedan pesar dos neutrinos sin que sobre ninguno derecho. Los 80 salen de una lista más larga que no se recorrió entera, y los puntos antiguos de M1 no están en ella. No está calculado qué añadiría romper la supersimetría. Un autor.
+La simetría que mantiene ligero un solo Higgs reparte las familias en clases distintas, y al separarlas borra masas o mezclas. No depende de ningún número sorteado. Deja dos pruebas de un segundo para cualquier otra cuerda, antes de buscar equilibrio: que dos quarks dobles compartan clase, y que puedan pesar dos neutrinos sin que sobre ninguno derecho. Los 80 salen de una lista más larga que no se recorrió entera, y los puntos antiguos de M1 no están en ella. Romper la supersimetría sí permite la masa de los dos neutrinos, pero un quark up y un leptón se quedan demasiado ligeros en los 80 (29 de diciembre). Un autor.
 
 @xC14n25|xC14C91|vacuum|R|C|M4 con 25 campos: solo tres familias y un Higgs|10 ecuaciones; 8 de 8 sorteos; hasta trece campos|27 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8190; agents/opus-5.5-high/reports/m4-exact.md; R8145; R8147
 En reserva: equilibrio con tres familias, un par de Higgs y ninguna partícula de más ligera. Pero sus fuerzas fallan por 8, y ni con las mejores masas pesadas bajarían de 1,8.
@@ -542,17 +542,29 @@ La fórmula coincide con una cuenta directa hecha con otro programa. Se ha retir
 Apartado, no descartado: con la protección exacta del protón y campos pequeños, las dos condiciones de equilibrio se excluyen. Con campos grandes no está decidido.
 Código C20-D627C772. En las listas juntaba la protección del protón, el top directo, cargas en equilibrio y masas con las que las fuerzas encajarían (fallo 0,23, límite 0,5), pero no se pueden usar a la vez. La imposibilidad es una prueba con números enteros, dada su lista de partículas. La razón corta: la protección obliga a encender un campo, que apaga a otros dos, y entonces otros dos quedan obligados y rompen el equilibrio. Es un defecto de M13: de los 34 modelos guardados con esa protección, los otros 33 no lo tienen. Entre sus partículas de más hay un triplete débil, que antes llamamos octeto por error.
 
-@x40658D|w13|model|K|C|Modelo 40658D|14 parejas de más; tres de tipo Q|27–29 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8190; R8194; R8260; R8261; agents/opus-5.5-high/reports/top-recheck.md; R10060; R10062; R10063
-Candidato, y hoy el primero de la lista: equilibrio que vale con términos de cualquier longitud, top directo y fuerzas que se juntan. Le faltan el protón y las familias ligeras.
-Sus tres parejas de tipo Q son las que ayudan a unir las fuerzas. Conserva sus tres acoplos directos para el top con la regla completa. De 485 simetrías miradas en cinco modelos, las dos únicas que dejan pesar a las tres familias y quitan la vía rápida del protón son suyas (clases 61 y 69); en ninguna de las dos hay todavía un equilibrio con su materia. Se está mirando cuántas fuerzas de más quedan en ellas y qué parejas no pueden pesar. Le falta también la prueba que ha apartado a M1: si sus quarks pueden mezclarse y si pesan dos neutrinos. Sin conclusiones todavía.
+@x40658D|w13|model|R|C|Modelo 40658D|14 parejas de más; tres de tipo Q|27–29 dic|agents/opus-5.5-high/reports/m14-vacuum.md; R10120-R10129; agents/opus-5.5-high/reports/light-masses.md; R10220-R10225; R10227; agents/opus-5.5-high/reports/controlled-sets.md; R8190; R8194; R8260; R8261; agents/opus-5.5-high/reports/top-recheck.md; R10060; R10062; R10063
+En reserva: puede proteger al protón del todo, pero entonces el electrón, el muon y dos neutrinos se quedan sin masa, y no se ha encontrado un equilibrio con toda la materia.
+Fue el primero de la lista hasta el 29 de diciembre. Tiene un equilibrio que vale con términos de cualquier longitud, top directo y quarks que se pueden mezclar, pero ahí el protón se rompe muy deprisa. De 485 simetrías miradas en cinco modelos, dos (clases 61 y 69) prometían arreglarlo. La 61 lo hace, y a cambio borra masas; la 69 falla en las dos cosas. Romper la supersimetría devuelve la masa al electrón y al muon, y trae de vuelta la rotura del protón. No está cerrado: hay más simetrías sin mirar.
 
-@x40658Da|x40658D|vacuum|K|C|El equilibrio de 21 campos de M14|una sola ecuación con términos; energía menor que 10⁻¹¹⁶|27–29 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8191-R8193; R8262; agents/opus-5.5-high/reports/top-recheck.md; R10062; R10066
-Candidato como equilibrio: 11 de 14 parejas pesadas, Higgs ligero sin ajustar y un top directo. Como universo falla: el protón se rompería unos 22 órdenes demasiado deprisa.
-Las otras 21 ecuaciones posibles no aparecen nunca: 19 con una prueba de números enteros y 2 según un programa. Los dos números de tres campos que se suponían distintos de cero están ya calculados, y lo son. También lo es el término que rompe el protón: ese fallo es real. Las fuerzas encajan con un fallo de 0,27, pero se han ajustado moviendo 14 direcciones libres: no es una predicción. Quedan dos pares de Higgs ligeros y solo pesa una familia.
+@x40658Da|x40658D|vacuum|R|C|El equilibrio de 21 campos de M14|una sola ecuación con términos; energía menor que 10⁻¹¹⁶|27–29 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8191-R8193; R8262; agents/opus-5.5-high/reports/top-recheck.md; R10062; R10066
+En reserva. Como equilibrio es bueno: 11 de 14 parejas pesadas, Higgs ligero sin ajustar y un top directo. Como universo falla: el protón se rompería unos 22 órdenes demasiado deprisa.
+Las otras 21 ecuaciones posibles no aparecen nunca: 19 con una prueba de números enteros y 2 según un programa. Los dos números de tres campos que se suponían distintos de cero están ya calculados, y lo son. También lo es el término que rompe el protón: ese fallo es real. Las fuerzas encajan con un fallo de 0,27, pero se han ajustado moviendo 14 direcciones libres: no es una predicción. Quedan dos pares de Higgs ligeros, solo pesa una familia y solo un neutrino puede recibir masa.
 
 @m14z3|x40658D|condition|A|C|M14 con una simetría exacta de orden 3 que cuide del protón|8 simetrías en dos clases; dos fuerzas de más en las dos|29 dic|agents/opus-5.5-high/reports/top-recheck.md; R10063
 Apartada: protege al protón, pero siempre quedan sin romper dos fuerzas de tipo eléctrico que la materia sí siente.
 En una de las dos clases se quedan además sin masa dos parejas d y una e, con cualquier número de campos encendidos. Mirado por cargas, sin resolver el equilibrio. No cubre las clases 61 y 69, que son simetrías de otro tipo.
+
+@m14c61|x40658D|condition|R|C|La clase 61 de M14: protón a salvo, electrón y muon sin masa|46 campos; las 14 parejas pueden pesar; ningún conjunto con toda la materia|29 dic|agents/opus-5.5-high/reports/m14-vacuum.md; R10120-R10123; R10125-R10128
+En reserva: prohíbe las tres vías más peligrosas del protón, pero solo un leptón cargado recibe masa grande, y no aparece un equilibrio con las tres familias y las parejas de color pesadas.
+La razón es una cuenta de cargas: con esta clase de simetría, si pesan todas las parejas de más, alguna masa de las familias tiene que faltar. Entre 489 simetrías de siete cuerdas no hay excepción. Hay dos equilibrios parciales, con 22 y 25 campos: a los dos les queda una pareja de quarks demasiado ligera. Que no haya un conjunto mejor lo dice un programa con decimales, para campos de hasta 0,35: no es una demostración.
+
+@m14c69|x40658D|condition|A|C|La clase 69 de M14|44 campos; rangos 2, 2 y 1|29 dic|agents/opus-5.5-high/reports/m14-vacuum.md; R10120; R10121
+Apartada: deja sin masa un quark up, uno down y dos leptones, y además no protege al protón.
+Se mide por cargas, así que vale con cualquier número de términos.
+
+@masaproton|x40658D|condition|S|M|La masa del electrón y la vida del protón, atadas|una potencia de la masa de las supercompañeras para las dos; 348 simetrías de siete cuerdas|29 dic|agents/opus-5.5-high/reports/light-masses.md; R10220-R10225; R10228
+Resultado: en M14 lo que da masa al electrón y al muon al romper la supersimetría abre también la rotura del protón, y al mismo orden.
+Que las dos aparezcan juntas es una cuenta de cargas. Los tamaños son estimaciones, inciertas en cien o mil veces. Queda una ventana estrecha si se eligen a mano unos cinco números, para acertar cuatro: es un ajuste. No vale para toda cuerda: de 348 simetrías, cuatro esquivan el choque más directo.
 
 @x40658Db|x40658D|vacuum|A|C|M14 con 26 campos: pesan las 14 parejas, pero no hay equilibrio|ecuaciones cumplidas solo hasta ocho campos|27 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8263
 Apartado este conjunto, no el modelo: desde términos de nueve campos aparecen ecuaciones que no se pueden cumplir.
@@ -574,6 +586,10 @@ Es el mejor situado de los diez de la segunda búsqueda con esas propiedades. La
 En reserva: hay un punto en equilibrio, pero solo pesan 10 de sus 13 parejas y las fuerzas fallan por 2,4.
 Con hasta cuatro campos por masa no puede pasar de 11. Sus fuerzas sí encajarían si todas las parejas pesaran lo adecuado, así que podría volver con términos más largos.
 
+@x16379c1|x16379E|condition|O|C|16379E con otra simetría: solo le falta un quark down|40 campos; tres condiciones de sobra|29 dic|agents/opus-5.5-high/reports/light-masses.md; R10229
+Abierto: por cargas pueden pesar todos los quarks up, todos los leptones cargados y dos neutrinos, pero le sobran tres condiciones para tener equilibrio con todos los campos encendidos.
+Es la mejor de 348 simetrías de siete cuerdas en esa cuenta. Dos vías lentas del protón siguen permitidas. La pregunta pendiente es corta: si alguna parte de sus 40 campos tiene menos condiciones que incógnitas.
+
 @x6B1129|w13|model|O|C|Modelo 6B1129|14 parejas de más|27 dic|agents/opus-5.5-high/reports/controlled-sets.md; R8190
 Abierto: las reglas dejan pesar a 12 de sus 14 parejas, pero el punto hallado no es un equilibrio.
 No se anulan las cargas de las fuerzas ocultas y quedan dos fotones de más. Las fuerzas podrían encajar.
@@ -585,6 +601,14 @@ Energía menor que 10⁻¹¹⁵ con términos de hasta doce campos. Los tamaños
 @protontres|relacion|condition|S|D|Con tres familias, algunas simetrías protegen solas al protón|cinco vías prohibidas; relojes de hasta 72 horas|27 dic|agents/opus-5.5-high/reports/relations-2.md; R8283-R8288; agents/opus-5.5-high/reports/w-minus.md; R8567; R8568; agents/opus-5.5-high/reports/origin-8.md; R8547; agents/opus-5.5-high/reports/relations-3.md; R8440; R8441
 Resultado, y guía: con tres familias con masa y las mezclas medidas, toda simetría exacta que cambie la energía y tenga orden hecho de 2 y 3 prohíbe las cinco vías del protón.
 Pide además neutrinos con masa y nada ligero de más. Entre 2 y 5 familias, solo con tres existe también la protección de una simetría corriente. Es una coincidencia que encaja, no una explicación del tres: usa solo órdenes de 2 y 3, supersimetría y un par de Higgs. Ningún modelo nuestro lo realiza todavía en un equilibrio completo, y ninguna de las 1169 elecciones de Higgs con todas las masas en M1, M2 y M4 permite las mezclas medidas con una simetría exacta. En los giros de orden 3 más sencillos se ha hecho la lista completa y tampoco se cumple. En A₂³ sin media vuelta es imposible, y cabe en una línea: tres pasos del reloj son cero, el Higgs pide que cuatro también lo sean, y entonces uno lo es. Astra ha revisado la regla con su propio cálculo y se mantiene. Avisa de que prohibir esas vías en la energía no hace estable al protón.
+
+@z4rmeta|protontres|condition|S|M|La simetría que haría falta: un cuarto de vuelta para la materia|siete niveles de hipercarga; órdenes hasta 12|29 dic|agents/opus-5.5-high/reports/target-symmetry.md; R10180; R10181; R10183; R10184
+Resultado: la simetría más pequeña que protege al Higgs y al protón sin quitar masas da un cuarto de vuelta a toda la materia, nada a los Higgs y cambia el signo de la energía W.
+Es la que ya se conocía en la bibliografía. Lo nuevo aquí es la tabla: sale lo mismo en los siete niveles de hipercarga mirados. Es un objetivo, no un modelo: M6 la tiene limpia y no tiene equilibrio con ella. Una prueba de segundos: si queda una fuerza oculta pura de tipo E₆, SO(10), SU(2) o SU(4), no puede ser exacta. M30 tiene un E₆.
+
+@novenos|protontres|condition|O|M|Una versión con solo el tres: novenos de vuelta|solo con k_Y = 2 o 3; 47 hipercargas de siete modelos, ninguna|29 dic|agents/opus-5.5-high/reports/target-symmetry.md; R10182; R10190; R10191
+Abierta: existe en el papel sin partículas ligeras de más, y ninguna cuerda mirada la tiene.
+Usa solo el primo 3 y no trata igual a quarks y leptones. Habría que girar un tercio un plano en el que no vivan las familias.
 
 @preciop|relacion|condition|S|M|¿Hay que pagar la protección del protón con materia ligera?|sí en la clase de tres copias iguales; no en A₂³; 72 casos de 21 cuerdas|29 dic|agents/opus-5.5-high/reports/relations-17.md; R9950; R9951; agents/opus-5.5-high/reports/top-recheck.md; R10064; R10065
 Resultado, con dos respuestas: sí cuando las tres familias son copias con las mismas cargas; no cuando cada copia lleva las suyas.

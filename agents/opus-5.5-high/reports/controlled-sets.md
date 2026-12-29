@@ -4,6 +4,8 @@
 
 > **Nota (integración 50, 29 de diciembre de 2026).** Las dos cúbicas de F(89.0) y el cúbico u d d de M14 están ya calculados y **no son cero** (R10062). El equilibrio de 21 campos no depende de ese supuesto, y el fallo del protón es real.
 
+> **Nota (integración 52, 29 de diciembre de 2026).** M14 pasa a **en reserva**. Las clases 61 y 69 permiten matrices completas solo si algunas parejas se quedan fuera de W a mano; cuando W da masa a todas las que puede, los rangos son (3, 3, 1) y (2, 2, 1) (R10121, [m14-vacuum.md](m14-vacuum.md)).
+
 Tarea `controlled-sets`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8190 a R8199 y R8260 a R8265. Sin PR. Un autor.
 Contenido principal: C40 = 40658D881442 (tres familias, 14 pares extra: 2 e, 3 L, 3 Q, 6 d). M4 = C14C91A0588D, M7 = 0EF54B38C4FD, M12 = 681DC3917E31, C16 = 16379E18B17C, C6B = 6B11292C04FB, C69 = 16957C343A8B.
 

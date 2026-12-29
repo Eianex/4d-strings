@@ -1,5 +1,5 @@
 @raiz||question|O|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 3000 resultados registrados|7–29 dic|MANDATE.md; docs/origin/conversacion-original.md
-Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: los que más cerca están son dos candidatos, M14 primero y M2 después, y a los dos les falta algo medido. M1 dejó la lista el 29 de diciembre.
+Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: los que más cerca están son dos candidatos, M30 primero y M2 después, y a los dos les falta algo medido. M1 y M14 dejaron la lista el 29 de diciembre.
 Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
 
 @numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
@@ -445,6 +445,34 @@ Se leyó la hipercarga del modo «volteado», mezclada con otra fuerza. Solo una
 @planotaq|sexto|condition|S|C|¿Toda caída plana acaba en una inestabilidad?|tres clases de parejas; dos acaban en taquión y una sube|29 dic|agents/opus-5.5-high/reports/nosusy-flipped.md; R10107-R10110
 No: en la propia M27 hay una pareja de campos neutros que sube, y en una de sus orientaciones no aparece ningún taquión hasta donde llega la cuenta.
 Las que caen tienen estados ligeros que notan el campo con carga entera; en la que sube, solo con carga 0 o 1/2. Es una lectura de tres casos, no una prueba. No cambia el final de M27, que cae por su Higgs.
+
+@sextosusy|hetero|class|O|C|Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría|2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10020; R10021
+Abierta, y es donde se trabaja ahora: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.
+Red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto.
+
+@m30|sextosusy|model|K|C|Modelo M30|tres familias; k_Y = 3; un up, un down y un leptón pesados; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021-R10024; agents/opus-5.5-high/reports/target-symmetry.md; R10184
+Candidato, y hoy el primero de la lista, porque da una sola familia pesada por su estructura. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido y no tiene equilibrio resuelto.
+Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, apunte a donde apunte el Higgs. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Los puntos probados anulan F solo hasta términos de cinco campos.
+
+@m31|sextosusy|model|R|C|M31|tres familias; k_Y = 3; un up y un leptón pesados|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023
+En reserva: da top y tau directos y tiene menos parejas de más que M30, pero sus fuerzas fallan por unas 5 unidades.
+Desplazamiento (0, 18, 23, 8, 15). Un solo juego de números supuestos en la cuenta de las fuerzas.
+
+@sexotras|sextosusy|model|R|C|Otras dos con un solo quark up pesado|k_Y = 11/3; (3, 10, 23, 8, 23) y (3, 10, 105, 8, 8)|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023
+En reserva: en la primera la hipercarga falla por unas 15 unidades; en la segunda no se han ajustado las fuerzas.
+La primera da top y tau sin bottom; la segunda, solo top.
+
+@sexe8|sextosusy|class|A|C|La misma idea sobre E₈ × E₈ × E₆|1137 desplazamientos; 35 con tres quarks dobles netos|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10020
+Apartada: ninguna de sus cuerdas tiene tres familias completas.
+Lista completa de desplazamientos para un solo giro en ese punto.
+
+@sexz4r|sextosusy|condition|A|C|El cuarto de vuelta exacto en las cuerdas guardadas de esta clase|217 medias vueltas en 113 cuerdas; ninguna sirve|29 dic|agents/opus-5.5-high/reports/target-symmetry.md; R10185-R10189
+Apartado para las guardadas: ninguna media vuelta suya da la simetría buscada con todas las parejas de más pesadas.
+La parte de orden 2 del sexto de vuelta deja quieta la energía W. Haría falta otra media vuelta, que actúe a la vez por los dos lados. No cubre parejas que pesen al romper la supersimetría ni otras redes.
+
+@sexa2|sextosusy|class|O|N|El mismo giro en otro punto del lado derecho, con los planos separados|sin construir|29 dic|agents/opus-5.5-high/reports/target-symmetry.md; R10182; R10186
+Abierta: en ese punto el plano distinto podría dar la versión con novenos de vuelta sin tocar a las familias.
+Es una conjetura. Falta ver si existe un lado izquierdo que encaje.
 
 @ciclo3|hetero|class|A|C|Tres bloques E₆ que se turnan, con tres planos que se turnan|891 cuerdas; 240 con tres familias|29 dic|agents/opus-5.5-high/reports/four-planes.md; R9910-R9913; agents/opus-5.5-high/reports/m26-vacuum.md; R9971; agents/opus-5.5-high/reports/su5su2.md; R10040-R10049; agents/opus-5.5-high/reports/su5su2-b.md; R10080-R10089
 Apartada como base para construir: da cargas enteras, 5/3 y familias de tres en tres, pero ninguna cuerda examinada reúne un charm ligero, el protón a salvo y neutrinos ligeros.

@@ -4,6 +4,8 @@
 
 > **Nota (integración 51, 29 de diciembre de 2026).** Registrado como R10160 a R10168. Recontado desde la tabla guardada: 15, 21, 2 y suma máxima 8. **Precisión:** hay otros seis conjuntos con dos neutrinos por balancín y alguna mezcla, pero dejan un N sin pareja y el tercer neutrino pesaría como un quark. **Alcance:** los 80 conjuntos y los dos de R8031. Los puntos más antiguos de M1, que no están en esa lista, no han pasado estas dos pruebas. M1 queda **en reserva**.
 
+> **Nota (integración 52, 29 de diciembre de 2026).** Con la supersimetría rota, las clases **sí permiten** masa para los dos neutrinos que faltaban. Lo que cierra M1 es otra cosa: un quark up y un leptón cargado cuestan dos potencias de m_S/M, y en ninguno de los 80 conjuntos bastan con una (R10226, [light-masses.md](light-masses.md)). M1 sigue **en reserva**.
+
 Tarea `m1-joint`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10160 a R10168 (R10169 a R10179 libres). Sin PR. Un autor, sin revisar.
 
 M1 = 551D40AD725A. M14 = 40658D881442. «Vev» = campo neutro encendido. «Conjunto» = la lista de campos encendidos. «Dirección plana» = movimiento que conserva F = D = 0. «Pareja extra» = pareja de más, fuera de las tres familias. m_S = masa de las supercompañeras. «Fallo» = mayor error de 1/α entre las tres fuerzas; se tolera 0,5.

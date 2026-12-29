@@ -8,8 +8,9 @@
   m27      the same for M27 (spectrum rebuilt from the stored shifts)
   astra    check of Astra's input of 29 Dec (vacuum -1/6 assumed; order of the spinor lift; units of step 3 for every D >= 4)
   balance  Astra's R2454, preliminary form: the first positive NS fermion mode pays the vacuum, half turns included; which turns allow a massless turned scalar
+  higgs    vector order 6, three turned planes: which turns let power k of the generator hold a massless scalar, and what pays its vacuum
   cache    helicity against q in the pickled spectra of orbit 5 (argument: path of full.pkl, not in the repository)
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | astra | balance | cache FILE
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | astra | balance | higgs | cache FILE
 q = r1 + r2 + r3 (inner H-momentum); a state of common charge q spends q^2/(2m) of its weight there, m inner planes.
 """
 import json
@@ -128,15 +129,17 @@ def s610():
     for f in m.S:
         sca[f["al"], f["c"]] += f["n"]
     show("610", fer, sca)
-    net = {}
+    net, pw = {}, defaultdict(Counter)
     for n, (c, t, h) in {"Q": ((1, 0), 1, 1), "uc": ((-1, 0), 0, -4), "dc": ((-1, 0), 0, 2), "L": ((0, 0), 1, -3), "ec": ((0, 0), 0, 6)}.items():
         x = Counter()
         for s in (1, -1):
             for i in m.pick(m.F, tuple(s * z for z in c), t, s * h):
                 x[m.F[i]["al"]] += s * m.F[i]["n"]
+                pw[n][m.F[i]["a"], m.F[i]["al"]] += s * m.F[i]["n"]
         net[n] = (x[0], x[1])
     print("net number (even half, odd half):", net)
     assert set(net.values()) == {(0, 3)}
+    print("net number by (power, half):", {k: {z: v for z, v in sorted(x.items()) if v} for k, x in pw.items()})
     free = (0, 0)
     for n, A, B in (("up", m.pick(m.F, (1, 0), 1, 1), m.pick(m.F, (-1, 0), 0, -4)), ("down", m.pick(m.F, (1, 0), 1, 1), m.pick(m.F, (-1, 0), 0, 2)), ("electron", m.pick(m.F, free, 1, -3), m.pick(m.F, free, 0, 6))):
         k = Counter((m.F[i]["al"], m.F[j]["al"], abs(m.S[s]["c"])) for i in A for j in B for s in m.cubic(m.F[i], m.F[j]) if m.S[s]["col"] == free)
@@ -177,26 +180,30 @@ def m27():
     lab = [label(p) for p in P]
     sg = 1 if sum(x == ((1, 0), 1, 1) for x in lab) - sum(x == ((-1, 0), 1, -1) for x in lab) == 3 else -1
     names = {"Q": ((1, 0), 1, 1), "uc": ((-1, 0), 0, -4), "dc": ((-1, 0), 0, 2), "L": ((0, 0), 1, -3), "ec": ((0, 0), 0, 6)}
-    net, ix = {}, {}
+    net, ix, pw = {}, {}, defaultdict(Counter)
     for k, (a, b, h) in names.items():
         x = Counter()
         ix[k] = [i for i, z in enumerate(lab) if z == (a, b, sg * h)]
         for i, z in enumerate(lab):
-            x[fer[i][1]] += (z == (a, b, sg * h)) - (z == ((-a[0], a[1]), b, -sg * h))
+            s = (z == (a, b, sg * h)) - (z == ((-a[0], a[1]), b, -sg * h))
+            x[fer[i][1]] += s
+            pw[k][fer[i][0]] += s
         net[k] = (x[0], x[1])
     print("net", n, "number (even half, odd half):", net)
     assert set(net.values()) == {(3, 0)}
+    print("net number by power:", {k: {z: v for z, v in sorted(x.items()) if v} for k, x in pw.items()})
     pos = defaultdict(list)
     for s in sca:
         pos[s[1], *np.round(np.r_[s[2], s[3]], 3) + 0.].append(s)
     for A, B in (("Q", "uc"), ("Q", "dc"), ("L", "ec")):
-        k = Counter()
+        k, z = Counter(), Counter()
         for i, j in product(ix[A], ix[B]):
             f, g = fer[i], fer[j]
             for s in pos.get(((f[1] + g[1]) % 2, *np.round(-np.r_[f[2] + g[2], f[3] + g[3]], 3) + 0.), ()):
                 if (s[0] + f[0] + g[0]) % 6 == 0:
                     k[f[1], g[1], abs(s[4])] += 1
-        print("  tree Yukawas allowed", A, B, "(half, half, |q| of the Higgs):", dict(k))
+                    z[f[0], g[0], s[0]] += 1
+        print("  tree Yukawas allowed", A, B, "(half, half, |q| of the Higgs):", dict(k), " powers (fermion, fermion, Higgs):", dict(z))
 
 
 def astra():
@@ -256,6 +263,43 @@ def balance():
                 assert q <= {0, 1} and 1 in q and (t[2] == H or q == {1})
                 kinds["S = 2M" if a and not b else "S = 1" if b and not a else "both"] += 1
     print("a massless scalar of that kind exists exactly if S = 2M or S = 1:", dict(kinds), "; its common charge is 1 (0 or 1 with a half turn)")
+
+
+def right_scalars(t):
+    """(H-momentum in the inner planes, boson quanta per plane) of all massless NS states without spacetime index, lattice momentum zero."""
+    e0, out = -H + sum(x * (1 - x) for x in t) / 2, []
+    for m in product(range(-2, 3), repeat=3):
+        r = [x + y for x, y in zip(t, m, strict=True)]
+        left = -(sum(x * x for x in r) / 2 + e0)
+        if left < 0:
+            continue
+        steps = [x for x in t for x in ((x, 1 - x) if x else (F(1),))]
+        for n in product(range(7), repeat=len(steps)):
+            if sum(a * b for a, b in zip(n, steps, strict=True)) == left:
+                out.append((tuple(map(str, r)), sum(n)))
+    return out
+
+
+def higgs():
+    found = defaultdict(dict)
+    for k in combinations_with_replacement((1, 2, 3), 3):
+        if np.lcm.reduce([F(x, 6).denominator for x in k]) != 6:
+            continue
+        for power in range(4):
+            t = [min(power * x % 6, -power * x % 6) for x in k]
+            t = [F(x, 6) for x in t]
+            vac = ns(F(0)) + sum(map(ns, t))
+            st = right_scalars(t)
+            # energy zero with vacuum zero: the vacuum (or its zero modes) is the state, nothing positive pays
+            found[power][k] = "none" if not st else "zero vacuum" if vac == 0 else "paid by " + "/".join(sorted({"boson" if n else "fermion" for _, n in st}))
+    for power, x in found.items():
+        print("power", power, {k: v for k, v in x.items() if v != "none"}, " none:", [k for k, v in x.items() if v == "none"])
+    assert {k for k, v in found[1].items() if v != "none"} == {(1, 1, 2), (1, 2, 3)} and found[1][1, 1, 2].startswith("paid") and found[1][1, 2, 3] == "zero vacuum"
+    # half 0 with whole sum: left-handed fermions q = -1/2 in powers 0 to 3 and q = 3/2 in power 0; scalars q = 1 in powers 0 to 3, q = -1 in 0, 3, 4, 5
+    matter = [(a, b, c) for a in range(4) for b in range(a, 4) for c in range(4) if (a + b + c) % 6 == 0]
+    force = [(0, b, c) for b in range(4) for c in (0, 3, 4, 5) if (b + c) % 6 == 0]
+    print("powers (fermion, fermion, Higgs) of a direct coupling, two of matter type:", matter, " one of force type (first):", force)
+    assert all(c for a, b, c in matter + force if 1 in (a, b) or 2 in (a, b))
 
 
 def cache():

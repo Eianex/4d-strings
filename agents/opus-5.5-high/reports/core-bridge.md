@@ -97,6 +97,7 @@ El orden 2 intercambia i y j. El orden 3 recorre los tres. Los números 2, 3 y 6
 ### 3.1. La prueba de g = exp(2πiY)
 
 1. En una hebra de d copias, avanzar una posición es la matriz cíclica de SU(d). Sus valores propios son las d raíces de la unidad. Equivale a un desplazamiento ρ/d, con ρ la suma de pesos fundamentales.
+   *Corrección del 29-12-2026, de Astra (R2452):* con d par la permutación desnuda tiene determinante −1 y no está en SU(d). Hay que tomar el levantamiento con la fase exp(πi/d). Su sexta potencia es central y vale 1 en E8 por la etiqueta que une los factores. El desplazamiento ρ/d y el resto de la prueba no cambian. Que el elemento sea único (también R2452) no hace única la elección de Y para la materia.
 2. Para d = 2, 3 y 6 juntos, el desplazamiento tiene norma 1/8 + 2/9 + 35/72 = 5/6. La energía que añade es 5/12, igual a la de los ciclos.
 3. Sobre las 248 direcciones de E8 el elemento tiene espacios propios de 46, 36, 45, 40, 45 y 36. El 46 es SU(6) × SU(3) × SU(2): 35 + 8 + 3.
 4. Los vectores más cortos de su clase son seis. Cada uno es la hipercarga Y de SU(5): Y² = 5/6, k_Y = 2 × 5/6 = 5/3, y sus valores en E8 son los conocidos (Q 1/6, u −2/3, d 1/3, L −1/2, e 1).
@@ -136,6 +137,8 @@ La hipercarga es el propio elemento que tuerce, y eso tiene un precio: **un esta
 - **Por qué dos bloques.** Cada bloque que comparte las fuerzas añade ±1/6. Con uno no se cancela. Con tres da ±1/6 o ±1/2. Solo dos lo cancelan. El 2 de «dos direcciones» y este 2 coinciden en el reparto de los 24 en bloques de 12 hebras. *Es una coincidencia sugerente, no una deducción de D = 4.*
 - **Por qué da cero.** Cambiar un bloque por otro es una simetría del espectro y manda cada carga a su opuesta. Toda la materia queda emparejada. Es demostración para esta cuerda.
 - **Las cargas sueltas tienen una salida.** Todo estado girado lleva también carga del segundo bloque. Si ese bloque confinara, los compuestos tendrían carga entera. No está demostrado que lo haga, y con toda la materia ligera SU(6) no confina (coeficiente −18).
+
+*Precisión del 29-12-2026 (`core-families`):* el cero es de esta lectura, con el color y la fuerza débil que g deja en los dos bloques. Otras lecturas de la misma cuerda dan 6, 12 o 24 familias con cargas enteras y los mismos niveles. Además, ningún campo ligero une aquí las dos copias de cada fuerza, así que esta lectura no se alcanza con los campos sin masa.
 
 Los niveles (2, 2, 10/3) son los de M1. M1 sí tiene tres familias, así que el cero es de esta cuerda y no de esos niveles.
 

@@ -67,7 +67,13 @@ En 10 dimensiones eso tiene un sentido claro:
 
 Un taquión es una señal de que la cuerda se deshace, como un lápiz de pie sobre la punta. Hay siete cuerdas conocidas de este tipo, con 240, 248, 256, 272, 304, 368 y 496 fuerzas, y 0, 1, 2, 4, 8, 16 y 32 taquiones. Compruébalo con cualquiera: 240 + 8 × 4 = 272. **Solo la de 240 es estable.** La condición, ahí, es la estabilidad.
 
-En 4 dimensiones la cuenta es parecida, 84 más algo positivo. Pero esas fuerzas de más no traen taquiones. La cuerda aguanta. **Así que en nuestro caso falta la causa.** *Las dos cuentas están demostradas a mano; en 4 dimensiones, para una clase de cuerdas.*
+En 4 dimensiones la cuenta es parecida, 84 más algo positivo. Pero esas fuerzas de más no traen taquiones. *Las dos cuentas están demostradas a mano; en 4 dimensiones, para una clase de cuerdas.*
+
+¿Por qué esa diferencia? Una cuerda cerrada tiene dos lados, el de las cargas y el de la materia, y un taquión solo aparece si **los dos** están bajo cero a la vez. Con la media vuelta hay una sola cuerda girada, y su lado de materia está bajo cero: cualquier descuido del otro lado se nota. Con media vuelta y tercio hay cinco cuerdas giradas, y en M50 el lado de materia solo baja en una. Las otras cuatro pueden tener deuda sin que pase nada.
+
+Hicimos la prueba más dura. Miramos 18 cuerdas de la familia de M50 y movimos todo lo que se puede mover sin gastar energía. Siete no se deshacen nunca, y **las siete tienen alguna deuda girada**. M50, que no tiene ninguna, sí se puede deshacer si se encienden ciertos campos cargados. Es como una bola en una hondonada: quieta donde está, con un barranco más allá. *Calculado con la lista completa de esa familia, sin revisar.*
+
+**Así que en 4 dimensiones la estabilidad no es la causa, y seguimos sin tenerla.** Ponemos la condición a mano.
 
 ### 5. ¿Por qué 2 y luego 3?
 
@@ -95,13 +101,13 @@ Aquí toca ser honestos, porque dos argumentos bonitos se han caído.
 |---|---|
 | tres familias y cargas enteras | la hipercarga: sale 17/3 y hace falta cerca de 1,3 |
 | masas directas para quarks y electrón | le sobran 384 partículas cargadas |
-| ningún taquión, sea cual sea el tamaño de lo enrollado | su energía de vacío, 0,013, sigue siendo enorme |
+| ningún taquión, se mueva lo que se mueva de sus campos sin girar; en esto gana a M50 | su energía de vacío, 0,013, sigue siendo enorme |
 
 Es un laboratorio, como M50. Y otras cuerdas nuestras, M30, con un solo quark up pesado, y M51, con la hipercarga en su sitio, **no pueden** cumplir la condición del reparto: su tipo de cuerda pide al menos 22 fuerzas y la condición dejaría 18. No están mal. Es que la ley y los quarks más parecidos a los nuestros salen, por ahora, de cuerdas distintas. Juntarlos es el problema.
 
 **Lo que ponemos a mano**, en resumen: la supercuerda en un lado, las operaciones 2 y 3, y que lo girado empiece en cero. Que el espacio esté entre las direcciones quietas es un hecho observado.
 
-**Qué viene.** Buscar qué obligaría a empezar en cero en 4 dimensiones. Y mirar si alguna hija de M52 tiene una hipercarga creíble.
+**Qué viene.** Buscar otra causa para empezar en cero en 4 dimensiones. Comprobar si M52 descansa en el fondo de un valle o en lo alto de una silla de montar. Y mirar si alguna hija de M52 tiene una hipercarga creíble.
 
 ## 29 de diciembre (decimosexta entrada): por qué no caben más de 24, 8 y 2 direcciones de espacio
 

@@ -89,8 +89,8 @@
     "R11390-R11392",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado: un estado del lado de las cargas que empiece bajo cero solo puede añadir fuerzas. En 10 dimensiones es estabilidad; en 4 falta la causa.",
-   "text": "Las siete cuerdas conocidas de 10 dimensiones con el signo cumplen la primera cuenta, y solo SO(16) × SO(16) no tiene taquión. E₈ × E₈ y SO(32) con supersimetría no son rivales: en ellas el signo no toca las cargas. En 4 dimensiones se ha demostrado para el signo y un tercio en los tres planos, y comprobado en 705 + 64 casos. No elige las dimensiones: el orden 9 deja 56 fuerzas, también en 4. M30, M31, M51 y la cuerda de la hipercarga nunca pueden cumplirlo, porque la cuenta dejaría 18 fuerzas y tienen 22 como poco. No es un defecto suyo."
+   "reason": "Resultado: un estado del lado de las cargas que empiece bajo cero solo puede añadir fuerzas. En 10 dimensiones eso es la estabilidad; en 4, no.",
+   "text": "Las siete cuerdas conocidas de 10 dimensiones con el signo cumplen la primera cuenta, y solo SO(16) × SO(16) no tiene taquión. E₈ × E₈ y SO(32) con supersimetría no son rivales: en ellas el signo no toca las cargas. En 4 dimensiones se ha demostrado para el signo y un tercio en los tres planos, y comprobado en 705 + 64 casos. No elige las dimensiones: el orden 9 deja 56 fuerzas, también en 4. M30, M31, M51 y la cuerda de la hipercarga nunca pueden cumplirlo, porque la cuenta deja 18 fuerzas, en fracciones exactas, y tienen 22 como poco. No es un defecto suyo."
   },
   {
    "id": "leycamino",
@@ -157,9 +157,11 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Por qué lo girado empezaría en cero en cuatro dimensiones?",
-   "cases": "en 10 es la estabilidad; en 4 no se conoce causa",
+   "cases": "en 10 es la estabilidad; en 4 no lo es, ni la energía, ni las menos fuerzas",
    "dates": "29 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-rank.md",
+    "R11465-R11472",
     "agents/opus-5.5-high/reports/core-least.md",
     "R11428",
     "R11430",
@@ -171,7 +173,7 @@
     "R11326"
    ],
    "reason": "Abierta: es la condición que sostiene los tres pasos, y en el tercero la ponemos nosotros.",
-   "text": "Se refiere al lado de las cargas y a la pareja cuerda y operación. En 4 dimensiones, los estados que empezarían bajo cero no son taquiones y la cuerda aguanta. Tampoco gastar menos energía lo explica. M30, M43 y la cuerda de la hipercarga no la cumplen y no son por eso inestables. En marcha, sin conclusiones: si la estabilidad, mirada en todos los tamaños del espacio enrollado, lo pide."
+   "text": "Se refiere al lado de las cargas y a la pareja cuerda y operación. Un taquión pide que los dos lados bajen de cero en la misma clase; en 10 dimensiones el derecho baja en la única que hay, y en 4 en una o dos de cinco. De 18 cuerdas como M50, las 7 estables en todas partes tienen todas algo girado bajo cero. Tampoco gastar menos energía lo explica. M30, M43 y la cuerda de la hipercarga no la cumplen y no son por eso inestables."
   },
   {
    "id": "leyordenes",
@@ -440,19 +442,21 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M52, los ángulos de la ley con una vuelta de más",
-   "cases": "tres familias; sin taquión a ningún tamaño; k_Y = 17/3; energía +0,013; 384 partículas cargadas de más",
+   "cases": "tres familias; sin taquión en ningún punto de sus campos sin girar; k_Y = 17/3; energía +0,013; 384 partículas cargadas de más",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-nine.md",
     "R11365",
     "R11366",
     "R11369",
+    "agents/opus-5.5-high/reports/core-rank.md",
+    "R11468",
     "agents/opus-5.5-high/reports/core-tension.md",
     "R11329",
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva, como laboratorio: tres familias con cargas enteras y el techo de cuatro dimensiones, pero la hipercarga sale en 17/3 y hace falta cerca de 1,3.",
-   "text": "Giro (7, 1, 2)/6: son 1/6, 1/6 y 1/3 con una vuelta entera de más, que rompe la supersimetría. Un bloque E₈ gira con la hipercarga y el otro como en M50. Fuerzas SU(6)² × SU(3) × SU(2)³ y 668 fermiones. En un sitio hay Higgs y masas directas de up, down y electrón. El tres está permitido, no obligado: otros sitios dan 1, 4, 5 o 6. Su energía a un lazo no depende del toro y es la menor de las calculadas enteras en su lista. No sabemos si está publicada. En marcha, sin conclusiones: sus hijas con una línea de orden 3."
+   "text": "Giro (7, 1, 2)/6: son 1/6, 1/6 y 1/3 con una vuelta entera de más, que rompe la supersimetría. Un bloque E₈ gira con la hipercarga y el otro como en M50. Fuerzas SU(6)² × SU(3) × SU(2)³ y 668 fermiones. En un sitio hay Higgs y masas directas de up, down y electrón. El tres está permitido, no obligado: otros sitios dan 1, 4, 5 o 6. Su energía a un lazo no depende del toro y es la menor de las calculadas enteras en su lista. No sabemos si está publicada. Falta saber si su punto simétrico es un mínimo a un lazo. En marcha, sin conclusiones: sus hijas con una línea de orden 3."
   },
   {
    "id": "m50",
@@ -474,10 +478,13 @@
     "agents/opus-5.5-high/reports/core-zero.md",
     "R11288",
     "R11289",
+    "agents/opus-5.5-high/reports/core-rank.md",
+    "R11470",
+    "R11471",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "En reserva: es el laboratorio de la ley, no un modelo de nuestro mundo. Toca el techo de cuatro dimensiones. Falla en las fuerzas y en la hipercarga.",
-   "text": "Es la cuerda SO(16) × SO(16), conocida desde 1986, enrollada con un tercio de vuelta en los tres planos y en los dos bloques E₈. Coincide con una publicada en 2014 (arXiv:1407.6362). No tiene supersimetría ni taquión a primer orden para ningún tamaño del toro. Sus copias netas salen de tres en tres. Lo que falla: SU(6) × SU(6) en vez de color y fuerza débil solos, k_Y = 17/3 y no 5/3, y una energía de vacío a un lazo de +0,116 en unidades de la cuerda, con la intensidad de la cuerda sin fijar. Aquí la materia paga 0 y no 1/6."
+   "reason": "En reserva: es el laboratorio de la ley, no un modelo de nuestro mundo. Toca el techo de cuatro dimensiones. Aviso: tiene un taquión en parte de sus campos cargados. Falla en las fuerzas y en la hipercarga.",
+   "text": "Es la cuerda SO(16) × SO(16), conocida desde 1986, enrollada con un tercio de vuelta en los tres planos y en los dos bloques E₈. Coincide con una publicada en 2014 (arXiv:1407.6362). No tiene supersimetría ni taquión a primer orden para ningún tamaño del toro. Corregido: sí aparece uno si se encienden ciertos campos cargados que no cuestan energía. No sabemos si algo la empuja hacia allí. Sus copias netas salen de tres en tres. Lo que falla: SU(6) × SU(6) en vez de color y fuerza débil solos, k_Y = 17/3 y no 5/3, y una energía de vacío a un lazo de +0,116 en unidades de la cuerda, con la intensidad de la cuerda sin fijar. Aquí la materia paga 0 y no 1/6."
   },
   {
    "id": "m50hija",
@@ -26036,6 +26043,11 @@
    "a": "leymenos",
    "b": "leycuerda",
    "label": "su suma es 4, no 1"
+  },
+  {
+   "a": "leybajocero",
+   "b": "m50",
+   "label": "no tiene nada girado bajo cero y aun así puede hacerse inestable"
   },
   {
    "a": "m52",

@@ -188,3 +188,8 @@ R11432 a R11439 quedan libres.
 **Mapa.** M50: **laboratorio**, sin cambio. M30, M51: sin cambio de estado; no pueden cumplir «nada bajo cero».
 
 **Siguiente paso.** Calcular el número fijo de cada giro derecho de la lista de `core-complete` (con y sin toro girado a la izquierda) y compararlo con el rango. Es una cuenta de minutos por giro y dice, sin hacer listas, en qué clases de cuerdas puede cumplirse la condición del techo. Si en ninguna con k_Y = 5/3 se puede, hay que soltar «empezar en cero» y buscar la ley en otra parte.
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+- El número 18 de R11426 y R11427 es ya una fracción exacta (`core-rank`, R11461), y vale también para los demás toros mirados con signo y tercio (R11462).
+- La causa del paso 3 no es la estabilidad, ni siquiera pedida en todos los puntos (R11470, R11472).

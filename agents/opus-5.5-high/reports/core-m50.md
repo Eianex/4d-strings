@@ -213,3 +213,8 @@ R11112 a R11119 quedan libres.
 - El cero de los sectores girados está demostrado a un lazo (`core-zero`, R11282).
 - La tabla de la sección 5 tomaba dos clases por fila. Faltan +0,0303 y +0,1212 en (−1/6, 0) y +0,1189 en (0, −1/3), en M_s⁴ (R11289).
 - Al integrar se han repetido `count` y `core_m50_energy.py`; `one`, `survivors`, `two` y `check`, no.
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+- **Precisión (`core-rank`, R11470, R11471):** M50 no tiene taquión a ningún tamaño del toro, pero sí en algún punto de sus campos cargados sin girar (líneas de Wilson continuas).
+- El mínimo de R11109 es respecto al toro. No está calculado si los campos cargados empujan hacia esa zona.

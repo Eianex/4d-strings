@@ -531,6 +531,7 @@
 ~leymenos|m30|nunca puede cumplirlo
 ~leymenos|m51|nunca puede cumplirlo
 ~leymenos|leycuerda|su suma es 4, no 1
+~leybajocero|m50|no tiene nada girado bajo cero y aun así puede hacerse inestable
 ~m52|leyordenes|una de las dos con tres familias
 ~m52|m50|comparten el giro de un bloque
 ~leycuatro|leyorden48|otros controles sin ningún 3

@@ -8,7 +8,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **La idea.** Dividir 24 entre las maneras de cerrar la cuerda era una cuenta. Ahora se puede contar con energía, vibración a vibración, y se ve qué hace cada una. La condición de fondo sigue puesta por nosotros: que toda clase girada empiece en energía cero.
 
-Un autor por informe, sin revisión externa. Al integrar se han rehecho aparte, con otro programa corto, el balance, las cuentas de fuerzas, la escalera y la prueba del orden 9.
+Un autor por informe, sin revisión externa. Al integrar se han rehecho aparte, con otro programa corto, el balance, las cuentas de fuerzas, la escalera, la prueba del orden 9 y en qué clases baja de cero el lado derecho.
 
 **1. El balance (R11380 a R11389).** Una vibración corriente tiene energía −1/24 aunque esté en reposo. Sumemos la de **una** vibración en todas las maneras de cerrar la cuerda:
 
@@ -33,9 +33,18 @@ En planos, dos vibraciones cada uno, se ve todavía mejor. Hay 12. Para subir de
 **2. ¿Por qué empezar en cero? (R11420 a R11431).** Un estado de ese lado que empiece bajo cero **solo puede añadir fuerzas**, nunca quitarlas. Así que «nada girado bajo cero» es lo mismo que «quedarse con las menos fuerzas», a igualdad de dimensión, operación y líneas.
 
 - **En 10 dimensiones hay una causa: la estabilidad.** Fuerzas = 240 + 8 × (número de taquiones). Se cumple en las siete cuerdas conocidas con el signo; la de 240 no tiene ninguno. E₈ × E₈ y SO(32) con supersimetría no compiten aquí: en ellas el signo no actúa sobre las cargas.
-- **En 4 falta la causa.** Fuerzas = 84 + términos positivos, pero esos estados bajo cero no son taquiones y no estropean la cuerda.
+- **En 4 la estabilidad no es la causa (R11460 a R11472).** Fuerzas = 84 + términos positivos. Un taquión necesita que bajen de cero **los dos lados** de la misma cuerda girada. En el paso 2 el lado derecho baja en la única clase girada que hay. En el paso 3, en una o dos de cinco. Las otras quedan sin vigilar.
 
-*Demostrado a mano para el signo y para signo con tercio en los tres planos, y comprobado estado a estado en 705 + 64 casos.* No elige la dimensión: el orden 9 deja 56 fuerzas, también en 4 dimensiones. Elegir además las líneas con esa regla llevaría hacia 16 fuerzas, sin color.
+Lo hemos probado de la forma más exigente: pedir que no haya taquión en **ningún** punto, encendiendo también los campos cargados que no cuestan energía (*líneas de Wilson continuas*). En la clase de M50 hay 18 cuerdas sin taquión a ningún tamaño del toro:
+
+| de esas 18 | cuántas | ¿algo girado bajo cero? |
+|---|---|---|
+| tienen taquión en algún punto | 11, **entre ellas M50** | no en M50 ni en su compañera |
+| son estables en todas partes | 7 | **sí, en todas** |
+
+La estabilidad elige aquí justo lo contrario. **«Empezar en cero» sigue impuesto en el tercer paso.** Ya se han probado como causa la energía, las menos fuerzas y la estabilidad, y ninguna lo explica. *Calculado con la lista completa de esa clase; un autor. No cubre los campos de los puntos fijos.*
+
+*Lo de las menos fuerzas está demostrado a mano para el signo y para signo con tercio en los tres planos, y comprobado estado a estado en 705 + 64 casos.* No elige la dimensión: el orden 9 deja 56 fuerzas, también en 4 dimensiones. Elegir además las líneas con esa regla llevaría hacia 16 fuerzas, sin color.
 
 **3. Por qué primero el 2 y luego el 3 (R11360 a R11367).** Un primo nuevo multiplica las maneras de cerrar por 1 + p. Uno repetido, solo por p.
 
@@ -58,14 +67,15 @@ Una línea de orden 3 podría salvar al orden 9. Está sin mirar.
 - **El número de familias no favorece al 3 (R11260 a R11271).** Con una sola operación sobre E₈ × E₈ no sale tres ni con tercios (9, 10, 12, 18…) ni con cuartos de vuelta (2, 4, 5, 6, 8…). Con un ingrediente más sale con los dos. Hay una cuerda de cuartos de vuelta, **sin ningún 3**, con tres familias, cargas enteras, ningún quark doble de más y color y fuerza débil separados. *Un solo programa.* Falla en la hipercarga, 17/3. Sirve de control.
 - **Que los puntos fijos no pesen no lo pide ningún dato (R11368 a R11371).** Lo retiramos. Lo que se mide es la energía total, y en M50 el peso es 0 y el total +0,116, enorme. En los órdenes 8 y 9 y en M52 pasa al revés: el peso es toda la energía y no es cero.
 - **«Una familia pesada y dos ligeras» no sale de la ley (R11400 a R11410).** La ley lo permite. En M30 tiene una causa clara: el quark pesado viene de una fuerza SU(9) que el tercio parte en tres grupos, y 1/3 + 1/3 + 1/3 = 1 cierra una masa. Los ligeros vienen de una fuerza E₆ donde todos los trozos de un tercio llevan color, y un Higgs no lo lleva. Pero es cosa de M30 y pocas más. En la lista de las 441 cuerdas, un solo quark puede pesar en 48 de 3388 lecturas; el azar daría 66.
-- **M30, M31, M51 y la cuerda de la hipercarga no pueden tocar el techo.** Sin nada bajo cero tendrían 18 fuerzas, y su tipo de cuerda obliga a 22 como poco. *Calculado con sumas cortadas.* No es un defecto suyo. Dice que tocar el techo y tener la hipercarga en 5/3, como M51, ha salido hasta ahora en cuerdas distintas.
+- **M30, M31, M51 y la cuerda de la hipercarga no pueden tocar el techo.** Sin nada bajo cero tendrían 18 fuerzas, y su tipo de cuerda obliga a 22 como poco. *Fracciones exactas.* Lo mismo pasa, con signo y tercio, en los demás toros mirados: en el tercer paso tiene que girar también el lado de las cargas (R11461, R11462). No es un defecto suyo. Dice que tocar el techo y tener la hipercarga en 5/3, como M51, ha salido hasta ahora en cuerdas distintas.
 
-**5. M52, laboratorio (R11365).** Sus ángulos son los de la ley, 1/6, 1/6 y 1/3, con una vuelta entera de más que rompe la supersimetría. Un bloque de cargas gira con la hipercarga y el otro como M50. Tres familias, cargas enteras, masas directas de up, down y electrón, y ningún taquión sea cual sea el tamaño del toro. Energía +0,0132, la menor de las calculadas enteras. **Falla la hipercarga: 17/3, cuando hace falta cerca de 1,3.** Le sobran 384 partículas cargadas.
+**5. M52, laboratorio (R11365).** Sus ángulos son los de la ley, 1/6, 1/6 y 1/3, con una vuelta entera de más que rompe la supersimetría. Un bloque de cargas gira con la hipercarga y el otro como M50. Tres familias, cargas enteras, masas directas de up, down y electrón, y ningún taquión en ningún punto de sus campos sin girar, con líneas de Wilson continuas incluidas (R11468). M50 no puede decir lo mismo. Energía +0,0132, la menor de las calculadas enteras. **Falla la hipercarga: 17/3, cuando hace falta cerca de 1,3.** Le sobran 384 partículas cargadas.
 
 **6. Lo que corregimos.**
 
 | decíamos | es |
 |---|---|
+| M50 no tiene taquión | no lo tiene a ningún tamaño del toro, pero sí con algunos de sus campos cargados encendidos (R11470, R11471) |
 | solo el 2 × 3 deja los puntos fijos sin peso | solo si el signo es un paso propio: M52 también es 2 × 3 y pesa 0,0132 |
 | la cadena que llega al 2 × 3 pidiendo peso cero | ese paso no tiene respaldo observado; queda pedir que se toque el techo, impuesto |
 | la cuerda de orden 9 deja separados el color y la débil, y puede competir | así leída tiene cero familias |
@@ -74,11 +84,11 @@ Una línea de orden 3 podría salvar al orden 9. Está sin mirar.
 | la causa del único up pesado de M30, contada como pista de la ley | vale para M30, no en general; y el filtro que proponíamos falla si no se fija antes la paridad |
 | «nada bajo cero = menos fuerzas», visto solo en listas (R11390, R11391) | demostrado para órdenes 2, 3 y 2 × 3 con un tercio en los tres planos; en los demás sigue siendo una lista |
 
-**Lo que queda abierto**, en este orden: qué obliga a que las clases giradas empiecen en cero en 4 dimensiones; qué hecho medido, si alguno, pide el 3; una cuerda en el techo con la hipercarga buena; y el orden 9 con una línea. En marcha, sin conclusiones: `core-m52`, las hijas de M52, y `core-rank`, si la estabilidad explica el cero del tercer paso.
+**Lo que queda abierto**, en este orden: qué obliga a que las clases giradas empiecen en cero en 4 dimensiones, si no es la estabilidad; si el punto simétrico de M52 es un mínimo a un lazo; qué hecho medido, si alguno, pide el 3; una cuerda en el techo con la hipercarga buena; y el orden 9 con una línea. En marcha, sin conclusiones: `core-m52`, las hijas de M52; `core-chain`, la ley enunciada de una vez; y `core-min`.
 
 **Estado.** Candidatos, sin cambio: M43, el mejor situado, M30 y el equilibrio de M2. En reserva como laboratorios: M50 y M52. Apartadas: las cuerdas de orden 8 y 9 sin líneas y la de cuartos de vuelta, como control. Ninguna está viva.
 
-*Registro: 61 resultados nuevos (R11260 a R11271, R11360 a R11371, R11380 a R11393, R11400 a R11410 y R11420 a R11431) y notas en veintiuno anteriores; ninguno cae. Detalle técnico: secciones 440 a 446 de `notes/e6-transposition-331.md`.*
+*Registro: 74 resultados nuevos (R11260 a R11271, R11360 a R11371, R11380 a R11393, R11400 a R11410, R11420 a R11431 y R11460 a R11472) y notas en veinticuatro anteriores; ninguno cae. Detalle técnico: secciones 440 a 446 de `notes/e6-transposition-331.md`.*
 
 ## 29 de diciembre de 2026 (decimosexta entrada) · Hay un techo para el espacio: como mucho 24, 8 y 2 direcciones en los tres pasos, y cada techo lo toca una cuerda de verdad. No es todavía una ley: el techo depende de condiciones que ponemos nosotros
 
@@ -159,7 +169,7 @@ Entre las 441 cuerdas, cinco con tres familias cumplen la regla del cuanto medid
 |---|---|
 | no hay versión de 24, 8 y 2 que no dependa de la escritura | la hay para las direcciones reales, como techo (`core-one`, sección 9) |
 | M50, sin saber si está publicada y sin energía de vacío | publicada; +0,116 a un lazo, con la intensidad libre |
-| «sin taquión a ningún tamaño» | vale para M50, no para sus hijas de tres familias |
+| «sin taquión a ningún tamaño» | vale para M50, no para sus hijas de tres familias (precisado en la decimoséptima entrada: M50 sí lo tiene con campos cargados encendidos) |
 | un número impar de planos basta para que la energía girada sea cero (`core-zero`) | no basta: con los órdenes 8 y 9 no se anula (R11321) |
 | la tabla de energías de `core-m50` | faltaban tres valores; ahora cubre las 705 (R11289) |
 | toda la materia, a un cuanto del suelo (R11230); los quarks de M51 no pagan 1/6 (R11231) | depende de la cuerda madre elegida |

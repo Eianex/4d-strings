@@ -6792,7 +6792,7 @@ def test_r11100_r11350_stored_data_of_integration_63():
     assert set(point["proton"]["invariant factors"]) == {1}
 
 
-def test_r11260_r11431_stored_data_of_integration_64():
+def test_r11260_r11472_stored_data_of_integration_64():
     """Integration 64: balance of energy, ladder of ceilings, fewest forces, families."""
     import ast
     import re
@@ -7008,3 +7008,35 @@ def test_r11260_r11431_stored_data_of_integration_64():
     # R11405, R11406: rows of the counts
     assert sum((2496, 48, 31, 813)) == sum((2410, 66, 50, 862)) == 3388
     assert sum((123, 86, 62, 19)) == 290
+
+    # R11465: right side by the eight turned fermions; how many turned classes go below zero
+    def right_floor(turn, n, k):
+        a, b, c = (F(k * v, n) for v in turn)
+        spins = [(a + b + c) / 2, (a - b - c) / 2, (-a + b - c) / 2, (-a - b + c) / 2]
+        return (
+            sum(x % 1 * (1 - x % 1) for x in (a, b, c)) / 2
+            - sum(x % 1 * (1 - x % 1) for x in spins) / 2
+        )
+
+    def low(turn, n):
+        found = {k: right_floor(turn, n, k) for k in range(1, n)}
+        return {k: e for k, e in found.items() if e < 0}
+
+    assert low((2, 0, 0), 2) == {1: F(-1, 2)}
+    assert low((2, 2, 2), 6) == {3: F(-1, 2)} and low((2, 2, 2), 4) == {2: F(-1, 2)}
+    assert low((7, 1, 2), 6) == {1: F(-1, 6), 5: F(-1, 6)}
+    assert low((9, 3, 2), 8) == dict.fromkeys((1, 3, 5, 7), F(-1, 8))
+    assert low((10, 2, 4), 9) == dict.fromkeys((1, 2, 4, 5, 7, 8), F(-1, 9))
+    assert not any(low(t, 6) for t in ((1, 1, 2), (1, 2, 3), (8, 2, 2)))
+    # R11463, R11471: the lattice example and the explicit point
+    assert 9 * F(2, 9) / 2 - 1 == 0 and 22 + 6 + 6 == 34
+    assert F(13, 6) / 4 / 2 - F(1, 2) == F(-11, 48)
+    # R11470: stored list, stable everywhere exactly when the still part is 2 or more
+    rows = re.findall(
+        r"forces (\d+), .*?still part of the charge ([\d/]+): tachyon somewhere (\w+);"
+        r".*?nothing below zero (\w+)",
+        Path("agents/opus-5.5-high/data/core_rank.txt").read_text(encoding="utf-8"),
+    )
+    assert len(rows) == 18 and all((F(s) < 2) == (t == "True") for _, s, t, _ in rows)
+    assert Counter(t for _, _, t, _ in rows) == {"True": 11, "False": 7}
+    assert [(f, t) for f, _, t, z in rows if z == "True"] == [("84", "True")] * 2

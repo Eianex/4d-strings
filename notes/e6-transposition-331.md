@@ -8364,26 +8364,45 @@ V = a v + b, con v el volumen interno y b el peso de los puntos fijos.
 - **CORRECCIÓN del filtro de las líneas (R11408):** sin fijar antes la paridad descarta 122 cuerdas que sí tienen un solo up pesado.
 - Bottom en la línea del top, tau en otra (R11409). El charm de M30 pide uno de siete campos ocultos, encendido muy poco (R11410; tamaño, estimación).
 
-## 446. La ley, estado a 29 de diciembre (integración 64)
+## 446. La estabilidad no sustituye a «nada girado bajo cero» en el paso 3 (R11460 a R11472)
+
+`core_rank.py`. Un taquión pide que los dos lados estén bajo cero en la misma clase.
+
+| giro | clases en que baja la derecha | sin taquión a ningún tamaño del toro | de ellas, nada bajo cero a la izquierda |
+|---|---|---|---|
+| signo, D = 10 | 1 de 1 | – | equivalentes (R11421) |
+| (2, 2, 2)/6, la de M50 | g³, −1/2 | 18 | 2 |
+| (7, 1, 2)/6, la de M52 | g y g⁵, −1/6 | 11 de 58 | 2 |
+| con supersimetría | ninguna | – | no dice nada |
+
+- **Líneas de Wilson continuas, clase (2, 2, 2)/6 (R11469, R11470).** Hay taquión en algún punto si y solo si la porción quieta de la carga en la clase del signo puede medir menos de 2. 11 de las 18 lo tienen, M50 (6, 6) y (4, 5) incluidas, con porción 1. Las 7 estables en todas partes, (0, 0), (0, 3), (1, 2), (1, 8), (1, 8′), (7, 8) y (7, 8′), tienen todas alguna clase bajo cero.
+- **Punto explícito en M50 (R11471).** p_R² = 13/6 solo con el toro; escalando por 1/2 el impulso derecho, 13/24, y la energía de los dos lados es 13/48 − 1/2 = −0,229.
+- **M52 (R11468).** La derecha solo baja donde giran los tres planos: sin impulso derecho, nada depende de los campos sin girar. No tiene taquión en ese espacio. No cubre los campos de los puntos fijos.
+- **Giro solo a la derecha (R11461, R11462).** Número fijo exacto: 34 para (1, 1, 1)/3 en E₆; como mucho 18 en las demás redes de la lista, con rango 22. Con 2 × 3 no se toca nunca el techo. La lista de redes no está demostrada completa.
+- **El caso de 34 (R11463).** A₂¹² menos un A₂, ρ/3 en nueve de los once: 9 × 2/9 = 2, energía cero; 22 + 6 + 6 = 34.
+- El techo no prefiere ni excluye la supersimetría (R11464). Ningún giro de tres planos con los primos 2 y 3, hasta orden 24, tiene la derecha bajo cero en todas las clases (R11466).
+- **Veredicto (R11472):** la condición sigue impuesta. Falta saber si en M50 los campos cargados empujan hacia el taquión: daría una vida finita, no una inconsistencia.
+
+## 447. La ley, estado a 29 de diciembre (integración 64)
 
 | paso | impuesto | observado | deducido | contraejemplo o fallo |
 |---|---|---|---|---|
 | 1. 24 ÷ 1 | cuerda bosónica | – | 1 = 24 × 1 × 1/24 | taquión |
 | 2. 24 ÷ (1 + 2) | supercuerda a la derecha; signo | espín 1/2 | 240 fuerzas ⟺ clase del signo en cero ⟺ sin taquión | en D = 9 hay menos de 240 |
-| 3. 24 ÷ [(1 + 2) × (1 + 3)] | tercio en todo lo interno; **clases giradas en cero, sin causa** | hay espacio | un plano quieto de 12; 84 fuerzas | orden 9: D = 4 y 56 fuerzas; M30, profundidad 4 |
+| 3. 24 ÷ [(1 + 2) × (1 + 3)] | tercio en todo lo interno; **clases giradas en cero, sin causa: ni energía, ni menos fuerzas, ni estabilidad** | hay espacio | un plano quieto de 12; 84 fuerzas | orden 9: D = 4 y 56 fuerzas; M30, profundidad 4; (0, 3), estable en todas partes con −1/3 y 174 fuerzas |
 | 4. D = 4 | un giro, supersimetría a la derecha (R10729) | materia distinta de su antimateria | D = 4 | – |
 
 | cuerda | estado | motivo |
 |---|---|---|
 | M43, M30, M2 | candidatos | sin cambio; el botón del mapa, en M43 |
-| M50, M52 | en reserva, laboratorios | tocan el techo; 17/3 |
+| M50, M52 | en reserva, laboratorios | tocan el techo; 17/3; M50 con taquión en parte de sus campos cargados, M52 sin ninguno |
 | órdenes 8 y 9 sin líneas | apartadas | sin tres familias (R11363, R11364) |
 | orden 4 sobre E₇² × SO(8)² | apartada, control | 17/3 |
 | M51, 43, exp(2πiY) | en reserva | sin cambio |
 
 ## Siguiente paso
 
-**Lo primero (la causa del cero en el tercer paso; `core-rank`, en marcha, sin conclusiones).** ¿Qué obliga a que las clases giradas empiecen en cero en D = 4? En D = 10 es la estabilidad (R11421). Aquí un estado bajo cero no es taquión en el punto simétrico; falta mirar todos los tamaños y líneas. **(Un techo con hipercarga; `core-m52`, en marcha, sin conclusiones)** Las líneas de orden 3 de M52 con nada bajo cero, y su k_Y. **(Orden 9, libre, corta)** Su única línea de orden 3: si sale tres, la frase de la sección 442 cae. **(Número fijo por giro, libre, minutos)** El de cada giro derecho de `core-complete` frente a su rango: dice en qué clases cabe tocar el techo. **(Orden 4, libre)** Otro programa para el contraejemplo, desde la red E₇² × SO(8)². **(M30, libre)** Qué suma por líneas da el tres en su clase, donde no viene de un multiplete.
+**Lo primero (M52, libre).** La masa a un lazo de sus campos sin girar y sin masa: si su punto simétrico es un mínimo o una silla. Es la única cuerda del techo con tres familias y sin taquiones cerca. **(La causa del cero en el tercer paso, libre, en papel)** Descartadas la energía, las menos fuerzas y la estabilidad (R11430, R11393, R11472). **(La ley en un solo enunciado; `core-chain`, y `core-min`, en marcha, sin conclusiones)** **(Un techo con hipercarga; `core-m52`, en marcha, sin conclusiones)** Las líneas de orden 3 de M52 con nada bajo cero, y su k_Y. **(Orden 9, libre, corta)** Su única línea de orden 3: si sale tres, la frase de la sección 442 cae. **(Orden 4, libre)** Otro programa para el contraejemplo, desde la red E₇² × SO(8)². **(M30, libre)** Qué suma por líneas da el tres en su clase, donde no viene de un multiplete.
 
 Anteriores (29 de diciembre, decimosexta entrada): **Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
 

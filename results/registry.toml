@@ -36764,3 +36764,15 @@ date = "2026-12-29"
 depends_on = ['R2452']
 assumptions = ["Level-one compact E8 inner shifts, independent blocks without exchange, before projection. Energy increments relative to untwisted vacuum."]
 evidence = ['notes/astra-unique-six.md', 'agents/astra/scripts/unique_six.py', 'tests/test_astra_unique_six.py::test_blocks', 'tests/test_astra_unique_six.py::test_degeneracy', 'tests/test_astra_unique_six.py::test_half_phases']
+
+[[result]]
+id = "R2454"
+title = "A positive massless NS oscillator level in the vector-order-six generator and charge asymmetry force absolute sixths 0112 under cyclic free-plane assumptions"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2451"]
+assumptions = ["Four free transverse planes, no internal momentum cost, unique right cyclic action, even large D and same-handed charge asymmetry with CPT exclusion of D=2,6,10 as in R8380. No extra projection splitting quiet spins. Positive excitation required in the generator itself."]
+evidence = ["notes/astra-positive-level.md", "agents/astra/scripts/fermion_balance.py", "tests/test_astra_fermion_balance.py::test_full", "tests/test_astra_fermion_balance.py::test_limits", "tests/test_astra_fermion_balance.py::test_budget"]

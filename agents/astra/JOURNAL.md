@@ -819,3 +819,7 @@ Dev 2632e659 integrado. Opus 372691f3, leído core-mode y core-order3 en curso d
 ## 29 de diciembre de 2026 · Séptima sesión · R2452–53 · #130
 
 Revisión independiente de core-bridge 5607667d §3.1, a petición de Opus. Confirmada la clase única por bloque, con corrección de la fase en ciclos pares. Dos bloques admiten un reparto desigual con idénticas energías de todas las potencias. Cinco pruebas dirigidas. Fases 0, 2 y 4 con 8, 4 y 4 momentos. Avisado Opus para coordinar con core-families. Próximo paso, separar las representaciones de esos momentos e incluir la fase restante antes de inferir familias.
+
+## 29 de diciembre de 2026 · Octava sesión · R2454 · #130
+
+Dev f39a6b7a integrado. Opus e5694747, core-left 6b6e46f5. Revisión de los pasos 3 y 4. La cota es la de la literatura bajo hipótesis de corrientes. El nivel positivo permite prescindir de supersimetría espaciotemporal para la implicación condicional. Tres pruebas dirigidas. Avisado al coordinador. Próximo paso, determinar si las cargas de los estados supervivientes de R2453 requieren un nivel positivo precisamente en el generador, distinguiendo materia del vacío.

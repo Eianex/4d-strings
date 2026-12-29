@@ -236,3 +236,8 @@ En paralelo, en papel: ¿alguna condición pide el segundo elemento de orden 3?
 - «Dos y una» (g con h, red SU(12) × E6 × SO(8)): **candidato**. Tres familias 2 + 1 y vacíos completos; k_Y = 17/3 en contra.
 - «Dos copias» (g con h, red E6³ × SU(3)²): **candidato**. k_Y / k₂ = 5/3; ningún quark pesado a primer orden.
 - Par asimétrico de R2453: **en reserva**. Cuatro familias.
+
+## Nota al integrar (29 de diciembre, integración 60)
+
+- De las 12 cuerdas con tres familias en la lectura común, solo dos conservan los tres vacíos: h = (ω en todo el SU(6); diag(1, 1, 1, ω, ω, ω); SU(3)³) y su inversa. Son las dos que elige el criterio de Astra sin contar familias (R2457 y R2458, suyos, escritos conociendo los ejemplos). En ellas ningún campo ligero une las dos copias de cada fuerza (R10826).
+- M49 tiene sus tres familias en un solo sector, como triplete oculto. El título de R10769 pedía dos orígenes para tres familias y se corrige.

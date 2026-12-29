@@ -1,6 +1,109 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, duodécima entrada): lo que nos dicen un electrón, un quark y un positrón sobre las dimensiones
+## Lo último (29 de diciembre, decimotercera entrada): por qué tres direcciones que giran pagan una que está quieta
+
+**En una frase.** Una dirección que no gira debe energía, una que gira un tercio de vuelta devuelve justo la tercera parte, y por eso de cada cuatro queda una quieta: de 8 quedan 2, y salen las 4 dimensiones; lo que aún no sabemos es quién obliga a girar.
+
+### 1. Lo que debe una dirección quieta
+
+Una vibración cuántica nunca está del todo parada: le queda la mitad de su frecuencia. Una dirección de la cuerda vibra con frecuencias 1, 2, 3, 4… Su energía mínima es la mitad de esa suma.
+
+La suma no acaba nunca. Los físicos se quedan con la parte que no depende de cómo se corte, y para una escalera que empieza en a y sube de uno en uno hay una regla:
+
+a + (a + 1) + (a + 2) + … → −1/12 + a × (1 − a) ÷ 2
+
+Probemos con a = 1. El segundo término es 1 × 0 = 0. Queda −1/12, y la mitad es **−1/24**. Es la deuda de siempre.
+
+Desde el paso 2, cada dirección lleva un compañero, un fermión, con frecuencias 1/2, 3/2, 5/2… Con a = 1/2 la regla da −1/12 + 1/8 = 1/24, y la mitad es 1/48. Los fermiones cuentan con el signo cambiado: **−1/48**.
+
+Sumamos: 1/24 + 1/48 = 2/48 + 1/48 = 3/48 = **1/16**. Es lo que debe una dirección quieta.
+
+### 2. Lo que devuelve una dirección que gira
+
+Imagina que, al dar una vuelta a la cuerda, el plano en que vibra ha girado un tercio de vuelta. La onda ya no encaja como antes. Sus frecuencias se corren: ahora la escalera empieza en 1/3 (y para la otra mitad de las ondas, en 2/3, que da lo mismo).
+
+- **La vibración.** Con a = 1/3: 1/3 × 2/3 ÷ 2 = 1/9, y −1/12 + 1/9 = 1/36. La mitad es **+1/72**.
+- **El compañero.** Su escalera empezaba en 1/2 y se corre un tercio: 1/2 − 1/3 = 1/6. Con a = 1/6 la regla da −1/12 + 5/72 = −1/72. La mitad, con el signo cambiado, es **+1/144**.
+
+Han salido solos los dos números raros de la fórmula del proyecto. Y con signo **más**: esta dirección ya no debe, devuelve. 1/72 + 1/144 = 2/144 + 1/144 = 3/144 = **1/48**.
+
+### 3. Por qué tres pagan una
+
+Compara. Una quieta debe 1/16. Una girada devuelve 1/48. ¿Cuántas giradas hacen falta para pagar una quieta?
+
+(1/16) ÷ (1/48) = **3**
+
+Tenemos 8 direcciones. Las repartimos en grupos de una quieta y tres giradas:
+
+- cada grupo tiene 1 + 3 = 4 direcciones;
+- 8 ÷ 4 = 2 grupos;
+- **2 direcciones quietas** y 6 que giran.
+
+Con las 2 de siempre, el tiempo y la dirección de la marcha: 2 + 2 = **4**. La fórmula del proyecto era 2 + 24 ÷ [(1 + 2) × (1 + 3)]. El (1 + 2) dice cuánto pesa cada dirección con su compañero. El (1 + 3) dice en qué grupos se reparten.
+
+¿Pasaría con otro giro? Con media vuelta, una girada devuelve la deuda entera. Con un cuarto, nada. Con un quinto, ya no devuelve: debe. **Solo el tercio devuelve justo un tercio.** *Es una cuenta exacta; la hemos rehecho a mano.*
+
+### 4. Qué es nuestro y qué es del mundo
+
+La cuenta dice qué pasa **si** la cuerda gira tercios. No dice que tenga que hacerlo. Ese giro lo ponemos nosotros, y hay cuerdas de cuatro dimensiones que giran cuartos de vuelta y también tienen materia.
+
+Lo que sí es del mundo: un electrón y un positrón de la misma mano sienten fuerzas distintas. Si quedaran más planos quietos, cada partícula aparecería con las dos manos y las mismas cargas, y eso no se ve. Con el giro de tercios y ese hecho, salen cuatro dimensiones. Sin suponer supersimetría, la pareja entre partículas que nadie ha observado.
+
+### 5. ¿Y el 2?
+
+El 2 ya trabajó una vez: trajo a los compañeros. Pero en la ley aparece también un coste de 1/6, y 6 es 2 × 3. ¿Cómo se juntan?
+
+Lo ha visto **Astra**. Busca una operación que, hecha dos veces, dé el giro de tercios. En cada plano solo hay dos opciones:
+
+- girar 1/6, porque 1/6 + 1/6 = 1/3;
+- girar 1/3, porque 1/3 + 1/3 = 2/3, que es un tercio en sentido contrario.
+
+Pide además que al repetirla seis veces todo vuelva a su sitio, **también los espines**. Un espín gira la mitad que una flecha. Hagamos la cuenta con tres planos.
+
+| giros | suma | mitad (espín) | seis veces |
+|---|---|---|---|
+| 1/6, 1/6, 1/6 | 1/2 | 1/4 | 1,5 vueltas: no vuelve |
+| **1/6, 1/6, 1/3** | 2/3 | 1/3 | **2 vueltas: vuelve** |
+| 1/6, 1/3, 1/3 | 5/6 | 5/12 | 2,5 vueltas: no vuelve |
+
+Queda uno. Su energía es −1/2 + (2/3) ÷ 2 = −1/6: el 1/6 de la ley sale, no se pone. *Demostrado, con esas dos peticiones.* Que la naturaleza las haga sigue siendo una suposición.
+
+Hay otra pista, en las fuerzas. El color va con el 3 y la fuerza débil con el 2. Dentro del bloque matemático donde caben todas, la operación más corta que las deja separadas se repite cada seis veces, y es la hipercarga, la carga que conocemos. Es bonito, pero hay cuerdas con nuestras cargas que no la usan.
+
+### 6. Las tres familias
+
+El electrón tiene dos hermanos más pesados, el muón y el tau. Los quarks, igual. Son las tres **familias**.
+
+**Primer intento.** Usamos solo la operación de la ley. Las familias salen de 6 en 6: 6, 12, 18…
+
+**Segundo intento.** Añadimos otra operación que se repite cada 3 veces y solo toca las cargas. La llamamos h. Con ella hay cuerdas con **tres** exactas. Dos son buenos laboratorios:
+
+- **M48** tiene dos familias con las mismas cargas ocultas y una distinta. Solo la distinta recibe masa directa. Se parece a lo que vemos, una pesada y dos ligeras. Falla en otra cosa: la hipercarga sale demasiado floja.
+- **M49** tiene la hipercarga bien. Sus tres familias son como los tres colores de una fuerza que no vemos. Pero ningún quark de mano izquierda recibe masa directa.
+
+*Calculado con dos programas del mismo autor.* **h la hemos elegido nosotros** entre 441 maneras: no hemos explicado el tres. Astra ha escrito un criterio que elige h sin mirar las familias, y acierta. Lo escribió después de ver los ejemplos, así que aún no cuenta como predicción.
+
+### 7. ¿Se nota en las masas?
+
+El giro de la ley tiene dos planos que giran igual y uno distinto. Por eso las copias de una partícula salen en **pareja** o **sueltas**. De ahí salen dos reglas:
+
+- una de la pareja no puede juntarse con una suelta: nada dice cuál de las dos elegir, y la masa es cero;
+- pareja con pareja da **dos masas iguales**.
+
+¿Explica eso una pesada y dos ligeras? Lo permite, no lo obliga. En M30, el quark doble pesado es el suelto. En M43 ocurre lo contrario: pesan los dos de la pareja, y saldría un quark charm tan pesado como el top. *Regla exacta mientras no se enciendan campos que también vayan en pareja.*
+
+### 8. ¿Qué podría desmentirlo?
+
+Hoy, ningún experimento. Hemos buscado una predicción que valga para toda cuerda con este giro y no la hemos encontrado. El protón es el ejemplo: una cuerda le deja abierta una vía peligrosa para desintegrarse y otra, con el mismo giro, se la cierra. No haberla encontrado no demuestra que no exista.
+
+### 9. Lo que corregimos
+
+- Decíamos que la naturaleza escogería el giro con la energía de vacío más baja. **Lo retiramos.** La misma cuerda, escrita de otra manera, da otro número.
+- Decíamos que toda la materia paga 1/6. Eso necesita supersimetría. Sin ella, quarks y electrones no pagan nada y el 1/6 lo paga el Higgs, y no siempre. Tampoco un top tan pesado obliga al Higgs a nacer donde se paga.
+
+**Qué viene.** Cuatro preguntas, en orden. ¿Quién obliga a girar un tercio? ¿Por qué se le une el 2? ¿Por qué existe h? ¿Y cómo se hicieron enormes las dos direcciones quietas?
+
+## 29 de diciembre (duodécima entrada): lo que nos dicen un electrón, un quark y un positrón sobre las dimensiones
 
 **En una frase.** Tres cosas que se ven en cualquier laboratorio de partículas bastan para bajar de 26 a 10 y a 4 dimensiones dentro de una cuerda cerrada; aún no sabemos qué obliga al último detalle.
 

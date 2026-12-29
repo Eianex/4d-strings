@@ -220,3 +220,8 @@ El paso 5 ya no usa «el vacío más bajo». Usa tres hipótesis: el elemento m�
 R10892 a R10899 quedan libres.
 
 **Siguiente paso.** En M30 y M43, marcar cada Q, u y d como de pareja o suelto, y ver si el campo pesado de cada tipo es el suelto y si alguna pareja recibe dos masas iguales. Después, qué campo encendido rompe A4 y a qué orden da masa a la pareja. Es una cuenta corta con datos guardados y daría relaciones sin coeficientes sorteados.
+
+## Nota al integrar (29 de diciembre, integración 60)
+
+- Precisión de `core-pairs` (R10964): «una familia pesada y dos ligeras es lo natural» necesita además que Q y u no vayan los dos en pareja con un Higgs suelto. M43 es el contraejemplo. El reparto lo permite, no lo obliga.
+- La lectura de `core-top` (R10928) no necesita el orden 6 para tener 1/72 y 1/144: ya están en la parte de orden 3.

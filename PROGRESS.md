@@ -33,6 +33,7 @@ La cuenta del tercer paso cierra en el punto 4: (1/2) ÷ 3 = 1/6, y (1/6) ÷ (1/
 
 - **Los pasos 1 a 4 no la usan** (R10909). *Demostrado a mano sobre resultados anteriores.*
 - **El paso 5 tampoco la necesita. Este resultado es de Astra (R2454).** Pide un giro de orden seis, un estado sin masa que gaste una vibración positiva, y materia distinta de su antipartícula. Entonces solo queda (1/6, 1/6, 1/3). El orden seis y ese estado siguen puestos a mano: ese estado no es el quark, y ninguna condición de consistencia lo exige.
+- **¿Hay algo observado detrás?** Un Higgs ligero casi basta: si nace en el sector girado, sin momento interno ni vibraciones de bosón, obliga a que el coste sea 1/6 (R10911). El hueco es que puede nacer en otro sitio, como los de M27 que más bajan. Que no tenga masa es además una suposición: sin supersimetría, la primera corrección cuántica se la da.
 - **Lo que se pierde:** ya no toda la materia cuesta 1/6. Lo paga el Higgs, y solo si une dos partículas que vienen de la misma mitad de la cuerda (R10903). En M27 ocurre siempre. En el modelo 610, siete de los ocho contactos directos del quark up usan un Higgs que no gasta nada (R10906). Ahí la regla falla.
 - El fermión sin masa no fija por sí solo el número de direcciones: su energía es cero gire como gire (R10900).
 
@@ -62,7 +63,7 @@ La cuenta del tercer paso cierra en el punto 4: (1/2) ÷ 3 = 1/6, y (1/6) ÷ (1/
 
 **Cómo se sigue.** ¿Qué se notaría en la naturaleza si 1/48 no estuviera partido en 1/72 y 1/144? Si nada lo nota, la ley termina en el paso 4 (`core-split`). Y buscar tres familias rompiendo el intercambio de los dos bloques (`core-families`). Las dos en marcha, sin conclusiones.
 
-*Registro: 60 resultados nuevos (R10780 a R10793, R10800 a R10812, R10840 a R10849, R10860 a R10871 y R10900 a R10910) y notas en otros doce. Detalle técnico: secciones 411 a 416 de `notes/e6-transposition-331.md`.*
+*Registro: 62 resultados nuevos (R10780 a R10793, R10800 a R10812, R10840 a R10849, R10860 a R10871 y R10900 a R10912) y notas en otros doce. Detalle técnico: secciones 411 a 416 de `notes/e6-transposition-331.md`.*
 
 ## 29 de diciembre de 2026 (undécima entrada) · La ley 26 → 10 → 4, leída en fuerzas: el 2 separa la débil, el 3 separa el color, y los dos juntos son la hipercarga. Faltan las tres familias
 

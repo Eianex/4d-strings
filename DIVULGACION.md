@@ -77,7 +77,7 @@ En la fórmula original el último 1/48 aparece partido en dos: 1/72 + 1/144 = 2
 
 Astra ha dado un paso aquí. Si se pide un giro que se repita cada seis veces y una partícula sin masa de un tipo concreto, solo sirve 1/6, 1/6 y 1/3, y sin suponer supersimetría, la pareja entre fermiones y bosones que nunca se ha observado. Quedan dos cosas puestas a mano: el seis y esa partícula.
 
-¿Y si no hay supersimetría? Los pasos anteriores aguantan. Lo que cambia es quién paga el 1/6. Ya no lo paga cualquier partícula de materia: lo paga el **Higgs**, cuando une dos partículas que nacen en la misma parte de la cuerda. En una de nuestras cuerdas pasa siempre. En otra, la 610, casi nunca: siete de los ocho contactos del quark up usan un Higgs que no paga nada. *Calculado con un programa; dice qué contactos se permiten, no su intensidad.*
+¿Y si no hay supersimetría? Los pasos anteriores aguantan. Lo que cambia es quién paga el 1/6. Ya no lo paga cualquier partícula de materia: lo paga el **Higgs**, cuando une dos partículas que nacen en la misma parte de la cuerda. En una de nuestras cuerdas pasa siempre. En otra, la 610, casi nunca: siete de los ocho contactos del quark up usan un Higgs que no paga nada. *Calculado con un programa; dice qué contactos se permiten, no su intensidad.* Si pudiéramos demostrar que el Higgs nace siempre donde el giro actúa, tendríamos un hecho observado que casi pide el 1/6. Hoy hay una escapatoria: puede nacer en otra parte.
 
 ### 7. Una cuerda con el paso entero, y lo que no encaja
 

@@ -6044,7 +6044,7 @@ def test_r10560_r10772_stored_data_of_integration_58():
     assert [max(bridge["copies"][k]) for k in "0123"] == [2, 1, 2, 1]
 
 
-def test_r10780_r10910_stored_data_of_integration_59():
+def test_r10780_r10912_stored_data_of_integration_59():
     """Integration 59: the end of the ladder, the common charge, quarks, Higgs and sizes."""
     from fractions import Fraction as F
     from math import gcd
@@ -6113,6 +6113,12 @@ def test_r10780_r10910_stored_data_of_integration_59():
         qs = {abs(sum(s * (6 - x) for s, x in zip(sg, turn, strict=True))) for sg in signs}
         if max(turn) < 6:
             assert whole == (6 in qs)
+
+    # R10912: a half turn and the first positive fermion mode, turns in steps of 1/24
+    for t in [(a, b, c) for a in range(13) for b in range(a, 13) for c in range(b, 13) if c]:
+        modes = [y for x in (0, *t) for y in (12 - x, 12 + x) if y]
+        pays = 12 - sum(t) / 2 == min(modes)
+        assert pays == (max(t) < 12 and sum(t) == 2 * max(t))
 
     # R10800: powers of the generator, cycles on the left and planes on the right
     seen = []

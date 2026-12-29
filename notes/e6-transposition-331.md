@@ -7795,12 +7795,13 @@ En todo D = 4 con supersimetría derecha, espacio + compañeros + carga común =
 - El vector sin masa solo está en el sector 0, la materia en los seis. El sector torcido implica el no torcido: gravitón y materia de 1/6 en la misma cuerda (R10788).
 - **Giro solo derecho.** |R*/R| divide a det(1 − g): 1 para (0, 0, 1/6, 1/6), sin red a ningún desplazamiento (R10789); 3 para (0, 1/6, 1/6, 1/3), R = E₆ e izquierda = Niemeier menos A₂ (R10790). **No es condición de la ley:** M1 tiene rango 18, gira la izquierda con orden 2, y cumple D = 4, tres familias y c = 0, 0, 0 (R10840). Con un solo giro y sin tamaños neutros, la izquierda gira con orden 2 como mucho (R10841).
 
-## 413. R10900 a R10910: sin supersimetría
+## 413. R10900 a R10912: sin supersimetría
 
 - Ramond da 0 plano a plano: el fermión sin masa no fija D, y 3/8 = (10 − D)/16 es D = 4 reescrito (R10900). En la carga común la materia gasta (m − 2)²/(8m), 1/24 solo con m = 3 (R10901).
 - q = ±1/2 si y solo si los giros suman un entero (R10902). Contraejemplo a que tengan que sumarlo: R9591, con 3/2.
 - Higgs entre dos fermiones de la misma mitad de h: |q| = 1, gasta 1/6. De mitades distintas: 0 (R10903).
 - **Primer fallo (R10906).** «La materia cuesta 1/6» cae: en 610, 7 de los 8 acoplos up permitidos usan q = 0. En M27 los 740 estados escalares gastan 1/6 (R10905).
+- Con tres planos girados, un escalar sin masa, sin momento de red ni osciladores bosónicos, existe si y solo si el giro mayor es la suma de los otros dos o los tres suman 1; ambos admiten q = 1 y dejan un espinor quieto (R10911). Un Higgs así daría el 1/6. Hueco: Higgs no torcido, con momento, o de una potencia que gira dos planos. Con media vuelta el primer modo positivo no paga nunca el vacío (R10912).
 - El vacío −1/6 permitido a la derecha en la mitad 1 es un taquión posible, que solo quita la izquierda (R10908). La ley no dice nada de la energía del vacío a un lazo.
 
 ## 414. R10800 a R10812: el tercer paso en los dos lados
@@ -7850,7 +7851,7 @@ En todo D = 4 con supersimetría derecha, espacio + compañeros + carga común =
 
 ## Siguiente paso
 
-**Lo primero (la partición; `core-split`, en marcha, sin conclusiones).** En las cuerdas de D = 4 con el giro (1/6, 1/6, 1/3) y con (1/3, 1/3, 1/3), qué observable distingue 1/72 + 1/144 del 1/48 sin partir. Si ninguno, la ley termina en el paso 4. **(Familias; `core-families`, en marcha, sin conclusiones)** Tres como 2 + 1 con cargas enteras en E₈ × E₈ × E₆. **(Sin supersimetría, libre)** ¿Qué condición de consistencia pone las tres familias en la misma mitad de h, como en M27 y 610? **(Los dos lados, libre, en papel)** Qué tipos de red de D = 4 de R7911 admiten en un mismo elemento un bloque interno y un trío intercambiado; después, un solo espectro. **(Tamaños, libre)** Una causa común para «dos transversales» y «dos hojas llenan cuatro». **(Hijas de M43, laboratorio, libre)** La parte de raíces de D = 0 con `root_d_term.py`.
+**Lo primero (la partición; `core-split`, en marcha, sin conclusiones).** En las cuerdas de D = 4 con el giro (1/6, 1/6, 1/3) y con (1/3, 1/3, 1/3), qué observable distingue 1/72 + 1/144 del 1/48 sin partir. Si ninguno, la ley termina en el paso 4. **(Familias; `core-families`, en marcha, sin conclusiones)** Tres como 2 + 1 con cargas enteras en E₈ × E₈ × E₆. **(Sin supersimetría, libre)** Con cargas distintas a igual mano, ¿puede un Higgs del sector sin girar dar masa directa a tres familias de sectores girados? Si la suma de potencias lo impide, el paso 5 tendría un hecho físico detrás. **(Los dos lados, libre, en papel)** Qué tipos de red de D = 4 de R7911 admiten en un mismo elemento un bloque interno y un trío intercambiado; después, un solo espectro. **(Tamaños, libre)** Una causa común para «dos transversales» y «dos hojas llenan cuatro». **(Hijas de M43, laboratorio, libre)** La parte de raíces de D = 0 con `root_d_term.py`.
 
 Anteriores (29 de diciembre, undécima entrada): **Lo primero (familias; `core-families`, en marcha, sin conclusiones).** Conservar el elemento de R10764 y romper el intercambio de los dos bloques E₈, que es lo que da cero familias netas: buscar tres como 2 + 1, con cargas enteras. Punto de partida posible: los pares de elementos distintos, uno por bloque, que Astra lista en R2453 (en su rama; consistencia sin comprobar). **(Gravedad y tercer paso; `core-complete`, en marcha, sin conclusiones)** Qué completa las clases W, A y Ā sin perder el vector ni el gravitón. **(Los dos lados a la vez; `core-both`, en marcha, sin conclusiones)** **(Hijas de M43, laboratorio, libre)** Antes que nada, la parte de raíces de D = 0 con `root_d_term.py`.
 

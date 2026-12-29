@@ -1,10 +1,70 @@
 @raiz||question|O|M|¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?|más de 4000 resultados registrados|7–29 dic|MANDATE.md; docs/origin/conversacion-original.md
-Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: los que más cerca están son cuatro candidatos, M42 primero, y detrás M43, M30 y M2; ninguno tiene un equilibrio que valga. M1, M14, M34 y M33 dejaron la lista el 29 de diciembre.
+Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Quedan tres candidatos, que sirven de laboratorio: M43, M30 y M2. Ninguno tiene un equilibrio que valga. M42 dejó la lista ese mismo día.
 Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar.
 
-@numeros|raiz|question|R|M|La regla de los números: 26 → 10 → 4||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
-La cuenta es exacta, pero nadie ha encontrado un principio físico que obligue a usarla.
-La regla dice D = 2 + 24 dividido por la suma de los divisores de N. Con N = 1 la suma es 1 y sale 26; con N = 2 la suma es 1 + 2 = 3 y sale 2 + 8 = 10; con N = 6 la suma es 1 + 2 + 3 + 6 = 12 y sale 2 + 2 = 4. La aritmética está demostrada en Lean, un programa que comprueba demostraciones. Lo que falta es deducirla de la física. Está en reserva porque desde el 18 de diciembre el trabajo se ha centrado en construir modelos.
+@numeros|raiz|question|O|M|La ley 26 → 10 → 4|tres pasos con los primos 2 y 3; cuatro preguntas abiertas|7–29 dic|CONSTRUCCION.md; notes/prime-intercept-rule.md; R001; agents/opus-5.5-high/reports/core-order3.md; R10740; agents/opus-5.5-high/reports/core-bridge.md; R10764; notes/e6-transposition-331.md
+Abierta, y es el centro del trabajo: los dos primeros pasos son física conocida; el tercero es una hipótesis. Falta un principio que obligue a darlo.
+Cada dirección que vibra debe una energía, y la primera excitación tiene que pagarla. Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. La primera excitación cuesta 1, luego 1/2, luego 1/6. La deuda por dirección es 1/24, luego se añade 1/48, luego 1/72 y 1/144. La misma operación, mirada en las fuerzas, separa primero la débil y después el color, y es la hipercarga. Lo que falla hoy: no salen tres familias, y la gravedad se pierde si el tercer paso se da como el segundo.
+
+@leyporque|numeros|question|O|M|¿Qué principio obliga al tercer paso?|el giro sigue puesto a mano|29 dic|agents/opus-5.5-high/reports/core-order3.md; R10741; R10743; R10747; CONSTRUCCION.md
+Abierta: la operación existe y es exacta, pero no se puede imponer como la supersimetría del segundo paso.
+El operador que lleva unos términos de energía a otros apunta en una dirección del espacio, así que imponerlo rompería la relatividad. Tampoco cambia el número crítico de la cuerda. Falta otra razón que obligue a la cuerda a girar.
+
+@leypasos|leyporque|condition|S|D|Una regla da los cuatro términos: 1/24, 1/48, 1/72 y 1/144|vale giro a giro solo para 2 y 3|29 dic|agents/opus-5.5-high/reports/core-order3.md; R10740
+Resultado: girar un campo 1/p de vuelta más y cambiarlo de bosón a fermión, o al revés, divide su energía de vacío entre p.
+Con el 2, de 1/24 sale 1/48. Con el 3, de esos dos salen 1/72 y 1/144. Con 5 o 7 cada giro da un número distinto y solo la media sale bien. Es una identidad; no dice que la cuerda tenga que girar.
+
+@leyseis|leyporque|condition|S|D|Los cuatro términos solos dan 6 dimensiones, no 4||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10742; R10743; R10744
+Resultado, y es un fallo de la versión más simple: hacen falta dos planos más, que no aporten energía.
+El signo que quita el taquión en el segundo paso quita también el bosón de 1/6. Pedir cuatro dimensiones, energía cero en el resto y un fermión de 1/6 fija los giros de los otros planos: 1/6 y 1/3. Ese 4 está pedido, no deducido.
+
+@leytrialidad|leyporque|condition|X|D|La trialidad de SO(8) como operación del tercer paso||29 dic|agents/opus-5.5-high/reports/core-order3.md; R10745; R10750
+Descartada: junto con el signo de orden dos no forma ninguna operación de orden seis.
+Es un cambio de descripción entre dos maneras de escribir la misma cuerda. La regla de los pasos necesita que el 2 y el 3 se puedan aplicar en cualquier orden, y aquí no se puede.
+
+@leygravedad|numeros|question|O|M|¿Cómo se conserva la gravedad en el tercer paso?|en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-mode.md; R10710-R10712; agents/opus-5.5-high/reports/core-order3.md; R10749
+Abierta: si se da el tercer paso como el segundo, congelando una parte de la cuerda, la materia queda y se pierden el gravitón y el fotón.
+Quedan tres clases de estados en vez de dos. Las dos de materia siguen sin masa y la del fotón se vuelve pesada. Añadir campos auxiliares libres no lo arregla. En la cuerda entera sí hay un gravitón, que viene del sector sin girar.
+
+@leymodo|leygravedad|condition|S|D|La excitación de 1/6 es materia|130 de 264 contactos de M43 y 234 de 640 de M30|29 dic|agents/opus-5.5-high/reports/core-mode.md; R10700-R10702; R10706-R10708
+Resultado: da un fermión que gira en un solo sentido, como los quarks y los leptones, y un compañero sin espín. No es un fotón ni un gravitón.
+La crea el fermión del plano que gira 1/3; los bosones de 1/6 se eliminan. La carga la pone el otro lado de la cuerda. En M43 ese sector da en neto un quark doble, un u, dos d, un doblete de leptones y un e. Sus contactos de tres partículas son siempre 1/6 + 1/3 + 1/2 = 1.
+
+@leydos|numeros|question|O|M|¿Por qué quedan justo dos direcciones quietas?|quedan 8, 4 o 2, nunca 6 ni 0; en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-two.md; R10720-R10724; CONSTRUCCION.md
+Abierta: hay dos respuestas parciales, y las dos usan una condición añadida.
+Astra cuenta los giros de seis pasos en los que la primera excitación paga la deuda y nada cuesta menos: queda uno, con un plano quieto. Que nada cueste menos es una elección, porque hay una cuerda conocida que no lo cumple. Por el otro camino, conservar las dos clases de carga supersimétrica deja 8, 4 o 2 direcciones.
+
+@leyseleccion|leydos|condition|S|D|Las cuatro dimensiones, atadas a que partícula y antipartícula sean distintas|para cuerdas heteróticas con un solo giro|29 dic|agents/opus-5.5-high/reports/core-two.md; R10722; R10723; R10729
+Resultado, demostrado a mano y sin revisar: con las dos clases de carga supersimétrica y la materia que se observa, solo sirven cuatro dimensiones grandes.
+El hecho observado es que una partícula y su antipartícula, girando en el mismo sentido, tienen cargas distintas. En 10 y en 6 dimensiones serían iguales. Usa un resultado de Astra. No deduce las cuatro dimensiones de la nada: las ata a otro hecho medido.
+
+@leycrece|leydos|condition|S|C|Qué direcciones internas pueden crecer|siete cuerdas miradas|29 dic|agents/opus-5.5-high/reports/core-two.md; R10725-R10727
+Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42 y M44. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en las siete.
+En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Corrige algo que decíamos: girar distinto cada lado no impide siempre que las direcciones internas crezcan.
+
+@leyfuerzas|numeros|question|O|M|¿Cómo salen las cargas y las tres familias de la misma operación?|las cargas, sí; las familias, no; en marcha, sin conclusiones|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10764-R10770
+Abierta: la operación da la fuerza débil, el color y la hipercarga. No da tres familias.
+Es la pregunta que más ha avanzado. Hay que conservar la operación y evitar que los dos bloques de fuerzas se intercambien, porque ese intercambio borra las familias.
+
+@leyhiper|leyfuerzas|condition|S|D|El 2 separa la fuerza débil, el 3 el color, y juntos son la hipercarga|dentro de un bloque E₈|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10764; notes/e6-transposition-331.md
+Resultado: la parte de orden 2 deja E₇ × SU(2); al añadir la de orden 3 queda SU(6) × SU(3) × SU(2). La operación entera es la exponencial de la hipercarga conocida.
+Paso 1: las 248 fuerzas de E₈ juntas. Paso 2: aparece la débil. Paso 3: aparece el color. Los quarks de giro izquierdo son los únicos que sienten los dos primos, y su hipercarga es 1/6. Está impuesto que las fuerzas viven en E₈ y dónde actúa la operación.
+
+@leycuerda|leyfuerzas|class|R|C|La cuerda del elemento común|vacío −1/6 en los dos lados; 692 campos; sin anomalía ni taquión|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10765-R10768; R10770-R10772
+En reserva: hace lo mismo en los dos lados y es consistente, pero no tiene tres familias.
+Red E₈ × E₈ × E₆, con la operación en los dos bloques E₈. Con cargas enteras el número neto de familias es cero, porque los bloques se intercambian. En un solo bloque quedan 18 quarks dobles y cargas sueltas en sextos. Es de donde parte la búsqueda siguiente.
+
+@leydosuno|leyfuerzas|condition|S|C|Tres familias solo pueden salir como 2 + 1|toda cuerda de este giro, sin giro en el lado izquierdo|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10769; R10770
+Resultado: una partícula se repite como mucho dos veces, así que tres piden dos orígenes distintos.
+En la cuerda del elemento común la solitaria es la única que recibe masa directa: una pesada y dos ligeras, que es la forma que se ve. Es la forma, no el número: allí cada una viene repetida seis veces.
+
+@leyleech|leyfuerzas|condition|X|C|Los cuatro planos intercambiables de Leech con este giro|red A₂ × D₄|29 dic|agents/opus-5.5-high/reports/core-bridge.md; R10760-R10763
+Descartado: esa red no admite el giro de un plano quieto, dos de 1/6 y uno de 1/3.
+Sí lo admiten otros cuatro planos iguales, unidos dentro de E₈: el giro mueve uno e intercambia los otros dos. Solo cuentan las rotaciones de la red que conservan la supersimetría.
+
+@divisores|numeros|condition|S|L|La cuenta con los divisores de N||7–18 dic|docs/origin/conversacion-original.md; notes/prime-intercept-rule.md; R001
+Es la forma original de la regla. La aritmética es exacta; ahora es una herramienta auxiliar.
+D = 2 + 24 dividido por la suma de los divisores de N. Con N = 1 la suma es 1 y sale 26. Con N = 2 es 1 + 2 = 3 y sale 10. Con N = 6 es 1 + 2 + 3 + 6 = 12 y sale 4. Lean, un programa que comprueba demostraciones, lo confirma.
 
 @reglaexacta|numeros|condition|S|L|La regla da un número entero de dimensiones solo en unos pocos casos||7 dic|notes/prime-intercept-rule.md; R001
 Demostrado: D es entero solo si la suma de divisores de N divide a 24.
@@ -446,12 +506,12 @@ Se leyó la hipercarga del modo «volteado», mezclada con otra fuerza. Solo una
 No: en la propia M27 hay una pareja de campos neutros que sube, y en una de sus orientaciones no aparece ningún taquión hasta donde llega la cuenta.
 Las que caen tienen estados ligeros que notan el campo con carga entera; en la que sube, solo con carga 0 o 1/2. Es una lectura de tres casos, no una prueba. No cambia el final de M27, que cae por su Higgs.
 
-@sextosusy|hetero|class|O|C|Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría|2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo; una hija, M32, en reserva; en otras redes, M42, hoy la primera de la lista, y M43|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10020; R10021; agents/opus-5.5-high/reports/sixth-shifts.md; R10203-R10205; agents/opus-5.5-high/reports/m30-couplings.md; R10324
-Abierta, y es donde se trabaja ahora: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.
+@sextosusy|hetero|class|O|C|Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría|2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo; una hija, M32, en reserva; en otras redes, M43, candidata|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10020; R10021; agents/opus-5.5-high/reports/sixth-shifts.md; R10203-R10205; agents/opus-5.5-high/reports/m30-couplings.md; R10324
+Abierta, como laboratorio de la ley: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.
 La lista de esta ficha es la de la red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto. Aquí no aparece el choque entre masas y Higgs que apartó a M14, aunque por esa vía solo queda un neutrino con masa pequeña.
 
 @m30|sextosusy|model|K|C|Modelo M30|tres familias; k_Y = 3; una familia pesada, con un tope calculado a sus masas; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021-R10024; agents/opus-5.5-high/reports/target-symmetry.md; R10184; agents/opus-5.5-high/reports/hidden-scale.md; R10260-R10262; agents/opus-5.5-high/reports/dilaton-target.md; R10309; agents/opus-5.5-high/reports/m30-couplings.md; R10320-R10323; agents/opus-5.5-high/reports/m30-direction.md; R10340-R10343
-Candidato, detrás de M42 y M43 desde el 29 de diciembre. Da una sola familia pesada en sus contactos directos. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.
+Candidato, detrás de M43. Da una sola familia pesada en sus contactos directos. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.
 Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, para una dirección genérica del Higgs (corregido: el bottom y el tau usan piezas distintas de él). Cada contacto directo vale lo mismo que las fuerzas, y eso pone un tope a top, bottom y tau; el top medido cabe. Hay conjuntos de campos con los tres en un solo Higgs ligero y las condiciones cumplidas hasta seis campos; no son equilibrios. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada; en el mejor conjunto, entre los quarks ligeros, empieza con cinco campos. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Ningún punto anula F más allá de los términos de seis campos. Su E₆ oculta no tiene materia, así que ningún campo la rompe, y daría supercompañeras unas cien mil veces más pesadas de lo que admite el Higgs (estimación). Romperla hace falta y no basta: una fuerza oculta sola no fija la intensidad de las demás.
 
 @m30tope|m30|condition|S|M|En M30 un contacto directo vale lo mismo que las fuerzas|640 contactos directos; 448 campos; dos programas|29 dic|agents/opus-5.5-high/reports/m30-couplings.md; R10320-R10324
@@ -524,7 +584,7 @@ Red D₄⁶ menos un trozo A₂, desplazamientos (18, 0, 37, 63, 110, 3) y (18, 
 
 @m31k2|sexredes|model|R|C|La hija de M31 con k_Y = 2|sobran 1 Q, 2 u, 9 d, 16 Higgs y 3 e; 25 campos encendidos|29 dic|agents/opus-5.5-high/reports/colour-24.md; R10460; R10465
 En reserva: es la única de las 24 cuyas fuerzas se juntan con las masas de la cuerda, y solo si cada masa puede moverse un factor 10.
-Con un factor 3 y un solo quark up pesado falla por 1,4 unidades o más. Enseña un truco: tenía dos quarks up iguales, y un solo campo encendido se lleva uno a una pareja pesada. Es lo que les falta a M42 y M43. El bottom sale demasiado ligero frente al tau.
+Con un factor 3 y un solo quark up pesado falla por 1,4 unidades o más. Enseña un truco: tenía dos quarks up iguales, y un solo campo encendido se lleva uno a una pareja pesada. Es lo que le falta a M43, y allí las dos copias no se pueden separar. El bottom sale demasiado ligero frente al tau.
 
 @lista24|sexredes|class|A|C|Otras cuerdas de la lista de 24|una decena apartada; el resto, sin decidir y sin prioridad|29 dic|agents/opus-5.5-high/reports/colour-24.md; R10460; R10463
 Apartadas: con las masas de la cuerda sus fuerzas fallan por 2,6 a 8,3 unidades en lo hallado, o no hay equilibrio posible.
@@ -532,23 +592,27 @@ Son (18, 12, 72, 15, 52, 3), (18, 0, 42, 3, 123, 0), (18, 15, 37, 30, 56, 3) y u
 
 @lista400|sexredes|class|O|C|Una lista hecha a medida: con una pareja Q de más|400 cuerdas; 136 con paridad y top, 116 con D = 0, 42 sin fuerzas de más|29 dic|agents/opus-5.5-high/reports/guarded-build.md; R10520; R10523-R10526
 Abierta: de aquí salen M43 y M44. Ninguna de las 400 tiene una fuerza que guarde al protón y sobreviva.
-Se pidió la materia de más que ayuda a las fuerzas: una pareja de quarks dobles, una u y una d. Siete cuerdas tienen la fuerza que guarda al protón; en cinco la rompe el equilibrio y en dos quedan parejas sin masa. Una simetría de orden 3 aparece en 18 y tampoco sirve; diez quedan sin decidir. El tope de masas de la búsqueda era demasiado bajo, así que lo que no pasó no está excluido.
+Se pidió la materia de más que ayuda a las fuerzas: una pareja de quarks dobles, una u y una d. Siete cuerdas tienen la fuerza que guarda al protón; en cinco la rompe el equilibrio y en dos quedan parejas sin masa. Una simetría de orden 3 aparece en 18 y tampoco sirve; diez quedan sin decidir. El tope de masas de la búsqueda era demasiado bajo, así que lo que no pasó no está excluido. M44 se queda en reserva; las hijas de M43 están abiertas.
 
-@m43|lista400|model|K|C|Modelo M43|tres familias; k_Y = 5/3; 82 campos encendidos; el protón, sin proteger; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/guarded-build.md; R10521; R10525; agents/opus-5.5-high/reports/mass-relation.md; R10603; R10641
-Candidato, detrás de M42: las tres fuerzas se juntan con supercompañeras de hasta unos 10¹⁰ GeV, y es la única de las tres mejores de su lista en que dar peso a la pareja de quarks peligrosa no lo estropea. No es un modelo de nuestro universo: en los conjuntos hallados esa pareja queda ligera y el protón se desharía demasiado pronto.
-Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Las fuerzas piden un factor 10 de margen por masa; con un factor 3 fallan por 1,5 unidades o más. A un lazo y sin correcciones de la cuerda. Dos quarks up salen igual de pesados, los neutrinos derechos son muy ligeros y quedan sueltas partículas de carga 1/2. Los conjuntos se eligieron solo por las fuerzas: se está buscando uno elegido también por el protón. Corregido al integrar: el informe decía 3·10¹⁰ GeV, con masas 4,4 veces pequeñas.
+@m43|lista400|model|K|C|Modelo M43|tres familias; k_Y = 5/3; dos quarks up igual de pesados en sus 384 paridades; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/guarded-build.md; R10521; R10525; agents/opus-5.5-high/reports/mass-relation.md; R10603; R10641; agents/opus-5.5-high/reports/m42-few-values.md; R10644-R10646; agents/opus-5.5-high/reports/m43-proton.md; R10580-R10586; agents/opus-5.5-high/reports/m43-shift.md; R10660
+Candidato, y sirve de laboratorio para la ley. No es un modelo de nuestro universo: no está establecido que las fuerzas y el protón vayan bien a la vez, y el charm sale tan pesado como el top.
+Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Corregido: hay conjuntos de campos que juntan las fuerzas y guardan al protón con gauginos cerca de 3000 GeV, pero solo cumplen una parte de la condición de equilibrio D = 0. Con la condición entera, el mejor conjunto con un solo tamaño libre guarda al protón y falla en las fuerzas por 1,76 unidades; se tolera 0,5. A un lazo y sin correcciones de la cuerda. Los dos quarks up iguales son copias del mismo sitio, así que ningún desplazamiento más los separa. Los neutrinos salen unas 35 veces ligeros (estimación) y quedan sueltas partículas de carga 1/2.
 
-@m44|lista400|model|R|C|M44|k_Y = 5/3; 42 campos encendidos; fuerzas hasta unos 10⁹ GeV|29 dic|agents/opus-5.5-high/reports/guarded-build.md; R10522; R10641
+@m43hijas|m43|class|O|C|Hijas de M43 con un solo quark up pesado|9187 cuerdas; en las primeras 1894, 21 pasan por cargas y al menos 18 tienen un solo up pesado|29 dic|agents/opus-5.5-high/reports/m43-shift.md; R10661-R10663
+Abierta: cumplen por cargas lo que pedíamos, y falta casi todo lo demás. Lo primero es la condición de equilibrio entera, que es donde cayó M42.
+Se obtienen con un desplazamiento más de orden 3. Tienen paridad de materia, neutrinos que pueden ser ligeros y todas las parejas de más con masa. Las filas 164, 110 y 51 son las primeras de la lista. Ocho de las 16 probadas conservan entera una fuerza oculta grande. Sin fuerzas, protón ni equilibrio.
+
+@m44|lista400|model|R|C|M44|k_Y = 5/3; 42 campos encendidos; fuerzas hasta unos 10⁹ GeV|29 dic|agents/opus-5.5-high/reports/guarded-build.md; R10522; R10641; agents/opus-5.5-high/reports/core-two.md; R10726
 En reserva: como M43, pero sus fuerzas aguantan diez veces menos y la pareja de quarks peligrosa las separa.
-Red D₄⁶ menos un trozo A₂, desplazamiento (17, 0, 43, 23, 72, 3). El charm no recibe masa hasta seis campos en el mejor conjunto.
+Red D₄⁶ menos un trozo A₂, desplazamiento (17, 0, 43, 23, 72, 3). El charm no recibe masa hasta seis campos en el mejor conjunto. Su plano de 1/3 puede hacerse grande.
 
 @m35|sexredes|model|R|C|M35|k_Y = 41/15; fuerzas ocultas de 3 y 5 colores enteras|29 dic|agents/opus-5.5-high/reports/sixth-lattices.md; R10288
 En reserva: tiene las dos fuerzas ocultas distintas que pedíamos, con materia suficiente, pero las visibles solo se juntan con supercompañeras de 10⁷ GeV o menos.
 Misma red que M34, desplazamiento (41, 2, 262, 179, 1). Se busca una parecida con menos nivel de hipercarga.
 
-@kybajo|sextosusy|class|O|C|Cuerdas con la hipercarga por debajo de 5/3|179 hipercargas con top en tres redes y 449 en una cuarta; la menor, 29/21|29 dic|agents/opus-5.5-high/reports/low-ky.md; R10500-R10507; agents/opus-5.5-high/reports/low-ky-2.md; R10540-R10549; agents/opus-5.5-high/reports/mass-relation.md; R10602
+@kybajo|sextosusy|class|O|C|Cuerdas con la hipercarga por debajo de 5/3|179 hipercargas con top en tres redes y 449 en una cuarta; 1784 cuerdas revisadas después; la menor, 29/21|29 dic|agents/opus-5.5-high/reports/low-ky.md; R10500-R10507; agents/opus-5.5-high/reports/low-ky-2.md; R10540-R10549; agents/opus-5.5-high/reports/mass-relation.md; R10602; agents/opus-5.5-high/reports/one-heavy-lowky.md; R10564; agents/opus-5.5-high/reports/m42-few-values.md; R10642
 Abierta: si todas las supercompañeras pesan lo mismo, las tres fuerzas no quieren 5/3, sino un número menor, y las búsquedas anteriores lo dejaban fuera sin querer.
-El 5/3 es el de la unificación clásica. Sin parejas de más, las fuerzas piden de 1,40 a 1,29 si todas las supercompañeras pesan lo mismo, y de 1,44 a 1,46 si una parte se queda en 3000 GeV; las parejas ligeras lo bajan hasta 1,05. Condición nueva: con una parte de las supercompañeras en 3000 GeV y las parejas atadas a las mismas cargas, piden de 1,60 a 1,70. A un lazo y sin correcciones de la cuerda. En una cuerda la hipercarga puede repartirse con direcciones ocultas, y por eso el número cambia. En las tres primeras redes ninguna paridad deja que los neutrinos tengan masa pequeña; en la cuarta, A₄⁶, hay tres cuerdas que sí.
+El 5/3 es el de la unificación clásica. Sin parejas de más, las fuerzas piden de 1,40 a 1,29 si todas las supercompañeras pesan lo mismo, y de 1,44 a 1,46 si una parte se queda en 3000 GeV; las parejas ligeras lo bajan hasta 1,05. Condición nueva: con una parte de las supercompañeras en 3000 GeV y las parejas atadas a las mismas cargas, piden de 1,60 a 1,70. A un lazo y sin correcciones de la cuerda. En una cuerda la hipercarga puede repartirse con direcciones ocultas, y por eso el número cambia. En las tres primeras redes ninguna paridad deja que los neutrinos tengan masa pequeña; en la cuarta, A₄⁶, parecía que tres cuerdas sí; con la condición de equilibrio entera, tampoco.
 
 @relaciony|kybajo|condition|S|D|Una igualdad que ata la hipercarga a la masa de los gauginos|cuatro cuerdas de control; k_Y = 5/3 pide de 300 a 6000 GeV; 67/45, alrededor de 10⁶ GeV|29 dic|agents/opus-5.5-high/reports/mass-relation.md; R10600-R10603; R10607; agents/opus-5.5-high/reports/colour-24.md; R10461; R10462; R10640
 Resultado: 1 + k_Y es el cociente entre una suma eléctrica y una suma de color, hechas con lo que se mide. Las parejas de más desaparecen de la cuenta, salvo por sus coeficientes.
@@ -558,12 +622,12 @@ Cada masa es un producto de campos encendidos, y el tamaño lo fijan las cargas.
 Resultado: el producto de las dos vías directas del protón y del cuadrado de la masa del Higgs vale cuatro masas de quarks y leptones. No entran las fuerzas ni las parejas de más.
 Con un Higgs ligero, una de las dos vías tendría que ser enorme, y un producto de valores menores que uno no puede serlo: lo normal es que esté prohibida. Queda la vía de las parejas de quarks de más, que solo cuenta si pesan menos de un tope. Ninguna relación da la masa de los neutrinos. Los tamaños son estimaciones, y tiene la misma hipótesis que la igualdad de la hipercarga.
 
-@m42|kybajo|model|K|C|Modelo M42|tres familias; k_Y = 67/45; 32 campos encendidos; las dos familias pesadas salen iguales; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10544-R10549; agents/opus-5.5-high/reports/colour-24.md; R10465; R10640; R10641
-Candidato, y hoy el primero de la lista: con un mismo conjunto de campos no sobra ninguna fuerza que note la materia conocida, los tres neutrinos pueden tener masa pequeña, todas las parejas de más pueden pesar y las tres fuerzas se juntan. No es un modelo de nuestro universo: de entrada el charm pesa como el top, el strange como el bottom y el muon como el tau.
-Red A₄⁶ menos un trozo A₂, desplazamiento (15, 0, 175, 112, 102, 6); fuerza oculta SU(5) entera. Las fuerzas se juntan con una parte de las supercompañeras en 3000 GeV y el resto hasta 10¹⁰ GeV, elegidas así, y con un factor 10 de margen en cada masa; a un lazo y sin correcciones de la cuerda. A 31 de sus 80 parejas de más se les ha supuesto la masa, porque su término necesita cuatro campos o más. Con un factor 3 de margen también se juntan. Los neutrinos salen de 29 y 3 eV, demasiado pesados (estimación). Corregido: nuestras masas salían 4,4 veces pequeñas, y antes decíamos 120 y 12 eV. Tiene 32 campos encendidos para 14 cargas, así que la igualdad de la hipercarga no la obliga todavía. La masa del Higgs hay que cancelarla a mano. El equilibrio completo no está resuelto. Su primer obstáculo son las dos familias iguales: las dos copias viven en el mismo sector de la cuerda. En otra cuerda, un solo campo se llevó una de las dos; aquí está por probar.
+@m42|kybajo|model|A|C|Modelo M42|tres familias; k_Y = 67/45; 32 campos encendidos; las dos familias pesadas salen iguales; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10544-R10549; agents/opus-5.5-high/reports/colour-24.md; R10465; R10640; R10641; agents/opus-5.5-high/reports/m42-few-values.md; R10642; R10643; agents/opus-5.5-high/reports/one-heavy-lowky.md; R10561; R10563
+Apartado: una fuerza de más sigue entera y prohíbe la masa pequeña de los neutrinos, y el charm queda obligado a pesar como el top.
+Red A₄⁶ menos un trozo A₂, desplazamiento (15, 0, 175, 112, 102, 6). Era el primero de la lista. Corregido: decíamos que esa fuerza se rompía, porque los informes miraban solo la parte de la condición de equilibrio que depende de las cargas. Con todas las ecuaciones, ningún conjunto de campos la rompe; está comprobado con dos programas de la misma línea. La misma condición obliga a encenderse al campo que iguala top y charm, y no tiene ningún quark de más que pueda llevarse una copia. Sus fuerzas sí se juntaban, con una parte de las supercompañeras en 3000 GeV.
 
-@m41|kybajo|model|R|C|M41|k_Y = 67/45; 32 campos encendidos; las dos familias pesadas salen iguales|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10544-R10549; R10641
-En reserva: es casi gemela de M42, con el mismo obstáculo, y sus neutrinos salen todavía más pesados, de 1200 y 67 eV.
+@m41|kybajo|model|A|C|M41|k_Y = 67/45; 32 campos encendidos; las dos familias pesadas salen iguales|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10544-R10549; R10641; agents/opus-5.5-high/reports/m42-few-values.md; R10642; agents/opus-5.5-high/reports/one-heavy-lowky.md; R10561; R10563
+Apartado por lo mismo que M42, del que es casi gemelo: queda entera una fuerza de más y el charm pesa como el top.
 Red A₄⁶ menos un trozo A₂, desplazamiento (10, 0, 108, 24, 162, 1). Sus fuerzas van algo mejor que las de M42.
 
 @m39|kybajo|model|A|C|M39|k_Y = 7/5; 16 paridades; conjuntos de 10 a 29 campos|29 dic|agents/opus-5.5-high/reports/low-ky.md; R10505; R10506; agents/opus-5.5-high/reports/low-ky-2.md; R10540-R10542
@@ -574,9 +638,25 @@ Red A₅⁴D₄ menos un trozo A₂, desplazamiento (29, 1, 289, 338, 17). Fue e
 Apartado: tres parejas de dobletes no reciben masa y las fuerzas fallan por entre 0,9 y 6 unidades.
 Red A₅⁴D₄ menos un trozo A₂, desplazamiento (32, 2, 55, 44, 3). Astra ha explicado por qué: la misma simetría que frena la rotura directa del protón prohíbe esas tres masas. También ha encontrado en él 15 valores que cumplen las condiciones de equilibrio a todo orden, con las hipótesis de su nota. Volvería si se relaja esa simetría.
 
-@sexmismas|kybajo|condition|S|M|Dos copias en el mismo sector dan dos familias igual de pesadas|M41 y M42; hermana de una regla ya vista|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10547; R10549; agents/opus-5.5-high/reports/sixth-lattices.md; R10283
-Resultado, visto en dos cuerdas: si dos copias del quark doble y dos del quark up viven en el mismo sector y hay un solo Higgs, sus masas salen iguales.
-La primera diferencia entre ellas es de un 4 %, y en la naturaleza el top pesa más de cien veces lo que el charm. Es un filtro barato para la próxima búsqueda, no un teorema. Que los contactos sean iguales es un argumento de simetría; que solo haya dos y con los mismos números está calculado.
+@n1hija|kybajo|model|A|C|N1|k_Y bajo; dos familias igual de pesadas|29 dic|agents/opus-5.5-high/reports/one-heavy-lowky.md; R10564; R10566
+Apartado: es la tercera cuerda que rompía la fuerza de bariones menos leptones por cargas, y tiene también dos quarks up iguales.
+Sale de la misma lista que M41 y M42. No se ha comprobado con ella la condición de equilibrio entera.
+
+@m46|kybajo|model|R|C|M46|k_Y = 3/2; una familia pesada; sin cargas sueltas|29 dic|agents/opus-5.5-high/reports/one-heavy-lowky.md; R10565; agents/opus-5.5-high/reports/m46-children.md; R10680
+En reserva, como madre: tiene un solo quark up pesado y todas las parejas de más con masa, pero ninguna paridad deja romper la fuerza de bariones menos leptones.
+Con esa fuerza entera los neutrinos no pueden ser ligeros por la vía conocida. Las fuerzas fallan por 0,33 unidades con un factor 10 de margen por masa y por 1,05 con un factor 3; se tolera 0,5.
+
+@c1hija|m46|model|O|C|C1|k_Y = 5/3; hija de M46; 88 estados de carga fraccionaria|29 dic|agents/opus-5.5-high/reports/m46-children.md; R10681
+Abierta: por cargas tiene paridad, tres neutrinos que pueden ser ligeros, las parejas de más con masa y masas de los quarks up a uno, dos y tres campos.
+Le sobran 88 estados de carga fraccionaria que nada encierra. Falta la condición de equilibrio entera, las fuerzas y el protón.
+
+@m47|kybajo|model|R|C|M47|k_Y = 3/2; una familia pesada; sin cargas sueltas|29 dic|agents/opus-5.5-high/reports/one-heavy-lowky.md; R10565; agents/opus-5.5-high/reports/m46-children.md; R10680
+En reserva por lo mismo que M46: la fuerza de bariones menos leptones no se puede romper.
+Las fuerzas fallan por 0,55 unidades con un factor 10 de margen por masa y por 1,23 con un factor 3.
+
+@sexmismas|kybajo|condition|S|M|La regla de las copias: dos quarks iguales del mismo sitio no se separan|M30, M41, M42 y M43|29 dic|agents/opus-5.5-high/reports/low-ky-2.md; R10547; R10549; agents/opus-5.5-high/reports/sixth-lattices.md; R10283; agents/opus-5.5-high/reports/one-heavy-lowky.md; R10560; R10562; agents/opus-5.5-high/reports/m43-shift.md; R10660
+Resultado: si dos copias del quark doble y dos del quark up vienen del mismo sitio de la cuerda y hay un solo Higgs, pesan lo mismo, y ningún desplazamiento más las separa.
+Un desplazamiento que respete el giro conserva las dos copias o quita las dos. Una hija puede tener una sola familia pesada, pero sustituyéndolas, no separándolas. La primera diferencia de peso entre copias era de un 4 % en las cuerdas miradas, y el top pesa más de cien veces lo que el charm. La regla está demostrada; los pesos, calculados.
 
 @pliego|sextosusy|question|O|M|Lo que pedimos a la próxima cuerda|cuatro condiciones, dos filtros y dos exámenes|29 dic|agents/opus-5.5-high/reports/charges-first.md; R10146; agents/opus-5.5-high/reports/hidden-scale.md; agents/opus-5.5-high/reports/dilaton-target.md; R10300; R10305; agents/opus-5.5-high/reports/m32-vacuum.md; R10363; R10368; agents/opus-5.5-high/reports/mass-relation.md; R10603; agents/opus-5.5-high/reports/z4r-shift.md; R10483
 Abierta: una sola familia pesada por estructura, un nivel de hipercarga acorde con la masa de los gauginos, una simetría que guarde al protón y dos fuerzas ocultas pequeñas y distintas.
@@ -606,13 +686,13 @@ Las tres copias de un quark salen de sitios que la media vuelta distingue. No es
 Abiertas, como punto de partida: les falta una pareja de Higgs de la clase buena.
 La media vuelta trata igual a las tres familias, pero los dobletes que sobran no pueden dar masa al top. Con un desplazamiento más de orden 3, dos de las cinco dan cuerdas con el Higgs protegido. Las listas de otras tres están sin examinar.
 
-@z4rmas|sexa2|class|O|C|El cuarto de vuelta exacto, con un desplazamiento más|once cuerdas; en siete las fuerzas pueden juntarse; faltan las listas de tres de las cinco madres|29 dic|agents/opus-5.5-high/reports/z4r-shift.md; R10480; R10481; R10487
-Abierta, y es donde se trabaja ahora: once cuerdas tratan igual a las tres familias, protegen a un solo par de Higgs y dejan pesar a todas las parejas de más. Ninguna pasa todas las pruebas.
-La simetría impide a la vez la masa grande del Higgs y las vías conocidas del protón. No son las primeras nuestras con ella: M6 la tenía, sin masa directa para ningún quark up. La búsqueda sigue en las madres que faltan, y mirará antes la fuerza oculta, que es donde han caído.
+@z4rmas|sexa2|class|O|C|El cuarto de vuelta exacto, con un desplazamiento más|once cuerdas; en las madres 2, 3 y 4, 359 con la fuerza oculta limpia; 52 de 132 examinadas en la madre 4|29 dic|agents/opus-5.5-high/reports/z4r-shift.md; R10480; R10481; R10487; agents/opus-5.5-high/reports/z4r-mothers.md; R10620; R10624
+Abierta, sin prioridad: once cuerdas tratan igual a las tres familias, protegen a un solo par de Higgs y dejan pesar a todas las parejas de más. Ninguna pasa todas las pruebas.
+La simetría impide a la vez la masa grande del Higgs y las vías conocidas del protón. No son las primeras nuestras con ella: M6 la tenía, sin masa directa para ningún quark up. De las 52 examinadas en la cuarta madre ninguna la tiene limpia, y diez quedan sin decidir. Las madres segunda y tercera están sin mirar.
 
-@m45|z4rmas|model|R|C|M45|k_Y = 5/3; sobran 5 d, 5 Higgs y parejas de carga pequeña; 298 contactos directos, todos respetan la simetría|29 dic|agents/opus-5.5-high/reports/z4r-shift.md; R10482-R10485
+@m45|z4rmas|model|R|C|M45|k_Y = 5/3; sobran 5 d, 5 Higgs y parejas de carga pequeña; 298 contactos directos, todos respetan la simetría|29 dic|agents/opus-5.5-high/reports/z4r-shift.md; R10482-R10485; agents/opus-5.5-high/reports/z4r-mothers.md; R10621; R10623; agents/opus-5.5-high/reports/m42-few-values.md; R10647; R10648
 En reserva: cumple casi todo a la vez, pero su fuerza oculta no puede romper la supersimetría.
-Tiene la simetría exacta, un solo quark up con masa directa, ninguna fuerza de más y fuerzas que se juntan con supercompañeras de hasta 2,5·10¹¹ GeV. Romper la supersimetría sin estropear esa simetría pide una fuerza oculta con un número impar de colores. La suya, de cuatro, puede quedar en tres, pero entonces lleva partículas de carga 1/2 que no pueden pesar nunca. Lo de las cargas está calculado; que la fuerza no sirva es un argumento físico. Además, las condiciones F superan en dos a las incógnitas. Volvería con otra manera de romper la supersimetría.
+Tiene la simetría exacta, un solo quark up con masa directa, ninguna fuerza de más y fuerzas que se juntan con supercompañeras de hasta 2,5·10¹¹ GeV. Romper la supersimetría sin estropear esa simetría pide una fuerza oculta con un número impar de colores. La suya, de cuatro, puede quedar en tres, pero entonces lleva partículas de carga 1/2 que no pueden pesar nunca. Lo de las cargas está calculado; que la fuerza no sirva es un argumento físico. Además, las condiciones F superan en dos a las incógnitas. Volvería con otra manera de romper la supersimetría. El 29 de diciembre se cerraron sus propias salidas: el único caso que cumple la condición de equilibrio entera rompe esa fuerza oculta, y ninguno conserva una parte de tres colores.
 
 @z4rdiez|z4rmas|model|A|C|Las otras diez con el cuarto de vuelta exacto|seis caen por la fuerza oculta, el equilibrio o las masas; cuatro no juntan las fuerzas|29 dic|agents/opus-5.5-high/reports/z4r-shift.md; R10480; R10481
 Apartadas: caen antes que M45, casi todas por la fuerza oculta.

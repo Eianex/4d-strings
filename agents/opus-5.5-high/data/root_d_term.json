@@ -1,0 +1,264 @@
+{
+"leftover": [
+{
+"name": "M41",
+"even values": 40,
+"hidden factor 0": {
+"rank": 1,
+"roots": 2,
+"even values that feel it": 10,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 3": {
+"rank": 4,
+"roots": 8,
+"even values that feel it": 0,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 4": {
+"rank": 3,
+"roots": 6,
+"even values that feel it": 16,
+"U(1)s left by the values neutral under it": 1,
+"multiplets (charge, components on the list): how many": {
+"(-1.0, 4)": 2,
+"(1.0, 4)": 2
+},
+"charges of L": [
+-1.075
+],
+"charges of H_u": [
+-0.925
+]
+}
+},
+{
+"name": "M42",
+"even values": 40,
+"hidden factor 0": {
+"rank": 1,
+"roots": 2,
+"even values that feel it": 10,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 3": {
+"rank": 4,
+"roots": 8,
+"even values that feel it": 0,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 4": {
+"rank": 3,
+"roots": 6,
+"even values that feel it": 16,
+"U(1)s left by the values neutral under it": 1,
+"multiplets (charge, components on the list): how many": {
+"(-1.0, 4)": 2,
+"(1.0, 4)": 2
+},
+"charges of L": [
+1.075
+],
+"charges of H_u": [
+0.925
+]
+}
+},
+{
+"name": "M42",
+"even values": 40,
+"hidden factor 0": {
+"rank": 1,
+"roots": 2,
+"even values that feel it": 10,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 3": {
+"rank": 4,
+"roots": 8,
+"even values that feel it": 0,
+"U(1)s left by the values neutral under it": 0
+},
+"hidden factor 4": {
+"rank": 3,
+"roots": 6,
+"even values that feel it": 16,
+"U(1)s left by the values neutral under it": 1,
+"multiplets (charge, components on the list): how many": {
+"(1.0, 4)": 2,
+"(-1.0, 4)": 2
+},
+"charges of L": [
+1.075
+],
+"charges of H_u": [
+0.925
+]
+}
+}
+],
+"stored sets": [
+{
+"name": "M41",
+"values": 32,
+"pairs along a root": 18
+},
+{
+"name": "M42",
+"values": 29,
+"pairs along a root": 9
+},
+{
+"name": "M42",
+"values": 32,
+"pairs along a root": 17
+},
+{
+"name": "M44",
+"values": 42,
+"pairs along a root": 14
+},
+{
+"name": "M44",
+"values": 42,
+"pairs along a root": 14
+},
+{
+"name": "M43",
+"values": 82,
+"pairs along a root": 110
+},
+{
+"name": "M43",
+"values": 69,
+"pairs along a root": 106
+},
+{
+"name": "M43",
+"values": 82,
+"pairs along a root": 110
+},
+{
+"name": "M43",
+"run": "f10_10",
+"values": 27,
+"pairs along a root": 5
+},
+{
+"name": "M43",
+"run": "g10_s1",
+"values": 23,
+"pairs along a root": 3
+},
+{
+"name": "M43",
+"run": "f3_10",
+"values": 23,
+"pairs along a root": 2
+},
+{
+"name": "M43",
+"run": "f3_10_free",
+"values": 26,
+"pairs along a root": 3
+},
+{
+"name": "M43",
+"run": "f10_105",
+"values": 25,
+"pairs along a root": 4
+},
+{
+"name": "M43",
+"run": "f3_105",
+"values": 25,
+"pairs along a root": 4
+},
+{
+"name": "M43",
+"run": "f3_9",
+"values": 25,
+"pairs along a root": 3
+},
+{
+"name": "M43",
+"run": "f3_7",
+"values": 22,
+"pairs along a root": 2
+},
+{
+"name": "M43",
+"run": "f3_10_s1",
+"values": 24,
+"pairs along a root": 2
+},
+{
+"name": "M43",
+"run": "a3_10",
+"values": 23,
+"pairs along a root": 2
+},
+{
+"name": "M43",
+"run": "a3_10_s1",
+"values": 23,
+"pairs along a root": 2
+},
+{
+"name": "M43",
+"run": "b3_10",
+"values": 27,
+"pairs along a root": 4
+},
+{
+"name": "M43",
+"run": "a3_105_s1",
+"values": 34,
+"pairs along a root": 33
+},
+{
+"name": "M43",
+"run": "c3_10",
+"values": 35,
+"pairs along a root": 7
+},
+{
+"name": "M43",
+"run": "c3_10_s1",
+"values": 22,
+"pairs along a root": 2,
+"by root": [
+[
+[
+121,
+125,
+4.07
+],
+[
+229,
+237,
+23.92
+]
+]
+]
+},
+{
+"name": "M43",
+"run": "d3_10",
+"values": 40,
+"pairs along a root": 9
+},
+{
+"name": "M43",
+"run": "d3_10_s1",
+"values": 36,
+"pairs along a root": 8
+},
+{
+"name": "M43",
+"run": "d10_10",
+"values": 46,
+"pairs along a root": 10
+}
+]
+}

@@ -2,6 +2,7 @@
 // Usage: scan TABLES < labels (one V per line) > out.   Output for each choice of colour and weak factor with |net Q| = 3:
 // at least one cubic term (3,2)(3b,1)(1,2), one line per isolated hypercharge with three net families, k_Y <= KMAX (second argument, default 11/3), an H_u and a cubic up mass.  Colour is always the factor at position 0 (the lists put it there):
 //   labels | colour comp, factor | weak comp, factor | Q  ~Q | k_Y, cut | mirror Q, extra u, d, e pairs, L, H_u, neutral | ranks (generic, one Higgs component) up, down, lepton | fractional states, those without hidden non-abelian charge | chirals, anomalous U(1) | Y on the simple roots
+// Optional third argument: cap of the hypercharge search (default 50000); fourth argument (free | no): free = print also solutions with free directions, at their shortest point; second number of the k_Y field = cut + 10 x free directions, and the directions themselves after Y; fifth argument: number of positions where colour may sit (default 1).
 // Build: g++ -O2 -o scan sixth_lattices_scan.cpp
 #include <array>
 #include <cmath>
@@ -87,13 +88,13 @@ int main(int argc, char** argv) {
   off.assign(1, 0); for (int c : C) off.push_back(off.back() + T[c].n); N = off.back();
   int nw; f >> nw; W.resize(nw); for (auto& w : W) { w.first.resize(nc); for (int& x : w.first) f >> x; f >> w.second; }
   if (!f) { fprintf(stderr, "tables\n"); return 1; }
-  VI V(nc); long cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3;
+  VI V(nc); long cnt = 0, hit = 0, c_notop = 0, c_top = 0, c_cut = 0, c_sol = 0, c_all = 0, c_free = 0, c_h = 0; double KMAX = argc > 2 ? atof(argv[2]) : 11. / 3; long CAP = argc > 3 ? atol(argv[3]) : 0; bool FREE = argc > 4 && string(argv[4]) != "no"; int NCOL = argc > 5 ? atoi(argv[5]) : 1;
   while (true) {
     for (int& x : V) if (!(cin >> x)) { fprintf(stderr, "shifts %ld\nchoices (colour at 0, weak) with three net Q: %ld, with a cubic term Q T D %ld, search cut %ld\nwith a hypercharge up to KMAX %ld; hypercharges %ld, with free directions %ld, isolated with H_u %ld, and a cubic up mass %ld\n", cnt, c_notop + c_top, c_top, c_cut, c_sol, c_all, c_free, c_h, hit); return 0; }
     cnt++;
     auto ch = chirals(V);
     if (cnt % 20000 == 0) { fprintf(stderr, "%ld top %ld sol %ld out %ld cut %ld\n", cnt, c_top, c_sol, hit, c_cut); fflush(stdout); }
-    for (int i = 0; i < 1; i++) for (size_t u = 0; u < T[C[i]].l[V[i]].f.size(); u++) { auto& c = T[C[i]].l[V[i]].f[u]; if (c.nm != "A2") continue;
+    for (int i = 0; i < NCOL && i < nc; i++) for (size_t u = 0; u < T[C[i]].l[V[i]].f.size(); u++) { auto& c = T[C[i]].l[V[i]].f[u]; if (c.nm != "A2") continue;
       vector<int> c0(ch.size()), c1(ch.size());
       for (size_t x = 0; x < ch.size(); x++) { c0[x] = dot(c.s[0], ch[x].p + off[i]); c1[x] = dot(c.s[1], ch[x].p + off[i]); }
       for (int j = 0; j < nc; j++) for (size_t w = 0; w < T[C[j]].l[V[j]].f.size(); w++) { auto& b = T[C[j]].l[V[j]].f[w]; if (b.nm != "A1") continue;
@@ -113,6 +114,8 @@ int main(int argc, char** argv) {
           for (int k = 0; k < 3; k++) buf[N + 6 + k] = 6 - r.h[k] - s.h[k];
           auto g = H.find(key(buf, N + 9)); if (g != H.end()) for (int l : g->second) { t++; trip.push_back({x, y, l}); } }
         if (!t) { c_notop++; continue; }
+        static const int MINQB = getenv("MINQB") ? atoi(getenv("MINQB")) : 0;    // environment: least number of mirror (3,2), before any hypercharge search
+        if (qb < MINQB) continue;
         // hypercharges: U(1) space = complement of all unbroken simple roots; vectors in the frame of the simple roots
         int D = N; vector<vector<double>> B;                               // orthonormal: roots first, then the rest
         auto add = [&](vector<double> v) { for (int z = 0; z < 2; z++) for (auto& e : B) { double s = 0; for (int k = 0; k < D; k++) s += e[k] * v[k]; for (int k = 0; k < D; k++) v[k] -= s * e[k]; } double s = 0; for (double y : v) s += y * y; if (s < 1e-9) return false; for (double& y : v) y /= sqrt(s); B.push_back(v); return true; };
@@ -126,20 +129,20 @@ int main(int argc, char** argv) {
         vector<double> tr(n, 0.);
         for (size_t x = 0; x < ch.size(); x++) { auto v = weight(ch[x].p); for (int k = 0; k < n; k++) { double s = 0; for (int y = 0; y < D; y++) s += U1[k][y] * v[y]; qv[x][k] = s; tr[k] += s; } }
         auto neg = [](vector<double> v) { for (double& y : v) y = -y; return v; };
-        Charge S(n, KMAX);
+        Charge S(n, KMAX); if (CAP) S.cap = CAP;
         for (size_t x = 0; x < ch.size(); x++) {
           if (z[x] == 1 && x0[x] == 1 && x1[x] == 0) S.put(0, qv[x], 1); if (z[x] == 1 && x0[x] == 0 && x1[x] == 1) S.put(0, neg(qv[x]), -1);
           if (z[x] == 0 && x0[x] == 0 && x1[x] == 1) S.put(1, qv[x], 1); if (z[x] == 0 && x0[x] == 1 && x1[x] == 0) S.put(1, neg(qv[x]), -1);
           if (x0[x] == 0 && x1[x] == 0 && z[x] == 1) S.put(2, qv[x], 1); if (x0[x] == 0 && x1[x] == 0 && z[x] == 0) S.put(3, qv[x], 1); }
         S.run(tr); c_top++; c_cut += S.cut; c_sol += !S.out.empty();
         double an = 0; for (double x : tr) an += x * x;
-        for (auto& so : S.out) { auto& y = so.first;
+        for (size_t is = 0; is < S.out.size(); is++) { auto& so = S.out[is]; auto& y = so.first;
           vector<double> Y(D, 0.); double k2 = 0; for (int k = 0; k < n; k++) { k2 += 2 * y[k] * y[k]; for (int e = 0; e < D; e++) Y[e] += y[k] * U1[k][e]; }
           vector<int> h6(ch.size()); for (size_t x = 0; x < ch.size(); x++) { double s = 0; for (int k = 0; k < n; k++) s += y[k] * qv[x][k]; h6[x] = (int)lround(600 * s); }
           int nHu = 0, nQb = 0, up = 0;
           for (size_t x = 0; x < ch.size(); x++) { nHu += !x0[x] && !x1[x] && z[x] == 1 && h6[x] == 300; nQb += z[x] == 1 && x0[x] == 0 && x1[x] == 1 && h6[x] == -100; }
           for (auto& g : trip) { if (h6[g[0]] != 100) continue; if (h6[g[1]] == -400 && h6[g[2]] == 300) up++; }
-          c_all++; c_free += so.second > 0; if (so.second) continue;
+          c_all++; c_free += so.second > 0; if (so.second && !FREE) continue;
           if (!nHu) continue;
           c_h++; if (!up) continue;
           hit++;
@@ -158,9 +161,11 @@ int main(int argc, char** argv) {
             auto g = Hp.find(key(buf, N + 9)); if (g != Hp.end()) for (int l : g->second) tl.push_back({x, y2, l}); }
           auto ru = ranks(tu), rd = ranks(td), rl = ranks(tl);
           for (int x : V) printf("%d ", x);
-          printf("| %d %zu | %d %zu | %d %d | %.5f %d | %d %d %d %d %d %d %d | %d %d %d %d %d %d | %d %d | %zu %d |", i, u, j, w, q, qb, k2, S.cut, nQb, nu - 3, nd2 - 3, ne - 3, nL, nHu, nN, ru.first, ru.second, rd.first, rd.second, rl.first, rl.second, nf, nn, ch.size(), an > 1e-8);
+          printf("| %d %zu | %d %zu | %d %d | %.5f %d | %d %d %d %d %d %d %d | %d %d %d %d %d %d | %d %d | %zu %d |", i, u, j, w, q, qb, k2, S.cut + 10 * so.second, nQb, nu - 3, nd2 - 3, ne - 3, nL, nHu, nN, ru.first, ru.second, rd.first, rd.second, rl.first, rl.second, nf, nn, ch.size(), an > 1e-8);
           // coefficients on the simple roots: Y = sum c_i alpha_i, so p.Y = c.d
-          for (int k = 0; k < nc; k++) { auto& ty = T[C[k]]; int m = ty.n; vector<double> c2(m); for (int x = m - 1; x >= 0; x--) { double s = Y[off[k] + x]; for (int y2 = x + 1; y2 < m; y2++) s -= ty.ch[y2 * m + x] * c2[y2]; c2[x] = s / ty.ch[x * m + x]; } for (double x : c2) printf(" %.9f", x); }
+          auto show = [&](const vector<double>& v) { for (int k = 0; k < nc; k++) { auto& ty = T[C[k]]; int m = ty.n; vector<double> c2(m); for (int x = m - 1; x >= 0; x--) { double s = v[off[k] + x]; for (int y2 = x + 1; y2 < m; y2++) s -= ty.ch[y2 * m + x] * c2[y2]; c2[x] = s / ty.ch[x * m + x]; } for (double x : c2) printf(" %.9f", x); } };
+          show(Y);
+          if (FREE && so.second) for (auto& d : S.dir[is]) { vector<double> v(D, 0.); for (int k = 0; k < n; k++) for (int e = 0; e < D; e++) v[e] += d[k] * U1[k][e]; printf(" |"); show(v); }
           printf("\n"); }
       } }
   }

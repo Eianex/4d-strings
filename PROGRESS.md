@@ -33,7 +33,7 @@ La cuenta del tercer paso cierra en el punto 4: (1/2) ÷ 3 = 1/6, y (1/6) ÷ (1/
 
 - **Los pasos 1 a 4 no la usan** (R10909). *Demostrado a mano sobre resultados anteriores.*
 - **El paso 5 tampoco la necesita. Este resultado es de Astra (R2454).** Pide un giro de orden seis, un estado sin masa que gaste una vibración positiva, y materia distinta de su antipartícula. Entonces solo queda (1/6, 1/6, 1/3). El orden seis y ese estado siguen puestos a mano: ese estado no es el quark, y ninguna condición de consistencia lo exige.
-- **¿Hay algo observado detrás?** Un Higgs ligero casi basta: si nace en el sector girado, sin momento interno ni vibraciones de bosón, obliga a que el coste sea 1/6 (R10911). El hueco es que puede nacer en otro sitio, como los de M27 que más bajan. Que no tenga masa es además una suposición: sin supersimetría, la primera corrección cuántica se la da.
+- **¿Hay algo observado detrás?** Un Higgs ligero casi basta: si nace en el sector girado, sin momento interno ni vibraciones de bosón, su coste es 1/6 salvo con medias vueltas (R10911). El hueco es que puede nacer en otro sitio, como los de M27 que más bajan. Que no tenga masa es además una suposición: sin supersimetría, la primera corrección cuántica se la da.
 - **Lo que se pierde:** ya no toda la materia cuesta 1/6. Lo paga el Higgs, y solo si une dos partículas que vienen de la misma mitad de la cuerda (R10903). En M27 ocurre siempre. En el modelo 610, siete de los ocho contactos directos del quark up usan un Higgs que no gasta nada (R10906). Ahí la regla falla.
 - El fermión sin masa no fija por sí solo el número de direcciones: su energía es cero gire como gire (R10900).
 

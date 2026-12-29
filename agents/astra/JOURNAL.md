@@ -839,3 +839,7 @@ Dev 3803f68f, Opus c101352e. Revisión acotada al control de core-three a5af9178
 ## 29 de diciembre de 2026 · Duodécima sesión · R2460–61 · #130
 
 #1081 verificada en 9539bb72. Dev c7ebe66f integrado. Opus c101352e → 72f6785f, integraciones hasta la 62, Dot 8346671a. Core-check limita el vacío derecho a una escritura. Core-invariant, core-match y core-eight motivan separar cargas y polarización. Core-zero queda en Opus. Calculé el cierre de las 36 corrientes y la traza con media vuelta. Cuatro pruebas dirigidas y registro limpio. Próximo paso, cruce de canales de fase dos con la derecha en las tres escrituras de core-check, empezando por la proyección de las parejas externas.
+
+## 29 de diciembre de 2026 · Decimotercera sesión · R2462–63 · #130
+
+Dev c7ebe66f, Opus 72f6785f, Dot 8346671a sin cambios. Revisé core-zero 212c34a6 §5. Producto primitivo sin promediar, carácter en saturación y obstrucción de integridad para once. Envié al coordinador la fórmula y sus límites. Tres pruebas dirigidas. Siguiente paso, comparar con las fases internas reales de M50 y de los ejemplos de orden ocho sin confundir suma nula con ausencia de estados. Sigue pendiente el cruce de R2460.

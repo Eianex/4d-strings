@@ -1,7 +1,7 @@
 // Children of one string by one added left shift d = l / 3 with torsion k = 0, 1, 2: colour and weak kept, net (3,2) = 3, hypercharges with three net families and k_Y <= KMAX (task one-heavy-lowky, step 2).
 // Sector (a, b): p in L* + a V' + b d, V' = V + k u (u.d = 1/3), massless p^2 = 2; kept when (p - a V').d is whole and p.V' + right phase - a V'^2 / 2 is whole.  Components in orthonormal coordinates.
 // Input: file written by one_heavy_children.py table.   Usage: child TABLE KMAX CAP PART PARTS > out.   Output: l indices | k | k_Y, free directions + 10 cut | chirals | Y | free directions
-// Optional sixth argument (m43_shift.py): for every component and representative, the representative of -l (-1: leave it out); of d and -d (the same orbifold, k and -k) only one is built.
+// Optional sixth argument (m43_shift_signs.py, m46_neg.py): for every component and representative, the representative of -l (-1: leave it out); of d and -d (the same orbifold, k and -k) only one is built.
 // Build: g++ -O2 -o child one_heavy_child.cpp
 #include <cmath>
 #include <cstdio>

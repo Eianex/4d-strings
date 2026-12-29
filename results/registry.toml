@@ -47125,3 +47125,39 @@ date = "2026-12-28"
 depends_on = []
 assumptions = ["IMPOSED: D = 4 heterotic string, turns of the right planes only, no left turn; tree level, dilaton free", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9660_r9833_stored_data_of_integration_47", "agents/opus-5.5-high/reports/turn-theorem.md", "agents/opus-5.5-high/scripts/turn_theorem_test.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R2437"
+title = "A17 quartic 4D stationary points fit five quark couplings and complex mixing with a selected down doublet"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = []
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_joint_quark_fit"]
+
+[[result]]
+id = "R2438"
+title = "A17 dominant down Higgs admits fits with matching five Yukawas and three angles at zero and nonzero quark CP invariant"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ['R2437']
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_cp_control"]
+
+[[result]]
+id = "R2439"
+title = "A17 homogeneous F subsystem has full column rank near both dominant fits and keeps the up coupling zero at quartic order"
+owner = "astra"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-28"
+depends_on = ['R2438']
+assumptions = ["A17 tensors at f52c108e, reference signs, canonical kinetic terms, neutral cubic and quartic truncation. High scale fits, no vacuum selection or all-order stability. See note for tolerances."]
+evidence = ["notes/astra-a17-flavor.md", "agents/astra/scripts/a17_flavor.py", "tests/test_astra_a17_flavor.py::test_up_lock"]

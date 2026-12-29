@@ -297,3 +297,7 @@ que se añade una prueba **no prevista**: desplazamientos h = v/N con v en I y N
 con N h²/2 entero. Se cuentan todas; se calcula el espectro solo de una muestra, elegida por el álgebra que queda en el sector
 sin girar (primero las que dejan un SU(3) y además un SU(2) o SU(3)), y se dirá cuántas de cuántas. Las mismas condiciones 1 a 5.
 No se busca un número de familias ni se optimiza nada. Tope: dos horas de cálculo.
+
+## Nota al integrar (29 de diciembre, integración 59)
+
+R7922 vale para las cargas de la **red fija**. En A₂¹¹ son todas. En la cuerda E₈ × E₈ × E₆ no lo son, y hay 612 campos netos con mano sin añadir ningún desplazamiento (R10811). «Sin desplazamiento no hay quiralidad» es falso en general.

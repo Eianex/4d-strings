@@ -143,3 +143,7 @@ Libres: R10527–R10539.
 **Siguiente paso exacto.** En (18,0,52,34,51,2), repetir `guarded_build_best.py` añadiendo el protón al objetivo: masa de la pareja d par ≥ 10⁻³ de la unidad y producto (QQd̃)(QLd) ≤ 10⁻⁵, a m_S = 10¹⁰ y 3·10¹⁰ GeV. Las 48 paridades buenas dan un solo patrón de masas, así que es un cálculo corto. Si sale, estudio completo del vacío. Si no, el desplazamiento de orden 3 sobre esta cuerda, buscando el residuo de orden 3.
 
 **Datos:** `guarded_build_lists.json` (las 400 cuerdas), `guarded_build_results.json`. **Programas:** `guarded_build_*.py`; `sixth_lattices_scan.cpp` y `sixth_lattices_charge.h` parten de la versión de `low-ky` y añaden la variable `MINQB`; `sixth_lattices_a5.py` y `b_plus_l_colour.py` tienen argumentos opcionales nuevos.
+
+## Nota al integrar (29 de diciembre, integración 58)
+
+En los conjuntos guardados de M43 (82 valores) y M44 (42) hay 110 y 14 parejas de componentes separadas por una raíz oculta. La parte de D = 0 de esas raíces no está comprobada (R10644).

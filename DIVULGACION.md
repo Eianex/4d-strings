@@ -1,6 +1,219 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, décima entrada): un reloj que guarda al Higgs y al protón, y una suma que delata a la hipercarga
+## Lo último (29 de diciembre, duodécima entrada): lo que nos dicen un electrón, un quark y un positrón sobre las dimensiones
+
+**En una frase.** Tres cosas que se ven en cualquier laboratorio de partículas bastan para bajar de 26 a 10 y a 4 dimensiones dentro de una cuerda cerrada; aún no sabemos qué obliga al último detalle.
+
+### 1. La deuda, en dos líneas
+
+Una cuerda que vibra nunca está del todo quieta. Cada dirección deja una **deuda** de energía de 1/24. La primera vibración tiene que pagarla entera para dar una partícula sin masa.
+
+**Paso 1.** La vibración cuesta 1. Paga 1 ÷ (1/24) = 24 direcciones. Se suman 2 que no vibran, el tiempo y la dirección en que viaja la partícula: 2 + 24 = **26**.
+
+### 2. Paso 2: el electrón pide el 2
+
+Toma una flecha y gírala 360°. Vuelve a ser la misma. Haz lo mismo con un electrón: no vuelve a ser igual, **cambia de signo**. Hacen falta dos vueltas para recuperarlo. Es un hecho medido con interferencias de neutrones, que tienen el mismo espín.
+
+- Una vuelta: signo −.
+- Dos vueltas: (−) × (−) = +.
+
+Es una operación que se repite cada **2**. Las 24 vibraciones de la cuerda son como flechas, y con flechas no se fabrica ese signo. Hay que añadir a cada vibración un compañero que sí lo tenga, un fermión con frecuencias 1/2, 3/2, 5/2…
+
+El compañero debe 1/48. La deuda por dirección pasa a 1/24 + 1/48 = 1/16. El coste baja a 1/2. Paga (1/2) ÷ (1/16) = 8 direcciones: 2 + 8 = **10**.
+
+*Suponemos que el giro del electrón viene de ese compañero. Es lo habitual, y no lo hemos deducido.*
+
+### 3. El quark dice en qué lado
+
+Una cuerda cerrada tiene dos lados: ondas que van hacia la izquierda y ondas que van hacia la derecha. ¿Reciben compañeros los dos? Hagamos la maleta.
+
+Contamos en unidades: una vibración ocupa 1 y su compañero ocupa 1/2. Una dirección con compañero ocupa 3/2. Un lado así tiene 10 direcciones, 15 unidades. Nuestro mundo usa 4 direcciones, que son 6. **Quedan 9 para las fuerzas.**
+
+¿Cuánto ocupa una fuerza? Una unidad por cada tipo de carga, y 1/2 por el compañero de cada una de sus partículas mensajeras.
+
+| fuerza | tipos de carga | mensajeras | ocupa |
+|---|---|---|---|
+| color | 2 | 8 gluones | 2 + 8 × ½ = 6 |
+| débil | 1 | 3 | 1 + 3 × ½ = 2,5 |
+| hipercarga | 1 | 1 | 1 + ½ = 1,5 |
+| **total** | | | **10** |
+
+Diez no caben en nueve. **Por una unidad.** El lado que lleva a los quarks no puede tener compañeros, y se queda con sus 24 vibraciones. Allí hay 26 − 4 = 22 unidades y las mismas fuerzas piden 2 + 1 + 1 = 4. Sobra sitio.
+
+*El resultado es de Dixon, Kaplunovsky y Vafa, de 1987. Lo hemos leído en un artículo posterior y hemos repetido la suma. Vale para cuerdas cerradas que interaccionan poco.*
+
+Así que un lado tiene compañeros por el electrón, y el otro no los tiene por el quark.
+
+### 4. Paso 3: el positrón pide cuatro dimensiones
+
+La **mano** de una partícula dice si gira a izquierdas o a derechas respecto a su marcha. Un electrón de mano izquierda siente la fuerza débil. Un positrón de mano izquierda, no. Con la misma mano, partícula y antipartícula **son distintas**.
+
+¿Puede pasar eso en cualquier dimensión? Hay una regla general: a cada partícula le corresponde una antipartícula que gira al revés en **cada** plano en que puede girar. Contemos los planos perpendiculares a la marcha, y cuántas veces cambia la mano.
+
+1. En 4 dimensiones hay 1 plano. Un cambio: la antipartícula tiene la mano **contraria**.
+2. En 6 hay 2 planos. Dos cambios se anulan: tiene la **misma** mano.
+3. En 8 hay 3. Mano contraria.
+4. En 10 hay 4. La misma.
+
+En 6 y en 10, por cada partícula de mano izquierda hay una antipartícula de mano izquierda. A igual mano, las dos listas de cargas salen iguales, y no es lo que vemos. En 8 podrían ser distintas, pero la cuerda obliga allí a que sobren quarks extraños. Queda **4**.
+
+*Demostrado a mano, con las hipótesis escritas, y revisado dentro de esta misma línea. Las cargas se midieron en un mundo de cuatro dimensiones: esto dice que las dos cosas van juntas, no por qué el mundo es así.*
+
+### 5. Y la cuenta cierra
+
+De las 8 direcciones quedan 2 para el espacio y 6 internas, que son 3 planos. Los tres giran a la vez, y ese giro común es una vibración más. Debe 1/24, como todas. Entre las dos direcciones del espacio toca a 1/48 cada una.
+
+- Deuda por dirección: 1/24 + 1/48 + 1/48 = 1/12.
+- Coste: el 1/2 de antes, repartido entre tres planos: (1/2) ÷ 3 = 1/6.
+- Direcciones que paga: (1/6) ÷ (1/12) = **2**. Y 2 + 2 = **4**.
+
+Es el 4 de la fórmula del proyecto. Con cuidado: hemos repartido entre dos direcciones y han salido dos. Es una **comprobación** de que todo encaja, no una segunda demostración.
+
+En la fórmula original el último 1/48 aparece partido en dos: 1/72 + 1/144 = 2/144 + 1/144 = 3/144 = 1/48. Para verlo así, los tres planos tienen que girar 1/6, 1/6 y 1/3 de vuelta.
+
+### 6. Lo que aún ponemos nosotros
+
+**El 3 aparece solo**, porque son tres planos. Pero que el giro use a la vez el 2 y el 3 **no lo obliga nada que hayamos visto**. Hay cuerdas de cuatro dimensiones que giran cuartos de vuelta, solo con el 2, y tienen materia con mano.
+
+Astra ha dado un paso aquí. Si se pide un giro que se repita cada seis veces y una partícula sin masa de un tipo concreto, solo sirve 1/6, 1/6 y 1/3, y sin suponer supersimetría, la pareja entre fermiones y bosones que nunca se ha observado. Quedan dos cosas puestas a mano: el seis y esa partícula.
+
+¿Y si no hay supersimetría? Los pasos anteriores aguantan. Lo que cambia es quién paga el 1/6. Ya no lo paga cualquier partícula de materia: lo paga el **Higgs**, cuando une dos partículas que nacen en la misma parte de la cuerda. En una de nuestras cuerdas pasa siempre. En otra, la 610, casi nunca: siete de los ocho contactos del quark up usan un Higgs que no paga nada. *Calculado con un programa; dice qué contactos se permiten, no su intensidad.* Si pudiéramos demostrar que el Higgs nace siempre donde el giro actúa, tendríamos un hecho observado que casi pide el 1/6. Hoy hay una escapatoria: puede nacer en otra parte.
+
+### 7. Una cuerda con el paso entero, y lo que no encaja
+
+Tenemos una cuerda consistente con la deuda de 1/6 en los dos lados. ¿Qué es la partícula que paga 1/6 a la izquierda y 1/6 a la derecha? **Materia con color y fuerza débil, de una sola mano**, como los quarks de giro izquierdo. Son 72 estados. Y el gravitón está en la misma cuerda, en otro sector.
+
+No encajan dos cosas.
+
+- **El 2 hace dos trabajos.** Uno es el signo del electrón. Otro es la mitad del giro de seis. Queríamos que fueran el mismo y en esta cuerda no lo son.
+- **Las familias.** Salen cero o dieciocho. La naturaleza tiene tres.
+
+### 8. ¿Por qué el espacio es grande?
+
+Para moverse por una dirección, los dos lados de la cuerda tienen que avanzar a la vez. Donde un lado gira y el otro no, se desacompasan y no hay movimiento continuo. Donde ninguno gira, sí. Por eso las direcciones quietas **pueden** ser grandes.
+
+Pueden, no tienen que serlo. Nada de lo que hemos mirado impide un universo con esas dos direcciones cerradas en un círculo diminuto. Que sean enormes pide que el universo empezara a expandirse, y eso no está en la ley.
+
+### 9. Lo que corregimos
+
+- Dijimos que hacía falta que girase solo un lado de la cuerda. **No hace falta**: nuestro modelo M1 gira los dos y tiene cuatro dimensiones, gravedad y tres familias.
+- Dijimos que en el tercer paso se perdía la gravedad. Se perdía en una versión recortada. En la cuerda entera está.
+
+**Qué viene.** Buscar qué cambiaría en la naturaleza si aquel 1/48 no estuviera partido en dos. Si no cambia nada, la ley termina en el paso 3 y la partición es solo una forma de escribirla. Y encontrar tres familias.
+
+## 29 de diciembre (undécima entrada): 26, 10 y 4 en tres pasos, y las fuerzas que aparecen en cada uno
+
+**En una frase.** La misma cuenta que lleva de 26 dimensiones a 10 y a 4 usa una operación que, mirada en las fuerzas, separa primero la fuerza débil y después el color; todavía no es una ley, porque no salen tres familias.
+
+### 1. Una cuerda debe energía
+
+Una cuerda vibra como la de una guitarra: con frecuencias 1, 2, 3, 4… En física cuántica una vibración nunca está del todo quieta. Le queda un mínimo, que es la mitad de su frecuencia. Sumemos los mínimos de una dirección:
+
+½ × (1 + 2 + 3 + 4 + …)
+
+La suma es infinita. Pero la parte infinita solo depende de cómo se corta la cuenta, y se resta. Lo que queda, lo que sí se nota, es −1/12. Así:
+
+½ × (−1/12) = **−1/24**.
+
+Cada dirección en la que la cuerda puede vibrar deja una **deuda** de 1/24. La primera excitación tiene que pagarla entera para dar una partícula sin masa, como el fotón.
+
+### 2. Paso 1: solo frecuencias enteras
+
+La primera excitación cuesta 1. ¿Cuántas direcciones paga? 1 ÷ (1/24) = 24. A esas se suman 2, el tiempo y la dirección en la que se mueve la partícula, que no cuentan como vibraciones.
+
+2 + 24 = **26**.
+
+### 3. Paso 2: entra el 2
+
+Añadimos a cada dirección un segundo tipo de vibración, un **fermión**. Tiene dos diferencias: sus frecuencias son 1/2, 3/2, 5/2… y su energía mínima lleva el signo contrario.
+
+- Las frecuencias son la mitad de 1, 3, 5…, los impares.
+- Los impares son todos los números menos los pares. Todos suman −1/12. Los pares suman el doble, −2/12. La resta da −1/12 + 2/12 = +1/12.
+- La mitad de eso es 1/24. Y con el signo contrario: −½ × 1/24 = **−1/48**.
+
+La deuda por dirección es ahora 1/24 + 1/48 = 1/16. La primera excitación cuesta 1/2. Paga (1/2) ÷ (1/16) = 8 direcciones.
+
+2 + 8 = **10**.
+
+### 4. Paso 3: entra el 3
+
+Ahora hacemos girar algunas direcciones al dar la vuelta a la cuerda. El fermión pasa a vibrar en tercios, y una pieza nueva, un bosón, en sextos. Con la misma cuenta salen:
+
+- fermión en tercios: **−1/72**;
+- bosón en sextos: **−1/144**.
+
+Hay una regla que lo resume. **Girar un poco más y cambiar de tipo divide la deuda.**
+
+1. Empezamos con 1/24.
+2. Con el 2: 1/24 ÷ 2 = 1/48.
+3. Con el 3: 1/24 ÷ 3 = 1/72, y 1/48 ÷ 3 = 1/144.
+
+La regla funciona así de limpia solo con el 2 y con el 3. Con 5 o con 7, cada giro da un número distinto. *Es una identidad exacta.*
+
+La deuda por dirección es 1/24 + 1/48 + 1/72 + 1/144. En partes de 144 son 6 + 3 + 2 + 1 = 12, es decir, 1/12. La primera excitación cuesta 1/6. Paga (1/6) ÷ (1/12) = 2 direcciones.
+
+2 + 2 = **4**.
+
+Aquí hay que ser honestos. Los dos primeros pasos son física conocida. El tercero es una hipótesis: el giro lo elegimos nosotros.
+
+### 5. Por qué quedan dos direcciones quietas
+
+En el paso 2 había ocho direcciones, que forman cuatro planos. Al girar, los planos que giran se quedan pequeños; los que no giran pueden ser grandes, como el espacio que vemos.
+
+Astra ha contado los giros de seis pasos en los que la primera excitación paga la deuda y nada cuesta menos. Queda uno: un plano quieto, dos que giran 1/6 y uno que gira 1/3. **Un plano son dos direcciones.** *La cuenta es exacta; pedir que nada cueste menos es una elección.*
+
+Nosotros llegamos por otro camino. Exigimos una simetría entre bosones y fermiones, y entonces solo pueden quedar quietas 8, 4 o 2 direcciones: mundos de 10, 6 o 4 dimensiones. Y ahora entra un hecho medido. Un electrón que gira a izquierdas siente la fuerza débil; un positrón que gira a izquierdas, no. La partícula y su antipartícula con el mismo giro **no son iguales**. En 10 y en 6 dimensiones esta construcción no lo permite. En 4, sí. *Demostración a mano, sin revisar.*
+
+No hemos deducido que el mundo tenga cuatro dimensiones. Hemos atado las cuatro dimensiones a otra cosa que se ve.
+
+### 6. Qué partícula es la excitación de 1/6
+
+¿Es un fotón, un gravitón, algo nuevo? Es **materia**. Da un fermión que gira en un solo sentido, como los quarks y los leptones, y un compañero sin espín.
+
+Las tres clases de excitación se juntan siempre de la misma forma:
+
+1/6 + 1/3 + 1/2 = 1.
+
+Ese 1 es la condición para que tres partículas puedan tocarse, como un quark, su otra mitad y el Higgs.
+
+### 7. Los mismos tres pasos, mirados en las fuerzas
+
+Esto es lo más bonito de la jornada. La cuerda tiene otro lado, el que lleva las fuerzas. Allí las 24 vibraciones forman tres bloques de ocho, y cada bloque lleva un grupo muy grande de fuerzas mezcladas, 248 en total. Apliquemos la operación en un bloque, primo a primo.
+
+1. **Sin hacer nada**, las 248 fuerzas son una sola familia.
+2. **Con el 2**, se separa una pieza pequeña: SU(2), la **fuerza débil**.
+3. **Con el 3**, se separa otra: SU(3), el **color**, la fuerza que une a los quarks.
+
+¿Y las dos juntas? Son la **hipercarga**, la carga Y que, combinada con la débil, da la eléctrica. Se ve con una pregunta: si doy vueltas a una partícula tantas veces como diga su hipercarga, ¿cuántas repeticiones hacen falta para tener una vuelta entera?
+
+| partícula | hipercarga | repeticiones | qué primo siente |
+|---|---|---|---|
+| electrón de giro derecho | −1 | 1 | ninguno |
+| neutrino y electrón de giro izquierdo | −1/2 | 2 | el 2 |
+| quark down de giro derecho | −1/3 | 3 | el 3 |
+| quark up de giro derecho | 2/3 | 3 | el 3 |
+| quarks de giro izquierdo | **1/6** | 6 | los dos |
+
+El 1/6 deja de ser un número raro. Los quarks de giro izquierdo son los únicos que sienten a la vez la fuerza débil y el color, y por eso necesitan 2 × 3 = 6. *Esta parte está demostrada: es álgebra. Las hipercargas son las medidas de siempre; lo nuevo para nosotros es que las da la misma operación que baja la deuda a 1/6.*
+
+Hemos construido la cuerda que hace esto en los dos lados. Es consistente y su deuda es 1/6 en ambos. *Calculado con un programa.*
+
+### 8. Dónde falla
+
+- **No salen tres familias.** La naturaleza repite la materia tres veces. En nuestra cuerda, si las cargas eléctricas salen bien, cada partícula aparece con su reflejo y la cuenta da cero. Si usamos un solo bloque salen dieciocho, con cargas que nadie ha visto.
+- **Se pierde la gravedad** si damos el tercer paso igual que el segundo: queda la materia y desaparecen el gravitón y el fotón. *(Aclarado en la duodécima entrada: en la cuerda entera el gravitón está.)*
+- **La regla de dividir, sola, da 6 dimensiones y no 4.** Hacen falta dos planos más que no añadan deuda.
+- **Falta el porqué.** Nadie nos obliga todavía a hacer ese giro.
+
+Hay una pista sobre las familias. En esta clase de cuerdas una partícula se repite como mucho dos veces. Tres solo pueden ser **2 + 1**: dos parecidas y una distinta. Los quarks son así, dos familias ligeras y una pesada. Es la forma, no el número.
+
+### 9. Las cuerdas que ya teníamos
+
+Quedan como laboratorio. **M42**, que iba primera, se aparta: una fuerza que creíamos rota sigue entera y no deja que los neutrinos sean ligeros. Nos equivocamos al mirar solo una parte de la condición de equilibrio. **M43** sigue como candidata, pero que cumpla a la vez las fuerzas y la vida del protón ya no lo podemos afirmar, por el mismo motivo.
+
+**Qué viene.** Conservar la operación que da la hipercarga y buscar cómo evitar el reflejo que borra las familias. Y encontrar un tercer paso que no pierda la gravedad.
+
+## 29 de diciembre (décima entrada): un reloj que guarda al Higgs y al protón, y una suma que delata a la hipercarga
 
 **En una frase.** Hemos encontrado once cuerdas con una regla que protege a la vez al Higgs y al protón, y hemos visto por qué el número de la hipercarga y las masas de las partículas no se pueden elegir por separado; seguimos sin una cuerda que lo cumpla todo.
 
@@ -117,13 +330,15 @@ Sus fuerzas se juntan si dejamos que cada masa se equivoque en un factor 10. Con
 | **M43**, candidata | mucha ayuda para las fuerzas | el protón se rompe demasiado pronto |
 | **M45**, en reserva | el reloj de cuatro horas, exacto | su fuerza oculta no puede actuar |
 
-Además hemos corregido un error nuestro: en varias cuerdas todas las masas calculadas salían 4,4 veces pequeñas. Al arreglarlo, las fuerzas de M42 se juntan mejor, y sus dos neutrinos más pesados bajan de 120 y 12 eV a 29 y 3. Hace falta 0,05: siguen pesando demasiado.
+Además hemos corregido un error nuestro: en varias cuerdas todas las masas calculadas salían 4,4 veces pequeñas. Al arreglarlo, las fuerzas de M42 se juntan mejor, y sus dos neutrinos más pesados bajan de 120 y 12 eV a 29 y 3. Hace falta 0,05: siguen pesando demasiado. *(Corregido en la undécima entrada: M42 queda apartada, porque una fuerza que sigue entera prohíbe esa masa pequeña.)*
 
 En ninguna está resuelto el equilibrio completo. **Lo siguiente** es buscar hermanas de M45 con la fuerza oculta limpia y un vacío de M43 que respete al protón.
 
 ## 29 de diciembre (novena entrada): el número que decide si las tres fuerzas se juntan
 
 **En una frase.** Llevábamos semanas buscando mundos con un número clásico, el 5/3; al echar la cuenta hacia atrás desde lo que se mide, sale uno más pequeño, y con él aparece M42, una cuerda donde las tres fuerzas pueden juntarse y los neutrinos pueden ser ligeros, aunque sus dos familias más pesadas pesan lo mismo.
+
+*(Corregido en la undécima entrada: en M42 los neutrinos no pueden ser ligeros, porque queda entera una fuerza que lo prohíbe.)*
 
 ### 1. Tres fuerzas que cambian con la energía
 

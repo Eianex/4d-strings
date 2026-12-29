@@ -122,3 +122,15 @@ if __name__ == "__main__":
             i = [k for k in range(len(f)) if cl[k] == g]
             out[g] = (len(i) // (6 if g[0] else 2), np.linalg.matrix_rank(A[np.ix_(i, i)], tol=1e-9) // (6 if g[0] else 2))
         print("tree masses,", t, "| (colour, |charge|): (Dirac fermions, massive)", {k: v for k, v in out.items() if k[1]})
+    # with a pair of neutral doublets on, t = 1/2 each: tree mass of the other scalars = sum F t (the D part cancels); which ones with negative one-loop m2 receive none?
+    print("scalars with negative one-loop m2 and no tree mass from a neutral Higgs pair")
+    nh = [h for h in hd]
+    for x in nh:
+        for y in nh:
+            if x < y and np.abs(w[x] + w[y]).max() < 1e-6 and F[x, y] < 1e-3:
+                left = Counter()
+                for k in range(len(w)):
+                    if m2[k] < 0 and F[k, x] + F[k, y] < 1e-3 and k not in (x, y):
+                        left["colour" if not col[k] else "no colour", round(abs(float(w[k] @ q)), 3), int(a[k]), round(float(m2[k]), 1)] += 1
+                neg = (m2 < 0) & ~(col & em)
+                print("  pair", (int(x), int(y)), round(float(m2[x] + m2[y]) / 2, 1), "| charged or coloured with m2 < 0:", int(neg.sum()), "still without tree mass:", dict(left))

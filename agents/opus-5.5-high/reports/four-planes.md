@@ -94,7 +94,7 @@ Con ⟨S1⟩ general, m_c/m_t = (parte F1 de Q)/(parte F1 de uᶜ) en el caso m�
 
 ## 4. Las otras dos construcciones
 
-- **Primera: el tercio de vuelta y las tres medias vueltas.** Cada media vuelta deja quieto un plano, y a la izquierda intercambia dos E6. Es la más literal: cuatro caracteres, cuatro planos, el trivial para las fuerzas y tres para la materia. Las tres copias aparecen en el sector sin girar. Pero los sectores con media vuelta traen los estados de dos en dos o de cuatro en cuatro, y sumando el del tercio de vuelta el número neto de Q sale **par** en las 3820 clases de desplazamientos. *Numérico; la paridad no está demostrada.* Descartada para tres familias.
+- **Primera: el tercio de vuelta y las tres medias vueltas.** Cada media vuelta deja quieto un plano, y a la izquierda intercambia dos E6. Es la más literal: cuatro caracteres, cuatro planos, el trivial para las fuerzas y tres para la materia. Las tres copias aparecen en el sector sin girar. Pero los sectores con media vuelta traen los estados de dos en dos o de cuatro en cuatro, y sumando el del tercio de vuelta el número neto de Q sale **par** en las 3820 clases de desplazamientos, con sus dos torsiones: 7640 cuerdas, todas sin anomalías, de 0 a 16. Ninguna tiene un número no nulo de familias completas con hipercarga de razón 5/3. *Numérico; la paridad no está demostrada.* Descartada para tres familias.
 - **Segunda: las medias vueltas permutando cuatro A2.** El color queda a nivel 4 y el resto a nivel 1. O las fuerzas no encajan o vuelve SU(5) de nivel 1, sin adjunto. *Argumento en papel*, no construida.
 
 ## 5. Qué se conocía
@@ -147,7 +147,7 @@ Lo que le falta:
     python four_planes_check.py                 # controles, medio minuto
     python four_planes_best.py salida.json      # M26
     python four_planes_cycle_scan.py salida.json  # las 891, cuatro minutos
-    python four_planes_scan.py salida.json      # primera construcción, unos 17 minutos
+    python four_planes_scan.py salida.json      # primera construcción, unos 12 minutos
 
 Datos: [four_planes_cycle.json](../data/four_planes_cycle.json), [four_planes_best.json](../data/four_planes_best.json), [four_planes_parity.json](../data/four_planes_parity.json), [four_planes_links.json](../data/four_planes_links.json).
 

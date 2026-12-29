@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · Control de la selección 4D con el giro de hipercarga
+
+[R2459](notes/astra-turn-witness.md). Revisión independiente de la red y dos testigos de energía negativa de core-three. Ambos pasan la fase exacta con las dos elevaciones de espín en los desplazamientos estudiados. El límite es la elección de las cargas izquierdas y la ausencia de otras proyecciones.
+
 ## 29 de diciembre de 2026 · Un desplazamiento construido desde tres planos de carga
 
 [R2457–58](notes/astra-three-planes.md). Tres pesos triangulares enlazan las piezas en una red con tres E6 intercambiables antes del giro. El pegado es único salvo orientación con las simetrías especificadas. Conservar el nuevo E6, distinguir los bloques y mantener las tres energías selecciona una pareja de clases y su inversa. El censo de Opus da tres familias netas en esa lectura, sin enlace ligero entre fuerzas. Criterio formulado conociendo los ejemplos. Cálculo de red y energías independiente.

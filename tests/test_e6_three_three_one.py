@@ -5741,3 +5741,69 @@ def test_r10200_r10369_stored_data_of_integration_54():
     names = "sixth-lattices sixth-shifts m30-couplings m30-direction m32-vacuum sixth-susy"
     for name in names.split():
         assert "ntegración 54" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10240_r10429_stored_data_of_integration_55():
+    """Integration 55: pair masses of M34, the two filters, W -> -W with one 1/6 turn."""
+    from pathlib import Path
+
+    # R10240 to R10245
+    z4r = _stored("z4r_build")
+    lists = [x for x in z4r["list: classes of h by left lattice and kind of half turn"].values()]
+    total = sum(sum(x.values()) for x in lists)
+    assert (len(lists), total, total - sum(x.get("none", 0) for x in lists)) == (20, 28297, 28257)
+    index = [v for k, v in z4r.items() if k.startswith("index")]
+    assert [x["three families"] for x in index] == [1091, 747]
+    assert sum(x["strings"] for x in index) == 24591
+    rows = [x for x in z4r["rows"] if x["state"] == "tested"]
+    assert (len(z4r["rows"]), len(rows), z4r["clean"]) == (229, 207, 0)
+    assert (z4r["cubics"], z4r["violations"]) == (205060, 0)
+    places = [x["origin"]["Q"] for x in rows]
+    assert places.count({"T4": 3}) == 51
+    assert places.count({"plane 1": 1, "plane 2": 1, "plane 3": 1}) == 108
+    assert z4r["families alike"] == 4
+
+    # R10380: help p = w + 2c/3 - y of a pair, hypercharge y6 / 6
+    def share(colours, weak, y6):
+        w = Fr(colours if weak == 2 else 0)
+        c = Fr(weak if colours == 3 else 0)
+        return w + Fr(2, 3) * c - 2 * colours * weak * Fr(y6, 6) ** 2
+
+    pairs = [(3, 2, 1), (3, 1, 2), (1, 2, 3), (3, 1, 4), (1, 1, 6), (1, 2, 0), (3, 1, 1)]
+    assert [share(*x) for x in pairs] == [4, 0, 0, -2, -2, 1, Fr(1, 2)]
+    # R10384 to R10388
+    both = _stored("forces_filter")["pass both"]
+    lattice = [x for x in both if x["list"] in ("d4", "a5")]
+    assert len(both) == 30 and len(lattice) == 9
+    limit = {tuple(x["V"]): x["forces"]["largest m_S"] for x in lattice}
+    assert 2.7e11 < limit[17, 0, 9, 54, 26, 1] < 2.9e11
+    assert 5.5e11 < limit[17, 0, 33, 25, 24, 3] < 5.7e11
+    assert min(limit[18, 0, 37, 63, 110, 3], limit[18, 0, 37, 78, 56, 3]) > 3.9e12
+    assert (18, 15, 22, 45, 56, 3) in limit and (34, 3, 419, 254, 12) in limit
+    # R10392
+    majorana = _stored("forces_filter_majorana")
+    assert majorana["parities with cubic top, D = 0 and no extra U(1)"] == 128
+    assert majorana["of them with no Majorana mass at any order"] == 4
+    for x in majorana["those"]:
+        assert x["charges outside the real span"] == 0 and x["terms outside the cone"] == x["terms"]
+        assert x["distance of -A and of A"][0] == 0 < x["distance of -A and of A"][1]
+    # R10421, R10426 to R10428
+    assert max(abs(x) for x in _stored("m34_bl")["anomalies"].values()) < 1e-11
+    kept = _stored("m34_bminusl")
+    orders = "field choices by least order (99 = none)"
+    least = {k: v[orders] for k, v in kept.items() if isinstance(v, dict)}
+    assert least["u u d e"] == {"99": 126} and least["Q Q Q L"] == {"99": 81}
+    assert kept["u d d L H_u"]["B + L"] == [0.0]
+    assert least["u d d L H_u"]["3"] == 36 and sum(least["u d d L H_u"].values()) == 1134
+    colour = _stored("m34_colour")
+    assert colour["all six off, D = 0 only"] and "none" in colour["all six off, D = 0 and cubic F"]
+    assert 0.24 < colour["least size X of the largest of the six"][0] < 0.25
+    miss = {x[0]: x[1] for x in colour["forces, 1 coloured pairs heavy, B + L broken at 1e+12"]}
+    assert miss["1e+09"] < 0.5 < miss["1e+10"]
+    sets = [v for k, v in _stored("m34_forces").items() if k.startswith("set ")]
+    high = [x[1] for v in sets for x in v if x[0] >= 1e9]
+    assert 8.4 < min(high) and max(high) < 23
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    names = "m34-base forces-filter z4r-build sixth-lattices m32-vacuum target-symmetry"
+    for name in names.split():
+        assert "ntegración 55" in (reports / f"{name}.md").read_text(encoding="utf8")

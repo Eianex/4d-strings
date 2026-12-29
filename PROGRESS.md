@@ -4,6 +4,79 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (octava entrada) · Frente B: M34 cae porque sus partículas de más pesan lo que no deben, y nos deja una simetría que frena al protón y da masa a los neutrinos; M33 sigue primera, sin equilibrio
+
+**La idea.** En la entrada anterior dos cuerdas, M33 y M34, pasaban las cuentas rápidas con una suposición: que cada partícula de más pueda pesar lo que convenga. Hoy hemos preguntado a M34 cuánto pesan de verdad, y con esas masas las tres fuerzas no se juntan. **M34 pasa a la reserva.** Al desmontarla ha aparecido algo que vale la pena pedir a las siguientes: una sola simetría que protege al protón y hace ligeros a los neutrinos. Sigue sin haber ningún equilibrio resuelto, ni en M33 ni en ninguna otra de esta clase.
+
+Un autor por informe, sin revisión externa. «Encender un campo» es darle un valor en el vacío; «orden n», que un término necesita n campos encendidos. Las fuerzas se comparan con el inverso de su intensidad, 1/α.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| las fuerzas de M34 | la cuerda, su hipercarga, su paridad, a un lazo | no se juntan con las masas que la cuerda da | correcciones de la cuerda de más de nueve unidades en 1/α |
+| el protón de M34 | lo mismo | las dos vías habituales llevan uno de dos campos concretos | una vía que no cambie B + L: la hay, y es mucho más débil (abajo) |
+| la regla de las fuerzas | masas libres, sin correcciones de la cuerda | qué parejas ayudan y cuáles estorban | un vacío que fije las masas, como en M34 |
+| el punto A₂³ con un giro de un sexto | un solo giro, k_Y hasta 11/3 | ninguna de 207 cuerdas trata igual a las familias y protege al Higgs | una de las que quedan por mirar |
+
+**1. M34 cae por las fuerzas (R10420 a R10429).**
+
+- **Lo que hacía falta.** Que las ocho parejas de más con color fueran ligeras, y las de carga 1/2, pesadas.
+- **Lo que da la cuerda es lo contrario.** Dos de las condiciones de equilibrio (D = 0 y los términos de tres campos de F = 0) obligan a que al menos una pareja con color pese casi 10¹⁷ GeV. *Calculado; que no haya otra salida lo dice un programa numérico, sin demostración.*
+- **La consecuencia.** El peso máximo de las supercompañeras baja de 7·10¹⁰ a 1,3·10⁹ GeV, y eso dejando libre todo lo demás. Si estimamos las masas de todas las parejas, las fuerzas se quedan a entre 8,5 y 23 unidades de juntarse; se tolera 0,5. *Los tamaños son una estimación.*
+- **Y un segundo tropiezo.** El término que da masa al Higgs contiene el que da masa a una pareja de quarks de más. Si el Higgs es ligero, esa pareja también, y una pareja así acelera la rotura del protón.
+- **Lo que sí se confirma.** Un segundo programa encuentra los mismos 328 campos y 254 contactos, y otra vez cada contacto directo vale g, como en M30.
+
+**2. Lo bueno de M34: un solo valor para el protón y los neutrinos (R10421, R10423, R10429).**
+
+- **Qué se ha visto.** Hay en M34 una fuerza ligada a la suma de bariones y leptones, B + L. De los 46 campos que se pueden encender, 44 no la notan. La rompen los otros dos, que tienen que valer lo mismo. *Calculado, exacto por cargas.*
+- **El protón.** Las vías habituales que lo destruyen cambian B + L en dos unidades, así que necesitan uno de esos dos campos, a cualquier orden. Si el valor es pequeño, el protón dura.
+- **Una vía se escapa.** El informe decía «todas». Al integrarlo hemos visto que no: un neutrón que acaba en electrón y pion pierde un barión y gana un leptón, y B + L no cambia. En M34 esa vía está permitida con tres campos encendidos (R10430). Lleva un Higgs de más, y eso la hace unas 10⁻¹⁶ veces más débil. *Lo primero, calculado; el tamaño, estimado.*
+- **Los neutrinos.** Uno de los dos da la masa grande a los neutrinos derechos, y esa masa es la que hace tan ligeros a los nuestros.
+- **La relación.** El protón se rompe tanto más deprisa cuanto mayor es el valor; los neutrinos pesan tanto menos. En el producto el valor desaparece. **Todavía no es un número:** faltan coeficientes que no sabemos calcular. Con tamaños razonables cabe un valor de unos 2·10¹² GeV, pero lo elegimos nosotros. *Estimación.*
+- **El precio.** Las familias solas estropean esa simetría a nivel cuántico. En M34 lo arreglan nueve parejas de más, que no pesan hasta que B + L se rompe, y son parte de lo que separa a las fuerzas.
+- **Es algo encontrado en M34, no una ley.** Si se extiende a otras cuerdas lo está mirando `b-plus-l`.
+
+**3. Una regla para saber qué materia de más conviene (R10380 a R10392).**
+
+A un lazo y con masas libres, la condición para que las tres fuerzas se junten se reduce a sumar la «ayuda» de cada pareja:
+
+| pareja de más | Q | doblete sin hipercarga | triplete de hipercarga 1/6 | d, Higgs | u, e |
+|---|---|---|---|---|---|
+| ayuda | +4 | +1 | +1/2 | 0 | −2 |
+
+Cada ayuda se multiplica por lo ligera que sea la pareja. Lo que hay que reunir crece con el nivel de hipercarga: por eso conviene 5/3, el de la unificación clásica. *Deducido.*
+
+- **Cuántas pasan.** Con esa regla y la prueba del «segundo fotón», pasan **24 cuerdas guardadas**: 15 de la red de M30, ella incluida, y nueve de otras redes, con M33 y M34. **Corrige lo que dijimos en la entrada anterior, que en esas redes eran solo dos.** *Calculado, en listas parciales.*
+- **Dos suplentes.** M36 y M37, con la misma hipercarga que M33. En M36 pesa una familia, pero el top y el bottom viven en quarks distintos, y en la naturaleza van casi siempre juntos. En M37 la vía directa del protón no aparece hasta diez campos, y el bottom no pesa de entrada.
+- **Una lección para construir.** Dos cuerdas (M38 y una casi gemela) conservan las dos fuerzas ocultas que pedíamos. No sirven así: las parejas que juntan las fuerzas visibles notan también la oculta, y se les piden dos masas opuestas. *Estimación.* La próxima cuerda debe separar las dos cosas.
+- **Un aviso para M33.** Sus fuerzas piden 1/α de 19,75 o más, y eso no casa con fuerzas ocultas de tres a cinco colores. *Estimación.*
+- **Pasar estas cuentas no basta.** Suponen masas libres, justo lo que ha fallado en M34.
+
+**4. La simetría que protege al Higgs, buscada dentro del giro (R10240 a R10246).**
+
+Queríamos una simetría exacta que cambie el signo de W, la energía que decide masas y contactos: con ella, el Higgs no puede recibir una masa enorme. El mejor sitio parecía un punto donde los tres planos van por separado.
+
+- **Existe:** 28 257 maneras de tenerla. *Calculado; lista completa en 20 de 23 redes.*
+- **No sale limpia:** en ninguna de las 207 cuerdas de tres familias examinadas trata igual a las tres familias y protege a la vez una pareja de Higgs.
+- **Por qué:** las tres copias de un quark salen de tres puntos; la media vuelta deja uno quieto y cambia los otros dos entre sí. *Deducido, si nada más distingue a las copias.*
+- **Lo que falta.** En cinco cuerdas las familias sí salen iguales, y lo que no hay es Higgs. El siguiente intento es añadirles un desplazamiento de un tercio.
+- No excluye la clase: quedan tres redes y varios miles de desplazamientos sin mirar.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| M34 es la segunda candidata y admite supercompañeras de 7·10¹⁰ GeV (R10286) | en reserva; 1,3·10⁹ GeV como mucho, y con las masas estimadas no se juntan |
+| exactamente dos cuerdas pasan las dos cuentas en las otras redes (R10286) | nueve, con las masas libres (R10385) |
+| ninguna pasa además la de las dos fuerzas ocultas (R10292) | dos pasan las tres por separado, pero no a la vez (R10388, R10389) |
+| en M32 el cociente bottom/tau sale de 2,4 a 6 (R10365) | esos puntos no cumplían bien D = 0; hay que repetirlos. M32 sigue en reserva por otros dos motivos |
+| B + L protege en M34 de todas las vías del protón (informe `m34-base`) | de las que cambian B y L en el mismo sentido (R10421, R10430) |
+| si no queda un segundo fotón, los neutrinos pueden tener masa pequeña (informe `forces-filter`) | no siempre: en M37 fallan 4 de 128 paridades. Visto al integrar (R10392); las listas no cambian |
+| ese punto con tres planos estaba «sin construir» (`target-symmetry`) | es una clase que ya teníamos, sin su segundo giro |
+
+**Cómo se sigue.** La pregunta que apartó a M34, hecha a M33: ¿la obliga el equilibrio a dar mucho peso a alguna pareja con color? Está en marcha (`m33-base`). También lo están la misma cuenta para las 24 (`colour-24`) y el alcance de B + L (`b-plus-l`). De las tres no contamos conclusiones.
+
+*Registro: 31 resultados nuevos (R10240 a R10246, R10380 a R10392, R10420 a R10430) y notas en otros trece. Repetidas las cuentas principales de M34 y la regla de las fuerzas: mismos números. Detalle técnico: secciones 391 a 393 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (séptima entrada) · Frente B: dos cuerdas nuevas, M33 y M34, pasan a la vez la cuenta de las fuerzas y la del «segundo fotón»; M33 va ahora primera, sin equilibrio todavía
 
 **La idea.** Hoy la lista cambia de cabeza. Empezamos mirando M30 por dentro: cuánto valen los contactos que dan masa a su familia pesada. Luego le añadimos un desplazamiento y salió una hija más limpia, M32, que cae en dos cuentas de segundos. Pasamos esas dos cuentas a otras tres redes, y ahí hay dos cuerdas que las superan juntas. La mejor, **M33**, tiene además la hipercarga de siempre, la de la unificación clásica. **No hay ningún equilibrio resuelto, ni en ella ni en ninguna:** M33 es una candidata que ha pasado las pruebas baratas.
@@ -67,6 +140,8 @@ El límite de las fuerzas lo hemos repetido con un segundo programa y coincide. 
 - **Traen partículas de carga fraccionaria,** que tienen que pesar o quedar encerradas por una fuerza oculta. Dos parejas de ellas llevan color y cuentan en las fuerzas.
 
 Una tercera, **M35**, sí conserva las dos fuerzas ocultas que pedíamos, de 3 y 5 colores, pero sus fuerzas visibles fallan: queda en reserva. Y dos cuerdas tienen por fin exacto el cuarto de vuelta que buscábamos; ninguna sirve, porque les sobra una fuerza o no tienen equilibrio posible.
+
+*(Corregido en la octava entrada: con otras paridades pasan nueve cuerdas de estas redes, no dos, y M34 está en reserva; sus 7·10¹⁰ GeV suponían masas libres.)*
 
 **El orden de trabajo.** M33 primera, M34 segunda. M30 y M2 siguen de candidatas, detrás.
 

@@ -1,0 +1,46 @@
+{
+ "values allowed": 44,
+ "largest number of values": 6,
+ "u d d L H_u": {
+  "B + L": [
+   0.0
+  ],
+  "field choices by least order (99 = none)": {
+   "3": 36,
+   "4": 100,
+   "5": 304,
+   "6": 330,
+   "99": 364
+  },
+  "example": {
+   "fields": [
+    30,
+    64,
+    293,
+    171,
+    31
+   ],
+   "values": [
+    133,
+    204,
+    271
+   ]
+  }
+ },
+ "u u d e": {
+  "B + L": [
+   -2.0
+  ],
+  "field choices by least order (99 = none)": {
+   "99": 126
+  }
+ },
+ "Q Q Q L": {
+  "B + L": [
+   2.0
+  ],
+  "field choices by least order (99 = none)": {
+   "99": 81
+  }
+ }
+}

@@ -7,7 +7,6 @@ import json
 import sys
 
 import mpmath as mp
-import numpy as np
 import su5su2b_model as sm
 from su5su2_vacuum import Y5
 from su5su2b_point import EVERY, SIZE, SLOPES
@@ -18,7 +17,7 @@ mp.mp.dps = 60
 def value(m, outer, x, legs=()):
     c, e = m.poly(outer, legs)
     return mp.fsum(
-        mp.mpf(float(a)) * mp.fprod(v**int(k) for v, k in zip(x, r, strict=True) if k)
+        mp.mpf(float(a)) * mp.fprod(v ** int(k) for v, k in zip(x, r, strict=True) if k)
         for a, r in zip(c, e, strict=True)
     )
 
@@ -39,7 +38,9 @@ def main(path):
             continue
         m = sm.Model(row["seed"], 5)
         big, bar = m.components("PD"), m.components("pd")
-        q5 = [r for r in big if (r[0] == "P" and r[1] in "456789") or (r[0] == "D" and r[-1] == "d")]
+        q5 = [
+            r for r in big if (r[0] == "P" and r[1] in "456789") or (r[0] == "D" and r[-1] == "d")
+        ]
         b5 = [c for c in bar if (c[0] == "d" and c[-1] == "u") or c in ("p2", "p3", "p4")]
 
         def mass(x, part, m=m, q5=q5, b5=b5):
@@ -48,7 +49,9 @@ def main(path):
 
         def conditions(*u, m=m, mass=mass):
             x = fields(m, u)
-            return [value(m, (s,), x) for s in SLOPES] + [mp.det(mass(x, "weak")) * mp.mpf(10) ** 12]
+            return [value(m, (s,), x) for s in SLOPES] + [
+                mp.det(mass(x, "weak")) * mp.mpf(10) ** 12
+            ]
 
         start = [row["vevs"][k] for k in ("A1-", "A2", "W2", "W1-", "N4-")]
         u = mp.findroot(conditions, start, tol=mp.mpf(10) ** -80, maxsteps=40, verify=False)
@@ -60,10 +63,23 @@ def main(path):
             q[0] = {"u": 1, "d": -1}.get(m.comp[n][-1], 0) if n[0] == "E" else 0
             d = [a + b * v * v for a, b in zip(d, q, strict=True)]
         total = f + mp.fsum(z * z for z in d)
-        weak, col = (sorted(abs(z) for z in mp.svd_r(mass(x, p), compute_uv=False)) for p in ("weak", "colour"))
+        weak, col = (
+            sorted(abs(z) for z in mp.svd_r(mass(x, p), compute_uv=False))
+            for p in ("weak", "colour")
+        )
         moved = max(abs(float(a) - b) for a, b in zip(u, start, strict=True))
-        print(row["seed"], "sum |F|^2 + D^2", mp.nstr(total, 3), "moved", f"{moved:.0e}", "doublets",
-              [mp.nstr(z, 3) for z in weak[:2]], "triplets", [mp.nstr(z, 3) for z in col[:2]], flush=True)
+        print(
+            row["seed"],
+            "sum |F|^2 + D^2",
+            mp.nstr(total, 3),
+            "moved",
+            f"{moved:.0e}",
+            "doublets",
+            [mp.nstr(z, 3) for z in weak[:2]],
+            "triplets",
+            [mp.nstr(z, 3) for z in col[:2]],
+            flush=True,
+        )
 
 
 if __name__ == "__main__":

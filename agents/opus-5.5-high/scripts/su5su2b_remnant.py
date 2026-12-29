@@ -4,7 +4,6 @@ smallest number of vevs in every mass, Yukawa and dangerous operator (exact rule
 Run: python su5su2b_remnant.py SHIFT T1,T2 "N1 N2 ..."
 """
 
-import itertools
 import sys
 from math import gcd
 

@@ -79,6 +79,8 @@ class String:
         self.g = np.array([self.row[x] for x in self.gens])
         self.names = [x for x, k in self.kind.items() if k in "TtQqPpDdA"]
         self.m = np.array([self.row[x] for x in self.names])
+        one = torsion == (24, 12)  # strings 219 and 221 with one anomalous U(1)
+        self.force = np.array([0, 10, 1, 0]) * 3.0 if one else np.zeros(4)
 
     def closed(self, basis):
         z = ~reduce(basis, self.g).any(1)
@@ -105,7 +107,9 @@ class String:
         return seen
 
     def dflat(self, f):
-        """Largest subset of the fields f that can be on with D = 0 (T3, X, A, B)."""
+        """Largest subset of the fields f that can be on with D = 0 (T3, X, A, B).
+
+        self.force: right-hand side when one U(1) is anomalous (su5su2_supports.FI)."""
         on = [i for i in range(len(self.gens)) if f >> i & 1]
         while on:
             q = self.g[on][:, 11:].T.astype(float)
@@ -114,12 +118,14 @@ class String:
             r = linprog(
                 np.r_[np.zeros(n), -np.ones(n)],
                 A_eq=np.c_[q, 0 * q],
-                b_eq=np.zeros(4),
+                b_eq=self.force,
                 A_ub=np.c_[-np.eye(n), np.eye(n)],
                 b_ub=np.zeros(n),
                 bounds=[(0, None)] * n + [(0, 1)] * n,
             )
-            return sum(1 << i for i, x in zip(on, r.x[n:], strict=True) if x > 0.5)
+            if r.status:
+                return 0
+            return sum(1 << i for i, x in zip(on, r.x[n:], strict=True) if x > 1e-6)
         return 0
 
     def look(self, basis):

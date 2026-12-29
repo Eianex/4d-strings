@@ -16,7 +16,9 @@ from su5su2_vacuum import Y5, Y10
 
 SIZE = {"E": 0.35, "E7": 0.25, "N1": 0.2, "N5": 0.15}
 SLOPES = "E6u A1+ W1+ N4+".split()
-EVERY = [f"E{i}{s}" for i in range(1, 10) for s in "ud"] + "A1+ A1- W1+ W1- N4+ N4- A2 W2 N5".split()
+EVERY = [
+    f"E{i}{s}" for i in range(1, 10) for s in "ud"
+] + "A1+ A1- W1+ W1- N4+ N4- A2 W2 N5".split()
 EVERY += ["N1", "N2", "N3", "W1+uu", "W1+dd", "W1-uu", "W1-dd", "W2uu", "W2dd"]
 
 
@@ -89,7 +91,9 @@ def adjoints(m, x):
     y = v["E1"] * v["E6"]
     out = {}
     for name, k in (("octet", -2.0), ("triplet", 3.0), ("X", 0.5)):  # d-symbol over that of Y
-        one = get["A1-", "A2"] * k * v["A2"] + get["A1-", "N5"] * v["N5"] + get["A1-", "W2"] * v["W2"]
+        one = (
+            get["A1-", "A2"] * k * v["A2"] + get["A1-", "N5"] * v["N5"] + get["A1-", "W2"] * v["W2"]
+        )
         two = get["A1-", "A2"] * k * v["A1-"] + get["A2", "N4-"] * v["N4-"]
         two += get["A2", "W1-"] * v["W1-"]
         out[name] = abs(y) * np.hypot(one, two)
@@ -145,13 +149,25 @@ def main(first, last, path=None):
             weak = np.linalg.svd(sm.fives(m, x, "weak")[0])[1][::-1]
             col = np.linalg.svd(sm.fives(m, x, "colour")[0])[1][::-1]
             ten = {p: np.linalg.svd(sm.tens(m, x, p)[0])[1][::-1] for p in Y10}
-            row = {"seed": seed, "vevs": dict(zip([m.comp[n] for n in m.on], x.tolist(), strict=True))}
+            row = {
+                "seed": seed,
+                "vevs": dict(zip([m.comp[n] for n in m.on], x.tolist(), strict=True)),
+            }
             row |= {"F": f, "D": d, "doublets": weak.tolist(), "triplets": col.tolist()}
             row |= {p: v.tolist() for p, v in ten.items()} | {"24": adjoints(m, x)}
             rows.append(row)
-            print(f"  A1- {a:.4f}", {n: round(v, 3) for n, v in row["vevs"].items()}, f"F {f:.0e} D {d:.0e}")
+            print(
+                f"  A1- {a:.4f}",
+                {n: round(v, 3) for n, v in row["vevs"].items()},
+                f"F {f:.0e} D {d:.0e}",
+            )
             print("   doublets", weak[:4].round(6), "triplets", col[:4].round(5), flush=True)
-            print("   10:", {p: v[:3].round(4).tolist() for p, v in ten.items()}, "24", {k: round(v, 4) for k, v in row["24"].items()})
+            print(
+                "   10:",
+                {p: v[:3].round(4).tolist() for p, v in ten.items()},
+                "24",
+                {k: round(v, 4) for k, v in row["24"].items()},
+            )
     if path:
         with open(path, "w") as f:
             json.dump(rows, f, indent=0)

@@ -2,7 +2,8 @@
 
 Rule: su5su2_allorders.py (each right count at least 1 and 1 modulo 3, sectors, charges), and one
 SU(2) x SU(5) invariant with the monomial inside.  Spinor indices: u and d must pair between
-different factors; a doublet is not paired with itself.  Run: python su5su2b_potential.py SHIFT T1,T2 "N1 ..." ORDER
+different factors; a doublet is not paired with itself.
+Run: python su5su2b_potential.py SHIFT T1,T2 "N1 ..." ORDER
 """
 
 import itertools
@@ -41,7 +42,7 @@ def invariant(mono):
 
 
 def monomials(s, on, order, outer=()):
-    """Exponent vectors (tuples of names) of the allowed terms with `outer` and up to `order` vevs."""
+    """Allowed terms (tuples of names) with `outer` and up to `order` vevs."""
     base = sum((s.row[x] for x in outer), np.zeros(15, int))
     v = np.array([s.row[x] for x in on])
     out = []

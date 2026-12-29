@@ -57,9 +57,7 @@ class Model:
         base = sum((self.v[x] for x in outer), np.zeros(15, int))
         key = (-base[0] % 3, -base[1] % 3, *(-base[12:]))
         return [
-            tuple(self.on[i] for i in c)
-            for w, c in self.table.get(key, [])
-            if so.allowed(w + base)
+            tuple(self.on[i] for i in c) for w, c in self.table.get(key, []) if so.allowed(w + base)
         ]
 
     def coefficient(self, key):

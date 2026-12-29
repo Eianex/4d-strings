@@ -10,8 +10,8 @@ import json
 import sys
 from collections import Counter
 
-import su5su2b_classes as cl
 import numpy as np
+import su5su2b_classes as cl
 
 
 def main(shift, torsion, path):
@@ -25,7 +25,7 @@ def main(shift, torsion, path):
         ten = [a for a, n in z["ten"].items() if n > 0]
         five = [a for a, n in z["five"].items() if n > 0]
 
-        def ok(*c):
+        def ok(*c, b=b):
             v = cl.W - np.sum(c, axis=0)
             return not cl.reduce(b, [v]).any()
 
@@ -38,11 +38,16 @@ def main(shift, torsion, path):
         ]
         higgs = z["higgs"]
         pairs = [
-            sorted((i, j)) for h in higgs[:1] for i, x in enumerate(ten) for j, y in enumerate(ten)
+            sorted((i, j))
+            for h in higgs[:1]
+            for i, x in enumerate(ten)
+            for j, y in enumerate(ten)
             if i <= j and ok(h, x, y)
         ]
         out[r["rank"], r["octets"], tuple(r["ten"]), len(four), len(higgs), str(pairs)] += 1
-    print(shift, "(charges broken, octets, light 10, allowed 10 10 10 5b, Higgs classes, top pairs)")
+    print(
+        shift, "(charges broken, octets, light 10, allowed 10 10 10 5b, Higgs classes, top pairs)"
+    )
     for k, n in sorted(out.items()):
         print("  ", k, n)
 

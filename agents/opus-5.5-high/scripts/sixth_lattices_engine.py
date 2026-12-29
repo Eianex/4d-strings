@@ -26,6 +26,15 @@ def dplane(off, cap):
     return np.c_[x, x]
 
 
+def half(n, g, k, cap=16.):
+    """J4, J5: complement of an A2 (coordinates 1 to 3) in A_n, class 3 g + k: g = class of A_n, k = class of the A2 part."""
+    m = np.stack(np.meshgrid(np.arange(-5, 6), *[np.arange(-7, 8)] * (n - 2), indexing="ij"), -1).reshape(-1, n - 1)
+    c = 3 * m[:, 0] + k
+    m, c = m[c + m[:, 1:].sum(1) == g], c[c + m[:, 1:].sum(1) == g]
+    x = np.c_[np.repeat(c[:, None] / 3, 3, 1), m[:, 1:]] - g / (n + 1)
+    return x[(x * x).sum(1) <= cap]
+
+
 @functools.lru_cache(None)
 def lattice(t, g):
     """D4: class g = 0..3 (0, v, s, c), planes: A2, then sqrt2 A2 on two planes.   K: the complement of A2 in D4, class g = 3 d + kappa."""
@@ -33,6 +42,12 @@ def lattice(t, g):
         return np.vstack([E.product([E.planes(k, 6.1), dplane(tuple(k * WL + HALF[g]), 6.1)], 6.1) for k in range(3)])
     if t == "K":
         return dplane(tuple(g % 3 * WL + HALF[g // 3]), 6.8)
+    if t[0] == "J":
+        return half(int(t[1]), g // 3, g % 3)
+    if t == "A4":
+        n = np.stack(np.meshgrid(*[np.arange(-3, 4)] * 5, indexing="ij"), -1).reshape(-1, 5)
+        x = n[n.sum(1) == g] - g / 5
+        return x[(x * x).sum(1) <= 6.6]
     if t == "A5":                                                       # six coordinates with sum zero, class g: norm of the shortest vector g (6 - g) / 6
         n = np.stack(np.meshgrid(*[np.arange(-3, 4)] * 6, indexing="ij"), -1).reshape(-1, 6)
         x = n[n.sum(1) == g] - g / 6
@@ -40,12 +55,25 @@ def lattice(t, g):
     return _lattice(t, g)
 
 
+def simple_or_one(r):
+    return r[:1] if len(r) == 2 else E.simple_of(r)
+
+
 @functools.lru_cache(None)
 def comp(t):
-    if t in ("D4", "A5"):
+    if t[0] == "J":
+        n = int(t[1])
+        r = [e for e in lattice(t, 0) if abs(e @ e - 2) < 1e-6]
+        r = np.array(r)
+        s = np.vstack([simple_or_one(r), [1., 1., 1.] + ([-1., -2.] if n == 4 else [-1.] * 3)])
+        w = np.linalg.pinv(s).T
+        rep = [min(lattice(t, 3 * g), key=lambda x: x @ x) for g in range(n + 1)]
+        lab = [((g, *a), (rep[g] + np.array(a) @ s) / 6, 3 * g) for g in range(n + 1) for a in itertools.product(range(6), repeat=len(s))]
+        return r, s, np.zeros(len(s), int), w, lab
+    if t in ("D4", "A5", "A4"):
         x = lattice(t, 0)
         r = x[np.abs((x * x).sum(1) - 2) < 1e-6]
-        assert len(r) == {"D4": 24, "A5": 30}[t]
+        assert len(r) == {"D4": 24, "A5": 30, "A4": 20}[t]
         s = E.simple_of(r)
         w = np.linalg.pinv(s).T
         co = np.round(np.linalg.lstsq(s.T, r.T, rcond=None)[0].T).astype(int)
@@ -69,6 +97,10 @@ def klass(t, x):
         g = int(round(-6 * x[0])) % 6
         assert np.abs(x + g / 6 - np.round(x + g / 6)).max() < 1e-6
         return g
+    if t == "A4":
+        g = int(round(-5 * x[0])) % 5
+        assert np.abs(x + g / 5 - np.round(x + g / 5)).max() < 1e-6
+        return g
     if t not in ("D4", "K"):
         return _klass(t, x)
     s = np.linalg.pinv(comp("K")[1] if t == "K" else E.simple_of(lattice(t, 0)[np.abs((lattice(t, 0)**2).sum(1) - 2) < 1e-6]))
@@ -79,12 +111,34 @@ def klass(t, x):
     raise ValueError(t)
 
 
+_vectors = E.vectors
+
+
+@functools.lru_cache(None)
+def vectors(t, i, g, m):
+    """Same as nosusy_e6_engine.vectors, with a full search of the nearest point for the lattices J, whose short vectors are long."""
+    if t[0] != "J":
+        return _vectors(t, i, g, m)
+    V = comp(t)[4][i][1]
+    s = comp(t)[1]
+    c = np.linalg.pinv(s).T @ (m * V)
+    s0 = m * V - np.round(c) @ s
+    big = lattice(t, 0)
+    x = big + s0
+    x = x[(x * x).sum(1).argmin()]
+    x = lattice(t, g) + x
+    n = (x * x).sum(1)
+    x = x[n < 2 + 1e-6]
+    return x, (x * x).sum(1), x @ V
+
+
+E.vectors = vectors
 E.lattice, E.comp, E.klass = lattice, comp, klass                       # before any other module binds them
 
 import sixth_susy_scan as SCAN  # noqa: E402
 from sixth_susy_engine import FLOW, RIGHT, ST, TOL  # noqa: E402
 
-NCLASS = {"D4": 4, "K": 12, "A5": 6}
+NCLASS = {"D4": 4, "K": 12, "A5": 6, "A4": 5, "J4": 15, "J5": 18}
 EXTRA = {}                                                              # name: (types, star, automorphisms)
 
 
@@ -176,6 +230,10 @@ def install():
     assert len(G) == 72 and min(sum(x * (6 - x) / 6 for x in g[:4]) + (g[4] > 0) for g in G if any(g)) > 3.99
     EXTRA["A5^4"] = ("A5",) * 4 + ("K",), [((*g[:4], 3 * g[4] + k), k) for g in sorted(G) for k in range(3)]
     SCAN.NAME["a5"] = "A5^4"
+    H = {tuple(int(x) for x in np.array(c) @ [[1, 0, 1, 4, 4, 1], [1, 1, 0, 1, 4, 4], [1, 4, 1, 0, 1, 4], [1, 4, 4, 1, 0, 1], [1, 1, 4, 4, 1, 0]] % 5) for c in itertools.product(range(5), repeat=5)}
+    assert len(H) == 125 and min(sum(x * (5 - x) / 5 for x in h) for h in H if any(h)) > 3.99
+    EXTRA["A4^5"] = ("A4",) * 5 + ("J4",), [((*h[:5], 3 * h[5] + k), k) for h in sorted(H) for k in range(3)]   # N(A4^6) minus an A2 of the last A4
+    SCAN.NAME["a4"] = "A4^5"
 
 
 install()

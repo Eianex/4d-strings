@@ -5807,3 +5807,69 @@ def test_r10240_r10429_stored_data_of_integration_55():
     names = "m34-base forces-filter z4r-build sixth-lattices m32-vacuum target-symmetry"
     for name in names.split():
         assert "ntegración 55" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10400_r10549_stored_data_of_integration_56():
+    """Integration 56: M33 in reserve, hypercharge below 5/3, M41 and M42, U(1) for the proton."""
+    import math
+
+    # R10401, R10403, R10407
+    checks = _stored("m33_checks")
+    forced = checks["forced by D = 0, SU(2)^4 whole"]["least X"]
+    assert forced["59"] == forced["94"] == 3.0 and checks["same without 59"] is None
+    colour = [v for k, v in _stored("m33_colour").items() if k != "forces"]
+    assert len(colour) == 12
+    assert all(p["least number heavy"] == 0 for x in colour for p in x.values())
+    half = _stored("m33_half")
+    top = max(x["mean (GeV)"] for x in half["classes"])
+    assert half["asked (GeV)"]["1e+10"] > 4 * top and top < 2.6e16
+    # R10406
+    masses = _stored("m33_masses") + _stored("m33_masses_directed")
+    assert {x["class"] for x in masses} == set(range(12))
+    # R10440, R10441 by hand: h = X(mu), p = X(QQQL), three families and n light Higgs pairs
+    for pairs, level in ((1, Fr(1)), (0, Fr(5, 3))):
+        p = Fr(1)
+        h = -3 * p / (3 + pairs)  # colour -3h/2 = weak 3p/2 + n h/2
+        weak = 3 * p / 2 + pairs * h / 2
+        assert -3 * h / 2 == weak and (-3 * p / 2 - 4 * h + pairs * h / 2) / weak == level
+    rule = _stored("b_plus_l_rule")
+    assert set(rule["identities (0 = holds)"].values()) == {"0"} and len(rule["sets"]) == 113
+    count = _stored("b_plus_l_table")["count"]
+    assert (count["strings with a hit"], count["free + exchange + massive"]) == (56, 1)
+    # R10500: one loop by hand for all superpartners at 1e10 GeV
+    a, light, heavy = (98.4, 29.58, 8.47), (41 / 6, -19 / 6, -7), (11, 1, -3)
+    s = 5.27e17 * math.sqrt(4 * math.pi / 36.8)
+    low, high = math.log(1e10 / 91.19) / 2 / math.pi, math.log(s / 1e10) / 2 / math.pi
+    y, w, c = (x - b * low - d * high for x, b, d in zip(a, light, heavy, strict=True))
+    assert (round(y, 1), round(w, 1), round(c, 1)) == (48.1, 36.2, 37.3)
+    none = {x["m_S"]: x["none"]["k_Y"] for x in _stored("low_ky_rule")}
+    assert abs(none[1e10] - 2 * y / (w + c)) < 0.005
+    assert 1.39 < none[3e3] < 1.41 and 1.28 < none[1e12] < 1.3
+    # R10502, R10504
+    strings = _stored("low_ky_strings")
+    cubic = [x for x in strings["pass"] if x["cubic up"]]
+    assert abs(min(x["kY"] for x in cubic) - 29 / 21) < 1e-4
+    assert len(strings["B-L"]) == 25
+    assert sum(x["parities with D = 0"] for x in strings["B-L"]) == 255
+    # R10544 to R10549
+    screen = _stored("low_ky2_a4_screen")["strings"]
+    assert len(screen) == 309 and sum(x["kY"] < 1.45 for x in screen) == 31
+    m41, m42 = _stored("low_ky2_best")
+    assert m41["V"] == [10, 0, 108, 24, 162, 1] and m42["V"] == [15, 0, 175, 112, 102, 6]
+    for x in (m41["models"][0], m42["models"][-1]):
+        assert len(x["set"]) == 32 and x["Majorana rank by charges with this set"] == 3
+        assert x["U(1) left, on known matter"] == [0, 0]
+        assert x["miss factor 10, 3"]["1e+10, 3e+03"][0] == 0
+    pairs = [v for z in m42["models"][-1]["exponents of the pairs"].values() for v in z]
+    assert (len(pairs), pairs.count(max(pairs))) == (80, 31)
+    for x in _stored("low_ky2_masses"):
+        assert all(z["equal coefficients"] for z in x["two heaviest families"].values())
+    third = [1 / 3] * 3
+    for x in _stored("low_ky2_planes"):
+        assert x["H_u"] == 1 and len(x["terms"]["up"]) == 2
+        for t in x["terms"]["up"]:
+            assert all(max(abs(a - b) for a, b in zip(z, third, strict=True)) < 1e-3
+                       for z in t["sectors"][:2])
+        for n in ("Q+", "u"):
+            same = [z for z in x["sectors"][n].values() if abs(z[0] - z[2]) < 1e-3]
+            assert len(same) == 2 and len(x["sectors"][n]) == 3

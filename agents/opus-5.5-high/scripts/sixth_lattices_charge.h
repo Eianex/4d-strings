@@ -14,6 +14,7 @@ struct Charge {
   std::map<std::vector<long>, std::pair<D, int>> raw[4];                    // Q, T, L, E
   std::vector<std::pair<D, int>> sp[4];
   std::vector<std::pair<D, int>> out;                                       // (y, free directions)
+  std::vector<std::vector<D>> dir;                                          // the free directions of each solution
   std::set<std::vector<long>> seen;
   Charge(int n_, double k) : n(n_), kmax(k) {}
   static long rd(double x) { return std::lround(x * 1e4); }
@@ -60,7 +61,7 @@ struct Charge {
       if (!has || opt.size() < best.size()) best = opt, has = true;
       if (k == 2 || best.empty()) break;
     }
-    if (!has) { out.push_back({y, f}); return; }
+    if (!has) { out.push_back({y, f}); dir.push_back(F); return; }
     for (auto& o : best) { auto& b = o.first; double g = 0; for (double t : b) g += t * t; if (g < 1e-12) continue;
       D y2 = y; double c = (o.second.second - o.second.first) / g; for (int r = 0; r < f; r++) for (int i = 0; i < n; i++) y2[i] += c * b[r] * F[r][i];
       double t2 = 0; for (double t : y2) t2 += t * t; if (2 * t2 > kmax + 1e-4) continue;

@@ -424,10 +424,10 @@
 ~m32|dosocultas|cumple esa condición, y falla por otras
 ~m32|filtros|de aquí salen las dos cuentas
 ~m32|m30dir|aquí el bottom y el tau ya comparten Higgs
-~filtros|pliego|van antes que las tres condiciones
+~filtros|pliego|van antes que las condiciones
 ~sexr3|m14c61|el choque que aquí no aparece
 ~m30tope|m30dir|por qué bottom y tau tienen que caber juntos
-~m33|filtros|las pasa las dos
+~m33|filtros|las pasaba solo con las masas libres
 ~m34|filtros|las pasaba solo con las masas libres
 ~m33|dosocultas|lo que le falta
 ~m35|dosocultas|la cumple, y falla en las fuerzas
@@ -435,7 +435,16 @@
 ~sexredes|sexz4r|aquí sí hay dos con el cuarto de vuelta
 ~bmasl|protontres|otra manera de proteger al protón
 ~bmasl|m33|lo que conviene pedirle a la próxima
-~m34|m33|la misma prueba, pendiente en M33
+~m34|m33|cae por parejas con color; M33, por parejas de carga 1/2
+~m42|m30|mismo giro, otra red
+~m42|m33|toma su sitio
+~m42|sexmismas|su primer obstáculo
+~m41|sexmismas|el mismo obstáculo
+~kybajo|ayuda|menos hipercarga pide menos ayuda
+~kybajo|pliego|una condición nueva
+~residuo|m40|lleva la parte de orden 3
+~residuo|m39|no la tiene
+~bmaslcolor|pliego|qué materia de más conviene
 ~m38|dosocultas|las tiene, y chocan con las visibles
 ~ayuda|pliego|qué materia de más conviene
 ~sexa2|a2c|la misma clase, sin el segundo giro

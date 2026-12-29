@@ -52,7 +52,7 @@ class Values(eng.String):
         n = len(self.P)
         lam = np.hstack([self.P, self.q, self.H, np.ones((n, 1))])
         rt = np.hstack([self.gauge, np.zeros((len(self.gauge), 10))])
-        met = np.diag(np.r_[np.ones(33), -np.ones(9), 1.0])
+        met = np.diag(np.r_[np.ones(self.P.shape[1]), -np.ones(9), 1.0])
         c, b = integer_basis(np.vstack([lam, rt]))
         g = b @ met @ b.T
         assert np.abs(g - g.round()).max() < 1e-5, "fields are not mutually local"

@@ -1,0 +1,25 @@
+== three
+   (0,1,1,2)/6: free fields, by power {1: '-1/6', 2: '0', 3: '0'}; in the class of states the string has {1: '0', 2: '0', 3: '0'}; negative total 3, ways 36, still 24 x 3/36 = 2
+   (0,1,2,3)/6: free fields, by power {1: '0', 2: '-1/6', 3: '0'}; in the class of states the string has {1: '0', 2: '0', 3: '0'}; negative total 2, ways 24, still 24 x 2/24 = 2
+   (0,1,4,5)/12: free fields, by power {1: '-1/12', 2: '-1/6', 3: '-1/4', 4: '0', 5: '-1/12', 6: '0'}; in the class of states the string has {1: '0', 2: '0', 3: '0', 4: '0', 5: '0', 6: '0'}; negative total 12, ways 144, still 24 x 12/144 = 2
+   (0,1,1,1)/3: free fields, by power {1: '0'}; in the class of states the string has {1: '0'}; negative total 1, ways 12, still 24 x 1/12 = 2
+== other
+   sign and thirds: ('A1+A1+A1+A1+A2+A2+A2+A5+A5', 896, 900, ((3, 240),), (('vector', 2),))
+     same light states with the right turn (1, 2, 4)/9, extra sign 0, sign of the last angle 1, left E6 part of length^2 2/3; free right energies by power {1: '-1/9', 2: '-1/9', 3: '0', 4: '-1/9'}
+     same light states with the right turn (1, 2, 4)/9, extra sign 0, sign of the last angle -1, left E6 part of length^2 2/3; free right energies by power {1: '-1/9', 2: '-1/9', 3: '0', 4: '-1/9'}
+     (1, 1, 1)/3 another string 38
+     (1, 1, 1)/3 same light states 2
+     (1, 1, 2)/6 another string 22
+     (1, 1, 2)/6 tachyon 18
+     (1, 2, 3)/6 another string 40
+     (1, 2, 4)/9 another string 62
+     (1, 2, 4)/9 same light states 2
+     (1, 2, 4)/9 tachyon 520
+     (1, 4, 5)/12 another string 114
+     (1, 4, 5)/12 tachyon 74
+== forces
+   step 2: sign on two blocks: lowest left energy by power {0: '-1', 1: '0'}; forces V = 744, V' = 744, left by powers {1: 488, 2: 744}; 24 + (3) x 488 + (-1) x 744 = 744; difference 0; states of turned sectors below zero {}
+   thirds in the three blocks: lowest left energy by power {0: '-1', 1: '0', 2: '0'}; forces V = 744, V' = 312, left by powers {1: 258, 3: 744}; 24 + (4) x 258 + (-1) x 744 = 312; difference 0; states of turned sectors below zero {}
+   step 3: thirds in three, sign on two: lowest left energy by power {0: '-1', 1: '0', 2: '0', 3: '0', 4: '0', 5: '0'}; forces V = 744, V' = 312, left by powers {1: 170, 2: 258, 3: 488, 6: 744}; 24 + (12) x 170 + (-4) x 258 + (-3) x 488 + (1) x 744 = 312; difference 0; states of turned sectors below zero {}
+   exp(6 pi i Y) in two blocks: lowest left energy by power {0: '-1', 1: '-1/2'}; forces V = 744, V' = 744, left by powers {1: 520, 2: 744}; 24 + (3) x 520 + (-1) x 744 = 840; difference 96; states of turned sectors below zero {(1, '-1/2'): 4}
+   exp(2 pi i Y) in two blocks: lowest left energy by power {0: '-1', 1: '-1/6', 2: '-1/3', 3: '-1/2', 4: '-1/3', 5: '-1/6'}; forces V = 744, V' = 744, left by powers {1: 340, 2: 420, 3: 520, 6: 744}; 24 + (12) x 340 + (-4) x 420 + (-3) x 520 + (1) x 744 = 1608; difference 864; states of turned sectors below zero {(1, '-1/6'): 36, (2, '-1/3'): 9, (3, '-1/2'): 4, (4, '-1/3'): 9, (5, '-1/6'): 36}

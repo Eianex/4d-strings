@@ -1,0 +1,637 @@
+
+== M50: turn (2, 2, 2)/6
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, 0', '2: 0, 0', '3: 0, -1/2', '4: 0, 0', '5: 0, 0']
+   tachyons without inner momentum: 0
+   N_b 928, N_f 1792, N_b - N_f -864; primitive pairs from the eta quotients -160.0000
+   forces: SU(2) x SU(2) x SU(2) x SU(2) x SU(6) x SU(6) roots 68 ; neutral fermions of sector 0 (gravitini would be here): 0
+   Weyl fermions 896 by sector {0: 340, 1: 0, 2: 0, 3: 340, 4: 108, 5: 108}
+   complex scalars 378.0 by sector (both partners) {0: 486, 1: 0, 2: 135, 3: 0, 4: 135, 5: 0}
+   cubic anomaly after Green-Schwarz 3.0e-13, constant 0.2500, |trace vector| 124.7077
+   abelian directions: 2 anomalous trace along them: [-88.1816  88.1816]
+   Weyl: (factors SU(6)a SU(2)a SU(2)a SU(6)b SU(2)b SU(2)b)
+      sector 0: 1 x 00000 0 0 00000 1 0  U(1) (-1.225, 0.0)  dim 1 x 1 x 1 x 1 x 2 x 1
+      sector 0: 1 x 00000 0 0 00000 1 0  U(1) (1.225, 0.0)  dim 1 x 1 x 1 x 1 x 2 x 1
+      sector 0: 3 x 00000 0 0 00001 0 1  U(1) (0.816, 0.0)  dim 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 00000 0 0 00100 0 1  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 20 x 1 x 2
+      sector 0: 3 x 00000 0 0 01000 1 0  U(1) (-0.408, 0.0)  dim 1 x 1 x 1 x 15 x 2 x 1
+      sector 0: 1 x 00000 1 0 00000 0 0  U(1) (0.0, -1.225)  dim 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00000 1 0 00000 0 0  U(1) (0.0, 1.225)  dim 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 3 x 00001 0 1 00000 0 0  U(1) (0.0, -0.816)  dim 6 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 00100 0 1 00000 0 0  U(1) (0.0, 0.0)  dim 20 x 1 x 2 x 1 x 1 x 1
+      sector 0: 3 x 01000 1 0 00000 0 0  U(1) (0.0, 0.408)  dim 15 x 2 x 1 x 1 x 1 x 1
+      sector 3: 1 x 00000 1 1 00000 1 1  U(1) (0.0, 0.0)  dim 1 x 2 x 2 x 1 x 2 x 2
+      sector 3: 3 x 00000 1 1 10000 0 0  U(1) (0.408, 0.0)  dim 1 x 2 x 2 x 6 x 1 x 1
+      sector 3: 3 x 00001 0 0 00001 0 0  U(1) (-0.408, 0.408)  dim 6 x 1 x 1 x 6 x 1 x 1
+      sector 3: 1 x 00001 0 0 10000 0 0  U(1) (0.408, 0.408)  dim 6 x 1 x 1 x 6 x 1 x 1
+      sector 3: 3 x 10000 0 0 00000 1 1  U(1) (0.0, -0.408)  dim 6 x 1 x 1 x 1 x 2 x 2
+      sector 3: 1 x 10000 0 0 00001 0 0  U(1) (-0.408, -0.408)  dim 6 x 1 x 1 x 6 x 1 x 1
+      sector 4: 27 x 00000 0 0 00000 1 0  U(1) (0.408, 0.816)  dim 1 x 1 x 1 x 1 x 2 x 1
+      sector 4: 27 x 00000 1 0 00000 0 0  U(1) (-0.816, -0.408)  dim 1 x 2 x 1 x 1 x 1 x 1
+      sector 5: 27 x 00000 0 1 00000 0 1  U(1) (-0.408, 0.408)  dim 1 x 1 x 2 x 1 x 1 x 2
+   scalars: (factors SU(6)a SU(2)a SU(2)a SU(6)b SU(2)b SU(2)b)
+      sector 0: 18 x 00000 0 0 00000 0 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 3 x 00000 0 0 00001 1 1  U(1) (-0.408, 0.0)  dim 1 x 1 x 1 x 6 x 2 x 2
+      sector 0: 3 x 00000 0 0 00010 0 0  U(1) (-0.816, 0.0)  dim 1 x 1 x 1 x 15 x 1 x 1
+      sector 0: 3 x 00000 0 0 01000 0 0  U(1) (0.816, 0.0)  dim 1 x 1 x 1 x 15 x 1 x 1
+      sector 0: 3 x 00000 0 0 10000 1 1  U(1) (0.408, 0.0)  dim 1 x 1 x 1 x 6 x 2 x 2
+      sector 0: 3 x 00001 1 1 00000 0 0  U(1) (0.0, 0.408)  dim 6 x 2 x 2 x 1 x 1 x 1
+      sector 0: 3 x 00010 0 0 00000 0 0  U(1) (0.0, 0.816)  dim 15 x 1 x 1 x 1 x 1 x 1
+      sector 0: 3 x 01000 0 0 00000 0 0  U(1) (0.0, -0.816)  dim 15 x 1 x 1 x 1 x 1 x 1
+      sector 0: 3 x 10000 1 1 00000 0 0  U(1) (0.0, -0.408)  dim 6 x 2 x 2 x 1 x 1 x 1
+      sector 2: 27 x 00000 0 0 00000 0 0  U(1) (0.816, -0.816)  dim 1 x 1 x 1 x 1 x 1 x 1
+      sector 2: 27 x 00000 1 0 00000 1 0  U(1) (-0.408, 0.408)  dim 1 x 2 x 1 x 1 x 2 x 1
+      sector 4: 27 x 00000 0 0 00000 0 0  U(1) (-0.816, 0.816)  dim 1 x 1 x 1 x 1 x 1 x 1
+      sector 4: 27 x 00000 1 0 00000 1 0  U(1) (0.408, -0.408)  dim 1 x 2 x 1 x 1 x 2 x 1
+
+== M50b: turn (2, 2, 2)/6
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, 0', '2: 0, 0', '3: 0, -1/2', '4: 0, 0', '5: 0, 0']
+   tachyons without inner momentum: 0
+   N_b 928, N_f 1792, N_b - N_f -864; primitive pairs from the eta quotients -160.0000
+   forces: SO(8) x SU(4) x SU(4) x SU(5) roots 68 ; neutral fermions of sector 0 (gravitini would be here): 0
+   Weyl fermions 896 by sector {0: 340, 1: 0, 2: 0, 3: 340, 4: 108, 5: 108}
+   complex scalars 378.0 by sector (both partners) {0: 486, 1: 0, 2: 135, 3: 0, 4: 135, 5: 0}
+   cubic anomaly after Green-Schwarz 6.8e-13, constant 0.2500, |trace vector| 176.3633
+   abelian directions: 2 anomalous trace along them: [ -72.     -160.9969]
+   Weyl: (factors SU(5)a SU(4)a SO(8)b SU(4)b)
+      sector 0: 3 x 0000 000 0001 000  U(1) (1.0, 0.0)  dim 1 x 1 x 8 x 1
+      sector 0: 1 x 0000 000 0001 010  U(1) (0.0, 0.0)  dim 1 x 1 x 8 x 6
+      sector 0: 3 x 0000 000 1000 100  U(1) (-0.5, 0.0)  dim 1 x 1 x 8 x 4
+      sector 0: 3 x 0000 100 0000 000  U(1) (0.0, 1.118)  dim 1 x 4 x 1 x 1
+      sector 0: 1 x 0001 100 0000 000  U(1) (0.0, -0.671)  dim 5 x 4 x 1 x 1
+      sector 0: 3 x 0010 001 0000 000  U(1) (0.0, -0.224)  dim 10 x 4 x 1 x 1
+      sector 0: 1 x 1000 001 0000 000  U(1) (0.0, 0.671)  dim 5 x 4 x 1 x 1
+      sector 3: 3 x 0000 010 0000 100  U(1) (0.5, 0.0)  dim 1 x 6 x 1 x 4
+      sector 3: 1 x 0000 010 0010 000  U(1) (0.0, 0.0)  dim 1 x 6 x 8 x 1
+      sector 3: 3 x 0001 000 0000 001  U(1) (-0.5, 0.447)  dim 5 x 1 x 1 x 4
+      sector 3: 1 x 0001 000 0000 100  U(1) (0.5, 0.447)  dim 5 x 1 x 1 x 4
+      sector 3: 1 x 1000 000 0000 001  U(1) (-0.5, -0.447)  dim 5 x 1 x 1 x 4
+      sector 3: 3 x 1000 000 0010 000  U(1) (0.0, -0.447)  dim 5 x 1 x 8 x 1
+      sector 4: 27 x 0000 100 0000 000  U(1) (-0.667, -0.373)  dim 1 x 4 x 1 x 1
+      sector 5: 27 x 0000 000 0000 001  U(1) (0.167, -0.745)  dim 1 x 1 x 1 x 4
+   scalars: (factors SU(5)a SU(4)a SO(8)b SU(4)b)
+      sector 0: 18 x 0000 000 0000 000  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 3 x 0000 000 0000 010  U(1) (-1.0, 0.0)  dim 1 x 1 x 1 x 6
+      sector 0: 3 x 0000 000 0000 010  U(1) (1.0, 0.0)  dim 1 x 1 x 1 x 6
+      sector 0: 3 x 0000 000 0010 001  U(1) (-0.5, 0.0)  dim 1 x 1 x 8 x 4
+      sector 0: 3 x 0000 000 0010 100  U(1) (0.5, 0.0)  dim 1 x 1 x 8 x 4
+      sector 0: 3 x 0001 010 0000 000  U(1) (0.0, 0.447)  dim 5 x 6 x 1 x 1
+      sector 0: 3 x 0010 000 0000 000  U(1) (0.0, 0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 3 x 0100 000 0000 000  U(1) (0.0, -0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 3 x 1000 010 0000 000  U(1) (0.0, -0.447)  dim 5 x 6 x 1 x 1
+      sector 2: 27 x 0001 000 0000 000  U(1) (0.667, -0.298)  dim 5 x 1 x 1 x 1
+      sector 4: 27 x 1000 000 0000 000  U(1) (-0.667, 0.298)  dim 5 x 1 x 1 x 1
+
+== nine: turn (10, 2, 4)/9
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, -1/9', '2: 0, -1/9', '3: 0, 0', '4: 0, -1/9', '5: 0, -1/9', '6: 0, 0', '7: 0, -1/9', '8: 0, -1/9']
+   tachyons without inner momentum: 0
+   N_b 758, N_f 776, N_b - N_f -18; primitive pairs from the eta quotients -18.0000
+   forces: SU(2) x SU(2) x SU(3) x SU(3) x SU(3) x SU(3) x SU(3) x SU(3) roots 40 ; neutral fermions of sector 0 (gravitini would be here): 6
+   Weyl fermions 388 by sector {0: 223, 1: 27, 2: 0, 3: 0, 4: 27, 5: 0, 6: 84, 7: 27, 8: 0}
+   complex scalars 321.0 by sector (both partners) {0: 330, 1: 27, 2: 27, 3: 75, 4: 27, 5: 27, 6: 75, 7: 27, 8: 27}
+   cubic anomaly after Green-Schwarz 3.4e-13, constant 0.2500, |trace vector| 41.5692
+   abelian directions: 2 anomalous trace along them: [-29.3939  29.3939]
+   Weyl: (factors SU(3)a SU(3)a SU(3)a SU(2)a SU(3)b SU(3)b SU(3)b SU(2)b)
+      sector 0: 3 x 00 00 00 0 00 00 00 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 00 00 0 00 00 00 1  U(1) (0.0, 1.225)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 0: 1 x 00 00 00 0 00 01 01 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 1
+      sector 0: 1 x 00 00 00 0 00 01 01 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 2
+      sector 0: 1 x 00 00 00 0 01 01 10 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 3 x 3 x 3 x 1
+      sector 0: 1 x 00 00 00 0 01 10 00 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 1
+      sector 0: 1 x 00 00 00 0 01 10 00 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 2
+      sector 0: 1 x 00 00 00 0 10 00 10 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 1
+      sector 0: 1 x 00 00 00 0 10 00 10 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 2
+      sector 0: 1 x 00 00 00 1 00 00 00 0  U(1) (-1.225, 0.0)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 01 01 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 1 x 3 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 01 01 1 00 00 00 0  U(1) (0.408, 0.0)  dim 1 x 3 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 00 10 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 3 x 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 00 10 1 00 00 00 0  U(1) (0.408, 0.0)  dim 3 x 1 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 01 10 0 00 00 00 0  U(1) (0.0, 0.0)  dim 3 x 3 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 10 00 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 3 x 3 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 10 00 1 00 00 00 0  U(1) (0.408, 0.0)  dim 3 x 3 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 1: 3 x 00 00 01 0 00 00 01 0  U(1) (-0.272, 0.272)  dim 1 x 1 x 3 x 1 x 1 x 1 x 3 x 1
+      sector 4: 3 x 00 10 00 0 00 10 00 0  U(1) (-0.272, 0.272)  dim 1 x 3 x 1 x 1 x 1 x 3 x 1 x 1
+      sector 6: 8 x 00 00 00 0 00 00 00 0  U(1) (0.816, -0.816)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 6: 8 x 00 00 00 0 00 00 00 1  U(1) (0.816, 0.408)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 6: 8 x 00 00 00 1 00 00 00 0  U(1) (-0.408, -0.816)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 6: 11 x 00 00 00 1 00 00 00 1  U(1) (-0.408, 0.408)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 2
+      sector 7: 3 x 01 00 00 0 10 00 00 0  U(1) (-0.272, 0.272)  dim 3 x 1 x 1 x 1 x 3 x 1 x 1 x 1
+   scalars: (factors SU(3)a SU(3)a SU(3)a SU(2)a SU(3)b SU(3)b SU(3)b SU(2)b)
+      sector 0: 6 x 00 00 00 0 00 00 00 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 00 00 0 00 01 01 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 1
+      sector 0: 1 x 00 00 00 0 00 01 01 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 2
+      sector 0: 1 x 00 00 00 0 00 10 10 0  U(1) (0.0, -0.816)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 1
+      sector 0: 1 x 00 00 00 0 00 10 10 1  U(1) (0.0, 0.408)  dim 1 x 1 x 1 x 1 x 1 x 3 x 3 x 2
+      sector 0: 1 x 00 00 00 0 01 00 01 0  U(1) (0.0, -0.816)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 1
+      sector 0: 1 x 00 00 00 0 01 00 01 1  U(1) (0.0, 0.408)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 2
+      sector 0: 1 x 00 00 00 0 01 10 00 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 1
+      sector 0: 1 x 00 00 00 0 01 10 00 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 2
+      sector 0: 1 x 00 00 00 0 10 00 10 0  U(1) (0.0, 0.816)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 1
+      sector 0: 1 x 00 00 00 0 10 00 10 1  U(1) (0.0, -0.408)  dim 1 x 1 x 1 x 1 x 3 x 1 x 3 x 2
+      sector 0: 1 x 00 00 00 0 10 01 00 0  U(1) (0.0, -0.816)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 1
+      sector 0: 1 x 00 00 00 0 10 01 00 1  U(1) (0.0, 0.408)  dim 1 x 1 x 1 x 1 x 3 x 3 x 1 x 2
+      sector 0: 1 x 00 01 01 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 1 x 3 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 01 01 1 00 00 00 0  U(1) (0.408, 0.0)  dim 1 x 3 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 10 10 0 00 00 00 0  U(1) (0.816, 0.0)  dim 1 x 3 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00 10 10 1 00 00 00 0  U(1) (-0.408, 0.0)  dim 1 x 3 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 00 10 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 3 x 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 00 10 1 00 00 00 0  U(1) (0.408, 0.0)  dim 3 x 1 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 01 00 0 00 00 00 0  U(1) (0.816, 0.0)  dim 3 x 3 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01 01 00 1 00 00 00 0  U(1) (-0.408, 0.0)  dim 3 x 3 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 00 01 0 00 00 00 0  U(1) (0.816, 0.0)  dim 3 x 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 00 01 1 00 00 00 0  U(1) (-0.408, 0.0)  dim 3 x 1 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 10 00 0 00 00 00 0  U(1) (-0.816, 0.0)  dim 3 x 3 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 10 10 00 1 00 00 00 0  U(1) (0.408, 0.0)  dim 3 x 3 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 1: 3 x 00 00 01 0 00 00 01 0  U(1) (-0.272, 0.272)  dim 1 x 1 x 3 x 1 x 1 x 1 x 3 x 1
+      sector 2: 3 x 10 00 00 0 01 00 00 0  U(1) (0.272, -0.272)  dim 3 x 1 x 1 x 1 x 3 x 1 x 1 x 1
+      sector 3: 11 x 00 00 00 0 00 00 00 0  U(1) (-0.816, 0.816)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 3: 8 x 00 00 00 0 00 00 00 1  U(1) (-0.816, -0.408)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 3: 8 x 00 00 00 1 00 00 00 0  U(1) (0.408, 0.816)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 3: 8 x 00 00 00 1 00 00 00 1  U(1) (0.408, -0.408)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 2
+      sector 4: 3 x 00 10 00 0 00 10 00 0  U(1) (-0.272, 0.272)  dim 1 x 3 x 1 x 1 x 1 x 3 x 1 x 1
+      sector 5: 3 x 00 01 00 0 00 01 00 0  U(1) (0.272, -0.272)  dim 1 x 3 x 1 x 1 x 1 x 3 x 1 x 1
+      sector 6: 11 x 00 00 00 0 00 00 00 0  U(1) (0.816, -0.816)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 6: 8 x 00 00 00 0 00 00 00 1  U(1) (0.816, 0.408)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 6: 8 x 00 00 00 1 00 00 00 0  U(1) (-0.408, -0.816)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 6: 8 x 00 00 00 1 00 00 00 1  U(1) (-0.408, 0.408)  dim 1 x 1 x 1 x 2 x 1 x 1 x 1 x 2
+      sector 7: 3 x 01 00 00 0 10 00 00 0  U(1) (-0.272, 0.272)  dim 3 x 1 x 1 x 1 x 3 x 1 x 1 x 1
+      sector 8: 3 x 00 00 10 0 00 00 10 0  U(1) (0.272, -0.272)  dim 1 x 1 x 3 x 1 x 1 x 1 x 3 x 1
+
+== eight: turn (9, 3, 2)/8
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, -1/8', '2: 0, 0', '3: 0, -1/8', '4: 0, 0', '5: 0, -1/8', '6: 0, 0', '7: 0, -1/8']
+   tachyons without inner momentum: 0
+   N_b 996, N_f 1036, N_b - N_f -40; primitive pairs from the eta quotients -40.0000
+   forces: SU(2) x SU(2) x SU(2) x SU(3) x SU(4) x SU(4) x SU(4) roots 48 ; neutral fermions of sector 0 (gravitini would be here): 6
+   Weyl fermions 518 by sector {0: 252, 1: 32, 2: 0, 3: 0, 4: 130, 5: 32, 6: 72, 7: 0}
+   complex scalars 432.0 by sector (both partners) {0: 372, 1: 32, 2: 56, 3: 32, 4: 252, 5: 32, 6: 56, 7: 32}
+   cubic anomaly after Green-Schwarz 2.3e-13, constant 0.2500, |trace vector| 65.7267
+   abelian directions: 2 anomalous trace along them: [ 50.9117 -41.5692]
+   Weyl: (factors SU(4)a SU(3)a SU(2)a SU(2)a SU(4)b SU(4)b SU(2)b)
+      sector 0: 3 x 000 00 0 0 000 000 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 000 00 0 0 000 000 0  U(1) (1.414, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 000 00 0 0 000 010 1  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 6 x 2
+      sector 0: 1 x 000 00 0 0 001 001 1  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 2
+      sector 0: 1 x 000 00 0 0 001 100 0  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 00 0 0 010 000 1  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 000 00 0 0 010 010 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 6 x 6 x 1
+      sector 0: 1 x 000 00 0 0 100 001 0  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 01 0 0 000 000 0  U(1) (0.0, -1.155)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 000 01 1 1 000 000 0  U(1) (0.0, 0.577)  dim 1 x 3 x 2 x 2 x 1 x 1 x 1
+      sector 0: 1 x 000 10 0 0 000 000 0  U(1) (0.0, 1.155)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 001 00 0 1 000 000 0  U(1) (0.0, -0.866)  dim 4 x 1 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 001 10 0 1 000 000 0  U(1) (0.0, 0.289)  dim 4 x 3 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 010 00 1 1 000 000 0  U(1) (0.0, 0.0)  dim 6 x 1 x 2 x 2 x 1 x 1 x 1
+      sector 0: 1 x 010 10 0 0 000 000 0  U(1) (0.0, -0.577)  dim 6 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 100 00 1 0 000 000 0  U(1) (0.0, -0.866)  dim 4 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 100 10 1 0 000 000 0  U(1) (0.0, 0.289)  dim 4 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 1: 4 x 000 00 0 1 000 100 0  U(1) (0.177, -0.433)  dim 1 x 1 x 1 x 2 x 1 x 4 x 1
+      sector 4: 3 x 000 00 1 1 000 000 0  U(1) (-0.707, 0.0)  dim 1 x 1 x 2 x 2 x 1 x 1 x 1
+      sector 4: 4 x 000 00 1 1 000 000 0  U(1) (0.707, 0.0)  dim 1 x 1 x 2 x 2 x 1 x 1 x 1
+      sector 4: 4 x 000 01 0 0 000 000 0  U(1) (-0.707, 0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 3 x 000 01 0 0 000 000 0  U(1) (0.707, 0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 6 x 000 10 0 0 000 000 0  U(1) (-0.707, -0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 3 x 000 10 0 0 000 000 0  U(1) (0.707, -0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 3 x 010 00 0 0 000 000 0  U(1) (-0.707, 0.0)  dim 6 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 4: 6 x 010 00 0 0 000 000 0  U(1) (0.707, 0.0)  dim 6 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 5: 4 x 000 00 1 0 100 000 0  U(1) (0.177, -0.433)  dim 1 x 1 x 2 x 1 x 4 x 1 x 1
+      sector 6: 6 x 000 00 0 0 000 000 1  U(1) (0.354, 0.866)  dim 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 6: 10 x 000 01 0 0 000 000 1  U(1) (0.354, -0.289)  dim 1 x 3 x 1 x 1 x 1 x 1 x 2
+   scalars: (factors SU(4)a SU(3)a SU(2)a SU(2)a SU(4)b SU(4)b SU(2)b)
+      sector 0: 1 x 000 00 0 0 000 000 0  U(1) (-1.414, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 6 x 000 00 0 0 000 000 0  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 000 00 0 0 000 000 0  U(1) (1.414, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 000 00 0 0 000 010 1  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 6 x 2
+      sector 0: 1 x 000 00 0 0 000 010 1  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 1 x 6 x 2
+      sector 0: 1 x 000 00 0 0 001 001 1  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 2
+      sector 0: 1 x 000 00 0 0 001 100 0  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 00 0 0 001 100 0  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 00 0 0 010 000 1  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 000 00 0 0 010 000 1  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 000 00 0 0 100 001 0  U(1) (-0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 00 0 0 100 001 0  U(1) (0.707, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 1
+      sector 0: 1 x 000 00 0 0 100 100 1  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1 x 4 x 4 x 2
+      sector 0: 1 x 000 01 1 1 000 000 0  U(1) (0.0, 0.577)  dim 1 x 3 x 2 x 2 x 1 x 1 x 1
+      sector 0: 1 x 000 10 1 1 000 000 0  U(1) (0.0, -0.577)  dim 1 x 3 x 2 x 2 x 1 x 1 x 1
+      sector 0: 1 x 001 00 0 1 000 000 0  U(1) (0.0, -0.866)  dim 4 x 1 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 001 00 1 0 000 000 0  U(1) (0.0, 0.866)  dim 4 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 001 01 1 0 000 000 0  U(1) (0.0, -0.289)  dim 4 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 001 10 0 1 000 000 0  U(1) (0.0, 0.289)  dim 4 x 3 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 010 01 0 0 000 000 0  U(1) (0.0, 0.577)  dim 6 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 010 10 0 0 000 000 0  U(1) (0.0, -0.577)  dim 6 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 100 00 0 1 000 000 0  U(1) (0.0, 0.866)  dim 4 x 1 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 100 00 1 0 000 000 0  U(1) (0.0, -0.866)  dim 4 x 1 x 2 x 1 x 1 x 1 x 1
+      sector 0: 1 x 100 01 0 1 000 000 0  U(1) (0.0, -0.289)  dim 4 x 3 x 1 x 2 x 1 x 1 x 1
+      sector 0: 1 x 100 10 1 0 000 000 0  U(1) (0.0, 0.289)  dim 4 x 3 x 2 x 1 x 1 x 1 x 1
+      sector 1: 4 x 000 00 0 1 000 100 0  U(1) (0.177, -0.433)  dim 1 x 1 x 1 x 2 x 1 x 4 x 1
+      sector 2: 10 x 000 00 0 0 000 000 1  U(1) (-0.354, -0.866)  dim 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 2: 6 x 000 10 0 0 000 000 1  U(1) (-0.354, 0.289)  dim 1 x 3 x 1 x 1 x 1 x 1 x 2
+      sector 3: 4 x 000 00 1 0 001 000 0  U(1) (-0.177, 0.433)  dim 1 x 1 x 2 x 1 x 4 x 1 x 1
+      sector 4: 9 x 000 00 1 1 000 000 0  U(1) (-0.707, 0.0)  dim 1 x 1 x 2 x 2 x 1 x 1 x 1
+      sector 4: 9 x 000 00 1 1 000 000 0  U(1) (0.707, 0.0)  dim 1 x 1 x 2 x 2 x 1 x 1 x 1
+      sector 4: 9 x 000 01 0 0 000 000 0  U(1) (-0.707, 0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 7 x 000 01 0 0 000 000 0  U(1) (0.707, 0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 7 x 000 10 0 0 000 000 0  U(1) (-0.707, -0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 9 x 000 10 0 0 000 000 0  U(1) (0.707, -0.577)  dim 1 x 3 x 1 x 1 x 1 x 1 x 1
+      sector 4: 7 x 010 00 0 0 000 000 0  U(1) (-0.707, 0.0)  dim 6 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 4: 7 x 010 00 0 0 000 000 0  U(1) (0.707, 0.0)  dim 6 x 1 x 1 x 1 x 1 x 1 x 1
+      sector 5: 4 x 000 00 1 0 100 000 0  U(1) (0.177, -0.433)  dim 1 x 1 x 2 x 1 x 4 x 1 x 1
+      sector 6: 10 x 000 00 0 0 000 000 1  U(1) (0.354, 0.866)  dim 1 x 1 x 1 x 1 x 1 x 1 x 2
+      sector 6: 6 x 000 01 0 0 000 000 1  U(1) (0.354, -0.289)  dim 1 x 3 x 1 x 1 x 1 x 1 x 2
+      sector 7: 4 x 000 00 0 1 000 001 0  U(1) (-0.177, 0.433)  dim 1 x 1 x 1 x 2 x 1 x 4 x 1
+
+== six: turn (7, 1, 2)/6
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, -1/6', '2: 0, 0', '3: 0, 0', '4: 0, 0', '5: 0, -1/6']
+   tachyons without inner momentum: 0
+   N_b 1384, N_f 1336, N_b - N_f 48; primitive pairs from the eta quotients 48.0000
+   forces: SU(2) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6) roots 72 ; neutral fermions of sector 0 (gravitini would be here): 8
+   Weyl fermions 668 by sector {0: 334, 1: 36, 2: 0, 3: 172, 4: 126, 5: 0}
+   complex scalars 602.0 by sector (both partners) {0: 490, 1: 72, 2: 117, 3: 336, 4: 117, 5: 72}
+   cubic anomaly after Green-Schwarz 1.7e-13, constant 0.2500, |trace vector| 29.3939
+   abelian directions: 1 anomalous trace along them: [29.3939]
+   Weyl: (factors SU(6)a SU(3)a SU(2)a SU(6)b SU(2)b SU(2)b)
+      sector 0: 4 x 00000 00 0 00000 0 0  U(1) (0.0,)  dim 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 1 x 00000 00 0 00000 1 0  U(1) (-1.225,)  dim 1 x 1 x 1 x 1 x 2 x 1
+      sector 0: 1 x 00000 00 0 00000 1 0  U(1) (1.225,)  dim 1 x 1 x 1 x 1 x 2 x 1
+      sector 0: 1 x 00000 00 0 00001 0 1  U(1) (0.816,)  dim 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 2 x 00000 00 0 00001 1 1  U(1) (-0.408,)  dim 1 x 1 x 1 x 6 x 2 x 2
+      sector 0: 1 x 00000 00 0 00100 0 1  U(1) (0.0,)  dim 1 x 1 x 1 x 20 x 1 x 2
+      sector 0: 2 x 00000 00 0 01000 0 0  U(1) (0.816,)  dim 1 x 1 x 1 x 15 x 1 x 1
+      sector 0: 1 x 00000 00 0 01000 1 0  U(1) (-0.408,)  dim 1 x 1 x 1 x 15 x 2 x 1
+      sector 0: 1 x 00001 10 1 00000 0 0  U(1) (0.0,)  dim 6 x 3 x 2 x 1 x 1 x 1
+      sector 0: 1 x 00100 00 1 00000 0 0  U(1) (0.0,)  dim 20 x 1 x 2 x 1 x 1 x 1
+      sector 0: 2 x 01000 10 0 00000 0 0  U(1) (0.0,)  dim 15 x 3 x 1 x 1 x 1 x 1
+      sector 1: 3 x 00001 00 0 00000 0 1  U(1) (0.408,)  dim 6 x 1 x 1 x 1 x 1 x 2
+      sector 3: 5 x 00000 00 1 00000 1 1  U(1) (0.0,)  dim 1 x 1 x 2 x 1 x 2 x 2
+      sector 3: 5 x 00000 00 1 00001 0 0  U(1) (-0.408,)  dim 1 x 1 x 2 x 6 x 1 x 1
+      sector 3: 6 x 00000 00 1 10000 0 0  U(1) (0.408,)  dim 1 x 1 x 2 x 6 x 1 x 1
+      sector 4: 12 x 00000 01 0 00000 0 0  U(1) (-0.816,)  dim 1 x 3 x 1 x 1 x 1 x 1
+      sector 4: 15 x 00000 01 0 00000 1 0  U(1) (0.408,)  dim 1 x 3 x 1 x 1 x 2 x 1
+   scalars: (factors SU(6)a SU(3)a SU(2)a SU(6)b SU(2)b SU(2)b)
+      sector 0: 10 x 00000 00 0 00000 0 0  U(1) (0.0,)  dim 1 x 1 x 1 x 1 x 1 x 1
+      sector 0: 2 x 00000 00 0 00001 0 1  U(1) (0.816,)  dim 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 00000 00 0 00001 1 1  U(1) (-0.408,)  dim 1 x 1 x 1 x 6 x 2 x 2
+      sector 0: 1 x 00000 00 0 00010 0 0  U(1) (-0.816,)  dim 1 x 1 x 1 x 15 x 1 x 1
+      sector 0: 2 x 00000 00 0 00010 1 0  U(1) (0.408,)  dim 1 x 1 x 1 x 15 x 2 x 1
+      sector 0: 1 x 00000 00 0 01000 0 0  U(1) (0.816,)  dim 1 x 1 x 1 x 15 x 1 x 1
+      sector 0: 2 x 00000 00 0 01000 1 0  U(1) (-0.408,)  dim 1 x 1 x 1 x 15 x 2 x 1
+      sector 0: 2 x 00000 00 0 10000 0 1  U(1) (-0.816,)  dim 1 x 1 x 1 x 6 x 1 x 2
+      sector 0: 1 x 00000 00 0 10000 1 1  U(1) (0.408,)  dim 1 x 1 x 1 x 6 x 2 x 2
+      sector 0: 2 x 00001 10 1 00000 0 0  U(1) (0.0,)  dim 6 x 3 x 2 x 1 x 1 x 1
+      sector 0: 1 x 00010 01 0 00000 0 0  U(1) (0.0,)  dim 15 x 3 x 1 x 1 x 1 x 1
+      sector 0: 1 x 01000 10 0 00000 0 0  U(1) (0.0,)  dim 15 x 3 x 1 x 1 x 1 x 1
+      sector 0: 2 x 10000 01 1 00000 0 0  U(1) (0.0,)  dim 6 x 3 x 2 x 1 x 1 x 1
+      sector 1: 6 x 00001 00 0 00000 0 1  U(1) (0.408,)  dim 6 x 1 x 1 x 1 x 1 x 2
+      sector 2: 15 x 00000 10 0 00000 0 0  U(1) (0.816,)  dim 1 x 3 x 1 x 1 x 1 x 1
+      sector 2: 12 x 00000 10 0 00000 1 0  U(1) (-0.408,)  dim 1 x 3 x 1 x 1 x 2 x 1
+      sector 3: 12 x 00000 00 1 00000 1 1  U(1) (0.0,)  dim 1 x 1 x 2 x 1 x 2 x 2
+      sector 3: 10 x 00000 00 1 00001 0 0  U(1) (-0.408,)  dim 1 x 1 x 2 x 6 x 1 x 1
+      sector 3: 10 x 00000 00 1 10000 0 0  U(1) (0.408,)  dim 1 x 1 x 2 x 6 x 1 x 1
+      sector 4: 15 x 00000 01 0 00000 0 0  U(1) (-0.816,)  dim 1 x 3 x 1 x 1 x 1 x 1
+      sector 4: 12 x 00000 01 0 00000 1 0  U(1) (0.408,)  dim 1 x 3 x 1 x 1 x 2 x 1
+      sector 5: 6 x 10000 00 0 00000 0 1  U(1) (-0.408,)  dim 6 x 1 x 1 x 1 x 1 x 2
+
+== four: turn (2, 2, 2)/4
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, 0', '2: 0, -1/2', '3: 0, 0']
+   tachyons without inner momentum: 0
+   N_b 984, N_f 2560, N_b - N_f -1576; primitive pairs from the eta quotients -520.0000
+   forces: SO(10) x SU(4) x SU(8) roots 108 ; neutral fermions of sector 0 (gravitini would be here): 0
+   Weyl fermions 1280 by sector {0: 512, 1: 0, 2: 512, 3: 256}
+   complex scalars 366.0 by sector (both partners) {0: 732, 1: 0, 2: 0, 3: 0}
+   cubic anomaly after Green-Schwarz 4.5e-13, constant 0.2500, |trace vector| 271.5290
+   abelian directions: 1 anomalous trace along them: [271.529]
+   Weyl: (factors SO(10)a SU(4)a SU(8)b)
+      sector 0: 4 x 00000 000 0000001  U(1) (-1.061,)  dim 1 x 1 x 8
+      sector 0: 4 x 00000 000 0010000  U(1) (0.354,)  dim 1 x 1 x 56
+      sector 0: 4 x 00010 100 0000000  U(1) (0.0,)  dim 16 x 4 x 1
+      sector 2: 4 x 00000 010 1000000  U(1) (-0.354,)  dim 1 x 6 x 8
+      sector 2: 4 x 10000 000 0000001  U(1) (0.354,)  dim 10 x 1 x 8
+      sector 3: 64 x 00000 001 0000000  U(1) (0.707,)  dim 1 x 4 x 1
+   scalars: (factors SO(10)a SU(4)a SU(8)b)
+      sector 0: 36 x 00000 000 0000000  U(1) (0.0,)  dim 1 x 1 x 1
+      sector 0: 6 x 00000 000 0000010  U(1) (0.707,)  dim 1 x 1 x 28
+      sector 0: 6 x 00000 000 0100000  U(1) (-0.707,)  dim 1 x 1 x 28
+      sector 0: 6 x 10000 010 0000000  U(1) (0.0,)  dim 10 x 6 x 1
+
+== halves: turn (2, 3, 3)/6
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, 0', '2: 0, -1/3', '3: 0, 0', '4: 0, -1/3', '5: 0, 0']
+   tachyons without inner momentum: 0
+   N_b 1220, N_f 2288, N_b - N_f -1068; primitive pairs from the eta quotients -330.0000
+   forces: SU(3) x SU(4) x SU(5) x SU(6) roots 68 ; neutral fermions of sector 0 (gravitini would be here): 4
+   Weyl fermions 1144 by sector {0: 338, 1: 0, 2: 252, 3: 176, 4: 234, 5: 144}
+   complex scalars 524.0 by sector (both partners) {0: 494, 1: 0, 2: 117, 3: 320, 4: 117, 5: 0}
+   cubic anomaly after Green-Schwarz 9.1e-13, constant 0.2500, |trace vector| 225.1400
+   abelian directions: 2 anomalous trace along them: [  67.8823 -214.6625]
+   Weyl: (factors SU(5)a SU(4)a SU(6)b SU(3)b)
+      sector 0: 2 x 0000 000 00000 00  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 2 x 0000 000 00000 00  U(1) (1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 2 x 0000 000 00001 01  U(1) (-0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 2 x 0000 000 00100 00  U(1) (0.707, 0.0)  dim 1 x 1 x 20 x 1
+      sector 0: 2 x 0000 000 01000 01  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 2 x 0000 100 00000 00  U(1) (0.0, 1.118)  dim 1 x 4 x 1 x 1
+      sector 0: 2 x 0010 000 00000 00  U(1) (0.0, 0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 2 x 0010 001 00000 00  U(1) (0.0, -0.224)  dim 10 x 4 x 1 x 1
+      sector 0: 2 x 1000 010 00000 00  U(1) (0.0, -0.447)  dim 5 x 6 x 1 x 1
+      sector 2: 6 x 0000 001 00000 10  U(1) (-0.471, 0.373)  dim 1 x 4 x 1 x 3
+      sector 2: 6 x 0001 000 00001 00  U(1) (0.236, -0.298)  dim 5 x 1 x 6 x 1
+      sector 3: 16 x 0000 010 00000 00  U(1) (0.707, 0.0)  dim 1 x 6 x 1 x 1
+      sector 3: 16 x 1000 000 00000 00  U(1) (-0.707, -0.447)  dim 5 x 1 x 1 x 1
+      sector 4: 6 x 0000 100 10000 00  U(1) (-0.236, -0.373)  dim 1 x 4 x 6 x 1
+      sector 4: 6 x 1000 000 00000 01  U(1) (0.471, 0.298)  dim 5 x 1 x 1 x 3
+      sector 5: 48 x 0000 000 00000 10  U(1) (0.236, -0.745)  dim 1 x 1 x 1 x 3
+   scalars: (factors SU(5)a SU(4)a SU(6)b SU(3)b)
+      sector 0: 1 x 0000 000 00000 00  U(1) (-1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 18 x 0000 000 00000 00  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 1 x 0000 000 00000 00  U(1) (1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 4 x 0000 000 00001 01  U(1) (0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 1 x 0000 000 00010 10  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 1 x 0000 000 01000 01  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 4 x 0000 000 10000 10  U(1) (-0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 1 x 0001 010 00000 00  U(1) (0.0, 0.447)  dim 5 x 6 x 1 x 1
+      sector 0: 4 x 0001 100 00000 00  U(1) (0.0, -0.671)  dim 5 x 4 x 1 x 1
+      sector 0: 1 x 0010 000 00000 00  U(1) (0.0, 0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 1 x 0100 000 00000 00  U(1) (0.0, -0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 4 x 1000 001 00000 00  U(1) (0.0, 0.671)  dim 5 x 4 x 1 x 1
+      sector 0: 1 x 1000 010 00000 00  U(1) (0.0, -0.447)  dim 5 x 6 x 1 x 1
+      sector 2: 3 x 0000 001 00001 00  U(1) (0.236, 0.373)  dim 1 x 4 x 6 x 1
+      sector 2: 3 x 0001 000 00000 10  U(1) (-0.471, -0.298)  dim 5 x 1 x 1 x 3
+      sector 3: 32 x 0001 000 00000 00  U(1) (-0.707, 0.447)  dim 5 x 1 x 1 x 1
+      sector 3: 32 x 1000 000 00000 00  U(1) (0.707, -0.447)  dim 5 x 1 x 1 x 1
+      sector 4: 3 x 0000 100 10000 00  U(1) (-0.236, -0.373)  dim 1 x 4 x 6 x 1
+      sector 4: 3 x 1000 000 00000 01  U(1) (0.471, 0.298)  dim 5 x 1 x 1 x 3
+
+== halves2: turn (8, 3, 3)/6
+   lowest energy (left, right) per sector: ['0: -1, 0', '1: 0, 0', '2: 0, -1/3', '3: 0, 0', '4: 0, -1/3', '5: 0, 0']
+   tachyons without inner momentum: 0
+   N_b 1220, N_f 2288, N_b - N_f -1068; primitive pairs from the eta quotients -330.0000
+   forces: SU(3) x SU(4) x SU(5) x SU(6) roots 68 ; neutral fermions of sector 0 (gravitini would be here): 4
+   Weyl fermions 1144 by sector {0: 338, 1: 144, 2: 234, 3: 176, 4: 252, 5: 0}
+   complex scalars 524.0 by sector (both partners) {0: 494, 1: 0, 2: 117, 3: 320, 4: 117, 5: 0}
+   cubic anomaly after Green-Schwarz 5.7e-13, constant 0.2500, |trace vector| 225.1400
+   abelian directions: 2 anomalous trace along them: [-67.8823 214.6625]
+   Weyl: (factors SU(5)a SU(4)a SU(6)b SU(3)b)
+      sector 0: 2 x 0000 000 00000 00  U(1) (-1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 2 x 0000 000 00000 00  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 2 x 0000 000 00010 10  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 2 x 0000 000 00100 00  U(1) (-0.707, 0.0)  dim 1 x 1 x 20 x 1
+      sector 0: 2 x 0000 000 10000 10  U(1) (0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 2 x 0000 001 00000 00  U(1) (0.0, -1.118)  dim 1 x 4 x 1 x 1
+      sector 0: 2 x 0001 010 00000 00  U(1) (0.0, 0.447)  dim 5 x 6 x 1 x 1
+      sector 0: 2 x 0100 000 00000 00  U(1) (0.0, -0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 2 x 0100 100 00000 00  U(1) (0.0, 0.224)  dim 10 x 4 x 1 x 1
+      sector 1: 48 x 0000 000 00000 01  U(1) (-0.236, 0.745)  dim 1 x 1 x 1 x 3
+      sector 2: 6 x 0000 001 00001 00  U(1) (0.236, 0.373)  dim 1 x 4 x 6 x 1
+      sector 2: 6 x 0001 000 00000 10  U(1) (-0.471, -0.298)  dim 5 x 1 x 1 x 3
+      sector 3: 16 x 0000 010 00000 00  U(1) (-0.707, 0.0)  dim 1 x 6 x 1 x 1
+      sector 3: 16 x 0001 000 00000 00  U(1) (0.707, 0.447)  dim 5 x 1 x 1 x 1
+      sector 4: 6 x 0000 100 00000 01  U(1) (0.471, -0.373)  dim 1 x 4 x 1 x 3
+      sector 4: 6 x 1000 000 10000 00  U(1) (-0.236, 0.298)  dim 5 x 1 x 6 x 1
+   scalars: (factors SU(5)a SU(4)a SU(6)b SU(3)b)
+      sector 0: 1 x 0000 000 00000 00  U(1) (-1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 18 x 0000 000 00000 00  U(1) (0.0, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 1 x 0000 000 00000 00  U(1) (1.414, 0.0)  dim 1 x 1 x 1 x 1
+      sector 0: 4 x 0000 000 00001 01  U(1) (0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 1 x 0000 000 00010 10  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 1 x 0000 000 01000 01  U(1) (0.0, 0.0)  dim 1 x 1 x 15 x 3
+      sector 0: 4 x 0000 000 10000 10  U(1) (-0.707, 0.0)  dim 1 x 1 x 6 x 3
+      sector 0: 1 x 0001 010 00000 00  U(1) (0.0, 0.447)  dim 5 x 6 x 1 x 1
+      sector 0: 4 x 0001 100 00000 00  U(1) (0.0, -0.671)  dim 5 x 4 x 1 x 1
+      sector 0: 1 x 0010 000 00000 00  U(1) (0.0, 0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 1 x 0100 000 00000 00  U(1) (0.0, -0.894)  dim 10 x 1 x 1 x 1
+      sector 0: 4 x 1000 001 00000 00  U(1) (0.0, 0.671)  dim 5 x 4 x 1 x 1
+      sector 0: 1 x 1000 010 00000 00  U(1) (0.0, -0.447)  dim 5 x 6 x 1 x 1
+      sector 2: 3 x 0000 001 00001 00  U(1) (0.236, 0.373)  dim 1 x 4 x 6 x 1
+      sector 2: 3 x 0001 000 00000 10  U(1) (-0.471, -0.298)  dim 5 x 1 x 1 x 3
+      sector 3: 32 x 0001 000 00000 00  U(1) (-0.707, 0.447)  dim 5 x 1 x 1 x 1
+      sector 3: 32 x 1000 000 00000 00  U(1) (0.707, -0.447)  dim 5 x 1 x 1 x 1
+      sector 4: 3 x 0000 100 10000 00  U(1) (-0.236, -0.373)  dim 1 x 4 x 6 x 1
+      sector 4: 3 x 1000 000 00000 01  U(1) (0.471, 0.298)  dim 5 x 1 x 1 x 3
+
+## anyy
+   places with three net (3,2): 6, all with the structure alpha, z, gamma: checked
+   conditions of second, third and fourth powers: [0, 6*G3 + 6*Z3 - 2/3, -6*G2*Z2 + 2*G2 + 2*Z2 - 1/3]
+   powers 2 to 7: ideal [-158*A3**2/75 - 2632*A3*G2/75 + 508*A3*G3/15 + 808*A3*Z2/75 + 308*A3/675 + G2**3 - 32*G2**2/15 + 1351*G2/900 + 548*G3/225 + 1289*Z2/900 + 37/675]
+   powers 2 to 8: ideal [1]
+
+## planck
+   factor on each piece when every inner length doubles (v -> 64 v)
+      string units: whole space x 64, fixed points x 1
+      Planck units, 4D force g fixed: whole space x 64, fixed points x 1
+      Planck units, 10D coupling fixed: whole space x 1/64, fixed points x 1/4096
+   volume at which a weight of 0.03 M_s^4 equals the piece of the whole space of M50 (a / 3): v = 2.38e+04 = (5.36 / M_s)^6; circles at the self-dual size: 6.15e+04
+      g^2 = 0.5: M50 at the E6 point, weight 0: V = 0.1158 M_s^4 = 1.8e-03 M_P^4; observed about 8e-121 M_P^4
+      g^2 = 0.5: order 9, all of it weight: V = 0.0274 M_s^4 = 4.3e-04 M_P^4; observed about 8e-121 M_P^4
+      g^2 = 0.5: order 8, all of it weight: V = 0.0281 M_s^4 = 4.4e-04 M_P^4; observed about 8e-121 M_P^4
+      g^2 = 0.5: (7,1,2)/6, all of it weight: V = 0.0132 M_s^4 = 2.1e-04 M_P^4; observed about 8e-121 M_P^4
+   slopes d ln V / d(field / M_P): dilaton 2 sqrt 2 = 2.828 , size (4D dilaton fixed): fixed points 0, whole space sqrt 6 = 2.449 , both together 3.742 ; accelerated expansion needs less than sqrt 2
+
+## families
+
+== nine: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [40, 6960]
+   colour SU(3)a1, weak SU(3)a2 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(3)a3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(3)b1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(3)b2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(3)b3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(3)a3 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(3)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(3)b2 (inside): net (3,2) 3, net (3,1) -6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(3)b3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a2, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(3)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(3)a2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(3)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(3)b2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(3)b3 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a3, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(3)a1 (inside): net (3,2) 3, net (3,1) -6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(3)a2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(3)a3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(3)b2 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(3)b3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(3)a2 (inside): net (3,2) 3, net (3,1) -6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(3)a3 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(3)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(3)b3 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b2, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(3)a2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(3)a3 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(3)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(3)b2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b3, weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+
+== eight: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [48, 7782]
+   colour SU(4)a1 (inside), weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(2)a1: net (3,2) 4, net (3,1) -8; hypercharges 1506; complete equal families 126, without leftovers 126
+         ('17/3', False, (4, 4, 4, 4, 4), 0) 52
+         ('17/3', True, (4, 4, 4, 4, 4), 0) 72
+         ('5/3', False, (4, 4, 4, 4, 4), 0) 2
+   colour SU(4)a1 (inside), weak SU(2)a2: net (3,2) -4, net (3,1) 8; hypercharges 1506; complete equal families 126, without leftovers 126
+         ('17/3', False, (4, 4, 4, 4, 4), 0) 52
+         ('17/3', True, (4, 4, 4, 4, 4), 0) 72
+         ('5/3', False, (4, 4, 4, 4, 4), 0) 2
+   colour SU(4)a1 (inside), weak SU(4)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(4)b2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(4)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 2, net (3,1) -4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)a2: net (3,2) 2, net (3,1) -4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(4)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(4)b2 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -10, net (3,1) 20; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(4)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(2)a1: net (3,2) 4, net (3,1) -8; hypercharges 1512; complete equal families 72, without leftovers 72
+         ('17/3', True, (4, 4, 4, 4, 4), 0) 72
+   colour SU(4)b1 (inside), weak SU(2)a2: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(4)b2 (inside): net (3,2) -2, net (3,1) 4; hypercharges 1506; complete equal families 48, without leftovers 48
+         ('17/3', True, (2, 2, 2, 2, 2), 0) 48
+   colour SU(4)b1 (inside), weak SU(2)b1: net (3,2) -4, net (3,1) 8; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)b2 (inside), weak SU(4)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b2 (inside), weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b2 (inside), weak SU(2)a1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b2 (inside), weak SU(2)a2: net (3,2) 4, net (3,1) -8; hypercharges 1512; complete equal families 72, without leftovers 72
+         ('17/3', True, (4, 4, 4, 4, 4), 0) 72
+   colour SU(4)b2 (inside), weak SU(4)b1 (inside): net (3,2) -2, net (3,1) 4; hypercharges 1506; complete equal families 48, without leftovers 48
+         ('17/3', True, (2, 2, 2, 2, 2), 0) 48
+   colour SU(4)b2 (inside), weak SU(2)b1: net (3,2) -4, net (3,1) 8; hypercharges 1506; complete equal families 0, without leftovers 0
+
+== six: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [72, 10302]
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 113, without leftovers 113
+         ('17/3', True, (6, 6, 6, 6, 6), 0) 112
+         ('5/3', True, (6, 6, 6, 6, 6), 0) 1
+   colour SU(6)a1 (inside), weak SU(3)a1 (inside): net (3,2) 2, net (3,1) -4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) -3, net (3,1) 6; hypercharges 1506; complete equal families 120, without leftovers 120
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 120
+   colour SU(6)a1 (inside), weak SU(6)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)a1 (inside), weak SU(2)b1: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)a1 (inside), weak SU(2)b2: net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 120, without leftovers 120
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 120
+   colour SU(3)a1, weak SU(6)a1 (inside): net (3,2) 10, net (3,1) -20; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)a1: net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(6)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)b1: net (3,2) -15, net (3,1) 30; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)a1, weak SU(2)b2: net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(6)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(3)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(2)a1: net (3,2) 1, net (3,1) -2; hypercharges 1512; complete equal families 120, without leftovers 120
+         ('17/3', True, (1, 1, 1, 1, 1), 0) 120
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 4, net (3,1) -8; hypercharges 1506; complete equal families 117, without leftovers 117
+         ('17/3', True, (4, 4, 4, 4, 4), 0) 116
+         ('5/3', True, (4, 4, 4, 4, 4), 0) 1
+   colour SU(6)b1 (inside), weak SU(2)b1: net (3,2) -2, net (3,1) 4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(2)b2: net (3,2) -5, net (3,1) 10; hypercharges 1506; complete equal families 120, without leftovers 120
+         ('17/3', True, (5, 5, 5, 5, 5), 0) 120
+
+== M50: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [68, 10410]
+   colour SU(6)a1 (inside), weak SU(6)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 96, without leftovers 96
+         ('17/3', True, (6, 6, 6, 6, 6), 0) 95
+         ('5/3', True, (6, 6, 6, 6, 6), 0) 1
+   colour SU(6)a1 (inside), weak SU(2)a1: net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(6)a1 (inside), weak SU(2)a2: net (3,2) -3, net (3,1) 6; hypercharges 1506; complete equal families 120, without leftovers 120
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 120
+   colour SU(6)a1 (inside), weak SU(6)b1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 88, without leftovers 88
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 88
+   colour SU(6)a1 (inside), weak SU(2)b1: net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)a1 (inside), weak SU(2)b2: net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 120, without leftovers 120
+         ('17/3', True, (6, 6, 6, 6, 6), 0) 120
+   colour SU(6)b1 (inside), weak SU(6)a1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 88, without leftovers 88
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 88
+   colour SU(6)b1 (inside), weak SU(2)a1: net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(2)a2: net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 120, without leftovers 120
+         ('17/3', True, (6, 6, 6, 6, 6), 0) 120
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 96, without leftovers 96
+         ('17/3', True, (6, 6, 6, 6, 6), 0) 95
+         ('5/3', True, (6, 6, 6, 6, 6), 0) 1
+   colour SU(6)b1 (inside), weak SU(2)b1: net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(2)b2: net (3,2) -3, net (3,1) 6; hypercharges 1506; complete equal families 120, without leftovers 120
+         ('17/3', True, (3, 3, 3, 3, 3), 0) 120
+
+== M50b: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [68, 10410]
+   colour SU(5)a1 (inside), weak SU(5)a1 (inside): net (3,2) -12, net (3,1) 24; hypercharges 1506; complete equal families 1, without leftovers 1
+         ('5/3', True, (12, 12, 12, 12, 12), 0) 1
+   colour SU(5)a1 (inside), weak SU(4)a1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SO(8)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SU(4)b1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(5)a1 (inside): net (3,2) -9, net (3,1) 18; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SO(8)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(4)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SO(8)b1 (inside), weak SU(5)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SO(8)b1 (inside), weak SU(4)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SO(8)b1 (inside), weak SU(4)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(5)a1 (inside): net (3,2) -3, net (3,1) 6; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SU(4)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)b1 (inside), weak SO(8)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+
+== four: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [108, 15600]
+   colour SO(10)a1 (inside), weak SO(10)a1 (inside): net (3,2) -16, net (3,1) 32; hypercharges 1506; complete equal families 114, without leftovers 114
+         ('17/3', True, (16, 16, 16, 16, 16), 0) 112
+         ('5/3', True, (16, 16, 16, 16, 16), 0) 2
+   colour SO(10)a1 (inside), weak SU(4)a1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SO(10)a1 (inside), weak SU(8)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SO(10)a1 (inside): net (3,2) 16, net (3,1) -32; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(8)b1 (inside): net (3,2) 0, net (3,1) 0; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(8)b1 (inside), weak SO(10)a1 (inside): net (3,2) -8, net (3,1) 16; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(8)b1 (inside), weak SU(4)a1 (inside): net (3,2) 8, net (3,1) -16; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(8)b1 (inside), weak SU(8)b1 (inside): net (3,2) 8, net (3,1) -16; hypercharges 1506; complete equal families 61, without leftovers 61
+         ('17/3', False, (8, 8, 8, 8, 8), 0) 60
+         ('5/3', True, (8, 8, 8, 8, 8), 0) 1
+
+== halves: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [68, 10372]
+   colour SU(5)a1 (inside), weak SU(5)a1 (inside): net (3,2) -10, net (3,1) 20; hypercharges 1506; complete equal families 1, without leftovers 1
+         ('5/3', True, (10, 10, 10, 10, 10), 0) 1
+   colour SU(5)a1 (inside), weak SU(4)a1 (inside): net (3,2) 2, net (3,1) -4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SU(6)b1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SU(3)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(5)a1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(6)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(3)b1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(5)a1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(4)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 1, without leftovers 1
+         ('5/3', True, (6, 6, 6, 6, 6), 0) 1
+   colour SU(6)b1 (inside), weak SU(3)b1 (inside): net (3,2) 2, net (3,1) -4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(5)a1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(4)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(6)b1 (inside): net (3,2) -10, net (3,1) 20; hypercharges 1506; complete equal families 0, without leftovers 0
+
+== halves2: hypercharges tried: 62400 (norm 2: k_Y 5/3, norm 4: k_Y 17/3), with whole charges for every state [68, 10372]
+   colour SU(5)a1 (inside), weak SU(5)a1 (inside): net (3,2) 10, net (3,1) -20; hypercharges 1506; complete equal families 1, without leftovers 1
+         ('5/3', True, (10, 10, 10, 10, 10), 0) 1
+   colour SU(5)a1 (inside), weak SU(4)a1 (inside): net (3,2) -2, net (3,1) 4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SU(6)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(5)a1 (inside), weak SU(3)b1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(5)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(6)b1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(4)a1 (inside), weak SU(3)b1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(5)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(4)a1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(6)b1 (inside), weak SU(6)b1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1506; complete equal families 1, without leftovers 1
+         ('5/3', True, (6, 6, 6, 6, 6), 0) 1
+   colour SU(6)b1 (inside), weak SU(3)b1 (inside): net (3,2) -2, net (3,1) 4; hypercharges 1506; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(5)a1 (inside): net (3,2) 6, net (3,1) -12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(4)a1 (inside): net (3,2) -6, net (3,1) 12; hypercharges 1512; complete equal families 0, without leftovers 0
+   colour SU(3)b1, weak SU(6)b1 (inside): net (3,2) 10, net (3,1) -20; hypercharges 1506; complete equal families 0, without leftovers 0
+
+## readings six
+   SU(6)a1, SU(6)a1, k_Y 17/3, 80 hypercharges: {'families': 6, 'fields': {'Q': {0: (7, 1)}, 'u': {0: (4, 1), 1: (3, 0)}, 'd': {0: (10, 7), 1: (3, 0)}, 'L': {0: (9, 3), 1: (3, 3)}, 'e': {0: (41, 38), 1: (3, 0), 3: (43, 43)}}, 'higgs': {0: 15}, 'terms': {'Qu': {(0, 0, 0): 21}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 18}}, 'extra_charged_Weyl': 260}
+   SU(6)a1, SU(6)a1, k_Y 17/3, 30 hypercharges: {'families': 6, 'fields': {'Q': {0: (8, 2)}, 'u': {0: (8, 2)}, 'd': {0: (6, 6), 1: (6, 0)}, 'L': {0: (6, 6), 1: (6, 0)}, 'e': {0: (46, 40), 3: (22, 22)}}, 'higgs': {0: 15}, 'terms': {'Qu': {(0, 0, 0): 36}, 'Qd': {(0, 0, 0): 30}, 'Le': {(0, 0, 0): 30}}, 'extra_charged_Weyl': 220}
+   SU(6)a1, SU(6)a1, k_Y 17/3, 2 hypercharges: {'families': 6, 'fields': {'Q': {0: (8, 2)}, 'u': {0: (8, 2)}, 'd': {0: (6, 6), 1: (6, 0)}, 'L': {0: (6, 6), 1: (6, 0)}, 'e': {0: (49, 43), 3: (20, 20), 4: (45, 45)}}, 'higgs': {0: 15}, 'terms': {'Qu': {(0, 0, 0): 36}, 'Qd': {(0, 0, 0): 30}, 'Le': {(0, 0, 0): 30}}, 'extra_charged_Weyl': 312}
+   SU(6)a1, SU(6)a1, k_Y 5/3, 1 hypercharges: {'families': 6, 'fields': {'Q': {0: (8, 2)}, 'u': {0: (8, 2)}, 'd': {0: (6, 6), 1: (6, 0)}, 'L': {0: (6, 6), 1: (6, 0)}, 'e': {0: (8, 2)}}, 'higgs': {0: 15}, 'terms': {'Qu': {(0, 0, 0): 36}, 'Qd': {(0, 0, 0): 30}, 'Le': {(0, 0, 0): 30}}, 'extra_charged_Weyl': 100}
+   SU(6)a1, SU(2)a1, k_Y 17/3, 120 hypercharges: {'families': 3, 'fields': {'Q': {0: (5, 2)}, 'u': {0: (6, 0), 1: (0, 3)}, 'd': {0: (12, 6), 1: (0, 3)}, 'L': {0: (7, 4), 3: (43, 43)}, 'e': {0: (43, 37), 1: (3, 6)}}, 'higgs': {0: 18, 3: 84}, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 36}, 'Le': {(0, 0, 0): 30, (3, 0, 3): 36}}, 'extra_charged_Weyl': 384}
+   SU(6)a1, SU(2)b2, k_Y 17/3, 120 hypercharges: {'families': 3, 'fields': {'Q': {1: (3, 0)}, 'u': {0: (8, 5)}, 'd': {0: (15, 12)}, 'L': {0: (24, 24), 1: (6, 3), 3: (10, 10)}, 'e': {0: (22, 19), 3: (33, 33)}}, 'higgs': {0: 24, 3: 24}, 'terms': {'Qu': {}, 'Qd': {}, 'Le': {(0, 0, 0): 84, (0, 3, 3): 12, (3, 3, 0): 6}}, 'extra_charged_Weyl': 364}
+   SU(6)b1, SU(2)a1, k_Y 17/3, 120 hypercharges: {'families': 1, 'fields': {'Q': {3: (6, 5)}, 'u': {0: (7, 6)}, 'd': {0: (12, 11)}, 'L': {0: (18, 18), 3: (27, 26)}, 'e': {0: (29, 28), 1: (9, 9)}}, 'higgs': {0: 36, 3: 54}, 'terms': {'Qu': {(3, 0, 3): 4}, 'Qd': {(3, 0, 3): 4}, 'Le': {(0, 0, 0): 126, (3, 0, 3): 16}}, 'extra_charged_Weyl': 422}
+   SU(6)b1, SU(6)b1, k_Y 17/3, 80 hypercharges: {'families': 4, 'fields': {'Q': {0: (5, 1)}, 'u': {0: (6, 1), 3: (5, 6)}, 'd': {0: (10, 5), 3: (5, 6)}, 'L': {0: (9, 5), 3: (11, 11)}, 'e': {0: (43, 38), 1: (9, 9), 3: (15, 16)}}, 'higgs': {0: 13, 3: 20}, 'terms': {'Qu': {(0, 0, 0): 17, (0, 3, 3): 2}, 'Qd': {(0, 0, 0): 24, (0, 3, 3): 2}, 'Le': {(0, 0, 0): 24, (0, 3, 3): 6, (3, 3, 0): 2}}, 'extra_charged_Weyl': 324}
+   SU(6)b1, SU(6)b1, k_Y 17/3, 30 hypercharges: {'families': 4, 'fields': {'Q': {0: (6, 2)}, 'u': {0: (6, 2)}, 'd': {0: (10, 4), 3: (10, 12)}, 'L': {0: (10, 4), 3: (10, 12)}, 'e': {0: (48, 44), 1: (6, 6)}}, 'higgs': {0: 13, 3: 20}, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 26, (0, 3, 3): 4}, 'Le': {(0, 0, 0): 26, (3, 0, 3): 4}}, 'extra_charged_Weyl': 296}
+   SU(6)b1, SU(6)b1, k_Y 17/3, 6 hypercharges: {'families': 4, 'fields': {'Q': {0: (6, 2)}, 'u': {0: (6, 2)}, 'd': {0: (10, 4), 3: (10, 12)}, 'L': {0: (10, 4), 3: (10, 12)}, 'e': {0: (48, 44), 4: (42, 42)}}, 'higgs': {0: 13, 3: 20}, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 26, (0, 3, 3): 4}, 'Le': {(0, 0, 0): 26, (3, 0, 3): 4}}, 'extra_charged_Weyl': 368}
+   SU(6)b1, SU(6)b1, k_Y 5/3, 1 hypercharges: {'families': 4, 'fields': {'Q': {0: (6, 2)}, 'u': {0: (6, 2)}, 'd': {0: (10, 4), 3: (10, 12)}, 'L': {0: (10, 4), 3: (10, 12)}, 'e': {0: (6, 2)}}, 'higgs': {0: 13, 3: 20}, 'terms': {'Qu': {(0, 0, 0): 24}, 'Qd': {(0, 0, 0): 26, (0, 3, 3): 4}, 'Le': {(0, 0, 0): 26, (3, 0, 3): 4}}, 'extra_charged_Weyl': 200}
+   SU(6)b1, SU(2)b2, k_Y 17/3, 120 hypercharges: {'families': 5, 'fields': {'Q': {0: (7, 2)}, 'u': {0: (4, 0), 3: (6, 5)}, 'd': {0: (8, 4), 3: (6, 5)}, 'L': {0: (11, 6), 1: (9, 9), 3: (10, 10)}, 'e': {0: (41, 37), 3: (17, 16)}}, 'higgs': {0: 12, 3: 24}, 'terms': {'Qu': {(0, 0, 0): 16, (0, 3, 3): 4}, 'Qd': {(0, 0, 0): 24, (0, 3, 3): 4}, 'Le': {(0, 0, 0): 20, (0, 3, 3): 8, (3, 3, 0): 2}}, 'extra_charged_Weyl': 328}

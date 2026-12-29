@@ -1,0 +1,22 @@
+{
+ "string": 219,
+ "torsion": [
+  24,
+  12
+ ],
+ "what": "supports (N8, W1 and the 24 also on) with F = D = 0 solved to five vevs, of the 128 that pass the counts",
+ "supports": [
+  "E1d E3d E4+u E5+u E6-d E8d N6",
+  "E1d E2d E4+u E5-d E6+u E8d N7",
+  "E1d E4+u E5+u E6-d E8d N6",
+  "E1d E4+u E5-d E6+u E8d N7",
+  "E1d E2u E4+u E5+u E6-d E8d N6",
+  "E1d E4+u E5+u E5-u E6-d E8d N6",
+  "E1d E3u E4+u E5-d E6+u E8d N7",
+  "E1d E4+u E5-d E6+u E6-u E8d N7",
+  "E1d E2u E4+u E5+u E5-u E6-d E8d N6",
+  "E1d E4+u E5+u E6-d E8d N1 N2 N6",
+  "E1d E3u E4+u E5-d E6+u E6-u E8d N7",
+  "E1d E4+u E5-d E6+u E8d N1 N2 N7"
+ ]
+}

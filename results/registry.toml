@@ -34734,7 +34734,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = []
-assumptions = ["two cubic coefficients of the only F equation (field 89.0) and the cubic of the top are taken as non-zero: they are not calculated", "V < 1e-116 with every hidden D; largest vev 0.28; 14 real flat directions are not fixed and a hidden SU(2) stays unbroken; no breaking of supersymmetry is computed", "one L and two d pairs can only get a mass from K, and two light Higgs pairs are left", "coefficients of the masses drawn, one for each hidden invariant", "that no set of this class gives 12 pairs with up to four vevs for each mass comes from a search with a numerical test inside, not a proof", "one author, one code, unreviewed"]
+assumptions = ["V < 1e-116 with every hidden D; largest vev 0.28; 14 real flat directions are not fixed and a hidden SU(2) stays unbroken; no breaking of supersymmetry is computed", "one L and two d pairs can only get a mass from K, and two light Higgs pairs are left", "coefficients of the masses drawn, one for each hidden invariant", "that no set of this class gives 12 pairs with up to four vevs for each mass comes from a search with a numerical test inside, not a proof", "one author, one code, unreviewed", "2026-12-29, integration 50: the two cubics of F(89.0) and the cubic top are CALCULATED and not zero (R10060, R10062): the old assumption is dropped"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7876_r8276_stored_data_of_integration_26", "agents/opus-5.5-high/scripts/controlled_sets_test.py", "agents/opus-5.5-high/scripts/controlled_sets_support.py", "agents/opus-5.5-high/scripts/controlled_sets_exact.py", "agents/opus-5.5-high/scripts/controlled_sets_zero.py", "agents/opus-5.5-high/data/controlled_sets_exact.jsonl", "agents/opus-5.5-high/data/controlled_sets_exact_points.json", "agents/opus-5.5-high/data/controlled_sets_exact_check.json", "agents/opus-5.5-high/reports/controlled-sets.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -35313,7 +35313,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8191", "R8193"]
-assumptions = ["an estimate of orders with generic flavours; with rank one it is not known which state is each light quark", "the cubics of udd are not calculated: if they were exactly zero that part of the failure would go", "one author, one code, unreviewed"]
+assumptions = ["an estimate of orders with generic flavours; with rank one it is not known which state is each light quark", "one author, one code, unreviewed", "2026-12-29, integration 50: the cubic u d d is not zero, also between the light d (R10062): the failure stands without that assumption"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7876_r8276_stored_data_of_integration_26", "agents/opus-5.5-high/scripts/controlled_sets_test.py", "agents/opus-5.5-high/scripts/controlled_sets_viability.py", "agents/opus-5.5-high/data/controlled_sets_viability_exact.json","agents/opus-5.5-high/reports/controlled-sets.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45121,7 +45121,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9442"]
-assumptions = ["one loop, superpartners near M_Z, no string thresholds, error 0.3 in 1/alpha", "146 have no multiplet that helps, 34 have one that is not enough, 42 can join", "one author, one code, unreviewed", "2026-12-29, integration 48: CORRECTED: the scan of 1/alpha jumped from 10 to 8 and missed the window 8.2 to 8.8; repeated in steps of 0.1 the numbers are 171 and 51 in 16 strings, not 180 and 42 in 13 (R9896). The three strings added join only with superpartners below about 1 TeV", "2026-12-29, integration 49: the 51 that can meet are an upper count: that program gave the half charges free masses. In M25, and in a 58 and b 55 at k_Y = 11/3 with their SU(4) unbroken, those masses are tied to the confinement scale and the forces miss by 10.6 (R9932)"]
+assumptions = ["one loop, superpartners near M_Z, no string thresholds, error 0.3 in 1/alpha", "146 have no multiplet that helps, 34 have one that is not enough, 42 can join", "one author, one code, unreviewed", "2026-12-29, integration 48: CORRECTED: the scan of 1/alpha jumped from 10 to 8 and missed the window 8.2 to 8.8; repeated in steps of 0.1 the numbers are 171 and 51 in 16 strings, not 180 and 42 in 13 (R9896). The three strings added join only with superpartners below about 1 TeV", "2026-12-29, integration 49: the 51 that can meet are an upper count: that program gave the half charges free masses. In M25, and in a 58 and b 55 at k_Y = 11/3 with their SU(4) unbroken, those masses are tied to the confinement scale and the forces miss by 10.6 (R9932)", "2026-12-29, integration 50: PRECISED: in M25 those half charges are chiral, (4bar, 2) without partner, massless to all orders with neutral vevs (R9954); even with separate masses at 1 TeV the forces miss by at least 6.9 (R9955)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/asym_planes2_forces.py", "agents/opus-5.5-high/scripts/asym_planes2_test.py", "agents/opus-5.5-high/data/asym_planes2.json", "agents/opus-5.5-high/reports/asym-planes-2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -45133,7 +45133,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-28"
 depends_on = ["R9548", "R9550", "R9551"]
-assumptions = ["CORRECTED while integrating: the report says 23; the stored table gives 25, counting the two of c 45", "counts at up to three vevs with every neutral on; mixtures of two operators not excluded", "PASSES COUNTS ONLY: it fails in every vacuum looked at (R9555, R9556)", "M25 is the label for people; M24 is skipped because it is the Mathieu group in our texts", "one author, one code, unreviewed", "2026-12-28, integration 45: two vacua without the conflict between one Higgs pair and a separated top exist (R9621), and they fail elsewhere (R9626, R9627)", "2026-12-29, integration 48: with the corrected scan (R9896) the solutions that pass the forces are 23, not 18; the five added (M20, b 17, c 49) fail the quark test, so both tests together still leave only M25", "2026-12-29, integration 49: M25 falls too: its half charges have no free mass and the forces miss by 10.6 (R9932). No string of the class passes both tests now"]
+assumptions = ["CORRECTED while integrating: the report says 23; the stored table gives 25, counting the two of c 45", "counts at up to three vevs with every neutral on; mixtures of two operators not excluded", "PASSES COUNTS ONLY: it fails in every vacuum looked at (R9555, R9556)", "M25 is the label for people; M24 is skipped because it is the Mathieu group in our texts", "one author, one code, unreviewed", "2026-12-28, integration 45: two vacua without the conflict between one Higgs pair and a separated top exist (R9621), and they fail elsewhere (R9626, R9627)", "2026-12-29, integration 48: with the corrected scan (R9896) the solutions that pass the forces are 23, not 18; the five added (M20, b 17, c 49) fail the quark test, so both tests together still leave only M25", "2026-12-29, integration 49: M25 falls too: its half charges have no free mass and the forces miss by 10.6 (R9932). No string of the class passes both tests now", "2026-12-29, integration 50: M25 passes only the quark test: its forces need masses that its half charges cannot have with neutral vevs (R9954, R9955)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9480_r9556_stored_data_of_integration_43", "agents/opus-5.5-high/scripts/asym_planes2_need.py", "agents/opus-5.5-high/scripts/asym_planes2_close.py", "agents/opus-5.5-high/scripts/asym_planes2_test.py", "agents/opus-5.5-high/data/asym_planes2.json", "agents/opus-5.5-high/reports/asym-planes-2.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -47437,7 +47437,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9896", "R9891"]
-assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "one loop, superpartners between M_Z and 3 TeV, no large string thresholds, no hidden condensate; canonical kinetic terms", "error 0.3 in 1/alpha; with error 2 the bounds rise by up to a factor 700", "so its WEIGHT cannot protect the proton if its couplings are those of minimal SU(5) (7.6e16 GeV, hep-ph/0108104); here they are NOT computed: a condition on the couplings, not an exclusion", "in none of the seven does a gauge charge forbid them in every vacuum", "2026-12-29, integration 48: the M20 row needs superpartners below about 1 TeV: at 1 and 3 TeV its forces do not meet with error 0.3", "one author, one code, unreviewed", "2026-12-29, integration 49: CORRECTED: the rows of M25, and of a 58 and b 55 (k_Y = 11/3) with SU(4) unbroken, fall: with the half charges tied to the confining group the forces do not meet (R9932). In the rest the other pairs must weigh 0.26 to 0.95 of the string scale on average (R9936). M20 not reexamined"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "one loop, superpartners between M_Z and 3 TeV, no large string thresholds, no hidden condensate; canonical kinetic terms", "error 0.3 in 1/alpha; with error 2 the bounds rise by up to a factor 700", "so its WEIGHT cannot protect the proton if its couplings are those of minimal SU(5) (7.6e16 GeV, hep-ph/0108104); here they are NOT computed: a condition on the couplings, not an exclusion", "in none of the seven does a gauge charge forbid them in every vacuum", "2026-12-29, integration 48: the M20 row needs superpartners below about 1 TeV: at 1 and 3 TeV its forces do not meet with error 0.3", "one author, one code, unreviewed", "2026-12-29, integration 49: CORRECTED: the rows of M25, and of a 58 and b 55 (k_Y = 11/3) with SU(4) unbroken, fall: with the half charges tied to the confining group the forces do not meet (R9932). In the rest the other pairs must weigh 0.26 to 0.95 of the string scale on average (R9936). M20 not reexamined", "2026-12-29, integration 50: the M25 row is empty, not only lowered: with neutral vevs its half charges stay light (R9954, R9955), so 6.9e11 GeV bounds nothing"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9760_r9899_stored_data_of_integration_48", "agents/opus-5.5-high/reports/relations-16.md", "agents/opus-5.5-high/scripts/relations16_window.py", "agents/opus-5.5-high/scripts/relations16_margin.py", "agents/opus-5.5-high/data/relations16.json", "agents/opus-5.5-high/scripts/relations16_test.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -47449,7 +47449,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9442"]
-assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "one loop, superpartners near M_Z, error 0.3 in 1/alpha", "the old list jumped from 10 to 8", "REPEATED while integrating on all 222 stored contents: 51 and 16; the report said at least 16", "FOUND while integrating: the three new ones join only with superpartners light, up to 300 GeV and not at 1 TeV (error 0.3)", "one author, one code, unreviewed", "2026-12-29, integration 49: with the half charges tied to the confinement scale M25, and a 58 and b 55 at k_Y = 11/3 with SU(4) unbroken, no longer join (R9932); k_Y = 8/3 not reexamined"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "one loop, superpartners near M_Z, error 0.3 in 1/alpha", "the old list jumped from 10 to 8", "REPEATED while integrating on all 222 stored contents: 51 and 16; the report said at least 16", "FOUND while integrating: the three new ones join only with superpartners light, up to 300 GeV and not at 1 TeV (error 0.3)", "one author, one code, unreviewed", "2026-12-29, integration 49: with the half charges tied to the confinement scale M25, and a 58 and b 55 at k_Y = 11/3 with SU(4) unbroken, no longer join (R9932); k_Y = 8/3 not reexamined", "2026-12-29, integration 50: M25 counts here only with free masses for chiral states that cannot have them with neutral vevs (R9954, R9955)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9760_r9899_stored_data_of_integration_48", "agents/opus-5.5-high/reports/relations-16.md", "agents/opus-5.5-high/scripts/relations16_window.py", "agents/opus-5.5-high/scripts/relations16_margin.py", "agents/opus-5.5-high/scripts/integration48_forces.py", "agents/opus-5.5-high/data/relations16.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -47485,7 +47485,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9552", "R9890"]
-assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "only the confining group could give it: not computed", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; tree level", "vacua with elementary neutral fields", "one author, one code, unreviewed", "2026-12-29, integration 50: PRECISED: the confining group does not give a large mass either: a condensate of doublet and singlet breaks the weak force, so those doublets weigh at most what the Higgs gives (R9954)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9760_r9899_stored_data_of_integration_48", "agents/opus-5.5-high/reports/relations-16.md", "agents/opus-5.5-high/scripts/relations16_window.py", "agents/opus-5.5-high/data/relations16.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -47845,7 +47845,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9846"]
-assumptions = ["IMPOSED: D = 4 heterotic string, right point E6, right turn (1/6,1/6,1/3) with a separate sign h, left lattice E8 x E8 x E6; supersymmetry broken from the start", "one loop (or tree where it says so), masses at the origin only; the dilaton is not fixed", "units g^2 M_s^2 / (96 pi^2): the Higgs mass is about 0.33 g M_s, string size", "UNDECIDED: colour and charge. With that Higgs on, 21 coloured and 28 charged colourless scalar components keep a negative one-loop mass squared computed at the origin and no tree mass at quartic order", "the end of the fall is not computed; other combinations with the same slope would break charge", "the mass code has an independent control only in the parent string, not in the twisted sectors of M27", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4 heterotic string, right point E6, right turn (1/6,1/6,1/3) with a separate sign h, left lattice E8 x E8 x E6; supersymmetry broken from the start", "one loop (or tree where it says so), masses at the origin only; the dilaton is not fixed", "units g^2 M_s^2 / (96 pi^2): the Higgs mass is about 0.33 g M_s, string size", "colour and charge at the origin: with that Higgs on, 21 coloured and 28 charged colourless scalar components keep a negative one-loop mass squared computed at the origin and no tree mass at quartic order", "other combinations with the same slope break charge", "the mass code has an independent control only in the parent string, not in the twisted sectors of M27", "one author, one code, unreviewed", "2026-12-29, integration 50: CORRECTED: a neutral orientation exists for ONE pair, not for the lowest combination of the eight degenerate components, which breaks electric charge (R10005). DECIDED: the fall has no minimum before a tree tachyon (R10004) and the 21 coloured components stay negative (R10008)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9840_r9978_stored_data_of_integration_49", "agents/opus-5.5-high/reports/nosusy-sixth.md", "agents/opus-5.5-high/scripts/nosusy_sixth_test.py", "agents/opus-5.5-high/scripts/nosusy_sixth_masses.py", "agents/opus-5.5-high/scripts/nosusy_sixth_vacuum.py", "agents/opus-5.5-high/data/nosusy_sixth.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -47857,7 +47857,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9846"]
-assumptions = ["IMPOSED: D = 4 heterotic string, right point E6, right turn (1/6,1/6,1/3) with a separate sign h, left lattice E8 x E8 x E6; supersymmetry broken from the start", "rank with generic coefficients in the allowed couplings: no size computed, no mass value", "reading it as the top quark is an interpretation", "the other quarks and charged leptons need other neutral scalars on, and those rise at one loop from the origin", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4 heterotic string, right point E6, right turn (1/6,1/6,1/3) with a separate sign h, left lattice E8 x E8 x E6; supersymmetry broken from the start", "rank with generic coefficients in the allowed couplings: no size computed, no mass value", "reading it as the top quark is an interpretation", "the other quarks and charged leptons need other neutral scalars on, and those rise at one loop from the origin", "one author, one code, unreviewed", "2026-12-29, integration 50: confirmed by another way: that up weighs exactly M_W at tree level, like four down quarks and two charged leptons (R10000, R10007)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9840_r9978_stored_data_of_integration_49", "agents/opus-5.5-high/reports/nosusy-sixth.md", "agents/opus-5.5-high/scripts/nosusy_sixth_content.py", "agents/opus-5.5-high/data/nosusy_sixth.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -48039,7 +48039,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R9896", "R9899"]
-assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; F and D through four fields", "one loop, no large string thresholds; error 2 and superpartners at 3 TeV do not help", "a mass between the 4 and 4b would break the Standard Model", "a vacuum of a 58 or b 55 that breaks that SU(4) was not studied", "the strings with k_Y = 8/3 (M20, b 17, c 49) were NOT passed through this test", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry; F and D through four fields", "one loop, no large string thresholds; error 2 and superpartners at 3 TeV do not help", "a mass between the 4 and 4b would break the Standard Model", "a vacuum of a 58 or b 55 that breaks that SU(4) was not studied", "the strings with k_Y = 8/3 (M20, b 17, c 49) were NOT passed through this test", "one author, one code, unreviewed", "2026-12-29, integration 50: R9955 finds the same failure with other hypotheses: 6.9 with two separate masses at 1 TeV and any superpartner scale, 4.0 with one common mass"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9840_r9978_stored_data_of_integration_49", "agents/opus-5.5-high/reports/flavor-forces.md", "agents/opus-5.5-high/scripts/flavor_forces_confine.py", "agents/opus-5.5-high/data/flavor_forces_forces.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -48221,3 +48221,435 @@ date = "2026-12-29"
 depends_on = ["R9973"]
 assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shifts and torsion; supersymmetric; tree level", "coefficients not computed: with light superpartners the proton would need a cancellation", "in the approximation used u d d = 0", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r9840_r9978_stored_data_of_integration_49", "agents/opus-5.5-high/reports/m26-vacuum.md", "agents/opus-5.5-high/scripts/m26_orders.py", "agents/opus-5.5-high/scripts/m26_s122.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9950"
+title = "One axion at level 1 and all extra pairs massive: N_g times the charge of QQQL is a signed sum of the charges of the vevs; three families and a vev of baryon number 3 leave an order-3 remnant at the cost of one net insertion"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["it is the known anomaly cancellation of discrete gauge symmetries (hep-ph/9210211, abstract read); the form for n families is in R9025; no originality claimed", "assumes elementary vevs and all the matter charged under the Standard Model counted", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9951"
+title = "When all matter comes in three copies of equal charges the same sum holds for one copy, charge(QQQL) = -(sum over the weak doublets of electric charge +-1/2), so a gauge remnant that forbids QQQL leaves some of them massless as long as it is unbroken"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9950"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "SCOPE: only this class. It does not hold where the copies have different charges: content 27 is the counterexample (R10064)", "checked in 20 hypercharges with error 3e-10; no coloured states of odd charge in M25, M20 and c 5", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_chiral.py", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9952"
+title = "Of the 222 usable hypercharges only those of M20, M25 and A7^2 D5^2 c 5 (A1 confining) pass at once forces with free masses, D = 0 on the Cartan torus, a gauge remnant of order 3 against udd, QQQL and uude, masses for all whole-charged pairs and the three Yukawas by charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9951", "R9896"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "necessary filters, not vacua: F = 0 not examined", "the lists of elements are complete; the mass test of c 5 was cut by time (3370 of 11142 maximal sets), and its second hypercharge was not repeated", "orders 3 and 6 only; the 171 hypercharges already lost by the forces were not examined", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_remnant.py", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9953"
+title = "M25 has remnants of order 3 and 6 compatible with D = 0 on the Cartan torus; the order-6 one also forbids QLd and LLe"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9952"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "M25 = A5^4 D4 c 45; by charges, F = 0 not examined", "the same remnants keep its half charges massless (R9954)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_remnant.py", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9954"
+title = "M25: three (4bar, 2) of the confining SU(4) have no partner and no neutral field is charged under that SU(4); with neutral vevs they are massless to all orders and only electroweak breaking gives them mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9552"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "59 neutral fields examined; elementary neutral vevs only", "NOT COVERED: tying SU(4) and the weak SU(2) with a vev of those doublets, an idea not computed that loses the protection of the proton", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_chiral.py", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9955"
+title = "With those states at 1 TeV or below the forces of M25 miss by at least 6.9 in 1/alpha at one loop for any superpartner scale; with separate masses they need more than 1e11 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9954"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "0.3 is tolerated; 1/alpha >= 1 and the best point sits on that edge; no large string thresholds", "with ONE common mass the miss is 4.0 or more at any mass. R9932 gives 10.6 for the same tie with superpartners up to 3 TeV: other hypotheses, same verdict", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_chiral.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9956"
+title = "M20 with an order-3 remnant keeps six odd doublets light and its forces miss by 0.54 at 1 TeV; the best order-6 set found keeps twelve and misses by 7.1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9952"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "M20 = A5^4 D4 b 14, already discarded by m_c = m_t (R9545)", "best of the first 40 good sets, not of all", "those doublets are not chiral: a hidden condensate could give them mass, and it would break the remnant", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_chiral.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9957"
+title = "A7^2 D5^2 c 5 (A1 confining): every order-3 element against QQQL leaves odd doublets and an odd singlet unpaired; with six doublets and twelve singlets at 1 TeV the forces miss by 3.9 and they need more than 1e11 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9952"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "159747 elements, complete list; order 6 undecided there", "no source for that mass is known; 1/alpha = 1 at the string scale, the edge of the range", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_c5.py", "agents/opus-5.5-high/scripts/relations17_test.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R9958"
+title = "In the four protected sets of c 5 tried, 32 starts of F = 0 (three and four fields) and D = 0 (all hidden generators) end with at most 20 of 31 fields on and light whole-charged pairs left at one or two vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9957"]
+assumptions = ["IMPOSED: D = 4, right turn (1/3,1/3,1/3) at the E6 point, no left turn, three families, supersymmetry, one axion at level 1; tree level", "a search without success, not an impossibility", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/relations-17.md", "agents/opus-5.5-high/scripts/relations17_c5.py", "agents/opus-5.5-high/data/relations17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10000"
+title = "In M27 the tree Yukawa of the single up quark conserves the full left and right lattice momentum: it does not vanish"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9846", "R9848"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "existence, not a mass value", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10001"
+title = "A pair of scalars (w; K), (-w; K) with the same right state and [A, A*] = 0 is an exactly flat deformation at tree level: a left current times a commuting right current"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["A = the right current of K; tree level only", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10002"
+title = "The Higgs pair of M27 is of this kind: right algebra D4, commuting plane A2; M27 is an order-2 quotient of a string with more symmetry and only one sector of its partition function depends on the Higgs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10001", "R9846"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "[A, A*] = 0 with error 4e-13", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10003"
+title = "The curvature of the exact one-loop energy of M27 along that pair, -105.28, reproduces the Higgs mass -105.296 of the two-point function without any fitted number"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10002", "R9847"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "units g^2 M_s^2 / (96 pi^2); two different calculations, same author", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10004"
+title = "The one-loop energy of M27 falls without a minimum along the neutral Higgs direction up to a tree tachyon at M_W = 0.45 to 0.58 M_s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10003"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "only the family of the eight degenerate doublet components; what comes after the tachyon is unknown", "the end point does not depend on g", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10005"
+title = "Among the eight degenerate doublet components of M27 the lowest combination breaks electric charge; free minimisation at three sizes ends there, and its tree tachyon comes at x = 0.265 to 0.332"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10003"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "it keeps colour; no other electric charge was looked for inside the remaining group", "CORRECTS R9847, which took a neutral orientation as always available", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_extra.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10006"
+title = "The first tree tachyons on the Higgs family of M27 are odd scalars, fundamentals of SU(8), none electrically neutral"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10004", "R10005"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_extra.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10007"
+title = "With the neutral Higgs pair on, one up, four down-type quarks and two charged leptons of M27 have tree mass exactly M_W; the others stay massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10002", "R9848"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "at the string scale and tree level; NOT counted as reproducing any measured mass", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_energy.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10008"
+title = "The 21 coloured scalar components of M27 without tree mass keep negative one-loop mass squared up to the tachyon; three also on the charge-breaking path"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10004", "R10005"]
+assumptions = ["IMPOSED: string M27 (D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry), CHOSEN in a list; one loop; the dilaton is not fixed", "24 colourless components of charge 1/2 were not computed away from the origin", "controlled in two frames of the same code", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_masses.py", "agents/opus-5.5-high/scripts/m27_higgs_test.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10009"
+title = "The eight SU(5) strings of the corrected list have no massless adjoint scalar and three to nine scalar pairs 10 + 10bar"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9845"]
+assumptions = ["IMPOSED: D = 4, right turn (1/6,1/6,1/3) with a separate sign h, no supersymmetry; massless spectrum only", "OPEN: breaking SU(5) through a 10 (flipped reading) was not examined here", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/m27-higgs.md", "agents/opus-5.5-high/scripts/m27_higgs_extra.py", "agents/opus-5.5-high/data/m27_higgs.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10040"
+title = "Strings 219 and 221 of the 891 (SU(5) x SU(2) level 3, torsion (24, 12)) keep 91 and 143 cubic terms under the exact rule, with a cubic top"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9971"]
+assumptions = ["M29 = string 219 (24, 12)", "terms allowed, coefficients not computed; the control with vertices is that of M26, not repeated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_string.py", "agents/opus-5.5-high/scripts/su5su2_orders.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10041"
+title = "In M29 (219) and 221 only the ordinary SU(5) hypercharge gives three families and nothing else chiral, with 5/3 and whole charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10040"]
+assumptions = ["finite range of hypercharges scanned", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_hypercharge.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10042"
+title = "At level 3 with a single light 24 the forces ask its octet and weak triplet for a mass near 1e12 GeV at one loop, with supersymmetry at 3 TeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["one loop, no thresholds; at 3 TeV the forces miss by 4.4, at 1e12 GeV by 0.06", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_forces.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10043"
+title = "In the 12 supports of M29 that solve F = D = 0 the superpotential gives no mass to the octet and triplet of the 24 at any number of vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10044"]
+assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shift 219 with torsion (24, 12); supersymmetric; tree level", "an integer programme says infeasible: LOWERED while integrating from symbolic to numerical; by hand only in the smallest support", "supersymmetry breaking or non-perturbative effects could give it", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_allorders.py", "agents/opus-5.5-high/data/su5su2_supports.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10044"
+title = "Of 128 supports of M29 that pass the counts, 12 solve F = D = 0 up to five vevs in the slope"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10040"]
+assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shift 219 with torsion (24, 12); supersymmetric; tree level", "supports of at most 8 fields and order 5; at most 12 starts each: the others are a search without success", "the anomalous U(1) forces neutral fields that break the outer SU(2) and the charge that acted as matter parity", "terms with eight vevs appear next and are not solved", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_supports.py", "agents/opus-5.5-high/scripts/su5su2_vacuum.py", "agents/opus-5.5-high/data/su5su2_supports.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10045"
+title = "In those 12 supports a light Higgs tuned with one number has no top at any order; one with a top needs two or four tuned numbers"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10044"]
+assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shift 219 with torsion (24, 12); supersymmetric; tree level", "by classes of the symmetry left by the vevs", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_index.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10046"
+title = "M29 has points with one Higgs pair, no light triplet, three families and a cubic top of 0.2 to 0.8, with two tuned numbers"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10044", "R10045"]
+assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shift 219 with torsion (24, 12); supersymmetric; tree level", "6 of 40 draws of the coefficients (order one, not computed); V < 1e-89 in 60 digits, F = 0 up to five vevs", "CHOSEN: the support, two sizes and two fine tunings; holomorphic couplings, not normalised", "charm/top goes from below 1e-4 to 0.7: not a prediction; u, d and e massless", "heavy pairs lower 1/alpha by 14 to 20 at the string scale and worsen the meeting of the forces by 1 to 1.6 (3.6 in the worst point)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_reserved.py", "agents/opus-5.5-high/data/su5su2_points.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10047"
+title = "In those 12 supports of M29 the Higgs with a top shares its charges with a family 5bar, so the bottom mass term also gives udd and QLd: no symmetry forbids proton decay at dimension 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10045"]
+assumptions = ["IMPOSED: D = 4, the lattice E6^3 A2^2 | A2^3, the group Z3 x Z3, shift 219 with torsion (24, 12); supersymmetric; tree level", "the product comes out 5e-9 to 1e-5 (numerical) where about 1e-25 is needed, an estimate with partners at 3 TeV", "SCOPE: these 12 supports, not the whole string", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_index.py", "agents/opus-5.5-high/scripts/su5su2_reserved.py", "agents/opus-5.5-high/data/su5su2_points.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10048"
+title = "The other ten SU(5) x SU(2) spectra of the 891 are of two types, with three 24, no anomalous U(1), a cubic top and adjoint masses from three vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9971"]
+assumptions = ["55, 88, 154, 187, 220 (89 cubic terms) and 56, 89, 155, 188, 221 with torsion (0, 36) (141)", "three octets and triplets ask for about 1e16 GeV; no vacuum was looked for here", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_compare.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10049"
+title = "In string 221 (24, 12) all pairs of 5 can be heavy only from six vevs, with every neutral field on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10040"]
+assumptions = ["ranks with one random number per term; no vacuum looked for: open", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/su5su2.md", "agents/opus-5.5-high/scripts/su5su2_compare.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10060"
+title = "In 43 stored A2^3 strings the complete cubic rule keeps 9468 of 10730 cubics, none of the 9412 calculated ones is zero, and only content 18 has no cubic top; 40, 66, M6 and M18 lose part of theirs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R7200", "R7173", "R7091"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "complete for cubics ONLY; for longer terms the rules are necessary, not sufficient", "56 cubics of M3 with an oscillator were NOT calculated; none is its top", "Ward identities of all gauge generators hold to 1.5e-16; negative control 07068F5DE5B3 loses its top; while integrating the first program was run again on content 27 and M14: 190 and 221, same couplings", "two programs, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_cubic.py", "agents/opus-5.5-high/scripts/top_recheck_second.py", "agents/opus-5.5-high/data/top_recheck_cubic.json", "agents/opus-5.5-high/data/top_recheck_second.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10061"
+title = "Content 27 keeps its two cubic Q u H_u, of 2^(1/3) g, and its stored 33-vev set was already built with the complete rule"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10060", "R7343", "R7344"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "it still has no vacuum: that set cannot give F = 0 and the sets of 26 and 30 vevs fail too", "two programs, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_cubic.py", "agents/opus-5.5-high/scripts/top_recheck_vacua.py", "agents/opus-5.5-high/data/top_recheck_cubic.json", "agents/opus-5.5-high/data/top_recheck_vacua.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10062"
+title = "In M14 the two cubics of F(89.0) and the cubic u d d of the light d quarks are different from zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10060", "R8191"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "so the zero at every degree of R8191 no longer assumes them, and the proton failure of R8262 is real", "light d taken with masses of up to seven vevs and generic sizes", "two programs, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_udd.py", "agents/opus-5.5-high/data/top_recheck_udd.json", "agents/opus-5.5-high/data/top_recheck_cubic.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10063"
+title = "In M14 every protecting Z3 with 0 or 3 net odd singlets and Cartan D = 0 leaves two extra U(1); with B + L - 2Y two d pairs and one e pair have no mass term at any order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10060"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "8 characters in two classes, all of them; every allowed neutral field on; F = 0 not examined", "linear programmes in floating point, no rational certificate", "NOT COVERED: the R classes 61 and 69 of R8261", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_m14z3.py", "agents/opus-5.5-high/scripts/top_recheck_m14_late.py", "agents/opus-5.5-high/scripts/top_recheck_pay.py", "agents/opus-5.5-high/data/top_recheck_m14_late.json", "agents/opus-5.5-high/data/top_recheck_pay.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10064"
+title = "The payment of R9951 does not hold in A2^3: copies have different charges, and content 27 keeps an exact baryon triality with D = 0 on the Cartan torus, no extra U(1), a cubic top and every charged pair allowed to weigh"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R9951", "R10061"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "by charges: these are not vacua, F = 0 not examined, and content 27 has none", "in 37 of the 43 strings no two charged fields have the same charges; in the other 6 there are pairs, never triples", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_z3.py", "agents/opus-5.5-high/scripts/top_recheck_pay.py", "agents/opus-5.5-high/data/top_recheck_z3.json", "agents/opus-5.5-high/data/top_recheck_pay.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10065"
+title = "In 72 classes of protecting Z3 of 21 A2^3 strings, mu is absent at every order only with an extra unbroken U(1), and then at least one e pair is massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10060", "R8244"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "25 classes with mu absent, all with an extra U(1) and an e pair missing; 47 with mu allowed", "the identity behind it, charge(mu) = down - lepton Yukawas + Q + d - L - e, is symbolic; of the family of R8244 and R8440", "at most 24 characters of each kind and string, 0 or 3 net singlets; linear programmes in floating point; not a proof for other classes", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_pay.py", "agents/opus-5.5-high/data/top_recheck_pay.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10066"
+title = "The stored zeros of M1, M2 and M14 need the complete rule: with charges, sectors and H-momentum only, 14, 5 and 11 of their F equations have a single term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10060"]
+assumptions = ["IMPOSED: D = 4, supersymmetry, class A2^3 at levels (2, 2, 10/3), 43 strings of the stored lists with three families, published torsion", "with the complete rule 1, 0 and 0; the one of M1 gets more terms at higher degree", "at degrees 5 and 6 of M1 this count gives 17 and 49 terms against 8 and 16 of m1-exact, which also removed coefficients equal to zero; not repeated", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r9950_r10066_stored_data_of_integration_50", "agents/opus-5.5-high/reports/top-recheck.md", "agents/opus-5.5-high/scripts/top_recheck_vacua.py", "agents/opus-5.5-high/data/top_recheck_vacua.json", "notes/e6-transposition-331.md"]

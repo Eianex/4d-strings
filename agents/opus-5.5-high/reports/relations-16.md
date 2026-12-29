@@ -4,6 +4,8 @@
 
 > **Nota (integración 48, 29 de diciembre de 2026).** Registrado como R9890 a R9899. Repetidas las 9 pruebas dirigidas: pasan. **Precisado al integrar:** R9551 rehecho entero da 51 hipercargas en 16 cuerdas, justo 16 y no «al menos». M20 solo junta las fuerzas con supercompañeras por debajo de 1 TeV más o menos: sus propios datos (`margin`) ya daban «no» a 3 TeV. **El intercambio entre protón y fuerzas es de c 5.** En b 17, c 49, a 58 y b 55 las parejas obligadas son las dos más pesadas, así que allí se pierden las fuerzas sin que el protón gane protección.
 
+> **Nota (integración 50, 29 de diciembre de 2026).** **Precisado (R9954, R9955):** en M25 los dobletes sin hipercarga son quirales, (4̄, 2) sin compañero: con campos neutros no pesan a ningún orden, y un condensado tampoco les da una masa grande. La cota de su pareja d (7·10¹¹ GeV) queda sin contenido.
+
 Tarea `relations-16`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R9890 a R9899, solo propuestas (R9900 a R9909 libres). Un autor, sin revisar. Declaración previa en el commit 4a032a25, copiada al final. Continúa [relations-15.md](relations-15.md). Nombres cortos: c 5 es A7²D5² c 5; b 17 es A5⁴D4 b 17, y así las demás. M20 es b 14 y M25 es c 45.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

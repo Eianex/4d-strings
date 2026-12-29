@@ -378,3 +378,15 @@
 ~momento|t3|estas sí pasaron la regla completa
 ~ciclo3|e64|otro uso de los bloques E₆
 ~espejo|fuerzaprot|un modo de aflojar el choque
+~a2top|momento|la misma regla, en otra familia
+~a2top|x40658D|conserva sus tres
+~a2top|x551D40|conserva el suyo
+~a2top|x0D0A9B|conserva el suyo
+~a2top|c18|la única sin top
+~preciop|m25|aquí sí se paga
+~preciop|a5c5q|aquí también
+~preciop|c27|el contraejemplo
+~m14z3|preciop|otro precio: dos fuerzas de más
+~m29|m28|la hermana con un solo campo adjunto
+~m29|fuerzaprot|falla por el protón, no por las fuerzas
+~m27|sexsu5|lo que queda abierto de la lista

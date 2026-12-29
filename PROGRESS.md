@@ -4,6 +4,72 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (tercera entrada) · Frente B: el top de nuestras mejores cuerdas aguanta la regla completa, y la línea se concentra en M14; M27 y M29 se apartan
+
+**La idea.** Ayer un error nuestro tumbó las masas de M26: un filtro miraba las cargas y olvidaba una regla de conservación. La pregunta de hoy era si ese error había pasado también a las cuerdas en las que llevamos más tiempo, M1, M2 y M14. **No ha pasado.** Así que volvemos a ellas, con M14 la primera. De paso se cierran dos caminos: la cuerda sin supersimetría en la que caía el Higgs (M27) acaba mal, y la mejor de la clase de tres bloques (M29) no protege al protón. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. «Vev» es un campo encendido, y «top directo», un quark top que pesa sin ayuda de ninguno.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| top directo en A₂³ | supersimetría, tres familias, 43 cuerdas de nuestras listas | 42 de 43 lo conservan | una cuerda que lo pierda: solo el contenido 18, y ya se sabía |
+| proteger al protón cuesta materia ligera | tres familias que son copias iguales | sí, en esa clase | fuera de ella, hallado: el contenido 27 |
+| M29 | la clase de tres bloques, 12 conjuntos de campos | el Higgs del top abre la vía rápida del protón | otro conjunto con equilibrio que no lo haga: no buscado a fondo |
+| M27 | sin supersimetría, una corrección cuántica | la caída no se para antes de una inestabilidad | un mínimo por el camino: buscado, no aparece |
+
+**1. El top aguanta, y la línea se concentra en tres cuerdas (R10060 a R10066).** Tres campos solo pueden tocarse si se conserva todo su momento, a izquierda y a derecha, y no solo sus cargas.
+
+- **La cuenta.** En 43 cuerdas, la regla floja permitía 10 730 términos de tres campos. Con la completa quedan 9468. Calculados 9412, ninguno vale cero. **42 de 43 cuerdas conservan un top directo.** *Calculado con dos programas del mismo autor.*
+- **Los equilibrios de M1, M2 y M14 también aguantan.** De hecho necesitan la regla completa: con la floja, muchas de sus ecuaciones tendrían un solo término y no se podrían cumplir.
+- **M14, más firme y con un problema más claro.** Su equilibrio dependía de que dos números no fueran cero; ya están calculados, y no lo son. Pero tampoco es cero el término que deshace el protón. Ese fallo es real.
+- **Una salida cerrada en M14.** Una simetría exacta de orden 3 protegería al protón, pero deja siempre dos fuerzas de más que nadie ha visto. Quedan dos simetrías de otro tipo, la 61 y la 69, sin mirar.
+
+El orden de trabajo, que es un juicio nuestro:
+
+| | qué tiene | qué le falta |
+|---|---|---|
+| **M14** | equilibrio que vale con términos de cualquier longitud; top directo; fuerzas que se juntan (fallo 0,27, moviendo 14 números libres) | el protón, por 22 órdenes; las dos familias ligeras, sin masa hasta siete vevs; sobra un par de Higgs y tres parejas no pesan |
+| **M1** | equilibrio que no depende de números sorteados hasta diez campos; todo lo que sobra pesa; un solo Higgs | las fuerzas (fallan por 3,1 a 3,5), los neutrinos, el protón; su top necesita tres vevs |
+| **M2** (candidato) | top directo; un solo Higgs; pueden pesar las tres partículas de la familia pesada | su equilibrio se rompe con términos de nueve campos, salvo una coincidencia; las fuerzas fallan por 1,1 o más |
+
+El contenido 27, el único que llamábamos vivo, pasa a la reserva. No es por el top, que lo tiene: es porque no se le conoce ningún equilibrio.
+
+**2. ¿Cuesta algo proteger al protón? Depende de las copias (R9950 a R9958, R10064, R10065).**
+
+- **Si las tres familias son copias con las mismas cargas, sí.** Es el caso de la clase de M25. Allí la carga del término que rompe el protón es, con el signo cambiado, la suma de cargas de unos dobletes de carga ±1/2. Una simetría que prohíba el término deja sin masa a algunos de esos dobletes. *Demostrado a mano y comprobado en 20 casos.*
+- **M25 sigue descartada, y ahora sabemos mejor por qué.** Tiene la simetría que protege al protón. Pero tres de sus dobletes no tienen pareja y ningún campo neutro les da masa. Con ellos ligeros, las fuerzas fallan por 6,9 o más. Vale para vacíos con solo campos neutros encendidos.
+- **La más cercana de esa clase es c 5.** Le falta de dónde sacar una masa de unos 10¹² GeV. Queda abierta.
+- **Si cada copia lleva cargas distintas, no.** El contenido 27 protege al protón y deja pesar a todas las parejas. Es el contraejemplo, por cargas: no es un vacío.
+- **Lo que sí cuesta en A₂³ es prohibir del todo la masa del Higgs.** En los 25 casos vistos quedan una fuerza de más y una pareja tipo electrón sin masa.
+
+**3. M29: casi todo, menos el protón (R10040 a R10049).** M29 es la cuerda 219 de la clase de tres bloques E₆ que se turnan.
+
+- **Tiene** un solo par de Higgs, ningún triplete ligero, tres familias y un top de 0,2 a 0,8, con las dos condiciones de equilibrio cumplidas hasta cinco vevs. Pide dos ajustes finos, y sale en 6 de 40 sorteos de sus coeficientes. *Calculado.*
+- **Falla en el protón.** El Higgs del top lleva las mismas cargas que un leptón. El término que da masa al bottom trae entonces los dos que deshacen el protón. Su producto sale entre 5·10⁻⁹ y 10⁻⁵, y haría falta menos de 10⁻²⁵.
+- Es así en los 12 conjuntos resueltos. El resto de la cuerda no está mirado, y de la clase quedan once espectros más.
+
+**4. M27: el Higgs cae y no se para (R10000 a R10009).** Ayer quedaba por saber dónde acababa la caída.
+
+- Conocemos la energía exacta a un lazo por todo el camino. **No hay ningún mínimo:** baja hasta que aparece otra inestabilidad, un taquión, con la masa del W a la mitad de la escala de la cuerda.
+- Hay ocho direcciones empatadas al empezar. **La que más baja rompe la carga eléctrica.** Ayer dijimos que siempre se podía girar a la neutra; vale para una pareja, no para esa combinación.
+- Los 21 campos con color siguen queriendo caer. M27 queda apartada. No se sabe qué hay después del taquión. *Un solo programa; la energía se ha contrastado con la masa que ya teníamos: −105,28 y −105,30.*
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| el Higgs de M27 se puede girar siempre a la dirección neutra (R9847) | solo una pareja; la combinación que más baja rompe la carga |
+| a M25 solo le daría masa la fuerza que confina (R9899) | tampoco: esa masa rompería la fuerza débil, así que no puede ser grande |
+| M25 pasaba la cuenta de las fuerzas (R9551, R9552, R9896) y tenía una cota para sus quarks de más (R9895) | contaba con masas que esas partículas no pueden tener |
+| el equilibrio de M14 y su fallo del protón suponían números sin calcular (R8191, R8262) | calculados, y distintos de cero |
+| en el mapa, 16 fichas «vivas» | ninguna: la palabra queda para un modelo con nuestras partículas y un equilibrio en pie |
+
+**Límites.** La regla está completa para términos de tres campos. En los más largos, pasar la regla no asegura que el número no sea cero. Hay 56 términos de M3 sin calcular, ninguno es su top.
+
+**Cómo se sigue.** En M14, las simetrías 61 y 69: contar primero cuántas fuerzas de más quedan y qué parejas no pueden pesar nunca, y solo si salen cero, buscar el equilibrio. En marcha, sin conclusiones aquí: `sixth-susy`, `su5su2-b` y `nosusy-flipped`.
+
+*Registro: 36 resultados nuevos (R9950 a R9958, R10000 a R10009, R10040 a R10049, R10060 a R10066) y notas en otros diez. Detalle técnico: secciones 372 a 375 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (segunda entrada) · Frente B: una cuerda sin supersimetría en la que lo primero que cae es el Higgs; las masas anunciadas para M26 eran un error
 
 **La idea.** Tres intentos de construir nuestro universo de cuatro dimensiones, con tres finales distintos. El primero es el mejor que tenemos sin supersimetría: una cuerda, M27, con tres familias, Higgs y masas permitidas, que al contar la primera corrección cuántica se mueve justo en la dirección del Higgs. El segundo parecía dar un top único sin ajustar nada, y era un error nuestro. El tercero reproduce todos los datos de los quarks en una cuerda, pero porque los pedimos, y ahí mismo fallan las fuerzas y el protón. **Sigue sin haber ningún vacío que sea nuestro universo.**

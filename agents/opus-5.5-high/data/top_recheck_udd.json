@@ -1,0 +1,19 @@
+{
+ "d fields": 9,
+ "light d (terms to 7 vevs)": 5,
+ "udd cubics (ordered pairs of colours)": 4,
+ "udd with two light d, largest entry (coefficient 1)": 0.09196715974282178,
+ "Q d L cubics": 4,
+ "with the light d, largest entry": 1.0,
+ "light d by field": [
+  0.0,
+  1.0,
+  0.008,
+  0.0,
+  0.0,
+  1.0,
+  1.0,
+  0.992,
+  1.0
+ ]
+}

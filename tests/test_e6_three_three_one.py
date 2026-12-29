@@ -5390,3 +5390,68 @@ def test_r9840_r9978_stored_data_of_integration_49():
     for name in ("four-planes", "relations-16", "asym-planes-2", "turn-theorem", "m25-paper"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 49" in text
+
+
+def test_r9950_r10066_stored_data_of_integration_50():
+    """Integration 50: the tops of A2^3 under the whole rule, M25, M27 and M29."""
+    from pathlib import Path
+
+    # R10060, R10061, R10066
+    first, second = _stored("top_recheck_cubic")["first program"], _stored("top_recheck_second")
+    assert len(first) == 43
+    assert [k for k, v in first.items() if not v["Q u H_u"]["+ images"]] == ["18"]
+    m14 = "40658D881442"
+    tops = {k: first[k]["Q u H_u"]["+ images"] for k in ("27", m14, "551D40AD725A", "0D0A9B9832EE")}
+    assert list(tops.values()) == [2, 3, 1, 1]
+    assert sum(second[k]["cubics by charges, sectors, H"] for k in first) == 10730
+    assert sum(second[k]["cubics"] for k in first) == 9468
+    assert not any(second[k]["cubics in one list only"] for k in first)
+    vacua = _stored("top_recheck_vacua")
+    counts = {
+        k: [
+            vacua[k][f"number of equations, terms by degree, {f}"][0] for f in ("weak", "complete")
+        ]
+        for k in ("27", "M1", "M2", "M14")
+    }
+    assert counts == {"27": [37, 35], "M1": [55, 18], "M2": [26, 6], "M14": [13, 1]}
+    # R10062 to R10065
+    assert _stored("top_recheck_udd")["udd with two light d, largest entry (coefficient 1)"] > 0.05
+    pay = _stored("top_recheck_pay")
+    rows = [x for v in pay.values() for x in v]
+    hidden = [x for x in rows if x["missing"]["mu absent at every order"]]
+    assert (len(pay), len(rows), len(hidden)) == (21, 72, 25)
+    assert all(x["extra U(1) left"] and x["missing"]["e"] for x in hidden)
+    assert [x["extra U(1) left"] for x in pay[m14]] == [2, 2]
+    assert (pay[m14][1]["missing"]["d"], pay[m14][1]["missing"]["e"]) == (2, 1)
+    assert all(not x["extra U(1) left"] and len(x["missing"]) == 1 for x in pay["27"])
+    # R9952, R9955 to R9957
+    rel = _stored("relations17")
+    kept = {
+        (r["case"], r["kind"])
+        for r in rel["remnants"]
+        if any(p["and Yukawas"] for p in r["patterns"].values())
+    }
+    assert len(rel["join (index, case, kind, k_Y, confining, 1/alpha from, to)"]) == 51
+    assert kept == {("A5^4D4 b", 14), ("A5^4D4 c", 45)} and rel["c 5 (A1), index 556"]["good"] == 16
+    miss = {k: round(v["1e+03 GeV"][0], 2) for k, v in rel["chiral"]["forces"].items()}
+    assert list(miss.values()) == [6.92, 7.41, 0.54, 7.14, 3.91, 4.46]
+    # R10002, R10005, R10007 to R10009
+    m27 = _stored("m27_higgs")
+    by_charge = m27["energy"]["fermions by charge and |p.r1|"]
+    heavy = [by_charge[k]["1.0"] for k in ("colour 0.667", "colour 0.333", "- 1.000")]
+    assert m27["energy"]["roots of the right algebra"] == 24 and heavy == [6, 24, 4]
+    free = [x for x in m27["extra (free minimum, tachyon, su5)"] if "singular values" in x]
+    assert len(free) == 9 and all("rank one" in x for x in free)
+    assert all(row[1] < 0 for m in m27["masses"] if m["colour"] for row in m["curve"])
+    # R10044 to R10047
+    points = _stored("su5su2_points")
+    assert len(_stored("su5su2_supports")["supports"]) == 12 and len(points) == 6
+    assert all(0.15 < p["up"][0] < 0.8 and p["light doublet pairs"] == 1 for p in points)
+    assert all(p["log10 V with 60 digits, largest move of a vev"][0] < -89 for p in points)
+    product = "largest product with the first up quark and one common dc"
+    assert min(p[product] for p in points) > 4e-9
+    for name in ("top-recheck", "relations-17", "su5su2", "m27-higgs", "nosusy-sixth"):
+        text = (
+            Path(__file__).resolve().parents[1] / f"agents/opus-5.5-high/reports/{name}.md"
+        ).read_text(encoding="utf8")
+        assert "ntegración 50" in text

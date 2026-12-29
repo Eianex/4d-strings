@@ -1,5 +1,7 @@
 # Tres cuerdas pueden proteger el protón a todo orden, M25 entre ellas. En las tres, los estados que lo permiten quedan ligeros y las fuerzas dejan de juntarse
 
+> **Nota (integración 50, 29 de diciembre de 2026).** Registrado como R9950 a R9958. La relación de la sección 1 vale **solo en esta clase**, donde las tres copias llevan las mismas cargas: el contenido 27 de A2³ es un contraejemplo fuera de ella (R10064, [top-recheck.md](top-recheck.md)). Eso responde en buena parte al paso de la sección 10. M25: **descartada** para vacíos con solo campos neutros encendidos; la salida de la sección 4 no está calculada. Repetidas las 13 pruebas: pasan.
+
 **Decisión de la construcción en 4D que cambia:** M25 deja de ser la cuerda de trabajo con vacíos de campos neutros. Falla por las fuerzas, no por el protón. La sustituta más cercana es A7²D5² c 5 confinando solo A1, pero **todavía no vale**: le falta un origen para una masa de unos 10¹² GeV.
 
 Tarea `relations-17`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R9950 a R9958, solo propuestas (R9959 a R9969 libres). Un autor, sin revisar. Declaración previa en el commit 9d574d44, copiada al final. Continúa [relations-16.md](relations-16.md). M25 = A5⁴D4 c 45; M20 = A5⁴D4 b 14; c 5 = A7²D5² c 5, aquí con solo A1 confinando salvo que se diga otra cosa.

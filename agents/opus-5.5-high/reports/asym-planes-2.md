@@ -6,6 +6,8 @@
 
 > **Nota (integración 43, 28 de diciembre de 2026).** Registrado como R9540 a R9556. Repetidas las 10 pruebas dirigidas: pasan. Etiqueta: A5⁴D4 c 45 es **M25** (M24 se salta: en nuestros textos es el grupo de Mathieu). **Corregido con los datos guardados:** la prueba de los quarks la pasan 25 de las 129 soluciones, no 23 (contando las dos de c 45); y de las 222 hipercargas con cargas enteras o confinables, las que no juntan las fuerzas son 180 (146 sin nada que ayude y 34 con ayuda insuficiente), no 182. Los 104 casos de la sección 6 son los de vevs paralelos; el archivo guarda 312 porque cuenta también los 208 cruzados, todos sin solución. **Integración 45:** «un solo Higgs o un top separado, nunca los dos» es **falso** como propiedad de M25 (R9621). Los casos de la sección 6 ponían cada campo encendido en una sola copia; R9556 vale solo ahí.
 
+> **Nota (integración 50, 29 de diciembre de 2026).** M25: descartada para vacíos con solo campos neutros encendidos (R9954, R9955). Queda sin calcular una salida que rompe a la vez el SU(4) oculto y la fuerza débil, y pierde la protección del protón.
+
 Línea opus-5.5-high (Opus 5.6), 28 de diciembre de 2026. IDs R9540–R9559, solo propuestas. Rama `opus-5.5-high/asym-planes-2`. Sitio 4. Un autor, sin revisar. Continúa [asym-planes.md](asym-planes.md). M20 = A5⁴D4 b 14 y M21 = A5⁴D4 a 16.
 
 | Afirmación | Impuesto | Deducido | Contraejemplo que la tumbaría, y si se buscó |

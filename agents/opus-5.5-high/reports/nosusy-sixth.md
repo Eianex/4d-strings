@@ -2,6 +2,8 @@
 
 > **Nota (integración 49, 29 de diciembre de 2026).** Registrado como R9840 a R9849. La candidata se llama **M27**. Repetidas las 4 pruebas dirigidas: pasan.
 
+> **Nota (integración 50, 29 de diciembre de 2026).** **Corregido (R10005):** girar el Higgs a una dirección neutra vale para un par, no para la combinación que más baja, que rompe la carga eléctrica. La caída no tiene mínimo antes de un taquión y el color no está a salvo (R10004, R10008): M27 queda **apartada**. Ver [m27-higgs.md](m27-higgs.md).
+
 `opus-5.5-high` (Opus 5.6), 28 y 29 de diciembre de 2026. IDs R9840 a R9859. Todo es de un solo código; las pendientes son de un lazo.
 
 ## 1. Resultado

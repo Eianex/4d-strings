@@ -2,6 +2,8 @@
 
 # El top de las cuerdas A2³ resiste el filtro completo; lo que les falta es protón, fuerzas y familias ligeras
 
+> **Nota (integración 50, 29 de diciembre de 2026).** Registrado como R10060 a R10066. Repetido al integrar el primer programa en el contenido 27 y en M14: 190 y 221 cúbicos, los mismos tops. El contenido 27 pasa a **en reserva** en el mapa por no tener vacío, no por el top. Los supuestos «no calculado» de R8191 y R8262 se han quitado.
+
 Tarea `top-recheck`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10060 a R10066, solo propuestas (R10067 a R10079 libres). Un autor, sin revisar.
 
 Nombres: M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M3 = B565D9970A05, M4 = C14C91A0588D, M5 = E62FC0CF2572, M6 = E16B8B00F3E2, M14 = 40658D881442, M15 = 3D9BBDB6B447, M18 = 774B35277CC6. «Cúbico» = término de tres campos. «Vev» = campo neutro encendido. y_t se da en unidades de g, el acoplo de la fuerza de color en la escala de la cuerda.

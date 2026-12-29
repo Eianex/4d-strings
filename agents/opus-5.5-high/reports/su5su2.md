@@ -2,6 +2,8 @@
 
 # su5su2: las cuerdas SU(5) × SU(2) con un solo 24 (219 y 221)
 
+> **Nota (integración 50, 29 de diciembre de 2026).** Registrado como R10040 a R10049. La cuerda 219 (24, 12) se llama **M29**. R10043 baja de *symbolic* a *numerical*: descansa en un programa de números enteros que dice «no hay solución»; a mano solo está hecho el soporte menor. Repetidas al integrar la tabla de fuerzas y la cuenta por clases del soporte menor: mismos números.
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10040–R10049.
 
 ## Resultado, con los fallos delante

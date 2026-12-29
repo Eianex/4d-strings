@@ -2,6 +2,8 @@
 
 > **Nota de la integración 26 (27 de diciembre de 2026).** 40658D881442 se llama M14 en los textos. Los mínimos de fuerzas de la sección 1 usan compañeras de 3 TeV o más; con 1 TeV o más salen algo menores (0,56 para M1 a M3; R7889). Son cotas con masas entre 0,01 y 1 y un solo lazo: no descartan M4 ni M12.
 
+> **Nota (integración 50, 29 de diciembre de 2026).** Las dos cúbicas de F(89.0) y el cúbico u d d de M14 están ya calculados y **no son cero** (R10062). El equilibrio de 21 campos no depende de ese supuesto, y el fallo del protón es real.
+
 Tarea `controlled-sets`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8190 a R8199 y R8260 a R8265. Sin PR. Un autor.
 Contenido principal: C40 = 40658D881442 (tres familias, 14 pares extra: 2 e, 3 L, 3 Q, 6 d). M4 = C14C91A0588D, M7 = 0EF54B38C4FD, M12 = 681DC3917E31, C16 = 16379E18B17C, C6B = 6B11292C04FB, C69 = 16957C343A8B.
 

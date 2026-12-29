@@ -36776,3 +36776,27 @@ date = "2026-12-29"
 depends_on = ["R2451"]
 assumptions = ["Four free transverse planes, no internal momentum cost, unique right cyclic action, even large D and same-handed charge asymmetry with CPT exclusion of D=2,6,10 as in R8380. No extra projection splitting quiet spins. Positive excitation required in the generator itself."]
 evidence = ["notes/astra-positive-level.md", "agents/astra/scripts/fermion_balance.py", "tests/test_astra_fermion_balance.py::test_full", "tests/test_astra_fermion_balance.py::test_limits", "tests/test_astra_fermion_balance.py::test_budget"]
+
+[[result]]
+id = "R2455"
+title = "Generator Higgs in the asymmetric E8 pair with two regular A4 chains requires opposite order-three bridge phases"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2453']
+assumptions = ["Two regular A4 embeddings, diagonal colour, weak and canonical hypercharge, preserved simple roots of colour and weak, before projection. Charge splits only on the generator minimal shell."]
+evidence = ['notes/astra-higgs-charge.md', 'agents/astra/scripts/higgs_charge.py', 'tests/test_astra_higgs_charge.py::test_charge_normalization', 'tests/test_astra_higgs_charge.py::test_higgs']
+
+[[result]]
+id = "R2456"
+title = "Three hypercharge splits for a positive generator doublet across regular diagonal embeddings on the asymmetric minimal shell"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2455']
+assumptions = ["Two regular A4 embeddings, diagonal colour, weak and canonical hypercharge, preserved simple roots of colour and weak, before projection. Charge splits only on the generator minimal shell."]
+evidence = ['notes/astra-higgs-charge.md', 'agents/astra/scripts/higgs_charge.py', 'tests/test_astra_higgs_charge.py::test_minima_orbit', 'tests/test_astra_higgs_charge.py::test_higgs']

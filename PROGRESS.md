@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · La parte de orden tres distingue las cargas del Higgs
+
+[R2455–56](notes/astra-higgs-charge.md). En el par asimétrico de R2453 con dos cadenas regulares de cinco componentes y cargas visibles diagonales, un doblete estándar en el sector generador obliga a residuos opuestos 2 y 4. En los mínimos hay tres repartos posibles al variar la incrustación. Control entero de cargas antes de proyección. No exige que el Higgs esté allí.
+
 ## 29 de diciembre de 2026 · El sexto se deduce de un nivel positivo y de la asimetría de cargas
 
 [R2454](notes/astra-positive-level.md). Con giro vectorial único de orden seis, cuatro planos libres, asimetría a igual mano y premisas de CPT, pedir un estado NS sin masa excitado en el sector generador sin momento interno fuerza un plano quieto y giros de magnitudes 1, 1 y 2 en sextos. No se impone el vacío ni supersimetría espaciotemporal. El estado requerido sigue siendo hipótesis. Revisión de la cuenta de cargas de core-left y enumeración exacta de modos.

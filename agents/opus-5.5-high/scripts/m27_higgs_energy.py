@@ -248,6 +248,10 @@ def energy():
     return Energy2(Plane2(f["w"][[i, j]], np.array([full(x) for x in al]), M), Torus(M))
 
 
+def load_energy(path):
+    E = Energy2.__new__(Energy2); E.__dict__ = pickle.load(open(path, "rb")); return E
+
+
 def structure():
     """Step 0 and flatness."""
     M, f = model(); cur, K, i, j, ad, al = frame(); w, q = f["w"], f["q"]; L = ad.loc; A = L.raised(cur, K); a, s = ad.vec(A), ad.vec(L.star(A)); b = ad.vec(L.raised(cur, -K)); y = ad.mat(np.exp(.3j)*a + np.exp(-.3j)*s)
@@ -271,7 +275,7 @@ def structure():
 
 if __name__ == "__main__":
     out = structure(); print(json.dumps(out, indent=1), flush=True)
-    E = energy(); pickle.dump(E, open(sys.argv[1] + ".pkl", "wb")); out["integer defect"] = float(E.err[:2*D, :2*D].max())
+    E = energy(); pickle.dump(E.__dict__, open(sys.argv[1] + ".pkl", "wb")); out["integer defect"] = float(E.err[:2*D, :2*D].max())
     x = .02; out["m2 from the energy"] = float(E.dv(ray(x))/np.sinh(x)**2*48*PI**2); print("m2 from the energy", out["m2 from the energy"], "two-point function -105.296", flush=True)
     out["rays"] = {}
     for f in (0, 15, 30, 45):

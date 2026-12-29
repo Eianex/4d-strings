@@ -1,14 +1,14 @@
 # ruff: noqa: E501, E741, E702, E701
 r"""One-loop masses of the scalars of M27 with the Higgs pair on  (task m27-higgs, step 2).
 
-A scalar (w2; K2) with w2.r1 = 0 (and w2.r2 = 0 off the neutral ray) stays massless at tree level: its right current commutes with A and A*.  In the torus of A it is a sum of pure exponentials K' orthogonal to the plane
-(three components times the two zero weights of an 8 of D4, all with the same two-point function), so only the lattice sum of the plane changes:
+A scalar (w2; K2) with w2.r1 = 0 (and w2.r2 = 0 off the neutral ray) stays massless at tree level (only scalars with colour or electric charge and negative mass at the origin are listed): its right current commutes with A and A*.  In the torus of A it is a sum of pure exponentials K' orthogonal to the plane
+(three components times the two zero weights of an 8 of D4; different components have different two-point functions and enter with their share of the norm), so only the lattice sum of the plane changes:
     m^2(X) = m^2(0) - (MASS / 4) [I_Lambda''(X) - I_Lambda''(0)],    I = the integral of nosusy_sixth_torus with the classes of (r1, r2 | A2) resolved.
 The tail Im tau > 3.2 is integrated in closed form level by level.   Run: python FILE ENERGY.pkl OUT.json
 """
 import itertools
 import json
-import pickle
+import pathlib
 import sys
 import time
 
@@ -66,8 +66,8 @@ def support(P):
 class Spect:
     def __init__(s,M,w,al,node=None,r2=None): s.T=Torus(M,node); s.M,s.w,s.al,s.r2=M,w,al,r2; s.th,s.ta=planes(s.T.t)
     def table(s,w2,aw,K):
-        """as Torus.table, by classes (a, c) of the plane; w2, K orthogonal to it."""
-        T,M,w,al=s.T,s.M,s.w,s.al; n=T.order(w2,K); N=6; g=np.gcd(aw,N) if aw else N; assert n%(N//g)==0
+        """as Torus.table, by classes (a, c) of the plane; w2, K orthogonal to it.  The roots of the D4 are in sector 3, so K may lie in sector aw or aw + 3: the sum over sectors must be right for both."""
+        T,M,w,al=s.T,s.M,s.w,s.al; n=T.order(w2,K); N=6; g=int(np.lcm(np.gcd(aw,N),np.gcd(aw+3,N))); assert n%(N//g)==0
         reps=list(itertools.product(range(g),range(2),range(g),range(2))); weight=(N/g)**2/(2*N)/n**4
         js=np.array(list(itertools.product(range(n),range(-((n-1)//2),n-(n-1)//2)))); z0=np.array([.171+.06j,.671+.06j]); ks=np.array(list(itertools.product(range(n),repeat=2)))
         g4=np.array(reps,float); V,U=np.concatenate(M.v),np.concatenate(M.u); cs=np.arange(3)[:,None,None]*np.r_[np.zeros(21),np.array([1,1,-1])*2/3]
@@ -106,12 +106,12 @@ class Spect:
                 L = sorted((l, r) for l, r in lev if abs(l - r - nu) < 1e-3)[:3]
                 y0 = (g*np.exp(-2j*PI*nu*u)).real.mean(1)                    # points u and -u: out(-conj tau) = conj out
                 A = np.array([ys**p*np.exp(-2*PI*(ys - 1.9)*(l + r)) for l, r in L for p in (1, 2)]).T; W = np.exp(2*PI*ys*(L[0][0] + L[0][1])); c = np.linalg.lstsq(A*W[:, None], y0*W, rcond=1e-9)[0]
-                s.misfit = max(s.misfit, float(np.abs((A@c - y0)*W).max()*np.exp(-2*PI*3.2*max(L[0][0] + L[0][1], .3))))
+                s.misfit = max(s.misfit, float(np.abs((A@c - y0)*np.exp(-2*PI*ys*(2*max(L[0]) - sum(L[0])))).max()))
                 o[q] += [(l, r, *(c[2*k:2*k + 2]*np.exp(2*PI*1.9*(l + r)))) for k, (l, r) in enumerate(L)]
         return o
 
     def integral(s, out, tail, ray_):
-        """Integral over the fundamental domain of the two-point function of Lambda'' boosted by the ray (theta, phi, psi) minus the same at 0."""
+        """s.flag: coefficient of the infrared logarithm (must vanish).  Integral over the fundamental domain of the two-point function of Lambda'' boosted by the ray (theta, phi, psi) minus the same at 0."""
         T = s.T; tot = 0.; s.flag = 0.
         two = out.shape[2] == 2; assert two or ray_[1] == 0
         for sg, x in ((1, ray_[0]), (-1, 0.)):
@@ -121,23 +121,23 @@ class Spect:
                 pp, kk = b.p[q], b.k[q]
                 for l, r, al, be in L:
                     E = r + kk/2; ok = (np.abs(l + pp/2 - E) < 1e-6) & (E < .9); E = np.where(np.abs(E[ok]) < 1e-9, 0, E[ok]); off = (E < -1e-6)
-                    z = 4*PI*TOPY*E[~off]; tot += sg*(al*expn(2, z)/TOPY + be*np.where(z > 0, expn(1, np.maximum(z, 1e-300)), 0)).sum(); s.flag = max(s.flag, float(abs(be)*(z == 0).sum()))
+                    z = 4*PI*TOPY*E[~off]; tot += sg*(al*expn(2, z)/TOPY + be*np.where(z > 0, expn(1, np.maximum(z, 1e-300)), 0)).sum(); s.flag += sg*float(be*(z == 0).sum())
         return tot
 
 
 def frames(K2):
-    """Vectors K' (12) in the frame of the plane: component orthogonal to D4 plus a zero weight of the 8."""
+    """[(K' (12) in the frame of the plane, share)]: component orthogonal to D4 plus a zero weight of the 8 (both zero weights give the same integral), share = part of the norm of the current."""
     M, f = model(); cur, K0, _, _, _, al = frame(); _, D4_, _, _, _, J, _, _, _, com, _ = analyse(None, K0, cur, K2); assert com < 1e-9, com
-    PV, out, seen = D4_.v.T@D4_.v, [], set()
-    for b in J:
+    PV, out, seen = D4_.v.T@D4_.v, [], {}
+    for b, x in J.items():
         b = np.array(b); pe = snap(b - b@PV); mu = b@PV
-        if tuple(pe) in seen: continue
-        seen.add(tuple(pe)); wts = {tuple(snap(mu))}
+        if tuple(pe) in seen: out[seen[tuple(pe)]][1] += abs(x)**2; continue
+        seen[tuple(pe)] = len(out); wts = {tuple(snap(mu))}
         while True:
-            X = np.array(sorted(wts)); new = {tuple(snap(x - round(x@r)*r)) for x in X for r in D4_.S} - wts
+            X = np.array(sorted(wts)); new = {tuple(snap(y - round(y@r)*r)) for y in X for r in D4_.S} - wts
             if not new: break
             wts |= new
-        out += [full(pe + z) for z in X if np.abs(al@z).max() < 1e-3]
+        out.append([full(pe + next(z for z in X if np.abs(al@z).max() < 1e-3)), abs(x)**2])
     return out
 
 
@@ -145,12 +145,14 @@ THS = (.05, .1, .15, .2, .25, .3, .35, .4, .43)
 
 
 if __name__ == "__main__":
-    from m27_higgs_energy import threshold
-    E = pickle.load(open(sys.argv[1], "rb")); M, f = model(); _, _, i, j, _, al = frame(); al = np.array([full(x) for x in al]); w, r1, r2 = f["w"], f["w"][i], f["w"][j]; sup = support(Plane2(np.array([r1, r2]), al, M)); lim, seen, res = {}, set(), []
+    from m27_higgs_energy import load_energy, threshold
+    E = load_energy(sys.argv[1]); M, f = model(); _, _, i, j, _, al = frame(); al = np.array([full(x) for x in al]); w, r1, r2 = f["w"], f["w"][i], f["w"][j]; sup = support(Plane2(np.array([r1, r2]), al, M)); lim, seen, res = {}, set(), []
+    if pathlib.Path(sys.argv[2]).exists():                                 # resume
+        res = json.load(open(sys.argv[2])); seen = {(z["power"], z["m2 origin"], 0., z["p.r2"]) for z in res}
     for n in np.argsort(f["m2"]):
         x, y = abs(w[n]@r1), abs(w[n]@r2); key = int(f["a"][n]), round(f["m2"][n], 2), round(x, 2), round(y, 2)
-        if x > 1e-4 or y > 1.5 or key in seen: continue
-        seen.add(key); two = y < 1e-4; S = Spect(M, r1, al, r2=r2 if two else None); k = min(frames(f["K"][n]), key=lambda z: S.T.order(w[n], [z])); t0 = time.time(); out = S.table(w[n], key[0], [k])[..., 0]; tail = S.fit(out, sup[0 if two else 1])
+        if x > 1e-4 or y > 1.5 or key in seen or f["m2"][n] > 0 or (np.abs(f["c"]@w[n]).max() < 1e-6 and abs(f["q"]@w[n]) < 1e-6): continue
+        seen.add(key); two = y < 1e-4; S = Spect(M, r1, al, r2=r2 if two else None); fr = frames(f["K"][n]); t0 = time.time(); out = S.table(w[n], key[0], [k for k, _ in fr])@np.array([x for _, x in fr]); tail = S.fit(out, sup[0 if two else 1])
         for phi, psi in itertools.product((0., PI/4) if two else (0.,), (0., PI/6)):
             if (phi, psi) not in lim: lim[phi, psi] = threshold(E, phi, psi)
             c = [(t, round(float(f["m2"][n] - MASS/4*S.integral(out, tail, (t, phi, psi))), 2)) for t in THS if t < lim[phi, psi]]

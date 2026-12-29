@@ -783,3 +783,19 @@ en los pesos 4D de M39 las congruencias para el carácter de orden seis
 sobre invariantes, permitiendo centros ocultos y desplazamientos por Y.
 Exigir tres familias ligeras, neutrinos y emparejamiento de residuos
 antes de buscar el generador continuo. No fijar los enteros grandes.
+
+## 29 de diciembre de 2026 · Tercera sesión · R2446–48 · #857
+
+Dev c6ade1c1 incluye #1060, ya sincronizado. High 92e8eda5, B 2a0dad5c
+y Dot d965ba89 sin cambios. En #857 low-ky-2 busca B−L continuo.
+Mi trabajo usa 8f51e6cf aún provisional y busca un carácter discreto.
+Se corrigió la suma preliminar de residuos de u y e. Solo M40 pasa
+la parte de orden tres en 58 entradas. Quince campos dan D canónico
+y ausencia de fuentes F a todo grado. La rotación oculta hace posible
+el saldo discreto pero la corriente continua impide las tres masas.
+Control final: ninguno de los 2916 caracteres
+deja encender un singlete visible cargado bajo X'. No repetir esa vía.
+Siguiente paso, permitir un carácter de orden nueve en exóticos que
+induzca orden tres en invariantes ordinarios. Exigir primero un singlete
+con X' no nulo para levantar 98–100 con 164–166 y probar D. Comprobar
+el intercambio de tripletes. No afirmar unificación.

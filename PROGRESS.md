@@ -1,5 +1,19 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · M40 conserva la parte bariónica en un soporte plano
+
+R2446–48. M40 es la única entrada de 58 con el saldo buscado por
+residuo de orden tres. Las 93312 combinaciones de orden seis caen por
+un separador común de D. Quince campos conservan la parte de orden
+tres y una corriente continua que coincide con B menos dos veces la
+hipercarga sobre materia ordinaria. D canónico y ausencia de fuentes
+F perturbativas a todo grado comprobados con enteros sobre el espectro.
+
+Los tres dobletes de hipercarga un sexto cancelan la anomalía débil
+mixta y no reciben masa en ninguna de las 2916 variantes. Se cierran tres vías directas del protón y la
+de Majorana con el Higgs 16. Quedan intercambios, materia extra y
+otras direcciones gauge. [Nota](notes/astra-discrete.md).
+
 ## 29 de diciembre de 2026 · Protección residual y umbral común en 4D
 
 R2443–45. Una carga igual al triple del número bariónico menos nueve

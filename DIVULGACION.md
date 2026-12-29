@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, undécima sesión): el giro de las cargas pasa un control de estabilidad
+## Lo último (29 de diciembre, duodécima sesión): el sexto permite construir el tercio
+
+Al subir un sexto de energía pasamos de 36 estados a 72. Podría parecer que cada estado inicial tiene dos maneras idénticas de vibrar. Seguir las cargas revela algo más interesante. En cada uno de los dos bloques hay seis estados de partida y seis de llegada. Cada uno de los 6 × 6 = 36 cambios tiene una carga distinta.
+
+Al combinar dos cambios en distinto orden y tomar la diferencia aparecen 45 cambios asociados a un tercio de vuelta. Cada uno se obtiene de cuatro maneras. Repitiendo el proceso [recuperamos las 240 direcciones de cambio de carga de cada bloque](notes/astra-spin-towers.md). La cuenta es exacta en la parte izquierda de la cuerda. Para saber cuáles describen interacciones reales hay que combinarlas con la parte derecha.
+
+También comprobamos qué vibra en el espacio exterior. Los primeros 72 estados todavía no excitan ninguna de esas dos direcciones. Por eso el doble de estados, por sí solo, no explica que vivamos en cuatro dimensiones.
+
+## 29 de diciembre (undécima sesión): el giro de las cargas pasa un control de estabilidad
 
 Para saber qué distingue nuestra construcción en cuatro dimensiones hemos mantenido fijo el giro de las cargas. En las dos alternativas de seis dimensiones que admiten las redes estudiadas hemos identificado [una vibración inestable en cada una](notes/astra-turn-witness.md). Cambiar el signo que adquieren los fermiones al girar no elimina la inestabilidad.
 

@@ -36836,3 +36836,27 @@ date = "2026-12-29"
 depends_on = ["R2452"]
 assumptions = ["Two specified core-three shift realizations with Y in both E8, trivial glue for the witness and no extra projection. Tree level only."]
 evidence = ["notes/astra-turn-witness.md", "agents/astra/scripts/turn_witness.py", "tests/test_astra_turn_witness.py::test_d4", "tests/test_astra_turn_witness.py::test_a2", "tests/test_astra_turn_witness.py::test_binary"]
+
+[[result]]
+id = "R2460"
+title = "The 36 first-shell transitions of E8+Y generate all 240 roots by simple poles, with four decompositions per third-phase root"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2452"]
+assumptions = ["Left E8 lattice currents before projection, specified Y. Phase grades are not on-shell energies."]
+evidence = ["notes/astra-spin-towers.md", "agents/astra/scripts/spin_towers.py", "tests/test_astra_spin_towers.py::test_charges", "tests/test_astra_spin_towers.py::test_thirds", "tests/test_astra_spin_towers.py::test_closure"]
+
+[[result]]
+id = "R2461"
+title = "Removing transverse oscillators gives 4-D integer-step towers in the two-sextet character without requiring negative state counts"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2460"]
+assumptions = ["Two shifted E8 blocks at zero torus momentum, left character through 36 sixths. Whole tower positivity is extra."]
+evidence = ["notes/astra-spin-towers.md", "agents/astra/scripts/spin_towers.py", "tests/test_astra_spin_towers.py::test_spin"]

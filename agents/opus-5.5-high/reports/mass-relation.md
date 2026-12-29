@@ -2,6 +2,8 @@
 
 # MASS-RELATION: una relación entre μ, las masas, el protón y las fuerzas
 
+> **Nota (integración 57, 29 de diciembre de 2026).** Registrado como R10600 a R10607. Repetidos los cuatro programas: mismos datos. La suma de la sección 2 se ha rehecho a mano, en potencias de diez, para gauginos a 3 TeV, μ de 1 TeV y m_S = 10¹⁰ GeV: sale 1,671. **Añadido (R10640):** valores menos cargas independientes da 18 en M41 y M42, 64 en M43 y 26 en M44. Con tantas escalas libres la relación no obliga todavía a ninguna de ellas. **Precisión:** el acierto de α₃ con k_Y = 5/3 no se apunta como predicción: la unificación con supersimetría ya lo daba.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10600 a R10619. Rama `opus-5.5-high/mass-relation`, desde `colour-24`. Una sola persona autora, sin revisar. No he resuelto vacíos ni recorrido listas.
 
 **Palabras.** «Valor» = campo neutro encendido. «Pareja extra» = materia de más, con su compañera de carga opuesta. k_Y = peso de la hipercarga frente a las otras dos fuerzas. m_S = masa de squarks y sleptones; m_f = masa común de los gauginos. μ = masa de los higgsinos. x = 1/α en la escala de la cuerda; X = tamaño al cuadrado de un valor. QQQL y uude = los dos términos que pueden destruir el protón. «Cargas independientes» = ninguna combinación de los valores es neutra.

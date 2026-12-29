@@ -2,6 +2,8 @@
 
 # Construir con el protón y las fuerzas a la vista (R10520–R10539)
 
+> **Nota (integración 57, 29 de diciembre de 2026).** Registrado como R10520 a R10526. V (18,0,52,34,51,2) es **M43** y V (17,0,43,23,72,3) es **M44**. **Corregido.** El primer valor de cada masa llevaba un factor 0,317·g que no le toca, y **todas las masas salían 4,4 veces pequeñas** (R10641, `first_value.py`). Con las masas buenas y los tamaños elegidos otra vez, M43 llega a m_S ≈ 10¹⁰ GeV, no a 3·10¹⁰: fallo 0,00 a 10⁹, 0,51 a 10¹⁰ y 0,82 a 3·10¹⁰ GeV con factor 10; con factor 3, 1,5 a 10⁹. M44, 0,29 a 10⁹ y 0,59 a 10¹⁰. **La cota llamada generosa no lo era:** su tope queda por debajo del bueno para valores de tamaño completo, así que una cuerda que no pasó la ventana no está excluida. Repetido el segundo motor en M43: 368 de 368 campos y los mismos 264 términos cúbicos.
+
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/guarded-build`. Comentarios en #857. Una sola persona autora, sin revisar.
 
 **Palabras.** Q, u, d, L, e, H = campos del Modelo Estándar supersimétrico. «Pareja extra» = materia de más, con su compañera de carga opuesta. «Valor» = campo neutro encendido. m_S = masa común de las supercompañeras. QQQL y uude = los dos términos que destruyen el protón. X = una fuerza U(1) de más. «Error» = mayor desajuste en 1/α de las tres fuerzas; el límite es 0,5.

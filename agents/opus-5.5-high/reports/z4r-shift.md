@@ -2,6 +2,8 @@
 
 # Z4R-SHIFT: la simetría exacta con un desplazamiento más
 
+> **Nota (integración 57, 29 de diciembre de 2026).** Registrado como R10480 a R10487. **M45** es la fila 159, en reserva; las otras diez, apartadas. **Precisión:** no son las primeras cuerdas nuestras con esta simetría: M6 y el contenido 10 la tenían ya (R7384, R7440, R8288), sin masa directa para ningún quark up. Lo nuevo es que sale de las cinco cuerdas de un giro, donde antes había 0 de 207, y que M45 sí da esa masa. Donde el informe dice «vivo», el mapa dice **abierto**: ninguna cuerda pasa todas las pruebas. Las madres 2, 3 y 4 las mira `z4r-mothers`. No se han repetido las búsquedas al integrar.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10480 a R10487 (R10488-R10499 libres). Rama `opus-5.5-high/z4r-shift`. Sitios 1 y 3. Un autor, sin revisión.
 
 **Palabras.** W es el superpotencial: de él salen las masas. «Clase» = fracción de vuelta que da un campo bajo la simetría; pedimos materia 1/4, Higgs 0 y W 1/2 (W cambia de signo). «Valor» = campo neutro encendido. «Pareja extra» = materia de más, fuera de las tres familias. m_S = masa común de las supercompañeras. k_Y = peso de la hipercarga al nivel de la cuerda (5/3 en SU(5)). «Número de Coxeter» = N para SU(N).

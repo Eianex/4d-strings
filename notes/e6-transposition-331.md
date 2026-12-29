@@ -7501,12 +7501,12 @@ Informe: `m33-base.md`. Continúa la sección 390; **corrige el alcance de R1028
 - **Top (R10401).** Con la paridad de `sixth-lattices` y los cuatro SU(2) enteros, D = 0 pide X₅₉ ≥ 3 y X₉₄ ≥ 3; el producto 59·94 da masa de cuerda a 184·237 y 185·236, los dobletes del top. *Repetido al integrar.*
 - **Paridades (R10402).** 896 con top cúbico: 88 lo conservan con todas las parejas masivas y sin U(1), en 12 clases, todas con SU(2)⁴ roto.
 - **Color (R10403).** Ninguna pareja con color obligada en las 12 clases (al contrario que M34). *Repetido.*
-- **Fuerzas (R10406; R10407, *heuristic*).** 22 conjuntos: fallo de 6,3 a 11,9 a m_S = 10¹⁰ GeV con un factor 10 por masa. Las 32 parejas (1,1) de carga ±½ piden masa media 1,2·10¹⁷ GeV; los órdenes dan 2,5·10¹⁶ como mucho. A 10⁹ GeV el margen es 1,4 y no decide.
+- **Fuerzas (R10406; R10407, *heuristic*).** 22 conjuntos: fallo de 6,3 a 11,9 a m_S = 10¹⁰ GeV con un factor 10 por masa. Las 32 parejas (1,1) de carga ±½ piden masa media 1,2·10¹⁷ GeV; los órdenes dan 2,5·10¹⁶ como mucho. **Corregido (secciones 401 y 402):** 1,1·10¹⁷ como mucho, y fallos de 5,4 a 10,6. A 10⁹ GeV el margen es 1,4 y no decide.
 - **Protón (R10404, *symbolic*).** El intercambio de d extra da QQQL siempre. **Familias (R10405).** m_b = m_s a primer orden.
 
 ## 395. R10500 a R10507: k_Y por debajo de 5/3
 
-Informe: `low-ky.md`. Un lazo, sin umbrales.
+Informe: `low-ky.md`. Un lazo, sin umbrales. **Condición (sección 399):** una sola masa para todas las supercompañeras; con gauginos a 3 TeV y cargas independientes, 1,60 a 1,70 (R10602).
 
 | todas las supercompañeras a (GeV) | 3·10³ | 10⁷ | 10¹⁰ | 10¹² |
 |---|---|---|---|---|
@@ -7568,9 +7568,98 @@ Informe: `b-plus-l.md`. p = X(QQQL), h = X(μ), Yukawas neutros, N familias.
 
 **Vacíos buenos: ninguno.**
 
+## 398. R10480 a R10487: el cuarto de vuelta exacto con un desplazamiento más. M45
+
+Informe: `z4r-shift.md`. Continúa la sección de `z4r-build` (R10240 a R10246). Clases: materia 1/4, Higgs 0, W 1/2.
+
+- **Qué sale (R10480).** Cinco cuerdas madre de un giro con las tres familias iguales y ningún Higgs protegido (R10244). Un desplazamiento más de orden 3, con giro derecho (1/3, −1/3, 0) o sin él: **once** cuerdas limpias, nueve de la primera madre y dos de la quinta. 0 violaciones en todos los contactos de tres campos.
+- **Precisión.** M6 y el contenido 10 ya la tenían (R7384, R7440, R8288), sin contacto cúbico para ningún quark up.
+- **Fuerzas (R10481).** Siete con m_S ≥ 10⁹ GeV, un lazo y masas libres. Ningún k_Y < 5/3 en lo leído (R10486).
+- **M45 (R10482).** Fila 159, k_Y = 5/3, oculto SU(4) × SU(2) × SU(2)₄. D = 0 con 39 valores y sin U(1) de más; un solo up cúbico; fuerzas hasta 2,5·10¹¹ GeV con sus parejas cúbicas a la escala de la cuerda.
+- **Dónde cae (R10483; R10484, *heuristic*).** W → −W pide un grupo oculto puro de número de Coxeter impar (R10184). SU(4) → SU(3), y a ese SU(3) le quedan cuatro tripletes de carga ±½ frente a cuatro antitripletes neutros: ninguna masa tiene carga cero, a ningún orden.
+- **F = 0 (R10485).** Dos ecuaciones más que incógnitas, como mínimo. Una paridad más las iguala y quita las masas de una familia down. Es una cuenta, no una prueba.
+- **Límites.** Listas de las madres 2, 3 y 4 cortadas (1350, 736 y 267 hipercargas con 5/3); sin giro, solo la quinta (R10487, 37 casos); 20 casos sin decidir. **No es una exclusión.** Sigue en `z4r-mothers`.
+
+## 399. R10461, R10462 y R10600 a R10607: la relación entre k_Y, las masas y μ
+
+Informes: `colour-24.md` (sección 2) y `mass-relation.md`. Extiende R8240.
+
+**Hipótesis:** los valores tienen cargas independientes. Entonces existe λ lineal con λ(pᵢ) = ln|vᵢ| y todo término mide exp(−λ).
+
+1. Se suma λ sobre los campos con color, y sobre los de carga eléctrica: salen los determinantes de las masas, potencias de μ y las parejas de más.
+2. Las parejas mueven las fuerzas con los mismos pesos. Se sustituyen por lo medido y se cancelan, **salvo sus coeficientes**.
+3. T₃ = −ln(det Y_u det Y_d) − 3 ln(1/μ) + P₃; T_em = −(8/3) ln det Y_u − (2/3) ln det Y_d − 2 ln det Y_e − 6 ln(1/μ) + P_em.
+4. Anomalías iguales por nivel: **1 + k_Y = T_em / T₃** (R10600, *symbolic*). No hace falta D = 0, al contrario de lo que decía `colour-24`.
+
+*Rehecho a mano* con gauginos a 3 TeV, μ = 1 TeV, m_S = 10¹⁰ GeV, x = 20 y tan β = 2, en potencias de diez: color 7,95 + 9,61 − 44,06 + 88,86 = 62,35; eléctrica 21,19 + 6,40 + 18,67 − 88,12 + 208,38 = 166,54; k_Y = 1,671. Con gauginos a 1,6·10⁶ GeV: 170,35 / 68,35, k_Y = 1,492.
+
+- **Control (R10601).** Cuatro cuerdas con masas formales: k_Y recuperado con 5·10⁻⁷.
+- **Lo que pide (R10602, R10603).** Gauginos a 3 TeV: k_Y de 1,60 a 1,70. Al revés, para m_S de 10⁸ a 10¹¹ GeV: 5/3, de 0,3 a 6 TeV; 67/45, de 5·10⁵ a 3·10⁶ GeV; 7/5, de 2·10⁷ a 3·10⁸; 31/15 y 3, ninguna.
+- **Corrige** el consejo «k_Y por debajo de 5/3» de `colour-24` y la lectura de R10500 (1,40 a 1,29): valen con una sola masa para todas las supercompañeras.
+- **α₃ = 0,116 ± 0,003** con 5/3 y gauginos a 3 TeV: no se apunta como predicción.
+- **Todas las relaciones (R10604).** 130 términos, 16 cargas, 114 relaciones, nueve clases. La escala de los neutrinos no sale de ninguna que guarde la paridad de materia.
+- **Protón (R10605; R10606, *heuristic*).** QQQL · uude · μ² = Y_u Y_u Y_d Y_e: los campos de los dos lados son los mismos. Con μ ligera y valores menores que 1, QQQL directo está prohibido.
+- **D = 0 (R10607).** Entonces la parte común de la anomalía es Σ X ln(1/v).
+
+## 400. R10520 a R10526: una lista hecha a medida. M43 y M44
+
+Informe: `guarded-build.md`. Giro (1/6, 1/6, 1/3), cuatro redes menos A₂, top cúbico y una pareja Q de más con u + d o d + d + e.
+
+| prueba | cuerdas |
+|---|---|
+| fuerzas a 10⁹ GeV, masas libres | 400 |
+| paridad con top cúbico | 136 |
+| D = 0 | 116 |
+| sin U(1) de más | 42 |
+| con un X que prohíba QQQL y uude | 7 |
+| y todas las parejas con masa | 0 |
+
+- **Guardas (R10523, R10524).** De las siete, D = 0 rompe X en cinco y en dos quedan ocho parejas sin masa. Simetría de orden 3 (idea de Astra, R2443 a R2445): 18 cuerdas, 5 con top y D = 0, todas con un U(1) de más; diez sin decidir.
+- **M43 (R10521).** V = (18, 0, 52, 34, 51, 2) en N(D₄⁶) − A₂, k_Y = 5/3. 82 valores con D = 0. Con los tamaños buenos (sección 402): fallo 0,00 a 10⁹, 0,51 a 10¹⁰ y 0,82 a 3·10¹⁰ GeV con factor 10; 1,5 a 10⁹ con factor 3. *Segundo motor repetido: 368 campos y los mismos 264 cúbicos.*
+- **M44 (R10522).** V = (17, 0, 43, 23, 72, 3): 0,29 a 10⁹ y 0,59 a 10¹⁰.
+- **Protón (R10525, *heuristic*).** Una pareja d par queda ligera y pide m_S de 3·10¹⁴ a 10¹⁷ GeV con coeficientes 1. Los conjuntos se eligieron solo por las fuerzas. Sigue en `m43-proton`.
+- **k_Y < 5/3 con pareja Q (R10526).** Tres cuerdas, ninguna sirve.
+
+## 401. R10460 y R10463 a R10466: las 24 cuerdas de `forces-filter`
+
+Informe: `colour-24.md`. Búsqueda parcial, cerrada antes de terminar.
+
+- **Ninguna pasa con holgura (R10460).** Con masas por órdenes, solo la hija de M31 con k_Y = 2 entra en 0,5 a 10⁹ GeV, y con un factor 10 por masa.
+- **M36 y M37 (R10463, R10464).** Con los grupos que confinan enteros, D = 0 obliga a valores que la F cúbica prohíbe: 64 de 64 paridades en M37, 74 de 74 en M36 (lista cortada). Rotos, fallan por 0,6 y 1,8.
+- **Un truco (R10465).** En esa hija de M31, un valor se lleva uno de los dos up cúbicos a una pareja pesada con un anti-u impar. Por probar en M42 y M43.
+- **M33 (R10466, *heuristic*).** La cota de R10407 pasa de 2,5·10¹⁶ a 1,1·10¹⁷ GeV.
+
+## 402. R10640 y R10641: escalas libres y el factor 4,4
+
+`first_value.py`, al integrar. Una masa con n valores mide 1,94·10¹⁷ g² √X₁ por el producto, sobre **los otros** valores, de 0,317 g √Xᵢ. En los informes de M33, M39, M41 a M44 el factor 0,317 g iba también en el primero: 1/(0,317 g) = 4,36 con g² = 4π/24.
+
+| | valores | rango de cargas | escalas libres | antes | ahora |
+|---|---|---|---|---|---|
+| M41, 10¹⁰ GeV y gauginos a 3 TeV, factor 3 | 32 | 14 | 18 | 0,44 | 0,04 |
+| M42, lo mismo | 32 | 14 | 18 | 0,77 | 0,00 |
+| M43, todo a 10¹⁰ GeV, factor 10, tamaños elegidos otra vez | 82 | 18 | 64 | 0,14 | 0,51 |
+| M44, todo a 10⁹ GeV, lo mismo | 42 | 16 | 26 | 0,46 | 0,29 |
+
+Neutrinos medianos: M41, 1200 y 67 eV; M42, 29 y 2,7 eV. Con tantas escalas libres, la sección 399 no obliga aún a ninguna.
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M42 | **candidato, el primero** | dos familias iguales, neutrinos, μ a mano |
+| M43 | **candidato** | protón, poco margen en las fuerzas, dos up iguales, neutrinos derechos muy ligeros |
+| M30, M2 | candidatos, sin cambio | |
+| M45 | en reserva | R10483, R10484 |
+| M44, M41, M34, hija de M31 con k_Y = 2 | en reserva | |
+| M36, M37 | en reserva (eran abiertos) | R10463, R10464 |
+| M33, M38 y su gemela, M39, M40 | apartados | R10406; R10460; R10540; R10503 |
+| cuarto de vuelta exacto con un desplazamiento más | abierto, donde se trabaja | faltan tres madres |
+
+**Vacíos buenos: ninguno.**
+
 ## Siguiente paso
 
-**Lo primero (k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en cola).** Sobre las 449 hipercargas guardadas de N(A₄⁶) − A₂ y después las otras colocaciones de color y SU(5): (1) sector de cada copia de Q y u, y fuera las que tengan dos en el mismo con un solo H_u (R10549); (2) contar los términos de menor orden del top con `equal_families` de `low_ky2_masses.py`; (3) solo entonces D = 0, (L H_u)² permitido y fuerzas con gauginos a 3 TeV. **(M42, libre, corta)** ¿Permite D = 0 los valores un poco mayores que bajan sus neutrinos a 1 eV? **(`colour-24`, `z4r-shift` y `guarded-build`, en marcha, sin conclusiones)** **(Simetría residual, de Astra)** El carácter de orden 6 entero en los pesos de una cuerda con dos parejas Q.
+**Lo primero (`m43-proton`, en marcha, sin conclusiones).** En el conjunto de M43 que salga: valores menos rango de cargas (`first_value.py`). Si da 0 o 1, T_em/T₃ con sus masas frente a 8/3; si da más, un subconjunto con D = 0 y 0 o 1 escalas libres antes de resolver nada. **(Z4R; `z4r-mothers`, en marcha, sin conclusiones)** Madres 2, 3 y 4, con un filtro previo: SU(3) o SU(5) oculto con la materia compensada carga a carga. **(k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en marcha, sin conclusiones)**. **(M42, libre, corta)** ¿Hay un anti-u impar que se lleve uno de los dos up iguales con un valor, como el 373 en la hija de M31 (R10465)?
+
+Anteriores (29 de diciembre, novena entrada): **Lo primero (k_Y bajo con una sola familia pesada; `one-heavy-lowky`, en cola).** Sobre las 449 hipercargas guardadas de N(A₄⁶) − A₂ y después las otras colocaciones de color y SU(5): (1) sector de cada copia de Q y u, y fuera las que tengan dos en el mismo con un solo H_u (R10549); (2) contar los términos de menor orden del top con `equal_families` de `low_ky2_masses.py`; (3) solo entonces D = 0, (L H_u)² permitido y fuerzas con gauginos a 3 TeV. **(M42, libre, corta)** ¿Permite D = 0 los valores un poco mayores que bajan sus neutrinos a 1 eV? **(`colour-24`, `z4r-shift` y `guarded-build`, en marcha, sin conclusiones)** **(Simetría residual, de Astra)** El carácter de orden 6 entero en los pesos de una cuerda con dos parejas Q.
 
 Anteriores (29 de diciembre, octava entrada): **Lo primero (M33; `m33-base`, en marcha, sin conclusiones).** La prueba de R10426 (`m34_colour.py`) en M33: ¿obligan D = 0 y F cúbica a que pese una pareja con color (las tres d o las dos de Y = 1/6)? Si sí, repetir sus fuerzas con esa pareja pesada. **(Las 24; `colour-24`, en marcha, sin conclusiones)** La misma cuenta en M36, M37 y las demás. **(B + L; `b-plus-l`, en marcha, sin conclusiones)** Qué cargas dan la relación de la sección 391, con el límite de R10430, y en qué cuerdas la anomalía la compensa materia con color. **(Las cinco de R10244; `z4r-shift`, en cola)** Un desplazamiento más de orden 3 y el mismo examen, pidiendo un par de dobletes de clase 0. **(M37, libre, minutos)** Órdenes y masas con una misma paridad. **(M36, libre)** Orden de la mezcla de Q 253/254 con 87. **(M32, libre, solo si alguien vuelve a ella)** Puntos con ΣX p = −A/12.
 

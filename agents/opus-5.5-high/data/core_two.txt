@@ -1,0 +1,57 @@
+== turns
+steps of 1/6: {'classes': 130, 'both kinds of charge': 7, 'one kind only': 46, 'one kind only, no still direction': 46} | triality classes by still directions {8: 1, 2: 3, 4: 3}
+steps of 1/8: {'classes': 295, 'both kinds of charge': 10, 'one kind only': 90, 'one kind only, no still direction': 90} | triality classes by still directions {8: 1, 2: 5, 4: 4}
+steps of 1/12: {'classes': 1036, 'both kinds of charge': 19, 'one kind only': 242, 'one kind only, no still direction': 242} | triality classes by still directions {8: 1, 2: 12, 4: 6}
+steps of 1/24: {'classes': 11011, 'both kinds of charge': 61, 'one kind only': 1516, 'one kind only, no still direction': 1516} | triality classes by still directions {8: 1, 2: 48, 4: 12}
+
+triality turns (0, a, b, a + b) with steps of 1/6, up to signs:
+   (0, 0, 0, 0) / 6   still directions 8   vacuum -1/2   first fermion mode 1/2   first boson mode 1
+   (0, 0, 1, 1) / 6   still directions 4   vacuum -1/3   first fermion mode 1/3   first boson mode 1/6
+   (0, 0, 2, 2) / 6   still directions 4   vacuum -1/6   first fermion mode 1/6   first boson mode 1/3
+   (0, 0, 3, 3) / 6   still directions 4   vacuum 0   first fermion mode 0   first boson mode 1/2
+   (0, 1, 1, 2) / 6   still directions 2   vacuum -1/6   first fermion mode 1/6   first boson mode 1/6
+   (0, 1, 2, 3) / 6   still directions 2   vacuum 0   first fermion mode 0   first boson mode 1/6
+   (0, 2, 2, 2) / 6   still directions 2   vacuum 0   first fermion mode 1/6   first boson mode 1/3
+
+controls: first fermion mode = -vacuum and no cheaper boson, no half turn, any number of still planes
+   (0, 1, 1, 2) / 6  still directions 2  triality True
+   (0, 0, 3, 3) / 8  still directions 4  triality True
+   (0, 1, 2, 3) / 8  still directions 2  triality True
+   (1, 1, 1, 3) / 8  still directions 0  triality False
+   (0, 0, 5, 5) / 12  still directions 4  triality True
+   (0, 1, 4, 5) / 12  still directions 2  triality True
+   (0, 2, 3, 5) / 12  still directions 2  triality True
+   (1, 1, 3, 5) / 12  still directions 0  triality False
+   (1, 2, 2, 5) / 12  still directions 0  triality False
+== sectors
+k  still left / right / both  | 6A on both sides: 24 + 24    ;   6A left, turn right
+0  E_left -1  E_right -1/2  still: left 24, right 8  |  permutation on both sides: 24 both  |  lightest right state with a spacetime index: 0
+1  E_left -1/6  E_right -1/6  still: left 8, right 2  |  permutation on both sides: 8 both  |  lightest right state with a spacetime index: 1/3
+2  E_left -1/3  E_right 0  still: left 12, right 2  |  permutation on both sides: 12 both  |  lightest right state with a spacetime index: 1/2
+3  E_left -1/2  E_right 0  still: left 16, right 4  |  permutation on both sides: 16 both  |  lightest right state with a spacetime index: 1/2
+4  E_left -1/3  E_right 0  still: left 12, right 2  |  permutation on both sides: 12 both  |  lightest right state with a spacetime index: 1/2
+5  E_left -1/6  E_right -1/6  still: left 8, right 2  |  permutation on both sides: 8 both  |  lightest right state with a spacetime index: 1/3
+inner directions, angle: (left, right): {'0': (6, 0), '1/6': (2, 2), '1/3': (4, 1), '1/2': (4, 0), '2/3': (4, 1), '5/6': (2, 2)}
+neutral flat directions of the untwisted sector (real): 16
+== lattice
+
+right turn Z6I-swap: Gamma even = True, det 1
+   part of order 1: left 6, right 0
+   part of order 2: left 4, right 0
+   part of order 3: left 8, right 2; hermitian rank 5, determinant -7/6
+   part of order 6: left 4, right 4; hermitian rank 4, determinant 8/3, split (two null complex directions): False
+
+right turn Z3: Gamma even = True, det 1
+   part of order 1: left 6, right 0
+   part of order 2: left 4, right 0
+   part of order 3: left 8, right 6; hermitian rank 7, determinant -64/28227
+   part of order 6: left 4, right 0
+== labs
+right plane 1/3, Gram [[4, -2], [-2, 4]]
+M30: roots 228, unbroken 96; plane 1/6 (two planes): 26 fields per plane, flat no; plane 1/3: 28 fields per plane, flat [1, 1, 1], orthogonal triples 3
+M31: roots 228, unbroken 96; plane 1/6 (two planes): 26 fields per plane, flat no; plane 1/3: 28 fields per plane, flat [1, 1, 1], orthogonal triples 3
+M36: roots 120, unbroken 44; plane 1/6 (two planes): 18 fields per plane, flat no; plane 1/3: 12 fields per plane, flat no
+M43: roots 120, unbroken 44; plane 1/6 (two planes): 16 fields per plane, flat no; plane 1/3: 14 fields per plane, flat [1, 1, 1], orthogonal triples 1
+M44: roots 120, unbroken 46; plane 1/6 (two planes): 14 fields per plane, flat no; plane 1/3: 19 fields per plane, flat [1, 1, 1], orthogonal triples 2
+M41: roots 102, unbroken 42; plane 1/6 (two planes): 11 fields per plane, flat no; plane 1/3: 13 fields per plane, flat no
+M42: roots 102, unbroken 42; plane 1/6 (two planes): 8 fields per plane, flat no; plane 1/3: 16 fields per plane, flat [1, 1, 1], orthogonal triples 2

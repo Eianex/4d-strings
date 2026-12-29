@@ -29,7 +29,7 @@ Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11680 a R11686, s
 
 En los quarks, B′ es el número bariónico. El protón y el neutrón tienen B′ = 1. El electrón, 0.
 
-**Paso 4. Por qué no se puede apagar.** Haría falta un escalar sin color, sin carga eléctrica y con B′ distinto de cero. La cuerda tiene 106 estados escalares sin color y sin carga, Higgs incluidos. **Los 106 tienen B′ = 0.** Los únicos escalares sin masa que notan B′ llevan color.
+**Paso 4. Por qué no se puede apagar.** Haría falta un escalar sin color, sin carga eléctrica y con B′ distinto de cero. La cuerda tiene 282 estados escalares sin color y sin carga, antipartículas y Higgs incluidos. **Los 282 tienen B′ = 0.** Los únicos escalares sin masa que notan B′ llevan color.
 
 **Paso 5. Qué se vería.** Un fotón de B′ sin masa haría que dos trozos de materia neutra se repelieran por sus protones y neutrones. La fuerza sería unas 10³⁶ veces su gravedad. *Estimación a mano.* Eso no ocurre.
 
@@ -112,7 +112,7 @@ En las 16 coordenadas de E₈ × E₈:
 |---|---|---|
 | R11680 | M55 (daughter 171 of M50) with both pairs of copies joined: when every massless neutral scalar is on, exactly one charge beyond colour, weak force and Y survives, in its four (2, 2) readings | numerical, complete list |
 | R11681 | That charge plus a multiple of Y is B' = (0^8; -1,-1,-1,-1,1,1,3,3)/3: 1/3 on Q, -1/3 on u and d, 0 on the net L and e and on all Higgs doublets; free of anomalies | numerical, whole numbers |
-| R11682 | All 106 colourless and electrically neutral massless scalar states of M55 have B' = 0; every massless scalar with B' is coloured | numerical, complete list |
+| R11682 | All 282 colourless and electrically neutral massless scalar states of M55 have B' = 0; every massless scalar with B' is coloured | numerical, complete list |
 | R11683 | With B' the net leptons of M55 are 6 copies with B' = 0 and 3 mirrors with B' = -1 (L) and +1 (e); at least 3 L and 3 e pairs get no mass from neutral fields at any order while B' is unbroken | numerical count, symbolic consequence |
 | R11684 | The massless photon of B' would repel nucleons about 2e36 times more than gravity attracts them, at string-scale coupling | estimate by hand |
 | R11685 | M55 is set aside: first failure is B', not the scalar that joins the weak copies | verdict |

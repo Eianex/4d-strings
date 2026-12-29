@@ -143,7 +143,7 @@ def baryon():
             print("  scalars that feel B', (colour, weak, 6Y), B', copies:", sorted((a[:3], a[3], str(a[4]), n) for a, n in out.items() if a[4] > 0))
     P = twelve([p for _, _, p, _ in sca])
     on = P[(np.abs(P @ c1) + np.abs(P @ c2) + np.abs(P @ (y + 3 * t2))) == 0]
-    print("  colourless, chargeless scalar states:", len(on), "; with B' not 0:", int((on @ b != 0).sum()), "; charges left when all of them, Higgs doublets included, are on (electric charge is one):", 16 - np.linalg.matrix_rank(np.r_[on, 12 * col.reshape(-1, 16)]))
+    print("  colourless, chargeless scalar states, copies at equal fixed points once:", len(on), "; with B' not 0:", int((on @ b != 0).sum()), "; charges left when all of them, Higgs doublets included, are on (electric charge is one):", 16 - np.linalg.matrix_rank(np.r_[on, 12 * col.reshape(-1, 16)]))
 
 
 def control():

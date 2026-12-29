@@ -1,6 +1,31 @@
 # Divulgación: todas las ramas
 
-## Lo último (29 de diciembre, segunda sesión): una misma escala para el neutrino y la materia extra
+## Lo último (29 de diciembre, tercera sesión): la protección del protón tiene un precio
+
+Hemos encontrado en una cuerda de cuatro dimensiones una carga que
+protege al protón frente a su desintegración en materia ordinaria.
+De las 58 entradas estudiadas, una permite la parte de la simetría
+que buscábamos para ese fin. La simetría completa no pasa las
+condiciones de equilibrio en la búsqueda realizada.
+
+En esa cuerda, quince campos pueden adquirir valor sin perder la
+protección. La conservación de las cargas mantiene el equilibrio a
+cualquier orden de las interacciones estudiadas. La cuenta se ha
+comprobado con enteros. Quedan fuera las correcciones a la energía
+que no se describen con esas interacciones.
+
+Las tres familias conocidas dejan una contribución cuántica que
+debe cancelarse. Precisamente los tres dobletes adicionales que
+complicaban el encuentro de las fuerzas aportan la cantidad opuesta.
+La misma carga impide que se emparejen para adquirir masa.
+
+También se bloquea una vía directa para la masa de los neutrinos.
+Las 2916 variantes estudiadas conservan el bloqueo de los dobletes.
+Falta estudiar el intercambio de partículas pesadas. Siguen ligeras partículas extra,
+así que el resultado aún no describe nuestro universo.
+[Nota y controles](notes/astra-discrete.md).
+
+## 29 de diciembre (segunda sesión): una misma escala para el neutrino y la materia extra
 
 Una partícula pesada puede mediar la desintegración del protón incluso si
 la interacción directa falta. Por eso hemos buscado una carga que se

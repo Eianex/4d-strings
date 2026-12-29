@@ -6,8 +6,9 @@
   sectors  NS vacuum and first modes of every power of the turns of M27 and of model 610
   s610     stored massless states of model 610: helicity against q, scalars, three families by half, tree Yukawas by q of the Higgs
   m27      the same for M27 (spectrum rebuilt from the stored shifts)
+  astra    check of Astra's input of 29 Dec (vacuum -1/6 assumed; order of the spinor lift; units of step 3 for every D >= 4)
   cache    helicity against q in the pickled spectra of orbit 5 (argument: path of full.pkl, not in the repository)
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | cache FILE
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | astra | cache FILE
 q = r1 + r2 + r3 (inner H-momentum); a state of common charge q spends q^2/(2m) of its weight there, m inner planes.
 """
 import json
@@ -195,6 +196,28 @@ def m27():
                 if (s[0] + f[0] + g[0]) % 6 == 0:
                     k[f[1], g[1], abs(s[4])] += 1
         print("  tree Yukawas allowed", A, B, "(half, half, |q| of the Higgs):", dict(k))
+
+
+def astra():
+    sums = {}
+    for t in combinations_with_replacement(range(4), 4):                  # four planes, sixths, orders dividing 6, half turns allowed
+        v = sum(ns(F(k, 6)) for k in t)
+        assert v == -H + F(sum(t), 12)
+        still = t.count(0)
+        n = int(np.lcm.reduce([F(k, 6).denominator for k in t]))
+        whole = any(sum(s * k for s, k in zip(e, t, strict=True)) % 6 == 0 for e in product((1, -1), repeat=4))
+        sums[t] = (v, still, n, sum(t) % 2 == 0, whole)                   # sixth power on every spinor weight: (-1)^(sum of sixths), for either sign of the lift
+    six = {t: z for t, z in sums.items() if z[0] == F(-1, 6)}
+    print("vacuum -1/6, order dividing 6:", {t: f"{z[1]} still, order {z[2]}" for t, z in six.items()})
+    assert max(z[1] for z in six.values()) == 2 and [t for t, z in six.items() if z[1] == 1] == [(0, 1, 1, 2)]
+    lift = {t: z for t, z in sums.items() if z[2] == 6 and z[3]}
+    print("vector order 6 and spinor order 6, by still planes:", {k: [t for t, z in lift.items() if z[1] == k] for k in range(4)})
+    assert not [t for t, z in lift.items() if z[1] == 3]
+    print("  with one still plane and no whole sum:", [t for t, z in lift.items() if z[1] == 1 and not z[4]])
+    for d in (4, 6, 8, 10):
+        c = F(3 * (10 - d), 2)
+        print(f"D = {d}: inner units on a side with partners {c}, needed 10")
+        assert c <= 9
 
 
 def cache():

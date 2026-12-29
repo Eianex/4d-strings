@@ -54,3 +54,11 @@ net 3 number (even half, odd half): {'Q': (3, 0), 'uc': (3, 0), 'dc': (3, 0), 'L
   tree Yukawas allowed L ec (half, half, |q| of the Higgs): {(0, 0, 1.0): 4}
 == cache /tmp/o5/full.pkl
 43 spectra of orbit 5; (half, kind, q at positive helicity or |q|): {(0, 'fermion', '-1/2'): 10114, (0, 'fermion', '3/2'): 684, (0, 'scalar', '1'): 14099, (0, 'vector', '0'): 3008, (1, 'fermion', '-3/2'): 1104, (1, 'fermion', '1/2'): 11914, (1, 'scalar', '0'): 19263}
+== astra
+vacuum -1/6, order dividing 6: {(0, 0, 1, 3): '2 still, order 6', (0, 0, 2, 2): '2 still, order 3', (0, 1, 1, 2): '1 still, order 6', (1, 1, 1, 1): '0 still, order 6'}
+vector order 6 and spinor order 6, by still planes: {0: [(1, 1, 1, 1), (1, 1, 1, 3), (1, 1, 2, 2), (1, 1, 3, 3), (1, 2, 2, 3), (1, 3, 3, 3), (2, 2, 3, 3)], 1: [(0, 1, 1, 2), (0, 1, 2, 3), (0, 2, 3, 3)], 2: [(0, 0, 1, 1), (0, 0, 1, 3)], 3: []}
+  with one still plane and no whole sum: [(0, 2, 3, 3)]
+D = 4: inner units on a side with partners 9, needed 10
+D = 6: inner units on a side with partners 6, needed 10
+D = 8: inner units on a side with partners 3, needed 10
+D = 10: inner units on a side with partners 0, needed 10

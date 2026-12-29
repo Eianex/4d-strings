@@ -2,7 +2,7 @@
 
 # core-nosusy: qué queda de la ley 26 → 10 → 4 sin supersimetría en el espacio
 
-Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10909, solo propuestas. Rama `opus-5.5-high/core-nosusy`. Un autor, sin revisar. Programa: [core_nosusy.py](../scripts/core_nosusy.py), menos de un minuto; salida en [core_nosusy.txt](../data/core_nosusy.txt).
+Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10910, solo propuestas. Rama `opus-5.5-high/core-nosusy`. Un autor, sin revisar. Programa: [core_nosusy.py](../scripts/core_nosusy.py), menos de un minuto; salida en [core_nosusy.txt](../data/core_nosusy.txt).
 
 ## 1. En una página
 
@@ -44,7 +44,7 @@ Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10909, s
 | Parte | ¿La usa? | Por qué |
 |---|---|---|
 | 26, y 10 al pedir electrones | no | el vector sin masa fija la cuenta; los fermiones vienen de los compañeros en la superficie |
-| El lado izquierdo se queda con 24 | no | es una cuenta de unidades de cada fuerza en la superficie: 10 no caben en 9 (R10844) |
+| El lado izquierdo se queda con 24 | no | es una cuenta de unidades de cada fuerza en la superficie: 10 no caben en 9 (R10844). Vale para todo D ≥ 4, donde hay 9 unidades o menos, así que no usa D = 4 (Astra) |
 | D = 4 por los quarks (R8220) | no | usa CPT y la anomalía del color |
 | D = 4 por un solo giro (R10729) | la pide al **giro**, no al espacio | su hipótesis 2 ya admite el signo que rompe la supersimetría |
 | Interior de 9 unidades, tres planos | no | 15 − 6 = 9; que sean planos supone vibraciones libres |
@@ -140,6 +140,28 @@ Con una condición más, vuelve. Si **gira solo el lado derecho**, los dos lados
 
 **Lo nuevo.** El giro ganador suma una vuelta entera. Así que la carga común semientera, el 1/24 y el 1/6 **salen**, sin poner la supersimetría. *Simbólico, con lista completa por código.* El precio son dos condiciones impuestas: que la izquierda no gire, que M1 no cumple, y el vacío más bajo, que no tiene todavía una razón física.
 
+### Otras dos entradas al mismo giro, de Astra
+
+Son de Astra (#130, 29 de diciembre; la segunda es su R2454, [nota](https://github.com/Eianex/4d-strings/blob/model/astra/notes/astra-positive-level.md)). Las he comprobado a mano y con `core_nosusy.py astra`. No piden que la izquierda esté quieta, así que M1 no las contradice por ese lado. Sí piden un giro único, y M1 usa dos.
+
+1. **Se supone el vacío −1/6 en un sector.** Los cuatro giros suman 2/3 y ninguno pasa de 1/2. Giran al menos dos planos: D ≤ 6. Si a igual mano partícula y antipartícula se distinguen (R8380), queda D = 4. R2451 excluye dos planos quietos si solo actúa ese giro. Con orden divisor de 6 y un plano quieto solo cabe (1, 1, 2)/6.
+2. **Se supone un estado sin masa con excitación positiva** en el sector del propio generador, de orden 6 y sin momento interno (R2454). El presupuesto y todos los modos son doceavos pares, y solo cabe la suma 4/6. Aquí el vacío −1/6 **sale**. M27 tiene ese estado: 54 escalares en la potencia 1. En 610 ese presupuesto es 0.
+
+En los dos casos la suma entera de los giros sale también, porque 1 + 1 − 2 = 0.
+
+**El orden del giro sobre los espinores.** Un solo plano girado 1/6 da −1 a la sexta potencia. Si el giro es de orden 6 en vectores **y** en espinores, un solo plano no vale, y cae D = 8 (Astra). Con orden 12 en espinores, u orden 3 en vectores, la pregunta se reabre. Añado un límite: ese doble orden 6 no obliga a la suma entera. El giro (0, 2, 3, 3)/6 lo cumple y no la tiene.
+
+**Qué es independiente y qué no.**
+
+| Punto de partida | ¿El vacío −1/6 es un resultado? | ¿Y el coste 1/6? |
+|---|---|---|
+| Solo gira la derecha y vacío más bajo (sección 5) | sí | sí, el del oscilador |
+| Vacío −1/6 en un sector (Astra) | **no, es la hipótesis** | **no es una deducción independiente**: es la misma cifra con otro signo |
+| Nivel positivo en el generador (Astra, R2454) | sí | sí, pero se ha pedido que haya un coste positivo |
+| Higgs de la misma mitad (sección 1) | no usa el vacío de un sector | sí: q² ÷ 6 con q = 1 y tres planos |
+
+La última fila es otra cosa. Allí −1/6 es la suma de dos direcciones, sus compañeros y la carga común, y vale porque **ya** hay dos direcciones y tres planos. Con D = 4 puesto, «(1/6) ÷ (1/12) = 2» comprueba que todo encaja. No deduce D.
+
 ## 6. Los escalares: qué se pierde
 
 - **Total.** Un escalar sin masa a nivel árbol tiene peso derecho 1/2. Eso se supone al decir «sin masa»; no se deduce.
@@ -156,9 +178,9 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 
 1. **Cuerda cerrada.** 24 vibraciones a cada lado, D = 26. *Impuesto.*
 2. **Hay electrones.** Un lado recibe compañeros en la superficie y baja a 8 direcciones, D = 10. *Deducido, si el espín 1/2 viene de ahí.*
-3. **Hay quarks.** No caben en un lado así: el otro sigue con 24. A igual mano, quark y antiquark se distinguen: quedan 2 direcciones y 9 unidades internas, D = 4. *Deducido con las hipótesis de R10844 y R8220.* Contraejemplo si solo se pide que las dos manos sean distintas: D = 6 y D = 10 (R8382, R8383).
+3. **Hay quarks.** No caben en un lado así, en ningún D ≥ 4: el otro sigue con 24. A igual mano, quark y antiquark se distinguen: quedan 2 direcciones y 9 unidades internas, D = 4. *Deducido con las hipótesis de R10844 y R8220.* Contraejemplo si solo se pide que las dos manos sean distintas: D = 6 y D = 10 (R8382, R8383).
 4. **Los tres planos giran y sus giros suman una vuelta.** La materia gasta 1/24 en la carga común. Un Higgs que une dos fermiones de la misma mitad gasta 1/6, y (1/6) ÷ (1/24 + 1/48 + 1/48) = 2. *Deducido de la suma entera y de ese acoplo.* Contraejemplos: R9591 para la suma, 610 para el Higgs.
-5. **Gira solo la derecha, con el vacío más bajo posible.** El giro es (0, 1/6, 1/6, 1/3), y el último 1/48 se ve como 1/72 + 1/144. *Las dos condiciones se imponen; el giro y la suma entera del paso 4 se deducen.* Contraejemplo a la primera: M1.
+5. **Gira solo la derecha, con el vacío más bajo posible.** El giro es (0, 1/6, 1/6, 1/3), y el último 1/48 se ve como 1/72 + 1/144. *Las dos condiciones se imponen; el giro y la suma entera del paso 4 se deducen.* Contraejemplo a la primera: M1. En su lugar se puede pedir un nivel positivo en el generador de orden 6 (Astra, R2454). Pedir directamente el vacío −1/6 también da el giro, pero entonces el 1/6 no es un resultado.
 
 **Qué añade.** El paso 4 se apoya en algo observado, que un Higgs da masa a los quarks, y ya no en supercompañeros.
 
@@ -167,11 +189,12 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 - **Corrige a core-left, R10848:** «supersimetría a la derecha» se cambia por «los giros suman un entero y el Higgs une fermiones de la misma mitad». Para *toda* la materia sigue haciendo falta la supersimetría.
 - **Corrige a core-left, R10847:** la lista de nueve giros suponía supersimetría. Sin ella, el de vacío más bajo es otro si no se exige que gire solo la derecha.
 - **Matiza a core-complete, sección 7:** decía que al romper la supersimetría el giro deja de sumar cero y las clases se mezclan. En nuestras cuerdas no pasa: la suma sigue, y lo que se invierte es la mano en la mitad 1.
+- **Amplía core-left, sección 3.** Tampoco sirve pasar solo la hipercarga al lado con compañeros: una carga abeliana de fuerza no nula sube el peso por encima del mínimo de Ramond, y el fermión deja de tener masa cero (Astra, comprobado). La carga común no hace eso, porque no es la carga de una fuerza: su corriente está hecha de los propios compañeros.
 - El paso 4 sigue sin decir por qué D = 4. La cuenta con el Higgs usa que quedan tres planos; es una comprobación coherente, no una segunda deducción independiente de D.
 - M27 está apartada como universo (R10005, R10008), y 610 es una silla en ese punto (R6061). Aquí sirven solo como laboratorio.
 - Todo supone vibraciones internas libres. En un interior general puede no haber carga común; queda solo el 3/8.
 - De R9591 leí el informe y calculé q a mano; no rehíce su espectro. Los 43 espectros de la órbita 5 están en una memoria local, no en el repositorio.
-- Ejecutado: `core_nosusy.py` (fermion, turns, sectors, s610, m27, cache) y `ruff` sobre ese archivo. Ni pytest ni Lean.
+- Ejecutado: `core_nosusy.py` (fermion, turns, sectors, s610, m27, astra, cache) y `ruff` sobre ese archivo. Ni pytest ni Lean.
 
 ## 10. Registro propuesto
 
@@ -188,6 +211,8 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 | R10908 | With the turn (0,1,1,2)/6 and the extra sign the four energies stay; the 1/6 is paid by the two bosons of the 1/6 planes, forbidden with supersymmetry, and the vacuum -1/6 is allowed on the right | symbolic |
 | R10909 | Steps 26, 10, D = 4 and the still left side use no spacetime supersymmetry; only "all matter costs 1/6" does | symbolic, uses R8220, R10844 |
 
-R10910 a R10919 quedan libres.
+| R10910 | Vector order 6 and spinor order 6 exclude a single turned plane (Astra) but do not force the turns to add to a whole number: (0,2,3,3)/6 | symbolic, complete list by code |
+
+R10911 a R10919 quedan libres. Las dos entradas de Astra de la sección 5 son suyas (R2454 y #130) y no llevan ID mío.
 
 **Siguiente paso.** Ver si el quark top real puede ser de la clase del 1/6. Pregunta concreta: ¿existe una condición de consistencia que ponga las tres familias en la misma mitad, como en M27 y 610, o basta con pedir que ningún escalar sin masa tenga q = 0? En M27 lo segundo ya obliga a que todas las masas directas usen un Higgs de 1/6.

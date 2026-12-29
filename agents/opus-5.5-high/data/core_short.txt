@@ -1,0 +1,104 @@
+== copies
+net copies = states of helicity -1/2 minus states of helicity +1/2, for each sector, class of the right lattice and phase
+  E6 (1,1,1)/3           largest common divisor 3; values by sector 0: [0, 3]; 1: [3]; 2: [3]
+  A2+A2+A2 (1,1,1)/3     largest common divisor 1; values by sector 0: [0, 3]; 1: [1]; 2: [1]
+  D6 (1,1,2)/4           largest common divisor 2; values by sector 0: [0, 2]; 1: [2]; 2: [0, 2]; 3: [2]
+  A3+A3 (1,1,2)/4        largest common divisor 1; values by sector 0: [0, 2]; 1: [1]; 2: [1]; 3: [1]
+  D4+A1+A1 (1,1,2)/4     largest common divisor 1; values by sector 0: [0, 2]; 1: [1]; 2: [0, 2]; 3: [1]
+  E6 (1,1,2)/6           largest common divisor 1; values by sector 0: [0, 1, 2]; 1: [1]; 2: [1, 2]; 3: [0, 1]; 4: [1, 2]; 5: [1]
+  A2+D4 (1,2,3)/6        largest common divisor 1; values by sector 0: [0, 1]; 1: [1]; 2: [1]; 3: [0, 1]; 4: [1]; 5: [1]
+  A6 (1,2,4)/7           largest common divisor 1; values by sector 0: [0, 1]; 1: [1]; 2: [1]; 3: [1]; 4: [1]; 5: [1]; 6: [1]
+== pair
+D6: 128 symmetries (Weyl group only), commutators 8, orders {1: 1, 2: 3, 4: 4}; on the pair of planes: dimension of p.pbar 2, of p.p 2, single p 0; determinant [1.0]; on the half-turn plane: untouched False
+A3+A3: 16 symmetries (Weyl group only), commutators 1, orders {1: 1}; on the pair of planes: dimension of p.pbar 4, of p.p 4, single p 2; determinant [1.0]; on the half-turn plane: untouched True
+D4+A1+A1: 64 symmetries (Weyl group only), commutators 2, orders {1: 1, 2: 1}; on the pair of planes: dimension of p.pbar 4, of p.p 4, single p 0; determinant [1.0]; on the half-turn plane: untouched True
+== prime
+p = 2: turns without a still plane [(1, 1, 1)]; with one supersymmetry []; matter different from antimatter possible: False
+p = 3: turns without a still plane [(1, 1, 1), (1, 1, 2), (1, 2, 2), (2, 2, 2)]; with one supersymmetry [(1, 1, 1), (2, 2, 2)]; matter different from antimatter possible: True
+p = 5: a turn of a six-dimensional lattice leaves something still (4 does not divide 6)
+p = 7: turns without a still plane [(1, 2, 3), (1, 2, 4), (1, 3, 5), (1, 4, 5), (2, 3, 6), (2, 4, 6), (3, 5, 6), (4, 5, 6)]; with one supersymmetry [(1, 2, 4), (3, 5, 6)]; matter different from antimatter possible: True
+p = 11: a turn of a six-dimensional lattice leaves something still (10 does not divide 6)
+p = 13: a turn of a six-dimensional lattice leaves something still (12 does not divide 6)
+== kac
+smallest order with SU(3) and SU(2) as separate forces of one E8
+  order 1: 0
+  order 2: 0
+  order 3: 0
+  order 4: 0
+  order 5: 0
+  order 6: 1 ((0, 0, 0, 0, 1, 0, 0, 0, 0), ['SU(2)', 'SU(3)', 'SU(6)'], 0)
+  order 7: 3 ((0, 0, 0, 0, 0, 1, 0, 0, 1), ['SU(2)', 'SU(3)', 'SU(5)'], 1) ((0, 0, 0, 1, 0, 0, 0, 1, 0), ['SU(2)', 'SU(3)', 'SU(5)'], 1) ((1, 0, 0, 0, 1, 0, 0, 0, 0), ['SU(2)', 'SU(3)', 'SU(5)'], 1)
+elements of order 6 = one of order 3 times one of order 2 of its forces; first the order-3 part, then the order-2 part, then what is left
+  1  E6 x SU(3)     E7 x SU(2)   -> E6 x SU(2)  U(1)^1
+  1  E6 x SU(3)     E7 x SU(2)   -> SO(10) x SU(2)  U(1)^2
+  1  E6 x SU(3)     E7 x SU(2)   -> SU(2) x SU(3) x SU(6)  U(1)^0
+  1  E6 x SU(3)     SO(16)       -> SO(10) x SU(3)  U(1)^1
+  1  E6 x SU(3)     SO(16)       -> SU(2) x SU(2) x SU(6)  U(1)^1
+  1  E7             E7 x SU(2)   -> E6  U(1)^2
+  1  E7             E7 x SU(2)   -> E7  U(1)^1
+  1  E7             E7 x SU(2)   -> SO(12) x SU(2)  U(1)^1
+  1  E7             SO(16)       -> SO(12) x SU(2)  U(1)^1
+  1  E7             SO(16)       -> SU(8)  U(1)^1
+  1  SO(14)         E7 x SU(2)   -> SO(10) x SU(2) x SU(2)  U(1)^1
+  1  SO(14)         E7 x SU(2)   -> SO(12)  U(1)^2
+  1  SO(14)         E7 x SU(2)   -> SU(7)  U(1)^2
+  1  SO(14)         SO(16)       -> SO(14)  U(1)^1
+  1  SO(14)         SO(16)       -> SO(8) x SU(4)  U(1)^1
+  1  SO(14)         SO(16)       -> SU(7)  U(1)^2
+  1  SU(9)          E7 x SU(2)   -> SU(2) x SU(7)  U(1)^1
+  1  SU(9)          E7 x SU(2)   -> SU(3) x SU(6)  U(1)^1
+  1  SU(9)          SO(16)       -> SU(4) x SU(5)  U(1)^1
+  1  SU(9)          SO(16)       -> SU(8)  U(1)^1
+== second
+order-2 operation h times (1,1,1)/3, planes commuting: angles of h, spinor phases of h, result, is one supersymmetry left
+  h = (0, 0, 0): order 2; result (1/3, 1/3, 1/3); supersymmetry True
+  h = (0, 0, 0) with (-1)^F: order 2; result (1/3, 1/3, 1/3); supersymmetry False
+  h = (0, 0, 1/2): order 4 on spinors; result (1/6, 1/3, 1/3); supersymmetry False
+  h = (0, 0, 1/2) with (-1)^F: order 4 on spinors; result (1/6, 1/3, 1/3); supersymmetry False
+  h = (0, 1/2, 1/2): order 2; result (1/6, 1/6, 1/3); supersymmetry False
+  h = (0, 1/2, 1/2) with (-1)^F: order 2; result (1/6, 1/6, 1/3); supersymmetry True
+  h = (1/2, 1/2, 1/2): order 4 on spinors; result (1/6, 1/6, 1/6); supersymmetry False
+  h = (1/2, 1/2, 1/2) with (-1)^F: order 4 on spinors; result (1/6, 1/6, 1/6); supersymmetry False
+== ladder
+order 3: E6 x SU(3) in both E8, turn (1,1,1)/3 | forces E6 x E6 x E6 x SU(3) x SU(3) | net fields of one hand 972 | values of net copies [3] | anomaly 8.7e-10
+     rank 6 {}
+     rank 6 {(1, 0, 0, 0, 0, 0): 18, (0, 0, 0, 0, 1, 0): -18}
+     rank 6 {(1, 0, 0, 0, 0, 0): 18, (0, 0, 0, 0, 1, 0): -18}
+     rank 2 {}
+     rank 2 {}
+order 2 x 3: exp(2 pi i Y) in both E8, turn (1,1,2)/6 | forces E6 x SU(2) x SU(2) x SU(3) x SU(3) x SU(6) x SU(6) | net fields of one hand 612 | values of net copies [1, 2] | anomaly 3.0e-10
+     rank 6 {}
+     rank 2 {}
+     rank 2 {}
+     rank 5 {(1, 0, 0, 0, 0): 12, (0, 0, 0, 0, 1): -12, (0, 0, 0, 1, 0): 6, (0, 1, 0, 0, 0): -6}
+     SU(2) {}
+     rank 5 {(1, 0, 0, 0, 0): 12, (0, 0, 0, 0, 1): -12, (0, 0, 0, 1, 0): 6, (0, 1, 0, 0, 0): -6}
+     SU(2) {}
+powers of exp(2 pi i Y): g SU(2) x SU(3) x SU(6) | g^2 E6 x SU(3) | g^3 E7 x SU(2)
+order-6 pairs over E6 x SU(3) in both E8 that fit the turn (1,1,2)/6 on the E6 lattice (level matching, no further shift)
+    fits  E6 x SU(2) | E6 x SU(2)  left vacuum -0.8333
+    fails E6 x SU(2) | SO(10) x SU(3)  left vacuum -0.7500
+    fits  E6 x SU(2) | SO(10) x SU(2)  left vacuum -0.6667
+    fails E6 x SU(2) | SU(2) x SU(2) x SU(6)  left vacuum -0.5833
+    fits  E6 x SU(2) | SU(2) x SU(3) x SU(6)  left vacuum -0.5000
+    fits  SO(10) x SU(3) | SO(10) x SU(3)  left vacuum -0.6667
+    fails SO(10) x SU(3) | SO(10) x SU(2)  left vacuum -0.5833
+    fits  SO(10) x SU(3) | SU(2) x SU(2) x SU(6)  left vacuum -0.5000
+    fails SO(10) x SU(3) | SU(2) x SU(3) x SU(6)  left vacuum -0.4167
+    fits  SO(10) x SU(2) | SO(10) x SU(2)  left vacuum -0.5000
+    fails SO(10) x SU(2) | SU(2) x SU(2) x SU(6)  left vacuum -0.4167
+    fits  SO(10) x SU(2) | SU(2) x SU(3) x SU(6)  left vacuum -0.3333
+    fits  SU(2) x SU(2) x SU(6) | SU(2) x SU(2) x SU(6)  left vacuum -0.3333
+    fails SU(2) x SU(2) x SU(6) | SU(2) x SU(3) x SU(6)  left vacuum -0.2500
+    fits  SU(2) x SU(3) x SU(6) | SU(2) x SU(3) x SU(6)  left vacuum -0.1667
+== odd
+E6 (1,1,1)/3: chiral strings built 9; common divisor of the net numbers of representations, modulo 3: {0: 9}
+   net families inside one simple force (force, number): how often {('E6', 0): 5, ('E6', 12): 1, ('E6', 18): 2}
+A2+A2+A2 (1,1,1)/3: chiral strings built 9; common divisor of the net numbers of representations, modulo 3: {0: 7, 1: 1, 2: 1}
+   net families inside one simple force (force, number): how often {('E6', 12): 3, ('E6', 24): 1}
+D6 (1,1,2)/4: chiral strings built 23; common divisor of the net numbers of representations, modulo 2: {0: 23}
+   net families inside one simple force (force, number): how often {('E6', 0): 3, ('E6', 6): 1, ('E6', 8): 1, ('E6', 12): 1, ('SO(10)', 8): 1, ('SO(10)', 12): 2, ('SO(10)', 16): 2}
+A3+A3 (1,1,2)/4: chiral strings built 12; common divisor of the net numbers of representations, modulo 2: {0: 9, 1: 3}
+   net families inside one simple force (force, number): how often {('E6', 4): 1, ('E6', 5): 1, ('E6', 6): 1, ('E6', 12): 1, ('SO(10)', 10): 1, ('SO(10)', 18): 1}
+D4+A1+A1 (1,1,2)/4: chiral strings built 23; common divisor of the net numbers of representations, modulo 2: {0: 16, 1: 7}
+   net families inside one simple force (force, number): how often {('E6', 4): 1, ('E6', 5): 1, ('E6', 6): 3, ('E6', 12): 1, ('SO(10)', 10): 1, ('SO(10)', 12): 3, ('SO(10)', 18): 1}

@@ -1,0 +1,217 @@
+{
+ "no condition": {
+  "zero values": [],
+  "D and F violation / (sum v^2)^2": 2.498631844712258e-32,
+  "broken, left": [
+   80,
+   12
+  ],
+  "pairs (fields, mirrors, heavy)": {
+   "Q": [
+    8,
+    5,
+    4
+   ],
+   "u": [
+    8,
+    5,
+    4
+   ],
+   "d": [
+    13,
+    10,
+    4
+   ],
+   "e": [
+    11,
+    8,
+    1
+   ],
+   "H": [
+    12,
+    15,
+    1
+   ]
+  },
+  "up masses": 0,
+  "down masses": 1,
+  "adjoints (fields, mass, eaten, left)": {
+   "8": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "3w": [
+    3,
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "u kept": {
+  "zero values": [
+   229,
+   52
+  ],
+  "D and F violation / (sum v^2)^2": 3.1549834749593507e-32,
+  "broken, left": [
+   80,
+   12
+  ],
+  "pairs (fields, mirrors, heavy)": {
+   "Q": [
+    8,
+    5,
+    4
+   ],
+   "u": [
+    8,
+    5,
+    3
+   ],
+   "d": [
+    13,
+    10,
+    4
+   ],
+   "e": [
+    11,
+    8,
+    1
+   ],
+   "H": [
+    12,
+    15,
+    1
+   ]
+  },
+  "up masses": 1,
+  "down masses": 1,
+  "adjoints (fields, mass, eaten, left)": {
+   "8": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "3w": [
+    3,
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "Q kept": {
+  "zero values": [
+   235,
+   49
+  ],
+  "D and F violation / (sum v^2)^2": 2.2289877241623594e-32,
+  "broken, left": [
+   80,
+   12
+  ],
+  "pairs (fields, mirrors, heavy)": {
+   "Q": [
+    8,
+    5,
+    3
+   ],
+   "u": [
+    8,
+    5,
+    4
+   ],
+   "d": [
+    13,
+    10,
+    4
+   ],
+   "e": [
+    11,
+    8,
+    2
+   ],
+   "H": [
+    12,
+    15,
+    2
+   ]
+  },
+  "up masses": 1,
+  "down masses": 1,
+  "adjoints (fields, mass, eaten, left)": {
+   "8": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "3w": [
+    3,
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "both kept": {
+  "zero values": [
+   229,
+   52,
+   235,
+   49
+  ],
+  "D and F violation / (sum v^2)^2": 3.6183174632821293e-32,
+  "broken, left": [
+   80,
+   12
+  ],
+  "pairs (fields, mirrors, heavy)": {
+   "Q": [
+    8,
+    5,
+    3
+   ],
+   "u": [
+    8,
+    5,
+    3
+   ],
+   "d": [
+    13,
+    10,
+    4
+   ],
+   "e": [
+    11,
+    8,
+    2
+   ],
+   "H": [
+    12,
+    15,
+    2
+   ]
+  },
+  "up masses": 2,
+  "down masses": 1,
+  "adjoints (fields, mass, eaten, left)": {
+   "8": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "3w": [
+    3,
+    0,
+    1,
+    2
+   ]
+  }
+ }
+}

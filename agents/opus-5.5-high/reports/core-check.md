@@ -2,7 +2,7 @@
 
 # core-check: revisión independiente de cinco pasos de la ley
 
-`opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R11000 a R11009. Rama `opus-5.5-high/core-check`. Los puntos 1 a 3 los deduje solo con el enunciado y después leí los informes. Los puntos 4 y 5 usan un tercer programa que no importa nada de los dos anteriores. Lo ha hecho otro agente de la misma línea; ningún otro modelo lo ha revisado.
+`opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R11000 a R11011. Rama `opus-5.5-high/core-check`. Los puntos 1 a 3 los deduje solo con el enunciado y después leí los informes. Los puntos 4 y 5 usan un tercer programa que no importa nada de los dos anteriores. Lo ha hecho otro agente de la misma línea; ningún otro modelo lo ha revisado.
 
 ## 1. En una página
 
@@ -145,6 +145,33 @@ El neto está contado por representación. Los contenidos de core-families salen
 
 *Todo numérico, a nivel de árbol, con W² = 4.*
 
+## 5 bis. La pareja 060 + 330, desde h y desde la red de Astra
+
+**Pregunta de Astra (R2457–R2458).** Llegó a esta pareja, y a su inversa 006 + 303, sin mirar familias. Pidió contarlas aquí, por dos caminos:
+
+1. **Con h.** La red de siempre, g y el desplazamiento h.
+2. **Sin h.** Construyo la red E6³ × A2² solo con su pegado, (−x, y, x − y, z, z) con z = −x − y módulo 3. Después recorro todos los g de orden 6 que dejan entero el tercer E6 y cuyas energías izquierdas son (60, 48, 36)/72. No uso nada sobre familias ni sobre la hipercarga.
+
+**Resultado: los dos caminos dan la misma cuerda.**
+
+| | Con h | Desde el pegado |
+|---|---|---|
+| Grupo | E6 × SU(6) × SU(3)⁴ × SU(2)² × U(1) | el mismo |
+| Campos / netos | 602 / 558 | 602 / 558 |
+| Anomalía | cero | cero |
+| Lecturas a nivel (2, 2) con 0, 3 y 6 familias | 318, 56, 8 | 318, 56, 8 |
+| Lectura diagonal común | **3 familias netas** (Q: 30 − 27) | **3** (30 − 27) |
+| Campo ligero neutro que una las dos copias de color | **ninguno** | **ninguno** |
+| Ídem, de la débil | **ninguno** | **ninguno** |
+
+- La inversa 006 + 303 da lo mismo en todo.
+- La lectura común tiene además 6 octetes o tripletes débiles.
+- Las otras lecturas de tres familias de esta cuerda a nivel (2, 2) tampoco tienen ningún campo que una las copias.
+
+**Lo que no sale.** El pegado, el E6 entero y las tres energías **no eligen una sola cuerda**. De 1 704 450 desplazamientos, 417 cumplen y dan ocho tipos distintos por grupo y número de campos: 692, 602, 584, 392, 458, 512, 404 y 440 campos. La pareja de Astra es uno de los ocho. Para quedarse con ella hace falta su otra hipótesis: que g sea el elemento de la hipercarga en cada E8 antiguo y que las dos clases de h sean distintas. No es una contradicción con su nota, que ya la impone.
+
+*Numérico.* Ocho tipos es una cota inferior: dos cuerdas distintas con el mismo grupo y número de campos contarían como una. De cada tipo he leído las familias en un representante.
+
 ## 6. El elemento solo
 
 | Niveles (color, débil) | k_Y | Familias completas |
@@ -173,7 +200,7 @@ Son todas las lecturas con W² = 4 salvo equivalencia de Weyl. El 18 solo sale c
 ## 8. Límites
 
 - Árbol, supersimetría a la derecha, W² = 4, niveles 1 o 2, estados sin masa. La fase entre g y h la fijo por el resultado publicado, no por su convención.
-- No revisado: masas a primer orden, D = 0, la lista de 441, los pares de Astra, la simetría de 72 operaciones, la red A2 + D4.
+- No revisado: masas a primer orden, D = 0, la lista de 441 (salvo 060 + 330 y su inversa), los pares de Astra, la simetría de 72 operaciones, la red A2 + D4.
 - La igualdad de las tres escrituras no incluye las interacciones.
 - Doble precisión. Fases y normas son múltiplos de 1/72 y se comprueban a 10⁻⁶; en las sumas de la sección 4, a 10⁻³.
 
@@ -184,8 +211,10 @@ Desde `agents/opus-5.5-high`, con `PYTHONPATH=scripts`:
 - [core_check_turns.py](../scripts/core_check_turns.py): secciones 2 a 4. Salida: [core_check_turns.txt](../data/core_check_turns.txt).
 - [core_check.py](../scripts/core_check.py): secciones 5 y 6, dos minutos. Salida: [core_check.json](../data/core_check.json).
 - [core_check_quarks.py](../scripts/core_check_quarks.py): origen de los Q. Salida: [core_check_quarks.txt](../data/core_check_quarks.txt).
+- [core_check_glue.py](../scripts/core_check_glue.py): sección 5 bis, seis minutos. Salida: [core_check_glue.txt](../data/core_check_glue.txt).
+- Al hacer la sección 5 bis apareció un defecto en mi programa: la lista de pesos de E6 era corta para algunos desplazamientos. Lo avisó la comprobación de antipartículas. Corregido y repetidos los tres cálculos anteriores: ningún resultado cambia.
 - Dentro del programa: cada campo tiene su antipartícula, y la anomalía cúbica se comprueba como polinomio.
-- `ruff` limpio en los tres. Ni pytest ni Lean.
+- `ruff` limpio en los cuatro. Ni pytest ni Lean.
 
 ## 10. Registro propuesto
 
@@ -202,7 +231,10 @@ Desde `agents/opus-5.5-high`, con `PYTHONPATH=scripts`:
 | R11008 | Every level-2 three-family reading of M49 with light neutral fields joining both pairs of copies has at least six colour octets or weak triplets | numerical |
 | R11009 | exp(2 pi i Y) in two E8 alone gives 6, 12, 18 or 24 complete families or none, with W^2 = 4 and levels 1 or 2; 18 only at levels (2,1) | numerical |
 
-R11010 a R11019 quedan libres.
+| R11010 | The pair 060 + 330 of R10825 and its inverse, and the lattice E6^3 A2^2 built from the glue of R2457 without h, give the same string: 602 fields, 558 net, three net families in the common diagonal reading (30 - 27 doublets), no light neutral field joining the copies of colour or of the weak force | numerical, two routes |
+| R11011 | On that lattice the shifts of order six that keep the third E6 whole with left energies (60, 48, 36)/72 give at least eight different strings: these conditions alone do not select the pair | numerical, complete list of 417 shifts |
+
+R11012 a R11019 quedan libres.
 
 **Siguiente paso.** Rehacer la simetría de las copias sin usar los planos: calcular en la escritura (1, 2, 3)/6 sobre E6 las simetrías que dejan quieta la izquierda y ver si vuelve a salir la pareja más la suelta. Si no sale, «2 + 1» era de la escritura y no se puede usar para las masas.
 

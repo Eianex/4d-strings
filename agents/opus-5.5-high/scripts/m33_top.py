@@ -81,10 +81,10 @@ if __name__ == "__main__":
         o[S.perm] = (S.Xp @ np.array(r["z"]) % 2).astype(bool)
         E = [i for i in N if not o[i] and (not r["SU(2)^4 whole"] or np.abs(K @ S.s.P[i]).max() < 1e-6)]
         never = [m for j, m in TOP if not o[j]]
-        v = {k: feasible(S, E, W3, f, t) for k, f, t in (("D", 0, ()), ("D, F3", 1, ()), ("D, top", 0, never), ("D, F3, top", 1, never))}
+        v = {k: feasible(S, E, W3, f, t) for k, f, t in (("D, F3", 1, ()), ("D, F3, top", 1, never))}
         e = {"z": r["z"], "SU(2)^4 whole": r["SU(2)^4 whole"], "pairs without mass": a.get("pairs without mass"), **{k: x[1] for k, x in v.items()}, "status": [x[0] for x in v.values()]}
         out.append(e)
-        c[r["SU(2)^4 whole"], tuple((k, x[1] is not None, x[0]) for k, x in v.items())] += 1
+        c[r["SU(2)^4 whole"], sum(a.get("pairs without mass", {}).values()), tuple((k, x[1] is not None, x[0]) for k, x in v.items())] += 1
         json.dump(out, open(sys.argv[2], "w"))
     for k, v in c.items():
         print(v, k)

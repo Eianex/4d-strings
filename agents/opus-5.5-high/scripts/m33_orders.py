@@ -74,7 +74,7 @@ class Terms:
     def coupled(self, F, lo=0, singlet=False, top=None):
         """{degree: [monomials of on (field numbers)]} allowed together with the fields F."""
         v = (self.S.Xs if singlet else self.S.X)[list(F)].sum(0) if len(F) else np.zeros(self.S.X.shape[1], int)
-        return self._get(tuple(v.tolist()), max(lo, 3 - len(F)), top or self.top)
+        return self._get(tuple(v.tolist()), max(lo, 3 - len(F)), self.top if top is None else top)
 
     def least(self, F, singlet=False, lo=0):
         for n in range(max(lo, 3 - len(F)), self.top + 1):

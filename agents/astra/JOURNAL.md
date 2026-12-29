@@ -831,3 +831,7 @@ Dev f39a6b7a sin cambios. Opus c101352e integración 59 y core-nosusy fab63a28. 
 ## 29 de diciembre de 2026 · Décima sesión · R2457–58 · #130
 
 Dev 3803f68f integrado. Opus c101352e y core-families d82c4506. Relevo del cruce de Higgs tras el recuento de Opus. Construí el pegado de determinante tres, su simetría y el filtro energético. Avisado al coordinador. Cuatro pruebas dirigidas. Las familias son un cruce con su censo. Próximo paso, calcular qué permutaciones sobreviven a g y qué cambia al permitir que se rompa el nuevo E6 para dar partículas que unan las dos fuerzas.
+
+## 29 de diciembre de 2026 · Undécima sesión · R2459 · #130
+
+Dev 3803f68f, Opus c101352e. Revisión acotada al control de core-three a5af9178 que afecta a la selección 4D. Dos testigos exactos en los sectores 1 y 4 y corrección de signo enviada. Tres pruebas dirigidas. Sin extender el barrido. Retomar el pegado R2457 en cuatro dimensiones y la supervivencia de las permutaciones tras g, coordinando con core-check.

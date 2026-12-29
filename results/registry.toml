@@ -36824,3 +36824,15 @@ date = "2026-12-29"
 depends_on = ['R2457']
 assumptions = ["Equal minimum cost on three triangular components, specified signed permutation action before g. For selection, the extra E6 is preserved and the two SU6 classes differ even up to inversion. No physical family count inferred."]
 evidence = ['notes/astra-three-planes.md', 'agents/astra/scripts/three_planes.py', 'tests/test_astra_three_planes.py::test_selection']
+
+[[result]]
+id = "R2459"
+title = "Exact negative-energy witnesses survive both spin lifts of the two rank-four controls of the 4D hypercharge selection"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2452"]
+assumptions = ["Two specified core-three shift realizations with Y in both E8, trivial glue for the witness and no extra projection. Tree level only."]
+evidence = ["notes/astra-turn-witness.md", "agents/astra/scripts/turn_witness.py", "tests/test_astra_turn_witness.py::test_d4", "tests/test_astra_turn_witness.py::test_a2", "tests/test_astra_turn_witness.py::test_binary"]

@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, décima sesión): tres planos forman una nueva simetría de las cargas
+## Lo último (29 de diciembre, undécima sesión): el giro de las cargas pasa un control de estabilidad
+
+Para saber qué distingue nuestra construcción en cuatro dimensiones hemos mantenido fijo el giro de las cargas. En las dos alternativas de seis dimensiones que admiten las redes estudiadas hemos identificado [una vibración inestable en cada una](notes/astra-turn-witness.md). Cambiar el signo que adquieren los fermiones al girar no elimina la inestabilidad.
+
+Es una comprobación de la propuesta con estas cargas. Sigue abierto por qué elegirlas y si la operación adicional que da familias modifica el resultado.
+
+## 29 de diciembre (décima sesión): tres planos forman una nueva simetría de las cargas
 
 Tomamos un movimiento de cada una de tres piezas de la cuerda. Los tres juntos cuestan justo lo necesario para que aparezcan 54 formas nuevas de transformar las cargas. Antes del giro se pueden intercambiar las tres estructuras resultantes.
 

@@ -1,0 +1,81 @@
+== one
+orders up to 14 on the roots of one simple group that leave, as whole forces: SU(3) | SU(2) | both; then the same with no new U(1)
+   A2   [1] | [2, 3, 4, 5, 6, 7] | []  || no U(1): [1] | [] | [] || smallest with both: None []
+   A3   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | []  || no U(1): [] | [] | [] || smallest with both: None []
+   A4   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7]  || no U(1): [] | [] | [] || smallest with both: 2 ['A1 A2 U1^1']
+   A5   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [] | [] || smallest with both: 3 ['A1 A2 U1^2']
+   A6   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [] | [] || smallest with both: 3 ['A1 A1 A2 U1^2']
+   A7   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [] | [] || smallest with both: 3 ['A1 A2 A2 U1^2']
+   A8   [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [] | [] || smallest with both: 3 ['A1 A2 A3 U1^2']
+   A11  [2, 3, 4, 5, 6, 7] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [] | [] || smallest with both: 3 ['A1 A2 A6 U1^2']
+   D4   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | []  || no U(1): [] | [2] | [] || smallest with both: None []
+   D5   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [3, 4, 5, 6, 7, 8]  || no U(1): [] | [2] | [] || smallest with both: 3 ['A1 A1 A2 U1^1']
+   D6   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A2 U1^2']
+   D7   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A1 A1 A2 U1^1']
+   D8   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A2 A3 U1^1']
+   D9   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A2 D4 U1^1']
+   D10  [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A2 D5 U1^1']
+   D12  [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [] | [2] | [] || smallest with both: 4 ['A1 A1 A2 D7 U1^1']
+   E6   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [4, 5, 6, 7, 8, 9]  || no U(1): [3] | [2] | [] || smallest with both: 4 ['A1 A2 A2 U1^1']
+   E7   [3, 4, 5, 6, 7, 8] | [2, 3, 4, 5, 6, 7] | [5, 6, 7, 8, 9, 10]  || no U(1): [3] | [2, 4] | [] || smallest with both: 5 ['A1 A2 A3 U1^1']
+   E8   [3, 5, 6, 7, 8, 9] | [2, 4, 5, 6, 7, 8] | [6, 7, 8, 9, 10, 11]  || no U(1): [3, 6] | [2, 4, 6] | [6] || smallest with both: 6 ['A1 A2 A5 U1^0']
+== ten
+right order M; the left element g has g^M = 1; levels: M V^2 / 2 whole (every supersymmetric turn has right levels in Z/M in its first class)
+ E8 x E8, M = 2: {'elements': 5, 'levels': 3, 'both forces whole': 0, 'both forces whole, levels': 0, '   in the same E8': 0, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: False SU(2): True
+ E8 x E8, M = 3: {'elements': 14, 'levels': 4, 'both forces whole': 0, 'both forces whole, levels': 0, '   in the same E8': 0, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: True SU(2): False
+ E8 x E8, M = 4: {'elements': 49, 'levels': 11, 'both forces whole': 0, 'both forces whole, levels': 0, '   in the same E8': 0, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: False SU(2): True
+ E8 x E8, M = 5: {'elements': 119, 'levels': 23, 'both forces whole': 8, 'both forces whole, levels': 0, '   in the same E8': 0, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: True SU(2): True
+ E8 x E8, M = 6: {'elements': 358, 'levels': 56, 'both forces whole': 51, 'both forces whole, levels': 7, '   in the same E8': 4, '   no new U(1) in the blocks of colour and weak force': 2} | SU(3) whole in some E8: True SU(2): True
+       (0, 0, 0, 0, 0, 0, 0, 0, 1) (0, 0, 0, 0, 1, 0, 0, 0, 0) ('A1', 'E7', 'A1', 'A2', 'A5') 0
+       (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0) ('A1', 'A2', 'A5', 'A1', 'A2', 'A5') 0
+ E8 x E8, M = 7: {'elements': 779, 'levels': 110, 'both forces whole': 162, 'both forces whole, levels': 21, '   in the same E8': 15, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: True SU(2): True
+ E8 x E8, M = 8: {'elements': 1961, 'levels': 229, 'both forces whole': 336, 'both forces whole, levels': 35, '   in the same E8': 24, '   no new U(1) in the blocks of colour and weak force': 0} | SU(3) whole in some E8: True SU(2): True
+ E8 x E8, M = 12: {'elements': 36158, 'levels': 2921, 'both forces whole': 9777, 'both forces whole, levels': 702, '   in the same E8': 409, '   no new U(1) in the blocks of colour and weak force': 1} | SU(3) whole in some E8: True SU(2): True
+       (1, 0, 1, 0, 0, 0, 0, 0, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0) ('A7', 'A1', 'A2', 'A5') 1
+ Spin(32)/Z2, M = 2: {'elements': 11, 'levels': 6, 'SU(3) whole': 0, 'SU(2) whole': 2, 'SU(2) whole, levels': 0, 'both': 0, 'both, levels': 0} []
+ Spin(32)/Z2, M = 3: {'elements': 34, 'levels': 10, 'SU(3) whole': 2, 'SU(2) whole': 4, 'SU(2) whole, levels': 0, 'both': 0, 'both, levels': 0} []
+ Spin(32)/Z2, M = 4: {'elements': 121, 'levels': 26, 'SU(3) whole': 4, 'SU(2) whole': 34, 'SU(2) whole, levels': 4, 'both': 0, 'both, levels': 0} []
+ Spin(32)/Z2, M = 5: {'elements': 338, 'levels': 66, 'SU(3) whole': 58, 'SU(2) whole': 88, 'SU(2) whole, levels': 12, 'both': 8, 'both, levels': 0} [((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0), ('A1', 'A1', 'A10', 'A2'), 2, False), ((0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0), ('A1', 'A1', 'A10', 'A2'), 2, False)]
+ Spin(32)/Z2, M = 6: {'elements': 919, 'levels': 146, 'SU(3) whole': 183, 'SU(2) whole': 342, 'SU(2) whole, levels': 35, 'both': 36, 'both, levels': 2} [((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 2), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 2, 0), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 1, 0, 0), ('A1', 'A1', 'A2', 'D11'), 1, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1), ('A1', 'A2', 'D10'), 3, False)]
+ Spin(32)/Z2, M = 7: {'elements': 2242, 'levels': 316, 'SU(3) whole': 644, 'SU(2) whole': 896, 'SU(2) whole, levels': 128, 'both': 198, 'both, levels': 24} [((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 3, 0), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 1, 0), ('A1', 'A2', 'D11'), 2, True), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 3), ('A1', 'A2', 'D11'), 2, True), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 1, 0), ('A1', 'A2', 'D11'), 2, False)]
+ Spin(32)/Z2, M = 8: {'elements': 5308, 'levels': 618, 'SU(3) whole': 1645, 'SU(2) whole': 2535, 'SU(2) whole, levels': 249, 'both': 582, 'both, levels': 54} [((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0), ('A1', 'A1', 'A2', 'D11'), 1, False), ((0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0), ('A1', 'A1', 'A2', 'D11'), 1, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 4), ('A1', 'A2', 'D11'), 2, False), ((0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 4, 0), ('A1', 'A2', 'D11'), 2, False)]
+== eight
+E8 x E8, both forces whole and from the same E8, levels right.  A colourless state of the class g^k has charge k x (W.V) + whole number;
+  W = a root (3,2): k_Y = 5/3; W = that root plus a root of the other E8: k_Y = 17/3.  'unit n' = charges in 1/n
+     fewest U(1): (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 0, 0, 0, 0, 0, 1) SU(2) x SU(3) x SU(6) | E7 x SU(2) U(1): 0 unit 6 whole at 17/3: False
+     fewest U(1): (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 0, 0, 0, 1, 0, 0, 0, 0) SU(2) x SU(3) x SU(6) | SU(2) x SU(3) x SU(6) U(1): 0 unit 6 whole at 17/3: True
+  M = 6: {'pairs': 4} {'smallest unit at k_Y = 5/3': {6: 4}, 'whole charges at k_Y = 17/3': {False: 1, True: 3}, 'U(1) in all': {0: 2, 1: 1, 2: 1}, 'U(1) in the block of the forces': {0: 4}}
+  M = 7: {'pairs': 15} {'smallest unit at k_Y = 5/3': {7: 15}, 'whole charges at k_Y = 17/3': {True: 15}, 'U(1) in all': {2: 9, 3: 6}, 'U(1) in the block of the forces': {1: 15}}
+  M = 8: {'pairs': 24} {'smallest unit at k_Y = 5/3': {4: 8, 8: 16}, 'whole charges at k_Y = 17/3': {True: 24}, 'U(1) in all': {2: 16, 3: 6, 4: 2}, 'U(1) in the block of the forces': {1: 24}}
+     fewest U(1): (0, 0, 0, 0, 1, 0, 0, 0, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0) SU(2) x SU(3) x SU(6) | SU(8) U(1): 1 unit 6 whole at 17/3: False
+     fewest U(1): (0, 0, 0, 0, 1, 0, 0, 0, 3) (0, 0, 0, 0, 0, 0, 1, 0, 0) SU(2) x SU(2) x SU(3) x SU(4) | SO(10) x SU(4) U(1): 1 unit 3 whole at 17/3: False
+  M = 12: {'pairs': 420} {'smallest unit at k_Y = 5/3': {2: 107, 3: 138, 4: 103, 6: 34, 12: 38}, 'whole charges at k_Y = 17/3': {False: 12, True: 408}, 'U(1) in all': {1: 2, 2: 20, 3: 82, 4: 145, 5: 122, 6: 48, 7: 1}, 'U(1) in the block of the forces': {0: 12, 1: 75, 2: 226, 3: 107}}
+== strings
+M54 stored: {'c': [0, 1], 'w': [0, 0], 'kY': 2.33333}
+M30 ('E6', 'E6', 'E6', 'A2', 'A2') [0, 23, 37, 3, 15] k_Y 3.0 colour 3 weak 0
+   block 0 E6: order on its roots 1; order-3 part alone (g^2): E6; order-2 part alone (g^3): E6; all: E6 + U(1)^0
+   block 1 E6: order on its roots 6; order-3 part alone (g^2): SU(3) x SU(3) x SU(3); order-2 part alone (g^3): SO(10); all: SU(2) x SU(2) x SU(3) + U(1)^2
+   block 2 E6: order on its roots 6; order-3 part alone (g^2): SO(8); order-2 part alone (g^3): SU(2) x SU(6); all: SU(4) + U(1)^3
+   block 3 SU(3): order on its roots 2; order-3 part alone (g^2): SU(3); order-2 part alone (g^3): SU(2); all: SU(2) + U(1)^1
+   block 4 SU(3): order on its roots 3; order-3 part alone (g^2): -; order-2 part alone (g^3): SU(3); all: - + U(1)^2
+   U(1) in all: 8
+M43 ('D4', 'D4', 'D4', 'D4', 'D4', 'K') [18, 0, 52, 34, 51, 2] k_Y 1.66667 colour [0, 0] weak [3, 0]
+   block 0 SO(8): order on its roots 6; order-3 part alone (g^2): SU(4); order-2 part alone (g^3): SU(4); all: SU(3) + U(1)^2
+   block 1 SO(8): order on its roots 1; order-3 part alone (g^2): SO(8); order-2 part alone (g^3): SO(8); all: SO(8) + U(1)^0
+   block 2 SO(8): order on its roots 6; order-3 part alone (g^2): SU(4); order-2 part alone (g^3): SU(4); all: SU(3) + U(1)^2
+   block 3 SO(8): order on its roots 6; order-3 part alone (g^2): SU(3); order-2 part alone (g^3): SU(4); all: SU(2) + U(1)^3
+   block 4 SO(8): order on its roots 6; order-3 part alone (g^2): SU(3); order-2 part alone (g^3): SU(4); all: SU(3) + U(1)^2
+   block 5 E8: order on its roots 1; order-3 part alone (g^2): -; order-2 part alone (g^3): -; all: - + U(1)^0
+   U(1) in all: 9
+M54 ('E6', 'E6', 'E6', 'A2', 'A2') [22, 22, 126, 15, 15] k_Y 2.3333333333333335 colour  weak 
+   block 0 E6: order on its roots 6; order-3 part alone (g^2): SU(2) x SU(5); order-2 part alone (g^3): SU(2) x SU(6); all: SU(2) x SU(3) + U(1)^3
+   block 1 E6: order on its roots 6; order-3 part alone (g^2): SU(2) x SU(5); order-2 part alone (g^3): SU(2) x SU(6); all: SU(2) x SU(3) + U(1)^3
+   block 2 E6: order on its roots 6; order-3 part alone (g^2): SU(2) x SU(5); order-2 part alone (g^3): SO(10); all: SU(2) x SU(2) x SU(3) + U(1)^2
+   block 3 SU(3): order on its roots 3; order-3 part alone (g^2): -; order-2 part alone (g^3): SU(3); all: - + U(1)^2
+   block 4 SU(3): order on its roots 3; order-3 part alone (g^2): -; order-2 part alone (g^3): SU(3); all: - + U(1)^2
+   U(1) in all: 12
+parents of the order-four string of core-four (E7, SO(8)) and of M20 (SU(6), SO(8)); what one block keeps when SU(3) or SU(2) is whole
+   E7, order 4: ['A1 A1 D4 U1^1', 'A1 A3 A3 U1^0', 'A1 A5 U1^1', 'A1 D5 U1^1', 'A2 A4 U1^1']
+   D4, order 4: ['A1 A1 A1 U1^1', 'A1 A1 U1^2', 'A1 U1^3', 'A2 U1^2']
+   A5, order 3: ['A1 A1 A1 U1^2', 'A1 A2 U1^2', 'A1 A3 U1^1', 'A2 A2 U1^1']
+   D4, order 3: ['A1 A1 A1 U1^1', 'A2 U1^2']

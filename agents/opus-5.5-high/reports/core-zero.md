@@ -226,3 +226,7 @@ R11291 a R11299 quedan libres.
 ## Nota al integrar (29 de diciembre, integración 64)
 
 La lectura «los puntos fijos no tienen tensión» no es algo que se mida: solo se observa la suma (R11370). El techo se escribe ahora como un balance de energía (`core-share`, R11381).
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+«Los órdenes 8, 9 y 11 dan el mismo techo» sigue siendo cierto. Si además el signo es un paso propio, caen los tres, y el rival que queda es la media vuelta en los tres planos, de orden 4 (`core-chain`, R11480).

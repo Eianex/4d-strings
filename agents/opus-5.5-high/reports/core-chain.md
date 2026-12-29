@@ -248,3 +248,18 @@ R11493 a R11499 quedan libres.
 **Mapa.** Cuerdas de D = 6 con signo por tercio: **apartadas**, controles. M50: **laboratorio**, sin cambio. M30 y M51: sin cambio; están fuera de esta cadena.
 
 **Siguiente paso.** El cálculo de la sección 6, empezando por las 404 clases de dos líneas que separan color y fuerza débil, con k_Y = 5/3 y cargas fraccionarias encerradas.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+Correcciones de la revisión de **Astra** (suyas), hechas sobre este informe antes de registrarlo:
+
+1. **«Tres familias, luego 2 × 3» pide más de lo que se observa.** Lo que separa el tercio de la media vuelta es un número neto **impar** de copias de una misma representación, sin líneas de Wilson o con cinco como mucho. Ver tres familias ligeras no obliga a eso. En la tabla de la sección 1, «tres familias» debe leerse así, y «deducido: el 3» depende de esa condición (R11488).
+2. **Hay otra condición que también quita la media vuelta: la traza.** En la cuerda con 504 estados de peso uno, la suma de fases de la operación es +1 para el orden 2 × 3. Para el orden 4 es 2 × (número de estados fijos) − 248, siempre múltiplo de 4. Pedir una traza impar excluye todos los órdenes que son potencia de 2, sin pedir que se llene el sitio. Es una condición añadida, no un hecho observado.
+3. **La operación tiene que actuar en la derecha con su orden completo.** Si no, alguna potencia actuaría solo en la izquierda y la demostración no la excluye (R11480).
+4. **«Todo gira» se refiere a las direcciones internas de la derecha.**
+
+Lo demás queda igual. En particular, D = 8 y 6 siguen cayendo a mano, y D = 4 sale antes de usar las familias.
+
+- R11488 se ha registrado con el título cambiado para recoger el punto 1.
+- La pregunta final de la sección 6 está contestada, que no, para la clase de M52 (`core-m52`, R11446 a R11453). Para las 404 clases de dos líneas de M50 sigue abierta (`core-hyper`, en marcha).
+- `core_chain.py` se ha repetido entero al integrar: misma salida.

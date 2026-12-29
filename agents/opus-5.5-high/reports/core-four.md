@@ -190,3 +190,7 @@ R11272 a R11279 quedan libres.
 **Siguiente paso.** Dejar el número de familias como argumento del 3. Queda una sola vía con apoyo en algo medido: color y fuerza débil separados. Pregunta concreta: en el contraejemplo de orden 4 están separados sin ningún 3. ¿Qué hecho medido sobre las fuerzas exige entonces el 2 × 3, si es que alguno lo exige? Antes conviene que otro programa reconstruya el contraejemplo desde la red E7 × E7 × SO(8)².
 
 **Mapa.** Cuerda de orden 4 sobre E7 × E7 × SO(8)² (D411-4 n.º 22 con h): **control**, contraejemplo a «tres familias pide un 3»; k_Y = 17/3 la aparta como modelo. M20, M21, M48 y M49: sin cambio.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+**Alcance.** «Tres familias no seleccionan el 3» vale para un giro solo a la derecha con supersimetría. En la clase de `core-chain`, un número neto impar sí separa el tercio de la media vuelta, sin líneas o con cinco como mucho (R11488).

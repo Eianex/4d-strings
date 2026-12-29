@@ -8400,9 +8400,79 @@ V = a v + b, con v el volumen interno y b el peso de los puntos fijos.
 | orden 4 sobre E₇² × SO(8)² | apartada, control | 17/3 |
 | M51, 43, exp(2πiY) | en reserva | sin cambio |
 
+## 448. La ley en una cadena (R11480 a R11492)
+
+`core_chain.py`, repetido. Revisada por Astra; sus cuatro correcciones (suyas) van en los puntos marcados con (A).
+
+**Impuesto:** Espín (supercuerda a la derecha), Una (una operación sobre E₈ × E₈ y un toro, que actúa a la derecha con todo su orden (A)), Todo gira (las direcciones internas de la derecha (A)), Peldaño (el signo es una potencia de la operación) y Cero (ninguna clase girada bajo cero a la izquierda). Y D > 2.
+
+1. El techo de R11285: (D − 2) × ψ(N) ≤ 24. Peldaño da N par.
+2. D = 8: ψ ≤ 4, solo N = 2, y no gira el plano interno. Cae.
+3. D = 6: ψ ≤ 6, N = 2 o 4. Dos medias vueltas repetidas dan (−1)² = 1, no el signo. Cae.
+4. D = 4: ψ ≤ 12, N = 2, 4, 6 u 8. El 8 cae por R11328. Quedan (1, 1, 1)/2, con (−1)³ = −1, y el signo por (1, 1, 1)/3. ∎
+
+| D | operación | ψ | (D − 2) × ψ |
+|---|---|---|---|
+| 10 | signo | 3 | 24 |
+| 4 | (1, 1, 1)/2, orden 4 | 6 | 12 |
+| 4 | signo por (1, 1, 1)/3 | 12 | 24 |
+
+- **El 3:** con D = 4 y el signo, 1 + p ≤ 12 ÷ 3 = 4 para un primo nuevo. Solo p = 3.
+- **Sale (R11482, R11483):** pesos de longitud² 2 con número neto 4 (128 pesos) o 3 (84, de 256 = 88 + 84 + 84), sin compañero de mano contraria; ningún gravitino. Sin líneas.
+- **Familias (R11486 a R11488) (A):** orden 4, 4a + (64/2ᵏ)b con k líneas. Un índice neto **impar** de una representación lo excluye hasta k = 5; con seis, 0 en 1500 muestras al azar. Tres familias ligeras observadas no implican ese índice impar.
+- **Traza (A):** 504 estados de peso uno. Para el orden 4, tr(g²) = −8, 248 estados de signo +, tr(g) = 2 dim(fijos) − 248, múltiplo de 4 con rango par. Para el 2 × 3 es +1. Una traza impar excluye toda potencia de 2, sin pedir saturación. Condición extra, no observada.
+- **Control D = 6 (R11484, R11485):** signo por (0, 1, 1)/3, izquierda (0, −1/3, 0): 1 + 3 × 1/3 = 2 = 4 × 12/24. Tres cuerdas sin taquión a ningún tamaño; 784 + 784, 676 + 676 y 640 + 640 fermiones; anomalía factorizada. La estabilidad no sustituye a Cero.
+- **Circularidad (R11489):** «D = 4, luego 12 maneras, luego 2» es circular como explicación. Aquí D = 4 sale antes. Solo se deduce el 4.
+- **1/72 y 1/144 (R11490):** tres lecturas, de cantidades distintas: vibración que gira 1/3 o 1/6 (M50), torres de paso 1/3 y 1/6 (exp(2πiY)) y parte de una dirección quieta (R11383). No sumar.
+- **Primer fallo (R11491):** nivel 1, cargas enteras, color y débil separados: k_Y ≥ 17/3.
+
+## 449. El balance a la derecha (R11520 a R11534)
+
+`core_right.py`, repetido. La suma de estructuras de espín es un producto de cuatro θ₁ en los ángulos de espinor (Riemann): sin supercarga no hay ceros interiores.
+
+- **Balance:** profundidades − alturas = (D − 2) ψ(N)/24, exacto para todo giro. Con una supercarga, cada clase empieza en 0 y el balance es 0 = 0.
+- Sin supersimetría y con espacio, alguna clase baja de cero a la derecha (R11523). Explica dónde vigila la estabilidad en la sección 446.
+
+| cuerda | maneras × profundidad |
+|---|---|
+| SO(16) × SO(16); M50 | 2 × 1/2, el signo |
+| (2, 3, 3)/6; (8, 3, 3)/6 | 3 × 1/3, el tercio |
+| **M52** | **6 × 1/6, la operación** |
+| orden 8; orden 9 | 8 × 1/8; 9 × 1/9 |
+| orden 4 | 1 × 1/2 |
+
+- **M52 (R11525):** (1/6) ÷ (1/24 + 1/48 + 1/72 + 1/144) = 2, con 1/6 la profundidad real. Dado su giro. M52 no cumple Peldaño: no es una cuerda de la sección 448.
+- **No elige (R11526 a R11534):** si solo baja la clase del generador, 1/N, D = 10, 8, 6, 6, 4, 4, 4 para N = 2, 3, 4, 5, 6, 8, 9. Signo y media vuelta de dos planos: D = 6. Izquierda menos derecha no contiene D.
+- **Corrección a `core-three` y `core-one` (R11522):** sus totales derechos (3 con 36 maneras) cuentan compañeros libres. Con los estados que la supercuerda conserva, 0.
+- Depende de la escritura: M50 con orden 18 da 3 = 2 × 36/24.
+
+## 450. M52 y su línea (R11440 a R11453)
+
+`core_m52.py`; repetido solo `recheck`. Toro Z₆-I: det(1 − g) = 3, una línea, de orden 3.
+
+- 441 clases; 17 con los puntos fijos en cero o más. Con la otra madre, 2 y 25 hijas, todas sin taquión, N_b − N_f = 48 y +0,0132 M_s⁴.
+- **En el techo:** dobletes de quark netos con SU(3) y SU(2) separados, 0, 1, 2, 5 o 6. Tres familias solo con el color en SU(6), y k_Y ≥ 8/3 (M52), 19/6 y 14/3 (hijas); 17/3 con cargas enteras.
+- **Por qué (R11447):** ū y d̄ solo se distinguen por ±1/2 del segundo E₈: 5/3 + 1 = 8/3. Cota para toda hija que conserve el sitio: 5/3 + 2 × (1/2)² ÷ (2/3) = 29/12.
+- **Bajo el techo, 424:** 41 con tres familias y fuerzas separadas, cinco con 5/3; las 41 con taquión. Las hipercargas probadas son de dos tipos.
+- **Lectura estricta:** contando la clase de g³ enrollada, solo 4 de las 17 quedan en cero o más, y las tres con familias no.
+- El giro es (1/6, 1/6, 2/3) de hep-th/0202057, tabla 1. El par de elementos no aparece ahí.
+- Alcance: una operación, una línea, nivel 1, toro producto. No es un teorema sobre el techo.
+
+## 451. La ley, estado a 29 de diciembre (integración 65)
+
+| paso | impuesto | observado | deducido | falta |
+|---|---|---|---|---|
+| 1. 24 ÷ 1 | cuerda bosónica | – | – | – |
+| 2. 24 ÷ (1 + 2) | Espín | electrones | Cero = estabilidad (R11421) | – |
+| 3. 24 ÷ [(1 + 2) × (1 + 3)] | Una, Todo gira, Peldaño, Cero, primo nuevo | hay espacio; materia ≠ antimateria quita D = 10 | D = 4; el 3; planos iguales; materia con mano; sin supersimetría | causa de Cero; k_Y; masas; energía de vacío |
+
+Contraejemplo que decide: una cuerda con Cero, tres familias y k_Y ≤ 5/3. En la clase de M52, no. En las 404 de dos líneas de M50, en cálculo (`core-hyper`).
+
 ## Siguiente paso
 
-**Lo primero (M52, libre).** La masa a un lazo de sus campos sin girar y sin masa: si su punto simétrico es un mínimo o una silla. Es la única cuerda del techo con tres familias y sin taquiones cerca. **(La causa del cero en el tercer paso, libre, en papel)** Descartadas la energía, las menos fuerzas y la estabilidad (R11430, R11393, R11472). **(La ley en un solo enunciado; `core-chain`, y `core-min`, en marcha, sin conclusiones)** **(Un techo con hipercarga; `core-m52`, en marcha, sin conclusiones)** Las líneas de orden 3 de M52 con nada bajo cero, y su k_Y. **(Orden 9, libre, corta)** Su única línea de orden 3: si sale tres, la frase de la sección 442 cae. **(Orden 4, libre)** Otro programa para el contraejemplo, desde la red E₇² × SO(8)². **(M30, libre)** Qué suma por líneas da el tres en su clase, donde no viene de un multiplete.
+**Lo primero (en marcha, `core-hyper`, sin conclusiones).** Las 404 clases de dos líneas de M50 con color y fuerza débil separados: leer k_Y = 5/3 admitiendo cargas fraccionarias que una fuerza oculta encierre. **(Libre, a mano, corta)** Por qué en las 41 líneas de M52 con tres familias y fuerzas separadas alguna clase de g baja de cero: si las familias necesitan ese hueco, Cero debe salir de la ley. **(Si `core-hyper` da que no)** Escribir la cadena para cuerdas con supersimetría, donde el dato es materia distinta de antimateria (R10729), y ver qué ocupa el sitio de Cero. **(En marcha, sin conclusiones)** `core-min`, si la energía elige el techo; `core-sixth`, qué es el 1/6 de M52. **(M52, libre)** La masa a un lazo de sus campos sin girar. **(Orden 9, libre, corta)** Su única línea de orden 3. **(Orden 4, libre)** Otro programa para el contraejemplo de la red E₇² × SO(8)².
+
+Anteriores (29 de diciembre, decimoséptima entrada): **Lo primero (M52, libre).** La masa a un lazo de sus campos sin girar y sin masa: si su punto simétrico es un mínimo o una silla. Es la única cuerda del techo con tres familias y sin taquiones cerca. **(La causa del cero en el tercer paso, libre, en papel)** Descartadas la energía, las menos fuerzas y la estabilidad (R11430, R11393, R11472). **(La ley en un solo enunciado; `core-chain`, y `core-min`, en marcha, sin conclusiones)** **(Un techo con hipercarga; `core-m52`, en marcha, sin conclusiones)** Las líneas de orden 3 de M52 con nada bajo cero, y su k_Y. **(Orden 9, libre, corta)** Su única línea de orden 3: si sale tres, la frase de la sección 442 cae. **(Orden 4, libre)** Otro programa para el contraejemplo, desde la red E₇² × SO(8)². **(M30, libre)** Qué suma por líneas da el tres en su clase, donde no viene de un multiplete.
 
 Anteriores (29 de diciembre, decimosexta entrada): **Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro líneas como filtro, libre, corta)** En las cuerdas guardadas con tres familias, quedarse con las que tengan un solo Q en una línea con u y H_u, y el d y el H_d pesados en esa misma línea. **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
 

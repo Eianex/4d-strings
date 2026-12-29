@@ -7040,3 +7040,129 @@ def test_r11260_r11472_stored_data_of_integration_64():
     assert len(rows) == 18 and all((F(s) < 2) == (t == "True") for _, s, t, _ in rows)
     assert Counter(t for _, _, t, _ in rows) == {"True": 11, "False": 7}
     assert [(f, t) for f, _, t, z in rows if z == "True"] == [("84", "True")] * 2
+
+
+def test_r11440_r11534_stored_data_of_integration_65():
+    """Integration 65: the law in one chain, balance on the right side, M52 with its line."""
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import product
+    from math import gcd
+    from pathlib import Path
+
+    # R11480, R11481: ways to close, and the orders that fit under the ceiling with the sign inside
+    def ways(n):
+        return sum(1 for a, b in product(range(n), repeat=2) if gcd(gcd(a, b), n) == 1)
+
+    # pairs (a, b) are counted up to the units of N: psi(N) = (number of pairs) / phi(N)
+    def psi(n):
+        return F(ways(n), sum(1 for u in range(1, n + 1) if gcd(u, n) == 1))
+
+    assert [psi(n) for n in (1, 2, 3, 4, 6, 8, 9, 10)] == [1, 3, 4, 6, 12, 12, 12, 18]
+    fits = {d: [n for n in range(2, 25, 2) if psi(n) * (d - 2) <= 24] for d in (10, 8, 6, 4)}
+    assert fits == {10: [2], 8: [2], 6: [2, 4], 4: [2, 4, 6, 8]}
+    # order 4: the operation repeated gives one whole turn per plane, a sign each
+    assert [(-1) ** planes for planes in (2, 3)] == [1, -1]
+    assert [p for p in (3, 5, 7, 11) if 3 * (1 + p) <= 12] == [3]
+
+    # R11482: phases of the four states of one hand; weights that change sign
+    def hands(turn, sign):
+        spins = [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+        plus = [sum((-1) ** s * t for s, t in zip(m, turn, strict=True)) / 2 for m in spins]
+        return Counter((x + sign) % 1 for x in plus), Counter((-x + sign) % 1 for x in plus)
+
+    half, third = hands((F(1, 2),) * 3, F(0)), hands((F(1, 3),) * 3, F(1, 2))
+    assert sorted(half[0].values()) == [4] and not set(half[0]) & set(half[1])
+    # with the sign: phases 0 and 1/3 (three times); the opposite hand has 0 and 2/3
+    assert max(third[0].values()) == 3 and len(set(third[0]) & set(third[1])) == 1
+    assert 256 == 88 + 84 + 84
+
+    # Astra's trace (hers): first level of E8 x E8 and the torus, the sign, order 4
+    first, sign_trace = 480 + 24, 2 * (120 - 128) + 8
+    even = F(first + sign_trace, 2)
+    assert (first, sign_trace, even) == (504, -8, 248)
+    assert all((2 * fixed - even) % 4 == 0 for fixed in range(0, 249, 2))
+    # R11486: net copies with k lines of order 2
+    assert [gcd(4, 64 // 2**k) for k in range(7)] == [4, 4, 4, 4, 4, 2, 1]
+    # R11484: the balance of the D = 6 control
+    assert 1 + 3 * F(1, 3) == F(4 * 12, 24)
+
+    # R11521 to R11526: right side from the turn, eight bosons and eight partners
+    def start(turn, n, k):
+        a, b, c = (F(k * v, n) for v in turn)
+        spins = [(a + b + c) / 2, (a - b - c) / 2, (-a + b - c) / 2, (-a - b + c) / 2]
+        return sum(x % 1 * (1 - x % 1) for x in (a, b, c)) / 2 - sum(
+            x % 1 * (1 - x % 1) for x in spins
+        ) / 2
+
+    def total(turn, n):  # over the ways to close: class k with every b of the primitive pairs
+        units = sum(1 for u in range(1, n + 1) if gcd(u, n) == 1)
+        pairs = [k for k, b in product(range(n), repeat=2) if gcd(gcd(k, b), n) == 1]
+        return -sum(start(turn, n, k) for k in pairs) / units
+
+    dims = {
+        ((2, 0, 0), 2): 10,
+        ((2, 2, 2), 6): 4,
+        ((7, 1, 2), 6): 4,
+        ((2, 3, 3), 6): 4,
+        ((9, 3, 2), 8): 4,
+        ((10, 2, 4), 9): 4,
+        ((2, 2, 2), 4): 4,
+    }
+    assert all(total(t, n) == F(d - 2, 24) * psi(n) for (t, n), d in dims.items())
+    assert not any(start((1, 1, 2), 6, k) for k in range(6)) and total((1, 1, 2), 6) == 0
+    assert start((7, 1, 2), 6, 1) == F(-1, 6)
+    assert F(1, 6) / (F(1, 24) + F(1, 48) + F(1, 72) + F(1, 144)) == 2
+    by_order = {n: 2 + 24 / psi(n) for n in (2, 3, 4, 5, 6, 8, 9)}
+    assert by_order == {2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 8: 4, 9: 4}
+    # R11531: no zeros and still a class below zero
+    assert 1 + 3 * F(2, 3) - 6 * F(1, 3) == 1
+
+    # R11443: one line of order 3; (1 - g) on a plane of angle t has determinant 2 - 2 cos(2 pi t)
+    det = {F(1, 6): 1, F(1, 3): 3, F(1, 2): 4}
+    assert det[F(1, 6)] ** 2 * det[F(1, 3)] == 3
+    # R11441: anomaly of an SU(6): 12 and 30 against 42 from the 27 points of the double class
+    assert 12 + 30 - (12 + 15 * 2) == 0
+    # R11447: 5/3 in the first E8 and 1 in the other; bound for any daughter
+    assert F(5, 3) + 1 == F(8, 3) and F(5, 3) + 2 * F(1, 4) / F(2, 3) == F(29, 12)
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    chain, right, m52 = ((base / f"core_{n}.txt").read_text() for n in ("chain", "right", "m52"))
+    # R11484, R11487
+    found = re.findall(r"forces of the two E8: (\d+); fermions \+ (\d+), - (\d+)", chain)
+    assert found == [("160", "784", "784"), ("106", "676", "676"), ("88", "640", "640")]
+    six = chain.split("1500 random sets of 6")[1]
+    assert "own or inside: {0: 1500}" in six
+    # R11520, R11530
+    assert "failures of sum w E" in right and right.count("zeros -1") == 1
+    blocks = [b for b in right.split("== both")[1:]]
+    pairs = [
+        [
+            (row[0], int(row[1]))
+            for row in re.findall(r"\(False, .*?, '\d+', '\d+', '(\d+)'\) (\d+)", b)
+        ]
+        for b in blocks
+    ]
+    assert [sum(n for _, n in p) for p in pairs] == [18, 11, 6]
+    # R11444 to R11446: daughters at the ceiling
+    daughters = m52.split("### scan M52")[1].split("### scan second")[0]
+    assert "consistent classes of one line: 441" in daughters and 2 + 38 + 281 + 103 + 17 == 441
+    heads = daughters.split("== M52 line ")[1:]
+    assert len(heads) == 18 and all("N_b - N_f 48;" in h for h in heads)
+    free = Counter()
+    for h in heads[:17]:  # the last one is M52 itself, without a line
+        rows = re.findall(r"colour SU\(3\)\w+, weak SU\(2\)\w+: net \(3,2\) (-?\d+)", h)
+        free.update(abs(int(n)) for n in rows)
+    assert set(free) <= {1, 2, 5, 6} and 3 not in free
+    # R11451: 424 lines below the ceiling
+    counts = {
+        k: int(v)
+        for k, v in re.findall(
+            r"^   \((.*), (\d+)\)$", m52.split("summary:")[1].split("###")[0], re.M
+        )
+    }
+    assert sum(counts.values()) == 441 - 17 == 424
+    families = {k: v for k, v in counts.items() if "17/3" in k or "5/3" in k}
+    assert sum(families.values()) == 41 and all("no tachyon" not in k for k in families)
+    assert sum(v for k, v in counts.items() if "'5/3'" in k) == 5

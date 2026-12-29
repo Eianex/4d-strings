@@ -191,3 +191,7 @@ R11032 a R11039 quedan libres.
 - **`core-one` (R11053, R11054):** «solo la cuerda sin girar está bajo cero, total 1» es una frase sobre la manera de escribir la cuerda. La misma cuerda da total 3, 2 o 12. El cociente, 2, no cambia porque la cuenta es una identidad.
 - La condición da un techo, no una igualdad (R11040). Pedida a los dos lados, (0, 1, 1, 2)/4 desaparece (R11041).
 - La pregunta final de este informe tiene respuesta: el elemento izquierdo de M20 sí admite D = 6 sin taquiones (R11080).
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+**Corrección (`core-right`, R11522).** El total derecho 1 + 2 = 3 con 36 maneras cuenta compañeros libres con sus signos por separado. Con los estados que la supercuerda conserva, el total de un giro con supersimetría es 0. El cociente no cambia.

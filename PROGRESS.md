@@ -4,6 +4,83 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (decimoctava entrada) · La ley, dicha una sola vez: con cinco frases impuestas solo caben 10 y 4 dimensiones, y el 4 se deduce. Lo que no encaja es nuestra hipercarga
+
+**La idea.** La ley 26 → 10 → 4 estaba repartida en muchos resultados, algunos de cuerdas distintas. La hemos escrito como una sola cadena, para ver qué se pone a mano, qué sale y dónde se rompe. Todo es a primer orden salvo la energía de M52, a un lazo. Un autor por informe. Astra ha revisado la cadena y ha corregido cuatro puntos; van incluidos.
+
+**1. La cadena (R11480 a R11492).** Una cuerda cerrada tiene dos lados: el derecho lleva el espín y el izquierdo las cargas. Cada dirección del espacio cuesta 1/24 en cada manera de cerrar la cuerda, y hay 1 para gastar.
+
+1. Sin operación hay 1 manera: 24 ÷ 1 = 24, y D = 24 + 2 = 26.
+2. Con un signo hay 1 + 2: 24 ÷ (1 + 2) = 8, y D = 8 + 2 = 10.
+3. Con el signo y un tercio de vuelta hay (1 + 2) × (1 + 3): 24 ÷ 12 = 2, y D = 2 + 2 = 4.
+
+Lo que ponemos nosotros son cinco frases:
+
+| nombre | frase |
+|---|---|
+| Espín | el lado derecho es el de la supercuerda |
+| Una | actúa una sola operación, sobre las cargas E₈ × E₈ y un toro; en la derecha actúa con todo su orden |
+| Todo gira | giran todas las direcciones internas del lado derecho |
+| Peldaño | el signo es un paso propio: aparece solo al repetir la operación |
+| **Cero** | ninguna cuerda girada empieza bajo cero por el lado de las cargas |
+
+Con ellas, y si hay espacio, quedan **tres casos**:
+
+| D | operación | maneras | ¿llena el sitio? |
+|---|---|---|---|
+| 10 | el signo | 3 | sí, 8 × 3 = 24 |
+| 4 | media vuelta en los tres planos | 6 | no, 2 × 6 = 12 |
+| **4** | **el signo y un tercio en los tres planos** | **12** | **sí, 2 × 12 = 24** |
+
+- **D = 8 y D = 6 caen a mano**, sin mirar la materia ni pedir supersimetría.
+- **Por qué el 3.** Con D = 4 caben 12 maneras y el signo usa 3. Quedan 12 ÷ 3 = 4. Un primo nuevo p ocupa 1 + p, así que solo cabe el 3, y llena el sitio justo. Hay que pedir que el primo sea nuevo: si no, queda también la media vuelta.
+- **Salen solas dos cosas:** la materia es distinta de la antimateria en los dos casos de D = 4, y no hay supersimetría en el espacio. *Demostrado a mano, sin líneas de Wilson.*
+- **De los tres números solo el 4 se deduce.** El 26 y el 10 vienen con el tipo de cuerda. El 10 lo quita un hecho observado, que materia y antimateria son distintas.
+
+**Lo que quita la revisión de Astra.** El informe decía «hay tres familias, luego 2 × 3». Es demasiado. Lo que separa el tercio de la media vuelta es un número neto **impar** de copias de una misma partícula, y solo sin líneas o con cinco como mucho. Ver tres familias ligeras no obliga a eso. Otra condición, que la suma de fases de la operación sobre los 504 primeros estados sea impar, también quita la media vuelta, pero es una condición más y no un dato (R11488).
+
+**2. Dónde se rompe.**
+
+- **«Cero» no tiene causa en el tercer paso.** Sin ella hay cuerdas de **seis** dimensiones con el signo y el tercio, y sin taquión a ningún tamaño del toro: tres, construidas como control (R11484). La estabilidad no basta tampoco para fijar la dimensión.
+- **La hipercarga.** Con cargas enteras y color y fuerza débil separados, k_Y es al menos 17/3 en toda la clase. Según nuestra estimación, las fuerzas medidas piden cerca de 1,3 (R11491).
+
+**3. El otro lado de la cuerda (R11520 a R11534).** Sin supersimetría, el lado derecho tiene el mismo balance, exacto y para cualquier giro. En M52 sale el tercer paso al pie de la letra:
+
+1. bosones a los dos lados: 1 ÷ (1/24) = 24;
+2. SO(16) × SO(16): (1/2) ÷ (1/24 + 1/48) = 8;
+3. M52: (1/6) ÷ (1/24 + 1/48 + 1/72 + 1/144) = 2.
+
+Ese 1/6 es una energía real, la de la clase de la operación. **Pero es contabilidad y no elige nada:** se cumple para todo giro, también con D = 8 y D = 6. Además, M52 no cumple la frase «Peldaño», así que no es una cuerda de la cadena. *Demostrado; comprobado con fracciones exactas hasta el orden 24.*
+
+**4. M52 con líneas: el techo y nuestras fuerzas se excluyen en esta clase (R11440 a R11453).** Una línea de Wilson parte las fuerzas grandes. El toro de M52 admite una sola, de orden 3.
+
+| líneas de M52 | cuántas | tres familias con color y fuerza débil separados | taquión |
+|---|---|---|---|
+| nada girado bajo cero | 17 | **ninguna** | ninguna lo tiene |
+| algo girado bajo cero | 424 | 41, cinco con k_Y = 5/3 | **las 41 lo tienen** |
+
+En el techo, las tres familias solo aparecen con el color dentro de SU(6), y ahí k_Y no baja de 8/3. La causa se ve a mano: los antiquarks u y d solo se distinguen por cargas del otro E₈, y eso suma 1 a 5/3. *Lista completa con un solo programa. No es un teorema general: vale para una operación, una línea y fuerzas de nivel 1.*
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| el giro de la ley es (0, 1, 1, 2)/6 | en la cadena que llena el sitio es (0, 1, 1, 1)/3 con el signo |
+| «solo 10 y 4» era una frase sobre maneras de escribir | vuelve con otras hipótesis; habla de una cuerda con su operación, no de todas |
+| para quitar D = 8 hacen falta anomalías o supersimetría | no, si se aceptan Peldaño y Cero |
+| los órdenes 8, 9 y 11 son rivales del 2 × 3 | con Peldaño caen; el rival que queda es la media vuelta, de orden 4 |
+| tres familias no seleccionan el 3 | cierto en giros solo a la derecha con supersimetría; en la cadena, un número neto impar sí los separa, con los límites de arriba |
+| 1/72 y 1/144 como una sola cosa | tienen tres lecturas, de cantidades y cuerdas distintas: no se pueden sumar en una cadena (R11490) |
+| totales de energía del lado derecho con supersimetría, 1 + 2 = 3 | con los estados que la supercuerda conserva, el total es 0 (R11522) |
+| M52 falla con k_Y = 17/3 | eso supone cargas enteras; sin pedirlas, 8/3 |
+| el toro de M52 es del tipo Z₆-II, según nuestro encargo | es Z₆-I, con una sola línea; y su giro está publicado desde 2002 |
+
+**Lo que queda abierto.** La pregunta ahora es una: ¿hay una cuerda que cumpla «Cero», con tres familias y k_Y de 5/3 o menos? En la clase de M52, no. En marcha, sin conclusiones: `core-hyper`, esa misma pregunta en las hijas de M50; `core-min`, si la energía elige el techo; y `core-sixth`, qué es el 1/6 de M52.
+
+**Estado.** Candidatos, sin cambio: M43, el mejor situado, M30 y el equilibrio de M2. M50 y M52 siguen como laboratorios. Apartadas, como control: las tres cuerdas de seis dimensiones. Abiertas: las cinco hijas de M52 con k_Y = 5/3 y taquión, sin saber en qué acaban. Ninguna está viva.
+
+*Registro: 42 resultados nuevos (R11440 a R11453, R11480 a R11492 y R11520 a R11534) y notas en quince anteriores; ninguno cae. Detalle técnico: secciones 448 a 451 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (decimoséptima entrada) · Lo que se reparte es la energía −1 de la cuerda: una vibración que gira la devuelve y una quieta no. De ahí 24, 8 y 2. Y retiramos dos argumentos a favor del 3 que no aguantan
 
 **La idea.** Dividir 24 entre las maneras de cerrar la cuerda era una cuenta. Ahora se puede contar con energía, vibración a vibración, y se ve qué hace cada una. La condición de fondo sigue puesta por nosotros: que toda clase girada empiece en energía cero.

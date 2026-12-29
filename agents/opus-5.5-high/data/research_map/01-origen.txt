@@ -450,17 +450,25 @@ Las que caen tienen estados ligeros que notan el campo con carga entera; en la q
 Abierta, y es donde se trabaja ahora: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.
 Red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto.
 
-@m30|sextosusy|model|K|C|Modelo M30|tres familias; k_Y = 3; un up, un down y un leptón pesados; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021-R10024; agents/opus-5.5-high/reports/target-symmetry.md; R10184
-Candidato, y hoy el primero de la lista, porque da una sola familia pesada por su estructura. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido y no tiene equilibrio resuelto.
-Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, apunte a donde apunte el Higgs. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Los puntos probados anulan F solo hasta términos de cinco campos.
+@m30|sextosusy|model|K|C|Modelo M30|tres familias; k_Y = 3; un up, un down y un leptón pesados; ningún equilibrio resuelto|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021-R10024; agents/opus-5.5-high/reports/target-symmetry.md; R10184; agents/opus-5.5-high/reports/hidden-scale.md; R10260-R10262; agents/opus-5.5-high/reports/dilaton-target.md; R10309
+Candidato, y hoy el primero de la lista, porque da una sola familia pesada por su estructura. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.
+Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, apunte a donde apunte el Higgs. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Los puntos probados anulan F solo hasta términos de cinco campos. Su E₆ oculta no tiene materia, así que ningún campo la rompe, y daría supercompañeras unas cien mil veces más pesadas de lo que admite el Higgs (estimación). Romperla hace falta y no basta: una fuerza oculta sola no fija la intensidad de las demás.
 
-@m31|sextosusy|model|R|C|M31|tres familias; k_Y = 3; un up y un leptón pesados|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023
-En reserva: da top y tau directos y tiene menos parejas de más que M30, pero sus fuerzas fallan por unas 5 unidades.
+@m30e6|m30|condition|O|D|Romper la fuerza oculta E₆ de M30|dos maneras con orden 2 y cinco con orden 3|29 dic|agents/opus-5.5-high/reports/hidden-scale.md; R10267; agents/opus-5.5-high/reports/dilaton-target.md; R10309
+Abierto: hace falta un desplazamiento más. Los de orden 3 pueden dejar tres fuerzas de tres colores, o una de cinco y otra de dos.
+La lista de lo que puede quedar es completa. Lo que no dice es si la cuerda conserva sus tres familias. Tres fuerzas iguales actúan como una sola: bajan el peso de las supercompañeras a un valor posible, pero no fijan la intensidad de las fuerzas. Se está mirando.
+
+@pliego|sextosusy|question|O|M|Lo que pedimos a la próxima cuerda|tres condiciones y dos exámenes|29 dic|agents/opus-5.5-high/reports/charges-first.md; R10146; agents/opus-5.5-high/reports/hidden-scale.md; agents/opus-5.5-high/reports/dilaton-target.md; R10300; R10305
+Abierta: una simetría exacta que cambie el signo de W, dos fuerzas ocultas pequeñas y distintas, y una sola familia pesada por estructura.
+La primera protege al Higgs y al protón. Las ocultas: la menor, de tres a cinco colores; la mayor, con al menos tres parejas pesadas por cada color de diferencia; con esa simetría, los dos números impares. Después vienen dos exámenes: que las fuerzas medidas se junten donde lo digan las ocultas, y que algo calculado suba a cero la energía del vacío. Vale para la vía con supersimetría, que es una elección nuestra. Las condiciones sobre las fuerzas ocultas son estimaciones.
+
+@m31|sextosusy|model|R|C|M31|tres familias; k_Y = 3; un up y un leptón pesados|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023; agents/opus-5.5-high/reports/hidden-scale.md; R10260; R10263
+En reserva: da top y tau directos y tiene menos parejas de más que M30, pero sus fuerzas fallan por unas 5 unidades, también con las supercompañeras que daría su fuerza oculta E₆.
 Desplazamiento (0, 18, 23, 8, 15). Un solo juego de números supuestos en la cuenta de las fuerzas.
 
-@sexotras|sextosusy|model|R|C|Otras dos con un solo quark up pesado|k_Y = 11/3; (3, 10, 23, 8, 23) y (3, 10, 105, 8, 8)|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023
+@sexotras|sextosusy|model|R|C|Otras dos con un solo quark up pesado|k_Y = 11/3; (3, 10, 23, 8, 23) y (3, 10, 105, 8, 8)|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10021; R10023; agents/opus-5.5-high/reports/dilaton-target.md; R10308
 En reserva: en la primera la hipercarga falla por unas 15 unidades; en la segunda no se han ajustado las fuerzas.
-La primera da top y tau sin bottom; la segunda, solo top.
+La primera da top y tau sin bottom; la segunda, solo top. Tienen dos fuerzas ocultas distintas, de 5 colores y SO(10), y aun así no fijan la intensidad: a la mayor le falta materia y a la otra le sobra materia sin masa.
 
 @sexe8|sextosusy|class|A|C|La misma idea sobre E₈ × E₈ × E₆|1137 desplazamientos; 35 con tres quarks dobles netos|29 dic|agents/opus-5.5-high/reports/sixth-susy.md; R10020
 Apartada: ninguna de sus cuerdas tiene tres familias completas.
@@ -502,9 +510,9 @@ Son 16 de las 240 con tres familias, con dos contenidos conjugados.
 En reserva: las diez sin fuerza anómala protegen al protón de la vía rápida y una tiene equilibrio, pero falla en el charm, la vía lenta y los neutrinos. Las otras dos, apartadas.
 Recorridas todas las maneras de encender campos según las cargas que dejan, sin sorteos. La vía rápida del protón se prohíbe con una fuerza que ya está en la cuerda, y que sobra: con campos pequeños no se puede romper cerca de la escala de la cuerda. Un autor.
 
-@c56|su5su2|model|R|C|Cuerda 56 y las otras cuatro de su tipo|seis equilibrios; charm/top de 0,30 a 0,82; un número afinado|29 dic|agents/opus-5.5-high/reports/su5su2-b.md; R10080; R10083-R10087
+@c56|su5su2|model|R|C|Cuerda 56 y las otras cuatro de su tipo|seis equilibrios; charm/top de 0,30 a 0,82; un número afinado|29 dic|agents/opus-5.5-high/reports/su5su2-b.md; R10080; R10083-R10087; agents/opus-5.5-high/reports/hidden-scale.md; R10264; R10265
 En reserva: es la mejor de los tres bloques. Tiene un par de Higgs, ningún triplete sin masa y tres familias, y falla en el charm, la vía lenta del protón y los neutrinos.
-Energía menor que 10⁻¹²³ con términos de hasta seis campos. El charm y el strange estaban reservados como prueba y fallan en los seis puntos. Dos de los tres octetos de más pesan pronto y el tercero necesita diez campos. Las fuerzas se juntan en tres de los seis si se eligen dos masas, lo que no predice nada. Coeficientes sorteados de tamaño uno.
+Energía menor que 10⁻¹²³ con términos de hasta seis campos. El charm y el strange estaban reservados como prueba y fallan en los seis puntos. Dos de los tres octetos de más pesan pronto y el tercero necesita diez campos. Las fuerzas se juntan en tres de los seis si se eligen dos masas, lo que no predice nada. Coeficientes sorteados de tamaño uno. Su fuerza oculta de tres colores daría supercompañeras de 10¹² a 2·10¹³ GeV (estimación): es la que más se acerca, pero entonces las fuerzas fallan entre 3,4 y 5,3.
 
 @c55|su5su2|model|R|C|Cuerda 55 y las otras cuatro de su tipo|202 conjuntos de cargas buenos de 135 487|29 dic|agents/opus-5.5-high/reports/su5su2-b.md; R10080; R10082; R10083
 En reserva: por cargas tiene las mismas virtudes que la 56 y las mismas pegas. No se ha buscado su equilibrio.

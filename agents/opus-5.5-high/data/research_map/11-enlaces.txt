@@ -408,3 +408,16 @@
 ~masaproton|x16379c1|la que esquiva el choque
 ~m14c61|relacion|de aquí sale la cuenta
 ~m14c61|masaproton|qué pasa al romper la supersimetría
+~cargas43|relacion|la misma cuenta, en 43 cuerdas
+~cargas43|z4rmeta|la salida para el Higgs
+~cargas43|c27|la primera si se vuelve a esta familia
+~pliego|z4rmeta|primera condición
+~pliego|dosocultas|segunda condición
+~pliego|m30|tercera condición: la que ya cumple
+~pliego|cargas43|de dónde sale la primera
+~m30e6|escalaoc|por qué hay que romperla
+~m30e6|unaconstante|la vía si queda partida en tres
+~escalaoc|c56|la que más se acerca
+~dosocultas|sexotras|dos fuerzas distintas, pero no las que hacen falta
+~dosocultas|z4rmeta|juntas piden números de colores impares
+~escalaoc|indiceoculto|la misma fuerza, vista por sus simetrías

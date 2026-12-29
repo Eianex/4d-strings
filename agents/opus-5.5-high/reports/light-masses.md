@@ -2,6 +2,8 @@
 
 # ¿Pueden venir las masas pequeñas de la ruptura de la supersimetría?
 
+> **Nota (integración 53, 29 de diciembre de 2026).** El tope de 5·10¹¹ GeV para m_S supone que por debajo solo está el Modelo Estándar (R10268, [hidden-scale.md](hidden-scale.md)). No se ha calculado si las parejas ligeras de M14 lo moverían.
+
 > **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10220 a R10229. Recontado desde los datos: 348 caracteres, 40, 4; en M1, 0 de 80 y 53 de 80. **Precisión sobre 16379E18B17C, carácter 1:** por clases, el intercambio de d cuesta allí una potencia de m_S/M, igual que en la clase 61. Que quede siete órdenes por debajo del límite es una estimación para el quark up más ligero, con vevs de 0,2; no es una regla.
 
 Tarea `light-masses`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10220 a R10229 (R10230 a R10239 libres). Sin PR. Un autor, sin revisar.

@@ -2,6 +2,8 @@
 
 # TARGET-SYMMETRY: la simetría que debe sobrevivir, y de dónde puede salir
 
+> **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10180 a R10192. La simetría A es un **resultado**, no un modelo «vivo». M6 sigue **apartado** con ella, porque le sobra una ecuación (R7442). S1 y S3 se llaman ahora M30 y M31. Repetidos al integrar `target_symmetry_algebra.py` y `target_symmetry_right.py`: mismos números. `sixth-susy` ya está integrada.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10180 a R10192. Rama `opus-5.5-high/target-symmetry`. Sitios 1 y 2.
 
 ## 1. Resultado

@@ -2,6 +2,8 @@
 
 # ¿Pueden venir las masas pequeñas de la ruptura de la supersimetría?
 
+> **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10220 a R10229. Recontado desde los datos: 348 caracteres, 40, 4; en M1, 0 de 80 y 53 de 80. **Precisión sobre 16379E18B17C, carácter 1:** por clases, el intercambio de d cuesta allí una potencia de m_S/M, igual que en la clase 61. Que quede siete órdenes por debajo del límite es una estimación para el quark up más ligero, con vevs de 0,2; no es una regla.
+
 Tarea `light-masses`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10220 a R10229 (R10230 a R10239 libres). Sin PR. Un autor, sin revisar.
 
 M14 = 40658D881442, M1 = 551D40AD725A, M30 = giro (1/6,1/6,1/3) con desplazamiento (0,23,37,3,15). «Vev» = campo neutro encendido. «W» = superpotencial. «m_S» = masa de las supercompañeras. M = 4·10¹⁷ GeV, la escala de cuerdas. «Clase 61» = la simetría R de orden 3 de M14 que protege el protón. «Pareja extra» = pareja de más, fuera de las tres familias. λ' = acoplo Q d L, rompe el número leptónico. λ'' = acoplo u d d, rompe el bariónico.

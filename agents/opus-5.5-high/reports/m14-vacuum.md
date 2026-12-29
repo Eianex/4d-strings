@@ -2,6 +2,8 @@
 
 # M14: el protón se puede proteger del todo, pero entonces faltan masas
 
+> **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10120 a R10129. **Corregido (R10223, [light-masses.md](light-masses.md)):** «basta que esa pareja L pese más de unos 10¹² GeV» vale solo para QQQL. Al romperse la supersimetría vuelve también udd, y el intercambio de un escalar d es más peligroso. Recontado desde los datos: 489 caracteres, ninguno con (3, 3, 3). En el conjunto de 22 vevs la matriz de leptones está completa solo mientras dos parejas L siguen ligeras.
+
 Tarea `m14-vacuum`, `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10120 a R10129 (R10130 a R10139 libres). Sin PR. Un autor, sin revisar.
 
 M14 = 40658D881442, M1 = 551D40AD725A, M2 = 0D0A9B9832EE. «Vev» = campo neutro encendido. «Clase 61» y «clase 69» = las dos simetrías R de orden 3 que señaló R8261. «Pareja extra» = pareja de más, fuera de las tres familias; M14 tiene 14 (3 Q, 6 d, 3 L, 2 e). «Masa de W» = masa que sale del superpotencial, grande. «Masa de K» = la que solo aparece al romper la supersimetría, del tamaño m_S de las supercompañeras.

@@ -1,5 +1,7 @@
 # Por qué ningún vacío realiza la protección automática, y el caso que sí sale
 
+> **Nota (integración 52, 29 de diciembre de 2026).** R8440 vale para k_Y = 5/3, el nivel de A2³: su 4t = 0 es la primera fila de una tabla con siete niveles (R10180, [target-symmetry.md](target-symmetry.md)).
+
 Tarea `relations-3`, `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs propuestos R8440 a R8452; solo propuestas. Continúa [relations-2.md](relations-2.md) y corrige una frase suya (sección 1).
 
 > **Correcciones del 27 de diciembre de 2026 (integración 30).**

@@ -1,0 +1,70 @@
+== exact
+no operation: T = 24, 264, 504 for s = 24, 16, 8, so forces T - s = ['0', '248', '496'] in D = 26, 18, 10
+order 2, s = 8: T(sign) = -8 + ['16', '512'] for a state at -1/2, -1
+   forces = (504 + T)/2 - 8 = 240 + 8 per state at -1/2
+order 3, s = 2: T(third) = 9 + [81, 243, 729] for a state at -1/3, -2/3, -1 (each of the 27 points)
+  cusp unturned (width 1): H = [ 1.+0.j -1.-0.j -5.-0.j -1.-0.j 11.-0.j 24.-0.j -5.-0.j]  first coefficient (-1-0j) ; the string with nothing below zero: [ 1.+0.j  1.+0.j -0.-0.j -2.-0.j]
+  cusp sign x third (width 6): H = [-0.+0.j  1.+0.j  4.-0.j  9.-0.j 16.-0.j 24.-0.j 36.-0.j]  first coefficient 0.57735j ; the string with nothing below zero: [0.  +20.78461j 0. +124.70766j 0. +498.83063j 0.+1621.19956j]
+  cusp third (width 3): H = [  0.  +0.j         1.  -0.j         2.5 +4.330127j  -4.5 +7.794229j
+ -11.  -0.j       -12. -20.78461j   22.5-38.971143j]  first coefficient (-0.5+0.288675j) ; the string with nothing below zero: [ 0.  -5.19615j 13.5 -7.79423j 27. +15.58846j -0. +62.35383j]
+  cusp sign (width 2): H = [  0.-0.j   1.-0.j   4.-0.j   1.-0.j -16.-0.j -24.-0.j   4.-0.j]  first coefficient (-1-0j) ; the string with nothing below zero: [  4.+0.j   8.+0.j  -0.+0.j -24.-0.j]
+  T(sign x third) with nothing below zero: 1.0000000000000009
+== ten
+strings of D = 10 with the sign: forces, left states at -1/2 (tachyons), 240 + 8 n
+   SO(16) x SO(16) 240 0
+   (E7 x SU(2))^2 272 4
+   SO(16) x E8 368 16
+   SO(32) 496 32 (n by hand: vectors of norm 1 in the shifted lattice; the exchange of two E8 has one vacuum at -1 + 8/16)
+   SO(24) x SO(8) 304 8 (n by hand: vectors of norm 1 in the shifted lattice; the exchange of two E8 has one vacuum at -1 + 8/16)
+   U(16) 256 2 (n by hand: vectors of norm 1 in the shifted lattice; the exchange of two E8 has one vacuum at -1 + 8/16)
+   E8 at level 2 248 1 (n by hand: vectors of norm 1 in the shifted lattice; the exchange of two E8 has one vacuum at -1 + 8/16)
+== stored
+forces added by one state below zero at every fixed point: sign x third at -j/6: {1: '6', 2: '24', 3: '54', 4: '96', 5: '144'} ; third at -j/3 with sign: {(1, 1): '30', (1, -1): '24', (2, 1): '66', (2, -1): '96'} ; sign at -j/2, no phase under the third or some: {(1, 1): '2', (1, 0): '3', (2, 1): '88', (2, 0): '84'}
+pairs of order 6 with the turn (2, 2, 2)/6: 64 ; forces = 84 + sum in 64 ; with states below zero in the class of the sign 46 ; nothing below zero 2 ; with 84 forces 2
+   failures []
+classes 705 ; forces = 84 + sum over states below zero in 705 ; with none below zero 186
+   forces 108 states (class, j, sign): number {(1, 1, 1): 4} classes 35
+   forces 108 states (class, j, sign): number {(1, 2, 1): 1} classes 22
+   forces 108 states (class, j, sign): number {(2, 1, -1): 1} classes 35
+   forces 114 states (class, j, sign): number {(1, 1, 1): 1, (1, 2, 1): 1} classes 45
+   forces 114 states (class, j, sign): number {(2, 1, 1): 1} classes 80
+   forces 120 states (class, j, sign): number {(1, 1, 1): 2, (2, 1, -1): 1} classes 45
+   forces 132 states (class, j, sign): number {(1, 1, 1): 4, (1, 2, 1): 1} classes 19
+   forces 156 states (class, j, sign): number {(1, 1, 1): 3, (1, 3, 1): 1} classes 7
+   forces 156 states (class, j, sign): number {(1, 1, 1): 8, (2, 1, -1): 1} classes 7
+   forces 162 states (class, j, sign): number {(1, 2, 1): 2, (2, 1, 1): 1} classes 7
+   forces 162 states (class, j, sign): number {(2, 1, -1): 2, (2, 1, 1): 1} classes 7
+   forces 174 states (class, j, sign): number {(2, 1, 1): 3} classes 3
+   forces 240 states (class, j, sign): number {(2, 1, 1): 3, (2, 2, 1): 1} classes 1
+   forces 84 states (class, j, sign): number {} classes 186
+   forces 90 states (class, j, sign): number {(1, 1, 1): 1} classes 121
+   forces 96 states (class, j, sign): number {(1, 1, 1): 2} classes 85
+as one Wilson line: forces = (parent + 12)/3 + mean over fixed points of the added ones, in all 705
+   equal to (parent + 12)/3 <=> nothing below zero at any fixed point: True ; strings with nothing below zero: 53 ; their forces from 32 to 62 ; fewest of all 32 with nothing below: [True, True, True, True, True, True, True]
+== two
+two-line strings with three families: 112 ; nothing below zero and forces = (parent + 12)/3 in all; (forces, parent, group): strings
+   (26, 66, 'A1+A1+A2') 36
+   (28, 72, 'A1+A1+A1+A2') 20
+   (30, 78, 'A1+A1+A1+A1+A2') 5
+   (30, 78, 'A1+A2+A2') 13
+   (32, 84, 'A1+A1+A1+A1+A1+A2') 5
+   (32, 84, 'A1+A1+A2+A2') 20
+   (34, 90, 'A1+A1+A1+A1+A1+A1+A2') 10
+   (34, 90, 'A1+A1+A1+A2+A2') 3
+== lattice
+exp(2 pi i Y): classes of charge 108, forces 170
+   largest coefficient of the series (must not be positive): -0.3333; bound without states below zero: 18.000 forces; sum of all: 170.000
+   forces added, by power of the operation: {0: 90.18, 1: 11.88, 2: 15.03, 3: 8.0, 4: 15.03, 5: 11.88}
+   (power, left energy, forces added by each): states {(0, '-1/3', 1.67): 54, (1, '-1/6', 0.33): 36, (2, '-1/3', 1.67): 9, (3, '-1/2', 2.0): 4, (4, '-1/3', 1.67): 9, (5, '-1/6', 0.33): 36}
+M51: classes of charge 108, forces 92
+   largest coefficient of the series (must not be positive): -0.3333; bound without states below zero: 18.000 forces; sum of all: 92.000
+   forces added, by power of the operation: {0: 20.04, 1: 7.95, 2: 15.03, 3: 8.0, 4: 15.03, 5: 7.95}
+   (power, left energy, forces added by each): states {(0, '-1/3', 1.67): 12, (1, '-1/2', 3.0): 1, (1, '-1/6', 0.33): 15, (2, '-1/3', 1.67): 9, (3, '-1/2', 2.0): 4, (4, '-1/3', 1.67): 9, (5, '-1/2', 3.0): 1, (5, '-1/6', 0.33): 15}
+M30: classes of charge 108, forces 118
+   largest coefficient of the series (must not be positive): -0.3333; bound without states below zero: 18.000 forces; sum of all: 118.000
+   forces added, by power of the operation: {0: 25.98, 1: 15.9, 2: 12.99, 3: 15.96, 4: 12.99, 5: 15.9}
+   (power, left energy, forces added by each): states {(0, '-1/3', 1.33): 12, (0, '-1/3', 1.67): 6, (1, '-1/3', 1.33): 6, (1, '-1/6', 0.33): 24, (2, '-1/3', 1.33): 6, (2, '-1/3', 1.67): 3, (3, '-1/3', 1.33): 12, (4, '-1/3', 1.33): 6, (4, '-1/3', 1.67): 3, (5, '-1/3', 1.33): 6, (5, '-1/6', 0.33): 24}
+M31: classes of charge 108, forces 118
+   largest coefficient of the series (must not be positive): -0.3333; bound without states below zero: 18.000 forces; sum of all: 118.000
+   forces added, by power of the operation: {0: 25.98, 1: 15.9, 2: 12.99, 3: 15.96, 4: 12.99, 5: 15.9}
+   (power, left energy, forces added by each): states {(0, '-1/3', 1.33): 12, (0, '-1/3', 1.67): 6, (1, '-1/3', 1.33): 6, (1, '-1/6', 0.33): 24, (2, '-1/3', 1.33): 6, (2, '-1/3', 1.67): 3, (3, '-1/3', 1.33): 12, (4, '-1/3', 1.33): 6, (4, '-1/3', 1.67): 3, (5, '-1/3', 1.33): 6, (5, '-1/6', 0.33): 24}

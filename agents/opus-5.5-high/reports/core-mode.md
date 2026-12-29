@@ -185,3 +185,9 @@ Buscar un álgebra de la superficie con las tres clases W, A y Ā en la que W ba
 ## Nota al integrar (29 de diciembre, integración 58)
 
 R10709, R10713 y R10714 siguen libres. La parte 5 pedía saber si los fantasmas de un álgebra de orden tres pueden bajar la clase W: con fantasmas libres, no (R10749, `core-order3.md`).
+
+## Nota al integrar (29 de diciembre, integración 59)
+
+- El campo cúbico no hay que ponerlo a mano: es la carga común de los tres planos internos (R10782).
+- El signo menos de A − Ā no es un defecto. Los escalares se cancelan en todos los niveles, y la combinación cuenta materia menos antimateria (R10785).
+- La pérdida del gravitón (R10712) es de la construcción congelada. En la cuerda cerrada, el gravitón y la materia de 1/6 están juntos (R10788).

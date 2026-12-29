@@ -4,6 +4,67 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (duodécima entrada) · La ley 26 → 10 → 4 se escribe ya a partir de tres hechos observados, y llega a 4 sin pedir supersimetría. Sigue sin causa el giro que usa a la vez el 2 y el 3
+
+**La idea.** Hasta hoy la ley era una cuenta con un giro puesto a mano. Ahora empieza en cosas que se ven: hay electrones, hay quarks, y la materia no es igual a la antimateria. Con eso y una cuerda cerrada salen 26, 10 y 4. **No es todavía una ley completa.** Los datos se midieron en un mundo de cuatro dimensiones, así que dicen que las dos cosas van juntas, no por qué. Y el último detalle, partir la energía en 1/72 y 1/144, sigue pidiendo una elección nuestra.
+
+Un autor por informe, sin revisión externa. Al integrar se han repetido los programas de los cinco informes y dan lo mismo.
+
+**1. La ley, por pasos.**
+
+1. **Una cuerda cerrada.** Cada dirección debe 1/24 y la primera vibración cuesta 1. D = 2 + 24 = **26**.
+2. **Hay electrones.** Al dar una vuelta entera cambian de signo. Eso es una operación de orden 2, y 24 vibraciones corrientes no la tienen. Un lado de la cuerda recibe un compañero por vibración: la deuda pasa a 1/24 + 1/48, el coste a 1/2, y quedan 8 direcciones. D = 2 + 8 = **10**.
+3. **Hay quarks.** No caben en ese lado. El color, la fuerza débil y la hipercarga piden allí 6 + 2,5 + 1,5 = **10 unidades, y hay 9**. El otro lado se queda con sus 24 (R10844). En más de cuatro dimensiones hay todavía menos sitio.
+4. **La materia es distinta de la antimateria de igual mano.** En 10 y en 6 dimensiones no puede serlo. En 8 lo impiden los quarks. Queda D = **4**: 2 direcciones que vibran y 6 internas, que forman 3 planos (R8220, R10729).
+5. **El reparto fino.** Los tres planos giran 1/6, 1/6 y 1/3, y la deuda por dirección se lee como 1/24 + 1/48 + 1/72 + 1/144. Este giro **lo elegimos**.
+
+La cuenta del tercer paso cierra en el punto 4: (1/2) ÷ 3 = 1/6, y (1/6) ÷ (1/24 + 1/48 + 1/48) = 2. Es una comprobación. Al repartir la carga común entre dos direcciones ya se ha usado que son dos.
+
+| | impuesto | deducido | contraejemplo o límite |
+|---|---|---|---|
+| paso 2 | que el espín del electrón nazca en la superficie de la cuerda | un lado baja a 8 | ninguno conocido en cuerdas cerradas a acoplo débil |
+| paso 3 | fuerzas dentro de la cuerda cerrada | el otro lado se queda en 24 | no cubre D-branas ni acoplo fuerte |
+| paso 4 | el dato, y que no sobren partículas raras con color de una sola mano | D = 4 | si solo se pide que las dos manos sean distintas, hay cuerdas de 6 y de 10 (R8382, R8383) |
+| paso 5 | orden seis y un estado sin masa concreto, o bien el vacío más bajo | los ángulos y 1/72 + 1/144 | hay cuerdas de 4 dimensiones con materia de una mano y solo el 2 |
+
+**La escalera acaba ahí (R10780).** La regla de los pasos solo admite el 2 y el 3, una vez cada uno: 1, luego 1 × 2, luego 1 × 2 × 3. *Identidad exacta.* No explica por qué hay que usar los dos. Con el 3 solo saldrían 8 dimensiones.
+
+**2. Sin supersimetría.** No la vemos en la naturaleza, así que importa saber dónde se usa.
+
+- **Los pasos 1 a 4 no la usan** (R10909). *Demostrado a mano sobre resultados anteriores.*
+- **El paso 5 tampoco la necesita. Este resultado es de Astra (R2454).** Pide un giro de orden seis, un estado sin masa que gaste una vibración positiva, y materia distinta de su antipartícula. Entonces solo queda (1/6, 1/6, 1/3). El orden seis y ese estado siguen puestos a mano: ese estado no es el quark, y ninguna condición de consistencia lo exige.
+- **¿Hay algo observado detrás?** Un Higgs ligero casi basta: si nace en el sector girado, sin momento interno ni vibraciones de bosón, su coste es 1/6 salvo con medias vueltas (R10911). El hueco es que puede nacer en otro sitio, como los de M27 que más bajan. Que no tenga masa es además una suposición: sin supersimetría, la primera corrección cuántica se la da.
+- **Lo que se pierde:** ya no toda la materia cuesta 1/6. Lo paga el Higgs, y solo si une dos partículas que vienen de la misma mitad de la cuerda (R10903). En M27 ocurre siempre. En el modelo 610, siete de los ocho contactos directos del quark up usan un Higgs que no gasta nada (R10906). Ahí la regla falla.
+- El fermión sin masa no fija por sí solo el número de direcciones: su energía es cero gire como gire (R10900).
+
+**3. El tercer paso, entero en una cuerda (R10800 a R10812).** Hay dos cuerdas consistentes con vacío −1/6 en los dos lados.
+
+- **Qué es el estado de 1/6 por los dos lados.** En la cuerda E₈ × E₈ × E₆ son 72 estados con color y fuerza débil, de una sola mano: **materia**. No hay que añadir nada para que distinga izquierda de derecha. En la que permuta once planos A₂ el mismo estado es neutro o viene con su reflejo.
+- **La gravedad está.** El gravitón vive en el sector sin girar y la materia de 1/6 en el girado, dentro de la misma cuerda (R10788). Lo que la perdía era la versión recortada de la entrada anterior.
+- **Primer desajuste: el 2 hace dos trabajos distintos.** Las cuentas 24, 8 y 2 se leen en el lado izquierdo. En el derecho la parte de orden 2 del giro da vacío 0, y no −1/2. El 2 que trajo los fermiones es otro.
+- **Segundo desajuste: las familias.** Con cargas enteras el número neto es cero, y en un solo bloque salen 18. No tres.
+
+**4. Las direcciones quietas pueden ser grandes; no que lo sean (R10860 a R10865).** El plano que no gira tiene 48 tamaños libres. Los que giran solo a la derecha, ninguno. Pero nada de lo mirado impide que el plano quieto sea pequeño: que haya crecido pide una expansión inicial, y eso es historia del universo. Otro argumento conocido, el de los choques entre cuerdas, permite 3 direcciones de espacio en cualquier paso. El nuestro permite 25, luego 9, luego 3. Coinciden solo en el tercero, y no sabemos por qué.
+
+**5. Correcciones.**
+
+| decíamos | es |
+|---|---|
+| hace falta que gire solo el lado derecho (`core-complete`) | no: M1 gira los dos y tiene cuatro dimensiones, gravedad y tres familias (R10840). Es una clase útil |
+| el tercer paso no distinguía D = 4 de D = 6 (`core-order3`) | sí, si gira solo la derecha: en 6 no existe la red (R10789) |
+| hay que añadir un «campo cúbico» (`core-mode`) | ya estaba: es el giro común de los tres planos (R10782) |
+| para ser grande, una dirección necesita movimiento libre en todos los sectores (`core-two`) | solo para ser un espacio uniforme; un cono también puede ser enorme (R10862) |
+| sin desplazamiento no hay diferencia de manos (R7922) | solo para las cargas de la red fija (R10811) |
+| al menos 18 hijas de M43 con un solo quark up pesado | 19: el archivo tenía razón y el informe contó una con otra paridad (R10662) |
+
+**Números elegidos y reproducidos.** Elegidos: la cuerda cerrada, el orden seis y un estado sin masa. Usados como datos: electrones, quarks y materia distinta de antimateria. Reproducida como predicción: ninguna medida.
+
+**Estado.** M1 vuelve a abierta, como laboratorio; su problema con los neutrinos sigue. La cuerda E₈ × E₈ × E₆, abierta. La permutación de once planos, en reserva. M43, M30 y M2, sin cambio.
+
+**Cómo se sigue.** ¿Qué se notaría en la naturaleza si 1/48 no estuviera partido en 1/72 y 1/144? Si nada lo nota, la ley termina en el paso 4 (`core-split`). Y buscar tres familias rompiendo el intercambio de los dos bloques (`core-families`). Las dos en marcha, sin conclusiones.
+
+*Registro: 62 resultados nuevos (R10780 a R10793, R10800 a R10812, R10840 a R10849, R10860 a R10871 y R10900 a R10912) y notas en otros doce. Detalle técnico: secciones 411 a 416 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (undécima entrada) · La ley 26 → 10 → 4, leída en fuerzas: el 2 separa la débil, el 3 separa el color, y los dos juntos son la hipercarga. Faltan las tres familias
 
 **La idea.** El trabajo cambia de centro. Desde hoy todos los puestos buscan una ley física que construya las cuerdas de 26, 10 y 4 dimensiones con los primos 2 y 3. Tenemos cuatro piezas. La primera es una regla que da los cuatro términos de energía. La segunda dice qué partícula es la excitación de 1/6. La tercera ata las cuatro dimensiones a un hecho observado. La cuarta es la más bonita: la operación que da esas energías deja como fuerzas la débil y el color, y es la hipercarga conocida. **Todavía no es una ley.** El giro lo ponemos nosotros, y en la cuerda donde todo esto ocurre no salen tres familias.
@@ -58,7 +119,7 @@ Ese elemento es exp(2πiY), con Y la hipercarga conocida. El campo que siente lo
 - **M42 y M41, apartadas.** La condición de equilibrio D = 0 tiene una parte que solo mira las cargas y otra por cada fuerza oculta. Los informes miraban la primera. Con las dos, una fuerza de más sigue entera y prohíbe las masas pequeñas de los neutrinos (R10642). Además, el charm queda obligado a pesar como el top (R10561). *Comprobado con dos programas de la misma línea.*
 - **M43, primera de las tres candidatas, como laboratorio.** Hay conjuntos de campos que dan a la vez fuerzas y protón (R10580), pero tienen el mismo defecto: en el conjunto final D no es cero. Así que **fuerzas y protón juntos no está establecido**. Los conjuntos que sí cumplen D = 0 pueden tener un solo tamaño libre, y entonces las fuerzas fallan por 1,76; se tolera 0,5 (R10645, R10646).
 - **La regla de las copias (R10562).** Dos quarks up iguales que vienen del mismo sitio de la cuerda no se separan con un desplazamiento más: se quedan los dos o se van los dos. Una hija solo puede sustituirlos.
-- **Hijas de M43 (R10661 a R10663).** Al menos 18 tienen un solo quark up pesado. Falta casi todo, y lo primero es la condición D = 0 completa.
+- **Hijas de M43 (R10661 a R10663).** Diecinueve tienen un solo quark up pesado. Falta casi todo, y lo primero es la condición D = 0 completa.
 
 En una línea cada una: **M45** sigue en reserva, con sus salidas cerradas (R10623, R10647); en sus hermanas hay 359 con la fuerza oculta limpia, y las 52 examinadas no tienen la simetría buscada (R10620, R10624). **M46 y M47**, nuevas, tienen un solo quark pesado, pero ninguna paridad deja romper B − L (R10680); quedan como madres. **C1**, hija de M46, queda abierta, con 88 estados de carga fraccionaria (R10681). El plano de 1/3 puede crecer sin freno en M30, M31, M42 y M44; en M36 y M41, no por los campos mirados (R10726, R10727).
 

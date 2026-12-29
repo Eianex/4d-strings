@@ -231,3 +231,8 @@ Quitar la hipótesis 4 como dato. Pregunta concreta: en la cuerda de A₂¹¹ co
 ## 10. Comprobaciones hechas
 
 `scripts/core_two.py` (turns, sectors, lattice, labs), salida en `data/core_two.txt`; `ruff` limpio. No ejecuté pytest ni Lean. En la red de A₂¹¹ se comprueba que es entera, par, de determinante 1 y que el giro la conserva.
+
+## Nota al integrar (29 de diciembre, integración 59)
+
+- Secciones 1 y 4, corregidas por `core-large`: no hace falta que el movimiento exista en todos los sectores para que una dirección pueda ser grande. Un plano que gira igual en los dos lados puede serlo, como un cono con punta (R10862). La frase vale para espacio uniforme. El D = 4 de este informe no depende de eso.
+- «Grandes» quiere decir que pueden serlo. El tamaño pide una expansión inicial (R10863, R10865).

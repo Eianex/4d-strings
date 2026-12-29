@@ -168,3 +168,8 @@ El tres útil para la materia es el primero.
 **Siguiente paso.** Dejar las álgebras nuevas y estudiar las 8 unidades que faltan. Buscar todos los conjuntos de tres funciones que se combinen con W, A y Ā de forma invariante, con energía −1/3 junto a W y 0 junto a A y Ā. Es un problema modular finito. Si la solución es única, el interior de carga 9 estaría deducido y no elegido. No está hecho.
 
 El ajuste de niveles, por sí solo, no elige entre D = 4 y D = 6. Con la izquierda a −1/6, las dos derechas (−1/6 y −1/3) difieren en múltiplos de 1/6, que es lo que permite un giro de orden seis.
+
+## Nota al integrar (29 de diciembre, integración 59)
+
+- La prueba final decía que D = 4 y D = 6 pasaban todo. Un giro solo a la derecha las separa: el de D = 6 no cabe en ninguna red (R10789) y el de D = 4 sí (R10790). Es una clase útil, no una condición: M1 también gira a la izquierda (R10840).
+- La solución única que se esperaba para completar W, A y Ā existe, y es la supercuerda de diez dimensiones (R10783).

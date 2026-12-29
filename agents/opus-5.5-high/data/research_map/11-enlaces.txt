@@ -496,3 +496,13 @@
 ~m49|x551D40|los mismos niveles, 2, 2 y 10/3
 ~leyfuerzas|nfamilias|la pregunta de fondo
 ~leyreglas|m30|permite una vía que su hija prohíbe
+~m50|fso16|una versión suya de cuatro dimensiones
+~m50|m48|otra manera de tener tres familias
+~leyd6|m20|el mismo lado izquierdo
+~leyd6|leydos|lo que no pueden tener
+~leytorres|leycuerda|la cuenta se hace en esta cuerda
+~leytorres|leypasos|los mismos cuatro números, leídos en los estados
+~leytorres|leydoslados|la otra lectura: aquí suman, allí se cancelan
+~leyescritura|leycuerda|tres maneras de escribir esta cuerda
+~leyescritura|leymaneras|esa cuenta depende de la escritura
+~leydos|d4quarks|la misma regla, contada desde los quarks

@@ -24,6 +24,7 @@ Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10880 a R10891, s
    - lo neutro, como el espacio: **0**.
 3. **Los dos lados dan el mismo número de pasos.** Una potencia que actúa solo a la izquierda no rompe nada: devuelve las 480 cargas de E8 × E8. En la cuerda de orden 12, la que actúa solo a la derecha devuelve las 4 supersimetrías. Si se quitan esos pasos vacíos, 6 a la izquierda obliga a **6 a la derecha**.
 4. **Quedan dos giros,** (1/6, 1/6, 1/3) y (1/6, 1/3, 1/2). El primero tiene dos planos para Q. El segundo, uno.
+   *Corrección del 29-12-2026, integración 61 (`core-check`, R11003):* en la red E6 los dos giros son **la misma cuerda**: iguales estados, masas y cargas. El segundo da otra cuerda solo en A2 + D4. «Dos planos para Q» es de la escritura.
 5. **Dos Q iguales sin girar** eligen el primero. Con él vienen 1/72 y 1/144.
 
 **Respuesta a la pregunta decisiva.** El elemento exp(2πiY) **sí** obliga al giro a tener orden 6, con esta hipótesis exacta: *un solo generador, sin giro izquierdo; ese elemento en los dos bloques E8; y que las fuerzas finales sean justo las que él deja, SU(6) × SU(3) × SU(2) en cada bloque.* **Las cargas observadas solas no obligan.** Hay cuerdas con tres familias y otro elemento a la izquierda: M20 y M21 giran con orden 3.
@@ -132,6 +133,8 @@ La primera mitad y que las copias sean distintas están comprobadas en los térm
 
 **Las dos cuerdas de orden 6.**
 
+*Corrección del 29-12-2026, integración 61 (`core-check`, R11003):* léase «las cuerdas de orden 6 en las redes E6 y A2 + D4».
+
 | | (1, 1, 2)/6 | (1, 2, 3)/6 |
 |---|---|---|
 | Red derecha | E6 | A2 + D4 |
@@ -154,6 +157,7 @@ Ninguno de los dos es un hecho medido. Se ven familias repetidas; no se ve si do
 
 1. Todas estas cuerdas tienen energía cero: hay supersimetría. No hay pendiente entre ellas.
 2. El vacío del sector 1 ni siquiera es propio de la cuerda. La misma cuerda tiene −1/6 escrita con orden 6 y −1/12 escrita con orden 12.
+   *Corrección del 29-12-2026, integración 61 (`core-check`, R11003):* y 0 escrita con (1, 2, 3)/6. Tampoco a orden 6 es una propiedad de la cuerda.
 3. A temperatura baja gana quien tenga más campos ligeros. Con la misma izquierda, contando multipletes quirales y vectoriales: 862 con (1, 1, 2)/6, 906 con (1, 2, 3)/6 y 1222 con (1, 1, 1)/3. **Pierde la nuestra.**
 4. A temperatura alta el crecimiento de estados lo fija el vacío sin girar, común a todas. No distingue. *Argumento.*
 
@@ -193,6 +197,7 @@ El paso 5 ya no usa «el vacío más bajo». Usa tres hipótesis: el elemento m�
 
 - **Corrige a core-left:** su paso 5, «el giro menos brusco», no tiene motivo físico y se cambia por el de arriba. Sus nueve giros son nueve descripciones, y al menos dos pueden dar la misma cuerda.
 - **Matiza a core-bridge:** 1/72 y 1/144 y la hipercarga van juntos en su cuerda, pero el mismo elemento izquierdo cabe con (1, 2, 3)/6, que no da ese reparto.
+  *Corrección del 29-12-2026, integración 61 (`core-check`, R11003):* correcto como suma de energías. En E6 es la misma lista de estados: el reparto 1/72 + 1/144 depende de la escritura.
 - Sin girar la izquierda y con un generador. M1 queda fuera.
 - «Quitar las potencias de un lado» está calculado para exp(2πiY), exp(4πiY), exp(6πiY), para el orden 12 y para el giro de orden 3. Para los órdenes 4, 7 y 8 lo aplico sin construir la cuerda.
 - Para (1, 2, 3)/6 solo he construido la red A2 + D4.
@@ -225,3 +230,8 @@ R10892 a R10899 quedan libres.
 
 - Precisión de `core-pairs` (R10964): «una familia pesada y dos ligeras es lo natural» necesita además que Q y u no vayan los dos en pareja con un Higgs suelto. M43 es el contraejemplo. El reparto lo permite, no lo obliga.
 - La lectura de `core-top` (R10928) no necesita el orden 6 para tener 1/72 y 1/144: ya están en la parte de orden 3.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- El criterio del oscilador (R2454, de Astra) y el de las dos Q sin girar (R10889) eligen una **escritura** cuando la red es E6, no una cuerda. Las copias iguales sí son de la cuerda. Falta comprobar si la simetría de 72 operaciones aparece también en las otras dos escrituras.
+- La igualdad de las tres escrituras no incluye las interacciones.

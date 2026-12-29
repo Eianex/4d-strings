@@ -44,7 +44,8 @@ def higgs(m, v, K, signs=None):
     return M
 
 
-def quarks(m, v, g, K, signs=None):
+def quarks(m, v, g, K, signs=None, hint=None):
+    """hint = H_u direction (12 numbers: H2b, H0a, H2a) used when two light H_u exist; it is first projected on the null space found here."""
     st = m.st
     Md = matrix(m, ("d", "~d"), "~d", "d", v, K, signs)
     Mu = matrix(m, ("u", "~u"), "~u", "u", v, K, signs)
@@ -54,16 +55,25 @@ def quarks(m, v, g, K, signs=None):
     U, su = light(Mu)
     E, se = light(Me)
     hu, sh = light(MH, 1e-9)
-    hd = np.linalg.svd(MH.T)[2][11:].conj().T                          # L-type doublets massless: 15 - 11
+    hd = np.linalg.svd(MH.T)[2][int((sh > 1e-9).sum()):].conj().T      # L-type doublets massless
     out = {"d": sd, "u": su, "e": se, "H": sh, "light d": D.shape[1], "light u": U.shape[1], "light e": E.shape[1], "light H_u": hu.shape[1]}
     if hu.shape[1] != 1:
-        return out
+        if hint is None:
+            return out
+        w = np.zeros(3 * len(st["H_u"]), complex)
+        w[np.ravel([[3 * i, 3 * i + 1, 3 * i + 2] for a in ("H2b", "H0a", "H2a") for i in m.mult[a][1]])] = hint
+        p = hu @ (hu.conj().T @ w)
+        out["part of the asked H_u outside the null space"] = float(np.linalg.norm(p - w))
+        hu = p[:, None] / np.linalg.norm(p)
     lep = m.mult["L1a"][1][0]
     P = np.eye(3 * len(st["L or H_d"]))[:, 3 * lep:3 * lep + 3]
     r = hd - P @ (P.T @ hd)
-    w, s, _ = np.linalg.svd(r)
-    h = w[:, 0]                                                        # the light doublet without L1a
-    out["light doublets besides L1a"] = int((s > 1e-7).sum())
+    lp = np.ravel([[3 * i, 3 * i + 1, 3 * i + 2] for i in m.mult["LPa"][1]])
+    w, s, wh = np.linalg.svd(r[lp])
+    h = r @ wh[0].conj()                                               # the light doublet with the largest part in LPa, without L1a
+    h = h / np.linalg.norm(h)
+    out["light doublets besides L1a"] = int((np.linalg.svd(r)[1] > 1e-7).sum())
+    out["parts in LPa of the light doublets"] = s
     Yu = matrix(m, ("Q", "u", "H_u"), "Q", "u", v, K, signs, ("H_u", hu[:, 0])) @ U
     Yd = matrix(m, ("Q", "d", "L or H_d"), "Q", "d", v, K, signs, ("L or H_d", h)) @ D
     Yl = matrix(m, ("L or H_d", "L or H_d", "e"), "L or H_d", "e", v, K, signs, ("L or H_d", h))
@@ -82,7 +92,7 @@ def residues(m, v, K, seed=0):
 
 
 def show(o):
-    for k in ("light d", "light u", "light e", "light H_u", "light doublets besides L1a", "y_u", "y_d", "y_e", "V", "J"):
+    for k in ("light d", "light u", "light e", "light H_u", "light doublets besides L1a", "parts in LPa of the light doublets", "part of the asked H_u outside the null space", "y_u", "y_d", "y_e", "V", "J"):
         if k in o:
             print("  ", k, np.array2string(np.asarray(o[k]), precision=5) if np.ndim(o[k]) else o[k])
     for k in "duHe":
@@ -101,4 +111,4 @@ if __name__ == "__main__":
         z = np.load(f)
         v = z[:F.nN].reshape(-1, 3)
         print(f, "F, D residue", residues(m, v, F.K), "|v| of the multiplets", {n: round(float(np.linalg.norm(v[i])), 4) for n, (a, i) in m.mult.items() if a == "N"})
-        show(quarks(m, v, g, F.K))
+        show(quarks(m, v, g, F.K, hint=z[F.block["hu"]] if len(z) > F.nN else None))

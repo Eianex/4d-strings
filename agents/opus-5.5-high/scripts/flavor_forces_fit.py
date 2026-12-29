@@ -115,7 +115,7 @@ class Fit:
     UP = ("H2b", "H0a", "H2a")
     DOWN = ("LPa", "L0a")
 
-    def __init__(self, m, g, ask, signs=None, seed=0, off=(), norm=None):
+    def __init__(self, m, g, ask, signs=None, seed=0, off=(), norm=None, light=None):
         self.norm = norm or {}
         self.m, self.g, self.K, self.ask = m, g, GAM * g, ask
         self.w = W(m.N, m.g, self.K, seed)
@@ -126,6 +126,10 @@ class Fit:
         for k, d in (("v", self.nN), ("hu", 12), ("hd", 12), ("D", 27), ("A", 9), ("R", 9), ("yu", 1)):
             self.block[k] = slice(n, n + d)
             n += d
+        self.light = light                                             # size asked for the two smaller masses of the dt0a pairs
+        if light is not None:
+            self.block["X"], self.block["Z"] = slice(n, n + 6), slice(n + 6, n + 24)
+            n += 24
         self.n = n
         self.pos = {}                                                  # (species, state) -> first index inside its block
         for blk, names in (("hu", self.UP), ("hd", self.DOWN), ("dcol", ("dPa",)), ("ucol", ("u1a",))):
@@ -212,6 +216,24 @@ class Fit:
                     V = [3 * mon[k][1] + z for k, z in zip(o, ix[2:], strict=True)]
                     for k in range(3):
                         P.add(e[dt[mon[b][1]] + ix[0], k], c * T[ix] * (self.K if len(mon) == 4 else 1), self.z("D", 3 * (self.pos["dcol", *mon[a]] + ix[1]) + k), *V)
+        if self.light is not None:                                     # X^T M(dt0a) = light x Z
+            q = P.new(18).reshape(2, 9)
+            t0 = m.mult["dt0a"][1][0]
+            for _, K in matter_terms(m, ("d", "~d"), self.signs):
+                for mon, c, T in K:
+                    a = next(k for k, f in enumerate(mon) if f[0] == "d")
+                    b = next(k for k, f in enumerate(mon) if f[0] == "~d")
+                    if mon[b][1] != t0:
+                        continue
+                    o = [k for k in range(len(mon)) if k not in (a, b)]
+                    T = np.transpose(T, [b, a, *o])
+                    for ix in zip(*np.nonzero(T), strict=True):
+                        V = [3 * mon[k][1] + z for k, z in zip(o, ix[2:], strict=True)]
+                        for k in range(2):
+                            P.add(q[k, self.pos["dcol", *mon[a]] + ix[1]], c * T[ix] * (self.K if len(mon) == 4 else 1), self.z("X", 2 * ix[0] + k), *V)
+            for k in range(2):
+                for j in range(9):
+                    P.add(q[k, j], -self.light, self.z("Z", 9 * k + j))
         q = P.new(9).reshape(3, 3)
         self.yukawa(P, q, ("Q", "d", "L or H_d"), "hd", "dcol", "D", 3)
         self.group |= {"Md": np.arange(n0, n0 + 18), "Yd": q.ravel()}
@@ -239,7 +261,16 @@ class Fit:
         p, J = self.P(z)
         p, J = p * self.weight, J * self.weight[:, None]
         f, Js = [fv, p.real, p.imag], [JV, np.hstack([J.real, -J.imag]), np.hstack([J.imag, J.real])]
-        for k, shape in (("hu", (12, 1)), ("hd", (12, 1)), ("D", (9, 3)), ("A", (3, 3)), ("R", (3, 3))):
+        more = [] if self.light is None else [("X", (3, 2)), *[(("Z", a), (9, 1)) for a in range(2)]]
+        for k, shape in (("hu", (12, 1)), ("hd", (12, 1)), ("D", (9, 3)), ("A", (3, 3)), ("R", (3, 3)), *more):
+            if isinstance(k, tuple):                                   # one column of Z has length 1
+                s0 = self.block["Z"].start + 9 * k[1]
+                x = z[s0:s0 + 9]
+                row = np.zeros(2 * self.n)
+                row[s0:s0 + 9], row[self.n + s0:self.n + s0 + 9] = 2 * x.real, 2 * x.imag
+                f.append([np.vdot(x, x).real - 1])
+                Js.append(row[None])
+                continue
             X = z[self.block[k]].reshape(shape)
             G = X.conj().T @ X - np.eye(shape[1])
             for a in range(shape[1]):

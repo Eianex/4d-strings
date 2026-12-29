@@ -70,7 +70,7 @@ class Model:
         """All charge-neutral products of the pattern with neutral fields, 3 or 4 fields in all: list of ((species, state), ...)."""
         S = self.state
         look = {}
-        for i, (s, q, _) in enumerate(S["N"]):
+        for i, (_, q, _) in enumerate(S["N"]):
             look.setdefault(key(q), []).append(i)
         out = set()
         core = [a for a in pattern if a != "N"]

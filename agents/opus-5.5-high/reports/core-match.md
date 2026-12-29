@@ -179,3 +179,8 @@ R11133 a R11139 quedan libres.
 **Siguiente paso.** Una pregunta con respuesta finita: ¿existe una cuerda de D = 4 cuya operación izquierda sea la permutación de ciclos 1, 2, 3, 6 más un desplazamiento, con los estados de 1/6 cargados y materia distinta de antimateria, y con vacío −1/6? `a2-11-build` ya da una con quiralidad y desplazamiento de orden 18. Falta leer en ella la suma de fases y la carga de los estados de 1/6. Si fallan, las dos piezas de la ley quedan separadas también en esa clase.
 
 **Mapa.** Ningún modelo cambia de estado.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- **Corrección de `core-strands` (R11187):** «las hebras del espacio están quietas, luego D ≤ 4» necesita suponer que los ejes del espacio son hebras sueltas. El lado izquierdo solo da 8 direcciones transversales como máximo. El 2 lo pone el giro derecho. El título de R11130 se ha registrado ya corregido.
+- La pregunta final queda contestada: con la fase cúbica la clase de g empieza en 0 y sus estados cargados pagan solo con carga (R11180, R11184).

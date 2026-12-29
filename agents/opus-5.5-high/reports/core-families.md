@@ -248,3 +248,9 @@ En paralelo, en papel: ¿alguna condición pide el segundo elemento de orden 3?
 
 - Un tercer programa confirma las tres familias netas y las cargas enteras de M48 y M49 (R11005, R11006), y los números 6, 12, 18 y 24 del elemento solo (R11009).
 - Las masas a primer orden de la sección 5 son de las lecturas «dos y una» y no se han repetido.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- **Corrección de `core-level2` (R10982): M49 no llega a las fuerzas conocidas.** En la sección 5.3 solo se comprobó D = 0 para las cargas conmutantes. Con el grupo entero, los campos que unen las dos copias de la fuerza débil valen cero. M49 pasa a **apartada**.
+- M48 tiene puntos con D = 0 completo y F = 0 a orden cúbico con solo las fuerzas conocidas (R10981). Pasa a **apartada** porque con k_Y = 17/3 y sin parejas Q de más los acoplos no casan (R10980).
+- La fila 271 de la misma lista, M51, es la candidata (R10986).

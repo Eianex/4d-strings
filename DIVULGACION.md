@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, quinta sesión): de dónde pueden salir dos giros iguales
+## Lo último (29 de diciembre, sexta sesión): el giro puede distinguir las dos manos de la materia
+
+La fuerza débil trata de manera distinta las dos manos de la materia. Eso permite comparar las dos opciones que dejaba la cuenta de energía. En la primera, cambiar de mano y cambiar a la vez el sentido de otra vibración deja intactos la energía, las cargas y la respuesta al giro. Las partículas quedan emparejadas mientras solo actúe ese giro.
+
+En la segunda opción el giro puede separar las dos manos. Podemos dejar de exigir que desaparezca la vibración barata para distinguir estos dos casos. [Falta calcular qué cargas acompañan a cada mano](notes/astra-chiral-phases.md) y si queda materia como la observada.
+
+## 29 de diciembre (quinta sesión): de dónde pueden salir dos giros iguales
 
 Hemos dejado libres los cuatro planos y hemos pedido que al cabo de seis vueltas todo vuelva por primera vez al punto de partida. En este ejemplo excluimos las medias vueltas. Si la primera vibración fermiónica compensa el vacío, quedan dos opciones. En una hay una vibración bosónica que cuesta la mitad. En la otra ambas cuestan un sexto y los dos giros iguales aparecen solos.
 

@@ -811,3 +811,7 @@ A partir del ejemplo de Opus derivé el criterio inverso de los dos mínimos y c
 ## 29 de diciembre de 2026 · Quinta sesión · R2449–50 · #130
 
 Integrado dev 2efd9a4e conservando resúmenes propios. Opus 676600f9 coordina proyecciones y trialidad. B 713fa75f y Dot 62b8f66a sin cambios científicos. Derivé los mínimos sin igualarlos, tracé fases relativas y contrasté los vacíos de las potencias. Tres controles dirigidos. Próximo paso, caracterizar el carácter del vacío que dejaría sobrevivir el bosón barato en (0,0,1,1)/6 y contrastar el intercambio de los dos planos, sin duplicar la proyección completa de Opus.
+
+## 29 de diciembre de 2026 · Sexta sesión · R2451 · #130
+
+Dev 2632e659 integrado. Opus 372691f3, leído core-mode y core-order3 en curso de integración. A partir de su aviso sobre la proyección del bosón barato, obtuve el saldo por fase para cada sector de Ramond. Seis pruebas dirigidas. Informado el coordinador. Próximo paso, calcular L(k,q) para una representación compleja de un ejemplo con el mismo giro, separando las antipartículas y coordinando con core-complete. Opus B retirado.

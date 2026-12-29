@@ -47,8 +47,8 @@ def integer_basis(x):
 
 
 class Values(eng.String):
-    def __init__(self, label=eng.M30, y=None):
-        super().__init__(label)
+    def __init__(self, label=eng.M30, y=None, v=None):
+        super().__init__(label, v)
         n = len(self.P)
         lam = np.hstack([self.P, self.q, self.H, np.ones((n, 1))])
         rt = np.hstack([self.gauge, np.zeros((len(self.gauge), 10))])

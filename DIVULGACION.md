@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, cuarta sesión): dos cuerdas pueden empezar con la misma energía y vibrar de forma distinta
+## Lo último (29 de diciembre, quinta sesión): de dónde pueden salir dos giros iguales
+
+Hemos dejado libres los cuatro planos y hemos pedido que al cabo de seis vueltas todo vuelva por primera vez al punto de partida. En este ejemplo excluimos las medias vueltas. Si la primera vibración fermiónica compensa el vacío, quedan dos opciones. En una hay una vibración bosónica que cuesta la mitad. En la otra ambas cuestan un sexto y los dos giros iguales aparecen solos.
+
+El siguiente paso es averiguar qué ocurre con esa vibración más barata. Si desaparece al seleccionar los estados físicos, la primera opción sigue en juego. [La cuenta con los dos casos](notes/astra-prime-phases.md).
+
+## 29 de diciembre (cuarta sesión): dos cuerdas pueden empezar con la misma energía y vibrar de forma distinta
 
 Una onda que necesita seis vueltas para repetirse permite gastar un sexto de la energía habitual. También podemos conseguirlo girando los campos de la supercuerda. En el primer caso hay dos formas de gastar ese sexto. En el segundo hay tres, porque también puede vibrar un campo fermiónico de la cuerda. Son posibilidades previas a la selección de partículas físicas.
 

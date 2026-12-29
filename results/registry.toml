@@ -36704,3 +36704,27 @@ date = "2026-12-29"
 depends_on = ['R2447']
 assumptions = ["Massless weights from 8f51e6cf. Fixed visible residues. Canonical D, perturbative charge conservation and only the stated condensates. Direct tests omit inverse masses, hidden decays and nonperturbative physics."]
 evidence = ['notes/astra-discrete.md', 'agents/astra/scripts/discrete.py', 'agents/astra/m40.json', 'tests/test_astra_discrete.py::test_baryon', 'tests/test_astra_discrete.py::test_cubic', 'tests/test_astra_discrete.py::test_direct_operators']
+
+[[result]]
+id = "R2449"
+title = "A faithful sixth-order NS twist with first fermion balancing the vacuum and no cheaper positive boson forces absolute sixths 0,1,1,2"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["Four free transverse complex planes, no half turns or internal momenta. Faithful bosonic action. Raw oscillator condition before projections."]
+evidence = ["notes/astra-prime-phases.md", "agents/astra/scripts/prime_phases.py", "tests/test_astra_prime_phases.py::test_minimum"]
+
+[[result]]
+id = "R2450"
+title = "At fixed level the relative twist phase distinguishes only oscillator parity and matching vacuum energies split in the square and cube sectors"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R2449"]
+assumptions = ["Single NS oscillator vacuum, no ground phase or projections. Bosonic comparison with two cycles each of lengths 1,2,3,6."]
+evidence = ["notes/astra-prime-phases.md", "agents/astra/scripts/prime_phases.py", "tests/test_astra_prime_phases.py::test_character", "tests/test_astra_prime_phases.py::test_powers"]

@@ -143,6 +143,15 @@ class Set:
 
     def physics(self, most, least):
         self.size, res = 0.2, {}
+        hs = [i for i, x in enumerate(self.c.c.lab.tolist()) if x == [self.c.c.sign * v for v in tc.LAB["H"]]]
+        high = [i for i, x in enumerate(self.c.c.lab.tolist()) if x == [self.c.c.sign * v for v in PAIRS["L"][0]]]
+        same = [(tuple((self.c.q[h] - self.c.q[i]).tolist()), i, h) for h in hs for i in high if self.c.st[h]["r"] == self.c.st[i]["r"]]
+        root = Counter(x[0] for x in same).most_common(1)[0][0]    # the weak root: the same difference for every doublet
+        for q, i, h in same:
+            if q == root:
+                if h in self.name:                                 # the named component is the lower one: give both the same name
+                    self.name.setdefault(i, self.name[h])
+                self.name.setdefault(h, self.name.get(i, f"#{i}") + " (lower)")
         rank = lambda m: int((np.linalg.svd(m, compute_uv=False) > 1e-9).sum()) if m.size else 0  # noqa: E731
         light = {}
         for n, (a, b) in PAIRS.items():
@@ -154,15 +163,7 @@ class Set:
                 light = {"H_u": [list(zip(A, u[:, i], strict=True)) for i in range(k, len(A))]}
                 res["light H_u"] = [{self.name.get(i, f"#{i}"): round(float(z**2), 4) for i, z in v if z * z > 1e-3} for v in light["H_u"]]
                 # a mass term of the last light doublet appears with more vevs: the one lost last stands for the light one
-        w = tc.LAB["H"]
-        hs = [i for i, x in enumerate(self.c.c.lab.tolist()) if x == [self.c.c.sign * v for v in w]]
         up = {}
-        high = [i for i, x in enumerate(self.c.c.lab.tolist()) if x == [self.c.c.sign * v for v in PAIRS["L"][0]]]
-        same = [(tuple((self.c.q[h] - self.c.q[i]).tolist()), i, h) for h in hs for i in high if self.c.st[h]["r"] == self.c.st[i]["r"]]
-        root = Counter(x[0] for x in same).most_common(1)[0][0]    # the weak root: the same difference for every doublet
-        for q, i, h in same:
-            if q == root:
-                self.name.setdefault(h, self.name.get(i, f"#{i}") + " (lower)")
         for h in hs:
             _, _, ms = self.matrix(*YUK["up"], [(h, 1.0)], min(most, 5), least)
             up[self.name.get(h, str(h))] = [rank(m) for m in ms]

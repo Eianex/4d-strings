@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741
 """Comparison of the independent M30 (m30_engine, m30_values) with the stored one (sixth_susy_*)."""
 
 import itertools

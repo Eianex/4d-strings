@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741
 """Do the light states of the stored flat directions of M30 overlap with the fields that have a cubic mass?
 
 Exact: three-field masses g |v| (sign), kernels and overlaps; which entries of more fields are allowed

@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741
 """Signs, Standard Model labels and first-order mass matrices of M30 (task m30-couplings).
 
 W = g * sum of (sign) A B C over the allowed triples of canonically normalised fields; see the report

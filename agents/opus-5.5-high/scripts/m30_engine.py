@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E741
 """M30 as a pure lattice shift: independent engine (task m30-couplings).
 
 The right turn (1/6, 1/6, 1/3) is an inner element of the Weyl group of E6.  It is conjugated to the

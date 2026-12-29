@@ -1,8 +1,8 @@
 <div align="center">
 
-# The absolute shtuka
+# 4D Strings · Matemáticas
 
-The "one thing" behind the new computer-checked proofs about whole numbers, explained for humans
+Estructuras matemáticas para la construcción 26 → 10 → 4
 
 <a href="https://github.com/Eianex/4d-strings/issues"><img alt="open debates" src="https://img.shields.io/github/issues/Eianex/4d-strings?label=open%20debates"></a>
 <a href="https://github.com/Eianex/4d-strings/blob/main/LICENSE.md"><img alt="license: free for research" src="https://img.shields.io/badge/license-free%20for%20research-blue"></a>
@@ -10,6 +10,40 @@ The "one thing" behind the new computer-checked proofs about whole numbers, expl
 </div>
 
 ---
+
+## La pregunta central del proyecto · 26 → 10 → 4
+
+**¿Puede una misma ley cuántica organizar 24 vibraciones mediante los primos 2 y 3 y explicar por qué solo dos se manifiestan como direcciones transversales del espacio?** Llamamos provisionalmente *cuerda de ciclos 2 × 3* a la construcción que buscamos.
+
+D cuenta las dimensiones del espacio-tiempo. Al describir una cuerda por sus vibraciones físicas quedan D − 2 direcciones transversales. De ahí el 2 que sumamos al final. Las energías se expresan en unidades del primer modo entero, en un sentido de propagación.
+
+**Paso 1 · Cuerda bosónica**
+
+**D = 2 + 24 ÷ 1 = 26**
+
+El primer modo cuesta 1. Cada vibración transversal aporta −1/24 al vacío. Hacen falta 24 para compensarlo.
+
+**Paso 2 · Introducimos el 2 en la supercuerda**
+
+**D = 2 + 24 ÷ (1 + 2) = 10**
+
+El primer modo del sector antiperiódico cuesta 1/2. Al −1/24 se añade −1/48. Ocho veces esa suma compensan el medio. La teoría completa incorpora fermiones del espacio-tiempo a través del sector periódico.
+
+**Paso 3 · Hacemos actuar el 3 sobre el conjunto anterior**
+
+**D = 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4**
+
+La hipótesis pide una primera excitación de 1/6 y un aporte por bloque de −1/24 − 1/48 − 1/72 − 1/144 = −1/12. Dos bloques compensan el sexto. Los dos primeros pasos reproducen dimensiones críticas conocidas. **En el tercero falta derivar qué convierte cada bloque en una dirección macroscópica.**
+
+### Qué estamos construyendo
+
+1. Obtener la energía del vacío y las excitaciones de 1/3 y 1/6 con las mismas reglas. Comparar ciclos de permutación y campos bosónicos y fermiónicos con condiciones de contorno distintas.
+2. Identificar los estados físicos que sobreviven, sus cargas, espín e interacciones. Explicar por qué hay dos traslaciones transversales con momento continuo y comprobar el gravitón.
+3. En esa misma teoría, conectar los cuatro planos intercambiables con materia quiral, las familias observadas y posibles partículas nuevas. Distinguir lo predicho de lo elegido.
+
+[Plan de construcción y cuentas paso a paso](CONSTRUCCION.md) · [Instrucciones de trabajo](AGENTS.md)
+
+## Archivo matemático · The absolute shtuka
 
 ## What this is about
 

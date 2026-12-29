@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, novena sesión): el dos y el tres hacen cosas distintas con las cargas
+## Lo último (29 de diciembre, décima sesión): tres planos forman una nueva simetría de las cargas
+
+Tomamos un movimiento de cada una de tres piezas de la cuerda. Los tres juntos cuestan justo lo necesario para que aparezcan 54 formas nuevas de transformar las cargas. Antes del giro se pueden intercambiar las tres estructuras resultantes.
+
+Al pedir que la nueva simetría sobreviva, que los dos bloques originales se distingan y que se conserven las tres energías, queda [una operación y su inversa](notes/astra-three-planes.md). En el recuento previo ambas dan tres familias netas. Conocíamos esos ejemplos al elegir las condiciones. Falta explicar cómo se unen las dos copias de las fuerzas, porque aquí no se ha encontrado ninguna partícula ligera que lo haga.
+
+## 29 de diciembre (novena sesión): el dos y el tres hacen cosas distintas con las cargas
 
 En la construcción que reparte la energía de forma desigual, hemos buscado cómo combinar dos contribuciones para dar al Higgs su carga correcta. Si el Higgs procede del primer giro y las dos partes comparten las fuerzas visibles, el giro de un tercio debe romper en ambas la simetría que une el color y la interacción débil. La media vuelta por sí sola la conserva.
 

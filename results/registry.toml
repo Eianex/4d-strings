@@ -36800,3 +36800,27 @@ date = "2026-12-29"
 depends_on = ['R2455']
 assumptions = ["Two regular A4 embeddings, diagonal colour, weak and canonical hypercharge, preserved simple roots of colour and weak, before projection. Charge splits only on the generator minimal shell."]
 evidence = ['notes/astra-higgs-charge.md', 'agents/astra/scripts/higgs_charge.py', 'tests/test_astra_higgs_charge.py::test_minima_orbit', 'tests/test_astra_higgs_charge.py::test_higgs']
+
+[[result]]
+id = "R2457"
+title = "Three triangular weights join into a third E6 and the signed permutation invariant determinant-three glue is unique up to orientation"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2452']
+assumptions = ["Equal minimum cost on three triangular components, specified signed permutation action before g. For selection, the extra E6 is preserved and the two SU6 classes differ even up to inversion. No physical family count inferred."]
+evidence = ['notes/astra-three-planes.md', 'agents/astra/scripts/three_planes.py', 'tests/test_astra_three_planes.py::test_glue', 'tests/test_astra_three_planes.py::test_permutations', 'tests/test_astra_three_planes.py::test_unique']
+
+[[result]]
+id = "R2458"
+title = "Preserving the new E6 and three vacuum energies selects a shift pair up to inversion among asymmetric balanced SU6 classes"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2457']
+assumptions = ["Equal minimum cost on three triangular components, specified signed permutation action before g. For selection, the extra E6 is preserved and the two SU6 classes differ even up to inversion. No physical family count inferred."]
+evidence = ['notes/astra-three-planes.md', 'agents/astra/scripts/three_planes.py', 'tests/test_astra_three_planes.py::test_selection']

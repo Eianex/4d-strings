@@ -497,7 +497,7 @@
 ~leyfuerzas|nfamilias|la pregunta de fondo
 ~leyreglas|m30|permite una vía que su hija prohíbe
 ~m50|fso16|una versión suya de cuatro dimensiones
-~m50|m48|otra manera de tener tres familias
+~m50|m51|otra manera de tener tres familias
 ~leyd6|m20|el mismo lado izquierdo
 ~leyd6|leydos|lo que no pueden tener
 ~leytorres|leycuerda|la cuenta se hace en esta cuerda
@@ -506,3 +506,12 @@
 ~leyescritura|leycuerda|tres maneras de escribir esta cuerda
 ~leyescritura|leymaneras|esa cuenta depende de la escritura
 ~leydos|d4quarks|la misma regla, contada desde los quarks
+~leycuerda|m51|la misma cuerda, con una operación más
+~m51|su3siete|la otra con las fuerzas en 5/3
+~ley23|leytorres|los mismos pasos, ahora elegidos entre 186
+~ley23|leycuerda|toda su materia cumple la regla
+~ley23|leyminimo|el otro camino al orden seis
+~leytres|leydos|el mismo hecho observado
+~leytres|leytercio|de ahí sale ese giro
+~leygrupos|perm236|donde el 2 sí se puede leer como espacio
+~leyporque|leycopias|un dato a medio camino

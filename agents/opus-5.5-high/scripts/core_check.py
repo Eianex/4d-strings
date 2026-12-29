@@ -199,10 +199,10 @@ def e6_star_shell(s, top=2.0):
         if n[i] > red @ red - 1e-9:
             break
         red = red - E8E6[i]
-    y = E6V + red
+    y = E6BIG[0] + red  # norm up to (sqrt 2 + sqrt(4/3))^2 = 6.6 is needed; E6BIG goes up to 8
     n = (y**2).sum(1)
-    k = n <= top + 1e-7
-    return y[k], n[k], E6C[k]
+    k = n <= top + 1e-5
+    return y[k], n[k], E6BIG[1][k]
 
 
 def spinors(shift):
@@ -351,7 +351,8 @@ def e6_big(top=6):
                         nxt.append(y)
         front = nxt
     v = np.array(list(seen))
-    return v @ (np.linalg.pinv(S6) @ S6), np.array(list(seen.values()))
+    coord = np.round(v @ S6.T)  # Dynkin labels are integers: this removes the accumulated rounding
+    return coord @ DUAL6, np.array(list(seen.values()))
 
 
 E6BIG = e6_big(8)

@@ -1,0 +1,87 @@
+== rotation
+   A2^11, D = 4: 2 of space + 22 permuted; E8 x E8: two blocks turned, 8 left alone
+   same characteristic polynomial (so the same rotation of 24 vibrations up to a change of axes): True
+   directions left alone by the rotation: 8 = one per cycle; single strands among them: 2
+   order 2 part, order 3 part: directions left alone [16, 12]
+== vacua
+   power | cycles alone | lowest left energy: unshifted, (3,1,1), (3,3,3)
+    0 | -1 | -1, -1, -1
+    1 | -1/6 | -1/6, -1/9, -1/9
+    2 | -1/3 | -1/3, -2/9, -2/9
+    3 | -1/2 | -1/2, -1/6, -1/3
+    4 | -1/3 | -1/3, -2/9, -2/9
+    5 | -1/6 | -1/6, -1/9, -1/9
+    6 | -1 | -1, -1/3, -2/3
+    7 | -1/6 | -1/6, -1/9, -1/9
+    8 | -1/3 | -1/3, -2/9, -2/9
+    9 | -1/2 | -1/2, -1/2, -1/2
+   10 | -1/3 | -1/3, -2/9, -2/9
+   11 | -1/6 | -1/6, -1/9, -1/9
+   12 | -1 | -1, -1/3, -2/3
+   13 | -1/6 | -1/6, -1/9, -1/9
+   14 | -1/3 | -1/3, -2/9, -2/9
+   15 | -1/2 | -1/2, -1/6, -1/3
+   16 | -1/3 | -1/3, -2/9, -2/9
+   17 | -1/6 | -1/6, -1/9, -1/9
+   after dividing by g^6 (pure left shift of order 3): energies must be multiples of 1/(order of the rotation g^k); first allowed value >= the lowest of k, k + 6, k + 12
+   (the values 0 are reached: massless states are stored in those classes)
+   1 | -1/6, 0, 0 | second writing of (3,3,3): vibrations alone -1/2 lowest 0
+   2 | -1/3, 0, 0 | second writing of (3,3,3): vibrations alone -1 lowest 0
+   3 | -1/2, -1/2, -1/2 | second writing of (3,3,3): vibrations alone -1/2 lowest -1/2
+   4 | -1/3, 0, 0 | second writing of (3,3,3): vibrations alone -1 lowest 0
+   5 | -1/6, 0, 0 | second writing of (3,3,3): vibrations alone -1/2 lowest 0
+== lists
+   vibrations at a fixed charge (all cases):
+      first energy -1/6 | states per level of 1/6 : [1, 2, 7, 16, 39, 80, 175, 336, 666, 1232, 2289, 4064, 7238, 12432, 21337]
+      product of free towers: 1 x {'1/6': 2, '1/3': 2, '1/2': 2, '1': 2}
+   unshifted
+      power 1: smallest p^2/2 = 0, charges there 1; zero charge present: True
+      first energy -1/6 | states per level of 1/6 : [1, 32, 235, 808, 2937, 7736, 21145, 49512, 115524, 247688]
+      product of free towers: no; first exponents ['32', '-293', '4200', '-71897', '1328864', '-25603030', '507663968', '-10278503825']
+   (3,1,1)
+      power 1: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      power 7: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      power 13: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      first energy 0 | states per level of 1/6 : [27, 243, 810, 2916, 7776, 21141, 49410, 115668, 247698]
+      product of free towers: no; first exponents ['9', '-15', '78', '-339', '1737', '-8902', '46665', '-250251']
+   (3,3,3)
+      power 1: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      power 7: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      power 13: smallest p^2/2 = 1/18, charges there 3; zero charge present: False
+      first energy 0 | states per level of 1/6 : [27, 243, 810, 2916, 7776, 21141, 49410, 115668, 247698]
+      product of free towers: no; first exponents ['9', '-15', '78', '-339', '1737', '-8902', '46665', '-250251']
+   second writing of (3,3,3), cycles 1^8 2^8
+      first energy 0 | states per level of 1/6 : [27, 243, 810, 2916, 7776, 21141, 49410, 115668, 247698]
+      product of free towers: no; first exponents ['9', '-15', '78', '-339', '1737', '-8902', '46665', '-250251']
+   the two writings of SU(3)^7 give the same list: True | levels compared 9
+== traces
+   unshifted: currents + space 90; phases 0, 1/6, 1/3, 1/2: 26, 2 x 8, 2 x 16, 16; trace of g 2 = 2 (space) + 0 (charges)
+   (3,1,1): currents + space 108; phases 0, 1/6, 1/3, 1/2: 26, 2 x 11, 2 x 22, 16; trace of g -1 = 2 (space) + -3 (charges)
+   (3,3,3): currents + space 252; phases 0, 1/6, 1/3, 1/2: 58, 2 x 27, 2 x 54, 32; trace of g -1 = 2 (space) + -3 (charges)
+   second: currents + space 252; phases 0, 1/6, 1/3, 1/2: 58, 2 x 27, 2 x 54, 32; trace of g -1 = 2 (space) + -3 (charges)
+== matter
+   (3,1,1) | SU(3)_2 x SU(3)_3 x SU(3)_6 x U(1)^0 (rank 6, 24 vectors) | factors [('SU(3)', '2'), ('SU(3)', '3'), ('SU(3)', '6')]
+      power 1: fermions of helicity +1/2: 0, neutral 0, p^2/2 of the charges {'1/6': 9}
+      power 7: fermions of helicity +1/2: 0, neutral 0, p^2/2 of the charges {'1/6': 9}
+      power 13: fermions of helicity +1/2: 0, neutral 0, p^2/2 of the charges {'1/6': 9}
+      class of g^-1, helicity +1/2: 27 fields, net 27 | neutral 0 | 3 (1,3b,3b)
+   (3,3,3) second writing | SU(3)_1 x SU(3)_1 x SU(3)_1 x SU(3)_2 x SU(3)_2 x SU(3)_2 x SU(3)_2 x U(1)^0 (rank 14, 56 vectors) | factors [('SU(3)', '1'), ('SU(3)', '1'), ('SU(3)', '1'), ('SU(3)', '2'), ('SU(3)', '2'), ('SU(3)', '2'), ('SU(3)', '2')]
+      power 1: fermions of helicity +1/2: 0, neutral 0, p^2/2 of the charges {'1/2': 27}
+      class of g^-1, helicity +1/2: 27 fields, net 27 | neutral 0 | 1 (3b,1,1,3,1,1,1) + 1 (1,3b,1,1,1,3b,1) + 1 (1,1,3b,1,3,1,1)
+== orders
+   N | cycles with lowest energy -1/N, one cycle of N | cycles in all | right turns with energy -1/N (S: keeps one supersymmetry) | their still directions
+   1 | 1^24 | [24] | none; energies ['-1/2']
+   2 | 1^8 2^8 | [16] | none; energies ['-1/4', '0', '1/4']
+   3 | 1^6 3^6 | [12] | [('0 0 1 /3', 6)]
+   4 | 1^2 2^7 4^2 or 1^4 2^2 4^4 | [11, 10] | [('0 1 1 /4 S', 4)]
+   5 | 1^4 5^4 | [8] | [('0 1 2 /5', 4)]
+   6 | 1^2 2^2 3^2 6^2 | [8] | [('0 1 3 /6', 4), ('1 1 2 /6 S', 2)]
+   7 | 1^3 7^3 | [6] | none; energies ['-1/14']
+   8 | 1^2 2^1 4^1 8^2 | [6] | [('1 2 3 /8 S', 2)]
+   9 | none | [] | [('1 2 4 /9', 2)]
+   10 | none | [] | none; energies ['-1/20', '-3/10', '1/20']
+   11 | 1^2 11^2 | [4] | no integral turn of this order
+   12 | none | [] | [('1 4 5 /12 S', 2), ('3 3 4 /12', 2)]
+   14 | 1^1 2^1 7^1 14^1 | [4] | none; energies ['-5/28']
+   15 | 1^1 3^1 5^1 15^1 | [4] | none; energies ['-1/30']
+   23 | 1^1 23^1 | [2] | no integral turn of this order

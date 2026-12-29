@@ -182,3 +182,8 @@ R11071 a R11079 quedan libres.
 **Siguiente paso.** Una pregunta corta: ¿qué obliga a que las torres de paso 1 sobrantes sean justo las del espacio? En números: 8 vibraciones de espacio y toro menos 3 y 3 de los dos bloques. Habría que ver si en D = 4 las seis del toro se cancelan contra esas seis por alguna simetría que relacione el toro con las cargas. Si no la hay, el 2 del paso 3 es una coincidencia y conviene decirlo en la ley.
 
 **Mapa.** M50: sigue candidato. Ningún modelo cambia de estado.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- La pregunta final queda contestada en `core-match`: en esta cuerda el 2 del paso 3 es una coincidencia, 8 − 3 − 3, igual en cualquier D (R11120, R11125, R11127).
+- «Dos vibraciones de cada paso» son números **netos** de torres. Con sus cuatro vacíos quedan fijados (R11126).

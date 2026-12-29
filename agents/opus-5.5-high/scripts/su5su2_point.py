@@ -9,7 +9,6 @@ Run: python su5su2_point.py SEED ["extra components"]
 import sys
 
 import numpy as np
-import su5su2_orders as so
 import su5su2_vacuum as sv
 from scipy.optimize import brentq, least_squares
 
@@ -145,27 +144,48 @@ def main(seed, extra):
     p = Point(seed, extra)
     x = {n: v for n, v in SIZES.items() if n in p.names}
     print("slopes that are not empty:", {k: len(v[0]) for k, v in p.slope.items()})
-    big, small = p.w.components("PD"), p.w.components("pd")
+    big = p.w.components("PD")
     tens = p.w.components("TQ")
     for a, y in p.tune(x):
         p.a = a
         bad = abs(p.conditions(y, a)).max()
-        print("24:", round(a, 4), dict(zip(p.names, y.round(4).tolist(), strict=True)), f"F, D < {bad:.0e}")
+        print(
+            "24:",
+            round(a, 4),
+            dict(zip(p.names, y.round(4).tolist(), strict=True)),
+            f"F, D < {bad:.0e}",
+        )
         m = p.fives(y, "weak")
         u, s, _ = np.linalg.svd(m)
         t = np.linalg.svd(p.fives(y, "colour"))[1]
-        print("  doublets", " ".join(f"{z:.0e}" for z in s[::-1][:6]), "| triplets", " ".join(f"{z:.0e}" for z in t[::-1][:5]))
+        print(
+            "  doublets",
+            " ".join(f"{z:.0e}" for z in s[::-1][:6]),
+            "| triplets",
+            " ".join(f"{z:.0e}" for z in t[::-1][:5]),
+        )
         if s[-1] > 1e-8:
             continue
         hu = dict(zip(big, u[:, -1], strict=True))
         print("  H_u:", show(u[:, -1], big))
         lq, sq = light(p.tens(y, "Q"))
         lu, su = light(p.tens(y, "u"))
-        print("  lightest 10:", " ".join(f"{z:.0e}" for z in sq[::-1][:4]), "| light", len(lq), len(lu))
+        print(
+            "  lightest 10:",
+            " ".join(f"{z:.0e}" for z in sq[::-1][:4]),
+            "| light",
+            len(lq),
+            len(lu),
+        )
         for q in lq:
             print("    Q:", show(q, tens))
         for top in (0, 1, 2, 3, 4, 5):
-            print("  up quarks, terms with up to", top, "vevs:", np.linalg.svd(lq @ yukawa(p, y, hu, tens, tens, top) @ lu.T)[1])
+            print(
+                "  up quarks, terms with up to",
+                top,
+                "vevs:",
+                np.linalg.svd(lq @ yukawa(p, y, hu, tens, tens, top) @ lu.T)[1],
+            )
     return p
 
 

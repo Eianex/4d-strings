@@ -44,7 +44,10 @@ def string(shift, torsion):
     model = scan.shifts()[shift]
     alg, sec = sp.spectrum(model, cy.table(FIRST), torsion)
     fields = sw.resolve(model, alg, sp.fields(model, alg, sec))
-    a, b, h = (next(i for i, n in enumerate(alg.names) if n == x) for x in ("SU(5)_3", "SU(2)_3", "SU(3)_1"))
+    a, b, h = (
+        next(i for i, n in enumerate(alg.names) if n == x)
+        for x in ("SU(5)_3", "SU(2)_3", "SU(3)_1")
+    )
     count, groups = Counter(), {}
     line = chain(alg.cartan[np.ix_(alg.blocks[a], alg.blocks[a])])
     tens = [f for f in fields if f.dims[a] == 10]
@@ -75,14 +78,19 @@ def string(shift, torsion):
 
 def main(shift, torsion):
     alg, fields, cubic, model = string(shift, torsion)
-    print(alg.names, "neutral", alg.neutral, [[np.round(3 * x, 3).tolist() for x in y] for y in model])
+    print(
+        alg.names, "neutral", alg.neutral, [[np.round(3 * x, 3).tolist() for x in y] for y in model]
+    )
     for b in alg.blocks:
         print("simple roots", alg.simple[b].tolist())
     q = np.array([f.free for f in fields])
     print("charge space rank", np.linalg.matrix_rank(q, tol=1e-2))
     for f in sorted(fields, key=lambda f: f.name):
         r = "/".join("." if x is None else ("+" if x[0] > 0 else "-") + str(x[1]) for x in f.right)
-        print(f"{f.name:5s} {f.g} {f.visible} H{f.h} {r:9s}", np.round(np.array(f.free) * 36, 2).tolist())
+        print(
+            f"{f.name:5s} {f.g} {f.visible} H{f.h} {r:9s}",
+            np.round(np.array(f.free) * 36, 2).tolist(),
+        )
     print(len(cubic))
     for t in cubic:
         print("  ", *t)

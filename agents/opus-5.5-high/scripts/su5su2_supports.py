@@ -1,6 +1,6 @@
 """Search of supports of vevs in string 219 (torsion 24, 12).
 
-A support is a set of components.  Necessary conditions, all by selection rules with free coefficients:
+A support is a set of components.  Necessary conditions, by selection rules, coefficients free:
 D = 0 with the anomalous U(1); no slope of W with exactly one monomial; ranks 19 and 7 of the
 5 x 5b and 10 x 10b masses; and one tuning that splits the doublet from the triplet: an irreducible
 square block of the 5 x 5b matrix whose determinant has, at its lowest order, the 24 or its neutral
@@ -47,7 +47,9 @@ def slopes(t, order):
             rest = tuple(j for j in m if j not in calm)
             groups[rest] = groups.get(rest, False) or len(rest) == len(m)
         if rows:
-            bits = [np.array([sum({1 << j for j in r}) for r in z], np.int64) for z in (rows, groups)]
+            bits = [
+                np.array([sum({1 << j for j in r}) for r in z], np.int64) for z in (rows, groups)
+            ]
             out[x] = (*bits, np.array(list(groups.values())))
     return out
 

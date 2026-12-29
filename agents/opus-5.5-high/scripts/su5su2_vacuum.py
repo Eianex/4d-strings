@@ -28,7 +28,11 @@ def matchings(n):
         for a in matchings(k - 1):
             for b in matchings(n - k - 1):
                 out.append(
-                    ((0, k), *((i + 1, j + 1) for i, j in a), *((i + k + 1, j + k + 1) for i, j in b))
+                    (
+                        (0, k),
+                        *((i + 1, j + 1) for i, j in a),
+                        *((i + k + 1, j + k + 1) for i, j in b),
+                    )
                 )
     return out
 
@@ -41,6 +45,7 @@ class Potential:
         self.on, self.top = list(on), top
         self.rng = np.random.default_rng(seed)
         self.number = {}
+        self.odd = False  # True: the last two outer fields enter antisymmetrically (10 5b 5b)
         arr = np.array([self.v[n] for n in self.on])
         self.table = {}
         for n in range(top + 1):
@@ -56,7 +61,9 @@ class Potential:
             base = sum((self.v[x] for x in outer), np.zeros(15, int))
             key = (-base[0] % 3, -base[1] % 3, *(-base[12:]))
             self.cache[outer] = [
-                tuple(self.on[i] for i in c) for w, c in self.table.get(key, []) if so.allowed(w + base)
+                tuple(self.on[i] for i in c)
+                for w, c in self.table.get(key, [])
+                if so.allowed(w + base)
             ]
         return self.cache[outer]
 
@@ -88,11 +95,15 @@ class Potential:
         k = len(full) - len(names)
         a = values.get("A1", 0.0)
         total = 0.0
-        for spots in itertools.product(*([i for i, x in enumerate(names) if x == o] for o in outer)):
+        for spots in itertools.product(
+            *([i for i, x in enumerate(names) if x == o] for o in outer)
+        ):
             if len(set(spots)) < len(spots):
                 continue
             put = dict(zip(spots, probe, strict=True))
             scalar, many, used = 1.0, [(1.0, [])], {}
+            if self.odd and outer[-2] == outer[-1] and spots[-2] > spots[-1]:
+                scalar = -1.0
             for i, x in enumerate(names):
                 if i in put:
                     val = put[i]

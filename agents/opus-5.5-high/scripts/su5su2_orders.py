@@ -100,9 +100,7 @@ class Matrices:
         self.slope = {x: t.of(x) for x in t.names}
 
     def rank(self, which, support, order, rng):
-        rows, cols, src = (
-            ("PD", "pd", self.five) if which == "five" else ("tq", "TQ", self.ten)
-        )
+        rows, cols, src = ("PD", "pd", self.five) if which == "five" else ("tq", "TQ", self.ten)
         rows, cols = self.pick[rows], self.pick[cols]
         m = np.zeros((len(rows), len(cols)), object)
         t = self.t
@@ -118,13 +116,25 @@ def main(shift, torsion, top):
     t = Terms(shift, torsion, top)
     print(len(t.names), "neutral components", len(t.order), "monomials")
     ch = np.array([t.v[n] for n in t.v])
-    dim = np.array([{"P": 5, "p": 5, "D": 5, "d": 5, "T": 10, "t": 10, "Q": 10, "q": 10}.get(k, 1) for k in t.kind.values()])
+    dim = np.array(
+        [
+            {"P": 5, "p": 5, "D": 5, "d": 5, "T": 10, "t": 10, "Q": 10, "q": 10}.get(k, 1)
+            for k in t.kind.values()
+        ]
+    )
     print("traces of (X, A, B), hidden fields apart:", dim @ ch[:, 12:])
     m = Matrices(t)
     rng = np.random.default_rng(1)
     every = (1 << len(t.names)) - 1
     for n in range(1, top + 1):
-        print("up to", n, "vevs: five", m.rank("five", every, n, rng), "ten", m.rank("ten", every, n, rng))
+        print(
+            "up to",
+            n,
+            "vevs: five",
+            m.rank("five", every, n, rng),
+            "ten",
+            m.rank("ten", every, n, rng),
+        )
     for x in t.names:
         k = m.slope[x]
         print("  slope", x, [t.show(i) for i in k if t.order[i] <= 3][:12])

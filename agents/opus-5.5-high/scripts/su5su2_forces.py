@@ -39,8 +39,10 @@ def main():
         print(f"  {m:.0e} {s:.1e}", np.round(a, 1), f"{string_scale(a.mean()):.1e} {np.ptp(a):.2f}")
     s, a = meet(1e12)
     for frac in (0.1, 0.01, 1e-3, 1e-4):
-        print(f"units of b that whole pairs at {frac} of the scale can add before 1/alpha = 1:",
-              round((a.mean() - 1) * 2 * np.pi / -np.log(frac), 1))
+        print(
+            f"units of b that whole pairs at {frac} of the scale can add before 1/alpha = 1:",
+            round((a.mean() - 1) * 2 * np.pi / -np.log(frac), 1),
+        )
 
 
 if __name__ == "__main__":

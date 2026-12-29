@@ -2,7 +2,7 @@
 
 # core-nosusy: qué queda de la ley 26 → 10 → 4 sin supersimetría en el espacio
 
-Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10912, solo propuestas. Rama `opus-5.5-high/core-nosusy`. Un autor, sin revisar. Programa: [core_nosusy.py](../scripts/core_nosusy.py), menos de un minuto; salida en [core_nosusy.txt](../data/core_nosusy.txt).
+Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10915, solo propuestas. Rama `opus-5.5-high/core-nosusy`. Un autor, sin revisar. Programa: [core_nosusy.py](../scripts/core_nosusy.py), menos de un minuto; salida en [core_nosusy.txt](../data/core_nosusy.txt).
 
 ## 1. En una página
 
@@ -34,8 +34,10 @@ Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10912, s
 | Entonces la materia lleva q = ±1/2 y gasta 1/24 | DEDUCIDO | *simbólico; visto en los espectros guardados* |
 | El Higgs une dos fermiones de la misma mitad, con un acoplo directo | IMPUESTO | – |
 | Entonces el Higgs gasta 1/6 y sale el 2 | DEDUCIDO | *simbólico* |
-| En el sector girado, la primera vibración fermiónica paga el vacío (Astra) | IMPUESTO, la hipótesis más débil | – |
-| Entonces a + b = c; con orden 6 y sin medias vueltas, (0, 1/6, 1/6, 1/3) y vacío −1/6 | DEDUCIDO | *simbólico y código* |
+| Giro de orden 6, y en su sector un estado sin masa con vibración positiva (Astra, R2454) | IMPUESTO, la hipótesis más débil | – |
+| Entonces (0, 1/6, 1/6, 1/3) y vacío −1/6 | DEDUCIDO | *simbólico y código* |
+| Ese estado, si se ha observado, es el Higgs | DEDUCIDO por descarte | *simbólico* |
+| El Higgs está en el sector del propio giro | **ni necesario ni deducido** | *M27, numérico* |
 | Otra vía: solo gira el lado derecho, y el giro es el de vacío más bajo | IMPUESTO | – |
 | Entonces el giro es (0, 1/6, 1/6, 1/3), **sin pedir supersimetría** | DEDUCIDO | *lista completa, código* |
 
@@ -146,52 +148,59 @@ Con una condición más, vuelve. Si **gira solo el lado derecho**, los dos lados
 
 Son de Astra (#130, 29 de diciembre; la segunda es su R2454, [nota](https://github.com/Eianex/4d-strings/blob/model/astra/notes/astra-positive-level.md)). Las he comprobado a mano y con `core_nosusy.py astra`. No piden que la izquierda esté quieta, así que M1 no las contradice por ese lado. Sí piden un giro único, y M1 usa dos.
 
-1. **Se supone el vacío −1/6 en un sector.** Los cuatro giros suman 2/3 y ninguno pasa de 1/2. Giran al menos dos planos: D ≤ 6. Si a igual mano partícula y antipartícula se distinguen (R8380), queda D = 4. R2451 excluye dos planos quietos si solo actúa ese giro. Con orden divisor de 6 y un plano quieto solo cabe (1, 1, 2)/6.
+1. **Se supone el vacío −1/6 en un sector** (primera versión, superada por la segunda). Los cuatro giros suman 2/3 y ninguno pasa de 1/2. Giran al menos dos planos: D ≤ 6. Si a igual mano partícula y antipartícula se distinguen (R8380), queda D = 4. R2451 excluye dos planos quietos si solo actúa ese giro. Con orden divisor de 6 y un plano quieto solo cabe (1, 1, 2)/6.
 2. **Se supone un estado sin masa con excitación positiva** en el sector del propio generador, de orden 6 y sin momento interno (R2454). El presupuesto y todos los modos son doceavos pares, y solo cabe la suma 4/6. Aquí el vacío −1/6 **sale**. M27 tiene ese estado: 54 escalares en la potencia 1. En 610 ese presupuesto es 0.
 
 En los dos casos la suma entera de los giros sale también, porque 1 + 1 − 2 = 0.
 
-### La hipótesis más débil encontrada (Astra, forma preliminar de R2454)
+### La hipótesis más débil encontrada (Astra, R2454, forma final)
 
-No hace falta suponer el vacío −1/6, ni el orden, ni la supersimetría en el espacio. Se pide una sola cosa: *en un sector girado, sin otros costes, la **primera** vibración fermiónica positiva paga el vacío.* S es la suma de los giros y M el mayor.
+No hace falta suponer el vacío −1/6 ni la supersimetría en el espacio. **Hipótesis de Astra:**
 
-1. El vacío es −1/2 + S/2. La primera vibración fermiónica cuesta 1/2 − M. Se pagan si **S = 2M**: el giro mayor es la suma de los demás.
-2. Un plano girado: M = 2M, imposible. Cae D = 8.
-3. Dos planos: ángulos iguales, D = 6.
-4. Tres planos: a + b = c, D = 4.
-5. Con cargas distintas a igual mano y D par queda D = 4. Con un solo giro y R2451 giran tres planos.
-6. De a + b = c **sale** un espinor que el giro deja quieto. Es una consecuencia. No dice que los estados que sobreviven sean los de ese espinor.
-7. Si el orden divide a 6 y c < 1/2, solo cabe (1, 1, 2)/6. Ahí el vacío −1/6 y el coste 1/6 son resultados. El orden 6 sigue impuesto: (1, 2, 3)/7 también cumple S = 2M.
+1. El giro derecho es de orden 6 exacto sobre los vectores, y actúa él solo.
+2. En el sector de ese giro hay **un** estado de Neveu–Schwarz sin masa que usa una vibración positiva, de bosón o de fermión, sin momento interno.
+3. A igual mano, partícula y antipartícula llevan cargas distintas (R8380), y D es par.
 
-**El caso de media vuelta, M = 1/2.** Un plano de media vuelta tiene una vibración de coste cero, y la siguiente cuesta 1.
+**Conclusión.** Un plano girado es imposible. Dos planos quietos los excluye R2451. Con tres girados solo queda (1, 1, 2)/6, con vacío −1/6 y el reparto 1/72 + 1/144. Lo he repetido con todos los giros de orden 6 de tres planos: de ocho, solo (1, 1, 2)/6 paga con una vibración positiva. El (1, 2, 3)/6 también tiene escalares sin masa, pero su vacío ya es 0.
 
-- La primera **positiva** nunca paga el vacío. Con otros dos giros a ≤ b < 1/2 haría falta b − a = 1/2, imposible si a > 0. Con dos medias vueltas o más el vacío no es negativo.
-- S = 2M significa entonces que el vacío ya es 0. Es el caso (1, 2, 3)/6 de 610: la materia sale del propio vacío.
+**Qué sigue impuesto:** el orden 6 y ese estado sin masa. El estado no es un quark ni lo pide la consistencia.
 
-*Simbólico; comprobado con giros en pasos de 1/24, 1/30 y 1/42.*
+**Dos complementos.**
 
-**¿Qué hecho físico haría sin masa esa primera vibración?** Ninguno observado lo obliga. He mirado tres.
+- *Sin pedir el orden 6.* Un sector con los tres planos girados tiene un escalar sin masa, sin momento interno ni vibraciones de bosón, si y solo si el giro mayor es la suma de los otros dos, o los tres suman 1. Prueba: cada plano se queda en su vacío o enciende su primer fermión, que cuesta 1/2 − t. Encender ninguno pide S = 1, con S la suma. Encender uno pide S = 2t, y ese plano es el mayor. Encender dos pide que dos giros sumen 1 más el tercero, imposible. Encender tres pide S = 2, imposible. En los dos casos hay un espinor quieto y una lectura con carga común 1, gasto 1/6. *Simbólico.*
+- *Media vuelta.* Si el giro mayor es 1/2, la primera vibración fermiónica positiva nunca paga el vacío: haría falta que los otros dos difieran en 1/2.
 
-| Hecho | ¿Obliga? | Por qué |
+### ¿Qué partícula observada sería ese estado?
+
+**Solo el Higgs.** Se descarta una a una.
+
+| Observado | ¿Puede ser un estado de Neveu–Schwarz de un sector girado? | Por qué |
 |---|---|---|
-| Hay quarks y leptones ligeros | no | su sector tiene energía 0 con cualquier giro (sección 3) |
-| Las cargas distinguen partícula y antipartícula a igual mano | no | obliga a que giren tres planos, no a S = 2M: R9591 tiene S = 3/2, M = 1/2 y tres familias |
-| Hay un Higgs ligero | **casi** | ver abajo |
+| Quarks y leptones | no | son de Ramond, con energía 0 para cualquier giro |
+| Gravitón, gluones, fotón, y W y Z transversales | no | su índice de espacio cuesta 1/2, más que el vacío de cualquier sector girado: solo salen del sector sin girar |
+| **Higgs** | **sí** | es un escalar |
+| W y Z longitudinales | sí, y son lo mismo | son las otras tres componentes del doblete del Higgs |
 
-La vibración es un **escalar** de carga común 1. El candidato natural es el Higgs:
+**Ligero en vez de sin masa.** Sin momento interno, las energías de un sector van en saltos de 1/12 como mínimo. El primer nivel por encima de cero ya tiene una masa del orden de la escala de la cuerda. Un lazo corrige mucho menos si el acoplo es débil. Por eso un Higgs ligero pide nivel de árbol exactamente cero. Que además el lazo no le dé una masa grande es otro problema, y la ley no lo resuelve. *Argumento físico.*
 
-> Si un sector con los tres planos girados tiene un escalar sin masa, sin momento interno y sin vibraciones de bosón, entonces S = 2M o S = 1.
+**¿Tiene que estar en el sector del propio giro? No.** La potencia del giro se conserva en el acoplo directo: las tres potencias suman 0 o 6.
 
-Prueba. Cada plano puede quedarse en su vacío o encender su primer fermión, que cuesta 1/2 − t. Encender ninguno pide S = 1. Encender uno pide S = 2t, y ese plano es el mayor. Encender dos pide que dos giros sumen 1 más el tercero, imposible. Encender tres pide S = 2, imposible. Los demás modos ya cuestan demasiado.
+| Dónde está el Higgs | Une fermiones de materia de potencias | Giros de orden 6 con tres planos que lo permiten |
+|---|---|---|
+| 0, sin girar | 0 y 0, o 3 y 3 | los ocho: no informa |
+| **1, el sector del giro** | 2 y 3 | **(1, 1, 2)** y (1, 2, 3); con vibración positiva, solo (1, 1, 2) |
+| 2 | 1 y 3, o 2 y 2 | los ocho: no informa |
+| 3 | 1 y 2, o 0 y 3 | (1, 1, 2), (1, 2, 3), (2, 3, 3) |
 
-En los dos casos hay un espinor quieto y una lectura con carga común 1, es decir, **gasto 1/6**. Con orden exactamente 6 y sin medias vueltas S = 1 no cabe, y queda (1, 1, 2)/6. Así que un Higgs ligero de ese tipo da la suma entera, el 1/6 y los cuatro términos, sin supersimetría en el espacio. *Simbólico.*
+Hay además acoplos con un fermión sin girar del tipo «compañero de fuerza» (q = 3/2). Unen la potencia 1 con un Higgs de la potencia 5, que es la antipartícula del de la potencia 1. *Simbólico, con las cargas de la mitad 0 y giros que suman un entero.*
 
-**Por qué solo «casi».**
+- **Lo que sí se deduce.** Si algún quark viene de la potencia 1 o de la 2, y su masa sale de un acoplo directo, su Higgs **está girado**. No puede venir del sector sin girar. Responde a la pregunta que dejé abierta: un Higgs sin girar solo da masa a parejas 0–0 y 3–3.
+- **M27.** Dos de las tres familias de Q vienen de la potencia 1 y una de la 3. El acoplo directo del quark up es 1–2 con Higgs de la **3**, no de la 1. En el quark down hay de los dos: 6 parejas permitidas usan la potencia 3 y 2 usan el Higgs del propio giro. Así que en M27 el estado de Astra existe y tiene un doblete de Higgs, pero no es el que da masa al quark up.
+- **610.** Q, uᶜ y eᶜ netos vienen todos de la potencia 3.
 
-- El Higgs puede venir del sector sin girar. Allí es una vibración de coste 1/2 contra un vacío de −1/2: no tiene masa con ningún giro, y no obliga a nada.
-- Puede llevar momento interno o una vibración de bosón. El giro (1/6, 1/4, 1/4) paga con un bosón y no tiene espinor quieto.
-- Puede venir de una potencia con solo dos planos girados. En M27 los Higgs que más bajan están en la potencia 3, que gira dos; en la potencia 1 hay uno.
-- «Ligero» es un dato a baja energía. «Sin masa a nivel árbol» es una suposición: sin supersimetría un lazo le da una masa del tamaño de la cuerda.
+*Numérico para las dos cuerdas.*
+
+**Veredicto.** El Higgs es el único candidato observado. Su existencia y su ligereza **apoyan** el paso 4, pero no lo obligan: puede estar en la potencia 0, 2 o 3. Un Higgs en la potencia 3 deja tres giros, y uno de ellos, (2, 3, 3)/6, no suma un entero. El paso 4 sigue siendo una hipótesis física.
 
 **El orden del giro sobre los espinores.** Un solo plano girado 1/6 da −1 a la sexta potencia. Si el giro es de orden 6 en vectores **y** en espinores, un solo plano no vale, y cae D = 8 (Astra). Con orden 12 en espinores, u orden 3 en vectores, la pregunta se reabre. Añado un límite: ese doble orden 6 no obliga a la suma entera. El giro (0, 2, 3, 3)/6 lo cumple y no la tiene.
 
@@ -201,8 +210,7 @@ En los dos casos hay un espinor quieto y una lectura con carga común 1, es deci
 |---|---|---|
 | Solo gira la derecha y vacío más bajo (sección 5) | sí | sí, el del oscilador |
 | Vacío −1/6 en un sector (Astra) | **no, es la hipótesis** | **no es una deducción independiente**: es la misma cifra con otro signo |
-| La primera vibración fermiónica paga el vacío, y orden 6 (Astra) | **sí** | **sí** |
-| Nivel positivo en el generador (Astra, R2454) | sí | sí, pero se ha pedido que haya un coste positivo |
+| Nivel positivo en el sector del giro y orden 6 (Astra, R2454) | **sí** | **sí**, pero se ha pedido que haya un coste positivo |
 | Higgs de la misma mitad (sección 1) | no usa el vacío de un sector | sí: q² ÷ 6 con q = 1 y tres planos |
 
 La última fila es otra cosa. Allí −1/6 es la suma de dos direcciones, sus compañeros y la carga común, y vale porque **ya** hay dos direcciones y tres planos. Con D = 4 puesto, «(1/6) ÷ (1/12) = 2» comprueba que todo encaja. No deduce D.
@@ -224,8 +232,10 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 1. **Cuerda cerrada.** 24 vibraciones a cada lado, D = 26. *Impuesto.*
 2. **Hay electrones.** Un lado recibe compañeros en la superficie y baja a 8 direcciones, D = 10. *Deducido, si el espín 1/2 viene de ahí.*
 3. **Hay quarks.** No caben en un lado así, en ningún D ≥ 4: el otro sigue con 24. A igual mano, quark y antiquark se distinguen: quedan 2 direcciones y 9 unidades internas, D = 4. *Deducido con las hipótesis de R10844 y R8220.* Contraejemplo si solo se pide que las dos manos sean distintas: D = 6 y D = 10 (R8382, R8383).
-4. **En el sector girado la primera vibración fermiónica paga el vacío** (Astra). Entonces el giro mayor es la suma de los otros: a + b = c. La suma de los giros es entera, la materia gasta 1/24 y ese escalar gasta 1/6: (1/6) ÷ (1/24 + 1/48 + 1/48) = 2. *La condición se impone; es la hipótesis más débil encontrada, y un Higgs sin masa en ese sector casi la daría. El resto se deduce.* Contraejemplos: R9591 no la cumple y tiene tres familias. En 610, además, hay Higgs de gasto 0.
-5. **El giro usa el 2 y el 3, orden 6, sin medias vueltas.** Solo cabe (0, 1/6, 1/6, 1/3), y el último 1/48 se ve como 1/72 + 1/144. *El orden se impone; el giro y el vacío −1/6 se deducen.* Contraejemplo: (1, 2, 3)/7. Otra vía da los pasos 4 y 5 a la vez, sin pedir el orden: que gire solo la derecha, con el vacío más bajo (sección 5). M1 no la cumple.
+4. **El giro es de orden 2 × 3 y en su sector un estado sin masa paga el vacío con una vibración positiva** (Astra, R2454). Entonces el giro es (0, 1/6, 1/6, 1/3), el vacío es −1/6 y la vibración cuesta 1/6. *Las dos condiciones se imponen. El Higgs es el único estado observado que podría ser ese, y no está obligado a estar ahí. El giro y el vacío se deducen.* Contraejemplos: R9591 no lo cumple y tiene tres familias; en M27 el quark up usa un Higgs de otra potencia.
+5. **Lo que se lee después.** Los giros suman un entero: la materia gasta 1/24 en la carga común, y un Higgs que une dos fermiones de la misma mitad gasta 1/6. El último 1/48 se ve como 1/72 + 1/144. La cuenta cierra: (1/6) ÷ (1/24 + 1/48 + 1/72 + 1/144) = 2. *Deducido.* Contraejemplo a que todo Higgs gaste 1/6: 610.
+
+Otra vía da el paso 4 sin pedir el orden ni el estado: que gire solo la derecha, con el vacío más bajo (sección 5). M1 no la cumple.
 
 **Qué añade.** Los pasos 4 y 5 ya no piden supercompañeros. Su mejor apoyo observado es el Higgs, y ese apoyo es incompleto.
 
@@ -239,7 +249,7 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 - M27 está apartada como universo (R10005, R10008), y 610 es una silla en ese punto (R6061). Aquí sirven solo como laboratorio.
 - Todo supone vibraciones internas libres. En un interior general puede no haber carga común; queda solo el 3/8.
 - De R9591 leí el informe y calculé q a mano; no rehíce su espectro. Los 43 espectros de la órbita 5 están en una memoria local, no en el repositorio.
-- Ejecutado: `core_nosusy.py` (fermion, turns, sectors, s610, m27, astra, balance, cache) y `ruff` sobre ese archivo. Ni pytest ni Lean.
+- Ejecutado: `core_nosusy.py` (fermion, turns, sectors, s610, m27, astra, balance, higgs, cache) y `ruff` sobre ese archivo. Ni pytest ni Lean.
 
 ## 10. Registro propuesto
 
@@ -258,8 +268,11 @@ La ley habla de energías de la superficie de la cuerda, sector por sector y a n
 
 | R10910 | Vector order 6 and spinor order 6 exclude a single turned plane (Astra) but do not force the turns to add to a whole number: (0,2,3,3)/6 | symbolic, complete list by code |
 | R10911 | A sector with three turned planes has a massless scalar without lattice momentum or boson oscillators if and only if the largest turn is the sum of the other two or the three add to 1; both leave a still spinor and allow common charge 1, cost 1/6 | symbolic |
-| R10912 | With a half turn the first positive NS fermion mode never pays the vacuum; S = 2M then means a zero vacuum (completes the half-turn case of Astra's preliminary R2454) | symbolic |
+| R10912 | With a half turn the first positive NS fermion mode never pays the vacuum; S = 2M then means a zero vacuum (complements Astra's R2454) | symbolic |
+| R10913 | The massless NS state of a turned sector asked for by R2454 can only be a scalar: gauge bosons and the graviton come from the untwisted sector, quarks and leptons from Ramond; the Higgs doublet is the only observed candidate | symbolic |
+| R10914 | A direct mass for a quark of power 1 or 2 of the turn needs a turned Higgs; the Higgs need not sit in the generator's own sector: in powers 0 and 2 it does not restrict the turn, in power 3 it leaves (1,1,2), (1,2,3), (2,3,3) | symbolic, half 0, whole sum |
+| R10915 | In M27 a Higgs doublet of the generator's sector exists and has 2 allowed direct down couplings, but the up couplings use the Higgs of power 3 | numerical |
 
-R10913 a R10919 quedan libres. Las entradas de Astra de la sección 5 son suyas (R2454 y #130) y no llevan ID mío.
+R10916 a R10919 quedan libres. Las entradas de Astra de la sección 5 son suyas (R2454 y #130) y no llevan ID mío.
 
-**Siguiente paso.** Ver si el Higgs puede dejar de ser «casi». Pregunta concreta: en una cuerda con cargas distintas a igual mano, ¿un Higgs del sector sin girar puede dar masa directa a tres familias que vengan de sectores girados? Si la suma de potencias lo impide, el Higgs tiene que ser girado y la condición del paso 4 tendría un hecho físico detrás.
+**Siguiente paso.** Buscar si algo obliga a que haya quarks up en las potencias 2 y 3 a la vez. Esa pareja sí pide el Higgs del propio giro, y con él sale (1, 1, 2)/6. Primera prueba: qué potencias pueden llevar un número neto de Q y de uᶜ en una cuerda con las tres familias en la misma mitad.

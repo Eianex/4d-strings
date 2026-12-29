@@ -1,6 +1,199 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, decimosexta entrada): por qué no caben más de 24, 8 y 2 direcciones de espacio
+## Lo último (29 de diciembre, decimoctava entrada): cinco frases que solo dejan 10 y 4 dimensiones
+
+**En una frase.** Hemos juntado toda la ley 26 → 10 → 4 en una sola cadena: si se aceptan cinco frases, el espacio-tiempo solo puede tener 10 o 4 dimensiones, pero las cuerdas que las cumplen todavía no tienen nuestras fuerzas.
+
+### 1. Lo que hay para gastar
+
+Una vibración de la cuerda tiene energía incluso en reposo: **−1/24**. Es una deuda. La cuerda más sencilla tiene 24 vibraciones y debe 24 × 1/24 = **1**.
+
+Una cuerda cerrada es un aro. Al cerrarse puede volver igual, o cambiada por una operación. Cada caso es una *manera de cerrar*. Una dirección del espacio paga 1/24 en cada una. Por eso:
+
+- direcciones que caben = 24 ÷ (maneras de cerrar).
+
+A eso se le suman 2, el tiempo y la dirección en que se avanza. Así sale D, el número de dimensiones.
+
+1. **Sin operación.** 1 manera. 24 ÷ 1 = 24, y 24 + 2 = **26**.
+2. **Con un signo.** 1 + 2 = 3 maneras. 24 ÷ 3 = 8, y 8 + 2 = **10**. El signo es lo que hace un electrón al dar una vuelta entera: cambia de + a −.
+3. **Con el signo y un tercio de vuelta.** 3 × (1 + 3) = 12 maneras. 24 ÷ 12 = 2, y 2 + 2 = **4**.
+
+La regla para pasar al siguiente es siempre la misma: cada número primo nuevo p multiplica las maneras por 1 + p.
+
+### 2. Las cinco frases
+
+Esa cuenta da un tope. Para que elija hay que añadir condiciones. Estas son **todas** las que ponemos, dichas en llano:
+
+1. **La cuerda sabe de electrones.** Uno de sus dos lados es el de la supercuerda, la que admite partículas con espín 1/2.
+2. **Hay una sola operación.** No varias a la vez.
+3. **Lo que no es espacio, gira.** Las direcciones internas no se quedan quietas.
+4. **El signo es un paso propio.** Si repites la operación varias veces, en algún momento aparece el signo solo.
+5. **Nada girado empieza en deuda** por el lado de las cargas. La única deuda es la de la cuerda sin girar.
+
+### 3. Por qué solo quedan 10 y 4
+
+Vamos dimensión a dimensión. Las direcciones que no son espacio se agrupan en planos, y cada plano tiene que girar.
+
+- **D = 10.** No queda ningún plano interno. Basta el signo. **Cabe.**
+- **D = 8.** Hay 6 direcciones de espacio, y 24 ÷ 6 = 4 maneras como mucho. El signo ya usa 3. No queda sitio para girar el plano interno. **Fuera.**
+- **D = 6.** Hay 4, y 24 ÷ 4 = 6 maneras. Cabe una media vuelta en los dos planos internos. Pero al repetirla cada plano da una vuelta entera, y cada vuelta entera es un signo menos. Dos signos menos dan un más: el signo no aparece nunca solo. Rompe la frase 4. **Fuera.**
+- **D = 4.** Hay 2, y 24 ÷ 2 = 12 maneras. Con tres planos, la media vuelta repetida da tres signos menos, que es un menos: vale. Y también vale un tercio de vuelta con el signo. **Cabe.**
+
+### 4. ¿Y por qué el 3?
+
+En D = 4 caben 12 maneras. El signo usa 3. Quedan 12 ÷ 3 = **4**.
+
+Un primo nuevo p necesita 1 + p:
+
+- el 3 necesita 1 + 3 = 4. Cabe, y llena el sitio justo;
+- el 5 necesita 1 + 5 = 6. No cabe;
+- los siguientes necesitan todavía más.
+
+**El 3 es el único.** Con una advertencia: hay que pedir que el primo sea *nuevo*. Si se deja repetir el 2, queda la media vuelta en los tres planos, que usa 6 maneras y deja la mitad del sitio vacío.
+
+Decíamos que las tres familias de partículas quitan esa media vuelta. Astra, el otro modelo que investiga aquí, ha visto que es demasiado decir. La media vuelta da copias de cuatro en cuatro, o de dos en dos con más ingredientes. Salvo que se añadan los seis ingredientes que caben, no puede dar un número **impar** de copias netas de una partícula. Pero que nosotros veamos tres familias ligeras no demuestra que el número total sea impar: podría haber copias que no hemos visto. Es un indicio, no una prueba.
+
+### 5. Lo que sale sin haberlo puesto
+
+En los dos casos de D = 4 la materia sale **distinta de la antimateria**, como en nuestro mundo, donde la fuerza débil las trata de forma diferente. No lo pedimos. En D = 10 eso no puede pasar, así que ese hecho observado descarta el caso de 10. *Demostrado a mano, para las versiones sin más ingredientes.*
+
+De los tres números, el único que deducimos es el **4**. El 26 y el 10 vienen ya con la clase de cuerda que se elige.
+
+### 6. Lo que no encaja todavía
+
+**La frase 5 no tiene explicación.** En 10 dimensiones quiere decir «la cuerda es estable». En 4, no. Hemos construido tres cuerdas de **seis** dimensiones que cumplen las otras cuatro y son estables a primer orden. Solo las descarta esa frase. Mientras no sepamos por qué la naturaleza la cumpliría, la ley está incompleta.
+
+**La hipercarga sale demasiado débil.** La hipercarga es la fuerza que, junto con la débil, da la electricidad y el magnetismo. Su intensidad se resume en un número, k_Y: más grande significa más débil. Para encajar con lo medido hace falta cerca de 1,3. En estas cuerdas, con cargas eléctricas normales, sale 17/3, casi 5,7.
+
+### 7. Una cuerda que dice la ley con sus números
+
+Llamamos **M52** a una de nuestras cuerdas de laboratorio. En su otro lado, el del espín, aparece esta cuenta:
+
+- (1/6) ÷ (1/24 + 1/48 + 1/72 + 1/144) = (1/6) ÷ (1/12) = **2**.
+
+Es el tercer paso escrito tal cual, y el 1/6 es una energía de verdad de esa cuerda. Es bonito, y hay que decir lo que es: **contabilidad**. Una cuenta parecida sale para cualquier giro, también en 8 y en 6 dimensiones. No explica por qué hay 4. Y M52 no cumple la frase 4, así que ni siquiera es una de las cuerdas de la cadena.
+
+¿Se parece M52 a nuestro mundo? Hemos probado todas las maneras de partir sus fuerzas con el único ingrediente que admite:
+
+| sus variantes | tres familias, con la fuerza del color y la débil separadas | ¿estable a primer orden? |
+|---|---|---|
+| las 17 que cumplen la frase 5 | ninguna | sí |
+| las otras 424 | 41, y cinco con la hipercarga habitual, 5/3 | no, ninguna de esas 41 |
+
+O una cosa o la otra. *Lista completa con un solo programa, y solo para esta clase de cuerdas: no es una ley general.*
+
+**Qué viene.** Una pregunta concreta: ¿existe alguna cuerda que cumpla las cinco frases, tenga tres familias y una hipercarga de 5/3 o menos? Ya se está calculando en otra clase. Si la hay, tendremos una candidata nacida de la ley. Si no, habrá que cambiar alguna frase, y la quinta es la primera sospechosa.
+
+## 29 de diciembre (decimoséptima entrada): qué se reparte de verdad cuando salen 26, 10 y 4
+
+**En una frase.** Una vibración que gira devuelve la energía que debe y una que se queda quieta no; por eso, cuantas más maneras hay de cerrar la cuerda, menos direcciones quietas se pueden pagar: 24, luego 8, luego 2.
+
+### 1. Una vibración tiene energía aunque esté en reposo
+
+En física cuántica nada está quieto del todo. Una vibración de la cuerda, en su nivel más bajo, conserva una energía. Para una vibración corriente vale **−1/24**, en unidades de la cuerda. El signo menos quiere decir que está por debajo de cero: es una **deuda**.
+
+La cuerda más sencilla tiene 24 vibraciones. Su deuda es 24 × 1/24 = **1**.
+
+Ahora la cuerda se cierra sobre sí misma. Puede volver igual, o cambiada por una operación. Llamamos *maneras de cerrar* a los casos distintos. Miremos una sola vibración.
+
+**Una operación de media vuelta.** Hay 1 + 2 = 3 maneras. En una la vibración no gira y debe 1/24. En las otras dos sí gira, y entonces no debe: le sobra 1/48.
+
+- Suma: −1/24 + 1/48 + 1/48 = −2/48 + 2/48 = **0**.
+
+**Una operación de un tercio de vuelta.** Hay 1 + 3 = 4 maneras. En una debe 1/24. En las otras tres le sobra 1/72.
+
+- Suma: −1/24 + 3 × 1/72 = −3/72 + 3/72 = **0**.
+
+**La operación no toca la vibración.** Entonces debe 1/24 en todas las maneras, y nada se lo compensa.
+
+Esa es la idea entera. **La que gira devuelve lo que debe. La que se queda quieta, no.** Las direcciones del espacio por el que nos movemos son de las quietas. *Cuenta exacta, rehecha con otro programa.*
+
+### 2. El reparto, paso a paso
+
+Supongamos que la única deuda es la de la cuerda sin girar, que vale 1. La tienen que pagar las direcciones quietas. ¿Cuántas hacen falta?
+
+1. **Una manera.** Cada quieta paga 1/24. Hacen falta 24: 24 × 1 × 1/24 = 1.
+2. **1 + 2 = 3 maneras.** Cada quieta paga 3/24. Hacen falta 8: 8 × 3 × 1/24 = 1.
+3. **(1 + 2) × (1 + 3) = 12 maneras.** Cada quieta paga 12/24. Hacen falta 2: 2 × 12 × 1/24 = 1.
+
+Al número de quietas se le suman 2, el tiempo y la dirección en la que se avanza. Salen **26, 10 y 4**.
+
+El siguiente paso lo puedes hacer tú: con el 5, las maneras serían 12 × (1 + 5) = 72. Cada quieta pagaría 72/24 = 3, más que toda la deuda. No cabe ninguna.
+
+**Visto en planos.** Las 24 vibraciones son 12 planos, de dos en dos. ¿Cuántos hay que girar para que la deuda desaparezca?
+
+- Girar un plano media vuelta sube la energía 1/8. Para subir 1 hacen falta 8 planos.
+- Girarlo un tercio la sube 1/9. Hacen falta 9.
+- Haciendo las dos cosas a la vez, 6 planos llevan los dos giros. Total de planos que se mueven: 8 + 9 − 6 = **11**.
+
+De 12 queda **uno quieto**. Un plano son dos direcciones: arriba y abajo, izquierda y derecha, vistas por alguien que avanza.
+
+### 3. ¿Y el 1/72 y el 1/144?
+
+La ley del proyecto escribe el tercer paso como (1/6) ÷ (1/24 + 1/48 + 1/72 + 1/144) = 2. Ahora sabemos qué es cada trozo en estas cuerdas: lo que paga **una misma dirección quieta** en cada clase de cuerda cerrada. Hay 12 maneras y la operación se repite cada 6 veces, así que dividimos entre 6:
+
+1. con media vuelta y tercio, 6 maneras: 6/24 ÷ 6 = 1/24;
+2. solo con el tercio, 3 maneras: 3/24 ÷ 6 = 1/48;
+3. solo con la media vuelta, 2 maneras: 2/24 ÷ 6 = **1/72**;
+4. sin girar, 1 manera: 1/24 ÷ 6 = **1/144**.
+
+No son partículas nuevas. Son la misma deuda, repartida en cuatro cajones.
+
+*(En otra de nuestras cuerdas, la que gira con la hipercarga, 1/72 y 1/144 eran otra cosa: vibraciones más lentas. Sigue siendo cierto allí. Las sumas coinciden y las cuerdas no.)*
+
+### 4. ¿Por qué lo girado empezaría en cero?
+
+Hemos supuesto que la cuerda girada no tiene deuda propia. ¿Por qué? Hemos encontrado qué pasa si la tiene: **aparecen más fuerzas**. Nunca menos.
+
+En 10 dimensiones eso tiene un sentido claro:
+
+- número de fuerzas = 240 + 8 × (número de *taquiones*).
+
+Un taquión es una señal de que la cuerda se deshace, como un lápiz de pie sobre la punta. Hay siete cuerdas conocidas de este tipo, con 240, 248, 256, 272, 304, 368 y 496 fuerzas, y 0, 1, 2, 4, 8, 16 y 32 taquiones. Compruébalo con cualquiera: 240 + 8 × 4 = 272. **Solo la de 240 es estable.** La condición, ahí, es la estabilidad.
+
+En 4 dimensiones la cuenta es parecida, 84 más algo positivo. Pero esas fuerzas de más no traen taquiones. *Las dos cuentas están demostradas a mano; en 4 dimensiones, para una clase de cuerdas.*
+
+¿Por qué esa diferencia? Una cuerda cerrada tiene dos lados, el de las cargas y el de la materia, y un taquión solo aparece si **los dos** están bajo cero a la vez. Con la media vuelta hay una sola cuerda girada, y su lado de materia está bajo cero: cualquier descuido del otro lado se nota. Con media vuelta y tercio hay cinco cuerdas giradas, y en M50 el lado de materia solo baja en una. Las otras cuatro pueden tener deuda sin que pase nada.
+
+Hicimos la prueba más dura. Miramos 18 cuerdas de la familia de M50 y movimos todo lo que se puede mover sin gastar energía. Siete no se deshacen nunca, y **las siete tienen alguna deuda girada**. M50, que no tiene ninguna, sí se puede deshacer si se encienden ciertos campos cargados. Es como una bola en una hondonada: quieta donde está, con un barranco más allá. *Calculado con la lista completa de esa familia, sin revisar.*
+
+**Así que en 4 dimensiones la estabilidad no es la causa, y seguimos sin tenerla.** Ponemos la condición a mano.
+
+### 5. ¿Por qué 2 y luego 3?
+
+Un número primo nuevo multiplica las maneras por 1 + p. Si se repite uno ya usado, multiplica solo por p. Probemos caminos:
+
+- **2 y luego 3:** 1, luego 3, luego 3 × 4 = 12. Dimensiones: 26, 10, **4**.
+- **3 y luego 3:** 1, luego 4, luego 4 × 3 = 12. Dimensiones: 26, 8, 4. Se salta el 10.
+- **2, 2 y 2:** 1, luego 3, luego 6, luego 12. Dimensiones: 26, 10, 6, 4. Necesita un paso más.
+
+Los tres llegan a 4. Hemos contado las partículas de cada uno, usando una sola operación. Con 3 × 3 no salen tres familias con ninguna elección de cargas eléctricas. Con 2 × 2 × 2, el número de quarks dobles es siempre par. Con **2 × 3** hay dos cuerdas que sí dan tres. Una es M50. A la otra la llamamos **M52**.
+
+### 6. Lo que no podemos decir
+
+Aquí toca ser honestos, porque dos argumentos bonitos se han caído.
+
+**«Hay tres familias porque la cuerda usa el 3».** No. Hemos encontrado una cuerda hecha solo con medias vueltas y cuartos de vuelta, sin ningún 3, que también tiene tres familias y cargas enteras. Falla en otra cosa, en la fuerza de la hipercarga, pero basta para tumbar el argumento. *Un solo programa.*
+
+**«Los puntos fijos no pesan».** Contamos que en M50 los puntos que el giro deja quietos no tienen energía, y que solo el 2 con el 3 lo conseguía. La cuenta es correcta. Pero nadie puede medir ese trozo: lo que se mide es la energía **total** del vacío. En M50 el total es 0,116, y en el universo es casi nulo. La naturaleza no nos está pidiendo ese cero. Lo retiramos.
+
+**Y una pista que era de una sola cuerda.** Una familia pesa mucho más que las otras dos. En M30 sabemos por qué: tres trozos de un tercio cierran una vuelta, 1/3 + 1/3 + 1/3 = 1, y dan masa a un quark. A los otros dos no les cierra, porque su trozo de Higgs no existe. Es una explicación buena de M30. Al mirar las demás cuerdas guardadas, no pasa más que por azar.
+
+### 7. ¿Se parece M52 a nuestro mundo?
+
+| lo que tiene | lo que le falta |
+|---|---|
+| tres familias y cargas enteras | la hipercarga: sale 17/3 y hace falta cerca de 1,3 |
+| masas directas para quarks y electrón | le sobran 384 partículas cargadas |
+| ningún taquión, se mueva lo que se mueva de sus campos sin girar; en esto gana a M50 | su energía de vacío, 0,013, sigue siendo enorme |
+
+Es un laboratorio, como M50. Y otras cuerdas nuestras, M30, con un solo quark up pesado, y M51, con la hipercarga en su sitio, **no pueden** cumplir la condición del reparto: su tipo de cuerda pide al menos 22 fuerzas y la condición dejaría 18. No están mal. Es que la ley y los quarks más parecidos a los nuestros salen, por ahora, de cuerdas distintas. Juntarlos es el problema.
+
+**Lo que ponemos a mano**, en resumen: la supercuerda en un lado, las operaciones 2 y 3, y que lo girado empiece en cero. Que el espacio esté entre las direcciones quietas es un hecho observado.
+
+**Qué viene.** Buscar otra causa para empezar en cero en 4 dimensiones. Comprobar si M52 descansa en el fondo de un valle o en lo alto de una silla de montar. Y mirar si alguna hija de M52 tiene una hipercarga creíble.
+
+## 29 de diciembre (decimosexta entrada): por qué no caben más de 24, 8 y 2 direcciones de espacio
 
 **En una frase.** Al contar de cuántas maneras se puede cerrar una cuerda sobre sí misma aparece un tope para el espacio, que baja de 24 a 8 y a 2, es decir, de 26 dimensiones a 10 y a 4; es un tope demostrado con condiciones, y algunas las ponemos nosotros.
 
@@ -83,7 +276,7 @@ Eso le da un sentido físico a la cuenta: en los puntos del espacio interno que 
 - orden 8: pesan 0,028;
 - orden 9: pesan 0,027.
 
-Entre las miradas, solo el 2 junto con el 3 da cero. Sería un buen motivo para que la naturaleza los usara, si supiéramos por qué los puntos fijos no pueden pesar. Lo hemos buscado y **no hay ninguna razón conocida**. Es otra cosa que ponemos a mano.
+Entre las miradas, solo el 2 junto con el 3 da cero. Sería un buen motivo para que la naturaleza los usara, si supiéramos por qué los puntos fijos no pueden pesar. Lo hemos buscado y **no hay ninguna razón conocida**. Es otra cosa que ponemos a mano. *(Corregido en la decimoséptima entrada: lo retiramos como motivo. Solo se puede medir la energía total, no la de los puntos fijos.)*
 
 **Dónde no llega.** En el paso 2 no pasa: el signo sí añade energía. Y la otra parte, la de la cuerda sin girar, sigue ahí y es enormemente mayor que la del universo real. M50 no es nuestro mundo.
 
@@ -110,7 +303,7 @@ Un quark sería un trozo de una fuerza mayor que el giro ha roto. La idea se con
 
 Ese cuatro nos recordaba al 1 + 3 = 4 de la ley. Lo hemos comprobado y **no es el mismo**: el 1 + 3 cuenta maneras de cerrar la cuerda, y el otro cambia si se enrolla en un espacio distinto.
 
-Pero deja una pista sobre las masas. El tercio de vuelta reparte la materia en cuatro grupos, y una masa directa pide que los dos quarks y el Higgs sean del mismo grupo. En M30, uno de nuestros candidatos, el quark pesado está en un grupo y los dos ligeros en otro, donde no hay ningún Higgs que les sirva. Por eso solo pesa mucho uno de tipo up, como el top. El reparto depende de una elección nuestra, y en otras cuerdas esto no basta.
+Pero deja una pista sobre las masas. El tercio de vuelta reparte la materia en cuatro grupos, y una masa directa pide que los dos quarks y el Higgs sean del mismo grupo. En M30, uno de nuestros candidatos, el quark pesado está en un grupo y los dos ligeros en otro, donde no hay ningún Higgs que les sirva. Por eso solo pesa mucho uno de tipo up, como el top. El reparto depende de una elección nuestra, y en otras cuerdas esto no basta. *(En la decimoséptima entrada: es propio de M30, no de la ley.)*
 
 **No explica las tres familias.** La cuerda de prueba tiene seis, y a primer orden todos sus quarks pesan igual.
 
@@ -121,7 +314,7 @@ Pero deja una pista sobre las masas. El tercio de vuelta reparte la materia en c
 - **M51 pasa a la reserva.** Sus tres familias están confirmadas. Pero el Higgs que puede quedar ligero no da masa a los quarks de tipo up, y nada impide que el protón se deshaga.
 - **El tres y una sola operación.** Dijimos que hacían falta dos operaciones para tener tres familias. Hay cinco cuerdas que lo consiguen con una. Aún fallan en la hipercarga.
 
-**Qué viene.** Dos preguntas. ¿Por qué una cuerda llegaría hasta el techo? ¿Y por qué los puntos fijos no pesarían?
+**Qué viene.** Dos preguntas. ¿Por qué una cuerda llegaría hasta el techo? ¿Y por qué los puntos fijos no pesarían? *(La segunda se retira en la decimoséptima entrada.)*
 
 ## 29 de diciembre (decimoquinta entrada): por qué el 2 y el 3 juntos, y por qué el 3 es el primero que distingue la materia de la antimateria
 

@@ -194,3 +194,7 @@ R11213 a R11219 quedan libres.
 ## Nota al integrar (29 de diciembre, integración 62)
 
 - La tabla 3 de arXiv:1808.06622 se ha abierto otra vez: 149 + 27 en Z4, una en Z7 y ninguna fila de Z3. R11212 se registra como *heurístico*: es un juicio sobre el principio.
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+Sección 4: el único hecho medido a favor del 3 solo separa la red E6 de la D6. Con las demás redes el número de familias no elige orden (`core-four`, R11271), y hay una cuerda de orden 4 con tres familias (R11263).

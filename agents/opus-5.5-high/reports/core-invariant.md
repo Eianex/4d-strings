@@ -187,3 +187,7 @@ R11071 a R11079 quedan libres.
 
 - La pregunta final queda contestada en `core-match`: en esta cuerda el 2 del paso 3 es una coincidencia, 8 − 3 − 3, igual en cualquier D (R11120, R11125, R11127).
 - «Dos vibraciones de cada paso» son números **netos** de torres. Con sus cuatro vacíos quedan fijados (R11126).
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+Hay otra lectura de 1/72 y 1/144 para las cuerdas que tocan el techo: la parte de una dirección quieta en cada clase (`core-share`, R11383). La de aquí sigue valiendo para exp(2πiY).

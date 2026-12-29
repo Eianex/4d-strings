@@ -222,3 +222,11 @@ R11291 a R11299 quedan libres.
 - La condición «nada bajo cero» sigue siendo de la pareja cuerda y operación (sección 4). Lo que no depende de la escritura es la D que limita la cota y la tensión.
 - Hipótesis que conviene decir siempre (Astra, `notes/astra-primitive-bound.md` en su rama): los bloques se transforman entre sí salvo fases finitas. Su traza en el techo, 24, −8, +1, excluye el orden 11 y separa el 8 y el 9 (R2463, suyo).
 - **Correcciones de `core-tension`:** (D − 2)/2 impar no basta para el cero (sección 5); la constante del intercambio tiene que ser real (R11321). El orden 8 pasa la cota también con el signo, si va mezclado con el giro. «Nada bajo cero equivale a tensión cero» vale para signo por tercio, no para los órdenes 4, 8 y 9 (R11329).
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+La lectura «los puntos fijos no tienen tensión» no es algo que se mida: solo se observa la suma (R11370). El techo se escribe ahora como un balance de energía (`core-share`, R11381).
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+«Los órdenes 8, 9 y 11 dan el mismo techo» sigue siendo cierto. Si además el signo es un paso propio, caen los tres, y el rival que queda es la media vuelta en los tres planos, de orden 4 (`core-chain`, R11480).

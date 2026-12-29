@@ -518,7 +518,7 @@
 ~leytecho|leymaneras|los denominadores son esas maneras de cerrar
 ~leytecho|leydos|el techo y el hecho observado dan el mismo 4
 ~leytecho|m30|no cumple la condición: su techo es 8
-~leypeso|leyordenes|el peso es lo que las separa
+~leypeso|leyordenes|el peso las distingue, pero ningún dato lo pide
 ~leyordenes|leyorden48|otras cuerdas sin el par 2 × 3
 ~leycierre|leyhiper|la misma operación
 ~leylineas|m51|sus campos también se reparten así
@@ -526,3 +526,24 @@
 ~f43|m50|otra con tres familias y k_Y = 17/3
 ~m50|leydoslados|cumple las tres frases a los dos lados
 ~leylineas|m30|por qué solo pesa un quark up
+~leybalance|leytorres|otra lectura de 1/72 y 1/144, en otra cuerda
+~leybalance|leymaneras|las maneras de cerrar que se cuentan
+~leymenos|m30|nunca puede cumplirlo
+~leymenos|m51|nunca puede cumplirlo
+~leymenos|leycuerda|su suma es 4, no 1
+~leybajocero|m50|no tiene nada girado bajo cero y aun así puede hacerse inestable
+~m52|leyordenes|una de las dos con tres familias
+~m52|m50|comparten el giro de un bloque
+~leycuatro|leyorden48|otros controles sin ningún 3
+~leycuatro|leydosuno|también reparte en pareja y suelto
+~leyunapesada|m30|la causa de su quark pesado
+~leyunapesada|leylineas|la regla que lo decide
+~leycadena|m50|cumple las cinco frases
+~leycadena|leytecho|de ese tope parte la demostración
+~leycadena|leybajocero|la quinta frase, sin causa
+~leycadena|leydos|aquí sale lo que allí se ponía
+~leycadena|leycopias|qué separa el tercio de la media vuelta
+~leyhipercarga|m51|tiene 5/3, pero no cumple la quinta frase
+~leyhipercarga|m50hija|la lista que se está mirando
+~leyderecha|m52|el tercer paso, al pie de la letra
+~m52hijas|leyhipercarga|aquí la respuesta es no

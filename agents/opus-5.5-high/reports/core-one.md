@@ -297,3 +297,14 @@ R11057 a R11059 quedan libres.
 - M50 está publicada: [arXiv:1407.6362](https://arxiv.org/abs/1407.6362) (R11100). Su energía a un lazo está calculada: +0,116 M_s⁴ en el punto E₆, con el dilatón libre (R11109).
 - «Sin taquión a ningún tamaño» vale para M50 y no para sus hijas de tres familias (R11107).
 - Sección 9: sí hay una versión de 24, 8, 2 que habla del número real de direcciones, como **techo** (R11285). Astra la ha demostrado también (R2462, suyo).
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+El fallo de la cuenta de R11056 queda explicado, con signo, por sus estados bajo cero (`core-least`, R11420 a R11422, para D > 2).
+
+**Precisión (`core-rank`, R11470, R11471):** «M50 no tiene taquión a ningún tamaño» sigue bien para el toro. Con líneas de Wilson continuas, es decir, con campos cargados sin girar encendidos, sí lo tiene en algún punto.
+
+## Nota al integrar (29 de diciembre, integración 65)
+
+- **Corrección (`core-right`, R11522).** Los totales derechos con supersimetría cuentan compañeros libres. Con los estados que la supercuerda conserva, el total es 0, como ya decía la sección 9.
+- «Solo D = 10 y 4» vuelve en `core-chain` (R11480) con otras hipótesis, sin usar las direcciones quietas de la izquierda. Sigue hablando de una cuerda junto con su operación.

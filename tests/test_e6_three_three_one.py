@@ -6790,3 +6790,379 @@ def test_r11100_r11350_stored_data_of_integration_63():
     assert light == {"Q": 1, "u": 1, "d": 4, "e": 1}
     assert point["proton"]["u d d"][0] == point["proton"]["Q L d"][0] == 0
     assert set(point["proton"]["invariant factors"]) == {1}
+
+
+def test_r11260_r11472_stored_data_of_integration_64():
+    """Integration 64: balance of energy, ladder of ceilings, fewest forces, families."""
+    import ast
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import product
+    from math import comb, gcd, prod
+    from pathlib import Path
+
+    import sympy as sp
+
+    # R11380: over the ways to close a turned vibration adds to zero, a still one pays 1/24 in each
+    def ways(n):
+        return [p for p in product(range(n), repeat=2) if gcd(gcd(*p), n) == 1]
+
+    def lowest(x):  # one real vibration turned by x
+        x %= 1
+        return F(-1, 24) + x * (1 - x) / 4
+
+    for n in range(1, 25):
+        pairs = ways(n)
+        for k in range(n):
+            mean = F(sum(lowest(F(k * a, n)) for a, _ in pairs), len(pairs))
+            assert mean == (F(-1, 24) if k == 0 else 0)
+    assert F(-1, 24) + 2 * F(1, 48) == F(-1, 24) + 3 * F(1, 72) == 0
+    assert (lowest(F(1, 2)), lowest(F(1, 3))) == (F(1, 48), F(1, 72))
+
+    # R11382: planes; 8 with the half turn, 9 with the third, 6 with both, one still
+    def plane(x):
+        return 2 * lowest(F(x))
+
+    zero = []
+    for both, third, half in product(range(13), repeat=3):
+        still = 12 - both - third - half
+        if still < 0:
+            continue
+        e_half = (both + half) * plane(F(1, 2)) + (third + still) * plane(0)
+        e_third = (both + third) * plane(F(1, 3)) + (half + still) * plane(0)
+        e_both = (
+            both * plane(F(1, 6))
+            + third * plane(F(1, 3))
+            + half * plane(F(1, 2))
+            + still * plane(0)
+        )
+        assert 6 * e_both + 3 * e_third + 2 * e_half - 1 == -still
+        if min(e_half, e_third, e_both) >= 0 and still:
+            zero.append((both, third, half, still))
+    assert zero == [(6, 3, 2, 1)] and 8 + 9 - 6 == 11
+    # R11383: share of one still direction in each class
+    order = 6
+    share = [F(w, 24 * order) for w in (6, 3, 2, 1)]
+    assert share == [F(1, 24), F(1, 48), F(1, 72), F(1, 144)] and F(1, order) / sum(share) == 2
+    assert all(d * w * F(1, 24) == 1 for d, w in ((24, 1), (8, 1 + 2), (2, (1 + 2) * (1 + 3))))
+    # R11387: the sign in both E8, thirds in the torus and in K charge planes
+    for planes in range(9):
+        both = (
+            planes * plane(F(1, 6)) + 3 * plane(F(1, 3)) + (8 - planes) * plane(F(1, 2)) + plane(0)
+        )
+        third = (planes + 3) * plane(F(1, 3)) + (9 - planes) * plane(0)
+        assert 2 * both + third == 0 and ((min(both, third) >= 0) == (planes == 6))
+
+    # R11367: a new prime multiplies the ways by 1 + p, a repeated one by p
+    def ladder(path):
+        w, seen, dims = 1, set(), [26]
+        for p in path:
+            w *= p if p in seen else 1 + p
+            seen.add(p)
+            dims.append(2 + 24 // w)
+        return dims
+
+    assert [ladder(p) for p in ((2, 3), (3, 3), (2, 2, 2))] == [
+        [26, 10, 4],
+        [26, 8, 4],
+        [26, 10, 6, 4],
+    ]
+
+    # R11388, R11389, R11429: forces and fermions at the ceiling from the traces
+    first = 2 * 248 + 8
+    assert F(first - 8, 2) - 8 == 240
+    assert F(first - 8 + 2 * 9 + 2 * 1, 6) - 2 == 84 and F(first + 2 * 9 + 6 * 0, 9) - 2 == 56
+    split = [F(256 + 2 * t, 3) if not k else F(256 - t, 3) for t in (4,) for k in range(3)]
+    assert (
+        split == [88, 84, 84]
+        and 2 * (88 + 3 * 84) + 27 * (4 + 4) == 896
+        and 3 * 81 - 9 + 27 * 5 == 369
+    )
+
+    # R11421: D = 10 with the sign, 240 + 8 n, from the roots
+    roots = [
+        tuple(F(s * (i == a) + t * (i == b)) for i in range(8))
+        for a in range(8)
+        for b in range(a)
+        for s in (1, -1)
+        for t in (1, -1)
+    ]
+    roots += [tuple(F(x, 2) for x in v) for v in product((1, -1), repeat=8) if prod(v) == 1]
+    points = [(F(0),) * 8, *roots]  # and the norm-4 vectors 2 e_i, enough for these cosets
+    points += [tuple(F(2 * s * (i == a)) for i in range(8)) for a in range(8) for s in (1, -1)]
+    shifts = {
+        "E8": (F(0),) * 8,
+        "SO(16)": (F(1),) + (F(0),) * 7,
+        "E7 x SU(2)": (F(1, 2),) * 2 + (F(0),) * 6,
+    }
+
+    def block(v):
+        kept = 8 + sum(
+            sum(a * b for a, b in zip(r, v, strict=True)).denominator == 1 for r in roots
+        )
+        norms = Counter(sum((a + b) ** 2 for a, b in zip(p, v, strict=True)) for p in points)
+        return kept, norms
+
+    for (one, two), (forces, n) in {
+        ("SO(16)", "SO(16)"): (240, 0),
+        ("E7 x SU(2)",) * 2: (272, 4),
+        ("SO(16)", "E8"): (368, 16),
+    }.items():
+        (k1, n1), (k2, n2) = block(shifts[one]), block(shifts[two])
+        low = sum(c1 * c2 for (m1, c1), (m2, c2) in product(n1.items(), n2.items()) if m1 + m2 == 1)
+        assert (k1 + k2, low) == (forces, n) and forces == 240 + 8 * n
+    by_name = {
+        "SO(32)": (496, 32),
+        "SO(24) x SO(8)": (comb(24, 2) + comb(8, 2), 8),
+        "U(16)": (256, 2),
+        "E8": (248, 1),
+    }
+    assert all(f == 240 + 8 * n for f, n in by_name.values())
+    # R11426, R11427
+    assert [18 + a for a in (90 + 62, 26 + 74, 20 + 54)] == [170, 118, 92] and 18 < 22
+
+    # R11363: order nine, no hypercharge; power sums of the colour triplets, written again here
+    a, g2, g3, z2, z3, t = sp.symbols("a g2 g3 z2 z3 t")
+
+    def powers(p2, p3):  # power sums of three numbers with sum zero
+        roots_of = {0: sp.Integer(3), 1: sp.Integer(0), 2: p2, 3: p3}
+        for n in range(4, 9):
+            roots_of[n] = sp.expand(p2 / 2 * roots_of[n - 2] + p3 / 3 * roots_of[n - 3])
+        return roots_of
+
+    al, ga, ze = powers(sp.Rational(1, 3), a), powers(g2, g3), powers(z2, z3)
+
+    def pair(x, y, n, sign=1):  # sum of (x_i + sign y_j)^n
+        return sum(sp.binomial(n, k) * x[k] * sign ** (n - k) * y[n - k] for k in range(n + 1))
+
+    left = [
+        pair(al, ze, n)
+        + pair(ga, al, n, -1)
+        - (-1) ** n * pair(ga, ze, n)
+        - 3 * sp.Rational(2, 3) ** n
+        - 6 * sp.Rational(-1, 3) ** n
+        for n in range(2, 9)
+    ]
+    assert sp.expand(left[0]) == 0
+    assert sp.groebner([sp.expand(p) for p in left[1:]], a, g2, g3, z2, z3).exprs == [1]
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = {n: (base / f"core_{n}.txt").read_text() for n in ("share", "least", "nine", "four")}
+    # R11390, R11422: 84 forces exactly when nothing is below zero
+    rows = [ln for ln in text["share"].splitlines() if ln.startswith("   (('")]
+    found = [(ast.literal_eval(ln[3 : ln.rindex(")") + 1]), int(ln.split()[-1])) for ln in rows]
+    assert sum(n for _, n in found) == 705
+    assert [n for r, n in found if r[1] == 84] == [186]
+    assert all((min(F(x) for x in r[0]) >= 0) == (r[1] == 84) for r, _ in found)
+    assert "forces = 84 + sum over states below zero in 705" in text["least"]
+    assert text["least"].count("bound without states below zero: 18.000 forces") == 4
+    # R11422: the added forces reproduce the counts of the list
+    added = {(1, 1): 6, (1, 2): 24, (1, 3): 54, (2, 1, 1): 30, (2, 1, -1): 24, (2, 2, 1): 66}
+    for ln in text["least"].splitlines():
+        m = re.match(r"   forces (\d+) states .*number (\{.*\}) classes", ln)
+        if m:
+            states = ast.literal_eval(m[2])
+            assert int(m[1]) == 84 + sum(
+                added.get(k, added.get(k[:2])) * n for k, n in states.items()
+            )
+    # R11260, R11262: three never appears with one element on E8 x E8
+    tables = [
+        ast.literal_eval(ln.split("strings ")[-1])
+        for ln in text["four"].splitlines()
+        if "number: strings" in ln
+    ]
+    assert len(tables) == 14 and all(3 not in t for t in tables)
+    # R11263: the multiplets of the counterexample, anomalies and families recomputed
+    line = next(ln for ln in text["four"].splitlines() if "(0, 0, 0, -6): 44" in ln)
+    fields = ast.literal_eval(line.split("number ")[-1])
+
+    def net(c1, c2, w, y):
+        return fields.get((c1, c2, w, y), 0) - fields.get((c2, c1, w, -y), 0)
+
+    families = [
+        net(1, 0, 1, -1),
+        net(0, 1, 0, 4),
+        net(0, 1, 0, -2),
+        net(0, 0, 1, 3),
+        net(0, 0, 0, -6),
+    ]
+    assert families == [3] * 5 and fields[(0, 1, 1, 1)] == 0
+    dims = [(3 if c1 or c2 else 1, w + 1, c1 - c2, y, n) for (c1, c2, w, y), n in fields.items()]
+    assert sum(c * w * y * n for c, w, _, y, n in dims) == 0
+    assert sum(c * w * y**3 * n for c, w, _, y, n in dims) == 0
+    assert sum(w * s * n for _, w, s, _, n in dims) == 0
+    assert sum(w * abs(s) * y * n for _, w, s, y, n in dims) == 0
+    assert sum(c * (w == 2) * y * n for c, w, _, y, n in dims) == 0
+
+    # core-heavy, R11401: SU(9) cut in 3 of colour | 2 weak + 1 | 3 of up charge
+    block_of = {i: i // 3 for i in range(9)}
+    arrows = [
+        (i, j) for i, j in product(range(9), repeat=2) if (block_of[j] - block_of[i]) % 3 == 1
+    ]
+    assert len(arrows) == 27 == 9 + 9 + 9 and 9 * 8 - 2 * 27 == 18
+    kinds = Counter((block_of[i], i == 5 or j == 5) for i, j in arrows)
+    assert kinds[(0, False)] == 6 and kinds[(1, False)] == 6 and kinds[(2, False)] == 9
+    # R11400: E6 cut in SU(3)^3, 18 of phase 0 and 27 of phase 1/3, each a colour triplet
+    assert 72 - 2 * 27 == 3 * 6 and 6 * 3 + 3 * 3 == 27
+    # R11405, R11406: rows of the counts
+    assert sum((2496, 48, 31, 813)) == sum((2410, 66, 50, 862)) == 3388
+    assert sum((123, 86, 62, 19)) == 290
+
+    # R11465: right side by the eight turned fermions; how many turned classes go below zero
+    def right_floor(turn, n, k):
+        a, b, c = (F(k * v, n) for v in turn)
+        spins = [(a + b + c) / 2, (a - b - c) / 2, (-a + b - c) / 2, (-a - b + c) / 2]
+        return (
+            sum(x % 1 * (1 - x % 1) for x in (a, b, c)) / 2
+            - sum(x % 1 * (1 - x % 1) for x in spins) / 2
+        )
+
+    def low(turn, n):
+        found = {k: right_floor(turn, n, k) for k in range(1, n)}
+        return {k: e for k, e in found.items() if e < 0}
+
+    assert low((2, 0, 0), 2) == {1: F(-1, 2)}
+    assert low((2, 2, 2), 6) == {3: F(-1, 2)} and low((2, 2, 2), 4) == {2: F(-1, 2)}
+    assert low((7, 1, 2), 6) == {1: F(-1, 6), 5: F(-1, 6)}
+    assert low((9, 3, 2), 8) == dict.fromkeys((1, 3, 5, 7), F(-1, 8))
+    assert low((10, 2, 4), 9) == dict.fromkeys((1, 2, 4, 5, 7, 8), F(-1, 9))
+    assert not any(low(t, 6) for t in ((1, 1, 2), (1, 2, 3), (8, 2, 2)))
+    # R11463, R11471: the lattice example and the explicit point
+    assert 9 * F(2, 9) / 2 - 1 == 0 and 22 + 6 + 6 == 34
+    assert F(13, 6) / 4 / 2 - F(1, 2) == F(-11, 48)
+    # R11470: stored list, stable everywhere exactly when the still part is 2 or more
+    rows = re.findall(
+        r"forces (\d+), .*?still part of the charge ([\d/]+): tachyon somewhere (\w+);"
+        r".*?nothing below zero (\w+)",
+        Path("agents/opus-5.5-high/data/core_rank.txt").read_text(encoding="utf-8"),
+    )
+    assert len(rows) == 18 and all((F(s) < 2) == (t == "True") for _, s, t, _ in rows)
+    assert Counter(t for _, _, t, _ in rows) == {"True": 11, "False": 7}
+    assert [(f, t) for f, _, t, z in rows if z == "True"] == [("84", "True")] * 2
+
+
+def test_r11440_r11534_stored_data_of_integration_65():
+    """Integration 65: the law in one chain, balance on the right side, M52 with its line."""
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import product
+    from math import gcd
+    from pathlib import Path
+
+    # R11480, R11481: ways to close, and the orders that fit under the ceiling with the sign inside
+    def ways(n):
+        return sum(1 for a, b in product(range(n), repeat=2) if gcd(gcd(a, b), n) == 1)
+
+    # pairs (a, b) are counted up to the units of N: psi(N) = (number of pairs) / phi(N)
+    def psi(n):
+        return F(ways(n), sum(1 for u in range(1, n + 1) if gcd(u, n) == 1))
+
+    assert [psi(n) for n in (1, 2, 3, 4, 6, 8, 9, 10)] == [1, 3, 4, 6, 12, 12, 12, 18]
+    fits = {d: [n for n in range(2, 25, 2) if psi(n) * (d - 2) <= 24] for d in (10, 8, 6, 4)}
+    assert fits == {10: [2], 8: [2], 6: [2, 4], 4: [2, 4, 6, 8]}
+    # order 4: the operation repeated gives one whole turn per plane, a sign each
+    assert [(-1) ** planes for planes in (2, 3)] == [1, -1]
+    assert [p for p in (3, 5, 7, 11) if 3 * (1 + p) <= 12] == [3]
+
+    # R11482: phases of the four states of one hand; weights that change sign
+    def hands(turn, sign):
+        spins = [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]
+        plus = [sum((-1) ** s * t for s, t in zip(m, turn, strict=True)) / 2 for m in spins]
+        return Counter((x + sign) % 1 for x in plus), Counter((-x + sign) % 1 for x in plus)
+
+    half, third = hands((F(1, 2),) * 3, F(0)), hands((F(1, 3),) * 3, F(1, 2))
+    assert sorted(half[0].values()) == [4] and not set(half[0]) & set(half[1])
+    # with the sign: phases 0 and 1/3 (three times); the opposite hand has 0 and 2/3
+    assert max(third[0].values()) == 3 and len(set(third[0]) & set(third[1])) == 1
+    assert 256 == 88 + 84 + 84
+
+    # Astra's trace (hers): first level of E8 x E8 and the torus, the sign, order 4
+    first, sign_trace = 480 + 24, 2 * (120 - 128) + 8
+    even = F(first + sign_trace, 2)
+    assert (first, sign_trace, even) == (504, -8, 248)
+    assert all((2 * fixed - even) % 4 == 0 for fixed in range(0, 249, 2))
+    # R11486: net copies with k lines of order 2
+    assert [gcd(4, 64 // 2**k) for k in range(7)] == [4, 4, 4, 4, 4, 2, 1]
+    # R11484: the balance of the D = 6 control
+    assert 1 + 3 * F(1, 3) == F(4 * 12, 24)
+
+    # R11521 to R11526: right side from the turn, eight bosons and eight partners
+    def start(turn, n, k):
+        a, b, c = (F(k * v, n) for v in turn)
+        spins = [(a + b + c) / 2, (a - b - c) / 2, (-a + b - c) / 2, (-a - b + c) / 2]
+        return sum(x % 1 * (1 - x % 1) for x in (a, b, c)) / 2 - sum(
+            x % 1 * (1 - x % 1) for x in spins
+        ) / 2
+
+    def total(turn, n):  # over the ways to close: class k with every b of the primitive pairs
+        units = sum(1 for u in range(1, n + 1) if gcd(u, n) == 1)
+        pairs = [k for k, b in product(range(n), repeat=2) if gcd(gcd(k, b), n) == 1]
+        return -sum(start(turn, n, k) for k in pairs) / units
+
+    dims = {
+        ((2, 0, 0), 2): 10,
+        ((2, 2, 2), 6): 4,
+        ((7, 1, 2), 6): 4,
+        ((2, 3, 3), 6): 4,
+        ((9, 3, 2), 8): 4,
+        ((10, 2, 4), 9): 4,
+        ((2, 2, 2), 4): 4,
+    }
+    assert all(total(t, n) == F(d - 2, 24) * psi(n) for (t, n), d in dims.items())
+    assert not any(start((1, 1, 2), 6, k) for k in range(6)) and total((1, 1, 2), 6) == 0
+    assert start((7, 1, 2), 6, 1) == F(-1, 6)
+    assert F(1, 6) / (F(1, 24) + F(1, 48) + F(1, 72) + F(1, 144)) == 2
+    by_order = {n: 2 + 24 / psi(n) for n in (2, 3, 4, 5, 6, 8, 9)}
+    assert by_order == {2: 10, 3: 8, 4: 6, 5: 6, 6: 4, 8: 4, 9: 4}
+    # R11531: no zeros and still a class below zero
+    assert 1 + 3 * F(2, 3) - 6 * F(1, 3) == 1
+
+    # R11443: one line of order 3; (1 - g) on a plane of angle t has determinant 2 - 2 cos(2 pi t)
+    det = {F(1, 6): 1, F(1, 3): 3, F(1, 2): 4}
+    assert det[F(1, 6)] ** 2 * det[F(1, 3)] == 3
+    # R11441: anomaly of an SU(6): 12 and 30 against 42 from the 27 points of the double class
+    assert 12 + 30 - (12 + 15 * 2) == 0
+    # R11447: 5/3 in the first E8 and 1 in the other; bound for any daughter
+    assert F(5, 3) + 1 == F(8, 3) and F(5, 3) + 2 * F(1, 4) / F(2, 3) == F(29, 12)
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    chain, right, m52 = ((base / f"core_{n}.txt").read_text() for n in ("chain", "right", "m52"))
+    # R11484, R11487
+    found = re.findall(r"forces of the two E8: (\d+); fermions \+ (\d+), - (\d+)", chain)
+    assert found == [("160", "784", "784"), ("106", "676", "676"), ("88", "640", "640")]
+    six = chain.split("1500 random sets of 6")[1]
+    assert "own or inside: {0: 1500}" in six
+    # R11520, R11530
+    assert "failures of sum w E" in right and right.count("zeros -1") == 1
+    blocks = [b for b in right.split("== both")[1:]]
+    pairs = [
+        [
+            (row[0], int(row[1]))
+            for row in re.findall(r"\(False, .*?, '\d+', '\d+', '(\d+)'\) (\d+)", b)
+        ]
+        for b in blocks
+    ]
+    assert [sum(n for _, n in p) for p in pairs] == [18, 11, 6]
+    # R11444 to R11446: daughters at the ceiling
+    daughters = m52.split("### scan M52")[1].split("### scan second")[0]
+    assert "consistent classes of one line: 441" in daughters and 2 + 38 + 281 + 103 + 17 == 441
+    heads = daughters.split("== M52 line ")[1:]
+    assert len(heads) == 18 and all("N_b - N_f 48;" in h for h in heads)
+    free = Counter()
+    for h in heads[:17]:  # the last one is M52 itself, without a line
+        rows = re.findall(r"colour SU\(3\)\w+, weak SU\(2\)\w+: net \(3,2\) (-?\d+)", h)
+        free.update(abs(int(n)) for n in rows)
+    assert set(free) <= {1, 2, 5, 6} and 3 not in free
+    # R11451: 424 lines below the ceiling
+    counts = {
+        k: int(v)
+        for k, v in re.findall(
+            r"^   \((.*), (\d+)\)$", m52.split("summary:")[1].split("###")[0], re.M
+        )
+    }
+    assert sum(counts.values()) == 441 - 17 == 424
+    families = {k: v for k, v in counts.items() if "17/3" in k or "5/3" in k}
+    assert sum(families.values()) == 41 and all("no tachyon" not in k for k in families)
+    assert sum(v for k, v in counts.items() if "'5/3'" in k) == 5

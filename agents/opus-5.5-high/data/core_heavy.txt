@@ -1,0 +1,441 @@
+== hand
+lines by 2 p.q whole and by labels agree: True
+
+PARENT line A, order-2 line 0: E6 x E6 x E6 x SU(3) x SU(3)
+   factor E6: the order-3 part leaves SU(3) x SU(3) x SU(3), the whole g SU(2) x SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 6, 'L or H_d': 2, 'W': 2, 'gluon': 6, 'H_u': 2}
+      roots of phase 1/3: {'d*': 9, 'Q': 18}
+      massless fields that are its pieces: {'Q even': 12, 'Q odd': 12, 'd* even': 3, 'd* odd': 12} | terms 48
+   factor E6: the order-3 part leaves SO(8), the whole g SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 24}
+      roots of phase 1/3: {'neutral': 8, 'e*': 8, 'e': 8}
+      massless fields that are its pieces: {'e even': 7, 'e odd': 5, 'e* even': 7, 'e* odd': 7, 'neutral even': 9, 'neutral odd': 3} | terms 56
+   factor SU(3): the order-3 part leaves SU(3), the whole g SU(2); phase-1/3 pieces add to zero in threes: False
+      roots of phase 0: {'neutral': 6}
+      roots of phase 1/3: {}
+      massless fields that are its pieces: {} | terms 0
+   factor SU(3): the order-3 part leaves -, the whole g -; phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {}
+      roots of phase 1/3: {'neutral': 3}
+      massless fields that are its pieces: {'neutral even': 3} | terms 0
+
+PARENT line A, order-2 line 1: E6 x SO(14) x SU(9)
+   factor SO(14): the order-3 part leaves SU(2) x SU(2) x SU(5), the whole g SU(2) x SU(2) x SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 4, 'W': 2, 'gluon': 6, 'd': 6, 'd*': 6}
+      roots of phase 1/3: {'d*': 3, 'Q': 12, 'e*': 1, 'H_u': 8, 'u': 6}
+      massless fields that are its pieces: {'L or H_d odd': 8, 'Q even': 12, 'd odd': 6, 'd* even': 3, 'd* odd': 6, 'e* even': 1, 'u* odd': 6} | terms 42
+   factor SU(9): the order-3 part leaves SU(2) x SU(2) x SU(5), the whole g SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 22, 'e': 1, 'e*': 1}
+      roots of phase 1/3: {'neutral': 17, 'e': 5, 'e*': 2}
+      massless fields that are its pieces: {'e even': 3, 'e odd': 3, 'e* even': 2, 'e* odd': 1, 'neutral even': 10, 'neutral odd': 17} | terms 30
+
+PARENT line B, order-2 line 0: E6 x SO(14) x SU(9)
+   factor SO(14): the order-3 part leaves SO(8) x SU(3), the whole g SU(3) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'gluon': 6, 'neutral': 24}
+      roots of phase 1/3: {'d*': 24, 'u*': 3}
+      massless fields that are its pieces: {'d even': 21, 'd odd': 15, 'u odd': 6} | terms 48
+   factor SU(9): the order-3 part leaves SU(3) x SU(3) x SU(3), the whole g SU(2) x SU(2) x SU(2); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 12, 'L or H_d': 2, 'W': 2, 'H_u': 2}
+      roots of phase 1/3: {'e*': 3, 'L or H_d': 6, 'H_u': 6, 'e': 3, 'neutral': 9}
+      massless fields that are its pieces: {'H_u even': 4, 'H_u odd': 4, 'L or H_d even': 2, 'L or H_d odd': 8, 'e even': 4, 'e odd': 1, 'e* even': 2, 'e* odd': 2, 'neutral even': 10, 'neutral odd': 4} | terms 42
+
+PARENT line B, order-2 line 1: E6 x SO(8) x SU(12)
+   factor SU(12): the order-3 part leaves SU(2) x SU(5) x SU(5), the whole g SU(2) x SU(2) x SU(3) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'W': 2, 'gluon': 6, 'neutral': 22, 'd': 6, 'd*': 6}
+      roots of phase 1/3: {'Q*': 6, 'neutral': 10, 'H_u': 10, 'd*': 15, 'L or H_d': 4}
+      massless fields that are its pieces: {'H_u even': 2, 'H_u odd': 10, 'L or H_d even': 2, 'Q* even': 6, 'd even': 3, 'd odd': 15, 'd* even': 3, 'd* odd': 6, 'neutral even': 8, 'neutral odd': 10} | terms 70
+   factor SO(8): the order-3 part leaves SU(2) x SU(2) x SU(2), the whole g SU(2); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 4, 'e': 1, 'e*': 1}
+      roots of phase 1/3: {'e': 4, 'neutral': 4, 'e*': 1}
+      massless fields that are its pieces: {'e even': 1, 'e odd': 3, 'e* even': 3, 'neutral even': 2, 'neutral odd': 4} | terms 8
+
+PARENT line C, order-2 line 0: E6 x SO(14) x SU(9)
+   factor SO(14): the order-3 part leaves SO(8) x SU(3), the whole g SU(2) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'L or H_d': 2, 'W': 2, 'neutral': 24, 'H_u': 2}
+      roots of phase 1/3: {'neutral': 8, 'e*': 1, 'H_u': 16, 'L or H_d': 2}
+      massless fields that are its pieces: {'H_u even': 4, 'L or H_d even': 10, 'L or H_d odd': 10, 'e odd': 1, 'neutral even': 7, 'neutral odd': 7} | terms 36
+   factor SU(9): the order-3 part leaves SU(3) x SU(3) x SU(3), the whole g SU(2) x SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 12, 'gluon': 6}
+      roots of phase 1/3: {'u': 9, 'u*': 9, 'neutral': 9}
+      massless fields that are its pieces: {'neutral even': 10, 'neutral odd': 4, 'u even': 6, 'u odd': 6, 'u* even': 12, 'u* odd': 3} | terms 42
+
+PARENT line C, order-2 line 1: E6 x E6 x E6 x SU(3) x SU(3)
+   factor E6: the order-3 part leaves SU(2) x SU(5), the whole g SU(2) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'W': 2, 'neutral': 20}
+      roots of phase 1/3: {'e*': 5, 'H_u': 20}
+      massless fields that are its pieces: {'H_u even': 2, 'H_u odd': 6, 'L or H_d even': 6, 'L or H_d odd': 6, 'e odd': 1, 'e* even': 3, 'e* odd': 1, 'neutral even': 2, 'neutral odd': 6} | terms 28
+   factor E6: the order-3 part leaves SU(2) x SU(5), the whole g SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'gluon': 6, 'neutral': 2, 'd': 6, 'd*': 6, 'e': 1, 'e*': 1}
+      roots of phase 1/3: {'d*': 9, 'e': 1, 'd': 3, 'neutral': 3, 'u': 3, 'u*': 6}
+      massless fields that are its pieces: {'d odd': 9, 'd* even': 9, 'd* odd': 6, 'e even': 1, 'e odd': 1, 'e* even': 1, 'neutral odd': 3, 'u even': 6, 'u* odd': 3} | terms 52
+   factor SU(3): the order-3 part leaves SU(2), the whole g SU(2); phase-1/3 pieces add to zero in threes: False
+      roots of phase 0: {'neutral': 2}
+      roots of phase 1/3: {'neutral': 2}
+      massless fields that are its pieces: {'neutral odd': 2} | terms 0
+   factor SU(3): the order-3 part leaves SU(2), the whole g -; phase-1/3 pieces add to zero in threes: False
+      roots of phase 0: {'neutral': 2}
+      roots of phase 1/3: {'neutral': 2}
+      massless fields that are its pieces: {'neutral even': 1, 'neutral odd': 3} | terms 1
+
+PARENT line D, order-2 line 0: E6 x SO(14) x SU(9)
+   factor SO(14): the order-3 part leaves SO(8) x SU(3), the whole g SU(2) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 30}
+      roots of phase 1/3: {'neutral': 27}
+      massless fields that are its pieces: {'neutral even': 17, 'neutral odd': 23} | terms 32
+   factor SU(9): the order-3 part leaves SU(3) x SU(3) x SU(3), the whole g SU(2) x SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'L or H_d': 2, 'W': 2, 'gluon': 6, 'neutral': 6, 'H_u': 2}
+      roots of phase 1/3: {'e*': 3, 'L or H_d': 6, 'u*': 9, 'Q*': 6, 'd': 3}
+      massless fields that are its pieces: {'H_u even': 4, 'H_u odd': 4, 'Q odd': 6, 'd* even': 6, 'e even': 4, 'e odd': 1, 'u even': 6, 'u odd': 6} | terms 30
+
+PARENT line D, order-2 line 1: E6 x SO(14) x SU(9)
+   factor SO(14): the order-3 part leaves SU(2) x SU(2) x SU(5), the whole g SU(2) x SU(2) x SU(3); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'W': 2, 'gluon': 6, 'neutral': 4, 'd': 6, 'd*': 6}
+      roots of phase 1/3: {'Q*': 12, 'e': 1, 'd': 3, 'L or H_d': 8, 'u*': 6}
+      massless fields that are its pieces: {'H_u odd': 4, 'L or H_d even': 4, 'Q odd': 6, 'Q* even': 6, 'd odd': 9, 'd* odd': 6, 'e odd': 1, 'neutral odd': 2, 'u even': 6} | terms 52
+   factor SU(9): the order-3 part leaves SU(2) x SU(2) x SU(5), the whole g SU(2) x SU(4); phase-1/3 pieces add to zero in threes: True
+      roots of phase 0: {'neutral': 22, 'e': 1, 'e*': 1}
+      roots of phase 1/3: {'e': 2, 'neutral': 17, 'e*': 5}
+      massless fields that are its pieces: {'e even': 1, 'e odd': 3, 'e* even': 4, 'e* odd': 1, 'neutral even': 9, 'neutral odd': 16} | terms 23
+== rule
+   SU(3): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['-']
+   SU(3): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SU(2)']
+   SU(6): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(2) x SU(2) x SU(2)', 'SU(2) x SU(3)', 'SU(4)']
+   SU(6): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SU(2) x SU(4)', 'SU(3) x SU(3)', 'SU(5)']
+   SU(9): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(2) x SU(2) x SU(5)', 'SU(2) x SU(3) x SU(4)', 'SU(2) x SU(6)', 'SU(3) x SU(3) x SU(3)', 'SU(3) x SU(5)', 'SU(4) x SU(4)', 'SU(7)']
+   SU(9): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SU(2) x SU(7)', 'SU(3) x SU(6)', 'SU(4) x SU(5)', 'SU(8)']
+   SU(12): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(10)', 'SU(2) x SU(2) x SU(8)', 'SU(2) x SU(3) x SU(7)', 'SU(2) x SU(4) x SU(6)', 'SU(2) x SU(5) x SU(5)', 'SU(2) x SU(9)', 'SU(3) x SU(3) x SU(6)', 'SU(3) x SU(4) x SU(5)', 'SU(3) x SU(8)', 'SU(4) x SU(4) x SU(4)', 'SU(4) x SU(7)', 'SU(5) x SU(6)']
+   SU(12): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SU(10) x SU(2)', 'SU(11)', 'SU(3) x SU(9)', 'SU(4) x SU(8)', 'SU(5) x SU(7)', 'SU(6) x SU(6)']
+   SO(8): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(3)']
+   SO(8): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SU(4)']
+   SO(8): marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(2) x SU(2) x SU(2)']
+   SO(10): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(4)']
+   SO(10): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SO(8)', 'SU(5)']
+   SO(10): marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(2) x SU(2) x SU(3)', 'SU(2) x SU(4)']
+   SO(14): marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(6)']
+   SO(14): marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SO(12)', 'SU(7)']
+   SO(14): marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SO(10) x SU(2)', 'SO(8) x SU(3)', 'SU(2) x SU(2) x SU(5)', 'SU(4) x SU(4)']
+   E6: marks (1, 1, 1)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SO(8)']
+   E6: marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['SO(10)']
+   E6: marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(2) x SU(5)', 'SU(6)']
+   E6: marks (3,)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(3) x SU(3) x SU(3)']
+   E7: marks (1, 1, 1) one node of mark 1 twice  phase-1/3 pieces add to zero in threes: False False | forces left ['E6']
+   E7: marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SO(10) x SU(2)', 'SO(12)', 'SU(7)']
+   E7: marks (3,)                           phase-1/3 pieces add to zero in threes: True True | forces left ['SU(3) x SU(6)']
+   E8: marks (1, 2)                           phase-1/3 pieces add to zero in threes: True True | forces left ['E7', 'SO(14)']
+   E8: marks (3,)                           phase-1/3 pieces add to zero in threes: True True | forces left ['E6 x SU(3)', 'SU(9)']
+== lists
+
+THE 441, all levels: strings 40, readings 3909
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 3388, strings 39
+      0: readings 2496 (0.737), chance 0.711 | one vote per string 0.423, chance 0.606 | strings with such a reading 24
+      1: readings 48 (0.014), chance 0.019 | one vote per string 0.022, chance 0.057 | strings with such a reading 3
+      2: readings 31 (0.009), chance 0.015 | one vote per string 0.040, chance 0.056 | strings with such a reading 5
+      3: readings 813 (0.240), chance 0.254 | one vote per string 0.516, chance 0.281 | strings with such a reading 32
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 2151, strings 31
+      0: readings 1728 (0.803), chance 0.711 | one vote per string 0.367, chance 0.581 | strings with such a reading 14
+      1: readings 44 (0.020), chance 0.023 | one vote per string 0.028, chance 0.079 | strings with such a reading 2
+      2: readings 12 (0.006), chance 0.016 | one vote per string 0.056, chance 0.076 | strings with such a reading 2
+      3: readings 367 (0.171), chance 0.250 | one vote per string 0.548, chance 0.264 | strings with such a reading 26
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 3909, strings 40
+      0: readings 2731 (0.699), chance 0.646 | one vote per string 0.368, chance 0.518 | strings with such a reading 21
+      1: readings 132 (0.034), chance 0.042 | one vote per string 0.061, chance 0.118 | strings with such a reading 11
+      2: readings 205 (0.052), chance 0.090 | one vote per string 0.083, chance 0.117 | strings with such a reading 14
+      3: readings 841 (0.215), chance 0.223 | one vote per string 0.488, chance 0.247 | strings with such a reading 33
+   readings with the net Q on two or more lines: 179 able {0: 29, 1: 48, 2: 31, 3: 71} chance {0: 29.6, 1: 65.9, 2: 50.1, 3: 33.4}
+   strings with exactly one able: {'295': 28, '289': 18, '307': 2} with exactly one real up mass, no Q mirror: {'295': 12, '289': 10, '271': 8, '292': 8, '290': 4}
+   net Q by line, sorted, and with label zero: {((3,), 0): 3209, ((2, 1), 0): 110, ((1, 1, 1), 0): 69}
+   (net Q on one line only, able): {(False, 0): 29, (False, 1): 48, (False, 2): 31, (False, 3): 71, (True, 0): 2467, (True, 3): 742}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(0, 0, 0): 2731, (1, 1, 0): 41, (1, 1, 1): 91, (2, 0, 0): 139, (2, 1, 1): 16, (2, 2, 0): 25, (2, 2, 1): 2, (2, 2, 2): 23, (3, 0, 0): 256, (3, 1, 0): 25, (3, 1, 1): 48, (3, 2, 0): 5, (3, 2, 1): 3, (3, 2, 2): 11, (3, 3, 0): 147, (3, 3, 1): 4, (3, 3, 2): 28, (3, 3, 3): 314}
+   (no Q mirror; able, real): {(0, 0): 1728, (1, 0): 24, (1, 1): 20, (2, 2): 12, (3, 0): 324, (3, 1): 30, (3, 2): 7, (3, 3): 6}
+
+THE 441, levels (1, 1), k_Y = 17/3: strings 35, readings 757
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 746, strings 34
+      0: readings 534 (0.716), chance 0.802 | one vote per string 0.428, chance 0.732 | strings with such a reading 17
+      1: readings 0 (0.000), chance 0.013 | one vote per string 0.000, chance 0.035 | strings with such a reading 0
+      2: readings 6 (0.008), chance 0.013 | one vote per string 0.013, chance 0.035 | strings with such a reading 1
+      3: readings 206 (0.276), chance 0.171 | one vote per string 0.559, chance 0.199 | strings with such a reading 28
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 504, strings 26
+      0: readings 414 (0.821), chance 0.812 | one vote per string 0.442, chance 0.729 | strings with such a reading 13
+      1: readings 0 (0.000), chance 0.014 | one vote per string 0.000, chance 0.041 | strings with such a reading 0
+      2: readings 0 (0.000), chance 0.014 | one vote per string 0.000, chance 0.041 | strings with such a reading 0
+      3: readings 90 (0.179), chance 0.160 | one vote per string 0.558, chance 0.190 | strings with such a reading 22
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 757, strings 35
+      0: readings 534 (0.705), chance 0.761 | one vote per string 0.408, chance 0.643 | strings with such a reading 17
+      1: readings 10 (0.013), chance 0.040 | one vote per string 0.015, chance 0.098 | strings with such a reading 2
+      2: readings 27 (0.036), chance 0.050 | one vote per string 0.095, chance 0.088 | strings with such a reading 5
+      3: readings 186 (0.246), chance 0.149 | one vote per string 0.482, chance 0.171 | strings with such a reading 27
+   readings with the net Q on two or more lines: 30 able {2: 6, 3: 24} chance {0: 4.7, 1: 9.8, 2: 9.8, 3: 5.7}
+   strings with exactly one able: {} with exactly one real up mass, no Q mirror: {'292': 8, '271': 4, '280': 4, '231': 2}
+   net Q by line, sorted, and with label zero: {((3,), 0): 716, ((2, 1), 0): 30}
+   (net Q on one line only, able): {(False, 2): 6, (False, 3): 24, (True, 0): 534, (True, 3): 182}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(0, 0, 0): 534, (1, 1, 1): 10, (2, 0, 0): 17, (2, 1, 1): 10, (3, 0, 0): 72, (3, 1, 1): 7, (3, 2, 2): 3, (3, 3, 0): 20, (3, 3, 3): 84}
+   (no Q mirror; able, real): {(0, 0): 414, (3, 0): 70, (3, 1): 18, (3, 2): 2}
+
+THE 441, levels (2, 2), k_Y / k_2 = 5/3: strings 27, readings 855
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 591, strings 23
+      0: readings 364 (0.616), chance 0.631 | one vote per string 0.479, chance 0.557 | strings with such a reading 15
+      1: readings 6 (0.010), chance 0.017 | one vote per string 0.008, chance 0.035 | strings with such a reading 2
+      2: readings 4 (0.007), chance 0.005 | one vote per string 0.043, chance 0.025 | strings with such a reading 2
+      3: readings 217 (0.367), chance 0.348 | one vote per string 0.470, chance 0.383 | strings with such a reading 15
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 302, strings 14
+      0: readings 168 (0.556), chance 0.557 | one vote per string 0.546, chance 0.555 | strings with such a reading 11
+      1: readings 6 (0.020), chance 0.026 | one vote per string 0.046, chance 0.087 | strings with such a reading 2
+      2: readings 4 (0.013), chance 0.003 | one vote per string 0.143, chance 0.036 | strings with such a reading 2
+      3: readings 124 (0.411), chance 0.414 | one vote per string 0.265, chance 0.322 | strings with such a reading 7
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 855, strings 27
+      0: readings 487 (0.570), chance 0.503 | one vote per string 0.368, chance 0.421 | strings with such a reading 15
+      1: readings 23 (0.027), chance 0.028 | one vote per string 0.036, chance 0.072 | strings with such a reading 4
+      2: readings 135 (0.158), chance 0.161 | one vote per string 0.094, chance 0.110 | strings with such a reading 10
+      3: readings 210 (0.246), chance 0.308 | one vote per string 0.503, chance 0.397 | strings with such a reading 20
+   readings with the net Q on two or more lines: 22 able {0: 12, 1: 6, 2: 4} chance {0: 6.3, 1: 10.2, 2: 2.7, 3: 2.8}
+   strings with exactly one able: {'295': 4, '289': 2} with exactly one real up mass, no Q mirror: {}
+   net Q by line, sorted, and with label zero: {((3,), 0): 569, ((1, 1, 1), 0): 13, ((2, 1), 0): 9}
+   (net Q on one line only, able): {(False, 0): 12, (False, 1): 6, (False, 2): 4, (True, 0): 352, (True, 3): 217}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(0, 0, 0): 487, (1, 1, 0): 11, (1, 1, 1): 12, (2, 0, 0): 98, (2, 2, 0): 25, (2, 2, 2): 12, (3, 0, 0): 40, (3, 1, 0): 19, (3, 1, 1): 2, (3, 2, 0): 3, (3, 2, 1): 2, (3, 3, 0): 87, (3, 3, 2): 20, (3, 3, 3): 37}
+   (no Q mirror; able, real): {(0, 0): 168, (1, 0): 6, (2, 2): 4, (3, 0): 124}
+
+   of them with light fields that join the copies: strings 7, readings 45
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 24, strings 2
+      0: readings 0 (0.000), chance 0.833 | one vote per string 0.000, chance 0.832 | strings with such a reading 0
+      1: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      2: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      3: readings 24 (1.000), chance 0.167 | one vote per string 1.000, chance 0.168 | strings with such a reading 2
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 15, strings 2
+      0: readings 0 (0.000), chance 0.833 | one vote per string 0.000, chance 0.833 | strings with such a reading 0
+      1: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      2: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      3: readings 15 (1.000), chance 0.167 | one vote per string 1.000, chance 0.167 | strings with such a reading 2
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 45, strings 7
+      0: readings 4 (0.089), chance 0.541 | one vote per string 0.057, chance 0.378 | strings with such a reading 1
+      1: readings 2 (0.044), chance 0.065 | one vote per string 0.029, chance 0.074 | strings with such a reading 1
+      2: readings 5 (0.111), chance 0.028 | one vote per string 0.200, chance 0.050 | strings with such a reading 2
+      3: readings 34 (0.756), chance 0.367 | one vote per string 0.714, chance 0.498 | strings with such a reading 5
+   readings with the net Q on two or more lines: 0 able {} chance {0: 0, 1: 0, 2: 0, 3: 0}
+   strings with exactly one able: {} with exactly one real up mass, no Q mirror: {}
+   net Q by line, sorted, and with label zero: {((3,), 0): 24}
+   (net Q on one line only, able): {(True, 3): 24}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(0, 0, 0): 4, (1, 1, 0): 2, (2, 2, 2): 5, (3, 0, 0): 9, (3, 1, 0): 5, (3, 3, 0): 18, (3, 3, 2): 2}
+   (no Q mirror; able, real): {(3, 0): 15}
+   three Q put at random on the four lines, by the number of fields on each: chance of one line 0.144
+
+EVERY ROW of the 441, k_Y / k_2 = 5/3 joined (rows, not different strings): strings 36, readings 124
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 96, strings 12
+      0: readings 0 (0.000), chance 0.833 | one vote per string 0.000, chance 0.835 | strings with such a reading 0
+      1: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      2: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      3: readings 96 (1.000), chance 0.167 | one vote per string 1.000, chance 0.165 | strings with such a reading 12
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 60, strings 12
+      0: readings 0 (0.000), chance 0.833 | one vote per string 0.000, chance 0.836 | strings with such a reading 0
+      1: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      2: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      3: readings 60 (1.000), chance 0.167 | one vote per string 1.000, chance 0.164 | strings with such a reading 12
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 124, strings 36
+      0: readings 2 (0.016), chance 0.676 | one vote per string 0.019, chance 0.378 | strings with such a reading 2
+      1: readings 2 (0.016), chance 0.020 | one vote per string 0.019, chance 0.042 | strings with such a reading 2
+      2: readings 6 (0.048), chance 0.012 | one vote per string 0.130, chance 0.032 | strings with such a reading 6
+      3: readings 114 (0.919), chance 0.292 | one vote per string 0.833, chance 0.547 | strings with such a reading 30
+   readings with the net Q on two or more lines: 0 able {} chance {0: 0, 1: 0, 2: 0, 3: 0}
+   strings with exactly one able: {} with exactly one real up mass, no Q mirror: {}
+   net Q by line, sorted, and with label zero: {((3,), 0): 96}
+   (net Q on one line only, able): {(True, 3): 96}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(0, 0, 0): 2, (1, 1, 0): 2, (2, 2, 2): 6, (3, 0, 0): 32, (3, 1, 0): 20, (3, 3, 0): 58, (3, 3, 2): 4}
+   (no Q mirror; able, real): {(3, 0): 60}
+   (able; masses by lines, by labels, real; D = 0, F = 0 at cubic order): readings {(3, 3, 0, 0, False, False): 8, (3, 3, 0, 0, True, True): 12, (3, 3, 1, 0, False, False): 12, (3, 3, 1, 0, True, True): 8, (3, 3, 3, 0, False, False): 44, (3, 3, 3, 0, True, False): 4, (3, 3, 3, 0, True, True): 8, (None, 0, 0, 0, False, False): 2, (None, 1, 1, 0, False, False): 2, (None, 2, 2, 2, False, False): 6, (None, 3, 0, 0, True, True): 12, (None, 3, 3, 0, True, True): 2, (None, 3, 3, 2, True, True): 4}
+      row 271 reading 0 Q (1, 0, 3, 3, 1) mirrors (0, 1, 3, 0, 1) u (1, 0, 3, 3, 1) Higgs (3, 4, 0, 4, 1) {'up': [8, 5, 2], 'down': [8, 6, 4], 'lepton': [11, 6, 0]}
+      row 274 reading 0 Q (1, 0, 3, 3, 1) mirrors (0, 1, 0, 3, 1) u (1, 0, 3, 3, 1) Higgs (3, 4, 4, 0, 1) {'up': [8, 5, 2], 'down': [8, 6, 4], 'lepton': [11, 6, 0]}
+      row 310 reading 0 Q (1, 0, 3, 3, 1) mirrors (0, 1, 0, 3, 1) u (1, 0, 3, 3, 1) Higgs (3, 4, 4, 0, 1) {'up': [8, 5, 2], 'down': [8, 6, 4], 'lepton': [11, 6, 0]}
+      row 313 reading 0 Q (1, 0, 3, 3, 1) mirrors (0, 1, 3, 0, 1) u (1, 0, 3, 3, 1) Higgs (3, 4, 0, 4, 1) {'up': [8, 5, 2], 'down': [8, 6, 4], 'lepton': [11, 6, 0]}
+
+GUARDED-BUILD, chosen beforehand for a first-order up mass: strings 334, readings 334
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 290, strings 290
+      0: readings 123 (0.424), chance 0.000 | one vote per string 0.424, chance 0.000 | strings with such a reading 123
+      1: readings 86 (0.297), chance 0.469 | one vote per string 0.297, chance 0.469 | strings with such a reading 86
+      2: readings 62 (0.214), chance 0.360 | one vote per string 0.214, chance 0.360 | strings with such a reading 62
+      3: readings 19 (0.066), chance 0.171 | one vote per string 0.066, chance 0.171 | strings with such a reading 19
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 0, strings 0
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 334, strings 334
+      0: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      1: readings 169 (0.506), chance 0.491 | one vote per string 0.506, chance 0.491 | strings with such a reading 169
+      2: readings 91 (0.272), chance 0.340 | one vote per string 0.272, chance 0.340 | strings with such a reading 91
+      3: readings 74 (0.222), chance 0.169 | one vote per string 0.222, chance 0.169 | strings with such a reading 74
+   readings with the net Q on two or more lines: 258 able {0: 91, 1: 86, 2: 62, 3: 19} chance {0: 125.6, 1: 66.6, 2: 51.5, 3: 14.4}
+   strings with exactly one able: {"('d4', 17, 0, 36, 106, 97, 1, 0, 0, 4, 0)": 1, "('d4', 17, 0, 49, 23, 72, 1, 0, 0, 3, 0)": 1, "('d4', 17, 0, 49, 56, 24, 1, 0, 0, 4, 0)": 1, "('d4', 30, 0, 3, 64, 34, 1, 0, 0, 4, 0)": 1, "('a5', 37, 14, 301, 363, 13, 0, 0, 3, 0)": 1} with exactly one real up mass, no Q mirror: {}
+   net Q by line, sorted, and with label zero: {((2, 1), 0): 194, ((1, 1, 1), 0): 64, ((3,), 0): 32}
+   (net Q on one line only, able): {(False, 0): 91, (False, 1): 86, (False, 2): 62, (False, 3): 19, (True, 0): 32}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(1, 1, 1): 169, (2, 1, 1): 30, (2, 2, 1): 8, (2, 2, 2): 53, (3, 1, 1): 3, (3, 2, 2): 15, (3, 3, 2): 3, (3, 3, 3): 53}
+   (no Q mirror; able, real): {}
+
+   of them k_Y = 5/3: strings 32, readings 32
+   A. net Q on a line with u and Higgs (net number not negative on any line): readings 26, strings 26
+      0: readings 6 (0.231), chance 0.000 | one vote per string 0.231, chance 0.000 | strings with such a reading 6
+      1: readings 15 (0.577), chance 0.491 | one vote per string 0.577, chance 0.491 | strings with such a reading 15
+      2: readings 2 (0.077), chance 0.295 | one vote per string 0.077, chance 0.295 | strings with such a reading 2
+      3: readings 3 (0.115), chance 0.214 | one vote per string 0.115, chance 0.214 | strings with such a reading 3
+   B. no Q mirror at all: Q on a line with u and Higgs: readings 0, strings 0
+   C. largest number of first-order up masses the lines allow, extra pairs included, 3 = three or more: readings 32, strings 32
+      0: readings 0 (0.000), chance 0.000 | one vote per string 0.000, chance 0.000 | strings with such a reading 0
+      1: readings 20 (0.625), chance 0.534 | one vote per string 0.625, chance 0.534 | strings with such a reading 20
+      2: readings 8 (0.250), chance 0.303 | one vote per string 0.250, chance 0.303 | strings with such a reading 8
+      3: readings 4 (0.125), chance 0.163 | one vote per string 0.125, chance 0.163 | strings with such a reading 4
+   readings with the net Q on two or more lines: 23 able {0: 3, 1: 15, 2: 2, 3: 3} chance {0: 6.5, 1: 8.6, 2: 5.6, 3: 2.3}
+   strings with exactly one able: {"('d4', 17, 0, 36, 106, 97, 1, 0, 0, 4, 0)": 1, "('d4', 17, 0, 49, 23, 72, 1, 0, 0, 3, 0)": 1, "('d4', 17, 0, 49, 56, 24, 1, 0, 0, 4, 0)": 1, "('d4', 30, 0, 3, 64, 34, 1, 0, 0, 4, 0)": 1, "('a5', 37, 14, 301, 363, 13, 0, 0, 3, 0)": 1} with exactly one real up mass, no Q mirror: {}
+   net Q by line, sorted, and with label zero: {((1, 1, 1), 0): 12, ((2, 1), 0): 11, ((3,), 0): 3}
+   (net Q on one line only, able): {(False, 0): 3, (False, 1): 15, (False, 2): 2, (False, 3): 3, (True, 0): 3}
+   (masses allowed by lines, by all labels, real), 3 = three or more: {(1, 1, 1): 20, (2, 1, 1): 1, (2, 2, 2): 7, (3, 3, 3): 4}
+   (no Q mirror; able, real): {}
+   M43 ('d4', 18, 0, 52, 34, 51, 2, 0, 0, 3, 0) net Q (0, 2, 1, 0, 0) {'up': [2, 3, 3, 3], 'down': [0, 1, 1, 1], 'lepton': [2, 1, 0, 0]} {'Q': (0, 2, 1, 0, 1), 'Qb': (0, 0, 0, 0, 1), 'u': (1, 3, 0, 0, 0), 'ub': (0, 1, 0, 0, 0), 'H': (1, 2, 0, 0, 0)}
+   M44 ('d4', 17, 0, 43, 23, 72, 3, 0, 0, 4, 0) net Q (0, 0, 2, 1, 0) {'up': [3, 3, 3, 3], 'down': [0, 1, 1, 1], 'lepton': [0, 1, 1, 1]} {'Q': (0, 0, 2, 1, 1), 'Qb': (0, 0, 0, 0, 1), 'u': (1, 0, 1, 2, 0), 'ub': (1, 0, 0, 0, 0), 'H': (1, 1, 3, 2, 0)}
+== why
+{('one line', 'one multiplet or copies'): 2010, ('two lines or more', 'two joined, one apart'): 66, ('two lines or more', 'three apart'): 65, ('one line', 'two joined, one apart'): 10}
+== b_tau
+THE 441, all levels | readings with a first-order up mass: 540 {'bottom term': 457.0, 'tau term': 0.0, 'both': 0.0, 'neither': 83.0, 'bottom and tau with one H_d': 0.0, 'bottom: lines known': 457.0, 'bottom: one line with the top': 442.0, 'bottom: chance': 157.6, 'top: lines known': 540.0, 'H_d of some line of the top': 530.0} chance of an H_d there 323.4
+GUARDED-BUILD | readings with a first-order up mass: 334 {'bottom term': 248.0, 'tau term': 78.0, 'both': 61.0, 'neither': 69.0, 'bottom and tau with one H_d': 45.0, 'bottom: lines known': 248.0, 'bottom: one line with the top': 82.0, 'bottom: chance': 127.9, 'tau: lines known': 78.0, 'tau: one line with the top': 17.0, 'tau: chance': 30.5, 'top: lines known': 334.0, 'H_d of some line of the top': 193.0} chance of an H_d there 228.0
+    of them k_Y = 5/3 | readings with a first-order up mass: 32 {'bottom term': 26.0, 'tau term': 13.0, 'both': 13.0, 'neither': 6.0, 'bottom and tau with one H_d': 10.0, 'bottom: lines known': 26.0, 'bottom: one line with the top': 14.0, 'bottom: chance': 15.3, 'tau: lines known': 13.0, 'tau: one line with the top': 8.0, 'tau: chance': 5.5, 'top: lines known': 32.0, 'H_d of some line of the top': 22.0} chance of an H_d there 24.9
+== named
+M30 families side odd, Higgs side even; net Q by line (2, 0, 0, 1, 0) {'Q': (2, 0, 0, 1, 0), 'Qb': (0, 0, 0, 0, 0), 'u': (0, 2, 2, 2, 0), 'ub': (2, 0, 1, 0, 0), 'd': (0, 5, 1, 1, 2), 'L': (0, 1, 5, 2, 0), 'L-': (4, 4, 5, 0, 0), 'H': (0, 3, 3, 2, 0), 'e': (5, 3, 2, 4, 0)}
+    up {'able': 1, 'lines': 1, 'labels': 1, 'rank': 1} lines and Higgs of the real terms [(3, 245), (3, 246)]
+    down {'able': 1, 'lines': 1, 'labels': 1, 'rank': 1} lines and Higgs of the real terms [(3, 154), (3, 155)]
+    lepton {'able': None, 'lines': 5, 'labels': 1, 'rank': 1} lines and Higgs of the real terms [(2, 324), (2, 325)]
+M43 families side odd, Higgs side even; net Q by line (0, 2, 1, 0, 0) {'Q': (0, 2, 1, 0, 0), 'Qb': (0, 0, 0, 0, 0), 'u': (1, 2, 0, 0, 0), 'ub': (0, 0, 0, 0, 0), 'd': (0, 0, 0, 4, 0), 'H': (0, 2, 0, 0, 0), 'L': (0, 1, 0, 1, 0), 'L-': (0, 0, 0, 4, 0), 'e': (1, 2, 0, 0, 0)}
+    up {'able': 2, 'lines': 2, 'labels': 2, 'rank': 2} lines and Higgs of the real terms [(1, 169)]
+    down {'able': 0, 'lines': 0, 'labels': 0, 'rank': 0} lines and Higgs of the real terms []
+    lepton {'able': 0, 'lines': 0, 'labels': 0, 'rank': 0} lines and Higgs of the real terms []
+== light
+lines: Q {45: 0, 71: 0, 287: 3} u {228: 1, 229: 1, 316: 3, 317: 3, 394: 2, 395: 2} H_u even {103: 1, 129: 2, 164: 1, 165: 1, 245: 3, 246: 3, 338: 2, 339: 2} even neutral fields by line {-1: 2, 0: 14, 1: 18, 2: 17, 3: 19}
+   Q 45 u 228 H_u 103 value 443 | lines [0, 1, 1, 0] | |lambda| 1.608
+   Q 45 u 228 H_u 245 value 379 | lines [0, 1, 3, 2] | |lambda| 4.984
+   Q 45 u 228 H_u 245 value 380 | lines [0, 1, 3, 2] | |lambda| 9.611
+   Q 45 u 228 H_u 246 value 379 | lines [0, 1, 3, 2] | |lambda| 8.237
+   Q 45 u 228 H_u 246 value 380 | lines [0, 1, 3, 2] | |lambda| 3.251
+   Q 45 u 228 H_u 338 value 281 | lines [0, 1, 2, 3] | |lambda| 4.984
+   Q 45 u 228 H_u 338 value 282 | lines [0, 1, 2, 3] | |lambda| 8.237
+   Q 45 u 228 H_u 339 value 281 | lines [0, 1, 2, 3] | |lambda| 9.611
+   Q 45 u 228 H_u 339 value 282 | lines [0, 1, 2, 3] | |lambda| 3.251
+   Q 45 u 229 H_u 103 value 443 | lines [0, 1, 1, 0] | |lambda| 12.409
+   Q 45 u 229 H_u 245 value 379 | lines [0, 1, 3, 2] | |lambda| 7.907
+   Q 45 u 229 H_u 245 value 380 | lines [0, 1, 3, 2] | |lambda| 2.513
+   Q 45 u 229 H_u 246 value 379 | lines [0, 1, 3, 2] | |lambda| 0.143
+   Q 45 u 229 H_u 246 value 380 | lines [0, 1, 3, 2] | |lambda| 5.603
+   Q 45 u 229 H_u 338 value 281 | lines [0, 1, 2, 3] | |lambda| 7.907
+   Q 45 u 229 H_u 338 value 282 | lines [0, 1, 2, 3] | |lambda| 0.143
+   Q 45 u 229 H_u 339 value 281 | lines [0, 1, 2, 3] | |lambda| 2.513
+   Q 45 u 229 H_u 339 value 282 | lines [0, 1, 2, 3] | |lambda| 5.603
+   Q 45 u 316 H_u 338 value 176 | lines [0, 3, 2, 1] | |lambda| 4.984
+   Q 45 u 316 H_u 338 value 177 | lines [0, 3, 2, 1] | |lambda| 7.907
+   Q 45 u 316 H_u 339 value 176 | lines [0, 3, 2, 1] | |lambda| 9.611
+   Q 45 u 316 H_u 339 value 177 | lines [0, 3, 2, 1] | |lambda| 2.513
+   Q 45 u 317 H_u 338 value 176 | lines [0, 3, 2, 1] | |lambda| 8.237
+   Q 45 u 317 H_u 338 value 177 | lines [0, 3, 2, 1] | |lambda| 0.143
+   Q 45 u 317 H_u 339 value 176 | lines [0, 3, 2, 1] | |lambda| 3.251
+   Q 45 u 317 H_u 339 value 177 | lines [0, 3, 2, 1] | |lambda| 5.603
+   Q 45 u 394 H_u 129 value 443 | lines [0, 2, 2, 0] | |lambda| 8.168
+   Q 45 u 394 H_u 164 value 281 | lines [0, 2, 1, 3] | |lambda| 4.984
+   Q 45 u 394 H_u 164 value 282 | lines [0, 2, 1, 3] | |lambda| 8.237
+   Q 45 u 394 H_u 165 value 281 | lines [0, 2, 1, 3] | |lambda| 7.907
+   Q 45 u 394 H_u 165 value 282 | lines [0, 2, 1, 3] | |lambda| 0.143
+   Q 45 u 395 H_u 129 value 443 | lines [0, 2, 2, 0] | |lambda| 9.478
+   Q 45 u 395 H_u 164 value 281 | lines [0, 2, 1, 3] | |lambda| 9.611
+   Q 45 u 395 H_u 164 value 282 | lines [0, 2, 1, 3] | |lambda| 3.251
+   Q 45 u 395 H_u 165 value 281 | lines [0, 2, 1, 3] | |lambda| 2.513
+   Q 45 u 395 H_u 165 value 282 | lines [0, 2, 1, 3] | |lambda| 5.603
+   Q 71 u 228 H_u 103 value 443 | lines [0, 1, 1, 0] | |lambda| 12.409
+   Q 71 u 228 H_u 245 value 379 | lines [0, 1, 3, 2] | |lambda| 7.506
+   Q 71 u 228 H_u 245 value 380 | lines [0, 1, 3, 2] | |lambda| 3.814
+   Q 71 u 228 H_u 246 value 379 | lines [0, 1, 3, 2] | |lambda| 0.98
+   Q 71 u 228 H_u 246 value 380 | lines [0, 1, 3, 2] | |lambda| 5.329
+   Q 71 u 228 H_u 338 value 281 | lines [0, 1, 2, 3] | |lambda| 7.506
+   Q 71 u 228 H_u 338 value 282 | lines [0, 1, 2, 3] | |lambda| 0.98
+   Q 71 u 228 H_u 339 value 281 | lines [0, 1, 2, 3] | |lambda| 3.814
+   Q 71 u 228 H_u 339 value 282 | lines [0, 1, 2, 3] | |lambda| 5.329
+   Q 71 u 229 H_u 103 value 443 | lines [0, 1, 1, 0] | |lambda| 1.608
+   Q 71 u 229 H_u 245 value 379 | lines [0, 1, 3, 2] | |lambda| 5.52
+   Q 71 u 229 H_u 245 value 380 | lines [0, 1, 3, 2] | |lambda| 2.909
+   Q 71 u 229 H_u 246 value 379 | lines [0, 1, 3, 2] | |lambda| 7.272
+   Q 71 u 229 H_u 246 value 380 | lines [0, 1, 3, 2] | |lambda| 10.189
+   Q 71 u 229 H_u 338 value 281 | lines [0, 1, 2, 3] | |lambda| 5.52
+   Q 71 u 229 H_u 338 value 282 | lines [0, 1, 2, 3] | |lambda| 7.272
+   Q 71 u 229 H_u 339 value 281 | lines [0, 1, 2, 3] | |lambda| 2.909
+   Q 71 u 229 H_u 339 value 282 | lines [0, 1, 2, 3] | |lambda| 10.189
+   Q 71 u 316 H_u 338 value 176 | lines [0, 3, 2, 1] | |lambda| 7.506
+   Q 71 u 316 H_u 338 value 177 | lines [0, 3, 2, 1] | |lambda| 5.52
+   Q 71 u 316 H_u 339 value 176 | lines [0, 3, 2, 1] | |lambda| 3.814
+   Q 71 u 316 H_u 339 value 177 | lines [0, 3, 2, 1] | |lambda| 2.909
+   Q 71 u 317 H_u 338 value 176 | lines [0, 3, 2, 1] | |lambda| 0.98
+   Q 71 u 317 H_u 338 value 177 | lines [0, 3, 2, 1] | |lambda| 7.272
+   Q 71 u 317 H_u 339 value 176 | lines [0, 3, 2, 1] | |lambda| 5.329
+   Q 71 u 317 H_u 339 value 177 | lines [0, 3, 2, 1] | |lambda| 10.189
+   Q 71 u 394 H_u 129 value 443 | lines [0, 2, 2, 0] | |lambda| 9.478
+   Q 71 u 394 H_u 164 value 281 | lines [0, 2, 1, 3] | |lambda| 7.506
+   Q 71 u 394 H_u 164 value 282 | lines [0, 2, 1, 3] | |lambda| 0.98
+   Q 71 u 394 H_u 165 value 281 | lines [0, 2, 1, 3] | |lambda| 5.52
+   Q 71 u 394 H_u 165 value 282 | lines [0, 2, 1, 3] | |lambda| 7.272
+   Q 71 u 395 H_u 129 value 443 | lines [0, 2, 2, 0] | |lambda| 8.168
+   Q 71 u 395 H_u 164 value 281 | lines [0, 2, 1, 3] | |lambda| 3.814
+   Q 71 u 395 H_u 164 value 282 | lines [0, 2, 1, 3] | |lambda| 5.329
+   Q 71 u 395 H_u 165 value 281 | lines [0, 2, 1, 3] | |lambda| 2.909
+   Q 71 u 395 H_u 165 value 282 | lines [0, 2, 1, 3] | |lambda| 10.189
+four-field terms allowed by charge: (Q, lines of Q u H value, |lambda|) {('light', (0, 1, 1, 0), 1.61): 2, ('light', (0, 1, 3, 2), 4.98): 1, ('light', (0, 1, 3, 2), 9.61): 1, ('light', (0, 1, 3, 2), 8.24): 1, ('light', (0, 1, 3, 2), 3.25): 1, ('light', (0, 1, 2, 3), 4.98): 1, ('light', (0, 1, 2, 3), 8.24): 1, ('light', (0, 1, 2, 3), 9.61): 1, ('light', (0, 1, 2, 3), 3.25): 1, ('light', (0, 1, 1, 0), 12.41): 2, ('light', (0, 1, 3, 2), 7.91): 1, ('light', (0, 1, 3, 2), 2.51): 1, ('light', (0, 1, 3, 2), 0.14): 1, ('light', (0, 1, 3, 2), 5.6): 1, ('light', (0, 1, 2, 3), 7.91): 1, ('light', (0, 1, 2, 3), 0.14): 1, ('light', (0, 1, 2, 3), 2.51): 1, ('light', (0, 1, 2, 3), 5.6): 1, ('light', (0, 3, 2, 1), 4.98): 1, ('light', (0, 3, 2, 1), 7.91): 1, ('light', (0, 3, 2, 1), 9.61): 1, ('light', (0, 3, 2, 1), 2.51): 1, ('light', (0, 3, 2, 1), 8.24): 1, ('light', (0, 3, 2, 1), 0.14): 1, ('light', (0, 3, 2, 1), 3.25): 1, ('light', (0, 3, 2, 1), 5.6): 1, ('light', (0, 2, 2, 0), 8.17): 2, ('light', (0, 2, 1, 3), 4.98): 1, ('light', (0, 2, 1, 3), 8.24): 1, ('light', (0, 2, 1, 3), 7.91): 1, ('light', (0, 2, 1, 3), 0.14): 1, ('light', (0, 2, 2, 0), 9.48): 2, ('light', (0, 2, 1, 3), 9.61): 1, ('light', (0, 2, 1, 3), 3.25): 1, ('light', (0, 2, 1, 3), 2.51): 1, ('light', (0, 2, 1, 3), 5.6): 1, ('light', (0, 1, 3, 2), 7.51): 1, ('light', (0, 1, 3, 2), 3.81): 1, ('light', (0, 1, 3, 2), 0.98): 1, ('light', (0, 1, 3, 2), 5.33): 1, ('light', (0, 1, 2, 3), 7.51): 1, ('light', (0, 1, 2, 3), 0.98): 1, ('light', (0, 1, 2, 3), 3.81): 1, ('light', (0, 1, 2, 3), 5.33): 1, ('light', (0, 1, 3, 2), 5.52): 1, ('light', (0, 1, 3, 2), 2.91): 1, ('light', (0, 1, 3, 2), 7.27): 1, ('light', (0, 1, 3, 2), 10.19): 1, ('light', (0, 1, 2, 3), 5.52): 1, ('light', (0, 1, 2, 3), 7.27): 1, ('light', (0, 1, 2, 3), 2.91): 1, ('light', (0, 1, 2, 3), 10.19): 1, ('light', (0, 3, 2, 1), 7.51): 1, ('light', (0, 3, 2, 1), 5.52): 1, ('light', (0, 3, 2, 1), 3.81): 1, ('light', (0, 3, 2, 1), 2.91): 1, ('light', (0, 3, 2, 1), 0.98): 1, ('light', (0, 3, 2, 1), 7.27): 1, ('light', (0, 3, 2, 1), 5.33): 1, ('light', (0, 3, 2, 1), 10.19): 1, ('light', (0, 2, 1, 3), 7.51): 1, ('light', (0, 2, 1, 3), 0.98): 1, ('light', (0, 2, 1, 3), 5.52): 1, ('light', (0, 2, 1, 3), 7.27): 1, ('light', (0, 2, 1, 3), 3.81): 1, ('light', (0, 2, 1, 3), 5.33): 1, ('light', (0, 2, 1, 3), 2.91): 1, ('light', (0, 2, 1, 3), 10.19): 1, ('heavy', (3, 1, 2, 0), 6.88): 2, ('heavy', (3, 1, 2, 0), 7.17): 2, ('heavy', (3, 2, 1, 0), 6.88): 2, ('heavy', (3, 2, 1, 0), 7.17): 2}
+   X = 0.0001: ratio to the top = lambda / (4 pi^2) g sqrt(X), lambda 12.51, g 0.7: 0.0022; two values 0.00000
+   X = 0.001: ratio to the top = lambda / (4 pi^2) g sqrt(X), lambda 12.51, g 0.7: 0.0070; two values 0.00005
+   X = 0.01: ratio to the top = lambda / (4 pi^2) g sqrt(X), lambda 12.51, g 0.7: 0.0222; two values 0.00049
+   X = 0.1: ratio to the top = lambda / (4 pi^2) g sqrt(X), lambda 12.51, g 0.7: 0.0701; two values 0.00492
+   X = 1.0: ratio to the top = lambda / (4 pi^2) g sqrt(X), lambda 12.51, g 0.7: 0.2218; two values 0.04920
+== window
+   (17, 0, 49, 23, 72, 1) k_Y 1.667 {'D = 0': 352, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 49, 56, 24, 1) k_Y 1.667 {'D = 0': 352, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 49, 56, 24, 1) k_Y 1.667 {'D = 0': 352, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (30, 0, 3, 64, 34, 1) k_Y 1.667 {'D = 0': 400, 'no U(1) left': 120} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (37, 1, 235, 26, 5) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (-1, 2, 1, 1, 0) able None | with the stored parities (net Q by line, able, real): {}
+   (37, 14, 301, 363, 13) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (37, 1, 166, 2, 13) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (51, 1, 277, 193, 19) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (37, 1, 395, 174, 19) k_Y 2.467 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (34, 1, 286, 210, 6) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (1, 2, 0, 0, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (51, 1, 102, 460, 1) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 43, 23, 72, 3) k_Y 1.667 {'D = 0': 532, 'no U(1) left': 324} | without parity: net Q (0, 0, 2, 1, 0) able 3 | with the stored parities (net Q by line, able, real): {((1, 2), 3, 2): 2, ((1, 2), 1, 1): 2}
+   (17, 0, 43, 73, 72, 1) k_Y 2.667 {'D = 0': 256, 'no U(1) left': 128} | without parity: net Q (0, 0, 3, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 1, ((3,), 0, 0): 3}
+   (17, 0, 43, 42, 22, 1) k_Y 1.667 {'D = 0': 584, 'no U(1) left': 372} | without parity: net Q (0, 0, 3, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 4}
+   (17, 0, 43, 75, 26, 1) k_Y 1.667 {'D = 0': 256, 'no U(1) left': 144} | without parity: net Q (0, 0, 2, 1, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 3}
+   (35, 13, 13, 306, 0) k_Y 1.667 {'D = 0': 164, 'no U(1) left': 164} | without parity: net Q (1, 2, 0, 0, 0) able 3 | with the stored parities (net Q by line, able, real): {((1, 2), 2, 2): 2}
+   (32, 0, 282, 22, 3) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (1, 0, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 14, 40, 76, 1) k_Y 1.667 {'D = 0': 392, 'no U(1) left': 64} | without parity: net Q (-1, 2, 1, 1, 0) able None | with the stored parities (net Q by line, able, real): {((1, 2), 2, 1): 1}
+   (37, 1, 363, 26, 1) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (37, 14, 70, 90, 19) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (-1, 2, 1, 1, 0) able None | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 43, 27, 26, 3) k_Y 1.667 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 0, 2, 1, 0) able 0 | with the stored parities (net Q by line, able, real): {}
+   (18, 0, 52, 34, 51, 2) k_Y 1.667 {'D = 0': 192, 'no U(1) left': 192} | without parity: net Q (0, 2, 1, 0, 0) able 2 | with the stored parities (net Q by line, able, real): {((1, 2), 2, 2): 1}
+   (37, 0, 118, 97, 6) k_Y 2.0 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (1, 2, 0, 0, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (37, 2, 117, 331, 18) k_Y 2.067 {'D = 0': None, 'no U(1) left': None} | without parity: net Q (0, 1, 2, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {}
+   (37, 2, 417, 119, 18) not in the stored rows
+   (54, 2, 53, 240, 4) k_Y 1.667 {'D = 0': 251, 'no U(1) left': 120} | without parity: net Q (1, 0, 2, 0, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (30, 0, 34, 64, 3, 1) k_Y 1.667 {'D = 0': 323, 'no U(1) left': 75} | without parity: net Q (0, 2, 0, 1, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (30, 7, 320, 415, 13) k_Y 1.667 {'D = 0': 210, 'no U(1) left': 59} | without parity: net Q (2, 1, 0, 0, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 2), 1, 2): 1}
+   (50, 9, 10, 409, 1) k_Y 1.667 {'D = 0': 282, 'no U(1) left': 120} | without parity: net Q (1, -1, 3, 0, 0) able None | with the stored parities (net Q by line, able, real): {((-1, 1, 3), None, 1): 1}
+   (40, 0, 104, 287, 2) k_Y 2.0 {'D = 0': 10, 'no U(1) left': 6} | without parity: net Q (1, 2, 0, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (37, 2, 117, 331, 18) k_Y 2.067 {'D = 0': 52, 'no U(1) left': 28} | without parity: net Q (0, 1, 2, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (32, 2, 203, 233, 1) k_Y 2.067 {'D = 0': 60, 'no U(1) left': 24} | without parity: net Q (0, 1, 2, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (34, 9, 253, 76, 1) k_Y 2.167 {'D = 0': 56, 'no U(1) left': 2} | without parity: net Q (1, 0, 0, 2, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (18, 0, 103, 2, 56, 1) k_Y 2.333 {'D = 0': 40, 'no U(1) left': 16} | without parity: net Q (0, 2, 0, 1, 0) able 2 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (43, 14, 59, 402, 2) k_Y 2.667 {'D = 0': 84, 'no U(1) left': 4} | without parity: net Q (0, 3, 0, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 1}
+   (43, 9, 154, 317, 19) k_Y 2.333 {'D = 0': 32, 'no U(1) left': 16} | without parity: net Q (1, 0, 2, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (17, 0, 44, 22, 75, 2) k_Y 2.667 {'D = 0': 208, 'no U(1) left': 48} | without parity: net Q (0, 0, 2, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 0): 1}
+   (39, 0, 216, 387, 1) k_Y 2.667 {'D = 0': 224, 'no U(1) left': 204} | without parity: net Q (0, 2, 1, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((2,), 0, 0): 1}
+   (17, 0, 44, 22, 17, 2) k_Y 2.667 {'D = 0': 400, 'no U(1) left': 73} | without parity: net Q (0, 2, 0, 1, 0) able 0 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (17, 0, 67, 26, 71, 2) k_Y 2.667 {'D = 0': 288, 'no U(1) left': 54} | without parity: net Q (0, 2, 0, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (34, 0, 381, 42, 1) k_Y 2.667 {'D = 0': 22, 'no U(1) left': 18} | without parity: net Q (1, 0, 3, -1, 0) able None | with the stored parities (net Q by line, able, real): {}
+   (50, 0, 248, 72, 3) k_Y 2.667 {'D = 0': 8, 'no U(1) left': 8} | without parity: net Q (1, 0, 1, 1, 0) able 3 | with the stored parities (net Q by line, able, real): {}
+   (28, 9, 157, 370, 3) k_Y 2.667 {'D = 0': 18, 'no U(1) left': 18} | without parity: net Q (0, 0, 1, 2, 0) able 0 | with the stored parities (net Q by line, able, real): {}
+   (31, 18, 86, 113, 4) k_Y 2.667 {'D = 0': 45, 'no U(1) left': 18} | without parity: net Q (0, 0, 2, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (32, 0, 298, 285, 3) k_Y 2.667 {'D = 0': 256, 'no U(1) left': 256} | without parity: net Q (0, 0, 2, 1, 0) able 3 | with the stored parities (net Q by line, able, real): {((1, 2), 3, 2): 1}
+   (29, 0, 287, 439, 2) k_Y 2.667 {'D = 0': 8, 'no U(1) left': 8} | without parity: net Q (1, 0, 0, 2, 0) able 1 | with the stored parities (net Q by line, able, real): {}
+   (30, 0, 374, 361, 3) k_Y 2.667 {'D = 0': 14, 'no U(1) left': 8} | without parity: net Q (1, 0, 1, 1, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 63, 50, 95, 3) k_Y 2.667 {'D = 0': 166, 'no U(1) left': 24} | without parity: net Q (0, 2, 1, 0, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (32, 8, 342, 330, 2) k_Y 2.667 {'D = 0': 84, 'no U(1) left': 72} | without parity: net Q (2, 0, 1, 0, 0) able 2 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (17, 0, 13, 22, 94, 2) k_Y 2.667 {'D = 0': 200, 'no U(1) left': 36} | without parity: net Q (0, 3, 0, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 1}
+   (37, 7, 65, 341, 2) k_Y 2.667 {'D = 0': 72, 'no U(1) left': 72} | without parity: net Q (0, 1, 1, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 1, 1), 1, 2): 1}
+   (50, 0, 48, 160, 3) k_Y 2.667 {'D = 0': 32, 'no U(1) left': 22} | without parity: net Q (0, 0, 2, 1, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 43, 73, 72, 1) k_Y 2.667 {'D = 0': 272, 'no U(1) left': 16} | without parity: net Q (0, 0, 3, 0, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 1}
+   (29, 0, 292, 285, 6) k_Y 2.667 {'D = 0': 64, 'no U(1) left': 1} | without parity: net Q (2, 1, 0, 0, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 2), 1, 1): 1}
+   (17, 2, 100, 109, 110, 2) k_Y 2.667 {'D = 0': 268, 'no U(1) left': 96} | without parity: net Q (0, 0, 0, 3, 0) able 0 | with the stored parities (net Q by line, able, real): {((3,), 0, 1): 1}
+   (32, 1, 293, 107, 4) k_Y 2.667 {'D = 0': 12, 'no U(1) left': 2} | without parity: net Q (2, 1, 0, 0, 0) able 2 | with the stored parities (net Q by line, able, real): {}
+   (17, 0, 44, 22, 75, 2) k_Y 2.667 {'D = 0': 158, 'no U(1) left': 48} | without parity: net Q (0, 0, 2, 1, 0) able 1 | with the stored parities (net Q by line, able, real): {((1, 2), 0, 1): 1}
+   (k_Y = 5/3, D = 0 without extra U(1) recorded, numbers able over the stored parities): strings {(True, False, ()): 13, (True, True, ()): 2, (False, False, ()): 3, (True, True, (1, 3)): 1, (False, True, (0,)): 16, (True, True, (0,)): 3, (True, True, (2,)): 3, (True, True, (1,)): 1, (True, True, (None,)): 1, (False, True, ()): 10, (False, True, (3,)): 1, (False, True, (1,)): 2}

@@ -1,0 +1,51 @@
+ways to close: {1: 1, 2: 3, 3: 4, 4: 6, 5: 6, 6: 12, 7: 8, 8: 12, 9: 12, 10: 18, 11: 12, 12: 24, 13: 14}
+D = 10: still 8, inner planes 0, ways <= 3, even orders [2]
+   nothing to turn: the sign alone, order 2
+D = 8: still 6, inner planes 1, ways <= 4, even orders [2]
+D = 6: still 4, inner planes 2, ways <= 6, even orders [2, 4]
+D = 4: still 2, inner planes 3, ways <= 12, even orders [2, 4, 6, 8]
+   order 4: turn ('1/2', '1/2', '1/2'), right order 4
+   order 6: turn ('1/3', '1/3', '1/3'), right order 6
+   order 8: turn ('1/2', '1/2', '1/2'), right order 4
+   order 8: turn ('1/4', '1/4', '1/4'), right order 8
+   order 8: turn ('1/4', '1/2', '1/2'), right order 8
+order 4, half turns {'+': ['3/4', '3/4', '3/4', '3/4'], '-': ['1/4', '1/4', '1/4', '1/4']}
+order 2 x 3, thirds {'+': ['1/2', '5/6', '5/6', '5/6'], '-': ['1/2', '1/6', '1/6', '1/6']}
+ceiling, step 3: sign-odd weights 256 = 88 + 84 + 84
+largest |p|^2 of a massless weight at a fixed point: thirds 4/3, halves 5/4, both < 2
+elements of one E8 with g^6 = 1: 27
+pairs with left energies (g, g^2, g^3) = (0, -1/3, 0): 3
+   lowest right energies {0: '0', 1: '-1/6', 2: '0', 3: '-1/2', 4: '0', 5: '-1/6'}
+   (1, 0, 0, 0, 0, 1, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) lowest left energies {0: '-1', 1: '0', 2: '-1/3', 3: '0', 4: '-1/3', 5: '0'}
+   forces of the two E8: 160; fermions + 784, - 784; neutral {1: 0, -1: 0}
+   sum q^4 / (|x|^2 sum q^2) in four random directions: [0.5 0.5 0.5 0.5]
+   largest difference between a weight and its opposite at equal hand: 0
+   lowest right energies {0: '0', 1: '-1/6', 2: '0', 3: '-1/2', 4: '0', 5: '-1/6'}
+   (0, 0, 0, 1, 0, 0, 0, 0, 1) (0, 1, 0, 1, 0, 0, 0, 0, 0) lowest left energies {0: '-1', 1: '0', 2: '-1/3', 3: '0', 4: '-1/3', 5: '0'}
+   forces of the two E8: 106; fermions + 676, - 676; neutral {1: 0, -1: 0}
+   sum q^4 / (|x|^2 sum q^2) in four random directions: [0.5 0.5 0.5 0.5]
+   largest difference between a weight and its opposite at equal hand: 0
+   lowest right energies {0: '0', 1: '-1/6', 2: '0', 3: '-1/2', 4: '0', 5: '-1/6'}
+   (0, 1, 0, 0, 0, 0, 1, 0, 0) (0, 1, 0, 0, 0, 0, 1, 0, 0) lowest left energies {0: '-1', 1: '0', 2: '-1/3', 3: '0', 4: '-1/3', 5: '0'}
+   forces of the two E8: 88; fermions + 640, - 640; neutral {1: 0, -1: 0}
+   sum q^4 / (|x|^2 sum q^2) in four random directions: [0.5 0.5 0.5 0.5]
+   largest difference between a weight and its opposite at equal hand: 0
+E8 elements of order 4 whose square leaves SO(16): [((0, 0, 0, 0, 0, 0, 1, 0, 0), '3/4'), ((1, 0, 1, 0, 0, 0, 0, 0, 0), '1/2'), ((2, 1, 0, 0, 0, 0, 0, 0, 0), '1/4')]
+   base (0, 0, 0, 0, 0, 0, 1, 0, 0) (1, 0, 1, 0, 0, 0, 0, 0, 0): energy 0, level-matched lines 16511
+      lines keeping C 14431, most independent ones found 7
+      200 random sets of 0 independent lines: with colour anomaly 0
+      net quark doublets over every own SU(3) and own SU(2): {}
+      the same for the chosen SU(3) x SU(2), own or inside: {0: 80, 8: 120}
+      commonest forces (rank:roots): [('3:12 5:40 7:56', 200)]
+      400 random sets of 3 independent lines: with colour anomaly 0
+      net quark doublets over every own SU(3) and own SU(2): {0: 836, 4: 276, 8: 14, 12: 14}
+      the same for the chosen SU(3) x SU(2), own or inside: {0: 311, 4: 82, 8: 7}
+      commonest forces (rank:roots): [('1:2 1:2 1:2 2:6', 111), ('1:2 1:2 2:6 2:6', 89), ('1:2 1:2 1:2 1:2 2:6 2:6', 44), ('1:2 1:2 1:2 1:2 3:12', 35)]
+      600 random sets of 5 independent lines: with colour anomaly 0
+      net quark doublets over every own SU(3) and own SU(2): {0: 1252, 4: 12}
+      the same for the chosen SU(3) x SU(2), own or inside: {0: 587, 4: 12, 8: 1}
+      commonest forces (rank:roots): [('1:2 1:2 1:2 2:6', 325), ('1:2 2:6', 165), ('1:2 1:2 1:2 1:2 3:12', 49), ('1:2 1:2 2:6 2:6', 31)]
+      1500 random sets of 6 independent lines: with colour anomaly 0
+      net quark doublets over every own SU(3) and own SU(2): {0: 1170}
+      the same for the chosen SU(3) x SU(2), own or inside: {0: 1500}
+      commonest forces (rank:roots): [('1:2 2:6', 1170), ('1:2 1:2 1:2 1:2 3:12', 330)]

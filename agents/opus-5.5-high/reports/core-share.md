@@ -267,3 +267,7 @@ R11394 a R11399 quedan libres.
 **Mapa.** M50: **laboratorio**, sin cambio de estado. M30 y M51: sin cambios; no llegan al techo.
 
 **Siguiente paso.** Demostrar R11391, es decir, que cada estado bajo cero solo puede añadir fuerzas, y ver si se mantiene con líneas de Wilson en las 112 cuerdas de tres familias. Si se mantiene, «la operación que más fuerzas rompe» sería un filtro que se lee sin calcular vacíos.
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+R11390 y R11391 están demostrados para órdenes 2, 3 y 2 × 3 con giro (1, 1, 1)/3 (`core-least`, R11420 a R11423). En los demás giros siguen siendo listas completas. M30, M51 y exp(2πiY) no pueden tocar el techo (R11427).

@@ -213,3 +213,7 @@ R11351 a R11359 quedan libres.
 **Siguiente paso.** Usar la regla como filtro previo en las cuerdas con tres familias ya guardadas: quedarse con las que tengan un solo Q en una línea con u y Higgs up, y el d y el Higgs down pesados en esa misma línea. No hace falta resolver ningún vacío para saberlo.
 
 **Mapa.** M30: candidato, sin cambio de estado; gana una causa para «un solo quark up pesado». M51: en reserva, sin cambios. Cuerda de exp(2πiY) y M50: laboratorios, sin cambios.
+
+## Nota al integrar (29 de diciembre, integración 64)
+
+La causa del único up pesado de M30 está en `core-heavy` (R11400, R11401). Vale para M30, no para la ley (R11405). El filtro del «siguiente paso» falla si no se fija antes la paridad (R11408).

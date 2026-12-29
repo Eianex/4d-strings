@@ -2,6 +2,8 @@
 
 # su5su2-b: SU(5) × SU(2) sin U(1) anómalo
 
+> **Nota (integración 51, 29 de diciembre de 2026).** Registrado como R10080 a R10089. R10083 y R10089 bajan de *symbolic* a *numerical*: los conjuntos con D = 0 los elige un programa lineal con decimales. **Corregido:** los dos octetos y tripletes pesados van de 0,03 a 0,26 de la escala de la cuerda, no de 0,1 a 0,3 (sección 3). Repetidas al integrar las listas de 56, 219 y 221, las cuentas de QQQL y del cuarto U(1) en 55 y 56, los seis puntos con 60 cifras y las fuerzas: mismos números. `su5su2b_sharp.py` y `su5su2b_forces.py` leen solo la lista `points` del fichero de datos.
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10080–R10089. Un autor, sin revisar.
 
 ## Resultado, con los fallos delante

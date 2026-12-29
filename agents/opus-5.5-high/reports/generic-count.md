@@ -2,6 +2,8 @@
 
 > **Nota del 27 de diciembre de 2026 (integración 24).** Los programas de esta tarea tomaban con el signo malo el intercambio de dos dobletes de un mismo multiplete oculto: afecta al 39 de M1 y a los 67 y 73 de M4 (`sign-fix.md`). Las listas completas de esos dos modelos, con el signo bueno, están en `m1-m4-lists.md`: R8090 a R8097.
 
+> **Nota (integración 51, 29 de diciembre de 2026).** Los conjuntos de 30 y 31 campos de M1 no reaparecen como equilibrio con el signo corregido hasta grado 12, en una búsqueda corta, y el de 31 permite QdL ya con tres campos (R10168).
+
 Tarea `generic-count`, `opus-5.5-high` (Opus 5.6), 26 de diciembre de 2026. IDs propuestos R8030 a R8039 (solo propuestas). Sin PR.
 M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M4 = C14C91A0588D, M8 = 28:666, M9 = A2875013B181:0:2, M10 = ADE85C047396:0:1.
 «Vev» = campo neutro encendido. «Genérico» = vale para un conjunto abierto denso de coeficientes. «Pareja extra» = pareja de más, fuera de las tres familias.

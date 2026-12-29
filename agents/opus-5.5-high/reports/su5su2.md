@@ -4,6 +4,8 @@
 
 > **Nota (integración 50, 29 de diciembre de 2026).** Registrado como R10040 a R10049. La cuerda 219 (24, 12) se llama **M29**. R10043 baja de *symbolic* a *numerical*: descansa en un programa de números enteros que dice «no hay solución»; a mano solo está hecho el soporte menor. Repetidas al integrar la tabla de fuerzas y la cuenta por clases del soporte menor: mismos números.
 
+> **Nota (integración 51, 29 de diciembre de 2026).** **Corregido (R10085, R10088, R10089, [su5su2-b.md](su5su2-b.md)):** la 221 no protege al protón con ningún conjunto de campos, y en la 219 protegerlo deja el octeto sin masa: las dos, apartadas. En la 56, dos de los tres octetos pesan pronto y el tercero, con diez campos.
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10040–R10049.
 
 ## Resultado, con los fallos delante

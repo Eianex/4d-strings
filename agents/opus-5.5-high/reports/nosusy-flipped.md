@@ -2,6 +2,8 @@ Decisión 4D que cambia: **la línea sin supersimetría se queda en reserva: nin
 
 # NOSUSY-FLIPPED: las ocho cuerdas SU(5) no llegan al Modelo Estándar por la vía volteada
 
+> **Nota (integración 51, 29 de diciembre de 2026).** Registrado como R10100 a R10110. **La sección 12 y la primera línea no están al día:** la línea no sigue por M26 ni M28, sino por M14. La caída de (105, 121, 183), −80,2 (R9844), se calculó antes de corregir el redondeo; su control de la cola es de 0,006 como mucho, igual que en M27, así que se mantiene. Repetidas las cuatro pruebas: pasan.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10100 a R10110 (propuestos). Un solo autor.
 
 ## 1. Resultado

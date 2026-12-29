@@ -5455,3 +5455,68 @@ def test_r9950_r10066_stored_data_of_integration_50():
             Path(__file__).resolve().parents[1] / f"agents/opus-5.5-high/reports/{name}.md"
         ).read_text(encoding="utf8")
         assert "ntegración 50" in text
+
+
+def test_r10080_r10168_stored_data_of_integration_51():
+    """Integration 51: M1 by classes, SU(5) x SU(2) strings, the eight SU(5) strings."""
+    from itertools import product
+    from pathlib import Path
+
+    # R10164 to R10166, R10168: the classes of the vev sets of M1
+    m1 = _stored("m1_joint")
+    parts = [p["higgs"][0] | {"allowed": p["allowed"]} for p in m1["80 parts, classes"]]
+    seesaw = [h["seesaw rank"] >= 2 and not any(h["N without partner"]) for h in parts]
+    mixing = [h["classes of the three light Q"] < 3 for h in parts]
+    both = [h for h, a, b in zip(parts, seesaw, mixing, strict=True) if a and b]
+    assert [len(parts), sum(seesaw), sum(mixing), len(both)] == [80, 15, 21, 2]
+    assert all("QdL" in h["allowed"] for h in both)
+    late = m1["sets of R8031, classes"]
+    ranks = [sum(h["ranks (u, d, e)"]) + h["neutrino rank"] for h in parts]
+    assert max(ranks) == 8 and len(late) == 2
+    assert all(sum(p["higgs"][0]["ranks (u, d, e)"]) + 2 <= 8 for p in late)
+    # R10160 to R10163, R10165: forces and proton along its flat directions
+    flat = m1["35-vev set, flat directions"]
+    assert len(flat) == 8 and all(min(f["its singular values"]) > 0.025 for f in flat)
+    miss = {}
+    for r in m1["35-vev set, descents"] + m1["35-vev set, common octet and triplet factor free"]:
+        miss.setdefault(r["asked"], []).append(r["end"]["miss"])
+    asked = ("forces alone", "all, flavour factor", "all, largest coupling", "m_S free")
+    assert [sum(x <= 0.5 for x in miss[k]) for k in asked] == [1, 0, 0, 8]
+    assert [round(min(miss[k]), 1) for k in asked[1:3]] == [2.6, 4.5]
+    chosen = [miss["proton, flavour factor"], miss["proton, largest coupling"]]
+    assert [sum(x <= 0.5 for x in v) for v in chosen] == [2, 1]
+    ends = m1["35-vev set, reserved checks at the ends"]
+    assert len(ends) == 24
+    assert all(abs(e["V_us"] - 1) < 1e-6 and abs(e["V_cb"]) < 1e-6 for e in ends)
+    # R10082: the relation, for every charge of 10, 5bar, H_u, H_d modulo 6
+    for a, f, h, k, w in product(range(6), repeat=5):
+        if not ((2 * a + h - w) % 6 or (a + f + k - w) % 6 or (h + k - w) % 6):
+            assert (3 * a + f - w) % 6 == 0
+    # R10083 to R10087, R10089
+    sets = _stored("su5su2b_flats")
+    assert [len(v) for v in sets.values()] == [36, 72, 64]
+    assert [sum(r["rank"] == 4 for r in v) for v in sets.values()] == [12, 40, 32]
+    assert not any(r["octets"] for r in sets["219 (24,12)"])
+    stored = _stored("su5su2b_points")
+    points = [p for p in stored["points"] if p["doublets"][0] < 1e-9]
+    assert len(stored["points"]) == 7 and len(points) == 6
+    assert min(p["triplets"][0] for p in points) > 2e-4
+    heavy = [p["24"][k] for p in points for k in ("octet", "triplet")]
+    assert 0.03 < min(heavy) and max(heavy) < 0.27
+    charm = [r["up"][1] / r["up"][0] for r in stored["reserved"]]
+    assert 0.3 < min(charm) and max(charm) < 0.83
+    # R10103, R10105, R10108, R10109
+    flipped = _stored("nosusy_flipped")
+    slopes = {k: v["slopes"] for k, v in flipped["one loop"].items()}
+    least = [round(v["all"]["slope"], 1) for v in slopes.values()]
+    assert least == [-25.4, -35.0, -9.1, -58.4, -66.0]
+    assert all(slopes[k]["neutral under the SM, a 10 on"]["slope"] is None for k in "ACD")
+    exact = flipped["exact pairs"]
+    assert exact["B"]["curvature"] < 0 < exact["M27 singlets"]["curvature"]
+    assert exact["M27 singlets"]["tachyon"]["30"] is None
+    # R9844 was computed before the phases of nosusy_sixth_torus.py were corrected: its tail fit
+    # is as good as that of M27, so it does not have the fault found in string C
+    assert max(r["misfit"] for r in _stored("nosusy_sixth")["control 105"]["rows"]) < 0.006
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    for name in ("m1-joint", "su5su2-b", "nosusy-flipped", "su5su2", "m27-higgs", "m1-exact"):
+        assert "ntegración 51" in (reports / f"{name}.md").read_text(encoding="utf8")

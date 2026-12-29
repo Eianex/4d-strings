@@ -34,13 +34,13 @@ def test_flipped_hypercharge_with_both_scalars_only_in_C():
     for n, free in (("A", ()), ("B", (2, 3)), ("D", (1, 2))):
         X, _, done = charges(string(n), free, ("T", "F"), pair=True)
         assert not X and done
-    X = np.array(DATA["X"]["C"])
+    X = np.array(DATA["X"]["C"])                                         # charges doubled below: some singlets have half-integer X
     s = string("C")
     assert abs(k_y(X) - 5 / 3) < 1e-3 and abs(s.P.sum(0) @ X) < 1e-3
-    x = {t: np.round(s.P[(s.d == h).all(1)] @ X).astype(int) for t, h in (("10", [0, 1, 0, 0]), ("5bar", [0, 0, 0, 1]), ("5", [1, 0, 0, 0]), ("1", [0, 0, 0, 0]))}
-    assert (x["10"] == 1).all() and len(x["10"]) == 3
-    assert all((x["5bar"] == q).sum() - (x["5"] == -q).sum() == 3 * (q == -3) for q in range(-12, 13))
-    assert all((x["1"] == q).sum() - (x["1"] == -q).sum() == 3 * (q == 5) for q in range(1, 13))
+    x = {t: np.round(2 * s.P[(s.d == h).all(1)] @ X).astype(int) for t, h in (("10", [0, 1, 0, 0]), ("5bar", [0, 0, 0, 1]), ("5", [1, 0, 0, 0]), ("1", [0, 0, 0, 0]))}
+    assert (x["10"] == 2).all() and len(x["10"]) == 3
+    assert all((x["5bar"] == q).sum() - (x["5"] == -q).sum() == 3 * (q == -6) for q in range(-24, 25))
+    assert all((x["1"] == q).sum() - (x["1"] == -q).sum() == 3 * (q == 10) for q in range(1, 25))
 
 
 def test_only_an_exact_pair_with_whole_charges_ends_in_a_tachyon():

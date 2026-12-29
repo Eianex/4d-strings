@@ -2,13 +2,13 @@
  "date": "2026-12-28",
  "counts": {
   "vivo": 16,
-  "en reserva": 128,
+  "en reserva": 136,
   "resultado": 96,
-  "descartado": 208,
-  "apartado": 413,
-  "abierto": 190,
+  "descartado": 215,
+  "apartado": 416,
+  "abierto": 183,
   "candidato": 7,
-  "fuera de alcance": 19
+  "fuera de alcance": 20
  },
  "nodes": [
   {
@@ -19,7 +19,7 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
    "cases": "más de 3000 resultados registrados",
-   "dates": "7–28 dic",
+   "dates": "7–29 dic",
    "sources": [
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
@@ -180,7 +180,7 @@
     "R165",
     "R180"
    ],
-   "reason": "La quiralidad (que izquierda y derecha no sean iguales) no basta para cerrar D = 6.",
+   "reason": "La quiralidad (que izquierda y derecha no sean iguales) no basta para cerrar D = 6. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Hay modelos consistentes de 6 dimensiones que cumplen todas las condiciones menos la que se añade a mano. De hecho, la dimensión en la que el modelo es único es 6. Esto es lo que impide decir que la regla obliga a D = 4."
   },
   {
@@ -565,14 +565,14 @@
     "agents/opus-5.5-high/reports/origin-11.md",
     "R8985-R8987"
    ],
-   "reason": "Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia.",
+   "reason": "Resultado: es el contraejemplo a «si la materia distingue manos, el espacio tiene cuatro dimensiones». Hace falta pedir los quarks que se ven, no cualquier materia. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Sin supersimetría y sin taquiones a primer orden. Rehecho con un segundo programa de la misma línea. Encendiendo campos puede quedar el color y la fuerza débil con partículas raras de una sola mano, y por eso hay que excluirlas a mano; es solo teoría de grupos. Corregido el 28 de diciembre: la cuerda ya estaba publicada en 2024 (arXiv:2406.00185). Su energía a primer orden cuántico es positiva y no depende del tamaño del plano, así que no lo abre ni lo cierra. El mismo día se vio que es un punto de un espacio más grande, donde también está SU(3)⁹."
   },
   {
    "id": "d8extra",
    "parent": "d4quarks",
    "type": "question",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Ocho dimensiones con materia de más de una sola mano",
    "cases": "coste 178 sin ayuda oculta; 116 con ella",
@@ -585,7 +585,7 @@
     "notes/astra-hidden-gap.md",
     "R2434-R2436"
    ],
-   "reason": "Abierta: contar familias todavía no excluye las ocho dimensiones.",
+   "reason": "En reserva: contar familias todavía no excluye las ocho dimensiones. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Astra demostró que, si las cargas fraccionarias están prohibidas del todo, el número común de familias tiene que ser múltiplo de 139 a nivel dos. Nuestra revisión lo confirma y encuentra la salida: con una fuerza oculta que ate esas cargas cabe una sola familia en las ecuaciones. Astra añadió después que entonces hace falta materia de una sola mano con carga oculta. Son condiciones necesarias; no hay ninguna cuerda construida ni prueba de que la fuerza oculta ate. En cuatro dimensiones una familia cabe sola, sin nada de más."
   },
   {
@@ -603,7 +603,7 @@
     "R8383",
     "R8301"
    ],
-   "reason": "Resultado: si solo se pide que las dos manos del quark sientan distinta fuerza débil, también caben en seis y en diez dimensiones.",
+   "reason": "Resultado: si solo se pide que las dos manos del quark sientan distinta fuerza débil, también caben en seis y en diez dimensiones. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Las dos tienen cuatro dobletes de quarks de una mano, ocho singletes de la otra y un color que no distingue manos. La de diez dimensiones es la conocida SO(16) × SO(16). No tienen supersimetría ni nuestros leptones, y su energía de vacío no está calculada."
   },
   {
@@ -947,8 +947,8 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Con una cuerda distinta a izquierda y derecha",
-   "cases": "276 cuerdas; 129 soluciones de D = 0; ninguna da nuestro mundo",
-   "dates": "28 dic",
+   "cases": "276 cuerdas; 16 pueden juntar las fuerzas; 11 de ellas tienen equilibrio posible; ninguna da nuestro mundo",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/copies-masses.md",
     "R9404-R9406",
@@ -962,10 +962,13 @@
     "R9541-R9552",
     "agents/opus-5.5-high/reports/m25-paper.md",
     "R9621",
-    "R9623"
+    "R9623",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9890",
+    "R9896"
    ],
    "reason": "Abierta, sin candidato: la única cuerda que pasaba las cuentas, M25, ha pasado a reserva.",
-   "text": "Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden."
+   "text": "Los quarks dobles de los planos son exactamente tres, con color y fuerza débil separados. Las reglas de masas son exactas: con tres y cuatro campos solo hay una forma posible, sin nada que elegir. Si el quark up y el Higgs también son copias de los planos, el charm pesa lo mismo que el top, se encienda lo que se encienda. Ninguna simetría exacta de esta clase protege un solo Higgs sin la media vuelta de los tres planos. Si el quark up sale solo de los planos, el Higgs ligero arrastra casi siempre una parte que hace pesado al charm. Todo es supersimétrico y a primer orden. El 29 de diciembre se vio que la condición de equilibrio, ella sola, ya decide mucho: en cinco cuerdas quita la unión de las fuerzas."
   },
   {
    "id": "m25",
@@ -975,16 +978,21 @@
    "certainty": "calculado con código",
    "name": "M25",
    "cases": "A₅⁴D₄ c, número 45; k_Y = 11/3; dos equilibrios con un solo par de Higgs",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/asym-planes-2.md",
     "R9552",
     "R9554-R9556",
     "agents/opus-5.5-high/reports/m25-paper.md",
-    "R9620-R9627"
+    "R9620-R9627",
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9863",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9895",
+    "R9899"
    ],
    "reason": "En reserva: el choque entre un solo Higgs y un top separado era falso, pero los equilibrios hallados fallan por otras cosas.",
-   "text": "Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Se reabre si los campos que dan masa al top pueden ser grandes sin perder el control."
+   "text": "Corregido el 28 de diciembre: decíamos que salía un solo Higgs o un top separado, nunca los dos. Solo pasaba porque poníamos cada campo encendido en una sola copia; repartido en dos, salen juntos. En contra quedan un top unas 250 veces flojo (estimación), dos quarks d de más sin masa y ninguna simetría que proteja la materia. El equilibrio está comprobado con términos de tres y cuatro campos. Se reabre si los campos que dan masa al top pueden ser grandes sin perder el control. Dos avisos nuevos: para juntar las fuerzas necesita una pareja de quarks d de más por debajo de 7·10¹¹ GeV, demasiado ligera para que su peso proteja al protón, y seis parejas de dobletes más doce de carga 1/2 no reciben masa de ningún campo neutro. Le quedan al menos 21 números libres."
   },
   {
    "id": "a5veb",
@@ -1010,17 +1018,20 @@
    "certainty": "calculado con código",
    "name": "M20",
    "cases": "A₅⁴D₄ b, número 14; k_Y = 8/3; 38 campos encendidos",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/asym-planes.md",
     "R9452",
     "R9446",
     "agents/opus-5.5-high/reports/asym-planes-2.md",
     "R9540",
-    "R9545"
+    "R9545",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9895",
+    "R9896"
    ],
-   "reason": "Descartado como nuestro mundo: el charm pesa como el top con cualquier campo encendido, y las fuerzas no se juntan. Queda como ejemplo.",
-   "text": "De más tiene tres parejas d y dos parejas de Higgs, que pueden pesar mucho. La paridad de materia prohíbe a todo orden las vías rápidas del protón. Cumple D = 0, también con todas las fuerzas ocultas, que es una de las dos condiciones de equilibrio; F = 0 se resuelve término a término hasta cuatro campos. Rehecho con otro programa: mismo contenido. Además iguala el muon y el tau a primer orden. Las partículas de carga ±1/2 van atadas a la fuerza oculta, que se supone que confina."
+   "reason": "Descartado como nuestro mundo: el charm pesa como el top con cualquier campo encendido. Queda como ejemplo.",
+   "text": "De más tiene tres parejas d y dos parejas de Higgs, que pueden pesar mucho. La paridad de materia prohíbe a todo orden las vías rápidas del protón. Cumple D = 0, también con todas las fuerzas ocultas, que es una de las dos condiciones de equilibrio; F = 0 se resuelve término a término hasta cuatro campos. Rehecho con otro programa: mismo contenido. Además iguala el muon y el tau a primer orden. Las partículas de carga ±1/2 van atadas a la fuerza oculta, que se supone que confina. Corregido el 29 de diciembre: decíamos que sus fuerzas no se juntan. Sí pueden, pero solo con compañeras supersimétricas por debajo de 1 TeV y tres parejas de quarks d de más a unos 0,4 TeV."
   },
   {
    "id": "m21",
@@ -1066,17 +1077,167 @@
    "state": "apartado",
    "certainty": "calculado con código",
    "name": "Cuerda A₅⁴D₄ a 17",
-   "cases": "k_Y = 11/3; 12 términos sin nada que elegir; 134 direcciones planas",
-   "dates": "28 dic",
+   "cases": "k_Y = 11/3; ajuste de Astra: cinco acoplos de quark, mezcla y fase en un punto",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/asym-planes-2.md",
     "R9552",
     "R9554",
     "agents/opus-5.5-high/reports/relations-13.md",
-    "R9743-R9747"
+    "R9743-R9747",
+    "notes/astra-a17-flavor.md",
+    "R2437-R2439",
+    "agents/opus-5.5-high/reports/relations-14.md",
+    "R9764-R9765"
    ],
    "reason": "Apartada por las fuerzas, que no se juntan. Sirve de laboratorio: no le queda ningún coeficiente por elegir.",
-   "text": "Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas."
+   "text": "Tiene equilibrios con tres familias y un solo par de Higgs, contando términos de hasta cuatro campos. En ellos el top, el charm y su mezcla se mueven por separado: un punto reproduce los tres, pero porque se pidieron, y fallan cinco de seis cantidades reservadas. Astra ha ajustado después, en un solo punto, los cinco quarks más pesados, los tres ángulos y la fase: nueve valores pedidos y ninguno predicho. El quark up queda sin masa a ese orden y hay cuatro dobletes ligeros sin separar."
+  },
+  {
+   "id": "a5c5",
+   "parent": "qasim",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda A₇²D₅² c 5, con el protón protegido",
+   "cases": "k_Y = 14/3; 18 de 33 campos neutros pueden encenderse; las fuerzas fallan por 56",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9892",
+    "R9893"
+   ],
+   "reason": "Descartada como vacío, y guardada como ejemplo: ningún equilibrio supersimétrico deja desintegrarse al protón, y por eso mismo las fuerzas no se juntan.",
+   "text": "El equilibrio obliga a apagar los campos que romperían el número de quarks y el de leptones. Esas mismas reglas dejan sin masa a unos leptones de más. Tendrían que pesar más de 5,6·10¹⁶ GeV, y eso pide romper la regla. Vale para la versión en la que una fuerza oculta SU(2) y dos SU(4) atan las cargas 1/2."
+  },
+  {
+   "id": "a5cinco",
+   "parent": "qasim",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas b 17, c 49, a 58 y b 55 con k_Y = 8/3",
+   "cases": "cuatro cuerdas, quizá dos distintas; las fuerzas fallan por 6",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9866",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9891",
+    "R9894"
+   ],
+   "reason": "Descartadas como vacíos supersimétricos: el equilibrio obliga a dos parejas de quarks d a pesar como la cuerda, y las fuerzas las necesitan ligeras.",
+   "text": "El fallo es veinte veces lo que se tolera y no se arregla moviendo las demás masas. El protón no gana nada a cambio: las parejas obligadas son las dos más pesadas, y lo desintegra la más ligera. A un lazo y sin correcciones de la cuerda."
+  },
+  {
+   "id": "a5siete",
+   "parent": "qasim",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Cuerdas c 28, c 36, c 5 (otra versión), a 58, b 55, a 66 y b 38",
+   "cases": "k_Y = 11/3 y 14/3; pareja d de más, como mucho entre 3·10⁵ y 9·10¹² GeV",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9861",
+    "R9863",
+    "R9865",
+    "R9866",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9895"
+   ],
+   "reason": "En reserva: el equilibrio es posible y las fuerzas pueden juntarse, pero solo con una pareja de quarks d de más bastante ligera.",
+   "text": "Tan ligera que su peso no protege al protón: harán falta una simetría o acoplos pequeños, todavía sin calcular. Quedan libres de 19 a 76 números y solo hay 16 cantidades que reproducir. En c 36 el equilibrio rompe la fuerza que ataba las cargas 1/2."
+  },
+  {
+   "id": "a5sin",
+   "parent": "qasim",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas a 9, b 10, b 13, c 34 y c 39",
+   "cases": "cinco cuerdas A₅⁴D₄ que podían juntar las fuerzas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9860",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9890",
+    "R9897"
+   ],
+   "reason": "Descartadas: no tienen equilibrio supersimétrico que conserve el Modelo Estándar.",
+   "text": "Una carga tiene el mismo signo en todos los campos neutros y hace falta el contrario. Solo se salvarían si una fuerza oculta formara un campo compuesto. Es una lista exacta, sin sorteos."
+  },
+  {
+   "id": "a5peso",
+   "parent": "qasim",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Que el equilibrio proteja al protón dando peso a los quarks de más",
+   "cases": "11 cuerdas con equilibrio y fuerzas posibles",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9867",
+    "agents/opus-5.5-high/reports/relations-16.md",
+    "R9891",
+    "R9895"
+   ],
+   "reason": "Descartado en esta clase: obliga a pesar a las parejas más pesadas, no a la más ligera, que es la que lo desintegra.",
+   "text": "Lo que sí protege, en una cuerda, es lo contrario: un campo que el equilibrio prohíbe encender."
+  },
+  {
+   "id": "a5copias",
+   "parent": "qasim",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Que la simetría de las tres copias fije las masas de los quarks",
+   "cases": "648 giros; 20 clases de restos; 34 mezclas posibles, ninguna es la medida",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-14.md",
+    "R9760-R9764",
+    "R9766"
+   ],
+   "reason": "Descartado en toda la clase como regla exacta: si la simetría gira las tres copias, la mezcla de quarks tiene al menos cuatro ceros; si no las gira, no dice nada.",
+   "text": "Los quarks medidos no tienen ningún cero. Lo principal era conocido (Low y Volkas). Supone un solo par de Higgs ligero."
+  },
+  {
+   "id": "a5casi",
+   "parent": "a5copias",
+   "type": "condition",
+   "state": "en reserva",
+   "certainty": "argumento físico o estimación",
+   "name": "La misma simetría, conservada solo a medias",
+   "cases": "orden 2 o 3; V_us libre",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-14.md",
+    "R9762",
+    "R9766"
+   ],
+   "reason": "En reserva: el dibujo de partida se parece a lo medido, pero los números pequeños vuelven a ser elegidos.",
+   "text": "Haría falta un potencial calculado que diga cuánto se rompe."
+  },
+  {
+   "id": "a5libres",
+   "parent": "qasim",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Que el equilibrio ate masas, fuerzas y protón con una igualdad",
+   "cases": "de 19 a 76 números libres para 16 cantidades medidas",
+   "dates": "28 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/relations-15.md",
+    "R9862-R9865",
+    "R9869"
+   ],
+   "reason": "Apartado: en los equilibrios hallados sobran números, y las cantidades clave se mueven por separado.",
+   "text": "Es una cuenta en los puntos hallados, no en todos: un equilibrio aislado en otro sitio no está excluido."
   },
   {
    "id": "a5c36",
@@ -1084,7 +1245,7 @@
    "type": "model",
    "state": "en reserva",
    "certainty": "calculado con código",
-   "name": "Cuerda A₅⁴D₄ c 36 con media vuelta",
+   "name": "Cuerda A₅⁴D₄ c 36 con media vuelta (k_Y = 17/3)",
    "cases": "768 soluciones de D = 0; k_Y = 17/3",
    "dates": "28 dic",
    "sources": [
@@ -1157,27 +1318,29 @@
     "R9040-R9042",
     "R9044"
    ],
-   "reason": "Descartada: es consistente y distingue izquierda de derecha, pero siempre tiene un taquión.",
+   "reason": "Descartada: es consistente y distingue izquierda de derecha, pero siempre tiene un taquión. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Con un solo plano, intercambiar dos de sus tres letras es darle media vuelta. Hay que compensarla por el otro lado de la cuerda; sin eso no cuadra. Que exista quiere decir que pedir una media vuelta no elige cuatro dimensiones por consistencia. Vale para tres maneras de reflejar el lado izquierdo."
   },
   {
    "id": "d8mediamas",
    "parent": "d8media",
    "type": "class",
-   "state": "abierto",
-   "certainty": "calculado con código",
+   "state": "descartado",
+   "certainty": "demostrado",
    "name": "Lo mismo con órdenes de 8 a 24",
-   "cases": "búsqueda de unos minutos por caso",
+   "cases": "órdenes 8 a 24, rango sin reducir",
    "dates": "28 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-13.md",
     "R9042",
     "R9043",
     "agents/opus-5.5-high/reports/origin-21.md",
-    "R9427"
+    "R9427",
+    "agents/opus-5.5-high/reports/origin-25.md",
+    "R9800"
    ],
-   "reason": "Abierto: todas las encontradas tienen taquiones, pero la búsqueda es corta y no prueba que no haya ninguna limpia.",
-   "text": "Solo un caso de orden 8 está listado entero, y no deja ninguna. La cota que cierra la media vuelta corriente no llega hasta aquí: es la mejor vía para tumbar la selección de cuatro dimensiones. Es otro caso que la media vuelta sin compensar, ya descartada. En SU(9)² × U(1)² hay candidatas que pasan la primera criba."
+   "reason": "Descartado: no son cuerdas nuevas, sino medias vueltas o sextos ya contados. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "Se divide primero por lo que no gira el lado derecho y queda una media vuelta normal. Es un argumento en papel, sin revisar. Solo se escaparían las que pierden parte de las fuerzas, que no se han mirado."
   },
   {
    "id": "d4gasto",
@@ -1220,7 +1383,7 @@
    "id": "d8noventa",
    "parent": "d4clase",
    "type": "class",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Ocho dimensiones con un cuarto de vuelta",
    "cases": "2056 desplazamientos listados y 6000 sorteados, cuatro redes de partida",
@@ -1229,7 +1392,7 @@
     "agents/opus-5.5-high/reports/origin-10.md",
     "R8967-R8969"
    ],
-   "reason": "Abierto: todas las miradas tienen taquión, pero es una muestra y no hay un argumento que lo obligue.",
+   "reason": "En reserva: todas las miradas tienen taquión, pero es una muestra. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Aquí las clases de campos son independientes, así que mirar grupo a grupo sí bastaría. Faltan el giro de 60 grados, planos mayores, órdenes por encima de 8 y otras redes."
   },
   {
@@ -1644,10 +1807,12 @@
     "agents/opus-5.5-high/reports/origin-24.md",
     "R9725",
     "R9727",
-    "R9729"
+    "R9729",
+    "agents/opus-5.5-high/reports/origin-25.md",
+    "R9811"
    ],
    "reason": "Candidato, con condiciones: en ocho dimensiones falla todo lo que se ha podido completar y en cuatro lo cumplen al menos tres cuerdas; no es una ley, y ninguna es el Modelo Estándar. Tomada a la letra, elige mundos donde nada pesa.",
-   "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias y comprobada por dos métodos: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil: el dilatón se mueve. Las seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, un hecho medido, no porque sean inestables. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados."
+   "text": "El examen es el mismo en cada dimensión: sin taquión, con materia distinta de antimateria y con todos los campos sujetos a primer orden cuántico, salvo el dilatón. En las dos cuerdas de cuatro, el giro de un tercio elimina los campos que caerían; la media vuelta de ocho no elimina ninguno. La media vuelta de cuatro dimensiones también aprueba, con cuatro familias y comprobada por dos métodos: la condición no explica el tres. Lo tumbaría una sola cuerda de ocho que apruebe: faltan las medias vueltas compensadas por la izquierda, los giros de un cuarto y un sexto que no vienen de girar un toro y otros órdenes pares. Tampoco se han mirado dos lazos, que es lo más débil: el dilatón se mueve. Las seis dimensiones quedan fuera porque allí materia y antimateria no se distinguen, un hecho medido, no porque sean inestables. A favor de tres planos hay una razón demostrada: es el primer número con el que un giro que no sea media vuelta quita él solo todos los taquiones girados. La comparación con ocho y seis dimensiones queda aparcada por orden del dueño: ni ampliada ni demostrada."
   },
   {
    "id": "d4mitad",
@@ -1785,7 +1950,7 @@
     "R9672"
    ],
    "reason": "Abierta: antes de contar correcciones cuánticas no cae, pero no tiene ningún campo como el Higgs y sus masas a un lazo no están calculadas.",
-   "text": "Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. El paso siguiente es calcular si sube o cae a un lazo."
+   "text": "Sirve de contraejemplo, no de candidata: sus quarks no pueden pesar y tiene partículas de carga fraccionaria. El paso siguiente es calcular si sube o cae a un lazo. La lista de la que salió no era completa; se está rehaciendo."
   },
   {
    "id": "d4novenos",
@@ -1893,10 +2058,11 @@
     "R9600-R9603",
     "R9605-R9613",
     "agents/opus-5.5-high/reports/turn-theorem.md",
+    "R9669",
     "R9669"
    ],
-   "reason": "Apartado: en las listas completas sobre E₈ × E₈, ninguna cuerda sin taquión y sin campos creados por la ruptura tiene familias de quarks.",
-   "text": "Aquí sí hay campos que se encienden y se paran. Lo que falla es otra cosa: los campos creados por la ruptura de la supersimetría estropean la energía. Sin ellos la energía nunca baja de cero, y eso está demostrado. La cuerda sin decidir tiene grupos grandes y no es nuestro mundo. Otras redes izquierdas, y grupos mayores que luego se rompan, están sin mirar."
+   "reason": "Apartado: en lo recorrido sobre E₈ × E₈, ninguna cuerda sin taquión y sin campos creados por la ruptura tiene familias de quarks.",
+   "text": "Aquí sí hay campos que se encienden y se paran. Lo que falla es otra cosa: los campos creados por la ruptura de la supersimetría estropean la energía. Sin ellos la energía nunca baja de cero, y eso está demostrado. La cuerda sin decidir tiene grupos grandes y no es nuestro mundo. Otras redes izquierdas, y grupos mayores que luego se rompan, están sin mirar. Corregido el 29 de diciembre: decíamos que esas listas eran completas y no lo son."
   },
   {
    "id": "d4cuartosd6",
@@ -1955,7 +2121,7 @@
     "agents/opus-5.5-high/reports/review-astra.md",
     "R9644"
    ],
-   "reason": "Descartado como mundo estable a primer orden cuántico: en una zona nada lo sujeta y en otra cae.",
+   "reason": "Descartado como mundo estable a primer orden cuántico: en una zona nada lo sujeta y en otra cae. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "La energía es la misma en todo ese espacio, demostrado por nosotros y por Astra. Corregido el 28 de diciembre: habíamos dicho que no caía, mirando solo dos puntos. Al alejarse, 243 campos bajan junto a SU(3)⁹. Astra obtiene el mismo signo con parte de nuestro cálculo; la cifra exacta de la caída sigue abierta: hasta donde ha llegado, sale mayor que la nuestra. No se sabe dónde acaba."
   },
   {
@@ -1974,7 +2140,7 @@
     "agents/opus-5.5-high/reports/origin-19.md",
     "R9262"
    ],
-   "reason": "Descartada: siempre hay un taquión.",
+   "reason": "Descartada: siempre hay un taquión. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Se demuestra contando energías mínimas con fracciones exactas, sin listas. El orden 15 es la excepción: lo cierra un programa numérico. Vale si el lado izquierdo viene de E₈ × E₈ o SO(32) en un toro."
   },
   {
@@ -1998,7 +2164,7 @@
     "agents/opus-5.5-high/reports/origin-22.md",
     "R9520"
    ],
-   "reason": "Descartada como mundo estable: si distingue materia de antimateria, una cota dice que en todos sus puntos cae algún campo.",
+   "reason": "Descartada como mundo estable: si distingue materia de antimateria, una cota dice que en todos sus puntos cae algún campo. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Que todas estas cuerdas formen un solo espacio está demostrado. La cota sale solo de las condiciones de consistencia de la cuerda. Es un certificado numérico, no una demostración formal, y ha pasado una revisión de la misma línea. Las que no distinguen materia de antimateria siguen con una búsqueda, cuyo valor más alto ronda −860, y no compiten. Dos cuerdas, A y B, parecían cerca de aprobar; en B la corrección cuántica fija el tamaño del plano, justo donde otros campos empujan hacia abajo. No incluye las medias vueltas compensadas por el lado izquierdo."
   },
   {
@@ -2014,7 +2180,7 @@
     "agents/opus-5.5-high/reports/origin-21.md",
     "R9420-R9422"
    ],
-   "reason": "Descartada: la fórmula existe, pero su signo no es siempre el mismo.",
+   "reason": "Descartada: la fórmula existe, pero su signo no es siempre el mismo. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Con un círculo grande la suma sale positiva en cualquier dimensión. Eso es una estimación a primer orden, no una cuenta completa. La fórmula sí ha servido para comprobar por otro método las masas de la media vuelta."
   },
   {
@@ -2031,33 +2197,68 @@
     "R9388",
     "R9389"
    ],
-   "reason": "Descartada: siempre hay un taquión, con cualquier tamaño del toro.",
+   "reason": "Descartada: siempre hay un taquión, con cualquier tamaño del toro. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Dos casos lo evitaban en el punto fijo, y al mover el toro aparece. Las cuerdas de partida son E₈ × E₈ y SO(32)."
   },
   {
    "id": "d8pares",
    "parent": "d4fija",
    "type": "question",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Ocho dimensiones con giros pares que no vienen de un toro",
-   "cases": "20 clases de cuartos y 9 de sextos construidas, todas con taquión",
-   "dates": "28 dic",
+   "cases": "4,1 millones de desplazamientos recorridos, todos con taquión",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/origin-20.md",
     "R9390",
     "agents/opus-5.5-high/reports/origin-21.md",
     "R9428-R9431",
-    "R9434"
+    "R9434",
+    "agents/opus-5.5-high/reports/origin-25.md",
+    "R9803-R9805"
    ],
-   "reason": "Abierta: es lo que puede tumbar la selección de cuatro dimensiones.",
-   "text": "Una sola cuerda de aquí sin taquión, con materia distinta de antimateria y con todo sujeto bastaría. Las condiciones de consistencia no las prohíben. En 462 desplazamientos el taquión se esconde siempre en el mismo sitio, el giro repetido dos veces, y no se sabe por qué. Las listas no son completas."
+   "reason": "En reserva: siempre hay taquión en lo recorrido, pero la lista puede no ser completa. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "La prueba que debía confirmar la lista falló: 65 de 200 casos al azar no estaban en ella, y no se sabe si falla la lista o la prueba. En nueve casos el taquión no estaba donde se esperaba. No es una demostración."
+  },
+  {
+   "id": "d8e8so16",
+   "parent": "d4fija",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones: E₈ × SO(16) con un tercio de vuelta",
+   "cases": "SU(8) × U(1); diez direcciones sueltas; suma de sus masas² por debajo de −209",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-25.md",
+    "R9806-R9809"
+   ],
+   "reason": "Apartada: no tiene taquión y distingue materia de antimateria, pero cae a primer orden cuántico en todos sus puntos. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "Es la única que escapó entre las recorridas con el giro de un tercio y el cambio de signo de los fermiones. La cota es numérica. No se ha mirado si está publicada."
+  },
+  {
+   "id": "d8otros",
+   "parent": "d4fija",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Ocho dimensiones con otros giros",
+   "cases": "1/5, 1/7, 1/11, 1/13, 1/17 y 1/19: taquión en todo lo recorrido; órdenes compuestos desde 8 y rango reducido, sin mirar",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/origin-25.md",
+    "R9810",
+    "R9811"
+   ],
+   "reason": "En reserva y sin conclusión: las listas pueden no ser completas y hay clases enteras sin construir. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "Una sola cuerda sin taquión y con todo sujeto quitaría a las cuatro dimensiones la única ventaja que les hemos encontrado frente a las ocho."
   },
   {
    "id": "d6fija",
    "parent": "d4fija",
    "type": "question",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Podría una cuerda de seis dimensiones sujetarse del todo?",
    "cases": "ocho casos de giro, ninguno excluido por taquiones; 34 y 9 cuerdas calculadas, ninguna sujeta",
@@ -2077,7 +2278,7 @@
     "R9723",
     "R9729"
    ],
-   "reason": "Abierta: no hay ninguna razón conocida que lo impida, y tampoco un ejemplo.",
+   "reason": "En reserva: no hay ninguna razón conocida que lo impida, y tampoco un ejemplo. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Seis dimensiones quedan fuera de la elección porque allí materia y antimateria no se distinguen, no porque las cuerdas caigan. Si existiera un ejemplo, la elección de cuatro dimensiones descansaría solo en ese hecho medido, que ponemos nosotros. Que las cuentas no prohíban un giro no asegura que exista una cuerda."
   },
   {
@@ -2097,14 +2298,14 @@
     "R9721",
     "R9726"
    ],
-   "reason": "Apartada: fallan las 34 calculadas.",
+   "reason": "Apartada: fallan las 34 calculadas. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Once son supersimétricas y no sujetan nada. Las otras 23 caen, y ya antes de contar correcciones cuánticas tienen un término que las empuja, el de tres campos. Está permitido, pero las condiciones de consistencia no obligan a que aparezca. No es una exclusión."
   },
   {
    "id": "d6tercio",
    "parent": "d6fija",
    "type": "class",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Seis dimensiones con un tercio de vuelta en los dos planos",
    "cases": "nueve espectros; caen los nueve; el mejor, masa² −33",
@@ -2114,8 +2315,8 @@
     "R9725",
     "R9727"
    ],
-   "reason": "Abierta: hay cuerdas sin taquión, sin campos neutros sueltos y sin término de tres campos, pero las nueve caen a primer orden cuántico.",
-   "text": "Es una búsqueda acotada en redes de 240 raíces, no una lista completa. El paso siguiente es clasificarlas por sus simetrías: o sale una con todo sujeto, o queda excluida esa clase en esas redes."
+   "reason": "En reserva: hay cuerdas sin taquión ni campos sueltos, pero las nueve calculadas caen a primer orden cuántico. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "Es una búsqueda acotada en redes de 240 raíces, no una lista completa."
   },
   {
    "id": "d6sexto",
@@ -2130,14 +2331,14 @@
     "agents/opus-5.5-high/reports/origin-24.md",
     "R9724"
    ],
-   "reason": "En reserva: no se ha encontrado ninguna cuerda válida.",
+   "reason": "En reserva: no se ha encontrado ninguna cuerda válida. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Lo mejor que quedó tenía uno o dos taquiones. Vale para el giro que rompe la supersimetría él solo; con otra ruptura añadida está sin construir. La búsqueda no llegó a todas las redes."
   },
   {
    "id": "d6otros",
    "parent": "d6fija",
    "type": "class",
-   "state": "abierto",
+   "state": "fuera de alcance",
    "certainty": "no comprobado",
    "name": "Seis dimensiones con los demás giros",
    "cases": "(1/3, 1/2), (1/4, 1/4), (1/4, 1/2) y (1/6, 1/2) con otra ruptura",
@@ -2147,8 +2348,8 @@
     "R9722",
     "R9723"
    ],
-   "reason": "Abierta: sin construir.",
-   "text": "Las condiciones de consistencia admiten que no haya taquión en ninguno. El primero que conviene mirar es (1/3, 1/2), porque tampoco tiene término de tres campos."
+   "reason": "Fuera de alcance: sin construir. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
+   "text": "Las condiciones de consistencia admiten que no haya taquión en ninguno."
   },
   {
    "id": "d6cubico",
@@ -2163,7 +2364,7 @@
     "agents/opus-5.5-high/reports/origin-24.md",
     "R9725"
    ],
-   "reason": "Descartado: ese empuje depende del giro, no del número de dimensiones.",
+   "reason": "Descartado: ese empuje depende del giro, no del número de dimensiones. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Con dos medias vueltas está permitido; con un tercio de vuelta en los dos planos es exactamente cero."
   },
   {
@@ -4385,7 +4586,7 @@
    "certainty": "calculado con código",
    "name": "M22",
    "cases": "(3, 23, 23, 3, 3); 120 escalares, masas² 16,683 y 28,074; k_Y = 19/6",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
     "R9487",
@@ -4394,10 +4595,12 @@
     "R9585",
     "agents/opus-5.5-high/reports/nosusy-nine.md",
     "R9780",
-    "R9784"
+    "R9784",
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9880"
    ],
    "reason": "En reserva como laboratorio: tres familias, las fuerzas del Modelo Estándar y todos los escalares hacia arriba a un lazo, pero la materia de más no tiene masa.",
-   "text": "No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Doce quarks se quedan sin masa con cualquier Higgs elemental. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto."
+   "text": "No se enciende nada y no se elige nada. La masa de los quarks de abajo está prohibida y sobran siete fuerzas de tipo eléctrico. Doce quarks se quedan sin masa con cualquier Higgs elemental. Toda la materia de más se queda sin masa, también la que tiene pareja de carga opuesta: sin nada encendido, ningún fermión puede ganarla. El dilatón sigue suelto. Las masas y la estabilidad están confirmadas con un segundo programa de la misma línea."
   },
   {
    "id": "m23",
@@ -4407,7 +4610,7 @@
    "certainty": "calculado con código",
    "name": "M23",
    "cases": "(23, 23, 23, 3, 18); 90 escalares, masas² 14,785 y 31,870; k_Y = 8/3 o 14/3",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
     "R9487",
@@ -4416,10 +4619,12 @@
     "R9585",
     "agents/opus-5.5-high/reports/nosusy-nine.md",
     "R9780",
-    "R9784"
+    "R9784",
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9880"
    ],
    "reason": "En reserva por lo mismo que M22.",
-   "text": "Le sobran ocho fuerzas de tipo eléctrico y más de doscientos estados con carga y sin masa."
+   "text": "Le sobran ocho fuerzas de tipo eléctrico y más de doscientos estados con carga y sin masa. Las masas y la estabilidad están confirmadas con un segundo programa de la misma línea."
   },
   {
    "id": "g3freno",
@@ -4429,7 +4634,7 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Un tercio de vuelta con campos que se encienden y se frenan solos",
    "cases": "5509 cuerdas con tres familias; 495 admiten todas las masas; 1 de ellas es estable y rompe el color",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-half.md",
     "R9580",
@@ -4439,10 +4644,12 @@
     "R9606",
     "agents/opus-5.5-high/reports/nosusy-class.md",
     "R9824-R9826",
-    "R9829"
+    "R9829",
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9880-R9883"
    ],
    "reason": "En reserva: masas para todos los quarks y estabilidad caben juntas en una sola cuerda de la lista, y esa rompe el color y el electromagnetismo.",
-   "text": "Se puede encender un Higgs sin que la energía de partida baje de cero, pero ninguna cuerda listada pasa todo. La lista cubre dos lados izquierdos de los treinta y uno de la clase, así que no es una exclusión. De las 193 estables, 110 rompen el color, 74 el electromagnetismo y nueve conservan el Modelo Estándar entero. Lo encendido vale entre centésimas y el triple de la escala de la cuerda, y haría falta 10⁻¹⁵. Ninguna simetría da masa cero a un Higgs a primer orden."
+   "text": "Se puede encender un Higgs sin que la energía de partida baje de cero, pero ninguna cuerda listada pasa todo. La lista cubre dos lados izquierdos de los treinta y uno de la clase, así que no es una exclusión. De las 193 estables, 109 rompen el color, 73 el electromagnetismo, nueve conservan el Modelo Estándar entero y dos pueden dejar solo color y electromagnetismo. Corregido el 29 de diciembre con la energía completa; antes esas dos se daban por rotas. Lo encendido vale entre centésimas y el triple de la escala de la cuerda, y haría falta 10⁻¹⁵. Ninguna simetría da masa cero a un Higgs a primer orden."
   },
   {
    "id": "g3exc",
@@ -4668,16 +4875,18 @@
    "certainty": "calculado con código",
    "name": "Cuerda (9, 13, 105, 1, 22)",
    "cases": "k_Y = 34/15; estable a un lazo; 26 campos encendidos, el mayor a 0,62 de la escala de la cuerda",
-   "dates": "28 dic",
+   "dates": "28–29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/nosusy-htypes.md",
     "R9492",
     "agents/opus-5.5-high/reports/nosusy-class.md",
     "R9826",
-    "R9827"
+    "R9827",
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9885"
    ],
    "reason": "Descartada como nuestro universo: es la única estable que admite masa para todos los quarks y leptones cargados, pero su equilibrio rompe el color y el electromagnetismo.",
-   "text": "Queda SU(4) × SU(2)² × U(1)², y ese SU(4) sale de una fuerza oculta. Es un mínimo, aunque no se puede asegurar que sea el más bajo."
+   "text": "Queda SU(4) × SU(2)² × U(1)², y ese SU(4) sale de una fuerza oculta. Un segundo programa confirma que el color se rompe, sea cual sea el mínimo más bajo."
   },
   {
    "id": "g3cotras",
@@ -4697,6 +4906,39 @@
    ],
    "reason": "Apartadas: son las que más cerca quedan después de la (9, 13, 105, 1, 22).",
    "text": "La primera admite todas las masas, pero cae, y su equilibrio probable rompe el color: es una estimación. La segunda es estable y conserva el color, pero pierde el electromagnetismo y deja seis leptones cargados sin masa."
+  },
+  {
+   "id": "g3dos",
+   "parent": "g3freno",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Cuerdas (13, 23, 130, 9, 10) y (46, 124, 126, 5, 25)",
+   "cases": "Higgs encendido a 0,12 y 0,06 de la escala de la cuerda; quedan quarks sin pareja en las dos",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9883",
+    "R9884"
+   ],
+   "reason": "Apartadas: pueden dejar solo color y electromagnetismo, como nuestro mundo, pero siguen con quarks sin masa.",
+   "text": "Son las primeras de la lista donde el Higgs se enciende y rompe solo la fuerza débil. Lo hace a una escala altísima, y en un valle donde otros puntos con la misma energía rompen también el electromagnetismo. No se ha calculado cuál se elige."
+  },
+  {
+   "id": "g3cae",
+   "parent": "g3conf",
+   "type": "model",
+   "state": "descartado",
+   "certainty": "calculado con código",
+   "name": "Cuerda (0, 17, 47, 9, 20)",
+   "cases": "sus 110 masas² son negativas",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9880"
+   ],
+   "reason": "Descartada: cae a primer orden cuántico, comprobado con dos programas de la misma línea.",
+   "text": "Se usó como control de la segunda derivación de las masas."
   },
   {
    "id": "g3cuatro",
@@ -4825,10 +5067,12 @@
     "R9207",
     "agents/opus-5.5-high/reports/nosusy-class.md",
     "R9820",
-    "R9821"
+    "R9821",
+    "agents/opus-5.5-high/reports/review-nosusy.md",
+    "R9886"
    ],
    "reason": "Resultado: las familias hay que contarlas en cada mitad por separado, no en total.",
-   "text": "La razón es exacta: las dos mitades se distinguen por un giro del propio grupo de fuerzas, y ningún campo sin masa lo rompe. Cada mitad lleva familias de tres en tres, nunca dos y una. Es lo que deja fuera a casi todas las cuerdas con tres familias."
+   "text": "La razón es exacta: las dos mitades se distinguen por un giro del propio grupo de fuerzas, y ningún campo sin masa lo rompe. Cada mitad lleva familias de tres en tres, nunca dos y una. Es lo que deja fuera a casi todas las cuerdas con tres familias. Precisado el 29 de diciembre: es exacto en teoría de perturbaciones. Fuera de ella, unos efectos minúsculos lo rompen en 1800 de 5509 cuerdas, sin cambiar ninguna decisión."
   },
   {
    "id": "g3leptones",
@@ -10261,7 +10505,7 @@
     "notes/front-b-6.md",
     "notes/core-15.md"
    ],
-   "reason": "Se exploraron para entender de dónde sale el 24 y si la geometría da tres familias; no las da.",
+   "reason": "Se exploraron para entender de dónde sale el 24 y si la geometría da tres familias; no las da. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Aquí las direcciones internas forman un espacio con curvatura, o se sustituyen por una teoría exacta sin geometría. La superficie K3, de cuatro direcciones, tiene un número característico de 24, el mismo 24 de las vibraciones de la cuerda."
   },
   {
@@ -10418,7 +10662,7 @@
     "notes/core-15.md",
     "R182"
    ],
-   "reason": "La alternativa de seis dimensiones pasa todas las pruebas de coherencia, así que no se puede descartar por anomalías.",
+   "reason": "La alternativa de seis dimensiones pasa todas las pruebas de coherencia, así que no se puede descartar por anomalías. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "La fórmula es la condición de anomalías en seis dimensiones. Los dos modelos la cumplen exactamente. Por eso «D = 4 sale solo» necesita una hipótesis más."
   },
   {
@@ -10435,7 +10679,7 @@
     "R172",
     "R272"
    ],
-   "reason": "Correcto, pero resultó ser un modelo ya publicado por otros con otro nombre.",
+   "reason": "Correcto, pero resultó ser un modelo ya publicado por otros con otro nombre. Aparcado por orden del dueño el 28 de diciembre: todo el trabajo va a cuatro dimensiones.",
    "text": "Se había construido desde la forma 6A y parecía nuevo. La búsqueda bibliográfica lo identificó con un orbifold conocido de E8 × E8. Es un control útil del método, no una vía propia."
   },
   {
@@ -21859,6 +22103,41 @@
    "a": "d4sextos",
    "b": "g3freno",
    "label": "estable al árbol con otro giro, sin Higgs"
+  },
+  {
+   "a": "a5c5",
+   "b": "fuerzaprot",
+   "label": "proteger al protón cuesta la unión de las fuerzas"
+  },
+  {
+   "a": "a5peso",
+   "b": "fuerzaprot",
+   "label": "aquí el peso no basta"
+  },
+  {
+   "a": "a5copias",
+   "b": "a517",
+   "label": "donde se buscó un punto fijo"
+  },
+  {
+   "a": "a5siete",
+   "b": "m25",
+   "label": "la misma condición: una pareja d ligera"
+  },
+  {
+   "a": "a5libres",
+   "b": "mezcla17",
+   "label": "la misma pregunta en una sola cuerda"
+  },
+  {
+   "a": "g3dos",
+   "b": "g3nueve",
+   "label": "otro final para las estables"
+  },
+  {
+   "a": "d8e8so16",
+   "b": "d4fija",
+   "label": "la que casi escapa"
   }
  ]
 }

@@ -2,6 +2,8 @@
 
 # M30-COUPLINGS: cuánto valen los acoplos de la familia pesada de M30
 
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10320 a R10324. Repetidos los cuatro programas: 448 de 448 campos, 640 de 640 términos, y los mismos rangos y signos. **Precisión de [m30-direction.md](m30-direction.md):** la lista de campos que apagar del apartado 5 es suficiente, no necesaria; bastan ocho parejas prohibidas. El siguiente paso del apartado 13 ya está mirado allí: hay direcciones con F = 0 término a término hasta seis campos, y ninguna es un vacío.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10320 a R10339. Rama `opus-5.5-high/m30-couplings`. Una sola persona autora, sin revisar. M30 = giro (1/6, 1/6, 1/3), desplazamiento (0, 23, 37, 3, 15).
 
 ## 1. Resultado

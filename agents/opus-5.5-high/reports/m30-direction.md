@@ -2,6 +2,8 @@
 
 # M30-DIRECTION: un solo Higgs para top, bottom y tau
 
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10340 a R10346. **Se escribió antes de cerrar [m32-vacuum.md](m32-vacuum.md): quedan superados «se pasa a M32», «M32 candidato» y el siguiente paso.** M32 está en reserva (R10363, R10367), y M30 sigue primera como **candidata**, no «viva». Recontado desde los datos: 34 de 100 conjuntos con margen de tres órdenes o más, y uno con los tres acoplos a orden 0. El coeficiente que pide el apartado 6 ya está calculado: b/tau sale de 2,4 a 6 (R10365).
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10340 a R10346 (R10347 a R10359 libres). Rama `opus-5.5-high/m30-direction`. Una sola persona autora, sin revisar.
 
 M30 = giro (1/6, 1/6, 1/3), desplazamiento (0, 23, 37, 3, 15). M32 = su hija con un desplazamiento de orden 3 (`sixth-shifts.md`). «Valor» = campo neutro encendido; v302 es el valor del campo 302, con la numeración de `m30_values.py`. «Orden n» = el término necesita al menos n valores. ε = tamaño común de un valor, menor que 1. «Pareja extra» = materia de más, fuera de las tres familias. d_R, u_R, e_R = los quarks y leptones sin carga débil.

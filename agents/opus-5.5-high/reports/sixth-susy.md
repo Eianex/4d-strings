@@ -3,6 +3,8 @@
 # SIXTH-SUSY: el giro (1/6, 1/6, 1/3) supersimétrico
 
 > **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10020 a R10024. **S1 se llama M30 y S3, M31** en los demás textos: «S1» ya era el nombre de otra cuerda (un vacío de T3). Repetidas las comprobaciones de `sixth_susy_test.py`: mismos rangos, violación gauge 0. M30 y M31 tienen un E6 oculto puro, y eso impide que conserven exacta la simetría de orden 4 que protegería al Higgs y al protón (R10184, [target-symmetry.md](target-symmetry.md)).
+>
+> **Nota (integración 54, 29 de diciembre de 2026).** **Corregido (R10320, R10322, [m30-couplings.md](m30-couplings.md)):** «para cualquier dirección del Higgs» debe leerse «para una dirección **genérica**». En M30 el bottom y el tau usan dobletes distintos, y en S1a, S1b y S1c el bottom se queda sin masa hasta términos de cuatro campos. Además, la clase tiene una simetría R exacta de orden 3 que aquí no se contó (R10203); los órdenes de esta nota son cotas inferiores.
 
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10020 a R10039. Rama `opus-5.5-high/sixth-susy`.
 

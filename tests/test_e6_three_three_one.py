@@ -5663,3 +5663,67 @@ def test_r10140_r10309_stored_data_of_integration_53():
     reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
     for name in "charges-first hidden-scale dilaton-target target-symmetry light-masses".split():
         assert "ntegración 53" in (reports / f"{name}.md").read_text(encoding="utf8")
+
+
+def test_r10200_r10369_stored_data_of_integration_54():
+    """Integration 54: one more shift on M30, its cubic couplings, its third family, and M32."""
+    from collections import Counter
+    from pathlib import Path
+
+    # R10201, R10202, R10207, R10208
+    shifts = _stored("sixth_shifts")
+    three = {k: v["three families"] for k, v in shifts["scans"].items()}
+    assert list(three.values()) == [164, 867, 166, 582]
+    third = [shifts["hidden"]["M30"]["n3_S1.json"], shifts["hidden"]["M31"]["n3_S3.json"]]
+    assert sum(x["E6 -> A1+A4"] for x in third) == 143
+    assert sum(x["E6 -> A2+A2+A2"] for x in third) == 27
+    every = [x for v in shifts["hidden"].values() for x in v.values()]
+    assert {k for x in every for k in x if "pure" in k} == {"pure: E6", "pure: D5", "pure: none"}
+    whole = shifts["two hidden groups kept whole"]
+    assert (whole["cases"], whole["D = 0"]) == (54, 35)
+    assert {x["kY"] for x in whole["every pair massive"]} == {2.3333}
+    # R10321, R10322, R10323
+    running = _stored("m30_running")
+    top = sorted(x["y_t/g3"] for x in running)
+    assert (top[0], top[-1]) == (0.5175, 0.9032)
+    assert 0.64 < min(x["b/tau"] for x in running) and max(x["b/tau"] for x in running) < 0.78
+    points = [p for v in _stored("m30_masses").values() for p in v["largest y/g"]]
+    assert len(points) == 9 and all(p["bottom"] == 0 and p["top"] > 0.999 for p in points)
+    assert all(0.88 < p["tau"] <= 1 for p in points)
+    link = _stored("m30_btau")["ratio X136 / X372..375 allowed by D = 0"]
+    assert link == {"least": 0.0, "largest": "unbounded"}
+    # R10341, R10342
+    sample = _stored("m30_direction")["sample"]
+    name = "y exponents with all light states"
+    far = [x for x in sample if (x["mu"] or 99) - x["next"] >= 3]
+    best = [x for x in far if x.get(name) == [0, 0, 0]]
+    assert (len(sample), len(far), len(best)) == (100, 34, 1)
+    assert sum(x.get(name) == [0, 0, 0] for x in sample) == 18
+    assert (best[0]["mu"], best[0]["next"], len(best[0]["on"])) == (10, 5, 19)
+    # R10360 to R10363
+    checks = _stored("m32_checks")
+    assert checks["fields"] == 324 and checks["parities"] == 888
+    assert checks["cubic terms equal to the stored engine"] == [268, True]
+    assert checks["largest |B-L| of an even neutral field"] < 1e-12
+    count = Counter()
+    table = "parities by (U(1)s left, extra pairs without mass, cubic top terms)"
+    for k, v in checks[table].items():
+        left, _, top = (int(x) for x in k.strip("()").split(","))
+        count[(left, top > 0)] += v
+    assert count == {(0, False): 15, (1, True): 14, (2, False): 1}
+    # R10365
+    points = [p for v in _stored("m32_points").values() for p in v["points"]]
+    ratio = [p["down"][0] / p["lepton"][0] for p in points]
+    assert len(ratio) == 24 and min(ratio) > 2.3
+    # R10367 to R10369
+    forces = _stored("m32_forces")
+    assert 7.9e6 < forces["largest m_S with miss below 0.5"] < 8.4e6
+    least = [x["1e+11"] for x in forces["least coloured pairs"].values()]
+    assert [round(x, 1) for x in least] == [3.8, 7.4, 9.3, 10.5]
+    limit = {x["string"]: x["largest m_S"] for x in forces["stored strings of sixth-shifts"]}
+    assert all(limit[k] < 1.2e8 for k in ("M32", "SU(5) x SU(4)", "SU(6)", "4", "5"))
+    assert limit["M30"] > 8e11 and 3e9 < limit["8"] < 5e9
+    reports = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/reports"
+    names = "sixth-shifts m30-couplings m30-direction m32-vacuum sixth-susy"
+    for name in names.split():
+        assert "ntegración 54" in (reports / f"{name}.md").read_text(encoding="utf8")

@@ -2,6 +2,8 @@
 
 # M32-VACUUM: ¿sirve M32 como base?
 
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10360 a R10369. Repetidos `m32_checks.py` y `m32_forces.py`: mismos números, dato a dato. **Dos precisiones.** Las 888 paridades son todas las de la lista: vistas sobre los campos neutros son 30 patrones distintos, de los que 14 conservan el top a tres campos, y los 14 dejan una fuerza de más. En el mapa, M30 es candidata, no «viva». El rango medido de bottom/tau (0,59 a 0,77) es algo más ancho que el de `m30-couplings` (0,64 a 0,77) porque cada nota declara el suyo.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10360 a R10379. Rama `opus-5.5-high/m32-vacuum`. Una sola persona autora, sin revisar. M32 = hija de M30 con un desplazamiento más de orden 3. Tiene k_Y = 7/3, sobra materia [1 Q, 0 u, 4 d, 4 e, 8 H] en parejas, y un sector oculto SU(3) × SU(4).
 
 ## 1. Resultado

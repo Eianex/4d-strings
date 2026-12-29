@@ -66,7 +66,19 @@ La nueva búsqueda guarda las familias en su punto más corto. **Ninguna quedó 
 | N(A2¹²) − A2 | 59 | 1,450 | 157 |
 | N(E6⁴) − A2 | 0 | 5/3 | 0 |
 
-El valor 3/2 aparece en dos listas; 4/3 en ninguna. No es una imposibilidad general: solo vale para estas cuatro listas y con tres familias.
+**4/3 no sale ni aislado ni dentro de una familia**, porque el punto más corto de todas está en 1,381 o más. No es una imposibilidad general: solo vale para estas cuatro listas y con tres familias.
+
+**3/2 sale en cinco cuerdas y ninguna sirve** (numerical):
+
+| Cuerda con k_Y = 3/2 | Top cúbico | Qué falla primero |
+|---|---|---|
+| (18,3,8,72,93,3) en N(D4⁶) | sí | D = 0 posible, pero 14 parejas no reciben masa nunca |
+| (18,0,123,78,19,1) en N(D4⁶) | sí | D = 0 sin solución |
+| (0,5,5,5,10,10,9,6,0,6,0) en N(A2¹²) | sí | D = 0 sin solución |
+| (18,8,64,39,41,1) en N(D4⁶) | no | D = 0 sin solución |
+| (30,1,115,92,18) en N(A5⁴D4) | no | D = 0 sin solución |
+
+**Límite:** esta tabla recoge las hipercargas aisladas y el punto más corto de cada familia. Una familia también pasa por 3/2 en puntos más largos. En ellos solo se buscó si todas las fracciones se pueden confinar (búsqueda completa, ninguna con 3/2). No se probó D = 0 allí.
 
 ## 6. Paso 4: pruebas baratas
 
@@ -133,7 +145,9 @@ En los conjuntos con paridad, los neutros impares tienen |B−L| = 1 y los pares
 - **R10505** (numerical): M39 (V = (29,1,289,338,17), k_Y = 7/5) has sets with D = 0, no lone cubic F term and top, second up, down and lepton Yukawa terms on, hidden SU(5) x SU(4) whole, all pairs massive by charges.
 - **R10506** (numerical): With value sizes fixed by D = 0 and a factor 10 per mass, the best M39 set found meets the forces within 0.5 only for m_S up to about 1e7 GeV; these masses prefer k_Y = 1.05-1.10.
 
-Quedan libres R10507–R10519.
+- **R10507** (numerical): k_Y = 3/2 occurs as an isolated or shortest hypercharge in five strings of these lists; four have no D = 0 solution and the fifth leaves 14 pairs massless at every order.
+
+Quedan libres R10508–R10519.
 
 ## 10. Siguiente paso exacto
 

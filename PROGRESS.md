@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · El sexto se deduce de un nivel positivo y de la asimetría de cargas
+
+[R2454](notes/astra-positive-level.md). Con giro vectorial único de orden seis, cuatro planos libres, asimetría a igual mano y premisas de CPT, pedir un estado NS sin masa excitado en el sector generador sin momento interno fuerza un plano quieto y giros de magnitudes 1, 1 y 2 en sextos. No se impone el vacío ni supersimetría espaciotemporal. El estado requerido sigue siendo hipótesis. Revisión de la cuenta de cargas de core-left y enumeración exacta de modos.
+
 ## 29 de diciembre de 2026 · La energía selecciona la clase de hipercarga por bloque
 
 [R2452–53](notes/astra-unique-six.md). Entre 20 clases de orden seis de E8 solo una aporta 5/12. Confirmado el giro de core-bridge con la corrección del determinante de los ciclos pares. En dos bloques queda una alternativa asimétrica con todas las energías iguales a las del par simétrico. Su media vuelta da 16 momentos mínimos frente a 4. Cálculo exacto antes de proyectar. Falta calcular el espectro cargado.

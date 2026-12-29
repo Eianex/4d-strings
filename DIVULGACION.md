@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, séptima sesión): la misma energía permite dos repartos de las cargas
+## Lo último (29 de diciembre, octava sesión): el sexto aparece sin fijar de antemano la energía
+
+Hemos cambiado la pregunta. Si la cuerda vuelve a su posición tras seis pasos, ¿puede una vibración compensar exactamente la energía del vacío y dar una partícula sin masa? Pedimos que eso ocurra en el primer giro, sin gastar energía en movimiento interno. También exigimos que las cargas distingan la materia de su conjugada a igual mano.
+
+En el modelo libre estudiado, con las condiciones de simetría [detalladas aquí](notes/astra-positive-level.md), queda un plano quieto y la vibración tiene que costar un sexto. Puede ser bosónica o fermiónica antes de seleccionar las partículas. Queda por explicar por qué debe existir esa excitación en el primer giro. Hay otras construcciones donde el vacío ya tiene energía cero y no hace falta excitarlo.
+
+## 29 de diciembre (séptima sesión): la misma energía permite dos repartos de las cargas
 
 En uno de los bloques que organizan las cargas hay veinte maneras distintas de volver al principio después de seis pasos. Solo una tiene la energía buscada. Es la misma operación que obtenemos usando la hipercarga, una de las cantidades que determinan la carga eléctrica.
 

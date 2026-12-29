@@ -2,6 +2,8 @@
 
 # DILATON-TARGET: qué contenido oculto fija el acoplo
 
+> **Nota (integración 53, 29 de diciembre de 2026).** Registrado como R10300 a R10309. Pasa otra vez `dilaton_target_test.py`. **Dos precisiones.** Los «178 casos» son 112 pares de grupos, 66 de ellos contados en las dos listas. Que a nivel 2 a la vista no quepa un grupo oculto puro de nivel impar ya estaba en R8822; lo nuevo de R10305 es la tabla para los demás niveles.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10300 a R10309 (R10310 a R10319 libres). Rama `opus-5.5-high/dilaton-target`. Un autor, sin revisar.
 
 **Notación.** x: inversa del acoplo de la cuerda, 1/α de un grupo de nivel 1. S: el dilatón, el campo cuyo valor da x. C: número de Coxeter de un grupo (N para SU(N), 8 para SO(10), 12 para E6). «Condensado»: energía que aparece cuando un grupo oculto se hace fuerte. «Rápido» y «lento»: el de C menor y el de C mayor; el condensado del rápido cae antes al crecer x. T: suma de índices de la materia; una pareja N + N̄ de SU(N) cuenta 1. «Vev»: valor de un campo en el vacío. W: superpotencial. M_s: escala de la cuerda.

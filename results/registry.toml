@@ -21889,7 +21889,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-24"
 depends_on = []
-assumptions = ["canonical Kaehler potential -ln(S + Sbar) + sum |phi|^2", "other vevs fixed; no constant W_0"]
+assumptions = ["canonical Kaehler potential -ln(S + Sbar) + sum |phi|^2", "other vevs fixed; no constant W_0", "2026-12-29, integration 53: two DIFFERENT groups can hold it if the larger one has heavy matter (R10300, heuristic); the energy there is negative"]
 evidence = ["agents/opus-5.5-high/scripts/a2cubed_dilaton_race.py", "agents/opus-5.5-high/data/a2cubed_dilaton_race.json", "agents/opus-5.5-high/reports/local-a2cubed-dilaton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -37363,7 +37363,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8240", "R8283"]
-assumptions = ["one class per kind of matter (R8283), Yukawas and LLHuHu in W, one universal axion", "3t = 0 is read in the label groups of the 205 stored contents, with whole numbers (numerical)", "the 98 contents with the half turn are those of R7471 and R7493: M6 and content 10 only", "2026-12-29, integration 52: 4t = 0 is the case k_Y = 5/3, the level of A2^3; at other levels the relation is R10180", "one author, one code, unreviewed"]
+assumptions = ["one class per kind of matter (R8283), Yukawas and LLHuHu in W, one universal axion", "3t = 0 is read in the label groups of the 205 stored contents, with whole numbers (numerical)", "the 98 contents with the half turn are those of R7471 and R7493: M6 and content 10 only", "2026-12-29, integration 52: 4t = 0 is the case k_Y = 5/3, the level of A2^3; at other levels the relation is R10180", "2026-12-29, integration 53: read over the 43 strings with a stored top it orders all their failures (R10140); E16B8B00F3E2 (M6) stays the exception through its half turn", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8440_r8634_stored_data_of_integration_30", "agents/opus-5.5-high/scripts/relations3_test.py", "agents/opus-5.5-high/scripts/relations3_order9.py", "agents/opus-5.5-high/reports/relations-3.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49251,7 +49251,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10180"]
-assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "so a pure hidden E6, SO(10), SU(2) or SU(4) excludes an exact Z4R; SU(3) and SU(5) do not", "M30 and M31 have a pure hidden E6", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: QuHu, QdHd, LeHd and LLHuHu fit in W; one axion with k3 = k2 = 1 and k_Y free; three families of one class each, one Higgs pair, the other pairs heavy through W", "so a pure hidden E6, SO(10), SU(2) or SU(4) excludes an exact Z4R; SU(3) and SU(5) do not", "M30 and M31 have a pure hidden E6", "2026-12-29, integration 53: extended by R10305: this is visible level 1 or 3 and hidden level 1. At visible level 2 no pure level-one group is allowed; at hidden level 2 the parity of C is the opposite one", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/target-symmetry.md", "agents/opus-5.5-high/scripts/target_symmetry_algebra.py", "agents/opus-5.5-high/data/target_symmetry_algebra.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49395,7 +49395,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10220"]
-assumptions = ["IMPOSED: one scale m_S; the field that breaks supersymmetry has class 0; no coefficient of K computed", "sizes are estimates with coefficients of order one, uncertain by two or three orders of magnitude", "lambda' = coupling QdL; W has cubic ones, so order one is the natural size", "the Higgs limit is taken from m14-vacuum, not computed again", "a window from 1.3e10 to 5e11 GeV opens with lambda' near 4e-5; with the masses of an L and an e pair, m_S, lambda' and the sneutrino alignment that is five numbers CHOSEN against four quantities", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: one scale m_S; the field that breaks supersymmetry has class 0; no coefficient of K computed", "sizes are estimates with coefficients of order one, uncertain by two or three orders of magnitude", "lambda' = coupling QdL; W has cubic ones, so order one is the natural size", "the Higgs limit is taken from m14-vacuum, not computed again", "a window from 1.3e10 to 5e11 GeV opens with lambda' near 4e-5; with the masses of an L and an e pair, m_S, lambda' and the sneutrino alignment that is five numbers CHOSEN against four quantities", "2026-12-29, integration 53: the limit of 5e11 GeV assumes only the Standard Model below m_S (R10268); whether light extra pairs would move it for M14 was not computed", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/light-masses.md", "agents/opus-5.5-high/scripts/light_masses_scales.py", "agents/opus-5.5-high/scripts/light_masses_window.py", "agents/opus-5.5-high/data/light_masses_scales.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49469,3 +49469,315 @@ date = "2026-12-29"
 depends_on = ["R10228"]
 assumptions = ["IMPOSED: one scale m_S; the field that breaks supersymmetry has class 0; no coefficient of K computed", "QQQL and uude are in W; the exchange of heavy triplets is not computed", "by classes its d exchange costs one power, as in class 61 of M14; that it falls seven orders below the limit is an estimate for the lightest up quark with vevs of 0.2 (heuristic)", "OPEN: is there a part of its 40 fields with a count of zero or more?", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10020_r10229_stored_data_of_integration_52", "agents/opus-5.5-high/reports/light-masses.md", "agents/opus-5.5-high/scripts/light_masses_classes.py", "agents/opus-5.5-high/scripts/light_masses_point.py", "agents/opus-5.5-high/data/light_masses_classes.json", "agents/opus-5.5-high/data/light_masses_scales.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10140"
+title = "In all 43 stored A2^3 three-family strings one identity, mu = 4t with 3t = 0, makes an exact symmetry of order 3 allow mu in W whenever every extra pair and the three determinants of the Yukawa matrices get their mass from W"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R8240", "R8440"]
+assumptions = ["IMPOSED: D = 4, the 43 stored supersymmetric A2^3 strings of the 1/3 turn with a stored top, three families; fields switched on by charges only, no vacuum solved", "same content as R8244 and R8440; what is new is that it orders the failures of the whole list", "t = class of W; levels (2, 2, 10/3), one universal axion", "E16B8B00F3E2 (M6) is one of the 43 and has besides an extra half turn with t = 1/2, which escapes the identity (R7471, R8440) but leaves one equation too many there (R7442); a pair whose mass does not come from W escapes too", "a rule of what is allowed: it fixes no size", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first.py", "agents/opus-5.5-high/data/charges_first.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10141"
+title = "With vev sizes set by gauge charges the same identity holds for logarithms: a Higgs mass that is small without tuning needs coloured extra pairs lighter than the leptonic ones by the same total factor"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10140", "R8248"]
+assumptions = ["IMPOSED: D = 4, the 43 stored supersymmetric A2^3 strings of the 1/3 turn with a stored top, three families; fields switched on by charges only, no vacuum solved", "IMPOSED: every vev size is exp(-X) with X linear in the charges; vevs that move freely along flat directions are not covered", "w_mu = n_d - n_e + N_Q + N_d + 4 N_8 - N_L - N_e - N_W; the factor is about 1e13 to 1e14 in all", "HEURISTIC use: with m_S = 3 TeV and n_d = n_e one of the two force conditions gives a string scale of 3.6e17 GeV; mu and m_S are chosen, coefficients are of order one, and it is R8248 told in another way, not a prediction", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first_sizes.py", "agents/opus-5.5-high/data/charges_first_sizes.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10142"
+title = "By charges, 20 of the 43 stored A2^3 strings admit an exact family-universal symmetry of order 3 that forbids udd, QQQL and uude together with D = 0, no extra U(1), a cubic top, full down and lepton matrices and a mass for every extra pair; 18 have no such symmetry, 3 lose the cubic top and 2 keep a U(1) or have no D = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10140"]
+assumptions = ["IMPOSED: D = 4, the 43 stored supersymmetric A2^3 strings of the 1/3 turn with a stored top, three families; fields switched on by charges only, no vacuum solved", "IMPOSED: an exact symmetry of order 3, equal for the three families; half turns and order 9 are in R10180-R10192", "counted again from the stored table while integrating: 20, 18, 3 and 2", "no F equation may start with a single cubic product; the light Higgs mass mu is allowed in all 20", "the search inside a class is an integer programme in floating point; the 18 are complete for symmetries of order 3", "the 18 are not discarded: an approximate protection of the proton was not measured", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first.py", "agents/opus-5.5-high/data/charges_first.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10143"
+title = "Of those 20 strings only 27, 47, 36ABA3070535, C14C91A0588D (M4) and 847A0ABC2637 also allow small Majorana neutrino masses with no net excess of neutral fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10142"]
+assumptions = ["IMPOSED: D = 4, the 43 stored supersymmetric A2^3 strings of the 1/3 turn with a stored top, three families; fields switched on by charges only, no vacuum solved", "IMPOSED: an exact symmetry of order 3, equal for the three families; half turns and order 9 are in R10180-R10192", "counted again from the stored table while integrating: classes of baryon triality with net N = 0 where every test passes", "registered as numerical, not symbolic: it rests on the list of R10142", "an excess of neutral fields is an open question, not a flaw", "none of the five has a vacuum with these classes", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first.py", "agents/opus-5.5-high/data/charges_first.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10144"
+title = "Of seven stored vev sets of 0D0A9B9832EE (M2) only the one with 19 vevs has two light Q in one class and two neutrino masses; its up matrix has rank two in W and the proton operators are allowed there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10140"]
+assumptions = ["IMPOSED: string M2, D = 4, N = 1 supersymmetry, the seven sets with 19 to 37 vevs; in two of them the light Higgs is tuned and was named by hand", "by classes, only for these seven sets: not a closure of M2", "no set allows full quark mixing", "masses from supersymmetry breaking not counted", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first_m2.py", "agents/opus-5.5-high/data/charges_first_sizes.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10145"
+title = "If the sizes of the vevs come from charges alone, neither class of 847A0ABC2637 nor the 35-field class of 36ABA3070535 gives mu, the three forces and the Yukawa windows at once"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10141", "R10143"]
+assumptions = ["IMPOSED: D = 4, the 43 stored supersymmetric A2^3 strings of the 1/3 turn with a stored top, three families; fields switched on by charges only, no vacuum solved", "IMPOSED: every vev size is exp(-X) with X linear in the charges; vevs that move freely along flat directions are not covered", "an integer programme in floating point says infeasible: no rational certificate", "the larger classes of 36ABA3070535 and those of 47, 27 and B8CDD4279DA2 ran out of time (undecided); M4 was not looked at; the search was stopped after three hours", "no positive answer came out", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "agents/opus-5.5-high/scripts/charges_first_sizes.py", "agents/opus-5.5-high/data/charges_first_sizes.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10146"
+title = "The next construction needs a symmetry under which W changes sign, or an extra pair whose mass does not come from W; putting the Higgs doublet and triplet in different sectors is not enough by itself"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10140", "R10181"]
+assumptions = ["argument from R10140: the identity sees charges and levels, not sectors", "for the level of A2^3; with k_Y = 2 or 3 a ninth of a turn is another way (R10182)", "the relation 3a + f = w of the SU(5) strings (R10082) is another identity", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/charges-first.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10260"
+title = "In M30 and M31 the hidden E6 has level one and no massless matter, so no neutral value can break it; kept whole, their hidden SU(2) and SU(4) factors always keep too much light matter to condense"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10021"]
+assumptions = ["IMPOSED: strings M30 = (0,23,37,3,15) and M31 = (0,18,23,8,15) with their stored matter parity", "exact massless spectrum; masses of hidden matter by charges in the most favourable case, any order, D = 0", "subgroups of the other factors not looked at", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_groups.py", "agents/opus-5.5-high/scripts/hidden_scale_test.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10261"
+title = "With k_Y = 3 the hypercharge alone bounds 1/alpha at the string scale by 19.6, so a pure level-one E6 gives a gravitino mass of at least 4e13 GeV for any masses of the extra pairs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10260"]
+assumptions = ["IMPOSED: size of the condensate W = 0.14 (C/2) exp(-2 pi k x / C) from field theory, x = 1/alpha at the string scale; m_S = c times the gravitino mass with c between 0.01 and 100, unknown; one loop, no string thresholds", "a prefactor 80 times smaller than the estimate would be needed to reach 5e11 GeV", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_test.py", "agents/opus-5.5-high/scripts/hidden_scale_window.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10262"
+title = "In M30, with m_S equal to the gravitino mass of its E6, the forces join at one loop only for 1/alpha up to 7.5 and m_S of at least 4e16 GeV, with eleven or more pairs lighter than m_S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10260"]
+assumptions = ["IMPOSED: size of the condensate W = 0.14 (C/2) exp(-2 pi k x / C) from field theory, x = 1/alpha at the string scale; m_S = c times the gravitino mass with c between 0.01 and 100, unknown; one loop, no string thresholds", "IMPOSED: strings M30 = (0,23,37,3,15) and M31 = (0,18,23,8,15) with their stored matter parity", "extra-pair masses left free between 1 TeV and the string scale: a no holds for every choice, a yes only says that one exists", "nothing holds the dilaton in these strings: x comes from the measured forces, not from dynamics", "five orders above the usual Higgs limit of 5e11 GeV, which assumes only the Standard Model below m_S (R10268)", "with c = 0.01 they join up to 1/alpha = 12.25 with m_S of at least 3e13 GeV; a constant in W only raises the gravitino mass", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_window.py", "agents/opus-5.5-high/scripts/hidden_scale_floor.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10263"
+title = "In M31 the forces never join on the curve of its E6: least miss 5.3 in 1/alpha, 3.6 with a factor c between 0.01 and 100"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10260"]
+assumptions = ["IMPOSED: size of the condensate W = 0.14 (C/2) exp(-2 pi k x / C) from field theory, x = 1/alpha at the string scale; m_S = c times the gravitino mass with c between 0.01 and 100, unknown; one loop, no string thresholds", "IMPOSED: strings M30 = (0,23,37,3,15) and M31 = (0,18,23,8,15) with their stored matter parity", "extra-pair masses left free between 1 TeV and the string scale: a no holds for every choice, a yes only says that one exists", "grid of 0.25 in 1/alpha", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_window.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10264"
+title = "In the SU(5) x SU(2) string 56 (48,60) the two pairs of the hidden level-one SU(3) get masses with two values at the six stored points, which leaves a pure SU(3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10084"]
+assumptions = ["the mass terms exist by the exact selection rule; their coefficient, of order one, is assumed", "about 0.12 of the string scale each, which lowers the condensate four times", "the hidden SU(2) of level 3 is broken by the vevs", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_56.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10265"
+title = "At the six points of string 56 the hidden SU(3) gives m_S of 1e12 to 2e13 GeV; the forces then miss by 3.4 to 5.3 in 1/alpha with the last octet at m_S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10264"]
+assumptions = ["IMPOSED: size of the condensate W = 0.14 (C/2) exp(-2 pi k x / C) from field theory, x = 1/alpha at the string scale; m_S = c times the gravitino mass with c between 0.01 and 100, unknown; one loop, no string thresholds", "nothing holds the dilaton in these strings: x comes from the measured forces, not from dynamics", "with that octet free the misses are 0.85 to 2.5; the forces would like m_S between 1e7 and 1e10 GeV", "0.4 to 1.6 orders above the usual Higgs limit", "proton decay by QQQL is then below its limit; charm and strange still fail (R10087)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_56.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10266"
+title = "With the pairs of M30 free, ONE pure hidden group of level one meets the forces and the Higgs mass only for Coxeter number 5 or less (6 or 8 only with a factor c of 0.01)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10262"]
+assumptions = ["IMPOSED: size of the condensate W = 0.14 (C/2) exp(-2 pi k x / C) from field theory, x = 1/alpha at the string scale; m_S = c times the gravitino mass with c between 0.01 and 100, unknown; one loop, no string thresholds", "extra-pair masses left free between 1 TeV and the string scale: a no holds for every choice, a yes only says that one exists", "nothing holds the dilaton in these strings: x comes from the measured forces, not from dynamics", "CORRECTED while integrating (R10301, R10307): one group alone does not fix 1/alpha. In a race of two groups the limit is on the smaller group, and with a constant in W it falls to 4", "the Higgs limit assumes only the Standard Model below m_S", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_higgs.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10267"
+title = "An inner element of order 2 leaves SU(6) x SU(2) or SO(10) of E6; one of order 3 leaves SU(3)^3, SU(5) x SU(2), SU(6), SO(8) or SO(10), up to U(1) factors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["elements of E6 itself with the whole E6 untouched left out; complete list", "it does not say whether an added shift keeps three families nor what new matter it brings", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_test.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10268"
+title = "The limit of 5e11 GeV on m_S from the Higgs mass needs only the Standard Model below m_S: in the 105 mass samples of M30 that join the forces, with fourteen or more light pairs, the quartic stays positive up to m_S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10262", "R8740"]
+assumptions = ["one loop; 105 samples with a fixed seed at five values of 1/alpha; the masses are chosen, no vacuum gives them", "it does not rescue M30: eleven or more very small masses would be needed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/hidden-scale.md", "agents/opus-5.5-high/scripts/hidden_scale_higgs.py", "agents/opus-5.5-high/data/hidden_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10300"
+title = "Two level-one condensates with Coxeter numbers C1 < C2 fix the common coupling only if the larger group carries heavy matter of index T2 of at least about 3 (C2 - C1), that is b2 at most 3 C1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R6712"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "the mechanism is known (hep-th/9204012, racetrack); new here are only the numbers for our window and the reading of our strings", "checked in the 112 pairs of groups of the list (66 of them also with the k_Y = 3 window); a factor 3 in the prefactors moves T2 by up to 1.2 units for C1 up to 5", "one pair N + Nbar of SU(N) counts 1", "if the fields that give those masses are free the exponent changes from C to b/3 and the count is another", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/scripts/dilaton_target_test.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10301"
+title = "In a race of two condensates the smaller group sets the gravitino mass: with the forces of the M30 content (k_Y = 3) and 1e9 to 5e11 GeV its Coxeter number is 2 to 6 and 1/alpha at most 13.3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10300"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "masses of the extra pairs free: a necessary condition", "corrects the reading of R10266, which speaks of one group", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10302"
+title = "1/alpha of 20 to 30 at level one needs a smaller group of Coxeter number 7 or more, and with the M30 content k_Y near 5/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10301"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "with colour at level 3 the visible 1/alpha is three times larger and SU(3) is enough", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10303"
+title = "The extremum of a race of two condensates is a supersymmetric minimum with V = -3 m_3/2^2 M_P^2, stable in S for the tree Kaehler potential; its masses are sqrt((M -+ 1)(M +- 2)) m_3/2 with M = (2 a1 s + 1)(2 a2 s + 1) - 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["only the field S; K = -ln(S + Sbar) without corrections", "checked in six numerical cases, S between 700 and 1100 gravitino masses", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/scripts/dilaton_target_test.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10304"
+title = "With a small uplift 1/r^2 added by hand the dilaton gives gauginos only 0.006 to 0.008 of the gravitino mass in six examples"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10303"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "the uplift is not computed in any string; scalar masses depend on it", "1/alpha moves by at most 0.0003; the barrier towards zero coupling is 36 to 53 times the depth", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10305"
+title = "With an exact Z4R a pure hidden group of level k needs C = k mod 2 when colour and weak force have level 1 or 3; at visible level 2 no pure level-one group is allowed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10184", "R8822"]
+assumptions = ["extends R10184, which looked at level 1 only", "the second half was already in R8822 for odd hidden levels; agrees with R7268 for M6", "hidden pairs with a mass from neutral vevs change nothing; pairs with a mass from K do", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10306"
+title = "A pure hidden group excludes an anomalous U(1), by the universality of the mixed anomalies"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["one universal axion", "so a string that needs an anomalous U(1) to switch on its vevs must have matter in both hidden groups", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10307"
+title = "One condensate and a constant W0 of 2e-5 to 2e-9 in string units give a gravitino mass of 1e13 to 1e9 GeV; with the forces of M30 and 5e11 GeV as the upper limit the Coxeter number is 2 to 4; an exact Z4R forbids the constant"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10301"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "about 7 to 12 vevs of size 0.2; every lower order must be absent", "the constant is not computed in any string", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10308"
+title = "The strings (3,10,23,8,23) and (3,10,105,8,8) of the supersymmetric 1/6 turn have no pair of hidden condensates that can race: SU(5) keeps matter without mass or has no D = 0, and SO(10) has index 3 and 1 where 9 is needed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10300", "R10021"]
+assumptions = ["exact stored spectrum, stored matter parity; masses by charges in the most favourable case", "the needed index is that of R10300 (heuristic)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target_strings.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R10309"
+title = "M30, M31 and string 56 have no pair of hidden groups that fixes the common coupling; breaking the E6 of M30 to SU(3)^3 does not give a race either, only the option of a constant in W"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10300", "R10260", "R10264"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "three equal groups act as one (R6712)", "no added shift was looked at: only the size of the groups", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/scripts/dilaton_target_strings.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]

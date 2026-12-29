@@ -2,6 +2,8 @@
 
 # HIDDEN-SCALE: ¿fija la cuerda la masa de las supercompañeras?
 
+> **Nota (integración 53, 29 de diciembre de 2026).** Registrado como R10260 a R10268. Pasa otra vez `hidden_scale_test.py`. **Corregido (R10301, R10307, [dilaton-target.md](dilaton-target.md)):** «C de 5 o menos» habla de la escala con **un** grupo, y un grupo solo no fija el acoplo. En una carrera de dos vale para el menor; con una constante en W, el tope baja a 4. Romper el E6 de M30 es necesario y no basta.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10260 a R10268 (R10269 a R10279 libres). Rama `opus-5.5-high/hidden-scale`. Un autor, sin revisar.
 
 **Notación.** m_S: masa común de las supercompañeras. x: inversa del acoplo de la cuerda, 1/α de un grupo de nivel 1. C: número de Coxeter del grupo oculto (N para SU(N), 12 para E6). M_s: escala de la cuerda, entre 4 y 9·10¹⁷ GeV aquí. c: cociente desconocido entre m_S y la masa del gravitino. «Pareja extra»: materia de más, fuera de las tres familias. «Vev»: valor de un campo en el vacío. W: superpotencial. 56 es la cuerda SU(5) × SU(2) número 56 (torsión 48, 60).

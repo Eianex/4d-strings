@@ -2,6 +2,8 @@
 
 # CHARGES-FIRST: qué dicen las cargas antes de resolver ningún vacío
 
+> **Nota (integración 53, 29 de diciembre de 2026).** Registrado como R10140 a R10146. Recontado desde los datos: 20, 18, 3 y 2 de 43, y las cinco con neutrinos pequeños. **Dos precisiones.** Entre las 43 está M6, que tiene además una media vuelta: la frase «3t = 0 en todas» habla de la simetría de orden 3, y esa media vuelta es la excepción (sin equilibrio, R7442). R10143 queda como *numerical*, porque descansa en la lista de R10142. Los topes antiguos hasta 8 o 10 campos de 36ABA3070535, M4 y 47 siguen en pie: aquí «puede pesar» es a cualquier orden, y a orden alto la masa sale muy pequeña.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10140 a R10146 (R10147 a R10159 libres). Rama `opus-5.5-high/charges-first`. Sin PR. Un autor, sin revisar. Sitios 3 y 1.
 
 Palabras usadas. «Vev» = campo neutro encendido. «W» = superpotencial, la función que da masas y acoplos. «μ» = masa del par de Higgs. «Pareja extra» = pareja de más, fuera de las tres familias. «Trialidad» = simetría exacta de orden 3 que protege el protón. «Clase» = una de esas simetrías con los campos neutros que deja encender. M1 = 551D40AD725A, M2 = 0D0A9B9832EE, M4 = C14C91A0588D, M5 = E62FC0CF2572, M14 = 40658D881442. Las cuerdas 27, 47, 16… llevan el número de la lista de `top-recheck`.

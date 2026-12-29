@@ -1,18 +1,40 @@
-**Decisión en 4D que cambia: qué lado izquierdo construye la línea. La cuenta 1, 1 + 2, (1 + 2) × (1 + 3) deja de ser solo una identidad: si se pide a los dos lados de la cuerda a la vez, solo quedan D = 26, 10 y 4. La cuerda que la cumple existe, no tiene supersimetría ni taquiones, y da tres familias netas con cargas enteras.**
+**Decisión en 4D que cambia: qué lado izquierdo construye la línea. La condición «solo la cuerda sin girar está bajo cero, total 1» NO es una propiedad de la cuerda: depende de cómo se escribe. Hay una versión que sí lo es, contando fuerzas en vez de direcciones, pero no fija D. La cuerda encontrada por el camino sí es física: tres familias netas con cargas enteras, sin supersimetría ni taquiones.**
 
 # core-one: el UNO que da 24, 8 y 2
 
-Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11040 a R11052, solo propuestas. Rama `opus-5.5-high/core-one`. Un autor, sin revisar, a nivel árbol. Programa: [core_one.py](../scripts/core_one.py), medio minuto; salida en [core_one.txt](../data/core_one.txt). Parte de la cuenta de `core-three` (R11020 a R11022).
+Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11040 a R11056, solo propuestas. Rama `opus-5.5-high/core-one`. Un autor, sin revisar, a nivel árbol. Programa: [core_one.py](../scripts/core_one.py), medio minuto; salida en [core_one.txt](../data/core_one.txt). Parte de la cuenta de `core-three` (R11020 a R11022).
 
 ## 1. En una página
 
-**Tres frases, y D sale.** La supercuerda va a la derecha en los pasos 2 y 3. Una sola operación actúa en los dos lados. Pido:
+**Primero, la corrección (sección 9).** La primera versión de este informe presentaba como ley lo que sigue. Es un teorema sobre *escrituras*: maneras de describir una cuerda como giro. La misma cuerda puede cumplir las frases en una escritura e incumplirlas en otra.
+
+| Enunciado | ¿De la cuerda o de la escritura? |
+|---|---|
+| Total negativo 1 a la derecha | **escritura**: la misma cuerda da 3, 2 o 12 según se escriba |
+| Número de maneras de cerrar | **escritura**: 36, 24 o 144 |
+| El cociente 24 × total ÷ maneras = 2 | igual en las tres, porque es una identidad |
+| Direcciones quietas a la izquierda, 24, 8, 2 | **escritura**: un giro puede escribirse como desplazamiento |
+| Energía más baja de cada sector a la izquierda | no cambia al reescribir la izquierda, **dada la operación** |
+| V + V′ = 24 + (1 + p) × F, contando fuerzas | igual: solo cuenta estados; **es la versión buena** |
+| Sin taquiones, D = 4, tres familias | de la cuerda |
+
+**La versión con fuerzas.** Sea V el número de fuerzas de un lado izquierdo completo, F las que deja la operación de orden p, y V′ las que hay después de dividir por ella. Si ningún sector girado empieza bajo cero:
+
+1. Con el 2: 744 + 744 = 24 + (1 + 2) × 488.
+2. Con el 3: 744 + 312 = 24 + (1 + 3) × 258.
+3. Con los dos, el factor es (1 + 2) × (1 + 3) = 12.
+
+Ahí están el 24 y los factores 1 + 2 y 1 + 3 sin hablar de direcciones. **Pero esta igualdad vale para cualquier D y para cualquier primo permitido: no deduce el 4.**
+
+### El teorema sobre las escrituras
+
+**Tres frases sobre la escritura.** La supercuerda va a la derecha en los pasos 2 y 3. Una sola operación actúa en los dos lados. Pido:
 
 1. Tiene el mismo orden en los dos lados: se repite tras el mismo número de veces.
 2. Deja quietas las mismas direcciones en los dos lados. Lo quieto es el espacio y nada más.
 3. Ningún sector girado empieza por debajo de cero, en ninguno de los dos lados.
 
-**Solo hay dos soluciones con supercuerda, D = 10 y D = 4.** Sin operación y con bosones en los dos lados queda D = 26.
+**Solo hay dos soluciones con supercuerda, D = 10 y D = 4.** Dicho con cuidado: *una cuerda que admita una escritura así* tiene D = 10 o D = 4. Sin operación y con bosones en los dos lados queda D = 26.
 
 | Paso | Operación | Lado izquierdo, 24 bosones | Lado derecho | Quietas | D |
 |---|---|---|---|---|---|
@@ -45,7 +67,7 @@ La suma es cero. El 24 se reparte como 2 × (1 + 2 + 3 + 6) = 2 × (1 + 2) × (1
 | Supercuerda a la derecha | IMPUESTO | – |
 | Una sola operación, con el mismo orden en los dos lados | IMPUESTO | – |
 | Las direcciones quietas son las mismas en los dos lados | **IMPUESTO, lo más fuerte** | – |
-| Ningún sector girado por debajo de cero | IMPUESTO; significa «cada lado es estable por sí solo» | – |
+| Ningún sector girado por debajo de cero, en la escritura usada | IMPUESTO; a la derecha **no es una propiedad de la cuerda** | – |
 | D = 10 con orden 2, o D = 4 con orden 2 × 3 | **DEDUCIDO** | *simbólico, lista completa* |
 | Los tercios en los tres planos, y el 2 × 3 | **DEDUCIDO**, ya no se eligen | *simbólico* |
 | El reparto 2, 4, 6, 12 y sus cuatro energías | DEDUCIDO | *simbólico* |
@@ -54,7 +76,7 @@ La suma es cero. El 24 se reparte como 2 × (1 + 2 + 3 + 6) = 2 × (1 + 2) × (1
 
 **Lo primero que falla.** La cuerda deja fuerzas demasiado grandes: SU(6) en vez de color solo. La normalización de la hipercarga con tres familias es 17/3, no 5/3. Y sin supersimetría hay una energía de vacío a un lazo que no he calculado.
 
-**Y una tensión con la línea.** En esta solución el sector girado derecho empieza en cero. El giro (0, 1, 1, 2)/6 de M30 empieza en −1/6 y **no cumple la frase 3**. Los números 1/72 y 1/144 aparecen aquí como energías del lado izquierdo, y el estado sin masa paga 0, no 1/6. La condición del UNO y el cociente (1/6) ÷ (1/12) son dos lecturas distintas del paso 3.
+**Y una tensión con la línea.** En esta solución el sector girado derecho empieza en cero. El giro (0, 1, 1, 2)/6 de M30 empieza en −1/6 y no cumple la frase 3. **No es un defecto de M30:** ese −1/6 es de la escritura. Los números 1/72 y 1/144 aparecen aquí como energías del lado izquierdo, y el estado sin masa paga 0, no 1/6. La condición del UNO y el cociente (1/6) ÷ (1/12) son dos lecturas distintas del paso 3.
 
 ## 2. La cuenta, deducida otra vez
 
@@ -95,7 +117,7 @@ Matiza a `core-three`: «ningún sector girado por debajo de cero» solo da el t
 
 Es la misma frase para los pasos 2 y 3. *La equivalencia es un argumento analítico para operaciones de orden primo sobre bosones; el programa muestra la tendencia hasta el nivel 1600, sin llegar al límite.*
 
-**La más débil que sirve** es «cada lado estable por sí solo», y basta pedirla a la derecha para fijar D. **No es consistencia matemática:** hay cuerdas correctas que no la cumplen. **Ningún dato medido la favorece ni la contradice.** Habla de sectores que la proyección elimina o de masas inalcanzables.
+**La más débil que sirve** es «cada lado estable por sí solo». A la izquierda tiene sentido físico, dada la operación. **A la derecha no:** se refiere a campos libres antes de elegir los estados que la cuerda tiene (sección 9). Y es la de la derecha la que fijaba D. **No es consistencia matemática:** hay cuerdas correctas que no la cumplen. **Ningún dato medido la favorece ni la contradice.** Habla de sectores que la proyección elimina o de masas inalcanzables.
 
 ## 4. Qué trabajo hace cada frase
 
@@ -163,7 +185,7 @@ El color y la fuerza débil no quedan solos: el color cabe dentro de SU(6).
 
 **Comprobaciones.** Dos programas independientes: el propio, con toro genérico, y el motor guardado, en el punto E6. El primero da 168 cargas con tres copias y 8 cargas con 27, las de los puntos fijos. El segundo da 240 con tres copias, y 240 = 168 + 8 × 9: en el punto E6 cada 27 se reparte en 9 cargas con 3 copias. Las anomalías cumplen la relación de Green–Schwarz con el coeficiente 1/4. En D = 10 salen las cuentas conocidas: 1984 estados bosónicos y 4096 fermiónicos.
 
-## 7. La ley en cuatro pasos
+## 7. El teorema en cuatro pasos
 
 | Paso | Impuesto | Deducido | Contraejemplo si se quita |
 |---|---|---|---|
@@ -172,13 +194,14 @@ El color y la fuerza débil no quedan solos: el color cabe dentro de SU(6).
 | 3. Los dos lados comparten una operación y las mismas direcciones quietas | mismo orden, mismo número de quietas | – | D = 8 y 6 (R11028 y parientes) |
 | 4. Cada lado es estable por sí solo | nada girado bajo cero | **o un signo, 8 y D = 10; o signo y tercio, 2 y D = 4** | M30 no lo cumple y tiene D = 4 |
 
-**Qué separa el 10 del 4.** La ley no elige entre los dos. Lo hace un dato: a igual orientación, la materia tiene cargas distintas de su antimateria, y en D = 10 no puede (R10729, R2451).
+**Qué separa el 10 del 4.** El teorema no elige entre los dos. Lo hace un dato: a igual orientación, la materia tiene cargas distintas de su antimateria, y en D = 10 no puede (R10729, R2451).
 
 **¿Qué hace cada primo?** El 2 es *el mismo* a los dos lados: da el signo a los fermiones del espacio y a las 16 direcciones de carga. No es el que crea los fermiones; ese viene con la supercuerda. El 3 gira a la vez el espacio interno de los dos lados y las cargas.
 
 ## 8. Correcciones y límites
 
-- **Corrige a `core-three`:** la condición no es solo una elección suelta. Pedida a los dos lados, (0, 1, 1, 2)/4 desaparece. «Nada girado bajo cero» da un techo, no una igualdad.
+- **Corrige la primera versión de este informe:** R11041 no es una ley de la cuerda. Es una frase sobre escrituras.
+- **Corrige a `core-three`:** pedida a los dos lados, (0, 1, 1, 2)/4 desaparece. «Nada girado bajo cero» da un techo, no una igualdad.
 - Solo he tratado una operación, o varias de orden 2. Otros grupos (Z2 × Z6, no abelianos) quedan abiertos.
 - La izquierda es un giro sin fases añadidas. Si la operación duplica su orden al actuar en los momentos, los casos de D = 6 y D = 4 siguen igual, comprobado a mano.
 - La red entra: los giros respetan una red a cada lado.
@@ -187,14 +210,59 @@ El color y la fuerza débil no quedan solos: el color cabe dentro de SU(6).
 - La hipercarga con W² mayor que 4 no está mirada.
 - El paso 1, la cuerda bosónica, tiene su propio taquión: la frase 3 solo habla de sectores girados.
 - Que las dos direcciones quietas sean *grandes* no se deduce (R10863).
-- Ejecutado: `core_one.py` con sus ocho opciones y `ruff` sobre ese archivo. Ni pytest ni Lean.
+- Ejecutado: `core_one.py` con sus ocho opciones, `core_one_writing.py` con las tres suyas, y `ruff` sobre los dos archivos. Ni pytest ni Lean.
 
-## 9. Registro propuesto
+## 9. ¿De la cuerda o de la escritura?
+
+Pregunta del coordinador, a raíz de `core-check` (R11003): en la red E6, (1, 1, 2)/6, (1, 2, 3)/6 y (1, 4, 5)/12 son la misma cuerda. Programa: [core_one_writing.py](../scripts/core_one_writing.py); salida en [core_one_writing.txt](../data/core_one_writing.txt).
+
+**La misma cuerda, tres cuentas a la derecha.**
+
+| Escritura | Energías por potencia, campos libres | Total negativo | Maneras | 24 × total ÷ maneras |
+|---|---|---|---|---|
+| (0, 1, 1, 2)/6 | −1/6, 0, 0 | 3 | 36 | 2 |
+| (0, 1, 2, 3)/6 | 0, −1/6, 0 | 2 | 24 | 2 |
+| (0, 1, 4, 5)/12 | −1/12, −1/6, −1/4, 0, −1/12, 0 | 12 | 144 | 2 |
+
+1. El total y las maneras cambian. El 2 no, porque la cuenta es una identidad en cada escritura.
+2. Esas energías son de los campos libres *antes* de elegir la mitad de los estados que la supercuerda conserva. En la mitad conservada, **todos los sectores de las tres escrituras empiezan en 0**.
+3. Entonces, para un giro con supersimetría, la versión bien definida a la derecha se cumple en estos cuatro giros. No distingue nada, y no puede elegir D.
+
+**Mi propia cuerda también falla la prueba.** «Signo y tercios» tiene los mismos estados sin masa que otra escritura, con el giro derecho (1, 2, 4)/9 y orden total 18. Allí las energías libres son −1/9. En una cumple la frase 3 y en la otra no. *Numérico, solo estados sin masa: no he comparado los niveles pesados.*
+
+**A la izquierda.** La energía más baja de un sector es la del estado más ligero de ese sector. No cambia si la operación se escribe como giro o como desplazamiento. Cambia si la misma cuerda se obtiene dividiendo por otra operación. Es una propiedad de la pareja *cuerda y operación*. En cambio, cuántas direcciones quedan quietas sí es de la escritura: un desplazamiento las deja quietas todas.
+
+**La versión que no depende de la escritura.** Cuento fuerzas, que son estados.
+
+1. La suma de estados con la operación insertada tiene un único polo si nada girado está bajo cero. Eso la fija salvo una constante.
+2. La constante cuenta fuerzas. Para un primo p sale V + V′ = 24 + (1 + p) × F.
+3. Para 2 × 3 sale V′ = 24 + 12 × F₁ − 4 × F₂ − 3 × F₃ + V. F₁, F₂ y F₃ son las fuerzas que deja la operación aplicada una, dos y tres veces. Los coeficientes son (1 + 2) × (1 + 3), −(1 + 3) y −(1 + 2).
+4. **Cada estado girado por debajo de cero rompe la igualdad.** Por eso es la condición buscada, dicha con números de estados.
+
+| Operación en tres E8 | F₁, F₂, F₃ | Predicho | Contado | Estados girados bajo cero |
+|---|---|---|---|---|
+| signo en dos bloques | 488 | 744 | 744 | 0 |
+| tercios en los tres | 258 | 312 | 312 | 0 |
+| signo y tercios | 170, 258, 488 | 312 | 312 | 0 |
+| exp(6πiY) en dos | 520 | 840 | 744 | 4 |
+| exp(2πiY) en dos | 340, 420, 520 | 1608 | 744 | sí, en las cinco potencias |
+
+*Deducido a mano para p primo. Para 2 × 3 los coeficientes son los de la misma regla multiplicados y están comprobados en estos casos.* Una fórmula de este tipo, con su cota superior, está demostrada en la literatura (Möller y Scheithauer, [arXiv:1910.04947](https://arxiv.org/abs/1910.04947); he abierto solo el resumen).
+
+**Qué no da.** Cuenta fuerzas de un lado izquierdo *completado* a tres E8: el bloque del espacio se ha rellenado. No dice cuántas direcciones son espacio. Vale igual para el 5. **No conozco una versión independiente de la escritura que dé 24, 8, 2 como número de direcciones.**
+
+**Qué queda en pie.**
+
+- La cuerda «signo y tercios», sus tres familias y su ausencia de taquiones.
+- La protección contra taquiones: si la izquierda no baja de cero, no hay taquión girado con ningún lado derecho.
+- 1/24, 1/48, 1/72 y 1/144 como energías de bosones girados: aritmética correcta de una escritura. Si tienen una forma que comparten todas es tarea de `core-invariant`.
+
+## 10. Registro propuesto
 
 | ID | Título | Estado |
 |---|---|---|
 | R11040 | For one operation of prime order p on 24 bosons, still directions x (1 + p) / 24 = 1 - p E; E >= 0 gives only an upper bound 24/(1 + p), a massless turned state the lower one | symbolic |
-| R11041 | Superstring on the right, one operation of the same order with the same still directions on both sides, and no turned sector below zero on either side: only D = 10 with order 2 and D = 4 with order 2 x 3, one solution each | symbolic, complete list of lattice turns |
+| R11041 | A string that can be WRITTEN with the superstring on the right, one pure turn of the same order with the same still directions on both sides, and no free-field turned sector below zero on either side has D = 10 with order 2 or D = 4 with order 2 x 3, one solution each; a statement about writings, not about the string | symbolic, complete list of lattice turns |
 | R11042 | Asked of the right side only, the same condition still leaves D = 10 and 4 (six left sides in D = 4); asked of the left side only, D = 10, 8, 6 and 4 | symbolic |
 | R11043 | In the order 2 x 3 solution the 2, 4, 6, 12 directions turned by order 1, 2, 3, 6 weigh 1/12 each: 2/24, 4/48, 6/72, 12/144, with signs -, +, +, - | symbolic |
 | R11044 | "No turned sector below zero" is equivalent, for prime order on bosons in whole steps of 1/p, to the least possible growth of the surplus of one phase over another among heavy states | heuristic, trend checked to level 1600 |
@@ -207,7 +275,12 @@ El color y la fuerza débil no quedan solos: el color cabe dentro de SU(6).
 | R11051 | The same left side with the right turn (1,1,2)/6 is a consistent supersymmetric string with left vacua 0, 0, 0 and right vacuum -1/6; net families with whole charges 1, 2, 4 or 5 | numerical |
 | R11052 | A left side whose turned sectors never start below zero excludes turned tachyons for every right side and every choice of phases | symbolic |
 
-R11053 a R11059 quedan libres.
+| R11053 | The total negative right energy and the number of ways to close depend on the writing: 3/36, 2/24 and 12/144 for the three writings of one string; in the class of states kept by the superstring all their turned sectors start at zero | symbolic for the counts; same string by R11003 |
+| R11054 | The string of R11049 has the same light states as a quotient with right turn (1,2,4)/9 and total order 18, whose free-field energies are -1/9: the condition of R11041 is not a property of the string | numerical, light states only |
+| R11055 | For an operation of prime order p on a complete left side with no turned sector below zero, V + V' = 24 + (1 + p) F, with V, V', F the numbers of currents before, after and kept | symbolic; checked for p = 2, 3; related theorem in arXiv:1910.04947 |
+| R11056 | For order 2 x 3, V' = 24 + 12 F1 - 4 F2 - 3 F3 + V holds for sign and thirds in E8^3 and fails for exp(2 pi i Y) in two E8, by its states below zero | numerical, five cases counted |
+
+R11057 a R11059 quedan libres.
 
 **Para el mapa.** M50 propuesto, «signo y tercios»: **candidato**, tres familias netas con cargas enteras, sin supersimetría ni taquión; pendiente de romper SU(6) y de su energía de vacío. La variante con (1, 1, 2)/6: **en reserva**, no da tres.
 

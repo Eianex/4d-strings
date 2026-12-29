@@ -26,7 +26,7 @@ Un autor por informe, sin revisión externa salvo el techo, que Astra ha demostr
 - que ninguna de las clases giradas empiece por debajo de cero **en el lado izquierdo**. Es más que pedir que no haya taquión, y se refiere a la pareja cuerda y operación;
 - que las piezas del dónut se transformen unas en otras cambiando solo una fase. No es automático.
 
-**Lo primero que falla:** es un techo, no una igualdad. Nada obliga a una cuerda a llegar a él. Y no elige solo el 2 × 3: los órdenes 8, 9 y 11 dan el mismo 2, y el 4 da 4. Astra ha encontrado qué los separa cuando el techo se toca: la suma de fases de la operación sobre el primer nivel del lado izquierdo.
+**Lo primero que falla:** es un techo, no una igualdad. Nada obliga a una cuerda a llegar a él. Si algo girado empieza bajo cero, el techo sube, aunque no haya taquión: hay una cuerda conocida de orden 6 en seis dimensiones (R11322). Y no elige solo el 2 × 3: los órdenes 8, 9 y 11 dan el mismo 2, y el 4 da 4. Con los órdenes 4, 8 y 9 hay cuerdas de cuatro dimensiones que cumplen la condición y no tienen taquión (R11327); no hemos contado sus partículas. Astra ha encontrado qué los separa cuando el techo se toca: la suma de fases de la operación sobre el primer nivel del lado izquierdo.
 
 1. Paso 1: 24.
 2. Paso 2: −8.
@@ -34,9 +34,25 @@ Un autor por informe, sin revisión externa salvo el techo, que Astra ha demostr
 
 Los órdenes 8 y 9 dan 0, y el 11 daría −1/5, que es imposible. Pedir orden par mayor que 2 y al menos un plano de espacio deja 4, 6 y 8; pedir además techo tocado y suma distinta de cero deja solo el 6, y con él D = 4, sin haberlo supuesto. Las dos últimas peticiones no tienen aún una razón física.
 
-**2. Los trozos girados no pesan (R11280 a R11289).** M50 no tiene supersimetría, así que su vacío tiene energía a un lazo. Esa energía es la de la cuerda sin girar entre 3, y **los sectores girados añaden exactamente cero**. La razón es un cambio de variable que intercambia las dos partes de la cuenta y la deja igual a menos ella misma. Hacen falta los dos primos y un número impar de planos girados. *Demostrado a mano a un lazo; el cero se ha repetido con otro programa al integrar.* De las 705 variantes con una línea de orden 3, da cero en las 186 en las que nada girado baja de cero y en ninguna de las otras 519 (*lista completa, numérica*).
+**2. Los trozos girados no pesan (R11280 a R11289, R11320 a R11332).** M50 no tiene supersimetría, así que su vacío tiene energía a un lazo. Esa energía es la de la cuerda sin girar entre 3, y **los sectores girados añaden exactamente cero**. La razón es un cambio de variable que intercambia las dos partes de la cuenta y la deja igual a menos ella misma. Hacen falta los dos primos y un número impar de planos girados. *Demostrado a mano a un lazo. Otro agente de esta línea ha rehecho la prueba con su propio programa, y se ha repetido una vez más al integrar.* De las 705 variantes con una línea de orden 3, da cero en las 186 en las que nada girado baja de cero y en ninguna de las otras 519 (*lista completa, numérica*).
 
-Leído en la cuerda final: los puntos fijos del toro no pesan. **Los límites son serios.** No sabemos por qué debería ser así. En el paso 2 no vale: allí el signo pone toda la energía. A M50 le queda +0,116 en unidades de la cuerda, enorme frente a la observada, y la intensidad de la cuerda se escapa. Con supersimetría la condición no distingue nada. `core-tension` lo está comprobando, sin conclusiones.
+Leído en la cuerda final: los puntos fijos del toro no pesan. Y ese cero **sí distingue al 2 × 3** entre las cuerdas miradas, todas sin supersimetría, sin taquión y con nada girado bajo cero (*lista completa dentro de una clase, calculada con código*):
+
+| operación | peso de los puntos fijos, en unidades de la cuerda |
+|---|---|
+| orden 4, signo y media vuelta | +0,0281 |
+| **orden 2 × 3, signo y tercio (M50)** | **0** |
+| otras tres de orden 6 | +0,0132, +0,0202 y +0,0202 (en las dos últimas, solo una parte) |
+| orden 8 | +0,0281 |
+| orden 9 | +0,0274 |
+
+**Que el peso sea cero lo seguimos imponiendo.** Se ha buscado una razón en tres sitios y en ninguno está: un peso distinto de cero no hace inconsistente la cuerda, no se corrige solo a primer orden, y pedir poca energía total elige otra cosa, los órdenes 8 y 9, con 0,028 y 0,027 frente a los 0,116 de M50. Hay más límites. En el paso 2 no vale: allí el signo pone toda la energía. A M50 le queda ese +0,116, enorme frente a lo observado, y la intensidad de la cuerda se escapa. Con supersimetría la condición no distingue nada.
+
+La cadena más corta queda así:
+
+1. *Observado:* la materia no es igual a su antimateria de la misma mano. Con un solo giro, D = 4.
+2. *Impuesto:* la supercuerda, un signo que sea un paso propio y nada girado bajo cero. Quedan los órdenes 4 y 2 × 3; el 8 se descarta a mano.
+3. *Impuesto:* que los puntos fijos no pesen, o que se toque el techo. Queda el 2 × 3.
 
 **3. De dónde salen las fuerzas del 1/6 (Astra, R2460 y R2461, suyos).** En cada bloque E₈ hay 36 corrientes con fase de un sexto de vuelta. Componiéndolas de una en una se obtienen las 240 del bloque: 36, luego 45, luego 40, 45, 36 y 38. La cuenta se ha rehecho aparte. Es antes de quedarse con los estados de la cuerda final, y no prueba que solo el orden 6 lo haga.
 
@@ -62,6 +78,7 @@ Entre las 441 cuerdas, cinco con tres familias cumplen la regla del cuanto medid
 | no hay versión de 24, 8 y 2 que no dependa de la escritura | la hay para las direcciones reales, como techo (`core-one`, sección 9) |
 | M50, sin saber si está publicada y sin energía de vacío | publicada; +0,116 a un lazo, con la intensidad libre |
 | «sin taquión a ningún tamaño» | vale para M50, no para sus hijas de tres familias |
+| un número impar de planos basta para que la energía girada sea cero (`core-zero`) | no basta: con los órdenes 8 y 9 no se anula (R11321) |
 | la tabla de energías de `core-m50` | faltaban tres valores; ahora cubre las 705 (R11289) |
 | toda la materia, a un cuanto del suelo (R11230); los quarks de M51 no pagan 1/6 (R11231) | depende de la cuerda madre elegida |
 | el tres no sale de una sola operación (R10821) | sale si esa operación también toca el tercer bloque (R11250) |
@@ -69,11 +86,11 @@ Entre las 441 cuerdas, cinco con tres familias cumplen la regla del cuanto medid
 | M51 falla porque sus energías no son las de la ley | se retira: desde otra madre lo son. Los otros dos fallos quedan |
 | las tres escrituras de la cuerda, sin comparar interacciones | coinciden también en eso (R11302, R11303; una parte a mano) |
 
-**Lo que queda abierto**, en este orden: por qué una cuerda llegaría al techo; por qué nada girado empezaría bajo cero; cómo se descartan los órdenes 4 y 8; y por qué existe la segunda operación h. En marcha, sin conclusiones: `core-tension`, `core-four` y `core-lines`.
+**Lo que queda abierto**, en este orden: por qué los puntos fijos no pesarían, o por qué una cuerda llegaría al techo; por qué nada girado empezaría bajo cero; cómo se descartan los órdenes 4, 8 y 9 sin imponerlo; y por qué existe la segunda operación h. En marcha, sin conclusiones: `core-four`, `core-lines` y `core-nine`, que cuenta las partículas de la cuerda de orden 9.
 
-**Estado.** Candidatos: M43, M30 y el equilibrio de M2. El mejor situado sigue siendo **M43**: tres familias y la hipercarga en 5/3, aunque hace pesar igual a dos quarks up y no tiene un equilibrio resuelto. En reserva: M50 (laboratorio), su hija con dos líneas, M51 y la cuerda 43. Apartadas: las cuerdas 342, 344, 354, 355 y 366. Ninguna está viva.
+**Estado.** Candidatos: M43, M30 y el equilibrio de M2. El mejor situado sigue siendo **M43**: tres familias y la hipercarga en 5/3, aunque hace pesar igual a dos quarks up y no tiene un equilibrio resuelto. En reserva: M50 (laboratorio), su hija con dos líneas, M51, la cuerda 43 y la de la hipercarga en los dos bloques. Abierta: la de orden 9. Apartadas: las cuerdas 342, 344, 354, 355 y 366. Ninguna está viva.
 
-*Registro: 59 resultados nuevos (R11100 a R11111, R11140 a R11149, R11240 a R11252, R11280 a R11290 y R11300 a R11312) y notas en diecisiete anteriores; ninguno cae. Detalle técnico: secciones 433 a 439 de `notes/e6-transposition-331.md`.*
+*Registro: 72 resultados nuevos (R11100 a R11111, R11140 a R11149, R11240 a R11252, R11280 a R11290, R11300 a R11312 y R11320 a R11332) y notas en diecisiete anteriores; ninguno cae. Detalle técnico: secciones 433 a 439 de `notes/e6-transposition-331.md`.*
 
 ## 29 de diciembre de 2026 (decimoquinta entrada) · Por qué el 2 × 3: es uno de los dos únicos repartos que pagan el vacío con un solo cuanto. Y una razón para que aparezca un 3: es la primera operación que distingue materia de antimateria
 

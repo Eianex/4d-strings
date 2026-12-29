@@ -6616,7 +6616,7 @@ def test_r10980_r11232_stored_data_of_integration_62():
     assert sum(net) == 612 and all(f"massless chiral states {n}" in text["eight"] for n in net)
 
 
-def test_r11100_r11312_stored_data_of_integration_63():
+def test_r11100_r11332_stored_data_of_integration_63():
     """Integration 63: the ceiling of space, turned sectors with no energy, M51, matter."""
     from fractions import Fraction as F
     from itertools import product
@@ -6718,6 +6718,14 @@ def test_r11100_r11312_stored_data_of_integration_63():
             integral += w * (hi - lo) * mean(y) / y**3
     assert abs(integral + 240 / (2 * 12**2)) < 1e-4
 
+    # R11322: the ceiling when classes start below zero; R11328: an odd number of forces
+    ways = {1: 6, 2: 3, 3: 2}  # classes of g, g^2 and g^3 in order six
+    deep = [{}, {1: F(1, 6), 2: F(1, 3), 3: F(1, 2)}, {1: F(5, 6), 2: F(2, 3), 3: F(1, 2)}]
+    raised = [2 * (1 + sum(ways[k] * e for k, e in case.items())) for case in deep]
+    assert raised == [2, 8, 18]
+    forces = F(504 + 4 * 0 + 2 * 4 - 8, 8) - 2
+    assert forces == 61 and all((forces - rank) % 2 for rank in (16, 8))
+
     # Astra's closure (R2460), redone: the currents of phase 1/6 give the whole E8
     roots = {tuple(s * 2 * (i == a) + t * 2 * (i == b) for i in range(8))
              for a in range(8) for b in range(a) for s in (1, -1) for t in (1, -1)}
@@ -6751,10 +6759,15 @@ def test_r11100_r11312_stored_data_of_integration_63():
     # stored outputs
     base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
     text = {n: (base / f"core_{n}.txt").read_text()
-            for n in ("zero", "m50", "source", "441", "441_writings", "m51_recount", "m51_point")}
+            for n in ("zero", "m50", "source", "441", "441_writings", "m51_recount",
+                      "m51_point", "tension")}
     rows = [ln for ln in text["zero"].splitlines() if ln.startswith("floors")]
     number = [(int(ln.split(" classes")[0].split()[-1]), float(ln.split("= ")[-1])) for ln in rows]
     assert sum(n for n, _ in number) == 705 and [n for n, v in number if abs(v) < 1e-7] == [186]
+    weight = [float(ln.split("= ")[-1].split()[0]) for ln in text["tension"].splitlines()
+              if "V of the pairs" in ln]
+    stored = [0.0281236, 0, 0, 0.0132133, 0.0201963, 0.0201963, 0.0281236, 0.0273927]
+    assert np.allclose(weight, stored, atol=1e-7)
     assert "V(M50) 0.11578" in text["m50"] and "vectors 1916019 ; classes 1829" in text["m50"]
     assert "[(3, 112), (6, 5)]" in text["m50"]
     assert "252 ; with twisted sectors >= 0: 25" in text["m50"]

@@ -63,7 +63,7 @@ A esas direcciones hay que sumarles 2 para tener las dimensiones: el tiempo y la
 1. **La condición de la deuda.** Que nada girado empiece bajo cero no lo exige ninguna ley conocida. Hay cuerdas consistentes que no la cumplen, como M30.
 2. **La supercuerda.** El lado que trae los electrones se elige así desde el principio.
 3. **Que giren todas las direcciones internas**, en ese lado.
-4. **Las operaciones.** El 2 y el 3 los elegimos nosotros. Con operaciones de orden 8 o 9 también salen doce maneras y el mismo 2.
+4. **Las operaciones.** El 2 y el 3 los elegimos nosotros. Con operaciones de orden 8 o 9 también salen doce maneras y el mismo 2, y hemos encontrado cuerdas así.
 5. **Tocar el techo.** «Como mucho 2» no es «exactamente 2». Nada empuja a la cuerda hasta ahí.
 
 Astra ha encontrado una pista sobre el punto 4. Si se suma cuánto gira cada estado del primer escalón, sale 24 en el paso 1, −8 en el paso 2 y +1 en el paso 3. Con los órdenes 8 y 9 sale 0. El 2 × 3 es distinto. Falta saber por qué la naturaleza pediría que no fuera cero.
@@ -74,7 +74,16 @@ El vacío de una cuerda sin supersimetría tiene energía. En M50 esa energía t
 
 La razón se parece a este truco. Tienes un número x y encuentras una manera de mirar la cuenta, cambiando de sitio sus dos mitades, en la que sale −x. Pero la cuenta es la misma. Así que x = −x, y solo puede ser 0. Aquí el signo menos sale de tener a la vez el 2 y el 3, y de que giren tres planos, un número impar.
 
-Eso le da un sentido físico a la condición de la deuda: en los puntos del espacio interno que el giro deja fijos **no hay peso**. *Demostrado en la aproximación de un lazo, la primera corrección cuántica.*
+Eso le da un sentido físico a la cuenta: en los puntos del espacio interno que el giro deja fijos **no hay peso**. *Demostrado en la aproximación de un lazo, la primera corrección cuántica, y rehecho por un segundo agente.*
+
+¿Pasa siempre? No. Hemos calculado lo mismo en cuerdas parecidas, con otras operaciones:
+
+- signo y media vuelta, orden 4: pesan 0,028;
+- **signo y tercio de vuelta, orden 2 × 3: pesan 0**;
+- orden 8: pesan 0,028;
+- orden 9: pesan 0,027.
+
+Entre las miradas, solo el 2 junto con el 3 da cero. Sería un buen motivo para que la naturaleza los usara, si supiéramos por qué los puntos fijos no pueden pesar. Lo hemos buscado y **no hay ninguna razón conocida**. Es otra cosa que ponemos a mano.
 
 **Dónde no llega.** En el paso 2 no pasa: el signo sí añade energía. Y la otra parte, la de la cuerda sin girar, sigue ahí y es enormemente mayor que la del universo real. M50 no es nuestro mundo.
 

@@ -201,3 +201,9 @@ R11333 a R11339 quedan libres.
 **Para el mapa.** M50: sigue de **laboratorio**. Cuerda de orden 9 con SU(3)³ × SU(2) en cada E8: **abierta**, sin espectro contado.
 
 **Siguiente paso.** Contar las familias de la cuerda de orden 9. No tiene supersimetría ni taquión, deja color y fuerza débil separados en cada E8 y su energía no depende del toro. Si da tres familias, compite con M50 usando solo el primo 3, y el 2 de la ley perdería su sitio en el tercer paso.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- Las hipótesis de clase (E₈ × E₈ con desplazamientos, toro girado igual en los dos lados, una operación) acompañan a R11327, R11329 y R11330 en el registro.
+- R11332 se registra como *heurístico*: es un veredicto con dos eslabones impuestos.
+- La cuenta de los 61 bosones y el techo corregido se han rehecho en la prueba de la integración 63.

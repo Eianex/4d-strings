@@ -8134,16 +8134,18 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 | 1 | 1 | 24 | 24 | bosónica, con taquión |
 | 2 | 3 | 8 | −8 | SO(16) × SO(16) |
 | 2 × 3 | 12 | 2 | +1 | M50 |
-| 4 | 6 | 4 | 0 | no construida |
-| 8, 9 | 12 | 2 | 0 | no construidas |
+| 4 | 6 | 4 | 0 | ninguna conocida aquí; en D = 4 hay una que no lo toca (R11327) |
+| 8, 9 | 12 | 2 | 0 | una de cada orden (R11327), sin espectro contado |
 | 11 | 12 | 2 | −1/5, imposible | ninguna |
 
 - La traza es la suma de fases en el primer nivel izquierdo. El +1 de M50 es su única torre neta de paso 1 (R11127).
 - Astra: orden par mayor que 2 y al menos un plano externo dejan 4, 6 y 8; techo tocado y traza distinta de cero dejan solo el 6, y D = 4 sin suponerlo. Las dos últimas están impuestas.
 - Con un signo y un giro primo de las seis direcciones que conserva una supercarga: 3 o 7, y (1 + 2)(1 + p) ≤ 12 deja el 3 (R11286).
 - **Primer fallo:** es un techo, no una igualdad.
+- **Si la clase a empieza en −E, el techo sube (R11322):** D − 2 ≤ (24/ψ)(1 + Σ veces × E), con veces 6, 3 y 2 para g, g² y g³ en orden seis. M30: 2 × 4 = 8. Contraejemplo a la versión «sin taquión»: E₈ × E₈ sobre T⁴/Z₆, clases −5/6, −2/3, −1/2, techo 18 y D = 6.
+- **Orden 8 con el signo como potencia de la operación: imposible (R11328).** Techo de g², o 61 bosones de fuerza con rango 16 u 8, que tiene que tener la misma paridad. Con el signo mezclado, (9, 3, 2)/8, existe.
 
-## 434. Los sectores girados suman cero (R11100, R11108, R11280 a R11289)
+## 434. Los sectores girados suman cero (R11108, R11280 a R11289, R11320 a R11332)
 
 `core_zero.py` y `core_m50_energy.py`, repetidos. M50 y sus parientes: SO(16) × SO(16), tercios en los tres planos, un lazo.
 
@@ -8158,6 +8160,21 @@ El −1 pide 2 = −1 módulo 3 y un número impar de planos girados. Rehecho en
 - **Lectura (R11284, heurístico):** los puntos fijos no tienen tensión a un lazo. Sin razón conocida para exigirlo.
 - **Límites:** en D = 10 el factor es +1 y el signo pone toda la energía, +3,785 × 10⁻⁶ M_s¹⁰ (R11287). V(M50) = V(sin girar)/3 = +0,116 M_s⁴ en el punto E₆, dilatón libre (R11109). Con supersimetría la condición no distingue nada; M30 tiene sectores en −1/3 (R11288). Nada sobre dos lazos ni sobre (1, 1, 2)/6 sin supersimetría.
 - Antecedente: simetría de Atkin–Lehner, Moore 1987 (sin abrir); hep-th/9201028 y arXiv:2602.07113, abiertos: no puede tenerla la función entera. Aquí la tiene la parte girada. Sin búsqueda que permita decir que es nuevo.
+
+**Segunda revisión y otros órdenes (R11320 a R11332).** `core_tension.py`; otro agente de la línea, otra deducción. Confirma las dos pruebas. **CORRECCIÓN (R11321):** (D − 2)/2 impar no basta; la constante del intercambio tiene que ser real. En los órdenes 8 y 9 es imaginaria y no se anula nada.
+
+| giro | ¿techo? | ¿signo como paso propio? | tensión, M_s⁴ (R11329) |
+|---|---|---|---|
+| (2, 2, 2)/4 | no | sí | +0,0281 |
+| **(2, 2, 2)/6, M50** | **sí** | **sí** | **0** |
+| (7, 1, 2)/6 | sí | no | +0,0132 |
+| (2, 3, 3)/6 y (8, 3, 3)/6 | sí | no | +0,0202, solo la parte constante |
+| (9, 3, 2)/8 | sí | no | +0,0281 |
+| (10, 2, 4)/9 | sí | no hay signo | +0,0274 |
+
+- Clase: E₈ × E₈ con desplazamientos, toro girado igual en los dos lados, una operación; lista completa (R11327). Espectros sin contar.
+- En ella, tensión cero y nada bajo cero eligen signo por tercio (R11330). **La tensión cero está IMPUESTA** (R11326, heurístico): no es inconsistencia, los módulos sin girar no la cambian (R11323), el campo que hincha el punto fijo no recibe empuje a primer orden (R11324) y la energía total pequeña prefiere los órdenes 8 y 9 (R11331) o tensión negativa, 0,076 frente a 0,116.
+- **Cadena más corta (R11332, veredicto):** dato de materia y antimateria → D = 4; signo como paso propio y nada bajo cero (impuesto) → órdenes 4 y 2 × 3; tensión cero o techo tocado (impuesto) → 2 × 3.
 
 ## 435. M50, publicada, y sus hijas (R11100 a R11111)
 
@@ -8218,7 +8235,7 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 |---|---|---|---|---|
 | 1. 24 ÷ 1 | cuerda bosónica | – | D ≤ 26 | taquión |
 | 2. 24 ÷ (1 + 2) | supercuerda a la derecha; nada bajo cero; todo lo interno gira | espín 1/2 | D ≤ 10 | el signo sí añade energía |
-| 3. 24 ÷ [(1 + 2) × (1 + 3)] | lo mismo, y las operaciones 2 y 3 | – | D ≤ 4; los tercios no añaden energía | órdenes 8 y 9, el mismo techo |
+| 3. 24 ÷ [(1 + 2) × (1 + 3)] | lo mismo, y las operaciones 2 y 3, o tensión cero | – | D ≤ 4; los tercios no añaden energía | órdenes 8 y 9, el mismo techo con tensión distinta de cero |
 | 4. D = 4 | un giro, supersimetría en el lado derecho (R10729) | materia distinta de su antimateria | D = 4 | M30 y M51 tienen clases bajo cero |
 
 | cuerda | estado | motivo |
@@ -8228,12 +8245,13 @@ Segundo programa, repetidos `core_m51_recount.py` y `core_m51_towers.py`. Confir
 | hija de M50 con dos líneas | en reserva | 17/3; taquión con toro pequeño |
 | M51 | en reserva | sección 436 |
 | 43 | en reserva | 17/3 |
+| orden 9, SU(3)³ × SU(2) en cada E₈ | abierta | sin espectro; tensión +0,0274 |
 | 342, 344, 354, 355, 366 | apartadas | 17/3, sin up directo |
 | exp(2πiY) en los dos E₈ | en reserva, laboratorio | seis familias, sin jerarquía |
 
 ## Siguiente paso
 
-**Lo primero (el techo; `core-tension`, en marcha, sin conclusiones).** Una razón física para que un punto fijo no pese, y para que nada girado empiece bajo cero a la izquierda. Caso concreto: tomar una clase con un sector en −1/6 y otra de las 186, y ver si al dar valor al estado girado más ligero de la primera se llega a una cuerda con tensión cero. **(Órdenes 4, 8 y 9, libre)** Construir la cuerda de D = 4 de orden 8 o 9 que toca el techo, o ver qué lo impide: decide si el techo solo ya elige 2 × 3. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro fuerzas de origen; `core-lines`, en marcha, sin conclusiones)** **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
+**Lo primero (la cuerda de orden 9; `core-nine`, en marcha, sin conclusiones).** Contar sus familias, con el giro (10, 2, 4)/9 y SU(3)³ × SU(2) en cada E₈. Si da tres, compite con M50 usando solo el primo 3 y el 2 pierde su sitio en el tercer paso. **(La tensión, libre, en papel)** Una razón física para que un punto fijo no pese, o para que nada girado empiece bajo cero a la izquierda. Falta el signo de la masa a un lazo del campo que hincha el punto fijo en una de las 186. **(Orden 4 y tres familias; `core-four`, en marcha, sin conclusiones)** **(Las cuatro fuerzas de origen; `core-lines`, en marcha, sin conclusiones)** **(M51, libre, corta)** Un punto con F = 0 hasta seis campos donde el doblete 318 siga ligero; si no, se cierra. **(h, libre)** Pedir desde el principio quarks en la clase de g y una paridad de materia.
 
 Anteriores (29 de diciembre, decimoquinta entrada): **Lo primero (la regla del cuanto con tres familias; `core-441`, en marcha, sin conclusiones).** En las 441 cuerdas guardadas: ¿en cuáles está **toda** la materia neta un solo cuanto por encima del suelo de su clase, y alguna tiene tres familias? Si la hay, sustituye a M51 como laboratorio de la ley. **(M51; `core-m51`, en marcha, sin conclusiones)** Con los valores 229 y 52 a cero, si F = 0 sobrevive a los términos de cuatro campos y qué parejas siguen ligeras. **(M50; `core-m50`, en marcha, sin conclusiones)** Romper SU(6)² con las tres familias; después, su energía a un lazo. **(Orden 4 y tres familias, libre)** En A₃ + A₃ y D₄ + 2A₁, con un solo giro de orden 4 a la derecha y sin desplazamientos extra, si caben exactamente tres familias del Modelo Estándar: un «no» general apoyaría el 3. **(El principio, libre, en papel)** Qué exigiría que un solo cuanto pague el vacío y que solo haya vibraciones libres.
 

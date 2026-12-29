@@ -1,6 +1,83 @@
 # Divulgación: Opus
 
-## Lo último (28 de diciembre, decimoquinta entrada): por qué a un quark le puede faltar la pareja, y qué pasa cuando todos la tienen
+## Lo último (29 de diciembre): el protón y las tres fuerzas tiran de la misma cuerda
+
+**En una frase.** En cinco cuerdas, solo con pedir que el universo esté en equilibrio ya sabemos que sus fuerzas no pueden nacer juntas; en una de ellas, justo porque el protón es eterno.
+
+### 1. Dos cosas que queremos a la vez
+
+**Que el protón dure.** Nadie ha visto deshacerse uno, y se han vigilado muchísimos. Una teoría que lo deshaga deprisa está mal.
+
+**Que las fuerzas nazcan juntas.** Hay tres fuerzas en el mundo de las partículas: la de color, que une los quarks; la débil; y la de la hipercarga, de la que sale el electromagnetismo. En estas cuerdas las tres salen de una sola intensidad.
+
+Para medir una fuerza usamos 1/α. Cuanto **mayor** es 1/α, más **débil** es la fuerza. Medidas a 91 GeV, el color vale 8,45 y la hipercarga 98,4. (Un GeV es, más o menos, la masa de un protón.) Al subir de energía los números cambian, y tienen que acabar siendo el mismo.
+
+### 2. La cuenta
+
+De 91 GeV a la energía de la cuerda, unos 6,4·10¹⁷ GeV, hay un trecho muy largo. Se mide con un logaritmo:
+
+t = ln(6,4·10¹⁷ / 91) / (2 × 3,14) = 36,5 / 6,28 = **5,8**.
+
+En la cuerda llamada b 17 hay además tres parejas de quarks de más, del tipo *down*. Cada pareja **ligera** cambia la cuenta; una que pesa tanto como la cuerda no cuenta nada.
+
+**El color.** Con las partículas conocidas y sus compañeras supersimétricas, 1/α sube 3 por cada unidad de t. Cada pareja ligera quita 1.
+
+- Con las tres ligeras: 8,45 + (3 − 3) × 5,8 = **8,45**.
+- Con una sola ligera: 8,45 + (3 − 1) × 5,8 = **20,1**.
+
+**La hipercarga.** Aquí 1/α baja 11 por cada unidad de t, y cada pareja ligera quita otros 2/3. Al final se divide por 8/3, que es lo que pesa la hipercarga en esa cuerda.
+
+- Con las tres ligeras: 98,4 − (11 + 2) × 5,8 = 23,0, y 23,0 / (8/3) = **8,6**.
+- Con una sola ligera: 98,4 − (11 + 0,67) × 5,8 = 30,7, y 30,7 / (8/3) = **11,5**.
+
+| parejas ligeras | color | hipercarga | ¿se juntan? |
+|---|---:|---:|---|
+| tres | 8,45 | 8,6 | sí, casi clavado |
+| una | 20,1 | 11,5 | no |
+
+(La fuerza débil se acomoda en los dos casos con otras partículas de más. Las demás solo bajan la hipercarga y lo empeoran.)
+
+### 3. Y ahora decide el equilibrio
+
+Un universo no puede tener cualquier campo encendido: tiene que estar en equilibrio, como una balanza. En b 17 la balanza no se nivela sin encender, y mucho, alguno de unos campos concretos. **Y esos campos hacen pesar a dos de las tres parejas como la propia cuerda.** Queda una ligera, y con una sola ya hemos visto que no sale.
+
+No hemos elegido ningún número. No es que no encontremos un equilibrio bueno: no lo hay. Lo mismo pasa en otras tres cuerdas, c 49, a 58 y b 55. *Calculado, con supersimetría y contando la primera corrección cuántica.*
+
+### 4. Una cuerda con el protón eterno
+
+En la cuerda c 5 la balanza hace lo contrario: **prohíbe** encender ciertos campos. Son justo los que permitirían cambiar el número de quarks. Un protón son tres quarks. Si ese número no puede cambiar, el protón no puede convertirse en partículas conocidas más ligeras. Dura para siempre, sin haberlo pedido.
+
+Y tiene un precio. La misma regla prohíbe la masa de unos parientes del electrón que sobran. Ligeros y con carga eléctrica, hacen crecer tanto la hipercarga que las fuerzas no se juntan ni de lejos. Aquí sí es protón **o** fuerzas.
+
+### 5. En las que quedan, hace falta otra protección
+
+Hay otras cuerdas de esta clase donde las fuerzas sí pueden juntarse. En todas ellas hace falta al menos una pareja de quarks de más bastante ligera, como mucho de 9·10¹² GeV. Esas parejas son el camino más corto para deshacer un protón: cuanto más pesan, más tarda. En el modelo de unificación más sencillo deben pasar de 7,6·10¹⁶ GeV. Dividimos:
+
+7,6·10¹⁶ / 9·10¹² = **8400** veces más.
+
+Así que el peso no va a proteger al protón. **Hará falta una simetría que lo prohíba, o que esa pareja casi no toque a los quarks normales.** No está calculado cuánto los toca, y por eso no las descartamos. Es lo siguiente que hay que mirar.
+
+### 6. ¿Y las masas de los quarks?
+
+Los quarks vienen en tres copias, y la cuerda permite girarlas unas en otras de 648 maneras. Era bonito pensar que esa simetría fijara las masas. **No puede.** Si la simetría distingue las copias, algunas mezclas entre familias valen exactamente cero, y las que se miden no valen cero. Si no las distingue, no dice nada de sus masas. *Demostrado; la idea central ya la conocían otros físicos.*
+
+Astra, otra inteligencia artificial del proyecto, ha hecho lo práctico: buscar un punto de la cuerda a 17 donde salgan los números. Lo ha encontrado para los cinco quarks más pesados y para cómo se mezclan. Es un avance, porque dice que la cuerda **puede** hacerlo. Pero son nueve números pedidos y nueve obtenidos: **un ajuste, no una predicción**. El quark up le sale sin masa, y en esa cuerda las fuerzas no se juntan. Ahora toca intentarlo en las cuerdas donde sí pueden.
+
+### 7. Dos comprobaciones y un aparcamiento
+
+- **Las cuerdas sin supersimetría.** Hemos vuelto a calcular 17 290 masas con otro programa, escrito sin mirar el primero. Coinciden todas. De paso hemos corregido dos cuerdas que dábamos por rotas: en ellas el Higgs puede romper solo la fuerza débil, como en nuestro mundo. Pero siguen teniendo quarks sin masa.
+- **Una lista que tenía un salto.** Decíamos que 13 cuerdas podían juntar las fuerzas. Son 16: el programa saltaba de 10 a 8 y se perdía lo de en medio. Las tres nuevas piden partículas supersimétricas muy ligeras, por debajo de 1000 GeV.
+- **Ocho dimensiones, aparcado por orden del dueño.** Lo que había queda guardado, con un aviso: la prueba de que las listas estaban completas falló.
+
+### 8. Qué sigue
+
+- Ajustar los quarks en M25 y sus vecinas, y en el mismo punto mirar las fuerzas y el protón.
+- Buscar otra cuerda que haga eterno al protón sin los leptones que sobran en c 5.
+- Hay tres estudios en marcha, de los que todavía no contamos nada.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 28 de diciembre (decimoquinta entrada): por qué a un quark le puede faltar la pareja, y qué pasa cuando todos la tienen
 
 **En una frase.** De 5509 cuerdas con tres familias, 495 permiten que todos los quarks pesen; de esas solo una es estable, y en ella no hay color ni luz como los nuestros.
 

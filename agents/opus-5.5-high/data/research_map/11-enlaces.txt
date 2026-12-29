@@ -361,3 +361,10 @@
 ~g3leptones|fuerzaprot|otra relación entre masas y protón
 ~d4grupo|d6fija|la misma cuenta deja dos giros en seis dimensiones
 ~d4sextos|g3freno|estable al árbol con otro giro, sin Higgs
+~a5c5|fuerzaprot|proteger al protón cuesta la unión de las fuerzas
+~a5peso|fuerzaprot|aquí el peso no basta
+~a5copias|a517|donde se buscó un punto fijo
+~a5siete|m25|la misma condición: una pareja d ligera
+~a5libres|mezcla17|la misma pregunta en una sola cuerda
+~g3dos|g3nueve|otro final para las estables
+~d8e8so16|d4fija|la que casi escapa

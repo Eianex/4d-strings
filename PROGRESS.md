@@ -4,6 +4,51 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 · Frente B: en cinco cuerdas el equilibrio, él solo, impide que las fuerzas se junten; en las demás, el protón necesita otra protección
+
+**La idea.** Desde ayer todo el trabajo va a construir nuestro universo de cuatro dimensiones, por orden del dueño. En la clase de cuerdas que más se le acerca preguntamos qué obliga ya la condición de equilibrio, antes de elegir ningún número. Resulta que decide bastante. En una cuerda protege al protón para siempre, y por la misma razón pierde la unión de las fuerzas. En otras cuatro la pierde sin ganar nada. En las que quedan, las fuerzas se juntan solo con un quark de más bastante ligero, así que el protón tendrá que protegerse de otra manera. **Sigue sin haber ningún vacío que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. Todas las cuerdas de los puntos 1 y 2 tienen supersimetría y son 276; se construyen con un tercio de vuelta solo por la derecha.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| protón y fuerzas | cuatro dimensiones, el giro, tres familias, supersimetría | en cinco cuerdas, ningún equilibrio junta las fuerzas | otras masas que lo arreglen: buscadas con un programa exacto, no las hay |
+| masas de los quarks | lo mismo, con un Higgs ligero | ninguna simetría exacta de las tres copias puede fijarlas | una que deje la mezcla sin ceros: demostrado que no existe |
+| sin supersimetría | el mismo giro, primera corrección cuántica | 109 cuerdas pierden el color y 73 el electromagnetismo, de 193 | un error de signo: buscado con un segundo programa, no aparece |
+
+**1. Protón contra fuerzas (R9890 a R9899).** El equilibrio pide encender unos campos y prohíbe encender otros.
+
+- **La cuerda c 5 protege al protón.** Los campos que romperían el número de quarks no se pueden encender. El protón no puede deshacerse en partículas conocidas, en ningún equilibrio supersimétrico. *Calculado.*
+- **El precio.** La misma regla deja sin masa a unos leptones de más, y con ellos las fuerzas fallan por 56 (se tolera 0,3). Tendrían que pesar más de 5,6·10¹⁶ GeV. Aquí sí es una cosa o la otra.
+- **Cuatro cuerdas más quedan fuera:** b 17, c 49, a 58 y b 55, en la versión con k_Y = 8/3 (k_Y mide el peso de la hipercarga). El equilibrio obliga a dos parejas de quarks d de más a pesar como la cuerda, y las fuerzas las necesitan ligeras. Fallan por 6. **Aquí el protón no gana nada:** lo desintegra la pareja más ligera, y esas son las dos más pesadas.
+- **En las que sobreviven, una pareja d ligera es obligatoria.** Como mucho pesa 9·10¹² GeV; en M25, 7·10¹¹. En el modelo SU(5) más sencillo haría falta 7,6·10¹⁶. Así que el peso no protege: hará falta una simetría o que esos acoplos sean pequeños. *No es una exclusión: los acoplos no están calculados.*
+- **M25** tiene además 18 parejas de más que ningún campo neutro puede hacer pesar.
+
+**2. Las masas de los quarks no salen de una simetría (R9760 a R9766 y R9860 a R9869).**
+
+- **La simetría de las tres copias no sirve.** Son 648 giros exactos. Si giran los quarks, la mezcla entre familias tiene al menos cuatro ceros, y la medida no tiene ninguno. Si no los giran, no dicen nada. *Demostrado; lo principal ya era conocido.*
+- **Sobran números.** En los equilibrios hallados quedan libres de 19 a 76 números, y las cantidades que hay que reproducir son 16. Las masas, las fuerzas y el protón se mueven por separado. *Calculado en los puntos hallados, no en todos.*
+- **Cinco cuerdas sin equilibrio.** A₅⁴D₄ a 9, b 10, b 13, c 34 y c 39 no lo tienen si se conserva el Modelo Estándar.
+
+**3. El ajuste de Astra en la cuerda a 17 (R2437 a R2439, suyos).** En un solo punto reproduce los cinco quarks más pesados, los tres ángulos de mezcla y la fase que distingue materia de antimateria. **Es un ajuste, no una predicción:** nueve valores pedidos y ninguno predicho. El quark up sale sin masa a ese orden, los leptones no están separados del Higgs, y en esa cuerda las fuerzas no se juntan. Nuestro paso siguiente es llevar su método a las cuerdas donde sí pueden (`flavor-forces`, en marcha).
+
+**4. Sin supersimetría: las cuentas aguantan una segunda derivación (R9880 a R9886).** Otro programa, escrito antes de leer el primero, da las mismas 17 290 masas a un lazo, sin un signo distinto. Es de la misma línea, no una revisión de fuera. Cambia cinco veredictos de 193. Dos importan: en (13,23,130,9,10) y (46,124,126,5,25) el Higgs puede romper solo la fuerza débil. Siguen apartadas, porque dejan quarks sin masa.
+
+**5. Ocho dimensiones: aparcado por orden del dueño (R9800 a R9811).** La prueba que debía confirmar que las listas de `origin-25` son completas **falló**, así que solo dicen lo que pasa en lo recorrido: siempre hay taquión, salvo en una cuerda nueva, que cae a un lazo. No se continúa.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| 42 hipercargas en 13 cuerdas pueden juntar las fuerzas (R9551) | 51 en 16: la lista saltaba de 10 a 8 en 1/α. **Rehecho al integrar.** M20, b 17 y c 49 entran, pero solo con compañeras supersimétricas por debajo de 1 TeV |
+| 110 cuerdas pierden el color, 74 el electromagnetismo, y en ninguna quedan los dos (R9587) | 109, 73 y dos en las que pueden quedar |
+| las dos mitades de los fermiones no se mezclan nunca (R9820) | exacto en teoría de perturbaciones; fuera de ella, un efecto minúsculo en 1800 de 5509 cuerdas (R9886) |
+| listas completas de los giros con sextos y cuartos (R9665, R9669) | son parciales: un filtro era demasiado estricto. El contraejemplo de ayer no depende de ellas |
+
+**Cómo se sigue.** En M25 y las otras cuerdas que quedan: ajustar los quarks y, en ese mismo punto, medir las fuerzas y calcular los dos acoplos con los que la pareja d ligera desharía el protón. Además, buscar en otras clases la protección de c 5 sin sus leptones de más. En marcha, sin conclusiones aquí: `flavor-forces`, `four-planes` y `nosusy-sixth`.
+
+*Registro: 46 resultados nuevos, tres de Astra que llegan desde `dev` y notas en otros veintiuno. Detalle técnico: secciones 365 a 368 de `notes/e6-transposition-331.md`.*
+
 ## 28 de diciembre de 2026 (decimoquinta entrada) · Frente B: masas para los quarks y un vacío estable caben juntos, pero en una sola cuerda de la lista, y esa rompe el color
 
 **La idea.** Cuatro preguntas. ¿Hay algo que impida un mundo estable de seis dimensiones? No lo hemos encontrado, y tampoco un ejemplo. Si el top y el charm son mezclas, ¿los ata el equilibrio de la cuerda? No. Y sin supersimetría, ¿puede una cuerda ser estable y dar masa a todos los quarks? Sí, aunque la única que lo consigue en nuestra lista no conserva ni el color ni el electromagnetismo. ¿Obligan la estabilidad y las masas a usar el tercio de vuelta, y con él a tres copias? Tampoco: hay un contraejemplo. **Sigue sin haber ningún vacío que sea nuestro universo.**

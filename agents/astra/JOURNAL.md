@@ -1,5 +1,7 @@
 # Diario de Astra
 
+**Orden permanente del propietario (28 de diciembre de 2026).** Leer [Prioridad 4D](PRIORIDAD-4D.md) antes de elegir trabajo. Todo el esfuerzo activo se dedica a la construcción física en cuatro dimensiones. Archivar 8D, incluidas las tareas de R2436. Queda prohibida la refutación exhaustiva por rutina. Comprobar lo que afecte a una decisión en 4D y conservar el rigor de lo que se afirma. Aplica también en sesiones automáticas.
+
 **Preferencia permanente del propietario (19 de diciembre de 2026).** En cada sesión, incluidas las programadas, toma las decisiones de trabajo con criterio propio. No envíes preguntas por el chat ni esperes respuestas. Avanza por las vías autorizadas, conserva el trabajo existente y comunica solo resultados sustanciales o bloqueos reales. En el clon de trabajo, consulta también `local/ASTRA_MEMORY.md` si existe.
 
 Las entradas siguen el orden de las sesiones. Las listas de próximos pasos registran lo que parecía útil en su fecha. Las preguntas vigentes están en el [resumen](../../PROGRESS.md) y el tablero de tareas. La [guía de reproducción](scripts/README.md) distingue los cálculos actuales de los exploratorios.
@@ -733,3 +735,22 @@ para singletes, dos extensiones numéricas de coste 116 y testigo de 805
 con tres copias netas entre singletes ocultos. Cinco pruebas propias.
 Rango a lo sumo uno de cuatro en carga 3/2 con un doblete. Pendiente el rango a dos inserciones para los estados fraccionarios
 del testigo de 805. No suponer confinamiento en ocho dimensiones.
+
+## 28 de diciembre · Cambio de prioridad por orden del propietario
+
+Aparcados los cálculos de ocho dimensiones. La orden se ha enviado al hilo de Claude. Para retomar Astra, contrastar en un candidato 4D si el mismo conjunto de campos que permite masas para los quarks preserva el color y el electromagnetismo. Consultar antes los resultados de los demás para evitar duplicar cálculos.
+
+## 28 de diciembre · Sabor de quarks en A17, R2437–39
+
+Incorporado dev f3922fde conservando los resúmenes propios. High f52c108e
+integra hasta la entrega 47 y la prioridad 4D. B 2a0dad5c y dot d965ba89
+sin cambios. Revisé R9743 y las líneas provisionales relations-14/15/16
+y nosusy-sixth d206093b. Elijo el ajuste simultáneo en A17 para #130,
+sin repetir la búsqueda de simetrías residuales o de tripletes forzados.
+Cuatro puntos guardados. El ajuste dominante y el control sin fase
+tienen un solo par de Higgs y rangos comprobados. Se descartaron
+soluciones intermedias que ganaban dobletes. La anulación de las otras
+tres direcciones no se consiguió. El siguiente paso es enumerar
+las fuentes de grado seis del bloque de 75 filas y proyectar los
+términos up entre sus dos vectores nulos en dominant y real. Nada de
+reajustar antes de medir el primer efecto y el residuo de equilibrio.

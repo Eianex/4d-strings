@@ -6898,6 +6898,8 @@ Informe: `relations-13.md`. Continúa la sección 359. Giro (⅓,⅓,⅓), punto
 
 ## 363. R9780 a R9794 y R9820 a R9833: quarks con masa y vacío estable, sin supersimetría
 
+*Nota (integración 48): el reparto 110, 74, 7 se corrige a 109, 73, 7, 2 y 2, y la paridad de las mitades no es exacta frente a instantones; sección 367.*
+
 Informes: `nosusy-nine.md` y `nosusy-class.md`, que corrige al primero. Continúan las secciones 352 y 360. Giro (⅓,⅓,⅓), h = signo de los fermiones con desplazamiento, un lazo, dilatón suelto.
 
 | impuesto | deducido | contraejemplo, ¿buscado? |
@@ -6946,6 +6948,8 @@ Informes: `nosusy-nine.md` y `nosusy-class.md`, que corrige al primero. Continú
 
 ## 364. R9660 a R9672: estabilidad y masas no obligan al tercio de vuelta
 
+*Nota (integración 48): R9665 y R9669 son recuentos parciales, no listas completas; sección 368.*
+
 Informe: `turn-theorem.md`. Continúa la sección 355. Nivel árbol, sin giro izquierdo. S = suma de los tres ángulos, entre 0 y ½ cada uno.
 
 | impuesto | deducido | contraejemplo, ¿buscado? |
@@ -6974,6 +6978,79 @@ Informe: `turn-theorem.md`. Continúa la sección 355. Nivel árbol, sin giro iz
 
 **Vacíos buenos: ninguno.**
 
+## 365. R9890 a R9899: D = 0 frente al protón y a la unión de las fuerzas
+
+Informe: `relations-16.md`. Continúa las secciones 347 y 366. Clase de 276 cuerdas: giro (⅓,⅓,⅓), punto E₆, supersimetría. Fuerzas a un lazo, error 0,3 en 1/α. Nombres cortos: c 5 es A₇²D₅² c 5; b 17 es A₅⁴D₄ b 17, y así las demás.
+
+| impuesto | deducido | contraejemplo, ¿buscado? |
+|---|---|---|
+| la clase | 264 de 276 con U(1) anómalo; D = 0 imposible en 92 de 222 hipercargas (R9890) | un campo neutro con la carga que falta: ninguno |
+| D = 0 en c 5, k_Y = 14/3, A₁ + A₃ + A₃ | B y L de los ligeros, simetrías de gauge en todo vacío; u d d y QQQL prohibidos a todo orden (R9892) | un neutro con esa carga que pueda encenderse: mirados los 33 |
+| lo mismo | seis parejas e y dos de dobletes sin masa: las fuerzas fallan por 56, salvo que pesen más de 5,6·10¹⁶ GeV (R9893) | — |
+| D = 0 en b 17, c 49, a 58, b 55, k_Y = 8/3 | dos parejas d a la escala de la cuerda (R9891); fallo de 6 en 1/α (R9894) | programa lineal en las demás masas: no |
+| fuerzas juntas, en las otras siete filas | pareja d más ligera ≤ 9·10¹² GeV (R9895) | lo mismo |
+
+- **Alcance.** El intercambio «protón o fuerzas» es de c 5. En las cuatro de k_Y = 8/3 las parejas obligadas son las dos más pesadas; la que media en el protón es la más ligera, que no tiene cota inferior. Allí se pierden las fuerzas y el protón no gana nada.
+- **Cotas por cuerda (GeV).** M20 360; c 28 2,7·10⁵; c 5 (A₁) 3,1·10⁸; c 36 6,5·10⁸; a 58 y b 55 (11/3) 5,1·10⁹; M25 6,9·10¹¹; a 66 y b 38 8,9·10¹². SU(5) mínimo pide 7,6·10¹⁶ (hep-ph/0108104), orientativo: los acoplos de aquí no están calculados.
+- **Corrección de R9551 (R9896), rehecha al integrar** con `integration48_forces.py`: 51 hipercargas en 16 cuerdas, no 42 en 13. Las tres nuevas (M20, b 17, c 49) solo pasan con supercompañeras ligeras: a 300 GeV sí, a 1 TeV no. En R9552, 23 soluciones pasan las fuerzas, no 18; las dos cuentas a la vez, solo M25, igual que antes.
+- **Regla (R9897).** La suma de cargas de los estados con color es A/12. Sin D = 0, o queda color sin masa (85 casos) o H_u H_d lleva la carga que falta (7).
+- **M25 (R9899).** Seis parejas de dobletes sin hipercarga y 12 de carga ±½ no reciben masa de ningún neutro.
+
+## 366. R9760 a R9766 y R9860 a R9869: ni la simetría de las copias ni el U(1) anómalo fijan las masas
+
+Informes: `relations-14.md` y `relations-15.md`. Continúan la sección 362.
+
+- **Grupo de las copias.** Orden 648 en los planos, 52 488 con los puntos, exacto en perturbaciones, dos tercios R (R9760). Anomalías con las fuerzas simples iguales en las 276 y nulas en 91 (R9761).
+- **Teorema (R9762).** Si una simetría residual exacta gira las tres Q, V tiene al menos cuatro ceros, o hay masas iguales. Con los datos, solo actúa como fase común. Núcleo de Low y Volkas (hep-ph/0305243). Supone un Higgs ligero de cada tipo. Una de tipo CP prohíbe la violación de CP (R9763).
+- **a 17.** Ningún punto fijo con solo el tamaño libre: 329 162 casos (R9764). La cuenta sola no excluye vacíos aislados (R9765).
+- **Restos distintos arriba y abajo.** 34 matrices, menor elemento 0,110, ningún acierto (R9766).
+- **Direcciones libres tras F y D (R9863).** De 19 a 76 complejas en los vacíos hallados, para 16 observables. Rango completo entre fuerzas, triplete ligero y Yukawa mayor (R9869). *No vale para todo vacío.*
+- **Sin D = 0 (R9860):** A₅⁴D₄ a 9, b 10, b 13, c 34, c 39. En c 36 solo rompiendo lo que confina (R9861).
+- **Masa mínima por D = 0 (R9866):** (√3/2π) g/√α′ ≈ 3,4·10¹⁷ g² GeV para dos parejas d en c 28. Ambigüedad de √2 en el tamaño del término anómalo.
+- **R9868, corregido:** vale para parejas obligadas por **un** campo. En a 58 y b 55 (8/3) las obligan dos juntos.
+- **Astra (R2437 a R2439).** a 17, un punto: cinco Yukawas, tres ángulos y fase, nueve pedidos y ninguno predicho. y_u = 0 a cuarto orden; cuatro dobletes ligeros sin separar. Nota: `notes/astra-a17-flavor.md`.
+
+## 367. R9880 a R9886: segundo código para el tercio de vuelta sin supersimetría
+
+Informe: `review-nosusy.md`. Revisa las secciones 352, 360 y 363. Misma línea, otro programa.
+
+- **Masas.** 17 290 en 195 cuerdas, diferencia máxima 8·10⁻⁵, ningún signo distinto (R9880). Los elementos con giro dan una parte lineal T·a que puede existir sin U(1) anómalo y se anula en las ternas de carga cero (R9881): precisa R9081.
+- **Energía completa (R9882).** Mayor campo por cuerda, de 0,046 a 2,31 M_s; la parte de cargas es exacta en 134 de 191.
+- **Reparto (R9883), corrige R9587 y R9488:** 109, 73, 7, 2 y **2 con color y electromagnetismo posibles**. 173 de los 182 veredictos de rotura son seguros a este orden; nueve, por búsqueda.
+- **Las dos (R9884):** (13,23,130,9,10) y (46,124,126,5,25). Mínimo degenerado; qué punto se elige, sin calcular. Quarks sin masa por mitades en ambas.
+- **(9,13,105,1,22) (R9885):** el color se rompe haya el mínimo que haya.
+- **Mitades e instantones (R9886), corrige R9820 y precisa R9206 y R9822:** la paridad aguanta solo si el número de modos cero de una mitad es par; impar en 1800 de 5509. Efecto de e^(−2π/α). No cambia ninguna decisión.
+- **Sin comprobar:** R9660 y R9661, retirados del encargo.
+
+## 368. R9800 a R9811: D = 8, aparcado por orden del dueño; y listas parciales en D = 4
+
+Informe: `origin-25.md`. **La prueba de completitud falló** (65 de 200 desplazamientos al azar no estaban en la lista; causa sin saber). Todo recuento es «en lo recorrido».
+
+- 1/4 y 1/6: taquión en 752 841 y 3 305 547 desplazamientos (R9803, R9804). 1/p con h, p de 5 a 19: igual (R9810).
+- Medias vueltas compensadas: no añaden cuerdas si no baja el rango (R9800, *symbolic*). R9427 queda sustituido.
+- E₈ × SO(16) con giro de 1/3 y h: sin taquión, viola C, cae en todos sus puntos, suma ≤ −209 (R9806 a R9808).
+- «Todo fijado implica D = 4»: conjetura (R9811). No se continúa.
+
+**Listas de la sección 364 (D = 4).** `turn_theorem_sixh.py` y `turn_theorem_quarter.py` piden V·U entero sobre los representantes más cortos. Con u → u + l, V·U cambia en V·l, múltiplo de 1/6 o de 1/4, sin cambiar la clase. **R9665 y R9669 son recuentos parciales**; «lista completa» en la sección 364 no vale para ellos. El aviso es de `nosusy-sixth` (#857), cuya lista nueva no está integrada. (105,121,183) sigue siendo un ejemplo válido.
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| c 5 (A₁ + A₃ + A₃) | descartado como vacío, ejemplo de protección | R9893 |
+| b 17, c 49, a 58, b 55 (8/3) | descartado | R9894 |
+| a 9, b 10, b 13, c 34, c 39 | descartado | R9860 |
+| c 28, c 36, c 5 (A₁), a 58, b 55 (11/3), a 66, b 38 | en reserva | R9895 |
+| M20 | descartado | m_c = m_t; cambia el motivo de las fuerzas |
+| M25 | en reserva, con dos avisos más | R9895, R9899 |
+| a 17 | apartado, laboratorio | R2437 a R2439 |
+| simetría de las copias, exacta / aproximada | descartado / en reserva | R9762 |
+| igualdad entre masas, fuerzas y protón a nivel árbol | apartado | R9863, R9869 |
+| M22 y M23 | en reserva | R9880 |
+| (13,23,130,9,10) y (46,124,126,5,25) | apartado | R9884 |
+| (0,17,47,9,20) | descartado | R9880 |
+| D = 8 y D = 6 | aparcado por orden del dueño | — |
+
+**Vacíos buenos: ninguno.**
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -6986,7 +7063,9 @@ Informe: `turn-theorem.md`. Continúa la sección 355. Nivel árbol, sin giro iz
 
 ## Siguiente paso
 
-**Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(Giros, sección 364)** Pendientes a un lazo de (105,121,183): primero el plano de ⅓, con los elementos 1, h, g³ y hg³; después las potencias 2, 3 y 4. **(En marcha, sin conclusiones)** `origin-25`.
+**Lo primero (viabilidad conjunta, secciones 365 y 366; `flavor-forces`, en marcha).** En M25, c 28, c 5 (A₁), a 58 y b 55 (11/3), a 66 y b 38: ajustar los quarks con F = 0 y D = 0, y **en ese mismo punto** correr las fuerzas con las masas de las parejas de más y calcular los acoplos QQ~d, QLd y u d d de la pareja d ligera. **(Relaciones)** Buscar en otras clases (Z₆-II, Z₃ × Z₆) una cuerda en la que D = 0 apague todo campo con número bariónico sin dejar parejas cargadas sin masa: un programa lineal por cuerda. **(Origen, `four-planes`, en marcha)** Qué cargas, k_Y, familias y masas salen juntas del intercambio de los cuatro planos en una cuerda explícita de cuatro dimensiones. **(Sin supersimetría, `nosusy-sixth`, en marcha)**
+
+Anteriores (28 de diciembre, decimoquinta entrada; las partes de D = 6 y D = 8, aparcadas por orden del dueño): **Lo primero (sin supersimetría, sección 363).** Construir **una** cuerda con giro derecho de orden 6, ángulos (5/6, 5/6, 1/3) y el signo sin supersimetría, en el punto E₆, con un desplazamiento izquierdo de orden 6. Antes de mirar su contenido, calcular los acoplos cúbicos entre dos escalares impares y uno par, con los estados de los tres puntos fijos. Si no se anulan nunca, la opción cae a nivel árbol. **(Relaciones, sección 362; `relations-14`, en marcha)** En a 17: ¿tiene algún subgrupo del grupo de orden 648 que gira las copias un punto fijo con F = D = 0, tres familias y un Higgs? **(Origen, sección 361)** Clasificar por simetrías los desplazamientos de (⅓,⅓) en D = 6 sobre los retículos de 240 raíces, y construir (⅓,½). **(Giros, sección 364)** Pendientes a un lazo de (105,121,183): primero el plano de ⅓, con los elementos 1, h, g³ y hg³; después las potencias 2, 3 y 4. **(En marcha, sin conclusiones)** `origin-25`.
 
 Anteriores (28 de diciembre, decimocuarta entrada): **Lo primero (relaciones, sección 359, sobre papel; `relations-13`, en marcha).** En A₅⁴D₄ a 17, con un Q, tres tipos de u y los tensores hasta cuatro campos: con F = 0 y D = 0, ¿queda y_t/g como función de m_c/m_t? Si queda, hay una igualdad que probar; si no, esta vía da solo desigualdades. Repetir además la comparación con una escala intermedia para los vectores extra. **(Origen, sección 358, `origin-24`, en marcha)** Acotar la parte con masa para que «B ≤ −16 implica caer» sea una demostración, y decidir si en D = 6 el término cúbico es obligado sin supersimetría. **(Origen, `turn-theorem`, en marcha)** Los giros con S < 1 y el cierre de (¼,¼,½). **(Higgs, sección 360)** Un giro que deje suelto a un lazo un campo neutro del que dependa la masa del Higgs.
 

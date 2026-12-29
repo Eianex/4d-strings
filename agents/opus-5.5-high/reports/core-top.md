@@ -196,3 +196,7 @@ R10930 a R10939 quedan libres.
 - El orden seis en espinores del puente de Astra lo da la red si la izquierda no gira (R11029).
 
 **Siguiente paso.** Una pregunta: ¿qué obliga a un giro de orden 3 en el lado de 8 direcciones? Primera prueba concreta: ver si la carga común W, A, Ā (el 3 que ya existe en toda cuerda de 4D con supersimetría a la derecha) y el giro de orden 3 son el mismo 3, usando M1 y M20, que lo tienen de las dos formas, y R9591, que no lo tiene.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- El «una quieta por cada tres giradas» (R10928) es una cuenta correcta dentro de una escritura. La misma cuerda, escrita con otro giro, puede dar otras energías (R11053, R11054).

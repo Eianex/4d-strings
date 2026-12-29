@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: el giro básico de la línea es (0, 1, 1, 2)/6 de una pieza. El 3 solo no basta: deja D = 6. El 2 solo tampoco. El color y la fuerza débil, juntos dentro de un E8, bajan a D = 4 sin usar la diferencia entre materia y antimateria.**
 
+*Corrección del 29-12-2026, integración 61 (`core-anyleft`, R11083):* quien baja a D = 4 es el elemento exp(2πiY), puesto en los dos E8. Con otro elemento el color y la fuerza débil caben separados en D = 6.
+
 # core-three: ¿por qué un giro de tercios?
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11020 a R11031, solo propuestas. Rama `opus-5.5-high/core-three`. Un autor, sin revisar, a nivel árbol. Programa: [core_three.py](../scripts/core_three.py), unos doce segundos; salida en [core_three.txt](../data/core_three.txt). El puente del orden seis en espinores, R2451 y R2454 son de Astra y se citan como suyos.
@@ -27,6 +29,8 @@ La condición es la misma en los tres pasos: **la única energía negativa es la
 5. Quedan 2 como mucho: **D = 4**, si ha de haber espacio.
 
 **Con un solo primo, D = 6 sí cabe.** He calculado las dos cuerdas. Solo con el 3: 432 campos de materia y 188 de fuerza. Solo con el 2: 544 y 300. En ambas la resta es 244, justo lo que exige la gravedad en seis dimensiones. Por eso el 4 necesita **los dos primos a la vez**.
+
+*Corrección del 29-12-2026, integración 61 (`core-anyleft`, R11083):* solo si el elemento es exp(2πiY). Con orden 3 y otra izquierda las dos fuerzas se separan, en D = 6 y en D = 4.
 
 | Enunciado | Tipo | Confianza |
 |---|---|---|
@@ -142,7 +146,7 @@ La última fila es la de «el 2 solo como signo»: con exp(2πiY) da taquión, y
 | 1. 24 vibraciones, 1 manera de cerrar | cuerda cerrada | D = 26 | – |
 | 2. El electrón pide un signo de orden 2: 1 + 2 maneras | espín 1/2 desde compañeros | 24 ÷ 3 = 8, D = 10 | – |
 | 3. El quark no cabe en ese lado | – | la izquierda sigue con 24 | – |
-| 4. Color y fuerza débil separados: exp(2πiY), el 2 y el 3 actúan en los dos lados | H2, H3, sin taquiones | D = 4 | con un solo primo, D = 6; con otra izquierda, M20 y R180 |
+| 4. Color y fuerza débil separados: exp(2πiY), el 2 y el 3 actúan en los dos lados | H2, H3, sin taquiones | D = 4 | con un solo primo, D = 6; con otra izquierda, M20 y R180. *Corregido el 29-12-2026 (R11083): el paso 4 se apoya en que la fuerza débil distingue quark y antiquark a igual mano, con cualquier izquierda* |
 | 5. La parte de orden 3 gira los tres planos: 1 + 3 maneras | que ningún sector de esa parte empiece bajo cero | 24 ÷ (3 × 4) = 2, y el giro (0, 1, 1, 2)/6 con sus cuatro energías | (0, 1, 2, 3)/6 cumple el paso 4 y no el 5 |
 
 **¿Qué 2 es cuál?** El del paso 2 da los compañeros. El del paso 4 es el de la fuerza débil, y es otro. En el giro completo están los dos y el 3.
@@ -181,3 +185,9 @@ La última fila es la de «el 2 solo como signo»: con exp(2πiY) da taquión, y
 R11032 a R11039 quedan libres.
 
 **Siguiente paso.** Atacar H2. Pregunta concreta: tomar el elemento más general que deja color y fuerza débil separados, con tres familias, y ver si alguno admite D = 6 sin taquiones. Si M20 y sus parientes, llevados a D = 6 con el mismo lado izquierdo, tienen siempre un fallo, la cadena dejaría de depender de exp(2πiY). Basta empezar por el elemento izquierdo de M20.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- **`core-one` (R11053, R11054):** «solo la cuerda sin girar está bajo cero, total 1» es una frase sobre la manera de escribir la cuerda. La misma cuerda da total 3, 2 o 12. El cociente, 2, no cambia porque la cuenta es una identidad.
+- La condición da un techo, no una igualdad (R11040). Pedida a los dos lados, (0, 1, 1, 2)/4 desaparece (R11041).
+- La pregunta final de este informe tiene respuesta: el elemento izquierdo de M20 sí admite D = 6 sin taquiones (R11080).

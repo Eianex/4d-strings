@@ -239,3 +239,7 @@ R11012 a R11019 quedan libres.
 **Siguiente paso.** Rehacer la simetría de las copias sin usar los planos: calcular en la escritura (1, 2, 3)/6 sobre E6 las simetrías que dejan quieta la izquierda y ver si vuelve a salir la pareja más la suelta. Si no sale, «2 + 1» era de la escritura y no se puede usar para las masas.
 
 **Mapa.** M48: candidato, con «dos y una» como lectura. M49: candidato, con octetes o tripletes en las lecturas alcanzables.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- Sección 4: las interacciones de las tres escrituras coinciden (R11302, numérico en los generadores; R11303, a mano).

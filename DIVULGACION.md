@@ -1,6 +1,105 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, cuarta entrada): cuando una simetría prohíbe lo que se ha medido
+## Lo último (29 de diciembre, quinta entrada): por qué solo una familia pesa mucho, y por qué la masa del electrón y la vida del protón van juntas
+
+**En una frase.** Hemos encontrado una cuerda, M30, en la que solo pesa mucho una familia por la forma en que gira su espacio oculto; todavía no es nuestro universo, porque las fuerzas no se juntan y el protón se rompería.
+
+### 1. El misterio: tres familias iguales que pesan muy distinto
+
+La materia viene en tres copias. Tienen las mismas cargas y solo cambia la masa. La masa de un quark es
+
+masa = y × 174 GeV,
+
+donde 174 GeV es lo que vale el campo de Higgs en el espacio vacío, e y mide cuánto lo nota ese quark. Para los tres quarks de tipo up:
+
+| quark | masa (GeV) | y = masa / 174 |
+|---|---|---|
+| up | 0,002 | 0,00001 |
+| charm | 1,3 | 0,007 |
+| top | 173 | 1 |
+
+Una y de 1 es un número normal: es lo que da una cuerda cuando un contacto existe. Lo raro son las otras dos. La pregunta es: **¿por qué solo una familia tiene un contacto normal con el Higgs?**
+
+### 2. Lo que pasa cuando los tres planos giran igual
+
+Una cuerda de este tipo tiene diez dimensiones. Vemos cuatro. Las otras seis se agrupan en tres planos muy pequeños, y al doblarlos se los hace girar.
+
+En las cuerdas de antes, cada plano giraba 1/3 de vuelta. Los tres eran iguales, y de cada plano salía una copia del mismo quark. Si las copias son iguales, nada distingue a una de las demás. Es fácil que dos pesen lo mismo, y eso contradice lo medido: el top pesa unas 130 veces más que el charm.
+
+### 3. Lo que cambia con un sexto de vuelta
+
+Ahora dos planos giran 1/6 de vuelta y el tercero gira 1/3 en sentido contrario. La suma sigue siendo cero, y eso es lo que pide la supersimetría:
+
+1/6 + 1/6 − 1/3 = 1/6 + 1/6 − 2/6 = 0.
+
+El tercer plano es distinto desde el principio. **Ya no hay empate.**
+
+Además hay cuerdas que solo se cierran después de girar. Se clasifican por cuántos sextos dan: 1, 2 o 3. Las que no giran llevan un 0. Para que tres partículas se toquen, sus sextos tienen que sumar una vuelta entera, que son 6, o no girar ninguna:
+
+- 2 + 2 + 2 = 6. El contacto puede existir.
+- 1 + 2 + 3 = 6. También.
+- 3 + 3 + 0 = 6. También, pero solo si la que lleva el 0 vive en el tercer plano.
+- 0 + 2 + 2 = 4. No.
+- 0 + 0 + 0. Solo si hay una de cada plano.
+
+En M30, los tres quarks dobles (las piezas que contienen un up y un down) llevan los números **0, 0 y 2**. Los dos ceros viven en los planos iguales, así que no les sirve el tercer caso, y en esta cuerda tampoco encuentran las compañeras que pide el último. El que lleva un 2 sí encuentra pareja: con otro 2 y un Higgs de tipo 2 pesa el quark up; con un 3 y un 1 pesa el down.
+
+Resultado: **un solo up pesado, un solo down pesado y un solo leptón pesado.** No depende de hacia dónde apunte el Higgs. *Calculado con todas las reglas y con los signos exactos.* Para que salga así hemos elegido una simetría, la paridad de materia, entre 34 posibles.
+
+### 4. Las familias ligeras
+
+Las otras dos familias necesitan ayudantes: campos encendidos que se cuelan en el contacto. Cada uno multiplica por lo que vale. En M30 hacen falta entre 6 y 8 para los quarks de tipo up. Pongamos que cada ayudante vale 0,5 (es un ejemplo nuestro, no un resultado):
+
+- con 6: 0,5 × 0,5 × 0,5 × 0,5 × 0,5 × 0,5 = 0,016;
+- con 8: dos veces más por 0,5, y queda 0,004.
+
+El charm pide 0,007, entre los dos. Que quede tan cerca depende de haber puesto 0,5; lo que da la cuerda es el número de ayudantes. Y hay un aviso: si el Higgs se mezcla con otros campos parecidos, basta un solo ayudante y el charm saldría demasiado pesado.
+
+### 5. Lo que le falta a M30
+
+- **Las tres fuerzas.** Deberían tener la misma intensidad a la energía de la cuerda. Fallan entre 2 y 3 unidades cada una, y se toleran 0,3.
+- **El protón.** Dos quarks up, un down y un electrón pueden tocarse sin ninguna ayuda. Eso rompe el protón.
+- **El equilibrio.** Los campos encendidos tienen que quedarse quietos. En M30 solo se ha comprobado con las primeras piezas de la energía, así que no lo contamos.
+
+Por eso la llamamos candidata y no modelo.
+
+### 6. El electrón y el protón, atados
+
+M14, la primera de la lista hasta hoy, tiene el problema contrario. Una de sus simetrías protege al protón por completo, y esa misma simetría deja sin masa al electrón y al muon.
+
+Hay una salida. La supersimetría dice que cada partícula tiene una compañera; como no las vemos, tiene que estar rota y las compañeras deben pesar. Llamemos m a ese peso y M = 4 × 10¹⁷ GeV a la energía de la cuerda. Al romperse, lo que estaba prohibido aparece, pero pequeño.
+
+**El muon.** Su contacto pasa a valer m dividido por la masa de una pareja pesada de leptones. Con m = 10¹¹ GeV y una pareja de 1,6 × 10¹⁴ GeV:
+
+y = 10¹¹ / (1,6 × 10¹⁴) = 0,0006, y la masa es 0,0006 × 174 = **0,1 GeV**. La medida es 0,106.
+
+Bien. Aunque la masa de esa pareja la hemos elegido para que salga.
+
+**El protón.** Para romperlo hacen falta dos contactos. El primero ya estaba, y vale alrededor de 0,7. El segundo estaba prohibido, y ahora vale m / M = 10¹¹ / (4 × 10¹⁷) = 2,5 × 10⁻⁷. La intensidad de la rotura es su producto dividido por m²:
+
+0,7 × 2,5 × 10⁻⁷ / 10²² = 1,8 × 10⁻²⁹.
+
+Los experimentos piden menos de 8 × 10⁻³³. **Se pasa unas 2000 veces.** La vida del protón depende del cuadrado: sale unos cinco millones de veces más corta que el límite medido.
+
+**¿Y si cambiamos m?** Subirla ayuda al protón, pero harían falta 2 × 10¹⁴ GeV, y con la masa medida del Higgs no podemos pasar de unos 5 × 10¹¹. Solo queda un hueco si el primer contacto fuera unas 20 000 veces menor. Habría que elegir unos cinco números a mano para acertar cuatro. Eso es ajustar, no explicar.
+
+Que las dos cosas aparezcan a la vez *se deduce de las cargas*. Los tamaños son *una estimación*, que puede fallar por cien o por mil. Y no pasa en todas las cuerdas.
+
+### 7. La simetría que nos gustaría encontrar
+
+También hemos hecho la pregunta al revés: ¿qué simetría tendría que tener una cuerda para dejar pesar a todas las partículas, mantener ligero al Higgs y cuidar del protón? La más sencilla da a cada partícula de materia **un cuarto de vuelta** y al Higgs, nada. El total permitido para un contacto es media vuelta:
+
+- quark + quark + Higgs: 1/4 + 1/4 + 0 = 1/2. Permitido, y el quark pesa.
+- Higgs + Higgs: 0 + 0 = 0. Prohibido: el Higgs no recibe una masa enorme.
+- los tres quarks que rompen el protón: 1/4 + 1/4 + 1/4 = 3/4. Prohibido.
+
+Los físicos ya la conocían. Hemos probado 217 maneras de tenerla en 113 cuerdas del giro nuevo y no sale en ninguna. M30 tampoco puede tenerla exacta.
+
+### 8. Qué sigue
+
+Añadir a M30 un segundo desplazamiento que cierre la vía del protón sin perder la familia pesada. Hay tres estudios en marcha de los que todavía no contamos nada.
+
+## 29 de diciembre (cuarta entrada): cuando una simetría prohíbe lo que se ha medido
 
 **En una frase.** M1, la segunda cuerda de nuestra lista, queda en reserva: la simetría que la mantiene en equilibrio impide que los quarks se mezclen y deja dos neutrinos sin masa, y las dos cosas contradicen lo que se mide.
 

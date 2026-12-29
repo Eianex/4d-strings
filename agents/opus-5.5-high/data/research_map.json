@@ -1,12 +1,12 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "abierto": 191,
-  "en reserva": 148,
-  "resultado": 108,
+  "abierto": 195,
+  "en reserva": 153,
+  "resultado": 110,
   "descartado": 218,
-  "apartado": 427,
-  "candidato": 5,
+  "apartado": 430,
+  "candidato": 4,
   "fuera de alcance": 20
  },
  "nodes": [
@@ -23,7 +23,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: los que más cerca están son dos candidatos, M14 primero y M2 después, y a los dos les falta algo medido. M1 dejó la lista el 29 de diciembre.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: los que más cerca están son dos candidatos, M30 primero y M2 después, y a los dos les falta algo medido. M1 y M14 dejaron la lista el 29 de diciembre.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -2147,6 +2147,124 @@
    "text": "Las que caen tienen estados ligeros que notan el campo con carga entera; en la que sube, solo con carga 0 o 1/2. Es una lectura de tres casos, no una prueba. No cambia el final de M27, que cae por su Higgs."
   },
   {
+   "id": "sextosusy",
+   "parent": "hetero",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría",
+   "cases": "2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-susy.md",
+    "R10020",
+    "R10021"
+   ],
+   "reason": "Abierta, y es donde se trabaja ahora: un plano es distinto de los otros dos, y por eso puede pesar una sola familia.",
+   "text": "Red E₆⁴ menos un trozo A₂. En la clase anterior los tres planos eran iguales y las copias de cada quark también. La lista está incompleta en tres sitios. Que las fuerzas quepan con masas libres no es un acierto."
+  },
+  {
+   "id": "m30",
+   "parent": "sextosusy",
+   "type": "model",
+   "state": "candidato",
+   "certainty": "calculado con código",
+   "name": "Modelo M30",
+   "cases": "tres familias; k_Y = 3; un up, un down y un leptón pesados; ningún equilibrio resuelto",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-susy.md",
+    "R10021-R10024",
+    "agents/opus-5.5-high/reports/target-symmetry.md",
+    "R10184"
+   ],
+   "reason": "Candidato, y hoy el primero de la lista, porque da una sola familia pesada por su estructura. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido y no tiene equilibrio resuelto.",
+   "text": "Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, apunte a donde apunte el Higgs. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Los puntos probados anulan F solo hasta términos de cinco campos."
+  },
+  {
+   "id": "m31",
+   "parent": "sextosusy",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M31",
+   "cases": "tres familias; k_Y = 3; un up y un leptón pesados",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-susy.md",
+    "R10021",
+    "R10023"
+   ],
+   "reason": "En reserva: da top y tau directos y tiene menos parejas de más que M30, pero sus fuerzas fallan por unas 5 unidades.",
+   "text": "Desplazamiento (0, 18, 23, 8, 15). Un solo juego de números supuestos en la cuenta de las fuerzas."
+  },
+  {
+   "id": "sexotras",
+   "parent": "sextosusy",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Otras dos con un solo quark up pesado",
+   "cases": "k_Y = 11/3; (3, 10, 23, 8, 23) y (3, 10, 105, 8, 8)",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-susy.md",
+    "R10021",
+    "R10023"
+   ],
+   "reason": "En reserva: en la primera la hipercarga falla por unas 15 unidades; en la segunda no se han ajustado las fuerzas.",
+   "text": "La primera da top y tau sin bottom; la segunda, solo top."
+  },
+  {
+   "id": "sexe8",
+   "parent": "sextosusy",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "La misma idea sobre E₈ × E₈ × E₆",
+   "cases": "1137 desplazamientos; 35 con tres quarks dobles netos",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/sixth-susy.md",
+    "R10020"
+   ],
+   "reason": "Apartada: ninguna de sus cuerdas tiene tres familias completas.",
+   "text": "Lista completa de desplazamientos para un solo giro en ese punto."
+  },
+  {
+   "id": "sexz4r",
+   "parent": "sextosusy",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "El cuarto de vuelta exacto en las cuerdas guardadas de esta clase",
+   "cases": "217 medias vueltas en 113 cuerdas; ninguna sirve",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/target-symmetry.md",
+    "R10185-R10189"
+   ],
+   "reason": "Apartado para las guardadas: ninguna media vuelta suya da la simetría buscada con todas las parejas de más pesadas.",
+   "text": "La parte de orden 2 del sexto de vuelta deja quieta la energía W. Haría falta otra media vuelta, que actúe a la vez por los dos lados. No cubre parejas que pesen al romper la supersimetría ni otras redes."
+  },
+  {
+   "id": "sexa2",
+   "parent": "sextosusy",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "no comprobado",
+   "name": "El mismo giro en otro punto del lado derecho, con los planos separados",
+   "cases": "sin construir",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/target-symmetry.md",
+    "R10182",
+    "R10186"
+   ],
+   "reason": "Abierta: en ese punto el plano distinto podría dar la versión con novenos de vuelta sin tocar a las familias.",
+   "text": "Es una conjetura. Falta ver si existe un lado izquierdo que encaje."
+  },
+  {
    "id": "ciclo3",
    "parent": "hetero",
    "type": "class",
@@ -2934,7 +3052,7 @@
     "notes/heterotic-six-a.md",
     "PROGRESS.md"
    ],
-   "reason": "Aquí están los dos candidatos, M14 y M2, y casi todos los abiertos.",
+   "reason": "Aquí están los dos candidatos, M30 y M2, y casi todos los abiertos.",
    "text": "En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto."
   },
   {
@@ -9730,10 +9848,12 @@
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/m1-joint.md",
-    "R10164-R10167"
+    "R10164-R10167",
+    "agents/opus-5.5-high/reports/light-masses.md",
+    "R10226"
    ],
    "reason": "Resultado: ninguna da a la vez dos neutrinos ligeros con masa, quarks que se mezclan y tres familias completas. Por eso M1 deja la lista de candidatos.",
-   "text": "La simetría que mantiene ligero un solo Higgs reparte las familias en clases distintas, y al separarlas borra masas o mezclas. No depende de ningún número sorteado. Deja dos pruebas de un segundo para cualquier otra cuerda, antes de buscar equilibrio: que dos quarks dobles compartan clase, y que puedan pesar dos neutrinos sin que sobre ninguno derecho. Los 80 salen de una lista más larga que no se recorrió entera, y los puntos antiguos de M1 no están en ella. No está calculado qué añadiría romper la supersimetría. Un autor."
+   "text": "La simetría que mantiene ligero un solo Higgs reparte las familias en clases distintas, y al separarlas borra masas o mezclas. No depende de ningún número sorteado. Deja dos pruebas de un segundo para cualquier otra cuerda, antes de buscar equilibrio: que dos quarks dobles compartan clase, y que puedan pesar dos neutrinos sin que sobre ninguno derecho. Los 80 salen de una lista más larga que no se recorrió entera, y los puntos antiguos de M1 no están en ella. Romper la supersimetría sí permite la masa de los dos neutrinos, pero un quark up y un leptón se quedan demasiado ligeros en los 80 (29 de diciembre). Un autor."
   },
   {
    "id": "xC14n25",
@@ -9894,12 +10014,17 @@
    "id": "x40658D",
    "parent": "w13",
    "type": "model",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M14",
    "cases": "14 parejas de más; tres de tipo Q",
    "dates": "27–29 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/m14-vacuum.md",
+    "R10120-R10129",
+    "agents/opus-5.5-high/reports/light-masses.md",
+    "R10220-R10225",
+    "R10227",
     "agents/opus-5.5-high/reports/controlled-sets.md",
     "R8190",
     "R8194",
@@ -9910,14 +10035,14 @@
     "R10062",
     "R10063"
    ],
-   "reason": "Candidato, y hoy el primero de la lista: equilibrio que vale con términos de cualquier longitud, top directo y fuerzas que se juntan. Le faltan el protón y las familias ligeras.",
-   "text": "Código 40658D881442. Sus tres parejas de tipo Q son las que ayudan a unir las fuerzas. Conserva sus tres acoplos directos para el top con la regla completa. De 485 simetrías miradas en cinco modelos, las dos únicas que dejan pesar a las tres familias y quitan la vía rápida del protón son suyas (clases 61 y 69); en ninguna de las dos hay todavía un equilibrio con su materia. Se está mirando cuántas fuerzas de más quedan en ellas y qué parejas no pueden pesar. Le falta también la prueba que ha apartado a M1: si sus quarks pueden mezclarse y si pesan dos neutrinos. Sin conclusiones todavía."
+   "reason": "En reserva: puede proteger al protón del todo, pero entonces el electrón, el muon y dos neutrinos se quedan sin masa, y no se ha encontrado un equilibrio con toda la materia.",
+   "text": "Código 40658D881442. Fue el primero de la lista hasta el 29 de diciembre. Tiene un equilibrio que vale con términos de cualquier longitud, top directo y quarks que se pueden mezclar, pero ahí el protón se rompe muy deprisa. De 485 simetrías miradas en cinco modelos, dos (clases 61 y 69) prometían arreglarlo. La 61 lo hace, y a cambio borra masas; la 69 falla en las dos cosas. Romper la supersimetría devuelve la masa al electrón y al muon, y trae de vuelta la rotura del protón. No está cerrado: hay más simetrías sin mirar."
   },
   {
    "id": "x40658Da",
    "parent": "x40658D",
    "type": "vacuum",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "El equilibrio de 21 campos de M14",
    "cases": "una sola ecuación con términos; energía menor que 10⁻¹¹⁶",
@@ -9930,8 +10055,8 @@
     "R10062",
     "R10066"
    ],
-   "reason": "Candidato como equilibrio: 11 de 14 parejas pesadas, Higgs ligero sin ajustar y un top directo. Como universo falla: el protón se rompería unos 22 órdenes demasiado deprisa.",
-   "text": "Las otras 21 ecuaciones posibles no aparecen nunca: 19 con una prueba de números enteros y 2 según un programa. Los dos números de tres campos que se suponían distintos de cero están ya calculados, y lo son. También lo es el término que rompe el protón: ese fallo es real. Las fuerzas encajan con un fallo de 0,27, pero se han ajustado moviendo 14 direcciones libres: no es una predicción. Quedan dos pares de Higgs ligeros y solo pesa una familia."
+   "reason": "En reserva. Como equilibrio es bueno: 11 de 14 parejas pesadas, Higgs ligero sin ajustar y un top directo. Como universo falla: el protón se rompería unos 22 órdenes demasiado deprisa.",
+   "text": "Las otras 21 ecuaciones posibles no aparecen nunca: 19 con una prueba de números enteros y 2 según un programa. Los dos números de tres campos que se suponían distintos de cero están ya calculados, y lo son. También lo es el término que rompe el protón: ese fallo es real. Las fuerzas encajan con un fallo de 0,27, pero se han ajustado moviendo 14 direcciones libres: no es una predicción. Quedan dos pares de Higgs ligeros, solo pesa una familia y solo un neutrino puede recibir masa."
   },
   {
    "id": "m14z3",
@@ -9948,6 +10073,57 @@
    ],
    "reason": "Apartada: protege al protón, pero siempre quedan sin romper dos fuerzas de tipo eléctrico que la materia sí siente.",
    "text": "En una de las dos clases se quedan además sin masa dos parejas d y una e, con cualquier número de campos encendidos. Mirado por cargas, sin resolver el equilibrio. No cubre las clases 61 y 69, que son simetrías de otro tipo."
+  },
+  {
+   "id": "m14c61",
+   "parent": "x40658D",
+   "type": "condition",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "La clase 61 de M14: protón a salvo, electrón y muon sin masa",
+   "cases": "46 campos; las 14 parejas pueden pesar; ningún conjunto con toda la materia",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m14-vacuum.md",
+    "R10120-R10123",
+    "R10125-R10128"
+   ],
+   "reason": "En reserva: prohíbe las tres vías más peligrosas del protón, pero solo un leptón cargado recibe masa grande, y no aparece un equilibrio con las tres familias y las parejas de color pesadas.",
+   "text": "La razón es una cuenta de cargas: con esta clase de simetría, si pesan todas las parejas de más, alguna masa de las familias tiene que faltar. Entre 489 simetrías de siete cuerdas no hay excepción. Hay dos equilibrios parciales, con 22 y 25 campos: a los dos les queda una pareja de quarks demasiado ligera. Que no haya un conjunto mejor lo dice un programa con decimales, para campos de hasta 0,35: no es una demostración."
+  },
+  {
+   "id": "m14c69",
+   "parent": "x40658D",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "La clase 69 de M14",
+   "cases": "44 campos; rangos 2, 2 y 1",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/m14-vacuum.md",
+    "R10120",
+    "R10121"
+   ],
+   "reason": "Apartada: deja sin masa un quark up, uno down y dos leptones, y además no protege al protón.",
+   "text": "Se mide por cargas, así que vale con cualquier número de términos."
+  },
+  {
+   "id": "masaproton",
+   "parent": "x40658D",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La masa del electrón y la vida del protón, atadas",
+   "cases": "una potencia de la masa de las supercompañeras para las dos; 348 simetrías de siete cuerdas",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/light-masses.md",
+    "R10220-R10225",
+    "R10228"
+   ],
+   "reason": "Resultado: en M14 lo que da masa al electrón y al muon al romper la supersimetría abre también la rotura del protón, y al mismo orden.",
+   "text": "Que las dos aparezcan juntas es una cuenta de cargas. Los tamaños son estimaciones, inciertas en cien o mil veces. Queda una ventana estrecha si se eligen a mano unos cinco números, para acertar cuatro: es un ajuste. No vale para toda cuerda: de 348 simetrías, cuatro esquivan el choque más directo."
   },
   {
    "id": "x40658Db",
@@ -10037,6 +10213,22 @@
    "text": "Con hasta cuatro campos por masa no puede pasar de 11. Sus fuerzas sí encajarían si todas las parejas pesaran lo adecuado, así que podría volver con términos más largos."
   },
   {
+   "id": "x16379c1",
+   "parent": "x16379E",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "16379E con otra simetría: solo le falta un quark down",
+   "cases": "40 campos; tres condiciones de sobra",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/light-masses.md",
+    "R10229"
+   ],
+   "reason": "Abierto: por cargas pueden pesar todos los quarks up, todos los leptones cargados y dos neutrinos, pero le sobran tres condiciones para tener equilibrio con todos los campos encendidos.",
+   "text": "Es la mejor de 348 simetrías de siete cuerdas en esa cuenta. Dos vías lentas del protón siguen permitidas. La pregunta pendiente es corta: si alguna parte de sus 40 campos tiene menos condiciones que incógnitas."
+  },
+  {
    "id": "x6B1129",
    "parent": "w13",
    "type": "model",
@@ -10092,6 +10284,43 @@
    ],
    "reason": "Resultado, y guía: con tres familias con masa y las mezclas medidas, toda simetría exacta que cambie la energía y tenga orden hecho de 2 y 3 prohíbe las cinco vías del protón.",
    "text": "Pide además neutrinos con masa y nada ligero de más. Entre 2 y 5 familias, solo con tres existe también la protección de una simetría corriente. Es una coincidencia que encaja, no una explicación del tres: usa solo órdenes de 2 y 3, supersimetría y un par de Higgs. Ningún modelo nuestro lo realiza todavía en un equilibrio completo, y ninguna de las 1169 elecciones de Higgs con todas las masas en M1, M2 y M4 permite las mezclas medidas con una simetría exacta. En los giros de orden 3 más sencillos se ha hecho la lista completa y tampoco se cumple. En A₂³ sin media vuelta es imposible, y cabe en una línea: tres pasos del reloj son cero, el Higgs pide que cuatro también lo sean, y entonces uno lo es. Astra ha revisado la regla con su propio cálculo y se mantiene. Avisa de que prohibir esas vías en la energía no hace estable al protón."
+  },
+  {
+   "id": "z4rmeta",
+   "parent": "protontres",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La simetría que haría falta: un cuarto de vuelta para la materia",
+   "cases": "siete niveles de hipercarga; órdenes hasta 12",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/target-symmetry.md",
+    "R10180",
+    "R10181",
+    "R10183",
+    "R10184"
+   ],
+   "reason": "Resultado: la simetría más pequeña que protege al Higgs y al protón sin quitar masas da un cuarto de vuelta a toda la materia, nada a los Higgs y cambia el signo de la energía W.",
+   "text": "Es la que ya se conocía en la bibliografía. Lo nuevo aquí es la tabla: sale lo mismo en los siete niveles de hipercarga mirados. Es un objetivo, no un modelo: M6 la tiene limpia y no tiene equilibrio con ella. Una prueba de segundos: si queda una fuerza oculta pura de tipo E₆, SO(10), SU(2) o SU(4), no puede ser exacta. M30 tiene un E₆."
+  },
+  {
+   "id": "novenos",
+   "parent": "protontres",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una versión con solo el tres: novenos de vuelta",
+   "cases": "solo con k_Y = 2 o 3; 47 hipercargas de siete modelos, ninguna",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/target-symmetry.md",
+    "R10182",
+    "R10190",
+    "R10191"
+   ],
+   "reason": "Abierta: existe en el papel sin partículas ligeras de más, y ninguna cuerda mirada la tiene.",
+   "text": "Usa solo el primo 3 y no trata igual a quarks y leptones. Habría que girar un tercio un plano en el que no vivan las familias."
   },
   {
    "id": "preciop",
@@ -22800,7 +23029,7 @@
   {
    "a": "m1clases",
    "b": "x40658D",
-   "label": "la prueba que le toca ahora"
+   "label": "pasa la de los quarks y falla la de los neutrinos"
   },
   {
    "a": "m1clases",
@@ -22821,6 +23050,66 @@
    "a": "planotaq",
    "b": "m27",
    "label": "sus dos parejas, una sube y otra cae"
+  },
+  {
+   "a": "sextosusy",
+   "b": "sexto",
+   "label": "el mismo giro, con supersimetría"
+  },
+  {
+   "a": "m30",
+   "b": "m31",
+   "label": "la hermana sin bottom directo"
+  },
+  {
+   "a": "m30",
+   "b": "z4rmeta",
+   "label": "no puede tenerla exacta: le queda un E₆ oculto"
+  },
+  {
+   "a": "z4rmeta",
+   "b": "z4e",
+   "label": "los dos que la tienen limpia"
+  },
+  {
+   "a": "z4rmeta",
+   "b": "relsu5",
+   "label": "la salida: la masa del Higgs prohibida"
+  },
+  {
+   "a": "sexz4r",
+   "b": "z4rmeta",
+   "label": "la simetría que se buscaba"
+  },
+  {
+   "a": "novenos",
+   "b": "sexa2",
+   "label": "dónde podría salir"
+  },
+  {
+   "a": "novenos",
+   "b": "wmenosy",
+   "label": "los modelos donde se probó"
+  },
+  {
+   "a": "masaproton",
+   "b": "m1clases",
+   "label": "en M1 falla por otra cosa"
+  },
+  {
+   "a": "masaproton",
+   "b": "x16379c1",
+   "label": "la que esquiva el choque"
+  },
+  {
+   "a": "m14c61",
+   "b": "relacion",
+   "label": "de aquí sale la cuenta"
+  },
+  {
+   "a": "m14c61",
+   "b": "masaproton",
+   "label": "qué pasa al romper la supersimetría"
   }
  ]
 }

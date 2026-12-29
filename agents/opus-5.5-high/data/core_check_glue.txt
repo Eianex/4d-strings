@@ -1,0 +1,92 @@
+h = 060 + 330 third block sign 1 phase 0
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 1 fields 602 net 558 cubic anomaly 0.0 trace 0.0
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'SU(2)+SU(2)') (3, 'COMMON') (30, 27) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'E6+SU(3)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(6)', 'E6+SU(3)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'SU(2)+SU(2)') 3 (15, 12) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 516, 0: 318, 3: 48, 6: 8, (3, 'COMMON'): 8}
+h = 060 + 330 third block sign -1 phase 0
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 1 fields 602 net 558 cubic anomaly 0.0 trace 0.0
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'SU(2)+SU(2)') (3, 'COMMON') (30, 27) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'E6+SU(3)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(6)', 'E6+SU(3)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'SU(2)+SU(2)') 3 (15, 12) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 516, 0: 318, 3: 48, 6: 8, (3, 'COMMON'): 8}
+h = 006 + 303 third block sign 1 phase 0
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 1 fields 602 net 558 cubic anomaly 0.0 trace 0.0
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'SU(2)+SU(2)') (3, 'COMMON') (30, 27) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'E6+SU(3)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(6)', 'E6+SU(3)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'SU(2)+SU(2)') 3 (15, 12) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 516, 0: 318, 3: 48, 6: 8, (3, 'COMMON'): 8}
+h = 006 + 303 third block sign -1 phase 0
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 1 fields 602 net 558 cubic anomaly 0.0 trace 0.0
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'SU(2)+SU(2)') (3, 'COMMON') (30, 27) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'E6+SU(3)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(6)', 'E6+SU(3)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'SU(2)+SU(2)') 3 (15, 12) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 516, 0: 318, 3: 48, 6: 8, (3, 'COMMON'): 8}
+lattice from the glue, no h:
+shifts of order six with the third E6 whole and 6g in the lattice: 1704450  with the energies: 417
+  signature ("['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)']", 692) found 54 times; one computed, V in weights of each block x 6: [[0, 0, 0, 0, 0, 3], [0, 0, 0, 0, 0, 3], [0, 0, 0, 0, 0, 0], [0, 0], [0, 0]]
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)', 'SU(6)'] U(1) 0 fields 692 net 612 cubic anomaly 0.0 trace 0.0
+    8 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (30, 30) exotic 12 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {0: 232, None: 516, 6: 32, 12: 40, 24: 16}
+  signature ("['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)']", 602) found 108 times; one computed, V in weights of each block x 6: [[0, 0, 0, 0, 0, 3], [0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0], [0, 6]]
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 1 fields 602 net 558 cubic anomaly 0.0 trace 0.0
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'E6+SU(6)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(3)', 'SU(2)+SU(2)') 3 (30, 27) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'E6+SU(3)') 3 (7, 4) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(6)', 'E6+SU(3)') 3 (9, 6) exotic 2 light neutral field moves colour copies, weak copies (False, False)
+    8 ('E6+SU(6)', 'SU(2)+SU(2)') 3 (15, 12) exotic 6 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 516, 0: 318, 3: 56, 6: 8}
+  signature ("['E6', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)']", 584) found 36 times; one computed, V in weights of each block x 6: [[0, 0, 0, 0, 0, 3], [0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0], [2, 2], [2, 2]]
+  group ['E6', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 6 fields 584 net 580 cubic anomaly 4116.0748 trace 203.6468
+    48 ('E6+SU(3)', 'E6+SU(3)') 3 (8, 5) exotic 4 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {None: 288, 0: 150, 3: 48, 6: 16, 12: 8}
+  signature ("['E6', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(4)']", 392) found 18 times; one computed, V in weights of each block x 6: [[0, 0, 0, 0, 1, 2], [0, 0, 2, 0, 0, 0], [0, 0, 0, 0, 0, 0], [2, 2], [2, 2]]
+  group ['E6', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(4)'] U(1) 6 fields 392 net 376 cubic anomaly 0.0 trace 0.0
+    16 ('E6+SU(3)', 'E6+SU(2)') 3 (3, 0) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    128 ('E6+SU(3)', 'E6+SU(3)') 3 (3, 0) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(3)', 'E6+SU(4)') 3 (6, 3) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    16 ('E6+SU(3)', 'SU(2)+SU(3)') 3 (3, 0) exotic 3 light neutral field moves colour copies, weak copies (False, True)
+    16 ('E6+SU(3)', 'SU(3)+SU(4)') 3 (9, 6) exotic 9 light neutral field moves colour copies, weak copies (False, True)
+    16 ('SU(3)+SU(3)', 'E6+SU(2)') 3 (3, 0) exotic 3 light neutral field moves colour copies, weak copies (True, False)
+    all readings at levels (2, 2), families: {0: 252, None: 244, 3: 208, 6: 128, 9: 32, 12: 16}
+  signature ("['E6', 'SO(8)', 'SU(3)', 'SU(3)', 'SU(6)']", 458) found 108 times; one computed, V in weights of each block x 6: [[0, 0, 0, 2, 0, 0], [1, 0, 0, 0, 1, 0], [0, 0, 0, 0, 6, 0], [0, 0], [0, 0]]
+  group ['E6', 'SO(8)', 'SU(3)', 'SU(3)', 'SU(6)'] U(1) 3 fields 458 net 458 cubic anomaly 870.852 trace 58.7878
+    all readings at levels (2, 2), families: {None: 308, 0: 146, 2: 8}
+  signature ("['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)']", 512) found 54 times; one computed, V in weights of each block x 6: [[0, 0, 1, 0, 0, 0], [0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 6, 0], [0, 0], [0, 0]]
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)', 'SU(3)'] U(1) 2 fields 512 net 504 cubic anomaly 0.0 trace 0.0
+    128 ('E6+SU(3)', 'E6+SU(3)') 3 (5, 2) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    64 ('E6+SU(3)', 'SU(3)+SU(3)') 3 (5, 2) exotic 7 light neutral field moves colour copies, weak copies (False, True)
+    64 ('SU(3)+SU(3)', 'E6+SU(3)') 3 (5, 2) exotic 7 light neutral field moves colour copies, weak copies (True, False)
+    16 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (12, 12) exotic 12 light neutral field moves colour copies, weak copies (False, False)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (18, 18) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    16 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (30, 30) exotic 12 light neutral field moves colour copies, weak copies (False, False)
+    8 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (36, 36) exotic 0 light neutral field moves colour copies, weak copies (False, False)
+    64 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (20, 13) exotic 13 light neutral field moves colour copies, weak copies (False, False)
+    all readings at levels (2, 2), families: {0: 1212, None: 576, 3: 256, 6: 256, 18: 128}
+  signature ("['E6', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)']", 404) found 36 times; one computed, V in weights of each block x 6: [[0, 0, 2, 0, 0, 0], [0, 1, 0, 1, 0, 1], [0, 0, 0, 0, 0, 0], [0, 3], [2, 2]]
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(3)', 'SU(3)', 'SU(3)'] U(1) 5 fields 404 net 384 cubic anomaly 0.0 trace 0.0
+    24 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (12, 12) exotic 4 light neutral field moves colour copies, weak copies (True, False)
+    96 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (8, 8) exotic 12 light neutral field moves colour copies, weak copies (True, True)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') 0 (9, 9) exotic 10 light neutral field moves colour copies, weak copies (True, False)
+    24 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (12, 4) exotic 12 light neutral field moves colour copies, weak copies (False, True)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (6, 2) exotic 11 light neutral field moves colour copies, weak copies (False, True)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (6, 2) exotic 11 light neutral field moves colour copies, weak copies (True, True)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (8, 4) exotic 15 light neutral field moves colour copies, weak copies (True, True)
+    48 ('SU(3)+SU(3)', 'SU(2)+SU(2)') None (9, 1) exotic 12 light neutral field moves colour copies, weak copies (True, True)
+    all readings at levels (2, 2), families: {0: 420, 2: 192, 4: 192, None: 360}
+  signature ("['E6', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)']", 440) found 3 times; one computed, V in weights of each block x 6: [[0, 1, 0, 1, 0, 1], [0, 1, 0, 1, 0, 1], [0, 0, 0, 0, 0, 0], [2, 2], [2, 2]]
+  group ['E6', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)', 'SU(2)'] U(1) 8 fields 440 net 408 cubic anomaly 0.0 trace 0.0
+    all readings at levels (2, 2), families: {0: 240}

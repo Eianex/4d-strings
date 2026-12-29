@@ -2,6 +2,10 @@
 
 # SIXTH-LATTICES: otras redes para el giro 1/6
 
+> **Nota (integración 55, 29 de diciembre de 2026).** **Corregido.** (1) «Dos cuerdas pasan las dos pruebas» vale para la primera búsqueda; con otras paridades y más rangos pasan nueve (R10385, [forces-filter.md](forces-filter.md)). (2) El m_S de M34, 7·10¹⁰ GeV, suponía masas libres; con las que obligan D = 0 y F cúbica es 1,3·10⁹ GeV como mucho, y con las estimadas las fuerzas no se juntan (R10427, R10428, [m34-base.md](m34-base.md)). **M34 pasa a la reserva.** (3) Hay dos cuerdas con dos grupos ocultos que pasan los filtros uno a uno, no a la vez (R10388, R10389).
+
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10280 a R10292. A, B y C se llaman **M33, M34 y M35**; M33 y M34 son candidatas, sin vacío. Recontado desde los datos: 254, 205 y 162 cuerdas; 20 con fuerzas, 59 con paridad, 2 con las dos. El m_S máximo de las tres sale igual con `m32_forces.py`. **Precisión:** la fila «parejas extra [Q, u, d, e]» no lo cuenta todo. A y B tienen además dos parejas con color de hipercarga 1/6, que cuentan en las fuerzas. Y a la intensidad donde se juntan las fuerzas de A (1/α de 20 a 26) haría falta un grupo oculto de número de Coxeter 7 o más, no de 3 a 5 (R10302).
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10280 a R10292. Rama `opus-5.5-high/sixth-lattices`. Sitio 3. Una sola persona autora, sin revisar.
 
 ## 1. Resultado

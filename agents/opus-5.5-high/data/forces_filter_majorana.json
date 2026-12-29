@@ -1,0 +1,55 @@
+{
+ "string": [
+  17,
+  0,
+  33,
+  25,
+  24,
+  3
+ ],
+ "parities with cubic top, D = 0 and no extra U(1)": 128,
+ "of them with no Majorana mass at any order": 4,
+ "those": [
+  {
+   "neutrinos with a Majorana mass": 0,
+   "charges outside the real span": 0,
+   "terms": 108,
+   "terms outside the cone": 108,
+   "distance of -A and of A": [
+    0.0,
+    24.6235
+   ]
+  },
+  {
+   "neutrinos with a Majorana mass": 0,
+   "charges outside the real span": 0,
+   "terms": 108,
+   "terms outside the cone": 108,
+   "distance of -A and of A": [
+    0.0,
+    24.6235
+   ]
+  },
+  {
+   "neutrinos with a Majorana mass": 0,
+   "charges outside the real span": 0,
+   "terms": 108,
+   "terms outside the cone": 108,
+   "distance of -A and of A": [
+    0.0,
+    24.6235
+   ]
+  },
+  {
+   "neutrinos with a Majorana mass": 0,
+   "charges outside the real span": 0,
+   "terms": 108,
+   "terms outside the cone": 108,
+   "distance of -A and of A": [
+    0.0,
+    24.6235
+   ]
+  }
+ ],
+ "least neutrinos in the others": 6
+}

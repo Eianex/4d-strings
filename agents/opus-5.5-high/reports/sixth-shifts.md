@@ -2,6 +2,8 @@
 
 # SIXTH-SHIFTS: M30 y M31 con un desplazamiento más
 
+> **Nota (integración 54, 29 de diciembre de 2026).** Registrado como R10200 a R10210. La «cuerda 7/3» se llama **M32**. **Su primera línea y su apartado 11 quedan superados por [m32-vacuum.md](m32-vacuum.md):** M32 pasa a la reserva; M30 sigue de candidata, detrás de M33 (M34 cayó a la reserva en la integración 55; [sixth-lattices.md](sixth-lattices.md)). **Corregido.** (1) El balancín de M32 no está permitido: ese término N N es una masa de Dirac (R10362). (2) Sus fuerzas se juntan solo con supercompañeras de hasta 8·10⁶ GeV (R10367). (3) «u u d e desde 2 vevs» es el mínimo entre todas las copias, no entre los quarks ligeros. Las cuerdas 1 a 5 no admiten 10⁹ GeV (R10369). Recontado desde los datos: 164, 867, 166 y 582 cuerdas con tres familias, y 143 y 27 roturas de E₆.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10200 a R10210 (R10211 a R10219 libres). Rama `opus-5.5-high/sixth-shifts`. Un autor, sin revisar.
 
 **Notación.** M30 es S1 de `sixth-susy` (desplazamiento 0, 23, 37, 3, 15); M31 es S3 (0, 18, 23, 8, 15). «Giro»: (1/6, 1/6, 1/3) en los tres planos internos. W: superpotencial; K: potencial de Kähler. «Vev»: valor de un campo neutro en el vacío. «Pareja extra»: materia de más, fuera de las tres familias. «Exótica»: materia con carga fraccionaria, que un grupo oculto tiene que confinar. t: simetría R de orden 3 definida en la sección 3. «Rangos (1, 1, 0)»: un up, un down y ningún leptón con masa a primer orden. Las listas [Q, u, d, e, H] son el número de copias extra de Q, u, d y e, y el de parejas de Higgs. C: número de Coxeter de un grupo (N para SU(N), 12 para E6).

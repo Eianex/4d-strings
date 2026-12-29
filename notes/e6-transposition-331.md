@@ -7235,7 +7235,7 @@ Informe: `nosusy-flipped.md`. Continúa la sección 375 y **corrige R10009**.
 Informe: `sixth-susy.md`. Continúa la sección 371. **M30** = (0, 23, 37, 3, 15) (S1 en el informe); **M31** = (0, 18, 23, 8, 15) (S3). «S1» a secas sigue siendo el vacío de T3.
 
 - **Listas (R10020).** E₈ × E₈ × E₆: 1137 desplazamientos, 341 con SU(3) × SU(2), 35 con tres Q netos, **0** con tres familias. N(E₆⁴) − A₂: 15 906 → 6503 → **2592** con tres familias → 936 con Q espejo y Higgs → 564 con k_Y ≤ 11/3. En pares (V, Y): 1225 → 1012 → 969 con D = 0 → 583 con fuerzas a masas libres → 25 con up cúbico → 12 con paridad. *Cortes:* 949 V con búsqueda de Y truncada, 416 con direcciones libres.
-- **Rango uno (R10021).** Tipos cúbicos posibles: U₁U₂U₃, T₁T₂T₃, T₂T₂T₂, T₃T₃U₃. Rangos (u, d, e), con signos exactos y cualquier dirección del Higgs: M30 **(1, 1, 1)**, M31 (1, 0, 1), (3, 10, 23, 8, 23) (1, 0, 1), (3, 10, 105, 8, 8) (1, 0, 0). En M30, Q = {U₁, U₂, T₂}: up por T₂T₂T₂, down por T₂T₃T₁. La paridad es una elección (1 de 34); con otra sale (1, 2, 1). *Repetido al integrar.*
+- **Rango uno (R10021).** Tipos cúbicos posibles: U₁U₂U₃, T₁T₂T₃, T₂T₂T₂, T₃T₃U₃. Rangos (u, d, e), con signos exactos y para una dirección genérica del Higgs (corregido en la sección 386): M30 **(1, 1, 1)**, M31 (1, 0, 1), (3, 10, 23, 8, 23) (1, 0, 1), (3, 10, 105, 8, 8) (1, 0, 0). En M30, Q = {U₁, U₂, T₂}: up por T₂T₂T₂, down por T₂T₃T₁. La paridad es una elección (1 de 34); con otra sale (1, 2, 1). *Repetido al integrar.*
 - **Órdenes (R10022).** Todas las parejas pesan a orden finito; up ligeros a 6–8 vevs, down a 4–7, y a **uno** si H_u se mezcla. QQQL con los Q ligeros, 13 o más. μ con 6.
 - **Fuerzas (R10023, *heuristic*).** 17 direcciones con D = 0 y masas atadas a los mismos vevs: (−2,2; 2,4; 3,2) a 1/α = 4,5. Coeficientes supuestos desde cuatro campos; búsqueda local.
 - **Protón (R10024).** u u d e con cero vevs. Ninguna Z₃ gauge prohíbe a la vez QQQL y u u d e en M30 ni en M31.
@@ -7341,9 +7341,165 @@ Informe: `dilaton-target.md`. Extiende R10184 y **corrige la lectura de R10266**
 
 **Vacíos buenos: ninguno.**
 
+## 386. R10320 a R10324: los acoplos cúbicos de M30
+
+Informe: `m30-couplings.md`. Continúa la sección 379 y **corrige R10021**.
+
+- **Segundo motor (R10320, *numerical*).** 448 de 448 campos, 640 de 640 cúbicos, rangos (1, 1, 1). Comparte con el primero el cambio del giro por ρ/6, comprobado con las trazas de seis potencias sobre el 78. De 66 paridades de su lista: 36 dan (1, 1, 1), 4 (1, 2, 1), 26 sin top. *Repetido al integrar.*
+- **Todo cúbico vale ± g (R10321, *symbolic*).** Con el giro como desplazamiento, todo estado es una exponencial pura. W = g Σ ± ABC; la norma sale de W = √2 g f Φ₁Φ₂Φ₃ con f = 1/√2. A nivel árbol y en la escala de la cuerda: y_t, y_b, y_τ ≤ g; y_b² + y_τ² ≤ g², porque b usa H_d 154, 155 y τ usa 324, 325. Medido: y_t/g₃ de 0,52 a 0,90.
+- **Bottom (R10322).** En S1a, S1b y S1c los H_d 154 y 155 pesan por términos de cuatro campos con coeficiente exacto no nulo: b sin masa hasta cuatro campos; t y τ, hasta g.
+- **Enlace (R10323).** H_u 129: λ v302 (v372 H155 + v136 H324,5), con |λ| = 12,5123 en los dos. y_b/y_τ ≤ |v136|/|v372|; D = 0 lo deja libre. **b/τ no predicho.**
+- **2 + 1 (R10324).** Dos Q son copias de un estado en los dos planos iguales; no hay u ni H_u sin torcer.
+
+## 387. R10340 a R10343: direcciones de M30 con t, b y τ en un solo Higgs
+
+Informe: `m30-direction.md`.
+
+- **Base de las copias (R10340).** Con un plano por cambio de imagen, 108 términos de cuatro neutros en vez de 291; coinciden uno a uno con la regla fina de R10203.
+- **Conjuntos (R10341, *numerical*).** D = 0, sin U(1) de más, F = 0 término a término hasta seis campos. D4 (19 campos): t, b, τ a orden 0, μ a orden 10, siguiente pareja a 5. D2 (20): 0, 1, 0; μ a 13. **No son vacíos:** quedan términos de siete y ocho campos.
+- **Muestra (R10342).** 100 conjuntos: 34 con μ tres órdenes o más por encima de la siguiente pareja; 18 con t, b, τ a orden 0; los dos a la vez, uno. μ no está prohibida.
+- **Protón (R10343).** u u d e entre los up ligeros: orden 5 en D4, 1 en D2. En D4 el up no pesa hasta orden 12 ni una pareja Q hasta 16.
+
+## 388. R10200 a R10210: un desplazamiento más sobre M30 y M31
+
+Informe: `sixth-shifts.md`. Continúa R10267. **M32** es allí «la cuerda 7/3».
+
+- **Todo a la izquierda (R10200, *symbolic*).** Un desplazamiento que conmuta con el giro equivale a cambiar la red izquierda.
+- **Listas (R10201, R10202).** Tres familias: 164 y 867 desde M30 (órdenes 2 y 3), 166 y 582 desde M31. *Cortes:* color y SU(2) de la madre intactos; a orden 3, además, un up cúbico; 7–9 % de búsquedas de Y truncadas.
+- **Z₃ R exacta (R10203).** Rotaciones derechas de orden 3 que conmutan con el giro y giran W. u u d e de M30, de 268 a 96 términos: sigue abierto. **Completa R10024.**
+- **R8260 no se traslada (R10204).** Rangos (3, 3, 3), todo en W y μ desde K: 1248 elecciones en M30, 1158 en M31. Un solo neutrino de balancín. Qué hipótesis falla, sin mirar.
+- **Límite de t (R10205, *symbolic*).** Suma de las tres l + h = 2 (mod 3): no se pueden prohibir QQQL, u u d e, udd, QLd y μ en W y conservar Majorana. Supone nada más sin masa con color o carga débil.
+- **E₆ (R10207).** SU(5) × SU(2) en 143, SU(3)³ en 27. Grupo oculto sin materia: solo E₆ o SO(10).
+- **Balance (R10206, R10208 a R10210).** Ninguna pasa todo. La mejor, M32: k_Y = 7/3, sobra [1Q, 0u, 4d, 4e, 8H], SU(3) × SU(4) enteros con D = 0.
+
+## 389. R10344 a R10346 y R10360 a R10369: M32, en reserva
+
+Informe: `m32-vacuum.md` (y `m30-direction.md`, sección 6). **Supera el veredicto de `sixth-shifts` sobre M32.**
+
+- **Motor (R10360, R10361).** 324 de 324 campos, 268 de 268 cúbicos. De 117 términos de cuatro neutros, 108 finitos y 9 redefiniciones. *Repetido al integrar.*
+- **Fuerzas (R10367, *numerical*, un lazo sin umbrales).** Fallo ≤ 0,5 solo con m_S ≤ 8·10⁶ GeV, con todas las masas libres; 6,4 a 10¹¹ GeV. El sector oculto pide 10⁹–5·10¹¹ y el protón ≳ 10¹¹ (R10366), *heuristic*.
+- **Filtro n_c = 2n_Q + n_u + n_d (R10368).** Mínimo a m_S = 10¹¹ GeV: 3,8; 7,4; 9,3; 10,5 para k_Y = 5/3, 7/3, 3, 11/3. Necesario, no suficiente. M32 tiene 6; M30, 24.
+- **Lista corta (R10369).** m_S máximo: n.º 1 a 5, de 10⁶ a 1,2·10⁸; n.º 8, 4·10⁹; n.º 6 y 7, 9,5·10¹¹; M30, 8,6·10¹¹, a 10¹¹ solo con 1/α de 1 a 4.
+- **B − L (R10362, R10363).** La paridad es parte de una B − L sin anomalía que todo neutro par conserva: U(1) de más y ningún Majorana. 888 paridades, 30 patrones: los 14 que conservan el top cúbico dejan un U(1); los otros 16 lo pierden.
+- **Familia pesada (R10364, R10365).** Tres conjuntos con D = 0 y t, b, τ en un Higgs; F = 0 sin resolver. y_b = g, b/τ de 2,4 a 6 (medido, 0,59–0,77).
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M30 | candidato, detrás de M33 y M34 (sección 390) | R10321, R10341; la frenan u u d e (R10343) y su E₆ |
+| M32 | en reserva | R10363, R10367 |
+| M31 | en reserva | sin cambios |
+| hijas SU(5) × SU(4) y SU(6), n.º 4 y 5 | en reserva | R10369: m_S ≤ 1,2·10⁸ GeV |
+| n.º 6, 7 y 8 | en reserva | tres o dos up a primer orden; μ en W en la 8 |
+| S1a, S1b, S1c de M30 | apartados como descripción de la tercera familia | R10322 |
+| D2 y D4 de M30 | en reserva | no son vacíos |
+
+## 390. R10280 a R10292: el giro 1/6 en otras redes; M33, M34 y M35
+
+Informe: `sixth-lattices.md` (cuerdas A, B y C). **M33** = N(D₄⁶) − A₂, V = (18, 15, 22, 45, 56, 3), k_Y = 5/3. **M34** = N(A₅⁴D₄) − A₂, (34, 3, 419, 254, 12), 31/15. **M35** = misma red, (41, 2, 262, 179, 1), 41/15.
+
+- **Listas (R10280, R10281, *numerical*).** 195 838 desplazamientos en N(A₂¹²), 152 123 en N(D₄⁶), 248 655 en la parte con SU(5) oculto de N(A₅⁴D₄). Un solo up, sin cargas sueltas y k_Y ≤ 3,05: 320 + 404 + 322; con D = 0 y todo con masa, 254 + 205 + 162 = 621. *Sin probar:* k_Y > 3,05 (3435 cuerdas), Y con direcciones libres.
+- **2 + 1 (R10282, R10283).** El reparto es del giro; que pese **un** up, una regla de cada cuerda. Q y u en el par de planos iguales y H_u solo: dos up iguales. **Precisa la sección 379.**
+- **Fuerzas y paridad (R10284 a R10286).** 20 pasan con m_S = 10⁹ GeV; 59 tienen paridad con top cúbico, sin U(1) de más y con Majorana; las dos cosas, **M33 y M34**.
+
+| | M33 | M34 | M35 |
+|---|---|---|---|
+| extra [Q, u, d, e] | [0, 0, 3, 0] | [0, 0, 6, 2] | [0, 0, 8, 3] |
+| otras parejas con color (Y = 1/6) | 2 | 2 | 0 |
+| n_c; mínimo a 10⁹ GeV | 5; 2,6 | 8; 4,3 | 8; 6,1 |
+| m_S máximo (GeV) | 1,1·10¹¹ | 7·10¹⁰ | 10⁷ |
+| 1/α a m_S = 10⁹ GeV | 20–26 | 10–18,5 | no se juntan |
+| rangos cúbicos (u, d, e) | (1, 0, 0) | (1, 1, 0) | (1, 1, 0) |
+| u u d e; QQQL directos | > 14 en 45 de 54; 4 | 1; 3 | 2; 2 |
+| ocultos enteros | SU(2)⁴ | SU(5) × SU(2)² | SU(5) × SU(3) |
+
+- *Al integrar:* m_S máximo y ventanas de 1/α con `m32_forces.py`, otro programa: coinciden. Las dos parejas de color con carga fraccionaria cuentan en n_c y no están en la lista [Q, u, d, e] del informe.
+- **Protón de M33 (R10287).** Abierto el intercambio de d pares: QQd̄ sin vevs, QLd con uno.
+- **Acoplo (R10292, *heuristic*).** Ninguna pasa además la carrera de la sección 385. En M33, 1/α de 20 a 26 pide C ≥ 7 (R10302) y solo quedan SU(2). A M34 le falta el compañero del SU(5). M35 (R10288) la pasa y falla en las fuerzas.
+- **Z₄ᴿ exacta (R10289, R10290).** En dos hipercargas de (17, 1, 22, 86, 82, 0), N(D₄⁶), k_Y = 3. Una sin D = 0; otra con un U(1), nueve parejas sin masa y fuerzas a 12,7. **R10189 queda para N(E₆⁴).**
+- **Hipercargas (R10291).** La búsqueda de `sixth_susy` pierde soluciones (2 de 25).
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M33 | candidato, el primero | R10286; sin vacío; μ permitida, d pares, acoplo sin fijar |
+| M34 | candidato, el segundo (**en reserva desde la sección 391**) | R10286; además u u d e con un vev |
+| M35 | en reserva | R10288 |
+| las otras 74 que pasan una sola prueba | en reserva | R10284, R10285 |
+| las dos con Z₄ᴿ exacta | apartadas | R10290 |
+
+**Orden de los filtros, desde hoy.** Fuerzas con m_S ≥ 10⁹ GeV; paridad con top cúbico que no deje U(1) de más; dobletes de b y τ en un mismo Higgs; después, vacío.
+
+**Vacíos buenos: ninguno.**
+
+## 391. R10420 a R10430: M34, en reserva; B + L gauge
+
+Informe: `m34-base.md`. Continúa la sección 390 y **corrige R10286**.
+
+- **Segundo motor (R10420, *numerical*).** 328 de 328 campos, 254 de 254 cúbicos, todos ± g (624 identidades). A cuatro campos, regla fina y coeficiente exacto coinciden: 23 de 23 neutros, 2 de 2 en μ, 15 de 15 en parejas d; diez productos con intercambio sin masa, sin calcular. *Repetido al integrar.*
+- **Color obligado (R10426).** Seis valores dan masa cúbica a parejas con color (130, 133, 134, 314, 323, 324). Con los seis apagados, D = 0 tiene solución y D = 0 con F cúbica no (programa entero, sin certificado). El mayor tiene X ≥ 0,25: casi 10¹⁷ GeV. «F = 0» es aquí que ningún término cúbico quede solo.
+- **Fuerzas (R10427, R10428).** Con esa pareja pesada y el resto libre, m_S ≤ 5·10⁸, 1,3·10⁹, 4·10⁹ y 9·10⁹ GeV si B + L se rompe a 10¹⁰, 10¹², 10¹⁴ y 10¹⁶ GeV. Con las masas de los órdenes (*heuristic*), fallo de 8,5 a 23 en 1/α para m_S ≥ 10⁹ GeV.
+- **B + L (R10421 a R10423).** 44 de 46 valores pares neutros la respetan; 85 lleva −2 y 198, +2; D = 0 pide |v₈₅| = |v₁₉₈| = v. Sin anomalías: las de las familias las compensan tres parejas (1,2)₀ y seis de carga ±½, sin masa hasta que se rompe. u u d e pide 198; QQQL, 85. M_R = g v₁₉₈.
+- **Límite, visto al integrar (R10430, *numerical*).** B + L no ve los términos con ΔB = −ΔL: u d d L H_u está permitido desde tres valores con 85 y 198 apagados (770 de 1134 elecciones hasta seis; u u d e y QQQL, ninguna). Lleva un H_u de más: v_H/M_s ≈ 3·10⁻¹⁶ (*heuristic*). Sin mirar su versión por intercambio.
+- **Relación (R10429, *heuristic*).** (amplitud por u u d e o QQQL) × m_ν = κ y_ν² v_H²/(g M_s²), sin v. κ e y_ν sin calcular. v elegido. Encontrado en M34: no es una ley.
+- **Higgs y d (R10424).** Hasta ocho valores, los 518 monomios de μ(49, 165) con el 115 son 115 por los de la masa de (192, 94).
+- **Conjuntos A y X (R10425).** 18 valores, D = 0, sin U(1) salvo B + L, sin término F solo hasta cuatro campos; μ a orden 8 y 7. **No son vacíos.**
+- **M32 (R10364 a R10366).** Tiene un U(1) anómalo (D = 0 pide ΣX p = −A/12) y sus puntos usaron 0: a repetir. Veredicto igual (R10363, R10367). M30 no lo tiene: traza 8·10⁻¹³.
+
+## 392. R10380 a R10392: la regla de las fuerzas y la prueba de la U(1)
+
+Informe: `forces-filter.md` (candidatas 1, 2 y 3 = **M36, M37 y M38**).
+
+**Regla (R10380, *symbolic*; un lazo, sin umbrales, masas libres).** Con l = ln(M/m)/2π y p = w + ⅔c − y,
+
+Σ p·l = A₂ + ⅔A₃ − A_Y + (k_Y − 5/3)/α.
+
+p: Q +4; (1,2)₀ +1; (3,1) de Y = 1/6, +½; d, H 0; u, e −2; singlete de carga q, −2q². Quedan aparte las condiciones de color y débil. Amplía R9187, R9189 y R10368. *Los ocho valores, rehechos a mano al integrar; el fichero de datos, igual byte a byte.*
+
+- **U(1) (R10383, *symbolic*).** Ninguna de más si y solo si las cargas de los campos encendibles, Y y las raíces sin romper tienen rango completo.
+- **Majorana (R10392, *numerical*, al integrar).** Lo anterior **no** implica que LLH_uH_u esté permitido. Con U(1) anómalo, ΣX p = −A/12 mete −A en el cono de los campos encendidos y no +A. En M37, 4 de 128 paridades lo prohíben a todo orden: la carga está en el espacio generado y fuera del cono. El programa mira los neutrinos aparte; las listas valen.
+- **Pasan (R10384, R10385).** 15 cuerdas de `sixth-shifts`, M30 incluida, y nueve de `sixth-lattices`. **Corrige R10286 («exactamente dos») y R10292.** Hasta 400 paridades por cuerda; N(A₂¹²), 800 de 5956.
+
+| | M36 | M37 | M38 |
+|---|---|---|---|
+| V en N(D₄⁶) − A₂, k_Y = 5/3 | (17, 0, 9, 54, 26, 1) | (17, 0, 33, 25, 24, 3) | (18, 0, 37, 63, 110, 3) |
+| extra [Q, u, d, H, e] | [0, 0, 5, 7, 0] | [0, 1, 4, 5, 1] | [0, 0, 9, 9, 0] |
+| (1,2)₀ / (3,1) de Y = 1/6 | 4 / 4 | 6 / 2 | 8 / 0 |
+| m_S máximo, masas libres (GeV) | 2,8·10¹¹ | 5,6·10¹¹ | 4·10¹² |
+| rangos cúbicos (u, d, e) | (1, 1, 1) | (1, 0, 1) | dos up |
+| primer obstáculo | t y b en Q distintos | sin b cúbico; órdenes y masas con paridades distintas | R10389 |
+
+- **Dos grupos ocultos (R10388, R10389, *heuristic*).** M38 y (18, 0, 37, 78, 56, 3) conservan SU(4) × SO(8), pero los (1,2)₀ que ayudan llevan carga de SO(8): m_S de 10⁶ a 10⁷ GeV. **Condición nueva: las parejas que ayudan, neutras bajo lo que condensa.**
+- **M33 (R10390, R10391).** 1/α ≥ 19,75 a m_S = 10⁹ GeV no casa con C de 3 a 5 (*heuristic*).
+
+## 393. R10240 a R10246: W → −W en el punto A₂³ con un giro 1/6
+
+Informe: `z4r-build.md`. Es la clase A₂³ (R6475, R6520, R7380) sin el segundo giro; **corrige `target-symmetry`**, que la daba por no construida.
+
+- **Existe (R10240).** 28 297 clases de desplazamientos con SU(3) y SU(2) en 20 de 23 redes; 28 257 con media vuelta que las conserva.
+- **No sale limpia (R10241, R10242).** 1838 con tres familias, 229 casos con k_Y ≤ 11/3; 207 examinados, **0** con materia ¼, Higgs 0 y parejas con masa de W. 19 mueven el marco del Modelo Estándar y 3 quedan sin decidir.
+- **Por qué (R10243, *symbolic*, condicional).** De los tres puntos fijos de T4, la media vuelta cambia dos entre sí: sus clases difieren en ½. Son 51 casos. Con una copia por plano (108), d o L falla siempre.
+- **Cinco con familias iguales (R10244).** Sobran dobletes de clase ½, que no sirven de Higgs (¼ + ¼ + ½ ≠ ½). Falta un par de clase 0.
+- **M6 (R10246).** Ningún campo de más o de menos equilibra su cuenta: es una lectura de R7442, sin cálculo nuevo.
+- **Sin mirar:** redes 17, 19 y 20; 3666 desplazamientos cuya media vuelta cambia los planos 1 y 2; 373 búsquedas de Y cortadas.
+
+| clase o cuerda | estado | motivo |
+|---|---|---|
+| M33 | candidato, el primero | R10390; falta la prueba de R10426 |
+| M34 | **en reserva** (era candidato) | R10427, R10428 |
+| M36, M37 | abiertos | R10386, R10387; masas libres |
+| M38 y su casi gemela | en reserva | R10389 |
+| B + L gauge rota por un par de valores | abierto | R10421, R10430 |
+| A₂³ con un solo giro 1/6 | en reserva | R10242; el informe decía apartado, pero el choque es con una petición nuestra |
+| las cinco con familias iguales | abiertas | R10244 |
+
+**Vacíos buenos: ninguno.**
+
 ## Siguiente paso
 
-**Lo primero (`sixth-shifts`, `sixth-lattices` y `z4r-build`, en marcha, sin conclusiones).** En cada lista, por este orden y en segundos por cuerda: factores ocultos con su nivel, C y T; el filtro de la sección 385; con `hidden_scale_groups.string`, si toda la materia del grupo mayor puede pesar con D = 0 y los dos grupos enteros; después W → −W y rango uno. Fuerzas (`hidden_scale_window.py`, con el C₁ de la cuerda) solo para lo que pase. **(M30 con E₆ → SU(3)³, libre)** ¿A qué orden aparece el primer término de W hecho solo de vevs? Hacen falta de 9 a 12. **(Si vuelve el giro 1/3, libre)** La 27, clase de 48 campos, con `charges_first_sizes.py`. **(16379E18B17C, carácter 1, libre)** ¿Hay una parte de sus 40 campos con cuenta cero o positiva? **(Nivel 3, libre)** Doblete y triplete del Higgs en sectores distintos y μ prohibida (R10082). **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
+**Lo primero (M33; `m33-base`, en marcha, sin conclusiones).** La prueba de R10426 (`m34_colour.py`) en M33: ¿obligan D = 0 y F cúbica a que pese una pareja con color (las tres d o las dos de Y = 1/6)? Si sí, repetir sus fuerzas con esa pareja pesada. **(Las 24; `colour-24`, en marcha, sin conclusiones)** La misma cuenta en M36, M37 y las demás. **(B + L; `b-plus-l`, en marcha, sin conclusiones)** Qué cargas dan la relación de la sección 391, con el límite de R10430, y en qué cuerdas la anomalía la compensa materia con color. **(Las cinco de R10244; `z4r-shift`, en cola)** Un desplazamiento más de orden 3 y el mismo examen, pidiendo un par de dobletes de clase 0. **(M37, libre, minutos)** Órdenes y masas con una misma paridad. **(M36, libre)** Orden de la mezcla de Q 253/254 con 87. **(M32, libre, solo si alguien vuelve a ella)** Puntos con ΣX p = −A/12.
+
+Anteriores (29 de diciembre, séptima entrada): **Lo primero (M33; `m33-base`, en marcha, sin conclusiones).** Dos cuentas sin resolver el vacío: (1) ¿hay un subconjunto de campos con D = 0 que deje fuera QQd̄ o QLd y mantenga con masa las tres parejas d y las dos de color con Y = 1/6? (2) ¿Puede quedar entero su SU(4), con otra de las 64 paridades o menos campos? Si las dos fallan, M34. **(`forces-filter`, en marcha, sin conclusiones)** Los dos filtros a las listas de `sixth-shifts`, M30 y M31. **(`z4r-build`, en marcha, sin conclusiones)** **(N(A₅⁴D₄), libre)** Color y A₂ quitado en otros sitios: SU(3) × SU(5) con k_Y < 2,1, lo que le falta a M35. **(N(E₆⁴), libre)** Repetir los 949 desplazamientos cortados con `sixth_lattices_charge.h`. **(R8260, libre, corta)** Qué hipótesis deja de valer con k_Y = 3 (R10204).
+
+Anteriores (29 de diciembre, sexta entrada): **Lo primero (`sixth-shifts`, `sixth-lattices` y `z4r-build`, en marcha, sin conclusiones).** En cada lista, por este orden y en segundos por cuerda: factores ocultos con su nivel, C y T; el filtro de la sección 385; con `hidden_scale_groups.string`, si toda la materia del grupo mayor puede pesar con D = 0 y los dos grupos enteros; después W → −W y rango uno. Fuerzas (`hidden_scale_window.py`, con el C₁ de la cuerda) solo para lo que pase. **(M30 con E₆ → SU(3)³, libre)** ¿A qué orden aparece el primer término de W hecho solo de vevs? Hacen falta de 9 a 12. **(Si vuelve el giro 1/3, libre)** La 27, clase de 48 campos, con `charges_first_sizes.py`. **(16379E18B17C, carácter 1, libre)** ¿Hay una parte de sus 40 campos con cuenta cero o positiva? **(Nivel 3, libre)** Doblete y triplete del Higgs en sectores distintos y μ prohibida (R10082). **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
 
 Anteriores (29 de diciembre, quinta entrada): **Lo primero (M30; `sixth-shifts`, en marcha).** Sobre M30 y M31, los desplazamientos de orden 2 y 3 que conmutan con el giro; en cada uno, tres familias, rango uno, parejas e y d, y orden de u u d e, QQQL, udd, QdL y μ; fuerzas solo para lo que pase. **(M30, libre, segundos)** `powers()` de `light_masses_classes.py` sobre sus clases. **(Simetría; `z4r-build`, en marcha)** Giros izquierdos que casen con el punto A₂³ de la derecha a ángulos (1/6, 1/6, −1/3). **(A₂³ guardadas; `charges-first`, en marcha)** Sin conclusiones. **(16379E18B17C, carácter 1, libre)** ¿Hay una parte de sus 40 campos con cuenta cero o positiva? Programa entero de `m14_vacuum_search.py`. **(Nivel 3, libre)** Doblete y triplete del Higgs en sectores distintos y μ prohibida (R10082). **(c 5, libre)** Un origen para la masa de los estados de carga ±½. **(M26, libre)** Los cocientes N8/S1 en G2F6, G4F4 y H1H7.
 

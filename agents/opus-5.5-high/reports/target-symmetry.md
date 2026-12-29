@@ -2,6 +2,8 @@
 
 # TARGET-SYMMETRY: la simetría que debe sobrevivir, y de dónde puede salir
 
+> **Nota (integración 55, 29 de diciembre de 2026).** **Corregido.** El «punto A2³ sin construir» de los apartados 4 y 6 es la clase A2³ ya registrada (R6475, R6520, R7380) sin su segundo giro. La izquierda que casa existe, y también la media vuelta con W → −W; ninguna de las 207 cuerdas examinadas tiene la simetría limpia (R10240 a R10244, [z4r-build.md](z4r-build.md)).
+
 > **Nota (integración 53, 29 de diciembre de 2026).** R10184 miraba solo grupos ocultos de nivel 1 con color de nivel 1. La regla para los demás niveles es R10305: con color de nivel 2, ningún grupo oculto puro de nivel 1 convive con la simetría exacta ([dilaton-target.md](dilaton-target.md)).
 
 > **Nota (integración 52, 29 de diciembre de 2026).** Registrado como R10180 a R10192. La simetría A es un **resultado**, no un modelo «vivo». M6 sigue **apartado** con ella, porque le sobra una ecuación (R7442). S1 y S3 se llaman ahora M30 y M31. Repetidos al integrar `target_symmetry_algebra.py` y `target_symmetry_right.py`: mismos números. `sixth-susy` ya está integrada.

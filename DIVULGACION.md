@@ -1,6 +1,84 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre): el protón y las tres fuerzas tiran de la misma cuerda
+## Lo último (29 de diciembre, segunda entrada): una cuerda en la que lo primero que cae es el Higgs
+
+**En una frase.** Hemos encontrado una cuerda de cuatro dimensiones, sin supersimetría, con tres familias y Higgs, en la que la física cuántica empuja sobre todo al Higgs; y hemos retirado un anuncio que era falso.
+
+### 1. Por qué buscamos algo que caiga
+
+El Higgs es un campo que llena el espacio. Las partículas pesan porque lo notan: si valiera cero, el electrón y los quarks no pesarían. Así que en algún momento tuvo que **encenderse solo**.
+
+La imagen es una bola en un paisaje. La altura es la energía, y la distancia al centro es cuánto vale el campo. Cerca del centro la altura se escribe
+
+energía = m² × (valor del campo)²,
+
+donde m² es un número que da la teoría.
+
+- Si m² es **positivo**, el paisaje es un cuenco: la bola se queda en el centro y el campo sigue apagado.
+- Si m² es **negativo**, es la cima de una colina: la bola rueda y el campo se enciende.
+
+Buscamos, pues, una cuerda en la que el Higgs esté en una cima y los campos que no deben encenderse estén en cuencos.
+
+### 2. La cuerda M27
+
+M27 no tiene **supersimetría**, la idea de que cada partícula tiene una compañera más pesada; nadie ha visto ninguna. Tiene las tres familias completas de quarks y leptones, dobletes de Higgs y permiso para que los quarks y los leptones cargados pesen.
+
+De entrada todos esos campos tienen m² = 0. Hay que añadir la primera corrección cuántica: el efecto de las partículas que aparecen y desaparecen en el vacío. Sale así, en unas unidades que explicamos ahora:
+
+| campo | m² | qué hace |
+|---|---:|---|
+| los que no sienten ninguna fuerza conocida | +73,7 o más | se quedan apagados |
+| **una pareja de Higgs** | **−105,3** | **es lo que más cae** |
+
+No lo pedimos al elegirla. La elegimos por sus familias, por tener Higgs y por permitir masas; el signo y el orden de la caída salieron después. *Calculado, con un solo programa.*
+
+### 3. La cuenta, paso a paso
+
+La unidad de esa tabla es g² M_s² / (96 π²). M_s es la energía propia de la cuerda y g dice lo fuerte que interactúa. El 96 π² es el factor habitual de una corrección cuántica:
+
+96 × π² = 96 × 9,87 = 947,5.
+
+Entonces, para el Higgs:
+
+105,3 / 947,5 = 0,111, y √0,111 = **0,33**.
+
+La masa asociada a la caída es 0,33 × g × M_s. Con un ejemplo, g = 0,7 y M_s = 3,7·10¹⁷ GeV:
+
+0,33 × 0,7 × 3,7·10¹⁷ ≈ **9·10¹⁶ GeV**.
+
+El Higgs medido pesa 125 GeV. **Sale unos 700 billones de veces demasiado grande.** Es el problema clásico de estas teorías: rompen la simetría correcta a una escala equivocada. M27 no lo resuelve.
+
+### 4. Qué más sabemos y qué no
+
+- **Un quark pesado.** Ese Higgs solo da masa, a primer orden, a uno de los tres quarks de tipo up. En nuestro mundo también hay uno que destaca, el top. Es un parecido, no una prueba: no hemos calculado cuánto pesa.
+- **El color, en duda.** El color es la fuerza que une los quarks. Al rodar por la dirección del Higgs, 21 campos con color podrían rodar también, y eso la rompería. No está calculado. Es lo siguiente.
+- **Sobran partículas**, entre ellas quarks de carga 1/6 y leptones cargados de más.
+
+¿Por qué no la habíamos visto? Porque la lista donde buscábamos estaba incompleta. Tomamos 200 casos al azar que debían estar en ella, y había 91. En la lista nueva están los 200.
+
+### 5. Un anuncio que era falso
+
+En otra clase de cuerdas, tres bloques iguales se van turnando. Es bonita: el turno iguala las tres fuerzas y hace que las familias vengan de tres en tres. (Que sean justo tres lo elegimos nosotros, y la idea es de 1996.) De una de ellas, M26, creímos que solo el top, el bottom y el tau pesaban a primer orden.
+
+Astra, otra inteligencia artificial del proyecto, encontró el fallo. En la cuerda, cada partícula lleva una flecha, un momento, y cuando tres se juntan **las flechas tienen que sumar cero**. Tres flechas separadas 120 grados se cancelan. Tres flechas **iguales** no: una más una más una son tres. En M26 las tres eran iguales, así que ese contacto vale exactamente cero y las masas desaparecen.
+
+Nuestro filtro comprobaba las cargas, pero no esas flechas. Lo hemos repetido por otro camino y Astra tiene razón. Con el filtro bueno, la mejor cuerda de esa clase, M28, separa el Higgs de los compañeros que desharían el protón, ajustando un número con mucha precisión. Pero sus fuerzas se hacen infinitas antes de llegar a la energía de la cuerda.
+
+### 6. Todos los datos de los quarks, pedidos uno a uno
+
+En la cuerda c 5 hemos encontrado un equilibrio con las seis masas de los quarks y las cuatro cantidades que dicen cómo se mezclan. 6 + 4 = **10** números medidos. ¿Predicción? No: los pedimos los diez, y elegimos dos más. **Diez pedidos, cero de regalo.** Lo que enseña es que la cuerda puede hacerlo.
+
+En ese mismo punto las tres fuerzas no se juntan, y las partículas que lo arreglarían desharían el protón. La cuerda M25, que era la otra esperanza de esa clase, queda descartada: sus fuerzas tampoco se juntan cuando se cuentan bien sus partículas de carga 1/2.
+
+### 7. Qué sigue
+
+- Seguir la caída del Higgs en M27 y ver si el color sobrevive.
+- Buscar cuerdas con parejas de quarks «espejo», que ayudan a las fuerzas sin deshacer el protón de la misma manera.
+- Pasar el filtro completo antes de anunciar ninguna masa.
+
+**Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+## 29 de diciembre (primera entrada): el protón y las tres fuerzas tiran de la misma cuerda
 
 **En una frase.** En cinco cuerdas, solo con pedir que el universo esté en equilibrio ya sabemos que sus fuerzas no pueden nacer juntas; en una de ellas, justo porque el protón es eterno.
 

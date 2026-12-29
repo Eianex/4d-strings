@@ -5334,3 +5334,59 @@ def test_r9760_r9899_stored_data_of_integration_48():
     for name in (*reports, "turn-theorem", "origin-21"):
         text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
         assert "ntegración 48" in text
+
+
+def test_r9840_r9978_stored_data_of_integration_49():
+    """Integration 49: M27 without supersymmetry, the level-3 cycle, quark fit of c 5."""
+    import math
+    from pathlib import Path
+
+    # R9843 to R9849
+    six = _stored("nosusy_sixth")
+    assert six["search"]["strings"] == 263258 and six["search"]["net three"] == 105
+    assert [six["census"][k]["alone: three families"] for k in ("e6four", "six220", "six111")] == [
+        39,
+        4,
+        86,
+    ]
+    assert six["census"]["even"]["chain: no odd scalar"] == 1
+    model = next(r for r in six["shifts"] if r["i"] == [14, 76, 94, 1])
+    assert model["weyl"] == 604 and model["anomaly"] < 3e-12
+    slopes = {d["set"]: d["slope"] for d in six["candidate"]["directions"]}
+    assert round(slopes["singlets"], 1) == 73.7 and round(slopes["all"], 1) == -105.3
+    assert round((-slopes["all"] / (96 * math.pi**2)) ** 0.5, 2) == 0.33
+    assert round(six["control 105"]["least slope"], 1) == -80.2
+    # R9910 to R9918
+    cycle = _stored("four_planes_cycle")
+    assert (cycle["level_matched"], cycle["stats"]["models"]) == (297, 891)
+    nets = {eval(k): n for k, n in cycle["nets"].items()}
+    assert all(k[1] % 3 == 0 for k in nets) and sum(nets.values()) == 891
+    assert nets[("families", 3)] + nets[("families", -3)] == 240
+    parity = _stored("four_planes_parity")["net_quark_doublets"]
+    assert sum(parity.values()) == 2 * 3820 and all(int(k) % 2 == 0 for k in parity)
+    # R9971: right-moving momentum in the 25 spectra
+    sweep = _stored("m26_sweep")
+    assert len(sweep) == 25 and all(x["exact"] < x["old"] for x in sweep)
+    assert [x["group"][0] for x in sweep if x["exact"] == 0] == ["E6_3"]
+    # R9932, R9934, R9936
+    forces = _stored("flavor_forces_forces")
+    tied = forces["confining groups (flavor_forces_confine.py)"]
+    lost = {(x["case"], x["kind"]) for x in tied if x["error 0.3"]["best"] is None}
+    assert lost == {("A5^4D4 c", 45), ("A7^2D5^2 a", 58), ("A7^2D5^2 b", 55)}
+    assert all(x["gain available minus needed, best 1/a"] < -10 for x in tied if "gain" in str(x))
+    assert float(_stored("flavor_forces_points")["quarks"]["sum of squares"]) < 1e-50
+    # R9970 and its control, and the point of R9973
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    env = os.environ | {"PYTHONPATH": "."}
+    for script, said in (
+        ("m26_labels.py", "32 survive"),
+        ("m26_control.py", "|a - b| = 1.4610"),
+        ("m26_s122.py", "F and D vanish in closed form"),
+    ):
+        run = subprocess.run(
+            [sys.executable, script], cwd=scripts, env=env, capture_output=True, text=True
+        )
+        assert run.returncode == 0 and said in run.stdout, run.stdout[-2000:] + run.stderr[-2000:]
+    for name in ("four-planes", "relations-16", "asym-planes-2", "turn-theorem", "m25-paper"):
+        text = (scripts.parent / f"reports/{name}.md").read_text(encoding="utf8")
+        assert "ntegración 49" in text

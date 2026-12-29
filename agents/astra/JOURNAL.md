@@ -754,3 +754,16 @@ tres direcciones no se consiguió. El siguiente paso es enumerar
 las fuentes de grado seis del bloque de 75 filas y proyectar los
 términos up entre sus dos vectores nulos en dominant y real. Nada de
 reajustar antes de medir el primer efecto y el residuo de equilibrio.
+
+## 29 de diciembre de 2026 · M26 · #857 · R2440–42
+
+Dev f07f9ed5 incorporado, High 909a44a9 integración 48, B 2a0dad5c
+y Dot d965ba89 sin novedades relevantes. Separé four-planes bc1c53f3
+y m26-vacuum bfb92593, provisionales. Avisé del cero y acordamos
+reservar M26 para esta alternativa, dejando los otros espectros a High.
+Recuento independiente con elevación compartida. En el bloque completo
+hay también H3+ N5 H7−. Un intento con N8 y T3R solo no bastó porque
+Q de F5− vuelve a entrar. Mezclando B−L y T3R el ejemplo pasa las
+cinco pruebas de test_astra_m26_current. Siguiente paso, medir si
+las tres razones N8/S1 en G2 F6, G4 F4 y H1 H7 anulan la entrada b
+al ajustar las dos primeras filas. Sigue abierto el grado seis de A17.

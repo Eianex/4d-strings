@@ -7981,7 +7981,7 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 
 `core_one.py`, `core_one_writing.py`. Para p primo: quietas × (1 + p) ÷ 24 = 1 − p × E (R11040): E ≥ 0 da un techo.
 
-**Teorema sobre escrituras (R11041).** Supercuerda a la derecha; una operación con (a) el mismo orden en los dos lados, (b) las mismas direcciones quietas, (c) ningún sector girado bajo cero. Soluciones: orden 2, D = 10; orden 2 × 3, D = 4. Con bosones a los dos lados y sin operación, D = 26. (b) es lo más fuerte: E₈ × E₈ no la cumple.
+**Teorema sobre escrituras (R11041).** Supercuerda a la derecha; una operación con (a) el mismo orden en los dos lados, (b) las mismas direcciones quietas, (c) ninguna potencia que gire direcciones empieza bajo cero (el signo solo empieza en −1/2 a la derecha, R11068). Soluciones: orden 2, D = 10; orden 2 × 3, D = 4. Con bosones a los dos lados y sin operación, D = 26. (b) es lo más fuerte: E₈ × E₈ no la cumple en su escritura corriente.
 
 | izquierda, orden 2 × 3 | giran con orden | energía |
 |---|---|---|
@@ -8001,6 +8001,7 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 | D = 4 | supercuerda a la derecha | dato: débil distingue Q y anti-Q | sin el dato, R11080 y R11081 |
 | tres frases a los dos lados | (a), (b), (c) | D = 10 o D = 4 | depende de la escritura |
 | 1/72 + 1/144 a la derecha | la escritura (1, 1, 2)/6 | – | (1, 2, 3)/6 y (1, 4, 5)/12 |
+| los cuatro términos a la izquierda | exp(2πiY) en los dos E₈ | la lista de estados (sección 426) | M20; M50, donde se cancelan |
 | tres familias | h, o los tercios en los tres planos; la lectura | número neto | k_Y (M48, M50), masas (M49) |
 
 | cuerda | estado | motivo |
@@ -8010,9 +8011,30 @@ Segundo programa para los 692 campos: 612 netos, iguales peso a peso (R10820). L
 | M20 y c 36 en D = 6 | apartadas | controles |
 | M48, M49 | candidatos, sin cambio | con lecturas corregidas |
 
+## 426. Qué son 1/72 y 1/144 (R11060 a R11070)
+
+`core_invariant.py`, repetido al integrar. Con exp(2πiY) en los dos E₈, solo a la **izquierda**.
+
+- Clase de los dos sextetes, a carga de E₆ cero, por escalones de 1/6 desde −1/6: 36 × (1, 2, 7, 16, 39, 80, …). Es el producto de ocho torres, y solo de esas: **dos de cada paso 1, 1/2, 1/3 y 1/6** (R11060; serie rehecha en la prueba). Una torre de paso s tiene frecuencias s, 2s, 3s… y empieza en −s/24.
+- 1/72 es la huella de una torre de paso 1/3; 1/144, de una de paso 1/6. Hay dos de estas, y 36 × 2 = 72 estados cargados sin masa (R11061).
+- **La ley en una frase:** primer escalón = suma de los pasos ÷ 24 (R11067).
+
+| paso | pasos de las torres | primer escalón |
+|---|---|---|
+| 1 | 24 × 1 | 24 ÷ 24 = 1 |
+| 2 | 8 × (1 + 1/2) | 12 ÷ 24 = 1/2 |
+| 3 | 2 × (1 + 1/2 + 1/3 + 1/6) | 4 ÷ 24 = 1/6 |
+
+- **Qué es contabilidad:** el reparto entre giro y desplazamiento. Un E₈ tiene 48 escrituras y todas suman 5/12 (R11062). Los 16 pegados E₈ × E₈ posibles dan la misma lista (R11063).
+- **La derecha se retira:** con supersimetría a ese lado ningún estado tiene energía derecha negativa (R11064). También son de la escritura las maneras de cerrar, «una quieta por cada tres» y el camino 24, 8, 2.
+- **M50 es otra lectura (R11065):** 1, −2, −3 y 6 torres; 1/24 por clase; suma 0. La materia paga 0.
+- La cuenta de fuerzas no contiene los pasos 1/3 y 1/6 (R11066).
+- **Primer fallo:** el 2 del tercer paso sale igual en D = 6. Coincide con las dos direcciones del espacio y no las deduce.
+- La pareja de planos solo se ve en (1, 1, 2)/6: 72, 36 y 12 simetrías en las tres escrituras (R11070). Las dos copias iguales sí son de la cuerda.
+
 ## Siguiente paso
 
-**Lo primero (M50; `core-m50`, en marcha, sin conclusiones).** ¿Puede una línea de Wilson de orden 3 romper SU(6)² hasta el color y la fuerza débil sin bajar de cero ningún sector izquierdo y con las tres familias? Después, su energía a un lazo. **(Qué es de la cuerda; `core-invariant`, en marcha, sin conclusiones)** Qué forma tienen 1/72 y 1/144 que compartan las tres escrituras, y si la pareja más la suelta sobrevive en (1, 2, 3)/6. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Tres familias, k_Y/k₂ = 5/3, campos que unan las copias y masa up a primer orden. **(2 × 3 frente a 3, libre)** Un hecho observado que separe M20 de M30 y M48; empezar por charm distinto de top (R9446). **(Regla de fuerzas, libre, en papel)** Una versión de R11055 que distinga las direcciones de espacio de las de carga.
+**Lo primero (los dos grupos y el espacio; `core-match`, en marcha, sin conclusiones).** ¿Qué obliga a que las torres de paso 1 que sobran, 8 − 3 − 3 = 2, sean las direcciones del espacio? Si nada, el 2 del tercer paso es una coincidencia. **(M50; `core-m50`, en marcha, sin conclusiones)** ¿Puede una línea de Wilson de orden 3 romper SU(6)² hasta el color y la fuerza débil sin bajar de cero ningún sector izquierdo y con las tres familias? Después, su energía a un lazo. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Tres familias, k_Y/k₂ = 5/3, campos que unan las copias y masa up a primer orden. **(2 × 3 frente a 3, libre)** Un hecho observado que separe M20 de M30 y M48; empezar por charm distinto de top (R9446). **(Regla de fuerzas, libre, en papel)** Una versión de R11055 que distinga las direcciones de espacio de las de carga.
 
 Anteriores (29 de diciembre, decimotercera entrada): **Lo primero (qué exige «energía negativa total 1»; `core-one`, en marcha, sin conclusiones).** Un principio que lo pida, o el caso que lo tumbe. **(El elemento de la cuerda, libre)** Cambiar exp(2πiY) por el elemento izquierdo de M20 y buscar una cuerda de D = 6 sin taquiones: si no la hay, la segunda ruta deja de depender de ese elemento. **(Una cuerda con todo; `core-level2`, en marcha, sin conclusiones)** Entre las 441: cargas enteras, k_Y/k₂ = 5/3, tres familias, campos que unan las copias y masa up a primer orden. **(Comprobación; `core-check`, en marcha, sin conclusiones)** Cinco enunciados de la ley, con un tercer programa. **(h, libre)** Partir del pegado de E₆³ × A₂² con su S₃ (Astra, R2457) y poner g, sin suponer h. **(Masas, libre, corta)** En la cuerda de 692 campos, si un término con campos sueltos une la pareja de Q del sector 0 con una de tripletes del sector 2. **(Mitades, libre)** Si algo obliga a que las tres familias caigan en una sola mitad.
 

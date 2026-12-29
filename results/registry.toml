@@ -52149,7 +52149,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = []
-assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "IMPOSED: that turn and type change together; it is an identity, not yet a law", "rule rechecked by hand: 1/24 -> (2) 1/48 -> (3) 1/144, and 1/24 -> (3) 1/72", "one author, one code, unreviewed", "2026-12-29, integration 60: the literal (1 + 3) does not need this change of type: in the turn 1/3 the boson 1/24 gives 1/72 and its partner 1/144 (R10928)"]
+assumptions = ["exact fractions, one side of the string, free antiperiodic fields; run again while integrating", "IMPOSED: that turn and type change together; it is an identity, not yet a law", "rule rechecked by hand: 1/24 -> (2) 1/48 -> (3) 1/144, and 1/24 -> (3) 1/72", "one author, one code, unreviewed", "2026-12-29, integration 60: the literal (1 + 3) does not need this change of type: in the turn 1/3 the boson 1/24 gives 1/72 and its partner 1/144 (R10928)", "2026-12-29, integration 61: a rule for free fields; on the right side of a string the four terms depend on the writing (R11003), on the left they are read in the count of states (R11060)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/core-order3.md", "agents/opus-5.5-high/scripts/core_order3.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -52845,7 +52845,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R7921"]
-assumptions = ["IMPOSED: superstring on the right, cycles on the left, turn (0,1,1,2)/6, six compact directions, the lattice", "FIRST FAILURE: g^3 has right vacuum 0, so the 2 that brings fermions is not the 2 of the generator", "one author, one code, unreviewed", "run again while integrating: same output"]
+assumptions = ["IMPOSED: superstring on the right, cycles on the left, turn (0,1,1,2)/6, six compact directions, the lattice", "FIRST FAILURE: g^3 has right vacuum 0, so the 2 that brings fermions is not the 2 of the generator", "one author, one code, unreviewed", "run again while integrating: same output", "2026-12-29, integration 61: the vacua of the right side belong to the writing; on the left the four terms are towers of the count of states (R11060)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10780_r10912_stored_data_of_integration_59", "agents/opus-5.5-high/reports/core-both.md", "agents/opus-5.5-high/scripts/core_both.py", "agents/opus-5.5-high/data/core_both.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -53469,7 +53469,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10790"]
-assumptions = ["exact at the E6 point with no field switched on; the values of a vacuum break it", "the 24 operations of the pair are the binary tetrahedral group; on the states that survive the turn itself is a phase of the left charges", "one author, one code, unreviewed", "run again while integrating: same output", "2026-12-29, integration 61: computed in the writing (1,1,2)/6; whether the pair and the single survive in the other two writings of the same string was not checked (R11003)"]
+assumptions = ["exact at the E6 point with no field switched on; the values of a vacuum break it", "the 24 operations of the pair are the binary tetrahedral group; on the states that survive the turn itself is a phase of the left charges", "one author, one code, unreviewed", "run again while integrating: same output", "2026-12-29, integration 61: computed in the writing (1,1,2)/6; whether the pair and the single survive in the other two writings of the same string was not checked (R11003)", "2026-12-29, integration 61: in the other two writings the pair of planes is not seen: 36 and 12 symmetries (R11070)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10820_r11031_stored_data_of_integration_60", "agents/opus-5.5-high/reports/core-split.md", "agents/opus-5.5-high/scripts/core_split.py", "agents/opus-5.5-high/data/core_split.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -53937,7 +53937,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10960"]
-assumptions = ["holds at every order in single fields; the masses are equal, not only the coefficients", "gives the reason of R10283, R10549 and R10560", "one author, one code, unreviewed", "run again while integrating: same output"]
+assumptions = ["holds at every order in single fields; the masses are equal, not only the coefficients", "gives the reason of R10283, R10549 and R10560", "one author, one code, unreviewed", "run again while integrating: same output", "2026-12-29, integration 61: the rule rests on the symmetry seen in the writing (1,1,2)/6 (R11070); two equal copies are a property of the string"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10820_r11031_stored_data_of_integration_60", "agents/opus-5.5-high/reports/core-pairs.md", "agents/opus-5.5-high/scripts/core_pairs.py", "agents/opus-5.5-high/data/core_pairs.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -54237,7 +54237,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11002", "R10887"]
-assumptions = ["independent check inside the same line: another agent, its own derivation and a third program; no other model has reviewed it", "IMPOSED: superstring on the right, one generator, exp(2 pi i Y) in both E8", "compared state by state up to norm 3; equality at all levels by an argument on modular functions of weight 5", "interactions NOT compared", "CONSEQUENCE: the right vacuum -1/6 and the right split 1/72 + 1/144 belong to the way of writing the string; the left vacuum -1/6 is the same in the three", "on A2 + D4 the turn (1,2,3)/6 gives another string (R10888)"]
+assumptions = ["independent check inside the same line: another agent, its own derivation and a third program; no other model has reviewed it", "IMPOSED: superstring on the right, one generator, exp(2 pi i Y) in both E8", "compared state by state up to norm 3; equality at all levels by an argument on modular functions of weight 5", "interactions NOT compared", "CONSEQUENCE: the right vacuum -1/6 and the right split 1/72 + 1/144 belong to the way of writing the string (on the left the four terms have an invariant form, R11060); the left vacuum -1/6 is the same in the three", "on A2 + D4 the turn (1,2,3)/6 gives another string (R10888)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-check.md", "agents/opus-5.5-high/scripts/core_check_turns.py", "agents/opus-5.5-high/data/core_check_turns.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -54333,7 +54333,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11040", "R11022"]
-assumptions = ["a statement about WRITINGS (ways of describing a string as a turn), not about the string (R11053, R11054)", "IMPOSED: the three sentences; 'the same still directions on both sides' is the strongest and the ordinary E8 x E8 string does not satisfy it", "no measured fact asks for the third sentence, and M30 does not satisfy it: that does not count against M30", "complete list of the right turns that respect a lattice; one operation, or several of order 2; other groups not looked at", "it does not choose between 10 and 4: matter unlike antimatter does (R10729)", "one author, one code, unreviewed", "run again while integrating: same output"]
+assumptions = ["a statement about WRITINGS (ways of describing a string as a turn), not about the string (R11053, R11054)", "IMPOSED: the three sentences; 'the same still directions on both sides' is the strongest and the ordinary E8 x E8 string does not satisfy it in its usual writing", "the third sentence speaks of powers that TURN directions: on the right the sector of the sign alone starts at -1/2 (R11068)", "no measured fact asks for the third sentence, and M30 does not satisfy it: that does not count against M30", "complete list of the right turns that respect a lattice; one operation, or several of order 2; other groups not looked at", "it does not choose between 10 and 4: matter unlike antimatter does (R10729)", "one author, one code, unreviewed", "run again while integrating: same output"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-one.md", "agents/opus-5.5-high/scripts/core_one.py", "agents/opus-5.5-high/data/core_one.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -54515,6 +54515,138 @@ date = "2026-12-29"
 depends_on = ["R11055"]
 assumptions = ["five cases counted; the coefficients are the rule for each prime, multiplied", "170, 258, 488 and 744 give 312, as counted; 340, 420, 520 and 744 would give 1608 against 744", "one author, one code, unreviewed", "run again while integrating: same output"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-one.md", "agents/opus-5.5-high/scripts/core_one_writing.py", "agents/opus-5.5-high/data/core_one_writing.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11060"
+title = "With exp(2 pi i Y) in both E8, the left states of the class of two sextets, at zero E6 charge, are counted level by level by 36 times a unique product of free towers: two each of steps 1, 1/2, 1/3, 1/6; the lowest left energy is minus the sum of the steps over 24, -1/6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10765"]
+assumptions = ["IMPOSED: exp(2 pi i Y) in both E8 on the left", "a tower of step s is a whole vibrating direction with frequencies s, 2s, 3s, ..., lowest energy -s/24", "count repeated from the lattice to level 27/6 per block; the product 1, 2, 7, 16, 39, 80 redone in the test", "works because this element can be written as a turn with no still charge direction; not so for any left element", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11061"
+title = "In that count 1/144 is the zero-point share of a tower of step 1/6, whose number, two, also gives the 36 x 2 = 72 massless charged states; 1/72 is that of a tower of step 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11060", "R10804"]
+assumptions = ["ON THE LEFT SIDE ONLY; the four terms on the right belong to the writing (1,1,2)/6 (R11003)", "not the energies of four separate objects: other splits of the same energy are as good (R11062)", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11062"
+title = "The split of the left energy 5/12 of one E8 between turn and shift is a choice: 48 cuts into cycles, turn energy from 0 to 5/12, by the identity mean plus scatter; the cuts are conjugate in E8, so the strings agree with their interactions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R10764"]
+assumptions = ["changes of writing on the left only; for the right side interactions are not compared (R11003)", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11063"
+title = "Sixteen E8 x E8 gluings contain SU(6)^2 x SU(3)^2 x SU(2)^2 at full rank, none of them Spin(32)/Z2; all give the same charge count and lowest left energy -1/6 in the sector of two sextets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11060"]
+assumptions = ["complete list; counts compared to norm 16/3", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11064"
+title = "In the finished string with right-side supersymmetry no state has negative right energy; in the three writings of R11003 the lowest is 0, while the free vacuum of sector 1 is -1/6, 0 or -1/12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11003"]
+assumptions = ["the free vacuum -1/6 of the right side is removed by the projection: it is not the energy of a state", "does not need the three writings to be one string", "numerical check in the three writings", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11065"
+title = "For sign and thirds (M50) the same count per whole left side has 1, -2, -3 and 6 towers of steps 1, 1/2, 1/3 and 1/6, each kind weighing 1/24 with signs -, +, +, -, sum zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11049", "R11060"]
+assumptions = ["a negative number of towers takes states away", "so step three has two readings that the counts of states tell apart: in the one of the hypercharge the towers add and the first step pays 1/6, in M50 they cancel and matter pays nothing", "count repeated to level 28/6 per block", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11066"
+title = "The force count V + V' = 24 + (1 + p) F does not contain the steps 1/3 and 1/6: they enter only through the condition that no turned sector is below zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11055", "R11060"]
+assumptions = ["one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11067"
+title = "First step = sum of the steps / 24 holds for 24 towers of step 1, 8 pairs of a boson and an antiperiodic fermion (1, 1/2) and 2 groups (1, 1/2, 1/3, 1/6); in the third case the 2 does not depend on D, so it does not deduce the two directions of space"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11060"]
+assumptions = ["FIRST FAILURE of the invariant form: the 2 of the groups coincides with the two directions of space and is not deduced", "counterexample: the same left side in D = 6 gives the same list (that string has a tachyon, R11028)", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11068"
+title = "The SO(16) x SO(16) string has seven sign gradings that keep its forces; only the parents E8 x E8 and Spin(32)/Z2 allow the operation to leave no charge direction still; the right sector of the sign alone starts at -1/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11048"]
+assumptions = ["complete list", "PRECISION for R11041: its third sentence speaks of powers that turn directions; the sign alone starts at -1/2 on the right and gives no tachyon, its left side starts at 0 or above", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11069"
+title = "Written from Spin(32)/Z2, the operation of M50 leaves at least two charge directions still; from E8 x E8, none"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11049", "R11068"]
+assumptions = ["complete list of signed cycles; charges compared to norm 6", "supports R11054: sentence (b) of R11041 depends on the writing", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11070"
+title = "The symmetries of the E6 lattice that commute with the turn are 72, 36 and 12 in the three writings; the pair of planes appears only in (1,1,2)/6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ["R11003", "R10881"]
+assumptions = ["complete enumeration", "if the three strings agree in their interactions the symmetry is there but hidden: NOT checked", "two copies with the same charges are a property of the string; the rule of equal masses of R10961 rests on the symmetry", "one author, one code, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11000_r11087_stored_data_of_integration_61", "agents/opus-5.5-high/reports/core-invariant.md", "agents/opus-5.5-high/scripts/core_invariant.py", "agents/opus-5.5-high/data/core_invariant.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R11080"

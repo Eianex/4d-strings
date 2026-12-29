@@ -6438,6 +6438,32 @@ def test_r11000_r11087_stored_data_of_integration_61():
     assert F(3, 2) * (F(4, 3) - F(2, 3)) == 1
     assert 288 - 44 == 294 - 50 == 244
 
+    # R11060, R11065, R11067: products of free towers, frequencies s, 2s, 3s, ... in units of 1/6
+    def product_of_towers(towers, size):
+        out = [1] + [0] * (size - 1)
+        for step, number in towers.items():
+            for n in range(step, size, step):
+                for _ in range(abs(number)):
+                    if number > 0:
+                        for i in range(n, size):
+                            out[i] += out[i - n]
+                    else:
+                        for i in range(size - 1, n - 1, -1):
+                            out[i] -= out[i - n]
+        return out
+
+    assert product_of_towers({6: 2, 3: 2, 2: 2, 1: 2}, 7) == [1, 2, 7, 16, 39, 80, 175]
+    assert [6 * x for x in product_of_towers({6: -3, 3: 1, 2: 1, 1: 1}, 5)] == [6, 6, 18, 30, 60]
+    assert [2 * x for x in product_of_towers({6: 1, 3: -1, 2: -3, 1: 3}, 5)] == [2, 6, 12, 24, 42]
+    group = 1 + F(1, 2) + F(1, 3) + F(1, 6)
+    assert [24 * 1, 8 * F(3, 2), 2 * group] == [24, 12, 4] and 2 * group / 24 == F(1, 6)
+    assert sum(F(n * s, 6) for s, n in {6: 1, 3: -2, 2: -3, 1: 6}.items()) == 0
+    # the smallest vectors of E8 + V: six per block, energy 5/12, for V = the element of both signs
+    shift = next(thirds + s for s in halves if left(s) == 136 and left(thirds + s) == 46)
+    lattice = [np.zeros(8), *roots, *(2 * np.eye(8)), *(-2 * np.eye(8))]
+    norms = np.round([((x + shift) ** 2).sum() / 2 for x in lattice], 6)
+    assert np.isclose(norms.min(), 5 / 12) and (norms == norms.min()).sum() == 6
+
     # stored outputs
     stored = _stored("core_check")
     assert (stored["g"]["chiral"], stored["g"]["net"]) == (692, 612)
@@ -6469,3 +6495,6 @@ def test_r11000_r11087_stored_data_of_integration_61():
     low = (base / "core_anyleft.txt").read_text()
     assert low.count("tachyons: 0") == 2 and low.count("H - V = 244") == 2
     assert low.count("quark doublets and doublets of opposite charges [1.0, 1.0]") == 2
+    invariant = (base / "core_invariant.txt").read_text()
+    assert "36 x [1, 2, 7, 16, 39, 80, 175]" in invariant and "one E8: 48 writings" in invariant
+    assert "lowest right energy 0, levels" in invariant

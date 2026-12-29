@@ -4,9 +4,74 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (decimocuarta entrada) · Una revisión independiente separa lo que es de la cuerda de lo que es de nuestra manera de escribirla. Se cae parte de los números del lado derecho, y 1/72 y 1/144 ganan un significado en el izquierdo
+
+**La idea.** La misma cuerda se puede describir de varias maneras, igual que un punto del mapa se puede dar en coordenadas distintas. Una ley solo puede hablar de lo que sale igual en todas. Hemos pasado ese filtro a los tres pasos 26, 10 y 4. Las dimensiones y las partículas aguantan. Parte de lo que contábamos en las dos últimas entradas, no.
+
+Un autor por informe. La revisión la ha hecho otro agente de esta misma línea, con sus propias deducciones y un tercer programa; ningún otro modelo la ha repasado. Al integrar se han repetido los programas y dan lo mismo.
+
+**1. Lo que la revisión confirma (R11000 a R11006, R11009).**
+
+- **Un quark no cabe en el lado de la cuerda que lleva compañeros.** El razonamiento es más corto que antes. Allí el color le cuesta 1/3 y la fuerza débil 1/4. Suman 7/12, y una partícula sin masa puede gastar como mucho 1/2. Ya no hace falta la hipercarga. *Demostrado a mano; la cota original, de 1987, está leída en la fuente.*
+- **Si la materia es distinta de su antimateria de igual mano, 10 y 6 dimensiones quedan fuera.** *Demostrado a mano por segunda vez.*
+- **La operación de la hipercarga, puesta en los dos bloques E₈, obliga a un giro de orden 2 × 3.** *Demostrado a mano.*
+- **M48 y M49 tienen tres familias netas con cargas enteras.** *Comprobado con un tercer programa.*
+
+**2. Lo que corrige.**
+
+| decíamos | es |
+|---|---|
+| en el lado derecho la energía de partida del giro es −1/6 | en una de las tres maneras de escribir la misma cuerda; en las otras es 0 o −1/12 (R11003) |
+| a la derecha, 1/48 se parte en 1/72 + 1/144 | lo mismo: es de la escritura |
+| una dirección quieta por cada tres que giran, y las maneras de cerrar el dónut | cuentas correctas dentro de una escritura; otra da otros números (R11053) |
+| M48 tiene una pareja de familias y una suelta | en 4 de las 12 formas de señalar en ella nuestras fuerzas; en las otras 8, las tres son caras de una fuerza oculta (R11007) |
+| M49 tiene unas pocas parejas de más | y además octetes de color o tripletes débiles, seis como poco (R11008) |
+
+Que las tres escrituras sean la misma cuerda está *calculado* en estados, masas y cargas. Las interacciones no se han comparado.
+
+**3. Las fuerzas solas no dan cuatro dimensiones (R11080 a R11087).** En la entrada anterior, tener el color y la fuerza débil separados parecía llevar a D = 4. Hay contraejemplo. Hemos tomado el lado de las cargas de M20, sin tocarlo, y lo hemos puesto en **seis** dimensiones: sale una cuerda sin taquiones, con gravedad, color, fuerza débil y quarks. Una segunda tiene además todas las cargas enteras. *Calculado con código.*
+
+¿Qué les falta? Una sola cosa: su fuerza débil no puede distinguir un quark de un antiquark de la misma mano. La nuestra sí. Ese hecho **observado** es ahora el apoyo del 4, y sirve para cualquier lado de cargas. La cadena queda así:
+
+1. Cuerda cerrada: 2 + 24 = **26**.
+2. Electrones: un lado recibe compañeros y baja a 8 direcciones. 2 + 8 = **10**.
+3. Quarks: no caben en ese lado. El otro conserva sus 24 vibraciones.
+4. La fuerza débil distingue quark y antiquark: quedan 2 direcciones. 2 + 2 = **4**.
+
+El dato se midió en cuatro dimensiones. Encaja con el 4, no lo explica. Y no dice nada del 1 + 3.
+
+**4. La ley pedida a los dos lados (R11040 a R11056).** Hay una forma muy limpia de los tres pasos. Se piden tres frases: la operación se repite igual en los dos lados; deja quietas las mismas direcciones, que son el espacio; y nada de lo que gira empieza por debajo de cero. Solo hay dos soluciones con supercuerda: con orden 2, 10 dimensiones; con orden 2 × 3, 4. En la segunda, las 24 vibraciones de la izquierda se reparten en grupos de 2, 4, 6 y 12, y **cada grupo pesa 1/12**: 2/24 = 4/48 = 6/72 = 12/144, dos restando y dos sumando. **Pero es un teorema sobre las cuerdas que se pueden escribir así, no una ley de la naturaleza**: la misma cuerda puede cumplir las frases en una escritura y no en otra, ningún dato las pide, y M30 no las cumple sin que eso sea un defecto suyo.
+
+Lo que sobrevive sin depender de la escritura es una cuenta de fuerzas. Las de antes más las de después suman 24 + (1 + p) × las que se conservan:
+
+1. Con el 2: 744 + 744 = 24 + (1 + 2) × 488.
+2. Con el 3: 744 + 312 = 24 + (1 + 3) × 258.
+
+Ahí están el 24, el 1 + 2 y el 1 + 3. Vale en cualquier dimensión y también para el 5, así que **no da el 4**.
+
+**5. Qué son 1/72 y 1/144 (R11060 a R11070).** Es la mejor noticia. En la cuerda que gira con la hipercarga, y solo en el lado de las cargas, basta contar cuántos estados hay en cada escalón de energía: 36 × (1, 2, 7, 16, 39, 80…). Esa lista es la de ocho vibraciones, dos de cada paso, 1, 1/2, 1/3 y 1/6, y no puede salir de otras. Una vibración de paso s empieza en −s/24. **1/72 es la huella de la que sube de 1/3 en 1/3, y 1/144 la de la que sube de 1/6 en 1/6.** Las dos últimas dan los 36 × 2 = 72 estados de materia sin masa. La ley cabe en una frase: *el primer escalón es la suma de los pasos entre 24*.
+
+| paso | pasos de las vibraciones | primer escalón |
+|---|---|---|
+| 1 | 24 × 1 | 24 ÷ 24 = 1 |
+| 2 | 8 × (1 + 1/2) | 12 ÷ 24 = 1/2 |
+| 3 | 2 × (1 + 1/2 + 1/3 + 1/6) | 4 ÷ 24 = 1/6 |
+
+*Demostrado a mano y contado con código; la serie se ha rehecho aparte al integrar.* **Primer fallo:** los grupos son 24, 8 y 2, pero en el tercer paso nadie ha mostrado que esos 2 sean las dos direcciones del espacio. La misma lista sale en seis dimensiones.
+
+**6. M50, la cuerda que sale de las tres frases (R11049, R11050).** Es la cuerda SO(16) × SO(16), conocida desde 1986, con un tercio de vuelta en los tres planos internos y en los dos bloques de cargas. No tiene supersimetría ni taquión a primer orden, sea cual sea el tamaño del toro. Todo sale de tres en tres, y tiene tres familias netas con cargas enteras en algunas lecturas. **Lo que falla:** sus fuerzas son demasiado grandes, SU(6) dos veces; la hipercarga sale 17/3 y no 5/3; y su energía de vacío, que podría tumbarla, no está calculada. Además es otra lectura del tercer paso: ahí los cuatro términos se cancelan y la materia no paga 1/6, paga 0. No hemos comprobado si está publicada.
+
+**Impuesto, observado y elegido.** Impuesto: cuerda cerrada, supercuerda en un lado y la operación de la hipercarga. Observado: electrones, quarks y la diferencia entre materia y antimateria. Elegido: qué fuerzas son las nuestras y, en M48 y M49, la segunda operación h. Predichas: ninguna medida.
+
+**Lo que queda abierto**, en este orden: por qué los dos grupos de la cuenta serían las dos direcciones del espacio; por qué el 2 y el 3, y por qué juntos; por qué h; y cómo se hace grande el plano quieto. En marcha, sin conclusiones: `core-match` (la primera pregunta), `core-m50` (romper las fuerzas de M50) y `core-level2` (una cuerda que junte lo bueno de M48 y M49).
+
+**Estado.** M50, candidato como laboratorio. M48 y M49, sin cambio. Las dos cuerdas de seis dimensiones, apartadas: son controles. M43, M30 y M2, sin cambio.
+
+*Registro: 46 resultados nuevos (R11000 a R11009, R11040 a R11056, R11060 a R11070 y R11080 a R11087) y notas en veintisiete anteriores; el título de R10828 se corrige y ninguno cae. Astra ha confirmado por su cuenta dos taquiones de `core-three` (R2459, en su rama). Detalle técnico: secciones 423 a 426 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (decimotercera entrada) · El (1 + 3) de la fórmula ya tiene lectura física: una dirección quieta por cada tres que giran un tercio de vuelta. Y aparecen las tres familias, con una operación más que aún ponemos nosotros
 
-**La idea.** El último paso de la ley era 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El (1 + 2) se entendía: una vibración y su compañero, que cuesta la mitad. El (1 + 3) era una cuenta. Ahora se puede señalar con el dedo: **una dirección que no gira y tres que giran un tercio de vuelta se compensan exactamente.** Sigue sin ser una ley completa, porque nadie obliga a la cuerda a dar ese giro.
+**La idea.** El último paso de la ley era 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El (1 + 2) se entendía: una vibración y su compañero, que cuesta la mitad. El (1 + 3) era una cuenta. Ahora se puede señalar con el dedo: **una dirección que no gira y tres que giran un tercio de vuelta se compensan exactamente.** *(Corregido en la decimocuarta entrada: es una cuenta dentro de una manera de escribir la cuerda; otra manera da otros números.)* Sigue sin ser una ley completa, porque nadie obliga a la cuerda a dar ese giro.
 
 Un autor por informe, sin revisión externa. Al integrar se han repetido los programas y dan lo mismo.
 
@@ -25,7 +90,7 @@ Entre todos los giros de 1/p de vuelta, solo p = 3 devuelve exactamente 1/p. *Cu
 2. Con una de orden 2 hay 1 + 2 maneras: 24 ÷ (1 + 2) = **8**.
 3. Se añade una de orden 3, y multiplica por 1 + 3: 24 ÷ [(1 + 2) × (1 + 3)] = **2**.
 
-En los tres pasos la condición es la misma: la única energía por debajo de cero es la de la cuerda sin girar. *Identidad exacta.* No escoge por sí sola las cuatro dimensiones: nadie exige esa condición, y un giro de cuartos, sin ningún 3, también la cumple y da 2.
+En los tres pasos la condición es la misma: la única energía por debajo de cero es la de la cuerda sin girar. *(Corregido en la decimocuarta entrada: esa condición depende de cómo se escriba la cuerda.)* *Identidad exacta.* No escoge por sí sola las cuatro dimensiones: nadie exige esa condición, y un giro de cuartos, sin ningún 3, también la cumple y da 2.
 
 **3. Cómo entra el 2: el puente de Astra.** Este resultado es suyo. Pide una operación que, aplicada dos veces, dé el giro de tercios, y que se repita cada seis veces tanto para flechas como para espines. De los tres giros posibles solo queda 1/6, 1/6 y 1/3, con energía −1/6: el coste de 1/6 sale, no se supone. Si el lado de las cargas no gira, la condición sobre los espines sobra, porque los otros dos giros no caben en ninguna red (R11029). Sigue puesto a mano que esa operación exista.
 
@@ -34,7 +99,7 @@ En los tres pasos la condición es la misma: la única energía por debajo de ce
 1. El color necesita el 3. La fuerza débil necesita el 2.
 2. En un bloque E₈, donde caben todas las fuerzas, la operación más corta que deja separadas las dos se repite cada 2 × 3 veces. Es única, y es la hipercarga conocida.
 3. Si actúa en los dos bloques, no gira el lado de las cargas y las fuerzas finales son justo las que ella deja, el 2 y el 3 tienen que actuar también en el lado del espacio.
-4. Entonces 10, 8 y 6 dimensiones fallan: o no existe la red de la cuerda, o aparece un taquión, una partícula que delata inestabilidad. **Con 4 funciona.**
+4. Entonces 10, 8 y 6 dimensiones fallan: o no existe la red de la cuerda, o aparece un taquión, una partícula que delata inestabilidad. **Con 4 funciona.** *(Corregido en la decimocuarta entrada: solo con esta operación; con otra, el color y la fuerza débil caben separados en 6 dimensiones.)*
 
 Este camino no usa la supersimetría ni la diferencia entre materia y antimateria. Y necesita los dos primos juntos: con el 3 solo, o con el 2 solo, hay cuerdas de 6 dimensiones que pasan las pruebas. **Lo más débil es el punto 3**, que esa operación sea la de la cuerda. Las cargas observadas no lo obligan: M20 y M21 tienen tres familias y no la usan.
 
@@ -42,7 +107,7 @@ Este camino no usa la supersimetría ni la diferencia entre materia y antimateri
 
 | | M48, «dos y una» | M49, «dos copias» |
 |---|---|---|
-| familias | 3: una pareja y una suelta | 3: las tres caras de una fuerza oculta |
+| familias | 3: una pareja y una suelta (corregido: en 4 de sus 12 lecturas; en 8 son caras de una fuerza oculta) | 3: las tres caras de una fuerza oculta |
 | quarks dobles reflejados de más | ninguno | ninguno |
 | las tres energías de la ley | sí | no: el sector de orden 3 empieza en 0 |
 | masa directa | solo la suelta | ninguna |
@@ -51,7 +116,7 @@ Este camino no usa la supersimetría ni la diferencia entre materia y antimateri
 
 **h está elegida** entre 441 maneras, y también qué fuerzas son las nuestras. No es una deducción del tres. Astra tiene un criterio que escoge h sin contar familias: pide el mismo coste en las tres piezas de la red, las tres energías completas, un E₆ entero y los dos bloques distintos. Queda una sola h y su inversa, y las dos dan tres familias. Lo escribió conociendo los ejemplos, así que es una pista y no una predicción.
 
-**6. Qué rastro deja partir 1/48 en 1/72 + 1/144.** La energía es la misma. Cambian los estados: hay dos planos que giran igual y uno distinto, y las copias salen **en pareja o sueltas**.
+**6. Qué rastro deja partir 1/48 en 1/72 + 1/144.** La energía es la misma. Cambian los estados: hay dos planos que giran igual y uno distinto, y las copias salen **en pareja o sueltas**. *(Corregido en la decimocuarta entrada: ese reparto en el lado derecho es de la escritura (1/6, 1/6, 1/3); las dos copias iguales sí son de la cuerda.)*
 
 - Pareja con suelto: masa cero. Pareja con pareja: dos masas iguales. Vale a todo orden mientras solo se enciendan campos sueltos (R10961).
 - Una familia pesada y dos ligeras **cabe y no es obligada**. M30 lo cumple en los quarks dobles. **M43 es el contraejemplo**: pesan los dos de la pareja (R10966).
@@ -112,7 +177,7 @@ La cuenta del tercer paso cierra en el punto 4: (1/2) ÷ 3 = 1/6, y (1/6) ÷ (1/
 - **Lo que se pierde:** ya no toda la materia cuesta 1/6. Lo paga el Higgs, y solo si une dos partículas que vienen de la misma mitad de la cuerda (R10903). En M27 ocurre siempre. En el modelo 610, siete de los ocho contactos directos del quark up usan un Higgs que no gasta nada (R10906). Ahí la regla falla.
 - El fermión sin masa no fija por sí solo el número de direcciones: su energía es cero gire como gire (R10900).
 
-**3. El tercer paso, entero en una cuerda (R10800 a R10812).** Hay dos cuerdas consistentes con vacío −1/6 en los dos lados.
+**3. El tercer paso, entero en una cuerda (R10800 a R10812).** Hay dos cuerdas consistentes con vacío −1/6 en los dos lados. *(Corregido en la decimocuarta entrada: en la primera, el de la derecha depende de cómo se escriba la cuerda.)*
 
 - **Qué es el estado de 1/6 por los dos lados.** En la cuerda E₈ × E₈ × E₆ son 72 estados con color y fuerza débil, de una sola mano: **materia**. No hay que añadir nada para que distinga izquierda de derecha. En la que permuta once planos A₂ el mismo estado es neutro o viene con su reflejo.
 - **La gravedad está.** El gravitón vive en el sector sin girar y la materia de 1/6 en el girado, dentro de la misma cuerda (R10788). Lo que la perdía era la versión recortada de la entrada anterior.

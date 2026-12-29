@@ -11,6 +11,7 @@ Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11060 a R11070, s
 **Sí: cuántos estados hay en cada escalón de energía.** Eso es una lista de números enteros, y no depende de la escritura.
 
 1. **Una vibración sola** de paso s tiene escalones 0, s, 2s, 3s… con un estado en cada uno. La llamo *torre*. Su energía más baja es −s/24.
+   *Precisión del 29-12-2026, integración 61:* una torre es una dirección vibrante entera, con frecuencias s, 2s, 3s…, y en cada una caben cero, uno, dos o más cuantos. Por eso su energía más baja es −s/24. En el escalón n hay tantos estados como maneras de sumar n con enteros positivos, no uno solo. Con esa definición la lista 1, 2, 7, 16, 39, 80 sale exacta (rehecha en la prueba).
 2. **Tomo los estados izquierdos** que llevan un sextete de cada SU(6), junto con los que se unen a ellos por cargas de E8 × E8. Los cuento sin mirar cómo se fabrican. Salen 36, 72, 252, 576, 1404, 2880… en escalones de 1/6.
 3. **Divido entre 36:** 1, 2, 7, 16, 39, 80…
 4. **Esa lista es exactamente la de ocho torres:** dos de paso 1, dos de 1/2, dos de 1/3 y dos de 1/6. No hay otro conjunto de torres que dé la misma lista.

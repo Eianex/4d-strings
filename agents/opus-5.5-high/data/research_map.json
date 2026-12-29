@@ -1,12 +1,12 @@
 {
  "date": "2026-12-29",
  "counts": {
-  "abierto": 218,
-  "resultado": 140,
-  "en reserva": 166,
+  "abierto": 219,
+  "resultado": 144,
+  "candidato": 8,
+  "en reserva": 167,
+  "apartado": 439,
   "descartado": 221,
-  "candidato": 7,
-  "apartado": 438,
   "fuera de alcance": 20
  },
  "nodes": [
@@ -23,7 +23,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Los candidatos sirven de laboratorio: M43, M30 y M2, y desde hoy dos cuerdas construidas con el elemento de la propia ley, M48 y M49. Ninguna tiene un equilibrio que valga.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Los candidatos sirven de laboratorio: M43, M30 y M2, y desde hoy tres cuerdas construidas con las operaciones de la propia ley, M48, M49 y M50. Ninguna tiene un equilibrio que valga.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -33,23 +33,157 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "La ley 26 → 10 → 4",
-   "cases": "tres pasos con los primos 2 y 3; cuatro preguntas abiertas",
+   "cases": "tres pasos con los primos 2 y 3; cinco preguntas abiertas",
    "dates": "7–29 dic",
    "sources": [
     "CONSTRUCCION.md",
     "notes/prime-intercept-rule.md",
     "R001",
+    "agents/opus-5.5-high/reports/core-anyleft.md",
+    "R11086",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11060-R11067",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11000-R11003",
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11041",
+    "R11053-R11055",
     "agents/opus-5.5-high/reports/core-top.md",
-    "R10927-R10929",
-    "agents/opus-5.5-high/reports/core-left.md",
-    "R10844",
-    "agents/opus-5.5-high/reports/core-split.md",
-    "R10885",
-    "R10888",
+    "R10928",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta, y es el centro del trabajo: ya se sabe leer el (1 + 3) del último paso. Una dirección quieta por cada tres que giran un tercio de vuelta. Falta saber por qué giran.",
-   "text": "Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10, porque cada vibración gana un compañero que cuesta la mitad. Quedan 8 direcciones. Paso 3: una dirección quieta debe 1/24 + 1/48 = 1/16; una girada un tercio devuelve 1/72 + 1/144 = 1/48, la tercera parte. Tres giradas pagan una quieta, así que las 8 se reparten en grupos de 1 + 3 y quedan 8 ÷ (1 + 3) = 2. Total, 2 + 2 = 4. Quedan cuatro preguntas: por qué hay un giro de tercios, por qué el 2 se junta con él, por qué existe la segunda operación que da tres familias, y cómo se hace grande el plano quieto. No se ha encontrado ninguna predicción que valga para todas las cuerdas de este tipo y que un experimento pueda desmentir."
+   "reason": "Abierta, y es el centro del trabajo. Lo que da cuatro dimensiones con cualquier lado de cargas es un hecho observado: la fuerza débil distingue un quark de un antiquark de la misma mano.",
+   "text": "Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los cuatro números del último paso, 1/24, 1/48, 1/72 y 1/144, se leen en el lado de las cargas contando cuántos estados hay en cada escalón de energía, si la cuerda gira con la hipercarga. Pero el 4 del hecho observado y el 4 de esa cuenta llegan por caminos separados. Quedan cinco preguntas: por qué los dos grupos de esa cuenta serían las dos direcciones del espacio, por qué el 2 y el 3, por qué se juntan en una operación, por qué existe la segunda operación que da tres familias, y cómo se hace grande el plano quieto. No se ha encontrado una predicción que valga para todas estas cuerdas y que un experimento pueda desmentir."
+  },
+  {
+   "id": "leytorres",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Qué son 1/72 y 1/144, sin depender de cómo se escriba",
+   "cases": "36 × (1, 2, 7, 16, 39, 80…) estados; 48 escrituras y 16 redes, la misma lista",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11060-R11067",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: en el lado de las cargas, el número de estados por escalón es el de ocho vibraciones, dos de cada paso: 1, 1/2, 1/3 y 1/6. No hay otro conjunto que dé la misma lista.",
+   "text": "Cada vibración de paso s empieza en −s/24. De ahí salen los cuatro números, y la ley en una frase: el primer escalón es la suma de los pasos entre 24. Paso 1: 24 × 1 ÷ 24 = 1. Paso 2: 8 × (1 + 1/2) ÷ 24 = 1/2. Paso 3: 2 × (1 + 1/2 + 1/3 + 1/6) ÷ 24 = 1/6. Hay dos vibraciones de paso 1/6 y por eso 36 × 2 = 72 estados de materia sin masa. Está impuesto que la cuerda gire con la hipercarga en los dos bloques E₈. Un autor, sin revisar; la serie se ha rehecho aparte."
+  },
+  {
+   "id": "leygrupos",
+   "parent": "leytorres",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Por qué los dos grupos de la cuenta serían las dos direcciones del espacio?",
+   "cases": "en marcha, sin conclusiones",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11067"
+   ],
+   "reason": "Abierta: es lo primero que falla. La misma lista sale en seis dimensiones, así que el 2 coincide con el espacio y no lo deduce.",
+   "text": "De ocho vibraciones de paso entero, los dos bloques de cargas quitan tres y tres y quedan dos: 8 − 3 − 3 = 2. Falta algo que obligue a que esas dos sean las del espacio y a que las seis del toro se cancelen con las seis de las cargas. Si no lo hay, es una coincidencia."
+  },
+  {
+   "id": "leyescritura",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La misma cuerda se puede escribir de varias maneras",
+   "cases": "tres giros, los mismos 692 campos; energía derecha −1/6, 0 o −1/12",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11003",
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11053",
+    "R11054",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11062",
+    "R11064",
+    "R11070"
+   ],
+   "reason": "Resultado, y corrige lo que decíamos: el −1/6 del lado derecho y su reparto en 1/72 + 1/144 cambian con la manera de escribir. No son propiedades de la cuerda.",
+   "text": "Los giros (1, 1, 2)/6, (1, 2, 3)/6 y (1, 4, 5)/12 en la red E₆ dan los mismos estados, masas y cargas. También cambian con la escritura las maneras de cerrar, «una quieta por cada tres» y el camino 24, 8, 2 a la derecha. No cambian las dimensiones, las partículas, el −1/6 del lado izquierdo ni el número de copias iguales. Las interacciones de las tres escrituras no se han comparado."
+  },
+  {
+   "id": "leydoslados",
+   "parent": "leyescritura",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Las mismas tres frases pedidas a los dos lados: quedan 10 y 4",
+   "cases": "2, 4, 6 y 12 vibraciones, 1/12 cada grupo",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11040-R11046",
+    "R11052",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11068"
+   ],
+   "reason": "Resultado sobre cuerdas que se pueden escribir así, no una ley: si una operación se repite igual en los dos lados, deja quietas las mismas direcciones y nada que gire empieza bajo cero, solo hay solución con 10 y con 4 dimensiones.",
+   "text": "En el caso de 4, a la izquierda 2 vibraciones no giran, 4 dan media vuelta, 6 un tercio y 12 un sexto. Los cuatro grupos pesan lo mismo: 2/24 = 4/48 = 6/72 = 12/144 = 1/12, dos restan y dos suman. La misma cuerda puede cumplir las frases en una escritura y no en otra, y M30 no las cumple: eso no cuenta contra ella. Ningún dato medido pide la tercera frase."
+  },
+  {
+   "id": "leycuentaf",
+   "parent": "leydoslados",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Lo que queda sin depender de la escritura: una cuenta de fuerzas",
+   "cases": "744 + 744 = 24 + 3 × 488; 744 + 312 = 24 + 4 × 258",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11055",
+    "R11056",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11066"
+   ],
+   "reason": "Resultado: fuerzas de antes más fuerzas de después = 24 + (1 + p) × las que se conservan, si nada girado está bajo cero.",
+   "text": "Aparecen el 24, el 1 + 2 y el 1 + 3 contando solo partículas. Vale en cualquier número de dimensiones y también para el 5, así que no da el 4. Hay un teorema publicado de este tipo, del que se ha leído el resumen."
+  },
+  {
+   "id": "m50",
+   "parent": "leydoslados",
+   "type": "model",
+   "state": "candidato",
+   "certainty": "calculado con código",
+   "name": "M50, «signo y tercios»",
+   "cases": "tres familias netas en algunas lecturas; k_Y = 17/3; fuerzas SU(6)² demasiado grandes; energía de vacío sin calcular",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11047-R11050",
+    "R11054",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11065",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Candidato como laboratorio de la ley, no como modelo de nuestro mundo. Sin supersimetría y sin taquión a primer orden para ningún tamaño del toro. Falla en las fuerzas y en la hipercarga.",
+   "text": "Es la cuerda SO(16) × SO(16), conocida desde 1986, enrollada con un tercio de vuelta en los tres planos y en los dos bloques E₈. Todas las copias netas salen de tres en tres, una por plano. Las cargas son enteras en las lecturas con tres familias, y dónde están el color y la fuerza débil lo elegimos nosotros. Lo que falla: SU(6) × SU(6) en vez de color y fuerza débil solos, k_Y = 17/3 y no 5/3, y sin supersimetría hay una energía de vacío a un lazo que nadie ha calculado y que puede tumbarla. Aquí la materia paga 0 y no 1/6. No se ha mirado si está publicada. En marcha, sin conclusiones, cómo romper sus fuerzas."
+  },
+  {
+   "id": "m50susy",
+   "parent": "m50",
+   "type": "construction",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "El mismo lado izquierdo con el giro 1/6, 1/6 y 1/3",
+   "cases": "1, 2, 4 o 5 familias netas",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11051"
+   ],
+   "reason": "En reserva: es consistente y tiene supersimetría, pero no da tres familias en las lecturas miradas.",
+   "text": "Comparte con M50 el lado de las cargas."
   },
   {
    "id": "leyporque",
@@ -58,7 +192,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Por qué hay un giro de un tercio de vuelta?",
-   "cases": "en marcha, sin conclusiones",
+   "cases": "contraejemplos con cuartos y medias vueltas",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-three.md",
@@ -89,10 +223,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-top.md",
     "R10927-R10929",
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11053",
+    "R11054",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: es la lectura literal del (1 + 3). Una dirección girada un tercio de vuelta devuelve 1/48, un tercio de lo que debe una quieta, 1/16.",
-   "text": "Con tres giradas y una quieta la suma es cero. Con seis giradas y dos quietas, también: esas son las 8. Entre todos los giros de 1/p de vuelta, solo p = 3 devuelve exactamente 1/p. No hace falta pedir supersimetría, orden seis ni una partícula concreta. Están puestos a mano el giro y que actúe él solo; el dato observado, que la materia no es igual a la antimateria de la misma mano, elimina los casos con más planos quietos."
+   "text": "Corregido el 29 de diciembre: es una cuenta dentro de una manera de escribir la cuerda; con otro giro la misma cuerda puede dar otras energías. Con tres giradas y una quieta la suma es cero. Con seis giradas y dos quietas, también: esas son las 8. Entre todos los giros de 1/p de vuelta, solo p = 3 devuelve exactamente 1/p. No hace falta pedir supersimetría, orden seis ni una partícula concreta. Están puestos a mano el giro y que actúe él solo; el dato observado, que la materia no es igual a la antimateria de la misma mano, elimina los casos con más planos quietos."
   },
   {
    "id": "leymaneras",
@@ -105,10 +242,13 @@
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-three.md",
-    "R11020-R11023"
+    "R11020-R11023",
+    "agents/opus-5.5-high/reports/core-one.md",
+    "R11040",
+    "R11053"
    ],
    "reason": "Resultado: 1 manera sin operación, 1 + 2 con una de orden 2, y por 1 + 3 con otra de orden 3. Quedan 24, luego 24 ÷ (1 + 2) = 8, luego 24 ÷ [(1 + 2) × (1 + 3)] = 2 direcciones quietas.",
-   "text": "Una cuerda que vuelve al punto de partida dibuja un tubo cerrado con dos sentidos, y en cada uno los campos pueden volver iguales o cambiados. La cuenta es así de limpia si solo la cuerda sin girar tiene energía negativa. Es una identidad: nadie exige esa condición, y un giro de cuartos de vuelta la cumple también y da el mismo 2 sin ningún 3."
+   "text": "Una cuerda que vuelve al punto de partida dibuja un tubo cerrado con dos sentidos, y en cada uno los campos pueden volver iguales o cambiados. La cuenta es así de limpia si solo la cuerda sin girar tiene energía negativa. Es una identidad: nadie exige esa condición, y un giro de cuartos de vuelta la cumple también y da el mismo 2 sin ningún 3. Corregido: el total y el número de maneras dependen de cómo se escriba la cuerda; una misma cuerda da 3 entre 36, 2 entre 24 o 12 entre 144, y el resultado, 2, es siempre el que se puso."
   },
   {
    "id": "leyseisab",
@@ -122,6 +262,11 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-split.md",
     "R10885-R10889",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11002",
+    "R11003",
+    "agents/opus-5.5-high/reports/core-anyleft.md",
+    "R11087",
     "agents/opus-5.5-high/reports/core-top.md",
     "R10929",
     "agents/opus-5.5-high/reports/core-nosusy.md",
@@ -129,7 +274,7 @@
     "CONSTRUCCION.md"
    ],
    "reason": "Abierta: el 1/6 necesita los dos números en el mismo giro. Hay dos caminos y los dos piden algo que no está deducido.",
-   "text": "Astra parte del giro de tercios y pide una operación cuyo doble sea ese giro y que se repita cada seis veces, sobre flechas y sobre espines. Solo vale 1/6, 1/6 y 1/3, con energía −1/6; si el lado de las cargas no gira, la condición sobre los espines la da la propia red. El otro camino empieza en las fuerzas: separar el color de la fuerza débil dentro de un bloque E₈ pide como mínimo orden seis, y el giro lo copia si ese elemento actúa en los dos bloques y las fuerzas finales son justo las que deja. Las cargas observadas no obligan: M20 y M21 tienen tres familias y orden tres. La pregunta es, pues, por qué la operación de las fuerzas sería la de la cuerda."
+   "text": "Astra parte del giro de tercios y pide una operación cuyo doble sea ese giro y que se repita cada seis veces, sobre flechas y sobre espines. Solo vale 1/6, 1/6 y 1/3, con energía −1/6; si el lado de las cargas no gira, la condición sobre los espines la da la propia red. El otro camino empieza en las fuerzas: separar el color de la fuerza débil dentro de un bloque E₈ pide como mínimo orden seis, y el giro lo copia si ese elemento actúa en los dos bloques y las fuerzas finales son justo las que deja. Las cargas observadas no obligan: M20 y M21 tienen tres familias y orden tres. Tampoco lo pide separar el color de la débil: con orden tres también se separan. En la red E₆, elegir entre 1/6, 1/6, 1/3 y 1/6, 1/3, 1/2 es elegir cómo escribir la misma cuerda. La pregunta es, pues, por qué la operación de las fuerzas sería la de la cuerda."
   },
   {
    "id": "leyminimo",
@@ -142,10 +287,13 @@
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-split.md",
-    "R10885-R10890"
+    "R10885-R10890",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11002",
+    "R11003"
    ],
    "reason": "Resultado: dentro de E₈ es único, tiene orden seis y es la exponencial de la hipercarga conocida.",
-   "text": "El color pide el 3 y la fuerza débil el 2. Astra llegó a la misma unicidad por la energía (R2452, en su rama). Si actúa en los dos bloques y las fuerzas finales son las que deja, el giro del otro lado tiene orden seis: 1/6, 1/6 y 1/3, o bien 1/6, 1/3 y 1/2. Pedir dos quarks dobles iguales sin girar elige el primero. Son hipótesis nuestras."
+   "text": "El color pide el 3 y la fuerza débil el 2. Astra llegó a la misma unicidad por la energía (R2452, en su rama). Si actúa en los dos bloques y las fuerzas finales son las que deja, el giro del otro lado tiene orden seis: 1/6, 1/6 y 1/3, o bien 1/6, 1/3 y 1/2. Confirmado con otra demostración. Corregido: en la red E₆ los dos giros son la misma cuerda, escrita de dos maneras. Son hipótesis nuestras."
   },
   {
    "id": "leydesdefuerzas",
@@ -153,15 +301,33 @@
    "type": "condition",
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "Un segundo camino al 4, desde el color y la fuerza débil",
+   "name": "Un segundo camino al 4, desde la operación de la hipercarga",
    "cases": "10, 8 y 6 dimensiones excluidas; con un solo primo, 6 sí cabe",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-three.md",
-    "R11026-R11031"
+    "R11026-R11031",
+    "agents/opus-5.5-high/reports/core-anyleft.md",
+    "R11080-R11083"
    ],
    "reason": "Resultado condicionado: si la cuerda gira con la operación de la hipercarga en los dos bloques E₈ y no hay taquiones, solo quedan cuatro dimensiones.",
-   "text": "No usa la supersimetría ni la diferencia entre materia y antimateria. En 10, 8 y 6 dimensiones, o las fuerzas vuelven a juntarse, o la red no existe, o hay un taquión. Con el 2 solo o con el 3 solo hay cuerdas de seis dimensiones consistentes, así que hacen falta los dos. Lo más débil es suponer que esa operación es la de la cuerda. Un autor, sin revisar."
+   "text": "No usa la supersimetría ni la diferencia entre materia y antimateria. En 10, 8 y 6 dimensiones, o las fuerzas vuelven a juntarse, o la red no existe, o hay un taquión. Con el 2 solo o con el 3 solo hay cuerdas de seis dimensiones consistentes, así que hacen falta los dos. Lo más débil es suponer que esa operación es la de la cuerda, y esa hipótesis no se puede quitar: con otra operación, el color y la fuerza débil caben separados en seis dimensiones. Astra ha confirmado a su manera dos de los taquiones (en su rama). Un autor, sin revisar."
+  },
+  {
+   "id": "leyd6",
+   "parent": "leydesdefuerzas",
+   "type": "construction",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Dos cuerdas de seis dimensiones con color y fuerza débil separados",
+   "cases": "288 − 44 = 244 y 294 − 50 = 244; sin taquión; la segunda, solo cargas enteras",
+   "dates": "29 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-anyleft.md",
+    "R11080-R11085"
+   ],
+   "reason": "Apartadas: son controles. Enseñan que las fuerzas solas no dan cuatro dimensiones.",
+   "text": "Usan sin tocarlo el lado izquierdo de M20 y el de la cuerda c 36. Tienen gravedad, quarks y leptones con sus cargas. Lo que no pueden tener, por ser de seis dimensiones, es una fuerza débil que distinga un quark de un antiquark de la misma mano. Nuestro mundo sí la tiene. Tienen un doblete de quarks, no tres."
   },
   {
    "id": "leycontrol",
@@ -175,11 +341,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-split.md",
     "R10888",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11003",
     "agents/opus-5.5-high/reports/core-pairs.md",
     "R10963"
    ],
    "reason": "En reserva, solo como control: es consistente, tiene orden seis y no da el reparto 1/72 + 1/144.",
-   "text": "Enseña que el elemento de la hipercarga no elige por sí solo el giro de la ley. En su favor, tiene un término de masa completo sin girar. Sus copias son todas distintas, así que no dice nada de las masas."
+   "text": "En la red E₆ ese mismo giro es otra manera de escribir la cuerda del elemento común, no una cuerda nueva. Enseña que el elemento de la hipercarga no elige por sí solo el giro de la ley. En su favor, tiene un término de masa completo sin girar. Sus copias son todas distintas, así que no dice nada de las masas."
   },
   {
    "id": "leyhiggs",
@@ -251,7 +419,7 @@
     "R10907"
    ],
    "reason": "Resultado, y corrige lo que decíamos: el giro 1/6, 1/6 y 1/3 tiene la energía más baja de los nueve, pero eso no es una razón física.",
-   "text": "Todas esas cuerdas tienen energía total cero, así que ninguna cae hacia otra. Y la energía de ese sector depende de cómo se escriba la cuerda: la misma da −1/6 con orden seis y −1/12 con orden doce. A temperatura baja ganan las que tienen más partículas ligeras, y la nuestra tiene menos que otras dos con las que se ha comparado. El criterio se retira de la ley."
+   "text": "Todas esas cuerdas tienen energía total cero, así que ninguna cae hacia otra. Y la energía de ese sector depende de cómo se escriba la cuerda: la misma da −1/6, 0 o −1/12 en tres escrituras. A temperatura baja ganan las que tienen más partículas ligeras, y la nuestra tiene menos que otras dos con las que se ha comparado. El criterio se retira de la ley."
   },
   {
    "id": "leyseis",
@@ -335,15 +503,17 @@
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Por qué un lado de la cuerda sube al paso 2 y el otro no",
-   "cases": "los quarks piden 10 y solo hay 9",
+   "cases": "un quark doble costaría 7/12 o 25/48, y el máximo es 1/2",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-left.md",
     "R10844",
-    "R10845"
+    "R10845",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11000"
    ],
    "reason": "Resultado: el electrón necesita un signo al dar una vuelta entera, y un lado tiene que darlo. Los quarks no caben en ese lado, así que el otro conserva sus 24 vibraciones.",
-   "text": "En cuatro dimensiones un lado con compañeros fermiónicos tiene 9 unidades libres. El color pide 6, la fuerza débil 2,5 y la hipercarga 1,5: suman 10. En el otro lado hay 22 y las mismas fuerzas piden 4. La cota es de Dixon, Kaplunovsky y Vafa, leída en un artículo posterior; la suma la hemos rehecho. Está impuesto que el espín del electrón nazca de esos compañeros. No cubre D-branas ni cuerdas de acoplo fuerte."
+   "text": "En cuatro dimensiones un lado con compañeros fermiónicos tiene 9 unidades libres. El color pide 6, la fuerza débil 2,5 y la hipercarga 1,5: suman 10. En el otro lado hay 22 y las mismas fuerzas piden 4. La cota es de Dixon, Kaplunovsky y Vafa (1987), leída ya en el original. Una comprobación independiente la refuerza: sin contar la hipercarga, el color y la débil caben justos, pero el quark doble saldría pesado. Está impuesto que el espín del electrón nazca de esos compañeros. No cubre D-branas ni cuerdas de acoplo fuerte."
   },
   {
    "id": "leysololado",
@@ -388,10 +558,15 @@
    "type": "condition",
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "Dos direcciones quietas, atadas a un hecho observado",
-   "cases": "quedan 8, 4 o 2, nunca 6 ni 0",
+   "name": "Lo que da cuatro dimensiones: la materia no es igual a su antimateria",
+   "cases": "vale con cualquier lado de cargas; quedan fuera 10, 8, 6 y 2",
    "dates": "29 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-anyleft.md",
+    "R11084",
+    "R11086",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11001",
     "agents/opus-5.5-high/reports/core-two.md",
     "R10720-R10724",
     "agents/opus-5.5-high/reports/core-left.md",
@@ -400,8 +575,8 @@
     "R10929",
     "CONSTRUCCION.md"
    ],
-   "reason": "Resultado condicionado: la materia y la antimateria de igual mano son distintas, y eso elimina los mundos con más planos quietos.",
-   "text": "Con un solo giro, si quedan dos planos quietos cada partícula aparece con las dos manos y las mismas cargas. No es lo que vemos. Queda uno, que son dos direcciones. Con el giro de tercios coincide con la cuenta 8 ÷ (1 + 3). El dato se midió en cuatro dimensiones: dice que van juntos, no por qué."
+   "reason": "Resultado condicionado, y es el apoyo más firme del 4: basta un quark doble de mano izquierda sin compañero de la misma mano y cargas opuestas.",
+   "text": "En 10, 6 y 2 dimensiones la antipartícula tiene la misma mano que la partícula, y eso no puede pasar. El 8 cae por dos caminos, cada uno con sus hipótesis. Está impuesto que un lado sea una supercuerda. No bastan el color, el electromagnetismo ni que la naturaleza distinga izquierda y derecha: hace falta la fuerza débil. Comprobado otra vez por otro agente de la misma línea. El dato se midió en cuatro dimensiones: dice que van juntos, no por qué, y no explica el 1 + 3 ni los primos 2 y 3."
   },
   {
    "id": "leyseleccion",
@@ -416,9 +591,11 @@
     "agents/opus-5.5-high/reports/core-two.md",
     "R10722",
     "R10723",
-    "R10729"
+    "R10729",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11001"
    ],
-   "reason": "Resultado, demostrado a mano y sin revisar: con las dos clases de carga supersimétrica y la materia que se observa, solo sirven cuatro dimensiones grandes.",
+   "reason": "Resultado, demostrado a mano por dos agentes de la misma línea: con las dos clases de carga supersimétrica y la materia que se observa, solo sirven cuatro dimensiones grandes.",
    "text": "El hecho observado es que una partícula y su antipartícula, girando en el mismo sentido, tienen cargas distintas. En 10 y en 6 dimensiones serían iguales. Usa un resultado de Astra. No deduce las cuatro dimensiones de la nada: las ata a otro hecho medido."
   },
   {
@@ -492,7 +669,7 @@
     "R10953"
    ],
    "reason": "Abierta: la operación de la ley, ella sola, da familias de 6 en 6. Añadir otra de orden 3, que llamamos h, da tres. Nada nos dice por qué existe h.",
-   "text": "h mueve solo el lado de las cargas y rompe el intercambio entre los dos bloques E₈, que era lo que borraba las familias. La elegimos nosotros, y también qué fuerzas del resultado son las nuestras. Astra ha encontrado un criterio que la elige sin contar familias: mismo coste en los tres trozos de la red, las tres energías completas, un E₆ entero conservado y trato distinto a los dos bloques. Queda una h y su inversa, y las dos dan tres familias en la lectura común. Lo escribió conociendo los ejemplos, así que es una pista y no una predicción (R2457 y R2458, en su rama). Queda en marcha, sin conclusiones, la búsqueda de una cuerda con todo a la vez."
+   "text": "h mueve solo el lado de las cargas y rompe el intercambio entre los dos bloques E₈, que era lo que borraba las familias. La elegimos nosotros, y también qué fuerzas del resultado son las nuestras. Astra ha encontrado un criterio que la elige sin contar familias: mismo coste en los tres trozos de la red, las tres energías completas, un E₆ entero conservado y trato distinto a los dos bloques. Queda una h y su inversa, y las dos dan tres familias en la lectura común. Lo escribió conociendo los ejemplos, así que es una pista y no una predicción (R2457 y R2458, en su rama). M50 da tres de otra manera, una por plano, con la operación puesta en los tres. Queda en marcha, sin conclusiones, la búsqueda de una cuerda con todo a la vez."
   },
   {
    "id": "leyhiper",
@@ -518,7 +695,7 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "La cuerda del elemento común",
-   "cases": "vacío −1/6 en los dos lados; 692 campos; sin anomalía ni taquión",
+   "cases": "vacío −1/6 en el lado de las cargas; 692 campos; sin anomalía ni taquión",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-bridge.md",
@@ -526,10 +703,14 @@
     "R10770-R10772",
     "agents/opus-5.5-high/reports/core-both.md",
     "R10803-R10805",
-    "R10811"
+    "R10811",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11003",
+    "R11004",
+    "R11009"
    ],
    "reason": "Abierta: es donde mejor se ve el tercer paso en los dos lados. La excitación de 1/6 da materia con carga y de una sola mano, sin añadir nada. Le faltan las tres familias.",
-   "text": "Red E₈ × E₈ × E₆, con la operación en los dos bloques E₈. Un segundo programa ha repetido la cuenta y coincide peso a peso: 612 campos netos. El estado que paga 1/6 a cada lado aparece en 36 puntos por 2 vibraciones, 72 estados con color y fuerza débil. Con el color y la fuerza débil que la operación deja en los dos bloques, el número neto es cero, porque los bloques se intercambian. Corregido: con otras lecturas de las mismas fuerzas salen 6, 12 o 24. En un solo bloque quedan 18 quarks dobles y cargas sueltas en sextos. Es de donde parte la búsqueda de familias."
+   "text": "Red E₈ × E₈ × E₆, con la operación en los dos bloques E₈. Un segundo programa ha repetido la cuenta y coincide peso a peso: 612 campos netos. El estado que paga 1/6 a cada lado aparece en 36 puntos por 2 vibraciones, 72 estados con color y fuerza débil. Con el color y la fuerza débil que la operación deja en los dos bloques, el número neto es cero, porque los bloques se intercambian. Corregido: con otras lecturas de las mismas fuerzas salen 6, 12 o 24. En un solo bloque quedan 18 quarks dobles y cargas sueltas en sextos. Es de donde parte la búsqueda de familias. Un tercer método confirma los 692 campos y los 612 netos. El −1/6 del lado derecho depende de cómo se escriba."
   },
   {
    "id": "m48",
@@ -543,10 +724,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-families.md",
     "R10828-R10830",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11005",
+    "R11007",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Candidato como laboratorio de la ley, no como modelo de nuestro mundo. Tiene las tres energías completas y tres quarks dobles sin reflejos: una pareja y uno suelto. Falla en la hipercarga.",
-   "text": "Con la operación de la ley en los dos bloques E₈ y la h (1, 4, 1; 0, 3, 3). Solo el quark suelto recibe masa directa, arriba y abajo. Las cargas son enteras y se puede llegar al grupo del Modelo Estándar con la parte de cargas de D = 0. Lo que falla: k_Y = 17/3, que da sen² = 0,15 en la escala de la cuerda. F = 0 está sin comprobar y sobran parejas: 8 de u, 9 de d, 26 de e y 7 de dobletes."
+   "reason": "Candidato como laboratorio de la ley, no como modelo de nuestro mundo. Tiene las tres energías completas y tres quarks dobles sin reflejos. Falla en la hipercarga.",
+   "text": "Con la operación de la ley en los dos bloques E₈ y la h (1, 4, 1; 0, 3, 3). Corregido: «dos y una» vale en 4 de las 12 maneras de señalar nuestras fuerzas dentro de ella; en las otras 8 los tres quarks dobles son las tres caras de una fuerza oculta. En las primeras, solo el quark suelto recibe masa directa, arriba y abajo. Las tres familias están confirmadas con un tercer programa. Las cargas son enteras y se puede llegar al grupo del Modelo Estándar con la parte de cargas de D = 0. Lo que falla: k_Y = 17/3, que da sen² = 0,15 en la escala de la cuerda. F = 0 está sin comprobar y sobran parejas: 8 de u, 9 de d, 26 de e y 7 de dobletes."
   },
   {
    "id": "m49",
@@ -560,10 +744,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-families.md",
     "R10831",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11006",
+    "R11008",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Candidato como laboratorio de la ley, no como modelo de nuestro mundo. La hipercarga sale bien y no hay quarks dobles reflejados, pero ningún quark doble recibe masa a primer orden.",
-   "text": "Cada fuerza conocida es la suma de dos copias, una por bloque, y hay campos ligeros que las unen. Las tres familias son las tres caras de una fuerza SU(3) oculta y nacen todas en un sector. Pierde el dibujo completo de la ley: el sector de orden tres empieza en 0 y no en −1/3. F = 0 está sin comprobar."
+   "text": "Cada fuerza conocida es la suma de dos copias, una por bloque, y hay campos ligeros que las unen. Las tres familias son las tres caras de una fuerza SU(3) oculta y nacen todas en un sector. Pierde el dibujo completo de la ley: el sector de orden tres empieza en 0 y no en −1/3. Las tres familias están confirmadas con un tercer programa. Corregido: en toda lectura a la que se llega con campos ligeros sobran además octetes de color o tripletes débiles, seis como poco. F = 0 está sin comprobar."
   },
   {
    "id": "leyasim",
@@ -597,7 +784,7 @@
     "R10801"
    ],
    "reason": "Resultado, y es el primer fallo de la lectura literal: las cuentas 26, 10 y 4 se leen en el lado izquierdo; el derecho empieza ya en el paso 2.",
-   "text": "A la izquierda quedan sueltas 24 vibraciones; con la parte de orden 2 quedan 8, y al añadir la de orden 3 quedan 2. A la derecha, la parte de orden 2 deja vacío 0 y no −1/2. Los fermiones entraron antes, con otro signo de orden 2."
+   "text": "A la izquierda quedan sueltas 24 vibraciones; con la parte de orden 2 quedan 8, y al añadir la de orden 3 quedan 2. A la derecha, en esta escritura, la parte de orden 2 deja vacío 0 y no −1/2. Los fermiones entraron antes, con otro signo de orden 2."
   },
   {
    "id": "leydosuno",
@@ -616,10 +803,14 @@
     "R10828",
     "R10831",
     "agents/opus-5.5-high/reports/core-split.md",
-    "R10881-R10883"
+    "R10881-R10883",
+    "agents/opus-5.5-high/reports/core-check.md",
+    "R11007",
+    "agents/opus-5.5-high/reports/core-invariant.md",
+    "R11070"
    ],
-   "reason": "Resultado, corregido: nunca hay tres copias iguales en todo. M48 las tiene como dos y una; M49, como un triplete de una fuerza oculta.",
-   "text": "La razón es el propio giro: dos planos giran igual y el tercero no. Queda una simetría exacta de 72 operaciones que mezcla los dos iguales. Ese es el rastro del reparto 1/72 + 1/144; el 1/48 sin partir cuesta lo mismo y no lo tiene."
+   "reason": "Resultado, corregido: nunca hay tres copias iguales en todo. M48 las tiene como dos y una en 4 de sus 12 lecturas y como triplete en las demás; M49, como un triplete de una fuerza oculta.",
+   "text": "La razón es el propio giro: dos planos giran igual y el tercero no. Queda una simetría exacta de 72 operaciones que mezcla los dos iguales. Esa simetría solo se ve al escribir el giro como 1/6, 1/6 y 1/3; en las otras dos escrituras de la misma cuerda no aparece a la vista. Las copias iguales sí son de la cuerda."
   },
   {
    "id": "leypareja",
@@ -13883,7 +14074,7 @@
    "sources": [
     "notes/core-61.md"
    ],
-   "reason": "La cuerda sin supersimetría y sin taquiones más conocida en 10 dimensiones. No se recorrieron sus versiones de cuatro.",
+   "reason": "La cuerda sin supersimetría y sin taquiones más conocida en 10 dimensiones. De sus versiones de cuatro solo se ha construido una, M50, con un tercio de vuelta en los tres planos; las demás no se han recorrido.",
    "text": "Nuestros modelos sin supersimetría se construyen de otra forma, con giros en cuatro dimensiones."
   },
   {
@@ -25119,6 +25310,56 @@
    "a": "leyreglas",
    "b": "m30",
    "label": "permite una vía que su hija prohíbe"
+  },
+  {
+   "a": "m50",
+   "b": "fso16",
+   "label": "una versión suya de cuatro dimensiones"
+  },
+  {
+   "a": "m50",
+   "b": "m48",
+   "label": "otra manera de tener tres familias"
+  },
+  {
+   "a": "leyd6",
+   "b": "m20",
+   "label": "el mismo lado izquierdo"
+  },
+  {
+   "a": "leyd6",
+   "b": "leydos",
+   "label": "lo que no pueden tener"
+  },
+  {
+   "a": "leytorres",
+   "b": "leycuerda",
+   "label": "la cuenta se hace en esta cuerda"
+  },
+  {
+   "a": "leytorres",
+   "b": "leypasos",
+   "label": "los mismos cuatro números, leídos en los estados"
+  },
+  {
+   "a": "leytorres",
+   "b": "leydoslados",
+   "label": "la otra lectura: aquí suman, allí se cancelan"
+  },
+  {
+   "a": "leyescritura",
+   "b": "leycuerda",
+   "label": "tres maneras de escribir esta cuerda"
+  },
+  {
+   "a": "leyescritura",
+   "b": "leymaneras",
+   "label": "esa cuenta depende de la escritura"
+  },
+  {
+   "a": "leydos",
+   "b": "d4quarks",
+   "label": "la misma regla, contada desde los quarks"
   }
  ]
 }

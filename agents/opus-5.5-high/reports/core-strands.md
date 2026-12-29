@@ -216,3 +216,8 @@ R11193 a R11199 quedan libres.
 **Siguiente paso.** Una pregunta corta sobre la cuerda de los dos E8: ¿obliga algo a que los 8 movimientos conjuntos izquierdos sean compañeros de las 8 direcciones derechas? Si la respuesta es sí, el número de ciclos quedaría fijado en 8 y solo competirían los órdenes 5 y 2 × 3. El 5 se queda en D = 6 y sin supersimetría.
 
 **Mapa.** Permutación 2·3·6 de A₂¹¹: **en reserva** (ilustración; con materia de una mano pierde el −1/6). SU(3)⁷: **en reserva** (sin top en los vacíos resueltos). M51 no cambia.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- **Corrección de `core-eight` (R11232):** que el vacío −1/6 y la materia de una mano se excluyan es propio de A₂¹¹. Con exp(2πiY) en los dos E₈ conviven: 612 estados netos, todos a un cuanto del suelo de su clase (R11230).
+- Los 8 ciclos iguales a las 8 direcciones de la supercuerda no son una coincidencia, y tampoco eligen el orden: 8 torres netas salen con cualquier operación (R11221).

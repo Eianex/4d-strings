@@ -190,3 +190,7 @@ R11213 a R11219 quedan libres.
 **Siguiente paso.** Una pregunta corta que decide si el 3 tiene apoyo en los datos: en A3 + A3 y D4 + A1 + A1, ¿puede haber exactamente tres familias del Modelo Estándar con un solo giro de orden 4 a la derecha, sin desplazamientos extra? Si la respuesta es no por un argumento general, «tres familias con una sola operación» pide un 3. Si es sí, el 3 queda como elección y conviene dejar de buscarle una razón en la materia.
 
 **Mapa.** Ningún modelo cambia de estado. La cuerda del paso 3 (E6 × SU(3) en los dos E8, orden 3): control.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- La tabla 3 de arXiv:1808.06622 se ha abierto otra vez: 149 + 27 en Z4, una en Z7 y ninguna fila de Z3. R11212 se registra como *heurístico*: es un juicio sobre el principio.

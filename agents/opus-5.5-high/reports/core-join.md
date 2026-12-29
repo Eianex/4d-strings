@@ -186,3 +186,8 @@ R11172 a R11179 quedan libres.
 **Siguiente paso.** Atacar la única frase impuesta que queda en el paso 4, «la más corta». Pregunta concreta: ¿hay un hecho medido, no una preferencia, que separe el orden 3 del 4? El primero que mirar es la relación de mezcla de los tres planos: con (1, 1, 1)/3 los tres son iguales y con (1, 1, 2)/4 son dos y uno, y `core-pairs` ya tiene la regla de masas de cada caso. Si los datos prefieren 2 + 1, van contra el orden 3 solo y a favor de 2 × 3 o de 4.
 
 **Mapa.** Cuerda 1 (SO(10) × SU(4), orden 4) y cuerda 2 (orden 8): apartadas, controles. Ningún modelo cambia de estado.
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- Precisión de `core-short` (sección 7 de aquel informe): sí hay más parejas de cosas que separar, las familias entre sí y el color de la débil, y las dos piden un 2 (R11208, R11210). «La más corta» queda como regla para ordenar los pasos, no como ley (R11212).
+- Con un solo giro de cuartos en la red D₆ el número de familias es par (R11204): allí el 4 no vale igual que el 3.

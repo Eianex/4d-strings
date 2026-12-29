@@ -6530,7 +6530,8 @@ def test_r10980_r11232_stored_data_of_integration_62():
     assert len(patterns[8]) == 186 and sum(map(len, patterns.values())) == 1575
     assert [p for p in patterns[8] if pays(p)] == [two_three, (5,) * 4 + (1,) * 4]
     winners = [p for ps in patterns.values() for p in ps if pays(p)]
-    assert len(winners) == 13 and [p for p in winners if set(p) <= {1, 2, 3, 6} and 6 in p] == [two_three]
+    assert len(winners) == 13
+    assert [p for p in winners if set(p) <= {1, 2, 3, 6} and 6 in p] == [two_three]
     assert (8, 8, 4, 2, 1, 1) in winners and (11, 11, 1, 1) in winners
     equal = [p for p in patterns[8] if len({p.count(n) for n in p}) == 1]
     assert len(equal) == 5

@@ -7,8 +7,9 @@
   s610     stored massless states of model 610: helicity against q, scalars, three families by half, tree Yukawas by q of the Higgs
   m27      the same for M27 (spectrum rebuilt from the stored shifts)
   astra    check of Astra's input of 29 Dec (vacuum -1/6 assumed; order of the spinor lift; units of step 3 for every D >= 4)
+  balance  Astra's R2454, preliminary form: the first positive NS fermion mode pays the vacuum, half turns included; which turns allow a massless turned scalar
   cache    helicity against q in the pickled spectra of orbit 5 (argument: path of full.pkl, not in the repository)
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | astra | cache FILE
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_nosusy.py fermion | turns | sectors | s610 | m27 | astra | balance | cache FILE
 q = r1 + r2 + r3 (inner H-momentum); a state of common charge q spends q^2/(2m) of its weight there, m inner planes.
 """
 import json
@@ -218,6 +219,43 @@ def astra():
         c = F(3 * (10 - d), 2)
         print(f"D = {d}: inner units on a side with partners {c}, needed 10")
         assert c <= 9
+
+
+def balance():
+    seen, half = Counter(), []
+    for n in (24, 30, 42):
+        for k in combinations_with_replacement(range(n // 2 + 1), 4):
+            t = [F(x, n) for x in k]
+            if not any(t):
+                continue
+            vac, top, turned = -H + sum(t) / 2, max(t), sum(x > 0 for x in t)
+            modes = [y for x in t for y in (H - x, H + x) if y > 0]       # positive fermion modes of the eight real partners (two of each)
+            pays = vac == -min(modes)
+            if top < H:
+                assert pays == (sum(t) == 2 * top)
+                if pays:
+                    seen[turned] += 1
+                    assert turned >= 2 and (turned != 2 or t[2] == t[3]) and (turned != 3 or t[1] + t[2] == t[3])
+            elif pays:
+                half.append(tuple(t))
+    print("first positive fermion mode pays the vacuum, largest turn < 1/2: solutions by number of turned planes", dict(seen))
+    print("largest turn = 1/2: solutions with a positive mode", half, "; S = 2M then means vacuum 0 and only zero modes")
+    assert not half
+    # massless scalars of a sector with three turned planes, no lattice momentum and no boson oscillator: r = t + integers, energy r^2/2 + E
+    kinds = Counter()
+    for n in (24, 30, 42):
+        for k in combinations_with_replacement(range(1, n // 2 + 1), 3):
+            t = [F(x, n) for x in k]
+            e0 = -H + sum(x * (1 - x) for x in t) / 2
+            zero = [m for m in product(range(-2, 3), repeat=3) if sum((x + y)**2 for x, y in zip(t, m, strict=True)) / 2 + e0 == 0]
+            a, b = sum(t) == 2 * t[2], sum(t) == 1
+            assert bool(zero) == (a or b)
+            if zero:
+                q = {abs(sum(s * (x + y) for s, x, y in zip(sg, t, m, strict=True))) for m in zero for sg in product((1, -1), repeat=3)
+                     if sum(s * x for s, x in zip(sg, t, strict=True)).denominator == 1}
+                assert q <= {0, 1} and 1 in q and (t[2] == H or q == {1})
+                kinds["S = 2M" if a and not b else "S = 1" if b and not a else "both"] += 1
+    print("a massless scalar of that kind exists exactly if S = 2M or S = 1:", dict(kinds), "; its common charge is 1 (0 or 1 with a half turn)")
 
 
 def cache():

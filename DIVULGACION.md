@@ -1,6 +1,99 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, quinta entrada): por qué solo una familia pesa mucho, y por qué la masa del electrón y la vida del protón van juntas
+## Lo último (29 de diciembre, sexta entrada): cómo una fuerza que no vemos puede decidir cuánto pesan las partículas
+
+**En una frase.** Ya sabemos qué tres cosas pedirle a la próxima cuerda, y una de ellas es que tenga dos fuerzas ocultas pequeñas y distintas, porque una fuerza que se hace intensa puede fijar una masa sin que la elijamos nosotros.
+
+### 1. De dónde sale la masa del protón
+
+Un protón está hecho de dos quarks up y un quark down. Sumemos sus masas:
+
+0,002 + 0,002 + 0,005 = 0,009 GeV.
+
+El protón pesa 0,938 GeV, **cien veces más**. El resto es energía: la de la fuerza de color, que mantiene encerrados a los quarks.
+
+¿Y por qué sale cerca de 1 GeV y no otro número? Porque la fuerza de color cambia con la energía. Se mide con un número, α. A 91 GeV vale 0,118. Es cómodo usar su inverso, 1/α = 8,5: cuanto más pequeño es el inverso, más intensa es la fuerza. Al bajar la energía, el inverso baja poco a poco. Cuando llega a cero, la fuerza es tan intensa que encierra a los quarks.
+
+La energía a la que pasa eso se calcula así:
+
+energía = 91 GeV × e^(−2π × 8,5 / 7,67).
+
+El 7,67 dice lo deprisa que cambia la fuerza. Sale de 11 (tres colores, a 11/3 cada uno) menos 3,33 (cinco tipos de quarks, a 2/3 cada uno). El exponente es −2 × 3,14 × 8,5 / 7,67 = −7,0, y e^(−7,0) = 0,00095. Así que
+
+energía = 91 × 0,00095 = **0,09 GeV**.
+
+Las cuentas finas dan entre 0,2 y 0,3 GeV: esta, tan corta, acierta el orden de magnitud. Lo importante es de dónde ha salido un número tan pequeño: **de un exponente**. Nadie ha elegido una masa. Bastan la intensidad a alta energía y el número de colores.
+
+### 2. Lo mismo, con una fuerza que no vemos
+
+Muchas cuerdas traen fuerzas de más que nuestras partículas no notan. Las llamamos ocultas. Si una se hace intensa, también crea su propia escala, y esa escala puede decidir cuánto pesan las supercompañeras: las parejas que la supersimetría da a cada partícula, y que nadie ha visto.
+
+La estimación que usamos para una fuerza oculta de C colores y sin materia es
+
+masa = (tamaño de partida) × e^(−2π × x / C),
+
+donde x es el inverso de la intensidad a la energía de la cuerda. Pongamos x = 8, que es un ejemplo nuestro.
+
+**Con tres colores.** El exponente es −2 × 3,14 × 8 / 3 = −16,8, y e^(−16,8) = 5 × 10⁻⁸. El tamaño de partida ronda 4,5 × 10¹⁷ GeV; sale de la masa de Planck, 2,4 × 10¹⁸ GeV, por un factor que solo sabemos estimar. Entonces
+
+masa = 4,5 × 10¹⁷ × 5 × 10⁻⁸ ≈ **2 × 10¹⁰ GeV**.
+
+**Con la fuerza oculta de M30.** Es de un tipo llamado E₆ y cuenta como 12 colores. El exponente es −2 × 3,14 × 8 / 12 = −4,2, y e^(−4,2) = 0,015. El tamaño de partida es 1,8 × 10¹⁸ GeV, así que
+
+masa = 1,8 × 10¹⁸ × 0,015 ≈ **3 × 10¹⁶ GeV**.
+
+De una a otra hay un millón de veces. Solo hemos cambiado el número de colores.
+
+¿Cuál conviene? La masa medida del Higgs, 125 GeV, pide supercompañeras por debajo de unos 5 × 10¹¹ GeV, si por debajo no hay más partículas que las conocidas. La de tres colores cabe. **La de M30 se pasa decenas de miles de veces,** y con las fuerzas medidas dentro de la cuenta, cien mil. Y no se puede apagar: no tiene materia propia, y sin ella ningún campo encendido la rompe. M30 sigue primera en la lista, pero habrá que romper esa fuerza al construirla.
+
+*Los tamaños son estimaciones. Pueden fallar por diez o por cien. Que la E₆ de M30 no tenga materia sí está calculado.*
+
+### 3. Por qué hacen falta dos
+
+Hemos elegido x = 8. En una cuerda, x no es un número fijo: es el valor de un campo, y puede cambiar. ¿Quién lo sujeta?
+
+Con una sola fuerza oculta, nadie. Su energía es menor cuanto mayor es x, y un campo se mueve hacia donde la energía baja. Es una cuesta sin fondo. x crece para siempre y todas las fuerzas se apagan, también las nuestras.
+
+Con dos fuerzas ocultas de signos contrarios puede haber un hoyo. Pero hay que equilibrarlas. Pongamos tres y cinco colores, otra vez con x = 8:
+
+- la de tres trae e^(−16,8) = 5 × 10⁻⁸;
+- la de cinco trae e^(−2 × 3,14 × 8 / 5) = e^(−10,1) = 4 × 10⁻⁵.
+
+La segunda es unas 800 veces mayor y ganaría siempre. Hay que rebajarla, y lo único que la rebaja es tener materia propia y pesada. La cuenta completa pide dividirla por unas 800. Con nueve parejas de esa materia, cada una tendría que pesar el 2 % de la escala de la cuerda. No es un número raro.
+
+De ahí sale una regla corta: **la fuerza mayor necesita al menos tres parejas pesadas por cada color de diferencia.** Entre 3 y 5 colores hay dos de diferencia: seis parejas.
+
+Hemos leído cinco cuerdas con esta regla y **ninguna la cumple**.
+
+### 4. Lo que todavía no sale
+
+El hoyo existe en el papel, pero tiene dos defectos serios. Su energía es negativa, y la del espacio vacío que medimos es casi cero y positiva. Además, dentro de él la supersimetría sigue intacta, y eso querría decir que cada partícula pesa lo mismo que su compañera. No es así. Algo tiene que levantar el hoyo hasta cero y separar esas masas. **Hoy lo suponemos; no lo hemos calculado en ninguna cuerda.**
+
+La idea de las dos fuerzas no es nuestra: tiene más de treinta años. Lo nuestro son los números para el rango que nos hace falta y la lectura de nuestras cuerdas.
+
+### 5. Por qué el Higgs se escapa en 43 cuerdas
+
+La otra petición viene de un reloj. En las cuerdas que mirábamos antes hay una simetría de tres horas: 0, 1 y 2, y el 3 es lo mismo que el 0. Llamemos t a la hora que tiene que marcar un contacto para poder existir.
+
+Las leyes de las fuerzas obligan a que la masa del Higgs marque 4 × t, si todas las partículas de más pesan por la vía normal. Pero en un reloj de tres horas
+
+4 × t = t + 3 × t = t,
+
+porque 3 × t son vueltas completas. Con t = 1: 4 × 1 = 4, que es lo mismo que 1. **La masa del Higgs marca justo la hora permitida.** Nada impide que sea enorme, y el Higgs real pesa solo 125 GeV.
+
+Pasa en las 43 cuerdas que hemos mirado de ese tipo. *Se deduce de las cargas, sin sortear nada.* A cambio hay una noticia buena: en 20 de ellas el protón puede quedar protegido del todo mientras pesan el top, el bottom y el tau. *Es una cuenta de lo que está permitido; no hay equilibrio.*
+
+¿La salida? Otro reloj, en el que lo permitido sea media vuelta, t = 1/2. Entonces 4 × 1/2 = 2 vueltas completas, que es la hora 0. Y como lo permitido es 1/2, la masa del Higgs queda **prohibida**. Es la simetría del cuarto de vuelta de la entrada anterior. Una de las 43, M6, tiene además ese otro reloj, pero no se le encuentra equilibrio con él.
+
+### 6. Lo que pedimos a la próxima cuerda
+
+1. **Un reloj de media vuelta,** que cuide del Higgs y del protón.
+2. **Dos fuerzas ocultas pequeñas y distintas;** por ejemplo, de 3 y 5 colores.
+3. **Una sola familia muy pesada** por la forma del espacio oculto, como en M30.
+
+Hay tres estudios en marcha que buscan cuerdas nuevas. Todavía no contamos nada de ellos. Cuando acaben, esta lista dirá en segundos cuáles merecen más trabajo.
+
+## 29 de diciembre (quinta entrada): por qué solo una familia pesa mucho, y por qué la masa del electrón y la vida del protón van juntas
 
 **En una frase.** Hemos encontrado una cuerda, M30, en la que solo pesa mucho una familia por la forma en que gira su espacio oculto; todavía no es nuestro universo, porque las fuerzas no se juntan y el protón se rompería.
 

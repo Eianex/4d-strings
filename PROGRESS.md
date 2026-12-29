@@ -4,6 +4,60 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 29 de diciembre de 2026 (sexta entrada) · Frente B: ya sabemos qué pedirle a la próxima cuerda; ninguna de las guardadas que hemos leído lo cumple, y M30 sigue primera con una condición más
+
+**La idea.** Hoy no hay un modelo nuevo. Hay algo que hacía falta antes de construir otro: la lista de lo que tiene que traer. Sale de tres preguntas. ¿Por qué las cuerdas del giro de un tercio no consiguen a la vez un Higgs ligero y todo lo demás? ¿Puede la propia cuerda fijar cuánto pesan las supercompañeras, en vez de elegirlo nosotros? ¿Y qué hace falta para que fije también la intensidad de las fuerzas? **Sigue sin haber ningún equilibrio que sea nuestro universo.**
+
+Un autor por informe, sin revisión externa. W es la energía que decide masas y contactos; «fuerza oculta», una fuerza que nuestras partículas no notan.
+
+| | impuesto | deducido | contraejemplo que lo tumbaría |
+|---|---|---|---|
+| las 43 cuerdas del giro 1/3 | supersimetría, una simetría exacta de orden 3, y que todo lo que sobra pese desde W | la masa del Higgs queda siempre permitida | una simetría que cambie el signo de W: M6 la tiene, y no tiene equilibrio con ella |
+| peso de las supercompañeras | una fórmula estimada para la fuerza oculta | con la E₆ de M30 sale demasiado alto | que la estimación falle cien veces o más |
+| intensidad de las fuerzas | dos fuerzas ocultas y todo lo demás quieto | la mayor necesita materia pesada | correcciones que no sabemos calcular |
+
+**1. En las 43 cuerdas del giro 1/3 falla lo mismo: el Higgs (R10140 a R10146).**
+
+- **La causa es una sola cuenta.** Si las parejas de más reciben su masa de W, la simetría que protege al protón permite también una masa enorme para el Higgs. Pasa en las 43. *Deducido de las cargas.* Solo escapan una simetría que cambie el signo de W, o una pareja cuya masa venga de otro sitio.
+- **El protón, en cambio, se puede salvar.** En 20 de las 43 caben a la vez un protón protegido de forma exacta, el top, el bottom, el tau y todas las parejas de más con masa. *Calculado, solo por cargas: dice qué está permitido, no que exista el equilibrio.*
+- **Con neutrinos ligeros quedan cinco:** 27, 47, 36ABA3, M4 y 847A0A. Al pedir tamaños concretos, 847A0A falla. En 36ABA3 falla una de sus tres opciones, y el resto quedó sin decidir porque paramos la búsqueda a las tres horas.
+- **Decisión:** ninguna de ellas recibe el siguiente esfuerzo. M2 sigue de candidata, detrás de M30, aunque no tiene ninguna simetría de este tipo que proteja al protón.
+
+**2. Una fuerza oculta puede fijar el peso de las supercompañeras, pero la de M30 es demasiado fuerte (R10260 a R10268).** *Todos los tamaños de este apartado son heurísticos: estimaciones de orden de magnitud.*
+
+- **Cómo.** Una fuerza que se hace intensa al bajar la energía crea su propia escala, igual que la fuerza de color crea la masa del protón. El peso de las supercompañeras queda fijado, salvo un factor desconocido entre 0,01 y 100.
+- **M30 y M31.** Su fuerza oculta E₆ no tiene materia, así que ningún campo encendido puede romperla. *Eso sí está calculado.* En M30 daría supercompañeras de 4·10¹⁶ GeV o más, unas cien mil veces por encima de lo que admite el Higgs en el caso habitual. En M31 las fuerzas no se juntan nunca. **La E₆ de M30 tiene que romperse.**
+- **M2 y M6.** Ninguna fuerza oculta les sirve: el peso sigue siendo elegido.
+- **La cuerda 56 es la que más se acerca.** Da entre 10¹² y 2·10¹³ GeV, de 3 a 40 veces más de lo que admite el Higgs, y sus fuerzas fallan entre 3,4 y 5,3 unidades. Se toleran 0,3.
+
+**3. Para fijar también la intensidad hacen falta dos fuerzas ocultas distintas (R10300 a R10309).** *Heurístico. El mecanismo es conocido; los números para nuestro caso son nuestros.*
+
+- **Una sola no vale.** Empuja la intensidad de todas las fuerzas hacia cero. Dos distintas se frenan entre sí, y solo si la mayor lleva bastante materia pesada.
+- **Ninguna de las cinco cuerdas leídas lo cumple:** ni M30, ni M31, ni la 56, ni las otras dos de la clase de M30. Romper la E₆ de M30 en tres fuerzas iguales tampoco basta, porque tres iguales actúan como una.
+- **Lo que no está resuelto.** El equilibrio que sale tiene energía negativa y la supersimetría intacta. Nuestro universo no es así. Hace falta algo que suba la energía hasta cero, y hoy **lo suponemos**, no lo calculamos.
+
+**Lo que pedimos a la próxima cuerda.** Vale para la vía con supersimetría, que es una elección nuestra.
+
+1. **Una simetría exacta que cambie el signo de W:** un cuarto de vuelta para la materia y nada para el Higgs. Protege a la vez al Higgs y al protón.
+2. **Dos fuerzas ocultas pequeñas y distintas.** La menor, de tres a cinco colores; la mayor, con al menos tres parejas pesadas por cada color de diferencia. Con la simetría del punto 1 y las fuerzas visibles de nivel 1, lo más sencillo es 3 y 5 colores, o 5 y 7.
+3. **Una sola familia pesada por estructura,** como en M30.
+
+Y dos exámenes que vendrán después: que las tres fuerzas medidas se junten justo donde lo digan las ocultas, sin elegir masas, y que algo calculado suba la energía a cero.
+
+**Correcciones.**
+
+| decíamos | es |
+|---|---|
+| las supercompañeras no pueden pasar de 5·10¹¹ GeV | solo si por debajo no hay más partículas que las conocidas (R10268) |
+| basta una fuerza oculta de cinco colores o menos (informe de esta misma tanda) | eso vale para la menor de dos |
+| el cuarto de vuelta pide un número impar de colores ocultos (R10184) | con color de nivel 1 o 3; con nivel 2, como en M2 y M6, ninguna fuerza oculta pura de nivel 1 vale (R10305) |
+
+**El orden de trabajo.** M30 primera, con la condición de romper su E₆. M2, detrás.
+
+**Cómo se sigue.** Leer las fuerzas ocultas y su materia en las listas que salgan de los tres estudios en marcha, `sixth-shifts`, `sixth-lattices` y `z4r-build`, y pasarles esta lista. De ellos no contamos conclusiones todavía.
+
+*Registro: 26 resultados nuevos (R10140 a R10146, R10260 a R10268, R10300 a R10309) y notas en otros cuatro. Detalle técnico: secciones 383 a 385 de `notes/e6-transposition-331.md`.*
+
 ## 29 de diciembre de 2026 (quinta entrada) · Frente B: una clase de cuerdas en la que solo pesa una familia, por su estructura (M30); M14 pasa a la reserva, porque proteger al protón le quita la masa al electrón y al muon
 
 **La idea.** En la naturaleza una familia de quarks pesa muchísimo más que las otras dos. En las cuerdas que mirábamos, los tres planos ocultos giraban igual, y las tres familias tendían a salir iguales. Ahora hemos cambiado el giro: dos planos dan un sexto de vuelta y el tercero, un tercio. Ese plano distinto rompe el empate, y en una cuerda, **M30**, pesan de entrada un solo quark up, un solo quark down y un solo leptón. Es lo que nos faltaba y por eso pasa a ser la primera de la lista. **No es un modelo de nuestro universo:** le fallan las fuerzas y el protón, y no tiene ningún equilibrio resuelto.

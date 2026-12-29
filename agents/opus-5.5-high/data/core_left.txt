@@ -1,0 +1,125 @@
+# turns
+vacuum  angles  det(1 - g)  order  first boson, fermion mode
+  -1/6       1/6, 1/6, 1/3    3    6   1/6  1/6
+  -1/8       1/8, 1/4, 3/8    4    8   1/8  1/8
+ -1/12     1/12, 1/3, 5/12    3   12   1/12  1/12
+ -1/14       1/7, 2/7, 3/7    7    7   1/7  1/14
+     0     1/12, 5/12, 1/2    4   12   1/12  0
+     0       1/8, 3/8, 1/2    8    8   1/8  0
+     0       1/6, 1/3, 1/2   12    6   1/6  0
+     0       1/4, 1/4, 1/2   16    4   1/4  0
+     0       1/3, 1/3, 1/3   27    3   1/3  1/6
+9 turns; the lowest vacuum belongs to one only
+# type2
+inner units: colour with triplets 6  weak with doublets 5/2  hypercharge 3/2  total 10  room 9
+SU(2) on that side: its spinors have energy above zero by at least |rho|^2/(2k) at every level
+SU(3) on that side: its spinors have energy above zero by at least |rho|^2/(2k) at every level
+SU(5) on that side: its spinors have energy above zero by at least |rho|^2/(2k) at every level
+on a side at step 1 the same forces take 4 of 22 units
+# chiral
+turn (1, 1, 2)/4: chi 48, net families of E6 24
+turn (1, 2, 5)/8: chi 48, net families of E6 24
+turn (1, 3, 4)/8: chi 48, net families of E6 24
+turn (1, 1, 1)/3: chi 72, net families of E6 36
+turn (1, 1, 4)/6: chi 48, net families of E6 24
+turn (1, 2, 3)/6: chi 48, net families of E6 24
+turn (1, 4, 7)/12: chi 48, net families of E6 24
+# split
+inner planes 1, D = 8: cost 1/2, vacuum of space + partners + common charge -5/12, sum 1/12, all the rest -1/12
+inner planes 2, D = 6: cost 1/4, vacuum of space + partners + common charge -7/24, sum -1/24, all the rest 1/24
+inner planes 3, D = 4: cost 1/6, vacuum of space + partners + common charge -1/6, sum 0, all the rest 0
+inner planes 4, D = 2: cost 1/8, vacuum of space + partners + common charge -1/24, sum 1/12, all the rest -1/12
+# cycle
+M26: unbroken block 46  fields of the plane phases 1/3, -1/3 on the three E6 (fields, commuting): [(16, 0), (16, 0)]  phases (thirds) of the roots of the shifted A2: {0: 2, 1: 2, 2: 2, 3: 1, 4: 1, 5: 1}
+order-3 elements of one E6 (labels, unbroken dimension, (fields, commuting) at 1/3 and -1/3):
+   (3, 0, 0, 0, 0, 0, 0) 78 [(0, 0), (0, 0)]
+   (2, 0, 0, 0, 0, 0, 1) 46 [(16, 0), (16, 0)]
+   (1, 0, 0, 0, 0, 0, 2) 46 [(16, 0), (16, 0)]
+   (0, 0, 0, 0, 0, 0, 3) 78 [(0, 0), (0, 0)]
+   (1, 0, 0, 0, 0, 1, 0) 28 [(25, 1), (25, 1)]
+   (0, 0, 0, 0, 0, 1, 1) 36 [(21, 1), (21, 1)]
+   (0, 0, 0, 0, 1, 0, 0) 24 [(27, 3), (27, 3)]
+   (1, 0, 0, 1, 0, 0, 0) 28 [(25, 1), (25, 1)]
+   (0, 0, 0, 1, 0, 0, 1) 28 [(25, 1), (25, 1)]
+   (1, 0, 1, 0, 0, 0, 0) 36 [(21, 1), (21, 1)]
+   (0, 0, 1, 0, 0, 0, 1) 28 [(25, 1), (25, 1)]
+   (2, 1, 0, 0, 0, 0, 0) 46 [(16, 0), (16, 0)]
+   (1, 1, 0, 0, 0, 0, 1) 30 [(24, 2), (24, 2)]
+   (0, 1, 0, 0, 0, 0, 2) 46 [(16, 0), (16, 0)]
+   (0, 1, 0, 0, 0, 1, 0) 28 [(25, 1), (25, 1)]
+   (0, 1, 0, 1, 0, 0, 0) 36 [(21, 1), (21, 1)]
+   (0, 1, 1, 0, 0, 0, 0) 28 [(25, 1), (25, 1)]
+   (1, 2, 0, 0, 0, 0, 0) 46 [(16, 0), (16, 0)]
+   (0, 2, 0, 0, 0, 0, 1) 46 [(16, 0), (16, 0)]
+   (0, 3, 0, 0, 0, 0, 0) 78 [(0, 0), (0, 0)]
+# flat
+SU(3)^7: unbroken dimension 56, rank 14; per plane (fields, commuting) [(27, 3), (27, 3), (54, 6)]
+M1: unbroken dimension 34, rank 18; per plane (fields, commuting) [(9, 0), (9, 0), (3, 0)]
+1 A A1_2 x A2_1 x A2_2 x A2_2 x A2_2 x B/C2_1 net {'(0, 0, 0, 6)': 2, '(0, 0, 1, -3)': 8, '(0, 1, 1, 1)': 8, '(1, 0, 0, 2)': 2, '(2, 0, 0, -2)': 2}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 10, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (1, 0)]
+   block B: unbroken dimension 14, rank 4; per plane (fields, commuting) [(13, 2), (13, 2), (11, 1)]
+2 A A1_2 x A2_1 x A2_2 x A2_2 x A2_2 x B/C2_1 net {'(0, 0, 0, -6)': 2, '(0, 0, 1, 3)': 8, '(0, 1, 0, -2)': 2, '(0, 2, 0, 2)': 2, '(1, 0, 1, -1)': 8}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 10, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (1, 0)]
+   block B: unbroken dimension 14, rank 4; per plane (fields, commuting) [(13, 2), (13, 2), (11, 1)]
+3 A A1_1 x A1_2 x A2_2 x A2_2 x A2_2 x B/C2_1 net {'(0, 0, 0, 6)': 3, '(0, 0, 1, -3)': 6, '(0, 1, 1, 1)': 6, '(1, 0, 0, -4)': 2, '(1, 0, 0, 2)': 3, '(2, 0, 0, -2)': 1}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 6, rank 4; per plane (fields, commuting) [(0, 0), (0, 0), (3, 1)]
+   block B: unbroken dimension 14, rank 4; per plane (fields, commuting) [(13, 2), (13, 2), (11, 1)]
+4 A A1_2 x A2_1 x A2_2 x A2_2 x A2_2 x B/C2_1 net {'(0, 0, 0, 6)': 2, '(0, 0, 1, -3)': 8, '(0, 1, 1, 1)': 8, '(1, 0, 0, 2)': 2, '(2, 0, 0, -2)': 2}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 10, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (1, 0)]
+   block B: unbroken dimension 14, rank 4; per plane (fields, commuting) [(13, 2), (13, 2), (11, 1)]
+5 A A2_2 x A2_2 x A2_2 x B/C3_1 net {'(0, 0, 0, 6)': 3, '(0, 0, 1, 3)': 6, '(0, 0, 2, 6)': 1, '(0, 2, 0, -4)': 1, '(0, 2, 0, 2)': 4, '(1, 0, 0, -4)': 3, '(1, 0, 0, 2)': 12, '(1, 0, 1, -1)': 10}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 4, rank 4; per plane (fields, commuting) [(4, 0), (4, 0), (2, 0)]
+   block B: unbroken dimension 22, rank 4; per plane (fields, commuting) [(6, 0), (6, 0), (15, 1)]
+6 A A1_1 x A2_2 x A2_2 x A2_2 x B/C3_1 net {'(0, 0, 1, -3)': 6, '(0, 1, 0, 4)': 2, '(0, 1, 1, 1)': 6, '(2, 0, 0, -2)': 2}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 6, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (1, 0)]
+   block B: unbroken dimension 22, rank 4; per plane (fields, commuting) [(9, 1), (9, 1), (15, 1)]
+7 A A1_1 x A2_2 x A2_2 x A2_2 x B/C3_1 net {'(0, 0, 0, 6)': 2, '(0, 0, 1, -3)': 8, '(0, 1, 1, 1)': 8, '(1, 0, 0, 2)': 2, '(2, 0, 0, -2)': 2}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 6, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (1, 0)]
+   block B: unbroken dimension 22, rank 4; per plane (fields, commuting) [(9, 1), (9, 1), (15, 1)]
+8 A A2_2 x A2_2 x A2_2 x B/C3_1 net {'(0, 0, 0, -6)': 3, '(0, 0, 1, -3)': 6, '(0, 0, 2, 6)': 2, '(0, 2, 0, -4)': 2, '(0, 2, 0, 2)': 3, '(1, 0, 0, 2)': 15, '(1, 0, 1, -1)': 10}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 4, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (4, 1)]
+   block B: unbroken dimension 22, rank 4; per plane (fields, commuting) [(14, 0), (14, 0), (7, 0)]
+9 A A2_2 x A2_2 x A2_2 x A3_2 net {'(0, 0, 0, 6)': 1, '(0, 0, 1, -3)': 1, '(0, 0, 2, -6)': 1, '(0, 1, 0, -2)': 8, '(0, 1, 0, 4)': 2, '(0, 1, 1, 1)': 9, '(2, 0, 0, -2)': 3, '(2, 0, 0, 4)': 1}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 4, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (4, 1)]
+   block B: unbroken dimension 16, rank 4; per plane (fields, commuting) [(11, 1), (11, 1), (10, 0)]
+10 A A2_2 x A2_2 x A2_2 x B/C3_1 net {'(0, 0, 0, -6)': 3, '(0, 0, 1, -3)': 6, '(0, 0, 2, 6)': 2, '(0, 2, 0, -4)': 2, '(0, 2, 0, 2)': 3, '(1, 0, 0, 2)': 15, '(1, 0, 1, -1)': 10}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 4, rank 4; per plane (fields, commuting) [(2, 0), (2, 0), (4, 1)]
+   block B: unbroken dimension 22, rank 4; per plane (fields, commuting) [(14, 0), (14, 0), (7, 0)]
+11 B A1_1 x A2_2 x A2_2 x A2_2 x A3_1 net {'(0, 0, 0, -6)': 9, '(0, 0, 1, -3)': 24, '(0, 1, 0, -2)': 9, '(0, 1, 1, 1)': 8, '(1, 0, 0, -4)': 4, '(2, 0, 0, -2)': 3}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 20, rank 6; per plane (fields, commuting) [(8, 0), (8, 0), (13, 1)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+12 B A2_2 x A2_2 x A2_2 x A4_1 net {'(0, 0, 0, 6)': 21, '(0, 0, 1, 3)': 15, '(0, 1, 0, 4)': 3, '(0, 1, 1, 1)': 9, '(1, 0, 0, 2)': 21}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 26, rank 6; per plane (fields, commuting) [(11, 0), (11, 0), (10, 0)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+13 B A2_2 x A2_2 x A2_2 x A4_1 net {'(0, 0, 0, -6)': 3, '(0, 0, 1, -3)': 3, '(0, 1, 0, -2)': 3, '(1, 0, 0, -4)': 1, '(1, 0, 1, -1)': 1}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 26, rank 6; per plane (fields, commuting) [(11, 0), (11, 0), (10, 0)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+14 B A1_1 x A2_2 x A2_2 x A2_2 x A3_1 net {'(0, 0, 0, -6)': 9, '(0, 0, 1, -3)': 24, '(0, 1, 0, -2)': 9, '(0, 1, 1, 1)': 8, '(1, 0, 0, -4)': 4, '(2, 0, 0, -2)': 3}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 20, rank 6; per plane (fields, commuting) [(8, 0), (8, 0), (13, 1)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+15 B A1_1 x A2_2 x A2_2 x A2_2 x A3_1 net {'(0, 0, 0, -6)': 18, '(0, 0, 1, -3)': 6, '(0, 1, 0, -2)': 18, '(0, 1, 0, 4)': 2, '(1, 0, 1, -1)': 10}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 20, rank 6; per plane (fields, commuting) [(8, 0), (8, 0), (13, 1)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+16 B A1_1 x A2_2 x A2_2 x A2_2 x A3_1 net {}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 20, rank 6; per plane (fields, commuting) [(8, 0), (8, 0), (13, 1)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]
+17 B A2_2 x A2_2 x A2_2 x A4_1 net {'(0, 0, 0, 6)': 21, '(0, 0, 1, 3)': 9, '(0, 1, 1, 1)': 11, '(1, 0, 0, -4)': 1, '(1, 0, 0, 2)': 21}
+   block exchanged: unbroken dimension 24, rank 6; per plane (fields, commuting) [(27, 3), (27, 3), (27, 3)]
+   block A: unbroken dimension 26, rank 6; per plane (fields, commuting) [(11, 0), (11, 0), (10, 0)]
+   block B: unbroken dimension 2, rank 2; per plane (fields, commuting) [(3, 1), (3, 1), (3, 1)]

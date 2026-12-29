@@ -285,3 +285,9 @@ R11057 a R11059 quedan libres.
 **Para el mapa.** M50 propuesto, «signo y tercios»: **candidato**, tres familias netas con cargas enteras, sin supersimetría ni taquión; pendiente de romper SU(6) y de su energía de vacío. La variante con (1, 1, 2)/6: **en reserva**, no da tres.
 
 **Siguiente paso.** Una sola pregunta: ¿puede una línea de Wilson de orden 3 en el toro romper SU(6) × SU(6) hasta el color y la fuerza débil sin bajar de cero ningún sector izquierdo y conservando las tres familias? El toro de tercios admite tres líneas. Después, la energía de vacío a un lazo de la cuerda.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- **Corregido por `core-invariant` (R11068):** la frase 3 debe decir «ninguna potencia que **gire direcciones** empieza bajo cero». A la derecha, el sector del signo solo empieza en −1/2. Está en la cuerda y no da taquión, porque su lado izquierdo no baja de cero.
+- «Las cuerdas E8 × E8 no cumplen la frase 2» vale para su escritura corriente. Desde Spin(32)/Z2 se pueden escribir sin ninguna dirección de carga quieta.
+- M50 escrita desde Spin(32)/Z2 deja quietas al menos dos direcciones de carga (R11069): refuerza que la frase 2 es de la escritura.

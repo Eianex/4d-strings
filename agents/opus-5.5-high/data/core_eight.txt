@@ -1,0 +1,143 @@
+== writings
+   one E8: 48 writings; charge directions left still: {0: 1, 1: 2, 2: 3, 3: 8, 4: 10, 5: 10, 6: 9, 7: 4, 8: 1}
+   both E8 and the 8 vibrations of space and torus: 2304 writings; left directions still: {8: 1, 9: 4, 10: 10, 11: 28, 12: 61, 13: 108, 14: 182, 15: 264, 16: 332, 17: 372, 18: 350, 19: 276, 20: 181, 21: 92, 22: 34, 23: 8, 24: 1}
+   same in all: forces of rank 16 in the E8 blocks and 22 in all; left minus right directions 24 - 8 = 16; lowest left energy -1/6
+== sums
+   all 30: net towers 0, sum (length x number) 8 per block; with the 8 free vibrations the left side has 8 net towers and total length 24
+== equal
+   3^8                order  3  all divisors False  vacuum -1/9    order x vacuum -1/3   first quantum 1/3  pays it: False
+   1^4 5^4            order  5  all divisors True   vacuum -1/5    order x vacuum -1     first quantum 1/5  pays it: True
+   2^4 4^4            order  4  all divisors False  vacuum -1/8    order x vacuum -1/2   first quantum 1/4  pays it: False
+   1^2 2^2 3^2 6^2    order  6  all divisors True   vacuum -1/6    order x vacuum -1     first quantum 1/6  pays it: True
+   1^2 2^2 4^2 5^2    order 20  all divisors False  vacuum -13/80  order x vacuum -13/4  first quantum 1/5  pays it: False
+== shapes
+   24 strands in 24 cycles: 1 patterns; first quantum = - vacuum in 1: ['1^24']
+   24 strands in 8 cycles: 186 patterns; first quantum = - vacuum in 2: ['1^2 2^2 3^2 6^2', '1^4 5^4']
+   any number of cycles: 1575 patterns; the condition holds in 13:
+      24 cycles  1^24               1/1
+      16 cycles  1^8 2^8            1/2
+      12 cycles  1^6 3^6            1/3
+      11 cycles  1^2 2^7 4^2        1/4
+      10 cycles  1^4 2^2 4^4        1/4
+       8 cycles  1^4 5^4            1/5
+       8 cycles  1^2 2^2 3^2 6^2    1/6
+       6 cycles  1^3 7^3            1/7
+       6 cycles  1^2 2^1 4^1 8^2    1/8
+       4 cycles  1^2 11^2           1/11
+       4 cycles  1^1 3^1 5^1 15^1   1/15
+       4 cycles  1^1 2^1 7^1 14^1   1/14
+       2 cycles  1^1 23^1           1/23
+== pairs
+   465 pairs; only positive towers in 31:
+      A8        + A8        1^6 9^2                    vacuum -7/27    first quantum 1/9   
+      A8        + A7+A1     1^5 2^1 8^1 9^1            vacuum -413/1728 first quantum 1/9   
+      E6+A2     + D5(a1)+A3 1^5 3^1 4^1 12^1           vacuum -17/72   first quantum 1/12  
+      D8(a1)    + A5+A2+A1  1^5 3^1 4^1 12^1           vacuum -17/72   first quantum 1/12  
+      A8        + 2A4       1^5 5^2 9^1                vacuum -31/135  first quantum 1/9   
+      D8(a3)    + 2A3+2A1   1^4 2^2 8^2                vacuum -7/32    first quantum 1/8   
+      A7+A1     + A7+A1     1^4 2^2 8^2                vacuum -7/32    first quantum 1/8   
+      A8        + A5+A2+A1  1^4 2^1 3^1 6^1 9^1        vacuum -23/108  first quantum 1/9   
+      A7+A1     + 2A4       1^4 2^1 5^2 8^1            vacuum -67/320  first quantum 1/8   
+      E6(a2)+A2 + 2A3+2A1   1^4 4^2 6^2                vacuum -29/144  first quantum 1/6   
+      D5(a1)+A3 + A5+A2+A1  1^4 4^2 6^2                vacuum -29/144  first quantum 1/6   
+      D6+2A1    + 2A4       1^3 2^3 5^1 10^1           vacuum -1/5     first quantum 1/10  
+      2A4       + 2A4       1^4 5^4                    vacuum -1/5     first quantum 1/5   <- massless with one quantum
+      A7+A1     + A5+A2+A1  1^3 2^2 3^1 6^1 8^1        vacuum -37/192  first quantum 1/8   
+      A8        + 2A3+2A1   1^3 2^2 4^2 9^1            vacuum -83/432  first quantum 1/9   
+      A8        + 4A2       1^3 3^4 9^1                vacuum -5/27    first quantum 1/9   
+      A5+A2+A1  + 2A4       1^3 2^1 3^1 5^2 6^1        vacuum -11/60   first quantum 1/6   
+      A7+A1     + 2A3+2A1   1^2 2^3 4^2 8^1            vacuum -11/64   first quantum 1/8   
+      2D4       + 4A2       1^2 2^2 3^2 6^2            vacuum -1/6     first quantum 1/6   <- massless with one quantum
+      A5+A2+A1  + A5+A2+A1  1^2 2^2 3^2 6^2            vacuum -1/6     first quantum 1/6   <- massless with one quantum
+      A7+A1     + 4A2       1^2 2^1 3^4 8^1            vacuum -95/576  first quantum 1/8   
+      2A4       + 2A3+2A1   1^2 2^2 4^2 5^2            vacuum -13/80   first quantum 1/5   
+      2A4       + 4A2       1^2 3^4 5^2                vacuum -7/45    first quantum 1/5   
+      A5+A2+A1  + 2A3+2A1   1^1 2^3 3^1 4^2 6^1        vacuum -7/48    first quantum 1/6   
+      E6(a2)+A2 + 8A1       2^6 6^2                    vacuum -5/36    first quantum 1/6   
+      D4+4A1    + A5+A2+A1  2^6 6^2                    vacuum -5/36    first quantum 1/6   
+      A5+A2+A1  + 4A2       1^1 2^1 3^5 6^1            vacuum -5/36    first quantum 1/6   
+      2D4(a1)   + 8A1       2^4 4^4                    vacuum -1/8     first quantum 1/4   
+      2A3+2A1   + 2A3+2A1   2^4 4^4                    vacuum -1/8     first quantum 1/4   
+      4A2       + 2A3+2A1   2^2 3^4 4^2                vacuum -17/144  first quantum 1/4   
+      4A2       + 4A2       3^8                        vacuum -1/9     first quantum 1/3   
+== five
+   level matching: order x G^2 / 2 = 2
+   class 1: lowest left energy -1/5, turn ('1/5', '2/5'), lowest right energy -1/5
+   class 2: lowest left energy -1/5, turn ('2/5', '1/5'), lowest right energy -1/5
+   class 3: lowest left energy -1/5, turn ('2/5', '1/5'), lowest right energy -1/5
+   class 4: lowest left energy -1/5, turn ('1/5', '2/5'), lowest right energy -1/5
+   lightest state of class 1: left -1/5, right -1/5, phase 1 (whole = it survives); 5 x 5 = 25 copies per class, energy below zero: tachyon
+   still planes: 2 of 4, so 4 transverse directions, D = 6; supersymmetry needs +-1 +-2 = 0 modulo 5 or 10 for the two angles in fifths: False
+== nine
+   level matching: order x G^2 / 2 = 4 ; left -1/9 ; right -1/9 ; supersymmetry possible: False
+== four
+   element of order 4 in both E8, leaves SU(2) x SU(8) ; right turn (0,1,2,3)/8
+   class 1: lowest left energy, no torus charge -0.1250; free right energy -0.1250
+   class 2: lowest left energy, no torus charge -0.5000; free right energy +0.0000
+   class 3: lowest left energy, no torus charge -0.1250; free right energy -0.1250
+   class 4: lowest left energy, no torus charge -1.0000; free right energy +0.0000
+  forces: SO(12) x SU(2) x SU(2) x SU(8) x SU(8) x U(1)^0
+  left-handed fields 720, without an opposite 0; by sector {0: 112, 4: 288, 6: 320}
+  cubic anomaly not of the one-B-field form: 4.9e-16; ratio trace/(3 a) where a is not zero: a = 0
+   right energy below zero in the string: None
+  each SU(n) or SO(n): SU(8) x SU(8) x SU(2) x SU(2)
+      60 (1, 1, 1, 1)
+      1 (1, 1, 1, 2)
+      1 (1, 1, 2, 1)
+      24 (1, 1, 2, 2)
+      1 (1, 28*, 1, 2)
+      1 (1, 28*, 2, 1)
+      1 (1, 28, 1, 2)
+      1 (1, 28, 2, 1)
+      1 (1, 56, 1, 1)
+      1 (28*, 1, 1, 2)
+      1 (28*, 1, 2, 1)
+      1 (28, 1, 1, 2)
+      1 (28, 1, 2, 1)
+      1 (56, 1, 1, 1)
+== matter
+   Y + Y: phases of the 552 charged forces of the starting lattice, in sixths: {0: 148, 1: 72, 2: 90, 3: 80, 4: 90, 5: 72}
+      class 0: lowest levels {'-1': 1, '-1/3': 54, '0': 552}; massless chiral states 234, by the largest single force quantum that makes them: {'1': 234}
+      class 1: lowest levels {'-1/6': 36, '0': 72}; massless chiral states 72, by the largest single force quantum that makes them: {'1/6': 72}
+      class 2: lowest levels {'-1/3': 9, '0': 162}; massless chiral states 234, by the largest single force quantum that makes them: {'1/3': 234}
+      class 3: lowest levels {'-1/2': 4, '0': 224}; massless chiral states 72, by the largest single force quantum that makes them: {'1/2': 72}
+   M51: phases of the 174 charged forces of the starting lattice, in sixths: {0: 70, 1: 12, 2: 24, 3: 32, 4: 24, 5: 12}
+      class 0: lowest levels {'-1': 1, '-1/3': 12, '0': 174}; massless chiral states 48, by the largest single force quantum that makes them: {'1': 48}
+      class 1: lowest levels {'-1/2': 1, '-1/6': 15, '0': 52}; massless chiral states 52, by the largest single force quantum that makes them: {'0': 24, '1/2': 16, '1/6': 12}
+      class 2: lowest levels {'-1/3': 9, '0': 162}; massless chiral states 214, by the largest single force quantum that makes them: {'0': 166, '1/3': 48}
+      class 3: lowest levels {'-1/2': 4, '0': 56}; massless chiral states 12, by the largest single force quantum that makes them: {'1/2': 12}
+   M30: phases of the 228 charged forces of the starting lattice, in sixths: {0: 96, 1: 26, 2: 28, 3: 24, 4: 28, 5: 26}
+      class 0: lowest levels {'-1': 1, '-1/3': 18, '0': 228}; massless chiral states 80, by the largest single force quantum that makes them: {'1': 80}
+      class 1: lowest levels {'-1/3': 6, '-1/6': 24, '0': 78}; massless chiral states 78, by the largest single force quantum that makes them: {'0': 4, '1/3': 38, '1/6': 36}
+      class 2: lowest levels {'-1/3': 9, '0': 162}; massless chiral states 240, by the largest single force quantum that makes them: {'0': 78, '1/3': 162}
+      class 3: lowest levels {'-1/3': 12, '0': 76}; massless chiral states 26, by the largest single force quantum that makes them: {'0': 26}
+== quarks
+   M30 Q+  4 in class 0 pay 1, 1 in class 2 pay 1/3
+   M30 Q-  4 in class 0 pay 1, 1 in class 2 pay 1/3
+   M30 u   8 in class 2 pay 0, 2 in class 2 pay 1/3
+   M30 d   2 in class 1 pay 1/3, 12 in class 2 pay 1/3, 2 in class 3 pay 0
+   M30 Hu- 8 in class 1 pay 1/6, 8 in class 2 pay 0, 2 in class 2 pay 1/3
+   M30 Hu+ 8 in class 1 pay 1/6, 8 in class 2 pay 0, 2 in class 2 pay 1/3
+   M30 L+  2 in class 1 pay 0, 15 in class 2 pay 1/3, 4 in class 3 pay 0
+   M30 L-  2 in class 1 pay 0, 15 in class 2 pay 1/3, 4 in class 3 pay 0
+   M30 e   12 in class 0 pay 1, 6 in class 1 pay 1/3, 10 in class 2 pay 0, 1 in class 2 pay 1/3, 2 in class 3 pay 0
+   M30 ~Q+ 2 in class 1 pay 1/3
+   M30 ~Q- 2 in class 1 pay 1/3
+   M30 ~u  5 in class 2 pay 1/3, 2 in class 3 pay 0
+   M30 ~d  5 in class 0 pay 1, 4 in class 1 pay 1/6, 2 in class 2 pay 1/3, 2 in class 3 pay 0
+   M30 ~e  14 in class 0 pay 1, 8 in class 1 pay 1/3, 4 in class 2 pay 1/3, 2 in class 3 pay 0
+   M30 N   15 in class 0 pay 1, 6 in class 1 pay 1/3, 8 in class 1 pay 1/6, 28 in class 2 pay 0, 54 in class 2 pay 1/3, 20 in class 3 pay 0
+   M51 Q   1 in class 0 pay 1, 1 in class 1 pay 0, 1 in class 1 pay 1/2, 4 in class 2 pay 0, 1 in class 3 pay 1/2
+   M51 u   1 in class 0 pay 1, 1 in class 1 pay 0, 1 in class 1 pay 1/2, 4 in class 2 pay 0, 1 in class 3 pay 1/2
+   M51 d   2 in class 0 pay 1, 1 in class 1 pay 0, 1 in class 1 pay 1/2, 7 in class 2 pay 0, 1 in class 2 pay 1/3, 1 in class 3 pay 1/2
+   M51 H   1 in class 0 pay 1, 1 in class 1 pay 1/2, 3 in class 2 pay 0, 4 in class 2 pay 1/3, 3 in class 3 pay 1/2
+   M51 L   2 in class 0 pay 1, 1 in class 1 pay 1/6, 1 in class 2 pay 0, 7 in class 2 pay 1/3, 4 in class 3 pay 1/2
+   M51 e   4 in class 0 pay 1, 2 in class 1 pay 1/6, 3 in class 2 pay 1/3, 2 in class 3 pay 1/2
+   M51 Hq  1 in class 0 pay 1, 1 in class 1 pay 1/2, 3 in class 2 pay 0, 4 in class 2 pay 1/3, 3 in class 3 pay 1/2
+   M51 Qb  1 in class 1 pay 0, 2 in class 2 pay 0, 1 in class 2 pay 1/3, 1 in class 3 pay 1/2
+   M51 ub  1 in class 1 pay 0, 2 in class 2 pay 0, 1 in class 2 pay 1/3, 1 in class 3 pay 1/2
+   M51 db  1 in class 0 pay 1, 1 in class 1 pay 0, 5 in class 2 pay 0, 2 in class 2 pay 1/3, 1 in class 3 pay 1/2
+   M51 Hb  2 in class 0 pay 1, 1 in class 1 pay 1/6, 1 in class 2 pay 0, 7 in class 2 pay 1/3, 4 in class 3 pay 1/2
+   M51 Lb  1 in class 0 pay 1, 1 in class 1 pay 1/2, 3 in class 2 pay 0, 4 in class 2 pay 1/3, 3 in class 3 pay 1/2
+   M51 eb  3 in class 0 pay 1, 1 in class 1 pay 1/2, 1 in class 1 pay 1/6, 2 in class 2 pay 0, 1 in class 3 pay 1/2
+   M51 Hqb 2 in class 0 pay 1, 1 in class 1 pay 1/6, 1 in class 2 pay 0, 7 in class 2 pay 1/3, 4 in class 3 pay 1/2

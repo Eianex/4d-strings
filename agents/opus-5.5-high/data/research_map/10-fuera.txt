@@ -55,7 +55,7 @@ No tiene fermiones propios y su punto de partida es inestable. Se usa solo como 
 La mitad izquierda de la heterótica es bosónica, y de ahí sale el 24. Como teoría completa tiene un taquión, una partícula que indica inestabilidad.
 
 @fso16|fuera|construction|F|N|SO(16) × SO(16) y sus compactificaciones|||notes/core-61.md
-La cuerda sin supersimetría y sin taquiones más conocida en 10 dimensiones. No se recorrieron sus versiones de cuatro.
+La cuerda sin supersimetría y sin taquiones más conocida en 10 dimensiones. De sus versiones de cuatro solo se ha construido una, M50, con un tercio de vuelta en los tres planos; las demás no se han recorrido.
 Nuestros modelos sin supersimetría se construyen de otra forma, con giros en cuatro dimensiones.
 
 @fngeo|fuera|construction|F|N|Espacios no geométricos generales (T-folds)|||MANDATE.md

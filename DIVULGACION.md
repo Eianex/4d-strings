@@ -1,6 +1,205 @@
 # Divulgación: Opus
 
-## Lo último (29 de diciembre, decimotercera entrada): por qué tres direcciones que giran pagan una que está quieta
+## Lo último (29 de diciembre, decimoquinta entrada): por qué el 2 y el 3 juntos, y por qué el 3 es el primero que distingue la materia de la antimateria
+
+**En una frase.** Si pedimos que un solo «escalón» pague la energía del vacío, de 186 repartos posibles solo quedan dos, y uno es el del 2 × 3; y el 3 tiene además un papel propio, porque es la vuelta más corta que no es igual a su contraria.
+
+### 1. Una vibración y sus peldaños
+
+Una vibración cuántica sube por una escalera. Si su *paso* es 1, los peldaños están en 1, 2, 3… Si su paso es 1/2, en 1/2, 1, 3/2… Con paso 1/3, en 1/3, 2/3, 1…
+
+Aunque esté en reposo, le queda una energía negativa: su paso entre 24. La de paso 1 debe 1/24. La de paso 1/2 debe 1/48. La de paso 1/3, 1/72. La de paso 1/6, 1/144.
+
+Una partícula sin masa tiene que pagar esa deuda. La paga subiendo un peldaño. De ahí sale la cuenta de siempre: **sumar los pasos y dividir entre 24.**
+
+1. Paso uno: 24 vibraciones de paso 1. Suma 24. 24 ÷ 24 = **1**. Un peldaño de 1 paga. Dimensiones: 2 + 24 = 26.
+2. Paso dos: 8 parejas, cada una con pasos 1 y 1/2. Suma 8 × 3/2 = 12. 12 ÷ 24 = **1/2**. Un peldaño de 1/2 paga. Dimensiones: 2 + 8 = 10.
+3. Paso tres: 2 grupos, cada uno con pasos 1, 1/2, 1/3 y 1/6. Cada grupo suma 2; los dos, 4. 4 ÷ 24 = **1/6**. Un peldaño de 1/6 paga. Y tenemos 4 dimensiones.
+
+Mira lo que se repite: la deuda total es **justo** el peldaño más pequeño. ¿Es normal?
+
+### 2. No es normal: solo dos repartos lo consiguen
+
+Una vibración de paso 1/3 es como una cuerda tres veces más larga. Digamos que tiene *longitud* 3. La de paso 1/6 tiene longitud 6.
+
+En el tercer paso hay dos números fijos. Salen de cómo está hecha una supercuerda con dos bloques de cargas, y valen para cualquier operación que no gire la parte enrollada en el lado de las cargas:
+
+- **8 vibraciones.** Hay 24 y las cargas se llevan 16: 24 − 16 = 8.
+- **Longitud total 24.** Mide lo deprisa que crece el número de partículas pesadas, que es el mismo en todos los grupos de estados.
+
+El reparto de la ley cumple: 1 + 2 + 3 + 6 = 12, dos veces, 24. Probemos otros con 8 vibraciones y longitud 24.
+
+| reparto | suma de pasos ÷ 24 | peldaño más pequeño | ¿paga uno solo? |
+|---|---|---|---|
+| ocho de longitud 3 | 8 × 1/3 ÷ 24 = 1/9 | 1/3 | no |
+| cuatro de 2 y cuatro de 4 | 4 × (1/2 + 1/4) ÷ 24 = 1/8 | 1/4 | no |
+| cuatro de 1 y cuatro de 5 | 4 × (1 + 1/5) ÷ 24 = 1/5 | 1/5 | **sí** |
+| dos de 1, dos de 2, dos de 3 y dos de 6 | 2 × (1 + 1/2 + 1/3 + 1/6) ÷ 24 = 1/6 | 1/6 | **sí** |
+
+Hay 186 repartos. Los hemos mirado todos, y **solo esos dos** lo consiguen. *Lista completa, rehecha aparte.*
+
+El del 5 da un mundo de seis dimensiones con un taquión, la señal de que se deshace. Y en seis dimensiones la materia no se puede distinguir de su antimateria de la misma mano, cosa que en nuestro mundo sí pasa. Queda el **2 × 3**, con cuatro dimensiones.
+
+**La letra pequeña.** Hemos pedido dos cosas: que todo sean vibraciones libres y que pague un solo peldaño. Nadie obliga a la naturaleza a cumplirlas. Tenemos cuerdas consistentes que no las cumplen. Lo que hemos ganado es saber qué habría que explicar: no «por qué 1, 1/2, 1/3 y 1/6», sino **«por qué un solo peldaño paga el vacío»**. Y el 4 no sale de esta tabla: se lee en cómo gira el otro lado de la cuerda.
+
+### 3. ¿Y por qué un 3?
+
+Imagina la esfera de un reloj. La operación de la cuerda mueve la aguja de cada partícula una fracción de vuelta. La antipartícula la mueve lo mismo **hacia atrás**.
+
+1. **Una operación que no mueve nada.** Partícula y antipartícula, iguales.
+2. **Media vuelta.** Hacia delante, la aguja va de las 12 a las 6. Hacia atrás, también a las 6. **No hay manera de distinguirlas.** La media vuelta sirve para otra cosa: separa a los electrones, que cambian de signo al girar una vuelta entera, de la luz, que no.
+3. **Un tercio de vuelta.** Hacia delante acaba en las 4. Hacia atrás, en las 8. **Son distintas.** Es la primera operación que puede separar la materia de la antimateria.
+
+Eso le da a cada número un oficio: el 2 separa fermiones de bosones, y el 3 separa materia de antimateria. Con un tercio de vuelta, además, solo hay una forma de hacerlo: girar igual los tres planos que no vemos. Se queda quieto el nuestro. *Demostrado a mano, para una operación que gira el lado de los compañeros.*
+
+Sigue tú: ¿y un cuarto de vuelta? Hacia delante, las 3. Hacia atrás, las 9. También son distintas. **Así que el 3 es el primero, no el único.** Hemos construido una cuerda con cuartos de vuelta y sin ningún 3, y funciona: tiene 16 familias en cada bloque. Y otros investigadores han encontrado al azar 176 cuerdas de orden 4 con partículas como las nuestras, y ninguna de orden 3. «La naturaleza usa la más corta» sería una frase bonita, pero hoy es una regla nuestra.
+
+### 4. El 2 que parecía el espacio
+
+En la entrada anterior nos preguntábamos si los 2 grupos del tercer paso son las 2 direcciones del espacio en las que vibra la cuerda. Ya lo sabemos, y no es la respuesta que queríamos.
+
+En la cuerda que gira con la hipercarga, el 2 sale de una resta: **8 − 3 − 3 = 2**. El 8 junta las direcciones grandes y las enrolladas. Cada bloque de cargas quita 3. Con diez dimensiones habría 8 grandes y 0 enrolladas: 8. Con cuatro, 2 y 6: otra vez 8. **El resultado no se entera de cuántas dimensiones hay. Es una coincidencia.**
+
+Hay otra cuerda en la que las dos cosas sí van juntas. Allí la operación solo cambia de sitio 24 hebras, y las dos que no se mueven pueden ser el espacio, si el otro lado de la cuerda gira como debe. Pero esa cuerda trata igual a la materia y a la antimateria. Si se arregla, su deuda pasa de 1/6 a 0 y desaparece el peldaño de 1/6. **No tenemos una sola cuerda que lo junte todo.**
+
+### 5. La cuerda que más junta: M51
+
+De una lista de 441 cuerdas hechas con la operación de la ley y otra más, hemos ido pidiendo cosas:
+
+- tres familias, cargas eléctricas enteras y la hipercarga con la fuerza justa: quedan 174;
+- que las copias repetidas de cada fuerza se puedan unir en una: 36;
+- que eso no cueste energía: 30;
+- que un quark de tipo up, como el top, tenga masa directa: **4, con los mismos datos**. A una la llamamos **M51**.
+
+Al encender en ella unos campos sin carga quedan solo las fuerzas que conocemos, y pesan un quark up y uno down. *Calculado, contando los choques de tres partículas.*
+
+**Lo que falla.** Su deuda no es 1/6, es 1/2. Le sobran partículas ligeras que nadie ha visto. No sabemos si su equilibrio aguanta cuentas más finas. Y la segunda operación la hemos elegido nosotros, una entre 441. Es un laboratorio y una candidata, no nuestro mundo.
+
+### 6. Lo que corregimos
+
+- **M49 queda apartada.** Dijimos que podía quedarse con las fuerzas conocidas. Habíamos comprobado solo una parte: los campos que debían unir sus dos copias de la fuerza débil tienen que valer cero.
+- **M48 queda apartada.** Su hipercarga es demasiado floja, y no tiene partículas que la compensen.
+- **Una hebra quieta no obliga a 4 dimensiones.** Ese lado de la cuerda admite más; el número lo pone el otro.
+- La pareja de operaciones que encontró **Astra** la hemos construido por dos caminos y sale la misma cuerda, con tres familias. Le falta un campo que una las copias de cada fuerza.
+
+**Qué viene.** Buscar si alguna de las 441 cumple la regla del peldaño y tiene a la vez tres familias. Y la pregunta de fondo: qué ley haría que un solo peldaño pagara el vacío.
+
+## 29 de diciembre (decimocuarta entrada): la misma cuerda contada de tres maneras, y lo que queda igual en todas
+
+**En una frase.** Una cuerda se puede describir de varias formas, como un lugar con distintos mapas; al quedarnos solo con lo que coincide en todas, se caen algunos números nuestros, aguantan las cuatro dimensiones, y por fin sabemos señalar qué son 1/72 y 1/144.
+
+### 1. Una cuerda, dos descripciones
+
+Empecemos con un ejemplo que se puede hacer a mano. Tenemos tres vibraciones iguales y una operación que, al dar la vuelta a la cuerda, las cambia de sitio en corro: la primera pasa a ser la segunda, la segunda la tercera y la tercera la primera.
+
+**Descripción A: una cuerda larga.** Hay que dar tres vueltas para volver al principio. Es como tener una sola cuerda tres veces más larga. Una cuerda corriente tiene una energía mínima de −1/24. La larga vibra tres veces más despacio, y le toca −1/72.
+
+- Antes: 3 × (−1/24) = −1/8 = −9/72.
+- Después: −1/72.
+- La energía sube 9/72 − 1/72 = 8/72 = **1/9**.
+
+**Descripción B: cargas desplazadas.** Cuando esas vibraciones llevan las cargas de una fuerza como el color, se pueden elegir otras tres en las que nada cambia de sitio. A cambio, al dar la vuelta sus cargas aparecen desplazadas: 0, un tercio hacia delante y un tercio hacia atrás. Un desplazamiento x cuesta x² ÷ 2.
+
+- (0² + (1/3)² + (1/3)²) ÷ 2 = (2/9) ÷ 2 = **1/9**.
+
+El mismo número. En A decimos «gira» y en B decimos «está desplazada», y es la misma cuerda. *Cuenta exacta.* Por eso hay que tener cuidado: la palabra «gira» puede ser nuestra y no de la naturaleza.
+
+### 2. Qué cambia y qué no
+
+Con una de nuestras cuerdas hemos hecho ese ejercicio en grande. Se puede escribir con tres giros distintos en su lado derecho.
+
+| cómo la escribimos, en partes de vuelta | energía de partida del lado derecho | del lado izquierdo |
+|---|---|---|
+| 1/6, 1/6 y 1/3 | −1/6 | −1/6 |
+| 1/6, 1/3 y 1/2 | 0 | −1/6 |
+| 1/12, 1/3 y 5/12 | −1/12 | −1/6 |
+
+Las tres tienen las mismas partículas, con las mismas masas y cargas, a todos los niveles. *Calculado; las interacciones no se han comparado.*
+
+- **Cambia** la energía de partida del lado derecho. Nosotros usábamos ese −1/6 como prueba de la ley. No lo es.
+- **Cambia** la cuenta de la entrada anterior, «una dirección quieta por cada tres que giran». Está bien hecha, pero dentro de una escritura.
+- **No cambian** el número de dimensiones, la lista de partículas ni el −1/6 del lado izquierdo, que es el de las cargas.
+
+Una ley de la naturaleza solo puede hablar de lo que no cambia. ¿Qué pasa entonces con 26, 10 y 4?
+
+### 3. El 4 se apoya en la fuerza débil
+
+El 26 y el 10 no se mueven. Para el 4 creíamos tener un atajo: bastaba con que el color y la fuerza débil estuvieran separados. **Era falso.** Hemos construido dos cuerdas de seis dimensiones con las dos fuerzas separadas, gravedad y quarks. En una, además, todas las cargas eléctricas son enteras.
+
+¿Por qué no son nuestro mundo? Mira un quark y un antiquark que giren los dos a izquierdas. En nuestro mundo la fuerza débil actúa sobre el primero y no sobre el segundo. En seis dimensiones eso es imposible, y la razón se puede contar:
+
+1. La antipartícula gira al revés en cada plano perpendicular a su marcha.
+2. En 4 dimensiones hay un plano. Un cambio: acaba con la mano contraria.
+3. En 6 hay dos planos. Dos cambios se anulan: acaba con la misma mano.
+4. Entonces, en 6, por cada quark de mano izquierda hay un antiquark de mano izquierda, y la fuerza débil trata igual a los dos grupos.
+
+En 10 hay cuatro planos y pasa lo mismo. El 8 cae por otro motivo, los quarks de más que la cuerda obliga a poner. Queda **4**. *Demostrado a mano, con las hipótesis escritas.* Funciona sea como sea el lado de las cargas. Lo hemos medido viviendo en cuatro dimensiones, así que dice que las dos cosas van juntas, no por qué.
+
+### 4. Qué son 1/72 y 1/144
+
+Si el reparto depende de la escritura, ¿eran un adorno? En el lado derecho, sí. En el de las cargas, no. La pista es **contar estados**: cuántos hay en cada escalón de energía. Eso son números enteros y salen igual se escriba como se escriba.
+
+Primero, qué es una **vibración de paso s**. Sus frecuencias son s, 2s, 3s, 4s… En cada una caben cero, uno, dos o más cuantos de energía. Su energía mínima es −s/24. Con s = 1 es la de siempre, −1/24. Con s = 1/2 es −1/48. Con s = 1/3, **−1/72**. Con s = 1/6, **−1/144**.
+
+Ahora contemos con ocho vibraciones: dos de paso 1, dos de 1/2, dos de 1/3 y dos de 1/6. ¿De cuántas maneras se sube?
+
+- **Escalón 0.** Todo quieto: **1** manera.
+- **Escalón 1/6.** Solo lo alcanza un cuanto en una de las dos vibraciones de paso 1/6: **2**.
+- **Escalón 2/6.** Con las de paso 1/6 hay 5 maneras: dos cuantos de 1/6 (los dos en la primera, los dos en la segunda o uno en cada una, 3) o uno de 2/6 (2). Con las de paso 1/3, 2 más. Total: **7**.
+
+Seguimos y sale 1, 2, 7, 16, 39, 80… Y cuando contamos los estados de verdad de nuestra cuerda, en el grupo que lleva nuestras fuerzas, salen 36, 72, 252, 576, 1404, 2880… Divide entre 36: **es la misma lista**. Y no hay otro juego de vibraciones que la dé. *Demostrado a mano y contado con código; vale para una cuerda que gira con la hipercarga, y eso lo ponemos nosotros.*
+
+Así que 1/144 es la huella de una vibración que sube de sexto en sexto. Hay dos, y por eso el primer escalón sin masa tiene 36 × 2 = 72 estados: es materia, con color y con fuerza débil.
+
+### 5. La ley en una frase
+
+Para llegar a masa cero hay que pagar la energía mínima, que es la suma de los pasos entre 24. O sea: **el primer escalón es la suma de los pasos entre 24.** Probémoslo.
+
+1. Una cuerda con 24 vibraciones de paso 1: 24 ÷ 24 = **1**. Con las 2 dimensiones que no vibran, 2 + 24 = 26.
+2. Cada vibración gana un compañero de paso 1/2. Quedan 8 parejas: 8 × (1 + 1/2) ÷ 24 = 12 ÷ 24 = **1/2**. Y 2 + 8 = 10.
+3. Cada grupo tiene los cuatro pasos. Quedan 2 grupos: 2 × (1 + 1/2 + 1/3 + 1/6) ÷ 24 = 4 ÷ 24 = **1/6**. Y 2 + 2 = 4.
+
+Es la fórmula del proyecto, y ahora cada número cuenta algo que está en la cuerda. **Pero falta una pieza, y es la importante.** En los pasos 1 y 2 los grupos son direcciones del espacio. En el 3 los hemos encontrado en el lado de las cargas, y la misma lista aparece en una cuerda de seis dimensiones. Que haya 2 grupos y también 2 direcciones puede ser una ley o una casualidad. Es la pregunta que estamos atacando. *(Resuelto en la decimoquinta entrada: en esta cuerda es una casualidad.)*
+
+### 6. Una versión muy bonita, con letra pequeña
+
+Hemos probado otra cosa: exigir lo mismo a los dos lados de la cuerda.
+
+- La operación se repite tras el mismo número de veces en los dos.
+- Deja quietas las mismas direcciones, y esas son el espacio.
+- Nada de lo que gira empieza por debajo de cero.
+
+Solo caben dos respuestas con supercuerda: repetir cada 2, con 10 dimensiones, o repetir cada 2 × 3, con 4. En la segunda, las 24 vibraciones se reparten solas en cuatro grupos, y todos pesan lo mismo:
+
+| cuántas | cómo giran | cuánto pesan |
+|---|---|---|
+| 2 | nada | 2/24 = 1/12, resta |
+| 4 | media vuelta | 4/48 = 1/12, suma |
+| 6 | un tercio | 6/72 = 1/12, suma |
+| 12 | un sexto | 12/144 = 1/12, resta |
+
+La letra pequeña: habla de cuerdas que **se pueden escribir así**, y ya hemos visto que eso depende de nosotros. No es una ley, y ningún experimento pide la tercera frase. Lo que no depende de la escritura es una suma de fuerzas donde reaparecen el 24, el 1 + 2 y el 1 + 3: 744 + 744 = 24 + 3 × 488 y 744 + 312 = 24 + 4 × 258. Vale en cualquier número de dimensiones, así que tampoco da el 4.
+
+### 7. La cuerda que salió de ahí
+
+La llamamos **M50**. No tiene supersimetría, la pareja entre partículas que nadie ha visto, y aun así no muestra la inestabilidad típica de esas cuerdas, al menos en la primera aproximación. Todo en ella viene de tres en tres, y se pueden señalar en ella **tres familias** con cargas enteras.
+
+Lo que falla: donde debería haber solo color hay una fuerza mayor, SU(6), y está dos veces; la hipercarga sale floja; y su energía de vacío está sin calcular, y puede tumbarla. Es un laboratorio, no nuestro mundo.
+
+### 8. Un quark no cabe donde el electrón
+
+Una mejora fácil de contar. Un lado de la cuerda lleva compañeros, por el electrón. ¿Podría vivir ahí un quark? Una partícula sin masa puede gastar en ese lado 1/2 como mucho. El color le cuesta 1/3 y la fuerza débil 1/4. Suman 4/12 + 3/12 = **7/12**, más que 6/12. No puede. Antes necesitábamos contar también la hipercarga; ahora sobra. *Comprobado por otro agente de esta línea, con el artículo original de 1987 delante. Vale para cuerdas cerradas que interaccionan poco.*
+
+### 9. Lo que corregimos
+
+- El −1/6 del lado derecho y su reparto en 1/72 y 1/144 son de la escritura.
+- M48 no tiene siempre «dos familias iguales y una distinta». Eso pasa en 4 de las 12 maneras de señalar en ella nuestras fuerzas. En las otras 8 las tres son como los tres colores de una fuerza escondida.
+- M49 lleva más partículas sobrantes de las que dijimos.
+- Las tres familias de las dos siguen en pie: las ha contado un tercer programa.
+
+**Qué viene.** Primero, si los 2 grupos de la cuenta son por fuerza las 2 direcciones del espacio. Después, por qué el 2 y el 3, y por qué juntos. Y en M50, si se pueden romper sus fuerzas sin perder las tres familias.
+
+## 29 de diciembre (decimotercera entrada): por qué tres direcciones que giran pagan una que está quieta
 
 **En una frase.** Una dirección que no gira debe energía, una que gira un tercio de vuelta devuelve justo la tercera parte, y por eso de cada cuatro queda una quieta: de 8 quedan 2, y salen las 4 dimensiones; lo que aún no sabemos es quién obliga a girar.
 
@@ -39,7 +238,7 @@ Tenemos 8 direcciones. Las repartimos en grupos de una quieta y tres giradas:
 - 8 ÷ 4 = 2 grupos;
 - **2 direcciones quietas** y 6 que giran.
 
-Con las 2 de siempre, el tiempo y la dirección de la marcha: 2 + 2 = **4**. La fórmula del proyecto era 2 + 24 ÷ [(1 + 2) × (1 + 3)]. El (1 + 2) dice cuánto pesa cada dirección con su compañero. El (1 + 3) dice en qué grupos se reparten.
+Con las 2 de siempre, el tiempo y la dirección de la marcha: 2 + 2 = **4**. La fórmula del proyecto era 2 + 24 ÷ [(1 + 2) × (1 + 3)]. El (1 + 2) dice cuánto pesa cada dirección con su compañero. El (1 + 3) dice en qué grupos se reparten. *Corregido en la decimocuarta entrada: es una cuenta correcta dentro de una manera de escribir la cuerda; con otra, la misma cuerda da otros números.*
 
 ¿Pasaría con otro giro? Con media vuelta, una girada devuelve la deuda entera. Con un cuarto, nada. Con un quinto, ya no devuelve: debe. **Solo el tercio devuelve justo un tercio.** *Es una cuenta exacta; la hemos rehecho a mano.*
 
@@ -76,7 +275,7 @@ Pide además que al repetirla seis veces todo vuelva a su sitio, **también los 
 | **1/6, 1/6, 1/3** | 2/3 | 1/3 | **2 vueltas: vuelve** |
 | 1/6, 1/3, 1/3 | 5/6 | 5/12 | 2,5 vueltas: no vuelve |
 
-Queda uno. Su energía es −1/2 + (2/3) ÷ 2 = −1/6: el 1/6 de la ley sale, no se pone. *Demostrado, con esas dos peticiones.* Que la naturaleza las haga sigue siendo una suposición.
+Queda uno. Su energía es −1/2 + (2/3) ÷ 2 = −1/6: el 1/6 de la ley sale, no se pone. *Corregido en la decimocuarta entrada: en este lado de la cuerda ese número depende de cómo se escriba.* *Demostrado, con esas dos peticiones.* Que la naturaleza las haga sigue siendo una suposición.
 
 **Otro camino, desde las fuerzas.** Vamos por pasos.
 
@@ -85,7 +284,7 @@ Queda uno. Su energía es −1/2 + (2/3) ÷ 2 = −1/6: el 1/6 de la ley sale, n
 3. Supongamos que la cuerda gira justo con ella. Si el espacio no notase el 2 o el 3, las fuerzas volverían a juntarse. Así que los nota los dos.
 4. Probamos dimensiones. Con 10, 8 y 6, la cuerda no existe o es inestable. **Con 4 existe y es estable en la primera aproximación.**
 
-Con el 2 solo, o con el 3 solo, caben 6 dimensiones. Hacen falta los dos. *En parte demostrado a mano y en parte calculado; un autor, sin revisar.* Lo que suponemos es el punto 3: hay cuerdas con tres familias y nuestras cargas que no giran con la hipercarga.
+Con el 2 solo, o con el 3 solo, caben 6 dimensiones. Hacen falta los dos. *Corregido en la decimocuarta entrada: solo si la operación es la hipercarga; con otra, las dos fuerzas caben separadas en 6 dimensiones.* *En parte demostrado a mano y en parte calculado; un autor, sin revisar.* Lo que suponemos es el punto 3: hay cuerdas con tres familias y nuestras cargas que no giran con la hipercarga.
 
 ### 7. Las tres familias
 
@@ -95,8 +294,8 @@ El electrón tiene dos hermanos más pesados, el muón y el tau. Los quarks, igu
 
 **Segundo intento.** Añadimos otra operación que se repite cada 3 veces y solo toca las cargas. La llamamos h. Con ella hay cuerdas con **tres** exactas. Dos son buenos laboratorios:
 
-- **M48** tiene dos familias con las mismas cargas ocultas y una distinta. Solo la distinta recibe masa directa. Se parece a lo que vemos, una pesada y dos ligeras. Falla en otra cosa: la hipercarga sale demasiado floja.
-- **M49** tiene la hipercarga bien. Sus tres familias son como los tres colores de una fuerza que no vemos. Pero ningún quark de mano izquierda recibe masa directa.
+- **M48** tiene dos familias con las mismas cargas ocultas y una distinta *(corregido: en 4 de las 12 maneras de leerla)*. Solo la distinta recibe masa directa. Se parece a lo que vemos, una pesada y dos ligeras. Falla en otra cosa: la hipercarga sale demasiado floja. *(Decimoquinta entrada: por eso queda apartada.)*
+- **M49** tiene la hipercarga bien. Sus tres familias son como los tres colores de una fuerza que no vemos. Pero ningún quark de mano izquierda recibe masa directa. *(Corregido en la decimoquinta entrada: además no puede quedarse solo con las fuerzas conocidas, y queda apartada.)*
 
 *Calculado con dos programas del mismo autor.* **h la hemos elegido nosotros** entre 441 maneras: no hemos explicado el tres. Astra ha escrito un criterio que elige h sin mirar las familias, y acierta. Lo escribió después de ver los ejemplos, así que aún no cuenta como predicción.
 

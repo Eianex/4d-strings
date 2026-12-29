@@ -225,3 +225,11 @@ Juntar lo bueno de las dos: un elemento con la misma forma 1²2²3²6² que sea 
 
 - Permutación 2·3·6 de A₂¹¹: **en reserva**. Explica el paso 3 en los dos lados; sin quiralidad propia y sin color.
 - Cuerda E8 × E8 × E6 con el elemento común: **abierta** como mejor ejemplo del estado 1/6 × 1/6; las familias son de `core-families`.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- **Precisión de `core-check` y `core-invariant` (R11003, R11064):** el vacío derecho −1/6 y el reparto derecho de los cuatro términos valen en la escritura (1, 1, 2)/6. Otras escrituras de la misma cuerda dan 0 o −1/12, y ningún estado de la cuerda terminada tiene energía derecha negativa. Comprobado en la cuerda de la red E8 × E8 × E6. A la izquierda los cuatro términos se mantienen, como torres de la cuenta de estados (R11060).
+
+## Nota al integrar (29 de diciembre, integración 62)
+
+- En la cuerda de exp(2πiY) no solo el estado 1/6 × 1/6: toda la materia neta está un cuanto por encima del suelo de su clase (R11230).

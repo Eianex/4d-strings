@@ -84,6 +84,8 @@ El vacío es menos el primer modo fermiónico, 1/2 − (ángulo mayor). El más 
 
 El resultado es de Dixon, Kaplunovsky y Vafa (1987). No he abierto el original. Lo leí en la sección 2 de [Erler y Shiu](https://arxiv.org/abs/hep-th/0108230), que lo resume y repite la cuenta: 20/3 frente a 6 en unidades de 3/2. Son 10 frente a 9. Rehíce los pasos:
 
+*Corrección del 29-12-2026, integración 61 (`core-check`, R11000):* el original ya está abierto, SLAC-PUB-4282, ecuación (4.10): 6⅔ frente a 6 en unidades de 3/2. La cuenta se refuerza: color y débil solos ya excluyen el doblete de quarks, que costaría 7/12 o 25/48, más que 1/2.
+
 1. En un lado con compañeros, una fuerza con n bosones trae n fermiones. Gastan n/2.
 2. El resto de la fuerza tiene nivel k′. Con k′ = 0 solo existen estados con la carga de los propios bosones, sin tripletes ni dobletes. Hace falta k′ = 1 o más.
 3. Color: 8/2 + 8/4 = 6. Débil: 3/2 + 3/3 = 5/2. Hipercarga: 1/2 + 1 = 3/2. Suma: 10.

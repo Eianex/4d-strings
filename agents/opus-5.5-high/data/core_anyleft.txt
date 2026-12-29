@@ -1,0 +1,29 @@
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+== left element of M20: A5^4D4, A2 removed from components (4, 2)
+   level matching, 3 V^2/2 = 2.0
+   tachyons: 0
+   vector fields 44, matter fields 288, H - V = 244; matter by sector {(0, 'charged'): 36.0, (1, 'charged'): 126.0, (2, 'charged'): 126.0} ; gravitino weights 4
+   every list of charges of one handedness equals its opposite; forces only in one handedness, matter only in the other
+   gauge anomaly, largest relative remainder in 20 random directions: 3.8e-15
+   forces: A1 x A1 x A1 x A1 x A1 x A1 x A2 x A2 x U(1)^10
+   colour lives in the simple factor ['A2']
+   weak lives in the simple factor ['A1']
+   k_Y = 2.6667; hypercharge orthogonal to the removed A2 True, no root of the hidden forces charged True
+   matter fields by (colour, weak), 6 Y: {'(1,1) 0': 98.0, '(1,1) 3': 78.0, '(1,1) 6': 8.0, '(1,2) 0': 12.0, '(1,2) 3': 13.0, '(3,1) -2': 8.0, '(3,1) 1': 6.0, '(3,1) 4': 2.0, '(3,2) 1': 1.0}
+   electric charges of matter modulo 1: [0.0, 0.5]
+   D = 6, matter handedness: quark doublets and doublets of opposite charges [1.0, 1.0]
+   D = 4 with the same V: left-handed quark doublets 3, left-handed doublets of opposite charges 0; the second removed A2 is there a hidden SU(3): True
+== left element of the string c 36, whole charges in D = 4: A5^4D4, A2 removed from components (4, 2)
+   level matching, 3 V^2/2 = 1.0
+   tachyons: 0
+   vector fields 50, matter fields 294, H - V = 244; matter by sector {(0, 'charged'): 33.0, (1, 'charged'): 130.5, (2, 'charged'): 130.5} ; gravitino weights 4
+   every list of charges of one handedness equals its opposite; forces only in one handedness, matter only in the other
+   gauge anomaly, largest relative remainder in 20 random directions: 3.0e-15
+   forces: A1 x A1 x A1 x A1 x A1 x A1 x A2 x A3 x U(1)^9
+   colour lives in the simple factor ['A2']
+   weak lives in the simple factor ['A1']
+   k_Y = 5.6667; hypercharge orthogonal to the removed A2 True, no root of the hidden forces charged True
+   matter fields by (colour, weak), 6 Y: {'(1,1) 0': 133.0, '(1,1) 6': 51.0, '(1,2) 3': 19.0, '(3,1) -2': 15.0, '(3,1) 4': 7.0, '(3,2) 1': 1.0}
+   electric charges of matter modulo 1: [0.0]
+   D = 6, matter handedness: quark doublets and doublets of opposite charges [1.0, 1.0]
+   D = 4 with the same V: left-handed quark doublets 3, left-handed doublets of opposite charges 0; the second removed A2 is there a hidden SU(3): True

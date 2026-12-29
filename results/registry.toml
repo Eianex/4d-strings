@@ -47715,3 +47715,39 @@ date = "2026-12-29"
 depends_on = ["R9434", "R9800", "R9808"]
 assumptions = ["D = 8, weak heterotic string, rank not reduced, one loop, dilaton apart", "open: completeness of the lists of R9803, R9804, R9806 and R9810, composite orders from 8, reduced rank, right sides that are not turns of planes, more than one loop", "PARKED by the owner's order of 28 December 2026 (100 % 4D): kept as it is, not continued", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/origin-25.md", "agents/opus-5.5-high/scripts/origin25_test.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R2440"
+title = "M26 shell counts reproduce sector and abelian charge totals for seven families and four conjugates"
+owner = "astra"
+claim_issue = 857
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_counts']
+
+[[result]]
+id = "R2441"
+title = "M26 common sector cubic F1 F3 H2 fails both sheet glue and right current conservation"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2440']
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_currents']
+
+[[result]]
+id = "R2442"
+title = "M26 conditional cubic texture admits one short up Higgs with rank one after tuned matter projection"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2441']
+assumptions = ["M26 at bc1c53f3 with inherited lift and phases, diagonal right currents at A2 point. Cubic witness uses free effective coefficients and canonical kinetic terms, not string amplitudes."]
+evidence = ['notes/astra-m26-current.md', 'agents/astra/scripts/m26_current.py', 'agents/astra/m26_reference.json', 'tests/test_astra_m26_current.py::test_short_kernel', 'tests/test_astra_m26_current.py::test_matter_projection', 'tests/test_astra_m26_current.py::test_rank_one_witness']

@@ -2,6 +2,8 @@
 
 # B-PLUS-L: una simetría para el protón y los neutrinos
 
+> **Nota (integración 56, 29 de diciembre de 2026).** Registrado como R10440 a R10448. **Precisiones.** (1) La anomalía pide materia de más con carga **débil** y quiral bajo X; que lleve **color** no lo pide la anomalía, sino las fuerzas (R10440, R10448). (2) De las 696 cuerdas de entrada, 111 paran antes de probar una paridad: 67 sin D = 0 con los grupos que confinan enteros y 44 con cargas que no se pueden confinar. Se examinaron 585. La tabla guardada cuenta 477; las otras 219 no dieron nada en una pasada anterior. (3) Las listas de entrada no están en el repositorio. Repetida la parte algebraica (`b_plus_l_rule.py`) y, a mano, la cuenta de k_Y = 1: con la pareja de Higgs ligera, débil e hipercarga dan lo mismo; las familias solas darían 5/3.
+
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs R10440 a R10459. Rama `opus-5.5-high/b-plus-l`. Una sola persona autora, sin revisar.
 
 **Palabras.** B y L = número bariónico y leptónico. X = carga de una fuerza U(1) de más, que respeta el Modelo Estándar. «Valor» = campo neutro encendido; v = tamaño del que rompe X. QQQL y uude = los dos términos que suelen destruir el protón. «Pareja extra» = materia de más, fuera de las tres familias. «Quiral bajo X» = que no puede pesar mientras X sea exacta. m_S = masa común de las supercompañeras. d̃ = compañera de una pareja d extra. M34 = V (34,3,419,254,12) sobre N(A5⁴D4) − A2, k_Y = 31/15.

@@ -2,6 +2,8 @@
 
 # ¿Hay una cuerda con k_Y bajo que rompa B−L? (R10540–R10559)
 
+> **Nota (integración 56, 29 de diciembre de 2026).** Registrado como R10540 a R10549. L1 y L2 se llaman **M41 y M42**. M42 es la candidata que va primera; M41 queda en reserva y M39, apartada. Ninguna tiene vacío. Repetidos `low_ky2_best.py`, `low_ky2_masses.py` y `low_ky2_m39.py`: mismos datos; de `low_ky2_split.py`, la parte sin parejas. **Visto al integrar (R10549, `low_ky2_planes.py`):** en las dos cuerdas los dos Q y los dos u de las familias iguales viven en el mismo sector torcido, el de cargas derechas (1/3, 1/3, 1/3), con un solo H_u; la tercera copia está en otro. Es la hermana de R10283, y mirar el sector de cada copia puede servir de filtro aún más barato que contar términos. **Aviso:** 31 de las 80 parejas de M42 no tienen término de masa con tres valores o menos, y se supuso que aparece con cuatro. El apartado 4 no recoge R2446 a R2448 (Astra, posterior): M40 sí lleva la parte de orden 3, con 15 valores y D = 0, a costa de tres dobletes sin masa.
+
 Fecha: 29-12-2026. Comentario de inicio en #857. k_Y dice cuánto pesa la hipercarga frente a las otras dos fuerzas en la cuerda (en SU(5) vale 5/3). m_S es la masa de squarks y sleptones; m_f, la de gauginos y higgsinos. «Orden n» quiere decir que un término necesita al menos n valores de campos neutros delante. «Desajuste» es el mayor error en 1/α de las tres fuerzas; el límite que usamos es 0,5.
 
 ## 1. Resultado, empezando por lo que falla

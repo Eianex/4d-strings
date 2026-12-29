@@ -2,6 +2,8 @@
 
 # Qué hipercarga necesita la próxima cuerda (R10500–R10519)
 
+> **Nota (integración 56, 29 de diciembre de 2026).** Registrado como R10500 a R10507. Repetido `low_ky_rule.py`: mismos datos. **Corregido por [low-ky-2.md](low-ky-2.md):** (1) «las fuerzas de M39 solo se encuentran si m_S ≲ 10⁷ GeV» vale si todas las supercompañeras pesan lo mismo; con gauginos a 3 TeV llegan a 10¹⁰ GeV, y entonces el k_Y que no pide ayuda sube a 1,44–1,46 (R10541, R10543). (2) No hace falta un campo neutro con |B−L| = 2: basta que las cargas permitan (L H_u)². (3) **M39 queda apartada** (R10540). Que falten B−L y Majorana en 255 de 255 paridades es de estas tres redes: en N(A4⁶) hay tres cuerdas que las tienen (R10544).
+
 Fecha: 29-12-2026. Comentario de inicio en #857. k_Y es el número que dice cuánto pesa la hipercarga frente a las otras dos fuerzas al nivel de la cuerda (en SU(5) vale 5/3). m_S es la masa de las supercompañeras. «Desajuste» es el mayor error en 1/α de las tres fuerzas; el límite que usamos es 0,5.
 
 ## 1. Resultado, empezando por lo que falla

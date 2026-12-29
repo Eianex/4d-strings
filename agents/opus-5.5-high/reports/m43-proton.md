@@ -148,3 +148,7 @@ Programas en `agents/opus-5.5-high/scripts/`: `m43_proton.py`, `m43_hop.py` (bú
 ## Nota al integrar (29 de diciembre, integración 58)
 
 **«Fuerzas y protón a la vez» no queda establecido.** Los conjuntos de este informe cumplen la parte de D = 0 que solo mira las cargas. Falta la parte de cada raíz oculta: la suma de v̄ᵢ vⱼ entre dos componentes de un mismo multiplete. En los 18 conjuntos ajustados hay parejas así encendidas a la vez (R10644, dos códigos). En el conjunto final son dos, 121 con 125 y 229 con 237, de una misma raíz, con tamaños 2,0 y 4,9: ninguna fase las cancela, así que D no es cero. El conjunto de 7 escalas libres tampoco está comprobado. Los números de las tablas siguen siendo los que da el programa; lo que cae es leerlos como un punto con D = 0. Ver `m42-few-values.md` y R10580.
+
+## Nota al integrar (29 de diciembre, integración 60)
+
+**R10583, corregido (`core-pairs`, R10967).** Los dos coeficientes de cinco campos que pedía el siguiente paso, Q163·u129·H169 con 335·351 y con 346·352, son cero: los cuatro campos que encienden son sueltos y Q y u van en pareja. Sin los términos que la regla prohíbe, a·b del conjunto final pasa de 0,20 (cuenta de `core-pairs`; aquí 0,18) a 0,006 con coeficientes 1. Los términos que quedan usan campos de pareja y sus coeficientes no se conocen.

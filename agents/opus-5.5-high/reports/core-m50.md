@@ -207,3 +207,9 @@ R11112 a R11119 quedan libres.
 **Para el mapa.** M50: **laboratorio**, publicada, k_Y 17/3. Hija de M50 con dos líneas (SU(3) × SU(2) × SU(2) × U(1)¹²): **en reserva**, tres familias y Higgs, falla la fuerza de la hipercarga.
 
 **Siguiente paso.** Demostrar o refutar que la parte girada de la energía es cero cuando nada girado baja de cero. Basta un caso: el bloque (sin giro en el espacio, un tercio en el tiempo) integrado en el dominio de Γ₀(3). Es lo único de este informe que toca la ley misma. Si el argumento no usa el 3, probarlo con el 2 y con M30, que tiene la izquierda bajo cero.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- El cero de los sectores girados está demostrado a un lazo (`core-zero`, R11282).
+- La tabla de la sección 5 tomaba dos clases por fila. Faltan +0,0303 y +0,1212 en (−1/6, 0) y +0,1189 en (0, −1/3), en M_s⁴ (R11289).
+- Al integrar se han repetido `count` y `core_m50_energy.py`; `one`, `survivors`, `two` y `check`, no.

@@ -220,3 +220,8 @@ R11233 a R11239 quedan libres.
 **Siguiente paso.** Una pregunta sobre (b): ¿se puede pedir que **toda** la materia neta esté a un cuanto del suelo de su clase, como en exp(2πiY), y tener tres familias? Basta leer las 441 cuerdas guardadas de `core-families` con esa prueba. Si alguna la pasa, sería mejor laboratorio de la ley que M51.
 
 **Mapa.** Cuerda de orden 4 con SU(8)² (720 campos): apartada, sin materia de una mano. Los demás modelos no cambian de estado.
+
+## Nota al integrar (29 de diciembre, integración 63)
+
+- **Corrección de `core-441` (R11242) a R11230:** los 612 de 612 valen en dos de las cuatro madres de la cuerda; en las otras dos, 0.
+- **Corrección a R11231:** los 124 de 326 de M51 y «ningún quark paga 1/6» valen para la madre guardada. Desde E₈ × E₈ × E₆ son 244 y algún quark paga 1/6. La regla no sirve a favor ni en contra de una cuerda.

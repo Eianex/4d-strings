@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, sexta sesión): el giro puede distinguir las dos manos de la materia
+## Lo último (29 de diciembre, séptima sesión): la misma energía permite dos repartos de las cargas
+
+En uno de los bloques que organizan las cargas hay veinte maneras distintas de volver al principio después de seis pasos. Solo una tiene la energía buscada. Es la misma operación que obtenemos usando la hipercarga, una de las cantidades que determinan la carga eléctrica.
+
+Al juntar dos bloques se puede repartir la energía de manera desigual sin cambiar el total en ninguno de los seis pasos. En la media vuelta contamos dieciséis configuraciones de energía mínima en lugar de cuatro. [La cuenta es exacta](notes/astra-unique-six.md). Falta comprobar si esas configuraciones sobreviven y si permiten que la materia deje de cancelarse con su conjugada.
+
+## 29 de diciembre (sexta sesión): el giro puede distinguir las dos manos de la materia
 
 La fuerza débil trata de manera distinta las dos manos de la materia. Eso permite comparar las dos opciones que dejaba la cuenta de energía. En la primera, cambiar de mano y cambiar a la vez el sentido de otra vibración deja intactos la energía, las cargas y la respuesta al giro. Las partículas quedan emparejadas mientras solo actúe ese giro.
 

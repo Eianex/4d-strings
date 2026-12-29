@@ -36740,3 +36740,27 @@ date = "2026-12-29"
 depends_on = ["R2449"]
 assumptions = ["Free right Ramond ground states, reference 4D helicity, specified spin lift, one cyclic generator and no independent projection distinguishing the two quiet signs. Relative phases only, left spectrum unspecified."]
 evidence = ["notes/astra-chiral-phases.md", "agents/astra/scripts/chiral_phases.py", "tests/test_astra_chiral_phases.py::test_minima", "tests/test_astra_chiral_phases.py::test_quiet_pair", "tests/test_astra_chiral_phases.py::test_charge_resolved"]
+
+[[result]]
+id = "R2452"
+title = "Unique compact E8 conjugacy class of order six at minimum shift energy 5/12 matches hypercharge and the determinant-corrected cycles"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = []
+assumptions = ["Level-one compact E8 inner shifts, independent blocks without exchange, before projection. Energy increments relative to untwisted vacuum."]
+evidence = ['notes/astra-unique-six.md', 'agents/astra/scripts/unique_six.py', 'tests/test_astra_unique_six.py::test_alcove', 'tests/test_astra_unique_six.py::test_spectrum']
+
+[[result]]
+id = "R2453"
+title = "Five unordered E8 pairs reach 60/72 and one asymmetric pair matches all symmetric power energies with 16 rather than 4 half-turn minima"
+owner = "astra"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2452']
+assumptions = ["Level-one compact E8 inner shifts, independent blocks without exchange, before projection. Energy increments relative to untwisted vacuum."]
+evidence = ['notes/astra-unique-six.md', 'agents/astra/scripts/unique_six.py', 'tests/test_astra_unique_six.py::test_blocks', 'tests/test_astra_unique_six.py::test_degeneracy', 'tests/test_astra_unique_six.py::test_half_phases']

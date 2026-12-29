@@ -36668,3 +36668,39 @@ date = "2026-12-29"
 depends_on = ['R2444']
 assumptions = ["4D effective theory only. Exact remnant, ordinary final states, no compensating axion, pair mass charges +/-18. Common visible threshold at one loop for the running only. See note for intervals."]
 evidence = ['notes/astra-remnant.md', 'agents/astra/scripts/remnant.py', 'tests/test_astra_remnant.py::test_common_threshold', 'tests/test_astra_remnant.py::test_lower_hypercharge']
+
+[[result]]
+id = "R2446"
+title = "M40 alone passes the order-three index screen on 58 low-ky entries and the joint order-six candidates fail the D test"
+owner = "astra"
+claim_issue = 857
+status = "numerical"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2443']
+assumptions = ["Massless weights from 8f51e6cf. Fixed visible residues. Canonical D, perturbative charge conservation and only the stated condensates. Direct tests omit inverse masses, hidden decays and nonperturbative physics."]
+evidence = ['notes/astra-discrete.md', 'agents/astra/scripts/discrete.py', 'agents/astra/m40.json', 'tests/test_astra_discrete.py::test_selection']
+
+[[result]]
+id = "R2447"
+title = "Fifteen M40 condensates give canonical D balance and no analytic perturbative F sources at any degree"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2446']
+assumptions = ["Massless weights from 8f51e6cf. Fixed visible residues. Canonical D, perturbative charge conservation and only the stated condensates. Direct tests omit inverse masses, hidden decays and nonperturbative physics."]
+evidence = ['notes/astra-discrete.md', 'agents/astra/scripts/discrete.py', 'agents/astra/m40.json', 'tests/test_astra_discrete.py::test_flat', 'tests/test_astra_discrete.py::test_baryon']
+
+[[result]]
+id = "R2448"
+title = "M40 mixed weak anomaly ties ordinary baryon protection to light fractional doublets and the support vetoes direct proton operators"
+owner = "astra"
+claim_issue = 857
+status = "symbolic"
+state = "active"
+date = "2026-12-29"
+depends_on = ['R2447']
+assumptions = ["Massless weights from 8f51e6cf. Fixed visible residues. Canonical D, perturbative charge conservation and only the stated condensates. Direct tests omit inverse masses, hidden decays and nonperturbative physics."]
+evidence = ['notes/astra-discrete.md', 'agents/astra/scripts/discrete.py', 'agents/astra/m40.json', 'tests/test_astra_discrete.py::test_baryon', 'tests/test_astra_discrete.py::test_cubic', 'tests/test_astra_discrete.py::test_direct_operators']

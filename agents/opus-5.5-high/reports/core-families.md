@@ -141,6 +141,7 @@ h = (diag(1, ω, ω, ω, ω, ω²); diag(ω, ω, ω, ω², ω², ω²); el eleme
 | tercero | 3 | B | 1, 4 (o 4, 1 en otra lectura) |
 
 - **La misma cuerda admite otra elección de fuerza débil** con el origen (sector 1: una; sectores 2: dos). El papel de los planos depende de la lectura. Lo que no cambia es que dos comparten carga y una no.
+  *Corrección del 29-12-2026, integración 61 (`core-check`, R11007):* eso pasa en 4 de las 12 lecturas de nivel 1. En las otras 8 las tres forman un triplete de una fuerza SU(3) oculta.
 - **Se puede llegar al Modelo Estándar en las cargas.** Encendiendo los 125 estados neutros se cumple D = 0, también para la U(1) anómala. Se rompen 18 de los 22 rangos y solo queda SU(3) × SU(2) × U(1)_Y. He comprobado las 22 cargas conmutantes, no las componentes no abelianas de D ni F = 0.
 - **Materia de más.** Todo tiene cargas del Modelo Estándar.
 
@@ -161,6 +162,7 @@ h = (diag(ω, ω, ω, ω², ω², ω²) en los dos bloques; el elemento de E6 qu
 
 - Color y fuerza débil son diagonales de dos factores. **Aquí sí hay campos ligeros que unen las dos copias.** Con ellos D = 0, para las cargas conmutantes, deja el Modelo Estándar y un SU(3) × SU(3) oculto.
 - Una lectura tiene tres Q y tres u **sin ningún espejo**, y 3 pares de d, 16 de e y 10 de dobletes de más.
+  *Corrección del 29-12-2026, integración 61 (`core-check`, R11008):* tiene además 3 tripletes débiles y 7 octetes de color. No dan familias netas y estaban en los datos guardados, no en el texto.
 - Las tres familias forman un triplete de un SU(3) oculto y ningún Q recibe masa a primer orden. No hay una pesada.
 - El sector de la parte de orden 3 empieza en 0 y no en −1/3. No cumple el patrón completo de los pasos.
 
@@ -241,3 +243,8 @@ En paralelo, en papel: ¿alguna condición pide el segundo elemento de orden 3?
 
 - De las 12 cuerdas con tres familias en la lectura común, solo dos conservan los tres vacíos: h = (ω en todo el SU(6); diag(1, 1, 1, ω, ω, ω); SU(3)³) y su inversa. Son las dos que elige el criterio de Astra sin contar familias (R2457 y R2458, suyos, escritos conociendo los ejemplos). En ellas ningún campo ligero une las dos copias de cada fuerza (R10826).
 - M49 tiene sus tres familias en un solo sector, como triplete oculto. El título de R10769 pedía dos orígenes para tres familias y se corrige.
+
+## Nota al integrar (29 de diciembre, integración 61)
+
+- Un tercer programa confirma las tres familias netas y las cargas enteras de M48 y M49 (R11005, R11006), y los números 6, 12, 18 y 24 del elemento solo (R11009).
+- Las masas a primer orden de la sección 5 son de las lecturas «dos y una» y no se han repetido.

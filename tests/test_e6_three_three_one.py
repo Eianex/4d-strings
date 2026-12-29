@@ -6344,3 +6344,128 @@ def test_r10820_r11031_stored_data_of_integration_60():
     assert "turn (0, 1, 1, 2)/4: T = 6 x 3 - 6 = 12" in steps  # the same 2 without the prime 3
     halves = (base / "core_nosusy.txt").read_text()
     assert "(1, 0, 5): 2, (1, 2, 3): 2, (3, 0, 3): 4" in halves  # R10915
+
+
+def test_r11000_r11087_stored_data_of_integration_61():
+    """Integration 61: one string in several writings, both sides asked, forces without D = 4."""
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import combinations, product
+    from math import gcd
+    from pathlib import Path
+
+    import numpy as np
+
+    # R11000: a quark doublet on a side with partners, levels a + 3 and b + 2, room 15 - 3D/2
+    fits = []
+    for a, b in product(range(1, 12), repeat=2):
+        room = F(8 * a, a + 3) + 4 + F(3 * b, b + 2) + F(3, 2)
+        weight = F(4, 3) / (a + 3) + F(3, 4) / (b + 2)
+        if room <= 15 - 6:
+            fits.append((a, b, weight))
+    assert fits == [(1, 1, F(7, 12)), (1, 2, F(25, 48))] and all(w > F(1, 2) for *_, w in fits)
+
+    # R11003, R11053: three writings of one string; energies before choosing states, ways, quotient
+    def right(turn, order, k):
+        angles = [min(F(a * k, order) % 1, 1 - F(a * k, order) % 1) for a in turn]
+        return F(-1, 2) + sum(angles) / 2
+
+    for turn, order, first, seen in (
+        ((1, 1, 2), 6, F(-1, 6), {F(-1, 6), 0}),
+        ((1, 2, 3), 6, 0, {F(-1, 6), 0}),
+        ((1, 4, 5), 12, F(-1, 12), {F(-1, 12), F(-1, 6), F(-1, 4), 0}),
+    ):
+        energies = [right(turn, order, k) for k in range(1, order // 2 + 1)]
+        assert energies[0] == first and set(energies) == seen
+    assert [F(24 * total, ways) for total, ways in ((3, 36), (2, 24), (12, 144))] == [2, 2, 2]
+
+    # R11022, R11043, R11045: 24 bosons, every turned sector at zero, by linear equations
+    def boson(t):
+        return F(-1, 24) + t * (1 - t) / 4
+
+    def shares(order):
+        divisors = [d for d in range(1, order + 1) if order % d == 0]
+        rows, values = [[1] * len(divisors)], [24]
+        for k in divisors[:-1]:
+            row = []
+            for d in divisors:
+                units = [j for j in range(d) if gcd(j, d) == 1]
+                row.append(float(sum(boson(F(j * k, d) % 1) for j in units) / len(units)))
+            rows.append(row)
+            values.append(0)
+        x = np.linalg.solve(np.array(rows, dtype=float), np.array(values, dtype=float))
+        n = {d: round(v) for d, v in zip(divisors, x, strict=True)}
+        phi = {d: sum(gcd(j, d) == 1 for j in range(d)) for d in divisors}
+        good = np.allclose(x, list(n.values())) and n[1] > 0
+        return n if good and all(v >= 0 and v % phi[d] == 0 for d, v in n.items()) else None
+
+    found = {order: shares(order) for order in range(1, 25)}
+    assert [k for k, x in found.items() if x] == [1, 2, 3, 4, 5, 6, 8, 9, 16]
+    assert found[6] == {1: 2, 2: 4, 3: 6, 6: 12} and found[16][1] == 1
+    energies = [n * boson(F(1, d) % 1) for d, n in found[6].items()]
+    assert energies == [F(-1, 12), F(1, 12), F(1, 12), F(-1, 12)]
+    # R11041: the right side leaves 8, 4 or 2 with orders 2; 2; 4, 6, 4
+    match = [(d, n) for d, n in ((8, 2), (4, 2), (2, 4), (2, 6)) if found[n][1] == d]
+    assert match == [(8, 2), (2, 6)] and [d + 2 for d, _ in match] == [10, 4]
+
+    # R11047, R11055, R11056: forces left by a shift of E8, and V + V' = 24 + (1 + p) F
+    roots = [
+        [s * (i == a) + t * (i == b) for i in range(8)]
+        for a, b in combinations(range(8), 2)
+        for s, t in product((1, -1), repeat=2)
+    ]
+    roots += [[x / 2 for x in s] for s in product((1, -1), repeat=8) if np.prod(s) == 1]
+    roots = np.array(roots, dtype=float)
+
+    def left(shift):
+        phase = roots @ shift
+        return 8 + int((abs(phase - np.round(phase)) < 1e-6).sum())
+
+    thirds = np.array([2, 1, 1, 0, 0, 0, 0, 0]) / 3  # E6 x SU(3), energy 1/3
+    pairs = [s for n in (2, 4) for s in combinations(range(8), n)]
+    halves = [np.array([(i in s) / 2 for i in range(8)]) for s in pairs]
+    assert len(roots) == 240 and left(thirds) == 86
+    assert {left(s) for s in halves} == {120, 136}  # SO(16) and E7 x SU(2)
+    both = {(left(s), left(thirds + s)) for s in halves}
+    assert (120, 42) in both and (136, 46) in both  # minus the thirds, and exp(2 pi i Y)
+    f1, f2, f3 = 2 * 42 + 86, 3 * 86, 2 * 120 + 248
+    assert 744 + 744 == 24 + (1 + 2) * f3 and 744 + 312 == 24 + (1 + 3) * f2
+    assert 24 + 12 * f1 - 4 * f2 - 3 * f3 + 744 == 312
+    y1, y2, y3 = 2 * 46 + 248, 2 * 86 + 248, 2 * 136 + 248
+    assert 24 + 12 * y1 - 4 * y2 - 3 * y3 + 744 == 1608 != 744
+
+    # R11082: level matching in D = 4 and in D = 6 differs by one
+    assert F(3, 2) * (F(4, 3) - F(2, 3)) == 1
+    assert 288 - 44 == 294 - 50 == 244
+
+    # stored outputs
+    stored = _stored("core_check")
+    assert (stored["g"]["chiral"], stored["g"]["net"]) == (692, 612)
+    assert {x[3] for x in stored["g"]["readings"]} == {"0", "None", "6", "12", "18", "24"}
+    assert {tuple(x[:2]) for x in stored["g"]["readings"] if x[3] == "18"} == {("2", "1")}
+    for name, chiral, net, levels in (
+        ("M48", 352, 312, ["1", "1", "17/3", "3"]),
+        ("M49", 266, 258, ["2", "2", "10/3", "3"]),
+    ):
+        got = stored[name]
+        assert (got["chiral"], got["net"]) == (chiral, net)
+        assert any(x[:4] == levels for x in got["readings"])
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = (base / "core_check_quarks.txt").read_text()
+    m48 = text.split("M49 readings")[0].splitlines()[1:]
+    kinds = Counter()
+    for line in m48:
+        count, rest = line.split(None, 1)
+        kinds["single" if "2 0 (" in rest else "triplet"] += int(count)
+    assert kinds == {"triplet": 16, "single": 8}  # 8 and 4 of 12 up to conjugation
+    turns = (base / "core_check_turns.txt").read_text()
+    assert turns.count("fields 692 net 612") == 3 and "{8: 1, 4: 35, 2: 360}" in turns
+    one = (base / "core_one.txt").read_text()
+    assert "light bosonic states 928, fermionic 1792" in one
+    assert "both sides: {10: '1 combinations, orders [2]', 4: '1 combinations, orders [6]'}" in one
+    assert "A5(b) no. 1, W^2 = 4, k_Y = 17/3: unknown net fields: 172, (3, 3, 3, 3, 3)" in one
+    writing = (base / "core_one_writing.txt").read_text()
+    assert "same light states with the right turn (1, 2, 4)/9" in writing
+    low = (base / "core_anyleft.txt").read_text()
+    assert low.count("tachyons: 0") == 2 and low.count("H - V = 244") == 2
+    assert low.count("quark doublets and doublets of opposite charges [1.0, 1.0]") == 2

@@ -16,13 +16,12 @@ import mpmath as mp
 import numpy as np
 from m30_values import Values, integer_basis
 
-NP = 33                                                                # left numbers
-
 
 class Quartic:
     def __init__(self, s: Values, seed=0):
         self.s = s
         n = len(s.P)
+        self.np = NP = s.P.shape[1]                                    # left numbers
         z = np.zeros
 
         def row(P=None, q=None, sp=(0, 0), h=(0, 0, 0), g=0.0):
@@ -156,7 +155,7 @@ class Quartic:
 
     def lam(self, i, j, k, m):
         """Coefficient with fermions i, j, boson k in picture -1 and boson m in picture 0; also True if a channel has a massless exchange."""
-        s = self.s
+        s, NP = self.s, self.np
         if np.abs(s.P[[i, j, k, m]].sum(0)).max() > 1e-6:
             return 0.0, False
         dh = s.H[[i, j, k, m]].sum(0) - 1

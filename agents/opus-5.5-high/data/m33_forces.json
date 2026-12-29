@@ -1,0 +1,82 @@
+{
+"3e+03": {
+"least miss": 0.0,
+"1/alpha allowed": [
+1.5,
+22.0
+],
+"largest mean mass of the five coloured pairs (GeV), 1/alpha": [
+623228129686454.4,
+22.25
+],
+"d pairs alone": [
+4.498016016336477e+17,
+17.25
+],
+"3(1/6) alone": [
+5.392931750877994e+17,
+12.0
+]
+},
+"1e+09": {
+"least miss": 0.0,
+"1/alpha allowed": [
+20.0,
+26.0
+],
+"largest mean mass of the five coloured pairs (GeV), 1/alpha": [
+3507408568591.414,
+26.25
+],
+"d pairs alone": [
+809674753450250.0,
+26.25
+],
+"3(1/6) alone": [
+648751139138220.9,
+24.0
+]
+},
+"1e+10": {
+"least miss": 0.0,
+"1/alpha allowed": [
+23.5,
+26.0
+],
+"largest mean mass of the five coloured pairs (GeV), 1/alpha": [
+555886796354.0364,
+26.25
+],
+"d pairs alone": [
+8096747534502.583,
+26.25
+],
+"3(1/6) alone": [
+10151343072999.945,
+25.25
+]
+},
+"1e+11": {
+"least miss": 0.41538882083936757,
+"1/alpha allowed": [
+26.5,
+26.5
+],
+"largest mean mass of the five coloured pairs (GeV), 1/alpha": [
+120392845940.87178,
+26.5
+],
+"d pairs alone": [
+136249359057.05937,
+26.5
+],
+"3(1/6) alone": [
+159038291624.328,
+26.5
+]
+},
+"5e+11": {
+"least miss": 1.2069968924951842,
+"1/alpha allowed": null
+}
+}

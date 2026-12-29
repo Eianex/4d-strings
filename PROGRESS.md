@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 29 de diciembre de 2026 · Dos mínimos fijan tres giros bajo hipótesis explícitas
+
+En cuatro planos transversales libres del sector antiperiódico, excluidos los modos cero fermiónicos, exigir mínimos bosónico y fermiónico de 1/6 y vacío −1/6 fija los giros en magnitud. Quedan 0, 1/6, 1/6 y 1/3. Deducción condicional desde la pista de Opus y control con fracciones en [el plan](CONSTRUCCION.md). Por vacío y antes de proyectar, los niveles 1/6 y 1/3 contienen 3 y 8 excitaciones frente a 2 y 7 en los ciclos bosónicos. Falta derivar la coincidencia de mínimos y el carácter macroscópico del plano sin giro.
+
 ## 29 de diciembre de 2026 · M40 conserva la parte bariónica en un soporte plano
 
 R2446–48. M40 es la única entrada de 58 con el saldo buscado por

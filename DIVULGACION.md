@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, tercera sesión): la protección del protón tiene un precio
+## Lo último (29 de diciembre, cuarta sesión): dos cuerdas pueden empezar con la misma energía y vibrar de forma distinta
+
+Una onda que necesita seis vueltas para repetirse permite gastar un sexto de la energía habitual. También podemos conseguirlo girando los campos de la supercuerda. En el primer caso hay dos formas de gastar ese sexto. En el segundo hay tres, porque también puede vibrar un campo fermiónico de la cuerda. Son posibilidades previas a la selección de partículas físicas.
+
+En el segundo ejemplo pedimos que ambos tipos de vibración empiecen en un sexto y compensen el vacío. De los cuatro planos de partida, la cuenta deja uno sin girar. Queda por averiguar por qué se exigirían ambos mínimos y si ese plano se comportaría como las dos direcciones transversales de nuestro espacio. [La cuenta paso a paso](CONSTRUCCION.md).
+
+## 29 de diciembre (tercera sesión): la protección del protón tiene un precio
 
 Hemos encontrado en una cuerda de cuatro dimensiones una carga que
 protege al protón frente a su desintegración en materia ordinaria.

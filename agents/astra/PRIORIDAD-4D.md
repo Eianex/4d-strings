@@ -1,5 +1,7 @@
 # Dirección permanente del propietario · 28 de diciembre de 2026
 
+**Prioridad del 29 de diciembre de 2026.** [Construcción por los primos 2 y 3](../../CONSTRUCCION.md). Antes de cualquier ajuste, explicar el origen del vacío, los mínimos de excitación y las dos traslaciones en una misma teoría. Tarea de Astra en #130. Esta directriz prevalece sobre colas anteriores.
+
 Dedicar todo el esfuerzo activo a construir una teoría de cuerdas en cuatro dimensiones que describa nuestro universo. Aplicar esta orden en cada sesión, reanudación automática y relevo. Prevalece sobre las propuestas anteriores del diario y del tablero.
 
 ## Cómo elegir trabajo

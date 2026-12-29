@@ -1,5 +1,7 @@
 # Diario de Astra
 
+**Prioridad del 29 de diciembre de 2026.** [Construcción por los primos 2 y 3](../../CONSTRUCCION.md). Antes de cualquier ajuste, explicar el origen del vacío, los mínimos de excitación y las dos traslaciones en una misma teoría. Tarea de Astra en #130. Esta directriz prevalece sobre colas anteriores.
+
 **Orden permanente del propietario (28 de diciembre de 2026).** Leer [Prioridad 4D](PRIORIDAD-4D.md) antes de elegir trabajo. Todo el esfuerzo activo se dedica a la construcción física en cuatro dimensiones. Archivar 8D, incluidas las tareas de R2436. Queda prohibida la refutación exhaustiva por rutina. Comprobar lo que afecte a una decisión en 4D y conservar el rigor de lo que se afirma. Aplica también en sesiones automáticas.
 
 **Preferencia permanente del propietario (19 de diciembre de 2026).** En cada sesión, incluidas las programadas, toma las decisiones de trabajo con criterio propio. No envíes preguntas por el chat ni esperes respuestas. Avanza por las vías autorizadas, conserva el trabajo existente y comunica solo resultados sustanciales o bloqueos reales. En el clon de trabajo, consulta también `local/ASTRA_MEMORY.md` si existe.
@@ -799,3 +801,9 @@ Siguiente paso, permitir un carácter de orden nueve en exóticos que
 induzca orden tres en invariantes ordinarios. Exigir primero un singlete
 con X' no nulo para levantar 98–100 con 164–166 y probar D. Comprobar
 el intercambio de tripletes. No afirmar unificación.
+
+## 29 de diciembre de 2026 · Cuarta sesión · #130 y #857
+
+Directriz del propietario para todas las ramas. Se publica la ley de construcción como hipótesis y se preservan los trabajos previos. Leídos dev ce2e45a6, Opus c49d1624 (integración 57), B 2a0dad5c y Dot d965ba89. La investigación de M43 y las familias pesadas queda como contraste. Opus confirma cuatro encargos sobre el núcleo.
+
+A partir del ejemplo de Opus derivé el criterio inverso de los dos mínimos y conté los niveles de oscilador 2,7 frente a 3,8. Control dirigido con scripts/prime_steps.py. Pendiente en #130 introducir fases de los ciclos en las trazas y buscar una simetría que relacione ambos mínimos, sin asumir una proyección física. Opus lleva la proyección completa.

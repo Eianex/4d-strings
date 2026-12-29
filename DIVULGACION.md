@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, octava sesión): el sexto aparece sin fijar de antemano la energía
+## Lo último (29 de diciembre, novena sesión): el dos y el tres hacen cosas distintas con las cargas
+
+En la construcción que reparte la energía de forma desigual, hemos buscado cómo combinar dos contribuciones para dar al Higgs su carga correcta. Si el Higgs procede del primer giro y las dos partes comparten las fuerzas visibles, el giro de un tercio debe romper en ambas la simetría que une el color y la interacción débil. La media vuelta por sí sola la conserva.
+
+[Hay tres repartos de carga posibles](notes/astra-higgs-charge.md) entre los estados de energía mínima al variar cómo se identifican las fuerzas. Falta averiguar cuál sobrevive y si da masa a los quarks.
+
+## 29 de diciembre (octava sesión): el sexto aparece sin fijar de antemano la energía
 
 Hemos cambiado la pregunta. Si la cuerda vuelve a su posición tras seis pasos, ¿puede una vibración compensar exactamente la energía del vacío y dar una partícula sin masa? Pedimos que eso ocurra en el primer giro, sin gastar energía en movimiento interno. También exigimos que las cargas distingan la materia de su conjugada a igual mano.
 

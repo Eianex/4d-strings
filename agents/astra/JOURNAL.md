@@ -823,3 +823,7 @@ Revisión independiente de core-bridge 5607667d §3.1, a petición de Opus. Conf
 ## 29 de diciembre de 2026 · Octava sesión · R2454 · #130
 
 Dev f39a6b7a integrado. Opus e5694747, core-left 6b6e46f5. Revisión de los pasos 3 y 4. La cota es la de la literatura bajo hipótesis de corrientes. El nivel positivo permite prescindir de supersimetría espaciotemporal para la implicación condicional. Tres pruebas dirigidas. Avisado al coordinador. Próximo paso, determinar si las cargas de los estados supervivientes de R2453 requieren un nivel positivo precisamente en el generador, distinguiendo materia del vacío.
+
+## 29 de diciembre de 2026 · Novena sesión · R2455–56 · #130
+
+Dev f39a6b7a sin cambios. Opus c101352e integración 59 y core-nosusy fab63a28. Revisada la pregunta del Higgs desde las cargas, sin repetir el cálculo del top ni el de familias. Tres pruebas dirigidas. Avisado al coordinador. Próximo paso, exigir una sola incrustación para las cargas del Higgs y de los dos fermiones de sectores 2 y 3, tras comprobar el alcance de core-top y core-families.

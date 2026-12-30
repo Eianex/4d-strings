@@ -8568,3 +8568,134 @@ def test_r12240_r12349_stored_data_of_integration_73():
         }
         got.append(round(np.sqrt(16 / min(dets - {0}))))
     assert got == [2, 1]
+
+
+def test_r12080_r12431_stored_data_of_integration_74():
+    """Integration 74: M56 at one point, M60 computed, turned fields, left side, level one."""
+    from fractions import Fraction as F
+    from itertools import product
+    from math import gamma
+    from pathlib import Path
+
+    import numpy as np
+    import sympy as sp
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    # R12085: terms of W of M56; R12086, R12088, R12091: the two solved points
+    point = json.loads((data / "core_point56.json").read_text())
+    terms = next(v for k, v in point.items() if k.startswith("superpotential of the 50"))
+    assert [sum(len(x) == n for x in terms) for n in (3, 4, 5, 6)] == [14, 18, 0, 7]
+    for name, size in (("stored", 27), ("sizes0", 28)):
+        got = point[f"solution of D = F = 0, {name}"]
+        on = set(map(int, got["X"]))
+        assert len(on) == size and got["violation"] < 1e-14
+        assert got["D of the whole group"] < 1e-13 and 0.05 < got["least X"]
+        equations = {}
+        for term in terms:
+            for field in set(term):
+                rest = list(term)
+                rest.remove(field)
+                if set(rest) <= on:
+                    equations[field] = equations.get(field, 0) + 1
+        lone = sorted(x for x, n in equations.items() if n == 1)
+        assert equations and lone == ([216, 217, 267, 268] if name == "stored" else [])
+    assert {289, 297} <= on
+
+    # R12260, R12265: the closed coefficient and its powers
+    a0 = np.pi * (gamma(1 / 3) / gamma(2 / 3)) ** 3
+    one_ = a0 / (2 * np.pi * np.sqrt(3))
+    assert abs(one_ - 2.23526) < 1e-5 and abs(one_ / np.sqrt(2) - 1.58057) < 1e-5
+    assert abs(one_**5 / 3 - 18.8) < 1.0 and abs(one_**4 / 3 - 8.29) < 0.09
+    # R12272, R12369: the trio that is the size of a plane is on, with equal S and S'
+    charm = json.loads((data / "core_charm60.json").read_text())["points"]
+    for name, trio in (("A", "S'11 S01 V51"), ("Azc", "S'11 S01 V51"), ("B", "S'32 S02 V22")):
+        values = charm[name]["values [multiplet, component, copy, value]"]
+        size = {f"{n}{c}{k}": abs(v) for n, c, k, v in values}
+        three = [size[x] for x in trio.split()]
+        assert min(three) > 0.45 and abs(three[0] - three[1]) < 1e-9
+
+    # R12360, R12365, R12368: a2(c, d) = c^2 - c d + d^2
+    box = [(c, d) for c, d in product(range(-12, 13), repeat=2) if (c, d) != (0, 0)]
+    norms = {c * c - c * d + d * d for c, d in box}
+    assert 1 in norms and not any(2 * n in norms for n in norms)
+    assert np.isclose(np.linalg.det([[2, 0], [0, 2]]) * 3, 12) and int(12**0.5) ** 2 != 12
+    assert (22 - 1, 22 - 2) == (26 - 5, 26 - 6)
+
+    # R12380 to R12383: mean over the turn of (left trace) x (right trace)
+    def sizes(k, left):
+        total = 0
+        for j in range(6):
+            a = 22 - 2 * k + 2 * k * np.cos(2 * np.pi * j * left)
+            total += a * 6 * np.cos(2 * np.pi * j / 3)
+        return round(total / 6)
+
+    assert [sizes(k, F(1, 3)) for k in range(10)] == [6 * k for k in range(10)]
+    assert not any(sizes(k, F(1, 2)) for k in range(10))
+    assert 22 - 2 * 9 == 4 and -1 + 9 * F(1, 9) == 0
+    room = 1 - F(1, 3) - F(1, 4)
+    assert room // F(1, 9) == 3 == room // F(1, 8)
+    room = 1 - F(4, 15) - F(3, 16)
+    assert room // F(1, 9) == 4 == room // F(1, 8)
+
+    # R12420, R12421: light kinds of whole free charge; triality of colour fixes Y modulo 1
+    colour = {1: (0, 0), 3: (F(4, 3), 1), -6: (F(10, 3), 1), 8: (3, 0)}
+    weak = {1: F(0), 2: F(3, 4), 3: F(2)}
+
+    def light(k, k_y):
+        out = {}
+        for (c, (cc, tri)), (w, cw) in product(colour.items(), weak.items()):
+            if (k == 1 and (abs(c) > 3 or w == 3)) or cc / F(k + 3) + cw / (k + 2) > 1:
+                continue
+            for shift in range(-4, 5):
+                y = shift - F(tri, 3) + F(w - 1, 2)
+                cost = cc / F(k + 3) + cw / (k + 2) + y * y / k_y
+                if cost <= 1:
+                    kind = (c, w, abs(y) if tri == 0 else y)
+                    out[kind] = cost
+        return out
+
+    assert len(light(1, F(5, 3))) == 7
+    two = light(2, F(10, 3))
+    assert len(two) == 20 and sorted(two.values())[-1] <= 1
+    assert (two[1, 3, 0], two[8, 1, 0], two[-6, 1, -F(1, 3)]) == (F(1, 2), F(3, 5), F(7, 10))
+    assert (1, 1, 2) not in two and (3, 1, F(5, 3)) not in two and (1, 3, 1) in two
+
+    # R12422, R12423, R12425: the five sums
+    def sums(c, w, y):
+        d, index, cubic = {1: (1, 0, 0), 3: (3, 1, 1), -6: (6, 5, -7), 8: (8, 6, 0)}[c]
+        pairs = {1: 0, 2: 1, 3: 4}[w]
+        return [w * cubic, w * index * y, d * pairs * y, d * w * y, d * w * y**3]
+
+    def handed(k_y):
+        return [x for x in light(2, k_y) if not (x[0] in (1, 8) and x[2] == 0)]
+
+    assert len(handed(F(10, 3))) == 17
+    assert 17 - sp.Matrix([sums(*x) for x in handed(F(10, 3))]).rank() == 12
+
+    def paired(k_y):
+        kinds = handed(k_y)
+        charge = {}
+        for col, (c, w, y) in enumerate(kinds):
+            for face in range(w):
+                q = y + F(w - 1, 2) - face
+                sign = 1 if c not in (1, 8) or q > 0 else -1
+                if c in (1, 8) and q == 0:
+                    continue
+                row = charge.setdefault((c, abs(q) if c in (1, 8) else q), [0] * len(kinds))
+                row[col] += sign
+        rows = [list(r) for r in zip(*map(lambda x: sums(*x), kinds), strict=True)]
+        return len(kinds) - sp.Matrix(rows + list(charge.values())).rank()
+
+    assert (paired(F(10, 3)), paired(F(5, 4)), paired(F(500, 393))) == (7, 1, 2)
+    odd = [(1, 2, F(3, 2), 1), (1, 3, F(1), -1), (3, 1, -F(4, 3), 1), (3, 1, -F(1, 3), 1)]
+    odd.append((3, 2, -F(5, 6), -1))
+    assert [sum(n * sums(c, w, y)[i] for c, w, y, n in odd) for i in range(5)] == [0] * 5
+    assert sum(abs(c) * w for c, w, _, _ in odd) == 17
+    # R12426: whole charge at every mass
+    for k, ratios in ((1, []), (2, [F(5, 3)]), (3, [F(5, 3)]), (4, [F(5, 3)])):
+        found = [F(4 * n, k) - F(7, 3) for n in range(2, 9)]
+        assert [x for x in found if 1 < x < F(8, 3)] == ratios
+    # R12387, R12429: stored output for M1
+    levels = (data / "core_levels.txt").read_text()
+    assert "rank 18 levels [2.0, 2.0, 2.0] k_Y 3.333333" in levels
+    assert "net numbers: +3 Q, -3 d, -3 u, -3 anti-L or Higgs, +3 e | sums" in levels

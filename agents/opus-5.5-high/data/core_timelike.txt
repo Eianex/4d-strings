@@ -1,0 +1,26 @@
+PART 1. physical states of one side: level: states / physical / NEGATIVE / null
+   T; no own spin; 26 positions, a=1
+      0: 1/1/0/0   1: 26/25/0/1   2: 377/350/0/26
+   T alone; spin partner, k=1, D=4
+      0: 1/1/0/0   1/2: 4/4/1/0   1: 10/9/3/0   3/2: 24/20/7/0
+   T and G; k=1; 4 + 6 inner, a=1/2
+      0: 1/1/0/0   1/2: 10/9/0/1   1: 55/45/0/9   3/2: 230/174/0/46
+   T and G; second copy of partners, k=2, D=4
+      0: 1/1/0/0   1/2: 8/7/1/1   1: 32/24/6/3   3/2: 96/59/18/6
+   T, G and G2; same fields (does not close)
+      0: 1/1/0/0   1/2: 8/6/0/2   1: 32/18/3/0   3/2: 96/36/6/0
+   T and G with cubic term; partners of the turns, k=1+2, D=4
+      0: 1/1/0/0   1/2: 10/9/3/1   1: 49/39/18/3
+PART 2. squares of the two supercurrents on psi1^2_-1/2 |p> and psi2^2_-1/2 |p>
+   copy 1: G1 gives 1.0, G2 gives 0.0; one energy needs them equal
+   copy 2: G1 gives 0.0, G2 gives 1.0; one energy needs them equal
+PART 3. constraints that act freely: cost a, content 24a, room 2-2a for own spin
+   none beyond T: total 26, a=1, content=24, room=0: fits a graviton
+   T, G: total 15, a=1/2, content=12, room=1: fits a graviton
+   T, two G, J: total 6, a=0, content=0, room=2: no graviton with positive norms
+   T, G, weight-1 current + partner 1/2: total 18, a=1/2, content=12, room=1: fits a graviton
+   T, weight 3: total 100, a=4, content=96, room=-6: no graviton with positive norms
+   T, weight 4: total 172, a=7, content=168, room=-12: no graviton with positive norms
+   T, G, 5/2, 3: total 42, a=3/2, content=36, room=-1: no graviton with positive norms
+   T, weight 5/2: total -21, a=-1, content=-24, room=4: no graviton with positive norms
+   T, three G: total 0, a=-1/2, content=-12, room=3: no graviton with positive norms

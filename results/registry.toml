@@ -69948,8 +69948,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R13103", "R13104", "R13351"]
-assumptions = ["VERDICT; CORRECTED while integrating: the report put M63 (58BFA92ACD0F) ahead of M62 (8F71D8187AE6); their vacua reverse it (R13351)", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 82: CORRECTION: true only for the content, by the forces. As a string to work with M61 no longer comes first: its known vacuum falls at five fields (R13362)"]
+depends_on = ["R13103", "R13104"]
+assumptions = ["VERDICT; CORRECTED while integrating: the report put M63 (58BFA92ACD0F) ahead of M62 (8F71D8187AE6); their vacua reverse it (R13351)", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 82: CORRECTION: true only for the content, by the forces. As a string to work with M61 no longer comes first: its known vacuum falls at five fields (R13362)", "2026-12-30, integration 83: by the forces of the content only; the vacuum of M62 falls at seven fields and it is not ahead of M1 (R13442, R13351 withdrawn)"]
 evidence = ["agents/opus-5.5-high/reports/core-lists.md", "agents/opus-5.5-high/data/core_lists.json", "agents/opus-5.5-high/scripts/core_lists.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70249,7 +70249,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13262", "R13264"]
-assumptions = ["CHOSEN: the fields, 60.0 = 0.20 or 0.25, the size of the octet mass, one Higgs number", "D and F to four fields at both points: recomputed with own code by the new test", "only the command `old` was run again while integrating, same output; the rest read from the stored output", "one author, unreviewed"]
+assumptions = ["CHOSEN: the fields, 60.0 = 0.20 or 0.25, the size of the octet mass, one Higgs number", "D and F to four fields at both points: recomputed with own code by the new test", "only the command `old` was run again while integrating, same output; the rest read from the stored output", "one author, unreviewed", "2026-12-30, integration 83: continued to eight fields, values moved (R13446)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13100_r13400_stored_data_of_integration_81", "agents/opus-5.5-high/reports/core-m1both.md", "agents/opus-5.5-high/data/core_m1both.txt", "agents/opus-5.5-high/data/core_m1both.json", "agents/opus-5.5-high/scripts/core_m1both.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70285,7 +70285,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13266"]
-assumptions = ["drawn coefficients from five fields on; eight fields not looked at at these points", "only the command `old` was run again while integrating, same output; the rest read from the stored output", "one author, unreviewed"]
+assumptions = ["drawn coefficients from five fields on; eight fields not looked at at these points", "only the command `old` was run again while integrating, same output; the rest read from the stored output", "one author, unreviewed", "2026-12-30, integration 83: eight fields now solved too (R13446)"]
 evidence = ["agents/opus-5.5-high/reports/core-m1both.md", "agents/opus-5.5-high/data/core_m1both.txt", "agents/opus-5.5-high/data/core_m1both.json", "agents/opus-5.5-high/scripts/core_m1both.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70537,7 +70537,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13204", "R13306", "R13307"]
-assumptions = ["rests on R13307; help from longer products not excluded", "the push on 60.0 is about 1e-4 in string units", "falls: this point with the 37 fields on, not the string M1", "closes the open part of R13205", "one author, unreviewed"]
+assumptions = ["rests on R13307; help from longer products not excluded", "the push on 60.0 is about 1e-4 in string units", "falls: this point with the 37 fields on, not the string M1", "closes the open part of R13205", "one author, unreviewed", "2026-12-30, integration 83: P1 and P2 have the same 37 fields on, so B reaches them too; the push there is 200 to 1100 times smaller (R13446)"]
 evidence = ["agents/opus-5.5-high/reports/core-m1ideal.md", "agents/opus-5.5-high/scripts/core_m1ideal.py", "agents/opus-5.5-high/data/core_m1ideal.json", "agents/opus-5.5-high/data/core_m1ideal.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70717,7 +70717,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13342", "R13344"]
-assumptions = ["nothing drawn to five fields; 4 zeros in 5 starts; 22 free real directions", "CHOSEN: string, parity, set, sizes and phases", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+assumptions = ["nothing drawn to five fields; 4 zeros in 5 starts; 22 free real directions", "CHOSEN: string, parity, set, sizes and phases", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: LIMIT: true to six fields (R13441), not to seven (R13442)"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70741,7 +70741,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13344"]
-assumptions = ["FIRST FAILURE: at six fields two uncomputed coefficients must be opposite", "not a symmetry of the whole table", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+assumptions = ["FIRST FAILURE: at six fields two uncomputed coefficients must be opposite", "not a symmetry of the whole table", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: confirmed at six and seven fields (R13440, R13447) but not general: with 25.1 42 72 the sign is +1 (R13448)"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70753,7 +70753,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13343"]
-assumptions = ["with the masses as they are 0.9 to 2.0: does not pass", "beyond five fields it uses the sign rule R13345; without it 0.0 to 0.05", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+assumptions = ["with the masses as they are 0.9 to 2.0: does not pass", "beyond five fields it uses the sign rule R13345; without it 0.0 to 0.05", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: LIMIT: these forces belong to a point that is no vacuum beyond six fields (R13442)"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70765,7 +70765,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13343", "R13284"]
-assumptions = ["TENSION, not exclusion", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: with the common list of products the two best points ask 2.4e8 to 1.1e9 GeV: touching (R13421, R13422)"]
+assumptions = ["TENSION, not exclusion", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: with the common list of products the two best points ask 2.4e8 to 1.1e9 GeV: touching (R13421, R13422)", "2026-12-30, integration 83: LIMIT: these proton belong to a point that is no vacuum beyond six fields (R13442)"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70777,7 +70777,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13343"]
-assumptions = ["about five hundred times too light", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+assumptions = ["about five hundred times too light", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 83: LIMIT: these neutrinos belong to a point that is no vacuum beyond six fields (R13442)"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70810,11 +70810,12 @@ title = "M62 (8F71D8187AE6) ahead of or level with M1, provisionally; M63 (58BFA
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "refuted"
 date = "2026-12-30"
 depends_on = ["R13346", "R13347", "R13350", "R13326", "R13270"]
 assumptions = ["VERDICT, provisional; behind M61 so far", "written before core-m1both closed: at P1 and P2 the forces of M1 join as well as in M62 (R13400); what is left in favour of M62 is the smaller clash of proton and Higgs (2 to 5 times against 13 or more), and M1 is solved to more fields", "NOT run again while integrating; stored output read", "one author, unreviewed", "2026-12-30, integration 82: CORRECTION: 'behind M61' is withdrawn, the vacuum of M61 falls at five fields (R13362). M62 must pass the same test of signs at six fields", "2026-12-30, integration 83: provisional order for work M62, M61 (38 values), M56, M1 (R13428); M62 at six fields still under test in core-pairtest"]
 evidence = ["agents/opus-5.5-high/reports/core-m62.md", "agents/opus-5.5-high/data/core_m62.json", "agents/opus-5.5-high/data/core_m62_quartic.json", "agents/opus-5.5-high/scripts/core_m62.py", "notes/e6-transposition-331.md"]
+reason = "withdrawn: the stored vacuum of M62 falls at seven fields (R13442), while P1 and P2 of M1 are solved to eight (R13446). M1 is ahead for work (R13428)"
 
 [[result]]
 id = "R13400"
@@ -70825,7 +70826,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13326", "R13346", "R13267"]
-assumptions = ["written while integrating: the function of core_m61.py on the draws stored by each report; the lists of mass products and the exact zeros differ between them", "so the forces no longer tell M61 from M1; what does is one scale for Higgs and proton (R13327 against R13270)", "the octet mass of M1 was CHOSEN; the zero of M61 is the best of eleven", "one author, unreviewed", "2026-12-30, integration 82: CORRECTION: the row of M61 describes a point that is no vacuum beyond four fields (R13362); 'one scale for Higgs and proton' no longer favours it"]
+assumptions = ["written while integrating: the function of core_m61.py on the draws stored by each report; the lists of mass products and the exact zeros differ between them", "so the forces no longer tell M61 from M1; what does is one scale for Higgs and proton (R13327 against R13270)", "the octet mass of M1 was CHOSEN; the zero of M61 is the best of eleven", "one author, unreviewed", "2026-12-30, integration 82: CORRECTION: the row of M61 describes a point that is no vacuum beyond four fields (R13362); 'one scale for Higgs and proton' no longer favours it", "2026-12-30, integration 83: the row of M62 describes a point that is no vacuum beyond six fields (R13442); its repair misses the forces by 0.8 to 2.4 (R13445)"]
 evidence = ["agents/opus-5.5-high/scripts/core_same_ruler.py", "agents/opus-5.5-high/data/core_same_ruler.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71199,7 +71200,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13420", "R13423"]
-assumptions = ["the floor of M61 still grows with the length of the couplings: with more than seven it may rise, and the room is a factor 3 to 8", "strictest channel e+ pi0; the kaon channel alone gives 1.6 times less", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed"]
+assumptions = ["the floor of M61 still grows with the length of the couplings: with more than seven it may rise, and the room is a factor 3 to 8", "strictest channel e+ pi0; the kaon channel alone gives 1.6 times less", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed", "2026-12-30, integration 83: the two points of M62 are no vacuum beyond six fields (R13442); its repaired point asks 4e7 to 6e7 GeV but misses the forces (R13445)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high/scripts/core_proton.py", "agents/opus-5.5-high/data/core_proton.json", "agents/opus-5.5-high/data/core_proton.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71211,7 +71212,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13421", "R13284"]
-assumptions = ["the family factor 0.04 is ASSUMED, not computed", "NO string has the forces, the Higgs and the proton together at a solved point: M56 misses the forces by 4.3 to 4.4, and M61 at 38 values leaves one Q pair and one e pair without mass (R13365)", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed"]
+assumptions = ["the family factor 0.04 is ASSUMED, not computed", "NO string has the forces, the Higgs and the proton together at a solved point: M56 misses the forces by 4.3 to 4.4, and M61 at 38 values leaves one Q pair and one e pair without mass (R13365)", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed", "2026-12-30, integration 83: the row of M62 is for a point that is no vacuum beyond six fields (R13442)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high/scripts/core_proton.py", "agents/opus-5.5-high/data/core_proton.json", "agents/opus-5.5-high/data/core_proton.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71276,15 +71277,135 @@ evidence = ["agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high
 
 [[result]]
 id = "R13428"
-title = "Order by Higgs and proton: M56, M61, M62, M1; order for work: M62, M61, M56, M1"
+title = "Order by Higgs and proton alone: M56, M61, M62, M1, at points that do not all hold; order for work: M1, M56, M62, M61"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R13422", "R13351", "R13365"]
-assumptions = ["VERDICT, provisional: core-pairtest and core-generic still run", "M1 keeps the map button as the reference string, not as the first of the order", "one author, unreviewed"]
+depends_on = ["R13422", "R13365", "R13442", "R13446"]
+assumptions = ["VERDICT, provisional; CORRECTED before registering: core-proton put M62 first for work, and its vacuum falls at seven fields (R13442)", "M1 keeps the map button: its points P1 and P2 are solved to eight fields, further than any other", "one author, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high/scripts/core_proton.py", "agents/opus-5.5-high/data/core_proton.json", "agents/opus-5.5-high/data/core_proton.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13440"
+title = "In M62 the six-field coefficients of 129 28.1 41 62 with (102 117) and with (104 116) are -0.137(3) and +0.131(4) in units Lambda^3: ratio -1 within 4 per cent"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13344"]
+assumptions = ["one code, controlled on two exact four-field products", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13441"
+title = "The 33-field point of M62 stays a zero of F at six fields: every new product is an older equation times a factor"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13343", "R13440"]
+assumptions = ["the ratios -1 are measured to a few per cent and then set exact", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13442"
+title = "At seven fields five F equations of that set of M62 (0.7, 7.0, 51.0, 54.0, 73.0) have exactly one product each, all computed and more than 30 errors from zero: the set is no vacuum beyond six fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13343"]
+assumptions = ["falls: this set of 33 fields, not the string M62", "small values in fields now off do not absorb it within the listed products (R13443)", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13443"
+title = "With the 33 fields of M62 on, at least 19 more must be non-zero to seven fields; none to six"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13442"]
+assumptions = ["integer programme with proven optimum; 83 listed products among the 74 even fields only, distant sets not covered", "solver statement, no certificate", "the commands point, swap and fall of core_pairtest.py were run again while integrating: same output", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13444"
+title = "M62 with 23.0 off and 72.0, 118.0 small has D = F = 0 to seven fields with no drawn coefficient, V below 1e-95, 20 of 20 hidden generators broken; F(25.1) closes only up to one product of nine fields, at most 1e-7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13441", "R13443"]
+assumptions = ["34 fields, 25 equations, eight starts and eight solutions; which fields are on is CHOSEN", "eight fields not looked at", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "the commands point, swap and fall of core_pairtest.py were run again while integrating: same output", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13445"
+title = "At that repaired point of M62 one doublet pair has no mass product up to eight fields and the forces miss by 0.8 to 2.4 with masses free by a factor 3; the proton floor is 4e7 to 6e7 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13444"]
+assumptions = ["drawn coefficients beyond four fields, three points, one or two draws, one loop, no string thresholds", "so the room for the proton is no success while the forces fail", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13446"
+title = "P1 and P2 of M1 continue to eight fields with the coefficients of core-m1vac: values moved by 0.57 to 1.56, 22 generators broken, 111.0 and 118.0 still below 1e-3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13266", "R13269"]
+assumptions = ["28 of the 101 coefficients drawn, three draws", "forces and proton NOT recomputed at the moved points", "nine fields only by the argument of core-m1vac; at ten B reaches them too, with a push 200 to 1100 times smaller (R13307, R13308): smaller is not zero", "the commands point, swap and fall of core_pairtest.py were run again while integrating: same output", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13447"
+title = "In M62 the exchange of hidden partners keeps the size of a coefficient also when other fields carry the exchanged charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13345"]
+assumptions = ["nine couples of four to seven fields; no known reason, beyond the argument of R13301", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13448"
+title = "In M62 the sign of that exchange fits a product of one sign per field: 20 couples, rank 15, five relations tested, none broken"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13447"]
+assumptions = ["by chance 1 in 32; the five are not fully independent in origin", "says nothing about when there is a vacuum; not tried in M1", "one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13449"
+title = "F(40) of M61 is not an exchange of partners: its two products have two and four twist fields and are tied through three equations"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13362"]
+assumptions = ["so the sign rule of M62 does not cover it", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "one author, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R13460"

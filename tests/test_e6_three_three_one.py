@@ -9785,3 +9785,33 @@ def test_r13300_r13569_integration_83() -> None:
     # R13566: colour against Casimir on a circle, 16 gluon states, 1/alpha = 25
     casimir = 16 * 0.0788 / (2 * pi) ** 4
     assert 1e-36 < exp(-8 * pi * 25 / 7) / casimir < 2e-36
+
+    # R13440, R13442, R13446, R13448: partner exchange in M62, vacua of M62 and M1
+    pair = json.loads((data / "core_pairtest.json").read_text())
+    runs = pair["integrals"]["values"]
+
+    def average(key):
+        w = [e**-2 for _, e in runs[key]]
+        return sum(v * q for (v, _), q in zip(runs[key], w, strict=True)) / sum(w)
+
+    left, right = (average(f"129.0 28.1 41.0 62.0 {x}") for x in ("102.0 117.0", "104.0 116.0"))
+    assert abs(left / right + 1) < 0.05
+    single = {"0.7": 0.498, "7.0": -0.664, "54.0": -0.061, "73.0": 0.632, "51.0": -0.795}
+    for field, value in single.items():
+        alone = [x for k, x in runs.items() if k.split()[0] == field]
+        assert len(alone) == 1 and alone[0][0][0] == value and abs(value) > 30 * alone[0][0][1]
+    for name in ("P1", "P2"):
+        assert float(pair[name]["8"]["V"]) < 1e-73
+    couples = pair["swap couples"]
+    order = sorted({f for c in couples for f in c["fields"]})
+    basis: dict[int, int] = {}  # GF(2); the last bit is the sign
+    for couple in couples:
+        row = int(couple["ratio"] < 0)
+        for f in couple["fields"]:
+            row ^= 2 << order.index(f)
+        while row > 1 and row.bit_length() in basis:
+            row ^= basis[row.bit_length()]
+        assert row != 1, "a relation between the signs is broken"
+        if row:
+            basis[row.bit_length()] = row
+    assert (len(couples), len(basis)) == (20, 15)

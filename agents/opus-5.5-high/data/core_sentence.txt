@@ -1,0 +1,54 @@
+== 1. does the antiparticle keep the hand?  hand = parity of the number of minus signs of the spin
+     D =  2: 0 planes across, antiparticle flips 0 signs, hand is kept
+     D =  4: 1 planes across, antiparticle flips 1 signs, hand changes
+     D =  6: 2 planes across, antiparticle flips 2 signs, hand is kept
+     D =  8: 3 planes across, antiparticle flips 3 signs, hand changes
+     D = 10: 4 planes across, antiparticle flips 4 signs, hand is kept
+     D = 12: 5 planes across, antiparticle flips 5 signs, hand changes
+ok   kept in D = 2, 6, 10 and changed in D = 4, 8
+     kept => each left quark (3, R) comes with a left (3bar, Rbar); Rbar is trivial only if R is
+== 2. D = 8, triplets only
+ok   colour^3 x force^2 = (q1^2 + q2^2 + q3^2 + q4^2) tr C^3 / 12: a sum of squares
+ok   tr C^5 = 5/6 tr C^2 tr C^3
+ok   one unbalanced triplet gives t3 (t2 - p1) / 144: gravity and colour ask for the same payment
+== 3. indices: cubic (counts), quintic, for the colour multiplets
+      3: cubic 1, quintic 1
+      6: cubic 7, quintic 31
+      8: cubic 0, quintic 0
+     10: cubic 27, quintic 243
+ok   an octet never enters colour^3 x force^2
+== 4. HOLE A: sextets
+ok   7 (3,2) + 14 (3bar,1) + (6bar,2) + 2 (6,1): the whole D = 8 form is zero, no payer
+ok   the same set also passes D = 4
+     colour level 1: the sextet is not allowed
+     colour level 2: the sextet doublet costs 11/12 (limit 1)
+     colour level 3: the sextet doublet costs 29/36 (limit 1)
+== 5. HOLE B: the force is only a charge and a scalar pays
+ok   one triplet of charge 1 and one neutral antitriplet: the D = 8 form is not zero but is a multiple of x
+     D = 8 form / x = (160*c1**4 + 320*c1**3*c2 + 480*c1**2*c2**2 - 480*c1**2*c2*x - 80*c1**2*p1 + 320*c1**2*x**2 + 320*c1*c2**3 - 480*c1*c2**2*x - 80*c1*c2*p1 + 320*c1*c2*x**2 + 160*c2**4 - 80*c2**2*p1 + 320*c2**2*x**2 + 7*p1**2 - 40*p1*x**2 - 4*p2 + 48*x**4)/1920
+     SO(32) on a two-torus, one unit of flux along the fourth of 16 axes:
+ok   30 left pieces: triplet of phase z + y, antitriplet of phase z - y, 24 singlets of phase z
+ok   form is a multiple of z, the massive charge: the scalar pays, the two-form is not enough
+ok   the charge Z = y + z (phases x/2, x/2): quark 1, antiquark 0; colour^3 Z^2 = tr C^3 / 12, unpaid by the two-form
+     with a massless force the flux sum over charges is zero; here it is 1/2
+== 6. HOLE C: colour not balanced
+ok   81 left pieces = 26 triplets (2 weak doublets) + 1 antitriplet twice, none of the antitriplets weak
+ok   same form as 2 (3,2) + 22 (3,1) + 2 (3bar,1)
+ok   form = t3 (t2 + tr W^2 - p1) / 6: one two-form pays with positive levels 1 and 1; 24 net triplets, 2 doublets
+== 7. the weaker words, tested again
+ok   4 (3,2) + (3bar,3) + 5 (3bar,1) is zero in D = 8: here an antiquark feels the force
+ok   the 24 pieces of core-weak: t2 (t2 + y^2 + 12 x^2 - p1) y / 24; quark and antiquark both feel it
+== 8. D = 4: possible
+ok   one family: every D = 4 sum is zero
+ok   without electron and neutrino it is not
+ok   the same family in D = 8 leaves colour^3 x weak^2 = tr C^3 w^2 / 6 = tr C^3 tr W^2 / 12
+ok   the 12 pieces of core-weak pass D = 4
+     with the charge x + (y/2) -> the 12 pieces have quarks ['y', '-y'] and antiquarks ['0', '0']
+== 9. other numbers of colours
+     3 colours: tr C^5 = 5/6 tr C^2 tr C^3 at a test point? True
+     4 colours: tr C^5 = 5/6 tr C^2 tr C^3 at a test point? True
+     5 colours: tr C^5 = 5/6 tr C^2 tr C^3 at a test point? False
+     6 colours: tr C^5 = 5/6 tr C^2 tr C^3 at a test point? False
+     7 colours: tr C^5 = 5/6 tr C^2 tr C^3 at a test point? False
+     from 5 colours on, tr C^5 is a sum of its own: with N-plets only, balance is then forced, not observed
+20 checks passed

@@ -401,7 +401,7 @@ JOBS = {
     "six": {}, "six182": {"h": 182}, "wide": {"clash": False, "floor": 1e-3}, "half": {"only": ["(1,1) 3", "(1,2) 0"]}, "singlets": {"only": ["(1,1) 3"]}, "doublets": {"only": ["(1,2) 0"]}, "coloured": {"only": ["(3,1) -2", "(3,1) 1", "(1,2) 3"]},
     "loose": {"cap": dict.fromkeys(CAP, 11)}, "looser": {"cap": dict.fromkeys(CAP, 14)}, "all24": {"cap": dict.fromkeys(CAP, 24), "charm": 1, "split": 1},
     "families": {"only": [], "charm": 1, "split": 1}, "families182": {"h": 182, "only": [], "charm": 1, "split": 1, "on": [197]},
-    "four": {"deg": 4, "charm": 1, "split": 1}, "four182": {"h": 182, "deg": 4, "charm": 1, "split": 1, "on": [197]}, "five": {"deg": 5}}
+    "four": {"deg": 4, "charm": 1, "split": 1}, "four182": {"h": 182, "deg": 4, "charm": 1, "split": 1, "on": [197]}, "joint": {"charm": 1, "split": 1}, "joint182": {"h": 182, "charm": 1, "split": 1, "on": [197]}, "few": {"charm": 1, "split": 1, "run": {"cost": 1.}}}
 
 
 def joint(*names):

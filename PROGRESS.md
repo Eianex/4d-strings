@@ -4,7 +4,158 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (primera entrada) · El paso 1, forzado con cuatro premisas, y la cadena hasta el 4 en un solo texto
+
+**1. ¿De dónde salen el 24 y el 12? Una sola lista (R14520 a R14529, R14600 a R14608, R14720 a R14732).** En la entrada anterior poníamos a mano que cada lado de la cuerda «gira y se empuja punto a punto». Hemos mirado cada mitad.
+
+- *El giro.* No hace falta ponerlo. Una onda de gravedad toca la cuerda en un punto, y lo que nota es velocidad × giro propio. Si el gravitón es una vibración de la cuerda, ese giro está repartido punto a punto. *Argumento físico, a mano.*
+- *El empujón.* Ese argumento no lo alcanza. Sigue puesto a mano, o hay que cambiarlo por otra cosa.
+
+La otra cosa es meter el tiempo en la cuenta desde el principio:
+
+1. Una vibración en la dirección del tiempo sale con probabilidad *negativa*. No puede ser real: una regla de la superficie tiene que quitarla.
+2. Si la cuerda solo tiene posiciones, basta la regla de la energía. Es el lado de 24: 24 × 1/24 = 1, coste **1**.
+3. Si lleva giro propio, quien gira en el espacio también se inclina hacia el tiempo. Salen probabilidades negativas nuevas, y la energía no las toca.
+4. La candidata a quitarlas es una segunda regla que une la velocidad (peso 1) con una pieza de peso 1/2: 1 + 1/2 = 3/2. Es la supersimetría *de la superficie*, no la del espacio. Es el lado de 12: 12 × 1/24 = 1/2, coste **1/2**.
+
+| giro propio | reglas | estados de probabilidad negativa, hasta el nivel mirado |
+|---|---|---:|
+| no | energía | **0** |
+| sí | solo energía | 11 |
+| sí | energía y una supersimetría | **0** |
+| doble | energía y una supersimetría | 25 |
+
+Las cuatro premisas:
+
+1. Una cuerda cerrada que interactúa poco, en espacio plano, con energías interiores separadas, un vacío y probabilidades positivas.
+2. El gravitón es una de sus vibraciones y la toca en un punto.
+3. La cuerda es una superficie, la misma para todos los observadores: su giro propio es local también hacia el tiempo.
+4. Esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Sus reglas valen para todas las cuerdas y se cierran entre sí: dos juntas dan otra regla, no un producto de reglas.
+
+¿Por qué no pueden ser dos reglas de supersimetría, o tres? Lo dice el gravitón. Cada una baja el coste en 1/2:
+
+| supersimetrías de la superficie | coste | vibraciones | ¿gravitón? | tope |
+|---:|---:|---:|---|---:|
+| 0 | 1 | 24 × 1 = 24 | sí | 26 |
+| 1 | 1 − 1/2 = 1/2 | 24 × 1/2 = 12 | sí | 10 |
+| 2 | 1 − 1 = 0 | 0 | *no* | – |
+
+> **Con esas cuatro, cada lado es de 24 con coste 1 o de 12 con coste 1/2.** El empujón punto a punto saldría solo.
+
+**Confianza.** *Forzado con hipótesis, a mano, a la espera de un segundo lector (R14720 a R14732).* Astra, que es otro modelo, vio un hueco de verdad en la primera prueba: usaba una pareja de vibraciones que la cuerda puede no tener. *Esa prueba se retira.* La nueva solo pregunta por estados que se fabrican a partir del propio gravitón. Astra propuso parte del camino, y ha confirmado y mejorado el paso central; el resto no lo ha leído otro modelo. Los recuentos de la tabla de arriba son *numéricos, un código*. No están excluidas las reglas de peso 5/2 o más. Que el empujón salga solo sigue registrado como *conjetura* (R14606).
+
+> **El 4, el 1/6 y los primos 2 y 3 no salen de aquí.**
+
+La versión de la entrada anterior, con el empujón puesto a mano, no usa esa prueba y sigue como estaba.
+
+**2. Qué obliga a existir la ley, y qué prohíbe (R14540 a R14555, R14640 a R14647).** Casi todo es física conocida, puesta en orden sin usar planos, giros ni redes.
+
+*Tiene que existir,* a primer orden:
+
+- dos compañeros del gravitón, el dilatón y el axión. No se deduce cuánto pesan;
+- copias que giran 2 unidades más, todas con una misma masa: gravitón 2 + 2 = 4, gluon 1 + 2 = 3, quark 1/2 + 2 = 5/2. Unos 2 · 10¹⁸ GeV: fuera de alcance;
+- una temperatura límite, la masa de la cuerda ÷ 10,73. Es el único sitio donde se verían el 24 y el 12;
+- una parte oculta. Nuestras fuerzas llenan como mucho 8 + 3 + 1 = 12 de los 22 sitios del lado de 24.
+
+*Dos prohibiciones,* con la frase que aguanta después de intentar romperlas:
+
+| prohibición | la frase que aguanta |
+|---|---|
+| una dimensión escondida que solo note la gravedad | Ver en la gravedad la escalera de una dimensión de micras tumba que nuestras fuerzas y los quarks sean *vibraciones* de una cuerda cerrada, floja también por dentro |
+| una partícula de espín 3/2 con carga | Toda *vibración* de espín 3/2 y carga Q pesa al menos Q × √(α ÷ 2G), unos 8 · 10¹⁷ GeV para carga 1. Encontrar una más ligera tumba la ley solo si se demuestra que no es compuesta |
+
+- *La primera se estrecha.* «Cerrada y floja» no bastaba: en un ejemplo publicado las fuerzas nacen en un punto y no son vibraciones, y cabe una dimensión de una micra que no sienten. No trae nuestras tres familias.
+- *La segunda cae como prueba.* Una partícula compuesta de espín 3/2 puede ser ligera; la Δ de la física nuclear lo es. No sabemos cómo se demostraría que una no lo es.
+- **Ninguna de las dos distingue 26 → 10 → 4 de otra cuerda cerrada floja.** *Esta línea se cierra: no buscamos más prohibiciones.*
+
+**Confianza.** *Demostrado a mano a primer orden, con números por código. Dos lectores de la misma línea; ninguno de fuera.*
+
+**3. ¿Un 3 de verdad, sin elegir ángulos? (R14480 a R14494).** Tomamos cuatro planos y los barajamos.
+
+1. Barajar cuatro planos deja quieta una sola cosa: el movimiento común. Es un plano. Los otros tres giran: 8 − 6 = 2, y 2 + 2 = 4.
+2. Pedimos además que ninguna *pareja* sea especial y que quede una supercarga.
+3. Queda un solo grupo: las 12 maneras de girar un tetraedro. Dentro están el 2 (cambiar dos parejas a la vez) y el 3 (dejar un plano y mover tres en ronda).
+
+Es un 3 genuino. Pero tiene dos usos, y no se cobran a la vez:
+
+| | la ronda queda como simetría | se divide también por ella |
+|---|---|---|
+| familias | 0, 3, 6, 12 | 0, 1, 2, 4, 8, 16 |
+| ¿tres? | **sí** | no, con cortes de sí o no |
+| ¿−1/6, 1/72 y 1/144? | no son de ninguna cuerda del mundo | **sí** |
+
+- *Choca con los datos si es exacta hoy:* daría charm igual a up, y quarks sin mezcla. Tendría que romperse.
+- *En los neutrinos* la forma simple falla por 3,6 veces el error. Otra columna, 2/3, 1/6, 1/6, queda a un error; se escogió entre tres *después* de ver el dato. No es una predicción.
+- *El plano quieto es la suma de los cuatro,* no uno de ellos. Y barajar planos lo ponemos nosotros.
+
+*¿Existe una cuerda así? Sí, y le falta el Higgs (R14560 a R14571).* Está escrita entera: tres planos exactamente iguales, nuestras fuerzas, hipercarga 5/3 y una familia por plano, 1 + 1 + 1 = 3. Lo que falla se ve en una cuenta de signos:
+
+1. Para conservar su Higgs, un plano necesita un signo −1.
+2. El corte que separa el color de la débil es común a los tres planos, y pide que los tres signos multiplicados den +1.
+3. Con la ronda los tres son iguales, y (−1) × (−1) × (−1) = −1. No puede ser. Queda (+1) × (+1) × (+1): se pierde el Higgs en los tres.
+
+Sin ronda, como mucho dos planos conservan el suyo. Quedan dos puertas por mirar: un Higgs que viva en una cuerda girada, y otra manera de cortar. *El camino no añade ninguna frase a la ley: que los planos sean iguales lo ponemos nosotros.*
+
+**Confianza.** *Demostrado a mano y con código; un autor cada parte, con supersimetría en el espacio. La regla del producto de signos pide una revisión de fuera. Queda abierto; dividir también por la ronda, apartado.*
+
+**4. El 1/6 no es de toda la materia (R14680 a R14687).** Decíamos que un quark paga 1/8 por el espín y 1/24 por una carga común de los tres planos: 1/8 + 1/24 = 1/6. ¿Y si por dentro no hay planos?
+
+1. *Lo que se paga siempre:* 3/24 por el espín y 9/24 por el interior. 12/24 = 1/2.
+2. *Lo que distingue una mano de la otra* es solo un signo. Se cuentan los +, se restan los −, y sale el número neto de familias. No hace falta ninguna carga.
+3. *El 1/6 saldría* siempre que haya además una carga común que valga un número entero en las fuerzas y en el Higgs, sin que hagan falta planos ni supersimetría en el espacio. *Es una conjetura:* a la prueba le falta un paso (R14684). Con planos sí está demostrado (R14441).
+
+Hay dos cuerdas con materia de una mano y sin esa carga. A no tiene planos, da una familia y es inestable. B no tiene taquión con radios grandes y da doce. *Son contraejemplos, no candidatas.*
+
+> **Consecuencia.** «24 × 1/6 = 4» describe una clase de cuerdas, no una ley de la materia. Lo que queda del paso 3 es más corto: la materia son los estados de energía cero del interior, contados con signo. *Eso no elige ni el 4 ni el tercio.*
+
+En M1, M43, M56 y M60 el 1/6 de quarks y leptones sigue en pie donde los giros de cada operación sumen vueltas enteras.
+
+**Confianza.** *Los puntos 1 y 2, demostrados a mano; las cuerdas, con código; un autor. El punto 3 tiene un hueco que vio Astra, y se está reparando. Astra hizo además una comprobación mínima de la cuerda B, y salió bien; falta revisar sus familias. Con A basta para la conclusión.*
+
+**5. De los quarks al 4, en un solo texto: cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14711).** Se baja desde 10, el tope de un lado de 12:
+
+| dimensiones | por qué caen |
+|---|---|
+| 9, 7, 5 | no hay zurdos ni diestros |
+| 10 y 6 | el antiquark tiene la misma mano que el quark, y sentiría lo mismo |
+| 8 | las cargas no cuadran, y nada lo puede pagar |
+| 3 y 2 | no hay ondas de gravedad que giren 2 |
+| **4** | **cabe** |
+
+La junta que faltaba era el 8: hay que ver que el color no cabe en el lado de 12.
+
+1. En ese lado quedan 3 de sitio. Si cada portador de fuerza ocupa 1/2, caben 3 ÷ 1/2 = 6. El color tiene 8.
+2. Para ver que ocupa 1/2 comparamos portadores con gravitones y dividimos una cuenta por la otra.
+3. Astra vio que eso solo vale si lo que no conocemos es *igual* en las dos cuentas. Lo dábamos por hecho. Ahora es la cuarta premisa, y **está puesta a mano**:
+
+> *Cuando las cuerdas se tocan, cada lado hace su cuenta sin mirar al otro. Lo demás es un factor igual para todas.*
+
+> **La frase.** Si la gravedad, las fuerzas y los quarks son vibraciones de una misma cuerda cerrada que interactúa poco, que se tocan en puntos sin que importe el camino, y cada lado gira, se empuja y hace su cuenta por separado, entonces un mundo donde la fuerza débil distingue a los quarks de los antiquarks de su misma mano, con tantos quarks como antiquarks zurdos y sin otra materia de color de una sola mano, solo puede tener 4 dimensiones.
+
+*Se mira antes del Higgs y sin las parejas espejo.* **Une nuestros quarks con el 4; no lo explica:** esos datos se midieron en cuatro dimensiones.
+
+**Confianza.** *Demostrado a mano con esas hipótesis; los números, por código; un autor.* Astra dio varias de las reparaciones y ha leído el texto: no ve contraejemplo con estas condiciones. No ha revisado las dos premisas de partida, «interactúa poco» y «gira y se empuja», ni el último repaso. Las pruebas anteriores se retiran o quedan como *conjetura*.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| girar punto a punto está puesto a mano (R14467) | se deduce con hipótesis; el empujón, no |
+| una dimensión solo para la gravedad tumba «cerrada y poco» (R13181, R13223) | tumba que fuerzas y quarks sean *vibraciones* de una cuerda así |
+| ver un espín 3/2 elemental con carga tumbaría la ley | solo si se demuestra que no es compuesto (R14549) |
+| la mano de los quarks prohíbe fuerzas en el lado de 12 | para nuestras fuerzas ni hace falta la mano (R14547) |
+| todo quark siente otra carga (R14108, R14145) | en general, solo una etiqueta oculta; en M1 sí es una carga |
+| la materia de una mano paga 1/6 por los tres planos (R14441, R14447) | con los tres planos, sí; sin una carga común entera, no. Que baste la carga sin planos es una conjetura |
+| la prueba del paso 1 quita un estado de dos vibraciones (R14601, R14602) | ese estado puede no existir; hay otra prueba (R14720) |
+| cerrar las cuentas fija el giro propio (R14601) | no: hay un ejemplo que cierra con el triple y solo falla por el tiempo (R14727) |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida se reproduce sin elegirla.
+
+**Qué viene.** En marcha, sin conclusiones: `core-price`, que repara el paso que falta en el punto 4 y busca qué propiedad física equivale a la carga común; `core-attack`, que intenta romper estas pruebas; y `core-review12`, el repaso del filtro del protón.
+
 ## 30 de diciembre de 2026 (vigesimocuarta entrada) · Por qué 24 y 12: salen de que exista la gravedad, si cada lado de la cuerda gira punto a punto. El 4 no sale de ahí
+
+> **Correcciones, 31 de diciembre, primera entrada.** «Gira punto a punto» se deduce ya con hipótesis; «se empuja punto a punto» sigue puesto a mano (R14467). La junta del punto 2 está escrita: la cadena queda cerrada con hipótesis, con una cuarta premisa puesta a mano (R14707).
 
 **1. Los pasos 1 y 2, desde la gravedad (R14320 a R14329, R14380 a R14391, R14460 a R14468).** Hasta ahora el 24, el 12, el 1 y el 1/2 entraban a mano, con el tipo de cuerda. Una cuerda cerrada tiene dos lados, y a cada lado le miramos tres números:
 

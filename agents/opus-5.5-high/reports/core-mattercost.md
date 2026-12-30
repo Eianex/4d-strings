@@ -5,6 +5,8 @@
 
 # core-mattercost: lo que cuesta la materia
 
+> **Nota del 31 de diciembre de 2026, integración 90.** **PRECISIÓN a R14441 y R14447** (`core-noplanes`, R14684, R14686): el 1/6 no es de toda la materia de una mano. Con los tres planos vale la prueba de este informe; que baste una carga común con valores enteros en los bosones, sin planos, es una conjetura (R14684).
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14440 a R14447. Programa repetido, misma salida.
 
 ## Una página para el propietario

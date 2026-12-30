@@ -7,6 +7,8 @@
 
 # core-review11: lectura hostil de «24 y 12 salen de la gravedad»
 
+> **Nota del 31 de diciembre de 2026, integración 90.** **PRECISIÓN a R14467** (`core-local`): los giros locales se deducen con hipótesis; la densidad local del empujón sigue impuesta (R14521, R14525).
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14460 a R14468. Programa repetido; su salida, que no estaba guardada, queda en [core_review11.txt](../data/core_review11.txt).
 
 ## Una página para el propietario

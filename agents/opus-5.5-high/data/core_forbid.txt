@@ -1,0 +1,29 @@
+== 1. cheapest cost e of helicity 3/2, by how the two sides share it (exact)
+   24 + 12: 1 + 1/2 costs 0; 0 + 3/2 costs 5/8; 2 + -1/2 costs 1; -1 + 5/2 costs 13/8
+   12 + 12: 1 + 1/2 costs 0; 1/2 + 1 costs 0; 0 + 3/2 costs 5/8; 3/2 + 0 costs 5/8
+   the split 1 + 1/2 leaves nothing over for a charge; the next one already costs 5/8
+== 2. least mass of an elementary charged spin 3/2 (GeV), known particles only
+   A = 0.0208: excited top 9.08e+17 (cost 0.531), charge 1 without colour 8.36e+17, octet 9.85e+17
+   A = 0.0400: excited top 1.05e+18 (cost 0.372), charge 1 without colour 8.36e+17, octet 1.34e+18
+   A = 0.1000: excited top 1.25e+18 (cost 0.209), charge 1 without colour 8.38e+17, octet 1.67e+18
+   A = 1.0000: excited top 1.47e+18 (cost 0.029), charge 1 without colour 8.40e+17, octet 2.03e+18
+   1/alpha = 137.036: one side M >= Q sqrt(alpha/2G) = 7.37e+17; both sides (Kaluza-Klein) 5.21e+17; field theory, sqrt(2/3) e M_Pl = 6.02e+17
+   1/alpha = 128: one side M >= Q sqrt(alpha/2G) = 7.63e+17; both sides (Kaluza-Klein) 5.40e+17; field theory, sqrt(2/3) e M_Pl = 6.23e+17
+   1/alpha = 106: one side M >= Q sqrt(alpha/2G) = 8.39e+17; both sides (Kaluza-Klein) 5.93e+17; field theory, sqrt(2/3) e M_Pl = 6.85e+17
+   over the LHC limit of 1.7 TeV: a factor 5.3e+14
+   field theory cutoff m/sqrt(e): 1.82 m for charge 1, 0.98 m with alpha_s = 0.085 (1.7 TeV)
+== 3. what a circle of radius 30 micrometres would mean
+   step 6.58e-03 eV; gluon copies below 1.6 TeV: 4.9e+14
+   mimic by loops of light hidden particles, correction X G/(45 pi r^2),
+   X = 12 N1 + 3 N1/2 + N0 (hep-th/0003237):
+     X = 1e+03: 2.1e-60
+     X = 1e+05: 2.1e-58
+     to reach 1 a U(N) theory with N = 4 needs N = 4.0e+30
+== 4. our forces on small instantons of the closed SO(32) string
+   hep-th/9910090, eqs. 2.2 and 3.2, with 1/alpha = 10; K3 volume v in string lengths^4
+   n of its directions are 2 pi R, the rest one string length
+   coupling 1, M_s = 1e+03 GeV, n = 2: v = 3.8e+27, R = 1.9e-06 m
+   coupling 1, M_s = 1e+04 GeV, n = 2: v = 3.8e+25, R = 1.9e-08 m
+   coupling 1, M_s = 5e+07 GeV, n = 1: v = 1.5e+18, R = 9.4e-07 m
+   coupling 0.1, M_s = 1e+07 GeV, n = 1: v = 3.8e+17, R = 1.2e-06 m
+   coupling 1, M_s = 1e+16 GeV, n = 1: v = 3.8e+01, R = 1.2e-31 m

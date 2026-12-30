@@ -1,0 +1,17 @@
+channel j, weight, integer?, crossing coefficient sqrt(d_j)/d_2
+  0 0 True 0.2679
+  1 1/6 False 0.4429
+  2 1/2 False 0.5176
+  3 1 True 0.5176
+  4 5/3 False 0.4429
+five free fermions = j 0 + 3 (even) and j 2 + 5 (odd), first [1, 5, 10, 15, 30, 56, 85, 130]
+D, carriers allowed by content, and with a spin 1/2 string on that side
+  4 18 6
+  5 15 5
+  6 12 4
+  7 9 3
+  8 6 2
+  9 3 1
+  10 0 0
+net triplet: 1/144  doublet: 1/12  ratio 12
+fixed parts of an order-two map of SU(3): 8 4 3 - never abelian

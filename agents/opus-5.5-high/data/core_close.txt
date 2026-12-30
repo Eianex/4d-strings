@@ -1,0 +1,71 @@
+== right
+triangle, A2 : plane of the cyclic element, Gram [[2, -1], [-1, 2]] determinant 3 = 3 n^2 up to squares, n = 1
+star, D4 : plane of the cyclic element, Gram [[2, -3], [-3, 6]] determinant 3 = 3 n^2 up to squares, n = 1
+hexagon, A5 : plane of the cyclic element, Gram [[4, -6], [-6, 12]] determinant 12 = 3 n^2 up to squares, n = 2
+the three supercurrent pieces commute with signs only as coefficients: True (24 conditions, rank 8)
+== classes
+  sector 0, h [0.0, 0.0, 1.0], right plane ('two triangles', 2): 32 fields, closed sets yes, c = 3 | our forces whole: 16 fields, closed sets yes, c = 1 commuting triples 1, marks [1, 1, 1]
+       sets with sum zero: [(2, 25, 26), (3, 25, 28), (4, 25, 27)]
+  sector 0, h [0.0, 1.0, 0.0], right plane ('star', 1): 16 fields, closed sets no, c = 0 | our forces whole: 0 fields, closed sets no, c = 0 
+  sector 0, h [1.0, 0.0, 0.0], right plane ('hexagon', 2): 16 fields, closed sets no, c = 0 | our forces whole: 0 fields, closed sets no, c = 0 
+  sector 1, h [0.17, 0.17, 0.67], right plane ('hexagon', 2): 17 fields, closed sets no, c = 0 | our forces whole: 4 fields, closed sets no, c = 0 
+  sector 1, h [0.17, 0.17, 0.67], right plane ('hexagon', 2): 12 fields, closed sets no, c = 0 | our forces whole: 4 fields, closed sets no, c = 0 
+  sector 1, h [0.17, 0.17, 0.67], right plane ('hexagon', 2): 20 fields, closed sets no, c = 0 | our forces whole: 8 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('star', 1): 14 fields, closed sets no, c = 0 | our forces whole: 4 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('hexagon', 2): 14 fields, closed sets no, c = 0 | our forces whole: 4 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('two triangles', 2): 16 fields, closed sets yes, c = 2 | our forces whole: 10 fields, closed sets yes, c = 2 commuting triples 2, marks [1, 1, 1]
+       sets with sum zero: [(120, 123, 247), (121, 123, 249), (122, 123, 248), (196, 197, 246)]
+  sector 2, h [0.33, 0.33, 0.33], right plane ('two triangles', 2): 13 fields, closed sets no, c = 0 | our forces whole: 5 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('star', 1): 17 fields, closed sets no, c = 0 | our forces whole: 10 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('hexagon', 2): 17 fields, closed sets no, c = 0 | our forces whole: 10 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('two triangles', 2): 21 fields, closed sets yes, c = 1 | our forces whole: 10 fields, closed sets no, c = 0 
+  sector 2, h [0.33, 0.33, 0.33], right plane ('hexagon', 2): 27 fields, closed sets yes, c = 1 | our forces whole: 19 fields, closed sets yes, c = 1 commuting triples 0, marks [1, 1, 1, 2, 1]
+  sector 2, h [0.33, 0.33, 0.33], right plane ('star', 1): 27 fields, closed sets yes, c = 1 | our forces whole: 19 fields, closed sets yes, c = 1 commuting triples 0, marks [1, 1, 1, 2, 1]
+  sector 3, h [0.5, 0.5, 0.0], right plane ('hexagon', 2): 19 fields, closed sets no, c = 0 | our forces whole: 8 fields, closed sets no, c = 0 
+  sector 3, h [0.5, 0.5, 0.0], right plane ('star', 1): 12 fields, closed sets yes, c = 4 | our forces whole: 8 fields, closed sets yes, c = 2 commuting triples 0, marks [1, 1]
+       sets with sum zero: [(289, 297), (293, 306), (294, 301), (295, 302)]
+pair (289, 297) charge squared 2.0 ; rank of the forces left 21 = 26 - 5: full in D = 5, too many for D = 6
+== parity
+good parities 192 in 12 sets of even fields
+  sector 0 16 fields with our forces whole; closed set of even fields in 192 of 192 | odd in all of them: []
+  sector 2 10 fields with our forces whole; closed set of even fields in 0 of 192 | odd in all of them: [123, 196, 246]
+  sector 2 19 fields with our forces whole; closed set of even fields in 0 of 192 | odd in all of them: [188, 210]
+  sector 2 19 fields with our forces whole; closed set of even fields in 0 of 192 | odd in all of them: [189, 211]
+  sector 3 8 fields with our forces whole; closed set of even fields in 192 of 192 | odd in all of them: []
+  pair (289, 297) D = 0 and no lone F term to four fields: {'odd': 96, 'possible': 96}
+  pair (293, 306) D = 0 and no lone F term to four fields: {'possible': 96, 'odd': 96}
+  pair (294, 301) D = 0 and no lone F term to four fields: {'odd': 96, 'impossible, proved': 96}
+  pair (295, 302) D = 0 and no lone F term to four fields: {'impossible, proved': 96, 'odd': 96}
+== vacuum
+least set, F to four fields: [27, 46, 74, 103, 106, 164, 194, 216, 257, 266, 267, 288, 289, 297, 309] 15 values | proved least of its programme True
+   sizes X {27: 3.0, 46: 3.01, 74: 1.0, 103: 3.01, 106: 4.0, 164: 3.01, 194: 0.01, 216: 1.0, 257: 0.01, 266: 3.01, 267: 6.0, 288: 0.01, 289: 0.01, 297: 3.01, 309: 3.0} | D residue 6e-13 | two components joined by a root: set() | U(1) left on matter: 0
+   F equations with terms, to six fields: {294: [(74, 106, 216, 267, 309)]} | with the pair: {}
+after 2 cuts, F to six fields: [27, 46, 74, 103, 106, 112, 121, 129, 164, 194, 257, 263, 266, 267, 289, 297, 309] 17 values | proved least of its programme True
+   sizes X {27: 3.0, 46: 4.01, 74: 0.01, 103: 4.0, 106: 4.01, 112: 0.01, 121: 0.01, 129: 1.0, 164: 3.0, 194: 1.0, 257: 0.01, 263: 1.0, 266: 4.01, 267: 6.0, 289: 0.01, 297: 3.01, 309: 3.01} | D residue 4e-13 | two components joined by a root: set() | U(1) left on matter: 0
+   F equations with terms, to six fields: {260: [(46, 121, 267), (103, 106, 129)]} | with the pair: {}
+rounds of cuts 2 | found to six fields: True
+   extra pairs that these values leave without mass were NOT asked for; the parity allows all masses: True
+   stored point: sizes chosen at 1e9 GeV, F to 4 fields 27 values; on already [297] ; even True ; F terms to four fields with the pair: {186: [(110, 289), (165, 268, 289, 297)], 208: [(217, 268, 289, 297)]}
+   stored point: no lone F term to 8 fields 21 values; on already [] ; even True ; F terms to four fields with the pair: {186: [(110, 289), (165, 268, 289, 297)], 208: [(217, 268, 289, 297)]}
+   stored point: stored set 5 of core-forces, Higgs 60 15 values; on already [297] ; even True ; F terms to four fields with the pair: {187: [(111, 289), (169, 268, 289, 297)], 209: [(219, 268, 289, 297)]}
+== brake
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+17 values: terms of W with both fields of the pair, by number of fields: {8: 2}
+      8 (46, 121, 257, 266, 289, 289, 297, 297) exactly zero
+      8 (74, 106, 112, 289, 289, 297, 297, 309) exactly zero
+   F of the fields that are off, terms with 289 or 297 to seven fields: {(7, 'exactly zero'): 1} ; not found zero: {}
+28 values: terms of W with both fields of the pair, by number of fields: {8: 1}
+      8 (4, 27, 74, 106, 217, 268, 289, 297) not found zero
+   F of the fields that are off, terms with 289 or 297 to six fields: {(3, 'not found zero'): 1, (5, 'exactly zero'): 2, (6, 'exactly zero'): 7, (6, 'not found zero'): 5} ; not found zero: {6: [(75, (164, 202, 217, 268, 297)), (75, (164, 203, 216, 267, 297)), (75, (165, 202, 216, 268, 297)), (75, (165, 202, 217, 267, 297)), (75, (165, 203, 217, 268, 297))], 3: [(186, (110, 289))]}
+== m60
+A7^2 D5^2-A7 [8, 6, 9, 24] A1+A1+A1+A2+A2+A2+A2+D3 readings 2
+  each of the three planes, right plane (triangle, 1): 57 fields, closed sets yes, c = 5 | our forces whole: 32 fields, closed sets yes, c = 2 commuting triples 2, marks [1, 1, 2, 1, 1]
+  each point of class 0, right plane (triangle, 1): 21 fields, closed sets yes, c = 1 | our forces whole: 8 fields, closed sets no, c = 0 
+  each point of class 1, right plane (triangle, 1): 39 fields, closed sets yes, c = 3 | our forces whole: 14 fields, closed sets yes, c = 1 commuting triples 1, marks [1, 1, 1]
+  each point of class 2, right plane (triangle, 1): 21 fields, closed sets yes, c = 1 | our forces whole: 9 fields, closed sets no, c = 0 
+closed trios with our forces whole: Counter({('plane', ('A', 'B', 'B')): 12, ('plane', ('S', "S'", 'V')): 12, ('points 1', ("E'", 'Psi', 'phi')): 6})
+flatq_6 78 values; closed trios wholly on [trio, F terms with it to four fields, off-diagonal D terms]: [(['A0@1', 'B11@1', 'B4@1'], 19, 10), (['A0@1', 'B10@1', 'B5@1'], 19, 10), (['A0@1', 'B6@1', 'B9@1'], 19, 10), (['A0@1', 'B7@1', 'B8@1'], 19, 10), (['A1@1', 'B0@1', 'B11@1'], 19, 10), (['A1@1', 'B10@1', 'B1@1'], 19, 10), (['A1@1', 'B2@1', 'B9@1'], 19, 10), (['A1@1', 'B3@1', 'B8@1'], 19, 10), (['A2@1', 'B0@1', 'B7@1'], 19, 10), (['A2@1', 'B1@1', 'B6@1'], 19, 10), (['A2@1', 'B2@1', 'B5@1'], 19, 10), (['A2@1', 'B3@1', 'B4@1'], 19, 10), (["S'1@1", 'S0@1', 'V5@1'], 0, 0)] 
+     trios whose size is free (no such term), on or off: [(["S'1@1", 'S0@1', 'V5@1'], 'values', [0.572, 0.569, 0.569], 'class', -1)]
+flatp_0 81 values; closed trios wholly on [trio, F terms with it to four fields, off-diagonal D terms]: [(['A0@1', 'B11@1', 'B4@1'], 21, 10), (['A0@1', 'B10@1', 'B5@1'], 21, 10), (['A0@1', 'B6@1', 'B9@1'], 21, 10), (['A0@1', 'B7@1', 'B8@1'], 21, 10), (['A1@1', 'B0@1', 'B11@1'], 21, 10), (['A1@1', 'B10@1', 'B1@1'], 21, 10), (['A1@1', 'B2@1', 'B9@1'], 21, 10), (['A1@1', 'B3@1', 'B8@1'], 21, 10), (['A2@1', 'B0@1', 'B7@1'], 21, 10), (['A2@1', 'B1@1', 'B6@1'], 21, 10), (['A2@1', 'B2@1', 'B5@1'], 21, 10), (['A2@1', 'B3@1', 'B4@1'], 21, 10), (["S'3@2", 'S0@2', 'V2@2'], 0, 0)] 
+     trios whose size is free (no such term), on or off: [(["S'3@2", 'S0@2', 'V2@2'], 'values', [0.793, 0.793, 0.793], 'class', -1)]

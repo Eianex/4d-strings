@@ -8979,7 +8979,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - **Filtro para cuerdas nuevas (R12113):** una raíz rota de fase 1/2 que une Q, d con L, e. La tienen M56 y M38; no la tienen las 70, con M58 y M59, ni la hija 110. Condición necesaria.
 - **Veredicto (R12114):** «cargas y familias salen de las dos partes» es propiedad de M56 y M38, no ley. **CORRECCIÓN a `core-second2` §11.**
 
-## 481. Las 70 cuerdas con un solo up pesado: M59 detrás de M56 (R11900 a R11911)
+## 481. Las 70 cuerdas con un solo up pesado: ninguna supera a M56 (R11900 a R11911)
 
 `core_filter70.py`. Simetrías de orden 2 y 3 iguales para las familias, coeficientes 1, un lazo, límite del error 0,5.
 
@@ -8991,16 +8991,37 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 | fuerzas | 23 | 12 | 24 |
 | error a 10⁸ GeV | 0, ajustado; 2,75 sin ajustar | 0,21 sin ajustar, 1/α = 12 en el borde | 6 a 17 |
 | F | cuatro campos | tres; una F, la del 302, con un producto solo | tres |
-| primer fallo | F a seis campos | charm con 11 valores o más | 12 componentes ±1/2 sin masa |
+| primer fallo | F a seis campos | F a cuatro campos (sección 482) | 12 componentes ±1/2 sin masa |
 
-- **M59 (R11904 a R11906):** up por cargas (6, 4, 0; 13, 13, 11; 13, 13, 13). Cuatro componentes con color y fracción, de 10 a 16 valores. *Visto al integrar:* en los 21 puntos hallados dos dobletes de carga ±1/2 no tienen término hasta 16 valores; con los 85 campos pares encendidos, 15 y 21.
+- **M59 (R11904 a R11906):** up por cargas, con el Higgs 291 (6, 4, 0; 13, 13, 11; 13, 13, 13). Cuatro componentes con color y fracción, de 10 a 16 valores. *Visto al integrar:* en los 21 puntos hallados dos dobletes de carga ±1/2 no tienen término hasta 16 valores; con los 85 campos pares encendidos, 15 y 21.
 - **CORRECCIÓN a `core-direct` y al uso de R11672:** el protón de M58 está a salvo con paridad leptónica, si no hay un fermión neutro más ligero (R11907). Su fallo: cuatro SU(2) ocultos enteros apagan ocho neutros con D = 0 (R11908, R11909).
 - (101, 400, 4, 48), sin d de más: nada guarda al protón (R11910).
-- **Veredicto (R11911):** M56 sigue; M59 candidata detrás; M58 a reserva. Comparación desigual: solo M56 tiene un juego ajustado.
+- **Veredicto (R11911):** M56 sigue; M58 a reserva; M59, a reserva por la sección 482. Comparación desigual: solo M56 tiene un juego ajustado.
+
+## 482. M59: hay charm y no hay vacío a cuatro campos (R12140 a R12151)
+
+`core_charm59.py`. Paridad bariónica, W a cuatro campos con coeficientes calculados, D = 0 del grupo entero.
+
+- **CORRECCIÓN a R11906 (R12140):** el mínimo de 11 valores vale solo para H291. Con H286, Q₂u₁ y Q₃u₂ llevan un valor, el 142, con |λ|/2π = 1,9914.
+- **up = charm si el top viene de H291 (R12141):** los dos entran por los dos planos girados 1/6. Si domina H286, charm/top = √(X₁₄₂/(X₄₄ + X₇₉)), un número elegido (R12142). Con el 142 apagado, cinco valores y el factor ψ · (B₁ × B₂) (R12143).
+- **Solo por cargas todo cabe**, con 24 valores (R12144). El corte X ≤ 6 de los programas anteriores cambia aquí una respuesta.
+- **El choque (R12145, R12146).** D = 0 enciende siempre el 128. ψ = (66, 67, 68), ψ′ = (101, 102, 103), B₁ = (295, 297, 299) y B₂ = (296, 298, 300) son tripletes de un SU(3) oculto.
+
+| ecuación | pide |
+|---|---|
+| F de 155 y 156 | 301 = 302 = 0 |
+| F de 157 a 162 y de 165 a 170 | ψ × B = ψ′ × B = 0 |
+| D = 0 | ψ × B o ψ′ × B distinto de cero: si no, una carga positiva o nula en todo lo encendido ha de sumar −1 |
+
+- Los tres casos (paralelos; B = 0; ψ = ψ′ = 0) fallan en los ocho juegos de 85 campos pares. Búsqueda: 10⁻²⁹ a tres campos; 1,766 en 12 arranques a cuatro; sin paridad, 10⁻²⁹ a cuatro (R12147). Las demás protecciones de orden 2 y 3 caen antes.
+- **CORRECCIÓN a R11905 (R12148):** el punto de 65 valores no es un vacío a cuatro campos.
+- Fuerzas: el mejor 1/α va de 11 a 12,5; el borde del barrido no era la causa (R12149). Fracciones con color: 10, 11, 13 y 14 valores (R12150). El color queda solo en g²: strange = muon no está forzado (R12151).
+- **Límite:** un término de más de cuatro campos podría compensar ψ × B solo con valores grandes (`heuristic`). Una protección de orden 4 o más, sin mirar.
+- **Decisión:** M59 a reserva. Regla: D y F a cuatro campos con el grupo oculto entero y coeficientes calculados antes de contar masas. El juego de 27 de M56 tiene aún sus ocho ecuaciones de cuatro campos con coeficientes 1.
 
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez, y ahora con una condición más clara: tiene que encender un valor que note el cuarto color, como 267 · 295 · 308, o strange = muon (R12111). Lo demás, igual: D = 0, ninguna F con un término solo hasta seis campos, parejas de carga ±1/2 con masa, m_S ≈ 10⁸ GeV, un término de charm con coeficiente calculado y distinto de cero. **(En marcha, sin conclusiones)** `core-charm59`: ¿tiene M59 un término de charm de pocos valores con charm/top de milésimas? Si no, a reserva; si sí, en ese punto, el primer coeficiente de strange y de muon, y la masa de los dos dobletes de carga ±1/2. `core-third`: si una cuerda con el tercio solo puede ser nuestro mundo pese a (m, m, 0). **(Regla)** Pasar R12113 a toda cuerda nueva antes de mirar masas: segundos. **(Después)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27. **(Revisión externa)** R12031, R12053, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
+**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez, y ahora con una condición más clara: tiene que encender un valor que note el cuarto color, como 267 · 295 · 308, o strange = muon (R12111). Lo demás, igual: D = 0, ninguna F con un término solo hasta seis campos, parejas de carga ±1/2 con masa, m_S ≈ 10⁸ GeV, un término de charm con coeficiente calculado y distinto de cero. **(En marcha, sin conclusiones)** `core-third`: si una cuerda con el tercio solo puede ser nuestro mundo pese a (m, m, 0). **(Regla)** A toda cuerda nueva, antes de mirar masas: R12113 (segundos) y D y F a cuatro campos con el grupo oculto entero (R12146). **(Ahora con más motivo)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 de M56. **(Si se vuelve a M59)** Una protección del protón distinta de la paridad bariónica, de orden 4 o más. **(Revisión externa)** R12031, R12053, R12146, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
 
 Anteriores (30 de diciembre, quinta entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: D = 0; ninguna F con un término solo hasta seis campos; las parejas de carga ±1/2 con masa, contando productos de 7 y 8 valores; m_S ≈ 10⁸ GeV con 1/α de 17 a 18; un término de charm con coeficiente calculado y distinto de cero; y un producto que separe muon de strange, como 267 · 295 · 308 con uno de los cuatro que cancelan la F del 25. Una sola pregunta al programa entero. Antes, la regla que hace cero tres campos de orden 3 con tres del plano girado 1/3. Si no hay punto, las mismas preguntas a la hija 110. **(En marcha, sin conclusiones)** `core-second2`, qué se pierde si la operación 2 × 3 de la versión B se queda en su parte de orden 3; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado. **(Después)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27. **(Revisión externa)** R12031, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
 

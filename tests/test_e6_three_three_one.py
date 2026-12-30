@@ -8106,3 +8106,47 @@ def test_r11900_r12114_stored_data_of_integration_71():
     m58 = funnel["rest_78_lepton_parity_alone"][0]
     assert m58["off at every D = 0 point found"] == [47, 48, 85, 86, 153, 154, 159, 160]
     assert m58["no term"] == {"(1,1) 3": 10, "(1,2) 0": 2}
+
+
+def test_r12140_r12151_stored_output_of_core_charm59():
+    """Integration 71: M59 has a charm term and no vacuum to four fields with its parity."""
+    import re
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    t = (data / "core_charm59.txt").read_text()
+
+    # R12140: one value for the charm with H286; at least 11 with H291 alone
+    assert "up 179 53 286 values 1 terms 1 [((142,), 1.9914)]" in t
+    assert "up 185 88 286 values 1 terms 1 [((142,), 1.9914)]" in t
+    assert "H_u 291 all least number of values, rows Q, columns u: [[6, 4, 0], [13" in t
+
+    # R12141, R12142: rows Q, columns u; a from H291, x from 142, y and z from 44 and 79
+    def singular(a, x, y, z):
+        return np.linalg.svd(np.array([[0, 0, a], [x, 0, y], [0, x, z]]), compute_uv=False)
+
+    top, charm, up = singular(1.0, 0.003, 0.0, 0.0)
+    assert np.isclose(charm / top, 0.003) and np.isclose(up / charm, 1)
+    top, charm, up = singular(1e-9, 0.003, 0.6, 0.8)
+    assert np.isclose(charm / top, 0.003, rtol=1e-3) and up / charm < 1e-6
+
+    # R12145, R12146: the charge of each case is negative only on fields that are off
+    frames = t.split("== frames")[1].split("== forces")[0]
+    off = {5, 6, 67, 68, 102, 103, *range(297, 303)}
+    cases = re.findall(r"negative, all of them off': \{([^}]*)\}", frames)
+    assert len(cases) == 3
+    for c in cases:
+        signs = {int(k): float(v) for k, v in (p.split(":") for p in c.split(","))}
+        assert set(signs) <= off and max(signs.values()) < 0
+    # each of the eight sets: status 2 (infeasible) in every case, 0 (feasible) with no case imposed
+    sets = [s for s in frames.splitlines() if s.startswith("set ")]
+    assert len(sets) == 8 and all("no frame: 0" in s for s in sets)
+    assert all(re.findall(r"\(W to [34]\)['\"]: (\d)", s) == ["2"] * 8 for s in sets)
+
+    # R12147 and the table of protections
+    assert "four fields, 12 seeds: [1.766]" in t
+    assert "baryon parity symmetries 192 different sets 96" in t
+    # R12151
+    assert "takes some quark Q to a lepton L: False ; k_Y 1.6667" in t

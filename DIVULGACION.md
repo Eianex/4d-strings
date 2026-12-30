@@ -90,21 +90,34 @@ De las 473, en 70 hay un solo quark up muy pesado. Les hicimos el examen de M56,
 2. **¿Vive el protón?** Hace falta una simetría que prohíba romperlo, sin fuerzas que no vemos. Pasan **21**.
 3. **¿Puede quedarse quieta, y pesa lo que sobra?** Los campos encendidos no deben empujarse, y las partículas de más tienen que poder ser pesadas. Pasan **3**.
 
-La mejor de las tres es **M59**. Frente a M56:
+La mejor de las tres es **M59**. Al principio parecía ganar a M56:
 
-- **gana** en el protón, protegido por una simetría a todos los niveles que sabemos mirar;
-- **gana** en fuerzas: al final quedan exactamente las 12 que conocemos;
-- **gana** en que nada obliga a strange y muon a pesar igual;
-- **pierde** en el charm. En esa cuerda su masa es un producto de 11 números o más. Si cada uno vale un tercio, 1/3 × 1/3 × 1/3… once veces da 1 entre 177 147. Demasiado poco: el charm es unas cien veces más ligero que el top, no cien mil;
-- **empata** en un defecto serio: le quedan partículas sueltas con media carga o cargas raras, que nadie ha visto.
+- en el protón, protegido por una simetría a todos los niveles que sabemos mirar;
+- en fuerzas: al final quedan exactamente las 12 que conocemos;
+- en que nada obliga a strange y muon a pesar igual.
 
-Seguimos con **M56**, y M59 queda justo detrás. *Todo esto es de un solo programa y a primer orden.* Además no es un examen igual para las dos: a M56 le hemos ajustado los números a mano y a M59 todavía no.
+Como M56, deja sueltas partículas con media carga, que nadie ha visto. Y su charm parecía no pesar casi nada. Al calcularlo bien, sí puede pesar. Lo que falla es otra cosa.
 
-### 7. Un error nuestro
+### 7. Dos órdenes contrarias
+
+Los campos encendidos de una cuerda tienen que estar quietos. Para eso hacen falta dos cosas a la vez:
+
+- que sus **cargas** se compensen, como los pesos de una balanza;
+- que sus **interacciones** no los empujen.
+
+En M59 hay dos campos que son como flechas: tienen tamaño y dirección. Las cargas dicen: «no apuntéis hacia el mismo lado, o la balanza se inclina». Las interacciones dicen: «apuntad hacia el mismo lado, o empujamos».
+
+No se pueden cumplir las dos. Y apagar una flecha tampoco sirve, porque entonces la balanza vuelve a inclinarse.
+
+¿De dónde sale el choque? De la simetría que guarda al protón. Esa simetría prohíbe encender algunos campos, y justo esos harían falta para equilibrar. Sin ella hay equilibrio, pero el protón se queda sin guarda. *Razonado por casos y comprobado con el ordenador, mirando interacciones de hasta cuatro campos.*
+
+Seguimos con **M56**, y M59 queda en la reserva. *Todo esto es de un solo autor y a primer orden.* A M56 le falta una parte del mismo examen: calcular los coeficientes de sus ecuaciones, que hemos puesto a 1.
+
+### 8. Un error nuestro
 
 Habíamos dicho que en **M58** el protón se rompería. Con otra simetría, que guarda a los leptones, está a salvo. Lo que falla en M58 es otra cosa: 12 piezas con media carga que se quedan sin masa. Baja a la reserva.
 
-**Qué viene.** Tres cuentas en marcha: un punto de M56 que lo cumpla todo a la vez, si M59 puede dar masa al charm, y si una cuerda con el 3 solo podría ser nuestro mundo.
+**Qué viene.** Dos cuentas en marcha: un punto de M56 que lo cumpla todo a la vez, y si una cuerda con el 3 solo podría ser nuestro mundo.
 
 ## 30 de diciembre (quinta entrada): 8 = 2 + 3 + 3, una razón para que haya tres planos escondidos
 

@@ -4,9 +4,9 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 30 de diciembre de 2026 (sexta entrada) · La ley termina en un tercio de vuelta en tres planos. El otro 2 de nuestras cuerdas lo elegimos nosotros, y sirve para que un quark pese mucho más que los demás. M56 aguanta frente a 70 rivales, y aparece M59, la primera que se le acerca
+## 30 de diciembre de 2026 (sexta entrada) · La ley termina en un tercio de vuelta en tres planos. El otro 2 de nuestras cuerdas lo elegimos nosotros, y sirve para que un quark pese mucho más que los demás. M56 aguanta frente a 70 rivales, y la mejor de ellas, M59, no tiene un vacío que valga
 
-**La idea.** La operación de nuestras cuerdas es 2 × 3: seis pasos y se vuelve al principio. Ayer supimos para qué sirve el 3. Hoy hemos quitado el 2 para ver qué se rompe. Después hemos mirado si una pauta muy bonita de M56 era una ley, y hemos pasado por las pruebas de M56 a las 70 cuerdas que más se le parecen. Un autor por informe, todos de esta línea, a primer orden y sin revisión externa.
+**La idea.** La operación de nuestras cuerdas es 2 × 3: seis pasos y se vuelve al principio. Ayer supimos para qué sirve el 3. Hoy hemos quitado el 2 para ver qué se rompe. Después hemos mirado si una pauta muy bonita de M56 era una ley, hemos pasado por las pruebas de M56 a las 70 cuerdas que más se le parecen, y hemos examinado a fondo a la mejor. Un autor por informe, todos de esta línea, a primer orden y sin revisión externa.
 
 **1. Qué hace el 3 y qué añade el 2 (R12040 a R12053).** La operación gira los tres planos escondidos. Se separa en dos partes: la de orden 3 gira los tres planos un tercio de vuelta, y la de orden 2 da media vuelta a dos y deja quieto el otro. Quitamos la segunda:
 
@@ -59,27 +59,39 @@ En M56, 6 ÷ 2 + 0 = 3. En M58, 3 ÷ 2 + 3/2 = 3. Nada obliga a que la correcci�
 | protón | guardado de sus quarks de más; queda una vía lenta | **guardado a todos los órdenes** | guardado, corregido hoy |
 | fuerzas que quedan | 23, con 12 nuestras | **12, solo las nuestras** | 24, con 12 nuestras |
 | desacuerdo de las fuerzas a 10⁸ GeV, límite 0,5 | 0 en su punto ajustado | 0,21 en un punto sin ajustar | 6 o más |
-| equilibrio resuelto | hasta cuatro campos | hasta tres | hasta tres |
+| equilibrio resuelto | hasta cuatro campos, con coeficientes puestos a 1 | hasta tres; **a cuatro no hay**, con coeficientes calculados | hasta tres |
 | cargas de 1/2 | sueltas | sueltas | encerradas, pero 12 componentes sin masa |
-| **primer fallo** | el equilibrio a seis campos | **el charm, casi sin masa** | esas 12 componentes |
+| **primer fallo** | el equilibrio a seis campos | **el equilibrio a cuatro campos** | esas 12 componentes |
 
-**M56 sigue siendo la cuerda de trabajo. M59 pasa a ser la primera candidata detrás** y **M58 baja a reserva.** M59 es la cuerda (16, 28, 40, 17) de la red D₆⁴ menos un A₂. Su charm necesita multiplicar al menos 11 valores, así que sale casi sin masa. Tiene además cuatro piezas con color y carga fraccionaria que serían ligeras. Al integrar hemos visto otra cosa: en su mejor punto, dos dobletes de carga 1/2 no tienen ningún término de masa hasta 16 valores. *Un programa, a un lazo, coeficientes puestos a 1.* La comparación no es pareja: M56 tiene un punto ajustado a mano y las demás no.
+**M56 sigue siendo la cuerda de trabajo; M59 y M58 quedan en reserva.** M59 es la cuerda (16, 28, 40, 17) de la red D₆⁴ menos un A₂, la mejor de las 70. Tiene cuatro piezas con color y carga fraccionaria que serían ligeras para la escala de la cuerda. Al integrar hemos visto otra cosa: en su mejor punto, dos dobletes de carga 1/2 no tienen ningún término de masa hasta 16 valores. *Un programa, a un lazo, coeficientes puestos a 1.* La comparación no es pareja: M56 tiene un punto ajustado a mano y las demás no.
 
-**4. Lo que corregimos.**
+**4. Por qué M59 se queda en reserva (R12140 a R12151).** Parecía que su problema era el charm. Lo hemos calculado, y no es ese:
+
+1. **El charm sí pesa.** Con otro Higgs de la misma cuerda le basta un valor encendido, con coeficiente 1,99. La relación charm ÷ top se puede ajustar a lo medido con un número elegido. Si se usa el primer Higgs, en cambio, up y charm salen iguales, porque vienen de los dos planos gemelos girados 1/6.
+2. **El equilibrio no cabe.** Dos condiciones piden cosas contrarias. Las cargas (D = 0) piden que dos flechas ocultas, del tipo de las del color, **no** sean paralelas. Las interacciones de cuatro campos (F = 0) piden que **sí** lo sean.
+3. **La culpa es de lo que guarda al protón.** Pasa en los ocho juegos de campos que quedan con la paridad bariónica. Sin ninguna paridad sí hay equilibrio, pero el protón se queda sin guarda.
+
+*Razonado por casos a cuatro campos, con un programa que comprueba cada carga; la masa del charm está mirada donde el equilibrio vale a tres. Una búsqueda desde 12 puntos al azar acaba siempre en el mismo error, 1,766, sin llegar a cero. Términos más largos podrían cambiarlo solo con valores tan grandes que la cuenta deja de fiarse.*
+
+**La lección vale para todas.** Mirando solo las cargas, M59 pasaba. Hay que probar D y F a cuatro campos con las fuerzas ocultas completas antes de contar masas. También a M56: su juego de 27 valores resuelve esas ecuaciones con coeficientes puestos a 1, y falta calcularlos.
+
+**5. Lo que corregimos.**
 
 | decíamos | es |
 |---|---|
 | lo primero que falla en M58 es el protón | con otra protección, la paridad leptónica, está a salvo. Lo que falla son 12 componentes de carga 1/2 sin masa |
+| el charm de M59 necesita al menos 11 valores | solo con uno de sus dos Higgs; con el otro basta uno |
+| el punto de M59 con 65 valores cumple el equilibrio hasta cinco campos | cumple una condición necesaria; a cuatro campos no es un equilibrio |
 | las parejas y las sueltas vienen de 3 + 3 = 6 | es un caso: tres familias salen también de 0, 3 o 9 |
 | habría que ver si la pauta de M56 es la causa común del 5/3 | no lo es. Casi la mitad de las 473 tiene otra causa, SU(5), y con ella y sin parejas u de más no hay un solo up pesado |
 | «2 × 3 es la operación más corta» que distingue los planos | lo es la de orden 4. El 2 × 3 es la más corta que conserva el tercio |
 | hacen falta dos primos distintos para llegar a 4 | basta el tercio, si la materia es distinta de su antimateria |
 
-**Estado.** **M56**, candidata y cuerda de trabajo. **M59**, candidata detrás. **M58** y la **hija 110**, en reserva. La vía **«el 3 solo»**, en reserva: tiene casi todo y falla en charm igual a top. Ninguna cuerda está viva.
+**Estado.** **M56**, candidata y cuerda de trabajo. **M59**, **M58** y la **hija 110**, en reserva. La vía **«el 3 solo»**, en reserva: tiene casi todo y falla en charm igual a top. Ninguna cuerda está viva.
 
-**Qué viene.** En marcha, sin conclusiones: `core-point56`, un punto de M56 con todo a la vez; `core-charm59`, si M59 puede tener una segunda familia; `core-third`, si una cuerda con el tercio solo puede ser nuestro mundo.
+**Qué viene.** En marcha, sin conclusiones: `core-point56`, un punto de M56 con todo a la vez; `core-third`, si una cuerda con el tercio solo puede ser nuestro mundo.
 
-*Registro: 41 resultados nuevos (R11900 a R11911, R12040 a R12053 y R12100 a R12114). Detalle técnico: secciones 479 a 481 de `notes/e6-transposition-331.md`.*
+*Registro: 53 resultados nuevos (R11900 a R11911, R12040 a R12053, R12100 a R12114 y R12140 a R12151). Detalle técnico: secciones 479 a 482 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (quinta entrada) · Hay una razón para el 3 del paso de 10 a 4: 8 = 2 + 3 + 3, con tres planos escondidos y ni uno más ni uno menos. Vale si hay supersimetría en el espacio. En M56, un punto que parecía dar las familias cae al calcularlo, y otro junta por primera vez las fuerzas y el protón
 

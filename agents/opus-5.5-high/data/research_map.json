@@ -4,9 +4,9 @@
   "abierto": 232,
   "resultado": 171,
   "apartado": 462,
-  "en reserva": 186,
-  "candidato": 5,
+  "en reserva": 187,
   "descartado": 223,
+  "candidato": 4,
   "fuera de alcance": 20
  },
  "nodes": [
@@ -23,7 +23,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La cuerda de trabajo es M56, confirmada por un segundo programa; es candidata, igual que M2. Uno de sus conjuntos de valores, el 5, ha caído al calcular las masas; la cuerda sigue. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. Detrás de M56 está M59, candidata también: guarda mejor al protón y deja solo nuestras fuerzas, pero su charm casi no pesa. M58 baja a reserva. Ninguna tiene un equilibrio que valga. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La cuerda de trabajo es M56, confirmada por un segundo programa; es candidata, igual que M2. Uno de sus conjuntos de valores, el 5, ha caído al calcular las masas; la cuerda sigue. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. Ninguna tiene un equilibrio que valga. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -348,12 +348,14 @@
    "id": "m59",
    "parent": "leycerob",
    "type": "model",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M59",
-   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; quedan solo nuestras 12 fuerzas; protón guardado; charm con 11 valores o más",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; nuestras 12 fuerzas; protón guardado; sin equilibrio a cuatro campos",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-charm59.md",
+    "R12140-R12151",
     "agents/opus-5.5-high/reports/core-filter70.md",
     "R11903-R11906",
     "R11911",
@@ -361,8 +363,8 @@
     "R12113",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Candidata, la primera detrás de M56. Lo primero que falla es la segunda familia: el charm sale casi sin masa.",
-   "text": "Red D₆⁴ menos un trozo A₂, desplazamiento (16, 28, 40, 17). Es una de las tres que quedan de 70. Una paridad bariónica prohíbe a todos los órdenes lo que rompería al protón, también a través de sus dos quarks d de más. En un punto sin ajustar, con el equilibrio resuelto a tres campos, las fuerzas se juntan con un error de 0,21 a 10⁸ GeV; el límite es 0,5. Una ecuación queda ahí con un producto solo, y la intensidad está en el borde de lo mirado. Ninguna simetría obliga a que strange y muon pesen igual, al revés que en M56. Problemas: el charm; cuatro componentes con color y carga fraccionaria que serían ligeras; y dos dobletes de carga 1/2 que en los puntos hallados no tienen masa hasta 16 valores. Coeficientes iguales a 1, un lazo, un programa. En marcha, sin conclusiones: si puede tener una segunda familia."
+   "reason": "En reserva: con la paridad que guarda al protón, compensar las cargas y equilibrar las interacciones de cuatro campos son condiciones contrarias.",
+   "text": "Red D₆⁴ menos un trozo A₂, desplazamiento (16, 28, 40, 17). Es una de las tres que quedan de 70. Una paridad bariónica prohíbe a todos los órdenes lo que rompería al protón, también a través de sus dos quarks d de más. En un punto sin ajustar, con el equilibrio resuelto a tres campos, las fuerzas se juntan con un error de 0,21 a 10⁸ GeV; el límite es 0,5. El choque: las cargas piden que dos tripletes ocultos no sean paralelos, y las interacciones piden que lo sean. Pasa en los ocho juegos de campos posibles; sin esa paridad sí hay equilibrio. Corregido: el charm no era el problema; con otro Higgs le basta un valor, coeficiente 1,99, aunque con el primero up y charm salen iguales. Ninguna simetría obliga a que strange y muon pesen igual, al revés que en M56. Otros problemas: cuatro componentes con color y carga fraccionaria que serían ligeras; y dos dobletes de carga 1/2 que en los puntos hallados no tienen masa hasta 16 valores. Un programa. Queda abierto: una protección del protón de orden 4 o más, y términos de más de cuatro campos."
   },
   {
    "id": "las70",
@@ -379,7 +381,7 @@
     "R11911",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: pasan tres, las tres con paridad bariónica. La mejor es M59, y ninguna supera a M56.",
+   "reason": "Abierta: pasan tres, las tres con paridad bariónica. Ninguna supera a M56, y la mejor, M59, ha caído a la reserva al mirar el equilibrio a cuatro campos.",
    "text": "Primero, una simetría que guarde al protón, con las cargas compensadas y sin fuerzas de más: 21. Después, esa compensación para el grupo entero, el equilibrio con tres campos y masa posible para cada pareja: 3. De las otras dos, las fuerzas se juntan peor. Solo se han mirado simetrías de orden 2 y 3 iguales para las tres familias; no encontrar un punto es una búsqueda, no una prueba."
   },
   {
@@ -508,7 +510,7 @@
     "R11673",
     "R11674"
    ],
-   "reason": "En reserva: cada una tiene una virtud que las demás no tienen, y un fallo que la deja detrás de M56 y M59.",
+   "reason": "En reserva: cada una tiene una virtud que las demás no tienen, y un fallo que la deja detrás de M56.",
    "text": "La de D₈³ no tiene nada girado bajo cero y aun así pesa un quark up, así que esa condición no prohíbe el top; le sobran cargas sueltas. La de D₆⁴ tiene una sola pareja de Higgs, pero nada guarda al protón. La de A₇²D₅² no tiene quarks ni electrones de más, pero sus cargas fraccionarias no pueden quedar encerradas a la vez que D = 0; tiene ficha propia."
   },
   {
@@ -5096,7 +5098,7 @@
     "agents/opus-5.5-high/reports/m43-shift.md",
     "R10663"
    ],
-   "reason": "En reserva: la primera de las hijas de M43 si M56 cae; por delante está M59. Ninguna paridad guarda al protón de todos sus quarks de más, y eso pide supercompañeras por encima de 6,4 × 10⁷ GeV.",
+   "reason": "En reserva: la primera de las hijas de M43 si M56 cae. Ninguna paridad guarda al protón de todos sus quarks de más, y eso pide supercompañeras por encima de 6,4 × 10⁷ GeV.",
    "text": "Pasa la prueba de fuerzas de más con D = 0 entero, también con su fuerza oculta SO(8) entera. Ninguna simetría la obliga a strange = muon."
   },
   {
@@ -27512,7 +27514,7 @@
   {
    "a": "m59",
    "b": "m56",
-   "label": "guarda mejor al protón; su charm casi no pesa"
+   "label": "guarda mejor al protón, pero no tiene equilibrio a cuatro campos"
   },
   {
    "a": "las70",

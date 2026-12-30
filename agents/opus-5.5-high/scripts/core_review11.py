@@ -1,7 +1,8 @@
 """Exact check, on Fock states with no transverse momentum, of the commutator of two boosts.
 
 One side: C free bosons (0 and 1 are the two directions of space), no own spin at all.
-Boost: i e^i + r V^i, with e^i = sum_n (1/n)(a^i_-n L_n - L_-n a^i_n), V^i = sum_n a^i_-n A_n, A = boson 2.
+Boost: i e^i + r V^i, with e^i = sum_n (1/n)(a^i_-n L_n - L_-n a^i_n),
+V^i = sum_n a^i_-n A_n + A_-n a^i_n and A = boson 2.
 Closure asks [boost^1, boost^2] = 2 (L_0 - a) s, where s = sum (1/n)(a^1_-n a^2_n - a^2_-n a^1_n).
 """
 

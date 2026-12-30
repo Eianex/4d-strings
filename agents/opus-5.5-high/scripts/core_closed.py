@@ -77,9 +77,7 @@ def closed_tachyons():
         tol=1e-12,
         maxiter=400,
     )
-    print(
-        f"neutral mirror, any L1, L2, b: largest lowest h {-r.fun:.6f}, at {np.round(r.x, 3)}"
-    )
+    print(f"neutral mirror, any L1, L2, b: largest lowest h {-r.fun:.6f}, at {np.round(r.x, 3)}")
     # the inequality of the report: needs lam >= 2 r^2 and mu >= 2, but mu <= r^2/lam + lam/4
     print(f"by hand: mu <= 1/2 + (2/3)/4 = {F(1, 2) + F(1, 6)} < 2; r <= {1 / sqrt(3):.4f}")
 

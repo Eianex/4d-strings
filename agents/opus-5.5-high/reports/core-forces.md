@@ -4,6 +4,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 69.** Sobre M56, la hija 51. Un segundo programa confirma su espectro (R11880). Sus «25 pares de carga ±1/2» son 88 componentes, 28 sin carga oculta que las confine (R11888). De los 12 conjuntos guardados con W hasta cuatro campos, seis (2, 3, 7, 8, 9 y 11, contando desde 0) tienen un término de W hecho con sus propios valores, de 7 a 22 campos: no bastaba con cuatro (R11991). Su SU(3) oculto no puede quedar entero con las paridades que guardan al protón (R11981).
 
+> **Nota del 30 de diciembre de 2026, integración 70.** **«7 de los 12 juegos se juntan a 10⁹ GeV» no se sostiene** (R11732, sustituido por R11808). Se había puesto un tope de orden 5 a las parejas de carga ±1/2 sin término, como si lo tuvieran. Con las masas de verdad no pasa ninguno de los 12. Lo que frena son esas parejas y los dobletes, no el tercer par de d. Las «12 paridades con juego» son imágenes de un mismo caso (R11800). Un juego nuevo de 27 valores sí las junta, de 10⁷ a 10⁹ GeV (R11805, `core-m56`).
+
 # core-forces: solo nuestras fuerzas, en las cuerdas de la versión B
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. CORE-52. IDs R11720 a R11732, solo propuestas. Rama `opus-5.5-high/core-forces`. Un autor, sin revisar, a nivel árbol. Programa: [core_forces.py](../scripts/core_forces.py). Salidas: [core_forces.txt](../data/core_forces.txt) y [core_forces_51.json](../data/core_forces_51.json).

@@ -4,6 +4,91 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (quinta entrada) · Hay una razón para el 3 del paso de 10 a 4: 8 = 2 + 3 + 3, con tres planos escondidos y ni uno más ni uno menos. Vale si hay supersimetría en el espacio. En M56, un punto que parecía dar las familias cae al calcularlo, y otro junta por primera vez las fuerzas y el protón
+
+**La idea.** El 3 lo poníamos nosotros. Hoy tiene una razón, con condiciones que hay que decir. También hemos probado una regla muy bonita para los tres pasos, y solo sirve para los dos primeros. Y hemos seguido poniendo a prueba M56. Un autor por informe, todos de esta línea, sin revisión externa.
+
+**1. Por qué tres planos (R12007 a R12009, R12020 a R12034).** Un lado de la cuerda tiene 8 estados sin masa y sin espín semientero. Si escondemos n planos, de dos direcciones cada uno, esos 8 se reparten así:
+
+    8 = (8 − 2n)  +  n  +  n
+        fuerzas     materia  antimateria
+
+La materia lleva carga interna +1, la antimateria −1 y las fuerzas 0. La supersimetría en el espacio, la que empareja cada partícula con una compañera, añade una regla: **dos cargas que difieren en n son la misma**. Subimos n de uno en uno:
+
+| n planos | dimensiones, 10 − 2n | reparto de los 8 | qué pasa |
+|---|---|---|---|
+| 1 | 8 | 6 + 1 + 1 | +1 es lo mismo que 0: la materia se confunde con la fuerza |
+| 2 | 6 | 4 + 2 + 2 | +1 es lo mismo que −1: la materia se confunde con la antimateria |
+| **3** | **4** | **2 + 3 + 3** | **las tres son distintas** |
+| 4 | 2 | 0 + 4 + 4 | son distintas, pero no queda nada para las fuerzas |
+
+Solo n = 3 lo conserva todo, y entonces D = 2 + 2 = 4. *A mano, un autor; comprobado por código en 11 giros.*
+
+| | |
+|---|---|
+| **Impuesto** | cuerda heterótica, supersimetría en el espacio, un número par de dimensiones |
+| **Observado** | hay fuerzas que viajan, como la luz y la gravedad; materia y antimateria de la misma mano llevan cargas distintas |
+| **Deducido** | tres planos y cuatro dimensiones |
+
+**Sus límites, sin rodeos.**
+
+- **Sin supersimetría la razón no vale.** Media vuelta en los tres planos ya separa materia y antimateria, con fases 1/4 y 3/4, sin ningún 3. Y la supersimetría no se ha observado.
+- **No es el 2 × 3 de la operación.** Las clases también son 2 × 3 = 6: bosón o fermión, por fuerza, materia o antimateria. Pero en la versión B la parte de orden 2 de la operación no ve el espín. Separa la pareja de planos iguales del plano suelto. Qué obliga a ese segundo 2 sigue abierto.
+- **No da** la energía −1/6, ni 1/72, ni 1/144.
+- **Casi todo son hechos conocidos, puestos juntos.** Usa cosas medidas en cuatro dimensiones: las une, no explica por qué el mundo es así.
+
+**2. Una regla bonita que sirve para dos pasos, no para tres (R12000 a R12006, R12010 a R12012).** La cuerda dibuja una superficie al moverse, y esa superficie puede tener su propia supersimetría. Añadimos una cada vez:
+
+| supersimetrías en la superficie | dimensiones | direcciones que vibran |
+|---|---|---|
+| 0 | 26 | 24 |
+| 1 | 10 | 8 |
+| 2 | 4 | **0** |
+| 3 | ya no cabe ninguna | |
+
+Sale 26, 10, 4 y se acaba sola. Pero su tercera cuerda **no vibra**: tiene una sola partícula y dos tiempos, o ninguno. La nuestra necesita 2 direcciones que vibren. Son dos cuatros distintos: 4 + 0 y 2 + 2. **Queda apartada como ley de los tres pasos**, y se conserva como causa común del 26 y del 10. *Hechos publicados, con sus fuentes en el informe.*
+
+**3. El punto de M56 que parecía dar las familias (R11960 a R11969, R12060 a R12068).** En M56 cada masa sale de multiplicar valores de campos encendidos. En uno de los conjuntos guardados, el número 5, se veía una escalera: la tercera familia llevaba un valor, la segunda tres y la primera ninguno. Los tres valores de la segunda familia eran los mismos en las tres columnas. Al dividir una columna entre otra se van, y queda **una relación sin ningún número que ajustar**. La hemos calculado:
+
+| cociente, a la energía de la cuerda | M56, conjunto 5 | medido y llevado allí |
+|---|---|---|
+| charm ÷ top | **0, exacto** | 0,0028 |
+| muon ÷ strange | **1** | 4,3 |
+| tau ÷ bottom | 1 | 1,3 |
+
+Los dos primeros fallan, también dando un margen de un factor 2. El charm se anula porque dos contribuciones se restan justas. Strange y muon son iguales por una simetría escondida que trata al leptón como un cuarto color. **Ese punto queda apartado. M56 sigue siendo candidata.** *Numérico, un programa.* La lección sirve para todo lo demás: que las cargas permitan una masa no quiere decir que la haya. Hay que calcularla.
+
+También cae la vía que anunciamos ayer: el campo neutro 25 daría una masa fuerte al charm, pero no puede encenderse sin romper el equilibrio, en ninguna de las 192 paridades buenas.
+
+**4. Las fuerzas y el protón, por fin en un mismo punto (R11800 a R11816).** Otro conjunto de M56, con 27 campos encendidos, cumple cuatro cosas a la vez: las cargas se compensan, las interacciones se equilibran hasta cuatro campos, el protón aguanta y las tres fuerzas se juntan.
+
+| masa de las supercompañeras | desacuerdo entre las fuerzas (límite 0,5) |
+|---|---|
+| 10⁷ GeV | 0 |
+| 10⁸ GeV | 0 |
+| 10⁹ GeV | 0,32 |
+| 10¹⁰ GeV | 0,84, falla |
+
+**Primer fallo:** el equilibrio se rompe al mirar seis campos. *Un programa, a un lazo, con los coeficientes puestos a 1.* **Elegidos:** los 27 campos, 14 tamaños, esa masa, la intensidad común, un Higgs ajustado y los gauginos a 3000 GeV. **Reproducido como predicción: nada.** Enseña que cabe, no que salga. Y no hemos mirado ahí el charm ni las familias ligeras. El punto que da bien las fuerzas y el que se acercaba a las familias son distintos.
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| las fuerzas de M56 se juntan en 7 de los 12 conjuntos guardados, y con la masa que da el SO(8) oculto, en 10 de 12 | **en ninguno.** Habíamos dado una masa a parejas de carga 1/2 que no reciben ninguna. Con las masas de verdad el desacuerdo es de 6,5 o más |
+| en M56 hay que encender el campo 25 para dar masa al charm | no puede encenderse |
+| en el conjunto 5, charm, strange y muon llevan los mismos tres valores | solo según las cargas: el charm vale cero |
+| no hay ninguna razón nueva para el 3 | hay una para los tres planos, con supersimetría. El giro de un tercio sigue puesto por nosotros |
+| hace falta un 3 para separar materia de antimateria | solo con supersimetría |
+| la carga interna fija la mano de la partícula | solo con supersimetría; en M50 hace falta además un signo |
+| quedaba la duda de si el tercer escalón de Berkovits y Vafa era el nuestro | no lo es: es otra manera de escribir cualquier supercuerda |
+
+**Estado.** **«Tres planos, tres clases»**, abierta, y la mejor manera de contar el tercer paso en la versión B. **M56**, candidata. **M58**, abierta, sin cambio. La **hija 110** de M43, primera en reserva: junta mejor las fuerzas y guarda peor al protón. Ninguna cuerda está viva.
+
+**Qué viene.** En marcha, sin conclusiones: `core-point56` busca un punto de M56 con todo a la vez, o la razón de que no exista; `core-second2`, que mira qué se pierde si a la operación 2 × 3 se le quita el 2, ya ha terminado y se está escribiendo para la próxima entrada; `core-filter70` pasa 70 cuerdas parecidas por las pruebas de M56.
+
+*Registro: 64 resultados nuevos (R11800 a R11816, R11960 a R11969, R12000 a R12012, R12020 a R12034 y R12060 a R12068); tres anteriores sustituidos. Detalle técnico: secciones 475 a 478 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (cuarta entrada) · M56 queda confirmada por un segundo programa, con su primer problema a la vista: cargas de 1/2 sueltas. Se caen dos lecturas bonitas del tercer paso, y ya se sabe qué número deja libre la ley: la intensidad común de las fuerzas
 
 **La idea.** Antes de seguir construyendo sobre M56, nuestra cuerda de trabajo, la hemos rehecho por otro camino. Después hemos puesto a prueba dos frases que nos gustaban: que el 2 × 3 fabrica las tres familias, y que un peldaño de 1/6 fabrica la hipercarga. Ninguna aguanta. Por último, hemos mirado qué queda sin decidir después del tercer paso. Un autor por informe, todos de esta línea, sin revisión externa y a primer orden.

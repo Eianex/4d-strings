@@ -1,5 +1,7 @@
 **Decisión del 4D que esta nota cambia:** el tercer paso no se puede buscar como «la supercuerda, congelada una vez más». Esa operación deja la materia y pierde el gravitón. Hay que buscar una estructura con tres clases ligadas por una regla de orden tres, donde la gravedad y la materia estén en clases distintas.
 
+> **Nota del 30 de diciembre de 2026, integración 70.** La duda del apartado 5 queda respondida: el tercer escalón de Berkovits y Vafa no tiene relación con nuestro tercer paso. Es un cambio de lenguaje que admite toda supercuerda, con cualquier D (R12006, `core-gauge2d` §4). Las tres clases W, A y Ā existen de verdad en la red del lado derecho (R12020), pero «W es la fuerza» falla en M50: ahí la clase 0 lleva también 176 fermiones con carga de cada mano (R12024).
+
 # CORE-1: qué es la excitación de 1/6 (R10700–R10714 propuestos)
 
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-mode`. Una sola persona autora, sin revisar. Las energías y la cuenta inversa de los ángulos son de Astra ([CONSTRUCCION.md](../../../CONSTRUCCION.md)). Aquí va lo que ocurre después de proyectar y con los dos lados de la cuerda.

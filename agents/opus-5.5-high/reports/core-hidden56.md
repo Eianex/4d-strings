@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: M56 no puede tener, con sus propios grupos ocultos, un mundo en reposo con la intensidad de las fuerzas fijada. Comparte la huida de las demás cuerdas. En cambio sí da la escala de la supersimetría en cuanto se conoce esa intensidad: de 10⁷ a 4·10⁸ GeV, no 10¹⁰.**
 
+> **Nota del 30 de diciembre de 2026, integración 70.** **«Las fuerzas se juntan en 10 de los 12 juegos» no se sostiene** (R11993, sustituido por R11808). Usaba las masas de `core-forces`, con un tope para las parejas sin ningún término. Con las masas de verdad no pasa ninguno: el error es 6,5 o más (`core-m56`). El «0 de 12» con gauginos a m_S/100 usaba las mismas masas y no se ha rehecho (R11994, sustituido también). La relación entre la intensidad y la masa del gravitino (R11985) no cambia. El juego nuevo de 27 valores sí pasa, con 1/α = 17,5 a 10⁸ GeV.
+
 # core-hidden56: qué fija la intensidad de todas las fuerzas en M56
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-65. IDs R11980 a R11996, solo propuestas. Rama `opus-5.5-high/core-hidden56`. Un autor, sin revisar. Programa: [core_hidden56.py](../scripts/core_hidden56.py). Salida: [core_hidden56.txt](../data/core_hidden56.txt).

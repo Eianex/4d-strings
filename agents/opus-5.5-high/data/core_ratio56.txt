@@ -1,0 +1,67 @@
+## symmetry
+root Q269 - L275: square 2.0 | carrier of the string: False
+   reflection takes 269s2 to 275p2 : True ; same right side False
+   reflection takes 223p2 to 233s2 : True ; same right side False
+   reflection takes 243s2 to 244p2 : True ; same right side False
+   reflection takes 240p2 to 234s2 : True ; same right side False
+charge under the root | H_d {'292s3': -0.5} | values of set 5 {'105s1': 0.5, '106s1': -0.5, '111s1': -0.5, '297s3': -0.5, '308s3': 0.5} | even neutral fields {'73s1': 0.5, '77s1': 0.5, '93s1': 0.5, '104s1': 0.5, '105s1': 0.5, '106s1': -0.5, '111s1': -0.5, '112s1': -0.5, '283s3': -0.5, '285s3': -0.5, '287s3': -0.5, '289s3': 0.5, '295s3': -0.5, '297s3': -0.5, '302s3': 0.5, '308s3': 0.5} of 50
+top degrees of its first terms [1, 14, 27] ; first {'268p2': 1}
+bottom degrees of its first terms [1, 14, 27] ; first {'268p2': 1}
+tau degrees of its first terms [1, 14, 27] ; first {'268p2': 1}
+charm degrees of its first terms [3, 16, 29] ; first {'2s0': 1, '26s0': 1, '268p2': 1}
+strange degrees of its first terms [3, 16, 29] ; first {'2s0': 1, '26s0': 1, '268p2': 1}
+muon degrees of its first terms [3, 16, 29] ; first {'2s0': 1, '26s0': 1, '268p2': 1}
+the two mixed entries of every matrix start at [7, 10, 7, 10, 7, 10] values
+## exact
+A0 = 24.325884792188067 ; A0 / sqrt 6 = 9.931000880431663 (the 9.931 of R11961)
+top mu4 = 1.5810 +- 0.0008 ; closed form A0 / (2 pi sqrt 6) = 1.58057
+bottom mu4 = 1.5810 +- 0.0008 ; closed form A0 / (2 pi sqrt 6) = 1.58057
+tau mu4 = 1.5810 +- 0.0008 ; closed form A0 / (2 pi sqrt 6) = 1.58057
+charm choices of fermions and picture -1: 60 ; with no piece left 60
+strange choices of fermions and picture -1: 60 ; with no piece left 0
+   one piece, weight 0.136083 = 1 / sqrt 54: {(0, 1): (-1.0, 0.0), (0, 2): (-0.67, -0.67), (0, 4): (-0.67, -0.67), (0, 5): (0.33, -0.67), (1, 2): (-0.67, -0.67), (1, 4): (0.33, -0.67), (1, 5): (-0.67, -0.67), (2, 3): (-0.67, -0.67), (3, 4): (-0.67, -0.67), (3, 5): (-0.67, -0.67), (4, 5): (-1.0, 0.0)}
+   mu6 = 3.929 +- 0.022
+   mu6 = 3.954 +- 0.018
+   mu6 = 3.939 +- 0.058
+muon choices of fermions and picture -1: 60 ; with no piece left 0
+   one piece, weight 0.136083 = 1 / sqrt 54: {(0, 1): (-1.0, 0.0), (0, 2): (-0.67, -0.67), (0, 4): (-0.67, -0.67), (0, 5): (0.33, -0.67), (1, 2): (-0.67, -0.67), (1, 4): (0.33, -0.67), (1, 5): (-0.67, -0.67), (2, 3): (-0.67, -0.67), (3, 4): (-0.67, -0.67), (3, 5): (-0.67, -0.67), (4, 5): (-1.0, 0.0)}
+   mu6 = 3.929 +- 0.022
+   mu6 = 3.954 +- 0.018
+   mu6 = 3.939 +- 0.058
+closed form A0^3 / (2 (2 pi)^3 sqrt 54) = 3.948566495450942 ; mu6 / mu4 = (A0 / 2 pi)^2 / 6 = 2.4981948231949582
+## frames
+frame None charm |mu6| over the copies [0 0 0 0] ; root of the sum of squares 0.0
+frame None strange |mu6| over the copies [0.    3.875] ; root of the sum of squares 3.875
+frame 0 charm |mu6| over the copies [0 0 0 0] ; root of the sum of squares 0.0
+frame 0 strange |mu6| over the copies [3.649 1.306] ; root of the sum of squares 3.875
+frame 3 charm |mu6| over the copies [0 0 0 0] ; root of the sum of squares 0.0
+frame 3 strange |mu6| over the copies [2.213 3.182] ; root of the sum of squares 3.875
+relative sign of the two root triangles of plane 3 changed: charm pieces 2 ; planes no longer commute (0.33333333333333337)
+## exit
+same monomials for quark and lepton: True | 269s2 243s2 18p0 terms with three values 2 with root charge 1
+    ['2s0', '26s0', '268p2']  | quark 3.868 +- 0.093 (margin 0.33, pieces 2) | lepton 3.868 +- 0.093 (margin 0.33, pieces 2)
+    ['267p2', '295s3', '308s3'] root charge | quark 0.000 +- 0.121 (margin 0.33, pieces 3) | lepton 7.910 +- 0.021 (margin 0.33, pieces 1)
+same monomials for quark and lepton: True | 269s2 243s2 212s2 terms with three values 14 with root charge 6
+same monomials for quark and lepton: True | 223p2 243s2 212s2 terms with three values 1 with root charge 1
+    ['93s1', '267p2', '297s3'] root charge | quark 0.000 +- 0.107 (margin 0.33, pieces 3) | lepton 0 (no piece)
+F of 25 to three values: [['295s3', '308s3'], ['121s2', '166p2', '260p2'], ['121s2', '167p2', '261p2'], ['122s2', '166p2', '258p2'], ['122s2', '167p2', '259p2']] | stored sets with 295 on: []
+set 10, charm with H 60: [['3s0', '28s0', '267p2']] pieces 0
+## sizes
+D = 0 at set 5, t = X2, s = X297: {'2s0': '0 +1 t +0 s', '26s0': '3 +1 t -0 s', '46s0': '4 +1 t -0 s', '105s1': '4 +1 t -0 s', '106s1': '4 +1 t -0 s', '111s1': '3 -0 t -1 s', '169p2': '1 +1 t +1 s', '191p2': '1 +1 t -0 s', '219p2': '1 +1 t -0 s', '247s2': '1 +1 t -0 s', '260p2': '1 +1 t -0 s', '265s2': '4 +1 t -0 s', '268p2': '4 +2 t +1 s', '297s3': '0 +0 t +1 s', '308s3': '3 -0 t -0 s'} ; largest error 8e-15
+MSSM 2e16 GeV charm / top, strange / bottom, muon / tau = 0.00281 0.01782 0.05861 | muon / strange 4.32 tau / bottom 1.31 | string: 0, equal, equal; muon / tau = 0.0331 sqrt(X2 X26), measured at X2 = 0.82 ; then the third family y = 0.289 0.368 (X297 = 0, 3)
+SM 1e16 GeV charm / top, strange / bottom, muon / tau = 0.00326 0.02129 0.05887 | muon / strange 4.4 tau / bottom 1.59 | string: 0, equal, equal; muon / tau = 0.0331 sqrt(X2 X26), measured at X2 = 0.83 ; then the third family y = 0.289 0.368 (X297 = 0, 3)
+superpartners at 3e+03 GeV, y = 0.27: tan beta 32, top 0.57 (measured 0.82), bottom / tau 1.69 (measured 1.29: threshold -0.24)
+superpartners at 3e+03 GeV, y = 0.32: tan beta 36, top 0.64 (measured 0.82), bottom / tau 1.66 (measured 1.29: threshold -0.22)
+superpartners at 3e+03 GeV, y = 0.37: tan beta 40, top 0.69 (measured 0.82), bottom / tau 1.63 (measured 1.29: threshold -0.21)
+superpartners at 3e+03 GeV, y = 0.5: tan beta 47, top 0.78 (measured 0.82), bottom / tau 1.56 (measured 1.29: threshold -0.18)
+superpartners at 3e+03 GeV, y = 0.7: tan beta 54, top 0.86 (measured 0.82), bottom / tau 1.49 (measured 1.29: threshold -0.13)
+superpartners at 1e+07 GeV, y = 0.27: tan beta 30, top 0.41 (measured 0.65), bottom / tau 1.30 (measured 0.94: threshold -0.28)
+superpartners at 1e+07 GeV, y = 0.32: tan beta 35, top 0.47 (measured 0.65), bottom / tau 1.29 (measured 0.94: threshold -0.27)
+superpartners at 1e+07 GeV, y = 0.37: tan beta 39, top 0.52 (measured 0.65), bottom / tau 1.28 (measured 0.94: threshold -0.27)
+superpartners at 1e+07 GeV, y = 0.5: tan beta 47, top 0.63 (measured 0.65), bottom / tau 1.25 (measured 0.94: threshold -0.25)
+superpartners at 1e+07 GeV, y = 0.7: tan beta 57, top 0.74 (measured 0.65), bottom / tau 1.21 (measured 0.94: threshold -0.22)
+superpartners at 1e+09 GeV, y = 0.27: tan beta 29, top 0.36 (measured 0.58), bottom / tau 1.19 (measured 0.83: threshold -0.30)
+superpartners at 1e+09 GeV, y = 0.32: tan beta 34, top 0.42 (measured 0.58), bottom / tau 1.18 (measured 0.83: threshold -0.30)
+superpartners at 1e+09 GeV, y = 0.37: tan beta 38, top 0.47 (measured 0.58), bottom / tau 1.18 (measured 0.83: threshold -0.30)
+superpartners at 1e+09 GeV, y = 0.5: tan beta 48, top 0.58 (measured 0.58), bottom / tau 1.16 (measured 0.83: threshold -0.28)
+superpartners at 1e+09 GeV, y = 0.7: tan beta 59, top 0.71 (measured 0.58), bottom / tau 1.13 (measured 0.83: threshold -0.27)

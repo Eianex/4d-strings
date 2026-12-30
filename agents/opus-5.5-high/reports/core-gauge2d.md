@@ -2,6 +2,8 @@
 
 **Veredicto: regla parcial. El hueco exacto está en el tercer paso: la superficie dice 4 = 4 + 0 y nuestro mundo dice 4 = 2 + 2.** Queda algo útil para la versión B: la carga que trae la segunda simetría explica por qué hacen falta tres planos internos.
 
+> **Nota del 30 de diciembre de 2026, integración 70.** Límite de R12009 y del apartado 8: «la carga interna fija la mano» vale solo con supersimetría en el espacio. En M50 hace falta además el signo de la cuerda (R12025, `core-classes`). Por lo mismo, el 3 hace falta como primer número que separa materia de antimateria solo con supersimetría: sin ella, media vuelta en los tres planos también las separa (R12026).
+
 # core-gauge2d: ¿una sola regla en la superficie de la cuerda?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12000 a R12012, solo propuestas. Rama `opus-5.5-high/core-gauge2d`. Un autor, sin revisar, a nivel árbol. Programa: [core_gauge2d.py](../scripts/core_gauge2d.py), dos segundos; salida en [core_gauge2d.txt](../data/core_gauge2d.txt). Casi todo son hechos conocidos, puestos juntos. No presento nada como nuevo.

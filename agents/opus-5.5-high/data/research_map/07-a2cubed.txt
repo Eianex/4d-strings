@@ -690,9 +690,9 @@ La salida es un bosón de fuerza de más, del grupo mayor que contiene al Modelo
 Abierto, sin ejemplo: es el único caso que daría un número sin J, la masa de las supercompañeras.
 Con una Q ligera y sin parejas u ni octeto pesados hay además un suelo para lo ligeras que son las parejas d. No excluye ningún contenido guardado, y M15 lo cumple. Todo a primer orden y con los bosones de fuerza de más en la escala de la cuerda.
 
-@jaxion|jsin|condition|O|D|El axión como segunda medida de J|E/N = 8/3 si J está fijo|28 dic|agents/opus-5.5-high/reports/relations-11.md; R9653
+@jaxion|jsin|condition|O|D|El axión como segunda medida de J|E/N = 8/3 si J está fijo|28–30 dic|agents/opus-5.5-high/reports/core-axion.md; R12167; R12168; agents/opus-5.5-high/reports/relations-11.md; R9653
 Abierto: la relación es exacta, pero falta medirla, y no distingue J fijo de un axión que solo gire parejas u.
-E y N dicen cuánto se acopla el axión a la luz y al color. El valor 8/3 ya estaba publicado (arXiv:2206.07053 y 2410.03820). Lo que añadimos es que la desviación cuenta cuánto gira la misma J de las fuerzas; no reclamamos que sea nuevo.
+E y N dicen cuánto se acopla el axión a la luz y al color. El valor 8/3 ya estaba publicado (arXiv:2206.07053 y 2410.03820). Lo que añadimos es que la desviación cuenta cuánto gira la misma J de las fuerzas; no reclamamos que sea nuevo. Corregido el 30 de diciembre: el 8/3 pide que el axión no gire W, la función que reúne las masas. Si una fuerza oculta condensa, el número cambia; con SO(8) sería 16/3.
 
 @tresproton|numeroj|condition|S|D|El protón se protege solo si 3 divide a las familias|441 casos sin fallo; ninguno de 205 contenidos lo cumple con todo roto|28 dic|agents/opus-5.5-high/reports/relations-6.md; R9024; R9025; R9031; agents/opus-5.5-high/reports/relations-7.md; R9120-R9126
 Resultado demostrado, pero no explica las tres familias: ese 3 es el orden de la simetría, disfrazado.

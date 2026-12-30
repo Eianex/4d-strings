@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 232,
-  "resultado": 171,
-  "apartado": 462,
-  "en reserva": 187,
+  "abierto": 234,
+  "resultado": 174,
+  "apartado": 464,
+  "en reserva": 188,
   "descartado": 223,
   "candidato": 4,
   "fuera de alcance": 20
@@ -33,9 +33,13 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "La ley 26 → 10 → 4",
-   "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque la materia no es el espejo de la antimateria. En la versión B, 8 = 2 + 3 + 3, y basta un tercio de vuelta",
+   "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque la materia no es el espejo de la antimateria. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12180-R12191",
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12200-R12211",
     "agents/opus-5.5-high/reports/core-second2.md",
     "R12050-R12053",
     "agents/opus-5.5-high/reports/core-classes.md",
@@ -72,8 +76,8 @@
     "notes/prime-intercept-rule.md",
     "R001"
    ],
-   "reason": "Abierta, y es el centro del trabajo. Su mejor forma de hoy tiene tres pasos, y el tercero se apoya en un hecho medido y pide menos condiciones que antes. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. En la versión B hay una razón para un 3, el de los tres planos: es el único número que deja separadas fuerza, materia y antimateria. Con eso termina la ley en la versión B: el otro 2 de la operación es una elección. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Y la ley deja libre un número: la intensidad común de las fuerzas."
+   "reason": "Abierta, y es el centro del trabajo. Su mejor forma de hoy tiene tres pasos, y el tercero se apoya en un hecho medido y pide menos condiciones que antes. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Y la ley deja libre un número: la intensidad común de las fuerzas."
   },
   {
    "id": "leyclases",
@@ -94,7 +98,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: es una razón para el 3 del paso de 10 a 4, y vale solo si hay supersimetría en el espacio, que no se ha observado.",
-   "text": "Con n planos escondidos los 8 estados de un lado se reparten en 8 − 2n de fuerza, n de materia y n de antimateria. La supersimetría hace iguales dos cargas que difieren en n. Un plano: la materia se confunde con la fuerza. Dos: con la antimateria, porque +1 y −1 dejan el mismo resto al dividir entre 2. Tres: las tres son distintas, 8 = 2 + 3 + 3, y D = 2 + 2 = 4. Cuatro: 8 = 0 + 4 + 4, sin luz ni gravedad. Impuesto: cuerda heterótica, supersimetría en el espacio y un número par de dimensiones. Observado: hay fuerzas que viajan, y materia y antimateria de la misma mano llevan cargas distintas. Casi todo son hechos conocidos puestos juntos. A mano, un autor, sin revisión de fuera. No da la energía −1/6, ni 1/72, ni 1/144, ni el orden seis de la operación."
+   "text": "Con n planos escondidos los 8 estados de un lado se reparten en 8 − 2n de fuerza, n de materia y n de antimateria. La supersimetría hace iguales dos cargas que difieren en n. Un plano: la materia lleva la misma etiqueta que la fuerza. Dos: la misma que la antimateria, porque +1 y −1 dejan el mismo resto al dividir entre 2. Tres: las tres son distintas, 8 = 2 + 3 + 3, y D = 2 + 2 = 4. Cuatro: 8 = 0 + 4 + 4, sin luz ni gravedad. Impuesto: cuerda heterótica, supersimetría en el espacio y un número par de dimensiones. Observado: hay fuerzas que viajan, y materia y antimateria de la misma mano llevan cargas distintas. Casi todo son hechos conocidos puestos juntos. A mano, un autor, sin revisión de fuera. Corregido: la cuenta es de polarizaciones de la cuerda de partida; que coincida la etiqueta no hace iguales a dos partículas reales. Y el 3 son planos, no tercios de vuelta. No da la energía −1/6, ni 1/72, ni 1/144, ni el orden seis de la operación."
   },
   {
    "id": "leyclasesa",
@@ -173,7 +177,60 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con condiciones: el paso 1 es el punto de partida, el 2 usa que hay electrones y el 3 que la materia no es el espejo de la antimateria. En el tercero se imponen menos cosas que antes.",
-   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran dos frases: que actúe una sola operación y que conserve la supersimetría. Sigue impuesto que haya una cuerda heterótica débilmente acoplada, con un lado de supercuerda, y el 3. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Demostrado a mano por esta línea; a Astra se le ha pedido una revisión."
+   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran dos frases: que actúe una sola operación y que conserve la supersimetría. Sigue impuesto que haya una cuerda heterótica débilmente acoplada, con un lado de supercuerda, y el 3. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Demostrado a mano por esta línea y revisado por Astra por su cuenta (su R8391): se sostiene, y basta mirar las operaciones de dos en dos. La misma revisión enseña que el 3 no es obligatorio: también valen dos medias vueltas."
+  },
+  {
+   "id": "leymedias",
+   "parent": "leytrespasos",
+   "type": "construction",
+   "state": "abierto",
+   "certainty": "demostrado",
+   "name": "Dos medias vueltas: el otro camino de 10 a 4",
+   "cases": "8, 4, 2 direcciones; 10, 6, 4 dimensiones",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12180-R12190",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: llega a 4 con materia con mano y sin ningún giro de un tercio. Aquí no se ha construido ninguna cuerda con él.",
+   "text": "Cada media vuelta gira dos de los tres planos escondidos y deja la mitad de las direcciones: 8, 4, 2. Una tercera dejaría 1, tres dimensiones, y solo la descarta el hecho de que existan las dos manos. La división 24 ÷ [(1 + 2) × (1 + 3)] = 2 vale también, pero ahí 1 + 3 son las cuatro operaciones y no maneras de cerrar la cuerda. No aparecen 1/72 ni 1/144. Puede actuar solo sobre el lado derecho, en redes distintas de las del tercio. Todas las familias nacen en cuerdas giradas: una por plano sería una imagen bonita, pero hay que bajar de 16 a 1 a mano en cada clase. Hay cuerdas publicadas de este tipo con tres familias. Supone supersimetría en el espacio."
+  },
+  {
+   "id": "leymediascomp",
+   "parent": "leymedias",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Un hecho que separe los dos caminos?",
+   "cases": "tres probados: un solo quark up pesado; color y fuerza débil separados; materia distinta de antimateria",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12186-R12188",
+    "R12191",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: ninguno de los tres los separa.",
+   "text": "Las medias vueltas permiten un solo quark up pesado sin romper ninguna igualdad, y el tercio solo, en su red más simple, da dos iguales; pero el tercio en otra red, o con un 2 añadido, también lo permite. Los dos caminos necesitan líneas de Wilson para separar el color y la fuerza débil, y los dos llegan a la hipercarga 5/3. El protón no se ha calculado."
+  },
+  {
+   "id": "leymano3",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Lectura: el 3 sale de la materia con mano",
+   "cases": "contraejemplo: dos medias vueltas",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12189",
+    "R12190",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: la materia con mano pide que giren tres planos, no que giren un tercio.",
+   "text": "Lo vio Astra al revisar el tercer paso (su R8391). En una pareja de operaciones sin eje común, o hay un giro que no es igual a su contrario, como un tercio, o son dos medias vueltas. Además, en los tres giros que quedaban al suponer dos primos distintos, toda pareja que puede dar mano contiene un 3; es una condición necesaria, y los dos primos están puestos a mano."
   },
   {
    "id": "leycadena",
@@ -580,6 +637,8 @@
    "cases": "2 × 2 = 4 estados: dos del gravitón, el dilatón y el axión",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-axion.md",
+    "R12171",
     "agents/opus-5.5-high/reports/core-hidden56.md",
     "R11988",
     "R11989",
@@ -587,6 +646,24 @@
    ],
    "reason": "Resultado: la operación no toca las direcciones quietas, así que no puede conservar la gravedad y quitar el dilatón.",
    "text": "A cada lado quedan dos vibraciones quietas y se juntan de cuatro maneras. El dilatón dice cuánto se notan todas las fuerzas a la vez, y la ley 26 → 10 → 4 vale con cualquier valor. Si solo se mueve él, con su forma más simple, no hay reposo con energía cero, sea cual sea la energía de los demás campos. Tiene que ayudar otro campo o una corrección que no está calculada."
+  },
+  {
+   "id": "leyaxion",
+   "parent": "leydilaton",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El cuarto estado es un axión, y no basta para el neutrón",
+   "cases": "siente igual todas las fuerzas del mismo nivel; las simetrías del lado derecho lo protegen como mucho por tercios",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-axion.md",
+    "R12160",
+    "R12164-R12171",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: la ley trae un axión, pero no predice que la fuerza fuerte respete la simetría entre materia y antimateria. Tampoco choca con ningún dato.",
+   "text": "La fuerza fuerte podría separar las cargas dentro del neutrón y no se ve: el ángulo que lo mide es menor que 10⁻¹⁰. Un axión lo llevaría a cero si nada más lo empujara. Una fuerza oculta que se hace fuerte también lo empuja. Protegido por tercios, sobra un factor 10³⁶ si la compañera del gravitón pesa 10⁸ GeV; solo valdría por debajo de unos 6 GeV. La regla de los tercios es exacta; los tamaños son estimaciones con coeficientes de orden uno. Salidas sin mirar: una simetría que actúe en los dos lados, o que los valores encendidos sean los únicos que rompan CP."
   },
   {
    "id": "a11tresq",
@@ -973,6 +1050,7 @@
    "cases": "una línea; tres familias netas; k_Y = 5/3; masa² a un lazo: triplete oculto −4,57, tripletes de color −5,26",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
     "agents/opus-5.5-high/reports/core-fzero.md",
     "R11868",
     "R11869",
@@ -983,7 +1061,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: el empujón cuántico que apagaría su última fuerza de más empuja todavía más a campos con color, y eso rompería la fuerza fuerte.",
-   "text": "Es la clase 2 de las hijas de M50 con una línea, con parte de la hipercarga dentro de una fuerza oculta. El informe core-triple la llama M56. Con 18 campos neutros encendidos quedan solo nuestras fuerzas, pero tres de los 18, los tres colores de una fuerza oculta, cuestan energía. Y los otros 15 no pueden estar encendidos a la vez sin chocar entre sí: necesita dos masas al cuadrado negativas, no una. Un lazo les da masa² negativa en dos de los tres planos. En esos dos planos la reciben negativa los 68 campos sin girar, 18 de ellos con color. Si solo se encienden los 15, queda viva una fuerza sobre el número bariónico, que está excluida. Es una pendiente en el punto simétrico, no un vacío hallado: el mínimo con los 15 encendidos y los 135 campos de los puntos fijos no están calculados. Tiene además cargas 1/2 sueltas y el electrón sin masa directa."
+   "text": "Es la clase 2 de las hijas de M50 con una línea, con parte de la hipercarga dentro de una fuerza oculta. El informe core-triple la llama M56. Con 18 campos neutros encendidos quedan solo nuestras fuerzas, pero tres de los 18, los tres colores de una fuerza oculta, cuestan energía. Y los otros 15 no pueden estar encendidos a la vez sin chocar entre sí: necesita dos masas al cuadrado negativas, no una. Un lazo les da masa² negativa en dos de los tres planos. En esos dos planos la reciben negativa los 68 campos sin girar, 18 de ellos con color. Si solo se encienden los 15, queda viva una fuerza sobre el número bariónico, que está excluida. Es una pendiente en el punto simétrico, no un vacío hallado: el mínimo con los 15 encendidos y los 135 campos de los puntos fijos no están calculados. Conserva 18 tamaños libres en sus tres planos escondidos. Tiene además cargas 1/2 sueltas y el electrón sin masa directa."
   },
   {
    "id": "m50sinextra",
@@ -1407,6 +1485,9 @@
    "cases": "orden 2, media vuelta; orden 3, un tercio; el 4 también separa materia de antimateria",
    "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12190",
+    "R12191",
     "agents/opus-5.5-high/reports/core-audit.md",
     "R11825",
     "R11833",
@@ -1429,7 +1510,7 @@
     "R10743",
     "CONSTRUCCION.md"
    ],
-   "reason": "Abierta: que el giro sea justo de un tercio sigue puesto por nosotros. El 3 es el primero que sirve, no el único. Una revisión del 30 de diciembre no encontró ninguna razón nueva. Después ha salido una para que haya tres planos, con supersimetría en el espacio, pero no para que el giro sea de un tercio.",
+   "reason": "Abierta: que el giro sea justo de un tercio sigue puesto por nosotros. Tampoco sabemos por qué la operación sería una sola: con dos, valen dos medias vueltas. No se buscarán más razones sin una idea nueva. El 3 es el primero que sirve, no el único. Una revisión del 30 de diciembre no encontró ninguna razón nueva. Después ha salido una para que haya tres planos, con supersimetría en el espacio, pero no para que el giro sea de un tercio.",
    "text": "«En cada paso, la operación más corta que trae lo que falta» ordena bien los pasos, pero es una regla nuestra. El 2 no la necesita: sale del espín del electrón. El 3 sí la necesita. El número de familias no ayuda: con cuartos de vuelta también salen tres. En contra: una búsqueda publicada al azar tiene 176 cuerdas de orden 4 con la materia observada y ninguna de orden 3. El color no lo obliga: M20 y M21 giran con tercios y M1 combina dos giros. Los datos de masas tampoco eligen el giro. Precisión: el orden se cuenta sobre los espinores. Media vuelta en los tres planos también separa las dos manos, si no se pide supersimetría."
   },
   {
@@ -1438,10 +1519,13 @@
    "type": "condition",
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "Por qué un 3: es el primero que distingue la materia de la antimateria",
+   "name": "Con una sola operación, el 3 es el primero que distingue la materia de la antimateria",
    "cases": "48 664 giros comprobados; órdenes 1 y 2, ninguno; orden 3, uno",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-halves.md",
+    "R12189",
+    "R12190",
     "agents/opus-5.5-high/reports/core-join.md",
     "R11160-R11171",
     "agents/opus-5.5-high/reports/core-short.md",
@@ -1449,7 +1533,7 @@
     "R11208",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado, para una sola operación que gira el lado de los compañeros: la antipartícula lleva la fase contraria, y media vuelta es igual a su contraria. Un tercio ya no.",
+   "reason": "Resultado, para una sola operación que gira el lado de los compañeros: la antipartícula lleva la fase contraria, y media vuelta es igual a su contraria. Un tercio ya no. Corregido: con dos operaciones no hace falta; dos medias vueltas también las distinguen.",
    "text": "El hecho observado, que la fuerza débil distingue un quark de un antiquark de la misma mano, pide orden 3 o más y que giren los tres planos internos. Con orden 3 solo cabe un tercio en cada plano, y quedan cuatro dimensiones. El orden 4 también vale: hay dos cuerdas de control. Este hecho no da los escalones 1/3 y 1/6 del otro lado: son dos piezas separadas. Al añadir después una operación de orden 2 que separe los tres planos sale 1/6, 1/6 y 1/3 y nada más, y ya no queda plano que parar."
   },
   {
@@ -1957,13 +2041,52 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Cómo se hace grande el plano quieto?",
    "cases": "48 tamaños libres en el plano quieto, 0 en cada uno de los girados",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12200",
+    "R12211",
     "agents/opus-5.5-high/reports/core-large.md",
     "R10860-R10871"
    ],
    "reason": "Abierta: la ley dice cuántas pueden ser grandes, no que lo sean. Nada de lo mirado impide cerrar el plano quieto en cualquier tamaño.",
    "text": "Moverse por el espacio pide que los dos lados de la cuerda vayan a la vez, y eso solo pasa donde ninguno gira. El tamaño libre es el propio gravitón cuando es igual en todas partes. Que haya crecido pide una expansión inicial, que se impone. Otro argumento conocido, el de los choques entre cuerdas, permite tres direcciones de espacio en cualquier paso; el nuestro permite 25, luego 9, luego 3. Coinciden solo en el tercero, sin causa conocida. Las simulaciones de ese argumento se contradicen."
+  },
+  {
+   "id": "leytamanos",
+   "parent": "leygrande",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Por qué seis direcciones pierden su tamaño y dos no",
+   "cases": "sin giro, 132; igual en los dos lados, 18 con un tercio y 12 con dos medias vueltas; solo a la derecha, 0",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12200",
+    "R12201",
+    "R12204",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado, y es media respuesta: una dirección escondida conserva un tamaño neutro solo si algún giro es igual en los dos lados. En nuestras cuerdas, ninguna.",
+   "text": "El tamaño es una partícula sin carga, sin espín y sin masa que junta una vibración de cada lado. Si gira solo el derecho, nada cancela su fase. Las dos quietas conservan 2 × 2 = 4: el gravitón, el dilatón y el axión. Falta la otra mitad: los campos con carga pueden devolver un tamaño, y que las dos quietas sean grandes sigue impuesto. La regla era conocida."
+  },
+  {
+   "id": "leytamanofrase",
+   "parent": "leytamanos",
+   "type": "construction",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Lectura: basta con pedir que no haya tamaños libres",
+   "cases": "cuerda de control con seis dimensiones: 506 − 262 = 244",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12208-R12210",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como frase de la ley: no sustituye a «el lado de las cargas no gira», porque deja pasar una cuerda de seis dimensiones.",
+   "text": "Esa cuerda gira un sexto a la derecha y un tercio a la izquierda y no tiene ningún campo sin espín en su parte sin girar. Sus 506 campos girados no se han mirado. Tampoco al revés: M1 gira los dos lados y no tiene tamaños; M56, M30 y M44 no giran la izquierda y tienen uno con carga. Lo que sí se gana es una frase más débil para la versión B: basta que la operación no mueva las clases de la red derecha."
   },
   {
    "id": "leycrece",
@@ -1972,9 +2095,11 @@
    "state": "resultado",
    "certainty": "calculado con código",
    "name": "Qué direcciones internas pueden crecer",
-   "cases": "siete cuerdas miradas",
-   "dates": "29 dic",
+   "cases": "nueve cuerdas miradas",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12202-R12207",
     "agents/opus-5.5-high/reports/core-two.md",
     "R10725-R10727",
     "agents/opus-5.5-high/reports/core-large.md",
@@ -1982,8 +2107,8 @@
     "R10862",
     "R10870"
    ],
-   "reason": "Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42 y M44, pero como un cono con punta. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en las siete.",
-   "text": "Un plano que gira igual en los dos lados puede ser enorme sin ser un espacio uniforme. En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Si solo gira el lado derecho y no se encienden campos con carga, el movimiento interno más ligero pesa 0,82 veces el primer nivel de la cuerda: no habría dimensiones extra que medir."
+   "reason": "Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42, M44 y M56, pero como un cono con punta. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en todas. En M51 no hay nada que mover.",
+   "text": "Un plano que gira igual en los dos lados puede ser enorme sin ser un espacio uniforme. En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Si solo gira el lado derecho y no se encienden campos con carga, el movimiento interno más ligero pesa 0,82 veces el primer nivel de la cuerda: no habría dimensiones extra que medir. En M56, con nuestras fuerzas enteras, el plano se mueve pero no puede crecer. Falta mirar los campos girados en M43, M51 y M56."
   },
   {
    "id": "leyfuerzas",
@@ -2185,12 +2310,14 @@
    "id": "m51",
    "parent": "leyfuerzas",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M51, la de la hipercarga correcta y un quark pesado",
    "cases": "tres familias netas; k_Y/k₂ = 5/3; equilibrio hasta términos de siete campos; ningún Higgs ligero toca a los up; nada protege al protón",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12207",
     "agents/opus-5.5-high/reports/core-m51.md",
     "R11140-R11149",
     "agents/opus-5.5-high/reports/core-441.md",
@@ -2201,8 +2328,8 @@
     "R11231",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta, con dos fallos. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
-   "text": "Es la fila 271 de las 441 cuerdas con la operación de la hipercarga en los dos bloques E₈ y otra más, h. Un segundo programa confirma las tres familias, las cargas enteras, la hipercarga en 5/3 y los 12 mensajeros conocidos sin fuerza oculta. Hay un punto con D = 0 y F = 0 hasta términos de siete campos, con 18 valores puestos a cero; con ocho no se ha calculado. Corregido: el punto anterior solo aguanta tres campos. Se retira un fallo que le achacábamos, «sus vacíos no son los de la ley»: escrita desde otra cuerda madre, lo son. Ninguna masa está calculada."
+   "reason": "En reserva, detrás de M56, con dos fallos. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
+   "text": "Es la fila 271 de las 441 cuerdas con la operación de la hipercarga en los dos bloques E₈ y otra más, h. Un segundo programa confirma las tres familias, las cargas enteras, la hipercarga en 5/3 y los 12 mensajeros conocidos sin fuerza oculta. Hay un punto con D = 0 y F = 0 hasta términos de siete campos, con 18 valores puestos a cero; con ocho no se ha calculado. Corregido: el punto anterior solo aguanta tres campos. Se retira un fallo que le achacábamos, «sus vacíos no son los de la ley»: escrita desde otra cuerda madre, lo son. Ninguna masa está calculada. A su favor: es la más rígida de las cuatro miradas; ningún campo sin girar, tampoco con carga, mueve un plano escondido."
   },
   {
    "id": "leyasim",
@@ -4937,9 +5064,13 @@
    "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo M56",
-   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 64 fuerzas y 310 fermiones, confirmados por un segundo programa; un conjunto de 27 valores junta las fuerzas y guarda al protón; falla el equilibrio a seis campos",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 64 fuerzas y 310 fermiones, confirmados por un segundo programa; un conjunto de 27 valores junta las fuerzas y guarda al protón; falla el equilibrio a seis campos; su axión no explica el neutrón, y un plano escondido puede abrirse",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-axion.md",
+    "R12161-R12164",
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12206",
     "agents/opus-5.5-high/reports/core-second2.md",
     "R12044-R12046",
     "R12049",
@@ -4967,8 +5098,44 @@
     "R10662",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Candidata, y es la cuerda de trabajo de la versión B. No es un modelo de nuestro universo: no tiene un equilibrio resuelto, y quedan abiertas la intensidad de las fuerzas, las cargas de 1/2 y las masas de la segunda familia.",
-   "text": "Un segundo programa de la misma línea da la misma lista, carga por carga. Es una sola operación sobre la red A₇²D₅² menos un A₂; también se llega a ella como hija 51 de M43. Primer problema: nada fija la intensidad común de las fuerzas; sus grupos ocultos no pueden frenarla. Si se da esa intensidad, su SO(8) oculto fija la escala de la supersimetría. Segundo: 28 componentes de carga 1/2 que nada encierra; la más ligera es estable. Tercero: el equilibrio. Las fuerzas y el protón ya caben juntos en un conjunto de 27 valores, con las supercompañeras entre 10⁷ y 10⁹ GeV, pero las ecuaciones de equilibrio fallan al mirar seis campos. Corregido: los 12 conjuntos guardados antes no juntan las fuerzas con sus masas de verdad, ninguno. Tiene 192 paridades que guardan al protón de sus tres parejas de quarks d de más. Cuarto: las masas. Su mejor conjunto deja al charm sin masa y hace pesar igual al strange y al muon, y está apartado. El campo 25 no sirve para el charm: no puede encenderse. Las 192 paridades son un solo caso visto de varias maneras. Lo del strange y el muon viene de dentro: con la parte de orden 3 sola, M56 es un mundo de seis familias con el leptón como cuarto color, donde la hipercarga vale 2/3 + 1 = 5/3. Para separarlos hay que encender un valor que note ese cuarto color. De las 70 cuerdas parecidas, ninguna la supera. En marcha, sin conclusiones: un punto que reúna las fuerzas y las masas de las familias."
+   "reason": "Candidata, y es la cuerda de trabajo de la versión B. No es un modelo de nuestro universo: no tiene un equilibrio resuelto, y quedan abiertas la intensidad de las fuerzas, las cargas de 1/2, las masas de la segunda familia, el ángulo de la fuerza fuerte y un plano escondido que puede abrirse.",
+   "text": "Un segundo programa de la misma línea da la misma lista, carga por carga. Es una sola operación sobre la red A₇²D₅² menos un A₂; también se llega a ella como hija 51 de M43. Primer problema: nada fija la intensidad común de las fuerzas; sus grupos ocultos no pueden frenarla. Si se da esa intensidad, su SO(8) oculto fija la escala de la supersimetría. Segundo: 28 componentes de carga 1/2 que nada encierra; la más ligera es estable. Tercero: el equilibrio. Las fuerzas y el protón ya caben juntos en un conjunto de 27 valores, con las supercompañeras entre 10⁷ y 10⁹ GeV, pero las ecuaciones de equilibrio fallan al mirar seis campos. Corregido: los 12 conjuntos guardados antes no juntan las fuerzas con sus masas de verdad, ninguno. Tiene 192 paridades que guardan al protón de sus tres parejas de quarks d de más. Cuarto: las masas. Su mejor conjunto deja al charm sin masa y hace pesar igual al strange y al muon, y está apartado. El campo 25 no sirve para el charm: no puede encenderse. Las 192 paridades son un solo caso visto de varias maneras. Lo del strange y el muon viene de dentro: con la parte de orden 3 sola, M56 es un mundo de seis familias con el leptón como cuarto color, donde la hipercarga vale 2/3 + 1 = 5/3. Para separarlos hay que encender un valor que note ese cuarto color. De las 70 cuerdas parecidas, ninguna la supera. Quinto: nada explica que el neutrón no tenga las cargas separadas; su axión lo empuja una fuerza oculta. Sexto: el plano que gira un tercio podría hacerse grande y dejar seis dimensiones, pero solo si se rompe el color, la fuerza débil o la hipercarga; falta mirar los campos girados. En marcha, sin conclusiones: un punto que reúna las fuerzas y las masas de las familias."
+  },
+  {
+   "id": "m56theta",
+   "parent": "m56",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Por qué no se separan las cargas del neutrón en M56?",
+   "cases": "14 conjuntos de valores: de 2 a 15 fases libres, ninguna ligera; empujón de más, al menos 10⁴⁹",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-axion.md",
+    "R12161-R12164",
+    "R12171",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: ninguna de sus fases hace de axión útil.",
+   "text": "En 12 de los 14 conjuntos un producto de 2 a 11 valores fija también el axión que trae la ley. En los otros dos, el 5 y el 10, lo empuja la fuerza oculta. No es un choque con los datos: es el mismo problema que tiene el Modelo Estándar. Ningún coeficiente está calculado."
+  },
+  {
+   "id": "m56abre",
+   "parent": "m56",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "¿Puede abrirse un plano escondido de M56?",
+   "cases": "tres direcciones en el plano de 1/3; con nuestras fuerzas enteras, una, y no crece",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-sizes.md",
+    "R12205",
+    "R12206",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: en los campos sin girar, no mientras el color, la fuerza débil y la hipercarga sigan enteros. Los girados no se han mirado.",
+   "text": "Tres campos con carga encendidos a la vez hacen de tamaño. En el conjunto de 27 valores están encendidos los campos 4, 27 y 46 de ese plano, y el trío que lo movería es 4, 25 y 27; el 25 está apagado. Si se abriera, quedarían seis dimensiones."
   },
   {
    "id": "m56j27",
@@ -14121,13 +14288,16 @@
    "certainty": "demostrado",
    "name": "El axión como segunda medida de J",
    "cases": "E/N = 8/3 si J está fijo",
-   "dates": "28 dic",
+   "dates": "28–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-axion.md",
+    "R12167",
+    "R12168",
     "agents/opus-5.5-high/reports/relations-11.md",
     "R9653"
    ],
    "reason": "Abierto: la relación es exacta, pero falta medirla, y no distingue J fijo de un axión que solo gire parejas u.",
-   "text": "E y N dicen cuánto se acopla el axión a la luz y al color. El valor 8/3 ya estaba publicado (arXiv:2206.07053 y 2410.03820). Lo que añadimos es que la desviación cuenta cuánto gira la misma J de las fuerzas; no reclamamos que sea nuevo."
+   "text": "E y N dicen cuánto se acopla el axión a la luz y al color. El valor 8/3 ya estaba publicado (arXiv:2206.07053 y 2410.03820). Lo que añadimos es que la desviación cuenta cuánto gira la misma J de las fuerzas; no reclamamos que sea nuevo. Corregido el 30 de diciembre: el 8/3 pide que el axión no gire W, la función que reúne las masas. Si una fuerza oculta condensa, el número cambia; con SO(8) sería 16/3."
   },
   {
    "id": "tresproton",
@@ -27565,6 +27735,51 @@
    "a": "leyfiltromuon",
    "b": "m59",
    "label": "lo pasa"
+  },
+  {
+   "a": "leymedias",
+   "b": "ley3solo",
+   "label": "el otro camino, en un salto"
+  },
+  {
+   "a": "leymedias",
+   "b": "leytres",
+   "label": "el contraejemplo con dos operaciones"
+  },
+  {
+   "a": "leymano3",
+   "b": "leymedias",
+   "label": "lo que la aparta"
+  },
+  {
+   "a": "leymano3",
+   "b": "leyversionb",
+   "label": "la revisión de sus tres giros"
+  },
+  {
+   "a": "leytamanos",
+   "b": "leycrece",
+   "label": "los campos con carga son la excepción"
+  },
+  {
+   "a": "leytamanos",
+   "b": "leydilaton",
+   "label": "lo que sí conservan las dos quietas"
+  },
+  {
+   "a": "leyaxion",
+   "b": "jaxion",
+   "label": "corrige cuándo vale el 8/3"
+  },
+  {
+   "a": "leyaxion",
+   "b": "m56theta",
+   "label": "el caso mirado"
+  },
+  {
+   "a": "m56abre",
+   "b": "leycrece",
+   "label": "el mismo cono que en M30"
   }
  ]
 }

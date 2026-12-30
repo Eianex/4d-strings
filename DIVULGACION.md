@@ -59,7 +59,7 @@ Las masas no son mandos sueltos. En la cuerda hay unos pocos campos encendidos, 
 
 M56 se ha intentado arreglar moviendo sus campos, y lo mejor encontrado se queda en 3,5 con un margen algo más estricto.
 
-*Calculado con código. Falta una corrección propia de la cuerda que no sabemos calcular en estos puntos, y podría mover el resultado. Decimos que sus masas no hacen el trabajo, no que esas cuerdas sean imposibles.*
+*Calculado con código. La cuerda tiene además una torre de vibraciones muy pesadas que también empujan. Con los campos apagados la hemos calculado, y es poca cosa: a M1 le quita 0,05 de error y a M56 le añade hasta 0,2. Con los campos encendidos todavía no sabemos calcularla. Decimos que sus masas no hacen el trabajo, no que esas cuerdas sean imposibles.*
 
 Hay una excepción que conviene contar. M1 tiene otros dos puntos, más antiguos, donde las fuerzas sí se juntaban con las masas que salían. Pero allí fallan el Higgs, el quark up y los neutrinos. Arreglar una cosa ha estropeado siempre otra.
 
@@ -119,7 +119,7 @@ Sale. *Demostrado a primer orden y para esos tres campos solos.* La ley dice que
 
 M56 sigue delante porque es la única con masa para todas las familias, pero está más débil que ayer. Si cae, la siguiente es M1.
 
-**Qué viene.** Dos cuentas en marcha, todavía sin respuesta. Una calcula cuánto pesan en M1 dos partículas que podrían arreglar sus fuerzas: una con color y otra con carga débil. La otra juzga a M1 con las mismas reglas que a M56. **La ley, 26 → 10 → 4, no cambia con nada de esto.**
+**Qué viene.** Dos cuentas sobre M1 están en marcha, todavía sin respuesta. Una calcula cuánto pesan en M1 dos partículas que podrían arreglar sus fuerzas: una con color y otra con carga débil. La otra juzga a M1 con las mismas reglas que a M56. **La ley, 26 → 10 → 4, no cambia con nada de esto.**
 
 ## 30 de diciembre (duodécima entrada): por qué ocho dimensiones no valen, contado con los dedos
 

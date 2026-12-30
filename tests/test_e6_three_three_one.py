@@ -9045,7 +9045,7 @@ def test_r12760_r12807_stored_data_of_integration_77() -> None:
     assert counts == [14, 15, 9] and sum(counts) == 38
 
 
-def test_r12580_r12929_stored_data_of_integration_78() -> None:
+def test_r12580_r12947_stored_data_of_integration_78() -> None:
     """Integration 78: forces with own masses, long products, M60 and M1."""
     import math
     import re
@@ -9180,3 +9180,18 @@ def test_r12580_r12929_stored_data_of_integration_78() -> None:
     assert (8 * (4 + 38 + 54), 8 * (3 + 117)) == (768, 960)
     plane, corner = (1, 1, 0, 1, 2), (3 - 1, 2, 7 - 4, 7 - 5, 3 - 2)
     assert [a + b for a, b in zip(plane, corner, strict=True)] == [3] * 5
+
+    # R12940, R12942, R12944: the smallest over c of max |shift_a - k_a c|
+    th = json.loads((data / "core_thresh.json").read_text())["M56"]["Delta/k"][:3]
+    colour, weak, hyper = (d / (4 * math.pi) for d in th)
+    assert abs(colour - weak + 0.175) < 1e-3 and abs(colour - hyper + 0.267) < 1e-3
+    old = [d / (4 * math.pi) for d in (-6.65713, -6.27656, -6.82010)]  # R7746
+    for k, shift, bound in (
+        ((1, 1, 5 / 3), (colour, weak, hyper), 0.167),
+        ((2, 2, 10 / 3), old, 0.054),
+    ):
+        best = min(
+            max(abs(n * (s - c / 1e4)) for n, s in zip(k, shift, strict=True))
+            for c in range(-9000, 1)
+        )
+        assert abs(best - bound) < 2e-3

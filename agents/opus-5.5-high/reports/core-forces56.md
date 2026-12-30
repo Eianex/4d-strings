@@ -2,7 +2,7 @@
 
 # core-forces56: ¿se juntan nuestras tres fuerzas con las masas propias de la cuerda?
 
-> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12580 a R12587; un autor. Dos de los productos de dobletes que se cuentan aquí valen cero (R12844, `core-zeros56`); el error no se ha rehecho sin ellos.
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12580 a R12587; un autor. Dos de los productos de dobletes que se cuentan aquí valen cero (R12844, `core-zeros56`); el error no se ha rehecho sin ellos. **PRECISIÓN** (`core-thresh`): la corrección de la cuerda, que la sección 7 deja en «varias unidades», mueve las diferencias de M56 en 0,18 y 0,27 en el punto simétrico; en el de trabajo no se conoce.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12580 a R12590, solo propuestas. Rama `opus-5.5-high/core-forces56`. Un autor, sin revisar. Un lazo, nivel árbol, con supersimetría. Programa: [core_forces56.py](../scripts/core_forces56.py). Salida: [core_forces56.txt](../data/core_forces56.txt).
 

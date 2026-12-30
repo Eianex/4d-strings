@@ -7224,13 +7224,15 @@
     "R12580-R12587",
     "agents/opus-5.5-high/reports/core-baryon60.md",
     "R12729",
+    "agents/opus-5.5-high/reports/core-thresh.md",
+    "R12940-R12947",
     "agents/opus-5.5-high/reports/core-check70.md",
     "R12407",
     "R12408",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: con las masas de sus puntos de trabajo no pasa ninguna de las tres. El encaje de antes salía de dejar libres las masas.",
-   "text": "Una cuerda tiene unas decenas de parejas de partículas de más. Si cada una puede pesar lo que convenga, tres fuerzas se juntan casi siempre, y también se juntarían con una fuerza fuerte que no es la medida. La regla nueva toma la masa que da el punto y deja solo un margen. A mano: en la resta 5/3 de 1/α del color menos 1/α de la hipercarga, cada factor diez de ligereza suma +1 un quark d, +3/2 uno con color y carga 1/2, −1/2 una partícula suelta de carga 1/2 y −1 una tipo Higgs. Los datos piden +24, y el punto de M56 da −16. Dos equilibrios más antiguos de M1, hasta siete campos, sí juntan las fuerzas con las masas que les salen, pero fallan en la masa del Higgs, el quark up y los neutrinos; no se han repetido con esta regla. Un lazo, coeficientes de tamaño 1 y sin la corrección propia de la cuerda, que podría mover varias unidades."
+   "text": "Una cuerda tiene unas decenas de parejas de partículas de más. Si cada una puede pesar lo que convenga, tres fuerzas se juntan casi siempre, y también se juntarían con una fuerza fuerte que no es la medida. La regla nueva toma la masa que da el punto y deja solo un margen. A mano: en la resta 5/3 de 1/α del color menos 1/α de la hipercarga, cada factor diez de ligereza suma +1 un quark d, +3/2 uno con color y carga 1/2, −1/2 una partícula suelta de carga 1/2 y −1 una tipo Higgs. Los datos piden +24, y el punto de M56 da −16. Dos equilibrios más antiguos de M1, hasta siete campos, sí juntan las fuerzas con las masas que les salen, pero fallan en la masa del Higgs, el quark up y los neutrinos; no se han repetido con esta regla. Un lazo y coeficientes de tamaño 1. La corrección propia de la cuerda, calculada en el punto simétrico, mueve el error 0,05 como mucho en M1 y lo sube hasta 0,2 en M56; en los puntos de trabajo no se conoce."
   },
   {
    "id": "filtroreparto",

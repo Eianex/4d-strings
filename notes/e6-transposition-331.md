@@ -9485,7 +9485,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 
 ## 515. La prueba honesta de las tres fuerzas (R12580 a R12587, R12820 a R12830)
 
-`core_forces56.py`, `core_forces1.py`; informes `core-forces56.md`, `core-forces1.md`. Un lazo, coeficientes de tamaño 1, sin la corrección propia de la cuerda.
+`core_forces56.py`, `core_forces1.py`; informes `core-forces56.md`, `core-forces1.md`. Un lazo, coeficientes de tamaño 1, sin la corrección propia de la cuerda, que va al final.
 
 Error en 1/α; se admite 0,5.
 
@@ -9500,6 +9500,8 @@ Error en 1/α; se admite 0,5.
 - **CORRECCIÓN** a R11804, R11805, R12086, R12133 y R12272: «se juntan» exige masas libres. D = 0, F = 0 y el charm no cambian.
 - M1: un octete y un triplete débil hacia 3 · 10¹² GeV cerrarían las dos diferencias (R12820 a R12824); la estimación da de 7 · 10¹⁷ a 3 · 10¹⁸.
 - **Matiz visto al integrar:** «M1 no pasa» vale para sus puntos de trabajo. R7824 (error 0,10 a 0,34) y R7833 (4 de 8 sorteos) sí juntan las fuerzas con masas generadas, con equilibrio a siete campos y coeficientes en parte sorteados; ahí fallan el Higgs, el up y los neutrinos. Sin repetir con esta regla.
+
+- **Umbrales de la cuerda, punto simétrico** (R12940 a R12947, `core_thresh.py`, informe `core-thresh.md`). M56: Δ/k = −4,963, −2,761 y −1,602 (color, débil, hipercarga); M1, de R7746. El error no puede moverse más de 0,054 en M1 y 0,167 en M56 a escala de la cuerda fija (R12944). M1 mejora de 0,03 a 0,05; M56 empeora de 0,14 a 0,20. En los puntos de trabajo no se conocen. Los pasos enteros de la torre del par 289 + 297 empujan 2, 10 y 14: signo malo, sin contar los medios pasos (R12946).
 
 ## 516. Filtro de quince cuerdas por el reparto de masas (R12860 a R12867)
 

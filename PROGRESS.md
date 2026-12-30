@@ -18,7 +18,9 @@ Hasta ahora dejábamos que cada masa bajara lo que hiciera falta. Así salía bi
 | un factor 10 arriba y abajo | 1,4 a 1,7 | 3,1 a 3,3 | 7,3 a 7,6 |
 | bajar sin límite (lo de antes) | 0 | 0 | 0 en casi todos los casos |
 
-Con el margen que nos parece justo, M1 falla por unas 2 unidades, M56 por 3,5 en su mejor caso y M60 por 6 a 8. **Ninguna pasa en su punto de trabajo.** *Calculado con código, a un lazo. Las masas son estimaciones de tamaño, y falta una corrección propia de la cuerda que no conocemos y que podría mover varias unidades. No es una prueba de que estas cuerdas sean imposibles.*
+Con el margen que nos parece justo, M1 falla por unas 2 unidades, M56 por 3,5 en su mejor caso y M60 por 6 a 8. **Ninguna pasa en su punto de trabajo.** *Calculado con código, a un lazo. Las masas son estimaciones de tamaño. Falta la corrección propia de la cuerda en el punto de trabajo; en el de partida es pequeña, como se ve ahora. No es una prueba de que estas cuerdas sean imposibles.*
+
+**Tampoco lo arregla la propia cuerda (R12940 a R12947).** Una cuerda vibra de infinitas maneras, y toda esa torre de partículas muy pesadas también empuja un poco cada fuerza. En el punto simétrico, con los campos apagados, el error de M1 baja 0,05 como mucho y el de M56 **sube** hasta 0,2. *Calculado con código, y repetido al integrar. En M1 ya lo teníamos (R7746). En los puntos de trabajo, con unos treinta campos encendidos, no se conoce.*
 
 En M56 hemos buscado además otros juegos de valores. Con 10⁸ GeV para las supercompañeras, un programa que recorre los casos no encuentra ninguno en casi todo el rango de intensidades; queda una franja sin decidir, 1/α de 22 a 23,5. *Es un resultado numérico, no una demostración.*
 
@@ -86,9 +88,9 @@ M56 es la penúltima de las quince. La regla que sale es corta: hay que empujar 
 
 **Lo que no sale.** Ningún número medible, ni predicho ni reproducido.
 
-**Qué viene.** Dos cuentas en marcha, sin conclusiones: `core-octet`, el coeficiente que decide cuánto pesan en M1 las dos partículas que podrían arreglar sus fuerzas; y `core-fair1`, M1 juzgada con la misma regla que M56, con el Higgs puesto a mano. Según salga se decidirá cuál es la cuerda de trabajo. Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+**Qué viene.** Tres cuentas en marcha, sin conclusiones. Dos deciden la cuerda: `core-octet`, el coeficiente que decide cuánto pesan en M1 las dos partículas que podrían arreglar sus fuerzas; y `core-fair1`, M1 juzgada con la misma regla que M56, con el Higgs puesto a mano. La tercera, `core-places`, vuelve a la ley: qué más da la regla que cuenta sitios. Según salgan las dos primeras se decidirá cuál es la cuerda de trabajo. Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
 
-*Registro: 58 resultados nuevos (R12580 a R12587, R12720 a R12731, R12820 a R12830, R12840 a R12848, R12860 a R12867 y R12920 a R12929), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 515 a 520 de `notes/e6-transposition-331.md`.*
+*Registro: 66 resultados nuevos (R12580 a R12587, R12720 a R12731, R12820 a R12830, R12840 a R12848, R12860 a R12867, R12920 a R12929 y R12940 a R12947), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 515 a 520 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (duodécima entrada) · Por qué no caben ocho dimensiones: la cuenta rehecha desde cero aguanta, y aparece una segunda suma que lleva a lo mismo. La frase corta de la ley estaba incompleta y se corrige. El 3 del color lo observamos, no lo deducimos. Y que tres planos girados den las tres partes de la energía cero es contabilidad
 

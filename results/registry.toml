@@ -67370,7 +67370,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = []
 assumptions = ["unit: ln 10 / 2 pi = 0.366 in that difference", "one loop, by hand", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12581"
@@ -67381,8 +67381,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12580", "R12405"]
-assumptions = ["unit coefficients for the masses", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
+assumptions = ["unit coefficients for the masses", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12582"
@@ -67393,8 +67393,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12581", "R12407"]
-assumptions = ["best of 66 starts, not a proved minimum; F = 0 is not asked, so the true problem is harder", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "two products of the half-charged doublets that this count allows are exactly zero (R12844): those doublets are lighter; not redone", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
+assumptions = ["best of 66 starts, not a proved minimum; F = 0 is not asked, so the true problem is harder", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "two products of the half-charged doublets that this count allows are exactly zero (R12844): those doublets are lighter; not redone", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12583"
@@ -67429,8 +67429,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12580"]
-assumptions = ["integer programme in floating point: 'none' is what the solver answers, NOT a formal proof", "OPEN: 1/alpha 22 to 23.5 at 1e8 GeV, 23.5 to 24.5 at 1e9; at 1e7 only 12.5 to 18.5 and 25.5 to 28.5 are closed", "hidden SO(8) whole, order-two parity, values from 0.01 to 6", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
+assumptions = ["integer programme in floating point: 'none' is what the solver answers, NOT a formal proof", "OPEN: 1/alpha 22 to 23.5 at 1e8 GeV, 23.5 to 24.5 at 1e9; at 1e7 only 12.5 to 18.5 and 25.5 to 28.5 are closed", "hidden SO(8) whole, order-two parity, values from 0.01 to 6", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12586"
@@ -67441,8 +67441,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12580", "R12272"]
-assumptions = ["one point, not the whole string; sizes not moved", "masses by charges and the right-moving rule: products that vanish (R12724) are not taken out; taking them out makes the doublets lighter", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
+assumptions = ["one point, not the whole string; sizes not moved", "masses by charges and the right-moving rule: products that vanish (R12724) are not taken out; taking them out makes the doublets lighter", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces56.md", "agents/opus-5.5-high/scripts/core_forces56.py", "agents/opus-5.5-high/data/core_forces56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12587"
@@ -67466,7 +67466,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12131", "R12667"]
 assumptions = ["by hand and by code", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12721"
@@ -67490,7 +67490,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12720"]
 assumptions = ["by hand, and numerical to 70 digits", "other terms with E G' of five to eight fields not looked at: they weigh 1e-13 or less", "answers the open point of R12667", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12723"
@@ -67502,7 +67502,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12722", "R12663"]
 assumptions = ["exact charges, integer rank 17 of 22", "ordinary matter does not feel the hidden three", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12724"
@@ -67514,7 +67514,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12720"]
 assumptions = ["by hand: the volume of three equal arrows; control in the turned basis", "CORRECTS R12270", "no term left does not follow: a term that survives the turn may still be zero", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12725"
@@ -67573,8 +67573,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12272", "R12724"]
-assumptions = ["estimated masses, unit coefficients", "a second program of the same line gives 8.4 to 10.9 and 6.3 to 8.2 with other margins (R12586)", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
+assumptions = ["estimated masses, unit coefficients", "a second program of the same line gives 8.4 to 10.9 and 6.3 to 8.2 with other margins (R12586)", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-baryon60.md", "agents/opus-5.5-high/scripts/core_baryon60.py", "agents/opus-5.5-high/data/core_baryon60.txt", "agents/opus-5.5-high/data/core_baryon60.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12730"
@@ -67610,7 +67610,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = []
 assumptions = ["one loop; the first statement is exact at tree level", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12821"
@@ -67622,7 +67622,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12820"]
 assumptions = ["shorter form of R10163, no novelty claimed", "the coincidence fades with partners at 1e9 GeV: 5e9 against 7e7 GeV", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12822"
@@ -67634,7 +67634,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R7972", "R8177"]
 assumptions = ["82 have no zero found, which does not prove that they are not zero", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12823"
@@ -67669,8 +67669,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12823", "R12824"]
-assumptions = ["one stored vacuum of 35 values, eight draws; with exactly the masses of the point 2.7 to 3.5", "least miss of the working points of M1, M56 and M60, and still a failure; about this point only: R7824 and R7833 are other points of M1 that pass", "one loop, no string thresholds: their size at this point is unknown and could move 1/alpha by several units", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+assumptions = ["one stored vacuum of 35 values, eight draws; with exactly the masses of the point 2.7 to 3.5", "least miss of the working points of M1, M56 and M60, and still a failure; about this point only: R7824 and R7833 are other points of M1 that pass", "one loop, no string thresholds: not known at this point; at the symmetric point they move the miss by at most 0.05 in M1 and 0.2 in M56 (R12944, R12945)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12826"
@@ -67682,7 +67682,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12825"]
 assumptions = ["so it tests nothing; same lesson as R12408 for M56", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12827"
@@ -67706,7 +67706,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12823", "R8171"]
 assumptions = ["sizes of operators with the largest coupling, pessimistic; not full lifetimes", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12829"
@@ -67718,7 +67718,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12407", "R10162"]
 assumptions = ["control", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12830"
@@ -67742,7 +67742,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12400", "R12724"]
 assumptions = ["exact charges; the rule itself by hand", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12841"
@@ -67754,7 +67754,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12404"]
 assumptions = ["980 stay without a rule", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12842"
@@ -67778,7 +67778,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12405", "R12841"]
 assumptions = ["'not zero' is the function to be integrated; the integral is not computed", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12844"
@@ -67790,7 +67790,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12841", "R12406"]
 assumptions = ["CORRECTS section 4 of core-check70, which listed them as allowed", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12845"
@@ -67802,7 +67802,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12843", "R12844"]
 assumptions = ["rank with drawn coefficients tied by the 24 turns; integrals of 11 to 14 fields not computed; an unknown relation could lower it", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12846"
@@ -67826,7 +67826,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12841"]
 assumptions = ["integrals not computed; the limit on m_S does not change", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12848"
@@ -67850,7 +67850,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = []
 assumptions = ["three families and one Higgs pair left out; M51 also counts the broken forces, which push the other way", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12861"
@@ -67862,7 +67862,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12860"]
 assumptions = ["by hand; numbers at one loop, no string thresholds", "so whole extra families never mend the forces", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12862"
@@ -67874,7 +67874,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12860"]
 assumptions = ["NOT run again while integrating; stored output read", "recomputed from the stored pairs by the new test for M1, M43, M56 and M60", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12863"
@@ -67886,7 +67886,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12860"]
 assumptions = ["LOWER BOUNDS by charges only: not the masses that the strings give; no vacuum solved", "M56 is 14th of 15; with a miss of 1 the order of M1 and M51 changes, that of M56 does not", "M1: octet and weak triplet tied; M51 rises to 9.1 if its broken forces sit at the string scale", "one loop, no string thresholds", "NOT run again while integrating; stored output read", "recomputed from the stored pairs by the new test for M43, M56 and M60", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12864"
@@ -67898,7 +67898,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12860"]
 assumptions = ["what the data ask at the string scale", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12865"
@@ -67910,7 +67910,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12860"]
 assumptions = ["one loop, no string thresholds", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-honest.md", "agents/opus-5.5-high/scripts/core_honest.py", "agents/opus-5.5-high/data/core_honest.txt", "agents/opus-5.5-high/data/core_honest.json", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12866"
@@ -67958,7 +67958,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12920"]
 assumptions = ["by hand, one author, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12922"
@@ -67970,7 +67970,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12485", "R12920"]
 assumptions = ["exact lattice", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12923"
@@ -67982,7 +67982,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12922", "R9004"]
 assumptions = ["244 is the known gravity condition of D = 6; it was the check that could fail", "the control in D = 4 compares numbers, not charge by charge", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12924"
@@ -67994,7 +67994,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12922"]
 assumptions = ["exact charges; other fields off", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12925"
@@ -68006,7 +68006,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12923"]
 assumptions = ["WARNING for R12607 and R12608: M56 counted whole steps only; its half steps are not checked", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12926"
@@ -68018,7 +68018,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12924"]
 assumptions = ["which of the three corners holds each field is not decided", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12927"
@@ -68030,7 +68030,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12924", "R12487"]
 assumptions = ["by charges and stored terms", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12928"
@@ -68042,7 +68042,7 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R12927"]
 assumptions = ["necessary, not sufficient: the coefficients change with the size and are not known", "run again while integrating: same output", "one author, one code, unreviewed"]
-evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12929_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R12929"
@@ -68055,3 +68055,99 @@ date = "2026-12-30"
 depends_on = ["R12923", "R12489"]
 assumptions = ["VERDICT, tree level", "the trio alone does not pay the anomalous term: it is a direction, not a vacuum", "broken supersymmetry not looked at", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-m1open.md", "agents/opus-5.5-high/scripts/core_m1open.py", "agents/opus-5.5-high/data/core_m1open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12940"
+title = "One-loop string thresholds of M56 at the symmetric point: Delta/k = -4.96296, -2.76065, -1.60247 for colour, weak and hypercharge (k = 1, 1, 5/3; b = 1, 13, 89/3) and -2.17646, -2.17646, -4.89496, -6.51308 for the hidden SU(2), SU(2), SU(3), SO(8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["exact supersymmetry, no values on", "error below 1e-6", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12941"
+title = "In M56 two thirds of the colour - weak threshold difference (-1.522 of -2.202 in Delta) come from the half turn that leaves the 1/3 plane still; the other sectors follow 0.0680 times the difference of b"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12940", "R6581"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12942"
+title = "Per unit of level the symmetric-point thresholds move colour - weak and colour - hypercharge by -0.030 and +0.013 in 1/alpha in M1 and by -0.175 and -0.267 in M56"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12940", "R7746"]
+assumptions = ["the numbers of M1 are those of R7746, not redone with this program", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12943"
+title = "The program of R12940 gives b = 72, 72, -90 and Delta(E6) - Delta(E8) = 11.0162 for the published Z3 string, and the seven b of M56 agree with its massless fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12940"]
+assumptions = ["control", "the published 11 is read through R6380", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12944"
+title = "At fixed string scale the symmetric-point thresholds cannot change the largest error of 1/alpha by more than 0.054 in M1 and 0.167 in M56, whatever the pair masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12942"]
+assumptions = ["short proof by hand from the numbers; letting the string scale move adds some hundredths", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12945"
+title = "With symmetric-point thresholds and masses within a factor 3 M1 misses the forces by 1.84 to 2.18 and M56 by 4.37 to 4.59 (gauginos at 3 TeV at most, cut 0.5): M1 better by 0.03 to 0.05, M56 worse by 0.16 to 0.20"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12942", "R12825", "R12407"]
+assumptions = ["one loop; the thresholds at the working points, with some thirty values on, are not known", "masses of M56 as in core-check70, without the lighter ones of R12846", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12946"
+title = "Whole steps of the tower of the pair 289 + 297 of M56 push 1/alpha per level by 2, 10, 14 (colour, weak, hypercharge) over 2 pi per e-fold: growth separates colour further"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12607"]
+assumptions = ["half steps not counted; they could change the sign (R12925)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12947"
+title = "Neither M1 nor M56 takes the lead through string thresholds at the symmetric point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12945"]
+assumptions = ["VERDICT", "open at the working points", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]

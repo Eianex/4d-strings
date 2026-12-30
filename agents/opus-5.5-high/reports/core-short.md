@@ -2,6 +2,8 @@
 
 # core-short: ¿es una ley «la operación más corta que trae lo que falta»?
 
+> **Nota del 30 de diciembre de 2026, integración 73.** El múltiplo de tres sobre E₆ aguanta cualquier operación añadida a la izquierda y se pierde con una línea que mueva también la derecha: hay cuerdas con 1, 2 y 4 (R12302, R12304).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11200 a R11212, solo propuestas. Rama `opus-5.5-high/core-short`. Un autor, sin revisar, a nivel árbol. Programa: [core_short.py](../scripts/core_short.py), unos dos minutos; salida en [core_short.txt](../data/core_short.txt).
 
 ## 1. En una página

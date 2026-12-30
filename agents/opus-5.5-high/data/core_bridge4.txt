@@ -1,0 +1,72 @@
+== frame
+A2 systems in D4: 16 | one orbit of W(D4), order 192 : True | Gram of the orthogonal plane: {'[[4, -2], [-2, 4]]'}
+glue: words 64 64 | same label rule in the six blocks: maps 144 by rule {(1, 2, 3): 24, (1, 3, 2): 24, (2, 1, 3): 24, (2, 3, 1): 24, (3, 1, 2): 24, (3, 2, 1): 24} | labels untouched and order (c, f1, fw, fw2, a, b): True
+   sets of four blocks that carry the words (x,x,x,x) up to relabelling (weight-four supports): 15 of 15
+   explicit map: component (a,b,c,f1,fw,fw2) of front-b-43 -> block (4, 5, 0, 1, 2, 3) of M56, nodes e1-e2,e2-e3,e3-e4,e3+e4 ->  [2, 0, 3, 1] (0 centre): isometry, lattice onto lattice
+   blocks with the three-cycle: [0, 1, 4, 5] | plane removed there as spacetime: block {4}
+colour: complement in D4 has Gram [[4, -2], [-2, 4]] | literally the fixed plane of the turn as written: False | Weyl elements of that block (symmetries of the parent, five blocks untouched) that make it so: 12 of 192
+   roots that the turn moves in that block = another A2 | after alignment = the six colour roots
+d norm 4 | blocks where d is not zero: [2, 3, 4, 5]
+A2(2) planes of each block that stay whole in M56 (16 per block; block 5 has one left, its A2 was removed): {0: 16, 1: 16, 2: 0, 3: 0, 4: 0, 5: 1}
+   sets of four blocks with a plane in each: []
+   the daughter meets that plane exactly in A2(2): True | the whole D4 of colour is in the daughter: True
+== axes
+projected roots: {'4/3'} in 6 groups of {3}
+A3 systems in D4: 12 | that contain colour: 3 | each = colour + one axis: [1, 1, 1]
+   axis: phase of the operation ['1/6'] | of its square ['1/3'] | local Y on it, axis/2 = +-Y: False
+   axis: phase of the operation ['1/3'] | of its square ['2/3'] | local Y on it, axis/2 = +-Y: False
+   axis: phase of the operation ['1/2'] | of its square ['0'] | local Y on it, axis/2 = +-Y: True
+Y local norm 1/3 -> k_Y part 2/3
+local phases (in sixths, sign apart) that keep exactly SU(3) x U(1)^2 in a D4: {(1, 1, 2): 6, (1, 2, 3): 12, (2, 2, 2): 2} {'g^2 keeps no axis': 8, 'one axis survives in g^2': 12}
+   three pairs of opposite triples add to zero: True -> the sum rule needs the three axes of D4; an A3 has one axis only
+== hyper
+light fields by their two charges on the plane (with u, v), sector: copies
+    Hu 0 0 0 1
+    Hu 1 7/6 -5/6 2
+    Hu 2 1/3 -2/3 2
+    L or Hd 0 0 0 2
+    L or Hd 2 -5/3 1/3 3
+    L or Hd 2 1/3 -2/3 1
+    L or Hd 3 -1/2 -1/2 2
+    Q 2 1/3 1/3 3
+    anti-d 0 -1 0 1
+    anti-d 0 0 -2 2
+    d 0 1 0 2
+    d 0 2 -2 1
+    d 2 -2/3 1/3 3
+    e 2 4/3 1/3 3
+    neutral 0 -1 2 1
+    neutral 0 0 0 15
+    neutral 1 -5/6 1/6 6
+    neutral 1 1/6 7/6 2
+    neutral 1 7/6 -5/6 8
+    neutral 2 -2/3 4/3 26
+    neutral 2 1/3 -2/3 62
+    neutral 2 4/3 1/3 3
+    neutral 3 -1/2 -1/2 10
+    neutral 3 1/2 1/2 6
+    u 2 -2/3 1/3 3
+hypercharges with the charges of Q, u, e : free directions 6 | of them seen on the plane: 2
+hypercharges with the charges of Q, u, e and all d, anti-d : free directions 3 | of them seen on the plane: 0
+hypercharges with the charges of Q, u, e, d, anti-d and all doublets : free directions 1 | of them seen on the plane: 0
+shortest hypercharge for Q, u, e alone: k_Y = 5/3 | equal to the stored one: True
+   its part in the colour block (products): 0 0 -1/3 -1/3
+== level
+gluons left by the literal cycle of three colours, with any of 216 sets of phases: {np.int64(2): 216}
+gluons left by the cycle of three blocks: 8 | level = sum of the three = 3
+   level 1 : colour faces and cost {1: '0', 3: '1/3'}
+   level 3 : colour faces and cost {1: '0', 3: '2/9', 8: '1/2', 6: '5/9', 15: '8/9', 10: '1'}
+whole charges: W^2 = k_Y/2 + 2 k_3/3 + k_2/2 even.  (k_3, k_2): k_Y
+    (1, 1) ['5/3', '17/3', '29/3', '41/3']
+    (3, 1) ['3', '7', '11']
+    (3, 3) ['1', '5', '9']
+levels (k3, k2, kY) = 1 1 5/3 : kinds with whole free charge that can be massless, Y >= 0 (faces of colour, of the weak force, Y): 7 ('3', 1, '2/3') ('3', 2, '1/6') ('anti-3', 1, '1/3') ('anti-3', 2, '5/6') (1, 1, '0') (1, 1, '1') (1, 2, '1/2')
+levels (k3, k2, kY) = 3 1 5/3 : kinds with whole free charge that can be massless, Y >= 0 (faces of colour, of the weak force, Y): 14 ('10', 1, '0') ('3', 1, '2/3') ('3', 2, '1/6') ('6', 1, '2/3') ('6', 2, '1/6') ('anti-15', 1, '1/3') ('anti-3', 1, '1/3') ('anti-3', 2, '5/6') ('anti-6', 1, '1/3') (1, 1, '0') (1, 1, '1') (1, 2, '1/2') (8, 1, '0') (8, 2, '1/2')
+levels (k3, k2, kY) = 3 1 3 : kinds with whole free charge that can be massless, Y >= 0 (faces of colour, of the weak force, Y): 18 ('10', 1, '0') ('3', 1, '2/3') ('3', 2, '1/6') ('3', 2, '7/6') ('6', 1, '2/3') ('6', 2, '1/6') ('anti-15', 1, '1/3') ('anti-3', 1, '1/3') ('anti-3', 1, '4/3') ('anti-3', 2, '5/6') ('anti-6', 1, '1/3') (1, 1, '0') (1, 1, '1') (1, 2, '1/2') (1, 2, '3/2') (8, 1, '0') (8, 1, '1') (8, 2, '1/2')
+levels (k3, k2, kY) = 3 3 5 : kinds with whole free charge that can be massless, Y >= 0 (faces of colour, of the weak force, Y): 33 ('10', 1, '0') ('15', 1, '2/3') ('3', 1, '2/3') ('3', 1, '5/3') ('3', 2, '1/6') ('3', 2, '7/6') ('3', 3, '2/3') ('3', 4, '1/6') ('6', 1, '2/3') ('6', 2, '1/6') ('6', 2, '7/6') ('anti-15', 1, '1/3') ('anti-3', 1, '1/3') ('anti-3', 1, '4/3') ('anti-3', 2, '5/6') ('anti-3', 3, '1/3') ('anti-3', 3, '4/3') ('anti-6', 1, '1/3') ('anti-6', 1, '4/3') ('anti-6', 2, '5/6') ('anti-6', 3, '1/3') (1, 1, '0') (1, 1, '1') (1, 1, '2') (1, 2, '1/2') (1, 2, '3/2') (1, 3, '0') (1, 3, '1') (1, 4, '1/2') (8, 1, '0') (8, 1, '1') (8, 2, '1/2') (8, 3, '0')
+    known particles k3/k2 = 1 : colour and weak meet at log10(E/GeV) = 17.0
+    known particles k3/k2 = 3 : colour and weak meet at log10(E/GeV) = never above M_Z
+    with superpartners k3/k2 = 1 : colour and weak meet at log10(E/GeV) = 16.4
+    with superpartners k3/k2 = 3 : colour and weak meet at log10(E/GeV) = 38.5
+three blocks in a cycle: symmetries of the glue, by order of what they do to the classes of the three blocks that stay: {(1, 3, 3): 1, (3, 1, 3): 1, (3, 3, 1): 1}
+   left vacuum: -1 + 4 planes (three blocks) = -5/9 | with one plane in each of two of the blocks that stay = -1/3 | order-three right turn asks a multiple of 1/3

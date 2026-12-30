@@ -861,3 +861,7 @@ Corregido el 28 de diciembre: al primero le contábamos cinco. Faltaban igualdad
 @jcaidos|jfijo|vacuum|X|C|Cuatro equilibrios guardados que caen al contar clase y carga juntas|F73D172E8E3C, 0F40EF42D72E, 3F54F075AE7B y 36ABA3070535|28 dic|agents/opus-5.5-high/reports/relations-9.md; R9327; agents/opus-5.5-high/reports/relations-7.md; R9126
 Descartados: en los cuatro hay partículas de más que no pueden tener masa.
 Caen esos equilibrios, no los modelos enteros. Es el mismo error de cuenta que tumbó el contenido 56. De los revisados solo pasa FC476E787E1E, que tiene las fuerzas lejos.
+
+@marcam1|x551D40|condition|A|C|La marca del tercer paso en M1|31 quarks y leptones con mano: 11 marcan cero; con cinco cuentas, ninguno de 264|30 dic|agents/opus-5.5-high/reports/core-m1mark.md; R14360-R14366; notes/e6-transposition-331.md
+Apartada: M1 la lleva solo en parte, y no sirve para limitar masas ni protón.
+Las cinco cuentas de tres en tres son fases de las fuerzas de más, fuera del color, la débil y la hipercarga. No prohíben nada que las cargas dejen pasar. En los puntos guardados los campos encendidos las borran todas y solo queda la paridad de materia. M1 ilustra el tercer paso; no lo explica. Leído en la lista guardada de 272 campos y 959 choques. Un autor.

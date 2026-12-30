@@ -8979,7 +8979,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - **Filtro para cuerdas nuevas (R12113):** una raíz rota de fase 1/2 que une Q, d con L, e. La tienen M56 y M38; no la tienen las 70, con M58 y M59, ni la hija 110. Condición necesaria.
 - **Veredicto (R12114):** «cargas y familias salen de las dos partes» es propiedad de M56 y M38, no ley. **CORRECCIÓN a `core-second2` §11.**
 
-## 481. Las 70 cuerdas con un solo up pesado: ninguna supera a M56 (R11900 a R11911), corregido en 583
+## 481. Las 70 cuerdas con un solo up pesado: ninguna supera a M56 (R11900 a R11911), corregido en 583 y 592
 
 `core_filter70.py`. Simetrías de orden 2 y 3 iguales para las familias, coeficientes 1, un lazo, límite del error 0,5.
 
@@ -10146,7 +10146,7 @@ Informe `core-signcount.md`; programa repetido, 16 de 16. *Un lazo, un autor.*
 
 s = N_f − N_b. Con campos periódicos y energía del mundo abierto despreciable, s > 0 empuja a abrir en cualquier D (conocido). SO(16) × SO(16): +2112; partículas conocidas en 4D: +60 o +66. Mismo signo. La energía del mundo abierto suele ganar y cambia de sentido según la intensidad que se sujete; los campos de los puntos fijos no notan el tamaño. 610 cierra, M50 depende, M52 no nota nada. Quinto intento de causa que falla; no prueba que ninguna energía de vacío pueda distinguir seis de tres.
 
-## 579. La cadena de R11480, deducida otra vez (R14260 a R14264, R14267)
+## 579. La cadena de R11480, deducida otra vez (R14260 a R14264, R14267), corregida en 588: el orden ocho cae siempre
 
 Informe `core-review8.md`; programa repetido, misma salida. *Misma línea y mismo modelo, derivación guardada antes de abrir las demostraciones: no es una revisión de fuera.*
 
@@ -10190,7 +10190,7 @@ Informe `core-equal3.md`; las tres partes del programa repetidas, misma salida. 
 - Tres dobletes Q ligeros = tres planos, con una simetría exacta hoy que los cambie: excluido por las mezclas.
 - E₈ sin líneas, a nivel 1: 0, 9 o 18 Q de los planos, nunca 3. En 26 lecturas de 14 cuerdas guardadas, Q sale de los planos en 8 y ninguna familia entera.
 
-## 583. Protón, tres familias y un reloj múltiplo de tres; corrección a core_filter70 (R14240 a R14250)
+## 583. Protón, tres familias y un reloj múltiplo de tres; corrección a core_filter70 (R14240 a R14250), completada en 592
 
 Informe `core-protonthree.md`; programa repetido entero, con las 81 lecturas, misma salida. *Un autor. El argumento central es conocido: arXiv:2204.01741, arXiv:2206.04482.*
 
@@ -10209,9 +10209,104 @@ Informe `core-ratio11.md`. *Un autor, un generador de integrandos. Repetidas `re
 - B / r9 = −0,83 ± 0,06 con otro muestreo: B = −0,25 ± 0,02, distinto de cero.
 - Los puntos de M1 aguantan nueve campos y caen con diez. El número de (3 · 48 · 52 · 61.1 · 109 · 104)² *sí* se puede calcular, contra lo que decía `core-dpair`; no se ha hecho. Pruebas de equilibrio de M1 paradas aquí.
 
+## 585. Los dos lados de la cuerda, desde el gravitón (R14380 a R14391, R14460 a R14468)
+
+Informes `core-spinrule.md` y `core-review11.md`; programas repetidos, misma salida (la de `core_review11.py` se guarda aquí por primera vez). *Un autor; lectura hostil de la misma línea y cinco avisos de Astra (suyos), que se mantienen.*
+
+- **Regla de un lado**, con a el coste (la energía que hay que compensar), k el nivel del espín propio, c el contenido y κ ≥ 0 el nivel de una corriente interna neutra del empujón: [A¹, A²] = −2 (N − a) J¹² sobre un oscilador da (c/12 + k + κ − 2) n³ − (c/12 − 2a) n = 0 para todo n. Luego **c = 24a** y **2a + k + κ = 2**.
+- **CORRECCIÓN al informe `core-spinrule`:** «2a + k = 2» no sale de la relatividad sola. Contraejemplo de álgebra libre: c = 12, a = 1/2, k = 0, κ = 1, exacto hasta nivel 3 (R14461).
+- **Con el gravitón.** s² ≤ k (2 − k − κ) ≤ 1: una unidad por lado, sin repartos 2 + 0 ni 3/2 + 1/2 (R14462). s = 1 pide 1/(2a) ≤ k ≤ 2 − 2a, es decir (2a − 1)² ≤ 0. Quedan (a, k, c) = (1, 0, 24) y (1/2, 1, 12), con κ = 0 (R14463).
+- Contenidos 18, 8, 6, 24/5 y 4: caen. Fraccionarias, a = 2/(K + 2): 1 − 2ak = (K − 2)²/(K + 2)²; solo K = 2.
+- **Vacío proyectado:** se arregla con un primario físico y un oscilador del otro lado como espectador; idea de Astra (R14464).
+- **D = 4, supercorriente (R14387).** El hueco, visto por Astra: ψ^±χ con χ fermión neutro. Los términos lineales en α, (1/n)[Lₙ, R⁻₀] = −[Jₙ, R⁻₀], dan x n/2 = y para todo n, luego x = y = 0 (R14465). Queda una sola G real con GG ~ 2T sobre el interior de contenido 9 (R14466). A mano, solo D = 4.
+- **Sin gravitón, D = 4 está menos atado:** toda la región 2a + k ≤ 2 queda sin excluir (R14386).
+- **Impuesto:** cerrada, débil, plano, gravitón suyo, normas positivas, un vacío, y giros y empujones como corrientes locales de cada lado. Lo último es lo más débil (R14467).
+- **No sale:** D = 4, el 1/6 ni los primos 2 y 3. 26 y 10 son topes y de libro.
+
+## 586. Lo que lee el axión del gravitón: 24 − 12 (R14320 a R14329)
+
+Informe `core-seen24.md`; programa repetido, misma salida. *Argumento físico con álgebra exacta, un autor.*
+
+- c_L − c_R = 12 (k_R − k_L) = 12 en toda heterótica débil, con cualquier interior, con o sin supersimetría. Vale si ningún interior lleva corriente de empujón (R14389).
+- Con «el gravitón es la primera vibración» y un lado sin espín: 24 − 12k ≥ 12/k, (k − 1)² ≤ 0. Rango ≤ 26 − D para las fuerzas que ese axión siente con el signo izquierdo. La sección 585 quita la hipótesis del lado sin espín, a cambio de la local.
+- Con 16 supercargas ya estaba publicado: arXiv:1912.06144. En D = 4 con N = 1, arXiv:2210.10797; de ahí el contraejemplo de otras líneas de axión.
+- En las cargas: c_L − c_R = 3/r, 12 en 30 de 31 cuerdas de la clase de M50; la otra tiene suma nula y no se lee.
+- No medible: luz 0,56° y solo niveles; ondas 10⁻¹⁰¹; Gμ = 8 · 10⁻⁴ frente a 1,1 · 10⁻⁷. No distingue D.
+
+## 587. Los tres pasos en la lengua del coste (R14440 a R14447)
+
+Informe `core-mattercost.md`; programa repetido, misma salida. *Un autor, nivel árbol, campos internos libres.*
+
+- Con n planos internos, un estado de clase c deja c (n − c)/(2n) fuera del espín y de la carga común; la materia paga 1/(2n) entre los dos, sea bosón o fermión: 1/2, 1/4, 1/6, 1/8 en D = 8, 6, 4, 2.
+- **Hipótesis V:** los tres giros derechos de cada operación suman un entero, con signos adecuados. Con V y D = 4, todo fermión sin masa de una sola mano paga 1/8 + 1/24 = 1/6, sin supersimetría en el espacio. M50: 1440 de 1440. **Precisa R10909.** Sin V falla: media vuelta en tres planos, 1/8 (R14446).
+- Tres planos salen de «hay fuerzas» y «materia distinta de antimateria a igual mano», con V y D par (R14442).
+- **Aviso:** 24 × 1/6 = 4 es comprobación, no causa; 24 × 1/4 = 6 también acierta en D = 6 (R14444). 1/48 = 1/72 + 1/144 es una igualdad de números.
+- **El −1/6 izquierdo y el 1/6 derecho son distintos (R14445):** 77 cuerdas sin el primero pagan el segundo; una de D = 6 tiene el primero y su materia paga 1/4.
+
+## 588. El orden ocho cae: un recuento tiene que ser entero (R14340 a R14343)
+
+Informe `core-review9.md`; programa repetido, misma salida. *Revisión de R8399, de Astra (issue #1189), con derivación propia guardada antes.*
+
+- Lleno el techo, la traza izquierda es η(4τ)²/η(8τ)⁴ y su transformada da 16. Los planos derechos dan ∏ 2 sen(πt): 32√2 con (1, 1, 1)/4 y 64√2 con (1, 2, 2)/4. No son enteros. Orden 2 × 3: 108.
+- **CORRECCIÓN a R11480, R14260 y a la sección 579:** «toro girado igual en los dos lados» sobra. Los tres planos iguales pasan a deducirse de las cinco frases. R11328 y R14261 quedan como controles.
+- Con orden 8 exacto a la derecha solo (1, 2, 3)/8 da entero, 32; con orden 9, solo (1, 2, 4)/9, 27. La cuerda guardada de orden 8 incumple solo Paso propio.
+- No elige entre la media vuelta y el tercio, ni da causa a Cero.
+
+## 589. La cota, para cualquier orden (R14420 a R14426)
+
+Informe `core-review10.md`; programa repetido, misma salida. *Segunda deducción de la misma línea.*
+
+- (D − 2) ψ(N)/24 = 1 − Σ φ(mcd(c, N/c)) w_c E_c − Z, con Z ≥ 0. **H1:** una operación gira toda dirección interna derecha. **H2 (Cero):** ninguna clase girada empieza bajo cero a la izquierda.
+- **CORRECCIÓN a R11285:** actuar a la derecha con todo su orden sobra para la cota; hace falta en R11480. Que los bloques cierren salvo fases se deduce con bosones libres y H1.
+- Igualdad: todas las clases en cero *y* Z = 0. Traza única: 24, −8, +1. Los órdenes 7 (−1/2) y 11 (−1/5) no llegan. **Añadido a R11290.**
+- **PRECISIÓN a R11367:** las maneras se multiplican en una operación de orden compuesto, no entre operaciones. El signo y dos medias vueltas darían 24/27 y tienen dos direcciones.
+- «Sin taquión» no sustituye a Cero: vuelve D = 6. La cota y «contenido = 24 × coste» son dos enunciados distintos (R14425).
+
+## 590. Tres familias y tres planos, con dos medias vueltas (R14400 a R14409)
+
+Informe `core-planefam.md`; programa repetido, misma salida. *Un autor, nivel árbol.*
+
+- Si toda operación añadida solo pone signos, cada clase da 0 o ± una potencia de 2. Sin espejos netos, 3 = 1 + 1 + 1 o 2 + 1 + 0. No cubre los cuartos de vuelta de los modelos de tipo estándar.
+- Contraejemplo a «una por plano»: arXiv:0911.4905, 2 + 1 + 0. En la clase de hep-th/0606144 con signos al azar, 12,0 % con tres familias; de ellas, 87 % 2 + 1 + 0 y 11 % 1 + 1 + 1.
+- **A mano:** si una simetría pasa los tres planos en círculo sin tocar nuestras cargas, toda familia neta va de tres en tres, con cualquier red (R14403). Falta saber si cabe con solo nuestras fuerzas.
+- Masas up a primer orden en razón c₁ : c₂ : c₃, las partes del Higgs ligero: una pesada, permitida y no forzada. Las mezclas piden valores en dos de las tres clases giradas; con 2 + 1 + 0 basta una.
+- n(n − 1)/2 = n solo si n = 3: no es una fórmula en D. **Tres familias no eligen entre los dos caminos.**
+
+## 591. Los primos de todas las heteróticas juntas no son los de la operación (R14300 a R14305)
+
+Informe `core-torsion.md`; programa repetido, misma salida. *Descansa en la conjetura de Segal, Stolz y Teichner.*
+
+- Las formas modulares topológicas solo tienen torsión de 2 y de 3, por los toros con 4 y 6 giros propios; de ahí sale también el 24 de una vibración. El orden de la operación es otra cosa: el resto de tres de D = 10 lo lleva SO(16) × SO(16), de orden dos. D = 4: TMF²⁶ = 0.
+- En D = 4, para una carga entera, Σ Q = 12 N y Σ Q³ = 3 v² N: Green y Schwarz con acoplo entero. Exacto en 11 754 cargas de M50. No pide familias ni tercios. **Cerrado como causa del tercio.**
+
+## 592. M1 lleva la marca del tres solo en parte; core_filter70 corregido (R14360 a R14368)
+
+Informe `core-m1mark.md`. *Un autor, lista guardada de 272 campos y 959 acoplos. Repetido `core_m1mark.py`, misma salida; las 82 lecturas de `core_filter70.py`, no: leídos los recuentos guardados.*
+
+- La hipótesis de R14165 se cumple en M1. En el plano 3 llevan resto 0 once de los 31 Q, u, d, L y e con mano. Con cinco cuentas de tres, ninguna de las 264 componentes con mano queda en cero; con una sola siempre se escapa alguna, con dos no.
+- Las cinco son fases de las fuerzas de fuera de color, débil e Y. No prohíben nada que las cargas dejen pasar. En P1, P2 y otros nueve puntos los valores generan los 243 restos: solo queda la paridad de materia. La media vuelta da un signo, no un reloj de cuatro.
+- **CORRECCIÓN a las secciones 481 y 583.** `core_filter70.py` tenía dos fallos: un doblete real consigo mismo, y una prueba de masas que olvidaba el reloj. El segundo *sí* toca a las trialidades. Pasan por alguna protección 6 cuerdas, no 21 (lecturas 23, 45, 49, 60, 62 y 78); con toda pareja pesada, 23, 45 y 49, que no tenían punto común de D y F. **Todo el filtro: ninguna de 70.**
+- M59: pesan 14 de 16 dobletes de carga 1/2. Lecturas 3 y 34: 6 de 8. M58: 10 de 12. M59 sigue en reserva, sin protección completa del protón. M56 no cambia.
+
+## 593. La cadena entera, de la gravedad a D = 4: falta una junta (R14500 a R14508)
+
+Informe `core-whole.md`. *Un autor, a mano, sin programa. Leído por Astra (suyo): la parte de anomalías es correcta; una junta no está justificada. Se trabaja en `core-joints`.*
+
+- **Flechas:** poco → energías separadas y un vacío; empujones locales y gravitón → lados de la sección 585; n ≤ 24, y n ≤ 8 con un lado de 12; quark de espín 1/2 → D ≤ 10; D impar, sin mano; 10 y 6, antipartícula de igual mano; 8, color³ × débil² sin pagar; 3 y 2, sin gravitón de giro 2. Queda D = 4.
+- **Encajan exactos los contenidos:** 24 − n = 26 − D y 12 − 3n/2 = 15 − 3D/2.
+- **Junta abierta (R14501, conjetura).** D = 8 sin supersimetría de superficie: queda contenido 3 y sitio 1/2 − 3/8 = 1/8. Si cada portador del lado de 12 es un fermión libre, caben 6 y el color tiene 8; el doblete débil cuesta 3/16. **Lo que falla:** «cuesta 1/2, luego es un fermión libre». Control de Astra dentro de contenido 3: SU(2) de nivel 10 × Ising, h = 6/12 y 5/2 + 1/2 = 3. No es una cuerda rival. También falta escribir la involución del color con dos lados de 12.
+- **Sí se sostiene, con 24 y 12:** un solo campo B, que siente el color con nivel positivo; con color equilibrado no puede pagar color³ × débil² (R14502). Astra rehízo las trazas.
+- **La frase necesita dentro** color equilibrado (H5), con mano solo 3 y 3̄ (H6), y fuerza débil sin romper, descontadas las parejas espejo (H8).
+- **Impuesto:** cerrada, débil a toda distancia y local. «Local» quiere ocupar el sitio de «la supercuerda, con su 24 y su 12»; mientras R14501 esté abierta, en D = 8 no lo ocupa. R13000, con la supercuerda puesta, no cambia.
+- **La refuta** una cuerda con todo eso en D = 8, o un tercer lado con gravitón. Ningún experimento prueba la implicación.
+- **No dice** nada de 1/72, 1/144, los primos de la operación, tres familias, tamaños ni masas. Une los quarks con D = 4; no explica el 4.
+- *Conjetura, R14508:* con D ≥ 6 el gravitón parece no hacer falta para el 4.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-torsion` (R14300 a R14319), qué comparten todas las cuerdas cerradas con un lado con espín, y si solo conoce el 2 y el 3; `core-seen24` (R14320 a R14339), si un observador en cuatro dimensiones puede encontrar el 24. Repaso: `core-review9` (R14340 a R14359), la propuesta de Astra sobre el orden 8 (R8399, suya; sección 579). M1: `core-m1mark` (R14360 a R14379), si su materia lleva la marca del tercer paso. **(Comprobación)** Corregir `lists` y `lost` de `core_filter70.py` y repetir las 81 lecturas (sección 583). **(Fundamentos, revisión externa)** Las demostraciones de `core-review8.md`, `core-fourhours.md` 2.4 y 4.3 y `core-protonthree.md` 2 y 5. No buscar el tercio en otra propiedad observada, ni otra frase sobre comienzos de energía. Aparcados: el número del cuadrado con 104 y más órdenes de M1, `core-tan1` y `core-leftover`.
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-local` (R14520 a R14539), si la unión local de dos cuerdas obliga a que el giro propio sea una corriente de cada lado (sección 585, R14467); `core-joints` (R14580 a R14599), la junta que falta en la cadena entera (sección 593, R14501); `core-mustsee` (R14540 a R14559) y `core-round` (R14560 a R14579). `core-tetra` (R14480 a R14494) está acabado y espera a la próxima integración. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). Para el 4, mirar el interior de contenido 9, no los lados. **(Fundamentos, corta)** Un segundo lector para la prueba de R14441 cuando la izquierda también gira. **(Medias vueltas, a mano)** ¿Se llega a nuestras fuerzas sin distinguir los tres planos, con una familia en cada uno? No seguir por el orden ocho, la cota, la marca de M1, los primos de todas las cuerdas ni el 1/6 como causa. Aparcados: `core-tan1` y `core-leftover`.
+
+Anteriores (30 de diciembre, vigesimotercera entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-torsion` (R14300 a R14319), qué comparten todas las cuerdas cerradas con un lado con espín, y si solo conoce el 2 y el 3; `core-seen24` (R14320 a R14339), si un observador en cuatro dimensiones puede encontrar el 24. Repaso: `core-review9` (R14340 a R14359), la propuesta de Astra sobre el orden 8 (R8399, suya; sección 579). M1: `core-m1mark` (R14360 a R14379), si su materia lleva la marca del tercer paso. **(Comprobación)** Corregir `lists` y `lost` de `core_filter70.py` y repetir las 81 lecturas (sección 583). **(Fundamentos, revisión externa)** Las demostraciones de `core-review8.md`, `core-fourhours.md` 2.4 y 4.3 y `core-protonthree.md` 2 y 5. No buscar el tercio en otra propiedad observada, ni otra frase sobre comienzos de energía. Aparcados: el número del cuadrado con 104 y más órdenes de M1, `core-tan1` y `core-leftover`.
 
 Anteriores (30 de diciembre, vigesimosegunda entrada):  **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-fourhours` (R14200 a R14219), reloj de tres o de cuatro (sección 575), y `core-allzero` (R14220 a R14239). M1: `core-ratio11` (R13900 a R13919), el grupo de once campos de la sección 564. **(Fundamentos, corta)** En la lista guardada de los 272 campos de M1, el resto módulo 3 del plano 3 de Q, u, d, L y e: una tabla, sin acoplos nuevos (sección 576). **(Fundamentos)** Una razón para que las direcciones quietas llenen el techo 24/ψ. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md`, `core-samethree.md`, `core-otherthree.md` y `core-review7.md`. No seguir por la suma de fermiones menos bosones ni por la unión de gravedad y fuerzas. **(M1)** Aparcados, sin resultados: `core-tan1` y `core-leftover`.
 

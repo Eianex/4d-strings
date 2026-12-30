@@ -2,6 +2,8 @@
 
 # core-chain: la ley 26 → 10 → 4 dicha una sola vez
 
+> **Nota del 30 de diciembre de 2026, integración 89.** **CORRECCIÓN a la nota de la integración 88:** el orden 8 cae para cualquier lado izquierdo, sin suponer el toro girado igual (R8399, de Astra; R14340, R14343). Los tres planos iguales se deducen de las cinco frases.
+
 > **Nota del 30 de diciembre de 2026, integración 88.** Deducida otra vez por la misma línea (`core-review8`, R14260): se mantiene con hipótesis. **Faltaba una:** el orden 8 llena el sitio, 2 × 12 = 24, y solo se excluye si el toro gira igual en los dos lados. D no cambia. Ninguna de las cinco frases sobra (R14262), y la más débil es la de «nada bajo cero».
 
 > **Nota del 30 de diciembre de 2026, integración 84.** «Una D impar deja una dirección interna quieta» vale con **una** operación; con varias se llega a D = 3 (R11822). D = 2 cae solo por el argumento de la mano, y R12520 cubre de 3 a 10. Hay que decir las dos cosas juntas.

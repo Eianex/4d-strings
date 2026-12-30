@@ -1,0 +1,13 @@
+left-handed Weyl fermions: 896 (published table: 896)
+states without their mirror under the forces SU(6)^2 x SU(2)^4: 0
+SU(2) (0, 1) doublets: 118  highest charge: 1
+SU(2) (0, -1) doublets: 136  highest charge: 1
+SU(2) (8, 1) doublets: 118  highest charge: 1
+SU(2) (8, -1) doublets: 136  highest charge: 1
+SU(6) 0 cubic anomaly (must be 0): 0
+SU(6) 8 cubic anomaly (must be 0): 0
+whole charges tried: 11754  sum Q not a multiple of 12: 0  sum Q^3 != 3 v^2 N: 0
+|N| found: {0: 4547, 9: 1980, 18: 4558, 27: 660, 36: 9}  gcd: 9
+U(1) of block 0 : sum Q = -216  sum Q x index per force: {"('SU6', 0, 0, 1)": '-18', "('SU2', 0, 1)": '-18', "('SU2', 0, -1)": '-18', "('SU6', 8, 0, 1)": '-18', "('SU2', 8, 1)": '-18', "('SU2', 8, -1)": '-18'}
+U(1) of block 8 : sum Q = -216  sum Q x index per force: {"('SU6', 0, 0, 1)": '-18', "('SU2', 0, 1)": '-18', "('SU2', 0, -1)": '-18', "('SU6', 8, 0, 1)": '-18', "('SU2', 8, 1)": '-18', "('SU2', 8, -1)": '-18'}
+D up to 26 with a part of three in TMF^(22+D): [10, 13, 20, 23]

@@ -9566,6 +9566,13 @@ Error en 1/α; se admite 0,5.
 - R12990 queda limitado a cargas con portador sin masa a primer orden. R8220, R8300, R12522 y R12780 no cambian.
 - Se toma de la literatura y de R8340 que la cuerda cerrada paga con un solo campo de dos índices. La mano se midió en 4D: la frase une dos hechos, no explica el 4.
 
+**Revisión interna (R13080 a R13086, `core_review2.py`, informe `core-review2.md`).** Otro agente de la misma línea y modelo; derivación propia anterior a la lectura. La frase aguanta: *deducida bajo H1 a H8*.
+
+- Impuestas: H1, mundo plano, uniforme, sin bordes, dilatón constante; H2, primer orden y un juego de compañeros de espín; H3, quarks y fuerzas son estados de la cuerda cerrada; H4, interior unitario, energías separadas, un vacío.
+- Observadas en 4D: H5, igual número de quarks y antiquarks zurdos; H6, con mano solo 3 y 3̄; H7, la débil es SU(2). Lectura: H8, fase sin romper y sin parejas espejo.
+- D = 12: tr C³ tr W² (tr C² + tr W² − p₁) / 288, pagable con niveles 1 y 1. Solo lo quita D ≤ 10 (R13082).
+- R8340 no usa la supersimetría del espacio (R13084).
+
 ## 522. La fuerza débil se observa (R12980 a R12988)
 
 - En D = 4, sin fuerza débil: 12 piezas, (Q, X) = (1, 1/2), (−1, 1/2), (−1, −1/2), (1, −1/2). Es el mínimo por Σ cubos = −3 (a₁ + a₂)(a₁ + b₁)(a₂ + b₁).
@@ -9616,7 +9623,7 @@ Error en 1/α; se admite 0,5.
 
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-review2`: un lector hostil de la frase de la sección 521. `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque la frase de la sección 521, empezando por la tabla del apartado 4 de `core-sentence`. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
+**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-m1law`: ¿se cuenta la ley igual con M1 que con M56? `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque solo H3 y H4 de la sección 521. La frase no se toca sin contraejemplo. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
 
 Anteriores (30 de diciembre, decimotercera entrada): **Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 

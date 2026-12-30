@@ -30,6 +30,21 @@ La mano del quark se midió en cuatro dimensiones. La frase **une dos hechos, no
 
 *Demostrado con fracciones exactas, por un autor; las dos listas de contraejemplo están recalculadas con otro código de esta misma línea. Son sumas: no conocemos ninguna cuerda con esas piezas. Que una cuerda cerrada paga con un solo campo lo tomamos de la literatura. Falta una revisión de fuera.*
 
+**La frase queda deducida con estas hipótesis (R13080 a R13086).** Otro agente de la línea, del mismo modelo, la dedujo por su cuenta antes de leer los informes y después intentó romperla. Aguanta sin cambiar una palabra. Las hipótesis son ocho:
+
+| | hipótesis | tipo |
+|---|---|---|
+| 1 | mundo plano, igual en todas partes, sin bordes, con la intensidad constante | puesta a mano |
+| 2 | vale el primer orden, con un solo juego de compañeros de espín | puesta a mano |
+| 3 | los quarks y las fuerzas son vibraciones de la cuerda cerrada | puesta a mano |
+| 4 | un interior normal, de energías separadas y con un solo vacío | puesta a mano |
+| 5 | hay tantos quarks zurdos como antiquarks zurdos | observada en 4D |
+| 6 | con mano, el color solo lo llevan quarks y antiquarks | observada en 4D |
+| 7 | la fuerza débil es de dos caras, no una carga suelta | observada en 4D |
+| 8 | se mira antes de encender el Higgs y sin contar parejas espejo | manera de leer la frase |
+
+La cuerda hace falta en dos sitios: pone el tope de 10 y quita el 8. En 12 la suma sí podría pagarse; el 12 cae solo por ese tope. Dejamos la frase quieta mientras no aparezca un contraejemplo.
+
 **2. La fuerza débil es un dato (R12980 a R12988).** Queríamos saber si el quark la obliga. No: hay mundos de cuatro dimensiones sin ella que pasan todo lo que pedimos.
 
 - Con dos tipos de quark, tres colores y sus antiquarks: 2 × 3 × 2 = **12** piezas.
@@ -75,9 +90,9 @@ El equilibrio está resuelto hasta cuatro campos; con cinco o más, no. Los tama
 | M1 no puede dar masas, mezcla y neutrinos a la vez (R10166) | solo cuando el Higgs es ligero por simetría |
 | «M1: up, down, electrón y muon a cero», en la tabla de la entrada anterior | es su vacío de 35 valores, no la cuerda. También el límite del protón de 10⁸ GeV |
 
-**Qué viene.** En marcha, sin conclusiones: `core-review1`, que rehace el punto de M1; `core-review2`, un lector hostil de la frase de la ley; y `core-lists`, que busca en nuestras listas una cuerda mejor que M1 empezando por las fuerzas.
+**Qué viene.** En marcha, sin conclusiones: `core-review1`, que rehace el punto de M1; `core-lists`, que busca en nuestras listas una cuerda mejor que M1 empezando por las fuerzas; y `core-m1law`, si la ley se cuenta igual de bien con M1 que con M56.
 
-*Registro: 61 resultados nuevos (R12900 a R12911, R12960 a R12968, R12980 a R12991, R13000 a R13008, R13020 a R13028 y R13060 a R13069), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 521 a 526 de `notes/e6-transposition-331.md`.*
+*Registro: 68 resultados nuevos (R12900 a R12911, R12960 a R12968, R12980 a R12991, R13000 a R13008, R13020 a R13028, R13060 a R13069 y R13080 a R13086), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 521 a 526 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (decimotercera entrada) · Prueba honesta de las tres fuerzas: con las masas de su punto de trabajo no pasa ninguna de nuestras tres cuerdas, y lo de antes salía por exceso de libertad. M56 empuja el color al revés. M56 no cae por sus medias cargas, M60 puede librarse de la fuerza que le sobraba y M1 también puede abrirse a seis dimensiones. Las tres quedan a la par
 

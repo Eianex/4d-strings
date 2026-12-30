@@ -68665,7 +68665,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R8380", "R12520", "R12780", "R13001", "R13002", "R13006"]
-assumptions = ["a link with data measured in four dimensions, not an explanation of the 4", "IMPOSED: closed string, weak coupling, one set of partners per side at most, flat uniform lasting space, separate inner energies", "that a closed string pays with one two-form is taken from the literature and R8340, not proved again", "FIRST FAILURE: no string with a lasting world is shown", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 79: for open strings on a flat inner plane or its quotient by a rotation 'closed' can be replaced by 'lasting' (R13020); elsewhere it stays imposed"]
+assumptions = ["a link with data measured in four dimensions, not an explanation of the 4", "IMPOSED: closed string, weak coupling, one set of partners per side at most, flat uniform lasting space, separate inner energies", "that a closed string pays with one two-form is taken from the literature and R8340, not proved again", "FIRST FAILURE: no string with a lasting world is shown", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 79: for open strings on a flat inner plane or its quotient by a rotation 'closed' can be replaced by 'lasting' (R13020); elsewhere it stays imposed", "2026-12-30, integration 79: reviewed by a hostile reader of the same line (R13080): holds as worded, 'deduced under H1 to H8'"]
 evidence = ["agents/opus-5.5-high/reports/core-sentence.md", "agents/opus-5.5-high/scripts/core_sentence.py", "agents/opus-5.5-high/data/core_sentence.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68991,3 +68991,87 @@ date = "2026-12-30"
 depends_on = ["R13062", "R13065", "R13066"]
 assumptions = ["VERDICT", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-three24.md", "agents/opus-5.5-high/scripts/core_three24.py", "agents/opus-5.5-high/data/core_three24.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13080"
+title = "Review verdict: the short sentence of the third step (R13000) holds as worded, given eight listed hypotheses; no counterexample found"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R8340", "R12521", "R13000"]
+assumptions = ["VERDICT: deduced under H1 to H8", "second agent of the same line and model, own derivation committed first: not an outside review", "IMPOSED: H1 flat uniform world without edges, constant dilaton; H2 first order, one set of spin partners; H3 quarks and forces are closed-string states; H4 unitary interior, separate energies, one vacuum", "OBSERVED in 4D: H5 as many left quarks as left antiquarks; H6 handed colour only 3 and 3bar; H7 the weak force is SU(2). READING: H8 unbroken phase, mirror pairs removed", "no counterexample found is not a proof that none exists", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13081"
+title = "The string is used in two places only, the bound D <= 10 and the exclusion of D = 8; D = 2, 6 and 10 fall by CPT, for pseudo-real weak doublets too"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13001"]
+assumptions = ["known physics", "second agent of the same line and model, own derivation committed first: not an outside review", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13082"
+title = "In D = 12 the sums do not exclude the observed quarks: one family gives tr C^3 tr W^2 (tr C^2 + tr W^2 - p1) / 288, paid by one two-form at levels 1 and 1, so the bound D <= 10 cannot be dropped"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["sums only, no string", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13083"
+title = "In D = 16 one family leaves -tr C^3 tr W^2 p2 / 17280, which one two-form cannot pay with balanced colour"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["sums only", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13084"
+title = "R8340 covers strings without spacetime supersymmetry: the anomaly has weight 2 in every D, its constant term vanishes without E2, and each E2 carries the single four-form; needs a discrete interior and forces on the charge side"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R8340"]
+assumptions = ["rederived by hand; originals of the literature not opened", "second agent of the same line and model, own derivation committed first: not an outside review", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13085"
+title = "Three brane stacks, 3 (1,0) + 2 (0,1) + (-3,-2), give in D = 8 one (3,2), two (3bar,1) and three weak doublets with zero total charge; two two-forms pay; tachyonic"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12784"]
+assumptions = ["symbolic for the count; tachyon from R12784; not a lasting world", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13086"
+title = "In D = 8 'closed' must mean that quarks and forces are closed-string states, and 'balanced' equal numbers; absence of an unpaid colour sum is not enough"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13007", "R13085"]
+assumptions = ["reading of the hypotheses", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-review2.md", "agents/opus-5.5-high/scripts/core_review2.py", "agents/opus-5.5-high/data/core_review2.txt", "notes/e6-transposition-331.md"]

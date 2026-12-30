@@ -70,7 +70,17 @@ Esa fue la primera corrección, y todavía tenía dos rendijas:
 
 ### 6. ¿Y es una explicación del 4?
 
-No. Que el quark zurdo siente la fuerza débil lo hemos medido aquí, en cuatro dimensiones. La frase dice que **nuestro quark y las cuatro dimensiones van juntos**. No dice por qué hay cuatro. *La demostración es exacta si aceptas las hipótesis, pero es de un solo autor y falta que la revise alguien de fuera.*
+No. Que el quark zurdo siente la fuerza débil lo hemos medido aquí, en cuatro dimensiones. La frase dice que **nuestro quark y las cuatro dimensiones van juntos**. No dice por qué hay cuatro.
+
+Es una deducción **si aceptas las hipótesis**, y conviene verlas:
+
+- *Ponemos nosotros:* un mundo plano, igual en todas partes y sin bordes; una cuerda que interactúa poco; que los quarks y las fuerzas sean vibraciones de esa cuerda cerrada; y un interior con energías separadas, como peldaños.
+- *Vemos en nuestro mundo:* tantos quarks zurdos como antiquarks zurdos; que solo ellos llevan color con mano; y que la fuerza débil tiene dos caras, up y down.
+- *Manera de leerla:* antes de que actúe el Higgs, y sin contar parejas que sean espejo una de otra.
+
+Un detalle curioso. En 12 dimensiones, con 7 plazas, la suma sí se podría pagar. Lo que quita el 12 es otra cosa: una cuerda con partículas de espín 1/2 no pasa de 10.
+
+*Un segundo repaso, hecho por otro agente nuestro que empezó desde cero, ha intentado romper la frase y no ha podido. Falta que la revise alguien de fuera.*
 
 **¿Y por qué «cerrada»?** Una cuerda abierta tiene dos campos para pagar, y en 8 dimensiones le salen las cuentas. Entonces falla otra cosa: ese mundo se deshace. Si lo escondido es un plano, siempre queda una vibración inestable. *Para un plano liso lo hemos visto a mano; en otras formas de lo escondido no lo sabemos.* Por eso la palabra se queda.
 
@@ -140,7 +150,7 @@ La escalera sale sola: uno pesadísimo y dos ligeros. *Con los valores de verdad
 
 *Las fuerzas y el equilibrio están calculados con código, y el equilibrio solo en los términos más cortos. Los pesos son estimaciones. No acierta ningún número medido.* Hay otra cuenta revisándolo todo. Hasta que termine, M1 va delante solo como propuesta, y M56 sigue siendo la cuerda de trabajo.
 
-**Qué viene.** Tres cuentas en marcha: una repasa el punto de M1, otra intenta romper la frase de la ley por tercera vez, y otra busca entre nuestras cuerdas guardadas una mejor. **Los tres pasos, 26 → 10 → 4, no cambian.**
+**Qué viene.** Tres cuentas en marcha: una repasa el punto de M1, otra busca entre nuestras cuerdas guardadas una mejor, y otra mira si la ley se cuenta igual de bien con M1 que con M56. **Los tres pasos, 26 → 10 → 4, no cambian.**
 
 ## 30 de diciembre (decimotercera entrada): por qué hacer trampa con las masas siempre sale bien
 

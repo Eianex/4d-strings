@@ -2,6 +2,8 @@
 
 # core-review2: revisión hostil de la frase de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13080 a R13086. Repetido al integrar, con la misma salida. La frase queda «deducida con estas hipótesis» y no se toca más, salvo que aparezca un contraejemplo.
+
 ## Una página para el propietario
 
 **La frase revisada.**

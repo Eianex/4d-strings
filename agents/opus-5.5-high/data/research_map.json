@@ -7065,6 +7065,8 @@
    "cases": "24 piezas con color y dos cargas; 7 × 2 − 14 − 14 + 14 = 0 con sextetes de color; las dos en D = 8",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-review2.md",
+    "R13080-R13086",
     "agents/opus-5.5-high/reports/core-sentence.md",
     "R13000-R13008",
     "agents/opus-5.5-high/reports/core-weak.md",
@@ -7072,7 +7074,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: decir «un quark que no es el espejo de su antiquark» no quita las ocho dimensiones, y «una fuerza», sin nombrarla, tampoco. La frase en vigor nombra la fuerza débil.",
-   "text": "Tres intentos. Primero, «no es el espejo»: en 8 dimensiones hay 24 piezas, con color, un fotón y otra carga, en que quark y antiquark de la misma mano llevan la misma carga y todas las sumas salen, porque dos plazas de carga no ven el signo. Segundo, «una fuerza que ningún antiquark de la misma mano siente»: se escapa con piezas de seis colores, o si la fuerza es una carga cuyo portador pesa ya en la propia cuerda. Tercero, el que vale: color equilibrado y llevado con mano solo por quarks y antiquarks, y fuerza débil que sienten los quarks zurdos y ningún antiquark zurdo. Son sumas: no se conoce ninguna cuerda con esas piezas. Que la cuerda cerrada paga con un solo campo se toma de la literatura. La mano se midió en cuatro dimensiones: la frase une dos hechos, no explica el 4. Un autor."
+   "text": "Tres intentos. Primero, «no es el espejo»: en 8 dimensiones hay 24 piezas, con color, un fotón y otra carga, en que quark y antiquark de la misma mano llevan la misma carga y todas las sumas salen, porque dos plazas de carga no ven el signo. Segundo, «una fuerza que ningún antiquark de la misma mano siente»: se escapa con piezas de seis colores, o si la fuerza es una carga cuyo portador pesa ya en la propia cuerda. Tercero, el que vale: color equilibrado y llevado con mano solo por quarks y antiquarks, y fuerza débil que sienten los quarks zurdos y ningún antiquark zurdo. Son sumas: no se conoce ninguna cuerda con esas piezas. Que la cuerda cerrada paga con un solo campo se toma de la literatura. La mano se midió en cuatro dimensiones: la frase une dos hechos, no explica el 4. Otro agente de la misma línea la ha deducido por su cuenta y no ha podido romperla: queda deducida con ocho hipótesis. A mano: mundo plano, uniforme y sin bordes; primer orden y un juego de compañeros de espín; quarks y fuerzas, vibraciones de la cuerda cerrada; interior de energías separadas. Observadas: tantos quarks zurdos como antiquarks zurdos; con mano, color solo en ellos; fuerza débil de dos caras. De lectura: antes del Higgs y sin parejas espejo. En 12 dimensiones la suma se podría pagar: las quita el tope de 10."
   },
   {
    "id": "leyabiertas",

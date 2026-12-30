@@ -1,0 +1,42 @@
+== 1. colour and charges only, D = 4
+ok   four numbers with sum zero: sum of cubes = -3 (a1+a2)(a1+b1)(a2+b1)
+     scan |charge| <= 12: 156 handed sets, all of the form (a,-a; b,-b)
+ok   12 pieces: all sums zero, handed, every piece heavy with one phi
+     same after mixing X with the photon (7 values)
+== 2. add an electron that also needs phi
+ok   15 pieces, no weak force: all sums zero, handed, every charged piece heavy with one phi
+ok   quark cubic = -9 L1 L2 L3, so three singlets are multiples of L1, L2, L3 with product 9 L1 L2 L3
+     charges in units of the electron with whole baryons and mesons: [('2/3', '-1/3')]
+ok   only u = 2/3, d = -1/3 (or the same with electron and positron exchanged)
+== 3. with a weak force, at most 15 pieces: (3,2)_y + 2 (3bar,1) + doublet + singlet
+ok   linear sums solved
+     Y^3 = 18*y*(3*y - z)*(3*y + z)
+ok   two solutions: y = 0 (no singlet needed: 14 pieces) or z = +-3y (our family: 15)
+     y = 0: photon charges ['1/2', '-1/2', '-1/2', '1/2', '1/2', '-1/2'] in units of the W; uud = 1/2 = lepton
+ok   the 12 pieces of part 1 are the quarks of the 14 seen without the weak force
+     second force with 2 faces: least 14 pieces
+     second force with 3 faces: least 27 pieces (needs 3 anti-multiplets)
+     second force with 4 faces: least 36 pieces (needs 3 anti-multiplets)
+     second force with 5 faces: least 45 pieces (needs 3 anti-multiplets)
+== 4. with the one two-form of the string paying in D = 4
+     one quark (6 pieces) + one neutral singlet of X = 9: k_X = 973/2, k_Q = 6 q^2
+ok   quark cost 1/3 + 1/6 + x^2/k_X and singlet cost below 1
+ok   ratios: colour^2 X = tr X / 24 = X^3 / (3 k_X) = Q^2 X / k_Q, and Q X^2 = 0
+== 5. D = 8: colour and charges only, one two-form
+ok   24 pieces: colour^3 terms zero, p2 term zero, rest = X4 x (t X / 24), X4 = t + X^2 + 12 Q^2 - p1
+ok   handed, photon unpaid (factor X only), every piece heavy with one phi
+     cost of a charge: 1/6; quark 1/2, lepton 1/6
+ok   smaller, one charge, 12 pieces, no photon: = (t + 4 X^2 - p1) t X / 24
+ok   neither set works in D = 4, payer or not: colour^2 X is not zero and tr X is
+ok   a force that no left antiquark feels leaves colour^3 x (a^2 + b^2)/12: never zero, never paid
+     our 15 without weak force in D = 8 leaves unpaid colour^3 x X*(Q + X)/6
+ok   that is not zero
+ok   the 12 of part 1 in D = 8 also leave an unpaid colour^3 term
+ok   a mirror pair (3,2) + (3bar,2) adds nothing: a weak force may exist and not be the one that tells
+== 6. costs of the 15 pieces with T3 at level 1 and k_Y = 5/3
+     Q: 3/5
+     u: 3/5
+     d: 2/5
+     L: 2/5
+     e: 3/5
+18 checks passed

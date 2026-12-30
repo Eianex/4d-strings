@@ -6,6 +6,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 68.** La masa² de M57 ya está calculada (`core-m57`, R11842 a R11851). Es negativa en dos planos, pero la de los tripletes de color lo es más en el mismo punto. Por eso M57 no sirve hoy como contraejemplo, y donde aquí se lee «candidata condicional» vale «en reserva». Y `core-fzero` ha cerrado lo que aquí queda como búsqueda sin éxito (R11831): en M50 con cuatro débiles juntas **no existe** un punto con D = 0 y F = 0 y menos de 19 fuerzas, a nivel árbol y con interacciones de tres campos (R11862).
 
+> **Nota del 30 de diciembre de 2026, integración 70.** Hay ya una razón para un 3, con supersimetría en el espacio: tres es el único número de planos internos que deja separadas fuerza, materia y antimateria, 8 = 2 + 3 + 3 (R12031, `core-classes`). Es una razón para tres planos, no para el giro de un tercio, que sigue impuesto.
+
 # core-audit: revisión del tercer paso de la ley
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11820 a R11833, solo propuestas. Rama `opus-5.5-high/core-audit`. Un autor, de la misma línea que lo revisado: **no es una revisión externa**. Programa: [core_audit.py](../scripts/core_audit.py), unos tres minutos. Salidas: [core_audit.txt](../data/core_audit.txt) y [core_audit.json](../data/core_audit.json).

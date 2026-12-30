@@ -2,6 +2,8 @@
 
 # core-honest: ¿qué cuerda junta las fuerzas sin repartir las masas a la carta?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **ALCANCE** (R13106, `core-lists`): «ninguna junta las fuerzas con una sola masa» y «M1 es la única que empuja color > débil > hipercarga» valen para estas quince cuerdas. Entre las 1602 guardadas, M61 lo hace con un error de 0,07. El orden «M1 y luego M60» queda sustituido (R13107).
+
 > **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12860 a R12867; un autor. Un test aparte repite, desde las parejas guardadas, los repartos de M43, M56 y M60.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12860 a R12867, solo propuestas. Rama `opus-5.5-high/core-honest`. Un autor, sin revisar. Un lazo, sin correcciones de la cuerda. No se resuelve ningún vacío ni se ajusta ninguna masa. Programa: [core_honest.py](../scripts/core_honest.py). Salidas: [core_honest.txt](../data/core_honest.txt) y [core_honest.json](../data/core_honest.json).

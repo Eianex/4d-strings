@@ -9622,7 +9622,7 @@ Error en 1/α; se admite 0,5.
 - Elegidos: los campos, una masa de Higgs, m_S, los gauginos y las 16 direcciones. Reproducidos: ninguno. M56 no ha pasado por esta búsqueda.
 - **Decisión:** M1 abierta, propuesta por delante de M56 hasta que cierre `core-review1`.
 
-## 527. M1, primera candidata provisional (R13040 a R13052)
+## 527. M1, primera candidata provisional (R13040 a R13052), corregido en 536 y 537
 
 `core_review1.py`, `core_review1_terms.py`, `core_review1_rule.py`; informe `core-review1.md`. Otro agente de la misma línea y modelo, programa propio.
 
@@ -9635,7 +9635,7 @@ Error en 1/α; se admite 0,5.
 - 22 direcciones reales libres dentro de los 37 campos, no 16. Reproducido sin elegir: nada.
 - **Decisión (provisional):** M1 candidata, primera; M56, segunda. M56 no ha pasado por la búsqueda de 7950 casos ni por la prueba de juntar ecuaciones.
 
-## 528. La ley con dos palabras impuestas (R13140 a R13150)
+## 528. La ley con dos palabras impuestas (R13140 a R13150), precisado en 539
 
 `core_hyp.py`; informe `core-hyp.md`. Un autor; argumentos a mano.
 
@@ -9688,9 +9688,122 @@ Error en 1/α; se admite 0,5.
 - *Fuerza nueva* (R13227): falta suponer que ningún vector largo de anomalía rompe una carga. Con supersimetría y D = 0 no añade nada; sin ellas el suelo baja como 1/|t|².
 - *Dicho antes:* Antoniadis (hep-ph/0512182, hep-th/0102202); Montero, Vafa y Valenzuela (2205.12293), desde el otro lado.
 
+## 533. Las cuerdas guardadas, por las fuerzas (R13100 a R13107), precisado en 541
+
+`core_lists.py`; informe `core-lists.md`. Un lazo, m_S = 10⁸ GeV, gauginos a 3 TeV, error admitido 0,5.
+
+- 24 listas, 1602 contenidos con k_Y ÷ k₂ = 5/3; 213 con reparto menor que M1 (5,4); 21 con nuestras fuerzas aparte, 18 con cargas enteras y un up pesado posible. Las 18, de la clase de M1.
+- **ALCANCE:** eso no es un argumento a favor de la clase, sino sobre todo selección. 17 de las 18 vienen de listas guardadas con una regla de fuerzas (17 de 234); sin ella, 1 de 191; a nivel 1, 3 o 4 de 637 (`core-swap`, sin integrar todavía).
+- **M61 = 7FC8358B7819:** 2 Q, 8 d, 4 e, 4 H, tres tripletes débiles, dos octetos. Empuje por nivel 5,4, 8, 9. Con una sola masa, 0,07 a 4 · 10¹⁵ GeV (rehecho con otro código). M62 = 8F71D8187AE6, 1,75; M63 = 58BFA92ACD0F, 1,70.
+- FA28429A66F1 y C20-D6AABBF9 solo ganan con acoplo fuerte: con 1/α ≥ 6,5 piden 5,25 y 3,85.
+- **CORRECCIÓN de alcance:** R12862 y R12864 valen para las quince de `core-honest`; R12867, sustituido por R13107. Es una condición necesaria, no un vacío.
+
+## 534. M61, un punto con las fuerzas, el Higgs y el protón (R13320 a R13329), CORREGIDO en 540: no es un vacío
+
+`core_m61.py`, `core_m61_build/`; informe `core-m61.md`. Nivel árbol y un lazo.
+
+- Paridad 4 de 15; 40 valores, de 0,009 a 0,32; D = 0 y F = 0 hasta cuatro campos (V < 10⁻⁷⁹); 22 de 22 generadores ocultos rotos; 23 parejas con masa.
+- Los octetos no tienen masa de tres campos: es una combinación de F en las 15 paridades. En este punto empiezan en cinco.
+- Fuerzas a un factor 3: 0,07 a 0,88, siete sorteos de ocho; factor que basta, 2,3 a 4,2. Los otros diez ceros, 0,9 a 1,4.
+- Protón: m_S ≥ 3 · 10⁷ a 1,5 · 10⁸ GeV. Higgs: m_S ≤ 1,5 · 10⁸ (R13284). Caben.
+- **PRIMER FALLO:** con cinco campos, 22 ecuaciones y tres de un solo término; con seis, 36 y ninguna, sin resolver. Contra los datos: neutrino mayor 4 · 10⁻⁵ eV, segundo up ÷ top 0,016 a 0,032, mezcla 2-1 casi total.
+- Elegido: la cuerda, el conjunto, el mejor de once ceros, un Higgs, m_S y gauginos. Reproducido: nada.
+
+## 535. M62 y M63 (R13340 a R13351)
+
+`core_m62.py`; informe `core-m62.md`.
+
+- **M62:** 33 campos, D = 0 y F = 0 con los productos de tres, cuatro y cinco campos calculados, V = 7 · 10⁻¹²²; quedan 12 generadores. Fuerzas, 0,0 a un factor 3; pasan 11 de 15 ceros. Protón, m_S ≥ 3,3 a 7,4 · 10⁸ GeV: de 2 a 5 veces por encima del techo del Higgs.
+- *Primer fallo:* con seis campos, 129 · 28.1 · 41 · 62 · 102 · 117 y el mismo en 104 · 116 tienen que llevar coeficientes opuestos. Conjetura por una regla de signo vista en 7 de 7 (R13345).
+- **M63:** ocho de doce paridades dejan rango 13 de 14, una fuerza más sobre la materia (exacto). Con las otras cuatro no hay conjunto dentro de los topes (respuesta numérica de un programa entero). En reserva.
+
+## 536. El equilibrio de M1 hasta ocho campos (R13200 a R13207)
+
+`core_m1vac.py`; informe `core-m1vac.md`.
+
+- **RESUELVE R13042:** α = 0,0658(5), β = 0,3004(5), γ = 0,5800(23); α + β − γ ÷ (2 · 0,7937) = 0,0008 ± 0,0016. Sin demostración exacta. R13043 no hace falta; R13044, sustituido por R13203.
+- W de ocho campos = (94.1 + κT)(111 · 119 − 112 · 118 + …): lo absorbe 94.1 = 0,005. Ceros en 3 sorteos de 3 con 48 coeficientes calculados y 28 sorteados.
+- Nueve campos: un producto con 10.1 · 80, lo absorbe 79.0. Diez: dos números independientes con cuatro campos girados de orden dos, sin calcular (R13205). F ≈ 10⁻³ a nueve, diez y once campos: no se ve bajar.
+
+## 537. M1: una escala para todo y el tamaño de W (R13280 a R13289)
+
+`core_m1scale.py`; informe `core-m1scale.md`. Punto de 37 valores.
+
+- **Regla de clases:** los 128 campos neutros llevan clase 0, 1 o 2 y todo producto de W suma 1 módulo 3, a todo orden. De los 37, solo 60.0 lleva clase 1. W = φG + φ⁴H; F(φ) = 0 da G = −4φ³H, luego W = −3φ⁴H.
+- W ≈ 10⁻⁹; gravitino, 10⁶ a 7 · 10¹¹ GeV (heurístico). **R13050 sustituido por R13282.**
+- *Techo del Higgs* (tan β = 1): 1,5 · 10⁸ GeV con gauginos a 3 TeV y 5 · 10¹¹ con todas a m_S; con dos errores, 2,4 · 10⁸ y 5 · 10¹². *Suelo del protón:* 1,2 · 10⁹ y 7 · 10¹³. Tensión, no exclusión.
+- **PRECISIÓN de R12911, R12825 y R12828:** gauginos a 3 TeV con m_S ≥ 10⁹ GeV no dan la masa del Higgs.
+
+## 538. M1: fuerzas y familias en un punto (R13260 a R13271, R13400)
+
+`core_m1both.py`; informe `core-m1both.md`.
+
+- Dos palancas separadas: el octeto baja con 111.0 y 118.0; las masas ligeras suben con 60.0. D = 0 da |3.0|², |48.0|² ≥ 0,0253.
+- **P1 y P2** (60.0 = 0,20 y 0,25): D = 0, F = 0 hasta cuatro campos (comprobado con otro código), 12 portadores, octeto a 10¹⁴ GeV. Fuerzas a un factor 3: 0 a 0,35. Con 124.0, ceros hasta siete campos.
+- Falla: protón ≥ 1,0 a 2,4 · 10¹⁰ GeV (1,9 · 10⁹ con 124.0) frente al techo 1,5 · 10⁸; tamaños de las masas ligeras.
+- **CORRECCIÓN de R7824 y R7833:** queda una SU(2) oculta, 15 portadores.
+- *Aviso:* un producto de 15 valores da 3 · 10¹⁷ GeV al octeto donde la lista a 11 daba 10¹³ (R13264).
+- **Una vara (R13400, `core_same_ruler.py`):** factor común para llegar a 0,5: M61, 2,3 a 4,2; M62, 1,2 a 1,8; M1, 72 a 135 en el punto de `core-fair1`, 1,9 a 2,4 en P1 y 1,4 a 2,0 en P2. Las fuerzas ya no separan M61 de M1; las separa la escala común del Higgs y el protón.
+- **Decisión (provisional), sustituida en 540:** M61, M62, M1 y M56, candidatas. M1 sigue de referencia hasta que cierre `core-m61vac`.
+
+## 539. «Poco», partido en dos (R13240 a R13249)
+
+`core_weakall.py`; informe `core-weakall.md`. A mano, un autor.
+
+- *Floja por fuera:* observada. *Floja por dentro:* impuesta. La frase R13000 no necesita la segunda en los casos conocidos: le basta g finita, D ≤ 10 en el régimen flojo y, en D = 8, que los niveles de la débil sean combinación de los del color y la curvatura (R13241).
+- E8 × E8 fuerte: Σ (α·Q)(α·x)⁵ = 30 (x·x)² (x·Q) = 0 borde a borde (comprobado con las 240 raíces). SO(32) fuerte: tipo I, un pagador. Las dos dualidades son conjeturas.
+- Necesitan «por dentro»: peldaños (en parte), producto, tope de tamaños, masa de la cuerda, prueba de la gravedad. Contraejemplo a esa prueba: la undécima dirección (R13247).
+- α · N ≈ 5,2 g², con N el número de copias. Ningún hecho mirado excluye g grande por dentro.
+- **RESTRINGE R13150.** Abierto: interior sin geometría a cuerda fuerte (R13249).
+
+## 540. El punto de M61 no es un vacío (R13360 a R13366)
+
+`core_m61vac.py`, `core_m61vac_build/`; informe `core-m61vac.md`. Un autor. Repetidos `check` y `forces`, misma salida; la razón, con otro código en el test.
+
+- **CORRECCIÓN de 534 y 538.** Con cinco campos hay 22 ecuaciones. F(40.0) recibe 14.3 · 15 · 37 · 89.1 (coeficiente +0,792) y 37 · 80.1 · 82.1 · 89.1 (+0,562); las de 109.0, 109.1 y 31.0 fijan su razón en **+1,995**, y hace falta −1. Igual F(40.1). Si el signo del segundo estuviera mal, tampoco sumarían cero.
+- Seis campos: los tres productos que podían repararla valen cero (regla exacta en dos, suma término a término en el tercero). Siete: ninguno contiene el campo 40.
+- Las tres de un solo término (74.1, 2.2, 2.3) sí se reparan: el par es un múltiplo de la ecuación de 104.0.
+- **Con 37.0 y 89.1 apagados:** 38 campos, D = F = 0 hasta seis sin sorteos, V = 4 · 10⁻⁹², 22 de 22 generadores rotos. Precio: una pareja Q y una e sin producto de masa hasta doce campos; protón, m_S ≥ 2,9 a 5,3 · 10⁸ GeV frente al techo 1,5 · 10⁸.
+- *Límites:* orden a orden, valores menores que 0,4; no se han mirado otros conjuntos ni las otras 14 paridades. La cuerda no cae.
+- **Decisión:** «M61 por delante de M1» retirado. Candidatas: M62, M1, M56. Ninguna tiene fuerzas, Higgs y protón en un punto resuelto. M1 y M62 deben pasar la misma prueba de signos.
+
+## 541. El intercambio de copias y la selección (R13380 a R13389)
+
+`core_swap.py`; informe `core-swap.md`. Un lazo, listas guardadas.
+
+- Diferencias a la escala de la cuerda, a nivel 1: color − Y, 5,6; débil − Y, 4,0. Empuje de cada pareja a las dos: octeto (3; 0), triplete (0; 2), Q (1,8; 2,8), d (0,6; −0,4), u (−0,6; −1,6), H (−0,6; 0,4), e (−1,2; −1,2), carga ½ (−0,3; −0,3). M61: 7,2 y 5,2.
+- **«18 de 18», efecto de selección:** cargas enteras con 5/3 excluyen el nivel 1; quedan 433 contenidos y 425 son de la clase de M1. Con regla de fuerzas previa, 17 de 234; sin ella, 1 de 191; a nivel 1, 3 o 4 de 637.
+- Filtro útil: octetos + parejas Q de más ≥ 2, en las 18; 0 de 254 por debajo. Necesario en lo guardado. Parecido a R7889.
+- El nivel 2 no ayuda por sí mismo (19 de 19). Lo que da el intercambio es que no haya cargas fraccionarias: en M56 y M60 las medias cargas restan 7,5 y 9,9.
+- Los octetos no vienen de la diferencia de las dos copias, que pediría un plano girado media vuelta, sino de materia cargada bajo las dos.
+
+## 542. Dos copias y 5/3: posible segunda frase (R13401 a R13412)
+
+`core_twocopies.py`; informe `core-twocopies.md`. La cuenta es de Schellekens (1990).
+
+- k₃/3 + k₂/4 + k_Y/4 = N entero si toda carga suelta es entera a toda masa. Con k₃ = k₂ = k y 5/3, N = k. N = 1 es una fuerza nueva; con fuerzas separadas, k ≥ 2. A nivel 2 y k_Y/k < 11/3, solo 5/3.
+- **IMPUESTO:** «a toda masa» (lo mirado llega a 640 GeV). Tres y cuatro copias también caben: no elige el 2 ni da el 4. Refuta: una fracción suelta. Prueba la hipótesis: un monopolo de una unidad, sin fotón oculto sin masa.
+- En M1 ese estado está en la red, con energía 2. Solo el color y la débil son mitades comunes: 4/5 de la hipercarga está en planos sin intercambio.
+- La ventana 1,25 a 1,45 de las partículas conocidas excluye 5/3: hace falta materia nueva.
+
+## 543. Segunda vía al 4: átomos ligeros (R13460 a R13470)
+
+`core_light.py` (18 comprobaciones, repetidas); informe `core-light.md`. A mano y con código; casi todo conocido.
+
+- a(r) = a (l/r)^(D−4), con l la longitud de la cuerda.
+- **D ≥ 5:** no hay estado atado si A² + 2mA ≤ (D−3)²/4, con A = a/(D−3) (Hardy). Con a = 1/25 en D = 5: Z ≤ 50, N ≤ 101 piezas iguales.
+- **D = 3:** masa ≥ a (1 + ln(0,457/a)) = 0,14 de la cuerda. **D = 2:** 0,31.
+- Con «fuerza débil en la cuerda» (impuesto, encaja con lo medido) y «átomos mucho más ligeros que la cuerda» (observado), D = 4. *Selección, no explicación.* R13000 no cambia.
+- La mano no sale: una regla discreta, supersimetría baja o un ajuste también protegen la masa, y la mano la protege en toda D par.
+- *Primer fallo:* sin causa para la escala tan baja a la que se rompen las fuerzas. *Eslabón más flojo:* R13462 con muchas piezas y con fuerzas de espín.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-m1vac`: los tres coeficientes de la ecuación de 87.1 en M1 (87.1 · 10.1 · 28 · 48 · 80 · 118; 87.1 · 48 · 69 · 80 · 101 · 118; 87.1 · 28 · 48 · 48 · 101 · 115 · 118), y luego F con ocho campos dejando valores pequeños a los demás campos pares. Si el punto no tiene arreglo, M56 vuelve a la par o delante. `core-lists`: ¿hay en las listas guardadas una cuerda que junte mejor las fuerzas? `core-weakall`: ¿se puede deducir «poco a toda distancia» de algo observado, o partirla? Sostiene la prueba de la gravedad, los peldaños y el tope de tamaño. **(M1, después)** Rehacer mezclas y cocientes en el punto de 38 valores con el Higgs 51 fijado desde el principio, y las fuerzas y el protón allí. **(M56, para comparar en justicia)** Juntar sus ecuaciones F como en la sección 527 y buscarle punto con la misma vara. **(M56, corta)** El fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886). **(Ley, revisión externa)** R13141 y R13180 por otro modelo.
+**Lo primero (en marcha, sin conclusiones).** `core-pairtest`: en M62 (seis campos) y en P1 y P2 de M1, para cada ecuación nueva con dos productos, calcular los dos coeficientes y ver si las ecuaciones anteriores permiten la razón −1; después, y no antes, medir fuerzas. `core-proton`: el suelo del protón de M1, M62 y M56 con la misma longitud de productos, y la tabla de Higgs y protón de M56. `core-m1ideal`: ¿es exacto el vacío de M1 (R13289)? **(Ley, revisión externa)** R13462 con espín y muchas piezas: con a = 1/25 en D = 5, ¿se ata un montón neutro de N piezas ligeras para algún N? **(Ley, corta)** ¿Se puede cambiar «a toda masa» (R13403) por una cota finita, calculando la fracción suelta más ligera de las cuerdas guardadas de nivel 1? **(M62, corta)** Si `four.py` de `core_m61vac_build` calcula el producto de seis campos con cuatro girados que le falta. **(M61, libre)** Los otros conjuntos de campos, con la prueba de signos primero. **(Clase de M1, solo si se quiere defender)** Una muestra del caso 17 sin mirar las parejas (R13388).
+
+Anteriores (30 de diciembre, decimosexta entrada): **Lo primero (en marcha, sin conclusiones).** `core-m61vac`: resolver el punto guardado de M61 con las 36 ecuaciones de cinco y seis campos. Si aguanta y los octetos no se mueven más de un factor 3, M61 pasa a cuerda de referencia; si no, los otros conjuntos de la paridad 4. `core-m1ideal`: ¿es G una mezcla de las ecuaciones antiguas de M1 a todo orden (R13289)? Entonces el vacío es exacto. `core-swap`, cerrado, por integrar (R13380 a R13389): el intercambio de dos copias es una razón parcial, no la causa. **(Ley)** Al menos dos plazas vuelven a ella. **(M62, corta)** El cociente de los dos coeficientes de seis campos de la sección 535, comparando integrandos. **(M1, corta)** P2 con 124.0 a ocho campos, y el suelo del protón de M1 con productos de cinco valores o más, como en M61. **(M56, corta)** Su tabla de Higgs y protón, el fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608).
+
+Anteriores (30 de diciembre, decimoquinta entrada): **Lo primero (en marcha, sin conclusiones).** `core-m1vac`: los tres coeficientes de la ecuación de 87.1 en M1 (87.1 · 10.1 · 28 · 48 · 80 · 118; 87.1 · 48 · 69 · 80 · 101 · 118; 87.1 · 28 · 48 · 48 · 101 · 115 · 118), y luego F con ocho campos dejando valores pequeños a los demás campos pares. Si el punto no tiene arreglo, M56 vuelve a la par o delante. `core-lists`: ¿hay en las listas guardadas una cuerda que junte mejor las fuerzas? `core-weakall`: ¿se puede deducir «poco a toda distancia» de algo observado, o partirla? Sostiene la prueba de la gravedad, los peldaños y el tope de tamaño. **(M1, después)** Rehacer mezclas y cocientes en el punto de 38 valores con el Higgs 51 fijado desde el principio, y las fuerzas y el protón allí. **(M56, para comparar en justicia)** Juntar sus ecuaciones F como en la sección 527 y buscarle punto con la misma vara. **(M56, corta)** El fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886). **(Ley, revisión externa)** R13141 y R13180 por otro modelo.
 
 Anteriores (30 de diciembre, decimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-m1law`: ¿se cuenta la ley igual con M1 que con M56? `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque solo H3 y H4 de la sección 521. La frase no se toca sin contraejemplo. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
 

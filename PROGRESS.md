@@ -4,6 +4,150 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimoséptima entrada) · Corrección: el punto de M61 no es un equilibrio, y hoy ninguna cuerda nuestra tiene a la vez las fuerzas, el Higgs y el protón. En la ley, un segundo camino al 4: solo con 4 dimensiones hay átomos ligeros
+
+**1. Lo primero, una corrección (R13360 a R13366).** En la entrada anterior pusimos a M61 como la primera de nuestras cuerdas con las tres fuerzas, el Higgs y el protón juntos. **Lo retiramos.** Aquellas cuentas salían de un punto con 40 campos encendidos, resuelto con productos de hasta cuatro campos. Con cinco, el punto cae.
+
+- *Por qué.* En equilibrio, los empujones que recibe cada campo suman cero. El campo 40 recibe dos nuevos. Las demás ecuaciones ya fijan la razón entre ellos: hace falta −1 y sale **+2,00**. En vez de compensarse, se suman.
+- *No tiene arreglo cerca.* Los productos de seis campos que podían ayudar valen cero, y con siete no hay ninguno.
+- *Lo que no falla.* Las tres ecuaciones que señalábamos como peligrosas sí se arreglan con seis campos. Mirábamos el sitio equivocado.
+
+*Calculado con código, con los números verdaderos al 1 %; un solo autor.* La cuerda M61 no cae: solo hemos mirado ese juego de campos y un arreglo suyo.
+
+**El arreglo, y lo que cuesta.** Apagando dos campos queda un punto de 38 que aguanta hasta seis campos sin ningún número sorteado. Pero una pareja de quarks y otra de electrones de más se quedan sin masa, al menos hasta productos de doce campos. Y el protón vuelve a chocar con el Higgs.
+
+| | M62 | M1, punto P2 | M1, punto antiguo | M61 con dos apagados | M61, punto retirado |
+|---|---|---|---|---|---|
+| equilibrio resuelto con productos de hasta | 5 campos, nada sorteado | 4; 7 con sorteos | 8, con sorteos | 6, nada sorteado | 4; **cae con 5** |
+| error de las fuerzas, masas a un factor 3 (se admite 0,5) | 0,0 | 0 a 0,04 | 2,0 a 2,3 | 0,0, poniendo a mano dos parejas ligeras | no cuenta |
+| supercompañeras que pide el protón, en GeV | más de 3 a 7 · 10⁸ | más de 2 · 10⁹ | más de 1,2 a 4,2 · 10⁹ | más de 2,9 a 5,3 · 10⁸ | no cuenta |
+| ¿caben con el Higgs, 1,5 · 10⁸ como mucho? | no, por 2 a 5 | no, por 13 o más | no, por 8 o más | no, por 2 a 4 | no cuenta |
+| números medidos que acierta sin elegir | ninguno | ninguno | ninguno | ninguno | ninguno |
+
+*En P2, el suelo del protón es de 1 a 2 · 10¹⁰ con cuatro campos y de 1,9 · 10⁹ con siete.*
+
+**Decisión: tres candidatas, M62, M1 y M56, y M1 sigue de referencia.** A M56 le falta la tabla del Higgs y el protón. M62 y los puntos nuevos de M1 tienen que pasar ahora la prueba que ha tumbado a M61: no basta contar empujones, hay que mirar sus signos.
+
+**2. La ley: otro camino al 4, sin la mano del quark (R13460 a R13470).** La frase de la ley no cambia:
+
+> Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
+
+Al lado ponemos otro camino, que usa un hecho más sencillo: **hay átomos muchísimo más ligeros que la cuerda.**
+
+1. Encerrar una partícula en un tamaño pequeño cuesta energía. Un átomo existe si la fuerza paga ese coste.
+2. En la escala de la cuerda la fuerza es débil: paga una parte pequeña del coste, *a*, más o menos 1/25.
+3. Al alejarse, cada dimensión de más reparte la fuerza una vez más.
+
+| dimensiones | lo que paga a 1 cuerda | a 10 cuerdas | a 100 cuerdas | qué pasa |
+|---:|---:|---:|---:|---|
+| 3 | a | a × 10 | a × 100 | todo se ata muy cerca: pesa al menos 0,14 de la cuerda |
+| **4** | **a** | **a** | **a** | **caben átomos de cualquier tamaño, ligeros** |
+| 5 | a | a ÷ 10 | a ÷ 100 | nada se ata |
+| 6 | a | a ÷ 100 | a ÷ 10 000 | nada se ata |
+
+*Débil* quita 5, 6, 7… *Ligero* quita 3 y 2. Queda el 4.
+
+**Qué es y qué no es.** Es una *selección*: un hecho que vemos elige el 4 entre los demás. No explica por qué hay átomos. Tiene una ventaja sobre la frase de la mano: se ve la causa. *Demostrado a mano para objetos de pocas piezas, y comprobado con código; casi todo es física conocida desde Ehrenfest, en 1917.* No usa los pasos 26 y 10: es otro camino al mismo 4.
+
+*Lo más flojo.* En 5 dimensiones la cuenta cubre hasta unas 100 piezas iguales, o un núcleo de carga 50. Con más, no dice nada. Y trata la fuerza como instantánea.
+
+*¿Sale de aquí la mano del quark?* Solo en parte. La mano protege las masas pequeñas, pero lo hace en toda dimensión par, y también las protegen otras tres cosas. Además queda sin causa por qué nuestras fuerzas se rompen a una energía tan baja.
+
+**3. Una posible segunda frase, sobre las cargas (R13401 a R13412).** Queda abierta. Va así:
+
+1. si ninguna partícula suelta lleva una fracción de la carga del electrón, *por pesada que sea*, la cuerda guarda una vibración que mide esa carga, y su energía es un número entero;
+2. con la hipercarga en 5/3, cada copia de nuestras fuerzas aporta 1/3 + 1/4 + 5/12 = 1;
+3. con una copia aparece una fuerza de más, que mezcla color y débil. Con dos, ya no.
+
+De ahí salen dos copias o más, y con dos la hipercarga queda en 5/3, si a la escala de la cuerda está por debajo de 11/3 (hoy medimos 3,3). **Tiene dos pegas.** «Por pesada que sea» lo ponemos a mano: se ha mirado hasta 640 GeV y la cuerda está quince ceros más arriba. Y tres o cuatro copias también cuadran, así que no elige el 2. Tampoco da el 4. *La cuenta es de Schellekens, de 1990.* Una sola partícula suelta de carga 1/2 la tumbaría.
+
+**4. «Las mejores cuerdas son todas de una clase» es sobre todo efecto de cómo buscamos (R13380 a R13389).** Las 18 mejores son hermanas de M1, con dos copias que se intercambian. Pero pasan 17 de 234 en las listas que ya habíamos filtrado por las fuerzas, y **1 de 191** en las que no. En cuerdas de una sola copia pasan 3 o 4 de 637: lo mismo.
+
+*Lo que sí da el intercambio:* permite que no haya cargas fraccionarias. En M56 y M60 las medias cargas empujan justo la fuerza que ya sobra. *Lo que sirve para buscar:* las 18 tienen al menos dos piezas entre octetos de color y parejas Q de más; de las 254 que tienen menos, ninguna pasa.
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| M61 es la primera con las fuerzas, el Higgs y el protón juntos | su punto no es un equilibrio; hoy no lo tiene ninguna |
+| lo que separa a M61 de M1 es que quepan el Higgs y el protón | retirado: en el punto arreglado tampoco caben |
+| el peligro de M61 son tres ecuaciones con un solo empujón | esas se arreglan; falla una con dos |
+| la clase de M1 es la mejor para las fuerzas | no se sabe: hace falta una muestra sin filtrar |
+
+**Qué viene.** En marcha, sin conclusiones: `core-m1ideal` (si el equilibrio de M1 es exacto), `core-proton` (el suelo del protón con la misma lista de productos para todas, M56 incluida) y `core-pairtest` (la prueba de los signos en M62 y en los puntos nuevos de M1).
+
+## 30 de diciembre de 2026 (decimosexta entrada) · Tres cuerdas hermanas a la cabeza. En una, M61, las tres fuerzas, el Higgs y el protón caben por primera vez con una misma escala; es un punto elegido entre muchos y no predice ningún número medido. M1 mejora: su equilibrio llega a ocho campos y sus fuerzas también pueden juntarse
+
+> **Corrección, 30 de diciembre, decimoséptima entrada.** El punto de M61 de esta entrada no es un equilibrio: cae con productos de cinco campos (R13362). Quedan retirados «la primera de nuestras cuerdas con tres cosas a la vez», la columna de M61 en la tabla y su puesto de candidata. El resto se mantiene.
+
+**La frase de la ley no cambia:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Los tres pasos tampoco: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
+
+**1. Mirar las fuerzas primero (R13100 a R13107).** Habíamos elegido M1 y M56 por otras razones, y las dos fallaban en juntar las tres fuerzas. Ahora hemos pasado ese filtro, el primero, por las 1602 cuerdas distintas que ya teníamos guardadas. 213 piden masas más parecidas entre sí que M1. Si además pedimos nuestras fuerzas separadas desde el principio, cargas enteras y un quark top posible, quedan **18, todas hermanas de M1**. *Que sean todas de esa clase no es una prueba a su favor: es, sobre todo, efecto de cómo habíamos guardado las listas.* 17 de las 18 salen de listas ya filtradas por las fuerzas (17 de 234); en las listas sin ese filtro pasa 1 de 191, y en las cuerdas donde cada fuerza entra una sola vez, 3 o 4 de 637. En la mejor, **M61**, bastaría que sus 23 parejas de partículas de más pesaran todas lo mismo, 4 · 10¹⁵ GeV. *Calculado con código; la cuenta de M61 se ha rehecho aparte. Es una condición necesaria: dice qué masas harían falta, no las que da la cuerda.*
+
+**2. M61, abierta por dentro (R13320 a R13329).** Tiene un punto con 40 campos encendidos donde quedan justo nuestras 12 fuerzas y las 23 parejas pesan. Es **la primera de nuestras cuerdas con tres cosas a la vez**:
+
+- las tres fuerzas se juntan con las masas de ese punto, si cada una puede moverse un factor 3. Pasan siete de ocho sorteos;
+- el Higgs medido pide supercompañeras por debajo de 1,5 · 10⁸ GeV;
+- el protón las pide por encima de 3 · 10⁷ a 1,5 · 10⁸ GeV. *Caben las dos condiciones, justas.*
+
+*Lo que falla:* el equilibrio está resuelto solo con productos de hasta cuatro campos, y con cinco quedan tres ecuaciones sin compensar. Los neutrinos salen unas mil veces demasiado ligeros, el segundo quark up demasiado pesado y dos familias de quarks se mezclan casi del todo. *Lo que elegimos:* la cuerda, entre cientos, porque encajaba; el punto, el mejor de once; el Higgs y dos escalas. **Que las fuerzas se junten no es una predicción.**
+
+**3. M62 y M63 (R13340 a R13351).** M62 tiene 33 campos encendidos en equilibrio hasta cinco campos **sin ningún número sorteado**, y sus fuerzas también se juntan. El protón pide supercompañeras de 2 a 5 veces más pesadas de lo que admite el Higgs. Con seis campos necesita que dos números sin calcular sean opuestos. Va a la par de M1 o por delante. M63 pasa a la reserva: con el protón protegido, o le sobra una fuerza o no encontramos cómo dar masa a todas sus parejas.
+
+**4. M1 mejora en dos cosas (R13200 a R13207, R13260 a R13271, R13280 a R13289).**
+
+- *Equilibrio.* La entrada anterior decía que a una ecuación le quedaba un empujón sin nadie enfrente, salvo que tres números se cancelaran. Los hemos calculado y se cancelan: 0,3662 ± 0,0007 contra 0,3654 ± 0,0014. El punto aguanta **hasta ocho campos**, con 28 de 76 números aún sorteados. Con diez quedan dos productos sin decidir.
+- *Fuerzas y masas a la vez.* Hay otros dos puntos de M1, con los mismos campos, donde se juntan las fuerzas y además tienen masa todas las familias. *Porque elegimos el peso de una partícula, el octeto de color.*
+- *Lo que no arregla:* el protón pide supercompañeras de 1,9 · 10⁹ GeV o más, y el Higgs no deja pasar de 1,5 · 10⁸.
+
+**5. Las tres, lado a lado.** Las filas de las fuerzas salen de una misma función, a la misma escala (R13400).
+
+| | M61 | M62 | M1, punto P2 | M1, punto antiguo |
+|---|---|---|---|---|
+| parejas de más · campos encendidos | 23 · 40 | 17 · 33 | 18 · 37 | 18 · 37 |
+| ¿solo nuestras 12 fuerzas? | sí | sí | sí | sí |
+| equilibrio resuelto con productos de hasta | 4 campos | 5, nada sorteado | 4; 7 con sorteos | 8, con sorteos |
+| error de las fuerzas, masas a un factor 3 (se admite 0,5) | 0,07 a 0,88 | 0,0 | 0 a 0,04 | 2,0 a 2,3 |
+| factor que bastaría | 2,3 a 4,2 | 1,2 a 1,8 | 1,4 a 2,0 | 72 a 135 |
+| supercompañeras que pide el protón, en GeV | más de 3 · 10⁷ a 1,5 · 10⁸ | más de 3 a 7 · 10⁸ | más de 1 a 2 · 10¹⁰ (1,9 · 10⁹ a siete campos) | más de 1,2 a 4,2 · 10⁹ |
+| ¿caben con el Higgs, 1,5 · 10⁸ como mucho? | **sí, justo** | no, por 2 a 5 | no, por 13 o más | no, por 8 o más |
+| segundo up ÷ top (se mide 0,003) | 0,016 a 0,032 | 0,04 a 0,3 | 0,003 a 0,7 | 0,011 a 0,030 |
+| neutrino más pesado (al menos 0,05 eV) | 4 · 10⁻⁵ eV | 10⁻⁴ eV | 0,5 a 0,9 eV (0,04 a siete campos) | 4 · 10⁻³ eV |
+| números medidos que acierta sin elegir | ninguno | ninguno | ninguno | ninguno |
+
+*Dónde la vara no es la misma.* El protón se ha mirado con productos de hasta siete valores en M61, cinco en M62 y tres en M1, así que el suelo de M1 puede quedarse corto. Hay ocho sorteos en M61 y M1, y cuatro en M62. Los neutrinos son de uno o dos sorteos. Y P2 se buscó para que las fuerzas se juntaran.
+
+**Qué separa a M61 de M1.** El informe de M61 decía que las fuerzas. Con los puntos nuevos de M1 ya no es así: a P2 le basta un factor menor. **Lo que tiene M61 y no M1 es que el Higgs y el protón quepan con una sola escala.** M1 va por delante en equilibrio.
+
+**Decisión: cuatro candidatas, M61, M62, M1 y M56.** M1 sigue siendo la cuerda de referencia hasta que sepamos si el punto de M61 aguanta con cinco y seis campos. Lo mira `core-m61vac`, en marcha.
+
+**6. Un número pequeño que M1 no tiene que poner a mano (R13280 a R13283).** El peso del compañero del gravitón, el gravitino, depende de un número, W. Decíamos que daba 10¹⁴ o 10¹⁵ GeV. En M1 cada campo lleva una clase, 0, 1 o 2, y en todo producto las clases suman 1, 4, 7… De los 37 encendidos solo uno tiene clase 1. En un equilibrio exacto el término con una sola copia suya se anula, y quedan los de cuatro. Sale un gravitino de unos 10⁹ GeV, con un margen enorme: de 10⁶ a 7 · 10¹¹. *La regla es exacta si lo son las reglas de selección; el tamaño es una estimación.*
+
+**7. La ley: «interactúa poco» se parte en dos (R13240 a R13249).**
+
+| | ¿se ve? | ¿la necesita la frase de las 4 dimensiones? |
+|---|---|---|
+| floja **por fuera**, en nuestras 4 dimensiones | sí, medido y extrapolado | solo que la intensidad no sea infinita |
+| floja **por dentro**, en las direcciones escondidas | no: la ponemos a mano | no, en los casos que sabemos mirar |
+
+Hemos hecho fuerte la cuerda de las dos maneras conocidas, y el mundo de 8 dimensiones sigue cerrado. *No es una demostración:* las dos se apoyan en dualidades, equivalencias muy comprobadas que nadie ha demostrado, y falta el caso de un interior sin forma geométrica. La prueba de la balanza, el tope de tamaños y la masa de la cuerda sí necesitan «floja por dentro».
+
+**8. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| ninguna cuerda junta las fuerzas con una sola masa, y M1 es la única que empuja en el buen orden | cierto en las quince que habíamos mirado; M61 lo hace |
+| el punto de M1 no es un equilibrio con seis campos y pide encender uno más | los tres números se cancelan: sí lo es, y no hace falta |
+| W pide un segundo número pequeño puesto a mano | en equilibrio se anula casi entero |
+| M1 falla por las fuerzas | fallan aquel punto y otros; la cuerda, no |
+| en los dos puntos viejos de M1 que juntaban las fuerzas sobraba una fuerza de tipo eléctrico | sobra una del tipo de la débil: 15 portadores, no 12 |
+| M63 va por delante de M62 | al revés |
+| una cuerda fuerte puede abrir el mundo de 8 dimensiones | los dos ejemplos que dábamos no lo abren |
+
+*Un arreglo de programa.* Uno de nuestros programas guardaba los números de campo en 8 bits, donde caben 128. Con más se paraba con un error, así que **no ha dado ningún resultado falso**. M1 tiene 128 justos, y sus listas salen idénticas con el arreglo.
+
+**Qué viene.** En marcha, sin conclusiones: `core-m61vac` (el punto de M61 con cinco y seis campos), y `core-m1ideal` (si el equilibrio de M1 es exacto). `core-swap` ha cerrado después de esta integración y entra en la siguiente: el intercambio de dos copias es solo una razón parcial de que las fuerzas se junten. Las siguientes plazas vuelven a la ley.
+
 ## 30 de diciembre de 2026 (decimoquinta entrada) · M1 pasa a primera candidata y M56 a segunda, de forma provisional: la revisión confirma casi todo, pero le quita parte del equilibrio y nada medido sale todavía. La ley solo pone a mano dos palabras, «cerrada» y «poco». Se puede contar con M1, y ya sabemos qué experimento la tumbaría
 
 **La frase de la ley no cambia:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Los tres pasos tampoco: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.

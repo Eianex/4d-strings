@@ -2,6 +2,8 @@
 
 # core-review2: revisión hostil de la frase de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **PRECISIÓN a la sección 5** (`core-weakall`, R13241): el término de curvatura no sobra. Si el campo que paga no siente el color, es la curvatura la que cierra D = 8.
+
 > **Nota del 30 de diciembre de 2026, integración 80.** **CORRECCIÓN a la lista de hipótesis** (R13140, `core-hyp`): de H1 a H4 solo quedan puestas a mano dos palabras, «cerrada» y «poco», que ya están en la frase. Las demás piezas se observan o se deducen. Faltaba una, que nuestro espacio no se mezcle con el interior (R13149). H5 a H8 y la frase no cambian.
 
 > **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13080 a R13086. Repetido al integrar, con la misma salida. La frase queda «deducida con estas hipótesis» y no se toca más, salvo que aparezca un contraejemplo.

@@ -4,6 +4,8 @@
 
 # core-m1vac: ¿tiene M1 un vacío de verdad?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13200 a R13207; un autor. Las integrales no se han repetido; la cuenta final con las guardadas, sí. **CORRECCIÓN al apartado 7.4** (`core-m1scale`, R13281 y R13282): los productos de diez campos son de primera potencia en 60.0 y se cancelan si el equilibrio existe a ese orden; el gravitino baja a unos 10⁹ GeV, con margen de 10⁶ a 7 · 10¹¹.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13200 a R13209, solo propuestas. Rama `opus-5.5-high/core-m1vac`. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A, conjunto 63 con 60.0 encendido.
 
 ## 1. Una página para el propietario

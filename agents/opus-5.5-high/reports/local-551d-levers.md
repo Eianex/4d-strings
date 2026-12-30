@@ -1,5 +1,7 @@
 # 551D40AD725A: the second lever on the degree-7 zero set of the real W
 
+> **Nota de integración 81 (30 de diciembre de 2026).** **CORRECCIÓN** (`core-m1both`, R13261): la fuerza oculta que queda en los puntos de R7824 y R7833 es SU(2), no U(1): son 15 portadores.
+
 > **Nota de integración (26 de diciembre de 2026).** Los N sin masa a grado 7 son siete, no cinco (R8063, `goldstone-review.md`). La comprobación 13 falla igual; las demás masas sorteadas son provisionales.
 
 Task `551d-levers`, `opus-5.5-high`, 26 December 2026. Base: `opus-5.5-high/local-551d-unify` @ ab7adbbb. Proposed IDs

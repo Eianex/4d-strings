@@ -664,7 +664,7 @@
 ~tercioambos|wmenos|salen de esa lista de 38
 ~pruebahonesta|m56|falla con sus propias masas
 ~pruebahonesta|m60|falla con sus propias masas
-~pruebahonesta|x551D40|la que menos falla de las tres
+~pruebahonesta|x551D40|falla en el punto antiguo y pasa en dos nuevos
 ~pruebahonesta|x551lev|un punto antiguo que sí las junta
 ~filtroreparto|m51|la que menos reparto pide
 ~filtroreparto|x551D40|la única que empuja en el orden correcto
@@ -678,6 +678,22 @@
 ~leypuente|leyd8|las cinco plazas de ocho dimensiones
 ~leypuente|leyfamiliaentera|las mismas sumas fijan una familia
 ~x551p37|pruebahonesta|falla por 2,0 a 2,3
+~x551p1p2|pruebahonesta|las fuerzas se juntan
+~x7FC835|fuerzasprimero|la primera del filtro; su punto ha caído
+~x8F71D8|fuerzasprimero|sale del filtro
+~x58BFA9|fuerzasprimero|sale del filtro
+~xFA2842|fuerzasprimero|sale del filtro
+~w20d6aa|fuerzasprimero|sale del filtro
+~x7FC835|x551D40|hermanas
+~x8F71D8|x551D40|hermanas
+~x7FC835|higgsproton|no caben en el punto reparado
+~leyatomos|leyfrase|dos caminos al mismo 4
+~leyatomos|leyd8|en ocho dimensiones nada se ata
+~leycargas|x551D40|la vibración que mide la carga está, con energía 2
+~leycargas|leyfamiliaentera|las dos piden carga suelta entera
+~x8F71D8|higgsproton|no caben, por 2 a 5
+~x551p37|higgsproton|no caben, por 8 o más
+~pocodos|leygravsola|esta prueba sí necesita floja por dentro
 ~x551p37|m56|juzgada con la misma regla
 ~x551p37|m1clases|rompe la simetría que lo impedía
 ~leyabiertas|leyd8|con extremos, las sumas salen y falla la estabilidad

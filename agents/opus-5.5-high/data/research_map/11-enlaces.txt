@@ -692,7 +692,7 @@
 ~m56|higgsproton|caben, con sitio
 ~leycargas|x551D40|la vibración que mide la carga está, con energía 2
 ~leycargas|leyfamiliaentera|las dos piden carga suelta entera
-~x8F71D8|higgsproton|se rozan
+~x8F71D8|higgsproton|se rozan, en un punto que cae
 ~x551p37|higgsproton|no caben, por 8 o más
 ~pocodos|leygravsola|esta prueba sí necesita floja por dentro
 ~x551p37|m56|juzgada con la misma regla

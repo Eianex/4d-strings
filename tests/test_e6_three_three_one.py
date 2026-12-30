@@ -8389,3 +8389,182 @@ def test_r12120_r12231_stored_data_of_integration_72():
     assert abs(max(inv) - min(inv) - 12.4) < 0.1
     # R12230: force of the dilaton relative to gravity, 4 (d ln m / d ln alpha)^2
     assert 1200 < 4 * (2 * pi * 25 / 9) ** 2 < 1230
+
+
+def test_r12240_r12349_stored_data_of_integration_73():
+    """Integration 73: whole families, the law in three steps and the least number of families."""
+    import json
+    import re
+    from fractions import Fraction as F
+    from itertools import combinations, product
+    from pathlib import Path
+
+    import numpy as np
+    import sympy as sp
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    family, law, number = (
+        (data / f"core_{n}.txt").read_text() for n in ("family", "statement", "number")
+    )
+
+    # R12240, R12241: left-handed fields (colour, weak, 6Y); antitriplets carry colour -1
+    def fits(col, weak, six, k):
+        return abs(col) * F(1, 3) + (weak - 1) * F(1, 4) + F(six * six, 36) / k <= 1
+
+    def kernel(k):
+        kinds = [
+            (c, w, s)
+            for c, w, s in product((0, 1, -1), (1, 2), range(-12, 13))
+            if (s + 2 * c + 3 * (w - 1)) % 6 == 0 and s and fits(c, w, s, k)
+            and (c, s) > (-c, -s)
+        ]  # fmt: skip
+        dim = [(3 if c else 1) * w for c, w, _ in kinds]
+        rows = [
+            [c * w for c, w, _ in kinds],
+            [abs(c) * w * s for c, w, s in kinds],
+            [(w - 1) * (3 if c else 1) * s for c, w, s in kinds],
+            [d * s for d, (_, _, s) in zip(dim, kinds, strict=True)],
+            [d * s**3 for d, (_, _, s) in zip(dim, kinds, strict=True)],
+        ]
+        return kinds, sp.Matrix(rows).nullspace()
+
+    # u, d of the family are antitriplets: here their triplets count with the opposite sign
+    one = {(1, 2, 1): 1, (1, 1, 4): -1, (1, 1, -2): -1, (0, 2, 3): -1, (0, 1, 6): 1}
+    for k in (F(1), F(5, 4), F(5, 3), F(2), F(263, 100)):
+        kinds, null = kernel(k)
+        assert len(null) == 1
+        v = null[0] / null[0][kinds.index((1, 2, 1))]
+        assert {x: int(n) for x, n in zip(kinds, v, strict=True) if n} == one
+    assert ((1, 2, -5) in kernel(F(5, 3))[0]) and ((1, 2, -5) not in kernel(F(8, 5))[0])
+    assert len(kernel(F(99, 100))[1]) == 0 and len(kernel(F(8, 3))[1]) == 2
+
+    # R12240, condition: the exception of Astra (R8392), left-handed (colour, weak, hidden, 6Y): n
+    odd = {(1, 2, 1, 1): 4, (-1, 1, 1, -4): 4, (-1, 1, 1, 2): 4,
+           (1, 2, 2, -2): 1, (-1, 1, 2, -1): 1, (-1, 1, 2, 5): 1}  # fmt: skip
+    sums = np.zeros(6, dtype=int)
+    for (c, w, h, s), n in odd.items():
+        sums += n * np.array([
+            c * w * h, w * h * s, (w - 1) * 3 * h * s, (h - 1) * 3 * w * s,
+            3 * w * h * s, 3 * w * h * s**3,
+        ])  # fmt: skip
+    assert not sums.any()
+    # R12244, R12246, R12248: a multiplet of hypercharge y; the sextets of level two
+    for y in (F(0), F(1, 6), F(-1, 3), F(1, 2)):
+        assert 2 * y - (y + F(1, 2)) - (y - F(1, 2)) == 0
+        assert 2 * y**3 - (y + F(1, 2)) ** 3 - (y - F(1, 2)) ** 3 == -F(3, 2) * y
+    assert all(f"['0', '0', '0', '0', '0'] {w}" in family for w in ("3/4", "3/5", "47/80", "7/12"))
+    assert "no leptons: sums ['0', '0', '0', '0', '0'] ; weights of the sextets ['69/80'" in family
+    # R12249: nine stored strings
+    stored = [json.loads(x) for x in re.findall(r"^M\d+ (\{.*\})$", family, re.M)]
+    assert len(stored) == 9
+    assert all({abs(n) for n in s["whole kinds, net"].values()} == {3} for s in stored)
+    assert not any(s["fractional, net not 0"] for s in stored)
+
+    # R12282: with n planes turned the antiparticle flips the 4 - n spins of space
+    other = [n for n in range(5) if (-1) ** (4 - n) == -1]
+    assert other == [1, 3] and 2 + 8 - 2 * other[1] == 4
+    # R12283: tr C^5 = 5/6 tr C^2 tr C^3 for three colours
+    a, b = sp.symbols("a b")
+    tr = [sp.expand(a**p + b**p + (-a - b) ** p) for p in (2, 3, 5)]
+    assert sp.expand(tr[2] - sp.Rational(5, 6) * tr[0] * tr[1]) == 0
+    # R12284, R12289
+    assert 24 * 2 == 4 + 44 and 24 * 6 == 12 + 132 and 24 * 8 == 48 + 144
+
+    def vacuum(*turns):
+        return -F(1, 2) + sum(turns) / 2
+
+    assert vacuum(F(1, 3), F(1, 3), F(1, 3)) == vacuum(F(0), F(1, 2), F(1, 2)) == 0
+    assert vacuum(F(1, 6), F(1, 6), F(1, 3)) == -F(1, 6)
+    # R12286, R12290
+    assert "ok    the electron needs k_Y >= 1 exactly" in law and "T/2 - 2 g^2 C > 0.58" in law
+    assert "FAIL" not in law
+
+    # R12300, R12301: weights of A2 with norm (2/3)(m^2 + m n + n^2)
+    def weights(cls):
+        box = product(range(-4, 5), repeat=2)
+        return [F(2, 3) * (m * m + m * n + n * n) for m, n in box if (m - n - cls) % 3 == 0]
+
+    lists = [weights(c) for c in range(3)]
+    copies = {}
+    for g in product(range(3), repeat=3):
+        if sum(g) % 3 != 1:
+            continue
+        low = [[x for x in lists[c] if x <= F(2, 3)] for c in g]
+        n = sum(sum(x) == F(2, 3) for x in product(*low))
+        if n:
+            copies[g] = n
+    assert copies == {(1, 0, 0): 3, (0, 1, 0): 3, (0, 0, 1): 3}
+    # R12302: an even lattice of index m over E6 has determinant 3 / m^2
+    assert [m for m in range(1, 9) if F(3, m * m).denominator == 1] == [1]
+    # R12304: counterexamples
+    for group, n in (("E6", 1), ("SO(10)", 1), ("E6", 2), ("E6", 4)):
+        parts = re.search(rf"{re.escape(group)} net {n} = 3 x (\S+) \+ (\S+) \+ (\S+) \+ (\S+) ",
+                          number).groups()  # fmt: skip
+        p, *points = map(int, parts)
+        assert 3 * p + sum(points) == n
+    assert "400 level-matched strings, anomaly fine in all" in number
+    # R12306, R12307
+    assert number.count("copies of the points from the anomalies: [3.0]") == 14
+    assert 104 + 362 + 140 + 25 == 631 and "only zero: 104" in number
+    # R12320 to R12328: the plane of M56 turned by 1/3
+    grow = (data / "core_grow.txt").read_text()
+    assert "give the same 62 couplings; |coefficient| from 1.0 to 1.0" in grow
+    for scale, least in ((1e6, 0.48), (1e8, 0.58), (1e10, 0.72), (1e12, 0.96)):
+        assert abs(16 * np.pi**2 / (12 * np.log(8.6e17 / scale)) - least) < 0.006
+    gamma, charge, whole = {}, {}, {}
+    table = r"^  \[([\d, ]+)\] \| \S+ \| (\d+), (\d+) \| \S+ \| (\d+) \| \S+ \| (\S+) \| (\w+)"
+    for names, one_, two, force, q, ours in re.findall(table, grow, re.M):
+        for name in map(int, names.split(",")):
+            gamma[name] = int(one_) + int(two) - int(force)
+            charge[name], whole[name] = int(q), ours == "True"
+    assert len(gamma) == 32 and {n for n in gamma if gamma[n] > 0} == {25, 46, 58, 59, 60, 61}
+    trios = [tuple(map(int, x.split())) for x in re.findall(r"trio \[([\d ]+)\]", grow)]
+    assert len(trios) == 10 and not any(sum(charge[n] for n in x) for x in trios)
+    kept = [x for x in trios if all(whole[n] for n in x)]
+    assert len(kept) == 3 and all(25 in x and sum(gamma[n] for n in x) == -4 for x in kept)
+    assert sorted(sum(gamma[n] for n in x) for x in trios) == [-4] * 6 + [2] * 4
+    # R12340: every A2 of D4 has the plane A2(2) as complement
+    d4 = [np.array(v) for v in product(range(-1, 2), repeat=4) if sum(x * x for x in v) == 2]
+    systems = {}
+    for u in d4:
+        for v in d4:
+            if u @ v == -1:
+                six = frozenset(tuple(x) for x in (u, v, u + v, -u, -v, -u - v))
+                systems[six] = (u, v)
+    assert len(d4) == 24 and len(systems) == 16
+    around = [np.array(v) for v in product(range(-2, 3), repeat=4) if sum(v) % 2 == 0 and any(v)]
+    for u, v in systems.values():
+        normal = [x for x in around if x @ u == 0 and x @ v == 0]
+        least = min(x @ x for x in normal)
+        assert least == 4 and sum(x @ x == 4 for x in normal) == 6
+    # R12342, R12344, R12346, R12348, R12349
+    bridge = (data / "core_bridge4.txt").read_text()
+    assert "{0: 16, 1: 16, 2: 0, 3: 0, 4: 0, 5: 1}" in bridge
+    axes = [((F(n, 6) * 2) % 1, (F(n, 6) * 3) % 1) for n in (1, 2, 3)]
+    assert [x[0] == 0 for x in axes] == [False, False, True]
+    assert [x[1] == 0 for x in axes] == [False, True, False]
+    split = {}
+    for p1, p2 in product(range(6), repeat=2):
+        three = (p1, p2, (p1 + p2) % 6)
+        if all(three):
+            kind = tuple(sorted(min(x, 6 - x) for x in three))
+            split[kind] = split.get(kind, 0) + 1
+    assert split == {(1, 2, 3): 12, (1, 1, 2): 6, (2, 2, 2): 2}
+    casimir = {3: F(4, 3), 8: F(3), 6: F(10, 3), 15: F(16, 3), 10: F(6)}
+    assert [c / (3 + 3) for c in casimir.values()] == [F(2, 9), F(1, 2), F(5, 9), F(8, 9), F(1)]
+    assert -1 + 4 * F(1, 9) == -F(5, 9) and -1 + 6 * F(1, 9) == -F(1, 3)
+    # R12308: copies = sqrt(16 / det N), N = vectors of D6 that the half turn reverses
+    sign = np.diag([-1, -1, -1, -1, 1, 1])
+    swap = np.eye(6)[[1, 0, 3, 2, 4, 5]] @ np.diag([1, 1, 1, 1, -1, -1])
+    box = np.array([v for v in product(range(-1, 2), repeat=6) if sum(v) % 2 == 0])
+    got = []
+    for g in (sign, swap):
+        assert np.allclose(g @ g, np.eye(6)) and np.isclose(np.trace(g), -2)
+        turned = box[(box @ g.T == -box).all(1)]
+        roots = turned[(turned**2).sum(1) == 2]
+        dets = {
+            round(np.linalg.det(m @ m.T))
+            for m in (roots[list(c)] for c in combinations(range(len(roots)), 4))
+        }
+        got.append(round(np.sqrt(16 / min(dets - {0}))))
+    assert got == [2, 1]

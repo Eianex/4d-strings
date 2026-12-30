@@ -1,0 +1,119 @@
+== steps
+1. whole free charge, weight <= 1, k_Y = 5/3
+   1 1 0 weight 0 neutral
+   1 1 1 weight 3/5 e
+   1 2 1/2 weight 2/5 anti-L or Higgs
+   3 1 -1/3 weight 2/5 d
+   3 1 2/3 weight 3/5 u
+   3 2 -5/6 weight 1 X
+   3 2 1/6 weight 3/5 Q
+2. rows: colour^3, colour^2 Y, weak^2 Y, gravity^2 Y, Y^3
+   e 0 0 0 1 1
+   anti-L or Higgs 0 0 1/2 1 1/4
+   d 1 -1/3 0 -1 -1/9
+   u 1 2/3 0 2 8/9
+   X 2 -5/3 -5/2 -5 -125/36
+   Q 2 1/3 1/2 1 1/36
+3. solutions of the five equations: 1 | +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+4. fewer equations:
+   enough without X ['colour^3', 'colour^2 Y', 'weak^2 Y', 'gravity^2 Y']
+   enough without X ['colour^3', 'colour^2 Y', 'weak^2 Y', 'Y^3']
+   enough without X ['colour^3', 'colour^2 Y', 'gravity^2 Y', 'Y^3']
+   enough without X ['colour^3', 'weak^2 Y', 'gravity^2 Y', 'Y^3']
+   enough without X ['colour^2 Y', 'weak^2 Y', 'gravity^2 Y', 'Y^3']
+5. no massless charged field: 4 equations leave 2 sets: -1 (1,1,1), +1 (1,2,1/2); -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+   plus weak^2 Y alone: +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+== drop
+a. Y anomalous (Green-Schwarz with one axion: colour^2 Y / k_3 = weak^2 Y / k_2 = 2 Y^3 / (3 k_Y) = gravity^2 Y / 12)
+   solutions 2 | +2 (1,1,1), +7 (1,2,1/2), -4 (3,1,-1/3), +2 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+      sums ['0', '1', '1', '12', '5/2']
+      sums ['0', '0', '0', '0', '0']
+b. no energy bound, whole charges: one quark multiplet with charges 5/3, 2/3 and seven lepton families
+   sums ['0', '0', '0', '0', '0'] ; weights at 5/3 ['7/5', '2', '3/5', '2/5', '3/5']
+c. without colour^3 : 2 sets | -5 (1,1,1), +5 (1,2,1/2), +15 (3,1,-1/3), +10 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+c. without colour^2 Y : 2 sets | +4 (1,1,1), +5 (1,2,1/2), -2 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+c. without weak^2 Y : 2 sets | +3 (1,1,1), -3 (1,2,1/2), -3 (3,1,-1/3), +1 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+c. without gravity^2 Y : 2 sets | +1 (1,1,1), +5 (1,2,1/2), -3 (3,1,-1/3), +1 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+c. without Y^3 : 2 sets | -5 (1,1,1), +5 (1,2,1/2), -3 (3,1,-1/3), +1 (3,1,2/3), +1 (3,2,-5/6) || +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+== kY
+k_Y from which each kind of whole free charge fits, weight <= 1:
+   1/15 (3, 2, '1/6') Q
+   1/6 (3, 1, '-1/3') d
+   1/3 (1, 2, '1/2') anti-L or Higgs
+   2/3 (3, 1, '2/3') u
+   1 (1, 1, '1') e
+   5/3 (3, 2, '-5/6') X
+   8/3 (3, 1, '-4/3') 
+   3 (1, 2, '3/2') 
+   49/15 (3, 2, '7/6') 
+   4 (1, 1, '2') 
+   25/6 (3, 1, '5/3') 
+from k_Y: kinds, sets of the five equations, unique family | sets when no charged field may stay massless
+   1/15 1 0 False | 0 False 
+   1/6 2 0 False | 0 False 
+   1/3 3 0 False | 0 False 
+   2/3 4 0 False | 0 False 
+   1 5 1 True | 1 True 
+   5/3 6 1 True | 1 True 
+   8/3 7 2 False | 2 False -5 (1,1,1), +5 (1,2,1/2), -1 (3,1,-4/3), -1 (3,1,-1/3), +1 (3,2,-5/6); +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+   3 8 3 False | 2 False -5 (1,1,1), +5 (1,2,1/2), -1 (3,1,-4/3), -1 (3,1,-1/3), +1 (3,2,-5/6); +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+   49/15 9 4 False | 2 False -5 (1,1,1), +5 (1,2,1/2), -1 (3,1,-4/3), -1 (3,1,-1/3), +1 (3,2,-5/6); +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+   4 10 5 False | 3 False +2 (1,1,1), -1 (1,1,2), -3 (1,2,1/2), +1 (1,2,3/2); -5 (1,1,1), +5 (1,2,1/2), -1 (3,1,-4/3), -1 (3,1,-1/3), +1 (3,2,-5/6); +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6)
+   25/6 11 6 False | 4 False +2 (1,1,1), -1 (1,1,2), -3 (1,2,1/2), +1 (1,2,3/2); -5 (1,1,1), +5 (1,2,1/2), -1 (3,1,-4/3), -1 (3,1,-1/3), +1 (3,2,-5/6); +1 (1,1,1), -1 (1,2,1/2), -1 (3,1,-1/3), -1 (3,1,2/3), +1 (3,2,1/6); +7 (1,1,1), -7 (1,2,1/2), -1 (3,1,2/3), -1 (3,1,5/3), +1 (3,2,7/6)
+== fractions
+k_Y 5/3
+   free charge in 1/1: 6 kinds, 1 independent anomaly-free sets, 1 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(1/6)']
+   free charge in 1/2: 12 kinds, 7 independent anomaly-free sets, 2 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(-1/3)', '3x(1/6)']
+   free charge in 1/3: 19 kinds, 14 independent anomaly-free sets, 5 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/2)', '3x(-1/2)', '3x(-1/6)', '3x(1/6)', '3x(1/2)']
+   free charge in 1/4: 24 kinds, 19 independent anomaly-free sets, 6 of them without massless charged fields; multiplets c x y: ['1x(1/4)', '1x(1/2)', '1x(3/4)', '3x(-1/3)', '3x(-1/12)', '3x(1/6)', '3x(5/12)']
+   free charge in 1/6: 37 kinds, 32 independent anomaly-free sets, 10 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/3)', '1x(1/2)', '1x(2/3)', '3x(-1/2)', '3x(-1/3)', '3x(-1/6)', '3x(0)', '3x(1/6)', '3x(1/3)', '3x(1/2)']
+k_Y 3/2
+   free charge in 1/1: 5 kinds, 1 independent anomaly-free sets, 1 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(1/6)']
+   free charge in 1/2: 11 kinds, 6 independent anomaly-free sets, 2 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(-1/3)', '3x(1/6)']
+   free charge in 1/3: 17 kinds, 12 independent anomaly-free sets, 5 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/2)', '3x(-1/2)', '3x(-1/6)', '3x(1/6)', '3x(1/2)']
+   free charge in 1/4: 22 kinds, 17 independent anomaly-free sets, 5 of them without massless charged fields; multiplets c x y: ['1x(1/4)', '1x(1/2)', '3x(-1/3)', '3x(-1/12)', '3x(1/6)', '3x(5/12)']
+   free charge in 1/6: 35 kinds, 30 independent anomaly-free sets, 10 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/3)', '1x(1/2)', '1x(2/3)', '3x(-1/2)', '3x(-1/3)', '3x(-1/6)', '3x(0)', '3x(1/6)', '3x(1/3)', '3x(1/2)']
+k_Y 7/3
+   free charge in 1/1: 6 kinds, 1 independent anomaly-free sets, 1 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(1/6)']
+   free charge in 1/2: 14 kinds, 9 independent anomaly-free sets, 4 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '1x(1)', '3x(-1/3)', '3x(1/6)', '3x(2/3)']
+   free charge in 1/3: 21 kinds, 16 independent anomaly-free sets, 6 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/2)', '1x(5/6)', '3x(-1/2)', '3x(-1/6)', '3x(1/6)', '3x(1/2)']
+   free charge in 1/4: 29 kinds, 24 independent anomaly-free sets, 9 of them without massless charged fields; multiplets c x y: ['1x(1/4)', '1x(1/2)', '1x(3/4)', '1x(1)', '3x(-7/12)', '3x(-1/3)', '3x(-1/12)', '3x(1/6)', '3x(5/12)', '3x(2/3)']
+   free charge in 1/6: 42 kinds, 37 independent anomaly-free sets, 14 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/3)', '1x(1/2)', '1x(2/3)', '1x(5/6)', '1x(1)', '3x(-2/3)', '3x(-1/2)', '3x(-1/3)', '3x(-1/6)', '3x(0)', '3x(1/6)', '3x(1/3)', '3x(1/2)', '3x(2/3)']
+k_Y 3
+   free charge in 1/1: 8 kinds, 3 independent anomaly-free sets, 2 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '3x(-5/6)', '3x(1/6)']
+   free charge in 1/2: 16 kinds, 11 independent anomaly-free sets, 5 of them without massless charged fields; multiplets c x y: ['1x(1/2)', '1x(1)', '3x(-5/6)', '3x(-1/3)', '3x(1/6)', '3x(2/3)']
+   free charge in 1/3: 25 kinds, 20 independent anomaly-free sets, 9 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/2)', '1x(5/6)', '1x(7/6)', '3x(-5/6)', '3x(-1/2)', '3x(-1/6)', '3x(1/6)', '3x(1/2)', '3x(5/6)']
+   free charge in 1/4: 32 kinds, 27 independent anomaly-free sets, 10 of them without massless charged fields; multiplets c x y: ['1x(1/4)', '1x(1/2)', '1x(3/4)', '1x(1)', '3x(-5/6)', '3x(-7/12)', '3x(-1/3)', '3x(-1/12)', '3x(1/6)', '3x(5/12)', '3x(2/3)']
+   free charge in 1/6: 49 kinds, 44 independent anomaly-free sets, 17 of them without massless charged fields; multiplets c x y: ['1x(1/6)', '1x(1/3)', '1x(1/2)', '1x(2/3)', '1x(5/6)', '1x(1)', '1x(7/6)', '3x(-5/6)', '3x(-2/3)', '3x(-1/2)', '3x(-1/3)', '3x(-1/6)', '3x(0)', '3x(1/6)', '3x(1/3)', '3x(1/2)', '3x(2/3)', '3x(5/6)']
+examples (sums of the five equations, greatest weight at 5/3):
+   1/2: two quark families and one quark multiplet y = -1/3, no leptons | {('3', 2, '1/6'): 2, ('3', 1, '2/3'): -2, ('3', 1, '-1/3'): -2, ('3', 2, '-1/3'): 1, ('3', 1, '1/6'): -1, ('3', 1, '-5/6'): -1} ['0', '0', '0', '0', '0'] 3/4
+   1/3: one quark family and one multiplet y = -1/6, no leptons | {('3', 2, '1/6'): 1, ('3', 1, '2/3'): -1, ('3', 1, '-1/3'): -1, ('3', 2, '-1/6'): 1, ('3', 1, '1/3'): -1, ('3', 1, '-2/3'): -1} ['0', '0', '0', '0', '0'] 3/5
+   1/4: quark multiplet y = -1/12 and lepton multiplet y = 1/4 | {('3', 2, '-1/12'): 1, ('3', 1, '5/12'): -1, ('3', 1, '-7/12'): -1, ('1', 2, '1/4'): 1, ('1', 1, '3/4'): -1, ('1', 1, '1/4'): 1} ['0', '0', '0', '0', '0'] 47/80
+   1/6: one quark multiplet y = 0 alone | {('3', 2, '0'): 1, ('3', 1, '1/2'): -1, ('3', 1, '-1/2'): -1} ['0', '0', '0', '0', '0'] 7/12
+halves: least k_Y of each multiplet: {'3x(-1/3)': '25/24', '3x(2/3)': '49/24', '1x(1)': '9/4'}
+== level2
+17 kinds that can be handed: (1,1,1), (1,2,1/2), (1,2,3/2), (1,3,1), (3,1,-4/3), (3,1,-1/3), (3,1,2/3), (3,2,-5/6), (3,2,1/6), (3,2,7/6), (3,3,-1/3), (3,3,2/3), (8,1,1), (8,2,1/2), (6b,1,-1/3), (6b,1,2/3), (6b,2,1/6) | independent sets 12
+two quark families and one sextet multiplet of the opposite hand, no leptons: sums ['0', '0', '0', '0', '0'] ; weights of the sextets ['69/80', '4/5', '7/10']
+== couplings
+known particles: string scale 2.7e+17 GeV, k_Y / k_2 = 1.25, k_3 / k_2 = 1.01
+superpartners at 1e3 GeV: string scale 3.7e+17 GeV, k_Y / k_2 = 1.45, k_3 / k_2 = 1.07
+at 1e7: string scale 3.3e+17 GeV, k_Y / k_2 = 1.37, k_3 / k_2 = 1.04
+at 1e10: string scale 3.1e+17 GeV, k_Y / k_2 = 1.33, k_3 / k_2 = 1.03
+== z
+one massless Weyl field without colour and weak force adds to the Z width (MeV; LEP error 2.3): {'1/6': 1.0, '1/4': 2.2, '1/3': 4.0, '1/2': 8.9, '1': 35.6}
+a colour triplet: {'1/6': 3.0, '1/3': 11.9, '2/3': 47.5, '5/6': 74.3}
+== strings
+M30 {"k_Y": "3", "components": 448, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 0, "free charges": [], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 60, "only whole families": true, "outside the weight bound": 0}
+M43 {"k_Y": "5/3", "components": 368, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 2, "free charges": ["1/2"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 36, "only whole families": true, "outside the weight bound": 0}
+   M43, anomalous charge q: tr q^3 / (3 k_q), tr q / 24, tr T^2 q (weak): 199.99999999999983 199.99999999999986 199.99999999999983
+M46 {"k_Y": "3/2", "components": 312, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 4, "free charges": ["1/4", "1/3", "2/3"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 32, "only whole families": true, "outside the weight bound": 0}
+M47 {"k_Y": "3/2", "components": 306, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 4, "free charges": ["1/4", "1/3", "2/3"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 32, "only whole families": true, "outside the weight bound": 0}
+M54 {"k_Y": "7/3", "components": 346, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 5, "free charges": ["1/6", "1/3", "1/2", "2/3"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 28, "only whole families": true, "outside the weight bound": 0}
+M56 {"k_Y": "5/3", "components": 310, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 2, "free charges": ["1/2"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 38, "only whole families": true, "outside the weight bound": 0}
+M57 {"k_Y": "5/3", "components": 456, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 1, "free charges": ["1/2"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 50, "only whole families": true, "outside the weight bound": 0}
+1 shifts, 1 readings; extra pairs Q, u, d, e: {'[0, 0, 3, 0]': 1}
+loose fractions: Counter({False: 1})
+M58 {"k_Y": "5/3", "components": 358, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 2, "free charges": ["1/2"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 32, "only whole families": true, "outside the weight bound": 0}
+1 shifts, 1 readings; extra pairs Q, u, d, e: {'[0, 0, 2, 0]': 1}
+loose fractions: Counter({True: 1})
+M59 {"k_Y": "5/3", "components": 316, "whole kinds, net": {"1,1,1": 3, "1,2,1/2": -3, "3,1,-1/3": -3, "3,1,2/3": -3, "3,2,1/6": 3}, "fractional kinds": 2, "free charges": ["1/2"], "fractional, net not 0": {}, "five sums": ["0", "0", "0", "0", "0"], "weak doublets": 34, "only whole families": true, "outside the weight bound": 0}

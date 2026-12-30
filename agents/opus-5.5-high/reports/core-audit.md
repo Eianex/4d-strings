@@ -12,6 +12,8 @@
 
 # core-audit: revisión del tercer paso de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 73.** En el §6, «hay electrones» sobra como dato de entrada: el quark es de espín 1/2 y basta. El electrón pasa a ser un resultado (R12281, R12286). Y «el color no tiene mano neta» sí es un dato necesario para quitar D = 8 (R12283).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11820 a R11833, solo propuestas. Rama `opus-5.5-high/core-audit`. Un autor, de la misma línea que lo revisado: **no es una revisión externa**. Programa: [core_audit.py](../scripts/core_audit.py), unos tres minutos. Salidas: [core_audit.txt](../data/core_audit.txt) y [core_audit.json](../data/core_audit.json).
 
 ## 1. En una página

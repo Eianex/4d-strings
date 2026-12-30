@@ -1,0 +1,49 @@
+1. PARTS BY DIMENSION (superstring, 10 - D inner directions)
+ D  asked  dilaton  half-per-direction  missing  one circle + dilaton - asked
+ 9   16/7      2/7          1/2          25/14          0
+ 8    7/3      1/3            1            4/3          0
+ 7   12/5      2/5          3/2           9/10          0
+ 6    5/2      1/2            2            1/2          0
+ 5    8/3      2/3          5/2            1/6          0
+ 4      3        1            3              0          0
+ 3      4        2          7/2            1/2          0
+10    9/4      1/4            0            9/4   no circle
+ same, starting from C dimensions: integer D with missing = 0
+   C = 10 D = [4]
+   C = 11 D = [3, 6]
+ field with q legs spread evenly over all inner directions, dilaton apart:
+   D = 4 q = 3
+2. EQUAL TURNS ON BOTH SIDES, D = 4 (T sizes, U shapes, still planes of powers)
+   order  3 (1, 1, 1): T 9, U 0, a power leaves a plane still: False
+   order  4 (1, 1, 2): T 5, U 1, a power leaves a plane still: True
+   order  6 (1, 1, 4): T 5, U 0, a power leaves a plane still: True
+   order  6 (1, 2, 3): T 3, U 1, a power leaves a plane still: True
+   order  7 (1, 2, 4): T 3, U 0, a power leaves a plane still: False
+   order  8 (1, 2, 5): T 3, U 0, a power leaves a plane still: True
+   order  8 (1, 3, 4): T 3, U 1, a power leaves a plane still: True
+   order 12 (1, 4, 7): T 3, U 0, a power leaves a plane still: True
+   order 12 (1, 5, 6): T 3, U 1, a power leaves a plane still: True
+3. NINE SIZES: K = - ln det(T + T*), W constant
+   K_i K^ij K_j = 3
+4. DILATON SHARE p, PLANE SHARES p1 + p2 + p3 = 1 - p (gravitino mass^2 = 1)
+   scalar at a fixed point: 2*p - 1
+   mean of breaking direction, equal planes: -4*p*(2*p - 1)
+   best plane shares: [{a: 1/3 - p/3, b: 1/3 - p/3}]
+   scalar of plane i without turn, 1 - 3 p_i, at p = 1/2: 1/2
+5. Str M^2 = 2 Q m^2 when only the sizes break (dilaton part 0)
+   Q = -n_twisted - 9
+6. ONE-LOOP MIXING: K = - ln(s + e ln t) - 3 ln t, dilaton equation D_S W = 0
+   parts from sizes: (3*Y + e)/Y
+7. STORED: third on both sides, two lines, three net families, k_Y = 5/3
+   0 T SU3 SU3 SO12' | must sit at fixed points: ['Q', 'u', 'e']
+   5 T SU3 SU3 SU4' SU4' | must sit at fixed points: ['Q', 'u', 'e']
+   6 T SU3 SU3 SU7' | must sit at fixed points: ['Q', 'u', 'e']
+   7 T SU3 SU3 SU7' | must sit at fixed points: ['Q', 'u', 'e']
+   26 U SU4 SU4 SO12' | must sit at fixed points: ['d', 'L']
+   27 U SU4 SU4 SU2' SU2' SU2' | must sit at fixed points: ['d', 'L']
+   28 U SU4 SU4 SU2' SU2' SU2' | must sit at fixed points: ['d', 'L']
+   29 U SU4 SU4 SU3' SU4' | must sit at fixed points: ['d', 'L']
+   30 U SU4 SU4 SU4' SU4' | must sit at fixed points: ['d', 'L']
+   blocked: some light family member at a fixed point = False: 14
+   blocked: some light family member at a fixed point = True: 15
+   can reach our forces: some light family member at a fixed point = True: 9

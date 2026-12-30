@@ -4,6 +4,8 @@
 
 # core-stop: ¿algo detiene al par 289 + 297 en el punto de trabajo de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN al §4** (R12640, `core-push15`): las direcciones libres son 13, no 15; dos las gasta una raíz rota del SU(3) oculto. El par sigue siendo libre.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al §1 y al §6.** Los nueve acoplos valen g (R12502). «El muelle empuja hacia fuera» vale solo con los demás valores apagados (R12503). En el punto de trabajo tira hacia dentro, si solo el dilatón rompe la supersimetría a energía cero (R12505), un vacío que no se conoce. «Seis pequeñas» sigue impuesto (R12509).
 
 > **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12440 a R12451; un autor. El trío S′ · S · V de M60 sí está encendido en el punto vecino de `core-charm60` (Azc): 0,49, 0,49 y 0,52, leído de los datos. Que la pareja crezca «hasta 300 veces» es lo que dicen las ecuaciones cortas; solo es fiable hasta 3 veces, que son 1,5 en tamaño.

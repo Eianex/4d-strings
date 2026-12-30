@@ -4,6 +4,8 @@
 
 # core-cut: cuántas fuerzas quedan de verdad, contadas sin un corte fijo
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12660 a R12669; un autor. Repetido al integrar, con la misma salida. El rango 14 de M1 y el 13 de M56 se han contado también con otro código en la prueba de la integración.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12660 a R12669, solo propuestas. Rama `opus-5.5-high/core-cut`. Un autor, sin revisar, nivel árbol y supersimetría exacta. Programa: [core_cut.py](../scripts/core_cut.py). Salida: [core_cut.txt](../data/core_cut.txt). Sigue a `core-point51`.
 
 ## 1. Una página para el propietario

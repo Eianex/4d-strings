@@ -1,0 +1,90 @@
+Outputs of core_push15.py (report core-push15.md). Masses squared in units of the gravitino, X = size of a value.
+== kinds
+directions of broken hidden roots inside the 15 stored: [{264: 0.72, 288: 0.2, 191: 0.04, 190: 0.04}, {105: 0.84, 120: 0.08, 260: 0.04, 261: 0.04}] | sign choices left by W to four fields: 8
+free directions stored 15 really free 13 | weight of fields that are off: {4: 1.0, 93: 0.01, 112: 1.0, 161: 0.06, 191: 0.01, 264: 0.18, 288: 0.8}
+part on the 28 values, singular values [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.993, 0.969, 0.0, 0.0, 0.0] | pure switching on: 3
+independent changes of the 28 sizes: 10
+right-moving classes among the 50 even fields: 15
+   sector 0 [4, 25, 27, 46] holds a set of zero charge: {4: 0.333, 25: 0.333, 27: 0.333}
+   sector 3 [289, 294, 297, 301] holds a set of zero charge: {289: 0.5, 297: 0.5}
+classes among the 28 values: [[27, 46], [74, 103], [106], [110], [121, 248], [128], [129], [164, 194, 216, 267], [165, 195, 217, 268], [202, 262], [203, 263], [257], [266], [287, 309], [289, 297]]
+combinations of the 28 sizes of zero charge: 15 | can grow without limit by charges alone: {27: True, 46: True, 74: True, 103: True, 106: True, 110: True, 121: True, 128: True, 129: True, 164: True, 165: True, 194: True, 195: True, 202: True, 203: True, 216: True, 217: True, 248: True, 257: True, 262: True, 263: True, 266: True, 267: True, 268: True, 287: True, 289: True, 297: True, 309: True}
+== matrix
+1/alpha 15: chiral masses 1.9e+16 to 7.4e+17 GeV, left without mass 202; vectors 1.3e+17 to 9.1e+17
+   cut logarithms    | eigenvalues [0.71, 0.76, 0.86, 0.91, 0.94, 0.97, 0.99, 0.99, 1.02, 1.05, 1.06, 1.08, 1.2] | pair 0.77 | lowest is made of {257: 0.97}
+      each of the 28 fields alone, lowest {263: 0.31, 262: 0.33, 46: 0.59, 297: 0.63, 128: 0.63, 129: 0.63} | 50 x 50 lowest [-5.82, -2.23, -1.9]
+   with finite parts | eigenvalues [0.73, 0.84, 0.88, 0.91, 0.95, 0.97, 0.98, 1.02, 1.04, 1.05, 1.07, 1.08, 1.18] | pair 0.85 | lowest is made of {257: 0.98}
+      each of the 28 fields alone, lowest {263: 0.34, 262: 0.35, 128: 0.65, 129: 0.65, 257: 0.73, 267: 0.74} | 50 x 50 lowest [-5.65, -2.15, -1.83]
+1/alpha 19: chiral masses 1.5e+16 to 5.8e+17 GeV, left without mass 202; vectors 1.1e+17 to 7.2e+17
+   cut logarithms    | eigenvalues [0.76, 0.77, 0.86, 0.93, 0.97, 0.98, 0.99, 1.0, 1.05, 1.06, 1.08, 1.1, 1.19] | pair 0.78 | lowest is made of {257: 0.94}
+      each of the 28 fields alone, lowest {263: 0.47, 262: 0.48, 46: 0.61, 297: 0.63, 267: 0.69, 268: 0.7} | 50 x 50 lowest [-4.4, -1.54, -1.28]
+   with finite parts | eigenvalues [0.78, 0.84, 0.87, 0.93, 0.98, 0.99, 1.0, 1.04, 1.05, 1.05, 1.08, 1.1, 1.18] | pair 0.85 | lowest is made of {257: 0.98}
+      each of the 28 fields alone, lowest {263: 0.49, 262: 0.5, 267: 0.74, 46: 0.74, 128: 0.74, 129: 0.75} | 50 x 50 lowest [-4.27, -1.48, -1.23]
+1/alpha 25: chiral masses 1.1e+16 to 4.4e+17 GeV, left without mass 202; vectors 8.0e+16 to 5.5e+17
+   cut logarithms    | eigenvalues [0.79, 0.8, 0.87, 0.94, 0.99, 0.99, 1.01, 1.02, 1.06, 1.06, 1.08, 1.11, 1.18] | pair 0.8 | lowest is made of {289: 0.49, 297: 0.36, 110: 0.06}
+      each of the 28 fields alone, lowest {263: 0.6, 262: 0.61, 46: 0.65, 297: 0.66, 267: 0.71, 268: 0.72} | 50 x 50 lowest [-3.12, -0.92, -0.73]
+   with finite parts | eigenvalues [0.82, 0.84, 0.88, 0.95, 0.99, 1.01, 1.01, 1.02, 1.05, 1.06, 1.09, 1.1, 1.17] | pair 0.85 | lowest is made of {257: 0.97}
+      each of the 28 fields alone, lowest {263: 0.62, 262: 0.63, 46: 0.75, 267: 0.75, 268: 0.76, 297: 0.78} | 50 x 50 lowest [-3.02, -0.88, -0.69]
+== charged
+sum of X 69.4 | extra energy 2 xi N^-1 xi 14.4 | even fields with a charge the 28 values leave unbroken: []
+   derivatives against differences: 2e-06 -0.0
+tree level, with the extra energy: eigenvalues [-0.48, -0.21, -0.14, -0.01, 0.48, 0.92, 0.94, 0.96, 0.99, 1.0, 1.0, 1.19, 1.31] | pair 1.0 | real directions, lowest [-0.48, -0.48, -0.21, -0.21]
+1/alpha 15 cut    | eigenvalues [-0.46, -0.22, -0.14, 0.19, 0.47, 0.71, 0.75, 0.8, 0.94, 0.95, 1.02, 1.21, 1.26] | pair 0.77 | lowest is {4: 1.0} | real directions, lowest [-0.46, -0.46, -0.22] {4: 1.0}
+1/alpha 15 finite | eigenvalues [-0.46, -0.16, -0.13, 0.17, 0.48, 0.73, 0.79, 0.85, 0.94, 0.96, 1.01, 1.19, 1.26] | pair 0.85 | lowest is {4: 1.0} | real directions, lowest [-0.46, -0.46, -0.16] {4: 1.0}
+1/alpha 19 cut    | eigenvalues [-0.43, -0.22, -0.12, 0.19, 0.49, 0.75, 0.76, 0.8, 0.96, 0.97, 1.03, 1.22, 1.28] | pair 0.78 | lowest is {4: 1.0} | real directions, lowest [-0.43, -0.43, -0.22] {4: 1.0}
+1/alpha 19 finite | eigenvalues [-0.43, -0.17, -0.1, 0.17, 0.5, 0.78, 0.79, 0.85, 0.97, 0.97, 1.02, 1.21, 1.28] | pair 0.85 | lowest is {4: 1.0} | real directions, lowest [-0.43, -0.43, -0.17] {4: 1.0}
+1/alpha 25 cut    | eigenvalues [-0.41, -0.23, -0.1, 0.17, 0.51, 0.78, 0.8, 0.81, 0.97, 0.98, 1.04, 1.23, 1.29] | pair 0.8 | lowest is {4: 1.0} | real directions, lowest [-0.41, -0.41, -0.23] {4: 1.0}
+1/alpha 25 finite | eigenvalues [-0.41, -0.19, -0.09, 0.16, 0.51, 0.8, 0.82, 0.85, 0.98, 0.99, 1.03, 1.22, 1.29] | pair 0.85 | lowest is {4: 1.0} | real directions, lowest [-0.41, -0.41, -0.19] {4: 1.0}
+== bend
+1/alpha 15 the same + one loop: real directions, lowest [0.75, 0.86, 0.87, 0.88, 0.91, 0.93, 0.95, 0.96] highest 1.69, negative 0 | pair (size, phase) [0.9, 0.75] | lowest: {289: 0.59, 297: 0.31} {268: 0.29, 267: 0.19, 110: 0.15, 216: 0.06, 217: 0.06, 165: 0.06} {289: 0.3, 297: 0.21, 110: 0.16, 164: 0.05, 267: 0.04, 268: 0.04}
+1/alpha 15 all three: real directions, lowest [0.31, 0.31, 0.33, 0.34, 0.34, 0.54, 0.6, 0.62] highest 2.42, negative 0 | pair (size, phase) [0.93, 0.74] | lowest: {112: 1.0} {121: 0.32, 128: 0.15, 129: 0.15, 266: 0.07, 46: 0.05, 202: 0.03} {4: 1.0}
+1/alpha 19 equal masses at the start: real directions, lowest [0.91, 0.91, 0.98, 0.98, 1.06, 1.06, 1.07, 1.07] highest 1.86, negative 0 | pair (size, phase) [1.03, 1.03] | lowest: {110: 0.37, 268: 0.19, 297: 0.13, 267: 0.11, 165: 0.05, 164: 0.04} {289: 0.18, 267: 0.17, 297: 0.16, 268: 0.14, 164: 0.11, 165: 0.06} {257: 0.71, 74: 0.05, 289: 0.03}
+1/alpha 19 the same + one loop: real directions, lowest [0.76, 0.86, 0.88, 0.91, 0.96, 0.97, 0.98, 0.98] highest 1.69, negative 0 | pair (size, phase) [0.88, 0.76] | lowest: {289: 0.59, 297: 0.31} {268: 0.29, 267: 0.2, 110: 0.16, 217: 0.07, 216: 0.07, 165: 0.07} {257: 0.72, 164: 0.1, 165: 0.05, 267: 0.03, 110: 0.03}
+1/alpha 19 the same + charge of the dilaton: real directions, lowest [0.51, 0.51, 0.57, 0.58, 0.58, 0.63, 0.69, 0.73] highest 2.57, negative 0 | pair (size, phase) [1.05, 1.02] | lowest: {112: 1.0} {121: 0.26, 110: 0.14, 129: 0.11, 128: 0.11, 266: 0.08, 46: 0.05} {4: 1.0}
+1/alpha 19 all three: real directions, lowest [0.32, 0.32, 0.35, 0.38, 0.38, 0.62, 0.63, 0.67] highest 2.45, negative 0 | pair (size, phase) [0.91, 0.75] | lowest: {112: 1.0} {121: 0.32, 128: 0.15, 129: 0.15, 266: 0.07, 46: 0.05, 202: 0.03} {4: 1.0}
+1/alpha 25 the same + one loop: real directions, lowest [0.78, 0.87, 0.89, 0.91, 0.98, 0.99, 1.0, 1.03] highest 1.69, negative 0 | pair (size, phase) [0.88, 0.79] | lowest: {289: 0.59, 297: 0.31} {268: 0.29, 267: 0.19, 110: 0.18, 217: 0.07, 216: 0.07, 165: 0.06} {164: 0.38, 165: 0.19, 110: 0.18, 267: 0.09, 289: 0.06, 268: 0.05}
+1/alpha 25 all three: real directions, lowest [0.33, 0.33, 0.38, 0.41, 0.41, 0.63, 0.68, 0.69] highest 2.47, negative 0 | pair (size, phase) [0.9, 0.78] | lowest: {112: 1.0} {121: 0.32, 128: 0.15, 129: 0.15, 266: 0.08, 46: 0.05, 202: 0.03} {4: 1.0}
+asymmetry of the matrices: 3.885780586188048e-16
+== margin
+1/alpha 15: lowest 0.75; turns if every chiral logarithm grows by 1.66 (masses 5 times smaller) | if the loop is 3.7 times larger | pair alone turns at 1.99
+1/alpha 19: lowest 0.76; turns if every chiral logarithm grows by 2.13 (masses 8 times smaller) | if the loop is 3.8 times larger | pair alone turns at 2.46
+1/alpha 25: lowest 0.78; turns if every chiral logarithm grows by 2.88 (masses 18 times smaller) | if the loop is 4.2 times larger | pair alone turns at 3.21
+   string scale 4e17: lowest 0.82, negative 0, pair [1.04, 0.92], lowest made of {257: 0.97} | with the charge of the dilaton 0.42
+   string scale 2e18: lowest 0.59, negative 0, pair [0.71, 0.6], lowest made of {289: 0.62, 297: 0.29} | with the charge of the dilaton 0.2
+   massless loops to 1e5 GeV: lowest 0.76, negative 0, pair [0.88, 0.76], lowest made of {289: 0.59, 297: 0.31} | with the charge of the dilaton 0.32
+   massless loops to 1e12 GeV: lowest 0.76, negative 0, pair [0.88, 0.76], lowest made of {289: 0.59, 297: 0.31} | with the charge of the dilaton 0.32
+   all masses / 10: lowest 0.04, negative 0, pair [0.23, 0.11], lowest made of {289: 0.46, 297: 0.37, 110: 0.09} | with the charge of the dilaton -0.07
+   all masses / 100: lowest -0.69, negative 4, pair [-0.45, -0.58], lowest made of {289: 0.44, 297: 0.38, 110: 0.1} | with the charge of the dilaton -0.8
+   all masses / 1e7: lowest -4.37, negative 18, pair [-3.93, -4.06], lowest made of {289: 0.45, 297: 0.38, 110: 0.1} | with the charge of the dilaton -4.45
+   only particles that feel our forces made lighter, 1/alpha 19: lowest {3: 0.63, 10: 0.48, 30: 0.35, 100: 0.2, 10000.0: -0.38, 10000000.0: -1.25} | their number with mass 52
+   breaking shared with the sizes, three equal planes: lowest sign turns at c = 1.0 | made of {289: 0.24, 4: 0.14, 288: 0.13, 164: 0.1, 165: 0.04, 110: 0.04}
+   breaking shared with the sizes, only the 1/3 plane: lowest sign turns at c = 0.25 | made of {4: 1.0}
+   breaking shared with the sizes, only the two 1/6 planes: lowest sign turns at c = 0.6 | made of {289: 0.64, 297: 0.27, 164: 0.03}
+== slope
+1/alpha 15 equal masses + loop: relative growth of each size X, lowest and highest {202: -3.25, 203: -3.25, 248: -3.17, 287: -3.14} {268: -1.46, 267: -1.45, 297: -1.38, 266: -1.19, 106: -1.16, 46: -0.71} | pair [-1.52, -1.38] | sum of X -1.64
+1/alpha 15 with the charge of the dilaton: relative growth of each size X, lowest and highest {287: -2.78, 248: -2.55, 202: -2.14, 203: -2.14} {106: -0.88, 266: -0.61, 121: -0.58, 46: -0.31, 128: 0.03, 129: 0.03} | pair [-1.62, -1.21] | sum of X -1.19
+1/alpha 19 equal masses + loop: relative growth of each size X, lowest and highest {202: -3.31, 203: -3.31, 248: -3.24, 287: -3.18} {268: -1.48, 267: -1.48, 297: -1.4, 266: -1.22, 106: -1.18, 46: -0.72} | pair [-1.54, -1.4] | sum of X -1.67
+1/alpha 19 with the charge of the dilaton: relative growth of each size X, lowest and highest {287: -2.82, 248: -2.61, 202: -2.2, 203: -2.2} {106: -0.9, 121: -0.64, 266: -0.63, 46: -0.32, 128: -0.02, 129: -0.02} | pair [-1.64, -1.23] | sum of X -1.22
+1/alpha 25 equal masses + loop: relative growth of each size X, lowest and highest {202: -3.36, 203: -3.36, 248: -3.29, 287: -3.2} {268: -1.51, 267: -1.5, 297: -1.44, 266: -1.24, 106: -1.2, 46: -0.74} | pair [-1.59, -1.44] | sum of X -1.69
+1/alpha 25 with the charge of the dilaton: relative growth of each size X, lowest and highest {287: -2.84, 248: -2.66, 202: -2.25, 203: -2.25} {106: -0.92, 121: -0.72, 266: -0.65, 46: -0.33, 128: -0.09, 129: -0.09} | pair [-1.69, -1.27] | sum of X -1.25
+least sum of X that the charges allow with these 28 fields (F not asked): 27.0, now 69.4; fields on there: {27: 3.0, 46: 3.0, 74: 1.0, 103: 3.0, 106: 4.0, 110: 3.0, 216: 1.0, 266: 3.0, 267: 3.0, 309: 3.0}
+1/alpha 15 least mean m^2 over all combinations of zero charge: the 28 values 0.84 {289: 0.5, 297: 0.5} | the 50 even fields -2.54 {294: 0.5, 301: 0.5}
+1/alpha 19 least mean m^2 over all combinations of zero charge: the 28 values 0.82 {289: 0.5, 297: 0.5} | the 50 even fields -1.81 {294: 0.5, 301: 0.5}
+1/alpha 25 least mean m^2 over all combinations of zero charge: the 28 values 0.82 {289: 0.5, 297: 0.5} | the 50 even fields -1.16 {294: 0.5, 301: 0.5}
+== payer
+paid by the 28 values in proportion, sign +1: push on each size 1 - p^2 / X^2 = 0.46, lowest second derivative 0.25, relative growth of the pair at first {289: -0.37, 297: -0.42}; the pair alone rests at X289 = 1.4 (now 2.1), length of the direction x 1.16 (now 1.21)
+paid by the 28 values in proportion, sign -1: push on each size 1 - p^2 / X^2 = -6.46, lowest second derivative -11.11, relative growth of the pair at first {289: 14.67, 297: 12.25}; the pair alone rests at X289 = 8.8 (now 2.1), length of the direction x 1.47 (now 1.21)
+== half
+massless to two values: 202 | all are treated as massless down to `low`, so the four pairs are already as light as possible
+share of the couplings of each free direction with two massless partners: [0.008, 0.002, 0.002, 0.005, 0.004, 0.006, 0.004, 0.004, 0.001, 0.004, 0.003, 0.018, 0.004] | with one at least [0.29, 0.17, 0.24, 0.3, 0.29, 0.27, 0.25, 0.22, 0.15, 0.26, 0.23, 0.29, 0.27] | 202 310
+== dilaton
+hidden groups: ['A1', 'A1', 'A1', 'A2', 'A2', 'D4'] | fields that feel SO(8): 24 | their masses to two values, in units g sqrt(X): [0.0]
+1/alpha 15, three octets light: b = 12, scale of SO(8) 3.3e+14 GeV, L^3 / M_P^2 = 6.5e+06 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 32, zero energy needs 1.73
+1/alpha 15, octets heavy: b = 18, scale of SO(8) 4.6e+15 GeV, L^3 / M_P^2 = 1.7e+10 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 32, zero energy needs 1.73
+   sum |field|^2 = 0.37 M_P^2, proportional to alpha: d energy / d ln(1/alpha) = -0.37 gravitino^2 M_P^2, towards weaker coupling
+1/alpha 19, three octets light: b = 12, scale of SO(8) 4.1e+13 GeV, L^3 / M_P^2 = 1.2e+04 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 41, zero energy needs 1.73
+1/alpha 19, octets heavy: b = 18, scale of SO(8) 1.1e+15 GeV, L^3 / M_P^2 = 2.5e+08 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 41, zero energy needs 1.73
+   sum |field|^2 = 0.29 M_P^2, proportional to alpha: d energy / d ln(1/alpha) = -0.29 gravitino^2 M_P^2, towards weaker coupling
+1/alpha 25, three octets light: b = 12, scale of SO(8) 1.8e+12 GeV, L^3 / M_P^2 = 9.7e-01 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 53, zero energy needs 1.73
+1/alpha 25, octets heavy: b = 18, scale of SO(8) 1.4e+14 GeV, L^3 / M_P^2 = 4.7e+05 GeV | one exponential: F of the dilaton / gravitino = 1 + 2 x 2 pi x / 6 = 53, zero energy needs 1.73
+   sum |field|^2 = 0.22 M_P^2, proportional to alpha: d energy / d ln(1/alpha) = -0.22 gravitino^2 M_P^2, towards weaker coupling

@@ -12,6 +12,8 @@
 
 # core-audit: revisión del tercer paso de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 77.** La frase en tres pasos se lee con sus condiciones: cuerda cerrada, color sin mano neta y nada más con mano que lleve a la vez color y fuerza débil (R12780, R12785).
+
 > **Nota del 30 de diciembre de 2026, integración 75.** R11821 no necesita campos internos libres para D = 4; solo para «seis direcciones giran» (R12520). «Sin restos con mano» se puede pedir solo a lo que lleva color y fuerza débil a la vez (R12522).
 
 > **Nota del 30 de diciembre de 2026, integración 73.** En el §6, «hay electrones» sobra como dato de entrada: el quark es de espín 1/2 y basta. El electrón pasa a ser un resultado (R12281, R12286). Y «el color no tiene mano neta» sí es un dato necesario para quitar D = 8 (R12283).

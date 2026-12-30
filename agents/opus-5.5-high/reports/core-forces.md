@@ -8,6 +8,8 @@
 
 # core-forces: solo nuestras fuerzas, en las cuerdas de la versión B
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Las cuentas de R11720, R11722, R11723 y R11730 se han repetido sin corte fijo y no cambian (R12664, R12666). Lo que se dice de M51 vale solo con F de tres campos. El programa guarda las raíces ocultas sin signos; no afecta a D = 0 en los puntos usados (`core-push15`).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. CORE-52. IDs R11720 a R11732, solo propuestas. Rama `opus-5.5-high/core-forces`. Un autor, sin revisar, a nivel árbol. Programa: [core_forces.py](../scripts/core_forces.py). Salidas: [core_forces.txt](../data/core_forces.txt) y [core_forces_51.json](../data/core_forces_51.json).
 
 ## 1. En una página

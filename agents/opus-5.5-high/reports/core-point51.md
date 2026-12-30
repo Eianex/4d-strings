@@ -4,6 +4,8 @@
 
 # core-point51: ¿es P el primer punto nuestro que se queda en cuatro dimensiones?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12560 a R12571; un autor. Repetido al integrar: misma salida, salvo que la búsqueda de puntos se guardó con otras semillas; en las comunes salen las mismas cuentas de fuerzas. R11144 y R12483 quedan sustituidos por R12562. Donde dice que «dos grandes, seis no» sigue impuesto, léase con R12680: el dos sale de la mano del quark; lo que no tiene causa conocida es qué sujeta el interior.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12560 a R12571, solo propuestas. Rama `opus-5.5-high/core-point51`. Un autor, sin revisar, nivel árbol y supersimetría exacta. Programa: [core_point51.py](../scripts/core_point51.py). Salida: [core_point51.txt](../data/core_point51.txt). Sigue a `core-hold` y usa el punto P de `core-m51`.
 
 ## 1. Una página para el propietario

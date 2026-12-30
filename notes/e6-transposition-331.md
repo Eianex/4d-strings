@@ -9280,7 +9280,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Entre D = 3 y 10, con un interior unitario de espectro discreto, un solo lado con compañeros y el quark observado, solo queda D = 4 (R12520). Signos de espín (D − 2)/2: 4, 3, 2 y 1 en D = 10, 8, 6 y 4; con un número impar la antipartícula cambia de mano. D = 8 cae por tr C³ · tr W². Ya contenido en R8300 y R8340.
 - **CORRECCIÓN a R12282, R11821 y §482:** «campos derechos internos libres» no es hipótesis de D = 4. Sí lo es de «las seis giran», 48 de 192, los 132 tamaños y la energía por dirección (R12523).
 - Para cualquier interior: con materia con mano, ninguna fuerza sale del lado del espín (R12521; Dixon, Kaplunovsky y Vafa, enunciado en D = 4).
-- D = 8 a niveles cualesquiera: tripletes netos por doblete, 12 k₃/k₂ (R12522). A igual nivel, 12.
+- D = 8 a niveles cualesquiera: tripletes netos por doblete, 12/k₂ (R12522, corregido por R12781: antes ponía 12 k₃/k₂).
 - Enrollar sin más desde 10, 8 o 6 da 4 + 4, 2 + 2 o 1 + 1 manos (R12525): la mano nace de algo especial del interior.
 
 | impuesto | observado | deducido |
@@ -9357,9 +9357,139 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Punto de 28 valores: 25 siguen sin masa y resuelven D = 0 de las otras 21 cargas; F = 0 a todos los tamaños es heurístico (R12610).
 - **CORRECCIÓN a §499:** M1 gira también la izquierda y la demostración no la cubre; «se abre a D = 6» queda en probable (R12611).
 
+## 505. El tronco 26 → 10 → 4 sin la palabra «grande» (R12680 a R12690)
+
+`core_trunk.py`. Un autor, acoplo débil; sin cuerdas nuevas.
+
+- **Enunciado sin círculo:** entre los mundos de cuerda débil con D direcciones sin fin, planas e iguales en todos sus puntos, D de 3 a 10, y un interior unitario de espectro discreto, solo D = 4 admite el quark observado (R12681). «Dos grandes, seis no» sale de lo impuesto (R12680); que haya direcciones sin fin y un interior discreto, no.
+- **Impuesto, cuatro frases:** cuerda cerrada débil a toda distancia; como mucho una supersimetría de superficie por lado; espacio plano, uniforme y duradero; interior unitario discreto (R12687). «Un solo lado» se deduce: hace falta uno para el espín 1/2 y R11000 prohíbe dos (R12686).
+- **Techo para cualquier interior:** una copia pesada de un gluon tiene α′M² = 4h; hasta 4π/(3α) copias por debajo de 1/√α′: 50, 80, 105 y 209 con 1/α = 12, 19, 25 y 50 (R12683, R12684; orden de magnitud).
+- **La mano no acota tamaños** entre la cuerda y 10⁻¹⁹ m: el segmento de M56 es el contraejemplo (R12682). De 100 a 4 · 10¹⁴ longitudes solo excluye «cuerda débil» junto con las intensidades medidas; de 1 a 100, nada (R12685).
+- **Primer hueco:** «duradero», sin ninguna cuerda guardada que lo demuestre (R12688). Ningún número medible; prohíbe la escalera de gluones por debajo de unos 10¹⁵ GeV (R12689).
+- Los informes anteriores al tronco decían «sigue impuesto» (R12491, R12551): léanse con R12680. Lo que no tiene causa es qué sujeta el interior.
+
+## 506. M51 en el punto P: abierto y con B − L (R12560 a R12571)
+
+`core_point51.py`. Nivel árbol, supersimetría exacta.
+
+- Los seis términos permitidos de seis campos que darían masa a 229 o 235 son cero exacto (R12560); de 183 productos permitidos quedan seis, todos con 89 · 235 · 237 (R12561).
+- Desde P crece cualquiera de los dos tríos hasta X ≈ 11, con D = F = 0 a cada paso (R12562, numérico). **Sustituye a R11144 y R12483.** El final en D = 6, probable.
+- **CORRECCIÓN a R11143 y R12482:** en P quedan 13 generadores (R12563). El de más es 4Y − 5(B − L), con cargas −1, −1, −1, 3, 3, −5 en Q, u, e, d, L, N. Solo lo rompen 89, 200, 216 y 355 (R12564).
+- Con 89 encendido y 185 apagado hay puntos con 12 (R12565). Con 229 = 52 = 0, que conserva el up pesado, no se ha encontrado ninguno (R12566: búsqueda, no demostración).
+- `origin6_other_models.m1` corregido: 131 neutros (R12568).
+
+## 507. Generadores contados con enteros (R12660 a R12669)
+
+`core_cut.py`. Exacto sobre las listas de cargas guardadas.
+
+- Un valor obligado a cero sale con tamaño V^(1/4), V la suma de D²: un corte de 10⁻⁷ no distingue (R12660).
+
+| cuerda | cargas | rotas | generadores | de más sobre materia corriente |
+|---|---|---|---|---|
+| M1, 35 valores | 18 | 14 | 12 | no (R12662) |
+| M56, 28 y 27 valores, 24 conjuntos | 22 | 13 | 41 = 12 + 28 + 1 | no (R12661) |
+| M43, 15 valores | | | 40 = 12 + 28 | (R12664) |
+| M60, A, B, Ac, Bc, Azc | 22 | 16 | 16 = 12 + 3 + 1 | **número bariónico** (R12663) |
+
+- En M60 lo rompen E y G′, o una componente de S y otra de S′, todos apagados; con E y G′, 15 por cargas (R12667); que D = F = 0 los admite hasta cuatro campos es R12131, no repetido, y en Azc no se ha resuelto. **Precisión a R12272.**
+- 256 paridades de M56: 192 / 48 / 16, confirmado (R12666).
+- R11247, R11251, R6414 y R6494 usan un corte del tamaño de su error: **sin confirmar** (R12668).
+
+## 508. El segmento de M56: 1 + 1 + 1 (R12620 a R12629)
+
+`core_ends.py`. Nivel árbol.
+
+- **CORRECCIÓN de lectura a R12609:** las dos copias iguales van una en cada extremo; los 148 campos de extremo son 74 parejas de igual carga (R12621, exacto).
+- Todo término de tres campos lleva dos campos de extremo o ninguno (R12622). El top y el acoplo de fuerza llevan el mismo 1/√L: el cociente no depende del tamaño (R12624).
+- Extremos opuestos: 2^(−s²), s = (G − 1/G)/2, es decir 0,68, 0,29, 0,087 y 0,018 con G = 2, 3, 4 y 5 (R12626).
+- En el punto de 28 valores el H_u ligero, 100, da masas iguales a las dos familias de los extremos; charm/top 0,55 → 0,36 al doblar X (R12627). **El tamaño no explica una pesada y dos ligeras en M56** (R12628). En M60, sin mirar (R12629).
+
+## 509. Las 13 direcciones libres del punto de M56 (R12640 a R12651)
+
+`core_push15.py`. **Condicional a «solo el dilatón», que la sección 510 excluye con la métrica más simple.**
+
+- Son 13, no 15: dos se las come una raíz rota del SU(3) oculto (R12640). Entre conjuntos de una clase, solo 289 + 297 es un tamaño (R12641).
+- Menor masa²: +0,75 a +0,78 a un lazo (R12642); +0,31 a +0,33 con la carga del dilatón pagada al menor coste (R12645). Con el otro signo de pago el par sale y para en 1,47.
+- El signo cambia con todas las masas de 5 a 18 veces menores (R12646), con las que sienten nuestras fuerzas 10⁴ veces menores (R12647), o con 0,60 de la rotura en los planos de 1/6 o 0,25 en el de 1/3 (R12648).
+- El punto no está en reposo: las cargas permiten acabar con diez valores y el par apagado; F no se ha pedido (R12649).
+
+## 510. El dilatón no puede solo (R12700 a R12709)
+
+`core_hidden.py`. Criterio conocido, aplicado aquí.
+
+- Con K = −ln(S + S*) + |φ|², cualquier W y V = V′ = 0, la masa² media en la dirección que rompe es 2 − 6p² gravitinos², con p la parte del dilatón en |F|²: hace falta p < 0,577 (R12706).
+- **Por tanto «solo el dilatón a energía cero», la hipótesis de R12500 a R12508, queda excluida con la métrica más simple** (R12707). Con dilatón y tres planos, la suma de cuadrados de las partes ha de ser menor que 1/3; con planos iguales el par sigue hacia dentro, de 0 a +0,36, y con otros repartos sale, hasta −0,21 (R12708).
+- En el punto de 28 valores solo SO(8) se hace fuerte (R12700); con su paridad no cabe otra fuerza oculta entera (R12702, R12703). Dilatón sin freno.
+- Gravitino de 8 · 10⁴ a 4 · 10⁶ GeV con 1/α = 25; de 10⁷ a 10⁹ pide 17,5 a 20 (R12704). Energía cero a mano: unas 100 cifras (R12705). M60: de 10 a 800 GeV frente a 10¹¹ (R12709).
+- Si el tercer octete queda sin masa, abierto (R12701).
+
+## 511. Quién pone el resto: las 3 partes (R12740 a R12751)
+
+`core_share42.py`. Nivel árbol, métricas de primer orden.
+
+- Energía cero: las partes suman 3. Con W independiente del tamaño, el dilatón da 1, un plano hasta 1 y un segmento hasta 2 (R12740). El par 289 + 297 tiene K = −ln(1 − |a|²) − ln(1 − |b|²) y n = 2 con D = 0; un trío, n = 1 (R12741).
+- **PRECISIÓN a R12706 y R12707:** la masa² media es 2 − 6(p_S² + p_T²/n). El 58 % vale con un acompañante de métrica simple; con un segmento solo cabe 1/3 y 2/3, y da 0; 58 y 42 da −0,54; con un solo plano, nada (R12750).
+
+| tamaño del segmento, en cuerdas | parte del total |
+|---|---|
+| 1,2 (hoy) | 0,6 % |
+| 1,5 (límite de la cuenta) | 2,7 % |
+| 8,8 | 42 % |
+| 100 | 64 % |
+
+- El cero exacto pide W = (1 + e·w)², w² = 289 × 297, con un término impar que las cargas prohíben; W constante empuja hacia fuera con energía negativa (R12743).
+- Ninguna F obligada: diez valores (27, 46, 74, 103, 106, 110, 216, 266, 267, 309) dan D = 0 sin términos hasta ocho campos (R12744). Con W constante, dilatón y 28 valores suman 1,29 de 3 (R12745). Los productos de valores dan F de más, no de menos (R12746, R12747).
+- Para un vacío quieto, la suma de n ha de pasar de 3 (Gómez-Reino y Scrucca, hep-th/0606273, ec. 6.12; R12748). Con los tamaños conocidos: M1, 2; M56, 3; M60, 3 sin proteger el protón; M51, sin decidir fuera de P (R12749). No es una prueba de imposibilidad.
+- **«Que dura» es un hueco de la ley y no elige cuerda** (R12751).
+
+## 512. D = 8 fuera, segunda derivación (R12780 a R12785)
+
+`core_d8check.py`. Exacto; acoplo débil. Misma línea y mismo modelo de IA, con el método anunciado: no es revisión externa.
+
+- C = color, W = débil, Y = hipercarga; n_Q dobletes (3,2) netos, N₃ tripletes netos contando los dos del doblete. Lo que multiplica a tr C³ en la forma de grado diez: N₃/144 con tr C², n_Q/12 con tr W², −N₃/288 con tr R². Un solo campo de dos índices lo paga solo si k₂ N₃ = 12 n_Q; con color equilibrado, N₃ = 0 obliga a n_Q = 0 (R12780). La misma familia en D = 4 da cero en todos los términos.
+- **CORRECCIÓN a R12522 (§498):** el índice cúbico es 12/k₂, sin k₃, como en R8302; el otro es el de quinto orden. Con solo tripletes, k₃ = 1 obligado (R12781).
+- Una familia deja además −1/24 en tr C³ Y², de signo contrario a 1/12: con niveles positivos falla sin usar la gravedad (R12782).
+- Control: SO(32) con flujo en un toro, n_Q = 2, N₃ = 24, cociente 12 (R12783). No es un vacío.
+- **Hacen falta las hipótesis.** «Cerrada»: siete pilas de branas en un toro dan n_Q = 1 y N₃ = 0 con dos campos; en el toro plano hay siempre taquión, otras cuerdas abiertas no cubiertas (R12784). «Nada más con mano lleva color y débil»: 4 (3,2) + (3̄,3) + 5 (3̄,1) da cero en todo; que esa ruptura exista no está probado (R12785).
+- **Precisión a §505:** la frase corta de `core-trunk` omitía las dos observaciones. R12681 y R12687 se leen con ellas.
+
+## 513. Tres colores: observados, no deducidos (R12800 a R12807)
+
+`core_three_colours.py`. Exacto; casi todo conocido (hep-ph/0105258, hep-ph/9512430).
+
+- **Segunda suma en D = 8**, tr C² tr W² Y, para todo N ≥ 2, niveles e interior cualesquiera: 12 y = k₃ Y_w + k₂ Y_c por doblete neto; en familias completas Y_w = Y_c = 0 e y ≠ 0 (R12801). Con N ≥ 3 el 8 cae por dos sumas; con N = 2, solo por esta (R12803). Comparten la hipótesis de un solo campo que compensa.
+- Con N ≥ 5 y solo fundamentales no hay que suponer el color equilibrado; con 3 y 4, solo a nivel 1 (R12804, N de 3 a 6).
+- Hipercarga del quark 1/(2N), luego N · Y = 1/2 siempre. Mano: N ≥ 2. Protón fermión, cargas enteras y N + 1 dobletes pares son la misma condición, N impar (R12802).
+
+| N | Y del quark | mano | N quarks | ¿pasa? |
+|---|---|---|---|---|
+| 1 | 1/2 | no | – | no |
+| 2 | 1/4 | sí | bosón, carga media | no |
+| 3 | 1/6 | sí | fermión, carga entera | sí |
+| 4 | 1/8 | sí | bosón, carga media | no |
+| 5 | 1/10 | sí | fermión, carga entera | sí |
+
+- **Veredicto (R12800):** 3 es el menor, no el único. Techo por sitio a nivel 1, 2 y 3: 21, 11 y 8, sin cuerda mostrada (R12805). La misma materia de dos colores nunca cabe en D = 4 y en D = 8 (R12806, repite R8384 y R8385).
+- Exactamente 3 solo si una familia entera es un espinor de SO(2N + 4): 2^(N+1) = 4(N + 1) (R12807). No está en la ley.
+
+## 514. «Tres partes, tres planos»: contabilidad (R12760 a R12771)
+
+`core_zero_parts.py`; informe `core-zero-parts.md`. Primer orden.
+
+- Se piden 2(D − 1)/(D − 2) = 2 + 2/(D − 2) partes; el dilatón pone 2/(D − 2) y un círculo con fase, 2: hay cero a nivel árbol para D de 3 a 9 (R12760). **PRECISIÓN a §511:** «1 + 2 = 3» es el caso D = 4 de esa igualdad.
+- Si cada dirección interna pusiera 1/2, faltaría (D − 4)²/(2(D − 2)); el 1/2 está puesto a mano fuera de D = 4 (R12761). Con C dimensiones, solución entera solo en C = 10 y 11 (R12762): coincidencia.
+- **Veredicto (R12763):** no elige ni el 4 ni el 3.
+- Clase con un tercio en los dos lados: sus nueve tamaños suman 3 (R12765); un escalar de punto fijo tiene masa² = 2p − 1 gravitinos², −1 si rompen solo los tamaños (R12766); la dirección que rompe pide p ≤ 1/2, así que ningún reparto dilatón más tres planos da las dos positivas (R12767). Str M² = −2(9 + n), nunca cero (R12769).
+- De las 38 guardadas en R8565, las 9 no bloqueadas por R8566 necesitan familias en puntos fijos; las 14 que podrían tenerlas todas sin girar están bloqueadas (R12771, lista guardada). Las 9, **en reserva**, sin estudiar.
+- «Un espacio que dure» sigue siendo el primer hueco. Tema cerrado; se reabre con un mecanismo que obligue a 1/2 por dirección en otra dimensión, o con una cuerda de esta clase con toda la materia ligera sin girar.
+
 ## Siguiente paso
 
-**(En marcha, sin conclusiones)** `core-forces56`: ¿hay algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(En marcha, sin conclusiones)** `core-point51`: los dos coeficientes de seis campos, 1 · 25 · 44 · 229 · 231 · 232 y 5 · 27 · 40 · 231 · 235 · 237, que deciden si el punto P de M51 está cerrado, y el arreglo de `origin6_other_models.m1` con su prueba. **(M1, corta)** ¿Son corrientes de orden 3 los productos de las mitades izquierdas de 186, 187 y 189? Decide R12611. **(M60, corta)** El coeficiente del término de ocho valores que une Ψ (copia 0) con los campos B libres en Azc: si es cero, M60 pierde ese punto por los neutrinos. **(M56, corta, condicional)** La regla de R12500 en las 15 direcciones libres. **(M60, corta)** Las pendientes r de color, débil e hipercarga en el D = 6 de su trío: con alguna negativa, el techo tiene un agujero. **(Regla)** Toda prueba de fuerzas usa las masas del punto con un suelo; nunca masas libres. No escribir «seis pequeñas» como deducido ni «campos internos libres» como hipótesis del 4. **(Revisión externa)** R12407 y R12485 primero; R12520, R12466 y R12505.
+**Lo primero (en marcha, sin conclusiones).** Qué cuerda es la de trabajo: `core-forces56` y `core-forces1`, la misma prueba de las tres fuerzas para M56 y M1 con las masas de su propio punto y un suelo de la estimación dividida por 10; y `core-baryon60`, ¿pueden encenderse E y G′ en M60 con D = F = 0 y quedar 15 fuerzas? Al cerrarse, una tabla con las mismas filas para M1, M56 y M60, y corregir R11804, R12086, R12133 y R12272, que usaron masas libres. **(Ley, revisión externa)** R12780 y R12801 primero: comparten «un solo campo que compensa»; abrir el original de Schellekens y Warner. **(Ley, solo para quitar «cerrada»)** ¿Existe una cuerda abierta de D = 8, sin taquiones, con n_Q ≠ 0 y N₃ = 0? No es prioritario. **(Cerrado)** «Tres partes, tres planos» y el 3 del color. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños. Fuerzas: masas del punto con un suelo. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
+
+Anteriores (30 de diciembre, undécima entrada): **Lo primero (en marcha, `core-zero`, sin conclusiones).** ¿Es «3 partes pedidas, 3 planos que giran» propio de D = 4 o vale en toda dimensión? Tabla a mano para D = 10, 8, 6 y 4; si vale en todas, no elige el 4. Después, qué conserva de la ley un tercio de vuelta igual en los dos lados. **(En marcha, sin conclusiones)** `core-baryon60`: el número bariónico de M60. **(Cerrado cuerda por cuerda)** «Que dura»: se reabre con una cuerda de tres tamaños independientes y nuestras fuerzas enteras. **(En marcha, sin conclusiones)** `core-forces56`: ¿algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** ¿Existe Azc con E y G′ encendidos a unos 10¹⁰ GeV, D = F = 0 hasta cuatro campos, y quedan 15 fuerzas? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños, nunca un corte fijo. Fuerzas: las masas del punto con un suelo. No usar «solo el dilatón» como apoyo. **(Revisión externa)** R12681 y R12706 primero; R12563, R12663 y R12407.
+
+Anteriores (30 de diciembre, décima entrada): **(En marcha, sin conclusiones)** `core-forces56`: ¿hay algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(En marcha, sin conclusiones)** `core-point51`: los dos coeficientes de seis campos, 1 · 25 · 44 · 229 · 231 · 232 y 5 · 27 · 40 · 231 · 235 · 237, que deciden si el punto P de M51 está cerrado, y el arreglo de `origin6_other_models.m1` con su prueba. **(M1, corta)** ¿Son corrientes de orden 3 los productos de las mitades izquierdas de 186, 187 y 189? Decide R12611. **(M60, corta)** El coeficiente del término de ocho valores que une Ψ (copia 0) con los campos B libres en Azc: si es cero, M60 pierde ese punto por los neutrinos. **(M56, corta, condicional)** La regla de R12500 en las 15 direcciones libres. **(M60, corta)** Las pendientes r de color, débil e hipercarga en el D = 6 de su trío: con alguna negativa, el techo tiene un agujero. **(Regla)** Toda prueba de fuerzas usa las masas del punto con un suelo; nunca masas libres. No escribir «seis pequeñas» como deducido ni «campos internos libres» como hipótesis del 4. **(Revisión externa)** R12407 y R12485 primero; R12520, R12466 y R12505.
 
 Anteriores (30 de diciembre, novena entrada): **(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(M56, corta)** Los nueve acoplos de tres campos entre girados del par 289 y 297, por ejemplo 110 · 186 · 289: deciden si la supersimetría rota lo devuelve a su sitio o lo suelta. Antes de eso no buscar términos de nueve campos. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(M60)** El trío S′ · S · V con seis campos o más en A y en Azc. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
 

@@ -8850,3 +8850,196 @@ def test_r12400_r12525_stored_data_of_integration_75() -> None:
         line = rf"^\s+{inverse}\s+{order}\s+{cells}\s+\S+\s+\S+\s+(\S+)\s+(\S+)$"
         two, six = map(float, re.search(line, room, re.M).groups())
         assert abs(two - cells**0.5) < 0.06 and abs(six - cells ** (1 / 6)) < 0.06
+
+
+def test_r12560_r12690_stored_data_of_integration_76() -> None:
+    """Integration 76: forces left by exact rank, the two ends of M56, sizes without geometry."""
+    import math
+    import re
+    from collections import Counter
+    from itertools import product
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    # R12621: the 148 end fields of M56 are 74 pairs of equal charges, none of the 162 others
+    d = json.loads((data / "core_check70_input.json").read_text())
+    p = np.array(d["fields"])[:, 1:]
+    gram = np.array(d["CI x 12"]) / 12 / 1296
+    end = np.abs(np.abs(p @ gram @ p[289]) - 0.5) < 1e-9
+    assert Counter(Counter(map(tuple, p[end].tolist())).values()) == {2: 74}
+    assert Counter(Counter(map(tuple, p[~end].tolist())).values()) == {1: 162}
+    # R12661: charges left at the 28-value point; the two terms of R12627
+    on = sorted(map(int, d["point"]))
+    assert 22 - np.linalg.matrix_rank(p[on]) == 9 and 9 + 8 + 24 == 41
+    ends = (data / "core_ends.txt").read_text()
+    assert "contradictions 0 | twins joined by a chain of such terms 0" in ends
+    count = [int(x) for x in re.findall(r"^\s+(\d+) x \w", ends, re.M)]
+    assert count == [62, 48, 26, 14, 14, 10] and sum(count) == 174 and 62 + 26 == 88
+    ratio = re.findall(r"X of the pair x (\S+) .*?\[(.*?)\] \| charm", ends)
+    ratio = {float(a): float(b.split(",")[-1]) for a, b in ratio}
+    assert ratio[1.0] == 0.551 and ratio[2.0] == 0.356
+    for g, factor in ((1, 1), (2, 0.68), (3, 0.29), (4, 0.087), (6, 0.0027)):  # R12626
+        assert abs(2 ** -(((g - 1 / g) / 2) ** 2) / factor - 1) < 0.02
+
+    # R12662: M1 at its 35 values: 14 of 18 commuting charges are broken
+    m1 = json.loads((data / "a2cubed_551D40AD725A_fields.json").read_text())
+    values = json.loads((data / "m1_exact_vacuum.json").read_text())["names"]
+    charge = {f"{x['m']}.{x['h']}": x["charge"] for x in m1["fields"]}
+    every = np.array(list(charge.values()))
+    assert len(values) == 35 and np.linalg.matrix_rank(np.array([charge[n] for n in values])) == 14
+    assert np.linalg.matrix_rank(every) == 18 and 18 - 14 == 2 + 1 + 1
+    cut = (data / "core_cut.txt").read_text()
+    assert re.search(r"M1, 35 values: .*forces left 12, ours 12", cut)
+    assert len(re.findall(r"^M56, .*forces left 41, ours 12", cut, re.M)) == 26
+    sixty = re.findall(r"^M60, (\w+): .*\n.*?forces left in all: (\d+)", cut, re.M)
+    assert sixty == [(n, "16") for n in ("A", "B", "Ac", "Bc", "Azc")]  # R12663
+    assert re.search(r"rank at Azc 16 \| with E: \{'E': 17, \"E'\": 16, 'G': 16, \"G'\": 17\}", cut)
+    assert re.search(r"M43, 15 values: .*forces left 40, ours 12", cut)  # R12664
+    kinds = re.findall(r"(no D = 0|\(12, 1[23]\)).*, (\d+)\)$", cut.split("## daughter")[1], re.M)
+    total = Counter()
+    for kind, number in kinds:
+        total[kind] += int(number)
+    assert total == {"(12, 12)": 192, "(12, 13)": 48, "no D = 0": 16}  # R12666
+
+    # R12560 to R12566: M51 at P
+    p51 = (data / "core_point51.txt").read_text()
+    closed = re.findall(r"^\(.*?closed pieces: weights with the same integral (.*)$", p51, re.M)
+    assert len(closed) == 18
+    for line in closed:
+        for a, b in re.findall(r"\[\((\S+?)\), \((\S+?)\)\]", line):
+            assert abs(complex(a) + complex(b)) < 1e-9
+    shape = r"^  \+ (\d+): error (\S+) \| generators unbroken (\d+) .*zero \[\]"
+    steps = re.findall(shape, p51, re.M)
+    assert len(steps) == 14 and {n for _, _, n in steps} == {"13"}
+    assert max(float(e) for _, e, _ in steps) < 4e-14
+    assert "Q  {-1.0: 8}" in p51 and "N  {-5.0: 8, 0.0: 74, 5.0: 5}" in p51
+    family = {"Q": (1, 1), "u": (-4, -1), "e": (6, 3), "d": (2, -1), "L": (-3, -3)}
+    # 6Y and 3(B - L): 4Y - 5(B - L) = (4 * 6Y - 10 * 3(B - L)) / 6
+    extra = {k: (4 * y - 10 * bl) / 6 for k, (y, bl) in family.items()}
+    assert extra == {"Q": -1, "u": -1, "e": -1, "d": 3, "L": 3}
+    way = re.findall(r"^(way\w+), seed \d, violation (\S+),.*?unbroken (\d+)", p51, re.M)
+    assert all(float(v) < 1e-30 and n == "12" for w, v, n in way if w == "way1")
+    assert all(float(v) > 1e-6 for w, v, _ in way if w != "way1")  # R12566
+    box = {a * a - a * b + b * b for a, b in product(range(-20, 21), repeat=2)} - {0}
+    assert all((math.log2(n & -n)) % 2 == 0 for n in box)  # R12570
+
+    # R12640 to R12649: the free directions of M56 when only the dilaton breaks supersymmetry
+    push = (data / "core_push15.txt").read_text()
+    assert "free directions stored 15 really free 13" in push
+    for tag, low, high in (("the same \\+ one loop", 0.75, 0.78), ("all three", 0.31, 0.33)):
+        found = re.findall(rf"{tag}: real directions, lowest \[(\S+?),.*?negative (\d+)", push)
+        assert len(found) == 3 and {n for _, n in found} == {"0"}
+        assert (min(float(x) for x, _ in found), max(float(x) for x, _ in found)) == (low, high)
+    assert re.search(r"10000\.0: -0\.38, 10000000\.0: -1\.25", push)  # R12647
+    assert "(F not asked): 27.0, now 69.4" in push  # R12649
+
+    # R12681 to R12684: what is left for the interior, and the ceiling without geometry
+    inside = {dim: (15 - 1.5 * dim, 26 - dim) for dim in range(3, 12)}
+    assert inside[4] == (9, 22) and inside[10] == (0, 16) and inside[11][0] < 0
+    for inverse, copies in ((12, 50), (19, 80), (25, 105), (50, 209)):
+        assert round(4 * math.pi / 3 * inverse) == copies
+        line = rf"^\s+{inverse}\s+{copies}\s+(\d+)\s+\|\s+{inverse}$"
+        circle = re.search(line, (data / "core_trunk.txt").read_text(), re.M)
+        assert circle and abs(copies - 2 * int(circle[1])) <= 2
+
+    # R12700 to R12709: hidden forces of M56 and the share of the dilaton
+    hidden = (data / "core_hidden.txt").read_text()
+    shares = re.findall(r"^share of the dilaton (\S+) \| .*?\[(\S+), (\S+)\]", hidden, re.M)
+    assert len(shares) == 6
+    for f, low, high in shares:
+        assert low == high and abs(float(low) - (2 - 6 * float(f) ** 2)) < 0.006
+    assert "SO(8) whole: (50, True)" in hidden
+    whole = re.findall(r"whole, alone and with SO\(8\).*?: \(\d+, (\w+)\) \(\d+, (\w+)\)", hidden)
+    assert whole == [("False", "False")] * 6
+    assert "slope 7.6e+04, with a constant 4.0e+06 GeV" in hidden
+    assert "12: '1e+01 to 8e+02 GeV'" in hidden  # R12709
+
+    # R12740 to R12750: the parts of the breaking; one segment has K = -2 ln(1 - r^2)
+    share = (data / "core_share42.txt").read_text()
+    sizes = re.findall(r"^\s+(\S+)\s+(\d\.\d{3})\s+\S+\s+(\S+) %$", share, re.M)
+    assert len(sizes) == 8
+    for size, _, part in sizes:
+        r = (float(size) - 1) / (float(size) + 1)
+        assert abs(100 * 2 * r * r / 3 - float(part)) < 0.1
+    cases = ((0.58, 0.42, 2, -0.54), (1 / 3, 2 / 3, 2, 0), (0.5, 0.5, 1, -1))
+    for dilaton, other, n, mean in cases:
+        assert abs(2 - 6 * (dilaton**2 + other**2 / n) - mean) < 0.01
+    assert "dilaton 1, values 0.29" in share and "missing 1.71" in share
+
+
+def test_r12760_r12807_stored_data_of_integration_77() -> None:
+    """Integration 77: sums of three and five forces on one family, colours, parts by dimension."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def total(fields, c, w, y):
+        """Sum of colour^c weak^w Y^y over handed fields (number, colour, weak, hypercharge)."""
+        colour = {3: (1, 1, -2), -3: (-1, -1, 2), 1: (0,)}
+        weak = {1: (Fr(0),), 2: (Fr(1, 2), Fr(-1, 2)), 3: (Fr(1), Fr(0), Fr(-1))}
+        return sum(
+            n * a**c * b**w * h**y for n, k, v, h in fields for a in colour[k] for b in weak[v]
+        )
+
+    def sums(n):
+        return [(c, w, n - c - w) for c in range(n + 1) for w in range(n + 1 - c)]
+
+    family = [
+        (1, 3, 2, Fr(1, 6)),
+        (1, -3, 1, Fr(-2, 3)),
+        (1, -3, 1, Fr(1, 3)),
+        (1, 1, 2, Fr(-1, 2)),
+        (1, 1, 1, Fr(1)),
+    ]
+    # D = 4: every sum of three forces is zero. D = 8, five forces: the two that fail
+    assert all(total(family, *s) == 0 for s in sums(3))
+    assert total(family, 1, 0, 0) == total(family, 0, 0, 1) == 0
+    unit = 6 * Fr(1, 2)  # colour^3 of a triplet is -6, weak^2 of a doublet 1/2
+    assert total(family, 3, 2, 0) == -unit  # R12780: one doublet, nobody subtracts
+    assert total(family, 2, 2, 1) == unit * Fr(1, 6)  # R12801, with 12 y = 0 for a family
+    assert total(family, 3, 0, 2) / -6 == Fr(-1, 2)  # R12782: -1/24 against 1/12
+    assert sum(n * len((0,) * v) * h for n, k, v, h in family if abs(k) == 3) == 0  # Yc
+    assert 3 * Fr(1, 6) - Fr(1, 2) == 0  # Yw
+    # R12785: other handed matter with both forces can cancel the five-force sums
+    other = [(4, 3, 2, Fr(0)), (1, -3, 3, Fr(0)), (5, -3, 1, Fr(0))]
+    assert all(total(other, *s) == 0 for s in sums(5))
+    eight = (data / "core_d8check.txt").read_text()
+    assert "n_Q = 2, N_3 = 24, N_3/n_Q = 12" in eight  # R12783
+    assert "'trW^2': 1/12, 'Y^2': -1/24, 'trR^2': 0" in eight
+    k3, k2 = re.search(r"sums: \((.*?)\)/\((.*?)\) ; k2: 12\*n_Q", eight).groups()
+    assert k3 == "n_3 + 31*n_6 + 2*n_Q" and k2 == "n_3 + 7*n_6 + 2*n_Q"  # R12781: n_6 = 0, k_3 = 1
+
+    # R12802, R12805, R12807
+    for n in range(1, 10):
+        y = Fr(1, 2 * n)
+        proton = [q * (y + Fr(1, 2)) + (n - q) * (y - Fr(1, 2)) for q in range(n + 1)]
+        whole = all(q.denominator == 1 for q in proton)
+        assert n * y == Fr(1, 2) and whole == (n % 2 == 1) == ((n + 1) % 2 == 0)
+    assert [n for n in range(1, 60) if 2 ** (n + 1) == 4 * (n + 1)] == [3]
+
+    def room(n, k):
+        return Fr(k * (n * n - 1), k + n) + Fr(3 * k, k + 2) + 1
+
+    assert [max(n for n in range(2, 60) if room(n, k) <= 22) for k in (1, 2, 3)] == [21, 11, 8]
+
+    # R12760 to R12762: parts asked, dilaton and one circle; the imposed half per direction
+    for dim in range(3, 10):
+        asked, dilaton = Fr(2 * (dim - 1), dim - 2), Fr(2, dim - 2)
+        assert asked == dilaton + 2
+        assert asked - Fr(10 - dim, 2) == Fr((dim - 4) ** 2, 2 * (dim - 2))
+    hits = {
+        c: [d for d in range(3, c) if Fr(2 * (d - 1), d - 2) == Fr(c - d, 2)] for c in range(5, 27)
+    }
+    assert {c: d for c, d in hits.items() if d} == {10: [4], 11: [3, 6]}
+    # R12767: 2p - 1 and 4p(1 - 2p) are never positive together
+    shares = [Fr(i, 100) for i in range(101)]
+    both = [p for p in shares if 2 * p - 1 >= 0 and 4 * p * (1 - 2 * p) >= 0]
+    assert both == [Fr(1, 2)]
+    zero = (data / "core_zero_parts.txt").read_text()  # R12771
+    assert len(re.findall(r"^   \d+ \w .*must sit at fixed points: \['", zero, re.M)) == 9
+    counts = [int(x) for x in re.findall(r"light family member.*: (\d+)$", zero, re.M)]
+    assert counts == [14, 15, 9] and sum(counts) == 38

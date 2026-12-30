@@ -1,0 +1,67 @@
+## order
+W least k with k times its class neutral: 3
+plane 1 least k with k times its class neutral: 6
+plane 2 least k with k times its class neutral: 6
+plane 3 least k with k times its class neutral: 3
+plane 1 - plane 2 least k with k times its class neutral: 3
+plane 1 - plane 3 least k with k times its class neutral: 2
+## phases
+whole string: least k with k W neutral under every symmetry of the couplings: 3 ; W itself reachable by products of the 310 fields: True
+set 0 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 1, "neutral products: fields": [8, 18], "their size": [9e-06, 6e-18], "search": "complete", "least product with the charge of W": [6, 1.8490748198106629e-06], "weakest push over 1e-10 chi (log10)": 50.1, "not proved shortest": 0}
+set 1 {"values": 16, "broken forces": 13, "phases left with the universal one": 4, "order of the symmetry of W": 1, "neutral products: fields": [4, 5, 6], "their size": [0.0002, 2e-06, 4e-10], "search": "complete", "least product with the charge of W": [2, 0.0007215897238107976], "weakest push over 1e-10 chi (log10)": 57.8, "not proved shortest": 0}
+set 2 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 1, "neutral products: fields": [4, 21], "their size": [0.004, 2e-18], "search": "complete", "least product with the charge of W": [7, 5.253131578118951e-08], "weakest push over 1e-10 chi (log10)": 49.6, "not proved shortest": 0}
+set 3 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 1, "neutral products: fields": [6, 9], "their size": [2e-06, 1e-08], "search": "complete", "least product with the charge of W": [2, 0.012519113809787406], "weakest push over 1e-10 chi (log10)": 59.3, "not proved shortest": 0}
+set 4 {"values": 16, "broken forces": 13, "phases left with the universal one": 4, "order of the symmetry of W": 1, "neutral products: fields": [4, 5, 6], "their size": [0.002, 5e-05, 4e-07], "search": "complete", "least product with the charge of W": [2, 0.007143373817158451], "weakest push over 1e-10 chi (log10)": 60.8, "not proved shortest": 0}
+set 5 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 3, "neutral products: fields": [4, 13], "their size": [0.002, 4e-07], "search": "complete", "least product with the charge of W": "forbidden", "weakest push over 1e-10 chi (log10)": 60.9, "not proved shortest": 0}
+set 6 {"values": 21, "broken forces": 13, "phases left with the universal one": 9, "order of the symmetry of W": 1, "neutral products: fields": [4, 4, 4, 4, 5, 6, 6, 6], "their size": [7e-06, 7e-05, 1e-05, 0.002, 0.0004, 2e-06, 6e-05, 1e-06], "search": "complete", "least product with the charge of W": [2, 0.0072158972380920155], "weakest push over 1e-10 chi (log10)": 61.3, "not proved shortest": 0}
+set 7 {"values": 16, "broken forces": 13, "phases left with the universal one": 4, "order of the symmetry of W": 1, "neutral products: fields": [4, 8, 33], "their size": [0.0002, 7e-06, 4e-19], "search": "complete", "least product with the charge of W": [11, 9.256848449013542e-10], "weakest push over 1e-10 chi (log10)": 48.9, "not proved shortest": 0}
+set 8 {"values": 16, "broken forces": 13, "phases left with the universal one": 4, "order of the symmetry of W": 1, "neutral products: fields": [4, 4, 33], "their size": [0.0002, 0.09, 7e-19], "search": "complete", "least product with the charge of W": [11, 9.058702258332758e-07], "weakest push over 1e-10 chi (log10)": 49.1, "not proved shortest": 0}
+set 9 {"values": 14, "broken forces": 13, "phases left with the universal one": 2, "order of the symmetry of W": 1, "neutral products: fields": [21], "their size": [8e-19], "search": "complete", "least product with the charge of W": [7, 9.14427293763168e-07], "weakest push over 1e-10 chi (log10)": 49.1, "not proved shortest": 0}
+set 10 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 3, "neutral products: fields": [6, 13], "their size": [0.003, 5e-07], "search": "complete", "least product with the charge of W": "forbidden", "weakest push over 1e-10 chi (log10)": 61.0, "not proved shortest": 0}
+set 11 {"values": 15, "broken forces": 13, "phases left with the universal one": 3, "order of the symmetry of W": 1, "neutral products: fields": [11, 21], "their size": [3e-08, 6e-16], "search": "complete", "least product with the charge of W": [7, 8.29765627697301e-06], "weakest push over 1e-10 chi (log10)": 52.0, "not proved shortest": 0}
+27 values {"values": 27, "broken forces": 13, "phases left with the universal one": 15, "order of the symmetry of W": 1, "neutral products: fields": [4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 6, 7, 7], "their size": [0.01, 0.002, 0.02, 0.02, 0.0006, 0.002, 0.02, 0.007, 0.001, 0.001, 0.005, 0.003, 0.001, 0.0003], "search": "complete", "least product with the charge of W": [2, 0.08824818560345019], "weakest push over 1e-10 chi (log10)": 63.7, "not proved shortest": 0}
+21 values {"values": 21, "broken forces": 13, "phases left with the universal one": 9, "order of the symmetry of W": 1, "neutral products: fields": [4, 4, 4, 4, 4, 5, 5, 6], "their size": [3e-05, 3e-05, 2e-05, 0.0002, 0.0001, 3e-06, 0.0007, 6e-05], "search": "complete", "least product with the charge of W": [2, 0.00717972709935521], "weakest push over 1e-10 chi (log10)": 61.7, "not proved shortest": 0}
+## light
+colour N = (C - 3)/C  light E = 8/3  E/N = 8*C/(3*(C - 3))
+   C = 6 N 1/2 E/N 16/3
+   C = 5 N 2/5 E/N 20/3
+   C = 4 N 1/4 E/N 32/3
+   C = 3 N 0 E/N no coupling to gluons
+200 random sets of family charges: largest difference with the formulas 0
+## numbers
+1/alpha 17.5: period/2pi of the universal axion 1.57e+16 GeV; no hidden condensate ; f_a 1.57e+16 GeV, mass 0.363 neV = 88 kHz, E/N 2.67, photon coupling 5.5e-20 / GeV
+1/alpha 17.5: period/2pi of the universal axion 1.57e+16 GeV; C = 6 ; f_a 3.13e+16 GeV, mass 0.182 neV = 44 kHz, E/N 5.33, photon coupling 1.3e-19 / GeV
+1/alpha 17.5: period/2pi of the universal axion 1.57e+16 GeV; C = 5 ; f_a 3.91e+16 GeV, mass 0.145 neV = 35 kHz, E/N 6.67, photon coupling 1.4e-19 / GeV
+1/alpha 25: period/2pi of the universal axion 1.10e+16 GeV; no hidden condensate ; f_a 1.10e+16 GeV, mass 0.519 neV = 126 kHz, E/N 2.67, photon coupling 7.9e-20 / GeV
+1/alpha 25: period/2pi of the universal axion 1.10e+16 GeV; C = 6 ; f_a 2.19e+16 GeV, mass 0.260 neV = 63 kHz, E/N 5.33, photon coupling 1.8e-19 / GeV
+1/alpha 25: period/2pi of the universal axion 1.10e+16 GeV; C = 5 ; f_a 2.74e+16 GeV, mass 0.208 neV = 50 kHz, E/N 6.67, photon coupling 2.0e-19 / GeV
+least push allowed 1e-10 chi = 3.2e-15 GeV^4
+gravitino 3e+03 GeV, unit Planck: W/M^3 1.2e-15; push with symmetry of order 3 1.0e-01 GeV^4, over the allowed 3e+13, mass 2.0e-08 eV; order asked 3.9
+gravitino 3e+03 GeV, unit string 5.3e17 g: W/M^3 2.0e-13; push with symmetry of order 3 4.3e+05 GeV^4, over the allowed 1e+20, mass 4.2e-05 eV; order asked 4.6
+gravitino 1e+05 GeV, unit Planck: W/M^3 4.1e-14; push with symmetry of order 3 4.1e+06 GeV^4, over the allowed 1e+21, mass 1.3e-04 eV; order asked 4.6
+gravitino 1e+05 GeV, unit string 5.3e17 g: W/M^3 6.7e-12; push with symmetry of order 3 1.7e+13 GeV^4, over the allowed 5e+27, mass 2.7e-01 eV; order asked 5.5
+gravitino 1e+07 GeV, unit Planck: W/M^3 4.1e-12; push with symmetry of order 3 4.1e+16 GeV^4, over the allowed 1e+31, mass 1.3e+01 eV; order asked 5.7
+gravitino 1e+07 GeV, unit string 5.3e17 g: W/M^3 6.7e-10; push with symmetry of order 3 1.7e+23 GeV^4, over the allowed 5e+37, mass 2.7e+04 eV; order asked 7.1
+gravitino 1e+08 GeV, unit Planck: W/M^3 4.1e-11; push with symmetry of order 3 4.1e+21 GeV^4, over the allowed 1e+36, mass 4.1e+03 eV; order asked 6.5
+gravitino 1e+08 GeV, unit string 5.3e17 g: W/M^3 6.7e-09; push with symmetry of order 3 1.7e+28 GeV^4, over the allowed 5e+42, mass 8.4e+06 eV; order asked 8.2
+gravitino 1e+09 GeV, unit Planck: W/M^3 4.1e-10; push with symmetry of order 3 4.1e+26 GeV^4, over the allowed 1e+41, mass 1.3e+06 eV; order asked 7.4
+gravitino 1e+09 GeV, unit string 5.3e17 g: W/M^3 6.7e-08; push with symmetry of order 3 1.7e+33 GeV^4, over the allowed 5e+47, mass 2.7e+09 eV; order asked 9.7
+gravitino mass allowed by order 3, Planck unit: 6.0 GeV;  string unit: 0.28 GeV
+values of size 0.05: a term of W with n values, pushed by a gravitino of 1e+07, is harmless from n = 57
+values of size 0.05: a term of W with n values, pushed by a gravitino of 1e+09, is harmless from n = 58
+values of size 0.1: a term of W with n values, pushed by a gravitino of 1e+07, is harmless from n = 74
+values of size 0.1: a term of W with n values, pushed by a gravitino of 1e+09, is harmless from n = 76
+values of size 0.27: a term of W with n values, pushed by a gravitino of 1e+07, is harmless from n = 129
+values of size 0.27: a term of W with n values, pushed by a gravitino of 1e+09, is harmless from n = 133
+values of size 0.5: a term of W with n values, pushed by a gravitino of 1e+07, is harmless from n = 243
+values of size 0.5: a term of W with n values, pushed by a gravitino of 1e+09, is harmless from n = 250
+effects with the whole angle, exp(-2 pi / alpha), which no symmetry of the right side forbids: push m^2 M_P^2 exp(-2 pi x) over the allowed; second number with the product of values of charge -A/12 of M56, 4e-15
+   1/alpha 17.5 action 110 {'3e+03': ('3e+10', '1e-04'), '1e+07': ('3e+17', '1e+03'), '1e+08': ('3e+19', '1e+05'), '1e+09': ('3e+21', '1e+07')}
+   1/alpha 21 action 132 {'3e+03': ('8e+00', '3e-14'), '1e+07': ('9e+07', '4e-07'), '1e+08': ('9e+09', '4e-05'), '1e+09': ('9e+11', '4e-03')}
+   1/alpha 25 action 157 {'3e+03': ('1e-10', '4e-25'), '1e+07': ('1e-03', '4e-18'), '1e+08': ('1e-01', '4e-16'), '1e+09': ('1e+01', '4e-14')}
+   1/alpha 30 action 188 {'3e+03': ('2e-24', '9e-39'), '1e+07': ('3e-17', '1e-31'), '1e+08': ('3e-15', '1e-29'), '1e+09': ('3e-13', '1e-27')}
+angle that gives all the dark matter (own estimate, factor 2 or so), and the ceiling of the expansion rate in inflation (Planck 2018 X, eq. 89)
+   f 1.57e+16 GeV, mass 3.6e-10 eV: angle 3.3e-03 ; H below 1.1e+09 GeV
+   f 3.13e+16 GeV, mass 1.8e-10 eV: angle 2.2e-03 ; H below 1.5e+09 GeV
+   f 1.57e+16 GeV, mass 4.1e+03 eV: angle 3.1e-06 ; pinned by the hidden force
+   f 1.57e+16 GeV, mass 2.7e+04 eV: angle 1.9e-06 ; pinned by the hidden force

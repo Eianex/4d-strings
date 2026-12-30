@@ -1,0 +1,42 @@
+D 5 kappa 0.0985 a q < [0.0985, 0.0951, 0.0748]
+D 6 kappa 0.163 a q < [0.0815, 0.0796, 0.0672]
+D 7 kappa 0.2311 a q < [0.0578, 0.0568, 0.0498]
+D 8 kappa 0.3012 a q < [0.0377, 0.0371, 0.0334]
+D 9 kappa 0.3727 a q < [0.0233, 0.023, 0.021]
+D 10 kappa 0.445 a q < [0.0139, 0.0138, 0.0127]
+bosons rho 0.01 E/N -0.00037 copies q > 6.6e+13
+bosons rho 0.1 E/N -0.00152 copies q > 2.4e+12
+bosons rho 1 E/N -0.0054 copies q > 1.5e+11
+bosons rho 10 E/N -0.01525 copies q > 2.4e+10
+bosons rho 100 E/N -0.03162 copies q > 1.3e+10
+bosons rho 1000 E/N -0.04833 copies q > 2.4e+10
+kappa by quadrature {4: 0.125, 5: 0.0625, 6: 0.03125, 7: 0.01562, 8: 0.00781, 9: 0.00391, 10: 0.00195}
+D q | one sign fermionic | both signs (twice) | step 1 (q = 1), same convention
+ 5  2 | 0.0578 | 0.1156 | 0.1970 | copies allowed at 1/25: 12.32, 274.81
+ 6  4 | 0.0408 | 0.0816 | 0.2445 | copies allowed at 1/25: 4.54, 268.44
+ 7  4 | 0.0285 | 0.0570 | 0.2311 | copies allowed at 1/25: 0.24, 54.92
+ 8  8 | 0.0172 | 0.0343 | 0.1883 | copies allowed at 1/25: 0.00, 1.98
+ 9  8 | 0.0108 | 0.0216 | 0.1398 | copies allowed at 1/25: 0.00, 0.00
+10 16 | 0.0062 | 0.0123 | 0.0973 | copies allowed at 1/25: 0.00, 0.00
+q = 42 (three families), one sign: {5: 0.0307, 6: 0.0277, 7: 0.0208} both signs: {5: 0.0614, 6: 0.0554, 7: 0.0416}
+D = 5, q = 2, Z = 2, 3, m = 1: [0.0408, 0.0317] 0.0174
+a_D / a_4 if the extra directions have volume 1, or circles of radius 1 (length 2 pi)
+  D = 5: 0.637, 4
+  D = 6: 0.477, 18.8
+  D = 7: 0.405, 101
+  D = 8: 0.380, 592
+  D = 9: 0.387, 3.79e+03
+  D = 10: 0.423, 2.6e+04
+Gaussian exp(-beta q^2): beta giving the self energy of a sphere of diameter s
+  D = 7: beta = 0.0554 l^2
+  D = 8: beta = 0.0594 l^2
+  D = 9: beta = 0.0581 l^2
+  D = 10: beta = 0.0582 l^2
+bosons of both signs, D = 5, a = 1/25: density, size, number (cost 3.83/R per piece)
+  1: R = 2038, N = 8.5e+13
+  10: R = 666, N = 9.7e+12
+  100: R = 292, N = 3.6e+12
+  1000: R = 175, N = 4.6e+12
+D = 2: one massless charge 0.16
+D = 2, quark/body for n = 6, 17: ['4.6e-06', '3.9e-03']
+D = 3, threshold 11.53 quark/body for n = 22: 4.3e-03

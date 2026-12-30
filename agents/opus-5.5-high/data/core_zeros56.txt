@@ -1,0 +1,136 @@
+== hidden
+roots of each simple group, touched by the values: [(2, False), (2, True), (2, True), (6, False), (6, True), (24, False)]
+pairs of values that are two components of one field: []
+   d | a value and a component of the pair in one hidden field: []
+   triplet of half charge | a value and a component of the pair in one hidden field: []
+   Higgs or L | a value and a component of the pair in one hidden field: []
+   single of charge 1/2 | a value and a component of the pair in one hidden field: []
+   doublet of half charges | a value and a component of the pair in one hidden field: []
+== control
+six neutral fields that charges and the two known rules allow: {'not zero': 2307, 'sum': 980, 'choice': 465} | kinds 937 1 s
+== pairs d 12 50 2
+doublet of half charges | groups of terms 230 0 s
+   1 not zero 1
+   2 not zero 2
+   5 choice 1
+   5 not zero 4
+   6 cancels at the point 1
+   6 not zero 3
+   7 cancels at the point 1
+   7 choice 1
+   7 not zero 14
+   8 cancels at the point 2
+   8 choice 3
+   8 not zero 8
+   9 choice 3
+   9 not zero 22
+   10 cancels at the point 5
+   10 choice 2
+   10 not zero 12
+   11 cancels at the point 7
+   11 choice 6
+   11 not zero 51
+   12 cancels at the point 10
+   12 choice 5
+   12 not zero 66
+draw 0 | to 6 values: pairs with mass 4 of 8 | lightest (GeV) [6000000000000000.0, 6000000000000000.0, 3e+16, 3e+17]
+draw 0 | to 7 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 6000000000000000.0, 1e+16]
+draw 0 | to 8 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 6000000000000000.0, 1e+16]
+draw 0 | to 9 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 6000000000000000.0, 1e+16]
+draw 0 | to 10 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 6000000000000000.0, 1e+16]
+draw 0 | to 11 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 5000000000000000.0, 1e+16]
+draw 0 | to 12 values: pairs with mass 8 of 8 | lightest (GeV) [500000000000.0, 8000000000000.0, 1000000000000000.0, 3000000000000000.0]
+draw 1 | to 6 values: pairs with mass 4 of 8 | lightest (GeV) [5000000000000000.0, 5000000000000000.0, 1e+16, 4e+17]
+draw 1 | to 7 values: pairs with mass 6 of 8 | lightest (GeV) [900000000000000.0, 3000000000000000.0, 4000000000000000.0, 1e+16]
+draw 1 | to 8 values: pairs with mass 6 of 8 | lightest (GeV) [1000000000000000.0, 3000000000000000.0, 4000000000000000.0, 1e+16]
+draw 1 | to 9 values: pairs with mass 6 of 8 | lightest (GeV) [2000000000000000.0, 3000000000000000.0, 4000000000000000.0, 1e+16]
+draw 1 | to 10 values: pairs with mass 6 of 8 | lightest (GeV) [2000000000000000.0, 3000000000000000.0, 4000000000000000.0, 1e+16]
+draw 1 | to 11 values: pairs with mass 6 of 8 | lightest (GeV) [2000000000000000.0, 3000000000000000.0, 4000000000000000.0, 1e+16]
+draw 1 | to 12 values: pairs with mass 8 of 8 | lightest (GeV) [4000000000000.0, 10000000000000.0, 2000000000000000.0, 3000000000000000.0]
+0 s
+== pairs s 9 50 2
+single of charge 1/2 | groups of terms 498 0 s
+   1 not zero 7
+   2 cancels at the point 2
+   2 not zero 6
+   3 cancels at the point 3
+   3 not zero 6
+   4 cancels at the point 2
+   4 not zero 16
+   5 cancels at the point 5
+   5 choice 8
+   5 not zero 9
+   6 cancels at the point 16
+   6 choice 9
+   6 not zero 34
+   7 cancels at the point 22
+   7 choice 9
+   7 not zero 33
+   8 cancels at the point 15
+   8 choice 9
+   8 not zero 67
+   9 cancels at the point 19
+   9 choice 21
+   9 not zero 180
+draw 0 | to 6 values: pairs with mass 18 of 25 | lightest (GeV) [2000000000000000.0, 2000000000000000.0, 5000000000000000.0, 7000000000000000.0]
+draw 0 | to 7 values: pairs with mass 21 of 25 | lightest (GeV) [3000000000000.0, 100000000000000.0, 300000000000000.0, 2000000000000000.0]
+draw 0 | to 8 values: pairs with mass 23 of 25 | lightest (GeV) [2000000000000.0, 10000000000000.0, 40000000000000.0, 300000000000000.0]
+draw 0 | to 9 values: pairs with mass 25 of 25 | lightest (GeV) [5000000000000.0, 30000000000000.0, 300000000000000.0, 500000000000000.0]
+draw 1 | to 6 values: pairs with mass 18 of 25 | lightest (GeV) [3000000000000000.0, 3000000000000000.0, 4000000000000000.0, 6000000000000000.0]
+draw 1 | to 7 values: pairs with mass 21 of 25 | lightest (GeV) [10000000000000.0, 100000000000000.0, 500000000000000.0, 2000000000000000.0]
+draw 1 | to 8 values: pairs with mass 23 of 25 | lightest (GeV) [10000000000000.0, 20000000000000.0, 70000000000000.0, 600000000000000.0]
+draw 1 | to 9 values: pairs with mass 25 of 25 | lightest (GeV) [4000000000000.0, 10000000000000.0, 400000000000000.0, 500000000000000.0]
+1 s
+== pairs q 9 50 1
+d | groups of terms 56 0 s
+   1 not zero 2
+   4 not zero 2
+   5 sum 2
+   6 choice 2
+   6 not zero 2
+   7 choice 2
+   8 not zero 27
+   9 cancels at the point 2
+   9 choice 1
+   9 not zero 14
+draw 0 | to 6 values: pairs with mass 2 of 3 | lightest (GeV) [4e+17, 4e+17]
+draw 0 | to 7 values: pairs with mass 2 of 3 | lightest (GeV) [4e+17, 4e+17]
+draw 0 | to 8 values: pairs with mass 3 of 3 | lightest (GeV) [3000000000000000.0, 4e+17, 4e+17]
+draw 0 | to 9 values: pairs with mass 3 of 3 | lightest (GeV) [3000000000000000.0, 4e+17, 4e+17]
+0 s
+== last
+   50p0 with 177p2 | 5 values | not zero | ['27s0', '46s0', '103s1', '110s1', '266s2']
+   51p0 with 176p2 | 5 values | not zero | ['27s0', '46s0', '103s1', '110s1', '266s2']
+   6s0 with 172s2 | 7 values | cancels at the point | ['27s0', '46s0', '106s1', '262p2', '266s2', '267p2', '309s3']
+   50p0 with 176p2 | 7 values | not zero | ['27s0', '46s0', '103s1', '164p2', '266s2', '268p2', '297s3']
+   51p0 with 177p2 | 7 values | not zero | ['27s0', '46s0', '103s1', '164p2', '266s2', '267p2', '297s3']
+   172s2 with 176p2 | 7 values | not zero | ['27s0', '46s0', '103s1', '106s1', '216p2', '257s2', '266s2']
+   172s2 with 177p2 | 7 values | not zero | ['27s0', '46s0', '103s1', '106s1', '217p2', '257s2', '266s2']
+   6s0 with 83s1 | 8 values | cancels at the point | ['27s0', '46s0', '74s1', '106s1', '262p2', '266s2', '267p2', '309s3']
+   83s1 with 176p2 | 8 values | not zero | ['27s0', '46s0', '46s0', '103s1', '194p2', '263p2', '266s2', '267p2']
+   83s1 with 177p2 | 8 values | not zero | ['27s0', '46s0', '46s0', '103s1', '194p2', '262p2', '266s2', '267p2']
+   83s1 with 176p2 | 10 values | cancels at the point | ['27s0', '46s0', '46s0', '103s1', '194p2', '262p2', '266s2', '267p2', '289s3', '297s3']
+   83s1 with 177p2 | 10 values | cancels at the point | ['27s0', '46s0', '46s0', '103s1', '194p2', '262p2', '266s2', '268p2', '289s3', '297s3']
+   50p0 with 177p2 | 11 values | choice | ['27s0', '46s0', '103s1', '110s1', '266s2', '289s3', '289s3', '289s3', '297s3', '297s3', '297s3']
+   51p0 with 176p2 | 11 values | choice | ['27s0', '46s0', '103s1', '110s1', '266s2', '289s3', '289s3', '289s3', '297s3', '297s3', '297s3']
+   65s1 with 172s2 | 11 values | cancels at the point | ['27s0', '27s0', '46s0', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+   65s1 with 172s2 | 11 values | choice | ['27s0', '46s0', '103s1', '106s1', '257s2', '266s2', '289s3', '289s3', '297s3', '297s3', '309s3']
+   6s0 with 50p0 | 12 values | not zero | ['27s0', '46s0', '103s1', '106s1', '110s1', '164p2', '248s2', '263p2', '266s2', '266s2', '267p2', '309s3']
+   6s0 with 51p0 | 12 values | not zero | ['27s0', '46s0', '103s1', '106s1', '110s1', '164p2', '248s2', '262p2', '266s2', '266s2', '267p2', '309s3']
+   50p0 with 65s1 | 12 values | not zero | ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '164p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+   51p0 with 65s1 | 12 values | not zero | ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '165p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+   65s1 with 83s1 | 12 values | cancels at the point | ['27s0', '27s0', '46s0', '74s1', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+   65s1 with 83s1 | 12 values | choice | ['27s0', '46s0', '74s1', '103s1', '106s1', '257s2', '266s2', '289s3', '289s3', '297s3', '297s3', '309s3']
+== relic
+mass 2e+10 GeV: T below mass / 43 = 5e+08 GeV
+mass 5e+11 GeV: T below mass / 41 = 1e+10 GeV
+mass 4e+12 GeV: T below mass / 40 = 1e+11 GeV
+== proton 9 50
+Q Q Q L | 6 values | products allowed by charges 176 | groups the known rules leave: {'not zero': 36} | largest (0.011, ['220p2', '224p2', '231p2', '276p2'], ['103s1', '106s1', '110s1', '194p2', '268p2', '309s3']) 0 s
+Q Q Q L | 8 values | products allowed by charges 704 | groups the known rules leave: {'not zero': 72} | largest (0.0085, ['220p2', '225p2', '230p2', '276p2'], ['103s1', '106s1', '164p2', '194p2', '267p2', '267p2', '297s3', '309s3']) 1 s
+Q Q Q L | 9 values | products allowed by charges 540 | groups the known rules leave: {'not zero': 69} | largest (0.0018, ['270s2', '225p2', '230p2', '276p2'], ['103s1', '103s1', '106s1', '110s1', '164p2', '195p2', '268p2', '287s3', '309s3']) 6 s
+u u d e | 9 values | products allowed by charges 96 | groups the known rules leave: {'not zero': 27} | largest (0.001, ['140p2', '131s2', '45p0', '234s2'], ['27s0', '46s0', '103s1', '106s1', '110s1', '262p2', '266s2', '267p2', '287s3']) 8 s
+== four
+{('not zero', 'integral not zero'): 180} 21 s
+== pairs d and s, 24 draws: lightest mass (GeV), least, middle, largest
+doublets 2e10 5e11 4e12; singles 1e12 6e12 2e13

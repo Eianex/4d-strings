@@ -1,0 +1,50 @@
+== trio
+P: 22 + 9 lattice; exchange: S trivial on 18 of 22 left directions; free signs left after 168 fields and the exchange rule: 0
+trio (186, 187, 189) : left lengths squared and products [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]] ; right length squared 1.0 ; each field its own image under S: True , signs [1, 1, 1]
+   in P: (p1; 0) False , (p1 - p2; 0) True , 3 (p1; 0) True => P is a string P' divided by a turn of order N = 3
+   P' = P + (p1; 0) is unimodular (checked in neighbour3), kept by S: True
+   null vectors (p1; r1), (p2; r2) with r^2 = 2, r1.r2 = -1: 12 planes, 12 fixed by S; signs of (0; x), n1, n2 under the exchange: [(1, 1, 1)]
+trio (140, 142, 143) : left lengths squared and products [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]] ; right length squared 1.0 ; each field its own image under S: True , signs [1, 1, 1]
+   in P: (p1; 0) False , (p1 - p2; 0) True , 3 (p1; 0) True => P is a string P' divided by a turn of order N = 3
+   P' = P + (p1; 0) is unimodular (checked in neighbour3), kept by S: True
+   null vectors (p1; r1), (p2; r2) with r^2 = 2, r1.r2 = -1: 12 planes, 12 fixed by S; signs of (0; x), n1, n2 under the exchange: [(1, 1, 1)]
+== end
+control, M1 in D = 4: exchange sector, directions reversed (left, right) (4, 2) copies 1 : left-handed scalars 104 ; stored list: 104
+end of trio (186, 187, 189) : D = 6 ; without the exchange: matter - forces 244.0 ; with it: rank 16 , carriers with charge 28 , forces 44 ; matter 160.0 + exchange sector 128.0 (copies 1 ) ; matter - forces = 244.0 ; signs (1, 1, 1)
+   by step of the tower (0 = whole, 1 and 2 = shifted by thirds): forces {0: 38, 1: 3, 2: 3} matter {0: 54.0, 1: 117.0, 2: 117.0} ; states per whole step 8 x (4 + 38 + 54.0 ) = 768.0 , per shifted step 8 x ( 3 + 117.0 ) = 960.0
+end of trio (140, 142, 143) : D = 6 ; without the exchange: matter - forces 244.0 ; with it: rank 16 , carriers with charge 48 , forces 64 ; matter 180.0 + exchange sector 128.0 (copies 1 ) ; matter - forces = 244.0 ; signs (1, 1, 1)
+   by step of the tower (0 = whole, 1 and 2 = shifted by thirds): forces {0: 38, 1: 13, 2: 13} matter {0: 90.0, 1: 109.0, 2: 109.0} ; states per whole step 8 x (4 + 38 + 90.0 ) = 1056.0 , per shifted step 8 x ( 13 + 109.0 ) = 976.0
+== fields
+M1, 272 fields; 3 q.p along the trio: {(1, 1, -2): 53, (1, -2, 1): 43, (-2, 1, 1): 38, (-1, 2, -1): 28, (0, 0, 0): 28, (2, -1, -1): 16, (-1, -1, 2): 13, (3, 0, -3): 9, (0, 3, -3): 9, (-3, 3, 0): 8, (-3, 0, 3): 8, (3, -3, 0): 5, (0, -3, 3): 5, (4, -2, -2): 2, (-2, -2, 4): 1, (4, -5, 1): 1, (-5, 4, 1): 1, (6, -3, -3): 1, (-3, 6, -3): 1, (-3, -3, 6): 1, (2, 2, -4): 1}
+  fields with the right half of the trio and zero charge along it (forces of the plane that the third of a turn hides): 3
+  carriers with charge along the trio: 0 of 16 ; the trio itself: [[6, -3, -3], [-3, 6, -3], [-3, -3, 6]] : 3 fields - 2 eaten by neutral carriers = 1 complex size
+  fields with whole charge, not zero, besides the trio: 44 ; mass pairs by field of the trio (charges and right-moving rule) {187: 5, 186: 8, 189: 9} = 22 of them in the exchange sectors 4 , without partner 0 , uneven 0 ; sum of their other charges 1e-15
+   plane (charge 0) 28 fields; copies - mirrors {'Q': '1 - 0', 'u': '1 - 0', 'd': '0 - 0', 'L': '1 - 0', 'e': '2 - 0'} ; net by (corner charge, exchange sector) {'Q': {(0, 1): 1}, 'u': {(0, 1): 1}, 'L': {(0, 1): 1}, 'e': {(0, 1): 1, (0, 0): 1}}
+   heavy 47 fields; copies - mirrors {'Q': '0 - 0', 'u': '0 - 0', 'd': '4 - 4', 'L': '1 - 1', 'e': '0 - 0'} ; net by (corner charge, exchange sector) {'d': {(0, 0): 0, (0, 1): 0}, 'L': {(0, 0): 0}}
+   corners (thirds) 197 fields; copies - mirrors {'Q': '3 - 1', 'u': '2 - 0', 'd': '7 - 4', 'L': '7 - 5', 'e': '3 - 2'} ; net by (corner charge, exchange sector) {'L': {(1, 0): 1, (1, 1): 2, (2, 1): -1}, 'e': {(1, 0): 1, (1, 1): 1, (2, 0): -1}, 'd': {(2, 0): 1, (2, 1): 1, (1, 1): 1, (1, 0): 0}, 'Q': {(1, 1): 1, (2, 0): 1}, 'u': {(1, 1): 1, (1, 0): 1}}
+== point
+35 values: {'corner': 22, 'heavy': 5, 'plane': 5, 'trio': 3} ; heavy ones: [('44.0', [0, -3, 3]), ('111.1', [-3, 0, 3]), ('115.1', [0, 3, -3]), ('121.0', [3, 0, -3]), ('124.0', [3, 0, -3])] ; trio is ['88.0', '89.0', '91.0']
+  D = 0, other charges, light values only ( 27 ): Optimization terminated successfully.  ; a solution with every one of them on: True
+  D = 0, all charges, light values + trio ( 30 ): Optimization terminated successfully.  ; a solution with every one of them on: True
+   F of 10.0 (corner): terms 9 , products of the other values 7 , without heavy values 3  []
+   F of 23.1 (corner): terms 13 , products of the other values 9 , without heavy values 8  []
+   F of 23.2 (corner): terms 15 , products of the other values 11 , without heavy values 10  []
+   F of 24.0 (corner): terms 13 , products of the other values 9 , without heavy values 8  []
+   F of 25.0 (corner): terms 13 , products of the other values 9 , without heavy values 8  []
+   F of 26.0 (corner): terms 27 , products of the other values 22 , without heavy values 13  []
+   F of 27.0 (corner): terms 9 , products of the other values 9 , without heavy values 4  []
+   F of 56.0 (heavy): terms 9 , products of the other values 7 , without heavy values 3 moves a heavy value ['44.0 89.0']
+   F of 59.1 (corner): terms 0 , products of the other values 0 , without heavy values 0  []
+   F of 67.0 (corner): terms 10 , products of the other values 9 , without heavy values 4  []
+   F of 79.0 (corner): terms 19 , products of the other values 15 , without heavy values 13  []
+   F of 87.0 (plane): terms 8 , products of the other values 7 , without heavy values 0  []
+   F of 109.0 (corner): terms 17 , products of the other values 14 , without heavy values 8  []
+   F of 113.0 (heavy): terms 12 , products of the other values 10 , without heavy values 6 moves a heavy value ['91.0 124.0']
+   F of 115.2 (heavy): terms 8 , products of the other values 7 , without heavy values 1 moves a heavy value ['91.0 121.0']
+   F of 116.0 (heavy): terms 0 , products of the other values 0 , without heavy values 0  []
+   F of 120.0 (corner): terms 12 , products of the other values 11 , without heavy values 4  []
+   F of 121.1 (heavy): terms 4 , products of the other values 4 , without heavy values 1 moves a heavy value ['91.0 115.1']
+   F of 123.0 (heavy): terms 13 , products of the other values 13 , without heavy values 3 moves a heavy value ['88.0 111.1']
+   F of 59.1 : first terms with 9 values; 14 stored, products of the other values 14 , without heavy ones 6
+   F of 116.0 : first terms with 9 values; 14 stored, products of the other values 14 , without heavy ones 6
+  equations with a single product to eight fields in W: []

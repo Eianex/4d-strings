@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · El límite de las familias completas
+
+[R8392](notes/astra-hidden-families.md). Confirmo con álgebra exacta la familia neta única de core-family a nivel uno con carga entera tras neutralizar color y normalización de hipercarga desde 1 hasta antes de 8/3. Si también se necesita neutralizar una fuerza oculta, a partir de 5/3 hay una segunda solución incluso con emparejamiento eléctrico. El exceso de dobletes de quarks ordinarios sobre leptónicos debe ser cuatro veces el índice del nuevo doblete de quarks. Falta realizar la lista en la cuerda.
+
 ## 30 de diciembre de 2026 · Qué parte del giro necesita la materia quiral
 
 [R8391](notes/astra-chiral-pairs.md). Un eje fijo común para cada pareja de operaciones basta para cancelar el índice de helicidad de los fermiones libres, aunque cambie entre parejas. En las tres rotaciones de la construcción supersimétrica con dos primos, solo pueden contribuir parejas que generan un subgrupo con factor tres. Quedan 32 de 36, 24 de 36 y 128 de 144 términos antes de sumar fases. Cálculo exacto. Falta la proyección izquierda. La prueba por parejas elige 4D para medir la helicidad.

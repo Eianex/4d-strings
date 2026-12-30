@@ -5,6 +5,8 @@
 2. D = 8, three massless momenta: stabiliser of dimension 15 containing so(4), which is perfect;
    no invariant with an odd number of spinors; symmetry of the cubic factors.
 3. The external factor is common before inserting the supercurrent and not after.
+4. Lemma 2: the diagonal function of a carrier around a spin 1/2 string, its energy, and the
+   superghost exponents of the auxiliary operators.
 """
 
 from fractions import Fraction as F
@@ -208,7 +210,37 @@ def insertion():
     print("       it depends on the momenta: the external factor is common only before inserting")
 
 
+def spinor_string():
+    """S at 0, conjugate at infinity: sqrt(zw) F = g(u), u = z/w, g = A + B/(u - 1)."""
+    # residue 1 at z = w gives B = 1; g(1/u) = -g(u) gives A = 1/2
+
+    def g(u, a=F(1, 2)):
+        return a + 1 / (u - 1)
+
+    for u in (F(3), F(5, 2), F(-7, 3)):
+        assert g(u) == (u + 1) / (2 * (u - 1)) and g(1 / u) == -g(u)
+        assert g(1 / u, F(1, 3)) != -g(u, F(1, 3))
+    for root in (F(1001, 1000), F(999, 1000)):  # w = 1, z = root^2, so sqrt(zw) = root
+        e = root**2 - 1
+        rest = g(root**2) / root - 1 / e - e / 8
+        assert abs(rest) < e * e  # F = 1/e + e/8 + O(e^2); a free fermion has 1/e + 2 e T
+    own, spin = F(1, 2), F(6, 16)
+    room = own - spin
+    assert room == F(1, 8) and max(n for n in range(9) if room - F(n, 16) >= 0) == 2
+
+    def power(q1, q2):  # e^(q1 phi)(z) e^(q2 phi)(0) ~ z^(-q1 q2)
+        return -F(q1) * F(q2)
+
+    half = F(-1, 2)
+    assert 4 * -1 + 2 == -2 and -1 - 1 + 2 * half + 1 == -2
+    assert -1 - 1 + half + F(-3, 2) + 2 == -2
+    assert power(1, half) == F(1, 2) and power(1, -1) == 1  # cut with R, none with NS
+    assert power(2, half) == 1 and power(2, F(-3, 2)) == 3 and power(2, -1) == 2
+    print("spin 1/2 string: <T_chi> = N/16, room 1/8, N <= 2; e^phi has a cut with R only")
+
+
 if __name__ == "__main__":
     four_points()
     three_points()
     insertion()
+    spinor_string()

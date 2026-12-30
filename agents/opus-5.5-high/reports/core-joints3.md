@@ -38,11 +38,11 @@
 
 Se mira antes del Higgs y sin parejas espejo. *No explica el 4:* esos datos se midieron en cuatro dimensiones.
 
-**Confianza.** *Demostrado a mano con hipótesis; los números, por código. Astra, otro modelo, revisó tres versiones y dio varias reparaciones; no ha leído este texto.*
+**Confianza.** *Demostrado a mano con hipótesis; los números, por código. Astra, otro modelo, dio varias reparaciones y ha leído este texto: no ve contraejemplo con estas condiciones. No ha revisado las referencias ni las dos premisas de partida, «floja» y «gira y se empuja».*
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14700 a R14709, solo propuestas. Programa: [core_joints3.py](../scripts/core_joints3.py), un segundo. No reclamo novedad. Sustituye, como texto de lectura, a core-whole, core-joints y core-joints2.
+Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14700 a R14711, solo propuestas. Repaso final tras la lectura de Astra: secciones 1.1, 1.3, 3.2, 4 y 6. Programa: [core_joints3.py](../scripts/core_joints3.py), un segundo. No reclamo novedad. Sustituye, como texto de lectura, a core-whole, core-joints y core-joints2.
 
 ## 1. Lo que entra
 
@@ -50,10 +50,10 @@ Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14700 a R14709, s
 
 - **P1. Una cuerda cerrada que interactúa poco a toda distancia.** Espacio plano y uniforme, aparte del interior. Probabilidades positivas. *Energías interiores separadas y un solo vacío* se siguen de «poco», de una fuerza que se siente y de un interior completo (R13141, R13147, R13149, R13225).
 - **P2. La gravedad, las fuerzas y los quarks son vibraciones suyas, y se tocan en puntos.** Existen correladores completos W(z₁, …, z_m) en la esfera, antes de integrar, y llevar un punto alrededor de otro los deja igual.
-- **P3. Cada lado gira y se empuja punto a punto.** El giro propio es una corriente local de peso 1 en cada lado; el empujón, una densidad local de peso 2.
+- **P3. Cada lado gira y se empuja punto a punto.** El giro propio es una corriente local de peso 1 en cada lado; el empujón, una densidad local de peso 2. *El giro de un lado actúa solo, y sobre el espectro ya proyectado:* de una cuerda que existe salen cuerdas que existen.
 - **P4. Cada lado hace su cuenta por separado.**
   - *(a) Antes de insertar nada:* W = U × (espacio y giro, lado 1) × (espacio y giro, lado 2) × (interior). U depende de los puntos y los momentos. **Es el mismo si cambio un portador por un gravitón con el mismo momento.** Basta que no sea cero en un abierto.
-  - *(b) Al unir tres cuerdas sin masa:* con momentos complejos y estados interiores fijos, la amplitud es *un* producto A₁ × A₂. A₁ solo depende de lo que hay en el lado 1, con su inserción; A₂, del lado 2. **A₂ no cambia si cambio lo que va en el lado 1**, y al revés.
+  - *(b) Al unir tres cuerdas sin masa:* con momentos complejos y estados interiores fijos, la amplitud es *un* producto A₁ × A₂. A₁ solo depende de lo que hay en el lado 1, con su inserción; A₂, del lado 2. **A₂ no cambia si cambio lo que va en el lado 1**, y al revés. *Se impone sobre el tensor completo de polarizaciones, antes de quedarse con una parte.*
 
 **Consistencia (C).** Las sumas de cargas de las partículas sin masa cierran. Es lo que piden las probabilidades positivas con correcciones.
 
@@ -77,9 +77,14 @@ O3 a O5 se miran con la débil sin romper y sin contar parejas espejo.
 
 **La clase donde sí se deduce.** Escritura covariante: superficie = fantasmas ⊗ (X, ψ) ⊗ interior, con G = ψ·∂X + G_int, y toda cuerda del espectro es un operador local de esa teoría completa.
 
-1. Portador: e^(−φ) χₐ × ē·∂̄X e^(ikX). Gravitón: lo mismo con e·ψ en lugar de χₐ. *Llevan los mismos fantasmas y el mismo e^(ikX).* Con el operador local e^(2φ) en un punto auxiliar para que la cuenta no sea nula, U es la función de los fantasmas y de los momentos: **común**.
+1. Portador: e^(−φ) χₐ × ē·∂̄X e^(ikX). Gravitón: lo mismo con e·ψ en lugar de χₐ. *Llevan los mismos fantasmas y el mismo e^(ikX).* Con el operador local e^(2φ) en un punto auxiliar para que la cuenta no sea nula, U es la función de los fantasmas y de los momentos: **común**. *Es para cuatro cuerdas NS, imagen −1:* −4 + 2 = −2.
+   - *Lema 2:* dos NS (−1) y dos R (−1/2) suman −3. El auxiliar es e^φ, que **no es local con R** (exponente 1/2) ni es un operador físico. No hace falta que lo sea: con NS su exponente es entero, 1. Llevo la NS alrededor de la R sin rodear el auxiliar, y en el cociente el auxiliar se va.
+   - *Otra opción:* R en −1/2 y −3/2, con e^(2φ), que es local con todas. Pide justificar esa pareja externa; no la uso.
+   - *Son identidades de correladores auxiliares, no amplitudes físicas.*
 2. *Para la paridad (sección 4.1) no hace falta (b):* dar una vuelta entera solo al giro propio de un lado deja igual X, ψ, G_int y los fantasmas, y cambia de signo los espinores de ese lado. Es una simetría exacta de la unión.
 3. *Para que g₁ y g₂ no se mezclen (4.2), tampoco:* el factor (ψ̃, ψ̃, χ̃) contiene ⟨χ̃⟩ o ⟨G_int χ̃⟩, y los dos son cero. El segundo, porque los pesos 3/2 y 1/2 son distintos.
+
+Los puntos 2 y 3 evitan P4 (b) *en esos dos pasos*. **No demuestran el rango uno para cualquier terna.**
 
 **Dónde falla «común».** *Después* de insertar G. Los gravitones reciben ψ·∂X; los portadores, además, G_int. Código, con tres fermiones libres y SU(2): el cociente vale 1 exacto antes de insertar, y después 22/21, 109/105 o 43/42 según el momento. *Por eso P4 (a) habla de antes.*
 
@@ -134,8 +139,19 @@ Sea S una cuerda sin masa que toma espín 1/2 del lado de 12: un quark, o un por
 
 1. Alrededor de S y su conjugada comparo dos gravitones e₁ ⊗ e₁, e₂ ⊗ e₂ con dos portadores χₐ, χ_b de polarización opuesta e₁, e₂. U y el lado opuesto son comunes.
 2. ψ cambia de signo alrededor de un espinor. El cociente tiene un solo valor. **Luego χₐ también cambia de signo.**
-3. S tiene en ese lado peso interior 1/2 − 6/16 = 1/8. Un modo de χ que baje 1 o más daría un peso negativo: no hay. La función queda fijada, y la energía de los N fermiones sobre S es N/16. El resto de la energía interior no es negativo.
-4. 6/16 + N/16 ≤ 8/16: **N ≤ 2**. ∎ (En general, N ≤ 10 − D.)
+3. *La función diagonal.* Pongo S en 0 y su conjugada en ∞. S tiene en ese lado peso interior h = 1/2 − 6/16 = **1/8**. Sea F_aa(z, w) la función de χₐ(z) χₐ(w) entre las dos.
+   - √(zw) F_aa ya no tiene raíz: es una función racional de u = z/w.
+   - En 0 y en ∞ está acotada. Un modo que baje 1 o más llevaría 1/8 a un peso negativo.
+   - Solo tiene un polo, simple, en u = 1. Luego es A + B/(u − 1). El residuo da B = 1; cambiar z por w cambia el signo, y da A = 1/2:
+
+         F_aa = (z + w) / (2 √(zw) (z − w)) = 1/(z − w) + (z − w)/(8w²) + …
+
+4. *La energía de los fermiones.* T_χ sale de Σ χₐχₐ, que es par y local; no hace falta χ suelto. Un fermión libre da 1/(z − w) + 2(z − w) T. Luego **⟨T_χ⟩ = N/(16 w²)**: peso N/16 sobre S.
+5. *Positividad.* Sea T′ = T_int − T_χ. Por la identidad de Ward, S tiene peso 1/8 − N/16 bajo T′. L′₁ anula S, porque bajaría 1/8 a un peso negativo. Entonces
+
+       ‖L′₋₁ S‖² = 2 (1/8 − N/16) ≥ 0,   o sea   **N ≤ 2**. ∎
+
+*Solo la diagonal queda fijada.* Para a ≠ b puede sobrar una matriz antisimétrica de modos cero; no se usa. (En general, N ≤ 10 − D.)
 
 ## 4. D = 8: el color va en un lado de 24
 
@@ -154,7 +170,7 @@ Sea S una cuerda sin masa que toma espín 1/2 del lado de 12: un quark, o un por
 3. S es conexo y semisimple: no tiene caracteres. **λ = 1.** Cada lado es invariante *por separado*.
 4. El −1 de S vale +1 en vectores y −1 en espinores. Con un número impar de espinores en un lado, A₁ = −A₁ = 0. ∎
 
-**Bloques completos.** Vale antes de proyectar. Los g′ son el vector 6 dentro de 4 × 4 = 6 + 10. Proyectar primero *correlaciona* los lados y el paso 2 falla: tres vectores sí tienen un acoplo permitido. El bloque completo existe: por P3 el giro propio de un lado actúa solo, así que de un estado de 4 × 4 salen los 16, con las mismas energías.
+**Bloques completos.** P4 (b) se impone sobre el tensor completo, antes de proyectar polarizaciones. Los g′ son el vector 6 dentro de 4 × 4 = 6 + 10. Proyectar primero *correlaciona* los lados y el paso 2 falla: tres vectores sí tienen un acoplo permitido. El bloque completo existe si P3 vale *sobre el espectro ya proyectado*, y así está escrita: el giro propio de un lado actúa solo, y de un estado de 4 × 4 salen los 16, con las mismas energías.
 
 *Mi prueba antigua (tres gravitones fijan la inserción) se retira:* U depende de la clase de espín, y no decía nada de una terna con g′.
 
@@ -166,7 +182,7 @@ Sea S una cuerda sin masa que toma espín 1/2 del lado de 12: un quark, o un por
 4. El primero no es cero: tres gravitones se acoplan. Luego **m_c = 0**.
 5. Por P4 (b), *es el mismo m_c* con dos g₁ en vez de dos gravitones: cero. Al revés, igual. ∎
 
-Usa polarizaciones independientes en cada lado: el multiplete tensor completo (gravitón, campo de dos índices y dilatón), que P3 da como en 4.1. *El código cuenta los factores, 1 y 2, y sus signos.*
+Usa polarizaciones independientes en cada lado: el multiplete tensor completo (gravitón, campo de dos índices y dilatón), que P3 da como en 4.1, con la misma lectura. *El código cuenta los factores, 1 y 2, y sus signos.*
 
 ### 4.3 El color no cabe en lados de 12 (R14705)
 
@@ -181,14 +197,14 @@ Luego D = 8 solo puede ser 24 + 12.
 ### 4.4 La suma que no se paga (R14706)
 
 1. *Un solo campo de dos índices, B.* Un índice gasta todo el coste en cada lado y el vacío interior es único. *Solo en 24 + 12:* con dos lados de 12 podría haber otro, y por eso se excluye antes.
-2. En D = 8 entran 8/2 + 1 = 5 fuerzas en cada suma. Sean N los dobletes de quark zurdos y b = tripletes menos antitripletes, zurdos. Lo que multiplica a tr C³ es
+2. En D = 8 entran 8/2 + 1 = 5 fuerzas en cada suma. Sea N el número de quarks zurdos que sienten la débil, *contados con su peso*: 1 por doblete, 4 por triplete débil (índice de Dynkin). Con solo dobletes es su número. Sea b = tripletes menos antitripletes, zurdos. Lo que multiplica a tr C³ es
 
        b (tr C² − p₁) / 144  +  N tr W² / 12
 
-   C es el color, W la débil, p₁ la curvatura. Aquí se usan O3 y O5: ningún antiquark resta en el segundo término.
+   C es el color, W la débil, p₁ la curvatura. Aquí se usan O3 y O5: ningún antiquark resta en el segundo término, y N > 0.
 3. B paga un producto: (k₃ tr C² + k₂ tr W² − p₁) × α tr C³. Los escalares solo pagan términos con una carga suelta (R13006), y aquí no la hay.
 4. **Si b = 0:** k₃ α = 0 y k₃ > 0, luego α = 0. Queda N/12 sin pagar. *Contradicción.*
-5. **Si b < 0:** pide b k₂ = 12 N k₃. El quark ocupa el lado de 12, donde caben 2 portadores; la débil tiene 3, luego está en el de 24 y k₂ > 0. Entonces b > 0. *Contradicción.*
+5. **Si b < 0:** pide b k₂ = 12 N k₃. El quark ocupa el lado de 12. Allí N₁ ≤ 2 (lema 2), y un álgebra de 1 o 2 portadores es abeliana: *la proyección de SU(2) a ese lado es cero*. La débil está en el de 24 y k₂ > 0. No hace falta que sea un factor simple; puede ir dentro de una fuerza mayor o repartida entre varias de ese lado. Entonces b > 0. *Contradicción.*
 
 Por O4, b ≤ 0. **D = 8 fuera.** ∎
 
@@ -218,14 +234,16 @@ Por O4, b ≤ 0. **D = 8 fuera.** ∎
 | S1, dos clases de lado | a mano; código en casos | misma línea, y Astra con cinco avisos ya incorporados |
 | Topes, dimensión impar | conocido | – |
 | 10, 6 y 2, por la antipartícula | a mano | misma línea; Astra de acuerdo |
-| Lema 1 | a mano; código para 2 y 6 | Astra: *correcto si se impone P4 (a)*; suyas las polarizaciones |
-| Lema 2 | a mano | el atajo es de Astra; el paso 3, escrito aquí, **nadie** |
-| 4.1, paridad | a mano; código para el grupo | argumento de Astra, verificado por mí: *dos lectores* |
-| 4.2, no se mezclan | a mano; código para los factores | Astra: *cierra con el factor común y polarizaciones independientes* |
+| Lema 1 | a mano; código para 2 y 6 | Astra, también en este texto: *correcto con P4 (a)*; suyas las polarizaciones |
+| Lema 2 | a mano | atajo y pasos 3 a 5 de Astra, comprobados por mí: *dos lectores* |
+| 4.1, paridad | a mano; código para el grupo | argumento de Astra, verificado por mí: *dos lectores*, con P3 y P4 (b) leídas como en 1.1 |
+| 4.2, no se mezclan | a mano; código para los factores | Astra, también en este texto: *correcto*, con la misma lectura |
 | Lema de álgebra | a mano; ejemplos exactos | de Astra, verificado por mí: *dos lectores* |
-| 4.4, la suma en D = 8 | simbólico | misma línea, dos veces (R12780, R14166); Astra la da por buena |
-| 1.3, dónde P4 se deduce | a mano | **nadie** |
-| Este texto entero | – | **nadie** |
+| 4.4, la suma en D = 8 | simbólico | misma línea, dos veces (R12780, R14166); Astra la da por buena; el índice y la proyección de SU(2), pedidos por ella |
+| 1.3, dónde P4 se deduce | a mano | Astra, con la corrección del auxiliar e^φ ya puesta |
+| P1 y P3 | impuestas | Astra *no* las ha revisado aquí |
+| Referencias y resultados citados por su ID | – | *sin revisión independiente* en esta lectura |
+| Este texto entero | – | Astra: *ningún contraejemplo con sus condiciones*. El repaso final no lo ha leído nadie |
 
 ## 7. Astra, punto por punto
 
@@ -260,9 +278,11 @@ Por O4, b ≤ 0. **D = 8 fuera.** ∎
 | R14706 | Under P1 to P4, with no more left quarks than left antiquarks, colour^3 x weak^2 stays unpaid in D = 8 | symbolic |
 | R14707 | VERDICT: from the observed quark to D = 4 the chain is closed with hypotheses: four imposed premises (closed and weak; contact at points; local rotations and boosts of each side; each side counts separately), five observed facts; it links the quarks to D = 4 and does not explain the 4 | heuristic; symbolic pieces |
 | R14708 | The premise of separate counting and that of point contact for forces and quarks are used only to exclude D = 8 | symbolic |
-| R14709 | In the covariant class parity and non-mixing need no factorisation premise: a full turn of one side's own spin is an exact symmetry, and the inner one-point functions vanish | symbolic, by hand |
+| R14709 | In the covariant class parity and non-mixing need no factorisation premise: a full turn of one side's own spin is an exact symmetry, and the inner one-point functions vanish; this does not prove rank one for every triple | symbolic, by hand |
+| R14710 | Around a massless spin 1/2 string of inner weight 1/8 the diagonal function of a carrier is (z+w)/(2 sqrt(zw)(z-w)); the N carriers weigh N/16 on it and positivity of the rest gives N at most 2; off the diagonal a zero-mode matrix may remain | symbolic, by hand; expansion checked by code |
+| R14711 | In the D = 8 sum N counts left quarks with the weak Dynkin index, and with at most two carriers on the side of 12 the projection of the observed SU(2) to that side is zero, so it need not be a simple factor | symbolic, by hand |
 
-Dependencias: R14701 y R14702 de R14700; R14705 de R14701 a R14704 y R14666; R14706 de R14705, R12780, R13006 y R14166; R14707 de R14463, R14706, R13001 y R13141. R14710 a R14719 quedan libres.
+Dependencias: R14701 de R14700; R14702 de R14700 y R14710; R14705 de R14701 a R14704 y R14666; R14706 de R14705, R14711, R12780, R13006 y R14166; R14707 de R14463, R14706, R13001 y R13141. R14711 de R14702; R14712 a R14719 quedan libres.
 
 **Correcciones:**
 

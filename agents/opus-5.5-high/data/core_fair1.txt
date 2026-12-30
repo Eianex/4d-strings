@@ -1,0 +1,41 @@
+$ core_fair1.py count
+stored sets 80 | light Higgs by symmetry Counter({1: 80}) | pass with one tuned pair 0
+one more field: 7950 cases | all masses, mixing and neutrinos 4741 in 80 sets | with matter parity and one condition 1636 in 50 sets, classes left Counter({2: 1490, 6: 108, 14: 38}) | R symmetry left in 0 | slow proton allowed in 1636
+$ core_fair1.py check
+A 37 values from 0.024 to 0.507 | F equations 10 largest |F|/sum|terms| 7.4e-16 | largest |D| 1.9e-16, FI term 2.5e-02 | fewest terms in one equation 2
+B 37 values from 0.010 to 0.411 | F equations 10 largest |F|/sum|terms| 1.2e-15 | largest |D| 6.0e-17, FI term 2.5e-02 | fewest terms in one equation 2
+$ core_fair1.py second A
+program of m1-m4: equations 10 largest |F|/sum|terms| 5.3e-16, largest 30 |D| 7.4e-15
+  W to 3 fields: equations 10 with one term 4
+  W to 4 fields: equations 10 with one term 0
+  W to 5 fields: equations 11 with one term 0
+  W to 6 fields: equations 12 with one term 0
+  W to 7 fields: equations 12 with one term 0
+  W to 8 fields: equations 25 with one term 0
+$ core_fair1.py masses A
+A orders of the light masses {'up': [0, 3, 7], 'down': [2, 6, 11], 'leptons': [4, 7, 10]}
+orders of the extra pairs {'Q': [1], 'd': [1, 1, 2, 2, 2, 4, 9, 14], 'e': [1, 1], 'L': [1, 3, 4, 4, 5, 7], '8': [4], 'W': [4]}
+   tuned ['2.5e+15 to 3.3e+16']
+   Q ['2.5e+17 to 4.4e+17']
+   d ['5.3e+17 to 5.3e+17', '4.0e+17 to 4.6e+17', '2.7e+17 to 3.1e+17', '1.4e+17 to 1.9e+17', '8.7e+16 to 1.8e+17', '3.8e+16 to 1.1e+17', '2.0e+16 to 5.0e+16', '5.4e+12 to 1.2e+14']
+   e ['4.9e+17 to 5.5e+17', '1.8e+17 to 2.0e+17']
+   L ['5.9e+17 to 6.5e+17', '2.2e+16 to 3.8e+16', '5.4e+17 to 6.4e+17', '1.5e+17 to 2.4e+17', '1.0e+15 to 1.0e+16']
+   8 ['2.3e+17 to 5.8e+17']
+   W ['6.3e+16 to 5.6e+17']
+   up ['4.5e-01 to 9.5e-01', '1.0e-02 to 2.7e-01', '2.4e-03 to 5.5e-02']
+   down ['9.6e-02 to 2.4e-01', '4.2e-02 to 1.2e-01', '1.2e-03 to 7.5e-03']
+   leptons ['1.6e-01 to 3.6e-01', '1.1e-02 to 4.6e-02', '5.4e-04 to 3.4e-02']
+   mixing ['1.9e-02 to 2.1e-01', '1.7e-02 to 4.3e-01', '9.7e-04 to 9.9e-01']
+   second / first up quark 1.2e-02 to 5.7e-01
+$ core_fair1.py five A
+terms of five fields 14 Counter({'zero': 7, 'free': 5, 'not zero, computed': 1, 'zero, computed': 1})
+equations that start at five fields 1 with one term 0 | products with every field on []
+$ core_fair1.py forces A
+A m_S 1e+07, gauginos 3 TeV: largest error of 1/alpha at M_Z {'factor 1': [2.91, 3.81], 'factor 3': [2.01, 2.29], 'factor 10': [1.44, 1.72]}
+A m_S 1e+09, gauginos 3 TeV: largest error of 1/alpha at M_Z {'factor 1': [2.74, 3.33], 'factor 3': [2.0, 2.28], 'factor 10': [1.43, 1.71]}
+A m_S 5e+09, gauginos 3 TeV: largest error of 1/alpha at M_Z {'factor 1': [3.11, 3.85], 'factor 3': [2.0, 2.28], 'factor 10': [1.43, 1.71]}
+$ core_fair1.py proton A
+100 largest coefficient x M: uude, QQQL [4.207e+03 7.000e-01] direct uude 0.05 | least m_S, gauginos at 3 TeV: 1.4e+09 GeV
+101 largest coefficient x M: uude, QQQL [3373.4    7.2] direct uude 0.04 | least m_S, gauginos at 3 TeV: 1.3e+09 GeV
+102 largest coefficient x M: uude, QQQL [3.73296e+04 2.10000e+00] direct uude 0.05 | least m_S, gauginos at 3 TeV: 4.2e+09 GeV
+103 largest coefficient x M: uude, QQQL [5.1753e+03 1.1000e+00] direct uude 0.11 | least m_S, gauginos at 3 TeV: 1.5e+09 GeV

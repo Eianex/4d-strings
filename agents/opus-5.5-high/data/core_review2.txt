@@ -1,0 +1,18 @@
+ok   D=4: one quark family gives zero
+ok   D=8: it gives v w / 12
+ok   D=8: no alpha pays it at any positive levels
+ok   D=12: it gives v w (u + w - p1) / 288
+ok   D=12: one two-form pays it at levels 1 and 1
+ok   D=12: not at level k3 = 2
+ok   D=16: the p2 part is -v w / 17280, unpaid
+ok   D=8 and 4: sextet counterexample gives zero
+ok   D=8: colour flux form is v (u + w - p1) / 6
+ok   D=8: bare charge form has a factor X
+ok   D=8: its v X^2 part is not zero
+ok   sheets: total charge zero
+ok   sheets: cuts 1, -2, 3
+ok   sheets, D=8: same unpaid-by-one-field sum v w / 12
+ok   sheets: the sum is a sum of products of the two total charges
+ok   weight 2 without E2: constant term 0
+ok   weight 2 with E2: 720 and -1008
+17 of 17

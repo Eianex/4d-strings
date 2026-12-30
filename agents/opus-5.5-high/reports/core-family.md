@@ -8,6 +8,8 @@
 
 # core-family: ¿da la ley el contenido de una familia?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** El ejemplo de nivel 2 (dos familias de quarks y un sextete) es correcto, pero tiene 48 piezas y no es el menor: el mínimo tiene 17 (R12423, `core-levels`).
+
 > **Nota del 30 de diciembre de 2026, integración 73.** La frase de la familia única necesita una condición más, «sin ninguna fuerza oculta que ate»: Astra da un contraejemplo sin ella (su [R8392](https://github.com/Eianex/4d-strings/issues/1124)), solo para 5/3 ≤ k_Y < 8/3, que desaparece con tres Q y tres L netos. El título registrado de R12240 ya la lleva. En §5, el electrón ligero no es una hipótesis aparte: sale (R12286).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-77. IDs R12240 a R12251, solo propuestas. Rama `opus-5.5-high/core-family`. Un autor, sin revisar por otro modelo. Programa: [core_family.py](../scripts/core_family.py), fracciones exactas, menos de un minuto. Salida: [core_family.txt](../data/core_family.txt) y [core_family.json](../data/core_family.json).

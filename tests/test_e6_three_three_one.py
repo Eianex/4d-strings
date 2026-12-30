@@ -8944,3 +8944,15 @@ def test_r12560_r12690_stored_data_of_integration_76() -> None:
         line = rf"^\s+{inverse}\s+{copies}\s+(\d+)\s+\|\s+{inverse}$"
         circle = re.search(line, (data / "core_trunk.txt").read_text(), re.M)
         assert circle and abs(copies - 2 * int(circle[1])) <= 2
+
+    # R12700 to R12709: hidden forces of M56 and the share of the dilaton
+    hidden = (data / "core_hidden.txt").read_text()
+    shares = re.findall(r"^share of the dilaton (\S+) \| .*?\[(\S+), (\S+)\]", hidden, re.M)
+    assert len(shares) == 6
+    for f, low, high in shares:
+        assert low == high and abs(float(low) - (2 - 6 * float(f) ** 2)) < 0.006
+    assert "SO(8) whole: (50, True)" in hidden
+    whole = re.findall(r"whole, alone and with SO\(8\).*?: \(\d+, (\w+)\) \(\d+, (\w+)\)", hidden)
+    assert whole == [("False", "False")] * 6
+    assert "slope 7.6e+04, with a constant 4.0e+06 GeV" in hidden
+    assert "12: '1e+01 to 8e+02 GeV'" in hidden  # R12709

@@ -1,0 +1,147 @@
+## hand
+one charge q on two fields of opposite charge: D = |a|^2 - |b|^2 + (rest) = e; with a = b = 0 in truth, a program leaves |a| up to sqrt(e)
+   error 1e-14 -> size 1e-07
+   error 1e-20 -> size 1e-10
+   error 1e-24 -> size 1e-12
+   error 1e-30 -> size 1e-15
+   error 1e-60 -> size 1e-30
+## m56
+p^2 of the fields {np.float64(2.0)} | p.r [-1.0, 0.0, 1.0]
+M56, 28 values (core-point56): values 28, smallest 2e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [3.8, 3.1]), (2, [3.8, 3.1])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-14
+M56, 27 values (core-m56): values 27, smallest 5e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [3.3, 2.5]), (2, [3.3, 2.5])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-14
+M56, stored set 0: values 18, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.8, 1.8]), (2, [2.8, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 9e-13
+M56, stored set 1: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.1, 2.0]), (2, [2.1, 2.0])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 2: values 34, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(3, [3.0, 2.0, 1.2]), (3, [3.0, 2.0, 1.2])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 3: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 4e-13
+M56, stored set 4: values 14, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(3, [2.9, 2.0, 1.2]), (3, [2.9, 2.0, 1.2])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 5: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.8, 1.8]), (2, [2.8, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 6: values 18, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [3.3, 2.8]), (2, [3.3, 2.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 7: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.8, 1.8]), (2, [2.8, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 8: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 9: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 10: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.0, 2.0]), (2, [2.0, 2.0])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 8e-13
+M56, stored set 11: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.4, 1.8]), (2, [2.4, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 3e-11
+M56, stored set 12: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.7, 2.0]), (2, [2.7, 2.0])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 7e-13
+M56, stored set 13: values 21, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.2, 2.0]), (2, [2.2, 2.0])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 5e-13
+M56, stored set 14: values 32, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(3, [3.0, 2.0, 1.2]), (3, [3.0, 2.0, 1.2])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 15: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 9e-13
+M56, stored set 16: values 17, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 3e-13
+M56, stored set 17: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 9e-13
+M56, stored set 18: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 19: values 14, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.8, 1.8]), (2, [2.8, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 20: values 31, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(3, [4.0, 2.5, 1.5]), (3, [4.0, 2.5, 1.5])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 8e-13
+M56, stored set 21: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.7, 1.9]), (2, [2.7, 1.9])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 2e-12
+M56, stored set 22: values 16, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [(2, [2.8, 1.8]), (2, [2.8, 1.8])] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 1e-12
+M56, stored set 23: values 15, smallest 1e-01, commuting charges broken 13 of 22 (integer rank) | roots 42: untouched by weights 32, broken 10, targets shared by several roots: [] | roots whose target is itself on: 0 | forces left 41, ours 12
+     ours: roots 8 | hidden roots left 24 of rank 4 | extra commuting charges 1 acts on no field with the numbers of quark, lepton or Higgs | the hidden roots act on none of them | D error 4e-12
+## m60
+M60, A: values 78, smallest 1e-04; D error: charges 1e-15, roots 4e-16 | integer rank of the charges 16 of 22 | hidden roots 34: untouched by weights 2
+     sizes around the gap: ['6e-01', '5e-01', '3e-01', '2e-14', '6e-16', '6e-16'] | forces left in all: 16 (8 of colour and weak force added), ours 12 | blocks of roots [2, 2, 2, 2, 2, 2, 2, 1, 1, 10, 1, 2, 1, 1, 1]
+     besides ours: 4 generators; charge on {'Q': np.float64(0.201), 'u': np.float64(0.134), 'd': np.float64(0.268), 'L': np.float64(0.067), 'e': np.float64(0.134), 'Hu': np.float64(0.067)} | rank of their root part 2 | baryon number exact on every value: True by integer ranks: True 4
+M60, B: values 63, smallest 9e-05; D error: charges 2e-15, roots 3e-16 | integer rank of the charges 16 of 22 | hidden roots 34: untouched by weights 2
+     sizes around the gap: ['8e-01', '7e-01', '3e-01', '2e-14', '7e-16', '5e-16'] | forces left in all: 16 (8 of colour and weak force added), ours 12 | blocks of roots [2, 2, 2, 1, 1, 2, 2, 2, 2, 10, 1, 2, 1, 1, 1]
+     besides ours: 4 generators; charge on {'Q': np.float64(0.211), 'u': np.float64(0.141), 'd': np.float64(0.281), 'L': np.float64(0.07), 'e': np.float64(0.141), 'Hu': np.float64(0.07)} | rank of their root part 2 | baryon number exact on every value: True by integer ranks: True 4
+M60, Ac: values 78, smallest 1e-04; D error: charges 2e-15, roots 8e-16 | integer rank of the charges 16 of 22 | hidden roots 34: untouched by weights 2
+     sizes around the gap: ['6e-01', '4e-01', '3e-01', '2e-14', '7e-16', '6e-16'] | forces left in all: 16 (8 of colour and weak force added), ours 12 | blocks of roots [2, 2, 2, 2, 2, 2, 2, 1, 1, 10, 1, 2, 1, 1, 1]
+     besides ours: 4 generators; charge on {'Q': np.float64(0.198), 'u': np.float64(0.132), 'd': np.float64(0.264), 'L': np.float64(0.066), 'e': np.float64(0.132), 'Hu': np.float64(0.066)} | rank of their root part 2 | baryon number exact on every value: True by integer ranks: True 4
+M60, Bc: values 63, smallest 2e-03; D error: charges 2e-15, roots 7e-16 | integer rank of the charges 16 of 22 | hidden roots 34: untouched by weights 2
+     sizes around the gap: ['8e-01', '6e-01', '3e-01', '2e-14', '6e-16', '6e-16'] | forces left in all: 16 (8 of colour and weak force added), ours 12 | blocks of roots [2, 2, 2, 1, 1, 2, 2, 2, 2, 10, 1, 2, 1, 1, 1]
+     besides ours: 4 generators; charge on {'Q': np.float64(0.193), 'u': np.float64(0.129), 'd': np.float64(0.258), 'L': np.float64(0.064), 'e': np.float64(0.129), 'Hu': np.float64(0.064)} | rank of their root part 2 | baryon number exact on every value: True by integer ranks: True 4
+M60, Azc: values 63, smallest 2e-04; D error: charges 2e-15, roots 5e-16 | integer rank of the charges 16 of 22 | hidden roots 34: untouched by weights 2
+     sizes around the gap: ['5e-01', '4e-01', '4e-01', '2e-14', '6e-16', '6e-16'] | forces left in all: 16 (8 of colour and weak force added), ours 12 | blocks of roots [2, 2, 2, 2, 2, 2, 2, 1, 1, 10, 1, 2, 1, 1, 1]
+     besides ours: 4 generators; charge on {'Q': np.float64(0.213), 'u': np.float64(0.142), 'd': np.float64(0.284), 'L': np.float64(0.071), 'e': np.float64(0.142), 'Hu': np.float64(0.071)} | rank of their root part 2 | baryon number exact on every value: True by integer ranks: True 4
+## baryon
+p.r of all fields and hidden roots: [-1.0, 0.0, 1.0]
+A hidden roots that no value feels: 1 x 2; fields of ordinary matter kind that feel them: {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'Hu': 0, '~d': 0} of {'Q': 1, 'u': 1, 'd': 3, 'L': 3, 'e': 1, 'Hu': 2, '~d': 2}
+B hidden roots that no value feels: 1 x 2; fields of ordinary matter kind that feel them: {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'Hu': 0, '~d': 0} of {'Q': 1, 'u': 1, 'd': 3, 'L': 3, 'e': 1, 'Hu': 2, '~d': 2}
+Ac hidden roots that no value feels: 1 x 2; fields of ordinary matter kind that feel them: {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'Hu': 0, '~d': 0} of {'Q': 1, 'u': 1, 'd': 3, 'L': 3, 'e': 1, 'Hu': 2, '~d': 2}
+Bc hidden roots that no value feels: 1 x 2; fields of ordinary matter kind that feel them: {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'Hu': 0, '~d': 0} of {'Q': 1, 'u': 1, 'd': 3, 'L': 3, 'e': 1, 'Hu': 2, '~d': 2}
+Azc hidden roots that no value feels: 1 x 2; fields of ordinary matter kind that feel them: {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'Hu': 0, '~d': 0} of {'Q': 1, 'u': 1, 'd': 3, 'L': 3, 'e': 1, 'Hu': 2, '~d': 2}
+    V | force left at Azc, charge: components {0.0: 2, -0.5: 2, 0.5: 2} | members of doublets of the SU(2) left 4 | on at ['A', 'B', 'Ac', 'Bc', 'Azc']
+    S | force left at Azc, charge: components {0.0: 1, 1.0: 1, 0.5: 2} | members of doublets of the SU(2) left 2 | on at ['A', 'B', 'Ac', 'Bc', 'Azc']
+    S' | force left at Azc, charge: components {-1.0: 1, 0.0: 1, -0.5: 2} | members of doublets of the SU(2) left 2 | on at ['A', 'B', 'Ac', 'Bc', 'Azc']
+    E | force left at Azc, charge: components {1.0: 3} | members of doublets of the SU(2) left 0 | on at no point
+    G' | force left at Azc, charge: components {-1.0: 3} | members of doublets of the SU(2) left 0 | on at no point
+neutral states by charge under the force left at Azc: {0.0: 141, -0.5: 12, 0.5: 12, 1.0: 12, -1.0: 12} | sum over all fields -0.0
+rank at Azc 16 | with E: {'E': 17, "E'": 16, 'G': 16, "G'": 17}
+## m1
+M1, 35 values: values 35, smallest 2e-03, commuting charges broken 14 of 18 (integer rank) | roots 16: untouched by weights 8, broken 8, targets shared by several roots: [(2, [0.65, 0.31]), (2, [0.65, 0.31])] | roots whose target is itself on: 0 | forces left 12, ours 12
+     ours: roots 8 all untouched: True | hidden roots untouched []
+     sum of ranks: values 14 + colour 2 + weak 1 + Y 1; all together 17 (with colour and weak), 18 (and Y) of 22
+     stored charge table agrees with the fields: True
+## m43
+M43, 15 values: values 15, smallest 8e-01, commuting charges broken 14 of 22 (integer rank) | roots 44: untouched by weights 32, broken 12, targets shared by several roots: [(2, [2.6, 1.5]), (2, [2.6, 1.2]), (2, [2.6, 1.2]), (2, [2.6, 1.5])] | roots whose target is itself on: 0 | forces left 40, ours 12
+## generic
+M30 all neutral fields 131 | relative error of D^2 5e-31 | forces left: old cut 90, at the gap 90 of 118 | sizes at the gap 6e-01, 1e-14
+M30 even under the parity 70 | relative error of D^2 6e-30 | forces left: old cut 90, at the gap 90 of 118 | sizes at the gap 9e-02, 6e-15
+M33 all neutral fields 143 | relative error of D^2 2e-31 | forces left: old cut 15, at the gap 15 of 56 | sizes at the gap 4e-01, 2e-14
+M33 even under the parity 80 | relative error of D^2 4e-31 | forces left: old cut 15, at the gap 15 of 56 | sizes at the gap 9e-03, 1e-14
+M36 all neutral fields 101 | relative error of D^2 5e-32 | forces left: old cut 33, at the gap 33 of 66 | sizes at the gap 9e-01, 3e-14
+M36 even under the parity 48 | relative error of D^2 1e-31 | forces left: old cut 34, at the gap 34 of 66 | sizes at the gap 6e-02, 1e-14
+M37 all neutral fields 123 | relative error of D^2 7e-32 | forces left: old cut 22, at the gap 22 of 62 | sizes at the gap 5e-01, 2e-14
+M37 even under the parity 48 | relative error of D^2 6e-31 | forces left: old cut 25, at the gap 25 of 62 | sizes at the gap 9e-04, 1e-15
+M38 all neutral fields 113 | relative error of D^2 3e-31 | forces left: old cut 25, at the gap 25 of 70 | sizes at the gap 4e-02, 1e-14
+M38 even under the parity 52 | relative error of D^2 1e-30 | forces left: old cut 37, at the gap 37 of 70 | sizes at the gap 9e-03, 5e-16
+M38 even under the parity 70 | relative error of D^2 3e-31 | forces left: old cut 25, at the gap 25 of 70 | sizes at the gap 3e-01, 2e-15
+M43 all neutral fields 159 | relative error of D^2 1e-30 | forces left: old cut 12, at the gap 12 of 66 | sizes at the gap 2e-03, 1e-14
+M43 all neutral fields 159 | relative error of D^2 3e-30 | forces left: old cut 12, at the gap 12 of 66 | sizes at the gap 3e-05, 1e-14
+M43 all neutral fields 159 | relative error of D^2 1e-30 | forces left: old cut 12, at the gap 12 of 66 | sizes at the gap 1e-01, 2e-15
+M43 all neutral fields 159 | relative error of D^2 1e-30 | forces left: old cut 12, at the gap 12 of 66 | sizes at the gap 1e-02, 1e-14
+M43 even under the parity 86 | relative error of D^2 2e-30 | forces left: old cut 15, at the gap 15 of 66 | sizes at the gap 1e-03, 1e-14
+M43 even under the parity 86 | relative error of D^2 3e-30 | forces left: old cut 15, at the gap 15 of 66 | sizes at the gap 2e-05, 9e-15
+M43 even under the parity 86 | relative error of D^2 3e-30 | forces left: old cut 15, at the gap 15 of 66 | sizes at the gap 2e-04, 8e-15
+M43 even under the parity 86 | relative error of D^2 3e-30 | forces left: old cut 15, at the gap 15 of 66 | sizes at the gap 7e-02, 1e-15
+M44 all neutral fields 117 | relative error of D^2 2e-31 | forces left: old cut 36, at the gap 36 of 68 | sizes at the gap 1e+00, 2e-14
+M44 even under the parity 48 | relative error of D^2 2e-31 | forces left: old cut 36, at the gap 36 of 68 | sizes at the gap 2e-01, 2e-14
+M46 all neutral fields 67 | relative error of D^2 2e-31 | forces left: old cut 35, at the gap 35 of 54 | sizes at the gap 1e+00, 1e-15
+M46 even under the parity 36 | relative error of D^2 4e-31 | forces left: old cut 36, at the gap 36 of 54 | sizes at the gap 7e-01, 8e-16
+M46 even under the parity 32 | relative error of D^2 6e-31 | forces left: old cut 36, at the gap 36 of 54 | sizes at the gap 5e-01, 7e-16
+M47 all neutral fields 73 | relative error of D^2 1e-30 | forces left: old cut 35, at the gap 35 of 56 | sizes at the gap 5e-01, 2e-14
+M47 even under the parity 40 | relative error of D^2 1e-30 | forces left: old cut 36, at the gap 36 of 56 | sizes at the gap 1e+00, 4e-15
+M47 even under the parity 40 | relative error of D^2 8e-31 | forces left: old cut 36, at the gap 36 of 56 | sizes at the gap 1e+00, 7e-15
+M47 even under the parity 36 | relative error of D^2 2e-30 | forces left: old cut 36, at the gap 36 of 56 | sizes at the gap 2e-01, 6e-16
+M47 even under the parity 36 | relative error of D^2 2e-30 | forces left: old cut 36, at the gap 36 of 56 | sizes at the gap 2e-01, 7e-16
+M54 all neutral fields 81 | relative error of D^2 6e-30 | forces left: old cut 26, at the gap 26 of 48 | sizes at the gap 5e-01, 4e-15
+## daughter
+parities with every d odd 256 | different sets of even neutral fields 256
+((50, 'old cut 41, gap 41', 'independent on ordinary matter: ours, all', (12, 12)), 12)
+((56, 'old cut 28, gap 28', 'independent on ordinary matter: ours, all', (12, 12)), 48)
+((62, 'old cut 23, gap 23', 'independent on ordinary matter: ours, all', (12, 12)), 72)
+((66, 'old cut 42, gap 42', 'independent on ordinary matter: ours, all', (12, 13)), 3)
+((68, 'old cut 23, gap 23', 'independent on ordinary matter: ours, all', (12, 12)), 48)
+((70, 'no D = 0 already for the commuting charges'), 1)
+((72, 'old cut 29, gap 29', 'independent on ordinary matter: ours, all', (12, 13)), 12)
+((74, 'old cut 23, gap 23', 'independent on ordinary matter: ours, all', (12, 12)), 12)
+((76, 'no D = 0 already for the commuting charges'), 4)
+((78, 'old cut 24, gap 24', 'independent on ordinary matter: ours, all', (12, 13)), 18)
+((82, 'no D = 0 already for the commuting charges'), 6)
+((84, 'old cut 24, gap 24', 'independent on ordinary matter: ours, all', (12, 13)), 12)
+((88, 'no D = 0 already for the commuting charges'), 4)
+((90, 'old cut 24, gap 24', 'independent on ordinary matter: ours, all', (12, 13)), 3)
+((94, 'no D = 0 already for the commuting charges'), 1)
+smallest size counted as broken, largest counted as whole: (0.0013480921177557112, 3.551017629321868e-14)

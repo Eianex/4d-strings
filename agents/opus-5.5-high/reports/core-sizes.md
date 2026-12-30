@@ -4,6 +4,8 @@
 
 # core-sizes: qué direcciones conservan un tamaño después del giro
 
+> **Nota del 30 de diciembre de 2026, integración 73.** «Solo a la derecha» no se deduce de la materia con mano: es una elección aparte (R12280). En §4, el campo 25 no solo está apagado: F lo prohíbe en las 192 paridades buenas, así que el plano de 1/3 de M56 queda cerrado en la clase sin girar con nuestras fuerzas enteras (R12327).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-76. IDs R12200 a R12211, solo propuestas. Rama `opus-5.5-high/core-sizes`. Un autor, sin revisar, a nivel árbol. Programa: [core_sizes.py](../scripts/core_sizes.py), un minuto; salida en [core_sizes.txt](../data/core_sizes.txt). Sigue a `core-large`, `core-left`, `core-two` y `origin-7`; no repito lo que ya estaba.
 
 ## 1. En una página

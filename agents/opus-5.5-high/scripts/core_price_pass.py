@@ -59,6 +59,32 @@ def lattice():
     return sum(norm(v) == 2 for v in half), sum(norm(v) == 2 for v in full), {norm(v) % 2 for v in full}, inner
 
 
+def shifted():
+    """charges (D5 weight; q) of L*, that is local with L: spin of the shifted fields, exchange sign with the ordering factor, and fusion."""
+    dot = lambda a, b: sum(x * y for x, y in zip(a[0], b[0], strict=True)) + a[1] * b[1] / 3   # noqa: E731
+    add = lambda *v: (tuple(map(sum, zip(*(x[0] for x in v), strict=True))), sum(x[1] for x in v))   # noqa: E731
+    h = F(1, 2)
+    w = ((h,) * 5, F(3, 2))
+    gen = [((1, 1, 0, 0, 0), F(0)), ((0, 0, 0, 1, -1), F(0)), ((1, 0, 0, 0, 0), F(3))]
+    dual = [(p, F(q2, 2)) for d in (F(0), h) for p in product((d - 1, d, d + 1), repeat=5) for q2 in range(-6, 7)]
+    dual = [v for v in dual if all(dot(v, g) % 1 == 0 for g in gen)]
+    ww = {dot(w, v) % 1 for v in dual}
+    plus = [v for v in dual if dot(w, v) % 1 == 0]
+    rng = np.random.default_rng(0)
+    bad = 0
+    sh = lambda v, n: add(v, w) if n else v                                                 # noqa: E731
+    order = lambda v, n, u, m: (n * dot(w, u)) % 2                                          # noqa: E731    exponent of the factor (-1)^(n_i w.l_j), i before j
+    for _ in range(4000):
+        a, b, c = (plus[i] for i in rng.integers(len(plus), size=3))
+        n, m, k = (int(x) for x in rng.integers(2, size=3))
+        e = dot(sh(a, n), sh(b, m)) - dot(a, b)
+        bad += e % 1 != 0 or (e + order(a, n, b, m) + order(b, m, a, n)) % 2 != 0           # exchange sign +
+        f, r = add(a, b, *([w, w] if n + m == 2 else [])), (n + m) % 2                      # fusion a x b, two shifts go back through 2w
+        bad += (order(a, n, c, k) + order(b, m, c, k) - order(f, r, c, k)) % 2 != 0
+        bad += (order(c, k, a, n) + order(c, k, b, m) - order(c, k, f, r)) % 2 != 0
+    return len(dual), len(plus), sorted(map(str, ww)), dot(w, w), bad
+
+
 if __name__ == "__main__":
     c, v, d, err, ev = jacobi()
     print("t.t on one 16:", round(c, 9), "(weight 45/4 / 18 = 5/8); values on 16 x 16:", ev)
@@ -69,3 +95,5 @@ if __name__ == "__main__":
     print("four spinors: R = 1 + c x with R(1) = 1 -> c =", sol, "; channel Sigma Sigma^+:", ser)
     n1, n2, ev, ip = lattice()
     print("lattice: roots of the half", n1, ", with the spinors", n2, "; norms mod 2", ev, "; products mod 1", ip)
+    print("weights at level one: 120", F(21, 18), ", 210", F(24, 18), "(both above 1)")
+    print("shifted fields: charges, kappa = +, w.charge mod 1, w.w, failures of exchange or fusion:", *shifted())

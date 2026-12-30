@@ -7,7 +7,7 @@ r"""CORE-57: audit of the third step of the law, 4 = 2 + (8 - 6)  (report core-a
   force      anomalies of an extra force X, equal or different for the three families
   strings    classes 2, 6, 29 and 30 (one line, daughters of M50, no supersymmetry): three families; forces left with every neutral field on, and with D = 0
   second     the same strings by the second route of core_m53.py (whole numbers, vacuum phases fixed by the anomalies)
-  m50, m50F  M50 without lines, four weak forces joined: a zero of D for the whole group, and of D and a cubic F, and the forces left there
+  m50, m50F  M50 without lines, four weak forces joined: a zero of D for the whole group; the same with F = 0 for a cubic W (random allowed coefficients); forces left there
 The lines and the readings are in data/core_audit.json (written once from core_m50.json with `core_m53.left_over`).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python core_audit.py all
 """
@@ -19,6 +19,7 @@ from pathlib import Path
 
 import numpy as np
 
+NOISE = float(sys.argv[2]) if len(sys.argv) > 2 else .3
 DATA = Path(__file__).parent.parent / "data" / "core_audit.json"
 
 
@@ -173,19 +174,29 @@ def m50(kind="D"):
             f += [(3 * w @ v).real, (3 * w @ v).imag]
             d = np.c_[6 * w, 6j * w]
             J += [d.real, d.imag]
-        return np.concatenate([*f, [x @ x - dim / 8]]), np.concatenate([*J, 2 * x[None]])
-    for seed in range(3):
-        x, mu = np.random.default_rng(seed).normal(size=2 * dim) / 4, 1.
-        f, J = ev(x)
+        return np.concatenate([*f, [x @ x - dim / 8] if W is None else []]), np.concatenate([*J, 2 * x[None] if W is None else np.zeros((0, 2 * dim))])
+    def solve(x, use):
+        """damped Newton steps on the variables `use`"""
+        mu, (f, J) = 1., ev(x)
         for _ in range(400):
-            h = J.T @ J
-            f2, J2 = ev(z := x + np.linalg.solve(h + mu * np.eye(len(h)), -J.T @ f))
+            h = J[:, use].T @ J[:, use]
+            z = x.copy()
+            z[use] += np.linalg.solve(h + mu * np.eye(len(h)), -J[:, use].T @ f)
+            f2, J2 = ev(z)
             if f2 @ f2 < f @ f:
                 x, f, J, mu = z, f2, J2, max(mu / 5, 1e-14)
             else:
                 mu *= 4
             if f @ f < 1e-27 or mu > 1e8:
                 break
+        return x, f
+    for seed in range(3):
+        x, use = np.random.default_rng(seed).normal(size=2 * dim) / 4, np.arange(2 * dim)
+        if W is not None:
+            x, use = start(keys, chi, sl, dim, F, W, x)
+        x, f = solve(x, use)
+        if W is not None:                                                    # then every field free, from a point nearby
+            x, f = solve(x + NOISE * np.random.default_rng(50 + seed).normal(size=2 * dim), np.arange(2 * dim))
         v = x[:dim] + 1j * x[dim:]
         B = np.concatenate([A @ v[t] for A, t in zip(full, sl, strict=True)], 1)
         w, u = np.linalg.eigh((B @ B.conj().T).real)                         # masses^2 of the force bosons
@@ -193,6 +204,34 @@ def m50(kind="D"):
         print(f"   start {seed}: violation {f @ f:.0e}; forces left {len(L)} of 84; next mass^2 {w[len(L)]:.3f}; size by sector", {s: round(sum(float((np.abs(v[t])**2).sum()) for q, t in zip(keys, sl, strict=True) if q[0] == s), 2) for s in (0, 2)})
         if f @ f < 1e-24:
             touch(F, L, comp, col[0], weak.sum(0), y, k["sign"], len(pos))
+
+
+def start(keys, chi, sl, dim, F, W, x):
+    """zero of dW by hand.  At each of the 27 fixed points the neutral fields are one field a (charge -2 under the only force X that the unturned fields do not feel) and a 2 x 2 block b (charge +1),
+    W = sum of L(f, g, h) a_f det(b_g, b_h).  dW = 0 when b_g = n_g B with det B = 0 and M(a) n = 0, M(a)_gh = L(f, g, h) a_f: one condition on the 27 a.  Unturned fields: only those of the first plane, which have no cubic term by themselves."""
+    tw = [i for i, q in enumerate(keys) if q[0]]
+    un = next(i for i, q in enumerate(keys) if not q[0])
+    a, b = [], []
+    for i in tw:
+        assert np.abs(np.abs(chi[keys[i]]).max(1) - 1).max() < 1e-9    # each neutral field here is a single weight
+        p = np.array([F.sca[keys[i]][1][np.abs(r).argmax()] for r in chi[keys[i]]])
+        n = np.round(12 * p).astype(int)
+        a.append(sl[i].start + int(np.flatnonzero((n[:, 6] == -6) & (n[:, 14] == -6))[0]))
+        b.append([sl[i].start + int(np.flatnonzero((n[:, 6] == u) & (n[:, 14] == v))[0]) for u, v in ((6, 6), (0, 0), (6, 0), (0, 6))])
+    a, b = np.array(a), np.array(b)
+    z = x[a] + 1j * x[a + dim]
+    M = np.einsum("f,fgh->gh", z, W[np.ix_(a, b[:, 0], b[:, 1])])           # b_g along (6, 6), equation of the field (0, 0) at h
+    one = W[a[0]][np.ix_(b[:, 0], b[:, 1])]                                  # change the first a until the determinant is zero
+    t = np.linalg.eigvals(np.linalg.solve(one, M))
+    z[0] -= t[np.abs(t).argmin()]
+    n = np.linalg.svd(np.einsum("f,fgh->hg", z, W[np.ix_(a, b[:, 0], b[:, 1])]))[2][-1].conj()
+    z, n = z / np.linalg.norm(z) * 2, n * 2 * 2**.5
+    v = np.zeros(dim, complex)
+    v[a], v[b[:, 0]] = z, n
+    v[sl[un]] = (x[:dim] + 1j * x[dim:])[sl[un]] * 3
+    print("   by hand: largest |dW|", f"{np.abs(3 * (W @ v) @ v).max():.0e}")
+    k = np.arange(sl[un].start, sl[un].stop)
+    return np.r_[v.real, v.imag], np.r_[k, k + dim]
 
 
 def cubic(F, keys, chi, sl, dim):

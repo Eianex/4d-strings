@@ -1,4 +1,4 @@
-**Decisión en 4D que cambia: con qué cuerda trabajamos. M61 no sustituye a M1. Su vacío cae al añadir los productos de cinco campos, así que M1 sigue siendo la primera candidata.**
+**Decisión en 4D que cambia: con qué cuerda trabajamos. M61 no sustituye a M1. Su vacío cae al añadir los productos de cinco campos. Quedan delante M1 y M62.**
 
 **Lo primero que falla:** la ecuación del campo 40. Tiene dos productos que deberían cancelarse, y se suman. Los signos y tamaños están calculados, no sorteados.
 
@@ -26,11 +26,13 @@ Se suman. Para salvarlo habría que apagar algún campo, y ese ya no es el mismo
 | | M61 guardado (40) | M61 con dos apagados (38) | M1 |
 |---|---|---|---|
 | Vacío resuelto hasta | 4 campos, **cae a 5** | 6 campos | **8 campos** |
-| Fuerzas, factor 3 (se admite 0,5) | 0,0 a 0,7, sin vacío | 0,0 con dos parejas ligeras | 2,0 a 2,3 |
+| Fuerzas, factor 3 (se admite 0,5) | 0,0 a 0,7, sin vacío | 0,0 con dos parejas ligeras | 2,0 a 2,3 (*) |
 | Techo del Higgs, GeV | 1,5·10⁸ | 1,5·10⁸ | 1,5·10⁸ |
 | Suelo del protón, GeV | 4·10⁷ a 1,5·10⁸ | **2,9 a 5,3·10⁸, no cabe** | 1,2 a 4,2·10⁹, no cabe |
 | Parejas de más sin masa hasta 12 campos | ninguna | **dos** | ninguna |
 | Números medidos que reproduce | ninguno | ninguno | ninguno |
+
+(*) En el punto de 37 valores. En los puntos P1 y P2 de [core-m1both](core-m1both.md) baja a 0 a 0,35, con el vacío exacto hasta cuatro campos y coeficientes sorteados después.
 
 **Elegido contra reproducido.** M61 se eligió entre cientos y su vacío era el mejor de once. Que encajaran las fuerzas nunca fue una predicción. Ahora además el vacío no existe.
 
@@ -103,7 +105,7 @@ Unidades: μ en g^(N−3)·Λ^(N−3), con g = 1,12 y Λ = 2,23526. Control: sei
 
 - **R13329** es cierta como recuento (22 ecuaciones a cinco campos, ninguna de un término a seis), pero no basta para que haya vacío.
 - **R13326 a R13328** (fuerzas, protón, masas) describen un punto que no es un vacío más allá de cuatro campos. Deben llevar esa condición.
-- La frase "M61 pasa por delante de M1" se retira.
+- La frase "M61 pasa por delante de M1" se retira. La comparación de [core-m62](core-m62.md) con M61 usa el factor 2,3 a 4,2 de ese mismo punto.
 
 ## 7. Propuestas para el registro
 
@@ -121,6 +123,8 @@ R13367 a R13379 quedan libres.
 
 ## 8. Siguiente paso
 
-Seguir con M1 como cuerda de trabajo. Si se vuelve a M61 o a otra hermana, pasar primero el filtro que aquí ha decidido: para cada ecuación de cinco campos con dos productos, calcular los dos coeficientes y ver si las ecuaciones de cuatro campos permiten que se cancelen. Son unas pocas integrales y evita medir fuerzas en un punto que no es un vacío.
+Bajar M61 y seguir con M1 y M62. Antes de dar por buenos los puntos P1 y P2 de M1 (exactos hasta cuatro campos) y el vacío de M62 a seis (exacto hasta cinco), pasarles el filtro que aquí ha decidido: para cada ecuación nueva con dos productos, calcular los dos coeficientes y ver si las ecuaciones anteriores permiten que se cancelen. Son unas pocas integrales y evita medir fuerzas en un punto que no es un vacío.
 
-**Línea para el mapa.** M61: *su vacío conocido cae a cinco campos*. M1 sigue primera.
+A M62 le falta a seis campos un producto con cuatro campos girados, y core-m62 dice no tener método. El toro recubridor usado aquí (`four.py`) calcula productos de cinco y seis campos con cuatro de ellos girados. *Idea por comprobar:* que sirva también para ese.
+
+**Línea para el mapa.** M61: *su vacío conocido cae a cinco campos*. Por delante quedan M1 y M62.

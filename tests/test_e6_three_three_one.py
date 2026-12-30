@@ -9209,8 +9209,9 @@ def test_r12580_r12947_stored_data_of_integration_78() -> None:
     assert abs(0.699 * 0.863 - 0.694 * 0.227 - 0.45) < 0.01
 
 
-def test_r12900_r13008_stored_data_of_integration_79() -> None:
-    """Integration 79: the sentence of the law, places, and M1 with one tuned Higgs pair."""
+def test_r12900_r13069_stored_data_of_integration_79() -> None:
+    """Integration 79: the sentence of the law, places, M1 with one tuned Higgs pair, the 24."""
+    import re
     from itertools import product
     from math import factorial
     from pathlib import Path
@@ -9306,3 +9307,20 @@ def test_r12900_r13008_stored_data_of_integration_79() -> None:
     miss = [m1["A"][f"forces m_S {m}"]["factor 3"] for m in ("1e+07", "1e+09", "5e+09")]
     assert min(r[0] for r in miss) == 2.0 and max(r[1] for r in miss) == 2.29
     assert (min(m1["A"]["proton_least_mS"]), max(m1["A"]["proton_least_mS"])) == (1.3e9, 4.2e9)
+
+    # R13024: lowest closed energy of momentum and winding on a side L, never both above zero
+    low = [min(1 / (4 * n**2) - 0.5, n**2 / 4 - 0.5) for n in (k / 100 for k in range(5, 500))]
+    assert max(low) < 0 and abs(max(low) + 0.25) < 1e-12
+    # R13061, R13063, R13065: 16 pieces, four weak doublets, the quintic
+    assert [n for n in range(1, 13) if 8 * n % 24 == 0] == [3, 6, 9, 12]
+    assert min(n for n in range(1, 99) if 15 * n % 48 == 0) == 16
+    assert 12 * (3 + 1) == 48
+    h = sp.symbols("h")
+    c3 = sp.series((1 + h) ** 5 / (1 + 5 * h), h, 0, 4).removeO().coeff(h, 3)
+    assert (5 * c3, -5 * c3 // 2, -5 * c3 // 50) == (-200, 100, 4)
+    rows = re.findall(
+        r"^(\S+) net (\d+) \|.*failures (\d+)$", (data / "core_three24.txt").read_text(), re.M
+    )
+    assert len(rows) == 14 and {f for *_, f in rows} == {"0"}
+    assert {int(n) for g, n, _ in rows if g == "E6"} == {1, 2, 4, 8}
+    assert {int(n) for g, n, _ in rows if g == "SO(10)"} == {1, 4, 7, 8}

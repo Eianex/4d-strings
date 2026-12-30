@@ -9583,7 +9583,25 @@ Error en 1/α; se admite 0,5.
 - **CORRECCIÓN a R12246 y R12247:** número par de dobletes débiles; los ejemplos de 1/2 y 1/6 solo valen duplicados y z es par.
 - El 4 necesita la cuerda cerrada; las cargas no. La gravedad viene de la cuerda, no de las plazas.
 
-## 524. M1 con un Higgs ajustado a mano (R12900 a R12911), en revisión
+## 524. «Cerrada» y cuerdas abiertas (R13020 a R13028)
+
+`core_branes.py`; informe `core-branes.md`. Orden más bajo en el acoplo.
+
+- Con hojas en un toro la suma de D = 8 es una suma de productos de dos cargas totales: dos campos de dos índices pagan tr C³ tr W². Solo la carga total carece de pagador.
+- Toro plano: todo cruce de tipo II tiene un taquión, −(1 − t)/2 o −t/2 (R13022). Tipo 0 con espejo: o no hay quark, o sobrevive un taquión cerrado (R13023, R13024).
+- Tres pilas de 3 hojas en la punta de C/Z₃: quark, color equilibrado, sumas pagadas y ningún taquión abierto; el cerrado de la punta queda, −1/3 por lado (R13025). **ALCANCE de R12784:** su taquión es el del toro.
+- «Cerrada» sigue impuesta. Con un plano o su cociente por un giro puede cambiarse por «que dure», en parte por argumento físico; otros interiores, abierto.
+
+## 525. El 24 no es la causa de las tres familias (R13060 a R13069)
+
+`core_three24.py`; informe `core-three24.md`.
+
+- 8N múltiplo de 24 (arXiv:2312.14928) es una exigencia impuesta. Sin neutrino derecho daría 16, no 3.
+- A nivel 1, la suma de cualquier carga es 12 veces su suma sobre dobletes: 12 × 4 = 48 por familia, con cualquier N.
+- **CONTRAEJEMPLOS:** la quíntica, 100 y, dividida por 5 × 5, 4; las 14 cuerdas de R12304, recontadas, 1, 2, 4, 5, 7 y 8. Fuerzas E₆, SO(10) y SU(5), no las nuestras.
+- **CAUSA DESCONOCIDA**, tres familias: el 24 está probado y no lo es. Vía cerrada.
+
+## 526. M1 con un Higgs ajustado a mano (R12900 a R12911), en revisión
 
 `core_fair1.py`; informe `core-fair1.md`. Un autor, nivel árbol.
 
@@ -9598,7 +9616,7 @@ Error en 1/α; se admite 0,5.
 
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-branes`: ¿hace falta la palabra «cerrada»? `core-three24`: ¿pide el 24 tres familias? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque la frase de la sección 521, empezando por la tabla del apartado 4 de `core-sentence`. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
+**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-review2`: un lector hostil de la frase de la sección 521. `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque la frase de la sección 521, empezando por la tabla del apartado 4 de `core-sentence`. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
 
 Anteriores (30 de diciembre, decimotercera entrada): **Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 

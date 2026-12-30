@@ -2,6 +2,8 @@
 
 # core-branes: ¿caben ocho dimensiones si la cuerda es abierta?
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13020 a R13028; un autor, sin revisión de fuera, a orden más bajo. Repetido al integrar, con la misma salida. «Cerrada» sigue en la frase.
+
 **Veredicto: ABIERTO en general; «cerrada» no hace falta en un plano liso ni en uno doblado en punta.** No he encontrado ningún mundo de ocho dimensiones que dure.
 
 ## Una página para el propietario

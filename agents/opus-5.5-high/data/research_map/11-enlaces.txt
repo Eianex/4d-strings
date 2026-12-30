@@ -680,3 +680,5 @@
 ~x551p37|pruebahonesta|falla por 2,0 a 2,3
 ~x551p37|m56|juzgada con la misma regla
 ~x551p37|m1clases|rompe la simetría que lo impedía
+~leyabiertas|leyd8|con extremos, las sumas salen y falla la estabilidad
+~leytres24|numeros|el 24 del primer paso cuenta vibraciones

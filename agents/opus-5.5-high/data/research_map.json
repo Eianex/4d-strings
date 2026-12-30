@@ -1,11 +1,11 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 245,
+  "abierto": 246,
   "resultado": 190,
   "apartado": 471,
   "en reserva": 189,
-  "descartado": 223,
+  "descartado": 224,
   "candidato": 4,
   "fuera de alcance": 20
  },
@@ -7075,6 +7075,40 @@
    "text": "Tres intentos. Primero, «no es el espejo»: en 8 dimensiones hay 24 piezas, con color, un fotón y otra carga, en que quark y antiquark de la misma mano llevan la misma carga y todas las sumas salen, porque dos plazas de carga no ven el signo. Segundo, «una fuerza que ningún antiquark de la misma mano siente»: se escapa con piezas de seis colores, o si la fuerza es una carga cuyo portador pesa ya en la propia cuerda. Tercero, el que vale: color equilibrado y llevado con mano solo por quarks y antiquarks, y fuerza débil que sienten los quarks zurdos y ningún antiquark zurdo. Son sumas: no se conoce ninguna cuerda con esas piezas. Que la cuerda cerrada paga con un solo campo se toma de la literatura. La mano se midió en cuatro dimensiones: la frase une dos hechos, no explica el 4. Un autor."
   },
   {
+   "id": "leyabiertas",
+   "parent": "leyfrase",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Hace falta decir «cerrada»?",
+   "cases": "con hojas pagan dos campos; en un plano liso o doblado en punta queda siempre un taquión",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-branes.md",
+    "R13020-R13028",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: la palabra se queda, puesta a mano. En un plano interior sobra, porque ya se pide un mundo que dure.",
+   "text": "Con cuerdas abiertas las sumas de ocho dimensiones salen, así que no son ellas las que prohíben el 8. Lo prohíbe la estabilidad. En un plano liso, dos hojas que se cruzan tienen siempre un taquión. En la punta de un cono, tres pilas de tres hojas dan un quark y las sumas pagadas sin taquión en las hojas, pero lo tiene la cuerda cerrada de la punta. Con espejo es un argumento físico, no una demostración. Para interiores que no son un plano no se sabe. No se ha encontrado ningún mundo así que dure."
+  },
+  {
+   "id": "leytres24",
+   "parent": "leytresmenor",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: el 24 pide familias de tres en tres",
+   "cases": "8 × 3 = 24; contraejemplos con 1, 2, 4, 5, 7, 8 y 100 familias",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-three24.md",
+    "R13060-R13069",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada con contraejemplos: el 24 cuenta vibraciones de la cuerda, no familias. Las tres familias se observan, y su causa no se conoce.",
+   "text": "Una idea publicada cuenta 16 piezas por familia, con neutrino derecho, y media vibración por pieza: 8 por familia. Si el total tuviera que ser múltiplo de 24, irían de tres en tres. La cuerda no lo exige: tiene un campo que paga, 12 por cada doblete débil, y son 48 por familia con cualquier número. Catorce cuerdas guardadas se han recontado sin fallo, y una de libro da 100, o 4 al dividirla. Sus fuerzas son E₆, SO(10) y SU(5), no las nuestras. La cuenta de 48 es a nivel 1."
+  },
+  {
    "id": "leydebil",
    "parent": "leytrespasos",
    "type": "condition",
@@ -7126,7 +7160,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con tres condiciones: D = 8 queda excluida, y una segunda derivación de esta misma línea lo confirma. No es una revisión de fuera.",
-   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, color sin mano neta y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Abierto: con cuerdas de extremos abiertos las sumas pueden salir; en un toro plano aparece siempre un taquión, en general no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
+   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, color sin mano neta y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Con cuerdas de extremos abiertos las sumas pueden salir, y lo que falla es que ese mundo dure; fuera de un plano no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
   },
   {
    "id": "leytrescolores",
@@ -28926,6 +28960,16 @@
    "a": "x551p37",
    "b": "m1clases",
    "label": "rompe la simetría que lo impedía"
+  },
+  {
+   "a": "leyabiertas",
+   "b": "leyd8",
+   "label": "con extremos, las sumas salen y falla la estabilidad"
+  },
+  {
+   "a": "leytres24",
+   "b": "numeros",
+   "label": "el 24 del primer paso cuenta vibraciones"
   }
  ]
 }

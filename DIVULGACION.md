@@ -72,6 +72,8 @@ Esa fue la primera corrección, y todavía tenía dos rendijas:
 
 No. Que el quark zurdo siente la fuerza débil lo hemos medido aquí, en cuatro dimensiones. La frase dice que **nuestro quark y las cuatro dimensiones van juntos**. No dice por qué hay cuatro. *La demostración es exacta si aceptas las hipótesis, pero es de un solo autor y falta que la revise alguien de fuera.*
 
+**¿Y por qué «cerrada»?** Una cuerda abierta tiene dos campos para pagar, y en 8 dimensiones le salen las cuentas. Entonces falla otra cosa: ese mundo se deshace. Si lo escondido es un plano, siempre queda una vibración inestable. *Para un plano liso lo hemos visto a mano; en otras formas de lo escondido no lo sabemos.* Por eso la palabra se queda.
+
 ### 7. La fuerza débil no sale gratis
 
 Si el 4 depende tanto de ella, ¿podríamos deducirla? Lo hemos intentado, y no.
@@ -105,7 +107,15 @@ Un protón son dos up y un down: 2/3 + 2/3 − 1/3 = 1. Con un electrón, 1 − 
 
 Es una regla usada dos veces, no una sola deducción. Para el 4 hace falta la cuerda cerrada; las cargas salen igual sin cuerdas, y eso es física conocida desde hace décadas. ¿Y la gravedad? Tampoco sale de las plazas: **la trae la cuerda cerrada**, en su primera vibración.
 
-### 9. M1 adelanta a M56, de momento con lápiz
+### 9. Una pista bonita que no lo era: el 24 y las tres familias
+
+El 24 del primer paso cuenta las direcciones en que vibra la cuerda. Y hay una idea publicada, preciosa, que lo une a las familias. Una familia tiene 16 piezas, si contamos un neutrino diestro que nadie ha visto. Al aplastar el mundo, cada pieza deja media vibración:
+
+> 1 familia: 16 × 1/2 = 8. 2 familias: 16. 3 familias: **24**.
+
+Si el total tuviera que ser múltiplo de 24, las familias irían de tres en tres. Pero la cuerda no lo exige. Sus 24 vibraciones ya están completas antes de saber cuántas familias hay, y hay cuerdas con 1, 2, 4 y hasta 100 familias. *Las pequeñas las hemos recontado con código; la de 100 sale a mano.* **Que haya tres familias lo vemos, y no sabemos por qué.**
+
+### 10. M1 adelanta a M56, de momento con lápiz
 
 Tenemos dos cuerdas favoritas, y las juzgábamos con reglas distintas. A M1 le exigíamos que una simetría mantuviera ligero el Higgs. A M56 le dejábamos poner ese número a mano. Resulta que la simetría de M1 que cuidaba el Higgs era la que dejaba sin masa a las familias ligeras.
 
@@ -130,7 +140,7 @@ La escalera sale sola: uno pesadísimo y dos ligeros. *Con los valores de verdad
 
 *Las fuerzas y el equilibrio están calculados con código, y el equilibrio solo en los términos más cortos. Los pesos son estimaciones. No acierta ningún número medido.* Hay otra cuenta revisándolo todo. Hasta que termine, M1 va delante solo como propuesta, y M56 sigue siendo la cuerda de trabajo.
 
-**Qué viene.** Tres preguntas en marcha: si el punto de M1 aguanta la revisión, si la palabra «cerrada» hace falta en la ley, y si el 24 del primer paso tiene algo que ver con las tres familias. **Los tres pasos, 26 → 10 → 4, no cambian.**
+**Qué viene.** Tres cuentas en marcha: una repasa el punto de M1, otra intenta romper la frase de la ley por tercera vez, y otra busca entre nuestras cuerdas guardadas una mejor. **Los tres pasos, 26 → 10 → 4, no cambian.**
 
 ## 30 de diciembre (decimotercera entrada): por qué hacer trampa con las masas siempre sale bien
 

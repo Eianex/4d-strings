@@ -4,6 +4,8 @@
 
 # core-three24: ¿pide el 24 de la ley que las familias vayan de tres en tres?
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13060 a R13069; un autor, sin revisión de fuera. Repetido al integrar, con la misma salida: 14 cuerdas, ningún fallo.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13060 a R13069, solo propuestas. Un autor, sin revisar, nivel árbol. Programa: [core_three24.py](../scripts/core_three24.py), 6 segundos; salida: [core_three24.txt](../data/core_three24.txt).
 
 ## 1. En una página

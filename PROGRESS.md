@@ -4,7 +4,7 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 30 de diciembre de 2026 (decimocuarta entrada) · Corregimos la frase de la ley, dos veces en un día: «un quark que no es el espejo de su antiquark» no quitaba las ocho dimensiones. La fuerza débil se observa, no se deduce. Una misma regla da el 4 y las cargas eléctricas. Y M1, juzgada con la misma regla que M56, da masa a todas las familias y se propone por delante, en revisión
+## 30 de diciembre de 2026 (decimocuarta entrada) · Corregimos la frase de la ley, dos veces en un día: «un quark que no es el espejo de su antiquark» no quitaba las ocho dimensiones. La fuerza débil se observa, no se deduce. Una misma regla da el 4 y las cargas eléctricas. El 24 no explica las tres familias. Y M1, juzgada con la misma regla que M56, da masa a todas las familias y se propone por delante, en revisión
 
 **CORRECCIÓN. LA LEY queda así:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
 
@@ -44,7 +44,12 @@ La mano del quark se midió en cuatro dimensiones. La frase **une dos hechos, no
 
 No es una sola deducción. El 4 necesita la cuerda cerrada; las cargas salen igual sin cuerda. **La gravedad la trae la cuerda cerrada desde el paso 1**, no las plazas. Y el 6 solo cae por ser par su número de plazas: sus sumas sí podrían pagarse. *Casi todo es física conocida, puesta en orden.*
 
-**4. M1 con la regla de M56 (R12900 a R12911).** A M1 le pedíamos que una simetría mantuviera ligero el Higgs. A M56 le dejábamos ajustarlo a mano. Esa simetría de M1 era justo la que borraba las masas de las familias ligeras. Con la misma regla para las dos, y un campo más encendido, sale un punto resuelto de 37 valores:
+**4. Otras dos preguntas sobre la ley.**
+
+- *¿Hace falta decir «cerrada»? (R13020 a R13028).* Con cuerdas abiertas las sumas de 8 dimensiones sí salen, porque hay dos campos que pagan. Lo que falla entonces es que el mundo no dura: si lo escondido es un plano, liso o doblado en punta, siempre queda un taquión. Con espejo en la punta es un argumento físico, no una demostración, y para otros interiores está abierto. «Cerrada» se queda, puesta a mano. No hemos encontrado ningún contraejemplo que dure.
+- *¿Pide el 24 tres familias? (R13060 a R13069).* No. Hay una idea publicada que lo sugiere: 8 por familia, y 8 × 3 = 24. Pero la cuerda no exige ese múltiplo. Hay cuerdas cerradas con 1, 2, 4, 5, 7, 8 y 100 familias, y todas tienen el mismo 24, que cuenta vibraciones. *Las primeras las hemos recontado con código; la de 100 sale a mano. Sus fuerzas no son las nuestras.* **Las tres familias se observan; no sabemos la causa.**
+
+**5. M1 con la regla de M56 (R12900 a R12911).** A M1 le pedíamos que una simetría mantuviera ligero el Higgs. A M56 le dejábamos ajustarlo a mano. Esa simetría de M1 era justo la que borraba las masas de las familias ligeras. Con la misma regla para las dos, y un campo más encendido, sale un punto resuelto de 37 valores:
 
 | | M1, punto nuevo | M56 |
 |---|---|---|
@@ -60,18 +65,19 @@ El equilibrio está resuelto hasta cuatro campos; con cinco o más, no. Los tama
 
 **Decisión.** M1 sigue *abierta*, ahora **propuesta por delante de M56**. Otra cuenta la está revisando. Hasta que cierre, la cuerda de trabajo es M56.
 
-**5. Lo que corregimos.**
+**6. Lo que corregimos.**
 
 | decíamos | es |
 |---|---|
 | «un quark que no es el espejo de su antiquark» da 4 dimensiones | hay que decir que siente la fuerza débil y ningún antiquark de su mano la siente, y que con mano solo quarks y antiquarks llevan color |
 | caben conjuntos con cargas de 1/2 y de 1/6 tal como estaban escritos (R12246, R12247) | solo duplicados: el número de dobletes débiles tiene que ser par. La conclusión no cambia |
+| con cuerdas abiertas, el taquión de 8 dimensiones está en las hojas (R12784) | en un plano liso, sí; en la punta de un cono está en la cuerda cerrada |
 | M1 no puede dar masas, mezcla y neutrinos a la vez (R10166) | solo cuando el Higgs es ligero por simetría |
 | «M1: up, down, electrón y muon a cero», en la tabla de la entrada anterior | es su vacío de 35 valores, no la cuerda. También el límite del protón de 10⁸ GeV |
 
-**Qué viene.** En marcha, sin conclusiones: `core-review1`, que rehace el punto de M1; `core-branes`, si la palabra «cerrada» hace falta; y `core-three24`, si el 24 pide tres familias.
+**Qué viene.** En marcha, sin conclusiones: `core-review1`, que rehace el punto de M1; `core-review2`, un lector hostil de la frase de la ley; y `core-lists`, que busca en nuestras listas una cuerda mejor que M1 empezando por las fuerzas.
 
-*Registro: 42 resultados nuevos (R12900 a R12911, R12960 a R12968, R12980 a R12991 y R13000 a R13008), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 521 a 524 de `notes/e6-transposition-331.md`.*
+*Registro: 61 resultados nuevos (R12900 a R12911, R12960 a R12968, R12980 a R12991, R13000 a R13008, R13020 a R13028 y R13060 a R13069), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 521 a 526 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (decimotercera entrada) · Prueba honesta de las tres fuerzas: con las masas de su punto de trabajo no pasa ninguna de nuestras tres cuerdas, y lo de antes salía por exceso de libertad. M56 empuja el color al revés. M56 no cae por sus medias cargas, M60 puede librarse de la fuerza que le sobraba y M1 también puede abrirse a seis dimensiones. Las tres quedan a la par
 

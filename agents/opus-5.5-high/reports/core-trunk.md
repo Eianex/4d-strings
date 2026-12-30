@@ -140,7 +140,7 @@ El coordinador tenía razón en lo esencial: la frase estaba escrita dos veces. 
 | Qué sujeta el interior | **CAUSA DESCONOCIDA** | R12447, R12480 a R12491 | un autor |
 | Qué sujeta la intensidad (el dilatón) | **CAUSA DESCONOCIDA** | R12230 | un autor |
 | Por qué el espacio es casi plano | **CAUSA DESCONOCIDA** | – | – |
-| Por qué hay quarks con mano, y por qué estas fuerzas y tres familias | **CAUSA DESCONOCIDA** | R12288 | – |
+| Por qué hay quarks con mano, y por qué estas fuerzas y tres familias | **CAUSA DESCONOCIDA** | R12288; el 24 está probado y no es la causa (R13069) | – |
 
 **Qué falla al quitar cada frase impuesta.**
 

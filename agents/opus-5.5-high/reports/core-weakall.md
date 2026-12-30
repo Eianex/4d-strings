@@ -2,6 +2,8 @@
 
 # core-weakall: ¿qué tiene que querer decir «interactúa poco»?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13240 a R13249; un autor, argumentos a mano. Repetido al integrar, con la misma salida; la suma sobre las 240 raíces de E8 se ha rehecho con otro código. No hay prueba de que la frase aguante con cualquier cuerda fuerte: solo dos casos conocidos, y descansan en dualidades, que son conjeturas.
+
 ## Una página para el propietario
 
 **La frase no cambia.** Solo pregunto qué debe significar «interactúa poco», y si eso se ve, se deduce o se pone a mano.

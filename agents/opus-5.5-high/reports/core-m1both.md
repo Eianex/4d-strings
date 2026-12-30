@@ -4,6 +4,8 @@
 
 # core-m1both: ¿familias y fuerzas a la vez en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13260 a R13271; un autor. Al integrar se ha repetido `old`, con la misma salida, y un test aparte comprueba D = 0 y F = 0 hasta cuatro campos en P1 y P2. **Falta en el texto:** con gauginos a 3 TeV el Higgs no deja pasar de 1,5 · 10⁸ GeV (R13284), y el protón de estos puntos pide 1,9 · 10⁹ o más. Con la misma función que M61, P1 y P2 necesitan un factor de 1,4 a 2,4 para juntar las fuerzas (R13400).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13260 a R13271, solo propuestas. Rama `opus-5.5-high/core-m1both`. Un autor, sin revisar, nivel árbol y un lazo para las fuerzas. Programa: [core_m1both.py](../scripts/core_m1both.py). Salidas: [core_m1both.txt](../data/core_m1both.txt) y [core_m1both.json](../data/core_m1both.json). M1 = 551D40AD725A.
 
 ## 1. Una página para el propietario

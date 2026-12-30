@@ -4,6 +4,8 @@
 
 # core-m62: M62 y M63 con la misma vara que M1
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13340 a R13351; un autor. No repetido al integrar. **PRECISIONES:** (1) la columna de M1 es la del punto de `core-fair1`; en P1 y P2 (`core-m1both`, cerrado minutos antes) M1 también junta las fuerzas a un factor 3 (R13400), y el protón pide de 1,9 · 10⁹ a 2,4 · 10¹⁰ GeV. (2) El segundo up ÷ top de M1 es 0,011 a 0,030; el 0,57 mezclaba dos Higgs (R13167). M62 queda a la par de M1 o por delante, no claramente delante.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13340 a R13351, solo propuestas. Un autor, sin revisar, nivel árbol y un lazo. M62 = 8F71D8187AE6, M63 = 58BFA92ACD0F, M1 = 551D40AD725A. Programa: [core_m62.py](../scripts/core_m62.py). Datos: [core_m62.json](../data/core_m62.json), [core_m62_quartic.json](../data/core_m62_quartic.json).
 
 ## 1. Una página para el propietario

@@ -4,6 +4,8 @@
 
 # core-forces1: ¿se juntan las tres fuerzas en M1 con sus propias masas?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **PRECISIÓN:** M1 no falla por las fuerzas como cuerda, solo en este vacío (`core-m1both`, R13267). Gauginos a 3 TeV con m_S por encima de 2,4 · 10⁸ GeV no dan la masa medida del Higgs (R13284).
+
 > **Nota del 30 de diciembre de 2026, integración 79.** **PRECISIÓN** (`core-fair1`): las filas de M1 describen su vacío de 35 valores, no la cuerda. Hay otro punto, de 37 valores, con las nueve masas, mezcla y tres neutrinos ligeros; allí las fuerzas fallan por 2,0 a 2,3 y el protón pide de 1,3 · 10⁹ a 4,2 · 10⁹ GeV. En revisión.
 
 > **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12820 a R12830; un autor. **PRECISIÓN:** «en su punto guardado» son los puntos de trabajo. Dos equilibrios más antiguos, con masas generadas, sí juntan las fuerzas: R7824 (0,10 a 0,34) y R7833 (4 de 8 sorteos). Solo resuelven términos de hasta siete campos, con coeficientes en parte sorteados, y fallan en el Higgs, el up y los neutrinos. **CORRECCIÓN** (`core-octet`, R12882): la regla de los ceros no se había aplicado a los dos productos del octete; los saltaba. Ya están calculados y no son cero.

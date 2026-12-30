@@ -2,6 +2,8 @@
 
 # core-lists: las cuerdas guardadas, miradas primero por las fuerzas
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13100 a R13107; un autor. No repetido al integrar; un test aparte cuenta otra vez los 213 contenidos y rehace con código propio el 0,07 a 4 · 10¹⁵ GeV. Nombres: hermana A = **M61**, D = **M62**, C = **M63**. **CORRECCIONES** (`core-m61`, `core-m62`): M61 y M62 ya tienen vacío; M62 va delante de M63, al revés que aquí; el reparto 1,70 de M63 es solo una cuenta de contenido, porque con paridad de materia no puede dar esas masas; M61 no da una masa común, sus parejas van de 6 · 10¹³ a 4 · 10¹⁷ GeV.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13100 a R13107, solo propuestas. Rama `opus-5.5-high/core-lists`. Un autor, sin revisar. No se genera ninguna cuerda ni se resuelve ningún vacío. Programa: [core_lists.py](../scripts/core_lists.py). Datos: [core_lists.json](../data/core_lists.json).
 
 ## 1. Una página para el propietario

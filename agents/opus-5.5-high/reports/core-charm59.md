@@ -2,6 +2,8 @@
 
 # core-charm59: ¿tiene M59 una segunda familia?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** M59 no tiene protección completa del protón: con paridad bariónica exacta pesan 14 de sus 16 dobletes de carga 1/2 (R14368).
+
 > **Nota del 30 de diciembre de 2026, integración 71.** Registrado como R12140 a R12151. En el mapa M56 es **candidata**, no viva. El juego de 27 valores de M56 resuelve F a cuatro campos con coeficientes 1 (R11804 a R11807); la comparación con M59, que usa los calculados, no es pareja.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-73. IDs R12140 a R12151, solo propuestas. Rama `opus-5.5-high/core-charm59`. Un autor, sin revisar, a nivel árbol y con supersimetría. Programa: [core_charm59.py](../scripts/core_charm59.py). Salida: [core_charm59.txt](../data/core_charm59.txt).

@@ -2,6 +2,8 @@
 
 # core-zero: los sectores girados que no cuestan energía
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Cota deducida otra vez para cualquier orden (`core-review10`, R14420). Que la operación actúe a la derecha con todo su orden sobra para la cota. El orden 7 tampoco puede llenar su techo (R14422).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11280 a R11290, solo propuestas. Rama `opus-5.5-high/core-zero`. Un autor, sin revisar, a un lazo. Programa: [core_zero.py](../scripts/core_zero.py), medio minuto; salida en [core_zero.txt](../data/core_zero.txt). Parte de `core-m50` (R11108) y `core-one`.
 
 ## 1. En una página

@@ -2,6 +2,8 @@
 
 # core-nine: ¿2 × 3 o 3 × 3?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** **PRECISIÓN a la escalera (R11367):** las maneras se multiplican en *una* operación de orden compuesto, no entre varias (R14424).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11360 a R11371, solo propuestas. Rama `opus-5.5-high/core-nine`. Un autor, sin revisar. Espectros a nivel árbol, energías a un lazo. Programa: [core_nine.py](../scripts/core_nine.py); salida en [core_nine.txt](../data/core_nine.txt). Parte de `core-tension` y `core-zero`.
 
 ## 1. En una página

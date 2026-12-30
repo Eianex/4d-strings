@@ -1,0 +1,423 @@
+core_forces.py, outputs in order (CORE-52). Seeds fixed in the program.
+
+== table
+M30 all {'fields': 448, 'neutral on': 131, 'k_Y': 3.0, 'C': 0, 'C acts on, B - L': None, 'anomalous': False, 'D violation': 4.577629941275115e-31, 'group left': 90, 'of': 118, 'ours': 12, 'left acting on ordinary matter': 12}
+M30 parity {'fields': 448, 'neutral on': 70, 'k_Y': 3.0, 'C': 0, 'C acts on, B - L': None, 'anomalous': False, 'D violation': 5.688539781085028e-30, 'group left': 90, 'of': 118, 'ours': 12, 'left acting on ordinary matter': 12}
+M33 all {'fields': 334, 'neutral on': 143, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.0747778033941954e-31, 'group left': 15, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 12}
+M33 parity {'fields': 334, 'neutral on': 80, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 4.022885769702337e-31, 'group left': 15, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 12}
+M36 all {'fields': 320, 'neutral on': 101, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 4.538608307604645e-32, 'group left': 33, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M36 parity {'fields': 320, 'neutral on': 48, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.094955620111328e-31, 'group left': 34, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M37 all {'fields': 320, 'neutral on': 123, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 7.277557505687778e-32, 'group left': 22, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M37 parity {'fields': 320, 'neutral on': 48, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 5.763899889440804e-31, 'group left': 25, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M38 all {'fields': 332, 'neutral on': 113, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.8970545198586885e-31, 'group left': 25, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M38 parity {'fields': 332, 'neutral on': 52, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.4576563699176837e-30, 'group left': 37, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M38 parity {'fields': 332, 'neutral on': 70, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.085325475323226e-31, 'group left': 25, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 all {'fields': 368, 'neutral on': 159, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.205821823765748e-30, 'group left': 12, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 parity {'fields': 368, 'neutral on': 86, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.943061097108863e-30, 'group left': 15, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M44 all {'fields': 326, 'neutral on': 117, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.5213123355786066e-31, 'group left': 36, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 12}
+M44 parity {'fields': 326, 'neutral on': 48, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.0576057103449246e-31, 'group left': 36, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 12}
+M46 all {'fields': 312, 'neutral on': 67, 'k_Y': 1.5, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.1628942138070605e-31, 'group left': 35, 'of': 54, 'ours': 12, 'left acting on ordinary matter': 12}
+M46 parity {'fields': 312, 'neutral on': 36, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 4.34677567277425e-31, 'group left': 36, 'of': 54, 'ours': 12, 'left acting on ordinary matter': 13}
+M46 parity {'fields': 312, 'neutral on': 32, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 5.633657115369003e-31, 'group left': 36, 'of': 54, 'ours': 12, 'left acting on ordinary matter': 13}
+M47 all {'fields': 306, 'neutral on': 73, 'k_Y': 1.5, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.3258084935778851e-30, 'group left': 35, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 12}
+M47 parity {'fields': 306, 'neutral on': 40, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 9.970442451518193e-31, 'group left': 36, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 13}
+M47 parity {'fields': 306, 'neutral on': 40, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 8.032796097856081e-31, 'group left': 36, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 13}
+M47 parity {'fields': 306, 'neutral on': 36, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 1.5261095179908677e-30, 'group left': 36, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 13}
+M47 parity {'fields': 306, 'neutral on': 36, 'k_Y': 1.5, 'C': 1, 'C acts on, B - L': ('QudLe', True), 'anomalous': True, 'D violation': 1.6113073329621094e-30, 'group left': 36, 'of': 56, 'ours': 12, 'left acting on ordinary matter': 13}
+M54 all {'fields': 346, 'neutral on': 81, 'k_Y': 2.3333, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 5.74581958092826e-30, 'group left': 26, 'of': 48, 'ours': 12, 'left acting on ordinary matter': 12}
+
+== daughters
+M43 daughter 20 all {'fields': 392, 'neutral on': 137, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.4450775608252033e-31, 'group left': 33, 'of': 78, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 20 parity {'fields': 392, 'neutral on': 78, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.62662068391242e-30, 'group left': 40, 'of': 78, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 37 all {'fields': 400, 'neutral on': 161, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.125833672729359e-31, 'group left': 18, 'of': 86, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 37 parity {'fields': 400, 'neutral on': 108, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.9985967889387055e-31, 'group left': 18, 'of': 86, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 37 parity, D5 whole {'fields': 400, 'neutral on': 38, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.526231694389452e-31, 'group left': 60, 'of': 86, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 43 all {'fields': 364, 'neutral on': 141, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.0893462243366687e-31, 'group left': 22, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 43 parity {'fields': 364, 'neutral on': 84, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.007065727418564e-31, 'group left': 22, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 43 parity, D4 whole {'fields': 364, 'neutral on': 60, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.9160389073670753e-31, 'group left': 40, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 46 all {'fields': 360, 'neutral on': 111, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.1517173444209633e-31, 'group left': 48, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 46 parity {'fields': 360, 'neutral on': 56, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.7402645560489118e-30, 'group left': 48, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 47 all {'fields': 354, 'neutral on': 135, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.177346949454251e-31, 'group left': 12, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 47 parity {'fields': 354, 'neutral on': 86, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.9868773853497427e-31, 'group left': 12, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 51 all {'fields': 310, 'neutral on': 139, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.1713821656482638e-31, 'group left': 22, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 51 parity {'fields': 310, 'neutral on': 96, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.6788109969480756e-31, 'group left': 22, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 51 parity, D4 whole {'fields': 310, 'neutral on': 72, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.8874336026684207e-31, 'group left': 40, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 72 all {'fields': 390, 'neutral on': 131, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 9.42646503584779e-32, 'group left': 33, 'of': 84, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 72 parity {'fields': 390, 'neutral on': 86, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 0.0014673557293232566}
+M43 daughter 99 all {'fields': 334, 'neutral on': 127, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.225040531678537e-32, 'group left': 25, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 99 parity {'fields': 334, 'neutral on': 72, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 4.29330674380894e-31, 'group left': 28, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 110 all {'fields': 326, 'neutral on': 129, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.1043726165895622e-31, 'group left': 18, 'of': 60, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 110 parity {'fields': 326, 'neutral on': 88, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.4863025953465916e-31, 'group left': 18, 'of': 60, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 110 parity, D4 whole {'fields': 326, 'neutral on': 56, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.139321047377679e-31, 'group left': 40, 'of': 60, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 122 all {'fields': 368, 'neutral on': 171, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 4.281367532522898e-31, 'group left': 12, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 122 parity {'fields': 368, 'neutral on': 104, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 0.001387869045395698}
+M43 daughter 122 parity, D4 whole {'fields': 368, 'neutral on': 62, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 0.00037069031003358015}
+M43 daughter 126 all {'fields': 344, 'neutral on': 129, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.707449055333109e-31, 'group left': 20, 'of': 74, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 126 parity {'fields': 344, 'neutral on': 76, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 4.066255714008854e-31, 'group left': 26, 'of': 74, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 128 all {'fields': 346, 'neutral on': 125, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.0686462717052653e-31, 'group left': 20, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 128 parity {'fields': 346, 'neutral on': 84, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.184103742820502e-31, 'group left': 21, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 13}
+M43 daughter 147 all {'fields': 340, 'neutral on': 151, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.0354459575009321e-31, 'group left': 12, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 147 parity {'fields': 340, 'neutral on': 82, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.132708032006167e-32, 'group left': 20, 'of': 66, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 156 all {'fields': 316, 'neutral on': 107, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.4943228928005493e-31, 'group left': 36, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 156 parity {'fields': 316, 'neutral on': 68, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.272093834832245e-31, 'group left': 36, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 156 parity, D4 whole {'fields': 316, 'neutral on': 46, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 5.34425595442424e-31, 'group left': 43, 'of': 70, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 164 all {'fields': 374, 'neutral on': 187, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 6.722801964715501e-32, 'group left': 12, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 164 parity {'fields': 374, 'neutral on': 112, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.2066745987341623e-31, 'group left': 13, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 13}
+M43 daughter 164 parity, D4 whole {'fields': 374, 'neutral on': 62, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.1698676945591899e-31, 'group left': 40, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 172 all {'fields': 374, 'neutral on': 187, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.1395671692696704e-31, 'group left': 12, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 172 parity {'fields': 374, 'neutral on': 112, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.9624569863998577e-31, 'group left': 13, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 13}
+M43 daughter 172 parity, D4 whole {'fields': 374, 'neutral on': 62, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.9710872290281274e-31, 'group left': 40, 'of': 72, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 178 all {'fields': 346, 'neutral on': 139, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.78243020807785e-32, 'group left': 20, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 178 parity {'fields': 346, 'neutral on': 92, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 5.000514372153538e-32, 'group left': 20, 'of': 64, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 197 all {'fields': 384, 'neutral on': 133, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.5585684145450073e-31, 'group left': 33, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 197 parity {'fields': 384, 'neutral on': 68, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 5.127261322818736e-31, 'group left': 40, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 203 all {'fields': 316, 'neutral on': 83, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.589236567050142e-31, 'group left': 27, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 203 parity {'fields': 316, 'neutral on': 52, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 2.0734347643948065e-31, 'group left': 29, 'of': 62, 'ours': 12, 'left acting on ordinary matter': 14}
+M43 daughter 205 all {'fields': 356, 'neutral on': 101, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 8.574051805013253e-32, 'group left': 48, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 205 parity {'fields': 356, 'neutral on': 56, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.640921583041141e-31, 'group left': 49, 'of': 82, 'ours': 12, 'left acting on ordinary matter': 13}
+M43 daughter 206 all {'fields': 386, 'neutral on': 115, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.472848261535618e-31, 'group left': 33, 'of': 80, 'ours': 12, 'left acting on ordinary matter': 12}
+M43 daughter 206 parity {'fields': 386, 'neutral on': 58, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 7.765938047223966e-31, 'group left': 40, 'of': 80, 'ours': 12, 'left acting on ordinary matter': 12}
+M46 daughter C1 all {'fields': 318, 'neutral on': 151, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 3.5874628425769126e-33, 'group left': 18, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 12}
+M46 daughter C1 parity {'fields': 318, 'neutral on': 76, 'k_Y': 1.6667, 'C': 0, 'C acts on, B - L': None, 'anomalous': True, 'D violation': 1.2825008630283933e-32, 'group left': 19, 'of': 68, 'ours': 12, 'left acting on ordinary matter': 12}
+
+== classes
+M30 neutral fields by class {0: 15, 1: 14, 2: 82, 3: 20} ; extra charges left with the fields of {'unturned': 3, 'g': 2, 'g^2': 0, 'g^3': 3, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 7}
+M33 neutral fields by class {0: 8, 1: 34, 2: 91, 3: 10} ; extra charges left with the fields of {'unturned': 6, 'g': 1, 'g^2': 0, 'g^3': 6, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 8}
+M36 neutral fields by class {0: 19, 1: 17, 2: 52, 3: 13} ; extra charges left with the fields of {'unturned': 4, 'g': 1, 'g^2': 0, 'g^3': 4, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 9}
+M37 neutral fields by class {0: 15, 1: 30, 2: 65, 3: 13} ; extra charges left with the fields of {'unturned': 5, 'g': 1, 'g^2': 0, 'g^3': 5, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 10}
+M38 neutral fields by class {0: 17, 1: 9, 2: 78, 3: 9} ; extra charges left with the fields of {'unturned': 5, 'g': 3, 'g^2': 0, 'g^3': 4, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 9}
+M43 neutral fields by class {0: 14, 1: 27, 2: 81, 3: 37} ; extra charges left with the fields of {'unturned': 5, 'g': 3, 'g^2': 0, 'g^3': 4, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 8}
+M44 neutral fields by class {0: 19, 1: 22, 2: 51, 3: 25} ; extra charges left with the fields of {'unturned': 6, 'g': 0, 'g^2': 0, 'g^3': 3, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 10}
+M46 neutral fields by class {0: 16, 1: 18, 2: 29, 3: 4} ; extra charges left with the fields of {'unturned': 5, 'g': 2, 'g^2': 0, 'g^3': 8, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 11}
+M47 neutral fields by class {0: 14, 1: 18, 2: 29, 3: 12} ; extra charges left with the fields of {'unturned': 5, 'g': 1, 'g^2': 0, 'g^3': 4, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 10}
+M54 neutral fields by class {0: 22, 1: 15, 2: 39, 3: 5} ; extra charges left with the fields of {'unturned': 2, 'g': 4, 'g^2': 2, 'g^3': 7, 'all but g': 0, 'all but g^2': 0, 'all but g^3': 0, 'none': 8}
+
+== point
+least X 0.6449 D of the Cartan part 2.5590640717609855e-14 D of the roots 0.0
+forces left 40 of 66 ; charges left on ordinary matter 0
+cubic terms 264 ; of neutral fields only 50 ; of these with two or three fields on 0
+
+== partner
+k_Y 17/3 : extra force on every net copy of QudLe  with the scalars there are; of none   if every neutral fermion had its scalar: 306 readings, 86 classes 
+k_Y 17/3 : extra force on every net copy of QudLe (B - L among them) with the scalars there are; of none   if every neutral fermion had its scalar: 91 readings, 64 classes 
+k_Y 17/3 : extra force on every net copy of none  with the scalars there are; of none   if every neutral fermion had its scalar: 6 readings, 4 classes [2, 6, 29, 30]
+k_Y 5/3 : extra force on every net copy of QudLe (B - L among them) with the scalars there are; of QudLe   if every neutral fermion had its scalar: 21 readings, 12 classes [67, 68, 72, 145, 279, 292, 323, 333, 347, 349, 360, 366]
+k_Y 5/3 : extra force on every net copy of QudLe (B - L among them) with the scalars there are; of QudLe (B - L among them)  if every neutral fermion had its scalar: 31 readings, 13 classes [67, 68, 72, 108, 145, 279, 292, 323, 333, 347, 349, 360, 366]
+k_Y 5/3 : extra force on every net copy of QudLe  with the scalars there are; of none   if every neutral fermion had its scalar: 52 readings, 13 classes [67, 68, 72, 108, 145, 279, 292, 323, 333, 347, 349, 360, 366]
+k_Y 5/3 : extra force on every net copy of QudLe (B - L among them) with the scalars there are; of none   if every neutral fermion had its scalar: 66 readings, 11 classes [49, 105, 142, 213, 228, 334, 342, 350, 358, 425, 434]
+k_Y 5/3 : extra force on every net copy of QudLe (B - L among them) with the scalars there are; of ud   if every neutral fermion had its scalar: 228 readings, 33 classes 
+k_Y 5/3 : extra force on every net copy of ude  with the scalars there are; of none   if every neutral fermion had its scalar: 66 readings, 11 classes [49, 105, 142, 213, 228, 334, 342, 350, 358, 425, 434]
+k_Y 8/3 : extra force on every net copy of QudLe  with the scalars there are; of none   if every neutral fermion had its scalar: 48 readings, 2 classes [28, 31]
+
+== length
+M53: b.b 10/3 b.Y 2/3 Y.Y 5/6 -> least p^2 = 5/14 ; in SO(10) 5/4 ; allowed at the fixed points of law A: 4/3 or less, against 2 in version B
+
+== window
+M43 extra pairs (kind, 6Y): number {'(3,2) 1': 1, '(3,1) -2': 2, '(3,1) 1': 6, '(3,1) 4': 1, '(1,2) 3': 2, '(1,1) 3': 30, '(1,1) 6': 1, '(1,2) 0': 6.0} help -6.0
+     every superpartner at m_S ('largest m_S 8.9e+13', {'1e+09': [1.0, 27.25], '1e+10': [5.5, 28.0], '1e+11': [11.5, 29.0]})
+     gauginos and higgsinos at 3 TeV ('largest m_S 8.9e+13', {'1e+09': [1.0, 26.75], '1e+10': [1.0, 27.5], '1e+11': [5.5, 28.25]})
+51 extra pairs (kind, 6Y): number {'(3,1) -2': 3, '(3,1) 1': 1, '(1,2) 3': 4, '(1,1) 3': 25, '(1,2) 0': 8.0} help -4.0
+     every superpartner at m_S ('largest m_S 4.0e+09', {'1e+09': [23.0, 24.5], '1e+10': None, '1e+11': None})
+     gauginos and higgsinos at 3 TeV ('largest m_S 3.2e+13', {'1e+09': [19.0, 26.0], '1e+10': [21.25, 26.5], '1e+11': [23.25, 27.25]})
+110 extra pairs (kind, 6Y): number {'(3,1) -2': 2, '(3,1) 1': 4, '(1,2) 3': 3, '(1,1) 3': 34, '(1,2) 0': 8.0} help -7.0
+     every superpartner at m_S ('largest m_S 2.0e+12', {'1e+09': [16.75, 27.25], '1e+10': [20.25, 28.0], '1e+11': [24.0, 29.0]})
+     gauginos and higgsinos at 3 TeV ('largest m_S 8.9e+13', {'1e+09': [12.5, 26.75], '1e+10': [15.5, 27.5], '1e+11': [18.5, 28.25]})
+164 extra pairs (kind, 6Y): number {'(3,2) 1': 1, '(3,1) -2': 3, '(3,1) 1': 2, '(1,2) 3': 2, '(1,1) 3': 28, '(1,2) 0': 8.0} help -1.0
+     every superpartner at m_S ('largest m_S 5.6e+12', {'1e+09': [13.5, 27.25], '1e+10': [17.5, 28.0], '1e+11': [21.5, 29.0]})
+     gauginos and higgsinos at 3 TeV ('largest m_S 8.9e+13', {'1e+09': [9.25, 26.75], '1e+10': [12.5, 27.5], '1e+11': [16.0, 28.25]})
+
+
+== lean
+51 W to 3 fields {'X': {74: 1.0199999999999179, 111: 2.04000000000357, 112: 0.019999999999611218, 122: 0.01, 123: 3.0299999999989207, 125: 0.01, 126: 0.00999999999976044, 133: 0.01, 134: 0.01, 165: 0.019999999999611287, 175: 1.999999999995897, 188: 1.0300000000014353, 189: 0.01, 191: 0.010000000000241243, 194: 0.01, 197: 2.0600000000028187, 210: 0.01, 211: 1.0300000000014362, 246: 2.0200000000036504, 248: 0.009999999999758825, 308: 1.0000000000040241}, 'values': 21, 'rank': 14, 'free': 7, 'proved': True, 'bound': 0.0, 'cuts': 22, 'roots whole': 24, 'D': np.float64(3.0709879084156455e-12), 'forces left': 40, 'charges left on ordinary matter': 0, 'neutral cubic terms with two or three on': 0}
+51 W to 4 fields {'X': {25: 0.01, 66: 0.01, 74: 0.04999999999996201, 78: 0.01, 111: 1.0499999999999778, 112: 0.01, 122: 0.01, 123: 3.0299999999997995, 125: 0.01, 126: 0.01, 133: 0.020000000000006096, 135: 0.01, 164: 0.05000000000000028, 175: 2.030000000000002, 187: 0.01, 188: 1.0199999999999336, 190: 0.01, 195: 0.009999999999990806, 196: 0.01, 197: 1.0699999999999397, 210: 1.0199999999999345, 219: 0.01, 246: 1.0199999999999554, 248: 0.010000000000000002, 267: 0.009999999999999997, 302: 0.939999999999992, 309: 0.01}, 'values': 27, 'rank': 14, 'free': 13, 'proved': True, 'bound': 0.0, 'cuts': 39, 'roots whole': 24, 'D': np.float64(1.2256862191861728e-13), 'forces left': 40, 'charges left on ordinary matter': 0, 'neutral cubic terms with two or three on': 9}
+110 W to 3 fields {'X': {20: 4.0900000000000025, 21: 0.01, 74: 0.01, 75: 0.02000000000000583, 87: 4.0700000000000225, 91: 0.01, 101: 0.02000000000001373, 107: 0.01, 132: 0.01, 133: 6.0, 137: 0.01, 138: 0.01, 156: 0.01, 157: 0.01, 160: 0.01, 161: 5.9999999999999725, 162: 0.01, 163: 5.979999999999989, 164: 2.1000000000000223, 188: 0.009999999999998958, 191: 0.01, 194: 0.01, 212: 4.090000000000002, 216: 0.019999999999992614, 219: 0.01, 221: 0.020000000000007383, 222: 0.01, 226: 0.01, 227: 0.01, 272: 0.01, 273: 0.01000000000000257, 300: 5.979999999999958, 306: 6.0, 308: 4.080000000000005, 319: 0.01, 325: 5.989999999999992}, 'values': 36, 'rank': 14, 'free': 22, 'proved': True, 'bound': 0.0, 'cuts': 1, 'roots whole': 24, 'D': np.float64(2.120525977034046e-14), 'forces left': 40, 'charges left on ordinary matter': 0, 'neutral cubic terms with two or three on': 3}
+110 W to 4 fields {'X': {21: 0.020000000000073327, 76: 6.0, 87: 4.030000000000071, 100: 0.0200000000000664, 133: 0.009999999999998108, 137: 0.009999999999997428, 160: 0.009999999999986433, 164: 2.0300000000000646, 188: 1.9799999999999798, 213: 0.01000000000005468, 216: 0.01, 218: 0.010000000000025233, 221: 0.01, 225: 1.9699999999999753, 226: 0.01, 273: 0.01, 300: 1.990000000000011, 306: 0.009999999999991682, 309: 0.01, 322: 0.010000000000037734, 323: 0.009999999999999946, 325: 0.009999999999987755}, 'values': 22, 'rank': 14, 'free': 8, 'proved': True, 'bound': 0.0, 'cuts': 21, 'roots whole': 24, 'D': np.float64(3.930189507173054e-14), 'forces left': 40, 'charges left on ordinary matter': 0, 'neutral cubic terms with two or three on': 4}
+164 W to 3 fields {'X': {13: 0.01, 22: 0.01, 35: 1.030000000000005, 38: 0.01, 46: 0.01, 47: 0.01, 127: 0.01, 154: 0.0499999999999915, 164: 1.0299999999999914, 168: 0.01, 183: 0.01, 184: 0.01, 188: 0.01, 189: 0.9699999999999989, 208: 1.0299999999999907, 251: 4.010000000000011, 255: 0.029999999999985334, 257: 0.01, 258: 0.0300000000000036, 263: 3.079999999999996, 294: 0.01, 295: 0.01, 314: 2.0000000000000075, 316: 0.01, 325: 0.01, 332: 0.01, 335: 0.010000000000006766, 337: 0.010000000000014525, 340: 2.0100000000000042, 346: 0.010000000000006747, 357: 0.01, 365: 0.01, 367: 0.01}, 'values': 33, 'rank': 14, 'free': 19, 'proved': True, 'bound': 0.0, 'cuts': 13, 'roots whole': 24, 'D': np.float64(1.3082381239553352e-14), 'forces left': 40, 'charges left on ordinary matter': 0, 'neutral cubic terms with two or three on': 4}
+164 W to 4 fields {'X': None, 'status': 2, 'cuts': 15}
+
+== oddd
+parities with every d odd, different on neutral fields and matter: 256
+nothing kept whole
+    (('heavy up rule, U(1) on matter by charges, Majorana, pairs never massive, SO(8) fields never massive', ('one', 0, True, 0.0, 0)), 192)
+    (('of the good ones: forces left with D = 0 for the whole group', 23), 132)
+    ('no D = 0 by charges', 16)
+    (('of the good ones: forces left with D = 0 for the whole group', 28), 48)
+    (('of the good ones: forces left with D = 0 for the whole group', 41), 12)
+    (('heavy up rule, U(1) on matter by charges, Majorana, pairs never massive, SO(8) fields never massive', ('one', 1, False, 18.0, 0)), 48)
+SO(8) whole
+    (('heavy up rule, U(1) on matter by charges, Majorana, pairs never massive, SO(8) fields never massive', ('one', 0, True, 0.0, 0)), 192)
+    (('of the good ones: forces left with D = 0 for the whole group', 41), 192)
+    ('no D = 0 by charges', 16)
+    (('heavy up rule, U(1) on matter by charges, Majorana, pairs never massive, SO(8) fields never massive', ('one', 1, False, 18.0, 0)), 48)
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 18 free 5 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 34 free 21 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 14 free 1 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 18 free 5 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 3 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 21 free 8 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 32 free 19 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 17 free 4 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 14 free 1 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 31 free 18 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 3 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole ['D4:5'] W to 4 fields: values 15 free 2 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 25 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 34 free 18 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 39 free 23 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 16 free 2 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 19 free 5 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 38 free 23 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 35 free 19 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 24 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 20 free 6 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 39 free 24 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 23 free 8 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 20 free 7 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 28 free 14 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 18 free 5 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 32 free 17 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 24 free 11 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 34 free 19 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 39 free 23 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 32 free 18 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 40 free 24 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 29 free 14 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 3 fields: values 24 free 11 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] whole [] W to 4 fields: values 20 free 6 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 39 free 23 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 23 free 9 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 26 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 28 free 14 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 39 free 24 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 20 free 6 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 38 free 22 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 22 free 8 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 24 free 10 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 22 free 7 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 25 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 18 free 4 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 24 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 33 free 18 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 38 free 23 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 21 free 6 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 17 free 4 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 21 free 7 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 16 free 3 status None ; forces left, D of the roots, charges left on matter (41, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 23 free 8 status None ; forces left, D of the roots, charges left on matter (23, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 26 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 24 free 10 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 3 fields: values 40 free 25 status None ; forces left, D of the roots, charges left on matter (28, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+parity [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0] whole [] W to 4 fields: values 25 free 11 status None ; forces left, D of the roots, charges left on matter (34, 0.0, 0) tops {183: (1, [(270, 140)]), 182: (1, [(270, 141)])}
+
+== look
+control, stored 15-value set of M43, superpartners at m_S: {'1e+09': (0.0, 1.0), '1e+10': (0.0, 6.0), '1e+11': (0.0, 12.0)}
+z [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 4, 9], 183: [0, 9, 9]}
+     down {17: [1, 9, 9], 18: [1, 9, 9], 212: [4, 9, 9], 292: [1, 1, 9]}
+     lepton {17: [1, 9, 9], 18: [1, 1, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.608, 21.0), '1e+10': (3.462, 23.0), '1e+11': (4.327, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.737, 19.0), '1e+10': (1.432, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] 16 values, free scales 3
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 7, 9], 183: [0, 3, 9]}
+     down {17: [1, 3, 9], 18: [1, 5, 9], 292: [1, 1, 9]}
+     lepton {17: [3, 9, 9], 18: [1, 9, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.318, 19.0), '1e+10': (0.934, 21.0), '1e+11': (1.641, 23.0)}
+z [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 4, 9], 183: [0, 4, 9]}
+     down {17: [1, 9, 9], 18: [1, 9, 9], 212: [4, 9, 9], 292: [1, 1, 7]}
+     lepton {17: [4, 9, 9], 18: [1, 9, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 2, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.47, 21.0), '1e+10': (3.324, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.599, 19.0), '1e+10': (1.294, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 1, 9], 102: [3, 3, 9], 182: [0, 4, 9], 183: [0, 4, 9]}
+     down {17: [1, 1, 9], 18: [1, 1, 9], 212: [4, 4, 9], 292: [1, 1, 9]}
+     lepton {17: [1, 9, 9], 18: [1, 9, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.318, 19.0), '1e+10': (0.961, 21.0), '1e+11': (1.669, 23.0)}
+z [1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] 16 values, free scales 3
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 102: [1, 1, 9], 182: [0, 7, 9], 183: [0, 3, 9]}
+     down {17: [1, 3, 9], 18: [1, 5, 9], 292: [1, 1, 9]}
+     lepton {17: [3, 9, 9], 18: [1, 9, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.318, 19.0), '1e+10': (0.934, 21.0), '1e+11': (1.641, 23.0)}
+z [1, 1, 0, 1, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 3, 9], 102: [1, 1, 9], 182: [0, 4, 9], 183: [0, 9, 9]}
+     down {17: [1, 9, 9], 18: [1, 3, 9], 212: [4, 9, 9], 292: [1, 1, 9]}
+     lepton {17: [3, 9, 9], 18: [1, 3, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.488, 19.0), '1e+10': (1.183, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] 21 values, free scales 8
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 4, 8], 183: [0, 4, 8]}
+     down {17: [1, 1, 9], 18: [1, 1, 9], 212: [4, 4, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 1, 9], 18: [1, 1, 9], 212: [0, 0, 8]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.405, 19.0), '1e+10': (1.1, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] 16 values, free scales 3
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 9, 9], 183: [0, 9, 9]}
+     down {17: [1, 9, 9], 18: [1, 9, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 9, 9], 18: [1, 1, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.488, 19.0), '1e+10': (1.183, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0] 16 values, free scales 3
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 9, 9], 100: [1, 1, 9], 182: [0, 9, 9], 183: [0, 9, 9]}
+     down {17: [1, 9, 9], 18: [1, 9, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 9, 9], 18: [1, 1, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [1, 5, 5, 5], '(1,1) 3': [1, 1, 1, 2, 2, 2, 2, 3, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.497, 21.0), '1e+10': (3.352, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.626, 19.0), '1e+10': (1.321, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] 14 values, free scales 1
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 1, 9], 102: [3, 3, 9], 182: [0, 4, 9], 183: [0, 4, 9]}
+     down {17: [1, 1, 9], 18: [1, 1, 9], 212: [4, 4, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 9, 9], 18: [1, 9, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [1, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.374, 21.0), '1e+10': (3.313, 23.0), '1e+11': (4.252, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.46, 19.0), '1e+10': (1.155, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 3, 9], 102: [1, 1, 9], 182: [0, 4, 9], 183: [0, 9, 9]}
+     down {17: [1, 3, 9], 18: [1, 1, 9], 212: [4, 9, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 1, 9], 18: [1, 3, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.691, 21.0), '1e+10': (3.545, 23.0), '1e+11': (4.41, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.82, 19.0), '1e+10': (1.515, 21.0), '1e+11': (1.728, 22.0)}
+z [1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0] 15 values, free scales 2
+     QQQL None
+     uude None
+     Q Q ~d and Q L d with a d pair (all odd: must be none) (None, None)
+     up {60: [1, 1, 9], 102: [1, 1, 9], 182: [0, 9, 9], 183: [0, 9, 9]}
+     down {17: [1, 1, 9], 18: [1, 1, 9], 299: [1, 1, 9]}
+     lepton {17: [1, 3, 9], 18: [1, 3, 9], 212: [0, 0, 9]}
+     mass of the top doublets with the other even ones {183: [None, None, None, None], 182: [None, None, None, None]}
+     orders of the extra pairs (5: none to 4) {'(3,1) -2': [1, 1, 5], '(3,1) 1': [5], '(1,2) 3': [5, 5, 5, 5], '(1,1) 3': [1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], '(1,2) 0': [5, 5, 5, 5, 5, 5, 5, 5]}
+     least miss, superpartners at m_S {'1e+09': (2.58, 21.0), '1e+10': (3.435, 23.0), '1e+11': (4.299, 25.0)}
+     least miss, gauginos and higgsinos at 3 TeV {'1e+09': (0.709, 19.0), '1e+10': (1.404, 21.0), '1e+11': (1.728, 22.0)}
+
+== support
+20 even neutral fields 78 ; can be on with D = 0: 78 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+37 even neutral fields 108 ; can be on with D = 0: 108 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+43 even neutral fields 84 ; can be on with D = 0: 84 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+46 even neutral fields 56 ; can be on with D = 0: 56 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+47 even neutral fields 86 ; can be on with D = 0: 86 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+51 even neutral fields 96 ; can be on with D = 0: 96 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+72 even neutral fields 86 ; can be on with D = 0: 86 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 4.5e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 2 violation of D 5.7e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 3 violation of D 1.5e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 4 violation of D 2.2e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 5 violation of D 2.6e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 6 violation of D 2.9e-03 ; group left None ; ours, and all that act on ordinary matter None
+99 even neutral fields 72 ; can be on with D = 0: 72 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+110 no D = 0 for the Cartan part 4
+122 even neutral fields 104 ; can be on with D = 0: 104 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 1.4e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 2 violation of D 1.2e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 3 violation of D 9.2e-04 ; group left None ; ours, and all that act on ordinary matter None
+     start 4 violation of D 1.2e-03 ; group left None ; ours, and all that act on ordinary matter None
+     start 5 violation of D 9.7e-04 ; group left None ; ours, and all that act on ordinary matter None
+     start 6 violation of D 1.4e-03 ; group left None ; ours, and all that act on ordinary matter None
+126 even neutral fields 76 ; can be on with D = 0: 76 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+128 even neutral fields 84 ; can be on with D = 0: 84 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 2.7e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+     start 2 violation of D 2.0e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+     start 3 violation of D 1.3e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+     start 4 violation of D 2.8e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+     start 5 violation of D 2.8e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+     start 6 violation of D 1.6e-31 ; group left 21 ; ours, and all that act on ordinary matter (12, 13)
+147 even neutral fields 82 ; can be on with D = 0: 82 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+156 even neutral fields 68 ; can be on with D = 0: 68 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+164 even neutral fields 112 ; can be on with D = 0: 112 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 1.4e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 2 violation of D 1.7e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 3 violation of D 1.1e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 4 violation of D 1.0e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 5 violation of D 1.7e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 6 violation of D 1.1e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+172 even neutral fields 112 ; can be on with D = 0: 112 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 1.8e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 2 violation of D 2.8e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 3 violation of D 2.5e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 4 violation of D 2.7e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 5 violation of D 5.0e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+     start 6 violation of D 1.8e-31 ; group left 13 ; ours, and all that act on ordinary matter (12, 13)
+178 even neutral fields 92 ; can be on with D = 0: 92 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+197 even neutral fields 68 ; can be on with D = 0: 68 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+203 even neutral fields 52 ; can be on with D = 0: 52 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 3.3e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+     start 2 violation of D 3.8e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+     start 3 violation of D 4.3e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+     start 4 violation of D 8.9e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+     start 5 violation of D 6.3e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+     start 6 violation of D 9.4e-31 ; group left 29 ; ours, and all that act on ordinary matter (12, 14)
+205 even neutral fields 56 ; can be on with D = 0: 56 ; extra charges left on ordinary matter 0 (acts on, B - L) None
+     start 1 violation of D 5.9e-31 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+     start 2 violation of D 2.7e-32 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+     start 3 violation of D 2.1e-31 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+     start 4 violation of D 2.0e-31 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+     start 5 violation of D 3.8e-31 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+     start 6 violation of D 1.6e-31 ; group left 49 ; ours, and all that act on ordinary matter (12, 13)
+206 even neutral fields 58 ; can be on with D = 0: 58 ; extra charges left on ordinary matter 0 (acts on, B - L) None

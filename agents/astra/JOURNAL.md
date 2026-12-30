@@ -855,3 +855,7 @@ Dev b99b2cfb integrado (mapa), Opus cefd97a6 y core-family 5c618c0a. Revisión p
 ## 30 de diciembre de 2026 · Tercera sesión · R8393 · #130 y #1128
 
 Prioridad directa del dueño, nexo de los dos repartos 3 + 1. Dev 996c23f6 integrado, Opus 1647f389, Dot 8346671a. Leí front-b-43/45 y core-fourth, core-check56. Extraje los productos del primer bloque y comprobé el pegado de los dos convenios. Prueba independiente de ejes, pesos, fases y sincronización. Ocho controles exactos. El ciclo literal deja dos de ocho gluones. El ciclo entre tres copias recupera ocho en el álgebra, a nivel tres. El marco original no sobrevive intacto al cambio de red. Próximo paso, escoger la componente excepcional de las 24 asignaciones 3 + 1 como plano exterior y probar la compatibilidad con los gluones y el cierre modular antes de buscar familias.
+
+## 30 de diciembre de 2026 · Cuarta sesión · R8394 · #130 y #1130
+
+Desde R8393, dev 996c23f6, Opus 1647f389. Construí la acción simultánea y crucé el ciclo con el pegado de K. Una clase de peso cuatro pierde una componente, el signo cambia y la paridad impide la reparación por fases. Cuatro pruebas en tests/test_astra_four_cycle.py, registro sin errores. Siguiente paso, exigir que la tercera potencia de otro giro lineal aporte la paridad que falta en el discriminante sin perder el color diagonal. No se presupone que una extensión a doce sea consistente.

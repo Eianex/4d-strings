@@ -85,3 +85,7 @@ El primer resultado conjunto debe identificar un estado por su origen, energía,
 ## Antecedentes y alcance
 
 [Permutaciones y corrección de la identificación del gravitón, §5.1](notes/permutation-twist-mechanism.md) · [Energías de campos individuales](notes/prime-intercept-rule.md) · [Aritmética en Lean](lean/FourDStrings/PermutationTwist.lean) · [Energías de vacío, apéndice B, ecuaciones 113–115](https://arxiv.org/pdf/hep-th/0311251#page=21). Las pruebas existentes de las sumas no establecen la dinámica propuesta. La cuenta inversa de la sección 3 es álgebra elemental bajo las hipótesis indicadas, a partir de una pista de Opus sobre los giros.
+
+## Prueba común de los dos repartos 3 + 1
+
+[R8394](notes/astra-four-cycle.md) construye una sola operación en la red madre. Entre cuatro planos marcados distingue uno y en un cuarteto elegido separa el leptón de los tres colores. La prueba física exige conservar el orden seis al reservar ese plano para el espacio. Con la unión estudiada pasa a doce y toda reparación por fases que mantiene el color restaura el cuarteto. Buscar una compensación del signo en los grados internos antes de contar familias. Cuatro dimensiones se eligieron al construir la unión.

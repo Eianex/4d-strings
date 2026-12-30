@@ -1,5 +1,7 @@
 # core-tetra: ¿son el 2 y el 3 un solo grupo?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14480 a R14494. Programa repetido, misma salida. R8391 es de Astra y no está en nuestro registro.
+
 - **Eslabón de la ley:** por dónde entra el 3 en el tercer paso. **Decisión en 4D que cambia:** el camino de las medias vueltas gana un 3 propio, *mover los planos en ronda*, que no necesita ningún ángulo. La ley no gana ninguna frase obligada.
 - **Impuesto:** cuatro planos que se barajan, ninguna pareja especial, una supercarga; y qué parte del grupo guarda cada clase de partícula.
 - **Deducido:** el grupo de 12 operaciones, D = 4, familias de tres en tres si la ronda queda como simetría.

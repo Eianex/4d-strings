@@ -5,6 +5,8 @@
 
 # core-joints2: qué sustituye a J4
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14660 a R14667. **CONDICIÓN, tercera lectura de Astra (suya):** correcto solo si se imponen a la vista un factor común y la separación de los dos lados; la localidad sola no los da. Las polarizaciones de 1.3 y la paridad de 3.1 piden su arreglo. R14661, R14664 y R14665 entran como conjetura. Lo escribe `core-joints3`. Salida guardada en [core_joints2.txt](../data/core_joints2.txt).
+
 ## Una página para el propietario
 
 **Las palabras.** *Portador*: la partícula que lleva una fuerza; el color tiene 8. *Contenido*: el sitio de cada lado de la cuerda, 24 o 12.

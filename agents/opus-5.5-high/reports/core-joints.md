@@ -5,6 +5,8 @@
 
 # core-joints: la junta que Astra encontró abierta
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14580 a R14588, **con las correcciones de `core-joints2`** (sección 6). J4 está retirada: la igualdad de niveles no da la localidad. R14580 y R14583 a R14585 entran como conjetura. Salida guardada en [core_joints.txt](../data/core_joints.txt).
+
 ## Una página para el propietario
 
 **Las palabras.** Una cuerda cerrada tiene dos lados. *Contenido*: cuánto sitio tiene cada lado, 24 o 12. *Portador*: la partícula que lleva una fuerza. El color tiene 8 portadores; la débil, 3.

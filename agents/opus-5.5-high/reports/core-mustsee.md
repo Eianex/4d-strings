@@ -5,6 +5,8 @@
 
 # core-mustsee: lo que un mundo con esta ley tiene que contener
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14540 a R14555. Programa repetido, misma salida. **CORRECCIÓN** (`core-forbid`, R14640 a R14647): las dos frases de la primera página se han cambiado; «encontrar un espín 3/2 elemental tumbaría la ley» pide demostrar que no es compuesto, también en 2.6, 4 y 6; en 2.6, para nuestras fuerzas no hace falta la mano. Ninguna prohibición prueba 26 → 10 → 4.
+
 ## Una página para el propietario
 
 **La pregunta.** Si la ley es cierta, ¿qué hay en el mundo que aún no hemos visto?
@@ -31,9 +33,9 @@
 
 **DEPENDE de la cuerda:** otra carga para toda la materia, octetes de color, monopolos, supercompañeras, tres familias, las masas, la vida del protón.
 
-**La mejor prueba.** *La dimensión solo para la gravedad.* Se busca ahora; el límite está en unas 30 milésimas de milímetro. Verla tumba la ley. No verla no la confirma.
+**La mejor prueba.** *La dimensión solo para la gravedad.* Se busca ahora; el límite está en unas 30 milésimas de milímetro. Ver en la gravedad la escalera de una dimensión escondida de micras tumba que nuestras fuerzas y los quarks sean vibraciones de una cuerda cerrada, floja también por dentro. No verla no confirma nada. *(Frase corregida, R14640 y R14641.)*
 
-**La segunda.** *Un top elemental de espín 3/2.* El LHC lo busca y llega a 1,7 TeV. También la tumbaría.
+**La segunda, que ya no cuenta como prueba.** *Un top de espín 3/2.* El LHC lo busca y llega a 1,7 TeV. En una cuerda cerrada floja, toda vibración de espín 3/2 y carga Q pesa al menos Q × √(α ÷ 2G). Encontrar una más ligera tumba la ley *solo si se demuestra que no es compuesta*, y no sabemos cómo se haría. *(Frase corregida, R14643 y R14645.)*
 
 **Lo que no hay que esperar de la ley.** Ni supercompañeras cerca, ni un número para las masas.
 

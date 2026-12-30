@@ -5,6 +5,8 @@
 
 # core-forbid: intento de romper las dos prohibiciones
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14640 a R14647. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **Primera: «no hay una dimensión que solo sienta la gravedad».** *Aguanta en un régimen, y ya sé dónde cae.*

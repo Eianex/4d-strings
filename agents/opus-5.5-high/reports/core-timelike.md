@@ -7,6 +7,8 @@
 
 # core-timelike: ¿obliga el tiempo a la supersimetría de la superficie?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14600 a R14608. Programa repetido, misma salida. **UN PASO EN REPARACIÓN:** Astra (suyo) no acepta el paso 3 de 1.2 tal como está escrito: que la pareja χχ sobreviva a las proyecciones, a la igualdad de niveles y a la cohomología no está demostrado. R14601, R14602 y R14606 entran como conjetura. Donde este informe dice «forzado», «deducido» o «se cierra», léase así. Lo repara `core-timelike2`.
+
 ## Una página para el propietario
 
 **La pregunta.** Había dos caminos hacia el 24 y el 12, y cada uno ponía una cosa a mano. ¿Sobra alguna?

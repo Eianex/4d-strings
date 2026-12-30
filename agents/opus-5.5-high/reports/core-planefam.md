@@ -1,5 +1,7 @@
 # core-planefam: ¿son las tres familias los tres planos internos?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Con una familia por clase, la ronda y los signos forman un grupo de 12; dividir también por la ronda quita las tres familias (R14484, R14486). El corte de SU(5) de 0911.4905 trata igual los tres planos (R14493).
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14400 a R14409. Programa repetido, misma salida.
 
 - **Eslabón de la ley:** qué camino toma el tercer paso, un tercio de vuelta o dos medias vueltas. **Decisión en 4D que cambia:** ninguna frase nueva entra en la ley; los dos caminos siguen abiertos.

@@ -1,0 +1,6 @@
+weight two channel: N^2/(2c) <= N, so N <= 2c; for c = 3, N <= 6
+j = 2: vacuum alone crosses into weights ['1/6', '1/2', '5/3'] [-0.4429, 0.5176, 0.4429]
+       vacuum + -1.4142 (j = 3) crosses into weights 0 and 1 only
+su(2)^3: all steps hold. su(3) with diagonal even part: 12 ordered pairs
+       of odd elements have an ODD bracket, so that split is not a parity
+spin 1/2 on a side of 12: (D - 2 + N)/16 <= 1/2, N <= 10 - D; in D = 8, N <= 2

@@ -1,5 +1,7 @@
 # core-clocks: ¿cada paso añade la distinción más pequeña que faltaba?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** **PRECISIÓN a R14145:** con un interior abstracto, lo que falta puede no ser una carga (R14544). M1, mirada: todos sus campos con carga nuestra llevan otra (R14552).
+
 > **Nota del 30 de diciembre de 2026, integración 88.** La pregunta de las tres horas o cuatro está cerrada (`core-fourhours`, R14212): los dos se quedan. 4x = 0 supone una hora común a toda la materia y exacta hoy.
 
 > **Nota del 30 de diciembre de 2026, integración 87.** Registrado como R14140 a R14148. Programa repetido, misma salida. *Para leer 2.4:* en la misma tabla, un reloj de seis horas, signo y tercio, tiene 16 soluciones con un solo Higgs si cada clase de partícula lleva su hora. La regla deja fuera el reloj de tres uniforme y solo, no el tercio.

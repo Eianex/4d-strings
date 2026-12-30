@@ -5,6 +5,8 @@
 
 # core-whole: la ley entera, de la gravedad al 4
 
+> **Nota del 31 de diciembre de 2026, integración 90.** **La junta de 2.2 tiene argumento** (`core-joints2`, R14661, R14664 a R14666), registrado como conjetura: cerrada con hipótesis, con una condición más que se está escribiendo. Las pruebas por peso 1/2 y por 3/16 contra 1/8 se retiran. A lo impuesto se añade el encuentro local (R14660); «vale también con dos lados de 12» de 2.3 es falso (R14586).
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14500 a R14508. A mano, sin programa. **LA CADENA NO ESTÁ CERRADA:** Astra (suyo) da por buena la parte de anomalías, pero en 2.2.1 «cuesta 1/2, luego es un fermión libre» no está justificado. R14501 queda como conjetura y el veredicto R14500, como cadena con una junta abierta. La frase necesita además el color equilibrado, solo 3 y 3̄ con mano, y la débil sin romper sin contar parejas espejo. Se trabaja en `core-joints`.
 
 ## Una página para el propietario

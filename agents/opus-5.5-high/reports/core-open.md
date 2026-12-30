@@ -4,6 +4,8 @@
 
 # core-open: revisión de R8501
 
+> **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12600 a R12611. Las tres órdenes repetidas al integrar dan la misma salida. R12604 entra como `symbolic` y R12611 como `conjecture`: es una pregunta abierta.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12600 a R12611, solo propuestas. Rama `opus-5.5-high/core-open`. Leí el enunciado, hice mi demostración y después leí la de `origin-7`. El revisor es de la misma línea y el mismo modelo que el autor: no es una revisión externa. Nivel árbol y supersimetría exacta. Programa: [core_open.py](../scripts/core_open.py), tres órdenes, 15 segundos en total; salida en [core_open.txt](../data/core_open.txt).
 
 ## 1. Una página para el propietario

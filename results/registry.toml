@@ -36765,7 +36765,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-27"
 depends_on = ["R8500"]
-assumptions = ["2026-12-28, integration 36: the test sees one class at a time. In three D = 4 strings that pass it, directions that mix classes open one or two dimensions (R8964, heuristic)", "class by class: directions that mix several classes, as real vacua do, are not covered", "an index above 1 gives no verdict", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 75: confirmed by a second proof of the same line, not an external review (R12604), with two additions: the new direction is a circle or plane DIVIDED BY Z_N, and the other fields are off; a turned left side is not covered by that proof (R12611)", "2026-12-28, integration 36: the test sees one class at a time. In three D = 4 strings that pass it, directions that mix classes open one or two dimensions (R8964, heuristic)", "class by class: directions that mix several classes, as real vacua do, are not covered", "an index above 1 gives no verdict", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r8400_r8573_stored_data_of_integration_29", "agents/opus-5.5-high/scripts/origin7_test.py", "agents/opus-5.5-high/scripts/origin7_growth.py", "agents/opus-5.5-high/reports/origin-7.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64731,7 +64731,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12366"]
-assumptions = ["MASSES NOT ASKED FOR: this set is not shown to be our world", "one equation, of field 260, has two terms that can cancel; coefficients not computed", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 75: with the pair alone it is free to all orders at tree level (R12602); with the 17 values on, only what is said here", "MASSES NOT ASKED FOR: this set is not shown to be our world", "one equation, of field 260, has two terms that can cancel; coefficients not computed", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-close.md", "agents/opus-5.5-high/scripts/core_close.py", "agents/opus-5.5-high/data/core_close.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64803,7 +64803,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12367", "R12086"]
-assumptions = ["2026-12-30, integration 74: the eight-field term of the 27-value point is exactly zero, and the term 110 289 is real but does not hold the pair, since 110 adapts and 186 shifts (R12441, R12442)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 75: with the pair alone it is free to all orders at tree level (R12602); with the 17 values on, only what is said here", "2026-12-30, integration 74: the eight-field term of the 27-value point is exactly zero, and the term 110 289 is real but does not hold the pair, since 110 adapts and 186 shifts (R12441, R12442)", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-close.md", "agents/opus-5.5-high/scripts/core_close.py", "agents/opus-5.5-high/data/core_close.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65563,7 +65563,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12484", "R8501", "R9004"]
-assumptions = ["the end in D = 6 is built for the parent string only (R9004)", "sector (0, 1) not decided, moved by the exchange; sector (3, 0) index 9, the test does not decide (R8503 to R8505)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 75: 'opens two directions' is PROBABLE, not proved: M1 turns the left side too and the proof of R12601 to R12603 does not cover that (R12611); the charges, index and rank stand", "the end in D = 6 is built for the parent string only (R9004)", "sector (0, 1) not decided, moved by the exchange; sector (3, 0) index 9, the test does not decide (R8503 to R8505)", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-hold.md", "agents/opus-5.5-high/scripts/core_hold.py", "agents/opus-5.5-high/data/core_hold.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65611,7 +65611,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12481", "R12485", "R12365", "R12369"]
-assumptions = ["VERDICT", "'can open' is not 'opens'; broken supersymmetry not looked at", "exact supersymmetry, one class at a time", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 75: for M1 the opening is probable, not proved (R12611); for M51, M56 and M60 it is covered class by class (R12604)", "VERDICT", "'can open' is not 'opens'; broken supersymmetry not looked at", "exact supersymmetry, one class at a time", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-hold.md", "agents/opus-5.5-high/scripts/core_hold.py", "agents/opus-5.5-high/data/core_hold.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65973,3 +65973,147 @@ date = "2026-12-30"
 depends_on = ["R12542", "R12543"]
 assumptions = ["VERDICT", "more is loaded on an imposed sentence that was already there", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12600"
+title = "On SU(2) level 1 the half turn of one axis is the reflection of another, and on SU(3) level 1 the third of a turn of the charges is the rotation of a plane: equal series through 24 levels; charges 1/4 + n are the ends of a segment"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["known identities, checked by program to 24 levels", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12601"
+title = "For index 1 and an unturned left side, a string with a zero-charge class (p_i; x) is the quotient by Z_N of a string that contains (p_i; 0) and (0; x); N divides the number of fields of every set of zero charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12600"]
+assumptions = ["by hand", "one class at a time", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12602"
+title = "Switching on that class with D = 0 of the whole group is a torus modulus of the parent, invariant under Z_N: exact at tree level to all orders in the fields of the class"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12601"]
+assumptions = ["by hand", "the other fields are off", "tree level", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12603"
+title = "The size is unbounded iff the lattice of commuting left directions and the right plane has a null vector: its multiples are the tower m_k = k m_1 with m_1 to zero, and without it the difference of lengths keeps every state heavy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12602"]
+assumptions = ["by hand", "index 1, one class, unturned left side", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12604"
+title = "R8501 is confirmed with two additions: the new direction is a circle or plane divided by Z_N, and the other fields are off"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R8501", "R12603"]
+assumptions = ["VERDICT", "same line and same model as the author of R8501: not an external review", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12605"
+title = "M56, pair 289 + 297: N = 2, right plane of level 1 inside D4, the direction is a segment, D = 5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12604", "R12361"]
+assumptions = ["the lattice is checked on the 310 massless fields and 42 charged carriers, not on a full basis", "tree level, exact supersymmetry, other fields off", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12606"
+title = "With that pair on, the 30 fields of charge 1 are 14 massive pairs and 2 eaten ones, with zero sum of the other charges; the 278 fields of charge 0 and 1/2 stay massless at every size"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12605", "R12502"]
+assumptions = ["other fields off", "a test that could have failed", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12607"
+title = "The D = 5 end of the pair of M56 has rank 21, 48 charged carriers and 122 matter multiplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12605"]
+assumptions = ["the charges are not sorted into groups", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12608"
+title = "Each whole step of the tower of the pair of M56 has 8 x (3 + 21 + 48 + 122) = 1552 states, and the steps of pure motion carry no remaining charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12607"]
+assumptions = ["half steps not searched", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12609"
+title = "One net family of M56 lives in the segment and two at its ends: handedness shapes the fifth direction and does not forbid it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12605"]
+assumptions = ["which of the two ends holds each field is not decided", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12610"
+title = "At the 28-value point of M56, 25 values stay massless at any size and solve D = 0 for the other 21 charges; F = 0 at all sizes and the smooth D = 5 end are not shown"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12606", "R12400", "R12441"]
+assumptions = ["the charge count is numerical and exact; the rest is a physical argument", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12611"
+title = "R8501 is not shown for strings with a turned left side such as M1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12601"]
+assumptions = ["OPEN QUESTION: do the left halves of the trio (186, 187, 189) of M1 multiply as currents of order 3?", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-open.md", "agents/opus-5.5-high/scripts/core_open.py", "agents/opus-5.5-high/data/core_open.txt", "notes/e6-transposition-331.md"]

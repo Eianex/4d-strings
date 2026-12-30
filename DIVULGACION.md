@@ -75,10 +75,18 @@ Una cuerda tiene seis direcciones escondidas, muy pequeñas. En la entrada anter
 
 1. En **M56**, dos campos sueltan una dirección: 4 + 1 = 5 dimensiones si se abriera del todo.
 2. En **M60**, tres campos sueltan dos: 4 + 2 = 6.
-3. En **M1**, también tres campos y dos direcciones: 6. Antes decíamos que no, porque un programa calculaba mal una carga. Lo hemos corregido.
+3. En **M1**, también tres campos y dos direcciones: 6. Antes decíamos que no, porque un programa calculaba mal una carga. Lo hemos corregido. Aquí es *probable*: M1 gira de otra manera y la demostración no la cubre.
 4. En **M51** hacen falta dos tríos a la vez: 6.
 
 Así que «cuatro grandes y seis pequeñas» no nos sirve para elegir cuerda. Lo ponemos nosotros.
+
+**¿Qué forma tiene lo que se abre en M56?** No es un círculo. Imagina un círculo y un espejo que lo parte por la mitad: cada punto de arriba es el mismo que el de abajo. Queda **un segmento con dos extremos**.
+
+1. Una familia de partículas vive en todo el segmento: 1.
+2. Las otras dos viven pegadas a los extremos: 1 + 2 = 3 familias.
+3. Un círculo entero mezclaría zurdos y diestros. El segmento no, por el espejo.
+
+Así que ver quarks zurdos no prohíbe una quinta dirección. Lo que nos dice que no es grande es otra cosa: una partícula que se moviera por ella nos parecería una copia más pesada, de masa m, 2m, 3m, 4m… No vemos copias pesadas de los gluones. *Demostrado a mano y comprobado campo a campo, con los demás campos apagados.*
 
 **Hay un techo.** Piensa en una lámpara. En una habitación alumbra bien; si repartes la misma luz entre 25 habitaciones, a cada una le toca 1/25. Con las fuerzas pasa igual: si lo escondido fuera muy grande, nos llegarían muy débiles. Medimos su intensidad y salen, como mucho, unas 25 «habitaciones» del tamaño de la cuerda:
 

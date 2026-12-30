@@ -8,7 +8,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Lo primero, la corrección.** En la entrada anterior escribimos que M56 tenía un punto que pasaba a la vez todas las pruebas de existencia, y avisamos de que estaba en revisión. La revisión ha terminado. Confirma casi todo, pero **no las tres fuerzas**: con las masas que da ese mismo punto no se juntan. M56 sigue siendo la cuerda de trabajo y sigue siendo candidata, no viva.
 
-Son seis informes, casi todos de un autor y un programa. La revisión de M56 usa un segundo programa de esta misma línea; no es una revisión de fuera.
+Son siete informes, casi todos de un autor y un programa. La revisión de M56 usa un segundo programa de esta misma línea; no es una revisión de fuera.
 
 **1. El tercer paso necesita menos (R12520 a R12525).** Decíamos que las cuatro dimensiones salían si las seis direcciones escondidas eran planas y sencillas. No hace falta. Pueden estar curvadas o no tener siquiera forma de espacio. Bajando desde 10, el quark que vemos solo cabe en una:
 
@@ -40,10 +40,19 @@ Ya estaba demostrado en dos resultados nuestros del 27 de diciembre; la condici�
 |---|---|---|
 | M56 | un par de campos | 4 + 1 = 5 |
 | M60 | un trío | 4 + 2 = 6 |
-| M1 | un trío, ya encendido en su equilibrio guardado | 4 + 2 = 6 |
+| M1 | un trío, ya encendido en su equilibrio guardado | 4 + 2 = 6, *probable* |
 | M51 | dos tríos a la vez | 4 + 2 = 6 |
 
-*Exacto para cada grupo de campos por separado; el final con todo encendido es un argumento físico.* Hay dos noticias que matizan esto, y ninguna lo cierra:
+*Exacto para cada grupo de campos por separado; el final con todo encendido es un argumento físico.*
+
+**La regla que usamos para decir «se abre» ya tiene una segunda demostración (R12600 a R12611).** Es de esta misma línea, no una revisión de fuera. Confirma la regla y le añade dos cosas:
+
+- Lo que abre M56 no es un círculo, es **un segmento con dos extremos**. Una familia vive en todo el segmento y las otras dos en los extremos. Por eso ver quarks con mano no prohíbe una quinta dirección.
+- Vale con los demás campos apagados. Que M56 siga abierta en su punto de trabajo es *probable*, no está demostrado.
+
+También rebaja una afirmación: M1 gira los dos lados de la cuerda, y ese caso no lo cubre la demostración. Hubo una prueba que podía fallar: 30 campos de M56 debían volverse pesados al abrirse, repartidos en 14 parejas y 2 sueltos que se comen las fuerzas rotas. Salen esos justos.
+
+Hay dos noticias que matizan esto, y ninguna lo cierra:
 
 - **Un techo (R12540 a R12551).** Una fuerza que se reparte por más sitio llega más débil. Medimos las nuestras y no son tan débiles, así que no hay mucho sitio: si la cuerda interacciona poco, una sola dirección no pasa de unas cien longitudes de cuerda. Es un argumento conocido, de orden de magnitud. Es un techo y no un freno: al crecer por nuestras direcciones libres, las fuerzas no cambian y es la cuerda la que se vuelve intensa.
 - **Un posible muelle en M56 (R12500 a R12509).** Hemos calculado los nueve acoplos que faltaban: valen todos lo mismo que la intensidad de las fuerzas. Si la supersimetría la rompe solo el dilatón, el campo que fija esa intensidad, el par es empujado **hacia dentro**. Pero no conocemos ningún equilibrio de M56 en el que ocurra eso, y con otra manera de romperla el signo se da la vuelta. *Condicional.*
@@ -91,11 +100,11 @@ Los tamaños son órdenes de magnitud. A M1 le pedíamos un Higgs protegido por 
 
 **Una cosa que no cambia.** Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
 
-**Estado.** **M56**, candidata: las fuerzas no se juntan en su punto y una dirección puede abrirse. **M60**, abierta: fallo nuevo en los neutrinos, sin decidir más allá de cuatro campos. **M1**, abierta: un plano puede abrirse. **M51**, en reserva. Ninguna está viva.
+**Estado.** **M56**, candidata: las fuerzas no se juntan en su punto y una dirección puede abrirse. **M60**, abierta: fallo nuevo en los neutrinos, sin decidir más allá de cuatro campos. **M1**, abierta: un plano puede abrirse, probablemente. **M51**, en reserva. Ninguna está viva.
 
 **Qué viene.** Tres cuentas en marcha, sin conclusiones: `core-forces56`, si M56 junta sus fuerzas cuando ninguna masa puede caer a capricho; `core-point51`, si un punto concreto de M51 queda cerrado; y `core-open`. Si la primera dice que no, M56 cae por las fuerzas.
 
-*Registro: 63 resultados nuevos (R12400 a R12410, R12460 a R12471, R12480 a R12491, R12500 a R12509, R12520 a R12525 y R12540 a R12551). Tres antiguos quedan sustituidos: R12088, R12326 y R12448. Detalle técnico: secciones 498 a 503 de `notes/e6-transposition-331.md`.*
+*Registro: 75 resultados nuevos (R12400 a R12410, R12460 a R12471, R12480 a R12491, R12500 a R12509, R12520 a R12525, R12540 a R12551 y R12600 a R12611). Tres antiguos quedan sustituidos: R12088, R12326 y R12448. Detalle técnico: secciones 498 a 504 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (novena entrada) · La ley pierde dos de las cosas que poníamos a mano: que el giro actúe en un solo lado y que cada fuerza entre una sola vez. Lo que sigue a mano, y ahora se ve que no se deduce, es que las direcciones escondidas sigan siendo pequeñas: en M56 puede abrirse una, y nada de lo que sabemos calcular la frena; en M60, un plano. M56 tiene por primera vez un punto que cumple a la vez todas las condiciones de existencia, en revisión, pero su charm pesa casi como el top. En M60 el charm sale ligero, puesto a mano, y fallan el tau y el muon. M1 vuelve a competir
 

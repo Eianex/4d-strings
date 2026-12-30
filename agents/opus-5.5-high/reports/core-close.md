@@ -4,7 +4,7 @@
 
 # core-close: ¿pueden los campos girados abrir una dirección interna?
 
-> **Nota del 30 de diciembre de 2026, integración 75.** La pregunta vale para las cuatro cuerdas: M1 y M51 también se abren con nuestras fuerzas enteras (R12481, R12485, R12489).
+> **Nota del 30 de diciembre de 2026, integración 75.** La pregunta vale para las cuatro cuerdas: M51 también se abre con nuestras fuerzas enteras, y M1 probablemente (R12481, R12485, R12489, R12611). Lo que abre el par de M56 es un segmento (R12605).
 
 > **Nota del 30 de diciembre de 2026, integración 74.** **Corrección** (`core-stop`): en el punto de trabajo el par 289 y 297 ya está encendido y es una dirección libre. El término 110 · 289 del §4 es real pero no frena, y el de ocho campos 4 · 27 · 74 · 106 · 217 · 268 · 289 · 297 es cero exacto (R12441, R12442). Registrado como R12360 a R12373; un autor. R12371 y R12372 son un veredicto y una pregunta abierta.
 

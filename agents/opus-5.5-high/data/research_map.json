@@ -2372,7 +2372,7 @@
     "R10870"
    ],
    "reason": "Resultado: el plano que gira 1/3 puede hacerse grande en M30, M31, M42, M44 y M56, pero como un cono con punta. En M36 y M41, no por los campos mirados. Los planos de 1/6 quedan fijos en todas. En M51 los campos sin girar no mueven nada, pero los girados sí.",
-   "text": "Un plano que gira igual en los dos lados puede ser enorme sin ser un espacio uniforme. En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Si solo gira el lado derecho y no se encienden campos con carga, el movimiento interno más ligero pesa 0,82 veces el primer nivel de la cuerda: no habría dimensiones extra que medir. En M56, con nuestras fuerzas enteras, ese plano se mueve pero no puede crecer; en cambio, dos campos girados abren otra dirección. En M60 puede crecer cada uno de los tres planos. En M51 y en M1, mirados ya los campos girados, un trío abre un plano. Falta mirarlos en M43."
+   "text": "Un plano que gira igual en los dos lados puede ser enorme sin ser un espacio uniforme. En M43 hay una sola dirección, y por sí sola no lleva a tamaño infinito. Si solo gira el lado derecho y no se encienden campos con carga, el movimiento interno más ligero pesa 0,82 veces el primer nivel de la cuerda: no habría dimensiones extra que medir. En M56, con nuestras fuerzas enteras, ese plano se mueve pero no puede crecer; en cambio, dos campos girados abren otra dirección. En M60 puede crecer cada uno de los tres planos. En M51 y en M1, mirados ya los campos girados, un trío puede abrir un plano; en M1 es solo probable. Falta mirarlos en M43."
   },
   {
    "id": "leyfuerzas",
@@ -5408,9 +5408,11 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "¿Puede abrirse una dirección escondida de M56?",
-   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; encendido ya en el punto de trabajo; solo lo sujeta un vacío supuesto",
+   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; encendido ya en el punto de trabajo; solo lo sujeta un vacío supuesto; lo que se abre es un segmento",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-open.md",
+    "R12604-R12610",
     "agents/opus-5.5-high/reports/core-push.md",
     "R12500-R12509",
     "agents/opus-5.5-high/reports/core-stop.md",
@@ -5428,7 +5430,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: sí puede, con el color, la fuerza débil, la hipercarga y la paridad del protón enteros. En el punto de trabajo mide 1,2 veces la cuerda y solo la obliga a quedarse ahí una rotura de la supersimetría que se supone, no que se haya encontrado.",
-   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el punto de trabajo, de 28 valores, el par ya está encendido; el término que parecía ir en contra se acomoda, y hasta siete campos no hay freno. La cuenta es fiable hasta 1,5 veces el tamaño de la cuerda. Calculados los nueve acoplos, la supersimetría rota lo empuja hacia dentro si la rompe solo el dilatón y con energía cero, un vacío que no se ha encontrado; si más de 0,59 de la rotura viene de los planos de 1/6, el signo cambia. La cuerda de cinco dimensiones del final no se ha construido. Clase por clase, exacto; con todo encendido, argumento físico."
+   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el punto de trabajo, de 28 valores, el par ya está encendido; el término que parecía ir en contra se acomoda, y hasta siete campos no hay freno. La cuenta es fiable hasta 1,5 veces el tamaño de la cuerda. Calculados los nueve acoplos, la supersimetría rota lo empuja hacia dentro si la rompe solo el dilatón y con energía cero, un vacío que no se ha encontrado; si más de 0,59 de la rotura viene de los planos de 1/6, el signo cambia. Lo que se abre es un segmento con dos extremos: una familia vive en todo él y dos en los extremos, así que la mano de los quarks no lo prohíbe. De la cuerda de cinco dimensiones del final se conocen sus fuerzas y su materia contadas, no ordenadas. Clase por clase, exacto; con todo encendido, argumento físico."
   },
   {
    "id": "m56j27",
@@ -6879,10 +6881,13 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12480-R12491",
+    "agents/opus-5.5-high/reports/core-open.md",
+    "R12600-R12604",
+    "R12611",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: ninguna mantiene sus seis pequeñas por sí sola con la supersimetría exacta.",
-   "text": "Para abrir un plano hace falta un grupo de campos cuyas cargas sumen cero. Los hay en las cuatro. Es una cuenta clase por clase, sin el resto de campos encendidos, y no demuestra que toda cuerda tenga una salida. Lo que las sujete tiene que venir de cómo se rompe la supersimetría."
+   "text": "Para abrir un plano hace falta un grupo de campos cuyas cargas sumen cero. Los hay en las cuatro. La regla que lo decide tiene ya dos demostraciones de esta línea; en M1, que gira los dos lados, la apertura es solo probable. Es una cuenta clase por clase, sin el resto de campos encendidos, y no demuestra que toda cuerda tenga una salida. Lo que las sujete tiene que venir de cómo se rompe la supersimetría."
   },
   {
    "id": "m1abre",
@@ -6896,10 +6901,12 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12484-R12488",
+    "agents/opus-5.5-high/reports/core-open.md",
+    "R12611",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: sí puede, con nuestras fuerzas enteras. Serían seis dimensiones.",
-   "text": "Corregido: M1 tiene 131 campos neutros y no 43, porque la hipercarga estaba mal normalizada en esa cuenta. Con la buena aparecen dos tríos que hacen de tamaño de un plano. En el equilibrio de 35 valores uno de ellos está encendido y puede crecer un buen trecho; más allá mandan términos con números sorteados."
+   "reason": "Abierta: probablemente sí, con nuestras fuerzas enteras. Serían seis dimensiones.",
+   "text": "La demostración general no cubre a M1, porque también gira el lado de las cargas. Corregido: M1 tiene 131 campos neutros y no 43, porque la hipercarga estaba mal normalizada en esa cuenta. Con la buena aparecen dos tríos que hacen de tamaño de un plano. En el equilibrio de 35 valores uno de ellos está encendido y puede crecer un buen trecho; más allá mandan términos con números sorteados."
   },
   {
    "id": "m51abre",
@@ -19183,7 +19190,7 @@
     "R6892",
     "R6895-R6897"
    ],
-   "reason": "Abierto, y rival de M56 y M60: gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos completos mirados no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; pero allí el Higgs era ligero por una simetría. Con la misma prueba de neutrinos, 15 de esos 80 la pasan. Un plano puede abrirse.",
+   "reason": "Abierto, y rival de M56 y M60: gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos completos mirados no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; pero allí el Higgs era ligero por una simetría. Con la misma prueba de neutrinos, 15 de esos 80 la pasan. Un plano puede abrirse, probablemente.",
    "text": "Código 551D40AD725A. Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Fue candidato hasta el 29 de diciembre. Lo decide una cuenta de cargas, no un punto, así que mover el equilibrio no lo arregla; quedan conjuntos sin recorrer. Fuerzas y protón juntos fallan en 8 casos de 8. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos. Al principio se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. No está demostrado si sus planos internos pueden crecer, como los de T3. La dirección pendiente no es el tamaño de un plano corriente y no lleva a ocho ni a diez dimensiones; contra seis solo hay un argumento físico. Subió a candidato el 27 de diciembre por un equilibrio resuelto y materia sin nada de más en el mismo punto: un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar."
   },
   {

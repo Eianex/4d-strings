@@ -1,5 +1,7 @@
 # ORIGIN 7: ¿hay cuerdas cuyas cuatro dimensiones no se pueden deshacer?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** **R8501 confirmada** por otra demostración de esta línea (R12601 a R12604), con dos precisiones: lo que se abre es un círculo o plano *dividido por el giro de orden N*, y los demás campos están apagados. No cubre cuerdas que giran la izquierda (R12611).
+
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8500 a R8512, solo propuestas. Continúa [origin-6.md](origin-6.md). Un autor, sin revisar. Todo es a nivel de perturbaciones: **estar aislado no es una elección dinámica de D = 4.**
 
 ## Resultado

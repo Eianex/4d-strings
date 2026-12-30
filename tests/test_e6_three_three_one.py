@@ -8802,6 +8802,14 @@ def test_r12400_r12525_stored_data_of_integration_75() -> None:
     step = re.search(r"\(40, \[(.*?)\].*?exact', (\S+)\)", hold)
     assert step and float(step[2]) < 1 and min(map(float, step[1].split(","))) > 1.5  # R12487
 
+    # R12605 to R12608, from the charges: M56 along the pair 289, 297, and one step of the tower
+    pair = p[289]
+    assert np.abs(p[289] + p[297]).max() < 1e-9 and abs(pair @ gram @ pair - 2) < 1e-9
+    along = np.abs(p @ gram @ pair)
+    count = [int((np.abs(along - x) < 1e-9).sum()) for x in (0, 0.5, 1, 2)]
+    assert count == [130, 148, 30, 2] and 30 == 2 * 14 + 2 and sum(count) == 310
+    assert "1552 states" in (data / "core_open.txt").read_text() and 8 * (3 + 21 + 48 + 122) == 1552
+
     # R12520, R12525: spin signs; the antiparticle flips all of them
     table = {}
     for dim in range(3, 11):

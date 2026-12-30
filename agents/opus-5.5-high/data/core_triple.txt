@@ -1,0 +1,95 @@
+--- lines
+two-line classes 1829 ; triples (A, B; C modulo A, B and sign) 184490 247 s
+forces: {'A1': 67755, 'A1+A1': 30845, '': 29661, 'A1+A1+A1+A1': 21937, 'A1+A2': 11782, 'A2': 10312, 'A1+A1+A1+A1+A1': 2614, 'A1+A1+A1': 2457, 'A1+A1+A1+A2': 1900, 'A1+A1+A2': 1590, 'A1+A1+A1+A1+A1+A1+A1': 986, 'A2+A2': 956, 'A1+A1+A1+A1+A2': 590, 'A1+A1+A3': 552, 'A1+A3': 265, 'A1+A1+A1+A3': 186, 'A1+A1+A1+A4': 102}
+with SU(3) and SU(2) as factors: 15862 ; with SU(3) x SU(2) only inside larger ones: 2061
+--- classes
+keep candidates 15862 ; classes 17
+   A1+A1+A1+A1+A2 Weyl fermions 272 scalars 414 ; copies in the list 295 ; different spectra among 12 of them: 1
+   A1+A1+A1+A1+A2 Weyl fermions 224 scalars 414 ; copies in the list 295 ; different spectra among 12 of them: 1
+   A1+A1+A2 Weyl fermions 256 scalars 390 ; copies in the list 329 ; different spectra among 12 of them: 1
+   A1+A1+A2 Weyl fermions 304 scalars 390 ; copies in the list 457 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 248 scalars 378 ; copies in the list 469 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 469 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 642 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 642 ; different spectra among 12 of them: 1
+   A1+A1+A2 Weyl fermions 304 scalars 390 ; copies in the list 804 ; different spectra among 12 of them: 1
+   A1+A1+A1+A2 Weyl fermions 312 scalars 402 ; copies in the list 888 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 248 scalars 378 ; copies in the list 1006 ; different spectra among 12 of them: 1
+   A1+A1+A1+A2 Weyl fermions 240 scalars 402 ; copies in the list 1012 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 296 scalars 378 ; copies in the list 1340 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 296 scalars 378 ; copies in the list 1536 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 1693 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 1693 ; different spectra among 12 of them: 1
+   A1+A2 Weyl fermions 224 scalars 378 ; copies in the list 2292 ; different spectra among 12 of them: 1
+large candidates 2061 ; classes 7
+   A1+A1+A1+A4 Weyl fermions 224 scalars 486 ; copies in the list 102 ; different spectra among 12 of them: 1
+   A1+A1+A1+A3 Weyl fermions 336 scalars 438 ; copies in the list 186 ; different spectra among 12 of them: 1
+   A1+A3 Weyl fermions 320 scalars 414 ; copies in the list 265 ; different spectra among 12 of them: 1
+   A1+A1+A3 Weyl fermions 328 scalars 426 ; copies in the list 276 ; different spectra among 12 of them: 1
+   A1+A1+A3 Weyl fermions 256 scalars 426 ; copies in the list 276 ; different spectra among 12 of them: 1
+   A2+A2 Weyl fermions 312 scalars 402 ; copies in the list 292 ; different spectra among 12 of them: 1
+   A2+A2 Weyl fermions 240 scalars 402 ; copies in the list 664 ; different spectra among 12 of them: 1
+--- blocked
+places (class, colour, weak): {('one', 'other'): 114, ('one', 'three net Q'): 70, ('two', 'three net Q'): 202, ('two', 'other'): 921, ('three', 'other'): 27, ('three', 'three net Q'): 3}
+lines | verdict, charges without anomaly that no such scalar feels, how many act on net quarks, how: places, classes
+   one  blocked | 1 1 0 on Q, + on one kind of light antiquark, - on the other : 2 2
+   one  blocked | 1 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 12 4
+   one  blocked | 2 1 0 on Q, + on one kind of light antiquark, - on the other : 2 2
+   one  blocked | 2 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 4 4
+   one  blocked | 3 1 0 on Q, + on one kind of light antiquark, - on the other : 2 1
+   one  open | 0 0  : 38 16
+   one  open | 1 0  : 10 6
+   three  blocked | 3 1 0 on Q, + on one kind of light antiquark, - on the other : 2 2
+   three  blocked | 3 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 1 1
+   two  blocked | 1 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 48 16
+   two  blocked | 2 1 0 on Q, + on one kind of light antiquark, - on the other : 15 10
+   two  blocked | 2 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 20 20
+   two  blocked | 2 2  : 5 5
+   two  blocked | 3 1 1 on Q, -1 on every light antiquark (baryon number on quarks) : 30 30
+   two  open | 0 0  : 18 9
+   two  open | 1 0  : 10 10
+   two  open | 2 0  : 12 6
+   two k_Y = 5/3 found by core-hyper blocked | 1 1 0 on Q, + on one kind of light antiquark, - on the other : 13 13
+   two k_Y = 5/3 found by core-hyper blocked | 3 1 0 on Q, + on one kind of light antiquark, - on the other : 31 31
+--- five
+   class 3 ['A2', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed False ; readings 0 k_Y [] ; search complete True
+   class 3 ['A2', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed True ; readings 0 k_Y [] ; search complete True
+   class 8 ['A2', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed False ; readings 0 k_Y [] ; search complete True
+   class 8 ['A2', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed True ; readings 0 k_Y [] ; search complete True
+   class 9 ['A2', 'A1', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed False ; readings 0 k_Y [] ; search complete True
+   class 9 ['A2', 'A1', 'A1', 'A1'] net Q -3 ; Y inside hidden forces allowed True ; readings 0 k_Y [] ; search complete True
+--- big
+   A1+A1+A1+A4 {None: 40}
+   A1+A1+A1+A3 {None: 12}
+   A1+A3 {'open': 4}
+   A1+A1+A3 {'blocked': 8}
+   A1+A1+A3 {None: 8}
+   A2+A2 {None: 6}
+   A2+A2 {None: 6}
+three lines, colour and weak force inside larger forces, places: {None: 72, 'open': 4, 'blocked': 8}
+--- hidden
+   1058 readings blocked for any Y 
+   9960 readings some extra charge left 
+   32 readings ('no extra charge left', 'k_Y', 1.6667, '; left with D = 0', 1) [2, 6]
+   6 readings ('no extra charge left', 'k_Y', 1.6667, '; left with D = 0', 3) [27]
+   16 readings ('no extra charge left', 'k_Y', 1.6667, '; left with D = 0', 5) [10, 14, 25, 34]
+   32 readings ('no extra charge left', 'k_Y', 1.6667, '; left with D = 0', 6) [2, 6]
+   16 readings ('no extra charge left', 'k_Y', 1.6667, '; left with D = 0', 9) [10, 14, 25, 34]
+--- best
+forces ['A3', 'A2', 'A1', 'A1', 'A1'] ; 3 x line [[-1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [-1.0, -1.0, 0.0, 0.0, 0.0, 1.0, 0.0, -1.0]] ; 6Y [-1.5, 1.5, -1.5, -1.5, -1.5, -1.5, -1.5, 1.5, 0.0, 0.0, -2.0, -2.0, -2.0, 0.0, 0.0, 0.0] ; k_Y 1.6666666666666663 ; T.Y -3.07883348445633e-13 ; smallest P^2 of the sign sector with winding {(1,): 1.6667, (2,): 1.6667}
+   fermions 3 x (00|0)_-1; 78 x (00|0)_-0.5; 179 x (00|0)_0; 78 x (00|0)_0.5; 3 x (00|1)_-0.5; 26 x (00|1)_0; 6 x (00|1)_0.5; 3 x (01|0)_-0.333; 3 x (01|0)_0.667; 1 x (01|1)_0.167; 4 x (10|1)_-0.167
+   scalars (both signs) 63 x (00|0)_-0.5; 216 x (00|0)_0; 63 x (00|0)_0.5; 6 x (00|1)_-0.5; 6 x (00|1)_0.5; 3 x (01|0)_-0.333; 15 x (01|0)_0.167; 15 x (10|0)_-0.167; 3 x (10|0)_0.333
+   first-order terms up, down, electron [9, 9, 0]
+   fractional fermions that first-order terms can make heavy at most, of (164, 208)
+   fields all neutral 18 ; extra charges left 0 ; hidden forces left none
+   fields of D = 0 15 ; extra charges left 1 ; hidden forces left A2
+   the last charge, in units where the fields that break it have -1: [(-1.0, 3), (0.0, 15)] ; hidden charges of those fields [[1, 0, -1, 1, 0, -1], [-1, 1, 1, 0, -1, 0], [0, -1, 0, -1, 1, 1]]
+   k_Y / k_2 that the couplings admit with its own matter, masses from 1 TeV up [('5e+16', (0.05, 2.3)), ('1e+17', (0.05, 2.2)), ('2e+17', (0.05, 2.15)), ('5e+17', (0.05, 2.1)), ('1e+18', (0.05, 2.0))] ; from 1e10 GeV up [('5e+16', (0.05, 1.65)), ('1e+17', (0.05, 1.6)), ('2e+17', (0.05, 1.55)), ('5e+17', (0.05, 1.5)), ('1e+18', (0.05, 1.45))]
+--- second
+sectors 1 and 5, phases of zeta (one per fixed point: level matching already fixes them): [(1, 6), (5, 6)]
+vacuum phases tried: 9 x 512 ; free of anomalies: [((0, 6, 0), (0, 0, 0, 0, 0, 0, 0, 0, 0))]
+   fer 456 456 equal, sector by sector and charge by charge: True
+   sca 474 474 equal, sector by sector and charge by charge: True
+--- mass
+   fields all neutral: {'Q': '4 and 1 opposite, 1 pairs heavy', 'L': '3 and 6 opposite, 3 pairs heavy', 'doublets of charge 1/2': '26 and 26 opposite, 14 pairs heavy', 'singlets of charge 1/2': '78 and 78 opposite, 68 pairs heavy'}
+   fields of D = 0: {'Q': '4 and 1 opposite, 1 pairs heavy', 'L': '3 and 6 opposite, 0 pairs heavy', 'doublets of charge 1/2': '26 and 26 opposite, 14 pairs heavy', 'singlets of charge 1/2': '78 and 78 opposite, 68 pairs heavy'}

@@ -9704,3 +9704,84 @@ def test_r13360_r13470_integration_82() -> None:
         assert min(n / (2 * r) - 3 * n**2 * a * 25 / (n * r**n) for r in grid) < 0  # not if strong
     least = min(a * log(r) + 0.457 / r for r in grid)
     assert abs(least - a * (1 + log(0.457 / a))) < 1e-4 and 0.13 < least < 0.14
+
+
+def test_r13300_r13569_integration_83() -> None:
+    """Integration 83: M1 at ten fields, one ruler for the proton, colour and light bodies by D."""
+    from math import exp, log, pi, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    ideal = json.loads((data / "core_m1ideal.json").read_text())
+    proton = json.loads((data / "core_proton.json").read_text())
+
+    # R13302, R13303, R13306, R13307: classes outside the ideal and the ten-field averages
+    done = [c for c in ideal["five"].values() if "sigma" in c]
+    good = [c for c in done if c["outside"] < 0.01]
+    assert (len(done), len(good)) == (17, 3)
+    assert min(c["sigma"] for c in done if c not in good) > 300
+    same_sign = next(c for c in done if "10.1 58.0 68.0 111.0 119.0" in c["products"])
+    assert abs(same_sign["mu"][0][0] / same_sign["mu"][1][0] - 1) < 0.01  # F(94.1) asks -1
+
+    def mean(tags, symmetry):
+        runs = [x[:2] for k, x in ideal["ten"].items() if k.split()[0] in tags]
+        w = [e**-2 for _, e in runs]
+        value = sum(v * q for (v, _), q in zip(runs, w, strict=True)) / sum(w)
+        return len(runs), value / symmetry, sum(w) ** -0.5 / symmetry
+
+    n, b, err = mean(("B", "B1", "B18"), 1)
+    assert n == 24 and abs(b + 0.221) < 0.002 and abs(b) > 10 * err  # a vacuum needs 0
+    n, a, err = mean(("A",), 2)
+    assert n == 8 and abs(a - 0.103) < 0.002 and abs(a - 0.119) < 3 * err
+
+    # R13420 to R13423, R13426: least m_S from the largest stored coupling, gauginos at 3 TeV
+    planck, limit, ceiling = 1.12 * 1.217e18, 3.0e-32, 1.5e8
+
+    def floors(point):
+        k = [max(d["7"][x] for x in ("uude", "QQQL")) for d in proton[point]["draws"]]
+        return [sqrt(x * 3000 / (planck * limit * 16 * pi**2)) for x in (min(k), max(k))]
+
+    asked = {
+        "M56, 28 values": (4.9e6, 6.5e6),
+        "M61, 38 values": (1.8e7, 4.4e7),
+        "M61, 38 values, masses to 8": (2.4e8, 3.5e8),
+        "M62, point 1": (2.4e8, 7.7e8),
+        "M1, 37 values": (1.1e9, 4.0e9),
+        "M1, 37 values, masses to 8": (3.3e7, 4.7e7),
+        "M1, P2": (2.1e10, 2.2e10),
+    }
+    for point, pair in asked.items():
+        assert all(abs(x / y - 1) < 0.06 for x, y in zip(floors(point), pair, strict=True)), point
+    assert floors("M61, 38 values")[1] < ceiling < floors("M61, 38 values, masses to 8")[0]
+
+    # R13521 to R13524: where colour becomes strong; string length 1
+    def strong(dim, a, b):  # ln of the distance, None if never
+        e = 4 - dim
+        if e == 0:
+            return 2 * pi / (b * a)
+        x = 1 + 2 * pi * e / (b * a)
+        return log(x) / e if x > 0 else None
+
+    assert exp(-strong(4, 1 / 50, 7)) < 1e-19 and exp(-strong(3, 1 / 50, 7)) > 0.01
+    assert all(strong(d, 1 / 25, 7) is None for d in range(5, 11))
+    assert 22 < 2 * pi / 7 * 25 < 23
+    assert abs(log(1e10) / (2 * pi) - 3.67) < 0.01
+    assert abs(4.329 * 0.5530 * 2 * pi - 15) < 0.1  # lattice, D = 3
+    up = 1 / 0.118 + 7 / (2 * pi) * log(1e18 / 91.19)  # six quarks all the way: a little low
+    assert 49 < up < 50.5
+    assert abs(4 / 7 * log(3e17 / 3000) - 18.5) < 0.5
+
+    # R13526, R13527: escape in D = 2, for six and 17 quarks; seen ratio 4e-3
+    ratio = {n: (1e-18) ** (8 / (3 * (3 + n))) for n in (6, 17)}
+    assert ratio[6] < 1e-5 and 3e-3 < ratio[17] < 5e-3
+    assert abs(sqrt(2 * 0.04 / pi) - 0.16) < 0.001
+
+    # R13542, R13543: 42 states (three families); the bound falls about as states^(-1/dim)
+    one_sign = {5: (0.0578, 2), 6: (0.0408, 4), 7: (0.0285, 4)}
+    for dim, (top, states) in one_sign.items():
+        many = top * (42 / states) ** (-1 / dim)
+        assert many < 1 / 25 < 2 * many  # one sign is not enough, both signs are
+
+    # R13566: colour against Casimir on a circle, 16 gluon states, 1/alpha = 25
+    casimir = 16 * 0.0788 / (2 * pi) ** 4
+    assert 1e-36 < exp(-8 * pi * 25 / 7) / casimir < 2e-36

@@ -7,6 +7,8 @@
 
 # core-closed: ¿hace falta decir «cerrada»?
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14840 a R14847. Programa repetido, misma salida. La pregunta abierta R14846 entra como conjetura, a falta de otra etiqueta. R14842 sustituye a R13024; R13026 no sube de etiqueta.
+
 ## Una página para el propietario
 
 **La pregunta.** Con cuerdas abiertas, de extremos sueltos, alguien puede escribir un mundo de 8 dimensiones con nuestros quarks. ¿Es un mundo de verdad?

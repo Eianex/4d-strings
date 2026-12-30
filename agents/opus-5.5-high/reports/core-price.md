@@ -5,6 +5,8 @@
 
 # core-price: qué propiedad es el tercer paso
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14740 a R14754. Los dos programas repetidos, misma salida. R14748 entra corregido: el paso 3a es «materia de una mano», y los tres planos son un caso (R14786). R14741 sustituye a R14684.
+
 ## Una página para el propietario
 
 **La pregunta.** Un quark paga 1/6 si la cuerda tiene por dentro una *carga común* que vale un número entero en las fuerzas y en el Higgs. ¿Qué significa eso físicamente?

@@ -5,6 +5,8 @@
 
 # core-best: ¿qué cuerda guardamos si solo podemos guardar una?
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14800 a R14805. Etiquetas e identidad repetidas en M1, M61 y M62, misma salida; los recuentos de orden 4 son de un programa que no se guardó.
+
 ## Una página para el propietario
 
 **Respuesta: M1.** Provisional. No reproduce ninguna medida sin elegirla, y su equilibrio no está cerrado.

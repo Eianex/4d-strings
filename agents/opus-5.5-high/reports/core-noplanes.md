@@ -5,6 +5,8 @@
 
 # core-noplanes: ¿cuesta 1/6 la materia si no hay planos?
 
+> **Nota del 31 de diciembre de 2026, integración 91.** **R14684 está sustituida por R14741**, con otra prueba e hipótesis escritas ([core-price](core-price.md)). La cuerda B se mantiene con otro programa: basta radio² ≥ 8 α′, y con radio₄² < 2 α′ tiene taquión.
+
 > **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14680 a R14687. Programa repetido, misma salida. **HUECO (Astra, suyo) en el paso 3 de la sección 5:** que exp(3iH) empareje las dos manos no está demostrado. R14684 entra como conjetura; lo repara `core-price`. La cuerda B pasa una comprobación mínima suya; faltan la subida a espinores y el índice. Con la A basta para el veredicto.
 
 ## Una página para el propietario

@@ -5,6 +5,8 @@
 
 # core-joints3: de los quarks al 4, en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Lista en vigor: [core-law](core-law.md). **P4 se deduce en la clase covariante (R14782) y sigue impuesta fuera.** Que el quark sea una vibración hace falta también para el tope 10. El caso b > 0 existe: lo realiza una garganta con SU(16) (R14766).
+
 > **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14700 a R14711. Primera salida guardada en [core_joints3.txt](../data/core_joints3.txt). El repaso final no lo ha leído nadie más.
 
 ## Una página para el propietario

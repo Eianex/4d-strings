@@ -5,6 +5,8 @@
 
 # core-review12: segunda lectura de tres resultados
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14620 a R14627. Al integrar se ha repetido solo `signs`, misma salida; de las lecturas se ha leído la salida guardada.
+
 ## Una página para el propietario
 
 **1. Las 70 cuerdas parecidas a M56. *Los números aguantan; la frase no.***

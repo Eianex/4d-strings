@@ -5,6 +5,8 @@
 
 # core-lightroad: el camino corto al 4
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14860 a R14869. Programa repetido, misma salida. **Segundo camino, a medias:** la mano es exacta y el protón, una estimación. Se está atacando (`core-nobind`). No es la frase principal y no sustituye a la prueba de [core-law](core-law.md).
+
 ## Una página para el propietario
 
 **Dos hechos que se ven.**

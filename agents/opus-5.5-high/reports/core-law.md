@@ -5,6 +5,8 @@
 
 # core-law: la ley 26 → 10 → 4 en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14780 a R14791. Programa repetido, misma salida. R14780 y R14781 entran como heurístico: la primera descansa en veredictos y la segunda en R14606, que sigue en conjetura. **DESAJUSTE con [core-review13](core-review13.md):** allí «linealmente» no hace falta para el paso 1 ni para sus topes (R14821, R14822); aquí se usa además en D = 8, en P4 y en 3′. Se queda en la lista hasta comparar. El paso 1 pide D ≥ 4, no D ≥ 3 (R14824); el 3 y el 2 caen por F2, sin usarlo.
+
 ## Una página para el propietario
 
 **La ley, en cuatro líneas.**
@@ -250,7 +252,8 @@ El 1/8 interior de core-joints3 y el 9/24 de core-noplanes son la misma regla. *
 |---|---|
 | Paso 1: igualdad del estado de prueba (1.5 C1) | Astra: confirmada, la versión fuerte es suya; misma línea, con otro programa (core-attack) |
 | Paso 1: 1.5 C4 | Astra pidió precisarla; la versión nueva, sin leer |
-| Paso 1: 1.3, 1.4, 1.5 A, B y D, 1.6 | *nadie todavía;* core-review13 las tiene asignadas |
+| Paso 1: 1.3, 1.4, 1.5 A, B y D, 1.6 | misma línea: core-review13, aguantan (añadido el 31 de diciembre) |
+| Paso 1 sin «linealmente» (core-review13, 3.2) | Astra: la cuenta de pesos aguanta, *para el paso 1* y con las hipótesis de su nota (añadido el 31 de diciembre) |
 | Dos clases de lado, por el camino antiguo (R14463) | misma línea y Astra |
 | 10, 6, 2 e impares | misma línea; Astra de acuerdo |
 | Lemas 1 y 2, paridad, no mezcla, *con P4 impuesta* | Astra: correctos |

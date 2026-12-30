@@ -7,6 +7,8 @@
 
 # core-review13: segunda lectura del paso 1
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14820 a R14826. Programa repetido, misma salida. R14726 no sube de etiqueta: la prueba nueva es R14821 y R14822. **Lectura de Astra (suya) de la sección 3.2:** la cuenta de pesos aguanta y no ve fallo en quitar «linealmente» *para el paso 1*, con estas hipótesis explícitas: Q es un polinomio en orden normal, sin inversos; la base de reglas es independiente; Q sin b es c por la regla, salvo derivadas totales; fantasmas habituales, sin reducibilidad. Para justificar que los coeficientes cúbicos son la acción real de Φ: proyectar Q² sobre c_Φ c_H H sin derivadas, con H = Φ, G o T. El peso total 1 + h_H y el peso de materia h_H dejan m + n ≤ 1. *Precisión suya a esa cota:* se proyecta sobre el primario independiente, módulo descendientes. Si m + n ≥ 2, a la materia le queda peso h_H − 1 como mucho: para Φ, solo la identidad; para G, 1/2 o menos, y no hay η; para T, 1 o menos, solo la identidad o una corriente y sus derivadas (∂Φ no da T). No basta con invocar el polo simple antes de separar las contracciones múltiples. La cuenta central de 3.2 no lo necesita. Astra no ha repetido el resto de la cadena.
+
 ## Una página para el propietario
 
 **Veredicto: el paso 1 aguanta.** He rehecho cada paso antes de leer su prueba. No cae ninguno.

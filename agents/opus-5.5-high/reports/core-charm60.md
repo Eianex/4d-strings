@@ -4,6 +4,8 @@
 
 # core-charm60: ¿puede M60 sustituir a M56?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** En Azc tres leptones ligeros se unen a campos neutros sin masa hasta cuatro campos; dos o tres neutrinos pesarían unos 115 GeV (R12465, R12466). Más allá no está decidido (R12468). «Las tres fuerzas» de Azc usa cada masa libre hasta m_S: no se ha rehecho con un suelo (R12407).
+
 > **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12260 a R12274; un autor. En el mapa M56 es candidata, no viva. El trío S′ · S · V que hace de tamaño de un plano (R12369) está encendido también en Azc, visto en los valores guardados. Los puntos son dos y sus vecinos: «falla el tau» se dice de ellos, no de la cuerda. El siguiente paso propuesto es un ajuste de masas y queda aparcado.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-77. IDs R12260 a R12274, solo propuestas. Rama `opus-5.5-high/core-charm60`. Un autor, sin revisar, nivel árbol y con supersimetría. Programa: [core_charm60.py](../scripts/core_charm60.py). Salidas: [core_charm60.txt](../data/core_charm60.txt) y [core_charm60.json](../data/core_charm60.json).

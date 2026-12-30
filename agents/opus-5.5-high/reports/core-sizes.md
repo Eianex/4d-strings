@@ -4,6 +4,8 @@
 
 # core-sizes: qué direcciones conservan un tamaño después del giro
 
+> **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN.** «M51 es la más rígida de las cuatro» es falso si se cuentan los campos girados: dos tríos a la vez abren dos direcciones, D = 6, con nuestras fuerzas enteras (R12481). M1 también se abre (R12485).
+
 > **Nota del 30 de diciembre de 2026, integración 74.** La pregunta del §10 tiene respuesta clase por clase para M56: un par de campos girados abre una dirección (R12365). Para M43 y M51 sigue abierta, así que no se puede decir que M51 sea la más rígida: se sabe solo para sus campos sin girar. La cuenta de supercargas de R12202 no cubre esa apertura.
 
 > **Nota del 30 de diciembre de 2026, integración 73.** «Solo a la derecha» no se deduce de la materia con mano: es una elección aparte (R12280). En §4, el campo 25 no solo está apagado: F lo prohíbe en las 192 paridades buenas, así que el plano de 1/3 de M56 queda cerrado en la clase sin girar con nuestras fuerzas enteras (R12327).

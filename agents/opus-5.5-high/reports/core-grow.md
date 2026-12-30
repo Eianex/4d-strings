@@ -4,6 +4,8 @@
 
 # core-grow: ¿puede crecer el plano de 1/3 de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** El signo que R12326 dejó abierto es positivo bajo sus mismas hipótesis, de +0,16 a +0,42 (R12508).
+
 > **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** «M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras» vale solo para los campos sin girar. Dos campos girados de cargas opuestas, 289 y 297, abren otra dirección con nuestras fuerzas y la paridad del protón enteras: D = 5 (R12365 a R12367, `core-close`). La pregunta del §9, solo sobre el plano de 1/3, se quedaba corta.
 
 > **Nota del 30 de diciembre de 2026, integración 73.** Los resultados están registrados. El cierre firme (R12327) no usa la supersimetría rota; los signos de §3 sí, y suponen un vacío que no se ha hallado. Vale solo para M56 y solo para los campos sin girar.

@@ -8702,7 +8702,7 @@ def test_r12080_r12431_stored_data_of_integration_74():
 
 
 def test_r12440_r12451_stored_data_of_core_stop() -> None:
-    """The steps of the pair 289, 297 of M56 as stored, and the size formula by its own arithmetic."""
+    """The steps of the pair 289, 297 of M56 as stored, and the size formula apart."""
     import math
     import re
     from pathlib import Path
@@ -8724,3 +8724,129 @@ def test_r12440_r12451_stored_data_of_core_stop() -> None:
             assert abs(math.exp(2 * v) / float(size) - 1) < 0.03
         assert float(x110) < 2.2
     assert min(float(r[0]) for r in rows) <= 0.001 and max(float(r[0]) for r in rows) >= 300
+
+
+def test_r12400_r12525_stored_data_of_integration_75() -> None:
+    """Integration 75: the point of M56 again, neutral fields of M1, D = 4 for any interior."""
+    import math
+    import re
+    from itertools import product
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    # R12400: D = 0 of the 22 commuting charges with the anomalous term, rank and neutrality
+    d = json.loads((data / "core_check70_input.json").read_text())
+    p = np.array(d["fields"])[:, 1:]
+    gram = np.array(d["CI x 12"]) / 12 / 1296
+    on = sorted(map(int, d["point"]))
+    size = np.array([sum(x * x for x in d["point"][str(i)]) for i in on])
+    total, anomaly = size @ p[on], p.sum(0)
+    c = (total @ gram @ anomaly) / (anomaly @ gram @ anomaly)
+    assert len(on) == 28 and np.abs(total - c * anomaly).max() < 1e-10 and c < 0
+    ours = np.array([*d["colour"], d["weak"], d["Y x 36"]])
+    assert not np.any(np.abs(p[on] @ gram @ ours.T) > 1e-12)
+    assert np.linalg.matrix_rank(p[on]) == 13 and 22 - 13 == 4 + 4 + 1
+
+    text = (data / "core_check70.txt").read_text()
+    # R12405: 3 + 1 + 4 + 25 + 8 pairs; each half-charged doublet pair fills two rows
+    orders = {k: [int(x) for x in v.split(",")] for k, v in re.findall(
+        r"^(\S.*?) \| orders \(99: none to eight values\) \[(.*?)\]", text, re.M)}
+    rows = {k: (len(v), v.count(99)) for k, v in orders.items()}
+    assert rows == {
+        "single of charge 1/2": (25, 2),
+        "d": (3, 0),
+        "doublet of half charges": (16, 4),
+        "Higgs or L": (5, 0),
+        "triplet of half charge": (1, 0),
+    }
+    assert 25 + 3 + 8 + 4 + 1 == 41 and 41 - 2 - 2 == 37
+    # R12407, R12408: the miss with a floor and without it
+    shape = r"100 both ways \[(\S+), \S+, \S+\] \| .*?: miss (\S+) at .*?fits: (\S+) to (\S+)"
+    miss = re.findall(shape, text)
+    assert len(miss) == 3
+    for bound, free, low, high in miss:
+        assert 4.2 < float(bound) < 4.45 and float(free) < 0.1
+        assert float(low) <= 0.12 and float(high) >= 0.58
+    # R12409, R12470: two programs, the light Higgs is mostly field 100
+    first = [float(x) for x in re.findall(r"charm / top \[\S+\s+(\S+) ", text)]
+    neutral = (data / "core_neutral.txt").read_text()
+    second = re.findall(r"in the light H_u \[(\S+), (\S+),", neutral)
+    assert len(first) == 3 and min(first) > 0.95
+    assert all(float(b) > 0.7 and float(a) < 0.01 for a, b in second[:3])
+    # R12463: m = (y v)^2 / M
+    assert abs((174e9**2 / 0.05) / 1e9 / 6.1e14 - 1) < 0.01
+
+    # R12484, R12485: neutral fields of M1, by q.G.y and not q.y
+    m1 = json.loads((data / "a2cubed_551D40AD725A_fields.json").read_text())
+    g = np.array(m1["gram"])
+    q = np.array([x["charge"] for x in m1["fields"]]) / 432
+    sm = np.array(m1["sm roots a, b, w"]) / 432
+    y = np.array(m1["6Y functional (6 q gram y / 432)"])
+    blind = np.abs(q @ g @ sm.T).max(1) < 1e-6
+    right, wrong = (blind & (np.abs(q @ v) < 1e-6) for v in (g @ y * 6, y))
+    six_y = q @ g @ y * 6
+    assert np.abs(six_y - np.round(six_y)).max() < 1e-5
+    assert (right.sum(), wrong.sum()) == (131, 43)
+    for trio in ([140, 142, 143], [186, 187, 189]):
+        assert right[trio].all() and np.abs(q[trio].sum(0)).max() < 1e-9
+        assert np.allclose(np.diag(q[trio] @ g @ q[trio].T), 2)
+
+    # R12481: one trio against a plane of level 2 never fits, two do
+    box = [(a, b) for a, b in product(range(-9, 10), repeat=2) if (a, b) != (0, 0)]
+    norms = {a * a - a * b + b * b for a, b in box}
+    assert not norms & {2 * n for n in norms} and 1 + 1 == 2 * 1 and 1 in norms
+    hold = (data / "core_hold.txt").read_text()
+    assert hold.count("terms of F by number of fields {3: 0, 4: 0, 5: 0, 6: 0} []") == 2  # R12482
+    step = re.search(r"\(40, \[(.*?)\].*?exact', (\S+)\)", hold)
+    assert step and float(step[2]) < 1 and min(map(float, step[1].split(","))) > 1.5  # R12487
+
+    # R12605 to R12608, from the charges: M56 along the pair 289, 297, and one step of the tower
+    pair = p[289]
+    assert np.abs(p[289] + p[297]).max() < 1e-9 and abs(pair @ gram @ pair - 2) < 1e-9
+    along = np.abs(p @ gram @ pair)
+    count = [int((np.abs(along - x) < 1e-9).sum()) for x in (0, 0.5, 1, 2)]
+    assert count == [130, 148, 30, 2] and 30 == 2 * 14 + 2 and sum(count) == 310
+    assert "1552 states" in (data / "core_open.txt").read_text() and 8 * (3 + 21 + 48 + 122) == 1552
+
+    # R12520, R12525: spin signs; the antiparticle flips all of them
+    table = {}
+    for dim in range(3, 11):
+        signs = (dim - 2) // 2
+        table[dim] = None if dim % 2 else math.prod([-1] * signs)
+    assert [dim for dim, hand in table.items() if hand == -1] == [4, 8]
+    for dim, each in ((10, 4), (8, 2), (6, 1)):
+        hands = [s for s in product((1, -1), repeat=(dim - 2) // 2) if math.prod(s) == 1]
+        assert [sum(s[0] == h for s in hands) for h in (1, -1)] == [each, each]
+    # R12520, R12522, D = 8: Q leaves 3 colours x 2 weak; the mixed fifth power needs k_3 = 0
+    colour, weak = np.array([2, 5, -7]), np.array([3, -3])
+
+    def fifth(triplets):
+        quark = sum((a + b) ** 5 for a in colour for b in weak)
+        return quark + triplets * (colour**5).sum()
+
+    c2, c3, w2 = (colour**2).sum(), (colour**3).sum(), (weak**2).sum()
+    mixed = 10 * c3 * w2
+    for k3, k2 in ((1, 1), (2, 2), (1, 2), (2, 1)):
+        extra = 12 * k3 / k2 - 2  # net triplets beyond the two of Q
+        assert abs(fifth(extra) - mixed / (k2 * w2) * (k3 * c2 + k2 * w2)) < 1e-6
+
+    # R12501, R12502, R12505, R12506: the pair 289, 297 of M56 and the sign of its spring
+    assert np.array_equal(p[289], -p[297])
+    push = (data / "core_push.txt").read_text()
+    assert "different (left charge, right charge, plane charge): 310" in push
+    assert re.search(r"three-field couplings: 174 .*?sizes of the exact program: \[1.0\]", push)
+    assert push.count("| one of the nine | size 1.0 g |") == 9
+    means = re.findall(r"^the 28-value point, .*?mean \+(\S+) \|", push, re.M)
+    assert [float(x) for x in means] == [0.7, 0.71, 0.74]
+    loop = 1 - 0.71  # with the dilaton alone; c is the share of the breaking of the 1/6 planes
+    assert abs(1 - 1.5 * 0.59 - (1 - 0.59) * loop) < 0.01
+
+    # R12542: cells V = 1/alpha at g_s = 1; one direction, two or six alike
+    room = (data / "core_room.txt").read_text()
+    for inverse, order in ((12, 3), (19, 6), (25, 1), (50, 6)):
+        cells = inverse * order
+        line = rf"^\s+{inverse}\s+{order}\s+{cells}\s+\S+\s+\S+\s+(\S+)\s+(\S+)$"
+        two, six = map(float, re.search(line, room, re.M).groups())
+        assert abs(two - cells**0.5) < 0.06 and abs(six - cells ** (1 / 6)) < 0.06

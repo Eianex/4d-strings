@@ -643,3 +643,10 @@
 ~leynivel|leycomun|la prohibición es de la rama con una copia
 ~m56j28|m56abre|sus dos campos están encendidos en el punto
 ~m56j28|m60azc|al uno le pesa todo; al otro le faltan los leptones
+~leyneutrinos|m56|los neutrinos tienen masa, y sale pequeña
+~leyneutrinos|m60|dos o tres neutrinos se unen a campos sin masa
+~leyneutrinos|x551D40|15 de 80 conjuntos
+~leysujeta|m56abre|una dirección
+~leysujeta|m60abre|un plano
+~leysujeta|m51abre|un plano
+~m1abre|x551D40|sus campos neutros abren un plano

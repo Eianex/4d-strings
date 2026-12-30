@@ -4,6 +4,8 @@
 
 # core-levels: ¿hace falta el nivel 1?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** El examen de neutrinos que se pedía en la sección 5 está hecho (R12460 a R12471): los neutrinos sí ordenan las cuerdas. M56 pasa por estructura y salen demasiado ligeros; M60 falla hasta cuatro campos; M1 los tiene en 15 de 80 conjuntos.
+
 > **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12420 a R12431; un autor. En el mapa M1 figuraba ya como abierta, a título de laboratorio; ahora lo está como rival de M56 y M60. En la fórmula del 5/3, el valor 8/3 aparece justo en el borde a nivel 4.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-86. IDs R12420 a R12431, solo propuestas. Rama `opus-5.5-high/core-levels`. Un autor, sin revisar, a nivel árbol. No construye cuerdas ni ajusta masas. Programa: [core_levels.py](../scripts/core_levels.py), unos tres segundos; salida en [core_levels.txt](../data/core_levels.txt). El método es el de `core-family`; no reclamo novedad.

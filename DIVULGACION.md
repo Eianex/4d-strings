@@ -1,6 +1,126 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, novena entrada): una dirección quieta no es una dirección grande, y por qué el quark charm nos sale tan pesado
+## Lo último (30 de diciembre, décima entrada): por qué el quark solo cabe en cuatro dimensiones, y tres fuerzas que se juntaban con trampa
+
+**En una frase.** El quark que conocemos solo cabe en cuatro dimensiones, sea como sea lo que está escondido. Y nos corregimos: en el mejor punto de nuestra cuerda principal, **las tres fuerzas no se juntan**.
+
+### 1. La corrección, primero
+
+En la entrada anterior contamos que nuestra cuerda principal, **M56**, tenía un punto donde pasaban juntas todas las pruebas de existencia. Un *punto* es una lista de campos encendidos con sus valores. Avisamos de que lo estaban revisando.
+
+Un segundo programa confirma que está en equilibrio, que solo se notan nuestras fuerzas y que hay tres familias con masa. **No confirma que las tres fuerzas se junten.** En el apartado 3 contamos por qué parecía que sí. Es un buen ejemplo de cómo engañarse con una cuenta bien hecha.
+
+### 2. Bajando de 10 a 4, escalón a escalón
+
+Un quark tiene **mano**: es zurdo o diestro según gire respecto a su avance. Y medimos algo raro: el quark zurdo siente la fuerza débil y el antiquark zurdo, no.
+
+¿En cuántas dimensiones puede pasar eso? Hagamos la cuenta con tres reglas:
+
+1. **Restar 2.** El tiempo y la dirección en que avanza la partícula no cuentan para girar.
+2. **Dividir entre 2.** Las direcciones que quedan se agrupan en planos. En cada plano la partícula lleva una flecha, arriba o abajo. Si sobra una dirección suelta, no existe la mano.
+3. **Dar la vuelta.** Al pasar a la antipartícula se invierten todas las flechas. La mano es el producto de las flechas, así que cada vuelta multiplica por −1.
+
+Vamos bajando:
+
+| dimensiones | restamos 2 | flechas | al pasar a la antipartícula | ¿cabe nuestro quark? |
+|---|---|---|---|---|
+| 10 | 8 | 4 | (−1)(−1)(−1)(−1) = +1: la misma mano | no |
+| 9 | 7 | sobra una | no hay mano | no |
+| 8 | 6 | 3 | (−1)(−1)(−1) = −1: la contraria | la mano sí; falla otra cosa |
+| 7 | 5 | sobra una | no hay mano | no |
+| 6 | 4 | 2 | (−1)(−1) = +1: la misma mano | no |
+| 5 | 3 | sobra una | no hay mano | no |
+| **4** | **2** | **1** | **−1: la contraria** | **sí** |
+
+*Sigue tú: con 3 dimensiones queda 3 − 2 = 1, sobra una dirección y tampoco hay mano.*
+
+**¿Por qué no vale «la misma mano»?** Entonces el quark zurdo y su antiquark zurdo serían dos caras de la misma cosa, y los dos sentirían la fuerza débil. No es lo que vemos.
+
+**¿Y el 8?** En física cuántica hay sumas de cargas que tienen que dar cero. En 8 dimensiones los quarks dejan una que no lo da. La cuerda tiene un solo campo para compensarla, y ese campo no sabe arreglar una fuerza sin estropear otra. Haría falta que por cada pareja de quarks izquierdos sobraran 12 quarks de una misma mano. No los hay.
+
+Lo nuevo es lo que **no** hemos usado. Antes decíamos: «esto vale si lo escondido son seis direcciones planas». La tabla solo mira las direcciones que vemos y las cargas del quark. Lo escondido puede estar curvado, o no parecerse a un espacio. *Demostrado a mano; se apoya en teoremas ya publicados.*
+
+¿Explica por qué hay cuatro? **No.** La mano del quark la medimos aquí, en un mundo que ya tiene cuatro. Lo que dice es que las dos cosas van juntas.
+
+### 3. Tres fuerzas que se encuentran… si las dejas
+
+Cada fuerza tiene una **intensidad**, y cambia con la energía. A baja energía, un número que mide lo *débil* que es cada una vale 8,5 para el color y 29,6 para la débil. Al subir de energía, los tres números se mueven. Sería bonito que se juntaran en uno solo: las tres fuerzas serían una.
+
+¿Es difícil que pase? Contemos.
+
+1. **Dos rectas** en un papel se cortan casi siempre. No tiene mérito.
+2. **Tres rectas** casi nunca se cortan en el mismo punto. Si lo hacen, es una pista.
+3. **Tres rectas que puedes doblar** se cortan donde tú quieras. Vuelve a no tener mérito.
+
+M56 trae partículas de más, 41 parejas. Cada pareja **dobla** las rectas al llegar a la energía de su masa. El punto dice cuánto pesa cada una. Pero nuestra cuenta anterior dejaba que cada masa bajara todo lo que hiciera falta. Eran 41 sitios por donde doblar.
+
+La revisión hizo la prueba justa: *¿y si la fuerza fuerte fuera otra?* Se mide 0,118. Con esas 41 libertades el encuentro sale igual de bien con 0,12, con 0,3 o con 0,58, casi cinco veces más. **Una prueba que aprueba a todos no examina a nadie.**
+
+¿Y si dejamos cada masa cerca de lo que dice el punto?
+
+| cuánto dejamos mover cada masa | error al juntar las fuerzas |
+|---|---|
+| hasta 3 veces | 4,3 |
+| hasta 10 veces | 3,3 |
+| hasta 100 veces | 1,8 |
+| lo que haga falta | 0,0 |
+
+Se admite un error de 0,5. Un error de 4,3, cuando el número del color es 8,5, es no acertar.
+
+*Regla que nos llevamos:* antes de celebrar un encuentro, poner un suelo a cada masa. Los puntos de otra cuerda nuestra, **M60**, se midieron de la manera antigua y tampoco están comprobados. Ahora se está rehaciendo la cuenta en M56. Si con el suelo no hay ningún punto bueno, M56 cae.
+
+### 4. Ninguna cuerda cierra sola sus puertas
+
+Una cuerda tiene seis direcciones escondidas, muy pequeñas. En la entrada anterior vimos que en M56 una puede abrirse como una puerta sin cerrojo. Hemos mirado las cuatro cuerdas que nos interesan:
+
+1. En **M56**, dos campos sueltan una dirección: 4 + 1 = 5 dimensiones si se abriera del todo.
+2. En **M60**, tres campos sueltan dos: 4 + 2 = 6.
+3. En **M1**, también tres campos y dos direcciones: 6. Antes decíamos que no, porque un programa calculaba mal una carga. Lo hemos corregido. Aquí es *probable*: M1 gira de otra manera y la demostración no la cubre.
+4. En **M51** hacen falta dos tríos a la vez: 6.
+
+Así que «cuatro grandes y seis pequeñas» no nos sirve para elegir cuerda. Lo ponemos nosotros.
+
+**¿Qué forma tiene lo que se abre en M56?** No es un círculo. Imagina un círculo y un espejo que lo parte por la mitad: cada punto de arriba es el mismo que el de abajo. Queda **un segmento con dos extremos**.
+
+1. Una familia de partículas vive en todo el segmento: 1.
+2. Las otras dos viven pegadas a los extremos: 1 + 2 = 3 familias.
+3. Un círculo entero mezclaría zurdos y diestros. El segmento no, por el espejo.
+
+Así que ver quarks zurdos no prohíbe una quinta dirección. Lo que nos dice que no es grande es otra cosa: una partícula que se moviera por ella nos parecería una copia más pesada, de masa m, 2m, 3m, 4m… No vemos copias pesadas de los gluones. *Demostrado a mano y comprobado campo a campo, con los demás campos apagados.*
+
+**Hay un techo.** Piensa en una lámpara. En una habitación alumbra bien; si repartes la misma luz entre 25 habitaciones, a cada una le toca 1/25. Con las fuerzas pasa igual: si lo escondido fuera muy grande, nos llegarían muy débiles. Medimos su intensidad y salen, como mucho, unas 25 «habitaciones» del tamaño de la cuerda:
+
+1. si crece una sola dirección, se lleva las 25;
+2. si crecen dos por igual, 5 cada una, porque 5 × 5 = 25;
+3. si crecen tres, unas 2,9 cada una, porque 2,9 × 2,9 × 2,9 ≈ 25.
+
+Con los giros de nuestras cuerdas cabe algo más, hasta unas cien veces el tamaño de la cuerda en una dirección. Sigue siendo diminuto: una cuerda mide unos 10⁻³⁴ metros. *Es una idea conocida, y solo vale en orden de magnitud y si la cuerda interacciona poco.* Además es un techo, no un muelle: no dice qué las sujeta.
+
+**Y quizá un muelle.** En M56 hemos hecho una cuenta que faltaba: qué pasa al romperse la supersimetría, la simetría que da una compañera a cada partícula. Si la rompe un campo concreto, el que fija la intensidad de las fuerzas, la puerta se empuja **hacia dentro**. Si la rompen otros, hacia fuera. No sabemos cuál lo hace, así que no contamos con ello.
+
+### 5. El examen de los neutrinos
+
+Vemos tres neutrinos, y pesan poquísimo. La receta habitual es un balancín: el neutrino tiene una pareja N, y cuanto más pesa N, menos pesa él.
+
+> masa del neutrino = (acoplo × 174 GeV)² ÷ masa de N
+
+El 174 GeV lo pone el Higgs, y el acoplo dice con qué fuerza se unen. Con acoplo 1:
+
+1. si N pesa 6 · 10¹⁴ GeV, el neutrino pesa 0,05 eV, que es lo que hace falta;
+2. si N pesa diez veces más, el neutrino pesa diez veces menos, 0,005 eV;
+3. si N **no pesa nada** por su cuenta, no hay balancín: el neutrino pesa acoplo × 174 GeV, como un quark.
+
+Por primera vez hemos hecho a M56 y a M60 la pregunta que ya le habíamos hecho a M1:
+
+- **M56** cae en el caso 2: sus N pesan de más, y sus neutrinos salen unas mil veces demasiado ligeros. La estructura es buena; el tamaño, no.
+- **M60** cae en el caso 3: dos o tres neutrinos pesarían 115 GeV, casi como el top. Así no puede ser. Pero solo hemos contado los efectos más cortos, y uno más largo podría dar peso a esos N. **No está decidido.**
+- **M1**: 15 de las 80 maneras que teníamos guardadas dan dos neutrinos con poca masa. En ninguna de las 15 pesan además todos los quarks y leptones.
+
+*Los tamaños son estimaciones.* Ningún número medido ha salido predicho.
+
+**Qué viene.** Lo decisivo es rehacer las fuerzas de M56 con un suelo para cada masa. También se mira si un punto de la cuerda M51 tiene todas sus puertas cerradas. Las dos cuentas están en marcha y todavía no dicen nada.
+
+## 30 de diciembre (novena entrada): una dirección quieta no es una dirección grande, y por qué el quark charm nos sale tan pesado
 
 **En una frase.** A la regla 26 → 10 → 4 le sobraban dos condiciones. La que le falta por explicar es por qué seis direcciones no crecen. Y nuestra cuerda principal ya cumple casi todo en un mismo punto, salvo lo que pesan las partículas.
 
@@ -58,6 +178,8 @@ El segundo valor se acomoda siempre. No hay freno. En ese punto la puerta está 
 *Está calculado con un programa, clase por clase. La cuerda de cinco dimensiones no la hemos construido.*
 
 ### 3. El tira y afloja del charm
+
+> **Corregido en la décima entrada.** En este punto las tres fuerzas no se juntan. Y el charm no está obligado a pesar tanto: depende de qué Higgs queda ligero.
 
 M56 tiene un punto nuevo, es decir, una lista de 28 campos encendidos con sus valores. En él pasan juntas todas las pruebas de existencia: está en equilibrio, solo se notan nuestras fuerzas, las tres se juntan a energía alta, el protón dura y hay tres familias con masa. Es la primera vez. **Otra rama lo está revisando**, y hasta entonces no lo damos por bueno.
 

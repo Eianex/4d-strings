@@ -1,0 +1,126 @@
+== point
+D of the 22 commuting charges, largest component: 3e-14 | pairs of values joined by one of the 42 roots: 0 | charges of the values under our forces: 0
+rank of the values 13 | forces left: dimension 41 = 12 of ours + 28 of SO(8) + 1 | roots broken 10
+extra commuting force: charges {-2: 3, -1: 44, 0: 216, 1: 44, 2: 3} | fields of free charge 1/2: 88 , of them neutral under it: 0 | neutral fields of ours with charge: [163, 188, 189, 210, 211, 215]
+    sums: q, q^3, q Y^2, q SO(8)^2: 0 0 -0.0 0.0 | q Y: 2.0
+SO(8): charged components 24 = three octets; b = 18 - 3 = 15
+== force
+F equations with two or three values, all 310 fields:
+   F of 75s1 | values [(110, 202, 216)] | cancels inside the group (doublets parallel)
+   F of 105s1 | values [(106, 128, 262)] | cancels inside the group (doublets parallel)
+   F of 120s2 | values [(46, 262, 267)] | cancels inside the group (doublets parallel)
+   F of 186s2 | values [(164, 267), (110, 289)] | cancels between groups
+   F of 197s2 | values [(46, 194, 262)] | cancels inside the group (doublets parallel)
+   F of 208s2 | values [(216, 267)] | cancels inside the group (doublets parallel)
+   F of 260p2 | values [(103, 106, 128), (46, 121, 267)] | cancels between groups
+   F of 261p2 | values [(103, 106, 128), (46, 121, 267)] | cancels between groups
+F260, F261: ratio of the two four-field coefficients that the stored values solve 1.2599210498948732 ; 2^(1/3) = 1.2599210498948732
+    ratio times 0.5 : D and F still solved to 4e-15 with every value on, least X 0.05 largest 9.09
+    ratio times 0.8 : D and F still solved to 5e-15 with every value on, least X 0.05 largest 9.3
+    ratio times 1.25 : D and F still solved to 3e-15 with every value on, least X 0.05 largest 9.56
+    ratio times 2.0 : D and F still solved to 5e-15 with every value on, least X 0.05 largest 9.96
+F186: |110 x 289| = 2.1242142060195643 ; must lie between 0.6903556502965436 and 7.449949660851624
+== rules
+terms of 3 neutral fields with total charge zero: {'allowed': 70, 'right momentum': 42, 'sector or plane': 3} 0.1 s
+terms of 4 neutral fields with total charge zero: {'allowed': 180, 'right momentum': 264, 'sector or plane': 10} 0.1 s
+terms of 5 neutral fields with total charge zero: {'right momentum': 524, 'allowed': 84, 'copies': 88} 0.2 s
+terms of 6 neutral fields with total charge zero: {'right momentum': 13567, 'allowed': 3752, 'copies': 1562, 'mirror': 649, 'sector or plane': 26} 0.8 s
+== pairs 8
+d allowed [1, 1, 8] | without: [] 0.2 s
+d at the point [1, 1, 8] | without: [] 0.2 s
+triplet of half charge allowed [6] | without: [] 0.2 s
+triplet of half charge at the point [6] | without: [] 0.2 s
+Higgs or L allowed [1, 2, 2, 5, 6] | without: [] 0.3 s
+Higgs or L at the point [1, 2, 2, 5, 8] | without: [] 0.3 s
+single of charge 1/2 allowed [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8] | without: [] 1.9 s
+single of charge 1/2 at the point [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 7, 8, 99] | without: [('256s2', '91s1')] 1.9 s
+doublet of half charges allowed [1, 1, 2, 2, 5, 5, 5, 5, 7, 7, 7, 7, 7, 7, 99, 99] | without: [('65s1', '64s1'), ('83s1', '82s1')] 2.5 s
+doublet of half charges at the point [1, 1, 2, 2, 5, 5, 5, 5, 7, 7, 7, 7, 99, 99, 99, 99] | without: [('6s0', '5s0'), ('65s1', '173s2'), ('83s1', '64s1'), ('172s2', '82s1')] 2.5 s
+{('d', 'cancel'): 0, ('d', 'stay'): 17, ('triplet of half charge', 'cancel'): 0, ('triplet of half charge', 'stay'): 2, ('Higgs or L', 'cancel'): 5, ('Higgs or L', 'stay'): 25, ('single of charge 1/2', 'cancel'): 47, ('single of charge 1/2', 'stay'): 113, ('doublet of half charges', 'cancel'): 6, ('doublet of half charges', 'stay'): 46}
+== masses 9 5
+d | (order, GeV): [(1.0, 3.8e+17), (1.0, 3.8e+17), (8.0, 3000000000000000.0)] 0.8 s
+triplet of half charge | (order, GeV): [(6.8, 4300000000000000.0)] 0.8 s
+Higgs or L | (order, GeV): [(1.0, 1.8e+17), (5.1, 2.4e+16), (4.4, 1.4e+16), (2.8, 1800000000000000.0), (9.9, 280000000000000.0)] 1.4 s
+single of charge 1/2 | (order, GeV): [(1.0, 6.2e+17), (1.0, 3.1e+17), (1.0, 2.9e+17), (1.2, 2.6e+17), (1.8, 2.6e+17), (2.0, 2.3e+17), (1.1, 1.9e+17), (2.0, 1.9e+17), (2.0, 1.9e+17), (1.0, 1.6e+17), (4.0, 3.8e+16), (3.4, 3e+16), (5.6, 2.4e+16), (4.2, 2e+16), (5.3, 9400000000000000.0), (4.1, 7000000000000000.0), (5.5, 6300000000000000.0), (4.8, 5500000000000000.0), (6.7, 3500000000000000.0), (8.6, 2300000000000000.0), (8.6, 2200000000000000.0), (5.8, 1600000000000000.0), (7.9, 690000000000000.0), (8.6, 200000000000000.0), (6.7, 2200000000000.0)] 5.5 s
+doublet of half charges | (order, GeV): [(0.9, 3e+17), (2.0, 3.1e+16), (6.1, 1.1e+16), (5.5, 6100000000000000.0), (7.0, 2900000000000000.0), (7.2, 1100000000000000.0), None, None] 6.2 s
+== light
+terms of the up quarks to three values, by Higgs (values):
+   60 {(220, 132): [(267,)], (220, 140): [(257,)], (221, 132): [(267,)], (221, 141): [(257,)]}
+   100 {(220, 140): [(110,), (164, 267, 297)], (220, 141): [(164, 267, 297)], (221, 140): [(164, 267, 297)], (221, 141): [(110,), (164, 267, 297)]}
+   182 {(270, 141): [()]}
+   183 {(270, 140): [()]}
+   Higgs masses to five values: {(212, 60): [((128, 202), 'cancels'), ((164, 202, 216, 248, 267), 'stays')], (212, 100): [], (292, 60): [((289,), 'stays'), ((46, 121, 257, 266, 289), 'stays')], (292, 100): [((46, 110, 121, 266, 289), 'stays'), ((103, 106, 128, 164, 266), 'stays'), ((46, 121, 164, 266, 267), 'stays')]}
+stored point, entry (17, 60) tuned: median of 8 draws: weight of Higgs 60, 100; up masses; charm / top [0.001 0.959 0.504 0.311 0.011 0.571] from 0.31 to 0.85
+stored point, entry (212, 60) tuned: median of 8 draws: weight of Higgs 60, 100; up masses; charm / top [0.001 0.997 0.503 0.303 0.003 0.544] from 0.33 to 0.82
+stored point, entry (292, 60) tuned: median of 8 draws: weight of Higgs 60, 100; up masses; charm / top [0.    0.997 0.503 0.303 0.002 0.545] from 0.33 to 0.82
+direction: size and phase of 110 (phase of 289 opposite, so F186 holds) until the block (220, 221) x (140, 141) has determinant zero; then X of 287 lowered too
+   draw 0 X110 0.929 X287 1.344 D and F to four fields 3e-15 | up masses [0.39, 0.046, 0.0061] charm / top 0.12 | others from 0.051 to 10.45 3.2 s
+   draw 0 X110 0.929 X287 0.134 D and F to four fields 2e-15 | up masses [0.36, 0.032, 0.0021] charm / top 0.088 | others from 0.05 to 9.39 3.2 s
+   draw 0 X110 0.929 X287 0.013 D and F to four fields 2e-15 | up masses [0.36, 0.031, 0.00065] charm / top 0.086 | others from 0.013 to 9.32 3.3 s
+   draw 1 X110 0.206 X287 1.344 D and F to four fields 2e-15 | up masses [0.33, 0.02, 0.0019] charm / top 0.06 | others from 0.051 to 11.1 4.0 s
+   draw 1 X110 0.206 X287 0.134 D and F to four fields 2e-15 | up masses [0.3, 0.025, 0.00053] charm / top 0.082 | others from 0.05 to 9.98 4.1 s
+   draw 1 X110 0.206 X287 0.013 D and F to four fields 4e-15 | up masses [0.3, 0.025, 0.00016] charm / top 0.085 | others from 0.013 to 9.92 4.1 s
+   draw 2 X110 1.886 X287 1.344 D and F to four fields 4e-15 | up masses [0.35, 0.015, 0.013] charm / top 0.044 | others from 0.05 to 9.63 5.1 s
+   draw 2 X110 1.886 X287 0.134 D and F to four fields 4e-15 | up masses [0.32, 0.029, 0.0021] charm / top 0.091 | others from 0.05 to 8.67 5.2 s
+   draw 2 X110 1.886 X287 0.013 D and F to four fields 2e-15 | up masses [0.32, 0.03, 0.00064] charm / top 0.094 | others from 0.013 to 8.61 5.3 s
+   draw 3 X110 1.083 X287 1.344 D and F to four fields 5e-15 | up masses [0.56, 0.11, 0.026] charm / top 0.19 | others from 0.051 to 10.31 5.9 s
+   draw 3 X110 1.083 X287 0.134 D and F to four fields 3e-15 | up masses [0.51, 0.055, 0.012] charm / top 0.11 | others from 0.05 to 9.26 6.0 s
+   draw 3 X110 1.083 X287 0.013 D and F to four fields 2e-15 | up masses [0.5, 0.051, 0.004] charm / top 0.1 | others from 0.013 to 9.2 6.0 s
+== proton 7
+u d d | terms by number of values {} | largest {} {'cancel': 0} | terms that break lepton parity: 0 0.1 s
+Q L d | terms by number of values {1: 9, 3: 6, 4: 26, 5: 31, 6: 23, 7: 53} | largest {1: (0.36759, ('220p2', '15p0', '239p2'), (267,)), 3: (0.13097, ('221p2', '16p0', '239p2'), (267, 289, 297)), 4: (0.08029, ('221p2', '291s3', '8s0'), (106, 164, 216, 267)), 5: (0.04439, ('221p2', '16p0', '243s2'), (27, 110, 202, 267, 309)), 6: (0.01375, ('270s2', '16p0', '239p2'), (103, 110, 287, 289, 289, 297)), 7: (0.0372, ('270s2', '291s3', '243s2'), (27, 103, 106, 110, 266, 289, 309))} {'cancel': 4} | terms that break lepton parity: 0 0.5 s
+L L e | terms by number of values {0: 4, 1: 8, 4: 38, 5: 20, 6: 28, 7: 76} | largest {0: (0.73184, ('212s2', '276p2', '244p2'), ()), 1: (0.57348, ('232s2', '16p0', '234s2'), (267,)), 4: (0.03512, ('277p2', '213s2', '234s2'), (103, 106, 128, 266)), 5: (0.03942, ('232s2', '16p0', '244p2'), (27, 110, 202, 267, 309)), 6: (0.01017, ('278p2', '213s2', '244p2'), (289, 289, 289, 297, 297, 297)), 7: (0.03386, ('299s3', '291s3', '244p2'), (27, 103, 106, 164, 216, 266, 267))} {'cancel': 6} | terms that break lepton parity: 0 0.7 s
+Q Q Q L | terms by number of values {6: 36} | largest {6: (0.01123, ('220p2', '224p2', '231p2', '276p2'), (103, 106, 110, 194, 267, 309))} {'cancel': 0} | terms that break lepton parity: 0 0.9 s
+u u d e | terms by number of values {} | largest {} {'cancel': 0} | terms that break lepton parity: 0 1.0 s
+== deep
+monomials ready 0.6 s
+6s0 82s1 values 8 {'allowed': 2, 'right momentum': 2} ['27s0', '46s0', '74s1', '106s1', '262p2', '266s2', '267p2', '309s3']
+50p0 64s1 values 12 {'allowed': 2, 'right momentum': 2} ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '164p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+51p0 64s1 values 12 {'right momentum': 2, 'allowed': 2} ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '165p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+65s1 52p0 values 12 {'allowed': 2, 'right momentum': 2} ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '164p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+65s1 53p0 values 12 {'right momentum': 2, 'allowed': 2} ['27s0', '46s0', '103s1', '103s1', '106s1', '110s1', '165p2', '248s2', '257s2', '266s2', '266s2', '309s3']
+65s1 82s1 values 8 {'right momentum': 1} 
+65s1 82s1 values 10 {'right momentum': 1} 
+65s1 82s1 values 12 {'right momentum': 3, 'allowed': 3} ['27s0', '27s0', '46s0', '74s1', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+65s1 173s2 values 9 {'right momentum': 1} 
+65s1 173s2 values 11 {'right momentum': 3, 'allowed': 3} ['27s0', '27s0', '46s0', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+83s1 5s0 values 8 {'allowed': 2, 'right momentum': 2} ['27s0', '46s0', '74s1', '106s1', '262p2', '266s2', '267p2', '309s3']
+83s1 64s1 values 8 {'right momentum': 1} 
+83s1 64s1 values 10 {'right momentum': 1} 
+83s1 64s1 values 12 {'right momentum': 3, 'allowed': 3} ['27s0', '27s0', '46s0', '74s1', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+83s1 178p2 values 8 {'right momentum': 7, 'allowed': 3} ['27s0', '46s0', '46s0', '103s1', '194p2', '263p2', '266s2', '267p2']
+83s1 179p2 values 8 {'allowed': 4, 'right momentum': 6} ['27s0', '46s0', '46s0', '103s1', '194p2', '262p2', '266s2', '267p2']
+172s2 64s1 values 9 {'right momentum': 1} 
+172s2 64s1 values 11 {'right momentum': 3, 'allowed': 3} ['27s0', '27s0', '46s0', '103s1', '106s1', '110s1', '202p2', '266s2', '267p2', '309s3', '309s3']
+176p2 82s1 values 8 {'right momentum': 7, 'allowed': 3} ['27s0', '46s0', '46s0', '103s1', '194p2', '263p2', '266s2', '267p2']
+177p2 82s1 values 8 {'allowed': 4, 'right momentum': 6} ['27s0', '46s0', '46s0', '103s1', '194p2', '262p2', '266s2', '267p2']
+== masses 12 6 19.5 doublet
+doublet of half charges | (order, GeV): [(0.9, 3e+17), (2.0, 3.1e+16), (6.2, 1.2e+16), (5.0, 5500000000000000.0), (7.1, 3000000000000000.0), (7.3, 1100000000000000.0), (10.9, 120000000000000.0), (19.3, 810000000000.0)] 22.7 s
+== run
+d | (order, GeV): [(1.0, 4.1e+17), (1.0, 4.1e+17), (8.0, 4300000000000000.0)] 0.8 s
+triplet of half charge | (order, GeV): [(6.8, 5800000000000000.0)] 0.9 s
+Higgs or L | (order, GeV): [(1.0, 1.9e+17), (5.1, 3.1e+16), (4.5, 1.7e+16), (3.1, 2100000000000000.0), (9.4, 420000000000000.0)] 1.5 s
+single of charge 1/2 | (order, GeV): [(1.0, 6.7e+17), (1.0, 3.3e+17), (1.1, 3.1e+17), (1.6, 3e+17), (1.4, 2.8e+17), (2.0, 2.6e+17), (1.2, 2.1e+17), (1.9, 2.1e+17), (1.8, 2.1e+17), (1.0, 1.7e+17), (4.0, 4.6e+16), (3.5, 3.7e+16), (6.0, 3.1e+16), (3.9, 2.4e+16), (5.3, 1.2e+16), (4.1, 8600000000000000.0), (6.2, 8400000000000000.0), (4.2, 6800000000000000.0), (6.6, 4800000000000000.0), (8.5, 3300000000000000.0), (9.0, 3200000000000000.0), (5.4, 2100000000000000.0), (7.9, 990000000000000.0), (8.5, 300000000000000.0), (6.6, 2900000000000.0)] 5.4 s
+doublet of half charges | (order, GeV): [(0.9, 3.2e+17), (2.0, 3.5e+16), (6.2, 1.5e+16), (5.6, 8000000000000000.0), (7.0, 4000000000000000.0), (7.2, 1500000000000000.0), None, None] 6.1 s
+doublet of half charges | (order, GeV): [(0.9, 3.2e+17), (2.0, 3.5e+16), (6.3, 1.6e+16), (5.0, 7000000000000000.0), (7.2, 4100000000000000.0), (7.4, 1500000000000000.0), (10.8, 190000000000000.0), (19.6, 1900000000000.0)] 27.1 s
+pairs 41 m_S 1e+07 | masses of the point: miss 5.58 at 1/alpha 23.5 | within a factor 3, 10, 100 both ways [4.4, 3.23, 1.74] | each mass free from m_S to 3 x its value: miss 0.0 at 15.0 | masses must fall by up to a factor 10000000.0 | strong coupling that the same freedom fits: 0.1 to 0.58 29.5 s
+pairs 41 m_S 1e+08 | masses of the point: miss 5.48 at 1/alpha 24.5 | within a factor 3, 10, 100 both ways [4.29, 3.31, 1.83] | each mass free from m_S to 3 x its value: miss 0.0 at 17.5 | masses must fall by up to a factor 30000000.0 | strong coupling that the same freedom fits: 0.12 to 0.58 32.0 s
+pairs 41 m_S 1e+09 | masses of the point: miss 5.54 at 1/alpha 25.0 | within a factor 3, 10, 100 both ways [4.37, 3.12, 1.64] | each mass free from m_S to 3 x its value: miss 0.094 at 19.5 | masses must fall by up to a factor 30000000.0 | strong coupling that the same freedom fits: 0.12 to 0.58 34.6 s
+== zero six
+six neutral fields, allowed by all the rules: {'do not vanish': 2307, 'vanish': 1445} | types 81 22 s
+== zero pairs
+single of charge 1/2 | orders (99: none to eight values) [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 4, 4, 4, 4, 5, 5, 6, 6, 7, 8, 8, 99, 99] | groups of terms tested {(1, 'do not vanish'): 7, (2, 'do not vanish'): 6, (3, 'do not vanish'): 6, (4, 'do not vanish'): 16, (5, 'do not vanish'): 7, (6, 'do not vanish'): 18, (6, 'vanish'): 9, (7, 'do not vanish'): 18, (7, 'vanish'): 1, (8, 'do not vanish'): 23, (8, 'vanish'): 3} 76 s
+d | orders (99: none to eight values) [1, 1, 8] | groups of terms tested {(1, 'do not vanish'): 2, (4, 'do not vanish'): 2, (8, 'do not vanish'): 13} 54 s
+doublet of half charges | orders (99: none to eight values) [1, 1, 2, 2, 5, 5, 5, 5, 7, 7, 7, 7, 99, 99, 99, 99] | groups of terms tested {(1, 'do not vanish'): 2, (2, 'do not vanish'): 4, (5, 'do not vanish'): 8, (6, 'do not vanish'): 2, (7, 'do not vanish'): 20, (8, 'do not vanish'): 10} 62 s
+Higgs or L | orders (99: none to eight values) [1, 2, 2, 5, 8] | groups of terms tested {(1, 'do not vanish'): 1, (2, 'do not vanish'): 4, (5, 'do not vanish'): 9, (5, 'vanish'): 1, (6, 'do not vanish'): 4, (6, 'vanish'): 2, (8, 'do not vanish'): 8} 54 s
+triplet of half charge | orders (99: none to eight values) [6] | groups of terms tested {(6, 'do not vanish'): 2} 31 s
+== lattice E6 (geometry behind the two rules)
+W(E6) 51840 commute with the turn 72
+mirror r = - w^3: eigenvalues [1.0, -1.0, 1.0, -1.0, 1.0, 1.0] keeps the form True
+r on the classes: g + r g in E6 True ; w: g - w g in E6 True
+sector 1 det(1-w^a) 3 | (1-w^a)E6* inside E6 True index 1 | (1-r)E6 inside it True | ground states 1
+sector 2 det(1-w^a) 27 | (1-w^a)E6* inside E6 True index 9 | (1-r)E6 inside it True | ground states 3
+sector 3: rank mod 2 of the form 2 so 2 ground states in one block | (1-r)E6 in the radical True
+elements of order 3 that turn one plane only and commute 8
+class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; class of (1-c) lambda 0; 
+Counter({(-1, 3): 12, (1, 3): 10, (-3, 27): 10, (3, 0): 8, (0, 0): 8, (-2, 12): 8, (1, 0): 8, (2, 0): 6, (6, 0): 1, (-2, 0): 1})

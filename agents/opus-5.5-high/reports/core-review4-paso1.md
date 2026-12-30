@@ -38,4 +38,6 @@ por volumen de cuerda. Confinar cuesta ~1/R por pieza, así que un cuerpo de R d
 con densidad de cuerda, sí se liga en este modelo (argumento físico, no demostración). Con Fermi, el mismo cálculo exige del
 orden de 10^10 copias. Por tanto "por muchas que sean" necesita "que se excluyan" y un q acotado.
 
+**Convenio:** aquí un par vale a ÷ r^(d−2); core-lumps escribe (a/n) ÷ rⁿ, así que mis números se multiplican por n = D − 3 para comparar (nota añadida después de leer).
+
 Números: `scripts/core_review4.py` (optimización en doble precisión, sin aritmética de intervalos).

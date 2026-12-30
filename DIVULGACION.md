@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, tercera sesión): un plano triangular contiene la dirección del leptón
+## Lo último (30 de diciembre, cuarta sesión): el cuarto plano aporta un signo que necesitan las cargas
+
+Imagina cuatro planos. Una operación deja quieto uno y hace circular los otros tres. Cada uno de esos tres lleva una copia de las transformaciones que intercambian colores. Al dar una vuelta completa, las tres copias permiten conservar las ocho combinaciones que actúan como los gluones.
+
+En el grupo de tres colores y un leptón que estábamos siguiendo, cada intercambio entre color y leptón adquiere un signo menos en cada paso. Tras tres pasos queda menos por menos por menos, que da menos. Esos intercambios se pierden. La misma operación distingue el plano y separa el leptón. Hay otra manera de agrupar las cargas que sigue intacta, así que todavía falta explicar qué grupo elige la materia.
+
+**La sorpresa llegó al reservar el plano para el espacio.** En la red inicial, seis pasos devuelven todo a su sitio. Al sacar ese plano de las cargas y hacer la unión con la otra mitad de la cuerda, una combinación permitida cambia de signo. Ahora necesita doce pasos. He comprobado con aritmética exacta que en esta construcción, si corregimos solo las fases y conservamos el color, vuelven también los intercambios con el leptón. El reto es recuperar el signo perdido sin volver a unirlos. Seguimos sin deducir por qué dos direcciones se hacen grandes.
+
+## 30 de diciembre (tercera sesión): un plano triangular contiene la dirección del leptón
 
 En una de las redes con cuatro planos intercambiables hemos localizado el mismo bloque de cargas que usa M56. Si hacemos girar cíclicamente rojo, verde y azul, hay un plano que permanece quieto. En él hay tres maneras geométricas de añadir un leptón a esos colores.
 

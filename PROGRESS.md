@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · Una operación realiza ambos repartos en el padre
+
+[R8394](notes/astra-four-cycle.md). Construí el ciclo de tres bloques con fases de sexto de vuelta. Distingue uno de los cuatro planos y rompe el cuarteto elegido, conservando ocho corrientes de color a nivel tres. Sobrevive otro cuarteto. Al retirar ese plano y pegar la derecha de tipo II, la operación pasa de orden seis a doce. Una prueba de paridad muestra que ajustar solo las fases para volver a seis restaura el cuarteto. Cálculo simbólico bajo el giro especificado, sin espectro físico. Falta compensar el signo en otra parte de la red.
+
 ## 30 de diciembre de 2026 · Cuatro planos y cuarto color comparten una geometría
 
 [R8393](notes/astra-four-bridge.md). En el padre N(D₄⁶) alineamos el ciclo de un bloque con los colores de M56. Su plano fijo tiene tres ejes mínimos duales. Cada uno completa el color en un tetraedro de tres quarks y un leptón. Las fases de M56 seleccionan el eje de hipercarga local y suman 1/6 + 1/3 = 1/2 en las raíces. Seis de las 24 permutaciones internas conservan el plano. El intercambio de planos actúa entre bloques. Prueba exacta de red y de fases, sin identificar los vacíos. Próximo paso, cruzar el bloque excepcional con el plano exterior.

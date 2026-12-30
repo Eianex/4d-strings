@@ -36920,3 +36920,15 @@ date = "2026-12-30"
 depends_on = ["R2084", "R2086"]
 assumptions = ["Chosen alignment with the colour block, core_check56 input at 1647f389 and the specified parent frame. The four-shift test imposes lattice membership only. No common physical vacuum claimed."]
 evidence = ["notes/astra-four-bridge.md", "agents/astra/scripts/four_bridge.py", "tests/test_astra_four_bridge.py::test_common_parent", "tests/test_astra_four_bridge.py::test_colour_and_dual", "tests/test_astra_four_bridge.py::test_triality", "tests/test_astra_four_bridge.py::test_lepton", "tests/test_astra_four_bridge.py::test_phases", "tests/test_astra_four_bridge.py::test_synchronization", "tests/test_astra_four_bridge.py::test_gluons", "tests/test_astra_four_bridge.py::test_three_copies"]
+
+[[result]]
+id = "R8394"
+title = "A single parent cycle distinguishes a frame plane and splits the marked quartet, but the specified 4D gluing doubles its order and phase repair restores the quartet"
+owner = "astra"
+claim_issue = 1130
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R8393"]
+assumptions = ["Marked D4 frame, specified block action and colour roots, primitive plane removal and Coxeter right action on A2 plus D4. Current count restricted to the three cycled blocks. No physical spectrum claimed."]
+evidence = ["notes/astra-four-cycle.md", "agents/astra/scripts/four_cycle.py", "tests/test_astra_four_cycle.py::test_frame", "tests/test_astra_four_cycle.py::test_quartet", "tests/test_astra_four_cycle.py::test_glued_sign", "tests/test_astra_four_cycle.py::test_all_phases"]

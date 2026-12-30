@@ -1,0 +1,57 @@
+== forms
+isotropic classes up to sign: 15
+partner forms: 9 ; ranks of the constant terms: partners 9 , obstructions 6 ; pairing of both 1.4068577508778624e-16
+rank of the forms 9 with the eight other left lattices 9 with the ninth of the report 9 ; the eight and the ninth alone 9
+== bounds
+least left length p^2 asked by colour, weak force and hypercharge: 2/3 + 1/2 + 2 Y^2 / k_Y; the rest up to 2 is hidden
+  k_Y = 5/3 {'Q': '6/5', 'u': '6/5', 'd': '4/5', 'L, H': '4/5', 'e': '6/5', '(3,2) of Y = 5/6': '2', 'charge 1/2': '3/10'}
+  k_Y = 7/3 {'Q': '25/21', 'u': '22/21', 'd': '16/21', 'L, H': '5/7', 'e': '6/7', '(3,2) of Y = 5/6': '37/21', 'charge 1/2': '3/14'}
+  k_Y = 17/3 {'Q': '20/17', 'u': '14/17', 'd': '12/17', 'L, H': '10/17', 'e': '6/17', '(3,2) of Y = 5/6': '24/17', 'charge 1/2': '3/34'}
+== named
+M43 k_Y 1.66667 Coxeter number of the left lattice 6 forces 66 residual 3.923385246805776e-16 {'rungs': 22, 'total weight': 336, 'massless w Y^2': 11.3333, 'rungs 6 Y^2': 12.0, 'all w Y^2': 23.3333, 'k_Y from the rule of g^2': 1.66667}
+   charges by class (steps, colour, weak, |6Y|, states): {'1': [[1, False, False, 0.0, 3], [1, False, False, 3.0, 4], [1, False, True, 0.0, 4], [2, False, False, 0.0, 1], [3, False, False, 0.0, 1]], '2': [[2, False, False, 0.0, 5]], '3': [[2, False, False, 3.0, 4]]}
+M56 k_Y 1.66667 Coxeter number of the left lattice 8 forces 64 residual 3.913294180009018e-16 {'rungs': 24, 'total weight': 288, 'massless w Y^2': 4.0, 'rungs 6 Y^2': 16.0, 'all w Y^2': 20.0, 'k_Y from the rule of g^2': 1.66667}
+   charges by class (steps, colour, weak, |6Y|, states): {'1': [[1, False, False, 0.0, 4], [1, False, False, 3.0, 5], [1, True, False, 1.0, 3], [2, False, False, 3.0, 1]], '2': [[2, False, False, 0.0, 3]], '3': [[2, False, False, 3.0, 4], [2, True, False, 1.0, 6]]}
+== tally out.json
+readings 561 largest relative residual of the nine rules 1.0146565569954403e-15
+total weight - 12 x states at -1/6 in all classes: {(1, 0): 508, (0, 0): 53}
+all w Y^2 - rungs k_Y / 2, largest: 0.00010000000000331966 ; k_Y from the rule of g^2, largest difference: 0.0
+one step, all 473 shifts; steps below zero in the classes V, 2V, 3V (3V with right momentum included): {(0, 2, 0): 63, (1, 0, 0): 126, (1, 0, 2): 270, (0, 2, 2): 14}
+one step, one heavy up 70 shifts; steps below zero in the classes V, 2V, 3V (3V with right momentum included): {(1, 0, 2): 42, (1, 0, 0): 13, (0, 2, 2): 8, (0, 2, 0): 7}
+one step, one heavy up, fractions bound 15 shifts; steps below zero in the classes V, 2V, 3V (3V with right momentum included): {(1, 0, 0): 1, (1, 0, 2): 6, (0, 2, 2): 4, (0, 2, 0): 4}
+class 1 readings 418 {'colour or weak': 191, 'singlets, some with Y': 219, 'only Y = 0': 8} 
+   states (steps, colour, weak, |6Y|): {'(1, False, False, 0.0)': 1727, '(1, False, False, 3.0)': 1529, '(1, False, True, 0.0)': 412, '(1, True, False, 1.0)': 69, '(1, False, False, 2.0)': 42, '(1, False, True, 3.0)': 32, '(1, True, False, 2.0)': 30, '(1, False, False, 1.5)': 12, '(1, False, False, 1.0)': 4}
+class 2 readings 90 {'colour or weak': 44, 'only Y = 0': 19, 'singlets, some with Y': 27} 
+   states (steps, colour, weak, |6Y|): {'(2, False, False, 0.0)': 369, '(2, True, False, 2.0)': 153, '(2, False, True, 3.0)': 102, '(2, False, False, 3.0)': 73, '(2, True, False, 1.0)': 15, '(2, False, True, 0.0)': 10}
+M58 {'lattice': 'A11 D7 E6-E6', 'h': 12, 'n': 1, 'small': [5, 4, 6, 8], 'k_Y': 1.66667, 'numbers': {'Qb': 0, 'xu': 0, 'xd': 3, 'xe': 0, 'L': 7, 'Hu': 4, 'N': 159, 'up': 1, 'up1': 1, 'down': 2, 'down1': 2, 'lep': 0, 'lep1': 0, 'frac': 120, 'loose': 0}, 'below zero (a, b, steps, states)': [[0, 0, 2, 4], [0, 2, 2, 7], [0, 4, 2, 7], [1, 1, 1, 5], [1, 5, 1, 1], [5, 1, 1, 1], [5, 5, 1, 5]], 'charges by class (steps, colour, weak, |6Y|, states)': {'1': [[1, False, False, 0.0, 4], [1, False, False, 3.0, 2]]}, 'residual': 3.0178826983955677e-16, 'rules': {'rungs': 12, 'total weight': 144, 'massless w Y^2': 4.0, 'rungs 6 Y^2': 6.0, 'all w Y^2': 10.0, 'k_Y from the rule of g^2': 1.66667}}
+M54 {'lattice': 'E6^4-E6', 'h': 12, 'n': 0, 'small': [0, 0, 3, 0, 0], 'k_Y': 2.33333, 'numbers': {'Qb': 0, 'xu': 0, 'xd': 3, 'xe': 3, 'L': 10, 'Hu': 7, 'N': 81, 'up': 0, 'up1': 0, 'down': 3, 'down1': 2, 'lep': 0, 'lep1': 0, 'frac': 168, 'loose': 0}, 'below zero (a, b, steps, states)': [[0, 0, 2, 6], [0, 2, 2, 6], [0, 4, 2, 6]], 'charges by class (steps, colour, weak, |6Y|, states)': {}, 'residual': 3.407223709060778e-16, 'rules': {'rungs': 0, 'total weight': 0, 'massless w Y^2': 0.0, 'rungs 6 Y^2': 0.0, 'all w Y^2': 0.0, 'k_Y from the rule of g^2': 2.33333}}
+== rates rt
+A11_D7_E6-A11.one shifts 2640 with three families and k_Y <= 6: 586 ; smallest k_Y 5/3: 93 ; below 7/3: 130
+A11_D7_E6-E6.one shifts 1721 with three families and k_Y <= 6: 279 ; smallest k_Y 5/3: 9 ; below 7/3: 24
+D8^3-D8.one shifts 1215 with three families and k_Y <= 6: 126 ; smallest k_Y 5/3: 17 ; below 7/3: 20
+E6^4-E6.one shifts 539 with three families and k_Y <= 6: 129 ; smallest k_Y 5/3: 26 ; below 7/3: 27
+== states
+A11_D7_E6-A11.one 103 largest residual 8.116890667181374e-16
+A11_D7_E6-A11 4 largest residual 8.116890667181374e-16
+A11_D7_E6-D7.one 70 largest residual 6.029822677658315e-16
+A11_D7_E6-E6.one 9 largest residual 5.074765201746465e-16
+A11_D7_E6-E6 6 largest residual 5.074765201746465e-16
+A12^2-A12.one 1 largest residual 2.954700721351234e-16
+A15_D9-A15.one 1 largest residual 5.969188722570645e-16
+A15_D9-D9.one 10 largest residual 1.0146565569954403e-15
+A17_E7-A17.one 1 largest residual 3.00813059999241e-16
+A6^4-A6.one 28 largest residual 6.103523864982312e-16
+A7^2_D5^2-A7.one 66 largest residual 5.70283961658015e-16
+A7^2_D5^2-D5.one 57 largest residual 6.716591586226609e-16
+A8^3-A8.one 17 largest residual 6.733835238893973e-16
+A9^2_D6-A9.one 55 largest residual 5.409867814849633e-16
+A9^2_D6-D6.one 8 largest residual 5.40500322954695e-16
+D10_E7^2-D10.one 4 largest residual 4.973667814424781e-16
+D10_E7^2-E7.one 1 largest residual 4.065259137984091e-16
+D12^2-D12.one 3 largest residual 8.0756553451288425e-16
+D16_E8-D16.one 1 largest residual 5.379195950009329e-16
+D6^4-D6.one 27 largest residual 5.049186256252522e-16
+D8^3-D8.one 17 largest residual 9.594088375848455e-16
+D8^3-D8 21 largest residual 9.594088375848455e-16
+E6^4-E6.one 29 largest residual 4.72533078738631e-16
+E6^4-E6 22 largest residual 4.72533078738631e-16

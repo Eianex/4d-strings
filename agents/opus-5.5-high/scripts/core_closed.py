@@ -24,9 +24,7 @@ def example():
             cross = v[0] * w[1] - v[1] * w[0]
             charge = y[p] - y[q] if cross > 0 else y[q] - y[p]
             t = abs(atan2(cross, v[0] * w[0] + v[1] * w[1])) / pi
-            print(
-                f"  {p}{q}: copies {abs(cross)}, left Y {charge}, angle {t:.3f}, energy {-t / 2:.3f}"
-            )
+            print(f"  {p}{q}: copies {abs(cross)}, Y {charge}, angle {t:.3f}, energy {-t / 2:.3f}")
 
 
 def flow():

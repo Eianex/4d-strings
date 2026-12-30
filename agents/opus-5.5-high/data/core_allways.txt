@@ -1,0 +1,58 @@
+== closings
+N | ways psi | families | joined by exchanges | D - 2 if only the unturned class is below zero: 24/psi | if all families are alike: 24 x families/psi
+ 1 | 1 | 1 | 1  ALL | 24 | 24
+ 2 | 3 | 2 | 2  ALL | 8 | 16
+ 3 | 4 | 2 | 2  ALL | 6 | 12
+ 4 | 6 | 3 | 2 | 4 | 12
+ 5 | 6 | 2 | 2  ALL | 4 | 8
+ 6 | 12 | 4 | 4  ALL | 2 | 8
+ 7 | 8 | 2 | 2  ALL | 3 | 6
+ 8 | 12 | 4 | 2 | 2 | 8
+ 9 | 12 | 4 | 2 | 2 | 8
+10 | 18 | 4 | 4  ALL | 4/3 | 16/3
+11 | 12 | 2 | 2  ALL | 2 | 4
+12 | 24 | 6 | 4 | 1 | 6
+13 | 14 | 2 | 2  ALL | 12/7 | 24/7
+14 | 24 | 4 | 4  ALL | 1 | 4
+15 | 24 | 4 | 4  ALL | 1 | 4
+16 | 24 | 6 | 2 | 1 | 6
+17 | 18 | 2 | 2  ALL | 4/3 | 8/3
+18 | 36 | 8 | 4 | 2/3 | 16/3
+19 | 20 | 2 | 2  ALL | 6/5 | 12/5
+20 | 36 | 6 | 4 | 2/3 | 4
+21 | 32 | 4 | 4  ALL | 3/4 | 3
+22 | 36 | 4 | 4  ALL | 2/3 | 8/3
+23 | 24 | 2 | 2  ALL | 1 | 2
+24 | 48 | 8 | 4 | 1/2 | 4
+== groups
+Z2 | parts 2 | every part undone gives the same type
+Z3 | parts 2 | every part undone gives the same type
+Z4 | parts 3 | fails when undoing a part of order [2]
+Z5 | parts 2 | every part undone gives the same type
+Z6 | parts 4 | every part undone gives the same type
+Z7 | parts 2 | every part undone gives the same type
+Z8 | parts 4 | fails when undoing a part of order [2, 4]
+Z9 | parts 3 | fails when undoing a part of order [3]
+Z10 | parts 4 | every part undone gives the same type
+Z11 | parts 2 | every part undone gives the same type
+Z12 | parts 6 | fails when undoing a part of order [2, 6]
+Z2 x Z2 | parts 5 | every part undone gives the same type
+Z2 x Z4 | parts 8 | fails when undoing a part of order [2, 4]
+Z3 x Z3 | parts 6 | every part undone gives the same type
+Z2 x Z2 x Z2 | parts 16 | every part undone gives the same type
+Z2 x Z6 | parts 10 | every part undone gives the same type
+Z2 x Z2 x Z3 x Z3 | parts 30 | every part undone gives the same type
+== halves
+two half turns: 6 pairs of 16 use both half turns; there each of the four spin structures has a vanishing plane, so any signs give zero; the other 10 do not vanish term by term
+== parity
+1 planes turned by a third: 2000 random even lattices, 3 enters the determinant an odd number of times
+2 planes turned by a third: 2000 random even lattices, 3 enters the determinant an even number of times
+3 planes turned by a third: 2000 random even lattices, 3 enters the determinant an odd number of times
+== masses
+E6-3 | 1 strings: |N*/N| = 3, threes odd, energies in units 1/3; 19 strings: |N*/N| = 27, threes odd, energies in units 1/3
+A222-3 | 1 strings: |N*/N| = 27, threes odd, energies in units 1/3; 19 strings: |N*/N| = 243, threes odd, energies in units 1/3
+D6-4 | 1 strings: |N*/N| = 4, threes even, energies in units 1/4; 11 strings: |N*/N| = 16, threes even, energies in units 1/4; 129 strings: |N*/N| = 64, threes even, energies in units 1/4
+A33-4 | 79 strings: |N*/N| = 256, threes even, energies in units 1/8
+D411-4 | 1 strings: |N*/N| = 16, threes even, energies in units 1/4; 17 strings: |N*/N| = 64, threes even, energies in units 1/4; 190 strings: |N*/N| = 256, threes even, energies in units 1/4
+A33-8 | 1 strings: |N*/N| = 4, threes even, energies in units 1/4; 5 strings: |N*/N| = 16, threes even, energies in units 1/4; 25 strings: |N*/N| = 64, threes even, energies in units 1/4
+E6-6 | 1 strings: |N*/N| = 3, threes odd, energies in units 1/3; 9 strings: |N*/N| = 12, threes odd, energies in units 1/6; 19 strings: |N*/N| = 27, threes odd, energies in units 1/3; 1108 strings: |N*/N| = 108, threes odd, energies in units 1/6

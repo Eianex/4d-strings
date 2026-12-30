@@ -1,0 +1,45 @@
+angles (a, b, a + b) in turns; the characteristic polynomial over the six directions is integral and the order is a power of two
+  order 2: angles 0, 1/2, 1/2; start of the turned class 0; det(1 - g) = 0
+  order 4: angles 0, 1/4, 1/4; start of the turned class -1/4; det(1 - g) = 0
+  order 4: angles 1/4, 1/4, 1/2; start of the turned class 0; det(1 - g) = 16
+  order 8: angles 1/8, 1/4, 3/8; start of the turned class -1/8; det(1 - g) = 4
+  order 8: angles 1/8, 3/8, 1/2; start of the turned class 0; det(1 - g) = 8
+  order 16 needs 8 directions: more than six
+D411-4_2_22 | D411-4 | SO(8) x SU(2) x SU(3) x SU(3) x SU(5) x SU(6)
+   |N*/N| = 256 | A2 pairs without left triality: (0, 576)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 4 | h 2 | three divides any order: False
+D411-4_2_13 | D411-4 | SO(8) x SU(3) x SU(3) x SU(4) x SU(5) x SU(5)
+   |N*/N| = 256 | A2 pairs without left triality: (0, 504)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 4 | h 2 | three divides any order: False
+D411-4_2_95 | D411-4 | E6 x SU(2) x SU(3) x SU(4) x SU(5)
+   |N*/N| = 256 | A2 pairs without left triality: (0, 1620)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 4 | h 2 | three divides any order: False
+A33-4_2_52 | A33-4 | E6 x SU(2) x SU(2) x SU(3) x SU(4) x SU(5)
+   |N*/N| = 256 | A2 pairs without left triality: (0, 1620)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 4 | h 2 | three divides any order: False
+A33-4_2_17 | A33-4 | SU(2) x SU(2) x SU(3) x SU(4) x SU(4) x SU(6)
+   |N*/N| = 256 | A2 pairs without left triality: (0, 348)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 4 | h 2 | three divides any order: False
+E6-3_2_10 | E6-3 | E6 x SU(7) x SU(7)
+   |N*/N| = 27 | A2 pairs without left triality: (0, 2280)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 3 | h 2 | three divides any order: True
+A222-3_2_10 | A222-3 | E6 x SU(3) x SU(3) x SU(3) x SU(6)
+   |N*/N| = 243 | A2 pairs without left triality: (0, 1716)
+   J = colour (2a + b)/3 + weak c/2 + Y: in N True, norm 4.0000 = 0.6667 + 0.5 + Y.Y 2.8333; k_Y = 5.6667; triality of J 1, weak parity 1
+   orders: right turn 3 | h 2 | three divides any order: True
+   first: (0, 0, 0, 0, 0, 0, 0, 1, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) E6 x E6 x E8 x SU(3) | ordered root pairs of A2 without 12 of 16332
+E6-3: strings 20; |N*/N| {3: 1, 27: 19}; {'none': 18, 'some colour without left triality': 2}
+   first: (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 0, 0, 0, 0, 0, 1, 0) E6 x E6 x SU(3) x SU(3) x SU(3) x SU(3) x SU(3) | ordered root pairs of A2 without 36 of 2940
+A222-3: strings 20; |N*/N| {27: 1, 243: 19}; {'some colour without left triality': 15, 'none': 5}
+D6-4: strings 141; |N*/N| {4: 1, 16: 11, 64: 129}; {'none': 141}
+A33-4: strings 79; |N*/N| {256: 79}; {'none': 79}
+D411-4: strings 208; |N*/N| {16: 1, 64: 17, 256: 190}; {'none': 208}
+A33-8: strings 31; |N*/N| {4: 1, 16: 5, 64: 25}; {'none': 31}
+   first: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 0, 0, 0, 2, 0) E6 x E7 x SU(2) x SU(2) x SU(3) x SU(6) | ordered root pairs of A2 without 12 of 5724
+E6-6: strings 1137; |N*/N| {3: 1, 12: 9, 27: 19, 108: 1108}; {'some colour without left triality': 24, 'none': 1113}

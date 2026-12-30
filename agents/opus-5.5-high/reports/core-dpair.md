@@ -4,6 +4,8 @@
 
 # core-dpair: ¿por qué es ligera la pareja d de M1, y qué la cura?
 
+> **Nota del 30 de diciembre de 2026, integración 86.** El suelo del protón de este informe supone mezcla total de familias. Con la que sale en M1 baja a 1,5 · 10⁷ GeV en P1 y 1,4 · 10⁷ en P2, y queda un hueco de unas siete veces hasta el Higgs, solo si tan β está cerca de 1 (R13882, R13887).
+
 > **Nota del 30 de diciembre de 2026, integración 85.** Comprobado hasta ocho campos por un segundo programa de la misma línea y modelo ([core-review104.md](core-review104.md), R13840 a R13849). **No es todavía un vacío:** quedan empujones con diez, once y doce campos, y el de doce no es lo primero que falla. Corregido: P1 necesita un factor de 1,5 a 1,7, no de 1,8 a 2,0, y en P2 pasan 7 sorteos de 8 sin margen, no 3 (la rejilla de `core_forces1.best` inflaba el fallo). El techo 1,5·10⁸ GeV es el de un error de medida, con tan β = 1 y sin mezcla de stops; el central es 1,0·10⁸. V < 10⁻¹¹³ no incluye las ecuaciones de 87.1 y 124.0 ni los tres valores pequeños.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13760 a R13769, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_dpair.py](../scripts/core_dpair.py). Datos: [core_dpair.json](../data/core_dpair.json), [core_dpair.txt](../data/core_dpair.txt).

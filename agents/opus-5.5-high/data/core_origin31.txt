@@ -1,0 +1,70 @@
+== axes
+plane 0 = space, planes 1, 2, 3 = inner; SU(3) of the inner planes has 6 roots
+  SU(4) with 12 roots, fourth direction = space sign: charge along it {'vector': {'1': 1, '-1': 1, '0': 6}, 'spinor +': {'1/2': 4, '-1/2': 4}, 'spinor -': {'1/2': 4, '-1/2': 4}}
+  SU(4) with 12 roots, fourth direction = supercharge that stays: charge along it {'vector': {'1/2': 4, '-1/2': 4}, 'spinor +': {'1': 1, '0': 6, '-1': 1}, 'spinor -': {'1/2': 4, '-1/2': 4}}
+  SU(4) with 12 roots, fourth direction = spinor of the other kind: charge along it {'vector': {'-1/2': 4, '1/2': 4}, 'spinor +': {'1/2': 4, '-1/2': 4}, 'spinor -': {'0': 6, '-1': 1, '1': 1}}
+  third inner number q = s1 + s2 + s3 of the 4 with hand +1/2: ['-1/2', '-1/2', '-1/2', '3/2'] = 3 x (-1/2) and 1 x (+3/2); B - L of (quark x 3, lepton) = 1/3, -1: q = -3/2 (B - L)
+== entries
+  (1,1,-2)/3   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 2 of 2: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,1,-2)/4   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 3 of 3: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,1,-2)/6   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 5 of 5: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,2,-3)/6   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 5 of 5: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,2,-3)/7   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 6 of 6: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,2,-3)/8   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 7 of 7: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,3,-4)/8   unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 7 of 7: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,4,-5)/12  unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 9 of 11: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+  (1,5,-6)/12  unturned {('-1/2', '-3/2'): 1, ('-1/2', '1/2'): 3, ('1/2', '-1/2'): 3, ('1/2', '3/2'): 1} | turned sectors with massless fermions 7 of 11: only [('-1/2', '1/2'), ('1/2', '-1/2')]
+== strings
+M1, fields of our matter by kind: q of the boson in units of the turn {'Q': {'-1': 4}, 'Qb': {'-1': 1}, 'u': {'-1': 3}, 'd': {'-1': 11}, 'db': {'-1': 8}, 'e': {'-1': 5}, 'eb': {'-1': 2}, 'L': {'-1': 9}, 'H': {'-1': 6}}
+M1, unturned matter: which inner plane it uses (space would be 0) {'e': {2: 1}, 'eb': {3: 1}, 'L': {2: 1}}
+M1, all 132 multiplets, neutral and extra ones included: {'-1': 132}
+== bosons
+SO(2) and SO(10) x E8, level one: same S and T after 0 <-> v and a minus sign on the spinors: True
+sign of space = product of the five signs (3 of colour, 2 of the weak force); states of each hand:
+   16 B-L -1 doublet 2
+   16 B-L -1/3 singlet 6
+   16 B-L 1 singlet 2
+   16 B-L 1/3 doublet 6
+   16bar B-L -1 singlet 2
+   16bar B-L -1/3 doublet 6
+   16bar B-L 1 doublet 2
+   16bar B-L 1/3 singlet 6
+== energy
+start of a plane with turn t: -1/8 + t/2; space, inner sum, inner / space, total
+  (1,1,-2)/3   -1/8 1/8 -1 0 <- opposite
+  (1,1,-2)/4   -1/8 1/8 -1 0 <- opposite
+  (1,1,-2)/6   -1/8 -1/24 1/3 -1/6 
+  (1,2,-3)/6   -1/8 1/8 -1 0 <- opposite
+  (1,2,-3)/7   -1/8 3/56 -3/7 -1/14 
+  (1,2,-3)/8   -1/8 0 0 -1/8 
+  (1,3,-4)/8   -1/8 1/8 -1 0 <- opposite
+  (1,4,-5)/12  -1/8 1/24 -1/3 -1/12 
+  (1,5,-6)/12  -1/8 1/8 -1 0 <- opposite
+one sign costs 1/8: space 1/8 + three inner 3/8 = 1/2 (supercharge); three colour signs 3/8 + two weak signs 2/8 = 5/8 (family)
+part along the fourth direction, q^2/6: single entry 3/8 | triple entry 1/24 + SU(3) 1/3 = 3/8
+2^(n-1) = n + 1 (half of the spinor of n planes against n + 1): {1: (1, 2), 2: (2, 3), 3: (4, 4), 4: (8, 5), 5: (16, 6)}
+== quarter
+fermions of hand +1/2, 23 strings together
+  one supercharge
+     q -3/2 unturned charge of a force 1636
+     q 1/2 turned matter 8440
+     q 1/2 unturned matter 948
+  as stored, no supersymmetry
+     q -1/2 turned matter 2924
+     q -1/2 unturned matter 362
+     q -3/2 unturned matter 846
+     q 1/2 turned matter 4372
+     q 1/2 unturned matter 434
+     q 3/2 unturned matter 110
+   one supercharge q 1/2 Q of a set with net three, turned 24
+   one supercharge q 1/2 Q of a set with net three, unturned 2
+   stored q -1/2 Q of a set with net three, turned 23
+   stored q -1/2 Q of a set with net three, unturned 8
+   stored q -3/2 Q of a set with net three, unturned 10
+   stored q 1/2 Q of a set with net three, turned 46
+   stored q 1/2 Q of a set with net three, unturned 10
+matter by size of q: fields, and fields without a partner of opposite charge and the same hand
+   one supercharge |q| = 1/2 9388 3846
+   one supercharge |q| = 3/2 0 0
+   stored |q| = 1/2 8092 3152
+   stored |q| = 3/2 956 0

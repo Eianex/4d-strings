@@ -4,6 +4,8 @@
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
 
+> **Nota del 30 de diciembre de 2026, integración 86.** En 5.1, donde dice «83 tienen D = 0» debe decir **100**, y de las 1440 paridades de materia la cumplen 130; de esas, ocho dejan tres familias. El programa `core_direct.level` fallaba en los dos sentidos. Las conclusiones no cambian (R13923, R13924).
+
 > **Nota del 30 de diciembre de 2026, integración 78.** **CORRECCIÓN** (`core-forces56`, `core-baryon60`): en el punto A las fuerzas se juntan solo con masas libres. No se ha rehecho en A; en Azc falla por 6 o más (R12586). El límite del protón puede apoyarse en un término nulo (R12724).
 
 > **Nota del 30 de diciembre de 2026, integración 76.** En A y B el número bariónico es una fuerza entera, contado con enteros: E y G′ están apagados (R12663, R12667). El corte de `unbroken` es bueno en los puntos guardados.

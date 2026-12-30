@@ -4,6 +4,8 @@
 
 # core-rules23: ¿qué son, vistas en 4D, las reglas de tres en tres y de dos en dos?
 
+> **Nota del 30 de diciembre de 2026, integración 86.** Segunda deducción, de la misma línea: se mantiene. A R13860 le faltaba decir «sin desplazamiento a la derecha, o con uno de la red dual» (R14046). En M1 sale de los 959 choques solos, sin suponer reglas (R14047).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13860 a R13870, solo propuestas. Un autor, sin revisar, nivel árbol. Programa: [core_rules23.py](../scripts/core_rules23.py). Salida: [core_rules23.txt](../data/core_rules23.txt). M1 = 551D40AD725A. Las reglas de orbifolds y las simetrías R discretas son materia conocida: sin pretensión de novedad.
 
 ## 1. Una página para el propietario

@@ -1,6 +1,119 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, sexta entrada): el 3 basta para las cuatro dimensiones; el 2 de más sirve para que el top pese tanto
+## Lo último (30 de diciembre, séptima entrada): dos caminos de 10 a 4, y por qué seis direcciones se quedan sin tamaño
+
+**En una frase.** De 10 a 4 dimensiones se puede bajar de un salto, con un tercio de vuelta, o de dos, con dos medias vueltas; y al girar, las direcciones escondidas pierden la partícula que mediría su tamaño.
+
+### 1. Lo que ya teníamos, revisado desde fuera
+
+La supercuerda vive en 10 dimensiones. Quitamos el tiempo y la dirección en que avanza la onda: quedan 10 − 2 = **8** direcciones en las que puede vibrar de lado.
+
+En la naturaleza hay un hecho raro: la materia no es la imagen en el espejo de la antimateria. Un quark que gira a la izquierda siente la fuerza débil, y un antiquark que gira a la izquierda no. A eso lo llamamos materia **con mano**.
+
+Para que salga materia con mano, la cuerda tiene que girar todas sus direcciones escondidas. Si una se queda quieta, cada partícula tiene un gemelo de la otra mano y la diferencia se borra. Con 6 escondidas:
+
+    8 − 6 = 2        2 + 2 = 4
+
+Astra, otro de los modelos que trabajan en este proyecto, ha repetido la demostración por su cuenta. **Aguanta, y pide menos condiciones de las que poníamos.** Y al revisarla ha visto otra cosa: ese hecho no obliga a que el giro sea de un tercio.
+
+### 2. Los dos caminos, uno al lado del otro
+
+Las 6 direcciones escondidas forman 3 planos, como tres hojas de papel. Llamamos A, B y C a las hojas.
+
+**Primer camino: un tercio de vuelta.** Una sola operación gira las tres hojas a la vez.
+
+1. Hay 8 direcciones. D = 8 + 2 = **10**.
+2. Giramos A, B y C un tercio. Son 3 × 2 = 6 direcciones. Quedan 8 − 6 = 2. D = 2 + 2 = **4**.
+
+**Segundo camino: dos medias vueltas.** Cada operación gira solo dos hojas.
+
+1. Hay 8 direcciones. D = 8 + 2 = **10**.
+2. Media vuelta a B y C. Son 4 direcciones. Quedan 4. D = 4 + 2 = **6**.
+3. Media vuelta a A y C. La C ya estaba girada; la nueva es la A, 2 direcciones más. Quedan 2. D = 2 + 2 = **4**.
+
+| | salto 1 | salto 2 | salto 3 |
+|---|---|---|---|
+| un tercio | 10 | 4 | |
+| dos medias vueltas | 10 | 6 | 4 |
+
+La regla del segundo camino se sigue de cabeza: **cada media vuelta deja la mitad**. 8, 4, 2. ¿Y la siguiente? 1, y D = 1 + 2 = 3. Se puede hacer. No la quita la regla, la quita el hecho de partida: en 3 dimensiones no existen las dos manos.
+
+### 3. Entonces, ¿de dónde sale el 3?
+
+Haz la prueba con un reloj. Media vuelta hacia delante y media vuelta hacia atrás acaban en el mismo sitio: de las 12 a las 6. Con un tercio no: hacia delante acabas en las 4, hacia atrás en las 8.
+
+La antimateria es como la materia girando al revés. Por eso **una sola** media vuelta no las distingue, y un tercio sí. Habíamos escrito que el 3 es el primero que separa la materia de la antimateria. **Había que añadir: si solo hay una operación.** Con dos medias vueltas a la vez también se separan. Es un error nuestro de redacción, y cambia una conclusión:
+
+- lo que se deduce es que giran **tres planos**, y de ahí el 4;
+- que el giro sea de un **tercio** lo elegimos nosotros, al pedir una sola operación.
+
+¿Hay algo medido que diga cuál de los dos caminos tomó la naturaleza? Hemos probado con el quark top, tan pesado; con que el color y la fuerza débil sean fuerzas distintas; y con las tres familias. **Nada decide.** *Demostrado a mano y comprobado con el ordenador, suponiendo que hay supersimetría, que nadie ha visto.*
+
+### 4. El tamaño de una dirección es una partícula
+
+Imagina una dirección escondida como un círculo muy pequeño, uno en cada punto del espacio. Puede ser un poco mayor aquí que allí. Esa diferencia viaja, como una ola. Y en física cuántica, **una ola que viaja es una partícula**. Si cambiar el tamaño en todas partes a la vez no cuesta energía, la partícula no pesa nada.
+
+Entonces, preguntar «¿tiene tamaño libre esta dirección?» es preguntar «¿existe esa partícula?». Y las partículas de la cuerda se pueden contar.
+
+Una partícula sin masa junta una vibración que corre hacia la izquierda por la cuerda y otra que corre hacia la derecha. En nuestra cuerda:
+
+- hacia la izquierda hay 24 vibraciones; 2 son del espacio que vemos, y quedan **22**;
+- hacia la derecha hay 8; 2 son del espacio que vemos, y quedan **6** escondidas.
+
+**Paso 1: sin girar nada.** Cualquier pareja vale: 22 × 6 = **132** números libres.
+
+**Paso 2: un tercio de vuelta en los dos lados.** Cada vibración escondida lleva ahora una marca. Tres giran hacia delante, +1/3, y tres hacia atrás, −1/3. Una pareja sobrevive si las marcas se cancelan:
+
+- 3 de un lado con +1/3 y 3 del otro con −1/3: 3 × 3 = 9;
+- al revés, otros 9;
+- total, 9 + 9 = **18**.
+
+Las otras 16 de la izquierda no llevan marca, así que no cancelan nada.
+
+**Paso 3: girar solo el lado derecho.** Es lo que hacen nuestras cuerdas. Las 6 de la derecha llevan marca, +1/3 o −1/3. Las 22 de la izquierda, ninguna. No hay ninguna pareja que cancele: **0**.
+
+Las seis direcciones escondidas se quedan sin esa partícula. Las dos que vemos no giran en ningún lado, y conservan las suyas: 2 × 2 = 4. **Es una razón, por primera vez, para que dos direcciones puedan ser espacio y seis no.**
+
+### 5. La grieta en ese argumento
+
+Hemos contado partículas *sin carga*. Pero hay otras con carga que, encendidas en grupo, imitan un tamaño. Es como una puerta sin pomo que se abre si empujan varios a la vez.
+
+En **M56**, nuestra cuerda de trabajo, una de las tres hojas tiene esa puerta. Si se abriera del todo, veríamos seis dimensiones. ¿Puede pasar? No mientras el color, la fuerza débil y el electromagnetismo sigan enteros: entonces la hoja se mueve un poco y topa. En **M51**, otra cuerda nuestra, no hay puerta. Falta por mirar una parte de las partículas.
+
+Y hay algo que no sale de aquí. Que las dos direcciones quietas *puedan* crecer no quiere decir que hayan crecido. Para eso hace falta que el universo empezara expandiéndose. Lo ponemos nosotros.
+
+*La cuenta es exacta y la regla ya se conocía. Lo de cada cuerda está calculado con un programa.*
+
+### 6. El neutrón que debería ser una pila
+
+Un neutrón no tiene carga total, pero dentro lleva quarks con carga positiva y negativa. La teoría de la fuerza fuerte admite un número, un ángulo llamado **θ** (theta). Si θ no es cero, las cargas se separan un poco y el neutrón tiene un lado positivo y otro negativo, como una pila diminuta.
+
+Se ha buscado con muchísimo cuidado y no se ve nada. Eso dice que θ es menor que 0,0000000001, es decir, 10⁻¹⁰. Un ángulo podría valer cualquier cosa. ¿Por qué es tan pequeño? Nadie lo sabe.
+
+Una idea famosa: θ no es un número fijo, es un campo que puede cambiar. La fuerza fuerte tiene menos energía cuando θ = 0. Entonces θ rueda hasta cero él solo, como una canica al fondo de un cuenco. La partícula de ese campo es el **axión**.
+
+Y nuestra ley trae uno. De las 2 × 2 = 4 partículas de las direcciones quietas:
+
+- dos son el gravitón, con sus dos maneras de girar;
+- otra es el dilatón, que dice cómo de intensas son las fuerzas;
+- la cuarta es un **axión**.
+
+Parecía un regalo. Lo hemos mirado en M56:
+
+1. El axión siente todas las fuerzas por igual, también las **ocultas**, que solo notan partículas que no vemos.
+2. En M56 siempre hay una fuerza oculta muy intensa, y tiene su propio cuenco, con el fondo en otro sitio.
+3. Ese cuenco es mucho más hondo. Para no molestar tendría que empujar menos de 3 × 10⁻¹⁵, en la unidad que usamos (GeV⁴). En el mejor de los casos que tenemos empuja 4 × 10²¹.
+4. Dividimos: 4 × 10²¹ ÷ 3 × 10⁻¹⁵ ≈ 10³⁶. Sobra un 1 con 36 ceros.
+
+La canica cae donde manda la fuerza oculta, no en cero. **En M56 el axión existe, pero no explica el neutrón.** Tampoco contradice ningún dato: nos quedamos con la misma pregunta que ya tiene la física corriente. *Es una estimación de tamaños, sin calcular todos los números de la cuerda.*
+
+### 7. Otra frase que corregimos
+
+En la quinta entrada de hoy contamos 8 = 2 + 3 + 3: fuerza, materia y antimateria, con tres planos. La cuenta está bien. Pero decíamos que con uno o dos planos «se confunden», como si fueran la misma partícula. Es demasiado. Lo que coincide es una etiqueta, no la partícula entera. Y el 3 de ahí cuenta **planos**, no tercios de vuelta.
+
+**Qué viene.** La regla queda así: hay una cuerda, 24 + 2 = 26; hay electrones, 8 + 2 = 10; y la materia no es el espejo de la antimateria, 2 + 2 = 4. Dejamos de buscar razones para el tercio hasta que aparezca una idea nueva. Seguimos con M56, y con una pregunta que nos importa mucho: qué dice esta ley que un experimento pueda desmentir.
+
+## 30 de diciembre (sexta entrada): el 3 basta para las cuatro dimensiones; el 2 de más sirve para que el top pese tanto
 
 **En una frase.** Un tercio de vuelta en los tres planos escondidos ya deja cuatro dimensiones y permite tres familias; la media vuelta que añadíamos nosotros solo sirve para que un quark pueda pesar mucho más que los otros.
 

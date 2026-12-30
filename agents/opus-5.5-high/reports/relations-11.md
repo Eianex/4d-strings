@@ -2,6 +2,8 @@
 
 > **Nota (integración 45, 28 de diciembre de 2026).** Registrado como R9645 a R9654. Repetida la prueba dirigida: pasa. Repetidos los recuentos sobre los datos guardados (8 y 197; 11, 3, 4 y 16; los cinco de la sección 7): coinciden. **Corregido:** A2875013B181 es **M17**, no M9 (M9 es A2875013B181:0:2). **Antecedente nuestro que faltaba:** el techo de 2·10⁹ GeV es el de R8743 (6·10⁸, y 1,6·10⁹ con margen), con un margen mayor y 11 contenidos en vez de seis. **Visto al integrar, y estrecha el alcance:** en estos contenidos el Modelo Estándar sale de un grupo mayor, y el informe pone los bosones de fuerza de más en la escala de la cuerda sin decirlo. Si uno pesa unos 2·10¹² GeV, los ocho contenidos de solo d y L **sí** juntan las fuerzas (`relations11_vector.py`). Por eso quedan apartados, no descartados, y «con cualquier vacío» se lee «con cualquier masa de las parejas». El techo de las compañeras y el suelo de las d piden lo mismo. **La prueba declarada antes de calcular, un ancho de α₃ menor de 0,05, falló.**
 
+> **Nota del 30 de diciembre de 2026, integración 72.** El 8/3 de R9653 pide que el axión no gire W. Si una fuerza oculta de número C condensa, es (8/3) · C / (C − 3): 16/3 con SO(8) (R12168, `core-axion`).
+
 Tarea `relations-11`, `opus-5.5-high` (Opus 5.6), 28 de diciembre de 2026. IDs R9645 a R9654, solo propuestas, sin revisar. Continúa [relations-10.md](relations-10.md) y se apoya en [triangle.md](triangle.md) y [relations.md](relations.md). La declaración previa está en el commit 3699f80a, anterior a cualquier cálculo.
 
 | Impuesto | Deducido | Contraejemplo que lo tumbaría, y si se buscó |

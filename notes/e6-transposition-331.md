@@ -9019,9 +9019,75 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - **Límite:** un término de más de cuatro campos podría compensar ψ × B solo con valores grandes (`heuristic`). Una protección de orden 4 o más, sin mirar.
 - **Decisión:** M59 a reserva. Regla: D y F a cuatro campos con el grupo oculto entero y coeficientes calculados antes de contar masas. El juego de 27 de M56 tiene aún sus ocho ecuaciones de cuatro campos con coeficientes 1.
 
+## 483. Paso 3: revisión independiente y dos caminos (R12180 a R12191)
+
+`core_halves.py`. Fracciones exactas, supersimetría en el espacio, campos internos libres.
+
+- **Revisión de Astra (su R8391, issue #1118, PR #1119, `eda0aab4`; no está en este registro).** R11820 se sostiene, y pareja a pareja: un eje interno común a cada (g, h) que conmuta anula el índice término a término, sin eje común a todo el grupo. Una pareja de SU(3) sin eje común es Z₂ × Z₂ (las tres medias vueltas diagonales) o contiene un elemento de traza compleja: det(1 − g) = conj(tr g) − tr g ≠ 0. En los tres giros que deja `core-steps`, con dos primos impuestos, las 32 de 36, 24 de 36 y 128 de 144 parejas que quedan generan un grupo de orden múltiplo de 3; solo el segundo pide además el 2. Condición necesaria; no se ha enseñado un índice distinto de cero.
+
+| | dos medias vueltas | un tercio |
+|---|---|---|
+| direcciones quietas | 8, 4, 2 | 8, 2 |
+| D | 10, 6, 4 | 10, 4 |
+| una dirección girada devuelve | 1/48 + 1/24 = 1/16 | 1/72 + 1/144 = 1/48 |
+| vacío NS derecho de una clase girada | −4/16 + 4/16 = 0 | −2/16 + 6/48 = 0 |
+| 1 + 3 en 24 ÷ [(1 + 2)(1 + 3)] | elementos del grupo | maneras de cerrar |
+| redes derechas con giro solo a la derecha | clases: potencia de 2; D₆, D₄ + 2A₁, 2A₃, 6A₁ | 3 (E₆) o 27 (3A₂) |
+| mano en la clase sin girar | no; fases 1/4 y 3/4 en las giradas | sí |
+| masas up a primer orden | (m, 0, 0) o (m, m′, 0) | en E₆, (m, m, 0) |
+| tres familias | 16 → 1 en cada clase | E₆ con una clase de Q, o dos líneas |
+
+- Redes: (1 − h₁)x + (1 − h₂)x + (1 − h₃)x = 4x ∈ L, así que |L*/L| es potencia de 2 (R12182). Ninguna sirve para los dos caminos.
+- Dos medias vueltas como fases sobre E₈ dejan E₆, D₆ + 2A₁, A₇ o 2D₄: nunca un SU(3) aparte (R12187).
+- Una tercera media vuelta que conmute da D = 3 (R12181, R11822): la quita el hecho observado, no la regla.
+- **Veredicto (R12190, R12191).** Común: tres planos girados, 8 − 6 = 2. El primo 3 equivale a pedir una sola operación, la más corta. Ninguno de los tres hechos probados separa los caminos.
+- **CORRECCIÓN a R11161 y a la sección 479:** «el primer orden que separa materia de antimateria» es para una operación; «termina en un tercio de vuelta» pasa a «termina en tres planos que giran». **A la sección 475:** 8 = 2 + 3 + 3 cuenta polarizaciones de la cuerda madre; el flujo espectral cambia también el peso y no identifica estados físicos.
+
+## 484. Qué direcciones internas conservan un tamaño (R12200 a R12211)
+
+`core_sizes.py`. Escalares neutros de la clase sin girar = media sobre el grupo de tr(g izquierda) · tr(g derecha interna). Regla conocida.
+
+| giro | en los dos lados | solo a la derecha |
+|---|---|---|
+| ninguno | 36 + 96 = 132 | |
+| (1, 1, 1)/3 | 18 | 0 |
+| (1, 1, 2)/6 | 10 | 0 |
+| una media vuelta | 52 | 44 |
+| dos medias vueltas | 12 | 0 |
+
+- Con giro solo a la derecha y cuatro supercargas, dilatón y axión son los únicos escalares sin carga izquierda, clases giradas incluidas (R12201).
+- **Sin tamaño neutro no implica «no crece» (R12204).** Con c = número de direcciones planas independientes que mueven el plano de 1/3, clase sin girar (rango exacto):
+
+| | c | c con nuestras fuerzas enteras |
+|---|---|---|
+| M56 | 3, abre a D = 6 | 1, acotada |
+| M43 | 1, acotada | 0 |
+| M51 | 0 | 0 |
+| M30 | 3 | 1 |
+| M44 | 2 | 1 |
+
+  Los planos de 1/6 tienen c = 0 en las cinco. Con c = 1 no abre: 2 no es valor de a² − ab + b². M57, versión A, tiene los 18 neutros.
+- **CORRECCIÓN a `core-large` §6 (R10870):** M56 no está del todo en la clase sin tamaños.
+- «La izquierda no gira» y «sin tamaño libre» son independientes (R12208: M1; M56, M30, M44). Control con D = 6: giro (1, 1)/6 a la derecha, (1, 1)/3 a la izquierda sobre D₄, sin ningún escalar en la clase sin girar, H − V = 506 − 262 = 244 (R12209).
+- En R11604, Fase se debilita a «la operación no mueve las clases de la red derecha» (R12210).
+- **Abierto (R12205):** las clases giradas en M43, M51 y M56. **Impuesto:** que las dos quietas sean grandes.
+
+## 485. El cuarto estado del paso 3: un axión que no fija θ en M56 (R12160 a R12171)
+
+`core_axion.py`. Tamaños con coeficientes de orden uno.
+
+- Las simetrías de fase del lado derecho giran W por tercios como mucho: 3 veces la clase de W es neutra, 1 y 2 no (R12160, como R10943). W⁴ acompaña siempre a W.
+- **14 juegos de valores de M56:** 13 fases comidas; quedan de 2 a 15 con la universal. Productos neutros de 4 a 33 valores fijan las demás, con un empujón al menos 10⁴⁹ veces mayor que el que admite θ < 10⁻¹⁰ (R12161, R12162). En 12 de los 14 un producto de 2 a 11 valores con la carga de W fija también la universal (R12163).
+- **En los dos con simetría de tercios (5 y 10):** m⁵/M_P = 4 · 10²¹ GeV⁴ a m = 10⁸ GeV, contra 3 · 10⁻¹⁵ admitidos: 10³⁶. Solo valdría con un gravitino de menos de 6 GeV (R12164). Con 1/α = 17,5 el peso e^(−2π/α) también sobra (R12166).
+- E/N = (k₂ + k_Y)/k₃ = 8/3 si W no gira. Con un condensado de número C: acoplo al gluon 1 − 3/C, E/N = (8/3) · C/(C − 3); 16/3 en SO(8); sin acoplo con C = 3 (R12167, R12168). **Alcance de R9653, estrechado.**
+- **Veredicto (R12171):** ni predicción ni conflicto; θ sigue abierto en M56.
+- **Sin mirar:** simetrías que actúen a los dos lados (Z₄R de M45, que con los tercios giraría W en 1/6) y CP exacta rota solo por los valores.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez, y ahora con una condición más clara: tiene que encender un valor que note el cuarto color, como 267 · 295 · 308, o strange = muon (R12111). Lo demás, igual: D = 0, ninguna F con un término solo hasta seis campos, parejas de carga ±1/2 con masa, m_S ≈ 10⁸ GeV, un término de charm con coeficiente calculado y distinto de cero. **(En marcha, sin conclusiones)** `core-third`: si una cuerda con el tercio solo puede ser nuestro mundo pese a (m, m, 0). **(Regla)** A toda cuerda nueva, antes de mirar masas: R12113 (segundos) y D y F a cuatro campos con el grupo oculto entero (R12146). **(Ahora con más motivo)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 de M56. **(Si se vuelve a M59)** Una protección del protón distinta de la paridad bariónica, de orden 4 o más. **(Revisión externa)** R12031, R12053, R12146, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
+**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: primero, los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 valores, resueltas con D = 0 del grupo oculto entero; después, un valor que note el cuarto color, el charm con coeficiente distinto de cero y las parejas de carga ±1/2 con masa. **(En marcha, sin conclusiones)** `core-third`, si una cuerda con el tercio solo puede ser nuestro mundo; `core-predict`, qué consecuencias comunes a los dos caminos podría contradecir un experimento. **(En M56, una sola comprobación)** Con los 27 valores encendidos, ¿algún conjunto plano de las clases giradas mezcla el plano de 1/3 (campos 4, 25 y 27) y deja enteras nuestras fuerzas? Prueba de R8501: un vector entero de longitud cero en las clases de índice 1. **(θ)** En M45, ¿hay D = 0 con Z₄R y los tercios enteros a la vez? Giraría W en 1/6. Si no, CP exacta rota solo por los valores. **(Regla)** No abrir más búsquedas de una razón para el giro de un tercio sin una idea nueva. **(Revisión externa)** R12146, R12182, R12201 y R12209.
+
+Anteriores (30 de diciembre, sexta entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez, y ahora con una condición más clara: tiene que encender un valor que note el cuarto color, como 267 · 295 · 308, o strange = muon (R12111). Lo demás, igual: D = 0, ninguna F con un término solo hasta seis campos, parejas de carga ±1/2 con masa, m_S ≈ 10⁸ GeV, un término de charm con coeficiente calculado y distinto de cero. **(En marcha, sin conclusiones)** `core-third`: si una cuerda con el tercio solo puede ser nuestro mundo pese a (m, m, 0). **(Regla)** A toda cuerda nueva, antes de mirar masas: R12113 (segundos) y D y F a cuatro campos con el grupo oculto entero (R12146). **(Ahora con más motivo)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 de M56. **(Si se vuelve a M59)** Una protección del protón distinta de la paridad bariónica, de orden 4 o más. **(Revisión externa)** R12031, R12053, R12146, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
 
 Anteriores (30 de diciembre, quinta entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: D = 0; ninguna F con un término solo hasta seis campos; las parejas de carga ±1/2 con masa, contando productos de 7 y 8 valores; m_S ≈ 10⁸ GeV con 1/α de 17 a 18; un término de charm con coeficiente calculado y distinto de cero; y un producto que separe muon de strange, como 267 · 295 · 308 con uno de los cuatro que cancelan la F del 25. Una sola pregunta al programa entero. Antes, la regla que hace cero tres campos de orden 3 con tres del plano girado 1/3. Si no hay punto, las mismas preguntas a la hija 110. **(En marcha, sin conclusiones)** `core-second2`, qué se pierde si la operación 2 × 3 de la versión B se queda en su parte de orden 3; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado. **(Después)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27. **(Revisión externa)** R12031, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
 

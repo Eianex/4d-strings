@@ -4,6 +4,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 71.** El patrón de M56 (SU(4) × SU(2) × SU(2), seis familias y k_Y = 2/3 + 1) **no** es la causa común del 5/3 que pregunta el §11: `core-fourth` lo encuentra en 20 de 473 cuerdas, ninguna de ellas con un solo up pesado (R12105, R12107, R12114). Es cierto dentro de M56 y M38. En §7, «ahí termina la ley» vale para la versión B y con supersimetría.
 
+> **Nota del 30 de diciembre de 2026, integración 72.** «La ley termina en un tercio de vuelta en tres planos» pasa a «termina en tres planos que giran». Un tercio es la forma con una sola operación; dos medias vueltas son la otra (R12190, `core-halves`). El resto del informe no cambia.
+
 # core-second2: ¿qué obliga al 2 de la operación 2 × 3?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-68. IDs R12040 a R12053, solo propuestas. Rama `opus-5.5-high/core-second2`. Un autor, sin revisar, a nivel árbol y con supersimetría en el espacio. Programas: [core_second2.py](../scripts/core_second2.py) y [core_second2_torus.py](../scripts/core_second2_torus.py). Salidas: [core_second2.txt](../data/core_second2.txt) y [core_second2.json](../data/core_second2.json).

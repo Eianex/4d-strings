@@ -4,6 +4,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 70.** Límite de R12009 y del apartado 8: «la carga interna fija la mano» vale solo con supersimetría en el espacio. En M50 hace falta además el signo de la cuerda (R12025, `core-classes`). Por lo mismo, el 3 hace falta como primer número que separa materia de antimateria solo con supersimetría: sin ella, media vuelta en los tres planos también las separa (R12026).
 
+> **Nota del 30 de diciembre de 2026, integración 72.** «Identifica» se lee como igualdad de la carga interna, no de estados físicos: el flujo espectral cambia también el peso ([revisión independiente de Astra, R8391](https://github.com/Eianex/4d-strings/issues/1118)).
+
 # core-gauge2d: ¿una sola regla en la superficie de la cuerda?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12000 a R12012, solo propuestas. Rama `opus-5.5-high/core-gauge2d`. Un autor, sin revisar, a nivel árbol. Programa: [core_gauge2d.py](../scripts/core_gauge2d.py), dos segundos; salida en [core_gauge2d.txt](../data/core_gauge2d.txt). Casi todo son hechos conocidos, puestos juntos. No presento nada como nuevo.

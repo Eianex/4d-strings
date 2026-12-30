@@ -749,11 +749,18 @@
 ~gravedadpasos|leylados|los quarks eligen un lado de cada clase
 ~gravedadpasos|leytrespasos|los dos primeros pasos
 ~cadenaentera|gravedadpasos|usa sus dos lados
-~cadenaentera|leypalabras|quiere cambiar la supercuerda por «punto a punto»
+~cadenaentera|leypalabras|cambia la supercuerda por «punto a punto» y por cuentas separadas
 ~axion24|leyaxion|el mismo axión
 ~costemateria|leymodo|el 1/6 que paga la materia
 ~costemateria|leynumeros|1/72 y 1/144 tampoco salen
 ~familiasplanos|leymedias|el camino de las medias vueltas
+~cadenaentera|puntoapunto|lo pone a mano
+~tetraedro|familiasplanos|una familia por plano
+~tetraedrodividir|leynumeros|donde sí aparecen
+~rondacorte|familiasplanos|su forma más corta no tiene Higgs
+~pasotresuniversal|leytrespasos|el tercer paso no es una ley de la materia
+~loqueexiste|gravedadpasos|se deduce de sus dos lados
+~giro32|loqueexiste|ligera, no puede ser una vibración
 ~familiasplanos|tresplanos|la misma imagen, con el tercio
 ~primostodas|leycadena|no explica su 2 × 3
 ~marcam1|cargatres|la carga que se buscaba

@@ -10524,3 +10524,215 @@ def test_r14300_r14508_integration_89():
 
     # core-torsion: 26 states of charge 1 and one of charge -2 for each family
     assert 26 - 2 == 12 * 2 and -216 == 12 * -18
+
+
+def test_r14480_r14667_integration_90():
+    """Integration 90: the counts of its reports by hand."""
+    import itertools
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    h = Fr(1, 2)
+
+    # core-tetra: four tilted planes w_j = (z0 +- z1 +- z2 +- z3) / 2, even number of minus signs
+    tilt = [(1, a, b, a * b) for a in (1, -1) for b in (1, -1)]
+    assert [sum(w[i] for w in tilt) for i in range(4)] == [4, 0, 0, 0]
+    turns = [lambda z: (z[0], -z[1], -z[2], z[3]), lambda z: (z[0], z[1], -z[2], -z[3])]
+    turns.append(lambda z: (z[0], z[3], z[1], z[2]))
+    gens = [tuple(tilt.index(g(w)) for w in tilt) for g in turns]
+
+    def times(a, b):
+        return tuple(a[b[i]] for i in range(4))
+
+    group = {tuple(range(4))}
+    while (more := group | {times(g, x) for g in gens for x in group}) != group:
+        group = more
+
+    def cycles(p):
+        left, out = set(range(4)), []
+        while left:
+            i, n = min(left), 0
+            while i in left:
+                left.remove(i)
+                i, n = p[i], n + 1
+            out.append(n)
+        return tuple(sorted(out))
+
+    kinds = [cycles(p) for p in group]
+    count = {k: kinds.count(k) for k in set(kinds)}
+    assert count == {(1, 1, 1, 1): 1, (2, 2): 3, (1, 3): 8}
+    start = {(1, 1, 1, 1): -h, (2, 2): Fr(0), (1, 3): -Fr(1, 6)}
+    for k, e in start.items():  # each plane turned by j / n adds j / (2 n) to -1/2
+        angles = [min(Fr(j, n), 1 - Fr(j, n)) for n in k for j in range(n)]
+        assert -h + sum(angles) / 2 == e
+    assert sum(count[k] * e for k, e in start.items()) == -Fr(11, 6)
+    assert 4 * (Fr(1, 24) + Fr(1, 48)) - 4 * (Fr(1, 72) + Fr(1, 144)) == Fr(1, 6)
+
+    def still(p, q):  # planes z fixed by both: dimension of the common fixed space
+        seen, n = set(), 0
+        for i in range(4):
+            if i not in seen:
+                n += 1
+                todo = {i}
+                while todo:
+                    j = todo.pop()
+                    seen.add(j)
+                    todo |= {p[j], q[j]} - seen
+        return n
+
+    pairs = [(p, q) for p in group for q in group if times(p, q) == times(q, p)]
+    handed = [(p, q) for p, q in pairs if still(p, q) == 1]
+    assert len(pairs) == 48 and len(handed) == 6
+    assert all(cycles(p) == cycles(q) == (2, 2) for p, q in handed)
+    assert 3 not in {0, *(2**j for j in range(12))}
+    ratio = 1.009  # heavy h + 2 t, light h - t
+    assert abs((ratio - 1) / (ratio + 2) - 0.003) < 1e-5
+    assert abs((1 / 3 / (1 - 0.02215) - 0.3092) / 0.0087 - 3.6) < 0.06
+    assert abs((1 - (2 / 3) / (1 - 0.02215) - 0.3092) / 0.0087 - 1.0) < 0.06
+
+    # core-local: closing up to a turn t; what stays without local boosts; independent copies
+    for t in (Fr(1, 100), Fr(1, 50)):
+        assert f"positions {t * (1 - t) / 2} = t(1-t)/2, own spin {t * t / 2} = t^2/2" in text(
+            "core_local"
+        )
+    assert 24 * Fr(1, 3) == 8 and 1 / (2 * Fr(1, 3)) == Fr(3, 2) > 2 - 2 * Fr(1, 3)
+    # x^2 term of 1 -+ x^(2h) + (x / (1 - x))^(2h) must be 2 h^2 / c
+    assert 2 * h * h / Fr(1, 2) == 1 and 2 * Fr(1) / 1 == 2
+    assert abs(math.pi**2 / 3 - 3.27988) < 0.011 and "found 3.27988" in text("core_local")
+
+    # core-mustsee: least share outside our forces, whole charge, limiting temperature
+    share = {
+        "Q": 1 - Fr(1, 3) - Fr(1, 4) - Fr(1, 36),
+        "u": 1 - Fr(1, 3) - Fr(4, 9),
+        "d": 1 - Fr(1, 3) - Fr(1, 9),
+        "L": 1 - Fr(1, 4) - Fr(1, 4),
+        "e": Fr(0),
+    }
+    for name, x in share.items():
+        assert f"  {name}: least for any level {x} ;" in text("core_mustsee")
+    assert 8 + 3 + 1 == 12 and 22 - 12 == 10
+    third = 1 - Fr(1, 3) - Fr(1, 4) - Fr(1, 36) / Fr(5, 3)
+    assert third == Fr(2, 5) and [1 - Fr(6, m * (m + 1)) for m in (5, 4)] == [Fr(4, 5), Fr(7, 10)]
+
+    def whole(k3, k2, ky):
+        return Fr(k3, 3) + (k2 + Fr(ky)) / 4
+
+    levels = [(1, 1, Fr(5, 3)), (2, 2, Fr(10, 3)), (1, 1, Fr(17, 3)), (1, 1, 3)]
+    assert [whole(*x) for x in levels] == [1, 2, 2, Fr(4, 3)]
+    assert abs(518 / 24 - 21.6) < 0.02 and abs(292 / 24 - 12.1) < 0.1
+    limit = 2 * math.pi * (1 + math.sqrt(0.5))
+    assert abs(limit - 10.73) < 0.005 and "= 10.700 " in text("core_mustsee")
+    for j, least in ((1, 2), (Fr(3, 2), 3), (2, 4), (Fr(5, 2), 7), (3, 10)):  # weak spin j
+        fits = [k for k in range(1, 40) if 2 * j <= k and j * (j + 1) / Fr(k + 2) <= 1]
+        assert fits[0] == least
+    assert "charged fields without extra charge: 0" in text("core_mustsee")
+
+    # core-timelike: free constraints; ceilings; negative norms read again
+    def cost(weights):
+        return sum(
+            Fr(w * (w - 1), 2) if Fr(w).denominator == 1 else -((2 * w - 1) ** 2) / 8
+            for w in map(Fr, weights)
+        )
+
+    found = [cost(x) for x in ([2], [2, 3 * h], [2, 3 * h, 3 * h, 1], [2, 3], [2, 4], [2, 5 * h])]
+    assert found == [1, h, 0, 4, 7, -1]
+    assert [2 + 24 * a / (1 + k * h) for a, k in ((1, 0), (h, 1))] == [26, 10]
+    blocks = [x.splitlines() for x in text("core_timelike").split("PART 2")[0].split("\n   T")[1:]]
+    negative = [sum(int(c.split("/")[-2]) for c in b[1].split("   ") if ": " in c) for b in blocks]
+    assert negative[:4] == [0, 11, 0, 25]
+
+    # core-forbid: how the sides share helicity 3/2; numbers
+    def left_over(left, right):
+        return max(Fr(0), abs(left) - 1, right * right / 2 - h)
+
+    shares = [left_over(Fr(a), b) for a, b in ((1, h), (0, 3 * h), (2, -h))]
+    assert shares == [0, Fr(5, 8), 1] and Fr(1, 8) + Fr(3, 8) == h
+    planck = 1.2209e19
+    assert abs(math.sqrt(1 / 106 / 2) * planck / 8.39e17 - 1) < 0.01
+    assert (1700 / planck) ** 2 * 4 < 8e-32
+    assert abs(1e5 * (1.616e-35 / 3e-5) ** 2 / (45 * math.pi) / 2.1e-58 - 1) < 0.03
+    assert abs(1600 / 6.58e-12 / 2.43e14 - 1) < 0.01  # copies in one direction of the circle
+    assert "gluon copies below 1.6 TeV: 4.9e+14" in text("core_forbid")
+
+    # core-round: signs, three equal signs that multiply to one, half turns on spinors of A3 + A3
+    planes = [(i, k) for i in range(3) for k in range(2)]
+    apart = sum(a[0] != b[0] for a, b in itertools.combinations(planes, 2))
+    assert (apart, 1 + 6 + apart + 3, 1 + 6 // 3 + apart // 3 + 1) == (12, 22, 8)
+    etas = {
+        (b * c, a * c, a * b) for a, b, c in itertools.product((1, -1), repeat=3)
+    }  # sign -1 keeps the Higgs of a plane
+    assert all(math.prod(e) == 1 for e in etas)
+    assert max(e.count(-1) for e in etas) == 2 and [e for e in etas if len(set(e)) == 1] == [
+        (1, 1, 1)
+    ]
+    for signs in itertools.product((0, 1), repeat=3):
+        assert f"   {signs} ({sum(signs) % 2 == 1}," in text("core_round")
+    assert "{('sign -1', 'doublets stay'): 39433, ('sign +1', 'triplets stay'): 5086}" in text(
+        "core_round"
+    )
+    assert "k_Y = 2 Y.Y = 5/3" in text("core_round")
+
+    # core-noplanes: content, zero energies, price with a common charge, group of string B
+    def ground(m):  # N = 1 minimal model: content and content / 24
+        return Fr(3, 2) * (1 - Fr(8, m * (m + 2)))
+
+    assert (ground(4), ground(6)) == (1, Fr(5, 4)) and 4 * ground(4) + 4 * ground(6) == 9
+    assert 4 * ground(4) / 24 + 4 * ground(6) / 24 == Fr(3, 8) and 9 + 5 + 8 == 22
+    assert [q for q in (h, 3 * h) if Fr(1, 8) + q * q / 6 == Fr(1, 6)] == [h]
+    assert Fr(1, 8) + (3 * h) ** 2 / 6 == h and Fr(3, 24) + Fr(9, 24) == h
+    quintic = {}
+    for ls in itertools.product(range(4), repeat=5):  # charge (l + 1) / 5 - 1 / 2 for each piece
+        q = sum((Fr(x + 1, 5) - h for x in ls), Fr(0))
+        quintic[q] = quintic.get(q, 0) + 1
+    kept = {q: n for q, n in quintic.items() if (q - h).denominator == 1}
+    assert kept == {-3 * h: 1, -h: 101, h: 101, 3 * h: 1} and sum(quintic.values()) == 1024
+    signs = [(-1, -1, -1, -1, 1, 1), (1, 1, -1, -1, -1, -1)]
+    signs += [(1, -1, 1, -1, 1, 1), (1, 1, 1, -1, 1, -1)]
+    points = {(1,) * 6}
+    for g in signs:
+        points |= {tuple(x * y for x, y in zip(g, p, strict=True)) for p in points}
+    assert len(points) == 16
+
+    def kept_forms(k):
+        sets = itertools.combinations(range(6), k)
+        return sum(all(math.prod(p[i] for i in c) == 1 for p in points) for c in sets)
+
+    forms = [kept_forms(k) for k in range(7)]
+    assert forms == [1, 0, 0, 2, 0, 0, 1] and Fr(96, 4) / 2 == 12
+
+    # core-joints and core-joints2: room for carriers; the control of Astra; the pairs of su(3)
+    assert [n for n in range(1, 20) if Fr(n * n, 2 * 3) <= n][-1] == 6 < 8
+    room = {d: [n for n in range(20) if Fr(d - 2 + n, 16) <= h][-1] for d in range(4, 11)}
+    assert room == {d: 10 - d for d in range(4, 11)}
+    assert [Fr(j * (j + 1), 12) for j in range(5)] == [0, Fr(1, 6), h, 1, Fr(5, 3)]
+    assert "crosses into weights 0 and 1 only" in text("core_joints2")
+    assert 4 * 4 == 6 + 10 == 1 + 15
+    assert Fr(2, 24) == Fr(1, 12) and Fr(1, 12) / Fr(1, 144) == 12
+    roots = [x for x in itertools.product((-1, 0, 1), repeat=3) if sorted(x) == [-1, 0, 1]]
+    odd = [(a, b) for a in roots for b in roots if tuple(map(sum, zip(a, b, strict=True))) in roots]
+    assert len(roots) == 6 and len(odd) == 12
+
+    # core-joints3: directions left by four momenta, room for carriers, factors with an odd vector
+    assert 8 - 3 == 5 >= 8 - 4 and 3 / h == 6 < 3 * 3 - 1 and room[8] == 2
+    assert "orthogonal 8 - 3 = 5 >= 4" in text("core_joints3")
+
+    def cost_and_content(n, f=0, e=0):
+        cost = 1 - Fr(n, 2)
+        matter = 26 - 11 * n + 2 * f + e
+        return cost, matter - 2 * (1 + f) - (n + e)
+
+    # core-timelike2: each weight-3/2 rule lowers the cost by 1/2; two leave no graviton
+    assert [cost_and_content(n)[0] for n in range(3)] == [1, h, 0]
+    for n in range(3):
+        assert {cost_and_content(n, f, e)[1] for f in range(3) for e in range(3)} == {24 - 12 * n}
+    assert Fr(24, 1) + 2 == 26 and 12 / (1 + h) + 2 == 10
+    assert 4 + 2 + 3 == 9 < 15 and "closure alone does not fix the level" in text("core_timelike2")
+    assert h - Fr(6, 16) == Fr(1, 8) == Fr(2, 16) and "N <= 2" in text("core_joints3")
+    for u in (Fr(3), Fr(5, 2)):
+        assert h + 1 / (u - 1) == (u + 1) / (2 * (u - 1)) == -(h + 1 / (1 / u - 1))
+    assert "mixed U = 3 psi + 5 (foreign fermion) gives 3 |p>: True" in text("core_timelike2")

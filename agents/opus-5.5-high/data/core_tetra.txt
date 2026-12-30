@@ -1,0 +1,33 @@
+== groups that shuffle four planes and can take each to any place
+cycle of four   order  4  still planes 1  spin lifts 2  supercharge states of 8 kept 2  every pair alike False  handed pair of operations True
+two half turns  order  4  still planes 1  spin lifts 4  supercharge states of 8 kept 2  every pair alike False  handed pair of operations True
+square          order  8  still planes 1  spin lifts 0  supercharge states of 8 kept 0  every pair alike False  handed pair of operations True
+A4              order 12  still planes 1  spin lifts 1  supercharge states of 8 kept 2  every pair alike True  handed pair of operations True
+S4              order 24  still planes 1  spin lifts 0  supercharge states of 8 kept 0  every pair alike True  handed pair of operations True
+== right NS start of each kind of operation (four planes, one is space)
+cycles [1, 1, 1, 1]: 1 operations, angles ['0', '0', '0', '0'], start -1/2, cheapest quantum 1/2
+cycles [2, 2]: 3 operations, angles ['0', '1/2', '0', '1/2'], start 0, cheapest quantum 0
+cycles [1, 3]: 8 operations, angles ['0', '0', '1/3', '1/3'], start -1/6, cheapest quantum 1/6
+terms of one direction, still: -1/24 -1/48  third: 1/72 1/144
+sum over the twelve: -11/6
+left start of r, only the six coordinates turned: -7/9  with three left pairs moved too: -2/3
+(a multiple of 1/3 is needed to divide by r)
+== families when r divides: only commuting pairs without a common still plane count
+commuting pairs 48  handed 6  all made of half turns: True
+net after = net before x 4 / 12 = one third; 48 -> 16
+published A4 geometries (arXiv:1304.7742): 15 net [0, 2, 4, 8, 16]
+== family group: signs of the classes and the round
+order 12  families form one irreducible triplet: True
+charged keep the round, neutrinos one sign: a column of thirds, worst error 9e-13
+both keep the round: no mixing, worst error 2e-15
+both keep the signs: no mixing, worst error 0e+00
+neutrinos keep the round: two equal masses, worst gap 4e-15
+with the swaps of two planes: order 24  columns when the charged keep the round and the neutrinos one operation of order two:
+   ['0', '1/2', '1/2'] from 3 operations
+   ['1/6', '1/6', '2/3'] from 3 operations
+   ['1/3', '1/3', '1/3'] from 3 operations
+sin2 th12 = 1/3/(1 - 0.02215) = 0.3409; JUNO 0.3092 +- 0.0087: 3.6 sigma
+column 2/3, 1/6, 1/6 as the first: sin2 th12 = 0.3182, 1.0 sigma
+equal planes, three-field terms: heavy h + 2t, light h - t twice; light/heavy = 0.003 needs h/t = 1.0090
+== right lattice D6, three pairs of coordinates, left charges untouched
+classes of the dual lattice not moved: True  turned part D4, det 4: copies 2

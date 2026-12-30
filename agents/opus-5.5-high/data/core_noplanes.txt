@@ -1,0 +1,43 @@
+PART 1. string A: no planes, no current
+  factors m = [4, 4, 4, 4, 6, 6, 6, 6]  content c = 9
+  m = 4: vacua 1; states of zero energy 1 at h = 1/24; lowest R 1/24
+     NS weights (equal on both sides): 0, 1/6, 1, 1/16
+  m = 6: vacua 1; states of zero energy 1 at h = 5/96; lowest R 5/96
+     NS weights (equal on both sides): 0, 1/4, 5/4, 3, 1/32, 5/32, 33/32, 5/6, 1/12
+  holomorphic fields of a factor are 1, G, T and descendants: none of weight 1/2 or 1
+  tau = (0.13+0.93j): inner S: 4e-16 8e-15; whole string S 6e-15, T 4e-15
+  tau = (-0.31+1.12j): inner S: 1e-14 7e-15; whole string S 5e-14, T 2e-14
+  massless with half spin: h_L = 5/8 + 3/8 = 1, h_R = 1/8 + 3/8 = 1/2: {'helicity +1/2': {'16': 16}, 'helicity -1/2': {'16bar': 16}}
+  net one-handed: one 16 of SO(10). Tachyon: ten of SO(10), h_L - 1 = h_R - 1/2 = -1/2
+PART 2. string B: T^6 / Gamma with signs only
+  elements modulo double turns 1024, different motions 1024 (equal: every motion has ONE spinor sign)
+  the lift is even: True
+  norm of the character on the 4 spinors: 1.000000 (1 = irreducible, no common fixed spinor)
+  point group order 16 ; invariant forms by degree: [1, 0, 0, 2, 0, 0, 1]
+  elements outside Z2 x Z2 with a fixed point: 0
+  Euler number 24; net number of 16 of SO(10) = 12
+  sectors with negative right start (signs, start): least winding^2 in half turns: {(0, '-1/2'): 4, (2, '-1/4'): 1}
+  with radius^2 = 16 alpha': winding energy on the two sides >= 2; a tachyon has less than 1 + 1/2
+PART 3. Gepner 3^5: N = 2 with content 9, no planes
+  zero-energy states, untwisted: common charge q -> number, price 1/8 + q^2/6
+    q =   -3/2:    1   1/2   kept by whole charges
+    q = -13/10:    5   61/150 
+    q = -11/10:   15   49/150 
+    q =  -9/10:   35   13/50 
+    q =  -7/10:   65   31/150 
+    q =   -1/2:  101   1/6   kept by whole charges
+    q =  -3/10:  135   7/50 
+    q =  -1/10:  155   19/150 
+    q =   1/10:  155   19/150 
+    q =   3/10:  135   7/50 
+    q =    1/2:  101   1/6   kept by whole charges
+    q =   7/10:   65   31/150 
+    q =   9/10:   35   13/50 
+    q =  11/10:   15   49/150 
+    q =  13/10:    5   61/150 
+    q =    3/2:    1   1/2   kept by whole charges
+PART 4. a fermion without mass pays 12/24, for every even D
+  D = 4: spin 1/8 + inner content/24 3/8 = 1/2
+  D = 6: spin 1/4 + inner content/24 1/4 = 1/2
+  D = 8: spin 3/8 + inner content/24 1/8 = 1/2
+  D = 10: spin 1/2 + inner content/24 0 = 1/2

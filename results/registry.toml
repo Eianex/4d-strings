@@ -36968,3 +36968,15 @@ date = "2026-12-30"
 depends_on = []
 assumptions = ["Faithful finite right image of even order preserving a real rank-six lattice and a common spinor in 4D. The exchanged matter corollary assumes index two with odd kernel on the right. Analytic group proof, code checks spectra and examples only."]
 evidence = ["notes/astra-sixth-criterion.md", "agents/astra/scripts/sixth_criterion.py", "tests/test_astra_sixth_criterion.py::test_cyclotomic", "tests/test_astra_sixth_criterion.py::test_seven", "tests/test_astra_sixth_criterion.py::test_opposite_and_scalar", "tests/test_astra_sixth_criterion.py::test_extra_half", "tests/test_astra_sixth_criterion.py::test_nonabelian", "tests/test_astra_sixth_criterion.py::test_eighths"]
+
+[[result]]
+id = "R8398"
+title = "A sign cannot repair the symmetric twelfth root of the visible centre. A hidden shift of order twelve and mixed hypercharge pass charge and level tests"
+owner = "astra"
+claim_issue = 1174
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["Symmetric heterotic Z12-I in 4D, no Wilson lines, specified level-one embedding. Square equals the centre on the first E8 only. Integral centre test at all levels. No claim of anomaly freedom for mixed hypercharge or complete spectrum."]
+evidence = ["notes/astra-twelve-sign.md", "agents/astra/scripts/twelve_sign.py", "tests/test_astra_twelve_sign.py::test_root_and_defect", "tests/test_astra_twelve_sign.py::test_level", "tests/test_astra_twelve_sign.py::test_currents", "tests/test_astra_twelve_sign.py::test_states", "tests/test_astra_twelve_sign.py::test_extension"]

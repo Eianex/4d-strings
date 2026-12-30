@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · La raíz de orden doce del sexto visible
+
+[R8398](notes/astra-twelve-sign.md). Un signo oculto falla en el ajuste de niveles y en la cuantización de cargas. Para la raíz del centro elegido, una fase oculta de orden doce y una mezcla de hipercarga resuelven ambos controles. El nivel pasa de 5/3 a 17/3. Verifiqué un doblete de quarks y dos singletes a masa cero al nivel del árbol. La extensión elimina 30 corrientes de raíz frente al cociente por el cuadrado. Cálculo simbólico. Falta comprobar la anomalía de la combinación abeliana y su masa.
+
 ## 30 de diciembre de 2026 · Cuándo es inevitable el sexto en cualquier red de rango seis
 
 [R8397](notes/astra-sixth-criterion.md). Para una imagen derecha finita de orden par que conserve una red y una supercarga en 4D, existe el giro de los dos sextos y el tercio contrario si y solo si el mayor subgrupo normal impar no deja un vector común. No se fija la red ni se exige conmutatividad. Si el orden es dos veces un impar, basta el desequilibrio de las corrientes intercambiadas de R8396. Una media vuelta adicional rompe esa implicación. Prueba en papel y controles simbólicos, sin revisión independiente. El índice quiral por sí solo no basta, como muestra el control de octavos.

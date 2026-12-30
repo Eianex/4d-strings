@@ -8688,15 +8688,15 @@ Tres hechos: materia con mano, solo nuestras fuerzas, ningún taquión a nivel �
 | clases 2 y 6, 17/3 | 48; 0 U(1) de más | 42; 2, una anómala | D = 0 |
 | clases 29 y 30, 17/3 | 36; 0 | 24; 3, una anómala | D = 0 |
 | M50, cuatro débiles unidas | 12 fuerzas (R11591) | **12 de 84**, D = 0 entero, 3 arranques | con F = 0 cúbico, 19: vuelve 4(B − L) − 2Y |
-| M57 | 0 | 15 de 18; un SU(3) y una U(1) | sección 468 |
+| M57 | 0 | 15 de 18; un SU(3) y una U(1); con F = 0, una más | secciones 468 y 469 |
 
 - **CORRECCIÓN de R11646 y de `core-forces` 4.3:** las cuatro clases pasan solo por cargas. R11726 no cambia, le basta M54.
-- F = 0: búsqueda sin éxito, tres arranques, coeficientes al azar permitidos. No es una demostración.
+- F = 0: tres arranques con coeficientes al azar permitidos dan 19. La sección 469 demuestra que no hay menos.
 - Con ella, M51 pasa las tres en un punto. M27 y la 610, sin mirar.
 
 ## 467. Tres líneas de M50, y una línea con la hipercarga en parte oculta (R11700 a R11713)
 
-`core_triple.py`; repetidos `classes`, `blocked`, `five`, `best`, `second`, `mass` y `hidden`, no `lines` ni `big`.
+`core_triple.py`; repetidos `classes`, `blocked`, `five`, `best`, `second`, `mass` y `hidden`, y `lines`, no `big`.
 
 - **Tres líneas:** 184 490 tríos con Cero en los 27 puntos; 15 862 con SU(3) y SU(2) como factores, en 17 clases; 3 con tres Q netos y ninguna con k_Y ≤ 5/3.
 - **Criba sin elegir Y (R11703):** una U(1) no anómala que ningún escalar sin color ni débil nota y que actúa sobre los quarks netos.
@@ -8713,7 +8713,7 @@ Tres hechos: materia con mano, solo nuestras fuerzas, ningún taquión a nivel �
 
 ## 468. M57, en reserva (R11707 a R11711, R11840 a R11851)
 
-*`core-triple` la llama M56, etiqueta ya usada por la hija 51 de M43.* `core_m57.py`, repetido SIZES.
+*`core-triple` la llama M56, etiqueta ya usada por la hija 51 de M43.* `core_m57.py`, repetido entero, con los once juegos de tamaños.
 
 - Clase 2 de una línea: SU(4) × SU(3) × SU(2)³ × U(1)⁸, k_Y = 2 × 30/36 = 5/3, Q 4 − 1, u 3, d 3, L 6 − 3, e 3. Segundo programa: mismos 456 fermiones y 474 escalares.
 - 15 de sus 18 neutros entran en D = 0. Los otros tres son un triplete de un SU(3) oculto.
@@ -8731,9 +8731,52 @@ Tres hechos: materia con mano, solo nuestras fuerzas, ningún taquión a nivel �
 - **R11109:** mínimo solo en los tamaños del toro.
 - **Versión A sola: ninguna candidata probada hoy.** No prueba que la supercarga sea obligatoria.
 
+## 469. D = 0 y F = 0 en M50 con cuatro débiles: siempre B − L y un cuarto color (R11860 a R11870)
+
+`core_fzero.py`, @FZ@. Nivel árbol, W cúbico, un autor.
+
+Neutros sin girar del primer E₈, por plano i = 1, 2, 3: flechas entre x (2 copias), y (2) y z (1). A: z → x, B: x → y, S: y → z. Los tríos cúbicos son solo los circuitos (R11860).
+
+1. **F = 0:** S_i B_j = S_j B_i; A_i S_j = A_j S_i; B_i A_j = B_j A_i.
+2. Si un A ≠ 0, una componente a da a_i S_j = a_j S_i, luego S_i = a_i s, con una sola fila s ∈ ℂ².
+3. **D = 0 en y:** Σ B B† = Σ S† S ∝ s† s. La dirección de y perpendicular a s queda sin campos.
+4. Si A = 0, D en z da S = 0 y D en y da B = 0. ∎ (R11861)
+
+- Queda K = (3, 1, 1, 1, 0, 0, 0, 0): +1 en Q, −3 en L; con las seis raíces que la unen al color, SU(4) × SU(2) × U(1) = 19 (R11862). Los girados tienen K = 0. K no es anómala sobre los 896 fermiones (R11864).
+- El 19 se alcanza, ε = 0,3 y 0,05, violación 10⁻²⁸ (R11863).
+- **En la madre supersimétrica** y tiene 4 copias: tres campos como matrices de Pauli con fases 1, e^(iπ/3), e^(2iπ/3) cumplen D = F = 0 y no dejan ninguna fuerza del bloque (R11866). El signo quita esos campos (R11867).
+- **M57 (R11868, R11869):** dos tríos comparten un campo C.
+
+| encendidos | U(1) de más | SU(3) oculto | fuerzas de 40 |
+|---|---|---|---|
+| 15, D = 0 | 1 | sí | 22 |
+| 15, D = F = 0 | 2 | sí | 23 o más |
+| 18, F = 0, C ≠ 0 | 1, sobre Q, u, d, L, e | no | – |
+
+- **Alcance (R11870):** esta lectura de M50. No refuta la versión A: faltan 67 cuerdas con dos débiles juntas y 14 con tres.
+
+## 470. Cero y el giro solo a la derecha dan k_Y ≥ 7/3; un escalón por debajo, 5/3 (R11660 a R11676)
+
+`core_direct.py` y `core_direct.cpp`; @DI@. L = Niemeier menos A₂, derecha E₆, giro (1, 1, 2)/6, un V con 6V ∈ L.
+
+- **Cotas (R11660):** p² ≥ 2 en L* + V, L* + 2V y L + 3V. Un estado con p² tiene energía p²/2 − 1; los siguientes valores son 5/3, 4/3 y 1, o sea −1/6, −1/3 y −1/2.
+- **Cero estricto (R11661, R11662):** fuerzas = 18 + [8(h − 3) + 2x]/3, x de 0 a h − 3. Con toda fracción encerrada, k_Y = 17/3 − 2w² ≤ 5/3 pide cuatro SU(2) ocultos: 30 + 8 = 38 fuerzas, luego h ≥ 9.
+
+| 17 redes con h ≥ 7, 25 cortes | n = 0 | n = 1 |
+|---|---|---|
+| desplazamientos | 321 | 49 804 |
+| menor k_Y con tres familias | **7/3** | **5/3**, en 473 |
+| con un solo up pesado y k_Y = 5/3 | 0 | 70 |
+| y toda fracción encerrada | 0 | 15 |
+
+- **CORRECCIÓN de R11631:** con n = 1 sí hay un solo up pesado, fuera de sus listas. Cero tampoco prohíbe el top: D₈³ (4, 5, 2), con k_Y = 7/3 (R11666).
+- **M58** (el informe la llama M57): A₁₁D₇E₆ − A₂(E₆), (200, 41, 12, 19). 52 fuerzas, 12 estados a −1/6, tres parejas extra de d; 512 de 576 paridades con D = 0 por cargas, 64 sin fuerza de más (R11670, R11671). Las tres parejas son pares en las 512: el protón no está guardado (R11672). F = 0, sin mirar.
+- **Sin cerrar:** A₄⁶ y A₃⁸ en el caso no estricto, líneas de Wilson, giro (1, 2, 3)/6; 12 búsquedas de k_Y cortadas en E₆⁴ con n = 1.
+- **Veredicto (R11676):** Cero no es condición para nuestra cuerda. La versión B queda sola.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0 hasta cuatro campos y masas reales, con las fuerzas y el protón a la vez; si ninguna de las 192 paridades baja de 0,5 a 10¹⁰ GeV, M56 cae y se prueba la hija 110. **(En marcha, `core-fzero`, sin conclusiones)** ¿Obliga F = 0 a conservar siempre 4(B − L) − 2Y en M50 con cuatro débiles unidas? Sistema acotado: 20 neutros por plano y 5 por punto fijo. **(Revisión externa)** R11820, R11821 y R11824, pedida a Astra. **(Versión A, solo si se vuelve a ella)** La energía a un lazo de M57 a lo largo de sus campos gratis sin girar: si el triplete de color sigue negativo en el mínimo, M57 cae. **(En marcha, `core-direct`)** Nada girado bajo cero en las redes con h ≥ 7. **(Libre)** El sitio SU(4) × SU(2) de tres líneas (R11712), y las lecturas (1, 2) y (1, 3) de `core-diag`.
+**Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0 hasta cuatro campos y masas reales, con las fuerzas y el protón a la vez; si ninguna de las 192 paridades baja de 0,5 a 10¹⁰ GeV, M56 cae y se prueba la hija 110. **(En marcha, sin conclusiones)** `core-check56`, el espectro de M56 con otro programa; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado por las pruebas de M56, M58 incluida. **(Revisión externa)** R11820, R11821 y R11824, pedida a Astra. **(Versión A, solo si se vuelve a ella)** La energía a un lazo de M57 a lo largo de sus campos gratis sin girar: si el triplete de color sigue negativo en el mínimo, M57 cae; hacen falta dos masas² negativas (R11869). **(Libre, solo cargas)** Contar los sitios x, y, z en las 81 cuerdas de `core-diag` con dos o tres débiles juntas: ¿sale siempre el mismo cuello de botella? **(Libre)** El sitio SU(4) × SU(2) de tres líneas (R11712), y las lecturas (1, 2) y (1, 3) de `core-diag`.
 
 Anteriores (30 de diciembre, segunda entrada): **Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0 hasta cuatro campos y masas reales, con las fuerzas y el protón a la vez. Parada rápida: si ninguna de las 192 paridades baja de 0,5 a 10¹⁰ GeV, M56 cae y se prueba la hija 110. **(La ley, libre, a mano)** Dentro de D = 4, si algo del giro que no dependa de las líneas distingue el orden 3 del 4: comparar el número neto de copias por clase de puntos fijos de (1, 1, 1)/3 y (1, 1, 2)/4 en las mismas condiciones. **(Criba de fuerzas de más, libre)** Las lecturas (1, 2) y (1, 3) de `core-diag`, 67 y 14 cuerdas. **(En marcha, sin conclusiones)** `core-triple`, tres líneas en las hijas de M50; `core-direct`, nada girado bajo cero en las redes con h ≥ 7.
 

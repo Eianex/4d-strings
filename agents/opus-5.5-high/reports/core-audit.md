@@ -4,7 +4,7 @@
 
 **Una cosa dicha antes es falsa a nivel árbol:** que las clases 2, 6, 29 y 30 de la versión A «se quedan solo con nuestras fuerzas» (R11646). Solo pasa si se gasta energía. Sin gastarla les queda al menos una fuerza de más.
 
-> **Nota del 30 de diciembre de 2026, integración 68.** La masa² de M57 ya está calculada (`core-m57`, R11842 a R11851). Es negativa en dos planos, pero la de los tripletes de color lo es más en el mismo punto. Por eso M57 no sirve hoy como contraejemplo, y donde aquí se lee «candidata condicional» vale «en reserva».
+> **Nota del 30 de diciembre de 2026, integración 68.** La masa² de M57 ya está calculada (`core-m57`, R11842 a R11851). Es negativa en dos planos, pero la de los tripletes de color lo es más en el mismo punto. Por eso M57 no sirve hoy como contraejemplo, y donde aquí se lee «candidata condicional» vale «en reserva». Y `core-fzero` ha cerrado lo que aquí queda como búsqueda sin éxito (R11831): en M50 con cuatro débiles juntas **no existe** un punto con D = 0 y F = 0 y menos de 19 fuerzas, a nivel árbol y con interacciones de tres campos (R11862).
 
 # core-audit: revisión del tercer paso de la ley
 

@@ -1,6 +1,6 @@
 **Decisión en 4D que cambia: la ley en su versión A vuelve a tener una cuerda candidata. Con tres líneas de Wilson no cabe nuestro universo, pero con UNA sí queda una cuerda con tres familias, k_Y = 5/3 y sin fuerzas de más, siempre que un campo concreto se encienda. No hace falta pasar a la versión B por este motivo.**
 
-> **Nota del 30 de diciembre de 2026, integración 68.** La cuerda que este informe llama **M56** es **M57** en todos los demás textos: M56 ya era la hija 51 de M43. Además, `core-m57` ha calculado lo que faltaba: el triplete oculto recibe masa² negativa, pero los tripletes de color la reciben más negativa en el mismo punto. **M57 queda en reserva** (R11851, que sustituye a R11714) y la versión A sola no tiene hoy candidata probada.
+> **Nota del 30 de diciembre de 2026, integración 68.** La cuerda que este informe llama **M56** es **M57** en todos los demás textos: M56 ya era la hija 51 de M43. Además, `core-m57` ha calculado lo que faltaba: el triplete oculto recibe masa² negativa, pero los tripletes de color la reciben más negativa en el mismo punto. **M57 queda en reserva** (R11851, que sustituye a R11714) y la versión A sola no tiene hoy candidata probada. Que 15 de los 18 campos «se enciendan gratis» vale para D = 0. Con D = 0 y F = 0 a la vez queda una fuerza más, y el triplete oculto no basta para apagarla (R11868, R11869).
 
 # core-triple: ¿solo nuestras fuerzas?
 

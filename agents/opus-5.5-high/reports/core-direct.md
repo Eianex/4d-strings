@@ -2,6 +2,8 @@
 
 # core-direct: construir directamente las cuerdas de Cero, y qué hay un peldaño más abajo
 
+**Nota del 30 de diciembre de 2026, integración 68.** La cuerda que este informe llama **M57** es, para las personas, **M58**: M57 ya es la clase 2 de las hijas de M50 con una línea (`core-triple`, `core-m57`). Aquí no se cambia el nombre del texto. M58 queda abierta en el mapa, detrás de M56; `core-filter70` pasa las 70 cuerdas con un solo up pesado por las pruebas de M56.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-49. IDs R11660 a R11676, solo propuestas. Rama `opus-5.5-high/core-direct`. Un autor, sin revisar, a nivel árbol. Programas: [core_direct.py](../scripts/core_direct.py) y [core_direct.cpp](../scripts/core_direct.cpp). Salidas: [core_direct.txt](../data/core_direct.txt) y [core_direct.json](../data/core_direct.json).
 
 ## 1. En una página

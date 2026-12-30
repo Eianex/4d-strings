@@ -580,6 +580,11 @@
 ~m50treslineas|m50|son hijas suyas
 ~m50unalinea|m50copias|cuatro de las mismas clases, leídas de otra manera
 ~leysupersimetria|leyapaga|lo que aporta la supersimetría
-~leysupersimetria|m50cuatro|un casi-contraejemplo
+~leysupersimetria|m50cuatro|aquí está demostrado que hace falta
 ~leysupersimetria|m57|otro casi-contraejemplo
 ~leysupersimetria|m51|la que pasa con supersimetría
+~leycerob|leybajocero|dice qué pasa si se cede un escalón
+~leycerob|m54|la que junta las dos versiones
+~m58|m56|la misma idea; aquí el protón no está guardado
+~m58|leyapaga|también se queda sin fuerza de más
+~m50cuatro|m57|el mismo cuello de botella

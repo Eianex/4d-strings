@@ -2,6 +2,8 @@
 
 # core-m57: ¿apaga M57 sus últimas fuerzas por sí sola?
 
+> **Nota del 30 de diciembre de 2026, integración 68.** Según `core-fzero`, aunque solo el triplete oculto tuviera masa² negativa no bastaría: con F = 0 los 15 campos restantes no caben encendidos a la vez y queda una fuerza más sobre la materia (R11868, R11869). Hacen falta dos masas² negativas. M57 sigue en reserva.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11840 a R11851, solo propuestas. Rama `opus-5.5-high/core-m57`. Un autor, sin revisar, a un lazo y en el punto simétrico. Programa: [core_m57.py](../scripts/core_m57.py); salida: [core_m57.txt](../data/core_m57.txt).
 
 M57 es la clase 2 de una línea de `core-triple`, que allí se llama M56.

@@ -76,10 +76,10 @@ El **Higgs** hace justo eso. Su m² en lo alto es negativa. Rueda, y lo frena ot
 
 **M57** es una cuerda sin supersimetría. Tiene tres familias, buena hipercarga y algunas fuerzas de más. Se apagan encendiendo 18 campos neutros:
 
-1. 15 se encienden gratis;
+1. 15 tienen cargas que se compensan entre sí;
 2. los otros 3 cuestan energía, a menos que su m² sea negativa.
 
-Tocaba calcularla. Al cerrarse, la cuerda puede volver girada o sin girar, y cada caso aporta un trozo:
+Tocaba calcular esa m². Al cerrarse, la cuerda puede volver girada o sin girar, y cada caso aporta un trozo:
 
 | campo | con giro | sin giro | m² total |
 |---|---|---|---|
@@ -93,22 +93,58 @@ La primera fila es una buena noticia: negativa, se encienden solos. La segunda l
 - el Higgs nota la débil. La débil se vuelve de corto alcance. Es lo que vemos;
 - un campo con color nota la fuerza fuerte. Parte de los gluones ganaría masa. Y como lleva carga eléctrica, el **fotón** también: la luz no viajaría como viaja.
 
-Así que el punto de partida de M57 no puede ser nuestro mundo. La guardamos en **reserva**, porque no hemos seguido la bola hasta el fondo: quizá en otro punto el color aguante. *Calculado por código, a la primera corrección y solo en el punto más simétrico.*
+Así que el punto de partida de M57 no puede ser nuestro mundo. La guardamos en **reserva**, porque no hemos seguido la bola hasta el fondo: quizá en otro punto el color aguante. Además hay un segundo obstáculo, el del apartado siguiente: los 15 tampoco pueden estar todos encendidos a la vez. *Calculado por código, a la primera corrección y solo en el punto más simétrico.*
 
 ### 7. ¿Hace falta entonces la supersimetría?
 
 La supersimetría empareja cada partícula de espín entero con una de espín 1/2. Mientras no se rompe, sus correcciones se cancelan, +1 − 1 = 0, y nadie empuja a los campos que deben quedarse quietos. Es cómoda. ¿Es **obligatoria**?
 
-**No lo sabemos.** Ningún argumento la obliga, y ninguna cuerda sin ella de las que hemos mirado pasa todas las pruebas. La que más se acerca es M50 con sus cuatro fuerzas débiles atadas: de 84 fuerzas deja exactamente las 12 conocidas (8 del color, 3 de la débil y 1 de la hipercarga). Pero si pedimos además que los campos encendidos no choquen entre sí, en los puntos que hemos hallado vuelve una fuerza parecida a bariones menos leptones. Estamos mirando si vuelve siempre.
+**No lo sabemos.** Ningún argumento la obliga, y ninguna cuerda sin ella de las que hemos mirado pasa todas las pruebas. Pero en una de ellas, M50 con sus cuatro fuerzas débiles atadas, ya entendemos **por qué** falla. Tiene 84 fuerzas y hay que quedarse con 12 (8 del color, 3 de la débil y 1 de la hipercarga).
 
-### 8. Lo que corregimos
+Para apagar las que sobran se encienden campos. Aquí esos campos se pueden dibujar como **flechas entre tres sitios**:
+
+    x → y → z → x        con 2 copias de x, 2 de y y 1 de z
+
+1. **Primera condición: las cargas se compensan.** En cada sitio, lo que entra es igual a lo que sale, como en un cruce de calles. Con ella sola quedan exactamente nuestras 12 fuerzas.
+2. **Segunda condición: los campos no chocan entre sí.** Hay una flecha de cada clase por cada uno de los tres planos internos. Ir por el plano 1 y luego por el 2 debe dar lo mismo que al revés.
+3. **Las dos a la vez.** Todos los circuitos pasan por z, y z es uno solo: es un cuello de botella. La cuenta obliga a que todas las flechas usen la misma copia de y. La otra se queda vacía.
+
+Y una copia sin campos conserva su fuerza encendida. Es **bariones menos leptones**, +1 en cada quark y −3 en cada leptón. Con ella siguen vivas seis fuerzas más, las que convierten un quark en un leptón. El color pasaría de 3 a **4 colores, con el leptón como cuarto**. ¿Cuántas fuerzas son? Con n colores hay n² − 1:
+
+    4² − 1 = 15   (con 3 colores serían 3² − 1 = 8)
+    15 + 3 de la débil + 1 = 19, no 12
+
+En nuestro mundo un electrón no siente la fuerza fuerte. Esa cuerda queda **apartada**. *Demostrado a mano por un autor, a primer orden y con interacciones de tres campos.*
+
+¿Y la supersimetría? La cuerda supersimétrica de la que sale M50 tiene más copias de y, y con ellas la fuerza sí se apaga. Al quitar la supersimetría se pierden esos campos. Es un caso, no una ley: hay otras 81 cuerdas donde falta contar los sitios.
+
+### 8. Un escalón bajo cero
+
+Buscamos una regla que elija nuestra cuerda. Una candidata era esta: *ninguna vibración girada empieza por debajo de cero*. La energía a la que empieza un estado sale de una longitud p²:
+
+    energía = p² ÷ 2 − 1
+
+- con p² = 2, la energía es 1 − 1 = 0. Justo en cero;
+- con p² = 5/3, es 5/6 − 1 = −1/6. Es el primer escalón por debajo.
+
+Hemos construido todas las cuerdas de 17 redes con el giro solo a la derecha, y hemos mirado un número, **k_Y**. Dice cuánto pesa la hipercarga frente a la fuerza débil. Si vale cerca de 5/3 o menos, las tres fuerzas pueden juntarse a energías altas. Si vale más, se juntan demasiado pronto.
+
+1. **Ningún escalón bajo cero.** 321 cuerdas. El menor k_Y con tres familias es 7/3 = 2,33. Demasiado.
+2. **Un escalón.** 49 804 cuerdas. Aparece 5/3 = 1,67, en 473 de ellas.
+
+Así que la regla no elige nuestra cuerda. Ceder un escalón no es peligroso: para que haya un *taquión*, un campo que lo desestabiliza todo, tienen que bajar de cero los dos lados de la cuerda, y el derecho no baja.
+
+La mejor de las 473 se llama **M58**. Tiene tres familias, k_Y = 5/3 y un solo quark muy pesado, como el *top*. Lo que le sobra son tres parejas de quarks de tipo *down*. Y ahí está su primer problema: intercambiando una de ellas, un protón podría deshacerse. En **M56**, nuestra cuerda de trabajo, una simetría lo prohíbe. M58 queda **abierta**, en segundo lugar. *Contado por código, un programa y un autor.*
+
+### 9. Lo que corregimos
 
 - Dijimos que cuatro clases de cuerdas con cargas enteras se quedaban solo con nuestras fuerzas. Es cierto si se paga energía. Gratis, les sobran dos o tres. **Quedan apartadas.**
 - Dijimos que la supersimetría apaga la fuerza que sobra. Da el campo que puede apagarla, pero no garantiza que encenderlo sea gratis.
 - «Media vuelta no distingue materia de antimateria» necesita un matiz. Media vuelta en los tres planos a la vez sí las distingue. Lo que no hace es conservar la supersimetría.
 - Tres líneas de Wilson no sirven en las cuerdas nacidas de M50: siempre sobra una fuerza sobre los quarks. Falta decidir un caso.
+- Con un escalón bajo cero dijimos que los quarks pesados de tipo *up* salían de dos en dos. Era así en las redes que habíamos mirado. En otras hay 70 cuerdas con uno solo.
 
-**Qué viene.** Seguimos con **M56**, la cuerda de trabajo, que sí tiene supersimetría interna: ver si las fuerzas y el protón aguantan a la vez. Y seguimos sin una razón para el 3.
+**Qué viene.** Seguimos con **M56**, la cuerda de trabajo, que sí tiene supersimetría interna: ver si las fuerzas y el protón aguantan a la vez, y repetir la cuenta con otro programa. También pasamos por sus mismas pruebas las 70 cuerdas de un solo quark pesado. Y seguimos sin una razón para el 3.
 
 ## 30 de diciembre (segunda entrada): por qué que la materia no sea el espejo de la antimateria pide cuatro dimensiones
 

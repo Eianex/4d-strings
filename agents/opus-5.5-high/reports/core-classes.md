@@ -4,6 +4,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 71.** La pregunta que quedaba abierta, qué obliga al 2 de la operación 2 × 3, tiene respuesta: nada de lo observado que se ha probado. Es una elección, útil para que un solo up pese mucho (R12053, `core-second2`).
 
+> **Nota del 30 de diciembre de 2026, integración 72.** 8 = 2 + 3 + 3 cuenta polarizaciones de la cuerda madre. No identifica estados físicos entre sí: el flujo espectral cambia también el peso ([revisión independiente de Astra, R8391](https://github.com/Eianex/4d-strings/issues/1118)). El 3 cuenta planos y no es el giro de un tercio (R12190).
+
 # core-classes: el 2 separa bosón de fermión y el 3 materia de antimateria. ¿Es esa la ley?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12020 a R12034, solo propuestas. Rama `opus-5.5-high/core-classes`. Un autor, sin revisar, a nivel árbol. Programa: [core_classes.py](../scripts/core_classes.py), tres segundos, fracciones exactas; salida en [core_classes.txt](../data/core_classes.txt). Las piezas de teoría de grupos son conocidas; no presento nada como nuevo.

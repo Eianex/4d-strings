@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la ley no puede decir «quieta, luego grande». Dice «quieta, luego libre de crecer». El tamaño del espacio queda fuera de la ley: es historia del universo, como su edad.**
 
+> **Nota del 30 de diciembre de 2026, integración 72.** La sección 6 no cubre del todo a M56. Su plano girado 1/3 puede abrirse con campos con carga si se rompe alguna de nuestras fuerzas (R12206, `core-sizes`). La lista de cuerdas con cono es M30, M31, M42, M44 y M56.
+
 # core-large: por qué crecen las dos direcciones quietas y no las otras seis
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10860 a R10871, solo propuestas. Rama `opus-5.5-high/core-large`. Un autor, sin revisar. Programa: [core_large.py](../scripts/core_large.py), unos segundos; salida en [core_large.txt](../data/core_large.txt).

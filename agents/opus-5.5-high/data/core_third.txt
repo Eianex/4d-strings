@@ -1,0 +1,259 @@
+Outputs of core_third.py (CORE-72). Fields named as in the report; @ = copy 0, 1, 2; masses as 'number of values: GeV at 1/alpha 18'.
+
+== survey: the 14 stored order-3 strings
+0 0 A7^2 D5^2-A7 [5, 6, 9, 39] no D = 0 neutral classes 37 of 37 {'Q': '2', 'u': '0', 'd': 'U1112', '~d': 'UUUU', 'e': '0', '~e': '', 'L': '2', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'0': 1, 'None': 4}, 'lepton': {}} meet
+1 0 A7^2 D5^2-A7 [8, 2, 9, 21] D = 0 neutral classes 57 of 57 {'Q': '0', 'u': '0', 'd': 'UUU112', '~d': 'UU122', 'e': '0', '~e': '', 'L': 'UU111', 'Hu': 'U021', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 2, '4': 1}, 'down': {'1': 10, '3': 6, '4': 11, 'None': 3}, 'lepton': {'1': 6, '3': 3, '4': 1}} meet
+1 1 A7^2 D5^2-A7 [8, 2, 9, 21] D = 0 neutral classes 65 of 65 {'Q': '1', 'u': '1', 'd': '22', '~d': '2', 'e': '1', '~e': '', 'L': '222', 'Hu': '12', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 1}, 'down': {'3': 6}, 'lepton': {'3': 3}} meet
+1 2 A7^2 D5^2-A7 [8, 2, 9, 21] D = 0 neutral classes 65 of 65 {'Q': '1', 'u': '1', 'd': '00', '~d': '0', 'e': '1', '~e': '', 'L': '000', 'Hu': '01', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 1}, 'down': {'3': 6}, 'lepton': {'3': 3}} meet
+1 3 A7^2 D5^2-A7 [8, 2, 9, 21] D = 0 neutral classes 57 of 57 {'Q': '2', 'u': '2', 'd': 'UUU011', '~d': 'UU001', 'e': '2', '~e': '', 'L': 'UU111', 'Hu': 'U102', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 2, '4': 1}, 'down': {'1': 10, '3': 6, '4': 11, 'None': 3}, 'lepton': {'1': 6, '3': 3, '4': 1}} meet
+2 0 A7^2 D5^2-A7 [8, 6, 9, 24] D = 0 neutral classes 63 of 63 {'Q': 'U', 'u': '2', 'd': 'UUU', '~d': '11', 'e': '2', '~e': '', 'L': 'UUU', 'Hu': '00', '~Q': '', '~u': ''} {'up': {'1': 2}, 'down': {'0': 3, '3': 6}, 'lepton': {'3': 3}} meet
+2 1 A7^2 D5^2-A7 [8, 6, 9, 24] D = 0 neutral classes 63 of 63 {'Q': 'U', 'u': '0', 'd': 'UUU', '~d': '11', 'e': '0', '~e': '', 'L': 'UUU', 'Hu': '22', '~Q': '', '~u': ''} {'up': {'1': 2}, 'down': {'0': 3, '3': 6}, 'lepton': {'3': 3}} meet
+3 0 A7^2 D5^2-A7 [8, 10, 10, 111] no D = 0 neutral classes 55 of 55 {'Q': 'U', 'u': '1', 'd': 'UUU000', '~d': '22222', 'e': '1', '~e': '', 'L': 'UUU0', 'Hu': '222', '~Q': '', '~u': ''} {'up': {'1': 3}, 'down': {'0': 3, '3': 6, 'None': 15}, 'lepton': {'1': 3, 'None': 3}} meet
+4 0 A7^2 D5^2-A7 [8, 10, 13, 111] no D = 0 neutral classes 47 of 47 {'Q': 'U', 'u': '1', 'd': 'UUU2', '~d': '000', 'e': '1', '~e': '', 'L': 'UUU222', 'Hu': '00000', '~Q': '', '~u': ''} {'up': {'1': 5}, 'down': {'0': 3, 'None': 21}, 'lepton': {'1': 3, 'None': 12}} meet
+4 1 A7^2 D5^2-A7 [8, 10, 13, 111] no D = 0 neutral classes 47 of 47 {'Q': 'U', 'u': '0', 'd': 'UUU2', '~d': '111', 'e': '0', '~e': '', 'L': 'UUU222', 'Hu': '11111', '~Q': '', '~u': ''} {'up': {'1': 5}, 'down': {'0': 3, 'None': 21}, 'lepton': {'1': 3, 'None': 12}} meet
+5 0 A7^2 D5^2-A7 [5, 8, 23, 12] D = 0 neutral classes 49 of 49 {'Q': '1', 'u': '1', 'd': 'U0', '~d': '0', 'e': '1', '~e': '', 'L': 'UU002', 'Hu': 'U012', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 2, '4': 1}, 'down': {'1': 5, '4': 2, 'None': 3}, 'lepton': {'1': 4, '4': 1, 'None': 5}} meet
+6 0 A7^2 D5^2-A7 [10, 4, 8, 3] no D = 0 neutral classes 45 of 45 {'Q': '2', 'u': '1', 'd': '02', '~d': 'U', 'e': '1', '~e': '', 'L': '2', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'0': 1, 'None': 1}, 'lepton': {}} meet
+7 0 A7^2 D5^2-D5 [1, 5, 7, 30] D = 0 neutral classes 61 of 61 {'Q': '0', 'u': 'U', 'd': '111', '~d': '12', 'e': 'U', '~e': '', 'L': '2', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'1': 3}, 'lepton': {}} meet
+8 0 A7^2 D5^2-D5 [4, 8, 8, 7] D = 0 neutral classes 49 of 49 {'Q': '0', 'u': '0', 'd': 'UU12', '~d': 'UUU', 'e': '0', '~e': '', 'L': 'UU', 'Hu': '0', '~Q': '', '~u': ''} {'up': {'0': 1}, 'down': {'1': 4, '3': 4}, 'lepton': {'3': 1}} meet
+9 0 A7^2 D5^2-D5 [5, 10, 8, 30] no D = 0 neutral classes 43 of 43 {'Q': '1', 'u': '1', 'd': '02222', '~d': 'UUUU', 'e': '1', '~e': '', 'L': 'U0', 'Hu': '1', '~Q': '', '~u': ''} {'up': {'0': 1}, 'down': {'1': 8, '3': 1, '4': 1}, 'lepton': {'4': 1}} meet
+10 0 A7^2 D5^2-D5 [5, 11, 8, 30] no D = 0 neutral classes 49 of 49 {'Q': '2', 'u': '1', 'd': '11', '~d': '0', 'e': '1', '~e': '', 'L': 'UUUUU', 'Hu': '0000', '~Q': '', '~u': ''} {'up': {'1': 4}, 'down': {'1': 5, 'None': 5}, 'lepton': {'None': 10}} meet
+10 1 A7^2 D5^2-D5 [5, 11, 8, 30] D = 0 neutral classes 49 of 49 {'Q': '0', 'u': '0', 'd': '22', '~d': '1', 'e': '0', '~e': '', 'L': '12', 'Hu': '0', '~Q': '', '~u': ''} {'up': {'0': 1}, 'down': {'1': 2, 'None': 2}, 'lepton': {'1': 1}} meet
+11 0 A7^2 D5^2-D5 [7, 11, 7, 30] no D = 0 neutral classes 37 of 37 {'Q': '0', 'u': '0', 'd': '11', '~d': 'U', 'e': '0', '~e': '', 'L': 'UUUUU22', 'Hu': 'U01122', '~Q': '', '~u': ''} {'up': {'0': 1, '3': 1, 'None': 4}, 'down': {'1': 10, 'None': 4}, 'lepton': {'1': 10, 'None': 11}} meet
+12 0 A7^2 D5^2-D5 [8, 10, 3, 7] no D = 0 neutral classes 25 of 25 {'Q': 'U', 'u': '2', 'd': '000', '~d': '11', 'e': '2', '~e': '', 'L': '1', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'None': 3}, 'lepton': {}} meet
+12 1 A7^2 D5^2-D5 [8, 10, 3, 7] no D = 0 neutral classes 25 of 25 {'Q': 'U', 'u': '1', 'd': '000', '~d': '22', 'e': '1', '~e': '', 'L': '2', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'None': 3}, 'lepton': {}} meet
+12 2 A7^2 D5^2-D5 [8, 10, 3, 7] no D = 0 neutral classes 25 of 25 {'Q': '0', 'u': '2', 'd': 'UUU', '~d': '11', 'e': '2', '~e': '', 'L': '1', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'None': 3}, 'lepton': {}} meet
+12 3 A7^2 D5^2-D5 [8, 10, 3, 7] no D = 0 neutral classes 25 of 25 {'Q': '0', 'u': '1', 'd': 'UUU', '~d': '22', 'e': '1', '~e': '', 'L': '2', 'Hu': '', '~Q': '', '~u': ''} {'up': {}, 'down': {'None': 3}, 'lepton': {}} meet
+13 0 A11 D7 E6-E6 [66, 19, 7, 4] no D = 0 neutral classes 27 of 27 {'Q': '1', 'u': '0', 'd': '21', '~d': 'U', 'e': '0', '~e': '', 'L': 'U1', 'Hu': '2', '~Q': '', '~u': ''} {'up': {'None': 1}, 'down': {'0': 1, 'None': 3}, 'lepton': {'None': 1}} meet
+13 1 A11 D7 E6-E6 [66, 19, 7, 4] no D = 0 neutral classes 27 of 27 {'Q': '2', 'u': '0', 'd': '21', '~d': 'U', 'e': '0', '~e': '', 'L': 'U2', 'Hu': '1', '~Q': '', '~u': ''} {'up': {'None': 1}, 'down': {'0': 1, 'None': 3}, 'lepton': {'None': 1}} meet
+
+== show 2: content of N3
+['A2', 'A1', 'A1', 'A1', 'A2', 'A2', 'A2', 'D3'] U(1) 12 multiplets 37
+9 U col (0, 0) weak 0 6Y -3.0 hidden . . . . A2(1,0) . dim 3
+35 0 col (0, 0) weak 0 6Y -3.0 hidden . . . . . . dim 1
+22 1 col (0, 0) weak 0 6Y -3.0 hidden . . . A2(0,1) . . dim 3
+29 2 col (0, 0) weak 0 6Y -3.0 hidden A1(1,) . . . . . dim 2
+32 2 col (0, 0) weak 0 6Y -3.0 hidden A1(1,) . . . . . dim 2
+3 U col (0, 0) weak 0 6Y 0.0 hidden . . . A2(1,0) . . dim 3
+4 U col (0, 0) weak 0 6Y 0.0 hidden A1(1,) A1(1,) . A2(1,0) . . dim 12
+5 U col (0, 0) weak 0 6Y 0.0 hidden . . . . . D3(0,1,0) dim 6
+6 U col (0, 0) weak 0 6Y 0.0 hidden . . . . . D3(0,0,1) dim 4
+7 U col (0, 0) weak 0 6Y 0.0 hidden . . . . . D3(0,0,1) dim 4
+8 U col (0, 0) weak 0 6Y 0.0 hidden . . . . A2(0,1) . dim 3
+13 0 col (0, 0) weak 0 6Y 0.0 hidden . A1(1,) . . . . dim 2
+16 0 col (0, 0) weak 0 6Y 0.0 hidden . . A2(1,0) . . . dim 3
+20 0 col (0, 0) weak 0 6Y 0.0 hidden . . . A2(0,1) . . dim 3
+17 1 col (0, 0) weak 0 6Y 0.0 hidden . . A2(1,0) . . . dim 3
+21 1 col (0, 0) weak 0 6Y 0.0 hidden . . . A2(0,1) . . dim 3
+23 1 col (0, 0) weak 0 6Y 0.0 hidden A1(1,) . A2(0,1) . . . dim 6
+28 1 col (0, 0) weak 0 6Y 0.0 hidden A1(1,) . . . . . dim 2
+27 2 col (0, 0) weak 0 6Y 0.0 hidden . . . A2(0,1) . . dim 3
+33 2 col (0, 0) weak 0 6Y 0.0 hidden . . A2(0,1) . . . dim 3
+36 2 col (0, 0) weak 0 6Y 0.0 hidden . . . . A2(0,1) . dim 3
+10 U col (0, 0) weak 0 6Y 3.0 hidden . . . . . . dim 1
+11 0 col (0, 0) weak 0 6Y 3.0 hidden . . . . A2(1,0) . dim 3
+18 0 col (0, 0) weak 0 6Y 3.0 hidden . A1(1,) . . . . dim 2
+19 1 col (0, 0) weak 0 6Y 3.0 hidden . A1(1,) . . . . dim 2
+26 1 col (0, 0) weak 0 6Y 3.0 hidden . . . A2(0,1) . . dim 3
+12 2 col (0, 0) weak 0 6Y 6.0 hidden . . . . . . dim 1
+2 U col (0, 0) weak 1 6Y -3.0 hidden . . A2(0,1) . . . dim 6
+24 1 col (0, 0) weak 1 6Y 0.0 hidden . . . . . D3(1,0,0) dim 8
+34 2 col (0, 0) weak 1 6Y 0.0 hidden . A1(1,) . . . . dim 4
+14 0 col (0, 0) weak 1 6Y 3.0 hidden A1(1,) . . . . . dim 4
+31 2 col (0, 1) weak 0 6Y -4.0 hidden . . . . . . dim 3
+30 1 col (0, 1) weak 0 6Y -1.0 hidden . . . . . . dim 3
+1 U col (0, 1) weak 0 6Y 2.0 hidden . . A2(1,0) . . . dim 9
+25 1 col (1, 0) weak 0 6Y -2.0 hidden . A1(1,) . . . . dim 6
+15 0 col (1, 0) weak 0 6Y 1.0 hidden . . . . . . dim 3
+0 U col (1, 0) weak 1 6Y 1.0 hidden . . . . . . dim 6
+
+== exact matter parity: classes of pairs without mass (counted once per three copies), sets
+      4 never heavy (times three copies) 1.0
+      8 never heavy (times three copies) 3.0
+      8 never heavy (times three copies) 5.0
+      2 never heavy (times three copies) 9.67
+== exact baryon triality
+      2 never heavy 11.0
+      2 never heavy 2.5
+     11 never heavy 3.0
+      1 never heavy 4.5
+      9 never heavy 5.0
+      4 never heavy 5.5
+     18 never heavy 6.0
+      1 never heavy 6.5
+     13 never heavy 7.0
+     10 never heavy 8.0
+     12 never heavy 9.0
+
+== clean vacua found first: baryon number exact in all; neutral pairs with baryon number left massless
+      3 candidates all heavy {}
+      4 hunt1 all heavy {}
+      1 hunt1 spare {(0.5, 0.443, -0.551): (1, 1), (0.5, -0.443, 0.551): (1, 1), (0.5, -0.551, -0.443): (1, 1), (0.5, 0.551, 0.443): (1, 1)}
+      4 hunt1 spare {(1.0, 0.0): (6, 6)}
+      1 hunt1 spare {(1.0,): (6, 6)}
+     24 hunt2 all heavy {}
+     14 hunt3 all heavy {}
+     58 layouts all heavy {}
+      2 layouts spare {(0.5, 0.392, -0.588): (1, 1), (0.5, -0.392, 0.588): (1, 1), (0.5, -0.588, -0.392): (1, 1), (0.5, 0.588, 0.392): (1, 1)}
+
+== invariance
+W 22.104397804453665 largest change under 34 roots 8.881784197001251e-10
+
+== seek 8 60 1: baryon number broken at the string scale
+13 (0, 0, (1, 2), 1, 0) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 34 ['A0@2', 'A2@2', 'B5@2', 'B6@2', "E'2@0", 'E0@2', "G''0
+13 (0, 2, (0, 1), 0, 2) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@2', 'A1@2', 'B10@2', 'B4@2', 'B7@2', 'B9@2', "E'1@
+14 (1, 2, (1, 2), 2, 1) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': None} 34 ['A1@2', 'A2@2', 'B0@2', 'B3@2', 'B6@2', "E'2@0", 'E
+18 (0, 2, (0, 1), 0, 2) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': None} 34 ['A0@2', 'A2@2', 'B2@2', 'B4@2', 'B7@2', "E'2@0", 'E
+13 (1, 2, (1, 2), 1, 2) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@0', 'A1@0', 'B10@0', 'B4@0', 'B7@0', 'B9@0', "E'1@
+16 (2, 2, (0, 2), 2, 1) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': None} 34 ['A0@2', 'A1@2', 'B11@2', 'B2@2', 'B8@2', "E'2@0", '
+13 (2, 2, (0, 2), 1, 0) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': None} 34 ['A0@0', 'A1@0', 'B11@0', 'B2@0', 'B8@0', "E'1@0", '
+18 (0, 2, (0, 1), 1, 0) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@1', 'A1@1', 'B11@1', 'B2@1', 'B4@1', "E'2@0", 'E2@
+14 (0, 1, (0, 2), 0, 2) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@2', 'A2@2', 'B2@2', 'B4@2', 'B7@2', "E'2@0", 'E0@2
+16 (2, 2, (0, 2), 1, 2) B broken forces left 0 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@0', 'A2@0', 'B0@0', 'B3@0', 'B5@0', 'B6@0', "E'1@0
+14 (2, 1, (0, 2), 2, 1) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@0', 'A1@0', 'B11@0', 'B1@0', 'B2@0', 'B8@0', "E'0@
+16 (0, 0, (1, 2), 2, 0) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': None} 34 ['A1@1', 'A2@1', 'B1@1', 'B2@1', 'B8@1', "E'0@0", 'E
+17 (2, 2, (0, 1), 2, 1) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 34 ['A1@2', 'A2@2', 'B10@2', 'B3@2', 'B4@2', "E'1@0", 'E2@
+11 (2, 1, (1, 2), 0, 2) B broken forces left 1 {'u d d': None, 'Q Q Q L': None, 'u u d e': None, 'L Hu': 2, 'Q d L': 0, 'L L e': 3} 35 ['A0@2', 'A2@2', 'B0@2', 'B11@2', 'B5@2', 'B6@2', "E'2@
+
+== exact D = F = 0 with baryon number broken: points 13, 1, 4 of seek1
+== 13
+largest term {'u d d': (8, 75.30786813034425), 'Q d L': (0, 1.0), 'L L e': (3, 6.943844465849352)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 1.0e+13 times the limit
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 2.4e+10 times the limit
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 3.2e+07 times the limit
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 7.6e+04 times the limit
+m_S 1e+13 miss 0.94 at 1/alpha 19.0; proton by u d d x Q d L: 3.2e+02 times the limit
+m_S 1e+14 miss 2.59 at 1/alpha 22.0; proton by u d d x Q d L: 1.6e+00 times the limit
+m_S 1e+15 miss 3.6 at 1/alpha 25.0; proton by u d d x Q d L: 8.2e-03 times the limit
+== 1
+largest term {'u d d': (8, 65.92039807407113), 'Q d L': (0, 1.0), 'L L e': (3, 6.942449882033488), 'Q Q Q L': (12, 1.3425634740390777)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 9.0e+12 times the limit
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 2.1e+10 times the limit
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 2.8e+07 times the limit
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 6.7e+04 times the limit
+m_S 1e+13 miss 0.63 at 1/alpha 19.0; proton by u d d x Q d L: 2.8e+02 times the limit
+m_S 1e+14 miss 2.54 at 1/alpha 22.0; proton by u d d x Q d L: 1.4e+00 times the limit
+m_S 1e+15 miss 3.74 at 1/alpha 25.0; proton by u d d x Q d L: 7.2e-03 times the limit
+== 4
+largest term {'u d d': (8, 65.1207140649021), 'Q d L': (0, 1.0), 'L L e': (3, 6.939645522045147), 'Q Q Q L': (9, 2.0267016611516486)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 8.9e+12 times the limit
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 2.1e+10 times the limit
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 2.8e+07 times the limit
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 6.6e+04 times the limit
+m_S 1e+13 miss 0.79 at 1/alpha 19.0; proton by u d d x Q d L: 2.8e+02 times the limit
+m_S 1e+14 miss 2.31 at 1/alpha 22.0; proton by u d d x Q d L: 1.3e+00 times the limit
+m_S 1e+15 miss 3.34 at 1/alpha 25.0; proton by u d d x Q d L: 7.1e-03 times the limit
+== 10
+
+== flat: exact D = F = 0, baryon number exact, massless pairs that can break it
+0 (1, 2, (0, 1), 0, 1) 1 residual 1.973031113489121e-15 values 81 above .1 29 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi']
+(0, 1, (0, 2), 0, 2) 0 not solved 0.850709317702242
+1 (2, 2, (0, 1), 1, 2) 0 residual 1.7763568394002505e-15 values 67 above .1 24 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi']
+2 (2, 2, (0, 1), 2, 1) 0 residual 2.474149357611921e-15 values 81 above .1 26 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi']
+(1, 1, (0, 2), 1, 0) 0 not solved 0.8507094436959777
+(1, 2, (1, 2), 2, 0) 1 not solved 0.8507094436430637
+(1, 1, (0, 1), 1, 0) 0 not solved 0.7273098320638057
+3 (1, 0, (0, 2), 2, 0) 2 residual 3.342161616903816e-15 values 83 above .1 20 unbroken 7 spare {(0.5, -0.415, -0.573): (1, 1), (0.5, -0.573, 0.415): (1, 1), (0.5, 0.573, -0.415): (1, 1), (0.5, 0.415, 0.573): (1, 1), (1.0, 0.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi']
+4 (1, 1, (0, 1), 0, 2) 2 residual 1.7555401576885288e-15 values 84 above .1 24 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi']
+(1, 0, (1, 2), 0, 1) 0 not solved 0.8507094437095625
+(0, 0, (1, 2), 1, 0) 2 not solved 0.7273098322533879
+(0, 0, (1, 2), 1, 0) 2 not solved 0.7273098320910523
+(2, 1, (0, 2), 1, 0) 2 not solved 0.7273098320813702
+5 (0, 1, (0, 2), 0, 1) 1 residual 8.881784197001252e-16 values 86 above .1 19 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi']
+(0, 2, (0, 1), 0, 2) 0 not solved 0.850709443775155
+(0, 2, (0, 1), 0, 1) 0 not solved 0.7273097963544742
+0 (2, 0, (0, 1), 0, 2) 2 residual 2.1241688963336003e-15 values 78 above .1 24 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi'] matter (5, 6, [4.25, 0.0, 0.0], {'up': [2.4518, 0.0, 0.0], 'down with the best H_d': [0.9817, 0.0, 0.0], "share of the top's Q in the bottom": 1.0})
+(2, 1, (1, 2), 1, 2) 1 not solved 0.7273098209545436
+(2, 2, (0, 1), 0, 1) 2 not solved 0.7273098313662208
+(1, 2, (1, 2), 1, 0) 2 not solved 0.8507094354476872
+(0, 0, (1, 2), 0, 2) 0 not solved 0.8507094413835442
+1 (2, 2, (0, 1), 2, 1) 0 residual 1.8716866283722384e-15 values 80 above .1 19 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi'] matter (5, 6, [4.281, 0.0, 0.0], {'up': [2.4496, 0.0, 0.0], 'down with the best H_d': [0.9723, 0.0, 0.0], "share of the top's Q in the bottom": 1.0})
+2 (0, 0, (1, 2), 2, 1) 0 residual 1.618497003086361e-15 values 72 above .1 19 unbroken 4 spare {(1.0,): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi'] matter (4, 6, [4.279, 0.0, 0.0], None)
+(2, 0, (0, 1), 2, 0) 1 not solved 0.8507094428578922
+3 (1, 0, (1, 2), 2, 0) 2 residual 1.5465059788333235e-15 values 72 above .1 29 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi'] matter (5, 6, [4.326, 0.0, 0.0], {'up': [2.4551, 0.0, 0.0], 'down with the best H_d': [0.9862, 0.0, 0.0], "share of the top's Q in the bottom": 1.0})
+4 (2, 2, (0, 1), 2, 0) 2 residual 1.915314939825536e-15 values 89 above .1 29 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi'] matter (5, 6, [4.311, 0.0, 0.0], {'up': [2.4523, 0.0, 0.0], 'down with the best H_d': [0.1976, 0.0, 0.0], "share of the top's Q in the bottom": 0.0})
+5 (2, 1, (0, 2), 1, 0) 1 residual 2.1746927175714248e-15 values 88 above .1 20 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi'] matter (5, 6, [4.294, 0.0, 0.0], {'up': [2.451, 0.0, 0.0], 'down with the best H_d': [0.1556, 0.0, 0.0], "share of the top's Q in the bottom": 0.0})
+6 (1, 1, (0, 1), 0, 1) 1 residual 1.1431827706687159e-15 values 78 above .1 35 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'S', "S'", 'T', 'V', 'X', 'phi'] matter (5, 6, [4.394, 0.0, 0.0], {'up': [2.4902, 0.0, 0.0], 'down with the best H_d': [0.9425, 0.0, 0.0], "share of the top's Q in the bottom": 1.0})
+7 (2, 0, (0, 1), 1, 2) 0 residual 1.927711462679227e-15 values 89 above .1 19 unbroken 4 spare {(1.0, 0.0): (6, 6)} ['A', 'B', 'G', "G''", 'K', "K''", 'Psi', 'T', 'V', 'X', 'phi'] matter (5, 6, [4.286, 0.0, 0.0], {'up': [2.4496, 0.0, 0.0], 'down with the best H_d': [0.9999, 0.0, 0.0], "share of the top's Q in the bottom": 1.0})
+(2, 2, (0, 1), 1, 2) 1 not solved 0.7273094094591053
+
+== flat 6 60 21 1 .05 1
+Counter({('none', 2): 60})
+
+== full flatq_6 (point A)
+(3,1) 1.0 ['2: 2e+17', '2: 1e+15', '12: 3e+10']
+(3,1) -2.0 ['2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17']
+(1,2) 0.0 ['2: 5e+16', '2: 5e+16', '2: 5e+16', '2: 5e+16', '5: 6e+13', '5: 6e+13', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 1e+10', '12: 1e+10', 'none', 'none', 'none', 'none', 'none', 'none']
+(1,2) 3.0 ['2: 2e+16', '2: 2e+16', '2: 9e+15', '2: 1e+15', '2: 1e+15', '8: 6e+13']
+(1,1) 3.0 ['1: 3e+17', '1: 3e+17', '1: 3e+17', '1: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 9e+16', '1: 5e+16', '1: 4e+16', '2: 3e+16', '2: 3e+16', '2: 3e+16', '2: 2e+16', '2: 1e+16', '2: 1e+16', '2: 5e+15', '2: 4e+15', '5: 3e+15', '2: 1e+15', '6: 9e+14', '9: 8e+11', 'none', 'none', 'none', 'none', 'none', 'none']
+baryon number exact largest term {'Q d L': (0, 1.0), 'L L e': (3, 7.778986605011177), 'u d d E': (11, 842.1265119984082)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.0e-13 units
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.5e-10 units
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.5e-07 units
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.9e-04 units
+m_S 1e+13 miss 0.82 at 1/alpha 19.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 6.3e-02 units
+m_S 1e+14 miss 1.84 at 1/alpha 22.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.7e+01 units
+m_S 1e+15 miss 2.84 at 1/alpha 25.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 4.3e+03 units
+top at the string scale, 1/alpha 12, 16, 20: [0.66, 0.49, 0.39] phi 2.49
+
+== rest flatq_6 18
+flatq_6 (1, 1, (0, 1), 0, 1) {'A0@1': 1.468, 'A1@1': -1.348, 'A2@1': 2.314, 'B0@1': -0.129, 'B1@1': -1.523, 'B2@1': -0.121, 'B3@1': -0.242, 'B4@1': -0.059, 'B4@2': 0.042, 'B5@1': -0.633, 'B6@1': -0.296, 'B7@1': 1.439, 'B8@1': 0.068, 'B8@2': 0.03, 'B9@1': 0.587, 'B10@1': 0.122, 'B11@1': 0.999, 'B11@2': -0.014, 'V0@0': 0.045, 'V0@1': -0.037, 'V5@1': 0.572, 'S0@1': 0.569, "S'1@1": 0.569, 'K0@0': 1.712, 'K0@1': 0.298, 'K0@2': -0.06, 'K1@0': 0.047, 'K1@1': 0.043, 'K1@2': 0.377, 'K2@0': 0.025, 'K2@1': -0.032, 'X0@0': 2.502, 'X0@1': -0.076, 'X1@0': -0.109, 'X1@1': -2.47, 'G0@0': 0.042, 'G0@1': 0.028, 'G0@2': -0.048, 'G1@0': 0.019, 'G1@1': 0.017, 'G1@2': -0.036, 'G2@0': -0.049, 'G2@1': -0.028, 'G2@2': 0.042, 'Psi1@0': -0.362, 'Psi2@1': -0.023, 'Psi3@0': 0.149, "G''0@1": -1.888, "G''1@0": 0.011, "G''1@1": 1.11, "G''2@0": 0.022, "G''2@1": -1.188, 'phi0@0': 2.49, 'T0@0': 1.743, 'T1@0': 0.031, 'T1@1': 1.773, 'T2@2': -1.78, "K''0@0": -0.375, "K''0@1": 0.01, "K''0@2": -0.06, "K''1@0": -0.092, "K''1@2": 1.736, "K''2@0": 0.135, "K''2@1": 1.774, "K''2@2": 0.014}
+matter (5, 6, [4.394, 0.0, 0.0], {'up': [2.4902, 0.0, 0.0], 'down with the best H_d': [0.9425, 0.0, 0.0], "share of the top's Q in the bottom": 1.0}) unbroken hidden generators 4 spare {(1.0, 0.0): (6, 6)}
+neutral fields 189 massive 88 eaten 48 flat 53
+first terms of F along flat directions: (values, size relative to one value, field) [(2, 0.0314333, 'B3@0'), (2, 0.0199356, 'B11@0'), (2, 0.0145197, 'B7@0'), (2, 0.0064415, 'B4@0'), (2, 0.0059167, 'B0@0'), (5, 0.0054458, 'B2@0'), (5, 0.0034538, 'B10@0'), (5, 0.0025155, 'B6@0')]
+(3,1) 1.0 GeV at 1/alpha 12: ['3e+17', '4e+12', '6e+14']
+(1,2) 0.0 GeV at 1/alpha 12: ['1e+12', '1e+12', '3e+13', '3e+13', '3e+13', '3e+13', '4e+14', '4e+14', '4e+14', '4e+14', '8e+11', '8e+11', 'E x 5e+13', 'E x 5e+13', 'E x 5e+13', 'E x 5e+13', 'E x 6e+12', 'E x 6e+12']
+
+== loose flatq_6
+3 pairs at 1e+03 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.3, 11.0), (1.99, 14.0), (3.54, 16.0)]
+3 pairs at 1e+05 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (1.45, 14.0), (2.59, 17.0)]
+3 pairs at 1e+07 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (0.48, 15.0), (2.29, 18.0)]
+3 pairs at 1e+09 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (0.0, 16.0), (1.6, 18.0)]
+3 pairs at 1e+11 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (0.0, 16.0), (0.82, 19.0)]
+4 pairs at 1e+03 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (1.26, 10.0), (2.97, 13.0), (4.51, 15.0)]
+4 pairs at 1e+05 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.3, 11.0), (2.24, 14.0), (3.54, 16.0)]
+4 pairs at 1e+07 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (1.45, 14.0), (2.59, 17.0)]
+4 pairs at 1e+09 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (0.48, 15.0), (1.81, 18.0)]
+4 pairs at 1e+11 GeV; m_S 1e9 to 1e13: (miss, 1/alpha) [(0.0, 4.0), (0.0, 8.0), (0.0, 12.0), (0.0, 16.0), (1.01, 19.0)]
+
+== full flatp_0 (point B)
+== flatp_0
+(3,1) 1.0 ['2: 1e+17', '12: 3e+10', 'none']
+(3,1) -2.0 ['2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17']
+(1,2) 0.0 ['2: 7e+16', '2: 7e+16', '2: 7e+16', '2: 7e+16', '12: 4e+13', '12: 4e+13', '12: 4e+13', '12: 4e+13', '12: 3e+11', '12: 3e+11', 'none', 'none', 'none', 'none', 'none', 'none', 'none', 'none']
+(1,2) 3.0 ['2: 4e+15', '2: 4e+15', '2: 2e+15', '2: 2e+15', '6: 7e+13', '12: 3e+10']
+(1,1) 3.0 ['1: 3e+17', '1: 3e+17', '1: 3e+17', '1: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '1: 8e+16', '2: 6e+16', '2: 5e+16', '2: 4e+16', '2: 4e+16', '1: 4e+16', '2: 2e+16', '5: 4e+15', '2: 4e+15', '6: 3e+15', '6: 3e+15', '9: 3e+13', '9: 2e+12', '12: 8e+10', 'none', 'none', 'none', 'none', 'none', 'none']
+baryon number exact largest term {'Q d L': (0, 1.0), 'L L e': (3, 5.7060985501156285), 'u d d E': (11, 729.0667817293889)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.3e-13 units
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.7e-10 units
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.9e-07 units
+m_S 1e+12 miss 0.48 at 1/alpha 15.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.4e-04 units
+m_S 1e+13 miss 1.6 at 1/alpha 18.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 5.0e-02 units
+m_S 1e+14 miss 2.71 at 1/alpha 21.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.5e+01 units
+m_S 1e+15 miss 3.41 at 1/alpha 25.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 4.9e+03 units
+top at the string scale, 1/alpha 12, 16, 20: [0.65, 0.48, 0.39] phi 2.452
+
+== rest flatp_0 18
+flatp_0 (1, 2, (0, 1), 0, 1) {'A0@1': 1.415, 'A1@1': 1.781, 'A2@1': -2.022, 'B0@1': 0.042, 'B1@1': -0.194, 'B2@1': 0.038, 'B3@1': -1.584, 'B4@1': -0.014, 'B5@1': 1.356, 'B6@1': -0.398, 'B7@1': 0.382, 'B9@1': 1.062, 'B10@1': -0.299, 'B11@1': -0.772, 'V2@2': -0.793, 'S0@2': 0.793, "S'3@2": -0.793, 'K0@0': 0.262, 'K1@2': 0.558, 'K2@1': -1.622, 'X0@0': -2.501, 'X1@1': 2.401, 'Psi1@0': 0.063, 'Psi3@0': -0.063, 'Psi4@1': 0.037, "G''0@1": 1.627, "G''1@1": -1.437, "G''2@1": -1.139, 'phi0@0': 2.452, 'T0@0': -1.734, 'T1@1': 1.734, 'T2@2': 1.734, "K''0@0": -1.715, "K''1@1": 1.643, "K''2@2": 0.616}
+matter (5, 6, [4.308, 0.0, 0.0], {'up': [2.4515, 0.0, 0.0], 'down with the best H_d': [0.9726, 0.0, 0.0], "share of the top's Q in the bottom": 1.0}) unbroken hidden generators 4 spare {(1.0, 0.0): (6, 6)}
+neutral fields 189 massive 88 eaten 48 flat 55
+first terms of F along flat directions: (values, size relative to one value, field) [(9, 5.33e-05, 'B0@0'), (9, 4.23e-05, 'B4@0'), (9, 3.73e-05, 'B8@0'), (9, 1.07e-05, "K''1@2"), (10, 0.0264609, 'Psi1@0'), (10, 0.0010246, 'K2@1'), (10, 0.001021, "G''0@1"), (10, 0.0010115, "K''1@1")]
+(3,1) 1.0 GeV at 1/alpha 12: ['2e+17', '4e+11', 'none']
+(1,2) 0.0 GeV at 1/alpha 12: ['1e+10', '1e+10', '1e+13', '1e+13', '1e+17', '2e+16', '3e+11', '3e+11', '5e+14', '5e+14', '5e+14', '5e+14', 'E x 6e+13', 'E x 6e+13', 'E x 6e+13', 'E x 6e+13', 'E x 6e+13', 'none']
+(1,1) 3.0 GeV at 1/alpha 12: ['1e+11', '1e+16', '1e+17', '1e+17', '1e+17', '2e+17', '2e+17', '2e+17', '3e+14', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '4e+13', '4e+16', '5e+16', '5e+17', '5e+17', '5e+17', '6e+12', '7e+15', '7e+16', '8e+16', '9e+16', 'E x 3e+17', 'E x 3e+17', 'E x 6e+17', 'E x 6e+17', 'E x 6e+17', 'E x 8e+16']
+
+== sizes of up and down masses, point A: at most 7 values, relative to a three-field term
+up 63@0 [[0.13995 0.      0.     ]  [0.      0.      0.     ]  [0.      0.      0.     ]]
+up 63@1 [[0.      0.      0.     ]  [0.      0.      0.00077]  [0.      0.      0.13995]]
+up 63@2 [[0.00000e+00 0.00000e+00 0.00000e+00]  [0.00000e+00 1.39949e-01 0.00000e+00]  [0.00000e+00 3.97168e-06 0.00000e+00]]
+up 64@0 [[8.07797e-01 4.33242e-05 0.00000e+00]  [0.00000e+00 0.00000e+00 1.85655e-03]  [0.00000e+00 0.00000e+00 1.05091e-01]]
+up 64@1 [[0.09956 0.00186 0.     ]  [0.      0.      0.00178]  [0.      0.      0.8078 ]]
+up 64@2 [[0.00000e+00 0.00000e+00 0.00000e+00]  [0.00000e+00 8.07797e-01 0.00000e+00]  [1.85655e-03 2.29249e-05 0.00000e+00]]
+down 15@0 [[0.00000e+00 0.00000e+00 0.00000e+00]  [0.00000e+00 2.19943e-03 1.00000e+00]  [0.00000e+00 1.00000e+00 2.83795e-05]]
+down 15@1 [[0.     0.0022 1.    ]  [0.0022 0.     0.    ]  [1.     0.     0.    ]]
+down 15@2 [[0.00000e+00 1.00000e+00 2.83795e-05]  [1.00000e+00 0.00000e+00 0.00000e+00]  [2.83795e-05 0.00000e+00 0.00000e+00]]
+down 16@0 [[0.00000e+00 0.00000e+00 0.00000e+00]  [0.00000e+00 2.19943e-03 1.00000e+00]  [0.00000e+00 1.00000e+00 2.83795e-05]]
+down 16@1 [[0.     0.0022 1.    ]  [0.0022 0.     0.    ]  [1.     0.     0.    ]]
+down 16@2 [[0.00000e+00 1.00000e+00 2.83795e-05]  [1.00000e+00 0.00000e+00 0.00000e+00]  [2.83795e-05 0.00000e+00 0.00000e+00]]
+down 17@0 [[0.00000e+00 0.00000e+00 0.00000e+00]  [0.00000e+00 2.19943e-03 1.00000e+00]  [0.00000e+00 1.00000e+00 2.83795e-05]]
+down 17@1 [[0.     0.0022 1.    ]  [0.0022 0.     0.    ]  [1.     0.     0.    ]]
+down 17@2 [[0.00000e+00 1.00000e+00 2.83795e-05]  [1.00000e+00 0.00000e+00 0.00000e+00]  [2.83795e-05 0.00000e+00 0.00000e+00]]

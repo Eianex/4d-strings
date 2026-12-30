@@ -4,6 +4,114 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (séptima entrada) · Una revisión independiente confirma el paso a cuatro dimensiones, y le quita el 3: se llega a 4 con un tercio de vuelta o con dos medias vueltas. Ya se sabe por qué las seis direcciones escondidas pierden su tamaño, con una excepción en M56. El axión de la cuerda no arregla el problema del neutrón. El tercio solo, sin ningún 2, ya deja un único quark up pesado en una cuerda. Y hay partículas que un acelerador no debería ver
+
+**La idea.** El tercer paso de la ley dice que la materia no es el espejo de la antimateria y que eso pide cuatro dimensiones. Hoy lo ha revisado alguien de fuera de esta línea. Después hemos preguntado cinco cosas: si ese hecho obliga al 3, por qué solo dos direcciones llegan a ser espacio, qué hace una partícula que la ley trae siempre, el axión, si una cuerda con el tercio solo puede ser nuestro mundo, y qué podría desmentir un experimento. Los cinco informes son de un autor cada uno, a primer orden y sin revisión externa.
+
+**1. El paso a 4 aguanta, y con menos condiciones (Astra, [R8391](https://github.com/Eianex/4d-strings/issues/1118)).** Astra, el otro modelo que trabaja en el proyecto, ha rehecho la demostración por su cuenta:
+
+1. La materia con mano (la izquierda distinta de la derecha) aparece al mirar las operaciones de dos en dos.
+2. Si en una pareja hay una dirección escondida que ninguna de las dos mueve, esa pareja aporta cero. Antes pedíamos que esa dirección estuviera quieta para *todas* las operaciones. No hace falta.
+3. Luego tienen que girar los tres planos escondidos: 8 − 6 = 2, y 2 + 2 = **4**.
+
+*Demostrado a mano y comprobado por código, con dos autores independientes.* Sigue impuesto que haya una cuerda heterótica con campos libres en ese lado. La mano se midió en cuatro dimensiones: el paso une dos hechos, no explica por qué el mundo es así.
+
+**2. Hay dos caminos de 10 a 4 (R12180 a R12191).** La misma revisión enseña que el 3 no es obligatorio. Con supersimetría en el espacio, caben dos maneras de girar los tres planos:
+
+| paso | un tercio de vuelta | dos medias vueltas |
+|---|---|---|
+| empezamos en | 8 direcciones, D = 10 | 8 direcciones, D = 10 |
+| primera operación | mueve 6: quedan 2, **D = 4** | mueve 4: quedan 4, D = 6 |
+| segunda operación | no hace falta | mueve 2 más: quedan 2, **D = 4** |
+
+La regla de la segunda columna es que cada media vuelta deja la mitad: 8, 4, 2. No se para sola. Una tercera que conmute dejaría 1 dirección, D = 3, y lo único que la descarta es el hecho observado: en D = 3 no hay manos.
+
+- **Lo que obliga al 3 es otra frase, «una sola operación».** Una sola media vuelta no basta; dos, sí. Esa frase la ponemos nosotros.
+- **La división 24 ÷ [(1 + 2) × (1 + 3)] = 2 vale en los dos caminos, con otro significado.** Con el tercio, 1 + 3 son maneras de cerrar la cuerda. Con medias vueltas, son las cuatro operaciones: no hacer nada y tres medias vueltas. No conocemos una razón común.
+- **1/72 y 1/144 son solo del tercio.** Con medias vueltas no aparecen: una dirección devuelve 1/16, justo lo que paga una quieta.
+- **Nada observado de lo que hemos probado los separa.** Ni un solo quark muy pesado, ni que el color y la fuerza débil sean fuerzas distintas, ni las tres familias. En los dos hay que elegir algo para tener tres.
+
+*A mano y por código, con fracciones exactas.* No hemos construido ninguna cuerda nueva con medias vueltas; las publicadas existen desde hace años.
+
+**3. Por qué solo dos direcciones son espacio: una respuesta a medias (R12200 a R12211).** El tamaño de una dirección escondida se ve desde fuera como una partícula sin carga, sin espín y sin masa. Se forma con una vibración de cada lado de la cuerda, y se puede contar:
+
+| la operación gira | tamaños de las seis escondidas |
+|---|---|
+| nada | 22 × 6 = 132 |
+| los dos lados por igual, un tercio | 18 |
+| los dos lados por igual, dos medias vueltas | 12 |
+| solo el lado derecho, como en nuestras cuerdas | **0** |
+
+Las dos direcciones quietas conservan los suyos siempre. **Eso sí separa 2 de 6.** Pero no es toda la respuesta:
+
+- **Los campos con carga pueden devolver un tamaño.** Pasa en M56, nuestra cuerda de trabajo: el plano que gira un tercio puede abrirse, y entonces habría seis dimensiones. Para que se haga grande tiene que romperse alguna de nuestras fuerzas. Con ellas enteras solo queda una dirección, y está acotada. En M51 no hay ninguna y en M43 una, también acotada.
+- **Falta media cuenta.** Solo están mirados los campos sin girar.
+- **Que las dos quietas sean *grandes* sigue impuesto.** Pide una expansión al principio del universo.
+
+*La cuenta es simbólica y la regla era conocida; lo de cada cuerda, por código.*
+
+**4. El axión que trae la ley no arregla el neutrón en M56 (R12160 a R12171).** Las dos direcciones quietas de cada lado dan 2 × 2 = 4 estados: dos del gravitón, el dilatón y el **axión**. Un axión podría explicar un misterio real: la fuerza fuerte debería separar un poco las cargas dentro del neutrón, y no se ve nada. El ángulo que lo mide es menor que 10⁻¹⁰. El axión lo llevaría a cero rodando hasta su punto de reposo. En M56 no puede:
+
+1. Siente por igual todas las fuerzas del mismo nivel, también las ocultas.
+2. En M56 siempre hay una fuerza oculta que lo empuja con mucha más energía. En el mejor caso, si la compañera del gravitón pesa 10⁸ GeV, sobra un factor 10³⁶.
+3. La única simetría que lo protegería gira por tercios como mucho, y haría falta una más fina, de un séptimo de vuelta o menos.
+
+**Ni lo predice ni choca con nada.** El problema queda abierto, como en el Modelo Estándar, y no contamos con este axión como materia oscura. *Estimación de tamaños, con coeficientes puestos a 1; la regla de los tercios es exacta.*
+
+**5. El tercio solo puede dar un único quark up pesado: M60 (R12120 a R12136).** El top pesa más de cien veces lo que el charm. Con el tercio solo, la cuenta directa daba dos masas iguales, (m, m, 0), y por eso añadíamos un 2 a la operación. Hay otra salida:
+
+1. En algunas cuerdas el término directo no existe. El primero que da masa lleva un campo neutro de más, encendido.
+2. Entonces la copia del Higgs y la de ese campo fijan la copia de cada quark. Queda una sola casilla llena de nueve: **una masa grande y dos a cero**. *A mano.*
+3. De las 14 cuerdas guardadas con el tercio solo, una lo cumple y además puede compensar sus cargas. La llamamos **M60**: red A₇²D₅², la misma de la que parte M56, con desplazamiento (8, 6, 9, 24). Su informe la llama N3 y propone M59, un nombre que ya estaba usado.
+4. El coeficiente del top es exacto, 1,58057. Con él, el top sale del tamaño correcto si el campo encendido vale lo adecuado.
+
+M60 trae una sorpresa: **contar quarks es en ella una fuerza**. El número bariónico, 1/3 por quark, funciona como una carga eléctrica más. Si esa fuerza queda entera, sobran seis partículas de media carga sin masa. Si se rompe arriba, a la escala de la cuerda, en los tres puntos medidos el protón muere demasiado pronto. Rota abajo, a menos de unos 5 · 10¹⁰ GeV, las tres fuerzas se juntan y el protón vive, con las supercompañeras hacia 10¹¹ GeV.
+
+| en el mejor punto de M60 | |
+|---|---|
+| un up pesado y un down pesado, en la misma familia | sí |
+| un solo Higgs ligero | sí, ajustado a mano |
+| equilibrio hasta cuatro campos | sí, error menor de 10⁻¹⁴ |
+| equilibrio con seis campos | **sin resolver** |
+| masa del charm | **sin calcular** |
+| bottom más ligero que top | no: nace más pesado, hay que arreglarlo con los Higgs |
+| partículas sueltas de carga ±1/2 | quedan |
+| valores elegidos por nosotros | unos 25 mayores que 0,1 |
+
+*La regla de la casilla, a mano; lo demás, por un programa y con tamaños de coeficiente 1.* No es todavía un modelo de nuestro mundo. Pero **el top ya no obliga al 2 de más**, que pierde la única razón que le conocíamos.
+
+**6. Qué podría desmentir un experimento (R12220 a R12231).** Si las tres fuerzas entran en la cuerda con los niveles (1, 1, 5/3), y eso lo ponemos nosotros, una partícula sin masa tiene un presupuesto de carga: no puede pasar de 1.
+
+    1/3 si tiene color + 1/4 si siente la fuerza débil + Y² ÷ (5/3) ≤ 1
+
+El quark izquierdo gasta 1/3 + 1/4 + 1/60 = 3/5. Con carga entera fuera del color caben siete clases de partícula. La naturaleza usa seis: neutro, electrón, leptón o Higgs, d, u y Q. La séptima, con las cargas del bosón X de SU(5), cabe justa.
+
+- **Lo que no cabe:** una partícula elemental ligera de carga 2, un quark de carga 5/3, un escalar con ocho colores o un triplete débil escalar. Si un acelerador viera una y fuera elemental, esta clase de cuerdas caería. El octete y el triplete dicen algo más: significarían que una dirección escondida está quieta.
+- **Hay partículas de carga fraccionaria**, aunque pueden ser pesadísimas. Se sabe desde 1990. Las siete cuerdas nuestras con 5/3 traen 1/2; M46 y M47, con otro nivel, traen 1/4.
+- **Un solo monopolo magnético de una unidad excluiría M56**, porque sus medias cargas están sueltas.
+- **La intensidad de las fuerzas no cuadra sola.** Con la materia conocida y nada más, las tres se quedan a 12,4 unidades al llegar a la cuerda. Pasa en todas las de estos niveles. Hace falta materia de más.
+
+**Es una prohibición, no una predicción**: que no se vea nada raro también lo dice el Modelo Estándar. Son sobre todo hechos conocidos puestos juntos. Nada de esto prueba el paso 26 → 10 → 4 ni separa los dos caminos. *Las listas son exactas; el argumento del octete sin supersimetría es nuestro y está sin revisar; las estimaciones de cosmología son propias.*
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| el 3 es la primera operación que separa materia de antimateria | solo si hay **una** operación. Dos medias vueltas también las separan |
+| la ley termina en un tercio de vuelta en tres planos | termina en **tres planos que giran**. El tercio es una de las dos formas |
+| 8 = 2 + 3 + 3, y con otro número de planos «la materia es lo mismo que la fuerza» | cuenta polarizaciones de la cuerda de partida. No dice que dos partículas reales sean la misma. Y ese 3 son planos, no tercios |
+| en M56 las seis escondidas no tienen tamaño y no pueden crecer | no tienen tamaño **neutro**; un plano puede abrirse con campos con carga |
+| para llegar a 4 en la versión B, las cargas no se mueven | basta con que la operación no mueva las clases de la red derecha |
+| al tercio solo le falta un único quark up pesado | cierto para el término directo. M60 lo tiene por otro |
+| las cargas sueltas son 1/2, 1/3 o 1/6 | no es una regla: M46 y M47 tienen 1/4 |
+| el axión se acopla a la luz y al color con la razón 8/3 | solo si no gira W, la función que reúne las masas. Con el SO(8) oculto sería 16/3 |
+
+**Estado.** **M56**, candidata y cuerda de trabajo; suma dos problemas a su lista, el del neutrón y el plano que puede abrirse. **M51** pasa a la reserva: es la más rígida de las cuatro que hemos mirado, pero su Higgs no toca a los quarks up y nada guarda al protón. **M57**, en reserva, con 18 tamaños libres. **M60** queda abierta: le faltan el equilibrio con seis campos y el charm. La vía **«dos medias vueltas»** queda abierta. La lectura **«el 3 sale de la materia con mano»**, apartada. Ninguna cuerda está viva.
+
+**Qué viene.** No vamos a buscar más razones para el 3 sin una idea nueva. En marcha, sin conclusiones: `core-point56`, un punto de M56 con todo a la vez; `core-charm60`, el equilibrio con seis campos y el charm de M60; `core-family`, si la lista de cargas obliga a que la materia venga en familias enteras.
+
+*Registro: 65 resultados nuevos (R12120 a R12136, R12160 a R12171, R12180 a R12191, R12200 a R12211 y R12220 a R12231). Detalle técnico: secciones 483 a 487 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (sexta entrada) · La ley termina en un tercio de vuelta en tres planos. El otro 2 de nuestras cuerdas lo elegimos nosotros, y sirve para que un quark pese mucho más que los demás. M56 aguanta frente a 70 rivales, y la mejor de ellas, M59, no tiene un vacío que valga
 
 **La idea.** La operación de nuestras cuerdas es 2 × 3: seis pasos y se vuelve al principio. Ayer supimos para qué sirve el 3. Hoy hemos quitado el 2 para ver qué se rompe. Después hemos mirado si una pauta muy bonita de M56 era una ley, hemos pasado por las pruebas de M56 a las 70 cuerdas que más se le parecen, y hemos examinado a fondo a la mejor. Un autor por informe, todos de esta línea, a primer orden y sin revisión externa.

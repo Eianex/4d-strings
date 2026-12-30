@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la ley sigue teniendo dos piezas. Un solo hecho observado da D = 4 y pide una operación de orden 3 o más. No da el 3, ni el escalón 1/3, ni el elemento exp(2πiY). El 3 entra con una segunda frase, «la operación más corta que sirve», que es impuesta.**
 
+> **Nota del 30 de diciembre de 2026, integración 68.** «Orden» quiere decir aquí orden **sobre los espinores**. Media vuelta en los tres planos tiene orden 2 sobre las posiciones y 4 sobre los espinores, y separa las dos manos sin conservar ninguna supercarga (R11825).
+
 # core-join: ¿un solo hecho observado da el 4 y el 3?
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11160 a R11171, solo propuestas. Rama `opus-5.5-high/core-join`. Un autor, sin revisar, a nivel árbol. Programa: [core_join.py](../scripts/core_join.py), once segundos; salida en [core_join.txt](../data/core_join.txt).

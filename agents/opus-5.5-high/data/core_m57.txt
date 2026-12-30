@@ -1,0 +1,82 @@
+--- turned
+  covariance T, S: 5e-30 3e-29
+  fixed point: pieces of order 3 [ 0. -0. -0. -0. -0. -0. -0.  0.  0. -0. -0. -0. -0. -0. -0.  0.] 
+               pieces of order 6 [ -6.   6.   6.   6.   6.   6. -18.  18.  -6.   6.   6.   6.   6.   6. -18.  18.] 
+               largest component on a force direction 0.0e+00 ; planes equal to 0.0e+00
+  fixed point: pieces of order 3 [-0. -0. -0. -0. -0.  0. -0.  0.  0.  0.  0.  0.  0.  0. -0.  0.] 
+               pieces of order 6 [  6.   6.   6.   6.   6.  -6.  18. -18. -12.   0. -12. -12. -12.  12.  -0.  12.] 
+               largest component on a force direction 3.4e-33 ; planes equal to 0.0e+00
+  fixed point: pieces of order 3 [ 0. 54. 54. 54. 54. -0. -0. -0. -0.  0. -0. -0. -0.  0.  0. -0.] 
+               pieces of order 6 [  0.   6.   6.   6.   6.  -0.   0.  -0.  18. -42.   6.   6.   6. -18.  18.   6.] 
+               largest component on a force direction 1.2e-32 ; planes equal to 0.0e+00
+  I, the same in the three planes: [  0.  24.  24.  24.  24.  -0.   0.  -0.   0. -12.   0.   0.   0.   0.   0.  12.] ; triplet: P . I = 24.0 -> m^2 = 2.0
+  M52, plane 1, m^2: number of fields {0.0: 36, 3.0: 30, -6.0: 12}
+  M52, plane 3, m^2: number of fields {0.0: 45, -1.0: 24, 2.0: 15}
+--- torus
+  covariance of energy and insertions, T, S: 1e-14 3e-15
+  line off, L^2 = 1.0: V 0.19548, tachyon 0.000; m^2 the same for the three roots and planes: [[-9.207, -9.207, -9.207], [-9.207, -9.207, -9.207], [-9.207, -9.207, -9.207]]
+  line off, L^2 = 1.3: V 0.21983, tachyon 0.000; m^2 the same for the three roots and planes: [[-9.542, -9.542, -9.542], [-9.542, -9.542, -9.542], [-9.542, -9.542, -9.542]]
+  line off, L^2 = 2.0: V 0.46387, tachyon 0.000; m^2 the same for the three roots and planes: [[-13.724, -13.724, -13.724], [-13.724, -13.724, -13.724], [-13.724, -13.724, -13.724]]
+  massless states without momentum: N_b - N_f and sums of (charge)^2 along SU(8), SU(4), SO(8), with the line, x = 0, 1, 2: [[-528.0, -96.0, -192.0, -0.0], [-792.0, -96.0, -48.0, -144.0], [-792.0, -96.0, -48.0, -144.0]] by hand for SO(16)^2: 8 x (28 - 64) = -288 ; x = 0: [-528.0, -96.0, -192.0, -0.0]
+  line on, L^2 of its plane 1.2 , B = 1/2: lowest right energy x 2 below zero: -0.0204
+  line on, L^2 of its plane 1.23 , B = 1/2: lowest right energy x 2 below zero: -0.0065
+  line on, L^2 of its plane 1.25 , B = 1/2: lowest right energy x 2 below zero: 0.0
+--- tree
+  neutral untwisted charges and P . I / 12:
+ [[-0.5 -0.5  0.5  0.5  0.5 -0.5 -0.5  0.5 -0.  -0.   0.   0.   0.  -0.  -0.   0.   2. ]
+ [ 0.   0.   0.   0.   0.   0.   0.  -0.   0.   1.   0.   0.   0.   0.   0.  -1.  -2. ]
+ [ 0.   1.   0.   0.   0.   0.   0.  -1.   0.   0.   0.   0.   0.   0.   0.  -0.   2. ]
+ [ 0.   1.   0.   0.   0.   0.   1.   0.   0.   0.   0.   0.   0.   0.   0.   0.   2. ]
+ [ 0.5 -0.5 -0.5 -0.5 -0.5  0.5 -0.5 -0.5  0.  -0.  -0.  -0.  -0.   0.  -0.  -0.  -4. ]
+ [ 0.5 -0.5 -0.5 -0.5 -0.5  0.5  0.5  0.5  0.  -0.  -0.  -0.  -0.   0.   0.   0.  -4. ]
+ [ 0.5  0.5 -0.5  0.5  0.5  0.5 -0.5  0.5  0.   0.  -0.   0.   0.   0.  -0.   0.   2. ]
+ [ 0.5  0.5  0.5 -0.5  0.5  0.5 -0.5  0.5  0.   0.   0.  -0.   0.   0.  -0.   0.   2. ]
+ [ 0.5  0.5  0.5  0.5 -0.5  0.5 -0.5  0.5  0.   0.   0.   0.  -0.   0.  -0.   0.   2. ]] 
+  products
+ [[ 2.  0. -1. -1. -1. -1.  0.  0.  0.]
+ [ 0.  2.  0.  0.  0.  0.  0.  0.  0.]
+ [-1.  0.  2.  1.  0. -1.  0.  0.  0.]
+ [-1.  0.  1.  2. -1.  0.  0.  0.  0.]
+ [-1.  0.  0. -1.  2.  1.  0.  0.  0.]
+ [-1.  0. -1.  0.  1.  2.  0.  0.  0.]
+ [ 0.  0.  0.  0.  0.  0.  2.  1.  1.]
+ [ 0.  0.  0.  0.  0.  0.  1.  2.  1.]
+ [ 0.  0.  0.  0.  0.  0.  1.  1.  2.]]
+  cubic untwisted terms hidden triplet x neutral: 0 of 3 x 18
+  cubic untwisted terms coloured x neutral: 0 of 9 x 18
+  with the 15 free fields: extra charges 1 , hidden forces A2 ; the charge that the Higgs doublets do not feel either, X = [-0.    0.    0.5   0.5   0.5   1.5  -0.    0.   -0.75 -0.75  0.25  0.25  0.25  0.75  0.75 -0.75] ; 2 |X|^2 = 11.999997299984498
+    Q X: {0.5: 4} mirrors {-0.5: 1}
+    u X: {-0.5: 3} mirrors {}
+    d X: {-0.5: 3} mirrors {}
+    L X: {1.0: 3, 0.0: 3} mirrors {-1.0: 3}
+    e X: {1.5: 3} mirrors {}
+    Higgs doublets X: {0.0} ; hidden triplet X: {1.0}
+  hidden SU(3): Weyl triplets 36 , complex scalar triplets 12.0 ; 11 - f/3 - b/6 = -3.0
+  products of the three weights: [[2.0, 1.0, 1.0], [1.0, 2.0, 1.0], [1.0, 1.0, 2.0]] ; three values on at once needs m_i > mean condition: inverse [[0.75, -0.25, -0.25], [-0.25, 0.75, -0.25], [-0.25, -0.25, 0.75]]
+--- table
+  sizes [(1.5, 0.5), (1, 0.5), (1, 0.5)] ; slopes [0.201 0.    0.   ] ; torus string ['A7', 'A3', 'D4']
+  1 fields per plane, colour 1 weak 1 Y +0.000, A3: turned -2.0; m^2 in planes 2, 3: -9.87; in the plane of the line -11.75 (geodesic) -7.77 (fixed size)
+  2 fields per plane, colour 1 weak 2 Y -0.500, A3: turned +1.0; m^2 in planes 2, 3: -6.87; in the plane of the line -8.75 (geodesic) -4.77 (fixed size)
+  2 fields per plane, colour 1 weak 2 Y +0.500, A3: turned +1.0; m^2 in planes 2, 3: -6.87; in the plane of the line -8.75 (geodesic) -4.77 (fixed size)
+  7 fields per plane, colour 1 weak 1 Y -0.500, A7: turned +2.0; m^2 in planes 2, 3: -4.57; in the plane of the line -3.19 (geodesic) +0.78 (fixed size)
+  2 fields per plane, colour 1 weak 1 Y +0.000, A7: turned -4.0; m^2 in planes 2, 3: -10.57; in the plane of the line -9.19 (geodesic) -5.22 (fixed size)
+  6 fields per plane, colour 1 weak 1 Y +0.000, A7: turned +2.0; m^2 in planes 2, 3: -4.57; in the plane of the line -3.19 (geodesic) +0.78 (fixed size)
+  2 fields per plane, colour 1 weak 1 Y +0.500, A7: turned -4.0; m^2 in planes 2, 3: -10.57; in the plane of the line -9.19 (geodesic) -5.22 (fixed size)
+  3 fields per plane, colour 1 weak 1 Y +0.500, A7: turned +2.0; m^2 in planes 2, 3: -4.57; in the plane of the line -3.19 (geodesic) +0.78 (fixed size)
+  3 fields per plane, colour 3 weak 1 Y -0.333, D4: turned +0.0; m^2 in planes 2, 3: -5.26; in the plane of the line -0.63 (geodesic) +3.34 (fixed size)
+  6 fields per plane, colour 3 weak 1 Y +0.167, D4: turned +0.0; m^2 in planes 2, 3: -5.26; in the plane of the line -0.63 (geodesic) +3.34 (fixed size)
+  negative: {'planes 2 and 3': np.int64(68), 'line, geodesic': np.int64(34), 'line, fixed size': np.int64(9)} of 102 untwisted complex scalars
+--- sizes
+  sizes L^2; V / M_s^4; slopes L^2 dV/dL^2; then plane of the line | another plane: torus part for SU(8), SU(4), SO(8), and total for the hidden triplet;  first along the geodesic, then at fixed size
+  (1.3, 1, 1)  V 0.1435 slopes [0.205 0.   ] | [ -7.75 -16.69   1.2 ] triplet -5.75 | [-5.56 -6.8  -4.31] triplet -3.56 || [ -3.7  -12.64   5.24] triplet -1.70 | [-5.56 -6.8  -4.31] triplet -3.56 ||
+  (1.5, 1, 1)  V 0.1721 slopes [0.201 0.   ] | [-5.19 -9.75 -0.63] triplet -3.19 | [-6.57 -7.87 -5.26] triplet -4.57 || [-1.22 -5.77  3.34] triplet +0.78 | [-6.57 -7.87 -5.26] triplet -4.57 ||
+  (2, 1, 1)  V 0.2354 slopes [0.245 0.   ] | [-5.45 -7.98 -2.92] triplet -3.45 | [-8.68 -9.78 -7.58] triplet -6.68 || [-0.61 -3.14  1.92] triplet +1.39 | [-8.68 -9.77 -7.58] triplet -6.68 ||
+  (3, 1, 1)  V 0.3563 slopes [0.36 0.  ] | [-7.49 -9.04 -5.94] triplet -5.49 | [-12.8  -13.56 -12.04] triplet -10.80 || [-0.38 -1.94  1.17] triplet +1.62 | [-12.8  -13.56 -12.04] triplet -10.80 ||
+  (1.3, 1.3, 1.3)  V 0.1573 slopes [0.219 0.057] | [ -8.04 -17.23   1.15] triplet -6.04 | [-5.68 -6.91 -4.45] triplet -3.68 || [ -3.71 -12.9    5.48] triplet -1.71 | [-4.56 -5.79 -3.32] triplet -2.56 ||
+  (1.5, 1.5, 1.5)  V 0.2139 slopes [0.244 0.117] | [ -6.05 -11.05  -1.05] triplet -4.05 | [-7.02 -8.29 -5.74] triplet -5.02 || [-1.24 -6.24  3.77] triplet +0.76 | [-4.71 -5.98 -3.44] triplet -2.71 ||
+  (2, 1.5, 1.5)  V 0.2912 slopes [0.3   0.157] | [-6.54 -9.24 -3.84] triplet -4.54 | [ -9.29 -10.37  -8.21] triplet -7.29 || [-0.61 -3.31  2.09] triplet +1.39 | [-6.19 -7.27 -5.11] triplet -4.19 ||
+  (2, 2, 2)  V 0.4347 slopes [0.446 0.359] | [ -9.43 -12.62  -6.25] triplet -7.43 | [-11.4  -12.43 -10.37] triplet -9.40 || [-0.62 -3.81  2.56] triplet +1.38 | [-4.32 -5.35 -3.29] triplet -2.32 ||
+  (3, 3, 3)  V 1.3770 slopes [1.382 1.337] | [-27.67 -29.79 -25.54] triplet -25.67 | [-29.57 -30.27 -28.88] triplet -27.57 || [-0.39 -2.51  1.74] triplet +1.61 | [-3.19 -3.88 -2.5 ] triplet -1.19 ||
+  (4, 4, 4)  V 3.2360 slopes [3.239 3.213] | [-64.22 -65.82 -62.63] triplet -62.22 | [-65.85 -66.37 -65.33] triplet -63.85 || [-0.29 -1.88  1.31] triplet +1.71 | [-2.43 -2.95 -1.91] triplet -0.43 ||
+  (6, 6, 6)  V 10.8956 slopes [10.898 10.886] | [-215.29 -216.35 -214.23] triplet -213.29 | [-216.49 -216.84 -216.15] triplet -214.49 || [-0.18 -1.24  0.88] triplet +1.82 | [-1.61 -1.96 -1.27] triplet +0.39 ||
+  (1.5, 1, 1) (finer grid) V 0.1721 slopes [0.201 0.   ] | [-5.19 -9.75 -0.64] triplet -3.19 | [-6.57 -7.88 -5.26] triplet -4.57 || [-1.22 -5.78  3.34] triplet +0.78 | [-6.57 -7.87 -5.26] triplet -4.57 ||

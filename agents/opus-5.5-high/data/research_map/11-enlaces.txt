@@ -573,3 +573,18 @@
 ~leyapaga|m47|con paridad conserva una fuerza
 ~leyapaga|m56|aquí funciona
 ~leysieteocho|leyordenes|la misma pregunta en la versión A
+~m57|m50|es hija suya, con una línea
+~m57|m50sinextra|la misma cuerda que la clase 2, con otra hipercarga
+~m57|leycadena|cumple las cinco frases
+~m57|m55|el mismo tipo de fuerza de más
+~m50treslineas|m50|son hijas suyas
+~m50unalinea|m50copias|cuatro de las mismas clases, leídas de otra manera
+~leysupersimetria|leyapaga|lo que aporta la supersimetría
+~leysupersimetria|m50cuatro|aquí está demostrado que hace falta
+~leysupersimetria|m57|otro casi-contraejemplo
+~leysupersimetria|m51|la que pasa con supersimetría
+~leycerob|leybajocero|dice qué pasa si se cede un escalón
+~leycerob|m54|la que junta las dos versiones
+~m58|m56|la misma idea; aquí el protón no está guardado
+~m58|leyapaga|también se queda sin fuerza de más
+~m50cuatro|m57|el mismo cuello de botella

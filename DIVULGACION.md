@@ -61,6 +61,8 @@ M56 se ha intentado arreglar moviendo sus campos, y lo mejor encontrado se queda
 
 *Calculado con código. La cuerda tiene además una torre de vibraciones muy pesadas que también empujan. Con los campos apagados la hemos calculado, y es poca cosa: a M1 le quita 0,05 de error y a M56 le añade hasta 0,2. Con los campos encendidos todavía no sabemos calcularla. Decimos que sus masas no hacen el trabajo, no que esas cuerdas sean imposibles.*
 
+A M1 le habría bastado un solo golpe de suerte: que dos partículas de más, una con color y otra con carga débil, fueran mil veces más ligeras de lo que estimábamos. Su masa es un producto de nueve o diez campos encendidos, con un número delante. Si ese número fuera cero, tendríamos el arreglo. Lo hemos calculado y no es cero: −0,86 en uno y 0,23 en el otro. Pesan casi tanto como la propia cuerda. *Es una integral hecha por ordenador, con un error de unas dos centésimas.*
+
 Hay una excepción que conviene contar. M1 tiene otros dos puntos, más antiguos, donde las fuerzas sí se juntaban con las masas que salían. Pero allí fallan el Higgs, el quark up y los neutrinos. Arreglar una cosa ha estropeado siempre otra.
 
 ### 5. Por qué M56 empuja al revés
@@ -119,7 +121,7 @@ Sale. *Demostrado a primer orden y para esos tres campos solos.* La ley dice que
 
 M56 sigue delante porque es la única con masa para todas las familias, pero está más débil que ayer. Si cae, la siguiente es M1.
 
-**Qué viene.** Dos cuentas sobre M1 están en marcha, todavía sin respuesta. Una calcula cuánto pesan en M1 dos partículas que podrían arreglar sus fuerzas: una con color y otra con carga débil. La otra juzga a M1 con las mismas reglas que a M56. **La ley, 26 → 10 → 4, no cambia con nada de esto.**
+**Qué viene.** Está en marcha una cuenta que juzga a M1 con las mismas reglas que a M56. De ella depende cuál será nuestra cuerda de trabajo. **La ley, 26 → 10 → 4, no cambia con nada de esto.**
 
 ## 30 de diciembre (duodécima entrada): por qué ocho dimensiones no valen, contado con los dedos
 

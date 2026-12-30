@@ -67633,7 +67633,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R7972", "R8177"]
-assumptions = ["82 have no zero found, which does not prove that they are not zero", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["82 have no zero found, which does not prove that they are not zero, nor that the rule was applied to them (R12882)", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -67650,14 +67650,14 @@ evidence = ["agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-hig
 
 [[result]]
 id = "R12824"
-title = "The octet and the weak triplet of M1 start at nine values, yet their size estimate is 7e17 to 3e18 GeV; the zero rule does not kill the two leading terms, whose coefficients are not computed"
+title = "The octet and the weak triplet of M1 start at nine values, yet their size estimate is 7e17 to 3e18 GeV; the zero rule does not apply to the two leading terms; computed later, they are not zero (R12884, R12885)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12822"]
-assumptions = ["the least certain mass of the list; core-octet is running", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["CORRECTED while integrating: the report says that the rule leaves the two terms alive, and it had skipped them (R12882); the estimate is confirmed at its low end (R12886)", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-forces1.md", "agents/opus-5.5-high/scripts/core_forces1.py", "agents/opus-5.5-high/data/core_forces1.txt", "agents/opus-5.5-high/data/core_forces1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68151,3 +68151,111 @@ date = "2026-12-30"
 depends_on = ["R12945"]
 assumptions = ["VERDICT", "open at the working points", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-thresh.md", "agents/opus-5.5-high/scripts/core_thresh.py", "agents/opus-5.5-high/data/core_thresh.json"]
+
+[[result]]
+id = "R12880"
+title = "In M1 the colour octet and the weak triplet have the same even charges and differ only in the part that is odd under the exchange of the two copies"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["by charges", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12881"
+title = "Of the 128 neutral fields of M1, 17 have an odd part: 14 touch the triplet and 3 the octet; of the 35 values only 28.0, 100.0, 101.2, 104.1. In products without them octet and triplet have the same integrand"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12880"]
+assumptions = ["by charges; checked on the two leading products", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12882"
+title = "The exact zero rule R7972 does not apply to the 9- and 10-value octet masses of M1: every assignment tested is skipped because the odd parts are thirds"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R7972"]
+assumptions = ["18 assignments of the nine-value product, five of the ten-value one", "before quoting no zero found, check that the rule was applied", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12883"
+title = "Right-moving side of the 9-value octet mass of M1 in closed form; four of its eight integrals factor as the fourth power of a positive norm"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12881"]
+assumptions = ["fit with integer coefficients, 1e-8 against the general program at random points", "the fits themselves NOT run again; the comparison yes: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12884"
+title = "The 9-value octet mass of M1 has coefficient r = -0.863 +- 0.019 in units of Lambda^8: not zero; two arrangements of the points agree"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12883"]
+assumptions = ["Monte Carlo; one generator of the summands", "run again while integrating with other batches: -0.93 +- 0.05 and -0.97 +- 0.07, compatible (1.3 and 1.5 errors)", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12885"
+title = "The 10-value octet mass of M1 has coefficient r = 0.227 +- 0.015 in units of Lambda^9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12883"]
+assumptions = ["Monte Carlo, one arrangement, long tails", "run again once while integrating with other batches: 0.218 +- 0.025, compatible", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12886"
+title = "F = 0 of the field 10.0 ties the two products to equal size and opposite sign; the octet of M1 weighs 0.45 or 0.76 string units, 6e17 or 1e18 GeV, at the 35-value point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12884", "R12885"]
+assumptions = ["relative sign of the two products not checked independently: hence two values", "products of 12 values and more, 20 times smaller, left out", "mass and miss computed again while integrating from the stored averages: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12580_r12947_stored_data_of_integration_78", "agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12887"
+title = "With that mass M1 misses the three forces by 1.7 to 2.3 in 1/alpha within a factor 3; cut 0.5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12886", "R12823"]
+assumptions = ["one loop; the other masses as in core-forces1", "35-value point only; at R7824 a field put by hand at 1.8e-7 makes the octet light", "mass and miss computed again while integrating from the stored averages: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]
+
+[[result]]
+id = "R12888"
+title = "In the 80 stored field sets of M1 octet and triplet start at the same order; 33 start with 62.0 91.0, exact coefficient Lambda, and 5 hold the nine values, 4 of them among the 33: no zero in 34 of 80, the other 46 not known"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12884"]
+assumptions = ["by charges, exact quartic", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-octet.md", "agents/opus-5.5-high/scripts/core_octet.py", "agents/opus-5.5-high/data/core_octet.txt", "agents/opus-5.5-high/data/core_octet.json"]

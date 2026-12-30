@@ -1,8 +1,8 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 245,
-  "resultado": 187,
+  "abierto": 244,
+  "resultado": 188,
   "apartado": 470,
   "en reserva": 189,
   "descartado": 223,
@@ -7254,21 +7254,23 @@
   {
    "id": "m1fuerzas",
    "parent": "pruebahonesta",
-   "type": "question",
-   "state": "abierto",
+   "type": "condition",
+   "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "¿Puede M1 juntar las fuerzas con un solo número?",
-   "cases": "octete de color y triplete débil, los dos hacia 3 · 10¹² GeV; la estimación da de 7 · 10¹⁷ a 3 · 10¹⁸",
+   "name": "El arreglo más sencillo de M1 no está",
+   "cases": "octete de color y triplete débil: de 6 · 10¹⁷ a 10¹⁸ GeV, y hacían falta 10¹⁵ o menos",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-octet.md",
+    "R12880-R12888",
     "agents/opus-5.5-high/reports/core-forces1.md",
     "R12820-R12824",
     "R12827",
     "R12828",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: las dos diferencias piden la misma masa para dos partículas que M1 tiene y que pesan igual, pero en su punto salen demasiado pesadas.",
-   "text": "Con las demás masas a un factor 3 bastaría que pesaran unos 10¹⁵ GeV o menos, unas mil veces por debajo de la estimación. Esa masa sale de productos de 9 y 10 valores cuyo coeficiente no se ha calculado. El protón, con las supercompañeras ligeras a 3000 GeV y las demás por encima de 10⁸ GeV, no es lo primero que falla. En marcha, sin conclusiones: ese coeficiente, y M1 juzgada con las mismas reglas que M56."
+   "reason": "Resultado: M1 no junta las fuerzas con un solo número. Las dos partículas que lo arreglarían pesan casi como la propia cuerda en su punto de 35 valores.",
+   "text": "Las dos diferencias entre fuerzas pedían la misma masa para dos partículas que M1 tiene. Esa masa sale de dos productos, de 9 y de 10 valores, del mismo tamaño y signo contrario. Los números que llevan delante, calculados por integral numérica, son −0,86 ± 0,02 y 0,23 ± 0,02: ni cero ni iguales. El signo entre los dos no está comprobado aparte. De los 80 juegos de campos de M1, en 34 tampoco hay cero y en los otros 46 no se sabe. En marcha, sin conclusiones: M1 juzgada con las mismas reglas que M56."
   },
   {
    "id": "m56medias",

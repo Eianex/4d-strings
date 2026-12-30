@@ -4,7 +4,7 @@
 
 # core-forces1: ¿se juntan las tres fuerzas en M1 con sus propias masas?
 
-> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12820 a R12830; un autor. **PRECISIÓN:** «en su punto guardado» son los puntos de trabajo. Dos equilibrios más antiguos, con masas generadas, sí juntan las fuerzas: R7824 (0,10 a 0,34) y R7833 (4 de 8 sorteos). Solo resuelven términos de hasta siete campos, con coeficientes en parte sorteados, y fallan en el Higgs, el up y los neutrinos.
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12820 a R12830; un autor. **PRECISIÓN:** «en su punto guardado» son los puntos de trabajo. Dos equilibrios más antiguos, con masas generadas, sí juntan las fuerzas: R7824 (0,10 a 0,34) y R7833 (4 de 8 sorteos). Solo resuelven términos de hasta siete campos, con coeficientes en parte sorteados, y fallan en el Higgs, el up y los neutrinos. **CORRECCIÓN** (`core-octet`, R12882): la regla de los ceros no se había aplicado a los dos productos del octete; los saltaba. Ya están calculados y no son cero.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12820 a R12830, solo propuestas. Rama `opus-5.5-high/core-forces1`. Un autor, sin revisar, nivel árbol y un lazo. Programa: [core_forces1.py](../scripts/core_forces1.py). Salidas: [core_forces1.txt](../data/core_forces1.txt) y [core_forces1.json](../data/core_forces1.json). M1 = 551D40AD725A en su vacío guardado de 35 valores. No se han buscado otros vacíos ni se ha ajustado ninguna masa.
 

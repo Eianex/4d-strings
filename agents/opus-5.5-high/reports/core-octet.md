@@ -4,6 +4,8 @@
 
 # core-octet: ¿es cero la masa del octeto de M1?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12880 a R12888; un autor. Al integrar se ha repetido todo menos los ajustes de la forma cerrada, con la misma salida; las integrales, con otras tandas, dan −0,93 ± 0,05, −0,97 ± 0,07 y 0,218 ± 0,025, compatibles. **Matiz:** en el equilibrio antiguo de R7824 el octete sí es ligero, porque allí un campo se bajó a mano hasta 1,8 · 10⁻⁷; es el ajuste del que habla la sección 12.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12880 a R12888, solo propuestas. Rama `opus-5.5-high/core-octet`. Un autor, sin revisar, nivel árbol. Programa: [core_octet.py](../scripts/core_octet.py). Salidas: [core_octet.txt](../data/core_octet.txt) y [core_octet.json](../data/core_octet.json). M1 = 551D40AD725A en su vacío guardado de 35 valores. No se han buscado vacíos ni ajustado masas.
 
 ## 1. Una página para el propietario

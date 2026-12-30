@@ -9195,3 +9195,15 @@ def test_r12580_r12947_stored_data_of_integration_78() -> None:
             for c in range(-9000, 1)
         )
         assert abs(best - bound) < 2e-3
+
+    # R12884 to R12886: averages of the four runs of each product, and the two masses
+    o8 = json.loads((data / "core_octet.json").read_text())
+    for names, mean, err in ((("9a", "9b"), -0.863, 0.019), (("10",), 0.227, 0.015)):
+        runs = [v["cut 1e4"] for n, v in o8["r"].items() if n.split()[0] in names]
+        w = [1 / e**2 for _, e, _ in runs]
+        assert len(runs) == 4
+        assert abs(sum(a * r[0] for a, r in zip(w, runs, strict=True)) / sum(w) - mean) < 2e-3
+        assert abs(sum(w) ** -0.5 - err) < 1e-3
+    assert 0.694 * 0.227 < 0.3 * 0.699 * 0.863
+    assert abs(0.699 * 0.863 + 0.694 * 0.227 - 0.76) < 0.01
+    assert abs(0.699 * 0.863 - 0.694 * 0.227 - 0.45) < 0.01

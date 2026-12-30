@@ -1,0 +1,34 @@
+82 readings, 82 stored, differences 0
+23 ('A7^2 D5^2-A7', (90, 3, 61, 160)) baryon and lepton triality safe 180 of safe 180 looked 24
+23 ('A7^2 D5^2-A7', (90, 3, 61, 160)) baryon and lepton triality heavy 24 of safe 180 looked 24
+45 ('A8^3-A8', (60, 155, 106)) matter parity alone safe 104 of safe 104 looked 24
+45 ('A8^3-A8', (60, 155, 106)) matter parity alone heavy 24 of safe 104 looked 24
+49 ('A8^3-A8', (75, 194, 373)) baryon and lepton triality safe 288 of safe 288 looked 24
+49 ('A8^3-A8', (75, 194, 373)) baryon and lepton triality heavy 24 of safe 288 looked 24
+49 ('A8^3-A8', (75, 194, 373)) baryon triality alone safe 72 of safe 72 looked 24
+60 ('D6^4-D6', (22, 28, 33, 21)) baryon and lepton triality safe 52 of safe 52 looked 24
+62 ('D6^4-D6', (26, 33, 91, 64)) baryon triality alone safe 96 of safe 96 looked 72
+78 ('A11 D7 E6-E6', (200, 41, 12, 19)) baryon and lepton triality safe 288 of safe 288 looked 24
+M56 {'matter parity alone': {'all': 2048, 'extra force': 898, 'extra force with D = 0': 160, 'passes': 960, 'no D = 0': 30, 'first-order up': 960, 'pairs break the proton': 576, 'safe': 384, 'safe, every extra pair can be heavy': 24, 'safe, looked at for masses': 24}}
+{'safe': [23, 45, 49, 60, 62, 78], 'heavy': [23, 45, 49]} strings {'safe': 6, 'heavy': 3} total strings 70
+60 D6^4-D6 [22, 28, 33, 21] baryon and lepton triality | safe 52 looked 52 | pairs without mass: cases {14.0: 52} | allowed {"{'QLd': False, 'udd': False, 'QQQL': False, 'uude': False}": 52} | worst kinds {'(3,1) 1': (6, 4), '(1,1) 3': (22, 8), '(1,2) 0': (8.0, 2.0)} 31 s
+62 D6^4-D6 [26, 33, 91, 64] baryon triality alone | safe 96 looked 96 | pairs without mass: cases {15.0: 96} | allowed {"{'QLd': True, 'udd': False, 'QQQL': False, 'uude': False}": 96} | worst kinds {'(1,1) 3': (34, 10), '(1,2) 0': (7.0, 5.0)} 42 s
+78 A11 D7 E6-E6 [200, 41, 12, 19] baryon and lepton triality | safe 288 looked 288 | pairs without mass: cases {11.0: 96, 17.0: 192} | allowed {"{'QLd': False, 'udd': False, 'QQQL': False, 'uude': False}": 288} | worst kinds {'(1,1) 3': (36, 8), '(1,2) 0': (6.0, 3.0)} 103 s
+49 A8^3-A8 [75, 194, 373] baryon triality alone | safe 72 looked 72 | pairs without mass: cases {12.0: 72} | allowed {"{'QLd': True, 'udd': False, 'QQQL': False, 'uude': False}": 72} | worst kinds {'(1,1) 3': (33, 8), '(1,2) 0': (4.0, 4.0)} 127 s
+49 A8^3-A8 [75, 194, 373] baryon and lepton triality | safe 288 looked 288 | pairs without mass: cases {0.0: 288} | allowed {"{'QLd': False, 'udd': False, 'QQQL': False, 'uude': False}": 288} | worst kinds {} 331 s
+45 A8^3-A8 [60, 155, 106] matter parity alone | safe 104 looked 104 | pairs without mass: cases {0.0: 104} | allowed {"{'QLd': False, 'udd': False, 'QQQL': True, 'uude': True}": 104} | worst kinds {} 433 s
+23 A7^2 D5^2-A7 [90, 3, 61, 160] baryon and lepton triality | safe 180 looked 180 | pairs without mass: cases {0.0: 124, 7.0: 16, 12.0: 16, 20.0: 24} | allowed {"{'QLd': False, 'udd': False, 'QQQL': False, 'uude': False}": 180} | worst kinds {} 531 s
+45 A8^3-A8 [60, 155, 106] extra d 0 loose 36 | cubic terms 38 invariants 16 coefficients [1.0] not unique 0 | every neutral field: violation 8e-31 forces left 12
+    matter parity alone safe by charges 104 {'passes D': 56, 'D and cubic F: no common zero': 56, 'extra force on matter': 48} | sets 28 forces left {'None': 56} 175 s
+49 A8^3-A8 [75, 194, 373] extra d 2 loose 30 | cubic terms 90 invariants 32 coefficients [1.0] not unique 0 | every neutral field: violation 4e-30 forces left 12
+    baryon and lepton triality safe by charges 288 {'passes D': 288, 'D and cubic F: no common zero': 288} | sets 144 forces left {'None': 288} 300 s
+    baryon triality alone safe by charges 72 {'some extra pair never heavy': 72} | sets 144 forces left {} 321 s
+23 A7^2 D5^2-A7 [90, 3, 61, 160] extra d 2 loose 32 | cubic terms 34 invariants 13 coefficients [1.0] not unique 0 | every neutral field: violation 2e-30 forces left 12
+    baryon and lepton triality safe by charges 180 {'passes D': 116, 'D and cubic F: no common zero': 116, 'extra force on matter': 8, 'some extra pair never heavy': 56} | sets 58 forces left {'None': 116} 175 s
+
+order 2 | turns 3 | groups without common signs 0
+order 3 | turns 20 | groups without common signs 0
+order 4 | turns 27 | groups without common signs 0
+order 6 | turns 83 | groups without common signs 0
+order 8 | turns 99 | groups without common signs 0
+order 12 | turns 179 | groups without common signs 0

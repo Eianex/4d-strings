@@ -36991,4 +36991,4 @@ state = "active"
 date = "2026-12-30"
 depends_on = ["R2462", "R2463"]
 assumptions = ["D=4, normalized scalar primitive orbit, no turned left pole, three free turned right planes, factorizable ordinary bosonic sector trace under S before projection. No symmetric left rotation assumed."]
-evidence = ["notes/astra-eight-integrality.md", "tests/test_astra_eight_integrality.py::test_spin_sign", "tests/test_astra_eight_integrality.py::test_thirds", "tests/test_astra_eight_integrality.py::test_direct_trace"]
+evidence = ["notes/astra-eight-integrality.md", "tests/test_astra_eight_integrality.py::test_spin_sign", "tests/test_astra_eight_integrality.py::test_thirds", "tests/test_astra_eight_integrality.py::test_direct_trace", "tests/test_astra_eight_integrality.py::test_mixed_sign"]

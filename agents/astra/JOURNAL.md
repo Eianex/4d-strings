@@ -878,4 +878,4 @@ Integrado dev ce4c3f2c, Opus 81f07636 y core-sameturn d42ebde9, Dot 8346671a. Ra
 
 ## 30 de diciembre de 2026 · Novena sesión · R8399 · #130 y #1189
 
-Integrado dev 3d228fc5 (mapa), Opus fb1de690, Dot 8346671a. Revisión externa de core-review8 §1.3, 9aa1b7a5. La integralidad tras S excluye 111 y 122 en cuartos sin imponer giros simétricos, con las hipótesis de la nota. Tres controles dirigidos y Ruff. Corregidos en el test el índice de punta de S (c=1) y la conversión del cuadrado a entero. Opus revisa core-review9. Pendiente contrastar la traza antes de proyectar con R11327–29. Sigue abierta la masa de la hipercarga de R8398.
+Integrado dev 3d228fc5 (mapa), Opus fb1de690, Dot 8346671a. Revisión externa de core-review8 §1.3, 9aa1b7a5. La integralidad tras S excluye 111 y 122 en cuartos sin imponer giros simétricos, con las hipótesis de la nota. Cuatro controles dirigidos y Ruff. Corregidos en el test el índice de punta de S (c=1) y la conversión del cuadrado a entero. Opus revisa core-review9. R11327 da 32 y no cumple signo puro. Siguiente paso, comparar con la revisión de la factorización. Sigue abierta la masa de la hipercarga de R8398.

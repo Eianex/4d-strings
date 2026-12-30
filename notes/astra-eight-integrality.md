@@ -19,6 +19,8 @@ En cuatro dimensiones, una sola operación g de orden ocho gira los tres planos 
 
 Para orden seis con tres tercios, los exponentes de η para 1, 2, 3 y 6 son −1, 2, 3 y −6. El prefactor izquierdo es 6³/(2 × 3^(3/2)) = 12√3 y el derecho (√3)³. Su producto es 108. Pasar este control no demuestra que existan 108 partículas observables. Falta aplicar las proyecciones y las condiciones físicas de ambos lados.
 
+Como control externo, [core-tension, R11327](https://github.com/Eianex/4d-strings/blob/fb1de690/agents/opus-5.5-high/reports/core-tension.md) usa (9,3,2)/8. Su cuarta potencia aún gira dos planos. El determinante es (2 − √2)(2 + √2) × 2 = 4, luego la cuenta predice 16 × 2 = 32. No he recalculado su espectro.
+
 La prueba directa evalúa los productos a τ = i/32, sin transformar η ni ϑ, y quita las energías iniciales y el peso. A 65 cifras de trabajo el error relativo frente al término dominante es menor de 10⁻⁹. Los cuadrados se comprueban aparte con fracciones.
 
 Así, entre órdenes pares mayores que dos en 4D con saturación, signo propio y estas hipótesis, queda seis (el cuatro solo da seis cierres). Esto elimina la exigencia de giros iguales para descartar el ocho. No deduce la saturación, las dimensiones ni la ausencia de polos. Tampoco excluye otras cuerdas de orden ocho, representaciones modulares que mezclen bloques o una teoría sin la factorización usada aquí.

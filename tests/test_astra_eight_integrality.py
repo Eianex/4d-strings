@@ -51,3 +51,13 @@ def test_direct_trace():
                 energy = -mp.mpf(1) / 12 + t * (1 - t) / 2
                 value *= right * mp.exp(2 * mp.pi * y * energy)
             assert abs(value / expected - 1) < mp.mpf("1e-9")
+
+
+def test_mixed_sign():
+    # R11327: residues 9,3,2 mod 8. Fourth power still moves two planes.
+    from sympy import pi, simplify, sin
+
+    turns = (9, 3, 2)
+    assert [(4 * k) % 8 for k in turns] == [4, 4, 0]
+    det = prod(4 * sin(pi * k / 8) ** 2 for k in turns)
+    assert simplify(left_square(8) * det) == 32**2

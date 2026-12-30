@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "counts": {
   "abierto": 255,
-  "resultado": 210,
-  "apartado": 478,
-  "descartado": 236,
-  "en reserva": 197,
+  "resultado": 211,
+  "apartado": 480,
+  "descartado": 238,
+  "en reserva": 198,
   "candidato": 5,
   "fuera de alcance": 20,
   "vivo": 1
@@ -35,8 +35,14 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "La ley 26 → 10 → 4",
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque el quark siente la fuerza débil y el antiquark de su misma mano no. Se llega con un tercio de vuelta o con dos medias vueltas",
-   "dates": "7–30 dic",
+   "dates": "7–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-joints3.md",
+    "R14700-R14711",
+    "agents/opus-5.5-high/reports/core-timelike2.md",
+    "R14720-R14732",
+    "agents/opus-5.5-high/reports/core-noplanes.md",
+    "R14680-R14687",
     "agents/opus-5.5-high/reports/core-review11.md",
     "R14460-R14468",
     "agents/opus-5.5-high/reports/core-mattercost.md",
@@ -130,7 +136,7 @@
     "R001"
    ],
    "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco; en su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks; si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Frase corregida dos veces el 30 de diciembre: decir «no es el espejo» no quitaba las 8. Pone a mano dos palabras, «cerrada» y «poco»; lo demás se observa o se deduce. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Novedad: el 24 y el 12 de los dos primeros pasos salen de que la cuerda tenga un gravitón, si cada lado gira y se empuja punto a punto; el 4, no. Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cinco intentos fallidos. El tercer paso trae una carga que separa materia de antimateria; un reloj de tres horas lo hace, y uno de cuatro también: se quedan los dos, porque ningún dato de hoy elige. La cadena se ha deducido otra vez desde cero: se sostiene con cinco frases puestas a mano, no sobra ninguna, y la más débil es que nada girado empiece bajo cero. Ni la mano, ni las masas, ni las familias, ni el protón piden el tercio de vuelta."
+   "text": "Novedad del 31 de diciembre: el 24 y el 12 de los dos primeros pasos salen de cuatro premisas sobre una cuerda con gravitón, a la espera de un segundo lector; la cadena que une nuestros quarks con el 4 está cerrada con hipótesis, con una condición más puesta a mano; y «24 × 1/6 = 4» no es una ley de toda la materia. El 4 sigue sin explicación. Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cinco intentos fallidos. El tercer paso trae una carga que separa materia de antimateria; un reloj de tres horas lo hace, y uno de cuatro también: se quedan los dos, porque ningún dato de hoy elige. La cadena se ha deducido otra vez desde cero: se sostiene con cinco frases puestas a mano, no sobra ninguna, y la más débil es que nada girado empiece bajo cero. Ni la mano, ni las masas, ni las familias, ni el protón piden el tercio de vuelta."
   },
   {
    "id": "leyclases",
@@ -325,8 +331,10 @@
    "certainty": "demostrado",
    "name": "Dos medias vueltas: el otro camino de 10 a 4",
    "cases": "8, 4, 2 direcciones; 10, 6, 4 dimensiones",
-   "dates": "30 dic",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-round.md",
+    "R14560-R14571",
     "agents/opus-5.5-high/reports/core-number.md",
     "R12308",
     "R12309",
@@ -335,7 +343,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: llega a 4 con materia con mano y sin ningún giro de un tercio. Aquí no se ha construido ninguna cuerda con él.",
-   "text": "Cada media vuelta gira dos de los tres planos escondidos y deja la mitad de las direcciones: 8, 4, 2. Una tercera dejaría 1, tres dimensiones, y solo la descarta el hecho de que existan las dos manos. La división 24 ÷ [(1 + 2) × (1 + 3)] = 2 vale también, pero ahí 1 + 3 son las cuatro operaciones y no maneras de cerrar la cuerda. No aparecen 1/72 ni 1/144. Puede actuar solo sobre el lado derecho, en redes distintas de las del tercio. Todas las familias nacen en cuerdas giradas: una por plano sería una imagen bonita, pero hay que bajar de 16 a 1 a mano en cada clase. Corregido: en la red D₆ las copias son 2, 2 y 2, o 1, 2 y 1, o 1, 1 y 1, según cómo se coloquen las medias vueltas. Con 2, 2 y 2 no caben tres familias; con alguna clase de una copia caben, y también una sola. Hay cuerdas publicadas de este tipo con tres familias. Supone supersimetría en el espacio."
+   "text": "Cada media vuelta gira dos de los tres planos escondidos y deja la mitad de las direcciones: 8, 4, 2. Una tercera dejaría 1, tres dimensiones, y solo la descarta el hecho de que existan las dos manos. La división 24 ÷ [(1 + 2) × (1 + 3)] = 2 vale también, pero ahí 1 + 3 son las cuatro operaciones y no maneras de cerrar la cuerda. No aparecen 1/72 ni 1/144. Puede actuar solo sobre el lado derecho, en redes distintas de las del tercio. Todas las familias nacen en cuerdas giradas: una por plano sería una imagen bonita, pero hay que bajar de 16 a 1 a mano en cada clase. Corregido: en la red D₆ las copias son 2, 2 y 2, o 1, 2 y 1, o 1, 1 y 1, según cómo se coloquen las medias vueltas. Con 2, 2 y 2 no caben tres familias; con alguna clase de una copia caben, y también una sola. Hay cuerdas publicadas de este tipo con tres familias. Si además los tres planos son iguales, sale un 3 de verdad: es la ficha del tetraedro. Supone supersimetría en el espacio."
   },
   {
    "id": "leymediascomp",
@@ -8223,20 +8231,128 @@
    "id": "leygravsola",
    "parent": "leycomun",
    "type": "question",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "Una dimensión escondida que note solo la gravedad tumbaría la ley",
+   "name": "Una dimensión escondida que note solo la gravedad tumbaría que las fuerzas sean vibraciones",
    "cases": "copias m, 2m, 3m del gravitón y del gluon a la vez; una dirección circular mide menos de 30 milésimas de milímetro de radio",
-   "dates": "30 dic",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-forbid.md",
+    "R14640-R14647",
     "agents/opus-5.5-high/reports/core-tests.md",
     "agents/opus-5.5-high/reports/core-review3.md",
     "R13180-R13191",
     "R13220-R13227",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: hay experimentos en marcha que podrían tumbar la ley. Tumbaría «cerrada» y «poco» juntas, sin decir cuál falla. No ver nada no confirma nada.",
-   "text": "En una cuerda cerrada que interactúa poco, cada copia pesada del gravitón trae una del gluon y otra del fotón, con la misma masa a primer orden. Vale si también los quarks son vibraciones de esa cuerda. Una cuerda cerrada muy fuerte sí puede tener una dirección solo para la gravedad. La idea no es nueva: es de Antoniadis, y Montero, Vafa y Valenzuela llegan desde el otro lado. Como no se ven copias del gluon hasta unos 3000 GeV, una dirección así tiene que ser menor que 10⁻¹⁹ metros. También tumbaría la ley ver en un acelerador una copia pesada del gluon, o una vibración de la cuerda, que tiene que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV si no hay fuerzas nuevas por el camino. En cuerdas como M56, una fuerza nueva de largo alcance es cero o mayor que 9 · 10⁻¹¹; con tamaños libres no se sabe. Que el protón se desintegre no se deduce. Ninguna de estas pruebas toca en la práctica el camino de 26 a 10 y a 4."
+   "reason": "En reserva: como prueba no distingue el camino de 26 a 10 y a 4 de otra cuerda cerrada que interactúe poco. No se buscan más prohibiciones.",
+   "text": "Corregido: tumbaría que nuestras fuerzas y los quarks sean vibraciones de una cuerda cerrada, floja también por dentro. «Cerrada y floja» no bastaba: en un ejemplo publicado las fuerzas nacen en un punto, no son vibraciones, y cabe una dimensión de una micra que no sienten; no trae nuestras tres familias. En una cuerda cerrada que interactúa poco, cada copia pesada del gravitón trae una del gluon y otra del fotón, con la misma masa a primer orden. Vale si también los quarks son vibraciones de esa cuerda. Una cuerda cerrada muy fuerte sí puede tener una dirección solo para la gravedad. La idea no es nueva: es de Antoniadis, y Montero, Vafa y Valenzuela llegan desde el otro lado. Como no se ven copias del gluon hasta unos 3000 GeV, una dirección así tiene que ser menor que 10⁻¹⁹ metros. También tumbaría la ley ver en un acelerador una copia pesada del gluon, o una vibración de la cuerda, que tiene que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV si no hay fuerzas nuevas por el camino. En cuerdas como M56, una fuerza nueva de largo alcance es cero o mayor que 9 · 10⁻¹¹; con tamaños libres no se sabe. Que el protón se desintegre no se deduce. Ninguna de estas pruebas toca en la práctica el camino de 26 a 10 y a 4."
+  },
+  {
+   "id": "giro32",
+   "parent": "leycomun",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una partícula de espín 3/2 con carga tumbaría la ley",
+   "cases": "una vibración de espín 3/2 y carga 1 pesa al menos 8 · 10¹⁷ GeV",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-forbid.md",
+    "R14640-R14647",
+    "agents/opus-5.5-high/reports/core-mustsee.md",
+    "R14549",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como prueba: hay partículas compuestas de espín 3/2 ligeras y con carga, como la Δ de la física nuclear.",
+   "text": "Una vibración de espín 3/2 con carga Q pesa al menos Q × √(α ÷ 2G). Encontrar una más ligera tumbaría la ley solo si se demostrara que no es compuesta, y no sabemos cómo se demostraría. Además, casi repite una cota conocida sin cuerdas. Demostrado a mano a primer orden; dos lectores de la misma línea."
+  },
+  {
+   "id": "loqueexiste",
+   "parent": "leycomun",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Lo que tiene que existir si la ley es cierta",
+   "cases": "gravitón 2 + 2 = 4; gluon 1 + 2 = 3; quark 1/2 + 2 = 5/2, cerca de 2 · 10¹⁸ GeV",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-mustsee.md",
+    "R14540-R14555",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado, a primer orden: dilatón y axión, copias de cada partícula que giran 2 más, una temperatura límite y una parte oculta. Casi todo es física conocida.",
+   "text": "No se deduce cuánto pesan el dilatón y el axión. Las copias están fuera de alcance. La temperatura límite es la masa de la cuerda entre 10,73, y es el único sitio donde se verían el 24 y el 12. Nuestras fuerzas llenan como mucho 8 + 3 + 1 = 12 de los 22 sitios del lado de 24, así que queda sitio para algo más. Vale para cualquier cuerda cerrada que interactúe poco, no solo para la nuestra. A mano, un autor."
+  },
+  {
+   "id": "tetraedro",
+   "parent": "leymedias",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "El 2 y el 3 como las 12 vueltas de un tetraedro",
+   "cases": "cuatro planos barajados: uno quieto y tres que giran; 8 − 6 = 2",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-tetra.md",
+    "R14480-R14494",
+    "agents/opus-5.5-high/reports/core-round.md",
+    "R14560-R14571",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: da un 3 sin elegir ángulos, y con la ronda como simetría caben 0, 3, 6 o 12 familias. Barajar planos lo ponemos nosotros.",
+   "text": "Se pide barajar cuatro planos, que ninguna pareja sea especial y que quede una supercarga: solo sale ese grupo. El 2 es cambiar dos parejas a la vez, y el 3, mover tres planos en ronda. Si es exacta hoy choca con los datos, porque daría charm igual a up y quarks sin mezcla: tendría que romperse, y el equilibrio no obliga. Hay una cuerda escrita entera con tres planos iguales, nuestras fuerzas, hipercarga 5/3 y una familia por plano, y no tiene Higgs. Quedan por mirar medias vueltas que toquen también el segundo E8 y cortes con líneas de orden dos. Con supersimetría en el espacio, un autor en cada parte."
+  },
+  {
+   "id": "tetraedrodividir",
+   "parent": "tetraedro",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Dividir también por la ronda del tetraedro",
+   "cases": "0, 1, 2, 4, 8 o 16 familias",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-tetra.md",
+    "R14484",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: con cortes de sí o no no da tres familias.",
+   "text": "Es donde sí aparecen −1/6, 1/72 y 1/144. Los dos usos del 3 no se cobran a la vez: o la ronda queda como simetría y caben tres familias, o se divide por ella y salen esos números."
+  },
+  {
+   "id": "rondacorte",
+   "parent": "tetraedro",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Tres planos iguales, un solo corte y Higgs sin girar",
+   "cases": "los tres signos tendrían que ser −1, y su producto es +1",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-round.md",
+    "R14565-R14567",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada con el SU(5) habitual en un E8: con la ronda exacta el Higgs no queda en ningún plano; sin ella, como mucho en dos de tres.",
+   "text": "Es una cuenta de signos a mano. Cada plano conserva su Higgs solo si su signo es −1. Con un único corte común los tres signos multiplicados dan +1, y tres veces −1 da −1. No excluye Higgs girados, dos cortes ni otras redes."
+  },
+  {
+   "id": "pasotresuniversal",
+   "parent": "costemateria",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "«24 × 1/6 = 4» como ley de toda la materia",
+   "cases": "3/24 + 9/24 = 1/2 siempre; 1/8 + 1/24 = 1/6 solo en una clase",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-noplanes.md",
+    "R14680-R14687",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada: hay cuerdas con materia de una sola mano que no pagan ese 1/6. Describe una clase de cuerdas.",
+   "text": "Lo que se paga siempre es 3/24 por el espín y 9/24 por el interior. La mano es un signo del interior, y las familias son los + menos los −. Contraejemplo A: sin planos, una familia, inestable. Contraejemplo B: doce familias, sin taquión con radios grandes, por revisar; pasa una comprobación mínima de Astra. No son candidatas. Lo que queda del paso 3 no elige ni el 4 ni el tercio."
   },
   {
    "id": "gravedadpasos",
@@ -8244,18 +8360,24 @@
    "type": "condition",
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "Los pasos 1 y 2 a partir de la gravedad",
-   "cases": "coste 1: 2 × 1 + 0 = 2, contenido 24; coste 1/2: 2 × 1/2 + 1 = 2, contenido 12; con 1/3 no llega",
-   "dates": "30 dic",
+   "name": "Los pasos 1 y 2 a partir de la gravedad, con cuatro premisas",
+   "cases": "sin supersimetría de superficie, coste 1 y contenido 24; con una, coste 1/2 y contenido 12; con dos, coste 0 y sin gravitón",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-timelike2.md",
+    "R14720-R14732",
+    "agents/opus-5.5-high/reports/core-timelike.md",
+    "R14600-R14608",
+    "agents/opus-5.5-high/reports/core-local.md",
+    "R14520-R14529",
     "agents/opus-5.5-high/reports/core-review11.md",
     "R14460-R14468",
     "agents/opus-5.5-high/reports/core-spinrule.md",
     "R14380-R14391",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado con hipótesis: si el gravitón es una vibración de una cuerda cerrada que interactúa poco, y cada lado gira y se empuja punto a punto con probabilidades positivas, cada lado es de 24 con coste 1 o de 12 con coste 1/2. No explica el 4.",
-   "text": "Coste es lo que paga un estado sin masa; contenido, cuánto vibra el lado. Lo que se paga iguala lo que debe el vacío, 1/24 por unidad: contenido = 24 × coste. Dos empujones seguidos dejan un giro, y eso ata el coste con el espín propio. El gravitón gira una unidad por lado, y solo caben esos dos casos. El 26 y el 10 son topes, y así deducidos son de libro. Lo más débil es «punto a punto»: es natural y no está demostrado. Demostrado a mano, con ejemplos por código. Lo ha intentado romper un lector de la misma línea, y lo ha leído Astra, que es otro modelo: cayó un paso intermedio, porque la relatividad sola no basta, y se cerró un hueco."
+   "reason": "Resultado con hipótesis, a la espera de un segundo lector: cada lado de la cuerda es de 24 con coste 1 o de 12 con coste 1/2. No explica el 4.",
+   "text": "Las cuatro premisas: una cuerda cerrada que interactúa poco, en espacio plano y con probabilidades positivas; el gravitón es una de sus vibraciones y la toca en un punto; la cuerda es una superficie igual para todos los observadores; esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Vibrar en el tiempo da probabilidades negativas. Si la cuerda lleva giro propio, la regla de la energía no basta para quitarlas y hace falta una segunda regla, la supersimetría de la superficie, que no es la del espacio. Cada una de esas reglas baja el coste en 1/2: con dos no queda gravitón. El 26 y el 10 son topes, y así deducidos son de libro. Corregido: la primera prueba usaba un estado que la cuerda puede no tener; lo vio Astra, que es otro modelo, y la nueva solo usa estados que salen del gravitón. Ella ha confirmado y mejorado ese paso; el resto no lo ha leído otro modelo. No están excluidas reglas de peso 5/2 o más."
   },
   {
    "id": "cadenaentera",
@@ -8263,33 +8385,44 @@
    "type": "question",
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "La cadena entera, de la gravedad al 4: falta una junta",
+   "name": "De los quarks al 4, en un solo texto: cerrada con hipótesis",
    "cases": "9, 7 y 5 sin mano; 10 y 6 con la misma mano; 8 con cargas sin pagar; 4 cabe; 3 y 2 sin gravitón",
-   "dates": "30 dic",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-joints3.md",
+    "R14700-R14711",
+    "agents/opus-5.5-high/reports/core-joints2.md",
+    "R14660-R14667",
+    "agents/opus-5.5-high/reports/core-joints.md",
+    "R14580-R14588",
     "agents/opus-5.5-high/reports/core-whole.md",
     "R14500-R14508",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: todos los pasos están escritos menos uno, el de 8 dimensiones, en el que se trabaja. Une nuestros quarks con el 4; no explica el 4.",
-   "text": "Quiere quitar la supercuerda de lo que se pone a mano y dejar tres palabras: «cerrada», «poco» y «punto a punto». En 8 dimensiones hay que ver que el color no cabe en el lado de 12. Si sus 8 portadores son vibraciones libres piden 4 de sitio, y quedan 3. Astra ha visto que ese «si» no está justificado. Lo demás de la cuenta de 8 lo da por bueno. Hace falta también que el color esté equilibrado y que, con mano y sin contar parejas espejo, solo lo lleven quarks y antiquarks. La tumbaría una cuerda así en 8 dimensiones con nuestros quarks. La frase anterior, con la supercuerda puesta a mano, no cambia. Un autor, a mano."
+   "reason": "Abierta a revisión: cerrada con hipótesis, con la condición P4 puesta a mano. Une nuestros quarks con el 4; no explica el 4.",
+   "text": "Cuatro cosas puestas a mano: la cuerda es cerrada e interactúa poco; la gravedad, las fuerzas y los quarks son vibraciones suyas y se tocan en puntos; cada lado gira y se empuja punto a punto; y P4, que al tocarse cada lado hace su cuenta por separado y lo demás es un factor igual para todas. La cuarta la pidió escribir Astra, que es otro modelo. Con ellas el color no cabe en el lado de 12 cuando hay 8 dimensiones: quedan 3 de sitio, cada portador ocupa 1/2, caben 6 y son 8. Hechos observados: los quarks giran 1/2, la fuerza débil distingue al quark zurdo del antiquark zurdo, el color está equilibrado y con una sola mano solo lo llevan quarks y antiquarks. Se mira antes del Higgs y sin parejas espejo. La tumbaría una cuerda así con otro número de dimensiones. Un autor, a mano; Astra ha leído el texto y no ve contraejemplo con sus condiciones, sin revisar las premisas primera y tercera."
   },
   {
    "id": "puntoapunto",
    "parent": "gravedadpasos",
    "type": "question",
    "state": "abierto",
-   "certainty": "argumento físico o estimación",
-   "name": "¿Tiene cada lado de la cuerda que girar punto a punto?",
-   "cases": "",
-   "dates": "30 dic",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Tiene cada lado de la cuerda que girar y empujarse punto a punto?",
+   "cases": "el giro se deduce con hipótesis; el empujón, no",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-local.md",
+    "R14520-R14529",
+    "agents/opus-5.5-high/reports/core-timelike2.md",
+    "R14720",
+    "R14606",
     "agents/opus-5.5-high/reports/core-review11.md",
     "R14467",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta y en estudio: es lo más débil de lo que se impone para obtener el 24 y el 12.",
-   "text": "Que una cuerda se parta y se una en un punto sugiere que su giro se suma trozo a trozo. Es un argumento físico, no una demostración. Un giro definido solo para la cuerda entera, como en las cuerdas fraccionarias, queda fuera por hipótesis."
+   "reason": "Abierta a medias: que gire punto a punto sale de un gravitón emitido en un punto; que se empuje así está puesto a mano.",
+   "text": "Una onda de gravedad suave nota velocidad por giro propio. Si toca la cuerda en un punto, el giro está repartido trozo a trozo. Es un argumento físico, a mano. El empujón no lo alcanza. Se puede cambiar por otras dos premisas: una superficie igual para todos y sin reglas de peso mayor que 2; que entonces salga solo está registrado como conjetura."
   },
   {
    "id": "axion24",
@@ -8316,14 +8449,16 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Vía: el coste de la materia elige el 4",
    "cases": "un plano 1/2, dos 1/4, tres 1/6, cuatro 1/8",
-   "dates": "30 dic",
+   "dates": "30–31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-mattercost.md",
     "R14440-R14447",
+    "agents/opus-5.5-high/reports/core-noplanes.md",
+    "R14680-R14687",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Apartada: el 1/6 es consecuencia de que haya tres planos, no la causa del 4.",
-   "text": "Una unidad de la carga común cuesta 1 dividido entre dos veces el número de planos, y sale un número con cualquiera. Los tres planos los pone lo que se ve: hay fuerzas, y la materia no es su antimateria a igual mano. Los quarks y leptones de una sola mano pagan 1/8 + 1/24 = 1/6 también sin supersimetría en el espacio, si los giros de cada operación suman vueltas enteras. Que 24 × 1/6 dé 4 es una comprobación: con dos planos, 24 × 1/4 da 6. El 1/6 del lado de las cargas es otra cosa, la energía de comienzo de una operación. 1/72 y 1/144 no salen de aquí. Un autor."
+   "text": "Una unidad de la carga común cuesta 1 dividido entre dos veces el número de planos, y sale un número con cualquiera. Los tres planos los pone lo que se ve: hay fuerzas, y la materia no es su antimateria a igual mano. Los quarks y leptones de una sola mano pagan 1/8 + 1/24 = 1/6 también sin supersimetría en el espacio, si los giros de cada operación suman vueltas enteras. Pero no toda la materia de una mano lo paga: hay contraejemplos. Que 24 × 1/6 dé 4 es una comprobación: con dos planos, 24 × 1/4 da 6. El 1/6 del lado de las cargas es otra cosa, la energía de comienzo de una operación. 1/72 y 1/144 no salen de aquí. Un autor."
   },
   {
    "id": "familiasplanos",
@@ -8333,14 +8468,16 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Tres familias = tres planos, con dos medias vueltas",
    "cases": "1 + 1 + 1 o 2 + 1 + 0",
-   "dates": "30 dic",
+   "dates": "30–31 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-round.md",
+    "R14560-R14571",
     "agents/opus-5.5-high/reports/core-planefam.md",
     "R14400-R14409",
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: una familia por plano es posible y no obligada. Tres familias no eligen entre las medias vueltas y el tercio.",
-   "text": "Hay tres clases giradas, una por pareja de planos. Si lo que se añade solo pone signos, cada una da cero o una potencia de dos. La forma 2 + 1 + 0 está publicada, y al azar es la más frecuente en la clase mirada. A mano: si una simetría pasa cada plano al siguiente sin tocar nuestras cargas, las familias van de tres en tres con cualquier red; esa igualdad la ponemos nosotros. Falta saber si se llega así a nuestras fuerzas. No es una fórmula que valga en otras dimensiones. Un autor."
+   "text": "Hay tres clases giradas, una por pareja de planos. Si lo que se añade solo pone signos, cada una da cero o una potencia de dos. La forma 2 + 1 + 0 está publicada, y al azar es la más frecuente en la clase mirada. A mano: si una simetría pasa cada plano al siguiente sin tocar nuestras cargas, las familias van de tres en tres con cualquier red; esa igualdad la ponemos nosotros. Se llega así a nuestras fuerzas y a tres familias en una cuerda escrita entera, pero sin Higgs. No es una fórmula que valga en otras dimensiones. Un autor."
   },
   {
    "id": "primostodas",
@@ -30595,7 +30732,7 @@
   {
    "a": "cadenaentera",
    "b": "leypalabras",
-   "label": "quiere cambiar la supercuerda por «punto a punto»"
+   "label": "cambia la supercuerda por «punto a punto» y por cuentas separadas"
   },
   {
    "a": "axion24",
@@ -30616,6 +30753,41 @@
    "a": "familiasplanos",
    "b": "leymedias",
    "label": "el camino de las medias vueltas"
+  },
+  {
+   "a": "cadenaentera",
+   "b": "puntoapunto",
+   "label": "lo pone a mano"
+  },
+  {
+   "a": "tetraedro",
+   "b": "familiasplanos",
+   "label": "una familia por plano"
+  },
+  {
+   "a": "tetraedrodividir",
+   "b": "leynumeros",
+   "label": "donde sí aparecen"
+  },
+  {
+   "a": "rondacorte",
+   "b": "familiasplanos",
+   "label": "su forma más corta no tiene Higgs"
+  },
+  {
+   "a": "pasotresuniversal",
+   "b": "leytrespasos",
+   "label": "el tercer paso no es una ley de la materia"
+  },
+  {
+   "a": "loqueexiste",
+   "b": "gravedadpasos",
+   "label": "se deduce de sus dos lados"
+  },
+  {
+   "a": "giro32",
+   "b": "loqueexiste",
+   "label": "ligera, no puede ser una vibración"
   },
   {
    "a": "familiasplanos",

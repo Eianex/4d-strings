@@ -4,6 +4,8 @@
 
 # core-predict: lo que dice sobre la naturaleza toda cuerda del paso 3
 
+> **Nota del 31 de diciembre de 2026, integración 90.** **PRECISIÓN a R12222:** la parte de los escalares no necesita los planos; basta materia con mano (R14547).
+
 > **Nota del 30 de diciembre de 2026, integración 87.** R12228 es una cuenta a un lazo. A dos lazos, color menos débil pasa de 0,6 a 1,34 ± 0,06 a 2,7 · 10¹⁷ GeV (R14121).
 
 > **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN al §8** (R12689, `core-trunk`): el tronco sí tiene una prohibición propia, aparte de la lista de nivel 1: ninguna escalera de copias del gluon a nuestro alcance. Pone a prueba «cuerda débil», no el camino 26 → 10 → 4.

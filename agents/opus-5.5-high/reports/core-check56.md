@@ -4,6 +4,8 @@
 
 # core-check56: M56 por un segundo camino y lo que predice sin elegir vacío
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Las dos copias iguales son la misma familia puesta en los dos extremos del segmento (R12621, `core-ends`).
+
 > **Nota del 30 de diciembre de 2026, integración 69.** En §3, «el 2 + 1 de cada lista sale de los puntos fijos» necesita una precisión: la pareja y la suelta tienen cargas distintas y vienen de **dos** tríos, no de uno. De cada trío quedan dos copias o una, nunca tres (R11944, `core-two-one`). El 2 × 3 no hace las tres familias (R11952).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-60. IDs R11880 a R11893, solo propuestas. Rama `opus-5.5-high/core-check56`. Un autor de la misma línea, a nivel árbol; no es una revisión externa. Programas: [core_check56.py](../scripts/core_check56.py), [core_check56_right.py](../scripts/core_check56_right.py), [core_check56.cpp](../scripts/core_check56.cpp). Salida: [core_check56.txt](../data/core_check56.txt).

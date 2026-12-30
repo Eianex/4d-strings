@@ -2,6 +2,8 @@
 
 # CORE-23: M51, la cuerda que une el elemento de la ley con las fuerzas conocidas (R11140–R11159 propuestos)
 
+> **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN** (`core-point51`): en P quedan 13 fuerzas, no 12. La de más es 4Y − 5(B − L) y la sienten todos los quarks y leptones: P no es nuestro universo (R12563). El «no» con el campo 235 usaba coeficientes al azar en términos que valen cero (R12560). El punto con F de tres campos sí deja 12.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** **Alcance de R11144.** «F = 0 solo sale con 235 = 0» vale para el juego de números y el entorno que se miró, no en general. Con el 237 apagado, el 235 puede estar encendido y no queda ningún término hasta seis campos (R12482). M51 puede abrir D = 6 (R12481); si el punto P lo impide depende de dos clases de coeficientes sin calcular (R12483).
 
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-m51`, sobre `core-level2`. Un autor, sin revisar. Nivel de árbol, con supersimetría, en el punto E6. Un solo punto con nombre, sin ajustar ninguna masa.

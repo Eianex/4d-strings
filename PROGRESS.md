@@ -4,6 +4,89 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (undécima entrada) · La ley en una página: «dos direcciones grandes y seis no» deja de ponerse a mano. Lo primero que falta es una cuerda con un vacío que dure. Contadas con enteros, a M60 y a un punto de M51 les sobra una fuerza; a M56 y a M1, no. Y el tamaño de la dirección que se abre en M56 no explica por qué una familia pesa tanto
+
+**LA LEY.** Hay una cuerda que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.
+
+En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Cambia cuántas direcciones quedan para vibrar.
+
+1. **Hay una cuerda.** Cada dirección aporta 1/24 y la primera vibración cuesta 1. Como 24 × 1/24 = 1, son 24 direcciones: 24 + 2 = **26**.
+2. **Hay un quark, con espín 1/2.** En un lado de la cuerda cada dirección lleva un compañero de espín y aporta 1/24 + 1/48 = 1/16. La primera vibración cuesta 1/2. Como 8 × 1/16 = 1/2, son 8: 8 + 2 = **10**.
+3. **El quark no es el espejo de su antiquark.** A igual mano, uno siente la fuerza débil y el otro no. Bajamos desde 10 y preguntamos si cabe:
+   - 10: quark y antiquark comparten mano, luego sienten lo mismo. No.
+   - 8: la mano sirve, pero una suma cuántica no da cero. No.
+   - 6: vuelven a compartir mano. No.
+   - **4: sirve.** Quedan 8 − 6 = 2 direcciones, y 2 + 2 = **4**.
+   - 9, 7, 5 y 3: con un número impar no existe la mano. No.
+
+| ponemos a mano | observamos | sale | no sabemos la causa |
+|---|---|---|---|
+| una cuerda cerrada que interactúa poco, a toda distancia | el quark zurdo siente la fuerza débil y el antiquark zurdo no | 26, y 10 como máximo | qué sujeta las direcciones escondidas |
+| como mucho un juego de compañeros de espín en cada lado | el color no prefiere una mano | solo un lado lleva compañeros | qué sujeta el dilatón, que fija la intensidad de las fuerzas |
+| un espacio plano, vacío, igual en todas partes y que dura | nada más con mano lleva a la vez color y fuerza débil | **4 dimensiones** | por qué la energía del vacío es tan pequeña |
+| un interior normal, con energías separadas | la intensidad de las fuerzas, y la gravedad | un techo para lo escondido: unas cien longitudes de cuerda | por qué estos quarks, estas fuerzas y tres familias |
+
+*Demostrado a mano, con teoremas publicados; un autor, sin revisión de fuera (R12680 a R12690).*
+
+**El 4 es una comprobación superada, no una predicción.** Ya vemos cuatro dimensiones, y la mano del quark se midió en ellas. La ley dice que las dos cosas van juntas. **No sale ningún número que se pueda medir.** Lo que sí prohíbe es una escalera de copias del gluon, de masas m, 2m, 3m, en un acelerador. Verla tumbaría «la cuerda interactúa poco», no el camino de 26 a 10 y a 4.
+
+**1. Qué ha cambiado.** «Dos direcciones grandes y seis no» era la quinta frase puesta a mano. Se ha partido en dos:
+
+- *El dos* sale de la mano del quark. No es un razonamiento en círculo si se quita la palabra «grande»: de todos los mundos con 3 a 10 direcciones sin fin, solo el de 4 admite nuestro quark.
+- *Las otras seis* tienen un techo. Una fuerza repartida por más sitio llega más débil, y las nuestras no son tan débiles.
+
+No sale gratis. El peso pasa a las otras frases, sobre todo a «interactúa poco a toda distancia». Y el techo dice hasta dónde pueden llegar, no por qué se quedan. De una a cien longitudes de cuerda, ningún dato las limita.
+
+**2. Lo primero que falta: un mundo que dure.** Ninguna de nuestras cuerdas tiene demostrado un vacío estable con la supersimetría rota. En M56 lo hemos buscado y sale peor de lo que creíamos (R12640 a R12651, R12700 a R12709 y R12740 a R12751):
+
+1. En su punto de trabajo solo una fuerza oculta se hace fuerte. Una sola empuja al dilatón hacia fuerzas cada vez más débiles, sin parar.
+2. Una segunda podría frenarlo. No cabe ninguna con la paridad que protege al protón.
+3. Aunque se frenara, el dilatón no puede romper él solo la supersimetría con energía cero. El promedio de las masas al cuadrado es 2 − 6p², donde p es su parte: con p = 1 da −4, una cresta y no un valle. Si lo acompaña un campo sencillo, puede poner como mucho el 58 %.
+4. ¿Quién pone el resto? La energía cero pide juntar 3 partes. El dilatón pone 1, el tamaño de un plano hasta 1, y el de un segmento hasta 2. M56 tiene un segmento, y sobre el papel 1 + 2 = 3. Pero hoy pone el 0,6 % del total; para un 42 % tendría que medir unas 9 veces la cuerda, y nuestra cuenta vale hasta 1,5. Ningún otro campo suyo está obligado a ayudar. Además, para que algo quede sujeto hace falta *más* de 3.
+
+Así que no hemos encontrado en M56 lo que falta. *No es una prueba de que no pueda.* Tampoco lo mostramos en M1, M51 ni M60, luego este hueco **no sirve para elegir cuerda**: es de la ley.
+
+Eso deja sin apoyo el «muelle» de la entrada anterior. La cuenta estaba bien, y ampliada a sus 13 direcciones libres ninguna salía hacia fuera. Pero suponía que el dilatón lo hacía todo, y con la métrica más simple eso **está excluido**. *Criterio conocido, aplicado aquí; un lazo, un autor.*
+
+**3. Las fuerzas que quedan, contadas con enteros (R12560 a R12571 y R12660 a R12669).** Un programa daba por rota una fuerza cuya rotura medía 0,0000001. Era un resto de cálculo. Las cargas son fracciones y se pueden contar sin decimales:
+
+| cuerda | fuerzas que quedan | ¿alguna de más sobre la materia corriente? |
+|---|---|---|
+| M1, con 35 valores | 12, justo las nuestras | no |
+| M56, con 28 valores | 41 = 12 + 29 ocultas | no |
+| M51, en su punto P | **13** | **sí: B − L**, quarks entre tres menos leptones |
+| M60, en sus cinco puntos | **16** = 12 + 3 ocultas + 1 | **sí: la que cuenta quarks** |
+
+*Exacto sobre las listas de cargas guardadas.* Una fuerza así, de largo alcance e intensa, no existe en nuestro mundo.
+
+- **M51.** El punto P era la última esperanza de tener las seis direcciones sujetas. No lo están: los dos términos que faltaba calcular valen cero exacto, y desde P se abre un plano. Hay puntos con las 12 fuerzas justas, pero no hemos encontrado ninguno que conserve además el quark up pesado.
+- **M60.** Los dos campos que romperían la fuerza de más están apagados. Con los dos encendidos quedarían 15, sin ninguna de más sobre la materia. Una búsqueda anterior vio que pueden encenderse con equilibrio hasta cuatro campos, pero ninguno de los puntos guardados los tiene.
+
+**4. El tamaño no hace pesada a una familia (R12620 a R12629).** Lo que se abre en M56 es un segmento: una familia vive a lo largo y una en cada extremo, 1 + 1 + 1. Podía ser la razón de que una pese mucho y dos poco. No lo es. El top y nuestras fuerzas se reparten por la misma longitud, así que al dividir el tamaño se va. En el punto de trabajo ocurre lo contrario de lo buscado: las dos familias de los extremos reciben la misma masa. Doblar el par baja charm ÷ top de 0,55 a 0,36, y hace falta 0,003.
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| que las seis no sean grandes se pone a mano y no se deduce | el dos sí se deduce, y las seis tienen un techo; sin causa queda **qué las sujeta** |
+| en el punto P de M51 solo quedan nuestras 12 fuerzas | quedan 13 |
+| ese punto podía estar cerrado | está abierto; el final con seis dimensiones es *probable* |
+| el resumen del mejor punto de M60 no avisaba de la fuerza de más | la tiene, y ahora consta |
+| M56 tiene 15 direcciones libres en su punto | 13; las otras dos se las comen fuerzas ocultas rotas |
+| dos familias de M56 viven «en los extremos», juntas | una en **cada** extremo |
+| el campo 60 podía ser el Higgs ligero de M56 | no puede; es sobre todo el 100 |
+| un muelle posible en M56, si el dilatón rompe solo la supersimetría | con la métrica más simple, esa condición está excluida |
+
+Otras cuatro cuentas antiguas (R11247, R11251, R6414 y R6494) usaron un corte parecido. Quedan **sin confirmar**, que no es lo mismo que falsas. El programa que contaba mal los campos neutros de M1 ya está arreglado: da 131.
+
+**Una cosa que no cambia.** Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+
+**Estado.** **M56**, candidata, sin vacío demostrado y con las fuerzas sin juntar. **M60**, abierta, con una fuerza de más en los puntos guardados. **M1**, abierta. **M51**, en reserva. Ninguna está viva.
+
+**Qué viene.** Dejamos de buscar cuerda por cuerda qué hace durar el espacio y lo preguntamos en general. El tercer paso gira justo tres planos, y tres planos con tamaño libre darían 1 + 1 + 1 = 3. ¿Tiene eso que ver, o pasa en cualquier dimensión? En marcha, sin conclusiones: `core-zero`, esa pregunta; `core-forces56`, si M56 junta sus tres fuerzas cuando ninguna masa puede caer a capricho; y `core-baryon60`, sobre la fuerza que le sobra a M60.
+
+*Registro: 77 resultados nuevos (R12560 a R12571, R12620 a R12629, R12640 a R12651, R12660 a R12669, R12680 a R12690, R12700 a R12709 y R12740 a R12751). R11144 y R12483 quedan sustituidos por R12562. Detalle técnico: secciones 505 a 511 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (décima entrada) · Corrección: en el punto de M56 que anunciamos en la entrada anterior, las tres fuerzas no se juntan. El equilibrio y las tres familias sí se confirman. Las cuatro dimensiones del tercer paso ya no piden que lo escondido sea sencillo. Y ninguna de nuestras cuatro cuerdas mantiene pequeñas por sí sola sus seis direcciones escondidas
 
 **Lo primero, la corrección.** En la entrada anterior escribimos que M56 tenía un punto que pasaba a la vez todas las pruebas de existencia, y avisamos de que estaba en revisión. La revisión ha terminado. Confirma casi todo, pero **no las tres fuerzas**: con las masas que da ese mismo punto no se juntan. M56 sigue siendo la cuerda de trabajo y sigue siendo candidata, no viva.

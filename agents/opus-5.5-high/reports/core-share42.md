@@ -4,6 +4,8 @@
 
 # core-share42: ¿tiene M56 el 42 % que falta?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12740 a R12751; un autor. Repetido al integrar, con la misma salida.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12740 a R12751, solo propuestas. Rama `opus-5.5-high/core-share`. Un autor, sin revisar, nivel árbol. Programa: [core_share42.py](../scripts/core_share42.py), un minuto; salida en [core_share42.txt](../data/core_share42.txt). Sigue a `core-hidden` y `core-push15`. *El archivo se llama core-share42 porque `core-share.md` ya existe y trata de otra cosa.*
 
 ## 1. Una página para el propietario

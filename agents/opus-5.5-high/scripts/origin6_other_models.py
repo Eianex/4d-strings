@@ -85,8 +85,9 @@ def m1():
         ops.append((np.array(ch) / 432, t))
     assert len({tuple(g[0]) for g in gens}) == 16
     sm = np.array(d["sm roots a, b, w"]) / 432
-    y = q @ np.array(d["6Y functional (6 q gram y / 432)"])
-    zero = (np.abs(q @ G @ sm.T).max(1) < 1e-9) & (np.abs(y) < 1e-9)
+    y = 6 * q @ G @ np.array(d["6Y functional (6 q gram y / 432)"])  # corrected 2026-12-30 (core-point51, R12484): the Gram matrix was missing
+    assert np.abs(y - y.round()).max() < 1e-5
+    zero = (np.abs(q @ G @ sm.T).max(1) < 1e-9) & (y.round() == 0)  # y is stored to nine digits
     rng = np.random.default_rng(0)
 
     def flat(ix, use):

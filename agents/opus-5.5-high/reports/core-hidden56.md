@@ -4,6 +4,8 @@
 
 # core-hidden56: qué fija la intensidad de todas las fuerzas en M56
 
+> **Nota del 30 de diciembre de 2026, integración 76.** R11988 se amplía con un segundo campo: 2 − 6p² (R12706). La rebaja típica 0,004 no vale en el punto de 28 valores: allí es de 0,03 a 0,08 (`core-hidden`).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-65. IDs R11980 a R11996, solo propuestas. Rama `opus-5.5-high/core-hidden56`. Un autor, sin revisar. Programa: [core_hidden56.py](../scripts/core_hidden56.py). Salida: [core_hidden56.txt](../data/core_hidden56.txt).
 
 **Palabras.** x: inversa de la intensidad común de las fuerzas en la escala de la cuerda, x = 1/α. Dilatón: el campo cuyo valor es x. W: la función de los campos que da masas y acoplos con supersimetría. Condensado: energía que aparece cuando una fuerza oculta se hace fuerte y ata sus partículas. Gravitino: compañero del gravitón; su masa mide cuánto se rompe la supersimetría. m_S: masa de los compañeros escalares. M_s: escala de la cuerda. C: número propio de cada grupo (N en SU(N), 6 en SO(8)). Valor: campo neutro encendido en el vacío.

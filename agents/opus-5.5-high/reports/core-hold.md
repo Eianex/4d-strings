@@ -4,6 +4,8 @@
 
 # core-hold: ¿se queda alguna cuerda nuestra en cuatro dimensiones por sí misma?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN** (`core-point51`): los puntos de M51 conservan 13 fuerzas, no 12; sobra una B − L (R12563). P no está sujeto (R12562). `origin6_other_models.m1` ya está arreglado (R12568). «Sigue impuesto» en R12491 queda reescrito por R12680.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12480 a R12491. Las seis órdenes repetidas al integrar dan la misma salida, y los 131 campos neutros de M1 salen otra vez con código aparte, en la prueba. **CORRECCIÓN:** «M1 se abre a D = 6» es probable, no demostrado: M1 gira también la izquierda (R12611).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-90. IDs R12480 a R12491, solo propuestas. Rama `opus-5.5-high/core-hold`. Un autor, sin revisar, nivel árbol y supersimetría exacta. Programa: [core_hold.py](../scripts/core_hold.py), seis órdenes de menos de un minuto; salida en [core_hold.txt](../data/core_hold.txt). Sigue a `core-close` y `core-stop`.

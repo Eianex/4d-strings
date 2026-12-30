@@ -1,0 +1,160 @@
+== hand
+strict Zero: forces = 18 + [8 (h - 3) + 2 x]/3, x = 0 .. h - 3; forces - 22 even
+with every fractional charge bound k_Y = 17/3 - 2 w^2, w^2 at most 1/2 per hidden SU(2) = 2 forces above the rank: k_Y <= 5/3 needs 30 + 8 = 38 forces
+  h = 4: forces []; colour and weak force do not fit; four hidden SU(2) do not fit
+  h = 5: forces [24]; colour and weak force do not fit; four hidden SU(2) do not fit
+  h = 6: forces [26, 28]; colour and weak force do not fit; four hidden SU(2) do not fit
+  h = 7: forces [30]; colour and weak force fit; four hidden SU(2) do not fit
+  h = 8: forces [32, 34]; colour and weak force fit; four hidden SU(2) do not fit
+  h = 9: forces [34, 36, 38]; colour and weak force fit; four hidden SU(2) fit
+  h = 10: forces [38, 40]; colour and weak force fit; four hidden SU(2) fit
+  h = 12: forces [42, 44, 46, 48]; colour and weak force fit; four hidden SU(2) fit
+  h = 13: forces [46, 48, 50]; colour and weak force fit; four hidden SU(2) fit
+  h = 14: forces [48, 50, 52, 54]; colour and weak force fit; four hidden SU(2) fit
+  h = 16: forces [54, 56, 58, 60]; colour and weak force fit; four hidden SU(2) fit
+  h = 18: forces [58, 60, 62, 64, 66, 68]; colour and weak force fit; four hidden SU(2) fit
+  h = 22: forces [70, 72, 74, 76, 78, 80]; colour and weak force fit; four hidden SU(2) fit
+  h = 25: forces [78, 80, 82, 84, 86, 88, 90]; colour and weak force fit; four hidden SU(2) fit
+  h = 30: forces [90, 92, 94, 96, 98, 100, 102, 104, 106, 108]; colour and weak force fit; four hidden SU(2) fit
+  h = 46: forces [134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 154, 156, 158, 160]; colour and weak force fit; four hidden SU(2) fit
+
+== table
+A5^4 D4-A5       h  6 | n = 0: 63 strict 11 [26, 28] forces [26, 48] apart 15 net Q [0, 1] three families 0 k_Y None | n = 1: None with k_Y <= 5/3 None, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A5^4 D4-D4       h  6 | n = 0: 11 strict 1 [28] forces [28, 44] apart 2 net Q [0] three families 0 k_Y None | n = 1: None with k_Y <= 5/3 None, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A6^4-A6          h  7 | n = 0: 10 strict 1 [30] forces [30, 42] apart 4 net Q [0, 1] three families 0 k_Y None | n = 1: 9488 with k_Y <= 5/3 26, up 11, one heavy up 2, that and bound 0, extra force on matter in all readings 0
+A7^2 D5^2-A7     h  8 | n = 0: 16 strict 2 [32, 34] forces [32, 56] apart 11 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 8489 with k_Y <= 5/3 62, up 29, one heavy up 22, that and bound 8, extra force on matter in all readings 0
+A7^2 D5^2-D5     h  8 | n = 0: 15 strict 1 [32] forces [32, 60] apart 12 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 6501 with k_Y <= 5/3 52, up 20, one heavy up 15, that and bound 3, extra force on matter in all readings 0
+A8^3-A8          h  9 | n = 0: 21 strict 2 [36] forces [36, 64] apart 12 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 3756 with k_Y <= 5/3 16, up 11, one heavy up 7, that and bound 0, extra force on matter in all readings 0
+D6^4-D6          h 10 | n = 0: 7 strict 2 [40] forces [40, 60] apart 4 net Q [0, 2] three families 0 k_Y None | n = 1: 2038 with k_Y <= 5/3 22, up 12, one heavy up 12, that and bound 2, extra force on matter in all readings 0
+A9^2 D6-A9       h 10 | n = 0: 11 strict 3 [38, 40] forces [38, 56] apart 8 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 4998 with k_Y <= 5/3 46, up 17, one heavy up 6, that and bound 1, extra force on matter in all readings 0
+A9^2 D6-D6       h 10 | n = 0: 5 strict 1 [40] forces [40, 52] apart 4 net Q [0, 1] three families 0 k_Y None | n = 1: 1745 with k_Y <= 5/3 7, up 2, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+E6^4-E6          h 12 | n = 0: 23 strict 6 [44, 48] forces [44, 72] apart 18 net Q [0, 1, 2, 3, 4, 6] three families 3 k_Y 2.33333 | n = 1: 539 with k_Y <= 5/3 29, up 29, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A11 D7 E6-A11    h 12 | n = 0: 36 strict 4 [44, 46] forces [44, 80] apart 33 net Q [0, 1, 2, 3, 4, 5, 6] three families 1 k_Y 3.33333 | n = 1: 2640 with k_Y <= 5/3 101, up 96, one heavy up 1, that and bound 0, extra force on matter in all readings 0
+A11 D7 E6-D7     h 12 | n = 0: 28 strict 3 [44, 48] forces [44, 74] apart 24 net Q [0, 1, 2, 3, 4, 6] three families 0 k_Y None | n = 1: 1839 with k_Y <= 5/3 66, up 64, one heavy up 1, that and bound 0, extra force on matter in all readings 0
+A11 D7 E6-E6     h 12 | n = 0: 25 strict 12 [44, 48] forces [44, 76] apart 14 net Q [0, 1, 2, 3, 4, 6] three families 2 k_Y 3.38095 | n = 1: 1721 with k_Y <= 5/3 9, up 4, one heavy up 2, that and bound 1, extra force on matter in all readings 0
+A12^2-A12        h 13 | n = 0: 2 strict 1 [48] forces [48, 54] apart 2 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 1045 with k_Y <= 5/3 1, up 1, one heavy up 1, that and bound 0, extra force on matter in all readings 0
+D8^3-D8          h 14 | n = 0: 8 strict 2 [52] forces [52, 92] apart 5 net Q [0, 1, 2, 3] three families 3 k_Y 2.33333 | n = 1: 1215 with k_Y <= 5/3 17, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A15 D9-A15       h 16 | n = 0: 2 strict 1 [56] forces [56, 72] apart 2 net Q [0, 1, 2, 4] three families 0 k_Y None | n = 1: 573 with k_Y <= 5/3 1, up 1, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A15 D9-D9        h 16 | n = 0: 3 strict 2 [56, 60] forces [56, 60] apart 3 net Q [0, 1, 2] three families 0 k_Y None | n = 1: 396 with k_Y <= 5/3 8, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A17 E7-A17       h 18 | n = 0: 16 strict 3 [62, 64] forces [62, 112] apart 11 net Q [0, 1, 2, 3, 4, 5, 6] three families 0 k_Y None | n = 1: 400 with k_Y <= 5/3 1, up 1, one heavy up 1, that and bound 0, extra force on matter in all readings 0
+A17 E7-E7        h 18 | n = 0: 9 strict 4 [64, 68] forces [64, 100] apart 3 net Q [0, 1, 2, 3, 4, 6] three families 0 k_Y None | n = 1: 200 with k_Y <= 5/3 0, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D10 E7^2-D10     h 18 | n = 0: 23 strict 2 [64] forces [64, 108] apart 22 net Q [0, 1, 2, 3, 4, 5, 6, 8] three families 0 k_Y None | n = 1: 590 with k_Y <= 5/3 4, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D10 E7^2-E7      h 18 | n = 0: 32 strict 14 [64, 68] forces [64, 116] apart 26 net Q [0, 1, 2, 3, 4, 5, 6, 8, 12] three families 0 k_Y None | n = 1: 876 with k_Y <= 5/3 1, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D12^2-D12        h 22 | n = 0: 2 strict 1 [76] forces [76, 92] apart 1 net Q [0, 2, 4] three families 0 k_Y None | n = 1: 328 with k_Y <= 5/3 3, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+A24-A24          h 25 | n = 0: 0 strict None None forces None apart None net Q None three families None k_Y None | n = 1: 51 with k_Y <= 5/3 0, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+E8^3-E8          h 30 | n = 0: 12 strict 6 [100, 108] forces [100, 140] apart 9 net Q [0, 2, 3, 4, 6, 12] three families 0 k_Y None | n = 1: 111 with k_Y <= 5/3 0, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D16 E8-D16       h 30 | n = 0: 9 strict 2 [100] forces [100, 140] apart 5 net Q [1, 2, 4, 6, 8, 12] three families 0 k_Y None | n = 1: 150 with k_Y <= 5/3 1, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D16 E8-E8        h 30 | n = 0: 6 strict 6 [100, 108] forces [100, 108] apart 2 net Q [1, 2, 4] three families 0 k_Y None | n = 1: 97 with k_Y <= 5/3 0, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+D24-D24          h 46 | n = 0: 0 strict None None forces None apart None net Q None three families None k_Y None | n = 1: 18 with k_Y <= 5/3 0, up 0, one heavy up 0, that and bound 0, extra force on matter in all readings 0
+sum: [395, 93, 49804]
+
+== best (n = 1), first string is the proposed M57
+A11 D7 E6-E6 [[8, 8, 20, 32, 32, 44, 44, 56, 56, 68, 68, 68], [6, 4, 4, 4, 4, 2, 0, 0, 0], [2, 2, 14], [4, 4, 10]] A1+A1+A1+A1+A1+A1+A2+D3 {'meet': 12.59, 'pairs, without first-order mass': {'(3,2) 1': [0, 0.0], '(3,1) -2': [3, 2.0], '(3,1) 1': [4, 0.0], '(3,1) 4': [0, 0.0], '(1,2) 0': [6.0, 2.0], '(1,2) 3': [4, 0.0], '(1,1) 3': [36, 14.0], '(1,1) 6': [0, 0.0]}, 'kY': 1.66667, 'free': 0, 'place': [6, 0], 'Qb': 0, 'xu': 0, 'xd': 3, 'xe': 0, 'L': 7, 'Hu': 4, 'N': 159, 'up': 1, 'up1': 1, 'down': 2, 'down1': 2, 'lep': 0, 'lep1': 0, 'frac': 120, 'loose': 0, 'extra': {'neutral': 159, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}, 'with D = 0': {'neutral': 159, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}}
+fields by power of the turn: {'Q+': {0: 2, 1: 1}, '~Q-': {}, 'u': {2: 3}, 'd': {0: 5, 3: 1}, '~d': {2: 2, 3: 1}, 'e': {2: 3}, '~e': {}, 'L-': {0: 4, 1: 2, 3: 1}, 'Hu-': {2: 2, 3: 2}, 'N': {0: 52, 1: 24, 2: 53, 3: 30}}
+right charges of Q: [[0.0, 1.0, 0.0], [1.0, 0.0, 0.0], [0.17, 0.17, 0.67]] different left charges: 2
+hidden forces that bind the fractional charges: [['A1:2', 'A1:3', 'A1:4', 'A1:5']]
+D = 0 with neutral singlets of ['A1:2', 'A1:3', 'A1:4', 'A1:5'] : 112 charges on; pairs (kind, 6Y, number, never massive): [('(3,1)', -2.0, 3, 0), ('(3,1)', 1.0, 4, 0), ('(1,2)', 0.0, 6.0, 0.0), ('(1,2)', 3.0, 3, 0), ('(1,1)', 3.0, 36, 0)] ; every up, down quark massive for so many choices of the Higgs: (4, 6)
+matter parities: 576
+neutral values needed (up to 3): Q u H_u {'0': 1, '1': 12, '3': 12, 'None': 11}
+neutral values needed (up to 3): Q d H_d {'0': 6, '1': 6, '2': 7, '3': 63, 'None': 44}
+neutral values needed (up to 3): e L H_d {'3': 54, 'None': 93}
+neutral values needed (up to 3): H_u with L or H_d {'1': 11, '2': 12, '3': 1, 'None': 4}
+neutral values needed (up to 3): Q L d {'0': 6, '1': 6, '2': 7, '3': 63, 'None': 44}
+neutral values needed (up to 3): u d d {'1': 8, '3': 32, 'None': 68}
+neutral values needed (up to 3): u u d e {'None': 162}
+neutral values needed (up to 3): Q Q Q L {'2': 15, '3': 72, 'None': 102}
+pair (3,2) 6Y = 1 3 0 {}
+pair (3,1) 6Y = -2 3 6 {'1': 1, '2': 16, '3': 1, 'heavy': [1, 3, 3]}
+pair (3,1) 6Y = 1 4 4 {'1': 6, '3': 2, 'None': 8, 'heavy': [4, 4, 4]}
+pair (3,1) 6Y = 4 0 3 {}
+pair (1,2) 6Y = 3 4 7 {'1': 11, '2': 12, '3': 1, 'None': 4, 'heavy': [4, 4, 4]}
+pair (1,1) 6Y = 3 36 36 {'1': 42, '2': 92, '3': 12, 'None': 1150, 'heavy': [16, 36, 36]}
+pair (1,1) 6Y = 6 3 0 {}
+pair (1,2) 6Y = 0 12 12 {'1': 16, '3': 8, 'None': 120, 'heavy': [8, 8, 10]}
+
+D6^4-D6 [[4, 4, 4, 2, 0, 0, 0, 0], [3, 3, 3, 1, 1, 1, 0, 0], [5, 5, 3, 3, 1, 1, 0, 1], [0, 4, 0, 0, 0, 1]] A1+A1+A1+A1+A1+A1+A1+A2+A2+A2 {'meet': 13.44, 'pairs, without first-order mass': {'(3,2) 1': [0, 0.0], '(3,1) -2': [8, 6.0], '(3,1) 1': [2, 2.0], '(3,1) 4': [0, 0.0], '(1,2) 0': [12.0, 8.0], '(1,2) 3': [1, 0.0], '(1,1) 3': [50, 38.0], '(1,1) 6': [0, 0.0]}, 'kY': 1.66667, 'free': 0, 'place': [9, 0], 'Qb': 0, 'xu': 0, 'xd': 8, 'xe': 0, 'L': 4, 'Hu': 1, 'N': 91, 'up': 1, 'up1': 1, 'down': 0, 'down1': 0, 'lep': 0, 'lep1': 0, 'frac': 160, 'loose': 0, 'extra': {'neutral': 91, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}, 'with D = 0': {'neutral': 91, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}}
+fields by power of the turn: {'Q+': {2: 3}, '~Q-': {}, 'u': {0: 2, 1: 1}, 'd': {0: 9, 3: 2}, '~d': {2: 6, 3: 2}, 'e': {0: 2, 1: 1}, '~e': {}, 'L-': {3: 4}, 'Hu-': {3: 1}, 'N': {0: 27, 1: 15, 2: 24, 3: 25}}
+right charges of Q: [[0.33, 0.33, 0.33], [0.33, 0.33, 0.33], [0.33, 0.33, 0.33]] different left charges: 2
+hidden forces that bind the fractional charges: [['A1:1', 'A1:4', 'A1:5', 'A1:6']]
+D = 0 with neutral singlets of ['A1:1', 'A1:4', 'A1:5', 'A1:6'] : 67 charges on; pairs (kind, 6Y, number, never massive): [('(3,1)', -2.0, 8, 0), ('(3,1)', 1.0, 2, 0), ('(1,2)', 0.0, 12.0, 0.0), ('(1,1)', 3.0, 50, 0)] ; every up, down quark massive for so many choices of the Higgs: (1, 4)
+matter parities: 320
+neutral values needed (up to 3): Q u H_u {'0': 1, '3': 1, 'None': 7}
+neutral values needed (up to 3): Q d H_d {'1': 18, '3': 9, 'None': 105}
+neutral values needed (up to 3): e L H_d {'None': 48}
+neutral values needed (up to 3): H_u with L or H_d {'1': 3, '3': 1}
+neutral values needed (up to 3): Q L d {'1': 18, '3': 9, 'None': 105}
+neutral values needed (up to 3): u d d {'0': 12, '1': 24, '2': 18, '3': 48, 'None': 261}
+neutral values needed (up to 3): u u d e {'2': 45, '3': 63, 'None': 189}
+neutral values needed (up to 3): Q Q Q L {'None': 108}
+pair (3,2) 6Y = 1 3 0 {}
+pair (3,1) 6Y = -2 8 11 {'1': 6, '2': 12, 'None': 70, 'heavy': [2, 4, 4]}
+pair (3,1) 6Y = 1 2 2 {'3': 2, 'None': 2, 'heavy': [0, 0, 2]}
+pair (3,1) 6Y = 4 0 3 {}
+pair (1,2) 6Y = 3 1 4 {'1': 3, '3': 1, 'heavy': [1, 1, 1]}
+pair (1,1) 6Y = 3 50 50 {'1': 78, '2': 72, '3': 32, 'None': 2318, 'heavy': [12, 24, 32]}
+pair (1,1) 6Y = 6 3 0 {}
+pair (1,2) 6Y = 0 24 24 {'1': 24, '3': 16, 'None': 536, 'heavy': [8, 8, 16]}
+
+A7^2 D5^2-D5 [[0, 0, 8, 8, 24, 24, 40, 40], [0, 8, 8, 8, 16, 24, 40, 40], [4, 4, 4, 4, 0, 0, 0], [0, 4, 0, 0, 0]] A1+A1+A1+A1+A1+A2+D3 {'meet': 12.22, 'pairs, without first-order mass': {'(3,2) 1': [0, 0.0], '(3,1) -2': [2, 2.0], '(3,1) 1': [4, 0.0], '(3,1) 4': [0, 0.0], '(1,2) 0': [6.0, 2.0], '(1,2) 3': [3, 0.0], '(1,1) 3': [36, 16.0], '(1,1) 6': [0, 0.0]}, 'kY': 1.66667, 'free': 0, 'place': [5, 3], 'Qb': 0, 'xu': 0, 'xd': 2, 'xe': 0, 'L': 6, 'Hu': 3, 'N': 131, 'up': 1, 'up1': 1, 'down': 2, 'down1': 2, 'lep': 0, 'lep1': 0, 'frac': 120, 'loose': 0, 'extra': {'neutral': 131, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}, 'with D = 0': {'neutral': 131, 'left': 0, 'felt by': '', 'B - L': False, 'anomalous': False}}
+fields by power of the turn: {'Q+': {2: 2, 3: 1}, '~Q-': {}, 'u': {0: 3}, 'd': {1: 1, 2: 4}, '~d': {0: 2}, 'e': {0: 3}, '~e': {}, 'L-': {1: 2, 2: 3, 3: 1}, 'Hu-': {2: 2, 3: 1}, 'N': {0: 28, 1: 24, 2: 46, 3: 33}}
+right charges of Q: [[0.33, 0.33, 0.33], [0.33, 0.33, 0.33], [0.5, 0.5, 0.0]] different left charges: 2
+hidden forces that bind the fractional charges: [['A1:0', 'A1:1', 'A1:2', 'A1:4']]
+D = 0 with neutral singlets of ['A1:0', 'A1:1', 'A1:2', 'A1:4'] : 79 charges on; pairs (kind, 6Y, number, never massive): [('(3,1)', -2.0, 2, 0), ('(3,1)', 1.0, 4, 2), ('(1,2)', 0.0, 6.0, 0.0), ('(1,2)', 3.0, 2, 0), ('(1,1)', 3.0, 36, 2)] ; every up, down quark massive for so many choices of the Higgs: (3, 6)
+matter parities: 384
+neutral values needed (up to 3): Q u H_u {'0': 1, '1': 8, '3': 6, 'None': 12}
+neutral values needed (up to 3): Q d H_d {'0': 2, '1': 4, '2': 1, '3': 20, 'None': 63}
+neutral values needed (up to 3): e L H_d {'3': 8, 'None': 100}
+neutral values needed (up to 3): H_u with L or H_d {'1': 9, '3': 1, 'None': 8}
+neutral values needed (up to 3): Q L d {'0': 2, '1': 4, '2': 1, '3': 20, 'None': 63}
+neutral values needed (up to 3): u d d {'1': 20, '3': 8, 'None': 47}
+neutral values needed (up to 3): u u d e {'None': 135}
+neutral values needed (up to 3): Q Q Q L {'None': 162}
+pair (3,2) 6Y = 1 3 0 {}
+pair (3,1) 6Y = -2 2 5 {'2': 6, '3': 2, 'None': 2, 'heavy': [0, 2, 2]}
+pair (3,1) 6Y = 1 4 4 {'3': 2, 'None': 14, 'heavy': [0, 0, 2]}
+pair (3,1) 6Y = 4 0 3 {}
+pair (1,2) 6Y = 3 3 6 {'1': 9, '3': 1, 'None': 8, 'heavy': [3, 3, 3]}
+pair (1,1) 6Y = 3 36 36 {'1': 30, '2': 44, '3': 18, 'None': 1204, 'heavy': [18, 24, 26]}
+pair (1,1) 6Y = 6 3 0 {}
+pair (1,2) 6Y = 0 12 12 {'2': 8, 'None': 136, 'heavy': [0, 4, 4]}
+
+== guard and mates
+A11 D7 E6-E6 200,41,12,19 parities 576 different 576 with D = 0 512
+  forces left 0 pairs without mass 4 odd extra d pairs 0 an even H_d without a first-order down True even H_u with the first-order up and rank 3 1 even H_d with rank 3 for down 4 even H_u, H_d, pairs that can be heavy (4, 4, 4) [('(1,1)', 3.0, 36, 4)] : 64
+  forces left 0 pairs without mass 20 odd extra d pairs 0 an even H_d without a first-order down True even H_u with the first-order up and rank 3 1 even H_d with rank 3 for down 2 even H_u, H_d, pairs that can be heavy (2, 2, 2) [('(1,1)', 3.0, 36, 20)] : 128
+  forces left 0 pairs without mass 20 odd extra d pairs 0 an even H_d without a first-order down True even H_u with the first-order up and rank 3 1 even H_d with rank 3 for down 4 even H_u, H_d, pairs that can be heavy (4, 4, 4) [('(3,1)', 1.0, 4, 2), ('(1,1)', 3.0, 36, 18)] : 64
+  forces left 1 pairs without mass 4 odd extra d pairs 0 an even H_d without a first-order down True even H_u with the first-order up and rank 3 1 even H_d with rank 3 for down 4 even H_u, H_d, pairs that can be heavy (4, 4, 4) [('(1,1)', 3.0, 36, 4)] : 192
+  forces left 1 pairs without mass 21 odd extra d pairs 0 an even H_d without a first-order down True even H_u with the first-order up and rank 3 1 even H_d with rank 3 for down 0 even H_u, H_d, pairs that can be heavy (4, 4, 2) [('(3,1)', 1.0, 4, 2), ('(1,2)', 3.0, 3, 1), ('(1,1)', 3.0, 36, 18)] : 64
+A7^2 D5^2-A7 (48, 7, 51, 68) extra d 4 L, H_u 4 1 H_d without first-order down 4 of 4 parities 64 (odd extra d, even H_u with the up, even H_d without a down): {'(1, True, True)': 64}
+A7^2 D5^2-A7 (52, 5, 14, 28) extra d 6 L, H_u 5 2 H_d without first-order down 5 of 5 parities 192 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 64, '(3, True, True)': 128}
+A7^2 D5^2-A7 (66, 10, 63, 380) extra d 3 L, H_u 5 2 H_d without first-order down 5 of 5 parities 512 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 128, '(1, True, True)': 384}
+A7^2 D5^2-A7 (75, 5, 83, 138) extra d 0 L, H_u 5 2 H_d without first-order down 2 of 5 parities 0 (odd extra d, even H_u with the up, even H_d without a down): {}
+A7^2 D5^2-A7 (75, 5, 95, 142) extra d 6 L, H_u 5 2 H_d without first-order down 5 of 5 parities 192 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 64, '(3, True, True)': 128}
+A7^2 D5^2-A7 (88, 10, 114, 342) extra d 2 L, H_u 6 3 H_d without first-order down 6 of 6 parities 272 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 272}
+A7^2 D5^2-A7 (89, 5, 69, 124) extra d 4 L, H_u 9 6 H_d without first-order down 5 of 9 parities 1120 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 480, '(2, True, True)': 640}
+A7^2 D5^2-A7 (89, 5, 69, 124) extra d 2 L, H_u 7 4 H_d without first-order down 5 of 7 parities 848 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 304, '(1, True, True)': 544}
+A7^2 D5^2-A7 (92, 5, 83, 119) extra d 2 L, H_u 7 4 H_d without first-order down 5 of 7 parities 848 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 304, '(1, True, True)': 544}
+A7^2 D5^2-A7 (92, 5, 83, 119) extra d 4 L, H_u 9 6 H_d without first-order down 5 of 9 parities 1120 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 480, '(2, True, True)': 640}
+A7^2 D5^2-D5 (32, 51, 11, 22) extra d 2 L, H_u 6 3 H_d without first-order down 6 of 6 parities 288 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 288}
+A7^2 D5^2-D5 (32, 51, 19, 6) extra d 2 L, H_u 6 3 H_d without first-order down 5 of 6 parities 384 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 384}
+A7^2 D5^2-D5 (101, 400, 4, 48) extra d 0 L, H_u 5 2 H_d without first-order down 2 of 5 parities 0 (odd extra d, even H_u with the up, even H_d without a down): {}
+D6^4-D6 (12, 24, 38, 29) extra d 2 L, H_u 7 4 H_d without first-order down 5 of 7 parities 848 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 304, '(1, True, True)': 544}
+D6^4-D6 (12, 24, 38, 29) extra d 4 L, H_u 9 6 H_d without first-order down 5 of 9 parities 1120 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 480, '(2, True, True)': 640}
+D6^4-D6 (22, 86, 109, 6) extra d 8 L, H_u 4 1 H_d without first-order down 4 of 4 parities 320 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 16, '(1, True, True)': 96, '(2, True, True)': 64, '(4, True, True)': 112, '(5, True, True)': 32}
+A9^2 D6-A9 (24, 6, 65) extra d 4 L, H_u 9 6 H_d without first-order down 5 of 9 parities 1120 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 480, '(2, True, True)': 640}
+A9^2 D6-A9 (24, 6, 65) extra d 2 L, H_u 7 4 H_d without first-order down 5 of 7 parities 848 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 304, '(1, True, True)': 544}
+A11 D7 E6-E6 (200, 41, 12, 19) extra d 3 L, H_u 7 4 H_d without first-order down 3 of 7 parities 576 (odd extra d, even H_u with the up, even H_d without a down): {'(0, True, True)': 512, '(1, True, True)': 64}
+
+== control of the one-component lattices: alone() with lower bounds
+D24-D24 46 (2, 2, 2) 0 2
+D24-D24 46 (1.6666666666666667, 2, 2) 60 2
+D24-D24 46 (2, 1.3333333333333333, 2) 60 2
+D24-D24 46 (2, 2, 1) 0 2
+D24-D24 46 (1.3333333333333333, 1.3333333333333333, 1) 690 2
+D24-D24 46 (1, 0.6666666666666666, 1) 1446 2
+A24-A24 25 (2, 2, 2) 0 3
+A24-A24 25 (1.6666666666666667, 2, 2) 1320 4
+A24-A24 25 (2, 1.3333333333333333, 2) 150 4
+A24-A24 25 (2, 2, 1) 0 3
+A24-A24 25 (1.3333333333333333, 1.3333333333333333, 1) 33090 6
+A24-A24 25 (1, 0.6666666666666666, 1) 60630 7

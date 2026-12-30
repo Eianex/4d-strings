@@ -20,7 +20,7 @@
 using namespace std;
 typedef vector<int> VI;
 struct Right { int a, c; double ph; int k[6], h[3]; };
-struct Vec { short d[8]; double n, q; };
+struct Vec { short d[24]; double n, q; };
 struct Fac { string nm; vector<VI> s; };
 struct Lab { double v2; vector<Fac> f; vector<vector<vector<Vec>>> t; };
 struct Type { int n, ng; vector<double> g, ch; vector<Lab> l; };

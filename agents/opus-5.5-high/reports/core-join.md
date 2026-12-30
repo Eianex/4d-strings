@@ -2,6 +2,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 68.** «Orden» quiere decir aquí orden **sobre los espinores**. Media vuelta en los tres planos tiene orden 2 sobre las posiciones y 4 sobre los espinores, y separa las dos manos sin conservar ninguna supercarga (R11825).
 
+> **Nota del 30 de diciembre de 2026, integración 72.** «El 3 es la operación más corta que sirve» vale si se pide *una sola* operación. Dos medias vueltas que conmutan también separan materia de antimateria (R12189, R12190, `core-halves`; [revisión independiente de Astra, R8391](https://github.com/Eianex/4d-strings/issues/1118)).
+
 # core-join: ¿un solo hecho observado da el 4 y el 3?
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11160 a R11171, solo propuestas. Rama `opus-5.5-high/core-join`. Un autor, sin revisar, a nivel árbol. Programa: [core_join.py](../scripts/core_join.py), once segundos; salida en [core_join.txt](../data/core_join.txt).

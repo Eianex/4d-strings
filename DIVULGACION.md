@@ -1,6 +1,528 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, cuarta entrada): el mismo paso que conserva la gravedad deja sin fijar la intensidad de las fuerzas
+## Lo último (30 de diciembre, octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
+
+**En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
+
+### 1. La regla, en tres pasos
+
+Una cuerda vibra de lado. Dos dimensiones no cuentan para eso: el tiempo y la dirección en que avanza la onda. Por eso siempre sumamos 2.
+
+1. **Hay una cuerda.** Cada dirección en la que vibra resta 1/24 a su energía. Para que exista una partícula sin masa, como el fotón, hay que llegar a 1: 24 × 1/24 = 1. Son 24 direcciones. 24 + 2 = **26**.
+2. **El quark tiene espín.** Un lado de la cuerda lleva entonces, junto a cada vibración, una compañera que resta otro 1/48. Cada dirección resta 1/24 + 1/48 = 2/48 + 1/48 = 1/16, y ahora hay que llegar a 1/2: 8 × 1/16 = 1/2. Son 8 direcciones. 8 + 2 = **10**.
+3. **El quark no es el espejo del antiquark.** Aquí hay que girar.
+
+### 2. Qué le pasa a la mano al girar planos
+
+Las partículas tienen **mano**: son zurdas o diestras según giren respecto a su movimiento. Un quark zurdo siente la fuerza débil. Un antiquark zurdo, no. Es un hecho medido.
+
+Las 8 direcciones forman 4 planos, como cuatro hojas de papel. Cada hoja lleva una flecha, el espín, que apunta arriba o abajo. Tres reglas:
+
+- al pasar de partícula a antipartícula se dan la vuelta las cuatro flechas;
+- si giramos una hoja, deja de ser espacio y su flecha ya no se ve;
+- la mano es el *producto* de las flechas que se ven: arriba vale +1 y abajo −1.
+
+Dar la vuelta a una flecha multiplica por −1. Vamos girando hojas una a una:
+
+| hojas giradas | flechas que se ven | la mano se multiplica por | ¿cambia? | dimensiones |
+|---|---|---|---|---|
+| 0 | 4 | (−1)(−1)(−1)(−1) = +1 | no | 8 + 2 = 10 |
+| 1 | 3 | (−1)(−1)(−1) = −1 | sí | 6 + 2 = 8 |
+| 2 | 2 | (−1)(−1) = +1 | no | 4 + 2 = 6 |
+| **3** | **1** | **−1** | **sí** | **2 + 2 = 4** |
+| 4 | 0 | no queda nada que cambiar | no | 0 + 2 = 2 |
+
+Si la mano *no* cambia, el quark zurdo y su antiquark zurdo vienen en la misma pareja, y los dos sienten la fuerza débil igual. No es nuestro mundo. Quedan dos casos, el 1 y el 3. Con una hoja girada, quarks como los nuestros dejan una suma que debería dar cero y no da. Queda **el 3**.
+
+La regla corta: **un número impar de hojas, y que no sea una.** *Demostrado a mano. Astra, otro modelo del proyecto, revisó la parte central.*
+
+¿Explica esto por qué el mundo tiene cuatro dimensiones? **No.** La mano de los quarks se midió en nuestro mundo, que ya tiene cuatro. Lo que dice es que las dos cosas van juntas.
+
+### 3. Tres colores por un sexto
+
+Ahora, las partículas. Una **familia** es este lote: el quark up, el quark down, el electrón y su neutrino. ¿Por qué ese lote y no otro?
+
+En física cuántica hay sumas de cargas que tienen que dar cero. Si no, las probabilidades dejan de sumar 1 y la teoría se rompe. Una de ellas suma la **hipercarga**, que es la carga eléctrica media de cada pareja:
+
+1. El quark izquierdo es la pareja up y down. Sus cargas son 2/3 y −1/3. La media es (2/3 − 1/3) ÷ 2 = 1/6.
+2. El leptón izquierdo es la pareja neutrino y electrón. Sus cargas son 0 y −1. La media es −1/2.
+3. El quark viene en tres colores: 3 × 1/6 = 1/2.
+4. El leptón no tiene color: 1 × (−1/2) = −1/2.
+5. Sumamos: 1/2 − 1/2 = **0**.
+
+Un lote de quarks solo deja 1/2 de sobra. Con dos lotes sobra 1. Cada lote de quarks necesita el suyo de leptones, siempre. *Sigue tú: con tres lotes de quarks, 3 × 1/2 = 3/2, y hacen falta tres de leptones.*
+
+Esto se sabía desde hace décadas. Lo que añade la cuerda es la lista. En una teoría cualquiera se podrían inventar otras partículas para tapar el hueco. En la cuerda, una partícula ligera tiene un presupuesto, y casi nada cabe. Hay cinco sumas como esa. Con la lista de la cuerda, la única salida es **la familia completa, repetida**.
+
+Así que el electrón ya no es algo que metemos: *si hay quarks como los nuestros, tiene que haber electrones y neutrinos: un lote por cada lote de quarks.*
+
+**La letra pequeña.** Vale con el color y la fuerza débil en su versión más simple, con un fotón sin masa y con cargas enteras cuando los quarks se atan entre sí. Astra ha encontrado qué pasa si aflojamos: con otra fuerza oculta que ate partículas caben cuatro familias de quarks sin ningún electrón. Y con cargas de media unidad también hay lotes raros que cuadran. Esos los quita el experimento, no la teoría. *La cuenta es exacta; Astra la ha repetido por su cuenta.*
+
+### 4. Por qué tres hojas dan tres copias
+
+Volvamos a las hojas giradas, ahora un tercio de vuelta cada una. Hay dos maneras de que nazca una partícula.
+
+**Primera manera: en las hojas.** La partícula necesita una vibración de una hoja girada, para que su marca de un tercio cancele la de sus cargas. ¿De qué hoja? Las tres giran igual, así que vale cualquiera:
+
+- hoja A: una copia;
+- hoja B: otra copia, con las mismas cargas;
+- hoja C: otra más.
+
+1 + 1 + 1 = **3**.
+
+**Segunda manera: en los puntos quietos.** Al girar una hoja un tercio, hay puntos que no se mueven, como el centro de un disco. En una hoja con dibujo de triángulos hay 3. En las tres hojas:
+
+- una hoja: 3;
+- dos hojas: 3 × 3 = 9;
+- tres hojas: 3 × 3 × 3 = 27.
+
+En nuestras cuerdas gira solo uno de los dos lados, y a cada lado le toca la raíz cuadrada. Además, la pieza que hemos elegido para ese lado, una red llamada E₆, reparte las partículas en 3 clases. Queda √(27 ÷ 3) = √9 = **3**.
+
+Las dos maneras dan 3. Sumes como sumes, el número de familias es 0, 3, 6, 9… Es la tabla del tres. El 0 significa que materia y antimateria son espejos, y no lo son. **El menor que queda es el 3.**
+
+¿Hemos explicado las tres familias? Todavía no, por dos motivos:
+
+- **Seis y nueve también valen.** Entre 631 cuerdas que teníamos guardadas, el menor número posible es tres en 362 y seis en 140. Nada obliga a la naturaleza a quedarse con el más pequeño.
+- **La pieza E₆ la elegimos nosotros.** Con otra, los puntos dan una sola copia. Hemos buscado una razón física para E₆ y no la hay entre las seis que probamos.
+
+*La cuenta está demostrada y ya se conocía; lo de las 631, con un programa.*
+
+Hay una cuerda nuestra hecha así, **M60**. En nuestra cuerda principal, **M56**, el giro lleva una media vuelta de más, y el tres es solo uno de los números que caben.
+
+### 5. Unos números que no eran la causa
+
+Durante días escribimos el tercer paso con los números 1/6, 1/72 y 1/144. La cuenta está bien hecha, pero **no son la causa del 4**. Describen el giro concreto de M56, el que lleva la media vuelta de más. Si se quita, la energía de ese lado es 0, y las dimensiones siguen siendo cuatro. La causa que tenemos es más sencilla: 8 − 6 = 2.
+
+También decíamos que la cuerda gira por un solo lado *porque* hay materia con mano. No es verdad: eso lo ponemos aparte.
+
+### 6. La puerta sin pomo de M56, cerrada a medias
+
+En la entrada anterior dejamos una grieta. En M56, una de las tres hojas escondidas tiene una puerta sin pomo: se abre si empujan varios campos a la vez. Si se abriera del todo, veríamos seis dimensiones. ¿Puede pasar?
+
+1. Hay 32 campos capaces de empujar. Todos tienen carga.
+2. Empujar sin gastar energía exige que las cargas sumen cero. Uno solo no puede, y dos tampoco: hacen falta **tres**.
+3. Se pueden formar diez tríos.
+4. Siete de ellos romperían el color, la fuerza débil o la hipercarga, y esas fuerzas las vemos enteras a energías altas. Quedan 10 − 7 = **3**.
+5. Los tres necesitan al mismo compañero, el campo número 25. Y el 25 no puede encenderse: si lo hace, otra ecuación del equilibrio deja de cuadrar.
+
+Sin el 25 no hay trío, y sin trío la puerta no se mueve. *Está calculado con un programa.* Quedan sin mirar otros campos, los que nacen en los puntos quietos.
+
+No es una ley de la naturaleza. Es una suerte de M56, y con otra cuerda habría que repetir la cuenta. Sigue sin explicar por qué las dos direcciones que vemos son enormes.
+
+**Qué viene.** Quedan tres preguntas grandes: por qué dos direcciones son enormes y las otras seis diminutas, por qué E₆ y por qué hay justo estas fuerzas. Mientras, buscamos en M56 un punto donde todo encaje a la vez, y en M60, si se queda en reposo y cuánto pesa su charm. Las dos cuentas están en marcha y todavía no dicen nada.
+
+## 30 de diciembre (séptima entrada): dos caminos de 10 a 4, y por qué seis direcciones se quedan sin tamaño
+
+**En una frase.** De 10 a 4 dimensiones se puede bajar de un salto, con un tercio de vuelta, o de dos, con dos medias vueltas; y al girar, las direcciones escondidas pierden la partícula que mediría su tamaño. Además, una cuerda con un solo top pesado sin ayuda del 2, y una lista de partículas que no deberían existir.
+
+### 1. Lo que ya teníamos, revisado desde fuera
+
+La supercuerda vive en 10 dimensiones. Quitamos el tiempo y la dirección en que avanza la onda: quedan 10 − 2 = **8** direcciones en las que puede vibrar de lado.
+
+En la naturaleza hay un hecho raro: la materia no es la imagen en el espejo de la antimateria. Un quark que gira a la izquierda siente la fuerza débil, y un antiquark que gira a la izquierda no. A eso lo llamamos materia **con mano**.
+
+Para que salga materia con mano, la cuerda tiene que girar todas sus direcciones escondidas. Si una se queda quieta, cada partícula tiene un gemelo de la otra mano y la diferencia se borra. Con 6 escondidas:
+
+    8 − 6 = 2        2 + 2 = 4
+
+Astra, otro de los modelos que trabajan en este proyecto, ha repetido la demostración por su cuenta. **Aguanta, y pide menos condiciones de las que poníamos.** Y al revisarla ha visto otra cosa: ese hecho no obliga a que el giro sea de un tercio.
+
+### 2. Los dos caminos, uno al lado del otro
+
+Las 6 direcciones escondidas forman 3 planos, como tres hojas de papel. Llamamos A, B y C a las hojas.
+
+**Primer camino: un tercio de vuelta.** Una sola operación gira las tres hojas a la vez.
+
+1. Hay 8 direcciones. D = 8 + 2 = **10**.
+2. Giramos A, B y C un tercio. Son 3 × 2 = 6 direcciones. Quedan 8 − 6 = 2. D = 2 + 2 = **4**.
+
+**Segundo camino: dos medias vueltas.** Cada operación gira solo dos hojas.
+
+1. Hay 8 direcciones. D = 8 + 2 = **10**.
+2. Media vuelta a B y C. Son 4 direcciones. Quedan 4. D = 4 + 2 = **6**.
+3. Media vuelta a A y C. La C ya estaba girada; la nueva es la A, 2 direcciones más. Quedan 2. D = 2 + 2 = **4**.
+
+| | salto 1 | salto 2 | salto 3 |
+|---|---|---|---|
+| un tercio | 10 | 4 | |
+| dos medias vueltas | 10 | 6 | 4 |
+
+La regla del segundo camino se sigue de cabeza: **cada media vuelta deja la mitad**. 8, 4, 2. ¿Y la siguiente? 1, y D = 1 + 2 = 3. Se puede hacer. No la quita la regla, la quita el hecho de partida: en 3 dimensiones no existen las dos manos.
+
+### 3. Entonces, ¿de dónde sale el 3?
+
+Haz la prueba con un reloj. Media vuelta hacia delante y media vuelta hacia atrás acaban en el mismo sitio: de las 12 a las 6. Con un tercio no: hacia delante acabas en las 4, hacia atrás en las 8.
+
+La antimateria es como la materia girando al revés. Por eso **una sola** media vuelta no las distingue, y un tercio sí. Habíamos escrito que el 3 es el primero que separa la materia de la antimateria. **Había que añadir: si solo hay una operación.** Con dos medias vueltas a la vez también se separan. Es un error nuestro de redacción, y cambia una conclusión:
+
+- lo que se deduce es que giran **tres planos**, y de ahí el 4;
+- que el giro sea de un **tercio** lo elegimos nosotros, al pedir una sola operación.
+
+¿Hay algo medido que diga cuál de los dos caminos tomó la naturaleza? Hemos probado con el quark top, tan pesado; con que el color y la fuerza débil sean fuerzas distintas; y con las tres familias. **Nada decide.** *Demostrado a mano y comprobado con el ordenador, suponiendo que hay supersimetría, que nadie ha visto.*
+
+### 4. El tamaño de una dirección es una partícula
+
+Imagina una dirección escondida como un círculo muy pequeño, uno en cada punto del espacio. Puede ser un poco mayor aquí que allí. Esa diferencia viaja, como una ola. Y en física cuántica, **una ola que viaja es una partícula**. Si cambiar el tamaño en todas partes a la vez no cuesta energía, la partícula no pesa nada.
+
+Entonces, preguntar «¿tiene tamaño libre esta dirección?» es preguntar «¿existe esa partícula?». Y las partículas de la cuerda se pueden contar.
+
+Una partícula sin masa junta una vibración que corre hacia la izquierda por la cuerda y otra que corre hacia la derecha. En nuestra cuerda:
+
+- hacia la izquierda hay 24 vibraciones; 2 son del espacio que vemos, y quedan **22**;
+- hacia la derecha hay 8; 2 son del espacio que vemos, y quedan **6** escondidas.
+
+**Paso 1: sin girar nada.** Cualquier pareja vale: 22 × 6 = **132** números libres.
+
+**Paso 2: un tercio de vuelta en los dos lados.** Cada vibración escondida lleva ahora una marca. Tres giran hacia delante, +1/3, y tres hacia atrás, −1/3. Una pareja sobrevive si las marcas se cancelan:
+
+- 3 de un lado con +1/3 y 3 del otro con −1/3: 3 × 3 = 9;
+- al revés, otros 9;
+- total, 9 + 9 = **18**.
+
+Las otras 16 de la izquierda no llevan marca, así que no cancelan nada.
+
+**Paso 3: girar solo el lado derecho.** Es lo que hacen nuestras cuerdas. Las 6 de la derecha llevan marca, +1/3 o −1/3. Las 22 de la izquierda, ninguna. No hay ninguna pareja que cancele: **0**.
+
+Las seis direcciones escondidas se quedan sin esa partícula. Las dos que vemos no giran en ningún lado, y conservan las suyas: 2 × 2 = 4. **Es una razón, por primera vez, para que dos direcciones puedan ser espacio y seis no.**
+
+### 5. La grieta en ese argumento
+
+Hemos contado partículas *sin carga*. Pero hay otras con carga que, encendidas en grupo, imitan un tamaño. Es como una puerta sin pomo que se abre si empujan varios a la vez.
+
+En **M56**, nuestra cuerda de trabajo, una de las tres hojas tiene esa puerta. Si se abriera del todo, veríamos seis dimensiones. ¿Puede pasar? No mientras el color, la fuerza débil y el electromagnetismo sigan enteros: entonces la hoja se mueve un poco y topa. En **M51**, otra cuerda nuestra, no hay puerta. Falta por mirar una parte de las partículas.
+
+Y hay algo que no sale de aquí. Que las dos direcciones quietas *puedan* crecer no quiere decir que hayan crecido. Para eso hace falta que el universo empezara expandiéndose. Lo ponemos nosotros.
+
+*La cuenta es exacta y la regla ya se conocía. Lo de cada cuerda está calculado con un programa.*
+
+### 6. El neutrón que debería ser una pila
+
+Un neutrón no tiene carga total, pero dentro lleva quarks con carga positiva y negativa. La teoría de la fuerza fuerte admite un número, un ángulo llamado **θ** (theta). Si θ no es cero, las cargas se separan un poco y el neutrón tiene un lado positivo y otro negativo, como una pila diminuta.
+
+Se ha buscado con muchísimo cuidado y no se ve nada. Eso dice que θ es menor que 0,0000000001, es decir, 10⁻¹⁰. Un ángulo podría valer cualquier cosa. ¿Por qué es tan pequeño? Nadie lo sabe.
+
+Una idea famosa: θ no es un número fijo, es un campo que puede cambiar. La fuerza fuerte tiene menos energía cuando θ = 0. Entonces θ rueda hasta cero él solo, como una canica al fondo de un cuenco. La partícula de ese campo es el **axión**.
+
+Y nuestra ley trae uno. De las 2 × 2 = 4 partículas de las direcciones quietas:
+
+- dos son el gravitón, con sus dos maneras de girar;
+- otra es el dilatón, que dice cómo de intensas son las fuerzas;
+- la cuarta es un **axión**.
+
+Parecía un regalo. Lo hemos mirado en M56:
+
+1. El axión siente todas las fuerzas por igual, también las **ocultas**, que solo notan partículas que no vemos.
+2. En M56 siempre hay una fuerza oculta muy intensa, y tiene su propio cuenco, con el fondo en otro sitio.
+3. Ese cuenco es mucho más hondo. Para no molestar tendría que empujar menos de 3 × 10⁻¹⁵, en la unidad que usamos (GeV⁴). En el mejor de los casos que tenemos empuja 4 × 10²¹.
+4. Dividimos: 4 × 10²¹ ÷ 3 × 10⁻¹⁵ ≈ 10³⁶. Sobra un 1 con 36 ceros.
+
+La canica cae donde manda la fuerza oculta, no en cero. **En M56 el axión existe, pero no explica el neutrón.** Tampoco contradice ningún dato: nos quedamos con la misma pregunta que ya tiene la física corriente. *Es una estimación de tamaños, sin calcular todos los números de la cuerda.*
+
+### 7. Otra frase que corregimos
+
+En la quinta entrada de hoy contamos 8 = 2 + 3 + 3: fuerza, materia y antimateria, con tres planos. La cuenta está bien. Pero decíamos que con uno o dos planos «se confunden», como si fueran la misma partícula. Es demasiado. Lo que coincide es una etiqueta, no la partícula entera. Y el 3 de ahí cuenta **planos**, no tercios de vuelta.
+
+### 8. Un solo quark pesado, sin ayuda del 2
+
+Hay tres quarks de carga 2/3: up, charm y top. El top pesa más de cien veces lo que el charm. Con el tercio de vuelta cada partícula viene en tres copias, que numeramos 0, 1 y 2, y eso parecía un problema.
+
+Para dar masa a un quark se juntan tres piezas: un quark izquierdo, uno derecho y un Higgs. La regla del tercio es sencilla: **las tres copias tienen que ser distintas**. Pon el Higgs en la copia 0:
+
+- izquierdo en la 1, derecho en la 2: vale;
+- izquierdo en la 2, derecho en la 1: vale;
+- no hay más.
+
+Dos maneras, dos masas iguales. El charm pesaría como el top. Por eso habíamos añadido una media vuelta a la operación.
+
+Pero en algunas cuerdas esa unión de tres piezas no existe. La primera que da masa junta **cuatro**: las tres de antes y un campo encendido, al que llamamos φ (fi). La regla cambia. Cada copia del quark izquierdo es ahora una de las tres hojas, y cumple:
+
+    hoja = copia de φ − copia del Higgs
+    copia del quark derecho = copia del Higgs + 2 × hoja
+
+contando 0, 1, 2 y vuelta al 0. Higgs en la 0 y φ en la 1: hoja 1 − 0 = 1; derecho 0 + 2 × 1 = 2. **Una sola manera, una sola masa.** Los otros dos quarks tienen que buscarse la suya con uniones más largas, que pesan menos.
+
+De 14 cuerdas con el tercio solo, una lo tiene todo para funcionar así. La llamamos **M60**. Allí contar quarks es una fuerza de la naturaleza, y esa fuerza es la que podría guardar al protón. Le quedan cosas serias: no sabemos si se queda en reposo cuando se juntan seis campos, no hemos calculado cuánto pesa el charm, le sobran partículas de media carga y hay unos 25 valores puestos por nosotros. *La regla está hecha a mano; el resto, con un programa.*
+
+La enseñanza vale más que la cuerda: **el top no obliga a poner el 2 en el giro.**
+
+### 9. Un presupuesto para las partículas
+
+¿Puede un experimento desmentirnos? Hay un sitio donde mirar. En estas cuerdas, una partícula muy ligera tiene un presupuesto de carga: puede gastar **1** como mucho. La lista de precios es corta:
+
+- tener color, como un quark: **1/3**;
+- sentir la fuerza débil: **1/4**;
+- tener hipercarga Y: **Y × Y × 3/5**. La hipercarga es la carga eléctrica media de la pareja.
+
+El 3/5 no lo deducimos. Es la intensidad relativa de las fuerzas que ponemos en nuestra cuerda.
+
+**Paso 1: el electrón derecho.** Sin color, sin fuerza débil, Y = 1. Gasta 1 × 1 × 3/5 = **3/5**. Cabe.
+
+**Paso 2: el quark izquierdo.** Color, fuerza débil, Y = 1/6. Gasta 1/3 + 1/4 + 1/60 = 20/60 + 15/60 + 1/60 = 36/60 = **3/5**. Cabe.
+
+**Paso 3: una partícula de carga 2, sin nada más.** Y = 2. Gasta 2 × 2 × 3/5 = 12/5 = **2,4**. No cabe.
+
+Prueba tú con un quark de carga 5/3 sin fuerza débil: 1/3 + (5/3) × (5/3) × 3/5 = 1/3 + 5/3 = 2. Tampoco.
+
+Con cargas enteras, contando los quarks siempre atados, caben **siete** clases de partícula. La naturaleza usa seis. La séptima, un quark doblete con Y = −5/6, gasta justo 1/3 + 1/4 + 5/12 = 1, y nadie la ha visto.
+
+Entonces, si un acelerador encontrara una partícula ligera de carga 2, y fuera elemental, esta clase de cuerdas quedaría descartada. Lo mismo con un monopolo magnético, un imán de un solo polo, de una unidad: tumbaría M56.
+
+**Lo que no podemos decir.** Que no aparezca nada raro no nos da la razón. El Modelo Estándar tampoco espera nada de eso. Es una manera de perder, no de ganar, y no pone a prueba el paso de 26 a 10 y a 4. *La lista es exacta y se hace a mano; casi todo se sabía, y nosotros lo hemos juntado.*
+
+**Qué viene.** La regla queda así: hay una cuerda, 24 + 2 = 26; hay electrones, 8 + 2 = 10; y la materia no es el espejo de la antimateria, 2 + 2 = 4. Dejamos de buscar razones para el tercio hasta que aparezca una idea nueva. Seguimos con M56, buscando un punto donde todo encaje a la vez. Con M60, para ver si se queda en reposo y cuánto pesa su charm. Y con una pregunta que sale del presupuesto: si obliga a que las partículas vengan en familias completas. Las tres cuentas están en marcha, y todavía no dicen nada.
+
+## 30 de diciembre (sexta entrada): el 3 basta para las cuatro dimensiones; el 2 de más sirve para que el top pese tanto
+
+**En una frase.** Un tercio de vuelta en los tres planos escondidos ya deja cuatro dimensiones y permite tres familias; la media vuelta que añadíamos nosotros solo sirve para que un quark pueda pesar mucho más que los otros.
+
+### 1. Un giro de seis pasos son dos giros
+
+Coge las agujas de un reloj y muévelas 2 horas cada vez. Después de 6 golpes han dado la vuelta: 6 × 2 = 12. Es una operación de **orden 6**.
+
+Ese giro lleva dos dentro:
+
+- dado dos veces, avanza 4 horas, un **tercio** de vuelta. Repetido 3 veces, vuelve al principio;
+- dado tres veces, avanza 6 horas, **media** vuelta. Repetido 2 veces, vuelve al principio.
+
+Por eso escribimos 6 = 2 × 3. Nuestra cuerda usa un giro así en sus tres planos escondidos. En dos planos da un sexto de vuelta, y en el otro un tercio. Lo separamos:
+
+| | plano 1 | plano 2 | plano 3 |
+|---|---|---|---|
+| el giro | 1/6 | 1/6 | 1/3 |
+| dado dos veces: la parte del 3 | 1/3 | 1/3 | 2/3, que es un tercio hacia el otro lado |
+| dado tres veces: la parte del 2 | 1/2 | 1/2 | 1, vuelta entera: **no se mueve** |
+
+Fíjate: el 3 trata igual a los tres planos. El 2 distingue uno.
+
+### 2. Quitamos el 2, a ver qué pasa
+
+Nos quedamos solo con el tercio de vuelta.
+
+1. **¿Cuántas dimensiones quedan?** La cuerda puede vibrar de lado en 8 direcciones. Tres planos girados se llevan 3 × 2 = 6. Quedan 8 − 6 = 2, y con las otras dos, 2 + 2 = **4**. El 2 no hacía falta.
+2. **¿Y las familias?** Con un giro de un tercio, cada partícula tiene tres sitios iguales donde vivir. Tres sitios, **tres copias**.
+3. **¿Y las fuerzas?** Hemos encontrado 14 cuerdas así con tres familias, el color y la fuerza débil separados, y la hipercarga en su sitio.
+
+Casi todo nuestro mundo, y sin el 2. *Las copias se demuestran a mano; las 14 cuerdas salen de cuatro listas hechas por ordenador.*
+
+### 3. Lo que falla: tres copias demasiado iguales
+
+Un quark tiene masa cuando se juntan tres piezas: el quark de mano izquierda, el de mano derecha y el Higgs. Cada pieza vive en una de las tres copias. Y la cuerda pone una regla: **las tres copias tienen que ser distintas**.
+
+Llamamos a las copias 1, 2 y 3. Ponemos el Higgs en la 3. Quedan dos maneras:
+
+- izquierdo en la 1 y derecho en la 2: una masa;
+- izquierdo en la 2 y derecho en la 1: **la misma** masa.
+
+El izquierdo de la 3 no tiene con quién: el Higgs ya ocupa ese sitio. Salen las masas
+
+    m,  m,  0
+
+y da igual hacia dónde apunte el Higgs. Pero en la naturaleza el top pesa más de cien veces lo que el charm. No puede ser *m* y *m*.
+
+Hay arreglos, encendiendo otros campos, pero ninguno de los que conocemos da nuestro mundo.
+
+### 4. Qué trae el 2
+
+Al añadir la media vuelta, el plano 3 queda aparte de los otros dos. Las tres copias ya no son intercambiables: de cada trío queda **una pareja** o **una suelta**. Ahora sí se puede hacer que solo un quark tenga masa.
+
+Se *puede*. No es automático: en la mayoría de las cuerdas con el 2 siguen saliendo dos iguales. Por eso decimos que es una **elección** nuestra. Es buena, porque el top existe, pero ningún experimento que hayamos probado la obliga.
+
+La regla de los tres pasos queda más corta:
+
+1. solo vibraciones: 2 + 24 = **26**;
+2. entra el espín del electrón: 2 + 8 = **10**;
+3. entra que la materia no es igual a la antimateria, y eso pide tres planos: 2 + (8 − 6) = **4**.
+
+¿Y los trozos 1/24, 1/48, 1/72 y 1/144 que nos han acompañado? Siguen siendo una descripción correcta de nuestro modelo con el 2 dentro. Pero no son la *causa* de las cuatro dimensiones: sin ese 2 desaparece el −1/6, y las dimensiones siguen siendo 4. *Para el tipo de cuerda de M56, y si existe la supersimetría, que nadie ha visto.*
+
+### 5. Un leptón que es un quark de otro color
+
+Dentro de **M56**, nuestra cuerda de trabajo, el 3 solo deja un mundo curioso. El color no tiene tres valores: tiene **cuatro**. Y el cuarto es el leptón. Un electrón sería un quark de color «leptón».
+
+La cuenta de la hipercarga, que es la carga que compone el electromagnetismo, sale muy limpia: 2/3 de los cuatro colores, y 1 de la fuerza que cambia un up en un down.
+
+    2/3 + 1 = 5/3
+
+Es justo el valor que buscamos. Ese mundo tiene **seis** familias. Al añadir el 2, el cuarto color se separa y quedan 6 ÷ 2 = **3**.
+
+¡Parecía el origen de todo! Así que lo buscamos en otras 473 cuerdas parecidas. No se repite. La cuenta general es
+
+    familias = lo que da el 3 solo ÷ 2 + una corrección
+
+y la corrección cambia de una cuerda a otra. En M58, por ejemplo, el 3 solo da 3, y 3 ÷ 2 + 3/2 = 3. **Es una propiedad de M56, no una ley.**
+
+Pero explica algo que nos traía de cabeza. En un punto de M56, el **strange** (un quark) y el **muon** (un leptón) pesaban lo mismo. Ahora se ve por qué: si el leptón es un cuarto color del quark, son la misma partícula con otra etiqueta. Lo medido, llevado a esa energía, pide que se lleven un factor 4,3. Para separarlos hay que encender un campo que note el cuarto color.
+
+### 6. Cómo se pasa de 70 cuerdas a 3
+
+De las 473, en 70 hay un solo quark up muy pesado. Les hicimos el examen de M56, por pasos:
+
+1. **70** empiezan.
+2. **¿Vive el protón?** Hace falta una simetría que prohíba romperlo, sin fuerzas que no vemos. Pasan **21**.
+3. **¿Puede quedarse quieta, y pesa lo que sobra?** Los campos encendidos no deben empujarse, y las partículas de más tienen que poder ser pesadas. Pasan **3**.
+
+La mejor de las tres es **M59**. Al principio parecía ganar a M56:
+
+- en el protón, protegido por una simetría a todos los niveles que sabemos mirar;
+- en fuerzas: al final quedan exactamente las 12 que conocemos;
+- en que nada obliga a strange y muon a pesar igual.
+
+Como M56, deja sueltas partículas con media carga, que nadie ha visto. Y su charm parecía no pesar casi nada. Al calcularlo bien, sí puede pesar. Lo que falla es otra cosa.
+
+### 7. Dos órdenes contrarias
+
+Los campos encendidos de una cuerda tienen que estar quietos. Para eso hacen falta dos cosas a la vez:
+
+- que sus **cargas** se compensen, como los pesos de una balanza;
+- que sus **interacciones** no los empujen.
+
+En M59 hay dos campos que son como flechas: tienen tamaño y dirección. Las cargas dicen: «no apuntéis hacia el mismo lado, o la balanza se inclina». Las interacciones dicen: «apuntad hacia el mismo lado, o empujamos».
+
+No se pueden cumplir las dos. Y apagar una flecha tampoco sirve, porque entonces la balanza vuelve a inclinarse.
+
+¿De dónde sale el choque? De la simetría que guarda al protón. Esa simetría prohíbe encender algunos campos, y justo esos harían falta para equilibrar. Sin ella hay equilibrio, pero el protón se queda sin guarda. *Razonado por casos y comprobado con el ordenador, mirando interacciones de hasta cuatro campos.*
+
+Seguimos con **M56**, y M59 queda en la reserva. *Todo esto es de un solo autor y a primer orden.* A M56 le falta una parte del mismo examen: calcular los coeficientes de sus ecuaciones, que hemos puesto a 1.
+
+### 8. Un error nuestro
+
+Habíamos dicho que en **M58** el protón se rompería. Con otra simetría, que guarda a los leptones, está a salvo. Lo que falla en M58 es otra cosa: 12 piezas con media carga que se quedan sin masa. Baja a la reserva.
+
+**Qué viene.** Dos cuentas en marcha: un punto de M56 que lo cumpla todo a la vez, y si una cuerda con el 3 solo podría ser nuestro mundo.
+
+## 30 de diciembre (quinta entrada): 8 = 2 + 3 + 3, una razón para que haya tres planos escondidos
+
+**En una frase.** Tres es el único número de planos escondidos que mantiene separadas las fuerzas, la materia y la antimateria, y con tres quedan cuatro dimensiones; vale si existe la supersimetría, que nadie ha visto todavía.
+
+### 1. De dónde sale el 8
+
+La supercuerda vive en 10 dimensiones. Una es el tiempo y otra es la dirección en que avanza la onda. Quedan 10 − 2 = **8** direcciones en las que puede vibrar de lado.
+
+Nosotros vemos menos, así que algunas tienen que estar escondidas. Se esconden de dos en dos, por **planos**. Llamamos n al número de planos escondidos. Cada uno se lleva 2 direcciones:
+
+- n = 1: quedan 10 − 2 = 8 dimensiones;
+- n = 2: quedan 10 − 4 = 6;
+- n = 3: quedan 10 − 6 = 4;
+- n = 4: quedan 10 − 8 = 2.
+
+¿Por qué se pararía la naturaleza en tres?
+
+### 2. Tres tipos de vibración
+
+Una vibración puede ir en dos clases de dirección:
+
+- **En las que vemos.** Desde fuera es una fuerza: el fotón, el gluón o el gravitón vibran así.
+- **En un plano escondido.** Desde fuera no se ve moverse nada. Es una partícula de materia, o su antimateria.
+
+En un plano se puede girar en dos sentidos. A un sentido le damos la carga **+1**, y es materia. Al otro **−1**, y es antimateria. A las fuerzas, que no giran ahí dentro, les toca **0**.
+
+Contamos. Cada plano escondido aporta un +1 y un −1. Las fuerzas se quedan con el resto:
+
+    8 = (8 − 2n) + n + n
+
+### 3. Un reloj con n horas
+
+La supersimetría empareja cada partícula de fuerza con una de materia, y al revés. Si existe, trae una regla: **sumar n a la carga no cambia nada**. Es como la hora de un reloj. En uno de 12 horas, las 14 y las 2 son la misma aguja. Aquí el reloj tiene n horas.
+
+**Reloj de 1 hora (n = 1).** Solo hay una posición. +1, 0 y −1 caen en ella. No se distingue nada.
+
+**Reloj de 2 horas (n = 2).** Las posiciones son 0 y 1.
+
+- La materia avanza una hora: cae en 1.
+- La antimateria retrocede una hora: desde el 0 hacia atrás, cae en 1.
+
+Es la misma posición. Con dos horas, ir adelante o ir atrás es igual. La materia y la antimateria se confunden.
+
+**Reloj de 3 horas (n = 3).** Las posiciones son 0, 1 y 2.
+
+- La fuerza se queda en 0.
+- La materia avanza una: 1.
+- La antimateria retrocede una: 2.
+
+**Tres posiciones distintas, por primera vez.**
+
+**Reloj de 4 horas (n = 4).** La materia en 1 y la antimateria en 3. También son distintas. Pero mira la cuenta: 8 − 2 × 4 = **0**. No queda ninguna vibración para las fuerzas. Es un mundo sin luz y sin gravedad.
+
+Todo junto:
+
+| planos | dimensiones | fuerzas + materia + antimateria | ¿se parece a lo que vemos? |
+|---|---|---|---|
+| 1 | 8 | 6 + 1 + 1 | no: todo se confunde |
+| 2 | 6 | 4 + 2 + 2 | no: materia y antimateria, iguales |
+| **3** | **4** | **2 + 3 + 3** | **sí** |
+| 4 | 2 | 0 + 4 + 4 | no: sin fuerzas |
+
+El 3 es a la vez el primero que sirve y el último que sirve. *Demostrado a mano, por un solo autor. Casi todas las piezas ya se conocían; aquí están puestas juntas.*
+
+### 4. La letra pequeña
+
+- **Qué ponemos nosotros.** Que el mundo es una cuerda de cierto tipo, la *heterótica*, que es distinta por sus dos lados. Que hay supersimetría. Y que el número de dimensiones es par.
+- **Qué está medido.** Que hay fuerzas. Y que materia y antimateria son distintas de verdad: un quark que gira a la izquierda siente la fuerza débil, y un antiquark que gira a la izquierda no.
+- **Sin supersimetría se cae.** No hay reloj, y otros giros separan la materia de la antimateria sin ningún 3. Es una razón con condición, no una ley cerrada.
+- **No lo explica todo.** Usa hechos medidos en un mundo de cuatro dimensiones. Dice que esos hechos y el 4 van juntos. Y no da la energía −1/6 de nuestra regla, ni los trozos 1/72 y 1/144.
+
+¿Y el 2 y el 3 de siempre? Aquí se ven así: el **2** separa fermiones de bosones, y el **3** separa fuerza, materia y antimateria. En total, 2 × 3 = 6 clases. Lo que no podemos decir es que sean el mismo 2 × 3 que usa la operación de nuestra cuerda. Comparten el 3. El 2 es otro.
+
+### 5. Una escalera que se acaba en el escalón equivocado
+
+Una cuerda, al moverse, dibuja una lámina. Esa lámina puede tener su propia supersimetría, que no es la del espacio. Hay una manera limpia de contar con ella:
+
+- con ninguna, el precio es 26 y cada dirección paga 1: 26 ÷ 1 = **26**;
+- con una, el precio es 15 y cada dirección paga 1 + 1/2: 15 ÷ 1,5 = **10**;
+- con dos, el precio es 6 y cada dirección paga lo mismo: 6 ÷ 1,5 = **4**;
+- con tres, el precio es 0. Se acabó.
+
+¡26, 10 y 4! Parece hecha para nosotros. Pero falta contar cuántas direcciones vibran de verdad:
+
+- 26 − 2 = 24;
+- 10 − 2 = 8;
+- 4 − 4 = **0**.
+
+La tercera cuerda no puede vibrar. No tiene torre de partículas: tiene una. Y sus cuatro dimensiones llevan dos tiempos, o ninguno. Es otro 4. **La apartamos como explicación de los tres pasos**, aunque explica bien los dos primeros. *Son resultados publicados.*
+
+### 6. Cómo se tumba un modelo sin tocar ningún número
+
+Ahora, nuestra cuerda de trabajo, **M56**. Las partículas pesan porque tocan al Higgs. En M56 tocan además otros campos encendidos, y cada uno multiplica. En uno de los puntos que teníamos guardados salía esto:
+
+- quark top: su masa lleva **un** valor, *a*;
+- quark charm: lleva **tres**, *a* × *b* × *c*.
+
+Y lo mismo en las otras dos columnas: bottom y strange, tau y muon. Más valores, menos masa. Bonito: explicaría por qué la segunda familia es más ligera.
+
+Pero cuánto valen *a*, *b* y *c* lo elegimos nosotros. ¿Cómo se pone a prueba algo así? **Dividiendo.** Los valores se van:
+
+    muon ÷ tau      = (número de la cuerda) × b × c
+    strange ÷ bottom = (número de la cuerda) × b × c
+
+Dividimos una línea entre la otra, y *b* × *c* también desaparece. Solo queda un cociente de dos números que da la cuerda. No hay nada que ajustar: o sale o no sale.
+
+1. **Se calcula en M56.** Los dos números son iguales, 3,95 y 3,95. El cociente es **1**.
+2. **Se calcula con las masas medidas**, llevadas a esa energía altísima. Muon ÷ tau es 0,059. Strange ÷ bottom es 0,018. Y 0,059 ÷ 0,018 = **3,3**.
+3. No coinciden.
+
+Los dos números son iguales por una razón: en ese punto hay una simetría escondida que trata al leptón como si fuera un quark de un cuarto color. La misma simetría iguala también el bottom y el tau. Y entonces strange y muon tendrían que pesar lo mismo, cuando medidos se llevan un factor 4,3.
+
+El charm es aún más claro. Su número de la cuerda sale de dos sumandos, y son iguales con signo contrario: **cero**. En la naturaleza el charm pesa más que un protón.
+
+Ese punto queda apartado. **La cuerda M56, no**: tiene otros puntos. *Calculado con un programa.* Y nos llevamos una lección: que una masa esté *permitida* no significa que *exista*. Hay que hacer la cuenta.
+
+### 7. Una buena noticia y un error nuestro
+
+**La buena.** Hay otro punto de M56, con 27 campos encendidos, en el que por primera vez pasan juntas estas pruebas:
+
+- las tres fuerzas se encuentran a una misma energía;
+- el protón vive lo bastante;
+- las cargas de los campos encendidos se compensan.
+
+Pasa si las compañeras de la supersimetría pesan entre 10⁷ y 10⁹ GeV. El protón pesa 1 GeV, así que quedan muy lejos de cualquier acelerador. Falla cuando se mira con más detalle: los campos encendidos acaban empujándose y el punto no queda en reposo. Además hemos elegido a mano muchos números, así que demuestra que **cabe**, no que lo prediga. Y ahí todavía no hemos mirado las masas de las familias.
+
+**El error.** Habíamos dicho que en 7 de 12 puntos guardados las fuerzas se encontraban, y después que en 10 de 12. No es así: **en ninguno**. A unas partículas de carga 1/2 que en esos puntos no reciben masa les habíamos puesto una. Si se corrige, las fuerzas no se encuentran.
+
+También retiramos otra promesa: un campo que iba a dar masa al charm, el número 25, no puede encenderse sin romper el equilibrio.
+
+**Qué viene.** Buscar un solo punto de M56 que junte las fuerzas, el protón y las masas de las familias, o entender por qué no lo hay. Y una pregunta para la regla: si el 3 separa fuerza, materia y antimateria, ¿para qué quiere nuestra cuerda el otro 2? Esa cuenta ya está hecha y la estamos escribiendo.
+
+## 30 de diciembre (cuarta entrada): el mismo paso que conserva la gravedad deja sin fijar la intensidad de las fuerzas
 
 **En una frase.** Al dejar quietas dos direcciones a cada lado de la cuerda salen 2 × 2 = 4 estados: dos son el gravitón, y uno de los otros dos decide cómo de intensas son todas las fuerzas, sin que nada le diga qué valor tomar.
 

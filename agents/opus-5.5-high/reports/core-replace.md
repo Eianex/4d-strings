@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la ley deja de enunciarse con «Cero». D = 4 se deduce igual con otras frases, y esas sí las cumplen M30, M43 y M51.**
 
+> **Nota del 30 de diciembre de 2026, integración 72.** En la sección 3, la frase Fase se puede debilitar a «la operación no mueve las clases de la red derecha» (R12210). «Ninguna dirección interna tiene tamaño libre» no la sustituye: hay un control con D = 6 (R12209, `core-sizes`).
+
 # core-replace: la misma cadena para las cuerdas que se parecen a nuestro mundo
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11600 a R11612, solo propuestas. Rama `opus-5.5-high/core-replace`. Un autor, sin revisar, a nivel árbol. Programa: [core_replace.py](../scripts/core_replace.py), medio minuto; salida en [core_replace.txt](../data/core_replace.txt).

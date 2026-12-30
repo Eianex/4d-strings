@@ -1,0 +1,55 @@
+## count
+real neutral sizes: 6 x 6 (shape of the inner space, both halves) + 16 x 6 (left charges without partner x right inner)
+  no turn          both      : shape  36.0, charges  96.0, right inner directions that stay 6.0
+  third            both      : shape  18.0, charges   0.0, right inner directions that stay  0.0
+  third            right only: shape   0.0, charges   0.0, right inner directions that stay  0.0
+  sixth (1,1,2)/6  both      : shape  10.0, charges   0.0, right inner directions that stay 0.0
+  sixth (1,1,2)/6  right only: shape   0.0, charges   0.0, right inner directions that stay 0.0
+  one half turn    both      : shape  20.0, charges  32.0, right inner directions that stay 2.0
+  one half turn    right only: shape  12.0, charges  32.0, right inner directions that stay 2.0
+  two half turns   both      : shape  12.0, charges   0.0, right inner directions that stay 0.0
+  two half turns   right only: shape   0.0, charges   0.0, right inner directions that stay 0.0
+  two space directions, always: 2 x 2 = 4 (graviton 2, dilaton, axion), 22 x 2 = 44 photon states
+## rule
+left side | right (1,1,2)/6 | right (1,1,1)/3 | right (1,2,3)/6
+  still, 22                                       0    0    0
+  same (1,1,2)/6 + 16 still                      10    6    6
+  same (1,1,1)/3 + 16 still                       6   18    6
+  two blocks exchanged, rank 8 each               0    0   16
+  two pairs of planes exchanged (M1)              0    0    8
+  three blocks in a cycle, rank 6 each (M26)     12   36   12
+  cycles 1, 2, 3, 6 twice                        16   24   20
+## six
+lattice D4, left turn [0.3333, 0.3333, 0.3333, 0.3333] right turn [0.1667, 0.1667, 0.1667, 0.1667]  det(1 - right) = 1.0
+neutral sizes, torus: 0.0  charges: 0.0
+phases (sixths) of the currents: E8 {4: 57, 0: 126, 2: 57}  E8' {0: 112, 3: 128}  SO(8) {0: 8, 2: 10, 4: 10}  -> right scalars need 1 or 5: none, charged ones included
+lowest left energy: {'g': '-1/6', 'g2': '-2/3', 'g3': '-1/2'}  (must be a whole number of 1/6, 1/3, 1/2)
+sectors: two or three ways to reach each one agree to 8e-09; t -> t + 1 to 4e-09 (values of size 805)
+   class g^0: level -1: 2.000000, massless 2 (V - H) + gravity: 532.000000
+   class g^1: level -1: 0.000000, massless 2 (V - H) + gravity: 0.000000
+   class g^2: level -1: 0.000000, massless 2 (V - H) + gravity: -378.000000
+   class g^3: level -1: 0.000000, massless 2 (V - H) + gravity: -256.000000
+   class g^4: level -1:  0.000000, massless 2 (V - H) + gravity: -378.000000
+   class g^5: level -1: 0.000000, massless 2 (V - H) + gravity: 0.000000
+   sum [   2. -480.]; gravity 8, so H - V = 244.000000
+## strings
+M30: 96 unbroken roots, 448 chiral fields; classes {0: 80, 1: 78, 2: 240, 3: 50}; smallest left charge squared by class {0: 2.0, 1: 2.0, 2: 2.0, 3: 2.0}
+   plane 1: 26 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 2: 26 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 3: 28 fields, c = 3 (example of closed set [1, 1, 1], commuting triples 3); neutral under our forces: 7 fields, c = 1 (closed set [1, 1, 1])
+M43: 44 unbroken roots, 368 chiral fields; classes {0: 46, 1: 73, 2: 190, 3: 59}; smallest left charge squared by class {0: 2.0, 1: 2.0, 2: 2.0, 3: 2.0}
+   plane 1: 16 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 2: 16 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 3: 14 fields, c = 1 (example of closed set [1, 1, 1], commuting triples 1); neutral under our forces: 6 fields, c = 0
+M44: 46 unbroken roots, 326 chiral fields; classes {0: 47, 1: 58, 2: 175, 3: 46}; smallest left charge squared by class {0: 2.0, 1: 2.0, 2: 2.0, 3: 2.0}
+   plane 1: 14 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 2: 14 fields, c = 0; neutral under our forces: 4 fields, c = 0
+   plane 3: 19 fields, c = 2 (example of closed set [1, 1, 1], commuting triples 2); neutral under our forces: 11 fields, c = 1 (closed set [1, 1, 1])
+M56: 42 unbroken roots, 310 chiral fields; classes {0: 64, 1: 49, 2: 166, 3: 31}; smallest left charge squared by class {0: 2.0, 1: 2.0, 2: 2.0, 3: 2.0}
+   plane 1: 16 fields, c = 0; neutral under our forces: 0 fields, c = 0
+   plane 2: 16 fields, c = 0; neutral under our forces: 0 fields, c = 0
+   plane 3: 32 fields, c = 3 (example of closed set [1, 1, 1], commuting triples 3); neutral under our forces: 16 fields, c = 1 (closed set [1, 1, 1])
+M51: 70 unbroken roots, 358 chiral fields; classes {0: 48, 1: 52, 2: 214, 3: 44}; smallest left charge squared by class {0: 2.0, 1: 2.0, 2: 2.0, 3: 2.0}
+   plane 1: 12 fields, c = 0; neutral under our forces: 5 fields, c = 0
+   plane 2: 12 fields, c = 0; neutral under our forces: 5 fields, c = 0
+   plane 3: 24 fields, c = 0; neutral under our forces: 3 fields, c = 0

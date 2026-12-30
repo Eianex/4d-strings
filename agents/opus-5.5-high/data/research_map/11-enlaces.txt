@@ -585,7 +585,7 @@
 ~leysupersimetria|m51|la que pasa con supersimetría
 ~leycerob|leybajocero|dice qué pasa si se cede un escalón
 ~leycerob|m54|la que junta las dos versiones
-~m58|m56|la misma idea; aquí el protón no está guardado
+~m58|m56|la misma idea; aquí fallan las cargas de 1/2
 ~m58|leyapaga|también se queda sin fuerza de más
 ~m50cuatro|m57|el mismo cuello de botella
 ~leyfamilias|m56|donde se vio la idea
@@ -594,3 +594,45 @@
 ~leysumas|m56|sirven para revisarla
 ~leydilaton|m56|nada lo fija; su SO(8) da la escala de la supersimetría
 ~a11tresq|m58|la misma red, otro desplazamiento
+~leyclases|leydos|el mismo hecho observado, visto desde la superficie de la cuerda
+~leyclases|leyversionb|razón para sus tres planos, no para su 2 × 3
+~leyclases|leytres|otra razón para un 3
+~leyclases|leysupersimetria|necesita que la haya
+~leyclasesa|m50|lista completa de sus estados
+~leysuperficie|leyclases|de ahí sale la carga que separa las clases
+~m56j5|leysupersimetria|el umbral que podría corregir el strange lo dan las supercompañeras
+~m56j27|m56j5|uno junta las fuerzas y el otro se acercaba a las familias
+~m56j27|leydilaton|su intensidad cae donde el SO(8) la pondría
+~m59|m56|guarda mejor al protón, pero no tiene equilibrio a cuatro campos
+~las70|m56|su examen
+~ley3solo|leysegundo2|lo que falla sin el 2
+~ley3solo|leydos|basta el tercio
+~leysegundo2|leyversionb|el orden 6 no hace falta
+~leysegundo2|leyclasesop|qué obliga a ese 2
+~leymitad|leyfamilias|la cuenta entera; 3 + 3 es un caso
+~leycuartocolor|m56|aquí sí se cumple
+~leycuartocolor|m38|aquí también
+~leyfiltromuon|m56j5|la razón de strange = muon
+~leyfiltromuon|m59|lo pasa
+~leymedias|ley3solo|el otro camino, en un salto
+~leymedias|leytres|el contraejemplo con dos operaciones
+~leymano3|leymedias|lo que la aparta
+~leymano3|leyversionb|la revisión de sus tres giros
+~leytamanos|leycrece|los campos con carga son la excepción
+~leytamanos|leydilaton|lo que sí conservan las dos quietas
+~leyaxion|jaxion|corrige cuándo vale el 8/3
+~leyaxion|m56theta|el caso mirado
+~m56abre|leycrece|el mismo cono que en M30
+~m60|m56|misma red de partida, sin el 2
+~m60|leysegundo2|el top no pide el 2
+~leycomun|m56|un monopolo de una unidad la excluiría
+~leycomun|leydilaton|cuánto tiene que pesar
+~leyfamiliaentera|leymedias|vale igual en los dos caminos
+~leyfamiliaentera|m51|con dos copias de cada fuerza no vale
+~leytresmenor|m60|tres es su menor número de familias
+~leytresmenor|m56|ahí el tres no está protegido
+~leytresmenor|leycopias|la misma cuenta, con lo que la rompe
+~leynumeros|leytorres|qué son esos números
+~leynocrecen|m56abre|el plano que hay que mirar
+~leytresmasuno|m56|la cuerda donde se ha mirado
+~leytresmasuno|leyleech|otros cuatro planos

@@ -1,0 +1,71 @@
+== light
+k_Y = 5/3, whole free charge: every possible light particle (and its antiparticle)
+   colour 1 weak 1 Y 0 | charges 0 | weight 0 | neutral
+   colour 1 weak 1 Y 1 | charges 1 | weight 3/5 | e
+   colour 1 weak 2 Y 1/2 | charges 1, 0 | weight 2/5 | L, Higgs
+   colour 3 weak 1 Y -1/3 | charges -1/3 | weight 2/5 | d
+   colour 3 weak 1 Y 2/3 | charges 2/3 | weight 3/5 | u
+   colour 3 weak 2 Y -5/6 | charges -1/3, -4/3 | weight 1 | X of SU(5)
+   colour 3 weak 2 Y 1/6 | charges 2/3, -1/3 | weight 3/5 | Q
+free charges in 1/2: 7 more; colour singlets: [Fraction(1, 2), Fraction(3, 2)]
+free charges in 1/3: 13 more; colour singlets: [Fraction(1, 3), Fraction(2, 3), Fraction(4, 3)]
+free charges in 1/6: 32 more; colour singlets: [Fraction(1, 6), Fraction(1, 3), Fraction(1, 2), Fraction(2, 3), Fraction(5, 6), Fraction(7, 6), Fraction(4, 3), Fraction(3, 2)]
+what is excluded, its weight at 5/3, least mass in M_s, and the k_Y from which it would fit
+   charge 2, no weak force: weight 12/5, mass >= 2.37 M_s, k_Y >= 4
+   weak doublet with charges 1 and 2: weight 8/5, mass >= 1.55 M_s, k_Y >= 3
+   quark doublet with charges 5/3 and 2/3: weight 7/5, mass >= 1.26 M_s, k_Y >= 49/15
+   quark of charge -4/3, no weak force: weight 7/5, mass >= 1.26 M_s, k_Y >= 8/3
+   quark of charge 5/3, no weak force: weight 2, mass >= 2.00 M_s, k_Y >= 25/6
+   colour 6, weak 3 with charge, weak 4: do not exist at level 1.  Colour 8 and weak 3 with Y = 0: only the force carriers' own currents, weight 1
+== vector
+v.p = free charge mod 1; v^2 = k_Y/2 + k_2/2 + 2 k_3/3:
+   our levels: v^2 = 2 -> whole charges possible, but v is then a massless force carrier: SU(5)
+   M54: v^2 = 7/3 -> fractional charges are certain
+   M30: v^2 = 8/3 -> fractional charges are certain
+   M46, M47: v^2 = 23/12 -> fractional charges are certain
+   k_Y 11/3: v^2 = 3 -> fractional charges are certain
+   k_Y 17/3: v^2 = 4 -> whole charges possible
+   M51: v^2 = 4 -> whole charges possible
+least weight of n v at 5/3 (n v, minus colour and weak roots):
+   n = 1: Y 5/6, weight 1
+   n = 2: Y 5/3, weight 2
+   n = 3: Y 5/2, weight 4
+   n = 4: Y 10/3, weight 7
+   n = 5: Y 25/6, weight 11
+   n = 6: Y 5, weight 15
+== strings
+M30: k_Y 3, 448 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.5926 | free charge mod 1 {'0': 448} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M33: k_Y 5/3, 334 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 226, '1/2': 108} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M36: k_Y 5/3, 320 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 208, '1/2': 112} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M37: k_Y 5/3, 320 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 224, '1/2': 96} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M38: k_Y 5/3, 332 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 252, '1/2': 80} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M43: k_Y 5/3, 368 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 248, '1/2': 120} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M44: k_Y 5/3, 326 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 246, '1/2': 80} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M46: k_Y 3/2, 312 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6667 | free charge mod 1 {'0': 158, '1/3': 57, '1/4': 20, '2/3': 57, '3/4': 20} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M47: k_Y 3/2, 306 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6667 | free charge mod 1 {'0': 152, '1/3': 57, '1/4': 20, '2/3': 57, '3/4': 20} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M54: k_Y 7/3, 346 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.5952 | free charge mod 1 {'0': 178, '1/2': 108, '1/3': 18, '1/6': 12, '2/3': 18, '5/6': 12} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+M56: k_Y 5/3, 310 massless fermion components | outside colour 1, 3 or weak 1, 2: 0 | greatest weight of ours 0.6000 | free charge mod 1 {'0': 222, '1/2': 88} | whole ones [(0, 0, '0'), (0, 0, '1'), (0, 1, '1/2'), (1, 0, '-1/3'), (1, 0, '2/3'), (1, 1, '1/6')]
+== gravity
+M_s = g M_P / 2 = 1.22e+18 g GeV, so alpha = 8 G M_s^2 ; one loop: the forces meet at 5.27e17 g GeV
+   known particles only: string scale 2.7e+17 GeV, 1/alpha = 35.8, 47.6, 48.1, spread 12.4 | weak and strong meet at 1.0e+17 (1/alpha 47.1, hypercharge 36.4); the string scale for that alpha is 2.7e+17
+      extra matter must give sum (db_1 - db_2) ln(M/m) = -74 and sum (db_3 - db_2) ln(M/m) = 4
+   superpartners at 1e3 GeV: string scale 3.7e+17 GeV, 1/alpha = 22.2, 25.5, 27.1, spread 4.9 | weak and strong meet at 2.7e+16 (1/alpha 25.9, hypercharge 25.0); the string scale for that alpha is 3.7e+17
+      extra matter must give sum (db_1 - db_2) ln(M/m) = -21 and sum (db_3 - db_2) ln(M/m) = 10
+   superpartners at 1e7 GeV: string scale 3.3e+17 GeV, 1/alpha = 26.0, 31.6, 32.9, spread 7.0 | weak and strong meet at 4.0e+16 (1/alpha 31.9, hypercharge 28.2); the string scale for that alpha is 3.3e+17
+      extra matter must give sum (db_1 - db_2) ln(M/m) = -35 and sum (db_3 - db_2) ln(M/m) = 9
+   superpartners at 1e10 GeV: string scale 3.1e+17 GeV, 1/alpha = 28.8, 36.2, 37.3, spread 8.5 | weak and strong meet at 5.3e+16 (1/alpha 36.5, hypercharge 30.7); the string scale for that alpha is 3.1e+17
+      extra matter must give sum (db_1 - db_2) ln(M/m) = -46 and sum (db_3 - db_2) ln(M/m) = 7
+== dilaton
+force relative to gravity = 2 beta^2, beta = M_P d ln(mass)/d phi = sqrt2 d ln(mass)/d ln(alpha)
+   least: only 2 pi/(9 alpha), three light quarks, all thresholds fixed: d ln(proton mass)/d ln(alpha) = 17.5, force 1218 times gravity
+   same with masses that follow M_s: d ln(proton mass)/d ln(alpha) = 18.0, force 1289 times gravity
+   one b all the way, ln(M_s / 0.3 GeV): d ln(proton mass)/d ln(alpha) = 43.0, force 7397 times gravity
+range below 38.6 micrometres -> mass above 5.1 meV
+width 0.119 m^3/M_P^2 ; decays before the light nuclei form (4.1 MeV) if m > 72 TeV
+if alpha drifted: d ln(Lambda_QCD)/d ln(alpha_em) = 36.0 (unified value alpha = 1/25, all thresholds fixed)
+== relic
+   mass 1e+04 GeV: hottest temperature about 2.0e+02 GeV (M/T = 49)
+   mass 1e+08 GeV: hottest temperature about 2.2e+06 GeV (M/T = 44)
+   mass 1e+12 GeV: hottest temperature about 2.5e+10 GeV (M/T = 40)
+   mass 1e+16 GeV: hottest temperature about 2.8e+14 GeV (M/T = 35)
+   mass 7e+17 GeV: hottest temperature about 2.1e+16 GeV (M/T = 33)

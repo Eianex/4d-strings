@@ -1,5 +1,9 @@
 **Decisión en 4D que cambia: «tres familias, una distinta» deja de contarse como consecuencia de 2 × 3. La lectura falla como origen del número tres: el 2 nunca reparte un grupo de tres en 2 + 1; de cada grupo se queda con dos o con una y tira el resto. Lo que sí sale del tercer paso, en toda cuerda con este giro, es que las tres no pueden ser iguales por copias. Para M56 da una instrucción concreta: encender el neutro 25, que puede dar masa al charm.**
 
+> **Nota del 30 de diciembre de 2026, integración 70.** La instrucción para M56 cae. El término con el neutro 25 existe y es fuerte (9,931; R11961), pero el 25 no puede encenderse con D = 0 y W hasta cuatro campos en ninguna de las 192 paridades buenas (R11962, `core-charm56`). Los mínimos por cargas son cotas: un término permitido puede valer cero (R12062).
+
+> **Nota del 30 de diciembre de 2026, integración 71.** El paso «3 + 3 = 6 pasa a 2 + 1 = 3» es un caso de cuatro. La regla exacta es N(g) = N(g²)/2 + D, y tres familias salen también de 0, 3 o 9 (R12100 a R12102, `core-fourth`).
+
 # core-two-one: ¿hacen las familias el 3 y el 2 del tercer paso?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-63. IDs R11940 a R11952, solo propuestas. Rama `opus-5.5-high/core-two-one`. Un autor, sin revisar, a nivel árbol y con supersimetría. Programa: [core_two_one.py](../scripts/core_two_one.py). Salidas: [core_two_one.txt](../data/core_two_one.txt) y [core_two_one.json](../data/core_two_one.json).

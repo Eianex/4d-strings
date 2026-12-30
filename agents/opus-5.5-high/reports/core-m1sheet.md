@@ -183,7 +183,7 @@ Hay que suponer que las compañeras no mezclan familias, y nada en M1 lo garanti
 
 ## 7. Si se apaga un campo de B (R13668)
 
-Por cargas. La columna de masas deja *quietos los demás valores*: es una tendencia, no una solución. `core-m1ten` sigue sin rama publicada a la hora de escribir esto; no lo repito.
+Por cargas. La columna de masas deja *quietos los demás valores*: es una tendencia, no una solución. `core-m1ten` (6bb2c235, R13620 a R13629) se publicó al cerrar esto y resuelve dos casos de verdad; donde coinciden, dice lo mismo.
 
 | Campo | D = 0 | Ecuaciones que quedan con un término, hasta cuatro campos | Qué cambia en la hoja |
 |---|---|---|---|
@@ -202,6 +202,7 @@ Por cargas. La columna de masas deja *quietos los demás valores*: es una tenden
 - **56.0** es el único que acerca las fuerzas, y solo en P1. Deja sola la ecuación de 1.0, que habría que compensar.
 - En los diez casos siguen rotos los 22 generadores.
 - *Ninguno arregla el protón.*
+- **Con `core-m1ten`:** apagar 59 entero (59.1 y 59.2) no deja D = 0; aquí solo se apaga la mitad 59.1. Su punto con 131 apagado, ya resuelto, tiene la d ligera a 10³–10⁴ GeV, igual que mi tendencia: el protón lo descarta con esta vara. Su punto con 123 apagado se mueve hasta 3,7 veces, y su suelo hay que recalcularlo allí.
 
 ## 8. Elegido contra reproducido
 
@@ -249,7 +250,7 @@ R13670 a R13679 quedan libres.
 ## 12. Siguiente paso
 
 1. **El lazo del protón con sus familias, para u u d e en M1.** Decide si M1 tiene sitio o no. Solo pide saber qué leptón acompaña a cada up y con qué mezcla. También afecta a M62.
-2. **Si `core-m1ten` elige 59.1 o 123.0:** rehacer esta hoja en el punto resuelto (unos minutos con este programa).
+2. **El punto de `core-m1ten` con 123 apagado:** pasarle esta hoja, sobre todo el suelo del protón (unos minutos con este programa).
 3. No seguir con las fuerzas de M1 sin decidir antes si 44.0 puede encenderse.
 
 **Mapa.** M1: *candidata, primera; en P1 y P2 las fuerzas pasan solo a un factor 3 y el protón pide compañeras 55 a 105 veces por encima del Higgs; la causa es una sola pareja d ligera*.

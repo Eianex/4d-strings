@@ -745,3 +745,15 @@
 ~protonreloj|relojcuatro|otro reloj: cuenta quarks menos antiquarks
 ~protonreloj|protontres|la misma idea, sin supersimetría
 ~protonreloj|las70|corrige su filtro
+~gravedadpasos|leytecho|le da el coste de partida, 1 y 1/2
+~gravedadpasos|leylados|los quarks eligen un lado de cada clase
+~gravedadpasos|leytrespasos|los dos primeros pasos
+~cadenaentera|gravedadpasos|usa sus dos lados
+~cadenaentera|leypalabras|quiere cambiar la supercuerda por «punto a punto»
+~axion24|leyaxion|el mismo axión
+~costemateria|leymodo|el 1/6 que paga la materia
+~costemateria|leynumeros|1/72 y 1/144 tampoco salen
+~familiasplanos|leymedias|el camino de las medias vueltas
+~familiasplanos|tresplanos|la misma imagen, con el tercio
+~primostodas|leycadena|no explica su 2 × 3
+~marcam1|cargatres|la carga que se buscaba

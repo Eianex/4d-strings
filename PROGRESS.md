@@ -4,7 +4,109 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (vigesimocuarta entrada) · Por qué 24 y 12: salen de que exista la gravedad, si cada lado de la cuerda gira punto a punto. El 4 no sale de ahí
+
+**1. Los pasos 1 y 2, desde la gravedad (R14320 a R14329, R14380 a R14391, R14460 a R14468).** Hasta ahora el 24, el 12, el 1 y el 1/2 entraban a mano, con el tipo de cuerda. Una cuerda cerrada tiene dos lados, y a cada lado le miramos tres números:
+
+- el *coste*: la energía que paga un estado sin masa;
+- el *contenido*: cuánto vibra, 1 por cada posición y 1/2 por cada compañera de espín;
+- el *espín propio*: el giro que lleva encima, aparte de moverse.
+
+Dos reglas los atan:
+
+1. **contenido = 24 × coste.** Un estado sin masa gasta justo lo que debe el vacío, 1/24 por unidad de contenido.
+2. **2 × coste + espín propio + extra = 2.** Sale de que dos empujones seguidos dejen un giro, como pide la relatividad. El *extra* es cero o positivo.
+
+Ahora entra el gravitón, que gira 2: una unidad por lado. Girar una unidad pide un espín propio de al menos 1 ÷ (2 × coste). La segunda regla permite como mucho 2 − 2 × coste.
+
+| coste | espín propio que hace falta | el que se permite | ¿cabe? |
+|---:|---:|---:|---|
+| 1/3 | 3/2 | 4/3 | no |
+| **1/2** | **1** | **1** | **justo** |
+| 3/4 | 2/3 | 1/2 | no |
+
+La otra salida es no llevar espín propio, con coste 1. Quedan dos lados, y el extra es cero en los dos:
+
+| lado | 2 × coste + espín = 2 | contenido | tope de D |
+|---|---|---:|---|
+| sin espín propio | 2 × 1 + 0 = 2 | 24 × 1 = 24 | 24 + 2 = **26** |
+| con espín propio | 2 × 1/2 + 1 = 2 | 24 × 1/2 = 12 | 12 ÷ (1 + 1/2) = 8, y 8 + 2 = **10** |
+
+> **Si el gravitón es una vibración de una cuerda cerrada que interactúa poco, y cada lado gira y se empuja punto a punto con probabilidades positivas, cada lado es de 24 con coste 1 o de 12 con coste 1/2.**
+
+- *Lo impuesto está en la frase.* Lo más débil es «punto a punto»: es natural si la cuerda se parte y se une en un punto, y no está demostrado (R14467).
+- *Dos hechos observados eligen un lado de cada clase:* el espín 1/2 del electrón pide uno de 12, y nuestros quarks no caben con dos de 12.
+- *En D = 4,* la supersimetría de la superficie sale con las mismas hipótesis (R14387, R14466). *No* es supersimetría del espacio.
+- *Desde fuera se lee menos.* El axión compañero del gravitón solo ve la diferencia, 24 − 12 = 12. En 30 de 31 cuerdas probadas sale 12; en la otra no se puede leer. No se puede medir hoy.
+
+**Confianza.** *Demostrado a mano, con ejemplos exactos por código. Un autor; después, un lector de la misma línea que intentó romperlo, y Astra, que es otro modelo.* Cayó un paso intermedio: la relatividad sola no da 2 × coste + espín = 2; hay un contraejemplo con coste 1/2 y espín 0 (R14461). También había un hueco en la prueba de la supersimetría de superficie, que vio Astra y que está cerrado a mano. El 26 y el 10 así deducidos son de libro.
+
+> **El 4 no sale de aquí.** 26 y 10 son topes, y el tercer paso no aparece en estas dos reglas.
+
+**2. La cadena entera, de la gravedad al 4: escrita, y le falta una junta (R14500 a R14508).** Sin planos internos, giros, redes ni supersimetría en el espacio. Se baja desde 10:
+
+| dimensiones | qué pasa con nuestros quarks |
+|---|---|
+| 9, 7 y 5 | no hay zurdos ni diestros |
+| 10 y 6 | la antipartícula tiene la misma mano: el antiquark zurdo también sentiría la débil |
+| 8 | se crearían cargas de la nada, y el único campo que podría compensarlo no puede. **Aquí está la junta que falta** |
+| **4** | **cabe** |
+| 3 y 2 | no hay gravitón que gire 2 |
+
+> **La frase que se busca.** Si la gravedad, las fuerzas y los quarks son vibraciones de una misma cuerda cerrada que interactúa poco, y cada lado gira y se empuja punto a punto; si, antes de romperse la fuerza débil y sin contar parejas espejo, el color está equilibrado y con mano solo lo llevan quarks y antiquarks; y si los quarks zurdos sienten la débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
+
+- *La junta.* En 8 dimensiones hay que ver que el color no cabe en el lado de 12. Tras poner el espacio quedan 12 − 9 = 3 de sitio. El color tiene 8 portadores, cada uno con coste 1/2. *Si* cada uno es una vibración libre, ocupa 1/2 y piden 4: no caben. Astra ha visto que ese «si» no está justificado: hay un ejemplo algebraico con contenido 3 y coste 1/2 que no es una vibración libre. No es una cuerda rival, pero la prueba no vale así. *Se está trabajando.*
+- *Lo que Astra da por bueno:* la suma de cargas de 8 y las manos de 10 y 6.
+- *Lo de antes no cambia.* La frase anterior pone la supercuerda a mano y no usa esa junta (R13000). Aquí se intenta cambiar eso por «punto a punto», que es más básico.
+- *La tumbaría* una cuerda así en 8 dimensiones con nuestros quarks, o una tercera clase de lado con gravitón. En el laboratorio, una dimensión escondida de micras tumbaría «poco».
+- *No dice* que esa cuerda exista, ni por qué hay tres familias, ni qué son 1/72 y 1/144.
+
+**Confianza.** *Un autor, a mano, sin programa. Leída por Astra, que puso la objeción.* **Une nuestros quarks con el 4; no explica el 4:** la mano se midió en cuatro dimensiones.
+
+**3. ¿Se puede contar el paso 3 igual? Sí, pero la flecha va al revés (R14440 a R14447).** La carga común de la materia la llevan los planos internos a la vez, y una unidad cuesta 1 ÷ (2 × número de planos):
+
+1. dos planos, D = 6: 1/4;
+2. tres planos, D = 4: **1/6**;
+3. cuatro planos, D = 2: 1/8.
+
+Con cualquier número de planos hay un coste, así que el coste no elige. Los tres planos los pone lo que se ve: hay fuerzas y la materia no es igual a su antimateria a igual mano. *El 1/6 es consecuencia de D = 4, no su causa.* Quarks y leptones de una sola mano lo pagan también sin supersimetría en el espacio, 1/8 por espín + 1/24 por carga, si los giros de cada operación suman vueltas enteras.
+
+**El 1/6 de la derecha y el −1/6 de la izquierda son dos cosas.** El primero es lo que paga la materia. El segundo es la energía de comienzo de una operación concreta: 77 cuerdas guardadas no lo tienen y su materia paga lo mismo. *1/72 + 1/144 no sale de esta cuenta.*
+
+**4. La versión con operación pierde una condición (R14340 a R14343, R14420 a R14426).** Dijimos que una operación de ocho pasos también llenaba el sitio, y que solo sabíamos quitarla si el toro gira igual en los dos lados. **Corregido.** Astra ha visto (R8399, suyo, [issue #1189](https://github.com/Eianex/4d-strings/issues/1189)) que el número de estados de energía mínima no saldría entero: 32√2 ≈ 45,25 o 64√2 ≈ 90,51. Lo hemos deducido aparte y se sostiene. Con las cinco frases, en D = 4 quedan la media vuelta y el tercio, con los tres planos iguales. *Entre esas dos sigue el empate.*
+
+La cota de los tres pasos, direcciones ≤ 24 ÷ maneras de cerrar, vale para cualquier orden con dos hipótesis: la operación gira todo lo interno del lado con espín, y nada girado empieza bajo cero en el de las cargas (**Cero**). No se multiplican las maneras de varias operaciones distintas. Cero sigue sin causa, y es lo que falta.
+
+**5. Tres familias no eligen el camino (R14400 a R14409).** Al 4 se llega con dos medias vueltas o con un tercio de vuelta.
+
+- *Con medias vueltas* hay tres clases, una por pareja de planos. Si lo que se añade solo pone signos, cada clase da 0, 1, 2, 4, 8 o 16. Sin espejos, tres es 1 + 1 + 1 o 2 + 1 + 0. La segunda está publicada (arXiv:0911.4905).
+- *Lo nuevo, a mano:* si una simetría pasa cada plano al siguiente sin tocar nuestras cargas, las familias van de tres en tres con cualquier red. *No es una razón para el tres:* esa igualdad la ponemos nosotros, y también caben 6 o 12.
+- Con el tercio hace falta otra frase del mismo peso. **Empate.**
+
+**6. Dos caminos cerrados.**
+
+- *Los primos de todas las cuerdas juntas (R14300 a R14305).* Al juntar todas las cuerdas que se deforman unas en otras solo aparecen el 2 y el 3, y de la misma raíz sale el 24. Pero no son los de nuestra operación: en D = 10 el resto de tres lo lleva una cuerda hecha con un signo, y en D = 4 no queda ninguno. *Descartado como causa; descansa en una conjetura matemática conocida.*
+- *La marca del paso 3 en M1 (R14360 a R14366).* Está solo en parte. De sus 31 quarks y leptones con mano, 11 marcan cero en la cuenta de tres. Con cinco cuentas no se escapa ninguno, pero son fases de las fuerzas de más, no prohíben nada nuevo, y los valores encendidos en P1 y P2 las borran. M1 ilustra el paso 3; no lo explica.
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| el orden ocho solo cae con el toro girado igual en los dos lados (R11480) | cae siempre dentro de las cinco frases |
+| para la cota, la operación tiene que actuar con todo su orden (R11285) | sobra para la cota; hace falta en la cadena |
+| los órdenes 8, 9 y 11 cumplen la misma cota (R11290) | sí, pero el 7 y el 11 no pueden llenarla |
+| cada paso multiplica las maneras (R11367) | solo los pasos de una misma operación |
+| 21 de las 70 cuerdas parecidas a M56 guardan el protón, y 3 pasan todo (R11902, R11903) | **6 y ninguna.** `core_filter70.py` tenía dos fallos, no uno: emparejaba un doblete consigo mismo y olvidaba el reloj al dar masas. Ya está corregido |
+
+M59 sigue en reserva, ahora sin protección completa del protón: con su paridad pesan 14 de sus 16 dobletes de carga 1/2, y dos no.
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida se reproduce sin elegirla.
+
+**Qué viene.** En marcha, sin conclusiones: `core-joints`, la junta que falta; `core-local`, si «punto a punto» se puede deducir; `core-mustsee` y `core-round`. `core-tetra` acabó después del corte y entra en la próxima.
+
 ## 30 de diciembre de 2026 (vigesimotercera entrada) · La cadena 26 → 10 → 4, repasada desde cero: se sostiene con cinco frases puestas a mano, y la que más carga es la más débil
+
+> **Correcciones, 30 de diciembre, vigesimocuarta entrada.** El orden ocho ya no está abierto: cae con cualquier lado de cargas (R14340, R14343). `core_filter70.py` está corregido: de las 70 cuerdas, 6 y no 21 guardan el protón con lo demás en regla, y ninguna pasa el filtro entero (R14367, R14368).
 
 **1. La cadena, rehecha (R14260 a R14264).** Cada dirección de espacio gasta 1/24 en cada manera de cerrar la cuerda. Hay 1 para gastar.
 

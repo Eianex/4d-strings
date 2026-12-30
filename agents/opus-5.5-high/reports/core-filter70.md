@@ -4,6 +4,8 @@
 
 # core-filter70: ¿cuál es nuestra mejor cuerda un peldaño por debajo de Cero?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** **CORRECCIÓN**, con el programa ya arreglado (`core-m1mark`, sección 6). Había dos fallos: un doblete emparejado consigo mismo y una prueba de masas que olvidaba el reloj. Pasan por alguna protección 6 cuerdas, no 21, y todo el filtro ninguna, no 3 (R14367, R14368). Las trialidades también cambian: 1 pasa a 0 y 3 a 2 en la última columna.
+
 > **Nota del 30 de diciembre de 2026, integración 88.** **CORRECCIÓN** (`core-protonthree`, R14245, R14246). `lists` y `lost` emparejan un doblete real consigo mismo, y ese término vale cero. Con paridad bariónica o leptónica quedan siempre dos dobletes de carga ±1/2 sin masa hasta el Higgs. «Parejas de más sin masa: ninguna» es falso para M59, 3 y 34: ninguna de las 70 pasa el filtro entero. Los recuentos por cargas y las trialidades se mantienen. Programa por corregir.
 
 > **Nota del 30 de diciembre de 2026, integración 78.** El error 0,21 de M59 es con masas libres. Por sus cargas necesita un reparto de 310 (R12863).

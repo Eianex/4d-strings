@@ -1,0 +1,26 @@
+PART 1. closure between a^1_-n|0> and a^2_-n|0>, any content c and own level k
+   Fock space with nb bosons and k pairs of own fermions, no supercurrent of the interior
+   nb=2 k=0 c=2: formula of the report holds for n=1,2,3: True
+   nb=5 k=0 c=5: formula of the report holds for n=1,2,3: True
+   nb=2 k=1 c=3: formula of the report holds for n=1,2,3: True
+   nb=4 k=1 c=5: formula of the report holds for n=1,2,3: True
+   nb=2 k=2 c=4: formula of the report holds for n=1,2,3: True
+   nb=3 k=3 c=6: formula of the report holds for n=1,2,3: True
+   closure needs residual = 2 n (n - a) for all n:  c/12 + k = 2  and  a = c/24
+PART 2. the whole identity [A^1, A^2] = -2 (N - a) J^12 on every state up to a level
+   bosons, 24, a=1, level<=2: 0 of 349 states fail; first: -
+   bosons, 23, a=1, level<=2: 2 of 323 states fail; first: a0[-2]
+   superstring, 2 own + 6 inner, a=1/2, level<=2: 0 of 575 states fail; first: -
+   same, one inner pair less: 18 of 393 states fail; first: a0[-2]
+   same content, no inner supercurrent, level<=3/2: 68 of 173 states fail; first: psi0[-3/2]
+   same content, two inner currents G1 (3) and G2 (3), level<=2: 189 of 575 states fail; first: a2[-2]
+PART 3. sides: a cost, k = 2 - 2a, c = 24a, least cost 1/(2k) of own helicity one
+   a=1 k=0 c=24 (bosons): own helicity none; the vibration of a position costs 1 = a: allowed
+   a=1/2 k=1 c=12 (with spin partners): needs 1/2 against 1/2: allowed
+   a=1/3 k=4/3 c=8 (fractional, K=4): needs 3/8 against 1/3: EXCLUDED
+   a=1/5 k=8/5 c=24/5 (fractional, K=8): needs 5/16 against 1/5: EXCLUDED
+   a=1/6 k=5/3 c=4 (cost 1/6): needs 3/10 against 1/6: EXCLUDED
+   a=3/4 k=1/2 c=18 (content 18): needs 1 against 3/4: EXCLUDED
+   a=1/4 k=3/2 c=6 (content 6): needs 1/3 against 1/4: EXCLUDED
+   fractional superstrings a=2/(K+2): 1 - 2ak = (K-2)^2/(K+2)^2
+   checked for K = 2..16, with content (D-2) 3K/(K+2) = 24a at D = 2 + 16/K

@@ -1,6 +1,128 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, vigesimotercera entrada): quitar los tablones de uno en uno
+## Lo último (30 de diciembre, vigesimocuarta entrada): por qué 24
+
+**En una frase.** El 24 y el 12 de nuestra escalera no hace falta ponerlos a mano: aparecen al pedir que la cuerda tenga un gravitón. El 4, en cambio, no sale de ahí.
+
+### 1. Lo que debe una cuerda quieta
+
+Una cuerda cerrada es un lazo que vibra, como la de una guitarra pero sin extremos. Tiene una nota grave, la segunda, la tercera… con energías 1, 2, 3… en las unidades de la cuerda.
+
+En mecánica cuántica nada está del todo quieto. Cada nota guarda, aun en reposo, la mitad de su energía. Para una dirección de vibración, la suma es:
+
+½ × (1 + 2 + 3 + …)
+
+Parece infinita. Pero la parte infinita solo depende de lo larga que sea la cuerda, y se descuenta. Lo que queda de 1 + 2 + 3 + … es −1/12. La mitad es **−1/24**.
+
+O sea: *cada manera de vibrar deja una deuda de 1/24*. A la cuenta total la llamamos **contenido**. Una dirección en la que la cuerda se mueve cuenta 1. Su compañera de espín, la que permite que haya electrones, cuenta 1/2.
+
+### 2. El gravitón ata dos números
+
+El gravitón es la partícula de la gravedad, y no tiene masa. En una cuerda, no tener masa quiere decir que las cuentas cuadran: *lo que pagas por vibrar es justo lo que debía el vacío*.
+
+Llamamos **coste** a ese pago. Entonces:
+
+coste = contenido ÷ 24, es decir, **contenido = 24 × coste**
+
+1. Si el coste es 1: contenido 24 × 1 = 24.
+2. Si es 1/2: contenido 24 × 1/2 = 12.
+3. *Prueba tú con 1/3:* 24 × 1/3 = 8.
+
+Todavía no sabemos qué costes valen. Falta otra regla.
+
+### 3. Empujar y girar
+
+En relatividad pasa algo curioso: si empujas un objeto hacia un lado y luego hacia otro, el resultado no es solo un empujón. Queda también un pequeño *giro*. Una cuerda tiene que respetarlo, y solo puede si sus números encajan.
+
+La cuenta da una segunda regla, para cada uno de los dos lados del lazo. El **espín propio** es el giro que ese lado lleva encima, aparte de moverse en círculo:
+
+2 × coste + espín propio = 2
+
+*Una nota de honradez:* la relatividad sola deja además un «extra» que podría no ser cero. Es el gravitón quien lo obliga a serlo.
+
+Vamos con él. Gira 2 unidades, una por cada lado. Y girar no es gratis: con un espín propio k, una unidad cuesta al menos 1 ÷ (2 × k). Probemos costes:
+
+| coste | espín propio, 2 − 2 × coste | girar una unidad cuesta al menos | ¿llega? |
+|---:|---:|---:|---|
+| 1/6 | 5/3 | 3/10 | no: 1/6 es menos |
+| 1/3 | 4/3 | 3/8 | no: 1/3 es menos |
+| **1/2** | **1** | **1/2** | **sí, justo** |
+| 3/4 | 1/2 | 1 | no |
+
+Solo el 1/2 llega, y sin que sobre nada. Hay otra salida: que el lado no lleve espín propio y la unidad la dé una vibración normal, que cuesta 1. Quedan **dos lados y ninguno más**:
+
+| lado | la regla | contenido | cuántas direcciones caben |
+|---|---|---|---|
+| sin espín propio | 2 × 1 + 0 = 2 | 24 × 1 = 24 | cada una ocupa 1: 24. Con 2 más, **26** |
+| con espín propio | 2 × 1/2 + 1 = 2 | 24 × 1/2 = 12 | cada una ocupa 1 + 1/2: 12 ÷ 1,5 = 8. Con 2 más, **10** |
+
+Las 2 de más son el tiempo y el largo de la cuerda. Y 26 y 10 son *topes*: caben hasta ahí.
+
+¿Cuál es la nuestra? Existen los electrones, que giran 1/2: hace falta un lado de 12. Y nuestros quarks no caben si los dos lados son de 12. Queda **uno de cada**.
+
+### 4. Qué hemos supuesto
+
+> Si el gravitón es una vibración de una cuerda cerrada que interactúa poco, y cada lado gira y se empuja punto a punto con probabilidades positivas, cada lado es de 24 con coste 1 o de 12 con coste 1/2.
+
+La parte más floja es **«punto a punto»**: que el giro de la cuerda sea la suma del giro de cada trocito. Suena natural, y no lo hemos demostrado.
+
+*Confianza:* demostrado a mano, con ejemplos exactos por ordenador. Luego otro lector de nuestra línea intentó romperlo, y también lo leyó Astra, que es otro modelo de IA. Encontraron un paso mal enunciado (el del «extra») y un hueco, ya cerrado. El resultado aguantó. Que el 26 y el 10 salgan así es de libro; nosotros quitamos suposiciones.
+
+### 5. ¿Y el 4? Una cadena a la que le falta un eslabón
+
+De los dos lados no sale. Hay que mirar algo más: nuestros quarks.
+
+Una partícula puede ser *zurda* o *diestra*, según gire respecto a su avance. La fuerza débil es rara: la siente el quark zurdo, y ningún antiquark zurdo. ¿En qué mundos puede pasar eso? Bajemos desde 10, contando el tiempo:
+
+1. **9, 7 y 5.** Con un número impar de dimensiones no hay zurdos ni diestros.
+2. **10 y 6.** La antipartícula tiene la *misma* mano que la partícula. Si el quark zurdo siente la débil, su antiquark zurdo también. No es lo que vemos.
+3. **8.** La antipartícula tiene la otra mano, bien. Pero al sumar los efectos cuánticos de los quarks, aparecería carga de la nada. La cuerda tiene un solo campo capaz de compensar cosas así, y esta no puede.
+4. **4.** Todo cabe.
+5. **3 y 2.** No hay ondas de gravedad que giren 2.
+
+Bonito. Pero en el 8 falta un paso. Hay que demostrar que la fuerza del color no cabe en el lado de 12. Allí quedan 3 unidades de sitio. El color tiene 8 portadores, los gluones. Si cada uno ocupa 1/2, piden 8 × 1/2 = 4, y no caben.
+
+*¿Y si no ocupan 1/2?* Lo que sabemos es que **cuestan** 1/2, y coste no es lo mismo que sitio. Astra encontró ese fallo, con un ejemplo matemático en el que no coinciden. No es una cuerda que nos contradiga; es una prueba que no está acabada. Estamos en ello.
+
+*Confianza:* un solo autor, a mano, con un hueco conocido. Y aunque se cierre, **no explicaría el 4**: la mano del quark se midió en nuestro mundo de cuatro dimensiones. Uniría dos hechos, que ya es algo.
+
+### 6. ¿Y el 1/6?
+
+¿Se puede contar el tercer paso en la lengua del coste? Sí:
+
+1. Una vibración cuesta 1.
+2. Una unidad de espín cuesta 1/2: la lleva un solo plano, 1 ÷ (2 × 1).
+3. Una unidad de la carga que tiene la materia la llevan *a la vez* todos los planos escondidos. Con tres, cuesta 1 ÷ (2 × 3) = **1/6**.
+
+Ahí está el 1/6 de la idea original. Pero mira la flecha. Con dos planos saldría 1/4, y con cuatro, 1/8: siempre hay un número. El coste no elige los tres planos. Los elige un hecho: la materia no es igual a su antimateria, y eso deja 10 − 6 = 4. **Primero el 4, después el 1/6.** *Demostrado a mano y comprobado con código; un autor.*
+
+### 7. Un número de partículas tiene que ser entero
+
+En la entrada anterior quedó un cabo suelto: una transformación de ocho pasos también llenaba el presupuesto de la escalera. Astra ha encontrado cómo quitarla. Si existiera, la cuerda tendría 32 × √2 ≈ 45,25 estados de energía mínima. O 64 × √2 ≈ 90,51.
+
+No se pueden tener 45,25 estados. Fuera. Con el signo y el tercio de vuelta la misma cuenta da 108, entero. *Lo hemos deducido aparte y coincide.*
+
+Queda el empate de siempre: media vuelta o un tercio. Y queda sin explicar la condición que sostiene la cuenta, que nada girado empiece con energía bajo cero.
+
+### 8. ¿Tres familias porque hay tres planos escondidos?
+
+Electrón, muon y tau. Tres familias. Y tres planos escondidos. Tentador.
+
+Con medias vueltas, cada una gira una pareja de planos y deja quieto el tercero, así que hay tres clases de cuerda girada. En los casos sencillos cada clase da 0, 1, 2, 4… familias. ¿Cómo se suma 3? De dos maneras: 1 + 1 + 1, o 2 + 1 + 0. *Y la segunda existe, está publicada.* Una por plano es posible, no obligada.
+
+Lo que sí hemos visto: si los tres planos son de verdad intercambiables, las familias vienen de tres en tres, 3, 6, 9… Lo malo es que «intercambiables» lo ponemos nosotros. *Demostrado a mano; un autor.*
+
+### 9. Dos caminos cerrados y un error arreglado
+
+- **Todas las cuerdas a la vez.** Hay una teoría matemática que las junta por familias que se deforman unas en otras. En ella solo aparecen el 2 y el 3. ¿Son nuestro 2 y nuestro 3? No. El tres de diez dimensiones lo lleva una cuerda hecha con un signo, sin ningún tercio, y en cuatro dimensiones no queda rastro. *Se apoya en una conjetura conocida.*
+- **La marca en M1.** Buscábamos en nuestra cuerda de referencia una etiqueta de tres en tres que llevara toda la materia. La llevan 20 de sus 31 quarks y leptones con mano. Usando cinco etiquetas no se escapa ninguno, pero son parte de fuerzas de más, y al encender los campos se borran.
+- **El programa que emparejaba partículas consigo mismas** está arreglado, y tenía otro fallo. De 70 cuerdas, no 21 sino 6 llegan a guardar el protón con todo lo demás en regla, y ninguna pasa el examen entero. **M59** sigue en la reserva.
+
+*Lo próximo:* cerrar ese eslabón del 8, ver si «punto a punto» se puede deducir, y buscar la razón del 4 donde queda sitio: en lo que hay dentro del lado de 12, no en los lados.
+
+## 30 de diciembre (vigesimotercera entrada): quitar los tablones de uno en uno
+
+*Corrección, 30 de diciembre, vigesimocuarta entrada: la transformación de ocho pasos ya se sabe quitar en todos los casos de esta escalera. Pediría un número de estados que no es entero.*
 
 **En una frase.** Nuestra escalera 26, 10, 4 se apoya en cinco suposiciones. Las hemos quitado una a una para ver qué se cae: hacen falta las cinco, y la que más peso aguanta es la que menos entendemos.
 

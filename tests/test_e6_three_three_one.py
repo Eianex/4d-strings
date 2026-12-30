@@ -10403,3 +10403,124 @@ def test_r14200_r14289_integration_88():
         abs(left + 0.0039) < 1e-4 and abs(left) < 2 * 0.0028 and abs((c1 - c2) / 2 - 0.0147) < 1e-4
     )
     assert json.loads((data / "core_ratio11.json").read_text())
+
+
+def test_r14300_r14508_integration_89():
+    """Integration 89: the counts of ten reports by hand."""
+    import itertools
+    import json
+    import math
+    import pathlib
+    import re
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    def ways(n):
+        primes = [p for p in range(2, n + 1) if n % p == 0 and all(p % k for k in range(2, p))]
+        return int(n * math.prod(1 + Fr(1, p) for p in primes))
+
+    # core-spinrule and core-review11: c = 24 a, 2 a + k + kappa = 2, one unit costs 1 / (2 k)
+    def residual(n, a, k, c, kappa=0):
+        level = k + kappa
+        return -2 * n * n * (n - 1) + c / 12 * (n**3 - n) + level * n**3 - 2 * n * (n - a)
+
+    h = Fr(1, 2)
+    closed = [(1, 0, 24, 0), (h, 1, 12, 0), (h, 0, 12, 1), (Fr(3, 4), 0, 18, h)]
+    open_ = [(1, 0, 23, 0), (h, 0, 12, 0), (h, 0, 12, h)]
+    for (a, k, c, kappa), good in [(x, True) for x in closed] + [(x, False) for x in open_]:
+        zero = all(residual(n, a, k, Fr(c), kappa) == 0 for n in range(1, 6))
+        assert zero is good
+    grid = [Fr(j, 60) for j in range(1, 60)]
+    assert [a for a in grid if 1 / (2 * a) <= 2 - 2 * a] == [Fr(1, 2)]
+    assert [(1 / (2 * a), 2 - 2 * a) for a in (Fr(1, 3), Fr(3, 4))] == [
+        (Fr(3, 2), Fr(4, 3)),
+        (Fr(2, 3), Fr(1, 2)),
+    ]
+    for level in range(2, 17):  # fractional superstrings
+        a = Fr(2, level + 2)
+        assert 1 - 2 * a * (2 - 2 * a) == Fr((level - 2) ** 2, (level + 2) ** 2)
+        assert Fr(16, level) * Fr(3 * level, level + 2) == 24 * a
+
+    # core-whole: room of each side in D dimensions; what D = 8 leaves on the side of 12
+    for d in range(4, 11):
+        assert 24 - (d - 2) == 26 - d and 12 - 3 * h * (d - 2) == 15 - 3 * h * d
+    assert 15 - 3 * h * 8 == 3 and 3 / h == 6 < 8 and h - Fr(6, 16) == Fr(1, 8) < 3 * Fr(1, 16)
+    # Astra's control: content 3 and cost 1/2 without a free fermion, SU(2) at level 10 with Ising
+    assert Fr(3 * 10, 12) + h == 3 and Fr(2 * 3, 12) == h
+
+    # core-seen24: 24 - 12 k >= 12 / k only for k = 1
+    assert [k for k in (Fr(j, 20) for j in range(1, 60)) if 24 - 12 * k >= 12 / k] == [1]
+    assert 24 - 24 * Fr(1, 6) == 20 and 12 / (2 * Fr(1, 6)) == 36
+
+    # core-review9: squares of the numbers of ground states
+    def whole(square):
+        return math.isqrt(square) ** 2 == square
+
+    assert not whole(16**2 * 2 * 2 * 2) and not whole(16**2 * 2 * 4 * 4)
+    assert math.isqrt(12**2 * 3 * 27) == 108 and math.isqrt(81 * 3 * 3) == 27
+
+    # core-review10: first trace of the eta quotient at the ceiling; the balance
+    def first(n):
+        """exponents r_d with sum over d of gcd(c, d)^2 r_d / d = 0 for c < n and -24 for c = n"""
+        d = [x for x in range(1, n + 1) if n % x == 0]
+        m = [[Fr(math.gcd(c, x) ** 2, x) for x in d] + [Fr(-24 * (c == n))] for c in d]
+        # rows: order at each cusp; the pole sits at one cusp
+        for i in range(len(d)):
+            p = next(j for j in range(i, len(d)) if m[j][i])
+            m[i], m[p] = m[p], m[i]
+            m[i] = [x / m[i][i] for x in m[i]]
+            for j in range(len(d)):
+                if j != i:
+                    m[j] = [x - m[j][i] * y for x, y in zip(m[j], m[i], strict=True)]
+        return -m[0][-1]
+
+    traces = {n: first(n) for n in (1, 2, 6, 7, 8, 9, 11)}
+    assert traces == {1: 24, 2: -8, 6: 1, 7: Fr(-1, 2), 8: 0, 9: 0, 11: Fr(-1, 5)}
+    assert Fr(12 * 4, 24) == 1 + 6 * Fr(5, 6) + 3 * Fr(2, 3) + 2 * Fr(1, 2) - 7
+    assert Fr(24, ways(2) ** 3) == Fr(24, 27) and 2 * ways(8) == 2 * ways(9) == 24
+
+    # core-planefam: signs, ways to make three, pairs of planes
+    sizes = [0] + [s * 2**j for j in range(5) for s in (1, -1)]
+    three = {
+        tuple(sorted(x, reverse=True)) for x in itertools.product(sizes, repeat=3) if sum(x) == 3
+    }
+    assert {x for x in three if min(x) >= 0} == {(1, 1, 1), (2, 1, 0)} and len(three) == 6
+    assert [n for n in range(1, 9) if math.comb(n, 2) == n] == [3]
+    assert "(2, 1, 0): 86.79, (1, 1, 1): 11.24" in text("core_planefam")
+
+    # core-mattercost: c (n - c) / (2 n) for every state; matter pays 1 / (2 n)
+    for n in (1, 2, 3, 4):
+        states = [
+            [s * (j == i) for j in range(4)] for i in range(4) for s in (1, -1)
+        ] + [list(x) for x in itertools.product((Fr(1, 2), Fr(-1, 2)), repeat=4)]
+        for s in states:
+            inner = s[4 - n :]
+            q = sum(inner)
+            rest = Fr(1, 2) * sum(x * x for x in inner) - Fr(q * q, 2 * n)
+            assert any(rest == Fr(c * (n - c), 2 * n) for c in range(n + 1))
+    assert Fr(1, 8) + Fr(1, 24) == Fr(1, 6) and 1 - 2 * Fr(1, 3) == Fr(1, 3)
+    assert [n for n in range(1, 5) if 24 * Fr(1, 2 * n) == 10 - 2 * n] == [2, 3]
+
+    # core-m1mark: the table of remainders, read again
+    part = text("core_m1mark").split("one line for each multiplet")[1].split("handed components")[0]
+    handed = {}
+    for line in part.splitlines():
+        kind = line.split()[:1]
+        if kind and kind[0] in ("Q", "u", "d", "L", "e"):
+            handed[kind[0]] = re.findall(r" \d+\.\d(\*?) (\d{5})", line)
+    clean = {k: [x[1] for x in v if not x[0]] for k, v in handed.items()}
+    assert {k: (len(v), sum(x[0] == "0" for x in v)) for k, v in clean.items()} == {
+        "Q": (4, 1),
+        "u": (3, 1),
+        "d": (10, 3),
+        "L": (9, 4),
+        "e": (5, 2),
+    }
+    assert all(x != "00000" for v in clean.values() for x in v)
+    assert json.loads((data / "core_m1mark_filter70.json").read_text())
+
+    # core-torsion: 26 states of charge 1 and one of charge -2 for each family
+    assert 26 - 2 == 12 * 2 and -216 == 12 * -18

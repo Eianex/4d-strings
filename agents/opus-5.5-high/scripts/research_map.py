@@ -985,7 +985,7 @@ def main():
         n | {"state": STATES[n["state"]], "certainty": CERTAINTY[n["certainty"]]} for n in nodes
     ]
     text = {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "counts": counts,
         "nodes": full,
         "links": [dict(zip(("a", "b", "label"), x, strict=True)) for x in links],

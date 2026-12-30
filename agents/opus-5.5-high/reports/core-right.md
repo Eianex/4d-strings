@@ -231,3 +231,7 @@ R11535 a R11539 quedan libres.
 
 - `core_right.py` se ha repetido entero: misma salida. El balance, las profundidades y el orden de cada giro se han rehecho aparte en la prueba, con fracciones exactas.
 - **M52 no es una cuerda de la cadena** de `core-chain`: su signo no es un paso propio. Que su lado derecho dé la ley al pie de la letra no la convierte en el tercer paso de esa cadena.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- **La pregunta sobre el estado de −1/6 está contestada (`core-sixth`, R11560 a R11562).** Solo, no forma ninguna partícula. Con una vibración de 1/6 llega a cero y es un escalar cargado sin masa a nivel árbol. No es una partícula pesada; la primera pesada de esa clase es la siguiente, a 0,816 M_s.

@@ -7166,3 +7166,383 @@ def test_r11440_r11534_stored_data_of_integration_65():
     families = {k: v for k, v in counts.items() if "17/3" in k or "5/3" in k}
     assert sum(families.values()) == 41 and all("no tachyon" not in k for k in families)
     assert sum(v for k, v in counts.items() if "'5/3'" in k) == 5
+
+
+def test_r11500_r11653_stored_data_of_integration_66():
+    """Integration 66: version B of the law, M53 and M54, the 1/6 of M52 and its energy."""
+    import json
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import combinations_with_replacement, product
+    from math import cos, gcd, pi, sqrt
+    from pathlib import Path
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    names = ("sixth", "hyper", "depths", "min", "m53")
+    text = {n: (base / f"core_{n}.txt").read_text() for n in names}
+
+    # R11604, R11605, R11620: turns of exact order n that an integer matrix can do and that keep
+    # one supercharge of each kind (the angles add to a whole turn), with det(1 - g)
+    def turns(n, planes):
+        out = {}
+        units = [u for u in range(1, n + 1) if gcd(u, n) == 1]
+        for a in combinations_with_replacement(range(1, n // 2 + 1), planes):
+            if gcd(gcd(*a), n) != 1:
+                continue
+            if not any(
+                sum(s * x for s, x in zip(sg, a, strict=True)) % n == 0
+                for sg in product((1, -1), repeat=planes)
+            ):
+                continue
+            angles = Counter(s * x % n for x in a for s in (1, -1))
+            if all(
+                sorted(u * k % n for k in angles.elements()) == sorted(angles.elements())
+                for u in units
+            ):
+                det = 1.0
+                for x in a:
+                    det *= 2 - 2 * cos(2 * pi * x / n)
+                out[a] = round(det)
+        return out
+
+    six = {n: turns(n, 2) for n in range(2, 31)}  # two planes turned: D = 6
+    four = {n: turns(n, 3) for n in range(2, 31)}  # three planes turned: D = 4
+    assert {n: v for n, v in six.items() if v} == {
+        2: {(1, 1): 16},
+        3: {(1, 1): 9},
+        4: {(1, 1): 4},
+        6: {(1, 1): 1},
+    }
+    assert {n: sorted(v.values()) for n, v in four.items() if v} == {
+        3: [27],
+        4: [16],
+        6: [3, 12],
+        7: [7],
+        8: [4, 8],
+        12: [3, 4],
+    }
+    # an even lattice with one class needs rank 8, 16, ...: rank 4 with det 1 does not exist
+    fits6 = [n for n, v in six.items() if any(d > 1 for d in v.values())]
+    assert fits6 == [2, 3, 4]
+    only4 = [n for n, v in four.items() if v and n not in fits6]
+    assert only4 == [6, 7, 8, 12]
+
+    # R11600, R11601: 1 + 6 d1 + 3 d2 + 2 d3 and D - 2 = 2 (1 + n - zeros)
+    third, half = F(1, 3), F(1, 2)
+    depths = {"M30": (third, third, 0), "M43": (half, third, 0), "M51": (half, third, half)}
+    totals = {k: 1 + 6 * a + 3 * b + 2 * c for k, (a, b, c) in depths.items()}
+    assert totals == {"M30": 4, "M43": 5, "M51": 6}
+    assert all(2 * (1 + (t - 1) - (t - 1)) == 2 for t in totals.values())
+
+    # R11541, R11550: k_Y = 2 (4 - 2/3 - 1/2 - w^2) and the version with two copies
+    def bound(w2, copies=1):
+        return 2 * (4 - copies * F(7, 6) - w2) / copies
+
+    assert [bound(F(w)) for w in ("0", "1/2", "1", "3/2", "2")] == [
+        F(17, 3),
+        F(14, 3),
+        F(11, 3),
+        F(8, 3),
+        F(5, 3),
+    ]
+    assert (bound(F(0), 2), bound(half, 2)) == (F(5, 3), F(7, 6))
+
+    six_y = (0, 0, 1, 1, 1, 0, 0, 3, -3, 3, 0, 0, 0, 0, 0, 0)
+    # R11642, R11644, R11645: M53, ranks, B - L and the sisters, from the stored output
+    out = text["m53"]
+    heavy = re.findall(r"up to (\d) fields: .*?heavy (\d+) of 116", out)
+    assert [int(h) for n, h in heavy if n in "34567"] == [96, 96, 104, 104, 116]
+    vector = [6, -6, 2, 2, 2, 6, -6, -6, 6, -6, -6, -6, -6, -6, 6, -6]
+    assert 2 * F(sum(v * v for v in vector), 144) == F(20, 3)
+    # core_m53.py takes the charges of the opposite hand, minus the 6Y of core_hyper.py
+    assert F(-sum(a * b for a, b in zip(vector, six_y, strict=True)), 72) == F(2, 3)
+    lines = [x.split("scalars ")[1] for x in out.splitlines() if x.startswith("   scalars ")]
+    entry = r"\((\d\d)\|(\d)\|\d\)_Y=(-?\d+)/6 B-L=(-?[\d.]+)"
+    weights = [
+        (c, int(w), F(int(y), 6), round(float(q), 2))
+        for c, w, y, q in re.findall(entry, lines[0])
+    ]
+    assert len(weights) == 9 and ("00", 0, F(0), 0.0) in weights
+    for colour, weak, y, q in weights:
+        if q and colour == "00":
+            assert (y + F(weak, 2)).denominator == 2
+    left = re.findall(r"k_Y 5/3 ; extra charges left (\d) .*?L among them (\w+) .*? : (\d+) r", out)
+    assert min(int(k) for k, *_ in left) == 1 and sum(int(n) for *_, n in left) == 464
+    assert sum(int(n) for _, b, n in left if b == "True") == 346
+
+    # R11580, R11584: m colours and n weak copies joined, whole charges; M55 (daughter 171)
+    copies = ((1, 1), (1, 2), (1, 3), (1, 4), (2, 1), (2, 2))
+    levels = {(m, n): 8 - F(4 * m, 3) - n for m, n in copies}
+    ratios = {k: v / k[1] for k, v in levels.items()}
+    assert levels[2, 2] == F(10, 3) and ratios[2, 2] == F(5, 3) and ratios[1, 1] == F(17, 3)
+    assert [ratios[1, n] for n in (2, 3, 4)] == [F(7, 3), F(11, 9), F(2, 3)]
+    m55 = (0, 0, -3, 3, 3, -3, 0, 0, -1, -1, -1, -1, 1, 1, -3, -3)
+    assert 2 * F(sum(y * y for y in m55), 36) == levels[2, 2]
+
+    # R11545, R11547: M53 from its stored line
+    assert 2 * F(sum(y * y for y in six_y), 36) == F(5, 3)
+    m53 = text["hyper"].split("== best")[1].split("\nclass 49 two")[2].split("\nclass ")[0]
+    line = m53.split("fermions ")[1].split("\n")[0]
+    dim = {"00": 1, "01": 3, "10": 3}
+    rows = re.findall(r"(\d+) x \((\d\d)\|(\d)\)_(-?[\d.]+)(\*?)( A11)?", line)
+    states = [
+        (int(m) * dim[c] * (1 + int(w)) * (2 if h else 1), c, w, float(y), star)
+        for m, c, w, y, star, h in rows
+    ]
+    assert sum(n for n, *_, star in states if star) == 116 == 92 + 24
+    assert abs(sum(n * y for n, _, _, y, _ in states)) < 0.02  # hypercharges add to zero
+    assert "(96, 116, 66, 36)" in m53 and 116 - 96 == 20
+
+    # R11622, R11627, R11632: steps below zero in the stored lists
+    lists = json.loads((base / "core_depths.json").read_text())["lists"]
+    assert sum(v["shifts"] for v in lists.values()) == 2050518
+    assert all(sum(v["steps below zero"].values()) == v["shifts"] for v in lists.values())
+    assert all(v["sum rule fails"] == 0 for v in lists.values())
+    zero = {k: v["steps below zero"].get("0", 0) for k, v in lists.items()}
+    assert {k: n for k, n in zero.items() if n} == {"e8": 12, "e6": 18}
+    assert {h: 2 * (h - 3) for h in (5, 6, 12)} == {5: 4, 6: 6, 12: 18}
+    ceiling = {h: 18 + F(10, 3) * (h - 3) for h in (5, 6, 7, 12)}
+    assert [h for h, c in ceiling.items() if c >= 22 + 6 + 2] == [7, 12] and ceiling[12] == 48
+    found = re.findall(r"no loose fraction: (\d+) one heavy up: (\d+)", text["depths"])
+    assert (sum(int(a) for a, _ in found), sum(int(b) for _, b in found)) == (91, 22)
+    assert "{'V': (22, 22, 126, 15, 15), 'k_Y': 2.33333, 'forces': 48, 'n': 0" in text["depths"]
+
+    # R11560 to R11563: the 1/6 of M52
+    assert [-e + e for e in (F(1), half, F(1, 6))] == [0, 0, 0]
+    assert 3 * 2 * 12 == 72 and 3 * 12 == 36
+    assert "helicities {0.0: 72, 0.5: 36}" in text["sixth"]
+    assert round(2 * sqrt(1 / 6), 3) == 0.816
+
+    # R11502 to R11505: energies of the 11 strings
+    energy = re.findall(r"^  ([+-]0\.0\d+) +-?[\d.]+ +(\d+)  \[", text["min"], re.M)
+    assert len(energy) == 11
+    tied = sorted(int(f) for e, f in energy if e == "+0.013213309")
+    assert tied == [88, 88, 114, 114, 116, 166, 170]
+    values = sorted({float(e) for e, _ in energy})
+    assert len(values) == 4 and values.index(0.013213309) == 2
+    assert [round(v - 0.013213309, 4) for v in values[1:]] == [-0.0202, 0, 0.0101]
+    # R11508: 245 untwisted complex scalars, masses proportional to the abelian charge
+    planes = {1: {-6: 12, 0: 36, 3: 30}, 2: {-6: 12, 0: 36, 3: 30}, 3: {-1: 24, 0: 45, 2: 15}}
+    signs = Counter()
+    for masses in planes.values():
+        for value, number in masses.items():
+            signs[(value > 0) - (value < 0)] += number
+    signs[0] += 5  # sizes and shapes of the torus
+    assert signs == {-1: 48, 0: 122, 1: 75} and sum(signs.values()) == 245
+
+
+def test_r11680_r11791_stored_data_of_integration_67():
+    """Integration 67: the three steps, colour and weak force with Wilson lines, M55 and M56."""
+    import json
+    import re
+    from fractions import Fraction as F
+    from itertools import combinations_with_replacement, product
+    from math import cos, gcd, pi
+    from pathlib import Path
+
+    import numpy as np
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    names = ("m55", "steps", "quark", "lineas", "forces")
+    text = {n: (base / f"core_{n}.txt").read_text() for n in names}
+
+    # R11740, R11741, R11746: turns (0, a, b, a + b) with integer matrices, every power tested
+    def primes(n):
+        return tuple(p for p in range(2, n + 1) if n % p == 0 and all(p % q for q in range(2, p)))
+
+    def fits(n, turn):
+        for k in range(1, n):
+            power = [k * x % n for x in turn]
+            moved = [x for x in power if x]
+            det = 1.0
+            for x in moved:
+                det *= 2 - 2 * cos(2 * pi * x / n)
+            if len(moved) == 2 and round(det) == 1:  # even lattice of rank 4 with one class
+                return False
+        return True
+
+    good = {}
+    for n in range(2, 31):
+        units = [u for u in range(1, n + 1) if gcd(u, n) == 1]
+        for planes in (2, 3):
+            for a in combinations_with_replacement(range(1, n // 2 + 1), planes):
+                if gcd(gcd(*a), n) != 1 or not any(
+                    sum(s * x for s, x in zip(sg, a, strict=True)) % n == 0
+                    for sg in product((1, -1), repeat=planes)
+                ):
+                    continue
+                angles = sorted(s * x % n for x in a for s in (1, -1))
+                if any(sorted(u * k % n for k in angles) != angles for u in units):
+                    continue
+                good.setdefault((primes(n), 10 - 2 * planes), []).append((n, a, fits(n, a)))
+    kept = {k: [(n, a) for n, a, ok in v if ok] for k, v in good.items()}
+    assert kept[(2, 3), 6] == []
+    assert kept[(2, 3), 4] == [(6, (1, 1, 2)), (6, (1, 2, 3)), (12, (1, 4, 5))]
+    assert (12, (1, 5, 6), False) in good[(2, 3), 4]
+    assert {p for p, _ in good} == {(2,), (3,), (2, 3), (7,)}
+    assert [n for n, _ in kept[(2,), 6]] == [2, 4] and len(kept[(2,), 4]) == 3
+
+    # R11742, R11743: ways to close, n times the product of 1 + 1/p
+    def ways(n):
+        w = F(n)
+        for p in primes(n):
+            w *= 1 + F(1, p)
+        return w
+
+    assert [n for n in range(2, 200) if len(primes(n)) > 1 and 2 * ways(n) <= 24] == [6]
+    best = {j: min(ways(n) for n in range(1, 200) if len(primes(n)) == j) for j in range(4)}
+    assert [F(24) / best[j] for j in range(4)] == [24, 8, 2, F(1, 3)]
+    assert [k for k in range(0, 24, 8) if -1 + F(k, 16) >= 0] == [16]  # R11745
+
+    # R10729, R11790: the antiparticle reverses the spin in each transverse plane
+    hand = {d: (-1) ** ((d - 2) // 2) for d in (4, 6, 8, 10)}
+    assert hand == {4: -1, 6: 1, 8: -1, 10: 1}
+
+    # roots of E8 and forces kept by a set of phases
+    ones = np.eye(8)
+    e8 = [
+        s * ones[i] + t * ones[j]
+        for i in range(8)
+        for j in range(i)
+        for s in (1, -1)
+        for t in (1, -1)
+    ]
+    e8 += [np.array(s) / 2 for s in product((1, -1), repeat=8) if np.prod(s) > 0]
+    e8 = np.array(e8)
+    assert len(e8) == 240
+
+    def factors(roots):
+        """(number of roots, rank) of each simple factor"""
+        near, left, out = np.abs(roots @ roots.T) > 0.5, set(range(len(roots))), []
+        while left:
+            seen, stack = set(), [min(left)]
+            while stack:
+                x = stack.pop()
+                if x not in seen:
+                    seen.add(x)
+                    stack += [int(y) for y in np.flatnonzero(near[x]) if y not in seen]
+            left -= seen
+            out.append((len(seen), int(np.linalg.matrix_rank(roots[sorted(seen)], tol=1e-6))))
+        return sorted(out)
+
+    def kept_by(shifts):
+        x = np.stack([e8 @ np.array(s) for s in shifts])
+        return e8[(np.abs(x - np.round(x)) < 1e-6).all(0)]
+
+    # R11760, R11780 again: all elements of order 2 and 3 of one E8 (SU(3) = 6 roots, SU(2) = 2)
+    simple = []
+    height = e8 @ np.array([1.0, 0.31, 0.097, 0.0301, 0.00911, 0.00273, 0.00083, 0.0247])
+    positive = e8[height > 0]
+    for r in positive:
+        rest = [r - q for q in positive if abs((r - q) @ (r - q) - 2) < 1e-6]
+        if not any((np.abs(positive - v).max(1) < 1e-6).any() for v in rest):
+            simple.append(r)
+    simple = np.array(simple)
+    assert simple.shape == (8, 8)
+    pair = np.round(e8 @ simple.T).astype(int)
+    for n, colour, weak in ((2, 0, 120), (3, 2240, 0)):
+        count, cache = [0, 0, 0], {}
+        for tup in product(range(n), repeat=8):
+            on = pair @ np.array(tup) % n == 0
+            key = on.tobytes()
+            if key not in cache:
+                found = factors(e8[on])
+                cache[key] = ((6, 2) in found, (2, 1) in found)
+            c, w = cache[key]
+            count = [count[0] + c, count[1] + w, count[2] + (c and w)]
+        assert count == [colour, weak, 0]
+
+    # R11781, R11784, R11787: forces and group of the three D = 6 strings, from the stored phases
+    def stored(block):
+        found = re.findall(r"(\d) (V|A\d?) = \[([^\]]*)\]", block)
+        return {k: np.array([float(x) for x in v.split(",")]) / int(n) for n, k, v in found}
+
+    def whole(v):
+        """v lies in E8 + E8"""
+        ok = True
+        for part in (v[:8], v[8:]):
+            twice = np.round(2 * part)
+            ok &= bool(np.abs(2 * part - twice).max() < 1e-6 and len(set(twice % 2)) == 1)
+            ok &= abs(part.sum() / 2 - round(part.sum() / 2)) < 1e-6
+        return ok
+
+    out = text["lineas"]
+    two = out.split("same string, torus of any size")[1].split("== short")[0]
+    one, four = out.split("with ONE line of order 3")[1].split("with FOUR lines of order 2")
+    cases = (
+        (two, 3, 27, 278, 34, [[(2, 1), (2, 1), (6, 2)], [(2, 1), (6, 2)]]),
+        (one, 3, 9, 320, 76, [[(6, 2), (30, 5)], [(2, 1), (2, 1), (20, 4)]]),
+        (four, 2, 32, 288, 44, [[(2, 1), (6, 2)], [(20, 4)]]),
+    )
+    for block, order, size, matter, forces, blocks in cases:
+        phases = list(stored(block).values())
+        assert order ** len(phases) == size and all(whole(order * v) for v in phases)
+        trivial = [
+            c
+            for c in product(range(order), repeat=len(phases))
+            if whole(sum(k * v for k, v in zip(c, phases, strict=True)))
+        ]
+        assert trivial == [(0,) * len(phases)]  # the group has exactly that many elements
+        halves = [kept_by([v[a : a + 8] for v in phases]) for a in (0, 8)]
+        assert [factors(h) for h in halves] == blocks
+        assert sum(len(h) for h in halves) + 16 == forces and matter - forces == 244
+        assert f"matter {matter} - forces {forces} = 244" in block
+
+    # R11765, R11769: smallest orders and loose charges
+    least = re.findall(r"^   (A4|D5|E6|E7|E8) .*smallest with both: (\d+)", text["quark"], re.M)
+    assert dict(least) == {"A4": "2", "D5": "3", "E6": "4", "E7": "5", "E8": "6"}
+
+    # R11681 to R11684: the extra force of M55
+    b = [F(x, 3) for x in (0,) * 8 + (-1, -1, -1, -1, 1, 1, 3, 3)]
+    assert 2 * sum(x * x for x in b) == F(16, 3)
+    row = r"\((\d), (\d), (\d)\) (-?\d)  B' = (-?[\d/]+) : (\d+) (\d+) (\d)"
+    rows = re.findall(row, text["m55"])
+    net = {(c, d, w, int(y)): (F(q), int(n)) for c, d, w, y, q, _, _, n in rows}
+    assert net["0", "1", "1", 1] == (F(1, 3), 3) and net["1", "0", "0", -4] == (F(-1, 3), 3)
+    assert (net["0", "0", "1", -3], net["0", "0", "1", 3]) == ((0, 6), (-1, 3))
+    assert (net["0", "0", "0", 6], net["0", "0", "0", -6]) == ((0, 6), (1, 3))
+    assert sum(q * n for q, n in net.values()) != 0  # dimensions matter: count them
+    dims = {k: (3 if "1" in k[:2] else 1) * (1 + int(k[2])) for k in net}
+    assert sum(dims[k] * q * n for k, (q, n) in net.items()) == 0
+    assert sum(dims[k] * q**3 * n for k, (q, n) in net.items()) == 0
+    assert "(('no colour weight, charge 0', \"B' = 0\"): 282" in text["m55"].replace("{", "(")
+
+    # R11724: anomalies of a force that allows the masses, one family, b = 1 on B - L
+    q, lep = F(1, 3), F(-1)
+    assert 3 * q + lep == 0 and 6 * q - 3 * q - 3 * q + 2 * lep - lep == -1
+    # R11725: 397, 48 and 184 of 464 readings
+    lines = re.findall(
+        r"k_Y (\d+/3) : extra force on every net copy of (\w+).*?; of (\w+) .*?: (\d+) readings",
+        text["forces"],
+    )
+    freed, total = {}, {}
+    for k, before, after, n in lines:
+        if before != "none":
+            total[k] = total.get(k, 0) + int(n)
+            freed[k] = freed.get(k, 0) + int(n) * (after == "none")
+    assert total == {"17/3": 397, "5/3": 464, "8/3": 48}
+    assert freed == {"17/3": 397, "5/3": 184, "8/3": 48}
+    # R11720 to R11722, R11726, R11729: extra charges and carriers left
+    table = re.findall(
+        r"^(.*?) (all|parity.*?) \{.*?'C': (\d).*?'D violation': ([\d.e-]+)(?:, 'group left': (\d+)"
+        r".*?ordinary matter': (\d+))?",
+        text["forces"],
+        re.M,
+    )
+    allon = {n: (int(g), int(m)) for n, r, _, _, g, m in table if r == "all"}
+    assert all(m == 12 for _, m in allon.values()) and allon["M43"] == (12, 12)
+    assert len([n for n in allon if n.startswith("M43 daughter")]) == 21
+    parity = {(n, r): (int(m) - 12 if m else None) for n, r, _, _, _, m in table if r == "parity"}
+    extra = {n: m for (n, _), m in parity.items() if m}
+    assert extra.pop("M46") == 1 and extra.pop("M47") == 1
+    assert {n.split()[-1]: m for n, m in extra.items()} == {
+        "128": 1, "164": 1, "172": 1, "203": 2, "205": 1,
+    }
+    assert {n.split()[-1] for (n, _), m in parity.items() if m is None} == {"72", "122"}
+    # R11730, R11731: M56, daughter 51
+    assert "different on neutral fields and matter: 256" in text["forces"] and 132 + 48 + 12 == 192
+    sets = [s for s in json.loads((base / "core_forces_51.json").read_text())["sets"]]
+    deep = [s for s in sets if s["deg"] == 4 and s["whole"]]
+    assert len(deep) == 12 and {len(s["X"]) for s in deep} <= set(range(14, 22))
+    assert {s["free"] for s in deep} <= set(range(1, 9))

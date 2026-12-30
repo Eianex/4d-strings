@@ -1,0 +1,208 @@
+## tower
+
+== turn (7, 1, 2)/6
+   class 0: E 0: 1 x NS helicity -1 (oscillator 0); E 0: 6 x NS helicity 0 (oscillator 0); E 0: 1 x NS helicity 1 (oscillator 0); E 0: 4 x R helicity -0.5 (oscillator 0); E 0: 4 x R helicity 0.5 (oscillator 0)
+   class 1: E -1/6: 1 x NS helicity 0 (oscillator 0); E 0: 2 x NS helicity 0 (oscillator 1/6); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/2: 1 x NS helicity -1 (oscillator 0); E 1/2: 1 x NS helicity 0 (oscillator 0); E 1/2: 4 x NS helicity 0 (oscillator 1/6); E 1/2: 10 x NS helicity 0 (oscillator 2/3); E 1/2: 1 x NS helicity 1 (oscillator 0); E 1/2: 8 x R helicity -0.5 (oscillator 1/3); E 1/2: 2 x R helicity -0.5 (oscillator 1/6); E 1/2: 2 x R helicity 0.5 (oscillator 0); E 1/2: 6 x R helicity 0.5 (oscillator 1/2); E 1/2: 2 x R helicity 0.5 (oscillator 1/6); E 1/3: 2 x NS helicity 0 (oscillator 0); E 1/3: 6 x NS helicity 0 (oscillator 1/2); E 1/3: 1 x R helicity -0.5 (oscillator 0); E 1/3: 4 x R helicity -0.5 (oscillator 1/6); E 1/3: 1 x R helicity 0.5 (oscillator 0); E 1/3: 4 x R helicity 0.5 (oscillator 1/3); E 1/6: 4 x NS helicity 0 (oscillator 1/3); E 1/6: 2 x R helicity -0.5 (oscillator 0); E 1/6: 2 x R helicity 0.5 (oscillator 1/6)
+   class 2: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 1/3); E 1/3: 3 x R helicity 0.5 (oscillator 0)
+   class 3: E 0: 2 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/2: 2 x NS helicity -1 (oscillator 0); E 1/2: 4 x NS helicity 0 (oscillator 0); E 1/2: 8 x NS helicity 0 (oscillator 1/2); E 1/2: 2 x NS helicity 1 (oscillator 0); E 1/2: 4 x R helicity -0.5 (oscillator 0); E 1/2: 4 x R helicity -0.5 (oscillator 1/2); E 1/2: 4 x R helicity 0.5 (oscillator 0); E 1/2: 4 x R helicity 0.5 (oscillator 1/2)
+   class 4: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 0); E 1/3: 3 x R helicity 0.5 (oscillator 1/3)
+   class 5: E -1/6: 1 x NS helicity 0 (oscillator 0); E 0: 2 x NS helicity 0 (oscillator 1/6); E 0: 1 x R helicity -0.5 (oscillator 0); E 1/2: 1 x NS helicity -1 (oscillator 0); E 1/2: 1 x NS helicity 0 (oscillator 0); E 1/2: 4 x NS helicity 0 (oscillator 1/6); E 1/2: 10 x NS helicity 0 (oscillator 2/3); E 1/2: 1 x NS helicity 1 (oscillator 0); E 1/2: 2 x R helicity -0.5 (oscillator 0); E 1/2: 6 x R helicity -0.5 (oscillator 1/2); E 1/2: 2 x R helicity -0.5 (oscillator 1/6); E 1/2: 8 x R helicity 0.5 (oscillator 1/3); E 1/2: 2 x R helicity 0.5 (oscillator 1/6); E 1/3: 2 x NS helicity 0 (oscillator 0); E 1/3: 6 x NS helicity 0 (oscillator 1/2); E 1/3: 1 x R helicity -0.5 (oscillator 0); E 1/3: 4 x R helicity -0.5 (oscillator 1/3); E 1/3: 1 x R helicity 0.5 (oscillator 0); E 1/3: 4 x R helicity 0.5 (oscillator 1/6); E 1/6: 4 x NS helicity 0 (oscillator 1/3); E 1/6: 2 x R helicity -0.5 (oscillator 1/6); E 1/6: 2 x R helicity 0.5 (oscillator 0)
+
+== turn (2, 2, 2)/6
+   class 0: E 0: 1 x NS helicity -1 (oscillator 0); E 0: 6 x NS helicity 0 (oscillator 0); E 0: 1 x NS helicity 1 (oscillator 0); E 0: 4 x R helicity -0.5 (oscillator 0); E 0: 4 x R helicity 0.5 (oscillator 0)
+   class 1: E 0: 1 x R helicity -0.5 (oscillator 0); E 1/2: 1 x NS helicity -1 (oscillator 0); E 1/2: 1 x NS helicity 0 (oscillator 0); E 1/2: 9 x NS helicity 0 (oscillator 1/3); E 1/2: 1 x NS helicity 1 (oscillator 0); E 1/3: 3 x R helicity -0.5 (oscillator 1/3); E 1/3: 3 x R helicity 0.5 (oscillator 0); E 1/6: 3 x NS helicity 0 (oscillator 0)
+   class 2: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 1/3); E 1/3: 3 x R helicity 0.5 (oscillator 0)
+   class 3: E -1/2: 1 x NS helicity 0 (oscillator 0); E 0: 4 x R helicity -0.5 (oscillator 0); E 0: 4 x R helicity 0.5 (oscillator 0); E 1/2: 6 x NS helicity -1 (oscillator 0); E 1/2: 12 x NS helicity 0 (oscillator 0); E 1/2: 8 x NS helicity 0 (oscillator 1); E 1/2: 6 x NS helicity 1 (oscillator 0)
+   class 4: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 0); E 1/3: 3 x R helicity 0.5 (oscillator 1/3)
+   class 5: E 0: 1 x R helicity 0.5 (oscillator 0); E 1/2: 1 x NS helicity -1 (oscillator 0); E 1/2: 1 x NS helicity 0 (oscillator 0); E 1/2: 9 x NS helicity 0 (oscillator 1/3); E 1/2: 1 x NS helicity 1 (oscillator 0); E 1/3: 3 x R helicity -0.5 (oscillator 0); E 1/3: 3 x R helicity 0.5 (oscillator 1/3); E 1/6: 3 x NS helicity 0 (oscillator 0)
+
+== turn (1, 1, -2)/6
+   class 0: E 0: 1 x NS helicity -1 (oscillator 0); E 0: 6 x NS helicity 0 (oscillator 0); E 0: 1 x NS helicity 1 (oscillator 0); E 0: 4 x R helicity -0.5 (oscillator 0); E 0: 4 x R helicity 0.5 (oscillator 0)
+   class 1: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/2: 2 x NS helicity -1 (oscillator 1/6); E 1/2: 2 x NS helicity 0 (oscillator 0); E 1/2: 6 x NS helicity 0 (oscillator 1/2); E 1/2: 8 x NS helicity 0 (oscillator 1/3); E 1/2: 2 x NS helicity 1 (oscillator 1/6); E 1/2: 8 x R helicity -0.5 (oscillator 1/3); E 1/2: 2 x R helicity -0.5 (oscillator 1/6); E 1/2: 2 x R helicity 0.5 (oscillator 0); E 1/2: 6 x R helicity 0.5 (oscillator 1/2); E 1/2: 2 x R helicity 0.5 (oscillator 1/6); E 1/3: 1 x NS helicity -1 (oscillator 0); E 1/3: 4 x NS helicity 0 (oscillator 1/3); E 1/3: 4 x NS helicity 0 (oscillator 1/6); E 1/3: 1 x NS helicity 1 (oscillator 0); E 1/3: 1 x R helicity -0.5 (oscillator 0); E 1/3: 4 x R helicity -0.5 (oscillator 1/6); E 1/3: 1 x R helicity 0.5 (oscillator 0); E 1/3: 4 x R helicity 0.5 (oscillator 1/3); E 1/6: 2 x NS helicity 0 (oscillator 0); E 1/6: 2 x NS helicity 0 (oscillator 1/6); E 1/6: 2 x R helicity -0.5 (oscillator 0); E 1/6: 2 x R helicity 0.5 (oscillator 1/6)
+   class 2: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 0); E 1/3: 3 x R helicity 0.5 (oscillator 1/3)
+   class 3: E 0: 2 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 0: 1 x R helicity 0.5 (oscillator 0); E 1/2: 2 x NS helicity -1 (oscillator 0); E 1/2: 4 x NS helicity 0 (oscillator 0); E 1/2: 8 x NS helicity 0 (oscillator 1/2); E 1/2: 2 x NS helicity 1 (oscillator 0); E 1/2: 4 x R helicity -0.5 (oscillator 0); E 1/2: 4 x R helicity -0.5 (oscillator 1/2); E 1/2: 4 x R helicity 0.5 (oscillator 0); E 1/2: 4 x R helicity 0.5 (oscillator 1/2)
+   class 4: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 0); E 1/3: 3 x NS helicity 0 (oscillator 1/3); E 1/3: 3 x R helicity -0.5 (oscillator 1/3); E 1/3: 3 x R helicity 0.5 (oscillator 0)
+   class 5: E 0: 1 x NS helicity 0 (oscillator 0); E 0: 1 x R helicity -0.5 (oscillator 0); E 1/2: 2 x NS helicity -1 (oscillator 1/6); E 1/2: 2 x NS helicity 0 (oscillator 0); E 1/2: 6 x NS helicity 0 (oscillator 1/2); E 1/2: 8 x NS helicity 0 (oscillator 1/3); E 1/2: 2 x NS helicity 1 (oscillator 1/6); E 1/2: 2 x R helicity -0.5 (oscillator 0); E 1/2: 6 x R helicity -0.5 (oscillator 1/2); E 1/2: 2 x R helicity -0.5 (oscillator 1/6); E 1/2: 8 x R helicity 0.5 (oscillator 1/3); E 1/2: 2 x R helicity 0.5 (oscillator 1/6); E 1/3: 1 x NS helicity -1 (oscillator 0); E 1/3: 4 x NS helicity 0 (oscillator 1/3); E 1/3: 4 x NS helicity 0 (oscillator 1/6); E 1/3: 1 x NS helicity 1 (oscillator 0); E 1/3: 1 x R helicity -0.5 (oscillator 0); E 1/3: 4 x R helicity -0.5 (oscillator 1/3); E 1/3: 1 x R helicity 0.5 (oscillator 0); E 1/3: 4 x R helicity 0.5 (oscillator 1/6); E 1/6: 2 x NS helicity 0 (oscillator 0); E 1/6: 2 x NS helicity 0 (oscillator 1/6); E 1/6: 2 x R helicity -0.5 (oscillator 1/6); E 1/6: 2 x R helicity 0.5 (oscillator 0)
+## levels
+
+== six: physical states without inner momentum, by class and energy E (mass = 2 sqrt(E) M_s)
+   class 1, E = 0, mass 0.000: helicities {0.0: 72, 0.5: 36}
+         NS left osc 0 right osc 1/6 72
+         R left osc 0 right osc 0 36
+   class 1, E = 1/6, mass 0.816: massive spins {0.5: 432, 0.0: 864}
+         NS left osc 0 right osc 1/3 576
+         NS left osc 1/6 right osc 1/3 288
+         R left osc 0 right osc 0 288
+         R left osc 0 right osc 1/6 288
+         R left osc 1/6 right osc 0 144
+         R left osc 1/6 right osc 1/6 144
+         forces: [6, 3, 2, 6, 2, 2] dominant weights with one right state (weight, U(1), left oscillator, P^2):
+             ((0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1), (0.408,), '0', 1.8333) 12
+             ((0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1), (0.408,), '1/6', 1.5) 24
+             ((0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0), (-0.408,), '0', 1.8333) 12
+   class 1, E = 1/3, mass 1.155: massive spins {0.5: 4320, 0.0: 6912}
+         NS left osc 0 right osc 0 864
+         NS left osc 0 right osc 1/2 2592
+         NS left osc 1/3 right osc 0 288
+         NS left osc 1/3 right osc 1/2 864
+         NS left osc 1/6 right osc 0 576
+         NS left osc 1/6 right osc 1/2 1728
+         R left osc 0 right osc 0 864
+         R left osc 0 right osc 1/3 1728
+         R left osc 0 right osc 1/6 1728
+         R left osc 1/3 right osc 0 288
+         R left osc 1/3 right osc 1/3 576
+         R left osc 1/3 right osc 1/6 576
+         R left osc 1/6 right osc 0 576
+         R left osc 1/6 right osc 1/3 1152
+         R left osc 1/6 right osc 1/6 1152
+   class 1, E = 1/2, mass 1.414: massive spins {1.0: 2808, 0.5: 28080, 0.0: 39312}
+         NS left osc 0 right osc 0 3456
+         NS left osc 0 right osc 1/6 4608
+         NS left osc 0 right osc 2/3 11520
+         NS left osc 1/2 right osc 0 648
+         NS left osc 1/2 right osc 1/6 864
+         NS left osc 1/2 right osc 2/3 2160
+         NS left osc 1/3 right osc 0 1728
+         NS left osc 1/3 right osc 1/6 2304
+         NS left osc 1/3 right osc 2/3 5760
+         NS left osc 1/6 right osc 0 2592
+         NS left osc 1/6 right osc 1/6 3456
+         NS left osc 1/6 right osc 2/3 8640
+         R left osc 0 right osc 0 2304
+         R left osc 0 right osc 1/2 6912
+         R left osc 0 right osc 1/3 9216
+         R left osc 0 right osc 1/6 4608
+         R left osc 1/2 right osc 0 432
+         R left osc 1/2 right osc 1/2 1296
+         R left osc 1/2 right osc 1/3 1728
+         R left osc 1/2 right osc 1/6 864
+         R left osc 1/3 right osc 0 1152
+         R left osc 1/3 right osc 1/2 3456
+         R left osc 1/3 right osc 1/3 4608
+         R left osc 1/3 right osc 1/6 2304
+         R left osc 1/6 right osc 0 1728
+         R left osc 1/6 right osc 1/2 5184
+         R left osc 1/6 right osc 1/3 6912
+         R left osc 1/6 right osc 1/6 3456
+   class 2, E = 0, mass 0.000: helicities {-0.5: 126, 0.0: 117}
+         NS left osc 0 right osc 0 117
+         R left osc 0 right osc 0 126
+   class 2, E = 1/3, mass 1.155: massive spins {0.5: 7668, 0.0: 15282}
+         NS left osc 0 right osc 0 6552
+         NS left osc 0 right osc 1/3 6552
+         NS left osc 1/3 right osc 0 1089
+         NS left osc 1/3 right osc 1/3 1089
+         R left osc 0 right osc 0 6570
+         R left osc 0 right osc 1/3 6570
+         R left osc 1/3 right osc 0 1098
+         R left osc 1/3 right osc 1/3 1098
+   class 3, E = 0, mass 0.000: helicities {-0.5: 172, 0.0: 336, 0.5: 172}
+         NS left osc 0 right osc 0 336
+         R left osc 0 right osc 0 344
+   class 3, E = 1/2, mass 1.414: massive spins {1.0: 13648, 0.5: 54624, 0.0: 68256}
+         NS left osc 0 right osc 0 49152
+         NS left osc 0 right osc 1/2 49152
+         NS left osc 1/2 right osc 0 5456
+         NS left osc 1/2 right osc 1/2 5440
+         R left osc 0 right osc 0 49152
+         R left osc 0 right osc 1/2 49152
+         R left osc 1/2 right osc 0 5472
+         R left osc 1/2 right osc 1/2 5472
+
+== M50: physical states without inner momentum, by class and energy E (mass = 2 sqrt(E) M_s)
+   class 1, E = 0, mass 0.000: helicities {-0.5: 108}
+         R left osc 0 right osc 0 108
+   class 1, E = 1/6, mass 0.816: massive spins {0.0: 1944}
+         NS left osc 0 right osc 0 1944
+         forces: [6, 2, 2, 6, 2, 2] dominant weights with one right state (weight, U(1), left oscillator, P^2):
+             ((0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0), (-0.408, -0.408), '0', 1.6667) 27
+             ((1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1), (0.408, 0.408), '0', 1.6667) 27
+   class 1, E = 1/3, mass 1.155: massive spins {0.5: 7776}
+         R left osc 0 right osc 0 6804
+         R left osc 0 right osc 1/3 6804
+         R left osc 1/3 right osc 0 972
+         R left osc 1/3 right osc 1/3 972
+   class 1, E = 1/2, mass 1.414: massive spins {1.0: 8424, 0.0: 75816}
+         NS left osc 0 right osc 0 19440
+         NS left osc 0 right osc 1/3 58320
+         NS left osc 1/3 right osc 0 5832
+         NS left osc 1/3 right osc 1/3 17496
+   class 2, E = 0, mass 0.000: helicities {-0.5: 108, 0.0: 135}
+         NS left osc 0 right osc 0 135
+         R left osc 0 right osc 0 108
+   class 2, E = 1/3, mass 1.155: massive spins {0.5: 7776, 0.0: 15066}
+         NS left osc 0 right osc 0 6318
+         NS left osc 0 right osc 1/3 6318
+         NS left osc 1/3 right osc 0 1215
+         NS left osc 1/3 right osc 1/3 1215
+         R left osc 0 right osc 0 6804
+         R left osc 0 right osc 1/3 6804
+         R left osc 1/3 right osc 0 972
+         R left osc 1/3 right osc 1/3 972
+   class 3, E = 0, mass 0.000: helicities {-0.5: 340, 0.5: 340}
+         R left osc 0 right osc 0 680
+   class 3, E = 1/2, mass 1.414: massive spins {1.0: 8208, 0.0: 19088}
+         NS left osc 0 right osc 0 32784
+         NS left osc 0 right osc 1 10928
+         forces: [6, 2, 2, 6, 2, 2] dominant weights with one right state (weight, U(1), left oscillator, P^2):
+             ((0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0), (0.408, -1.225), '0', 3.0) 1
+             ((0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0), (0.408, 1.225), '0', 3.0) 1
+             ((0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1), (0.408, 0.0), '0', 3.0) 1
+             ((0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 0), (-0.816, 0.0), '0', 3.0) 1
+             ((0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0), (0.816, 0.408), '0', 3.0) 1
+             ((0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1), (-0.408, 0.408), '0', 3.0) 1
+             ((0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0), (-0.408, -0.816), '0', 3.0) 1
+             ((0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1), (0.0, -0.408), '0', 3.0) 1
+             ((0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0), (0.408, 0.0), '0', 3.0) 1
+             ((0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0), (-0.408, 0.408), '0', 3.0) 1
+             ((1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1), (-1.225, -0.408), '0', 3.0) 1
+             ((1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1), (1.225, -0.408), '0', 3.0) 1
+             ((1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0), (0.0, -0.408), '0', 3.0) 1
+             ((1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1), (0.0, 0.816), '0', 3.0) 1
+## charge
+
+== six: z = [0.0, -1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], z.z = 2; 6 z.P - class not a multiple of 6 for 0 of 1512 massless entries
+   z on the forces, 6 z.root mod 6: [0] ; so exp(2 pi i z.P) belongs to the centre of the forces
+   lattice of all charges (rank, volume x 6^16): (16, 470184984576) ; of the massless states: (16, 470184984576) ; of the massless states of class 0: (16, 2821109907456)
+
+== M50: z = [-1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], z.z = 2; 6 z.P - class not a multiple of 6 for 0 of 2000 massless entries
+   z on the forces, 6 z.root mod 6: [0] ; so exp(2 pi i z.P) belongs to the centre of the forces
+   lattice of all charges (rank, volume x 6^16): (16, 470184984576) ; of the massless states: (16, 470184984576) ; of the massless states of class 0: (16, 2821109907456)
+## readings
+
+== colour in SU(6)a1, weak force SU(2)a1: 120 equivalent-looking hypercharges, 1 different tables
+   120 hypercharges:
+      fermions by class, field - mirror: Q: [0] 5-2; u: [0] 6-0 [1] 0-3; d: [0] 12-6 [1] 0-3; L: [0] 7-4 [3] 43-43; e: [0] 43-37 [1] 3-6
+      scalars by class (class k and its antiparticle 6 - k): Hu or conj L {0: 18, 3: 84}; Hd or L {0: 18, 3: 84}; neutral {0: 160, 1: 18, 2: 117, 4: 117, 5: 18}; like Q {0: 6}; like conj Q {0: 6}; like u {0: 3, 5: 6}; like conj u {0: 3, 1: 6}; like d {0: 9, 5: 6}; like conj d {0: 9, 1: 6}; like e {0: 57, 1: 6, 5: 12}; like conj e {0: 57, 1: 12, 5: 6}
+      scalars outside these names: 0
+
+== colour in SU(6)a1, weak force SU(2)b2: 120 equivalent-looking hypercharges, 1 different tables
+   120 hypercharges:
+      fermions by class, field - mirror: Q: [1] 3-0; u: [0] 8-5; d: [0] 15-12; L: [0] 24-24 [1] 6-3 [3] 10-10; e: [0] 22-19 [3] 33-33
+      scalars by class (class k and its antiparticle 6 - k): Hu or conj L {0: 24, 1: 6, 3: 24, 5: 12}; Hd or L {0: 24, 1: 12, 3: 24, 5: 6}; neutral {0: 148, 2: 117, 3: 120, 4: 117}; like Q {1: 6}; like conj Q {5: 6}; like u {0: 9}; like conj u {0: 9}; like d {0: 15}; like conj d {0: 15}; like e {0: 51, 3: 60}; like conj e {0: 51, 3: 60}
+      scalars outside these names: 0
+## cubic
+
+== six: massless scalar components by (class, left oscillator, right oscillator): {(0, '0', '0'): 480, (0, '1', '0'): 10, (1, '0', '1/6'): 72, (2, '0', '0'): 117, (3, '0', '0'): 336, (4, '0', '0'): 117, (5, '0', '1/6'): 72}
+   fermion classes, scalar class: pairs allowed by the charges alone: {((0, 0), 0): 6858, ((0, 1), 5): 36, ((0, 3), 3): 408, ((0, 4), 2): 39, ((3, 3), 0): 172, ((4, 4), 4): 18}
+   allowed by charges and inner momenta, with (left, right) oscillator of the scalar: {"(((0, 0), 0), 'scalar oscillators (0, 0)', 'both fermions charged')": 4782, "(((0, 0), 0), 'scalar oscillators (1, 0)', 'one fermion neutral, P = 0, left oscillator')": 3, "(((0, 1), 5), 'scalar oscillators (0, 1/6)', 'one fermion neutral, P = 0, left oscillator')": 12, "(((0, 3), 3), 'scalar oscillators (0, 0)', 'both fermions charged')": 312, "(((0, 3), 3), 'scalar oscillators (0, 0)', 'one fermion neutral, P = 0, left oscillator')": 64, "(((0, 4), 2), 'scalar oscillators (0, 0)', 'both fermions charged')": 12, "(((3, 3), 0), 'scalar oscillators (0, 0)', 'both fermions charged')": 78, "(((3, 3), 0), 'scalar oscillators (1, 0)', 'both fermions charged')": 16, "(((4, 4), 4), 'scalar oscillators (0, 0)', 'both fermions charged')": 18}
+
+== M50: massless scalar components by (class, left oscillator, right oscillator): {(0, '0', '0'): 468, (0, '1', '0'): 18, (2, '0', '0'): 135, (4, '0', '0'): 135}
+   fermion classes, scalar class: pairs allowed by the charges alone: {((0, 0), 0): 6308, ((0, 4), 2): 12, ((3, 3), 0): 6236, ((3, 5), 4): 16, ((4, 4), 4): 4, ((5, 5), 2): 2}
+   allowed by charges and inner momenta, with (left, right) oscillator of the scalar: {"(((0, 0), 0), 'scalar oscillators (0, 0)', 'both fermions charged')": 5004, "(((0, 4), 2), 'scalar oscillators (0, 0)', 'both fermions charged')": 12, "(((3, 3), 0), 'scalar oscillators (0, 0)', 'both fermions charged')": 4968, "(((3, 5), 4), 'scalar oscillators (0, 0)', 'both fermions charged')": 16, "(((4, 4), 4), 'scalar oscillators (0, 0)', 'both fermions charged')": 4, "(((5, 5), 2), 'scalar oscillators (0, 0)', 'both fermions charged')": 2}
+## proton
+
+== colour in SU(6)a1, weak force SU(2)a1: classes of the four fields when a contact exists with no value switched on (empty = forbidden)
+   120 hypercharges:
+      QQQL: by charges [(0, 0, 0, 0)], with inner momenta []
+      uude: by charges [], with inner momenta []
+      QQu*e*: by charges [(0, 0, 0, 0)], with inner momenta []
+      QLu*d*: by charges [(0, 0, 0, 0)], with inner momenta []
+
+== colour in SU(6)a1, weak force SU(2)b2: classes of the four fields when a contact exists with no value switched on (empty = forbidden)
+   120 hypercharges:
+      QQQL: by charges [], with inner momenta []
+      uude: by charges [(0, 0, 0, 0)], with inner momenta [(0, 0, 0, 0)]
+      QQu*e*: by charges [], with inner momenta []
+      QLu*d*: by charges [], with inner momenta []

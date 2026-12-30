@@ -209,3 +209,17 @@ R11613 a R11619 quedan libres.
 **Mapa.** M30, M43, M51: sin cambio de estado; cumplen la versión B. M50, M52: **laboratorio**, sin cambio; son de la versión A.
 
 **Siguiente paso.** Pasar la función `depths` de este programa por las listas completas de desplazamientos con giro (1, 1, 2)/6 a la derecha (`sixth-susy`, 2592 con tres familias, y `sixth-lattices`), no solo por las filtradas. Cuesta unas centésimas de segundo por cuerda. Si alguna cumple Cero con k_Y ≤ 5/3, A y B se juntan en una sola ley. Si no hay ninguna, Cero se retira del enunciado de forma definitiva para esta clase.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- Se ha repetido `core_replace.py` entero: misma salida. La lista de giros y sus determinantes se han rehecho aparte en la prueba.
+- **Corrección (`core-depths`, R11630).** Las cuatro cuerdas «a un peldaño de Cero» están a dos: dos estados de signo opuesto se tapaban en el balance. R11602 se ha registrado con el título corregido.
+- **Ampliación (R11622, R11623).** En E8 × E8 × E6 hay 12 cuerdas con nada girado bajo cero, no dos. Y hay tres con tres familias en N(E6⁴) − A2.
+- «Hipercarga más baja vista con tres familias, 17/3» en la versión A era con cargas enteras: con cargas 1/2 sueltas es 5/3 (R11543).
+- El orden de la frase «2 × 3» es el del giro derecho (R11621).
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- «2 × 3» puede cambiarse por «dos primos distintos» (`core-steps`, R11741).
+- **CORRECCIÓN (R11746).** El orden 12 tiene un solo giro con D = 4 a la derecha, (1, 4, 5)/12. El otro, (1, 5, 6)/12, falla en su segunda potencia. La conclusión no cambia.
+- La recomendación R11612 queda sustituida por R11791.

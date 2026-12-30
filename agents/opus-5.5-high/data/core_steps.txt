@@ -1,0 +1,57 @@
+== primes
+orders up to 60 with a turn that keeps one charge of each kind and fits an integer matrix: [2, 3, 4, 6, 7, 8, 12]
+order | primes | angles | D | det(1 - g) | right side alone
+  2 | (2,) | (0, 1/2, 1/2) | 6 | 16 | fits
+  3 | (3,) | (0, 1/3, 1/3) | 6 | 9 | fits
+  3 | (3,) | (1/3, 1/3, 1/3) | 4 | 27 | fits
+  4 | (2,) | (0, 1/4, 1/4) | 6 | 4 | fits
+  4 | (2,) | (1/4, 1/4, 1/2) | 4 | 16 | fits
+  6 | (2, 3) | (0, 1/6, 1/6) | 6 | 1 | NO: power 1 has det 1 on a lattice of rank 4
+  6 | (2, 3) | (1/6, 1/6, 1/3) | 4 | 3 | fits
+  6 | (2, 3) | (1/6, 1/3, 1/2) | 4 | 12 | fits
+  7 | (7,) | (1/7, 2/7, 3/7) | 4 | 7 | fits
+  8 | (2,) | (1/8, 1/4, 3/8) | 4 | 4 | fits
+  8 | (2,) | (1/8, 3/8, 1/2) | 4 | 8 | fits
+  12 | (2, 3) | (1/12, 1/3, 5/12) | 4 | 3 | fits
+  12 | (2, 3) | (1/12, 5/12, 1/2) | 4 | 4 | NO: power 2 has det 1 on a lattice of rank 4
+turns left by (primes, D): {((2,), 6): 2, ((3,), 6): 1, ((3,), 4): 1, ((2,), 4): 3, ((2, 3), 4): 3, ((7,), 4): 1}
+== ways
+one prime p: ceiling 24/(1 + p): {2: '8', 3: '6', 5: '4', 7: '3', 11: '2', 13: '12/7'}
+orders with two or more different primes that leave a plane (2 x ways <= 24): {6: 12}
+and with two planes: [] | smallest number of ways with two primes other than 2 x 3: (18, 10) | with three primes: (72, 30) ceiling 1/3
+most room for space with 0, 1, 2, 3 different primes: ['24', '8', '2', '1/3'] -> D at most ['26', '10', '4', '7/3']
+== bosons
+k of the 24 right bosons turned by half a turn: start of the turned class -1 + k/16; still 24 - k; levels fit in halves only if k is a multiple of 8 (nothing done on the left)
+  k = 0: start -1, still 24, D = 26, weight of the field that opens the class 0
+  k = 8: start -1/2, still 16, D = 18, weight of the field that opens the class 1/2
+  k = 16: start 0, still 8, D = 10, weight of the field that opens the class 1
+  k = 24: start 1/2, still 0, D = 2, weight of the field that opens the class 3/2
+== energy
+turn (1/6, 1/6, 1/3): total -1/6, first fermion mode 1/6, lowest state kept 0
+     plane 0: per direction boson -1/24, fermion -1/48; plane -1/8
+     plane 1/6: per direction boson -1/144, fermion -1/72; plane -1/24
+     plane 1/6: per direction boson -1/144, fermion -1/72; plane -1/24
+     plane 1/3: per direction boson 1/72, fermion 1/144; plane 1/24
+turn (1/6, 1/3, 1/2): total 0, first fermion mode 0, lowest state kept 0
+     plane 0: per direction boson -1/24, fermion -1/48; plane -1/8
+     plane 1/6: per direction boson -1/144, fermion -1/72; plane -1/24
+     plane 1/3: per direction boson 1/72, fermion 1/144; plane 1/24
+     plane 1/2: per direction boson 1/48, fermion 1/24; plane 1/8
+turn (1/12, 1/3, 5/12): total -1/12, first fermion mode 1/12, lowest state kept 0
+     plane 0: per direction boson -1/24, fermion -1/48; plane -1/8
+     plane 1/12: per direction boson -13/576, fermion -11/576; plane -1/12
+     plane 1/3: per direction boson 1/72, fermion 1/144; plane 1/24
+     plane 5/12: per direction boson 11/576, fermion 13/576; plane 1/12
+left side, share of one space direction by class, ways/24/6: {'g': '1/24', 'g^2': '1/48', 'g^3': '1/72', 'unturned': '1/144'} sum 1/12
+  M54: depths 1 + 0 + 0 + 0 = 1, zeros 0; (depths - zeros)/6 over 1/12 = 2; depths/6 over 1/12 = 2
+  M30: depths 1 + 2 + 1 + 0 = 4, zeros 3; (depths - zeros)/6 over 1/12 = 2; depths/6 over 1/12 = 8
+  M43: depths 1 + 3 + 1 + 0 = 5, zeros 4; (depths - zeros)/6 over 1/12 = 2; depths/6 over 1/12 = 10
+  M51: depths 1 + 3 + 1 + 1 = 6, zeros 5; (depths - zeros)/6 over 1/12 = 2; depths/6 over 1/12 = 12
+== copies
+  E6 (1,1,2)/6       classes of the lattice 3, det 3, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1, 2]; 1: [1]; 2: [1, 2]; 3: [0, 1]; 4: [1, 2]; 5: [1]
+  A2+D4 (1,2,3)/6    classes of the lattice 12, det 12, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1]; 3: [0, 1]; 4: [1]; 5: [1]
+  A5+A1 (1,2,3)/6    classes of the lattice 12, det 12, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1]; 3: [1]; 4: [1]; 5: [1]
+  E6 (1,4,5)/12      classes of the lattice 3, det 3, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1]; 3: [1]; 4: [1]; 5: [1]; 6: [0, 1]; 7: [1]; 8: [1]; 9: [1]; 10: [1]; 11: [1]
+  A6 (1,2,4)/7       classes of the lattice 7, det 7, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1]; 3: [1]; 4: [1]; 5: [1]; 6: [1]
+  D6 (1,2,3)/8       classes of the lattice 4, det 4, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1, 2]; 3: [1]; 4: [0, 1]; 5: [1]; 6: [1, 2]; 7: [1]
+  D5+A1 (1,3,4)/8    classes of the lattice 8, det 8, fixed points sqrt(det/classes) = 1.000; common divisor 1; net copies by class 0: [0, 1]; 1: [1]; 2: [1]; 3: [1]; 4: [0, 1]; 5: [1]; 6: [1]; 7: [1]

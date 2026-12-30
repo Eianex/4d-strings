@@ -271,3 +271,7 @@ R11394 a R11399 quedan libres.
 ## Nota al integrar (29 de diciembre, integración 64)
 
 R11390 y R11391 están demostrados para órdenes 2, 3 y 2 × 3 con giro (1, 1, 1)/3 (`core-least`, R11420 a R11423). En los demás giros siguen siendo listas completas. M30, M51 y exp(2πiY) no pueden tocar el techo (R11427).
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- «M30, M51 y exp(2πiY) no pueden tocar el techo» debe leerse como «no lo tocan»: se ve en sus niveles, no en la cuenta de R11427 (R11609).

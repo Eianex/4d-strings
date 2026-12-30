@@ -1,12 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "counts": {
-  "abierto": 224,
-  "resultado": 159,
-  "apartado": 447,
-  "en reserva": 174,
+  "abierto": 226,
+  "resultado": 164,
+  "en reserva": 178,
+  "apartado": 453,
   "descartado": 221,
-  "candidato": 5,
+  "candidato": 4,
   "fuera de alcance": 20
  },
  "nodes": [
@@ -17,13 +17,13 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
-   "cases": "más de 4000 resultados registrados",
-   "dates": "7–29 dic",
+   "cases": "casi 5000 resultados registrados",
+   "dates": "7–30 dic",
    "sources": [
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. Los candidatos sirven de laboratorio: M43, M30 y M2. El mejor situado es M43, y ninguno tiene un equilibrio que valga. M50, M51 y M52, construidas con las operaciones de la propia ley, están en reserva.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La cuerda de trabajo es M56, hija de M43; es candidata, igual que M2. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza. Ninguna tiene un equilibrio que valga. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -33,9 +33,19 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "La ley 26 → 10 → 4",
-   "cases": "cinco frases impuestas dejan solo 10 y 4 dimensiones; falta la causa de una de ellas",
-   "dates": "7–29 dic",
+   "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque la materia no es el espejo de la antimateria",
+   "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-lineas.md",
+    "R11790",
+    "R11791",
+    "agents/opus-5.5-high/reports/core-steps.md",
+    "R11741",
+    "R11752",
+    "agents/opus-5.5-high/reports/core-replace.md",
+    "R11604",
+    "R11605",
+    "R11612",
     "agents/opus-5.5-high/reports/core-chain.md",
     "R11480-R11492",
     "agents/opus-5.5-high/reports/core-share.md",
@@ -55,8 +65,28 @@
     "notes/prime-intercept-rule.md",
     "R001"
    ],
-   "reason": "Abierta, y es el centro del trabajo. Está dicha en una sola cadena, con cinco frases impuestas y sin nuestra hipercarga. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones en las cuerdas con un solo giro: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen."
+   "reason": "Abierta, y es el centro del trabajo. Su mejor forma de hoy tiene tres pasos, y el tercero se apoya en un hecho medido. Une dos hechos; no explica por qué hay cuatro dimensiones, y no da el 2 × 3. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en una cuerda, M54. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones en las cuerdas con un solo giro: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen."
+  },
+  {
+   "id": "leytrespasos",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La forma de hoy: tres pasos y el hecho que usa cada uno",
+   "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6)",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-lineas.md",
+    "R11790",
+    "R11791",
+    "agents/opus-5.5-high/reports/core-two.md",
+    "R10729",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con condiciones: el paso 1 es el punto de partida, el 2 usa que hay electrones y el 3 que la materia no es el espejo de la antimateria.",
+   "text": "En el paso 3 una operación que respeta la supersimetría puede girar 0, 2 o 3 planos internos, y quedan 10, 6 o 4 dimensiones. En 10 y en 6 la antipartícula tiene la misma mano que la partícula, y entonces habría antiquarks de mano izquierda con fuerza débil. No los hay. Queda el 4, con cualquier lado de cargas y con líneas de Wilson o sin ellas. Impuesto: la supercuerda en el lado derecho, una sola operación, una supercarga de cada clase y que lo quieto sea el espacio. No da: el 2 × 3; tampoco el 3, si no se pide la operación más corta. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Demostrado a mano; la recomendación es un juicio."
   },
   {
    "id": "leycadena",
@@ -64,7 +94,7 @@
    "type": "condition",
    "state": "resultado",
    "certainty": "demostrado",
-   "name": "La ley en una cadena: cinco frases, y solo caben 10 y 4 dimensiones",
+   "name": "Versión A de la ley: cinco frases, y solo caben 10 y 4 dimensiones",
    "cases": "10: 8 × 3 = 24; 4 con media vuelta: 2 × 6 = 12; 4 con un tercio: 2 × 12 = 24",
    "dates": "29 dic",
    "sources": [
@@ -77,15 +107,97 @@
    "text": "Las cinco frases: el lado derecho es el de la supercuerda; actúa una sola operación, con todo su orden en ese lado; giran todas las direcciones internas de la derecha; el signo es un paso propio; y nada girado empieza bajo cero por el lado de las cargas. Con 4 dimensiones caben 12 maneras de cerrar y el signo usa 3, así que quedan 12 ÷ 3 = 4 = 1 + 3: el 3 es el único primo nuevo que cabe. Sale además materia distinta de la antimateria, sin haberla pedido y sin líneas de Wilson. La media vuelta en los tres planos también cumple las cinco, pero no llena el sitio. La quita un número neto impar de copias de una partícula, con cinco líneas como mucho; tres familias ligeras observadas no obligan a eso. Revisada por Astra, que corrigió cuatro puntos. Lo demás, de un solo autor."
   },
   {
-   "id": "leyhipercarga",
-   "parent": "leycadena",
+   "id": "leyversionb",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Versión B de la ley: dos primos distintos solo dejan 4 dimensiones",
+   "cases": "orden 2: 6; orden 3: 6 o 4; orden 2 × 3: solo 4",
+   "dates": "29–30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-steps.md",
+    "R11740",
+    "R11741",
+    "R11744",
+    "R11746",
+    "agents/opus-5.5-high/reports/core-replace.md",
+    "R11604-R11608",
+    "R11611",
+    "R11612",
+    "agents/opus-5.5-high/reports/core-depths.md",
+    "R11620",
+    "R11621",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: si una operación gira solo el lado derecho, respeta la supersimetría de la superficie y a las cargas solo les pone fases, con el 2 × 3 no cabe otra dimensión que 4.",
+   "text": "Los impulsos de la derecha forman una red. Cada plano aporta un factor: 4 con media vuelta, 3 con un tercio, 1 con un sexto. Dos planos a un sexto dan 1, y no existe una red par de cuatro dimensiones con una sola clase. Con 1/6, 1/6 y 1/3 sale 3, la red E₆. Impuesto: todo eso, y que la operación junte dos primos distintos. Cuáles son sale solo: el 5 no cabe, el 7 solo cabe sin compañía y un tercer primo no cabe. Pierde frente a la versión A: el 3 no se deduce, ni que la materia sea distinta de la antimateria. Con un solo primo, el 7 y el 8 también dejan solo 4. El orden 2 deja 6 y no 10, así que no es una frase para los tres pasos. La cumplen M30, M43 y M51, porque se construyeron con ese giro. Demostrado a mano y repetido con dos programas."
+  },
+  {
+   "id": "leysieteocho",
+   "parent": "leyversionb",
    "type": "question",
    "state": "abierto",
-   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "¿Hay una cuerda con las cinco frases, tres familias y la hipercarga buena?",
-   "cases": "k_Y de 5/3 o menos; hasta ahora, 17/3 con cargas enteras",
-   "dates": "29 dic",
+   "certainty": "demostrado",
+   "name": "Los rivales con un solo primo: 7 y 8",
+   "cases": "giros (1, 2, 4)/7, (1, 2, 3)/8 y (1, 3, 4)/8",
+   "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-steps.md",
+    "R11747",
+    "R11750"
+   ],
+   "reason": "Abierta: también dejan solo cuatro dimensiones, y aquí no se ha construido ninguna cuerda con ellos girando solo a la derecha.",
+   "text": "En una búsqueda publicada, de otra clase de cuerdas, hay 3431 con orden 8 y materia parecida a la nuestra, 1481 con orden 6 y 1 con orden 7. Los datos no eligen el 2 × 3."
+  },
+  {
+   "id": "leyapaga",
+   "parent": "leyversionb",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Quién apaga las fuerzas de más: la compañera sin espín",
+   "cases": "diez cuerdas de diez pueden quedarse sin fuerza de más sobre la materia; en M43, 12 portadores de 66",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-forces.md",
+    "R11720-R11728",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: con supersimetría en el lado derecho, las cuerdas de la versión B pueden apagar todas las fuerzas de más sobre la materia corriente.",
+   "text": "Una fuerza se apaga encendiendo un campo sin espín que la note. La que puede sobrar es bariones menos leptones. Para que sea consistente hacen falta partículas neutras con esa carga, y la supersimetría da a cada una una compañera sin espín que puede encenderse. En M53 falta. El argumento es a mano y solo cuenta cargas; la prueba es por código y pide D = 0 entero en nueve cuerdas. D = 0 no es un equilibrio. Con la paridad que guarda al protón, M46 y M47 conservan esa fuerza. No hacen falta estados bajo cero: M54 no los tiene y pasa."
+  },
+  {
+   "id": "m54",
+   "parent": "leyversionb",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M54, donde se juntan las dos versiones",
+   "cases": "tres familias; k_Y = 7/3; 48 fuerzas; ningún quark up con masa directa y tres down sí",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-depths.md",
+    "R11622-R11629",
+    "R11633"
+   ],
+   "reason": "En reserva, como laboratorio: cumple la versión B y la frase dudosa de la A, pero falla el top y no tiene paridad de materia que guarde al protón.",
+   "text": "Red E₆⁴ menos un trozo A₂, desplazamiento (22, 22, 126, 15, 15). Gira solo a la derecha y nada girado empieza bajo cero. Cada quark doble viene de un plano. No le sobran quarks dobles ni de tipo up, y D = 0 tiene solución; F = 0 no se ha mirado. Las fuerzas solo se juntan con supercompañeras por debajo de unos 10 000 GeV. Otras dos cuerdas de esa red también juntan las dos versiones, con k_Y 8/3 y 10/3. Contadas 2 050 518 cuerdas guardadas: 30 tienen todo lo girado en cero o más. En las redes de M43, M46 y M47 no puede haberlas, leída la condición en sentido estricto. En las redes mayores no se ha mirado. Con D = 0 entero no le queda ninguna fuerza de más sobre la materia."
+  },
+  {
+   "id": "leyhipercarga",
+   "parent": "leycadena",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Hay cuerdas con las cinco frases, tres familias y la hipercarga en 5/3",
+   "cases": "44 de 404 clases de dos líneas; k_Y = 5/3; siempre sobra una fuerza",
+   "dates": "29–30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-hyper.md",
+    "R11540-R11544",
+    "R11549",
+    "R11552",
     "agents/opus-5.5-high/reports/core-chain.md",
     "R11491",
     "R11492",
@@ -93,8 +205,99 @@
     "R11446-R11448",
     "R11453"
    ],
-   "reason": "Abierta: es la pregunta que decide si la ley describe nuestro mundo. En la clase de M52 la respuesta es no.",
-   "text": "Con el color y la fuerza débil separados y todas las cargas enteras, k_Y es al menos 17/3 en toda la clase, y las fuerzas medidas piden cerca de 1,3. Quedan dos salidas: cargas fraccionarias encerradas por una fuerza oculta, o subir de nivel cambiando la operación. En marcha, sin conclusiones: las 404 clases de dos líneas de M50."
+   "reason": "Resultado: la respuesta es sí, en las hijas de M50 con dos líneas. Pero en todas queda sin apagar una fuerza de más sobre la materia corriente, y ninguna sirve tal cual.",
+   "text": "Con todas las cargas enteras y una copia de cada fuerza, k_Y es al menos 17/3. Si toda carga fraccionaria está encerrada, k_Y = 17/3 − 2w², donde w mide la fuerza que encierra, y el menor con tres familias es 8/3. Si pueden ir sueltas, 5/3, y ninguna baja de ahí. Las partículas conocidas solas piden cerca de 1,3; con materia de más de masa elegida, 5/3 también cuadra. En la clase de M52 la respuesta es no. Corregido: las hipercargas probadas antes eran de un solo tipo. Búsqueda completa con un programa."
+  },
+  {
+   "id": "m53",
+   "parent": "leyhipercarga",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "M53, tres familias y 5/3, con una fuerza de más",
+   "cases": "tres familias netas; k_Y = 5/3; B − L sin masa; 116 partículas de carga 1/2",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-m53.md",
+    "R11640-R11653",
+    "agents/opus-5.5-high/reports/core-hyper.md",
+    "R11543-R11548",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: conserva una fuerza sin masa, B − L, que actúa sobre la materia corriente, y ningún campo neutro sin masa puede apagarla.",
+   "text": "Es la clase 49 de las hijas de M50, con dos líneas. Fuerzas SU(3) × SU(2) × SU(2) × U(1)¹². La carga 1/2 no la tumba: las reglas permiten que las 116 pesen, con hasta siete campos encendidos. Lo demás que falla: a primer orden, si el bottom es mucho más ligero que el top, el charm pesa como el top. Espectro comprobado por otra vía. No se excluye que B − L se rompa por una partícula compuesta o un campo con masa de cuerda."
+  },
+  {
+   "id": "m53hermanas",
+   "parent": "leyhipercarga",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Las otras 43 clases con 5/3",
+   "cases": "464 lecturas con M53; siempre sobra una fuerza sobre u, d y el electrón",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-m53.md",
+    "R11645",
+    "R11652"
+   ],
+   "reason": "Apartadas: con todos los campos neutros encendidos queda siempre al menos una fuerza de más sobre la materia corriente.",
+   "text": "Completo para las hijas de M50 con una o dos líneas. No hay todavía una razón a mano. En marcha, sin conclusiones: el caso de tres líneas."
+  },
+  {
+   "id": "m50ochos",
+   "parent": "leyhipercarga",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Hijas de M50 con todo encerrado y k_Y = 8/3",
+   "cases": "clases 28 y 31; SU(4) × SU(2)² ocultas",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-hyper.md",
+    "R11541",
+    "R11542",
+    "R11548"
+   ],
+   "reason": "Apartadas: las fuerzas medidas no cuadran y sobra una. Su propia materia admite 1,9 como mucho.",
+   "text": "Todas sus cargas fraccionarias quedan encerradas por fuerzas ocultas. La cuenta de fuerzas es a un lazo y con masas libres."
+  },
+  {
+   "id": "m50copias",
+   "parent": "leyhipercarga",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Hijas de M50 con dos copias del color y de la fuerza débil",
+   "cases": "clases 10, 14, 25 y 34; k_Y/k₂ = 7/6; medias cargas encerradas",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-hyper.md",
+    "R11550",
+    "R11551"
+   ],
+   "reason": "En reserva: la hipercarga queda muy cerca de lo medido y nada va suelto, pero falta el campo sin masa que junte los dos colores.",
+   "text": "Nuestras fuerzas serían la parte común de dos copias. Ninguna de las 2072 maneras miradas tiene a la vez el campo que une los colores y el que une las fuerzas débiles. Corregido: eso vale si cada fuerza débil es entera; si es un trozo de otra mayor, M55 tiene los dos."
+  },
+  {
+   "id": "m55",
+   "parent": "leyhipercarga",
+   "type": "model",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "M55, cargas enteras y 5/3, con una fuerza de más",
+   "cases": "tres familias netas; k_Y/k₂ = 5/3 con dos copias de cada fuerza; 282 escalares neutros y ninguno nota la fuerza de más",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-m55.md",
+    "R11680-R11686",
+    "agents/opus-5.5-high/reports/core-diag.md",
+    "R11580-R11589",
+    "R11594",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: conserva una fuerza sin masa sobre protones y neutrones, y ningún campo neutro sin masa puede apagarla.",
+   "text": "Es la hija 171 de M50 con una línea. Cumple las cinco frases de la versión A y no tiene cargas sueltas. Con n copias la fuerza común es n veces más floja, y con cargas enteras k_Y = 8 − 4m/3 − n para m colores y n débiles: dos y dos dan 10/3 entre 2. Con dos masas elegidas cuadran las fuerzas, sin partículas nuevas al alcance del LHC (estimación). A primer orden quedan ligeras 13 parejas de tipo d, 6 de leptones y 6 de tipo e, y un Higgs da masa a dos quarks up o a ninguno. La fuerza de más nota el número bariónico de los quarks, y entre dos neutrones sería unas 10³⁶ veces su gravedad (estimación). Contándola, los leptones son 6 familias y 3 espejos. La masa a un lazo del campo que une las dos débiles no se ha calculado y ya no decide. Un solo programa."
   },
   {
    "id": "leyd6control",
@@ -164,7 +367,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: un estado del lado de las cargas que empiece bajo cero solo puede añadir fuerzas. En 10 dimensiones eso es la estabilidad; en 4, no.",
-   "text": "Las siete cuerdas conocidas de 10 dimensiones con el signo cumplen la primera cuenta, y solo SO(16) × SO(16) no tiene taquión. E₈ × E₈ y SO(32) con supersimetría no son rivales: en ellas el signo no toca las cargas. En 4 dimensiones se ha demostrado para el signo y un tercio en los tres planos, y comprobado en 705 + 64 casos. No elige las dimensiones: el orden 9 deja 56 fuerzas, también en 4. M30, M31, M51 y la cuerda de la hipercarga nunca pueden cumplirlo, porque la cuenta deja 18 fuerzas, en fracciones exactas, y tienen 22 como poco. No es un defecto suyo."
+   "text": "Las siete cuerdas conocidas de 10 dimensiones con el signo cumplen la primera cuenta, y solo SO(16) × SO(16) no tiene taquión. E₈ × E₈ y SO(32) con supersimetría no son rivales: en ellas el signo no toca las cargas. En 4 dimensiones se ha demostrado para el signo y un tercio en los tres planos, y comprobado en 705 + 64 casos. No elige las dimensiones: el orden 9 deja 56 fuerzas, también en 4. M30, M31, M51 y la cuerda de la hipercarga no lo cumplen. Corregido: la cuenta de 18 fuerzas frente a 22 no lo prohíbe en su clase, y hay 30 cuerdas hermanas que sí lo cumplen. No es un defecto suyo."
   },
   {
    "id": "leycamino",
@@ -232,8 +435,11 @@
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Por qué lo girado empezaría en cero en cuatro dimensiones?",
    "cases": "en 10 es la estabilidad; en 4 no lo es, ni la energía, ni las menos fuerzas",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-min.md",
+    "R11500-R11505",
+    "R11511",
     "agents/opus-5.5-high/reports/core-chain.md",
     "R11485",
     "agents/opus-5.5-high/reports/core-rank.md",
@@ -249,7 +455,7 @@
     "R11326"
    ],
    "reason": "Abierta: es la condición que sostiene los tres pasos, y en el tercero la ponemos nosotros.",
-   "text": "Se refiere al lado de las cargas y a la pareja cuerda y operación. Un taquión pide que los dos lados bajen de cero en la misma clase; en 10 dimensiones el derecho baja en la única que hay, y en 4 en una o dos de cinco. De 18 cuerdas como M50, las 7 estables en todas partes tienen todas algo girado bajo cero. Y sin esta condición caben cuerdas de seis dimensiones estables a primer orden. Tampoco gastar menos energía lo explica. M30, M43 y la cuerda de la hipercarga no la cumplen y no son por eso inestables."
+   "text": "Se refiere al lado de las cargas y a la pareja cuerda y operación. Un taquión pide que los dos lados bajen de cero en la misma clase; en 10 dimensiones el derecho baja en la única que hay, y en 4 en una o dos de cinco. De 18 cuerdas como M50, las 7 estables en todas partes tienen todas algo girado bajo cero. Y sin esta condición caben cuerdas de seis dimensiones estables a primer orden. Tampoco gastar menos energía lo explica: de once cuerdas como M52, las dos que la cumplen están en medio, a +0,0132, empatadas con otras cinco. M30, M43 y la cuerda de la hipercarga no la cumplen y no son por eso inestables."
   },
   {
    "id": "leyordenes",
@@ -518,9 +724,12 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M52, los ángulos de la ley con una vuelta de más",
-   "cases": "tres familias; sin taquión en ningún punto de sus campos sin girar; k_Y = 17/3 con cargas enteras y nunca menos de 8/3; energía +0,013",
-   "dates": "29 dic",
+   "cases": "tres familias; sin taquión a primer orden; a un lazo, en una silla de montar; k_Y = 17/3 con cargas enteras y nunca menos de 8/3; energía +0,013",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-min.md",
+    "R11508",
+    "R11512",
     "agents/opus-5.5-high/reports/core-m52.md",
     "R11440-R11453",
     "agents/opus-5.5-high/reports/core-right.md",
@@ -536,7 +745,23 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva, como laboratorio: en ella el tercer paso se lee al pie de la letra en el lado derecho, pero ni ella ni sus hijas del techo dan nuestras fuerzas.",
-   "text": "Giro (7, 1, 2)/6: son 1/6, 1/6 y 1/3 con una vuelta entera de más, que rompe la supersimetría. Un bloque E₈ gira con la hipercarga y el otro como en M50. Fuerzas SU(6)² × SU(3) × SU(2)³ y 668 fermiones. En un sitio hay Higgs y masas directas de up, down y electrón. El tres está permitido, no obligado: otros sitios dan 1, 4, 5 o 6. Le sobran 384 partículas cargadas. Su energía a un lazo no depende del toro y es la menor de las calculadas enteras en su lista. El giro está publicado desde 2002 (hep-th/0202057); su par de elementos no lo hemos encontrado ahí. No cumple que el signo sea un paso propio, así que no es una cuerda de la cadena. Los antiquarks u y d solo se distinguen por cargas del otro bloque, y por eso k_Y es al menos 5/3 + 1 = 8/3. Falta saber si su punto simétrico es un mínimo a un lazo."
+   "text": "Giro (7, 1, 2)/6: son 1/6, 1/6 y 1/3 con una vuelta entera de más, que rompe la supersimetría. Un bloque E₈ gira con la hipercarga y el otro como en M50. Fuerzas SU(6)² × SU(3) × SU(2)³ y 668 fermiones. En un sitio hay Higgs y masas directas de up, down y electrón. El tres está permitido, no obligado: otros sitios dan 1, 4, 5 o 6. Le sobran 384 partículas cargadas. Su energía a un lazo no depende del toro y es la menor de las calculadas enteras en su lista. El giro está publicado desde 2002 (hep-th/0202057); su par de elementos no lo hemos encontrado ahí. No cumple que el signo sea un paso propio, así que no es una cuerda de la cadena. Los antiquarks u y d solo se distinguen por cargas del otro bloque, y por eso k_Y es al menos 5/3 + 1 = 8/3. A un lazo, su punto simétrico no es un mínimo: 48 de sus 245 campos sin girar bajan. No se sabe dónde acaba la caída, y nada fija el dilatón."
+  },
+  {
+   "id": "m52sexto",
+   "parent": "m52",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Qué es el 1/6 de M52: un escalar con carga",
+   "cases": "−1/6 + 1/6 = 0; 72 escalares y 36 fermiones",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-sixth.md",
+    "R11560-R11572"
+   ],
+   "reason": "Resultado: la primera vibración de un plano interno paga la deuda de −1/6 y da una partícula de espín 0 con carga, sin masa a primer orden. Es propia de M52, no de la ley.",
+   "text": "Es la misma frase de los pasos anteriores: −1 + 1 y −1/2 + 1/2. No da masa directa a los quarks ni a los leptones cargados, y no hay prueba experimental propia: la siguiente partícula de su clase pesaría unos 7 × 10¹⁷ GeV. Cada partícula lleva un número de 0 a 5 que suma múltiplo de 6 en cada interacción; eso sí es común a M50, M52 y M30. En M30 el 1/6 es un fermión de la superficie y sí se une."
   },
   {
    "id": "m52hijas",
@@ -610,10 +835,12 @@
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-m50.md",
-    "R11101-R11107"
+    "R11101-R11107",
+    "agents/opus-5.5-high/reports/core-hyper.md",
+    "R11543"
    ],
-   "reason": "En reserva: con dos operaciones más de orden 3 dan tres familias, color y fuerza débil separados y seis dobletes de Higgs. La hipercarga sigue en 17/3.",
-   "text": "La mejor tiene SU(3) × SU(2) × SU(2) × U(1)¹², masas directas de up, down y electrón, y 102 partículas cargadas de más. Corregido: que M50 no tenga taquión a ningún tamaño no lo heredan estas hijas. Si el toro es pequeño, aparece uno."
+   "reason": "En reserva: con dos operaciones más de orden 3 dan tres familias, color y fuerza débil separados y seis dobletes de Higgs. Con cargas enteras la hipercarga sigue en 17/3; con medias cargas sueltas baja a 5/3 en 44 de ellas.",
+   "text": "M50 misma, sin líneas y con sus cuatro fuerzas débiles unidas, da también tres familias, pero sin Higgs y con el color demasiado fuerte. La mejor con cargas enteras y una sola copia tiene SU(3) × SU(2) × SU(2) × U(1)¹², masas directas de up, down y electrón, y 102 partículas cargadas de más. Corregido: que M50 no tenga taquión a ningún tamaño no lo heredan estas hijas. Si el toro es pequeño, aparece uno."
   },
   {
    "id": "m50susy",
@@ -841,6 +1068,42 @@
    ],
    "reason": "Resultado condicionado: si la cuerda gira con la operación de la hipercarga en los dos bloques E₈ y no hay taquiones, solo quedan cuatro dimensiones.",
    "text": "No usa la supersimetría ni la diferencia entre materia y antimateria. En 10, 8 y 6 dimensiones, o las fuerzas vuelven a juntarse, o la red no existe, o hay un taquión. Con el 2 solo o con el 3 solo hay cuerdas de seis dimensiones consistentes, así que hacen falta los dos. Lo más débil es suponer que esa operación es la de la cuerda, y esa hipótesis no se puede quitar: con otra operación, el color y la fuerza débil caben separados en seis dimensiones. Astra ha confirmado a su manera dos de los taquiones (en su rama). Un autor, sin revisar."
+  },
+  {
+   "id": "leydosfuerzas",
+   "parent": "leydesdefuerzas",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "«Dos fuerzas separadas, luego 4 dimensiones»",
+   "cases": "sin líneas, órdenes 6, 7, 8 o 12; con líneas, tres contraejemplos",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-quark.md",
+    "R11760-R11771",
+    "agents/opus-5.5-high/reports/core-lineas.md",
+    "R11780",
+    "R11788",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como ley: solo vale sin líneas de Wilson, y nada observado las prohíbe. Queda como regla de búsqueda.",
+   "text": "Desde E₈ × E₈ o SO(32), los órdenes 2, 3 y 4 nunca dejan enteros a la vez el color y la fuerza débil, y son los únicos que caben en seis dimensiones. Comprobado por dos vías. El orden 2 × 3 es el más corto que deja las dos. Con líneas hay cuerdas de seis dimensiones con las dos fuerzas usando solo el 3, o solo el 2. También es falso que el quark pida los dos primos: dentro de SU(5) basta el 2."
+  },
+  {
+   "id": "leyd6lineas",
+   "parent": "leydosfuerzas",
+   "type": "construction",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Tres cuerdas de seis dimensiones con líneas de Wilson",
+   "cases": "320 − 76 = 278 − 34 = 288 − 44 = 244; grupos de 9, 27 y 32 elementos",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-lineas.md",
+    "R11781-R11787"
+   ],
+   "reason": "Apartadas: son controles, no caminos. Enseñan que dos fuerzas separadas no dan cuatro dimensiones.",
+   "text": "Una tiene una línea de orden 3; otra, dos de orden 3; la tercera, cuatro de orden 2. La gravedad en seis dimensiones pide que materia menos fuerzas sea 244, y no se usó al construirlas. La de dos líneas es la que salió del lado izquierdo de M20, escrita desde E₈ × E₈."
   },
   {
    "id": "leyd6",
@@ -1104,8 +1367,8 @@
     "R10929",
     "CONSTRUCCION.md"
    ],
-   "reason": "Resultado condicionado, y es el apoyo más firme del 4: basta un quark doble de mano izquierda sin compañero de la misma mano y cargas opuestas.",
-   "text": "En 10, 6 y 2 dimensiones la antipartícula tiene la misma mano que la partícula, y eso no puede pasar. El 8 cae por dos caminos, cada uno con sus hipótesis. Está impuesto que un lado sea una supercuerda. No bastan el color, el electromagnetismo ni que la naturaleza distinga izquierda y derecha: hace falta la fuerza débil. Comprobado otra vez por otro agente de la misma línea. El dato se midió en cuatro dimensiones: dice que van juntos, no por qué, y no explica el 1 + 3 ni los primos 2 y 3."
+   "reason": "Resultado condicionado, y es el tercer paso de la forma de hoy: basta un quark doble de mano izquierda sin compañero de la misma mano y cargas opuestas.",
+   "text": "En 10, 6 y 2 dimensiones la antipartícula tiene la misma mano que la partícula, y eso no puede pasar. El 8 cae por dos caminos, cada uno con sus hipótesis. Está impuesto que un lado sea una supercuerda. No bastan el color, el electromagnetismo ni que la naturaleza distinga izquierda y derecha: hace falta la fuerza débil. Comprobado otra vez por otro agente de la misma línea. El dato se midió en cuatro dimensiones: dice que van juntos, no por qué, y no explica el 1 + 3 ni los primos 2 y 3. Vale también con líneas de Wilson."
   },
   {
    "id": "leyseleccion",
@@ -1380,7 +1643,7 @@
    "id": "m51",
    "parent": "leyfuerzas",
    "type": "model",
-   "state": "en reserva",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "M51, la de la hipercarga correcta y un quark pesado",
    "cases": "tres familias netas; k_Y/k₂ = 5/3; equilibrio hasta términos de siete campos; ningún Higgs ligero toca a los up; nada protege al protón",
@@ -1396,7 +1659,7 @@
     "R11231",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "En reserva por dos fallos. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
+   "reason": "Abierta, con dos fallos. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
    "text": "Es la fila 271 de las 441 cuerdas con la operación de la hipercarga en los dos bloques E₈ y otra más, h. Un segundo programa confirma las tres familias, las cargas enteras, la hipercarga en 5/3 y los 12 mensajeros conocidos sin fuerza oculta. Hay un punto con D = 0 y F = 0 hasta términos de siete campos, con 18 valores puestos a cero; con ocho no se ha calculado. Corregido: el punto anterior solo aguanta tres campos. Se retira un fallo que le achacábamos, «sus vacíos no son los de la ley»: escrita desde otra cuerda madre, lo son. Ninguna masa está calculada."
   },
   {
@@ -3658,7 +3921,7 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Un sexto de vuelta en dos planos y un tercio en el otro, con supersimetría",
-   "cases": "2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo; una hija, M32, en reserva; en otras redes, M43, candidata",
+   "cases": "2592 desplazamientos con tres familias; 583 lecturas con fuerzas posibles; 25 con un quark up directo; una hija, M32, en reserva; en otras redes, M43 y su hija M56, candidata",
    "dates": "29 dic",
    "sources": [
     "agents/opus-5.5-high/reports/sixth-susy.md",
@@ -3676,7 +3939,7 @@
    "id": "m30",
    "parent": "sextosusy",
    "type": "model",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M30",
    "cases": "tres familias; k_Y = 3; una familia pesada, con un tope calculado a sus masas; ningún equilibrio resuelto",
@@ -3695,7 +3958,7 @@
     "agents/opus-5.5-high/reports/m30-direction.md",
     "R10340-R10343"
    ],
-   "reason": "Candidato, detrás de M43. Da una sola familia pesada en sus contactos directos. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.",
+   "reason": "En reserva: pasa la prueba de fuerzas de más, pero su hipercarga deja lejos las tres fuerzas. Da una sola familia pesada en sus contactos directos. No es un modelo de nuestro universo: las fuerzas fallan, el protón no está protegido, no tiene equilibrio resuelto y su fuerza oculta E₆ tiene que romperse.",
    "text": "Desplazamiento (0, 23, 37, 3, 15). Con una paridad de materia elegida entre 34, solo un quark up, uno down y un leptón cargado tienen masa directa, para una dirección genérica del Higgs (corregido: el bottom y el tau usan piezas distintas de él). Cada contacto directo vale lo mismo que las fuerzas, y eso pone un tope a top, bottom y tau; el top medido cabe. Hay conjuntos de campos con los tres en un solo Higgs ligero y las condiciones cumplidas hasta seis campos; no son equilibrios. Con todas las masas atadas al mismo punto, el mejor ajuste de las fuerzas falla entre 2 y 3 unidades en cada una; se toleran 0,3. La vía u u d e del protón está abierta sin encender nada; en el mejor conjunto, entre los quarks ligeros, empieza con cinco campos. La masa del Higgs no está prohibida. Sobran 28 parejas de tipo e. Ningún punto anula F más allá de los términos de seis campos. Su E₆ oculta no tiene materia, así que ningún campo la rompe, y daría supercompañeras unas cien mil veces más pesadas de lo que admite el Higgs (estimación). Romperla hace falta y no basta: una fuerza oculta sola no fija la intensidad de las demás."
   },
   {
@@ -3850,14 +4113,14 @@
     "agents/opus-5.5-high/reports/guarded-build.md",
     "R10520"
    ],
-   "reason": "Abierta: M33, M34, M36 y M37 pasaban las cuentas con las masas libres y han caído con las de la cuerda. De una lista nueva hecha a medida sale M43, candidata.",
+   "reason": "Abierta: M33, M34, M36 y M37 pasaban las cuentas con las masas libres y han caído con las de la cuerda. De una lista nueva hecha a medida sale M43, y de ella M56, candidata.",
    "text": "El giro reparte los tres quarks dobles en dos iguales y uno distinto casi siempre; que pese uno solo depende de cada cuerda. La lista de desplazamientos es completa en dos redes y parcial en la tercera. Dos cuerdas conservan además dos fuerzas ocultas grandes y distintas, pero las mismas masas no sirven para las dos cosas a la vez (estimación)."
   },
   {
    "id": "m33",
    "parent": "sexredes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M33",
    "cases": "tres familias; k_Y = 5/3; 896 paridades miradas; en 88 el top pesa y las fuerzas fallan por 5 a 11 unidades",
@@ -3875,7 +4138,7 @@
     "R10466",
     "R10641"
    ],
-   "reason": "Apartado: con la paridad que teníamos el equilibrio deja al top sin masa, y con las que lo salvan las tres fuerzas no se juntan.",
+   "reason": "En reserva, sin nada nuevo a favor en sus fuerzas: con la paridad que teníamos el equilibrio deja al top sin masa, y con las que lo salvan las tres fuerzas no se juntan.",
    "text": "Red D₄⁶ menos un trozo A₂, desplazamiento (18, 15, 22, 45, 56, 3). Era la primera de la lista porque pasaba las cuentas con las masas libres. Al mirar las masas de verdad, 32 parejas de carga eléctrica 1/2 salen ligeras para lo que piden las fuerzas, unos 10¹⁷ GeV. Corregido: su cota sube a 1,1·10¹⁷ GeV, justo en el borde, porque nuestras masas salían 4,4 veces pequeñas. Aun así, en 22 conjuntos de campos el fallo es de 5,4 a 10,6 unidades y se tolera 0,5, a un lazo y sin correcciones de la cuerda. Bottom y strange salen además iguales de entrada. No es una exclusión: volvería con correcciones de la cuerda de cinco unidades o más, o con un equilibrio que dé masa directa a casi todas esas parejas."
   },
   {
@@ -4014,7 +4277,7 @@
    "id": "m38",
    "parent": "sexredes",
    "type": "model",
-   "state": "apartado",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "M38 y su casi gemela",
    "cases": "k_Y = 5/3; fuerzas ocultas SU(4) y SO(8) enteras; dos quarks up pesados",
@@ -4026,7 +4289,7 @@
     "agents/opus-5.5-high/reports/colour-24.md",
     "R10460"
    ],
-   "reason": "Apartadas: con las masas de la cuerda el mejor conjunto hallado falla por 3,5 unidades. Tienen las dos fuerzas ocultas que pedíamos, pero las parejas que juntan las fuerzas visibles notan la oculta SO(8), y se les piden dos masas opuestas.",
+   "reason": "En reserva, con el mismo fallo de antes: con las masas de la cuerda el mejor conjunto hallado falla por 3,5 unidades. Tienen las dos fuerzas ocultas que pedíamos, pero las parejas que juntan las fuerzas visibles notan la oculta SO(8), y se les piden dos masas opuestas.",
    "text": "Red D₄⁶ menos un trozo A₂, desplazamientos (18, 0, 37, 63, 110, 3) y (18, 0, 37, 78, 56, 3). Con las mismas masas para todo solo caben supercompañeras de 10⁶ a 10⁷ GeV (estimación). Lección para la próxima cuerda: lo que ayuda a las fuerzas no debe notar las ocultas que condensan."
   },
   {
@@ -4084,7 +4347,7 @@
    "id": "m43",
    "parent": "lista400",
    "type": "model",
-   "state": "candidato",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M43",
    "cases": "tres familias; k_Y = 5/3; dos quarks up igual de pesados en sus 384 paridades; ningún equilibrio resuelto",
@@ -4106,7 +4369,7 @@
     "R10966",
     "R10967"
    ],
-   "reason": "Candidato, y sirve de laboratorio para la ley. No es un modelo de nuestro universo: no está establecido que las fuerzas y el protón vayan bien a la vez, y el charm sale tan pesado como el top.",
+   "reason": "En reserva, como madre de M56. No es un modelo de nuestro universo: no está establecido que las fuerzas y el protón vayan bien a la vez, y el charm sale tan pesado como el top.",
    "text": "Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Corregido: hay conjuntos de campos que juntan las fuerzas y guardan al protón con gauginos cerca de 3000 GeV, pero solo cumplen una parte de la condición de equilibrio D = 0. Con la condición entera, el mejor conjunto con un solo tamaño libre guarda al protón y falla en las fuerzas por 1,76 unidades; se tolera 0,5. A un lazo y sin correcciones de la cuerda. Los dos quarks up iguales son copias del mismo sitio, así que ningún desplazamiento más los separa; y los dos términos de cinco campos que se esperaba que aligerasen uno valen cero. Los neutrinos salen unas 35 veces ligeros (estimación) y quedan sueltas partículas de carga 1/2."
   },
   {
@@ -4122,14 +4385,69 @@
     "agents/opus-5.5-high/reports/m43-shift.md",
     "R10661-R10663"
    ],
-   "reason": "Abierta: cumplen por cargas lo que pedíamos, y falta casi todo lo demás. Lo primero es la condición de equilibrio entera, que es donde cayó M42.",
-   "text": "Se obtienen con un desplazamiento más de orden 3. Tienen paridad de materia, neutrinos que pueden ser ligeros y todas las parejas de más con masa. Las filas 164, 110 y 51 son las primeras de la lista. Ocho de las 16 probadas conservan entera una fuerza oculta grande. Sin fuerzas, protón ni equilibrio."
+   "reason": "Abierta. Con la condición D = 0 entera y su paridad pasan 14 de las 21: en 128, 164, 172, 203 y 205 queda viva una fuerza de más, y en 72 y 122 no se ha hallado solución. La mejor es la 51, que es M56.",
+   "text": "Se obtienen con un desplazamiento más de orden 3. Tienen paridad de materia, neutrinos que pueden ser ligeros y todas las parejas de más con masa. Corregido: contar solo las cargas no bastaba. Ocho de las 16 probadas conservan entera una fuerza oculta grande. Las fuerzas y el protón solo se han mirado en M56."
+  },
+  {
+   "id": "m56",
+   "parent": "m43hijas",
+   "type": "model",
+   "state": "candidato",
+   "certainty": "calculado con código",
+   "name": "Modelo M56",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 192 paridades que guardan al protón de sus quarks de más; fuerzas juntas solo cerca de 10⁹ GeV",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-forces.md",
+    "R11729-R11732",
+    "agents/opus-5.5-high/reports/m43-shift.md",
+    "R10662",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Candidata, y es la cuerda de trabajo de la versión B. No es un modelo de nuestro universo: lo primero que falla son las fuerzas, y no tiene un equilibrio resuelto.",
+   "text": "Es la hija 51 de M43, con un desplazamiento más de orden 3. Mejora a su madre en dos cosas: un solo quark up tiene masa directa, y hay 192 paridades con las que sus tres parejas de quarks d de más no pueden destruir al protón. Con D = 0 entero no queda ninguna fuerza de más sobre la materia; sí una oculta, sin calcular si se mezcla con la hipercarga. En 12 paridades hay conjuntos de 14 a 21 campos encendidos sin choque hasta términos de cuatro campos. En una prueba generosa las fuerzas se juntan a 10⁹ GeV en 7 de los 12, y a 10¹⁰ GeV en ninguno; M43 iba mejor en eso. Tiene al menos 25 parejas de carga 1/2 sueltas. En marcha, sin conclusiones: fuerzas y protón con masas de verdad en un mismo conjunto."
+  },
+  {
+   "id": "m43h110",
+   "parent": "m43hijas",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Hija 110 de M43",
+   "cases": "un solo quark up pesado; más margen en las fuerzas que M56",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-forces.md",
+    "R11729",
+    "agents/opus-5.5-high/reports/m43-shift.md",
+    "R10663"
+   ],
+   "reason": "En reserva: es la que sigue si M56 cae. Ninguna paridad guarda al protón de todos sus quarks de más.",
+   "text": "Pasa la prueba de fuerzas de más con D = 0 entero, también con su fuerza oculta SO(8) entera."
+  },
+  {
+   "id": "m43h164",
+   "parent": "m43hijas",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Hija 164 de M43",
+   "cases": "un solo quark up pesado; con su paridad guardada queda una fuerza de más",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-forces.md",
+    "R11729",
+    "agents/opus-5.5-high/reports/m43-shift.md",
+    "R10663"
+   ],
+   "reason": "En reserva: con su paridad guardada sobra una fuerza sobre la materia. Con otra paridad, y la fuerza oculta SO(8) entera, no sobra ninguna.",
+   "text": "No se ha hallado un conjunto de campos sin choque hasta términos de cuatro campos en la paridad guardada."
   },
   {
    "id": "m44",
    "parent": "lista400",
    "type": "model",
-   "state": "en reserva",
+   "state": "abierto",
    "certainty": "calculado con código",
    "name": "M44",
    "cases": "k_Y = 5/3; 42 campos encendidos; fuerzas hasta unos 10⁹ GeV",
@@ -4141,7 +4459,7 @@
     "agents/opus-5.5-high/reports/core-two.md",
     "R10726"
    ],
-   "reason": "En reserva: como M43, pero sus fuerzas aguantan diez veces menos y la pareja de quarks peligrosa las separa.",
+   "reason": "Abierta: como M43, pero sus fuerzas aguantan diez veces menos y la pareja de quarks peligrosa las separa.",
    "text": "Red D₄⁶ menos un trozo A₂, desplazamiento (17, 0, 43, 23, 72, 3). El charm no recibe masa hasta seis campos en el mejor conjunto. Su plano de 1/3 puede hacerse grande."
   },
   {
@@ -4327,7 +4645,7 @@
    "id": "m46",
    "parent": "kybajo",
    "type": "model",
-   "state": "en reserva",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "M46",
    "cases": "k_Y = 3/2; una familia pesada; sin cargas sueltas",
@@ -4338,7 +4656,7 @@
     "agents/opus-5.5-high/reports/m46-children.md",
     "R10680"
    ],
-   "reason": "En reserva, como madre: tiene un solo quark up pesado y todas las parejas de más con masa, pero ninguna paridad deja romper la fuerza de bariones menos leptones.",
+   "reason": "Apartada: tiene un solo quark up pesado, pero con cada paridad que guarda al protón se queda entera la fuerza de bariones menos leptones. Confirmado con D = 0 entero. Sus hijas siguen.",
    "text": "Con esa fuerza entera los neutrinos no pueden ser ligeros por la vía conocida. Las fuerzas fallan por 0,33 unidades con un factor 10 de margen por masa y por 1,05 con un factor 3; se tolera 0,5."
   },
   {
@@ -4361,7 +4679,7 @@
    "id": "m47",
    "parent": "kybajo",
    "type": "model",
-   "state": "en reserva",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "M47",
    "cases": "k_Y = 3/2; una familia pesada; sin cargas sueltas",
@@ -4372,7 +4690,7 @@
     "agents/opus-5.5-high/reports/m46-children.md",
     "R10680"
    ],
-   "reason": "En reserva por lo mismo que M46: la fuerza de bariones menos leptones no se puede romper.",
+   "reason": "Apartada por lo mismo que M46: con la paridad que guarda al protón, la fuerza de bariones menos leptones no se puede romper.",
    "text": "Las fuerzas fallan por 0,55 unidades con un factor 10 de margen por masa y por 1,23 con un factor 3."
   },
   {
@@ -5390,7 +5708,7 @@
     "notes/heterotic-six-a.md",
     "PROGRESS.md"
    ],
-   "reason": "Aquí están los candidatos, M43, M30 y M2, y casi todos los abiertos.",
+   "reason": "Aquí están los candidatos, M56 y M2, y casi todos los abiertos.",
    "text": "En la cuerda heterótica las ondas que van hacia la izquierda y hacia la derecha son de tipos distintos. Se puede girar cada lado de forma distinta (orbifold asimétrico: un espacio plano dividido por un giro). Las cargas posibles forman una red de puntos de 24 direcciones a la izquierda. La elección de esa red, del giro y de un desplazamiento fija fuerzas y partículas. Es la rama más explorada del proyecto."
   },
   {
@@ -26145,12 +26463,12 @@
   {
    "a": "leymenos",
    "b": "m30",
-   "label": "nunca puede cumplirlo"
+   "label": "no lo cumple; otras de su clase sí"
   },
   {
    "a": "leymenos",
    "b": "m51",
-   "label": "nunca puede cumplirlo"
+   "label": "no lo cumple; otras de su clase sí"
   },
   {
    "a": "leymenos",
@@ -26225,7 +26543,7 @@
   {
    "a": "leyhipercarga",
    "b": "m50hija",
-   "label": "la lista que se está mirando"
+   "label": "la lista en la que está"
   },
   {
    "a": "leyderecha",
@@ -26236,6 +26554,136 @@
    "a": "m52hijas",
    "b": "leyhipercarga",
    "label": "aquí la respuesta es no"
+  },
+  {
+   "a": "m54",
+   "b": "leycadena",
+   "label": "cumple también su frase dudosa"
+  },
+  {
+   "a": "leyversionb",
+   "b": "leycadena",
+   "label": "dos maneras de llegar al 4"
+  },
+  {
+   "a": "leyversionb",
+   "b": "m30",
+   "label": "la cumple, por construcción"
+  },
+  {
+   "a": "leyversionb",
+   "b": "m43",
+   "label": "la cumple, por construcción"
+  },
+  {
+   "a": "leyversionb",
+   "b": "m51",
+   "label": "la cumple, por construcción"
+  },
+  {
+   "a": "m53",
+   "b": "m50",
+   "label": "es hija suya, con dos líneas"
+  },
+  {
+   "a": "m53",
+   "b": "leycadena",
+   "label": "cumple las cinco frases"
+  },
+  {
+   "a": "m53hermanas",
+   "b": "m53",
+   "label": "la misma lista"
+  },
+  {
+   "a": "m55",
+   "b": "leycadena",
+   "label": "cumple las cinco frases"
+  },
+  {
+   "a": "m55",
+   "b": "m50",
+   "label": "es hija suya, con una línea"
+  },
+  {
+   "a": "m55",
+   "b": "m50copias",
+   "label": "la misma idea"
+  },
+  {
+   "a": "m52sexto",
+   "b": "m30",
+   "label": "allí el 1/6 es otra cosa"
+  },
+  {
+   "a": "m52sexto",
+   "b": "leymodo",
+   "label": "la otra manera de tener un 1/6"
+  },
+  {
+   "a": "leytrespasos",
+   "b": "leydos",
+   "label": "el hecho observado del tercer paso"
+  },
+  {
+   "a": "leytrespasos",
+   "b": "leyporque",
+   "label": "lo que falta para tener el 3"
+  },
+  {
+   "a": "leytrespasos",
+   "b": "leyversionb",
+   "label": "otra manera de llegar al 4"
+  },
+  {
+   "a": "leydosfuerzas",
+   "b": "leyminimo",
+   "label": "el mismo elemento, el más corto que da las dos fuerzas"
+  },
+  {
+   "a": "leydosfuerzas",
+   "b": "leytrespasos",
+   "label": "la vía que no aguanta las líneas"
+  },
+  {
+   "a": "leyd6lineas",
+   "b": "leyd6",
+   "label": "una de ellas es la misma cuerda"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m43",
+   "label": "le quedan solo los 12 portadores conocidos"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m53",
+   "label": "aquí falta la compañera"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m55",
+   "label": "aquí falta la compañera"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m46",
+   "label": "con paridad conserva una fuerza"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m47",
+   "label": "con paridad conserva una fuerza"
+  },
+  {
+   "a": "leyapaga",
+   "b": "m56",
+   "label": "aquí funciona"
+  },
+  {
+   "a": "leysieteocho",
+   "b": "leyordenes",
+   "label": "la misma pregunta en la versión A"
   }
  ]
 }

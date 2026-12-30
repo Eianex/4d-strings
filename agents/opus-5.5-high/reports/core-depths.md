@@ -227,3 +227,14 @@ R11634 a R11639 quedan libres.
 **Mapa.** V (22, 22, 126, 15, 15), M54 si está libre: **laboratorio**; une las dos versiones, pero sin top ni paridad de materia. M43 y M30: candidatas, sin cambio.
 
 **Siguiente paso.** Buscar n = 0 directamente en las redes con h entre 7 y 12 que faltan, sin hacer la lista entera. La condición obliga a que V esté lejos de todos los puntos de la red, así que hay muy pocos: 18 de 15 906 en N(E6⁴). Si alguna da k_Y ≤ 5/3 con un up pesado, Cero vuelve a ser una guía. Si no, se queda como caso límite de la versión B, y la vía de Cero es la de M53.
+
+## Nota al integrar (30 de diciembre, integración 66)
+
+- Se han repetido `hand` y `series`: misma salida. El recuento de las listas y las búsquedas de familias no se han repetido.
+- **Corrección de una suma.** Las ocho listas de la sección 3 suman **2 050 518** desplazamientos, no 2 050 519. El registro lleva el número corregido.
+- M53 está apartada desde `core-m53`: conserva una fuerza B − L sin masa (R11644). Su 5/3 sigue siendo cierto.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- **CORRECCIÓN (`core-steps`, R11746).** El giro (1, 5, 6)/12 de la tabla del orden 12 no cabe girando solo a la derecha: su cuadrado es (1, 5, 0)/6. La conclusión no cambia.
+- M54 se queda sin fuerzas de más sobre la materia con D = 0 entero (`core-forces`, R11726).

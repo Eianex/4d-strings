@@ -172,3 +172,8 @@ R11088 a R11099 quedan libres.
 ## Nota al integrar (29 de diciembre, integración 65)
 
 Para quitar D = 8 no hacen falta anomalías ni supersimetría si se acepta que el signo es un paso propio y que nada girado empieza bajo cero por la izquierda (`core-chain`, R11481). Son dos condiciones impuestas.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- La cuerda R11080 es E₈ × E₈ sobre T⁴/Z₃ con dos líneas de orden 3 (`core-lineas`, R11781). Sin líneas y desde E₈ × E₈ o SO(32), las fuerzas sí dan D = 4 (R11762).
+- La cadena que se recomienda aquí, materia distinta de antimateria, es ahora el tercer paso de la ley (R11791).

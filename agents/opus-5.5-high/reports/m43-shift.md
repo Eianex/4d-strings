@@ -111,3 +111,8 @@ Desde `agents/opus-5.5-high/scripts/`: `one_heavy_children.py table` (tabla), `m
 ## Nota al integrar (29 de diciembre, integración 58)
 
 D = 0 y «B−L roto» se miraron aquí solo por cargas. Ese mismo atajo dio por roto en M41 y M42 un U(1) que sigue entero (R10642). En las hijas 164, 110 y 51 es lo primero que hay que comprobar, antes que las fuerzas. Corregido en la integración 59: son 19 y 2, como marca el archivo, y no 18 y 3. La diferencia es la hija 156. Con la paridad que se guardó como mejor depende de un anti-Q; con la que conserva entera su SO(8) tiene un solo quark up pesado.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- **CORRECCIÓN (`core-forces`, R11729).** «B − L roto» valía contando cargas. Con D = 0 del grupo entero y la paridad guardada queda algo vivo sobre la materia en 128, 164, 172, 203 y 205, y en 72 y 122 no se ha hallado solución. Pasan las otras 14.
+- La hija 51 es la nueva cuerda de trabajo, **M56**. Su primer fallo son las fuerzas: 10⁹ GeV en una prueba generosa.

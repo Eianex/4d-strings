@@ -1,0 +1,18 @@
+A2^3               orders {3: 6} det  27 v3 3 pure planes 3
+E6 third           orders {3: 6} det   3 v3 1 pure planes 3
+E6 (1,4,5)/12      orders {3: 2, 12: 4} det   3 v3 1 pure planes 1
+E6 (1,1,2)/6       orders {3: 2, 6: 4} det   3 v3 1 pure planes 1
+A5+A1              orders {2: 2, 6: 2, 3: 2} det  12 v3 1 pure planes 1
+D4+A2              orders {2: 2, 6: 2, 3: 2} det  12 v3 1 pure planes 1
+A2^2 two planes    orders {3: 4} det   9 v3 2 pure planes 2
+D6 (1,1,3)/6       orders {2: 2, 6: 4} det   4 v3 0 pure planes 0
+A 3 fixed 1: classes 5 (3 x square: False), weight 12 (True)
+A 243 fixed 27: classes 216 (3 x square: False), weight 972 (True)
+half turn, left minus right: 0  third, left: 1/3
+D = 8 sum minus formula: 0
+a 1 b 0: k2/k3 = 6
+a 1 b 1: k2/k3 = 12
+a 1 b 2: k2/k3 = no payer
+a 3 b 6: k2/k3 = no payer
+a 1 b 3: k2/k3 = -12
+a 1 b -10: k2/k3 = 1

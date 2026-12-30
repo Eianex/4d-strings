@@ -1,5 +1,7 @@
 # core-allways: ¿son iguales de buenas todas las maneras de cerrar la cuerda?
 
+> **Nota del 30 de diciembre de 2026, integración 87.** **CORRECCIÓN** (`core-review7`, misma línea). El recuento de 6.1 se mantiene. «Con dos planos el exponente es par» vale si el tercio va solo: (1, 2, 3)/6 tiene un tercio que deja un plano quieto y sale impar (R14160). En 6.2 las masas son tercios exactos si el exponente es impar (R14161). En 6.3 basta que los giros *derechos* sean de doses, y la última frase es falsa (R14168). Títulos de R14085, R14086 y R14087 corregidos. Con la izquierda girada, la marca se cuenta con peso (R14162).
+
 - **Eslabón de la ley:** paso 3, por qué 2 × 3 y no 2 × 2 × 2, 3 × 3 u 11. **Decisión en 4D que cambia:** se deja de buscar el 2 × 3 en los intercambios entre maneras de cerrar.
 - **Impuesto:** cuerda cerrada, supercuerda a la derecha y una red racional. La prueba elemental pide además que el giro actúe solo a la derecha.
 - **Deducido:** si el giro contiene un tercio que mueve los tres planos, hay estados con energías en tercios de la unidad de cuerda. Con doses en todo no hay ninguno.
@@ -151,7 +153,7 @@ No usa supersimetría ni el orden total. Vale para (1, 1, 1)/3, (1, 1, 2)/6, (1,
 1. La suma sobre el grupo de (1 − g)x es |G| x, así que |G| R\* está en R. |R\*/R| solo tiene doses.
 2. Pasar de L a N cuesta índices que dividen a |G|. |N\*/N| solo tiene doses, y las energías también. ∎
 
-Si se añade una línea de orden tres solo a la izquierda, pueden salir tercios. Pero entonces el 3 entra un número **par** de veces, y el recuento lo delata.
+~~Si se añade una línea de orden tres solo a la izquierda, pueden salir tercios. Pero entonces el 3 entra un número **par** de veces, y el recuento lo delata.~~ *Falso con doses a la derecha (R14168, integración 87): esa línea lleva a otra red del mismo tipo, sin treses. Lo que puede meterlos por parejas es una fase izquierda atada a un tercio derecho.*
 
 ### 6.4 Comprobación en las listas de core-four
 

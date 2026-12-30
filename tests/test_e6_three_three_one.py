@@ -10232,3 +10232,73 @@ def test_r13720_r14048_integration_86():
         row = next(x for x in linked.splitlines() if x.startswith(f"== {name}: "))
         assert f"linked colour {strings};" in row and kinds in row
     assert abs((4 / 3) ** 0.5 - 1.155) < 1e-3
+
+
+def test_r14100_r14188_integration_87():
+    """Integration 87: the counts of five reports by hand, plus their stored outputs."""
+    import itertools
+    import math
+    import pathlib
+    import re
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-otherthree: the block of our forces has no three nor two; labels of the lists, M56
+    for n in range(1, 60):
+        k_y = Fr(12 * n - 7, 3)
+        assert Fr(2, 3) + Fr(1, 2) + k_y / 2 == 2 * n and math.gcd(12 * n - 7, 6) == 1
+    other = text("core_otherthree")
+    pattern = r"\s+(\d+) \| (\d+) (nothing )?handed .*three: (yes|no) orders .*? \[(.*?)\]"
+    seen = {}
+    for part in re.split(r"\n(?=\S+ \| strings )", other.split("== hand")[0])[1:]:
+        for row in part.splitlines()[1:]:
+            m = re.match(pattern, row)
+            if m:
+                case = part.split(" |")[0]
+                seen.setdefault((case, not m[3]), []).append((int(m[1]), int(m[2]), m[4], m[5]))
+    third = ("E6-3", "A222-3", "E6-6")
+    threes = [r for (case, hand), v in seen.items() for r in v if hand and case in third]
+    twos = [r for (case, hand), v in seen.items() for r in v if hand and case not in third]
+    assert sum(r[0] for r in threes) == 1146 and sum(r[0] for r in twos) == 423
+    assert all(r[1] % 27 == 0 and r[2] == "no" for r in threes)
+    assert all(r[1] % 3 and r[2] == "yes" for r in twos)
+    assert {x for r in threes for x in r[3].split(", ")} == {"3", "6"}
+    assert {x for r in twos for x in r[3].split(", ")} == {"4", "8"}
+    assert other.count("labels of three generated: 27 of 27; finite part left unbroken: [2]") == 4
+
+    # core-same24: colour against weak at the string scale
+    same = text("core_same24")
+    assert "MISMATCH colour - weak at the string scale: 1.34 +- 0.06" in same
+    assert abs(4 * math.pi * 1.34 - 16.8) < 0.1 and "colour - weak +0.61" in same
+
+    # core-clocks: one hour for all matter and one Higgs ask 4x = 0; one Higgs, particle by particle
+    def solutions(n):
+        found = []
+        for q, u, d, l_, e in itertools.product(range(1, n), repeat=5):
+            h = -(q + u) % n
+            if h and not (q + d - h) % n and not (l_ + e - h) % n:
+                if all(2 * x % n for x in (q, u, d, l_, e)):
+                    found.append((q, u, d, l_, e, h))
+        return found
+
+    alike = {n: [s for s in solutions(n) if len(set(s[:5])) == 1] for n in range(2, 7)}
+    assert {n: len(solutions(n)) for n in range(2, 7)} == {2: 0, 3: 0, 4: 4, 5: 24, 6: 16}
+    assert [n for n, v in alike.items() if v] == [4] and (1, 1, 1, 1, 1, 2) in alike[4]
+    for ways, still in ((1, 24), (3, 8), (6, 4), (12, 2)):
+        assert f"24 / {ways} = {still}" in text("core_clocks")
+
+    # core-review7: classes against weight with the left side turned, and D = 8
+    assert ((3 - 1) // 2 + 2 * 1) + 2 == 5 and 1 + 1 + 4 + 3 + 3 == 12 == 3 * 2**2
+    assert (243 + 27) // 2 + 3 * 27 == 216 and 4 * 243 == 972 == 3 * 18**2
+    assert math.isqrt(72) ** 2 != 72  # 216 = 3 x 72 is not three times a square
+    assert all(Fr(12 * a, 2 * a - b) >= 6 for a in range(1, 9) for b in range(2 * a))
+
+    # core-signcount: the count, and the phases round a circle in two dimensions
+    fermions, bosons = 72 + 12 + 6, 2 + 2 + 16 + 6 + 3 + 1
+    assert fermions - bosons == 60 and 4096 - 1984 == 2112
+    a, b = 1 - Fr(1, 2), 1 - Fr(1, 3)
+    assert [24 / x for x in (Fr(1), a, b / 2, a * b / 2)] == [24, 48, 72, 144]
+    assert "16 of 16 checks passed" in text("core_signcount")

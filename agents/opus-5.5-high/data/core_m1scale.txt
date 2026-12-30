@@ -1,0 +1,53 @@
+$ core_m1scale.py power
+fields on 37 | powers of 60.0 in two allowed products differ by multiples of 3 | the same without 60.0 but any other field: {1}
+least products (eight fields) hold 60.0 {1} times | listed, fields: (products, powers of 60.0) {3: (0, []), 4: (0, []), 5: (0, []), 6: (0, []), 7: (0, []), 8: (4, [1]), 9: (1, [1]), 10: (4, [1])}
+other neutral fields: 91 | keep the rule when they are on too: 28 | 124.0 among them: True | break it: 63
+$ core_m1scale.py higgs
+control, all partners at m_S, inputs of 1307.3536: log10 of the largest m_S 10.13 | high_scale_higgs 10.1, 1407.4081 about 10.3
+control, gauginos and higgsinos at 1 TeV, inputs of 1108.6077 (173.2, 0.1184): largest m_S for 126 and 127 GeV: log10 7.98 8.29 | published: 'below a few 1e8', 'about 1e8' for 127
+gauginos and higgsinos at 3e+03 GeV | largest m_S, central, one, two standard errors: ['1.0e+08', '1.5e+08', '2.4e+08']
+gauginos and higgsinos at 1e+05 GeV | largest m_S, central, one, two standard errors: ['3.0e+08', '4.9e+08', '8.0e+08']
+gauginos and higgsinos at 1e+06 GeV | largest m_S, central, one, two standard errors: ['7.1e+08', '1.2e+09', '2.1e+09']
+gauginos and higgsinos at 1e+07 GeV | largest m_S, central, one, two standard errors: ['1.8e+09', '3.3e+09', '6.1e+09']
+gauginos and higgsinos at 1e+08 GeV | largest m_S, central, one, two standard errors: ['4.7e+09', '9.2e+09', '1.8e+10']
+gauginos and higgsinos at m_S | largest m_S, central, one, two standard errors: ['9.0e+10', '5.3e+11', '5.2e+12']
+$ core_m1scale.py size
+37 values | 60.0 to the power 0 | none
+37 values | 60.0 to the power 1 | least fields 8 size 6.7e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
+37 values | 60.0 to the power 2 | none
+37 values | 60.0 to the power 3 | none
+37 values | 60.0 to the power 4 | least fields 25 size 1.9e-09 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
+   W = -3 x (that product): shortest 5.8e-09 -> 2e+09 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['1e-12', '1e-09', '6e-07'] -> ['6e+05 GeV', '4e+08 GeV', '3e+11 GeV']
+37 values | 60.0 to the power 5 | none
+37 values | 60.0 to the power 6 | none
+37 values | 60.0 to the power 7 | least fields 45 size 4.8e-14 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
+38 values, 124.0 = 0.02 | 60.0 to the power 0 | none
+38 values, 124.0 = 0.02 | 60.0 to the power 1 | least fields 8 size 3.0e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
+38 values, 124.0 = 0.02 | 60.0 to the power 2 | none
+38 values, 124.0 = 0.02 | 60.0 to the power 3 | none
+38 values, 124.0 = 0.02 | 60.0 to the power 4 | least fields 19 size 1.1e-10 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
+   W = -3 x (that product): shortest 3.2e-10 -> 1e+08 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['7e-12', '7e-10', '7e-07'] -> ['3e+06 GeV', '3e+08 GeV', '3e+11 GeV']
+38 values, 124.0 = 0.02 | 60.0 to the power 5 | none
+38 values, 124.0 = 0.02 | 60.0 to the power 6 | none
+38 values, 124.0 = 0.02 | 60.0 to the power 7 | least fields 32 size 1.8e-17 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
+first power, eight fields, as if F(60.0) = 0 were not asked: W ['2e-04', '9e-04', '2e-03'] -> ['1e+14 GeV', '4e+14 GeV', '8e+14 GeV']
+W needed: {'1e+07 GeV': '2e-11', '1e+09 GeV': '2e-09', '1e+10 GeV': '2e-08', '1e+11 GeV': '2e-07', '1e+13 GeV': '2e-05', '1e+15 GeV': '2e-03'}
+$ core_m1scale.py table
+proton, least m_S: gauginos at 3 TeV 1.2e+09 to 4.2e+09 | all partners at m_S 6.7e+13 to 7.4e+14 (older normalisation) 2.6e+14 to 2.9e+15 | times 0.04 for the family change 3e+12 to 1e+14
+m_S 1e+07 gauginos 3e+03 | miss, own masses 2.91 to 3.71, factor 3 2.01 to 2.29 | 1/alpha of the string 24.0 to 24.0 | Higgs at least 121.2 +- 0.6 GeV, -6.8 errors | proton passes in 0 of 4
+m_S 1e+09 gauginos 3e+03 | miss, own masses 2.74 to 3.33, factor 3 2.0 to 2.28 | 1/alpha of the string 26.0 to 26.0 | Higgs at least 128.2 +- 0.7 GeV, +4.7 errors | proton passes in 0 of 4
+m_S 5e+09 gauginos 3e+03 | miss, own masses 3.11 to 3.44, factor 3 2.0 to 2.28 | 1/alpha of the string 26.0 to 27.0 | Higgs at least 129.9 +- 0.7 GeV, +7.2 errors | proton passes in 4 of 4
+m_S 2e+10 gauginos 3e+03 | miss, own masses 2.8 to 3.31, factor 3 2.0 to 2.28 | 1/alpha of the string 27.0 to 27.0 | Higgs at least 131.3 +- 0.7 GeV, +9.1 errors | proton passes in 4 of 4
+m_S 1e+09 gauginos 1e+09 | miss, own masses 4.75 to 5.43, factor 3 4.02 to 4.3 | 1/alpha of the string 28.0 to 28.0 | Higgs at least 122.2 +- 0.7 GeV, -4.1 errors | proton passes in 0 of 8
+m_S 2e+10 gauginos 2e+10 | miss, own masses 5.63 to 5.82, factor 3 4.49 to 4.77 | 1/alpha of the string 29.0 to 30.0 | Higgs at least 124.3 +- 0.8 GeV, -1.1 errors | proton passes in 0 of 8
+m_S 5e+11 gauginos 5e+11 | miss, own masses 5.85 to 6.45, factor 3 4.99 to 5.28 | 1/alpha of the string 31.0 to 31.0 | Higgs at least 125.9 +- 0.8 GeV, +0.9 errors | proton passes in 0 of 8
+m_S 1e+13 gauginos 1e+13 | miss, own masses 6.35 to 6.7, factor 3 5.46 to 5.75 | 1/alpha of the string 32.0 to 33.0 | Higgs at least 126.9 +- 0.8 GeV, +2.1 errors | proton passes in 0 of 8
+m_S 1e+14 gauginos 1e+14 | miss, own masses 6.62 to 6.94, factor 3 5.83 to 6.11 | 1/alpha of the string 34.0 to 34.0 | Higgs at least 127.4 +- 0.9 GeV, +2.6 errors | proton passes in 2 of 8
+m_S 8e+14 gauginos 8e+14 | miss, own masses 6.87 to 7.34, factor 3 6.15 to 6.44 | 1/alpha of the string 35.0 to 35.0 | Higgs at least 127.8 +- 0.9 GeV, +3.0 errors | proton passes in 7 of 8
+Higgs and proton together, by the mass of gauginos and higgsinos: largest m_S of the Higgs (one, two errors) against least m_S of the proton (easiest, hardest draw)
+   3e+03 | ['1.5e+08', '2.4e+08'] | 1.2e+09 4.2e+09 | with the factor 0.04 for the family change 2.5e+08 8.3e+08
+   1e+05 | ['4.9e+08', '8.0e+08'] | 7.2e+09 2.4e+10 | with the factor 0.04 for the family change 1.4e+09 4.8e+09
+   1e+06 | ['1.2e+09', '2.1e+09'] | 2.3e+10 7.6e+10 | with the factor 0.04 for the family change 4.6e+09 1.5e+10
+   1e+07 | ['3.3e+09', '6.1e+09'] | 7.2e+10 2.4e+11 | with the factor 0.04 for the family change 1.4e+10 4.8e+10
+   1e+08 | ['9.2e+09', '1.8e+10'] | 2.3e+11 7.6e+11 | with the factor 0.04 for the family change 4.6e+10 1.5e+11
+   m_S | ['5.3e+11', '5.2e+12'] | 6.7e+13 2.9e+15 | with the factor 0.04 for the family change 2.7e+12 1.2e+14

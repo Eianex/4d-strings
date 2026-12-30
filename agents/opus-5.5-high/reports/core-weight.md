@@ -29,7 +29,7 @@
 
 **¿Hace falta decir «pesa cien veces más»?** No, y es mejor evitarlo: el número cambia según cómo se midan los quarks. Basta esto: *si el color no los retuviera, el protón se desharía, o soltaría quarks con un golpe pequeño. No pasa ninguna de las dos cosas.*
 
-**La frase (39 palabras).** *La mano del quark pide 4, 8, 12… dimensiones. Por encima de 4, un color débil en la cuerda no retiene a los quarks (lo indican simulaciones; no está demostrado). El protón sí los retiene. Queda el 4.*
+**La frase (38 palabras).** *La mano del quark pide 4, 8, 12… dimensiones. Por encima de 4, un color débil en la cuerda no retiene a los quarks (lo indican simulaciones; no está demostrado). El protón sí los retiene. Queda el 4.*
 
 **Dónde ponerla.** Detrás de la frase de core-law, como «otra manera de verlo». La principal sigue siendo la larga: está deducida con hipótesis y es la que une 26, 10 y 4. Ninguna de las dos explica el 4: lo ligan a hechos medidos aquí.
 

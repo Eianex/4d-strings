@@ -3,6 +3,15 @@ r"""CORE-72: can a string with the order-3 turn alone be our world?  (report cor
 
 Fields: (left charge, class, copy); class -1 = the three planes, 0, 1, 2 = the three fixed points of one class.
 Rules used (asym-planes-2, R9541 to R9544): integer programme `Orders` of asym_planes2_orders.py.
+CORE_TMP holds the intermediate files.  Order of use (string N3 = number 2 of the list):
+  build, survey                      the 14 stored strings and the least orders of their up, down and lepton masses
+  show 2, terms 2, everything 2      content, W and mass terms of N3
+  parity 2, pairs 2; three 2, deep 2 exact matter parity; exact baryon triality
+  hunt, balance, check               first vacua (baryon number exact); D = 0; orders of F
+  invariance                         control of the signs of W
+  seek 8 60 1                        vacua with baryon number broken at the string scale
+  flat 6 60 1;  flat 5 40 11 2 .6    vacua with D = F = 0 and massless pairs of baryon number +-1 (flat1.pkl, flat11.pkl); flat 6 60 21 1 .05 1 = none found
+  full NAME, rest NAME 18, loose NAME, save   masses, proton, forces, fractional charges, data; NAME.pkl = (layout, values): flatp_n, flatq_n = number n of flat1, flat11
 """
 import collections
 import itertools
@@ -92,7 +101,7 @@ def survey():
             use = a["N"] if on is None else a["N"][on]
             o = Orders([(P[i], int(cl[i]), k) for i in use for k in range(3)], 4)
             w = r["w"]
-            org = lambda k: "".join("U" if cl[i] < 0 else str(cl[i]) for i in a[k])    # noqa: E731
+            org = lambda k, a=a, cl=cl: "".join("U" if cl[i] < 0 else str(cl[i]) for i in a[k])    # noqa: E731
             res = {}
             for nm, (x, y, h) in {"up": ("Q", "u", "Hu"), "down": ("Q", "d", "L"), "lepton": ("L", "e", "L")}.items():
                 c = {}
@@ -237,12 +246,12 @@ def parity(n=2, m=0):
     num = n
     s, r = one(n, m)
     ms, names = multiplets(s, r)
-    P, a, al = s["P"], at(s, r), s["al"]
+    P, a = s["P"], at(s, r)
     res = parities(s, r, ms)
     print("kinds of parity", len(res))
     good = []
     for key, odd in res:
-        n = lambda k: (int(odd[a[k]].sum()), int((~odd[a[k]]).sum()))   # noqa: E731
+        n = lambda k, odd=odd: (int(odd[a[k]].sum()), int((~odd[a[k]]).sum()))   # noqa: E731
         L, H, d, dd = n("L"), n("Hu"), n("d"), n("~d")
         # net odd: three L and three d; net even: none
         if L[0] - H[0] != 1 or L[1] != H[1] or d[0] - dd[0] != 1 or d[1] != dd[1]:
@@ -524,24 +533,6 @@ def frame(n=2):
     print("largest clean support", st, x and len(x), x and sorted(N.label(f) for f in x))
 
 
-def layouts(seconds=6):
-    """string N3: T along three axes in the three copies, one phi, one Psi of each weak-partner kind: which layouts have a clean vacuum"""
-    N, out = Neutral(), []
-    f = lambda i, c, k: (N.find(i, c), k)                                # noqa: E731
-    base = [f(33, c, c) for c in range(3)]
-    for b0, b1, g0, g1, a1, a2 in itertools.product((0,), range(3), range(3), range(3), range(3), range(3)):
-        if a1 >= a2:
-            continue
-        on = [*base, f(28, 0, b0), f(23, 2 * g1, b1), f(23, 2 * g0 + 1, b0), f(13, 0, a1), f(13, 1, a2)]
-        off = [f(28, 1, k) for k in range(3)] + [f(28, 0, k) for k in range(3) if k != b0] + [f(23, c, k) for c in range(6) for k in range(3) if (c, k) not in ((2 * g1, b1), (2 * g0 + 1, b0))]
-        st, x = N.clean(on, off, seconds=float(seconds))
-        if x:
-            out.append(((b0, b1, g0, g1, a1, a2), x))
-            print(out[-1][0], st, len(x), sorted(N.label(t) for t in x if N.w[t[0]][0] not in (23, 28, 33, 13)), flush=True)
-    pickle.dump(out, open(TMP / "layouts.pkl", "wb"))
-    print("layouts", len(out))
-
-
 def spectrum(N, on, top=12, only=None):
     """{(kind, 6Y): (orders of the best pairing, number without mass)}: every copy of every component, exact integer rule, the values `on` = [(component, copy)]"""
     from asym_planes2_orders import Orders
@@ -566,27 +557,6 @@ def spectrum(N, on, top=12, only=None):
     return out
 
 
-def candidates(seconds=10, top=12, rows=0):
-    """layouts with the three G'' and two components of Psi in one copy each (their D terms are balanced later by A and T): vacua and least orders of every pair"""
-    N, out = Neutral(), []
-    f = lambda i, c, k: (N.find(i, c), k)                                # noqa: E731
-    base = [f(33, c, c) for c in range(3)]
-    for b1, g1, g0, (a1, a2) in itertools.product(range(3), range(3), itertools.combinations(range(3), 2), itertools.permutations(range(3), 2)):
-        cs = -(3 - a1 - a2) % 3
-        on = [*base, f(28, 0, 0), f(23, 2 * g1, b1), *(f(23, 2 * g + 1, 0) for g in g0), f(13, 0, a1), f(13, 1, a2), *(f(27, c, cs) for c in range(3))]
-        off = [f(28, 1, k) for k in range(3)] + [f(28, 0, k) for k in (1, 2)] + [(i, k) for i in [N.find(23, c) for c in range(6)] for k in range(3) if (i, k) not in on]
-        st, x = N.clean(on, off, seconds=float(seconds), free=(23, 27))
-        if x is None:
-            print((b1, g1, g0, a1, a2), "none", st, flush=True)
-            continue
-        S = spectrum(N, list(x), int(top))
-        out.append(((b1, g1, g0, a1, a2), x, {k: v[0] for k, v in S.items()}))
-        print((b1, g1, g0, a1, a2), st, len(x), sorted(N.label(t) for t in x if t not in on), {f"{a} {y:g}": v[0] for (a, y), v in S.items()}, flush=True)
-        pickle.dump(out, open(TMP / "candidates.pkl", "wb"))
-        if int(rows) and len(out) >= int(rows):
-            break
-
-
 def hunt(seconds=8, top=12, tries=60, seed=1, dead="4,7,17"):
     """as `candidates`, only layouts with exactly one light Higgs pair, and random preferences among the neutral multiplets (bounded sample)"""
     N, out, rng = Neutral(), [], np.random.default_rng(int(seed))
@@ -597,7 +567,7 @@ def hunt(seconds=8, top=12, tries=60, seed=1, dead="4,7,17"):
         if spectrum(N, on, 2, [("(1,2)", 3.)])["(1,2)", 3.][0] == [2] * 5 + [99]:
             lay.append(((b1, g1, g0, a1, a2), on))
     print("layouts with one light Higgs pair", len(lay), [q[0] for q in lay if q[0][3:] == (0, 1)], flush=True)
-    for n in range(int(tries)):
+    for _ in range(int(tries)):
         k, on = lay[rng.integers(len(lay))]
         cs = -(3 - k[3] - k[4]) % 3
         on = [*on, *(f(27, c, cs) for c in range(3))]
@@ -824,7 +794,7 @@ def invariance(seed=0):
     print("W", W(x), "largest change under", 2 * len(lines(N)), "roots", big)
 
 
-def solve(N, on, var, tries=8, seed=0):
+def solve(N, on, var, tries=8, seed=0, noise=.05):
     """values of the fields `var` with D = 0 for the whole hidden group and F = 0 to four fields, all equations with their cancellations, by least squares from the linear sizes on `on`: (residual, {field: value}) or None"""
     from scipy.optimize import least_squares, linprog
     var = sorted(var)
@@ -869,7 +839,7 @@ def solve(N, on, var, tries=8, seed=0):
         return None
     rng, best = np.random.default_rng(seed), None
     for tr in range(tries):
-        x0 = rng.normal(size=nv) * .05 * (tr > 0)
+        x0 = rng.normal(size=nv) * noise * (tr > 0)
         for f, v in zip(k0, z.x, strict=False):
             x0[ix[f]] = np.sqrt(v) * rng.choice([-1, 1])
         try:
@@ -947,7 +917,66 @@ def spare(N, X):
     return out
 
 
-def flat(seconds=8, tries=40, seed=1):
+def heavy(N, X):
+    """leading masses of matter from the exact tensors of the terms with one and two values: light H_u, light d, light L; copy of Q that holds the top; for every light L as H_d, the 3 numbers |mass| of the down quarks and the share of the top's Q in the heaviest; (rank of H_u L, rank of ~d d, results)"""
+    from asym_planes2_tensors import EPS, C
+    P, cl, a, sm = N.s["P"], N.s["cl"], at(N.s, N.r), np.vstack([N.r["c"], N.r["w"]])
+    pr = np.eye(P.shape[1]) - np.linalg.pinv(sm) @ sm
+    A = [(f, v) for f, v in X.items() if abs(v) > 1e-6]
+
+    def matrix(rows, cols):
+        M = np.zeros((3 * len(rows), 3 * len(cols)))
+        for (u, i), (w, j) in itertools.product(enumerate(rows), enumerate(cols)):
+            q = (P[i] + P[j]) @ pr
+            for (f, x), (h, y) in itertools.combinations(A, 2):
+                if np.abs(q + N.P[f[0]] + N.P[h[0]]).max() > 1e-3:
+                    continue
+                for ci, cj in itertools.product(range(3), repeat=2):
+                    e = sorted([(int(cl[i]), ci), (int(cl[j]), cj), (int(N.cl[f[0]]), f[1]), (int(N.cl[h[0]]), h[1])])
+                    if [z for z, _ in e] == [-1, 0, 1, 2]:
+                        M[3 * u + ci, 3 * w + cj] += x * y * C[tuple(z for _, z in e)]
+        return M
+    null = lambda M, t=.02: (lambda z: z[2][int((z[1] > t * z[1][0]).sum()):])(np.linalg.svd(M))      # noqa: E731
+    H, D_ = matrix(a["Hu"], a["L"]), matrix(a["~d"], a["d"])
+    x = S2.table(P, N.r["c"], N.r["w"], N.r["Y"])
+    c3 = [np.flatnonzero((np.abs(x - np.array(v)) < .01).all(1)) for v in ((1, 0, 0, 1), (0, 1, 0, -1))]
+    colour = (np.linalg.svd(matrix(*c3))[1] / np.sqrt(3)).round(3).tolist()
+    h, L, d = null(H.T), null(H), null(D_)
+    if len(h) != 1 or len(d) != 3:
+        return len(a["Hu"]) * 3 - len(h), 9 - len(d), colour, None
+    U, h = np.zeros((3, 3)), h[0].reshape(-1, 3)
+    for u, i in enumerate(a["Hu"]):
+        q = (P[a["Q"][0]] + P[a["u"][0]] + P[i]) @ pr
+        # colour and weak weights are projected out; the remaining value must be phi
+        for f, x in A:
+            if np.abs(q + N.P[f[0]]).max() < 1e-3:
+                for i_, j, k in itertools.product(range(3), repeat=3):
+                    e = sorted([(-1, i_), (int(cl[a["u"][0]]), j), (int(cl[i]), k), (int(N.cl[f[0]]), f[1])])
+                    if [z for z, _ in e] == [-1, 0, 1, 2]:
+                        U[i_, j] += h[u, k] * x * C[tuple(z for _, z in e)]
+    q, up, _ = np.linalg.svd(U)
+    top, T_ = q[:, 0], np.zeros((3, 3, len(L)))                          # Q copy, light d, light L
+    pair = [(u, w) for (u, i), (w, j) in itertools.product(enumerate(a["d"]), enumerate(a["L"])) if np.abs((P[a["Q"][0]] + P[i] + P[j]) @ pr).max() < 1e-3]
+    for (u, w), i_, j, k in itertools.product(pair, range(3), range(3), range(3)):
+        T_[i_] += EPS[i_, j, k] * np.outer(d[:, 3 * u + j], L[:, 3 * w + k])
+    # the H_d (a light L) whose down quark mass sits most in the doublet of the top
+    best = None
+    rng = np.random.default_rng(0)
+    from scipy.optimize import minimize
+    def miss(v):
+        M = T_ @ (v / np.linalg.norm(v))
+        z = np.linalg.svd(M)
+        return 1 - (z[0][:, 0] @ top)**2 * z[1][0]**2 / max((z[1]**2).sum(), 1e-12) + .05 * (z[1][0] < 1e-3)
+    for _ in range(12):
+        z = minimize(miss, rng.normal(size=len(L)), method="Nelder-Mead", options={"maxiter": 600})
+        if best is None or z.fun < best[0]:
+            v = z.x / np.linalg.norm(z.x)
+            m = np.linalg.svd(T_ @ v)
+            best = float(z.fun), m[1].round(4).tolist(), float((m[0][:, 0] @ top)**2)
+    return 5, 6, colour, {"up": up.round(4).tolist(), "down with the best H_d": best[1], "share of the top's Q in the bottom": round(best[2], 4)}
+
+
+def flat(seconds=8, tries=40, seed=1, free=1, noise=.05, plane=0):
     """vacua with one light Higgs pair, baryon number exact at first, and A in a single copy: then neutral pairs with baryon number +-1 stay massless and can break that force at any lower scale"""
     N, rng, out, n = Neutral(), np.random.default_rng(int(seed)), [], collections.Counter()
     f = lambda i, c, k: (N.find(i, c), k)                                # noqa: E731
@@ -962,22 +991,27 @@ def flat(seconds=8, tries=40, seed=1):
         lean = f(33, leaning(N, k)[0], leaning(N, k)[1])
         off = [f(28, 1, q) for q in range(3)] + [f(28, 0, q) for q in (1, 2)]
         for i, (z, _) in enumerate(N.w):
-            off += [(i, q) for q in range(3) if z in (16, 21, 17) or z in (33, 23) and (i, q) not in on or z == 3 and q != ca]
+            off += [(i, q) for q in range(3) if z in (16, 21, 17) or z in (33, 23) and (i, q) not in on or z == 3 and (q != ca if not int(plane) else i == f(3, ca, 0)[0])]
+        soft = {(i, q) for i, (z, _) in enumerate(N.w) for q in range(3) if not int(plane) and z == 3 and (q - ca) % 3 < int(free)}     # copies where A may grow in the solution
+        if int(plane):                                                   # A in the three copies but only along two of its three directions: all colour pairs heavy, fewer spare pairs
+            cs = -(3 - k[3] - k[4]) % 3
+            two = [z for z in range(3) if z != ca]
+            on = [*on, *(f(3, two[int(rng.integers(2))], q) for q in range(3)), *(f(27, z, cs) for z in two if rng.integers(2))]
         w = {i: rng.choice([.2, 1., 4.]) for i in N.neu}
         st, x = N.clean(on, off, seconds=float(seconds), free=(3, 23, 27, 33), weight=np.repeat([w[i] for i, _ in N.w], 3))
         if x is None:
             n["none", st] += 1
             continue
         dead = {t for t in off if N.w[t[0]][0] != 28} | {(i, q) for i, (z, _) in enumerate(N.w) for q in range(3) if z in (5, 6, 7) and (i, q) not in x}
-        var = {(i, q) for i in range(len(N.w)) for q in range(3)} - dead - {f(28, 1, q) for q in range(3)} - {f(28, 0, q) for q in (1, 2)} | {lean}
-        s = solve(N, list(x), var, 4)
+        var = {(i, q) for i in range(len(N.w)) for q in range(3)} - dead - {f(28, 1, q) for q in range(3)} - {f(28, 0, q) for q in (1, 2)} | {lean} | soft
+        s = solve(N, list(x), var, 6, int(rng.integers(10**6)), float(noise))
         if s is None or s[0] > 1e-9:
             n["not solved"] += 1
             print(k, ca, "not solved", s and s[0], flush=True)
             continue
-        q, (u, c) = spare(N, s[1]), unbroken(N, s[1])
+        q, (u, _) = spare(N, s[1]), unbroken(N, s[1])
         n["solved"] += 1
-        print(len(out), k, ca, "residual", s[0], "values", len(s[1]), "above .1", sum(abs(v) > .1 for v in s[1].values()), "unbroken", u, "spare", q, sorted({NAMES[N.w[i][0]] for i, _ in s[1]}), flush=True)
+        print(len(out), k, ca, "residual", s[0], "values", len(s[1]), "above .1", sum(abs(v) > .1 for v in s[1].values()), "unbroken", u, "spare", q, sorted({NAMES[N.w[i][0]] for i, _ in s[1]}), "matter", heavy(N, s[1]), flush=True)
         out.append((k, s[1], u, q))
         pickle.dump(out, open(TMP / f"flat{seed}.pkl", "wb"))
     print(n)
@@ -1041,7 +1075,7 @@ def full(name, top=12):
     S, best = [], {}
     for nm, y, _, A, B in kinds(N.s, N.r, np.zeros(len(N.s["P"]), int)):
         U, V = [(i, k) for i in A for k in range(3)], [(j, k) for j in B for k in range(3)]
-        Z = [[W(u, v) for v in V] for u in U]
+        Z = [[None if u == v else W(u, v) for v in V] for u in U]        # a doublet has no mass with itself (antisymmetric)
         c = np.array([[60. if z is None else -np.log(scale(z, 18.) / 1e18) for z in r] for r in Z])
         i, j = linear_sum_assignment(c)
         v = sorted((Z[k][m] for k, m in zip(i, j, strict=True)), key=lambda z: -scale(z, 18.) if z else 0)
@@ -1073,6 +1107,81 @@ def full(name, top=12):
     phi = abs(X.get((N.find(28, 0), 0), 0.))
     print("top at the string scale, 1/alpha 12, 16, 20:", [round(1.58057 * 2 / x * phi, 2) for x in (12, 16, 20)], "phi", round(phi, 3))
     pickle.dump((S, best), open(TMP / f"full_{name}.pkl", "wb"))
+
+
+def rest(name, top=12):
+    """a point with exact baryon number: moduli, first terms of F that touch a flat direction, and the pairs of fractional charge that need one more field E or G' (baryon number +-1, massless) for their mass"""
+    from scipy.optimize import linear_sum_assignment
+    N = Neutral()
+    lay, X = pickle.load(open(TMP / f"{name}.pkl", "rb"))
+    W, P, nw = Weigh(N, X, int(top)), N.s["P"], len(N.w)
+    M, G = np.zeros((3 * nw, 3 * nw)), []
+    for t, c in tensors(N):
+        for x, y in itertools.permutations(range(len(t)), 2):
+            M[3 * t[x][0] + t[x][1], 3 * t[y][0] + t[y][1]] += c * np.prod([X.get(f, 0.) for k, f in enumerate(t) if k not in (x, y)])
+    u, s, _ = np.linalg.svd(M)
+    K = u[:, (s > 1e-5).sum():]
+    for q, e in lines(N):
+        for up in (True, False):
+            d = np.zeros((nw, 3))
+            for i, j in e:
+                p, o = (i, j) if up else (j, i)
+                d[o] += element(N, q, i, j) * np.array([X.get((p, k), 0.) for k in range(3)])
+            G.append(d.ravel())
+    for i in range(P.shape[1]):
+        G.append(np.array([[N.P[m][i] * X.get((m, k), 0.) for k in range(3)] for m in range(nw)]).ravel())
+    g = np.linalg.svd(np.array(G).T, full_matrices=False)
+    g = g[0][:, g[1] > 1e-6]
+    K = np.linalg.svd(K - g @ (g.T @ K), full_matrices=False)
+    K = K[0][:, K[1] > 1e-6]
+    print(name, lay, {N.label(f): round(v, 3) for f, v in sorted(X.items()) if abs(v) > .01})
+    print("matter", heavy(N, X), "unbroken hidden generators", unbroken(N, X)[0], "spare", spare(N, X))
+    print("neutral fields", 3 * nw, "massive", int((s > 1e-5).sum()), "eaten", g.shape[1], "flat", K.shape[1])
+    f = []
+    for i, (_, j) in enumerate(N.w):
+        for k in range(3):
+            if (z := W((j, k))) and np.linalg.norm(K[3 * i + k]) > 1e-3:
+                f.append((z[0], round(scale(z, 12.) / scale((1, 1.), 12.), 7), N.label((i, k))))
+    print("first terms of F along flat directions: (values, size relative to one value, field)", sorted(f, key=lambda z: (z[0], -z[1]))[:8], flush=True)
+    E = [(j, k) for q, j in N.w if q in (16, 21) for k in range(3)]
+    size = lambda z: -np.log(scale(z, 12.) / 1e18)                       # noqa: E731
+    for nm, y, _, A, B in kinds(N.s, N.r, np.zeros(len(P), int)):
+        if (nm, y) not in (("(1,2)", 0.), ("(3,1)", 1.), ("(1,1)", 3.)):
+            continue
+        U, V = [(i, k) for i in A for k in range(3)], [(i, k) for i in B for k in range(3)]
+        a = np.array([[60. if p == q or (z := W(p, q)) is None else size(z) for q in V] for p in U])
+        b = np.array([[min((size(z) for e in E if p != q and (z := W(p, q, e))), default=60.) for q in V] for p in U])
+        i, j = linear_sum_assignment(np.minimum(a, b + 16))
+        print(nm, y, "GeV at 1/alpha 12:", sorted(f"{1e18 * np.exp(-a[p, q]):.0e}" if a[p, q] < 59 else f"E x {1e18 * np.exp(-b[p, q]):.0e}" if b[p, q] < 59 else "none" for p, q in zip(i, j, strict=True)), flush=True)
+
+
+def loose(name):
+    """forces of a point of `full` when 3 or 4 pairs of weak doublets of charge +-1/2 weigh only m_2 < m_S (fermions alone below m_S)"""
+    import core_m56 as M
+    S, _ = pickle.load(open(TMP / f"full_{name}.pkl", "rb"))
+    old, g = M.bare, .5 * M.shifts2("(1,2)", 0.)
+    for n, m2 in itertools.product((3, 4), (1e3, 1e5, 1e7, 1e9, 1e11)):
+        out = []
+        for ms in (1e9, 1e10, 1e11, 1e12, 1e13):
+            ex = 2 * n * g * 2 / 3 * max(0, np.log(ms / m2)) / 2 / np.pi
+            M.bare = lambda x, a, b, ex=ex: old(x, a, b) - ex
+            out.append(min((round(M.forces([(nm, y, 0, [(None, None) if z is None else (z[0], scale(z, x)) for z in (v[:-1] if (nm, y) == ("(1,2)", 3.) else v)]) for nm, y, v in S], 5 / 3, ms, x), 2), float(x)) for x in np.arange(4, 30, 1.)))
+        M.bare = old
+        print(n, f"pairs at {m2:.0e} GeV; m_S 1e9 to 1e13: (miss, 1/alpha)", out, flush=True)
+
+
+def save():
+    """small data file: the point, its orders and the survey"""
+    N = Neutral()
+    out = {"string": {"lattice": N.s["lattice"], "shift": [int(z) for z in N.s["v"]]}}
+    for name in ("flatq_6", "flatp_0"):
+        lay, X = pickle.load(open(TMP / f"{name}.pkl", "rb"))
+        S, best = pickle.load(open(TMP / f"full_{name}.pkl", "rb"))
+        out[name] = {"layout": lay, "values [multiplet, component, copy, value]": [[NAMES[N.w[i][0]], i - N.find(N.w[i][0], 0), k, v] for (i, k), v in sorted(X.items())],
+                     "pairs {kind: [number of values, product of values]}": {f"{a} {y:g}": v for a, y, v in S}, "largest terms": best}
+    p = Path(__file__).resolve().parent.parent / "data" / "core_third.json"
+    p.write_text(json.dumps(out, default=float, indent=0) + "\n")
+    print(p, p.stat().st_size)
 
 
 def check(num=3, pick=0, top=9, ftop=9):

@@ -7,7 +7,7 @@
 
 # core-timelike2: el paso 1, en un solo texto
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14720 a R14729. Programa repetido, misma salida. Espera un segundo lector. R14726 entra como heurístico, la etiqueta más débil de las dos que propone.
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14720 a R14732. Programa repetido, misma salida. Espera un segundo lector. R14726 entra como heurístico, la etiqueta más débil de las dos que propone.
 
 ## Una página para el propietario
 

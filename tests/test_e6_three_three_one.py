@@ -10732,3 +10732,7 @@ def test_r14480_r14667_integration_90():
         assert {cost_and_content(n, f, e)[1] for f in range(3) for e in range(3)} == {24 - 12 * n}
     assert Fr(24, 1) + 2 == 26 and 12 / (1 + h) + 2 == 10
     assert 4 + 2 + 3 == 9 < 15 and "closure alone does not fix the level" in text("core_timelike2")
+    assert h - Fr(6, 16) == Fr(1, 8) == Fr(2, 16) and "N <= 2" in text("core_joints3")
+    for u in (Fr(3), Fr(5, 2)):
+        assert h + 1 / (u - 1) == (u + 1) / (2 * (u - 1)) == -(h + 1 / (1 / u - 1))
+    assert "mixed U = 3 psi + 5 (foreign fermion) gives 3 |p>: True" in text("core_timelike2")

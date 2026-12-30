@@ -6,7 +6,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 31 de diciembre de 2026 (primera entrada) · El paso 1, forzado con cuatro premisas, y la cadena hasta el 4 en un solo texto
 
-**1. ¿De dónde salen el 24 y el 12? Una sola lista (R14520 a R14529, R14600 a R14608, R14720 a R14729).** En la entrada anterior poníamos a mano que cada lado de la cuerda «gira y se empuja punto a punto». Hemos mirado cada mitad.
+**1. ¿De dónde salen el 24 y el 12? Una sola lista (R14520 a R14529, R14600 a R14608, R14720 a R14732).** En la entrada anterior poníamos a mano que cada lado de la cuerda «gira y se empuja punto a punto». Hemos mirado cada mitad.
 
 - *El giro.* No hace falta ponerlo. Una onda de gravedad toca la cuerda en un punto, y lo que nota es velocidad × giro propio. Si el gravitón es una vibración de la cuerda, ese giro está repartido punto a punto. *Argumento físico, a mano.*
 - *El empujón.* Ese argumento no lo alcanza. Sigue puesto a mano, o hay que cambiarlo por otra cosa.
@@ -30,7 +30,7 @@ Las cuatro premisas:
 1. Una cuerda cerrada que interactúa poco, en espacio plano, con energías interiores separadas, un vacío y probabilidades positivas.
 2. El gravitón es una de sus vibraciones y la toca en un punto.
 3. La cuerda es una superficie, la misma para todos los observadores: su giro propio es local también hacia el tiempo.
-4. Esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Sus reglas valen para todas las cuerdas y se cierran entre sí.
+4. Esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Sus reglas valen para todas las cuerdas y se cierran entre sí: dos juntas dan otra regla, no un producto de reglas.
 
 ¿Por qué no pueden ser dos reglas de supersimetría, o tres? Lo dice el gravitón. Cada una baja el coste en 1/2:
 
@@ -42,7 +42,7 @@ Las cuatro premisas:
 
 > **Con esas cuatro, cada lado es de 24 con coste 1 o de 12 con coste 1/2.** El empujón punto a punto saldría solo.
 
-**Confianza.** *Forzado con hipótesis, a mano, a la espera de un segundo lector (R14720 a R14729).* Astra, que es otro modelo, vio un hueco de verdad en la primera prueba: usaba una pareja de vibraciones que la cuerda puede no tener. *Esa prueba se retira.* La nueva solo pregunta por estados que se fabrican a partir del propio gravitón. Astra propuso parte del camino y no ha leído esta versión. Los recuentos de la tabla de arriba son *numéricos, un código*. No están excluidas las reglas de peso 5/2 o más. Que el empujón salga solo sigue registrado como *conjetura* (R14606).
+**Confianza.** *Forzado con hipótesis, a mano, a la espera de un segundo lector (R14720 a R14732).* Astra, que es otro modelo, vio un hueco de verdad en la primera prueba: usaba una pareja de vibraciones que la cuerda puede no tener. *Esa prueba se retira.* La nueva solo pregunta por estados que se fabrican a partir del propio gravitón. Astra propuso parte del camino, y ha confirmado y mejorado el paso central; el resto no lo ha leído otro modelo. Los recuentos de la tabla de arriba son *numéricos, un código*. No están excluidas las reglas de peso 5/2 o más. Que el empujón salga solo sigue registrado como *conjetura* (R14606).
 
 > **El 4, el 1/6 y los primos 2 y 3 no salen de aquí.**
 
@@ -112,7 +112,7 @@ En M1, M43, M56 y M60 el 1/6 de quarks y leptones sigue en pie donde los giros d
 
 **Confianza.** *Los puntos 1 y 2, demostrados a mano; las cuerdas, con código; un autor. El punto 3 tiene un hueco que vio Astra, y se está reparando. Astra hizo además una comprobación mínima de la cuerda B, y salió bien; falta revisar sus familias. Con A basta para la conclusión.*
 
-**5. De los quarks al 4, en un solo texto: cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14709).** Se baja desde 10, el tope de un lado de 12:
+**5. De los quarks al 4, en un solo texto: cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14711).** Se baja desde 10, el tope de un lado de 12:
 
 | dimensiones | por qué caen |
 |---|---|
@@ -134,7 +134,7 @@ La junta que faltaba era el 8: hay que ver que el color no cabe en el lado de 12
 
 *Se mira antes del Higgs y sin las parejas espejo.* **Une nuestros quarks con el 4; no lo explica:** esos datos se midieron en cuatro dimensiones.
 
-**Confianza.** *Demostrado a mano con esas hipótesis; los números, por código; un autor.* Astra revisó tres versiones y dio varias de las reparaciones, pero no ha leído el texto entero. Las pruebas anteriores se retiran o quedan como *conjetura*.
+**Confianza.** *Demostrado a mano con esas hipótesis; los números, por código; un autor.* Astra dio varias de las reparaciones y ha leído el texto: no ve contraejemplo con estas condiciones. No ha revisado las dos premisas de partida, «interactúa poco» y «gira y se empuja», ni el último repaso. Las pruebas anteriores se retiran o quedan como *conjetura*.
 
 **6. Lo que corregimos.**
 

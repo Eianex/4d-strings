@@ -67,9 +67,9 @@ Ponemos cuatro cosas:
 1. Una cuerda cerrada que interactúa poco, en un espacio plano, con probabilidades positivas.
 2. El gravitón es una de sus vibraciones, y la toca en un punto.
 3. La cuerda es una superficie, la misma para todos los observadores.
-4. Esa superficie tiene una sola energía y ninguna regla muy complicada, y sus reglas valen para todas las cuerdas.
+4. Esa superficie tiene una sola energía y ninguna regla muy complicada, y sus reglas valen para todas las cuerdas y se cierran entre sí.
 
-*Confianza: demostrado a mano con esas cuatro hipótesis; espera un segundo lector.* Astra, otro modelo de IA, encontró un hueco en la primera demostración: usaba una pareja de vibraciones sin comprobar que la cuerda la tenga de verdad. La nueva solo usa estados que se fabrican a partir del gravitón, que sabemos que está. Los recuentos son de un solo programa. No sabemos excluir reglas más complicadas.
+*Confianza: demostrado a mano con esas cuatro hipótesis; espera un segundo lector.* Astra, otro modelo de IA, encontró un hueco en la primera demostración: usaba una pareja de vibraciones sin comprobar que la cuerda la tenga de verdad. La nueva solo usa estados que se fabrican a partir del gravitón, que sabemos que está. Astra ha confirmado ese paso; los demás no los ha leído otro modelo. Los recuentos son de un solo programa. No sabemos excluir reglas más complicadas.
 
 Que 26 y 10 salgan de quitar fantasmas es de libro. Lo que ganamos es no tener que *elegir* la segunda regla. Y **el 4 no sale de aquí**, ni el 1/6, ni los primos 2 y 3.
 
@@ -142,7 +142,7 @@ El eslabón suelto era el 8: había que ver que el color no cabe en el lado de 1
 
 Astra nos hizo ver que eso lo dábamos por hecho. Ahora está escrito como condición, y **puesta a mano**: *cuando las cuerdas se tocan, cada lado hace su cuenta sin mirar al otro, y lo demás es igual para todas.*
 
-Con eso la cadena está **cerrada con hipótesis**. *Demostrado a mano; un autor. Astra revisó tres versiones, no el texto entero.*
+Con eso la cadena está **cerrada con hipótesis**. *Demostrado a mano; un autor. Astra ha leído el texto y no ve contraejemplo con estas condiciones; las dos primeras, que la cuerda interactúa poco y que gira y se empuja punto a punto, no las ha revisado.*
 
 Y aun así **no explica el 4**. Une dos hechos: nuestros quarks son como son, y vivimos en cuatro dimensiones.
 

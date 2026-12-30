@@ -10302,7 +10302,7 @@ Informe `core-whole.md`. *Un autor, a mano, sin programa. Leído por Astra (suyo
 - **No dice** nada de 1/72, 1/144, los primos de la operación, tres familias, tamaños ni masas. Une los quarks con D = 4; no explica el 4.
 - *Conjetura, R14508:* con D ≥ 6 el gravitón parece no hacer falta para el 4.
 
-## 594. El paso 1 con cuatro premisas, forzado con hipótesis (R14520 a R14529, R14600 a R14608, R14720 a R14729)
+## 594. El paso 1 con cuatro premisas, forzado con hipótesis (R14520 a R14529, R14600 a R14608, R14720 a R14732)
 
 Informes `core-local.md`, `core-timelike.md` y `core-timelike2.md`, que sustituye a las secciones 1, 2 y 5 del segundo; programas repetidos, misma salida. *Un autor, a mano; espera un segundo lector.*
 
@@ -10312,9 +10312,9 @@ Informes `core-local.md`, `core-timelike.md` y `core-timelike2.md`, que sustituy
 - **Con el tiempo dentro (R14600).** S⁰ⁱ₋₁|p⟩ es físico bajo T y tiene norma −k: con k > 0 hace falta otra ligadura.
 - **Primera versión, retirada (R14601, R14602, sustituidas por R14720).** Entre ligaduras escalares de peso 2 como mucho, con una sola de peso 2: solo (T; 26) o (T, G; 15), con G = ψ·∂X + G_int y k = 1. Entonces 26 − 2 = 24 con coste 1, y 15 − 3 = 12 con coste 1/2, y la densidad del empujón se deduciría (R14606, conjetura).
 - **El hueco (Astra, suyo).** Que la pareja χ⁰¹χ²³ sobreviva a las proyecciones no estaba demostrado. *Cierto: con la proyección habitual desaparece.*
-- **La prueba nueva (R14720 a R14725).** Coste 1 − n/2 con n reglas de peso 3/2; con n = 2 no hay gravitón. n = 0: S⁰ⁱ₋₁|p⟩ se alcanza desde el gravitón y tiene norma −k, luego k = 0. n = 1: la parte de GG lineal en J fija G = ψ·J + G′; χ⁰ⁱ₋₁/₂|p⟩, con χ = S′₁G′, sale del gravitón con S y un par de G, es físico, de norma negativa y no exacto, luego χ = 0 y k = 1. *La línea que hay que atacar es la igualdad de 1.5 C1.*
+- **La prueba nueva (R14720 a R14725).** Coste 1 − n/2 con n reglas de peso 3/2; con n = 2 no hay gravitón. n = 0: S⁰ⁱ₋₁|p⟩ se alcanza desde el gravitón y tiene norma −k, luego k = 0. n = 1: la parte de GG lineal en J fija G = ψ·J + G′; χ⁰ⁱ₋₁/₂|p⟩, con χ = S′₁G′, sale del gravitón con S y un par de G, es físico, de norma negativa y no exacto, luego χ = 0 y k = 1. La igualdad es con polarización física, S′⁰ⁱ₁G₋₃/₂(u·J₁)G₋₁/₂ (R14730); Astra la confirma y la forma fuerte es suya. Es entre representantes: basta que el proyector conmute con J, S y las parejas de G. *1.3, 1.4, 1.5 A, B, D y 1.6 no los ha leído otro modelo.*
 - **El cierre solo no fija k (R14727).** G = ψ·J + (i/√2)χχχ cierra con k = 3 y materia 9; tiene 3 estados χ⁰ⁱ de norma negativa. Recuento bueno: 0, 3, 15, y no 0, 3, 18 (R14728 corrige R14608).
-- Sin más reglas de peso 1/2 o 1 *si cierran linealmente* (R14726). Basta D ≥ 3 (R14729). Estas premisas 3 y 4 pueden sustituir a P3 de la cadena; P4 no se usa aquí.
+- Sin más reglas de peso 1/2 o 1 *si cierran linealmente* (R14726); el coste y k no lo necesitan (R14732). Basta D ≥ 3 (R14729). Estas premisas 3 y 4 pueden sustituir a P3 de la cadena; P4 no se usa aquí.
 - Primer recuento de normas negativas hasta nivel 3/2 (2 en la primera): 0 con T y 26 posiciones; 11 con giro propio y solo T; 0 con T y G; 25 con una segunda copia (R14608, *numérico*). A ese nivel no se comprueba el 15.
 - **No excluido:** peso 5/2 o más (R14604, conjetura). La ligadura no es física, lo son coste, nivel y contenido (R14603).
 - **No sale:** D = 4, el 1/6 ni los primos 2 y 3.
@@ -10348,14 +10348,14 @@ Informe `core-tetra.md`; programa repetido, misma salida. *Un autor, nivel árbo
 - **Condición a R12183 (R14568):** sobre A3 + A3 las medias vueltas conmutan en los espinores justo si un número impar de ellas invierte el momento del plano quieto. La fila se mantiene. Admite la ronda sin mover las clases, con una copia por clase (R14569).
 - Abierto: medias vueltas que toquen también el segundo E8 (24 de 2592 partes ocultas probadas, sin Higgs girado: búsqueda, no prueba), y cortes solo con líneas de orden dos.
 
-## 597. De los quarks a D = 4, cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14709)
+## 597. De los quarks a D = 4, cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14711)
 
-**Texto de referencia: `core-joints3.md`.** Sustituye en la lectura a `core-whole`, `core-joints` y `core-joints2`. *A mano, un autor. Astra (suyo) leyó tres versiones anteriores y dio varias reparaciones; no el texto entero.*
+**Texto de referencia: `core-joints3.md`.** Sustituye en la lectura a `core-whole`, `core-joints` y `core-joints2`. *A mano, un autor. Astra (suyo) dio varias reparaciones y ha leído el texto: ningún contraejemplo con sus condiciones. No ha revisado P1, P3 ni las referencias; el repaso final no lo ha leído nadie.*
 
 - **Impuesto.** P1: cerrada y débil. P2: gravedad, fuerzas y quarks son vibraciones y se tocan en puntos. P3: cada lado gira y se empuja punto a punto. **P4: cada lado hace su cuenta por separado, con un factor común a portadores y gravitones.** La localidad sola no da P4 (R14700); sale en la clase fantasmas × (X, ψ) × interior.
 - **J4, retirada.** «Al unir cuerdas del espectro salen cuerdas del espectro» quita hasta el vacío al pie de la letra.
 - **Lema 1 (R14701).** Cuatro gravitones e_r ⊗ e_r, con 8 − 3 = 5 direcciones ortogonales y 4 necesarias, dividen a cuatro portadores (0, 1/2): función de fermiones libres, N ≤ 6 en D = 8. El color tiene 8.
-- **Lema 2 (R14702).** Con una cuerda sin masa de espín 1/2 en ese lado, (D − 2 + N)/16 ≤ 1/2: N ≤ 10 − D, dos en D = 8.
+- **Lema 2 (R14702).** Con una cuerda sin masa de espín 1/2 en ese lado, (D − 2 + N)/16 ≤ 1/2: N ≤ 10 − D, dos en D = 8. La función diagonal, (z + w)/(2√(zw)(z − w)), da el peso N/16 (R14710, de Astra). La proyección de la SU(2) débil a ese lado es entonces cero, y no hace falta que sea un factor simple (R14711).
 - **Dos lados de 12 (R14703 a R14705, R14666).** La paridad es de Astra: Spin(4,C) en el estabilizador de tres momentos. Las dos clases no se mezclan: un factor simétrico contra dos antisimétricos. Un álgebra compacta con una paridad de parte par abeliana es suma de su(2) y centro: sin su(3). Esos dos lados pueden traer más campos B, 4 × 4̄ = 1 + 15 (R14586).
 - En la clase covariante la paridad y la no mezcla no necesitan P4 (R14709). P4 y el contacto en puntos de fuerzas y quarks solo trabajan contra D = 8 (R14708).
 - Control SU(2)₁₀, j = 2: solo hay función de un valor si entra j = 3, y son cinco fermiones libres (R14582, R14663).
@@ -10376,7 +10376,7 @@ Informe `core-noplanes.md`; programa repetido, misma salida. *Un autor, a mano y
 
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-price` (R14740 a R14759), comprobar la cuerda B, reparar R14684 y buscar la propiedad física que equivale a la carga común entera (sección 598); `core-attack` (R14760 a R14779), romper las pruebas nuevas, empezando por la igualdad de 1.5 C1 de `core-timelike2` (sección 594) y P4 de `core-joints3` (sección 597). Comprobación: `core-review12` (R14620 a R14639). **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Fundamentos, corta, sin prisa)** Medias vueltas que toquen el segundo E8: ¿hay un cinco girado que sobreviva? Si no, y tampoco con líneas de orden dos, se cierra la ronda (sección 596). *Cerrado:* buscar más prohibiciones (sección 595).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-price` (R14740 a R14759), comprobar la cuerda B, reparar R14684 y buscar la propiedad física que equivale a la carga común entera (sección 598); `core-attack` (R14760 a R14779), romper las pruebas nuevas; en `core-timelike2` (sección 594) faltan por leer 1.3 y 1.5 B, y en `core-joints3` (sección 597), P1, P3 y el repaso final. Comprobación: `core-review12` (R14620 a R14639). **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Fundamentos, corta, sin prisa)** Medias vueltas que toquen el segundo E8: ¿hay un cinco girado que sobreviva? Si no, y tampoco con líneas de orden dos, se cierra la ronda (sección 596). *Cerrado:* buscar más prohibiciones (sección 595).
 
 Anteriores (30 de diciembre, vigesimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-local` (R14520 a R14539), si la unión local de dos cuerdas obliga a que el giro propio sea una corriente de cada lado (sección 585, R14467); `core-joints` (R14580 a R14599), la junta que falta en la cadena entera (sección 593, R14501); `core-mustsee` (R14540 a R14559) y `core-round` (R14560 a R14579). `core-tetra` (R14480 a R14494) está acabado y espera a la próxima integración. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). Para el 4, mirar el interior de contenido 9, no los lados. **(Fundamentos, corta)** Un segundo lector para la prueba de R14441 cuando la izquierda también gira. **(Medias vueltas, a mano)** ¿Se llega a nuestras fuerzas sin distinguir los tres planos, con una familia en cada uno? No seguir por el orden ocho, la cota, la marca de M1, los primos de todas las cuerdas ni el 1/6 como causa. Aparcados: `core-tan1` y `core-leftover`.
 

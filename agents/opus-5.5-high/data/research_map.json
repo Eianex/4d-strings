@@ -38,9 +38,9 @@
    "dates": "7–31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-joints3.md",
-    "R14700-R14709",
+    "R14700-R14711",
     "agents/opus-5.5-high/reports/core-timelike2.md",
-    "R14720-R14729",
+    "R14720-R14732",
     "agents/opus-5.5-high/reports/core-noplanes.md",
     "R14680-R14687",
     "agents/opus-5.5-high/reports/core-review11.md",
@@ -8365,7 +8365,7 @@
    "dates": "30–31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-timelike2.md",
-    "R14720-R14729",
+    "R14720-R14732",
     "agents/opus-5.5-high/reports/core-timelike.md",
     "R14600-R14608",
     "agents/opus-5.5-high/reports/core-local.md",
@@ -8377,7 +8377,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con hipótesis, a la espera de un segundo lector: cada lado de la cuerda es de 24 con coste 1 o de 12 con coste 1/2. No explica el 4.",
-   "text": "Las cuatro premisas: una cuerda cerrada que interactúa poco, en espacio plano y con probabilidades positivas; el gravitón es una de sus vibraciones y la toca en un punto; la cuerda es una superficie igual para todos los observadores; esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Vibrar en el tiempo da probabilidades negativas. Si la cuerda lleva giro propio, la regla de la energía no basta para quitarlas y hace falta una segunda regla, la supersimetría de la superficie, que no es la del espacio. Cada una de esas reglas baja el coste en 1/2: con dos no queda gravitón. El 26 y el 10 son topes, y así deducidos son de libro. Corregido: la primera prueba usaba un estado que la cuerda puede no tener; lo vio Astra, que es otro modelo, y la nueva solo usa estados que salen del gravitón. Ella no ha leído esta versión. No están excluidas reglas de peso 5/2 o más."
+   "text": "Las cuatro premisas: una cuerda cerrada que interactúa poco, en espacio plano y con probabilidades positivas; el gravitón es una de sus vibraciones y la toca en un punto; la cuerda es una superficie igual para todos los observadores; esa superficie tiene una sola energía y ninguna regla de peso mayor que 2. Vibrar en el tiempo da probabilidades negativas. Si la cuerda lleva giro propio, la regla de la energía no basta para quitarlas y hace falta una segunda regla, la supersimetría de la superficie, que no es la del espacio. Cada una de esas reglas baja el coste en 1/2: con dos no queda gravitón. El 26 y el 10 son topes, y así deducidos son de libro. Corregido: la primera prueba usaba un estado que la cuerda puede no tener; lo vio Astra, que es otro modelo, y la nueva solo usa estados que salen del gravitón. Ella ha confirmado y mejorado ese paso; el resto no lo ha leído otro modelo. No están excluidas reglas de peso 5/2 o más."
   },
   {
    "id": "cadenaentera",
@@ -8390,7 +8390,7 @@
    "dates": "30–31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-joints3.md",
-    "R14700-R14709",
+    "R14700-R14711",
     "agents/opus-5.5-high/reports/core-joints2.md",
     "R14660-R14667",
     "agents/opus-5.5-high/reports/core-joints.md",
@@ -8400,7 +8400,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta a revisión: cerrada con hipótesis, con la condición P4 puesta a mano. Une nuestros quarks con el 4; no explica el 4.",
-   "text": "Cuatro cosas puestas a mano: la cuerda es cerrada e interactúa poco; la gravedad, las fuerzas y los quarks son vibraciones suyas y se tocan en puntos; cada lado gira y se empuja punto a punto; y P4, que al tocarse cada lado hace su cuenta por separado y lo demás es un factor igual para todas. La cuarta la pidió escribir Astra, que es otro modelo. Con ellas el color no cabe en el lado de 12 cuando hay 8 dimensiones: quedan 3 de sitio, cada portador ocupa 1/2, caben 6 y son 8. Hechos observados: los quarks giran 1/2, la fuerza débil distingue al quark zurdo del antiquark zurdo, el color está equilibrado y con una sola mano solo lo llevan quarks y antiquarks. Se mira antes del Higgs y sin parejas espejo. La tumbaría una cuerda así con otro número de dimensiones. Un autor, a mano; Astra revisó tres versiones, no el texto entero."
+   "text": "Cuatro cosas puestas a mano: la cuerda es cerrada e interactúa poco; la gravedad, las fuerzas y los quarks son vibraciones suyas y se tocan en puntos; cada lado gira y se empuja punto a punto; y P4, que al tocarse cada lado hace su cuenta por separado y lo demás es un factor igual para todas. La cuarta la pidió escribir Astra, que es otro modelo. Con ellas el color no cabe en el lado de 12 cuando hay 8 dimensiones: quedan 3 de sitio, cada portador ocupa 1/2, caben 6 y son 8. Hechos observados: los quarks giran 1/2, la fuerza débil distingue al quark zurdo del antiquark zurdo, el color está equilibrado y con una sola mano solo lo llevan quarks y antiquarks. Se mira antes del Higgs y sin parejas espejo. La tumbaría una cuerda así con otro número de dimensiones. Un autor, a mano; Astra ha leído el texto y no ve contraejemplo con sus condiciones, sin revisar las premisas primera y tercera."
   },
   {
    "id": "puntoapunto",

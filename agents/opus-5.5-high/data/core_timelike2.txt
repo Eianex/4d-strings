@@ -10,6 +10,11 @@
 3. chi^{01} obtained from the graviton state with S', G, G only
    G_1/2 psi^1|p> = p^1 |p>: True
    S'^{01}_1 C_-3/2 |p> is proportional to chi^{01}_-1/2 |p>: True
+3b. the same from a PHYSICAL polarisation: S'^{01}_1 G_-3/2 (u.J_1) G_-1/2 on e = u = 2
+   e.p = 0, killed by G_1/2: True
+   (u.J_1) G_-1/2 |e psi, p> = |p>: True  cubic part gives 0: True
+   S' G_-3/2 |p> only chi^{01}: True  psi.J part gives 0: True
+   mixed U = 3 psi + 5 (foreign fermion) gives 3 |p>: True
 4. forbidden extra term psi psi chi: the square gets terms linear in J
    J.(psi chi) in the simple pole: 30 terms; not in T or in inner rules
 5. second vector family (V, W): two supercurrents with ONE energy do exist

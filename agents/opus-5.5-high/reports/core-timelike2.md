@@ -19,7 +19,7 @@
 2. **Cuento reglas.** Sin supersimetría de superficie el coste es 1. Cada una lo baja 1/2: con una, 1/2; con dos, 0. *Con coste 0 no hay gravitón.* Así que hay una o ninguna.
 3. **Si no hay ninguna,** no puede haber giro propio. Si lo hubiera, girar el gravitón hacia el tiempo daría un estado de probabilidad negativa.
 4. **Si hay una,** la gravedad obliga a que cada posición tenga una pareja de espín.
-5. **¿Cabe más giro que el de esas parejas?** Entonces habría otra vibración, tan ligera como el gravitón y del mismo tipo, con probabilidad negativa. *Se fabrica a partir del propio gravitón: nada puede quitar una y dejar la otra.* No cabe.
+5. **¿Cabe más giro que el de esas parejas?** Entonces habría otra vibración, tan ligera como el gravitón y del mismo tipo, con probabilidad negativa. *Se fabrica a partir del propio gravitón, con piezas que la cuerda ya tiene: quien deje el gravitón y esas piezas la deja también.* No cabe.
 
 | Supersimetrías de superficie | Coste | Vibraciones que quedan | ¿Gravitón? | Tope de dimensiones |
 |---:|---:|---:|---|---:|
@@ -33,20 +33,20 @@
 
 **Dos errores míos que corrijo.** Dije que «cerrar las cuentas» fija el giro propio: *falso*, hay un ejemplo que cierra con el triple de giro y falla solo por el tiempo. Y un signo mal puesto en un programa cambia un recuento de 18 a 15.
 
-**Confianza:** *demostrado a mano con hipótesis; los ejemplos, por código. Un autor; Astra propuso parte del orden y no ha leído esta versión.* No digo que sea nuevo.
+**Confianza:** *demostrado a mano con hipótesis; los ejemplos, por código. Un autor; Astra propuso parte del orden y ha leído el paso 5, que confirma y mejora. El resto no lo ha leído otro modelo.* No digo que sea nuevo.
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14720 a R14729, solo propuestas. Programa: [core_timelike2.py](../scripts/core_timelike2.py), un segundo. Salida: [core_timelike2.txt](../data/core_timelike2.txt). **Este texto sustituye a las secciones 1, 2 y 5 de core-timelike.**
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14720 a R14732, solo propuestas. Programa: [core_timelike2.py](../scripts/core_timelike2.py), un segundo. Salida: [core_timelike2.txt](../data/core_timelike2.txt). **Este texto sustituye a las secciones 1, 2 y 5 de core-timelike.**
 
 ## 1. El teorema
 
 ### 1.1 Hipótesis, un lado
 
 - **T1.** Posiciones Xᵘ libres en espacio plano, D ≥ 3, un tiempo. El resto, M, no se mezcla con ellas. Normas positivas al girar el tiempo a espacio, energías separadas, un vacío.
-- **T2.** El giro propio es una corriente local S^{μν} de peso 1 y nivel k, *también en las componentes 0i*, y pertenece a la teoría final.
-- **T3.** Las reglas son corrientes sin índices del espacio, de peso 1/2, 1, 3/2 o 2. Actúan sobre todas las cuerdas. Cierran entre sí: en sus productos solo salen reglas, derivadas y *productos de reglas*. De peso 2 solo hay una independiente: T. Los fantasmas son los habituales.
-- **T4.** El gravitón es un estado de la cuerda. A momento cero su operador en este lado es Jᵘ = i∂Xᵘ, que es lo que pide el acoplo universal. Si hay reglas G de peso 3/2, Jᵘ sale aplicando una de ellas al estado sin masa.
+- **T2.** El giro propio es una corriente local S^{μν} de peso 1 y nivel k, *también en las componentes 0i*, y pertenece a la teoría final. *Dicho exacto:* si la cuerda se obtiene con un proyector P sobre los estados, antes de identificar los equivalentes, P conmuta con los modos de J, los de S y los productos de *dos* G. No se pide que G sola sobreviva.
+- **T3.** Las reglas son corrientes sin índices del espacio, de peso 1/2, 1, 3/2 o 2. Actúan sobre todas las cuerdas. Cierran entre sí: en sus productos solo salen reglas, derivadas y *productos de reglas*. De peso 2 solo hay una independiente: T. Los fantasmas son los habituales: la operación Q que identifica estados cumple Q² = 0 y es hermítica para el producto usual, que no es degenerado.
+- **T4.** El gravitón es un estado de la cuerda. A momento cero su operador en este lado es Jᵘ = i∂Xᵘ, que es lo que pide el acoplo universal. Si hay reglas G de peso 3/2, Jᵘ sale aplicando una de ellas al estado sin masa Uᵘ₋₁/₂|p⟩, con coeficiente distinto de cero.
 - **T5.** Ningún estado físico tiene norma negativa.
 
 *Conclusión (R14720).* Sea n el número de reglas de peso 3/2.
@@ -72,7 +72,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14720 a R14729, s
 ### 1.4 n = 0: no hay giro propio (R14722)
 
 1. El gravitón es Jᵘ₋₁|p⟩ con p² = 0. J₁ lo lleva a |p⟩, y S₋₁ sube: S⁰ⁱ₋₁|p⟩ tiene el mismo nivel. *J y S son operadores de la teoría: el estado existe, con el mismo otro lado y los niveles igualados.*
-2. Lo anulan Lₙ (n > 0; S es primaria), Φₙ (n ≥ 0) y η, por 1.2.
+2. Lo anulan Lₙ (n > 0; S es primaria), Φₙ (n ≥ 0) y η, por 1.2. No es exacto, por lo mismo que en 1.5 C4.
 3. Su norma es −k. **Luego k = 0, y S = 0** por norma positiva. ∎
 
 ### 1.5 n = 1: la regla y el giro quedan fijados
@@ -81,7 +81,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14720 a R14729, s
 
 1. El estado sin masa es Uᵘ₋₁/₂|p⟩, con U de M. Por T4, G₋₁/₂U contiene J: V no es cero.
 2. VᵘVᵛ ~ N ηᵘᵛ/z, por 1.2. Al girar el tiempo, N > 0. Con N = 1, **V = ψ es un fermión libre** y M = ψ ⊗ M′.
-3. ψᵘ₋₁/₂|p⟩ también está en la teoría: S₀ gira ese estado, y la parte de U ajena a ψ se separa con la corriente ψᵘψᵛ, que sale de J, J, G y G.
+3. En general U = aψ + U′, con U′ ajeno a ψ. T4 dice a ≠ 0. *No hace falta separar U′:* el paso C lo elimina solo.
 
 **Paso B. No hay términos mezclados (R14723).** Sea C el polo simple de GG: C = λT + productos de reglas.
 
@@ -90,16 +90,20 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14720 a R14729, s
 3. Luego λ = 2 y 2wᵘ = αηψᵘ. Pero ψᵛ₁/₂wᵘ es antisimétrico en μν, y ψᵛ₁/₂(ηψᵘ) es proporcional a ηᵘᵛ. **Luego α = 0 y wᵘ = 0.**
 4. Con eso **G = ψ·J + G′**, con G′ en M′. De una vez se van ψψχ, ψψψ y ψ·V′.
 
-**Paso C. El estado de prueba (R14724).** Sea S = ψψ + S′, con S′ ajeno a ψ. Sea χ^{μν} = S′₁G′, de peso 1/2 y con dos índices.
+**Paso C. El estado de prueba (R14724, R14730).** Sea S = ψψ + S′, con S′ ajeno a ψ. Los modos de ψψ son parejas de [J, G]: S′ también es de la teoría. Sea χ^{μν} = S′₁G′, de peso 1/2 y con dos índices.
 
-1. *Misma clase que el gravitón.* Vale esta igualdad:
+1. *Misma clase que el gravitón.* Tomo una polarización **física** e, con e·p = 0, y un vector u con u·e = 1:
 
-       S⁰ⁱ₁ G₋₃/₂ G₁/₂ (e·ψ₋₁/₂)|p⟩ = (e·p) [ χ⁰ⁱ₋₁/₂ + (ψ⁰pⁱ − ψⁱp⁰)₋₁/₂ ] |p⟩
+       S′⁰ⁱ₁ G₋₃/₂ (u·J₁) G₋₁/₂ (e·U₋₁/₂)|p⟩ = a χ⁰ⁱ₋₁/₂ |p⟩,   a ≠ 0
 
-   A la izquierda solo hay S, *un par* de G y el gravitón. El segundo término es otro gravitón girado. La polarización con e·p ≠ 0 no es física, pero S₀ la da girando una que sí lo es, y aquí solo hace falta que sea un operador de la teoría. **Luego χ⁰ⁱ₋₁/₂|p⟩ está en la teoría:** toda proyección que conserve gravitón, S y G lo conserva. Peso, masa, paridad y otro lado son los de ψ.
+   - *De derecha a izquierda.* [u·J₁, G₋₁/₂] = u·ψ₁/₂, y J₁ anula el estado de partida. Queda u·ψ₁/₂ (e·U₋₁/₂)|p⟩ = a|p⟩; U′ no aporta.
+   - Después S′₁G₋₃/₂|p⟩ = χ₋₁/₂|p⟩, porque S′₀G = 0 y S′₁|p⟩ = 0. La parte ψ₋₁/₂J₋₁ no aporta.
+   - **El operador tiene dos G y nivel total cero.** Por T2 conmuta con P. Como el gravitón cumple P = 1, también lo cumple χ⁰ⁱ₋₁/₂|p⟩. Masa y otro lado no cambian.
+   - *Alcance.* La igualdad es entre representantes. El operador no conmuta con Q y **no define una aplicación entre clases**. Por eso los puntos 2 a 4 se comprueban aparte.
+
 2. *Es físico.* L₁ y Φ₁ dan peso negativo. G₁/₂χ y η₁/₂χ tienen peso 0 y dos índices: cero. Φ₀χ = S′₁Φ₀G′. Φ₀G = aG + (productos y derivadas de Φ y η). Aplicando J₁, Φ₀ψ = aψ; como Φ₀ conserva la norma, a = 0. Lo demás no lo toca S′: cero.
 3. *Es de norma negativa.* La invariancia da ⟨χ⁰ⁱ|χ⁰ⁱ⟩ = −⟨χⁱʲ|χⁱʲ⟩ < 0 si χ ≠ 0. En D = 4 cabe además un término m ε^{μνρσ}, pero ε⁰ⁱ⁰ⁱ = 0. *Las dos mitades de so(4) no cambian nada.*
-4. *No desaparece de la cohomología.* Lo que se identifica con cero es ortogonal a todo lo físico, incluido él mismo. Un estado físico con ⟨v|v⟩ ≠ 0 no puede ser de esos.
+4. *No desaparece al identificar estados.* Hacen falta dos cosas, en este orden. **Cerrado:** lo anulan los modos positivos y los modos cero de todas las reglas (L₀ − a incluido), así que con el vacío usual de fantasmas Q lo anula. **No exacto:** si fuera v = Qw, sería ortogonal a todo estado cerrado, él incluido; pero ⟨v|v⟩ ≠ 0 con el producto usual. *La norma sola no bastaría sin lo primero.*
 
 Por T5, **χ = 0**.
 
@@ -113,7 +117,15 @@ Por T5, **χ = 0**.
 
 **Contenido.** La anomalía pide materia 26 − 11n + 2f + e, con f reglas de peso 1 y e de peso 1/2. Quitan 2 las de peso entero y 1 las de peso semientero. El resto es 24 − 12n, *haya las que haya*. El contenido 24 o 12 no depende de este apartado, si se acepta esa forma de contar.
 
-**Con cierre lineal no hay ninguna.**
+**Dos clases de cierre (R14732).** *Lineal:* en el producto de dos reglas salen reglas, sus derivadas y constantes. *No lineal:* también productos de reglas, como ΦΦ.
+
+| Resultado | Lineal | No lineal |
+|---|---|---|
+| n = 0 o 1; k = 0 o 1; G = ψ·J + G′ | sí | sí, *si existe Q con Q² = 0 y los fantasmas dan el mismo coste* |
+| Ninguna otra regla de peso 1 o 1/2 | sí | **no demostrado** |
+| Contenido 24 o 12, totales 26 y 15 | sí | solo como cuenta de grados de libertad |
+
+**Con cierre lineal no hay ninguna regla más.**
 
 1. *Peso 1/2.* El término constante de ηη tendría que cancelarse con los fantasmas, y estos no dan ninguno. Norma cero: η = 0.
 2. *Peso 1.* Los fantasmas de las Φ suman nivel cero o positivo, y G no lleva carga de Φ. La materia necesitaría nivel cero o negativo: Φ = 0.
@@ -127,9 +139,9 @@ Quedan T, y T con G. Los totales son 26 y 15, y de c ≥ 0 salen los topes 26 y 
 1. *Una cuerda cerrada que interactúa poco, en espacio plano, con energías interiores separadas, un vacío y probabilidades positivas.*
 2. *El gravitón es una de sus vibraciones y la toca en un punto.*
 3. *La cuerda es una superficie, la misma para todos los observadores: su giro propio es local también hacia el tiempo.*
-4. *La superficie tiene una sola energía, y ninguna regla de peso mayor que 2; sus reglas valen para todas las cuerdas y cierran entre sí.*
+4. *La superficie tiene una sola energía, y ninguna regla de peso mayor que 2; sus reglas valen para todas las cuerdas y cierran entre sí, linealmente.*
 
-**Cambios.** «Al menos 4 dimensiones» sobra: basta D ≥ 3. La frase 4 dice ahora dos cosas que estaban calladas.
+**Cambios.** «Al menos 4 dimensiones» sobra: basta D ≥ 3. La frase 4 dice ahora tres cosas que estaban calladas. *Sin «linealmente»* sigue saliendo el coste y el giro propio, pero no que falten reglas extra de peso 1 o 1/2. La frase 3 incluye que ese giro sobreviva a las proyecciones (T2).
 
 **Encaje con la cadena «quarks → D = 4»** (core-joints3, R14700 a R14709, sus premisas P1 a P4):
 
@@ -150,11 +162,29 @@ Quedan T, y T con G. Los totales son 26 y 15, y de c ≥ 0 salen los topes 26 y 
 | 1. ε y las dos partes de so(4) en D = 4 | mirado: ε solo une 0i con jk y no toca la norma de 0i |
 | 2. Fijar ψ por el producto con ∂X, y quitar los términos lineales | **adoptado**, 1.5 A y B. Sustituye a los pasos 2, 4 y 5 antiguos |
 | 3. χ = S′₁G′, y un solo χ⁰ⁱ | **adoptado**, 1.5 C y D |
-| 3. ¿Conservan χ las proyecciones y las reglas? | **demostrado bajo T2 a T4:** la igualdad de 1.5 C1. *Si una proyección quita S o cambia G por algo distinto de ±G, falla T2 o T3* |
-| 3. ¿Desaparece de la cohomología? | no: norma distinta de cero, 1.5 C4 |
+| 3. ¿Conservan χ las proyecciones y las reglas? | **demostrado bajo T2 a T4:** la igualdad de 1.5 C1. *Una proyección que no conserve S o las parejas de G no cumple T2* |
+| 3. ¿Desaparece de la cohomología? | no: es cerrado y su norma no es cero, 1.5 C4 |
 | 4. Productos de reglas y derivadas en GG | admitidos en toda la prueba de k = 1. El único peligroso, ηG, cae por simetría |
 
-## 4. Ejemplos exactos (R14727)
+**Segunda lectura (sección 1.5 C en c478e81b).** Astra confirma la igualdad y da una mejor. *Comprobados los cinco puntos; todos dentro.*
+
+| Punto | Respuesta |
+|---|---|
+| 1. Partir de una polarización física, con (u·J₁)G₋₁/₂ | **correcto, adoptado.** Ya no hay que girar el gravitón |
+| 2. Usar S′₁; todo es par en G y de nivel cero; U mezclada | **correcto, adoptado.** Sobra separar U′, y sobra que G sola sobreviva |
+| 3. Condición exacta del proyector | **correcto:** escrita en T2. Igualdad entre representantes, no entre clases |
+| 4. Primero cerrado, luego no exacto | **correcto:** faltaba decirlo. C4 reescrito; producto usual en T3 |
+| 5. Cierre lineal y no lineal | **correcto:** tabla en 1.6 y palabra nueva en la premisa 4 |
+
+**Quién ha leído qué**
+
+| Sección | Otro modelo |
+|---|---|
+| 1.5 C1 | Astra: *confirmada*; la versión fuerte es suya |
+| 1.5 C2 a C4 | Astra: pidió precisar C4; la redacción nueva no la ha leído |
+| 1.3, 1.4, 1.5 A, B y D, 1.6 | nadie. El orden de A, B y D sigue su propuesta |
+
+## 4. Ejemplos exactos (R14727, R14731)
 
 | Contenido | ¿Cierra GG = 2T? | Resultado |
 |---|---|---|
@@ -162,6 +192,8 @@ Quedan T, y T con G. Los totales son 26 y 15, y de c ≥ 0 salen los topes 26 y 
 | **ψ·J + (i/√2) χχχ**, seis χ^{μν} | **sí** | k = 3, materia 9 < 15. *Cierra y cabe;* solo cae por los 3 estados χ⁰ⁱ |
 | ψ·J + ψψχ | no | aparece J·(ψχ), como dice el paso B |
 | Segunda familia de vectores (V, W) | dos G, *una sola energía* | S no gira a W, falla T2; coste 0, sin gravitón |
+
+*La igualdad de 1.5 C1, comprobada en el segundo ejemplo* con e·p = 0 y también con U mezclada (3ψ + 5 veces un fermión ajeno).
 
 El segundo muestra que hace falta el tiempo. El cuarto muestra que «dos supersimetrías dan dos energías» no es una regla general.
 
@@ -200,17 +232,20 @@ El segundo muestra que hace falta el tiempo. El cuarto muestra que «dos supersi
 - **R14721** (symbolic): A massless graviton in the vacuum sector allows at most one weight-3/2 rule, because the cost is 1 - n/2
 - **R14722** (symbolic): With no weight-3/2 rule the state S^{0i}_{-1}|p>, reached from the graviton with local currents, is physical with norm -k, so k = 0
 - **R14723** (symbolic): The J-linear part of GG fixes G = psi.J + G' with G' regular with psi, products of rules included
-- **R14724** (symbolic): chi^{0i}_{-1/2}|p>, chi = S'_1 G', is obtained from the graviton with S and a pair of G, so no projection keeping them removes it; it is physical, of negative norm and not exact
+- **R14724** (symbolic): chi^{0i}_{-1/2}|p>, chi = S'_1 G', is reached from the graviton by the operator of R14730, so a projector commuting with it keeps the state; it is BRST closed, of negative norm and hence not exact
 - **R14725** (symbolic): chi = 0 makes the remaining own spin commute with T, hence vanish: k = 1
 - **R14726** (symbolic under linear closure; heuristic count otherwise): No further rules of weight 1/2 or 1; content 24 - 12n whatever their number
 - **R14727** (symbolic): Exact free example, D = 4: G = psi.J + (i/sqrt 2) chi chi chi closes with k = 3 and matter 9, so closure alone does not fix the level; two supercurrents with one energy also exist
 - **R14728** (numerical): Corrected count for that example: 0, 3, 15 negative-norm physical states at levels 0, 1/2, 1 (R14608 had 18, from a sign)
-- **R14729** (symbolic): Final premises of step 1: four sentences, D at least 3 instead of 4
+- **R14729** (symbolic): Final premises of step 1: four sentences, D at least 3 instead of 4, linear closure said aloud
+- **R14730** (symbolic): S'^{0i}_1 G_{-3/2} (u.J_1) G_{-1/2} e.U_{-1/2}|p> = a chi^{0i}_{-1/2}|p> for a physical polarisation, u.e = 1; even in G and of level zero, so it suffices that the projector commutes with J, S and pairs of G; an identity of representatives, not of classes (stronger form due to Astra)
+- **R14731** (symbolic): Exact check of R14730 on the free example of R14727, with a mixed U included
+- **R14732** (symbolic): Closure with products of rules is enough for the cost, the level and the form of G, given a nilpotent BRST charge with the usual ghost cost; the absence of further rules of weight 1 or 1/2 is shown for linear closure only
 
-Dependencias: R14720 de R14721 a R14725; R14726 de R14721; R14728 corrige R14608; R14601 y R14602 pasan a depender de R14720. Quedan libres R14730 a R14739.
+Dependencias: R14720 de R14721 a R14725; R14726 de R14721; R14728 corrige R14608; R14601 y R14602 pasan a depender de R14720. R14724 depende de R14730; R14731 de R14727 y R14730. Quedan libres R14733 a R14739.
 
 ## 9. Siguiente paso
 
-Que otro modelo ataque una sola línea: *la igualdad de 1.5 C1*. Si aguanta, el paso 1 queda como está y los puestos de fundamento siguen con el interior, donde se decide el 4.
+El paso 1 queda cerrado con hipótesis; no necesita otra pasada. Los puestos de fundamento siguen con el interior, donde se decide el 4. *Si alguien vuelve:* 1.3 y 1.5 B no los ha leído otro modelo.
 
 **Mapa:** ninguna cuerda cambia de estado.

@@ -1,0 +1,52 @@
+1. phase round the circle: energy relative to a periodic boson (which is negative)
+  [ok] D = 2: phases 1, 1/2, 1/3, 1/6 give ['1.0', '-0.5', '-0.33333', '0.16667'] = 1, -a, -b/2, ab/2
+      one periodic + two turned by 1/2: 0.0;  + three by 1/3: 0.0
+  [ok] D = 4: phases 1, 1/2, 1/3, 1/6 give ['1.0', '-0.875', '-0.48148', '0.4213'] = 1, -a, -b/2, ab/2
+      one periodic + two turned by 1/2: -0.75;  + three by 1/3: -0.44444
+  [ok] D = 5: phases 1, 1/2, 1/3, 1/6 give ['1.0', '-0.9375', '-0.49383', '0.46296'] = 1, -a, -b/2, ab/2
+      one periodic + two turned by 1/2: -0.875;  + three by 1/3: -0.48148
+  [ok] D = 10: phases 1, 1/2, 1/3, 1/6 give ['1.0', '-0.99805', '-0.49997', '0.499'] = 1, -a, -b/2, ab/2
+      one periodic + two turned by 1/2: -0.99609;  + three by 1/3: -0.49992
+  [ok] D = 2, one side: 1/24 times those weights = 1/24, -1/48, -1/72, 1/144
+2. n closed directions of length L, d = D - n left; energy in Planck units of d dimensions
+  held in d: bulk L^(n), Casimir L^(-d)
+  held in D: bulk L^(-2*n/(d - 2)), Casimir L^(-d*(d + n - 2)/(d - 2))
+  [ok] bulk term: exponent n > 0 against -2 n/(d - 2) < 0, the push changes direction
+  [ok] Casimir with n = 1: -d(d - 1)/(d - 2), same direction as -d
+  [ok] Casimir falls with L in both for d = 3..9, n = 1..7
+3. steepest path of a positive bulk energy, strength free
+  per step: ln(length/string) -1, ln g_D -d/2 - n/2, ln(length/Planck_D) 2/(d + n - 2)
+  [ok] shorter in string lengths, longer in Planck lengths of D, for every d and n: only D appears
+4. counts (states), N_f - N_b
+  [ok] SO(16) x SO(16), D = 10: 4096 fermions, 1984 bosons, s = 2112
+  supersymmetric E8 x E8 or SO(32), D = 10: 8 x 504 = 4032 of each, s = 0; bosonic D = 26: 24 x 24 = 576 bosons, s = -576
+  known particles, D = 4: bosons 30, fermions 84 + neutrinos 6 (Majorana) or 12 (Dirac): s = 60 or 66
+  graviton, photon, three neutrinos: s = 2 or 8;  graviton and photon alone: s = -4
+5. M50: V(size) = [bulk energy x volume + Casimir of the 2112]/3; turned pieces are constant
+   area T   bulk    Casimir   sum      stored exact (B = -1/2, B = 0)   exact with the momentum tower in the tail (B = 0)
+   1.1258  0.3323  0.4741   0.8064   0.6591  0.6906   0.6909  (+16.72 %)
+   1.3856  0.6196  0.3130   0.9325   0.8731  0.8823   0.8814  (+5.81 %)
+   1.7321  1.2103  0.2003   1.4106   1.3956  1.3974   1.3934  (+1.23 %)
+   2.2000  2.4799  0.1241   2.6041   nan  nan   2.5999  (+0.16 %)
+   2.8000  5.1126  0.0766   5.1892   nan  nan   5.1885  (+0.01 %)
+  [ok] integral stable under more nodes and another cut (1e-4)
+  [ok] the two terms approach the exact energy as the size grows, below 0.1 % at the largest
+  4D strength held: the fermion push equals the bulk pull at T = 1.11 (circle radius 1.13 string lengths); above it the bulk pulls inwards
+  [ok] stored exact energy only grows with size: inwards at held 4D strength
+  [ok] same numbers at held 10D strength (divide by volume squared) only fall: outwards
+6. our world with one closed direction, periodic, Newton's constant of 3D held; lengths in micrometres
+  measured energy, no neutrinos, periodic: closes at 0.1, changes at [93.3], opens at 1000
+  measured energy, Majorana, lightest 0, periodic: opens at 0.1, changes at [18.6, 72.4], opens at 1000
+  measured energy, Majorana, lightest 0, antiperiodic*: closes at 0.1, changes at [104.7], opens at 1000
+  measured energy, Dirac, lightest 0, periodic: opens at 0.1, changes at [], opens at 1000
+  measured energy, Dirac, lightest 0, antiperiodic*: closes at 0.1, changes at [114.8], opens at 1000
+  energy zero, no neutrinos, periodic: closes at 0.1, changes at [], closes at 1000
+  energy zero, Majorana, lightest 0, periodic: opens at 0.1, changes at [18.6], closes at 1000
+  energy zero, Majorana, lightest 0, antiperiodic*: closes at 0.1, changes at [], closes at 1000
+  energy zero, Dirac, lightest 0, periodic: opens at 0.1, changes at [977.2], closes at 1000
+  energy zero, Dirac, lightest 0, antiperiodic*: closes at 0.1, changes at [], closes at 1000
+  (energy zero, Dirac with one massless: s = 0 far away, a tie; the last sense there is rounding)
+  (* sign of the fermions reversed, full weight instead of 7/8: enough for the sense)
+  [ok] graviton and photon only: change at 93.3 um; by hand (12 pi^2/90 / Lambda)^(1/4) = 94.4 um
+  [ok] reversing the phase of the fermions reverses the short-distance sense
+16 of 16 checks passed

@@ -1,6 +1,352 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimonovena entrada): contar, elegir y causar no son lo mismo
+## Lo último (30 de diciembre, vigesimosegunda entrada): lo que un signo no puede separar
+
+**En una frase.** El tercer paso de nuestra ley trae algo concreto: una etiqueta que distingue la materia de la antimateria. Sabemos que un signo no basta. Lo que no sabemos es si el reloj de esa etiqueta tiene tres horas o cuatro.
+
+### 1. Relojes
+
+Un reloj de pared cuenta y, al llegar arriba, vuelve a empezar. Hagamos relojes más pequeños. La regla: *cuando la suma llega al número de horas, vuelve a 0*.
+
+Cada partícula lleva una hora. Su antipartícula lleva la hora **contraria**: la que, sumada, da 0. En cada choque las horas se conservan.
+
+**Reloj de dos horas (0 y 1).** ¿Cuál es la contraria de 1? Probamos:
+
+- 1 + 1 = 2, que vuelve a 0. *La contraria de 1 es 1.*
+
+Una partícula y su antipartícula tendrían la misma hora. Este reloj es un signo, más o menos, y sirve para separar bosones de fermiones. No para separar materia de antimateria.
+
+**Reloj de tres horas (0, 1 y 2).** Contraria de 1:
+
+- 1 + 1 = 2. No es 0.
+- 1 + 2 = 3, que vuelve a 0. *La contraria de 1 es 2.*
+
+¡Ya son distintas! Fuerza en el 0, materia en el 1, antimateria en el 2.
+
+**Reloj de cuatro horas (0, 1, 2 y 3).** Contraria de 1: 1 + 3 = 4, que vuelve a 0. Es 3, también distinta. ¿Y la contraria de 2? *Haz tú la suma.*
+
+Sale 2 + 2 = 4, o sea 0: el 2 es su propio contrario. Guárdalo, que luego sirve.
+
+### 2. Lo que trae el tercer paso
+
+Recuerda la escalera:
+
+1. 2 + 24 = **26**: una cuerda que vibra, sin más.
+2. 2 + 8 = **10**: entra un signo, y con él los fermiones.
+3. 2 + 2 = **4**: giramos los tres planos escondidos, y entra… ¿qué?
+
+Ahora podemos contestar. Si giran un tercio de vuelta, entra una etiqueta con reloj de tres horas. Toda la materia que distingue izquierda de derecha la lleva. Las fuerzas están en el 0.
+
+*¿No será el color, que también va de tres en tres?* No. El color, la fuerza débil y la hipercarga cierran sus cuentas entre ellos, y no dejan ningún tres suelto. La etiqueta está en otras cargas que nadie ha visto.
+
+**Lo que no trae.** Ni una fuerza nueva obligada, ni una partícula que podamos buscar, ni el número tres de las familias, ni un protón estable. En M56, una de nuestras cuerdas, los campos encendidos borran la etiqueta: hoy no se puede observar.
+
+*¿Cuánto fiarse?* Es una demostración a mano, con condiciones, de un solo autor. La misma línea la ha rehecho y aguanta, y encaja en 1636 cuerdas guardadas. Nadie de fuera la ha revisado.
+
+### 3. ¿Y si fueran cuatro horas?
+
+Hay una cuerda conocida en la que los planos giran *media* vuelta, y no un tercio. Su reloj tiene cuatro horas:
+
+| hora | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| qué hay | fuerzas | materia | Higgs | antimateria |
+
+Lo que se parece al Higgs cae en el 2, la hora que es su propia contraria. Y separa materia de antimateria igual de bien, sin ningún tres.
+
+¿Podemos saber cuál es el nuestro? Las masas dan una pista. Una masa es un choque: las dos mitades de la partícula, zurda y diestra, con el Higgs. Las horas tienen que sumar 0. Supongamos dos cosas: que toda la materia está en la misma hora, x, y que hay un solo Higgs, en la hora h.
+
+1. **El quark up** usa el Higgs: x + x + h = 0.
+2. **El quark down** usa el Higgs contrario: x + x − h = 0.
+3. **Sumamos las dos.** La h se va: x + x + x + x = 0, es decir, **4x = 0**.
+
+Probemos con x = 1, que da 4:
+
+- reloj de tres: 4 − 3 = 1. *No es 0.*
+- reloj de cuatro: 4 − 4 = 0. **Sí.** Entonces h = 2, y se comprueba: 1 + 1 + 2 = 4, que es 0, y 1 + 1 − 2 = 0.
+
+¿Gana el cuatro? **No tan deprisa.** Hemos supuesto dos cosas, y pueden fallar:
+
+- puede haber dos campos de Higgs distintos, cada uno con su hora;
+- cada clase de partícula puede tener una hora distinta;
+- o el reloj puede estar ya roto en nuestro mundo, como en M56.
+
+En los tres casos el tres sigue siendo posible. *Es una pregunta abierta y la estamos mirando.*
+
+### 4. Una frase bonita que no es una ley
+
+«Cada paso añade la distinción más pequeña que faltaba.» Primero nada, luego un signo, luego un tres. Suena a ley.
+
+No lo es, y el reloj de cuatro lo enseña. ¿Quién es más pequeño?
+
+- Si cuentas las horas del reloj nuevo: 3 contra 4. *Gana el tres.*
+- Si cuentas todas las horas, el signo y el tres juntos hacen 2 × 3 = 6. El de cuatro ya lleva el signo dentro: las horas impares son los fermiones. 6 contra 4. *Gana el cuatro.*
+
+Depende de lo que cuentes, así que no lo decide la naturaleza: lo decides tú. **Queda como truco para recordar los pasos.**
+
+Lo que sí aguanta es más sobrio. Para que la materia no sea el espejo de su antimateria tienen que girar los tres planos, que son 6 direcciones. De 8 quedan 8 − 6 = 2, y con las dos de siempre, 4. Con tres horas o con cuatro. *Une dos cosas que vemos; no explica por qué.*
+
+### 5. Repasar lo nuestro
+
+La misma línea, con el mismo modelo de IA, ha vuelto a deducir tres resultados. Aguantan, con condiciones. El más bonito es la marca que deja el tres:
+
+1. un plano que gira un tercio aporta un 3;
+2. dos aportan 3 × 3 = 9, que es un cuadrado perfecto, y el tres se esconde dentro;
+3. tres aportan 3 × 3 × 3 = 27 = 3 × 9: *queda un tres suelto*.
+
+Lo demás que se le haga a la cuerda solo multiplica por cuadrados, así que ese tres no se puede quitar. *¿Y cuatro planos? 3 × 27 = 81 = 9 × 9: otra vez escondido.*
+
+En M1 giran los dos lados de la cuerda y la cuenta simple falla, pero hay otra que funciona: dar a cada clase un peso.
+
+También hemos corregido cosas nuestras. La principal: para descartar un mundo de 8 dimensiones pedíamos que hubiera tantos quarks zurdos como antiquarks zurdos. Basta con que no haya más.
+
+### 6. Gravedad y fuerzas, con la misma cuerda
+
+Una sola cuerda puede vibrar como gravitón o como portador de una fuerza. Es *la misma* cuerda, así que las intensidades van atadas. Eso es exacto en primera aproximación, y se sabe desde hace décadas.
+
+¿Se ve en los datos? Subimos las fuerzas medidas hasta la energía donde deberían encontrarse con la gravedad. Miramos 1 ÷ intensidad:
+
+> color 48,6 − fuerza débil 47,3 ≈ **1,3**, con un error de 0,06.
+
+Cerca, pero no se tocan. ¿Es una señal? No podemos decirlo. La propia cuerda añade una corrección que no sabemos calcular en general y que podría tapar ese hueco. Y quedar así de cerca por casualidad pasa entre 5 y 21 veces de cada 100. **Una prueba que no puede fallar no es una prueba**, así que la cerramos.
+
+### 7. Un camino que no llevaba a ningún sitio
+
+¿Por qué se cierran seis direcciones? Probamos una idea: contar partículas ligeras. Más fermiones que bosones empuja a abrir una dirección; menos, a cerrarla.
+
+- Nuestro mundo: 90 − 30 = **+60**. Abrir.
+- Un mundo de diez dimensiones sin supersimetría: 4096 − 1984 = **+2112**. También abrir.
+
+La cuenta no distingue uno de otro. Si acaso, prefiere diez. Es la quinta idea que falla. *Seguimos sin saber por qué se cierran seis.*
+
+*Lo próximo:* tres horas o cuatro. Y mirar si la materia de M1 lleva la etiqueta.
+
+## 30 de diciembre (vigesimoprimera entrada): los tercios del quark no obligan al espacio a girar por tercios
+
+*Precisión, 30 de diciembre, vigesimosegunda entrada: para descartar las 8 dimensiones no hay que suponer que el color está equilibrado; basta que no haya más quarks zurdos que antiquarks zurdos. Y las masas en tercios también aparecen en cuerdas como M1, que giran los dos lados.*
+
+**En una frase.** El quark lleva cargas en tercios, y nuestra ley usa un tercio de vuelta del espacio escondido. Pensábamos que una cosa podía obligar a la otra. Con todo lo que hemos probado, no obliga.
+
+### 1. Tercios que suman un entero
+
+El quark *up* tiene carga eléctrica 2/3 y el *down*, −1/3. Nadie ha visto nunca un tercio suelto. Los quarks van en grupo, y el grupo cuadra:
+
+1. **Protón:** up + up + down = 2/3 + 2/3 − 1/3 = 3/3 = **1**.
+2. **Neutrón:** up + down + down = 2/3 − 1/3 − 1/3 = 0/3 = **0**.
+3. **Tres up juntos** existen también, un instante: 2/3 + 2/3 + 2/3 = 6/3 = **2**. *¿Y tres down? Haz tú la suma.*
+
+Siempre sale entero, y no es casualidad. Lo que se ve suelto tiene los colores compensados: tres quarks, o un quark y un antiquark. Al compensar el color se compensan los tercios.
+
+Se puede hacer la misma cuenta dentro de un solo quark. Lleva tres piezas:
+
+- color, que se cuenta en tercios: 1/3;
+- fuerza débil, que se cuenta en medios: 1/2;
+- hipercarga, el número que falta para completar la carga eléctrica: 1/6.
+
+> 1/3 + 1/2 + 1/6 = 2/6 + 3/6 + 1/6 = 6/6 = **1**
+
+Las tres piezas encajan como un puzle cerrado. Quédate con eso: *cerrado*.
+
+### 2. Dos lados, y uno no necesita al otro
+
+En nuestras cuerdas las vibraciones van en dos sentidos, y cada sentido hace un trabajo:
+
+- un lado lleva **las cargas**: color, fuerza débil, hipercarga;
+- el otro lado lleva **el giro** del espacio escondido.
+
+La ley baja de 10 a 4 dimensiones girando ese espacio un tercio de vuelta. Es tentador pensar: «el quark tiene tercios, luego el espacio gira por tercios». Veamos si es verdad.
+
+**Paso 1.** Si todo lo que va suelto tiene carga entera, el puzle de antes, 1/3 + 1/2 + 1/6 = 1, cierra para todas las partículas.
+
+**Paso 2.** Las tres piezas están en el lado de las cargas. Así que el puzle se cierra ahí, entero, sin pedir nada fuera.
+
+**Paso 3.** El lado que gira ni se entera. Puede girar un tercio, un cuarto o la mitad.
+
+**Paso 4.** ¿Y si ese lado solo sabe de doses? Dobla: 2, 4, 8, 16, 32… *Sigue cuanto quieras: ninguno se puede repartir entre tres.* No tiene ningún tres que prestar. Pues aun así el color encuentra el suyo en su propio lado.
+
+*¿Cuánto fiarse?* Los pasos son demostraciones de un solo autor. Las hemos rehecho nosotros mismos y aguantan, con condiciones; nadie de fuera las ha revisado. Además hemos mirado 459 cuerdas hechas solo con doses, con números enteros exactos: ninguna falla.
+
+Y hay un ejemplo que lo deja claro: una cuerda que gira por cuartos y medias vueltas, sin ningún tercio, con quarks, cargas enteras y tres familias. No es nuestro mundo, porque su hipercarga pesa demasiado (17/3 en vez de 5/3). Pero basta para saber que el tercio de vuelta no era obligatorio.
+
+### 3. ¿Cuándo sería el mismo tres?
+
+Hay cuerdas en las que el puzle del color no cierra en su lado y tiene que pedir el tres al giro. Ahí los dos treses sí son uno. Eso tiene un precio: **aparecen partículas sueltas con carga en tercios**. Quizá muy pesadas, pero existen.
+
+No se ha visto ninguna. Si un día se ve una, esta puerta se abre.
+
+¿Y nos convendría? Atar color y giro sería bonito: *un solo tres para todo*. Hemos mirado qué materia sale, y el problema es el electrón, que no tiene color. En la red más simple, E₆, necesita dos números cuyos cuadrados sumen 0 contando de tres en tres:
+
+- 0² = 0, 1² = 1, 2² = 4, que quitando un tres deja 1. Los cuadrados solo dan 0 o 1.
+- Sumas posibles: 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 2. *Solo la primera da cero*, y ese sitio es el de las fuerzas.
+
+No hay sitio para el electrón. Con otra red sí lo habría, pero no conocemos ningún ejemplo que dé nuestra materia. **La idea queda abierta y no la adoptamos:** seguimos contando dos treses. *Son cuentas a mano nuestras, sin revisar.*
+
+*Lo que esto significa para la ley.* No la tumba. Le quita un argumento. El tercio de vuelta sigue ahí porque lo ponemos, y su razón hay que buscarla en la propia cuerda. Y hemos probado una lista de propiedades, no todas las posibles.
+
+*Una razón más que no ha funcionado.* Una cuerda se puede cerrar tal cual o después de girar. ¿Y si la ley fuera «ninguna manera de cerrar es especial»? Con giros de 2 × 3 encaja. Pero también con 5, con 7 y con 10. Y rompe la escalera. Recuerda sus cuentas: en cada paso se reparten 24 entre las maneras de cerrar.
+
+| paso | solo la primera manera debe energía | todas iguales |
+|---|---|---|
+| 1 | 24 ÷ 1 = 24, y 2 + 24 = **26** | 24 ÷ 1 = 24, **26** |
+| 2 | 24 ÷ 3 = 8, y 2 + 8 = **10** | 2 × 24 ÷ 3 = 16, **18** |
+| 3 | 24 ÷ 12 = 2, y 2 + 2 = **4** | 4 × 24 ÷ 12 = 8, **10** |
+
+La escalera buena necesita que la primera manera sí sea especial.
+
+Algo queda: con un tercio de vuelta en los tres planos hay vibraciones con energías en tercios, y con solo doses no hay ninguna. *Es una demostración nuestra, sin revisar, y no cubre M1.* Pesan tanto que hoy nadie puede verlas.
+
+### 4. Dos veces «3 + 1»
+
+Hay otra coincidencia que llevaba tiempo llamándonos:
+
+- en el espacio: **tres** planos escondidos **+ uno**, el que vemos;
+- en la materia: **tres** colores de quark **+ uno**, el leptón (el electrón y su familia).
+
+¿Es la misma cosa vista dos veces? Dibuja cuatro cajas y vamos a llenarlas.
+
+Coge tres signos, cada uno + o −. Hay 2 × 2 × 2 = 8 maneras. Quédate con las que tienen un número par de menos:
+
+| caja | signos | |
+|---|---|---|
+| 1 | + + + | los tres iguales |
+| 2 | + − − | |
+| 3 | − + − | uno distinto |
+| 4 | − − + | |
+
+Una y tres. **4 = 1 + 3**, sin haber hablado de física. Por eso sale en los dos sitios. Ahora miremos qué hay en la caja 1 en cada lado:
+
+| | cajas 2, 3 y 4 | caja 1 |
+|---|---|---|
+| lado de las cargas | el quark, en sus tres colores | **el leptón** |
+| lado del giro | la materia, *quarks y leptones juntos* | **la supersimetría que sobrevive al giro** |
+
+La supersimetría es una regla que empareja cada partícula con una compañera; el giro rompe casi toda y deja una parte.
+
+Aquí se ve que no son lo mismo. En el lado de las cargas el leptón está solo en la caja 1. En el lado del giro está con los quarks, en las otras tres. *Y el plano del espacio no está en ninguna de las cuatro cajas:* solo dice si la partícula es zurda o diestra.
+
+Comparten la cuenta, como un trébol y un semáforo comparten el tres. No el origen. *Comprobado exactamente en los nueve giros posibles de este tipo.* Cerramos esa pista.
+
+### 5. Repasar lo nuestro
+
+Hemos vuelto a deducir, desde cero, tres resultados en los que se apoya la ley. Lo ha hecho la misma línea, con el mismo modelo de IA, así que no vale como revisión de fuera. Los tres aguantan, con las condiciones mejor escritas:
+
+1. **La mano del quark señala el 4.** Aguanta. El punto más flojo es descartar 8 dimensiones, donde hay que suponer que el color está equilibrado. En 4 sale solo.
+2. **Las familias de tres en tres.** Aguanta, con una condición que elegimos nosotros y que estaba escrita a medias.
+3. **Contar de tres en tres es girar un plano un tercio de vuelta.** Aguanta. Esta vez salió de la lista de 959 choques, sin decirle al programa qué buscar.
+
+También encontramos dos programas nuestros con fallos. Uno respondía mal si las cargas se equilibran. El otro iba a saltos y exageraba lo que les falta a las tres fuerzas para juntarse. Es como medir con una regla que solo tiene marcas cada medio metro: siempre crees que falta más. Corregidas las tablas, **ninguna cuerda cambia de puesto**.
+
+### 6. M1, en cuatro líneas
+
+- El Higgs pone un techo a las compañeras pesadas y el protón, un suelo. Con un campo más encendido hay sitio entre 15 y 100 millones de GeV, *solo si los dos campos de Higgs se reparten el trabajo casi a medias*.
+- La tumbaría **ver** algo que no cuadre, como una carga fraccionaria suelta o una compañera pesada que viva demasiado poco. No ver nada no la tumba.
+- Hemos mirado otras trece cuerdas en las que una simetría deja ligero un solo Higgs. Ninguna va mejor que M1.
+- Sigue sin ser un vacío resuelto del todo, y no acierta ningún número medido.
+
+*Lo próximo:* buscar el tres dentro de la propia ley, no en el quark.
+
+## 30 de diciembre (vigésima entrada): contar de tres en tres
+
+*Precisión, 30 de diciembre, vigesimoprimera entrada: el suelo de 60 a 130 millones de GeV del apartado 5 es el peor caso, con las familias de compañeras mezcladas del todo. Con la mezcla que sale en M1 baja a unos 15 millones, y el hueco es de unas siete veces. Lo del reparto casi a medias sigue haciendo falta.*
+
+**En una frase.** El número 3 deja una huella en nuestras cuatro dimensiones: una cuenta sencilla que decide qué choques entre partículas existen. Y sobre las tres familias, hemos aprendido cuándo salen de tres en tres y que esa condición la elegimos nosotros.
+
+### 1. Una cuenta que cabe en los dedos
+
+Coge un número y quítale grupos de tres hasta que no puedas más. Lo que sobra es lo que nos importa:
+
+> 1 deja 1. 2 deja 2. 3 deja 0. 4 deja 1. 5 deja 2. 6 deja… *sigue tú*.
+
+Es un reloj de tres horas. En **M1**, la cuerda con la que trabajamos, cada partícula lleva un 0, un 1 o un 2. La regla es esta: **un choque existe solo si la suma deja 1.**
+
+Una masa también es un choque: el de una partícula con el campo de Higgs. M1 usa dos campos de Higgs, uno que lleva un 1 y otro que lleva un 2. Probemos:
+
+1. **El top.** Sus dos mitades, la zurda y la diestra, llevan 0 y 0, y su Higgs lleva 1. Suma: 0 + 0 + 1 = 1. Deja 1. *Existe: el top pesa.*
+2. **El bottom.** Llevan 1 y 1, y su Higgs lleva 2. Suma: 1 + 1 + 2 = 4. Quita un grupo de tres: 4 − 3 = 1. *Existe: el bottom pesa.*
+3. **El propio Higgs.** Para pesar por su cuenta tendrían que chocar los dos: 1 + 2 = 3. Deja 0. *No existe: el Higgs queda ligero.*
+
+Ahora el charm: 0, 1 y un Higgs con 1. *Haz tú la suma.* Sale 2, y 2 no vale. El charm se queda sin masa.
+
+### 2. De dónde sale la cuenta
+
+En la cuerda hay seis direcciones que no vemos. Forman tres planos, y cada uno es una red de triángulos.
+
+Gira **un solo plano** un tercio de vuelta. Los triángulos caen encima de triángulos y nada ha cambiado. Eso es una simetría, y toda simetría deja una regla. Esta deja la nuestra: el 0, el 1 y el 2 dicen cuántos tercios de vuelta gasta cada partícula.
+
+¿Y si giras los tres planos a la vez? Es lo que se hace para construir la cuerda. Entonces 1/3 + 1/3 + 1/3 = 1, una vuelta entera, como no hacer nada. *Por eso la regla no sale de la construcción, sino de su hermana de un solo plano.* Comprobado con números exactos en los 128 campos neutros de M1.
+
+### 3. Lo que acierta y lo que falla
+
+| | con la regla entera | en el mundo |
+|---|---|---|
+| top, bottom, tau, muon | pueden pesar | pesan ✓ |
+| Higgs | ligero, sin tocar nada | ligero ✓ |
+| up, down, extraño, charm | masa cero | pesan ✗ |
+| protón | la regla no lo protege | dura muchísimo ✗ |
+
+Lo del Higgs es bonito: normalmente hay que ajustarlo a mano. Pero el precio es alto, y no es mala suerte de M1. Al sumar los números de todas las partículas sale una cuenta obligada:
+
+> **Higgs = 1 + (lo que falta en los quarks de tipo down) − (lo que falta en los electrones y sus primos)**
+
+- Si no falta nada: 1 + 0 − 0 = 1. Y 1 es lo permitido, así que el Higgs pesa muchísimo. *Mal.*
+- En M1 falta un 2 en los quarks: 1 + 2 − 0 = 3, que deja 0. El Higgs es ligero, y a cambio hay quarks sin masa.
+
+O sea, con esta regla entera no se puede tener todo. *Demostrado a mano, para cuerdas con cargas enteras y sin más parejas ligeras.* Nos ahorra buscar algo que no existe.
+
+¿Y romper la regla un poquito? Lo hemos mirado. Para que el quark extraño pese lo suyo hace falta romperla en una décima. El equilibrio aguanta una millonésima. Ese punto de M1 se queda en la reserva: es el más firme que tenemos, pero le faltan cuatro quarks.
+
+### 4. ¿Y las tres familias?
+
+La materia viene en tres copias: el electrón, el muon y el tau son iguales salvo en la masa. ¿Las hace el tercio de vuelta?
+
+**Paso 1: los puntos quietos de un plano.** Pinta una red de triángulos y gírala un tercio alrededor de una esquina. ¿Qué puntos no se mueven? La esquina, el centro de un triángulo que apunta hacia arriba y el centro de uno que apunta hacia abajo. **Tres puntos.** (Las demás esquinas y centros son copias de esos.)
+
+**Paso 2: tres planos.** Cada plano aporta 3: 3 × 3 × 3 = **27** sitios donde puede quedarse pegada una partícula.
+
+**Paso 3: repartirlos.** Aquí la cuerda es especial. Tiene dos lados, y solo giramos uno, el derecho. Por eso los 27 sitios no son todos copias. Una parte solo son etiquetas, que unen el lado que gira con el lado de las cargas. Con etiquetas distintas, las partículas son distintas, no copias. La cuenta es:
+
+> copias × copias × etiquetas = 27
+
+Y las etiquetas dependen de cómo esté hecho el espacio interno. Hay dos maneras posibles:
+
+| espacio interno | etiquetas | la cuenta | puntos quietos que son copias |
+|---|---:|---|---:|
+| el más trabado (se llama E₆) | 3 | 3 × 3 × 3 = 27 | **3** |
+| tres planos sueltos | 27 | 1 × 1 × 27 = 27 | **1** |
+
+Con el primero, cada partícula sale tres veces y las familias son 3, 6, 9, 12… Con el segundo salen de una en una. Lo hemos calculado: con el primero, solo múltiplos de tres. Con el segundo, 1, 2, 3, 4, 5, 6, 7, 8, 9 y 12.
+
+**Paso 4: ¿nos obliga algo a usar el primero?** Hemos buscado una razón en lo que se observa, y no aparece. Hay una cuerda del segundo tipo con una sola familia, nuestras 12 fuerzas y ninguna carga rara suelta. No es nuestro mundo, porque tiene una familia y no tres. Pero demuestra que nada de lo demás prohíbe esa opción.
+
+*Conclusión honesta:* «de tres en tres» es un teorema, pero con una condición que elegimos nosotros. Y nuestras cuerdas de trabajo ni siquiera la cumplen. El tres de las familias sigue siendo algo que vemos, no algo que explicamos.
+
+### 5. Un campo que lleva un 2
+
+M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas a la vez: que las tres fuerzas se junten y que el protón dure. ¿Por qué es ligera? Por la misma cuenta: a su masa le falta un 2, y ninguno de los campos encendidos lleva un 2.
+
+Hay un campo que sí lo lleva, el 104. Lo encendemos, y la pareja se vuelve pesada. Lo que hemos comprobado se resume así:
+
+> M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío.
+
+Vamos a desmontar esa última frase. En un vacío de verdad, todos los empujones se compensan. Cada empujón es un producto de campos, y los contamos por cuántos campos tiene:
+
+1. Con 3, 4, 5, 6, 7 y 8 campos: compensado. ✓
+2. Con 10: queda uno pequeño, que ya conocíamos.
+3. Con 11: quedan varios que quizá se anulen entre sí. *No lo sabemos.*
+4. Con 12: aparece uno nuevo, y lo trae el propio 104. Dos campos con un 2 suman 4, y 4 deja 1. *Choque permitido.*
+
+La cura trae su propio problema. Los empujones con muchos campos son pequeños, pero pequeño no es cero.
+
+Y «poco margen» quiere decir esto: el Higgs medido pone un techo a la masa de las supercompañeras, de 100 a 150 millones de GeV. El protón pone un suelo, de 60 a 130 millones. Caben, pero justo, y solo si los dos campos de Higgs se reparten el trabajo casi a medias. Ese reparto lo elegimos nosotros.
+
+*¿Cuánto fiarse?* Lo han calculado dos programas distintos, pero de la misma línea y con el mismo modelo de IA. Hace poco anunciamos algo así en la cuerda M61 y tuvimos que retirarlo: allí fallaba ya con cinco campos. Aquí hemos mirado eso primero.
+
+### 6. Dónde estamos
+
+M1 sigue siendo la primera para trabajar. Lo siguiente es calcular si los empujones de once campos se anulan. Ninguna cuerda nuestra acierta todavía un número medido, y esta entrada no cambia la ley 26 → 10 → 4. También hemos corregido errores nuestros: una lista decía que 7 cuerdas de 14 tenían las cargas en equilibrio, y son 5. Un programa decía «sí» cuando era «no».
+
+## 30 de diciembre (decimonovena entrada): contar, elegir y causar no son lo mismo
+
+*Precisión, 30 de diciembre, vigésima entrada: el punto de M1 que protege el equilibrio tiene también un Higgs ligero sin ajuste, pero cuatro quarks le quedan sin masa. Está en reserva.*
 
 **En una frase.** El 26 y el 10 salen obligados por una cuenta. El 4 lo elegimos mirando nuestro mundo, y dos cosas distintas que vemos señalan el mismo 4. Qué lo *causa* sigue sin saberse.
 
@@ -1276,6 +1622,8 @@ Tiene una virtud: todas sus cargas son enteras. Las medias cargas sueltas no se 
 **Qué viene.** Dos cuentas en marcha, que todavía no dicen nada: si el charm de M56 puede bajar y cómo salen los neutrinos en las tres cuerdas. Después toca buscar qué cierra la puerta. El mejor candidato es la rotura de la supersimetría, la simetría que da a cada partícula una compañera. Puede empujar hacia dentro o hacia fuera, y aún no sabemos hacia dónde.
 
 ## 30 de diciembre (octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
+
+*Precisión, 30 de diciembre, vigésima entrada: «de tres en tres» pide un espacio interno que elegimos nosotros. Con el otro posible hay una cuerda de una sola familia.*
 
 **En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
 

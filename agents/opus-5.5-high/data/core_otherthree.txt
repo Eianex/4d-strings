@@ -1,0 +1,75 @@
+== block
+free charges multiples of 1/m, m a power of two: m J lies in N, J = colour (2a + b)/3 + weak c/2 + Y; J.J = 2/3 + 1/2 + k_Y/2
+   determinant of the block modulo 3: [(1, 2), (2, 2), (4, 2), (8, 2)] -> never 0: the block has no three of its own and splits off
+   m = 1, first values of k_Y: ['5/3', '17/3', '29/3'] determinants [5, 17, 29]
+== l3
+E6-3 | strings 20
+    3 | 27 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 4 with both hands no
+    16 | 27 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 8 with both hands no
+    1 | 3 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+A222-3 | strings 20
+    2 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 16 with both hands no
+    1 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 20 with both hands no
+    2 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 32 with both hands no
+    2 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 40 with both hands no
+    11 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 56 with both hands no
+    1 | 243 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 8 with both hands no
+    1 | 27 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+== lists
+E6-6 | strings 1137
+    38 | 108 handed handed states without label of three: no orders of the handed labels [3, 6] three-labels in use 4 with both hands yes
+    1 | 108 handed handed states without label of three: no orders of the handed labels [3, 6] three-labels in use 6 with both hands yes
+    15 | 108 handed handed states without label of three: no orders of the handed labels [3, 6] three-labels in use 8 with both hands no
+    1044 | 108 handed handed states without label of three: no orders of the handed labels [3, 6] three-labels in use 8 with both hands yes
+    2 | 108 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 4 with both hands no
+    8 | 108 handed handed states without label of three: no orders of the handed labels [3] three-labels in use 8 with both hands no
+    9 | 12 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    19 | 27 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    1 | 3 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+D6-4 | strings 141
+    11 | 16 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    1 | 4 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    129 | 64 handed handed states without label of three: yes orders of the handed labels [4] three-labels in use 1 with both hands yes
+A33-4 | strings 79
+    77 | 256 handed handed states without label of three: yes orders of the handed labels [4, 8] three-labels in use 1 with both hands yes
+    2 | 256 handed handed states without label of three: yes orders of the handed labels [4] three-labels in use 1 with both hands yes
+D411-4 | strings 208
+    1 | 16 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    190 | 256 handed handed states without label of three: yes orders of the handed labels [4] three-labels in use 1 with both hands yes
+    17 | 64 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+A33-8 | strings 31
+    5 | 16 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    1 | 4 nothing handed handed states without label of three: no orders of the handed labels [] three-labels in use 0 with both hands no
+    25 | 64 handed handed states without label of three: yes orders of the handed labels [4] three-labels in use 1 with both hands yes
+== hand
+E6-3 | {'E6': 2, 'E8': 1, 'SU(3)': 1} | N*/N 27 | net charged states 1944 | labels in use 9 | states (in E6, in SU(3)) {(0, 0): 312, (2, 0): 72, (0, 2): 6, (1, 1): 324, (0, 1): 324}
+     colour, weak and Y in an SU(5) of E6 : determinant of the block 5 ; label of three read outside it: True
+     colour = the SU(3) whose centre is the shift : determinant of the block 3 ; label of three read outside it: False
+A222-3 | {'E6': 1, 'E8': 1, 'SU(3)': 4} | N*/N 243 | net charged states 2268 | labels in use 41 | states (in E6, in SU(3)) {(0, 0): 258, (2, 0): 72, (0, 2): 6, (1, 1): 324, (0, 1): 648, (1, 0): 972}
+     colour, weak and Y in an SU(5) of E6 : determinant of the block 5 ; label of three read outside it: True
+     colour = the SU(3) whose centre is the shift : determinant of the block 3 ; label of three read outside it: False
+== m56
+M56: N even of rank 22, determinant 108 = 3^3 x 4; invariant factors [3, 6, 6]
+fields 310 | without label of three 12 by sector {3: 12} | label equal to its opposite 12
+lines {'A+': 64, 'B+': 17, 'C+': 12, 'D+': 20, 'B-': 44, 'D-': 47, 'C-': 75, 'A-': 19, '0': 12}
+   Q+ [('B-', 2), ('C-', 1)] ['220:B-', '221:B-', '270:C-']
+   Q- [('B-', 2), ('C-', 1)] ['222:B-', '223:B-', '269:C-']
+   u [('C-', 2), ('D-', 1)] ['132:D-', '140:C-', '141:C-']
+   d [('A+', 3), ('D-', 2), ('C-', 1)] ['8:A+', '42:A+', '43:A+', '239:D-', '240:D-', '243:C-']
+   Hu- [('B+', 2), ('C-', 2), ('A+', 1)] ['60:A+', '100:B+', '102:B+', '182:C-', '183:C-']
+   Hu+ [('B+', 2), ('C-', 2), ('A+', 1)] ['61:A+', '99:B+', '101:B+', '184:C-', '185:C-']
+   L+ [('C-', 3), ('A+', 2), ('A-', 2), ('B-', 1)] ['17:A+', '18:A+', '212:C-', '232:B-', '277:C-', '278:C-', '292:A-', '299:A-']
+   L- [('C-', 3), ('A+', 2), ('A-', 2), ('B-', 1)] ['15:A+', '16:A+', '213:C-', '233:B-', '275:C-', '276:C-', '291:A-', '298:A-']
+   e [('C-', 2), ('D-', 1)] ['234:D-', '244:C-', '245:C-']
+   ~d [('A+', 3)] ['9:A+', '10:A+', '39:A+']
+   neutral [('C-', 48), ('D-', 25), ('B-', 18), ('A+', 16), ('D+', 8), ('A-', 8), ('0', 8), ('B+', 4), ('C+', 4)]
+block colour + weak + Y inside N: rank 4 determinant 20 | modulo 3: 2 | k_Y 1.666666
+the label of three is a function of the charges outside our forces: True
+M56 stored: 27 values, rank 13, lines {'A+': 3, 'D+': 2, 'B+': 1, 'C+': 1, 'B-': 4, 'C-': 9, 'D-': 4, 'A-': 2, '0': 1}; labels of three generated: 27 of 27; finite part left unbroken: [2]
+    a remainder of three survives: False
+M56 sizes0: 28 values, rank 13, lines {'A+': 2, 'D+': 2, 'B+': 1, 'C+': 1, 'B-': 4, 'C-': 9, 'D-': 5, 'A-': 2, '0': 2}; labels of three generated: 27 of 27; finite part left unbroken: [2]
+    a remainder of three survives: False
+M56 sizes1: 25 values, rank 13, lines {'A+': 2, 'D+': 2, 'B+': 2, 'C+': 1, 'D-': 6, 'C-': 9, 'B-': 1, 'A-': 2}; labels of three generated: 27 of 27; finite part left unbroken: [2]
+    a remainder of three survives: False
+M56 sizes2: 28 values, rank 13, lines {'A+': 2, 'D+': 2, 'B+': 1, 'C+': 1, 'B-': 4, 'C-': 9, 'D-': 5, 'A-': 2, '0': 2}; labels of three generated: 27 of 27; finite part left unbroken: [2]
+    a remainder of three survives: False

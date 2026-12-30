@@ -711,3 +711,29 @@
 ~leypalabras|leyabiertas|una de las dos palabras
 ~leygravsola|leypalabras|pone a prueba las dos palabras
 ~leyunup|x551p37|solo con uno de los dos Higgs hay top directo
+~reglatres|x551p60|entera, deja ligero un Higgs y cuatro quarks sin masa
+~reglatres|leytresmenor|otro papel del tercio: aquí decide choques, allí copias
+~reglatres|x551p104|el campo que lleva el 2 que faltaba
+~x551p104|x551p1p2|parte de esos dos puntos
+~x551p104|higgsproton|caben, con poco margen
+~unafamilia|a2c|la misma red derecha
+~tresobservado|leydossextos|cierra el mismo argumento por los tercios
+~tresobservado|leycuatro|el contraejemplo
+~tresobservado|leytres|el tercio sigue puesto a mano
+~dostresuno|tresobservado|otra coincidencia de treses
+~cerrariguales|leyescritura|el orden cambia al reescribir
+~cerrariguales|leytres|lo que deja un tercio en las masas
+~m1tumba|higgsproton|qué se vería en ese hueco
+~m1tumba|leypalabras|una dimensión de gravedad las tumba juntas
+~unsolotres|tresobservado|la excepción: cargas sueltas en tercios
+~unsolotres|leytresmenor|costaría perder E₆
+~cargatres|leyclases|las mismas tres clases, leídas en las cargas
+~cargatres|tresobservado|el tres del color es otro
+~cargatres|m56|ahí los campos encendidos la borran
+~relojcuatro|leymedias|sale con medias vueltas
+~relojcuatro|leycadena|la cuerda de media vuelta ya estaba
+~relojcuatro|cargatres|hace el mismo trabajo
+~distincion|relojcuatro|su contraejemplo
+~gravedadfuerzas|leytechoseis|usa la misma relación
+~cuentaligeros|leynocrecen|no dice qué las sujeta
+~cuentaligeros|m50|depende de qué intensidad se sujete

@@ -1,0 +1,118 @@
+$ core_kills.py gluino
+control, their text: 1 TeV at m_S = 1e9 and N = 1: 4.0 s
+gluino 1 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 2.3e-08 2.9e-07 5.7e-04 9.1e-03 | c tau in m 7.0e+00 8.7e+01 1.7e+05 2.7e+06
+gluino 2.3 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 3.6e-10 4.5e-09 8.9e-06 1.4e-04 | c tau in m 1.1e-01 1.3e+00 2.7e+03 4.3e+04
+gluino 3 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 9.6e-11 1.2e-09 2.4e-06 3.8e-05 | c tau in m 2.9e-02 3.6e-01 7.1e+02 1.1e+04
+gluino 3.4 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 5.2e-11 6.4e-10 1.3e-06 2.0e-05 | c tau in m 1.5e-02 1.9e-01 3.8e+02 6.0e+03
+gluino 5 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 7.5e-12 9.3e-11 1.8e-07 2.9e-06 | c tau in m 2.2e-03 2.8e-02 5.5e+01 8.8e+02
+gluino 10 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 2.3e-13 2.9e-12 5.7e-09 9.1e-08 | c tau in m 7.0e-05 8.7e-04 1.7e+00 2.7e+01
+gluino 100 TeV | lifetime in s at m_S = 0.8e7, 1.5e7, 1e8, 2e8: 2.3e-18 2.9e-17 5.7e-14 9.1e-13 | c tau in m 7.0e-10 8.7e-09 1.7e-05 2.7e-04
+factor on the lifetime for a daughter of 0.2, 0.4, 0.6, 0.8 of the gluino mass: [1.3, 3.2, 15.3, 336.7]
+m_S from a lifetime: m_S goes as (tau m^5)^(1/4); an error of 2 in tau is 1.19 in m_S, of 10 per cent in the mass 1.13
+   gluino 2.3 TeV with c tau under 0.1 mm means m_S under 1.4e+06 GeV
+   gluino 3 TeV with c tau under 0.1 mm means m_S under 1.9e+06 GeV
+   gluino 10 TeV with c tau under 0.1 mm means m_S under 8.7e+06 GeV
+   gluino 2.3 TeV: lifetime where p -> e pi0 is at today's limit 2.6e-09 s (floor from 0.8e7 to 2.6e7: 2.1e-10 to 2.4e-08), at the reach of Hyper-Kamiokande 8.6e-09 s
+   gluino 3 TeV: lifetime where p -> e pi0 is at today's limit 1.2e-09 s (floor from 0.8e7 to 2.6e7: 9.6e-11 to 1.1e-08), at the reach of Hyper-Kamiokande 3.9e-09 s
+   gluino 10 TeV: lifetime where p -> e pi0 is at today's limit 3.2e-11 s (floor from 0.8e7 to 2.6e7: 2.6e-12 to 2.9e-10), at the reach of Hyper-Kamiokande 1.0e-10 s
+$ core_kills.py proton
+floor 1.5e+07 ceiling 1.0e+08 | longest life / limit 2e+03 | e pi0 to 4.7e+37 y, nu K to 1.2e+37 y | Hyper-Kamiokande sees m_S up to {'e pi0': '2e+07', 'nu K': '2.3e+07', 'e eta': '2e+07'} | part of the window in log {'e pi0': 0.16, 'nu K': 0.22, 'e eta': 0.15}
+floor 8.0e+06 ceiling 2.0e+08 | longest life / limit 3.9e+05 | e pi0 to 9.4e+39 y, nu K to 2.3e+39 y | Hyper-Kamiokande sees m_S up to {'e pi0': '1.1e+07', 'nu K': '1.2e+07', 'e eta': '1.1e+07'} | part of the window in log {'e pi0': 0.09, 'nu K': 0.13, 'e eta': 0.09}
+floor 2.6e+07 ceiling 5.0e+07 | longest life / limit 14 | e pi0 to 3.3e+35 y, nu K to 8.1e+34 y | Hyper-Kamiokande sees m_S up to {'e pi0': '3.5e+07', 'nu K': '4e+07', 'e eta': '3.4e+07'} | part of the window in log {'e pi0': 0.45, 'nu K': 0.65, 'e eta': 0.43}
+e eta / e pi0, phase space 0.453 | one hand (gluino loop on u u d e) 0.32 | mixed hands (gauge boson) 0.001 (W0 of arXiv:1705.01338)
+$ core_kills.py axion
+1/alpha_3 at the string 20 | f = 1.4e+16 GeV | mass if only the strong force pushes 0.42 neV | first angle for all dark matter about 2.9e-03 | push of string-size instantons over the strong force (3.2e-5 GeV^4): one copy of level 1 1e+30, diagonal 5e+02
+1/alpha_3 at the string 23 | f = 1.2e+16 GeV | mass if only the strong force pushes 0.48 neV | first angle for all dark matter about 3.1e-03 | push of string-size instantons over the strong force (3.2e-5 GeV^4): one copy of level 1 8e+25, diagonal 3e-06
+1/alpha_3 at the string 25 | f = 1.1e+16 GeV | mass if only the strong force pushes 0.52 neV | first angle for all dark matter about 3.3e-03 | push of string-size instantons over the strong force (3.2e-5 GeV^4): one copy of level 1 1e+23, diagonal 1e-11
+$ core_kills.py higgs
+gauginos 1e+03 | ceiling 8.46e+07 | floor by the square root of the gaugino mass 8.7e+06, computed 0.0e+00
+gauginos 3e+03 | ceiling 1.01e+08 | floor by the square root of the gaugino mass 1.5e+07, computed 1.5e+07
+gauginos 1e+04 | ceiling 1.38e+08 | floor by the square root of the gaugino mass 2.7e+07, computed 0.0e+00
+gauginos 1e+05 | ceiling 2.98e+08 | floor by the square root of the gaugino mass 8.7e+07, computed 7.9e+07
+gauginos 1e+06 | ceiling 7.20e+08 | floor by the square root of the gaugino mass 2.7e+08, computed 2.4e+08
+slopes at 3 TeV, log10 of the ceiling: per GeV of top -0.43 | per 0.001 of alpha_3 0.15 | per GeV of Higgs 0.3
+top mass at which the ceiling (tan beta 1, no mixing, 3 TeV) falls to 8.0e+06: alpha_3 0.1171: 175.31 GeV alpha_3 0.118: 175.59 GeV alpha_3 0.1189: 175.88 GeV
+top mass at which the ceiling (tan beta 1, no mixing, 3 TeV) falls to 1.5e+07: alpha_3 0.1171: 174.45 GeV alpha_3 0.118: 174.75 GeV alpha_3 0.1189: 175.04 GeV
+top mass at which the ceiling (tan beta 1, no mixing, 3 TeV) falls to 2.6e+07: alpha_3 0.1171: 173.77 GeV alpha_3 0.118: 174.07 GeV alpha_3 0.1189: 174.36 GeV
+$ core_kills.py forces P1+0.05
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 1 | miss 0.80 to 0.93, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 1.1 | miss 0.69 to 0.81, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 1.2 | miss 0.58 to 0.71, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 1.3 | miss 0.48 to 0.61, draws under 0.5: 2 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 1.5 | miss 0.32 to 0.45, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 2 | miss 0.08 to 0.17, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+03 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 1 | miss 0.98 to 1.10, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 1.1 | miss 0.86 to 0.99, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 1.2 | miss 0.75 to 0.88, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 1.3 | miss 0.65 to 0.78, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 1.5 | miss 0.50 to 0.62, draws under 0.5: 1 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 2 | miss 0.25 to 0.34, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 3 | miss 0.06 to 0.15, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.06 to 0.15, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 1 | miss 1.17 to 1.29, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 1.1 | miss 1.05 to 1.18, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 1.2 | miss 0.94 to 1.07, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 1.3 | miss 0.85 to 0.97, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 1.5 | miss 0.69 to 0.81, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 2 | miss 0.44 to 0.53, draws under 0.5: 4 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 3 | miss 0.25 to 0.34, draws under 0.5: 8 of 8
+P1+0.05 m_S 5.0e+07 gauginos 1e+04 | factor 3 octet and triplet together | miss 0.25 to 0.34, draws under 0.5: 8 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 1 | miss 1.53 to 1.66, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 1.1 | miss 1.42 to 1.54, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 1.2 | miss 1.31 to 1.44, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 1.3 | miss 1.21 to 1.34, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 1.5 | miss 1.06 to 1.18, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 2 | miss 0.80 to 0.89, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 3 | miss 0.61 to 0.70, draws under 0.5: 0 of 8
+P1+0.05 m_S 2.0e+08 gauginos 1e+05 | factor 3 octet and triplet together | miss 0.61 to 0.70, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 1 | miss 1.90 to 2.03, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 1.1 | miss 1.78 to 1.91, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 1.2 | miss 1.68 to 1.80, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 1.3 | miss 1.58 to 1.71, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 1.5 | miss 1.42 to 1.55, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 2 | miss 1.17 to 1.26, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 3 | miss 0.97 to 1.06, draws under 0.5: 0 of 8
+P1+0.05 m_S 5.0e+08 gauginos 1e+06 | factor 3 octet and triplet together | miss 0.97 to 1.06, draws under 0.5: 0 of 8
+$ core_kills.py forces P2+0.2,56=0.01
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 1 | miss 0.10 to 0.70, draws under 0.5: 4 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 1.1 | miss 0.00 to 0.58, draws under 0.5: 7 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 1.2 | miss 0.00 to 0.47, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 1.3 | miss 0.00 to 0.36, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 1.5 | miss 0.00 to 0.19, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 2 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+03 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 1 | miss 0.16 to 0.53, draws under 0.5: 7 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 1.1 | miss 0.05 to 0.41, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 1.2 | miss 0.00 to 0.29, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 1.3 | miss 0.00 to 0.19, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 1.5 | miss 0.00 to 0.02, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 2 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 1 | miss 0.14 to 0.45, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 1.1 | miss 0.02 to 0.32, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 1.2 | miss 0.00 to 0.22, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 1.3 | miss 0.00 to 0.18, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 1.5 | miss 0.00 to 0.11, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 2 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+07 gauginos 1e+04 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 1 | miss 0.33 to 0.77, draws under 0.5: 3 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 1.1 | miss 0.22 to 0.68, draws under 0.5: 4 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 1.2 | miss 0.17 to 0.59, draws under 0.5: 6 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 1.3 | miss 0.13 to 0.54, draws under 0.5: 6 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 1.5 | miss 0.06 to 0.47, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 2 | miss 0.00 to 0.33, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 3 | miss 0.00 to 0.14, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 2.0e+08 gauginos 1e+05 | factor 3 octet and triplet together | miss 0.00 to 0.14, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 1 | miss 0.69 to 1.14, draws under 0.5: 0 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 1.1 | miss 0.57 to 1.05, draws under 0.5: 0 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 1.2 | miss 0.53 to 0.96, draws under 0.5: 0 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 1.3 | miss 0.49 to 0.90, draws under 0.5: 1 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 1.5 | miss 0.43 to 0.83, draws under 0.5: 3 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 2 | miss 0.29 to 0.70, draws under 0.5: 4 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 3 | miss 0.09 to 0.50, draws under 0.5: 7 of 8
+P2+0.2,56=0.01 m_S 5.0e+08 gauginos 1e+06 | factor 3 octet and triplet together | miss 0.09 to 0.50, draws under 0.5: 7 of 8

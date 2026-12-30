@@ -4,6 +4,8 @@
 
 # core-m61: M61 con la misma vara que M1
 
+> **Nota del 30 de diciembre de 2026, integración 86.** Los fallos de las fuerzas estaban inflados por ir a saltos en la intensidad común (R13925). El factor que hace falta es de 2,3 a 3,9 en M61 y de 70 a 131 en el punto antiguo de M1. Ese punto de M61 no es un equilibrio (R13362).
+
 > **Nota del 30 de diciembre de 2026, integración 82.** **CORREGIDO** (`core-m61vac`, R13362): el punto de 40 valores no es un vacío. Con cinco campos, los dos productos de F(40.0) y F(40.1) se suman (razón +2,00; hace falta −1). Las fuerzas, las masas y el protón de aquí son de un punto que solo vale hasta cuatro campos. **Se retira «M61 pasa por delante de M1».** Las tres ecuaciones de un solo término sí se arreglan (R13361).
 
 > **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13320 a R13329; un autor. Repetidos `check` y `forces`, con la misma salida; un test aparte comprueba D = 0 y F = 0. **CORRECCIONES:** (1) el factor de 72 a 135 de M1 es el del punto de `core-fair1`; en sus puntos P1 y P2 (`core-m1both`) es de 1,4 a 2,4, menor que el de M61 (R13400). Lo que separa hoy a M61 de M1 no son las fuerzas, sino que el Higgs y el protón quepan con una escala. (2) El programa compartido de 8 bits admite 128 campos, no 127, y con más se para con un error, sin dar números falsos. Ya está arreglado y tiene test. M1 tiene 128 justos: no le afecta.

@@ -1,0 +1,45 @@
+== block
+block of colour, weak and Y: determinants [5, 17, 29, 41, 53, 65] ... all prime to 6
+  k_Y = 5/3: length squared used by our charges, out of the 2 of a massless state: {'Q': '6/5', 'u': '6/5', 'd': '4/5', 'L': '4/5', 'e': '6/5'}
+  k_Y = 17/3: length squared used by our charges, out of the 2 of a massless state: {'Q': '20/17', 'u': '14/17', 'd': '12/17', 'L': '10/17', 'e': '6/17'}
+  k_Y = 29/3: length squared used by our charges, out of the 2 of a massless state: {'Q': '34/29', 'u': '22/29', 'd': '20/29', 'L': '16/29', 'e': '6/29'}
+== hours
+clock (2,): hours able to tell a hand 0 | solutions with one Higgs 0, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 0, QQQL in 0
+clock (3,): hours able to tell a hand 2 | solutions with one Higgs 0, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 0, QQQL in 0
+clock (4,): hours able to tell a hand 2 | solutions with one Higgs 4, all matter alike 2 | uniform clocks that survive up and down masses 2 | LLHH allowed in 0, QQQL in 2
+    (q,u,d,l,e,h): [(1, 1, 1, 1, 1, 2), (1, 1, 1, 3, 3, 2), (3, 3, 3, 1, 1, 2), (3, 3, 3, 3, 3, 2)]
+clock (5,): hours able to tell a hand 4 | solutions with one Higgs 24, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 8, QQQL in 4
+clock (6,): hours able to tell a hand 4 | solutions with one Higgs 16, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 0, QQQL in 0
+    (q,u,d,l,e,h): [(1, 2, 2, 1, 2, 3), (1, 2, 2, 2, 1, 3), (1, 2, 2, 4, 5, 3), (1, 2, 2, 5, 4, 3), (2, 1, 1, 1, 2, 3), (2, 1, 1, 2, 1, 3), (2, 1, 1, 4, 5, 3), (2, 1, 1, 5, 4, 3), (4, 5, 5, 1, 2, 3), (4, 5, 5, 2, 1, 3), (4, 5, 5, 4, 5, 3), (4, 5, 5, 5, 4, 3), (5, 4, 4, 1, 2, 3), (5, 4, 4, 2, 1, 3), (5, 4, 4, 4, 5, 3), (5, 4, 4, 5, 4, 3)]
+clock (2, 2): hours able to tell a hand 0 | solutions with one Higgs 0, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 0, QQQL in 0
+clock (2, 2, 2): hours able to tell a hand 0 | solutions with one Higgs 0, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 0, QQQL in 0
+clock (7,): hours able to tell a hand 6 | solutions with one Higgs 120, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 24, QQQL in 18
+clock (8,): hours able to tell a hand 6 | solutions with one Higgs 100, all matter alike 2 | uniform clocks that survive up and down masses 2 | LLHH allowed in 16, QQQL in 22
+clock (2, 4): hours able to tell a hand 4 | solutions with one Higgs 48, all matter alike 4 | uniform clocks that survive up and down masses 4 | LLHH allowed in 0, QQQL in 12
+clock (9,): hours able to tell a hand 8 | solutions with one Higgs 336, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 48, QQQL in 30
+clock (3, 3): hours able to tell a hand 8 | solutions with one Higgs 336, all matter alike 0 | uniform clocks that survive up and down masses 0 | LLHH allowed in 48, QQQL in 0
+== half
+16 right states by hour of four: {('boson', 0): 2, ('boson', 2): 6, ('fermion, hand +1', 3): 4, ('fermion, hand -1', 1): 4}
+248 of E8 by hour of four: {0: 60, 1: 64, 2: 60, 3: 64} = (45 + 15), (16,4), (10,6), (16b,4b)
+== halves
+factors ['A3', 'A3', 'A3', 'D5', 'E8'] | handed weights 768
+every handed weight p: p and 2p are outside class 0, 4p is in the lattice of the forces: order exactly four
+hours of the type of one handed state, all states in its four classes:
+    (0, 'fermion hand +1') 316
+    (0, 'fermion hand -1') 316
+    (0, 'vector') 632
+    (1, 'fermion hand -1') 128
+    (1, 'scalar') 128
+    (2, 'fermion hand +1') 60
+    (2, 'fermion hand -1') 60
+    (2, 'scalar') 120
+    (3, 'fermion hand +1') 128
+    (3, 'scalar') 128
+clock undone: the weights of the four classes together are the roots of ['A3', 'A3', 'E8', 'E8'] ; before ['A3', 'A3', 'A3', 'D5', 'E8']
+== ways
+nothing: hours 1, ways of closing 1, ceiling of still directions 24 / 1 = 24
+sign: hours 2, ways of closing 3, ceiling of still directions 24 / 3 = 8
+third alone: hours 3, ways of closing 4, ceiling of still directions 24 / 4 = 6
+four hours, whose square is the sign: hours 4, ways of closing 6, ceiling of still directions 24 / 6 = 4
+sign and third: hours 6, ways of closing 12, ceiling of still directions 24 / 12 = 2
+three turned planes leave 8 - 6 = 2, whatever the hours

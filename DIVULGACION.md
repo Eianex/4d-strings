@@ -1,6 +1,123 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, vigésima entrada): contar de tres en tres
+## Lo último (30 de diciembre, vigesimoprimera entrada): los tercios del quark no obligan al espacio a girar por tercios
+
+**En una frase.** El quark lleva cargas en tercios, y nuestra ley usa un tercio de vuelta del espacio escondido. Pensábamos que una cosa podía obligar a la otra. Con todo lo que hemos probado, no obliga.
+
+### 1. Tercios que suman un entero
+
+El quark *up* tiene carga eléctrica 2/3 y el *down*, −1/3. Nadie ha visto nunca un tercio suelto. Los quarks van en grupo, y el grupo cuadra:
+
+1. **Protón:** up + up + down = 2/3 + 2/3 − 1/3 = 3/3 = **1**.
+2. **Neutrón:** up + down + down = 2/3 − 1/3 − 1/3 = 0/3 = **0**.
+3. **Tres up juntos** existen también, un instante: 2/3 + 2/3 + 2/3 = 6/3 = **2**. *¿Y tres down? Haz tú la suma.*
+
+Siempre sale entero, y no es casualidad. Lo que se ve suelto tiene los colores compensados: tres quarks, o un quark y un antiquark. Al compensar el color se compensan los tercios.
+
+Se puede hacer la misma cuenta dentro de un solo quark. Lleva tres piezas:
+
+- color, que se cuenta en tercios: 1/3;
+- fuerza débil, que se cuenta en medios: 1/2;
+- hipercarga, el número que falta para completar la carga eléctrica: 1/6.
+
+> 1/3 + 1/2 + 1/6 = 2/6 + 3/6 + 1/6 = 6/6 = **1**
+
+Las tres piezas encajan como un puzle cerrado. Quédate con eso: *cerrado*.
+
+### 2. Dos lados, y uno no necesita al otro
+
+En nuestras cuerdas las vibraciones van en dos sentidos, y cada sentido hace un trabajo:
+
+- un lado lleva **las cargas**: color, fuerza débil, hipercarga;
+- el otro lado lleva **el giro** del espacio escondido.
+
+La ley baja de 10 a 4 dimensiones girando ese espacio un tercio de vuelta. Es tentador pensar: «el quark tiene tercios, luego el espacio gira por tercios». Veamos si es verdad.
+
+**Paso 1.** Si todo lo que va suelto tiene carga entera, el puzle de antes, 1/3 + 1/2 + 1/6 = 1, cierra para todas las partículas.
+
+**Paso 2.** Las tres piezas están en el lado de las cargas. Así que el puzle se cierra ahí, entero, sin pedir nada fuera.
+
+**Paso 3.** El lado que gira ni se entera. Puede girar un tercio, un cuarto o la mitad.
+
+**Paso 4.** ¿Y si ese lado solo sabe de doses? Dobla: 2, 4, 8, 16, 32… *Sigue cuanto quieras: ninguno se puede repartir entre tres.* No tiene ningún tres que prestar. Pues aun así el color encuentra el suyo en su propio lado.
+
+*¿Cuánto fiarse?* Los pasos son demostraciones escritas por un solo autor, y nadie de fuera las ha revisado. Además hemos mirado 459 cuerdas hechas solo con doses, con números enteros exactos: ninguna falla.
+
+Y hay un ejemplo que lo deja claro: una cuerda que gira por cuartos y medias vueltas, sin ningún tercio, con quarks, cargas enteras y tres familias. No es nuestro mundo, porque su hipercarga pesa demasiado (17/3 en vez de 5/3). Pero basta para saber que el tercio de vuelta no era obligatorio.
+
+### 3. ¿Cuándo sería el mismo tres?
+
+Hay cuerdas en las que el puzle del color no cierra en su lado y tiene que pedir el tres al giro. Ahí los dos treses sí son uno. Eso tiene un precio: **aparecen partículas sueltas con carga en tercios**. Quizá muy pesadas, pero existen.
+
+No se ha visto ninguna. Si un día se ve una, esta puerta se abre.
+
+*Lo que esto significa para la ley.* No la tumba. Le quita un argumento. El tercio de vuelta sigue ahí porque lo ponemos, y su razón hay que buscarla en la propia cuerda. Y hemos probado una lista de propiedades, no todas las posibles.
+
+*Una razón más que no ha funcionado.* Una cuerda se puede cerrar tal cual o después de girar. ¿Y si la ley fuera «ninguna manera de cerrar es especial»? Con giros de 2 × 3 encaja. Pero también con 5, con 7 y con 10. Y rompe la escalera. Recuerda sus cuentas: en cada paso se reparten 24 entre las maneras de cerrar.
+
+| paso | solo la primera manera debe energía | todas iguales |
+|---|---|---|
+| 1 | 24 ÷ 1 = 24, y 2 + 24 = **26** | 24 ÷ 1 = 24, **26** |
+| 2 | 24 ÷ 3 = 8, y 2 + 8 = **10** | 2 × 24 ÷ 3 = 16, **18** |
+| 3 | 24 ÷ 12 = 2, y 2 + 2 = **4** | 4 × 24 ÷ 12 = 8, **10** |
+
+La escalera buena necesita que la primera manera sí sea especial.
+
+Algo queda: con un tercio de vuelta en los tres planos hay vibraciones con energías en tercios, y con solo doses no hay ninguna. *Es una demostración nuestra, sin revisar, y no cubre M1.* Pesan tanto que hoy nadie puede verlas.
+
+### 4. Dos veces «3 + 1»
+
+Hay otra coincidencia que llevaba tiempo llamándonos:
+
+- en el espacio: **tres** planos escondidos **+ uno**, el que vemos;
+- en la materia: **tres** colores de quark **+ uno**, el leptón (el electrón y su familia).
+
+¿Es la misma cosa vista dos veces? Dibuja cuatro cajas y vamos a llenarlas.
+
+Coge tres signos, cada uno + o −. Hay 2 × 2 × 2 = 8 maneras. Quédate con las que tienen un número par de menos:
+
+| caja | signos | |
+|---|---|---|
+| 1 | + + + | los tres iguales |
+| 2 | + − − | |
+| 3 | − + − | uno distinto |
+| 4 | − − + | |
+
+Una y tres. **4 = 1 + 3**, sin haber hablado de física. Por eso sale en los dos sitios. Ahora miremos qué hay en la caja 1 en cada lado:
+
+| | cajas 2, 3 y 4 | caja 1 |
+|---|---|---|
+| lado de las cargas | el quark, en sus tres colores | **el leptón** |
+| lado del giro | la materia, *quarks y leptones juntos* | **la supersimetría que sobrevive al giro** |
+
+La supersimetría es una regla que empareja cada partícula con una compañera; el giro rompe casi toda y deja una parte.
+
+Aquí se ve que no son lo mismo. En el lado de las cargas el leptón está solo en la caja 1. En el lado del giro está con los quarks, en las otras tres. *Y el plano del espacio no está en ninguna de las cuatro cajas:* solo dice si la partícula es zurda o diestra.
+
+Comparten la cuenta, como un trébol y un semáforo comparten el tres. No el origen. *Comprobado exactamente en los nueve giros posibles de este tipo.* Cerramos esa pista.
+
+### 5. Repasar lo nuestro
+
+Hemos vuelto a deducir, desde cero, tres resultados en los que se apoya la ley. Lo ha hecho la misma línea, con el mismo modelo de IA, así que no vale como revisión de fuera. Los tres aguantan, con las condiciones mejor escritas:
+
+1. **La mano del quark señala el 4.** Aguanta. El punto más flojo es descartar 8 dimensiones, donde hay que suponer que el color está equilibrado. En 4 sale solo.
+2. **Las familias de tres en tres.** Aguanta, con una condición que elegimos nosotros y que estaba escrita a medias.
+3. **Contar de tres en tres es girar un plano un tercio de vuelta.** Aguanta. Esta vez salió de la lista de 959 choques, sin decirle al programa qué buscar.
+
+También encontramos dos programas nuestros con fallos. Uno respondía mal si las cargas se equilibran. El otro iba a saltos y exageraba lo que les falta a las tres fuerzas para juntarse. Es como medir con una regla que solo tiene marcas cada medio metro: siempre crees que falta más. Corregidas las tablas, **ninguna cuerda cambia de puesto**.
+
+### 6. M1, en cuatro líneas
+
+- El Higgs pone un techo a las compañeras pesadas y el protón, un suelo. Con un campo más encendido hay sitio entre 15 y 100 millones de GeV, *solo si los dos campos de Higgs se reparten el trabajo casi a medias*.
+- La tumbaría **ver** algo que no cuadre, como una carga fraccionaria suelta o una compañera pesada que viva demasiado poco. No ver nada no la tumba.
+- Hemos mirado otras trece cuerdas en las que una simetría deja ligero un solo Higgs. Ninguna va mejor que M1.
+- Sigue sin ser un vacío resuelto del todo, y no acierta ningún número medido.
+
+*Lo próximo:* buscar el tres dentro de la propia ley, no en el quark.
+
+## 30 de diciembre (vigésima entrada): contar de tres en tres
+
+*Precisión, 30 de diciembre, vigesimoprimera entrada: el suelo de 60 a 130 millones de GeV del apartado 5 es el peor caso, con las familias de compañeras mezcladas del todo. Con la mezcla que sale en M1 baja a unos 15 millones, y el hueco es de unas siete veces. Lo del reparto casi a medias sigue haciendo falta.*
 
 **En una frase.** El número 3 deja una huella en nuestras cuatro dimensiones: una cuenta sencilla que decide qué choques entre partículas existen. Y sobre las tres familias, hemos aprendido cuándo salen de tres en tres y que esa condición la elegimos nosotros.
 

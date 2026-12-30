@@ -1,11 +1,11 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 254,
-  "resultado": 202,
-  "apartado": 473,
-  "descartado": 230,
-  "en reserva": 193,
+  "abierto": 253,
+  "resultado": 204,
+  "apartado": 474,
+  "descartado": 232,
+  "en reserva": 195,
   "candidato": 5,
   "fuera de alcance": 20,
   "vivo": 1
@@ -24,7 +24,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La candidata más cercana, de forma provisional, es M1, con justo nuestras 12 fuerzas y cargas enteras. Corregido: habíamos puesto delante a dos hermanas suyas, M61 y M62. El punto guardado de cada una no es un equilibrio: el de M61 cae con cinco campos y el de M62 con siete. Ninguna cuerda nuestra tiene hoy un vacío resuelto del todo. M1 tiene el equilibrio más avanzado, hasta nueve campos; con diez cae ese punto, según un cálculo numérico, y no la cuerda. Sigue de referencia. El Higgs y el protón caben a la vez en M56 y en un punto de M61, y no caben en M1 con sus 37 campos. Con un campo más, el 104, caben junto a las fuerzas, con poco margen, en un punto elegido a mano y resuelto hasta ocho campos. No es todavía un vacío. M56, confirmada por un segundo programa, y M2 también son candidatas. Un punto de M56, con 28 campos encendidos, está en equilibrio según dos programas; pero está debilitada: con las masas de sus puntos las tres fuerzas no se juntan, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta. M56 y M60 no juntan las fuerzas en su punto de trabajo; M1 no lo hace en el antiguo y sí en dos nuevos, donde el protón y el Higgs piden escalas distintas. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, sujeta por sí sola sus seis direcciones escondidas, y ninguna tiene demostrado un equilibrio que dure. Eso es lo primero que falta. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La candidata más cercana, de forma provisional, es M1, con justo nuestras 12 fuerzas y cargas enteras. Corregido: habíamos puesto delante a dos hermanas suyas, M61 y M62. El punto guardado de cada una no es un equilibrio: el de M61 cae con cinco campos y el de M62 con siete. Ninguna cuerda nuestra tiene hoy un vacío resuelto del todo. M1 tiene el equilibrio más avanzado, hasta nueve campos; con diez cae ese punto, según un cálculo numérico, y no la cuerda. Sigue de referencia. El Higgs y el protón caben a la vez en M56 y en un punto de M61, y no caben en M1 con sus 37 campos. Con un campo más, el 104, caben junto a las fuerzas, si los dos Higgs se reparten el trabajo casi a medias, en un punto elegido a mano y resuelto hasta ocho campos. No es todavía un vacío. M56, confirmada por un segundo programa, y M2 también son candidatas. Un punto de M56, con 28 campos encendidos, está en equilibrio según dos programas; pero está debilitada: con las masas de sus puntos las tres fuerzas no se juntan, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta. M56 y M60 no juntan las fuerzas en su punto de trabajo; M1 no lo hace en el antiguo y sí en dos nuevos, donde el protón y el Higgs piden escalas distintas si no se enciende un campo más. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, sujeta por sí sola sus seis direcciones escondidas, y ninguna tiene demostrado un equilibrio que dure. Eso es lo primero que falta. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -37,6 +37,12 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque el quark siente la fuerza débil y el antiquark de su misma mano no. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-needs3.md",
+    "R14000-R14007",
+    "agents/opus-5.5-high/reports/core-review6.md",
+    "R14040-R14048",
+    "agents/opus-5.5-high/reports/core-allways.md",
+    "R14080-R14088",
     "agents/opus-5.5-high/reports/core-weakest.md",
     "R13640-R13645",
     "agents/opus-5.5-high/reports/core-hyp.md",
@@ -102,7 +108,7 @@
     "R001"
    ],
    "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco; en su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks; si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Frase corregida dos veces el 30 de diciembre: decir «no es el espejo» no quitaba las 8. Pone a mano dos palabras, «cerrada» y «poco»; lo demás se observa o se deduce. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cuatro intentos fallidos."
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cuatro intentos fallidos."
   },
   {
    "id": "leyclases",
@@ -954,6 +960,9 @@
    "cases": "teorema con dos condiciones puestas a mano: a la derecha solo gira el tercio, y la red derecha es E₆; entonces 0, 3, 6, 9…",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-review6.md",
+    "R14043-R14045",
+    "R14048",
     "agents/opus-5.5-high/reports/core-copies3.md",
     "R13780-R13790",
     "agents/opus-5.5-high/reports/core-e6asks.md",
@@ -964,7 +973,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: es un teorema, pero nada de lo observado que hemos probado pide la segunda condición. Hay una cuerda con el mismo tercio, otra red y una sola familia.",
-   "text": "Dos operaciones ocultas, que no tocan ninguna carga, dan un resultado que cambia en un tercio de vuelta según el orden. Un estado solo no puede cumplirlo, y dos tampoco: hacen falta tres, seis, nueve. Vale para cualquier lado de cargas y también sin supersimetría. Una media vuelta añadida lo rompe, y otra red lo pierde. M1, M61 y M62 tienen la otra red y M56 lleva media vuelta: en las cuatro el tres es una elección. M60, M20, M21 y M25 cumplen las dos condiciones. Tres es el menor número que no es cero; por qué tres y no seis no se deduce. De 631 cuerdas guardadas, el menor número es tres en 362, seis en 140, nueve o más en 25, y 104 solo dan cero. Las copias eran conocidas (arXiv:1311.4687). Un autor, a nivel árbol."
+   "text": "Precisado: la red derecha tiene que ser E₆ después de dividir por toda operación que no gira ese lado; un desplazamiento que quede puede dejar una sola familia. Dos operaciones ocultas, que no tocan ninguna carga, dan un resultado que cambia en un tercio de vuelta según el orden. Un estado solo no puede cumplirlo, y dos tampoco: hacen falta tres, seis, nueve. Vale para cualquier lado de cargas y también sin supersimetría. Una media vuelta añadida lo rompe, y otra red lo pierde. M1, M61 y M62 tienen la otra red y M56 lleva media vuelta: en las cuatro el tres es una elección. M60, M20, M21 y M25 cumplen las dos condiciones. Tres es el menor número que no es cero; por qué tres y no seis no se deduce. De 631 cuerdas guardadas, el menor número es tres en 362, seis en 140, nueve o más en 25, y 104 solo dan cero. Las copias eran conocidas (arXiv:1311.4687). Un autor, a nivel árbol."
   },
   {
    "id": "unafamilia",
@@ -1995,6 +2004,58 @@
    "text": "El hecho observado, que la fuerza débil distingue un quark de un antiquark de la misma mano, pide orden 3 o más y que giren los tres planos internos. Con orden 3 solo cabe un tercio en cada plano, y quedan cuatro dimensiones. El orden 4 también vale: hay dos cuerdas de control. Este hecho no da los escalones 1/3 y 1/6 del otro lado: son dos piezas separadas. Al añadir después una operación de orden 2 que separe los tres planos sale 1/6, 1/6 y 1/3 y nada más, y ya no queda plano que parar."
   },
   {
+   "id": "tresobservado",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Exige algo observado un tercio en el giro? Nada de lo probado",
+   "cases": "color 1/3 + débil 1/2 + carga 1/6 = 1, todo en el lado de las cargas; 459 cuerdas solo con doses, ninguna excepción",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-needs3.md",
+    "R14000-R14007",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: el tres del color se puede cerrar siempre en el lado de las cargas, gire como gire el otro. Cierra un argumento a favor del tercio de vuelta; no lo refuta.",
+   "text": "Si toda carga suelta es entera, las tres piezas del quark se compensan juntas y sin ayuda del lado que gira. Al revés, si ese lado solo tiene doses y ningún tamaño libre, no tiene un tres que prestar, y el color encuentra el suyo. Los dos treses serían uno solo únicamente si existieran cargas sueltas en tercios, a alguna masa; no se ha visto ninguna. Quark, cargas enteras, una sola mano y tres familias salen también solo con doses. El contraejemplo es una cuerda de cuartos con hipercarga 17/3, que no es la nuestra. Ninguna de las propiedades probadas no quiere decir ninguna posible. Un autor, pruebas sin revisar. La clase en que el color no se cierra en su lado se está mirando."
+  },
+  {
+   "id": "dostresuno",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: los dos «3 + 1» son el mismo",
+   "cases": "cargas: tres colores + el leptón; giro: tres planos + la supersimetría que sobrevive; exacto en nueve giros",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-origin31.md",
+    "R14020-R14028",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como origen común: comparten la cuenta, 4 = 1 + 3, y no el «uno».",
+   "text": "Tres signos con un número par de menos dan una combinación con los tres iguales y tres con uno distinto. En el lado de las cargas el uno es el leptón. En el del giro es la supersimetría que sobrevive, y toda la materia, quarks y leptones, va en el tres: los 132 campos de M1 lo cumplen. El plano del espacio no está en ninguna de las cuatro. Sin supersimetría sí entra materia en el uno, 956 campos en 23 cuerdas de cuartos, siempre en parejas opuestas, sin mano. La energía del espacio tampoco es la suma de los tres planos en ninguno de los nueve giros. M27, M50 y otra cuerda no se han mirado. Un autor."
+  },
+  {
+   "id": "cerrariguales",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: ninguna manera de cerrar la cuerda es especial",
+   "cases": "pasan 2, 3, 5, 6, 7, 10… y dos medias vueltas; con todas iguales la escalera daría 26, 18 y 10",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-allways.md",
+    "R14080-R14088",
+    "notes/front-b-13.md",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como razón del 2 × 3: tiene contraejemplos y choca con la escalera 26, 10, 4, que pide que solo la manera sin girar empiece bajo cero.",
+   "text": "Cambiar un círculo pequeño por uno grande enlaza unas maneras de cerrar con otras, y con el 6 las enlaza todas. Pero eso solo dice que ningún primo se repite. La misma cuerda se puede escribir con un giro de orden 6, que pasa, o de orden 12, que no. Queda una cosa que no depende de cómo se escriba: girando un solo lado, un tercio de los tres planos deja estados con energías en tercios de la unidad de la cuerda, y con solo doses no hay ninguno. Sin excepción en 1177 y 459 cuerdas. Son masas de la escala de la cuerda, fuera de alcance hoy. Separa el tercio de los doses, no el 2 × 3 del 3 solo. M1 gira los dos lados y no queda cubierta. Un autor, sin revisar."
+  },
+  {
    "id": "leycopias",
    "parent": "leytres",
    "type": "condition",
@@ -2021,13 +2082,15 @@
    "certainty": "calculado con código",
    "name": "Tres familias con cuartos de vuelta, sin ningún 3",
    "cases": "giro (0, 1, 1, 2)/4; raíces E₇² × SO(8)²; 392 estados netos; k_Y = 17/3",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-needs3.md",
+    "R14004",
     "agents/opus-5.5-high/reports/core-four.md",
     "R11263-R11266",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Apartada como modelo por la hipercarga, 17/3. Es un control valioso: enseña que tres familias no piden un 3.",
+   "reason": "Apartada como modelo por la hipercarga, 17/3. Es un control valioso: enseña que tres familias no piden un 3, y que un quark con cargas sueltas enteras tampoco obliga al espacio a girar por tercios.",
    "text": "Tres quarks dobles sin ninguno de más, cargas enteras, color y fuerza débil separados. Con campos neutros quedan las fuerzas del Modelo Estándar y un SO(8) oculto, con D = 0; F no se ha mirado. En otras tres cuerdas de cuartos el reparto de los quarks es también una pareja y uno suelto. Un solo programa; las familias y anomalías de su tabla se han rehecho aparte."
   },
   {
@@ -5558,7 +5621,7 @@
    "state": "candidato",
    "certainty": "calculado con código",
    "name": "Modelo M56",
-   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 64 fuerzas y 310 fermiones, confirmados por un segundo programa; un punto con 28 campos en equilibrio, confirmado por otro programa; debilitada: las fuerzas fallan con sus propias masas, 5,5 en su punto y 3,5 lo mejor hallado, con límite 0,5; las 41 parejas de más tienen término de masa; fallan los tamaños de las masas, charm ÷ top 0,55 y hace falta 0,003; su axión no explica el neutrón; una dirección escondida puede abrirse",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 64 fuerzas y 310 fermiones, confirmados por un segundo programa; un punto con 28 campos en equilibrio, confirmado por otro programa; debilitada: las fuerzas fallan con sus propias masas, 5,4 en su punto y 3,5 lo mejor hallado, con límite 0,5; las 41 parejas de más tienen término de masa; fallan los tamaños de las masas, charm ÷ top 0,55 y hace falta 0,003; su axión no explica el neutrón; una dirección escondida puede abrirse",
    "dates": "30 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-proton.md",
@@ -6292,8 +6355,10 @@
    "certainty": "calculado con código",
    "name": "El cuarto de vuelta exacto, con un desplazamiento más",
    "cases": "once cuerdas; en las madres 2, 3 y 4, 359 con la fuerza oculta limpia; 52 de 132 examinadas en la madre 4",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-onehiggs.md",
+    "R13720-R13733",
     "agents/opus-5.5-high/reports/z4r-shift.md",
     "R10480",
     "R10481",
@@ -6302,8 +6367,8 @@
     "R10620",
     "R10624"
    ],
-   "reason": "Abierta, sin prioridad: once cuerdas tratan igual a las tres familias, protegen a un solo par de Higgs y dejan pesar a todas las parejas de más. Ninguna pasa todas las pruebas.",
-   "text": "La simetría impide a la vez la masa grande del Higgs y las vías conocidas del protón. No son las primeras nuestras con ella: M6 la tenía, sin masa directa para ningún quark up. De las 52 examinadas en la cuarta madre ninguna la tiene limpia, y diez quedan sin decidir. Las madres segunda y tercera están sin mirar."
+   "reason": "Abierta, sin prioridad: once cuerdas tratan igual a las tres familias, protegen a un solo par de Higgs y dejan pesar a todas las parejas de más. Ninguna pasa todas las pruebas ni mejora a M1.",
+   "text": "La simetría deja ligero un solo par de Higgs sin ajustar nada y hace nula la función de la que salen las masas. A cambio fallan el top, las fuerzas o el equilibrio. La simetría impide a la vez la masa grande del Higgs y las vías conocidas del protón. No son las primeras nuestras con ella: M6 la tenía, sin masa directa para ningún quark up. De las 52 examinadas en la cuarta madre ninguna la tiene limpia, y diez quedan sin decidir. Las madres segunda y tercera están sin mirar."
   },
   {
    "id": "m45",
@@ -6313,8 +6378,13 @@
    "certainty": "calculado con código",
    "name": "M45",
    "cases": "k_Y = 5/3; sobran 5 d, 5 Higgs y parejas de carga pequeña; 298 contactos directos, todos respetan la simetría",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-onehiggs.md",
+    "R13720",
+    "R13723",
+    "R13726",
+    "R13731",
     "agents/opus-5.5-high/reports/z4r-shift.md",
     "R10482-R10485",
     "agents/opus-5.5-high/reports/z4r-mothers.md",
@@ -6324,8 +6394,8 @@
     "R10647",
     "R10648"
    ],
-   "reason": "En reserva: cumple casi todo a la vez, pero su fuerza oculta no puede romper la supersimetría.",
-   "text": "Tiene la simetría exacta, un solo quark up con masa directa, ninguna fuerza de más y fuerzas que se juntan con supercompañeras de hasta 2,5·10¹¹ GeV. Romper la supersimetría sin estropear esa simetría pide una fuerza oculta con un número impar de colores. La suya, de cuatro, puede quedar en tres, pero entonces lleva partículas de carga 1/2 que no pueden pesar nunca. Lo de las cargas está calculado; que la fuerza no sirva es un argumento físico. Además, las condiciones F superan en dos a las incógnitas. Volvería con otra manera de romper la supersimetría. El 29 de diciembre se cerraron sus propias salidas: el único caso que cumple la condición de equilibrio entera rompe esa fuerza oculta, y ninguno conserva una parte de tres colores."
+   "reason": "En reserva: tiene un solo top y un solo Higgs ligero por simetría, pero su equilibrio no cierra a cinco campos y le faltan dos direcciones.",
+   "text": "Corregido el 30 de diciembre: decíamos que caía porque su fuerza oculta no puede romper la supersimetría. Pedir esa fuerza entera era demasiado, y la cuenta del equilibrio estaba mal: con todas sus fuerzas ocultas tiene 33 direcciones y 35 ecuaciones. Hasta cuatro campos hay puntos; a cinco no se ha encontrado ninguno, y eso es una búsqueda, no una prueba. Con sus masas estimadas, las tres fuerzas piden moverlas de 20 a 200 veces; en M1 basta de 1,25 a 2,1. Decidiría calcular sus números de cinco, seis y siete campos. Queda sin decir quién rompe la supersimetría. Tiene la simetría exacta, un solo quark up con masa directa, ninguna fuerza de más y fuerzas que se juntan con supercompañeras de hasta 2,5·10¹¹ GeV. Romper la supersimetría sin estropear esa simetría pide una fuerza oculta con un número impar de colores. La suya, de cuatro, puede quedar en tres, pero entonces lleva partículas de carga 1/2 que no pueden pesar nunca. Lo de las cargas está calculado; que la fuerza no sirva es un argumento físico. Además, las condiciones F superan en dos a las incógnitas."
   },
   {
    "id": "z4rdiez",
@@ -6333,16 +6403,56 @@
    "type": "model",
    "state": "apartado",
    "certainty": "calculado con código",
-   "name": "Las otras diez con el cuarto de vuelta exacto",
-   "cases": "seis caen por la fuerza oculta, el equilibrio o las masas; cuatro no juntan las fuerzas",
-   "dates": "29 dic",
+   "name": "Las otras ocho con el cuarto de vuelta exacto",
+   "cases": "fuerzas que no casan, 4; equilibrio, 2; una fuerza de más, 1; sin cargas en equilibrio, 1",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-onehiggs.md",
+    "R13720",
     "agents/opus-5.5-high/reports/z4r-shift.md",
     "R10480",
     "R10481"
    ],
-   "reason": "Apartadas: caen antes que M45, casi todas por la fuerza oculta.",
-   "text": "En tres, una fuerza de tres colores lleva también carga 1/2; en las otras tres, dejarla entera impide el equilibrio o deja una fuerza de más. En cuatro más, las fuerzas medidas no se juntan. De dos de las primeras solo se ha mirado una muestra."
+   "reason": "Apartadas: fallan las fuerzas, el equilibrio o les sobra una fuerza.",
+   "text": "Miradas otra vez el 30 de diciembre sin pedir una fuerza oculta de tres colores entera, que era una exigencia nuestra. En cuatro, las fuerzas medidas no se juntan. A dos les faltan direcciones para el equilibrio, una no equilibra sus cargas y a otra le sobra siempre una fuerza. En dos no se ha mirado si las masas bastan, y una se ha visto solo en una muestra."
+  },
+  {
+   "id": "z4r390",
+   "parent": "z4rmas",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Fila 390 del cuarto de vuelta",
+   "cases": "53 − 47 = +6 direcciones; un Higgs ligero por simetría; dos quarks up iguales",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-onehiggs.md",
+    "R13720",
+    "R13722",
+    "R13724",
+    "R13725",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: por cuenta le cabe un equilibrio firme, pero el charm sale igual de pesado que el top.",
+   "text": "Los 62 arranques llegan a un cero hasta siete campos, y en todos quedan sin fijar 17 o más de las 47 ecuaciones: es el mal de M1. Un cero con todo encendido no se ha encontrado. Las tres fuerzas pedirían mover las masas unas 200 a 1000 veces, según una estimación. Los números de más de tres campos son sorteados. Vista en una muestra de sus reglas. Un autor."
+  },
+  {
+   "id": "z4r438",
+   "parent": "z4rmas",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Fila 438 del cuarto de vuelta",
+   "cases": "50 − 44 = +6 direcciones; un Higgs ligero por simetría; dos quarks up, de 0,52 a 1",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-onehiggs.md",
+    "R13720",
+    "R13722",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: también le cabe por cuenta un equilibrio, pero el charm sale casi tan pesado como el top y las fuerzas quedan muy lejos.",
+   "text": "Con 18 valores hay un equilibrio casi exacto, pero deja sin masa casi todas las partículas de más. Las fuerzas pedirían mover las masas 3000 veces o más, según una estimación. Vista en una muestra. Un autor."
   },
   {
    "id": "ciclo3",
@@ -7688,9 +7798,11 @@
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "El Higgs pone un techo a las supercompañeras y el protón un suelo",
-   "cases": "techo: 1,5 · 10⁸ GeV con los gauginos a 3 TeV y un error de medida, 1,0 · 10⁸ el central; suelo: M56, 5 a 6,5 · 10⁶; M61 con 38 campos, 2 a 4 · 10⁷; M62, 2,4 · 10⁸ a 1,1 · 10⁹; M1 con 37 campos, 1,1 · 10⁹ a 2,2 · 10¹⁰",
+   "cases": "techo: 1,5 · 10⁸ GeV con los gauginos a 3 TeV y un error de medida, 1,0 · 10⁸ el central; suelo: M56, 5 a 6,5 · 10⁶; M61 con 38 campos, 2 a 4 · 10⁷; M62, 2,4 · 10⁸ a 1,1 · 10⁹; M1 con 37 campos, 1,0 a 2,5 · 10⁹; con el 104, 1,5 · 10⁷",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-protonmix.md",
+    "R13880-R13889",
     "agents/opus-5.5-high/reports/core-m1sheet.md",
     "R13665-R13667",
     "agents/opus-5.5-high/reports/core-proton.md",
@@ -7708,8 +7820,8 @@
     "R13260-R13271",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado, con la misma vara para las cuatro: caben en M56 y en el punto de 38 campos de M61, se rozan en el punto guardado de M62, que no es un equilibrio con siete campos, y en M1 no caben con 37 campos y sí, justo, con uno más. Ninguna cumple todo lo demás en ese punto.",
-   "text": "El Higgs medido pesa 125 GeV, y con supercompañeras muy pesadas sale demasiado pesado. Un protón que dure lo que se ha medido las pide pesadas. El techo es el mayor posible, y sube con los gauginos: 5 · 10¹¹ GeV si pesan como las demás, pero entonces también sube el suelo. Los productos se miran igual en M1, M61 y M62: hasta siete valores en las vías del protón y hasta once en las masas de las parejas de más. Corregido: el suelo de M61 era diez veces mayor porque las masas se cortaban en ocho. A M56 le fallan las fuerzas, y a M61 le quedan dos parejas sin masa. M62 arreglado pide solo 4 a 6 · 10⁷ GeV y cabría, pero no junta las fuerzas. No es una predicción de la vida del protón: donde caben va del límite de hoy a 10³⁸ o 10⁴⁰ años. Estimación pesimista, con coeficientes sorteados. En los dos puntos de M1 resueltos hasta ocho campos el suelo es de 8,3 · 10⁹ y 1,6 · 10¹⁰ GeV, y lo pone una sola pareja d ligera; con el campo 104 baja a 0,6 o 1,3 · 10⁸ y cabe justo. El techo supone que los dos Higgs se reparten la masa a medias: es el caso más favorable. Conjetura, sin calcular: si las supercompañeras no mezclan familias bajaría a 2 o 4 · 10⁸ y rozaría el techo."
+   "reason": "Resultado, con la misma vara para las cuatro: caben en M56 y en el punto de 38 campos de M61, se rozan en el punto guardado de M62, que no es un equilibrio con siete campos, y en M1 no caben con 37 campos y sí con uno más: entre 1,5 · 10⁷ y 1,0 · 10⁸ GeV, solo si los dos Higgs se reparten el trabajo casi a medias. Ninguna cumple todo lo demás en ese punto.",
+   "text": "El Higgs medido pesa 125 GeV, y con supercompañeras muy pesadas sale demasiado pesado. Un protón que dure lo que se ha medido las pide pesadas. El techo es el mayor posible, y sube con los gauginos: 5 · 10¹¹ GeV si pesan como las demás, pero entonces también sube el suelo. Los productos se miran igual en M1, M61 y M62: hasta siete valores en las vías del protón y hasta once en las masas de las parejas de más. Corregido: el suelo de M61 era diez veces mayor porque las masas se cortaban en ocho. A M56 le fallan las fuerzas, y a M61 le quedan dos parejas sin masa. M62 arreglado pide solo 4 a 6 · 10⁷ GeV y cabría, pero no junta las fuerzas. No es una predicción de la vida del protón: donde caben va del límite de hoy a 10³⁸ o 10⁴⁰ años. Estimación pesimista, con coeficientes sorteados. En los dos puntos de M1 resueltos hasta ocho campos el suelo era de 8,3 · 10⁹ y 1,6 · 10¹⁰ GeV con las familias de supercompañeras mezcladas del todo, el caso peor. Con la mezcla que sale en M1, un 2 %, baja a 1,0 y 2,5 · 10⁹, y con el campo 104 a unos 1,5 · 10⁷. El techo central es 1,0 · 10⁸ con los dos Higgs a medias; con un reparto de 1,5 a 1 baja a 1,5 · 10⁷ y ya no cabe. Los suelos de las otras cuerdas son los del caso peor. Un lazo, un autor."
   },
   {
    "id": "m1fuerzas",
@@ -12464,7 +12576,7 @@
     "agents/opus-5.5-high/reports/twist-phase.md",
     "R7577"
    ],
-   "reason": "En los dos queda prohibida la masa del Higgs y las cinco vías conocidas del protón. M6 queda apartado con esta simetría, porque al equilibrio le sobra una condición; el contenido 10 sigue abierto.",
+   "reason": "En los dos queda prohibida la masa del Higgs y las cinco vías conocidas del protón. M6 queda apartado con esta simetría, porque al equilibrio le sobra una condición; el contenido 10 también, porque quedan partículas de más sin masa.",
    "text": "Es la simetría que se suele añadir a mano al Modelo Estándar supersimétrico, y aquí sale del espacio interno. En M6 se han recorrido todas las elecciones de campos: sobra siempre al menos una condición, con coeficientes cualesquiera. El margen es de una sola, así que un coeficiente real nulo lo cambiaría; calculados los de tres y cuatro campos y parte de los de cinco, no cae. De 26 modelos con esta simetría por construcción, solo estos dos la tienen limpia; los otros 24 quedan ordenados detrás, no apartados. Ninguno de los dos tiene un acoplo directo que dé masa a un solo quark. Con esta simetría exacta, además, no hay forma conocida de romper la supersimetría con una fuerza oculta."
   },
   {
@@ -14784,9 +14896,11 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Modelo M62",
-   "cases": "tres familias; k_Y = 5/3; cargas enteras; 17 parejas de más; su punto guardado, con 33 campos, aguanta seis campos por producto y cae con siete; arreglado con 34, aguanta siete, pero las fuerzas fallan por 0,8 a 2,4 y se admite 0,5",
+   "cases": "tres familias; k_Y = 5/3; cargas enteras; 17 parejas de más; su punto guardado, con 33 campos, aguanta seis campos por producto y cae con siete; arreglado con 34, aguanta siete, pero las fuerzas fallan por 0,5 a 1,6 y se admite 0,5",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-recheck.md",
+    "R13925",
     "agents/opus-5.5-high/reports/core-generic.md",
     "R13502",
     "R13505",
@@ -14866,9 +14980,13 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "M1: dos puntos con las fuerzas y las familias a la vez",
-   "cases": "37 campos; justo 12 fuerzas; equilibrio hasta ocho campos, con 28 de 101 números sorteados y 11 direcciones sin fijar; error de las fuerzas, 0 a 0,36 con un factor 3 y 0,8 a 1,9 sin margen",
+   "cases": "37 campos; justo 12 fuerzas; equilibrio hasta ocho campos, con 28 de 101 números sorteados y 11 direcciones sin fijar; error de las fuerzas, 0 a 0,18 con un factor 3 y 0,8 a 1,3 sin margen",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-recheck.md",
+    "R13925",
+    "agents/opus-5.5-high/reports/core-protonmix.md",
+    "R13881",
     "agents/opus-5.5-high/reports/core-m1sheet.md",
     "R13660-R13669",
     "agents/opus-5.5-high/reports/core-generic.md",
@@ -14879,8 +14997,8 @@
     "R13260-R13271",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierto: a ocho campos siguen las 12 fuerzas y todas las parejas pesan, pero las tres fuerzas se juntan solo con un factor 3 de margen y el protón pide compañeras 55 a 105 veces por encima del Higgs. La causa de las dos cosas es una sola pareja d ligera.",
-   "text": "Se eligieron para que el octete de color fuera más ligero, unos 10¹⁴ GeV; que las fuerzas se junten no es una predicción. El equilibrio hasta cuatro campos se ha comprobado con otro código. El segundo quark up sale entre 0,003 y 0,7 del top, y el neutrino más pesado, de 0,5 a 0,9 eV, demasiado, o 0,04 con un campo más. Los tamaños son estimaciones con números sorteados. Al subir a ocho campos los valores se mueven entre 0,57 y 1,56 veces. Las fuerzas y el protón ya están recalculados ahí: el suelo del protón es de 8,3 · 10⁹ y 1,6 · 10¹⁰ GeV. La pareja d ligera pesa unos 10¹² GeV y harían falta unos 10¹⁶; con estos 37 campos no se puede. Con un campo más, el 104, sí: está en su propia ficha. Con diez les llega el mismo número que tumba el punto antiguo, con un empujón de 200 a 1100 veces menor: menor no es cero."
+   "reason": "Abierto: a ocho campos siguen las 12 fuerzas y todas las parejas pesan, pero las tres fuerzas se juntan solo con un factor 3 de margen y el protón pide compañeras 10 y 25 veces por encima del Higgs. La causa de las dos cosas es una sola pareja d ligera.",
+   "text": "Se eligieron para que el octete de color fuera más ligero, unos 10¹⁴ GeV; que las fuerzas se junten no es una predicción. El equilibrio hasta cuatro campos se ha comprobado con otro código. El segundo quark up sale entre 0,003 y 0,7 del top, y el neutrino más pesado, de 0,5 a 0,9 eV, demasiado, o 0,04 con un campo más. Los tamaños son estimaciones con números sorteados. Al subir a ocho campos los valores se mueven entre 0,57 y 1,56 veces. Las fuerzas y el protón ya están recalculados ahí: el suelo del protón es de 1,0 y 2,5 · 10⁹ GeV con la mezcla de familias que sale en M1, y de 8,3 · 10⁹ y 1,6 · 10¹⁰ con la mezcla total que suponíamos. La pareja d ligera pesa unos 10¹² GeV y harían falta unos 10¹⁶; con estos 37 campos no se puede. Con un campo más, el 104, sí: está en su propia ficha. Con diez les llega el mismo número que tumba el punto antiguo, con un empujón de 200 a 1100 veces menor: menor no es cero."
   },
   {
    "id": "reglatres",
@@ -14892,6 +15010,9 @@
    "cases": "es un tercio de vuelta de un solo plano escondido, más una fase de las fuerzas; 128 campos neutros, 959 choques, ninguna excepción",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-review6.md",
+    "R14046",
+    "R14047",
     "agents/opus-5.5-high/reports/core-rules23.md",
     "R13860-R13870",
     "agents/opus-5.5-high/reports/core-rulepoint.md",
@@ -14902,7 +15023,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: el primo 3 deja en cuatro dimensiones una cuenta que decide qué choques existen. No es la operación que construye la cuerda: esa gira los tres planos a la vez y la suma da una vuelta entera, o sea nada.",
-   "text": "Cada partícula lleva 0, 1 o 2, y un choque solo existe si la suma, de tres en tres, da 1. Entera, deja ligero un Higgs sin ajustar nada, y eso encaja con lo que se ve; pero deja sin masa a up, charm, down y extraño, a dos de los tres neutrinos, y no protege al protón. Con cargas enteras y sin más parejas ligeras es general: un Higgs protegido por ella cuesta la masa de algún quark d o de algún leptón cargado. Por eso en M1, M61 y M62 no se busca más un punto que tenga las dos cosas. M56 y M60, con cargas fraccionarias, no quedan cubiertas. En M1 no hay una regla parecida con el 2: su paridad de materia es una fase de las fuerzas, no la media vuelta. No dice por qué hay tres familias. Las reglas de este tipo son conocidas. Un autor."
+   "text": "Cada partícula lleva 0, 1 o 2, y un choque solo existe si la suma, de tres en tres, da 1. Entera, deja ligero un Higgs sin ajustar nada, y eso encaja con lo que se ve; pero deja sin masa a up, charm, down y extraño, a dos de los tres neutrinos, y no protege al protón. Con cargas enteras y sin más parejas ligeras es general: un Higgs protegido por ella cuesta la masa de algún quark d o de algún leptón cargado. Por eso en M1, M61 y M62 no se busca más un punto que tenga las dos cosas. M56 y M60, con cargas fraccionarias, no quedan cubiertas. En M1 no hay una regla parecida con el 2: su paridad de materia es una fase de las fuerzas, no la media vuelta. No dice por qué hay tres familias. Las reglas de este tipo son conocidas. Deducida otra vez por la misma línea desde los 959 choques, sin suponer la regla; no es una revisión de fuera. Vale sin desplazamientos en el lado que gira, o con algunos de ellos."
   },
   {
    "id": "x551p104",
@@ -14911,9 +15032,13 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "M1 con el campo 104 encendido",
-   "cases": "dos puntos elegidos a mano, 38 campos; equilibrio hasta ocho campos y justo 12 fuerzas, según dos programas de la misma línea; las tres intensidades, el Higgs y el protón caben a la vez, con poco margen; no es todavía un vacío",
+   "cases": "dos puntos elegidos a mano, 38 campos; equilibrio hasta ocho campos y justo 12 fuerzas, según dos programas de la misma línea; las tres intensidades, el Higgs y el protón caben a la vez si los dos Higgs se reparten el trabajo casi a medias; no es todavía un vacío",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-protonmix.md",
+    "R13882-R13889",
+    "agents/opus-5.5-high/reports/core-kills.md",
+    "R13941-R13944",
     "agents/opus-5.5-high/reports/core-review104.md",
     "R13840-R13849",
     "agents/opus-5.5-high/reports/core-dpair.md",
@@ -14921,7 +15046,24 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierto: con diez, once y doce campos quedan empujones sin resolver. No es todavía un vacío. El de once lo llevan todos los puntos de M1 con estos campos, y se anula solo si se cumple una relación que se está calculando.",
-   "text": "La pareja d más ligera de M1 estropeaba a la vez las fuerzas y el protón. Es ligera porque su masa directa pide un campo que lleve un 2 en la cuenta de tres en tres, y ninguno de los 37 encendidos lo lleva. El 104 sí, con número exacto −0,89 = −√2 · 2^(−2/3). Sin margen, las fuerzas fallan por 1,0 a 1,1 en un punto; en el otro, por 0,2 a 0,5, y pasan 7 sorteos de 8. Con las masas movidas hasta un factor 2, pasan todos. El protón pide supercompañeras de más de 0,6 a 1,3 · 10⁸ GeV, y el Higgs, de menos de 1,0 · 10⁸, o 1,5 · 10⁸ con un error de medida. Ese techo supone que los dos Higgs se reparten la masa a medias; con un reparto de 1,5 a 1 ya no cabe nada. El precio del 104: dos veces 2 son 4, que de tres en tres es 1, y se abre un empujón de doce campos. Elegidos a mano: la cuerda, los campos, dos valores, un Higgs ajustado y las masas de las compañeras; muchos números largos son sorteados. No acierta ninguna medida. La comprobación es de la misma línea y el mismo modelo, no de fuera."
+   "text": "La pareja d más ligera de M1 estropeaba a la vez las fuerzas y el protón. Es ligera porque su masa directa pide un campo que lleve un 2 en la cuenta de tres en tres, y ninguno de los 37 encendidos lo lleva. El 104 sí, con número exacto −0,89 = −√2 · 2^(−2/3). Sin margen, las fuerzas fallan por 1,0 a 1,1 en un punto; en el otro, por 0,2 a 0,5, y pasan 7 sorteos de 8. Con las masas movidas hasta un factor 2, pasan todos. El protón pide supercompañeras de más de 1,5 · 10⁷ GeV, y el Higgs, de menos de 1,0 · 10⁸. Corregido: el suelo de 0,6 a 1,3 · 10⁸ era el caso peor, con las familias mezcladas del todo. Ese techo supone que los dos Higgs se reparten la masa a medias; con un reparto de 1,5 a 1 ya no cabe nada. El precio del 104: dos veces 2 son 4, que de tres en tres es 1, y se abre un empujón de doce campos. Elegidos a mano: la cuerda, los campos, dos valores, un Higgs ajustado y las masas de las compañeras; muchos números largos son sorteados. No acierta ninguna medida. La comprobación es de la misma línea y el mismo modelo, no de fuera."
+  },
+  {
+   "id": "m1tumba",
+   "parent": "x551D40",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Qué tumbaría a M1",
+   "cases": "una carga fraccionaria libre, su clase; un gluino de 3 TeV que viva menos de 0,1 milmillonésimas de segundo, los puntos con el 104; un top de 174,8 GeV cierra el hueco",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-kills.md",
+    "R13940-R13951",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: la tumba ver algo, nunca el silencio. Ninguna prueba nace del camino 26 → 10 → 4.",
+   "text": "En el hueco de los puntos con el 104, un gluino de 3 TeV viviría entre 1,2 milmillonésimas y 2,4 millonésimas de segundo. Si se viera uno más breve, o una compañera de quark, caerían esos puntos, no M1. El protón duraría del límite de hoy a 5 · 10³⁷ años: Hyper-Kamiokande cubre una sexta parte del hueco en un punto y algo más de una quinta en el otro, y no verlo no tumba nada. Una dimensión que solo sienta la gravedad tumbaría juntas las dos palabras puestas a mano, «cerrada» y «poco». Al contarlo ha salido un número elegido más, una fase menor que una décima. El dibujo de compañeras pesadas y gauginos ligeros es conocido, no nuestro. Un autor."
   },
   {
    "id": "x551p131",
@@ -17738,7 +17880,7 @@
    "id": "n10",
    "parent": "ct",
    "type": "model",
-   "state": "abierto",
+   "state": "apartado",
    "certainty": "calculado con código",
    "name": "Contenido 10",
    "cases": "23 pares extra; 116 campos neutros",
@@ -17761,7 +17903,7 @@
     "R7473",
     "R7474"
    ],
-   "reason": "Abierto: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero falta el equilibrio y no hay un top único.",
+   "reason": "Apartado: una simetría del espacio interno prohíbe la masa del Higgs y salva al protón, pero ningún quark up tiene masa directa y en los equilibrios probados quedan partículas de más sin masa. Es una búsqueda, no una prueba en contra.",
    "text": "Partículas de más: 8 d, 7 L, 6 e, 2 tripletes débiles. El Modelo Estándar es una fuerza aparte. El bottom también es directo. En equilibrio puede conservar la paridad de materia. Con 42 campos encendidos todo lo demás puede pesar. De sus seis variantes limpias solo una deja masa a las tres familias de tipo d. En ella un conjunto de 25 campos tiene 14 condiciones para 14 direcciones libres, pero con diez campos por término deja doce partículas de más sin pareja. Sin decidir. Repasadas sus seis variantes limpias, cinco no pueden dar masa a las tres familias de tipo d; la sexta sigue sin decidir tras dos horas de búsqueda. El 27 de diciembre se hallaron equilibrios con la energía cortada a ocho y a diez campos, que no valen con todos los términos."
   },
   {
@@ -20317,6 +20459,12 @@
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7200",
+    "agents/opus-5.5-high/reports/core-protonmix.md",
+    "R13880-R13889",
+    "agents/opus-5.5-high/reports/core-kills.md",
+    "R13940-R13951",
+    "agents/opus-5.5-high/reports/core-recheck.md",
+    "R13925",
     "agents/opus-5.5-high/reports/core-rulepoint.md",
     "R13811",
     "agents/opus-5.5-high/reports/core-rules23.md",
@@ -20424,7 +20572,7 @@
     "R6892",
     "R6895-R6897"
    ],
-   "reason": "Candidato, el de referencia, de forma provisional: con un Higgs ajustado a mano tiene un punto con masa para todas las familias, mezcla, tres neutrinos ligeros y justo nuestras 12 fuerzas. El equilibrio aguanta hasta nueve campos, con números en parte sorteados, y con diez ese punto cae según un cálculo numérico. Quedan 11 direcciones que ninguna ecuación fija. Apagar uno de los diez campos no lo arregla todo: en un caso el electrón queda sin masa, en otro las fuerzas no se juntan, y en el que protege el equilibrio para siempre cuatro quarks quedan sin masa; ese pasa a reserva. Las masas descansan en 249 productos sin calcular. No acierta ningún número medido. En ese punto las tres fuerzas fallan por 2,0 a 2,3 cuando se admite 0,5; en otros dos, elegidos para ello y resueltos hasta ocho campos, se juntan solo con un factor 3 de margen. Lo que falla en todos ellos: el protón pide supercompañeras de más de mil millones de GeV y el Higgs, de menos de 150 millones. Con un campo más, el 104, las tres cosas caben a la vez, con poco margen, en un punto elegido a mano y resuelto hasta ocho campos, según dos programas de la misma línea. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver. Gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos con el Higgs ligero por simetría no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; ni en su equilibrio de 35 valores, donde up, down, electrón y muon quedan a cero. Un plano puede abrirse.",
+   "reason": "Candidato, el de referencia, de forma provisional: con un Higgs ajustado a mano tiene un punto con masa para todas las familias, mezcla, tres neutrinos ligeros y justo nuestras 12 fuerzas. El equilibrio aguanta hasta nueve campos, con números en parte sorteados, y con diez ese punto cae según un cálculo numérico. Quedan 11 direcciones que ninguna ecuación fija. Apagar uno de los diez campos no lo arregla todo: en un caso el electrón queda sin masa, en otro las fuerzas no se juntan, y en el que protege el equilibrio para siempre cuatro quarks quedan sin masa; ese pasa a reserva. Las masas descansan en 249 productos sin calcular. No acierta ningún número medido. En ese punto las tres fuerzas fallan por 2,0 a 2,3 cuando se admite 0,5; en otros dos, elegidos para ello y resueltos hasta ocho campos, se juntan solo con un factor 3 de margen. Lo que falla en todos ellos: el protón pide supercompañeras de más de mil millones de GeV y el Higgs, de menos de 150 millones. Con un campo más, el 104, las tres cosas caben a la vez, si los dos Higgs se reparten el trabajo casi a medias, en un punto elegido a mano y resuelto hasta ocho campos, según dos programas de la misma línea. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver. Gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos con el Higgs ligero por simetría no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; ni en su equilibrio de 35 valores, donde up, down, electrón y muon quedan a cero. Un plano puede abrirse.",
    "text": "Código 551D40AD725A. Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Dos hermanas, M61 y M62, estuvieron delante unas horas, y sus puntos no son equilibrios: caen con cinco y con siete campos. Los otros dos puntos de M1 aguantan los ocho campos resueltos. Va delante de M56 por tres cosas: solo 12 fuerzas, cargas enteras y mejores fuerzas; pero M56 no ha pasado por la misma búsqueda. Había dejado de ser candidato el 29 de diciembre, por una cuenta de cargas que solo vale con el Higgs ligero por simetría. Fuerzas y protón juntos fallan en 8 casos de 8. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos. Al principio se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. No está demostrado si sus planos internos pueden crecer, como los de T3. La dirección pendiente no es el tamaño de un plano corriente y no lleva a ocho ni a diez dimensiones; contra seis solo hay un argumento físico. Subió a candidato el 27 de diciembre por un equilibrio resuelto y materia sin nada de más en el mismo punto: un conjunto de 35 campos donde los términos largos pesan poco. Con el Higgs ligero por simetría nunca da masa a las tres familias; ajustándolo a mano, sí."
   },
   {
@@ -29893,6 +30041,46 @@
    "a": "unafamilia",
    "b": "a2c",
    "label": "la misma red derecha"
+  },
+  {
+   "a": "tresobservado",
+   "b": "leydossextos",
+   "label": "cierra el mismo argumento por los tercios"
+  },
+  {
+   "a": "tresobservado",
+   "b": "leycuatro",
+   "label": "el contraejemplo"
+  },
+  {
+   "a": "tresobservado",
+   "b": "leytres",
+   "label": "el tercio sigue puesto a mano"
+  },
+  {
+   "a": "dostresuno",
+   "b": "tresobservado",
+   "label": "otra coincidencia de treses"
+  },
+  {
+   "a": "cerrariguales",
+   "b": "leyescritura",
+   "label": "el orden cambia al reescribir"
+  },
+  {
+   "a": "cerrariguales",
+   "b": "leytres",
+   "label": "lo que deja un tercio en las masas"
+  },
+  {
+   "a": "m1tumba",
+   "b": "higgsproton",
+   "label": "qué se vería en ese hueco"
+  },
+  {
+   "a": "m1tumba",
+   "b": "leypalabras",
+   "label": "una dimensión de gravedad las tumba juntas"
   }
  ]
 }

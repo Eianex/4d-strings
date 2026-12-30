@@ -10062,3 +10062,160 @@ def test_r13740_r13870_integration_85():
     down = (sum(light["Q"]) + sum(light["d"]) + 3 * hd - 3) % 3
     lepton = (sum(light["L"]) + sum(light["e"]) + 3 * hd - 3) % 3
     assert (down, lepton) == (2, 0) and (1 + down - lepton - hu - hd) % 3 == 0
+
+
+def test_r13720_r14048_integration_86():
+    """Integration 86: small exact counts redone by hand, plus stored outputs of seven reports."""
+    import itertools
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def load(name):
+        return json.loads((data / f"{name}.json").read_text())
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-needs3: the current (colour, weak, Y) at level 1 has whole weight; k_Y = 5/3 + 4 (n - 1)
+    for n in range(1, 5):
+        k_y = Fr(5, 3) + 4 * (n - 1)
+        assert Fr(1, 3) + Fr(1, 4) + k_y / 4 == n
+    assert Fr(2, 3) + Fr(1, 2) + Fr(17, 6) == 4 and 2 * Fr(17, 6) == Fr(17, 3)
+    for y, weak, triality in ((Fr(1, 6), 1, 1), (Fr(-2, 3), 0, -1), (Fr(1, 3), 0, -1),
+                              (Fr(-1, 2), 1, 0), (1, 0, 0), (Fr(1, 2), 1, 0)):
+        assert (y + Fr(weak, 2) + Fr(triality, 3)).denominator == 1
+    assert all(2**r % 3 for r in range(12))  # a power of two never loses the triality
+    for angles, start in (((0, 4, 4), 0), ((0, 2, 2), Fr(-1, 4)), ((2, 2, 4), 0),
+                          ((1, 2, 3), Fr(-1, 8)), ((1, 3, 4), 0)):
+        assert Fr(-1, 2) + Fr(sum(angles), 16) == start != Fr(-1, 6)
+    lists = text("core_needs3")
+    seen = 0
+    for name, strings in (("D6-4", 141), ("A33-4", 79), ("D411-4", 208), ("A33-8", 31)):
+        line = next(x for x in lists.splitlines() if x.startswith(f"{name}: strings {strings};"))
+        assert f"{{'none': {strings}}}" in line
+        sizes = [int(x.split(":")[0]) for x in line.split("{")[1].split("}")[0].split(", ")]
+        assert all(x & (x - 1) == 0 for x in sizes)
+        seen += strings
+    assert seen == 459
+    loose = (("E6-3: strings 20", 2), ("A222-3: strings 20", 15), ("E6-6: strings 1137", 24))
+    for name, bad in loose:
+        line = next(x for x in lists.splitlines() if x.startswith(name))
+        assert f"'some colour without left triality': {bad}" in line
+
+    # core-origin31: 4 = 1 + 3 on both sides; the nine turns with one supercharge
+    half = Fr(1, 2)
+    signs = [s for s in itertools.product((half, -half), repeat=3) if s.count(-half) % 2 == 0]
+    assert sorted(sum(s) for s in signs) == [-half] * 3 + [3 * half]
+    assert all(q == Fr(-3, 2) * b for q, b in ((3 * half, -1), (-half, Fr(1, 3))))
+    turns = [(1, 1, 3), (1, 1, 4), (1, 1, 6), (1, 2, 6), (1, 2, 7), (1, 2, 8), (1, 3, 8),
+             (1, 4, 12), (1, 5, 12)]
+    spin = [Fr(x, 2) for x in range(-5, 6, 2)]
+    opposite = 0
+    for a, b, n in turns:
+        turn = [Fr(a, n), Fr(b, n), Fr(-a - b, n)]
+        inner = sum(Fr(-1, 8) + min(abs(t), 1 - abs(t)) / 2 for t in turn)
+        assert inner != Fr(-1, 8)
+        opposite += inner == Fr(1, 8)
+        for k in range(1, n):
+            v = [k * t - (k * t).__floor__() for t in turn]
+            v[2] -= sum(v)  # the same turn with total zero
+            if any(t.denominator == 1 for t in v):
+                continue
+            zero = sum((t % 1) * (1 - t % 1) for t in v) / 2 - half
+            found = {(h, sum(r)) for h in (half, -half) for r in itertools.product(spin, repeat=3)
+                     if (h + sum(r)).denominator == 1 and (h + sum(r)) % 2 == 0
+                     and h * h + sum((x + t) ** 2 for x, t in zip(r, v, strict=True)) == -2 * zero}
+            assert found and {q for h, q in found if h > 0} <= {-half}
+            assert {q for h, q in found if h < 0} <= {half}
+    assert opposite == 5
+    planes = text("core_origin31")
+    assert "neutral and extra ones included: {'-1': 132}" in planes
+    assert "one supercharge |q| = 1/2 9388 3846" in planes and "stored |q| = 3/2 956 0" in planes
+
+    # core-recheck: reading counts and force misses
+    c = load("core_recheck")
+    parity, triality = (c["M60 symmetries"][k] for k in ("parity", "triality"))
+    for table, whole, true, old in ((parity, 1440, 130, 302), (triality, 500, 100, 83)):
+        rows = {k: v for k, v in table.items() if k.startswith("level")}
+        assert sum(rows.values()) == whole
+        assert sum(v for k, v in rows.items() if k.endswith("exact yes")) == true
+        assert sum(v for k, v in rows.items() if k.startswith("level yes")) == old
+        assert all(("flat yes" in k) == ("exact yes" in k) for k in rows)
+    for name, factor, want in (("M1 at P1", "3", [0.06, 0.15]), ("M1 at P2", "3", [0, 0]),
+                               ("M1 at P1", "1", [1.19, 1.31]),
+                               ("M62, repaired", "3", [0.53, 1.62]),
+                               ("M56, 28 values", "3", [4.23, 4.23]),
+                               ("M1, 35 values", "3", [1.89, 2.22])):
+        assert c["forces"][f"{name} | 1e+08"][factor]["new"] == want
+    for row in c["forces"].values():
+        assert all(x["new"][i] <= x["old"][i] + 0.011 for x in row.values() for i in (0, 1))
+    need = {k: (min(v), max(v)) for k, v in c["factor"].items()}
+    assert need["M1 at P1"] == (1.81, 2.07) and need["M1 at P2"] == (1.25, 1.49)
+    assert round(need["M61, 40 values"][1], 1) == 3.9
+
+    # core-review6: weight 14 of a sum with D/2 + 1 forces; forms without the pole; D = 8 unbalanced
+    def forms(weight):  # dimension of the modular forms of that weight, for eta^24 taken out
+        w = weight - 12
+        return 0 if w < 0 or w == 2 else w // 12 + (w % 12 != 2)
+
+    for dim in (2, 4, 6, 8, 10):
+        assert (26 - dim) // 2 + dim // 2 + 1 == 14
+    assert (forms(14), forms(12)) == (0, 1)
+    assert {(a, b): Fr(12 * a, 2 * a - b) for a, b in ((1, 0), (1, 1), (2, 1))} == {
+        (1, 0): 6, (1, 1): 12, (2, 1): 8}
+    second = text("core_review6")
+    assert "leave W as it is, modulo gauge: group trivial" in second
+    assert "turn W as a whole, modulo gauge: group {3: 1}" in second
+
+    # core-onehiggs: balances and the orders at which the equations of M45 are born
+    h = load("core_onehiggs")
+    key = "balance [U(1) left, hidden left, balance]: number of sets"
+    best = {k: max((json.loads(x.lower())[2] for x in v if x.startswith("[0, False")), default=None)
+            for k, v in h[key].items()}
+    assert (best["390"], best["438"], best["159"]) == (6, 6, -2)
+    born = h["M45: fields of the first product of each equation"]
+    assert (len(born["82"]), len(born["98"])) == (35, 35) and sum(x >= 18 for x in born["98"]) == 2
+    zeros = h["390 set 174, zeros to seven fields"]
+    assert zeros["starts"] == 62 and max(zeros["neutral masses of 47"]) == 30
+
+    # core-protonmix and core-kills: floors, ceiling, gluino life
+    p = load("core_protonmix")
+    top = p["ceiling, log10 m_S"]["gauginos at 3 TeV"]
+    assert abs(10 ** top["central"] / 1e8 - 1) < 0.05
+    assert abs(10 ** top["tan beta 1.5"] / 1.5e7 - 1) < 0.05
+    for point, full, own in (("P1+0.05", 1.6e8, 1.5e7), ("P2+0.2,56=0.01", 1.2e8, 1.4e7)):
+        assert p["scan"][point]["1"]["both"]["floor, GeV: 5, 50, 95 per cent"][1] == full
+        assert p["classes"][point]["0.5"]["floor"][1] == own < 10 ** top["central"] < full
+        assert 10 ** top["tan beta 1.5"] < 1.1 * own  # no window at tan beta 1.5
+
+    def life(m_s, gluino):  # seconds; hep-ph/0506214 with N = 0.7
+        return 4 / 0.7 * (m_s / 1e9) ** 4 / gluino**5
+
+    assert abs(life(1.5e7, 3) / 1.2e-9 - 1) < 0.05 and abs(life(1e8, 3) / 2.4e-6 - 1) < 0.05
+    closes = "falls to 1.5e+07: alpha_3 0.1171: 174.45 GeV alpha_3 0.118: 174.75 GeV"
+    assert closes in text("core_kills")
+
+    # core-allways: orders without a repeated prime, the two ceilings, and the parity of the three
+    ways = text("core_allways")
+    for order, psi, families in ((2, 3, 2), (6, 12, 4), (8, 12, 4), (9, 12, 4)):
+        joined = "ALL" if order in (2, 6) else ""
+        row = next(x for x in ways.splitlines() if x.split("|")[0].strip() == str(order))
+        cells = [x.strip() for x in row.split("|")]
+        assert cells[1:3] == [str(psi), str(families)] and cells[3].endswith("ALL") == bool(joined)
+        assert cells[4:] == [str(Fr(24, psi)), str(Fr(24 * families, psi))]
+    counts = {}
+    for row in ways.split("== masses")[1].strip().splitlines():
+        name, body = row.split(" | ", 1)
+        for piece in body.split("; "):
+            n, size = int(piece.split()[0]), int(piece.split("= ")[1].split(",")[0])
+            counts[name] = counts.get(name, 0) + n
+            threes = 0
+            while size % 3 == 0:
+                size, threes = size // 3, threes + 1
+            assert round(size**0.5) ** 2 == size  # three (or one) times a square
+            if name in ("E6-3", "A222-3", "E6-6"):
+                assert threes % 2 == 1
+            else:
+                assert threes == 0 == size & (size - 1)
+    assert sum(counts.values()) == 1177 + 459

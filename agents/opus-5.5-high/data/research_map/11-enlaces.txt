@@ -717,3 +717,11 @@
 ~x551p104|x551p1p2|parte de esos dos puntos
 ~x551p104|higgsproton|caben, con poco margen
 ~unafamilia|a2c|la misma red derecha
+~tresobservado|leydossextos|cierra el mismo argumento por los tercios
+~tresobservado|leycuatro|el contraejemplo
+~tresobservado|leytres|el tercio sigue puesto a mano
+~dostresuno|tresobservado|otra coincidencia de treses
+~cerrariguales|leyescritura|el orden cambia al reescribir
+~cerrariguales|leytres|lo que deja un tercio en las masas
+~m1tumba|higgsproton|qué se vería en ese hueco
+~m1tumba|leypalabras|una dimensión de gravedad las tumba juntas

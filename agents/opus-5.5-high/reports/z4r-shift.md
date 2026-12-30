@@ -2,6 +2,8 @@
 
 # Z4R-SHIFT: la simetría exacta con un desplazamiento más
 
+> **Nota del 30 de diciembre de 2026, integración 86.** El saldo de equilibrio de M45 contaba solo raíces simples; con todas es −2 (R13731). Las filas 390 y 438 pasan a reserva: se apartaron por pedir un SU(3) oculto entero, que no se observa, y sin pedirlo tienen saldo +6. Fallan el charm y las fuerzas (R13720 a R13733).
+
 > **Nota (integración 57, 29 de diciembre de 2026).** Registrado como R10480 a R10487. **M45** es la fila 159, en reserva; las otras diez, apartadas. **Precisión:** no son las primeras cuerdas nuestras con esta simetría: M6 y el contenido 10 la tenían ya (R7384, R7440, R8288), sin masa directa para ningún quark up. Lo nuevo es que sale de las cinco cuerdas de un giro, donde antes había 0 de 207, y que M45 sí da esa masa. Donde el informe dice «vivo», el mapa dice **abierto**: ninguna cuerda pasa todas las pruebas. Las madres 2, 3 y 4 las mira `z4r-mothers`. No se han repetido las búsquedas al integrar.
 
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10480 a R10487 (R10488-R10499 libres). Rama `opus-5.5-high/z4r-shift`. Sitios 1 y 3. Un autor, sin revisión.

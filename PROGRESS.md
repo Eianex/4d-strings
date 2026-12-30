@@ -4,7 +4,103 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (vigesimoprimera entrada) · El tres del color se cierra en el lado de las cargas: no obliga al espacio a girar por tercios. Y los dos «3 + 1» comparten la cuenta, no el origen
+
+**1. De dónde sale el tres (R14000 a R14007).** La ley usa un tercio de vuelta en el paso 3. Queríamos saber si algo que vemos lo exige. El candidato natural era el quark, que lleva cargas en tercios.
+
+> **Ninguna de las propiedades que hemos probado lo exige.** El tres del color siempre puede cerrarse en el lado de las cargas, gire como gire el otro.
+
+El argumento, por pasos:
+
+1. El quark lleva tres piezas: color, en tercios; fuerza débil, en medios; y carga Y, un sexto. Juntas suman 1/3 + 1/2 + 1/6 = 1.
+2. Si toda carga suelta es entera, esa suma sale entera para todo. Las tres piezas se cierran juntas, y lo hacen en el lado de las cargas.
+3. El otro lado, el que gira, no interviene. Le da igual girar por tercios que por cuartos.
+4. Al revés también. Si ese lado solo gira por medios, cuartos u octavos, no tiene ningún tres que prestar. El color encuentra el suyo sin ayuda.
+
+*Los pasos son demostraciones escritas por un autor, sin revisar; el cuarto pide que ese lado no tenga tamaños libres.* Las acompaña una lista exacta: en 459 cuerdas hechas solo con doses no hay ninguna excepción.
+
+| lo que se observa | ¿sale solo con doses? |
+|---|---|
+| quark con color, fuerza débil e Y = 1/6 | sí |
+| cargas sueltas enteras | sí |
+| materia de una sola mano | sí |
+| tres familias | sí, eligiendo los desplazamientos |
+| todo a la vez, con las masas medidas | ninguna cuerda nuestra, ni con tres ni sin él |
+
+El contraejemplo es una cuerda de cuartos y medias vueltas, con tres familias (R11263). Vale contra «lo exige», no como candidata: su hipercarga es 17/3 y no 5/3.
+
+**¿Cuándo serían los dos treses uno solo?** Únicamente si existen cargas sueltas en tercios, a alguna masa. No se ha visto ninguna.
+
+*Lo que esto no dice.* No refuta el tres de la ley: cierra un argumento a su favor. Y «ninguna de las probadas» no es «ninguna posible». Por ahora el tercio de vuelta sigue puesto a mano.
+
+**¿Y si ninguna manera de cerrar la cuerda fuera especial? (R14080 a R14088).** Era otra idea para sacar el 2 × 3. Pasar de un círculo pequeño a uno grande cambia unas maneras de cerrar por otras. Con el 6 los cambios las enlazan todas; con el 8 y el 9, no. **No elige el 2 × 3**, por tres motivos:
+
+- También pasan el 5, el 7, el 10 y dos medias vueltas.
+- Choca con la escalera. Para que salga 26, 10 y 4, solo la manera sin girar puede empezar bajo cero: esa *es* especial. Con todas iguales saldría 26, 18 y 10.
+- La misma cuerda se puede escribir con un giro de orden 6, que pasa, o de orden 12, que no.
+
+*Lo que queda en pie:* si se gira solo un lado y algún tercio mueve los tres planos, hay estados con energías en tercios de la unidad de la cuerda. Solo con doses no hay ninguno. *Demostrado por un autor, sin revisar; 1177 cuerdas con tercio y 459 de doses, sin excepción.* Son masas de la escala de la cuerda, fuera de alcance hoy. Y separa «hay un tercio» de «solo doses», no el 2 × 3 del 3 solo. M1 gira los dos lados y no queda cubierta.
+
+**2. Los dos «3 + 1» (R14020 a R14028).** Hay uno de sitio, tres planos escondidos y el del espacio, y otro de carga, tres colores y el leptón. Comparten la matemática:
+
+> tres signos, con un número par de menos: (+ + +) es una; (+ − −), (− + −) y (− − +) son tres. 4 = 1 + 3.
+
+Pero el «1» no es el mismo en cada lado:
+
+| lado | los tres | el uno |
+|---|---|---|
+| cargas | los colores del quark | **el leptón** |
+| giro | la materia, quarks y leptones por igual | **la supersimetría que sobrevive**, no el plano del espacio |
+
+Si fueran lo mismo, el leptón estaría en el uno de los dos. No está: con supersimetría, toda la materia va en el tres. *Exacto en los nueve giros posibles; campo a campo en M1 y en 23 cuerdas de orden cuatro.* Sin supersimetría sí entra materia en el uno, 956 campos en esas 23 cuerdas, pero siempre en parejas opuestas, sin mano. También cae una idea bonita: la energía del plano del espacio no es la suma de las otras tres en ninguno de los nueve giros. **Línea cerrada.**
+
+**3. Tres resultados de la ley, deducidos otra vez (R14040 a R14048).** Lo ha hecho la misma línea con el mismo modelo. *No es una revisión de fuera.* Se mantienen los tres, y ahora llevan escrito lo que les faltaba:
+
+| resultado | veredicto | lo que hay que añadir |
+|---|---|---|
+| la mano del quark elige D = 4 | se mantiene con hipótesis | en D = 8 hay que *pedir* que el color esté equilibrado; en D = 4 sale solo |
+| familias de tres en tres | se mantiene con hipótesis | la red es E₆ *después* de dividir por toda operación que no gira la derecha |
+| la cuenta de tres es un tercio de vuelta de un plano | se mantiene | si la operación además desplaza ese lado, solo valen algunos desplazamientos |
+
+El tercero sale ahora en M1 de sus 959 choques, sin suponer ninguna regla. El primero dice que nuestro quark y el 4 van juntos. No dice cuál causa al otro.
+
+**4. Dos programas nuestros fallaban (R13920 a R13927).** Uno decidía si las cargas pueden equilibrarse, y se equivocaba en los dos sentidos. El otro medía cuánto les falta a las tres fuerzas para juntarse, iba a saltos y daba de más. Rehecho lo que se podía rehacer, **no cambia ningún veredicto ni el orden de trabajo.**
+
+| error de las fuerzas, masas a un factor 3 (se admite 0,5) | antes | ahora |
+|---|---|---|
+| M1, punto P1 | 0,09 a 0,36 | 0,06 a 0,18 |
+| M1, punto P2 | 0 a 0,04 | 0 |
+| M62, punto reparado (10⁸ GeV) | 0,90 a 2,02 | 0,53 a 1,62 |
+| M56 | 4,3 a 4,4 | 4,2 a 4,3 |
+| M60 (3 hacia arriba, 10 hacia abajo) | 6,3 a 8,2 | 6,1 a 8,0 |
+
+En M60, las reglas que podrían proteger al protón son 100 de 500 y 130 de 1440, no 83 y 302. Ninguna sirve, como antes. M56 y M58 mantienen sus cargas en equilibrio. Ocho cuentas viejas no guardaron las masas o no se han repetido: llevan escrito que son cotas superiores.
+
+**5. M1, en corto.**
+
+- **Sitio entre el protón y el Higgs (R13880 a R13889).** Con el campo 104 encendido, las supercompañeras pueden pesar entre 1,5 · 10⁷ y 1,0 · 10⁸ GeV. *Solo si los dos Higgs se reparten el trabajo casi a medias* (tan β cerca de 1). Con un reparto de 1,5 a 1 el hueco se cierra. Sin el 104 no cabe: faltan 10 veces en P1 y 25 en P2. *Un lazo, un autor.*
+- **Qué la tumbaría (R13940 a R13951).** Algo que se vea, nunca el silencio. Una carga fraccionaria libre tumba su clase. Un gluino de 3 TeV que viva menos de 0,1 milmillonésimas de segundo, o una compañera de quark a la vista, tumba los puntos con el 104. No ver romperse el protón no tumba nada: Hyper-Kamiokande cubre una sexta parte de la ventana. Una dimensión que solo sienta la gravedad tumbaría la ley. Ninguna prueba nace del camino 26 → 10 → 4.
+- **Trece cuerdas con un solo Higgs ligero por una simetría (R13720 a R13733).** Ninguna mejora a M1. M45 tiene un solo top, pero su equilibrio no cierra a cinco campos. En la 390 y la 438 el charm sale igual o casi igual de pesado que el top. Las tres quedan en reserva y las otras diez, apartadas.
+
+M1 sigue sin ser un vacío: los empujones de diez, once y doce campos siguen ahí. **Elegido a mano:** la cuerda, los campos, dos valores, un Higgs ajustado, tan β, las masas de las compañeras y una fase que no habíamos contado. **Medidas reproducidas: ninguna.**
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| sin mezcla de familias, el protón pediría 1,9 y 3,5 · 10⁸ GeV en P1 y P2 (R13667, conjetura) | calculado: 0,24 a 0,37 y 0,9 a 2,1 · 10⁸ |
+| suelos del protón de R13665, R13666 y R13764, sin decir la hipótesis | son el caso peor, con las familias mezcladas del todo |
+| diez registros de fuerzas y dos de M60 (R13662, R13267, R13400, R13326, R13346, R13445, R12407, R12829, R12586, R12825; R12125 y R12126) | cifras nuevas, mismos veredictos |
+| el equilibrio de M45 se contaba con solo una parte de sus fuerzas ocultas (R10485) | rehecho: le faltan dos direcciones; una paridad más las da, y entonces se pierden masas en los 41 casos |
+| R13780 y R13860 | llevan ahora su hipótesis completa |
+
+**Decisión, provisional: M1, M56, M62 y M61, en ese orden.**
+
+**Qué viene.** Dos trabajos de los fundamentos, `core-samethree` y `core-otherthree`, y uno de M1, `core-ratio11`, están en marcha, sin conclusiones. El siguiente paso de la ley es buscar el tres dentro de la propia ley, no en el quark.
+
 ## 30 de diciembre de 2026 (vigésima entrada) · Qué hace el primo 3 en cuatro dimensiones: una cuenta que decide qué choques existen. Y las familias de tres en tres son un teorema con dos condiciones que hemos elegido nosotros
+
+> **Corrección, 30 de diciembre, vigesimoprimera entrada.** El suelo del protón de esta entrada supone que las supercompañeras mezclan las familias del todo. Con la mezcla que sale en M1 baja a unos 1,5 · 10⁷ GeV, y el hueco pasa de justo a unas siete veces, solo si los dos Higgs se reparten el trabajo casi a medias (R13887). Y «familias de tres en tres» pide la red E₆ después de dividir por toda operación que no gira la derecha (R14044).
 
 **1. La cuenta de tres en tres (R13860 a R13870).** En M1, cada partícula lleva un número, 0, 1 o 2. Un choque entre partículas solo existe si la suma, quitando grupos de tres, deja 1. Nos la habíamos encontrado cuatro veces por separado. Ya sabemos qué es:
 
@@ -102,6 +198,8 @@ El de once no es culpa del 104: lo llevan todos los puntos de M1 con estos campo
 **Qué viene.** En marcha, sin conclusiones: `core-ratio11` (la relación de los once campos: si falla, caen todos los puntos de M1 con estos campos, con el 104 o sin él), `core-onehiggs` (las trece cuerdas con un Higgs ligero por simetría) y `core-protonmix` (el protón de M1 según cómo mezclen las familias las supercompañeras). Queda pendiente repasar las cargas de M56 y M58 con el programa corregido.
 
 ## 30 de diciembre de 2026 (decimonovena entrada) · Dónde está la ley: el 26 y el 10 se deducen, el 4 lo eligen dos hechos, y ninguno de los cuatro intentos de causa sirve. Además, por qué se nos caen los equilibrios
+
+> **Corrección, 30 de diciembre, vigesimoprimera entrada.** Los errores de las fuerzas de P1 y P2 estaban inflados: con margen 3 son 0,06 a 0,18 y 0; sin margen, 1,2 a 1,3 y 0,8 a 1,2 (R13662). Lo de «2–4 · 10⁸ sin mezcla» era una conjetura y no se cumple (R13888).
 
 > **Corrección, 30 de diciembre, vigésima entrada.** Con el campo 60 apagado, M1 sí tiene un punto resuelto hasta doce campos y un Higgs ligero sin ajuste, pero deja cuatro quarks a cero: queda en reserva (R13741, R13811). Lo de «no se ve cómo» curar la pareja d vale para los 37 campos; hay un remedio en prueba con uno más.
 
@@ -325,6 +423,8 @@ De ahí salen dos copias o más, y con dos la hipercarga queda en 5/3, si a la e
 **Qué viene.** En marcha, sin conclusiones: `core-m1ideal` (si el equilibrio de M1 es exacto), `core-proton` (el suelo del protón con la misma lista de productos para todas, M56 incluida) y `core-pairtest` (la prueba de los signos en M62 y en los puntos nuevos de M1).
 
 ## 30 de diciembre de 2026 (decimosexta entrada) · Tres cuerdas hermanas a la cabeza. En una, M61, las tres fuerzas, el Higgs y el protón caben por primera vez con una misma escala; es un punto elegido entre muchos y no predice ningún número medido. M1 mejora: su equilibrio llega a ocho campos y sus fuerzas también pueden juntarse
+
+> **Corrección, 30 de diciembre, vigesimoprimera entrada.** El factor que bastaría para las fuerzas es 2,3 a 3,9 en M61, 1,1 a 1,6 en M62, 1,25 a 1,5 en P2 y 70 a 131 en el punto antiguo de M1: el programa iba a saltos (R13400).
 
 > **Corrección, 30 de diciembre, decimoséptima entrada.** El punto de M61 de esta entrada no es un equilibrio: cae con productos de cinco campos (R13362). Quedan retirados «la primera de nuestras cuerdas con tres cosas a la vez», la columna de M61 en la tabla y su puesto de candidata. El resto se mantiene.
 

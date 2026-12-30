@@ -5,6 +5,8 @@
 
 # core-review9: el ocho y el número entero (revisión de R8399, de Astra)
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14340 a R14343. Programa repetido, misma salida. R8399 es de Astra; aún no está en nuestro registro.
+
 ## Para el propietario
 
 **La cuenta, por pasos.** Cuando la cuerda se cierra después de aplicar la operación, hay un número de estados de energía mínima. Ese número tiene que ser entero, porque cuenta estados. Es un producto de dos partes:

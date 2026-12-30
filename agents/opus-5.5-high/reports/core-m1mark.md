@@ -5,6 +5,8 @@
 
 # core-m1mark: ¿lleva M1 la marca del tercer paso?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14360 a R14368. `core_m1mark.py` repetido, misma salida; las lecturas de `core_filter70.py`, no.
+
 ## Una página para el propietario
 
 **Veredicto: solo en parte.** La materia de M1 sí distingue materia de antimateria contando de tres en tres. Pero no con *una* cuenta, ni con una regla nueva, y hoy no queda nada de ella.

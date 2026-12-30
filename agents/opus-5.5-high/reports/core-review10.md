@@ -5,6 +5,8 @@
 
 # core-review10: la cota, rehecha desde cero
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14420 a R14426. Programa repetido, misma salida.
+
 ## Para el propietario
 
 **La idea.** El vacío de la cuerda tiene energía −1. Cada dirección grande gasta 1/24 de esa energía en cada manera de cerrar la cuerda. Lo que se gasta no puede pasar de lo que hay.

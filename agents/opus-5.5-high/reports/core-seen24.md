@@ -7,6 +7,8 @@
 
 # core-seen24: ¿se ve el 24 desde nuestras cuatro dimensiones?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14320 a R14329. Programa repetido, misma salida. La hipótesis «un lado sin espín propio» sobra si cada lado gira y se empuja punto a punto (R14463). El siguiente paso está hecho en `core-spinrule` y `core-review11`: 2h + k = 2 necesita además el gravitón.
+
 ## Una página para el propietario
 
 **Las dos piezas.** El *axión* es el cuarto compañero del gravitón: un ángulo en cada punto del espacio. Su *línea* es una cuerda: al dar una vuelta alrededor de ella, el ángulo da una vuelta entera.

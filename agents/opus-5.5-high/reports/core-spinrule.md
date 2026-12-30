@@ -7,6 +7,8 @@
 
 # core-spinrule: 24, 12, 1 y 1/2 a partir de la gravedad
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14380 a R14391, **con las correcciones de `core-review11`** (R14460 a R14468). (1) «2 × coste + espín propio = 2» no sale de la relatividad sola: la regla es 2a + k + κ = 2, y el gravitón obliga a κ = 0. (2) La cota es s² ≤ k (2 − k − κ). (3) Sin gravitón, en D = 4 queda una región, 2a + k ≤ 2, no una línea. (4) La sección 5 tenía un hueco, visto por Astra, cerrado en R14465 y R14466. (5) c_L − c_R = 12 (k_R − k_L) vale con κ = 0 en los dos lados. (6) Al veredicto le falta decir «giros y empujones locales». La lista de dos lados se mantiene.
+
 ## Una página para el propietario
 
 **La pregunta.** Hasta ahora poníamos a mano que un lado de la cuerda lleva pareja de espín y el otro no. ¿Hace falta?

@@ -5,6 +5,8 @@
 
 # core-mattercost: lo que cuesta la materia
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14440 a R14447. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **La regla.** Toda partícula sin masa gasta 1/2 en el lado con espín. Una unidad de una carga cuesta 1 ÷ (2 × nivel). El *nivel* dice cuántos planos llevan esa carga a la vez.

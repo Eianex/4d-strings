@@ -2,6 +2,8 @@
 
 # core-nosusy: qué queda de la ley 26 → 10 → 4 sin supersimetría en el espacio
 
+> **Nota del 30 de diciembre de 2026, integración 89.** **PRECISIÓN a R10909:** sin supersimetría en el espacio, los escalares pueden no pagar 1/6, pero quarks y leptones de una sola mano sí, si los giros de cada operación suman vueltas enteras (R14441).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R10900 a R10915, solo propuestas. Rama `opus-5.5-high/core-nosusy`. Un autor, sin revisar. Programa: [core_nosusy.py](../scripts/core_nosusy.py), menos de un minuto; salida en [core_nosusy.txt](../data/core_nosusy.txt).
 
 ## 1. En una página

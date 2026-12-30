@@ -1,5 +1,7 @@
 # core-planefam: ¿son las tres familias los tres planos internos?
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14400 a R14409. Programa repetido, misma salida.
+
 - **Eslabón de la ley:** qué camino toma el tercer paso, un tercio de vuelta o dos medias vueltas. **Decisión en 4D que cambia:** ninguna frase nueva entra en la ley; los dos caminos siguen abiertos.
 - **Impuesto:** dos medias vueltas, y que todas las clases den familias (o que nada distinga los planos), y que el número sea el menor.
 - **Deducido:** con eso, una familia por plano y tres en total. Sin eso, también sale 2 + 1 + 0.

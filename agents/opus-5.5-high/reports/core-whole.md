@@ -5,6 +5,8 @@
 
 # core-whole: la ley entera, de la gravedad al 4
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14500 a R14508. A mano, sin programa. **LA CADENA NO ESTÁ CERRADA:** Astra (suyo) da por buena la parte de anomalías, pero en 2.2.1 «cuesta 1/2, luego es un fermión libre» no está justificado. R14501 queda como conjetura y el veredicto R14500, como cadena con una junta abierta. La frase necesita además el color equilibrado, solo 3 y 3̄ con mano, y la débil sin romper sin contar parejas espejo. Se trabaja en `core-joints`.
+
 ## Una página para el propietario
 
 **Las palabras.** Una cuerda cerrada tiene dos lados. *Coste*: lo que gasta su primera vibración. *Contenido*: cuántas vibraciones caben. *Mano*: zurdo o diestro.

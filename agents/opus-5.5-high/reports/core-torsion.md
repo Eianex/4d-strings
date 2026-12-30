@@ -5,6 +5,8 @@
 
 # core-torsion: qué tienen en común todas las cuerdas con un lado que gira
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14300 a R14305. Programa repetido, misma salida.
+
 ## 1. Primera página
 
 **Paso 1. Juntar cuerdas.** Dos cuerdas son «la misma salvo cambio continuo» si se puede pasar de una a otra moviendo poco a poco los números de su superficie, sin perder la supersimetría de la superficie. Al quitar lo que se puede cambiar así, quedan montones. Cada D tiene su lista de montones.

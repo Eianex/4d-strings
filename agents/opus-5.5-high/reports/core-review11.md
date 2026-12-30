@@ -7,6 +7,8 @@
 
 # core-review11: lectura hostil de «24 y 12 salen de la gravedad»
 
+> **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14460 a R14468. Programa repetido; su salida, que no estaba guardada, queda en [core_review11.txt](../data/core_review11.txt).
+
 ## Una página para el propietario
 
 **Veredicto.** *La lista corta aguanta con hipótesis.* He intentado romperla con una cuenta propia, escrita antes de leer la original. Se rompió un paso intermedio, no el final.

@@ -1,0 +1,41 @@
+== left
+anomalous direction (sum of the charges of the fermions): [18.0, -18.0, -18.0, -18.0, -18.0, -18.0, 54.0, -54.0, 0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0, -0.0]
+reading 0: neutral scalars 168 (fields and conjugates); charges that commute with our forces and that none of them feels: 1
+   charge [0, 0, 1, -1, -1, 1, 0, 0, 2, 2, 2, 2, -2, -2, -4, -4] ; anomaly (sum, sum of cubes, with colour, with weak, with Y^2): [0.0, 0.0, 0.0, 0.0, 0.0]
+     net copies by this charge (weights of one state, bigger representations included): {'Q': {'-2': 3}, 'u': {'3': 3}, 'd': {'1': 3}, 'L': {'-4': -3, '1': 6}, 'e': {'-2': 6, '3': -3}}
+     scalar states that feel it: {('colour weight 0, electric charge 1', 0): 24, ('colour weight 0, electric charge -1', 0): 24, ('colour weight 0, electric charge 0', 0): 42, ('colour weight not 0', 0): 36, ('colour weight 0, electric charge 0', 2): 27, ('colour weight 0, electric charge -1', 2): 18, ('colour weight 0, electric charge 1', 4): 18, ('colour weight 0, electric charge 0', 4): 27, ('colour weight 0, electric charge 1', 2): 18, ('colour weight 0, electric charge -1', 4): 18}
+     of them without colour weight and electric charge: Counter({(0, (np.float64(1.0),), (0, 0, 1, -3)): 21, (0, (np.float64(-1.0),), (0, 0, -1, 3)): 21, (2, (np.float64(1.0),), (0, 0, 1, -3)): 2, (4, (np.float64(-1.0),), (0, 0, -1, 3)): 2, (2, (np.float64(-1.0),), (0, 0, -1, 3)): 1, (4, (np.float64(1.0),), (0, 0, 1, -3)): 1})
+reading 1: neutral scalars 168 (fields and conjugates); charges that commute with our forces and that none of them feels: 1
+   charge [1, 1, 1, -1, 0, 0, 0, 0, 2, 2, 2, 2, -2, -2, -4, -4] ; anomaly (sum, sum of cubes, with colour, with weak, with Y^2): [0.0, 0.0, 0.0, 0.0, 0.0]
+     net copies by this charge (weights of one state, bigger representations included): {'Q': {'2': 3}, 'u': {'-3': 3}, 'd': {'-1': 3}, 'L': {'-1': 6, '4': -3}, 'e': {'-3': -3, '2': 6}}
+     scalar states that feel it: {('colour weight 0, electric charge 1', 0): 24, ('colour weight 0, electric charge 0', 0): 42, ('colour weight 0, electric charge -1', 0): 24, ('colour weight not 0', 0): 36, ('colour weight 0, electric charge 1', 2): 18, ('colour weight 0, electric charge 0', 2): 27, ('colour weight 0, electric charge -1', 4): 18, ('colour weight 0, electric charge 0', 4): 27, ('colour weight 0, electric charge -1', 2): 18, ('colour weight 0, electric charge 1', 4): 18}
+     of them without colour weight and electric charge: Counter({(0, (np.float64(-1.0),), (0, 0, 1, -3)): 21, (0, (np.float64(1.0),), (0, 0, -1, 3)): 21, (2, (np.float64(-1.0),), (0, 0, 1, -3)): 2, (4, (np.float64(1.0),), (0, 0, -1, 3)): 2, (2, (np.float64(1.0),), (0, 0, -1, 3)): 1, (4, (np.float64(-1.0),), (0, 0, 1, -3)): 1})
+reading 2: neutral scalars 168 (fields and conjugates); charges that commute with our forces and that none of them feels: 1
+   charge [1, 0, 0, 1, -1, 1, 0, 0, -2, -2, -2, -2, 2, 2, 4, 4] ; anomaly (sum, sum of cubes, with colour, with weak, with Y^2): [-0.0, -0.0, -0.0, -0.0, -0.0]
+     net copies by this charge (weights of one state, bigger representations included): {'Q': {'2': 3}, 'u': {'-3': 3}, 'd': {'-1': 3}, 'L': {'-1': 6, '4': -3}, 'e': {'-3': -3, '2': 6}}
+     scalar states that feel it: {('colour weight 0, electric charge 1', 0): 24, ('colour weight 0, electric charge 0', 0): 42, ('colour weight 0, electric charge -1', 0): 24, ('colour weight not 0', 0): 36, ('colour weight 0, electric charge 0', 2): 27, ('colour weight 0, electric charge -1', 2): 18, ('colour weight 0, electric charge 1', 4): 18, ('colour weight 0, electric charge 0', 4): 27, ('colour weight 0, electric charge 1', 2): 18, ('colour weight 0, electric charge -1', 4): 18}
+     of them without colour weight and electric charge: Counter({(0, (np.float64(1.0),), (0, 0, -1, 3)): 21, (0, (np.float64(-1.0),), (0, 0, 1, -3)): 21, (2, (np.float64(-1.0),), (0, 0, 1, -3)): 2, (4, (np.float64(1.0),), (0, 0, -1, 3)): 2, (2, (np.float64(1.0),), (0, 0, -1, 3)): 1, (4, (np.float64(-1.0),), (0, 0, 1, -3)): 1})
+reading 3: neutral scalars 168 (fields and conjugates); charges that commute with our forces and that none of them feels: 1
+   charge [-1, -1, 1, 0, 0, -1, 0, 0, 2, 2, 2, 2, -2, -2, -4, -4] ; anomaly (sum, sum of cubes, with colour, with weak, with Y^2): [0.0, 0.0, 0.0, 0.0, 0.0]
+     net copies by this charge (weights of one state, bigger representations included): {'Q': {'2': 3}, 'u': {'-3': 3}, 'd': {'-1': 3}, 'L': {'-1': 6, '4': -3}, 'e': {'-3': -3, '2': 6}}
+     scalar states that feel it: {('colour weight 0, electric charge 0', 0): 42, ('colour weight 0, electric charge 1', 0): 24, ('colour weight 0, electric charge -1', 0): 24, ('colour weight not 0', 0): 36, ('colour weight 0, electric charge 1', 2): 18, ('colour weight 0, electric charge 0', 2): 27, ('colour weight 0, electric charge 0', 4): 27, ('colour weight 0, electric charge -1', 4): 18, ('colour weight 0, electric charge -1', 2): 18, ('colour weight 0, electric charge 1', 4): 18}
+     of them without colour weight and electric charge: Counter({(0, (np.float64(-1.0),), (0, 0, 1, -3)): 21, (0, (np.float64(1.0),), (0, 0, -1, 3)): 21, (2, (np.float64(-1.0),), (0, 0, 1, -3)): 2, (4, (np.float64(1.0),), (0, 0, -1, 3)): 2, (2, (np.float64(1.0),), (0, 0, -1, 3)): 1, (4, (np.float64(-1.0),), (0, 0, 1, -3)): 1})
+== baryon
+products of 3B' with the roots of colour and weak force: [0, 0, 0, 0] [0, 0] ; with 6Y -12 ; |B'|^2 = 8/3 ; level 2|B'|^2 = 16/3
+gauge bosons that feel B': 0 of 26
+  fermions, (colour, weak, 6Y), B': copies, mirrors, net
+    (0, 0, 0) -6  B' = 1 : 6 3 3
+    (0, 0, 0) 0  B' = 1 : 12 9 3
+    (0, 0, 0) 6  B' = 0 : 9 3 6
+    (0, 0, 1) -3  B' = 0 : 10 4 6
+    (0, 0, 1) 3  B' = -1 : 13 10 3
+    (0, 1, 1) 1  B' = 1/3 : 7 4 3
+    (1, 0, 0) -4  B' = -1/3 : 4 1 3
+    (1, 0, 0) 2  B' = -1/3 : 18 15 3
+  sums over all fermions, with 3B' and 6Y: B', B'^3, B' Y^2, B'^2 Y, B' colour^2, B' weak^2, Y: [0, 0, 0, 0, 0, 0, 0]
+  product with the anomalous direction: 0
+  scalar states (field and conjugate): {('no colour weight, charge 0', "B' = 0"): 282, ('no colour weight, charge not 0', "B' = 0"): 132, ('colour weight', "B' not 0"): 36, ('colour weight', "B' = 0"): 36}
+  scalars that feel B', (colour, weak, 6Y), B', copies: [((1, 0, 0), -4, '2/3', 6)]
+  colourless, chargeless scalar states: 106 ; with B' not 0: 0 ; charges left when all of them, Higgs doublets included, are on (electric charge is one): 2
+== control
+M50 (1, 4) charges left over: 0

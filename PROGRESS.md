@@ -4,7 +4,106 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (vigésima entrada) · Qué hace el primo 3 en cuatro dimensiones: una cuenta que decide qué choques existen. Y las familias de tres en tres son un teorema con dos condiciones que hemos elegido nosotros
+
+**1. La cuenta de tres en tres (R13860 a R13870).** En M1, cada partícula lleva un número, 0, 1 o 2. Un choque entre partículas solo existe si la suma, quitando grupos de tres, deja 1. Nos la habíamos encontrado cuatro veces por separado. Ya sabemos qué es:
+
+> es girar **un solo** plano escondido un tercio de vuelta.
+
+*No es la operación que construye la cuerda.* Esa gira los tres planos a la vez, y 1/3 + 1/3 + 1/3 = 1 vuelta entera, que es no hacer nada. *Calculado con enteros exactos en los 128 campos neutros de M1.*
+
+Qué pasa si la regla se cumple entera, con el campo 60 apagado:
+
+| | la regla dice | se observa |
+|---|---|---|
+| top, bottom, tau, muon | pueden pesar | pesan ✓ |
+| Higgs | ligero, sin ajustar nada | ligero ✓ |
+| up, charm, down, extraño | pesan cero | pesan ✗ |
+| neutrinos | uno con masa | al menos dos ✗ |
+| protón | no lo protege | dura más de 10³⁴ años ✗ |
+
+**¿Se puede tener todo en otra cuerda?** Con esta regla entera y cargas enteras, no. Las cargas obligan a esta cuenta:
+
+> número de la masa del Higgs = 1 + (hueco de los quarks d) − (hueco de los leptones)
+
+Un *hueco* mide lo que les falta a las tres masas de ese tipo. Sin huecos sale 1, que es justo lo permitido: el Higgs pesa. Para tenerlo ligero hay que pagar con la masa de algún quark d o de algún leptón cargado. **Por eso dejamos de buscar las dos cosas a la vez en M1, M61 y M62.** *Demostrado a mano, con sus condiciones: ninguna otra pareja ligera.* M56 y M60 tienen cargas fraccionarias, y a ellas no les aplica.
+
+La cuenta no dice por qué hay tres familias, ni añade nada a 26 → 10 → 4. Y M1 no tiene una regla parecida con el 2: su paridad de materia es una fase de las fuerzas, no la media vuelta.
+
+**2. Las familias de tres en tres (R13780 a R13790, R13820 a R13822).** Es un teorema, con dos condiciones puestas a mano:
+
+1. al lado derecho solo lo gira el tercio de vuelta;
+2. su red es la llamada E₆.
+
+Entonces el número de familias es 0, 3, 6, 9… El 0 lo quita la observación, y tres es el menor que queda. Por qué tres y no seis no sale.
+
+**Nada de lo observado que hemos probado pide la segunda condición.** El mismo cálculo con las dos redes:
+
+| red derecha | cuerdas | familias que salen |
+|---|---:|---|
+| E₆ | 74 | 3, 6, 9, 12, 18 |
+| tres planos hexagonales | 235 | de 1 a 9, y 12 |
+
+En la segunda hay una cuerda con **una sola familia**, toda carga suelta entera y justo nuestras 12 fuerzas. Es un contraejemplo, no una candidata: su equilibrio completo está sin mirar y su hipercarga es 17/3, no 5/3. *Calculado con código, un programa.* M1, M56, M61 y M62 no cumplen las dos condiciones. **El tres sigue siendo un dato observado.**
+
+**3. M1 con el campo 60 apagado, a reserva (R13740 a R13747, R13800 a R13811).** Es el equilibrio más sólido de M1: resuelto hasta doce campos, con 17 ecuaciones para 21 direcciones. Y su Higgs es ligero por una regla. Pero:
+
+- cuatro quarks pesan cero exacto;
+- encender un poco el 60 no lo arregla: haría falta 0,1 y el equilibrio admite una millonésima;
+- romper la regla de otra forma mezcla las familias unas mil veces más de lo que el protón tolera, *según una estimación a mano*;
+- las fuerzas fallan por 1,1 a 1,9, cuando se admite 0,5.
+
+No es una demostración de todo a todo orden: cuatro ecuaciones muy largas no se han visto, y casi todos los números largos son sorteados. Seguimos trabajando con los puntos P1 y P2.
+
+**4. M1 con un campo más, el 104 (R13760 a R13769, R13840 a R13849).** M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver.
+
+*Lo ha comprobado un segundo programa. Es de la misma línea y del mismo modelo, así que no es una revisión de fuera.*
+
+**Por qué ese campo.** Una pareja d demasiado ligera estropeaba a la vez las fuerzas y el protón. Su masa directa pide un campo que lleve un 2 en la cuenta de tres en tres, y ninguno de los 37 encendidos lo lleva. El 104 sí. Su número sale de una fórmula cerrada: √2 × 2^−(1/3 + 1/3) = 0,89.
+
+Hay dos puntos: P1, con 104 = 0,05, y P2, con 104 = 0,2 y 56 = 0,01.
+
+| | P1 | P2 | hace falta |
+|---|---|---|---|
+| fuerzas, sin margen | fallan por 1,0 a 1,1 ✗ | 0,2 a 0,5; pasan 7 sorteos de 8 | menos de 0,5 |
+| fuerzas, con las masas movidas hasta un factor 2 | 0,3 ✓ | 0 ✓ | menos de 0,5 |
+| suelo del protón | 1,2 a 1,3 · 10⁸ GeV | 0,6 a 1,3 · 10⁸ GeV | bajo el techo del Higgs |
+
+El techo es 1,0 · 10⁸ GeV con los valores centrales y 1,5 · 10⁸ si se concede un error de medida. Y es el caso más favorable: supone que los dos Higgs se reparten la masa a partes iguales. Con un reparto de 1,2 a 1 baja a 0,65 · 10⁸, y con 1,5 a 1 ya no cabe nada.
+
+**Lo que falta para que sea un vacío.** Empujones que ningún campo absorbe, en unidades de la cuerda:
+
+| campos | en P1 | en P2 | su número |
+|---:|---|---|---|
+| 10 | 2 · 10⁻⁵ | 10⁻⁶ o menos | conocido, no es cero |
+| 11 | hasta 4 · 10⁻⁴ | hasta 10⁻² | sin calcular; se anula si se cumple una relación |
+| 12 | 8 · 10⁻⁶ | 3 · 10⁻³ | sin calcular; dos veces 2 son 4, que deja 1 |
+
+El de once no es culpa del 104: lo llevan todos los puntos de M1 con estos campos. Por eso va primero.
+
+*Elegido a mano:* la cuerda, 38 campos, los valores del 104 y del 56, un Higgs ajustado, el reparto entre los dos Higgs y las masas de las supercompañeras. Muchos números largos son sorteados. M1 sigue siendo candidata, no viva.
+
+**5. M60 y sus hermanas no merecen el puesto (R13823 a R13832).** M60 es la mejor de su clase y falla más que M1 en fuerzas y neutrinos. Ninguna regla de tres en tres le da un Higgs ligero sin dejar sin masa una pareja con color y carga ±1/6. De sus cuatro hermanas, tres dan al charm la masa del top, y a la cuarta le falta un Higgs.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| en M1, el campo 44 era la única puerta para la pareja d ligera (R13664) | sus dos números son cero; la puerta es el 104 |
+| 7 de las 14 cuerdas del tercio solo tienen las cargas equilibradas (R12048) | son 5: un programa daba dos «sí» falsos |
+| 9, 10, 12, 18, 24 o 36 familias en las dos redes (R11262) | con E₆, 9, 12, 18 y 36; el 10 y el 24 son de la otra |
+| sin supersimetría, el múltiplo de tres estaba sin comprobar en una cuerda (R12312) | lo estaba, en 3117 cuerdas |
+| con 60 apagado caben 3, 2 y 1 masas (R13627) | con el Higgs que sale ligero solo, 1, 1 y 3 |
+| con 60 apagado hay una pareja d ligera y el electrón no aparece | son dos parejas, y el electrón aparece con 20 campos |
+| el primer cálculo con el 104: P1 necesita un factor 1,8 a 2,0; en P2 pasan 3 sorteos de 8 (R13764, R13765) | factor 1,5 a 1,7, y pasan 7 de 8. El programa probaba la intensidad de la cuerda a saltos, y eso inflaba el fallo. Otras cuentas antiguas hechas así no se han repetido |
+
+**Decisión, provisional: M1 sigue primera, en P1 y P2; detrás, M56, M62 y M61.** **Medidas reproducidas: ninguna.**
+
+**Qué viene.** En marcha, sin conclusiones: `core-ratio11` (la relación de los once campos: si falla, caen todos los puntos de M1 con estos campos, con el 104 o sin él), `core-onehiggs` (las trece cuerdas con un Higgs ligero por simetría) y `core-protonmix` (el protón de M1 según cómo mezclen las familias las supercompañeras). Queda pendiente repasar las cargas de M56 y M58 con el programa corregido.
+
 ## 30 de diciembre de 2026 (decimonovena entrada) · Dónde está la ley: el 26 y el 10 se deducen, el 4 lo eligen dos hechos, y ninguno de los cuatro intentos de causa sirve. Además, por qué se nos caen los equilibrios
+
+> **Corrección, 30 de diciembre, vigésima entrada.** Con el campo 60 apagado, M1 sí tiene un punto resuelto hasta doce campos y un Higgs ligero sin ajuste, pero deja cuatro quarks a cero: queda en reserva (R13741, R13811). Lo de «no se ve cómo» curar la pareja d vale para los 37 campos; hay un remedio en prueba con uno más.
 
 **1. La ley, hoy (R13640 a R13645).** La frase no cambia. Lo que queda más claro es de qué clase es cada paso.
 
@@ -901,6 +1000,8 @@ La causa se entiende bien. Los campos tienen que valer unos 0,6 o 0,7 para dar m
 
 ## 30 de diciembre de 2026 (octava entrada) · La ley de hoy cabe en una página: tres pasos, cinco cosas puestas a mano y cuatro observadas. Si hay quarks como los nuestros, tiene que haber electrones y neutrinos, en igual número. Y con el tercio de vuelta solo, las familias van de tres en tres. En M56, un plano escondido que podía abrirse queda cerrado mientras nuestras fuerzas estén enteras. Lo que sigue sin razón: por qué ese 4, por qué dos direcciones son enormes y por qué la red E₆
 
+> **Precisión, 30 de diciembre, vigésima entrada.** Lo de las familias de tres en tres es un teorema con dos condiciones elegidas. La red E₆ no la pide nada observado: con otra sale una cuerda de una sola familia (R13788, R13822).
+
 **La idea.** Después de muchos informes sobre la ley 26 → 10 → 4, hoy la hemos escrito entera, separando lo que ponemos de lo que sale. Al hacerlo aparecen dos cosas que se siguen de ella con pocas condiciones más: qué partículas forman una familia y por qué las familias podrían venir en grupos de tres. Después hemos atacado una de las cosas puestas a mano, por qué no crecen las direcciones escondidas, y hemos revisado un resultado de Astra. Son cinco informes de un autor cada uno, sin revisión de fuera, salvo la parte de las familias enteras, que Astra ha confirmado por su cuenta. Casi todo es física conocida puesta en orden.
 
 **1. La ley, entera (R12280 a R12291).** En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Lo que cambia es cuántas direcciones quedan libres para vibrar.
@@ -1111,6 +1212,8 @@ El quark izquierdo gasta 1/3 + 1/4 + 1/60 = 3/5. Con carga entera fuera del colo
 *Registro: 65 resultados nuevos (R12120 a R12136, R12160 a R12171, R12180 a R12191, R12200 a R12211 y R12220 a R12231). Detalle técnico: secciones 483 a 487 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (sexta entrada) · La ley termina en un tercio de vuelta en tres planos. El otro 2 de nuestras cuerdas lo elegimos nosotros, y sirve para que un quark pese mucho más que los demás. M56 aguanta frente a 70 rivales, y la mejor de ellas, M59, no tiene un vacío que valga
+
+> **Corrección, 30 de diciembre, vigésima entrada.** Donde dice 7 de las 14 cuerdas con las cargas compensadas, son 5 (R13827).
 
 **La idea.** La operación de nuestras cuerdas es 2 × 3: seis pasos y se vuelve al principio. Ayer supimos para qué sirve el 3. Hoy hemos quitado el 2 para ver qué se rompe. Después hemos mirado si una pauta muy bonita de M56 era una ley, hemos pasado por las pruebas de M56 a las 70 cuerdas que más se le parecen, y hemos examinado a fondo a la mejor. Un autor por informe, todos de esta línea, a primer orden y sin revisión externa.
 

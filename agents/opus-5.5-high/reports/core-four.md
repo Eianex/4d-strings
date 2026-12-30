@@ -2,6 +2,8 @@
 
 # core-four: ¿separa el número de familias el 3 del 4?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Aclarado R11262: en la red E6 salen 9, 12, 18 y 36 familias; 10 y 24, solo en A2 + A2 + A2 (R13789).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11260 a R11271, solo propuestas. Rama `opus-5.5-high/core-four`. Un autor, sin revisar, a nivel árbol y con supersimetría. Programas: [core_four.py](../scripts/core_four.py) y [core_four_more.py](../scripts/core_four_more.py); salida en [core_four.txt](../data/core_four.txt), datos en [core_four.json](../data/core_four.json).
 
 ## 1. En una página

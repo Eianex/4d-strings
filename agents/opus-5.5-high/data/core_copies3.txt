@@ -1,0 +1,57 @@
+== hand
+even, rank 6, discriminant group 3^k: k allowed by the Gauss sum [1, 3, 5] ; the third trivial on R*/R means (1 - z) R* inside R, so 3^k divides 27: k = 1 (copies sqrt(27/3) = 3) or 3 (copies 1)
+E6 : translations that commute with the third, modulo those that only see the left charge: 9 ; commutator phase in the class of the third: {'0': 33, '1/3': 24, '2/3': 24}
+    half turn (1,1,0)/2 : translations unmoved 1 of 9; sent to their opposite 9
+    (0,1,-1)/3 : translations unmoved 9 of 9; sent to their opposite 1
+A2^3 : translations that commute with the third, modulo those that only see the left charge: 1 ; commutator phase in the class of the third: {'0': 1}
+== table
+M1 : right lattice A2^3, discriminant 27; class (m, n) of A^m B^n with its inverse: net
+   (0, 0) {'Q': 0, 'u': 0, 'd': 0, 'L': 1, 'e': 0}
+   (0, 1) {'Q': 0, 'u': 0, 'd': 1, 'L': 0, 'e': 0}
+   (1, 0) {'Q': 1, 'u': 0, 'd': 1, 'L': 0, 'e': 0}
+   (1, 1) {'Q': 2, 'u': 2, 'd': 1, 'L': 2, 'e': 2}
+   (1, 2) {'Q': -1, 'u': 0, 'd': 0, 'L': 0, 'e': 0}
+   (2, 0) {'Q': 0, 'u': 1, 'd': 0, 'L': 0, 'e': 1}
+   (2, 1) {'Q': 1, 'u': 0, 'd': 1, 'L': 0, 'e': 0}
+   (2, 2) {'Q': 0, 'u': 0, 'd': -1, 'L': 0, 'e': 0}
+M1 total {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3} 
+M61 : right lattice A2^3, discriminant 27; class (m, n) of A^m B^n with its inverse: net
+   (0, 0) {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 2}
+   (0, 1) {'Q': 0, 'u': 1, 'd': 1, 'L': 4, 'e': 1}
+   (1, 0) {'Q': 1, 'u': 1, 'd': -1, 'L': 0, 'e': 1}
+   (1, 1) {'Q': -1, 'u': 0, 'd': 2, 'L': 0, 'e': 0}
+   (1, 2) {'Q': 2, 'u': 0, 'd': 3, 'L': 0, 'e': 0}
+   (2, 0) {'Q': 1, 'u': 1, 'd': 0, 'L': -1, 'e': -1}
+   (2, 1) {'Q': 1, 'u': 0, 'd': 0, 'L': 0, 'e': 1}
+   (2, 2) {'Q': -1, 'u': 0, 'd': -1, 'L': 0, 'e': -1}
+   (3, 1) {'Q': 0, 'u': 0, 'd': -1, 'L': 0, 'e': 0}
+M61 total {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3} 
+M62 : right lattice A2^3, discriminant 27; class (m, n) of A^m B^n with its inverse: net
+   (0, 0) {'Q': 0, 'u': 0, 'd': 0, 'L': -1, 'e': 1}
+   (0, 1) {'Q': 0, 'u': 0, 'd': 0, 'L': 2, 'e': 0}
+   (1, 0) {'Q': -1, 'u': 0, 'd': -1, 'L': -1, 'e': 0}
+   (1, 1) {'Q': -1, 'u': -2, 'd': 2, 'L': 0, 'e': -2}
+   (1, 2) {'Q': 0, 'u': 0, 'd': 0, 'L': -1, 'e': 0}
+   (2, 0) {'Q': 0, 'u': 0, 'd': 3, 'L': -2, 'e': 0}
+   (2, 1) {'Q': 0, 'u': 0, 'd': -3, 'L': 0, 'e': 0}
+   (2, 2) {'Q': -1, 'u': -1, 'd': -1, 'L': 0, 'e': -2}
+   (3, 0) {'Q': 0, 'u': 0, 'd': -2, 'L': 1, 'e': 0}
+   (3, 1) {'Q': 0, 'u': 0, 'd': -1, 'L': -1, 'e': 0}
+M62 total {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3} (all signs above reversed)
+M56 : right lattice E6, discriminant 3; class k of g^k, turn (1,1,-2)/6: net
+   (0,) {'Q': 0, 'u': 0, 'd': 0, 'L': 1, 'e': 0}
+   (1, 5) {'Q': 0, 'u': 0, 'd': 0, 'L': -2, 'e': 0}
+   (2, 4) {'Q': 3, 'u': 3, 'd': 3, 'L': 2, 'e': 3}
+   (3,) {'Q': 0, 'u': 0, 'd': 0, 'L': 2, 'e': 0}
+   total {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3}
+== handed
+M56, E6 with the half turn: left charge vectors by |net number| {0: 12, 1: 150, 2: 74}
+   handed types of one simple force, dominant weight: net {}
+z3xz6 A6 : right lattice E6, right turns (1,1,-2)/3 and (0,1,-1)/3, no half turn on the right
+   (0, 0) {'Q': 2, 'u': 0, 'd': 1, 'L': 1, 'e': -3}
+   (0, 1) {'Q': 0, 'u': 1, 'd': 1, 'L': 1, 'e': 2}
+   (2, 0) {'Q': 0, 'u': 2, 'd': 0, 'L': -1, 'e': 3}
+   (2, 1) {'Q': 1, 'u': 0, 'd': 1, 'L': 2, 'e': 0}
+   (2, 2) {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 1}
+A6 total {'Q': 3, 'u': 3, 'd': 3, 'L': 3, 'e': 3} 
+   left charge vectors by |net number| {1: 279, 3: 5}

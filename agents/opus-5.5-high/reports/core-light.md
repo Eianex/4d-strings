@@ -115,7 +115,7 @@ Sin una prohibición, una pareja zurda R y R̄ tiene masa del orden de la cuerda
 | 3, 5, 7, 9 | no hay mano; un espejo puede prohibirla | – | sí, con supersimetría o espejo | no | 3: pesados; resto: no se atan |
 | **4** | sí | contraria | sí, 12 piezas | **sí** | **sí** |
 | 6 | sí | misma | sí, hay cuerdas (R11080, R8383) | no | no se atan |
-| 8 | sí | contraria | sí en sumas, 24 piezas (R12989); sin cuerda conocida | no la de la frase; sí la débil de sentido (R12991) | no se atan |
+| 8 | sí | contraria | sí en sumas, 24 piezas (R12989); sin cuerda conocida | solo a medias: quark y antiquark distintos, pero no como pide la frase (R12991) | no se atan |
 | 10 | sí | misma | sí, hay cuerda (R8382) | no | no se atan |
 
 - **La mano no elige dimensión.** En todas las pares protege la masa. Por eso «ligero → mano → 4» no funciona; funciona «átomo ligero → 4 → mano».

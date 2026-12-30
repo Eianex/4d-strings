@@ -17,7 +17,7 @@ El argumento, por pasos:
 3. El otro lado, el que gira, no interviene. Le da igual girar por tercios que por cuartos.
 4. Al revés también. Si ese lado solo gira por medios, cuartos u octavos, no tiene ningún tres que prestar. El color encuentra el suyo sin ayuda.
 
-*Los pasos son demostraciones escritas por un autor, sin revisar; el cuarto pide que ese lado no tenga tamaños libres.* Las acompaña una lista exacta: en 459 cuerdas hechas solo con doses no hay ninguna excepción.
+*Los pasos son demostraciones escritas por un autor. La misma línea las ha rehecho y se mantienen con hipótesis; nadie de fuera las ha revisado. El cuarto pide que ese lado no tenga tamaños libres.* Las acompaña una lista exacta: en 459 cuerdas hechas solo con doses no hay ninguna excepción.
 
 | lo que se observa | ¿sale solo con doses? |
 |---|---|
@@ -32,6 +32,14 @@ El contraejemplo es una cuerda de cuartos y medias vueltas, con tres familias (R
 **¿Cuándo serían los dos treses uno solo?** Únicamente si existen cargas sueltas en tercios, a alguna masa. No se ha visto ninguna.
 
 *Lo que esto no dice.* No refuta el tres de la ley: cierra un argumento a su favor. Y «ninguna de las probadas» no es «ninguna posible». Por ahora el tercio de vuelta sigue puesto a mano.
+
+**¿Y un solo tres? Abierto, no adoptado (R14060 a R14069).** Hemos mirado qué pasa si el color y el giro se atan en una sola operación:
+
+1. Con la red E₆ no queda sitio para el electrón. Hay que cumplir a² + c² = 0 contando de tres en tres; los cuadrados solo dejan 0 o 1, y la única salida es a = c = 0, el sitio de las fuerzas.
+2. Con tres planos hexagonales sueltos sí hay sitio, pero no tenemos ningún ejemplo. Ninguna de las 41 cuerdas guardadas con esa atadura da nuestra materia.
+3. Siempre aparece una partícula con color y nada más. Unida a quarks da una carga suelta en tercios, estable, de hasta unos 10¹⁸ GeV. No se ha visto y no está excluida.
+
+Costaría perder E₆, el sexto y las familias de tres en tres, y no explica ni el 4 ni las tres familias. *Pruebas a mano de un autor, sin revisar; recuento exacto en las 41.* **La ley se queda con dos treses.** M1, con otra red y color a nivel 2, no está cubierta.
 
 **¿Y si ninguna manera de cerrar la cuerda fuera especial? (R14080 a R14088).** Era otra idea para sacar el 2 × 3. Pasar de un círculo pequeño a uno grande cambia unas maneras de cerrar por otras. Con el 6 los cambios las enlazan todas; con el 8 y el 9, no. **No elige el 2 × 3**, por tres motivos:
 
@@ -96,7 +104,7 @@ M1 sigue sin ser un vacío: los empujones de diez, once y doce campos siguen ah�
 
 **Decisión, provisional: M1, M56, M62 y M61, en ese orden.**
 
-**Qué viene.** Dos trabajos de los fundamentos, `core-samethree` y `core-otherthree`, y uno de M1, `core-ratio11`, están en marcha, sin conclusiones. El siguiente paso de la ley es buscar el tres dentro de la propia ley, no en el quark.
+**Qué viene.** Dos trabajos de los fundamentos, `core-otherthree` y `core-same24`, y uno de M1, `core-ratio11`, están en marcha, sin conclusiones. El siguiente paso de la ley es buscar el tres dentro de la propia ley, no en el quark.
 
 ## 30 de diciembre de 2026 (vigésima entrada) · Qué hace el primo 3 en cuatro dimensiones: una cuenta que decide qué choques existen. Y las familias de tres en tres son un teorema con dos condiciones que hemos elegido nosotros
 

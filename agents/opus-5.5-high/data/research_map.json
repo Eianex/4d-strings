@@ -5,7 +5,7 @@
   "resultado": 204,
   "apartado": 474,
   "descartado": 232,
-  "en reserva": 195,
+  "en reserva": 196,
   "candidato": 5,
   "fuera de alcance": 20,
   "vivo": 1
@@ -2015,10 +2015,30 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-needs3.md",
     "R14000-R14007",
+    "agents/opus-5.5-high/reports/core-samethree.md",
+    "R14060",
+    "R14061",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: el tres del color se puede cerrar siempre en el lado de las cargas, gire como gire el otro. Cierra un argumento a favor del tercio de vuelta; no lo refuta.",
-   "text": "Si toda carga suelta es entera, las tres piezas del quark se compensan juntas y sin ayuda del lado que gira. Al revés, si ese lado solo tiene doses y ningún tamaño libre, no tiene un tres que prestar, y el color encuentra el suyo. Los dos treses serían uno solo únicamente si existieran cargas sueltas en tercios, a alguna masa; no se ha visto ninguna. Quark, cargas enteras, una sola mano y tres familias salen también solo con doses. El contraejemplo es una cuerda de cuartos con hipercarga 17/3, que no es la nuestra. Ninguna de las propiedades probadas no quiere decir ninguna posible. Un autor, pruebas sin revisar. La clase en que el color no se cierra en su lado se está mirando."
+   "text": "Si toda carga suelta es entera, las tres piezas del quark se compensan juntas y sin ayuda del lado que gira. Al revés, si ese lado solo tiene doses y ningún tamaño libre, no tiene un tres que prestar, y el color encuentra el suyo. Los dos treses serían uno solo únicamente si existieran cargas sueltas en tercios, a alguna masa; no se ha visto ninguna. Quark, cargas enteras, una sola mano y tres familias salen también solo con doses. El contraejemplo es una cuerda de cuartos con hipercarga 17/3, que no es la nuestra. Ninguna de las propiedades probadas no quiere decir ninguna posible. Un autor; la misma línea ha rehecho las pruebas y se mantienen con hipótesis, sin revisión de fuera."
+  },
+  {
+   "id": "unsolotres",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "en reserva",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: un solo tres para el color y el giro",
+   "cases": "red E₆: a² + c² = 0 de tres en tres, solo con a = c = 0, y no hay leptones; tres planos hexagonales: un caso sin ejemplo; 41 cuerdas, ninguna",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-samethree.md",
+    "R14060-R14069",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: se puede decir sin contradicción, pero no se adopta. La ley sigue con dos treses.",
+   "text": "Si el tercio de color y el tercio de vuelta fueran una misma operación, toda la materia sin girar llevaría color y el electrón tendría que nacer en un punto fijo. Con la red E₆ no tiene sitio. Con tres planos hexagonales sueltos sí, pero cada familia trae además al menos una pareja de quarks con la carga cambiada, y no hay ejemplo. Siempre aparece una partícula con color y nada más; unida a quarks da una carga suelta en tercios, estable, de hasta unos 10¹⁸ GeV: no se ha visto y no está excluida. Costaría perder E₆, el sexto y las familias de tres en tres, y no explica el 4 ni las tres familias ni protege al protón. M1, con otra red y color a nivel 2, no está cubierta. Pruebas a mano de un autor."
   },
   {
    "id": "dostresuno",
@@ -30081,6 +30101,16 @@
    "a": "m1tumba",
    "b": "leypalabras",
    "label": "una dimensión de gravedad las tumba juntas"
+  },
+  {
+   "a": "unsolotres",
+   "b": "tresobservado",
+   "label": "la excepción: cargas sueltas en tercios"
+  },
+  {
+   "a": "unsolotres",
+   "b": "leytresmenor",
+   "label": "costaría perder E₆"
   }
  ]
 }

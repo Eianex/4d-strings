@@ -10009,7 +10009,7 @@ Informe `core-needs3.md`. *Demostraciones escritas por un autor, sin revisar; li
 
 - **Cargas enteras.** Si Y + débil/2 + trialidad/3 ∈ ℤ para todo estado, también con masa, J = (centro del color, centro débil, Y) es local con todo. Por invariancia modular está en el espectro con vacío derecho. Peso k₃/3 + k₂/4 + k_Y/4 entero; a nivel 1, k_Y = 5/3 + 4(n − 1). Ninguna hipótesis nombra la derecha.
 - **Derecha de solo doses** (red y grupo de orden potencia de dos, racional; nivel del color no múltiplo de 3): siempre hay operadores solo izquierdos con trialidad. No se piden cargas enteras.
-- **Si no los hay,** existen cargas sueltas con un 3 en el denominador, a alguna masa. Es una implicación en un sentido, con los centros ocultos de orden tres aparte.
+- **Si no los hay,** existen cargas sueltas con un 3 en el denominador, a alguna masa. Es una implicación en un sentido, con los centros ocultos de orden tres aparte (esa salvedad sobra con derecha racional: sección 573).
 - Listas de `core-four`: 0 excepciones en 141 + 79 + 208 + 31 = 459 cuerdas de orden 4 y 8; con tercio o sexto, 2 de 20, 15 de 20 y 24 de 1137.
 - R11263: discriminante derecho 16, izquierdo de partida 64, N\*/N final 256; J ∈ N con norma 4 = 2/3 + 1/2 + 17/6, o sea k_Y = 17/3. Contraejemplo contra «exige», no candidata.
 
@@ -10082,9 +10082,23 @@ Informe `core-allways.md`; programa repetido entero, misma salida. *Pruebas de u
 
 No separa 2 × 3 de 3 ni de 9, y no es observable hoy. M1 gira la izquierda y queda fuera. Ningún modelo cambia de estado.
 
+## 573. Un solo tres para el color y el giro: abierto, no adoptado (R14060 a R14069)
+
+Informe `core-samethree.md`; programa repetido, misma salida. *Pruebas a mano de un autor, sin revisar. Derecha racional, una operación, desplazamientos solo izquierdos, color a nivel 1.*
+
+- Las demostraciones 1.2 y 1.3 de `core-needs3` se mantienen (misma línea): derecha racional, vacío único, nivel del color no múltiplo de 3; solo cuenta la imagen derecha del grupo. **Corrige la salvedad de la sección 565:** con derecha racional los centros ocultos de orden tres no salvan las cargas enteras.
+- Un color enlazado es un factor SU(3) entero y aparte, atado al giro o al momento del toro.
+- E₆ con (1, 1, 1)/3 o (1, 1, 2)/6: peso −(c² + k²)/3; solo c = k = 0. Sin materia de una mano sin color.
+- A₂ + A₂ + A₂, atado al toro: (3, X) y (3\*, X) de la misma mano. Excluido por la mano de Q.
+- A₂ + A₂ + A₂, atado al giro: seis clases sin color, y N familias traen al menos N parejas de quarks con la carga cambiada. Sin ejemplo.
+- Siempre hay un triplete con Y = 0 y nada más: M ≤ 1,155/√α′, carga suelta en tercios, la más ligera estable.
+- Las 41 cuerdas enlazadas (2, 15 y 24): ninguna da nuestra materia con débil a nivel 1.
+
+No explica el 4 ni las tres familias, ni protege al protón. Se siguen contando dos treses. M1 no está cubierta.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-samethree` (R14060 a R14079), la clase en que el color no cierra a la izquierda (sección 565), y `core-otherthree` (R14100 a R14119). **(Fundamentos, corta)** Extender 6.1 de `core-allways.md` a la izquierda girada y contar las clases del álgebra derecha en M1. M1: `core-ratio11` (R13900 a R13919), la relación del grupo de once campos de la sección 564. **(Fundamentos, revisión externa)** Las demostraciones 1.1 a 1.3 de `core-needs3.md`. **(Fundamentos, corta)** Con R14048, qué clase de tres lleva cada copia en E₆ y si obliga a masas distintas: una matriz 3 × 3. **(M1)** Aparcados con su parte guardada, sin resultados: `core-tan1` y `core-leftover`. **(M45, solo si sobra sitio)** Los 12 productos de cuatro campos y 8 de cinco del caso 98.
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-otherthree` (R14100 a R14119) y `core-same24` (R14120 a R14139). M1: `core-ratio11` (R13900 a R13919), la relación del grupo de once campos de la sección 564. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md` y `core-samethree.md`. **(Fundamentos, corta)** Extender 6.1 de `core-allways.md` a la izquierda girada y contar las clases del álgebra derecha en M1. **(Fundamentos, corta)** Con R14048, qué clase de tres lleva cada copia en E₆ y si obliga a masas distintas: una matriz 3 × 3. No abrir la búsqueda de «un solo tres». **(M1)** Aparcados con su parte guardada, sin resultados: `core-tan1` y `core-leftover`. **(M45, solo si sobra sitio)** Los 12 productos de cuatro campos y 8 de cinco del caso 98.
 
 Anteriores (30 de diciembre, vigésima entrada):  **Lo primero (en marcha, sin conclusiones).** `core-ratio11` (R13900 a R13919): la relación del grupo de once campos de la sección 564, con el programa de cuatro campos girados de `core-m1ideal` (son cuatro: 48, 52, 80 y 131). Decide para todos los puntos de M1 con estos campos, con el 104 o sin él. En marcha también `core-onehiggs` (R13720 a R13739) y `core-protonmix` (R13880 a R13899). **(M1, corta)** Las cuentas de fuerzas hechas con la rejilla de `core_forces1.best`, empezando por R13662. **(M56 y M58, segundos)** Su D = 0 con `flat` de `core_e6asks.py` en lugar de `core_direct.level`. **(Z4R, corta)** En M45, mantener entera solo la media vuelta y dejar encender campos que rompan el tercio; contar direcciones contra ecuaciones. **(M1, solo si cae el 104)** La segunda razón de once campos con 123 apagado.
 

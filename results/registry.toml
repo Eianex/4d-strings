@@ -74389,7 +74389,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R720", "R736"]
-assumptions = ["modular invariance; colour and weak force on the left; EVERY state, massive ones too, has whole free charge", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output"]
+assumptions = ["modular invariance; colour and weak force on the left; EVERY state, massive ones too, has whole free charge", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output", "2026-12-30, integration 86: proof read again by core-samethree (same line): no fault found"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-needs3.md", "agents/opus-5.5-high/scripts/core_needs3.py", "agents/opus-5.5-high/data/core_needs3.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -74401,7 +74401,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = []
-assumptions = ["right side rational: free radii with an order-three line are not covered, and such a line is already a three", "colour level not a multiple of three", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output"]
+assumptions = ["right side rational: free radii with an order-three line are not covered, and such a line is already a three", "colour level not a multiple of three", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output", "2026-12-30, integration 86: proof redone by core-samethree (same line, not an outside review): holds with rational right side, unique vacuum and colour level not a multiple of three; only the right image of the group counts (R14060)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-needs3.md", "agents/opus-5.5-high/scripts/core_needs3.py", "agents/opus-5.5-high/data/core_needs3.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -74413,7 +74413,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14000"]
-assumptions = ["says that such charges exist, not at which mass", "one-way: seeing a loose third would allow the link, not prove it", "colour level not a multiple of three", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output"]
+assumptions = ["says that such charges exist, not at which mass", "one-way: seeing a loose third would allow the link, not prove it", "colour level not a multiple of three", "status given by the author: heuristic, written proof", "one author; the proofs of sections 1.1 to 1.3 of the report are NOT reviewed", "run again while integrating: same output", "2026-12-30, integration 86: proof redone by core-samethree (same line, not an outside review): holds with bounded denominators, automatic for a rational right side; there the exception for hidden centres of order three is not needed (R14061)"]
 evidence = ["agents/opus-5.5-high/reports/core-needs3.md", "agents/opus-5.5-high/scripts/core_needs3.py", "agents/opus-5.5-high/data/core_needs3.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -74799,3 +74799,123 @@ date = "2026-12-30"
 depends_on = ["R14080", "R14081", "R14082", "R14084", "R14085", "R14086", "R14087"]
 assumptions = ["VERDICT; closes one idea, does not explain the third step", "status given by the author: verdict", "one author, unreviewed", "run again while integrating: same output"]
 evidence = ["agents/opus-5.5-high/reports/core-allways.md", "agents/opus-5.5-high/scripts/core_allways.py", "agents/opus-5.5-high/data/core_allways.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14060"
+title = "Review of R14001: it holds, and only the image of the group on the right side must have order a power of two; left-only shifts of order three do not matter. Hypotheses: rational right side, unique vacuum, colour level not a multiple of three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14001"]
+assumptions = ["not an outside review; two standard statements cited from memory (arXiv:1507.03306 and math/0203060, abstracts opened only)", "status given by the author: heuristic, second written proof, same line", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14061"
+title = "Review of R14002: it holds with bounded denominators (automatic for a rational right side). Stronger: with a rational right side a linked colour implies a state that carries colour and no other left charge; at level one it is a triplet with Y = 0, so hidden centres of order three do not rescue whole charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14002"]
+assumptions = ["not an outside review", "status given by the author: heuristic, written proof", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14062"
+title = "A linked colour is tied either to the turn or to the momentum class of the torus; only the first is one single three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14061"]
+assumptions = ["one operation plus left-only shifts; rational right side", "status given by the author: symbolic", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14063"
+title = "A linked colour is always a complete simple factor SU(3): no purely left carrier joins colour to anything else"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14061"]
+assumptions = ["status given by the author: symbolic", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14064"
+title = "With the right lattice E6 turned by (1,1,1)/3 or (1,1,2)/6 and a linked colour at level one, there is no net handed matter without colour for any left side, because c^2 + k^2 = 0 mod 3 only at zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14062"]
+assumptions = ["colour at level one; at level two the argument fails; M1 (colour at level 2, half turn) not covered", "status given by the author: symbolic by hand; numerical control in 26 strings", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14065"
+title = "With A2 + A2 + A2 and the third, a colour tied to the torus brings (3, X) and (3bar, X) with the same hand for every X: excluded by one-handed Q"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14062"]
+assumptions = ["M1's right lattice with half turn not covered", "status given by the author: symbolic by hand; numerical control in 30 colours", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14066"
+title = "With A2 + A2 + A2 and a level-one colour tied to the turn, handed colourless matter sits in six fixed-point classes and N net families come with at least N vector-like pairs of quarks of changed charge, with loose charge in thirds"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14062"]
+assumptions = ["no example found or built", "M1's right lattice with half turn not covered", "status given by the author: symbolic by hand; not realised in an example", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14067"
+title = "One single three does not protect the proton and does not fix the number of families; the lightest free charge in thirds is exactly stable and at tree level weighs at most 1.155 / sqrt(alpha') for these right sides"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14061", "R14062"]
+assumptions = ["the state exists; not seen and not excluded near 1e18 GeV", "status given by the author: symbolic; relic statement heuristic", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14068"
+title = "None of the 41 stored strings with a linked colour gives one-handed quark doublets with Y = 1/6 together with leptons at weak level one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14064", "R14065", "R14066"]
+assumptions = ["the 41 stored strings as they are, no further shift", "status given by the author: numerical, exact integers, plus R14064 to R14066", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13720_r14048_integration_86", "agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14069"
+title = "Hidden mixing of hypercharge (R8398) unlinks colour: (J, W) is a purely left vector of norm four with triality; in a linked string mixing cannot remove the loose third"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R14061"]
+assumptions = ["status given by the author: symbolic, exact fractions", "one author, unreviewed", "run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-samethree.md", "agents/opus-5.5-high/scripts/core_samethree.py", "agents/opus-5.5-high/data/core_samethree.txt", "notes/e6-transposition-331.md"]

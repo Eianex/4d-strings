@@ -725,3 +725,5 @@
 ~cerrariguales|leytres|lo que deja un tercio en las masas
 ~m1tumba|higgsproton|qué se vería en ese hueco
 ~m1tumba|leypalabras|una dimensión de gravedad las tumba juntas
+~unsolotres|tresobservado|la excepción: cargas sueltas en tercios
+~unsolotres|leytresmenor|costaría perder E₆

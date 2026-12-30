@@ -41,7 +41,7 @@ La ley baja de 10 a 4 dimensiones girando ese espacio un tercio de vuelta. Es te
 
 **Paso 4.** ¿Y si ese lado solo sabe de doses? Dobla: 2, 4, 8, 16, 32… *Sigue cuanto quieras: ninguno se puede repartir entre tres.* No tiene ningún tres que prestar. Pues aun así el color encuentra el suyo en su propio lado.
 
-*¿Cuánto fiarse?* Los pasos son demostraciones escritas por un solo autor, y nadie de fuera las ha revisado. Además hemos mirado 459 cuerdas hechas solo con doses, con números enteros exactos: ninguna falla.
+*¿Cuánto fiarse?* Los pasos son demostraciones de un solo autor. Las hemos rehecho nosotros mismos y aguantan, con condiciones; nadie de fuera las ha revisado. Además hemos mirado 459 cuerdas hechas solo con doses, con números enteros exactos: ninguna falla.
 
 Y hay un ejemplo que lo deja claro: una cuerda que gira por cuartos y medias vueltas, sin ningún tercio, con quarks, cargas enteras y tres familias. No es nuestro mundo, porque su hipercarga pesa demasiado (17/3 en vez de 5/3). Pero basta para saber que el tercio de vuelta no era obligatorio.
 
@@ -50,6 +50,13 @@ Y hay un ejemplo que lo deja claro: una cuerda que gira por cuartos y medias vue
 Hay cuerdas en las que el puzle del color no cierra en su lado y tiene que pedir el tres al giro. Ahí los dos treses sí son uno. Eso tiene un precio: **aparecen partículas sueltas con carga en tercios**. Quizá muy pesadas, pero existen.
 
 No se ha visto ninguna. Si un día se ve una, esta puerta se abre.
+
+¿Y nos convendría? Atar color y giro sería bonito: *un solo tres para todo*. Hemos mirado qué materia sale, y el problema es el electrón, que no tiene color. En la red más simple, E₆, necesita dos números cuyos cuadrados sumen 0 contando de tres en tres:
+
+- 0² = 0, 1² = 1, 2² = 4, que quitando un tres deja 1. Los cuadrados solo dan 0 o 1.
+- Sumas posibles: 0 + 0 = 0, 0 + 1 = 1, 1 + 1 = 2. *Solo la primera da cero*, y ese sitio es el de las fuerzas.
+
+No hay sitio para el electrón. Con otra red sí lo habría, pero no conocemos ningún ejemplo que dé nuestra materia. **La idea queda abierta y no la adoptamos:** seguimos contando dos treses. *Son cuentas a mano nuestras, sin revisar.*
 
 *Lo que esto significa para la ley.* No la tumba. Le quita un argumento. El tercio de vuelta sigue ahí porque lo ponemos, y su razón hay que buscarla en la propia cuerda. Y hemos probado una lista de propiedades, no todas las posibles.
 

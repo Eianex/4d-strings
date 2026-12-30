@@ -10219,3 +10219,16 @@ def test_r13720_r14048_integration_86():
             else:
                 assert threes == 0 == size & (size - 1)
     assert sum(counts.values()) == 1177 + 459
+
+    # core-samethree: a linked colour leaves no leptons on E6 and six places on A2 + A2 + A2
+    assert [(c, k) for c in range(3) for k in range(3) if (c * c + k * k) % 3 == 0] == [(0, 0)]
+    triples = itertools.product(range(3), repeat=3)
+    places = [c for c in triples if (sum(x * x for x in c) - 1) % 3 == 0]
+    assert sum(c.count(0) == 2 for c in places) == len(places) == 6
+    linked = text("core_samethree")
+    for name, strings, kinds in (("E6-3", 2, "{('turn', False): 4}"),
+                                 ("E6-6", 24, "{('turn', False): 34}"),
+                                 ("A222-3", 15, "('turn', True): 1")):
+        row = next(x for x in linked.splitlines() if x.startswith(f"== {name}: "))
+        assert f"linked colour {strings};" in row and kinds in row
+    assert abs((4 / 3) ** 0.5 - 1.155) < 1e-3

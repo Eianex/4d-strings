@@ -1,0 +1,224 @@
+# output of core_m1both.py; SCRATCH, WORK and PYTHONPATH as in its header
+$ old
+
+ A2 34 values 5e-09 to 0.34; under 1e-3: {'9.0': '1e-05', '48.0': '2e-07', '56.0': '9e-05', '79.0': '5e-09'}
+   one tuned pair, every order: {'conditions': 4, 'rank': (0, 0, 0), 'nu': 3, 'N left': 0, 'Q classes': 1, 'fast': True, 'slow': True}
+   one tuned pair, every order: {'conditions': 1, 'rank': (3, 3, 3), 'nu': 3, 'N left': 0, 'Q classes': 1, 'fast': False, 'slow': True}
+   hidden charges broken 13 of 14 | hidden generators broken 19 of 22; roots that no value feels: [0, 7] | extra U(1), of them on matter (1, 0)
+   one-term equations to four fields: [('1.0', '70.1 112.0'), ('62.0', '9.0 120.0'), ('20.0', '48.0 56.0 113.0')]
+   largest octet products (GeV, GeV with 1/n!, values): [('2e+12', '3e+08', 21), ('2e+12', '7e+08', 21), ('2e+12', '8e+07', 22), ('2e+11', '2e+11', 4), ('2e+11', '5e+08', 22), ('2e+11', '5e+08', 22)]
+
+ end point 23 37 values 1e-08 to 0.34; under 1e-3: {'9.0': '3e-04', '48.0': '1e-08', '70.1': '3e-04', '79.0': '3e-07', '87.1': '3e-04', '101.1': '5e-05', '104.1': '2e-04', '113.0': '4e-04'}
+   one tuned pair, every order: {'conditions': 4, 'rank': (0, 0, 0), 'nu': 3, 'N left': 0, 'Q classes': 1, 'fast': True, 'slow': True}
+   one tuned pair, every order: {'conditions': 1, 'rank': (3, 3, 3), 'nu': 3, 'N left': 0, 'Q classes': 1, 'fast': False, 'slow': True}
+   hidden charges broken 13 of 14 | hidden generators broken 19 of 22; roots that no value feels: [0, 7] | extra U(1), of them on matter (1, 0)
+   one-term equations to four fields: [('62.0', '9.0 120.0'), ('20.0', '48.0 56.0 113.0')]
+   largest octet products (GeV, GeV with 1/n!, values): [('9e+12', '3e+09', 21), ('9e+12', '1e+09', 21), ('9e+12', '3e+08', 22), ('5e+12', '8e+08', 23), ('5e+12', '2e+09', 23), ('5e+12', '2e+08', 24)]
+$ levers
+octet products to 11 values 13 | in every one: ['3.0', '48.0'] | shortest ['3.0', '35.1', '48.0', '111.0']
+least values that D = 0 allows in the 37 fields: {'3.0': 0.159, '48.0': 0.159}
+60.0 in the octet products False | in the F equations to four fields False
+largest octet products of any length at the point of core-fair1 [('3e+17', 8), ('3e+17', 4), ('3e+17', 7), ('1e+17', 8), ('6e+16', 10)]
+smallest products with 60.0 in {'Q': (0, 12), 'd': (171, 610), 'e': (63, 108), 'L': (137, 244), 'yu': (45, 318), 'yd': (742, 1719), 'ye': (204, 817), '8': (0, 13), 'W': (0, 13)}
+every octet product below 10^-3.4 = 4e+14 GeV, F to four fields: possible, small values {'65.0': np.float64(0.00339), '111.0': np.float64(0.00454)}
+every octet product below 10^-4.4 = 4e+13 GeV, F to four fields: possible, small values {'111.0': np.float64(0.00012), '118.0': np.float64(0.00039)}
+every octet product below 10^-5.4 = 4e+12 GeV, F to four fields: possible, small values {'111.0': np.float64(2e-05), '118.0': np.float64(9e-05)}
+$ solve P1 .2 4
+cost 4e-30 | octet products bounded 6 | largest of any length 2e+14 GeV with 20 values
+cost 9e-30 | octet products bounded 7 | largest of any length 2e+14 GeV with 20 values
+cost 7e-30 | octet products bounded 8 | largest of any length 1e+14 GeV with 18 values
+cost 7e-30 | octet products bounded 9 | largest of any length 1e+14 GeV with 4 values
+on ['60.0'] off ['124.0']
+exact ranks: hidden charges 14 broken 14 | extra U(1) on our matter 0 | hidden generators broken, roots included 22
+V 1.61e-90 | values 0.000226 to 0.367 | real conditions 36 of 74
+$ solve P2 .25 4
+cost 7e-30 | octet products bounded 6 | largest of any length 7e+14 GeV with 18 values
+cost 1e-29 | octet products bounded 7 | largest of any length 2e+14 GeV with 20 values
+cost 1e-29 | octet products bounded 8 | largest of any length 1e+14 GeV with 17 values
+cost 7e-30 | octet products bounded 9 | largest of any length 1e+14 GeV with 4 values
+on ['60.0'] off ['124.0']
+exact ranks: hidden charges 14 broken 14 | extra U(1) on our matter 0 | hidden generators broken, roots included 22
+V 3.06e-91 | values 0.000331 to 0.362 | real conditions 36 of 74
+$ lists P1
+P1 complete to 11 values | longer products added 162 73 s
+$ masses P1
+   8 ['9.2e+13 to 1.1e+14']
+   W ['8.1e+13 to 1.1e+14']
+   tuned ['7.2e+14 to 2.1e+15']
+   Q ['1.5e+17 to 1.7e+17']
+   d ['3.0e+17 to 3.0e+17', '2.5e+17 to 2.6e+17', '8.4e+16 to 8.9e+16', '2.6e+16 to 2.8e+16', '9.7e+15 to 2.5e+16', '2.2e+15 to 8.0e+15', '2.2e+14 to 2.0e+15', '8.2e+11 to 2.0e+12']
+   e ['4.1e+17 to 4.2e+17', '3.1e+17 to 3.1e+17']
+   L ['4.4e+17 to 4.5e+17', '1.7e+15 to 2.4e+15', '1.3e+17 to 1.4e+17', '2.6e+16 to 2.9e+16', '1.6e+14 to 2.6e+15']
+   up ['2.3e-01 to 9.0e-01', '4.2e-04 to 8.0e-02', '1.6e-04 to 7.5e-03']
+   down ['1.8e-03 to 1.3e-01', '4.5e-04 to 1.1e-02', '1.5e-05 to 7.4e-04']
+   leptons ['5.8e-03 to 1.9e-02', '3.2e-05 to 8.5e-04', '2.5e-09 to 3.4e-05']
+   mixing ['1.1e-01 to 8.8e-01', '1.7e-03 to 1.0e+00', '5.0e-04 to 9.9e-01']
+   largest error of 1/alpha at M_Z, gauginos 3 TeV {'m_S 1e+07, factor 1': [1.46, 1.72, '0 of 8'], 'm_S 1e+07, factor 3': [0.07, 0.32, '8 of 8'], 'm_S 1e+08, factor 1': [1.44, 1.82, '0 of 8'], 'm_S 1e+08, factor 3': [0.05, 0.2, '8 of 8'], 'm_S 1e+09, factor 1': [1.28, 1.75, '0 of 8'], 'm_S 1e+09, factor 3': [0.11, 0.27, '8 of 8'], 'm_S 5e+09, factor 1': [1.24, 1.79, '0 of 8'], 'm_S 5e+09, factor 3': [0.08, 0.34, '8 of 8']}
+$ lists P2
+P2 complete to 11 values | longer products added 160 87 s
+$ masses P2
+   8 ['8.1e+13 to 1.1e+14']
+   W ['8.8e+13 to 1.1e+14']
+   tuned ['7.4e+14 to 1.5e+15']
+   Q ['5.6e+16 to 6.8e+16']
+   d ['3.3e+17 to 3.3e+17', '2.9e+17 to 2.9e+17', '9.8e+16 to 1.0e+17', '1.7e+16 to 1.7e+16', '6.0e+15 to 1.5e+16', '1.4e+15 to 4.6e+15', '1.8e+14 to 1.7e+15', '3.8e+11 to 1.8e+12']
+   e ['4.6e+17 to 4.6e+17', '3.7e+17 to 3.7e+17']
+   L ['4.4e+17 to 4.4e+17', '1.2e+15 to 2.3e+15', '5.4e+16 to 5.8e+16', '9.9e+15 to 1.2e+16', '1.2e+14 to 1.9e+15']
+   up ['2.6e-01 to 8.9e-01', '3.1e-03 to 2.3e-01', '1.3e-04 to 2.2e-02']
+   down ['3.0e-03 to 1.6e-01', '1.7e-04 to 5.2e-03', '9.7e-06 to 6.2e-04']
+   leptons ['2.6e-03 to 7.7e-03', '9.2e-05 to 1.3e-03', '1.6e-07 to 6.1e-05']
+   mixing ['2.5e-01 to 1.0e+00', '9.5e-02 to 1.0e+00', '2.5e-02 to 9.7e-01']
+   largest error of 1/alpha at M_Z, gauginos 3 TeV {'m_S 1e+07, factor 1': [0.81, 1.27, '0 of 8'], 'm_S 1e+07, factor 3': [0.0, 0.03, '8 of 8'], 'm_S 1e+08, factor 1': [0.93, 1.5, '0 of 8'], 'm_S 1e+08, factor 3': [0.0, 0.04, '8 of 8'], 'm_S 1e+09, factor 1': [1.07, 1.62, '0 of 8'], 'm_S 1e+09, factor 3': [0.0, 0.09, '8 of 8'], 'm_S 5e+09, factor 1': [1.03, 1.45, '0 of 8'], 'm_S 5e+09, factor 3': [0.0, 0.0, '8 of 8']}
+$ higher P1 7
+to 3 fields: equations 11 (fields on: 0), with one product 5, independent 11 | products with every field on, all orders so far {} | names of new  0 s
+to 4 fields: equations 11 (fields on: 0), with one product 1, independent 11 | products with every field on, all orders so far {} | names of new ['0.3', '0.5', '1.0', '6.0', '7.0', '16.0', '44.0', '79.0', '84.0', '87.1', '94.1'] 0 s
+to 5 fields: equations 12 (fields on: 0), with one product 1, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 6 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 7 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+unknowns: 37 values - 22 removed by the broken generators (complex)
+P1 to 7 fields, draw 0 | equations 12 | cost 5e-30 | sizes changed by a factor 0.96 to 1.05 | 124.0 = 1.8e-02 | generators broken 22 (22nd 3e-02, 23rd 1e-16) | largest octet product 1e+14 GeV
+P1 to 7 fields, draw 1 | equations 12 | cost 5e-30 | sizes changed by a factor 0.80 to 1.34 | 124.0 = 3.1e-02 | generators broken 22 (22nd 4e-02, 23rd 5e-17) | largest octet product 2e+14 GeV
+P1 to 7 fields, draw 2 | equations 12 | cost 5e-30 | sizes changed by a factor 0.90 to 1.06 | 124.0 = 1.9e-02 | generators broken 22 (22nd 3e-02, 23rd 7e-17) | largest octet product 1e+14 GeV
+$ higher P2 7
+to 3 fields: equations 11 (fields on: 0), with one product 5, independent 11 | products with every field on, all orders so far {} | names of new  0 s
+to 4 fields: equations 11 (fields on: 0), with one product 1, independent 11 | products with every field on, all orders so far {} | names of new ['0.3', '0.5', '1.0', '6.0', '7.0', '16.0', '44.0', '79.0', '84.0', '87.1', '94.1'] 0 s
+to 5 fields: equations 12 (fields on: 0), with one product 1, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 6 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 7 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+unknowns: 37 values - 22 removed by the broken generators (complex)
+P2 to 7 fields, draw 0 | equations 12 | cost 6e-30 | sizes changed by a factor 0.92 to 1.08 | 124.0 = 1.1e-02 | generators broken 22 (22nd 3e-02, 23rd 6e-17) | largest octet product 9e+13 GeV
+P2 to 7 fields, draw 1 | equations 12 | cost 4e-30 | sizes changed by a factor 0.69 to 1.44 | 124.0 = 2.3e-02 | generators broken 22 (22nd 3e-02, 23rd 5e-17) | largest octet product 1e+14 GeV
+P2 to 7 fields, draw 2 | equations 12 | cost 7e-30 | sizes changed by a factor 0.91 to 1.07 | 124.0 = 1.3e-02 | generators broken 22 (22nd 3e-02, 23rd 6e-17) | largest octet product 1e+14 GeV
+$ light P1 9 100
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['8.0e-16', '9.9e-12', '3.5e-09', '1.3e+06', '3.0e+08']
+$ light P2 9 100
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['8.2e-15', '3.6e-13', '8.8e-10', '4.9e+05', '3.6e+08']
+$ proton P2
+100 largest coefficient x M: uude, QQQL [1.2489224e+06 4.0000000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 2.4e+10 GeV
+101 largest coefficient x M: uude, QQQL [2.722274e+05 2.100000e+00] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.1e+10 GeV
+102 largest coefficient x M: uude, QQQL [5.371505e+05 2.000000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.6e+10 GeV
+103 largest coefficient x M: uude, QQQL [5.209137e+05 5.000000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.6e+10 GeV
+$ proton P1
+100 largest coefficient x M: uude, QQQL [3.294888e+05 1.000000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.2e+10 GeV
+101 largest coefficient x M: uude, QQQL [2.569591e+05 1.000000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.1e+10 GeV
+102 largest coefficient x M: uude, QQQL [3.79512e+05 1.00000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.3e+10 GeV
+103 largest coefficient x M: uude, QQQL [235198.      0.] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.0e+10 GeV
+$ strong P1
+P1 factor 1 | strong couplings at M_Z that pass: none
+P1 factor 1 | strong couplings at M_Z that pass: none
+P1 factor 1 | strong couplings at M_Z that pass: none
+P1 factor 3 | strong couplings at M_Z that pass: (0.1, 0.15)
+P1 factor 3 | strong couplings at M_Z that pass: (0.1, 0.15)
+P1 factor 3 | strong couplings at M_Z that pass: (0.1, 0.15)
+$ strong P2
+P2 factor 1 | strong couplings at M_Z that pass: none
+P2 factor 1 | strong couplings at M_Z that pass: none
+P2 factor 1 | strong couplings at M_Z that pass: none
+P2 factor 3 | strong couplings at M_Z that pass: (0.09, 0.13)
+P2 factor 3 | strong couplings at M_Z that pass: (0.09, 0.14)
+P2 factor 3 | strong couplings at M_Z that pass: (0.09, 0.14)
+$ after P1 to 7 fields, draw 0
+P1 to 7 fields, draw 0 complete to 9 values | longer products added 182 100 s
+   8 ['9.1e+13 to 1.1e+14']
+   W ['9.1e+13 to 1.1e+14']
+   tuned ['1.2e+15 to 1.9e+15']
+   Q ['1.6e+17 to 1.8e+17']
+   d ['3.0e+17 to 3.1e+17', '2.5e+17 to 2.5e+17', '8.6e+16 to 9.1e+16', '2.5e+16 to 2.8e+16', '1.6e+16 to 2.3e+16', '7.5e+15 to 8.2e+15', '1.3e+15 to 1.7e+15', '2.3e+13 to 2.6e+13']
+   e ['4.1e+17 to 4.2e+17', '3.1e+17 to 3.2e+17']
+   L ['4.5e+17 to 4.5e+17', '1.8e+15 to 2.3e+15', '1.4e+17 to 1.5e+17', '2.9e+16 to 3.0e+16', '1.6e+14 to 2.1e+15']
+   up ['2.5e-01 to 8.9e-01', '3.0e-04 to 6.9e-02', '1.5e-04 to 9.2e-03']
+   down ['2.2e-03 to 1.5e-01', '2.0e-04 to 6.4e-03', '1.7e-10 to 3.6e-06']
+   leptons ['6.2e-03 to 2.1e-02', '3.0e-05 to 5.7e-04', '6.9e-09 to 9.8e-06']
+   mixing ['1.2e-01 to 6.3e-01', '1.3e-03 to 1.0e+00', '3.6e-05 to 9.9e-01']
+   largest error of 1/alpha at M_Z, gauginos 3 TeV {'m_S 1e+07, factor 1': [1.12, 1.53, '0 of 4'], 'm_S 1e+07, factor 3': [0.07, 0.15, '4 of 4'], 'm_S 1e+08, factor 1': [1.41, 1.51, '0 of 4'], 'm_S 1e+08, factor 3': [0.03, 0.14, '4 of 4'], 'm_S 1e+09, factor 1': [1.35, 1.71, '0 of 4'], 'm_S 1e+09, factor 3': [0.02, 0.06, '4 of 4'], 'm_S 5e+09, factor 1': [1.19, 1.31, '0 of 4'], 'm_S 5e+09, factor 3': [0.09, 0.12, '4 of 4']}
+$ after P2 to 7 fields, draw 1
+P2 to 7 fields, draw 1 complete to 9 values | longer products added 176 148 s
+   8 ['7.0e+13 to 8.4e+13']
+   W ['7.4e+13 to 7.8e+13']
+   tuned ['5.2e+14 to 1.1e+15']
+   Q ['6.6e+16 to 7.1e+16']
+   d ['3.3e+17 to 3.3e+17', '2.9e+17 to 3.0e+17', '9.5e+16 to 9.9e+16', '1.2e+16 to 1.2e+16', '7.3e+15 to 1.1e+16', '4.3e+15 to 4.7e+15', '1.1e+15 to 1.4e+15', '6.1e+13 to 6.4e+13']
+   e ['4.6e+17 to 4.6e+17', '3.7e+17 to 3.7e+17']
+   L ['4.4e+17 to 4.4e+17', '1.1e+15 to 1.8e+15', '6.2e+16 to 6.4e+16', '1.1e+16 to 1.2e+16', '1.3e+14 to 1.6e+15']
+   up ['2.6e-01 to 8.9e-01', '2.5e-03 to 1.3e-01', '1.0e-04 to 2.2e-02']
+   down ['2.8e-03 to 1.6e-01', '2.1e-04 to 6.0e-03', '7.7e-09 to 4.5e-06']
+   leptons ['2.7e-03 to 8.4e-03', '3.7e-05 to 2.1e-03', '3.0e-08 to 9.6e-06']
+   mixing ['2.4e-01 to 1.0e+00', '6.0e-02 to 1.0e+00', '8.2e-03 to 9.7e-01']
+   largest error of 1/alpha at M_Z, gauginos 3 TeV {'m_S 1e+07, factor 1': [0.68, 1.17, '0 of 4'], 'm_S 1e+07, factor 3': [0.0, 0.0, '4 of 4'], 'm_S 1e+08, factor 1': [0.78, 1.0, '0 of 4'], 'm_S 1e+08, factor 3': [0.0, 0.0, '4 of 4'], 'm_S 1e+09, factor 1': [0.72, 1.08, '0 of 4'], 'm_S 1e+09, factor 3': [0.0, 0.0, '4 of 4'], 'm_S 5e+09, factor 1': [0.9, 1.29, '0 of 4'], 'm_S 5e+09, factor 3': [0.0, 0.0, '4 of 4']}
+$ second P1
+17:12:31
+states on 37 | largest |D| of 22 charges 1.73e-17 | of 16 roots 7.82e-18 with products in 2 of them
+sum of all charges [0, 0, 0, 0, -1728, 5184, 576, 1152, 1152, 576, 1152, 576, -1152, -576, 0, 0, 1152, 576, 1152, 576, 0, 0] | FI term, largest 0.0253
+equations F with some product, over all 272 states: 10 | products {3: 2, 5: 2, 6: 2, 14: 4, 15: 2, 35: 3, 105: 3, 172: 3, 181: 2, 195: 2} | equations of states that are ON []
+largest |F| 2.34e-18 | largest |F| / sum of moduli 3.9e-16 | smallest sum of moduli 3.89e-6
+V = sum |F|^2 + |D|^2 1.41e-33 | W to four fields: products with every state on 0.0
+W of 3 fields: change under the 16 roots / size 5.44e-17 | terms whose charges do not add to zero 0
+W of 4 fields: change under the 16 roots / size 9.98e-10 | terms whose charges do not add to zero 0
+generators of the gauge group: 18 charges + 16 roots = 34
+singular values of T x: 1.10e+00 4.70e-01 3.69e-01 3.34e-01 3.29e-01 3.29e-01 3.08e-01 2.44e-01 2.11e-01 1.90e-01 1.87e-01 1.87e-01 1.81e-01 1.72e-01 1.51e-01 1.15e-01 1.05e-01 7.98e-02 4.85e-02 4.64e-02 4.64e-02 3.15e-02 4.55e-17 3.02e-17 2.31e-17 1.04e-17 2.34e-18 1.69e-18 7.07e-21 6.27e-34 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+largest gap after 22 ratio 6.9e+14 | forces left 12
+vector masses squared (all 38 real generators, arbitrary normalisation): 1.2e+00 2.2e-01 2.2e-01 2.2e-01 1.4e-01 1.2e-01 9.5e-02 6.9e-02 6.6e-02 4.7e-02 4.4e-02 3.7e-02 3.7e-02 3.7e-02 3.7e-02 3.1e-02 2.3e-02 1.3e-02 1.2e-02 6.4e-03 2.4e-03 1.1e-03 5.3e-17 2.2e-17 2.4e-18 9.9e-19 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 -7.3e-18 -1.9e-17 -3.0e-17 -2.5e-16
+exact rank of the charges of the 37 states on: 14
+rank with the SM-charged states added 18 | colour 2 + weak 1 + hypercharge 1 = 4 expected above the vacuum
+6Y on the 37 states {'0'} | 6Y takes the values [-6, -4, -3, -2, -1, 0, 1, 2, 3, 6] whole: True
+projected charges: rank on 14 | with one e added 15 | with all matter 15 => charges on matter besides 6Y: 0
+electric charge, whole for every colour singlet combination: Counter({'0': 176, '2/3': 48, '1/3': 48}) Counter({'0': 272})
+only charges without the 8 hidden root pairs rank of T x 14
+$ second P2
+17:12:37
+states on 37 | largest |D| of 22 charges 5.64e-17 | of 16 roots 2.05e-18 with products in 2 of them
+sum of all charges [0, 0, 0, 0, -1728, 5184, 576, 1152, 1152, 576, 1152, 576, -1152, -576, 0, 0, 1152, 576, 1152, 576, 0, 0] | FI term, largest 0.0253
+equations F with some product, over all 272 states: 10 | products {3: 2, 5: 2, 6: 2, 14: 4, 15: 2, 35: 3, 105: 3, 172: 3, 181: 2, 195: 2} | equations of states that are ON []
+largest |F| 2.42e-18 | largest |F| / sum of moduli 4.52e-16 | smallest sum of moduli 3.31e-6
+V = sum |F|^2 + |D|^2 9.75e-33 | W to four fields: products with every state on 0.0
+W of 3 fields: change under the 16 roots / size 5.44e-17 | terms whose charges do not add to zero 0
+W of 4 fields: change under the 16 roots / size 9.98e-10 | terms whose charges do not add to zero 0
+generators of the gauge group: 18 charges + 16 roots = 34
+singular values of T x: 1.08e+00 4.89e-01 4.11e-01 3.48e-01 3.48e-01 3.45e-01 3.21e-01 2.64e-01 2.03e-01 1.93e-01 1.79e-01 1.78e-01 1.78e-01 1.74e-01 1.47e-01 1.11e-01 1.00e-01 7.16e-02 4.47e-02 3.74e-02 3.74e-02 2.75e-02 9.72e-17 1.92e-17 1.12e-17 8.42e-18 2.61e-18 2.03e-18 6.56e-23 7.46e-34 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+largest gap after 22 ratio 2.8e+14 | forces left 12
+vector masses squared (all 38 real generators, arbitrary normalisation): 1.2e+00 2.4e-01 2.4e-01 2.4e-01 1.7e-01 1.2e-01 1.1e-01 7.4e-02 6.1e-02 5.4e-02 3.8e-02 3.6e-02 3.3e-02 3.3e-02 3.3e-02 3.3e-02 2.2e-02 1.3e-02 1.1e-02 5.1e-03 2.0e-03 8.3e-04 8.6e-18 5.9e-18 1.9e-18 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 -1.1e-17 -2.5e-17 -2.6e-17 -1.0e-16 -1.1e-16
+exact rank of the charges of the 37 states on: 14
+rank with the SM-charged states added 18 | colour 2 + weak 1 + hypercharge 1 = 4 expected above the vacuum
+6Y on the 37 states {'0'} | 6Y takes the values [-6, -4, -3, -2, -1, 0, 1, 2, 3, 6] whole: True
+projected charges: rank on 14 | with one e added 15 | with all matter 15 => charges on matter besides 6Y: 0
+electric charge, whole for every colour singlet combination: Counter({'0': 176, '2/3': 48, '1/3': 48}) Counter({'0': 272})
+only charges without the 8 hidden root pairs rank of T x 14
+$ heavy P1
+17:12:45
+P1 {'m_S 1e+10, factor 1': [1.2, 1.58, '0 of 8'], 'm_S 1e+10, factor 3': [0.18, 0.35, '8 of 8'], 'm_S 3e+10, factor 1': [1.49, 1.82, '0 of 8'], 'm_S 3e+10, factor 3': [0.08, 0.23, '8 of 8'], 'm_S 1e+11, factor 1': [1.24, 1.71, '0 of 8'], 'm_S 1e+11, factor 3': [0.15, 0.34, '8 of 8']}
+$ heavy P2
+17:13:09
+P2 {'m_S 1e+10, factor 1': [1.27, 1.68, '0 of 8'], 'm_S 1e+10, factor 3': [0.0, 0.0, '8 of 8'], 'm_S 3e+10, factor 1': [0.97, 1.62, '0 of 8'], 'm_S 3e+10, factor 3': [0.0, 0.09, '8 of 8'], 'm_S 1e+11, factor 1': [1.1, 1.51, '0 of 8'], 'm_S 1e+11, factor 3': [0.0, 0.0, '8 of 8']}
+$ heavy P1 to 7 fields, draw 0
+17:13:39
+P1 to 7 fields, draw 0 {'m_S 1e+10, factor 1': [1.18, 1.55, '0 of 4'], 'm_S 1e+10, factor 3': [0.02, 0.05, '4 of 4'], 'm_S 3e+10, factor 1': [1.4, 1.56, '0 of 4'], 'm_S 3e+10, factor 3': [0.05, 0.18, '4 of 4'], 'm_S 1e+11, factor 1': [1.14, 1.38, '0 of 4'], 'm_S 1e+11, factor 3': [0.09, 0.12, '4 of 4']}
+$ heavy P2 to 7 fields, draw 1
+17:13:56
+P2 to 7 fields, draw 1 {'m_S 1e+10, factor 1': [0.91, 1.14, '0 of 4'], 'm_S 1e+10, factor 3': [0.0, 0.0, '4 of 4'], 'm_S 3e+10, factor 1': [0.76, 1.05, '0 of 4'], 'm_S 3e+10, factor 3': [0.0, 0.0, '4 of 4'], 'm_S 1e+11, factor 1': [0.97, 1.31, '0 of 4'], 'm_S 1e+11, factor 3': [0.0, 0.0, '4 of 4']}
+$ proton P1 to 7 fields, draw 0
+17:14:06
+100 largest coefficient x M: uude, QQQL [1.91374e+04 1.00000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 3.0e+09 GeV
+101 largest coefficient x M: uude, QQQL [1.80449e+04 3.00000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 2.9e+09 GeV
+102 largest coefficient x M: uude, QQQL [18630.     0.] direct uude 0.0 | least m_S, gauginos at 3 TeV: 2.9e+09 GeV
+103 largest coefficient x M: uude, QQQL [1.86743e+04 1.00000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 2.9e+09 GeV
+$ proton P2 to 7 fields, draw 1
+17:14:24
+100 largest coefficient x M: uude, QQQL [7.4594e+03 5.0000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.9e+09 GeV
+101 largest coefficient x M: uude, QQQL [7.7245e+03 1.6000e+00] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.9e+09 GeV
+102 largest coefficient x M: uude, QQQL [7.7472e+03 1.0000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.9e+09 GeV
+103 largest coefficient x M: uude, QQQL [7.9416e+03 6.0000e-01] direct uude 0.0 | least m_S, gauginos at 3 TeV: 1.9e+09 GeV
+$ light P2 9 101
+17:19:33
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['2.8e-14', '3.4e-12', '5.0e-10', '1.0e+06', '4.4e+09']
+$ light P1 to 7 fields, draw 0 9 100
+17:24:10
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['7.5e-16', '2.3e-12', '5.8e-09', '7.3e+09', '5.1e+10']
+$ light P2 to 7 fields, draw 1 9 100
+17:29:46
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['1.6e-15', '9.5e-14', '3.9e-11', '2.1e+08', '1.6e+11']
+$ light P1 9 101
+17:34:32
+odd neutral fields 66 eaten 2 | unpaired to 9 values: 0 | five lightest masses, GeV ['1.8e-16', '2.9e-12', '3.7e-08', '1.1e+05', '6.0e+09']
+$ sets 0 266 7   (three times; the last output)
+266 parents of 514 supports | done 38 Counter({'possible': 34, 'infeasible': 2, 'clock': 2})
+small values needed [('', 23), ('91.0', 4), ('76.0', 3), ('23.2 91.0', 1), ('44.0', 1), ('62.0', 1), ('111.0 118.0', 1)]

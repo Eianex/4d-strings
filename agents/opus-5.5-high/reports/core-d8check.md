@@ -1,5 +1,7 @@
 # core-d8check: ¿de verdad no caben ocho dimensiones?
 
+> **Nota del 30 de diciembre de 2026, integración 77.** Registrado como R12780 a R12785. Segunda derivación de la misma línea; no es una revisión de fuera. Repetido al integrar, con la misma salida. La frase corta de la ley ya lleva «cerrada» y las dos observaciones.
+
 **Decisión en 4D que cambia:** ninguna frase cae. El paso 3 de la ley («entre 3 y 10 solo cabe 4») **se mantiene en D = 8**, con dos condiciones que hay que decir en voz alta.
 
 **Resquicios abiertos:**

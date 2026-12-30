@@ -4,6 +4,8 @@
 
 # core-three-colours: ¿es 3 el menor número de colores con el que la ley funciona?
 
+> **Nota del 30 de diciembre de 2026, integración 77.** Registrado como R12800 a R12807; un autor. Repetido al integrar, con la misma salida.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12800 a R12807, solo propuestas. Rama `opus-5.5-high/core-three-colours`. Un autor, sin revisar. Programa: [core_three_colours.py](../scripts/core_three_colours.py), unos 3 segundos, exacto; salida en [core_three_colours.txt](../data/core_three_colours.txt). No construye cuerdas. Casi todo es física conocida puesta en orden; no reclamo novedad.
 
 ## 1. Una página para el propietario

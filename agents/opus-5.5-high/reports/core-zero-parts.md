@@ -4,6 +4,8 @@
 
 # core-zero-parts: ¿«tres partes pedidas, tres planos» explica el 4?
 
+> **Nota del 30 de diciembre de 2026, integración 77.** Registrado como R12760 a R12771; un autor. Repetido al integrar, con la misma salida.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12760 a R12771, solo propuestas. Rama `opus-5.5-high/core-zero`. Un autor, sin revisar, nivel árbol salvo donde lo digo. Programa: [core_zero_parts.py](../scripts/core_zero_parts.py), unos segundos; salida: [core_zero_parts.txt](../data/core_zero_parts.txt). *El archivo no se llama `core-zero.md` porque ese ya existe y trata de otra cosa (R11280 a R11290).*
 
 ## 1. Una página para el propietario

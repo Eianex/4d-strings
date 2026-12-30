@@ -8968,3 +8968,78 @@ def test_r12560_r12690_stored_data_of_integration_76() -> None:
     for dilaton, other, n, mean in cases:
         assert abs(2 - 6 * (dilaton**2 + other**2 / n) - mean) < 0.01
     assert "dilaton 1, values 0.29" in share and "missing 1.71" in share
+
+
+def test_r12760_r12807_stored_data_of_integration_77() -> None:
+    """Integration 77: sums of three and five forces on one family, colours, parts by dimension."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def total(fields, c, w, y):
+        """Sum of colour^c weak^w Y^y over handed fields (number, colour, weak, hypercharge)."""
+        colour = {3: (1, 1, -2), -3: (-1, -1, 2), 1: (0,)}
+        weak = {1: (Fr(0),), 2: (Fr(1, 2), Fr(-1, 2)), 3: (Fr(1), Fr(0), Fr(-1))}
+        return sum(
+            n * a**c * b**w * h**y for n, k, v, h in fields for a in colour[k] for b in weak[v]
+        )
+
+    def sums(n):
+        return [(c, w, n - c - w) for c in range(n + 1) for w in range(n + 1 - c)]
+
+    family = [
+        (1, 3, 2, Fr(1, 6)),
+        (1, -3, 1, Fr(-2, 3)),
+        (1, -3, 1, Fr(1, 3)),
+        (1, 1, 2, Fr(-1, 2)),
+        (1, 1, 1, Fr(1)),
+    ]
+    # D = 4: every sum of three forces is zero. D = 8, five forces: the two that fail
+    assert all(total(family, *s) == 0 for s in sums(3))
+    assert total(family, 1, 0, 0) == total(family, 0, 0, 1) == 0
+    unit = 6 * Fr(1, 2)  # colour^3 of a triplet is -6, weak^2 of a doublet 1/2
+    assert total(family, 3, 2, 0) == -unit  # R12780: one doublet, nobody subtracts
+    assert total(family, 2, 2, 1) == unit * Fr(1, 6)  # R12801, with 12 y = 0 for a family
+    assert total(family, 3, 0, 2) / -6 == Fr(-1, 2)  # R12782: -1/24 against 1/12
+    assert sum(n * len((0,) * v) * h for n, k, v, h in family if abs(k) == 3) == 0  # Yc
+    assert 3 * Fr(1, 6) - Fr(1, 2) == 0  # Yw
+    # R12785: other handed matter with both forces can cancel the five-force sums
+    other = [(4, 3, 2, Fr(0)), (1, -3, 3, Fr(0)), (5, -3, 1, Fr(0))]
+    assert all(total(other, *s) == 0 for s in sums(5))
+    eight = (data / "core_d8check.txt").read_text()
+    assert "n_Q = 2, N_3 = 24, N_3/n_Q = 12" in eight  # R12783
+    assert "'trW^2': 1/12, 'Y^2': -1/24, 'trR^2': 0" in eight
+    k3, k2 = re.search(r"sums: \((.*?)\)/\((.*?)\) ; k2: 12\*n_Q", eight).groups()
+    assert k3 == "n_3 + 31*n_6 + 2*n_Q" and k2 == "n_3 + 7*n_6 + 2*n_Q"  # R12781: n_6 = 0, k_3 = 1
+
+    # R12802, R12805, R12807
+    for n in range(1, 10):
+        y = Fr(1, 2 * n)
+        proton = [q * (y + Fr(1, 2)) + (n - q) * (y - Fr(1, 2)) for q in range(n + 1)]
+        whole = all(q.denominator == 1 for q in proton)
+        assert n * y == Fr(1, 2) and whole == (n % 2 == 1) == ((n + 1) % 2 == 0)
+    assert [n for n in range(1, 60) if 2 ** (n + 1) == 4 * (n + 1)] == [3]
+
+    def room(n, k):
+        return Fr(k * (n * n - 1), k + n) + Fr(3 * k, k + 2) + 1
+
+    assert [max(n for n in range(2, 60) if room(n, k) <= 22) for k in (1, 2, 3)] == [21, 11, 8]
+
+    # R12760 to R12762: parts asked, dilaton and one circle; the imposed half per direction
+    for dim in range(3, 10):
+        asked, dilaton = Fr(2 * (dim - 1), dim - 2), Fr(2, dim - 2)
+        assert asked == dilaton + 2
+        assert asked - Fr(10 - dim, 2) == Fr((dim - 4) ** 2, 2 * (dim - 2))
+    hits = {
+        c: [d for d in range(3, c) if Fr(2 * (d - 1), d - 2) == Fr(c - d, 2)] for c in range(5, 27)
+    }
+    assert {c: d for c, d in hits.items() if d} == {10: [4], 11: [3, 6]}
+    # R12767: 2p - 1 and 4p(1 - 2p) are never positive together
+    shares = [Fr(i, 100) for i in range(101)]
+    both = [p for p in shares if 2 * p - 1 >= 0 and 4 * p * (1 - 2 * p) >= 0]
+    assert both == [Fr(1, 2)]
+    zero = (data / "core_zero_parts.txt").read_text()  # R12771
+    assert len(re.findall(r"^   \d+ \w .*must sit at fixed points: \['", zero, re.M)) == 9
+    counts = [int(x) for x in re.findall(r"light family member.*: (\d+)$", zero, re.M)]
+    assert counts == [14, 15, 9] and sum(counts) == 38

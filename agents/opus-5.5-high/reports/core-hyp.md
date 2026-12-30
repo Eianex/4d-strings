@@ -2,6 +2,8 @@
 
 # core-hyp: ¿cuánto impone de verdad la ley?
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13140 a R13150; un autor, casi todo a mano. Repetido al integrar, con la misma salida. «Energías separadas» (R13141), el eslabón más débil, está en revisión (`core-review3`, en marcha).
+
 ## Una página para el propietario
 
 **La frase, sin tocar.**

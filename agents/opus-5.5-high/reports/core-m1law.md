@@ -2,6 +2,8 @@
 
 # core-m1law: la ley, contada con M1
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13120 a R13129; un autor. Repetido al integrar, con la misma salida. **CORRECCIÓN** (R13160, `core-steps1`): la vibración de 1/6 la usan 123 de los 272 campos, en cuatro clases, y no solo la clase de A. La pregunta del apartado 9 está respondida: la Q de esa clase es ligera en el punto de `core-fair1` (R13163).
+
 **Veredicto: se sostiene con cambios.** En M1 no se puede decir «una sola operación» ni «el lado de las cargas no gira».
 
 **Los tres pasos.**

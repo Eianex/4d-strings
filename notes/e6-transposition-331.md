@@ -9568,6 +9568,7 @@ Error en 1/α; se admite 0,5.
 
 **Revisión interna (R13080 a R13086, `core_review2.py`, informe `core-review2.md`).** Otro agente de la misma línea y modelo; derivación propia anterior a la lectura. La frase aguanta: *deducida bajo H1 a H8*.
 
+- *Corregido en la sección 528: de H1 a H4 solo quedan impuestas dos palabras, «cerrada» y «poco».*
 - Impuestas: H1, mundo plano, uniforme, sin bordes, dilatón constante; H2, primer orden y un juego de compañeros de espín; H3, quarks y fuerzas son estados de la cuerda cerrada; H4, interior unitario, energías separadas, un vacío.
 - Observadas en 4D: H5, igual número de quarks y antiquarks zurdos; H6, con mano solo 3 y 3̄; H7, la débil es SU(2). Lectura: H8, fase sin romper y sin parejas espejo.
 - D = 12: tr C³ tr W² (tr C² + tr W² − p₁) / 288, pagable con niveles 1 y 1. Solo lo quita D ≤ 10 (R13082).
@@ -9608,7 +9609,7 @@ Error en 1/α; se admite 0,5.
 - **CONTRAEJEMPLOS:** la quíntica, 100 y, dividida por 5 × 5, 4; las 14 cuerdas de R12304, recontadas, 1, 2, 4, 5, 7 y 8. Fuerzas E₆, SO(10) y SU(5), no las nuestras.
 - **CAUSA DESCONOCIDA**, tres familias: el 24 está probado y no lo es. Vía cerrada.
 
-## 526. M1 con un Higgs ajustado a mano (R12900 a R12911), en revisión
+## 526. M1 con un Higgs ajustado a mano (R12900 a R12911), corregido en 527 y 530
 
 `core_fair1.py`; informe `core-fair1.md`. Un autor, nivel árbol.
 
@@ -9621,9 +9622,63 @@ Error en 1/α; se admite 0,5.
 - Elegidos: los campos, una masa de Higgs, m_S, los gauginos y las 16 direcciones. Reproducidos: ninguno. M56 no ha pasado por esta búsqueda.
 - **Decisión:** M1 abierta, propuesta por delante de M56 hasta que cierre `core-review1`.
 
+## 527. M1, primera candidata provisional (R13040 a R13052)
+
+`core_review1.py`, `core_review1_terms.py`, `core_review1_rule.py`; informe `core-review1.md`. Otro agente de la misma línea y modelo, programa propio.
+
+- **Confirmado:** D = 0 (22 cargas, 16 raíces) y F = 0 hasta cuatro campos en los 272 estados; se rompen 22 de 34 generadores, con salto de 9 · 10⁻² a 10⁻¹⁶; 12 fuerzas, sin B − L, cargas enteras.
+- **CORRECCIÓN de R12905 y R12907.** La ecuación de 16.0 da 69 · 101 = 10.1 · 28, y la de 79.0, 48 · 101 · 115 = −0,503 · 10.1 · 80. Con ellas, los cinco productos de la ecuación de 87.1 (dos clases de seis campos y una de siete) son uno solo, 10.1 · 28 · 48 · 80 · 118, con coeficiente α − β − γ ÷ 1,99 sin calcular. Los 37 valores no son un vacío desde seis campos, salvo cancelación.
+- Con 124.0 entre 0,015 y 0,022 hay ceros a seis y a siete campos, tres sorteos de tres, con 22 generadores rotos. A cuatro y cinco campos ese valor deja sola a la misma ecuación: solo equilibra a los productos de seis. Con ocho, 29 ecuaciones (25 sin 124.0) y ningún cero encontrado: abierto.
+- **CORRECCIÓN de R12908.** Con el bloque de Higgs ajustado de forma coherente: up 0, 9, 10 o más; down 2, 6, 14; leptones 4, 9, 15 (51 con 53.0). Con 14 y 39.1: 2, 2, 3; 2, 8, 11; 5, 7, 12.
+- 249 de 366 productos sin decidir (regla compartida con `core-fair1`). A cero todos: un up, un down y ningún leptón. Apagando uno de cada cuatro: todo sobrevive, 12 de 12.
+- W se anula hasta siete campos y tiene cuatro productos con ocho: sería otro número pequeño (R13050, heurístico).
+- 22 direcciones reales libres dentro de los 37 campos, no 16. Reproducido sin elegir: nada.
+- **Decisión (provisional):** M1 candidata, primera; M56, segunda. M56 no ha pasado por la búsqueda de 7950 casos ni por la prueba de juntar ecuaciones.
+
+## 528. La ley con dos palabras impuestas (R13140 a R13150)
+
+`core_hyp.py`; informe `core-hyp.md`. Un autor; argumentos a mano.
+
+- De las 15 piezas de H1 a H4 (sección 521): 2 impuestas, *cerrada* y *poco a toda distancia*; 5 observadas, 8 deducidas. R13000 no cambia. **CORRECCIÓN de R12687 y de la lista de R13080.**
+- *Energías separadas* (R13141, en revisión): cada estado neutro del interior, de peso h, da una copia del gluon con α′M² = 4h y la misma amplitud de color; en la producción de parejas se suman sin cancelarse. Con un continuo la suma diverge, contra «poco». La gravedad finita sola no basta: una garganta tiene un continuo sobre un escalón (R13142).
+- *Un juego de compañeros por lado:* con dos, 2D ≤ 6 (R13144). *D = 11:* norma (2/3)(−3/2) = −1 (R13146).
+- *Sin mezcla con el interior* (R13149): ∇·(e^{DA − 2Φ}∇A) = 0 y G finita dan ∇A = 0, a primer orden en curvatura, interior completo y sin fuentes. Era una pieza sin escribir.
+- Primer fallo: ninguna cuerda guardada tiene un vacío demostrado que dure con la supersimetría rota.
+
+## 529. La ley contada con M1 (R13120 a R13129)
+
+`core_m1law.py`; informe `core-m1law.md`. Nivel árbol, punto simétrico.
+
+- Dos operaciones: A, de orden 6, gira (1, 1, 2)/6 e intercambia dos parejas de planos A₂ a la izquierda; B, de orden 3, gira (1, −1, 0)/3. A sola gira las seis direcciones.
+- Clase de A: izquierda 20 × (−1/24) + 4 × (1/48) = −3/4 (M56, −1); derecha −1/6 en las dos. Balance 1 + 2 + 1 + 0 = 4 = 1 (espacio) + 3 (ceros). AB: 3. El balance que mezcla A y B no está hecho.
+- Los cuatro planos intercambiados son equivalentes en el código de la red; una fase de 1/3 separa color y débil. No son los del espacio ni dan el cuarto color de R8393.
+- Sextete doblete: 11/12 a niveles (2, 1); 41/48 a (2, 2); 69/80 con Y = 1/6. M1 no tiene sextetes; le sobra una pareja Q espejo (H8).
+- Ninguna de las dos explica D = 4: reparto 22 + 6, red derecha, tres planos y tres familias están puestos a mano.
+
+## 530. El paso no dice la masa (R13160 a R13169)
+
+`core_steps1.py`; informe `core-steps1.md`.
+
+- **PRECISIÓN de R13123:** pagan 1/6 123 de los 272 campos, en las clases B, A, A²B y A²B²; 126 no pagan nada, 21 pagan 1/2 y 2 pagan 1/3.
+- 126 (clase A) y 117 (clase A²B) son Q que pagan 1/6; la primera es ligera y la segunda se une al espejo 49. Las separa la paridad de materia, a todo orden en los valores encendidos, también con 124.0. **Vía cerrada.**
+- Q u H de tres campos: por clases solo cabe u 98 (A²); existe AB × A⁴ × AB² (34, 98, 51). Como mucho un up con masa directa, en todo M1. Ningún L e H_d de tres campos, por cargas.
+- **CORRECCIÓN de R12909:** segundo up ÷ top, 0,011 a 0,030 con el Higgs 51 y 0,13 a 0,51 con el 14 (sin top directo); dato 0,003. Cuál es ligero se elige a mano.
+
+## 531. Qué tumbaría la ley (R13180 a R13191)
+
+`core_tests.py`; informe `core-tests.md`. Un autor; casi todo física conocida.
+
+- R13180 (en revisión): toda copia pesada del gravitón tiene una del gluon y otra del fotón con la misma masa. Una dimensión que notara solo la gravedad tumbaría la ley; sin copias del gluon por debajo de 3 TeV, R < 7 · 10⁻²⁰ m, frente a 38,6 μm explorados.
+- G M_s² = kα ÷ 8 y 1/48 ≤ kα ≤ 1: 6,2 · 10¹⁷ a 4,3 · 10¹⁸ GeV, y niveles hasta unos 50, sin portadores nuevos por debajo.
+- R13187 (en revisión): con la red izquierda congelada, una fuerza nueva es cero o al menos A vol² ÷ 2²² (9 · 10⁻¹¹ en M56). Abierto con tamaños continuos.
+- Q² ≤ A ÷ α_em, sin niveles; pero la cuerda quita solo seis escalares y ningún fermión respecto a pedir que ninguna fuerza se dispare.
+- La desintegración del protón no se deduce. f y E/N del axión no necesitan niveles iguales (R13190). Ninguna prueba toca en la práctica el camino 26, 10, 4.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-m1law`: ¿se cuenta la ley igual con M1 que con M56? `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque solo H3 y H4 de la sección 521. La frase no se toca sin contraejemplo. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
+**Lo primero (en marcha, sin conclusiones).** `core-m1vac`: los tres coeficientes de la ecuación de 87.1 en M1 (87.1 · 10.1 · 28 · 48 · 80 · 118; 87.1 · 48 · 69 · 80 · 101 · 118; 87.1 · 28 · 48 · 48 · 101 · 115 · 118), y luego F con ocho campos dejando valores pequeños a los demás campos pares. Si el punto no tiene arreglo, M56 vuelve a la par o delante. `core-lists`: ¿hay en las listas guardadas una cuerda que junte mejor las fuerzas? `core-review3`: ataque a R13141, R13180 y R13187. **(M1, después)** Rehacer mezclas y cocientes en el punto de 38 valores con el Higgs 51 fijado desde el principio, y las fuerzas y el protón allí. **(M56, para comparar en justicia)** Juntar sus ecuaciones F como en la sección 527 y buscarle punto con la misma vara. **(M56, corta)** El fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886). **(Ley, revisión externa)** R13141 y R13180 por otro modelo.
+
+Anteriores (30 de diciembre, decimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-m1law`: ¿se cuenta la ley igual con M1 que con M56? `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque solo H3 y H4 de la sección 521. La frase no se toca sin contraejemplo. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
 
 Anteriores (30 de diciembre, decimotercera entrada): **Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 

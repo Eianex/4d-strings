@@ -2,6 +2,8 @@
 
 # core-steps1: en qué paso vive cada partícula de M1
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13160 a R13169; un autor. Repetido al integrar, con la misma salida; `extract` no se ha repetido.
+
 **Los pasos.** M1 combina dos operaciones, A y B. Cada partícula nace en una combinación, y cada combinación gira los tres planos internos:
 
 1. *Sin giro.*

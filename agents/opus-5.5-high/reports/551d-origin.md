@@ -1,5 +1,7 @@
 # 551D40AD725A: de dónde sale su contenido, frente a la intuición D = 4
 
+> **Nota del 30 de diciembre de 2026, integración 80.** **PRECISIÓN** (R13127, R13128, `core-m1law`): el punto 6 habla de los ciclos 1, 2, 3 y 6 a la izquierda; las tres cuentas de la ley, 24 + 2, 8 + 2 y 8 − 6 + 2, sí están en M1. Que las seis direcciones se pongan a mano le pasa igual a M56.
+
 Tarea `551d-origin`, `opus-5.5-high` (Fable 5.2), 26 de diciembre de 2026. IDs propuestos R7690 a R7696 (solo propuestas). Sin PR.
 Los criterios se subieron antes de calcular (commit c90b878c) y están al final sin cambios. Las desviaciones están en la sección 7.
 Todo es aritmética exacta de redes (enteros) sobre la definición guardada del modelo. No se recalcula ningún espectro ni se toca ningún vacío.

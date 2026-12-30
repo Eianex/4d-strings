@@ -9324,3 +9324,109 @@ def test_r12900_r13069_stored_data_of_integration_79() -> None:
     assert len(rows) == 14 and {f for *_, f in rows} == {"0"}
     assert {int(n) for g, n, _ in rows if g == "E6"} == {1, 2, 4, 8}
     assert {int(n) for g, n, _ in rows if g == "SO(10)"} == {1, 4, 7, 8}
+
+
+def test_r13040_r13191_stored_data_of_integration_80() -> None:
+    """Integration 80: review of the 37 values of M1, the law told with M1, its two imposed words."""
+    import cmath
+    from collections import Counter
+    from math import comb, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    point = json.loads((data / "core_fair1.json").read_text())["A"]
+    fields = json.loads((data / "a2cubed_551D40AD725A_fields.json").read_text())["fields"]
+    table = json.loads((data / "chosen_551d_quartic.json").read_text())
+    x = {
+        n: cmath.exp(complex(float(r), float(p)))
+        for n, (r, p) in zip(point["names"], point["log values"], strict=True)
+    }
+    raw = dict(zip(point["names"], point["raw"], strict=True))
+
+    # R13040: F = 0 to four fields from the table of W, exact coefficients
+    on = {raw[n]: v for n, v in x.items()}
+    force, size = Counter(), Counter()
+    for ids, c in table["C3"] + table["lambda"]:
+        for k in set(ids):
+            rest = list(ids)
+            rest.remove(k)
+            if all(i in on for i in rest):
+                z = c * (2.0 if ids.count(k) == 2 else 1.0)
+                for i in rest:
+                    z *= on[i]
+                force[k] += z
+                size[k] += abs(z)
+    live = [k for k in size if size[k] > 1e-9]
+    assert live and not set(live) & set(on)
+
+    # R13042: the five products of 87.1 are one product once 16.0 and 79.0 are solved
+    def prod(names):
+        out = 1
+        for n in names.split():
+            out *= x[n]
+        return out
+
+    assert abs(prod("69.0 101.2") - prod("69.1 101.1") - prod("10.1 28.0")) < 1e-12
+    pair = prod("48.0 101.1 115.1") + prod("48.0 101.2 115.0")
+    assert abs(prod("10.1 80.0") + 1.98702365 * pair) < 1e-6 * abs(prod("10.1 80.0"))
+    one = prod("10.1 28.0 48.0 80.0 118.0")
+    two = prod("48.0 69.0 80.0 101.2 118.0") - prod("48.0 69.1 80.0 101.1 118.0")
+    three = prod("28.0 48.0 48.0 118.0") * (prod("101.1 115.1") + prod("101.2 115.0"))
+    assert abs(two / one - 1) < 1e-9 and abs(three / one + 0.503265) < 1e-5
+    six = (
+        "10.1 28.0 48.0 80.0 118.0",
+        "48.0 69.1 80.0 101.1 118.0",
+        "48.0 69.0 80.0 101.2 118.0",
+        "28.0 48.0 48.0 101.1 115.1 118.0",
+        "28.0 48.0 48.0 101.2 115.0 118.0",
+    )
+    sums = set()
+    for names in six:
+        sums.add(tuple(map(sum, zip(*(fields[raw[n]]["charge"] for n in names.split()), strict=True))))
+    left = [tuple(-v for v in s) for s in sums]
+    assert len(sums) == 1 and any(tuple(f["charge"]) == left[0] for f in fields)
+
+    # R13041: 22 of 34 generators; R13045: verdicts of the zero rule
+    assert point["hidden generators broken"] == 22 and 18 + 16 - 22 == 12
+    rule = Counter(json.loads((data / "core_review1.json").read_text())["rule"].values())
+    assert sum(rule.values()) == 366 and rule["many"] == 249
+    assert rule["zero"] + rule["computed, zero"] == 11
+
+    # R13121, R13122, R13126
+    assert 20 * Fr(-1, 24) + 4 * Fr(1, 48) == Fr(-3, 4)
+    for depth, total in (((Fr(1, 3), Fr(1, 3), 0), 4), ((Fr(1, 6), Fr(1, 3), 0), 3)):
+        assert 1 + 6 * depth[0] + 3 * depth[1] + 2 * depth[2] == total
+    sextet = Fr(10, 3) / (2 + 3)
+    assert sextet + Fr(3, 4) / (1 + 2) == Fr(11, 12)
+    assert sextet + Fr(3, 4) / (2 + 2) == Fr(41, 48)
+    assert sextet + Fr(3, 4) / (2 + 2) + Fr(1, 36) / Fr(10, 3) == Fr(69, 80)
+
+    # R13144, R13146: matter asked by n sets of spin partners; negative norm above ten
+    spins = [2, Fr(3, 2), 1, Fr(1, 2)]
+    ask = [
+        sum(comb(n, k) * (-1) ** k * 2 * (6 * j * j - 6 * j + 1) for k, j in enumerate(spins[: n + 1]))
+        for n in range(4)
+    ]
+    assert ask == [26, 15, 6, 0]
+    assert ask[1] / Fr(3, 2) == 10 and ask[2] // 2 == 3
+    assert Fr(2, 3) * (15 - Fr(33, 2)) == -1
+
+    # R13160, R13161, R13164: stored steps of M1
+    assert 123 + 126 + 2 + 21 == len(fields)
+    steps = json.loads((data / "core_steps1.json").read_text())
+    cls = {k: {f["name"]: f["class"] for f in v} for k, v in steps["fields"].items()}
+    closed = [
+        (q, u, h)
+        for q, a in cls["Q"].items()
+        for u, b in cls["u"].items()
+        for h, c in cls["H"].items()
+        if (a[0] + b[0] + c[0]) % 6 == 0 and (a[1] + b[1] + c[1]) % 3 == 0
+    ]
+    assert ("34.0", "98.0", "51.0") in closed and {u for _, u, _ in closed} == {"98.0"}
+    heavy = steps["heavy Q in the 80 sets"]
+    assert sum(heavy.values()) == 80 and not any("126.0" in k for k in heavy)
+
+    # R13182, R13187: string mass from G M^2 = A / 8, and the least strength of a new force
+    low, high = (1.221e19 * sqrt(a / 8) for a in (1 / 48, 1))
+    assert 6.1e17 < low < 6.3e17 and 4.2e18 < high < 4.4e18
+    assert 8.5e-11 < (1 / 25) * (1 / 108) / 2**22 < 9.5e-11

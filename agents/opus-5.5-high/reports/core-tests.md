@@ -2,6 +2,8 @@
 
 # core-tests: ¿qué puede tumbar la ley de dos palabras?
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13180 a R13191; un autor, casi todo física conocida. Repetido al integrar, con la misma salida. Sus dos frases más afiladas, R13180 y R13187, están en revisión (`core-review3`, en marcha).
+
 ## Una página para el propietario
 
 **La ley, sin tocar:** hay una cuerda *cerrada* que interactúa *poco*. No fijo cuántas copias forman cada fuerza (el «nivel»). Pregunto qué prohíbe eso y nada más.

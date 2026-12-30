@@ -4,6 +4,8 @@
 
 # core-review1: revisión de core-fair1 (M1 frente a M56)
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13040 a R13052. Es otro agente de la misma línea y modelo, con programa propio: no es una revisión de fuera. Al integrar se ha repetido lo que dice cada registro. M1 pasa a primera candidata y M56 a segunda, de forma provisional: `core-m1vac`, en marcha, calcula los coeficientes que deciden.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13040 a R13052, solo propuestas. Rama `opus-5.5-high/core-review1`. Revisa `core-fair1` @ 8825d316. Mismo identificador de modelo que el autor revisado: es otro programa, no otro modelo. M1 = 551D40AD725A.
 
 ## 1. Una página para el propietario

@@ -2,7 +2,7 @@
 
 # core-hyp: ¿cuánto impone de verdad la ley?
 
-> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13140 a R13150; un autor, casi todo a mano. Repetido al integrar, con la misma salida. «Energías separadas» (R13141), el eslabón más débil, está en revisión (`core-review3`, en marcha).
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13140 a R13150; un autor, casi todo a mano. Repetido al integrar, con la misma salida. «Energías separadas» (R13141), el eslabón más débil, **se sostiene con hipótesis** en `core-review3` (R13225): espacio e interior en producto, una fuerza de largo alcance normalizable y una primera corrección finita. Que una fuerza que se siente hace normalizable el vacío del interior se daba aquí por hecho; allí se argumenta.
 
 ## Una página para el propietario
 

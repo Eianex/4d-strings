@@ -9640,7 +9640,7 @@ Error en 1/α; se admite 0,5.
 `core_hyp.py`; informe `core-hyp.md`. Un autor; argumentos a mano.
 
 - De las 15 piezas de H1 a H4 (sección 521): 2 impuestas, *cerrada* y *poco a toda distancia*; 5 observadas, 8 deducidas. R13000 no cambia. **CORRECCIÓN de R12687 y de la lista de R13080.**
-- *Energías separadas* (R13141, en revisión): cada estado neutro del interior, de peso h, da una copia del gluon con α′M² = 4h y la misma amplitud de color; en la producción de parejas se suman sin cancelarse. Con un continuo la suma diverge, contra «poco». La gravedad finita sola no basta: una garganta tiene un continuo sobre un escalón (R13142).
+- *Energías separadas* (R13141; revisado, con hipótesis, en la sección 532): cada estado neutro del interior, de peso h, da una copia del gluon con α′M² = 4h y la misma amplitud de color; en la producción de parejas se suman sin cancelarse. Con un continuo la suma diverge, contra «poco». La gravedad finita sola no basta: una garganta tiene un continuo sobre un escalón (R13142).
 - *Un juego de compañeros por lado:* con dos, 2D ≤ 6 (R13144). *D = 11:* norma (2/3)(−3/2) = −1 (R13146).
 - *Sin mezcla con el interior* (R13149): ∇·(e^{DA − 2Φ}∇A) = 0 y G finita dan ∇A = 0, a primer orden en curvatura, interior completo y sin fuentes. Era una pieza sin escribir.
 - Primer fallo: ninguna cuerda guardada tiene un vacío demostrado que dure con la supersimetría rota.
@@ -9668,15 +9668,29 @@ Error en 1/α; se admite 0,5.
 
 `core_tests.py`; informe `core-tests.md`. Un autor; casi todo física conocida.
 
-- R13180 (en revisión): toda copia pesada del gravitón tiene una del gluon y otra del fotón con la misma masa. Una dimensión que notara solo la gravedad tumbaría la ley; sin copias del gluon por debajo de 3 TeV, R < 7 · 10⁻²⁰ m, frente a 38,6 μm explorados.
+- R13180 (revisado y corregido en la sección 532): toda copia pesada del gravitón tiene una del gluon y otra del fotón, con la misma masa a nivel árbol. Una dimensión que notara solo la gravedad tumbaría «cerrada y poco» juntas; sin copias del gluon por debajo de 3 TeV, R < 7 · 10⁻²⁰ m, frente a un radio de 30 μm explorado.
 - G M_s² = kα ÷ 8 y 1/48 ≤ kα ≤ 1: 6,2 · 10¹⁷ a 4,3 · 10¹⁸ GeV, y niveles hasta unos 50, sin portadores nuevos por debajo.
-- R13187 (en revisión): con la red izquierda congelada, una fuerza nueva es cero o al menos A vol² ÷ 2²² (9 · 10⁻¹¹ en M56). Abierto con tamaños continuos.
+- R13187 (revisado en la sección 532): con la red izquierda congelada, una fuerza nueva es cero o al menos A vol² ÷ 2²² (9 · 10⁻¹¹ en M56). Abierto con tamaños continuos.
 - Q² ≤ A ÷ α_em, sin niveles; pero la cuerda quita solo seis escalares y ningún fermión respecto a pedir que ninguna fuerza se dispare.
 - La desintegración del protón no se deduce. f y E/N del axión no necesitan niveles iguales (R13190). Ninguna prueba toca en la práctica el camino 26, 10, 4.
 
+## 532. La prueba de la gravedad, revisada (R13220 a R13227)
+
+`core_review3.py`; informe `core-review3.md`. Lector hostil de la misma línea y modelo; física conocida, sin novedad.
+
+- **Frase que se usa:** si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras, ni siquiera una que solo note la gravedad. Encontrarla tumbaría la ley; no encontrarla no confirma nada.
+- *Copia del gluon* (R13220): |J₋₁O|² = k|O|² + |J₁O|² ≥ k|O|², con O primario o no, en cualquier sector. Hipótesis: producto espacio × interior, fuerzas y quarks perturbativos, nivel árbol. **La vuelta es falsa:** con dos copias del color unidas en la diagonal hay copia del gluon sin copia del gravitón.
+- *Masa* (R13222): un lazo la mueve de un 13 a un 22 % en un segmento de cinco dimensiones, que no es nuestra cuerda.
+- *Límite* (R13223): radio < 30 μm para una dimensión circular. Los 38,6 μm son el alcance de un Yukawa con la intensidad de la gravedad.
+- **No separa cerrada de abierta** (R13224): la heterótica fuerte tiene direcciones que solo siente la gravedad. Prueba «cerrada» y «poco» juntas y no dice cuál falla.
+- Con «poco a toda distancia», cualquier primer peldaño por debajo de unos 2 · 10¹⁵ GeV está excluido (R13226): un gluon de Kaluza y Klein en un acelerador también tumbaría la ley.
+- *Energías separadas* (R13225): se sostiene con tres hipótesis, el producto, una fuerza de largo alcance normalizable y una primera corrección finita. J₋₁O sola no excluye un continuo.
+- *Fuerza nueva* (R13227): falta suponer que ningún vector largo de anomalía rompe una carga. Con supersimetría y D = 0 no añade nada; sin ellas el suelo baja como 1/|t|².
+- *Dicho antes:* Antoniadis (hep-ph/0512182, hep-th/0102202); Montero, Vafa y Valenzuela (2205.12293), desde el otro lado.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-m1vac`: los tres coeficientes de la ecuación de 87.1 en M1 (87.1 · 10.1 · 28 · 48 · 80 · 118; 87.1 · 48 · 69 · 80 · 101 · 118; 87.1 · 28 · 48 · 48 · 101 · 115 · 118), y luego F con ocho campos dejando valores pequeños a los demás campos pares. Si el punto no tiene arreglo, M56 vuelve a la par o delante. `core-lists`: ¿hay en las listas guardadas una cuerda que junte mejor las fuerzas? `core-review3`: ataque a R13141, R13180 y R13187. **(M1, después)** Rehacer mezclas y cocientes en el punto de 38 valores con el Higgs 51 fijado desde el principio, y las fuerzas y el protón allí. **(M56, para comparar en justicia)** Juntar sus ecuaciones F como en la sección 527 y buscarle punto con la misma vara. **(M56, corta)** El fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886). **(Ley, revisión externa)** R13141 y R13180 por otro modelo.
+**Lo primero (en marcha, sin conclusiones).** `core-m1vac`: los tres coeficientes de la ecuación de 87.1 en M1 (87.1 · 10.1 · 28 · 48 · 80 · 118; 87.1 · 48 · 69 · 80 · 101 · 118; 87.1 · 28 · 48 · 48 · 101 · 115 · 118), y luego F con ocho campos dejando valores pequeños a los demás campos pares. Si el punto no tiene arreglo, M56 vuelve a la par o delante. `core-lists`: ¿hay en las listas guardadas una cuerda que junte mejor las fuerzas? `core-weakall`: ¿se puede deducir «poco a toda distancia» de algo observado, o partirla? Sostiene la prueba de la gravedad, los peldaños y el tope de tamaño. **(M1, después)** Rehacer mezclas y cocientes en el punto de 38 valores con el Higgs 51 fijado desde el principio, y las fuerzas y el protón allí. **(M56, para comparar en justicia)** Juntar sus ecuaciones F como en la sección 527 y buscarle punto con la misma vara. **(M56, corta)** El fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886). **(Ley, revisión externa)** R13141 y R13180 por otro modelo.
 
 Anteriores (30 de diciembre, decimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-m1law`: ¿se cuenta la ley igual con M1 que con M56? `core-lists`: ¿hay en las listas guardadas una cuerda mejor que M1, filtrando primero por las fuerzas? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque solo H3 y H4 de la sección 521. La frase no se toca sin contraejemplo. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
 

@@ -40,11 +40,11 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | sin bordes | deducida | un borde distingue unos sitios de otros |
 | basta el primer orden | deducida de «poco» | se cuentan números enteros |
 | como mucho un juego de compañeros de espín por lado | deducida | con dos no cabrían más de 3 dimensiones |
-| interior de energías separadas | deducida de «poco» | si no, habría infinitas copias del gluon |
+| interior de energías separadas | deducida de «poco», con tres condiciones | si no, habría infinitas copias del gluon |
 | un solo vacío | deducida | dos vacíos son dos mundos que no se tocan |
 | el interior no cambia la escala de nuestro espacio | deducida, a primer orden | nadie la había escrito |
 
-En total, 2 puestas a mano, 5 observadas y 8 deducidas; la tabla junta tres en una fila y deja fuera dos que salen de «cerrada». *Argumentos a mano, de un autor; casi todo es física conocida.* El eslabón más débil es el de las energías separadas, y se está revisando. **Esto no explica por qué hay cuatro dimensiones**, y seguimos sin una cuerda con un mundo que dure demostrado.
+En total, 2 puestas a mano, 5 observadas y 8 deducidas; la tabla junta tres en una fila y deja fuera dos que salen de «cerrada». *Argumentos a mano, de un autor; casi todo es física conocida.* El eslabón más débil era el de las energías separadas. Lo ha atacado un lector hostil de esta misma línea, y se sostiene si se escriben tres condiciones: que nuestro espacio y el interior no se mezclen, que haya una fuerza de largo alcance y que la primera corrección sea finita. **Esto no explica por qué hay cuatro dimensiones**, y seguimos sin una cuerda con un mundo que dure demostrado.
 
 **3. La ley, contada con M1 (R13120 a R13129).** Las tres cuentas salen igual que en M56. Cambian dos frases:
 
@@ -55,7 +55,14 @@ El color y la fuerza débil nacen iguales en M1, y los separa una fase de un ter
 
 **4. El paso donde nace una partícula no dice cuánto pesa (R13160 a R13169).** Era bonito pensar que sí. En M1 dos quarks Q pagan el mismo 1/6; uno es ligero y el otro pesa 3 · 10¹⁷ GeV. Los separa una carga oculta, no el paso. **Vía cerrada.** Queda algo útil, exacto en todo M1: solo uno de los tres quarks up puede tener masa directa, así que hay **como mucho un up muy pesado**. Cuánto más ligeros son los otros, los pasos no lo dicen.
 
-**5. Qué tumbaría la ley (R13180 a R13191).** Si la cuerda es cerrada, la gravedad y las demás fuerzas viven en el mismo sitio. Entonces toda copia pesada del gravitón trae una copia del gluon y otra del fotón con la misma masa. **Una dimensión escondida que notara solo la gravedad tumbaría la ley**, y hay laboratorios buscándola: hasta 39 milésimas de milímetro no hay nada. También la tumbaría ver una vibración de la cuerda en un acelerador, porque tendría que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV, si no aparecen fuerzas nuevas por el camino. Son prohibiciones: no ver nada no la confirma, y **ninguna prueba en la práctica el camino 26 → 10 → 4**. *A mano, un autor. La primera, la más afilada, está en revisión.*
+**5. Qué tumbaría la ley (R13180 a R13191 y R13220 a R13227).** En una cuerda cerrada que interactúa poco, la gravedad y las demás fuerzas viven en el mismo sitio, y toda copia pesada del gravitón trae una del gluon y otra del fotón. De ahí la frase: **si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras, ni siquiera una que solo note la gravedad. Encontrarla tumbaría la ley; no encontrarla no confirma nada.** Hay laboratorios buscándola: una dirección circular tendría hoy menos de 30 milésimas de milímetro de radio. También la tumbaría ver una vibración de la cuerda en un acelerador, porque tendría que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV, si no aparecen fuerzas nuevas por el camino. Son prohibiciones: no ver nada no la confirma, y **ninguna prueba en la práctica el camino 26 → 10 → 4**. *A mano; la prueba de la gravedad la ha revisado un lector hostil de esta misma línea, que no es una revisión de fuera.*
+
+Esa revisión (R13220 a R13227) puso límites que hay que decir siempre:
+
+- *Prueba las dos palabras a la vez.* Hay cuerdas cerradas muy fuertes con una dirección que solo nota la gravedad. Si apareciera, no sabríamos cuál de las dos palabras falla.
+- *La misma masa, solo a primer orden.* En un ejemplo que no es nuestra cuerda, la primera corrección mueve la copia del gluon entre un 13 y un 22 %.
+- *No es una idea nuestra.* La escribió Antoniadis hace más de veinte años, y Montero, Vafa y Valenzuela llegan a ella desde el otro lado.
+- *Ver una copia pesada del gluon en un acelerador también la tumbaría.*
 
 **6. Lo que corregimos.**
 
@@ -68,9 +75,9 @@ El color y la fuerza débil nacen iguales en M1, y los separa una fase de un ter
 | la ley pone a mano cuatro frases | dos palabras |
 | en M1 la vibración de 1/6 la usa solo la clase de la operación de orden 6 | la usan 123 de los 272 campos, en cuatro clases |
 
-**Qué viene.** En marcha, sin conclusiones: `core-m1vac`, si M1 tiene un equilibrio de verdad; `core-lists`, si en nuestras listas hay una cuerda que junte mejor las fuerzas; y `core-review3`, que ataca las energías separadas y las dos pruebas más afiladas.
+**Qué viene.** En marcha, sin conclusiones: `core-m1vac`, si M1 tiene un equilibrio de verdad; `core-lists`, si en nuestras listas hay una cuerda que junte mejor las fuerzas; y `core-weakall`, si «poco a toda distancia» se puede deducir de algo que se vea, o al menos partir. Esa palabra sostiene la prueba de la gravedad y los peldaños.
 
-*Registro: 56 resultados nuevos (R13040 a R13052, R13120 a R13129, R13140 a R13150, R13160 a R13169 y R13180 a R13191), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 527 a 531 de `notes/e6-transposition-331.md`.*
+*Registro: 64 resultados nuevos (R13040 a R13052, R13120 a R13129, R13140 a R13150, R13160 a R13169, R13180 a R13191 y R13220 a R13227), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 527 a 532 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (decimocuarta entrada) · Corregimos la frase de la ley, dos veces en un día: «un quark que no es el espejo de su antiquark» no quitaba las ocho dimensiones. La fuerza débil se observa, no se deduce. Una misma regla da el 4 y las cargas eléctricas. El 24 no explica las tres familias. Y M1, juzgada con la misma regla que M56, da masa a todas las familias y se propone por delante, en revisión
 

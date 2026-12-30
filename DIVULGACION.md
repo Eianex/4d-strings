@@ -77,7 +77,7 @@ En una cuerda cerrada, cada peldaño de lo escondido da una copia pesada del glu
 
 > 1 copia: una parte. 2 copias: 1 + 1 = 2 partes. 3 copias: 2 + 1 = 3 partes.
 
-Si no hubiera peldaños sino una rampa continua, las copias serían infinitas, y la suma también. Eso es lo contrario de interactuar poco. *Es un argumento a mano, de una sola persona, y otra cuenta lo está atacando.*
+Si no hubiera peldaños sino una rampa continua, las copias serían infinitas, y la suma también. Eso es lo contrario de interactuar poco. *Es un argumento a mano. Lo hemos atacado a propósito y aguanta con tres condiciones: que nuestro espacio y lo escondido no se mezclen, que haya una fuerza que llegue lejos y que la primera corrección no sea infinita. Nadie de fuera lo ha revisado.*
 
 **Lo que esto no hace.** No dice por qué hay cuatro dimensiones. Y seguimos sin una cuerda en la que se demuestre que el mundo dura.
 
@@ -109,13 +109,17 @@ Imagina una dirección escondida y enrollada. Una onda tiene que caber en ella u
 
 > 1 onda: masa m. 2 ondas: 2 × m. 3 ondas: 3 × m. *La cuarta ya la sabes.*
 
-En una cuerda cerrada, la gravedad y las demás fuerzas viven en el mismo sitio. Si el gravitón tiene una copia de masa m, **el gluon y el fotón tienen la suya, con la misma masa**.
+En una cuerda cerrada que interactúa poco, la gravedad y las demás fuerzas viven en el mismo sitio. Si el gravitón tiene una copia de masa m, **el gluon y el fotón tienen la suya, con la misma masa a primer orden**. Las correcciones la mueven un poco: entre un 13 y un 22 % en un ejemplo sencillo.
 
-Los aceleradores no han visto copias del gluon hasta miles de veces la masa del protón. Luego una dirección así tiene que ser diminuta, menor que 10⁻¹⁹ metros. Pero hay laboratorios que miran si *solo la gravedad* nota una dirección mucho mayor, de milésimas o centésimas de milímetro. Han llegado hasta 39 milésimas y no hay nada. **Si la encontraran, nuestra ley estaría mal.**
+Los aceleradores no han visto copias del gluon hasta miles de veces la masa del protón. Luego una dirección así tiene que ser diminuta, menor que 10⁻¹⁹ metros. Pero hay laboratorios que miran si *solo la gravedad* nota una dirección mucho mayor, de milésimas o centésimas de milímetro. Si hay una dirección circular así, su radio mide menos de 30 milésimas de milímetro. La frase completa es esta:
 
-*Que no la encuentren no nos da la razón: sin cuerdas diríamos lo mismo. Y ninguna prueba que se pueda hacer hoy toca el camino de 26 a 10 y a 4. Este argumento también está en revisión.*
+> Si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras (milésimas de milímetro), ni siquiera una que solo note la gravedad. **Encontrarla tumbaría la ley. No encontrarla no confirma nada.**
 
-**Qué viene.** Tres cuentas en marcha: si M1 tiene un equilibrio de verdad, si en nuestras listas hay una cuerda que junte mejor las fuerzas, y un repaso hostil de las secciones 5 y 8.
+Tumbaría las dos palabras *juntas*, «cerrada» y «poco». Hay cuerdas cerradas que interactúan mucho y sí tienen una dirección solo para la gravedad, así que no sabríamos cuál de las dos falla. Y la idea no es nuestra: la escribió Ignatios Antoniadis hace más de veinte años (hep-ph/0512182, hep-th/0102202), y Montero, Vafa y Valenzuela llegan a ella desde el otro lado (arXiv:2205.12293).
+
+*Que no la encuentren no nos da la razón: sin cuerdas diríamos lo mismo. Y ninguna prueba que se pueda hacer hoy toca el camino de 26 a 10 y a 4. Este argumento lo hemos atacado nosotros mismos; nadie de fuera lo ha revisado.*
+
+**Qué viene.** Tres cuentas en marcha: si M1 tiene un equilibrio de verdad, si en nuestras listas hay una cuerda que junte mejor las fuerzas, y si la palabra «poco» se puede deducir de algo que se vea. Las secciones 5 y 8 descansan en ella.
 
 ## 30 de diciembre (decimocuarta entrada): la frase de la ley tenía un agujero, y una misma regla da el 4 y las cargas
 

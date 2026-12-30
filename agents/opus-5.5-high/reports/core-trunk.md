@@ -1,6 +1,6 @@
 # LA LEY (texto para el propietario)
 
-> **Nota del 30 de diciembre de 2026, integración 80.** **CORRECCIÓN** (R13140, `core-hyp`): de las cuatro frases impuestas queda una, la (a). «Un interior continuo es otra dirección sin fin» no es siempre cierto (R13142). Sección 5: una escalera vista solo por la gravedad tumbaría la ley por sí sola (R13181, en revisión). Con el nivel libre, la cuerda mide entre 5 · 10⁻³⁵ y 3 · 10⁻³⁴ m (R13182).
+> **Nota del 30 de diciembre de 2026, integración 80.** **CORRECCIÓN** (R13140, `core-hyp`): de las cuatro frases impuestas queda una, la (a). «Un interior continuo es otra dirección sin fin» no es siempre cierto (R13142). Sección 5: una escalera vista solo por la gravedad tumbaría «cerrada y poco» juntas (R13181, R13223). Con el nivel libre, la cuerda mide entre 5 · 10⁻³⁵ y 3 · 10⁻³⁴ m (R13182).
 
 > **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12680 a R12690; un autor. Repetido al integrar, con la misma salida. «Que dura» no ha desaparecido de lo impuesto: es parte de la frase (c).
 

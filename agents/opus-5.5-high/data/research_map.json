@@ -7414,11 +7414,13 @@
    "dates": "30 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-hyp.md",
+    "agents/opus-5.5-high/reports/core-review3.md",
     "R13140-R13150",
+    "R13225",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: lo demás que acompañaba a la frase se ve en nuestro mundo o se deduce. La frase no cambia.",
-   "text": "Se observa que el mundo es plano, igual en todas partes, de intensidad constante y que dura lo bastante, y que las probabilidades son positivas. Se deduce que no hay bordes, que basta el primer orden, que hay como mucho un juego de compañeros de espín por lado, que el interior tiene energías separadas y que no cambia la escala de nuestro espacio. El eslabón más débil es el de las energías separadas: sin ellas habría infinitas copias del gluon, y eso no es interactuar poco. Es un argumento a mano, y se está revisando. No explica por qué hay cuatro dimensiones, y falta una cuerda en la que se demuestre que el mundo dura."
+   "text": "Se observa que el mundo es plano, igual en todas partes, de intensidad constante y que dura lo bastante, y que las probabilidades son positivas. Se deduce que no hay bordes, que basta el primer orden, que hay como mucho un juego de compañeros de espín por lado, que el interior tiene energías separadas y que no cambia la escala de nuestro espacio. El eslabón más débil es el de las energías separadas: sin ellas habría infinitas copias del gluon, y eso no es interactuar poco. Es un argumento a mano. Un lector hostil de la misma línea lo sostiene con tres condiciones: espacio e interior sin mezclar, una fuerza de largo alcance y una primera corrección finita. No explica por qué hay cuatro dimensiones, y falta una cuerda en la que se demuestre que el mundo dura."
   },
   {
    "id": "leym1",
@@ -7480,15 +7482,17 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Una dimensión escondida que note solo la gravedad tumbaría la ley",
-   "cases": "copias m, 2m, 3m del gravitón y del gluon a la vez; mirado hasta 39 milésimas de milímetro",
+   "cases": "copias m, 2m, 3m del gravitón y del gluon a la vez; una dirección circular mide menos de 30 milésimas de milímetro de radio",
    "dates": "30 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-tests.md",
+    "agents/opus-5.5-high/reports/core-review3.md",
     "R13180-R13191",
+    "R13220-R13227",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: hay experimentos en marcha que podrían tumbar la ley. No ver nada no la confirma. El argumento está en revisión.",
-   "text": "En una cuerda cerrada que interactúa poco, cada copia pesada del gravitón trae una del gluon y otra del fotón, con la misma masa. Como no se ven copias del gluon hasta unos 3000 GeV, una dirección así tiene que ser menor que 10⁻¹⁹ metros. También tumbaría la ley ver en un acelerador una vibración de la cuerda, que tiene que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV si no hay fuerzas nuevas por el camino. En cuerdas como M56, una fuerza nueva de largo alcance es cero o mayor que 9 · 10⁻¹¹; con tamaños libres no se sabe. Que el protón se desintegre no se deduce. Ninguna de estas pruebas toca en la práctica el camino de 26 a 10 y a 4."
+   "reason": "Abierta: hay experimentos en marcha que podrían tumbar la ley. Tumbaría «cerrada» y «poco» juntas, sin decir cuál falla. No ver nada no confirma nada.",
+   "text": "En una cuerda cerrada que interactúa poco, cada copia pesada del gravitón trae una del gluon y otra del fotón, con la misma masa a primer orden. Vale si también los quarks son vibraciones de esa cuerda. Una cuerda cerrada muy fuerte sí puede tener una dirección solo para la gravedad. La idea no es nueva: es de Antoniadis, y Montero, Vafa y Valenzuela llegan desde el otro lado. Como no se ven copias del gluon hasta unos 3000 GeV, una dirección así tiene que ser menor que 10⁻¹⁹ metros. También tumbaría la ley ver en un acelerador una copia pesada del gluon, o una vibración de la cuerda, que tiene que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV si no hay fuerzas nuevas por el camino. En cuerdas como M56, una fuerza nueva de largo alcance es cero o mayor que 9 · 10⁻¹¹; con tamaños libres no se sabe. Que el protón se desintegre no se deduce. Ninguna de estas pruebas toca en la práctica el camino de 26 a 10 y a 4."
   },
   {
    "id": "hetero",

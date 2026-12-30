@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: sí podemos decir que un experimento puede tumbar la ley, pero con la frase corregida. La prueba no separa cuerdas cerradas de abiertas. Y «energías separadas» sale, con tres hipótesis escritas.**
 
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13220 a R13227; lector hostil de la misma línea y modelo, casi todo a mano: no es una revisión de fuera. Repetido al integrar, con la misma salida. La identidad de la norma se ha comprobado con otro programa y otro operador (J·J sobre el vacío, SU(2) a niveles 1, 2, 3 y 5). R13140, R13141, R13180, R13181, R13187 y R13188 llevan ya la corrección. A la frase de la primera página se le añade «y quarks», como pide la hipótesis (b).
+
 # core-review3: el lector hostil de la prueba de la gravedad
 
 ## Una página para el propietario

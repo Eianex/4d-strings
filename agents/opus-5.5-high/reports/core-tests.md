@@ -2,7 +2,7 @@
 
 # core-tests: ¿qué puede tumbar la ley de dos palabras?
 
-> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13180 a R13191; un autor, casi todo física conocida. Repetido al integrar, con la misma salida. Sus dos frases más afiladas, R13180 y R13187, están en revisión (`core-review3`, en marcha).
+> **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13180 a R13191; un autor, casi todo física conocida. Repetido al integrar, con la misma salida. **REVISADO** en `core-review3` (R13220 a R13227), que corrige cuatro cosas. (1) También los quarks tienen que ser vibraciones de la cuerda. (2) «La misma masa» vale solo a primer orden. (3) «Al revés también vale», en la sección 3, es falso. (4) El límite que toca es un radio de 30 μm; 38,6 μm es el alcance de una fuerza tan intensa como la gravedad. La prueba tumba «cerrada y poco» juntas, no «cerrada» sola, y no es nueva. R13187 necesita además que ningún vector largo de anomalía rompa una carga.
 
 ## Una página para el propietario
 

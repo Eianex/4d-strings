@@ -9434,3 +9434,55 @@ def test_r13040_r13191_stored_data_of_integration_80() -> None:
     low, high = (1.221e19 * sqrt(a / 8) for a in (1 / 48, 1))
     assert 6.1e17 < low < 6.3e17 and 4.2e18 < high < 4.4e18
     assert 8.5e-11 < (1 / 25) * (1 / 108) / 2**22 < 9.5e-11
+
+
+def test_r13220_r13227_own_check_of_the_copies():
+    """Integration 80: gluon copy of the current-squared state of SU(2) at level k, own algebra."""
+    from fractions import Fraction as Fr
+
+    def bracket(x, y, k):
+        (a, m), (b, n) = x, y
+        centre = {("+", "-"): k, ("-", "+"): k, ("3", "3"): Fr(k) / 2}.get((a, b), 0)
+        table = {
+            ("+", "-"): (2, "3"),
+            ("-", "+"): (-2, "3"),
+            ("3", "+"): (1, "+"),
+            ("+", "3"): (-1, "+"),
+            ("3", "-"): (-1, "-"),
+            ("-", "3"): (1, "-"),
+        }
+        return (m * centre if m + n == 0 else 0), table.get((a, b)), m + n
+
+    def vev(word, k):
+        if not word:
+            return Fr(1)
+        if word[-1][1] >= 0 or word[0][1] <= 0:
+            return Fr(0)
+        i = max(j for j, w in enumerate(word) if w[1] >= 0)
+        x, y, head, tail = word[i], word[i + 1], word[:i], word[i + 2 :]
+        number, field, mode = bracket(x, y, k)
+        out = vev((*head, y, x, *tail), k) + (number * vev(head + tail, k) if number else 0)
+        if field:
+            out += field[0] * vev((*head, (field[1], mode), *tail), k)
+        return out
+
+    def norm(state, k):
+        flip = {"+": "-", "-": "+", "3": "3"}
+        return sum(
+            c * d * vev(tuple((flip[a], -m) for a, m in reversed(u)) + v, k)
+            for u, c in state.items()
+            for v, d in state.items()
+        )
+
+    neutral = {(("+", -1), ("-", -1)): 1, (("-", -1), ("+", -1)): 1, (("3", -1), ("3", -1)): 2}
+    for k in (1, 2, 3, 5):
+        size = norm(neutral, k)
+        copy = 2 * norm({(("3", -1), *w): c for w, c in neutral.items()}, k)
+        down = 2 * norm({(("3", 1), *w): c for w, c in neutral.items()}, k)
+        assert size > 0 and copy == k * size + down and copy / size == k + Fr(2 * (k + 2), 3)
+
+    # R13226: 30 micrometres against a rung of 2.2e15 GeV; R13227: floor and long vector
+    assert 2e26 < 30e-6 / (1.973e-16 / 2.2e15) < 4e26
+    floor = Fr(1, 25) * Fr(1, 108) / 2**22
+    assert abs(float(floor) - 8.8e-11) < 1e-12
+    assert abs(float(floor * Fr(2, 1000)) - 1.8e-13) < 1e-14

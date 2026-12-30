@@ -66709,7 +66709,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12683", "R12542"]
-assumptions = ["order of magnitude; no cancellations counted", "one author, one code, unreviewed", "2026-12-30, integration 80: no cancellation in pair production (R13141, under review)"]
+assumptions = ["order of magnitude; no cancellations counted", "one author, one code, unreviewed", "2026-12-30, integration 80: no cancellation in pair production (R13141, reviewed with hypotheses in R13225)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-trunk.md", "agents/opus-5.5-high/scripts/core_trunk.py", "agents/opus-5.5-high/data/core_trunk.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66769,7 +66769,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12687"]
-assumptions = ["VERDICT; known argument", "not seeing them does not confirm the law: the Standard Model says the same", "one author, one code, unreviewed", "2026-12-30, integration 80: the ladder with the level free starts at about 2e15 GeV (R13183); a ladder seen by gravity alone would refute the law by itself (R13181, under review)"]
+assumptions = ["VERDICT; known argument", "not seeing them does not confirm the law: the Standard Model says the same", "one author, one code, unreviewed", "2026-12-30, integration 80: the ladder with the level free starts at about 2e15 GeV (R13183); a ladder seen by gravity alone would refute 'closed and weak' together (R13181, R13223)"]
 evidence = ["agents/opus-5.5-high/reports/core-trunk.md", "agents/opus-5.5-high/scripts/core_trunk.py", "agents/opus-5.5-high/data/core_trunk.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69367,7 +69367,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12686", "R13141", "R13144", "R13145", "R13147", "R13148", "R13149"]
-assumptions = ["VERDICT; the sentence R13000 does not change; H5 to H8 of R13080 stay", "IMPOSED: closed; weak at every distance. OBSERVED in our world: flat; uniform; constant strength; lasting long enough; positive probabilities (extrapolated)", "'weak' now carries more: first order and separate energies rest on it", "UNDER REVIEW (separate energies) in core-review3", "FIRST FAILURE: no stored string has a proved lasting vacuum with supersymmetry broken", "one author, one code, unreviewed"]
+assumptions = ["VERDICT; the sentence R13000 does not change; H5 to H8 of R13080 stay", "IMPOSED: closed; weak at every distance. OBSERVED in our world: flat; uniform; constant strength; lasting long enough; positive probabilities (extrapolated)", "'weak' now carries more: first order and separate energies rest on it", "REVIEWED (R13225): separate energies hold with three hypotheses: product form, a normalisable long-range force, finite first correction", "FIRST FAILURE: no stored string has a proved lasting vacuum with supersymmetry broken", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-hyp.md", "agents/opus-5.5-high/scripts/core_hyp.py", "agents/opus-5.5-high/data/core_hyp.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69379,7 +69379,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12683"]
-assumptions = ["weakest link of the reduction; UNDER REVIEW in core-review3", "by hand, not covered by the program", "one author, one code, unreviewed"]
+assumptions = ["weakest link of the reduction; REVIEWED (R13225), holds with hypotheses: product of our space and the interior, a normalisable long-range force, finite first correction. The step 'a felt force makes the inner vacuum normalisable' was taken for granted here and is argued there; the copies alone do not exclude a continuum", "by hand, not covered by the program", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-hyp.md", "agents/opus-5.5-high/scripts/core_hyp.py", "agents/opus-5.5-high/data/core_hyp.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69612,26 +69612,26 @@ evidence = ["agents/opus-5.5-high/reports/core-steps1.md", "agents/opus-5.5-high
 
 [[result]]
 id = "R13180"
-title = "In a weakly coupled closed string every massive copy of the graviton comes with a copy of the gluon and of the photon of the same mass, at any level and for any interior of discrete energies"
+title = "In a weakly coupled closed string whose states include our forces and quarks, every massive copy of the graviton comes with a copy of the gluon and of the photon of the same mass at tree level, at any level and for any interior of discrete energies"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12683"]
-assumptions = ["by hand; needs a product of our space and an interior of separate energies", "UNDER REVIEW in core-review3", "one author, one code, unreviewed"]
+assumptions = ["by hand; needs a product of our space and an interior of separate energies", "REVIEWED (R13220), holds with hypotheses; CORRECTED: quarks too must be closed-string states, the mass is equal at tree level only (R13222), and the converse stated in core-tests ('al revés también vale') is false", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-tests.md", "agents/opus-5.5-high/scripts/core_tests.py", "agents/opus-5.5-high/data/core_tests.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R13181"
-title = "Hence an extra dimension seen by gravity alone would refute 'closed and weak at every distance'; with no gluon copies below 3 TeV its radius is below 7e-20 m, against 38.6 micrometres tested directly; the dark dimension and this law exclude each other"
+title = "Hence an extra dimension seen by gravity alone would refute 'closed and weak at every distance'; with no gluon copies below 3 TeV its radius is below 7e-20 m, against 30 micrometres tested directly; the dark dimension and this law exclude each other"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13180"]
-assumptions = ["VERDICT; abstracts read only", "one deviation from Newton is not enough, it can be the dilaton: the ladder is needed", "UNDER REVIEW in core-review3", "one author, one code, unreviewed"]
+assumptions = ["VERDICT; arXiv:2002.11761 read whole in the review, the others as abstracts", "one deviation from Newton is not enough, it can be the dilaton: the ladder is needed", "REVIEWED (R13223); CORRECTED: the limit on a radius is 30 micrometres, 38.6 is the range of a Yukawa force of gravitational strength; it refutes the two words together, not 'closed' alone (R13224); with 'weak at every distance' the gluon copies are not needed (R13226); NOT NEW", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-tests.md", "agents/opus-5.5-high/scripts/core_tests.py", "agents/opus-5.5-high/data/core_tests.txt", "arXiv:2002.11761", "arXiv:2603.23454", "arXiv:2205.12293", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69703,7 +69703,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = []
-assumptions = ["does not cover sizes that move the left charges continuously, nor fields of larger charge", "UNDER REVIEW in core-review3", "one author, one code, unreviewed"]
+assumptions = ["does not cover sizes that move the left charges continuously, nor fields of larger charge", "REVIEWED (R13227), holds with one more hypothesis: no long anomaly vector breaks a charge (automatic with supersymmetry and D = 0); otherwise the floor falls as 1/|t|^2", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13040_r13191_stored_data_of_integration_80", "agents/opus-5.5-high/reports/core-tests.md", "agents/opus-5.5-high/scripts/core_tests.py", "agents/opus-5.5-high/data/core_tests.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69715,7 +69715,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13187"]
-assumptions = ["VERDICT; abstract read only", "UNDER REVIEW in core-review3", "one author, one code, unreviewed"]
+assumptions = ["VERDICT; abstract read only", "REVIEWED: not in danger from the hypothesis added in R13227; it falls if the left charge lattice is not fixed", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-tests.md", "agents/opus-5.5-high/scripts/core_tests.py", "agents/opus-5.5-high/data/core_tests.txt", "arXiv:2507.02723", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -69753,3 +69753,99 @@ date = "2026-12-30"
 depends_on = ["R13181", "R13188"]
 assumptions = ["VERDICT: prohibitions; seeing nothing does not confirm the law", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-tests.md", "agents/opus-5.5-high/scripts/core_tests.py", "agents/opus-5.5-high/data/core_tests.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13220"
+title = "Review of R13180: J_-1 O has norm k|O|^2 + |J_1 O|^2 for any inner operator, primary or not, in any sector; every graviton copy has a gluon and a photon copy when forces and quarks are perturbative closed-string states on a product of our space and the interior; the converse is false"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13180"]
+assumptions = ["tree level; quarks too must be perturbative closed-string states; world = product of our space and the interior", "the norm identity is checked with exact fractions for SU(2) only: run again while integrating: same output", "NOT NEW: a standard step", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13220_r13227_own_check_of_the_copies", "agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13221"
+title = "The coupling of a quark to a gluon copy is its colour matrix times its coupling to the graviton copy, so copies felt by quarks through gravity can be made singly at colliders"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13220"]
+assumptions = ["Ward identity, tree level; two gluons do not make a single light copy", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13222"
+title = "Equal masses hold at tree level only: in a five-dimensional segment one loop raises the first gluon copy by about 13 to 22 per cent"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["order of magnitude: a field-theory segment in five dimensions, not our string; edge terms taken as zero at the cutoff; no graviton loops", "run again while integrating: same output", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "arXiv:hep-ph/0204342", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13223"
+title = "A ladder in gravity at micrometres refutes 'closed and weak at every distance' taken together; the limit today is a radius of 30 micrometres for the largest circular direction; seeing nothing confirms nothing"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13220", "R13181"]
+assumptions = ["VERDICT; it does not say which of the two words fails", "a ladder is needed: one deviation can be the dilaton", "NOT NEW: said before by Antoniadis (hep-ph/0512182, hep-th/0102202) and, from the other side, by Montero, Vafa and Valenzuela (2205.12293)", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "arXiv:2002.11761", "arXiv:2510.18975", "arXiv:hep-ph/0512182", "arXiv:hep-th/0102202", "arXiv:2205.12293", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13224"
+title = "The test does not separate closed from open strings: strongly coupled heterotic strings have directions felt by gravity alone"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["known physics; the counterexamples break 'weak', not 'closed'", "hep-th/9510209 read as an abstract", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "arXiv:hep-th/9510209", "arXiv:hep-th/0102202", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13225"
+title = "Review of R13141: separate inner energies follow from the product form, a normalisable long-range force and a finite first correction; a felt force makes the inner vacuum normalisable; the copies J_-1 O alone do not exclude a continuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13141"]
+assumptions = ["three hypotheses, always to be written; first correction finite at every energy up to the string", "a world whose scale changes with the interior (Randall and Sundrum) is not a product and stays out", "the four-gluon tree amplitude is taken as finite", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "arXiv:hep-th/9903224", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13226"
+title = "With 'weak at every distance' any inner direction with a first rung below about 2e15 GeV is excluded whether or not gluons feel it, so a Kaluza-Klein gluon would refute the law too"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12542", "R13183"]
+assumptions = ["VERDICT; all rests on 'weak at every distance', which is imposed", "run again while integrating: same output", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13220_r13227_own_check_of_the_copies", "agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R13227"
+title = "Review of R13187: the floor 9e-11 also needs that no long anomaly vector breaks a charge; with D = 0 and supersymmetry it adds nothing, otherwise the floor falls as 1/|t|^2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R13187"]
+assumptions = ["the cell of M56, vol^2 >= 1/108, was not computed again", "tree level; a condensate of several fields with |p|^2 = 8 lowers the floor to 2e-11", "the conclusion on B - L is not in danger from this", "run again while integrating: same output", "hostile reader, same line and model, by hand: not an outside review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r13220_r13227_own_check_of_the_copies", "agents/opus-5.5-high/reports/core-review3.md", "agents/opus-5.5-high/scripts/core_review3.py", "agents/opus-5.5-high/data/core_review3.txt", "notes/e6-transposition-331.md"]

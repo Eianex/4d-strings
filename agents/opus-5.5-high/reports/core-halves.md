@@ -4,6 +4,8 @@
 
 # core-halves: dos medias vueltas o un tercio
 
+> **Nota del 30 de diciembre de 2026, integración 73.** En la tabla del §3, «D6: 2, 2 y 2» vale para una manera de colocar las medias vueltas. Según cómo giren, las copias son 2, 2, 2; 1, 2, 1; o 1, 1, 1 (R12308). Con 2, 2, 2 no caben tres familias (R12309).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-75. IDs R12180 a R12191, solo propuestas. Rama `opus-5.5-high/core-halves`. Un autor, sin revisar, a nivel árbol y con supersimetría en el espacio. Programa: [core_halves.py](../scripts/core_halves.py), minuto y medio, fracciones exactas; salida en [core_halves.txt](../data/core_halves.txt). Parte de R8391 (Astra, `eda0aab4`), que no repito.
 
 ## 1. En una página

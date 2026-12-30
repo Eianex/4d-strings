@@ -4,6 +4,8 @@
 
 # core-number: ¿es tres el menor número de familias?
 
+> **Nota del 30 de diciembre de 2026, integración 73.** El tres es el menor número que no es cero, no una predicción: 6 y 9 también valen, y la red E₆ se elige. M60 sigue abierta y M56 sigue siendo la candidata.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-78. IDs R12300 a R12313, solo propuestas. Rama `opus-5.5-high/core-number`. Un autor, sin revisar, a nivel árbol. Programa: [core_number.py](../scripts/core_number.py), 34 segundos; salida en [core_number.txt](../data/core_number.txt).
 
 **No es una idea nueva.** El 3 de los puntos en E6 y el 1 en A2 + A2 + A2 están publicados, y también que de ahí vienen las tres familias: [Beye, Kobayashi y Kuwakino, arXiv:1311.4687](https://arxiv.org/abs/1311.4687), abierto en el texto. En este repositorio la cuenta ya estaba en R9084, R9528, R11203 y R12041. Lo que añado es qué hipótesis hace falta, dónde se rompe y cuánto vale el argumento.

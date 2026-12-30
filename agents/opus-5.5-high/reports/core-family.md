@@ -8,6 +8,8 @@
 
 # core-family: ¿da la ley el contenido de una familia?
 
+> **Nota del 30 de diciembre de 2026, integración 73.** La frase de la familia única necesita una condición más, «sin ninguna fuerza oculta que ate»: Astra da un contraejemplo sin ella (su [R8392](https://github.com/Eianex/4d-strings/issues/1124)), solo para 5/3 ≤ k_Y < 8/3, que desaparece con tres Q y tres L netos. El título registrado de R12240 ya la lleva. En §5, el electrón ligero no es una hipótesis aparte: sale (R12286).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-77. IDs R12240 a R12251, solo propuestas. Rama `opus-5.5-high/core-family`. Un autor, sin revisar por otro modelo. Programa: [core_family.py](../scripts/core_family.py), fracciones exactas, menos de un minuto. Salida: [core_family.txt](../data/core_family.txt) y [core_family.json](../data/core_family.json).
 
 **Palabras.** *Mano*: sentido de giro respecto al movimiento. *Número neto*: partículas zurdas de una clase menos zurdas con las cargas opuestas; lo que no se cancela no puede ganar masa sin ayuda del Higgs. *Nivel*: cuántas copias de la fuerza básica forman la nuestra; aquí, una. *k_Y*: lo mismo para la hipercarga Y; 5/3 es el valor de SU(5). *Carga libre*: la carga eléctrica que queda tras atar el color con quarks. *Q, L*: los dobletes de quarks y de leptones. *u, d, e*: las partes sin fuerza débil. *X*: triplete de color, doblete débil, Y = −5/6.

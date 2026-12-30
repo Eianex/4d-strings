@@ -4,6 +4,8 @@
 
 # core-statement: qué es la ley hoy
 
+> **Nota del 30 de diciembre de 2026, integración 73.** Los tres informes que cita como en marcha o propuestos están ya registrados. La propuesta de §6 se está calculando en `core-grow`, sin conclusiones todavía.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-79. IDs R12280 a R12291, solo propuestas. Rama `opus-5.5-high/core-statement`. Un autor, sin revisar. No construye cuerdas ni busca nada. Programa: [core_statement.py](../scripts/core_statement.py), un segundo, fracciones exactas; salida en [core_statement.txt](../data/core_statement.txt). Casi todo es conocido; no reclamo novedad.
 
 ## 1. Una página para el propietario

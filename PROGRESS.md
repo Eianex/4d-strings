@@ -4,7 +4,103 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (segunda entrada) · La ley 26 → 10 → 4 en un solo texto: cuatro premisas y cuatro líneas. El 1/6 es una elección
+
+**1. La ley entera (R14780 a R14791, R14820 a R14826).** Hasta hoy estaba repartida en varios informes, con listas de premisas distintas. Ahora hay un texto, `core-law.md`, y una lista.
+
+*Lo que ponemos:*
+
+1. **La cuerda.** Es cerrada e interactúa poco, en un espacio plano, con la misma fuerza en todo lugar y momento. Lo pequeño va aparte. Las probabilidades son positivas.
+2. **El contacto.** La gravedad, las fuerzas y los quarks son vibraciones suyas. Se tocan en puntos, y el camino no importa.
+3. **La superficie.** Es la misma para todos los observadores, y cada trozo puede girar, en los dos lados.
+4. **Las reglas.** Son locales y sencillas, con una sola energía. Valen para todas las cuerdas y sus cuentas cierran.
+
+*Lo que sale:*
+
+| línea | la cuenta | quién lo pide |
+|---|---|---|
+| **26** | cada posición ocupa 1: 24 ÷ 1 = 24; 24 + 2 = 26, como mucho | la consistencia, con esas premisas |
+| **10** | con espín, cada posición trae media más: 12 ÷ (3/2) = 8; 8 + 2 = 10, como mucho | la consistencia y un hecho: el quark gira 1/2 |
+| **4** | bajando desde 10 se tachan 10, 9, 8, 7, 6 y 5 | un hecho: la fuerza débil siente al quark zurdo y a ningún antiquark zurdo |
+| **1/6** | 1/8 + 1/24, lo que paga la materia en una clase de cuerdas | *nadie: se elige* |
+
+> **La ley en una frase.** Si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada así, un mundo donde la fuerza débil distingue a los quarks de los antiquarks de su misma mano, con tantos quarks como antiquarks zurdos y sin otra materia de color de una sola mano, solo puede tener 4 dimensiones.
+
+*Tu fórmula, 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4.*
+
+- **El 24 y el (1 + 2) quedan como deducción.** El lado con espín tiene la mitad, 24 ÷ 2 = 12, y cada dirección ocupa 1 + 1/2 = 3/2. Dividir entre 2 y luego entre 3/2 es dividir entre 3: 24 ÷ 3 = 8. *Ese 3 es tu 1 + 2.*
+- **El (1 + 3) queda como descripción** de una clase de cuerdas. La suma es exacta, pero hay materia de una mano en 4 dimensiones que no paga ningún 1/6.
+
+*Une nuestros quarks con el 4. No explica por qué vivimos en 4.*
+
+**Dos lecturas que no coinciden, y las dejamos a la vista.**
+
+- *La palabra «linealmente»*, sobre cómo se cierran las reglas. El segundo lector demuestra que al paso 1 no le hace falta: ni para el 24 y el 12, ni para los topes. Astra ha leído esa cuenta y la ve bien, con hipótesis escritas. El texto de la ley la usa además en el 8 y para retirar una premisa. *Sigue en la lista hasta compararlos.*
+- *El paso 1 pide 4 dimensiones o más, no 3.* Con 3 no hay onda de gravedad que gire 2, y la frase del gravitón queda vacía. *No es poner el 4 a mano:* el 3 y el 2 caen por la mano del quark, sin usar el paso 1.
+
+**Una premisa menos, en una clase.** «Cada lado hace su cuenta por separado» estaba puesta a mano. En la clase de cuerdas que fija la lista técnica del informe, se deduce. Fuera de ella sigue puesta.
+
+**Confianza.** *Demostrado a mano, con hipótesis.* Astra, que es otro modelo, ha leído varias partes, no todas, y no encuentra contraejemplo en la que quita la premisa. El segundo lector del paso 1 es de nuestra misma línea. *No es una revisión de fuera.* Lo más débil es la premisa 3: que el giro esté repartido trozo a trozo, también hacia el tiempo.
+
+**2. Qué es el 1/6 (R14740 a R14754).** Un quark lo paga si por dentro hay una *carga común* con valores enteros en las fuerzas y en el Higgs. ¿Qué quiere decir?
+
+- El lado con espín tiene un operador que convierte un bosón en un fermión. Lo paseamos alrededor de una partícula y miramos cómo vuelve.
+- *Si vuelve igual, o con el signo cambiado, la carga es entera y la materia paga 1/6.* Y al revés.
+- Volver igual es supersimetría: cada partícula con su compañera. Volver con el signo cambiado es una cuerda a la que solo le falta eso.
+
+> **1/6 = supersimetría, quitando como mucho un signo.** Ningún hecho observado lo pide.
+
+*Demostrado a mano con dos hipótesis: el interior es una teoría completa, y el signo respeta todas las interacciones.* Que baste mirar la lista de estados es una *conjetura* (R14752). Astra vio un hueco en nuestra prueba anterior, y era de verdad; parte de la nueva es suya. La cuerda B, el contraejemplo con doce familias, se mantiene con otro programa: es consistente a un lazo y no tiene taquión si es grande. *Esta línea se cierra.*
+
+**3. Diez clases de cuerdas contra la ley (R14760 a R14770, R14840 a R14847).** No la rompen, pero cambian su redacción.
+
+1. **«Con la misma fuerza en todo lugar y momento».** Faltaba. Hay una cuerda publicada donde la fuerza baja con el tiempo, y allí no hay tope de 26 ni de 10. En el tiempo esto se mide: esa cuerda pediría un cambio unos 70 millones de veces mayor que el límite de los relojes atómicos.
+2. **«Reglas locales», y cuentas que cierren también con lazos.**
+3. **«Cerrada» solo trabaja en 8 dimensiones.** Con cuerdas abiertas se puede escribir una familia de quarks y leptones en 8. *Pero ese mundo se deshace:* tiene energía negativa en cada uno de sus seis cruces. Por eso en un interior plano, doblado en punta o dividido por giros basta pedir «un mundo que dure». Para otros interiores no lo sabemos, y la palabra se queda.
+
+*Una buena señal:* la cuenta de las 8 dimensiones acierta en una cuerda publicada que no conocía. Predice que sobran 12 quarks zurdos, y sobran 12. *A mano y con código; un autor cada parte. Diez clases no son todas.*
+
+**4. La frase del protón, corregida (R14620 a R14627).** Decíamos «6 de 70 cuerdas guardan el protón, no 21». Los números están bien y la frase no. Por pasos:
+
+1. En **21** de 70 hay una regla que frena la desintegración del protón.
+2. En 15 de ellas esa regla deja partículas de más sin masa. 21 − 15 = **6**.
+3. De esas 6, en **3** todas las parejas de más pueden pesar.
+4. En ninguna de las 3 hemos encontrado un equilibrio. *Es una búsqueda, no una prueba.*
+
+Repetidas las 82 lecturas con el programa corregido: ninguna diferencia.
+
+**5. Un segundo camino al 4, más corto y sin cerrar (R14860 a R14869).** Usa dos hechos:
+
+- *La mano del quark* deja 4, 8, 12, 16… Es exacto.
+- *El protón* es enorme al lado de la cuerda, y casi nada de su peso viene de sus quarks. Con un color débil en la cuerda, eso deja 4 o menos. **Es una estimación:** nadie lo ha demostrado.
+
+Juntos dejan el 4, sin pedir «cerrada» ni las cuentas del 8. A cambio, casi no usa la cuerda y no une el 4 con 26 y 10. *Se está intentando romper. La prueba de la ley sigue siendo la del punto 1.*
+
+**6. M1 sigue primera, y su Higgs no lo protege ninguna simetría (R14800 a R14805).** Sumando cargas sale una igualdad exacta:
+
+    (masas de los d) − (masas de los leptones) + 3 × (octeto) = (masa del Higgs)
+
+Si lo de la izquierda está permitido, lo de la derecha también. Vale para reglas de cualquier clase, y también, con sus propios octetos y tripletes, en M61 y M62. *No tumba ninguna:* el Higgs de M1 es ligero porque se ajusta, o porque su masa necesite muchos valores multiplicados. Eso último no está mirado.
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| la cuenta separada de cada lado está puesta a mano (R14707) | se deduce en una clase; fuera, puesta a mano (R14782) |
+| el paso 1 vale con 3 dimensiones o más (R14729) | con 4 o más (R14824) |
+| el giro punto a punto no hace falta ponerlo | sí se pone: es la premisa 3. En 4 dimensiones el gravitón solo la apoya |
+| que baste la carga común es una conjetura (R14684) | demostrado con hipótesis, con otra prueba (R14741) |
+| la cuerda B pide radio² ≥ 16 (R14682) | basta 8 |
+| el argumento de un plano con espejo (R13024) | olvidaba un campo; se cambia por otra prueba (R14842) |
+| el paso 3 son «tres planos que giran» | es materia de una sola mano; los planos son un caso |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida se reproduce sin elegirla.
+
+**Qué viene.** En marcha, sin conclusiones: `core-nobind`, que intenta demostrar o romper el camino corto; `core-lighthiggs`, si la masa del Higgs de M1 puede salir pequeña por necesitar muchos valores; y `core-observer`.
+
 ## 31 de diciembre de 2026 (primera entrada) · El paso 1, forzado con cuatro premisas, y la cadena hasta el 4 en un solo texto
+
+> **Correcciones, 31 de diciembre, segunda entrada.** *Punto 1.* El giro sí se pone a mano: está en la premisa 3, y en cuatro dimensiones el gravitón solo la apoya. La premisa 1 pide 4 dimensiones o más y la misma fuerza en todo lugar y momento. En la 4, que las reglas no se cierren con productos no hace falta para el paso 1. Ya lo ha leído un segundo lector, de nuestra misma línea. *Punto 4.* La carga común entera basta, demostrado con hipótesis (R14741), y la cuerda B está comprobada. *Punto 5.* La cuarta premisa se deduce en una clase de cuerdas (R14782). La lista en vigor es la de la entrada de arriba.
 
 **1. ¿De dónde salen el 24 y el 12? Una sola lista (R14520 a R14529, R14600 a R14608, R14720 a R14732).** En la entrada anterior poníamos a mano que cada lado de la cuerda «gira y se empuja punto a punto». Hemos mirado cada mitad.
 
@@ -155,6 +251,8 @@ La junta que faltaba era el 8: hay que ver que el color no cabe en el lado de 12
 
 ## 30 de diciembre de 2026 (vigesimocuarta entrada) · Por qué 24 y 12: salen de que exista la gravedad, si cada lado de la cuerda gira punto a punto. El 4 no sale de ahí
 
+> **Corrección, 31 de diciembre, segunda entrada.** La fila «6 y ninguna» de la tabla del protón se lee así: 21 de 70 tienen una regla que lo frena; en 15 esa regla deja partículas de más sin masa; quedan 6; en 3 todas pueden pesar; en ninguna se ha hallado un equilibrio (R14620). Y el giro punto a punto se pone a mano, en la premisa 3 de la ley.
+>
 > **Correcciones, 31 de diciembre, primera entrada.** «Gira punto a punto» se deduce ya con hipótesis; «se empuja punto a punto» sigue puesto a mano (R14467). La junta del punto 2 está escrita: la cadena queda cerrada con hipótesis, con una cuarta premisa puesta a mano (R14707).
 
 **1. Los pasos 1 y 2, desde la gravedad (R14320 a R14329, R14380 a R14391, R14460 a R14468).** Hasta ahora el 24, el 12, el 1 y el 1/2 entraban a mano, con el tipo de cuerda. Una cuerda cerrada tiene dos lados, y a cada lado le miramos tres números:
@@ -257,7 +355,7 @@ M59 sigue en reserva, ahora sin protección completa del protón: con su paridad
 
 ## 30 de diciembre de 2026 (vigesimotercera entrada) · La cadena 26 → 10 → 4, repasada desde cero: se sostiene con cinco frases puestas a mano, y la que más carga es la más débil
 
-> **Correcciones, 30 de diciembre, vigesimocuarta entrada.** El orden ocho ya no está abierto: cae con cualquier lado de cargas (R14340, R14343). `core_filter70.py` está corregido: de las 70 cuerdas, 6 y no 21 guardan el protón con lo demás en regla, y ninguna pasa el filtro entero (R14367, R14368).
+> **Correcciones, 30 de diciembre, vigesimocuarta entrada.** El orden ocho ya no está abierto: cae con cualquier lado de cargas (R14340, R14343). `core_filter70.py` está corregido: de las 70 cuerdas, 6 y no 21 guardan el protón con lo demás en regla, y ninguna pasa el filtro entero (R14367, R14368). *Precisión, 31 de diciembre:* 21 tienen una regla que frena la desintegración; en 15 de ellas esa regla deja partículas de más sin masa, y quedan 6 (R14620).
 
 **1. La cadena, rehecha (R14260 a R14264).** Cada dirección de espacio gasta 1/24 en cada manera de cerrar la cuerda. Hay 1 para gastar.
 

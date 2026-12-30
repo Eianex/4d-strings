@@ -9636,3 +9636,71 @@ def test_generic_count_rank_with_more_than_128_fields(monkeypatch) -> None:
     t.c, t.on, t.n, t.tab, t.memo = model, list(range(n)), n, {}, {}
     assert t.rows([], 3).tolist() == [[5, 128, 139]]
     assert sorted(t.rows([139], 2)[0].tolist()) == [5, 128]
+
+
+def test_r13360_r13470_integration_82() -> None:
+    """Integration 82: M61 falls at five fields, sister counts, copies, light atoms by dimension."""
+    import cmath
+    from collections import defaultdict
+    from math import log
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    read = {
+        k: json.loads((data / f"{k}.json").read_text())
+        for k in ("core_m61", "core_m61_w", "core_m61vac", "core_swap")
+    }
+
+    # R13362: the only two five-field products of F(40.0) and F(40.1) add instead of cancelling
+    names, point = read["core_m61_w"]["names"], read["core_m61"]
+    logs = zip(point["raw"], point["log values"], strict=True)
+    on = {names[r]: cmath.exp(complex(float(a), float(b))) for r, (a, b) in logs}
+    push = defaultdict(list)
+    for ids, re_, im, *_ in read["core_m61vac"]["W40"]:
+        for k in ("40.0", "40.1"):
+            rest = list(ids)
+            if k in rest:
+                rest.remove(k)
+                if all(i in on for i in rest):
+                    z = complex(re_, im)
+                    for i in rest:
+                        z *= on[i]
+                    push[k, len(ids)].append(z)
+    for k in ("40.0", "40.1"):
+        a, b = push[k, 5]
+        ratio = a / b if abs(a) > abs(b) else b / a
+        assert abs(ratio - 1.995) < 0.002  # a zero needs -1
+
+    # R13380, R13383, R13388: pushes of the pairs of M61 by hand, and the stored count
+    gap = {  # (colour - Y, weak - Y) at level one
+        "8": (3, 0),
+        "3w": (0, 2),
+        "Q": (Fr(9, 5), Fr(14, 5)),
+        "d": (Fr(3, 5), Fr(-2, 5)),
+        "e": (Fr(-6, 5), Fr(-6, 5)),
+        "H": (Fr(-3, 5), Fr(2, 5)),
+    }
+    m61 = {"Q": 2, "d": 8, "e": 4, "H": 4, "3w": 3, "8": 2}
+    total = [sum(n * gap[k][i] for k, n in m61.items()) for i in (0, 1)]
+    assert total == [Fr(36, 5), Fr(26, 5)]
+    counts = read["core_swap"]["classes"]["class of M1, separate: [below M1, all]"]
+    assert counts["list stored without a forces rule"] == [1, 191]
+    assert counts["octets + extra Q 0"] == [0, 94]
+
+    # R13401, R13405, R13411: k/3 + k/4 + k_Y/4 = N; the ratios k_Y/k between 0 and 11/3
+    def ratios(k):
+        return [r for n in range(1, 40) if 0 < (r := Fr(4 * n, k) - Fr(7, 3)) < Fr(11, 3)]
+
+    third = Fr(5, 3)
+    assert Fr(1, 3) + Fr(1, 4) + third / 4 == 1
+    assert ratios(1) == ratios(2) == [third]
+    assert ratios(3) == [Fr(1, 3), third, 3] and third in ratios(4)
+
+    # R13462, R13463: least energy of a light pair, string length 1, strength a = 1/25
+    a, grid = 0.04, [1.02**i for i in range(1200)]
+    for dim in range(5, 11):
+        n = dim - 3
+        assert min(n / (2 * r) - a / (n * r**n) for r in grid) > 0  # confining costs more
+        assert min(n / (2 * r) - 3 * n**2 * a * 25 / (n * r**n) for r in grid) < 0  # not if strong
+    least = min(a * log(r) + 0.457 / r for r in grid)
+    assert abs(least - a * (1 + log(0.457 / a))) < 1e-4 and 0.13 < least < 0.14

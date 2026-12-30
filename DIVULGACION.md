@@ -1,6 +1,134 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimosexta entrada): tres hermanas en cabeza, y en una caben a la vez las fuerzas, el Higgs y el protón
+## Lo último (30 de diciembre, decimoséptima entrada): nos equivocamos con M61, y los átomos también señalan las 4 dimensiones
+
+**En una frase.** La cuerda que habíamos puesto en cabeza hace unas horas estaba apoyada en un equilibrio que no existe, y lo retiramos. Y hemos encontrado otro camino hacia las 4 dimensiones: son las únicas en que un átomo puede ser mucho más grande y ligero que una cuerda.
+
+### 1. La corrección: dos empujones que no se anulan
+
+En la entrada anterior contamos que en M61 cabían a la vez las tres fuerzas, el Higgs y el protón. Avisamos de que faltaba comprobar su equilibrio. Lo hemos comprobado, y **no está en equilibrio**.
+
+Recuerda la idea. Una cuerda tiene campos encendidos, que se empujan unos a otros. Para que ese mundo dure, los empujones sobre cada campo tienen que sumar cero.
+
+Uno de los campos de M61 recibe dos empujones. Llamemos 1 al primero, y midamos el segundo comparándolo con él:
+
+| segundo empujón | suma | ¿hay equilibrio? |
+|---:|---:|---|
+| −1 | 1 − 1 = 0 | sí |
+| −2 | 1 − 2 = −1 | no |
+| **+2** | 1 + 2 = **3** | **no** |
+
+El único que vale es −1: igual de fuerte y en sentido contrario. En M61 sale **+2**. Es como dos personas que empujan un coche desde el mismo lado, una con el doble de fuerza: no se va a quedar quieto.
+
+¿Y no se puede cambiar ese 2 moviendo los demás campos? No, porque los otros equilibrios ya lo dejan fijado. *Calculado con código, con los números verdaderos.*
+
+**¿Se puede arreglar?** A medias. Si apagamos dos campos, los empujones problemáticos desaparecen, y el equilibrio aguanta mejor que antes. Pero esos campos daban masa a dos parejas de partículas, que ahora se quedan sin ella. Y el protón pide supercompañeras de al menos 2,9 · 10⁸ GeV, cuando el Higgs no deja pasar de 1,5 · 10⁸.
+
+O sea: **hoy ninguna de nuestras cuerdas tiene las tres cosas en un punto comprobado.** M1 sigue de referencia, con M62 y M56 como candidatas. M61 queda abierta, porque tiene otros juegos de campos sin mirar.
+
+*Lo que hemos aprendido:* contar empujones no basta. Hay que mirar hacia dónde empujan antes de celebrar nada.
+
+### 2. Por qué existe un átomo
+
+Ahora, la ley. Buscamos por qué el mundo tiene 4 dimensiones: 3 de espacio y 1 de tiempo. Vamos a preguntárselo a un átomo.
+
+En un átomo pelean dos cosas:
+
+- **La fuerza** tira del electrón hacia el núcleo.
+- **La presión cuántica** lo aleja. Encerrar una partícula en poco sitio la obliga a moverse deprisa, y eso cuesta energía. Cuanto más pequeño el sitio, más cuesta.
+
+Si gana la fuerza, el átomo se encoge. Si gana la presión, el electrón se escapa. Hay átomo donde empatan.
+
+### 3. Qué pasa al doblar la distancia
+
+**La fuerza** se reparte por todo el espacio, como la luz de una bombilla. En nuestro espacio, al doblar la distancia se reparte entre 2 × 2 = 4 veces más superficie. Cada dimensión de más añade otro 2:
+
+| dimensiones | al doblar la distancia, la fuerza se divide por |
+|---:|---|
+| 3 | 2 |
+| **4** | 2 × 2 = 4 |
+| 5 | 2 × 2 × 2 = 8 |
+| 6 | *sigue tú* |
+
+**La presión cuántica** no depende de las dimensiones, pero cambia de ritmo:
+
+- muy cerca, donde la partícula va casi a la velocidad de la luz: se divide por **4**;
+- más lejos, donde ya va despacio: se divide por **8**.
+
+El cambio de ritmo ocurre a una distancia que depende de la masa. **Cuanto más ligera es la partícula, más lejos.**
+
+### 4. La carrera, dimensión a dimensión
+
+Salimos de la escala de la cuerda. Allí la fuerza es floja: unas 25 veces menor que la presión. Eso encaja con lo que medimos. ¿Puede alcanzarla más lejos?
+
+**Con 5 dimensiones, nunca.** Cerca, la fuerza se divide por 8 y la presión por 4: pierde aún más. Lejos, las dos se dividen por 8: se queda como estaba, perdiendo. Con 6 o más, peor. *No se forma ningún átomo.*
+
+**Con 3 dimensiones, enseguida.** La fuerza se divide por 2 y la presión por 4, así que gana un factor 2 cada vez que doblas:
+
+> 1/25, 2/25, 4/25, 8/25, 16/25, 32/25: a los cinco pasos ya ha ganado.
+
+Todo queda atado a unas decenas de cuerdas de distancia, como mucho. Como encerrar en tan poco sitio cuesta mucha energía, todo pesa muchísimo: al menos 0,14 veces la masa de la cuerda. *Hay átomos, pero ninguno ligero.*
+
+**Con 4 dimensiones, en su punto.** Cerca, las dos se dividen por 4: la proporción entre ellas no cambia. La fuerza sigue 25 veces por debajo, sin perder ni ganar, todo lo lejos que haga falta. Cuando la presión cambia de ritmo, 4 contra 8, la fuerza empieza a ganar, y la alcanza un factor 25 más allá.
+
+¿Dónde queda eso? Donde diga la masa. Con una partícula ligera, el átomo es enorme. **Por eso con 4 dimensiones caben átomos de cualquier tamaño.**
+
+*Haz la prueba con el hidrógeno.* La fuerza eléctrica es 137 veces más floja que la presión, y el cambio de ritmo del electrón ocurre hacia 3,9 · 10⁻¹³ metros:
+
+> 137 × 3,9 · 10⁻¹³ = **5,3 · 10⁻¹¹ metros**. Es el radio del átomo de hidrógeno.
+
+### 5. Qué demuestra y qué no
+
+El argumento corto queda así:
+
+1. la fuerza es débil en la escala de la cuerda;
+2. vemos átomos muchísimo más ligeros que la cuerda;
+3. lo primero quita 5, 6, 7…; lo segundo quita 3 y 2. **Queda el 4.**
+
+*¿Explica por qué hay 4 dimensiones?* No del todo. Parte de que hay átomos, y nada obliga a que los haya. Es una selección: como deducir que ha llovido porque el suelo está mojado. Acertamos, pero no hemos explicado la lluvia. Lo bueno es que aquí se ve el mecanismo.
+
+*¿Es nuevo?* Casi nada. Paul Ehrenfest ya vio en 1917 que con más dimensiones no hay órbitas estables. Nosotros lo hemos ordenado para una cuerda débil. Falta mirar montones de más de unas cien piezas, que en 5 dimensiones quizá podrían juntarse.
+
+Este camino va **al lado** de la frase de la ley, que no cambia:
+
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.**
+
+Son dos pistas distintas, los átomos y la mano del quark, y las dos llevan al 4.
+
+### 6. ¿Hay una segunda frase, sobre las cargas?
+
+Todas las partículas que vemos sueltas tienen carga entera: 0, 1, −1. Los quarks la tienen fraccionaria, pero van siempre en grupos que suman un entero. ¿Y si fuera una regla?
+
+Entonces la cuerda tendría una vibración que mide la carga, y su energía sería un número entero. Cada copia de nuestras fuerzas aporta tres trozos, del color, de la débil y de la hipercarga:
+
+> 1 copia: 1/3 + 1/4 + 5/12 = 4/12 + 3/12 + 5/12 = **1**. 2 copias: **2**. 3 copias: *ya la sabes.*
+
+Con energía 1, esa vibración sería una fuerza nueva, que mezclaría el color y la débil. Como están separadas, hacen falta dos copias o más. Con dos, y sabiendo lo floja que es la hipercarga que medimos, esta sale en la proporción que usan nuestras cuerdas, 5/3.
+
+Suena bien, pero está **abierta**, por dos motivos:
+
+- Vale solo si no hay fracciones sueltas *por mucho que pesen*. Se ha buscado hasta 640 GeV, y la cuerda está quince ceros más arriba. Lo ponemos nosotros.
+- Tres y cuatro copias también cuadran. No elige el 2, y tampoco da las 4 dimensiones.
+
+*La cuenta es de Schellekens, de 1990.* Tumbarla es fácil de decir: basta encontrar una partícula suelta con media carga.
+
+### 7. El vestuario de baloncesto, contado
+
+Decíamos que nuestras 18 mejores cuerdas son todas de la misma clase, la de M1. Ya sabemos cuánto cuenta eso:
+
+| de dónde salen | pasan |
+|---|---|
+| listas que ya habíamos elegido por las fuerzas | 17 de 234, unas 7 de cada 100 |
+| listas de la misma clase, sin elegir | 1 de 191, media de cada 100 |
+| cuerdas de otra clase, con una sola copia | 3 o 4 de 637, media de cada 100 |
+
+Sin elegir antes, esa clase no pasa más que la otra. **Que las mejores se parezcan es, sobre todo, efecto de dónde habíamos buscado.** Algo sí tiene esa clase: permite que no haya medias cargas sueltas, que nadie ha visto nunca.
+
+**Qué viene.** Tres cuentas en marcha: la prueba de los signos en M62 y M1, el protón medido igual para todas, y si el equilibrio de M1 es exacto.
+
+## 30 de diciembre (decimosexta entrada): tres hermanas en cabeza, y en una parecían caber las fuerzas, el Higgs y el protón
+
+*Corregido en la entrada siguiente: el punto de M61 que se cuenta aquí no está en equilibrio. Las secciones 3 a 7 describen lo que creíamos ese rato.*
 
 **En una frase.** Entre las cuerdas que ya teníamos guardadas hay una hermana de M1, la M61, con un punto donde las tres fuerzas se juntan y donde el Higgs y el protón aceptan la misma escala de masas. No predice ningún número, y le faltan pruebas que podrían tumbarla.
 

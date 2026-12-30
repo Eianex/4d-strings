@@ -4,7 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimoséptima entrada) · Corrección: el punto de M61 no es un equilibrio, y hoy ninguna cuerda nuestra tiene a la vez las fuerzas, el Higgs y el protón. En la ley, un segundo camino al 4: solo con 4 dimensiones hay átomos ligeros
+
+**1. Lo primero, una corrección (R13360 a R13366).** En la entrada anterior pusimos a M61 como la primera de nuestras cuerdas con las tres fuerzas, el Higgs y el protón juntos. **Lo retiramos.** Aquellas cuentas salían de un punto con 40 campos encendidos, resuelto con productos de hasta cuatro campos. Con cinco, el punto cae.
+
+- *Por qué.* En equilibrio, los empujones que recibe cada campo suman cero. El campo 40 recibe dos nuevos. Las demás ecuaciones ya fijan la razón entre ellos: hace falta −1 y sale **+2,00**. En vez de compensarse, se suman.
+- *No tiene arreglo cerca.* Los productos de seis campos que podían ayudar valen cero, y con siete no hay ninguno.
+- *Lo que no falla.* Las tres ecuaciones que señalábamos como peligrosas sí se arreglan con seis campos. Mirábamos el sitio equivocado.
+
+*Calculado con código, con los números verdaderos al 1 %; un solo autor.* La cuerda M61 no cae: solo hemos mirado ese juego de campos y un arreglo suyo.
+
+**El arreglo, y lo que cuesta.** Apagando dos campos queda un punto de 38 que aguanta hasta seis campos sin ningún número sorteado. Pero una pareja de quarks y otra de electrones de más se quedan sin masa, al menos hasta productos de doce campos. Y el protón vuelve a chocar con el Higgs.
+
+| | M62 | M1, punto P2 | M1, punto antiguo | M61 con dos apagados | M61, punto retirado |
+|---|---|---|---|---|---|
+| equilibrio resuelto con productos de hasta | 5 campos, nada sorteado | 4; 7 con sorteos | 8, con sorteos | 6, nada sorteado | 4; **cae con 5** |
+| error de las fuerzas, masas a un factor 3 (se admite 0,5) | 0,0 | 0 a 0,04 | 2,0 a 2,3 | 0,0, poniendo a mano dos parejas ligeras | no cuenta |
+| supercompañeras que pide el protón, en GeV | más de 3 a 7 · 10⁸ | más de 2 · 10⁹ | más de 1,2 a 4,2 · 10⁹ | más de 2,9 a 5,3 · 10⁸ | no cuenta |
+| ¿caben con el Higgs, 1,5 · 10⁸ como mucho? | no, por 2 a 5 | no, por 13 o más | no, por 8 o más | no, por 2 a 4 | no cuenta |
+| números medidos que acierta sin elegir | ninguno | ninguno | ninguno | ninguno | ninguno |
+
+*En P2, el suelo del protón es de 1 a 2 · 10¹⁰ con cuatro campos y de 1,9 · 10⁹ con siete.*
+
+**Decisión: tres candidatas, M62, M1 y M56, y M1 sigue de referencia.** A M56 le falta la tabla del Higgs y el protón. M62 y los puntos nuevos de M1 tienen que pasar ahora la prueba que ha tumbado a M61: no basta contar empujones, hay que mirar sus signos.
+
+**2. La ley: otro camino al 4, sin la mano del quark (R13460 a R13470).** La frase de la ley no cambia:
+
+> Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
+
+Al lado ponemos otro camino, que usa un hecho más sencillo: **hay átomos muchísimo más ligeros que la cuerda.**
+
+1. Encerrar una partícula en un tamaño pequeño cuesta energía. Un átomo existe si la fuerza paga ese coste.
+2. En la escala de la cuerda la fuerza es débil: paga una parte pequeña del coste, *a*, más o menos 1/25.
+3. Al alejarse, cada dimensión de más reparte la fuerza una vez más.
+
+| dimensiones | lo que paga a 1 cuerda | a 10 cuerdas | a 100 cuerdas | qué pasa |
+|---:|---:|---:|---:|---|
+| 3 | a | a × 10 | a × 100 | todo se ata muy cerca: pesa al menos 0,14 de la cuerda |
+| **4** | **a** | **a** | **a** | **caben átomos de cualquier tamaño, ligeros** |
+| 5 | a | a ÷ 10 | a ÷ 100 | nada se ata |
+| 6 | a | a ÷ 100 | a ÷ 10 000 | nada se ata |
+
+*Débil* quita 5, 6, 7… *Ligero* quita 3 y 2. Queda el 4.
+
+**Qué es y qué no es.** Es una *selección*: un hecho que vemos elige el 4 entre los demás. No explica por qué hay átomos. Tiene una ventaja sobre la frase de la mano: se ve la causa. *Demostrado a mano para objetos de pocas piezas, y comprobado con código; casi todo es física conocida desde Ehrenfest, en 1917.* No usa los pasos 26 y 10: es otro camino al mismo 4.
+
+*Lo más flojo.* En 5 dimensiones la cuenta cubre hasta unas 100 piezas iguales, o un núcleo de carga 50. Con más, no dice nada. Y trata la fuerza como instantánea.
+
+*¿Sale de aquí la mano del quark?* Solo en parte. La mano protege las masas pequeñas, pero lo hace en toda dimensión par, y también las protegen otras tres cosas. Además queda sin causa por qué nuestras fuerzas se rompen a una energía tan baja.
+
+**3. Una posible segunda frase, sobre las cargas (R13401 a R13412).** Queda abierta. Va así:
+
+1. si ninguna partícula suelta lleva una fracción de la carga del electrón, *por pesada que sea*, la cuerda guarda una vibración que mide esa carga, y su energía es un número entero;
+2. con la hipercarga en 5/3, cada copia de nuestras fuerzas aporta 1/3 + 1/4 + 5/12 = 1;
+3. con una copia aparece una fuerza de más, que mezcla color y débil. Con dos, ya no.
+
+De ahí salen dos copias o más, y con dos la hipercarga queda en 5/3, si a la escala de la cuerda está por debajo de 11/3 (hoy medimos 3,3). **Tiene dos pegas.** «Por pesada que sea» lo ponemos a mano: se ha mirado hasta 640 GeV y la cuerda está quince ceros más arriba. Y tres o cuatro copias también cuadran, así que no elige el 2. Tampoco da el 4. *La cuenta es de Schellekens, de 1990.* Una sola partícula suelta de carga 1/2 la tumbaría.
+
+**4. «Las mejores cuerdas son todas de una clase» es sobre todo efecto de cómo buscamos (R13380 a R13389).** Las 18 mejores son hermanas de M1, con dos copias que se intercambian. Pero pasan 17 de 234 en las listas que ya habíamos filtrado por las fuerzas, y **1 de 191** en las que no. En cuerdas de una sola copia pasan 3 o 4 de 637: lo mismo.
+
+*Lo que sí da el intercambio:* permite que no haya cargas fraccionarias. En M56 y M60 las medias cargas empujan justo la fuerza que ya sobra. *Lo que sirve para buscar:* las 18 tienen al menos dos piezas entre octetos de color y parejas Q de más; de las 254 que tienen menos, ninguna pasa.
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| M61 es la primera con las fuerzas, el Higgs y el protón juntos | su punto no es un equilibrio; hoy no lo tiene ninguna |
+| lo que separa a M61 de M1 es que quepan el Higgs y el protón | retirado: en el punto arreglado tampoco caben |
+| el peligro de M61 son tres ecuaciones con un solo empujón | esas se arreglan; falla una con dos |
+| la clase de M1 es la mejor para las fuerzas | no se sabe: hace falta una muestra sin filtrar |
+
+**Qué viene.** En marcha, sin conclusiones: `core-m1ideal` (si el equilibrio de M1 es exacto), `core-proton` (el suelo del protón con la misma lista de productos para todas, M56 incluida) y `core-pairtest` (la prueba de los signos en M62 y en los puntos nuevos de M1).
+
 ## 30 de diciembre de 2026 (decimosexta entrada) · Tres cuerdas hermanas a la cabeza. En una, M61, las tres fuerzas, el Higgs y el protón caben por primera vez con una misma escala; es un punto elegido entre muchos y no predice ningún número medido. M1 mejora: su equilibrio llega a ocho campos y sus fuerzas también pueden juntarse
+
+> **Corrección, 30 de diciembre, decimoséptima entrada.** El punto de M61 de esta entrada no es un equilibrio: cae con productos de cinco campos (R13362). Quedan retirados «la primera de nuestras cuerdas con tres cosas a la vez», la columna de M61 en la tabla y su puesto de candidata. El resto se mantiene.
 
 **La frase de la ley no cambia:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Los tres pasos tampoco: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
 

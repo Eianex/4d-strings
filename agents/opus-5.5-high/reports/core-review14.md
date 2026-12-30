@@ -150,7 +150,10 @@ La operación Ω cambia un lado por el otro. Respeta las traslaciones (el moment
 
 - *Falla como está escrito.* El resto incluye ψ⁰, y W = (ψ⁰ + ψ³)ψ² es real, no es cero y tiene norma cero.
 - *La conclusión se salva.* De «el momento no cambia» sale W₀ = 0 en todo estado. Ese W no lo cumple: mueve a ψ.
-- *Prueba limpia, si g respeta también los giros:* Wᵘ es un vector del giro propio, ⟨WᵘWᵛ⟩ = w ηᵘᵛ y w = 0. Sus componentes de espacio tienen norma positiva: son cero. Girando, también W⁰. ∎
+- *Prueba limpia, si g respeta además los giros totales M.*
+  1. Wᵘ = gJᵘg⁻¹ − Jᵘ gira con M como un vector. Es del resto y de este lado: solo lo gira S₀.
+  2. W₀ = 0. Para dos corrientes, [S₀, W] = −[W₀, S] = 0: *no gira*.
+  3. Un vector que no gira es cero. **W = 0.** ∎ *No usa normas ni que g conserve S.*
 
 ### 3.3 S sí sale (R14967)
 
@@ -228,7 +231,7 @@ La operación Ω cambia un lado por el otro. Respeta las traslaciones (el moment
 | R14963 | The hand must be the turn seen along the flight of a fast quark, SO(D-2); then all odd D fall. The observed fact to carry to other D is the four-box table quark/antiquark by hand: its P half alone survives in D = 6 and 10 | symbolic |
 | R14964 | Two massless waves of light do not give D >= 4 by counting: D = 3 with one small direction has two; two polarisations turned into each other around the ray do | symbolic |
 | R14965 | Silent premises of the hand: one time (4 + 2 conjugates like 3 + 1), locality and positive energy for the antiparticle, orientable space without walls; crossing with the proton also needs the bound R^n < 50 | symbolic; the theorem on antiparticles from literature |
-| R14966 | The deduction that averaging projectors commute with J holds for symmetries that keep each side; 'zero norm, hence W = 0' fails with timelike own spin, (psi0 + psi3) psi2, and is replaced by W0 = 0 or by covariance | symbolic, by hand |
+| R14966 | The deduction that averaging projectors commute with J holds for symmetries that keep each side; 'zero norm, hence W = 0' fails with timelike own spin, (psi0 + psi3) psi2, and is replaced by [S0, W] = -[W0, S] = 0 for a vector W | symbolic, by hand |
 | R14967 | If every averaged symmetry keeps each side, translations and total rotations of flat space, the local own spin density of each side is fixed: S also survives, so 3' is deduced for such projectors; existence of the local own spin stays imposed | symbolic, by hand; semisimple step by code |
 | R14968 | 'Linearly' is not needed anywhere in core-law: with at most one weight-3/2 rule and R14821, R14822 only T and G remain, and their products start at weight 7/2, above every pole, so linear closure is a consequence | symbolic |
 | R14969 | 'Oriented' is a missing premise: worldsheet parity respects translations and rules but exchanges J and J~; step 1 still follows for unoriented strings with the test operator summed over both sides | symbolic, by hand |

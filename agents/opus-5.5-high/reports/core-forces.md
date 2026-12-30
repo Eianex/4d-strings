@@ -143,7 +143,7 @@ Con el SO(8) o SO(10) oculto entero y su propia paridad pasan 37, 43, 51, 110, 1
 | Top | cúbico, uno solo |
 | Charm con el mismo Higgs | desde 3 o 4 valores en 9; en los otros 3, ninguno hasta cuatro |
 | Down más pesado | un valor |
-| Leptón más pesado | cúbico o más de un valor, según el Higgs |
+| Leptón más pesado | cúbico con un Higgs; de 1 a 4 valores con los otros |
 | mu del Higgs del top | ninguno hasta cuatro valores |
 | Pares de d | dos con un valor; el tercero, más de cuatro |
 | Fuerzas a 10⁹ GeV, gauginos y higgsinos a 3 TeV | error de 0,32 a 0,82; **7 de 12 bajo el límite 0,5** |

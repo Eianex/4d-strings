@@ -1,6 +1,141 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, tercera entrada): por qué las seis direcciones escondidas tienen que girar
+## Lo último (30 de diciembre, cuarta entrada): el mismo paso que conserva la gravedad deja sin fijar la intensidad de las fuerzas
+
+**En una frase.** Al dejar quietas dos direcciones a cada lado de la cuerda salen 2 × 2 = 4 estados: dos son el gravitón, y uno de los otros dos decide cómo de intensas son todas las fuerzas, sin que nada le diga qué valor tomar.
+
+### 1. Nuestra cuerda de trabajo pasa el examen
+
+**M56** es la cuerda sobre la que estamos construyendo. Tiene tres familias, un solo quark muy pesado y la hipercarga que hace falta. Pero su lista de partículas la había calculado un único programa. Hemos escrito otro, que no copia nada del primero. Coinciden los 64 portadores de fuerza y los 310 fermiones, uno por uno. *Comprobado con dos programas nuestros; no es una revisión de fuera.*
+
+El examen también enseña su **primer problema**. En la naturaleza, toda carga eléctrica que vemos suelta es entera: −1 el electrón, +1 el protón. Los quarks llevan tercios, pero van siempre atados:
+
+    protón = 2/3 + 2/3 − 1/3 = 1
+
+En M56 pueden existir partículas sueltas de carga **1/2**. La más ligera de ellas no podría desaparecer:
+
+1. al romperse una partícula, la carga total se conserva;
+2. todo lo demás tiene carga entera, y sumando enteros nunca sale 1/2;
+3. luego siempre queda una de carga semientera.
+
+Se han buscado en gotas de aceite y no han aparecido. M56 no queda excluida por eso solo, pero necesita que sean muy pesadas y que el universo casi no las fabricara. Es una condición más, y habrá que ver si se cumple.
+
+### 2. Una idea bonita que no era: tres copias, una distinta
+
+En la naturaleza hay tres familias. Dos son ligeras y una, la del quark top, es muy pesada. Nuestro tercer paso usa un 3 y un 2. ¿Será que el 3 da las tres familias y el 2 separa una? Se puede comprobar con un dibujo.
+
+1. **El 3.** Pon tres puntos en un círculo: 0, 1 y 2. La cuerda puede agarrarse a cualquiera. Salen **tres copias** iguales.
+2. **El 2.** Ahora dale la vuelta al círculo: el 0 se queda, y el 1 y el 2 se cambian. Hay tres combinaciones:
+   - el 0 solo: no cambia;
+   - 1 más 2: no cambia;
+   - 1 menos 2: cambia de signo.
+3. **La regla de la cuerda.** Cada tipo de partícula tiene asignado un signo. Si es el que no cambia, se queda con **dos** copias. Si es el otro, con **una**.
+
+Nunca se quedan las tres. Para tener tres familias hacen falta **dos tríos**: de uno sobreviven 2, del otro 1, y 2 + 1 = 3. ¿Por qué trae la cuerda dos tríos? Nada la obliga: la elegimos así. **El número tres sigue sin explicación.** *Demostrado a mano para todas las cuerdas con este giro.*
+
+Lo que sí es verdad es más modesto. Las copias vienen de dos en dos o de una en una. Dos quarks de la misma pareja tienden a pesar lo mismo, y eso suele estropear las cosas: de 311 casos con algún quark pesado, en 229 el *charm* pesa igual que el *top*. En la naturaleza el top pesa más de cien veces más.
+
+### 3. Otra idea bonita que no era: dos números iguales
+
+La energía a la que empieza un estado sale de una longitud, p²:
+
+    energía = p² ÷ 2 − 1
+
+Con p² = 5/3 da 5/6 − 1 = −1/6. Y **5/3** es también lo que debe valer la hipercarga, comparada con la fuerza débil, para que las fuerzas se junten bien. El mismo número en dos sitios. ¿Viene uno del otro?
+
+Hay una forma sencilla de saberlo: buscar una cuerda que tenga lo segundo sin lo primero. De 473 cuerdas con la hipercarga en 5/3, **77 no tienen ningún estado en −1/6**. Es una coincidencia.
+
+Buscando la relación apareció otra que sí es exacta. Si se suman las cargas al cuadrado de ciertos estados, con unos pesos fijos, sale la intensidad de esa carga. Es como pesar una bolsa entera en vez de cada fruta: sirve para saber si falta algo. No dice por qué la bolsa pesa 5/3.
+
+### 4. Dos direcciones a cada lado: 2 × 2 = 4
+
+Vamos a lo que deja libre nuestro tercer paso.
+
+1. Una onda que corre por la cuerda puede ir hacia la izquierda o hacia la derecha. Son independientes.
+2. Cada una vibra de lado. En cuatro dimensiones, quitando el tiempo y la dirección en que avanza, quedan **2** direcciones: arriba-abajo y derecha-izquierda.
+3. La partícula más sencilla junta una vibración de cada lado. Como 2 opciones por 2 opciones son 4, hay **cuatro estados**:
+
+| onda de un lado | onda del otro |
+|---|---|
+| arriba-abajo | arriba-abajo |
+| arriba-abajo | derecha-izquierda |
+| derecha-izquierda | arriba-abajo |
+| derecha-izquierda | derecha-izquierda |
+
+4. Combinados como toca, son tres cosas:
+   - **2** giran como debe girar la gravedad: son el **gravitón**, con sus dos sentidos de giro;
+   - **1** no gira: es el **dilatón**;
+   - **1** tampoco gira: es el **axión**, su compañero.
+
+En total 2 + 1 + 1 = 4. Prueba a continuar la regla: con 8 direcciones quietas, las de la supercuerda de diez dimensiones, serían 8 × 8 = 64.
+
+El tercer paso solo mueve las seis direcciones escondidas. Las otras dos ni las toca, y por eso los cuatro estados van juntos: **si hay gravitón, hay dilatón.** *Demostrado a mano.*
+
+### 5. Qué hace el dilatón
+
+El dilatón es un campo, como la temperatura de una habitación: tiene un valor en cada sitio. Ese valor dice **cuánto se notan todas las fuerzas a la vez**. Se suele dar con un número:
+
+    x = 1 ÷ intensidad
+
+- x = 20: fuerzas moderadas;
+- x = 30: más débiles;
+- x enorme: nada se atrae ni se repele.
+
+La ley 26 → 10 → 4 funciona igual con cualquier x. **No lo elige.** Y un campo que puede cambiar sin gastar energía es un problema: las intensidades cambiarían con el tiempo, y se ha medido que no lo hacen. Algo tiene que sujetarlo.
+
+### 6. Cómo una fuerza fabrica una escala
+
+El candidato natural es una fuerza **oculta**, que nosotros no sentimos. Para ver cómo actúa, sirve la fuerza del color, la que une los quarks.
+
+1. A mucha energía, el color es débil.
+2. Al bajar la energía se hace más fuerte, muy despacio.
+3. En algún punto se vuelve tan fuerte que atrapa a los quarks. Ahí nacen el protón y el neutrón.
+
+La energía a la que ocurre se calcula con una exponencial:
+
+    escala fuerte = energía de partida × e^(−2π x ÷ b)
+
+Aquí e es 2,718…, y b dice lo deprisa que crece la fuerza. Para el color, a 91 GeV se ha medido x = 8,5, y b vale 7,67:
+
+1. 2π × 8,5 ÷ 7,67 = 6,96;
+2. e^(−6,96) = 0,00095;
+3. 91 × 0,00095 = 0,09 GeV.
+
+El valor bueno es unas dos veces mayor, y el protón pesa 0,94 GeV. La cuenta corta acierta el orden de magnitud. **Casi toda la masa del protón sale de ahí**, no de la masa de sus quarks. Una fuerza ha creado una masa de la nada, solo con hacerse fuerte.
+
+M56 tiene una fuerza oculta, **SO(8)**, que hace lo mismo antes, porque crece más deprisa: b = 18. Con x = 20:
+
+1. 2π × 20 ÷ 18 = 7;
+2. e^(−7) = 0,001: se hace fuerte unas mil veces por debajo de la escala de la cuerda;
+3. lo que nos llega a nosotros va con el cubo: 0,001 × 0,001 × 0,001 = 10⁻⁹;
+4. la gravedad pone la referencia, cerca de 10¹⁸ GeV: 10⁻⁹ × 10¹⁸ = **10⁹ GeV**.
+
+Ese número es, más o menos, lo que pesarían las compañeras de las partículas que predice la supersimetría. La cuenta larga da entre 5·10⁸ y 2·10¹⁰ GeV. Y la regla para seguir es fácil: **cada 5 unidades más de x, unas 200 veces menos**.
+
+- x = 20: 5·10⁸ GeV;
+- x = 25: 200 veces menos, 2·10⁶;
+- x = 30: otras 200 veces menos, 10⁴.
+
+Hasta ayer esa masa la elegíamos nosotros. Ahora, si se sabe x, sale sola. *Es una estimación: hay factores de orden uno sin calcular, y con las masas de los conjuntos de campos que tenemos guardados sale unas 250 veces menor.*
+
+### 7. Lo que falta
+
+¿Puede esa misma fuerza sujetar el dilatón? No. La energía que fabrica **baja** cuando x crece. El dilatón rueda hacia x enorme, y las fuerzas se apagan. Es una cuesta sin fondo.
+
+Harían falta dos fuerzas ocultas que tiren en contra. En M56 no se puede: la segunda, un SU(3) oculto, se rompe si exigimos que el protón esté a salvo. Y hay un resultado más general: si solo se mueve el dilatón, con su forma más sencilla, no hay ningún punto de reposo con energía cero, añadas lo que añadas. *Comprobado con álgebra.* Tiene que ayudar otro campo.
+
+No es un defecto propio de M56. Le pasa a todas las cuerdas que hemos mirado.
+
+### 8. Lo que corregimos
+
+- Dijimos que la hipercarga buena aparece al ceder un escalón de −1/6. No siempre: en 77 cuerdas el escalón es otro, de −1/3.
+- Dijimos que sin escalones ese número de la hipercarga no baja de 7/3. Es cierto en nuestras listas, pero son solo **nueve cuerdas** con tres familias. Podría ser azar: pasaría más o menos una de cada cuatro veces.
+- Dijimos que en M56 dos quarks iguales y uno suelto salen de los mismos tres puntos. Salen de dos tríos distintos.
+- De los 12 conjuntos de campos encendidos de M56 que teníamos guardados, seis chocan entre sí si se mira más lejos. Hay que completarlos o dejarlos.
+
+**Qué viene.** M56 sigue siendo **candidata**, con tres problemas abiertos: la intensidad de las fuerzas, las cargas de 1/2 y que las tres fuerzas se junten. Ya estamos mirando las fuerzas y el protón a la vez, y si un campo neutro concreto puede dar masa al charm. Y seguimos sin una razón para el 3.
+
+## 30 de diciembre (tercera entrada): por qué las seis direcciones escondidas tienen que girar
 
 **En una frase.** Si una sola dirección interna de la cuerda se quedara quieta, cada partícula tendría un gemelo que gira al revés, y no lo vemos; por eso giran las seis, 8 − 6 = 2, y quedan cuatro dimensiones.
 

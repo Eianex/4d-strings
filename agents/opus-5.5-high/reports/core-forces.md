@@ -2,6 +2,8 @@
 
 > **Nota del 30 de diciembre de 2026, integración 68.** Tres precisiones. En 4.3, las clases 2, 6, 29 y 30 pasan solo por cargas, no con D = 0; M54 basta para la conclusión (R11828). En 4.1, si la fuerza no es igual en las tres familias, hace falta que la suma de cargas de los quarks no sea cero, o usar las mezclas observadas: L_μ − L_τ escapa (R11826). Y la supersimetría da el escalar, no una dirección con D = 0 (R11827).
 
+> **Nota del 30 de diciembre de 2026, integración 69.** Sobre M56, la hija 51. Un segundo programa confirma su espectro (R11880). Sus «25 pares de carga ±1/2» son 88 componentes, 28 sin carga oculta que las confine (R11888). De los 12 conjuntos guardados con W hasta cuatro campos, seis (2, 3, 7, 8, 9 y 11, contando desde 0) tienen un término de W hecho con sus propios valores, de 7 a 22 campos: no bastaba con cuatro (R11991). Su SU(3) oculto no puede quedar entero con las paridades que guardan al protón (R11981).
+
 # core-forces: solo nuestras fuerzas, en las cuerdas de la versión B
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. CORE-52. IDs R11720 a R11732, solo propuestas. Rama `opus-5.5-high/core-forces`. Un autor, sin revisar, a nivel árbol. Programa: [core_forces.py](../scripts/core_forces.py). Salidas: [core_forces.txt](../data/core_forces.txt) y [core_forces_51.json](../data/core_forces_51.json).

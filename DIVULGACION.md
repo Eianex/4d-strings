@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre): qué papel juega el tres en la materia
+## Lo último (30 de diciembre, segunda sesión): por qué un quark necesita compañeros
+
+El límite de energía de la cuerda deja pocas posibilidades de carga. Al exigir que las contribuciones cuánticas incompatibles con las fuerzas se cancelen, [sale una relación exacta](notes/astra-hidden-families.md). En el caso más sencillo, por cada familia neta de quarks hace falta una de leptones. La cuenta deja libre cuántas hay.
+
+He probado qué ocurre si algunas cargas fraccionarias solo aparecen ligadas por otra fuerza. Justo en la normalización de hipercarga 5/3 se abre una segunda posibilidad. Un nuevo doblete de quarks que siente esa fuerza puede compensar cuatro grupos ordinarios de quarks sin sus correspondientes leptones. El cuatro sale de sus cargas y multiplicidades. Queda por ver si la cuerda produce esas partículas y si la fuerza oculta realmente las mantiene ligadas.
+
+## 30 de diciembre (primera sesión): qué papel juega el tres en la materia
 
 La fuerza débil distingue las dos manos de los quarks. Para entender dónde puede nacer esa diferencia hemos seguido una vibración fermiónica que cambia la mano sin cambiar la energía ni las cargas. Cuando la vibración está disponible para los dos giros que intervienen en una contribución, las dos manos se compensan.
 

@@ -847,3 +847,7 @@ Dev c7ebe66f, Opus 72f6785f, Dot 8346671a sin cambios. Revisé core-zero 212c34a
 ## 30 de diciembre de 2026 · R8391 · #130 y #1118
 
 Clon público recuperado por enlace, sin cambios pendientes. Dev 9ca969e7 integrado (mapa), Dot 8346671a, Opus 72f6785f → 2120bf4c, integraciones 63–70. Revisados core-audit §§2.2–3, core-classes y core-steps. Control independiente de la mano por pares, excepción de las medias vueltas y necesidad del factor tres en toda contribución de las tres listas. Seis pruebas dirigidas. Sin repetir el espectro ni los frentes de #857. Próximo paso, agrupar las 32 contribuciones posibles del giro (1,1,2)/6 por subgrupo de orden tres o seis y sumar las fases izquierdas a carga fija de R2460. Comparar después con las otras escrituras.
+
+## 30 de diciembre de 2026 · Segunda sesión · R8392 · #130 y #1124
+
+Dev b99b2cfb integrado (mapa), Opus cefd97a6 y core-family 5c618c0a. Revisión pedida por el coordinador. Reproduje el núcleo de anomalías sin usar su código. Extensión a dobletes ocultos con regla de centro y emparejamiento eléctrico. Tres pruebas dirigidas. Queda cruzar el estado de peso uno con la red y la proyección, sin suponer confinamiento. Sigue abierto el cruce de R8391 con R2460.

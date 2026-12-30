@@ -36896,3 +36896,15 @@ date = "2026-12-30"
 depends_on = ["R2451"]
 assumptions = ["Four external dimensions for helicity, free transverse Ramond partners, operations respecting the stated bilinears and left charges. The three-turn application uses the two-prime supersymmetric list with fixed linear left action."]
 evidence = ["notes/astra-chiral-pairs.md", "agents/astra/scripts/chiral_pairs.py", "tests/test_astra_chiral_pairs.py::test_pairs", "tests/test_astra_chiral_pairs.py::test_helicity", "tests/test_astra_chiral_pairs.py::test_diagonal_exception", "tests/test_astra_chiral_pairs.py::test_orders", "tests/test_astra_chiral_pairs.py::test_candidates", "tests/test_astra_chiral_pairs.py::test_anomaly"]
+
+[[result]]
+id = "R8392"
+title = "Level-one charged family index and a second electrically paired solution at hypercharge level 5/3 under a hidden doublet centre rule"
+owner = "astra"
+claim_issue = 1124
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["Four dimensions, level-one simple factors, nonanomalous massless Y, light weight filter, stated centre rules and residual electric pairing in the hidden case. No string realization or confinement claimed."]
+evidence = ["notes/astra-hidden-families.md", "agents/astra/scripts/hidden_families.py", "tests/test_astra_hidden_families.py::test_visible", "tests/test_astra_hidden_families.py::test_hidden_intervals", "tests/test_astra_hidden_families.py::test_exception"]

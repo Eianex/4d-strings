@@ -2,6 +2,8 @@
 
 # core-check70: segunda comprobación del punto de 28 valores de M56
 
+> **Nota del 30 de diciembre de 2026, integración 86.** Los fallos de las fuerzas estaban inflados por ir a saltos en la intensidad común (R13925). M56 falla por 4,2 a 4,3, no por 4,3 a 4,4. El veredicto no cambia.
+
 > **Nota del 30 de diciembre de 2026, integración 78.** **PRECISIÓN** (`core-zeros56`): 465 de los 1445 ceros tienen causa y quedan 980 (R12841); dos productos de dobletes usados en las fuerzas valen cero (R12844); el mejor error moviendo los tamaños es 3,5 (R12582).
 
 > **Nota del 30 de diciembre de 2026, integración 76.** Se afina el §6: el campo 60 no llega a ser el Higgs ligero porque el par lo hace pesado (R12620). Recuento de fuerzas confirmado con enteros: 41 (R12661).

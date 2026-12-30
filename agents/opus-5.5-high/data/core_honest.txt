@@ -1,0 +1,88 @@
+# table DIR
+M30  k = (3.000, 1.0, 1.0) | 2 Q, 7 u, 17 H, 28 e, 13 d | push Y, weak, colour [101.  23.  24.] | per level [33.67 23.   24.  ]  
+M33  k = (1.667, 1.0, 1.0) | 2 (3,1)_1/6, 8 (1,2)_0, 4 H, 32 (1,1)_1/2, 3 d | push Y, weak, colour [22.33 12.    5.  ] | per level [13.4 12.   5. ]  
+M36  k = (1.667, 1.0, 1.0) | 4 (3,1)_1/6, 4 (1,2)_0, 7 H, 36 (1,1)_1/2, 5 d | push Y, weak, colour [29. 11.  9.] | per level [17.4 11.   9. ]  
+M37  k = (1.667, 1.0, 1.0) | 2 (3,1)_1/6, 1 u, 6 (1,2)_0, 5 H, 30 (1,1)_1/2, 1 e, 4 d | push Y, weak, colour [27.67 11.    7.  ] | per level [16.6 11.   7. ]  
+M38  k = (1.667, 1.0, 1.0) | 8 (1,2)_0, 9 H, 24 (1,1)_1/2, 9 d | push Y, weak, colour [27. 17.  9.] | per level [16.2 17.   9. ]  
+M43  k = (1.667, 1.0, 1.0) | 1 Q, 6 (3,1)_1/6, 1 u, 6 (1,2)_0, 2 H, 30 (1,1)_1/2, 1 e, 2 d | push Y, weak, colour [24.33 11.   11.  ] | per level [14.6 11.  11. ]  
+M51  k = (3.333, 2.0, 2.0) | 0 (8,1)_0, 5 Q, 5 u, 2 (1,3)_0, 10 H, 5 e, 8 d, 1 V (8,1)_0, 1 V (1,3)_0, 1 V H, 3 V e, 2 V d | push Y, weak, colour [23.67 23.   13.  ] | per level [ 7.1 11.5  6.5]  
+M54  k = (2.333, 1.0, 1.0) | 2 (3,1)_1/6, 1 (1,2)_0, 6 H, 12 (1,1)_1/6, 15 (1,1)_1/3, 46 (1,1)_1/2, 3 (1,1)_2/3, 3 e, 3 d | push Y, weak, colour [44.  7.  5.] | per level [18.86  7.    5.  ]  
+M56  k = (1.667, 1.0, 1.0) | 1 (3,1)_1/6, 8 (1,2)_0, 4 H, 25 (1,1)_1/2, 3 d | push Y, weak, colour [18.67 12.    4.  ] | per level [11.2 12.   4. ]  
+M57  k = (1.667, 1.0, 1.0) | 1 Q, 13 (1,2)_0, 3 H, 78 (1,1)_1/2, 7.5 s (3,1)_1/6, 2.5 s H, 27.5 s (1,1)_1/2, 1.5 s d, 4 V (1,1)_1/2 | push Y, weak, colour [27.39 13.5   4.33] | per level [16.43 13.5   4.33]  
+M58  k = (1.667, 1.0, 1.0) | 4 (3,1)_1/6, 6 (1,2)_0, 3 H, 36 (1,1)_1/2, 3 d | push Y, weak, colour [23.67  9.    7.  ] | per level [14.2  9.   7. ]  
+M59  k = (1.667, 1.0, 1.0) | 4 (3,1)_1/6, 8 (1,2)_0, 2 H, 24 (1,1)_1/2, 2 d | push Y, weak, colour [16. 10.  6.] | per level [ 9.6 10.   6. ]  
+M60  k = (1.667, 1.0, 1.0) | 3 (3,1)_1/6, 9 (1,2)_0, 5 H, 33 (1,1)_1/2, 6 d | push Y, weak, colour [26. 14.  9.] | per level [15.6 14.   9. ]  
+M1   k = (3.333, 2.0, 2.0) | 1 (8,1)_0, 1 Q, 1 (1,3)_0, 5 H, 2 e, 8 d | push Y, weak, colour [14.67 10.   13.  ] | per level [4.4 5.  6.5]  
+110  k = (1.667, 1.0, 1.0) | 4 (3,1)_1/6, 8 (1,2)_0, 3 H, 34 (1,1)_1/2, 2 d | push Y, weak, colour [22. 11.  6.] | per level [13.2 11.   6. ]  
+# bare
+m_S 3e+03 k_Y 5/3: least miss 3.37 at 1/alpha 24.5 | 1/alpha per level (Y, weak, colour) [22.64 26.18 27.87] | weak - Y, weak - colour [ 3.54 -1.69]
+m_S 3e+03 k_Y 7/3: least miss 8.42 at 1/alpha 19.5 | 1/alpha per level (Y, weak, colour) [16.08 26.16 27.92] | weak - Y, weak - colour [10.08 -1.76]
+m_S 3e+03 k_Y 3: least miss 11.97 at 1/alpha 16.0 | 1/alpha per level (Y, weak, colour) [12.45 26.14 27.97] | weak - Y, weak - colour [13.69 -1.83]
+m_S 3e+03 levels 10/3, 2, 2: least miss 4.04 at 1/alpha 12.0 | 1/alpha per level (Y, weak, colour) [11.13 13.06 14.02] | weak - Y, weak - colour [ 1.93 -0.96]
+m_S 1e+07 k_Y 5/3: least miss 3.43 at 1/alpha 27.0 | 1/alpha per level (Y, weak, colour) [25.4  28.98 30.43] | weak - Y, weak - colour [ 3.58 -1.44]
+m_S 1e+07 k_Y 7/3: least miss 8.98 at 1/alpha 21.5 | 1/alpha per level (Y, weak, colour) [18.06 28.96 30.48] | weak - Y, weak - colour [10.91 -1.52]
+m_S 1e+07 k_Y 3: least miss 12.52 at 1/alpha 18.0 | 1/alpha per level (Y, weak, colour) [13.99 28.95 30.52] | weak - Y, weak - colour [14.96 -1.57]
+m_S 1e+07 levels 10/3, 2, 2: least miss 3.59 at 1/alpha 13.5 | 1/alpha per level (Y, weak, colour) [12.52 14.46 15.3 ] | weak - Y, weak - colour [ 1.95 -0.83]
+m_S 1e+08 k_Y 5/3: least miss 3.15 at 1/alpha 28.0 | 1/alpha per level (Y, weak, colour) [26.19 29.78 31.15] | weak - Y, weak - colour [ 3.59 -1.37]
+m_S 1e+08 k_Y 7/3: least miss 9.05 at 1/alpha 22.5 | 1/alpha per level (Y, weak, colour) [18.62 29.76 31.2 ] | weak - Y, weak - colour [11.14 -1.44]
+m_S 1e+08 k_Y 3: least miss 12.75 at 1/alpha 18.5 | 1/alpha per level (Y, weak, colour) [14.43 29.75 31.25] | weak - Y, weak - colour [15.32 -1.5 ]
+m_S 1e+08 levels 10/3, 2, 2: least miss 3.63 at 1/alpha 14.0 | 1/alpha per level (Y, weak, colour) [12.91 14.86 15.66] | weak - Y, weak - colour [ 1.95 -0.8 ]
+m_S 1e+09 k_Y 5/3: least miss 3.37 at 1/alpha 29.0 | 1/alpha per level (Y, weak, colour) [26.98 30.58 31.88] | weak - Y, weak - colour [ 3.6 -1.3]
+m_S 1e+09 k_Y 7/3: least miss 8.93 at 1/alpha 23.0 | 1/alpha per level (Y, weak, colour) [19.18 30.56 31.93] | weak - Y, weak - colour [11.38 -1.37]
+m_S 1e+09 k_Y 3: least miss 12.98 at 1/alpha 19.0 | 1/alpha per level (Y, weak, colour) [14.86 30.54 31.98] | weak - Y, weak - colour [15.68 -1.43]
+m_S 1e+09 levels 10/3, 2, 2: least miss 3.98 at 1/alpha 14.5 | 1/alpha per level (Y, weak, colour) [13.31 15.26 16.02] | weak - Y, weak - colour [ 1.95 -0.76]
+m_S 1e+10 k_Y 5/3: least miss 3.10 at 1/alpha 29.5 | 1/alpha per level (Y, weak, colour) [27.75 31.37 32.6 ] | weak - Y, weak - colour [ 3.62 -1.23]
+m_S 1e+10 k_Y 7/3: least miss 9.16 at 1/alpha 23.5 | 1/alpha per level (Y, weak, colour) [19.74 31.35 32.66] | weak - Y, weak - colour [11.61 -1.3 ]
+m_S 1e+10 k_Y 3: least miss 13.20 at 1/alpha 19.5 | 1/alpha per level (Y, weak, colour) [15.3  31.34 32.7 ] | weak - Y, weak - colour [16.04 -1.36]
+m_S 1e+10 levels 10/3, 2, 2: least miss 3.77 at 1/alpha 14.5 | 1/alpha per level (Y, weak, colour) [13.69 15.66 16.39] | weak - Y, weak - colour [ 1.97 -0.73]
+m_S 1e+11 k_Y 5/3: least miss 3.26 at 1/alpha 30.5 | 1/alpha per level (Y, weak, colour) [28.54 32.17 33.33] | weak - Y, weak - colour [ 3.63 -1.16]
+m_S 1e+11 k_Y 7/3: least miss 9.39 at 1/alpha 24.0 | 1/alpha per level (Y, weak, colour) [20.3  32.15 33.39] | weak - Y, weak - colour [11.85 -1.24]
+m_S 1e+11 k_Y 3: least miss 13.43 at 1/alpha 20.0 | 1/alpha per level (Y, weak, colour) [15.73 32.14 33.43] | weak - Y, weak - colour [16.4  -1.29]
+m_S 1e+11 levels 10/3, 2, 2: least miss 3.50 at 1/alpha 15.0 | 1/alpha per level (Y, weak, colour) [14.08 16.06 16.75] | weak - Y, weak - colour [ 1.97 -0.69]
+# show
+M51  per level [ 7.1 11.5  6.5] | miss for one mass: 1e+08:61.0 1e+09:52.5 1e+10:44.1 1e+11:35.7 1e+12:27.2 1e+13:18.8 1e+14:10.4 1e+15:6.6 1e+16:4.4 1e+17:3.9 1e+18:3.6 | best 1e+18 | spread 3.8e+00 at 13.5: Q 1e+17, u 5e+17, (1,3)_0 5e+17, H 5e+17, e 5e+17, d 1e+17, V (8,1)_0 5e+17, V (1,3)_0 5e+17, V H 1e+17, V e 1e+17, V d 5e+17 | string scale / lightest at least 3.8e+00 at 13.5 | spread by m_S [4.2, 3.9, 3.8, 3.8, 3.7, 3.7]
+M1   per level [4.4 5.  6.5] | miss for one mass: 1e+08:22.2 1e+09:17.3 1e+10:12.6 1e+11:7.8 1e+12:3.1 1e+13:1.9 1e+14:1.6 1e+15:2.4 1e+16:2.2 1e+17:2.9 1e+18:3.6 | best 1e+14 | spread 5.4e+00 at 6.5: (8,1)_0 3e+13, Q 3e+13, (1,3)_0 3e+13, H 3e+13, e 2e+14, d 2e+14 | string scale / lightest at least 1.5e+02 at 12.5 | spread by m_S [5.1, 5.3, 5.4, 5.5, 5.6, 5.7]
+M43  per level [14.6 11.  11. ] | miss for one mass: 1e+08:52.8 1e+09:43.9 1e+10:34.9 1e+11:26.0 1e+12:17.1 1e+13:8.4 1e+14:6.9 1e+15:5.8 1e+16:4.7 1e+17:3.9 1e+18:3.2 | best 1e+18 | spread 2.4e+01 at 25.5: Q 1e+16, (3,1)_1/6 1e+16, u 4e+17, (1,2)_0 4e+16, H 4e+17, (1,1)_1/2 4e+17, e 4e+17, d 1e+16 | string scale / lightest at least 2.5e+01 at 25.5 | spread by m_S [29.0, 26.0, 24.0, 25.0, 23.0, 21.0]
+M60  per level [15.6 14.   9. ] | miss for one mass: 1e+08:58.9 1e+09:49.4 1e+10:39.8 1e+11:30.3 1e+12:20.8 1e+13:11.7 1e+14:9.4 1e+15:7.5 1e+16:5.9 1e+17:4.3 1e+18:3.2 | best 1e+18 | spread 7.3e+01 at 24.5: (3,1)_1/6 5e+15, (1,2)_0 1e+16, H 4e+17, (1,1)_1/2 4e+17, d 5e+15 | string scale / lightest at least 7.5e+01 at 24.5 | spread by m_S [110.0, 83.0, 73.0, 77.0, 67.0, 59.0]
+M38  per level [16.2 17.   9. ] | miss for one mass: 1e+08:62.6 1e+09:52.7 1e+10:42.8 1e+11:32.9 1e+12:23.0 1e+13:13.1 1e+14:9.9 1e+15:7.9 1e+16:6.0 1e+17:4.3 1e+18:3.2 | best 1e+18 | spread 1.5e+02 at 23.5: (1,2)_0 4e+15, H 4e+17, (1,1)_1/2 4e+17, d 3e+15 | string scale / lightest at least 1.5e+02 at 23.5 | spread by m_S [230.0, 170.0, 150.0, 160.0, 140.0, 120.0]
+M58  per level [14.2  9.   7. ] | miss for one mass: 1e+08:50.3 1e+09:41.7 1e+10:33.0 1e+11:24.3 1e+12:15.6 1e+13:11.9 1e+14:9.8 1e+15:7.9 1e+16:6.1 1e+17:4.2 1e+18:3.2 | best 1e+18 | spread 1.5e+02 at 25.0: (3,1)_1/6 2e+15, (1,2)_0 4e+15, H 4e+17, (1,1)_1/2 4e+17, d 2e+15 | string scale / lightest at least 1.6e+02 at 25.0 | spread by m_S [200.0, 180.0, 150.0, 140.0, 140.0, 120.0]
+M59  per level [ 9.6 10.   6. ] | miss for one mass: 1e+08:22.1 1e+09:16.3 1e+10:10.9 1e+11:9.4 1e+12:8.5 1e+13:7.5 1e+14:6.6 1e+15:5.5 1e+16:4.7 1e+17:3.9 1e+18:3.2 | best 1e+18 | spread 3.1e+02 at 25.0: (3,1)_1/6 1e+15, (1,2)_0 1e+16, H 3e+17, (1,1)_1/2 3e+17, d 1e+15 | string scale / lightest at least 3.7e+02 at 25.5 | spread by m_S [420.0, 290.0, 310.0, 260.0, 230.0, 230.0]
+110  per level [13.2 11.   6. ] | miss for one mass: 1e+08:44.2 1e+09:36.1 1e+10:28.1 1e+11:20.0 1e+12:13.9 1e+13:11.7 1e+14:9.7 1e+15:7.9 1e+16:6.1 1e+17:4.3 1e+18:3.2 | best 1e+18 | spread 3.3e+02 at 25.0: (3,1)_1/6 1e+15, (1,2)_0 1e+16, H 3e+17, (1,1)_1/2 3e+17, d 1e+15 | string scale / lightest at least 3.7e+02 at 25.5 | spread by m_S [440.0, 290.0, 330.0, 270.0, 230.0, 240.0]
+M36  per level [17.4 11.   9. ] | miss for one mass: 1e+08:69.9 1e+09:59.3 1e+10:48.7 1e+11:38.1 1e+12:27.4 1e+13:16.8 1e+14:11.3 1e+15:8.9 1e+16:6.5 1e+17:4.3 1e+18:3.2 | best 1e+18 | spread 3.7e+02 at 25.5: (3,1)_1/6 1e+15, (1,2)_0 1e+15, H 4e+17, (1,1)_1/2 4e+17, d 6e+16 | string scale / lightest at least 3.7e+02 at 25.5 | spread by m_S [440.0, 390.0, 370.0, 370.0, 350.0, 350.0]
+M37  per level [16.6 11.   7. ] | miss for one mass: 1e+08:65.0 1e+09:54.9 1e+10:44.8 1e+11:34.6 1e+12:24.5 1e+13:15.1 1e+14:12.2 1e+15:9.4 1e+16:7.1 1e+17:4.7 1e+18:3.2 | best 1e+18 | spread 6.2e+02 at 24.5: (3,1)_1/6 6e+14, u 3e+17, (1,2)_0 3e+15, H 4e+17, (1,1)_1/2 4e+17, e 4e+17, d 6e+14 | string scale / lightest at least 6.2e+02 at 24.5 | spread by m_S [1100.0, 740.0, 620.0, 660.0, 550.0, 450.0]
+M33  per level [13.4 12.   5. ] | miss for one mass: 1e+08:45.4 1e+09:37.2 1e+10:29.1 1e+11:20.9 1e+12:15.2 1e+13:13.0 1e+14:10.6 1e+15:8.4 1e+16:6.3 1e+17:4.4 1e+18:3.2 | best 1e+18 | spread 2.1e+03 at 24.5: (3,1)_1/6 2e+14, (1,2)_0 9e+15, H 3e+17, (1,1)_1/2 3e+17, d 2e+14 | string scale / lightest at least 2.4e+03 at 24.5 | spread by m_S [3000.0, 2400.0, 2100.0, 1600.0, 1900.0, 1500.0]
+M57  per level [16.4 13.5  4.3] | miss for one mass: 1e+02:107.8 1e+03:97.8 1e+04:87.7 1e+05:77.7 1e+06:67.7 1e+07:57.6 1e+08:47.6 1e+09:37.5 1e+10:30.8 1e+11:27.3 1e+12:24.3 1e+13:21.3 1e+14:18.3 1e+15:15.3 1e+16:12.3 1e+17:9.5 1e+18:8.0 | best 1e+18 | spread 1.2e+04 at 41.5: Q 2e+13, (1,2)_0 4e+16, H 3e+17, (1,1)_1/2 3e+17, s (3,1)_1/6 2e+13, s H 3e+17, s (1,1)_1/2 3e+17, s d 4e+14, V (1,1)_1/2 2e+13 | string scale / lightest at least 1.2e+04 at 41.5 | spread by m_S [12000.0]
+M30  per level [33.7 23.  24. ] | miss for one mass: 1e+08:338.7 1e+09:301.6 1e+10:264.6 1e+11:227.6 1e+12:190.6 1e+13:153.6 1e+14:116.6 1e+15:79.6 1e+16:42.6 1e+17:15.0 1e+18:12.7 | best 1e+18 | spread 2.3e+04 at 4.0: Q 4e+13, u 9e+17, H 3e+15, e 9e+17, d 4e+13 | string scale / lightest at least 2.3e+04 at 4.0 | spread by m_S [9800.0, 20000.0, 23000.0, 28000.0, 35000.0, 40000.0]
+M56  per level [11.2 12.   4. ] | miss for one mass: 1e+08:31.9 1e+09:25.1 1e+10:18.3 1e+11:15.4 1e+12:13.4 1e+13:11.4 1e+14:9.4 1e+15:7.9 1e+16:5.9 1e+17:4.3 1e+18:3.2 | best 1e+18 | spread 3.1e+04 at 24.0: (3,1)_1/6 1e+13, (1,2)_0 7e+15, H 3e+17, (1,1)_1/2 3e+17, d 1e+13 | string scale / lightest at least 3.6e+04 at 24.0 | spread by m_S [49000.0, 25000.0, 31000.0, 22000.0, 17000.0, 19000.0]
+M54  per level [18.9  7.   5. ] | miss for one mass: 1e+08:127.1 1e+09:111.0 1e+10:94.8 1e+11:78.7 1e+12:62.6 1e+13:46.5 1e+14:30.3 1e+15:19.7 1e+16:15.2 1e+17:11.2 1e+18:9.0 | best 1e+18 | none | spread by m_S [31000000000000.0, None, None, None, None, None]
+# vary DIR
+M30  best single mass 12.75 | {'miss 0.25': 29000.0, 'miss 0.5': 23000.0, 'miss 1.0': 15000.0, 'miss 1.5': 9700.0, 'gauginos at m_S': 320000.0}
+M33  best single mass 3.15 | {'miss 0.25': 4600.0, 'miss 0.5': 2100.0, 'miss 1.0': 580.0, 'miss 1.5': 99.0, 'gauginos at m_S': 250000.0}
+M36  best single mass 3.15 | {'miss 0.25': 770.0, 'miss 0.5': 370.0, 'miss 1.0': 93.0, 'miss 1.5': 22.0, 'gauginos at m_S': 38000.0}
+M37  best single mass 3.15 | {'miss 0.25': 1200.0, 'miss 0.5': 620.0, 'miss 1.0': 200.0, 'miss 1.5': 63.0, 'gauginos at m_S': 33000.0}
+M38  best single mass 3.15 | {'miss 0.25': 250.0, 'miss 0.5': 150.0, 'miss 1.0': 67.0, 'miss 1.5': 24.0, 'gauginos at m_S': 4000.0}
+M43  best single mass 3.15 | {'miss 0.25': 35.0, 'miss 0.5': 24.0, 'miss 1.0': 13.0, 'miss 1.5': 7.1, 'gauginos at m_S': 180.0}
+M51  best single mass 3.63 | {'miss 0.25': 4.4, 'miss 0.5': 3.8, 'miss 1.0': 3.0, 'miss 1.5': 2.4, 'gauginos at m_S': 8.0, 'broken vectors at the string scale': 9.1}
+M54  best single mass 9.05 | {'miss 0.25': None, 'miss 0.5': None, 'miss 1.0': None, 'miss 1.5': None, 'gauginos at m_S': None}
+M56  best single mass 3.15 | {'miss 0.25': 54000.0, 'miss 0.5': 31000.0, 'miss 1.0': 3300.0, 'miss 1.5': 630.0, 'gauginos at m_S': 13000000.0}
+M57  best single mass 7.97 | {'miss 0.25': 16000.0, 'miss 0.5': 12000.0, 'miss 1.0': 6500.0, 'miss 1.5': 3600.0, 'gauginos at m_S': 12000.0, 'broken vectors at the string scale': 510000000.0}
+M58  best single mass 3.15 | {'miss 0.25': 280.0, 'miss 0.5': 150.0, 'miss 1.0': 61.0, 'miss 1.5': 24.0, 'gauginos at m_S': 3100.0}
+M59  best single mass 3.15 | {'miss 0.25': 460.0, 'miss 0.5': 310.0, 'miss 1.0': 110.0, 'miss 1.5': 37.0, 'gauginos at m_S': 9900.0}
+M60  best single mass 3.15 | {'miss 0.25': 120.0, 'miss 0.5': 73.0, 'miss 1.0': 34.0, 'miss 1.5': 16.0, 'gauginos at m_S': 1000.0}
+M1   best single mass 1.58 | {'miss 0.25': 8.2, 'miss 0.5': 5.4, 'miss 1.0': 2.4, 'miss 1.5': 1.0, 'gauginos at m_S': 41.0, 'octet and triplet free': 4.5}
+110  best single mass 3.15 | {'miss 0.25': 470.0, 'miss 0.5': 330.0, 'miss 1.0': 110.0, 'miss 1.5': 40.0, 'gauginos at m_S': 11000.0}
+# groups DIR
+M30  products of charges 702, that serve a coloured and a weak pair at once 19, the largest: [{'e': 1, 'd': 2, 'H': 2}, {'e': 1, 'Q': 1}, {'e': 1, 'Q': 1}]
+M33  products of charges 615, that serve a coloured and a weak pair at once 0, the largest: []
+M36  products of charges 746, that serve a coloured and a weak pair at once 2, the largest: [{'d': 1, 'H': 1}, {'d': 1, 'H': 1}]
+M37  products of charges 504, that serve a coloured and a weak pair at once 0, the largest: []
+M38  products of charges 437, that serve a coloured and a weak pair at once 0, the largest: []
+M43  products of charges 576, that serve a coloured and a weak pair at once 3, the largest: [{'(1,1)_1/2': 2, 'Q': 1}, {'Q': 1}, {'Q': 1}]
+M51  products of charges 230, that serve a coloured and a weak pair at once 33, the largest: [{'e': 1, 'd': 1, 'u': 1, 'H': 1, 'Q': 1}, {'e': 1, 'd': 1, 'u': 1, 'H': 1, 'Q': 1}, {'d': 1, 'Q': 2}]
+M54  products of charges 939, that serve a coloured and a weak pair at once 1, the largest: [{'(1,1)_1/2': 4, '(3,1)_1/6': 2, 'H': 3}]
+M56  products of charges 484, that serve a coloured and a weak pair at once 1, the largest: [{'d': 1, '(1,2)_0': 2}]
+M58  products of charges 680, that serve a coloured and a weak pair at once 1, the largest: [{'(1,1)_1/2': 2, '(3,1)_1/6': 2, 'H': 1}]
+M59  products of charges 392, that serve a coloured and a weak pair at once 0, the largest: []
+M60  products of charges 149, that serve a coloured and a weak pair at once 0, the largest: []
+M1   products of charges 151, that serve a coloured and a weak pair at once 6, the largest: [{'d': 1, 'H': 1}, {'d': 1, 'H': 1}, {'Q': 1}]
+110  products of charges 750, that serve a coloured and a weak pair at once 0, the largest: []

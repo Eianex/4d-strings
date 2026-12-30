@@ -131,7 +131,14 @@ Quedan T, y T con G. Los totales son 26 y 15, y de c ≥ 0 salen los topes 26 y 
 
 **Cambios.** «Al menos 4 dimensiones» sobra: basta D ≥ 3. La frase 4 dice ahora dos cosas que estaban calladas.
 
-**Para la cadena entera hasta D = 4** (core-joints2) la segunda se amplía: *la gravedad, las fuerzas y los quarks* tocan la superficie en puntos, y pasear un punto alrededor de otro no cambia nada. El paso 1 no necesita esa ampliación. *core-joints3 no estaba publicado al cerrar este texto*; puede añadir una condición sobre el factor común de los dos lados, que aquí no se usa.
+**Encaje con la cadena «quarks → D = 4»** (core-joints3, R14700 a R14709, sus premisas P1 a P4):
+
+| Aquí | Allí |
+|---|---|
+| 1 | P1 |
+| 2, dicha solo del gravitón | P2, dicha también de fuerzas y quarks, y con «pasear un punto alrededor de otro no cambia nada» |
+| 3 y 4 | **sustituyen a P3** («cada lado gira y se empuja punto a punto»). *Se usa un camino u otro; no hacen falta los dos* |
+| no se usa | P4, el factor común de los dos lados. Solo trabaja en D = 8 y sigue impuesta |
 
 **Se mantiene de core-timelike:** la densidad local del empujón (S^{ij}∂Xʲ + ψⁱG′) sale deducida (R14606), y la escritura de las reglas no es física: lo son coste, nivel y contenido (R14603).
 

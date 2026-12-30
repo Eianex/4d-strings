@@ -1,0 +1,33 @@
+1. D, transverse directions, signs of spin, hand of the antiparticle, room left (right side)
+   10 8 4 same      room 0  left 16
+    9 7 3 no hand   room 3/2  left 17
+    8 6 3 opposite  room 3  left 18
+    7 5 2 no hand   room 9/2  left 19
+    6 4 2 same      room 6  left 20
+    5 3 1 no hand   room 15/2  left 21
+    4 2 1 opposite  room 9  left 22
+    3 1 0 no hand   room 21/2  left 23
+    2 0 0 same      room 12  left 24
+
+2. D = 8. One two-form gives (k3 trC2 + k2 trW2 + ...) x alpha trC3, so k2 pure = k3 mixed
+   Q                          pure 1/72    mixed 1/12  
+   net 3                      pure 1/144   mixed 0     
+   net 6                      pure 31/144  mixed 0     
+   (6,2)                      pure 31/72   mixed 7/12  
+   (3b,3)                     pure -1/48   mixed -1/3  
+   quarks, Q + 2 (3b,1)       pure 0       mixed 1/12  
+   quarks + 12 (3,1)          pure 1/12    mixed 1/12  
+   4 Q + (3b,3) + 5 (3b,1)    pure 0       mixed 0     
+   net triplets per quark doublet = (k3/k2) x 12
+
+3. Lowest energy of a fermion if a non-abelian force lives on the side with partners
+   SU(2): energy = (C + 1/4) / k > 0 for every k: no massless fermion
+   SU(3): energy = (C + 1) / k > 0 for every k: no massless fermion
+
+4. Fermion of one hand in D, seen in four dimensions after plain curling: left, right
+   10: 4 4
+   8: 2 2
+   6: 1 1
+
+5. Free fields: 24 x 8 = 192 = 48 + 144; 144 = 12 + 132
+   Any interior: 4 universal states and at most 44 photon states

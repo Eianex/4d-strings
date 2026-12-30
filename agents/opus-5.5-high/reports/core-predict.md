@@ -4,6 +4,8 @@
 
 # core-predict: lo que dice sobre la naturaleza toda cuerda del paso 3
 
+> **Nota del 30 de diciembre de 2026, integración 72.** Este informe se llama a sí mismo CORE-76. Todo depende de los niveles (1, 1, 5/3), que son impuestos. R12222 sin supersimetría está sin revisar.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-76. IDs R12220 a R12231, solo propuestas. Rama `opus-5.5-high/core-predict`. Un autor, sin revisar, a nivel árbol salvo donde se diga. Programa: [core_predict.py](../scripts/core_predict.py), menos de un minuto. Salida: [core_predict.txt](../data/core_predict.txt).
 
 **Palabras.** *Nivel*: cuántas copias de la fuerza básica forman la nuestra; aquí, una. *k_Y*: lo mismo para la hipercarga Y; 5/3 es el valor de SU(5). *Doblete, triplete*: partícula que la fuerza débil o el color ve con dos o tres caras. *Carga libre*: la carga eléctrica que queda después de atar el color con quarks. *Mano*: sentido de giro respecto al movimiento. *M_s*: masa básica de la cuerda, 1,22 · 10¹⁸ g GeV, con g la intensidad común de las fuerzas; unos 8,6 · 10¹⁷ GeV con g² = 0,5.

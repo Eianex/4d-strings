@@ -8,6 +8,8 @@
 
 # core-second2: ¿qué obliga al 2 de la operación 2 × 3?
 
+> **Nota del 30 de diciembre de 2026, integración 72 (segunda).** «Pierde un solo quark up pesado» vale para el término de tres campos. En una de las 14 cuerdas, M60 = [8, 6, 9, 24], el primer término lleva un valor y da una sola masa (R12121, R12123). El segundo 2 pierde así su única razón conocida, el top.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-68. IDs R12040 a R12053, solo propuestas. Rama `opus-5.5-high/core-second2`. Un autor, sin revisar, a nivel árbol y con supersimetría en el espacio. Programas: [core_second2.py](../scripts/core_second2.py) y [core_second2_torus.py](../scripts/core_second2_torus.py). Salidas: [core_second2.txt](../data/core_second2.txt) y [core_second2.json](../data/core_second2.json).
 
 ## 1. En una página

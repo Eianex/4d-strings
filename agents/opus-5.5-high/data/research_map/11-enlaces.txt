@@ -623,3 +623,7 @@
 ~leyaxion|jaxion|corrige cuándo vale el 8/3
 ~leyaxion|m56theta|el caso mirado
 ~m56abre|leycrece|el mismo cono que en M30
+~m60|m56|misma red de partida, sin el 2
+~m60|leysegundo2|el top no pide el 2
+~leycomun|m56|un monopolo de una unidad la excluiría
+~leycomun|leydilaton|cuánto tiene que pesar

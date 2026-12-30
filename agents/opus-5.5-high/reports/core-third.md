@@ -4,6 +4,8 @@
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
 
+> **Nota del 30 de diciembre de 2026, integración 72.** La cuerda N3 de este informe se llama **M60**. M59 ya era N(D₆⁴) − A₂ (16, 28, 40, 17). En el mapa queda **abierta**, no candidata: faltan F = 0 a seis campos y el charm. M56 sigue como candidata, no viva. En B el primer término de F lleva nueve valores, diez campos con el suyo.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-72. IDs R12120 a R12136, solo propuestas. Rama `opus-5.5-high/core-third`. Un autor, sin revisar, a nivel árbol y con supersimetría en el espacio. Programa: [core_third.py](../scripts/core_third.py). Salidas: [core_third.txt](../data/core_third.txt) y [core_third.json](../data/core_third.json).
 
 ## 1. En una página

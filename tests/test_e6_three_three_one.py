@@ -8283,3 +8283,109 @@ def test_r12160_r12211_stored_data_of_integration_72():
     assert "need 1 or 5: none, charged ones included" in sizes and 506 - 262 == 244
     total = float(re.search(r"sum \[ +2\. (-\d+)\.\]", sizes).group(1))
     assert -(total - 8) / 2 == 244
+
+
+def test_r12120_r12231_stored_data_of_integration_72():
+    """Integration 72: the string of the third alone (M60) and what the levels allow to see."""
+    import ast
+    import json
+    import re
+    from fractions import Fraction as F
+    from math import gamma, log, pi, sqrt
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    third, predict = ((data / f"core_{n}.txt").read_text() for n in ("third", "predict"))
+    points = json.loads((data / "core_third.json").read_text())
+
+    # R12120: one copy of each, all different: (m, m, 0) for any Higgs vector
+    eps = np.zeros((3, 3, 3))
+    for a, b, c in ((0, 1, 2), (1, 2, 0), (2, 0, 1)):
+        eps[a, b, c], eps[a, c, b] = 1, 1
+    for a in range(3):
+        assert np.allclose(np.linalg.svd(eps[a], compute_uv=False), (1, 1, 0))
+    # R12121: H in copy a and the value in copy a + i fix the plane i of Q and the copy a + 2 i of u
+    for a in range(3):
+        for f in range(3):
+            table = [(i, (a + 2 * i) % 3) for i in range(3) if (a + i) % 3 == f]
+            assert len(table) == 1
+    # R12124: closed coefficient
+    lam = pi * (gamma(1 / 3) / gamma(2 / 3)) ** 3 / sqrt(6)
+    assert abs(lam / (2 * pi) - 1.58057) < 1e-5
+
+    # R12122, R12123: the 14 strings; one class of Q and u, no mirrors, one with D = 0 and the term
+    rows, good = {}, set()
+    line = r"^(\d+) \d+ (A\S+.*?\]) (no D = 0|D = 0).*? (\{'Q'.*?\}) "
+    for row in re.finditer(line, third, re.M):
+        n, name, d0, content = row.groups()
+        content = ast.literal_eval(content)
+        rows[n] = name
+        assert len(content["Q"]) == len(content["u"]) == 1
+        assert content["~Q"] == content["~u"] == ""
+        up = third[row.end() :].split("}", 1)[0]
+        if d0 == "D = 0" and "'1'" in up and "'0'" not in up:
+            good.add(name)
+    assert len(rows) == 14 and good == {"A7^2 D5^2-A7 [8, 6, 9, 24]"}
+    # R12128: baryon number against the weak force
+    assert 3 * 3 * F(1, 3) + 6 * F(-1, 2) == 0
+    # R12130, R12133: stored misses of the forces and rates of the proton
+    solved = third.split("== exact D = F = 0")[1].split("== flat:")[0]
+    assert len(re.findall(r"m_S 1e\+12 miss 0\.0 .*?: [67]\.\de\+04", solved)) == 3
+    assert len(re.findall(r"m_S 1e\+14 miss 2\.\d+ ", solved)) == 3
+    a = third.split("== full flatq_6")[1].split("== rest")[0]
+    assert [f"m_S 1e+{k:02d} miss 0.0 " in a for k in range(9, 14)] == [True] * 4 + [False]
+    # R12132, R12135: first unsolved terms of F at six and at ten fields
+    first = {
+        n: re.search(rf"^{n} .*?first terms of F.*?\[\((\d+), ", third, re.M | re.S).group(1)
+        for n in ("flatq_6", "flatp_0")
+    }
+    assert first["flatp_0"] == "9" and "(5, 0.0054458, 'B2@0')" in third
+    assert len(points["flatq_6"]["values [multiplet, component, copy, value]"]) == 78
+
+    # R12220: weight = colour + weak + Y^2 / (5/3) <= 1 with whole free charge
+    def weight(col, weak, y, k=F(5, 3)):
+        return (F(1, 3) if col == 3 else 0) + (F(1, 4) if weak == 2 else 0) + y * y / k
+
+    found = set()
+    for col in (1, 3):
+        for weak in (1, 2):
+            for six in range(-12, 13):
+                y = F(six, 6)
+                free = y + (F(1, 2) if weak == 2 else 0) + (F(1, 3) if col == 3 else 0)
+                if free.denominator == 1 and weight(col, weak, y) <= 1:
+                    found.add((col, weak, y if col == 3 else abs(y)))
+    assert found == {
+        (1, 1, F(0)), (1, 1, F(1)), (1, 2, F(1, 2)), (3, 1, F(-1, 3)),
+        (3, 1, F(2, 3)), (3, 2, F(1, 6)), (3, 2, F(-5, 6)),
+    }  # fmt: skip
+    # R12221: least masses 2 sqrt(weight - 1) and the level from which each one fits
+    for col, weak, y, mass, level in (
+        (1, 2, F(3, 2), 1.55, F(3)), (3, 2, F(7, 6), 1.26, F(49, 15)),
+        (3, 1, F(-4, 3), 1.26, F(8, 3)), (1, 1, F(2), 2.37, F(4)),
+    ):  # fmt: skip
+        assert abs(2 * sqrt(weight(col, weak, y) - 1) - mass) < 0.006
+        assert weight(col, weak, y, level) == 1
+    # R12224: multiples of the vector of the free charge
+    assert [
+        weight(3 if n % 3 else 1, 2 if n % 2 else 1, F(5 * n, 6)) for n in range(1, 7)
+    ] == [1, 2, 4, 7, 11, 15]
+    # R12223, R12225: the eleven stored strings
+    strings = re.findall(r"^(M\d+): k_Y (\S+), .*?1, 2: (\d+) .*?mod 1 (\{.*?\})", predict, re.M)
+    assert len(strings) == 11 and all(bad == "0" for _, _, bad, _ in strings)
+    free = {n: set(ast.literal_eval(q)) for n, _, _, q in strings}
+    assert sum(k == "5/3" for _, k, _, _ in strings) == 7
+    assert all(free[n] == {"0", "1/2"} for n, k, _, _ in strings if k == "5/3")
+    assert free["M30"] == {"0"} and "1/4" in free["M46"] & free["M47"]
+    # R12228: one loop with known particles only, at the string scale read from the weak force
+    scale = 5e17
+    for _ in range(60):
+        inv = [
+            x - b / (2 * pi) * log(scale / 91.19)
+            for x, b in zip((59.0, 29.6, 8.45), (41 / 10, -19 / 6, -7), strict=True)
+        ]
+        scale = 5.27e17 * sqrt(4 * pi / inv[1])
+    assert abs(max(inv) - min(inv) - 12.4) < 0.1
+    # R12230: force of the dilaton relative to gravity, 4 (d ln m / d ln alpha)^2
+    assert 1200 < 4 * (2 * pi * 25 / 9) ** 2 < 1230

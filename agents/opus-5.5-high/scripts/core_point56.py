@@ -419,13 +419,15 @@ def joint(*names):
             f.write(json.dumps(r) + "\n")
 
 
-def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="3000", need="cs"):
-    """charm, muon against strange, D = 0, F to six fields (true terms) and the three forces at m_S in ONE programme that also chooses the sizes"""
+def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="3000", need="cs", loose="1"):
+    """charm, muon against strange, D = 0, F to six fields (true terms) and the three forces at m_S in ONE programme that also chooses the sizes.
+    A pair without a term up to `top` values weighs a term of top + 1 values of size `loose` in the programme; whether it has a real one (CAP) is checked on every proposal"""
     from core_m56 import Joint, string
     from guarded_build_window import partner
     C, *_, o = base()
     M, r = string(51)
-    J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=0, deg=4, top=int(top), light=partner(M, int(h)), mu=False)
+    J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=float(loose), deg=4, top=int(top), light=partner(M, int(h)), mu=False)
+    P = Programme(int(h))
     assert (J.odd == o).all()
     W, t0, done = J.W, time.time(), set()
     J.ub[J.e] = float(err)
@@ -454,6 +456,15 @@ def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="300
                 d[J.mono(b[0])] -= 1
                 W.add(d, 0, np.inf)
                 cut.append((C.c(f), n0))
+        for q in P.kinds:
+            if P.missing(q, X):
+                for _ in range(3):
+                    w = set(X)
+                    for f in rng.permutation([int(f) for f in W.C if f not in w]):
+                        if P.missing(q, w | {int(f)}):
+                            w.add(int(f))
+                    W.add({W.at[f]: 1 for f in W.C if f not in w}, 1, np.inf)
+                cut.append(f"{q[0]} {q[1]:g} {q[2]}")
         print("  values", len(X), "miss", round(z.x[J.e], 2), "cuts", cut, round(time.time() - t0), "s", flush=True)
         if not cut:
             print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "set", len(X), {C.c(k): round(v, 3) for k, v in X.items()}, flush=True)

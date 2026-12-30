@@ -686,12 +686,13 @@
 ~w20d6aa|fuerzasprimero|sale del filtro
 ~x7FC835|x551D40|hermanas
 ~x8F71D8|x551D40|hermanas
-~x7FC835|higgsproton|no caben en el punto reparado
-~leyatomos|leyfrase|dos caminos al mismo 4
-~leyatomos|leyd8|en ocho dimensiones nada se ata
+~x7FC835|higgsproton|caben en el punto de 38 campos
+~leyproton|leyfrase|dos caminos al mismo 4
+~leyatomos|leyproton|lo sustituye
+~m56|higgsproton|caben, con sitio
 ~leycargas|x551D40|la vibración que mide la carga está, con energía 2
 ~leycargas|leyfamiliaentera|las dos piden carga suelta entera
-~x8F71D8|higgsproton|no caben, por 2 a 5
+~x8F71D8|higgsproton|se rozan, en un punto que cae
 ~x551p37|higgsproton|no caben, por 8 o más
 ~pocodos|leygravsola|esta prueba sí necesita floja por dentro
 ~x551p37|m56|juzgada con la misma regla

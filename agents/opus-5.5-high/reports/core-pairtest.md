@@ -4,6 +4,8 @@
 
 # core-pairtest: ¿se cancelan de verdad los productos en M62 y en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13440 a R13449; un autor. Repetidos `point`, `swap` y `fall`, misma salida; un test rehace la razón −1, los cinco productos sueltos y las cinco relaciones de signos. No repetidas las integrales.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13440 a R13449, solo propuestas. Un autor, sin revisar, nivel árbol. M62 = 8F71D8187AE6, M61 = 7FC8358B7819, M1 = 551D40AD725A. Programa: [core_pairtest.py](../scripts/core_pairtest.py). Datos: [core_pairtest.json](../data/core_pairtest.json), [core_pairtest.txt](../data/core_pairtest.txt).
 
 ## 1. Una página para el propietario

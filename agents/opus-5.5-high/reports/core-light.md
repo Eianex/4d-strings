@@ -2,6 +2,8 @@
 
 # core-light: ¿puede la materia ligera sustituir a la mano?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** **CORRECCIÓN:** los átomos ligeros no eligen el 4 (R13460, refutado): con 2 y 3 dimensiones también puede haber cuerpos ligeros. El 0,31 de D = 2 es 0,16 con una carga sin masa (R13527). Lo sustituye el protón (R13549). Se mantiene que en 5 o más no hay átomos ligeros.
+
 > **Nota del 30 de diciembre de 2026, integración 82.** Registrado como R13460 a R13470; un autor. Repetido entero, misma salida. La frase de la ley no cambia.
 
 ## Una página para el propietario

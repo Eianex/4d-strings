@@ -1,0 +1,79 @@
+1. YIN'S MODEL, his numbers (published: L4 = 9.52e5, L5 = 27.47, V3 = -1.63e-46)
+  condensate divided by M4^2 = L5: L4 = 9.505e+05  L5 = 27.42  V3 = -1.636e-46
+  condensate as printed       : L4 = 8.704e+05  L5 = 27.47  V3 = -5.355e-45
+  [ok] the published minimum comes back within 2 %
+  L4 x Lambda = 38.1 and 34.8; N g4^2 at 1/L5 = 28.8, 19.2
+  curvature length of the 4D space = 1.4e+17 = 1.5e+11 x L4
+  [ok] the fourth direction is far shorter than the curvature length: at the longest distances the world has D = 3
+  L4/L5 = 3.47e+04: hand-set prefactor gives 10000, the exponential only 2.49 and 3.94
+  prefactors x      L4/L5     L4 x Lambda_1
+     1e+00     3.47e+04     38.1
+     1e+03     3.05e+03     33.6
+     1e+06          265     29.1
+     1e+09         22.5     24.7
+     1e+12         1.86     20.5
+  [ok] with prefactors of order one the hierarchy falls below 10
+  crossover exp(-x)   : L4 = 9.50e+05, L4/L5 = 3.47e+04, L4 x Lambda_1 = 38.1
+  crossover exp(-x^2) : L4 = 1.77e+05, L4/L5 = 6.47e+03, L4 x Lambda_1 = 7.1
+  crossover 1/(1+x^8) : L4 = 1.59e+06, L4/L5 = 5.79e+04, L4 x Lambda_1 = 63.6
+  [ok] one condensate alone: positive, falls with L5 (and as 1/L4^2): everything opens, D = 5
+
+2. EINSTEIN FRAME: energy density of D dimensions, one circle L closed, d = D - 1
+  constant energy goes as L^(-2/(d-2)); Casimir as L^(-d(d-1)/(d-2)); push = sign of the energy, in every D
+  D =  4 -> 3:  constant L^-2   Casimir L^-6
+  D =  5 -> 4:  constant L^-1   Casimir L^-6
+  D =  6 -> 5:  constant L^-0.667   Casimir L^-6.67
+  D = 10 -> 9:  constant L^-0.286   Casimir L^-10.3
+  d = 2: exponent infinite, no Einstein frame: the comparison of 3 with 2 cannot be made
+  our world, photon + graviton against the measured vacuum energy: turning size 14.1 micron (hep-th/0703067: 14)
+  [ok] 14 micron
+
+3. COLOUR AGAINST CASIMIR WITHOUT SUPERSYMMETRY, circle R, V_colour = -Lambda^4 (order one), Casimir 0.0788 per state
+  Casimir = 0.0788 / (2 pi R)^4 per state; (Lambda R)^4 = exp(-8 pi/(b alpha(1/R)))
+  b      1/alpha=15     1/alpha=25     1/alpha needed for a tie (at least 2 dim G states)
+  7  our colour    5.0e-21      1.3e-36      1.98
+  [ok] our colour loses to the Casimir energy by more than 1e30 at 1/alpha = 25
+  22 SO(8) alone   1.3e-05      1.4e-10      5.14
+  110 E8 alone     1.3e+00      1.3e-01      16.13
+  [ok] at fixed 5D strength the ratio only falls when the circle grows
+
+4. SUPERSYMMETRIC HIDDEN FORCE IN A CLOSED STRING: W = exp(-c S) / eta(T)^(2p), K = -ln 2S - sum ln 2T_i
+  1/alpha 25, b 18: p =     1, planes 3: held at R^2 = 1
+  [ok] three planes, p = 1: held at the self-dual size while the force runs away
+  1/alpha 25, b 18: p =     1, planes 1: held at R^2 = 1
+  1/alpha 25, b 18: p =   0.5, planes 1: held at R^2 = 1.91
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 25, b 18: p =  0.25, planes 1: held at R^2 = 3.82
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 25, b 18: p =     0, planes 1: OPENS
+  [ok] p = 0 (plane never left still by a power of the turn): opens
+  1/alpha 25, b 18: p =  -0.5, planes 1: OPENS
+  1/alpha 15, b 18: p =     1, planes 3: held at R^2 = 1
+  1/alpha 15, b 18: p =     1, planes 1: held at R^2 = 1
+  1/alpha 15, b 18: p =   0.5, planes 1: held at R^2 = 1.91
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 15, b 18: p =  0.25, planes 1: held at R^2 = 3.82
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 15, b 18: p =     0, planes 1: OPENS
+  [ok] p = 0 (plane never left still by a power of the turn): opens
+  1/alpha 15, b 18: p =  -0.5, planes 1: OPENS
+  1/alpha 25, b 90: p =     1, planes 3: held at R^2 = 1
+  1/alpha 25, b 90: p =     1, planes 1: held at R^2 = 1
+  1/alpha 25, b 90: p =   0.5, planes 1: held at R^2 = 1.91
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 25, b 90: p =  0.25, planes 1: held at R^2 = 3.82
+  [ok] held near R^2 = 3/(pi p), about 1/p
+  1/alpha 25, b 90: p =     0, planes 1: OPENS
+  [ok] p = 0 (plane never left still by a power of the turn): opens
+  1/alpha 25, b 90: p =  -0.5, planes 1: OPENS
+  limit where the dilaton term vanishes: R^2 = 1.235 (published 1.23)
+  [ok] 1.23
+
+5. WHICH WAY DOES ONE FORCE PUSH?  slopes d ln V at 1/alpha = 25, b = 18
+  towards weaker force, d ln V / d ln S = -51.4
+  size at fixed 4D strength, d ln V / d ln R^2 = +1.10 (R^2 = 2), +3.20 (R^2 = 4), +7.42 (R^2 = 8)
+  size at fixed 5D strength: S grows with R, d ln V / d ln R = -51.4 + 2 x (the line above): opens
+  [ok] same force: pulls in at fixed 4D strength, pushes out at fixed 5D strength
+  (the two pushes would tie at R^2 = 25; there the threshold has eaten the coupling: formula not valid)
+
+19 of 19 checks

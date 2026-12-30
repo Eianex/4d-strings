@@ -1,6 +1,89 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimoséptima entrada): nos equivocamos con M61, y los átomos también señalan las 4 dimensiones
+## Lo último (30 de diciembre, decimoctava entrada): no son los átomos, es el protón
+
+**En una frase.** Dijimos que los átomos ligeros señalan las 4 dimensiones, y era demasiado. Lo que las señala es el protón, que pesa poquísimo aunque su peso casi no venga de sus piezas.
+
+### 1. La corrección
+
+Hace unas horas contamos esto: con una fuerza débil, solo un mundo de 4 dimensiones tiene átomos ligeros. **La mitad es falsa.**
+
+- Con 5 o más no hay átomos ligeros. *Eso se mantiene.*
+- Con 2 y 3 también puede haber cuerpos ligeros. Basta con que sus piezas lo sean.
+
+¿Qué se nos escapó? Mirábamos dos piezas solas. Pero el vacío no está quieto: si hay cargas muy ligeras, se colocan alrededor y tapan la fuerza. Una fuerza tapada ata menos, y el cuerpo puede pesar menos.
+
+Así que «hay cuerpos ligeros» no basta para elegir el 4. Hace falta un cuerpo que sea ligero **por otra razón**. Lo tenemos delante: el protón.
+
+### 2. Un cuerpo que no pesa lo que sus piezas
+
+El protón está hecho de tres quarks. Si los pesamos sueltos y los sumamos, sale cerca del 1 % del protón. Contando todo lo que los quarks aportan dentro, un 9 %. El resto es **energía**: la de unas piezas encerradas en un sitio muy pequeño.
+
+Encerrar cuesta. Cuanto más pequeño el sitio, más energía, y por E = m·c² más peso:
+
+| tamaño del cuerpo | peso |
+|---:|---:|
+| 1 | 1 |
+| 10 | 1/10 |
+| 100 | 1/100 |
+| 1000 | *sigue tú* |
+
+O sea: **grande quiere decir ligero**. La pregunta «¿por qué pesa tan poco el protón?» se convierte en «¿por qué es tan grande comparado con una cuerda?».
+
+### 3. Cómo crece la fuerza de color al alejarse
+
+El color es la fuerza que ata los quarks. En la escala de la cuerda es débil: unas 50 veces menor de lo que cuesta encerrar una partícula. El cuerpo se forma a la distancia en que lo iguala. Alejémonos, multiplicando la distancia por 10 cada vez.
+
+**Con 3 dimensiones** la fuerza relativa se multiplica por 10 en cada paso:
+
+> 1/50, 10/50, 100/50. En dos pasos ya ha ganado.
+
+El cuerpo es pequeño, y por tanto pesado: unas 0,3 veces la cuerda.
+
+**Con 5 dimensiones** se divide por 10:
+
+> 1/50, 1/500, 1/5000… Se aleja cada vez más. No gana nunca.
+
+**Con 4 dimensiones** ni se multiplica ni se divide. Casi no cambia, pero no del todo: los gluones, que llevan la fuerza de color, también tienen color, y la van reforzando muy despacio. El 50 *resta* 2,6 en cada paso:
+
+> 50; 47,4; 44,8; 42,2… *sigue tú*.
+
+¿Cuántos pasos hasta llegar a cero? 50 ÷ 2,6 ≈ **19**. Y cada paso es un factor 10. El cuerpo sale unas 10¹⁹ veces más grande que la cuerda, y otras tantas más ligero. Es el orden de tamaño del protón.
+
+**Crecer despacio es lo que hace grande al protón, y ser grande es lo que lo hace ligero.** *Es una cuenta aproximada, y lejos de 4 una estimación. La física es conocida desde los años setenta. El 50 sale de medir la fuerza; no lo predecimos.*
+
+### 4. Entonces, ¿por qué 4?
+
+Paso a paso:
+
+1. La fuerza es débil en la cuerda.
+2. Con 5 o más dimensiones se gasta, y las piezas ligeras no se atan. Lo hemos comprobado para 5, 6 y 7, con cualquier número de piezas, si se excluyen entre sí como los electrones y sin contar el magnetismo. Para 8, 9 y 10 es una estimación.
+3. Con 2 y 3, un cuerpo solo es ligero si lo son sus piezas.
+4. El protón es ligero, y casi nada de su peso viene de sus quarks.
+5. Con nuestros seis quarks, eso solo encaja en 4.
+
+El paso 5 no es un adorno: con 17 quarks en 2 dimensiones, o 22 en 3, el argumento fallaría.
+
+### 5. Elegir no es explicar
+
+Imagina que encuentras una llave y pruebas diez cerraduras. Solo abre una. Ya sabes *cuál* es, pero no *por qué* la hicieron así.
+
+Aquí el protón es la llave. Elige el 4 entre las demás dimensiones porque sabemos cómo es. No explica por qué el universo tiene 4.
+
+Un trabajo publicado este año propone una explicación de verdad: una fuerza que empuja a que se abran justo cuatro. Lo hemos rehecho, y en nuestras cuerdas no funciona. Allí la intensidad de la fuerza no es un número fijo: también puede moverse, y se escurre hacia cero antes de empujar nada. *La causa sigue sin encontrarse.*
+
+### 6. Y las cuerdas concretas
+
+Para que un mundo dure, los empujones sobre cada campo tienen que sumar cero. Cuantos más campos se cuentan a la vez, más exigente es la prueba.
+
+- **M62**, una de las que iban delante, pasa con seis campos y cae con siete. Tiene cinco campos que reciben un solo empujón, y un empujón solo no se anula con nada. Tiene arreglo, pero entonces las tres fuerzas dejan de juntarse.
+- **M1** vuelve a ser la primera. Uno de sus puntos aguanta hasta nueve y cae con diez. Otros dos aguantan los ocho que hemos calculado, y el problema de diez también les llega, mucho más flojo.
+
+Cae el punto, no la cuerda: es como mover los muebles y no tirar la casa. *Calculado con código, en parte con números sorteados.* Hoy ninguna cuerda nuestra tiene a la vez las tres fuerzas, el Higgs y el protón en regla, y ninguna acierta un número medido.
+
+## 30 de diciembre (decimoséptima entrada): nos equivocamos con M61, y los átomos también señalan las 4 dimensiones
+
+*Corrección, 30 de diciembre, decimoctava entrada: los apartados 2 a 5 dicen que los átomos ligeros eligen el 4, y no es así. Con 5 o más dimensiones no los hay, pero con 2 y 3 puede haberlos. Lo que elige el 4 es el protón. M62 tampoco va ya delante.*
 
 **En una frase.** La cuerda que habíamos puesto en cabeza hace unas horas estaba apoyada en un equilibrio que no existe, y lo retiramos. Y hemos encontrado otro camino hacia las 4 dimensiones: son las únicas en que un átomo puede ser mucho más grande y ligero que una cuerda.
 

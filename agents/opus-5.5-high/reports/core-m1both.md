@@ -4,6 +4,8 @@
 
 # core-m1both: ¿familias y fuerzas a la vez en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** P1 y P2 pasan la prueba hasta ocho campos, con 28 de 101 coeficientes sorteados (R13446). Con diez les llega el número B, con un empujón de 200 a 1100 veces menor (R13308). Fuerzas y protón no rehechos en los puntos movidos.
+
 > **Nota del 30 de diciembre de 2026, integración 82.** Contar productos por ecuación no basta (R13362): en P1 y P2 falta comprobar, desde cinco campos, que los pares de productos pueden cancelarse (`core-pairtest`, en marcha).
 
 > **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13260 a R13271; un autor. Al integrar se ha repetido `old`, con la misma salida, y un test aparte comprueba D = 0 y F = 0 hasta cuatro campos en P1 y P2. **Falta en el texto:** con gauginos a 3 TeV el Higgs no deja pasar de 1,5 · 10⁸ GeV (R13284), y el protón de estos puntos pide 1,9 · 10⁹ o más. Con la misma función que M61, P1 y P2 necesitan un factor de 1,4 a 2,4 para juntar las fuerzas (R13400).

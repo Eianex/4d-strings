@@ -2,6 +2,8 @@
 
 # core-axion: el cuarto estado del paso 3
 
+> **Nota del 30 de diciembre de 2026, integración 80.** **PRECISIÓN** (R13190, `core-tests`): f y E/N no necesitan niveles iguales; dependen solo de las intensidades medidas a la escala de la cuerda. Los números de aquí son para niveles (1, 1, 5/3).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-74. IDs R12160 a R12171, solo propuestas. Rama `opus-5.5-high/core-axion`. Un autor, un programa, sin revisar. Programa: [core_axion.py](../scripts/core_axion.py). Salida: [core_axion.txt](../data/core_axion.txt).
 
 **Palabras.** *CP*: cambiar cada partícula por su antipartícula vista en un espejo. *θ*: ángulo que mide cuánto rompe CP la fuerza fuerte. *Axión*: campo sin carga cuyo valor es un ángulo. *f*: energía que convierte ese campo en ángulo; cuanto mayor es f, más débil es todo. *Valor*: campo neutro encendido en el vacío. *W*: función que reúne masas y acoplos cuando hay supercompañeros. *Condensado*: la energía que aparece cuando una fuerza oculta se hace fuerte. *Gravitino*: compañero del gravitón; su masa mide la rotura de la supersimetría. *m_S*: masa de los compañeros escalares. *C*: número propio de la fuerza oculta, 6 en SO(8) y N en SU(N).

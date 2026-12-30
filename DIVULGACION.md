@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, cuarta sesión): el cuarto plano aporta un signo que necesitan las cargas
+## Lo último (30 de diciembre, quinta sesión): de las cargas al sexto de vuelta
+
+En M1 hay dos copias de una fuerza. Al intercambiarlas, la suma permanece igual y la diferencia cambia de signo. Cambiar de signo equivale a media vuelta. Eso permite que dos giros distintos, separados por media vuelta, compensen la misma carga. Un sexto en un sentido y un tercio en el contrario se diferencian justo en media vuelta.
+
+Hemos hecho la cuenta al revés, sin elegir primero las fracciones. Pedimos que todos los planos girados participen en un mismo tipo de materia, que sobren más estados de una carga que de su opuesta y que se utilicen tanto la suma como la diferencia. Con la condición de simetría de M1 salen dos sextos y un tercio. Un cuarto parecía posible, pero daría igual cantidad de las dos cargas.
+
+En M1, tres parejas de estados con cargas eléctricas 0 y −1 pasan la primera operación. Solo una pasa la segunda. El cálculo es exacto para esas fases. No hemos obtenido tres familias completas. La incógnita es por qué tendrían que participar todos los planos.
+
+## 30 de diciembre (cuarta sesión): el cuarto plano aporta un signo que necesitan las cargas
 
 Imagina cuatro planos. Una operación deja quieto uno y hace circular los otros tres. Cada uno de esos tres lleva una copia de las transformaciones que intercambian colores. Al dar una vuelta completa, las tres copias permiten conservar las ocho combinaciones que actúan como los gluones.
 

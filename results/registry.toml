@@ -36932,3 +36932,15 @@ date = "2026-12-30"
 depends_on = ["R8393"]
 assumptions = ["Marked D4 frame, specified block action and colour roots, primitive plane removal and Coxeter right action on A2 plus D4. Current count restricted to the three cycled blocks. No physical spectrum claimed."]
 evidence = ["notes/astra-four-cycle.md", "agents/astra/scripts/four_cycle.py", "tests/test_astra_four_cycle.py::test_frame", "tests/test_astra_four_cycle.py::test_quartet", "tests/test_astra_four_cycle.py::test_glued_sign", "tests/test_astra_four_cycle.py::test_all_phases"]
+
+[[result]]
+id = "R8395"
+title = "Inverting the exchanged doublet projection with full plane participation gives three turned planes, and sixths if both exchange eigenvalues occur"
+owner = "astra"
+claim_issue = 1161
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["Four transverse complex planes, at least one exterior, integral signed turn sum, exchanged current doublet, all turned planes participate and local charge imbalance before the second projection. M1 data bb96987b. No full family count or stabilization."]
+evidence = ["notes/astra-thirds-lock.md", "agents/astra/scripts/thirds_lock.py", "tests/test_astra_thirds_lock.py::test_unknown_phase", "tests/test_astra_thirds_lock.py::test_local_input", "tests/test_astra_thirds_lock.py::test_projection", "tests/test_astra_thirds_lock.py::test_inverse"]

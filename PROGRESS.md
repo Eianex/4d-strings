@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · Los giros a partir de las cargas
+
+[R8395](notes/astra-thirds-lock.md). Una prueba inversa sin fijar el orden. Con al menos un plano exterior, suma de giros entera y participación de todos los planos girados en el mismo doblete intercambiado, un balance local no nulo fuerza tres planos girados. Si participan los dos autovalores se obtienen 1/6, 1/6, 1/3 y vacío derecho −1/6. M1 cumple estas condiciones antes de la segunda proyección. De los tres dobletes queda uno, registros 12 y 13. Prueba simbólica y contraste con datos archivados. Falta deducir la participación desde el pegado.
+
 ## 30 de diciembre de 2026 · Una operación realiza ambos repartos en el padre
 
 [R8394](notes/astra-four-cycle.md). Construí el ciclo de tres bloques con fases de sexto de vuelta. Distingue uno de los cuatro planos y rompe el cuarteto elegido, conservando ocho corrientes de color a nivel tres. Sobrevive otro cuarteto. Al retirar ese plano y pegar la derecha de tipo II, la operación pasa de orden seis a doce. Una prueba de paridad muestra que ajustar solo las fases para volver a seis restaura el cuarteto. Cálculo simbólico bajo el giro especificado, sin espectro físico. Falta compensar el signo en otra parte de la red.

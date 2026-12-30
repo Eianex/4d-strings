@@ -1,0 +1,122 @@
+== hand
+g on the three states: eigenvalues [-1.0, 1.0, 1.0] trace 1.0
+products of three states invariant under X, Z: 3 ; under g [-1.0, 1.0, 1.0]
+the only odd one is the determinant: three different points, sign of the order
+   SSS size 0.0
+   SSP size 0.0
+   SPP size 1.414214
+   PPP size 0.0
+   3 points on a circle, x -> -x: 2 even + 1 odd
+   5 points on a circle, x -> -x: 3 even + 2 odd
+   7 points on a circle, x -> -x: 4 even + 3 odd
+only the third (no g): masses for a generic Higgs [0.9506, 0.9506, 0.0]
+== right
+class g^0 | momentum class 0 | {phase: copies} {0.3333: 1, 0.8333: 2}
+class g^1 | momentum class 0 | {phase: copies} {0.8333: 1}
+class g^1 | momentum class 1 | {phase: copies} {0.5: 1}
+class g^1 | momentum class 2 | {phase: copies} {0.5: 1}
+class g^2 | momentum class 0 | {phase: copies} {0.1667: 2, 0.6667: 1}
+class g^2 | momentum class 1 | {phase: copies} {0.5: 2, 1.0: 1}
+class g^2 | momentum class 2 | {phase: copies} {0.5: 2, 1.0: 1}
+class g^3 | momentum class 0 | {phase: copies} {0.1667: 1, 0.5: 1}
+copies ever seen by class: {0: [1, 2], 1: [1], 2: [1, 2], 3: [1], 4: [], 5: []}
+== table
+readings, strings: (507, 473) | most copies of equal charges 2 | equal charges in two classes 0
+Q {'without mirrors': 483, 'at least one single field or single mirror': 507, 'without mirrors: pair + single': 465, 'without mirrors: pair + single, all in g^2': 68, 'without mirrors: hidden doublet + single': 11, 'without mirrors: three different single ones': 6, 'a hidden multiplet of three or more single ones': 1}
+u {'without mirrors': 484, 'at least one single field or single mirror': 507, 'without mirrors: pair + single': 474, 'without mirrors: pair + single, all in g^2': 111, 'without mirrors: hidden doublet + single': 5, 'without mirrors: three different single ones': 3, 'a hidden multiplet of three or more single ones': 2}
+d {'without mirrors': 24, 'at least one single field or single mirror': 507, 'without mirrors: pair + single': 11, 'without mirrors: pair + single, all in g^2': 3, 'without mirrors: hidden doublet + single': 6, 'without mirrors: three different single ones': 6, 'a hidden multiplet of three or more single ones': 50}
+L {'without mirrors': 0, 'at least one single field or single mirror': 507, 'without mirrors: pair + single': 0, 'without mirrors: pair + single, all in g^2': 0, 'without mirrors: hidden doublet + single': 0, 'without mirrors: three different single ones': 0, 'a hidden multiplet of three or more single ones': 49}
+e {'without mirrors': 482, 'at least one single field or single mirror': 507, 'without mirrors: pair + single': 470, 'without mirrors: pair + single, all in g^2': 113, 'without mirrors: hidden doublet + single': 7, 'without mirrors: three different single ones': 3, 'a hidden multiplet of three or more single ones': 2}
+Q | mirrors : readings, strings, with one heavy up
+    S0+P0 - : 274 265 (27, 27)
+    S2+P2 - : 68 58 (16, 13)
+    S1+P2 - : 44 41 (3, 3)
+    P2+S3 - : 35 34 (6, 6)
+    P0+S1 - : 35 31 (11, 9)
+    S0x2+S2 - : 8 7 (5, 4)
+    S0+S2+P2 S2 : 8 8 (0, 0)
+    S2+S2+P2 S0 : 6 6 (0, 0)
+    P0+S2+S2 S2 : 6 6 (0, 0)
+    S0+P2 - : 5 3 (4, 2)
+    S0+S2+S2 - : 4 4 (2, 2)
+    P0+S2 - : 4 2 (4, 2)
+    S0+S2x2 - : 3 2 (3, 2)
+    S2+S2+S2 - : 1 1 (0, 0)
+    S1x2+S3+S3 S3 : 1 1 (0, 0)
+    S1+S1+S3+S3 S3 : 1 1 (0, 0)
+    S1+S1+S1 - : 1 1 (0, 0)
+    P0x2 S0 : 1 1 (0, 0)
+    S3x3 - : 1 1 (0, 0)
+    S1+S1+S1+S3 S3 : 1 1 (0, 0)
+classes of the fields (positive - mirrors, readings):
+    Q {0: 1.86, 1: 0.18, 2: 0.88, 3: 0.08} mean net number by class
+    u {0: 1.45, 1: 0.2, 2: 1.24, 3: 0.11} mean net number by class
+    d {0: -0.55, 1: 0.25, 2: 3.16, 3: 0.13} mean net number by class
+    L {0: 0.21, 1: 0.21, 2: 2.43, 3: 0.14} mean net number by class
+    e {0: 1.46, 1: 0.19, 2: 1.23, 3: 0.11} mean net number by class
+Q, u and e all S2+P2: (34, 31)
+Q pair + single | (it, one heavy up): readings, strings {(True, True): (71, 62), (True, False): (394, 376), (False, True): (10, 8), (False, False): (32, 32)}
+    share with one heavy up: 0.153 0.238 | with it given one heavy up 0.877 in all 0.917
+    by strings, chance of so uneven a table if independent (Fisher, two sides; the strings are not a random sample): 0.35
+Q pair + single, all in g^2 | (it, one heavy up): readings, strings {(True, True): (16, 13), (True, False): (52, 45), (False, True): (65, 57), (False, False): (374, 364)}
+    share with one heavy up: 0.235 0.148 | with it given one heavy up 0.198 in all 0.134
+    by strings, chance of so uneven a table if independent (Fisher, two sides; the strings are not a random sample): 0.08
+first-order up terms by copies and class, readings with it: [('P0 P0 S0', 192), ('P2 P2 S2', 38), ('S0 S3 S3', 27), ('S1 S2 S3', 13), ('P2 S2 P2', 12), ('S2 P2 P2', 11), ('S2 S1 S3', 9), ('S3 S0 S3', 6), ('S0 P0 P0', 6), ('P0 S0 P0', 4)]
+the same, down: [('P0 S0 P0', 36), ('S0 S3 S3', 25), ('P2 S2 P2', 24), ('P0 P0 S0', 23), ('P2 P2 S2', 19), ('S3 S0 S3', 14), ('S2 P2 P2', 14), ('S1 S3 S2', 11), ('S3 S3 S0', 10), ('S2 S1 S3', 10), ('S1 S2 S3', 7), ('S0 P0 P0', 6), ('S2 S3 S1', 5), ('S3 S2 S1', 2)]
+one heavy up: 81 readings; Q of the terms: Counter({'S': 65, 'P': 10, 'PS': 6}) ; of those with pair + single: Counter({'S': 55, 'P': 10, 'PS': 6})
+   ranks (engine of the lists, here): Counter({(1, 1): 71, (1, 2): 10})
+copies of Q u H in the first-order terms, rank: [(('PPS', 2), 229), (('SSS', 1), 54), (('PSP', 1), 10), (('SPP', 1), 7), (('PSP SPP', 2), 6), (('SPP', 2), 4), (('PPS SSS', 3), 1)]
+== m56
+   Q+ ['220p2', '221p2', '270s2']
+   u ['132s2', '140p2', '141p2']
+   d ['8s0', '42p0', '43p0', '239p2', '240p2', '243s2']
+   e ['234s2', '244p2', '245p2']
+   Hu- ['60s0', '100s1', '102s1', '182p2', '183p2']
+   L+ ['17p0', '18p0', '212s2', '232s2', '277p2', '278p2', '292s3', '299s3']
+   ~Q- []
+   ~u []
+   ~e []
+   ~d ['9p0', '10p0', '39s0']
+first-order up: [('270s2', '140p2', '183p2'), ('270s2', '141p2', '182p2')]
+neutral scalars 139 of them paired 66
+field 25: products with the simple roots of the hidden SO(8) 0.0 ; with those of the other hidden forces {'A1': 0.0, 'A2': 0.0}
+   parity 1111000111100000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1110100111100000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1101100111100000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1111000111001000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1110100111001000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1101100111001000000100 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1011011111110001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1010111111110001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1001111111110001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1011011111011001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1010111111011001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+   parity 1001111111011001000110 even, SO(8) neutral 50 allowed on with D = 0 by charges 50 field 25 among them True
+every neutral scalar 139 paired 66 | Higgs pair even [True, True] Q, u odd False
+     {block Q u: {(values, kind): terms}} up to 5 {'SP': {(0, 'single'): 2, (2, 'single'): 4, (3, 'single'): 46, (3, 'with paired'): 86, (4, 'single'): 178, (4, 'with paired'): 450, (5, 'single'): 324, (5, 'with paired'): 738}, 'PS': {(1, 'single'): 2, (3, 'single'): 4, (4, 'single'): 58, (4, 'with paired'): 130, (5, 'single'): 228, (5, 'with paired'): 650}, 'PP': {(3, 'with paired'): 93, (4, 'with paired'): 334, (5, 'with paired'): 1009}, 'SS': {(3, 'with paired'): 17, (4, 'with paired'): 92, (5, 'with paired'): 265}} | dropped by the even rule 0 | one value: [('220p2', '132s2', '182p2', '25s0'), ('221p2', '132s2', '183p2', '25s0')]
+set 0: every even neutral scalar of its parity 74 paired 36 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 5 {'SP': {(0, 'single'): 2, (2, 'single'): 2, (3, 'single'): 8, (3, 'with paired'): 16, (4, 'single'): 21, (4, 'with paired'): 45, (5, 'single'): 26, (5, 'with paired'): 48}, 'PS': {(1, 'single'): 2, (3, 'single'): 2, (4, 'single'): 9, (4, 'with paired'): 35, (5, 'single'): 21, (5, 'with paired'): 45}, 'PP': {(3, 'with paired'): 5, (4, 'with paired'): 119, (5, 'with paired'): 25}, 'SS': {(4, 'with paired'): 28, (5, 'with paired'): 4}} | dropped by the even rule 0 | one value: [('220p2', '132s2', '182p2', '25s0'), ('221p2', '132s2', '183p2', '25s0')]
+set 1: its values only 15 paired 3 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {(4, 'with paired'): 3}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 3: its values only 16 paired 5 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2, (2, 'single'): 1, (4, 'single'): 1, (6, 'single'): 2}, 'PS': {}, 'PP': {(3, 'with paired'): 3, (4, 'with paired'): 3, (5, 'with paired'): 2, (6, 'with paired'): 2}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 5: its values only 15 paired 5 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {(4, 'with paired'): 1}, 'PP': {(4, 'with paired'): 3}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 7: its values only 15 paired 4 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2, (2, 'single'): 1, (4, 'single'): 1, (6, 'single'): 2}, 'PS': {(4, 'with paired'): 1, (6, 'with paired'): 1}, 'PP': {(4, 'with paired'): 2, (6, 'with paired'): 3}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 9: its values only 16 paired 5 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2, (2, 'single'): 1, (4, 'single'): 1, (6, 'single'): 2}, 'PS': {}, 'PP': {(3, 'with paired'): 3, (4, 'with paired'): 3, (5, 'with paired'): 2, (6, 'with paired'): 2}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 11: its values only 15 paired 5 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {(4, 'with paired'): 3}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 13: its values only 21 paired 9 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {(4, 'with paired'): 21}, 'SS': {(4, 'with paired'): 4}} | dropped by the even rule 0 | one value: []
+set 15: its values only 16 paired 4 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 17: its values only 16 paired 4 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2, (4, 'single'): 2}, 'PS': {}, 'PP': {}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 19: its values only 14 paired 4 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {(4, 'with paired'): 1}, 'PP': {(4, 'with paired'): 2}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 21: its values only 15 paired 4 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {(4, 'with paired'): 3}, 'SS': {}} | dropped by the even rule 0 | one value: []
+set 23: its values only 15 paired 3 | Higgs pair even [True, True] Q, u odd True
+     {block Q u: {(values, kind): terms}} up to 6 {'SP': {(0, 'single'): 2}, 'PS': {}, 'PP': {}, 'SS': {}} | dropped by the even rule 0 | one value: []

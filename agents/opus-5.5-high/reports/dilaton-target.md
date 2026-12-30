@@ -2,6 +2,8 @@
 
 # DILATON-TARGET: qué contenido oculto fija el acoplo
 
+> **Nota del 30 de diciembre de 2026, integración 69.** El filtro T₂ ≥ 3(C₂ − C₁) supone que la materia del grupo mayor pesa más que la escala fuerte. Sin esa hipótesis, y para materia vectorial, queda T₂ > C₂ − C₁ (R11987, `core-hidden56`). Releídas las cuerdas de R10308: siguen sin pasar, con índices 3 y 1 donde haría falta más de 3.
+
 > **Nota (integración 53, 29 de diciembre de 2026).** Registrado como R10300 a R10309. Pasa otra vez `dilaton_target_test.py`. **Dos precisiones.** Los «178 casos» son 112 pares de grupos, 66 de ellos contados en las dos listas. Que a nivel 2 a la vista no quepa un grupo oculto puro de nivel impar ya estaba en R8822; lo nuevo de R10305 es la tabla para los demás niveles.
 
 `opus-5.5-high` (Opus 5.6), 29 de diciembre de 2026. IDs propuestos R10300 a R10309 (R10310 a R10319 libres). Rama `opus-5.5-high/dilaton-target`. Un autor, sin revisar.

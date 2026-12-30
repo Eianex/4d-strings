@@ -1,0 +1,93 @@
+== spectrum
+v = W^2 = 3 | gauge roots 42 + 22 = 64 | left-handed fermions 310 | states of zero left momentum in turned sectors 0
+k_Y 5/3 | Y on roots {'0'} | sum of Y 0
+anomalies: sum p_a p_b p_c = r (h_ab A_c + two more), A = sum p: ratios r over all entries {'1/12'} | zero where the right side is zero True
+fields by sector (one component of colour and weak):
+    neutral 139 {0: 16, 1: 16, 2: 91, 3: 16}
+    anti-x1 25 {0: 6, 1: 10, 2: 6, 3: 3}
+    x1 (charge 1/2) 25 {0: 6, 1: 7, 2: 6, 3: 6}
+    x2 (charges +-1/2) 16 {0: 6, 1: 3, 2: 6, 3: 1}
+    anti-d 3 {0: 3}
+    d 6 {0: 3, 2: 3}
+    L or Hd 8 {0: 2, 2: 4, 3: 2}
+    Hu 5 {0: 1, 1: 2, 2: 2}
+    anti-x3 1 {1: 1}
+    x3 (charge 1/2 when bound) 1 {1: 1}
+    Q 3 {2: 3}
+    u 3 {2: 3}
+    e 3 {2: 3}
+fields of our matter: name, sector, copies, p.W mod 1
+    anti-d 0 1 2/3
+    d 0 2 1/6
+    anti-d 0 2 1/6
+    d 0 1 2/3
+    L or Hd 0 2 1/6
+    Hu 0 1 2/3
+    Hu 1 1 1/2
+    Hu 1 1 1/2
+    L or Hd 2 1 0
+    Q 2 2 1/2
+    u 2 1 2/3
+    d 2 2 1/6
+    e 2 1 2/3
+    u 2 2 1/6
+    d 2 1 2/3
+    e 2 2 1/6
+    L or Hd 2 1 2/3
+    Hu 2 2 1/6
+    L or Hd 2 2 1/6
+    Q 2 1 2/3
+    L or Hd 3 1 5/6
+    L or Hd 3 1 5/6
+== top
+Q u Hu allowed by charges: sectors 2 2 2 copies 1 2 2
+== steps
+sector, still right planes, raw NS vacuum, least allowed right energy (vector class), left least energy by class c
+    0 [1, 2, 3] -1/2 0 -1 -1/3 -1/3
+    1 [] -1/6 0 -1/3 -1/6 -1/6
+    2 [] 0 0 -1/3 -1/3 -1/3
+    3 [3] 0 0 0 -1/3 -1/3
+    4 [] 0 0 -1/3 -1/3 -1/3
+    5 [] -1/6 0 -1/3 -1/6 -1/6
+tachyon: right states below zero after the choice of the vector class: 0
+forces before the turn: simple factors (rank, roots, ours inside, matter of sector 0 inside)
+    (7, 56, 'weak', ['Hu', 'L or Hd', 'anti-x1', 'x1 (charge 1/2)', 'x2 (charges +-1/2)'])
+    (5, 40, 'colour', ['anti-d', 'd', 'neutral'])
+    (5, 40, '', ['neutral'])
+    (4, 20, '', ['neutral'])
+sector 0, plane 3 fields 32 | triples with sum zero 10 | all neutral 3
+== charges
+all momenta (every level) = L'* + Z W; free charge mod 1 on its generators: {'0': 12, '1/2': 10}
+index of the massless charges in all charges: rank, torsion (22, [2])
+neutral fields in all charges (18, [2]) | in the massless charges (18, [])
+    neutral fields of sector 0 in the massless charges (10, [])
+    neutral fields of sector 1 in the massless charges (10, [])
+    neutral fields of sector 2 in the massless charges (18, [2])
+    neutral fields of sector 3 in the massless charges (8, [])
+left momenta of the first massive level (p^2 = 7/3) outside the massless charges, by sector {1: 48, 3: 96}
+SO(8): roots 24 {'fields charged under SO(8)': 24}
+massless fermion components of free charge 1/2 (weak and colour components counted): {(0, 'hidden charge'): 24, (1, 'no hidden charge'): 20, (1, 'hidden charge'): 9, (2, 'hidden charge'): 24, (3, 'no hidden charge'): 8, (3, 'hidden charge'): 3} | hidden roots 34
+norm of the best vector v with v.p = free charge mod 1: k_Y/2 + 1/2 + 2/3 = 2 | in L' (all charges whole)? False
+one-loop running with every massless field: b3, b2 = 1 13 (known particles with one Higgs pair: -3, 1)
+== massive
+states of energy 1/6 by sector (bosons, fermions): {0: (0, 0), 1: (928, 928), 2: (0, 0), 3: (2368, 2368), 4: (0, 0), 5: (928, 928)}
+    x3 (charge 1/2 when bound) bosons 88 fermions 88 sectors [1, 3, 5]
+    d bosons 48 fermions 48 sectors [1, 3, 5]
+    ((-1, 0), 0, Fraction(5, 6)) bosons 8 fermions 8 sectors [3]
+    ((-1, 0), 1, Fraction(-1, 6)) bosons 8 fermions 8 sectors [3]
+    ((-1, 0), 1, Fraction(1, 3)) bosons 8 fermions 8 sectors [3, 5]
+    anti-x1 bosons 608 fermions 608 sectors [1, 3, 5]
+    neutral bosons 1184 fermions 1184 sectors [1, 3, 5]
+    x1 (charge 1/2) bosons 608 fermions 608 sectors [1, 3, 5]
+    L or Hd bosons 88 fermions 88 sectors [1, 3, 5]
+    x2 (charges +-1/2) bosons 208 fermions 208 sectors [1, 3, 5]
+    Hu bosons 88 fermions 88 sectors [1, 3, 5]
+    anti-d bosons 48 fermions 48 sectors [1, 3, 5]
+    ((1, 0), 0, Fraction(-5, 6)) bosons 8 fermions 8 sectors [3]
+    anti-x3 bosons 88 fermions 88 sectors [1, 3, 5]
+    ((1, 0), 1, Fraction(-1, 3)) bosons 8 fermions 8 sectors [1, 3]
+    Q bosons 8 fermions 8 sectors [3]
+== compare
+torsion 0 v 1 roots equal True 72 | fermions 364 first program 364 | same list with sectors: True | after exchange of the names of the hands: False
+torsion 1 v 3 roots equal True 42 | fermions 310 first program 310 | same list with sectors: True | after exchange of the names of the hands: False
+torsion 2 v 9 roots equal True 54 | fermions 346 first program 346 | same list with sectors: True | after exchange of the names of the hands: False

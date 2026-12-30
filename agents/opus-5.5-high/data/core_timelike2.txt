@@ -1,0 +1,23 @@
+1. psi.J alone: square = 2T, level k = 1
+   poles: {((), ()): Fraction(4, 1)} {} simple pole = 2T: True
+2. psi.J + cubic term of six chi^{mn}: closes, so closure alone does not fix the level
+   poles: {((), ()): Fraction(6, 1)} {} simple pole = 2T: True
+   mixed terms vanish: True   k = 1 + 2, content 4 + 2 + 3 = 9 < 15
+   chi_-1/2|p>, p^2 = 0: killed by G_1/2: True; norms: 3 positive, 3 NEGATIVE
+   level 0: physical / negative = (1, 0)
+   level 1/2: physical / negative = (9, 3)
+   level 1: physical / negative = (39, 15)
+3. chi^{01} obtained from the graviton state with S', G, G only
+   G_1/2 psi^1|p> = p^1 |p>: True
+   S'^{01}_1 C_-3/2 |p> is proportional to chi^{01}_-1/2 |p>: True
+4. forbidden extra term psi psi chi: the square gets terms linear in J
+   J.(psi chi) in the simple pole: 30 terms; not in T or in inner rules
+5. second vector family (V, W): two supercurrents with ONE energy do exist
+   G1^2 = 2T: True   G2^2 = 2T: True   G1 G2 has a weight-1 rule: True
+   but psi psi + V V does not turn W: no local own spin; cost 1 - 2/2 = 0, no graviton
+6. cost 1 - n/2, matter 26 - 11 n + 2 f + e, content = matter - 2(1+f) - (n+e)
+   n = 0: cost 1, content {24}
+   n = 1: cost 1/2, content {12}
+   n = 2: cost 0, content {0}
+   n = 3: cost -1/2, content {-12}
+7. norms of chi^{0i}: Gram matrix ((n, m), (m, -n)) has determinant -(n^2 + m^2) < 0: True

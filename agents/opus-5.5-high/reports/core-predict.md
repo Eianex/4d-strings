@@ -4,6 +4,8 @@
 
 # core-predict: lo que dice sobre la naturaleza toda cuerda del paso 3
 
+> **Nota del 30 de diciembre de 2026, integración 74.** Todo lo prohibido aquí pertenece a la rama de nivel 1, que es un dato de entrada y no algo medido (R12427). A nivel (2, 2, 10/3) caben 20 clases, entre ellas un octete, un triplete débil y una carga 2 dentro de un triplete: ya no tumbarían la ley, solo esa rama (R12420, R12421, R12431).
+
 > **Nota del 30 de diciembre de 2026, integración 73.** La lista cerrada tiene ya consecuencia: la materia con mano viene en familias enteras, si no hay una fuerza oculta que ate (R12240). R12222 se ha rehecho a mano dentro de la línea y se sostiene (R12250); falta una revisión de fuera.
 
 > **Nota del 30 de diciembre de 2026, integración 72.** Este informe se llama a sí mismo CORE-76. Todo depende de los niveles (1, 1, 5/3), que son impuestos. R12222 sin supersimetría está sin revisar.

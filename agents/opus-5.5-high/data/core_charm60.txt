@@ -1,0 +1,254 @@
+== vacuum
+terms of four fields, products of the left charges of the plane field with the others: {(-0.667, -0.667, -0.667): 270}
+pieces and weights of their integrals (one piece, 3^(-1/2)): {(1, (0.57735,)): 270}
+one of them by Monte Carlo: 2.2359 +- 0.0011 ; closed form A0 / (2 pi sqrt 3) = 2.23526 ; core-third used 1.58057 for the top and 1 for the vacuum
+point A, 1/alpha 8: ratio of four to three fields 0.4459; error of the stored values 7.6e-02, after solving 2e-15, moved 0.13; free hidden generators 4; H_u L [0.611 0.557 0.235 0.035 0.035 0.   ]; ~d d [4.44 4.42 4.4  4.36 4.32 4.3 ]; top 1.39
+point A, 1/alpha 12: ratio of four to three fields 0.3641; error of the stored values 8.8e-02, after solving 1e-15, moved 0.14; free hidden generators 4; H_u L [0.767 0.685 0.313 0.061 0.06  0.   ]; ~d d [4.52 4.48 4.47 4.44 4.35 4.34]; top 0.93
+   70 digits: sum of squares ['7.0e-29', '8.8e-58', '3.6e-86', '3.6e-116', '2.3e-139'] ; rank 44 of 78 values
+point A, 1/alpha 16: ratio of four to three fields 0.3153; error of the stored values 9.4e-02, after solving 2e-15, moved 0.12; free hidden generators 4; H_u L [0.671 0.624 0.227 0.033 0.033 0.   ]; ~d d [4.46 4.44 4.41 4.39 4.33 4.3 ]; top 0.70
+point B, 1/alpha 8: ratio of four to three fields 0.4459; error of the stored values 5.7e-04, after solving 2e-15, moved 0.05; free hidden generators 4; H_u L [0.158 0.108 0.108 0.054 0.037 0.   ]; ~d d [4.34 4.34 4.34 4.16 4.16 4.16]; top 1.37
+point B, 1/alpha 12: ratio of four to three fields 0.3641; error of the stored values 6.6e-04, after solving 2e-15, moved 0.04; free hidden generators 4; H_u L [0.169 0.113 0.112 0.074 0.05  0.   ]; ~d d [4.34 4.34 4.34 4.16 4.16 4.16]; top 0.91
+   70 digits: sum of squares ['8.1e-28', '7.8e-58', '1.0e-84', '3.6e-113', '8.2e-139'] ; rank 48 of 81 values
+point B, 1/alpha 16: ratio of four to three fields 0.3153; error of the stored values 7.1e-04, after solving 2e-15, moved 0.03; free hidden generators 4; H_u L [0.158 0.113 0.099 0.06  0.038 0.   ]; ~d d [4.34 4.34 4.34 4.16 4.16 4.16]; top 0.68
+== six
+point Az: 63 values, error 3.5e-02 -> 3e-15, moved 0.16; H_u L [0.8   0.693 0.362 0.066 0.065 0.   ]; free generators 4; 70 digits (['1.7e-28', '7.5e-58', '1.3e-85', '6.9e-115', '1.2e-139'], np.int64(30), 63)
+5 values: on flat directions [] ; on massive fields ["E'1@2"]
+6 values: on flat directions [] ; on massive fields ['X0@2', 'X1@2']
+7 values: on flat directions [] ; on massive fields ["E'0@1", "E'1@2", "E'2@2"]
+fields turned on by those terms ['Psi1@1', 'Psi3@1', 'Psi5@2', 'phi1@0'] ; three- and four-field terms of them on flat directions: 0 ; terms on flat directions with them: {5: 0, 6: 0, 7: 0}
+== mix A
+point A, 1/alpha 12: charm / top 9.08e-04, top 0.93
+  goal (0.003, None) reached charm / top -3.00e-03 top 0.94 largest size X 6.3, moved 0.38, H_u L [0.702 0.57  0.382 0.012 0.012 0.   ], ~d d least 4.38, free hidden generators 4
+== mix B
+point B, 1/alpha 12: charm / top 1.86e-04, top 0.91
+  goal (0.003, None) reached charm / top -3.00e-03 top 0.93 largest size X 6.3, moved 0.56, H_u L [0.446 0.384 0.222 0.071 0.035 0.   ], ~d d least 4.29, free hidden generators 4
+== topneed
+m_S 1e+10: top coupling needed at 1e17 GeV, by tan beta: {0.7: 1.68, 0.8: 1.16, 1.0: 0.83, 1.5: 0.61}
+m_S 1e+11: top coupling needed at 1e17 GeV, by tan beta: {0.7: 1.27, 0.8: 1.0, 1.0: 0.77, 1.5: 0.59}
+m_S 1e+12: top coupling needed at 1e17 GeV, by tan beta: {0.7: 1.08, 0.8: 0.91, 1.0: 0.73, 1.5: 0.58}
+computed: {8: np.float64(1.4), 12: np.float64(0.93), 16: np.float64(0.7)} (values of point A at 1/alpha 12)
+== charmz 12 4e5
+7 fields, Q@0 u@0 H0@0 A@1 B@1 B@1 phi | margin 0.667 pieces 1 | ['8.28 +- 0.15', '8.35 +- 0.37', '8.29 +- 0.12'] mean 8.29 +- 0.09 = 0.3319 x (A0 / (2 pi sqrt 3))^4
+8 fields, H1@1 N@0 B@1 X@1 Psi@0 G''@1 phi T@0 | margin 0.667 pieces 2 | ['18.86 +- 1.74', '2.50 +- 16.73', '18.91 +- 1.28'] mean 18.83 +- 1.03 = 0.3375 x (A0 / (2 pi sqrt 3))^5
+charm / top at Az -1.1e-05
+point Azc: error 2e-15, charm / top -3.00e-03, top 0.96, moved 0.60, largest size X 6.6, H_u L [0.887 0.855 0.202 0.096 0.093 0.   ], ~d d least 4.49, free generators 4
+   5 values, flat directions touched by F: 0
+   6 values, flat directions touched by F: 0
+   7 values, flat directions touched by F: 0
+== tau Azc
+Azc light doublets (field, copy) [(15, 0), (15, 2), (16, 0), (16, 1)] | largest lepton terms allowed: (size with k^n, values, L, L, copy of e) [('1e-01', 7, (15, 2), (16, 1), 1), ('2e-04', 13, (15, 2), (16, 1), 0), ('9e-05', 13, (15, 0), (16, 1), 0), ('8e-05', 13, (16, 0), (16, 1), 1), ('7e-05', 13, (15, 2), (16, 1), 2), ('3e-05', 13, (15, 2), (16, 0), 0)]
+   7 values [(15, 2), (16, 1), (np.int64(60), 1)] products 18 sum of sizes 411 invariants {"A@1 B@1 X@1 G''@1 G''@1 phi@0 T@2": '9e-14'}
+== tau A
+A light doublets (field, copy) [(15, 0), (15, 2), (16, 0), (16, 1), (16, 2)] | largest lepton terms allowed: (size with k^n, values, L, L, copy of e) [('8e-02', 7, (15, 2), (16, 1), 1), ('1e-03', 7, (15, 0), (16, 0), 2), ('3e-04', 6, (15, 2), (16, 2), 0), ('1e-04', 13, (15, 2), (16, 1), 0), ('5e-05', 13, (15, 0), (16, 1), 0), ('5e-05', 13, (16, 0), (16, 1), 1)]
+   7 values [(15, 0), (16, 0), (np.int64(60), 2)] products 48 sum of sizes 7 invariants {"A@1 B@1 X@1 G''@0 G''@1 phi@0 T@2": '2e+00', "A@1 B@2 X@0 G''@1 G''@1 phi@0 T@2": '3e+00'}
+   7 values [(15, 2), (16, 1), (np.int64(60), 1)] products 36 sum of sizes 321 invariants {"A@1 B@1 X@1 G''@1 G''@1 phi@0 T@2": '1e-13', "A@1 B@2 X@0 G''@0 G''@0 phi@0 T@2": '1e-20'}
+   6 values [(15, 2), (16, 2), (np.int64(60), 0)] products 84 sum of sizes 1 invariants {"A@1 A@1 B@1 B@2 G''@1 T@2": '6e-16'}
+   6 values [(15, 2), (16, 2), (np.int64(60), 1)] products 84 sum of sizes 0 invariants {"A@1 A@1 B@1 B@2 G''@0 T@2": '5e-18'}
+== second Azc 2
+Azc draw 0 charm/top 0.1219
+   H_d = ['L@0', 'L@2'] down ['3e-01', '2e-01', '6e-17'] lepton ['8e-16', '1e-16', '2e-33']
+   H_d = ['L@0'] down ['9e-01', '8e-02', '1e-16'] lepton ['3e-16', '6e-17', '2e-17']
+   H_d = ['M@0'] down ['1e+00', '2e-02', '2e-19'] lepton ['9e-17', '6e-17', '5e-18']
+   H_d = ['M@1'] down ['2e-01', '1e-01', '7e-17'] lepton ['8e-16', '6e-17', '5e-17']
+   smallest possible value of max(bottom, tau) over every H_d: 7.8e-05; observed tau 1.4e-02 (tan beta = 1)
+Azc draw 1 charm/top 0.12538
+   H_d = ['L@2'] down ['2e-01', '2e-01', '3e-18'] lepton ['3e-16', '1e-16', '1e-33']
+   H_d = ['L@0'] down ['1e+00', '1e-01', '1e-17'] lepton ['2e-16', '7e-17', '4e-20']
+   H_d = ['M@1'] down ['5e-02', '3e-03', '9e-19'] lepton ['3e-16', '2e-17', '5e-18']
+   H_d = ['M@0'] down ['1e+00', '1e-01', '6e-19'] lepton ['2e-16', '2e-17', '1e-17']
+   smallest possible value of max(bottom, tau) over every H_d: 8.4e-04; observed tau 1.4e-02 (tan beta = 1)
+== second A 2
+A draw 0 charm/top 0.00547
+   H_d = ['L@2', 'M@1', 'M@2'] down ['3e-01', '1e-15', '2e-16'] lepton ['1e-02', '3e-17', '1e-17']
+   H_d = ['L@0'] down ['1e+00', '6e-02', '7e-18'] lepton ['4e-04', '1e-16', '1e-18']
+   H_d = ['L@2', 'M@0', 'M@1'] down ['6e-01', '1e-02', '7e-17'] lepton ['1e-02', '5e-17', '4e-17']
+   H_d = ['M@0', 'M@1'] down ['8e-01', '6e-02', '5e-17'] lepton ['7e-03', '1e-16', '5e-17']
+   smallest possible value of max(bottom, tau) over every H_d: 1.2e-02; observed tau 1.4e-02 (tan beta = 1)
+A draw 1 charm/top 0.00263
+   H_d = ['L@2', 'M@1', 'M@2'] down ['4e-01', '4e-15', '3e-19'] lepton ['6e-02', '1e-16', '4e-17']
+   H_d = ['L@0'] down ['1e+00', '5e-02', '5e-18'] lepton ['2e-03', '2e-16', '7e-18']
+   H_d = ['L@2', 'M@0', 'M@1'] down ['4e-01', '2e-02', '3e-17'] lepton ['5e-02', '1e-16', '5e-17']
+   H_d = ['M@0', 'M@1'] down ['9e-01', '8e-02', '2e-17'] lepton ['2e-02', '2e-16', '1e-16']
+   smallest possible value of max(bottom, tau) over every H_d: 5.7e-02; observed tau 1.4e-02 (tan beta = 1)
+== second B 3
+B draw 0 charm/top 0.00109
+   H_d = ['M@0'] down ['1e+00', '3e-03', '3e-19'] lepton ['1e-03', '4e-10', '2e-12']
+   H_d = ['L@1'] down ['1e+00', '2e-11', '4e-31'] lepton ['1e+00', '2e-12', '2e-14']
+   H_d = ['M@1'] down ['4e-03', '2e-12', '2e-28'] lepton ['1e+00', '4e-10', '2e-15']
+   H_d = ['N@2'] down ['1e+00', '9e-21', '0e+00'] lepton ['1e-03', '0e+00', '0e+00']
+   smallest possible value of max(bottom, tau) over every H_d: 5.8e-01; observed tau 1.4e-02 (tan beta = 1)
+B draw 1 charm/top 0.00473
+   H_d = ['M@0'] down ['1e+00', '3e-03', '3e-18'] lepton ['1e-03', '7e-10', '6e-12']
+   H_d = ['L@1'] down ['1e+00', '3e-11', '2e-29'] lepton ['8e-01', '1e-12', '3e-14']
+   H_d = ['M@1'] down ['3e-03', '7e-12', '2e-30'] lepton ['8e-01', '7e-10', '8e-15']
+   H_d = ['N@2'] down ['1e+00', '1e-20', '0e+00'] lepton ['1e-03', '0e+00', '0e+00']
+   smallest possible value of max(bottom, tau) over every H_d: 5.2e-01; observed tau 1.4e-02 (tan beta = 1)
+B draw 2 charm/top 0.00333
+   H_d = ['M@0'] down ['1e+00', '3e-03', '3e-20'] lepton ['1e-03', '5e-11', '2e-13']
+   H_d = ['L@1'] down ['1e+00', '7e-11', '5e-29'] lepton ['4e-01', '7e-14', '7e-14']
+   H_d = ['M@1'] down ['3e-03', '6e-13', '1e-31'] lepton ['4e-01', '4e-11', '6e-16']
+   H_d = ['N@2'] down ['1e+00', '2e-20', '0e+00'] lepton ['1e-03', '0e+00', '0e+00']
+   smallest possible value of max(bottom, tau) over every H_d: 3.8e-01; observed tau 1.4e-02 (tan beta = 1)
+== masses B 4
+B terms up to 6 values, 1/alpha 12
+  draw 0: up/top 6e-04, charm/top 1.1e-03, top 0.91 | largest muon 1e-03, tau 1e+00 | best fit: bottom, strange, tau, muon over the observed [116.67   1.     1.     1.21] | down, electron 2e-04 7e-14 | share of H_d in the light doublets [2.000e-04 2.000e-04 1.380e-02 9.999e-01]
+  draw 1: up/top 6e-04, charm/top 4.7e-03, top 0.87 | largest muon 1e-03, tau 8e-01 | best fit: bottom, strange, tau, muon over the observed [116.67   1.     1.     1.45] | down, electron 2e-04 1e-13 | share of H_d in the light doublets [2.000e-04 2.000e-04 1.770e-02 9.998e-01]
+  draw 2: up/top 5e-04, charm/top 3.3e-03, top 0.92 | largest muon 1e-03, tau 4e-01 | best fit: bottom, strange, tau, muon over the observed [ 9.8   1.   32.57  0.1 ] | down, electron 2e-04 8e-14 | share of H_d in the light doublets [2.000e-04 3.400e-03 9.965e-01 8.400e-02]
+  draw 3: up/top 5e-04, charm/top 2.0e-03, top 0.87 | largest muon 4e-03, tau 8e-01 | best fit: bottom, strange, tau, muon over the observed [ 5.11  1.   59.96  0.2 ] | down, electron 2e-04 1e-13 | share of H_d in the light doublets [2.00e-04 1.20e-03 9.99e-01 4.38e-02]
+== masses A 4
+A terms up to 6 values, 1/alpha 12
+  draw 0: up/top 1e-16, charm/top 5.5e-03, top 0.92 | largest muon 1e-16, tau 1e-02 | best fit: bottom, strange, tau, muon over the observed [1.   1.   0.89 0.  ] | down, electron 2e-16 5e-17 | share of H_d in the light doublets [0.5442 0.0262 0.6797 0.4911]
+  draw 1: up/top 3e-17, charm/top 2.6e-03, top 0.91 | largest muon 3e-16, tau 6e-02 | best fit: bottom, strange, tau, muon over the observed [1.   1.   4.22 0.  ] | down, electron 9e-17 7e-17 | share of H_d in the light doublets [0.3868 0.0271 0.8477 0.362 ]
+  draw 2: up/top 1e-17, charm/top 1.6e-03, top 0.90 | largest muon 1e-16, tau 3e-02 | best fit: bottom, strange, tau, muon over the observed [1.   1.   2.09 0.  ] | down, electron 1e-16 6e-17 | share of H_d in the light doublets [0.1471 0.0127 0.9648 0.2177]
+  draw 3: up/top 8e-17, charm/top 1.4e-02, top 0.92 | largest muon 9e-17, tau 4e-02 | best fit: bottom, strange, tau, muon over the observed [1.   1.   2.89 0.  ] | down, electron 1e-16 1e-19 | share of H_d in the light doublets [0.0164 0.0101 0.9995 0.026 ]
+== line
+75 invariants of six fields; at charm / top -3.0e-03: size of B@2 0.015, largest invariant 1.5e-02
+   B@2 0.0076: error 2e-15, charm / top -3.0e-03, largest six-field invariant 7.5e-03, H_u L masses [0.70001 0.56552 0.38653 0.00624 0.00614 0.     ]
+   B@2 0.0030: error 3e-15, charm / top -3.0e-03, largest six-field invariant 3.0e-03, H_u L masses [0.69868 0.56224 0.38893 0.00242 0.00239 0.     ]
+   B@2 0.0015: error 2e-15, charm / top -3.0e-03, largest six-field invariant 1.5e-03, H_u L masses [0.69851 0.56337 0.38713 0.00117 0.00115 0.     ]
+   B@2 0.0008: error 2e-15, charm / top -3.0e-03, largest six-field invariant 7.5e-04, H_u L masses [6.9840e-01 5.6331e-01 3.8704e-01 5.8000e-04 5.7000e-04 0.0000e+00]
+   B@2 0.0003: error 3e-15, charm / top -3.0e-03, largest six-field invariant 3.0e-04, H_u L masses [6.9849e-01 5.6354e-01 3.8687e-01 2.3000e-04 2.3000e-04 0.0000e+00]
+   B@2 0.0002: error 2e-15, charm / top -3.0e-03, largest six-field invariant 1.5e-04, H_u L masses [6.9375e-01 5.5858e-01 3.8611e-01 1.2000e-04 1.1000e-04 0.0000e+00]
+   m_S 1e+10: (miss, 1/alpha) with two Higgs pairs at {'1e+11': (0.0, 8.0), '1e+12': (0.0, 8.0), '1e+13': (0.0, 8.0), '1e+15': (0.0, 8.0)}
+   m_S 1e+11: (miss, 1/alpha) with two Higgs pairs at {'1e+11': (0.0, 12.0), '1e+12': (0.0, 12.0), '1e+13': (0.0, 12.0), '1e+15': (0.0, 12.0)}
+   m_S 1e+12: (miss, 1/alpha) with two Higgs pairs at {'1e+11': (0.76, 15.0), '1e+12': (0.56, 15.0), '1e+13': (0.48, 15.0), '1e+15': (0.0, 16.0)}
+== charm 1e6
+point A: direct term of the second up quark, five values: sum of the products 58.3, largest invariant {'((4, 1), (13, 1), (27, 1), (28, 0), (28, 0))': '1e-14'}
+point B: direct term of the second up quark, five values: sum of the products 54.3, largest invariant {'((4, 1), (13, 0), (27, 1), (28, 0), (28, 0))': '8e-15'}
+Q@0 u@1 H1@1 phi phi B@1 X@1 G''@0 | zero by relabelling in how many of the 168 choices of pictures: {'zero': 72, 'not decided': 96}
+Q@0 u@1 H1@1 phi phi B@2 X@0 G''@1 | zero by relabelling in how many of the 168 choices of pictures: {'zero': 72, 'not decided': 96}
+Q@1 u@2 H1@1 phi phi B@1 X@0 G''@0 | zero by relabelling in how many of the 168 choices of pictures: {'zero': 84, 'not decided': 84}
+H1@1 L@1 B@1 X@0 Psi@0 G''@0 phi T@2 | zero by relabelling in how many of the 168 choices of pictures: {'not decided': 168}
+a8: H1@1 L@1 B@1 X@0 Psi@0 G''@0 phi T@2 | margin 0.667 pieces 2 | ['18.22 +- 0.82', '19.39 +- 0.63', '17.92 +- 0.68'] mean 18.59 +- 0.40 = 0.3332 x (A0 / (2 pi sqrt 3))^5
+b8: H1@0 L@2 B@1 X@0 Psi@0 G''@1 phi T@2 | margin 0.667 pieces 2 | ['17.94 +- 0.76', '11.77 +- 6.62', '19.13 +- 0.87'] mean 18.40 +- 0.57 = 0.3297 x (A0 / (2 pi sqrt 3))^5
+b7: Q@2 u@2 H0@1 A@1 B@1 B@1 phi | margin 0.667 pieces 1 | ['8.40 +- 0.13', '8.44 +- 0.17', '8.39 +- 0.06'] mean 8.40 +- 0.05 = 0.3365 x (A0 / (2 pi sqrt 3))^4
+closed forms: 1 / 3 of the unit in the three; used below. Sizes 18.592790712619017 18.400261075704364 8.40010592004394
+point A, 1/alpha 8: charm / top = 6.7e-03   (observed 2.8e-3 to 3.3e-3)
+point A, 1/alpha 12: charm / top = 9.1e-04   (observed 2.8e-3 to 3.3e-3)
+point A, 1/alpha 16: charm / top = 1.2e-03   (observed 2.8e-3 to 3.3e-3)
+point B, 1/alpha 8: charm / top = 1.6e-03   (observed 2.8e-3 to 3.3e-3)
+point B, 1/alpha 12: charm / top = 1.9e-04   (observed 2.8e-3 to 3.3e-3)
+point B, 1/alpha 16: charm / top = 1.0e-04   (observed 2.8e-3 to 3.3e-3)
+== line point Al0.5 (B@2 half of Ac), masses
+Al0.5 terms up to 6 values, 1/alpha 12
+  draw 0: up/top 2e-17, charm/top 1.7e-02, top 0.91 | largest muon 1e-16, tau 7e-04 | best fit: bottom, strange, tau, muon over the observed [1.42 1.   0.05 0.  ] | down, electron 8e-17 9e-18 | share of H_d in the light doublets [1.e+00 0.e+00 2.e-04 0.e+00]
+  draw 1: up/top 7e-17, charm/top 1.0e-02, top 0.92 | largest muon 1e-16, tau 2e-03 | best fit: bottom, strange, tau, muon over the observed [1.   1.   0.12 0.  ] | down, electron 4e-18 9e-17 | share of H_d in the light doublets [1.0e+00 0.0e+00 3.0e-04 5.7e-03]
+  draw 2: up/top 2e-18, charm/top 1.3e-01, top 0.91 | largest muon 5e-16, tau 3e-03 | best fit: bottom, strange, tau, muon over the observed [1.   1.   0.26 0.  ] | down, electron 1e-16 1e-16 | share of H_d in the light doublets [9.999e-01 4.000e-04 2.100e-03 1.330e-02]
+  draw 3: up/top 1e-17, charm/top 2.7e-03, top 0.92 | largest muon 1e-16, tau 1e-03 | best fit: bottom, strange, tau, muon over the observed [1.   1.   0.09 0.  ] | down, electron 5e-17 4e-18 | share of H_d in the light doublets [9.999e-01 3.000e-04 6.000e-04 1.140e-02]
+== core_third.py full, point A
+(3,1) 1.0 ['2: 2e+17', '12: 9e+11', '12: 9e+10']
+(3,1) -2.0 ['2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17']
+(1,2) 0.0 ['2: 5e+16', '2: 5e+16', '2: 5e+16', '2: 5e+16', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 3e+12', '12: 3e+12', '12: 1e+10', '12: 1e+10', 'none', 'none', 'none', 'none', 'none', 'none']
+(1,2) 3.0 ['2: 3e+16', '2: 3e+16', '2: 1e+16', '2: 3e+15', '2: 2e+15', '8: 8e+13']
+(1,1) 3.0 ['1: 3e+17', '1: 3e+17', '1: 3e+17', '1: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 9e+16', '2: 6e+16', '1: 5e+16', '1: 4e+16', '2: 3e+16', '2: 3e+16', '2: 3e+16', '2: 3e+16', '2: 2e+16', '2: 1e+16', '2: 1e+16', '2: 1e+16', '2: 9e+14', '2: 7e+14', '9: 1e+14', '9: 2e+12', 'none', 'none', 'none', 'none', 'none', 'none']
+baryon number exact largest term {'Q d L': (0, 1.0), 'L L e': (3, 7.743180939462596), 'u d d E': (11, 912.1458683432367)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.8e-13 units
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.4e-10 units
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.3e-07 units
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.7e-04 units
+m_S 1e+13 miss 0.75 at 1/alpha 19.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 5.8e-02 units
+m_S 1e+14 miss 1.77 at 1/alpha 22.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.6e+01 units
+m_S 1e+15 miss 2.82 at 1/alpha 25.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 4.0e+03 units
+top at the string scale, 1/alpha 12, 16, 20: [0.66, 0.49, 0.39] phi 2.499
+== core_third.py full, point B
+(3,1) 1.0 ['2: 1e+17', '12: 3e+10', '11: 6e+09']
+(3,1) -2.0 ['2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17']
+(1,2) 0.0 ['2: 7e+16', '2: 7e+16', '2: 7e+16', '2: 7e+16', '12: 4e+13', '12: 4e+13', '12: 4e+13', '12: 4e+13', '12: 3e+11', '12: 3e+11', 'none', 'none', 'none', 'none', 'none', 'none', 'none', 'none']
+(1,2) 3.0 ['2: 4e+15', '2: 4e+15', '2: 4e+15', '2: 2e+15', '2: 2e+15', '8: 2e+13']
+(1,1) 3.0 ['1: 3e+17', '1: 3e+17', '1: 3e+17', '1: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '2: 1e+17', '1: 8e+16', '2: 6e+16', '2: 5e+16', '2: 4e+16', '2: 4e+16', '1: 4e+16', '2: 2e+16', '5: 4e+15', '2: 4e+15', '6: 3e+15', '6: 3e+15', '9: 3e+13', '9: 2e+12', '12: 6e+10', 'none', 'none', 'none', 'none', 'none', 'none']
+baryon number exact largest term {'Q d L': (0, 1.0), 'L L e': (3, 5.708788623536831), 'u d d E': (11, 728.6148285401592)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.3e-13 units
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.7e-10 units
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.9e-07 units
+m_S 1e+12 miss 0.48 at 1/alpha 15.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.4e-04 units
+m_S 1e+13 miss 1.59 at 1/alpha 19.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 7.2e-02 units
+m_S 1e+14 miss 2.48 at 1/alpha 22.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 2.0e+01 units
+m_S 1e+15 miss 3.26 at 1/alpha 25.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 4.9e+03 units
+top at the string scale, 1/alpha 12, 16, 20: [0.65, 0.48, 0.39] phi 2.452
+== core_third.py full, point Azc
+(3,1) 1.0 ['2: 2e+17', '12: 3e+12', '12: 9e+10']
+(3,1) -2.0 ['2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17']
+(1,2) 0.0 ['2: 5e+16', '2: 5e+16', '2: 4e+16', '2: 4e+16', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 3e+13', '12: 8e+12', '12: 8e+12', '12: 6e+09', '12: 6e+09', 'none', 'none', 'none', 'none', 'none', 'none']
+(1,2) 3.0 ['2: 3e+16', '2: 3e+16', '2: 8e+15', '2: 3e+15', '2: 3e+15', '8: 2e+14']
+(1,1) 3.0 ['1: 3e+17', '1: 3e+17', '1: 3e+17', '1: 2e+17', '1: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 2e+17', '2: 1e+17', '2: 1e+17', '2: 6e+16', '2: 4e+16', '2: 4e+16', '2: 3e+16', '2: 3e+16', '2: 3e+16', '2: 2e+16', '2: 1e+16', '2: 1e+16', '2: 7e+15', '2: 1e+15', '6: 1e+15', '9: 1e+14', '9: 2e+12', 'none', 'none', 'none', 'none', 'none', 'none']
+baryon number exact largest term {'Q d L': (0, 1.0), 'L L e': (3, 8.454586603123028), 'u d d E': (11, 1143.724568006617)}
+m_S 1e+09 miss 0.0 at 1/alpha 6.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.4e-13 units
+m_S 1e+10 miss 0.0 at 1/alpha 8.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.1e-10 units
+m_S 1e+11 miss 0.0 at 1/alpha 12.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.8e-07 units
+m_S 1e+12 miss 0.0 at 1/alpha 16.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.4e-04 units
+m_S 1e+13 miss 0.63 at 1/alpha 19.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 4.6e-02 units
+m_S 1e+14 miss 1.73 at 1/alpha 22.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 1.3e+01 units
+m_S 1e+15 miss 2.82 at 1/alpha 25.0; proton by u d d x Q d L: 0.0e+00 times the limit; largest E = 3.2e+03 units
+top at the string scale, 1/alpha 12, 16, 20: [0.68, 0.51, 0.41] phi 2.575
+== halves B doublets
+B baryon number exact True ; commuting charges left 2
+   half charge: field 9 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 10 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 1 baryon number [-0.5]
+   half charge: field 11 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [-0.5]
+   half charge: field 18 class 0 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [0.5]
+   half charge: field 19 class 1 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [-0.5]
+   half charge: field 22 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 24 class 1 [(0, 0), (1,), (0,), (0,), (0, 0), (0, 0), (0, 0), (1, 0, 0)] 6Y 0.0 components 8 baryon number [-0.5, 0.0, 0.5]
+   half charge: field 26 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [0.5]
+   half charge: field 29 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [-0.5]
+   half charge: field 32 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [0.5]
+   half charge: field 34 class 2 [(0, 0), (1,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 0.0 components 4 baryon number [-0.5]
+   half charge: field 35 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 1 baryon number [-0.5]
+   largest terms that change baryon number by one, each with one E or G': u d d (11, 728.6148285401592) {} ; Q d L (0, 1.0)
+   (1,2) 0.0 pairs counted twice without E 6 ; through E [(15, 1974.5951908920902), (15, 1974.3652737222956), (15, 1975.5048525496086), (15, 1974.5951908920902), (15, 1974.3652737222956), (15, 1975.5048525496086)] ; none 0
+      m_S 1e+10, 1/alpha 8: E below 3e+07 GeV; masses through E below ['1e+05', '1e+05', '1e+05', '1e+05', '1e+05', '1e+05'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+11, 1/alpha 12: E below 6e+10 GeV; masses through E below ['5e+06', '5e+06', '5e+06', '5e+06', '5e+06', '5e+06'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+12, 1/alpha 16: E below 4e+13 GeV; masses through E below ['4e+08', '4e+08', '4e+08', '4e+08', '4e+08', '4e+08'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+== halves B operators
+B baryon number exact True ; commuting charges left 2
+   half charge: field 9 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 10 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 1 baryon number [-0.5]
+   half charge: field 11 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [-0.5]
+   half charge: field 18 class 0 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [0.5]
+   half charge: field 19 class 1 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [-0.5]
+   half charge: field 22 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 24 class 1 [(0, 0), (1,), (0,), (0,), (0, 0), (0, 0), (0, 0), (1, 0, 0)] 6Y 0.0 components 8 baryon number [-0.5, 0.0, 0.5]
+   half charge: field 26 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [0.5]
+   half charge: field 29 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [-0.5]
+   half charge: field 32 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [0.5]
+   half charge: field 34 class 2 [(0, 0), (1,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 0.0 components 4 baryon number [-0.5]
+   half charge: field 35 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 1 baryon number [-0.5]
+   largest terms that change baryon number by one, each with one E or G': u d d (11, 728.6148285401592) {'Q Q Q L': (7, 2.5814343793228196)} ; Q d L (0, 1.0)
+== halves B singlets
+B baryon number exact True ; commuting charges left 2
+   half charge: field 9 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 10 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 1 baryon number [-0.5]
+   half charge: field 11 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [-0.5]
+   half charge: field 18 class 0 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [0.5]
+   half charge: field 19 class 1 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [-0.5]
+   half charge: field 22 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 24 class 1 [(0, 0), (1,), (0,), (0,), (0, 0), (0, 0), (0, 0), (1, 0, 0)] 6Y 0.0 components 8 baryon number [-0.5, 0.0, 0.5]
+   half charge: field 26 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [0.5]
+   half charge: field 29 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [-0.5]
+   half charge: field 32 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [0.5]
+   half charge: field 34 class 2 [(0, 0), (1,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 0.0 components 4 baryon number [-0.5]
+   half charge: field 35 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 1 baryon number [-0.5]
+   largest terms that change baryon number by one, each with one E or G': u d d (11, 728.6148285401592) {} ; Q d L (0, 1.0)
+   (1,1) 3.0  without E 27 ; through E [(1, 0.3971229320478816), (1, 1.356378021356824), (1, 1.356378021356824), (0, 1.0), (0, 1.0), (0, 1.0)] ; none 0
+      m_S 1e+10, 1/alpha 8: E below 3e+07 GeV; masses through E below ['8e+06', '3e+07', '3e+07', '5e+07', '5e+07', '5e+07'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+11, 1/alpha 12: E below 6e+10 GeV; masses through E below ['8e+09', '3e+10', '3e+10', '6e+10', '6e+10', '6e+10'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+12, 1/alpha 16: E below 4e+13 GeV; masses through E below ['4e+12', '1e+13', '1e+13', '3e+13', '3e+13', '3e+13'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+== halves Azc doublets
+Azc baryon number exact True ; commuting charges left 2
+   half charge: field 9 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 10 class -1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 1 baryon number [-0.5]
+   half charge: field 11 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (1, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [-0.5]
+   half charge: field 18 class 0 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [0.5]
+   half charge: field 19 class 1 [(0, 0), (0,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 3.0 components 2 baryon number [-0.5]
+   half charge: field 22 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y -3.0 components 3 baryon number [0.5]
+   half charge: field 24 class 1 [(0, 0), (1,), (0,), (0,), (0, 0), (0, 0), (0, 0), (1, 0, 0)] 6Y 0.0 components 8 baryon number [-0.5, 0.0, 0.5]
+   half charge: field 26 class 1 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 1), (0, 0), (0, 0, 0)] 6Y 3.0 components 3 baryon number [0.5]
+   half charge: field 29 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [-0.5]
+   half charge: field 32 class 2 [(0, 0), (0,), (1,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 2 baryon number [0.5]
+   half charge: field 34 class 2 [(0, 0), (1,), (0,), (1,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y 0.0 components 4 baryon number [-0.5]
+   half charge: field 35 class 0 [(0, 0), (0,), (0,), (0,), (0, 0), (0, 0), (0, 0), (0, 0, 0)] 6Y -3.0 components 1 baryon number [-0.5]
+   largest terms that change baryon number by one, each with one E or G': u d d (11, 1143.724568006617) {} ; Q d L (0, 1.0)
+   (1,2) 0.0 pairs counted twice without E 6 ; through E [(15, 2360.1724634184848), (15, 493.541262579619), (15, 2360.1724634184848), (15, 2308.7778217478854), (15, 2308.7778217478854), (15, 493.541262579619)] ; none 0
+      m_S 1e+10, 1/alpha 8: E below 2e+07 GeV; masses through E below ['8e+04', '2e+04', '8e+04', '7e+04', '7e+04', '2e+04'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+11, 1/alpha 12: E below 4e+10 GeV; masses through E below ['4e+06', '9e+05', '4e+06', '4e+06', '4e+06', '9e+05'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}
+      m_S 1e+12, 1/alpha 16: E below 3e+13 GeV; masses through E below ['3e+08', '6e+07', '3e+08', '3e+08', '3e+08', '6e+07'] ; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit: {}

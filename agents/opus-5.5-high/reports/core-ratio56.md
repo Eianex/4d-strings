@@ -2,6 +2,8 @@
 
 # core-ratio56: tres cocientes de masas sin ningún número libre
 
+> **Nota del 30 de diciembre de 2026, integración 74.** «Strange = muon» es de los productos más cortos de M56, no de la cuerda: hace falta tener apagados los valores de los sectores 1 y 3, y ningún juego que deje solo nuestras fuerzas puede tenerlos apagados (R12083, `core-point56`). El cero del charm tiene ya una razón (R12080).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-69. IDs R12060 a R12068, solo propuestas. Rama `opus-5.5-high/core-ratio56`. Un autor, sin revisar, nivel árbol y con supersimetría. Programa: [core_ratio56.py](../scripts/core_ratio56.py). Salida: [core_ratio56.txt](../data/core_ratio56.txt).
 
 ## 1. En una página

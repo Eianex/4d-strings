@@ -9207,3 +9207,102 @@ def test_r12580_r12947_stored_data_of_integration_78() -> None:
     assert 0.694 * 0.227 < 0.3 * 0.699 * 0.863
     assert abs(0.699 * 0.863 + 0.694 * 0.227 - 0.76) < 0.01
     assert abs(0.699 * 0.863 - 0.694 * 0.227 - 0.45) < 0.01
+
+
+def test_r12900_r13008_stored_data_of_integration_79() -> None:
+    """Integration 79: the sentence of the law, places, and M1 with one tuned Higgs pair."""
+    from itertools import product
+    from math import factorial
+    from pathlib import Path
+
+    import sympy as sp
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    tri = [(1, 0), (0, 1), (-1, -1)]
+    colour = {1: [(0, 0)], 3: tri, -3: [(-a, -b) for a, b in tri]}
+    colour[6] = [
+        (a[0] + b[0], a[1] + b[1]) for i, a in enumerate(tri) for b in tri[i:]
+    ]
+    colour[-6] = [(-a, -b) for a, b in colour[6]]
+    c1, c2, w, x, q, p1 = Fr(2, 3), Fr(5, 7), Fr(3, 5), Fr(4, 3), Fr(7, 2), Fr(9, 11)
+    t = c1**2 + c2**2 + (c1 + c2) ** 2  # tr C^2 of the triplet
+
+    def total(pieces, power, faces=w):
+        """sum of weight**power over (colour, weak faces, charge) with multiplicity"""
+        out = Fr(0)
+        for n, col, two, charge in pieces:
+            for (a, b), s in product(colour[col], (1, -1) if two else (0,)):
+                out += n * (a * c1 + b * c2 + s * faces + charge) ** power
+        return out
+
+    def ten_form(pieces):
+        """ch_5 - p1 ch_3 / 24; the ch_1 term must vanish by itself"""
+        assert total(pieces, 1) == 0
+        return total(pieces, 5) / factorial(5) - p1 * total(pieces, 3) / 144
+
+    # R12989: 24 pieces, colour and two charges, no weak force
+    a, b = q + x / 2, -q + x / 2
+    world = [(1, c, 0, z) for c in (3, -3) for z in (a, b)] + [(6, 1, 0, -a), (6, 1, 0, -b)]
+    assert sum(n * len(colour[c]) for n, c, _, _ in world) == 24
+    assert ten_form(world) == (t + x**2 + 12 * q**2 - p1) * t * x / 24
+    one = [(1, 3, 0, x), (1, -3, 0, x), (6, 1, 0, -x)]
+    assert ten_form(one) == (t + 4 * x**2 - p1) * t * x / 24
+    # R13003: the sextet world cancels whole
+    sextets = [(7, 3, 1, 0), (14, -3, 0, 0), (1, -6, 1, 0), (2, 6, 0, 0)]
+    assert ten_form(sextets) == 0 and total(sextets, 3) == 0
+    c3 = [sum(((a * c1 + b * c2) ** 3 for a, b in colour[n]), Fr(0)) for n in (3, 6)]
+    assert c3[1] == 7 * c3[0] != 0
+    # R12990, R13002: quark doublet against two antitriplets without weak force
+    family = [(1, 3, 1, 0), (2, -3, 0, 0)]
+    assert total(family, 3) == 0
+    assert ten_form(family) == c3[0] * 2 * w**2 / 12 != 0
+
+    # R12982, R12983: 12 and 15 pieces in D = 4, for any mixture of the two charges
+    half, third = Fr(1, 2), Fr(1, 3)
+    twelve = [(3, 1, (1, half)), (3, -1, (-1, half)), (3, 1, (-1, -half)), (3, -1, (1, -half))]
+    fifteen = [
+        (3, 1, (2 * third, half)),
+        (3, -1, (-2 * third, 0)),
+        (3, 1, (-third, -half)),
+        (3, -1, (third, 0)),
+        (1, 0, (-1, -half)),
+        (1, 0, (1, 0)),
+        (1, 0, (0, half)),
+    ]
+    for pieces, size in ((twelve, 12), (fifteen, 15)):
+        assert sum(n for n, _, _ in pieces) == size
+        for m1, m2 in ((1, 0), (0, 1), (2, 3), (-5, 7)):
+            z = [(n, abs(c), m1 * v[0] + m2 * v[1]) for n, c, v in pieces]
+            assert sum(n * y for n, _, y in z) == sum(n * y**3 for n, _, y in z) == 0
+            assert sum(c * y for _, c, y in z) == 0
+
+    # R12963, R12965
+    Y, s = sp.symbols("q t")
+    u, d, lep, e = -Y + s, -Y - s, -3 * Y, 6 * Y
+    cubic = 6 * Y**3 + 3 * u**3 + 3 * d**3 + 2 * lep**3 + e**3
+    assert sp.expand(cubic - 18 * Y * (3 * Y - s) * (3 * Y + s)) == 0
+    six = Fr(1, 6)
+    assert [six + half, six - half, -3 * six - half] == [2 * third, -third, -1]
+    # R12967: weak doublets, three per quark multiplet
+    assert (3 * 3, 3 * 1) == (9, 3)
+
+    # R12901, R12902, R12905 to R12911: stored tables, and D and the ranks from the charges
+    m1 = json.loads((data / "core_fair1.json").read_text())
+    counts = [m1["classes"][k] for k in ("sets", "old_pass", "cases", "all_masses", "with_parity")]
+    assert counts == [80, 0, 7950, 4741, 1636]
+    fields = json.loads((data / "a2cubed_551D40AD725A_fields.json").read_text())["fields"]
+    trace = [sum(f["charge"][k] for f in fields) for k in range(len(fields[0]["charge"]))]
+    for tag in "AB":
+        z = m1[tag]
+        on = [fields[i]["charge"] for i in z["raw"]]
+        size = [sp.exp(2 * sp.Float(r, 40)) for r, _ in z["log values"]]
+        assert len(on) == len(size) == 37 and z["hidden generators broken"] == 14 + 8
+        fi = [Fr(v) / 432 for v in trace]
+        for k, v in enumerate(fi):
+            lhs = sum(float(n) * c[k] for n, c in zip(size, on, strict=True)) / 432
+            assert abs(lhs + float(v) / (48 * 3.141592653589793**2)) < 1e-12
+        assert sp.Matrix(on).rank() == 14
+    assert m1["A"]["orders"] == {"up": [0, 3, 7], "down": [2, 6, 11], "leptons": [4, 7, 10]}
+    miss = [m1["A"][f"forces m_S {m}"]["factor 3"] for m in ("1e+07", "1e+09", "5e+09")]
+    assert min(r[0] for r in miss) == 2.0 and max(r[1] for r in miss) == 2.29
+    assert (min(m1["A"]["proton_least_mS"]), max(m1["A"]["proton_least_mS"])) == (1.3e9, 4.2e9)

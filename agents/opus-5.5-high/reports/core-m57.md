@@ -67,7 +67,7 @@ Las tres clases de punto fijo pesan distinto. Con el tercio solo, dos dan cero y
 **La parte del toro** *(numérico)*.
 
 1. Sin girar, el campo es una línea de Wilson continua, salvo una rotación. Su masa² es la curvatura de la energía al moverla.
-2. Se divide por tres, porque solo son 4 de 36 maneras en vez de 4 de 12.
+2. Se divide por tres: la operación completa tiene orden 6, y la del toro sin girar, orden 2.
 3. **El signo, a mano.** Con el toro grande manda la materia sin masa de D = 10. Los bosones pesan 28 y los fermiones 16 + 16 + 32 = 64. Ganan los fermiones: 8 × (28 − 64) = −288. El programa da −288 para los tres tipos de campo.
 4. A tamaño fijo, esta parte cae como 1/L² cuando el plano crece. Por eso el +2 acaba ganando.
 

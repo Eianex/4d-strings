@@ -9246,13 +9246,13 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 | 3 | 8,8 | 12,3 | 1,5 |
 
 - Desde 3 veces (X ≈ 12) un valor más ya no hace menor un término, y la cuenta por campos deja de valer (R12447; tamaño a mano).
-- Con el dilatón solo y a un lazo, el signo depende de nueve acoplos entre campos girados: puede sujetar o soltar (R12448, abierto). La dirección sería un segmento, no un círculo (R12450, a mano).
+- Con el dilatón solo y a un lazo, el signo depende de nueve acoplos entre campos girados: puede sujetar o soltar (R12448; decidido bajo esa hipótesis en la sección 501: hacia dentro). La dirección sería un segmento, no un círculo (R12450, a mano).
 - M60: cada uno de sus tres planos tiene 32 campos con carga y dos tríos a nivel 1 (R12368). El trío S′ · S · V está encendido en A, en B y también en Azc (0,49, 0,49 y 0,52, leído de los datos al integrar): tamaño libre hasta cinco campos en A y B (R12449), D = 6, 20 = 26 − 6 (R12369).
 - «Puede abrirse» no es «se abre», y la cuerda D = 5 no está construida. **«Seis direcciones pequeñas» sigue impuesto (R12371), también en el punto de trabajo (R12451).**
 
 ## 496. Un punto de M56 con todo a la vez (R12080 a R12092)
 
-`core_point56.py`. **En revisión (`core-check70`).** 28 valores.
+`core_point56.py`. 28 valores. **Revisado en la sección 502: el vacío se confirma; las tres fuerzas no se juntan con las masas del punto.**
 
 - D = 0 con el grupo oculto entero (2 · 10⁻¹⁴); F = 0 hasta cuatro campos (2 · 10⁻¹⁵) con coeficientes exactos; ningún término suelto a seis. Abierto a siete.
 - Parejas sobrantes con masa, la menor 1,8 · 10¹⁴ GeV; fuerzas a 0,0 con m_S = 10⁷, 10⁸ y 10⁹ GeV; protón, m_S ≥ 2,1 · 10⁶ GeV.
@@ -9273,9 +9273,84 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Seis dobletes de carga ±1/2 por debajo de ~4 · 10⁶ GeV con m_S = 10¹¹ GeV: el protón limita al campo que les da masa.
 - Se dice de dos puntos y sus vecinos, no de la cuerda.
 
+## 498. El 4 no pide campos internos libres (R12520 a R12525)
+
+`core_free.py`. A acoplo débil.
+
+- Entre D = 3 y 10, con un interior unitario de espectro discreto, un solo lado con compañeros y el quark observado, solo queda D = 4 (R12520). Signos de espín (D − 2)/2: 4, 3, 2 y 1 en D = 10, 8, 6 y 4; con un número impar la antipartícula cambia de mano. D = 8 cae por tr C³ · tr W². Ya contenido en R8300 y R8340.
+- **CORRECCIÓN a R12282, R11821 y §482:** «campos derechos internos libres» no es hipótesis de D = 4. Sí lo es de «las seis giran», 48 de 192, los 132 tamaños y la energía por dirección (R12523).
+- Para cualquier interior: con materia con mano, ninguna fuerza sale del lado del espín (R12521; Dixon, Kaplunovsky y Vafa, enunciado en D = 4).
+- D = 8 a niveles cualesquiera: tripletes netos por doblete, 12 k₃/k₂ (R12522). A igual nivel, 12.
+- Enrollar sin más desde 10, 8 o 6 da 4 + 4, 2 + 2 o 1 + 1 manos (R12525): la mano nace de algo especial del interior.
+
+| impuesto | observado | deducido |
+|---|---|---|
+| cuerda cerrada a acoplo débil, un lado con compañeros | Q zurdo siente la débil, el antiquark zurdo no | D ≤ 10 |
+| espacio plano, vacío y de acoplo constante | el color no tiene mano neta | D = 4 |
+| interior normal, de energías discretas | nada más con color y débil la tiene | toda fuerza sale del lado de las cargas |
+| dos direcciones grandes, seis no | | |
+
+## 499. Ninguna de las cuatro cuerdas sujeta sus seis direcciones (R12480 a R12491)
+
+`core_hold.py`. Una clase de campos cada vez, supersimetría exacta, sobre R8501.
+
+- Un trío contra un plano de nivel n pide a² − ab + b² = n(c² − cd + d²): con n = 1 hay solución, con n = 2 no; con dos tríos, 1 + 1 = 2 · 1.
+- **M51:** 3 de 17 clases tienen conjuntos de carga cero (R12480). Dos tríos, (229, 237, 263) o (232, 235, 259) con uno del 231, abren D = 6 (R12481); hay puntos con D = 0, 12 generadores y ningún término en F hasta seis campos (R12482). **CORRECCIÓN a `core-sizes`:** no es la más rígida. **ALCANCE de R11144:** solo el entorno mirado. En P queda abierto (R12483).
+- **M1:** **CORRECCIÓN a `origin-6`:** hipercarga 6 q·G·y; 131 neutros, no 43 (R12484). 4 de 59 clases. Los tríos (140, 142, 143) y (186, 187, 189), nivel e índice 1, abren D = 6: rango 18 − 2 = 16 = 20 − 4 (R12485). El segundo está encendido en el vacío de 35 valores y crece de (0,007; 4,0; 0,07) a (1,5; 9,0; 4,2) antes de que manden los términos sorteados (R12487).
+- Veredicto: «dos grandes, seis no» no elige cuerda (R12489, R12491). No hay teorema de que siempre exista salida (R12490).
+
+## 500. Un techo para las seis (R12540 a R12551)
+
+`core_room.py`. Argumento conocido (Kaplunovsky, 1985).
+
+- k g₄² = 4κ₄²/α′ y 1/α = k v/(N g²); G = α α′/8, sin volumen (R12540, R12541).
+- Con g ≤ 1 caben 1/α celdas (2π)⁶α′³: 12 a 50. Una dirección de un cociente de orden 6, de 100 a 300 longitudes; con g ≤ 1/2, cuatro veces menos volumen (R12542, orden de magnitud).
+- **Techo, no freno:** en una dirección plana a dilatón 4D fijo, 1/α no cambia y g crece (R12543). Cae a acoplo fuerte y con fuerzas de nivel 0 (R12544).
+- Un plano con pendiente r: r > 0 da otro techo sin pedir g ≤ 1 (R12545); r < 0 lo puede quitar (R12546).
+- M56: g de 1/2 a 1 a 28–530 veces el tamaño simétrico, lejos del 1,5 donde vale la cuenta (R12548). M60: de 3 a 13 por dirección (R12549).
+
+## 501. El par 289 + 297 con la supersimetría rota (R12500 a R12509)
+
+`core_push.py`. **Condicional:** solo el dilatón, a energía cero; no se conoce ese vacío (R11988).
+
+- Los 310 campos son 310 exponenciales distintas: los 174 acoplos de tres campos valen g (R12501), los nueve incluidos (R12502).
+- Masa² media del par en el punto de 28 valores: +0,70, +0,71 y +0,74 con 1/α = 15, 19 y 25: hacia dentro (R12505). Con todo apagado, −1,3 a −0,5, y se para a un tamaño de 1,005 (R12503, R12504). **CORRECCIÓN a R12448 y §495.**
+- m² = 1 − 3cs/2 − (1 − c)B, con B = 0,29: el signo cambia si más de 0,59 de la rotura viene de los planos de 1/6 (R12506). También lo cambiarían parejas unas 7 veces más ligeras.
+- R12326 queda decidido bajo sus hipótesis: +0,16 a +0,42 (R12508). No se han mirado las otras 14 direcciones libres.
+
+## 502. El punto de 28 valores de M56, segundo programa (R12400 a R12410)
+
+`core_check70.py`, `core_check70_lattice.py`, `core_check70_zero.py`. Misma línea, otro código.
+
+- **Confirmado:** D = 0 a 3 · 10⁻¹⁴, F = 0 hasta cuatro campos (R12400, R12401); quedan nuestras 12, SO(8) y un U(1) que solo llevan 88 campos de media carga y seis neutros.
+- **CORRECCIÓN a R12088 y §496:** las tres fuerzas no se juntan (R12407).
+
+| m_S | masas del punto | margen 3 | margen 10 | margen 100 | libres hasta m_S |
+|---|---|---|---|---|---|
+| 10⁷ GeV | 5,6 | 4,4 | 3,2 | 1,7 | 0,0 |
+| 10⁸ GeV | 5,5 | 4,3 | 3,3 | 1,8 | 0,0 |
+| 10⁹ GeV | 5,5 | 4,4 | 3,1 | 1,6 | 0,1 |
+
+- La última columna ajustaría también una fuerza fuerte de 0,12 a 0,58 (R12408). La misma duda alcanza a R11804, R12086, R12133 y R12272, sin rehacer.
+- 37 de 41 parejas con masa hasta ocho valores; dos sueltas y dos dobletes de media carga, sin comprobar (R12405). La menor rondaría 10¹² GeV, no 1,8 · 10¹⁴ (heurístico).
+- Las dos reglas de ceros quedan demostradas (R12402, R12403). Ceros sin explicar: 1445, no 496 (R12404).
+- Charm/top en el punto: 0,55 (0,3 a 0,8), no 0,45. H_u ligero: campo 100, con 220 · 140 · 110 y 221 · 141 · 110 iguales, luego dos ups iguales a primer orden (R12409). Moviendo el 110, charm/top de 0,04 a 0,19 (R12410); 0,003 no se ha alcanzado.
+- Q Q Q L: 0,011, no 0,007.
+
+## 503. Neutrinos de M56, M60 y M1 (R12460 a R12471)
+
+`core_neutral.py`. Solo estructura, sin ajuste.
+
+- **M56:** L L H H permitido a todo orden (R12460); 65 neutros impares, rango 28, 44, 46, 60, 63 y 63 con uno a seis valores, y el último par con ocho (R12462). El mayor neutrino, 3 · 10⁻⁵ eV (2 · 10⁻⁶ a 3 · 10⁻⁴), frente a 0,05 (R12463, coeficientes de tamaño 1).
+- **M60, A, B y Azc:** 3, 4 y 3 dobletes ligeros unidos con 0,65 a 0,68 a neutros sin masa hasta cuatro campos (R12465): unos 115 GeV (R12466). El término L T Ψ H_u que limpia los Higgs de más es el que ata (R12467). Con ocho valores las cargas permiten masa; coeficiente sin calcular (R12468): **no decidido**.
+- **M1:** guardado (R8179, R10164, R10166): 15 de 80.
+- El Higgs ligero del punto de M56 lleva de 0,75 a 0,99 de campo 100 (R12470).
+
 ## Siguiente paso
 
-**(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(M56, corta)** Los nueve acoplos de tres campos entre girados del par 289 y 297, por ejemplo 110 · 186 · 289: deciden si la supersimetría rota lo devuelve a su sitio o lo suelta. Antes de eso no buscar términos de nueve campos. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(M60)** El trío S′ · S · V con seis campos o más en A y en Azc. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
+**(En marcha, sin conclusiones)** `core-forces56`: ¿hay algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(En marcha, sin conclusiones)** `core-point51`: los dos coeficientes de seis campos, 1 · 25 · 44 · 229 · 231 · 232 y 5 · 27 · 40 · 231 · 235 · 237, que deciden si el punto P de M51 está cerrado, y el arreglo de `origin6_other_models.m1` con su prueba. **(En marcha, sin conclusiones)** `core-open`. **(M60, corta)** El coeficiente del término de ocho valores que une Ψ (copia 0) con los campos B libres en Azc: si es cero, M60 pierde ese punto por los neutrinos. **(M56, corta, condicional)** La regla de R12500 en las 15 direcciones libres. **(M60, corta)** Las pendientes r de color, débil e hipercarga en el D = 6 de su trío: con alguna negativa, el techo tiene un agujero. **(Regla)** Toda prueba de fuerzas usa las masas del punto con un suelo; nunca masas libres. No escribir «seis pequeñas» como deducido ni «campos internos libres» como hipótesis del 4. **(Revisión externa)** R12407 y R12485 primero; R12520, R12466 y R12505.
+
+Anteriores (30 de diciembre, novena entrada): **(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(M56, corta)** Los nueve acoplos de tres campos entre girados del par 289 y 297, por ejemplo 110 · 186 · 289: deciden si la supersimetría rota lo devuelve a su sitio o lo suelta. Antes de eso no buscar términos de nueve campos. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(M60)** El trío S′ · S · V con seis campos o más en A y en Azc. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
 
 Anteriores (30 de diciembre, octava entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez. **(M56, libre)** En el punto de 27 valores, ¿algún conjunto de carga cero con campos girados, y con 2, 3, 4, 26, 27, 28 y 46, mueve el plano de 1/3 sin tocar nuestras fuerzas? **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos y el charm de M60. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300, R12302 y R12327.
 

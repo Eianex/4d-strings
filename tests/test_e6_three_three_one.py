@@ -8702,7 +8702,7 @@ def test_r12080_r12431_stored_data_of_integration_74():
 
 
 def test_r12440_r12451_stored_data_of_core_stop() -> None:
-    """The steps of the pair 289, 297 of M56 as stored, and the size formula by its own arithmetic."""
+    """The steps of the pair 289, 297 of M56 as stored, and the size formula apart."""
     import math
     import re
     from pathlib import Path
@@ -8727,7 +8727,7 @@ def test_r12440_r12451_stored_data_of_core_stop() -> None:
 
 
 def test_r12400_r12525_stored_data_of_integration_75() -> None:
-    """Integration 75: second look at the point of M56, neutral fields of M1, D = 4 for any interior."""
+    """Integration 75: the point of M56 again, neutral fields of M1, D = 4 for any interior."""
     import math
     import re
     from itertools import product
@@ -8754,18 +8754,25 @@ def test_r12400_r12525_stored_data_of_integration_75() -> None:
     orders = {k: [int(x) for x in v.split(",")] for k, v in re.findall(
         r"^(\S.*?) \| orders \(99: none to eight values\) \[(.*?)\]", text, re.M)}
     rows = {k: (len(v), v.count(99)) for k, v in orders.items()}
-    assert rows == {"single of charge 1/2": (25, 2), "d": (3, 0), "doublet of half charges": (16, 4),
-                    "Higgs or L": (5, 0), "triplet of half charge": (1, 0)}
+    assert rows == {
+        "single of charge 1/2": (25, 2),
+        "d": (3, 0),
+        "doublet of half charges": (16, 4),
+        "Higgs or L": (5, 0),
+        "triplet of half charge": (1, 0),
+    }
     assert 25 + 3 + 8 + 4 + 1 == 41 and 41 - 2 - 2 == 37
     # R12407, R12408: the miss with a floor and without it
-    miss = re.findall(r"100 both ways \[(\S+), \S+, \S+\] \| .*?: miss (\S+) at .*?fits: (\S+) to (\S+)", text)
+    shape = r"100 both ways \[(\S+), \S+, \S+\] \| .*?: miss (\S+) at .*?fits: (\S+) to (\S+)"
+    miss = re.findall(shape, text)
     assert len(miss) == 3
     for bound, free, low, high in miss:
         assert 4.2 < float(bound) < 4.45 and float(free) < 0.1
         assert float(low) <= 0.12 and float(high) >= 0.58
     # R12409, R12470: two programs, the light Higgs is mostly field 100
     first = [float(x) for x in re.findall(r"charm / top \[\S+\s+(\S+) ", text)]
-    second = re.findall(r"in the light H_u \[(\S+), (\S+),", (data / "core_neutral.txt").read_text())
+    neutral = (data / "core_neutral.txt").read_text()
+    second = re.findall(r"in the light H_u \[(\S+), (\S+),", neutral)
     assert len(first) == 3 and min(first) > 0.95
     assert all(float(b) > 0.7 and float(a) < 0.01 for a, b in second[:3])
     # R12463: m = (y v)^2 / M

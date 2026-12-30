@@ -4,6 +4,99 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (décima entrada) · Corrección: en el punto de M56 que anunciamos en la entrada anterior, las tres fuerzas no se juntan. El equilibrio y las tres familias sí se confirman. Las cuatro dimensiones del tercer paso ya no piden que lo escondido sea sencillo. Y ninguna de nuestras cuatro cuerdas mantiene pequeñas por sí sola sus seis direcciones escondidas
+
+**Lo primero, la corrección.** En la entrada anterior escribimos que M56 tenía un punto que pasaba a la vez todas las pruebas de existencia, y avisamos de que estaba en revisión. La revisión ha terminado. Confirma casi todo, pero **no las tres fuerzas**: con las masas que da ese mismo punto no se juntan. M56 sigue siendo la cuerda de trabajo y sigue siendo candidata, no viva.
+
+Son seis informes, casi todos de un autor y un programa. La revisión de M56 usa un segundo programa de esta misma línea; no es una revisión de fuera.
+
+**1. El tercer paso necesita menos (R12520 a R12525).** Decíamos que las cuatro dimensiones salían si las seis direcciones escondidas eran planas y sencillas. No hace falta. Pueden estar curvadas o no tener siquiera forma de espacio. Bajando desde 10, el quark que vemos solo cabe en una:
+
+| dimensiones | ¿la antipartícula cambia de mano? | ¿cabe nuestro quark? |
+|---|---|---|
+| 10 | no | no |
+| 9 | no hay mano | no |
+| 8 | sí | no: una suma cuántica no cuadra |
+| 7 | no hay mano | no |
+| 6 | no | no |
+| 5 | no hay mano | no |
+| **4** | **sí** | **sí** |
+| 3 | no hay mano | no |
+
+Ya estaba demostrado en dos resultados nuestros del 27 de diciembre; la condición de más se coló después. *Demostrado a mano, apoyado en teoremas publicados.* El tronco de la ley queda así:
+
+| ponemos a mano | observamos | sale |
+|---|---|---|
+| una cuerda cerrada que interacciona poco, con espín en un solo lado | el quark zurdo siente la fuerza débil y el antiquark zurdo no | como mucho 10 dimensiones |
+| nuestro espacio es plano y está vacío | el color no distingue manos | **4 dimensiones** |
+| lo escondido es una teoría normal: probabilidades positivas y energías separadas | nada más con color y fuerza débil las distingue | todas las fuerzas salen del lado de las cargas |
+| dos direcciones son grandes y las demás no | | |
+
+**Sigue sin explicar el 4.** La mano del quark se midió en un mundo de cuatro dimensiones. La ley dice que las dos cosas van juntas.
+
+**2. Las seis pequeñas siguen puestas a mano (R12480 a R12491).** Nos preguntamos si alguna cuerda las sujeta sola, porque sería una buena razón para elegirla. **Ninguna de las cuatro lo hace**, y nuestras fuerzas siguen enteras cuando se abren:
+
+| cuerda | qué se enciende | dimensiones si se abriera del todo |
+|---|---|---|
+| M56 | un par de campos | 4 + 1 = 5 |
+| M60 | un trío | 4 + 2 = 6 |
+| M1 | un trío, ya encendido en su equilibrio guardado | 4 + 2 = 6 |
+| M51 | dos tríos a la vez | 4 + 2 = 6 |
+
+*Exacto para cada grupo de campos por separado; el final con todo encendido es un argumento físico.* Hay dos noticias que matizan esto, y ninguna lo cierra:
+
+- **Un techo (R12540 a R12551).** Una fuerza que se reparte por más sitio llega más débil. Medimos las nuestras y no son tan débiles, así que no hay mucho sitio: si la cuerda interacciona poco, una sola dirección no pasa de unas cien longitudes de cuerda. Es un argumento conocido, de orden de magnitud. Es un techo y no un freno: al crecer por nuestras direcciones libres, las fuerzas no cambian y es la cuerda la que se vuelve intensa.
+- **Un posible muelle en M56 (R12500 a R12509).** Hemos calculado los nueve acoplos que faltaban: valen todos lo mismo que la intensidad de las fuerzas. Si la supersimetría la rompe solo el dilatón, el campo que fija esa intensidad, el par es empujado **hacia dentro**. Pero no conocemos ningún equilibrio de M56 en el que ocurra eso, y con otra manera de romperla el signo se da la vuelta. *Condicional.*
+
+**3. El punto de M56, revisado (R12400 a R12410).**
+
+| prueba | resultado |
+|---|---|
+| está en equilibrio, hasta cuatro campos | confirmado |
+| solo nuestras fuerzas actúan sobre la materia | confirmado |
+| tres familias con masa | confirmado |
+| las partículas de más pesan mucho | 37 de 41 parejas; en cuatro no está comprobado |
+| **las tres fuerzas se juntan** | **no: fallan por 4,3 a 4,4, y se admite 0,5** |
+| el charm pesa poco | no: 0,55 del top, y hace falta 0,003 |
+
+El «0,0» de la entrada anterior se conseguía dejando que cada una de las 41 masas bajara lo que hiciera falta. Con esa libertad también encajaría una fuerza fuerte cinco veces mayor que la medida. Una prueba que aprueba cualquier respuesta no prueba nada. Si cada masa se queda cerca de lo que da el punto, a un factor 3, las fuerzas no se encuentran. La misma duda alcanza a los puntos de M60 y al conjunto anterior de M56, que se midieron igual y **no se han rehecho**.
+
+Lo del charm tiene mejor aspecto: ninguna regla lo obliga a pesar tanto. Moviendo un valor baja a entre 0,04 y 0,19 del top. Es una cancelación elegida, y no hemos llegado a 0,003.
+
+**4. El mismo examen de neutrinos para las tres (R12460 a R12471).** Vemos tres neutrinos, y el mayor pesa al menos 0,05 eV.
+
+| cuerda | qué sale |
+|---|---|
+| M56 | tres ligeros sin elegir nada nuevo, pero unas mil veces *demasiado* ligeros: 0,00003 eV |
+| M60 | dos o tres pesarían unos 115 GeV, casi como el top, hasta términos de cuatro campos. Con más campos podría arreglarse: **no está decidido** |
+| M1 | con lo que teníamos guardado, 15 de 80 maneras de encender sus campos dan dos con masa pequeña; en ninguna pesan además todos los quarks y leptones |
+
+Los tamaños son órdenes de magnitud. A M1 le pedíamos un Higgs protegido por una simetría y a las otras no: la comparación no es del todo pareja.
+
+**5. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| un punto de M56 pasa todas las pruebas de existencia | **no pasa las tres fuerzas** con sus propias masas |
+| en ese punto el Higgs ligero es el campo 60 | es sobre todo el campo 100; por eso el charm pesa tanto |
+| la partícula de más con menos masa pesa 1,8 · 10¹⁴ GeV | si las cuatro parejas dudosas tienen masa, la menor ronda 10¹² GeV |
+| el término que podría deshacer el protón mide 0,007 | 0,011: mismo orden, y el protón sigue a salvo con compañeras de más de unos 2 · 10⁶ GeV |
+| para las 4 dimensiones hacen falta campos internos libres | no; solo para decir «las seis giran» |
+| las demás direcciones de M1 rompen nuestras fuerzas | falso. Un programa calculaba mal la hipercarga: M1 tiene 131 campos neutros, no 43 |
+| M51 es la más rígida | no: abre dos direcciones |
+| en M51 el equilibrio obliga a apagar el campo 235 | solo cerca del punto que se miró |
+| el muelle de M56 empujaría hacia fuera | solo con los demás campos apagados |
+
+**Lo que sigue sin explicación.** Por qué cuatro dimensiones. Por qué dos direcciones son enormes. Por qué esas tres fuerzas. Por qué tres familias. **Ningún número medido ha salido predicho.**
+
+**Una cosa que no cambia.** Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+
+**Estado.** **M56**, candidata: las fuerzas no se juntan en su punto y una dirección puede abrirse. **M60**, abierta: fallo nuevo en los neutrinos, sin decidir más allá de cuatro campos. **M1**, abierta: un plano puede abrirse. **M51**, en reserva. Ninguna está viva.
+
+**Qué viene.** Tres cuentas en marcha, sin conclusiones: `core-forces56`, si M56 junta sus fuerzas cuando ninguna masa puede caer a capricho; `core-point51`, si un punto concreto de M51 queda cerrado; y `core-open`. Si la primera dice que no, M56 cae por las fuerzas.
+
+*Registro: 63 resultados nuevos (R12400 a R12410, R12460 a R12471, R12480 a R12491, R12500 a R12509, R12520 a R12525 y R12540 a R12551). Tres antiguos quedan sustituidos: R12088, R12326 y R12448. Detalle técnico: secciones 498 a 503 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (novena entrada) · La ley pierde dos de las cosas que poníamos a mano: que el giro actúe en un solo lado y que cada fuerza entre una sola vez. Lo que sigue a mano, y ahora se ve que no se deduce, es que las direcciones escondidas sigan siendo pequeñas: en M56 puede abrirse una, y nada de lo que sabemos calcular la frena; en M60, un plano. M56 tiene por primera vez un punto que cumple a la vez todas las condiciones de existencia, en revisión, pero su charm pesa casi como el top. En M60 el charm sale ligero, puesto a mano, y fallan el tau y el muon. M1 vuelve a competir
 
 **La idea.** La entrada anterior escribía la ley 26 → 10 → 4 con cinco cosas puestas a mano. Hemos cogido las tres más sospechosas y hemos preguntado a cada una si hace falta de verdad. Dos sobran. La tercera hace falta y no sale de la ley. En paralelo, las dos cuerdas de trabajo, M56 y M60, han llegado a su prueba más completa. Son seis informes de un autor cada uno, sin revisar. Todo vale a primer orden.
@@ -45,6 +138,8 @@ Ninguno de esos casos contradice lo que medimos. Lo único que se pierde es la a
 Así que «cuatro grandes y seis pequeñas» es algo que observamos y que ponemos a mano, también en nuestro mejor punto. Lo natural sería que las sujetara la rotura de la supersimetría. El signo de ese empujón está por decidir: puede sujetar o soltar.
 
 *Por código, clase por clase; con todos los campos encendidos, es un argumento físico. La cuerda de cinco dimensiones no se ha construido.*
+
+> **Corregido en la décima entrada.** Un segundo programa confirma el equilibrio, las fuerzas que quedan y las tres familias. Las tres fuerzas **no** se juntan con las masas de este punto, y cuatro parejas de más están sin comprobar.
 
 **3. M56 tiene un punto que pasa todas las pruebas de existencia a la vez (R12080 a R12092).** Un punto es un juego de campos encendidos con sus valores. Este tiene 28. Hasta ahora cada prueba pasaba en un punto distinto. **Está en revisión** en otra rama, sin resultado todavía.
 

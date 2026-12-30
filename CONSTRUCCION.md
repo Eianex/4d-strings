@@ -93,3 +93,7 @@ El primer resultado conjunto debe identificar un estado por su origen, energía,
 ## Camino inverso desde una carga
 
 [R8395](notes/astra-thirds-lock.md) parte de dos copias intercambiadas de una fuerza. Si la suma de giros es entera, al menos un plano queda quieto y cada plano girado aporta un doblete del mismo origen con balance total distinto de cero entre cargas opuestas, se giran tres planos. Exigir que participen las combinaciones simétrica y antisimétrica fija los giros absolutos 1/6, 1/6, 1/3. El vacío derecho vale −1/6. M1 realiza el mecanismo en la primera proyección y la segunda conserva un doblete. Pendiente justificar esas condiciones y el tamaño de las direcciones libres.
+
+### Las dos participaciones se deducen para el pegado de M1
+
+[R8396](notes/astra-glue-doublet.md) sustituye las dos hipótesis de participación de R8395 por el pegado especificado y un dato del sector sin giro en el grupo completo. Con simetrías abelianas que conservan una supercarga, si hay desequilibrio entre los dobletes de las corrientes intercambiadas y sus conjugados, hay una operación con un tercio común y otra con dos medias vueltas. Su cociente selecciona los dos sextos y el tercio contrario. En esa proyección participan tres planos y los dos signos. M1 se construyó ya en 4D. No se asigna a un leptón observado ese origen sin demostrarlo.

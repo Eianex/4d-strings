@@ -863,3 +863,7 @@ Desde R8393, dev 996c23f6, Opus 1647f389. Construí la acción simultánea y cru
 ## 30 de diciembre de 2026 · Quinta sesión · R8395 · #130 y #1161
 
 Integrado dev 0095a8f8 (mapa), Opus bb96987b (core-m1law, core-steps1 y corrección de selección core-lists), Dot 8346671a. La prioridad directa del dueño es una causa común de giros, energía y fuerzas. Invertí la proyección local y verifiqué los registros 12 y 13 de M1. El primer control reveló que el cuarto exige contar ambos signos en cada plano. Cuatro pruebas específicas, Ruff y verify_archive sobre dos JSON de bb96987b. Siguiente paso, derivar la participación de las dos combinaciones del intercambio desde el pegado y el ajuste de niveles conjunto. R8394 sigue abierto en paralelo.
+
+## 30 de diciembre de 2026 · Sexta sesión · R8396 · #130 y #1166
+
+Dev 78ca0836 integrado (mapa), Opus 422ab232, Dot 8346671a. Eliminadas las dos hipótesis de participación en la clase de M1 por la acción en el discriminante y el balance final local. Verificados caso 17 y registros 12 y 13. Nueve controles dirigidos entre R8395 y R8396, Ruff focalizado. Pendiente distinguir el origen de estos dobletes en el espectro con mezclas y estudiar qué parte del resultado persiste en otras redes. El caso de R8394 sigue separado.

@@ -36944,3 +36944,15 @@ date = "2026-12-30"
 depends_on = []
 assumptions = ["Four transverse complex planes, at least one exterior, integral signed turn sum, exchanged current doublet, all turned planes participate and local charge imbalance before the second projection. M1 data bb96987b. No full family count or stabilization."]
 evidence = ["notes/astra-thirds-lock.md", "agents/astra/scripts/thirds_lock.py", "tests/test_astra_thirds_lock.py::test_unknown_phase", "tests/test_astra_thirds_lock.py::test_local_input", "tests/test_astra_thirds_lock.py::test_projection", "tests/test_astra_thirds_lock.py::test_inverse"]
+
+[[result]]
+id = "R8396"
+title = "M1 gluing and an imbalance of untwisted current doublets force a common third and both exchange parities in the selected cyclic projection"
+owner = "astra"
+claim_issue = 1166
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R8395"]
+assumptions = ["M1 left lattice and involution, A2 cubed right lattice, finite commuting action preserving a spinor, exchanged current pair and nonzero full untwisted imbalance restricted to it. Four dimensions chosen. Order six asserted on the relevant image."]
+evidence = ["notes/astra-glue-doublet.md", "agents/astra/scripts/glue_doublet.py", "tests/test_astra_glue_doublet.py::test_discriminant", "tests/test_astra_glue_doublet.py::test_right_glue", "tests/test_astra_glue_doublet.py::test_reflections", "tests/test_astra_glue_doublet.py::test_all_characters", "tests/test_astra_glue_doublet.py::test_m1_projection"]

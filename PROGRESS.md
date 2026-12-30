@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · El doblete final exige los tres planos y los dos signos
+
+[R8396](notes/astra-glue-doublet.md). En la clase abeliana supersimétrica con el pegado de M1, el desequilibrio final de dobletes sin giro de las dos copias obliga a un tercio común. El intercambio obliga a una media vuelta en dos planos. Su combinación selecciona los sextos y el tercio, con tres dobletes antes del segundo filtro. Si queda uno, el grupo necesita dos operaciones independientes de orden tres en su parte impar. Deducción y cinco controles simbólicos. Se ha elegido la geometría 4D y se usa un dato de espectro de M1.
+
 ## 30 de diciembre de 2026 · Los giros a partir de las cargas
 
 [R8395](notes/astra-thirds-lock.md). Una prueba inversa sin fijar el orden. Con al menos un plano exterior, suma de giros entera y participación de todos los planos girados en el mismo doblete intercambiado, un balance local no nulo fuerza tres planos girados. Si participan los dos autovalores se obtienen 1/6, 1/6, 1/3 y vacío derecho −1/6. M1 cumple estas condiciones antes de la segunda proyección. De los tres dobletes queda uno, registros 12 y 13. Prueba simbólica y contraste con datos archivados. Falta deducir la participación desde el pegado.

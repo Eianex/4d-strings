@@ -2,6 +2,8 @@
 
 # El puente: de un quark a cuatro dimensiones, y de ahí al átomo
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R12960 a R12968; un autor. Repetido al integrar, con la misma salida. **PRECISIÓN:** «nada más con mano lleva color y débil» se sustituye por «con mano, solo quarks y antiquarks llevan color» (R13000).
+
 **La regla.** La materia con mano solo es consistente si ciertas sumas dan cero. Cada suma tiene un número de *plazas*, y cada plaza la ocupa una fuerza. En D dimensiones hay **D ÷ 2 + 1 plazas**. *Mano* es si el giro acompaña o se opone al avance.
 
 **Primer uso: cuántas dimensiones.**

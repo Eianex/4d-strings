@@ -2,6 +2,8 @@
 
 # core-sentence: la frase exacta de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13000 a R13008; un autor, sin revisión de fuera. Repetido al integrar, con la misma salida. Los recambios del apartado 11 están puestos en PROGRESS, DIVULGACION, `core-trunk` y el mapa.
+
 ## Una página para el propietario
 
 **La frase que aguanta.**

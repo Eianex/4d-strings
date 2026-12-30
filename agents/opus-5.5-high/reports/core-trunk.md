@@ -4,13 +4,15 @@
 
 > **Nota del 30 de diciembre de 2026, integración 77.** **CORRECCIÓN a la frase corta** (R12780, R12784, R12785, `core-d8check`): decía «una cuerda que interactúa poco» y callaba las dos observaciones. Sin «cerrada» y sin ellas, 8 dimensiones no quedan excluidas. La frase larga del apartado 1 ya las llevaba.
 
-**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado entre las dos manos y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones.**
+> **Nota del 30 de diciembre de 2026, integración 79.** **SEGUNDA CORRECCIÓN a la frase corta.** «Un quark que no es el espejo de su antiquark» tampoco quita las 8 dimensiones: hay un contraejemplo de 24 piezas (R12989, `core-weak`). Decir «una fuerza», sin nombrarla, tampoco basta (R13003, R13005, `core-sentence`). La frase de abajo es la que está en vigor (R13000). La anterior, solo como historia: «Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado entre las dos manos y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones».
+
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.**
 
 En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Lo que cambia es cuántas direcciones quedan para vibrar.
 
 1. **Hay una cuerda.** Cada dirección aporta 1/24. La primera vibración cuesta 1. Hacen falta 24 × 1/24 = 1. Son 24 direcciones: 24 + 2 = **26**.
 2. **Hay un quark, y tiene espín 1/2.** En un lado de la cuerda cada dirección lleva un compañero de espín y aporta 1/24 + 1/48 = 1/16. La primera vibración cuesta 1/2. Hacen falta 8 × 1/16 = 1/2. Son 8 direcciones: 8 + 2 = **10**.
-3. **El quark no es el espejo de su antiquark.** A igual mano, uno siente la fuerza débil y el otro no. Bajamos desde 10 de dos en dos y preguntamos si cabe:
+3. **El quark siente una fuerza que su antiquark no.** A igual mano, uno siente la fuerza débil y el otro no. Bajamos desde 10 de dos en dos y preguntamos si cabe:
    - 10 dimensiones: quark y antiquark comparten mano, luego sienten lo mismo. No.
    - 8: la mano sirve, pero una suma cuántica no da cero. No.
    - 6: vuelven a compartir mano. No.

@@ -9554,9 +9554,53 @@ Error en 1/α; se admite 0,5.
 
 **Veredicto (`heuristic`, R12848, R12867, R12929).** M56 sigue de candidata, debilitada, solo por la masa de las familias. Después, M1 y luego M60. M51 pide el menor reparto y sigue en reserva por otros fallos.
 
+## 521. La frase de la ley, corregida dos veces (R12989 a R12991, R13000 a R13008)
+
+`core_weak.py`, `core_sentence.py`; informes `core-weak.md`, `core-sentence.md`. Sumas y costes a mano y con fracciones exactas; ninguna cuerda construida.
+
+**En vigor (R13000):** hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
+
+- **CORRECCIÓN 1.** «Un quark que no es el espejo de su antiquark» no excluye D = 8. Con A = Q + X/2 y B = −Q + X/2, las 24 piezas zurdas 3_A + 3_B + 3̄_A + 3̄_B + 6 × 1_(−A) + 6 × 1_(−B) dan (t + X² + 12 Q² − p₁) t X / 24, con t = tr C²: un solo campo la paga y el fotón sigue sin masa.
+- **CORRECCIÓN 2.** «Una fuerza que ningún antiquark de la misma mano siente» tampoco basta: 7 (3,2) + 14 (3̄,1) + (6̄,2) + 2 (6,1) tiene forma cero en D = 8, desde nivel 2 de color (R13003); y si la fuerza es una carga cuyo portador pesa a primer orden, la paga un escalar (R13005; el ejemplo, SO(32) con flujo, no es un vacío).
+- D = 2, 6 y 10 caen por CPT, sin sumas (R13001). En D = 8, color³ × fuerza² es una suma de cuadrados y el color equilibrado anula al único pagador (R13002). El escalar no puede pagar color³ × débil² (R13006).
+- R12990 queda limitado a cargas con portador sin masa a primer orden. R8220, R8300, R12522 y R12780 no cambian.
+- Se toma de la literatura y de R8340 que la cuerda cerrada paga con un solo campo de dos índices. La mano se midió en 4D: la frase une dos hechos, no explica el 4.
+
+## 522. La fuerza débil se observa (R12980 a R12988)
+
+- En D = 4, sin fuerza débil: 12 piezas, (Q, X) = (1, 1/2), (−1, 1/2), (−1, −1/2), (1, −1/2). Es el mínimo por Σ cubos = −3 (a₁ + a₂)(a₁ + b₁)(a₂ + b₁).
+- Con un electrón de masa directa, 15; con cargas libres enteras, solo u = 2/3 y d = −1/3.
+- Deducido: una segunda fuerza neutra, rota. Dos tipos de quark, si nadie paga las sumas (con pagador bastan 7 piezas, R12988).
+- Con fuerza débil: 14 o 15 piezas, y leptones obligados.
+
+## 523. Una regla, dos usos (R12960 a R12968)
+
+`core_places.py`; informe `core-places.md`.
+
+- D/2 + 1 plazas. Impar ⇔ la antipartícula cambia de mano. Color 3 + débil 2 = 5; impar y menor que 5 deja 3, D = 4.
+- Con tres plazas y Y en una: 18 q (3q − t)(3q + t) = 0. Las cargas observadas, salvo un factor, o q = 0. La gravedad no hace falta si las cargas son fracciones.
+- **Primer fallo:** D = 6 solo cae por paridad; una familia cumple sus sumas con niveles 3, 1 y 3, como en R8386.
+- **CORRECCIÓN a R12246 y R12247:** número par de dobletes débiles; los ejemplos de 1/2 y 1/6 solo valen duplicados y z es par.
+- El 4 necesita la cuerda cerrada; las cargas no. La gravedad viene de la cuerda, no de las plazas.
+
+## 524. M1 con un Higgs ajustado a mano (R12900 a R12911), en revisión
+
+`core_fair1.py`; informe `core-fair1.md`. Un autor, nivel árbol.
+
+- La simetría de orden 3 que mantenía ligero el Higgs borraba las masas ligeras y la mezcla. La vía rápida del protón la cuida la paridad de orden 2.
+- Por clases y a todo orden: 0 de 80 conjuntos; con un campo más, 4741 de 7950, y 1636 con paridad y un solo número a mano.
+- Punto: conjunto 63 con 60.0 encendido y 124.0 apagado, 37 valores. D = 0; F = 0 exacta hasta cuatro campos, dos programas; hasta ocho, ninguna ecuación con un solo término. Quedan 12 fuerzas. Hay 16 direcciones reales libres.
+- Órdenes: up 0, 3, 7; down 2, 6, 11; leptones 4, 7, 10. De 366 términos de masa, la regla exacta anula 11 y no cubre 249.
+- **Falla:** las fuerzas, 2,0 a 2,3 con un factor 3 (M56, 4,3 a 4,4; límite 0,5); segundo up ÷ top, 0,012 a 0,57 (dato 0,003); protón, m_S desde 1,3 · 10⁹ a 4,2 · 10⁹ GeV (M56, 2 · 10⁶).
+- **ALCANCE de R10166, R10164 y R10165:** conjuntos con el Higgs ligero por simetría, no la cuerda. Las filas de M1 de `core-forces1` son del vacío de 35 valores.
+- Elegidos: los campos, una masa de Higgs, m_S, los gauginos y las 16 direcciones. Reproducidos: ninguno. M56 no ha pasado por esta búsqueda.
+- **Decisión:** M1 abierta, propuesta por delante de M56 hasta que cierre `core-review1`.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
+**Lo primero (en marcha, sin conclusiones).** `core-review1`: rehacer con código propio las 10 ecuaciones F y el rango 22 de las direcciones ocultas del punto de 37 valores de M1. Si lo confirma, M1 pasa a candidata y a cuerda de trabajo, con M56 segunda. `core-branes`: ¿hace falta la palabra «cerrada»? `core-three24`: ¿pide el 24 tres familias? **(M1, después)** Resolver F en ese punto con los términos de cinco a ocho campos, moviéndose por las 16 direcciones libres, y mirar si el octeto y el triplete bajan hasta unos 10¹⁵ GeV. **(Ley, revisión externa)** Que otro modelo ataque la frase de la sección 521, empezando por la tabla del apartado 4 de `core-sentence`. **(M56, corta)** Rehacer el fallo de las fuerzas sin los dos productos nulos (R12844), y contar los medios pasos de su torre (R12607, R12608). **(M1, corta)** El signo relativo de los dos productos del octeto (R12886).
+
+Anteriores (30 de diciembre, decimotercera entrada): **Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 
 Anteriores (30 de diciembre, duodécima entrada): **Lo primero (en marcha, sin conclusiones).** Qué cuerda es la de trabajo: `core-forces56` y `core-forces1`, la misma prueba de las tres fuerzas para M56 y M1 con las masas de su propio punto y un suelo de la estimación dividida por 10; y `core-baryon60`, ¿pueden encenderse E y G′ en M60 con D = F = 0 y quedar 15 fuerzas? Al cerrarse, una tabla con las mismas filas para M1, M56 y M60, y corregir R11804, R12086, R12133 y R12272, que usaron masas libres. **(Ley, revisión externa)** R12780 y R12801 primero: comparten «un solo campo que compensa»; abrir el original de Schellekens y Warner. **(Ley, solo para quitar «cerrada»)** ¿Existe una cuerda abierta de D = 8, sin taquiones, con n_Q ≠ 0 y N₃ = 0? No es prioritario. **(Cerrado)** «Tres partes, tres planos» y el 3 del color. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños. Fuerzas: masas del punto con un suelo. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 

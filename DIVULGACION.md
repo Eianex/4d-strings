@@ -1,6 +1,138 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimotercera entrada): por qué hacer trampa con las masas siempre sale bien
+## Lo último (30 de diciembre, decimocuarta entrada): la frase de la ley tenía un agujero, y una misma regla da el 4 y las cargas
+
+**En una frase.** Nuestra frase de la ley dejaba escapar un mundo de ocho dimensiones. La hemos corregido, y al hacerlo hemos visto que la regla que da el 4 es la misma que fija la carga del quark.
+
+### 1. La ley, corregida
+
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.**
+
+La hemos corregido **dos veces en un día**. Vamos a ver por qué, porque el fallo enseña bastante.
+
+### 2. Qué son esas sumas
+
+Una partícula puede ser zurda o diestra, según gire al avanzar. Eso es la *mano*. Si en un mundo la materia tiene mano, hay unas sumas de cargas que tienen que dar cero. Si no dan cero, la teoría se contradice.
+
+Cada suma tiene unas **plazas**, y en cada plaza se sienta una fuerza. ¿Cuántas? La mitad de las dimensiones, más 1:
+
+| dimensiones | la cuenta | plazas |
+|---|---|---|
+| 2 | 2 ÷ 2 + 1 | 2 |
+| **4** | 4 ÷ 2 + 1 | **3** |
+| 6 | 6 ÷ 2 + 1 | 4 |
+| 8 | 8 ÷ 2 + 1 | 5 |
+| 10 | 10 ÷ 2 + 1 | 6 |
+
+Dos dimensiones más, una plaza más. *Sigue tú:* con 12 serían 7.
+
+### 3. Los pares se van solos
+
+El antiquark tiene las cargas del quark con el signo cambiado. Si multiplicas un número **par** de signos menos, desaparecen:
+
+> dos plazas: (−1) × (−1) = +1. Tres plazas: (−1) × (−1) × (−1) = −1.
+
+Con 2, 4 o 6 plazas, quark y antiquark cuentan igual. Eso quiere decir que tendrían la misma mano y sentirían lo mismo. No es lo que vemos: el quark zurdo siente la fuerza débil y el antiquark zurdo no. Fuera el 2, el 6 y el 10.
+
+Quedan el 4, con 3 plazas, y el 8, con 5.
+
+### 4. El agujero
+
+Decíamos: «si el quark no es el espejo de su antiquark, hay 4 dimensiones». *Espejo* quiere decir que, a igual mano, el antiquark lleva justo la carga contraria: si uno lleva +1, el otro −1.
+
+Inventemos un quark zurdo con carga +1 y un antiquark zurdo **también con +1**. No son espejo. ¿Los descarta el 8?
+
+De las 5 plazas, el color ocupa 3 y la carga 2. El color tres veces da −6 para el quark y +6 para el antiquark; lo vimos en la duodécima entrada. La carga dos veces da 1 × 1 = 1 para los dos.
+
+> −6 × 1 + 6 × 1 = **0**. ¡Sale!
+
+Dos plazas no ven el signo de la carga, solo su tamaño. Por eso el 8 se nos colaba. El mundo completo se monta así:
+
+1. un quark, 3 colores: **3** piezas con carga +1;
+2. un antiquark, otros 3 colores: 3 + 3 = **6** piezas;
+3. seis piezas sin color y con carga −1, para que el total dé cero: 6 + 6 = **12**;
+4. todo por duplicado, para que además haya un fotón: 12 × 2 = **24**.
+
+El resto lo paga un campo que la cuerda siempre trae. *Son sumas exactas, y las hemos repetido con otro programa. No sabemos si alguna cuerda tiene esas piezas.*
+
+### 5. Cómo se tapa
+
+Con la fuerza débil, el quark zurdo lleva 1/2 o −1/2 y el antiquark zurdo lleva **0**. Hay dos quarks, up y down, y dos antiquarks:
+
+> −6 × 1/4 − 6 × 1/4 + 6 × 0 + 6 × 0 = **−3**. No sale.
+
+Ahora los tamaños son distintos, y la suma lo nota. Lo que hay que decir no es «no son espejo», sino **«uno siente la fuerza y el otro no»**.
+
+Esa fue la primera corrección, y todavía tenía dos rendijas:
+
+- *Piezas de seis colores.* En la cuenta del color, una vale por 7 quarks, y podría restar lo que falta. Puedes comprobarlo. Un quark lleva color 1, 1 y −2, y la pieza de seis lleva todas las sumas de dos: 2, 2, −4, 2, −1 y −1. Al cubo: 8 + 8 − 64 + 8 − 1 − 1 = −42, que es 7 × (−6). No se ha visto ninguna. Por eso la frase dice «solo quarks y antiquarks».
+- *Una fuerza que sea solo una carga*, con un portador muy pesado. Entonces la cuerda tiene otra manera de pagar. Con la fuerza débil no puede. Por eso la frase la nombra.
+
+### 6. ¿Y es una explicación del 4?
+
+No. Que el quark zurdo siente la fuerza débil lo hemos medido aquí, en cuatro dimensiones. La frase dice que **nuestro quark y las cuatro dimensiones van juntos**. No dice por qué hay cuatro. *La demostración es exacta si aceptas las hipótesis, pero es de un solo autor y falta que la revise alguien de fuera.*
+
+### 7. La fuerza débil no sale gratis
+
+Si el 4 depende tanto de ella, ¿podríamos deducirla? Lo hemos intentado, y no.
+
+1. Dos tipos de quark, por 3 colores, y sus antiquarks: 2 × 3 × 2 = **12** piezas. Con color, un fotón y una segunda carga, las sumas ya salen en 4 dimensiones.
+2. Si quieres un electrón que pese por el mismo camino, 3 piezas más: 12 + 3 = **15**.
+3. Con esas 15, y pidiendo que las partículas sueltas tengan carga entera, sale que el up lleva 2/3 y el down −1/3.
+
+Son nuestras cargas, en un mundo **sin** fuerza débil. Sería un sitio raro: un down nunca se convertiría en un up, y el neutrón y el muon vivirían para siempre.
+
+Lo que sí se deduce es más modesto. El fotón trata igual a las dos manos, así que hace falta **otra fuerza neutra**, con un portador pesado. En nuestro mundo hay una así: la del Z.
+
+### 8. La misma regla, usada otra vez: 3 × 1/6 = 1/2
+
+Ya tenemos 4 dimensiones y 3 plazas. Sentemos ahora en una de ellas la **hipercarga**, Y, que es la parte de la carga eléctrica que no viene de la fuerza débil. En las otras dos, la débil.
+
+Solo cuentan los que sienten la fuerza débil: el quark zurdo, en 3 colores, y la pareja que forman el neutrino y el electrón. Esa pareja lleva Y = −1/2, porque el neutrino es neutro. La suma tiene que dar cero:
+
+> 3 × Y del quark − 1/2 = 0, luego Y del quark = 1/2 ÷ 3 = **1/6**.
+
+La fuerza débil suma 1/2 a una cara y resta 1/2 a la otra. Y salen las cargas:
+
+| | la cuenta | carga |
+|---|---|---|
+| up | 1/6 + 1/2 | **2/3** |
+| down | 1/6 − 1/2 | **−1/3** |
+| neutrino | −1/2 + 1/2 | **0** |
+| electrón | −1/2 − 1/2 | **−1** |
+
+Un protón son dos up y un down: 2/3 + 2/3 − 1/3 = 1. Con un electrón, 1 − 1 = **0**. *El átomo es neutro por la misma clase de suma que quita las ocho dimensiones.*
+
+Es una regla usada dos veces, no una sola deducción. Para el 4 hace falta la cuerda cerrada; las cargas salen igual sin cuerdas, y eso es física conocida desde hace décadas. ¿Y la gravedad? Tampoco sale de las plazas: **la trae la cuerda cerrada**, en su primera vibración.
+
+### 9. M1 adelanta a M56, de momento con lápiz
+
+Tenemos dos cuerdas favoritas, y las juzgábamos con reglas distintas. A M1 le exigíamos que una simetría mantuviera ligero el Higgs. A M56 le dejábamos poner ese número a mano. Resulta que la simetría de M1 que cuidaba el Higgs era la que dejaba sin masa a las familias ligeras.
+
+Con la misma regla para las dos, M1 mejora mucho. Encendiendo un campo más encontramos un punto en equilibrio con 37 valores. Allí la masa de cada quark es un producto de valores menores que 1. Imagina que todos valieran 1/3:
+
+| quark | factores | la cuenta | peso |
+|---|---|---|---|
+| top | 0 | 1 | 1 |
+| el segundo | 3 | 1/3 × 1/3 × 1/3 | 1/27 |
+| el primero | 7 | 1/3, siete veces | 1/2187 |
+
+La escalera sale sola: uno pesadísimo y dos ligeros. *Con los valores de verdad la escalera es más suave, y todavía no acierta.*
+
+| | M1 | M56 |
+|---|---|---|
+| ¿solo nuestras 12 fuerzas? | sí, justas | hay otras, pero no tocan la materia |
+| ¿cargas enteras? | sí | no todas |
+| ¿todas las familias con masa? | sí | sí |
+| el segundo quark, comparado con el top (medido: 0,003) | falla: de 0,012 a 0,57 | falla: 0,55 |
+| ¿se juntan las tres fuerzas? (se admite 0,5) | falla: 2,0 a 2,3 | falla: 4,3 a 4,4 |
+| lo que pide el protón a las supercompañeras | 1300 a 4200 millones de GeV | 2 millones de GeV, mucho más cómodo |
+
+*Las fuerzas y el equilibrio están calculados con código, y el equilibrio solo en los términos más cortos. Los pesos son estimaciones. No acierta ningún número medido.* Hay otra cuenta revisándolo todo. Hasta que termine, M1 va delante solo como propuesta, y M56 sigue siendo la cuerda de trabajo.
+
+**Qué viene.** Tres preguntas en marcha: si el punto de M1 aguanta la revisión, si la palabra «cerrada» hace falta en la ley, y si el 24 del primer paso tiene algo que ver con las tres familias. **Los tres pasos, 26 → 10 → 4, no cambian.**
+
+## 30 de diciembre (decimotercera entrada): por qué hacer trampa con las masas siempre sale bien
 
 **En una frase.** Creíamos que en varias de nuestras cuerdas las tres fuerzas se juntaban. Hemos repetido la prueba sin dejar que las masas valgan lo que nos convenga. En sus puntos de trabajo, no pasa ninguna de las tres que más miramos.
 
@@ -129,10 +261,10 @@ M56 sigue delante porque es la única con masa para todas las familias, pero est
 
 ### 1. La ley, con la letra pequeña
 
-**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.** Con dos condiciones, y las dos las observamos:
+**Hay una cuerda cerrada que interactúa poco. Si en su mundo los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.** *(Frase corregida en la decimocuarta entrada.)* Con dos condiciones, y las dos las observamos:
 
 1. *el color está equilibrado*: hay tanta materia con color zurda como diestra;
-2. *nada más con mano lleva a la vez color y fuerza débil*: solo el quark zurdo.
+2. *solo los quarks y los antiquarks llevan color con mano*: no hay piezas raras de seis colores.
 
 «Cerrada» quiere decir sin extremos, como una goma elástica. En la entrada anterior no lo decíamos, y tampoco las dos observaciones. Hacen falta, y ahora verás por qué.
 
@@ -179,7 +311,7 @@ Al antiquark, que era quien compensaba, lo borra el cero. Eso es todo.
 
 **¿Y no puede pagarlo la cuerda?** Una cuerda cerrada tiene un campo que a veces compensa estas sumas. Pero es uno solo y paga en lote: para pagar esta, harían falta 12 tripletes de color sobrantes por cada quark doble. En nuestro mundo hay 0. Ahí entra la primera observación, «el color está equilibrado».
 
-**¿Y si hay otra partícula rara?** Una que llevara a la vez color y fuerza débil podría restar ese −3. No la vemos. Ahí entra la segunda.
+**¿Y si hay otra partícula rara?** Un antiquark que sintiera la fuerza débil podría restar ese −3. También una pieza de seis colores: en esta cuenta vale por siete quarks. No vemos ni lo uno ni lo otro. Por eso la frase lo dice.
 
 **¿Y por qué «cerrada»?** Una cuerda abierta, con extremos, puede tener dos campos que compensan, y entonces la suma sí puede salir. En el ejemplo más sencillo aparece una partícula que desestabiliza ese mundo, pero no lo hemos demostrado para todos. Lo dejamos dicho.
 
@@ -233,7 +365,7 @@ Lo que sigue faltando es otra cosa: que ese mundo *dure*. Una pelota en lo alto 
 
 ### 1. La ley
 
-**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones.** *(Frase completada en la duodécima entrada.)*
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.** *(Frase corregida en la decimocuarta entrada.)*
 
 Son tres pasos. En los tres se suma el mismo **2**: el tiempo y la dirección en que avanza la cuerda. En esas dos no se vibra. Lo que cambia es cuántas quedan para vibrar.
 
@@ -249,7 +381,7 @@ Con compañeros, la primera vibración cuesta la mitad, 1/2.
 
 > 8 × 1/16 = 8/16 = 1/2. Son 8 direcciones, y 8 + 2 = **10**.
 
-**Paso 3. El quark no es el espejo de su antiquark.** Un quark puede ser zurdo o diestro, según gire al avanzar. El quark zurdo siente la fuerza débil. El antiquark zurdo, no. Eso está medido. ¿En cuántas dimensiones cabe? Bajamos desde 10:
+**Paso 3. El quark siente una fuerza que su antiquark no.** Un quark puede ser zurdo o diestro, según gire al avanzar. El quark zurdo siente la fuerza débil. El antiquark zurdo, no. Eso está medido. ¿En cuántas dimensiones cabe? Bajamos desde 10:
 
 | dimensiones | menos 2 | ¿sirve? |
 |---|---|---|
@@ -286,7 +418,7 @@ Es un techo, no un muelle. Dice hasta dónde pueden llegar, no por qué se queda
 3. un espacio plano, vacío, igual en todas partes y **que dura**;
 4. un interior normal, con sus energías separadas como los peldaños de una escalera.
 
-**Vemos** que el quark zurdo y el antiquark zurdo son distintos, que el color no prefiere una mano, que nada más con mano lleva color y fuerza débil a la vez, y lo intensas que son las fuerzas.
+**Vemos** que el quark zurdo y el antiquark zurdo son distintos, que el color no prefiere una mano, que, con mano, solo los quarks y los antiquarks llevan color, y lo intensas que son las fuerzas.
 
 **Sale** el 26, el 10 como máximo, el 4 y el techo.
 

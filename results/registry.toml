@@ -68353,7 +68353,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12905"]
-assumptions = ["count; exact zero rule applied at five fields only", "RUNMARKsecond A", "one author, one code, unreviewed"]
+assumptions = ["count; exact zero rule applied at five fields only", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-fair1.md", "agents/opus-5.5-high/scripts/core_fair1.py", "agents/opus-5.5-high/data/core_fair1.txt", "agents/opus-5.5-high/data/core_fair1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68365,7 +68365,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12905"]
-assumptions = ["list complete to eleven values; the exact zero rule killed 11 of 366 terms to seven values and does not cover 249", "the first down quark, the 10-value lepton and the 14-value d pair rest on unchecked terms", "RUNMARKmasses A", "one author, one code, unreviewed"]
+assumptions = ["list complete to eleven values; the exact zero rule killed 11 of 366 terms to seven values and does not cover 249", "the first down quark, the 10-value lepton and the 14-value d pair rest on unchecked terms", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12900_r13008_stored_data_of_integration_79", "agents/opus-5.5-high/reports/core-fair1.md", "agents/opus-5.5-high/scripts/core_fair1.py", "agents/opus-5.5-high/data/core_fair1.txt", "agents/opus-5.5-high/data/core_fair1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68377,7 +68377,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12908"]
-assumptions = ["coefficients drawn from five fields on; neutrinos: one draw", "'second over first' means charm over top, measured 0.003: it fails; the neutrinos are more than ten times too light", "RUNMARKmasses A", "one author, one code, unreviewed"]
+assumptions = ["coefficients drawn from five fields on; neutrinos: one draw", "'second over first' means charm over top, measured 0.003: it fails; the neutrinos are more than ten times too light", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-fair1.md", "agents/opus-5.5-high/scripts/core_fair1.py", "agents/opus-5.5-high/data/core_fair1.txt", "agents/opus-5.5-high/data/core_fair1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68389,7 +68389,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12908", "R12407"]
-assumptions = ["FIRST FAILURE of the point", "one loop, eight draws, m_S 1e7, 1e9 and 5e9 GeV, no string thresholds", "M56 not redone; it has not gone through this search", "RUNMARKforces A", "one author, one code, unreviewed"]
+assumptions = ["FIRST FAILURE of the point", "one loop, eight draws, m_S 1e7, 1e9 and 5e9 GeV, no string thresholds", "M56 not redone; it has not gone through this search", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12900_r13008_stored_data_of_integration_79", "agents/opus-5.5-high/reports/core-fair1.md", "agents/opus-5.5-high/scripts/core_fair1.py", "agents/opus-5.5-high/data/core_fair1.txt", "agents/opus-5.5-high/data/core_fair1.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -68401,7 +68401,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12908"]
-assumptions = ["size, pessimistic, four draws", "worse than M56 (2e6 GeV) and than the vacuum of 35 values (1e8 GeV)", "RUNMARKproton A", "one author, one code, unreviewed"]
+assumptions = ["size, pessimistic, four draws", "worse than M56 (2e6 GeV) and than the vacuum of 35 values (1e8 GeV)", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12900_r13008_stored_data_of_integration_79", "agents/opus-5.5-high/reports/core-fair1.md", "agents/opus-5.5-high/scripts/core_fair1.py", "agents/opus-5.5-high/data/core_fair1.txt", "agents/opus-5.5-high/data/core_fair1.json", "notes/e6-transposition-331.md"]
 
 [[result]]

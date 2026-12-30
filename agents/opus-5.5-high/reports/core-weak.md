@@ -4,6 +4,8 @@
 
 # core-weak: ¿pide el quark una fuerza débil?
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R12980 a R12991; un autor. Repetido al integrar, con la misma salida, y la suma de 24 piezas con código aparte de la misma línea. **CORRECCIÓN** (`core-sentence`): la frase de recambio de la sección 7 tampoco basta. Falla con sextetes de color (R13003) y con una carga cuyo portador pesa a primer orden (R13005). La que vale es R13000, y R12990 queda limitado a portadores sin masa a primer orden.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12980 a R12991, solo propuestas. Rama `opus-5.5-high/core-weak`. Un autor, sin revisar. Programa: [core_weak.py](../scripts/core_weak.py), un segundo, fracciones exactas; salida en [core_weak.txt](../data/core_weak.txt). No construye cuerdas. Buena parte es física conocida puesta en orden; no reclamo novedad.
 
 ## 1. Una página para el propietario

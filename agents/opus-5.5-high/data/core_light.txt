@@ -1,0 +1,54 @@
+== 1. Strength at distance r: a (l/r)^(D-4)
+  D=2: a(r)/a = (r/l)^(2)
+  D=3: a(r)/a = (r/l)^(1)
+  D=4: a(r)/a = (r/l)^(0)
+  D=5: a(r)/a = (r/l)^(-1)
+  D=6: a(r)/a = (r/l)^(-2)
+  D=7: a(r)/a = (r/l)^(-3)
+  D=8: a(r)/a = (r/l)^(-4)
+  D=9: a(r)/a = (r/l)^(-5)
+  D=10: a(r)/a = (r/l)^(-6)
+== 2. D >= 5: pieces weakly charged at the string length do not bind
+  D=5: a=1/25, light: Z a <= 2, Z up to 50, N up to 101
+[ok] D=5: no bound pair for m=0 and m=1/l
+[ok] D=5: numerical threshold respects the bound
+     threshold 1.037 against bound 1.0
+  D=6: a=1/25, light: Z a <= 9/2, Z up to 112, N up to 226
+[ok] D=6: no bound pair for m=0 and m=1/l
+[ok] D=6: numerical threshold respects the bound
+     threshold 5.006 against bound 2.25
+  D=7: a=1/25, light: Z a <= 8, Z up to 200, N up to 401
+[ok] D=7: no bound pair for m=0 and m=1/l
+[ok] D=7: numerical threshold respects the bound
+     threshold 9.328 against bound 4.0
+  D=8: a=1/25, light: Z a <= 25/2, Z up to 312, N up to 626
+[ok] D=8: no bound pair for m=0 and m=1/l
+[ok] D=8: numerical threshold respects the bound
+     threshold 14.337 against bound 6.25
+  D=9: a=1/25, light: Z a <= 18, Z up to 450, N up to 901
+[ok] D=9: no bound pair for m=0 and m=1/l
+[ok] D=9: numerical threshold respects the bound
+     threshold 20.025 against bound 9.0
+  D=10: a=1/25, light: Z a <= 49/2, Z up to 612, N up to 1226
+[ok] D=10: no bound pair for m=0 and m=1/l
+[ok] D=10: numerical threshold respects the bound
+     threshold 26.379 against bound 12.25
+== 3. D = 3 and D = 2: atoms cannot be light
+  Kato constant in the plane 0.2285; ground of |p|+|x|: 1.0983, 1.0984
+[ok] the line value is stable to 1 %
+  a=1/25: least mass D=3 0.137 M_s, D=2 0.311 M_s
+  a=1/50: least mass D=3 0.083 M_s, D=2 0.220 M_s
+== 4. Sums
+[ok] D=8: 24 pieces
+[ok] D=8: whole sum = (t + X^2 + 12 Q^2 - p1) t X / 24
+[ok] D=4: 12 pieces, whole sum zero
+[ok] D=4: there quarks and left antiquarks feel X equally strongly
+== 5. Sizes in D = 4
+  pieces of 1e18 GeV, a=1/25: atom / horizon = 930
+  nucleon: (a / gravity)^(3/2) = 1.37e+54 atoms at most, cold
+  1e18 GeV: (a / gravity)^(3/2) = 1.45e+01 atoms at most, cold
+[ok] atoms of string-mass pieces are not black holes
+  colour 1/alpha=45 at 1e18 GeV: 1e18 exp(-2 pi/(7 alpha)) = 2.9 GeV
+  colour 1/alpha=48 at 1e18 GeV: 1e18 exp(-2 pi/(7 alpha)) = 0.19 GeV
+  colour 1/alpha=51 at 1e18 GeV: 1e18 exp(-2 pi/(7 alpha)) = 0.013 GeV
+18 of 18 checks

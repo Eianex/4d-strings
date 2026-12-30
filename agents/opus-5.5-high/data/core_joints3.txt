@@ -1,0 +1,5 @@
+four points: span 3, orthogonal 8 - 3 = 5 >= 4; only contractions 12 and 34
+three points: stabiliser 15, so(4) perfect; so(4) invariants: {'vector vector spinor': 0, 'vector spinor spinor': 40, 'spinor spinor spinor': 0}
+two vectors and a scalar: 1 factor, symmetric; three vectors: 2 factors, antisymmetric
+ratio carriers/gravitons after inserting, three momenta: ['22/21', '109/105', '43/42']
+       it depends on the momenta: the external factor is common only before inserting

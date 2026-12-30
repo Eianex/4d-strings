@@ -5,12 +5,13 @@ rule       the zero of the charm: three glue classes of the right lattice E6, an
 copies     the two copies of a paired field are a doublet of a group of 24 turns: terms with exactly two paired fields and equal copies vanish
 break      quark against lepton: charge of every field under the broken root by sector; the force that stays with values of the unturned and order-3 sectors only
 texture    exact one-value matrices of bottom and tau for any mixture of the Higgs 17, 18 and of the values 267, 268
-list       every up, down and lepton term with up to four values: allowed, and not zero (writes yuk4.json in CORE_TMP; needed by the programmes)
+list       every up, down and lepton term with up to four values: allowed, and not seen to vanish in two orders (an upper bound of the true ones) (writes yuk4.json in CORE_TMP; needed by the programmes)
 seta       the 27 values of core-m56: masses of the three families for the three choices of the light Higgs
 joint X    the integer programme X of JOBS (D = 0, F to six fields, only our forces, orders of the extra pairs, charm, muon against strange)
 sizes ms x  the same programme with the three forces at m_S = ms and 1/alpha = x and the sizes of the values
 point X    D = 0 of the whole hidden group and F to four fields with exact coefficients on the set X (stored = the 27 values of core-m56)
 full X h pair part  the solution of `point X`: masses, forces, proton, F to eight fields, families
+shift X    which longer products a small move of the values cancels (second derivatives of W)
 Run: PYTHONPATH=../../../src:. CORE_DATA=<folder with the stored data> CORE_TMP=<scratch> python core_point56.py <command>
 """
 import itertools
@@ -187,7 +188,7 @@ class Masses:
 
     def terms(self, t, top):
         if (t, top) not in self.memo:
-            self.memo[t, top] = [(k, tuple(sorted((*t, *m))), float(np.prod([self.size[i] for i in m]))) for k, ms in self.T.coupled(t, top=top).items() for m in ms if len(t) + k > 8 or not vanishes((*t, *m), 2 if len(t) + k < 8 else 1)]
+            self.memo[t, top] = [(k, tuple(sorted((*t, *m))), float(np.prod([self.size[i] for i in m]))) for k, ms in self.T.coupled(t, top=top).items() for m in ms if len(t) + k > 8 or not vanishes((*t, *m), 20 if len(t) + k < 8 else 4)]
         return self.memo[t, top]
 
     def matrix(self, F, top, phase):
@@ -202,7 +203,7 @@ class Masses:
 def families(X, tune, draws=12, say=True):
     """quantiles of the light masses (units of the Higgs value) for one entry of the Higgs mass matrix tuned to leave a light pair"""
     m = Masses(X)
-    C, o, g = m.C, m.o, m.g
+    C, g = m.C, m.g
     M = C.M
     Hu, Hd, Q, Qm, u, d, e, D, L, Lp, Hx = fields("Hu-", 0), fields("L+", 0), fields("Q+", 1), fields("Q-", 1), fields("u", 1), fields("d", 1), fields("e", 1), fields("~d", 1), fields("L-", 1), fields("L+", 1), fields("Hu-", 1)
     w = M.w[0]
@@ -210,7 +211,7 @@ def families(X, tune, draws=12, say=True):
     rows = []
     for seed in range(draws):
         r, co = np.random.default_rng(seed), {}
-        ph = lambda f: co.setdefault(f, np.exp(2j * np.pi * r.random()))
+        ph = lambda f, co=co, r=r: co.setdefault(f, np.exp(2j * np.pi * r.random()))
         mu, nmu = m.matrix((Hd, Hu), 6, ph)
         ij = Hd.index(tune[0]), Hu.index(tune[1])
         a, b = mu.copy(), mu.copy()
@@ -430,7 +431,7 @@ def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="300
     J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=float(loose), xmax=float(xmax), deg=4, top=int(top), light=partner(M, int(h)), mu=False)
     P = Programme(int(h))
     assert (J.odd == o).all()
-    W, t0, done = J.W, time.time(), set()
+    W, t0 = J.W, time.time()
     J.ub[J.e] = float(err)
     for ms_ in ([charm(int(h))] if "c" in need else []) + ([split()] if "s" in need else []):
         ms_ = [m for m in ms_ if set(m) <= set(W.C)]
@@ -504,7 +505,7 @@ def point(which="stored", floor="0.05", seeds="8"):
         r = np.random.default_rng(s)
         a = np.sqrt([X[i] for i in on]) * np.exp(2j * np.pi * r.random(len(on)))
         L = np.log([X[i] for i in on])
-        f = lambda v, w: np.r_[p.res(v), w * (np.log(np.maximum(v[:p.k]**2 + v[p.k:]**2, 1e-12)) - L)]
+        f = lambda v, w, L=L: np.r_[p.res(v), w * (np.log(np.maximum(v[:p.k]**2 + v[p.k:]**2, 1e-12)) - L)]
         v = np.r_[a.real, a.imag]
         for w in (.3, .1, .03, .01, 1e-3, 1e-4):
             v = least_squares(f, v, args=(w,), max_nfev=300).x
@@ -513,7 +514,7 @@ def point(which="stored", floor="0.05", seeds="8"):
         z = np.zeros(len(C.M.P), complex)
         z[on] = v[:p.k] + 1j * v[p.k:]
         D = max(np.abs(C.G.U @ (C.M.P.T @ abs(z)**2) + C.G.U @ C.G.anom / 12).max(), max(abs(z.conj() @ m @ z) for m in C.G.E.values()))
-        out.append({"violation": float(np.abs(p.res(v)).max()), "D of the whole group": float(D), "forces left": int(C.G.left(z)[0]), "least X": float(x.min()), "largest change of log X": float(np.abs(np.log(x) - L).max()), "X": {str(i): float(q) for i, q in zip(on, x, strict=True)}})
+        out.append({"violation": float(np.abs(p.res(v)).max()), "D of the whole group": float(D), "forces left": int(C.G.left(z)[0]), "least X": float(x.min()), "largest change of log X": float(np.abs(np.log(x) - L).max()), "X": {str(i): float(q) for i, q in zip(on, x, strict=True)}, "v": {str(i): [float(v[j]), float(v[j + p.k])] for j, i in enumerate(on)}})
         print("   seed", s, {k: v for k, v in out[-1].items() if k != "X"}, flush=True)
     b = min((q for q in out if q["violation"] < 1e-11), key=lambda q: q["largest change of log X"], default=None)
     print("closest solution", b and {C.c(int(k)): (round(X[int(k)], 3), round(v, 3)) for k, v in b["X"].items()})
@@ -547,6 +548,33 @@ def full(which="stored", h="182", pair="17 183", part="masses F families", ms="1
         print(which, "Higgs", h, "families", families(X, tuple(map(int, pair.split()))), flush=True)
 
 
+def shift(which="sizes0"):
+    """second derivatives of W (three and four fields, exact) at the solution of `point`, over the 50 even neutral fields: the directions without mass, and which lone terms of longer products a small move of the values can cancel"""
+    from core_charm56 import ETA, Exact, Point
+    C, *_, o = base()
+    q = min((q for q in json.loads((TMP / f"point_{which}.json").read_text()) if q["violation"] < 1e-11), key=lambda q: q["largest change of log X"])
+    on, E = sorted(map(int, q["X"])), [int(i) for i in C.free if not o[i]]
+    p = Point(C, Exact(C.M), o, on, E, E)
+    v = np.array([q["v"][str(i)] for i in on])
+    x = v[:, 0] + 1j * v[:, 1]
+    H = np.zeros((len(E), len(E)), complex)
+    for i, a in enumerate(E):
+        for j, b in enumerate(E[i:], i):
+            for ms in p.T.coupled((a, b), lo=1, top=2).values():
+                for m in ms:
+                    assert len({a, b, *m}) == 2 + len(m), m                  # no field twice in a term: the derivative has no extra factor
+                    H[i, j] += p.W(a, b, *m) * ETA**(len(m) - 1) * np.prod([x[p.ix[k]] for k in m])
+            H[j, i] = H[i, j]
+    s = np.linalg.svd(H)
+    k = s[2][s[1] < 1e-9 * s[1][0]]
+    g = np.zeros((len(E), C.M.P.shape[1]), complex)
+    for i, a in enumerate(E):
+        if a in p.ix:
+            g[i] = C.M.P[a] * x[p.ix[a]]
+    print(which, "fields", len(E), "rank of W''", len(E) - len(k), "| massless", len(k), "of them gauge directions", np.linalg.matrix_rank(g, tol=1e-6), "| size of W'' on them", f"{np.abs(H @ g).max():.0e}", "| least mass / largest", f"{s[1][s[1] > 1e-9 * s[1][0]].min() / s[1][0]:.1e}")
+    print("   weight of each field on the massless directions (0: a lone term in its equation is cancelled by a small move)", {C.c(a): round(float(w), 3) for a, w in zip(E, (np.abs(k)**2).sum(0), strict=True)})
+
+
 if __name__ == "__main__":
     warnings.filterwarnings("ignore")
-    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint, "sizes": sizes, "point": point, "full": full}[sys.argv[1]](*sys.argv[2:])
+    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint, "sizes": sizes, "point": point, "full": full, "shift": shift}[sys.argv[1]](*sys.argv[2:])

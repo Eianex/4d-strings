@@ -1,0 +1,100 @@
+E6: 27 classes, 3 massless turned classes
+   tied to the turn  (  3 partners): triality of the unturned class 1; turned classes with triality 0, 1, 2: 0, 1, 2; colourless classes of whole weight 0
+   tied to the turn  (  3 partners): triality of the unturned class 2; turned classes with triality 0, 1, 2: 0, 2, 1; colourless classes of whole weight 0
+A2+A2+A2: 243 classes, 27 massless turned classes
+   tied to the torus ( 18 partners): triality of the unturned class 0; turned classes with triality 0, 1, 2: 9, 9, 9; colourless classes of whole weight 20
+   tied to the turn  ( 27 partners): triality of the unturned class 1; turned classes with triality 0, 1, 2: 6, 9, 12; colourless classes of whole weight 20
+   tied to the turn  ( 27 partners): triality of the unturned class 2; turned classes with triality 0, 1, 2: 6, 12, 9; colourless classes of whole weight 20
+E6-3 1: (0, 0, 0, 0, 0, 0, 0, 1, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E6 x E8 x SU(3)
+      1 colours, m = 1 (turn): net handed colourless 0, colour 486 / 486
+E6-3 2: (3, 0, 0, 0, 0, 0, 0, 0, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 1 0 0 0] | E8 x E8 x SU(3) x SU(3) x SU(3)
+      3 colours, m = 2 (turn): net handed colourless 0, colour 162 / 162
+== E6-3: strings with a linked colour 2; (tied to, has handed colourless matter): {('turn', False): 4}
+A222-3 1: (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 0, 0, 0, 0, 0, 1, 0) [0 0 0 0 0 0] | E6 x E6 x SU(3) x SU(3) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 0 (torus): net handed colourless 756, colour 27 / 27
+A222-3 2: (0, 0, 0, 0, 0, 0, 0, 1, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E8 x SU(3) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 0 (torus): net handed colourless 756, colour 189 / 189
+      1 colours, m = 1 (turn): net handed colourless 486, colour 324 / 324
+A222-3 3: (0, 0, 1, 0, 0, 0, 0, 0, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | SO(14) x SU(3) x SU(3) x SU(3) x SU(9)
+      3 colours, m = 0 (torus): net handed colourless 756, colour 27 / 27
+A222-3 4: (1, 0, 0, 0, 0, 0, 0, 0, 1) (1, 1, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E7 x SO(14) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 0 (torus): net handed colourless 756, colour 81 / 81
+A222-3 5: (3, 0, 0, 0, 0, 0, 0, 0, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E8 x E8 x SU(3) x SU(3) x SU(3)
+      3 colours, m = 0 (torus): net handed colourless 0, colour 0 / 0
+A222-3 6: (0, 0, 0, 0, 0, 0, 0, 1, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0) [1 1 0 0 0 0] | E6 x SO(14) x SU(3) x SU(3) x SU(3)
+      2 colours, m = 0 (torus): net handed colourless 756, colour 27 / 27
+A222-3 7: (0, 0, 1, 0, 0, 0, 0, 0, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0) [1 1 0 0 0 0] | SU(3) x SU(3) x SU(9) x SU(9)
+      2 colours, m = 0 (torus): net handed colourless 756, colour 0 / 0
+A222-3 8: (0, 0, 1, 0, 0, 0, 0, 0, 0) (1, 0, 0, 0, 0, 0, 0, 0, 1) [1 1 0 0 0 0] | E7 x SU(3) x SU(3) x SU(9)
+      2 colours, m = 0 (torus): net handed colourless 756, colour 81 / 81
+A222-3 9: (1, 0, 0, 0, 0, 0, 0, 0, 1) (1, 0, 0, 0, 0, 0, 0, 0, 1) [1 1 0 0 0 0] | E7 x E7 x SU(3) x SU(3)
+      2 colours, m = 0 (torus): net handed colourless 756, colour 81 / 81
+A222-3 10: (1, 1, 0, 0, 0, 0, 0, 0, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [1 1 0 0 0 0] | E8 x SO(14) x SU(3) x SU(3)
+      2 colours, m = 0 (torus): net handed colourless 756, colour 189 / 189
+A222-3 11: (0, 0, 0, 0, 0, 0, 0, 1, 0) (0, 0, 1, 0, 0, 0, 0, 0, 0) [1 1 1 1 0 0] | E6 x SU(3) x SU(3) x SU(9)
+      1 colours, m = 0 (torus): net handed colourless 756, colour 0 / 0
+A222-3 12: (0, 0, 0, 0, 0, 0, 0, 1, 0) (1, 0, 0, 0, 0, 0, 0, 0, 1) [1 1 1 1 0 0] | E6 x E7 x SU(3) x SU(3)
+      1 colours, m = 0 (torus): net handed colourless 756, colour 81 / 81
+A222-3 13: (0, 0, 1, 0, 0, 0, 0, 0, 0) (3, 0, 0, 0, 0, 0, 0, 0, 0) [1 1 1 1 0 0] | E8 x SU(3) x SU(9)
+      1 colours, m = 0 (torus): net handed colourless 756, colour 243 / 243
+A222-3 14: (1, 0, 0, 0, 0, 0, 0, 0, 1) (3, 0, 0, 0, 0, 0, 0, 0, 0) [1 1 1 1 0 0] | E7 x E8 x SU(3)
+      1 colours, m = 0 (torus): net handed colourless 756, colour 81 / 81
+A222-3 15: (1, 1, 0, 0, 0, 0, 0, 0, 0) (1, 1, 0, 0, 0, 0, 0, 0, 0) [1 1 1 1 0 0] | SO(14) x SO(14) x SU(3)
+      1 colours, m = 0 (torus): net handed colourless 756, colour 27 / 27
+== A222-3: strings with a linked colour 15; (tied to, has handed colourless matter): {('torus', True): 27, ('turn', True): 1, ('torus', False): 3}
+E6-6 1: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 0, 0, 0, 2, 0) [0 0 0 3 0 0] | E6 x E7 x SU(2) x SU(2) x SU(3) x SU(6)
+      1 colours, m = 4 (turn): net handed colourless 0, colour 234 / 234
+E6-6 2: (0, 0, 0, 0, 0, 0, 0, 0, 3) (2, 0, 0, 0, 0, 0, 1, 0, 0) [0 0 0 3 0 0] | E7 x SO(10) x SU(2) x SU(2) x SU(3) x SU(6)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 258 / 258
+E6-6 3: (0, 0, 0, 0, 1, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 0 0 3 0 0] | SO(16) x SU(2) x SU(2) x SU(3) x SU(6) x SU(6)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 234 / 234
+E6-6 4: (0, 0, 0, 0, 1, 0, 0, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 3 0 0] | E8 x SU(2) x SU(2) x SU(3) x SU(6) x SU(6)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 306 / 306
+E6-6 5: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 1, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E7 x SU(2) x SU(2) x SU(3) x SU(6)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 234 / 234
+E6-6 6: (0, 0, 0, 0, 0, 0, 0, 2, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E6 x SO(16) x SU(3)
+      1 colours, m = 4 (turn): net handed colourless 0, colour 162 / 162
+E6-6 7: (0, 0, 0, 0, 0, 0, 0, 2, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E6 x E8 x SU(3)
+      1 colours, m = 1 (turn): net handed colourless 0, colour 0 / 0
+E6-6 8: (0, 3, 0, 0, 0, 0, 0, 0, 0) (2, 0, 0, 0, 0, 0, 1, 0, 0) [0 0 0 0 0 0] | E6 x SO(10) x SO(16) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 258 / 258
+E6-6 9: (2, 0, 0, 0, 0, 0, 1, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 0 0] | E6 x E8 x SO(10) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 258 / 258
+E6-6 10: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 0, 0, 0, 0, 3) [0 1 0 0 0 1] | E7 x E7 x SU(2) x SU(2) x SU(2) x SU(2) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 102 / 102
+E6-6 11: (0, 3, 0, 0, 0, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 1 0 0 0 1] | SO(16) x SO(16) x SU(2) x SU(2) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 78 / 78
+E6-6 12: (0, 3, 0, 0, 0, 0, 0, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 1 0 0 0 1] | E8 x SO(16) x SU(2) x SU(2) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 174 / 174
+E6-6 13: (6, 0, 0, 0, 0, 0, 0, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 1 0 0 0 1] | E8 x E8 x SU(2) x SU(2) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 102 / 102
+E6-6 14: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 0 1 0 0 0] | E7 x SO(16) x SU(2) x SU(2) x SU(3) x SU(3)
+      2 colours, m = 4 (turn): net handed colourless 0, colour 90 / 90
+E6-6 15: (0, 0, 0, 0, 0, 0, 0, 0, 3) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 1 0 0 0] | E7 x E8 x SU(2) x SU(2) x SU(3) x SU(3)
+      2 colours, m = 4 (turn): net handed colourless 0, colour 126 / 126
+E6-6 16: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 0, 0, 0, 0, 3) [0 0 2 0 0 0] | E7 x E7 x SU(2) x SU(2) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 2 (turn): net handed colourless 0, colour 54 / 54
+E6-6 17: (0, 3, 0, 0, 0, 0, 0, 0, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 0 2 0 0 0] | SO(16) x SO(16) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 2 (turn): net handed colourless 0, colour 54 / 54
+E6-6 18: (0, 3, 0, 0, 0, 0, 0, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 2 0 0 0] | E8 x SO(16) x SU(3) x SU(3) x SU(3)
+      3 colours, m = 2 (turn): net handed colourless 0, colour 54 / 54
+E6-6 19: (6, 0, 0, 0, 0, 0, 0, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 2 0 0 0] | E8 x E8 x SU(3) x SU(3) x SU(3)
+      3 colours, m = 2 (turn): net handed colourless 0, colour 0 / 0
+E6-6 20: (0, 0, 0, 0, 0, 0, 0, 0, 3) (0, 0, 0, 0, 1, 0, 0, 0, 0) [0 0 0 0 3 0] | E7 x SO(10) x SU(2) x SU(2) x SU(3) x SU(6)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 258 / 258
+E6-6 21: (0, 0, 0, 0, 0, 0, 0, 2, 0) (0, 3, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 3 0] | E6 x SO(10) x SO(16) x SU(3)
+      1 colours, m = 4 (turn): net handed colourless 0, colour 258 / 258
+E6-6 22: (0, 0, 0, 0, 0, 0, 0, 2, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 3 0] | E6 x E8 x SO(10) x SU(3)
+      1 colours, m = 4 (turn): net handed colourless 0, colour 258 / 258
+E6-6 23: (0, 3, 0, 0, 0, 0, 0, 0, 0) (2, 0, 0, 0, 0, 0, 1, 0, 0) [0 0 0 0 3 0] | SO(10) x SO(10) x SO(16) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 258 / 258
+E6-6 24: (2, 0, 0, 0, 0, 0, 1, 0, 0) (6, 0, 0, 0, 0, 0, 0, 0, 0) [0 0 0 0 3 0] | E8 x SO(10) x SO(10) x SU(3)
+      1 colours, m = 2 (turn): net handed colourless 0, colour 318 / 318
+== E6-6: strings with a linked colour 24; (tied to, has handed colourless matter): {('turn', False): 34}
+E6-3 strings 2 {('turn', 'different', 'sets equal to their opposite: 2', ''): 4}
+A222-3 strings 15 {('torus', '3 and 3bar with the same X', 'sets equal to their opposite: 0', ''): 24, ('turn', 'different', 'sets equal to their opposite: 1', ''): 1, ('torus', '3 and 3bar with the same X', 'sets equal to their opposite: 2', 'empty'): 6}
+E6-6 strings 24 {('turn', 'different', 'sets equal to their opposite: 2', ''): 30, ('turn', '3 and 3bar with the same X', 'sets equal to their opposite: 2', 'empty'): 4}
+R8398: (J, W).V = 0 | norm 4 | J alone -5/12
+   colour triality of J: 0 with a = e1 - e2; 2 = a - b: not 0, so colour closes on the left and is NOT linked
+   J is centre plus hypercharge: [Fraction(-1, 3), Fraction(-1, 3), Fraction(-1, 3), Fraction(1, 2), Fraction(1, 2), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+state with colour and nothing else: left weight 1/3 + 1 = 4/3, a' M^2 / 4 = 4/3 - 1 = 1/3; M = 1.1547 / sqrt(a')

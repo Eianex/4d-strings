@@ -59,7 +59,8 @@ def test_t1_t2(i, c, fixed):
 
 
 def test_m1_and_su3_seven():
-    rows = [x for x in o.m1() if x[7]]
-    assert rows == [((3, 0), (3, 3, 0), (3, 3, 3, 3, 0, 0), False, 2, 1, 2, 1)]
+    rows = o.m1()
+    assert sum(x[6] for x in rows) == 131  # neutral fields; it was 43 while the Gram matrix was missing in the hypercharge (R12484)
+    assert sorted((x[0], *x[4:]) for x in rows if x[7]) == [((0, 1), 9, 2, 3, 2), ((0, 1), 11, 5, 5, 3), ((2, 1), 6, 1, 6, 1), ((3, 0), 2, 1, 2, 1), ((4, 0), 6, 1, 6, 1)]
     ok, gap = o.su3_seven()
     assert ok and gap[1] == 0 and gap[2] > 0

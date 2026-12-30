@@ -1,5 +1,7 @@
 # ORIGIN 6: el límite de seis dimensiones de T3
 
+> **Nota del 30 de diciembre de 2026, integración 76.** M1 tiene cinco clases neutras con dirección libre, no solo la del sector 3 (R12568). El programa y su prueba están arreglados.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al punto 4 y a la sección de M1.** «Las demás direcciones de M1 rompen el Modelo Estándar» es **falso**. A `origin6_other_models.m1` le falta la matriz de productos G en la hipercarga: M1 tiene 131 campos neutros, no 43 (R12484), y dos tríos neutros abren D = 6 cada uno (R12485). El programa y su prueba siguen con la fórmula vieja hasta que cierre `core-point51`: no usar `m1` para hipercargas.
 
 `opus-5.5-high` (Opus 5.6), 27 de diciembre de 2026. IDs R8480 a R8497, solo propuestas. Continúa [origin-5.md](origin-5.md). Un autor, sin revisar.

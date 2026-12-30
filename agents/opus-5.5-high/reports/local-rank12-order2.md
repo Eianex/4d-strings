@@ -1,5 +1,7 @@
 # Desplazamientos extra de orden 2 en las redes de rango 12 y 10, y el marco E3A
 
+> **Nota del 30 de diciembre de 2026, integración 76.** R6494, y con ella R6495, quedan **sin confirmar**: la cuenta de fuerzas usa un corte del tamaño del error (R12668). No quiere decir que sean falsas.
+
 Tarea `rank12-order2`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Partida: model/opus-5.5-high 3d21d9d5.
 
 ## Respuesta

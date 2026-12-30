@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 244,
-  "resultado": 180,
-  "apartado": 466,
-  "en reserva": 188,
+  "abierto": 245,
+  "resultado": 182,
+  "apartado": 470,
+  "en reserva": 189,
   "descartado": 223,
   "candidato": 4,
   "fuera de alcance": 20
@@ -23,7 +23,7 @@
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La cuerda de trabajo es M56, confirmada por un segundo programa; es candidata, igual que M2. Un punto suyo, con 28 campos encendidos, está en equilibrio según dos programas; pero corregido: con sus masas de verdad las tres fuerzas no se juntan en él, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta, y M1 también. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, mantiene pequeñas por sí sola sus seis direcciones escondidas. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La cuerda de trabajo es M56, confirmada por un segundo programa; es candidata, igual que M2. Un punto suyo, con 28 campos encendidos, está en equilibrio según dos programas; pero corregido: con sus masas de verdad las tres fuerzas no se juntan en él, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta, y M1 también; a los puntos guardados de M60 les sobra una fuerza. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, sujeta por sí sola sus seis direcciones escondidas, y ninguna tiene demostrado un equilibrio que dure. Eso es lo primero que falta. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
   },
   {
@@ -36,6 +36,12 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque la materia no es el espejo de la antimateria. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12680-R12690",
     "agents/opus-5.5-high/reports/core-side.md",
     "R12380-R12389",
     "agents/opus-5.5-high/reports/core-levels.md",
@@ -84,8 +90,8 @@
     "notes/prime-intercept-rule.md",
     "R001"
    ],
-   "reason": "Abierta, y es el centro del trabajo. Su mejor forma de hoy tiene tres pasos, y el tercero se apoya en un hecho medido y pide menos condiciones que antes. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. Sigue puesto a mano que las seis escondidas se queden pequeñas, y ahora se sabe que no sale de la ley: en M56 y M60 pueden abrirse con nuestras fuerzas enteras. No explica el 4, ni por qué dos direcciones son enormes, ni las tres familias."
+   "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco, y si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Lo que sigue a mano son cuatro frases: una cuerda cerrada que interactúa poco, como mucho un juego de compañeros por lado, un espacio plano que dura y un interior normal. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa."
   },
   {
    "id": "leyclases",
@@ -174,6 +180,10 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); planos que giran: un número impar, y no uno",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12680-R12690",
     "agents/opus-5.5-high/reports/core-free.md",
     "R12520-R12525",
     "agents/opus-5.5-high/reports/core-statement.md",
@@ -190,7 +200,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con condiciones: el paso 1 es el punto de partida, y los pasos 2 y 3 usan un solo hecho: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. El electrón ya no hace falta como dato.",
-   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran tres frases: que actúe una sola operación, que conserve la supersimetría y, corregido el 30 de diciembre, que los campos internos sean libres. Basta un interior normal, de energías discretas. Sigue impuesto que haya una cuerda heterótica débilmente acoplada, con un lado de supercuerda. También hace falta otro dato que se olvidaba: el color no tiene mano neta; sin él, 8 dimensiones no caen. Que el giro actúe solo en un lado de la cuerda no sale de aquí, y tampoco hace falta. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Demostrado a mano por esta línea y revisado por Astra por su cuenta (su R8391): se sostiene, y basta mirar las operaciones de dos en dos. La misma revisión enseña que el 3 no es obligatorio: también valen dos medias vueltas."
+   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran tres frases: que actúe una sola operación, que conserve la supersimetría y, corregido el 30 de diciembre, que los campos internos sean libres. Basta un interior normal, de energías discretas. Siguen impuestas cuatro frases: una cuerda cerrada que interactúa poco a toda distancia; como mucho un juego de compañeros de espín en cada lado; un espacio plano, igual en todas partes y que dura; y un interior normal. Que solo un lado tenga compañeros ya se deduce. También hacen falta dos datos que la frase corta callaba: el color no tiene mano neta, y nada más con mano lleva a la vez color y fuerza débil. Sin ellos, o con una cuerda abierta, 8 dimensiones no quedan excluidas. Que el giro actúe solo en un lado de la cuerda no sale de aquí, y tampoco hace falta. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Dicho sin la palabra «grande», para no dar vueltas en círculo: de todos los mundos con un número de direcciones sin fin de 3 a 10, solo el de 4 admite nuestro quark. Demostrado a mano por esta línea y revisado por Astra por su cuenta (su R8391): se sostiene, y basta mirar las operaciones de dos en dos. La misma revisión enseña que el 3 no es obligatorio: también valen dos medias vueltas."
   },
   {
    "id": "leymedias",
@@ -506,6 +516,11 @@
    "cases": "tres familias; k_Y = 5/3; solo un tercio de vuelta; un único quark up pesado; el número bariónico es una fuerza; un punto con equilibrio hasta ocho campos, fuerzas, protón y charm ligero; tau unas 70 veces de menos; sus familias van de tres en tres; dos o tres neutrinos quedan unidos a campos sin masa",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12663",
+    "R12667",
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12709",
     "agents/opus-5.5-high/reports/core-neutral.md",
     "R12464-R12468",
     "agents/opus-5.5-high/reports/core-room.md",
@@ -521,8 +536,8 @@
     "R12120-R12136",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: el charm ya sale ligero, pero el tau y el muon salen demasiado ligeros; le quedan partículas sueltas de carga 1/2, un plano escondido puede abrirse y los neutrinos fallan hasta cuatro campos; más allá no está decidido.",
-   "text": "Red A₇²D₅² menos un trozo A₂, la misma de la que parte M56, con desplazamiento (8, 6, 9, 24). Su informe la llama N3. El término directo que da masa a los quarks up no existe; el primero lleva un campo encendido y deja una sola masa, con coeficiente exacto 2,23526 (corregido: 1,58057 olvidaba un factor √2). Contar quarks es en ella una fuerza de la cuerda. Entera, sobran seis dobletes de carga 1/2 sin masa; rota arriba, en los tres puntos medidos el protón muere pronto; rota por debajo de unos 5 · 10¹⁰ GeV, las tres fuerzas se juntan y el protón vive, con las supercompañeras hacia 10¹¹ GeV. El equilibrio aguanta con los coeficientes calculados. Problemas: los leptones; seis dobletes de carga 1/2 por debajo de unos 4 · 10⁶ GeV si el protón ha de vivir; el bottom nace más pesado que el top; hay términos que rompen el número leptónico, y los neutrinos, mirados ya en tres puntos, se juntan con campos neutros sin masa y pesarían unos 115 GeV; un término de ocho valores podría arreglarlo, y su coeficiente no se ha calculado; unos 25 valores están elegidos. Un programa, tamaños con coeficiente 1. A su favor tiene una razón para las familias: las partículas solo salen en múltiplos de tres, y tres es el menor que no es cero. También valdrían seis o nueve, y la red derecha E₆ que lo consigue está elegida. El strange y el muon no están obligados a pesar igual."
+   "reason": "Abierta: el charm ya sale ligero, pero el tau y el muon salen demasiado ligeros; le quedan partículas sueltas de carga 1/2, un plano escondido puede abrirse, en sus puntos guardados el número bariónico sigue siendo una fuerza entera y los neutrinos fallan hasta cuatro campos; más allá no está decidido.",
+   "text": "Red A₇²D₅² menos un trozo A₂, la misma de la que parte M56, con desplazamiento (8, 6, 9, 24). Su informe la llama N3. El término directo que da masa a los quarks up no existe; el primero lleva un campo encendido y deja una sola masa, con coeficiente exacto 2,23526 (corregido: 1,58057 olvidaba un factor √2). Contar quarks es en ella una fuerza de la cuerda. Contado con enteros, en sus cinco puntos guardados quedan 16 fuerzas: las 12 nuestras, tres ocultas y esa, porque los dos campos que la romperían, E y G′, están apagados. Con los dos encendidos quedarían 15; en esos puntos no se ha resuelto. Entera, sobran seis dobletes de carga 1/2 sin masa; rota arriba, en los tres puntos medidos el protón muere pronto; rota por debajo de unos 5 · 10¹⁰ GeV, las tres fuerzas se juntan y el protón vive, con las supercompañeras hacia 10¹¹ GeV. El equilibrio aguanta con los coeficientes calculados. Problemas: los leptones; seis dobletes de carga 1/2 por debajo de unos 4 · 10⁶ GeV si el protón ha de vivir; el bottom nace más pesado que el top; hay términos que rompen el número leptónico, y los neutrinos, mirados ya en tres puntos, se juntan con campos neutros sin masa y pesarían unos 115 GeV; un término de ocho valores podría arreglarlo, y su coeficiente no se ha calculado; unos 25 valores están elegidos. Un programa, tamaños con coeficiente 1. A su favor tiene una razón para las familias: las partículas solo salen en múltiplos de tres, y tres es el menor que no es cero. También valdrían seis o nueve, y la red derecha E₆ que lo consigue está elegida. El strange y el muon no están obligados a pesar igual."
   },
   {
    "id": "m60azc",
@@ -534,11 +549,13 @@
    "cases": "equilibrio hasta ocho campos; fuerzas de 10⁹ a 10¹² GeV; charm ÷ top 0,003, elegido; tau unas 70 veces de menos",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12663",
     "agents/opus-5.5-high/reports/core-charm60.md",
     "R12263-R12272",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierto: junta equilibrio, fuerzas, protón y charm; falla en el tau, en el muon y, hasta cuatro campos, en los neutrinos.",
+   "reason": "Abierto: junta equilibrio, fuerzas, protón y charm; le sobra una fuerza, la que cuenta quarks, y falla en el tau, en el muon y, hasta cuatro campos, en los neutrinos.",
    "text": "Se llega a él apagando 11 valores pequeños del punto A. El término directo del charm es cero; el charm pesa por un rodeo, una pequeña mezcla entre dos Higgs, con coeficientes calculados. El 0,003 se consigue moviendo una dirección libre: es un número elegido, no predicho. El tau es cero hasta siete valores y el siguiente término es unas 70 veces pequeño, por tamaño y sin coeficiente. En el otro punto guardado pasa al revés: el bottom y el tau no pueden ser ligeros a la vez. Son dos puntos y sus vecinos, no toda la cuerda. Un autor y un programa."
   },
   {
@@ -738,6 +755,8 @@
    "cases": "niveles (1, 1, 5/3), impuestos: 1/3 por el color + 1/4 por la fuerza débil + 3Y²/5, como mucho 1",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12689",
     "agents/opus-5.5-high/reports/core-levels.md",
     "R12420",
     "R12421",
@@ -747,7 +766,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: hay una prohibición que un acelerador puede romper y ninguna predicción positiva.",
-   "text": "Con carga entera fuera del color solo caben siete clases de partícula ligera: neutro, electrón, leptón o Higgs, d, u, Q y la del bosón X de SU(5). Una partícula elemental ligera de carga 2, un quark de carga 5/3, un escalar con ocho colores o un triplete débil escalar tumbarían esta clase de cuerdas. Los dos últimos significarían que una dirección escondida está quieta; ese argumento, sin supersimetría, está sin revisar. Además: hay partículas de carga fraccionaria, a alguna masa; en M46 y M47 también de 1/4, así que 1/2, 1/3 y 1/6 no es una regla; un monopolo magnético de una sola unidad excluiría M56; con la materia conocida las tres fuerzas no se juntan, les faltan 12,4 unidades; y el dilatón tiene que pesar. Es una prohibición de la rama con una sola copia de cada fuerza; con dos caben 20 clases y ninguna de esas partículas la tumba. Escapan el nivel 2 de M51 y de M1, los estados atados por fuerzas ocultas y lo que pese como la cuerda. Es casi todo conocido y puesto junto. No separa los dos caminos ni prueba el paso de 26 a 10 y a 4. Con las sumas que toda teoría cuántica tiene que cumplir, la lista da algo más: familias enteras."
+   "text": "Con carga entera fuera del color solo caben siete clases de partícula ligera: neutro, electrón, leptón o Higgs, d, u, Q y la del bosón X de SU(5). Una partícula elemental ligera de carga 2, un quark de carga 5/3, un escalar con ocho colores o un triplete débil escalar tumbarían esta clase de cuerdas. Los dos últimos significarían que una dirección escondida está quieta; ese argumento, sin supersimetría, está sin revisar. Además: hay partículas de carga fraccionaria, a alguna masa; en M46 y M47 también de 1/4, así que 1/2, 1/3 y 1/6 no es una regla; un monopolo magnético de una sola unidad excluiría M56; con la materia conocida las tres fuerzas no se juntan, les faltan 12,4 unidades; y el dilatón tiene que pesar. Es una prohibición de la rama con una sola copia de cada fuerza; con dos caben 20 clases y ninguna de esas partículas la tumba. Escapan el nivel 2 de M51 y de M1, los estados atados por fuerzas ocultas y lo que pese como la cuerda. Es casi todo conocido y puesto junto. No separa los dos caminos ni prueba el paso de 26 a 10 y a 4. El tronco sin ramas prohíbe otra cosa: una escalera de copias del gluon, de masas m, 2m, 3m, a nuestro alcance. Eso pone a prueba que la cuerda interactúe poco, no el paso de 26 a 10 y a 4. Con las sumas que toda teoría cuántica tiene que cumplir, la lista da algo más: familias enteras."
   },
   {
    "id": "leyfamiliaentera",
@@ -849,9 +868,18 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Por qué no crecen las otras seis?",
-   "cases": "M1, M51, M56 y M60: las cuatro pueden abrir alguna",
+   "cases": "M1, M51, M56 y M60: las cuatro pueden abrir alguna; techo, unas cien longitudes de cuerda",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12680-R12690",
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12562",
+    "R12571",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12640-R12651",
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12700-R12708",
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12480-R12491",
     "agents/opus-5.5-high/reports/core-room.md",
@@ -867,8 +895,8 @@
     "R12291",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: es una de las cinco cosas que hoy se ponen a mano. No sale de la ley: con nuestras fuerzas enteras, M56 puede abrir una dirección, y M1, M51 y M60 un plano. Así, pedir seis pequeñas no elige entre ellas.",
-   "text": "La primera prueba, mirar cada campo por separado, era mala: seis de los 32 no la pasan, pero uno solo no mueve el plano. Hay que mirar tríos con carga total cero. Los que respetan nuestras fuerzas se endurecen, si solo el dilatón rompe la supersimetría con energía cero, un vacío que no se ha encontrado; y sin esa hipótesis están cerrados porque piden un campo prohibido. Corregido: eso valía para los campos sin girar. Contando los girados, dos campos de M56 con cargas opuestas suman cero y hacen de tamaño. Ni las cargas, ni nuestras fuerzas, ni la paridad que guarda al protón lo impiden. Que pueda abrirse no quiere decir que se abra. En el punto de trabajo de M56 no se ha encontrado nada que la sujete."
+   "reason": "Abierta, y con la pregunta más clara: hay un techo que las limita, pero no se conoce qué las sujeta. Con nuestras fuerzas enteras, M56 puede abrir una dirección, y M1, M51 y M60 un plano.",
+   "text": "Lo que era una frase puesta a mano, «dos grandes y seis no», se ha repartido. El dos sale de la mano del quark. Que las seis no pasen de unas cien longitudes de cuerda sale de que la cuerda interactúe poco y de lo que miden nuestras fuerzas. Entre una y cien longitudes, nada las limita. Queda sin causa conocida que se queden donde están. Se han buscado frenos en las cuatro cuerdas y no aparece ninguno con la supersimetría exacta; en M51, los dos términos que podían frenar valen cero exacto. En M56, si la supersimetría la rompe solo el dilatón, ninguna de sus 13 direcciones libres sale hacia fuera; pero esa manera de romperla está excluida con la métrica más simple. Hace falta otro ingrediente que complete la rotura, y no se ha encontrado en M56."
   },
   {
    "id": "leydilaton",
@@ -880,6 +908,9 @@
    "cases": "2 × 2 = 4 estados: dos del gravitón, el dilatón y el axión",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12706",
+    "R12707",
     "agents/opus-5.5-high/reports/core-axion.md",
     "R12171",
     "agents/opus-5.5-high/reports/core-hidden56.md",
@@ -2286,13 +2317,15 @@
    "cases": "48 tamaños libres en el plano quieto, 0 en cada uno de los girados",
    "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12680-R12690",
     "agents/opus-5.5-high/reports/core-sizes.md",
     "R12200",
     "R12211",
     "agents/opus-5.5-high/reports/core-large.md",
     "R10860-R10871"
    ],
-   "reason": "Abierta: la ley dice cuántas pueden ser grandes, no que lo sean. Nada de lo mirado impide cerrar el plano quieto en cualquier tamaño.",
+   "reason": "Abierta: la ley dice cuántas pueden ser grandes, y son las que vemos; no dice cómo crecieron ni qué las mantiene planas. Nada de lo mirado impide cerrar el plano quieto en cualquier tamaño.",
    "text": "Moverse por el espacio pide que los dos lados de la cuerda vayan a la vez, y eso solo pasa donde ninguno gira. El tamaño libre es el propio gravitón cuando es igual en todas partes. Que haya crecido pide una expansión inicial, que se impone. Otro argumento conocido, el de los choques entre cuerdas, permite tres direcciones de espacio en cualquier paso; el nuestro permite 25, luego 9, luego 3. Coinciden solo en el tercero, sin causa conocida. Las simulaciones de ese argumento se contradicen."
   },
   {
@@ -2580,6 +2613,8 @@
    "cases": "tres familias netas; k_Y/k₂ = 5/3; equilibrio hasta términos de siete campos; ningún Higgs ligero toca a los up; nada protege al protón; un plano escondido puede abrirse",
    "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12560-R12567",
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12480-R12483",
     "agents/opus-5.5-high/reports/core-sizes.md",
@@ -2594,8 +2629,8 @@
     "R11231",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "En reserva, detrás de M56, con dos fallos y un plano que puede abrirse. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
-   "text": "Es la fila 271 de las 441 cuerdas con la operación de la hipercarga en los dos bloques E₈ y otra más, h. Un segundo programa confirma las tres familias, las cargas enteras, la hipercarga en 5/3 y los 12 mensajeros conocidos sin fuerza oculta. Hay un punto con D = 0 y F = 0 hasta términos de siete campos, con 18 valores puestos a cero; con ocho no se ha calculado. Corregido: el punto anterior solo aguanta tres campos. Se retira un fallo que le achacábamos, «sus vacíos no son los de la ley»: escrita desde otra cuerda madre, lo son. Ninguna masa está calculada. A su favor: ningún campo sin girar, tampoco con carga, mueve un plano escondido. Corregido: no es la más rígida. Dos tríos de campos girados suman cero y abren un plano. Si su punto de equilibrio lo frena está sin decidir, a falta de dos coeficientes de seis campos."
+   "reason": "En reserva, detrás de M56, con tres fallos y un plano que puede abrirse. En su punto P queda una fuerza de más, B − L, sobre toda la materia corriente. El Higgs que puede quedar ligero no da masa a los quarks up: su primer término pide ocho valores más. Y nada protege al protón.",
+   "text": "Es la fila 271 de las 441 cuerdas con la operación de la hipercarga en los dos bloques E₈ y otra más, h. Un segundo programa confirma las tres familias, las cargas enteras, la hipercarga en 5/3 y los 12 mensajeros conocidos sin fuerza oculta. Hay un punto con D = 0 y F = 0 hasta términos de siete campos, con 18 valores puestos a cero; con ocho no se ha calculado. Corregido: el punto anterior solo aguanta tres campos. Se retira un fallo que le achacábamos, «sus vacíos no son los de la ley»: escrita desde otra cuerda madre, lo son. Ninguna masa está calculada. A su favor: ningún campo sin girar, tampoco con carga, mueve un plano escondido. Corregido: no es la más rígida. Dos tríos de campos girados suman cero y abren un plano. Su punto de equilibrio no lo frena: los dos coeficientes que faltaban valen cero exacto. Corregido: en ese punto quedan 13 fuerzas y no 12; el programa tomó un resto de cálculo de 10⁻⁷ por una fuerza rota. Hay puntos con las 12 justas, pero no se ha encontrado ninguno que conserve además el quark up pesado."
   },
   {
    "id": "leyasim",
@@ -3207,8 +3242,10 @@
    "certainty": "demostrado",
    "name": "Con los quarks que se ven, solo caben cuatro dimensiones",
    "cases": "dimensiones de 2 a 10",
-   "dates": "27 dic",
+   "dates": "27–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
     "agents/opus-5.5-high/reports/origin-review.md",
     "R8380",
     "R8381",
@@ -3316,8 +3353,10 @@
    "certainty": "demostrado",
    "name": "Tres colores no son especiales",
    "cases": "de 1 a 12 colores",
-   "dates": "27 dic",
+   "dates": "27–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
     "agents/opus-5.5-high/reports/origin-review.md",
     "R8384-R8386",
     "agents/opus-5.5-high/reports/origin-2.md",
@@ -5288,6 +5327,8 @@
    "cases": "tres familias; k_Y = 5/3; dos quarks up igual de pesados en sus 384 paridades; ningún equilibrio resuelto",
    "dates": "29 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12664",
     "agents/opus-5.5-high/reports/guarded-build.md",
     "R10521",
     "R10525",
@@ -5305,7 +5346,7 @@
     "R10967"
    ],
    "reason": "En reserva, como madre de M56. No es un modelo de nuestro universo: no está establecido que las fuerzas y el protón vayan bien a la vez, y el charm sale tan pesado como el top.",
-   "text": "Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Corregido: hay conjuntos de campos que juntan las fuerzas y guardan al protón con gauginos cerca de 3000 GeV, pero solo cumplen una parte de la condición de equilibrio D = 0. Con la condición entera, el mejor conjunto con un solo tamaño libre guarda al protón y falla en las fuerzas por 1,76 unidades; se tolera 0,5. A un lazo y sin correcciones de la cuerda. Los dos quarks up iguales son copias del mismo sitio, así que ningún desplazamiento más los separa; y los dos términos de cinco campos que se esperaba que aligerasen uno valen cero. Los neutrinos salen unas 35 veces ligeros (estimación) y quedan sueltas partículas de carga 1/2."
+   "text": "Red D₄⁶ menos un trozo A₂, desplazamiento (18, 0, 52, 34, 51, 2). Corregido: hay conjuntos de campos que juntan las fuerzas y guardan al protón con gauginos cerca de 3000 GeV, pero solo cumplen una parte de la condición de equilibrio D = 0. Con la condición entera, el mejor conjunto con un solo tamaño libre guarda al protón y falla en las fuerzas por 1,76 unidades; se tolera 0,5. A un lazo y sin correcciones de la cuerda. Los dos quarks up iguales son copias del mismo sitio, así que ningún desplazamiento más los separa; y los dos términos de cinco campos que se esperaba que aligerasen uno valen cero. Contadas con enteros, en su juego de 15 valores quedan 40 fuerzas: las 12 nuestras y 28 ocultas. Los neutrinos salen unas 35 veces ligeros (estimación) y quedan sueltas partículas de carga 1/2."
   },
   {
    "id": "m43hijas",
@@ -5333,6 +5374,15 @@
    "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 64 fuerzas y 310 fermiones, confirmados por un segundo programa; un punto con 28 campos en equilibrio, confirmado por otro programa; las tres fuerzas no se juntan en su punto; fallan los tamaños de las masas, charm ÷ top 0,55 y hace falta 0,003; su axión no explica el neutrón; una dirección escondida puede abrirse",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12661",
+    "R12669",
+    "agents/opus-5.5-high/reports/core-ends.md",
+    "R12620-R12628",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12640-R12651",
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12700-R12708",
     "agents/opus-5.5-high/reports/core-check70.md",
     "R12400-R12410",
     "agents/opus-5.5-high/reports/core-neutral.md",
@@ -5380,8 +5430,8 @@
     "R10662",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Candidata, y es la cuerda de trabajo de la versión B. No es un modelo de nuestro universo: las fuerzas no se juntan en su punto, las masas de las familias le salen mal, y una dirección escondida puede abrirse. Quedan abiertos la intensidad de las fuerzas y el ángulo de la fuerza fuerte.",
-   "text": "Un segundo programa de la misma línea da la misma lista, carga por carga. Es una sola operación sobre la red A₇²D₅² menos un A₂; también se llega a ella como hija 51 de M43. Primer problema: nada fija la intensidad común de las fuerzas; sus grupos ocultos no pueden frenarla. Si se da esa intensidad, su SO(8) oculto fija la escala de la supersimetría. Segundo: 28 componentes de carga 1/2 que nada encierra; la más ligera es estable; en el punto de 28 campos dos parejas siguen sin masa hasta ocho valores. Tercero: el equilibrio, resuelto hasta cuatro campos con los coeficientes calculados y sin ecuaciones sueltas hasta seis; con siete queda abierto. Corregido: los 12 conjuntos guardados antes no juntan las fuerzas con sus masas de verdad, ninguno. Tiene 192 paridades que guardan al protón de sus tres parejas de quarks d de más. Cuarto: las masas. En el punto nuevo ninguna es cero, pero el charm sale a la mitad del top. El conjunto anterior, que lo dejaba sin masa y hacía pesar igual al strange y al muon, está apartado. El campo 25 no sirve para el charm: no puede encenderse. Las 192 paridades son un solo caso visto de varias maneras. Lo del strange y el muon viene de dentro: con la parte de orden 3 sola, M56 es un mundo de seis familias con el leptón como cuarto color, donde la hipercarga vale 2/3 + 1 = 5/3. Para separarlos hay que encender un valor que note ese cuarto color. De las 70 cuerdas parecidas, ninguna la supera. Su ventaja, un solo up pesado, ya no es exclusiva: M60 la tiene sin el 2. En M56 el número tres no está protegido: es uno más entre los que caben. Un monopolo magnético de una sola unidad la excluiría. Quinto: nada explica que el neutrón no tenga las cargas separadas; su axión lo empuja una fuerza oculta. Sexto: dos campos girados de cargas opuestas pueden abrir una dirección y dejar cinco dimensiones sin tocar nuestras fuerzas. Séptimo, corregido: con las masas del propio punto las tres fuerzas se separan 5,5 veces el error, y el límite es 0,5; con masas libres se juntaban, pero eso ajustaría casi cualquier dato. Octavo: los neutrinos tienen masa, y sale unas mil veces pequeña. En marcha, sin conclusiones: si algún otro punto suyo junta las fuerzas."
+   "reason": "Candidata, y es la cuerda de trabajo de la versión B. No es un modelo de nuestro universo: las fuerzas no se juntan en su punto, las masas de las familias le salen mal, y una dirección escondida puede abrirse. Lo que sí tiene, contado con enteros: solo nuestras fuerzas actúan sobre la materia corriente. Quedan abiertos la intensidad de las fuerzas y el ángulo de la fuerza fuerte.",
+   "text": "Un segundo programa de la misma línea da la misma lista, carga por carga. Es una sola operación sobre la red A₇²D₅² menos un A₂; también se llega a ella como hija 51 de M43. Primer problema: nada fija la intensidad común de las fuerzas; sus grupos ocultos no pueden frenarla, y en el punto de trabajo solo queda uno que se haga fuerte. Si se da esa intensidad, su SO(8) oculto fija la escala de la supersimetría. Segundo: 28 componentes de carga 1/2 que nada encierra; la más ligera es estable; en el punto de 28 campos dos parejas siguen sin masa hasta ocho valores. Tercero: el equilibrio, resuelto hasta cuatro campos con los coeficientes calculados y sin ecuaciones sueltas hasta seis; con siete queda abierto. Corregido: los 12 conjuntos guardados antes no juntan las fuerzas con sus masas de verdad, ninguno. Tiene 192 paridades que guardan al protón de sus tres parejas de quarks d de más. Cuarto: las masas. En el punto nuevo ninguna es cero, pero el charm sale a la mitad del top. El conjunto anterior, que lo dejaba sin masa y hacía pesar igual al strange y al muon, está apartado. El campo 25 no sirve para el charm: no puede encenderse. Las 192 paridades son un solo caso visto de varias maneras. Lo del strange y el muon viene de dentro: con la parte de orden 3 sola, M56 es un mundo de seis familias con el leptón como cuarto color, donde la hipercarga vale 2/3 + 1 = 5/3. Para separarlos hay que encender un valor que note ese cuarto color. De las 70 cuerdas parecidas, ninguna la supera. Su ventaja, un solo up pesado, ya no es exclusiva: M60 la tiene sin el 2. En M56 el número tres no está protegido: es uno más entre los que caben. Un monopolo magnético de una sola unidad la excluiría. Quinto: nada explica que el neutrón no tenga las cargas separadas; su axión lo empuja una fuerza oculta. Sexto: dos campos girados de cargas opuestas pueden abrir una dirección y dejar cinco dimensiones sin tocar nuestras fuerzas. Séptimo, corregido: con las masas del propio punto las tres fuerzas se separan 5,5 veces el error, y el límite es 0,5; con masas libres se juntaban, pero eso ajustaría casi cualquier dato. El tamaño de esa dirección no explica por qué una familia pesa mucho y dos poco. Octavo: los neutrinos tienen masa, y sale unas mil veces pequeña. En marcha, sin conclusiones: si algún otro punto suyo junta las fuerzas."
   },
   {
    "id": "m56theta",
@@ -5408,9 +5458,16 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "¿Puede abrirse una dirección escondida de M56?",
-   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; encendido ya en el punto de trabajo; solo lo sujeta un vacío supuesto; lo que se abre es un segmento",
+   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; encendido ya en el punto de trabajo; ningún freno conocido; lo que se abre es un segmento, con una familia a lo largo y una en cada extremo",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-ends.md",
+    "R12620-R12628",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12640-R12651",
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12707",
+    "R12708",
     "agents/opus-5.5-high/reports/core-open.md",
     "R12604-R12610",
     "agents/opus-5.5-high/reports/core-push.md",
@@ -5429,8 +5486,8 @@
     "R12206",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: sí puede, con el color, la fuerza débil, la hipercarga y la paridad del protón enteros. En el punto de trabajo mide 1,2 veces la cuerda y solo la obliga a quedarse ahí una rotura de la supersimetría que se supone, no que se haya encontrado.",
-   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el punto de trabajo, de 28 valores, el par ya está encendido; el término que parecía ir en contra se acomoda, y hasta siete campos no hay freno. La cuenta es fiable hasta 1,5 veces el tamaño de la cuerda. Calculados los nueve acoplos, la supersimetría rota lo empuja hacia dentro si la rompe solo el dilatón y con energía cero, un vacío que no se ha encontrado; si más de 0,59 de la rotura viene de los planos de 1/6, el signo cambia. Lo que se abre es un segmento con dos extremos: una familia vive en todo él y dos en los extremos, así que la mano de los quarks no lo prohíbe. De la cuerda de cinco dimensiones del final se conocen sus fuerzas y su materia contadas, no ordenadas. Clase por clase, exacto; con todo encendido, argumento físico."
+   "reason": "Abierta: sí puede, con el color, la fuerza débil, la hipercarga y la paridad del protón enteros. En el punto de trabajo mide 1,2 veces la cuerda, y nada conocido la obliga a quedarse ahí.",
+   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el punto de trabajo, de 28 valores, el par ya está encendido; el término que parecía ir en contra se acomoda, y hasta siete campos no hay freno. La cuenta es fiable hasta 1,5 veces el tamaño de la cuerda. Calculados los nueve acoplos, la supersimetría rota lo empuja hacia dentro si la rompe solo el dilatón y con energía cero, y ese caso está excluido con la métrica más simple; si el dilatón y los tres planos se reparten la rotura por igual, sigue hacia dentro, y con otros repartos no; si más de 0,59 de la rotura viene de los planos de 1/6, el signo cambia. Lo que se abre es un segmento con dos extremos: una familia vive en todo él y una en cada extremo, así que la mano de los quarks no lo prohíbe. De la cuerda de cinco dimensiones del final se conocen sus fuerzas y su materia contadas, no ordenadas. Clase por clase, exacto; con todo encendido, argumento físico."
   },
   {
    "id": "m56j27",
@@ -5460,6 +5517,11 @@
    "cases": "equilibrio hasta cuatro campos con coeficientes calculados; error de las fuerzas 5,5 y el límite es 0,5; charm ÷ top 0,55 y hace falta 0,003",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12661",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12640",
+    "R12649",
     "agents/opus-5.5-high/reports/core-check70.md",
     "R12400-R12410",
     "agents/opus-5.5-high/reports/core-point56.md",
@@ -5467,7 +5529,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierto: el equilibrio lo confirma otro programa. Fallan la unión de las tres fuerzas, corregida, y los tamaños de las masas.",
-   "text": "Cargas y ecuaciones en equilibrio, solo nuestras fuerzas sobre la materia, masa para 37 de las 41 parejas de más, protón a salvo con supercompañeras de más de 2,1 × 10⁶ GeV y tres familias sin ninguna masa cero. El charm pesa casi la mitad que el top, y tendría que pesar unas 300 veces menos; tampoco cuadran el muon ni el bottom con el tau. La causa: los mismos valores grandes que hacen pesar a las partículas de más hacen pesar a las familias. Elegidos: los 28 campos, sus tamaños, la escala de la supersimetría, la intensidad y un Higgs ajustado. Predicho: ningún número. Los tamaños de las masas son órdenes de magnitud. Hay 15 direcciones libres; en una muestra de ellas el charm baja a 0,04 veces el top. Dos programas de la misma línea."
+   "text": "Cargas y ecuaciones en equilibrio, solo nuestras fuerzas sobre la materia (recontado con enteros), masa para 37 de las 41 parejas de más, protón a salvo con supercompañeras de más de 2,1 × 10⁶ GeV y tres familias sin ninguna masa cero. El charm pesa casi la mitad que el top, y tendría que pesar unas 300 veces menos; tampoco cuadran el muon ni el bottom con el tau. La causa: los mismos valores grandes que hacen pesar a las partículas de más hacen pesar a las familias. Elegidos: los 28 campos, sus tamaños, la escala de la supersimetría, la intensidad y un Higgs ajustado. Predicho: ningún número. Los tamaños de las masas son órdenes de magnitud. Hay 13 direcciones libres, no 15; en una muestra de ellas el charm baja a 0,04 veces el top. Dos programas de la misma línea."
   },
   {
    "id": "m56doce",
@@ -6859,15 +6921,17 @@
    "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Un techo para las seis: la fuerza débil lo pone",
-   "cases": "caben 1/α celdas, de 12 a 50; de 100 a 300 longitudes de cuerda como mucho",
+   "cases": "caben 1/α celdas, de 12 a 50; dicho sin espacio, de 50 a 209 copias de cada gluon; unas cien longitudes de cuerda como mucho",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12683-R12685",
     "agents/opus-5.5-high/reports/core-room.md",
     "R12540-R12551",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado de orden de magnitud: no pueden ser enormes con las fuerzas que medimos, si la cuerda interactúa poco. Es un techo, no un freno.",
-   "text": "Si una dirección escondida crece, la gravedad y las fuerzas se diluyen a la vez, y para conservar la fuerza medida la cuerda tiene que interactuar más. Al llegar a uno la cuenta deja de valer. El argumento es conocido; aquí se le han puesto los números de nuestras cuerdas. Nada empuja hacia atrás antes de ese techo, y un plano donde una fuerza se debilite al crecer podría saltárselo."
+   "text": "Si una dirección escondida crece, la gravedad y las fuerzas se diluyen a la vez, y para conservar la fuerza medida la cuerda tiene que interactuar más. Al llegar a uno la cuenta deja de valer. El argumento es conocido; aquí se le han puesto los números de nuestras cuerdas. Nada empuja hacia atrás antes de ese techo, y un plano donde una fuerza se debilite al crecer podría saltárselo. La versión sin espacio vale para cualquier interior: por debajo de la masa de la cuerda cabe un centenar de copias de cada gluon. Los tamaños entre cien longitudes y 10¹⁴ no los excluye ningún dato por sí solo; hace falta suponer que la cuerda interactúa poco."
   },
   {
    "id": "leysujeta",
@@ -6876,9 +6940,12 @@
    "state": "resultado",
    "certainty": "calculado con código",
    "name": "Las cuatro cuerdas miradas pueden abrir direcciones",
-   "cases": "M1: 4 clases de 59; M51: 3 de 17; M56: una dirección; M60: un plano",
+   "cases": "M1: 4 clases de 59; M51: 3 de 17, y su punto P crece; M56: una dirección; M60: un plano",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12560-R12562",
+    "R12571",
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12480-R12491",
     "agents/opus-5.5-high/reports/core-open.md",
@@ -6899,6 +6966,8 @@
    "cases": "131 campos neutros; dos tríos con carga total cero; uno ya encendido",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12568",
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12484-R12488",
     "agents/opus-5.5-high/reports/core-open.md",
@@ -6915,15 +6984,17 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "¿Puede abrirse un plano escondido de M51?",
-   "cases": "dos tríos de campos girados; faltan dos coeficientes de seis campos",
+   "cases": "dos tríos de campos girados; los dos coeficientes que podían frenarlos valen cero",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12560-R12562",
     "agents/opus-5.5-high/reports/core-hold.md",
     "R12480-R12483",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: con lo demás apagado, sí; en su punto de equilibrio no se sabe.",
-   "text": "Los dos tríos suman carga cero y ningún término los frena hasta seis campos. En el punto guardado, con más campos encendidos, dos términos de seis campos deciden, y sus coeficientes se están calculando."
+   "reason": "Abierta: sí puede, también desde su punto de equilibrio. Serían seis dimensiones.",
+   "text": "Los dos tríos suman carga cero. En el punto guardado se ha hecho crecer el segundo trío paso a paso, y a cada paso hay equilibrio sin apagar ningún otro valor. Los dos términos de seis campos que podían frenarlo son suma de dos piezas iguales y contrarias: cero exacto. Que el final sea de seis dimensiones con todo encendido es un argumento físico."
   },
   {
    "id": "leyneutrinos",
@@ -6941,6 +7012,162 @@
    ],
    "reason": "Resultado: a las tres se les pide ya lo mismo. Ninguna queda descartada por los neutrinos, y ninguna los predice.",
    "text": "En M56 los seis neutros que hacen falta reciben masa, y el neutrino más pesado sale de unas 3 cienmilésimas de eV cuando hacen falta 0,05. En los tres puntos de M60 dos o tres neutrinos se unen a campos sin masa y pesarían unos 115 GeV, salvo que un término de ocho valores lo arregle. Son órdenes de magnitud, con coeficientes de tamaño 1."
+  },
+  {
+   "id": "leyd8",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Por qué ocho dimensiones no valen",
+   "cases": "fuerzas en cada suma: 3 en D = 4, 5 en D = 8; el color ocupa 3; 12 tripletes por doblete, y hay 0",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12801",
+    "R12803",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con tres condiciones: D = 8 queda excluida, y una segunda derivación de esta misma línea lo confirma. No es una revisión de fuera.",
+   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, color sin mano neta y nada más con mano que lleve color y fuerza débil. Abierto: con cuerdas de extremos abiertos las sumas pueden salir; en un toro plano aparece siempre un taquión, en general no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
+  },
+  {
+   "id": "leytrescolores",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: que los tres colores salgan de la ley",
+   "cases": "hipercarga del quark 1/2 ÷ N: 1/2, 1/4, 1/6, 1/8, 1/10; pasan 3, 5, 7…",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: el 3 del color se observa, no se deduce. La ley da cuatro dimensiones con cualquier número de colores desde dos.",
+   "text": "El 1/6 del quark es 1/2 repartido entre tres colores, pero el producto da 1/2 con cualquier número. Con un color no hay mano: el quark sería el espejo del leptón. Con un número par, el protón sería un bosón con media carga. Así que tres es el menor número impar mayor que uno, y nada obliga a tomar el menor: con cinco todo lo mirado pasa. Saldría justo tres si una familia entera fuera una sola pieza de una sola fuerza, SO(10); eso no está en la ley ni se ha observado. Casi todo es física conocida."
+  },
+  {
+   "id": "leytrespartes",
+   "parent": "leydura",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: tres planos girados dan las tres partes de la energía cero",
+   "cases": "se piden 2 partes más las del dilatón; un círculo pone 2; vale de D = 3 a 9",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12760-R12770",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como razón del 4: es contabilidad. La cuenta 1 + 1 + 1 = 3 es correcta, pero la energía cero a primer orden se consigue en cualquier dimensión de 3 a 9.",
+   "text": "Lo difícil no es que la energía sea cero, sino que dure. Con un tercio de vuelta igual en los dos lados quedan nueve tamaños libres que nada sujeta. Si solo ellos rompen la supersimetría, los campos de los puntos fijos sin otra masa se encienden. Con ayuda del dilatón, esos campos piden que ponga al menos la mitad, y la dirección que rompe, como mucho la mitad: ningún reparto deja las dos cosas sujetas a primer orden. Se reabre si aparece un motivo para que cada dirección escondida ponga media parte en cualquier dimensión."
+  },
+  {
+   "id": "tercioambos",
+   "parent": "leytrespartes",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Nueve cuerdas con el tercio igual en los dos lados",
+   "cases": "38 guardadas con tres familias y k_Y = 5/3; 29 no pueden romper el grupo mayor; quedan 9",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12771",
+    "agents/opus-5.5-high/reports/w-minus.md",
+    "R8565",
+    "R8566",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: ninguna está estudiada. Les falta el equilibrio, las masas, el protón y las fuerzas.",
+   "text": "Se guardaron al buscar otra cosa, una simetría que protegiera al Higgs. En las nueve, alguna pieza de las familias vive por fuerza en un punto fijo, así que la energía cero hecha solo con los tamaños las estropearía. Las 14 que podrían tener toda la familia sin girar son justo cuerdas en las que el grupo mayor no se puede romper. Es una lista, no un teorema. Si se miran, que sea por sus familias y su top, no por la energía cero."
+  },
+  {
+   "id": "leydura",
+   "parent": "leytrespasos",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Qué hace que un mundo así dure?",
+   "cases": "ninguna cuerda guardada con un equilibrio demostrado; el dilatón no puede solo; hay que juntar 3 partes, y M56 muestra 1,29",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12760-R12771",
+    "agents/opus-5.5-high/reports/core-share42.md",
+    "R12740-R12751",
+    "agents/opus-5.5-high/reports/core-trunk.md",
+    "R12688",
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12700-R12709",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12650",
+    "R12651",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta, y es lo primero que le falta a la ley: una cuerda con la supersimetría rota y un equilibrio que se demuestre estable.",
+   "text": "Hay que sujetar a la vez el dilatón, que fija la intensidad de las fuerzas, los tamaños escondidos y la energía del vacío. Una sola fuerza oculta que se hace fuerte empuja al dilatón hacia fuerzas cada vez más débiles. Dos podrían frenarse, pero en el punto de trabajo de M56 no cabe una segunda con la paridad que guarda al protón. Y el dilatón solo no vale con ninguna fuerza oculta si su métrica es la más simple: el vacío sería una cresta y no un valle. Hace falta juntar 3 partes: el dilatón pone 1, el tamaño de un plano hasta 1 y el de un segmento hasta 2. El segmento de M56 pone hoy el 0,6 % del total, y llegaría al 42 % con unas 9 veces la longitud de la cuerda, donde la cuenta ya no vale. Ninguna de las cuatro cuerdas miradas muestra lo que falta, así que esto no sirve para elegir entre ellas; tampoco es una prueba de imposibilidad. Los tres planos que giran tampoco dan la razón: la cuenta de las 3 partes sale en cualquier dimensión de 3 a 9."
+  },
+  {
+   "id": "m56solodil",
+   "parent": "leydura",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: el dilatón rompe él solo la supersimetría, con energía cero",
+   "cases": "masa² media = 2 − 6 p²; con p = 1, −4",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-hidden.md",
+    "R12706-R12708",
+    "agents/opus-5.5-high/reports/core-push15.md",
+    "R12640-R12651",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: con la métrica más simple del dilatón no hay valle, sea cual sea la fuerza oculta.",
+   "text": "Aquí p es la parte de la rotura que pone el dilatón. Tiene que ser menor que 0,577 si lo acompaña un campo sencillo. Era la hipótesis con la que el par de M56 se cerraba, y con la que ninguna de sus 13 direcciones libres salía hacia fuera. Esas cuentas son correctas, pero de una situación que no puede darse así. Se escapa quien corrija mucho la métrica, algo que en M56 no está calculado."
+  },
+  {
+   "id": "m56extremos",
+   "parent": "m56",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: el tamaño de una dirección hace pesada a una familia",
+   "cases": "1 a lo largo + 1 en cada extremo; 174 términos; charm ÷ top de 0,55 a 0,36 al doblar el par",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-ends.md",
+    "R12620-R12628",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada en M56: el tamaño dice dónde vive cada familia, pero no cuál pesa.",
+   "text": "Los campos de los extremos entran siempre de dos en dos, y nuestras fuerzas se reparten por la misma longitud que el top. Al dividir, el tamaño se va. En el punto de trabajo el efecto es el contrario del que se busca: el Higgs ligero vive a lo largo y da la misma masa a las dos familias de los extremos. Hace falta separar charm y top 180 veces más, y doblar el par los separa 1,5. No se ha mirado en M60."
+  },
+  {
+   "id": "leycuentafuerzas",
+   "parent": "numeros",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "Contar fuerzas con enteros, sin un corte",
+   "cases": "M1, 12; M56, 41; M43, 40; M60, 16; M51 en P, 13",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-cut.md",
+    "R12660-R12669",
+    "agents/opus-5.5-high/reports/core-point51.md",
+    "R12563",
+    "R12569",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: M1 y M56 dejan solo nuestras fuerzas sobre la materia corriente. A M51 en su punto P le sobra B − L, y a M60 la que cuenta quarks.",
+   "text": "Una fuerza rota tiene un tamaño y una entera mide cero, pero el ordenador nunca da cero justo. Un error de 10⁻¹⁴ en la ecuación deja un tamaño de 10⁻⁷ en el campo, y el corte del programa estaba ahí. Las cargas son fracciones y se pueden contar con enteros. Cuatro cuentas antiguas de cuerdas apartadas usan un corte parecido y quedan sin confirmar; no quiere decir que sean falsas."
   },
   {
    "id": "hetero",
@@ -19190,7 +19417,7 @@
     "R6892",
     "R6895-R6897"
    ],
-   "reason": "Abierto, y rival de M56 y M60: gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos completos mirados no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; pero allí el Higgs era ligero por una simetría. Con la misma prueba de neutrinos, 15 de esos 80 la pasan. Un plano puede abrirse, probablemente.",
+   "reason": "Abierto, y rival de M56 y M60: gira los dos lados de la cuerda, cada fuerza entra dos veces y todas sus cargas son enteras. En los 80 conjuntos completos mirados no salen juntos dos neutrinos con masa, mezcla de quarks y tres familias; pero allí el Higgs era ligero por una simetría. Con la misma prueba de neutrinos, 15 de esos 80 la pasan. Contadas con enteros, en su equilibrio de 35 valores quedan justo nuestras 12 fuerzas. Un plano puede abrirse, probablemente.",
    "text": "Código 551D40AD725A. Partículas de más: 1 Q, 8 d, 5 L, 2 e, 1 octete de color, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 55 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Fue candidato hasta el 29 de diciembre. Lo decide una cuenta de cargas, no un punto, así que mover el equilibrio no lo arregla; quedan conjuntos sin recorrer. Fuerzas y protón juntos fallan en 8 casos de 8. Otro equilibrio, con los números verdaderos hasta cinco campos, reproduce 11 de 13 con 5 elegidos en el 5 o el 15 % de los sorteos. Al principio se apartó porque ninguna fuerza oculta suya explica la rotura de la supersimetría; eso es una suposición nuestra, no un fallo medido. Era el mejor caso para romper la supersimetría con una fuerza oculta. Con campos pequeños la constante que haría falta es exactamente cero y siempre queda algún par sin masa; cuando no es cero, los campos valen más que la escala de la cuerda. No es una imposibilidad: dos de sus seis clases están sin andar. Su vacío de grado 6 era de unas ecuaciones con todos los números sorteados; el que cuenta ahora es de grado 7, con los números verdaderos de tres y cuatro campos. Una simetría exacta con una pareja de quarks ligera prohíbe en él la masa del Higgs, pero esa misma simetría anula la constante. Corrección del 26 de diciembre: de los diez números de cinco campos, calculados por primera vez, uno sale cero dentro del error, y con él una condición de equilibrio se queda con un solo término. Sin sortear nada se sabe que 76 de 1045 números son cero exactos, que solo sobrevive la paridad de materia, que las jerarquías de masas salen de la estructura y que el octete y el triplete débil reciben masa de los mismos 106 términos, por lo que esa rama no une las fuerzas sin elegir dos masas. No hay ninguna obstrucción exacta del modelo. La subida a grado 10, con ecuaciones sorteadas, da 6 de 13. Rehecho el 26 de diciembre: el punto antiguo no es un equilibrio. El nuevo tiene 34 campos encendidos y deja sin romper una fuerza oculta que ninguna partícula conocida siente; con ella quedan cuatro neutrinos pesados sin masa a todo orden (pregunta abierta, no defecto). El electrón no tiene masa a este orden. Octete y triplete débil llevan el mismo número delante de su masa, así que pesan igual. A grado 8 hay un equilibrio certificado cercano (8 de 13); a grado 9 no se ha encontrado. Sus cargas vienen de dos parejas de planos intercambiados; sus cuatro dimensiones se eligen, no se derivan. Hasta grado 7 las condiciones no se contradicen: un punto las pasa casi todas, pero solo con los números para los que se buscó. Una búsqueda con todo en el objetivo dio 32 equilibrios certificados y ninguno lo cumple todo. La masa del Higgs y la unión de las fuerzas tiran en sentidos contrarios, sin que sea una prohibición. No existe en él un equilibrio que se anule término a término a todo orden con todas las parejas pesadas (búsqueda completa con código). Otros equilibrios suyos no llevan ninguna masa a mano: uno une las fuerzas (8 de 13 con 3 elegidos) y otro acierta 9 o 10 con 3. El neutrino falla en todos. No está demostrado si sus planos internos pueden crecer, como los de T3. La dirección pendiente no es el tamaño de un plano corriente y no lleva a ocho ni a diez dimensiones; contra seis solo hay un argumento físico. Subió a candidato el 27 de diciembre por un equilibrio resuelto y materia sin nada de más en el mismo punto: un conjunto de 35 campos donde los términos largos pesan poco. En lo mirado, la cuerda nunca da masa a las tres familias cuando el Higgs puede pesar."
   },
   {
@@ -28324,6 +28551,66 @@
    "a": "m1abre",
    "b": "x551D40",
    "label": "sus campos neutros abren un plano"
+  },
+  {
+   "a": "leydura",
+   "b": "leydilaton",
+   "label": "hay que sujetar el dilatón"
+  },
+  {
+   "a": "leydura",
+   "b": "leynocrecen",
+   "label": "y también los tamaños escondidos"
+  },
+  {
+   "a": "leycuentafuerzas",
+   "b": "m51",
+   "label": "le sobra B − L"
+  },
+  {
+   "a": "leycuentafuerzas",
+   "b": "m60",
+   "label": "le sobra la que cuenta quarks"
+  },
+  {
+   "a": "leycuentafuerzas",
+   "b": "m56",
+   "label": "solo las nuestras sobre la materia"
+  },
+  {
+   "a": "leycuentafuerzas",
+   "b": "x551D40",
+   "label": "exactamente las 12 nuestras"
+  },
+  {
+   "a": "m56solodil",
+   "b": "m56abre",
+   "label": "era la condición que cerraba la dirección"
+  },
+  {
+   "a": "leyd8",
+   "b": "d4quarks",
+   "label": "la misma exclusión, rehecha desde cero"
+  },
+  {
+   "a": "leytrescolores",
+   "b": "d4colores",
+   "label": "cuatro dimensiones con cualquier número desde dos"
+  },
+  {
+   "a": "leytrescolores",
+   "b": "leyfamiliaentera",
+   "label": "el 1/6 es 1/2 entre tres colores"
+  },
+  {
+   "a": "leytrespartes",
+   "b": "leynocrecen",
+   "label": "los tamaños siguen sin sujetar"
+  },
+  {
+   "a": "tercioambos",
+   "b": "wmenos",
+   "label": "salen de esa lista de 38"
   }
  ]
 }

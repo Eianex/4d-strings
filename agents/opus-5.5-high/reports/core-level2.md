@@ -2,6 +2,8 @@
 
 # CORE-15: qué cuerda sirve de laboratorio de la ley (R10980–R10999 propuestos)
 
+> **Nota del 30 de diciembre de 2026, integración 76.** El punto con F de tres campos se ha releído mirando el salto entre tamaños: 12 fuerzas, como decía (`core-point51`). R10981, R10984 y R10985 usan el mismo corte de 10⁻⁷ y no se han releído (R12668).
+
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-level2`, sobre `core-families`. Un autor, sin revisar. Nivel de árbol, con supersimetría, en el punto E6. No se calcula ninguna masa. La ampliación del punto 4 responde a una pregunta de Astra.
 
 ## 1. La página corta

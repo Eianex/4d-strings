@@ -1,0 +1,25 @@
+copy of a gluon: alpha' M^2 = 4 h on both sides; circle: h = 1/(4 r^2)
+
+ceiling on the number of copies: (number) x C x g^2 / (16 pi^2) <= 1, C = 3
+ 1/alpha  copies  one circle r <=  |  volume rule g_s <= 1, level 1: cells
+    12       50     26              |  12
+    19       80     40              |  19
+    25      105     53              |  25
+    50      209    105              |  50
+ copies on six equal circles of size r: r=3/2: 72, r=17/10: 72, r=2: 232
+
+sizes in metres and what excludes them
+  1/alpha 12: string 1.6e-34 m, 100 strings 1.6e-32 m (first copy 1e+16 GeV), 2 TeV 9.9e-20 m = 6e+14 strings, 52 um = 3e+29 strings
+  1/alpha 25: string 2.3e-34 m, 100 strings 2.3e-32 m (first copy 9e+15 GeV), 2 TeV 9.9e-20 m = 4e+14 strings, 52 um = 2e+29 strings
+  1/alpha 50: string 3.2e-34 m, 100 strings 3.2e-32 m (first copy 6e+15 GeV), 2 TeV 9.9e-20 m = 3e+14 strings, 52 um = 2e+29 strings
+
+content left for the interior (left, right)
+  D =  3: 23, 21/2
+  D =  4: 22, 9
+  D =  5: 21, 15/2
+  D =  6: 20, 6
+  D =  7: 19, 9/2
+  D =  8: 18, 3
+  D =  9: 17, 3/2
+  D = 10: 16, 0
+  D = 11: 15, -3/2   negative: impossible

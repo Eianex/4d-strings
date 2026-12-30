@@ -4,6 +4,8 @@
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** En A y B el número bariónico es una fuerza entera, contado con enteros: E y G′ están apagados (R12663, R12667). El corte de `unbroken` es bueno en los puntos guardados.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al «abierto 3».** El problema de los neutrinos es anterior a Q d L y L L e: el término L T Ψ H_u ata dos o tres neutrinos a campos sin masa, hasta cuatro campos (R12465 a R12467). «Las tres fuerzas se juntan» usa la misma libertad que en M56, cada masa libre hasta m_S; no se ha rehecho con un suelo (R12407).
 
 > **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** El coeficiente del top es √2 veces mayor, 2,23526 y no 1,58057: faltaba la norma de las tres copias (R12260; R12124 queda sustituido). El top en A pasa a 0,93 y 0,70 con 1/α = 12 y 16. F a seis campos se resuelve apagando 11 valores pequeños (R12271), y el término directo del charm, al que aquí se daba 0,1 por tamaño, es cero (R12263). Lo primero que falla ahora son el tau y el muon (R12269, `core-charm60`).

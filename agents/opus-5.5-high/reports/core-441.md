@@ -2,6 +2,8 @@
 
 # core-441: ¿una cuerda con tres familias y la regla de energía?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** R11247 y R11251 quedan **sin confirmar**: el corte de la cuenta de fuerzas, 10⁻⁷, es del tamaño del error de sus puntos (R12668). No quiere decir que sean falsas.
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11240 a R11252, solo propuestas. Rama `opus-5.5-high/core-441`. Un autor, sin revisar, nivel árbol, con supersimetría, en el punto E6. Programas: [core_441.py](../scripts/core_441.py) y [core_441_writings.py](../scripts/core_441_writings.py). Salidas: [core_441.txt](../data/core_441.txt) y [core_441_writings.txt](../data/core_441_writings.txt).
 
 ## 1. En una página

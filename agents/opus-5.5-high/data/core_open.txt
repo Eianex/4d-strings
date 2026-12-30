@@ -1,0 +1,25 @@
+SU(2): half turn around the third axis = reflection of the coordinate, all levels to 24 : True
+SU(3): third of a turn = rotation of a plane, all levels to 24 : True
+SU(2): states of charge 1/4 + n (first energies 1/16, 9/16) = states at the ends of the segment: True
+circle, first steps of the tower m_k = k m_1; m_1 at growth 1, 2, 4, 8 (first is 1): [1.0, 0.5, 0.25, 0.125] ; with the reflection one state k + (-k) for each k
+plane, m^2 / m_1^2: number of states, and after the third of a turn: {1: (6, 2), 3: (6, 2), 4: (6, 2), 7: (12, 4), 9: (6, 2), 12: (6, 2), 13: (12, 4)}
+turn that the five roots make on D4, characteristic polynomial (x + 1)**2*(x**2 - x + 1)
+lengths squared of the points of its plane that are in the lattice: {2: 6, 6: 6, 8: 4, 14: 4, 18: 4, 24: 2}
+one left direction, right level 1 : 2 a^2 = 2 n (b^2 - b c + c^2) solved by a = [1, 2, 3, 4, 5, 6, 7, 8]
+one left direction, right level 2 : 2 a^2 = 2 n (b^2 - b c + c^2) solved by a = []
+two left directions of a trio, right level 2: solved: []
+1. one lattice: p.p' - x.x' whole for all pairs of the 310 fields, error 3e-15 ; with the 42 charged carriers 1e-15
+   (p; 0) is a carrier already: False | twice the charge along p is whole: True | charges along p: {-2.0: 1, -1.0: 11, -0.5: 58, -0.0: 130, 0.5: 90, 1.0: 19, 2.0: 1}
+   fields with the same right half: 12 | each with its opposite: True
+2. carriers by charge along p: {0.0: 40, 1.0: 1, -1.0: 1} | fields in the bulk (whole) 162 , at the ends (half) 148
+3. field 289 gives mass to 5 pairs; fields in them 10 all different; their charges along p [(-1.0, -1.0)]
+3. field 297 gives mass to 9 pairs; fields in them 18 all different; their charges along p [(1.0, 1.0)]
+   fields with charge 1 along p: 30 = 2 x 14 + 2 eaten by the 2 lost carriers; sum of their other charges 5e-15
+4. five dimensions: rank 21, charged carriers 48 , matter multiplets of two hands 122 ; every step of the tower: 8 x (3 + 21 + 48 + 122) = 1552 states
+5. bulk, charge 0 : copies - mirrors {'Q': '1 - 0', 'u': '1 - 0', 'd': '2 - 1', 'L': '3 - 2', 'e': '1 - 0'}
+5. bulk, charge 1 (heavy) : copies - mirrors {'Q': '0 - 0', 'u': '0 - 0', 'd': '0 - 0', 'L': '1 - 1', 'e': '0 - 0'}
+5. ends, +1/2 : copies - mirrors {'Q': '2 - 0', 'u': '2 - 0', 'd': '2 - 0', 'L': '0 - 0', 'e': '2 - 0'}
+5. ends, -1/2 : copies - mirrors {'Q': '0 - 0', 'u': '0 - 0', 'd': '2 - 2', 'L': '4 - 2', 'e': '0 - 0'}
+   three-field up masses, charges along p of (Q, u, Higgs): number of component terms {(-0.0, 0.5, -0.5): 4} | rungs of the turn: Q [(-0.0, 2), (0.5, 2)] u [(-0.0, 2), (0.5, 2)]
+6. stored point: 28 values, D residue of the charges 1e-14 ; charge 0, half, 1, 2 along p: [11, 14, 1, 2]
+   D = 0 for the other 21 charges with the 25 values that stay massless at any size: Optimization terminated successfully.  | anomalous charge along p 2.0

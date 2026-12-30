@@ -650,3 +650,10 @@
 ~leysujeta|m60abre|un plano
 ~leysujeta|m51abre|un plano
 ~m1abre|x551D40|sus campos neutros abren un plano
+~leydura|leydilaton|hay que sujetar el dilatón
+~leydura|leynocrecen|y también los tamaños escondidos
+~leycuentafuerzas|m51|le sobra B − L
+~leycuentafuerzas|m60|le sobra la que cuenta quarks
+~leycuentafuerzas|m56|solo las nuestras sobre la materia
+~leycuentafuerzas|x551D40|exactamente las 12 nuestras
+~m56solodil|m56abre|era la condición que cerraba la dirección

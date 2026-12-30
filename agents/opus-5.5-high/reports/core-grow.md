@@ -4,6 +4,8 @@
 
 # core-grow: ¿puede crecer el plano de 1/3 de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN** (`core-hidden`, R12707): con la métrica más simple, «solo el dilatón rompe la supersimetría, a energía cero» no es solo algo no hallado: está excluido. La cuenta es correcta, pero de una situación que no puede darse así. El dilatón puede poner como mucho el 58 % (R12706).
+
 > **Nota del 30 de diciembre de 2026, integración 75.** El signo que R12326 dejó abierto es positivo bajo sus mismas hipótesis, de +0,16 a +0,42 (R12508).
 
 > **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** «M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras» vale solo para los campos sin girar. Dos campos girados de cargas opuestas, 289 y 297, abren otra dirección con nuestras fuerzas y la paridad del protón enteras: D = 5 (R12365 a R12367, `core-close`). La pregunta del §9, solo sobre el plano de 1/3, se quedaba corta.

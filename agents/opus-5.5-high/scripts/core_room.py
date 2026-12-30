@@ -83,7 +83,8 @@ def scales():
 
 
 def thresholds():
-    print("\none open plane, 1/alpha = T (A + r/2), A = v4 / (N g_s^2) (plane kept by an order 3 subgroup of 6)")
+    print("\none open plane, 1/alpha = T (A + r/2), A = v4 / (N g_s^2)")
+    print(" (T as in R6044: the plane is kept by an order 3 subgroup of an order 6 turn)")
     print(" partner force stays finite if T <= 1/(alpha r), r > 0:")
     for inv in (12, 19, 25):
         print(f"  1/alpha {inv}: " + ", ".join(f"r={r}: {inv / r:.1f}" for r in (0.5, 1.5, 6)))

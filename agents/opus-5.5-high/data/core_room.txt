@@ -34,12 +34,12 @@ string mass g M_P / 2 and the lightest motion at the ceiling (g_s = 1, one direc
   300 GeV is r = 3e+15; 4e7 GeV is r = 2e+10
 
 one open plane, 1/alpha = T (A + r/2), A = v4 / (N g_s^2)
+ (T as in R6044: the plane is kept by an order 3 subgroup of an order 6 turn)
  partner force stays finite if T <= 1/(alpha r), r > 0:
   1/alpha 12: r=0.5: 24.0, r=1.5: 8.0, r=6: 2.0
   1/alpha 19: r=0.5: 38.0, r=1.5: 12.7, r=6: 3.2
   1/alpha 25: r=0.5: 50.0, r=1.5: 16.7, r=6: 4.2
  r < 0: no ceiling at g_s^2 = 2 v4 / (N |r|):
-  N 3: r=-0.5: g_s=1.15, r=-1.5: g_s=0.67, r=-6: g_s=0.33
   N 6: r=-0.5: g_s=0.82, r=-1.5: g_s=0.47, r=-6: g_s=0.24
 
 stored points: g_s^2 = alpha v / N, v between the E6 point sqrt(3)/8 and 1

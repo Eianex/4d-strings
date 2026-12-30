@@ -1,0 +1,78 @@
+Outputs of core_stop.py (report core-stop.md). Fields by number of the stored engine, X = size of a value.
+== terms
+28 values: {27: 5.68, 46: 4.09, 74: 1.78, 103: 5.76, 106: 6.2, 110: 2.13, 121: 0.53, 128: 0.18, 129: 0.18, 164: 2.41, 165: 3.54, 194: 0.28, 195: 0.28, 202: 1.35, 203: 1.33, 216: 1.41, 217: 1.43, 248: 1.06, 257: 0.05, 262: 0.28, 263: 0.28, 266: 4.94, 267: 4.68, 268: 4.74, 287: 1.34, 289: 2.12, 297: 5.66, 309: 5.68} | the pair is already on: {289: 2.12, 297: 5.66}
+  term [75, 161, 297] fields off [75, 161] | coefficient / 2 pi 0.1592 | effect: mass for [75, 161]
+  term [93, 197, 297] fields off [93, 197] | coefficient / 2 pi 0.1592 | effect: mass for [93, 197]
+  term [110, 186, 289] fields off [186] | coefficient / 2 pi 0.1592 | effect: F equation of [186]
+  term [75, 164, 202, 217, 268, 297] fields off [75] | coefficient / 2 pi ? | effect: F equation of [75]
+  term [75, 164, 203, 216, 267, 297] fields off [75] | coefficient / 2 pi ? | effect: F equation of [75]
+  term [75, 165, 202, 216, 268, 297] fields off [75] | coefficient / 2 pi ? | effect: F equation of [75]
+  term [75, 165, 202, 217, 267, 297] fields off [75] | coefficient / 2 pi ? | effect: F equation of [75]
+  term [75, 165, 203, 217, 268, 297] fields off [75] | coefficient / 2 pi ? | effect: F equation of [75]
+  the other terms of the F equation of 186: [[164, 186, 268], [165, 186, 267]]
+charge along the pair, fields that are on: {110: -1.0, 128: 0.5, 129: 0.5, 164: 0.5, 165: 0.5, 194: -0.5, 195: -0.5, 202: 0.5, 203: 0.5, 216: -0.5, 217: -0.5, 262: -0.5, 263: -0.5, 267: 0.5, 268: 0.5, 289: 2.0, 297: -2.0} | off: {75: 1.0, 93: 1.0, 161: 1.0, 166: 0.5, 167: 0.5, 186: -1.0, 190: -0.5, 191: -0.5, 197: 1.0, 260: -0.5, 261: -0.5}
+the same for the matter with our charges, number of fields by charge: {'Q+': {-0.0: 1, 0.5: 2}, 'u': {-0.0: 1, 0.5: 2}, 'd': {-0.5: 2, -0.0: 2, 0.5: 2}, 'e': {-0.0: 1, 0.5: 2}, 'L-': {-1.0: 1, -0.5: 4, 0.0: 3}, 'Hu-': {-1.0: 1, -0.5: 2, 0.0: 2}}
+terms of W with 110 and without 289, to eight fields, all on: [(8, (27, 46, 121, 202, 266, 267, 309), 'not found zero'), (8, (27, 46, 121, 203, 266, 268, 309), 'not found zero'), (8, (27, 103, 106, 128, 203, 266, 309), 'not found zero'), (8, (27, 103, 106, 129, 202, 266, 309), 'not found zero')]
+terms with 161 and without 297, others on: []
+terms with 93 and without 297, others on: []
+== mass
+fields 50 | with mass 22 | hidden group 13 | free directions 15 | masses of W'' / largest [1.0, 1.0, 0.7182, 0.7182, 0.522, 0.522, 0.5184, 0.5184, 0.5147, 0.5147, 0.5147, 0.5147, 0.5068, 0.5068, 0.4803, 0.4803, 0.4106, 0.4106, 0.3142, 0.3142, 0.2552, 0.2552]
+pure pair direction: mass / largest 0.2691 | part of it inside the free directions 0.9138 | fields it pairs with {186: 0.2691}
+rate of 289 x 297 over the free directions (0 = fixed): 0.7701 | the direction that moves it, weight by field {110: 0.011, 164: 0.025, 165: 0.025, 267: 0.01, 268: 0.006, 289: 0.619, 297: 0.298}
+   25 trios {2: 'odd', 3: 'odd', 4: 'off, weight 1.000', 25: 'off, weight 0.000', 26: 'odd', 27: 'on, weight 0.093', 28: 'odd'}
+   sector 2 trios {120: 'off, weight 0.077', 121: 'on, weight 0.335', 122: 'odd', 123: 'odd', 247: 'odd', 248: 'on, weight 0.558', 249: 'odd', 196: 'odd', 197: 'off, weight 0.000', 246: 'odd'}
+   pair 293 306 {293: 'odd', 306: 'odd'}
+   pair 294 301 {294: 'off, weight 0.000', 301: 'off, weight 0.000'}
+   pair 295 302 {295: 'odd', 302: 'odd'}
+   pair 289 297 {289: 'on, weight 0.654', 297: 'on, weight 0.391'}
+== walk
+S x 1: error 1e-15, D 2e-14 | X289 2.12, X297 5.66, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 0.69 | sigma 0.19, size x 1.21 | hidden group broken 13, forces left 41, free directions 15
+S x 1.5: error 2e-15, D 2e-14 | X289 3.71, X297 7.26, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 0.78 | sigma 0.25, size x 1.28 | hidden group broken 13, forces left 41, free directions 15
+S x 2: error 2e-15, D 2e-14 | X289 5.37, X297 8.92, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 0.87 | sigma 0.30, size x 1.35 | hidden group broken 13, forces left 41, free directions 15
+S x 3: error 2e-15, D 2e-14 | X289 8.76, X297 12.31, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 1.02 | sigma 0.38, size x 1.47 | hidden group broken 13, forces left 41, free directions 15
+S x 4: error 2e-15, D 3e-14 | X289 12.19, X297 15.73, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 1.15 | sigma 0.45, size x 1.57 | hidden group broken 13, forces left 41, free directions 15
+S x 6: error 4e-15, D 3e-14 | X289 19.07, X297 22.62, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 1.38 | sigma 0.57, size x 1.76 | hidden group broken 13, forces left 41, free directions 15
+S x 8: error 2e-15, D 4e-14 | X289 25.98, X297 29.52, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 1.58 | sigma 0.66, size x 1.93 | hidden group broken 13, forces left 41, free directions 15
+S x 12: error 4e-15, D 5e-14 | X289 39.55, X297 43.63, X110 1.6328 | others: least 257 0.0504, largest 6.25 | factor of one value of the pair 1.92 | sigma 0.81, size x 2.26 | hidden group broken 13, forces left 41, free directions 15
+S x 20: error 4e-15, D 8e-14 | X289 66.94, X297 71.60, X110 1.1311 | others: least 257 0.0503, largest 6.34 | factor of one value of the pair 2.45 | sigma 1.06, size x 2.88 | hidden group broken 13, forces left 41, free directions 15
+S x 40: error 9e-15, D 1e-13 | X289 135.85, X297 141.13, X110 0.6620 | others: least 257 0.0502, largest 6.49 | factor of one value of the pair 3.45 | sigma 1.51, size x 4.52 | hidden group broken 13, forces left 41, free directions 15
+S x 100: error 2e-14, D 3e-13 | X289 343.24, X297 349.13, X110 0.3136 | others: least 257 0.0500, largest 6.75 | factor of one value of the pair 5.42 | sigma 2.40, size x 11.00 | hidden group broken 13, forces left 41, free directions 15
+S x 300: error 2e-14, D 9e-13 | X289 1035.28, X297 1041.76, X110 0.1249 | others: least 257 0.0497, largest 7.13 | factor of one value of the pair 9.36 | sigma 4.16, size x 64.37 | hidden group broken 13, forces left 41, free directions 15
+   last point: {27: 6.608, 46: 4.104, 74: 2.227, 103: 6.697, 106: 7.126, 110: 0.125, 121: 0.532, 128: 0.189, 129: 0.194, 164: 4.074, 165: 5.723, 194: 0.29, 195: 0.282, 202: 1.778, 203: 1.83, 216: 1.898, 217: 1.844, 248: 1.516, 257: 0.05, 262: 0.282, 263: 0.29, 266: 5.431, 267: 6.735, 268: 6.545, 287: 1.798, 289: 1035.281, 297: 1041.764, 309: 6.608}
+== walk '1 .3 .1 .01 .001'
+S x 1: error 1e-15, D 2e-14 | X289 2.12, X297 5.66, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 0.69 | sigma 0.19, size x 1.21 | hidden group broken 13, forces left 41, free directions 15
+S x 0.3: error 2e-15, D 2e-14 | X289 0.28, X297 3.83, X110 2.1316 | others: least 257 0.0504, largest 6.20 | factor of one value of the pair 0.57 | sigma 0.07, size x 1.07 | hidden group broken 13, forces left 41, free directions 15
+S x 0.1: error 2e-15, D 2e-14 | X289 0.03, X297 3.54, X110 2.1677 | others: least 257 0.0504, largest 6.19 | factor of one value of the pair 0.55 | sigma 0.02, size x 1.02 | hidden group broken 13, forces left 41, free directions 15
+S x 0.01: error 2e-15, D 2e-14 | X289 0.00, X297 3.50, X110 2.1727 | others: least 257 0.0504, largest 6.19 | factor of one value of the pair 0.54 | sigma 0.00, size x 1.00 | hidden group broken 13, forces left 41, free directions 15
+S x 0.001: error 4e-15, D 2e-14 | X289 0.00, X297 3.50, X110 2.1729 | others: least 257 0.0504, largest 6.19 | factor of one value of the pair 0.54 | sigma 0.00, size x 1.00 | hidden group broken 13, forces left 41, free directions 15
+   last point: {27: 5.668, 46: 4.088, 74: 1.779, 103: 5.753, 106: 6.192, 110: 2.173, 121: 0.527, 128: 0.184, 129: 0.173, 164: 2.846, 165: 3.045, 194: 0.271, 195: 0.29, 202: 1.378, 203: 1.29, 216: 1.37, 217: 1.464, 248: 1.055, 257: 0.05, 262: 0.29, 263: 0.271, 266: 4.939, 267: 4.529, 268: 4.839, 287: 1.34, 289: 0.0, 297: 3.495, 309: 5.668}
+== long 4 6 (lines with the pair, and number of the others)
+F of 46 with 6 values, allowed 6 not found zero 6 | with 289, 297 or both: [(103, 110, 194, 263, 287, 289)] | without: [(103, 164, 194, 262, 267, 287), (103, 164, 194, 263, 268, 287), (103, 164, 195, 263, 267, 287), (103, 165, 194, 263, 267, 287), (103, 165, 195, 262, 268, 287)] 
+F of 75 with 5 values, allowed 6 not found zero 5 | with 289, 297 or both: [(164, 202, 217, 268, 297), (164, 203, 216, 267, 297), (165, 202, 216, 268, 297), (165, 202, 217, 267, 297), (165, 203, 217, 268, 297)] | without: [] 
+F of 103 with 6 values, allowed 10 not found zero 10 | with 289, 297 or both: [(46, 110, 194, 263, 287, 289)] | without: [(46, 164, 194, 262, 267, 287), (46, 164, 194, 263, 268, 287), (46, 164, 195, 263, 267, 287), (46, 165, 194, 263, 267, 287), (46, 165, 195, 262, 268, 287), (74, 106, 164, 217, 257, 287)] 
+F of 110 with 6 values, allowed 1 not found zero 1 | with 289, 297 or both: [(46, 103, 194, 263, 287, 289)] | without: [] 
+other F lines: 29
+== long W 0 60
+terms with 289 or 297, one field off at most, not absorbed, by number of fields: {5: 2, 6: 4, 7: 2, 8: 9}
+   5 (165, 186, 268, 289, 297) off [186] exactly zero
+   5 (208, 217, 268, 289, 297) off [208] exactly zero
+   6 (46, 120, 262, 268, 289, 297) off [120] exactly zero
+   6 (46, 121, 260, 268, 289, 297) off [260] exactly zero
+   6 (103, 106, 128, 260, 289, 297) off [260] exactly zero
+   6 (105, 106, 128, 262, 289, 297) off [105] exactly zero
+   7 (164, 186, 267, 289, 289, 297, 297) off [186] exactly zero
+   7 (208, 216, 267, 289, 289, 297, 297) off [208] exactly zero
+   8 (4, 27, 74, 106, 217, 268, 289, 297) off [4] exactly zero
+   8 (46, 120, 263, 267, 289, 289, 297, 297) off [120] exactly zero
+   8 (46, 121, 257, 266, 289, 289, 297, 297) off [] exactly zero
+   8 (46, 121, 261, 267, 289, 289, 297, 297) off [261] exactly zero
+   8 (74, 106, 112, 289, 289, 297, 297, 309) off [112] exactly zero
+   8 (74, 106, 216, 268, 289, 294, 297, 309) off [294] exactly zero
+   8 (74, 106, 217, 267, 289, 294, 297, 309) off [294] exactly zero
+   8 (103, 106, 129, 261, 289, 289, 297, 297) off [261] exactly zero
+   8 (105, 106, 129, 263, 289, 289, 297, 297) off [105] exactly zero
+== push
+289 couplings 5 by sectors {(0, 3): 2, (1, 2): 3} | charge squared 2.0 | roots that move it 2
+297 couplings 9 by sectors {(0, 3): 3, (1, 2): 6} | charge squared 2.0 | roots that move it 2
+all couplings equal to g | gamma / g^2: [2, 6] | mean m^2 / gravitino^2 = 1 - 12 gamma L / 16 pi^2 at 1e8 GeV, 1/alpha 17.5: -4.0
+only those with a sector 0 field, which are known to be g | gamma / g^2: [-1, 0] | mean m^2 / gravitino^2 = 1 - 12 gamma L / 16 pi^2 at 1e8 GeV, 1/alpha 17.5: 1.62

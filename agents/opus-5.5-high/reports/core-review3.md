@@ -4,6 +4,8 @@
 
 # core-review3: el lector hostil de la prueba de la gravedad
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **PRECISIÓN** (`core-weakall`, R13240 y R13247): encontrar esa dimensión tumbaría que la cuerda sea floja *por dentro*. La frase de las 4 dimensiones seguiría en pie.
+
 ## Una página para el propietario
 
 **La frase que se puede contar:**

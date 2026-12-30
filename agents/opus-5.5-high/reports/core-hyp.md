@@ -2,6 +2,8 @@
 
 # core-hyp: ¿cuánto impone de verdad la ley?
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **CORRECCIÓN a la sección 4** (`core-weakall`, R13240 y R13244): sus dos ejemplos de cuerda fuerte no abren D = 8, porque el instantón pequeño ocupa cuatro direcciones y allí solo hay dos. «Poco» se parte: floja por fuera, observada; floja por dentro, impuesta, y la frase de las 4 dimensiones no la usa.
+
 > **Nota del 30 de diciembre de 2026, integración 80.** Registrado como R13140 a R13150; un autor, casi todo a mano. Repetido al integrar, con la misma salida. «Energías separadas» (R13141), el eslabón más débil, **se sostiene con hipótesis** en `core-review3` (R13225): espacio e interior en producto, una fuerza de largo alcance normalizable y una primera corrección finita. Que una fuerza que se siente hace normalizable el vacío del interior se daba aquí por hecho; allí se argumenta.
 
 ## Una página para el propietario

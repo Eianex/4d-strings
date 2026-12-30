@@ -1,0 +1,83 @@
+$ core_m1vac.py three 2 3
+a 87.1 10.1 28.0 48.0 80.0 118.0 arrangement 0 pieces 2 margin 0.33 mu = 0.0677 +- 0.0014
+a 87.1 10.1 28.0 48.0 80.0 118.0 arrangement 2 pieces 2 margin 0.33 mu = 0.0664 +- 0.0020
+a 87.1 10.1 28.0 48.0 80.0 118.0 arrangement 3 pieces 1 margin 0.67 mu = 0.0673 +- 0.0020
+b 87.1 48.0 69.0 80.0 101.2 118.0 arrangement 0 pieces 1 margin 0.67 mu = 0.3016 +- 0.0019
+b 87.1 48.0 69.0 80.0 101.2 118.0 arrangement 1 pieces 1 margin 0.67 mu = 0.2964 +- 0.0020
+b 87.1 48.0 69.0 80.0 101.2 118.0 arrangement 2 pieces 4 margin 0.33 mu = 0.3026 +- 0.0021
+b 87.1 48.0 69.0 80.0 101.2 118.0 arrangement 3 pieces 2 margin 0.33 mu = 0.3006 +- 0.0010
+c 87.1 28.0 48.0 48.0 101.1 115.1 118.0 arrangement 0 pieces 2 margin 0.33 mu = 0.5736 +- 0.0525
+c 87.1 28.0 48.0 48.0 101.1 115.1 118.0 arrangement 1 pieces 2 margin 0.33 mu = 0.5942 +- 0.1952
+c 87.1 28.0 48.0 48.0 101.1 115.1 118.0 arrangement 4 pieces 2 margin 0.33 mu = 0.5708 +- 0.0540
+a, b, c (mean, error, chi2): [6.5800e-02 5.0000e-04 5.9046e+00] [3.0040e-01 5.0000e-04 7.2391e+00] [0.5577 0.0216 1.4479] | c with the closed form [5.8000e-01 2.3000e-03 2.8997e+00]
+number in front of the single product left: a + b - c / (2 x 0.7937) = 0.3662 +- 0.0007 - (0.3654 +- 0.0014) = 0.0008 +- 0.0016, of size 0.366 each half
+$ core_m1vac.py verdict
+a, b, c (mean, error, chi2): [6.5800e-02 5.0000e-04 5.9046e+00] [3.0040e-01 5.0000e-04 7.2391e+00] [0.5577 0.0216 1.4479] | c with the closed form [5.8000e-01 2.3000e-03 2.8997e+00]
+number in front of the single product left: a + b - c / (2 x 0.7937) = 0.3662 +- 0.0007 - (0.3654 +- 0.0014) = 0.0008 +- 0.0016, of size 0.366 each half
+$ core_m1vac.py eight 3 3
+   arrangement 0 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 1.1e-16
+   arrangement 1 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 0.0e+00
+   arrangement 2 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 5.7e-17
+   arrangement 3 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 0.0e+00
+   arrangement 4 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 0.0e+00
+   arrangement 5 | integrand with 112.0 118.0 / integrand with 111.0 119.0 + 1, at 5 random configurations: 1.1e-16
+A 3.0 35.1 48.0 60.0 59.1 115.1 111.0 119.0 mu = 0.2391 +- 0.0078
+A 3.0 35.1 48.0 60.0 59.1 115.1 111.0 119.0 mu = 0.2697 +- 0.0117
+B 3.0 35.1 48.0 60.0 59.1 115.1 112.0 118.0 mu = -0.2391 +- 0.0078
+B 3.0 35.1 48.0 60.0 59.1 115.1 112.0 118.0 mu = -0.2697 +- 0.0117
+A mean [2.63800e-01 2.80000e-03 2.59285e+01]
+B mean [-2.63900e-01  2.90000e-03  2.27571e+01]
+$ core_m1vac.py solve 3
+draw 0 coefficients {'exact': 25, 'exact zero': 9, 'drawn': 28, 'computed': 48}, largest misfit of the hidden invariants 0.0 errors | F and D of the off fields after solving 7e-30 | values / old 0.78 to 1.18, smallest 0.028 largest 0.49 | 94.1 = -0.0051 | 124.0 = 7.4e-04 | 87.1 = 8.4e-04
+    F of the fields that are on, largest: without 94.1 1.3e-03, with it 3.8e-04 | broken generators 22 of 34, smallest 8e-02, next 1e-16 17 s
+draw 1 coefficients {'exact': 25, 'exact zero': 9, 'drawn': 28, 'computed': 48}, largest misfit of the hidden invariants 0.0 errors | F and D of the off fields after solving 7e-30 | values / old 0.88 to 1.21, smallest 0.025 largest 0.49 | 94.1 = -0.0051 | 124.0 = 8.8e-04 | 87.1 = 1.0e-03
+    F of the fields that are on, largest: without 94.1 1.3e-03, with it 2.3e-04 | broken generators 22 of 34, smallest 8e-02, next 2e-16 1 s
+draw 2 coefficients {'exact': 25, 'exact zero': 9, 'drawn': 28, 'computed': 48}, largest misfit of the hidden invariants 0.0 errors | F and D of the off fields after solving 1e-29 | values / old 0.65 to 1.23, smallest 0.025 largest 0.47 | 94.1 = -0.0047 | 124.0 = 4.6e-04 | 87.1 = 7.0e-04
+    F of the fields that are on, largest: without 94.1 1.2e-03, with it 1.2e-04 | broken generators 22 of 34, smallest 8e-02, next 1e-16 1 s
+exact rank of the charges: 37 values 14 | with 94.1, 79.0, 87.1, 124.0 14
+generators broken with the four small ones at random values 22 smallest 8e-02 next 8e-17 | forces left 12
+$ core_m1vac.py scaling
+values x 1.000: solved 7e-30 | F of the fields on without 94.1 1.3e-03, with it 3.8e-04 
+values x 0.800: solved 1e-29 | F of the fields on without 94.1 4.0e-04, with it 6.3e-05 | powers 5.4 8.0
+values x 0.640: solved 1e-29 | F of the fields on without 94.1 1.2e-04, with it 1.0e-05 | powers 5.4 8.1
+values x 0.512: solved 3e-29 | F of the fields on without 94.1 3.6e-05, with it 1.6e-06 | powers 5.3 8.3
+values x 0.410: solved 4e-29 | F of the fields on without 94.1 1.1e-05, with it 2.4e-07 | powers 5.4 8.6
+values x 0.328: solved 4e-29 | F of the fields on without 94.1 3.2e-06, with it 3.4e-08 | powers 5.4 8.8
+$ core_m1vac.py list
+W of 5 fields, every field on: 0 []
+W of 6 fields, every field on: 0 []
+W of 7 fields, every field on: 0 []
+W of 8 fields, every field on: 4 ['3.0 35.1 48.0 59.1 60.0 111.0 115.1 119.0', '3.0 35.1 48.0 59.1 60.0 112.0 115.1 118.0', '3.0 35.1 48.0 59.2 60.0 111.0 115.0 119.0', '3.0 35.1 48.0 59.2 60.0 112.0 115.0 118.0']
+W of 9 fields, every field on: 1 ['3.0 10.1 35.1 48.0 60.0 80.0 80.0 95.0 118.0']
+W of 10 fields, every field on: 4 ['3.0 35.1 48.0 48.0 60.0 80.0 95.0 101.1 115.1 118.0', '3.0 35.1 48.0 48.0 60.0 80.0 95.0 101.2 115.0 118.0', '3.0 35.1 48.0 56.0 59.1 60.0 115.1 118.0 123.0 131.0', '3.0 35.1 48.0 56.0 59.2 60.0 115.0 118.0 123.0 131.0']
+W of 11 fields, every field on: 12 
+$ core_m1vac.py masses 3
+products of the mass list 2451 | tied to another of the same entry 1722
+* at the new point
+    d | 4e-01..4e-01  3e-01..3e-01  2e-01..2e-01  9e-02..1e-01  6e-02..9e-02  3e-02..4e-02  1e-02..2e-02  2e-05..9e-05
+    L | 3e-01..4e-01  7e-02..1e-01  3e-03..3e-03
+    8 | 3e-02..8e-02
+    W | 5e-02..1e-01
+    up | 4e-01..4e-01  1e-01..2e-01  5e-02..5e-02
+    down | 1e-01..3e-01  3e-02..4e-02  2e-04..1e-03
+    lepton | 1e-01..2e-01  5e-03..8e-03  3e-03..3e-03
+* tied groups of more than four fields taken as cancelled
+    d | 4e-01..4e-01  3e-01..3e-01  2e-01..2e-01  1e-01..1e-01  6e-02..7e-02  3e-02..3e-02  9e-03..2e-02  2e-05..5e-05
+    L | 3e-01..4e-01  1e-01..1e-01  3e-03..3e-03
+    8 | 3e-02..8e-02
+    W | 5e-02..1e-01
+    up | 4e-01..4e-01  1e-01..2e-01  5e-02..5e-02
+    down | 1e-01..2e-01  6e-03..1e-02  1e-05..4e-05
+    lepton | 3e-02..4e-02  4e-03..6e-03  9e-05..6e-04
+$ core_m1vac.py closed 1 45 | closed 2 30 (first runs)
+c = 0.5791 +- 0.0030 (3720000 samples) | 0.5819 +- 0.0035 (2200000 samples); controls of both closed forms at two points agree with direct sampling within 2.5 errors
+# EXTRA="79.0 87.1 94.1 124.0", own WORK folder
+$ core_m1vac.py small
+F of 10.1 | degree 8 | 80.0 79.0
+F of 80.0 | degree 8 | 10.1 79.0
+F of 119.0 | degree 7 | 111.0 94.1
+F of 111.0 | degree 7 | 119.0 94.1
+F of 124.0 | degree 7 | 111.0 87.1
+F of 87.1 | degree 8 | 111.0 124.0
+F of 118.0 | degree 7 | 112.0 94.1
+F of 112.0 | degree 7 | 118.0 94.1

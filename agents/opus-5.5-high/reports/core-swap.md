@@ -2,6 +2,8 @@
 
 # core-swap: ¿es el intercambio de copias la razón de que las fuerzas se junten?
 
+> **Nota del 30 de diciembre de 2026, integración 82.** Registrado como R13380 a R13389; un autor. Repetidos `need`, `quick` y `classes`, mismos números; no `controls`, `loose` ni `sectors`. **PRECISIÓN:** «para trabajar con M61» ya no aplica igual: su punto cae (R13362).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13380 a R13389, solo propuestas. Rama `opus-5.5-high/core-swap`. Un autor, sin revisar. No se genera ninguna cuerda, no se resuelve ningún vacío y no se ajusta ninguna masa. Programa: [core_swap.py](../scripts/core_swap.py). Datos: [core_swap.json](../data/core_swap.json).
 
 ## 1. Una página para el propietario

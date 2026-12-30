@@ -2,6 +2,8 @@
 
 # core-twocopies: ¿por qué dos copias?
 
+> **Nota del 30 de diciembre de 2026, integración 82.** Registrado como R13401 a R13412; un autor. Repetido entero, misma salida. Queda **abierta** en el mapa: «a cualquier masa» es impuesto.
+
 ## Una página para el propietario
 
 **La segunda frase.**

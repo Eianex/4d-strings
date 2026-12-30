@@ -2,6 +2,8 @@
 
 # core-light: ¿puede la materia ligera sustituir a la mano?
 
+> **Nota del 30 de diciembre de 2026, integración 82.** Registrado como R13460 a R13470; un autor. Repetido entero, misma salida. La frase de la ley no cambia.
+
 ## Una página para el propietario
 
 **La idea.** Pregunto cuánto tira una fuerza como la eléctrica cuando me alejo. Comparo su tirón con lo que cuesta encerrar una partícula en ese tamaño. En la escala de la cuerda ese cociente es pequeño: lo llamo *a*, unos 1/25.

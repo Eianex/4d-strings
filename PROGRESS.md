@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · Cuándo es inevitable el sexto en cualquier red de rango seis
+
+[R8397](notes/astra-sixth-criterion.md). Para una imagen derecha finita de orden par que conserve una red y una supercarga en 4D, existe el giro de los dos sextos y el tercio contrario si y solo si el mayor subgrupo normal impar no deja un vector común. No se fija la red ni se exige conmutatividad. Si el orden es dos veces un impar, basta el desequilibrio de las corrientes intercambiadas de R8396. Una media vuelta adicional rompe esa implicación. Prueba en papel y controles simbólicos, sin revisión independiente. El índice quiral por sí solo no basta, como muestra el control de octavos.
+
 ## 30 de diciembre de 2026 · El doblete final exige los tres planos y los dos signos
 
 [R8396](notes/astra-glue-doublet.md). En la clase abeliana supersimétrica con el pegado de M1, el desequilibrio final de dobletes sin giro de las dos copias obliga a un tercio común. El intercambio obliga a una media vuelta en dos planos. Su combinación selecciona los sextos y el tercio, con tres dobletes antes del segundo filtro. Si queda uno, el grupo necesita dos operaciones independientes de orden tres en su parte impar. Deducción y cinco controles simbólicos. Se ha elegido la geometría 4D y se usa un dato de espectro de M1.

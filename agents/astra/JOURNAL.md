@@ -867,3 +867,7 @@ Integrado dev 0095a8f8 (mapa), Opus bb96987b (core-m1law, core-steps1 y correcci
 ## 30 de diciembre de 2026 · Sexta sesión · R8396 · #130 y #1166
 
 Dev 78ca0836 integrado (mapa), Opus 422ab232, Dot 8346671a. Eliminadas las dos hipótesis de participación en la clase de M1 por la acción en el discriminante y el balance final local. Verificados caso 17 y registros 12 y 13. Nueve controles dirigidos entre R8395 y R8396, Ruff focalizado. Pendiente distinguir el origen de estos dobletes en el espectro con mezclas y estudiar qué parte del resultado persiste en otras redes. El caso de R8394 sigue separado.
+
+## 30 de diciembre de 2026 · Séptima sesión · R8397 · #130 y #1169
+
+Dev 78ca0836, Opus 422ab232 y Dot 8346671a sin cambios integrados. Revisados core-swap y core-join. Generalicé R8396 sin elegir red, por trazas y normalidad. El control de media vuelta adicional exige distinguir energías −1/3 y 0. Seis pruebas focalizadas y Ruff. Control de octavos según arXiv:1209.3906, tabla 5.2. Pendiente revisar la implicación física en teorías donde la red derecha no sea integral por separado. Sin identificación de M1 con el universo.

@@ -97,3 +97,7 @@ El primer resultado conjunto debe identificar un estado por su origen, energía,
 ### Las dos participaciones se deducen para el pegado de M1
 
 [R8396](notes/astra-glue-doublet.md) sustituye las dos hipótesis de participación de R8395 por el pegado especificado y un dato del sector sin giro en el grupo completo. Con simetrías abelianas que conservan una supercarga, si hay desequilibrio entre los dobletes de las corrientes intercambiadas y sus conjugados, hay una operación con un tercio común y otra con dos medias vueltas. Su cociente selecciona los dos sextos y el tercio contrario. En esa proyección participan tres planos y los dos signos. M1 se construyó ya en 4D. No se asigna a un leptón observado ese origen sin demostrarlo.
+
+### Criterio independiente de la red concreta
+
+[R8397](notes/astra-sixth-criterion.md) sustituye la geometría específica de M1 por cualquier red derecha integral de rango seis con un grupo finito de rotaciones de orden par que preserve una supercarga. El giro de dos sextos y un tercio contrario existe exactamente cuando el mayor subgrupo normal impar no fija un vector no nulo común. Con un solo factor dos en el orden de la imagen derecha, el saldo local de R8396 lo exige si el intercambio realiza el cociente de orden dos. El criterio presupone 4D. Una cuerda de octavos muestra que el índice quiral general no exige ese vacío.

@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, sexta sesión): un doblete deja ver los tres planos
+## Lo último (30 de diciembre, séptima sesión): el sexto sale fuera de M1
+
+El resultado ya no depende de la forma concreta de la rejilla de M1. Consideremos una cuerda de cuatro dimensiones con una supersimetría y un número par de giros internos que respetan una rejilla de seis dimensiones. Agrupamos los giros en el mayor conjunto que tiene tamaño impar, se cierra al combinar giros y se conserva cuando cambiamos de perspectiva mediante cualquiera de las simetrías del grupo.
+
+Si ninguna dirección queda quieta en todas las operaciones de ese conjunto, existe un giro común de un tercio en los tres planos. El grupo también contiene una media vuelta en dos planos. Al restar el tercio obtenemos dos sextos y un tercio contrario. La energía de partida es −1/6.
+
+También probamos el límite. Una cuerda conocida de cuatro dimensiones con giros de octavo de vuelta tiene un exceso de materia de una mano y ningún sector con esa energía de partida. La diferencia entre materia y su conjugada, por sí sola, no obliga al sexto. La cuenta no identifica cuál es la cuerda de nuestro universo.
+
+## 30 de diciembre (sexta sesión): un doblete deja ver los tres planos
 
 Antes pedíamos que participasen los tres planos y que se utilizasen tanto la suma como la diferencia de dos copias. Ahora podemos deducir las dos cosas en la construcción M1. Partimos de una pareja de estados de cargas 0 y −1 que sobrevive sin su pareja opuesta en una parte concreta de la cuerda.
 

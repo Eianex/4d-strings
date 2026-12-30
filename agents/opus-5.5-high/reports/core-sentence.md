@@ -191,44 +191,46 @@ Es justo un lote, con niveles 1 y 1. Sobran 24 tripletes para 2 dobletes: 24 ÷ 
 
 ## 11. Textos de recambio (propuesta; no he editado esos ficheros)
 
-**PROGRESS.md, línea 9 y las dos viñetas que siguen, hasta «entonces ese mundo tiene 4 dimensiones».** Cambiar por:
+Líneas contadas en `model/opus-5.5-high` @ 7147464e (integración 78). La entrada de cada una manda si se mueven.
+
+**PROGRESS.md, duodécima entrada, línea 99 y las dos viñetas que siguen, hasta «entonces ese mundo tiene 4 dimensiones».** Cambiar por:
 
 > **LA LEY, bien dicha.** Hay una cuerda **cerrada** que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
 
-**PROGRESS.md, párrafo «En la entrada anterior escribíamos…».** Añadir al final:
+**PROGRESS.md, línea 106, párrafo «En la entrada anterior escribíamos…».** Añadir al final:
 
 > *Corrección posterior:* la primera versión de esta entrada decía «un quark que no es el espejo de su antiquark». No bastaba: hay una lista de 24 piezas en 8 dimensiones que lo cumple, y sus sumas salen. Hay que decir qué fuerza los distingue.
 
-**PROGRESS.md, tabla del apartado 6, fila «hay una cuerda que interactúa poco», columna derecha:**
+**PROGRESS.md, línea 153, fila «hay una cuerda que interactúa poco», columna derecha:**
 
 > cuerda **cerrada**, color equilibrado y llevado solo por quarks y antiquarks, y una fuerza débil que sienten los quarks zurdos y ningún antiquark zurdo
 
-**PROGRESS.md, línea 77** (undécima entrada): la frase nueva, y *(Frase corregida dos veces; la buena es esta.)*
+**PROGRESS.md, undécima entrada, línea 167**: la frase nueva, y *(Frase corregida dos veces; la buena es esta.)*
 
-**PROGRESS.md, línea 83, inicio del paso 3:**
+**PROGRESS.md, línea 173, inicio del paso 3:**
 
 > 3. **El quark siente una fuerza que su antiquark no.** A igual mano, el quark siente la fuerza débil y el antiquark no. Bajamos desde 10 y preguntamos si cabe:
 
-**PROGRESS.md, línea 94, segunda columna:** «nada más con mano lleva a la vez color y fuerza débil» pasa a «con mano, solo quarks y antiquarks llevan color».
+**PROGRESS.md, línea 184, segunda columna:** «nada más con mano lleva a la vez color y fuerza débil» pasa a «con mano, solo quarks y antiquarks llevan color».
 
-**DIVULGACION.md, apartado 1 de «Lo último», línea 9 y los dos puntos:**
+**DIVULGACION.md, duodécima entrada, apartado 1, línea 132 y los dos puntos:**
 
 > **Hay una cuerda cerrada que interactúa poco. Si en su mundo los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.** Con dos condiciones, y las dos las observamos:
 >
 > 1. *el color está equilibrado*: hay tanta materia con color zurda como diestra;
 > 2. *solo los quarks y los antiquarks llevan color con mano*: no hay piezas raras de seis colores.
 
-**DIVULGACION.md, apartado 4, «¿Y si hay otra partícula rara?»:**
+**DIVULGACION.md, línea 182, «¿Y si hay otra partícula rara?»:**
 
 > **¿Y si hay otra partícula rara?** Un antiquark que sintiera la fuerza débil podría restar ese −3. También una pieza de seis colores: en esta cuenta vale por siete quarks. No vemos ni lo uno ni lo otro. Por eso la frase lo dice.
 
-**DIVULGACION.md, línea 113:** la frase nueva, y *(Frase corregida en la duodécima entrada.)* **Línea 129, inicio:** «**Paso 3. El quark siente una fuerza que su antiquark no.**»; el resto sirve.
+**DIVULGACION.md, línea 236:** la frase nueva, y *(Frase corregida en la duodécima entrada.)* **Línea 252, inicio:** «**Paso 3. El quark siente una fuerza que su antiquark no.**»; el resto sirve. **Línea 289:** «que nada más con mano lleva color y fuerza débil a la vez» pasa a «que, con mano, solo los quarks y los antiquarks llevan color».
 
 **Mapa.** El texto sale de `data/research_map/01-origen.txt`, línea 6. Cambiar desde «En una frase: hay una cuerda» hasta «ese mundo tiene 4 dimensiones.» por:
 
 > En una frase: hay una cuerda cerrada que interactúa poco; en su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks; si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
 
-Después se regenera `progress/mapa-investigacion.html`. En la línea 5, «porque la materia no es el espejo de la antimateria» pasa a «porque el quark siente la fuerza débil y el antiquark de su misma mano no».
+Después se regenera `progress/mapa-investigacion.html`. En la línea 5, «porque la materia no es el espejo de la antimateria» pasa a «porque el quark siente la fuerza débil y el antiquark de su misma mano no». En la línea 1411, «nada más con mano que lleve color y fuerza débil» puede quedarse: es otra condición suficiente, siempre que se diga también que el quark siente la débil y su antiquark no.
 
 ## 12. Correcciones y límites
 

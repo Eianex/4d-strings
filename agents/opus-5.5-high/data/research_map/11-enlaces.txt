@@ -727,3 +727,13 @@
 ~m1tumba|leypalabras|una dimensión de gravedad las tumba juntas
 ~unsolotres|tresobservado|la excepción: cargas sueltas en tercios
 ~unsolotres|leytresmenor|costaría perder E₆
+~cargatres|leyclases|las mismas tres clases, leídas en las cargas
+~cargatres|tresobservado|el tres del color es otro
+~cargatres|m56|ahí los campos encendidos la borran
+~relojcuatro|leymedias|sale con medias vueltas
+~relojcuatro|leycadena|la cuerda de media vuelta ya estaba
+~relojcuatro|cargatres|hace el mismo trabajo
+~distincion|relojcuatro|su contraejemplo
+~gravedadfuerzas|leytechoseis|usa la misma relación
+~cuentaligeros|leynocrecen|no dice qué las sujeta
+~cuentaligeros|m50|depende de qué intensidad se sujete

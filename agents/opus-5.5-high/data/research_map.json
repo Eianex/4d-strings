@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 253,
-  "resultado": 204,
-  "apartado": 474,
-  "descartado": 232,
+  "abierto": 254,
+  "resultado": 205,
+  "apartado": 475,
+  "descartado": 234,
   "en reserva": 196,
   "candidato": 5,
   "fuera de alcance": 20,
@@ -37,6 +37,12 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque el quark siente la fuerza débil y el antiquark de su misma mano no. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-clocks.md",
+    "R14140-R14148",
+    "agents/opus-5.5-high/reports/core-otherthree.md",
+    "R14100-R14108",
+    "agents/opus-5.5-high/reports/core-review7.md",
+    "R14160-R14169",
     "agents/opus-5.5-high/reports/core-needs3.md",
     "R14000-R14007",
     "agents/opus-5.5-high/reports/core-review6.md",
@@ -108,7 +114,7 @@
     "R001"
    ],
    "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco; en su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks; si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Frase corregida dos veces el 30 de diciembre: decir «no es el espejo» no quitaba las 8. Pone a mano dos palabras, «cerrada» y «poco»; lo demás se observa o se deduce. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cuatro intentos fallidos."
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cinco intentos fallidos. El tercer paso trae una carga que separa materia de antimateria; un reloj de tres horas lo hace, y uno de cuatro también: cuál es el nuestro está en estudio."
   },
   {
    "id": "leyclases",
@@ -228,7 +234,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "El hueco: ¿por qué se cierran seis direcciones?",
-   "cases": "cuatro intentos de causa y ninguno: una fuerza que abre cuatro, los átomos ligeros, la intensidad sujeta y las cuerdas enrolladas",
+   "cases": "cinco intentos de causa y ninguno: una fuerza que abre cuatro, los átomos ligeros, la intensidad sujeta, las cuerdas enrolladas y contar fermiones menos bosones",
    "dates": "30 dic",
    "sources": [
     "agents/opus-5.5-high/reports/core-weakest.md",
@@ -237,6 +243,8 @@
     "R13580-R13591",
     "agents/opus-5.5-high/reports/core-leave.md",
     "R13680-R13683",
+    "agents/opus-5.5-high/reports/core-signcount.md",
+    "R14180-R14188",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta, y es la flecha más débil de la ley: los pasos 1 y 2 obligan, y el 3 solo elige. Nada conocido explica por qué el mundo sale de 10 y se queda en 4.",
@@ -2058,6 +2066,105 @@
    "text": "Tres signos con un número par de menos dan una combinación con los tres iguales y tres con uno distinto. En el lado de las cargas el uno es el leptón. En el del giro es la supersimetría que sobrevive, y toda la materia, quarks y leptones, va en el tres: los 132 campos de M1 lo cumplen. El plano del espacio no está en ninguna de las cuatro. Sin supersimetría sí entra materia en el uno, 956 campos en 23 cuerdas de cuartos, siempre en parejas opuestas, sin mano. La energía del espacio tampoco es la suma de los tres planos en ninguno de los nueve giros. M27, M50 y otra cuerda no se han mirado. Un autor."
   },
   {
+   "id": "cargatres",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Qué trae el tercer paso: una carga que separa materia de antimateria",
+   "cases": "fuerza 0, materia 1, antimateria 2; clases: 3 × 1, 3 × 9, 3 × 81; materia con mano solo desde 27",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-otherthree.md",
+    "R14100-R14108",
+    "agents/opus-5.5-high/reports/core-clocks.md",
+    "R14140",
+    "R14141",
+    "R14145",
+    "agents/opus-5.5-high/reports/core-review7.md",
+    "R14160-R14165",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: con un tercio en los tres planos hay una carga que se cuenta de tres en tres. Está fuera del color, de la fuerza débil y de la hipercarga, con las condiciones de su ficha, y hoy no se puede observar.",
+   "text": "Un signo no puede hacer ese trabajo, porque el contrario de menos es menos. No obliga a que exista una fuerza nueva de tres, ni una partícula ligera, ni tres familias, ni protege al protón. En M56 los campos encendidos borran la cuenta entera. Condiciones: solo gira el lado de los compañeros, cada fuerza entra una vez y toda carga suelta es entera a cualquier masa. Si el color fuera el que gira con el espacio, la cuenta sí lo incluiría. No es una razón para el tercio: un reloj de cuatro separa igual. En M1, que gira los dos lados, queda la marca del tres contada con su peso y las masas en tercios; falta ver si su materia con mano lleva esa cuenta. Pruebas a mano de un autor, rehechas por la misma línea; de acuerdo en 1636 cuerdas."
+  },
+  {
+   "id": "relojcuatro",
+   "parent": "leytrespasos",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "¿Y un reloj de cuatro horas en lugar de tres?",
+   "cases": "fuerza 0, materia 1, Higgs 2, antimateria 3; una sola hora para toda la materia y un solo Higgs: 2x + h = 0 y 2x − h = 0, luego 4x = 0",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-clocks.md",
+    "R14142-R14144",
+    "R14146",
+    "agents/opus-5.5-high/reports/core-chain.md",
+    "R11480",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta y en estudio: media vuelta de los tres planos también separa la materia de la antimateria, sin ningún tres.",
+   "text": "Si toda la materia comparte una misma hora y un solo Higgs da masa al up y al down, cuatro horas de materia tienen que sumar cero. Un reloj de tres uniforme no lo cumple; uno de cuatro, sí. No refuta el tercio: con dos Higgs distintos, con horas diferentes para cada clase de partícula o con el reloj ya roto, como en M56, el tres sigue siendo posible. Un signo y un tercio juntos, seis horas, tienen 16 soluciones con un solo Higgs. Es el centro de SO(10), conocido. Si fuera exacto y con un solo Higgs, prohibiría la masa de Majorana del neutrino: consecuencia con condiciones, no predicción. Un autor."
+  },
+  {
+   "id": "distincion",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Vía: cada paso añade la distinción más pequeña",
+   "cases": "horas del reloj nuevo: 3 contra 4; horas en total, con el signo: 2 × 3 = 6 contra 4",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-clocks.md",
+    "R14142",
+    "R14147",
+    "R14148",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como ley: tiene contraejemplo, el reloj de cuatro. Queda como regla para recordar los pasos.",
+   "text": "«Más pequeño» depende de lo que se cuente. Lo que se mantiene es que la materia que no es el espejo de su antimateria hace girar tres planos, y quedan 8 − 6 = 2 direcciones, con tres horas o con cuatro. Falta la flecha de las clases a las direcciones por el otro lado: 24 ÷ maneras de cerrar es solo un techo, 2 con signo y tercio y 4 con el reloj de cuatro, y nada conocido obliga a llenarlo. Un autor."
+  },
+  {
+   "id": "gravedadfuerzas",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: gravedad y fuerzas con una sola intensidad, como prueba",
+   "cases": "a 2,7 · 10¹⁷ GeV: 48,6 el color y 47,3 la débil; faltan 1,34 ± 0,06; la hipercarga falla por 11,7 con 5/3",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-same24.md",
+    "R14120-R14128",
+    "agents/opus-5.5-high/reports/core-predict.md",
+    "R12228",
+    "R12229",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como prueba: la relación es exacta a primer orden y conocida, pero no distingue nuestra ley de una casualidad.",
+   "text": "Una misma cuerda da el gravitón y los portadores de fuerza, así que comparten intensidad. Vale sin supersimetría y en cualquier número de dimensiones: prueba «una cuerda cerrada que interactúa poco», no el paso a 4 ni el 2 × 3. Con solo las partículas conocidas, color y débil no se tocan; una corrección de la propia cuerda puede tapar la diferencia y no sabemos acotarla. Que se acerquen tanto pasa por azar entre el 5 y el 21 % de las veces. Publicado desde 1997. Se reabriría con una cuerda de interior fijado. Un programa."
+  },
+  {
+   "id": "cuentaligeros",
+   "parent": "leyhueco",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: fermiones menos bosones ligeros deciden qué se abre",
+   "cases": "4 dimensiones, 90 − 30 = +60; 10 sin supersimetría, 4096 − 1984 = +2112: las dos dicen «abrir»",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-signcount.md",
+    "R14180-R14188",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como causa: la cuenta trata igual a todas las direcciones y, leída así, prefiere diez a cuatro.",
+   "text": "Con más fermiones ligeros que bosones una dirección cerrada recibe un empuje para abrirse; con menos, para cerrarse. La regla es buena con sus condiciones, y conocida. Pero la energía del mundo abierto suele ganar, su sentido cambia según qué intensidad se sujete, y la materia que vive en puntos no nota el tamaño. Tres cuerdas dan tres respuestas: 610 se cierra, M50 depende y M52 no nota nada. Es el quinto intento de causa que falla. No prueba que ninguna energía pueda distinguir seis de tres. Un autor, un lazo."
+  },
+  {
    "id": "cerrariguales",
    "parent": "leytrespasos",
    "type": "condition",
@@ -2069,11 +2176,14 @@
    "sources": [
     "agents/opus-5.5-high/reports/core-allways.md",
     "R14080-R14088",
+    "agents/opus-5.5-high/reports/core-review7.md",
+    "R14160-R14164",
+    "R14168",
     "notes/front-b-13.md",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Descartada como razón del 2 × 3: tiene contraejemplos y choca con la escalera 26, 10, 4, que pide que solo la manera sin girar empiece bajo cero.",
-   "text": "Cambiar un círculo pequeño por uno grande enlaza unas maneras de cerrar con otras, y con el 6 las enlaza todas. Pero eso solo dice que ningún primo se repite. La misma cuerda se puede escribir con un giro de orden 6, que pasa, o de orden 12, que no. Queda una cosa que no depende de cómo se escriba: girando un solo lado, un tercio de los tres planos deja estados con energías en tercios de la unidad de la cuerda, y con solo doses no hay ninguno. Sin excepción en 1177 y 459 cuerdas. Son masas de la escala de la cuerda, fuera de alcance hoy. Separa el tercio de los doses, no el 2 × 3 del 3 solo. M1 gira los dos lados y no queda cubierta. Un autor, sin revisar."
+   "text": "Cambiar un círculo pequeño por uno grande enlaza unas maneras de cerrar con otras, y con el 6 las enlaza todas. Pero eso solo dice que ningún primo se repite. La misma cuerda se puede escribir con un giro de orden 6, que pasa, o de orden 12, que no. Queda una cosa que no depende de cómo se escriba: girando un solo lado, un tercio de los tres planos deja estados con energías en tercios de la unidad de la cuerda, y con solo doses no hay ninguno. Sin excepción en 1177 y 459 cuerdas. Son masas de la escala de la cuerda, fuera de alcance hoy. Separa el tercio de los doses, no el 2 × 3 del 3 solo. M1 gira los dos lados: ahí la marca del tres queda si las clases se cuentan con su peso, y las masas en tercios también. La misma línea lo ha rehecho; sin revisión de fuera."
   },
   {
    "id": "leycopias",
@@ -7470,7 +7580,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Descartado solo para cuerdas cerradas débiles con la intensidad libre: allí la intensidad común es un campo, y se escapa antes de que se mueva ningún tamaño.",
-   "text": "Es el mecanismo de Yin, publicado en julio de 2026, y en su modelo funciona con hipótesis puestas. Sus números salen al rehacerlos. La razón grande entre sus dos tamaños, 35 000, viene de un número muy pequeño puesto a mano; con uno normal queda en 2. Además, su freno necesita un espacio con bordes. No es una prueba de imposibilidad: si algo sujetara la intensidad, habría que volver a mirarlo. El 4 sigue siendo una selección. Es el primero de cuatro intentos de causa, y ninguno la da."
+   "text": "Es el mecanismo de Yin, publicado en julio de 2026, y en su modelo funciona con hipótesis puestas. Sus números salen al rehacerlos. La razón grande entre sus dos tamaños, 35 000, viene de un número muy pequeño puesto a mano; con uno normal queda en 2. Además, su freno necesita un espacio con bordes. No es una prueba de imposibilidad: si algo sujetara la intensidad, habría que volver a mirarlo. El 4 sigue siendo una selección. Es el primero de cinco intentos de causa, y ninguno la da."
   },
   {
    "id": "leycargas",
@@ -7574,10 +7684,12 @@
     "agents/opus-5.5-high/reports/core-three-colours.md",
     "R12801",
     "R12803",
+    "agents/opus-5.5-high/reports/core-review7.md",
+    "R14166",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con tres condiciones: D = 8 queda excluida, y una segunda derivación de esta misma línea lo confirma. No es una revisión de fuera.",
-   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, color sin mano neta y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Con cuerdas de extremos abiertos las sumas pueden salir, y lo que falla es que ese mundo dure; fuera de un plano no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
+   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, no más quarks zurdos que antiquarks zurdos (basta eso; antes pedíamos que hubiera los mismos) y, con mano, solo quarks y antiquarks con color; los zurdos de los primeros sienten la fuerza débil y ningún antiquark zurdo la siente. Con cuerdas de extremos abiertos las sumas pueden salir, y lo que falla es que ese mundo dure; fuera de un plano no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
   },
   {
    "id": "leytrescolores",
@@ -30111,6 +30223,56 @@
    "a": "unsolotres",
    "b": "leytresmenor",
    "label": "costaría perder E₆"
+  },
+  {
+   "a": "cargatres",
+   "b": "leyclases",
+   "label": "las mismas tres clases, leídas en las cargas"
+  },
+  {
+   "a": "cargatres",
+   "b": "tresobservado",
+   "label": "el tres del color es otro"
+  },
+  {
+   "a": "cargatres",
+   "b": "m56",
+   "label": "ahí los campos encendidos la borran"
+  },
+  {
+   "a": "relojcuatro",
+   "b": "leymedias",
+   "label": "sale con medias vueltas"
+  },
+  {
+   "a": "relojcuatro",
+   "b": "leycadena",
+   "label": "la cuerda de media vuelta ya estaba"
+  },
+  {
+   "a": "relojcuatro",
+   "b": "cargatres",
+   "label": "hace el mismo trabajo"
+  },
+  {
+   "a": "distincion",
+   "b": "relojcuatro",
+   "label": "su contraejemplo"
+  },
+  {
+   "a": "gravedadfuerzas",
+   "b": "leytechoseis",
+   "label": "usa la misma relación"
+  },
+  {
+   "a": "cuentaligeros",
+   "b": "leynocrecen",
+   "label": "no dice qué las sujeta"
+  },
+  {
+   "a": "cuentaligeros",
+   "b": "m50",
+   "label": "depende de qué intensidad se sujete"
   }
  ]
 }

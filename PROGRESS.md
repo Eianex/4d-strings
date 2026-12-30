@@ -4,7 +4,80 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (vigesimosegunda entrada) · Lo que trae el tercer paso: una carga que separa la materia de la antimateria. Con tres horas o con cuatro, está por decidir
+
+**1. Qué trae el tercer paso (R14100 a R14108).** El paso 2 trajo un signo: bosones con más, fermiones con menos. Preguntábamos qué trae el 3.
+
+> **Una carga que distingue la materia de la antimateria. Un signo no puede hacerlo.**
+
+Por pasos, con relojes:
+
+1. *Reloj de dos horas.* El contrario de 1 es 1, porque 1 + 1 = 2, que vuelve a 0. Materia y antimateria caerían en la misma hora.
+2. *Reloj de tres horas.* El contrario de 1 es 2, porque 1 + 2 = 3, que vuelve a 0. Ya son distintas: fuerza 0, materia 1, antimateria 2.
+
+| pregunta | respuesta |
+|---|---|
+| ¿Es el color? | No. Color, fuerza débil e hipercarga no contienen ningún tres suelto. La cuenta vive en otras cargas, que no hemos visto. |
+| ¿Quién la lleva? | Toda la materia que distingue izquierda de derecha. Las fuerzas llevan 0. |
+| ¿Obliga a una fuerza nueva de tres, a una partícula ligera, a tres familias o a un protón estable? | A nada de eso. |
+| ¿Se puede observar? | Hoy no. En M56 los campos encendidos borran la cuenta en sus cuatro puntos guardados. |
+
+*Demostrado a mano por un autor y rehecho por la misma línea; de acuerdo en 1636 cuerdas guardadas.* Vale con tres condiciones: solo gira un lado, cada fuerza entra una vez, y toda carga suelta es entera, también en partículas muy pesadas. Si el color fuera el que gira con el espacio, la cuenta sí lo incluiría.
+
+**2. ¿Tres horas o cuatro? Abierto (R14142 a R14146).** Hay otro reloj que hace el mismo trabajo. Sale al girar media vuelta los tres planos escondidos, sin ningún tercio:
+
+| hora | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| qué es | fuerza | materia | Higgs | antimateria |
+
+Las masas dan una pista. Pongamos toda la materia en una misma hora x, y un solo Higgs en la hora h:
+
+1. el up pesa si 2x + h = 0;
+2. el down pesa si 2x − h = 0;
+3. al sumar las dos, h se va: **4x = 0**.
+
+Un reloj de tres uniforme no lo cumple, porque 4 deja 1. Uno de cuatro sí. *Esto no refuta el tercio de vuelta.* El tres sigue siendo posible si hay dos Higgs distintos, si cada clase de partícula tiene su hora, o si el reloj ya está roto, como en M56. Un signo y un tercio juntos, seis horas, también admiten un solo Higgs, con horas distintas. `core-fourhours` lo está mirando; todavía no hay conclusión.
+
+**3. «Cada paso añade la distinción más pequeña» no es una ley (R14147, R14148).** Sirve para recordar los pasos y nada más. El reloj de cuatro es el contraejemplo, y «más pequeño» depende de lo que se cuente: el reloj nuevo tiene 3 horas contra 4; en total, con el signo, 2 × 3 = 6 contra 4.
+
+Lo que se mantiene no depende de las horas: *la materia que no es el espejo de su antimateria hace girar tres planos, y quedan 8 − 6 = 2 direcciones*. **Falta una flecha.** Por el lado de las cargas, 24 ÷ maneras de cerrar es solo un techo: 24 ÷ 12 = 2 con signo y tercio, 24 ÷ 6 = 4 con el reloj de cuatro. Nada conocido obliga a llenarlo.
+
+**4. Repaso de tres resultados (R14160 a R14169).** Lo ha hecho la misma línea; no es una revisión de fuera. Los tres se mantienen con hipótesis.
+
+- **La marca del tres.** Cada plano que gira un tercio aporta un 3. Dos dan 3 × 3 = 9, un cuadrado, y el tres se esconde. Tres dan 3 × 3 × 3 = 3 × 9: queda uno suelto, y nada de lo que se le haga después a la cuerda lo quita.
+- **Si gira también el lado de las cargas, como en M1,** contar las clases ya no sirve: hay un ejemplo con 216, que no es 3 por un cuadrado. Contándolas con su peso sí: 972 = 3 × 18². Las masas en tercios también quedan. Falta ver si la materia de M1 lleva esa cuenta.
+- **La mano del quark y el 4.** Para descartar las 8 dimensiones hace falta pedir menos de lo que pedíamos: basta que no haya más quarks zurdos que antiquarks zurdos. Sigue siendo un dato de nuestro mundo. No explica el 4.
+
+**5. Gravedad y fuerzas con una sola intensidad: relación buena, prueba cerrada (R14120 a R14128).** Una misma cuerda da el gravitón y los portadores de las fuerzas, así que comparten intensidad. La relación es exacta a primer orden, no pide supersimetría y ya era conocida. Con ella y solo las partículas conocidas, a 2,7 · 10¹⁷ GeV sale:
+
+| | 1 ÷ intensidad |
+|---|---|
+| color | 48,6 |
+| fuerza débil | 47,3 |
+| hipercarga, con el factor 5/3 | 35,6 |
+
+Al color y a la débil les faltan **1,34 ± 0,06** para tocarse; una cuenta más tosca daba 0,6. Una corrección de la propia cuerda podría taparlo y no sabemos acotarla. Además, quedar así de cerca pasa por azar entre el 5 y el 21 % de las veces. *Un programa.* No prueba el paso a 4 ni el 2 × 3.
+
+**6. Un camino sin salida, corto (R14180 a R14188).** ¿Decide la cuenta «fermiones ligeros menos bosones ligeros» qué direcciones se cierran? No. En nuestro mundo sale 90 − 30 = +60, «abrir». En una cuerda de diez dimensiones sin supersimetría sale 4096 − 1984 = +2112, también «abrir». Leída así, prefiere diez a cuatro. Es el quinto intento de causa que falla: **sigue sin saberse por qué se cierran seis direcciones.** *Un lazo, un autor.*
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| con dos planos el tres siempre se esconde (R14085) | solo si el tercio va solo; con (1, 2, 3)/6 queda uno suelto |
+| masas en tercios «o en una fracción más fina» (R14086) | tercios exactos, si el tres suelto está |
+| sin tercios si *toda* la operación es de doses (R14087) | basta con los giros del lado de los compañeros |
+| un tercio solo en el lado de las cargas puede traer masas en tercios (`core-allways`, 6.3) | falso, si el otro lado solo tiene doses |
+| en 8 dimensiones hay que pedir el color equilibrado (R13000, R14041, R14042) | basta que no haya más quarks zurdos que antiquarks zurdos; la frase de la ley no cambia |
+| las tres fuerzas a un lazo (R12228) | lleva una nota con la cuenta a dos lazos |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61, en ese orden.** No se reproduce ninguna medida y nada de esto explica el 4 ni el 3.
+
+**Qué viene.** En marcha, sin conclusiones: `core-fourhours`, tres horas o cuatro; `core-allzero`, también de los fundamentos; y `core-ratio11`, de M1. El siguiente paso corto es leer en los 272 campos de M1 si su materia lleva la cuenta de tres.
+
 ## 30 de diciembre de 2026 (vigesimoprimera entrada) · El tres del color se cierra en el lado de las cargas: no obliga al espacio a girar por tercios. Y los dos «3 + 1» comparten la cuenta, no el origen
+
+> **Correcciones, 30 de diciembre, vigesimosegunda entrada.** Donde esta entrada dice que en D = 8 hay que pedir el color equilibrado, basta pedir que no haya más quarks zurdos que antiquarks zurdos (R14166). Y la marca del tres sí llega a cuerdas que giran los dos lados, como M1, si las clases se cuentan con su peso (R14162).
 
 **1. De dónde sale el tres (R14000 a R14007).** La ley usa un tercio de vuelta en el paso 3. Queríamos saber si algo que vemos lo exige. El candidato natural era el quark, que lleva cargas en tercios.
 

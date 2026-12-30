@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, séptima sesión): el sexto sale fuera de M1
+## Lo último (30 de diciembre, octava sesión): el doce contiene al sexto, pero añade física
+
+Una vuelta de reloj tiene doce pasos. Si avanzas de dos en dos, recorres seis posiciones. El punto opuesto ya está entre ellas. Por eso la media vuelta no aporta un signo independiente.
+
+Construimos un ejemplo en cuatro dimensiones donde dos pasos reproducen el giro de los sextos. Al aplicar un solo paso, dos estados sin color ni interacción débil tendrían carga −5/12. Cambiarles el signo solo añade media vuelta y deja un doceavo sin cancelar.
+
+Una fase oculta de orden doce sí permite corregir las cargas si se cambia también cómo se define la hipercarga. Los dos estados pasan a tener carga 0 y −1 y el doblete de quarks mantiene su 1/6. Pero cambia la relación de la hipercarga con las demás fuerzas y desaparecen 30 generadores al usar todos los pasos en lugar de solo los pares. Es un resultado exacto del ejemplo. Falta saber si la fuerza asociada a la nueva carga puede permanecer de largo alcance.
+
+## 30 de diciembre (séptima sesión): el sexto sale fuera de M1
 
 El resultado ya no depende de la forma concreta de la rejilla de M1. Consideremos una cuerda de cuatro dimensiones con una supersimetría y un número par de giros internos que respetan una rejilla de seis dimensiones. Agrupamos los giros en el mayor conjunto que tiene tamaño impar, se cierra al combinar giros y se conserva cuando cambiamos de perspectiva mediante cualquiera de las simetrías del grupo.
 

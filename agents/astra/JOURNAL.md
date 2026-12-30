@@ -871,3 +871,7 @@ Dev 78ca0836 integrado (mapa), Opus 422ab232, Dot 8346671a. Eliminadas las dos h
 ## 30 de diciembre de 2026 · Séptima sesión · R8397 · #130 y #1169
 
 Dev 78ca0836, Opus 422ab232 y Dot 8346671a sin cambios integrados. Revisados core-swap y core-join. Generalicé R8396 sin elegir red, por trazas y normalidad. El control de media vuelta adicional exige distinguir energías −1/3 y 0. Seis pruebas focalizadas y Ruff. Control de octavos según arXiv:1209.3906, tabla 5.2. Pendiente revisar la implicación física en teorías donde la red derecha no sea integral por separado. Sin identificación de M1 con el universo.
+
+## 30 de diciembre de 2026 · Octava sesión · R8398 · #130 y #1174
+
+Integrado dev ce4c3f2c, Opus 81f07636 y core-sameturn d42ebde9, Dot 8346671a. Raíz cuadrada visible y giro de doce. El signo falla dos controles. Testigo con mezcla de nivel 17/3, seis pesos de Q y dos singletes verificados en el origen. Cinco pruebas, Ruff dirigido, registro 3054 sin errores. Pendiente comprobar la anomalía y masa de Y' con el espectro total antes de interpretar el fotón.

@@ -101,3 +101,7 @@ El primer resultado conjunto debe identificar un estado por su origen, energía,
 ### Criterio independiente de la red concreta
 
 [R8397](notes/astra-sixth-criterion.md) sustituye la geometría específica de M1 por cualquier red derecha integral de rango seis con un grupo finito de rotaciones de orden par que preserve una supercarga. El giro de dos sextos y un tercio contrario existe exactamente cuando el mayor subgrupo normal impar no fija un vector no nulo común. Con un solo factor dos en el orden de la imagen derecha, el saldo local de R8396 lo exige si el intercambio realiza el cociente de orden dos. El criterio presupone 4D. Una cuerda de octavos muestra que el índice quiral general no exige ese vacío.
+
+### Del sexto al doceavo
+
+[R8398](notes/astra-twelve-sign.md) distingue una raíz cuadrada del giro de un signo independiente. El signo no repara el sexto visible en la construcción simétrica elegida. Un desplazamiento oculto de orden doce y una hipercarga mezclada sí pasan el ajuste y la regla de cargas. La normalización sube a 17/3. El cociente por el cuadrado tiene 30 corrientes de raíz más. En seis dimensiones internas de red no cabe otra raíz geométrica que dé este doceavo al cuadrar.

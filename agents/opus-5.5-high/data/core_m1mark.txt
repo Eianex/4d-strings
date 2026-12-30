@@ -1,0 +1,82 @@
+== fields
+plane 3, classes with no third of A: {(0, 0): [((0, 0), 0), ((0, 0), 6)], (0, 1): [((0, 0), 0)], (0, 2): [((0, 0), 0)], (3, 0): [((0, 0), 0)], (3, 1): [((0, 0), 0)], (3, 2): [((0, 0), 0)]} => right momentum 0: B and the half turn A^3 neither turn nor shift it
+fields 272 | p3 = {0: 136, 1: 68, 2: 68}
+counts ('p3', 'a', 'b', 'tA', 'tB') ; one line for each multiplet; * : no net number of its full charge
+   Q 34.0 01121  117.0 11211  126.0 12010  41.0 21100
+   u 36.0 01121  98.0 11000  42.0 21100
+   d 81.0 00012  21.0* 00100  22.0 00220  74.0 02200  96.0 11012  30.0 11111  30.1 11111  127.0 12010  102.0 21000  55.0 21200  66.0 22110
+   L 5.0 00012  82.0 00012  15.0 00111  53.0 01222  39.0 11100  39.1 11100  128.0 12010  103.0 21000  43.0 21100
+   e 8.0 00012  38.0 01121  99.0 11000  45.0 21100  114.0 21100
+   anti-Q 49.0 21212
+   anti-d 77.0 00020  29.0* 00200  105.0 01010  97.0 01022  46.0 01110  108.0 11112  50.0 21212  75.0 22210
+   anti-L 78.0 00020  14.0 00111  106.0 01010  37.0 01121  125.0 02000  51.0 21212
+   anti-e 11.0 00010  71.0 12222
+   octet 12.0 00111
+   weak triplet 13.0 00111
+handed components 264 | all five counts zero: 0 | p3 zero: 128
+not handed 8 | all five zero: 2 | different vectors met 46
+handed Q, u, d, L, e: 31 | p3 zero: 11 {'Q': '1 of 4', 'u': '1 of 3', 'd': '3 of 10', 'L': '4 of 9', 'e': '2 of 5'}
+the nine choices of p3 (p3 + x a + y b): zeros among them {(0, 0): 11, (0, 1): 11, (0, 2): 9, (1, 0): 17, (1, 1): 14, (1, 2): 15, (2, 0): 15, (2, 1): 12, (2, 2): 13} | zero in every choice: [('L', '5.0'), ('e', '8.0'), ('d', '81.0'), ('L', '82.0')]
+121 single counts: fewest zeros among the handed Q, u, d, L, e 2 with (1, 0, 0, 1, 0) [('d', '66.0'), ('d', '74.0')] | among all handed 42
+two counts that never vanish together on a handed field: 102 pairs, e.g. ((0, 0, 0, 1, 0), (0, 1, 0, 0, 0))
+counts equal in all copies of one kind (Q, u, d, L or e), any kind: 16 ; in all copies of both Q and u: 1
+== gauge
+stored couplings of three and four fields 959 | not adding to 0 modulo 3: {'p3': 0, 'a': 0, 'b': 0, 'tA': 0, 'tB': 0}
+is each count a phase of ...
+   all 22 left charges: {'p3': True, 'a': True, 'b': True, 'tA': True, 'tB': True}
+   centre of colour, of the weak force, Y: {'p3': False, 'a': False, 'b': False, 'tA': False, 'tB': False}
+   the same and every charge of the hidden groups ( 8 roots ): {'p3': False, 'a': False, 'b': False, 'tA': False, 'tB': False}
+   the charges outside colour, weak force and Y: {'p3': True, 'a': True, 'b': True, 'tA': True, 'tB': True}
+invariant left vectors u of L*, not in L: 8 | 3 u.p = s p3 + i a + j b on the 272 fields, (s, i, j): [[(1, 1, 2)], [(2, 0, 1)], [(2, 2, 0)], [(1, 1, 0)], [(1, 1, 0)], [(2, 0, 0)], [(2, 2, 0)], [(1, 1, 0)]]
+== rules
+terms with every value off: total / allowed by the five counts / allowed by the forces too / and by the three plane counts (J sums to 1 in each plane)
+   Q u H 72 2 1 1
+   Q d L 396 9 5 4
+   L e L 225 5 0 0
+   u d d 198 5 4 3
+   Q Q Q L 180 0 0 0
+   u u d e 330 1 1 1
+== points
+P1: 37 fields on, p3 {0: 15, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P2: 37 fields on, p3 {0: 15, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P1 to 7 fields, draw 0: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P1 to 7 fields, draw 1: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P1 to 7 fields, draw 2: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P2 to 7 fields, draw 0: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P2 to 7 fields, draw 1: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+P2 to 7 fields, draw 2: 38 fields on, p3 {0: 16, 1: 13, 2: 9}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+ten fields, 131.0 off, to 12 fields: 32 fields on, p3 {0: 14, 1: 11, 2: 7}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+ten fields, 131.0 off, to 8 fields: 32 fields on, p3 {0: 14, 1: 11, 2: 7}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+ten fields, 123.0 off, to 8 fields: 32 fields on, p3 {0: 13, 1: 11, 2: 8}; vectors generated 243 of 243 => counts of three left: 0; finite phases of the forces left [2], continuous 4
+
+== core_filter70.py, corrected: strings of 70 by filter (exists; D by charges and no extra force; pairs harmless; every pair can be heavy)
+82 readings set()
+parity and lepton triality {'exists': 20}
+baryon and lepton triality {'exists': 24, 'D': 4, 'safe': 4, 'heavy': 2}
+matter parity alone {'exists': 50, 'D': 32, 'safe': 1, 'heavy': 1}
+parity and baryon triality {'exists': 25}
+baryon triality alone {'exists': 31, 'D': 2, 'safe': 2}
+heavy: {'parity and lepton triality': [], 'baryon and lepton triality': [23, 49], 'matter parity alone': [45], 'parity and baryon triality': [], 'baryon triality alone': []}
+strings 70
+
+== the old parities under the corrected lost (four sets of even fields each)
+3 baryon parity old 96 corrected 0
+3 even 75 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+3 even 71 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+3 even 75 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+3 even 71 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+34 baryon parity old 192 corrected 0
+34 even 65 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+34 even 65 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+34 even 65 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+34 even 65 real doublets 8 hour 1 5 | can be heavy: old 8 corrected 6 | lost, corrected {'(1,2) 0': (4.0, 1.0)} old {}
+59 baryon parity old 192 corrected 0
+59 even 65 real doublets 16 hour 1 1 | can be heavy: old 16 corrected 14 | lost, corrected {'(1,2) 0': (8.0, 1.0)} old {}
+59 even 65 real doublets 16 hour 1 1 | can be heavy: old 16 corrected 14 | lost, corrected {'(1,2) 0': (8.0, 1.0)} old {}
+59 even 85 real doublets 16 hour 1 1 | can be heavy: old 16 corrected 14 | lost, corrected {'(1,2) 0': (8.0, 1.0)} old {}
+59 even 85 real doublets 16 hour 1 1 | can be heavy: old 16 corrected 14 | lost, corrected {'(1,2) 0': (8.0, 1.0)} old {}
+78 lepton parity old 64 corrected 0
+78 even 80 real doublets 12 hour 1 5 | can be heavy: old 12 corrected 10 | lost, corrected {'(1,2) 0': (6.0, 1.0)} old {}
+78 even 80 real doublets 12 hour 1 5 | can be heavy: old 12 corrected 10 | lost, corrected {'(1,2) 0': (6.0, 1.0)} old {}
+78 even 80 real doublets 12 hour 1 5 | can be heavy: old 12 corrected 10 | lost, corrected {'(1,2) 0': (6.0, 1.0)} old {}
+78 even 80 real doublets 12 hour 1 5 | can be heavy: old 12 corrected 10 | lost, corrected {'(1,2) 0': (6.0, 1.0)} old {}

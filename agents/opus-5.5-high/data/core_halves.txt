@@ -1,0 +1,79 @@
+
+== classes ==
+TWO HALF TURNS
+  1           turns ['0', '0', '0']  still planes 4  right NS vacuum  -1/2  modes (boson, partner) by plane [('1', '1/2'), ('1', '1/2'), ('1', '1/2'), ('1', '1/2')]
+  h1          turns ['0', '1/2', '1/2']  still planes 2  right NS vacuum     0  modes (boson, partner) by plane [('1', '1/2'), ('1', '1/2'), ('1/2', '0'), ('1/2', '0')]
+  h2          turns ['1/2', '0', '1/2']  still planes 2  right NS vacuum     0  modes (boson, partner) by plane [('1', '1/2'), ('1/2', '0'), ('1', '1/2'), ('1/2', '0')]
+  h3 = h1 h2  turns ['1/2', '1/2', '0']  still planes 2  right NS vacuum     0  modes (boson, partner) by plane [('1', '1/2'), ('1/2', '0'), ('1/2', '0'), ('1', '1/2')]
+  supercharge weights kept: 2 of 8
+ONE THIRD
+  1           turns ['0', '0', '0']  still planes 4  right NS vacuum  -1/2  modes (boson, partner) by plane [('1', '1/2'), ('1', '1/2'), ('1', '1/2'), ('1', '1/2')]
+  g           turns ['1/3', '1/3', '1/3']  still planes 1  right NS vacuum     0  modes (boson, partner) by plane [('1', '1/2'), ('1/3', '1/6'), ('1/3', '1/6'), ('1/3', '1/6')]
+  g^2         turns ['1/3', '1/3', '1/3']  still planes 1  right NS vacuum     0  modes (boson, partner) by plane [('1', '1/2'), ('1/3', '1/6'), ('1/3', '1/6'), ('1/3', '1/6')]
+  supercharge weights kept: 2 of 8
+  one direction turned 0: boson -1/24, partner -1/48, together -1/16
+  one direction turned 1/2: boson 1/48, partner 1/24, together 1/16
+  one direction turned 1/3: boson 1/72, partner 1/144, together 1/48
+  one direction turned 1/6: boson -1/144, partner -1/72, together -1/48
+  after h1 alone: 4 of 8
+  left, geometric turn with standard embedding: half -1/2, third -1/3; phases only: multiples of 1/2 and of 1/3
+
+== average ==
+halves: traces on the 8 directions ['8', '0', '0', '0'], average 2
+third: traces on the 8 directions ['8', '-1', '-1'], average 2
+  0 commuting half turns, only the unturned class below zero: 8 / 2^0 = 8, D = 10
+  1 commuting half turns, only the unturned class below zero: 8 / 2^1 = 4, D = 6
+  2 commuting half turns, only the unturned class below zero: 8 / 2^2 = 2, D = 4
+  3 commuting half turns, only the unturned class below zero: 8 / 2^3 = 1, D = 3
+  halves, one direction of each plane summed over the 4 elements: {0: '-1/4', 1: '0', 2: '0', 3: '0'} ; total -1/2
+  third, one turned direction over the 1 + 3 ways: 0 ; one space direction: -1/4
+  ways to close, by orbit, two half turns: [1, 3, 3, 3, 6] (the orbit of 6 has no unturned string in it: the ceiling argument does not apply to it)
+
+== hands ==
+halves: pairs without common axis 6 of 16, with g = 1 among them: 0
+third: pairs without common axis 8 of 9, with g = 1 among them: 2
+  massless right states of class h1: (kind, spin, phase of the second half turn) -> number
+     ('boson', '0', '1/4') 1
+     ('boson', '0', '3/4') 1
+     ('fermion', '-1/2', '3/4') 1
+     ('fermion', '1/2', '1/4') 1
+  massless right states of class g: (kind, spin, phase of the third) -> number
+     ('boson', '0', '0') 1
+     ('fermion', '1/2', '0') 1
+  halves, scalars of the unturned class, phases (h1, h2) of +e_i and -e_i: [('0', '1/2'), ('0', '1/2'), ('1/2', '0'), ('1/2', '0'), ('1/2', '1/2'), ('1/2', '1/2')]
+
+== houses ==
+exponent argument: (1-h1)x + (1-h2)x + (1-h3)x = 4x lies in L for x in L*, so the number of classes is a power of 2;
+the third needs 3 (E6) or 27 (A2^3), core-second2 R12040: no common house
+  D6                     classes   4  right-only half turns fit: True  copies per class [2, 2, 2]
+  D4 + D2                classes  16  right-only half turns fit: True  copies per class [1, 1, 2]
+  D3 + D3                classes  16  right-only half turns fit: True  copies per class [1, 1, 1]
+  D2 + D2 + D2           classes  64  right-only half turns fit: True  copies per class [1, 1, 1]
+  D2 + D2 + D2, crossed  classes  64  right-only half turns fit: False  copies per class [0, 0, 0]
+  the third: copies = sqrt(27 / classes): E6 3 , A2^3 1
+
+== points ==
+SU(2)^6 point: left turn = left phase; lightest left weights per class 2^4 = 16 energy 1/4 = 4/16
+SO(12) point: lightest left weights with no momentum in the still plane {'scalar': 2, 'vector': 2} x 2 right copies = 8
+third: SU(3)^3 point 3^3 x 1 = 27; E6 point 9 x 3 = 27
+net families, standard embedding: halves 3 x 16 = 48 or 3 x 8 = 24; third 27 + 9 = 36; from 16 to 1: four halvings; from 27 to 1: three thirds
+
+== masses ==
+halves: three-field terms allowed by the right side: [('U1', 'U2', 'U3'), ('U1', 'h1', 'h1'), ('U2', 'h2', 'h2'), ('U3', 'h3', 'h3'), ('h1', 'h2', 'h3')]
+  Q, u one per turned class, Higgs in U1: entries [(0, 0)], masses [1.0, 0.0, 0.0]
+  Q, u one per turned class, Higgs in U2: entries [(1, 1)], masses [1.0, 0.0, 0.0]
+  Q, u one per turned class, Higgs in U3: entries [(2, 2)], masses [1.0, 0.0, 0.0]
+  Q, u one per turned class, Higgs in h1: entries [(1, 2), (2, 1)], masses [1.0, 1.0, 0.0]
+  Q, u one per turned class, Higgs in h2: entries [(0, 2), (2, 0)], masses [1.0, 1.0, 0.0]
+  Q, u one per turned class, Higgs in h3: entries [(0, 1), (1, 0)], masses [1.0, 1.0, 0.0]
+third on E6: masses [1.0, 1.0, 0.0] for every Higgs (R12042)
+
+== forces ==
+one half turn on E8: {'A1 E7': 120, 'D8': 135}
+two half turns on E8 (each subgroup counted three times): {'E6': 3360, 'A1 A1 D6': 11340, 'A7': 12960, 'D4 D4': 4725}
+  colour SU(3) exactly in some case: False
+three: {'A3 A3': 37800, 'D5': 7560, 'A1 A1 D6': 3780, 'A7': 4320, 'A1 A5': 40320, 'E6': 1120, 'A1 A1 A1 A1 D4': 9450, 'D4 D4': 1575, 'A1 A1 A1 A1 A1 A1 A1 A1': 2025}
+  A2 present: []  A2 and A1 together: []
+  A2 + A2, k = 4: roots that stay A2 A2
+  A2 + A1, k = 5: roots that stay A1 A2
+  A2, k = 6: roots that stay A2

@@ -8979,7 +8979,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - **Filtro para cuerdas nuevas (R12113):** una raíz rota de fase 1/2 que une Q, d con L, e. La tienen M56 y M38; no la tienen las 70, con M58 y M59, ni la hija 110. Condición necesaria.
 - **Veredicto (R12114):** «cargas y familias salen de las dos partes» es propiedad de M56 y M38, no ley. **CORRECCIÓN a `core-second2` §11.**
 
-## 481. Las 70 cuerdas con un solo up pesado: ninguna supera a M56 (R11900 a R11911)
+## 481. Las 70 cuerdas con un solo up pesado: ninguna supera a M56 (R11900 a R11911), corregido en 583
 
 `core_filter70.py`. Simetrías de orden 2 y 3 iguales para las familias, coeficientes 1, un lazo, límite del error 0,5.
 
@@ -10109,14 +10109,14 @@ Informe `core-otherthree.md`; programa repetido entero, misma salida. *Pruebas a
 
 No obliga a una fuerza no abeliana, ni a una partícula ligera, ni a tres familias; no protege al protón. No observable hoy.
 
-## 575. Relojes: tres horas o cuatro, abierto; «la distinción más pequeña», regla para recordar (R14140 a R14148)
+## 575. Relojes: tres horas o cuatro; «la distinción más pequeña», regla para recordar (R14140 a R14148), cerrado en 580: los dos se quedan
 
 Informe `core-clocks.md`; programa repetido, misma salida. *Un autor, sin revisar.*
 
 - **Contraejemplo a «el tres es el más pequeño».** Media vuelta de los tres planos, E₈ → SO(10) × SU(4): fuerza 0, (16, 4) en 1, (10, 6) en 2, antimateria en 3; hora impar = fermión en los estados sin girar. Cuerda NAHE, dos medias vueltas: 768 estados con mano, reloj de orden exactamente cuatro.
 - **Una hora x y un solo Higgs h:** 2x + h = 0 y 2x − h = 0 dan 4x = 0. Un reloj de tres uniforme queda roto por nuestras masas; uno de cuatro, no.
 - Un solo Higgs, hora distinta por clase de partícula, ninguna nula y contraria distinta en la materia: 0 soluciones con 2 y con 3 horas, 4 con cuatro, 24 con cinco, 16 con seis (signo y tercio). Con toda la materia igual, de esos, solo el de cuatro.
-- **No refuta el tercio:** dos Higgs distintos a la escala de la cuerda, horas distintas o reloj roto (M56). En estudio en `core-fourhours`.
+- **No refuta el tercio:** dos Higgs distintos a la escala de la cuerda, horas distintas o reloj roto (M56). Cerrado en la sección 580.
 - Con la izquierda sin girar, un reloj de n horas equivale a una operación de orden n (red vecina, R14143).
 - **De las clases a las direcciones.** Por la derecha, tres planos y 8 − 6 = 2, sean cuales sean las horas. Por la izquierda, D − 2 ≤ 24/ψ: 2 con signo y tercio, 4 con el reloj de cuatro. **Falta la razón para llenar el techo.**
 - Condicional: un reloj de cuatro exacto con un solo Higgs prohíbe LLHH y permite QQQL en dos de sus cuatro soluciones.
@@ -10146,9 +10146,74 @@ Informe `core-signcount.md`; programa repetido, 16 de 16. *Un lazo, un autor.*
 
 s = N_f − N_b. Con campos periódicos y energía del mundo abierto despreciable, s > 0 empuja a abrir en cualquier D (conocido). SO(16) × SO(16): +2112; partículas conocidas en 4D: +60 o +66. Mismo signo. La energía del mundo abierto suele ganar y cambia de sentido según la intensidad que se sujete; los campos de los puntos fijos no notan el tamaño. 610 cierra, M50 depende, M52 no nota nada. Quinto intento de causa que falla; no prueba que ninguna energía de vacío pueda distinguir seis de tres.
 
+## 579. La cadena de R11480, deducida otra vez (R14260 a R14264, R14267)
+
+Informe `core-review8.md`; programa repetido, misma salida. *Misma línea y mismo modelo, derivación guardada antes de abrir las demostraciones: no es una revisión de fuera.*
+
+- **Techo.** (D − 2) ψ(N) ≤ 24, con ψ(N) = N ∏(1 + 1/p). Paso propio: N = 2m. D = 10: m = 1, lleno. D = 8: ψ ≥ 6 y caben 4. D = 6: solo N = 4, dos medias vueltas, cuyo cuadrado es +1 sobre espinores. D = 4: N = 4, 6 u 8.
+- **CORRECCIÓN a R11480: hipótesis que faltaban.** La operación actúa en la derecha con todo su orden. El orden 8 cumple la cota con igualdad, 2 × 12 = 24, y se excluye solo con el toro girado igual en los dos lados (R11328; por otra vía, 252 y 254 parejas con (1, 1, 1)/4 y (1, 2, 2)/4, ninguna cumple Cero, R14261). Izquierda general de orden 8: abierto. D no depende de ello; «solo media vuelta o tercio» y «planos iguales», sí.
+- **Ninguna frase sobra (R14262).** Sin Espín, no hay signo. Sin Una, D = 6: signo y media vuelta de dos planos, clases en 0, 0, 0. Sin Todo gira, cualquier D. Sin Paso propio, D = 8 (SU(9)²) y D = 6. Sin Cero, no hay cota. Para D = 8 no hace falta Una (R14263).
+- Tras el signo, (D − 2)(1 + p) ≤ 8: solo p = 3 con D par mayor que 2 (R14264).
+- **La más débil es Cero:** sin causa en el paso 3, dependiente de la escritura, incumplida por M1 y M56.
+- **Lista corta** (de `core-review2`, no repetida): «cerrada y débil», «un lado con espín» y la mano observada del quark. Encaja con el 4; no lo explica.
+- **R14101:** la redacción registrada se mantiene. «Clase distinta de su opuesta» no implica carga central si las clases no se suman: SU(3) a nivel 4, el 10 y su conjugada. Se retira la frase de `core-otherthree`, sección 6, sobre M1.
+
+## 580. Tres horas o cuatro: cerrado, los dos se quedan (R14200 a R14212, R14265, R14266)
+
+Informe `core-fourhours.md`; programa repetido, misma salida. *Un autor; R14203 y R14209 rehechos por la misma línea.*
+
+- Con un solo Higgs: 3 horas, 4 soluciones, todas con Higgs 0; 4 horas, 8, con 4 de Higgs no nulo; 3 × 3, 336. Con la condición de instantones débiles, en 4 horas quedan solo las 2 uniformes.
+- Hora común a toda la materia: tras las masas quedan mcd(4, n) horas, con un Higgs o dos.
+- **Hipótesis añadidas al registrar.** R14203: la clase 0 no tiene materia con mano sin masa (si no, queda x + (−x) + 0 = 0). R14209: 6V ∈ N₀, el orden no se dobla por fases.
+- (1, 1, −2)/6: su cubo tiene orden dos sobre los espinores, igual en las dos manos; la parte de dos de N\*/N tiene exponente 2. No hay reloj de cuatro *del giro*. M1, con la izquierda girada, no está cubierta.
+- El reloj de tres de quarks menos antiquarks es la trialidad del color en los quarks (R14266).
+- Condicional y conocido: cuatro exacto = B − L módulo 4, sin 0νββ, neutrino de Dirac, 16 piezas por familia. Ver 0νββ quita todo reloj exacto que separe ν de su contrario; no favorece al tres.
+- **Veredicto:** se elige el cuatro solo con hora común y exacta hoy. 24 + 2, 8 + 2 y 8 − 6 + 2 no dependen de ello.
+
+## 581. «Cada clase girada empieza justo en cero», por la izquierda: no elige (R14220 a R14225)
+
+Informe `core-allzero.md`; programa repetido, misma salida. *Un autor, nivel árbol.*
+
+- 1 = (D − 2) ψ/24 + comienzos de la traza sobre cero + ceros interiores. Clase en cero y traza en cero no son lo mismo. **Lleno es más fuerte que la frase.**
+- Contraejemplos: orden 2 en D = 6 (sobra 1/2); tercio solo en D = 4, (E₆ × SU(3))², anomalía 81 − 81 (sobra 2/3); orden 4 de R11480 (sobra 1/2, en la traza: 256 estados cuyas fases se cancelan); signo y dos medias vueltas, siete clases en 0, sin supersimetría ni taquión de árbol, con mano, solo doses. También la cumplen los órdenes 8 y 9.
+- Depende de la escritura: E₈ × E₈ en D = 10, sin clases giradas, en 0 o en −1/2 (operaciones solo izquierdas).
+- M1, M30, M43, M51 y M56 no la cumplen, leído en informes guardados. **Descartada como selector.**
+
+## 582. El tercio como 1 ÷ número de planos iguales (R14280 a R14289)
+
+Informe `core-equal3.md`; las tres partes del programa repetidas, misma salida. *Un autor. Afina R11833.*
+
+- Comienzo NS derecho **antes de proyectar**: −1/2 + n t/2 = 0 ⇔ t = 1/n. Después de proyectar, toda clase con supercarga empieza en 0 y no elige nada: hay que decir siempre cuál.
+- Con tres planos iguales es la misma condición que conservar una supercarga salvo signo. Con dos o cuatro, la supercarga deja libre el ángulo.
+- 40 giros enteros sin plano quieto: cinco empiezan en 0; sin potencia bajo cero, solo (1, 1, 1)/3 y (1, 1, 2)/4. **(1, 1, 2)/6 empieza en −1/6.**
+- Conmutar con todas las rotaciones da la media vuelta (centro de Spin(6)); conservando una supercarga, el tercio (centro de SU(3)).
+- Tres dobletes Q ligeros = tres planos, con una simetría exacta hoy que los cambie: excluido por las mezclas.
+- E₈ sin líneas, a nivel 1: 0, 9 o 18 Q de los planos, nunca 3. En 26 lecturas de 14 cuerdas guardadas, Q sale de los planos en 8 y ninguna familia entera.
+
+## 583. Protón, tres familias y un reloj múltiplo de tres; corrección a core_filter70 (R14240 a R14250)
+
+Informe `core-protonthree.md`; programa repetido entero, con las 81 lecturas, misma salida. *Un autor. El argumento central es conocido: arXiv:2204.01741, arXiv:2206.04482.*
+
+- Reloj exacto, abeliano, igual en N familias, que permite las masas: cuenta B y L con horas b y λ, y N (b + λ) = 0 módulo n. Prohibir p → e⁺π⁰ pide b + λ ≠ 0: n y N comparten divisor. N = 3: 3, 6, 9, 12. N = 4: basta 2.
+- Lo pesado sin ayuda del Higgs no suma nada. Un axión universal a niveles iguales no relaja la condición. Con niveles desiguales o axiones no universales sí, y el reloj es solo casi exacto.
+- **No es el reloj del giro** (27 clases, masas directas): H_u + H_d = 2x frente a 0. La necesidad es débil: el protón dura también sin reloj. Filtro, no causa del paso 3.
+- **CORRECCIÓN a la sección 481 (R11902, R11903; M59 y M58).** `core_filter70.py` emparejaba un doblete real consigo mismo; ese término es antisimétrico y vale cero. En 6220 paridades bariónicas y 3940 leptónicas el número de dobletes reales de hora impar es impar: dos dobletes de carga ±1/2 sin masa hasta el Higgs. Son los dos que la sección 481 dejaba sin explicar. Ninguna de las 70 pasa el filtro tal como se enunció. Las trialidades no quedan afectadas. Relojes completos de 6, 9 o 12 horas, sin mirar en ellas. El programa está por corregir.
+
+## 584. M1: el grupo de once campos, compatible con cero (R13900 a R13908)
+
+Informe `core-ratio11.md`. *Un autor, un generador de integrandos. Repetidas `relation`, `symmetry` y `summary`; los 57 minutos de muestreo, no.*
+
+- La condición es una suma de tres números: c₁ + c₂ = c₃/1,5874. **Corrige R13625**, que hablaba de un cociente.
+- −0,0039 ± 0,0028, con mitades de 0,0147. Compatible con cero; se admite un resto de hasta el 65 % de una mitad. Ninguna de 960 barajas ni fase lo obliga.
+- Empujón como mucho 3 · 10⁻⁵ en P1 y 1,2 · 10⁻³ en P2. **Corrige los tamaños de R13842**, que suponían 0,3.
+- B / r9 = −0,83 ± 0,06 con otro muestreo: B = −0,25 ± 0,02, distinto de cero.
+- Los puntos de M1 aguantan nueve campos y caen con diez. El número de (3 · 48 · 52 · 61.1 · 109 · 104)² *sí* se puede calcular, contra lo que decía `core-dpair`; no se ha hecho. Pruebas de equilibrio de M1 paradas aquí.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-fourhours` (R14200 a R14219), reloj de tres o de cuatro (sección 575), y `core-allzero` (R14220 a R14239). M1: `core-ratio11` (R13900 a R13919), el grupo de once campos de la sección 564. **(Fundamentos, corta)** En la lista guardada de los 272 campos de M1, el resto módulo 3 del plano 3 de Q, u, d, L y e: una tabla, sin acoplos nuevos (sección 576). **(Fundamentos)** Una razón para que las direcciones quietas llenen el techo 24/ψ. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md`, `core-samethree.md`, `core-otherthree.md` y `core-review7.md`. No seguir por la suma de fermiones menos bosones ni por la unión de gravedad y fuerzas. **(M1)** Aparcados, sin resultados: `core-tan1` y `core-leftover`.
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-torsion` (R14300 a R14319), qué comparten todas las cuerdas cerradas con un lado con espín, y si solo conoce el 2 y el 3; `core-seen24` (R14320 a R14339), si un observador en cuatro dimensiones puede encontrar el 24. Repaso: `core-review9` (R14340 a R14359), la propuesta de Astra sobre el orden 8 (R8399, suya; sección 579). M1: `core-m1mark` (R14360 a R14379), si su materia lleva la marca del tercer paso. **(Comprobación)** Corregir `lists` y `lost` de `core_filter70.py` y repetir las 81 lecturas (sección 583). **(Fundamentos, revisión externa)** Las demostraciones de `core-review8.md`, `core-fourhours.md` 2.4 y 4.3 y `core-protonthree.md` 2 y 5. No buscar el tercio en otra propiedad observada, ni otra frase sobre comienzos de energía. Aparcados: el número del cuadrado con 104 y más órdenes de M1, `core-tan1` y `core-leftover`.
+
+Anteriores (30 de diciembre, vigesimosegunda entrada):  **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-fourhours` (R14200 a R14219), reloj de tres o de cuatro (sección 575), y `core-allzero` (R14220 a R14239). M1: `core-ratio11` (R13900 a R13919), el grupo de once campos de la sección 564. **(Fundamentos, corta)** En la lista guardada de los 272 campos de M1, el resto módulo 3 del plano 3 de Q, u, d, L y e: una tabla, sin acoplos nuevos (sección 576). **(Fundamentos)** Una razón para que las direcciones quietas llenen el techo 24/ψ. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md`, `core-samethree.md`, `core-otherthree.md` y `core-review7.md`. No seguir por la suma de fermiones menos bosones ni por la unión de gravedad y fuerzas. **(M1)** Aparcados, sin resultados: `core-tan1` y `core-leftover`.
 
 Anteriores (30 de diciembre, vigesimoprimera entrada):  **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-otherthree` (R14100 a R14119) y `core-same24` (R14120 a R14139). M1: `core-ratio11` (R13900 a R13919), la relación del grupo de once campos de la sección 564. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md` y `core-samethree.md`. **(Fundamentos, corta)** Extender 6.1 de `core-allways.md` a la izquierda girada y contar las clases del álgebra derecha en M1. **(Fundamentos, corta)** Con R14048, qué clase de tres lleva cada copia en E₆ y si obliga a masas distintas: una matriz 3 × 3. No abrir la búsqueda de «un solo tres». **(M1)** Aparcados con su parte guardada, sin resultados: `core-tan1` y `core-leftover`. **(M45, solo si sobra sitio)** Los 12 productos de cuatro campos y 8 de cinco del caso 98.
 

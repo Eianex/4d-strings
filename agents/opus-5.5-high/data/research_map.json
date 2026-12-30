@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "counts": {
-  "abierto": 254,
-  "resultado": 205,
-  "apartado": 475,
-  "descartado": 234,
+  "abierto": 253,
+  "resultado": 208,
+  "apartado": 476,
+  "descartado": 235,
   "en reserva": 196,
   "candidato": 5,
   "fuera de alcance": 20,
@@ -37,6 +37,16 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque el quark siente la fuerza débil y el antiquark de su misma mano no. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-review8.md",
+    "R14260-R14267",
+    "agents/opus-5.5-high/reports/core-fourhours.md",
+    "R14200-R14212",
+    "agents/opus-5.5-high/reports/core-allzero.md",
+    "R14220-R14225",
+    "agents/opus-5.5-high/reports/core-equal3.md",
+    "R14280-R14289",
+    "agents/opus-5.5-high/reports/core-protonthree.md",
+    "R14240-R14250",
     "agents/opus-5.5-high/reports/core-clocks.md",
     "R14140-R14148",
     "agents/opus-5.5-high/reports/core-otherthree.md",
@@ -114,7 +124,7 @@
     "R001"
    ],
    "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco; en su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks; si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Frase corregida dos veces el 30 de diciembre: decir «no es el espejo» no quitaba las 8. Pone a mano dos palabras, «cerrada» y «poco»; lo demás se observa o se deduce. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cinco intentos fallidos. El tercer paso trae una carga que separa materia de antimateria; un reloj de tres horas lo hace, y uno de cuatro también: cuál es el nuestro está en estudio."
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué pide el 3, que ningún hecho observado de los probados exige, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Corregido: lo que sigue a mano no son cuatro frases, sino dos palabras, que la cuerda es cerrada y que interactúa poco. El espacio plano que dura se observa, y salen de lo anterior el único juego de compañeros y el interior de energías separadas. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa, y se cierra en el lado de las cargas sin pedir nada al giro. A 30 de diciembre: el 26 y el 10 se deducen; el 4 lo eligen dos hechos observados independientes, la mano de la fuerza débil y un protón ligero; por qué se cierran seis direcciones es un hueco abierto, con cinco intentos fallidos. El tercer paso trae una carga que separa materia de antimateria; un reloj de tres horas lo hace, y uno de cuatro también: se quedan los dos, porque ningún dato de hoy elige. La cadena se ha deducido otra vez desde cero: se sostiene con cinco frases puestas a mano, no sobra ninguna, y la más débil es que nada girado empiece bajo cero. Ni la mano, ni las masas, ni las familias, ni el protón piden el tercio de vuelta."
   },
   {
    "id": "leyclases",
@@ -365,15 +375,17 @@
    "certainty": "demostrado",
    "name": "Versión A de la ley: cinco frases, y solo caben 10 y 4 dimensiones",
    "cases": "10: 8 × 3 = 24; 4 con media vuelta: 2 × 6 = 12; 4 con un tercio: 2 × 12 = 24",
-   "dates": "29 dic",
+   "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-review8.md",
+    "R14260-R14264",
     "agents/opus-5.5-high/reports/core-chain.md",
     "R11480-R11483",
     "R11486-R11490",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: con cinco condiciones puestas a mano, 8 y 6 dimensiones caen sin mirar la materia y el 4 se deduce. El 26 y el 10 vienen con el tipo de cuerda.",
-   "text": "Las cinco frases: el lado derecho es el de la supercuerda; actúa una sola operación, con todo su orden en ese lado; giran todas las direcciones internas de la derecha; el signo es un paso propio; y nada girado empieza bajo cero por el lado de las cargas. Con 4 dimensiones caben 12 maneras de cerrar y el signo usa 3, así que quedan 12 ÷ 3 = 4 = 1 + 3: el 3 es el único primo nuevo que cabe. Sale además materia distinta de la antimateria, sin haberla pedido y sin líneas de Wilson. La media vuelta en los tres planos también cumple las cinco, pero no llena el sitio. La quita un número neto impar de copias de una partícula, con cinco líneas como mucho; tres familias ligeras observadas no obligan a eso. Revisada por Astra, que corrigió cuatro puntos. Lo demás, de un solo autor."
+   "text": "Las cinco frases: el lado derecho es el de la supercuerda; actúa una sola operación, con todo su orden en ese lado; giran todas las direcciones internas de la derecha; el signo es un paso propio; y nada girado empieza bajo cero por el lado de las cargas. Con 4 dimensiones caben 12 maneras de cerrar y el signo usa 3, así que quedan 12 ÷ 3 = 4 = 1 + 3: el 3 es el único primo nuevo que cabe. Sale además materia distinta de la antimateria, sin haberla pedido y sin líneas de Wilson. La media vuelta en los tres planos también cumple las cinco, pero no llena el sitio. Corregido el 30 de diciembre: que no quepa nada más pide además que el toro gire igual en los dos lados; sin eso, el orden ocho no está excluido, y también da 4. La quita un número neto impar de copias de una partícula, con cinco líneas como mucho; tres familias ligeras observadas no obligan a eso. Revisada por Astra, que corrigió cuatro puntos. Lo demás, de un solo autor."
   },
   {
    "id": "leyversionb",
@@ -511,9 +523,11 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M58",
-   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 52 fuerzas; el protón, a salvo; 12 componentes de carga 1/2 sin masa",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; 52 fuerzas; el protón, a salvo a cambio de dobletes sin masa; 12 componentes de carga 1/2 sin masa",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-protonthree.md",
+    "R14245",
     "agents/opus-5.5-high/reports/core-filter70.md",
     "R11907-R11909",
     "R11911",
@@ -524,7 +538,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: al compensar las cargas se apagan ocho campos neutros, y 12 componentes de carga 1/2 se quedan sin masa.",
-   "text": "Red A₁₁D₇E₆ menos un trozo A₂ del E₆, desplazamiento (200, 41, 12, 19). El informe core-direct la llama M57. Corregido: el protón no es lo que falla. Sus tres parejas de quarks d de más lo romperían con la paridad de materia, pero con la paridad leptónica está a salvo, si no hay un fermión neutro más ligero que él. Cuatro fuerzas ocultas SU(2) quedan enteras y encierran toda carga fraccionaria, como se quería; esas mismas fuerzas apagan los ocho campos. En 20 puntos con equilibrio a tres campos las fuerzas fallan por 6 unidades o más a 10⁸ GeV. Queda abierto romper una de las cuatro SU(2). Un programa, coeficientes iguales a 1."
+   "text": "Red A₁₁D₇E₆ menos un trozo A₂ del E₆, desplazamiento (200, 41, 12, 19). El informe core-direct la llama M57. Corregido: el protón no es lo que falla. Sus tres parejas de quarks d de más lo romperían con la paridad de materia, pero con la paridad leptónica está a salvo, si no hay un fermión neutro más ligero que él. El precio, visto después: esa paridad deja dos dobletes de carga 1/2 sin masa hasta que actúa el Higgs. Cuatro fuerzas ocultas SU(2) quedan enteras y encierran toda carga fraccionaria, como se quería; esas mismas fuerzas apagan los ocho campos. En 20 puntos con equilibrio a tres campos las fuerzas fallan por 6 unidades o más a 10⁸ GeV. Queda abierto romper una de las cuatro SU(2). Un programa, coeficientes iguales a 1."
   },
   {
    "id": "m59",
@@ -533,9 +547,12 @@
    "state": "en reserva",
    "certainty": "calculado con código",
    "name": "Modelo M59",
-   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; nuestras 12 fuerzas; protón guardado; sin equilibrio a cuatro campos",
+   "cases": "tres familias; k_Y = 5/3; un solo quark up pesado; nuestras 12 fuerzas; la paridad que guarda al protón deja dos dobletes de carga 1/2 sin masa; sin equilibrio a cuatro campos",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-protonthree.md",
+    "R14245",
+    "R14246",
     "agents/opus-5.5-high/reports/core-charm59.md",
     "R12140-R12151",
     "agents/opus-5.5-high/reports/core-filter70.md",
@@ -546,7 +563,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: con la paridad que guarda al protón, compensar las cargas y equilibrar las interacciones de cuatro campos son condiciones contrarias.",
-   "text": "Red D₆⁴ menos un trozo A₂, desplazamiento (16, 28, 40, 17). Es una de las tres que quedan de 70. Una paridad bariónica prohíbe a todos los órdenes lo que rompería al protón, también a través de sus dos quarks d de más. En un punto sin ajustar, con el equilibrio resuelto a tres campos, las fuerzas se juntaban con un error de 0,21 a 10⁸ GeV, pero con masas libres, y eso no prueba nada; por sus cargas necesita un reparto de 310. El choque: las cargas piden que dos tripletes ocultos no sean paralelos, y las interacciones piden que lo sean. Pasa en los ocho juegos de campos posibles; sin esa paridad sí hay equilibrio. Corregido: el charm no era el problema; con otro Higgs le basta un valor, coeficiente 1,99, aunque con el primero up y charm salen iguales. Ninguna simetría obliga a que strange y muon pesen igual, al revés que en M56. Otros problemas: cuatro componentes con color y carga fraccionaria que serían ligeras; y dos dobletes de carga 1/2 que en los puntos hallados no tienen masa hasta 16 valores. Un programa. Queda abierto: una protección del protón de orden 4 o más, y términos de más de cuatro campos."
+   "text": "Red D₆⁴ menos un trozo A₂, desplazamiento (16, 28, 40, 17). Es una de las tres que quedan de 70. Una paridad bariónica prohíbe a todos los órdenes lo que rompería al protón, también a través de sus dos quarks d de más. En un punto sin ajustar, con el equilibrio resuelto a tres campos, las fuerzas se juntaban con un error de 0,21 a 10⁸ GeV, pero con masas libres, y eso no prueba nada; por sus cargas necesita un reparto de 310. El choque: las cargas piden que dos tripletes ocultos no sean paralelos, y las interacciones piden que lo sean. Pasa en los ocho juegos de campos posibles; sin esa paridad sí hay equilibrio. Corregido: el charm no era el problema; con otro Higgs le basta un valor, coeficiente 1,99, aunque con el primero up y charm salen iguales. Ninguna simetría obliga a que strange y muon pesen igual, al revés que en M56. Otros problemas: cuatro componentes con color y carga fraccionaria que serían ligeras; y dos dobletes de carga 1/2 sin masa hasta que actúa el Higgs. Corregido: no es cosa de esos puntos, lo impone la propia paridad con tres familias; el programa los emparejaba consigo mismos. Un programa. Queda abierto: una protección del protón de orden 4 o más, y términos de más de cuatro campos."
   },
   {
    "id": "las70",
@@ -555,16 +572,19 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "Las 70 cuerdas con un solo quark up pesado",
-   "cases": "70 → 21 → 3: protón guardado; luego equilibrio y masa para todo lo que sobra",
+   "cases": "70 → 21 → 3 por cargas y equilibrio; con masa para todo lo que sobra, ninguna",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-protonthree.md",
+    "R14245",
+    "R14246",
     "agents/opus-5.5-high/reports/core-filter70.md",
     "R11900-R11903",
     "R11911",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: pasan tres, las tres con paridad bariónica. Ninguna supera a M56, y la mejor, M59, ha caído a la reserva al mirar el equilibrio a cuatro campos.",
-   "text": "Primero, una simetría que guarde al protón, con las cargas compensadas y sin fuerzas de más: 21. Después, esa compensación para el grupo entero, el equilibrio con tres campos y masa posible para cada pareja: 3. De las otras dos, las fuerzas se juntan peor. Solo se han mirado simetrías de orden 2 y 3 iguales para las tres familias; no encontrar un punto es una búsqueda, no una prueba."
+   "reason": "Abierta: corregido, ninguna pasa el filtro entero. Las tres que quedaban usan paridad bariónica, que deja dos dobletes de carga 1/2 sin masa. Ninguna supera a M56, y la mejor, M59, ha caído a la reserva al mirar el equilibrio a cuatro campos.",
+   "text": "Primero, una simetría que guarde al protón, con las cargas compensadas y sin fuerzas de más: 21. Después, esa compensación para el grupo entero y el equilibrio con tres campos: 3. El programa daba también masa a toda pareja porque unía un doblete consigo mismo; está por corregir. Falta mirar relojes de 6, 9 o 12 horas. De las otras dos, las fuerzas se juntan peor. Solo se han mirado simetrías de orden 2 y 3 iguales para las tres familias; no encontrar un punto es una búsqueda, no una prueba."
   },
   {
    "id": "las70sinpares",
@@ -1414,6 +1434,11 @@
    "cases": "en 10 es la estabilidad; en 4 no lo es, ni la energía, ni las menos fuerzas",
    "dates": "29–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-allzero.md",
+    "R14224",
+    "R14225",
+    "agents/opus-5.5-high/reports/core-review8.md",
+    "R14262",
     "agents/opus-5.5-high/reports/core-min.md",
     "R11500-R11505",
     "R11511",
@@ -2091,13 +2116,18 @@
   {
    "id": "relojcuatro",
    "parent": "leytrespasos",
-   "type": "question",
-   "state": "abierto",
+   "type": "condition",
+   "state": "resultado",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
-   "name": "¿Y un reloj de cuatro horas en lugar de tres?",
-   "cases": "fuerza 0, materia 1, Higgs 2, antimateria 3; una sola hora para toda la materia y un solo Higgs: 2x + h = 0 y 2x − h = 0, luego 4x = 0",
+   "name": "¿Reloj de tres horas o de cuatro? Se quedan los dos",
+   "cases": "toda la materia en la misma hora: 4x = 0, queda el cuatro; contar quarks menos antiquarks: 1 − 1 + 0 = 0, vale el tres",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-fourhours.md",
+    "R14200-R14212",
+    "agents/opus-5.5-high/reports/core-review8.md",
+    "R14265",
+    "R14266",
     "agents/opus-5.5-high/reports/core-clocks.md",
     "R14142-R14144",
     "R14146",
@@ -2105,8 +2135,79 @@
     "R11480",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta y en estudio: media vuelta de los tres planos también separa la materia de la antimateria, sin ningún tres.",
-   "text": "Si toda la materia comparte una misma hora y un solo Higgs da masa al up y al down, cuatro horas de materia tienen que sumar cero. Un reloj de tres uniforme no lo cumple; uno de cuatro, sí. No refuta el tercio: con dos Higgs distintos, con horas diferentes para cada clase de partícula o con el reloj ya roto, como en M56, el tres sigue siendo posible. Un signo y un tercio juntos, seis horas, tienen 16 soluciones con un solo Higgs. Es el centro de SO(10), conocido. Si fuera exacto y con un solo Higgs, prohibiría la masa de Majorana del neutrino: consecuencia con condiciones, no predicción. Un autor."
+   "reason": "Resultado: lo que se observa elige el cuatro solo si toda la materia comparte una hora y el reloj sigue exacto hoy. Ningún dato lo confirma ni lo excluye.",
+   "text": "Media vuelta de los tres planos también separa la materia de la antimateria, sin ningún tres. Con la misma hora para todo, las masas del up y del down piden que cuatro horas sumen cero, con un Higgs o con dos, y un reloj de tres se borra. Pero un reloj que cuenta quarks menos antiquarks deja todas las masas con tres horas y un solo Higgs; en los quarks es el propio color. Si el de cuatro fuera exacto, no habría desintegración doble beta sin neutrinos: consecuencia conocida y con condiciones, no de nuestra ley. Verla quitaría el cuatro exacto y no daría la razón al tres. El giro de un sexto, un sexto y un tercio no trae un reloj de cuatro. Los números 1/6, 1/72 y 1/144 son solo del camino del tercio. Un autor; dos puntos rehechos por la misma línea."
+  },
+  {
+   "id": "cadenarepasada",
+   "parent": "leycadena",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La cadena, repasada desde cero: qué vuelve al quitar cada frase",
+   "cases": "sin «una», D = 6; sin «paso propio», 8 y 6; sin «todo gira», cualquiera; sin «espín», no hay 10; sin «cero», no hay cuenta",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-review8.md",
+    "R14260-R14264",
+    "R14267",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: se sostiene con hipótesis. No sobra ninguna de las cinco frases, y la que más carga, que nada girado empiece bajo cero, es la más débil.",
+   "text": "Después del signo, un primo nuevo multiplica las maneras de cerrar por uno más él mismo, y solo cabe el 3, sin suponer cuatro dimensiones. Faltaba una condición por escribir: una operación de orden ocho también llena el sitio, 2 × 12 = 24, y solo se excluye si el toro gira igual en los dos lados. El 4 no depende de eso. Hay una lista más corta, dos frases y un dato: cuerda cerrada que interactúa poco, un lado con espín, y el quark zurdo que se observa. Encaja con el 4; no lo explica. Segunda deducción de la misma línea, no una revisión de fuera."
+  },
+  {
+   "id": "ceroexacto",
+   "parent": "leybajocero",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: cada manera girada empieza justo en cero",
+   "cases": "un tercio solo: el espacio gasta 1/3; orden 4: 1/2; signo y dos medias vueltas: solo doses; los tres en cuatro dimensiones",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-allzero.md",
+    "R14220-R14225",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como selector, por contraejemplo: no da 26, 10 y 4, ni el 2 × 3.",
+   "text": "Se refiere al lado de las cargas. En la cuenta falta un término, los estados que se cancelan entre sí: todo puede empezar en cero y sobrar sitio. Además depende de cómo se escriba la cuerda: la misma de diez dimensiones la cumple escrita de una manera y no de otra. M1, M30, M43, M51 y M56 no la cumplen, y nada observado lo nota. El techo de 24, 8 y 2 sigue sin una razón para llenarse. Un autor, primer orden."
+  },
+  {
+   "id": "tresplanos",
+   "parent": "leytres",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Vía: el 3 del tercio es el número de planos",
+   "cases": "t + t + t = 1, luego 1/3; con dos planos, 1/2; M1 y M56 giran 1/6, 1/6 y 1/3",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-equal3.md",
+    "R14280-R14289",
+    "agents/opus-5.5-high/reports/core-audit.md",
+    "R11833",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: es cierto, pero es la supersimetría escrita de otra manera, y que los tres planos giren igual hay que ponerlo a mano.",
+   "text": "Nada observado pide planos iguales. La simetría sola prefiere la media vuelta; pidiendo además que quede una supercarga sale el tercio. No ayuda a obtener el 4. Que las tres familias sean hoy tres planos idénticos queda excluido por las mezclas de los quarks; que los planos giren el mismo ángulo, no. En 14 cuerdas guardadas con el tercio solo, ninguna saca una familia entera de los planos. Un autor."
+  },
+  {
+   "id": "protonreloj",
+   "parent": "leytres",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Protón, tres familias y un reloj múltiplo de tres",
+   "cases": "3 × s = 0 con s distinto de 0: horas múltiplo de 3; con cuatro familias bastan 2",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-protonthree.md",
+    "R14240-R14250",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado condicional: si lo que guarda al protón es un reloj exacto, con tres familias sus horas son múltiplo de tres. No es una razón para el tercio de vuelta.",
+   "text": "La fuerza débil puede crear a la vez un barión y un leptón por familia, y el reloj tiene que marcar cero tras ese salto. Conocido en lo esencial. La necesidad es débil: el protón también dura sin reloj, si lo que lo rompe pesa mucho. No es el reloj del giro: con masas directas y 27 clases los dos no coinciden. Sirve para filtrar cuerdas. Un reloj casi exacto de dos horas también encajaría. Un autor."
   },
   {
    "id": "distincion",
@@ -15167,6 +15268,8 @@
    "cases": "dos puntos elegidos a mano, 38 campos; equilibrio hasta ocho campos y justo 12 fuerzas, según dos programas de la misma línea; las tres intensidades, el Higgs y el protón caben a la vez si los dos Higgs se reparten el trabajo casi a medias; no es todavía un vacío",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-ratio11.md",
+    "R13900-R13908",
     "agents/opus-5.5-high/reports/core-protonmix.md",
     "R13882-R13889",
     "agents/opus-5.5-high/reports/core-kills.md",
@@ -15177,7 +15280,7 @@
     "R13760-R13769",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierto: con diez, once y doce campos quedan empujones sin resolver. No es todavía un vacío. El de once lo llevan todos los puntos de M1 con estos campos, y se anula solo si se cumple una relación que se está calculando.",
+   "reason": "Abierto: con diez, once y doce campos quedan empujones sin resolver. No es todavía un vacío. El de diez es lo que lo limita, confirmado con otro muestreo. El de once pide que tres números sumen cero: sale −0,004 ± 0,003, compatible con cero y sin demostrar, y es unas diez veces menor de lo temido.",
    "text": "La pareja d más ligera de M1 estropeaba a la vez las fuerzas y el protón. Es ligera porque su masa directa pide un campo que lleve un 2 en la cuenta de tres en tres, y ninguno de los 37 encendidos lo lleva. El 104 sí, con número exacto −0,89 = −√2 · 2^(−2/3). Sin margen, las fuerzas fallan por 1,0 a 1,1 en un punto; en el otro, por 0,2 a 0,5, y pasan 7 sorteos de 8. Con las masas movidas hasta un factor 2, pasan todos. El protón pide supercompañeras de más de 1,5 · 10⁷ GeV, y el Higgs, de menos de 1,0 · 10⁸. Corregido: el suelo de 0,6 a 1,3 · 10⁸ era el caso peor, con las familias mezcladas del todo. Ese techo supone que los dos Higgs se reparten la masa a medias; con un reparto de 1,5 a 1 ya no cabe nada. El precio del 104: dos veces 2 son 4, que de tres en tres es 1, y se abre un empujón de doce campos. Elegidos a mano: la cuerda, los campos, dos valores, un Higgs ajustado y las masas de las compañeras; muchos números largos son sorteados. No acierta ninguna medida. La comprobación es de la misma línea y el mismo modelo, no de fuera."
   },
   {
@@ -15232,7 +15335,7 @@
     "R13626",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierto: con once campos hacen falta dos razones entre números que no están calculadas, y las tres fuerzas no se juntan dentro de 0,5.",
+   "reason": "Abierto: con once campos hay dos grupos de tres números que deben sumar cero; el primero es compatible con cero, sin demostrar, y el segundo no está calculado; y las tres fuerzas no se juntan dentro de 0,5.",
    "text": "Las masas salen de tamaño muy variable. El suelo del protón no se ha calculado en este punto. Un autor, con números en parte sorteados."
   },
   {
@@ -30273,6 +30376,46 @@
    "a": "cuentaligeros",
    "b": "m50",
    "label": "depende de qué intensidad se sujete"
+  },
+  {
+   "a": "cadenarepasada",
+   "b": "leybajocero",
+   "label": "la frase más débil de las cinco"
+  },
+  {
+   "a": "cadenarepasada",
+   "b": "leytrespasos",
+   "label": "la lista corta: dos frases y un dato"
+  },
+  {
+   "a": "ceroexacto",
+   "b": "leytecho",
+   "label": "no lo llena"
+  },
+  {
+   "a": "ceroexacto",
+   "b": "leycadena",
+   "label": "la cuerda de orden 4 también la cumple"
+  },
+  {
+   "a": "tresplanos",
+   "b": "relojcuatro",
+   "label": "la simetría sola prefiere la media vuelta"
+  },
+  {
+   "a": "protonreloj",
+   "b": "relojcuatro",
+   "label": "otro reloj: cuenta quarks menos antiquarks"
+  },
+  {
+   "a": "protonreloj",
+   "b": "protontres",
+   "label": "la misma idea, sin supersimetría"
+  },
+  {
+   "a": "protonreloj",
+   "b": "las70",
+   "label": "corrige su filtro"
   }
  ]
 }

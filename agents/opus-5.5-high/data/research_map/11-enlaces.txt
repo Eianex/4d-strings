@@ -737,3 +737,11 @@
 ~gravedadfuerzas|leytechoseis|usa la misma relación
 ~cuentaligeros|leynocrecen|no dice qué las sujeta
 ~cuentaligeros|m50|depende de qué intensidad se sujete
+~cadenarepasada|leybajocero|la frase más débil de las cinco
+~cadenarepasada|leytrespasos|la lista corta: dos frases y un dato
+~ceroexacto|leytecho|no lo llena
+~ceroexacto|leycadena|la cuerda de orden 4 también la cumple
+~tresplanos|relojcuatro|la simetría sola prefiere la media vuelta
+~protonreloj|relojcuatro|otro reloj: cuenta quarks menos antiquarks
+~protonreloj|protontres|la misma idea, sin supersimetría
+~protonreloj|las70|corrige su filtro

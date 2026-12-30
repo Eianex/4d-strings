@@ -76873,7 +76873,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14440", "R10902"]
-assumptions = ["HYPOTHESIS V: in every operation the three right turns add to a whole number with suitable signs (one supercharge up to a sign); free inner fields; tree level, massless states", "the proof with the left side also turned (M1) has not been attacked by a second reader", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: PRECISION (R14684): V must be read with the same signs in every operation, because it is the whole charge of one common current; it is a case of R14684, where planes are not needed"]
+assumptions = ["HYPOTHESIS V: in every operation the three right turns add to a whole number with suitable signs (one supercharge up to a sign); free inner fields; tree level, massless states", "the proof with the left side also turned (M1) has not been attacked by a second reader", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: PRECISION (R14684): V must be read with the same signs in every operation, because it is the whole charge of one common current; it is a case of R14684, where planes are not needed", "2026-12-31, integration 90: R14684 is a conjecture today: one step of its proof is under repair (core-price); the proof with planes of R14441 does not use it"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -76909,7 +76909,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14440"]
-assumptions = ["run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: nor is the 1/6 general: it asks for a common charge with whole values on bosons (R14686)"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: nor is the 1/6 general: it asks for a common charge with whole values on bosons (R14686)", "2026-12-31, integration 90: R14684 is a conjecture today: one step of its proof is under repair (core-price); the proof with planes of R14441 does not use it"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -76945,7 +76945,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14441", "R14442", "R14443"]
-assumptions = ["VERDICT", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: the cost 1/6 is not even defined in strings with handed matter and no common charge (R14681, R14686): it describes a class of strings"]
+assumptions = ["VERDICT", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: the cost 1/6 is not even defined in strings with handed matter and no common charge (R14681, R14686): it describes a class of strings", "2026-12-31, integration 90: R14684 is a conjecture today: one step of its proof is under repair (core-price); the proof with planes of R14441 does not use it"]
 evidence = ["agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77062,7 +77062,9 @@ title = "VERDICT, closed with hypotheses, one more condition being written openl
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+reason = "2026-12-31: the chain is written in one text with its fourth premise P4 imposed openly"
+superseded_by = "R14707"
 date = "2026-12-30"
 depends_on = ["R14463", "R14501", "R14502", "R14587", "R13000", "R13140", "R14166"]
 assumptions = ["NOT CLOSED: the joint R14501 is missing; Astra's review (another model, hers): the anomaly part is right, 'it costs 1/2, so it is a free fermion' is not justified; being worked on in core-joints", "IMPOSED: closed, weak at every distance, local rotations and boosts on each side", "OBSERVED IN 4D, and part of the sentence: balanced colour (H5), only 3 and 3bar carry colour with a hand (H6), weak force unbroken and mirror pairs removed (H8)", "the older sentence R13000, which puts the superstring by hand, does not depend on this joint", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: the assumption NOT CLOSED above is replaced: the gap has an argument (R14661, R14664, R14665), still registered as conjecture", "2026-12-31, integration 90: CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "2026-12-31, integration 90: IMPOSED besides: strings touch the surface at points and going round changes nothing (R14660)"]
@@ -77074,7 +77076,9 @@ title = "CONJECTURE: the exclusion of D = 8 needs only 'content 12 and own spin 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "superseded"
+reason = "2026-12-31: original proof withdrawn; the form given P4 is R14705"
+superseded_by = "R14705"
 date = "2026-12-30"
 depends_on = ["R14463", "R14661", "R14664", "R14665"]
 assumptions = ["GAP seen by Astra (hers): weight 1/2 alone does not give a free, mutually local fermion; control inside content 3: SU(2) at level 10 times Ising, h = 6/12, 5/2 + 1/2 = 3. It is not a rival string", "with free fermions the counts are right; the case of two sides of content 12 also needs the involution of colour written out", "proposed as symbolic, registered as conjecture; being worked on in core-joints", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: now rests on R14661, R14664 and R14665 (core-joints2); the proof by weight 1/2 and the one by 3/16 against 1/8 are withdrawn", "2026-12-31, integration 90: CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it"]
@@ -77088,20 +77092,20 @@ claim_issue = 606
 status = "symbolic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R14463", "R13241"]
-assumptions = ["for one side of 24 and one of 12; Astra repeated the traces and agrees (hers)", "tree level spectrum; the interior is finite, one vacuum", "that D = 8 has a side of 24 rests on R14501", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: holds only with sides 24 and 12 (two sides of 12 can carry more two-forms, R14586); with exact balance it does not use the weak force (R14587)"]
+depends_on = ["R14463", "R13241", "R14705"]
+assumptions = ["for one side of 24 and one of 12; Astra repeated the traces and agrees (hers)", "tree level spectrum; the interior is finite, one vacuum", "that D = 8 has a side of 24 rests on R14501", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: holds only with sides 24 and 12 (two sides of 12 can carry more two-forms, R14586); with exact balance it does not use the weak force (R14587)", "2026-12-31, integration 90: that D = 8 has a side of 24 is R14705, given P4"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-whole.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14503"
-title = "Imposed today: gravity, forces and quarks are vibrations of one closed string, weak at every distance; they touch the surface at points and going round changes nothing; each side is boosted point by point; the list is more basic than the superstring and not shorter"
+title = "Imposed today: P1 to P4 of core-joints3: gravity, forces and quarks are vibrations of one closed weak string; they touch at points and the path does not matter; each side turns and is boosted point by point; each side counts separately; more basic than the superstring and not shorter"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R13140", "R14467", "R14501", "R14660"]
-assumptions = ["that the superstring can be dropped rests on R14501, a conjecture today", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: CORRECTED title (core-joints2): local joining was used and not written", "2026-12-31, integration 90: the version with 'one surface, one energy and no rule above weight 2' in place of the boosts rests on R14602, a conjecture", "2026-12-31, integration 90: CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it"]
+depends_on = ["R13140", "R14467", "R14700", "R14705"]
+assumptions = ["that the superstring can be dropped rests on R14501, a conjecture today", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: CORRECTED title (core-joints2): local joining was used and not written", "2026-12-31, integration 90: the version with 'one surface, one energy and no rule above weight 2' in place of the boosts rests on R14602, a conjecture", "2026-12-31, integration 90: CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "2026-12-31, integration 90: core-joints3 is the reference text; its P4 is IMPOSED; the third sentence can be replaced by R14729, waiting for a second reader"]
 evidence = ["agents/opus-5.5-high/reports/core-whole.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77112,8 +77116,8 @@ claim_issue = 606
 status = "symbolic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R14501", "R13085", "R14166", "R13003", "R13005", "R8382", "R8383"]
-assumptions = ["the items were removed on paper; with R14501 open, 'local' does not yet replace the superstring in D = 8", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: R14501 has an argument now and stays a conjecture; removing local joining (R14660) also opens D = 8"]
+depends_on = ["R14705", "R13085", "R14166", "R13003", "R13005", "R8382", "R8383"]
+assumptions = ["the items were removed on paper; with R14501 open, 'local' does not yet replace the superstring in D = 8", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: R14501 has an argument now and stays a conjecture; removing local joining (R14660) also opens D = 8", "2026-12-31, integration 90: rests on R14705, given P4"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-whole.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77124,8 +77128,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R14500"]
-assumptions = ["the sentence needs H5, H6 and H8 written in it", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)"]
+depends_on = ["R14707"]
+assumptions = ["the sentence needs H5, H6 and H8 written in it", "by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: the verdict is now R14707"]
 evidence = ["agents/opus-5.5-high/reports/core-whole.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77136,8 +77140,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-30"
-depends_on = ["R14500"]
-assumptions = ["by hand, no program; one author; read by Astra, another model, with one objection (R14501)"]
+depends_on = ["R14707"]
+assumptions = ["by hand, no program; one author; read by Astra, another model, with one objection (R14501)", "2026-12-31, integration 90: the verdict is now R14707"]
 evidence = ["agents/opus-5.5-high/reports/core-whole.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77809,7 +77813,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14661"]
-assumptions = ["enters corrected by core-joints2, section 6: level matching against the graviton does not prove it; the proof is R14661", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["enters corrected by core-joints2, section 6: level matching against the graviton does not prove it; the proof is R14661", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: given P4: R14701"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77845,7 +77849,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14664"]
-assumptions = ["enters corrected by core-joints2, section 6: the proof with the modes of psi chi is withdrawn; the new one is R14664", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["enters corrected by core-joints2, section 6: the proof with the modes of psi chi is withdrawn; the new one is R14664", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: given P4: R14702"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77857,7 +77861,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14580", "R14665"]
-assumptions = ["enters corrected by core-joints2, section 6: colour need not be a summand of the forces", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["enters corrected by core-joints2, section 6: colour need not be a summand of the forces", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: given P4: R14705"]
 evidence = ["agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77869,7 +77873,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14665", "R14666"]
-assumptions = ["enters corrected by core-joints2, section 6: proof replaced by R14665 and R14666", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the parity step and the polarisations need her repair (core-joints3)", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["enters corrected by core-joints2, section 6: proof replaced by R14665 and R14666", "proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the parity step and the polarisations need her repair (core-joints3)", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: given P4: R14705"]
 evidence = ["agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77892,20 +77896,20 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R8221", "R14583", "R14584"]
-assumptions = ["the sums are exact; that colour sits on the side of 24 with positive level rests on two conjectures", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+depends_on = ["R8221", "R14705"]
+assumptions = ["the sums are exact; that colour sits on the side of 24 with positive level rests on two conjectures", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: that colour sits on the side of 24 with positive level is R14705, given P4"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14588"
-title = "VERDICT: the joint of core-whole is closed with hypotheses, one more condition being written openly; the hypothesis J4 (joining strings of the spectrum gives strings of the spectrum) is withdrawn"
+title = "VERDICT: the hypothesis J4 (joining strings of the spectrum gives strings of the spectrum) is withdrawn; the joint of core-whole closes with hypotheses only, P4 imposed (R14700, R14705)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R14584", "R14585", "R14586", "R14587"]
-assumptions = ["VERDICT; J4 read literally excludes even the vacuum (Astra, hers); replaced by R14660", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside"]
+depends_on = ["R14586", "R14587", "R14700"]
+assumptions = ["VERDICT; J4 read literally excludes even the vacuum (Astra, hers); replaced by R14660", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code only checks numbers; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: core-joints3 is the reference text; its P4 is IMPOSED"]
 evidence = ["agents/opus-5.5-high/reports/core-joints.md", "agents/opus-5.5-high/scripts/core_joints.py", "agents/opus-5.5-high/data/core_joints.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77917,7 +77921,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["local own spin also in the time components; by hand, counts by code", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["local own spin also in the time components; by hand, counts by code", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: why the state exists: R14722"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike.md", "agents/opus-5.5-high/scripts/core_timelike.py", "agents/opus-5.5-high/data/core_timelike.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77926,7 +77930,9 @@ title = "CONJECTURE: among closed scalar constraints of weight at most 2 with on
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "superseded"
+reason = "2026-12-31: step 3 of the proof was not valid (seen by Astra), and closure alone does not fix k = 1 (R14727); new proof in core-timelike2, waiting for a second reader"
+superseded_by = "R14720"
 date = "2026-12-31"
 depends_on = ["R14600"]
 assumptions = ["Astra (another model, hers) does not accept step 3 of section 1.2 as written: that the pair chi chi survives the projections, level matching and cohomology is not shown; proposed as symbolic, registered as conjecture; repair in core-timelike2", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
@@ -77938,7 +77944,9 @@ title = "CONJECTURE, step 1 with a single list of four premises, one step of the
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "superseded"
+reason = "2026-12-31: same conclusion, new proof in core-timelike2, waiting for a second reader; premises in R14729"
+superseded_by = "R14720"
 date = "2026-12-31"
 depends_on = ["R14601"]
 assumptions = ["IMPOSED: (1) closed weak string in flat space of at least 4 dimensions, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations, emitted at a point; (3) one surface, the same for every observer; (4) one surface energy and no rule of weight above 2", "rules of weight 5/2 or more are not excluded (R14604)", "D = 4, 1/6 and the primes 2 and 3 do not come from here", "Astra (another model, hers) does not accept step 3 of section 1.2 as written: that the pair chi chi survives the projections, level matching and cohomology is not shown; proposed as symbolic, registered as conjecture; repair in core-timelike2", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
@@ -77982,14 +77990,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90
 
 [[result]]
 id = "R14606"
-title = "CONJECTURE: under R14602 the own part of the boost is the explicit weight-2 density S^{ij} dX^j + psi^i G_int, so its locality would be deduced and not imposed"
+title = "CONJECTURE: under R14720 the own part of the boost is the explicit weight-2 density S^{ij} dX^j + psi^i G_int, so its locality would be deduced and not imposed"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R14602"]
-assumptions = ["Astra (another model, hers) does not accept step 3 of section 1.2 as written: that the pair chi chi survives the projections, level matching and cohomology is not shown; proposed as symbolic, registered as conjecture; repair in core-timelike2", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+depends_on = ["R14720"]
+assumptions = ["Astra (another model, hers) does not accept step 3 of section 1.2 as written: that the pair chi chi survives the projections, level matching and cohomology is not shown; proposed as symbolic, registered as conjecture; repair in core-timelike2", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: core-timelike2 keeps it as deduced; it stays a conjecture here until R14720 has a second reader"]
 evidence = ["agents/opus-5.5-high/reports/core-timelike.md", "agents/opus-5.5-high/scripts/core_timelike.py", "agents/opus-5.5-high/data/core_timelike.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78013,7 +78021,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["tolerance 1e-8; up to that level the total content does not enter, so the code does not test the 15", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["tolerance 1e-8; up to that level the total content does not enter, so the code does not test the 15", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: CORRECTED (R14728): in the row 'pairs of turns with cubic term' the time index was not lowered; with the right sign 0, 3, 15 and not 0, 3, 18; same verdict, old program not touched"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike.md", "agents/opus-5.5-high/scripts/core_timelike.py", "agents/opus-5.5-high/data/core_timelike.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78121,7 +78129,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["IMPOSED; part of the definition of a covariant background, not deduced from physical amplitudes; the common factor is a separate condition", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["IMPOSED; part of the definition of a covariant background, not deduced from physical amplitudes; the common factor is a separate condition", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: CORRECTED: the common factor and the separation of the two sides are not part of local joining; they are P4, imposed apart (R14700)"]
 evidence = ["agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "arXiv:1706.03305", "arXiv:0906.3577", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78133,19 +78141,19 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14660"]
-assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the expansion is checked by code", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the expansion is checked by code", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: polarisations i x k replaced by e_r x e_r; the form given P4, with proof, is R14701"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14662"
-title = "The four premises of core-timelike as written make only the graviton, the own spin and the constraints local, so premise 2 must be widened to forces and quarks: four sentences with one more assumption"
+title = "The four premises of core-timelike as written make only the graviton, the own spin and the constraints local, so the chain needs point contact also for forces and quarks"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14660"]
-assumptions = ["the list of premises itself is under repair (R14602)", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["the list of premises itself is under repair (R14602)", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: the count 'four sentences with one more assumption' is replaced by P1 to P4 (R14707)"]
 evidence = ["agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78169,7 +78177,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14661"]
-assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: same statement given P4, with proof: R14702"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78181,7 +78189,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14660", "R14661", "R14664", "R14666"]
-assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the parity step and the polarisations need her repair (core-joints3)", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
+assumptions = ["proposed as symbolic, registered as conjecture", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "the parity step and the polarisations need her repair (core-joints3)", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: the parity proof is withdrawn, replaced by R14703; non-mixing needs R14704; the form given P4 is R14705"]
 evidence = ["agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78202,7 +78210,9 @@ title = "VERDICT: the chain from gravity and the observed quark to D = 4 is clos
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+reason = "2026-12-31: the chain is written in one text with its fourth premise P4 imposed openly"
+superseded_by = "R14707"
 date = "2026-12-31"
 depends_on = ["R14463", "R14662", "R14587", "R14665"]
 assumptions = ["VERDICT; premises 3 and 4 can replace 'each side is boosted point by point' only if R14602 holds; with that sentence instead, R14463 is used", "OBSERVED IN 4D: gravity and relativity; the weak force acts on left quarks and on no left antiquark, before the Higgs and without mirror pairs; no more left quarks than left antiquarks; with colour and one hand, only triplets and antitriplets", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
@@ -78241,7 +78251,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14680"]
-assumptions = ["UNREVIEWED and the point to attack: no partition function written; existence by a closed group of spinor signs; being checked in core-price", "not a candidate; radii and one loop not looked at", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["UNREVIEWED and the point to attack: no partition function written; existence by a closed group of spinor signs; being checked in core-price", "not a candidate; radii and one loop not looked at", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: Astra (hers), minimal check, positive: the six columns of signs are distinct and not trivial, no invariant dX nor psi psi; the lift to spinors and the index not checked"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78258,14 +78268,14 @@ evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-hi
 
 [[result]]
 id = "R14684"
-title = "With an N = 2 current of integer charge on the bosonic sector and content 9, every massless fermion with a net hand has common charge 1/2 in size and pays 1/8 + 1/24 = 1/6, without planes and without spacetime supersymmetry; generalises R14441"
+title = "CONJECTURE: with an N = 2 current of integer charge on the bosonic sector and content 9, every massless fermion with a net hand has common charge 1/2 in size and pays 1/8 + 1/24 = 1/6, without planes and without spacetime supersymmetry"
 owner = "opus-5.5-high"
 claim_issue = 606
-status = "symbolic"
+status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14680", "R14685"]
-assumptions = ["written proof, step 3 not attacked by a second reader; checked on the untwisted states of the quintic", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["written proof, step 3 not attacked by a second reader; checked on the untwisted states of the quintic", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: GAP seen by Astra (hers), step 3 of section 5: that exp(3iH) pairs the two hands is not shown (sign -1 for half-whole charge); proposed as symbolic, registered as conjecture; repair in core-price"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78288,8 +78298,8 @@ claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
-depends_on = ["R14681", "R14683", "R14684"]
-assumptions = ["VERDICT; 24 x 1/6 = 4 describes a class of strings, not a law of matter; in M1, M43, M56 and M60 the 1/6 of the fermion stands where hypothesis V holds", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+depends_on = ["R14681", "R14683"]
+assumptions = ["VERDICT; 24 x 1/6 = 4 describes a class of strings, not a law of matter; in M1, M43, M56 and M60 the 1/6 of the fermion stands where hypothesis V holds", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: does not use R14684: that the 1/6 is not universal rests on the strings A and B (R14681, R14682)"]
 evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -78303,3 +78313,243 @@ date = "2026-12-31"
 depends_on = ["R14680"]
 assumptions = ["known: Banks, Dixon, Friedan and Martinec 1988 (abstract read); tree level, at the string scale; it does not say which value", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14700"
+title = "Locality alone does not give a common external factor: it is imposed (P4) for correlators before insertions, and follows in the covariant class ghosts x (X, psi) x interior; after inserting the supercurrent the ratio of carriers to gravitons depends on the momenta"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand; the ratio in one exact example by code", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14701"
+title = "In D = 8 four pure gravitons e_r x e_r, with polarisations orthogonal to all four momenta (five directions, four needed), divide four carriers of weights (0, 1/2): free-fermion function and N at most 6, given P4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14700"]
+assumptions = ["GIVEN P4, IMPOSED: each side counts separately, with a common factor when a carrier is replaced by a graviton of the same momentum", "by hand", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14702"
+title = "Under P4 a massless string with spin 1/2 from a side of content 12 makes its N carriers change sign around it, so N is at most 2 in D = 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14700"]
+assumptions = ["GIVEN P4, IMPOSED: each side counts separately, with a common factor when a carrier is replaced by a graviton of the same momentum", "by hand; step 3 of the lemma not read by anybody else", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14703"
+title = "Astra's parity: if the three-point amplitude of complete polarisation blocks is one product of two sides, Spin(4,C) in the stabiliser of three massless momenta in D = 8 makes each side invariant and an odd number of spinors on a side vanishes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["GIVEN P4 (b), IMPOSED", "the argument is Astra's (hers); written by hand here, group checked by code", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14704"
+title = "With the same factor of the untouched side and independent polarisations the two ordinary classes of carriers do not mix: the factor with two vectors and a scalar is unique and symmetric, the two with three vectors are antisymmetric"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["GIVEN P4 (b), IMPOSED", "by hand; counted by code", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14705"
+title = "Under P1 to P4 colour in D = 8 lies wholly on a side of 24 with positive level, and two sides of 12 are excluded"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14701", "R14702", "R14703", "R14704", "R14666"]
+assumptions = ["GIVEN P4, IMPOSED: each side counts separately, with a common factor when a carrier is replaced by a graviton of the same momentum", "P1 to P3 as in R14707", "by hand", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14706"
+title = "Under P1 to P4, with no more left quarks than left antiquarks, colour^3 x weak^2 stays unpaid in D = 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14705", "R12780", "R13006", "R14166"]
+assumptions = ["GIVEN P4, IMPOSED: each side counts separately, with a common factor when a carrier is replaced by a graviton of the same momentum", "by hand", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14707"
+title = "VERDICT: from the observed quark to D = 4 the chain is closed with hypotheses, condition P4 imposed: four imposed premises (closed and weak; contact at points; local rotations and boosts of each side; each side counts separately), five observed facts; it links the quarks to D = 4 and does not explain the 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14463", "R14706", "R13001", "R13141"]
+assumptions = ["VERDICT; not a proof without P1 to P4", "OBSERVED IN 4D: gravity and relativity; quarks with spin 1/2, a hand and colour; the weak force acts on left quarks and on no left antiquark; no more left quarks than left antiquarks; with colour and one hand, only triplets and antitriplets; before the Higgs and without mirror pairs", "COUNTEREXAMPLE that would falsify it: a string with P1 to P4, these facts and D not 4", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14708"
+title = "The premise of separate counting and that of point contact for forces and quarks are used only to exclude D = 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14707"]
+assumptions = ["by hand", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14709"
+title = "In the covariant class parity and non-mixing need no factorisation premise: a full turn of one side's own spin is an exact symmetry, and the inner one-point functions vanish"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand; only for strings written as ghosts x (X, psi) x interior", "Astra (another model, hers) reviewed three earlier versions and gave several of the repairs; nobody has read this text whole, nor its section 1.3, nor step 3 of its lemma 2", "tree level", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-joints3.md", "agents/opus-5.5-high/scripts/core_joints3.py", "agents/opus-5.5-high/data/core_joints3.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14720"
+title = "With surface rules of weight at most 2, one energy, a local own spin and a graviton, each side has either T alone and no own spin, or T and one G = psi.J + G' with own spin of level exactly one; replaces the proof of R14601 and R14602"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14721", "R14722", "R14723", "R14724", "R14725"]
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "rules of weight 5/2 or more are not excluded (R14604)", "D = 4, 1/6 and the primes 2 and 3 do not come from here", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14721"
+title = "A massless graviton in the vacuum sector allows at most one weight-3/2 rule, because the cost is 1 - n/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "the ghost count is textbook", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14722"
+title = "With no weight-3/2 rule the state S^{0i}_{-1}|p>, reached from the graviton with local currents, is physical with norm -k, so k = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14600"]
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14723"
+title = "The J-linear part of GG fixes G = psi.J + G' with G' regular with psi, products of rules included"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14724"
+title = "chi^{0i}_{-1/2}|p>, chi = S'_1 G', is obtained from the graviton with S and a pair of G, so no projection keeping them removes it; it is physical, of negative norm and not exact"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14723"]
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "the identity of 1.5 C1 is the line to attack; exact example by code", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14725"
+title = "chi = 0 makes the remaining own spin commute with T, hence vanish: k = 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14724"]
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14726"
+title = "With linear closure there are no further rules of weight 1/2 or 1; the content is 24 - 12n whatever their number, as a count of degrees of freedom"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14721"]
+assumptions = ["symbolic under linear closure, heuristic count otherwise: registered with the weaker label", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14727"
+title = "Exact free example, D = 4: G = psi.J + (i/sqrt 2) chi chi chi closes with k = 3 and matter 9, so closure alone does not fix the level; two supercurrents with one energy also exist"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["exact fractions by code", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14728"
+title = "Corrected count for the k = 3 example: 0, 3, 15 negative-norm physical states at levels 0, 1/2, 1 (R14608 had 18, from a sign)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["exact example; one code", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14729"
+title = "Final premises of step 1: four sentences, D at least 3 instead of 4; they can replace the premise P3 of the chain (local rotations and boosts), one road or the other"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14720"]
+assumptions = ["IMPOSED: (1) closed weak string in flat space, D at least 3, separate inner energies, one vacuum, positive probabilities; (2) the graviton is one of its vibrations and touches it at a point; (3) one surface, the same for every observer, own spin local also towards time; (4) one energy, no rule of weight above 2, the rules act on all strings and close among themselves", "P4 of the chain is not used here and stays imposed for D = 8", "by hand; WAITING FOR A SECOND READER; Astra proposed part of the order (hers) and has not read this version", "tree level; run again while integrating: same output", "one author, one code"]
+evidence = ["agents/opus-5.5-high/reports/core-timelike2.md", "agents/opus-5.5-high/scripts/core_timelike2.py", "agents/opus-5.5-high/data/core_timelike2.txt", "notes/e6-transposition-331.md"]

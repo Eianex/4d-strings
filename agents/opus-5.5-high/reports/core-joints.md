@@ -5,7 +5,7 @@
 
 # core-joints: la junta que Astra encontró abierta
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14580 a R14588, **con las correcciones de `core-joints2`** (sección 6). J4 está retirada: la igualdad de niveles no da la localidad. R14580 y R14583 a R14585 entran como conjetura. Salida guardada en [core_joints.txt](../data/core_joints.txt).
+> **Nota del 31 de diciembre de 2026, integración 90.** **Texto de referencia: [core-joints3](core-joints3.md).** Registrado como R14580 a R14588, con las correcciones de `core-joints2`. J4 está retirada. R14580 y R14583 a R14585 entran como conjetura; su forma con P4 impuesta es R14701 a R14705. Salida guardada en [core_joints.txt](../data/core_joints.txt).
 
 ## Una página para el propietario
 

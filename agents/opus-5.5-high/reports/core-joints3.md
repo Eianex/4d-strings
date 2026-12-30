@@ -5,6 +5,8 @@
 
 # core-joints3: de los quarks al 4, en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14700 a R14709. Primera salida guardada en [core_joints3.txt](../data/core_joints3.txt). Nadie más ha leído el texto entero, ni 1.3, ni el paso 3 del lema 2.
+
 ## Una página para el propietario
 
 **Palabras.** Una cuerda cerrada tiene dos *lados*. *Contenido*: el sitio de cada lado. *Portador*: la partícula que lleva una fuerza; el color tiene 8.

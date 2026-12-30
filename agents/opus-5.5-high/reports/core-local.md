@@ -7,7 +7,7 @@
 
 # core-local: ¿por qué el giro vive punto a punto en la cuerda?
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14520 a R14529. Programa repetido, misma salida. La pregunta de la sección 9 la responde `core-timelike`, como conjetura: un paso está en reparación.
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14520 a R14529. Programa repetido, misma salida. La pregunta de la sección 9 la responde `core-timelike2` (R14720), con hipótesis y a la espera de un segundo lector.
 
 ## Una página para el propietario
 

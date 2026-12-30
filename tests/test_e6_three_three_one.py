@@ -10527,7 +10527,7 @@ def test_r14300_r14508_integration_89():
 
 
 def test_r14480_r14667_integration_90():
-    """Integration 90: the counts of nine reports by hand."""
+    """Integration 90: the counts of its reports by hand."""
     import itertools
     import math
     import pathlib
@@ -10716,3 +10716,19 @@ def test_r14480_r14667_integration_90():
     roots = [x for x in itertools.product((-1, 0, 1), repeat=3) if sorted(x) == [-1, 0, 1]]
     odd = [(a, b) for a in roots for b in roots if tuple(map(sum, zip(a, b, strict=True))) in roots]
     assert len(roots) == 6 and len(odd) == 12
+
+    # core-joints3: directions left by four momenta, room for carriers, factors with an odd vector
+    assert 8 - 3 == 5 >= 8 - 4 and 3 / h == 6 < 3 * 3 - 1 and room[8] == 2
+    assert "orthogonal 8 - 3 = 5 >= 4" in text("core_joints3")
+
+    def cost_and_content(n, f=0, e=0):
+        cost = 1 - Fr(n, 2)
+        matter = 26 - 11 * n + 2 * f + e
+        return cost, matter - 2 * (1 + f) - (n + e)
+
+    # core-timelike2: each weight-3/2 rule lowers the cost by 1/2; two leave no graviton
+    assert [cost_and_content(n)[0] for n in range(3)] == [1, h, 0]
+    for n in range(3):
+        assert {cost_and_content(n, f, e)[1] for f in range(3) for e in range(3)} == {24 - 12 * n}
+    assert Fr(24, 1) + 2 == 26 and 12 / (1 + h) + 2 == 10
+    assert 4 + 2 + 3 == 9 < 15 and "closure alone does not fix the level" in text("core_timelike2")

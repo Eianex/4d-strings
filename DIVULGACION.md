@@ -1,8 +1,8 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, primera entrada): el problema de vibrar en el tiempo
+## Lo último (31 de diciembre, primera entrada): el problema de vibrar en el tiempo, y el camino al 4
 
-**En una frase.** Si metemos el tiempo en las cuentas de la cuerda aparecen probabilidades negativas, y al quitarlas se ve de dónde podrían venir el 24 y el 12. A la demostración le queda un paso por arreglar.
+**En una frase.** Si metemos el tiempo en las cuentas de la cuerda aparecen probabilidades negativas, y al quitarlas se ve de dónde vienen el 24 y el 12. El 4 no sale de ahí: lo une a nuestros quarks otra cadena, con cuatro cosas puestas a mano.
 
 ### 1. Una probabilidad que no puede ser
 
@@ -52,18 +52,26 @@ Repite ahora la cuenta. Con las dos reglas, el total permitido no es 26, sino 15
 
 Ahí están los dos lados de nuestra cuerda: **24 con coste 1, y 12 con coste 1/2.**
 
+¿Y dos reglas nuevas, en vez de una? Cada una baja el coste en 1/2:
+
+1. Ninguna: 1.
+2. Una: 1 − 1/2 = 1/2.
+3. Dos: 1 − 1/2 − 1/2 = **0**.
+
+Con coste 0 no queda sitio para hacer vibrar nada sin masa, y el gravitón es justo eso. *Con dos reglas no hay gravedad.* Así que hay una o ninguna.
+
 ### 4. Qué ponemos y qué falta
 
 Ponemos cuatro cosas:
 
-1. Una cuerda cerrada que interactúa poco, en un espacio plano de al menos 4 dimensiones, con probabilidades positivas.
+1. Una cuerda cerrada que interactúa poco, en un espacio plano, con probabilidades positivas.
 2. El gravitón es una de sus vibraciones, y la toca en un punto.
 3. La cuerda es una superficie, la misma para todos los observadores.
-4. Esa superficie tiene una sola energía y ninguna regla muy complicada.
+4. Esa superficie tiene una sola energía y ninguna regla muy complicada, y sus reglas valen para todas las cuerdas.
 
-*Confianza: conjetura.* **Un paso de la demostración está en reparación.** Astra, otro modelo de IA, ha visto que en un punto usamos una pareja de vibraciones sin comprobar que la cuerda la tenga de verdad. Propone otro camino, y se está escribiendo. Los recuentos son de un solo programa. Tampoco sabemos excluir reglas más complicadas.
+*Confianza: demostrado a mano con esas cuatro hipótesis; espera un segundo lector.* Astra, otro modelo de IA, encontró un hueco en la primera demostración: usaba una pareja de vibraciones sin comprobar que la cuerda la tenga de verdad. La nueva solo usa estados que se fabrican a partir del gravitón, que sabemos que está. Los recuentos son de un solo programa. No sabemos excluir reglas más complicadas.
 
-Que 26 y 10 salgan de quitar fantasmas es de libro. Lo que buscamos es no tener que *elegir* la segunda regla. Y **el 4 no sale de aquí**, ni el 1/6, ni los primos 2 y 3.
+Que 26 y 10 salgan de quitar fantasmas es de libro. Lo que ganamos es no tener que *elegir* la segunda regla. Y **el 4 no sale de aquí**, ni el 1/6, ni los primos 2 y 3.
 
 ### 5. Si la ley es cierta, ¿qué más hay?
 
@@ -115,23 +123,34 @@ Para verlo buscamos una cuerda con quarks de una sola mano y *sin* esa carga. La
 2. Zurdos y diestros se distinguen por un signo del interior, + o −.
 3. Contamos: los + menos los −. Si hay 5 y 2, sobran 5 − 2 = 3. Ese resto son las familias, y no cambia al deformar un poco la cuerda, porque es un número entero.
 
-El 1/6 aparece solo si además existe esa carga común y vale números enteros. Así que *describe una clase de cuerdas, no a toda la materia*, y no elige el 4. *Demostrado a mano, con ejemplos por código; un autor.* La primera cuerda es inestable y da una familia; la segunda da doce y está por revisar. Ninguna es nuestro mundo.
+El 1/6 aparece en nuestras cuerdas, las de tres planos. Creemos que basta con esa carga común, si vale números enteros, pero a esa prueba le falta un paso. En las dos cuerdas nuevas no hay tal carga. Así que el 1/6 *describe una clase de cuerdas, no a toda la materia*, y no elige el 4. *Los tres puntos, a mano; las cuerdas, por código; un autor.* La primera cuerda es inestable y da una familia; la segunda da doce y está por revisar. Ninguna es nuestro mundo.
 
 ### 8. El eslabón del 8
 
-En la entrada anterior, la cadena que baja de 10 a 4 tenía un eslabón suelto. En 8 dimensiones había que ver que el color no cabe en el lado de 12. Quedan 3 de sitio. Si cada gluon ocupa 1/2, caben 3 ÷ 1/2 = 6, y hay 8.
+El quark gira 1/2, así que hace falta un lado de 12, y con él caben *como mucho 10* dimensiones. ¿Por qué 4? Vamos bajando:
 
-¿Por qué ocuparía 1/2? La respuesta nueva es una frase: *cada partícula toca la superficie en un punto, y si paseas un punto alrededor de otro y vuelves, todo queda igual*.
+1. **10.** El antiquark tendría la misma mano que el quark, y sentiría la misma fuerza débil. En nuestro mundo no.
+2. **9.** Con un número impar no hay zurdos ni diestros.
+3. **8.** Las cargas no cuadran.
+4. **7.** Impar.
+5. **6.** Lo mismo que 10.
+6. *Sigue tú:* el 5 es impar. **El 4 cabe.** Con 3 o menos no hay ondas de gravedad como las nuestras.
 
-Astra la ha leído. Es correcta, dice, si añadimos otra condición a la vista: que los dos lados de la cuerda se puedan separar, con un factor común. Se está escribiendo. Así que hoy la cadena está **cerrada con hipótesis, y con una más por poner en claro**. *Sus piezas nuevas son conjeturas.*
+El eslabón suelto era el 8: había que ver que el color no cabe en el lado de 12. Quedan 3 de sitio. Si cada gluon ocupa 1/2, caben 3 ÷ 1/2 = 6, y hay 8. *No caben.*
+
+¿Por qué ocuparía 1/2? Lo vemos comparando el gluon con el gravitón, que ya conocemos, y dividiendo una cuenta por la otra. Lo que no conocemos se va, *siempre que sea lo mismo en las dos*. Como en 6 × 7 ÷ (3 × 7): el 7 se va y queda 6 ÷ 3 = 2. Si los dos sietes fueran distintos, no se iría.
+
+Astra nos hizo ver que eso lo dábamos por hecho. Ahora está escrito como condición, y **puesta a mano**: *cuando las cuerdas se tocan, cada lado hace su cuenta sin mirar al otro, y lo demás es igual para todas.*
+
+Con eso la cadena está **cerrada con hipótesis**. *Demostrado a mano; un autor. Astra revisó tres versiones, no el texto entero.*
 
 Y aun así **no explica el 4**. Une dos hechos: nuestros quarks son como son, y vivimos en cuatro dimensiones.
 
-*Lo próximo:* terminar esas dos reparaciones, y buscar qué propiedad física hay detrás de la carga común que da el 1/6.
+*Lo próximo:* que alguien intente romper estas pruebas, y buscar qué propiedad física hay detrás de la carga común que da el 1/6.
 
 ## 30 de diciembre (vigesimocuarta entrada): por qué 24
 
-*Corrección, 31 de diciembre: que la cuerda gire «punto a punto» ya se deduce, con hipótesis; que se empuje así, no. Y el eslabón del 8 tiene ya un argumento, todavía con una condición por escribir.*
+*Corrección, 31 de diciembre: que la cuerda gire «punto a punto» ya se deduce, con hipótesis; que se empuje así, no. Y el eslabón del 8 está cerrado, con una condición más puesta a mano.*
 
 **En una frase.** El 24 y el 12 de nuestra escalera no hace falta ponerlos a mano: aparecen al pedir que la cuerda tenga un gravitón. El 4, en cambio, no sale de ahí.
 

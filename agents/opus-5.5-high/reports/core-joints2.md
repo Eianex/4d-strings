@@ -5,7 +5,7 @@
 
 # core-joints2: qué sustituye a J4
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14660 a R14667. **CONDICIÓN, tercera lectura de Astra (suya):** correcto solo si se imponen a la vista un factor común y la separación de los dos lados; la localidad sola no los da. Las polarizaciones de 1.3 y la paridad de 3.1 piden su arreglo. R14661, R14664 y R14665 entran como conjetura. Lo escribe `core-joints3`. Salida guardada en [core_joints2.txt](../data/core_joints2.txt).
+> **Nota del 31 de diciembre de 2026, integración 90.** **Texto de referencia: [core-joints3](core-joints3.md).** Registrado como R14660 a R14667. Astra (suyo): correcto solo si se imponen a la vista un factor común y la separación de los dos lados; eso es P4. R14661, R14664 y R14665 quedan como conjetura; su forma con P4 es R14701 a R14705. R14667 está sustituida por R14707. Salida guardada en [core_joints2.txt](../data/core_joints2.txt).
 
 ## Una página para el propietario
 

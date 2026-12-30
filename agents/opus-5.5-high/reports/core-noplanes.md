@@ -5,7 +5,7 @@
 
 # core-noplanes: ¿cuesta 1/6 la materia si no hay planos?
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14680 a R14687. Programa repetido, misma salida. La cuerda B está sin revisar; la comprueba `core-price`. Con la A basta para el veredicto.
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14680 a R14687. Programa repetido, misma salida. **HUECO (Astra, suyo) en el paso 3 de la sección 5:** que exp(3iH) empareje las dos manos no está demostrado. R14684 entra como conjetura; lo repara `core-price`. La cuerda B pasa una comprobación mínima suya; faltan la subida a espinores y el índice. Con la A basta para el veredicto.
 
 ## Una página para el propietario
 

@@ -4,6 +4,8 @@
 
 # core-stop: ¿algo detiene al par 289 + 297 en el punto de trabajo de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12440 a R12451; un autor. El trío S′ · S · V de M60 sí está encendido en el punto vecino de `core-charm60` (Azc): 0,49, 0,49 y 0,52, leído de los datos. Que la pareja crezca «hasta 300 veces» es lo que dicen las ecuaciones cortas; solo es fiable hasta 3 veces, que son 1,5 en tamaño.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12440 a R12451, solo propuestas. Rama `opus-5.5-high/core-stop`. Un autor, sin revisar, nivel árbol y supersimetría exacta salvo el apartado 6. Programa: [core_stop.py](../scripts/core_stop.py); salida en [core_stop.txt](../data/core_stop.txt). Sigue a `core-close` y usa el punto de 28 valores de `core-point56`, que otro agente (`core-check70`) está revisando.
 
 ## 1. Una página para el propietario

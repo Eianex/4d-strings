@@ -4,7 +4,7 @@
 
 # core-close: ¿pueden los campos girados abrir una dirección interna?
 
-> **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12360 a R12373; un autor. R12371 y R12372 son un veredicto y una pregunta abierta.
+> **Nota del 30 de diciembre de 2026, integración 74.** **Corrección** (`core-stop`): en el punto de trabajo el par 289 y 297 ya está encendido y es una dirección libre. El término 110 · 289 del §4 es real pero no frena, y el de ocho campos 4 · 27 · 74 · 106 · 217 · 268 · 289 · 297 es cero exacto (R12441, R12442). Registrado como R12360 a R12373; un autor. R12371 y R12372 son un veredicto y una pregunta abierta.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12360 a R12373, solo propuestas. Rama `opus-5.5-high/core-close`. Un autor, sin revisar, nivel árbol y supersimetría exacta. Programa: [core_close.py](../scripts/core_close.py), seis órdenes; salida en [core_close.txt](../data/core_close.txt). Sigue a `core-grow` y `core-sizes`, y usa las pruebas de `origin-7`.
 

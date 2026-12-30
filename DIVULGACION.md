@@ -43,6 +43,14 @@ En nuestra cuerda principal, **M56**, hay una pareja así. Lo importante es que 
 | M56 | una pareja | 1 | 4 + 1 = 5 |
 | M60 | un trío | 2 | 4 + 2 = 6 |
 
+¿Y si algo la frenara? Lo hemos buscado en el mejor punto que tenemos de M56, donde la pareja **ya está encendida**. Solo aparece un freno posible: una ecuación que obliga a que el producto de dos valores sea fijo. Juguemos con números sencillos:
+
+1. 2 × 6 = 12. La ecuación se cumple.
+2. Dejamos crecer el primero al doble, y el segundo baja a la mitad: 4 × 3 = 12. Se cumple.
+3. Otra vez: 8 × 1,5 = 12. También.
+
+El segundo valor se acomoda siempre. No hay freno. En ese punto la puerta está casi cerrada: la dirección mide 1,2 veces lo que mide una cuerda, algo diminuto. Pero nada de lo que sabemos calcular la obliga a quedarse ahí. La cuenta es de fiar hasta unas 1,5 veces; más lejos no lo sabemos.
+
 ¿Vivimos entonces en cinco dimensiones? No se ha visto ninguna quinta. Lo que esto dice es que nuestras fuerzas **no bastan** para mantener cerradas las puertas. Hace falta otra cosa que las cierre, y todavía no la tenemos.
 
 **Aquí corregimos la entrada anterior.** Decíamos que la hoja de M56 estaba cerrada a medias y que faltaba mirar los campos que nacen en los puntos quietos. Los hemos mirado, y esa es la pareja.
@@ -83,7 +91,7 @@ En M60 hay un punto con el charm en su sitio, pero lo hemos colocado nosotros. Y
 
 Tiene una virtud: todas sus cargas son enteras. Las medias cargas sueltas no se han visto nunca, y M56 y M60 las traen. Se quedó atrás en un examen de neutrinos y mezclas de quarks. Pero ese examen se lo pusimos más difícil que a las otras dos, que ni siquiera lo han hecho. Así que vuelve a competir, sin ser mejor que ellas.
 
-**Qué viene.** Tres cuentas en marcha, que todavía no dicen nada: si el charm de M56 puede bajar, si algo cierra su puerta en el punto nuevo, y cómo salen los neutrinos en las tres cuerdas.
+**Qué viene.** Dos cuentas en marcha, que todavía no dicen nada: si el charm de M56 puede bajar y cómo salen los neutrinos en las tres cuerdas. Después toca buscar qué cierra la puerta. El mejor candidato es la rotura de la supersimetría, la simetría que da a cada partícula una compañera. Puede empujar hacia dentro o hacia fuera, y aún no sabemos hacia dónde.
 
 ## 30 de diciembre (octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
 

@@ -545,12 +545,14 @@
    "cases": "32 campos y dos tríos por plano; el trío ya está encendido en sus puntos guardados",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-stop.md",
+    "R12449",
     "agents/opus-5.5-high/reports/core-close.md",
     "R12368-R12370",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: sí puede, con nuestras fuerzas enteras. Serían seis dimensiones. Es más abierta que M56.",
-   "text": "Tres campos con carga suman cero y hacen de tamaño de un plano. A los tres se les puede sumar lo mismo sin mover el equilibrio, mirado hasta cuatro campos. Que con lo demás encendido acabe en seis dimensiones es un argumento físico. Faltan los términos más largos, que podrían frenarlo."
+   "text": "Tres campos con carga suman cero y hacen de tamaño de un plano. A los tres se les puede sumar lo mismo sin mover el equilibrio, mirado hasta cinco campos en los puntos A y B. Que con lo demás encendido acabe en seis dimensiones es un argumento físico. Faltan los términos más largos, que podrían frenarlo."
   },
   {
    "id": "leysegundo2",
@@ -854,7 +856,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: es una de las cinco cosas que hoy se ponen a mano. No sale de la ley: con nuestras fuerzas enteras, M56 puede abrir una dirección y M60 un plano.",
-   "text": "La primera prueba, mirar cada campo por separado, era mala: seis de los 32 no la pasan, pero uno solo no mueve el plano. Hay que mirar tríos con carga total cero. Los que respetan nuestras fuerzas se endurecen, si solo el dilatón rompe la supersimetría con energía cero, un vacío que no se ha encontrado; y sin esa hipótesis están cerrados porque piden un campo prohibido. Corregido: eso valía para los campos sin girar. Contando los girados, dos campos de M56 con cargas opuestas suman cero y hacen de tamaño. Ni las cargas, ni nuestras fuerzas, ni la paridad que guarda al protón lo impiden. Que pueda abrirse no quiere decir que se abra: falta saber qué lo frena."
+   "text": "La primera prueba, mirar cada campo por separado, era mala: seis de los 32 no la pasan, pero uno solo no mueve el plano. Hay que mirar tríos con carga total cero. Los que respetan nuestras fuerzas se endurecen, si solo el dilatón rompe la supersimetría con energía cero, un vacío que no se ha encontrado; y sin esa hipótesis están cerrados porque piden un campo prohibido. Corregido: eso valía para los campos sin girar. Contando los girados, dos campos de M56 con cargas opuestas suman cero y hacen de tamaño. Ni las cargas, ni nuestras fuerzas, ni la paridad que guarda al protón lo impiden. Que pueda abrirse no quiere decir que se abra. En el punto de trabajo de M56 no se ha encontrado nada que la sujete."
   },
   {
    "id": "leydilaton",
@@ -5383,9 +5385,13 @@
    "state": "abierto",
    "certainty": "calculado con código",
    "name": "¿Puede abrirse una dirección escondida de M56?",
-   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; en las 192 paridades hay un par así",
+   "cases": "un par de campos girados, 289 y 297: una dirección, D = 5; encendido ya en el punto de trabajo, donde nada conocido lo sujeta",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-stop.md",
+    "R12440-R12448",
+    "R12450",
+    "R12451",
     "agents/opus-5.5-high/reports/core-close.md",
     "R12360-R12367",
     "R12371-R12373",
@@ -5396,8 +5402,8 @@
     "R12206",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: sí puede, con el color, la fuerza débil, la hipercarga y la paridad del protón enteros. Falta saber si en el punto de trabajo algo lo frena.",
-   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el de 27 hay un término en contra. La cuerda de cinco dimensiones del final no se ha construido. Clase por clase, exacto; con todo encendido, argumento físico."
+   "reason": "Abierta: sí puede, con el color, la fuerza débil, la hipercarga y la paridad del protón enteros. En el punto de trabajo mide 1,2 veces la cuerda y nada de lo que sabemos calcular la obliga a quedarse ahí.",
+   "text": "Corregido: habíamos escrito que M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras. Eso vale para los campos sin girar: los tríos que mueven su plano de 1/3 piden el campo 25, que no puede encenderse. Pero hay 17 clases de campos, y en una de las giradas dos campos tienen cargas opuestas, suman cero y abren otra dirección. Otras dos clases abrirían dos direcciones, y las cierra la paridad del protón. En un juego de 17 valores nada frena al par hasta ocho campos; a ese juego no se le han pedido las masas. En el punto de trabajo, de 28 valores, el par ya está encendido; el término que parecía ir en contra se acomoda, y hasta siete campos no hay freno. La cuenta es fiable hasta 1,5 veces el tamaño de la cuerda. La supersimetría rota podría sujetarlo o soltarlo: falta el tamaño de nueve acoplos. La cuerda de cinco dimensiones del final no se ha construido. Clase por clase, exacto; con todo encendido, argumento físico."
   },
   {
    "id": "m56j27",

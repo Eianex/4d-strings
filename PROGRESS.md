@@ -4,9 +4,9 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 30 de diciembre de 2026 (novena entrada) · La ley pierde dos de las cosas que poníamos a mano: que el giro actúe en un solo lado y que cada fuerza entre una sola vez. Lo que sigue a mano, y ahora se ve que no se deduce, es que las direcciones escondidas sigan siendo pequeñas: en M56 puede abrirse una y en M60 un plano. M56 tiene por primera vez un punto que cumple a la vez todas las condiciones de existencia, en revisión, pero su charm pesa casi como el top. En M60 el charm sale ligero, puesto a mano, y fallan el tau y el muon. M1 vuelve a competir
+## 30 de diciembre de 2026 (novena entrada) · La ley pierde dos de las cosas que poníamos a mano: que el giro actúe en un solo lado y que cada fuerza entre una sola vez. Lo que sigue a mano, y ahora se ve que no se deduce, es que las direcciones escondidas sigan siendo pequeñas: en M56 puede abrirse una, y nada de lo que sabemos calcular la frena; en M60, un plano. M56 tiene por primera vez un punto que cumple a la vez todas las condiciones de existencia, en revisión, pero su charm pesa casi como el top. En M60 el charm sale ligero, puesto a mano, y fallan el tau y el muon. M1 vuelve a competir
 
-**La idea.** La entrada anterior escribía la ley 26 → 10 → 4 con cinco cosas puestas a mano. Hemos cogido las tres más sospechosas y hemos preguntado a cada una si hace falta de verdad. Dos sobran. La tercera hace falta y no sale de la ley. En paralelo, las dos cuerdas de trabajo, M56 y M60, han llegado a su prueba más completa. Son cinco informes de un autor cada uno, sin revisar. Todo vale a primer orden.
+**La idea.** La entrada anterior escribía la ley 26 → 10 → 4 con cinco cosas puestas a mano. Hemos cogido las tres más sospechosas y hemos preguntado a cada una si hace falta de verdad. Dos sobran. La tercera hace falta y no sale de la ley. En paralelo, las dos cuerdas de trabajo, M56 y M60, han llegado a su prueba más completa. Son seis informes de un autor cada uno, sin revisar. Todo vale a primer orden.
 
 **1. Dos cosas menos a mano.**
 
@@ -31,14 +31,20 @@ Ninguno de esos casos contradice lo que medimos. Lo único que se pierde es la a
 
 *Exacto a primer orden.*
 
-**2. Lo que sigue a mano: que las seis direcciones no crezcan (R12360 a R12373).** Esperábamos que nuestras propias fuerzas las sujetaran. **No basta.**
+**2. Lo que sigue a mano: que las seis direcciones no crezcan (R12360 a R12373 y R12440 a R12451).** Esperábamos que nuestras propias fuerzas las sujetaran. **No basta.**
 
 - **M56.** Dos campos girados de cargas opuestas, los números 289 y 297, pueden encenderse juntos sin gastar energía. Con ellos aparece una dirección sin tamaño fijo, y nuestras fuerzas y la protección del protón siguen enteras. Si creciera del todo habría **cinco** dimensiones.
 - **M60.** Un trío de campos hace lo mismo con un plano entero. Serían **seis**. Ese trío está encendido en los puntos que estudiamos.
 
-«Puede abrirse» no es «se abre». Con los campos encendidos hay un tamaño libre, y qué valor toma es otra pregunta. La hemos contestado solo en parte: con 17 valores en M56 y hasta donde llega la cuenta, nada lo frena. En el punto nuevo de M56 los dos campos están encendidos y no sabemos si algo los frena.
+«Puede abrirse» no es «se abre». Con los campos encendidos hay un tamaño libre, y qué valor toma es otra pregunta. La hemos mirado en el punto de trabajo de M56, el del apartado 3, donde los dos campos **ya están encendidos**:
 
-*Por código, clase por clase. La cuerda de cinco dimensiones no se ha construido.*
+1. La dirección mide allí 1,2 veces el tamaño de la cuerda. Es pequeña.
+2. El único freno a la vista es una ecuación en la que un producto de dos valores está fijo, como 2 × 6 = 12. Si uno crece y el otro baja, 4 × 3 = 12, la ecuación sigue contenta. No frena.
+3. Hemos hecho crecer la pareja en doce pasos y en todos hay equilibrio. La cuenta es fiable hasta que la dirección mide unas 1,5 veces el tamaño de la cuerda. Más allá no sabemos.
+
+Así que «cuatro grandes y seis pequeñas» es algo que observamos y que ponemos a mano, también en nuestro mejor punto. Lo natural sería que las sujetara la rotura de la supersimetría. El signo de ese empujón está por decidir: puede sujetar o soltar.
+
+*Por código, clase por clase; con todos los campos encendidos, es un argumento físico. La cuerda de cinco dimensiones no se ha construido.*
 
 **3. M56 tiene un punto que pasa todas las pruebas de existencia a la vez (R12080 a R12092).** Un punto es un juego de campos encendidos con sus valores. Este tiene 28. Hasta ahora cada prueba pasaba en un punto distinto. **Está en revisión** en otra rama, sin resultado todavía.
 
@@ -85,11 +91,11 @@ La causa se entiende bien. Los campos tienen que valer unos 0,6 o 0,7 para dar m
 
 **Lo que sigue sin explicación.** Por qué hay cuatro dimensiones. Por qué dos direcciones son enormes y las otras seis se quedan pequeñas: ahora sabemos que nuestras fuerzas no lo garantizan. Por qué esas tres fuerzas. Por qué tres familias.
 
-**Estado.** **M56**, candidata: tiene un punto en revisión, le fallan las masas y una dirección puede abrirse. **M60**, abierta: un plano puede abrirse y le quedan partículas sueltas de media carga. **M1**, abierta, ahora como rival. **M51**, en reserva. Ninguna cuerda está viva.
+**Estado.** **M56**, candidata: tiene un punto en revisión, le fallan las masas y nada conocido le sujeta una dirección. **M60**, abierta: un plano puede abrirse y le quedan partículas sueltas de media carga. **M1**, abierta, ahora como rival. **M51**, en reserva. Ninguna cuerda está viva.
 
-**Qué viene.** Tres trabajos en marcha, sin conclusiones: `core-check70`, si en el punto de M56 el charm está obligado a pesar tanto o se puede bajar; `core-stop`, si en ese punto algo frena la dirección que puede abrirse; `core-neutral`, los neutrinos de M56, M60 y M1.
+**Qué viene.** Dos trabajos en marcha, sin conclusiones: `core-check70`, que revisa el punto de M56 y mira si el charm está obligado a pesar tanto; `core-neutral`, los neutrinos de M56, M60 y M1. Después, una cuenta corta: nueve acoplos entre campos girados de M56, que deciden si la supersimetría rota sujeta la dirección o la suelta.
 
-*Registro: 64 resultados nuevos (R12080 a R12092, R12260 a R12274, R12360 a R12373, R12380 a R12389 y R12420 a R12431). Detalle técnico: secciones 493 a 497 de `notes/e6-transposition-331.md`.*
+*Registro: 76 resultados nuevos (R12080 a R12092, R12260 a R12274, R12360 a R12373, R12380 a R12389, R12420 a R12431 y R12440 a R12451). Detalle técnico: secciones 493 a 497 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (octava entrada) · La ley de hoy cabe en una página: tres pasos, cinco cosas puestas a mano y cuatro observadas. Si hay quarks como los nuestros, tiene que haber electrones y neutrinos, en igual número. Y con el tercio de vuelta solo, las familias van de tres en tres. En M56, un plano escondido que podía abrirse queda cerrado mientras nuestras fuerzas estén enteras. Lo que sigue sin razón: por qué ese 4, por qué dos direcciones son enormes y por qué la red E₆
 

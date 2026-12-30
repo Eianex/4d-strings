@@ -9227,17 +9227,28 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Precio: un octete o un triplete ligero ya no refuta la ley, solo la rama de nivel 1 (matiza R12220 y R12221).
 - M1: 272 estados, niveles (2, 2, 10/3), tres familias netas y nada más con mano (R12429). Los 80 conjuntos de R10166 y R10226 pedían una simetría para el Higgs que no se pide a M56 ni a M60 (R12430; veredicto).
 
-## 495. Las seis direcciones pueden crecer (R12360 a R12373)
+## 495. Las seis direcciones pueden crecer (R12360 a R12373, R12440 a R12451)
 
-`core_close.py`. A primer orden, clase por clase.
+`core_close.py` y `core_stop.py`. A primer orden, clase por clase.
 
 - **CORRECCIÓN a R12327 y a §491:** el cierre vale solo sin campos girados.
 - M56 tiene 17 clases de campos. Los campos 289 y 297 (o 293 y 306), de sector girado, tienen cargas opuestas. La fuerza que sobrevive exige 2a² = 2(b² − bc + c²), y (1, 1, 0) la cumple. Se abre una dirección: rango 21 = 26 − 5, D = 5, con nuestras fuerzas y la paridad del protón enteras (R12364, R12365).
 - El trío sin girar anterior pedía a² − ab + b² = 2(c² − cd + d²), sin solución entera salvo cero.
 - Dos clases del sector 2 abrirían D = 6; las cierra la paridad del protón (R12363, R12364).
-- Con 17 valores y la pareja encendida, D = 0 y ningún término hasta ocho campos la frena (R12366). En el punto de 27 valores, 110 · 289 se opone. **En el de 28, 289 y 297 están encendidos: sin decidir.**
-- M60: cada uno de sus tres planos tiene 32 campos con carga y dos tríos a nivel 1 (R12368). El trío S′ · S · V está encendido en A, en B y también en Azc (0,49, 0,49 y 0,52, leído de los datos al integrar): tamaño libre hasta cuatro campos, D = 6, 20 = 26 − 6 (R12369).
-- «Puede abrirse» no es «se abre», y la cuerda D = 5 no está construida. **«Seis direcciones pequeñas» sigue impuesto (R12371).**
+- Con 17 valores y la pareja encendida, D = 0 y ningún término hasta ocho campos la frena (R12366). 
+- **En el punto de 28 valores el par ya está encendido, X = 2,12 y 5,66 (R12440), y nada conocido lo sujeta.** Es una de las 15 direcciones libres (R12444). El término 110 · 289 no frena: el 110 se adapta y el 186 se recoloca; hasta siete campos el tamaño del par desaparece de las ecuaciones F (R12442). A ocho quedan cuatro términos que van como 1/289 y se debilitan al crecer (R12443).
+- El par en pasos, D = 0 y F = 0 hasta cuatro campos resueltos en cada uno (R12446):
+
+| par, respecto al punto | X₂₈₉ | X₂₉₇ | tamaño de la dirección |
+|---|---|---|---|
+| 1 | 2,1 | 5,7 | 1,2 |
+| 2 | 5,4 | 8,9 | 1,35 |
+| 3 | 8,8 | 12,3 | 1,5 |
+
+- Desde 3 veces (X ≈ 12) un valor más ya no hace menor un término, y la cuenta por campos deja de valer (R12447; tamaño a mano).
+- Con el dilatón solo y a un lazo, el signo depende de nueve acoplos entre campos girados: puede sujetar o soltar (R12448, abierto). La dirección sería un segmento, no un círculo (R12450, a mano).
+- M60: cada uno de sus tres planos tiene 32 campos con carga y dos tríos a nivel 1 (R12368). El trío S′ · S · V está encendido en A, en B y también en Azc (0,49, 0,49 y 0,52, leído de los datos al integrar): tamaño libre hasta cinco campos en A y B (R12449), D = 6, 20 = 26 − 6 (R12369).
+- «Puede abrirse» no es «se abre», y la cuerda D = 5 no está construida. **«Seis direcciones pequeñas» sigue impuesto (R12371), también en el punto de trabajo (R12451).**
 
 ## 496. Un punto de M56 con todo a la vez (R12080 a R12092)
 
@@ -9264,7 +9275,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 
 ## Siguiente paso
 
-**(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(En marcha, sin conclusiones)** `core-stop`: en ese punto, ¿algo frena la dirección de la pareja 289 y 297, o le da masa? Decide si M56 se queda en cuatro dimensiones. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(Después, según `core-stop`)** Si nada la frena, la misma cuenta con el trío S′ · S · V de M60. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
+**(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(M56, corta)** Los nueve acoplos de tres campos entre girados del par 289 y 297, por ejemplo 110 · 186 · 289: deciden si la supersimetría rota lo devuelve a su sitio o lo suelta. Antes de eso no buscar términos de nueve campos. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(M60)** El trío S′ · S · V con seis campos o más en A y en Azc. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
 
 Anteriores (30 de diciembre, octava entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez. **(M56, libre)** En el punto de 27 valores, ¿algún conjunto de carga cero con campos girados, y con 2, 3, 4, 26, 27, 28 y 46, mueve el plano de 1/3 sin tocar nuestras fuerzas? **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos y el charm de M60. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300, R12302 y R12327.
 

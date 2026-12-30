@@ -4,6 +4,8 @@
 
 # core-grow: ¿puede crecer el plano de 1/3 de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** «M56 sigue siendo de cuatro dimensiones mientras nuestras fuerzas estén enteras» vale solo para los campos sin girar. Dos campos girados de cargas opuestas, 289 y 297, abren otra dirección con nuestras fuerzas y la paridad del protón enteras: D = 5 (R12365 a R12367, `core-close`). La pregunta del §9, solo sobre el plano de 1/3, se quedaba corta.
+
 > **Nota del 30 de diciembre de 2026, integración 73.** Los resultados están registrados. El cierre firme (R12327) no usa la supersimetría rota; los signos de §3 sí, y suponen un vacío que no se ha hallado. Vale solo para M56 y solo para los campos sin girar.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12320 a R12331, solo propuestas. Rama `opus-5.5-high/core-grow`. Un autor, sin revisar. Programa: [core_grow.py](../scripts/core_grow.py), seis órdenes de menos de un minuto; salida en [core_grow.txt](../data/core_grow.txt). Sigue a `core-statement` §6 y `core-sizes` §4.

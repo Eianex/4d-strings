@@ -1,8 +1,10 @@
-**Decisión en 4D que cambia: la cuerda de trabajo puede salir de la ley sola, con el tercio de vuelta y sin añadir ningún 2. El top no obliga a añadirlo. La cuerda se llama aquí N3 (propuesta M59).**
+**Decisión en 4D que cambia: la cuerda de trabajo puede salir de la ley sola, con el tercio de vuelta y sin añadir ningún 2. El top no obliga a añadirlo. La cuerda se llama aquí N3 (M60).**
 
 **Veredicto: el orden 3 solo sigue vivo, en una de las 14 cuerdas guardadas.** N3 da un solo quark up pesado con coeficiente exacto distinto de cero, y un solo quark down pesado en la misma familia. Tiene D = 0 y F = 0 hasta cuatro campos, las tres fuerzas se juntan con la supersimetría a 10⁹–10¹² GeV y el protón aguanta. No es todavía nuestro mundo. *Lo primero que falla* es F = 0 con seis campos, que no está resuelto, igual que en M56. *Lo más delicado* son las partículas sueltas de carga ±1/2.
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
+
+> **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** El coeficiente del top es √2 veces mayor, 2,23526 y no 1,58057: faltaba la norma de las tres copias (R12260; R12124 queda sustituido). El top en A pasa a 0,93 y 0,70 con 1/α = 12 y 16. F a seis campos se resuelve apagando 11 valores pequeños (R12271), y el término directo del charm, al que aquí se daba 0,1 por tamaño, es cero (R12263). Lo primero que falla ahora son el tau y el muon (R12269, `core-charm60`).
 
 > **Nota del 30 de diciembre de 2026, integración 73.** En M60 todo número neto es múltiplo de tres, porque su red derecha es E₆ y nada más toca ese lado (R12300). Es una razón a favor, no una predicción.
 
@@ -229,7 +231,7 @@ Hay partículas de carga ±1/2 sin color y sin ninguna fuerza oculta fuerte. **E
 
 | Modelo | Estado | Motivo |
 |---|---|---|
-| N3 (propuesta M59) | candidato | solo orden 3; un up pesado, fuerzas y protón juntos; falta F a seis campos y las cargas ±1/2 |
+| N3 (M60) | candidato | solo orden 3; un up pesado, fuerzas y protón juntos; falta F a seis campos y las cargas ±1/2 |
 | M56 | vivo, cuerda de trabajo | sin cambios; pierde su ventaja exclusiva, el top |
 | Las otras 13 de orden 3 | en reserva | sin segunda clase; tres tienen el buen término pero no D = 0 |
 

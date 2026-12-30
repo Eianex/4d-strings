@@ -633,6 +633,13 @@
 ~leytresmenor|m56|ahí el tres no está protegido
 ~leytresmenor|leycopias|la misma cuenta, con lo que la rompe
 ~leynumeros|leytorres|qué son esos números
-~leynocrecen|m56abre|el plano que hay que mirar
+~leynocrecen|m56abre|el caso que enseña que no sale de la ley
 ~leytresmasuno|m56|la cuerda donde se ha mirado
 ~leytresmasuno|leyleech|otros cuatro planos
+~leynocrecen|m60abre|se abre más
+~m60abre|leycrece|un plano entero
+~leylado|x551D40|gira los dos lados y pasa los mismos hechos
+~leynivel|x551D40|una cuerda con dos copias y tres familias
+~leynivel|leycomun|la prohibición es de la rama con una copia
+~m56j28|m56abre|sus dos campos están encendidos en el punto
+~m56j28|m60azc|al uno le pesa todo; al otro le faltan los leptones

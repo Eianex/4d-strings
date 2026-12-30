@@ -2,6 +2,8 @@
 
 # M1: las fuerzas se pueden mover; los neutrinos y la mezcla de quarks, no
 
+> **Nota del 30 de diciembre de 2026, integración 79.** **ALCANCE** (`core-fair1`, R12900 a R12902): lo dicho aquí vale para conjuntos con el Higgs ligero por simetría, no para la cuerda M1. Con el Higgs ajustado a mano, como en M56, y un campo más encendido, caben a la vez las nueve masas, la mezcla y tres neutrinos.
+
 > **Nota del 30 de diciembre de 2026, integración 78.** **PRECISIÓN** (`core-forces1`, R12828): el choque entre fuerzas y protón solo existe si todas las supercompañeras pesan igual. **PRECISIÓN** (`core-octet`, R12881): octete y triplete pesan igual en los productos que mandan, no en todos los términos.
 
 > **Nota (integración 51, 29 de diciembre de 2026).** Registrado como R10160 a R10168. Recontado desde la tabla guardada: 15, 21, 2 y suma máxima 8. **Precisión:** hay otros seis conjuntos con dos neutrinos por balancín y alguna mezcla, pero dejan un N sin pareja y el tercer neutrino pesaría como un quark. **Alcance:** los 80 conjuntos y los dos de R8031. Los puntos más antiguos de M1, que no están en esa lista, no han pasado estas dos pruebas. M1 queda **en reserva**.

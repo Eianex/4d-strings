@@ -1,0 +1,23 @@
+== hand
+pieces per family 16 ; c = 1/2 each: 8 ; families with 8 N = 0 mod 24: [3, 6, 9, 12]
+without the right neutrino: 15 N / 2 = 0 mod 24 for N = [16, 32, 48, 64]
+closed reduction with flux of a charge q: c = flux x sum q. One family: sum Y = 0 , sum (B-L) = 0
+walls with a free sign: one family gives c from -8 to 8 , zero included
+quintic: Euler number -200 ; net 27s 100 ; quotients by 5 and 5 x 5: 20 4
+fixed points of the elements with a cycle: min |sum x^5| / sum |x|^5 = 1.0 (never zero); pure phases: a fixed point on the quintic needs one non-zero coordinate, and then sum x^5 is not 0
+determinants of the generators 1.0 (1-0j) -> the supercharge survives
+== strings (matter fermions of the left hand; charges are whole numbers of 1/18)
+E6 net 1 | recounted: [('SU(5)', {(0, 1, 0, 0): 9, (0, 0, 1, 0): 9}), ('E6', {(0, 0, 0, 0, 0, 1): 1})] | matter fermions 612 | T.v: gcd over 2481 fluxes = 24 | payment identity: 2071 pairs, failures 0
+SO(10) net 1 | recounted: [('SO(10)', {(0, 0, 1, 0, 0): 1})] | matter fermions 522 | T.v: gcd over 2125 fluxes = 24 | payment identity: 2199 pairs, failures 0
+SU(5) net 1 | recounted: [('SU(5)', {(0, 1, 0, 0): 1, (0, 0, 0, 1): 1}), ('SO(10)', {(1, 0, 0, 0, 0): 3})] | matter fermions 504 | T.v: gcd over 1971 fluxes = 24 | payment identity: 2079 pairs, failures 0
+E6 net 2 | recounted: [('E6', {(0, 0, 0, 0, 1, 0): 2})] | matter fermions 684 | T.v: gcd over 2525 fluxes = 24 | payment identity: 2127 pairs, failures 0
+SU(5) net 2 | recounted: [('SU(5)', {(0, 0, 1, 0): 2, (0, 1, 0, 0): 2}), ('SO(10)', {(0, 0, 1, 0, 0): 10})] | matter fermions 576 | T.v: gcd over 2268 fluxes = 24 | payment identity: 2196 pairs, failures 0
+E6 net 4 | recounted: [('E6', {(0, 0, 0, 0, 0, 1): 4}), ('SO(10)', {(0, 0, 0, 1, 0): 12})] | matter fermions 666 | T.v: gcd over 2453 fluxes = 24 | payment identity: 2089 pairs, failures 0
+SO(10) net 4 | recounted: [('SO(10)', {(0, 0, 1, 0, 0): 4})] | matter fermions 540 | T.v: gcd over 2305 fluxes = 24 | payment identity: 2286 pairs, failures 0
+SU(5) net 4 | recounted: [('SU(5)', {(0, 0, 1, 0): 4, (0, 0, 0, 1): 4}), ('SU(5)', {(1, 0, 0, 0): 6, (0, 1, 0, 0): 6})] | matter fermions 468 | T.v: gcd over 2060 fluxes = 12 | payment identity: 2167 pairs, failures 0
+SU(5) net 5 | recounted: [('SU(5)', {(0, 0, 0, 1): 5, (1, 0, 0, 0): 5})] | matter fermions 522 | T.v: gcd over 2135 fluxes = 12 | payment identity: 2238 pairs, failures 0
+SO(10) net 7 | recounted: [('SO(10)', {(0, 0, 0, 0, 1): 7})] | matter fermions 576 | T.v: gcd over 2275 fluxes = 24 | payment identity: 2256 pairs, failures 0
+SU(5) net 7 | recounted: [('SU(5)', {(1, 0, 0, 0): 7, (0, 0, 1, 0): 7})] | matter fermions 486 | T.v: gcd over 1972 fluxes = 12 | payment identity: 2184 pairs, failures 0
+E6 net 8 | recounted: [('E6', {(1, 0, 0, 0, 0, 0): 8})] | matter fermions 702 | T.v: gcd over 3377 fluxes = 0 | payment identity: 2406 pairs, failures 0
+SO(10) net 8 | recounted: [('SO(10)', {(1, 0, 0, 0, 0): 8})] | matter fermions 576 | T.v: gcd over 2419 fluxes = 24 | payment identity: 2251 pairs, failures 0
+SU(5) net 8 | recounted: [('SU(5)', {}), ('SU(5)', {(0, 0, 1, 0): 8, (0, 0, 0, 1): 8}), ('E6', {})] | matter fermions 648 | T.v: gcd over 2376 fluxes = 0 | payment identity: 2356 pairs, failures 0

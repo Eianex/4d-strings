@@ -8,6 +8,8 @@
 
 # core-family: ¿da la ley el contenido de una familia?
 
+> **Nota del 30 de diciembre de 2026, integración 79.** **CORRECCIÓN** (R12967, `core-places`): el número de dobletes débiles tiene que ser par. Los ejemplos de medias cargas (9) y de sextos (3) solo valen duplicados, y z es par en n_L = n_Q − 2z. La conclusión no cambia.
+
 > **Nota del 30 de diciembre de 2026, integración 74.** El ejemplo de nivel 2 (dos familias de quarks y un sextete) es correcto, pero tiene 48 piezas y no es el menor: el mínimo tiene 17 (R12423, `core-levels`).
 
 > **Nota del 30 de diciembre de 2026, integración 73.** La frase de la familia única necesita una condición más, «sin ninguna fuerza oculta que ate»: Astra da un contraejemplo sin ella (su [R8392](https://github.com/Eianex/4d-strings/issues/1124)), solo para 5/3 ≤ k_Y < 8/3, que desaparece con tres Q y tres L netos. El título registrado de R12240 ya la lleva. En §5, el electrón ligero no es una hipótesis aparte: sale (R12286).

@@ -4,6 +4,8 @@
 
 # core-fair1: la misma regla para M1 y para M56
 
+> **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R12900 a R12911; un autor, **en revisión** (`core-review1`, en marcha): hasta que cierre, M1 queda abierta y propuesta por delante de M56, no candidata. Al integrar se ha repetido lo que dice cada registro. **PRECISIONES a la tabla:** en M56 las 41 parejas de más tienen ya término de masa (R12843, R12845); y que M1 pueda abrirse a D = 6 está demostrado para su trío solo (R12920), sin mirar en este punto. M1 no estaba apartada, sino abierta.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12900 a R12911, solo propuestas. Rama `opus-5.5-high/core-fair1`. Un autor, sin revisar, nivel árbol. Programa: [core_fair1.py](../scripts/core_fair1.py). Salidas: [core_fair1.txt](../data/core_fair1.txt) y [core_fair1.json](../data/core_fair1.json). M1 = 551D40AD725A. No se ha ajustado ninguna masa de fermión.
 
 ## 1. Una página para el propietario

@@ -1,0 +1,64 @@
+1. LEVEL MATCHING, geometric turn: N (V^2 - v^2) must be even
+   c^2 = 7/6, Y^2 = 5/6, J^2 = 2
+   c alone, no turn: 6 c^2 = 7 (odd: does not close)
+   Z3      N= 6 value=3       closes=False least |N W|^2=6
+   Z4      N=12 value=19/2    closes=False least |N W|^2=6
+   Z6-I    N= 6 value=6       closes=True  least |N W|^2=0
+   Z6-II   N= 6 value=14/3    closes=False least |N W|^2=8
+   Z7      N=42 value=37      closes=False least |N W|^2=42
+   Z8-I    N=24 value=91/4    closes=False least |N W|^2=30
+   Z8-II   N=24 value=73/4    closes=False least |N W|^2=42
+   Z12-I   N=12 value=21/2    closes=False least |N W|^2=18
+   Z12-II  N=12 value=53/6    closes=False least |N W|^2=14
+   with one still plane (1,-1,0)/m: {2: True, 3: False, 4: False, 6: False}
+   levels (k3, k2): 6 c^2 - 1 = 4 k3 + 3 k2 - 1, sector-one loose charge c^2 mod 1
+   (1,1) closes with turn=True  c^2 mod 1=1/6
+   (2,2) closes with turn=False c^2 mod 1=1/3
+   (3,1) closes with turn=True  c^2 mod 1=1/2
+   (3,2) closes with turn=False c^2 mod 1=0
+   (3,3) closes with turn=True  c^2 mod 1=1/2
+   (4,4) closes with turn=False c^2 mod 1=2/3
+   (5,5) closes with turn=True  c^2 mod 1=5/6
+   (6,6) closes with turn=False c^2 mod 1=0
+2. THE LEAD: full phase J = c + Y as partner of (1,1,-2)/6, levels one
+   k_Y=2/3   h=3/4    6(J^2-v^2)=8     allowed=True
+   k_Y=1     h=5/6    6(J^2-v^2)=9     allowed=False
+   k_Y=4/3   h=11/12  6(J^2-v^2)=10    allowed=True
+   k_Y=5/3   h=1      6(J^2-v^2)=11    allowed=False
+   k_Y=2     h=13/12  6(J^2-v^2)=12    allowed=True
+   k_Y=7/3   h=7/6    6(J^2-v^2)=13    allowed=False
+   k_Y=8/3   h=5/4    6(J^2-v^2)=14    allowed=True
+   k_Y=17/3  h=2      6(J^2-v^2)=23    allowed=False
+   whole charges: J^2 = 2 N, value 12 N - 1, always odd
+   only colour, weak and Y phases: V = m c (mod J)
+   m=0 closes=False loose charge per turn=0
+   m=1 closes=True  loose charge per turn=1/6
+   m=2 closes=False loose charge per turn=1/3
+   m=3 closes=True  loose charge per turn=1/2
+   m=4 closes=False loose charge per turn=2/3
+   m=5 closes=True  loose charge per turn=5/6
+3. LITERAL LINK in one E8: phase of c, and which plane pays it
+   phase 0    triality 0 weak 0:  38 roots, plane -
+   phase 1/6  triality 2 weak 1:  36 roots, plane -
+   phase 1/3  triality 1 weak 0:  45 roots, plane 3
+   phase 1/2  triality 0 weak 1:  40 roots, plane -
+   phase 2/3  triality 2 weak 0:  45 roots, plane -
+   phase 5/6  triality 1 weak 1:  36 roots, plane 1 or 2
+   hypercharges of (3,2): {'1/6': 5, '-5/6': 1}
+   sector 1 needs p^2/2 + N = 3/4; states by p^2/2: {'5/12': 6, '7/12': 6, '3/4': 18}
+   sector 1: loose charge mod 1 = 1/6
+   sector 2: loose charge mod 1 = 1/3
+   sector 3: loose charge mod 1 = 1/2
+   sector 4: loose charge mod 1 = 2/3
+   sector 5: loose charge mod 1 = 5/6
+4. ORDER EIGHT control: SU(5) x SU(3) x SU(2) x U(1), Q with Y = 1/6
+   kept roots: 28 = 20 + 6 + 2; order 8: True
+   Q with Y=1/6: phase of g 1/8, phase of c 5/6, 5 choices of (Y, Q)
+   Q with Y=1/6: phase of g 3/8, phase of c 5/6, 25 choices of (Y, Q)
+5. M1, operation A: phases of the lepton-like doublet, Y = -1/2 (R8395)
+   A=1/3 against c=1/2; A^2=2/3 against c^2=0
+   A=5/6 against c=1/2; A^2=2/3 against c^2=0
+6. ONE STRING, THREE WRITINGS (right turn only, c in both E8; R11003)
+   (1, 1, 2)/6: right vacuum -1/6, first fermion 1/6, first boson 1/6; left vacuum -1/6, c on Q 5/6
+   (1, 2, 3)/6: right vacuum 0, first fermion 0, first boson 1/6; left vacuum -1/6, c on Q 5/6
+   (1, 4, 5)/12: right vacuum -1/12, first fermion 1/12, first boson 1/12; left vacuum -1/6, c on Q 5/6

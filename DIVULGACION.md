@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, quinta sesión): de las cargas al sexto de vuelta
+## Lo último (30 de diciembre, sexta sesión): un doblete deja ver los tres planos
+
+Antes pedíamos que participasen los tres planos y que se utilizasen tanto la suma como la diferencia de dos copias. Ahora podemos deducir las dos cosas en la construcción M1. Partimos de una pareja de estados de cargas 0 y −1 que sobrevive sin su pareja opuesta en una parte concreta de la cuerda.
+
+El intercambio de las copias exige media vuelta en dos planos. Si un plano gira un tercio y otro lo deshace, se producen tantas parejas de una carga como de la opuesta. Para que sobre una hace falta una operación que gire los tres planos un tercio en el mismo sentido.
+
+Al restar ese tercio a la media vuelta queda un sexto en dos planos. En el tercero queda un tercio en sentido contrario. La primera operación deja tres parejas y una segunda distingue una de ellas. Es una cuenta exacta dentro del modelo. Las tres parejas intermedias no son tres familias, y el modelo ya se había construido en cuatro dimensiones.
+
+## 30 de diciembre (quinta sesión): de las cargas al sexto de vuelta
 
 En M1 hay dos copias de una fuerza. Al intercambiarlas, la suma permanece igual y la diferencia cambia de signo. Cambiar de signo equivale a media vuelta. Eso permite que dos giros distintos, separados por media vuelta, compensen la misma carga. Un sexto en un sentido y un tercio en el contrario se diferencian justo en media vuelta.
 

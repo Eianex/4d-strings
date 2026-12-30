@@ -1,0 +1,171 @@
+== toy
+extra term 0.0: x y = 0.1 moves to x = 0.316228 | x^2 = 0.0 needs x = 0.0000 | 0 = B needs B = 0, there is no x
+extra term 0.001: x y = 0.1 moves to x = 0.316178 | x^2 = 0.001 needs x = 0.0316 | 0 = B needs B = 0, there is no x
+extra term 0.01: x y = 0.1 moves to x = 0.315730 | x^2 = 0.01 needs x = 0.1000 | 0 = B needs B = 0, there is no x
+== stored
+m1 37 {'on': 37, 'F': 1.5442936699178225e-17, 'directions': 21, 'equations': 10, 'flat': 11, 'even': 62, 'eaten': 20, 'massive': 26, 'massless': 16}
+m1 P1 {'on': 37, 'F': 3.496446946337351e-18, 'directions': 21, 'equations': 10, 'flat': 11, 'even': 62, 'eaten': 20, 'massive': 26, 'massless': 16}
+m1 P2 {'on': 37, 'F': 2.637977740025101e-18, 'directions': 21, 'equations': 10, 'flat': 11, 'even': 62, 'eaten': 20, 'massive': 26, 'massless': 16}
+m62 0 {'on': 33, 'F': 1.5515838457795457e-17, 'directions': 19, 'equations': 8, 'flat': 11, 'even': 74, 'eaten': 16, 'massive': 32, 'massless': 26}
+m62 1 {'on': 33, 'F': 2.501853776554201e-17, 'directions': 19, 'equations': 8, 'flat': 11, 'even': 74, 'eaten': 16, 'massive': 32, 'massless': 26}
+m62 2 {'on': 33, 'F': 1.5515838457795457e-17, 'directions': 19, 'equations': 8, 'flat': 11, 'even': 74, 'eaten': 16, 'massive': 32, 'massless': 26}
+m62 3 {'on': 33, 'F': 1.3877787807814457e-17, 'directions': 19, 'equations': 8, 'flat': 11, 'even': 74, 'eaten': 16, 'massive': 32, 'massless': 26}
+m61 40 {'on': 40, 'F': 2.126363438126899e-17, 'directions': 24, 'equations': 5, 'flat': 19}
+== filter
+case to 4 fields {'supports': 1636, 'equations_enough': 58, 'all_forces_broken': 43, 'D_zero': 43, 'every_mass': 43, 'no_one_term_equation': 0}
+case to 5 fields {'supports': 1636, 'equations_enough': 149, 'all_forces_broken': 78, 'D_zero': 78, 'every_mass': 78, 'no_one_term_equation': 0}
+case to 6 fields {'supports': 1636, 'equations_enough': 363, 'all_forces_broken': 267, 'D_zero': 267, 'every_mass': 267, 'no_one_term_equation': 5}
+case to 7 fields {'supports': 1636, 'equations_enough': 525, 'all_forces_broken': 411, 'D_zero': 411, 'every_mass': 411, 'no_one_term_equation': 52}
+clean to 4 fields {'supports': 6791, 'equations_enough': 1, 'all_forces_broken': 0, 'D_zero': 0, 'every_mass': 0, 'no_one_term_equation': 0}
+clean to 5 fields {'supports': 6791, 'equations_enough': 1, 'all_forces_broken': 0, 'D_zero': 0, 'every_mass': 0, 'no_one_term_equation': 0}
+clean to 6 fields {'supports': 6791, 'equations_enough': 97, 'all_forces_broken': 58, 'D_zero': 54, 'every_mass': 54, 'no_one_term_equation': 0}
+clean to 7 fields {'supports': 6791, 'equations_enough': 221, 'all_forces_broken': 166, 'D_zero': 145, 'every_mass': 145, 'no_one_term_equation': 0}
+== cross
+to 4 fields {'pass_the_count': 0, 'solvable': 0, 'fewest_massless': None}
+to 5 fields {'pass_the_count': 0, 'solvable': 0, 'fewest_massless': None}
+to 6 fields {'pass_the_count': 5, 'solvable': 0, 'fewest_massless': 9}
+to 7 fields {'pass_the_count': 52, 'solvable': 0, 'fewest_massless': 3}
+{'0': 1597, '3': 9, '4': 22, '5': 8}
+== place, full, follow
+case part 1 205 solvable at 7 29 non-degenerate 0 fewest massless 3 28 s
+case part 2 205 solvable at 7 30 non-degenerate 0 fewest massless 3 28 s
+case part 3 205 solvable at 7 30 non-degenerate 0 fewest massless 3 38 s
+clean part 0 849 solvable at 7 302 non-degenerate 0 fewest massless 5 55 s
+clean part 2 849 solvable at 7 283 non-degenerate 0 fewest massless 5 52 s
+clean part 4 849 solvable at 7 266 non-degenerate 0 fewest massless 5 57 s
+clean part 6 849 solvable at 7 286 non-degenerate 0 fewest massless 5 59 s
+63 even, broken 22 must be massive 45 massless at 5, 6, 7 (8) [(False, 35), (False, 19), (False, 5), (False, 1)] | non-degenerate from None
+58 even, broken 22 must be massive 38 massless at 5, 6, 7 (8) [(False, 32), (False, 28), (False, 8), (True, 0)] | non-degenerate from 8
+49 even, broken 19 must be massive 34 massless at 5, 6, 7 (8) [(False, 24), (False, 11), (False, 5), (False, 4)] | non-degenerate from None
+62 even, broken 22 must be massive 46 massless at 5, 6, 7 (8) [(False, 40), (False, 32), (False, 1), (True, 0)] | non-degenerate from 8
+75 even, broken 22 must be massive 59 massless at 5, 6, 7 (8) [(False, 14), (False, 1), (True, 0)] | non-degenerate from 7
+66 even, broken 22 must be massive 48 massless at 5, 6, 7 (8) [(False, 42), (False, 38), (False, 9)] | non-degenerate from None
+62 even, broken 22 must be massive 42 massless at 5, 6, 7 (8) [(False, 24), (False, 16), (False, 9), (False, 3)] | non-degenerate from None
+52 even, broken 19 must be massive 39 massless at 5, 6, 7 (8) [(False, 29), (False, 1), (True, 0)] | non-degenerate from 7
+16 s
+80 even, broken 20 must be massive 60 massless at 5, 6, 7 (8) [(False, 44), (False, 38), (True, 7)] | non-degenerate from None
+62 even, broken 20 must be massive 46 massless at 5, 6, 7 (8) [(False, 42), (False, 40), (False, 30), (True, 0)] | non-degenerate from 8
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 40), (False, 14), (False, 3)] | non-degenerate from None
+62 even, broken 20 must be massive 46 massless at 5, 6, 7 (8) [(False, 42), (False, 40), (False, 30), (True, 0)] | non-degenerate from 8
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 40), (False, 14), (False, 3)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 42), (False, 6), (True, 0)] | non-degenerate from 7
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 17), (False, 2), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 20), (False, 3)] | non-degenerate from None
+80 even, broken 20 must be massive 64 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 2)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 33), (False, 7), (True, 0)] | non-degenerate from 7
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 17), (False, 2), (True, 0)] | non-degenerate from 7
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 42), (False, 6), (True, 0)] | non-degenerate from 7
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 17), (False, 2), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 20), (False, 3)] | non-degenerate from None
+80 even, broken 20 must be massive 64 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 2)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 33), (False, 7), (True, 0)] | non-degenerate from 7
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 17), (False, 2), (True, 0)] | non-degenerate from 7
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 52), (False, 32), (True, 2)] | non-degenerate from None
+48 even, broken 20 must be massive 28 massless at 5, 6, 7 (8) [(False, 28), (False, 28), (False, 28), (False, 26)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 52), (False, 32), (True, 2)] | non-degenerate from None
+64 even, broken 20 must be massive 44 massless at 5, 6, 7 (8) [(False, 44), (False, 44), (False, 42)] | non-degenerate from None
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 52), (False, 3), (True, 0)] | non-degenerate from 7
+78 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 52), (False, 42), (True, 0)] | non-degenerate from 7
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 52), (False, 3), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 14), (False, 5)] | non-degenerate from None
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 43), (False, 2), (True, 0)] | non-degenerate from 7
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 18), (False, 1), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 3)] | non-degenerate from None
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 31), (False, 14), (False, 1)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 14), (False, 5)] | non-degenerate from None
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 43), (False, 2), (True, 0)] | non-degenerate from 7
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 18), (False, 1), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 3)] | non-degenerate from None
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 31), (False, 14), (False, 1)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 46), (False, 12)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+56 even, broken 20 must be massive 36 massless at 5, 6, 7 (8) [(False, 36), (False, 36), (False, 15), (False, 5)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 46), (False, 12)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+48 even, broken 20 must be massive 28 massless at 5, 6, 7 (8) [(False, 28), (False, 28), (False, 28), (False, 26)] | non-degenerate from None
+30 s
+m1 62 even fields on; products {(3, 'known'): 16, (4, 'known'): 13, (5, 'known'): 10, (6, 'drawn'): 51, (7, 'drawn'): 107, (8, 'drawn'): 269, (9, 'drawn'): 608}
+   {'seed': 1, 'F': '9.2e-15', 'D': '1e-15', 'values': [0.025, 0.362, 1.187], 'massive': 46, 'lightest': '0.12', 'W': '0.36', 'size_by_order': [1.628, 1.241, 1.235, 2.451, 2.662, 2.964, 127.018], 'push': '1.3e+02', 'shift': '8.5e+02', 'followed': '1', 'factor': [41.376, 1.694]}
+   {'seed': 1, 'F': '1.8e-15', 'D': '6.7e-16', 'values': [0.073, 0.3, 0.734], 'massive': 46, 'lightest': '0.19', 'W': '0.087', 'size_by_order': [0.37, 0.312, 0.179, 0.617, 1.145, 1.092, 3.006], 'push': '3.3', 'shift': '13', 'followed': '1', 'factor': [5.467, 1.407]}
+   {'seed': 1, 'F': '1.8e-15', 'D': '3.8e-16', 'values': [0.032, 0.309, 0.881], 'massive': 46, 'lightest': '0.085', 'W': '0.12', 'size_by_order': [0.499, 0.352, 0.117, 0.705, 0.521, 0.645, 6.261], 'push': '6.2', 'shift': '1.2e+02', 'followed': '1', 'factor': [4.083, 1.473]}
+   {'seed': 1, 'F': '1.3e-15', 'D': '1.6e-16', 'values': [0.029, 0.285, 0.726], 'massive': 46, 'lightest': '0.051', 'W': '0.038', 'size_by_order': [0.509, 0.194, 0.232, 0.433, 0.325, 0.51, 0.908], 'push': '0.94', 'shift': '27', 'followed': '1', 'factor': [7.826, 1.365]}
+   {'seed': 1, 'F': '4.1e-13', 'D': '4.3e-16', 'values': [0.043, 0.34, 0.745], 'massive': 46, 'lightest': '0.16', 'W': '0.3', 'size_by_order': [0.612, 0.294, 0.245, 0.608, 0.696, 0.785, 2.399], 'push': '1.7', 'shift': '18', 'followed': '1', 'factor': [4.224, 1.358]}
+   {'seed': 1, 'F': '2.6e-15', 'D': '5.6e-16', 'values': [0.027, 0.313, 0.745], 'massive': 46, 'lightest': '0.14', 'W': '0.37', 'size_by_order': [0.502, 0.294, 0.111, 0.51, 0.672, 0.824, 4.404], 'push': '4.3', 'shift': '1.2e+02', 'followed': '1', 'factor': [9.033, 1.412]}
+m1 75 even fields on; products {(3, 'known'): 35, (4, 'known'): 71, (5, 'drawn'): 61, (6, 'drawn'): 597, (7, 'drawn'): 1153, (8, 'drawn'): 4122}
+  lost at 0.507
+   {'seed': 1, 'F': '1.9e-14', 'D': '7.7e-15', 'values': [0.021, 0.408, 1.434], 'massive': 59, 'lightest': '0.17', 'W': '0.75', 'size_by_order': [1.569, 1.479, 2.713, 5.915, 6.271, 634.963], 'push': '4e+02', 'shift': '1.7e+03', 'followed': '0.51', 'factor': None}
+part 1 of 2 37 s
+case part 4 204 solvable at 7 30 non-degenerate 0 fewest massless 3 31 s
+case part 5 204 solvable at 7 24 non-degenerate 0 fewest massless 2 38 s
+case part 6 204 solvable at 7 22 non-degenerate 0 fewest massless 3 52 s
+case part 7 204 solvable at 7 20 non-degenerate 0 fewest massless 1 42 s
+clean part 1 849 solvable at 7 306 non-degenerate 0 fewest massless 5 57 s
+clean part 3 849 solvable at 7 278 non-degenerate 0 fewest massless 6 55 s
+clean part 5 849 solvable at 7 273 non-degenerate 0 fewest massless 5 63 s
+clean part 7 848 solvable at 7 296 non-degenerate 0 fewest massless 5 71 s
+66 even, broken 22 must be massive 50 massless at 5, 6, 7 (8) [(False, 30), (False, 1), (True, 0)] | non-degenerate from 7
+59 even, broken 22 must be massive 37 massless at 5, 6, 7 (8) [(False, 30), (False, 16), (False, 12), (False, 8)] | non-degenerate from None
+47 even, broken 19 must be massive 32 massless at 5, 6, 7 (8) [(False, 25), (False, 11), (False, 7), (False, 3)] | non-degenerate from None
+75 even, broken 22 must be massive 59 massless at 5, 6, 7 (8) [(False, 14), (False, 1), (True, 0)] | non-degenerate from 7
+41 even, broken 14 must be massive 27 massless at 5, 6, 7 (8) [(False, 20), (False, 8), (False, 6), (False, 5)] | non-degenerate from None
+57 even, broken 19 must be massive 44 massless at 5, 6, 7 (8) [(True, 3), (False, 3), (True, 0)] | non-degenerate from 7
+45 even, broken 14 must be massive 33 massless at 5, 6, 7 (8) [(False, 17), (False, 6), (False, 1), (False, 1)] | non-degenerate from None
+5 s
+62 even, broken 20 must be massive 46 massless at 5, 6, 7 (8) [(False, 42), (False, 40), (False, 30), (True, 0)] | non-degenerate from 8
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 40), (False, 14), (False, 3)] | non-degenerate from None
+62 even, broken 20 must be massive 46 massless at 5, 6, 7 (8) [(False, 42), (False, 40), (False, 30), (True, 0)] | non-degenerate from 8
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 40), (False, 14), (False, 3)] | non-degenerate from None
+76 even, broken 20 must be massive 60 massless at 5, 6, 7 (8) [(False, 33), (False, 6), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 42), (False, 6), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 20), (False, 3)] | non-degenerate from None
+76 even, broken 20 must be massive 60 massless at 5, 6, 7 (8) [(False, 33), (False, 6), (False, 1)] | non-degenerate from None
+80 even, broken 20 must be massive 64 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 2)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 33), (False, 7), (True, 0)] | non-degenerate from 7
+76 even, broken 20 must be massive 60 massless at 5, 6, 7 (8) [(False, 33), (False, 6), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 42), (False, 6), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 20), (False, 3)] | non-degenerate from None
+76 even, broken 20 must be massive 60 massless at 5, 6, 7 (8) [(False, 33), (False, 6), (False, 1)] | non-degenerate from None
+80 even, broken 20 must be massive 64 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 2)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 33), (False, 7), (True, 0)] | non-degenerate from 7
+72 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 52), (False, 36), (False, 18)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 52), (False, 32), (True, 2)] | non-degenerate from None
+76 even, broken 20 must be massive 56 massless at 5, 6, 7 (8) [(False, 54), (False, 34), (False, 1)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 52), (False, 32), (True, 2)] | non-degenerate from None
+86 even, broken 20 must be massive 66 massless at 5, 6, 7 (8) [(False, 60), (False, 12), (True, 0)] | non-degenerate from 7
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 52), (False, 3), (True, 0)] | non-degenerate from 7
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 52), (False, 3), (True, 0)] | non-degenerate from 7
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 18), (False, 1), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 14), (False, 5)] | non-degenerate from None
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 31), (False, 14), (False, 1)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 3)] | non-degenerate from None
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 43), (False, 2), (True, 0)] | non-degenerate from 7
+74 even, broken 20 must be massive 58 massless at 5, 6, 7 (8) [(False, 18), (False, 1), (True, 0)] | non-degenerate from 7
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 14), (False, 5)] | non-degenerate from None
+70 even, broken 20 must be massive 54 massless at 5, 6, 7 (8) [(False, 31), (False, 14), (False, 1)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 46), (False, 14), (False, 3)] | non-degenerate from None
+76 even, broken 19 must be massive 61 massless at 5, 6, 7 (8) [(False, 43), (False, 2), (True, 0)] | non-degenerate from 7
+56 even, broken 20 must be massive 36 massless at 5, 6, 7 (8) [(False, 34), (False, 34), (False, 32), (False, 30)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 46), (False, 12)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+68 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 42), (False, 38), (False, 14)] | non-degenerate from None
+64 even, broken 20 must be massive 48 massless at 5, 6, 7 (8) [(False, 48), (False, 46), (False, 12)] | non-degenerate from None
+68 even, broken 20 must be massive 52 massless at 5, 6, 7 (8) [(False, 50), (False, 13), (False, 1)] | non-degenerate from None
+17 s
+m62 74 even fields on; products {(3, 'known'): 33, (4, 'known'): 17, (5, 'drawn'): 21, (6, 'drawn'): 84, (7, 'drawn'): 436, (8, 'drawn'): 1477}
+   {'seed': 1, 'F': '4.3e-15', 'D': '1.6e-16', 'values': [0.036, 0.29, 0.699], 'massive': 58, 'lightest': '0.056', 'W': '0.075', 'size_by_order': [0.288, 0.419, 0.273, 0.422, 0.482, 1.915], 'push': '1.9', 'shift': '22', 'followed': '1', 'factor': [7.053, 1.513]}
+   {'seed': 1, 'F': '3.8e-14', 'D': '1.9e-15', 'values': [0.024, 0.446, 1.376], 'massive': 58, 'lightest': '0.28', 'W': '1', 'size_by_order': [3.679, 1.852, 3.044, 3.337, 6.736, 329.249], 'push': '1.7e+02', 'shift': '5.3e+02', 'followed': '1', 'factor': [9.637, 1.655]}
+   {'seed': 1, 'F': '1.4e-15', 'D': '7.2e-16', 'values': [0.021, 0.311, 1.039], 'massive': 58, 'lightest': '0.056', 'W': '0.2', 'size_by_order': [0.355, 0.117, 0.303, 0.343, 0.478, 2.555], 'push': '3.2', 'shift': '22', 'followed': '1', 'factor': [17.688, 1.388]}
+m62 62 even fields on; products {(3, 'known'): 20, (4, 'known'): 1, (5, 'drawn'): 13, (6, 'drawn'): 14, (7, 'drawn'): 42, (8, 'drawn'): 207, (9, 'drawn'): 589}
+   {'seed': 1, 'F': '9.3e-14', 'D': '1.9e-15', 'values': [0.011, 0.455, 1.409], 'massive': 46, 'lightest': '0.14', 'W': '1.4', 'size_by_order': [3.177, 0.074, 0.758, 2.152, 2.444, 4.597, 594.543], 'push': '7.8e+02', 'shift': '3.3e+03', 'followed': '1', 'factor': [31.946, 1.686]}
+   {'seed': 1, 'F': '7.6e-13', 'D': '7.1e-15', 'values': [0.005, 0.588, 2.022], 'massive': 46, 'lightest': '2', 'W': '12', 'size_by_order': [16.331, 0.011, 56.492, 35.476, 77.892, 83.782, 13975.621], 'push': '4.5e+03', 'shift': '5.2e+03', 'followed': '1', 'factor': [13.916, 1.944]}
+   {'seed': 1, 'F': '2.1e-13', 'D': '9.9e-16', 'values': [0.022, 0.44, 1.229], 'massive': 46, 'lightest': '0.26', 'W': '0.84', 'size_by_order': [2.632, 1.225, 1.848, 1.851, 2.876, 4.415, 193.12], 'push': '2.3e+02', 'shift': '2.1e+02', 'followed': '1', 'factor': [21.611, 1.874]}
+   {'seed': 1, 'F': '7.8e-14', 'D': '1.2e-15', 'values': [0.062, 0.304, 0.837], 'massive': 46, 'lightest': '0.12', 'W': '0.063', 'size_by_order': [0.749, 0.056, 0.723, 0.666, 0.765, 1.281, 11.72], 'push': '7.8', 'shift': '50', 'followed': '1', 'factor': [15.126, 1.442]}
+   {'seed': 1, 'F': '1.3e-13', 'D': '4.4e-15', 'values': [0.007, 0.359, 2.309], 'massive': 46, 'lightest': '0.12', 'W': '3.2', 'size_by_order': [8.076, 0.137, 1.244, 5.992, 9.456, 13.141, 38158.323], 'push': '4.7e+04', 'shift': '5.9e+04', 'followed': '1', 'factor': [33.493, 2.08]}
+   {'seed': 1, 'F': '1.3e-12', 'D': '4.1e-15', 'values': [0.021, 0.561, 2.357], 'massive': 46, 'lightest': '0.16', 'W': '1.4', 'size_by_order': [4.75, 4.905, 3.953, 11.489, 17.082, 21.27, 4091.752], 'push': '5.3e+03', 'shift': '1.3e+03', 'followed': '1', 'factor': [27.491, 2.816]}
+   {'seed': 1, 'F': '1.8e-14', 'D': '1e-15', 'values': [0.001, 0.492, 1.069], 'massive': 46, 'lightest': '1.1', 'W': '1.1', 'size_by_order': [1.462, 0.466, 3.741, 1.587, 9.244, 10.247, 276.844], 'push': '1.4e+02', 'shift': '8.8e+02', 'followed': '1', 'factor': [47.568, 1.741]}
+   {'seed': 1, 'F': '3.8e-11', 'D': '7.5e-15', 'values': [0.001, 0.698, 3.292], 'massive': 46, 'lightest': '0.062', 'W': '1.7', 'size_by_order': [20.97, 0.048, 5.82, 16.988, 14.717, 27.637, 35611.779], 'push': '1.6e+05', 'shift': '2e+04', 'followed': '1', 'factor': [57.322, 3.546]}
+== sym, control: counts in core_generic.json

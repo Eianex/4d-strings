@@ -1,4 +1,4 @@
-**Decisión en 4D que cambia: la cuerda de trabajo puede salir de la ley sola, con el tercio de vuelta y sin añadir ningún 2. El top no obliga a añadirlo. La cuerda se llama aquí N3 (propuesta M59).**
+**Decisión en 4D que cambia: la cuerda de trabajo puede salir de la ley sola, con el tercio de vuelta y sin añadir ningún 2. El top no obliga a añadirlo. La cuerda se llama aquí N3 (M60).**
 
 **Veredicto: el orden 3 solo sigue vivo, en una de las 14 cuerdas guardadas.** N3 da un solo quark up pesado con coeficiente exacto distinto de cero, y un solo quark down pesado en la misma familia. Tiene D = 0 y F = 0 hasta cuatro campos, las tres fuerzas se juntan con la supersimetría a 10⁹–10¹² GeV y el protón aguanta. No es todavía nuestro mundo. *Lo primero que falla* es F = 0 con seis campos, que no está resuelto, igual que en M56. *Lo más delicado* son las partículas sueltas de carga ±1/2.
 
@@ -229,7 +229,7 @@ Hay partículas de carga ±1/2 sin color y sin ninguna fuerza oculta fuerte. **E
 
 | Modelo | Estado | Motivo |
 |---|---|---|
-| N3 (propuesta M59) | candidato | solo orden 3; un up pesado, fuerzas y protón juntos; falta F a seis campos y las cargas ±1/2 |
+| N3 (M60) | candidato | solo orden 3; un up pesado, fuerzas y protón juntos; falta F a seis campos y las cargas ±1/2 |
 | M56 | vivo, cuerda de trabajo | sin cambios; pierde su ventaja exclusiva, el top |
 | Las otras 13 de orden 3 | en reserva | sin segunda clase; tres tienen el buen término pero no D = 0 |
 

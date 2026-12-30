@@ -2,6 +2,8 @@
 
 # core-check70: segunda comprobación del punto de 28 valores de M56
 
+> **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12400 a R12410. Segundo programa de la misma línea, no una revisión de fuera. Repetidas al integrar todas las órdenes baratas, con la misma salida; `masses`, `deep` y la prueba exacta de ceros de las parejas se han leído de lo guardado.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12400 a R12410, solo propuestas. Rama `opus-5.5-high/core-check70`. Se comprueba `core-point56` @ 219f58b3. Otro agente de la misma línea, no una revisión externa. Nivel árbol, con supersimetría.
 
 Programas: [core_check70.py](../scripts/core_check70.py) (propio), [core_check70_lattice.py](../scripts/core_check70_lattice.py) (enteros sobre E6), [core_check70_zero.py](../scripts/core_check70_zero.py) (usa los operadores del primer programa). Salida: [core_check70.txt](../data/core_check70.txt).

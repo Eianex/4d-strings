@@ -8816,3 +8816,14 @@ def test_r12400_r12525_stored_data_of_integration_75() -> None:
     for k3, k2 in ((1, 1), (2, 2), (1, 2), (2, 1)):
         extra = 12 * k3 / k2 - 2  # net triplets beyond the two of Q
         assert abs(fifth(extra) - mixed / (k2 * w2) * (k3 * c2 + k2 * w2)) < 1e-6
+
+    # R12501, R12502, R12505, R12506: the pair 289, 297 of M56 and the sign of its spring
+    assert np.array_equal(p[289], -p[297])
+    push = (data / "core_push.txt").read_text()
+    assert "different (left charge, right charge, plane charge): 310" in push
+    assert re.search(r"three-field couplings: 174 .*?sizes of the exact program: \[1.0\]", push)
+    assert push.count("| one of the nine | size 1.0 g |") == 9
+    means = re.findall(r"^the 28-value point, .*?mean \+(\S+) \|", push, re.M)
+    assert [float(x) for x in means] == [0.7, 0.71, 0.74]
+    loop = 1 - 0.71  # with the dilaton alone; c is the share of the breaking of the 1/6 planes
+    assert abs(1 - 1.5 * 0.59 - (1 - 0.59) * loop) < 0.01

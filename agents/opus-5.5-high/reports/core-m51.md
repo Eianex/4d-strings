@@ -2,6 +2,8 @@
 
 # CORE-23: M51, la cuerda que une el elemento de la ley con las fuerzas conocidas (R11140–R11159 propuestos)
 
+> **Nota del 30 de diciembre de 2026, integración 75.** **Alcance de R11144.** «F = 0 solo sale con 235 = 0» vale para el juego de números y el entorno que se miró, no en general. Con el 237 apagado, el 235 puede estar encendido y no queda ningún término hasta seis campos (R12482). M51 puede abrir D = 6 (R12481); si el punto P lo impide depende de dos clases de coeficientes sin calcular (R12483).
+
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-m51`, sobre `core-level2`. Un autor, sin revisar. Nivel de árbol, con supersimetría, en el punto E6. Un solo punto con nombre, sin ajustar ninguna masa.
 
 ## 1. La página corta

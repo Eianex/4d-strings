@@ -4,6 +4,8 @@
 
 # core-neutral: ¿caben tres neutrinos ligeros en M1, M56 y M60?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12460 a R12471. La revisión del punto de M56 ha cerrado: el vacío se confirma y las fuerzas no (R12400, R12407). Repetidas las órdenes al integrar, con la misma salida.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-87. IDs R12460 a R12471, solo propuestas. Rama `opus-5.5-high/core-neutral`. Un autor, sin revisar, nivel árbol y con supersimetría. Solo estructura: no hay ajuste ni búsqueda de otros juegos. Programa: [core_neutral.py](../scripts/core_neutral.py). Salida: [core_neutral.txt](../data/core_neutral.txt).
 
 ## 1. Una página para el propietario

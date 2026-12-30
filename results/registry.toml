@@ -63849,7 +63849,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12201"]
-assumptions = ["CONDITIONAL: a vacuum with the dilaton alone at zero energy has not been found; not computed for M56", "usual one-loop formula, no source opened for it", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 73: the threshold is right (R12322); the test on single fields is not: a single field does not move the plane, and in M56 the symmetric point is not at rest because of the anomalous force (R12323, R12328)"]
+assumptions = ["CONDITIONAL: a vacuum with the dilaton alone at zero energy has not been found; not computed for M56", "usual one-loop formula, no source opened for it", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 73: the threshold is right (R12322); the test on single fields is not: a single field does not move the plane, and in M56 the symmetric point is not at rest because of the anomalous force (R12323, R12328)", "2026-12-30, integration 75: all three-field couplings of M56 have size g (R12501), and the threshold supposes massless partners down to the final scale, which is not so at the working point (R12505)"]
 evidence = ["agents/opus-5.5-high/reports/core-statement.md", "agents/opus-5.5-high/scripts/core_statement.py", "agents/opus-5.5-high/data/core_statement.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64110,7 +64110,9 @@ title = "The sign for the four trios that break hypercharge is not decided: -0.1
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R12508"
+reason = "the couplings left open all have size g; under the same hypotheses the sign is positive, +0.16 to +0.42"
 date = "2026-12-30"
 depends_on = ["R12325"]
 assumptions = ["OPEN", "CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "run again while integrating: same output", "one author, one code, unreviewed"]
@@ -65171,7 +65173,9 @@ title = "One-loop sign of the pair of M56 with dilaton breaking: positive with t
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+superseded_by = "R12505"
+reason = "the nine couplings are g, and at the working point the partners are heavy: the sign is positive there; it is negative only with every other value off (R12503)"
 date = "2026-12-30"
 depends_on = ["R12322", "R12440"]
 assumptions = ["OPEN: decided by the size of nine three-field couplings", "dilaton alone, zero energy, no such vacuum found", "run again while integrating: same output", "one author, one code, unreviewed"]
@@ -65210,7 +65214,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12446", "R12371"]
-assumptions = ["VERDICT", "that six are small is observed, not explained", "uses the 28-value point of core-point56", "one author, one code, unreviewed", "2026-12-30, integration 75: the same holds for M1, M51 and M60 (R12489)"]
+assumptions = ["VERDICT", "that six are small is observed, not explained", "uses the 28-value point of core-point56", "one author, one code, unreviewed", "2026-12-30, integration 75: the same holds for M1, M51 and M60 (R12489)", "2026-12-30, integration 75: broken supersymmetry could pull the pair inwards at this point, only if the dilaton alone breaks it (R12505): conditional, so the sentence stays"]
 evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65705,3 +65709,123 @@ date = "2026-12-30"
 depends_on = ["R12520"]
 assumptions = ["by hand; counts of spin signs", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-free.md", "agents/opus-5.5-high/scripts/core_free.py", "agents/opus-5.5-high/data/core_free.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12500"
+title = "If only the dilaton breaks supersymmetry at zero energy, m^2 / gravitino^2 = 1 - 12 (pairs - force) g^2 L / 16 pi^2, from ln Z and from the one-loop soft-mass equations; for the pair 289, 297 of M56 all D terms cancel in the mean"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12322"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "one loop", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12501"
+title = "M56: its 310 chiral fields are 310 different single exponentials, so all 174 three-field couplings allowed by the charges have size exactly g"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880", "R12323"]
+assumptions = ["exact, by hand; the size is that of the engine's own exponentials, 174 of 174", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12502"
+title = "The nine couplings of the pair 289, 297 among twisted fields all equal g; neither zero rule of core-point56 applies to them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12501"]
+assumptions = ["exact; settles the nine open couplings of R12448", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12503"
+title = "At the symmetric point of M56 the mean m^2 of the pair is negative from 1e6 to 1e12 GeV for 1/alpha 15 to 25 (-1.3 to -0.5), and turns positive between 5e14 and 9e15 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12500", "R12502"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "a control only: M56 cannot have every value off", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12504"
+title = "From the symmetric point the pair is pushed out only to v of 4e14 to 6e15 GeV, a size at most 1.005 times the symmetric one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12503"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "leading potential", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12505"
+title = "At the 28-value point of M56 the mean m^2 of the pair is +0.70 to +0.74 gravitino^2 for 1/alpha 15 to 25: with dilaton breaking the pair is pulled inwards"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12500", "R12502", "R12400"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); it does not say that M56 is held at D = 4", "the logarithms there are about 1: uncomputed one-loop constants matter, the sign survives up to 2.0 per coupling", "loops cut at tree masses, an estimate; only the pair, not the other 14 free directions", "light partners of the pair, as R12407 would ask to join the forces, could change the sign", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12506"
+title = "With dilaton angle and plane angles the mean m^2 of the pair is 1 - 3 c s / 2 - (1 - c) B: breaking by the 1/3 plane keeps it positive, breaking by the 1/6 planes turns it negative for c above 0.59 at the 28-value point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12505"]
+assumptions = ["the formula is the usual one, no source opened; a model of masses, not something M56 is known to contain", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12507"
+title = "Whether broken supersymmetry holds the fifth direction of M56 depends on how supersymmetry breaks; no such vacuum is known"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12505", "R12506"]
+assumptions = ["VERDICT, OPEN", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12508"
+title = "With the exact couplings the least mean m^2 over the flat directions of the 32 unturned fields of M56, SO(8) octets left out, is +0.16 to +0.42 gravitino^2 from 1e6 to 1e12 GeV: settles R12326 under its hypotheses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12501", "R12325"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); symmetric point", "SETTLES R12326 under its hypotheses", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12509"
+title = "'Two directions large, six not' stays imposed in M56"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12507"]
+assumptions = ["VERDICT", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]

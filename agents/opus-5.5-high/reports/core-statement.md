@@ -4,6 +4,8 @@
 
 # core-statement: qué es la ley hoy
 
+> **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al eslabón 3 y al §4.** «Campos internos libres» no hace falta para D = 4 (R12520, `core-free`; ya estaba en R8300 y R8340). Basta un interior normal, con probabilidades positivas y energías separadas. La frase sí hace falta para «las seis giran», 48 de 192, los 132 tamaños y las energías por dirección (R12523).
+
 > **Nota del 30 de diciembre de 2026, integración 74.** El primer hueco de la cadena deja de ser un eslabón: 26, 10, 4, la lista cerrada y las familias enteras no necesitan que la izquierda esté quieta (R12389, `core-side`). Los 44 estados de fuerza valen solo con la izquierda quieta; en general son (22 − 2k) × 2. El nivel 1 no lo pide ningún hecho medido de los probados: es un dato de entrada de una sola rama (R12427, R12431, `core-levels`).
 
 > **Nota del 30 de diciembre de 2026, integración 73.** Los tres informes que cita como en marcha o propuestos están ya registrados. La propuesta de §6 está calculada en `core-grow`: el umbral 0,58 es correcto, pero la prueba campo a campo no lo es. Seis campos lo pasan y el plano no se abre; hay que mirar tríos de carga cero (R12323, R12325). «El punto simétrico es estable» no vale en M56 (R12328).

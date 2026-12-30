@@ -2,6 +2,8 @@
 
 # core-m56: ¿puede M56 ser nuestro mundo en un solo sitio a la vez?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** El «margen de 3» de aquí es 3 hacia arriba y sin límite hacia abajo, hasta m_S. Con las masas del punto de 28 valores y un margen de 3 en los dos sentidos las fuerzas no se juntan (R12407, R12408). El juego de 27 valores no se ha rehecho con esa regla.
+
 > **Nota del 30 de diciembre de 2026, integración 74.** Con los coeficientes calculados el juego de 27 valores sigue resolviendo D = 0 y F = 0 hasta cuatro campos (R12086). Casi todos los productos sueltos de seis campos que aquí se contaban por cargas son cero, entre ellos el del campo 93 (R12085); los «ninguno, demostrado» que dependían de esa cuenta no valen. Quedan cuatro que no lo son, en las ecuaciones de 216, 217, 267 y 268. El punto de 28 valores de `core-point56` no tiene ninguno (R12088).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-56. IDs R11800 a R11816, solo propuestas. Rama `opus-5.5-high/core-m56`. Un autor, un programa, sin revisar, a nivel árbol y con supersimetría. Programa: [core_m56.py](../scripts/core_m56.py). Salidas: [core_m56.txt](../data/core_m56.txt) y [core_m56.json](../data/core_m56.json).

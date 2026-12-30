@@ -4,6 +4,8 @@
 
 # core-free: ¿necesita el 4 que el interior sea libre?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12520 a R12525. Repetido al integrar, con la misma salida. El DOI de la fuente de R12521 se ha comprobado aparte.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12520 a R12525, solo propuestas. Rama `opus-5.5-high/core-free`. Un autor, sin revisar, a acoplo débil. Programa: [core_free.py](../scripts/core_free.py), menos de un segundo, fracciones exactas; salida en [core_free.txt](../data/core_free.txt).
 
 ## 1. Una página para el propietario

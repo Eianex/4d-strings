@@ -9423,9 +9423,28 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Gravitino de 8 · 10⁴ a 4 · 10⁶ GeV con 1/α = 25; de 10⁷ a 10⁹ pide 17,5 a 20 (R12704). Energía cero a mano: unas 100 cifras (R12705). M60: de 10 a 800 GeV frente a 10¹¹ (R12709).
 - Si el tercer octete queda sin masa, abierto (R12701).
 
+## 511. Quién pone el resto: las 3 partes (R12740 a R12751)
+
+`core_share42.py`. Nivel árbol, métricas de primer orden.
+
+- Energía cero: las partes suman 3. Con W independiente del tamaño, el dilatón da 1, un plano hasta 1 y un segmento hasta 2 (R12740). El par 289 + 297 tiene K = −ln(1 − |a|²) − ln(1 − |b|²) y n = 2 con D = 0; un trío, n = 1 (R12741).
+- **PRECISIÓN a R12706 y R12707:** la masa² media es 2 − 6(p_S² + p_T²/n). El 58 % vale con un acompañante de métrica simple; con un segmento solo cabe 1/3 y 2/3, y da 0; 58 y 42 da −0,54; con un solo plano, nada (R12750).
+
+| tamaño del segmento, en cuerdas | parte del total |
+|---|---|
+| 1,2 (hoy) | 0,6 % |
+| 1,5 (límite de la cuenta) | 2,7 % |
+| 8,8 | 42 % |
+| 100 | 64 % |
+
+- El cero exacto pide W = (1 + e·w)², w² = 289 × 297, con un término impar que las cargas prohíben; W constante empuja hacia fuera con energía negativa (R12743).
+- Ninguna F obligada: diez valores (27, 46, 74, 103, 106, 110, 216, 266, 267, 309) dan D = 0 sin términos hasta ocho campos (R12744). Con W constante, dilatón y 28 valores suman 1,29 de 3 (R12745). Los productos de valores dan F de más, no de menos (R12746, R12747).
+- Para un vacío quieto, la suma de n ha de pasar de 3 (Gómez-Reino y Scrucca, hep-th/0606273, ec. 6.12; R12748). Con los tamaños conocidos: M1, 2; M56, 3; M60, 3 sin proteger el protón; M51, sin decidir fuera de P (R12749). No es una prueba de imposibilidad.
+- **«Que dura» es un hueco de la ley y no elige cuerda** (R12751).
+
 ## Siguiente paso
 
-**Lo primero (M56, corta, libre).** ¿Puede un campo neutro, de los 28 encendidos o de las 13 direcciones libres, poner el 42 % que falta de la rotura? Tomar los 39 términos de W hasta seis campos de `core_point56.json`, ver cuál no puede cumplir F = 0 y si su tamaño puede ser gravitino × M_P. Si ninguno, el ingrediente no está en M56 a cuerda débil hasta ese orden, y así se escribe en «que dura». **(En marcha, sin conclusiones)** `core-forces56`: ¿algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** ¿Existe Azc con E y G′ encendidos a unos 10¹⁰ GeV, D = F = 0 hasta cuatro campos, y quedan 15 fuerzas? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños, nunca un corte fijo. Fuerzas: las masas del punto con un suelo. No usar «solo el dilatón» como apoyo. **(Revisión externa)** R12681 y R12706 primero; R12563, R12663 y R12407.
+**Lo primero (en marcha, `core-zero`, sin conclusiones).** ¿Es «3 partes pedidas, 3 planos que giran» propio de D = 4 o vale en toda dimensión? Tabla a mano para D = 10, 8, 6 y 4; si vale en todas, no elige el 4. Después, qué conserva de la ley un tercio de vuelta igual en los dos lados. **(En marcha, sin conclusiones)** `core-baryon60`: el número bariónico de M60. **(Cerrado cuerda por cuerda)** «Que dura»: se reabre con una cuerda de tres tamaños independientes y nuestras fuerzas enteras. **(En marcha, sin conclusiones)** `core-forces56`: ¿algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** ¿Existe Azc con E y G′ encendidos a unos 10¹⁰ GeV, D = F = 0 hasta cuatro campos, y quedan 15 fuerzas? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños, nunca un corte fijo. Fuerzas: las masas del punto con un suelo. No usar «solo el dilatón» como apoyo. **(Revisión externa)** R12681 y R12706 primero; R12563, R12663 y R12407.
 
 Anteriores (30 de diciembre, décima entrada): **(En marcha, sin conclusiones)** `core-forces56`: ¿hay algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(En marcha, sin conclusiones)** `core-point51`: los dos coeficientes de seis campos, 1 · 25 · 44 · 229 · 231 · 232 y 5 · 27 · 40 · 231 · 235 · 237, que deciden si el punto P de M51 está cerrado, y el arreglo de `origin6_other_models.m1` con su prueba. **(M1, corta)** ¿Son corrientes de orden 3 los productos de las mitades izquierdas de 186, 187 y 189? Decide R12611. **(M60, corta)** El coeficiente del término de ocho valores que une Ψ (copia 0) con los campos B libres en Azc: si es cero, M60 pierde ese punto por los neutrinos. **(M56, corta, condicional)** La regla de R12500 en las 15 direcciones libres. **(M60, corta)** Las pendientes r de color, débil e hipercarga en el D = 6 de su trío: con alguna negativa, el techo tiene un agujero. **(Regla)** Toda prueba de fuerzas usa las masas del punto con un suelo; nunca masas libres. No escribir «seis pequeñas» como deducido ni «campos internos libres» como hipótesis del 4. **(Revisión externa)** R12407 y R12485 primero; R12520, R12466 y R12505.
 

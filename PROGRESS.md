@@ -37,11 +37,14 @@ En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la
 
 No sale gratis. El peso pasa a las otras frases, sobre todo a «interactúa poco a toda distancia». Y el techo dice hasta dónde pueden llegar, no por qué se quedan. De una a cien longitudes de cuerda, ningún dato las limita.
 
-**2. Lo primero que falta: un mundo que dure.** Ninguna de nuestras cuerdas tiene demostrado un vacío estable con la supersimetría rota. En M56 lo hemos buscado y sale peor de lo que creíamos (R12640 a R12651 y R12700 a R12709):
+**2. Lo primero que falta: un mundo que dure.** Ninguna de nuestras cuerdas tiene demostrado un vacío estable con la supersimetría rota. En M56 lo hemos buscado y sale peor de lo que creíamos (R12640 a R12651, R12700 a R12709 y R12740 a R12751):
 
 1. En su punto de trabajo solo una fuerza oculta se hace fuerte. Una sola empuja al dilatón hacia fuerzas cada vez más débiles, sin parar.
 2. Una segunda podría frenarlo. No cabe ninguna con la paridad que protege al protón.
-3. Aunque se frenara, el dilatón no puede romper él solo la supersimetría con energía cero. El promedio de las masas al cuadrado es 2 − 6p², donde p es su parte: con p = 1 da −4, una cresta y no un valle. Como mucho puede poner el 58 %. El otro 42 % tiene que venir de otro campo, o de una corrección que no sabemos calcular.
+3. Aunque se frenara, el dilatón no puede romper él solo la supersimetría con energía cero. El promedio de las masas al cuadrado es 2 − 6p², donde p es su parte: con p = 1 da −4, una cresta y no un valle. Si lo acompaña un campo sencillo, puede poner como mucho el 58 %.
+4. ¿Quién pone el resto? La energía cero pide juntar 3 partes. El dilatón pone 1, el tamaño de un plano hasta 1, y el de un segmento hasta 2. M56 tiene un segmento, y sobre el papel 1 + 2 = 3. Pero hoy pone el 0,6 % del total; para un 42 % tendría que medir unas 9 veces la cuerda, y nuestra cuenta vale hasta 1,5. Ningún otro campo suyo está obligado a ayudar. Además, para que algo quede sujeto hace falta *más* de 3.
+
+Así que no hemos encontrado en M56 lo que falta. *No es una prueba de que no pueda.* Tampoco lo mostramos en M1, M51 ni M60, luego este hueco **no sirve para elegir cuerda**: es de la ley.
 
 Eso deja sin apoyo el «muelle» de la entrada anterior. La cuenta estaba bien, y ampliada a sus 13 direcciones libres ninguna salía hacia fuera. Pero suponía que el dilatón lo hacía todo, y con la métrica más simple eso **está excluido**. *Criterio conocido, aplicado aquí; un lazo, un autor.*
 
@@ -80,9 +83,9 @@ Otras cuatro cuentas antiguas (R11247, R11251, R6414 y R6494) usaron un corte pa
 
 **Estado.** **M56**, candidata, sin vacío demostrado y con las fuerzas sin juntar. **M60**, abierta, con una fuerza de más en los puntos guardados. **M1**, abierta. **M51**, en reserva. Ninguna está viva.
 
-**Qué viene.** La pregunta es si algún campo neutro de M56 puede poner el 42 % que falta. En marcha, sin conclusiones: `core-forces56`, si M56 junta sus tres fuerzas cuando ninguna masa puede caer a capricho. Si dice que no, M56 cae por las fuerzas.
+**Qué viene.** Dejamos de buscar cuerda por cuerda qué hace durar el espacio y lo preguntamos en general. El tercer paso gira justo tres planos, y tres planos con tamaño libre darían 1 + 1 + 1 = 3. ¿Tiene eso que ver, o pasa en cualquier dimensión? En marcha, sin conclusiones: `core-zero`, esa pregunta; `core-forces56`, si M56 junta sus tres fuerzas cuando ninguna masa puede caer a capricho; y `core-baryon60`, sobre la fuerza que le sobra a M60.
 
-*Registro: 65 resultados nuevos (R12560 a R12571, R12620 a R12629, R12640 a R12651, R12660 a R12669, R12680 a R12690 y R12700 a R12709). R11144 y R12483 quedan sustituidos por R12562. Detalle técnico: secciones 505 a 510 de `notes/e6-transposition-331.md`.*
+*Registro: 77 resultados nuevos (R12560 a R12571, R12620 a R12629, R12640 a R12651, R12660 a R12669, R12680 a R12690, R12700 a R12709 y R12740 a R12751). R11144 y R12483 quedan sustituidos por R12562. Detalle técnico: secciones 505 a 511 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (décima entrada) · Corrección: en el punto de M56 que anunciamos en la entrada anterior, las tres fuerzas no se juntan. El equilibrio y las tres familias sí se confirman. Las cuatro dimensiones del tercer paso ya no piden que lo escondido sea sencillo. Y ninguna de nuestras cuatro cuerdas mantiene pequeñas por sí sola sus seis direcciones escondidas
 

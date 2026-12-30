@@ -66863,7 +66863,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11988"]
-assumptions = ["known criterion (arXiv:hep-th/0602246, arXiv:0804.1073, abstracts read)", "necessary, not sufficient; escapes: another metric for the dilaton, or negative curvature of the other field", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["known criterion (arXiv:hep-th/0602246, arXiv:0804.1073, abstracts read)", "necessary, not sufficient; escapes: another metric for the dilaton, or negative curvature of the other field", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: the limit of 58 per cent is for a partner with the simple metric; with one segment alone only 1/3 and 2/3 is allowed and marginal, with one plane none (R12750)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66875,7 +66875,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12706"]
-assumptions = ["corrections to the metric of the dilaton are not computed; its curvature would have to fall from 2 below 2/3", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["corrections to the metric of the dilaton are not computed; its curvature would have to fall from 2 below 2/3", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: the limit of 58 per cent is for a partner with the simple metric; with one segment alone only 1/3 and 2/3 is allowed and marginal, with one plane none (R12750)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66901,3 +66901,147 @@ date = "2026-12-30"
 depends_on = ["R12663"]
 assumptions = ["level 1 and heavy hidden matter assumed", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12740"
+title = "If W does not depend on a size, a whole plane gives at most 1 of the 3 parts that zero energy needs and one segment 2; dilaton plus one segment is exactly 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["known facts put together", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12741"
+title = "The pair 289, 297 of M56 has K = -ln(1 - abs(a)^2) - ln(1 - abs(b)^2), n = 2 at D = 0; a trio has n = 1; with W constant the part is the sum of the squared values"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12605"]
+assumptions = ["by hand; other fields off", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12742"
+title = "With W constant in the fields the pair of M56 gives 0.6 per cent at its size today and 42 per cent only at 8.8 string lengths, beyond the range 1.5 of the calculation"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12741"]
+assumptions = ["the step from X to a size is heuristic, uses 1/alpha = 19 and forgets that the other values are on", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12743"
+title = "Dilaton plus one segment has zero energy at rest only if W agrees to second order with (1 + e w)^2, w^2 = 289 x 297; gauge invariance forbids that W itself; a constant W gives -2 / (1 - r^2), outwards"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12741"]
+assumptions = ["longer W that imitate that form near a point are not excluded: that is tuning coefficients", "tree level", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12744"
+title = "Ten values of M56 give D = 0 of the whole hidden group with no term of W to eight fields that has all of them on or one field off: no F is forced"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12080"]
+assumptions = ["that set is not proposed as a world: many masses are not assured there", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12745"
+title = "At the 28-value point W of the 39 stored terms is zero; with a constant W the values give 0.29 of 3, dilaton and values 1.29, missing 1.71"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12400"]
+assumptions = ["tree level, leading metrics", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12746"
+title = "From seven fields on 14 products with every value on are not found zero; alone each would give a gravitino near 1e13 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12745"]
+assumptions = ["coefficients of size 1; not found zero does not mean nonzero", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12747"
+title = "A W made of one product of values below one Planck mass gives F = W / value, here at least 6 gravitino x Planck: too much, not too little"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["by hand", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12748"
+title = "A vacuum at rest with zero energy needs a sum of n above 3 over the fields with logarithmic metric, dilaton included, if only they break supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["arXiv:hep-th/0606273, equation 6.12, opened by the author of the report", "necessary, not sufficient", "one author, one code, unreviewed"]
+evidence = ["arXiv:hep-th/0606273", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12749"
+title = "With the sizes known today M1 reaches 2, M56 exactly 3, M60 3 without proton protection; M51 undecided away from P: none is shown above 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12748", "R12480", "R12605"]
+assumptions = ["not a proof that they cannot: a charged field that breaks by its own W is not counted", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12750"
+title = "A share of 58 per cent dilaton and 42 per cent segment has mean mass squared -0.54: the 58 per cent limit holds only for a partner with the simple metric"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12706", "R12741"]
+assumptions = ["corrects the reading of R12706 and R12707", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12751"
+title = "'Space that lasts' stays a gap of the law and does not choose among M1, M51, M56, M60"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12744", "R12745", "R12749"]
+assumptions = ["VERDICT, not a proof of impossibility", "reopen for a string with three independent sizes and our forces whole", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-share42.md", "agents/opus-5.5-high/scripts/core_share42.py", "agents/opus-5.5-high/data/core_share42.txt", "notes/e6-transposition-331.md"]

@@ -890,7 +890,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta, y con la pregunta más clara: hay un techo que las limita, pero no se conoce qué las sujeta. Con nuestras fuerzas enteras, M56 puede abrir una dirección, y M1, M51 y M60 un plano.",
-   "text": "Lo que era una frase puesta a mano, «dos grandes y seis no», se ha repartido. El dos sale de la mano del quark. Que las seis no pasen de unas cien longitudes de cuerda sale de que la cuerda interactúe poco y de lo que miden nuestras fuerzas. Entre una y cien longitudes, nada las limita. Queda sin causa conocida que se queden donde están. Se han buscado frenos en las cuatro cuerdas y no aparece ninguno con la supersimetría exacta; en M51, los dos términos que podían frenar valen cero exacto. En M56, si la supersimetría la rompe solo el dilatón, ninguna de sus 13 direcciones libres sale hacia fuera; pero esa manera de romperla está excluida con la métrica más simple. Hace falta otro ingrediente que ponga al menos el 42 % de la rotura."
+   "text": "Lo que era una frase puesta a mano, «dos grandes y seis no», se ha repartido. El dos sale de la mano del quark. Que las seis no pasen de unas cien longitudes de cuerda sale de que la cuerda interactúe poco y de lo que miden nuestras fuerzas. Entre una y cien longitudes, nada las limita. Queda sin causa conocida que se queden donde están. Se han buscado frenos en las cuatro cuerdas y no aparece ninguno con la supersimetría exacta; en M51, los dos términos que podían frenar valen cero exacto. En M56, si la supersimetría la rompe solo el dilatón, ninguna de sus 13 direcciones libres sale hacia fuera; pero esa manera de romperla está excluida con la métrica más simple. Hace falta otro ingrediente que complete la rotura, y no se ha encontrado en M56."
   },
   {
    "id": "leydilaton",
@@ -7010,9 +7010,11 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Qué hace que un mundo así dure?",
-   "cases": "ninguna cuerda guardada con un equilibrio demostrado; el dilatón pone como mucho el 58 % de la rotura",
+   "cases": "ninguna cuerda guardada con un equilibrio demostrado; el dilatón no puede solo; hay que juntar 3 partes, y M56 muestra 1,29",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-share42.md",
+    "R12740-R12751",
     "agents/opus-5.5-high/reports/core-trunk.md",
     "R12688",
     "agents/opus-5.5-high/reports/core-hidden.md",
@@ -7023,7 +7025,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta, y es lo primero que le falta a la ley: una cuerda con la supersimetría rota y un equilibrio que se demuestre estable.",
-   "text": "Hay que sujetar a la vez el dilatón, que fija la intensidad de las fuerzas, los tamaños escondidos y la energía del vacío. Una sola fuerza oculta que se hace fuerte empuja al dilatón hacia fuerzas cada vez más débiles. Dos podrían frenarse, pero en el punto de trabajo de M56 no cabe una segunda con la paridad que guarda al protón. Y el dilatón solo no vale con ninguna fuerza oculta si su métrica es la más simple: el vacío sería una cresta y no un valle. Otro campo tiene que poner al menos el 42 %, o hay que corregir esa métrica, y eso no se sabe calcular. El criterio general era conocido."
+   "text": "Hay que sujetar a la vez el dilatón, que fija la intensidad de las fuerzas, los tamaños escondidos y la energía del vacío. Una sola fuerza oculta que se hace fuerte empuja al dilatón hacia fuerzas cada vez más débiles. Dos podrían frenarse, pero en el punto de trabajo de M56 no cabe una segunda con la paridad que guarda al protón. Y el dilatón solo no vale con ninguna fuerza oculta si su métrica es la más simple: el vacío sería una cresta y no un valle. Hace falta juntar 3 partes: el dilatón pone 1, el tamaño de un plano hasta 1 y el de un segmento hasta 2. El segmento de M56 pone hoy el 0,6 % del total, y llegaría al 42 % con unas 9 veces la longitud de la cuerda, donde la cuenta ya no vale. Ninguna de las cuatro cuerdas miradas muestra lo que falta, así que esto no sirve para elegir entre ellas; tampoco es una prueba de imposibilidad. En marcha, sin conclusiones: si los tres planos que giran tienen algo que ver con las 3 partes."
   },
   {
    "id": "m56solodil",
@@ -7042,7 +7044,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Apartada: con la métrica más simple del dilatón no hay valle, sea cual sea la fuerza oculta.",
-   "text": "Aquí p es la parte de la rotura que pone el dilatón. Tiene que ser menor que 0,577. Era la hipótesis con la que el par de M56 se cerraba, y con la que ninguna de sus 13 direcciones libres salía hacia fuera. Esas cuentas son correctas, pero de una situación que no puede darse así. Se escapa quien corrija mucho la métrica, algo que en M56 no está calculado."
+   "text": "Aquí p es la parte de la rotura que pone el dilatón. Tiene que ser menor que 0,577 si lo acompaña un campo sencillo. Era la hipótesis con la que el par de M56 se cerraba, y con la que ninguna de sus 13 direcciones libres salía hacia fuera. Esas cuentas son correctas, pero de una situación que no puede darse así. Se escapa quien corrija mucho la métrica, algo que en M56 no está calculado."
   },
   {
    "id": "m56extremos",

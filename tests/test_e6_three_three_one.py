@@ -8956,3 +8956,15 @@ def test_r12560_r12690_stored_data_of_integration_76() -> None:
     assert whole == [("False", "False")] * 6
     assert "slope 7.6e+04, with a constant 4.0e+06 GeV" in hidden
     assert "12: '1e+01 to 8e+02 GeV'" in hidden  # R12709
+
+    # R12740 to R12750: the parts of the breaking; one segment has K = -2 ln(1 - r^2)
+    share = (data / "core_share42.txt").read_text()
+    sizes = re.findall(r"^\s+(\S+)\s+(\d\.\d{3})\s+\S+\s+(\S+) %$", share, re.M)
+    assert len(sizes) == 8
+    for size, _, part in sizes:
+        r = (float(size) - 1) / (float(size) + 1)
+        assert abs(100 * 2 * r * r / 3 - float(part)) < 0.1
+    cases = ((0.58, 0.42, 2, -0.54), (1 / 3, 2 / 3, 2, 0), (0.5, 0.5, 1, -1))
+    for dilaton, other, n, mean in cases:
+        assert abs(2 - 6 * (dilaton**2 + other**2 / n) - mean) < 0.01
+    assert "dilaton 1, values 0.29" in share and "missing 1.71" in share

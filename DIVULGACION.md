@@ -80,9 +80,17 @@ Si es negativo, no hay valle:
 1. p = 1, lo pone todo: 2 − 6 = −4. Se cae.
 2. p = 0,7: 2 − 6 × 0,49 = −0,94. Se cae.
 3. p = 0,5: 2 − 6 × 0,25 = +0,5. Puede sostenerse.
-4. El límite está en p = 0,58.
+4. El límite está en p = 0,58, si quien ayuda es un campo sencillo.
 
-Así que **otro campo tiene que poner al menos el 42 %**. No sabemos si M56 tiene uno que sirva.
+Así que **el dilatón no puede solo**. ¿Quién lo ayuda? Romper la supersimetría cuesta energía, y la gravedad resta exactamente 3 partes. Para que el espacio quede casi plano hay que juntar 3:
+
+1. el dilatón pone 1;
+2. el tamaño de un plano escondido entero pone hasta 1;
+3. el de una dirección en forma de segmento pone hasta 2.
+
+M56 tiene un segmento: 1 + 2 = 3. ¡Parece que sale! Pero ese 2 solo se alcanza con el segmento muy abierto. Hoy mide 1,2 veces la cuerda y pone el 0,6 % del total. Para llegar al 42 % tendría que medir unas 9 veces, y nuestra cuenta deja de valer en 1,5. Tampoco hemos encontrado otro campo de M56 obligado a ayudar.
+
+*Eso no demuestra que sea imposible.* En nuestras otras cuerdas tampoco lo hemos visto. Por eso lo contamos como un hueco de la ley, y no como un fallo de una cuerda.
 
 Esto nos corrige. En la entrada anterior hablábamos de un muelle que quizá cerraba la dirección de M56. Suponía p = 1. La cuenta estaba bien hecha, pero de una situación que no puede darse así. *Vale para la forma más simple del dilatón; hay correcciones que nadie sabe calcular aquí.*
 
@@ -121,7 +129,7 @@ El tamaño desaparece. Con el Higgs que tiene hoy M56 es aún peor: da la misma 
 
 *También nos corrige: decíamos que dos familias vivían «en los extremos». Es una en cada uno.*
 
-**Qué viene.** Buscar en M56 un campo que ponga el 42 % que falta. Y está en marcha, todavía sin resultado, la cuenta de si sus tres fuerzas pueden juntarse sin hacer trampa.
+**Qué viene.** El paso 3 gira tres planos escondidos. Si cada uno conservara su tamaño, pondrían 1 + 1 + 1 = 3, justo lo que pide la energía. ¿Es una pista o una casualidad? Se está mirando, y todavía no hay respuesta. También siguen en marcha la cuenta de si las tres fuerzas de M56 pueden juntarse sin hacer trampa y la de la fuerza que le sobra a M60.
 
 ## 30 de diciembre (décima entrada): por qué el quark solo cabe en cuatro dimensiones, y tres fuerzas que se juntaban con trampa
 

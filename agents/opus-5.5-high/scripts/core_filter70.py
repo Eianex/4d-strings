@@ -4,6 +4,7 @@ r"""CORE-61: the 70 strings one step below zero with three families, k_Y = 5/3 a
 build DIR        : hypercharges of the 70 stored shifts again (needs the compiled sixth_lattices_scan.cpp as DIR/scan) -> DIR/readings.json
 symmetries DIR   : every exact discrete symmetry of order 2 or 3 (asked also with a charge of W) that is equal for the three families and allows the masses -> DIR/sym{n}_{N}.npy, DIR/symmetries.json
 screen DIR       : filters 1, 2 by charges, 3 -> DIR/screen.json
+again DIR I N    : symmetries and screen together for one part of N (added when `lists` and `lost` were corrected, core-m1mark: a real doublet has no mass with itself)
 full DIR         : D = 0 of the whole group, then with the cubic F = 0 -> DIR/full.json
 detail DIR n NAME: orders of everything for one string and one protection, NAME like baryon_parity_alone; n = number of the reading, 81 = M56
 small DIR n NAME DEG TRIES LIMIT MOST LIGHT: sets with no F equation of one term up to DEG fields (selection rules) -> DIR/small_*.json
@@ -156,8 +157,8 @@ def echelon(X, p):
 
 
 def lists(M):
-    """(name, fields, partners) of every kind; one component of colour and weak force; (1,2) with 6Y = 0 against itself"""
-    from guarded_build_window import mirror
+    """(name, fields, partners) of every kind; one component of colour and weak force; (1,2) with 6Y = 0 against itself: there partner number i is the other component of field number i, and a doublet has no mass with itself"""
+    from guarded_build_window import mirror, partner
     from sixth_susy_parity import species
     P, out = M.P, []
     for nm, y, I, J in species(M):
@@ -167,8 +168,33 @@ def lists(M):
     D = np.flatnonzero((np.abs(P @ M.c.T) < .1).all(1) & (np.abs(6 * P @ M.Y) < .02) & (np.abs(P @ M.w[0]) > .5))
     if len(D):
         t = np.round(P[D] @ M.w[0])
-        out.append(("(1,2)", 0., D[t == 1], D[t == -1]))
+        J = {partner(M, j): int(j) for j in D[t == -1]}
+        assert sorted(J) == sorted(D[t == 1].tolist())
+        out.append((*REAL, D[t == 1], np.array([J[int(i)] for i in D[t == 1]])))
     return out
+
+
+REAL = "(1,2)", 0.
+
+
+def paired(A, p=2**31 - 1):
+    """most fields that a mass table A (True: allowed) antisymmetric under exchange can make heavy: rank of a random antisymmetric matrix modulo a prime"""
+    n, r = len(A), np.random.default_rng(0)
+    A = np.asarray(A, bool) & ~np.eye(n, dtype=bool)
+    assert (A == A.T).all()
+    X = np.triu(r.integers(1, p, (n, n)), 1) * np.triu(A, 1)
+    X = (X - X.T).astype(object) % p
+    k = 0
+    for c in range(n):
+        i = next((i for i in range(k, n) if X[i, c]), None)
+        if i is None:
+            continue
+        X[[k, i]] = X[[i, k]]
+        X[k] = X[k] * pow(int(X[k, c]), -1, p) % p
+        for j in range(k + 1, n):
+            X[j] = (X[j] - X[j, c] * X[k]) % p
+        k += 1
+    return k
 
 
 def search(M, N, R=None, cap=1 << 21):
@@ -212,7 +238,10 @@ def search(M, N, R=None, cap=1 << 21):
             np.add.at(want, (n, -hd % N), -1)
             ch = ch[(want == d).all(1) & (ch[:, a["Hu-"]] == hu[:, None]).any(1) & (ch[:, a["L+"]] == hd[:, None]).any(1)]
         else:
-            ch = ch[(d == 0).all(1)]
+            ok = (d == 0).all(1)
+            if (nm, y) == REAL:                                            # antisymmetric table: an even number in every hour that is its own opposite
+                ok &= (cnt(ch[:, I])[:, [q for q in range(N) if 2 * q % N == 0]] % 2 == 0).all(1)
+            ch = ch[ok]
         if not len(ch):
             return []
     ch, used = widen(ch, used, len(M.P) + 1)
@@ -333,17 +362,22 @@ ROUTES = {"parity and lepton parity": (("matter parity", 2), ("lepton parity", 2
           "matter parity alone": (("matter parity", 2),), "baryon parity alone": (("baryon parity", 2),), "baryon triality alone": (("baryon triality", 3),), "lepton parity alone": (("lepton parity", 2),)}
 
 
-def lost(v):
-    """extra pairs that no product of the fields on can make heavy, to all orders: {kind: (pairs, lost)}"""
+def lost(v, s):
+    """extra pairs that no product of the fields on can make heavy, to all orders: {kind: (pairs, lost)}.  s (Sym): a pair must also be neutral under the symmetries, which v.table, by charges alone, does not see"""
     out, P = {}, v.M.P
     for nm, y, I, J in lists(v.M):
         n = min(len(I), len(J))
         h = (nm, y) == ("(1,2)", 3.)
         if not n - h:
             continue
-        m = v.match(v.table(I, J))
+        if not hasattr(v, "tables"):
+            v.tables = {}
+        if (nm, y) not in v.tables:
+            v.tables[nm, y] = v.table(I, J)
+        A = v.tables[nm, y] & s.zero(np.asarray(I)[:, None], np.asarray(J)[None])
+        m = paired(A) if (nm, y) == REAL else v.match(A)
         k = max(n - m - h, 0)
-        f = .5 if (nm, y) == ("(1,2)", 0.) else 1
+        f = .5 if (nm, y) == REAL else 1
         out[f"{nm} {y:g}"] = ((n - h) * f, k * f)
     assert len(P)
     return out
@@ -441,13 +475,12 @@ def route(T, names, deep, most=20000):
         k["safe"] += 1
         best.append((-sum(len(v.kinds[i]) for i in v.i), len(best), s, j, v))
     best.sort(key=lambda t: t[:2])
-    res, memo = [], {}
+    res, memo = [], set()
     for _, _, s, j, v in best:
-        if id(v) not in memo:
-            if len(memo) == deep:
-                continue
-            memo[id(v)] = lost(v)
-        x = memo[id(v)]
+        if id(v) not in memo and len(memo) == deep:
+            continue
+        memo.add(id(v))
+        x = lost(v, s)
         res.append((sum(b for _, b in x.values()), s, j, v, x))
     res.sort(key=lambda t: t[0])
     k["safe, every extra pair can be heavy"] = sum(not r[0] for r in res)
@@ -473,6 +506,29 @@ def screen(D, only=None, deep=12):
         out.append(o)
         if only is None:
             json.dump(out, open(D / "screen.json", "w"))
+
+
+def again(D, part=0, parts=1, deep=12, only=""):
+    """`symmetries` and `screen` in one go for the readings part, part + parts, ...: numbers of every kind of protection and of the filters -> DIR/again_{part}.json"""
+    out, t0 = [], time.time()
+    for n, r in list(enumerate(json.load(open(D / "readings.json"))))[int(part)::int(parts)]:
+        if only and str(n) not in only.split(","):
+            continue
+        M = get(r)
+        M.top = {int(M.at["Hu-"][h]) for _, _, h in M.cubic(M.at["Q+"], M.at["u"], M.at["Hu-"])}
+        R, o = Rule(M), {"n": n, "small": r["small"], "tag": r["tag"], "routes": {}}
+        for N in (2, 3):
+            J = search(M, N, R)
+            np.save(D / f"sym{n}_{N}.npy", np.array([c for c, _ in J], np.int8))
+            np.save(D / f"sym{n}_{N}_names.npy", np.array([name(s, N) for _, s in J]))
+            o[f"names {N}"] = dict(Counter(name(s, N) for _, s in J))
+        T = Case(M, n, D)
+        for nm, g in ROUTES.items():
+            k, b = route(T, g, int(deep))
+            o["routes"][nm] = {"counts": dict(k), "best lost": b[0][0] if b else None}
+        out.append(o)
+        print(n, {k: {a: c for a, c in v["counts"].items() if c} for k, v in o["routes"].items() if any(v["counts"].values())}, round(time.time() - t0), "s", flush=True)
+        json.dump(out, open(D / f"again_{part}.json", "w"))
 
 
 def exact(M):
@@ -505,6 +561,8 @@ def fall(M, T, top, light):
         if not I or not len(J):
             continue
         L = np.array([[top + 1 if (x := T.least((a, int(b)))) is None else x for b in J] for a in I])
+        if (nm, y) == REAL:
+            np.fill_diagonal(L, top + 1)                                   # odd cycles of doublets are not excluded here: `lost` counts them
         i, j = linear_sum_assignment(L)
         n = sorted(L[i, j].tolist())
         out[nm, y] = n[::2] if (nm, y) == ("(1,2)", 0.) else n
@@ -725,6 +783,9 @@ def pairs_at(M, X, light, x=20., top=4, deep=16):
         if not I or not len(J):
             continue
         t = [[max(((sum(l[i] for i in m), len(m)) for z in T.coupled((a, int(b))).values() for m in z), default=None) for b in J] for a in I]
+        if (nm, y) == REAL:                                                # no doublet with itself; odd cycles are not excluded here: `lost` counts them
+            for a, r in enumerate(t):
+                r[a] = None
         C_, memo = np.full((len(I), len(J)), 1e3), {}
         for a, r in enumerate(t):
             for b, c in enumerate(r):
@@ -733,6 +794,8 @@ def pairs_at(M, X, light, x=20., top=4, deep=16):
         i, j = linear_sum_assignment(C_)
         if (C_[i, j] > 999).any():
             for a, b in zip(*np.nonzero(C_ > 999), strict=True):
+                if (nm, y) == REAL and a == b:
+                    continue
                 k = C.key(M.P[I[a]] + M.P[int(J[b])]) if hasattr(C, "key") else (a, b)
                 k = k, tuple(M.k[I[a]] + M.k[int(J[b])]), tuple(M.h[I[a]] + M.h[int(J[b])])
                 if k not in memo:
@@ -1097,7 +1160,7 @@ def bare(D, n, top=3):
             print("   D and cubic F", f"{e:.0e}", "forces left", k, "ours, and all on matter", acting(M, Z.G, K, gen), flush=True)
         else:
             print("   D and cubic F: violation", f"{e:.1e}")
-    print("   pairs, never heavy", lost(v), j)
+    print("   pairs, never heavy", lost(v, s), j)
     T = terms(M, sorted(i for q in v.i for i in v.kinds[q]), top)
     for hu in sorted(M.top):
         m, N = matter(M, s, T, hu), fall(M, T, top, hu)

@@ -1,12 +1,16 @@
-# ruff: noqa: E501, E741
+# ruff: noqa: B008, B023, E501, E741
 r"""CORE-77: does M60 = N(A7^2 D5^2) [8,6,9,24] (order-3 turn alone) replace M56?  (report core-charm60.md, R12260 to R12279)
 
 First: python core_third.py build (CORE_TMP = scratch folder), which writes strings.pkl.  Then, in this order:
   vacuum      the four-field coefficients of W (exponents, exact value 2.23526) and the stored points A = flatq_6, B = flatp_0 of core_third.json solved again with them, D = F = 0 refined in 70 digits
   charm       the terms of the second up quark: exact zeros (relabelling of the points; F = 0) and the 8-field coefficient of the Higgs mass term that gives the charm; Monte Carlo
   mix         charm / top through that term at A and at points with the same D = F = 0 where charm / top is chosen
-  matter      every term up to 8 values of up, down, lepton and H_u L couplings at A and B: those whose hidden invariants vanish in the vacuum are removed; sizes
-  halves      the particles of charge +-1/2, baryon number, their bindings
+  six         point A with the values B@2 off (Az): F through eight fields
+  charmz      charm at Az with computed coefficients, F still solved through eight fields (Azc)
+  line        charm / top fixed while the six-field F goes to zero; forces with the two lighter Higgs pairs
+  matter n    every term up to 6 values of the matter couplings at the point n, by hidden invariants
+  second n, masses n    bottom, tau, strange, muon that those terms allow for each choice of H_d; topneed: top coupling needed
+  halves n doublets|operators|singlets    particles of charge +-1/2, baryon number, proton bound; needs charm60 points copied as new{n}.pkl and `core_third.py full new{n}`
 Engine: free-field vertices of the order-3 turn on E6 = SU(3)^3; dZ_i = 3^(-1/2) sum_a exp(-i (w_a, w_(a+i), w_(a+2i)) X), unit norm.
 Sizes: a term with n fields weighs mu_n eta^(n-3) x (values), eta = g / 2 pi.
 """
@@ -21,6 +25,7 @@ import core_third as T
 import higher_couplings_mc as mc
 import mpmath as mp
 import numpy as np
+import scipy.integrate as si
 import scipy.optimize as so
 from asym_planes2_tensors import EPS, C
 from core_ratio56 import A0, Tree
@@ -326,6 +331,10 @@ class Case:
                 j = ix.get((e0, tuple(sorted((N.w[i][1], c) for i, c in m))))
                 if j is not None:
                     val[j] = v * np.prod([self.sg[N.w[i][1]] for i, _ in m])
+            if vector == "rows":                                         # the invariants as polynomials of the values
+                pos = [(ix.get((e0, tuple(sorted((N.w[i][1], c) for i, c in m)))), m) for _, m in l]
+                out[k] = [[(float(q[j] * np.prod([self.sg[N.w[i][1]] for i, _ in m])), m) for j, m in pos if j is not None and abs(q[j]) > 1e-9] for q in K], len(l)
+                continue
             r = K @ val / max(np.abs(K).max(), 1e-9) if len(K) else np.zeros(0)
             out[k] = (r.tolist() if vector else float(np.linalg.norm(r))), len(l)
         return out
@@ -346,7 +355,8 @@ def vacuum():
             w[len(p), tuple(round(float(abs(x)), 5) for x in p.values())] += 1
     print("pieces and weights of their integrals (one piece, 3^(-1/2)):", dict(w))
     t = next(t for t, _ in S.base if len(t) == 4)
-    print("one of them by Monte Carlo: %.4f +- %.4f" % S.t.mu([3 * N.w[i][1] + c for i, c in t]), "; closed form A0 / (2 pi sqrt 3) =", round(MU4, 5), "; core-third used", round(A0 / 2 / np.pi / 6**.5, 5), "for the top and 1 for the vacuum")
+    v, dv = S.t.mu([3 * N.w[i][1] + c for i, c in t])
+    print(f"one of them by Monte Carlo: {v:.4f} +- {dv:.4f}", "; closed form A0 / (2 pi sqrt 3) =", round(MU4, 5), "; core-third used", round(A0 / 2 / np.pi / 6**.5, 5), "for the top and 1 for the vacuum")
     for n in POINTS:
         X = S.stored(n)
         for x in (8, 12, 16):
@@ -445,7 +455,7 @@ def charm(samples=1000000):
             for k in set(range(8)) - {i, j}:
                 z["zero" if not orbit(S.t.pieces([f[x] for x in (i, j, k, *[x for x in range(8) if x not in (i, j, k)])]), 8) else "not decided"] += 1
         print(n, "| zero by relabelling in how many of the 168 choices of pictures:", dict(z), flush=True)
-    N, L, s = S.N, S.a["L"], int(float(samples))
+    L, s = S.a["L"], int(float(samples))
     cA = value(S, f, s, name="a8: H1@1 L@1 B@1 X@0 Psi@0 G''@0 phi T@2")
     f = [3 * i + c for i, c in S.close([(H[1], 0), (L[0], 2), S.f("B", 6, 1), S.f("X", 0, 0), S.f("Psi", 3, 0), S.f("G''", 1, 1), S.f("phi", 0, 0), S.f("T", 2, 2)], 2)]
     cB = value(S, f, s, name="b8: H1@0 L@2 B@1 X@0 Psi@0 G''@1 phi T@2")
@@ -484,13 +494,13 @@ def ratio(S, n, x=12):
 
 
 def mix(n, x=12):
-    """points with D = F = 0 to four fields where charm / top is 3.0e-3 and the top coupling 0.5 (chosen), from the stored one in small steps"""
+    """points with D = F = 0 to four fields where charm / top is 3.0e-3 (chosen), from the stored one in small steps"""
     S, x = Case(), int(x)
     X, r, phi, k = S.point(n, x), ratio(S, n, x), (S.N.find(28, 0), 0), MU4 * ETA(x)
     y0, r0, top = abs(X[phi]), abs(r(X)), lambda X: k * 2 * np.pi * ETA(x) * abs(X[phi])
     print(f"point {n}, 1/alpha {x}: charm / top {r0:.2e}, top {top(X):.2f}")
     X0 = dict(X)
-    for goal in ((3e-3, None), (3e-3, .5)):
+    for goal in ((3e-3, None),):
         X, ok = dict(X0), True
         for t in np.linspace(.1, 1, 10):
             g, sg = r0 * (goal[0] / r0)**t, np.sign(r(X0))
@@ -566,6 +576,173 @@ def yukawas(S, n, seed, top=6, x=12):
     h, L = u[:, 5].conj(), vh[5:].conj()                                 # the lightest pair is the Higgs pair, set massless by hand
     d = np.linalg.svd(M["~d d"])[2][6:].conj()
     return U @ h, np.einsum("ijk,aj,bk->iab", D, d, L), np.einsum("ijk,ai,bj->abk", E, L, L), L, s
+
+
+def halves(n, what="operators"):
+    """after `core_third.py full` at the point n (file new{n}.pkl): baryon number of the particles of charge +-1/2, their masses through one field E or G' of baryon number +-1, and the proton bound on that field"""
+    from a2cubed_5_proton import LIMIT
+    from scipy.optimize import linear_sum_assignment
+    S, X = Case(), None
+    N, P, a, X = S.N, S.P, S.a, S.point(n)
+    ok, b, left = T.baryon(N, [k for k, v in X.items() if abs(v) > .01])
+    print(n, "baryon number exact", ok, "; commuting charges left", left)
+    W, best, bar = T.Weigh(N, X, 12 if what == "operators" else 18), {}, np.round(P @ b, 3) + 0.
+    E = [(j, k) for q, j in N.w if q in (16, 21) for k in range(3)]
+    zero = lambda *t: abs(sum(bar[i] for i, _ in t)) < .01                # noqa: E731
+    B0 = pickle.load(open(T.TMP / f"full_new{n}.pkl", "rb"))[1]
+    for k, m in enumerate(N.ms):
+        i = m["mem"]
+        if tuple(m["lab"][0]) == (0, 0) and (m["Y"] % 6 == 0) == (tuple(m["lab"][1]) == (1,)) and any(bar[i]):
+            print("   half charge: field", k, "class", m["cl"], m["lab"], "6Y", m["Y"], "components", len(i), "baryon number", sorted({float(bar[j]) for j in i}))
+    for nm in ("Q Q Q L", "u u d e") if what == "operators" else ():
+        for t in itertools.product(*(sorted(set(a[k])) for k in nm.split()), E):
+            for c in itertools.product(range(3), repeat=4):
+                if zero(*zip(t[:4], c, strict=True), t[4]) and (z := W(*zip(t[:4], c, strict=True), t[4])) and (nm not in best or T.scale(z, 12.) > T.scale(best[nm], 12.)):
+                    best[nm] = z
+    print("   largest terms that change baryon number by one, each with one E or G': u d d", B0.get("u d d E"), best, "; Q d L", B0.get("Q d L"))
+    for nm, y, _, A, B in T.kinds(N.s, N.r, np.zeros(len(P), int)):
+        if (nm, y) not in (("(1,2)", 0.), ("(1,1)", 3.)) or what != {"(1,2)": "doublets", "(1,1)": "singlets"}[nm]:
+            continue
+        U, V = ([(i, k) for i in f if bar[i] for k in range(3)] for f in (A, B))      # baryon number 0: they pair among themselves
+        size = lambda z: -np.log(T.scale(z, 12.) / 1e18)                 # noqa: E731
+        d = [[None if p == q or not zero(p, q) else W(p, q) for q in V] for p in U]
+        e = [[None if p == q else max((z for h in E if zero(p, q, h) and (z := W(p, q, h))), key=lambda z: T.scale(z, 12.), default=None) for q in V] for p in U]
+        c = np.array([[min(60 if x is None else size(x), 60 if z is None else size(z) + 16) for x, z in zip(p, q, strict=True)] for p, q in zip(d, e, strict=True)])
+        i, j = linear_sum_assignment(c)
+        thr = [e[p][q] for p, q in zip(i, j, strict=True) if d[p][q] is None and e[p][q]]
+        print("  ", nm, y, "pairs counted twice" if nm == "(1,2)" else "", "without E", sum(d[p][q] is not None for p, q in zip(i, j, strict=True)), "; through E", thr, "; none", sum(d[p][q] is None and e[p][q] is None for p, q in zip(i, j, strict=True)))
+        for ms, x in ((1e10, 8.), (1e11, 12.), (1e12, 16.)):
+            g = (4 * np.pi / x)**.5
+            w = lambda z, g=g: g * (.317 * g)**z[0] * z[1]               # noqa: E731
+            top = LIMIT * ms**2 / (w(B0["Q d L"]) * w(B0["u d d E"]) * .317 * g)
+            print(f"      m_S {ms:.0e}, 1/alpha {x:.0f}: E below {top * 1.94e17:.0e} GeV; masses through E below", [f"{T.scale((z[0] + 1, z[1] * top), x):.0e}" for z in thr],
+                  "; four-particle terms, size x (loop 1/16 pi^2) / (string scale x m_S) over the limit:", {k: f"{w(z) * .317 * g * top / 16 / np.pi**2 / 1.94e17 / ms / LIMIT:.0e}" for k, z in best.items()}, flush=True)
+
+
+def second(n, draws=2, top=6, x=12):
+    """bottom, strange, down and tau, muon, electron couplings when H_d is each one of the four light doublets"""
+    S = Case()
+    for seed in range(int(draws)):
+        U, D, E, L, _ = yukawas(S, n, seed, int(top), int(x))
+        print(n, "draw", seed, "charm/top", np.round(np.divide(*np.linalg.svd(U)[1][[1, 0]]), 5))
+        for i in range(4):
+            v, keep = np.eye(4)[i], np.eye(4)[[j for j in range(4) if j != i]]
+            w = [f"{'LMN'[z // 3]}@{z % 3}" for z in np.flatnonzero(np.abs(L[i]) > .3)]
+            print("   H_d =", w, "down", [f"{z:.0e}" for z in np.linalg.svd(D @ v)[1]], "lepton", [f"{z:.0e}" for z in np.linalg.svd(np.einsum("abk,b,ca->ck", E, v, keep))[1]])
+        rng = np.random.default_rng(seed)
+
+        def low(v, D=D, E=E):
+            v = (v[:4] + 1j * v[4:]) / np.linalg.norm(v)
+            keep = np.linalg.svd(v.conj()[None])[2][1:]
+            return max(np.linalg.svd(D @ v)[1][0], np.linalg.svd(np.einsum("abk,b,ca->ck", E, v, keep.conj()))[1][0])
+        m = min(so.minimize(low, rng.normal(size=8), method="Nelder-Mead", options={"maxiter": 4000, "fatol": 1e-9}).fun for _ in range(12))
+        print(f"   smallest possible value of max(bottom, tau) over every H_d: {m:.1e}; observed tau {WANT[2]:.1e} (tan beta = 1)", flush=True)
+
+
+def topneed():
+    """one loop: top coupling at 1e17 GeV that gives the observed one, Standard Model below m_S, supersymmetric with the known particles above"""
+    b = {"sm": ((4.1, -19 / 6, -7), (4.5, .85, 2.25, 8)), "ss": ((6.6, 1, -3), (6, 13 / 15, 3, 16 / 3))}
+
+    def run(k, y, a, z):
+        (c, h) = b[k]
+        f = lambda t, y: np.r_[np.array(c) * y[:3]**3, y[3] * (h[0] * y[3]**2 - np.array(h[1:]) @ y[:3]**2)] / 16 / np.pi**2     # noqa: E731
+        return si.solve_ivp(f, (np.log(a), np.log(z)), y, rtol=1e-8).y[:, -1]
+    for ms in (1e10, 1e11, 1e12):
+        y, out = run("sm", [.4626, .648, 1.166, .934], 173., ms), {}
+        for tb in (.7, .8, 1., 1.5):
+            out[tb] = round(float(run("ss", np.r_[y[:3], y[3] / np.sin(np.arctan(tb))], ms, 1e17)[3]), 2)
+        print(f"m_S {ms:.0e}: top coupling needed at 1e17 GeV, by tan beta:", out)
+    print("computed:", {x: round(2 * np.pi * MU4 * ETA(x)**2 * 2.499, 2) for x in (8, 12, 16)}, "(values of point A at 1/alpha 12)")
+
+
+def flatness(S, Y, k):
+    """flat directions of the neutral fields: null space of the mass matrix, and its pseudo-inverse"""
+    n, M = len(S.N.w), np.zeros((3 * len(S.N.w),) * 2)
+    for t, c in S.base:
+        for x, y in itertools.permutations(range(len(t)), 2):
+            M[3 * t[x][0] + t[x][1], 3 * t[y][0] + t[y][1]] += round(c) * (k if len(t) == 4 else 1) * np.prod([Y.get(f, 0.) for z, f in enumerate(t) if z not in (x, y)])
+    u, s, _ = np.linalg.svd(M)
+    assert (s[s > 1e-7]).min() > 1e-3
+    return np.linalg.norm(u[:, s < 1e-7].reshape(n, 3, -1), axis=2), np.linalg.pinv(M, rcond=1e-7)
+
+
+def six(x=12, top=7):
+    """point A with the values B@2 off: every F term with 5 to `top` values, and whether it touches a flat direction; then again with the fields that the solution turns on"""
+    S, x = Case(), int(x)
+    N, k = S.N, MU4 * ETA(x)
+    X = {f: v for f, v in S.point("A", x).items() if not (N.w[f[0]][0] == 4 and f[1] == 2)}
+    Y, e0, e1, mv = S.solve(X, k)
+    Y = {f: v for f, v in Y.items() if abs(v) > 1e-9}
+    pickle.dump(Y, open(T.TMP / f"charm60_Az_{x}.pkl", "wb"))
+    print(f"point Az: {len(Y)} values, error {e0:.1e} -> {e1:.0e}, moved {mv:.2f}; H_u L {np.linalg.svd(S.quad(Y, S.a['Hu'], S.a['L']))[1].round(3)}; free generators {T.unbroken(N, Y)[0]}; 70 digits", S.refine(Y))
+    K, Mi = flatness(S, Y, k)
+
+    def terms(Z, deg, only=False):
+        o = {}
+        for i, c in itertools.product(range(len(N.w)), range(3)):
+            e = [(N.w[i][1], c)]
+            if (not only or K[i, c] > 1e-6) and (m := S.monomials(Z, e, deg, 1e-6)):
+                v = [np.inf if r is None else np.abs(r).max(initial=0) for r, _ in S.invariants(Z, e, m, True).values()]
+                if max(v) > 1e-12:
+                    o[i, c] = max(v)
+        return o
+    Z = dict(Y)
+    for deg in range(5, int(top) + 1):
+        o = terms(Y, deg)
+        print(deg, "values: on flat directions", [N.label(f) for f in o if K[f] > 1e-6], "; on massive fields", [N.label(f) for f in o if K[f] <= 1e-6], flush=True)
+        for i, c in o:
+            for p in np.flatnonzero(np.abs(Mi[:, 3 * i + c]) > 1e-9):
+                Z.setdefault((p // 3, p % 3), .01)
+    new = [f for f in Z if f not in Y]
+    bad = [t for t, _ in S.base for z in range(len(t)) if K[t[z]] > 1e-6 and all(f in Z for f in t[:z] + t[z + 1:]) and any(f in new for f in t[:z] + t[z + 1:])]
+    print("fields turned on by those terms", [N.label(f) for f in new], "; three- and four-field terms of them on flat directions:", len(bad), "; terms on flat directions with them:", {d: len(terms(Z, d, True)) for d in range(5, int(top) + 1)}, flush=True)
+
+
+def charmz(x=12, samples=400000):
+    """point Az: the charm through H1@1 - L17@0 (8 fields) and Q@0 u@0 H0@0 (7 fields); both coefficients by Monte Carlo, and a point with B@2 off and charm / top = 3.0e-3 (chosen): Azc"""
+    S, x = Case(), int(x)
+    N, a, X, e, k = S.N, S.a, S.point("Az", x), ETA(x), MU4 * ETA(x)
+    H, L, Q, u = a["Hu"], a["L"], a["Q"][0], a["u"][0]
+    val = lambda X, l: sum(c * np.prod([X.get(f, 0.) for f in m]) for c, m in l)      # noqa: E731
+    l = signed(S, X, ((H[1], 1), (L[2], 0)), 6, ((4, 1), (13, 1), (23, 0), (27, 1), (28, 0), (33, 0)))
+    q = signed(S, X, ((Q, 0), (u, 0), (H[0], 0)), 4, ((3, 1), (4, 1), (4, 1), (28, 0)))
+    for name, ext, t, n in (("7 fields, Q@0 u@0 H0@0 A@1 B@1 B@1 phi", [(Q, 0), (u, 0), (H[0], 0)], q[0][1], 3), ("8 fields, H1@1 N@0 B@1 X@1 Psi@0 G''@1 phi T@0", [(H[1], 1), (L[2], 0)], l[0][1], 2)):
+        value(S, [3 * i + c for i, c in S.close(ext + [(N.w[i][1], c) for i, c in t], n)], int(float(samples)), name=name)
+    r = lambda X: MU4**8 / 9 * e**8 * val(X, l) * val(X, q) / (S.quad(X, H, L)[0, 6] * X[N.find(28, 0), 0])       # noqa: E731
+    r0, Y = r(X), dict(X)
+    print(f"charm / top at Az {r0:.1e}")
+    for t in np.linspace(.1, 1, 10):
+        Y, _, err, _ = S.solve(Y, k, lambda Y, t=t: [1e2 * (r(Y) - r0 - t * (np.sign(r0) * 3e-3 - r0))])
+    print(f"point Azc: error {err:.0e}, charm / top {r(Y):.2e}, top {k * 2 * np.pi * e * Y[N.find(28, 0), 0]:.2f}, moved {np.sqrt(sum((Y[f] - X[f])**2 for f in X)):.2f}, largest size X {max(v * v for v in Y.values()):.1f}, H_u L {np.linalg.svd(S.quad(Y, H, L))[1].round(3)}, ~d d least {np.linalg.svd(S.quad(Y, a['~d'], a['d']))[1][5]:.2f}, free generators {T.unbroken(N, Y)[0]}")
+    K = flatness(S, Y, k)[0]
+    for deg in (5, 6, 7):
+        print("  ", deg, "values, flat directions touched by F:", sum(K[i, c] > 1e-6 and any(z is None or np.abs(z).max(initial=0) > 1e-12 for z, _ in S.invariants(Y, [(j, c)], m, True).values()) for i, (_, j) in enumerate(N.w) for c in range(3) if K[i, c] > 1e-6 and (m := S.monomials(Y, [(j, c)], deg, 1e-6))), flush=True)
+    pickle.dump(Y, open(T.TMP / f"charm60_Azc_{x}.pkl", "wb"))
+
+
+def line(x=12):
+    """charm / top kept at 3.0e-3 and D = F = 0 (to four fields) while the values B@2, and with them the six-field F, go to zero: mass of the lighter Higgs pairs; forces with two such pairs"""
+    import core_m56 as M
+    S, x = Case(), int(x)
+    N, k, r, X = S.N, MU4 * ETA(x), ratio(S, "A", x), S.point("Ac", x)
+    polys, b = [], [f for f in X if N.w[f[0]][0] == 4 and f[1] == 2]
+    for q, j in N.w:
+        if q in (3, 4):
+            m = S.monomials(X, [(j, 0)], 5, 0.)
+            polys += [p for rows, _ in S.invariants(X, [(j, 0)], m, "rows").values() for p in rows]
+    F6 = lambda Y: max(abs(sum(c * np.prod([Y.get(f, 0.) for f in m]) for c, m in p)) for p in polys)      # noqa: E731
+    sg, n0, Y = np.sign(r(X)), np.sqrt(sum(X[f]**2 for f in b)), dict(X)
+    print(f"{len(polys)} invariants of six fields; at charm / top {r(X):.1e}: size of B@2 {n0:.3f}, largest invariant {F6(X):.1e}")
+    for t in (.5, .2, .1, .05, .02, .01):
+        Y, _, e, _ = S.solve(Y, k, lambda Y, t=t: [1e2 * (r(Y) - sg * 3e-3), np.sqrt(sum(Y[f]**2 for f in b) + 1e-30) - t * n0])
+        h = np.linalg.svd(S.quad(Y, S.a["Hu"], S.a["L"]))[1]
+        print(f"   B@2 {t * n0:.4f}: error {e:.0e}, charm / top {r(Y):.1e}, largest six-field invariant {F6(Y):.1e}, H_u L masses {h.round(5)}", flush=True)
+    q0 = pickle.load(open(T.TMP / "full_newA.pkl", "rb"))[0]
+    for ms in (1e10, 1e11, 1e12):
+        o = {}
+        for mh in (1e11, 1e12, 1e13, 1e15):
+            o[f"{mh:.0e}"] = min((round(M.forces([(nm, y, 0, [(None, None) if z is None else (z[0], min(T.scale(z, a), mh) if (nm, y) == ("(1,2)", 3.) and i >= len(v) - 3 else T.scale(z, a)) for i, z in enumerate(v[:-1] if (nm, y) == ("(1,2)", 3.) else v)]) for nm, y, v in q0], 5 / 3, ms, a), 2), float(a)) for a in np.arange(4, 30, 1.))
+        print(f"   m_S {ms:.0e}: (miss, 1/alpha) with two Higgs pairs at", o, flush=True)
 
 
 WANT = np.array([.606e-2, 1.29e-4, .9639e-2, 5.6745e-4]) * 2**.5              # bottom, strange, tau, muon couplings at 1e16 GeV, Standard Model alone (arXiv:2510.01312, table 1, through core_ratio56), divided by cos beta with tan beta = 1

@@ -2,6 +2,14 @@
 
 **Before explaining research to the owner, read [ESTILO-EXPLICACIONES.md](ESTILO-EXPLICACIONES.md)** (style chosen by the owner, 2026-12-22).
 
+## ALLOCATION OF THE PLACES (owner's order, 30 Dec 2026, 21:18 UTC, in Astra's thread, words verified there; permanent until the owner changes it)
+The owner asked Astra to make this line stop drifting to niche work nobody asked for, for good, and to work as he and Astra direct. The split below is Astra's, written at the owner's request.
+1. AT LEAST TWO of the four places work ALWAYS on the foundation 26 -> 10 -> 4: (a) which observable physical property demands a GENUINE order three (a group of order a power of two is not the same as involutions whose product already has order three); (b) a common origin of the two 3 + 1 (planes; colour and lepton), the two translations and the energy per vibration, from the 24, with a physical consequence that survives a change of model or of presentation. Coordinate with Astra: she does the extension 6 / 12 / 24.
+2. AT MOST ONE place on M1 or any other particular candidate: the test that decides most. No loosening of tolerances to save a point, no chains of adjustments, no scans without a general or decisive consequence.
+3. ONE place checks: faulty programs first, then independent review of the central results. When free, it goes to the foundation.
+4. BEFORE each assignment and each relay write: which link of the law it decides; what is imposed; what is deduced; which result justifies going on or closing. Check the split at every relay and correct it at once. An integration takes the place of the check or of the candidate, never of the two foundation places.
+Scientific independence stays: say objections, force no conclusion. The fifth place is only for Astra's requests.
+
 ## FOCUS ON 4D (owner's order, 28 Dec 2026, 23:30 UTC, written in Astra's thread and verified there; permanent, both threads and both models)
 
 All active effort goes to building a four-dimensional string theory that describes our universe.

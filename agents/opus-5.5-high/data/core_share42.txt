@@ -1,0 +1,50 @@
+Outputs of core_share42.py (report core-share42.md).
+== sizes
+part of a size, of 3: n
+   two fields of a pair | part of 3 if W is constant in the fields: a*c + b*d
+   one plane, two of its fields | part of 3 if W is constant in the fields: a*c + b*d
+one direction, T = size: n = [2] | plane, T = size^2: n = [1]
+size of the segment (string units) | value r = (R - 1) / (R + 1) | X of each field | its part of the total, 2 r^2 / 3
+         1.2  0.091     2.0    0.6 %
+         1.5  0.200     9.5    2.7 %
+           2  0.333    26.4    7.4 %
+           5  0.667   105.5   29.6 %
+         8.8  0.796   150.4   42.2 %
+          20  0.905   194.3   54.6 %
+         100  0.980   228.1   64.1 %
+       1e+06  1.000   237.4   66.7 %
+missing part 0.4226: r = 0.796, size 8.81, X = 151 for each field
+mean mass^2 = 2 - 6 (p_S^2 + p_T^2 / n):
+   dilaton 58, segment 42 -0.536
+   dilaton 1/3, segment 2/3 0.0
+   dilaton 2/3, one plane 1/3 -1.333
+   dilaton and one plane, half and half (the best) -1.0
+   dilaton 1/3, two planes 1/3 each 0.0
+   dilaton 1/4, three planes 1/4 each 0.5
+== even
+V at the point 0 | V' = 0 gives c = [2*e**2] so W = (1 + e w)^2
+with that W the energy at every size and phase: 0
+W constant in the fields, dilaton + pair: energy 2/((r - 1)*(r + 1)) (falls as the pair grows)
+== point
+stored terms 39 | with every field on: 0 so W = 0 there
+sum of X 69.4, inside the directions without mass 69.4 | parts of 3 with a constant W: dilaton 1, values 0.29, the pair alone 0.033, missing 1.71 | share of the values 9.7 %, of the pair 1.1 % | field of a simple metric for 42.3 %: value 1.13 Planck, X = 301
+F equations with terms at the point: {4: 2, 75: 7, 105: 2, 120: 2, 186: 3, 197: 2, 208: 2, 260: 2, 261: 2}
+least set with D = 0: {27: 3.0, 46: 3.0, 74: 1.0, 103: 3.0, 106: 4.0, 110: 3.0, 216: 1.0, 266: 3.0, 267: 3.0, 309: 3.0} | stored terms with one field off or none: [] | pairs joined by a root (none: D = 0 of the whole group): []
+28 values | products of W to eight fields with every field on, not found zero: 14
+    (46, 103, 165, 194, 263, 267, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (46, 103, 165, 195, 262, 268, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (46, 103, 164, 195, 263, 267, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (46, 103, 164, 194, 262, 267, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (103, 106, 164, 217, 248, 257, 266) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (103, 106, 165, 216, 248, 257, 266) rough size as a gravitino mass 3e+13 GeV, F over (gravitino x Planck) at least 6
+    (74, 103, 106, 164, 217, 257, 287) rough size as a gravitino mass 1e+13 GeV, F over (gravitino x Planck) at least 6
+    (46, 103, 164, 194, 263, 268, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (46, 103, 110, 194, 263, 287, 289) rough size as a gravitino mass 1e+13 GeV, F over (gravitino x Planck) at least 6
+    (74, 103, 106, 165, 216, 257, 287) rough size as a gravitino mass 2e+13 GeV, F over (gravitino x Planck) at least 6
+    (27, 46, 110, 121, 203, 266, 268, 309) rough size as a gravitino mass 7e+13 GeV, F over (gravitino x Planck) at least 6
+    (27, 46, 110, 121, 202, 266, 267, 309) rough size as a gravitino mass 7e+13 GeV, F over (gravitino x Planck) at least 6
+    (27, 103, 106, 110, 128, 203, 266, 309) rough size as a gravitino mass 6e+13 GeV, F over (gravitino x Planck) at least 6
+    (27, 103, 106, 110, 129, 202, 266, 309) rough size as a gravitino mass 6e+13 GeV, F over (gravitino x Planck) at least 6
+   fields that are off with a product of on fields, to eight fields: {4: [6, 6], 25: [8, 8], 75: [4, 4, 6, 6, 6, 6, 6, 8, 8, 8, 8, 8, 8, 8], 105: [4, 4, 7, 7, 7, 7, 7, 8, 8], 120: [4, 4, 8, 8, 8, 8], 166: [7, 7, 7, 7, 7, 7, 7], 167: [7, 7, 7, 7, 7], 186: [3, 3, 3, 7, 7, 7, 7], 190: [7], 191: [7], 197: [4, 4, 8, 8, 8, 8], 208: [3, 3, 7, 7, 7, 7], 260: [4, 4, 7, 7, 8, 8], 261: [4, 4, 7, 7, 7, 8, 8], 264: [7, 7], 283: [7, 7], 288: [7, 7]}
+ten values | products of W to eight fields with every field on, not found zero: 0
+   fields that are off with a product of on fields, to eight fields: {}

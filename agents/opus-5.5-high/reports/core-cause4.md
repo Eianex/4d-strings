@@ -2,6 +2,8 @@
 
 # core-cause4: ¿puede una fuerza preferir cuatro dimensiones grandes?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13560 a R13569; un autor. Repetido entero, misma salida. Alcance: solo cuerdas cerradas débiles con la intensidad libre.
+
 ## Una página para el propietario
 
 **La idea de Yin (julio de 2026).** Una fuerza como el color deja energía en el vacío. Esa energía depende del tamaño de las direcciones, así que puede empujarlas.

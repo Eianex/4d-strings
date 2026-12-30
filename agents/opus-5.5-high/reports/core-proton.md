@@ -4,6 +4,8 @@
 
 # core-proton: una sola vara para el protón
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13420 a R13428; un autor. Un test rehace los suelos con los acoplos guardados; las listas de productos no se han repetido. **CORRECCIÓN:** el orden de trabajo ya no empieza por M62, cuyo punto cae con siete campos (R13442); es M1, M56, M62, M61, provisional.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13420 a R13428, solo propuestas. Un autor, sin revisar. Programa: [core_proton.py](../scripts/core_proton.py). Datos: [core_proton.json](../data/core_proton.json); tabla completa: [core_proton.txt](../data/core_proton.txt).
 
 ## 1. Una página para el propietario

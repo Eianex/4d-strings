@@ -2,6 +2,8 @@
 
 # core-lowmass: ¿por qué pesa tan poco el protón?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13520 a R13530; un autor. Repetido entero, misma salida. **PRECISIÓN a la sección 8:** el cociente 3 · 10⁴ de Yin sale de un prefactor puesto a mano, y ese mundo tiene 3 dimensiones a gran distancia (`core-cause4`, R13562). R13528 se ha ampliado: en 3 dimensiones hay piones ligeros también con pocas especies (R13548).
+
 ## Una página para el propietario
 
 **La idea.** Pongo una fuerza de color débil en la longitud de la cuerda. Me alejo y miro cuándo se hace fuerte. Ahí se forman los cuerpos, y su peso es *uno dividido por esa distancia*. Lejos quiere decir ligero.

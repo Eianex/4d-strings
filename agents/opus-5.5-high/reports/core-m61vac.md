@@ -4,6 +4,8 @@
 
 # core-m61vac: el vacío de M61 con cinco y seis campos
 
+> **Nota del 30 de diciembre de 2026, integración 83.** **CORRECCIÓN a R13366:** en el punto de 38 valores el protón pide 1,8 a 4,4 · 10⁷ GeV, y cabe bajo el Higgs (R13423). Siguen sin masa dos parejas.
+
 > **Nota del 30 de diciembre de 2026, integración 82.** Registrado como R13360 a R13366; un autor. Repetidos `check` y `forces`, misma salida; un test aparte rehace la razón +2. No repetidas las integrales.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13360 a R13366, solo propuestas. Un autor, sin revisar. M61 = 7FC8358B7819, M1 = 551D40AD725A. Programa: [core_m61vac.py](../scripts/core_m61vac.py). Datos: [core_m61vac.json](../data/core_m61vac.json), [core_m61vac.txt](../data/core_m61vac.txt).

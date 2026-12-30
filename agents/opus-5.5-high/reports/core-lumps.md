@@ -2,6 +2,8 @@
 
 # core-lumps: ¿se ata un montón de muchas piezas ligeras en 5 o más dimensiones?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13480 a R13490; un autor. Repetido entero, misma salida. **CORRECCIONES** de `core-review4`: con los dos signos fermiones ligeros, la cota se dobla (R13542); en R13487 el mínimo está cerca de 4 · 10¹² piezas, no de 10⁷; la frase permitida es la de R13549, no la de átomos.
+
 ## Una página para el propietario
 
 **La pregunta.** Dos piezas ligeras no se atan en cinco dimensiones. ¿Y un millón? ¿Y tantas como tiene una montaña?

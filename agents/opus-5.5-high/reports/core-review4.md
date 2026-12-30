@@ -2,6 +2,8 @@
 
 # core-review4: ¿es sólida la segunda ruta al 4?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13540 a R13549. Los dos programas repetidos, misma salida. Es una revisión del mismo modelo que las cuentas; falta una de fuera.
+
 ## Una página para el propietario
 
 **Paso 1. Cinco dimensiones o más: el tirón se gasta.** Hice mi propia prueba antes de leer la suya, por otro camino. Las dos coinciden: con piezas que se excluyen, como los electrones, ningún número de ellas forma un cuerpo.

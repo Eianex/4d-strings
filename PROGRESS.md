@@ -4,7 +4,74 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimoctava entrada) · Corrección: los átomos ligeros no eligen el 4; lo elige el protón, que es ligero sin que sus quarks lo sean. Y el equilibrio de M62 cae: M1 vuelve a ir delante
+
+**1. Lo primero, la corrección (R13460, R13463, R13526 a R13528, R13548).** La entrada anterior decía: fuerza débil en la cuerda y átomos ligeros dan 4 dimensiones. **Lo retiramos.** La mitad se mantiene: con 5 o más no hay átomos ligeros. La otra mitad es falsa. Con 2 y 3 dimensiones también puede haber cuerpos ligeros, si las piezas lo son. Habíamos mirado dos piezas que se atraen y nada más; con cargas muy ligeras, el vacío responde y tapa la fuerza.
+
+El hecho que sí distingue es otro: **el protón pesa muy poco comparado con la cuerda, y casi nada de su peso viene de sus quarks**, un 9 %. La frase que podemos defender es esta:
+
+> Con fuerzas débiles en la cuerda, a partir de cinco dimensiones el tirón se gasta y las piezas ligeras que se excluyen no se atan. En dos y tres, un cuerpo solo es ligero si lo son sus piezas. El protón es ligero y casi nada de su peso viene de sus quarks. Con nuestros seis quarks, eso solo encaja en cuatro.
+
+*Es una selección: un hecho observado elige el 4, no lo explica.* Necesita los seis quarks. Con unos 17 en 2 dimensiones, o unos 22 en 3, saldría un protón como el nuestro y el argumento fallaría. La revisión la ha hecho el mismo modelo que las cuentas; falta una de fuera.
+
+**2. Lo que sí se deduce: un color débil da cuerpos ligeros solo en 4 (R13520 a R13525).** Ponemos una fuerza de color 50 veces menor que lo que cuesta encerrar una partícula, y nos alejamos. Donde lo iguala se forman los cuerpos. Cuanto más lejos, más ligeros.
+
+| dimensiones | cada vez que la distancia se multiplica por 10 | dónde se hace fuerte | cuerpo más ligero |
+|---:|---|---|---|
+| 3 | la fuerza relativa × 10 | casi enseguida | unas 0,3 veces la cuerda |
+| **4** | **el 50 baja 2,6: 50; 47,4; 44,8…** | **tras unos 19 pasos** | **unas 10¹⁹ veces más ligero que la cuerda** |
+| 5 | la fuerza relativa ÷ 10 | nunca | ninguno por el color |
+| 6 | la fuerza relativa ÷ 100 | nunca | ninguno por el color |
+
+*Un lazo; lejos de 4 es una estimación. Se conoce desde los años setenta.* No sale de aquí la masa del electrón, ni por qué el número es 50.
+
+**3. De 5 a 7 dimensiones, con cualquier número de piezas (R13480 a R13490, R13540 a R13549).** Antes solo cubríamos unas 100. Ahora, ningún montón de piezas ligeras se ata por la fuerza eléctrica, sean cuantas sean. Las condiciones van escritas: las piezas de los dos signos se excluyen, como los electrones; su carga está repartida en una esfera; y no contamos el magnetismo.
+
+| dimensiones | fuerza máxima cubierta, con tres familias | la nuestra |
+|---:|---:|---:|
+| 5 | 0,061 | 0,040 |
+| 6 | 0,055 | 0,040 |
+| 7 | 0,042 | 0,040 |
+
+De 8 a 10 solo hay una estimación. *Lo primero que falla:* las partículas cargadas que no se excluyen. Con las dos cargas ligeras podrían juntarse a partir de unos 4 · 10¹² piezas en 5 dimensiones; escribimos 10⁷, y era un error de una constante.
+
+**Un mecanismo publicado para causar el 4 no nos sirve (R13560 a R13569).** En él una fuerza empuja hacia 4 dimensiones grandes. En nuestras cuerdas cerradas y débiles la intensidad común es también un campo, y se escapa antes de empujar nada. El 4 sigue siendo una selección.
+
+**4. Los modelos: M62 cae y M1 vuelve delante (R13440 a R13449, R13300 a R13309).**
+
+- **M62.** Con seis campos hacían falta dos números opuestos, y lo son: −0,137 y +0,131. Con siete aparecen cinco ecuaciones con un solo empujón, y ninguno de los cinco es cero. El punto guardado no es un equilibrio. Se arregla apagando un campo y encendiendo un poco otros dos, con nuestras 12 fuerzas y sin ningún número sorteado. Pero entonces una pareja parecida a la del Higgs se queda sin masa y las tres fuerzas no se juntan.
+- **M1.** El punto antiguo aguanta nueve campos y **cae con diez**: un número que tendría que ser cero vale −0,22 ± 0,02. *Es un cálculo por muestreo, un indicio fuerte y no una demostración.* El empujón es pequeño, de una diezmilésima. Los otros dos puntos, P1 y P2, aguantan los ocho campos que hemos resuelto, con 28 de 101 números sorteados. El mismo número de diez campos también les llega, de 200 a 1100 veces más flojo. *Menor no es cero.*
+
+Caen puntos, no cuerdas. **Decisión, provisional: trabajamos con M1, y detrás M56, M62 y M61.** M62 pasa de candidata a abierta.
+
+**5. El Higgs y el protón, con la misma vara para todas (R13420 a R13428).** El Higgs pide supercompañeras por debajo de 1,5 · 10⁸ GeV. El protón pone el mínimo:
+
+| punto | mínimo que pide el protón, en GeV | ¿caben los dos? | qué le falta |
+|---|---|---|---|
+| M56 | 4,9 a 6,5 · 10⁶ | sí | las tres fuerzas, por 4,3 o más |
+| M61, 38 campos | 1,8 a 4,4 · 10⁷ | sí | dos parejas de más, sin masa |
+| M62, arreglado | 4 a 6 · 10⁷ | sí | una pareja sin masa, y las fuerzas |
+| M62, guardado | 2,4 · 10⁸ a 1,1 · 10⁹ | se rozan | no es un equilibrio |
+| M1, punto antiguo | 1,1 a 4,0 · 10⁹ | no | las tres fuerzas; cae con diez campos |
+| M1, P1 y P2 | 1,4 a 2,2 · 10¹⁰ | no | que el protón y el Higgs quepan |
+
+**Ninguna cuerda tiene las fuerzas, el Higgs y el protón juntos en un punto resuelto, y ninguna acierta un número medido.** *Estimación pesimista, con números sorteados.* Tampoco es una predicción de la vida del protón: donde caben, va del límite de hoy a 10³⁸ o 10⁴⁰ años.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| los átomos ligeros eligen el 4 | lo elige el protón, ligero sin deberlo a sus quarks |
+| en 2 dimensiones todo pesa al menos 0,31 de la cuerda | 0,16 con una carga sin masa, y tan poco como se quiera con dos |
+| en el punto de 38 campos de M61 el protón y el Higgs chocan | caben: habíamos cortado la lista de masas demasiado pronto |
+| M62 va a la par de M1 o por delante | su punto cae con siete campos |
+| el equilibrio de M1 podía ser exacto | el punto antiguo cae con diez campos |
+
+**Qué viene.** En M1, apagar uno de los diez campos que forman ese número, partiendo de P1 y P2. En marcha, sin conclusiones: `core-m1ten` (eso mismo), `core-generic`, `core-held` y `core-review5`.
+
 ## 30 de diciembre de 2026 (decimoséptima entrada) · Corrección: el punto de M61 no es un equilibrio, y hoy ninguna cuerda nuestra tiene a la vez las fuerzas, el Higgs y el protón. En la ley, un segundo camino al 4: solo con 4 dimensiones hay átomos ligeros
+
+> **Corrección, 30 de diciembre, decimoctava entrada.** Dos cosas caen. Los átomos ligeros no eligen el 4: con 2 y 3 dimensiones también puede haber cuerpos ligeros; lo elige el protón (R13549). Y M62 deja de ser candidata: su punto cae con siete campos (R13442). Además, en el punto de 38 campos de M61 el protón y el Higgs sí caben (R13423).
 
 **1. Lo primero, una corrección (R13360 a R13366).** En la entrada anterior pusimos a M61 como la primera de nuestras cuerdas con las tres fuerzas, el Higgs y el protón juntos. **Lo retiramos.** Aquellas cuentas salían de un punto con 40 campos encendidos, resuelto con productos de hasta cuatro campos. Con cinco, el punto cae.
 

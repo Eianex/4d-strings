@@ -14,12 +14,13 @@ from fractions import Fraction as F
 # name -> what it uses. Anything that is not a key is a premise or a fact.
 STRING = ["weak", "flat and constant", "interior apart", "separate energies", "one vacuum"]
 NORMS = ["positive probabilities", "positive after rotating time"]
-RULES = ["local rules, weight <= 2", "one energy", "usual ghosts, Q^2 = 0"]
+RULES = ["local rules, weight <= 2", "one energy", "usual ghosts, Q^2 = 0",
+         "hermitian Q, nondegenerate pairing"]
 LEMMAS = {
-    "form": [*STRING, *NORMS, *RULES, "graviton at a point", "same surface, local own spin",
-             "own spin survives projection"],
+    "form": [*STRING, *NORMS, *RULES, "graviton at a point", "overlap with J",
+             "same surface, local own spin", "projector keeps S, J, pairs of G"],
     "content": ["form", "linear closure"],
-    "class": ["form", "linear closure", "forces and quarks too"],
+    "class": ["form", "linear closure", "forces and quarks too"],  # local vertices, NS -1, R -1/2
     "carriers <= 6": ["class", "content", "path irrelevant"],
     "carriers <= 2": ["class", "content", "path irrelevant", "quark spin 1/2"],
     "parity": ["class"],
@@ -78,6 +79,12 @@ def psi_phase(kind):
     return {"graviton": F(0), "carrier": F(0), "spin 1/2": F(1, 2)}[kind]
 
 
+def far_side_12(ramond):
+    """Ghost plus psi exponents of a carrier's index (e^{-phi} psi) on a far side of 12."""
+    ghost = F(-1, 2) if ramond else F(-1)
+    return [ghost + x for x in ((F(-1, 2), F(1, 2)) if ramond else (F(-1), F(0), F(1)))]
+
+
 def main():
     assert survivors() == [4]
     print("1. all premises and facts: D =", survivors())
@@ -94,6 +101,9 @@ def main():
         need = -inner_phase(kind) % 1
         assert need == psi_phase(kind)
         print(f"   {kind:9s} chi {need}   psi {psi_phase(kind)}")
+
+    assert all(x.denominator == 1 for r in (True, False) for x in far_side_12(r))
+    print("   far side of 12, around spin 1/2: ghost + psi =", *map(str, far_side_12(True)))
 
     print("3. side of 12: D, inner content, spin + inner cost, carriers <=, with spin 1/2 <=")
     for d in (10, 8, 6, 4):

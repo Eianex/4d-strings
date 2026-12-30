@@ -4,6 +4,8 @@
 
 # core-m1ten: ¿qué campo de los diez se puede apagar en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13620 a R13629; un autor. Repetidos `check`, `half`, `table` y `fall`, misma salida; las masas y las fuerzas se leyeron de la salida guardada.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13620 a R13629, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_m1ten.py](../scripts/core_m1ten.py). Datos: [core_m1ten.json](../data/core_m1ten.json), [core_m1ten.txt](../data/core_m1ten.txt).
 
 ## 1. Una página para el propietario

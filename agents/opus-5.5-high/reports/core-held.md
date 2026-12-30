@@ -2,6 +2,8 @@
 
 # core-held: ¿solo en cuatro dimensiones se sujeta la intensidad?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13580 a R13591; un autor. Repetido el programa, misma salida. Un test rehace la condición de equilibrio en cualquier D.
+
 ## Una página para el propietario
 
 **El problema.** En una cuerda cerrada, la intensidad g de todas las fuerzas es un campo. En 4D, si nada lo sujeta, rueda.

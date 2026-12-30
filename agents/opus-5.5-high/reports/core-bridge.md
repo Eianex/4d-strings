@@ -2,6 +2,8 @@
 
 # CORE-4: de los cuatro planos a las cargas y a la materia (R10760–R10772 propuestos)
 
+> **Nota del 30 de diciembre de 2026, integración 84.** El 1/6 de la carga del quark y el 1/6 del giro no están obligados a ser la misma operación (R13711, `core-sameturn`). Aquí se encuentran en una clase de cuerdas; no es una ley.
+
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-bridge`. Un autor, sin revisar. La cuenta inversa de los ángulos es de Astra ([CONSTRUCCION.md](../../../CONSTRUCCION.md)). Qué estado de 1/6 sobrevive es de `core-mode`.
 
 ## 1. La página corta

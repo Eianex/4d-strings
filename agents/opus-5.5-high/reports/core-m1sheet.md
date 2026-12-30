@@ -4,6 +4,8 @@
 
 # core-m1sheet: la hoja de M1 en P1 y P2, resueltos hasta ocho campos
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13660 a R13669; un autor. Repetido solo `forces P1`, mismos números. `floor` no se repitió: necesita un archivo intermedio que no se guarda.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13660 a R13669, solo propuestas. Un autor, sin revisar. M1 = 551D40AD725A. Programa: [core_m1sheet.py](../scripts/core_m1sheet.py). Datos: [core_m1sheet.json](../data/core_m1sheet.json), [core_m1sheet.txt](../data/core_m1sheet.txt).
 
 ## 1. Una página para el propietario

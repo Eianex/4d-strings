@@ -2,6 +2,8 @@
 
 # core-sameturn: ¿es el 1/6 del quark el 1/6 del giro?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13700 a R13712; un autor. Repetido el programa, misma salida. Un test rehace las cuentas de cierre.
+
 ## Una página para el propietario
 
 **Las dos cosas.**

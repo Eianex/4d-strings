@@ -2,6 +2,8 @@
 
 # core-leave: ¿una historia nos deja en 4? ¿Y hacia dónde empuja la fuerza oculta de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13680 a R13690 (sin R13684); un autor. Repetidos los programas, misma salida. Un test rehace el máximo en el punto cerrado.
+
 ## Una página para el propietario
 
 **A. La historia.** La idea es de 1989. Todo empieza cerrado y pequeño, con cuerdas enrolladas que aprietan como gomas. Dos cuerdas barren 2 + 2 = 4 dimensiones, así que solo se encuentran y se sueltan si el mundo tiene 4 o menos.

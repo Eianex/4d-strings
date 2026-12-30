@@ -4,6 +4,8 @@
 
 # core-m1ideal: ¿es exacto el vacío de M1?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** El §10 decía que con 123 o 131 apagados siempre queda otro término en la ecuación. **No es así:** el producto de diez campos es el único hasta diez, y se anula si 59 y 115 van paralelos (R13622, `core-m1ten`). Con 131 apagado el punto aguanta doce campos, pero la pareja d ligera baja a 10³–10⁴ GeV y el electrón queda sin masa.
+
 > **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13300 a R13309; un autor. Las integrales no se han repetido; un test rehace los promedios de A y B. También afecta a P1 y P2 (R13446).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13300 a R13309, solo propuestas. Rama `opus-5.5-high/core-m1ideal`. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_m1ideal.py](../scripts/core_m1ideal.py). Salidas: [core_m1ideal.txt](../data/core_m1ideal.txt), [core_m1ideal.json](../data/core_m1ideal.json).

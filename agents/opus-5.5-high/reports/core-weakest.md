@@ -2,6 +2,8 @@
 
 # core-weakest: la flecha más débil de 26 → 10 → 4
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13640 a R13645; un autor. Repetido el programa, misma salida. Las correcciones del §4 están puestas con fecha en los textos que nombra.
+
 ## Una página para el propietario
 
 **La pregunta.** Leo la cadena entera como si quisiera tumbarla. ¿Qué flecha es la más débil?

@@ -4,6 +4,8 @@
 
 # core-generic: puntos que aguantan todos los órdenes
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13500 a R13511; un autor. Al integrar solo se repitió el ejemplo pequeño; las búsquedas largas se leyeron de la salida guardada.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13500 a R13511, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A, M62 = 8F71D8187AE6, M61 = 7FC8358B7819. Programa: [core_generic.py](../scripts/core_generic.py). Datos: [core_generic.json](../data/core_generic.json), [core_generic.txt](../data/core_generic.txt).
 
 ## 1. Una página para el propietario

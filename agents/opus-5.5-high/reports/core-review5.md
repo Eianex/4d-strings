@@ -1,5 +1,7 @@
 # core-review5: revisión independiente de R8397 (criterio del sexto de vuelta)
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13600 y R13601; una revisión de R8397, que es de Astra. Repetido el programa, misma salida. El registro de Astra no se copia aquí: llegará por `dev`.
+
 ## 1. Derivación propia, escrita antes de leer la prueba de Astra
 
 Solo se ha usado el enunciado del encargo. Aquí G es un subgrupo finito de SU(3), |G| es par, y existe una

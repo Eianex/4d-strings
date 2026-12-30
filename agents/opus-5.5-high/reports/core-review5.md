@@ -54,3 +54,92 @@ orden mínimo de G es entonces 8. El recíproco (giro implica balance distinto d
 
 **Límite físico previsto.** En una cuerda asimétrica lo que se conserva siempre es la red de Narain, no una red de rango
 seis solo derecha. Con imagen derecha cuasicristalina la hipótesis falla y hay que comprobarla.
+
+---
+
+# Segunda parte, escrita después de leer R8397
+
+**Decisión 4D que cambia:** se puede usar el criterio de R8397 para reconocer el giro del paso 1/6, pero solo en cuerdas
+cuya imagen derecha esté en SU(3), tenga orden par y conserve una red propia de rango seis.
+
+Revisión de otra línea de modelos (Opus 5.6), hecha por un solo agente. Texto revisado:
+`notes/astra-sixth-criterion.md` en 3a2b9566 (#1170, reclamación #1169).
+La primera parte se guardó en el commit 926ac9b7, antes de abrir la nota, y no se ha retocado.
+
+## 2. Veredicto por pasos
+
+| Paso de R8397 | Veredicto | Comparación con la primera parte |
+|---|---|---|
+| Órdenes impares: solo 1, 3 y 7 | se sostiene | misma cuenta; en mi lista faltaba nombrar el 15, que cae con el 5 |
+| El 7 no está en el núcleo impar | se sostiene | otro camino. Ella: una involución deja estable un Sylow de 7, y lo que conmuta con un séptimo es un cuerpo. Yo: Q trivial, así que Z7 es normal en G. El suyo es más corto y no usa que K sea resoluble |
+| Sin tercio escalar, el núcleo tiene orden 1 o 3 | se sostiene | ella con la media de trazas, 3/\|H\| entero; yo con la lista de 3-grupos. El suyo es más limpio |
+| Tercio escalar si y solo si giro (1,1,-2)/6; 2a elementos | se sostiene | igual. Los 2a cuentan el giro y su inverso: por involución hay uno de cada |
+| Orden 2 × impar: dirección común, adjunto o sexto | se sostiene con hipótesis | no estaba en mi derivación; comprobado abajo |
+| Un balance distinto de cero basta | se sostiene con hipótesis | igual, por Frobenius. No hace falta que H actúe por fases dentro de la copia |
+| Otra media vuelta rompe el corolario | se sostiene | su ejemplo tiene orden 12; el mínimo es 8 |
+| Z8-I estándar: índice 24, sin vacío -1/6 | se sostiene | rehecho: (48 × 4 + 12 × 16)/8 = 48, la mitad es 24; energías -1/2, -1/8, 0 |
+
+**No he encontrado ningún error que cambie el resultado.**
+
+**El caso del adjunto.** Sea F el espacio que H deja fijo. G/H solo tiene los signos + y -. Un vector con + es una dirección común. Uno
+con -, junto a la diferencia de corrientes, da un adjunto. Si faltan los dos, F = 0 y el criterio da el giro. El recíproco es
+inmediato: con el giro, F = 0.
+
+## 3. Los casos con el primo 7
+
+| Grupo | Orden | Núcleo impar | ¿Red de rango seis? | Criterio |
+|---|---|---|---|---|
+| Z7 y 7:3 | 7, 21 | todo el grupo | sí | no se aplica: orden impar. No fijan nada y no hay giro |
+| Z14, o cualquier grupo par con 7 en el núcleo (42 incluido) | - | contiene Z7 | no existe | la red lo prohíbe |
+| PSL(2,7) | 168 | trivial | sí | lo fija todo: no hay giro. Correcto |
+| PSL(2,7) × Z3 | 504 | Z3 escalar | no | queda fuera, aunque la equivalencia se cumple |
+
+## 4. Contraejemplos mínimos si se quita una hipótesis
+
+- **Sin red:** Z10 = ⟨(1,1,3)/5, (1,1,0)/2⟩, orden 10. Con noveno: Z18.
+- **Sin orden par:** Z7, orden 7. Un núcleo de orden 3 sin vector fijo ya es escalar, y con red no hay orden 5.
+- **Determinante distinto de 1:** Z6 = ⟨(1,1,2)/3, -1⟩, que conserva A2³.
+- **Corolario con 4 dividiendo a |G|:** Z8-I, orden 8. El generador intercambia las copias. Queda Z4 = (1,2,-3)/4, con valores
+  i, -1, i, que no es equivalente a su conjugada: una carga con fase i⁻¹ da balance 2 y no hay sexto. En orden 4 no
+  puede pasar, porque la copia queda con un grupo de orden 2, que es real. Es un ejemplo de la proyección, no una cuerda completa.
+
+## 5. Hipótesis que hay que escribir al usarlo
+
+1. **La red es de la derecha sola.** Una cuerda asimétrica siempre conserva su red de Narain completa, y eso no obliga a la
+   imagen derecha a conservar una red de rango seis. R8397 lo dice en el alcance; en el título y en el uso debe ir delante.
+2. **SU(3) significa supercarga conservada.** Sin supersimetría la imagen derecha puede salir de SU(3) y el criterio no
+   se aplica tal cual. Una imagen de orden 3 tampoco entra, por ser impar.
+3. **Solo cuentan las corrientes de las dos copias intercambiadas.** El intercambio debe ser justo el signo de G/H, y la
+   acción derecha debe depender solo de G. Un balance total que incluya otras corrientes no sirve.
+4. **Es de ida.** Balance distinto de cero implica giro. Con giro, el balance puede ser cero para las cargas que haya.
+5. **Hay giro en la imagen derecha, no una partícula.** El nivel izquierdo y la proyección se comprueban aparte.
+
+En una cuerda cuyo giro (1,1,-2)/6 ya se ha elegido, el criterio no añade nada. Sirve de diagnóstico cuando el giro no se ve.
+No he aplicado el corolario a ninguna de nuestras cuerdas.
+
+## 6. Comprobaciones ejecutadas
+
+- **Código propio** `scripts/core_review5.py`, con datos en `data/core_review5.json`; 8 segundos. Usa aritmética módulo 2521,
+  exacta para estos grupos. Recorre todos los subgrupos, salvo conjugación en cada ambiente, de once grupos con red: Delta(6·6²),
+  Delta(6·4²), Hessiano 72×3, PSL(2,7), GL(2,3), los de orden 72 y 96 en U(2), Z8-I, Z8-II, Z12-I y Z12-II.
+- **Resultado:** 198 subgrupos (con repeticiones entre ambientes), 160 pares, 42 con giro. Criterio y recuento 2a se cumplen en los 160.
+  En los 46 de orden 2 × impar, el balance puede ser distinto de cero exactamente cuando hay giro.
+  Sin giro, los ejemplos con balance empiezan en orden 8.
+- **Los seis controles de Astra**, después de los míos: 6 pasan.
+- **Límites:** la lista no es la clasificación completa de grupos con red; la generalidad la da la prueba en papel, sin Lean. No he
+  abierto las referencias 1209.3906 y 1304.7742 que cita. La cuenta de Euler está rehecha, y su
+  relación con el índice es la estándar.
+
+## 7. Registro propuesto
+
+| ID | Title | Status |
+|---|---|---|
+| R13600 | Independent review of R8397: for a finite even-order subgroup of SU(3) preserving a rank-six lattice, the turn (1,1,-2)/6 exists iff the odd core has no fixed vector; lattice, even order and determinant one are each needed (orders 10, 7 and 6 break it) | symbolic, by hand; 160 even subgroups checked exactly |
+| R13601 | If the right image has order twice an odd number, a nonzero balance in currents exchanged by its sign forces the sixth turn, by Frobenius reciprocity and without assuming phases inside a copy; the smallest failure when four divides the order is order eight, for example Z8-I | symbolic, by hand; 46 subgroups checked exactly |
+
+R13602 a R13619 quedan libres. **Mapa:** ninguna cuerda cambia de estado.
+
+## 8. Siguiente paso
+
+Al integrar, añadir a R8397 la hipótesis «red solo derecha» en el título o al principio. Antes de usar el corolario en una cuerda,
+comprobar tres cosas: que la imagen derecha conserve esa red, que su orden sea 2 × impar y que el intercambio sea el signo de G/H.

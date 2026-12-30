@@ -96,8 +96,8 @@ def anomaly():
 
     doublet = part([r + s * w for r in col for s in (1, -1)])
     anti = part([-r for r in col])
-    tr = lambda k: sum(r**k for r in col)  # noqa: E731
-    want = tr(3) / 6 * ((2 * a - b) * (tr(2) - p1) / 24 + a * 2 * w**2 / 2)
+    c2t, c3t = (sum(r**k for r in col) for k in (2, 3))
+    want = c3t / 6 * ((2 * a - b) * (c2t - p1) / 24 + a * w**2)
     return sp.expand(a * doublet + b * anti - want)
 
 
@@ -114,7 +114,8 @@ def main() -> None:
         print(f"{name:18} orders {p} det {det:3} v3 {v3(det)} pure planes {pure}")
     for a, fixed in ((3, 1), (243, 27)):
         n, w = classes(a, fixed)
-        print(f"A {a} fixed {fixed}: classes {n} (3 x square: {three_square(n)}), weight {w} ({three_square(w)})")
+        ok = three_square(n), three_square(w)
+        print(f"A {a} fixed {fixed}: classes {n} (3 x square: {ok[0]}), weight {w} ({ok[1]})")
     print("half turn, left minus right:", F(4, 16) + F(2, 8) - F(1, 2), " third, left:", F(6, 18))
     print("D = 8 sum minus formula:", anomaly())
     for a, b in ((1, 0), (1, 1), (1, 2), (3, 6), (1, 3), (1, -10)):

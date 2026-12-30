@@ -1,0 +1,617 @@
+## coupling
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+up 220p2 132s2 60s0 | value 267p2 | |lambda| / 2 pi = 1.58057
+up 220p2 132s2 182p2 | value 25s0 | |lambda| / 2 pi = 1.58057
+up 220p2 140p2 60s0 | value 257s2 | |lambda| / 2 pi = 1.58057
+up 220p2 140p2 100s1[A1.1(-1,)] | value 110s1[A1.1(1,)] | |lambda| / 2 pi = 1.99139
+up 220p2 140p2 102s1[A1.1(1,)] | value 111s1[A1.1(-1,)] | |lambda| / 2 pi = 1.99139
+up 221p2 132s2 60s0 | value 268p2 | |lambda| / 2 pi = 1.58057
+up 221p2 132s2 183p2 | value 25s0 | |lambda| / 2 pi = 1.58057
+up 221p2 141p2 60s0 | value 257s2 | |lambda| / 2 pi = 1.58057
+up 221p2 141p2 100s1[A1.1(-1,)] | value 110s1[A1.1(1,)] | |lambda| / 2 pi = 1.99139
+up 221p2 141p2 102s1[A1.1(1,)] | value 111s1[A1.1(-1,)] | |lambda| / 2 pi = 1.99139
+up 270s2 140p2 183p2 | value | first order, |C| = 1
+up 270s2 141p2 182p2 | value | first order, |C| = 1
+down 222p2 8s0 277p2 | value 214s2 | |lambda| / 2 pi = 1.58057
+down 222p2 42p0 278p2 | value 174p2 | |lambda| / 2 pi = 2.23526
+down 222p2 43p0 277p2 | value 175p2 | |lambda| / 2 pi = 1.58057
+down 222p2 43p0 292s3[A1.2(1,)] | value 106s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+down 222p2 43p0 299s3[A1.2(-1,)] | value 66s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+down 222p2 239p2 17p0 | value 268p2 | |lambda| / 2 pi = 2.23526
+down 222p2 240p2 18p0 | value 267p2 | |lambda| / 2 pi = 1.58057
+down 222p2 240p2 212s2 | value 25s0 | |lambda| / 2 pi = 1.58057
+down 222p2 243s2 18p0 | value 257s2 | |lambda| / 2 pi = 1.58057
+down 223p2 8s0 278p2 | value 214s2 | |lambda| / 2 pi = 1.58057
+down 223p2 42p0 277p2 | value 175p2 | |lambda| / 2 pi = 1.58057
+down 223p2 42p0 292s3[A1.2(1,)] | value 106s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+down 223p2 42p0 299s3[A1.2(-1,)] | value 66s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+down 223p2 43p0 277p2 | value 174p2 | |lambda| / 2 pi = 1.58057
+down 223p2 43p0 278p2 | value 175p2 | |lambda| / 2 pi = 1.58057
+down 223p2 239p2 18p0 | value 267p2 | |lambda| / 2 pi = 1.58057
+down 223p2 239p2 212s2 | value 25s0 | |lambda| / 2 pi = 1.58057
+down 223p2 240p2 17p0 | value 267p2 | |lambda| / 2 pi = 1.58057
+down 223p2 240p2 18p0 | value 268p2 | |lambda| / 2 pi = 1.58057
+down 223p2 243s2 17p0 | value 257s2 | |lambda| / 2 pi = 1.58057
+down 269s2 42p0 232s2 | value 175p2 | |lambda| / 2 pi = 1.58057
+down 269s2 43p0 232s2 | value 174p2 | |lambda| / 2 pi = 1.58057
+down 269s2 239p2 18p0 | value 197s2 | |lambda| / 2 pi = 1.58057
+down 269s2 240p2 17p0 | value 197s2 | |lambda| / 2 pi = 1.58057
+lepton 15p0 234s2 232s2 | value 267p2 | |lambda| / 2 pi = 1.58057
+lepton 15p0 234s2 277p2 | value 197s2 | |lambda| / 2 pi = 1.58057
+lepton 15p0 244p2 232s2 | value 257s2 | |lambda| / 2 pi = 1.58057
+lepton 15p0 244p2 292s3[A1.2(1,)] | value 67s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+lepton 15p0 244p2 299s3[A1.2(-1,)] | value 112s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+lepton 16p0 234s2 232s2 | value 268p2 | |lambda| / 2 pi = 1.58057
+lepton 16p0 234s2 278p2 | value 197s2 | |lambda| / 2 pi = 1.58057
+lepton 16p0 245p2 232s2 | value 257s2 | |lambda| / 2 pi = 1.58057
+lepton 16p0 245p2 292s3[A1.2(1,)] | value 67s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+lepton 16p0 245p2 299s3[A1.2(-1,)] | value 112s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+lepton 213s2 244p2 278p2 | value | first order, |C| = 1
+lepton 213s2 245p2 277p2 | value | first order, |C| = 1
+lepton 233s2 234s2 17p0 | value 267p2 | |lambda| / 2 pi = 1.58057
+lepton 233s2 234s2 18p0 | value 268p2 | |lambda| / 2 pi = 1.58057
+lepton 233s2 244p2 17p0 | value 257s2 | |lambda| / 2 pi = 1.58057
+lepton 233s2 245p2 18p0 | value 257s2 | |lambda| / 2 pi = 1.58057
+lepton 275p2 234s2 17p0 | value 197s2 | |lambda| / 2 pi = 1.58057
+lepton 275p2 245p2 212s2 | value | first order, |C| = 1
+lepton 276p2 234s2 18p0 | value 197s2 | |lambda| / 2 pi = 1.58057
+lepton 276p2 244p2 212s2 | value | first order, |C| = 1
+lepton 291s3[A1.2(1,)] 244p2 17p0 | value 67s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+lepton 291s3[A1.2(1,)] 245p2 18p0 | value 67s1[A1.2(-1,)] | |lambda| / 2 pi = 1.99139
+lepton 298s3[A1.2(-1,)] 244p2 17p0 | value 112s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+lepton 298s3[A1.2(-1,)] 245p2 18p0 | value 112s1[A1.2(1,)] | |lambda| / 2 pi = 1.99139
+orderings of the fields tried 1332 ; largest change of a coefficient 7.4e-16
+Q u H 25: |lambda| = 9.93100088043167 ; pi (Gamma(1/3) / Gamma(2/3))^3 / sqrt 6 = 9.931000880431663
+## down
+one value: 222p2 x 43p0 x 299s3[A1.2(-1,)] x 66s1[A1.2(1,)] 
+one value: 222p2 x 239p2 x 17p0 x 268p2 
+one value: 222p2 x 240p2 x 18p0 x 267p2 
+one value: 222p2 x 240p2 x 212s2 x 25s0 
+one value: 222p2 x 243s2 x 18p0 x 257s2 
+one value: 223p2 x 42p0 x 299s3[A1.2(-1,)] x 66s1[A1.2(1,)] 
+one value: 223p2 x 239p2 x 18p0 x 267p2 
+one value: 223p2 x 239p2 x 212s2 x 25s0 
+one value: 223p2 x 240p2 x 17p0 x 267p2 
+one value: 223p2 x 240p2 x 18p0 x 268p2 
+one value: 223p2 x 243s2 x 17p0 x 257s2 
+one value: 269s2 x 239p2 x 18p0 x 197s2 | partner of the top
+one value: 269s2 x 240p2 x 17p0 x 197s2 | partner of the top
+197 on -> (15, [26, 46, 66, 73, 76, 111, 121, 162, 191, 197, 199, 265, 268, 283, 308], 'R symmetry whole', False, 'least term of W', {26: 2, 46: 1, 66: 1, 73: 1, 76: 1, 111: 2, 162: 1, 191: 1, 197: 1, 199: 1, 265: 1, 283: 1, 308: 2}) 
+197 on, 267 and 268 off -> None status 2
+267 and 268 off -> None status 2
+197 on with the charm mixture -> None status 2
+## tree
+25 on; even neutral fields 50
+ D = 0 needs on: 66s1[A1.2(1,)]
+ F of 295s3[A1.1(-1,)] = 25s0 x 308s3[A1.1(1,)] alone, so off: 308s3[A1.1(1,)]
+ F of 308s3[A1.1(1,)] = 25s0 x 295s3[A1.1(-1,)] alone, so off: 295s3[A1.1(-1,)]
+ case 302s3[A1.1(1,)] on
+    F of 26s0[A2.3(-1, 1)] = 287s3[A1.1(-1,)][A2.3(1, -1)] x 302s3[A1.1(1,)] alone, so off: 287s3[A1.1(-1,)][A2.3(1, -1)]
+    F of 67s1[A1.2(-1,)] = 186s2[A1.1(-1,)][A1.2(1,)] x 302s3[A1.1(1,)] alone, so off: 186s2[A1.1(-1,)][A1.2(1,)]
+    F of 287s3[A1.1(-1,)][A2.3(1, -1)] = 26s0[A2.3(-1, 1)] x 302s3[A1.1(1,)] alone, so off: 26s0[A2.3(-1, 1)]
+    D = 0 needs on: 67s1[A1.2(-1,)] 103s1[A1.2(1,)][A2.3(-1, 1)]
+    F of 162s2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 293s3[A1.2(-1,)] alone, so off: 293s3[A1.2(-1,)]
+    D = 0 needs on: 111s1[A1.1(-1,)]
+    F of 164p2[A1.1(1,)][A1.2(-1,)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 198p2[A2.3(1, -1)] alone, so off: 198p2[A2.3(1, -1)]
+    F of 165p2[A1.1(1,)][A1.2(-1,)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 199p2[A2.3(1, -1)] alone, so off: 199p2[A2.3(1, -1)]
+    F of 198p2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 164p2[A1.1(1,)][A1.2(-1,)] alone, so off: 164p2[A1.1(1,)][A1.2(-1,)]
+    F of 199p2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 165p2[A1.1(1,)][A1.2(-1,)] alone, so off: 165p2[A1.1(1,)][A1.2(-1,)]
+    F of 186s2[A1.1(-1,)][A1.2(1,)] = 67s1[A1.2(-1,)] x 302s3[A1.1(1,)] alone, all of them needed: IMPOSSIBLE
+ case 302s3[A1.1(1,)] off
+    D = 0 needs on: 103s1[A1.2(1,)][A2.3(-1, 1)]
+    F of 162s2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 293s3[A1.2(-1,)] alone, so off: 293s3[A1.2(-1,)]
+    D = 0 needs on: 111s1[A1.1(-1,)]
+    F of 198p2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 164p2[A1.1(1,)][A1.2(-1,)] alone, so off: 164p2[A1.1(1,)][A1.2(-1,)]
+    D = 0 needs on: 165p2[A1.1(1,)][A1.2(-1,)]
+    F of 199p2[A2.3(1, -1)] = 103s1[A1.2(1,)][A2.3(-1, 1)] x 111s1[A1.1(-1,)] x 165p2[A1.1(1,)][A1.2(-1,)] alone, all of them needed: IMPOSSIBLE
+## parity
+matter parities of M56 2048 ; 25 even in 2048
+different ones with the three extra d pairs odd 256 ; that pass the rest 192 ; 25 even in 192
+even neutral fields without SO(8): different sets 12 of {50} fields, parities for each {16}
+   D = 0 for the whole group with 25 on: violation 1e-31 X25 5.37 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 2e-31 X25 0.42 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 2e-31 X25 2.3 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 3e-31 X25 0.45 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 1e-31 X25 3.81 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 2e-31 X25 1.89 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 3e-31 X25 1.05 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 1e-31 X25 3.45 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 2e-31 X25 0.59 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 2e-31 X25 1.93 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 1e-31 X25 4.8 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+   D = 0 for the whole group with 25 on: violation 1e-31 X25 4.17 ; forces left 41 ; ours, all that act on ordinary matter (12, 12) ; parities 16
+## flat
+SO(8) whole | different sets of even neutral fields 12 | (with 25, without) 0 = there is one, 2 = none: {(2, 0): 12}
+SO(8) free to break | different sets of even neutral fields 192 | (with 25, without) 0 = there is one, 2 = none: {(2, 0): 192}
+every matter parity of M56, SO(8) whole:
+   (('even extra d pairs [0]', 'among the 192', '25 impossible'), 384)
+   (('even extra d pairs [0]', 'not', '25 impossible'), 32)
+   (('even extra d pairs [0]', 'not', '25 possible'), 96)
+   (('even extra d pairs [3]', 'not', '25 possible'), 1536)
+## mix charm.json
+0 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 78, 103, 111, 121, 127, 186, 192, 199, 266, 267, 285, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 11, 4: 11, 5: 14, 6: 14}
+1 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 67: 1, 76: 1, 78: 1, 111: 1, 186: 1, 190: 1, 265: 1, 268: 1, 283: 1, 308: 1} | [26, 46, 66, 67, 76, 78, 103, 111, 122, 126, 186, 190, 198, 265, 268, 283, 287, 308]
+2 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {26: 2, 46: 2, 111: 2, 121: 2, 198: 2, 266: 2, 268: 2, 308: 2} | [26, 46, 66, 67, 75, 78, 103, 111, 121, 126, 186, 193, 198, 266, 268, 285, 287, 308]
+3 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {26: 2, 46: 2, 111: 2, 122: 2, 198: 2, 265: 2, 268: 2, 308: 2} | [26, 46, 66, 67, 76, 78, 103, 111, 122, 126, 186, 191, 198, 265, 268, 283, 287, 308]
+4 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 67: 1, 75: 1, 78: 1, 111: 1, 186: 1, 193: 1, 266: 1, 267: 1, 285: 1, 308: 1} | [26, 46, 66, 67, 75, 78, 103, 111, 121, 127, 186, 193, 199, 266, 267, 285, 287, 308]
+5 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 67: 1, 76: 1, 78: 1, 111: 1, 186: 1, 191: 1, 265: 1, 267: 1, 283: 1, 308: 1} | [26, 46, 66, 67, 76, 78, 103, 111, 122, 127, 186, 191, 199, 265, 267, 283, 287, 308]
+6 single doublet 102s1[A1.1(1,)] | 18 values, free 5 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 78, 103, 111, 122, 127, 186, 190, 199, 265, 267, 283, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 11, 4: 11, 5: 14, 6: 14}
+7 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 216, 247, 261, 265, 267, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+8 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 78, 103, 111, 121, 127, 186, 192, 199, 259, 266, 267, 283, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+9 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 78, 103, 111, 122, 127, 186, 190, 199, 261, 265, 267, 285, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+10 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 78, 103, 111, 122, 127, 186, 190, 199, 247, 261, 265, 267, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+11 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 78, 103, 111, 121, 127, 186, 192, 199, 247, 259, 266, 267, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+12 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 216, 261, 265, 267, 285, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+13 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 216, 259, 266, 267, 285, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+14 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 216, 261, 265, 267, 283, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+15 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 216, 259, 266, 267, 283, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+16 single doublet 102s1[A1.1(1,)] | 19 values, free 6 least number proved True | order of the R symmetry left 3 | least term of W with these values alone None | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 216, 247, 259, 266, 267, 287, 308]
+    fields whole under R 36 ; F equations allowed 14 ; generic rank of dF by number of values {2: 13, 4: 13, 5: 14, 6: 14}
+17 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 75: 1, 192: 1, 217: 1, 259: 1, 267: 1, 283: 1} | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 217, 259, 266, 267, 283, 287, 306, 308]
+18 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {26: 1, 46: 1, 76: 1, 111: 1, 190: 1, 199: 1, 217: 1, 265: 1, 267: 1, 283: 1, 308: 1} | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 217, 261, 265, 267, 283, 287, 306, 308]
+19 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 66: 1, 67: 1, 76: 1, 190: 1, 217: 1, 247: 1, 261: 1, 265: 1, 267: 1, 308: 1} | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 217, 247, 261, 265, 267, 287, 306, 308]
+20 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 66: 1, 67: 1, 75: 1, 192: 1, 217: 1, 247: 1, 259: 1, 266: 1, 267: 1, 308: 1} | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 217, 247, 259, 266, 267, 287, 306, 308]
+21 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {46: 1, 76: 1, 190: 1, 217: 1, 261: 1, 267: 1, 285: 1} | [26, 46, 66, 67, 76, 103, 111, 122, 127, 186, 190, 199, 217, 261, 265, 267, 285, 287, 306, 308]
+22 single doublet 102s1[A1.1(1,)] | 20 values, free 7 least number proved True | order of the R symmetry left 1 | least term of W with these values alone {26: 1, 46: 1, 75: 1, 111: 1, 192: 1, 199: 1, 217: 1, 266: 1, 267: 1, 285: 1, 308: 1} | [26, 46, 66, 67, 75, 103, 111, 121, 127, 186, 192, 199, 217, 259, 266, 267, 285, 287, 306, 308]
+no more sets, status 2
+class 1 single doublet 100s1[A1.1(-1,)] status 0
+class 2 single doublet 102s1[A1.1(1,)] status 0
+class 3 single doublet 100s1[A1.1(-1,)] status 0
+class 4 single doublet 102s1[A1.1(1,)] status 0
+class 5 single doublet 100s1[A1.1(-1,)] status 0
+class 6 single doublet 102s1[A1.1(1,)] status 0
+class 7 single doublet 100s1[A1.1(-1,)] status 0
+class 8 single doublet 102s1[A1.1(1,)] status 0
+class 9 single doublet 100s1[A1.1(-1,)] status 0
+class 10 single doublet 102s1[A1.1(1,)] status 0
+class 11 single doublet 100s1[A1.1(-1,)] status 0
+## points charm.json
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+set 0 18 X26 3.0e+00 | charm / top 1.0000 | top / g 0.460 | share of the single doublet 1.0000 | largest X 4.0 | violation 4e-30
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 1 18 X26 3.0e+00 | charm / top 1.0000 | top / g 0.459 | share of the single doublet 1.0000 | largest X 4.0 | violation 1e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 2 19 X26 3.0e+00 | charm / top 1.0000 | top / g 0.401 | share of the single doublet 1.0000 | largest X 4.6 | violation 6e-30
+set 2 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 9e-30
+set 2 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 5e-30
+set 2 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 4e-29
+set 2 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 8e-30
+set 2 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 6e-30
+set 2 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 5e-30
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 3 19 X26 3.0e+00 | charm / top 1.0000 | top / g 0.406 | share of the single doublet 1.0000 | largest X 4.6 | violation 9e-30
+set 3 19 X26 1.0e+00 | charm / top 0.5942 | top / g 0.589 | share of the single doublet 0.8807 | largest X 6.5 | violation 1e-29
+set 3 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3747 | largest X 7.3 | violation 8e-30
+set 3 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1229 | largest X 7.4 | violation 2e-29
+set 3 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0384 | largest X 7.4 | violation 2e-29
+set 3 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0122 | largest X 7.4 | violation 2e-29
+set 3 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0038 | largest X 7.4 | violation 1e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 4 19 X26 2.9e+00 | charm / top 0.9982 | top / g 0.404 | share of the single doublet 0.9997 | largest X 4.7 | violation 9e-30
+set 4 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8807 | largest X 6.5 | violation 8e-30
+set 4 19 X26 1.0e-01 | charm / top 0.1585 | top / g 0.939 | share of the single doublet 0.3741 | largest X 7.3 | violation 1e-29
+set 4 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1229 | largest X 7.4 | violation 5e-30
+set 4 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 1e-29
+set 4 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0122 | largest X 7.4 | violation 6e-30
+set 4 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0037 | largest X 7.5 | violation 9e-30
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 5 19 X26 3.0e+00 | charm / top 0.9999 | top / g 0.398 | share of the single doublet 1.0000 | largest X 4.6 | violation 1e-29
+set 5 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 7e-30
+set 5 19 X26 1.0e-01 | charm / top 0.1585 | top / g 0.939 | share of the single doublet 0.3746 | largest X 7.3 | violation 8e-30
+set 5 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 9e-30
+set 5 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 1e-29
+set 5 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 1e-29
+set 5 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 1e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 6 19 X26 3.0e+00 | charm / top 1.0000 | top / g 0.398 | share of the single doublet 1.0000 | largest X 4.5 | violation 2e-30
+set 6 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 7e-30
+set 6 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 1e-29
+set 6 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 2e-29
+set 6 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 2e-29
+set 6 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 8e-30
+set 6 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 2e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 7 19 X26 2.9e+00 | charm / top 0.9996 | top / g 0.398 | share of the single doublet 0.9999 | largest X 4.6 | violation 5e-30
+set 7 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 4e-30
+set 7 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 5e-30
+set 7 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 4e-30
+set 7 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 1e-29
+set 7 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 9e-30
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 8 19 X26 3.0e+00 | charm / top 1.0000 | top / g 0.401 | share of the single doublet 1.0000 | largest X 4.7 | violation 6e-30
+set 8 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 2e-29
+set 8 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 5e-30
+set 8 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 8e-30
+set 8 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 9e-30
+set 8 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 2e-29
+set 8 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.5 | violation 9e-30
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 9 19 X26 3.0e+00 | charm / top 1.0000 | top / g 0.399 | share of the single doublet 1.0000 | largest X 4.6 | violation 8e-30
+set 9 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 9e-30
+set 9 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 9e-30
+set 9 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 5e-30
+set 9 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0391 | largest X 7.4 | violation 5e-30
+set 9 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 7e-30
+set 9 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 2e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 10 19 X26 3.0e+00 | charm / top 0.9999 | top / g 0.397 | share of the single doublet 1.0000 | largest X 4.6 | violation 6e-30
+set 10 19 X26 1.0e+00 | charm / top 0.5941 | top / g 0.589 | share of the single doublet 0.8807 | largest X 6.5 | violation 6e-30
+set 10 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 9e-30
+set 10 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 1e-29
+set 10 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 3e-30
+set 10 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 7e-30
+set 10 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 1e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+set 11 19 X26 3.0e+00 | charm / top 0.9998 | top / g 0.397 | share of the single doublet 1.0000 | largest X 4.6 | violation 5e-30
+set 11 19 X26 1.0e+00 | charm / top 0.5944 | top / g 0.589 | share of the single doublet 0.8808 | largest X 6.5 | violation 3e-30
+set 11 19 X26 1.0e-01 | charm / top 0.1586 | top / g 0.939 | share of the single doublet 0.3748 | largest X 7.3 | violation 1e-29
+set 11 19 X26 1.0e-02 | charm / top 0.0492 | top / g 0.994 | share of the single doublet 0.1230 | largest X 7.4 | violation 4e-30
+set 11 19 X26 1.0e-03 | charm / top 0.0155 | top / g 0.999 | share of the single doublet 0.0390 | largest X 7.4 | violation 1e-29
+set 11 19 X26 1.0e-04 | charm / top 0.0049 | top / g 1.000 | share of the single doublet 0.0124 | largest X 7.4 | violation 5e-30
+set 11 19 X26 1.0e-05 | charm / top 0.0016 | top / g 1.000 | share of the single doublet 0.0039 | largest X 7.4 | violation 1e-29
+    forces left 41 ; ours and all that act on ordinary matter [12, 12]
+## stored
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+stored set 0 15 values | order of the R symmetry left 1 | least term of W with the values alone None | 25 on False
+stored set 1 16 values | order of the R symmetry left 1 | least term of W with the values alone None | 25 on False
+stored set 2 15 values | order of the R symmetry left 1 | least term of W with the values alone {46: 1, 105: 1, 165: 1, 191: 1, 260: 1, 268: 1, 288: 1} | 25 on False
+stored set 3 15 values | order of the R symmetry left 1 | least term of W with the values alone {46: 1, 103: 1, 169: 1, 195: 1, 257: 1, 266: 1, 285: 1, 289: 1, 297: 1} | 25 on False
+stored set 4 16 values | order of the R symmetry left 1 | least term of W with the values alone None | 25 on False
+stored set 5 15 values | order of the R symmetry left 3 | least term of W with the values alone None | 25 on False
+    fields whole under R 23 (25 among them: True ); F equations allowed 11 ; generic rank of dF by number of values {2: 6, 4: 6, 5: 9, 6: 10}
+    least number of values in F: {'77s1[A1.2(-1,)][A2.3(-1, 1)]': 'none to 60', '104s1[A1.2(1,)][A2.3(1, 0)]': 6, '112s1[A1.2(1,)]': 10, '122s2[A2.3(-1, 0)]': 9, '126p2[A2.3(-1, 1)]': 9, '192p2[A2.3(-1, 0)]': 5, '198p2[A2.3(1, -1)]': 10, '258p2[A2.3(1, 0)]': 6, '285s3[A1.1(1,)][A2.3(0, 1)]': 6, '295s3[A1.1(-1,)]': 12, '302s3[A1.1(1,)]': 'none to 60'}
+    D = 0 violation 1e-29 ; no term of F to four fields: True ; X {2: 0.0, 26: 3.0, 46: 4.0, 105: 4.0, 106: 4.0, 111: 1.284, 169: 2.716, 191: 1.0, 219: 1.0, 247: 1.0, 260: 1.0, 265: 4.0, 268: 5.716, 297: 1.716, 308: 3.0}
+    charm, Q 220 x u 140 x H 182 times [['46s0', '191p2[A2.3(0, 1)]', '260p2[A2.3(0, -1)]', '268p2']]
+   H_u x L-type (columns 17p0 18p0 212s2 292s3 )
+       60s0 : - >6 - -
+       102s1 : >6 - - >6
+       182p2 : >6 - - >6
+       183p2 : - >6 - -
+   up (columns 132s2 140p2 141p2 )
+       60s0 221p2 : 1 >6 -
+       60s0 270s2 : >6 3 -
+       102s1 220p2 : >6 1 -
+       102s1 221p2 : - - 1
+       102s1 270s2 : - - >6
+       182p2 220p2 : >6 4 -
+       182p2 221p2 : - - 4
+       182p2 270s2 : - - 0
+       183p2 221p2 : >6 4 -
+       183p2 270s2 : >6 0 -
+   down (columns 8s0 42p0 43p0 239p2 240p2 243s2 )
+       17p0 222p2 : >6 - >6 1 - -
+       17p0 223p2 : - >6 - - - -
+       17p0 269s2 : - >6 - - - -
+       18p0 222p2 : - >6 - - - -
+       18p0 223p2 : - - - - 1 >6
+       18p0 269s2 : - - - - >6 3
+       212s2 222p2 : - - - - >6 4
+       212s2 223p2 : >6 - >6 >6 - -
+       212s2 269s2 : >6 - >6 >6 - -
+       292s3 222p2 : 4 - 1 >6 - -
+       292s3 223p2 : - 1 - - - -
+       292s3 269s2 : - >6 - - - -
+   lepton (columns 234s2 244p2 245p2 )
+       17p0 276p2 : - - 3
+       17p0 298s3 : - - >6
+       18p0 233s2 : 1 >6 -
+       18p0 275p2 : >6 3 -
+       212s2 233s2 : - - 4
+       212s2 275p2 : - - 0
+       212s2 276p2 : >6 0 -
+       212s2 298s3 : >6 >6 -
+       292s3 276p2 : - - >6
+       292s3 298s3 : - - >6
+   extra d (columns 9p0 10p0 39s0 )
+       8s0 : 4 - -
+       42p0 : - 1 >6
+       43p0 : 1 - -
+       239p2 : >6 - -
+stored set 6 21 values | order of the R symmetry left 1 | least term of W with the values alone None | 25 on False
+stored set 7 16 values | order of the R symmetry left 1 | least term of W with the values alone {28: 2, 46: 2, 77: 2, 110: 2, 195: 2, 201: 2, 218: 2, 265: 2, 268: 2, 286: 2, 309: 2} | 25 on False
+stored set 8 16 values | order of the R symmetry left 1 | least term of W with the values alone {26: 1, 46: 1, 75: 1, 110: 1, 192: 1, 199: 1, 218: 1, 266: 1, 268: 1, 288: 1, 309: 1} | 25 on False
+stored set 9 14 values | order of the R symmetry left 1 | least term of W with the values alone {46: 1, 76: 1, 190: 1, 217: 1, 257: 1, 264: 1, 284: 1} | 25 on False
+stored set 10 15 values | order of the R symmetry left 3 | least term of W with the values alone None | 25 on False
+    fields whole under R 36 (25 among them: True ); F equations allowed 14 ; generic rank of dF by number of values {2: 12, 4: 13, 5: 14, 6: 14}
+    least number of values in F: {'124p2[A2.3(0, -1)]': 9, '165p2[A1.1(1,)][A1.2(-1,)]': 'none to 60', '167p2': 9, '193p2[A2.3(-1, 0)]': 12, '195p2[A2.3(1, -1)]': 5, '200p2[A2.3(0, 1)]': 10, '217p2[A1.1(-1,)][A1.2(1,)]': 12, '258p2[A2.3(1, 0)]': 12, '262p2[A2.3(-1, 1)]': 6, '268p2': 12, '293s3[A1.2(-1,)]': 'none to 60', '295s3[A1.1(-1,)]': 12, '302s3[A1.1(1,)]': 'none to 60', '306s3[A1.2(1,)]': 12}
+    D = 0 violation 1e-29 ; no term of F to four fields: True ; X {3: 0.001, 28: 2.648, 46: 5.355, 66: 3.0, 67: 0.353, 75: 4.001, 105: 0.353, 111: 3.0, 192: 2.355, 216: 1.001, 259: 1.354, 264: 4.001, 267: 4.002, 284: 1.001, 308: 3.0}
+    charm, Q 220 x u 140 x H 182 times [['46s0', '192p2[A2.3(-1, 0)]', '259p2[A2.3(1, 0)]', '267p2']]
+   H_u x L-type (columns 17p0 18p0 212s2 299s3 )
+       60s0 : >6 - - -
+       102s1 : >6 - - -
+       182p2 : >6 - - -
+       183p2 : - >6 >6 >6
+   up (columns 132s2 140p2 141p2 )
+       60s0 220p2 : 1 >6 -
+       60s0 221p2 : - - >6
+       60s0 270s2 : - - 3
+       102s1 220p2 : >6 1 -
+       102s1 221p2 : - - 1
+       102s1 270s2 : - - >6
+       182p2 220p2 : >6 4 -
+       182p2 221p2 : - - 4
+       182p2 270s2 : - - 0
+       183p2 221p2 : >6 4 -
+       183p2 270s2 : >6 0 -
+   down (columns 8s0 42p0 43p0 239p2 240p2 243s2 )
+       17p0 223p2 : >6 - >6 - 1 >6
+       17p0 269s2 : >6 - >6 - >6 3
+       18p0 222p2 : >6 - >6 - 1 >6
+       18p0 223p2 : - >6 - 1 - -
+       18p0 269s2 : - >6 - >6 - -
+       212s2 222p2 : >6 - >6 - >6 4
+       212s2 223p2 : - >6 - >6 - -
+       212s2 269s2 : - >6 - >6 - -
+       299s3 222p2 : >6 - 1 - >6 >6
+       299s3 223p2 : - 1 - >6 - -
+       299s3 269s2 : - >6 - >6 - -
+   lepton (columns 234s2 244p2 245p2 )
+       17p0 233s2 : 1 >6 -
+       17p0 275p2 : >6 3 -
+       17p0 291s3 : >6 1 -
+       18p0 233s2 : - - >6
+       18p0 275p2 : - - 3
+       18p0 276p2 : >6 3 -
+       18p0 291s3 : - - 1
+       212s2 233s2 : - - 4
+       212s2 275p2 : - - 0
+       212s2 276p2 : >6 0 -
+       212s2 291s3 : - - >6
+       299s3 233s2 : - - >6
+       299s3 275p2 : - - >6
+       299s3 276p2 : >6 >6 -
+       299s3 291s3 : - - >6
+   extra d (columns 9p0 10p0 39s0 )
+       8s0 : >6 - -
+       42p0 : - 1 >6
+       43p0 : 1 - -
+       239p2 : - >6 >6
+       240p2 : >6 - -
+       243s2 : >6 - -
+stored set 11 15 values | order of the R symmetry left 1 | least term of W with the values alone {46: 1, 76: 1, 190: 1, 217: 1, 257: 1, 265: 1, 283: 1} | 25 on False
+## light
+stored 0 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [] extra d [1.0, 1.1, 8.0] L [] | light H_u, H_d, d, L: 4 4 3 4
+    H_u along 60s0 : up masses [1.0, 'zero', 'zero']
+    H_u along 100s1 : up masses [1.0, 1.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 3.9, 'zero']
+    H_u along 183p2 : up masses [0.0, 8.1, 'zero']
+    H_d along 17p0 : down masses [4.9, 'zero', 'zero'] ; lepton masses [1.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb zero (60s0) V_tb zero (100s1) V_tb zero (182p2) V_tb zero (183p2)
+    H_d along 18p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [1.0, 1.0, 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb ~ value^0.0 (100s1) V_tb ~ value^4.0 (182p2) V_tb ~ value^3.9 (183p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 0.0, 'zero'] ; the heaviest down with the top: V_tb zero (60s0) V_tb zero (100s1) V_tb zero (182p2) V_tb zero (183p2)
+    H_d along 292s3 : down masses [8.1, 20.1, 'zero'] ; lepton masses [7.9, 8.1, 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb ~ value^0.0 (100s1) V_tb ~ value^4.0 (182p2) V_tb ~ value^3.9 (183p2)
+stored 1 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.1] extra d [1.0, 1.0, 12.0] L [10.0] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 100s1 : up masses [1.0, 1.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 5.1, 11.7]
+    H_u along 183p2 : up masses [0.0, 3.0, 8.1]
+    H_d along 18p0 : down masses [2.9, 'zero', 'zero'] ; lepton masses [0.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^1.9 (100s1) V_tb ~ value^5.0 (182p2) V_tb ~ value^4.9 (183p2)
+    H_d along 212s2 : down masses [5.0, 7.9, 'zero'] ; lepton masses [0.0, 1.0, 11.0] ; the heaviest down with the top: V_tb ~ value^1.9 (100s1) V_tb ~ value^4.9 (182p2) V_tb ~ value^4.9 (183p2)
+    H_d along 17p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [3.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (100s1) V_tb ~ value^2.9 (182p2) V_tb ~ value^3.1 (183p2)
+stored 2 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [8.1] extra d [1.0, 1.1, 8.0] L [7.9] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 182p2 : up masses [0.1, 4.0, 18.0]
+    H_u along 60s0 : up masses [1.0, 'zero', 'zero']
+    H_u along 183p2 : up masses [0.0, 4.0, 18.1]
+    H_d along 17p0 : down masses [1.0, 11.1, 'zero'] ; lepton masses [4.1, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^3.0 (182p2) V_tb ~ value^7.0 (60s0) V_tb ~ value^3.0 (183p2)
+    H_d along 212s2 : down masses [3.9, 7.3, 17.9] ; lepton masses [0.0, 0.1, 18.3] ; the heaviest down with the top: V_tb ~ value^3.0 (182p2) V_tb ~ value^7.0 (60s0) V_tb ~ value^3.0 (183p2)
+    H_d along 18p0 : down masses [1.1, 7.9, 'zero'] ; lepton masses [1.1, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^3.9 (182p2) V_tb ~ value^0.0 (60s0) V_tb ~ value^4.0 (183p2)
+stored 3 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.1] extra d [1.0, 1.0, 8.0] L [7.0] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 182p2 : up masses [0.0, 4.1, 7.7]
+    H_u along 102s1 : up masses [3.0, 3.1, 'zero']
+    H_u along 183p2 : up masses [0.0, 3.9, 7.8]
+    H_d along 18p0 : down masses [1.0, 2.9, 'zero'] ; lepton masses [1.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^8.2 (182p2) V_tb ~ value^1.8 (102s1) V_tb ~ value^5.9 (183p2)
+    H_d along 212s2 : down masses [4.0, 4.1, 13.2] ; lepton masses [0.0, 0.1, 6.9] ; the heaviest down with the top: V_tb ~ value^5.0 (182p2) V_tb ~ value^0.0 (102s1) V_tb ~ value^5.0 (183p2)
+    H_d along 17p0 : down masses [1.0, 1.1, 'zero'] ; lepton masses [2.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^8.1 (182p2) V_tb ~ value^1.7 (102s1) V_tb ~ value^5.9 (183p2)
+stored 4 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.1] extra d [1.0, 1.0, 12.0] L [10.0] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 102s1 : up masses [1.0, 1.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 5.1, 11.7]
+    H_u along 183p2 : up masses [0.0, 3.0, 8.1]
+    H_d along 18p0 : down masses [2.9, 'zero', 'zero'] ; lepton masses [0.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^1.9 (102s1) V_tb ~ value^5.0 (182p2) V_tb ~ value^4.9 (183p2)
+    H_d along 212s2 : down masses [5.0, 7.9, 'zero'] ; lepton masses [0.0, 1.0, 11.0] ; the heaviest down with the top: V_tb ~ value^1.9 (102s1) V_tb ~ value^4.9 (182p2) V_tb ~ value^4.9 (183p2)
+    H_d along 17p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [3.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (102s1) V_tb ~ value^2.9 (182p2) V_tb ~ value^3.1 (183p2)
+stored 5 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [8.1] extra d [1.0, 1.0] L [8.0] | light H_u, H_d, d, L: 3 3 4 3
+    H_u along 182p2 : up masses [0.0, 4.0, 'zero']
+    H_u along 60s0 : up masses [1.0, 3.0, 'zero']
+    H_u along 183p2 : up masses [0.0, 10.9, 'zero']
+    H_d along 17p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [3.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb zero (182p2) V_tb zero (60s0) V_tb zero (183p2)
+    H_d along 212s2 : down masses [4.0, 7.0, 'zero'] ; lepton masses [0.0, 0.0, 'zero'] ; the heaviest down with the top: V_tb zero (182p2) V_tb zero (60s0) V_tb zero (183p2)
+    H_d along 18p0 : down masses [1.0, 3.0, 'zero'] ; lepton masses [1.1, 3.0, 'zero'] ; the heaviest down with the top: V_tb ~ value^4.0 (182p2) V_tb ~ value^0.0 (60s0) V_tb ~ value^4.0 (183p2)
+stored 6 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.1] extra d [1.0, 1.1, 7.9] L [4.9] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 100s1 : up masses [1.0, 1.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 3.9, 7.9]
+    H_u along 183p2 : up masses [0.0, 3.9, 8.0]
+    H_d along 18p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [1.0, 1.0, 'zero'] ; the heaviest down with the top: V_tb ~ value^0.1 (100s1) V_tb ~ value^4.0 (182p2) V_tb ~ value^4.2 (183p2)
+    H_d along 212s2 : down masses [4.0, 4.1, 'zero'] ; lepton masses [0.0, 4.0, 12.2] ; the heaviest down with the top: V_tb ~ value^0.0 (100s1) V_tb ~ value^3.9 (182p2) V_tb ~ value^4.0 (183p2)
+    H_d along 17p0 : down masses [1.0, 'zero', 'zero'] ; lepton masses [1.0, 1.1, 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (100s1) V_tb ~ value^4.6 (182p2) V_tb ~ value^4.2 (183p2)
+stored 7 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.0, 13.0, 23.8] extra d [0.9, 1.0, 12.0] L [19.0] | light H_u, H_d, d, L: 1 1 3 3
+    H_u along 100s1 : up masses [0.4, 1.0, 18.8]
+    H_d along 212s2 : down masses [7.9, 21.8, 30.0] ; lepton masses [0.0, 1.1, 'zero'] ; the heaviest down with the top: V_tb ~ value^11.7 (100s1)
+stored 8 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [1.0, 9.0, 16.1, 20.0] extra d [1.0, 1.0, 8.0] L [8.0] | light H_u, H_d, d, L: 0 0 3 3
+stored 9 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [15.1] extra d [1.0, 1.1, 8.0] L [14.9] | light H_u, H_d, d, L: 3 3 3 3
+    H_u along 182p2 : up masses [0.0, 4.0, 11.0]
+    H_u along 60s0 : up masses [0.9, 1.0, 'zero']
+    H_u along 183p2 : up masses [0.1, 3.9, 10.9]
+    H_d along 17p0 : down masses [0.9, 1.1, 'zero'] ; lepton masses [1.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^11.1 (182p2) V_tb ~ value^6.9 (60s0) V_tb ~ value^17.9 (183p2)
+    H_d along 212s2 : down masses [4.0, 4.0, 21.0] ; lepton masses [0.0, 0.1, 18.3] ; the heaviest down with the top: V_tb ~ value^3.0 (182p2) V_tb ~ value^6.8 (60s0) V_tb ~ value^3.0 (183p2)
+    H_d along 18p0 : down masses [1.0, 1.1, 'zero'] ; lepton masses [1.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^11.1 (182p2) V_tb ~ value^6.9 (60s0) V_tb ~ value^17.9 (183p2)
+stored 10 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [] extra d [1.0, 1.0, 8.0] L [8.0] | light H_u, H_d, d, L: 4 4 3 3
+    H_u along 60s0 : up masses [1.0, 3.0, 'zero']
+    H_u along 102s1 : up masses [0.9, 1.1, 'zero']
+    H_u along 182p2 : up masses [0.0, 4.0, 'zero']
+    H_u along 183p2 : up masses [0.0, 10.9, 'zero']
+    H_d along 17p0 : down masses [1.0, 3.0, 'zero'] ; lepton masses [1.0, 1.1, 'zero'] ; the heaviest down with the top: V_tb zero (60s0) V_tb ~ value^0.0 (102s1) V_tb ~ value^4.0 (182p2) V_tb ~ value^4.0 (183p2)
+    H_d along 18p0 : down masses [1.1, 'zero', 'zero'] ; lepton masses [1.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (102s1) V_tb zero (182p2) V_tb zero (183p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (102s1) V_tb zero (182p2) V_tb zero (183p2)
+    H_d along 299s3 : down masses [11.8, 'zero', 'zero'] ; lepton masses [7.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (102s1) V_tb zero (182p2) V_tb zero (183p2)
+stored 11 | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [4.9, 8.0, 15.0, 18.2] extra d [0.9, 1.0, 7.9] L [13.1] | light H_u, H_d, d, L: 0 0 3 3
+197 on | order of the R symmetry left 1 | masses of the extra pairs in numbers of values: H [5.1, 15.0, 26.0] extra d [0.9, 1.0, 8.0] L [] | light H_u, H_d, d, L: 1 1 3 4
+    H_u along 100s1 : up masses ['zero', 'zero', 'zero']
+    H_d along 292s3 : down masses ['zero', 'zero', 'zero'] ; lepton masses [20.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^16.1 (100s1)
+mix 0 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 15.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [8.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 1 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 15.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [8.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 2 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 3 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 4 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 5 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 6 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 299s3 : down masses [3.9, 'zero', 'zero'] ; lepton masses [3.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 7 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 8 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 9 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 10 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+mix 11 | order of the R symmetry left 3 | masses of the extra pairs in numbers of values: H [1.9, 2.0] extra d [1.0, 1.0, 8.0] L [4.9] | light H_u, H_d, d, L: 2 2 3 3
+    H_u along 60s0 : up masses [1.0, 4.0, 'zero']
+    H_u along 182p2 : up masses [0.0, 1.0, 'zero']
+    H_d along 212s2 : down masses [4.0, 'zero', 'zero'] ; lepton masses [0.0, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+    H_d along 299s3 : down masses [10.9, 'zero', 'zero'] ; lepton masses [6.9, 'zero', 'zero'] ; the heaviest down with the top: V_tb ~ value^0.0 (60s0) V_tb zero (182p2)
+## set5
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+weak partners (same charges but the weak one, same right side): [('221p2', '223p2'), ('270s2', '269s2'), ('220p2', '222p2')]
+violation 1e-29 ; Yukawa / g of the terms with one value: {'top': 0.4352, 'bottom': 0.4352, 'tau': 0.4352} ; X of 268 5.716
+violation 2e-29 ; Yukawa / g of the terms with one value: {'top': 0.3651, 'bottom': 0.3651, 'tau': 0.3651} ; X of 268 4.022
+violation 5e-30 ; Yukawa / g of the terms with one value: {'top': 0.3716, 'bottom': 0.3716, 'tau': 0.3716} ; X of 268 4.168
+charm ['2s0[A2.3(1, -1)]', '26s0[A2.3(-1, 1)]', '268p2'] three factors eta sqrt(X), coefficient not computed: 7.9e-04
+strange ['2s0[A2.3(1, -1)]', '26s0[A2.3(-1, 1)]', '268p2'] three factors eta sqrt(X), coefficient not computed: 7.9e-04
+muon ['2s0[A2.3(1, -1)]', '26s0[A2.3(-1, 1)]', '268p2'] three factors eta sqrt(X), coefficient not computed: 7.9e-04
+forces left 41 ; ours, acting on ordinary matter (12, 12)
+rank of dF by number of values {6: 10, 7: 10} of 11 | F equations, least values in front of one more field: {'77s1': 1, '104s1': 2, '112s1': 9, '122s2': 2, '126p2': 2, '192p2': 1, '198p2': 6, '258p2': 2, '285s3': 5, '295s3': 1, '302s3': 1} | extra pair 39: least values with each d {'8s0': None, '42p0': {2: 1, 26: 1, 46: 2, 105: 1, 106: 1, 191: 1, 247: 1, 260: 1, 265: 1, 268: 1}, '43p0': None, '239p2': None, '240p2': None, '243s2': None}
+## set6
+X {'27s0[A2.3(1, 0)]': 2.99, '46s0': 4.99, '66s1[A1.2(1,)]': 3.02, '67s1[A1.2(-1,)]': 0.01, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 3.99, '104s1[A1.2(1,)][A2.3(1, 0)]': 0.01, '110s1[A1.1(1,)]': 3.01, '121s2[A2.3(0, 1)]': 0.01, '128p2[A2.3(1, 0)]': 0.01, '129p2[A2.3(1, 0)]': 0.01, '194p2[A2.3(1, -1)]': 1.97, '195p2[A2.3(1, -1)]': 0.01, '218p2[A1.1(1,)][A1.2(1,)]': 0.96, '262p2[A2.3(-1, 1)]': 1.0, '263p2[A2.3(-1, 1)]': 0.01, '266s2[A2.3(0, -1)]': 4.0, '267p2': 0.01, '268p2': 3.96, '288s3[A1.1(-1,)][A2.3(0, 1)]': 0.97, '306s3[A1.2(1,)]': 0.01, '309s3[A1.1(-1,)]': 3.0}
+least term of W with the values alone None | free directions of D = 0: 8
+fields 50 ; F equations that the charges allow 50 ; with a term to 60 fields 17
+   F of 4s0[A2.3(-1, 0)] : 9 values {'27s0[A2.3(1, 0)]': 1, '46s0': 1, '66s1[A1.2(1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '128p2[A2.3(1, 0)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 1}
+   F of 76s1[A1.2(-1,)][A2.3(0, -1)] : 3 values {'66s1[A1.2(1,)]': 1, '128p2[A2.3(1, 0)]': 1, '263p2[A2.3(-1, 1)]': 1}
+   F of 120s2[A2.3(1, -1)] : 3 values {'46s0': 1, '263p2[A2.3(-1, 1)]': 1, '268p2': 1}
+   F of 166p2 : 6 values {'46s0': 1, '121s2[A2.3(0, 1)]': 1, '194p2[A2.3(1, -1)]': 1, '262p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 1}
+   F of 167p2 : 6 values {'46s0': 1, '121s2[A2.3(0, 1)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 1}
+   F of 187s2[A1.1(1,)][A1.2(1,)] : 10 values {'46s0': 1, '66s1[A1.2(1,)]': 1, '67s1[A1.2(-1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '128p2[A2.3(1, 0)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 1, '309s3[A1.1(-1,)]': 1}
+   F of 197s2 : 3 values {'46s0': 1, '195p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1}
+   F of 202p2[A2.3(-1, 0)] : 7 values {'27s0[A2.3(1, 0)]': 1, '66s1[A1.2(1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '110s1[A1.1(1,)]': 1, '129p2[A2.3(1, 0)]': 1, '266s2[A2.3(0, -1)]': 1, '309s3[A1.1(-1,)]': 1}
+   F of 203p2[A2.3(-1, 0)] : 7 values {'27s0[A2.3(1, 0)]': 1, '46s0': 1, '110s1[A1.1(1,)]': 1, '121s2[A2.3(0, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '268p2': 1, '309s3[A1.1(-1,)]': 1}
+   F of 209s2[A1.1(-1,)][A1.2(-1,)] : 2 values {'218p2[A1.1(1,)][A1.2(1,)]': 1, '268p2': 1}
+   F of 248s2[A2.3(1, 0)] : 10 values {'46s0': 1, '66s1[A1.2(1,)]': 1, '67s1[A1.2(-1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '110s1[A1.1(1,)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '306s3[A1.2(1,)]': 1, '309s3[A1.1(-1,)]': 1}
+   F of 257s2 : 6 values {'46s0': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '195p2[A2.3(1, -1)]': 1, '218p2[A1.1(1,)][A1.2(1,)]': 1, '266s2[A2.3(0, -1)]': 1, '288s3[A1.1(-1,)][A2.3(0, 1)]': 1}
+   F of 260p2[A2.3(0, -1)] : 3 values {'46s0': 1, '121s2[A2.3(0, 1)]': 1, '267p2': 1}
+   F of 261p2[A2.3(0, -1)] : 3 values {'66s1[A1.2(1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '128p2[A2.3(1, 0)]': 1}
+   F of 283s3[A1.1(1,)][A2.3(-1, 0)] : 10 values {'27s0[A2.3(1, 0)]': 1, '46s0': 1, '66s1[A1.2(1,)]': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '128p2[A2.3(1, 0)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 1, '309s3[A1.1(-1,)]': 1}
+   F of 287s3[A1.1(-1,)][A2.3(1, -1)] : 6 values {'46s0': 1, '77s1[A1.2(-1,)][A2.3(-1, 1)]': 1, '110s1[A1.1(1,)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '306s3[A1.2(1,)]': 1}
+   F of 294s3[A1.1(1,)] : 9 values {'46s0': 2, '121s2[A2.3(0, 1)]': 1, '194p2[A2.3(1, -1)]': 1, '263p2[A2.3(-1, 1)]': 1, '266s2[A2.3(0, -1)]': 1, '267p2': 2, '309s3[A1.1(-1,)]': 1}
+heights [[1], [1], [4]]
+residual 2.7755575615628914e-16
+rank of dF over the even fields, terms to (values) {2: 12, 4: 13, 5: 16} of 17 ; equations with terms to four fields [2, 2, 2, 2, 2, 2]
+D = F = 0 to four fields: violation 8e-30 X {27: 3.0, 46: 4.57643, 66: 3.42357, 67: 0.0, 77: 3.50619, 104: 0.0, 110: 3.00502, 121: 0.49381, 128: 0.02304, 129: 0.40054, 194: 1.02374, 195: 0.05888, 218: 0.0776, 262: 0.05438, 263: 0.94562, 266: 4.0, 267: 3.37718, 268: 0.19423, 288: 0.08262, 306: 0.00502, 309: 3.0}
+D = F = 0 to four fields: violation 6e-30 X {27: 2.92985, 46: 4.94994, 66: 3.1202, 67: 0.07015, 77: 3.87956, 104: 0.07015, 110: 3.00535, 121: 0.12044, 128: 0.00066, 129: 0.11954, 194: 1.81944, 195: 0.01006, 218: 0.75401, 262: 0.00588, 263: 1.06426, 266: 4.0, 267: 3.85314, 268: 0.02131, 288: 0.75936, 306: 0.00535, 309: 3.0}
+D = F = 0 to four fields: violation 5e-30 X {27: 2.53817, 46: 5.01755, 66: 3.44428, 67: 0.46183, 77: 3.5167, 104: 0.46183, 110: 3.03308, 121: 0.4833, 128: 0.32172, 129: 0.12256, 194: 0.42323, 195: 1.11102, 218: 0.03934, 262: 1.05858, 263: 0.40325, 266: 4.0, 267: 0.97173, 268: 2.55091, 288: 0.07242, 306: 0.03308, 309: 3.0}
+D = F = 0 to four fields: violation 5e-30 X {27: 2.71928, 46: 4.85199, 66: 3.42873, 67: 0.28072, 77: 3.52415, 104: 0.28072, 110: 3.00945, 121: 0.47585, 128: 0.03984, 129: 0.38889, 194: 1.24827, 195: 0.12787, 218: 0.08597, 262: 0.119, 263: 1.16172, 266: 4.0, 267: 3.23086, 268: 0.33095, 288: 0.09542, 306: 0.00945, 309: 3.0}
+forces left 41 ; ours, acting on ordinary matter (12, 12)
+   H_u x L-type (columns 17p0 18p0 212s2 299s3 )
+       60s0 : >5 >5 >5 1
+       100s1 : >5 >5 >5 5
+       182p2 : >5 >5 >5 >5
+       183p2 : >5 >5 >5 >5
+   up (columns 132s2 140p2 141p2 )
+       60s0 220p2 : 1 >5 >5
+       60s0 221p2 : 1 >5 >5
+       60s0 270s2 : >5 >5 >5
+       100s1 220p2 : 5 1 >5
+       100s1 221p2 : 5 >5 1
+       100s1 270s2 : >5 >5 >5
+       182p2 220p2 : >5 4 4
+       182p2 221p2 : >5 4 4
+       182p2 270s2 : 4 >5 0
+       183p2 220p2 : >5 4 4
+       183p2 221p2 : >5 4 4
+       183p2 270s2 : 4 0 >5
+   down (columns 8s0 42p0 43p0 239p2 240p2 243s2 )
+       17p0 222p2 : >5 >5 >5 1 >5 >5
+       17p0 223p2 : >5 >5 >5 >5 1 >5
+       17p0 269s2 : >5 >5 >5 >5 >5 >5
+       18p0 222p2 : >5 >5 >5 >5 1 >5
+       18p0 223p2 : >5 >5 >5 1 1 >5
+       18p0 269s2 : >5 >5 >5 >5 >5 >5
+       212s2 222p2 : >5 >5 >5 >5 >5 4
+       212s2 223p2 : >5 >5 >5 >5 >5 4
+       212s2 269s2 : >5 >5 >5 4 4 >5
+       299s3 222p2 : >5 >5 1 >5 >5 >5
+       299s3 223p2 : >5 1 >5 >5 >5 >5
+       299s3 269s2 : >5 >5 >5 >5 >5 >5
+   lepton (columns 234s2 244p2 245p2 )
+       17p0 233s2 : 1 >5 >5
+       17p0 275p2 : >5 >5 >5
+       17p0 276p2 : >5 >5 >5
+       17p0 291s3 : 5 1 >5
+       18p0 233s2 : 1 >5 >5
+       18p0 275p2 : >5 >5 >5
+       18p0 276p2 : >5 >5 >5
+       18p0 291s3 : 5 >5 1
+       212s2 233s2 : >5 4 4
+       212s2 275p2 : 4 >5 0
+       212s2 276p2 : 4 0 >5
+       212s2 291s3 : >5 >5 >5
+       299s3 233s2 : >5 >5 >5
+       299s3 275p2 : >5 >5 >5
+       299s3 276p2 : >5 >5 >5
+       299s3 291s3 : >5 >5 >5
+   extra d (columns 9p0 10p0 39s0 )
+       8s0 : >5 >5 >5
+       42p0 : >5 1 >5
+       43p0 : 1 >5 >5
+       239p2 : >5 >5 >5
+       240p2 : >5 >5 >5
+       243s2 : >5 >5 >5

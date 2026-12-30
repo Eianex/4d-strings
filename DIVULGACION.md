@@ -1,6 +1,103 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, séptima entrada): dos caminos de 10 a 4, y por qué seis direcciones se quedan sin tamaño
+## Lo último (30 de diciembre, octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
+
+**En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
+
+### 1. La regla, en tres pasos
+
+Una cuerda vibra de lado. Dos dimensiones no cuentan para eso: el tiempo y la dirección en que avanza la onda. Por eso siempre sumamos 2.
+
+1. **Hay una cuerda.** Cada dirección en la que vibra resta 1/24 a su energía. Para que exista una partícula sin masa, como el fotón, hay que llegar a 1: 24 × 1/24 = 1. Son 24 direcciones. 24 + 2 = **26**.
+2. **El quark tiene espín.** Un lado de la cuerda lleva entonces, junto a cada vibración, una compañera que resta otro 1/48. Cada dirección resta 1/24 + 1/48 = 2/48 + 1/48 = 1/16, y ahora hay que llegar a 1/2: 8 × 1/16 = 1/2. Son 8 direcciones. 8 + 2 = **10**.
+3. **El quark no es el espejo del antiquark.** Aquí hay que girar.
+
+### 2. Qué le pasa a la mano al girar planos
+
+Las partículas tienen **mano**: son zurdas o diestras según giren respecto a su movimiento. Un quark zurdo siente la fuerza débil. Un antiquark zurdo, no. Es un hecho medido.
+
+Las 8 direcciones forman 4 planos, como cuatro hojas de papel. Cada hoja lleva una flecha, el espín, que apunta arriba o abajo. Tres reglas:
+
+- al pasar de partícula a antipartícula se dan la vuelta las cuatro flechas;
+- si giramos una hoja, deja de ser espacio y su flecha ya no se ve;
+- la mano es el *producto* de las flechas que se ven: arriba vale +1 y abajo −1.
+
+Dar la vuelta a una flecha multiplica por −1. Vamos girando hojas una a una:
+
+| hojas giradas | flechas que se ven | la mano se multiplica por | ¿cambia? | dimensiones |
+|---|---|---|---|---|
+| 0 | 4 | (−1)(−1)(−1)(−1) = +1 | no | 8 + 2 = 10 |
+| 1 | 3 | (−1)(−1)(−1) = −1 | sí | 6 + 2 = 8 |
+| 2 | 2 | (−1)(−1) = +1 | no | 4 + 2 = 6 |
+| **3** | **1** | **−1** | **sí** | **2 + 2 = 4** |
+| 4 | 0 | no queda nada que cambiar | no | 0 + 2 = 2 |
+
+Si la mano *no* cambia, el quark zurdo y su antiquark zurdo vienen en la misma pareja, y los dos sienten la fuerza débil igual. No es nuestro mundo. Quedan dos casos, el 1 y el 3. Con una hoja girada, quarks como los nuestros dejan una suma que debería dar cero y no da. Queda **el 3**.
+
+La regla corta: **un número impar de hojas, y que no sea una.** *Demostrado a mano. Astra, otro modelo del proyecto, revisó la parte central.*
+
+¿Explica esto por qué el mundo tiene cuatro dimensiones? **No.** La mano de los quarks se midió en nuestro mundo, que ya tiene cuatro. Lo que dice es que las dos cosas van juntas.
+
+### 3. Tres colores por un sexto
+
+Ahora, las partículas. Una **familia** es este lote: el quark up, el quark down, el electrón y su neutrino. ¿Por qué ese lote y no otro?
+
+En física cuántica hay sumas de cargas que tienen que dar cero. Si no, las probabilidades dejan de sumar 1 y la teoría se rompe. Una de ellas suma la **hipercarga**, que es la carga eléctrica media de cada pareja:
+
+1. El quark izquierdo es la pareja up y down. Sus cargas son 2/3 y −1/3. La media es (2/3 − 1/3) ÷ 2 = 1/6.
+2. El leptón izquierdo es la pareja neutrino y electrón. Sus cargas son 0 y −1. La media es −1/2.
+3. El quark viene en tres colores: 3 × 1/6 = 1/2.
+4. El leptón no tiene color: 1 × (−1/2) = −1/2.
+5. Sumamos: 1/2 − 1/2 = **0**.
+
+Un lote de quarks solo deja 1/2 de sobra. Con dos lotes sobra 1. Cada lote de quarks necesita el suyo de leptones, siempre. *Sigue tú: con tres lotes de quarks, 3 × 1/2 = 3/2, y hacen falta tres de leptones.*
+
+Esto se sabía desde hace décadas. Lo que añade la cuerda es la lista. En una teoría cualquiera se podrían inventar otras partículas para tapar el hueco. En la cuerda, una partícula ligera tiene un presupuesto, y casi nada cabe. Hay cinco sumas como esa. Con la lista de la cuerda, la única salida es **la familia completa, repetida**.
+
+Así que el electrón ya no es algo que metemos: *si hay quarks como los nuestros, tiene que haber electrones y neutrinos: un lote por cada lote de quarks.*
+
+**La letra pequeña.** Vale con el color y la fuerza débil en su versión más simple, con un fotón sin masa y con cargas enteras cuando los quarks se atan entre sí. Astra ha encontrado qué pasa si aflojamos: con otra fuerza oculta que ate partículas caben cuatro familias de quarks sin ningún electrón. Y con cargas de media unidad también hay lotes raros que cuadran. Esos los quita el experimento, no la teoría. *La cuenta es exacta; Astra la ha repetido por su cuenta.*
+
+### 4. Por qué tres hojas dan tres copias
+
+Volvamos a las hojas giradas, ahora un tercio de vuelta cada una. Hay dos maneras de que nazca una partícula.
+
+**Primera manera: en las hojas.** La partícula necesita una vibración de una hoja girada, para que su marca de un tercio cancele la de sus cargas. ¿De qué hoja? Las tres giran igual, así que vale cualquiera:
+
+- hoja A: una copia;
+- hoja B: otra copia, con las mismas cargas;
+- hoja C: otra más.
+
+1 + 1 + 1 = **3**.
+
+**Segunda manera: en los puntos quietos.** Al girar una hoja un tercio, hay puntos que no se mueven, como el centro de un disco. En una hoja con dibujo de triángulos hay 3. En las tres hojas:
+
+- una hoja: 3;
+- dos hojas: 3 × 3 = 9;
+- tres hojas: 3 × 3 × 3 = 27.
+
+En nuestras cuerdas gira solo uno de los dos lados, y a cada lado le toca la raíz cuadrada. Además, la pieza que hemos elegido para ese lado, una red llamada E₆, reparte las partículas en 3 clases. Queda √(27 ÷ 3) = √9 = **3**.
+
+Las dos maneras dan 3. Sumes como sumes, el número de familias es 0, 3, 6, 9… Es la tabla del tres. El 0 significa que materia y antimateria son espejos, y no lo son. **El menor que queda es el 3.**
+
+¿Hemos explicado las tres familias? Todavía no, por dos motivos:
+
+- **Seis y nueve también valen.** Entre 631 cuerdas que teníamos guardadas, el menor número posible es tres en 362 y seis en 140. Nada obliga a la naturaleza a quedarse con el más pequeño.
+- **La pieza E₆ la elegimos nosotros.** Con otra, los puntos dan una sola copia. Hemos buscado una razón física para E₆ y no la hay entre las seis que probamos.
+
+*La cuenta está demostrada y ya se conocía; lo de las 631, con un programa.*
+
+Hay una cuerda nuestra hecha así, **M60**. En nuestra cuerda principal, **M56**, el giro lleva una media vuelta de más, y el tres es solo uno de los números que caben.
+
+### 5. Unos números que no eran la causa
+
+Durante días escribimos el tercer paso con los números 1/6, 1/72 y 1/144. La cuenta está bien hecha, pero **no son la causa del 4**. Describen el giro concreto de M56, el que lleva la media vuelta de más. Si se quita, la energía de ese lado es 0, y las dimensiones siguen siendo cuatro. La causa que tenemos es más sencilla: 8 − 6 = 2.
+
+También decíamos que la cuerda gira por un solo lado *porque* hay materia con mano. No es verdad: eso lo ponemos aparte.
+
+**Qué viene.** Quedan tres preguntas grandes: por qué dos direcciones son enormes y las otras seis diminutas, por qué E₆ y por qué hay justo estas fuerzas. Empezamos por la primera. La pregunta es si en M56 algo empuja a las escondidas a crecer o las sujeta. Son 32 números, y se están calculando. Todavía no dicen nada.
+
+## 30 de diciembre (séptima entrada): dos caminos de 10 a 4, y por qué seis direcciones se quedan sin tamaño
 
 **En una frase.** De 10 a 4 dimensiones se puede bajar de un salto, con un tercio de vuelta, o de dos, con dos medias vueltas; y al girar, las direcciones escondidas pierden la partícula que mediría su tamaño. Además, una cuerda con un solo top pesado sin ayuda del 2, y una lista de partículas que no deberían existir.
 

@@ -627,3 +627,10 @@
 ~m60|leysegundo2|el top no pide el 2
 ~leycomun|m56|un monopolo de una unidad la excluiría
 ~leycomun|leydilaton|cuánto tiene que pesar
+~leyfamiliaentera|leymedias|vale igual en los dos caminos
+~leyfamiliaentera|m51|con dos copias de cada fuerza no vale
+~leytresmenor|m60|tres es su menor número de familias
+~leytresmenor|m56|ahí el tres no está protegido
+~leytresmenor|leycopias|la misma cuenta, con lo que la rompe
+~leynumeros|leytorres|qué son esos números
+~leynocrecen|m56abre|el plano que hay que mirar

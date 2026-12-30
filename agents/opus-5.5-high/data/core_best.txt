@@ -1,0 +1,23 @@
+== M1 551D40AD725A
+fields {'H': 6, 'L': 9, 'Q': 4, 'Qb': 1, 'T0,0,2,0': 1, 'T1,1,0,0': 1, 'd': 11, 'db': 8, 'e': 5, 'eb': 2, 'u': 3} | types ['1', 'H', 'L', 'Q', 'Qb', 'T0,0,2,0', 'T1,1,0,0', 'd', 'db', 'e', 'eb', 'u']
+IDENTITY  down - lepton + 4 octets - triplets = Hu + Hd - W : True | times 2, 3, 6: [True, True, True]
+order of the charge of W in G: 3
+control, one field left out: 0 of 46 hold
+independent symmetries of order p (hypercharge included), p = 2, 3, 5, 7: [15, 16, 15, 15]
+Higgs mass itself allowed with every value off: 0 of 54 | largest number 1296
+== M61 7FC8358B7819
+fields {'H': 5, 'L': 8, 'Q': 5, 'Qb': 2, 'T0,0,2,0': 3, 'T1,1,0,0': 2, 'd': 11, 'db': 8, 'e': 7, 'eb': 4, 'u': 3} | types ['1', 'H', 'L', 'Q', 'Qb', 'T0,0,2,0', 'T1,1,0,0', 'd', 'db', 'e', 'eb', 'u']
+IDENTITY  down - lepton + 4 octets - triplets = Hu + Hd - W : True | times 2, 3, 6: [True, True, True]
+order of the charge of W in G: 3
+control, one field left out: 0 of 50 hold
+independent symmetries of order p (hypercharge included), p = 2, 3, 5, 7: [15, 16, 15, 15]
+Higgs mass itself allowed with every value off: 0 of 40 | largest number 3888
+== M62 8F71D8187AE6
+fields {'H': 6, 'L': 9, 'Q': 6, 'Qb': 3, 'd': 11, 'db': 8, 'e': 4, 'eb': 1, 'u': 3} | types ['1', 'H', 'L', 'Q', 'Qb', 'd', 'db', 'e', 'eb', 'u']
+IDENTITY  down - lepton + 4 octets - triplets = Hu + Hd - W : True | times 2, 3, 6: [True, True, True]
+order of the charge of W in G: 3
+control, one field left out: 0 of 48 hold
+independent symmetries of order p (hypercharge included), p = 2, 3, 5, 7: [15, 16, 15, 15]
+Higgs mass itself allowed with every value off: 0 of 54 | largest number 1296
+== M1, counts of characters (temporary program): protected pair + extra pairs | + up and down | + leptons
+order 2: 756 | 0 | 0    order 3, W neutral: 175752 | 5940 | 0    order 3, W charged: 67041 | 1449 | 0    order 4: 1809040 | 21216 | 0 (of 37552128)

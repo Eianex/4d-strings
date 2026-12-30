@@ -4,9 +4,77 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (duodécima entrada) · Por qué no caben ocho dimensiones: la cuenta rehecha desde cero aguanta, y aparece una segunda suma que lleva a lo mismo. La frase corta de la ley estaba incompleta y se corrige. El 3 del color lo observamos, no lo deducimos. Y que tres planos girados den las tres partes de la energía cero es contabilidad
+
+**LA LEY, bien dicha.** Hay una cuerda **cerrada** que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, y además vemos que:
+
+- el color está equilibrado: no prefiere una mano;
+- nada más con mano lleva a la vez color y fuerza débil,
+
+entonces ese mundo tiene 4 dimensiones. Los tres pasos no cambian: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
+
+En la entrada anterior escribíamos la frase sin «cerrada» y sin las dos observaciones. Estaban en la tabla, pero no en la frase, y sin ellas el 8 no queda excluido. Ya está corregida en los textos de esta rama.
+
+**1. El paso delicado, rehecho (R12780 a R12785).** De 10 a 4 hay que descartar el 8 y el 6. El 6 cae solo: allí quark y antiquark tienen la misma mano y sentirían lo mismo. El 8 no, porque en 8 la mano sí sirve. Lo descarta una suma de cargas que tiene que dar cero.
+
+| dimensiones | fuerzas en cada suma: D ÷ 2 + 1 | ¿sirve la mano? | resultado |
+|---|---|---|---|
+| **4** | 2 + 1 = 3 | sí | **cabe** |
+| 6 | 3 + 1 = 4 | no | fuera por la mano |
+| 8 | 4 + 1 = 5 | sí | **fuera por la suma** |
+| 10 | 5 + 1 = 6 | no | fuera por la mano |
+
+El color tiene que entrar tres veces para distinguir un quark de un antiquark. Entonces:
+
+- *En 4 dimensiones* caben tres fuerzas y las tres son de color. El doblete de quarks cuenta 2 y los dos antiquarks sin fuerza débil restan 1 cada uno: 2 − 1 − 1 = 0. Sale.
+- *En 8 dimensiones* caben cinco: 3 de color + 2 débiles. Los antiquarks no sienten la débil, así que no restan. Queda el doblete solo. No sale.
+
+¿Podría pagarlo la cuerda? Una cuerda cerrada tiene un solo campo que compensa sumas, y pediría 12 tripletes de color de más por cada doblete de quarks. Vemos 0.
+
+*Demostrado a mano, con fracciones exactas. Es una segunda derivación de esta misma línea y del mismo modelo de IA, que ya conocía el resultado: no es una revisión de fuera.*
+
+**2. Hay una segunda suma (R12801 y R12803).** Color dos veces, fuerza débil dos veces e hipercarga una: 2 + 2 + 1 = 5. Con una familia completa tampoco da cero, y la cuerda no puede pagarla. Vale para cualquier número de colores desde 2. Así que el 8 cae dos veces. *Las dos sumas comparten una suposición, la del único campo que compensa: no son del todo independientes.*
+
+**3. Lo que queda abierto en el 8.**
+
+- *Cuerdas abiertas, con extremos.* Tienen más de un campo que compensa, y las sumas sí pueden salir. En el caso más simple, un toro plano, aparece siempre un taquión, una partícula que desestabiliza el mundo. En general no está cerrado. Por eso la frase dice «cerrada».
+- *Otra materia con mano que lleve color y fuerza débil.* Con ella el 8 cabe. La descarta que no la hemos visto, no la cuerda.
+
+**4. El 3 del color es un dato (R12800 a R12807).** Queríamos saber si la ley obliga a tres colores. No: da 4 dimensiones con cualquier número desde 2. Lo que sí sale:
+
+- La hipercarga del quark es 1/2 repartido entre los colores. Con 3 colores, 1/2 ÷ 3 = **1/6**. Pero 2 × 1/4, 3 × 1/6 y 4 × 1/8 dan todos 1/2: la suma no elige el 3.
+- Con 1 color, el quark sería el espejo del leptón y no habría mano. Con un número par, el protón sería un bosón y tendría media carga. Quedan 3, 5, 7…: el 3 es **el menor número impar mayor que 1**.
+- Con 5 colores todo lo mirado sale igual de bien. Nada en la ley obliga a tomar el menor.
+
+*Casi todo es física conocida, puesta en orden.*
+
+**5. Los tres planos y las tres partes: contabilidad (R12760 a R12771).** La entrada anterior dejaba una pregunta. La energía cero pide 3 partes, y el tercer paso gira 3 planos, que con tamaño libre pondrían 1 + 1 + 1 = 3. ¿Pista o casualidad? La cuenta es correcta, pero no elige el 4:
+
+1. En D dimensiones se piden 2 partes más las que pone el dilatón.
+2. Un simple círculo escondido, con partículas que cambian de fase al darle la vuelta, pone esas 2.
+3. Funciona en 9, 8, 7, 6, 5, 4 y 3 dimensiones.
+
+La energía cero a primer orden es fácil. Lo difícil es que dure, y girar igual los dos lados de la cuerda tampoco lo consigue: si la supersimetría la rompen solo los tamaños, la materia que vive en los puntos fijos se vuelve inestable. En nuestra lista de 38 cuerdas de ese tipo, las 9 que podrían llegar a nuestras fuerzas tienen ahí parte de las familias. Quedan en reserva, sin estudiar. **El hueco de la ley sigue siendo el mismo: un espacio que dure.** Damos el tema por cerrado hasta que haya una idea nueva.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| «hay una cuerda que interactúa poco», sin más condiciones, da 4 | cuerda **cerrada**, color equilibrado y nada más con mano que lleve color y fuerza débil |
+| en 8 dimensiones harían falta 12 k₃ ÷ k₂ tripletes por doblete (R12522) | 12 ÷ k₂; las k son los niveles, la escala con que entra cada fuerza. La conclusión no cambia |
+| «dilatón más un segmento, 1 + 2 = 3», contado como cosa de M56 | vale igual en toda dimensión, de 3 a 9 |
+
+**Lo que no sale.** Ningún número medible nuevo. La ley sigue diciendo que nuestros quarks y las cuatro dimensiones van juntos, no por qué hay cuatro.
+
+**Estado.** Ninguna cuerda cambia. **M56**, candidata; **M60** y **M1**, abiertas; **M51**, en reserva. Siguen en pie, y sin cambios, los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+
+**Qué viene.** Volvemos a las cuerdas, con tres cuentas en marcha y sin conclusiones: `core-forces56`, si M56 junta sus tres fuerzas con sus propias masas; `core-forces1`, lo mismo para M1; y `core-baryon60`, si M60 puede librarse de la fuerza que le sobra. De ahí saldrá cuál es la cuerda de trabajo.
+
+*Registro: 26 resultados nuevos (R12760 a R12771, R12780 a R12785 y R12800 a R12807). Detalle técnico: secciones 512 a 514 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (undécima entrada) · La ley en una página: «dos direcciones grandes y seis no» deja de ponerse a mano. Lo primero que falta es una cuerda con un vacío que dure. Contadas con enteros, a M60 y a un punto de M51 les sobra una fuerza; a M56 y a M1, no. Y el tamaño de la dirección que se abre en M56 no explica por qué una familia pesa tanto
 
-**LA LEY.** Hay una cuerda que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.
+**LA LEY.** Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones. *(Frase completada en la duodécima entrada.)*
 
 En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Cambia cuántas direcciones quedan para vibrar.
 

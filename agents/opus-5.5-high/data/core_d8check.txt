@@ -1,0 +1,13 @@
+trC^5 = 5/6 trC^2 trC^3: True
+sextet: trC^3 = 7 x triplet; trC^5 = 155/6 trC^2 trC^3
+n_Q (3,2) + n_3 (3,1): {'trC^2': (n_3 + 2*n_Q)/144, 'trW^2': n_Q/12, 'Y^2': 0, 'trR^2': -(n_3 + 2*n_Q)/288}
+one observed family, factor of trC^3: {'trC^2': 0, 'trW^2': 1/12, 'Y^2': -1/24, 'trR^2': 0}
+the same family in D = 4, whole six-form: 0
+4 (3,2) + (3b,3) + 5 (3b,1), whole ten-form: 0
+k3 read from the sums: (n_3 + 31*n_6 + 2*n_Q)/(n_3 + 7*n_6 + 2*n_Q) ; k2: 12*n_Q/(n_3 + 7*n_6 + 2*n_Q)
+SU(9)^2, colour level 2: whole ten-form 0 ; one SU(9), level 1: {'trC^2': 1/4, 'trW^2': 1/4, 'Y^2': 0, 'trR^2': -1/8}
+hand of the antiparticle: {4: 'flips', 6: 'kept', 8: 'flips', 10: 'kept'}
+spin side in D = 8: c = 3 , allowed R energy 1/8 , three weak partners cost 3/16 , eight coloured ones 1/2
+SO(32) with flux: n_Q = 2, N_3 = 24, N_3/n_Q = 12
+  ten-form where the four-form vanishes: ['0', '0', '0', '0'] ; elsewhere nonzero: True
+branes at one angle: n_Q, N_3 = (1, 0)

@@ -2,9 +2,9 @@
  "date": "2026-12-30",
  "counts": {
   "abierto": 245,
-  "resultado": 181,
-  "apartado": 468,
-  "en reserva": 188,
+  "resultado": 182,
+  "apartado": 470,
+  "en reserva": 189,
   "descartado": 223,
   "candidato": 4,
   "fuera de alcance": 20
@@ -36,6 +36,10 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); el último, porque la materia no es el espejo de la antimateria. Se llega con un tercio de vuelta o con dos medias vueltas",
    "dates": "7–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
     "agents/opus-5.5-high/reports/core-trunk.md",
     "R12680-R12690",
     "agents/opus-5.5-high/reports/core-side.md",
@@ -86,8 +90,8 @@
     "notes/prime-intercept-rule.md",
     "R001"
    ],
-   "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda que interactúa poco, y si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
-   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Lo que sigue a mano son cuatro frases: una cuerda cerrada que interactúa poco, como mucho un juego de compañeros por lado, un espacio plano que dura y un interior normal. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias."
+   "reason": "Abierta, y es el centro del trabajo. En una frase: hay una cuerda cerrada que interactúa poco, y si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones. Une hechos observados; no explica por qué hay cuatro dimensiones, y no da el 2 × 3 de la operación. La regla del tercer paso cabe en una frase: el número de planos que giran es impar y no es uno. Lo que se deduce es que giran tres planos. Se puede hacer con un tercio de vuelta, de 10 a 4, o con dos medias vueltas, 10, 6 y 4: el giro de un tercio sale solo si se pide una única operación, y eso lo ponemos nosotros. Quedan además dos versiones anteriores. La A pide que nada girado empiece bajo cero, y de ella sale el 3. La B pide dos primos distintos: solo caben el 2 y el 3, y quedan 4 dimensiones. Se juntan en M54, pero no con nuestra hipercarga: para nuestra cuerda basta la B. Lo más firme es un balance: una vibración que gira devuelve la energía que debe y una quieta no. De ahí salen 24, 8 y 2 direcciones, si lo girado empieza en cero.",
+   "text": "Con la cuenta de la versión A, paso 1: 2 + 24 ÷ 1 = 26. Paso 2: 2 + 24 ÷ (1 + 2) = 10. Paso 3: 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. Los denominadores cuentan las maneras de cerrar la cuerda con la operación de cada paso. En el paso 2, empezar en cero es lo mismo que ser estable. En el 3 falta la causa. Aparte, un hecho observado da cuatro dimensiones, con un giro o con varios: la fuerza débil distingue un quark de un antiquark de la misma mano. Quedan preguntas: por qué lo girado empezaría en cero, qué dato pide el 3, por qué existe la segunda operación que da tres familias en algunas cuerdas, y cómo se hace grande el plano quieto. Por qué solo dos direcciones pueden ser espacio tiene ya media respuesta: al girar un solo lado, las seis escondidas pierden su tamaño neutro. Se han retirado dos argumentos a favor del 3: el número de familias y que los puntos fijos no pesen. Tampoco el 2 × 3 fabrica las tres familias, ni el 1/6 la hipercarga. En la versión B, la fórmula con 1/6, 1/72 y 1/144 describe el modelo con el 2 de más; no es la causa del 4. Tampoco el top pide ese 2: una cuerda con el tercio solo, M60, deja un único quark up pesado. Y la ley deja libre un número: la intensidad común de las fuerzas. Del tronco de tres pasos salen dos ramas que piden algo más: una dice qué partículas neutras quedan; la otra, que la materia con mano viene en familias enteras. Dos cosas que poníamos a mano sobran: que el lado de las cargas no gire y que cada fuerza entre una sola vez; esta última solo la pide la rama de las familias enteras. «Dos direcciones grandes, seis no» ya no es una frase puesta a mano: el dos sale de la mano del quark y las otras seis tienen un techo de unas cien longitudes de cuerda. Lo que sigue a mano son cuatro frases: una cuerda cerrada que interactúa poco, como mucho un juego de compañeros por lado, un espacio plano que dura y un interior normal. Falta una cuerda en la que se demuestre que dura. El 4 es una comprobación superada, no una predicción, y no sale ningún número que se pueda medir. Tampoco explica las tres familias, ni los tres colores: el 3 del color se observa."
   },
   {
    "id": "leyclases",
@@ -176,6 +180,8 @@
    "cases": "26 = 2 + 24; 10 = 2 + 8; 4 = 2 + (8 − 6); planos que giran: un número impar, y no uno",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
     "agents/opus-5.5-high/reports/core-trunk.md",
     "R12680-R12690",
     "agents/opus-5.5-high/reports/core-free.md",
@@ -194,7 +200,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado con condiciones: el paso 1 es el punto de partida, y los pasos 2 y 3 usan un solo hecho: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. El electrón ya no hace falta como dato.",
-   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran tres frases: que actúe una sola operación, que conserve la supersimetría y, corregido el 30 de diciembre, que los campos internos sean libres. Basta un interior normal, de energías discretas. Siguen impuestas cuatro frases: una cuerda cerrada que interactúa poco a toda distancia; como mucho un juego de compañeros de espín en cada lado; un espacio plano, igual en todas partes y que dura; y un interior normal. Que solo un lado tenga compañeros ya se deduce. También hace falta otro dato que se olvidaba: el color no tiene mano neta; sin él, 8 dimensiones no caen. Que el giro actúe solo en un lado de la cuerda no sale de aquí, y tampoco hace falta. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Dicho sin la palabra «grande», para no dar vueltas en círculo: de todos los mundos con un número de direcciones sin fin de 3 a 10, solo el de 4 admite nuestro quark. Demostrado a mano por esta línea y revisado por Astra por su cuenta (su R8391): se sostiene, y basta mirar las operaciones de dos en dos. La misma revisión enseña que el 3 no es obligatorio: también valen dos medias vueltas."
+   "text": "El hecho, dicho con precisión: el quark de mano izquierda siente la fuerza débil y el antiquark de mano izquierda no. En 10 y en 6 dimensiones los dos la sentirían, porque tienen la misma mano. En 8, los quarks dejan una inconsistencia que la cuerda no puede compensar. Queda el 4. Y si una dirección interna se quedara quieta, cada partícula tendría un gemelo de la otra mano: giran las seis, y 8 − 6 = 2. Ahora se deduce que lo quieto es espacio, y sobran tres frases: que actúe una sola operación, que conserve la supersimetría y, corregido el 30 de diciembre, que los campos internos sean libres. Basta un interior normal, de energías discretas. Siguen impuestas cuatro frases: una cuerda cerrada que interactúa poco a toda distancia; como mucho un juego de compañeros de espín en cada lado; un espacio plano, igual en todas partes y que dura; y un interior normal. Que solo un lado tenga compañeros ya se deduce. También hacen falta dos datos que la frase corta callaba: el color no tiene mano neta, y nada más con mano lleva a la vez color y fuerza débil. Sin ellos, o con una cuerda abierta, 8 dimensiones no quedan excluidas. Que el giro actúe solo en un lado de la cuerda no sale de aquí, y tampoco hace falta. Si solo se dice que el quark derecho no siente la débil, no basta: hay cuerdas de 10 y de 6 dimensiones que lo cumplen. La mano se midió en cuatro dimensiones, así que une dos hechos y no explica por qué son cuatro. Dicho sin la palabra «grande», para no dar vueltas en círculo: de todos los mundos con un número de direcciones sin fin de 3 a 10, solo el de 4 admite nuestro quark. Demostrado a mano por esta línea y revisado por Astra por su cuenta (su R8391): se sostiene, y basta mirar las operaciones de dos en dos. La misma revisión enseña que el 3 no es obligatorio: también valen dos medias vueltas."
   },
   {
    "id": "leymedias",
@@ -3236,8 +3242,10 @@
    "certainty": "demostrado",
    "name": "Con los quarks que se ven, solo caben cuatro dimensiones",
    "cases": "dimensiones de 2 a 10",
-   "dates": "27 dic",
+   "dates": "27–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
     "agents/opus-5.5-high/reports/origin-review.md",
     "R8380",
     "R8381",
@@ -3345,8 +3353,10 @@
    "certainty": "demostrado",
    "name": "Tres colores no son especiales",
    "cases": "de 1 a 12 colores",
-   "dates": "27 dic",
+   "dates": "27–30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
     "agents/opus-5.5-high/reports/origin-review.md",
     "R8384-R8386",
     "agents/opus-5.5-high/reports/origin-2.md",
@@ -7004,6 +7014,80 @@
    "text": "En M56 los seis neutros que hacen falta reciben masa, y el neutrino más pesado sale de unas 3 cienmilésimas de eV cuando hacen falta 0,05. En los tres puntos de M60 dos o tres neutrinos se unen a campos sin masa y pesarían unos 115 GeV, salvo que un término de ocho valores lo arregle. Son órdenes de magnitud, con coeficientes de tamaño 1."
   },
   {
+   "id": "leyd8",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Por qué ocho dimensiones no valen",
+   "cases": "fuerzas en cada suma: 3 en D = 4, 5 en D = 8; el color ocupa 3; 12 tripletes por doblete, y hay 0",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-d8check.md",
+    "R12780-R12785",
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12801",
+    "R12803",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado con tres condiciones: D = 8 queda excluida, y una segunda derivación de esta misma línea lo confirma. No es una revisión de fuera.",
+   "text": "Las sumas de cargas que han de dar cero llevan D ÷ 2 + 1 fuerzas. El color tiene que entrar tres veces para distinguir un quark de un antiquark. En 4 dimensiones caben tres, y sale 2 − 1 − 1 = 0. En 8 caben cinco: tres de color y dos débiles, y esa suma solo la nota el quark doble; nadie la compensa. La cuerda cerrada tiene un solo campo que podría pagarla y pediría 12 tripletes de color netos por cada doblete. Hay además una segunda suma, color dos veces, débil dos veces e hipercarga una, que también la excluye; las dos suponen ese único campo. Condiciones: cuerda cerrada, color sin mano neta y nada más con mano que lleve color y fuerza débil. Abierto: con cuerdas de extremos abiertos las sumas pueden salir; en un toro plano aparece siempre un taquión, en general no se sabe. Corregido: son 12 ÷ k₂ tripletes, no 12 k₃ ÷ k₂."
+  },
+  {
+   "id": "leytrescolores",
+   "parent": "leytrespasos",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: que los tres colores salgan de la ley",
+   "cases": "hipercarga del quark 1/2 ÷ N: 1/2, 1/4, 1/6, 1/8, 1/10; pasan 3, 5, 7…",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-three-colours.md",
+    "R12800-R12807",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: el 3 del color se observa, no se deduce. La ley da cuatro dimensiones con cualquier número de colores desde dos.",
+   "text": "El 1/6 del quark es 1/2 repartido entre tres colores, pero el producto da 1/2 con cualquier número. Con un color no hay mano: el quark sería el espejo del leptón. Con un número par, el protón sería un bosón con media carga. Así que tres es el menor número impar mayor que uno, y nada obliga a tomar el menor: con cinco todo lo mirado pasa. Saldría justo tres si una familia entera fuera una sola pieza de una sola fuerza, SO(10); eso no está en la ley ni se ha observado. Casi todo es física conocida."
+  },
+  {
+   "id": "leytrespartes",
+   "parent": "leydura",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Vía: tres planos girados dan las tres partes de la energía cero",
+   "cases": "se piden 2 partes más las del dilatón; un círculo pone 2; vale de D = 3 a 9",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12760-R12770",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada como razón del 4: es contabilidad. La cuenta 1 + 1 + 1 = 3 es correcta, pero la energía cero a primer orden se consigue en cualquier dimensión de 3 a 9.",
+   "text": "Lo difícil no es que la energía sea cero, sino que dure. Con un tercio de vuelta igual en los dos lados quedan nueve tamaños libres que nada sujeta. Si solo ellos rompen la supersimetría, los campos de los puntos fijos sin otra masa se encienden. Con ayuda del dilatón, esos campos piden que ponga al menos la mitad, y la dirección que rompe, como mucho la mitad: ningún reparto deja las dos cosas sujetas a primer orden. Se reabre si aparece un motivo para que cada dirección escondida ponga media parte en cualquier dimensión."
+  },
+  {
+   "id": "tercioambos",
+   "parent": "leytrespartes",
+   "type": "class",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "Nueve cuerdas con el tercio igual en los dos lados",
+   "cases": "38 guardadas con tres familias y k_Y = 5/3; 29 no pueden romper el grupo mayor; quedan 9",
+   "dates": "30 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12771",
+    "agents/opus-5.5-high/reports/w-minus.md",
+    "R8565",
+    "R8566",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: ninguna está estudiada. Les falta el equilibrio, las masas, el protón y las fuerzas.",
+   "text": "Se guardaron al buscar otra cosa, una simetría que protegiera al Higgs. En las nueve, alguna pieza de las familias vive por fuerza en un punto fijo, así que la energía cero hecha solo con los tamaños las estropearía. Las 14 que podrían tener toda la familia sin girar son justo cuerdas en las que el grupo mayor no se puede romper. Es una lista, no un teorema. Si se miran, que sea por sus familias y su top, no por la energía cero."
+  },
+  {
    "id": "leydura",
    "parent": "leytrespasos",
    "type": "question",
@@ -7013,6 +7097,8 @@
    "cases": "ninguna cuerda guardada con un equilibrio demostrado; el dilatón no puede solo; hay que juntar 3 partes, y M56 muestra 1,29",
    "dates": "30 dic",
    "sources": [
+    "agents/opus-5.5-high/reports/core-zero-parts.md",
+    "R12760-R12771",
     "agents/opus-5.5-high/reports/core-share42.md",
     "R12740-R12751",
     "agents/opus-5.5-high/reports/core-trunk.md",
@@ -7025,7 +7111,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta, y es lo primero que le falta a la ley: una cuerda con la supersimetría rota y un equilibrio que se demuestre estable.",
-   "text": "Hay que sujetar a la vez el dilatón, que fija la intensidad de las fuerzas, los tamaños escondidos y la energía del vacío. Una sola fuerza oculta que se hace fuerte empuja al dilatón hacia fuerzas cada vez más débiles. Dos podrían frenarse, pero en el punto de trabajo de M56 no cabe una segunda con la paridad que guarda al protón. Y el dilatón solo no vale con ninguna fuerza oculta si su métrica es la más simple: el vacío sería una cresta y no un valle. Hace falta juntar 3 partes: el dilatón pone 1, el tamaño de un plano hasta 1 y el de un segmento hasta 2. El segmento de M56 pone hoy el 0,6 % del total, y llegaría al 42 % con unas 9 veces la longitud de la cuerda, donde la cuenta ya no vale. Ninguna de las cuatro cuerdas miradas muestra lo que falta, así que esto no sirve para elegir entre ellas; tampoco es una prueba de imposibilidad. En marcha, sin conclusiones: si los tres planos que giran tienen algo que ver con las 3 partes."
+   "text": "Hay que sujetar a la vez el dilatón, que fija la intensidad de las fuerzas, los tamaños escondidos y la energía del vacío. Una sola fuerza oculta que se hace fuerte empuja al dilatón hacia fuerzas cada vez más débiles. Dos podrían frenarse, pero en el punto de trabajo de M56 no cabe una segunda con la paridad que guarda al protón. Y el dilatón solo no vale con ninguna fuerza oculta si su métrica es la más simple: el vacío sería una cresta y no un valle. Hace falta juntar 3 partes: el dilatón pone 1, el tamaño de un plano hasta 1 y el de un segmento hasta 2. El segmento de M56 pone hoy el 0,6 % del total, y llegaría al 42 % con unas 9 veces la longitud de la cuerda, donde la cuenta ya no vale. Ninguna de las cuatro cuerdas miradas muestra lo que falta, así que esto no sirve para elegir entre ellas; tampoco es una prueba de imposibilidad. Los tres planos que giran tampoco dan la razón: la cuenta de las 3 partes sale en cualquier dimensión de 3 a 9."
   },
   {
    "id": "m56solodil",
@@ -28500,6 +28586,31 @@
    "a": "m56solodil",
    "b": "m56abre",
    "label": "era la condición que cerraba la dirección"
+  },
+  {
+   "a": "leyd8",
+   "b": "d4quarks",
+   "label": "la misma exclusión, rehecha desde cero"
+  },
+  {
+   "a": "leytrescolores",
+   "b": "d4colores",
+   "label": "cuatro dimensiones con cualquier número desde dos"
+  },
+  {
+   "a": "leytrescolores",
+   "b": "leyfamiliaentera",
+   "label": "el 1/6 es 1/2 entre tres colores"
+  },
+  {
+   "a": "leytrespartes",
+   "b": "leynocrecen",
+   "label": "los tamaños siguen sin sujetar"
+  },
+  {
+   "a": "tercioambos",
+   "b": "wmenos",
+   "label": "salen de esa lista de 38"
   }
  ]
 }

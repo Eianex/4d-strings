@@ -1,10 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, undécima entrada): la ley en una página, y un mundo que todavía no sabemos sujetar
+## Lo último (30 de diciembre, duodécima entrada): por qué ocho dimensiones no valen, contado con los dedos
+
+**En una frase.** Hemos rehecho desde cero la cuenta que descarta las ocho dimensiones, y aguanta. De paso hemos visto que nuestra frase de la ley se callaba dos cosas, y que el 3 de los tres colores no sale de ella.
+
+### 1. La ley, con la letra pequeña
+
+**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.** Con dos condiciones, y las dos las observamos:
+
+1. *el color está equilibrado*: hay tanta materia con color zurda como diestra;
+2. *nada más con mano lleva a la vez color y fuerza débil*: solo el quark zurdo.
+
+«Cerrada» quiere decir sin extremos, como una goma elástica. En la entrada anterior no lo decíamos, y tampoco las dos observaciones. Hacen falta, y ahora verás por qué.
+
+### 2. Cuántas fuerzas entran en la cuenta
+
+Una partícula tiene *mano* según hacia dónde gire al avanzar: zurda o diestra. La materia con mano es delicada. Si se suman ciertas cargas de todas las partículas y no da cero, la teoría se contradice.
+
+¿Qué se multiplica en esa suma? Depende de las dimensiones. La regla es la mitad de las dimensiones, más 1:
+
+| dimensiones | la cuenta | fuerzas que entran |
+|---|---|---|
+| 4 | 4 ÷ 2 + 1 | **3** |
+| 6 | 6 ÷ 2 + 1 | **4** |
+| 8 | 8 ÷ 2 + 1 | **5** |
+| 10 | 10 ÷ 2 + 1 | **6** |
+
+Dos dimensiones más, una fuerza más. *Sigue tú:* con 12 entrarían 7.
+
+El 6 y el 10 ya estaban fuera por otra razón: allí el quark y el antiquark de la misma mano tendrían que sentir lo mismo, y no es lo que vemos. Quedan el 4 y el 8.
+
+### 3. Por qué el color necesita tres sitios
+
+El color es una carga con tres valores. Una manera de escribirla, para los tres colores de un quark, es 1, 1 y −2. Para el antiquark se cambia el signo: −1, −1 y 2. ¿Cuántas veces hay que multiplicarla para notar la diferencia?
+
+1. **Una vez.** Quark: 1 + 1 − 2 = 0. Antiquark: −1 − 1 + 2 = 0. *Iguales.*
+2. **Dos veces.** Quark: 1×1 + 1×1 + 2×2 = 6. Antiquark: también 6, porque menos por menos es más. *Iguales.*
+3. **Tres veces.** Quark: 1 + 1 − 8 = −6. Antiquark: −1 − 1 + 8 = **+6**. *¡Distintos!*
+
+Así que el color solo separa la materia de la antimateria cuando ocupa tres sitios.
+
+### 4. En cuatro sale, en ocho no
+
+Una familia tiene un quark zurdo doble, que siente la fuerza débil y por eso cuenta por dos (up y down), y dos antiquarks zurdos que no la sienten.
+
+**En 4 dimensiones hay 3 sitios.** El color los llena todos: 3 = 3.
+
+> dos quarks: −6 − 6 = −12. Dos antiquarks: +6 + 6 = +12. Total: −12 + 12 = **0**. Sale.
+
+**En 8 dimensiones hay 5 sitios.** El color ocupa 3 y sobran 2, que ocupa la fuerza débil: 3 + 2 = 5. La carga débil de los dos quarks es 1/2 y −1/2; multiplicada dos veces, 1/4 en los dos casos. La de los antiquarks es 0.
+
+> dos quarks: −6 × 1/4 − 6 × 1/4 = −3. Dos antiquarks: 6 × 0 + 6 × 0 = 0. Total: **−3**. No sale.
+
+Al antiquark, que era quien compensaba, lo borra el cero. Eso es todo.
+
+**¿Y no puede pagarlo la cuerda?** Una cuerda cerrada tiene un campo que a veces compensa estas sumas. Pero es uno solo y paga en lote: para pagar esta, harían falta 12 tripletes de color sobrantes por cada quark doble. En nuestro mundo hay 0. Ahí entra la primera observación, «el color está equilibrado».
+
+**¿Y si hay otra partícula rara?** Una que llevara a la vez color y fuerza débil podría restar ese −3. No la vemos. Ahí entra la segunda.
+
+**¿Y por qué «cerrada»?** Una cuerda abierta, con extremos, puede tener dos campos que compensan, y entonces la suma sí puede salir. En el ejemplo más sencillo aparece una partícula que desestabiliza ese mundo, pero no lo hemos demostrado para todos. Lo dejamos dicho.
+
+*Hecho a mano, con fracciones exactas. Lo ha rehecho nuestra propia línea; todavía no lo ha revisado nadie de fuera.*
+
+### 5. Otra suma que dice lo mismo
+
+Hay otra manera de llenar los 5 sitios: color dos veces, débil dos veces e hipercarga una vez. La *hipercarga* es la carga de la que sale, junto con la fuerza débil, la carga eléctrica. La del quark zurdo es 1/6.
+
+> 6 × 1/2 × 1/6 = 1/2. No es cero.
+
+El 6 es el color dos veces, de antes. El 1/2 es la débil dos veces: 1/4 + 1/4. Nadie más tiene las tres cargas, así que nadie lo compensa, y con familias completas la cuerda tampoco puede pagarlo. El 8 cae por dos sumas. *Las dos usan que solo hay un campo que compensa, así que no son dos pruebas del todo separadas.*
+
+### 6. ¿Sale de aquí que haya tres colores?
+
+Nos habría encantado, y la respuesta es no. **El 3 lo vemos; no lo deducimos.**
+
+Hagamos la prueba: inventemos mundos con otro número de colores. Para que las cuentas cuadren, los quarks tienen que compensar la hipercarga del electrón y su neutrino, que vale 1/2:
+
+| colores | hipercarga del quark | juntos | ¿vale? |
+|---|---|---|---|
+| 1 | 1/2 | 1 × 1/2 = 1/2 | no: el quark sería el espejo del electrón y su neutrino |
+| 2 | 1/4 | 2 × 1/4 = 1/2 | no: dos quarks juntos dan un protón con espín entero y media carga |
+| **3** | **1/6** | 3 × 1/6 = 1/2 | **sí** |
+| 4 | 1/8 | 4 × 1/8 = 1/2 | no, por lo mismo que el 2 |
+| 5 | 1/10 | 5 × 1/10 = 1/2 | sí |
+
+*Sigue tú:* el 6 falla, el 7 vale. Pasan los impares a partir del 3.
+
+De aquí salen dos cosas bonitas. **El 1/6 es 1/2 repartido entre tres colores.** Y el 3 es el menor número que funciona. Pero un mundo con 5 colores también pasa nuestras pruebas, y también tendría 4 dimensiones. Nada nos dice por qué la naturaleza tomó el más pequeño. *Es física conocida; lo nuestro ha sido comprobar que la ley no añade nada aquí.*
+
+### 7. Una coincidencia que no era una pista
+
+En la entrada anterior lanzamos una pregunta. Para que el vacío no tenga energía hay que juntar 3 partes. En el paso 3 de la ley giran 3 planos, y cada uno podría poner 1. Sospechoso, ¿no?
+
+Lo hemos probado en otras dimensiones. El dilatón, el campo que fija la intensidad de las fuerzas, pone 2 ÷ (dimensiones − 2). Y lo que se pide es siempre eso **más 2**:
+
+| dimensiones | pone el dilatón | se pide | falta |
+|---|---|---|---|
+| 4 | 2 ÷ 2 = 1 | 3 | 2 |
+| 5 | 2 ÷ 3 | 2 + 2/3 | 2 |
+| 6 | 2 ÷ 4 = 1/2 | 2 + 1/2 | 2 |
+
+Siempre faltan 2, y un simple círculo escondido puede ponerlos. Así que juntar las partes se puede en cualquier dimensión, de 3 a 9. **Que 1 + 1 + 1 dé 3 es una cuenta bien hecha, no una razón para el 4.**
+
+Lo que sigue faltando es otra cosa: que ese mundo *dure*. Una pelota en lo alto de una colina también está quieta un instante. Todavía no sabemos construir el valle.
+
+**Qué viene.** Volvemos a nuestras tres cuerdas más cercanas. De M56 y de M1 se está mirando si sus tres fuerzas se juntan sin hacer trampa con las masas. De M60, si puede librarse de una fuerza que le sobra. Todavía no hay respuesta.
+
+## 30 de diciembre (undécima entrada): la ley en una página, y un mundo que todavía no sabemos sujetar
 
 ### 1. La ley
 
-**Hay una cuerda que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.**
+**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones.** *(Frase completada en la duodécima entrada.)*
 
 Son tres pasos. En los tres se suma el mismo **2**: el tiempo y la dirección en que avanza la cuerda. En esas dos no se vibra. Lo que cambia es cuántas quedan para vibrar.
 

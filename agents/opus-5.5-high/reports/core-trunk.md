@@ -2,7 +2,9 @@
 
 > **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12680 a R12690; un autor. Repetido al integrar, con la misma salida. «Que dura» no ha desaparecido de lo impuesto: es parte de la frase (c).
 
-**Hay una cuerda que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.**
+> **Nota del 30 de diciembre de 2026, integración 77.** **CORRECCIÓN a la frase corta** (R12780, R12784, R12785, `core-d8check`): decía «una cuerda que interactúa poco» y callaba las dos observaciones. Sin «cerrada» y sin ellas, 8 dimensiones no quedan excluidas. La frase larga del apartado 1 ya las llevaba.
+
+**Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado entre las dos manos y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones.**
 
 En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Lo que cambia es cuántas direcciones quedan para vibrar.
 

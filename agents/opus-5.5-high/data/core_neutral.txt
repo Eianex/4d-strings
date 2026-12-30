@@ -1,0 +1,97 @@
+== majorana 1
+part 1 entries with a mass 142 37 s
+real	0m58.038s
+== majorana 2
+part 2 entries with a mass 137 39 s
+real	1m0.752s
+== ranks
+N N, least number of values: entries {1: 32, 2: 34, 3: 4, 4: 93, 5: 126, 6: 138, 99: 1718}
+rank for drawn coefficients with at most 1, 2, ... 6 values: [28, 44, 46, 60, 63, 63] of 65
+real	0m0.385s
+== dirac
+L H_u N with 0 values: 4 [(232, 100, '302s3[A1.1(1,)]', ()), (277, 183, '135s2', ()), (278, 182, '135s2', ()), (299, 60, '306s3[A1.2(1,)]', ())]
+L H_u N with 1 values: 2 [(232, 60, '133p2', (267,)), (232, 60, '134p2', (268,))]
+L H_u N with 2 values: 2 
+L H_u N with 3 values: 14 
+L H_u N with 4 values: 112 
+real	0m32.375s
+== light
+tuned entry (17, 60) | share of [60, 100, 182, 183] in the light H_u [0.004, 0.747, 0.099, 0.128] 
+  least, median, largest of 12 draws of the phases: {'m3 (eV)': [6.1e-06, 3.4e-05, 0.00019], 'm2 (eV)': [1.7e-06, 4.9e-06, 3.2e-05], 'm1 (eV)': [3.2e-07, 1.3e-06, 4.4e-06], 'y3': [0.53, 0.61, 0.79], 'y2': [0.11, 0.3, 0.41], 'y1': [0.049, 0.085, 0.11], 'lightest of the six N of the hidden force (GeV)': [35000000000000.0, 73000000000000.0, 210000000000000.0], 'lightest of the other 59': [14000000000000.0, 98000000000000.0, 180000000000000.0], 'median of the 59': [6.5e+16, 7.2e+16, 7.5e+16]} 
+  whole matrix against the formula: 1e-03
+tuned entry (292, 60) | share of [60, 100, 182, 183] in the light H_u [0.001, 0.996, 0.001, 0.001] 
+  least, median, largest of 12 draws of the phases: {'m3 (eV)': [2e-06, 3.5e-05, 0.00028], 'm2 (eV)': [3.8e-07, 1.3e-06, 1.2e-05], 'm1 (eV)': [4.1e-08, 1.7e-07, 1.2e-06], 'y3': [0.52, 0.69, 0.85], 'y2': [0.056, 0.082, 0.34], 'y1': [0.042, 0.06, 0.069], 'lightest of the six N of the hidden force (GeV)': [35000000000000.0, 73000000000000.0, 210000000000000.0], 'lightest of the other 59': [14000000000000.0, 98000000000000.0, 180000000000000.0], 'median of the 59': [6.5e+16, 7.2e+16, 7.5e+16]} 
+  whole matrix against the formula: 3e-03
+tuned entry (212, 60) | share of [60, 100, 182, 183] in the light H_u [0.005, 0.99, 0.001, 0.001] 
+  least, median, largest of 12 draws of the phases: {'m3 (eV)': [1.9e-06, 2.8e-05, 0.00026], 'm2 (eV)': [7.2e-07, 1.8e-06, 1.4e-05], 'm1 (eV)': [4.7e-08, 3e-07, 2.1e-06], 'y3': [0.51, 0.69, 0.85], 'y2': [0.056, 0.099, 0.35], 'y1': [0.049, 0.062, 0.096], 'lightest of the six N of the hidden force (GeV)': [35000000000000.0, 73000000000000.0, 210000000000000.0], 'lightest of the other 59': [14000000000000.0, 98000000000000.0, 180000000000000.0], 'median of the 59': [6.5e+16, 7.2e+16, 7.5e+16]} 
+  whole matrix against the formula: 9e-04
+tuned entry 60 by hand | share of [60, 100, 182, 183] in the light H_u [1.0, 0.0, 0.0, 0.0] 
+  least, median, largest of 12 draws of the phases: {'m3 (eV)': [0.0004, 0.0015, 0.01], 'm2 (eV)': [4.5e-05, 0.00011, 0.00037], 'm1 (eV)': [3e-06, 8.1e-06, 5e-05], 'y3': [0.67, 0.81, 0.86], 'y2': [0.3, 0.45, 0.55], 'y1': [0.14, 0.17, 0.27], 'lightest of the six N of the hidden force (GeV)': [35000000000000.0, 73000000000000.0, 210000000000000.0], 'lightest of the other 59': [14000000000000.0, 98000000000000.0, 180000000000000.0], 'median of the 59': [6.5e+16, 7.2e+16, 7.5e+16]} 
+  whole matrix against the formula: 0e+00
+== hand
+y = 1.0: M for 0.05 eV = 6.1e+14 GeV
+y = 0.5: M for 0.05 eV = 1.5e+14 GeV
+y = 0.1: M for 0.05 eV = 6.1e+12 GeV
+real	0m0.136s
+== m60mass Azc
+partners ['Psi0@0', 'Psi2@0', 'Psi4@1', 'Psi4@2'] | baryon number exact True , of the partners {0.0}
+mass between partners, up to 12 values: {}
+partner with a neutral field already massive : orders {4: 2, 8: 40, 9: 12, 11: 45, 12: 44} | lowest order, largest first [(4, '1e+17 GeV', 'Psi4@1', "E'0@2", 0.0), (4, '1e+17 GeV', 'Psi4@2', "E'0@1", 0.0), (8, '1e+16 GeV', 'Psi2@0', 'A1@0', 0.0), (8, '1e+16 GeV', 'Psi4@2', 'A0@0', 0.0)] 18 s
+partner with a field without mass (its share last) : orders {8: 114, 11: 84, 12: 82} | lowest order, largest first [(8, '1e+16 GeV', 'Psi2@0', 'B1@0', 0.06), (8, '1e+16 GeV', 'Psi2@0', 'B5@0', 0.04), (8, '1e+16 GeV', 'Psi2@0', "K''2@2", 0.04), (8, '8e+15 GeV', 'Psi2@0', 'B9@0', 0.14)] 18 s
+L L H_u H_u by charges, up to 12 values: orders {10: 4, 8: 1, None: 9, 12: 1} (None: no term) 19 s
+real	0m20.051s
+== m60mass B
+partners ['Psi0@1', 'Psi0@2', 'Psi2@1', 'Psi4@0'] | baryon number exact True , of the partners {0.0}
+mass between partners, up to 12 values: {}
+partner with a neutral field already massive : orders {4: 3, 8: 21, 9: 1, 11: 23, 12: 29} | lowest order, largest first [(4, '7e+16 GeV', 'Psi0@1', "E'2@2", 0.0), (4, '7e+16 GeV', 'Psi0@2', "E'2@1", 0.0), (4, '7e+16 GeV', 'Psi2@1', "E'1@2", 0.0), (8, '6e+15 GeV', 'Psi0@2', 'T2@1', 0.0)] 11 s
+partner with a field without mass (its share last) : orders {8: 9, 11: 21, 12: 35} | lowest order, largest first [(8, '9e+15 GeV', 'Psi0@1', "K''0@1", 0.11), (8, '9e+15 GeV', 'Psi2@1', "K''1@0", 0.02), (8, '1e+15 GeV', 'Psi0@2', "K''0@2", 0.87), (8, '1e+15 GeV', 'Psi4@0', 'B3@2', 0.05)] 11 s
+L L H_u H_u by charges, up to 12 values: orders {8: 4, None: 4, 12: 2} (None: no term) 11 s
+real	0m12.121s
+== rest
+neutral fields that feel SO(8) 24 odd 0 | least number of values in their mass (charges) {8: 24}
+even neutral fields besides: 50 ; of W'' to four fields 22 massive, 13 eaten, 15 free (core-point56, R12091)
+real	0m24.534s
+== majorana 0
+part 0 entries with a mass 148 41 s
+188 with 210: terms with eight values 11 | the largest ['46s0', '121s2', '165p2', '217p2', '257s2', '266s2', '268p2', '268p2'] is not seen to vanish in two orders
+real	1m13.674s
+== allowed
+values 28 | odd neutral fields 65 | even 74 | odd L [232, 277, 278, 299] even H_u [60, 100, 182, 183]
+L L H H allowed at some order: Counter({True: 100})
+L H_u N allowed at some order, number of N for each (L, H_u): {(232, 60): 59, (232, 100): 59, (232, 182): 59, (232, 183): 59, (277, 60): 59, (277, 100): 59, (277, 182): 59, (277, 183): 59, (278, 60): 59, (278, 100): 59, (278, 182): 59, (278, 183): 59, (299, 60): 59, (299, 100): 59, (299, 182): 59, (299, 183): 59}
+blocks of N N [59, ['163s2', '188p2', '189p2', '210p2', '211p2', '215s2']]
+least direct L L H H, 12 values at most {(232, 232, 60, 100): 8, (232, 232, 60, 182): 11, (232, 232, 100, 100): 12, (232, 232, 100, 182): 11, (232, 277, 60, 100): 11, (232, 277, 60, 182): 7, (232, 277, 100, 100): None, (232, 277, 100, 182): 11, (232, 299, 60, 100): 8, (232, 299, 60, 182): 7, (232, 299, 100, 100): 12, (232, 299, 100, 182): 11, (277, 277, 60, 100): None, (277, 277, 60, 182): 10, (277, 277, 100, 100): None, (277, 277, 100, 182): None, (277, 299, 60, 100): 11, (277, 299, 60, 182): 7, (277, 299, 100, 100): None, (277, 299, 100, 182): 11}
+real	0m22.076s
+== m60 A
+A values above 0.01: 63 | largest F to four fields 8e-09
+neutral fields 189 massive 88 eaten 48 without mass to four fields 53
+masses L H_u [0.2791, 0.2493, 0.1256, 0.0223, 0.0218, 0.0] | light H_u {'H_u1@1': 1.0}
+coupling of the four light L and the light H_u to neutral fields: eaten (control, must be 0) 1e-17 | massive 4e-18 | without mass [0.652, 0.648, 0.637, 0.0]
+  Yukawa at 1/alpha 12: [0.67, 0.66, 0.65, 0.0] | mass with 174 GeV: [116.0, 115.0, 113.0, 0.0] GeV | M that would give 0.05 eV: ['3e+14', '3e+14', '3e+14'] | see-saw with M = 1e11 GeV (eV): [100.0, 100.0, 100.0, 6e-31]
+  light L {'L0@2': 0.9, 'L1@2': -0.44} | partner {'Psi0@0': -0.44, 'Psi2@0': -0.9}
+  light L {'L0@0': -1.0} | partner {'Psi4@1': 1.0}
+  light L {'L1@1': -1.0} | partner {'Psi4@2': -1.0}
+  light L {'L1@0': -1.0} | partner None
+real	0m0.554s
+== m60 B
+B values above 0.01: 36 | largest F to four fields 2e-16
+neutral fields 189 massive 88 eaten 48 without mass to four fields 53
+masses L H_u [0.0613, 0.0412, 0.0408, 0.027, 0.0182, 0.0] | light H_u {'H_u1@0': -1.0}
+coupling of the four light L and the light H_u to neutral fields: eaten (control, must be 0) 5e-18 | massive 7e-22 | without mass [0.632, 0.632, 0.631, 0.631]
+  Yukawa at 1/alpha 12: [0.65, 0.65, 0.65, 0.65] | mass with 174 GeV: [112.0, 112.0, 112.0, 112.0] GeV | M that would give 0.05 eV: ['3e+14', '3e+14', '3e+14', '3e+14'] | see-saw with M = 1e11 GeV (eV): [100.0, 100.0, 100.0, 100.0]
+  light L {'L1@1': 1.0} | partner {'Psi0@1': 1.0}
+  light L {'L0@1': -1.0} | partner {'Psi2@1': 1.0}
+  light L {'L1@0': 1.0} | partner {'Psi4@0': 1.0}
+  light L {'L2@2': -1.0} | partner {'Psi0@2': 1.0}
+real	0m0.555s
+== m60 Azc
+Azc values above 0.01: 60 | largest F to four fields 9e-16
+neutral fields 189 massive 88 eaten 48 without mass to four fields 53
+masses L H_u [0.3228, 0.3113, 0.0848, 0.0349, 0.0337, 0.0] | light H_u {'H_u1@1': 1.0}
+coupling of the four light L and the light H_u to neutral fields: eaten (control, must be 0) 9e-18 | massive 0e+00 | without mass [0.665, 0.663, 0.643, 0.0]
+  Yukawa at 1/alpha 12: [0.68, 0.68, 0.66, 0.0] | mass with 174 GeV: [118.0, 118.0, 114.0, 0.0] GeV | M that would give 0.05 eV: ['3e+14', '3e+14', '3e+14'] | see-saw with M = 1e11 GeV (eV): [100.0, 100.0, 100.0, 1e-31]
+  light L {'L0@2': 0.97, 'L1@2': -0.25} | partner {'Psi0@0': -0.25, 'Psi2@0': -0.97}
+  light L {'L0@0': -1.0} | partner {'Psi4@1': 1.0}
+  light L {'L1@1': -1.0} | partner {'Psi4@2': -1.0}
+  light L {'L1@0': -1.0} | partner None
+real	0m0.557s

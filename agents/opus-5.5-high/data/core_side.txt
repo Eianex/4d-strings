@@ -1,0 +1,49 @@
+# table
+quark doublet at levels 1, 1, 5/3 costs 3/5
+left turn 1/3: k, charges 22 - 2k, beyond our four, neutral sizes, start of the turned class, room after a quark doublet
+   0 22 18 0 -1 2/5
+   1 20 16 6 -8/9 13/45
+   2 18 14 12 -7/9 8/45
+   3 16 12 18 -2/3 1/15
+   4 14 10 24 -5/9 -2/45
+   5 12 8 30 -4/9 -7/45
+   6 10 6 36 -1/3 -4/15
+   7 8 4 42 -2/9 -17/45
+   8 6 2 48 -1/9 -22/45
+   9 4 0 54 0 -3/5
+left turn 1/2: k, charges 22 - 2k, beyond our four, neutral sizes, start of the turned class, room after a quark doublet
+   0 22 18 0 -1 2/5
+   1 20 16 0 -7/8 11/40
+   2 18 14 0 -3/4 3/20
+   3 16 12 0 -5/8 1/40
+   4 14 10 0 -1/2 -1/10
+   5 12 8 0 -3/8 -9/40
+   6 10 6 0 -1/4 -7/20
+   7 8 4 0 -1/8 -19/40
+   8 6 2 0 0 -3/5
+   9 4 0 0 1/8 -29/40
+# quark
+levels (1, 1) turn 1/3: largest k {3} ; room without hypercharge 5/12
+levels (1, 1) turn 1/2: largest k {3} ; room without hypercharge 5/12
+levels (2, 2) turn 1/3: largest k {4} ; room without hypercharge 131/240
+levels (2, 2) turn 1/2: largest k {4} ; room without hypercharge 131/240
+charge^2 / 2 of a quark doublet inside our four directions, k_Y from 1 to 8/3: 19/32 to 11/18 - never 1: an unturned one needs another still direction
+# write
+turn on the 8 currents of SU(3): phases 0, 1/3, 2/3: 2 3 3
+shift on the 8 currents of SU(3): phases 0, 1/3, 2/3: 2 3 3
+the two currents that stay commute: True ; so commuting charges at the symmetric point: 16 + 3 x 2 = 22 , away from it 16
+# m1
+rank 18 ; length^2 of the two colour roots and the weak root [1.0, 1.0, 1.0] -> levels [2.0, 2.0, 2.0]
+k_Y = 2 |y|^2 = 3.333333
+fields 272
+  doublet with colour: class (34, 0) colour (0.0, 1.0) 6Y 1.0 x 1
+  doublet with colour: class (41, 0) colour (0.0, 1.0) 6Y 1.0 x 1
+  doublet with colour: class (49, 0) colour (1.0, 0.0) 6Y -1.0 x 1
+  doublet with colour: class (117, 0) colour (0.0, 1.0) 6Y 1.0 x 1
+  doublet with colour: class (126, 0) colour (0.0, 1.0) 6Y 1.0 x 1
+  6 x charge modulo whole of colour singlets: [0.0]
+# m57
+forces A1+A1+A1+A2+A3 ; rank 16 of 22; anomaly 1.6768808563938364e-12 ; k_Y 1.6666666666666663
+net families 3 sign -1 ; colour x weak states (class, kind, 6Y): copies {(0, 'conjugate', -1.0): 4, (0, 'Q', 1.0): 1} 
+   (class, charge^2/2) {(0, 1.0): 5}
+   6 x charge of colour singlets modulo whole: [0.0, 3.0]

@@ -39,7 +39,7 @@
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14920 a R14933, solo propuestas. Programa: [core_nobind.py](../scripts/core_nobind.py), unos 25 segundos; salida: [core_nobind.txt](../data/core_nobind.txt). Un autor, sin revisar. Las herramientas son conocidas; no reclamo novedad. Los informes [core-light](core-light.md) y [core-lumps](core-lumps.md) ya tenían el caso eléctrico (R13462, R13480). *Lo nuevo aquí:* el color, el peso, los estados por encima del umbral y el tamaño.
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14920 a R14933, solo propuestas. Programa: [core_nobind.py](../scripts/core_nobind.py), unos 25 segundos; salida: [core_nobind.txt](../data/core_nobind.txt). Un autor, sin revisar. Las herramientas son conocidas; no reclamo novedad. Los informes [core-light](core-light.md) y [core-lumps](core-lumps.md) ya tenían el caso eléctrico (R13462, R13480). *Lo nuevo aquí:* el color, el peso, los estados por encima del umbral y el tamaño.
 
 ## 1. El modelo
 

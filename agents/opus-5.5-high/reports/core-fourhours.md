@@ -1,5 +1,7 @@
 # core-fourhours: ¿el reloj que separa materia y antimateria tiene tres horas o cuatro?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R14200 a R14212. Programa repetido, misma salida. Releído por `core-review8` (misma línea): se mantiene. **Hipótesis añadidas:** en 2.4, la clase 0 no tiene materia con mano sin masa; sin ella falta el caso x + (−x) + 0 = 0. En 4.3, 6V está en N₀: la operación no dobla su orden por fases (R14265). El reloj de especie con tres horas es, en los quarks, el propio color (R14266). El siguiente paso, los fermiones extra y las familias de tres en tres, lo contesta `core-protonthree`.
+
 - **Eslabón de la ley:** paso 3. **Decisión en 4D que cambia:** las masas observadas no eligen el tercio, y tampoco lo excluyen. El tercio sigue siendo una opción elegida.
 - **Impuesto:** cuerda cerrada, y que *toda* la materia, incluidos los contrarios de las piezas derechas, lleve la misma hora.
 - **Deducido:** si la hora es común, tras las masas quedan 4 horas como mucho; de un reloj de 3 no queda nada. Si no es común, el 3 vuelve.

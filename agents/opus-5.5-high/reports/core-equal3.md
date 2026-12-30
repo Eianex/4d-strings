@@ -1,5 +1,7 @@
 # core-equal3: ¿es el 3 del tercer paso el número de planos internos?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R14280 a R14289. Las tres partes del programa repetidas, misma salida. Sobre la tabla de la sección 8: en `core-chain` los planos iguales salen deducidos solo si el toro gira igual en los dos lados (R14260).
+
 - **Eslabón de la ley:** por qué el tercer paso gira un *tercio*. **Decisión en 4D que cambia:** ninguna frase nueva entra en la ley. El tercio puede escribirse «los planos giran igual y queda una supercarga, salvo un signo», pero sigue impuesto.
 - **Impuesto:** los tres planos giran igual; lo girado empieza justo en cero a la derecha; una sola operación.
 - **Deducido:** con esas frases y tres planos, el ángulo es 1/3 y ningún otro.

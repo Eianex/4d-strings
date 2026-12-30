@@ -4,6 +4,8 @@
 
 # core-ratio11: ¿se cancela el grupo de once campos de M1?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R13900 a R13908. Repetidas `relation`, `symmetry` y `summary`, de acuerdo; el muestreo de 57 minutos, no. El siguiente paso, el cuadrado con 104, queda aparcado: no se siguen más órdenes de M1.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13900 a R13909, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_ratio11.py](../scripts/core_ratio11.py). Datos: [core_ratio11.json](../data/core_ratio11.json), [core_ratio11.txt](../data/core_ratio11.txt).
 
 ## 1. Una página para el propietario

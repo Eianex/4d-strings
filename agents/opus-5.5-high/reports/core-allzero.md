@@ -1,5 +1,7 @@
 # core-allzero: ¿empieza cada manera de cerrar la cuerda justo en cero?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R14220 a R14225. Programa repetido, misma salida. En 3.3 la cuenta «lineal cero» es la del reparto AAA AAA | BBB BBB.
+
 - **Eslabón de la ley:** la flecha que falta, de «como mucho 24 ÷ maneras» a «exactamente», y con ella el 2 × 3. **Decisión en 4D que cambia:** esa frase no sustituye a «el sitio se llena» ni elige el 2 × 3; no se añade a la ley.
 - **Impuesto:** P = «cada clase girada empieza justo en cero por el lado de las cargas»; supercuerda a la derecha.
 - **Deducido:** P no fija ni D ni el orden. La cumplen cuerdas de D = 6 con un 2, de D = 4 con un 3 solo, y de D = 4 con solo doses.

@@ -1,5 +1,7 @@
 # core-protonthree: ¿pide el protón un reloj de tres horas porque hay tres familias?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R14240 a R14250. Programa repetido entero, con las 81 lecturas, misma salida. R11903 lleva ya el título corregido y R11902 una nota. `core_filter70.py` sigue sin corregir.
+
 - **Eslabón de la ley:** paso 3, qué propiedad física pide un tres de verdad. **Decisión en 4D que cambia:** en las 81 lecturas de `core-filter70`, el protón ya no se puede guardar con un reloj de dos horas. M59 y sus hermanas pierden su protección.
 - **Impuesto:** el protón no se desintegra nunca, por un reloj exacto; con gravedad, un reloj exacto tiene que ser de fuerzas, sin anomalías; ninguna pieza nueva debe su masa solo al Higgs.
 - **Deducido:** con tres familias, el número de horas es múltiplo de tres. Con cuatro bastarían dos; con cinco harían falta cinco.

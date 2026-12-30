@@ -4,6 +4,8 @@
 
 # core-m61: M61 con la misma vara que M1
 
+> **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13320 a R13329; un autor. Repetidos `check` y `forces`, con la misma salida; un test aparte comprueba D = 0 y F = 0. **CORRECCIONES:** (1) el factor de 72 a 135 de M1 es el del punto de `core-fair1`; en sus puntos P1 y P2 (`core-m1both`) es de 1,4 a 2,4, menor que el de M61 (R13400). Lo que separa hoy a M61 de M1 no son las fuerzas, sino que el Higgs y el protón quepan con una escala. (2) El programa compartido de 8 bits admite 128 campos, no 127, y con más se para con un error, sin dar números falsos. Ya está arreglado y tiene test. M1 tiene 128 justos: no le afecta.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13320 a R13329, solo propuestas. Un autor, sin revisar. M61 = 7FC8358B7819, M1 = 551D40AD725A. Programa: [core_m61.py](../scripts/core_m61.py). Datos: [core_m61.json](../data/core_m61.json), [core_m61_w.json](../data/core_m61_w.json), [core_m61.txt](../data/core_m61.txt).
 
 ## 1. Una página para el propietario

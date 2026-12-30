@@ -1,0 +1,26 @@
+ok   E8 has 240 roots
+ok   sum (a.Q)(a.x)^5 = 30 (x.x)^2 (x.Q), 20 random points
+ok   sum (a.Q)(a.x)^3 = 36 (x.x) (x.Q), 20 random points
+ok   E8: net (3,2) = 0 and net triplets = 0 in 200 fluxes, 200 not all zero
+ok   criterion = explicit search, all small cases with 1 and 2 payers
+ok   one payer, felt by colour: closed
+ok   one payer, felt by curvature only: closed too
+ok   one payer felt by neither: open
+ok   two payers, sheets (1,0) and (0,1), no curvature term (R13085): open
+ok   two payers, equal proportions: closed
+ok   two payers, colour and curvature independent: closed
+ok   type I: net colour index = 24 m and net (3,2) = 2 m, so 12 per doublet, 200 fluxes
+
+D1. copies below the string mass, 1/alpha = v / g_s^2, v in cells (2 pi)^6 alpha'^3
+    N = (pi^3/6) v = 5.17 v, so alpha N = 5.17 g_s^2: copies carry the rest
+    1/alpha = 12: g_s = 1 at v = 12, N = 62; g_s = 10 at v = 1200
+    1/alpha = 25: g_s = 1 at v = 25, N = 129; g_s = 10 at v = 2500
+    1/alpha = 50: g_s = 1 at v = 50, N = 258; g_s = 10 at v = 5000
+
+D2. eleven dimensions, hep-th/9602070 (1.13)
+    G = k2/(16 pi^2 V rho), a = (4 pi k2)^(2/3)/(2 V)
+    1/alpha = 12: rho = 30 um asks V^(-1/6) = 3.2e+07 GeV; at V^(-1/6) = 2e16 GeV 1/rho = 1.6e+15 GeV; unequal halves ask V^(-1/6) >~ 8.1e+16 GeV
+    1/alpha = 25: rho = 30 um asks V^(-1/6) = 2.2e+07 GeV; at V^(-1/6) = 2e16 GeV 1/rho = 4.7e+15 GeV; unequal halves ask V^(-1/6) >~ 3.9e+16 GeV
+    1/alpha = 50: rho = 30 um asks V^(-1/6) = 1.6e+07 GeV; at V^(-1/6) = 2e16 GeV 1/rho = 1.3e+16 GeV; unequal halves ask V^(-1/6) >~ 1.9e+16 GeV
+
+12 of 12 checks pass

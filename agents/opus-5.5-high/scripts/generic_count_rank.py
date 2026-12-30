@@ -31,7 +31,7 @@ class Terms:
 
     def table(self, k):
         if k not in self.tab:
-            t = np.fromiter(itertools.chain.from_iterable(itertools.combinations_with_replacement(range(self.n), k)), np.int8).reshape(-1, k) if k else np.zeros((1, 0), np.int8)
+            t = np.fromiter(itertools.chain.from_iterable(itertools.combinations_with_replacement(range(self.n), k)), np.int16).reshape(-1, k) if k else np.zeros((1, 0), np.int16)
             h = np.zeros(len(t), np.int64)
             hv = self.c.h[self.on]
             with np.errstate(over="ignore"):
@@ -62,7 +62,7 @@ class Terms:
             x, y = tb[s + i], t[j]
             ok = x[:, -1] <= y[:, 0] if k > a else np.ones(len(x), bool)
             found.append(np.c_[x[ok], y[ok]])
-        r = np.concatenate(found) if found else np.zeros((0, k), np.int8)
+        r = np.concatenate(found) if found else np.zeros((0, k), np.int16)
         if not len(r):
             return r
         v = np.array(self.on)
@@ -70,7 +70,7 @@ class Terms:
         g, m = s(c.g), -s(c.r) - 6
         r = r[(g[:, 0] % 6 == 0) & (g[:, 1] % 3 == 0) & (m >= 0).all(1) & (m % 6 == 0).all(1)]
         r = [x for x in r if self.ok([*f, *v[x]])]
-        return np.array(r, np.int8).reshape(len(r), k)
+        return np.array(r, np.int16).reshape(len(r), k)
 
     def ok(self, f):
         """allowed, with the labels as key (many products share them)."""

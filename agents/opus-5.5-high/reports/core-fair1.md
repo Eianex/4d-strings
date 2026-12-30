@@ -4,6 +4,8 @@
 
 # core-fair1: la misma regla para M1 y para M56
 
+> **Nota del 30 de diciembre de 2026, integración 81.** **PRECISIÓN:** «las fuerzas fallan en M1» vale para este punto. Con los mismos campos hay otros dos, P1 y P2, donde se juntan (`core-m1both`, R13267). El 124.0 no hace falta (R13201). Su convenio, gauginos a 3 TeV con m_S de 10⁹ GeV o más, no da la masa medida del Higgs (R13284).
+
 > **Nota del 30 de diciembre de 2026, integración 80.** **REVISADO** (`core-review1`, R13040 a R13052; `core-steps1`, R13166 y R13167): se confirma con cambios. **CORRECCIONES:** (1) el punto de 37 valores es un equilibrio solo hasta cuatro campos; con seis hay que encender también el 124.0. (2) «Ninguna ecuación con un solo término hasta ocho campos» es cierto una a una, pero no sirve de argumento: al juntarlas, la de 87.1 se queda en un producto. (3) Los órdenes de las masas son 0, 9, 10 o más; 2, 6, 14; 4, 9, 15 (con el otro Higgs, 2, 2, 3; 2, 8, 11; 5, 7, 12), no 0, 3, 7; 2, 6, 11; 4, 7, 10. La escalera no «sale sola». (4) Segundo up ÷ top: 0,011 a 0,030 con el Higgs 51 y 0,13 a 0,51 con el 14. (5) Direcciones libres: 22, no 16. (6) Los campos 17.0, 18.0 y 19.0 sí están en la tabla exacta. M1 es candidata, primera y provisional.
 
 > **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R12900 a R12911; un autor, **en revisión** (`core-review1`, en marcha): hasta que cierre, M1 queda abierta y propuesta por delante de M56, no candidata. Al integrar se ha repetido lo que dice cada registro. **PRECISIONES a la tabla:** en M56 las 41 parejas de más tienen ya término de masa (R12843, R12845); y que M1 pueda abrirse a D = 6 está demostrado para su trío solo (R12920), sin mirar en este punto. M1 no estaba apartada, sino abierta.

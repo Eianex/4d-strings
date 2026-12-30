@@ -1,6 +1,132 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimoquinta entrada): M1 se pone la primera, con una pata coja, y la ley se queda en dos palabras
+## Lo último (30 de diciembre, decimosexta entrada): tres hermanas en cabeza, y en una caben a la vez las fuerzas, el Higgs y el protón
+
+**En una frase.** Entre las cuerdas que ya teníamos guardadas hay una hermana de M1, la M61, con un punto donde las tres fuerzas se juntan y donde el Higgs y el protón aceptan la misma escala de masas. No predice ningún número, y le faltan pruebas que podrían tumbarla.
+
+### 1. Qué quiere decir que las fuerzas se junten
+
+Medimos tres fuerzas: la eléctrica (en su versión de altas energías, la hipercarga), la débil y la del color. Cada una tiene una intensidad. Vamos a usar *uno entre la intensidad*, que es más cómodo: **cuanto mayor es ese número, más floja es la fuerza**.
+
+Las intensidades cambian un poco con la energía, y sabemos calcular cuánto. Una cuerda de las nuestras pide que las tres lleguen a su escala con **el mismo número**, una vez dividida cada fuerza por un factor fijo de la cuerda. Si solo contamos las partículas conocidas y sus supercompañeras, con M61 llegan así:
+
+| hipercarga | débil | color |
+|---|---|---|
+| 12,8 | 14,8 | 15,7 |
+
+No coinciden. Pero toda cuerda trae partículas de más, muy pesadas, y esas también empujan.
+
+### 2. Cómo una sola masa puede arreglar tres fuerzas
+
+Cada partícula de más resta un poco. Cuánto resta depende de dos cosas: de sus cargas, que las fija la cuerda, y de lo ligera que sea, que mediremos en **pasos**. Un paso es siempre la misma bajada de masa: dividir por unos 535.
+
+Las 23 parejas de M61 restan esto en cada paso:
+
+| | hipercarga | débil | color |
+|---|---|---|---|
+| llegan con | 12,8 | 14,8 | 15,7 |
+| restan por paso | 5,4 | 8,0 | 9,0 |
+| con 1 paso | 7,4 | 6,8 | 6,7 |
+| con medio paso | 10,1 | 10,8 | 11,2 |
+
+Mira las dos últimas filas. Con medio paso, la mayor es la del color. Con un paso, la mayor es la hipercarga. Entre medias se tienen que cruzar. *Prueba tú con 0,81 pasos:*
+
+> 12,8 − 5,4 × 0,81 = **8,4**; 14,8 − 8,0 × 0,81 = **8,3**; 15,7 − 9,0 × 0,81 = **8,4**.
+
+Las tres, casi iguales. Esos 0,81 pasos quieren decir que todas las partículas de más pesan 4 · 10¹⁵ GeV, unos cuatro mil billones de veces lo que un protón.
+
+¿Tiene mérito? Cuenta los números: **tres datos y dos cosas libres**, los pasos y el valor final.
+
+- Con dos fuerzas y dos cosas libres, siempre sale. No enseña nada.
+- Con tres fuerzas y dos cosas libres, sobra una condición, y lo normal es que falle.
+- Con M1 lo mejor que se consigue es 5,8, 6,9 y 5,5: no coinciden.
+
+O sea que en M61 hay una coincidencia de verdad. **Pero la hemos buscado entre 1602 cuerdas.** Si miras a mil personas, alguna cumple años el mismo día que tú, y eso no quiere decir que os una nada. *Calculado con código, y repetido con otra cuenta aparte.*
+
+### 3. De lo que haría falta a lo que hay
+
+Hasta aquí, solo hemos dicho qué masas *convendrían*. Las masas las pone la cuerda, al encender sus campos. Así que abrimos M61 y buscamos un punto: 40 campos encendidos.
+
+Las masas no salen iguales. Van de 6 · 10¹³ a 4 · 10¹⁷ GeV. Aun así, las fuerzas casi se juntan, porque mandan unas pocas partículas y esas caen cerca de donde hace falta. Conocemos cada masa salvo un factor, y con un margen de 3 (el triple o la tercera parte) se juntan en siete cuentas de ocho. *Es el mejor punto de los once que encontramos; los otros diez no pasan.*
+
+### 4. El Higgs pone un techo
+
+Seguimos suponiendo que cada partícula tiene una supercompañera que nadie ha visto. ¿Cuánto pesan? Hay dos datos medidos que tiran de esa masa, cada uno hacia un lado.
+
+El primero es el Higgs. Tiene una propiedad, la fuerza con que se siente a sí mismo, que baja al subir la energía. Con las masas medidas, si no aparece nada nuevo, llega a cero y luego se hace negativa. La supersimetría no la quiere negativa. Así que las supercompañeras tienen que aparecer **antes** de que se haga cero:
+
+> su masa, como mucho 1,5 · 10⁸ GeV. *Ese es el techo.*
+
+*Ese número vale si una parte de ellas es ligera, de unos 3000 GeV, que es lo que suponemos.*
+
+### 5. El protón pone un suelo
+
+El segundo dato es que el protón dura. Una supercompañera puede ayudarle a romperse, y cuanto más pesada es, menos ayuda. La cuenta va así:
+
+1. si pesa el doble, el protón dura 2 × 2 × 2 × 2 = 16 veces más;
+2. si pesa el cuádruple, 16 × 16 = 256 veces más;
+3. *la siguiente, con ocho veces más masa, ya la sabes: 256 × 16 = 4096.*
+
+Como nadie ha visto romperse un protón, tienen que pesar **bastante**. Ese es el suelo, y depende de cada cuerda, porque depende de sus partículas de más:
+
+| | suelo (protón) | techo (Higgs) | ¿caben los dos? |
+|---|---|---|---|
+| M61 | 3 · 10⁷ a 1,5 · 10⁸ GeV | 1,5 · 10⁸ GeV | **sí, muy justo** |
+| M62 | 3 a 7 · 10⁸ GeV | 1,5 · 10⁸ GeV | no: el suelo queda de 2 a 5 veces por encima |
+| M1 | 1,2 · 10⁹ GeV o más | 1,5 · 10⁸ GeV | no: 8 veces o más |
+
+M61 es la primera de las nuestras con las tres cosas en el mismo punto: fuerzas, Higgs y protón. *Son cuentas aproximadas. En M62 y M1 hablamos de tensión, no de imposible: la cuenta del protón es pesimista.*
+
+### 6. Lo que le falta a M61
+
+- **El equilibrio.** Cada campo encendido empuja a los otros, y todo empujón necesita otro enfrente. En M61 está comprobado con empujones de hasta cuatro campos. Con cinco hay tres sin nadie enfrente. Con seis vuelven a tener pareja, pero falta resolverlo. *Si no se resuelve, este punto cae.*
+- **Los neutrinos** salen unas mil veces demasiado ligeros.
+- **El segundo quark up** pesa entre 0,016 y 0,032 veces el top. Se mide 0,003.
+- **Dos familias de quarks** se mezclan casi por completo, y en la naturaleza lo hacen poco.
+
+Y lo que hemos elegido nosotros: la cuerda, qué campos se encienden, cuál de los once puntos, la masa del Higgs y dos escalas. Números medidos acertados sin elegir: **ninguno**.
+
+### 7. ¿Y M1?
+
+Tenía una pata coja, y se ha curado casi del todo. Un empujón parecía quedarse solo, salvo que tres números desconocidos se cancelaran. Los hemos calculado:
+
+> 0,3662 de un lado, 0,3654 del otro. La diferencia es menor que el error de la cuenta.
+
+Se cancelan. *Lo hemos comprobado con números, sin una demostración.* Ahora M1 está en equilibrio con empujones de hasta ocho campos. Con diez quedan dos sin decidir.
+
+Decíamos también que en M1 las fuerzas no se juntan. Eso era cierto en el punto que mirábamos. Hay otro donde sí, y con masa para todas las familias. *Truco incluido:* hemos elegido el peso de una partícula para que saliera. Lo que M1 no arregla es la sección 5: su suelo está por encima del techo.
+
+| | M61 | M62 | M1 |
+|---|---|---|---|
+| ¿se juntan las fuerzas, con margen 3? | sí, 7 de 8 | sí | sí, en su punto nuevo |
+| ¿Higgs y protón con la misma escala? | **sí, justo** | no, por poco | no |
+| ¿hasta dónde llega el equilibrio? | 4 campos | 5 | **8** (en el punto antiguo) |
+| ¿acierta algún número medido? | no | no | no |
+
+Son hermanas: la misma receta con piezas algo distintas. Hay una cuarta candidata, M56: en ella las fuerzas fallan más, y aún no le hemos hecho la prueba del Higgs y el protón. M1 sigue siendo la referencia hasta saber si el equilibrio de M61 aguanta.
+
+### 8. La ley, un poco más ligera
+
+La frase sigue igual:
+
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.**
+
+Lo que hemos mirado es qué significa «poco». Hay dos maneras de interactuar poco:
+
+1. *Por fuera*, en las dimensiones que vemos. Eso se mide: nuestras fuerzas son flojas.
+2. *Por dentro*, en las direcciones escondidas. Eso no lo ha medido nadie.
+
+¿Por qué no es lo mismo? Porque cada fuerza tiene copias pesadas que se mueven por dentro, y todas suman. Si por fuera vale 1/25:
+
+> 1 copia: 1/25. 5 copias: 5/25. 25 copias: 25/25 = **1**, y eso ya es fuerte.
+
+Pues bien, para llegar a las 4 dimensiones **la segunda no parece hacer falta**. Hemos puesto la cuerda fuerte por dentro de las dos maneras que se conocen, y el mundo rival, el de 8 dimensiones, sigue sin salir. *No es una demostración. Esas dos maneras se apoyan en equivalencias muy comprobadas pero no probadas, y hay interiores raros donde nadie sabe hacer la cuenta.* Donde sí hace falta es en la prueba que contamos la otra vez, la de buscar una dimensión escondida que solo note la gravedad.
+
+**Un aviso sobre las hermanas.** Las 18 mejores cuerdas de nuestras listas son todas hermanas de M1. Suena a que esa familia de cuerdas es especial, y no lo prueba: 17 de las 18 vienen de listas que ya habíamos filtrado por las fuerzas. *Es como buscar gente alta en un vestuario de baloncesto.* En las listas sin ese filtro solo pasa 1 de 191, más o menos la misma proporción que en otras clases de cuerdas, 3 o 4 de 637.
+
+**Qué viene.** Dos cuentas en marcha: si el punto de M61 aguanta con empujones de cinco y seis campos, y si el equilibrio de M1 es exacto.
+
+## 30 de diciembre (decimoquinta entrada): M1 se pone la primera, con una pata coja, y la ley se queda en dos palabras
 
 **En una frase.** Nuestra cuerda M1 ha pasado una revisión hecha para tumbarla y va por delante de M56, aunque su equilibrio aún no está cerrado. Y de todo lo que la ley daba por supuesto, solo dos palabras no se ven ni se deducen: «cerrada» y «poco».
 

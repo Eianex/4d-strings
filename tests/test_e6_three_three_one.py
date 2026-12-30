@@ -9486,3 +9486,153 @@ def test_r13220_r13227_own_check_of_the_copies():
     floor = Fr(1, 25) * Fr(1, 108) / 2**22
     assert abs(float(floor) - 8.8e-11) < 1e-12
     assert abs(float(floor * Fr(2, 1000)) - 1.8e-13) < 1e-14
+
+
+def test_r13100_r13400_stored_data_of_integration_81() -> None:
+    """Integration 81: sisters of M1, own one-loop fit, zeros of M1 and M61, E8 sum."""
+    import cmath
+    from collections import Counter
+    from itertools import combinations, product
+    from math import factorial, log, log10, pi, prod, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    read = {
+        k: json.loads((data / f"{k}.json").read_text())
+        for k in ("core_lists", "core_m1vac", "core_m1both", "core_m61", "core_m61_w")
+    }
+
+    # R13101, R13102: the stored count
+    lists = read["core_lists"]
+    assert len(lists["below M1"]) == 213 and lists["below M1"][0]["ids"][0].endswith("7FC8358B7819")
+    assert sum(b["separate factor"] for b in lists["below M1"]) == 21
+
+    # R13103: three data, two free numbers (common mass, coupling), own one-loop running
+    unit = {
+        "Q": (Fr(1, 3), 3, 2),
+        "d": (Fr(2, 3), 0, 1),
+        "e": (2, 0, 0),
+        "H": (1, 1, 0),
+        "3w": (0, 2, 0),
+        "8": (0, 0, 3),
+    }
+    level = (Fr(10, 3), 2, 2)
+
+    def push(pairs):
+        return [sum(n * unit[k][i] for k, n in pairs.items()) / level[i] for i in range(3)]
+
+    def fit(pairs):
+        best, kick = (9.0, 0.0), [float(a * k) for a, k in zip(push(pairs), level, strict=True)]
+        for x in (0.1 * i for i in range(40, 200)):
+            top = 5.27e17 * sqrt(4 * pi / x)
+            rest = [
+                a - (s * log(1e8 / 91.19) + g * log(1e8 / 3e3) + b * log(top / 1e8)) / (2 * pi)
+                - float(k) * x
+                for a, s, g, b, k in zip(
+                    (127.95 * 0.76878, 127.95 * 0.23122, 1 / 0.118),
+                    (41 / 6, -19 / 6, -7),
+                    (2 / 3, 2, 2),
+                    (11, 1, -3),
+                    level,
+                    strict=True,
+                )
+            ]  # fmt: skip
+            for lm in (0.02 * i for i in range(600, 860)):
+                steps = log(top / 10**lm) / (2 * pi)
+                best = min(
+                    best, (max(abs(r - k * steps) for r, k in zip(rest, kick, strict=True)), lm)
+                )
+        return best
+
+    m61 = {"Q": 2, "d": 8, "e": 4, "H": 4, "3w": 3, "8": 2}
+    m1 = {"Q": 1, "d": 8, "e": 2, "H": 5, "3w": 1, "8": 1}
+    assert push(m61) == [Fr(27, 5), 8, 9] and push(m1) == [Fr(22, 5), 5, Fr(13, 2)]
+    miss, mass = fit(m61)
+    assert miss < 0.12 and abs(mass - log10(4e15)) < 0.1
+    assert 1.3 < fit(m1)[0] < 1.7
+
+    # R13266, R13325: D (Cartan) and F to four fields with the exact tables
+    def residue(point, tables, charge, trace):
+        logs = zip(point["raw"], point["log values"], strict=True)
+        on = {r: cmath.exp(complex(float(a), float(b))) for r, (a, b) in logs}
+        force, size = Counter(), Counter()
+        for table, g in tables:
+            for ids, c in table:
+                c = c * g / prod(factorial(v) for v in Counter(ids).values())
+                for k in set(ids):
+                    rest = list(ids)
+                    rest.remove(k)
+                    if all(i in on for i in rest):
+                        z = c * ids.count(k) * prod(on[i] for i in rest)
+                        force[k] += z
+                        size[k] += abs(z)
+        live = [k for k in size if size[k] > 1e-9]
+        d = [
+            sum(abs(v) ** 2 * charge[i][a] for i, v in on.items()) / 432
+            + trace[a] / 432 / (48 * pi**2)
+            for a in range(22)
+        ]
+        return len(on), len(live), max(abs(force[k]) / size[k] for k in live), max(map(abs, d))
+
+    fields = json.loads((data / "a2cubed_551D40AD725A_fields.json").read_text())["fields"]
+    table = json.loads((data / "chosen_551d_quartic.json").read_text())
+    charge = [f["charge"] for f in fields]
+    trace = [sum(c[a] for c in charge) for a in range(22)]
+    exact = ((table["C3"], 1.0), (table["lambda"], 1.12))
+    for name in ("P1", "P2"):
+        on, live, f, d = residue(read["core_m1both"][name], exact, charge, trace)
+        assert (on, live) == (37, 10) and f < 1e-12 and d < 1e-14
+    w = read["core_m61_w"]
+    exact = ((w["C3"], 1.0), (w["lam"], 1.12))
+    on, live, f, d = residue(read["core_m61"], exact, w["charge"], w["trace"])
+    assert (on, live) == (40, 5) and f < 1e-12 and d < 1e-14
+
+    # R13201: the three stored integrals cancel within their error
+    v = read["core_m1vac"]["verdict"]
+    half = v["c"][0] / (2 * 2 ** (-1 / 3))
+    assert abs(v["a"][0] + v["b"][0] - half) < 2 * v["sum"][1] < 0.01 * half
+
+    # R13242: sum of (Q.r)(x.r)^5 over the 240 roots of E8 is 30 (x.x)^2 (x.Q)   (roots doubled)
+    roots = [
+        [2 * a if k == i else 2 * b if k == j else 0 for k in range(8)]
+        for i, j in combinations(range(8), 2)
+        for a, b in product((1, -1), repeat=2)
+    ]
+    roots += [list(s) for s in product((1, -1), repeat=8) if prod(s) == 1]
+    assert len(roots) == 240
+
+    def dot(a, b):
+        return sum(p * q for p, q in zip(a, b, strict=True))
+
+    x = [3, -1, 1, 2, 0, 1, -2, 1]
+    for flux in ([1, 2, -3, 0, 4, -1, 2, 5], [1, 3, 0, 0, 0, 0, 0, 0]):
+        total = sum(dot(r, flux) * dot(r, x) ** 5 for r in roots)
+        assert total == 64 * 30 * dot(x, x) ** 2 * dot(x, flux)
+    assert dot(x, [1, 3, 0, 0, 0, 0, 0, 0]) == 0
+
+
+def test_generic_count_rank_with_more_than_128_fields(monkeypatch) -> None:
+    """Positions above 127 in a list of fields: 8 bits raised OverflowError."""
+    import importlib
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    import numpy as np
+
+    scripts = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"
+    monkeypatch.syspath_prepend(str(scripts))
+    terms = importlib.import_module("generic_count_rank").Terms
+    n = 140
+    h = np.array([3**5 + 7 * i * i for i in range(n)], np.int64)
+    h[139] = -(h[128] + h[5])
+    model = SimpleNamespace(
+        h=h,
+        g=np.zeros((n, 2), int),
+        r=np.full((n, 3), -2),
+        allowed=lambda f: sorted(f) == [5, 128, 139],
+        vector=lambda f: np.ones(1),
+    )
+    t = object.__new__(terms)
+    t.c, t.on, t.n, t.tab, t.memo = model, list(range(n)), n, {}, {}
+    assert t.rows([], 3).tolist() == [[5, 128, 139]]
+    assert sorted(t.rows([139], 2)[0].tolist()) == [5, 128]

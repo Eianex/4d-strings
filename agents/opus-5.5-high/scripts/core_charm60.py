@@ -9,6 +9,7 @@ First: python core_third.py build (CORE_TMP = scratch folder), which writes stri
   charmz      charm at Az with computed coefficients, F still solved through eight fields (Azc)
   line        charm / top fixed while the six-field F goes to zero; forces with the two lighter Higgs pairs
   matter n    every term up to 6 values of the matter couplings at the point n, by hidden invariants
+  tau n       lepton terms between light doublets, size by size, and the seven-value one by its invariants
   second n, masses n    bottom, tau, strange, muon that those terms allow for each choice of H_d; topneed: top coupling needed
   halves n doublets|operators|singlets    particles of charge +-1/2, baryon number, proton bound; needs charm60 points copied as new{n}.pkl and `core_third.py full new{n}`
 Engine: free-field vertices of the order-3 turn on E6 = SU(3)^3; dZ_i = 3^(-1/2) sum_a exp(-i (w_a, w_(a+i), w_(a+2i)) X), unit norm.
@@ -639,6 +640,24 @@ def second(n, draws=2, top=6, x=12):
         print(f"   smallest possible value of max(bottom, tau) over every H_d: {m:.1e}; observed tau {WANT[2]:.1e} (tan beta = 1)", flush=True)
 
 
+def tau(n="Azc", top=13, x=12):
+    """lepton terms between the light doublets: first the sizes allowed by the charges and the right-moving rule, then the invariants of the one with seven values"""
+    S = Case()
+    N, a, X, k = S.N, S.a, S.point(n, int(x)), MU4 * ETA(int(x))
+    W, vh = T.Weigh(N, X, int(top)), np.linalg.svd(S.quad(X, a["Hu"], a["L"]))[2][5:]
+    light, l = [(int(a["L"][i // 3]), i % 3) for i in range(9) if np.abs(vh[:, i]).max() > .3], []
+    for p, q in itertools.combinations(light, 2):
+        for c in range(3):
+            if z := W(p, q, (a["e"][0], c)):
+                l.append((k**z[0] * z[1], z[0], p, q, c))
+    print(n, "light doublets (field, copy)", light, "| largest lepton terms allowed: (size with k^n, values, L, L, copy of e)", [(f"{z[0]:.0e}", *z[1:]) for z in sorted(l, reverse=True)[:6]], flush=True)
+    for z in l:
+        if z[1] <= 8:
+            e = [z[2], z[3], (a["e"][0], z[4])]
+            m = S.monomials(X, e, z[1], 1e-6)
+            print("  ", z[1], "values", e, "products", len(m), f"sum of sizes {sum(abs(v) for v, _ in m):.0f}", "invariants", {" ".join(f"{T.NAMES.get(p, p)}@{q}" for p, q in c): None if r is None else f"{np.abs(r).max(initial=0):.0e}" for c, (r, _) in S.invariants(X, e, m, True).items()}, flush=True)
+
+
 def topneed():
     """one loop: top coupling at 1e17 GeV that gives the observed one, Standard Model below m_S, supersymmetric with the known particles above"""
     b = {"sm": ((4.1, -19 / 6, -7), (4.5, .85, 2.25, 8)), "ss": ((6.6, 1, -3), (6, 13 / 15, 3, 16 / 3))}
@@ -706,11 +725,14 @@ def charmz(x=12, samples=400000):
     val = lambda X, l: sum(c * np.prod([X.get(f, 0.) for f in m]) for c, m in l)      # noqa: E731
     l = signed(S, X, ((H[1], 1), (L[2], 0)), 6, ((4, 1), (13, 1), (23, 0), (27, 1), (28, 0), (33, 0)))
     q = signed(S, X, ((Q, 0), (u, 0), (H[0], 0)), 4, ((3, 1), (4, 1), (4, 1), (28, 0)))
-    for name, ext, t, n in (("7 fields, Q@0 u@0 H0@0 A@1 B@1 B@1 phi", [(Q, 0), (u, 0), (H[0], 0)], q[0][1], 3), ("8 fields, H1@1 N@0 B@1 X@1 Psi@0 G''@1 phi T@0", [(H[1], 1), (L[2], 0)], l[0][1], 2)):
+    b = [(f, h) for f in X for h in X if N.w[f[0]][0] == 23 and N.w[h[0]][0] == 33]
+    b = [(c, z) for z in b if (c := S.quad(dict.fromkeys(z, 1.), H[:1], L[2:])[0, 0])]
+    assert abs(val(X, b) - S.quad(X, H, L)[0, 6]) < 1e-9
+    for name, ext, t, n in (() if not float(samples) else (("7 fields, Q@0 u@0 H0@0 A@1 B@1 B@1 phi", [(Q, 0), (u, 0), (H[0], 0)], q[0][1], 3), ("8 fields, H1@1 N@0 B@1 X@1 Psi@0 G''@1 phi T@0", [(H[1], 1), (L[2], 0)], l[0][1], 2))):
         value(S, [3 * i + c for i, c in S.close(ext + [(N.w[i][1], c) for i, c in t], n)], int(float(samples)), name=name)
-    r = lambda X: MU4**8 / 9 * e**8 * val(X, l) * val(X, q) / (S.quad(X, H, L)[0, 6] * X[N.find(28, 0), 0])       # noqa: E731
+    r = lambda X: MU4**8 / 9 * e**8 * val(X, l) * val(X, q) / (val(X, b) * X[N.find(28, 0), 0])       # noqa: E731
     r0, Y = r(X), dict(X)
-    print(f"charm / top at Az {r0:.1e}")
+    print(f"charm / top at Az {r0:.1e}", flush=True)
     for t in np.linspace(.1, 1, 10):
         Y, _, err, _ = S.solve(Y, k, lambda Y, t=t: [1e2 * (r(Y) - r0 - t * (np.sign(r0) * 3e-3 - r0))])
     print(f"point Azc: error {err:.0e}, charm / top {r(Y):.2e}, top {k * 2 * np.pi * e * Y[N.find(28, 0), 0]:.2f}, moved {np.sqrt(sum((Y[f] - X[f])**2 for f in X)):.2f}, largest size X {max(v * v for v in Y.values()):.1f}, H_u L {np.linalg.svd(S.quad(Y, H, L))[1].round(3)}, ~d d least {np.linalg.svd(S.quad(Y, a['~d'], a['d']))[1][5]:.2f}, free generators {T.unbroken(N, Y)[0]}")
@@ -737,6 +759,7 @@ def line(x=12):
         Y, _, e, _ = S.solve(Y, k, lambda Y, t=t: [1e2 * (r(Y) - sg * 3e-3), np.sqrt(sum(Y[f]**2 for f in b) + 1e-30) - t * n0])
         h = np.linalg.svd(S.quad(Y, S.a["Hu"], S.a["L"]))[1]
         print(f"   B@2 {t * n0:.4f}: error {e:.0e}, charm / top {r(Y):.1e}, largest six-field invariant {F6(Y):.1e}, H_u L masses {h.round(5)}", flush=True)
+        pickle.dump(Y, open(T.TMP / f"charm60_Al{t}_{x}.pkl", "wb"))
     q0 = pickle.load(open(T.TMP / "full_newA.pkl", "rb"))[0]
     for ms in (1e10, 1e11, 1e12):
         o = {}

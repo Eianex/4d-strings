@@ -49743,7 +49743,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R6712"]
-assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "the mechanism is known (hep-th/9204012, racetrack); new here are only the numbers for our window and the reading of our strings", "checked in the 112 pairs of groups of the list (66 of them also with the k_Y = 3 window); a factor 3 in the prefactors moves T2 by up to 1.2 units for C1 up to 5", "one pair N + Nbar of SU(N) counts 1", "if the fields that give those masses are free the exponent changes from C to b/3 and the count is another", "one author, one code, unreviewed"]
+assumptions = ["IMPOSED: field-theory condensates, K = -ln(S + Sbar), one loop, no string thresholds; hidden matter masses held fixed; every other field already fixed; order-one prefactors", "IMPOSED: gravitino mass between 1e9 and 5e11 GeV", "NOT OUR UNIVERSE as it stands: the energy of the minimum is negative and supersymmetry is unbroken in it (R10303); what lifts the energy to zero is ASSUMED", "the mechanism is known (hep-th/9204012, racetrack); new here are only the numbers for our window and the reading of our strings", "checked in the 112 pairs of groups of the list (66 of them also with the k_Y = 3 window); a factor 3 in the prefactors moves T2 by up to 1.2 units for C1 up to 5", "one pair N + Nbar of SU(N) counts 1", "if the fields that give those masses are free the exponent changes from C to b/3 and the count is another", "one author, one code, unreviewed", "2026-12-30, integration 69: the bound supposes matter heavier than the strong scale; without that hypothesis what remains for vector matter is T2 > C2 - C1 (R11987). No earlier conclusion known to change"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target.py", "agents/opus-5.5-high/scripts/dilaton_target_test.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -49839,7 +49839,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10300", "R10021"]
-assumptions = ["exact stored spectrum, stored matter parity; masses by charges in the most favourable case", "the needed index is that of R10300 (heuristic)", "one author, one code, unreviewed"]
+assumptions = ["exact stored spectrum, stored matter parity; masses by charges in the most favourable case", "the needed index is that of R10300 (heuristic)", "one author, one code, unreviewed", "2026-12-30, integration 69: with the weaker condition T2 > C2 - C1 (R11987) SO(10) against SU(5) asks for more than 3 and has 3 and 1: it still fails"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10140_r10309_stored_data_of_integration_53", "agents/opus-5.5-high/reports/dilaton-target.md", "agents/opus-5.5-high/scripts/dilaton_target_strings.py", "agents/opus-5.5-high/data/dilaton_target.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51945,7 +51945,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10661"]
-assumptions = ["LIMIT: only the charge part of D = 0. The same shortcut gave a false broken U(1) in M41 and M42 (R10642); not checked here", "21 per cent of the rows; 40 parities per content; the report said 18 and 3, the stored file marks 19 and 2", "a counterexample, by charges, to 'B - L broken always comes with two equal up quarks'", "forces, proton, light masses, fractional charges and F = 0 not calculated: laboratory, no base", "one author, one code, unreviewed", "2026-12-29, integration 59: COUNT SETTLED: 19 and 2. The report counted content 156 by its best stored parity; the parity stored for it with the hidden SO(8) whole has a single heavy up quark with every other condition", "2026-12-30, integration 67: with D = 0 for the whole group and the stored parity, 128, 164, 172, 203 and 205 keep a mixture alive on ordinary matter and none was found for 72 and 122; 14 of the 21 pass (R11729)"]
+assumptions = ["LIMIT: only the charge part of D = 0. The same shortcut gave a false broken U(1) in M41 and M42 (R10642); not checked here", "21 per cent of the rows; 40 parities per content; the report said 18 and 3, the stored file marks 19 and 2", "a counterexample, by charges, to 'B - L broken always comes with two equal up quarks'", "forces, proton, light masses, fractional charges and F = 0 not calculated: laboratory, no base", "one author, one code, unreviewed", "2026-12-29, integration 59: COUNT SETTLED: 19 and 2. The report counted content 156 by its best stored parity; the parity stored for it with the hidden SO(8) whole has a single heavy up quark with every other condition", "2026-12-30, integration 67: with D = 0 for the whole group and the stored parity, 128, 164, 172, 203 and 205 keep a mixture alive on ordinary matter and none was found for 72 and 122; 14 of the 21 pass (R11729)", "2026-12-30, integration 69: daughter 51 (M56) confirmed by a second program, state by state (R11880)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_screen.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -51957,7 +51957,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10662"]
-assumptions = ["164, 172, 156, 51, 110, 43, 122 with SO(8), 37 with SO(10); charge part of D = 0", "one author, one code, unreviewed", "2026-12-30, integration 67: D = 0 for the whole group with the hidden group whole is found for 37, 43, 51, 110, 156, 164 and 172, not for 122 (R11729)"]
+assumptions = ["164, 172, 156, 51, 110, 43, 122 with SO(8), 37 with SO(10); charge part of D = 0", "one author, one code, unreviewed", "2026-12-30, integration 67: D = 0 for the whole group with the hidden group whole is found for 37, 43, 51, 110, 156, 164 and 172, not for 122 (R11729)", "2026-12-30, integration 69: in daughter 51 two stored sets leave one octet massless up to 30 values (R11984)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10560_r10772_stored_data_of_integration_58", "agents/opus-5.5-high/reports/m43-shift.md", "agents/opus-5.5-high/data/m43_shift.json", "agents/opus-5.5-high/scripts/m43_shift_hidden.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -53973,7 +53973,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R10961"]
-assumptions = ["so the mass data do NOT choose the third step, and the number three is not deduced", "CORRECTS 'natural' in core-split: Q and u must not both be paired with a single Higgs", "one author, one code, unreviewed", "run again while integrating: same output"]
+assumptions = ["so the mass data do NOT choose the third step, and the number three is not deduced", "CORRECTS 'natural' in core-split: Q and u must not both be paired with a single Higgs", "one author, one code, unreviewed", "run again while integrating: same output", "2026-12-30, integration 69: the pair and the single come from two different triples (R11944); what leaves one mass is the Higgs field being paired (R11948)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r10820_r11031_stored_data_of_integration_60", "agents/opus-5.5-high/reports/core-pairs.md", "agents/opus-5.5-high/scripts/core_pairs.py", "agents/opus-5.5-high/data/core_pairs.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -56733,7 +56733,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11265"]
-assumptions = ["so 'a pair plus a single' is no trace of 2 x 3 by itself", "the third starting point of order four on A3 + A3 is not computed", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["so 'a pair plus a single' is no trace of 2 x 3 by itself", "the third starting point of order four on A3 + A3 is not computed", "NOT run again while integrating; stored output read", "one author, one code, unreviewed", "2026-12-30, integration 69: the reason: two equal planes and one different, not the primes 2 and 3 (R11940, R11952)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11260_r11472_stored_data_of_integration_64", "agents/opus-5.5-high/reports/core-four.md", "agents/opus-5.5-high/scripts/core_four_more.py", "agents/opus-5.5-high/data/core_four.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -57861,7 +57861,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11485", "R11491"]
-assumptions = ["VERDICT", "tried as causes: stability, weightless fixed points; total energy open", "in the class of M52 the answer is no (R11453); in the two-line class of M50 not computed here", "one author, one code, unreviewed", "2026-12-30, integration 66: ANSWERED, yes: 44 two-line daughters of M50 (R11543, R11544), at the price of loose half charges; energy also tried as a cause and not enough (R11511)", "2026-12-30, integration 66: also with whole charges, if colour and weak force are both the common part of two copies (M55, R11584), but there the joining field costs energy (R11587)", "2026-12-30, integration 66: the loose half charges are not what fails first: an extra massless force is (R11645)", "2026-12-30, integration 67: M55 also keeps an extra force (R11685): both routes of version A to 5/3 fail for the same reason"]
+assumptions = ["VERDICT", "tried as causes: stability, weightless fixed points; total energy open", "in the class of M52 the answer is no (R11453); in the two-line class of M50 not computed here", "one author, one code, unreviewed", "2026-12-30, integration 66: ANSWERED, yes: 44 two-line daughters of M50 (R11543, R11544), at the price of loose half charges; energy also tried as a cause and not enough (R11511)", "2026-12-30, integration 66: also with whole charges, if colour and weak force are both the common part of two copies (M55, R11584), but there the joining field costs energy (R11587)", "2026-12-30, integration 66: the loose half charges are not what fails first: an extra massless force is (R11645)", "2026-12-30, integration 67: M55 also keeps an extra force (R11685): both routes of version A to 5/3 fail for the same reason", "2026-12-30, integration 69: with the right-only turn the answer in the lists rests on nine strings (R11929); k_Y = 5/3 does not need a step of 1/6 (R11921)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11440_r11534_stored_data_of_integration_65", "agents/opus-5.5-high/reports/core-chain.md", "agents/opus-5.5-high/scripts/core_chain.py", "agents/opus-5.5-high/data/core_chain.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -58739,7 +58739,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11623"]
-assumptions = ["complete list of that lattice with one shift at level 1, searches not cut", "NOT a bound for every lattice: Coxeter numbers 7 and more not looked at; without the right-only turn M53 has 5/3", "one author, one code, unreviewed", "2026-12-30, integration 68: extended to the 17 Niemeier lattices with h at least 7: still 7/3 (R11665)"]
+assumptions = ["complete list of that lattice with one shift at level 1, searches not cut", "NOT a bound for every lattice: Coxeter numbers 7 and more not looked at; without the right-only turn M53 has 5/3", "one author, one code, unreviewed", "2026-12-30, integration 68: extended to the 17 Niemeier lattices with h at least 7: still 7/3 (R11665)", "2026-12-30, integration 69: few strings: three shifts of this lattice, nine in all (R11929)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11500_r11653_stored_data_of_integration_66", "agents/opus-5.5-high/reports/core-depths.md", "agents/opus-5.5-high/scripts/core_depths.py", "agents/opus-5.5-high/data/core_depths.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59255,7 +59255,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11663"]
-assumptions = ["NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed"]
+assumptions = ["NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed", "2026-12-30, integration 69: these are 9 shifts in all: 3, 3 and 1 + 2 (R11929)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11660_r11870_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-direct.md", "agents/opus-5.5-high/scripts/core_direct.py", "agents/opus-5.5-high/scripts/core_direct.cpp", "agents/opus-5.5-high/data/core_direct.json", "agents/opus-5.5-high/data/core_direct.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59267,7 +59267,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11663", "R11664"]
-assumptions = ["not covered: turn (1,2,3)/6, Wilson lines, several shifts, A4^6 and A3^8 non-strict", "with a left turn as well (version A) M53 has 5/3", "NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed"]
+assumptions = ["not covered: turn (1,2,3)/6, Wilson lines, several shifts, A4^6 and A3^8 non-strict", "with a left turn as well (version A) M53 has 5/3", "NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed", "2026-12-30, integration 69: with three families only 9 strings support it, and with the rates of the lists one step below the chance of seeing no 5/3 among them is about 0.23 (R11929); a fact of the lists, not a law"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11660_r11870_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-direct.md", "agents/opus-5.5-high/scripts/core_direct.py", "agents/opus-5.5-high/scripts/core_direct.cpp", "agents/opus-5.5-high/data/core_direct.json", "agents/opus-5.5-high/data/core_direct.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59291,7 +59291,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11660"]
-assumptions = ["only one class one step below; the k_Y searches look at k_Y up to 5/3", "15 shifts, not 15 readings", "12 hypercharge searches cut on N(E6^4) - A2", "NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed"]
+assumptions = ["only one class one step below; the k_Y searches look at k_Y up to 5/3", "15 shifts, not 15 readings", "12 hypercharge searches cut on N(E6^4) - A2", "NOT run again while integrating; stored output read, sums redone in the test", "one author, one code, unreviewed", "2026-12-30, integration 69: 'one step below' means -1/6 in the class of the operation in 396 of the 473 and -1/3 in the class of the third in the other 77 (R11920); k_Y = 5/3 does not need the step of 1/6"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11660_r11870_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-direct.md", "agents/opus-5.5-high/scripts/core_direct.py", "agents/opus-5.5-high/scripts/core_direct.cpp", "agents/opus-5.5-high/data/core_direct.json", "agents/opus-5.5-high/data/core_direct.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59399,7 +59399,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11665", "R11667"]
-assumptions = ["VERDICT", "M56 stays first; M58 is open behind it", "one author, one code, unreviewed"]
+assumptions = ["VERDICT", "M56 stays first; M58 is open behind it", "one author, one code, unreviewed", "2026-12-30, integration 69: the step given up is not always -1/6 (R11920) and is not the origin of the hypercharge (R11921)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11660_r11870_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-direct.md", "agents/opus-5.5-high/scripts/core_direct.py", "agents/opus-5.5-high/scripts/core_direct.cpp", "agents/opus-5.5-high/data/core_direct.json", "agents/opus-5.5-high/data/core_direct.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59797,7 +59797,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R10662"]
-assumptions = ["called M56 in texts for people; proposed working string of version B", "then QQd, QLd and ued with the extra d are forbidden while the parity holds", "one hidden force, not felt by ordinary matter, also stays; its mixing with hypercharge not computed", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["called M56 in texts for people; proposed working string of version B", "then QQd, QLd and ued with the extra d are forbidden while the parity holds", "one hidden force, not felt by ordinary matter, also stays; its mixing with hypercharge not computed", "NOT run again while integrating; stored output read", "one author, one code, unreviewed", "2026-12-30, integration 69: spectrum confirmed by a second program (R11880); M56 is one shift on N(A7^2 D5^2) - A2 (R11882, R11930); with any of the parities that make the three extra d pairs odd its hidden SU(3) cannot stay whole (R11981)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11680_r11791_stored_data_of_integration_67", "agents/opus-5.5-high/reports/core-forces.md", "agents/opus-5.5-high/scripts/core_forces.py", "agents/opus-5.5-high/data/core_forces.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59809,7 +59809,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11730"]
-assumptions = ["selection rules only; no vacuum", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["selection rules only; no vacuum", "NOT run again while integrating; stored output read", "one author, one code, unreviewed", "2026-12-30, integration 69: W up to four fields is not enough: six of the 12 sets have a term made of their own values at 7 to 22 fields (R11991); three have W = 0 to all orders (R11990)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11680_r11791_stored_data_of_integration_67", "agents/opus-5.5-high/reports/core-forces.md", "agents/opus-5.5-high/scripts/core_forces.py", "agents/opus-5.5-high/data/core_forces.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -59821,7 +59821,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11731"]
-assumptions = ["FIRST FAILURE of daughter 51", "one loop, largest masses with slack 3: such a test can exclude, not confirm", "NOT run again while integrating; stored output read", "one author, one code, unreviewed"]
+assumptions = ["FIRST FAILURE of daughter 51", "one loop, largest masses with slack 3: such a test can exclude, not confirm", "NOT run again while integrating; stored output read", "one author, one code, unreviewed", "2026-12-30, integration 69: with scalars at the gravitino mass that the hidden SO(8) gives, 8e7 to 4e8 GeV, and gauginos still at 3 TeV, 10 of the 12 pass, but with a constant in W that no set gives (R11992, R11993)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11680_r11791_stored_data_of_integration_67", "agents/opus-5.5-high/reports/core-forces.md", "agents/opus-5.5-high/scripts/core_forces.py", "agents/opus-5.5-high/data/core_forces.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -60711,3 +60711,675 @@ date = "2026-12-30"
 depends_on = ["R11862", "R11868"]
 assumptions = ["VERDICT", "81 readings with two or three weak copies (R11590 list) not counted: version A is NOT refuted in general", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11660_r11870_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-fzero.md", "agents/opus-5.5-high/scripts/core_fzero.py", "agents/opus-5.5-high/data/core_fzero.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11880"
+title = "M56 rebuilt by an independent program (one integer lattice, geometric rotation of E6, fixed-point phases from modular invariance): same 64 gauge bosons and 310 left-handed fermions, charge by charge and sector by sector; also for the other two torsions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R10662", "R11730"]
+assumptions = ["M56 = daughter 51 of M43; both programs share the definition (products of three vectors with 22 fixed ones) and the stored hypercharge", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "agents/opus-5.5-high/scripts/check56_input.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11881"
+title = "M56 has k_Y = 5/3, three net families, no tachyon, and all 22^3 anomaly components with the single Green-Schwarz ratio 1/12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["the search for the hypercharge was not redone", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11882"
+title = "M56 is one operation on one lattice: before the turn SU(8) x SO(10)^2 x SU(5) x U(1), by its roots N(A7^2 D5^2) minus an A2; colour lies in one SO(10) and weak in SU(8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["CORRECTS the reading 'M56 needs M43' (core-forces): it is one operation on another lattice", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11883"
+title = "Right vacuum of the sectors g, g^2, g^3 of M56: -1/6, 0, 0; the 1/6 is a quantum of the surface fermion of the plane turned by 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11884"
+title = "All three Q, u and e of M56 lie in the sector g^2, each as one pair of equal charges plus one single field"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["a property of this string, not of the law: see R11944 for where the pair and the single come from", "three families and one heavy up were search conditions", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11885"
+title = "The sector g of M56 holds no quark and no charged lepton; of our fields only two Hu, which have no cubic up mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11886"
+title = "The three extra d pairs of M56 are pieces of the parent SO(10), three Higgs-like doublets of SU(8); the cubic up mass joins the single Q with the pair of u and a pair of Hu, all in g^2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11884"]
+assumptions = ["run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11887"
+title = "In the whole spectrum of M56, massive levels included, the charge left when colour is bound is a multiple of 1/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11888"
+title = "M56 has a stable particle of half-integer charge in every vacuum that keeps electromagnetism; 28 massless components have no hidden non-abelian charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11887"]
+assumptions = ["FIRST PROBLEM of M56 together with the forces: 28 of the 88 half-charged components feel no confining hidden force", "mass and abundance not computed; a surviving free 1/3 would exclude M56, a half charge would not by itself", "the general reason (Schellekens) read as quoted in arXiv:1801.03503, not in the original", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11889"
+title = "With every neutral massless field on, no discrete charge symmetry acts on the light matter of M56 beyond our own forces: matter parity is a choice of vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["symmetries that turn the right side are not included; that they add no rule is an argument, not a calculation", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11890"
+title = "The massless charges of M56 have index two in all charges: the hidden SO(8) shows one class of octets, the other two start at 0.816 M_s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11891"
+title = "With all extra matter massless M56 has b3 = +1, b2 = +13 at one loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["so some extra pairs must get a mass: with all massless colour is not strong at low energy, against observation", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11892"
+title = "First massive level of M56 at 0.816 M_s, sectors g, g^3 and their conjugates, with charges of d, Q, Higgs and half charges; bosons = fermions for every charge listed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["about 7e17 GeV with the coupling used in core-sixth (estimate)", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11893"
+title = "No prediction common to the ten strings of version B was found that is both testable and absent from generic level-one heterotic strings; fractional charges occur in the nine of level one (not in M51, level two) and are generic at level one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11887", "R11892"]
+assumptions = ["VERDICT", "fractional charges: 3 k_Y + 7 must be a multiple of 12 to avoid them at level one", "run again while integrating: same output", "second program of the same line, tree level, symmetric point; not an external review"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-check56.md", "agents/opus-5.5-high/scripts/core_check56.py", "agents/opus-5.5-high/scripts/core_check56_right.py", "agents/opus-5.5-high/scripts/core_check56.cpp", "agents/opus-5.5-high/data/core_check56_input.json", "agents/opus-5.5-high/data/core_check56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11920"
+title = "Right-only turn (1,1,2)/6, one shift: of the 473 shifts one step below zero with three families and k_Y = 5/3, 396 have left states at -1/6 in the class of the operation; 77 have none there, only -1/3 in the class of the third"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11667"]
+assumptions = ["CORRECTS part 65 of the guide and the reading 'one step below zero means -1/6'", "'neutral' and classes refer to this way of writing the string", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11921"
+title = "Hence p^2 = 5/3 of the state at -1/6 and k_Y = 5/3 are unrelated"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11920"]
+assumptions = ["VERDICT", "M53, of version A, has 5/3 with nothing turned below zero", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11922"
+title = "Charges of those states: neutral, hypercharge 1/2, coloured or weak, with no fixed pattern; in A11 D7 E6 (200,41,12,19) four neutral and two of hypercharge 1/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11920"]
+assumptions = ["tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11923"
+title = "Eight sum rules sum (p.v)^2 = 2 h v^2, one for each of the eight left lattices from which the same string can be written"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11660"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11924"
+title = "(6 + T) k_Y = 2 A + B - C + 6 E, squared hypercharges of left states of the untwisted and the order-three classes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11923"]
+assumptions = ["not claimed to be new; literature not searched", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11925"
+title = "Exactly nine weight-one forms pair with the left side of a one-shift string of order six (15 constant terms, 6 obstructions)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11923"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11926"
+title = "The ninth rule, weights 2, -2, -1, 1 at zero energy and 6 at -1/6, is the only one that sees the states at -1/6; it neither forbids k_Y = 5/3 with nothing below zero nor fixes it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11925"]
+assumptions = ["the ninth form is a choice modulo the other eight", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11927"
+title = "With at most one step below zero its total weight is 12 times the number of states at -1/6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11926"]
+assumptions = ["tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11928"
+title = "The charge-length argument for a turned left state with p^2 < 2 fails: the hidden part is not bounded by k_Y"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11660"]
+assumptions = ["says that this route fails, not that the bound is false", "by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11929"
+title = "Nine three-family shifts have nothing below zero; with the rates found one step below in the same lattices, none at 5/3 has probability about 0.23"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11664", "R11667"]
+assumptions = ["assumes that the two lists look alike; a reason to give little weight to k_Y >= 7/3, not a refutation of it", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11930"
+title = "M56 is a one-shift string on a left lattice of Coxeter number 8, with three steps below zero (two in the class of the operation, one in that of the third)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11882"]
+assumptions = ["CORRECTS core-direct section 6, 'not computed': n = 3, h = 8", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11931"
+title = "In version B a left state at -1/6 is no particle; the first one with its charges has energy 5/6 and mass 1.83 M_s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11660"]
+assumptions = ["by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-rung.md", "agents/opus-5.5-high/scripts/core_rung.py", "agents/opus-5.5-high/data/core_rung.json", "agents/opus-5.5-high/data/core_rung.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11940"
+title = "Right-only turn (1,1,2)/6 on E6: a massless field of given left charges comes in 2 or 1 copies in the unturned class and in that of g^2, in 1 in those of g and g^3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R10882"]
+assumptions = ["IMPOSED: superstring on the right, one operation, turn (1,1,2)/6 on the right only", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11941"
+title = "In that class of strings at most two quark doublets of one hand have the same 22 charges, classes added together"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11940"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11942"
+title = "An odd net number of any kind of field needs at least one single field or single mirror; without mirrors three are 2 + 1 or 1 + 1 + 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11940"]
+assumptions = ["by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11943"
+title = "Three identical quark doublets are possible only through a symmetry of the hidden charges; example on N(A11 D7 E6) minus an A2 with k_Y = 5/3, a hidden triplet of Q and three first-order down and lepton masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11667"]
+assumptions = ["there u and e are three different single fields: the Q are identical, not the whole family", "laboratory; no vacuum", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11944"
+title = "The pair and the single field of a 2 + 1 come from two different triples of the order-3 parent: the order-2 part keeps two or one of each triple"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11940"]
+assumptions = ["CORRECTS the reading of core-check56 section 3: pair and single have different charges and come from two triples (3 + 3 gives 2 + 1)", "by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11945"
+title = "Of 507 readings of the 473 stored strings, 465 have Q as pair plus single without mirrors, 274 of them all unturned and 68 all in g^2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11667"]
+assumptions = ["the list was chosen with three families and k_Y = 5/3: it does not measure how common the pattern is", "M56 is not in the list (n = 3)", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11946"
+title = "A single heavy up neither implies nor follows from Q = 2 + 1 in g^2: 16 of 68 readings against 65 of 439"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11945"]
+assumptions = ["by strings the chance of so uneven a table is 8 per cent and the strings are not a random sample: not a signal", "tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11947"
+title = "Three fields of g^2 couple through the determinant of the three points, so only single x pair x pair survives; the unturned class obeys the same rule with the three planes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11940", "R10961"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11948"
+title = "The order-3 turn alone gives masses (m, m, 0); the order-2 part leaves one mass if the Higgs field is paired and two equal ones if it is single; the second case is 229 of the 311 readings with a first-order up mass"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11947", "R10962"]
+assumptions = ["tables redone from the stored json while integrating; the list of strings itself NOT rebuilt", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11949"
+title = "In M56, with the Higgs pair of the top and single values only, the up table has rank at most two at every order: the third mass needs a paired value"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R10961", "R11884"]
+assumptions = ["if the light Higgs mixes with a single doublet (60, 100 or 102) the argument falls", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11950"
+title = "Least numbers of values in the up table of M56, by charges: 0 for the top, 1 for paired Q with single u, 3 for paired Q with paired u"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11949"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11951"
+title = "The one-value term of M56 uses the single neutral field 25, even in the twelve stored parities and allowed by D = 0 for the charges; none of twelve stored sets of values has it on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11950", "R11731"]
+assumptions = ["coefficient and F = 0 with field 25 on not computed (core-charm56, running)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11952"
+title = "Three families, one of them different, is not a consequence of the turn 2 x 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11944", "R11945"]
+assumptions = ["VERDICT", "the number three stays an input", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-two-one.md", "agents/opus-5.5-high/scripts/core_two_one.py", "agents/opus-5.5-high/data/core_two_one.json", "agents/opus-5.5-high/data/core_two_one.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11980"
+title = "Hidden matter of M56: SO(8) with three octets of one class (b = 15), SU(3) with 11 flavours (b = -2), two SU(2) with 28 doublets each (b = -8), all at level one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11880"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11981"
+title = "With any of the 512 matter parities that make the three extra d pairs odd, M56 has no D = 0 with its hidden SU(3) whole; without parity SO(8) and SU(3) can both be whole with all their matter massive by charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11980", "R11730"]
+assumptions = ["'no D = 0' is an exact linear programme on the charges; the 'yes' without parity is a necessary condition only", "the 512 parities are a hypothesis made to guard the proton", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11982"
+title = "Near the symmetric point the hidden SO(8) of M56 is never broken below SO(5), so some hidden group always condenses, with exponent C between 3 and 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11980"]
+assumptions = ["values smaller than the string scale", "by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11983"
+title = "The product of the three octet masses of M56 carries the charges -A/12, those that D = 0 asks"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11980"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11984"
+title = "In the 12 stored sets the octets get mass only with 8 or more values: the SO(8) condensate is reduced by 0.004 in seven sets and 0.0003 to 0.003 in three; two sets leave one octet massless up to 30 values"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11980", "R11731"]
+assumptions = ["12 stored sets only, not every possible set", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11985"
+title = "One SO(8) condensate in M56 gives a gravitino of 5e8 to 2e10 GeV at 1/alpha = 20 and 1e4 to 7e5 GeV at 30 with octets at the string scale, and about 250 times less with the stored octet masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11984"]
+assumptions = ["IMPOSED: tree metric of the dilaton, order-one factors, masses of the hidden matter held fixed", "the strength 1/alpha is an input, not fixed by the string", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11986"
+title = "No race of two condensates fixes the dilaton in M56: balance with SU(3) asks octet values of string size, where SO(8) is SO(5) with the same exponent as SU(3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11982", "R6712", "R10300"]
+assumptions = ["IMPOSED: simplest dilaton metric; corrections to it not computed", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11987"
+title = "For a slow group with vector matter, massive or not, a race needs T2 > C2 - C1; M56 has 3 against 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R10300"]
+assumptions = ["WEAKER hypothesis than R10300: it does not assume that the matter is heavier than the strong scale", "by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11988"
+title = "With K = -ln(S + S*) and only S moving, any W gives a mean mass squared of -4 m_3/2^2 at V = 0 with broken supersymmetry: no minimum of zero energy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R6712"]
+assumptions = ["K = -ln(S + S*), one field only; escapes: another field that adds energy, or another metric", "simplest case of a known result (arXiv:0804.1073, abstract read)", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11989"
+title = "The operation of step three acts trivially on the still plane, so it cannot remove the dilaton and keep the graviton: the common strength is the one universal number left in M56"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["the two still directions give 2 x 2 = 4 states: graviton (two), dilaton and axion", "by hand, one author, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11990"
+title = "W vanishes to all orders on the values of three of the 12 stored sets of M56 (sets 5, 6, 10), in two of them by an unbroken R symmetry of order three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11731"]
+assumptions = ["sets counted from 0 among those with W looked at up to four fields", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11991"
+title = "Six of the 12 stored sets of M56 have a term of W made of their own values, with 7, 7, 7, 9, 11 and 22 fields; none is found up to 24 fields in three more"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11731"]
+assumptions = ["CORRECTS the reach of R11731: six of those sets are not flat to all orders", "sets 2, 9, 11 (7 fields), 3 (9), 8 (11), 7 (22); none up to 24 fields in 0, 1, 4", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "agents/opus-5.5-high/data/core_forces_51.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11992"
+title = "No stored set of M56 gives the constant that would hold the dilaton with one condensate: it is zero or comes with a nonzero F term (cancellations not searched in five sets)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11990", "R11991"]
+assumptions = ["in set 9 it is certain while the values are small; in the other five compensations were not searched", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11993"
+title = "With scalars at the gravitino mass of the SO(8) at a minimum made by a constant and gauginos at 3 TeV, the forces meet within 0.5 in 10 of the 12 stored sets, at 1/alpha 17.5 to 18.5 and 8e7 to 4e8 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11985", "R11732"]
+assumptions = ["CHOSEN: gauginos at 3 TeV, the set, order-one factors, and a constant in W that no set gives; reproduced: nothing", "the test can exclude, not confirm", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11994"
+title = "With gauginos at a hundredth of that mass none of the 12 sets passes at the minimum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11993"]
+assumptions = ["0 of 12 at the minimum; 8 of 12 during the runaway, which is not a world at rest", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11995"
+title = "With every superpartner at one mass and every extra pair free the forces of M56 cannot meet at 1e10 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11891"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R11996"
+title = "M56 shares the dilaton runaway of the other strings; its hidden groups fix the supersymmetry scale only once the strength is given"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11986", "R11988", "R11985"]
+assumptions = ["VERDICT", "M56 stays a candidate; this problem is shared by every string looked at", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]

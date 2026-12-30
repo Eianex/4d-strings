@@ -7759,3 +7759,132 @@ def test_r11660_r11870_stored_data_of_integration_68():
     assert text.count("forces left 19") == 4
     assert "forces of SU(3) x U(1) x SO(4) left: 0 of 15" in text
     assert text.count("forces left 22 of 40") >= 4 and "forces left 21 of 40" not in text
+
+
+def test_r11880_r11996_stored_data_of_integration_69():
+    """Integration 69: M56 by a second program, the 2 + 1, the sum rules of k_Y and the dilaton."""
+    import json
+    import re
+    from fractions import Fraction as F
+    from itertools import permutations, product
+    from pathlib import Path
+
+    import numpy as np
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        n: (base / f"{n}.txt").read_text()
+        for n in ("core_check56", "core_rung", "core_two_one", "core_hidden56")
+    }
+
+    # R11880 to R11888: the stored comparison and the count of half charges
+    t = text["core_check56"]
+    assert t.count("same list with sectors: True") == 3
+    assert "fermions 310 first program 310" in t and "gauge roots 42 + 22 = 64" in t
+    half = re.findall(r"\((\d), '(no hidden|hidden) charge'\): (\d+)", t)
+    assert sum(int(n) for *_, n in half) == 88
+    assert sum(int(n) for _, kind, n in half if kind == "no hidden") == 28
+    # the vector that would measure whole free charges has norm 2 only at k_Y = 5/3
+    assert F(5, 3) / 2 + F(1, 2) + F(2, 3) == 2
+    # R11891: colour, 3 pairs of d and one of x3; weak, 5 Higgs-like pairs and 16 doublets
+    assert -9 + 6 + 3 + 1 == 1 and -6 + 6 + 5 + 16 // 2 == 13
+
+    # R11920 to R11930: classes of the step below zero, and the rule of the class of the third
+    rung = json.loads((base / "core_rung.json").read_text())
+    depth = {}
+    for r in rung:
+        if r["n"] != 1:
+            continue
+        low = tuple(
+            max([s for a, _, s, _ in r["below zero (a, b, steps, states)"] if a in c], default=0)
+            for c in ((1, 5), (2, 4))
+        )
+        depth[r["lattice"], json.dumps(r["V"])] = low
+    assert len(depth) == 473
+    assert sum(low == (1, 0) for low in depth.values()) == 396
+    assert sum(low == (0, 2) for low in depth.values()) == 77
+    assert len({(r["lattice"], json.dumps(r["V"])) for r in rung if r["n"] == 0}) == 9
+    assert len(rung) == 561 and max(r["residual"] for r in rung) < 1e-14
+    assert all(abs(r["rules"]["k_Y from the rule of g^2"] - r["k_Y"]) < 1e-4 for r in rung)
+    assert all(r["rules"]["total weight"] == 12 * r["rules"]["rungs"] for r in rung)
+    assert (F(2, 3) + 23 - F(41, 3)) / 6 == F(5, 3) and (F(28, 3) + 28 - F(70, 3)) / 6 == F(7, 3)
+    assert abs(0.78**3 * 0.87**3 * 0.83 * 0.97**2 - 0.24) < 0.015  # the report says about 0.23
+
+    # R11940, R11944, R11947: on three points x -> -x keeps two of each triple or one, never three;
+    # the determinant lives only as single x pair x pair
+    flip = np.eye(3)[[0, 2, 1]]
+    assert np.allclose(np.linalg.eigvalsh(flip), [-1, 1, 1])
+    eps = np.zeros((3, 3, 3))
+    for p in permutations(range(3)):
+        eps[p] = np.linalg.det(np.eye(3)[list(p)])
+    space = {"S": np.array([[0, 1, -1]]), "P": np.array([[1, 0, 0], [0, 1, 1]])}
+    alive = {
+        "".join(k)
+        for k in product("SP", repeat=3)
+        if np.abs(np.einsum("ijk,ai,bj,ck", eps, *(space[c] for c in k))).max() > 1e-9
+    }
+    assert alive == {"SPP", "PSP", "PPS"}
+    # R11948: a single Higgs gives two equal masses, a paired one gives one
+    single = np.einsum("ijk,ai,bj,k", eps, space["P"], space["P"], space["S"][0])
+    paired = np.einsum("ijk,ai,bj,ck,c", eps, space["S"], space["P"], space["P"], [0.3, 0.8])
+    norm = np.diag([1, 2**-0.5])
+    sizes = np.linalg.svd(norm @ single @ norm)[1]
+    assert abs(sizes[0] - sizes[1]) < 1e-9 < sizes[1]
+    assert np.linalg.matrix_rank(paired) == 1
+
+    # R11942 to R11946: the 507 stored readings; an entry is [class, copies, hidden states, label]
+    two = json.loads((base / "core_two_one.json").read_text())
+    assert len(two) == 507 and max(r["most copies"] for r in two) == 2
+    assert not any(r["charges in two classes"] for r in two)
+
+    def pair_single(r):
+        plus, mirror = r["Q"]
+        return not mirror and sorted(x[1:3] for x in plus) == [[1, 1], [2, 1]]
+
+    good = [r for r in two if pair_single(r)]
+    third = [r for r in good if {x[0] for x in r["Q"][0]} == {2}]
+    assert (len(good), len(third)) == (465, 68)
+    assert (sum(r["up1"] == 1 for r in third), sum(r["up1"] == 1 for r in two)) == (16, 81)
+    assert "(('PPS', 2), 229)" in text["core_two_one"]
+    # R11943: three Q of one hidden multiplet, no mirror
+    assert sum(not r["Q"][1] and [x[1:3] for x in r["Q"][0]] == [[1, 3]] for r in two) == 1
+
+    # R11980: b = 3C - T of the hidden groups
+    assert [3 * c - k for c, k in ((6, 3), (3, 11), (2, 14))] == [15, -2, -8]
+    # R11987: three octets are not more than C2 - C1 = 6 - 3
+    assert not 3 > 6 - 3
+    t = text["core_hidden56"]
+    assert t.count("('no D = 0', 512)") == 2
+    # R11990, R11991: terms of W made of the values alone
+    fields = {}
+    for n, rest in re.findall(r"^set (\d+) values (.*)$", t, re.M):
+        term = re.search(r"\{(.*?)\}", rest)
+        fields[int(n)] = (
+            sum(int(x) for x in re.findall(r": (\d+)", term[1])) if term else None,
+            "allow one True" in rest,
+        )
+    assert {n: k for n, (k, _) in fields.items() if k} == {2: 7, 3: 9, 7: 22, 8: 11, 9: 7, 11: 7}
+    assert {n for n, (_, may) in fields.items() if not may} == {5, 6, 10}
+    # R11993, R11994: forces with the mass that the SO(8) gives, at a minimum made by a constant
+    misses = re.findall(
+        r"minimum \{'gauginos 3 TeV': 'miss ([\d.]+) .*?hundredth of m_S': 'miss ([\d.]+) ", t
+    )
+    assert len(misses) == 12
+    assert sum(float(a) < 0.5 for a, _ in misses) == 10
+    assert min(float(b) for _, b in misses) == 0.874
+
+    # R11988: K = -ln(S + S*), V = 0 and V' = 0: the mean mass squared is -4 for any W
+    import sympy as sp
+
+    s, c = sp.symbols("s c")
+    w = sp.symbols("w0 w2 w3")
+    w1 = (1 + sp.sqrt(3)) * w[0]  # |r W' - W|^2 = 3 |W|^2 with r = 1, a real choice of phase
+    W = w[0] + w1 * s + w[1] * s**2 / 2 + w[2] * s**3 / 6
+    U = W.subs(s, c)
+    r = 1 + s + c
+    V = ((r * sp.diff(W, s) - W) * (r * sp.diff(U, c) - U) - 3 * W * U) / r
+    at = {s: 0, c: 0}
+    assert sp.simplify(V.subs(at)) == 0
+    flat = sp.solve(sp.diff(V, s).subs(at), w[1])
+    mean = [sp.simplify(sp.diff(V, s, c).subs(at).subs(w[1], x) / w[0] ** 2) for x in flat]
+    assert set(mean) <= {-4, sp.nan} and -4 in mean

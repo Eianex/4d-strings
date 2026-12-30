@@ -4,6 +4,84 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (cuarta entrada) · M56 queda confirmada por un segundo programa, con su primer problema a la vista: cargas de 1/2 sueltas. Se caen dos lecturas bonitas del tercer paso, y ya se sabe qué número deja libre la ley: la intensidad común de las fuerzas
+
+**La idea.** Antes de seguir construyendo sobre M56, nuestra cuerda de trabajo, la hemos rehecho por otro camino. Después hemos puesto a prueba dos frases que nos gustaban: que el 2 × 3 fabrica las tres familias, y que un peldaño de 1/6 fabrica la hipercarga. Ninguna aguanta. Por último, hemos mirado qué queda sin decidir después del tercer paso. Un autor por informe, todos de esta línea, sin revisión externa y a primer orden.
+
+**1. M56, comprobada (R11880 a R11893).** El segundo programa usa una red de enteros, gira de verdad el lado derecho y saca los signos de una condición de consistencia, sin copiarlos. Sale la misma cuerda: 64 portadores de fuerza y 310 fermiones de una mano, carga por carga. *Comprobado por código con dos programas de la misma línea.*
+
+Hay cosas que M56 dice **sea cual sea su vacío**, es decir, sin importar qué campos se enciendan:
+
+| lo que dice | consecuencia |
+|---|---|
+| toda carga eléctrica libre es múltiplo de 1/2 | una partícula libre de carga 1/3 la excluiría |
+| hay una partícula estable de carga semientera | tiene que ser muy pesada o muy escasa |
+| la paridad que guarda al protón no es obligatoria | hay que elegirla |
+| la primera partícula pesada está a 0,816 veces la escala de la cuerda | fuera de todo experimento |
+
+**El primer problema es el segundo renglón.** De las 88 componentes con carga 1/2, **28** no sienten ninguna fuerza oculta que las encierre. Hay que darles masa y suponer que el universo no las fabricó. Eso es una hipótesis de más. Tampoco hemos encontrado una predicción común a las diez cuerdas de la versión B que se pueda medir y que no tenga ya una cuerda corriente.
+
+**2. Primera lectura que se cae: «el 2 × 3 hace las tres familias, una distinta» (R11940 a R11952).** En M56 los tres quarks dobles nacen donde el giro se ha aplicado dos veces, y son dos iguales y uno suelto. Parecía que el 3 daba tres copias y el 2 las separaba. La cuenta dice otra cosa:
+
+1. El 3 solo da **tres** copias iguales.
+2. El 2 las divide en dos que no cambian de signo y una que sí.
+3. Cada partícula encaja con un signo. Se quedan **dos** copias o **una**, nunca las tres.
+4. Para tener tres hacen falta **dos tríos distintos**: de uno quedan dos y del otro una. Es 3 + 3 → 2 + 1.
+
+La cuerda tiene que traer esos dos tríos, y nada la obliga. *Demostrado a mano para toda cuerda con este giro.* El número tres sigue siendo un dato que ponemos nosotros. En la lista guardada, 473 cuerdas con 507 maneras de leer sus fuerzas:
+
+| | lecturas |
+|---|---|
+| pareja y suelta, sin espejos | 465 de 507 |
+| de ellas, las tres nacidas como en M56 | 68 |
+| con alguna masa de tipo up a primer orden | 311 |
+| de ellas, con charm igual de pesado que el top | **229** |
+
+Una pareja y una suelta no garantizan un solo quark pesado. Lo decide el Higgs: si él también va en pareja, pesa uno; si va suelto, pesan dos iguales.
+
+**3. Segunda lectura que se cae: «el peldaño de −1/6 es el origen de la hipercarga 5/3» (R11920 a R11931).** El estado que está a −1/6 tiene longitud p² = 5/3, el mismo número que k_Y. Es una **casualidad**. De las 473 cuerdas con 5/3, 396 tienen estados a −1/6 y **77 no tienen ninguno**: bajan a −1/3 en otra clase.
+
+**4. Lo que sí queda de las dos.**
+
+- **Copias de dos en dos o de una en una.** Un número impar de familias pide al menos una suelta.
+- **La regla de la masa.** Tres campos del trío solo se unen como suelta × pareja × pareja.
+- **Nueve reglas de suma exactas** entre las cargas de los estados izquierdos y la fuerza de cada carga. La más corta, para M58, dice 6 × k_Y = 2/3 + 23 − 41/3 = 10, y k_Y = 10/6 = 5/3. Valen para cualquier hipercarga: sirven para comprobar, **no explican por qué sale 5/3**. *Ocho a mano; la novena y que no hay más, por código.*
+
+**5. Qué deja libre el tercer paso (R11980 a R11996).** Una partícula sin masa junta una vibración de la izquierda y una de la derecha.
+
+1. El tercer paso deja quietas 2 direcciones a cada lado.
+2. Hay 2 × 2 = 4 combinaciones.
+3. Dos son el **gravitón**, con sus dos giros. Otra es el **dilatón**, el campo cuyo valor fija la intensidad de todas las fuerzas. La cuarta es su compañero, el axión.
+4. La operación no toca esas direcciones. **No puede conservar la gravedad y quitar el dilatón.** *A mano.*
+
+¿Lo fijan las fuerzas ocultas de M56? No. Con las paridades que protegen el protón, su SU(3) oculto no puede quedar entero y no hay dos fuerzas que se frenen. Y si solo se mueve el dilatón, con su forma más simple, no hay reposo con energía cero, sea cual sea la energía que añadan los demás campos. *Simbólico.* Le pasa lo mismo que a las demás cuerdas que hemos mirado.
+
+**Lo que sí se gana:** si alguien nos da esa intensidad, el SO(8) oculto fija la escala de la supersimetría. Siempre deja algún grupo que se hace fuerte.
+
+| 1/α | masa del gravitino, octetes a la escala de la cuerda | con las masas de los conjuntos guardados |
+|---|---|---|
+| 20 | 5·10⁸ a 2·10¹⁰ GeV | unas 250 veces menos |
+| 30 | 10⁴ a 7·10⁵ GeV | menos de 3000 GeV |
+
+El gravitino es el compañero del gravitón, y su masa mide cuánto se rompe la supersimetría. Los octetes son la única materia que siente ese SO(8). *Estimación con factores de orden uno.* Con esa masa para los escalares y los gauginos puestos a 3 TeV, las fuerzas se juntan en 10 de los 12 conjuntos guardados, con escalares de 8·10⁷ a 4·10⁸ GeV. Pero hace falta una energía constante que ninguno de los doce da, y con gauginos cien veces más ligeros que los escalares, lo esperable, no pasa ninguno. **Números elegidos: varios. Reproducidos: ninguno.**
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| la hipercarga 5/3 aparece al ceder un peldaño de −1/6 | en 396 de 473. En las otras 77 el escalón es −1/3 y está en otra clase |
+| nada bajo cero da siempre 7/3 o más | es verdad en las listas, pero descansa en **9 cuerdas**. No ver ninguna con 5/3 pasaría por azar una de cada cuatro veces |
+| M56 es la hija de M43 | también es una cuerda de **una sola operación**, sobre la red A₇²D₅² menos un A₂, con tres escalones bajo cero (`core-direct` lo dejó sin calcular) |
+| la pareja y la suelta salen de los mismos tres puntos | salen de dos tríos con cargas distintas |
+| los 12 conjuntos guardados de M56 no chocan hasta cuatro campos | cierto, pero **seis** tienen un choque más arriba, con 7 a 22 campos. Hay que completarlos o dejarlos |
+| para que dos condensados se frenen, la materia del grupo mayor tiene que contar T₂ ≥ 3(C₂ − C₁) | eso supone que esa materia es pesada. Sin suponerlo queda T₂ > C₂ − C₁. En M56 es 3 > 3: tampoco |
+
+**Estado.** **M56**, candidata, con tres problemas abiertos: la intensidad sin fijar, las cargas 1/2 sueltas y las fuerzas. **M58**, abierta, sin cambio. La cuerda **A₁₁D₇E₆ con tres quarks dobles unidos por una fuerza oculta**, laboratorio. Las dos lecturas, apartadas. Ninguna cuerda está viva.
+
+**En marcha, sin conclusiones.** `core-m56`: fuerzas y protón de M56 a la vez. `core-filter70`: las 70 cuerdas de un solo up pesado. `core-charm56`: M56 con el campo neutro 25 encendido, el único que puede dar masa al charm con un solo valor.
+
+*Registro: 56 resultados nuevos (R11880 a R11893, R11920 a R11931, R11940 a R11952 y R11980 a R11996) y notas en 15 anteriores. Detalle técnico: secciones 471 a 474 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (tercera entrada) · El tercer paso, 4 = 2 + (8 − 6), se sostiene con menos condiciones puestas a mano. Para nuestra cuerda basta la versión B de la ley, y detrás de M56 aparece otra, M58. La versión A se queda hoy sin candidata
 
 **La idea.** Hemos atacado nuestro propio tercer paso para ver qué frases hacen falta de verdad. Sobran tres. Después hemos buscado si la materia, las fuerzas y la estabilidad que vemos obligan a una supersimetría interna. Todavía no lo sabemos en general, pero en una cuerda ya entendemos por qué hace falta. Y hemos probado a exigir las dos versiones de la ley a la vez: juntas no dan nuestras fuerzas. Un autor por informe, todos de esta línea.

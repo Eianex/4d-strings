@@ -588,3 +588,9 @@
 ~m58|m56|la misma idea; aquí el protón no está guardado
 ~m58|leyapaga|también se queda sin fuerza de más
 ~m50cuatro|m57|el mismo cuello de botella
+~leyfamilias|m56|donde se vio la idea
+~leyfamilias|leytres|otro argumento retirado
+~leypeldano|m58|cuatro de sus seis estados a −1/6 son neutros
+~leysumas|m56|sirven para revisarla
+~leydilaton|m56|nada lo fija; su SO(8) da la escala de la supersimetría
+~a11tresq|m58|la misma red, otro desplazamiento

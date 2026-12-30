@@ -4,6 +4,8 @@
 
 # core-number: ¿es tres el menor número de familias?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** R12312 decía «no comprobado en una cuerda»: sí lo estaba, con un signo de orden 2 (R9084), y ahora tiene su razón (R13790). «De tres en tres» es un teorema con dos condiciones puestas a mano; nada observado pide la segunda, la red E6 (R13788, R13822).
+
 > **Nota del 30 de diciembre de 2026, integración 73.** El tres es el menor número que no es cero, no una predicción: 6 y 9 también valen, y la red E₆ se elige. M60 sigue abierta y M56 sigue siendo la candidata.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-78. IDs R12300 a R12313, solo propuestas. Rama `opus-5.5-high/core-number`. Un autor, sin revisar, a nivel árbol. Programa: [core_number.py](../scripts/core_number.py), 34 segundos; salida en [core_number.txt](../data/core_number.txt).

@@ -4,6 +4,8 @@
 
 # core-m1sheet: la hoja de M1 en P1 y P2, resueltos hasta ocho campos
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Corregida la sección 5: el campo 44.0 no abre ninguna puerta, sus dos números son cero (R13762). Sí hay algo corto con un solo campo nuevo: 104.0, por la columna 30.1, que aquí no se miró (R13761). «En M1 no caben» vale para los 37 campos. Con el 104 encendido, un segundo programa de la misma línea confirma el equilibrio hasta ocho campos, no un vacío (R13840 a R13849). Los fallos de las fuerzas de este informe salen de `core_forces1.best`, cuya rejilla los infla (R13845); no se han rehecho.
+
 > **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13660 a R13669; un autor. Repetido solo `forces P1`, mismos números. `floor` no se repitió: necesita un archivo intermedio que no se guarda.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13660 a R13669, solo propuestas. Un autor, sin revisar. M1 = 551D40AD725A. Programa: [core_m1sheet.py](../scripts/core_m1sheet.py). Datos: [core_m1sheet.json](../data/core_m1sheet.json), [core_m1sheet.txt](../data/core_m1sheet.txt).

@@ -8951,7 +8951,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 | A₇²D₅², del D₅ | 470 | 6 |
 | A₁₁D₇E₆, del E₆ (la de M58) | 195 | 1 |
 
-- **Las 14 (R12048):** charm = top en 6 y ninguna masa up en 8, a primer orden; D = 0 por cargas y sin fuerza de más en 7. F = 0 y el encierro de las fracciones, sin mirar.
+- **Las 14 (R12048):** charm = top en 6 y ninguna masa up en 8, a primer orden; D = 0 por cargas y sin fuerza de más en 7 (*corregido el 30 de diciembre, integración 85: son 5, sección 563*). F = 0 y el encierro de las fracciones, sin mirar.
 - **M56 con g² sola (R12044 a R12046):** SU(4)² × SO(8) × SU(3) × SU(2)³ × U(1)⁷, 82 fuerzas; Y entera en SU(4) × SU(2)_R, k_Y = 2/3 + 1; seis familias. g³ rompe a SU(3) × U(1)_Y y deja tres.
 - g³ no es la paridad de materia de M56 (R12049). El giro más corto con planos distintos es (1, 1, 2)/4; el más corto que contiene el tercio, (1, 1, 2)/6 (R12050).
 - **CORRECCIÓN al alcance de la fórmula (R12052, con R11611):** con g² sola el vacío derecho es 0 y D = 4. (1/6)/(1/24 + 1/48 + 1/72 + 1/144) = 2 describe el giro con el 2 de más, no la causa de D = 4. Versión B; en la A el 2 es el del espín.
@@ -9912,6 +9912,8 @@ En M56, cada peldaño de la torre del par 289 + 297 da b' = −10 a SO(8) y +2 a
 
 ## 556. Apagar uno de los diez campos de B en M1 (R13620 a R13629)
 
+> **30 de diciembre, integración 85.** Con 60 apagado los rangos 3, 2 y 1 son los de un Higgs ajustado a mano; el punto está resuelto y en reserva (secciones 560 y 561).
+
 Informe `core-m1ten.md`; `check`, `half`, `table` y `fall` repetidos.
 
 - 3, 48 y 59: sin D = 0. 35.1, 56, 115 y 118: otro producto queda solo.
@@ -9921,6 +9923,8 @@ Informe `core-m1ten.md`; `check`, `half`, `table` y `fall` repetidos.
 - Corrige la sección 547 y `core-m1ideal`: con 123 o 131 apagado, B es el único producto de su ecuación hasta diez campos, y se anula con 59 y 115 paralelos.
 
 ## 557. La hoja de P1 y P2 a ocho campos (R13660 a R13669)
+
+> **30 de diciembre, integración 85.** Corregido: sí hay un producto corto con un campo nuevo, 104.0, por la columna 30.1; y el 44.0 no sirve (sección 562).
 
 Informe `core-m1sheet.md`; repetido solo `forces P1`.
 
@@ -9933,9 +9937,77 @@ Informe `core-m1sheet.md`; repetido solo `forces P1`.
 
 La d más ligera, de 1 a 5·10¹² GeV, pone el suelo ella sola y estropea la fuerza débil; harían falta unos 10¹⁶. Es el resto de un bloque de dos por dos, y ningún producto de hasta tres valores con un campo nuevo llega a su casilla corta. *Conjetura, a mano:* sin mezcla de familias en las supercompañeras, 1,9 y 3,5·10⁸ GeV, cerca del techo. Orden de trabajo, provisional: M1, M56, M62, M61.
 
+## 558. La cuenta de tres en tres es un tercio de vuelta de un plano (R13860 a R13870)
+
+Informe `core-rules23.md`; programa repetido entero, misma salida. *Un autor, nivel árbol, punto simétrico de la red derecha.*
+
+- J_k = −(carga de giro)_k − (clase del momento derecho)_k, en tercios. Todo término de W cumple ΣJ_k = 1 mod 3 en cada plano: 959 coeficientes de 959 (*control de coherencia: la tabla se hizo con esas reglas*).
+- En los 128 neutros de M1, la clase de R13280 = una fase de las fuerzas + n·J/3 para los nueve n con Σn = 1, y para ninguno de los otros 18. Ni cargas ni sector bastan, porque W no lleva ninguna de las dos cosas.
+- Los tres planos a la vez, (1, 1, 1), son una fase de las fuerzas en los neutros: sobre W, nada.
+- W de M1 solo gira por tercios: no hay Z4R. La paridad de materia es una fase de las fuerzas y no el signo de los sectores de media vuelta, que rompen 7 de los 37 campos.
+- Anomalía por planos (color, débil; ocultas): (2, 2; 1, 1), (2, 2; 1, 1), (1, 1; 2, 2) mod 3, con niveles 2 y 1: universal y no nula. Hace falta el axión.
+- Color = −N·h mod 3, con h la clase de H_u H_d: cero para N = 3, pero no obliga a nada si hay axión. *Conocido, arXiv:1111.2481.*
+- **De R8240 y R7360:** h = 1 + (hueco d) − (hueco e) mod 3. Con cargas enteras, niveles (2, 2, 10/3), un axión, un par de Higgs y ninguna otra pareja ligera, h ≠ 1 obliga a que falte alguna masa d o de leptón. Es la razón de la fila de orden 3 de R13507. No cubre M56 ni M60.
+
+## 559. Familias de tres en tres: teorema con dos hipótesis (R13780 a R13790, R13820 a R13822)
+
+Informes `core-copies3.md` (repetido entero, misma salida) y `core-e6asks.md` (repetido solo `hand`).
+
+- **Enunciado.** Si toda operación actúa a la derecha como potencia del tercio escalar z y la red derecha es E₆, cada carga sin masa sale en múltiplos de tres, en cada mano. Las traslaciones X(d), con (1 − z)d en E₆, no ven las cargas y forman un grupo 3 × 3; en la clase girada X(a)X(b) = e(c)X(b)X(a), c = a·(1 − z)b ∈ {0, 1/3, 2/3}; el determinante da n·c entero.
+- En A₂³ ese grupo es trivial: 27 ÷ 27 = 1. La media vuelta manda cada X a su inversa. Un segundo tercio (0, 1, −1)/3 ya da neto 1 por carga exacta (R13786).
+- M1, M61 y M62: red A₂³, Q sumadas de cuatro, seis y tres clases. M56: E₆ con media vuelta, dos tríos cortados en 2 + 1. Ninguna cumple las dos hipótesis; M60, M20, M21 y M25, sí.
+- **Nada observado pide E₆.** Con solo el tercio, 235 cuerdas en A₂³ dan 1 a 9 y 12 familias, con color y débil separados y carga libre entera; en E₆, 74 dan 3, 6, 9, 12 y 18. Dos de las de una familia tienen D = 0 (cargas que conmutan) con solo SU(3) × SU(2) × U(1)_Y. *Límites: k_Y = 17/3, F = 0 sin mirar, una cuerda de partida.*
+- Sin la media vuelta la ley pierde 1/6, 1/72 y 1/144 como descripción, y nada observado (R13831).
+
+## 560. M1 con 60 apagado (R13740 a R13747)
+
+Informe `core-small60.md`; `count` y `check` repetidos.
+
+Quedan 17 ecuaciones de clase 1 para 21 direcciones. Trece, con F(60) y B dentro, y D = 0 se resuelven a la vez: 5 casos de 5 con diez campos y uno con doce, rango 13, 22 generadores rotos. Cuatro no aparecen hasta doce campos, y al pasar de diez a doce los valores se mueven de 0,6 a 2,3: *no es un vacío a todo orden.* Un par de Higgs queda sin masa por clases; con él, rangos 1, 1 y 3. Los rangos 3, 2 y 1 de la sección 556 son los de un Higgs ajustado a mano. Con 60 = e, el empujón es de 1,4 a 4,7·10⁻⁴ por e: se admite e ≤ 10⁻⁶ con m_S = 10⁸ GeV y hace falta 0,1.
+
+## 561. El mismo punto, a reserva (R13800 a R13811)
+
+Informe `core-rulepoint.md`; leído del archivo, no repetido.
+
+- Clases de los ligeros: Q 0, 0, 1; u 0, 1, 1; d 0, 0, 1; L 0, 0, 1; e 1, 2, 2; H_u 1; H_d 2.
+- Dos parejas d ligeras: 50.0 · 74.0 (4·10⁹ a 3·10¹⁰ GeV, choques exactos de 0,6 a 0,9) y 77.0 · 30.0 (de 10⁵ a 10¹⁰, no toca al protón). Suelo del protón, 8·10¹⁰ a 2,3·10¹¹ GeV. Fuerzas, 1,1 a 1,9 con factor 3.
+- Los cuatro ceros sobreviven a los lazos si la ruptura está en campos de clase 0. Con clase 1 los rangos suben a 2 y con clase 2 a 3. El lazo de gluino pide A/m_S de 0,7 a 0,9 para el charm con una sola escala.
+- *Estimación a mano, y es la que decide:* esos términos mezclan las compañeras cerca de 10⁻³, y la pareja 50.0 · 74.0 tolera de 10⁻⁷ a 10⁻⁶.
+- Electrón: 20 campos como poco. Neutrinos: rango 1 de 3.
+
+## 562. El campo 104.0 en P1 y P2 (R13760 a R13769)
+
+Informe `core-dpair.md`; `doors` y `second` repetidos. *Comprobado hasta ocho campos por un segundo programa de la misma línea y modelo (sección 564), que corrige las cifras de las fuerzas. No es todavía un vacío.*
+
+- La matriz de tipo d se parte en 4 × 7 y 4 × 4. La pareja ligera es la fila 50.0; su masa directa pide clase 2, que ninguno de los 37 lleva.
+- 50.0 · 30.1 · 104.0 tiene coeficiente −0,891 y es el único campo que lo hace con uno o dos valores. Los dos productos con 44.0 valen cero: **corrige R13664 y la sección 557.**
+- Puntos resueltos a ocho campos: P1 con 104 = 0,05 y P2 con 104 = 0,2 y 56 = 0,01. Sus fuerzas, suelos y techo, con las cifras corregidas, en la sección 564.
+- **Precio:** (3.0 · 48.0 · 52.0 · 61.1 · 109.0 · 104.0)², doce campos, solo en la ecuación de 104.0 hasta 15; coeficiente sin calcular. B sigue. Rompe también la protección de la sección 560.
+
+## 563. M60 y sus hermanas (R13823 a R13830, R13832)
+
+Informe `core-e6asks.md`. Con el tercio solo en E₆, toda regla de orden 3 con W cargada da a cada trío x, x − 1, x − 1. Un determinante de n tríos contra n lleva 2n y necesita 0: solo cabe si 3 divide a n. En M60 quedan siempre sin masa un up, una pareja con color y Y = ±1/6, y otra de carga ±1/2.
+
+**Corrige R12048 y la sección donde se cita:** con D = 0 hay 5 de las 14, no 7; `core_direct.level` da un «sí» falso en [5,10,8,30] y [5,11,8,30]. De las cinco, tres tienen charm = top y [1,5,7,30] no tiene H_u. M60 es la mejor y queda detrás de M1.
+
+## 564. Segundo programa sobre M1 con 104.0 (R13840 a R13849)
+
+Informe `core-review104.md`. Misma línea y mismo modelo; comparte etiquetas, tabla exacta y coeficientes guardados. *Repetido al integrar, mismo contenido: `control`, `lone`, `pushes`, `absorb`, `small`, `forces`, `coefficient`, `running`, `higgs` y los dos suelos de 64 sorteos. No repetidos: los suelos en otros equilibrios, `terms`, `long`, `ten`.*
+
+**Se puede decir:** «M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver.»
+
+- **Equilibrio.** De cuatro a ocho campos, 13 ecuaciones y 101 productos, ninguna con uno solo; 104.0 no entra en ninguna. 22 generadores rotos, quedan 12 portadores.
+- **Número.** 50.0 · 30.1 · 104.0 = √2 · 2^−(1/3 + 1/3); la misma fórmula da los 142 números de su tipo.
+- **Fuerzas,** intensidad continua. Sin margen: P1 de 0,98 a 1,11 (0 de 8) y P2 de 0,16 a 0,54 (7 de 8). Factor 2: pasan todas. La rejilla de 0,5 de `core_forces1.best` inflaba el fallo; afecta también a R13662, sin rehacer.
+- **Protón y Higgs.** Suelo, P1 1,2 a 1,3·10⁸ y P2 0,64 a 1,3·10⁸ GeV, en 144 sorteos cada uno. Techo central 1,0·10⁸: P1 no cabe y P2 cabe en 109 de 144. Con un error, 1,5·10⁸ y caben todos. Supone tan β = 1 sin mezcla de stops; con 1,2 baja a 6,5·10⁷ y con 1,5 a 1,5·10⁷.
+- **Empujones que nadie absorbe** (P1, P2): B, diez campos, 1,6·10⁻⁵ y 4·10⁻⁸; grupo de once y doce, hasta 3,5·10⁻⁴ y 1,1·10⁻², cero solo si se cumple una relación; cuadrado de doce con 104.0, 8·10⁻⁶ y 3·10⁻³, sin razón conocida para ser cero. *Coeficiente supuesto 0,3.* Las tres parejas de campos pequeños posibles abren ecuaciones más cortas con un solo producto.
+- El grupo es 2.0 · 3.0 · 48.0 · 52.0 · 60.0 · 61.1 · 109.0 · 131.0 por (80.0 · 10.1 · 28.0; 80.0 · (69 · 101); 28.0 · 48.0 · (101 · 115)). No depende de 104.0. La regla análoga falló en 14 de 17 clases (R13303).
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-onehiggs` (R13720 a R13739): de las trece cuerdas guardadas en que una simetría Z4 deja un solo Higgs ligero, ver cuál falla por menos que M1, y pasarle el recuento de direcciones y ecuaciones de la sección 554. En marcha también `core-small60` (R13740 a R13759): M1 con 60 pequeño en vez de apagado. **(M1, corta)** La pareja d ligera: ¿se puede encender 44.0? **(M1, corta)** El lazo de u u d e con sus familias (R13667): decide si M1 tiene sitio para el Higgs y el protón. **(M1, corta)** Las dos razones de once campos y el suelo del protón con 123 apagado. **(Ley, revisión externa)** R13640 a R13645 por otro modelo: ¿hay una quinta cosa que se pueda añadir a la supercuerda plana? **(Simetrías)** Órdenes 4, 8 y 9 del recuento de la sección 554.
+**Lo primero (en marcha, sin conclusiones).** `core-ratio11` (R13900 a R13919): la relación del grupo de once campos de la sección 564, con el programa de cuatro campos girados de `core-m1ideal` (son cuatro: 48, 52, 80 y 131). Decide para todos los puntos de M1 con estos campos, con el 104 o sin él. En marcha también `core-onehiggs` (R13720 a R13739) y `core-protonmix` (R13880 a R13899). **(M1, corta)** Las cuentas de fuerzas hechas con la rejilla de `core_forces1.best`, empezando por R13662. **(M56 y M58, segundos)** Su D = 0 con `flat` de `core_e6asks.py` en lugar de `core_direct.level`. **(Z4R, corta)** En M45, mantener entera solo la media vuelta y dejar encender campos que rompan el tercio; contar direcciones contra ecuaciones. **(M1, solo si cae el 104)** La segunda razón de once campos con 123 apagado.
+
+Anteriores (30 de diciembre, decimonovena entrada): **Lo primero (en marcha, sin conclusiones).** `core-onehiggs` (R13720 a R13739): de las trece cuerdas guardadas en que una simetría Z4 deja un solo Higgs ligero, ver cuál falla por menos que M1, y pasarle el recuento de direcciones y ecuaciones de la sección 554. En marcha también `core-small60` (R13740 a R13759): M1 con 60 pequeño en vez de apagado. **(M1, corta)** La pareja d ligera: ¿se puede encender 44.0? **(M1, corta)** El lazo de u u d e con sus familias (R13667): decide si M1 tiene sitio para el Higgs y el protón. **(M1, corta)** Las dos razones de once campos y el suelo del protón con 123 apagado. **(Ley, revisión externa)** R13640 a R13645 por otro modelo: ¿hay una quinta cosa que se pueda añadir a la supercuerda plana? **(Simetrías)** Órdenes 4, 8 y 9 del recuento de la sección 554.
 
 Anteriores (30 de diciembre, decimoctava entrada): **Lo primero (en marcha, sin conclusiones).** `core-m1ten`: en M1, partiendo de P1 y P2, apagar uno de los diez campos de B y pasar antes el recuento de `core_pairtest.py fall` a cada conjunto; después, y no antes, fuerzas y protón. En marcha también `core-generic`, `core-held` y `core-review5`. **(Ley, revisión externa)** R13549 y R13526 por otro modelo: ¿qué queda si no se fija en seis el número de quarks? **(Ley, corta)** El magnetismo de las piezas rápidas en D = 5 (R13546), con su propia energía de campo. **(M1, corta)** Fuerzas y protón en P1 y P2 movidos a ocho campos. **(M62, solo si M1 cae)** Los arreglos sin 38, sin 52.1 o sin 112, que conservan el 23. **(M56, corta)** Las dos pruebas de ceros que no coinciden en sus Q Q Q L de seis valores (R13427). **(Segunda frase, corta)** ¿Se puede cambiar «a toda masa» (R13403) por una cota finita?
 

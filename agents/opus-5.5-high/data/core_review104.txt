@@ -1,0 +1,234 @@
+# output of core_review104.py; folders and variables as in its header
+$ core_review104.py control
+non-zero neutral products of the exact table: allowed by my rules 301 forbidden 0
+3 fields, 37 on: mine 18 | second program 18 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 0 37
+4 fields, 37 on: mine 7 | second program 7 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 0 37
+5 fields, 37 on: mine 14 | second program 14 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 0 37
+6 fields, 37 on: mine 10 | second program 10 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 0 37
+7 fields, 37 on: mine 20 | second program 19 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 1 37
+8 fields, 37 on: mine 42 | second program 42 | in his and not in mine 0 | only in mine (his extra rules: reversed labels, hidden invariants) 0 37
+$ core_review104.py terms 9
+neutral fields 128 | fields on 38
+3 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+4 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+5 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+6 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+7 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 1 s
+8 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 3 s
+9 fields: products with 104.0 by the linear rules, one field off 1 | with every field on: 0 | allowed so far {'1.0': 1} 12 s
+F(1.0) | 3.0 10.1 35.1 60.0 80.0 118.0 120.0 104.0
+$ core_review104.py terms 8 94.1 87.1 124.0
+neutral fields 128 | fields on 41
+3 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+4 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+5 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+6 fields: products with 104.0 by the linear rules, one field off 0 | with every field on: 0 | allowed so far {} 0 s
+7 fields: products with 104.0 by the linear rules, one field off 2 | with every field on: 0 | allowed so far {'16.0': 2} 1 s
+8 fields: products with 104.0 by the linear rules, one field off 4 | with every field on: 0 | allowed so far {'16.0': 4, '1.0': 1, '79.0': 1} 5 s
+F(16.0) | 3.0 61.1 118.0 123.0 104.0 94.1 | 3.0 65.0 118.0 104.0 94.1 124.0 | 3.0 35.1 40.0 111.0 104.0 94.1 124.0 | 3.0 10.1 60.0 89.0 118.0 104.0 124.0
+F(1.0) | 3.0 35.1 56.0 111.0 120.0 104.0 94.1
+F(79.0) | 3.0 35.1 111.0 120.0 104.0 94.1 124.0
+$ core_review104.py lone
+equations to eight fields 13 | products 101 | allowed by charges and zero by a rule: 10
+   zero: | 0.3 | 27.0 101.2 118.0 123.0 | zero
+   zero: | 0.3 | 56.0 69.1 123.0 131.0 | zero
+   zero: | 0.5 | 27.0 101.1 118.0 123.0 | zero
+   zero: | 0.5 | 56.0 69.0 123.0 131.0 | zero
+   zero: | 54.0 | 48.0 57.1 118.0 123.0 | zero
+   zero: | 54.0 | 48.0 63.0 118.0 120.0 | zero
+   zero: | 54.0 | 48.0 65.0 118.0 119.0 | zero
+   zero: | 94.1 | 56.0 118.0 123.0 131.0 | zero
+   zero: | 6.0 | 23.5 27.0 28.0 70.1 112.0 | zero
+   zero: | 44.0 | 27.0 35.1 101.1 101.2 109.0 111.0 | hidden invariant or reversed labels
+to 3 fields: equations 10 | with ONE product ['F(1.0): 70.1 112.0', 'F(7.0): 65.0 118.0', 'F(44.0): 56.0 89.0', 'F(79.0): 10.1 80.0']
+to 4 fields: equations 10 | with ONE product []
+to 5 fields: equations 11 | with ONE product []
+to 6 fields: equations 12 | with ONE product []
+to 7 fields: equations 12 | with ONE product []
+to 8 fields: equations 13 | with ONE product []
+   P1+0.05 F(0.3) 7 products | sum 4.8e-19 | two largest ['1.3e-03', '1.3e-03'] | largest by number of fields {3: '1e-03', 7: '1e-04', 8: '1e-04'}
+   P1+0.05 F(0.5) 7 products | sum 8.1e-19 | two largest ['1.3e-03', '1.3e-03'] | largest by number of fields {3: '1e-03', 7: '1e-04', 8: '1e-04'}
+   P1+0.05 F(1.0) 6 products | sum 2.0e-18 | two largest ['4.0e-03', '3.1e-03'] | largest by number of fields {3: '3e-03', 4: '4e-03', 5: '1e-03', 7: '2e-04', 8: '3e-06'}
+   P1+0.05 F(6.0) 21 products | sum 1.9e-19 | two largest ['7.2e-04', '2.7e-04'] | largest by number of fields {3: '7e-04', 4: '3e-04', 5: '8e-06', 6: '2e-04', 7: '8e-05', 8: '7e-05'}
+   P1+0.05 F(7.0) 11 products | sum 4.5e-22 | two largest ['3.1e-06', '2.7e-06'] | largest by number of fields {3: '3e-06', 4: '3e-06', 5: '1e-07', 6: '1e-07', 7: '2e-07', 8: '6e-07'}
+   P1+0.05 F(16.0) 7 products | sum 1.6e-18 | two largest ['9.7e-03', '4.9e-03'] | largest by number of fields {3: '1e-02', 8: '7e-06'}
+   P1+0.05 F(44.0) 10 products | sum 1.4e-18 | two largest ['4.3e-03', '4.1e-03'] | largest by number of fields {3: '4e-03', 4: '4e-03', 5: '2e-03', 6: '1e-04', 7: '1e-04', 8: '6e-05'}
+   P1+0.05 F(79.0) 3 products | sum 4.6e-18 | two largest ['9.3e-03', '4.7e-03'] | largest by number of fields {3: '9e-03', 4: '5e-03'}
+   P1+0.05 F(84.0) 5 products | sum 7.2e-19 | two largest ['1.4e-03', '1.2e-03'] | largest by number of fields {3: '1e-03', 7: '2e-04', 8: '3e-05'}
+   P1+0.05 F(94.1) 6 products | sum 3.3e-21 | two largest ['8.3e-06', '7.5e-06'] | largest by number of fields {3: '8e-06', 7: '1e-06', 8: '5e-08'}
+   P1+0.05 F(54.0) 11 products | sum 2.7e-23 | two largest ['2.3e-07', '2.3e-07'] | largest by number of fields {5: '2e-07', 6: '2e-07', 7: '1e-08', 8: '1e-07'}
+   P1+0.05 F(87.1) 5 products | sum 2.7e-09 | two largest ['1.4e-06', '1.4e-06'] | largest by number of fields {6: '1e-06', 7: '1e-06'}
+   P1+0.05 F(124.0) 2 products | sum 4.7e-08 | two largest ['4.1e-08', '6.0e-09'] | largest by number of fields {8: '4e-08'}
+   P2+0.2,56=0.01 F(0.3) 7 products | sum 7.3e-20 | two largest ['6.7e-04', '6.0e-04'] | largest by number of fields {3: '7e-04', 7: '2e-04', 8: '2e-04'}
+   P2+0.2,56=0.01 F(0.5) 7 products | sum 2.6e-19 | two largest ['6.7e-04', '6.1e-04'] | largest by number of fields {3: '7e-04', 7: '2e-04', 8: '2e-04'}
+   P2+0.2,56=0.01 F(1.0) 6 products | sum 7.2e-19 | two largest ['9.5e-04', '8.7e-04'] | largest by number of fields {3: '9e-04', 4: '9e-04', 5: '2e-05', 7: '1e-04', 8: '3e-07'}
+   P2+0.2,56=0.01 F(6.0) 21 products | sum 1.1e-19 | two largest ['1.9e-04', '8.2e-05'] | largest by number of fields {3: '2e-04', 4: '4e-05', 5: '2e-06', 6: '2e-06', 7: '3e-06', 8: '3e-05'}
+   P2+0.2,56=0.01 F(7.0) 11 products | sum 4.3e-22 | two largest ['2.4e-06', '1.4e-06'] | largest by number of fields {3: '2e-06', 4: '1e-06', 5: '6e-08', 6: '3e-08', 7: '5e-08', 8: '1e-06'}
+   P2+0.2,56=0.01 F(16.0) 7 products | sum 8.7e-19 | two largest ['6.8e-03', '3.4e-03'] | largest by number of fields {3: '7e-03', 8: '2e-06'}
+   P2+0.2,56=0.01 F(44.0) 10 products | sum 1.9e-18 | two largest ['4.3e-03', '2.9e-03'] | largest by number of fields {3: '5e-04', 4: '3e-03', 5: '4e-03', 6: '1e-04', 7: '2e-05', 8: '9e-05'}
+   P2+0.2,56=0.01 F(79.0) 3 products | sum 1.7e-18 | two largest ['1.0e-02', '5.1e-03'] | largest by number of fields {3: '1e-02', 4: '5e-03'}
+   P2+0.2,56=0.01 F(84.0) 5 products | sum 3.6e-20 | two largest ['2.2e-04', '1.9e-04'] | largest by number of fields {3: '2e-04', 7: '6e-06', 8: '3e-05'}
+   P2+0.2,56=0.01 F(94.1) 6 products | sum 5.3e-21 | two largest ['7.0e-06', '6.2e-06'] | largest by number of fields {3: '7e-06', 7: '3e-06', 8: '9e-09'}
+   P2+0.2,56=0.01 F(54.0) 11 products | sum 7.5e-23 | two largest ['8.0e-08', '7.6e-08'] | largest by number of fields {5: '8e-08', 6: '8e-08', 7: '5e-09', 8: '2e-09'}
+   P2+0.2,56=0.01 F(87.1) 5 products | sum 2.0e-09 | two largest ['2.5e-06', '2.4e-06'] | largest by number of fields {6: '2e-06', 7: '3e-06'}
+   P2+0.2,56=0.01 F(124.0) 2 products | sum 1.1e-07 | two largest ['9.7e-08', '1.8e-08'] | largest by number of fields {8: '1e-07'}
+$ core_review104.py pushes 9 11 on
+9 fields, every field on: 1 85 s
+    | 9 | 3.0 10.1 35.1 48.0 60.0 80.0 80.0 95.0 118.0 | {'P1+0.05': (3.1e-09, 5.6e-06, '118.0'), 'P2+0.2,56=0.01': (7.1e-09, 9.3e-06, '118.0')}
+10 fields, every field on: 4 88 s
+    | 10 | 3.0 35.1 48.0 56.0 59.1 60.0 115.1 118.0 123.0 131.0 | {'P1+0.05': (6.5e-09, 1.2e-05, '118.0'), 'P2+0.2,56=0.01': (5e-10, 6.5e-07, '118.0')}
+    | 10 | 3.0 35.1 48.0 56.0 59.2 60.0 115.0 118.0 123.0 131.0 | {'P1+0.05': (6.6e-09, 1.2e-05, '118.0'), 'P2+0.2,56=0.01': (5e-10, 6.6e-07, '118.0')}
+    | 10 | 3.0 35.1 48.0 48.0 60.0 80.0 95.0 101.1 115.1 118.0 | {'P1+0.05': (1.9e-09, 3.5e-06, '118.0'), 'P2+0.2,56=0.01': (4.4e-09, 5.8e-06, '118.0')}
+    | 10 | 3.0 35.1 48.0 48.0 60.0 80.0 95.0 101.2 115.0 118.0 | {'P1+0.05': (2e-09, 3.5e-06, '118.0'), 'P2+0.2,56=0.01': (4.5e-09, 5.9e-06, '118.0')}
+11 fields, every field on: 12 123 s
+    | 11 | 2.0 3.0 10.1 28.0 48.0 52.0 60.0 61.1 80.0 109.0 131.0 | {'P1+0.05': (2.1e-05, 0.00051, '10.1'), 'P2+0.2,56=0.01': (0.00063, 0.022, '10.1')}
+    | 11 | 2.0 3.0 48.0 52.0 60.0 61.1 69.0 80.0 101.2 109.0 131.0 | {'P1+0.05': (1e-05, 0.00018, '101.2'), 'P2+0.2,56=0.01': (0.00032, 0.0077, '101.2')}
+    | 11 | 2.0 3.0 48.0 52.0 60.0 61.1 69.1 80.0 101.1 109.0 131.0 | {'P1+0.05': (1e-05, 0.00018, '101.1'), 'P2+0.2,56=0.01': (0.00031, 0.0076, '101.1')}
+    | 11 | 3.0 23.5 27.0 48.0 52.0 56.0 59.1 60.0 80.0 115.1 118.0 | {'P1+0.05': (1.6e-09, 2.9e-06, '118.0'), 'P2+0.2,56=0.01': (4.5e-10, 5.9e-07, '118.0')}
+    | 11 | 3.0 23.5 27.0 48.0 52.0 56.0 59.2 60.0 80.0 115.0 118.0 | {'P1+0.05': (1.6e-09, 2.9e-06, '118.0'), 'P2+0.2,56=0.01': (4.6e-10, 6e-07, '118.0')}
+    | 11 | 3.0 35.1 48.0 52.0 59.2 60.0 69.0 80.0 118.0 119.0 120.0 | {'P1+0.05': (1.1e-09, 2.1e-06, '118.0'), 'P2+0.2,56=0.01': (9.5e-09, 1.2e-05, '118.0')}
+    | 11 | 3.0 35.1 48.0 52.0 59.1 60.0 69.1 80.0 118.0 119.0 120.0 | {'P1+0.05': (1.1e-09, 2.1e-06, '118.0'), 'P2+0.2,56=0.01': (9.3e-09, 1.2e-05, '118.0')}
+    | 11 | 3.0 48.0 48.0 52.0 56.0 59.2 60.0 89.0 115.0 118.0 119.0 | {'P1+0.05': (8.7e-10, 1.6e-06, '118.0'), 'P2+0.2,56=0.01': (7.6e-10, 1e-06, '118.0')}
+    | 11 | 3.0 48.0 48.0 52.0 56.0 59.1 60.0 89.0 115.1 118.0 119.0 | {'P1+0.05': (8.6e-10, 1.5e-06, '118.0'), 'P2+0.2,56=0.01': (7.5e-10, 9.8e-07, '118.0')}
+    | 11 | 10.1 48.0 52.0 60.0 69.0 80.0 101.2 109.0 118.0 119.0 131.0 | {'P1+0.05': (6.3e-10, 1.1e-06, '118.0'), 'P2+0.2,56=0.01': (2.2e-09, 2.9e-06, '118.0')}
+    | 11 | 10.1 10.1 28.0 48.0 52.0 60.0 80.0 109.0 118.0 119.0 131.0 | {'P1+0.05': (6.2e-10, 1.1e-06, '118.0'), 'P2+0.2,56=0.01': (2.2e-09, 2.9e-06, '118.0')}
+    | 11 | 10.1 48.0 52.0 60.0 69.1 80.0 101.1 109.0 118.0 119.0 131.0 | {'P1+0.05': (6.2e-10, 1.1e-06, '118.0'), 'P2+0.2,56=0.01': (2.2e-09, 2.8e-06, '118.0')}
+$ core_review104.py pushes 12 12 on
+12 fields, every field on: 15 128 s
+    | 12 | 2.0 3.0 28.0 48.0 48.0 52.0 60.0 61.1 101.1 109.0 115.1 131.0 | {'P1+0.05': (6.4e-06, 0.00011, '101.1'), 'P2+0.2,56=0.01': (0.00019, 0.0048, '101.1')}
+    | 12 | 2.0 3.0 28.0 48.0 48.0 52.0 60.0 61.1 101.2 109.0 115.0 131.0 | {'P1+0.05': (6.6e-06, 0.00011, '101.2'), 'P2+0.2,56=0.01': (0.0002, 0.0049, '101.2')}
+    | 12 | 3.0 3.0 48.0 48.0 52.0 52.0 61.1 61.1 109.0 109.0 104.0 104.0 | {'P1+0.05': (1.9e-07, 7.6e-06, '104.0'), 'P2+0.2,56=0.01': (0.00022, 0.0022, '104.0')}
+    | 12 | 3.0 35.1 40.0 48.0 48.0 52.0 59.1 60.0 80.0 115.1 118.0 119.0 | {'P1+0.05': (1.5e-09, 2.6e-06, '118.0'), 'P2+0.2,56=0.01': (5.5e-09, 7.2e-06, '118.0')}
+    | 12 | 3.0 35.1 40.0 48.0 48.0 52.0 59.2 60.0 80.0 115.0 118.0 119.0 | {'P1+0.05': (1.5e-09, 2.6e-06, '118.0'), 'P2+0.2,56=0.01': (5.6e-09, 7.3e-06, '118.0')}
+    | 12 | 3.0 28.0 35.1 48.0 48.0 52.0 59.1 60.0 115.1 118.0 119.0 120.0 | {'P1+0.05': (7.2e-10, 1.3e-06, '118.0'), 'P2+0.2,56=0.01': (5.9e-09, 7.7e-06, '118.0')}
+    | 12 | 3.0 28.0 35.1 48.0 48.0 52.0 59.2 60.0 115.0 118.0 119.0 120.0 | {'P1+0.05': (7.2e-10, 1.3e-06, '118.0'), 'P2+0.2,56=0.01': (6e-09, 7.8e-06, '118.0')}
+    | 12 | 10.1 28.0 48.0 48.0 52.0 60.0 101.2 109.0 115.0 118.0 119.0 131.0 | {'P1+0.05': (4e-10, 7.2e-07, '118.0'), 'P2+0.2,56=0.01': (1.4e-09, 1.8e-06, '118.0')}
+    | 12 | 10.1 28.0 48.0 48.0 52.0 60.0 101.1 109.0 115.1 118.0 119.0 131.0 | {'P1+0.05': (3.9e-10, 7e-07, '118.0'), 'P2+0.2,56=0.01': (1.4e-09, 1.8e-06, '118.0')}
+    | 12 | 3.0 35.1 48.0 59.2 60.0 69.0 70.1 80.0 118.0 119.0 123.0 131.0 | {'P1+0.05': (3.6e-10, 6.6e-07, '118.0'), 'P2+0.2,56=0.01': (2e-10, 2.6e-07, '118.0')}
+    | 12 | 3.0 35.1 48.0 59.1 60.0 69.1 70.1 80.0 118.0 119.0 123.0 131.0 | {'P1+0.05': (3.6e-10, 6.5e-07, '118.0'), 'P2+0.2,56=0.01': (1.9e-10, 2.5e-07, '118.0')}
+    | 12 | 48.0 48.0 52.0 60.0 69.1 101.1 101.2 109.0 115.0 118.0 119.0 131.0 | {'P1+0.05': (2e-10, 3.5e-07, '118.0'), 'P2+0.2,56=0.01': (7e-10, 9.1e-07, '118.0')}
+    | 12 | 48.0 48.0 52.0 60.0 69.0 101.1 101.2 109.0 115.1 118.0 119.0 131.0 | {'P1+0.05': (2e-10, 3.5e-07, '118.0'), 'P2+0.2,56=0.01': (7e-10, 9.1e-07, '118.0')}
+    | 12 | 48.0 48.0 52.0 60.0 69.0 101.2 101.2 109.0 115.0 118.0 119.0 131.0 | {'P1+0.05': (1e-10, 1.8e-07, '118.0'), 'P2+0.2,56=0.01': (3.6e-10, 4.7e-07, '118.0')}
+    | 12 | 48.0 48.0 52.0 60.0 69.1 101.1 101.1 109.0 115.1 118.0 119.0 131.0 | {'P1+0.05': (9.6e-11, 1.7e-07, '118.0'), 'P2+0.2,56=0.01': (3.4e-10, 4.4e-07, '118.0')}
+$ core_review104.py pushes 9 11 off
+10 | fields, new equation F(0.1): | 2 | products, with 104.0 | 2 | {'P1+0.05': '5.2e-09', 'P2+0.2,56=0.01': '1.3e-08'} | 3.0 35.1 48.0 59.1 101.2 109.0 118.0 123.0 104.0 | 3.0 35.1 48.0 59.2 101.1 109.0 118.0 123.0 104.0
+10 | fields, new equation F(33.0): | 3 | products, with 104.0 | 3 | {'P1+0.05': '8.0e-06', 'P2+0.2,56=0.01': '1.4e-05'} | 3.0 28.0 35.1 35.1 40.0 48.0 48.0 70.1 104.0 | 3.0 48.0 48.0 52.0 61.1 63.0 70.1 109.0 104.0
+11 | fields, new equation F(0.1): | 2 | products, with 104.0 | 2 | {'P1+0.05': '3.6e-06', 'P2+0.2,56=0.01': '3.5e-06'} | 3.0 23.5 48.0 52.0 56.0 59.1 69.1 80.0 109.0 104.0 | 3.0 23.5 48.0 52.0 56.0 59.2 69.0 80.0 109.0 104.0
+$ core_review104.py long 16
+fields ['2.0', '3.0', '28.0', '48.0', '52.0', '56.0', '60.0', '61.1', '70.1', '80.0', '109.0', '131.0', '104.0']
+12 fields: 1 products | P1+0.05 largest push 7.6e-06 3.0 3.0 48.0 48.0 52.0 52.0 61.1 61.1 109.0 109.0 104.0 104.0
+12 fields: 1 products | P2+0.2,56=0.01 largest push 2.2e-03 3.0 3.0 48.0 48.0 52.0 52.0 61.1 61.1 109.0 109.0 104.0 104.0
+$ core_review104.py ten
+83.0 in [('33.0', '70.1 83.0', ['4e-05', '1e-04'])] | opens {} | enters solved equations []
+115.2 in [('0.1', '115.2 67.0', ['3e-04', '8e-04'])] | opens {'59.0': (2, (8, '3.0 35.1 48.0 60.0 111.0 119.0 115.2'))} | enters solved equations []
+69.2 in [('0.1', '112.0 69.2', ['2e-04', '4e-04'])] | opens {} | enters solved equations []
+$ core_review104.py small 9
+push on 104.0 {'P1+0.05': np.float64(7.602884666337179e-06), 'P2+0.2,56=0.01': np.float64(0.002196526595191948)}
+   F(104.0) has 33.1 47.0 coefficient -0.891, off: ['33.1', '47.0'] {'P1+0.05': 'product of the two 8.5e-06', 'P2+0.2,56=0.01': 'product of the two 2.5e-03'}
+   F(104.0) has 129.0 35.1 73.0 coefficient -2.230, off: ['129.0', '73.0'] {'P1+0.05': 'product of the two 2.8e-05', 'P2+0.2,56=0.01': 'product of the two 2.3e-02'}
+   F(104.0) has 107.0 62.0 70.1 coefficient -2.503, off: ['107.0', '62.0'] {'P1+0.05': 'product of the two 1.5e-05', 'P2+0.2,56=0.01': 'product of the two 8.1e-03'}
+pair ('107.0', '62.0') | D: charges of the two in the span of the 38: True | equations touched 50 | new ones with ONE product {'32.0': '52.0 107.0', '35.0': '70.1 131.0 107.0', '104.0': '70.1 107.0 62.0', '107.0': '70.1 104.0 62.0', '23.0': '59.2 60.0 70.1 119.0 62.0', '23.2': '59.1 60.0 70.1 119.0 62.0', '10.0': '57.1 60.0 70.1 104.0 107.0 62.0 62.0', '20.0': '48.0 60.0 70.1 80.0 95.0 119.0 62.0', '57.0': '10.1 60.0 70.1 104.0 107.0 62.0 62.0', '100.0': '3.0 48.0 60.0 70.1 80.0 95.0 62.0', '61.0': '48.0 52.0 52.0 70.1 109.0 119.0 131.0 107.0', '10.1': '56.0 60.0 67.0 70.1 80.0 95.0 62.0 62.0', '80.0': '10.1 56.0 60.0 67.0 70.1 95.0 62.0 62.0', '60.0': '10.1 56.0 67.0 70.1 80.0 95.0 62.0 62.0', '95.0': '10.1 56.0 60.0 67.0 70.1 80.0 62.0 62.0', '56.0': '10.1 60.0 67.0 70.1 80.0 95.0 62.0 62.0', '67.0': '10.1 56.0 60.0 70.1 80.0 95.0 62.0 62.0'} | of the two themselves {'107.0': ['70.1 104.0 62.0'], '62.0': ['70.1 104.0 107.0', '10.1 56.0 60.0 67.0 70.1 80.0 95.0 62.0']}
+pair ('129.0', '73.0') | D: charges of the two in the span of the 38: True | equations touched 38 | new ones with ONE product {'28.1': '2.0 48.0 80.0 73.0', '80.1': '2.0 28.0 48.0 73.0', '31.0': '3.0 35.1 52.0 59.2 109.0 104.0 129.0', '31.1': '3.0 35.1 52.0 59.1 109.0 104.0 129.0', '86.0': '35.1 48.0 60.0 80.0 95.0 118.0 119.0 73.0', '92.2': '3.0 27.0 35.1 48.0 61.1 111.0 104.0 73.0', '61.1': '48.0 52.0 52.0 109.0 119.0 104.0 129.0 73.0', '109.0': '48.0 52.0 52.0 61.1 119.0 104.0 129.0 73.0', '48.0': '52.0 52.0 61.1 109.0 119.0 104.0 129.0 73.0', '119.0': '48.0 52.0 52.0 61.1 109.0 104.0 129.0 73.0', '59.2': '3.0 35.1 52.0 60.0 115.0 104.0 129.0 129.0', '115.0': '3.0 35.1 52.0 59.2 60.0 104.0 129.0 129.0', '59.1': '3.0 35.1 52.0 60.0 115.1 104.0 129.0 129.0', '115.1': '3.0 35.1 52.0 59.1 60.0 104.0 129.0 129.0'} | of the two themselves {'129.0': ['35.1 104.0 73.0', '48.0 52.0 52.0 61.1 109.0 119.0 104.0 73.0', '3.0 35.1 52.0 59.2 60.0 115.0 104.0 129.0', '3.0 35.1 52.0 59.1 60.0 115.1 104.0 129.0'], '73.0': ['35.1 104.0 129.0', '48.0 52.0 52.0 61.1 109.0 119.0 104.0 129.0']}
+pair ('33.1', '47.0') | D: charges of the two in the span of the 38: True | equations touched 30 | new ones with ONE product {'104.0': '33.1 47.0', '47.0': '104.0 33.1', '33.1': '104.0 47.0', '20.0': '2.0 60.0 80.0 33.1', '86.0': '2.0 28.0 60.0 33.1', '31.0': '3.0 35.1 59.2 109.0 131.0 104.0 47.0', '31.1': '3.0 35.1 59.1 109.0 131.0 104.0 47.0', '64.0': '35.1 111.0 123.0 104.0 33.1 33.1 47.0', '68.0': '10.1 56.0 80.0 131.0 104.0 33.1 47.0 47.0', '73.0': '48.0 52.0 61.1 109.0 119.0 131.0 104.0 47.0'} | of the two themselves {'33.1': ['104.0 47.0'], '47.0': ['104.0 33.1']}
+$ core_review104.py absorb
+P1+0.05 masses of the fields off against the fields on, string units: ['4.1e-01', '3.8e-01', '3.0e-01', '1.9e-01', '1.3e-01', '8.3e-02', '6.1e-02', '4.8e-02', '2.0e-02', '4.0e-04', '8.0e-05', '1.1e-05', '5.7e-08'] x 1.36e18 GeV
+   r9, nine               push 5.6e-06 | part no field that is off can take with a value under 0.05 5.3e-06, mostly on 118.0 | if nothing longer mends it: sqrt F = 3e+15 GeV, F / (sqrt 3 M_P) = 2e+12 GeV
+   B, ten                 push 1.7e-05 | part no field that is off can take with a value under 0.05 1.6e-05, mostly on 118.0 | if nothing longer mends it: sqrt F = 6e+15 GeV, F / (sqrt 3 M_P) = 7e+12 GeV
+   eleven, first          push 5.8e-04 | part no field that is off can take with a value under 0.05 3.5e-04, mostly on 101.2 | if nothing longer mends it: sqrt F = 3e+16 GeV, F / (sqrt 3 M_P) = 2e+14 GeV
+   eleven, second         push 4.0e-04 | part no field that is off can take with a value under 0.05 3.5e-04, mostly on 101.2 | if nothing longer mends it: sqrt F = 3e+16 GeV, F / (sqrt 3 M_P) = 2e+14 GeV
+   twelve, its partner    push 2.5e-04 | part no field that is off can take with a value under 0.05 2.2e-04, mostly on 101.2 | if nothing longer mends it: sqrt F = 2e+16 GeV, F / (sqrt 3 M_P) = 1e+14 GeV
+   twelve, with 104.0     push 8.2e-06 | part no field that is off can take with a value under 0.05 8.2e-06, mostly on 104.0 | if nothing longer mends it: sqrt F = 4e+15 GeV, F / (sqrt 3 M_P) = 4e+12 GeV
+P2+0.2,56=0.01 masses of the fields off against the fields on, string units: ['5.7e-01', '5.0e-01', '4.8e-01', '1.8e-01', '1.0e-01', '6.5e-02', '3.4e-02', '2.8e-02', '1.1e-02', '5.2e-04', '1.4e-04', '3.3e-06', '5.7e-08'] x 1.36e18 GeV
+   r9, nine               push 9.3e-06 | part no field that is off can take with a value under 0.05 8.8e-06, mostly on 118.0 | if nothing longer mends it: sqrt F = 4e+15 GeV, F / (sqrt 3 M_P) = 4e+12 GeV
+   B, ten                 push 9.6e-07 | part no field that is off can take with a value under 0.05 4.0e-08, mostly on 123.0 | if nothing longer mends it: sqrt F = 3e+14 GeV, F / (sqrt 3 M_P) = 2e+10 GeV
+   eleven, first          push 2.3e-02 | part no field that is off can take with a value under 0.05 1.1e-02, mostly on 101.2 | if nothing longer mends it: sqrt F = 1e+17 GeV, F / (sqrt 3 M_P) = 5e+15 GeV
+   eleven, second         push 1.3e-02 | part no field that is off can take with a value under 0.05 1.2e-02, mostly on 101.2 | if nothing longer mends it: sqrt F = 1e+17 GeV, F / (sqrt 3 M_P) = 5e+15 GeV
+   twelve, its partner    push 8.1e-03 | part no field that is off can take with a value under 0.05 7.1e-03, mostly on 101.2 | if nothing longer mends it: sqrt F = 1e+17 GeV, F / (sqrt 3 M_P) = 3e+15 GeV
+   twelve, with 104.0     push 3.1e-03 | part no field that is off can take with a value under 0.05 3.1e-03, mostly on 104.0 | if nothing longer mends it: sqrt F = 8e+16 GeV, F / (sqrt 3 M_P) = 1e+15 GeV
+$ core_review104.py forces
+P1+0.05 38 values | largest |D| charges 2.2e-20 roots 9.5e-42 | generators broken 22 of 38 (smallest 3.0e-02, next 8e-17)
+P1+0.05 with the three small ones | largest |D| charges 3.9e-8 roots 9.5e-42 | generators broken 22 of 38 (smallest 3.0e-02, next 9e-17)
+   exact rank of the charges on 14 | charges left 8 | those of colour (2), weak (1), hypercharge (1): 4 | together 8
+P2+0.2,56=0.01 38 values | largest |D| charges 4.0e-18 roots 1.8e-41 | generators broken 22 of 38 (smallest 1.8e-02, next 1e-16)
+P2+0.2,56=0.01 with the three small ones | largest |D| charges 9.9e-8 roots 1.8e-41 | generators broken 22 of 38 (smallest 1.8e-02, next 1e-16)
+   exact rank of the charges on 14 | charges left 8 | those of colour (2), weak (1), hypercharge (1): 4 | together 8
+$ core_review104.py coefficient
+104.0: odd momentum squared, left and right (0.3333333333333333, 0.3333333333333333) -> 2^(1/2) x 2^-(sum) = 0.8909
+(odd momentum squared, table, closed form): how many {(0.0, 1.0, 1.0): 16, (0.667, 0.8909, 0.8909): 60, (0.833, 0.7937, 0.7937): 66}
+$ core_review104.py again 5
+P1+0.05 equations 0 | cost 6e-30 | values moved 1.00 to 1.00 | 119.0 0.0426 80.0 0.230
+P2+0.2,56=0.01 equations 0 | cost 1e-29 | values moved 1.00 to 1.00 | 119.0 0.0262 80.0 0.352
+P1+0.05 equations 1 | cost 6e-30 | values moved 0.86 to 1.18 | 119.0 0.0408 80.0 0.232
+P2+0.2,56=0.01 equations 1 | cost 2e-29 | values moved 0.89 to 1.16 | 119.0 0.0261 80.0 0.361
+P1+0.05 equations 2 | cost 6e-30 | values moved 0.78 to 1.23 | 119.0 0.0461 80.0 0.217
+P2+0.2,56=0.01 equations 2 | cost 2e-29 | values moved 0.81 to 1.18 | 119.0 0.0237 80.0 0.351
+P1+0.05 equations 3 | cost 3e-30 | values moved 0.80 to 1.12 | 119.0 0.0438 80.0 0.231
+P2+0.2,56=0.01 equations 3 | cost 2e-29 | values moved 0.50 to 1.85 | 119.0 0.0172 80.0 0.384
+P1+0.05 equations 4 | cost 5e-30 | values moved 0.95 to 1.07 | 119.0 0.0413 80.0 0.227
+P2+0.2,56=0.01 equations 4 | cost 1e-29 | values moved 0.66 to 1.49 | 119.0 0.0391 80.0 0.366
+$ core_review104.py running P1+0.05
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 1 | miss 0.98 to 1.11, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 1.1 | miss 0.86 to 0.99, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 1.2 | miss 0.76 to 0.88, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 1.3 | miss 0.66 to 0.79, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 1.5 | miss 0.50 to 0.63, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 2 | miss 0.25 to 0.34, draws under 0.5: 8 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 3 | miss 0.05 to 0.15, draws under 0.5: 8 of 8
+P1+0.05 m_S 1.5e+08 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.05 to 0.15, draws under 0.5: 8 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 1 | miss 0.98 to 1.11, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 1.1 | miss 0.86 to 0.99, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 1.2 | miss 0.76 to 0.88, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 1.3 | miss 0.66 to 0.78, draws under 0.5: 0 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 1.5 | miss 0.50 to 0.62, draws under 0.5: 1 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 2 | miss 0.25 to 0.34, draws under 0.5: 8 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 3 | miss 0.05 to 0.15, draws under 0.5: 8 of 8
+P1+0.05 m_S 1.0e+08 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.05 to 0.15, draws under 0.5: 8 of 8
+$ core_review104.py running P2+0.2,56=0.01
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 1 | miss 0.16 to 0.54, draws under 0.5: 7 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 1.1 | miss 0.07 to 0.42, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 1.2 | miss 0.00 to 0.31, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 1.3 | miss 0.00 to 0.21, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 1.5 | miss 0.00 to 0.02, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 2 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.5e+08 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 1 | miss 0.16 to 0.54, draws under 0.5: 7 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 1.1 | miss 0.07 to 0.42, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 1.2 | miss 0.00 to 0.30, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 1.3 | miss 0.00 to 0.20, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 1.5 | miss 0.00 to 0.02, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 2 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 3 | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+P2+0.2,56=0.01 m_S 1.0e+08 gauginos 3e+03 | factor 3 octet and triplet together | miss 0.00 to 0.00, draws under 0.5: 8 of 8
+$ core_review104.py higgs
+tan beta 1.0: largest m_S, no mixing 1.0e+08 | top mass two errors down (172.06) 1.8e+08 | mixing X = 1 6.9e+07, X = 6 2.6e+07 GeV
+tan beta 1.1: largest m_S, no mixing 9.0e+07 | top mass two errors down (172.06) 1.6e+08 | mixing X = 1 6.1e+07, X = 6 2.3e+07 GeV
+tan beta 1.2: largest m_S, no mixing 6.5e+07 | top mass two errors down (172.06) 1.1e+08 | mixing X = 1 4.4e+07, X = 6 1.6e+07 GeV
+tan beta 1.5: largest m_S, no mixing 1.5e+07 | top mass two errors down (172.06) 2.3e+07 | mixing X = 1 9.9e+06, X = 6 3.5e+06 GeV
+tan beta 2.0: largest m_S, no mixing 1.5e+06 | top mass two errors down (172.06) 2.1e+06 | mixing X = 1 9.8e+05, X = 6 3.1e+05 GeV
+tan beta 3.0: largest m_S, no mixing 1.3e+05 | top mass two errors down (172.06) 1.6e+05 | mixing X = 1 8.3e+04, X = 6 2.2e+04 GeV
+$ EXTRA="104.0 94.1 87.1 124.0": charged 9; floor TAG 64 .3; floor "TAG equations 1..4" 12 .3; floor TAG 32 1
+P1+0.05 draws 64 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 4.1e+13 5e+14 1.3e+15 2.5e+15 3.7e+15 | k of u u d e 31 34 34 34 35 direct part 1.1e-05 3.1e-05 6.8e-05 0.00016 0.00033
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.2e+08 1.2e+08 1.3e+08 1.3e+08 1.3e+08 | Q Q Q L 2.3e+06 3.2e+06 4e+06 5e+06 6.8e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 64, 64] of 64
+P2+0.2,56=0.01 draws 64 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 4.7e+13 4.2e+14 9.6e+14 1.7e+15 2.5e+15 | k of u u d e 8.9 21 21 21 21 direct part 0.0072 0.021 0.04 0.064 0.11
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 6.4e+07 9.9e+07 9.9e+07 9.9e+07 9.9e+07 | Q Q Q L 5.1e+06 7.4e+06 1.2e+07 1.9e+07 3.3e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [64, 64, 64] of 64
+P1+0.05 equations 1 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 1.5e+14 2.9e+14 1e+15 2.5e+15 3.3e+15 | k of u u d e 35 36 36 36 36 direct part 3.6e-05 5.4e-05 7.5e-05 0.00012 0.00028
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.3e+08 1.3e+08 1.3e+08 1.3e+08 1.3e+08 | Q Q Q L 3e+06 3.3e+06 4.5e+06 5e+06 5.6e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P1+0.05 equations 2 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 1.1e+14 2.3e+14 8.5e+14 2.1e+15 2.5e+15 | k of u u d e 29 29 30 30 30 direct part 3.5e-05 4.2e-05 5.8e-05 0.00011 0.00016
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.2e+08 1.2e+08 1.2e+08 1.2e+08 1.2e+08 | Q Q Q L 2.8e+06 3e+06 3.9e+06 4.6e+06 4.7e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P1+0.05 equations 3 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 1.2e+14 2.7e+14 9.6e+14 2.4e+15 3e+15 | k of u u d e 33 33 33 34 34 direct part 4.1e-05 5.3e-05 7.2e-05 0.00015 0.00033
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.2e+08 1.2e+08 1.2e+08 1.2e+08 1.2e+08 | Q Q Q L 2.7e+06 3.2e+06 4.4e+06 5.1e+06 5.4e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P1+0.05 equations 4 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 1.4e+14 2.8e+14 1e+15 2.5e+15 3.2e+15 | k of u u d e 34 34 34 35 35 direct part 4.4e-05 5.3e-05 7.5e-05 0.00012 0.00023
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.3e+08 1.3e+08 1.3e+08 1.3e+08 1.3e+08 | Q Q Q L 3e+06 3.3e+06 4.4e+06 5e+06 5.4e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P1+0.05 draws 32 size 1 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 2.4e+14 1.7e+15 4.6e+15 8.8e+15 1.2e+16 | k of u u d e 31 33 34 35 36 direct part 6.5e-05 0.00024 0.00052 0.00083 0.0018
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.2e+08 1.2e+08 1.2e+08 1.3e+08 1.3e+08 | Q Q Q L 4.6e+06 5.4e+06 6.6e+06 7.7e+06 8.6e+06 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 32, 32] of 32
+P2+0.2,56=0.01 equations 1 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 2.9e+14 3.8e+14 9.5e+14 1.8e+15 1.9e+15 | k of u u d e 21 22 22 22 22 direct part 0.032 0.041 0.051 0.063 0.1
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 9.9e+07 1e+08 1e+08 1e+08 1e+08 | Q Q Q L 5.4e+06 8.1e+06 1.8e+07 2.3e+07 3e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [1, 12, 12] of 12
+P2+0.2,56=0.01 equations 2 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 3.3e+14 4.1e+14 7e+14 1.5e+15 1.7e+15 | k of u u d e 23 23 23 23 23 direct part 0.028 0.036 0.047 0.066 0.097
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1e+08 1e+08 1e+08 1e+08 1e+08 | Q Q Q L 5e+06 7.5e+06 1.6e+07 2.2e+07 2.8e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P2+0.2,56=0.01 equations 3 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 2.8e+14 3.2e+14 1.2e+15 2.2e+15 2.8e+15 | k of u u d e 33 35 35 35 36 direct part 0.024 0.027 0.043 0.057 0.095
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 1.2e+08 1.3e+08 1.3e+08 1.3e+08 1.3e+08 | Q Q Q L 9.2e+06 1.4e+07 3e+07 3.9e+07 5.1e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [0, 12, 12] of 12
+P2+0.2,56=0.01 equations 4 draws 12 size .3 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 2.9e+14 3.8e+14 1e+15 1.9e+15 2.3e+15 | k of u u d e 14 15 15 15 15 direct part 0.041 0.047 0.059 0.08 0.11
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 8.1e+07 8.3e+07 8.3e+07 8.3e+07 8.3e+07 | Q Q Q L 4.8e+06 7.2e+06 1.6e+07 2.1e+07 2.8e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [12, 12, 12] of 12
+P2+0.2,56=0.01 draws 32 size 1 | light Q d e L {(3, 3, 3, 3)} | lightest d pair, GeV 2.7e+14 1.5e+15 3.4e+15 5.8e+15 6.5e+15 | k of u u d e 14 21 21 21 21 direct part 0.038 0.073 0.11 0.15 0.29
+   floor, GeV (least, 16, 50, 84 per cent, largest): u u d e 8.1e+07 9.9e+07 9.9e+07 9.9e+07 9.9e+07 | Q Q Q L 5e+06 7.8e+06 1.3e+07 2e+07 2.9e+07 | draws under 1.0e8 (central), 1.5e8 (one error), 2.4e8 (two): [32, 32, 32] of 32

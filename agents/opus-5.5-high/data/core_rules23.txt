@@ -1,0 +1,37 @@
+== origin
+M1: neutral fields 128 | by class {0: 64, 1: 36, 2: 28} | sectors by class {0: {(0, 0): 6, (0, 1): 1, (0, 2): 6, (1, 1): 5, (1, 2): 3, (2, 1): 9, (2, 2): 6, (3, 0): 2, (3, 2): 1, (4, 0): 13, (4, 1): 5, (4, 2): 6, (5, 0): 1}, 1: {(0, 0): 9, (0, 1): 1, (0, 2): 5, (1, 1): 1, (1, 2): 1, (2, 1): 2, (2, 2): 2, (3, 0): 3, (3, 1): 1, (4, 0): 3, (4, 1): 5, (4, 2): 3}, 2: {(0, 0): 2, (0, 1): 3, (0, 2): 3, (1, 1): 4, (1, 2): 1, (2, 1): 2, (2, 2): 2, (3, 0): 3, (4, 0): 4, (4, 1): 1, (4, 2): 1, (5, 0): 2}}
+J_k = turn of plane k alone; values met ['0', '1']
+class = combination of gauge plus (n1 J1 + n2 J2 + n3 J3)/3 : works for [(0, 0, 1), (0, 1, 0), (0, 2, 2), (1, 0, 0), (1, 1, 2), (1, 2, 1), (2, 0, 2), (2, 1, 1), (2, 2, 0)] | n1 + n2 + n3 modulo 3: [1]
+class = combination of sector plus (n1 J1 + n2 J2 + n3 J3)/3 : works for none | n1 + n2 + n3 modulo 3: []
+class = combination of gauge + sector plus (n1 J1 + n2 J2 + n3 J3)/3 : works for [(0, 0, 1), (0, 1, 0), (0, 2, 2), (1, 0, 0), (1, 1, 2), (1, 2, 1), (2, 0, 2), (2, 1, 1), (2, 2, 0)] | n1 + n2 + n3 modulo 3: [1]
+   turn (1, 2, 0) thirds of the planes: the same as a gauge phase and a sector phase on every neutral field? True
+   turn (1, 1, 1) thirds of the planes: the same as a gauge phase and a sector phase on every neutral field? True
+   turn (0, 0, 1) thirds of the planes: the same as a gauge phase and a sector phase on every neutral field? False
+   turn (0, 0, 2) thirds of the planes: the same as a gauge phase and a sector phase on every neutral field? False
+fields on: 37 | class of the fields on {0: 36, 1: 1}
+matter parity of the neutral fields (odd: 66 ) = combination of gauge : True
+matter parity of the neutral fields (odd: 66 ) = combination of sector : False
+matter parity of the neutral fields (odd: 66 ) = combination of gauge + sector : True
+   odd neutral fields by sector power modulo 2 {(0, 1): 51, (0, 0): 49, (1, 1): 15, (1, 0): 13}
+== twos
+sector sign of the half turn, neutral fields odd: 28 | a gauge phase: True | matter parity a gauge phase: True | fields on that are odd for the sector sign 7 of 37 ; for matter parity 0
+   relations between products: 114 | least number k with k products equivalent to none (1: no R rule possible, 3: only thirds, 6: thirds and signs): 3
+== table
+states 272 | non-zero coefficients of the exact table by number of fields {3: 371, 4: 588} | with J1, J2 or J3 not adding to 1 modulo 3: 0
+== anomaly
+norm of the long roots: colour 186624 weak 186624 hidden [373248, 373248] | hidden factors: number of roots [2, 6] | 2 T of all matter {'colour': '38', 'weak': '34', 'hidden 0': '26', 'hidden 1': '14'}
+turn of plane 1 alone: anomaly {group: sum, modulo 3} {'colour': ('-1', '2'), 'weak': ('-1', '2'), 'hidden 0': ('4', '1'), 'hidden 1': ('4', '1')}
+turn of plane 2 alone: anomaly {group: sum, modulo 3} {'colour': ('-7', '2'), 'weak': ('-7', '2'), 'hidden 0': ('-5', '1'), 'hidden 1': ('1', '1')}
+turn of plane 3 alone: anomaly {group: sum, modulo 3} {'colour': ('-5', '1'), 'weak': ('-5', '1'), 'hidden 0': ('-4', '2'), 'hidden 1': ('-1', '2')}
+class by threes of the point with 60.0 off, whole spectrum: {'colour': ('17', '2'), 'weak': ('14', '2')}
+   classes of the charged states {'1': {0: 64, 1: 36, 2: 28}, 'L': {0: 3, 1: 3, 2: 3}, 'e': {0: 1, 1: 1, 2: 3}, 'eb': {1: 1, 2: 1}, '8': {2: 1}, 'W': {2: 1}, 'H': {0: 2, 1: 2, 2: 2}, 'd': {0: 4, 1: 5, 2: 2}, 'db': {0: 4, 1: 2, 2: 2}, 'Q': {0: 3, 1: 1}, 'u': {0: 1, 1: 2}, 'Qb': {1: 1}}
+== hand
+light states of M1, 60.0 off: colour 2 weak 2 | holes (sum of the classes of three masses minus 3, modulo 3): up 0 down 2 leptons 0 | mu 0 = 4 + down - leptons = 0
+families 1 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [2], [1]]
+families 2 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [1], [2]]
+families 3 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [0], [0]]
+families 4 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [2], [1]]
+families 5 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [1], [2]]
+families 6 | colour anomaly for mu class 0, 1, 2 (1 = Higgs mass allowed): [[0], [0], [0]]
+colour anomaly = -(families) x (class of Hu Hd): failures 0
+SU(5)-like classes, W = 2, theta = 1 (mu = 4 from colour = weak): colour anomaly 6 - 4 N for N = 1..6: [2, -2, -6, -10, -14, -18]

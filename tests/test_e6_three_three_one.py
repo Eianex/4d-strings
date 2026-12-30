@@ -9683,7 +9683,7 @@ def test_r13360_r13470_integration_82() -> None:
     m61 = {"Q": 2, "d": 8, "e": 4, "H": 4, "3w": 3, "8": 2}
     total = [sum(n * gap[k][i] for k, n in m61.items()) for i in (0, 1)]
     assert total == [Fr(36, 5), Fr(26, 5)]
-    counts = read["core_swap"]["class of M1, separate: [below M1, all]"]
+    counts = read["core_swap"]["classes"]["class of M1, separate: [below M1, all]"]
     assert counts["list stored without a forces rule"] == [1, 191]
     assert counts["octets + extra Q 0"] == [0, 94]
 

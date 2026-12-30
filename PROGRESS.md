@@ -57,7 +57,7 @@ Eso deja sin apoyo el «muelle» de la entrada anterior. La cuenta estaba bien, 
 *Exacto sobre las listas de cargas guardadas.* Una fuerza así, de largo alcance e intensa, no existe en nuestro mundo.
 
 - **M51.** El punto P era la última esperanza de tener las seis direcciones sujetas. No lo están: los dos términos que faltaba calcular valen cero exacto, y desde P se abre un plano. Hay puntos con las 12 fuerzas justas, pero no hemos encontrado ninguno que conserve además el quark up pesado.
-- **M60.** Los dos campos que romperían la fuerza de más están apagados. Con los dos encendidos quedarían 15, sin ninguna de más sobre la materia. Ese equilibrio no se ha resuelto.
+- **M60.** Los dos campos que romperían la fuerza de más están apagados. Con los dos encendidos quedarían 15, sin ninguna de más sobre la materia. Una búsqueda anterior vio que pueden encenderse con equilibrio hasta cuatro campos, pero ninguno de los puntos guardados los tiene.
 
 **4. El tamaño no hace pesada a una familia (R12620 a R12629).** Lo que se abre en M56 es un segmento: una familia vive a lo largo y una en cada extremo, 1 + 1 + 1. Podía ser la razón de que una pese mucho y dos poco. No lo es. El top y nuestras fuerzas se reparten por la misma longitud, así que al dividir el tamaño se va. En el punto de trabajo ocurre lo contrario de lo buscado: las dos familias de los extremos reciben la misma masa. Doblar el par baja charm ÷ top de 0,55 a 0,36, y hace falta 0,003.
 

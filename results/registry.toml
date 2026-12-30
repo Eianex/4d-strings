@@ -66167,7 +66167,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11143"]
-assumptions = ["the same at the 'four fields' points of core-m51 and at the two new points of core-hold", "no anomalous part, so no string mechanism makes it heavy", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["the same at the 'four fields' points of core-m51 and at the two new points of core-hold", "no anomalous part, so no string mechanism makes it heavy", "run again while integrating: same numbers of forces for every seed in common; the stored text comes from a run with other seeds", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-point51.md", "agents/opus-5.5-high/scripts/core_point51.py", "agents/opus-5.5-high/data/core_point51.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66191,7 +66191,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12564"]
-assumptions = ["masses not studied there", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["masses not studied there", "run again while integrating: same numbers of forces for every seed in common; the stored text comes from a run with other seeds", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-point51.md", "agents/opus-5.5-high/scripts/core_point51.py", "agents/opus-5.5-high/data/core_point51.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66203,7 +66203,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12564"]
-assumptions = ["a search without success, not an impossibility: eight starts in three ways", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["a search without success, not an impossibility: eight starts in three ways", "run again while integrating: same numbers of forces for every seed in common; the stored text comes from a run with other seeds", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-point51.md", "agents/opus-5.5-high/scripts/core_point51.py", "agents/opus-5.5-high/data/core_point51.txt", "notes/e6-transposition-331.md"]
 
 [[result]]

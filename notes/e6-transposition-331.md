@@ -9391,7 +9391,7 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 | M43, 15 valores | | | 40 = 12 + 28 | (R12664) |
 | M60, A, B, Ac, Bc, Azc | 22 | 16 | 16 = 12 + 3 + 1 | **número bariónico** (R12663) |
 
-- En M60 lo rompen E y G′, o una componente de S y otra de S′, todos apagados; con E y G′, 15 por cargas, sin resolver D = F = 0 (R12667). **Precisión a R12272.**
+- En M60 lo rompen E y G′, o una componente de S y otra de S′, todos apagados; con E y G′, 15 por cargas (R12667); que D = F = 0 los admite hasta cuatro campos es R12131, no repetido, y en Azc no se ha resuelto. **Precisión a R12272.**
 - 256 paridades de M56: 192 / 48 / 16, confirmado (R12666).
 - R11247, R11251, R6414 y R6494 usan un corte del tamaño de su error: **sin confirmar** (R12668).
 

@@ -1,0 +1,115 @@
+# cost
+level | colour 3, 8, 6 | weak 2, 3
+   1 | 1/3 - - | 1/4 -
+   2 | 4/15 3/5 2/3 | 3/16 1/2
+   3 | 2/9 1/2 5/9 | 3/20 2/5
+# closed
+levels (1, 1, 5/3): 7 kinds ; (2, 2, 10/3): 20 kinds, 17 of them can be handed
+   lost from level 1: []
+   colour 1 weak 1 Y     0 | charges            0 | cost        0 = 0.000 | fits from k_Y       0 | level 1 too neutral
+   colour 1 weak 2 Y   1/2 | charges         1, 0 | cost    21/80 = 0.263 | fits from k_Y    4/13 | level 1 too anti-L or Higgs
+   colour 1 weak 1 Y     1 | charges            1 | cost     3/10 = 0.300 | fits from k_Y       1 | level 1 too e
+   colour 3 weak 1 Y  -1/3 | charges         -1/3 | cost     3/10 = 0.300 | fits from k_Y    5/33 | level 1 too d
+   colour 3 weak 1 Y   2/3 | charges          2/3 | cost      2/5 = 0.400 | fits from k_Y   20/33 | level 1 too u
+   colour 3 weak 2 Y   1/6 | charges    2/3, -1/3 | cost    37/80 = 0.463 | fits from k_Y  20/393 | level 1 too Q
+   colour 3 weak 2 Y  -5/6 | charges   -1/3, -4/3 | cost    53/80 = 0.662 | fits from k_Y 500/393 | level 1 too X
+   colour 1 weak 3 Y     0 | charges     1, 0, -1 | cost      1/2 = 0.500 | fits from k_Y       0 | NEW weak triplet
+   colour 8 weak 1 Y     0 | charges            0 | cost      3/5 = 0.600 | fits from k_Y       0 | NEW octet
+   colour 6 weak 1 Y  -1/3 | charges         -1/3 | cost     7/10 = 0.700 | fits from k_Y     1/3 | NEW 
+   colour 1 weak 3 Y     1 | charges      2, 1, 0 | cost      4/5 = 0.800 | fits from k_Y       2 | NEW 
+   colour 3 weak 1 Y  -4/3 | charges         -4/3 | cost      4/5 = 0.800 | fits from k_Y   80/33 | NEW 
+   colour 3 weak 3 Y  -1/3 | charges 2/3, -1/3, -4/3 | cost      4/5 = 0.800 | fits from k_Y   10/21 | NEW 
+   colour 6 weak 1 Y   2/3 | charges          2/3 | cost      4/5 = 0.800 | fits from k_Y     4/3 | NEW 
+   colour 1 weak 2 Y   3/2 | charges         2, 1 | cost    69/80 = 0.863 | fits from k_Y   36/13 | NEW 
+   colour 3 weak 2 Y   7/6 | charges     5/3, 2/3 | cost    69/80 = 0.863 | fits from k_Y 980/393 | NEW 
+   colour 6 weak 2 Y   1/6 | charges    2/3, -1/3 | cost    69/80 = 0.863 | fits from k_Y    4/21 | NEW 
+   colour 8 weak 2 Y   1/2 | charges         1, 0 | cost    69/80 = 0.863 | fits from k_Y   20/17 | NEW 
+   colour 3 weak 3 Y   2/3 | charges 5/3, 2/3, -1/3 | cost     9/10 = 0.900 | fits from k_Y   40/21 | NEW 
+   colour 8 weak 1 Y     1 | charges            1 | cost     9/10 = 0.900 | fits from k_Y     5/2 | NEW 
+does not fit at (2, 2, 10/3); least mass 2 sqrt(cost - 1) in units of M_s:
+   colour 6 weak 2 Y -5/6 | cost 17/16 | 0.50
+   colour 3 weak 1 Y 5/3 | cost 11/10 | 0.63
+   colour 8 weak 3 Y 0 | cost 11/10 | 0.63
+   colour 1 weak 1 Y 2 | cost 6/5 | 0.89
+   colour 6 weak 1 Y -4/3 | cost 6/5 | 0.89
+   colour 6 weak 3 Y -1/3 | cost 6/5 | 0.89
+   colour 6 weak 2 Y 7/6 | cost 101/80 | 1.02
+   colour 3 weak 3 Y -4/3 | cost 13/10 | 1.10
+   colour 6 weak 3 Y 2/3 | cost 13/10 | 1.10
+# sums
+five sums: 12 independent sets 
+   smallest with something that is not in a family: 17 components: +1 (1, 2, '3/2'), -1 (1, 3, '1'), +1 (3, 1, '-4/3'), +1 d, -1 X ; weak doublets 4 (must be even) ; largest cost 69/80
++ nothing charged is massless: 7 independent sets 
+   smallest with something that is not in a family: 17 components: +1 (1, 2, '3/2'), -1 (1, 3, '1'), +1 (3, 1, '-4/3'), +1 d, -1 X ; weak doublets 4 (must be even) ; largest cost 69/80
++ as many L as Q (three and three): 6 independent sets 
+   smallest with something that is not in a family: 17 components: +1 (1, 2, '3/2'), -1 (1, 3, '1'), +1 (3, 1, '-4/3'), +1 d, -1 X ; weak doublets 4 (must be even) ; largest cost 69/80
++ no handed octet or sextet: 4 independent sets 
+   smallest with something that is not in a family: 17 components: +1 (1, 2, '3/2'), -1 (1, 3, '1'), +1 (3, 1, '-4/3'), +1 d, -1 X ; weak doublets 4 (must be even) ; largest cost 69/80
++ no handed weak triplet: 1 independent sets = the family
+smallest without any new colour (octet, sextet), nothing charged massless: (17, "+1 (1, 2, '3/2'), -1 (1, 3, '1'), +1 (3, 1, '-4/3'), +1 d, -1 X")
+smallest with a sextet, nothing charged massless: (30, "-2 e, +2 anti-L or Higgs, +1 (-6, 1, '-1/3'), +1 (-6, 1, '2/3'), -1 (-6, 2, '1/6')")
+smallest with an octet, nothing charged massless: (38, "-3 e, +3 anti-L or Higgs, -1 (1, 2, '3/2'), +1 (1, 3, '1'), +1 (8, 1, '1'), -1 (8, 2, '1/2')")
+smallest without any new coloured kind, nothing charged massless: 20 -5 e, +5 anti-L or Higgs, +1 (1, 2, '3/2'), -1 (1, 3, '1') | L minus Q -5
+which facts are enough: independent sets with (and without) 'nothing charged is massless'
+   [] 7 (12)
+   ['as many L as Q (three and three)'] 6 (11)
+   ['no handed octet or sextet'] 5 (7)
+   ['no handed weak triplet'] 4 (9)
+   ['as many L as Q (three and three)', 'no handed octet or sextet'] 4 (6)
+   ['as many L as Q (three and three)', 'no handed weak triplet'] 3 (8)
+   ['no handed octet or sextet', 'no handed weak triplet'] 2 (4)
+   ['as many L as Q (three and three)', 'no handed octet or sextet', 'no handed weak triplet'] 1 (3)
+# ky
+k_Y from | kinds that enter | handed kinds | independent sets: sums, + photon, + L = Q, + no new colour, + no weak triplet
+   20/393 = 0.051 | neutral, weak triplet, Q, octet | 1 | 0 0 0 0 0
+     5/33 = 0.152 | d | 2 | 0 0 0 0 0
+     4/21 = 0.190 | (6,2,1/6) | 3 | 0 0 0 0 0
+     4/13 = 0.308 | anti-L or Higgs | 4 | 0 0 0 0 0
+      1/3 = 0.333 | (6,1,-1/3) | 5 | 0 0 0 0 0
+    10/21 = 0.476 | (3,3,-1/3) | 6 | 1 0 0 0 0
+    20/33 = 0.606 | u | 7 | 2 0 0 0 0
+        1 = 1.000 | e | 8 | 3 1 1 1 1
+    20/17 = 1.176 | (8,2,1/2) | 9 | 4 1 1 1 1
+  500/393 = 1.272 | X | 10 | 5 2 1 1 1
+      4/3 = 1.333 | (6,1,2/3) | 11 | 6 3 2 1 1
+    40/21 = 1.905 | (3,3,2/3) | 12 | 7 3 2 1 1
+        2 = 2.000 | (1,3,1) | 13 | 8 3 2 1 1
+    80/33 = 2.424 | (3,1,-4/3) | 14 | 9 4 3 2 1
+  980/393 = 2.494 | (3,2,7/6) | 15 | 10 5 4 3 1
+      5/2 = 2.500 | (8,1,1) | 16 | 11 6 5 3 1
+    36/13 = 2.769 | (1,2,3/2) | 17 | 12 7 6 4 1
+   125/33 = 3.788 | (3,1,5/3) | 18 | 13 8 7 5 2
+        4 = 4.000 | (1,1,2) | 19 | 14 9 8 6 3
+   100/21 = 4.762 | (6,2,-5/6) | 20 | 15 9 8 6 3
+     16/3 = 5.333 | (6,1,-4/3) | 21 | 16 10 9 6 3
+# whole
+free charge whole at every mass: k_Y/2 + 2 k3/3 + k2/2 must be even; the value 2 is a force carrier of weight 1
+   k3 = k2 = 1: k_Y/k = 5/3 (joins colour and weak: SU(5) at level 1), 17/3
+   k3 = k2 = 2: k_Y/k = 5/3, 11/3, 17/3
+   k3 = k2 = 3: k_Y/k = 1/3, 5/3, 3, 13/3, 17/3
+   k3 = k2 = 4: k_Y/k = 2/3, 5/3, 8/3, 11/3, 14/3, 17/3
+   k3 = k2 = 5: k_Y/k = 1/15, 13/15, 5/3, 37/15, 49/15, 61/15, 73/15, 17/3
+   k3 = k2 = 6: k_Y/k = 1/3, 1, 5/3, 7/3, 3, 11/3, 13/3, 5
+# m1
+rank 18 levels [2.0, 2.0, 2.0] k_Y 3.333333
+left over: 0 | fields 272 | components 272
+   colour -3 weak 1 Y  -2/3:   3 copies ; cost 2/5
+   colour -3 weak 1 Y   1/3:  11 copies ; cost 3/10
+   colour -3 weak 2 Y  -1/6:   1 copies ; cost 37/80
+   colour 1 weak 1 Y    -1:   2 copies ; cost 3/10
+   colour 1 weak 1 Y     0: 128 copies ; cost 0
+   colour 1 weak 1 Y     1:   5 copies ; cost 3/10
+   colour 1 weak 2 Y  -1/2:   9 copies ; cost 21/80
+   colour 1 weak 2 Y   1/2:   6 copies ; cost 21/80
+   colour 1 weak 3 Y     0:   1 copies ; cost 1/2
+   colour 3 weak 1 Y  -1/3:   8 copies ; cost 3/10
+   colour 3 weak 2 Y   1/6:   4 copies ; cost 37/80
+   colour 8 weak 1 Y     0:   1 copies ; cost 3/5
+net numbers: +3 Q, -3 d, -3 u, -3 anti-L or Higgs, +3 e | sums ['0', '0', '0', '0', '0']
+# strength
+known particles only, level 1: string scale 2.7e+17 GeV, 1/alpha 35.8, 47.6, 48.1, largest difference 12.4, 1/alpha of the string 47.6
+known particles only, level 2: string scale 3.8e+17 GeV, 1/alpha 35.5, 47.7, 48.5, largest difference 13.0, 1/alpha of the string 23.9
+superpartners at 1e3 GeV, level 1: string scale 3.7e+17 GeV, 1/alpha 22.2, 25.5, 27.1, largest difference 4.9, 1/alpha of the string 25.5
+superpartners at 1e3 GeV, level 2: string scale 5.2e+17 GeV, 1/alpha 21.8, 25.4, 27.3, largest difference 5.5, 1/alpha of the string 12.7
+superpartners at 1e7 GeV, level 1: string scale 3.3e+17 GeV, 1/alpha 26.0, 31.6, 32.9, largest difference 7.0, 1/alpha of the string 31.6
+superpartners at 1e7 GeV, level 2: string scale 4.7e+17 GeV, 1/alpha 25.6, 31.5, 33.1, largest difference 7.5, 1/alpha of the string 15.8

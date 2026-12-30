@@ -2,6 +2,8 @@
 
 # core-depths: una cuerda que cumple las dos versiones de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 68.** `core-direct` ha hecho las listas completas de las 17 redes con h ≥ 7. Con Cero y la versión B, k_Y sigue sin bajar de 7/3 (R11665). Tres correcciones: con n = 1 sí puede haber **un solo** up pesado, en 70 desplazamientos de redes que aquí no se miraron (R11668, corrige R11631); los de N(E6⁴) con n = 1 y k_Y = 5/3 son 29 y no 27, porque aquí se cortaron 31 búsquedas; y Cero no prohíbe el top (R11666).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11620 a R11633, solo propuestas. Rama `opus-5.5-high/core-depths`. Un autor, sin revisar, a nivel árbol. Programas: [core_depths.py](../scripts/core_depths.py) y [core_depths.cpp](../scripts/core_depths.cpp). Salidas: [core_depths.txt](../data/core_depths.txt) y [core_depths.json](../data/core_depths.json).
 
 ## 1. En una página

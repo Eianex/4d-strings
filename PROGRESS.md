@@ -4,6 +4,95 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (tercera entrada) · El tercer paso, 4 = 2 + (8 − 6), se sostiene con menos condiciones puestas a mano. Para nuestra cuerda basta la versión B de la ley, y detrás de M56 aparece otra, M58. La versión A se queda hoy sin candidata
+
+**La idea.** Hemos atacado nuestro propio tercer paso para ver qué frases hacen falta de verdad. Sobran tres. Después hemos buscado si la materia, las fuerzas y la estabilidad que vemos obligan a una supersimetría interna. Todavía no lo sabemos en general, pero en una cuerda ya entendemos por qué hace falta. Y hemos probado a exigir las dos versiones de la ley a la vez: juntas no dan nuestras fuerzas. Un autor por informe, todos de esta línea.
+
+**1. La ley, con menos frases impuestas (R11820 a R11825).** Dos dimensiones son siempre el tiempo y la dirección en que se avanza.
+
+1. **26 = 2 + 24.** Hay una cuerda, y tiene 24 vibraciones.
+2. **10 = 2 + 8.** Hay electrones. Un lado de la cuerda lleva compañeros de espín, y ese lado solo admite 8.
+3. **4 = 2 + (8 − 6).** La materia no es el espejo de la antimateria. Por eso las seis direcciones internas tienen que girar.
+
+El hecho del paso 3 hay que decirlo con precisión: *el quark de mano izquierda siente la fuerza débil, y el **antiquark** de mano izquierda no*. Con eso caen los otros mundos, uno a uno:
+
+- **D = 10 y D = 6.** La antipartícula tiene la misma mano que la partícula. Si el quark izquierdo siente la débil, su antiquark izquierdo también.
+- **D = 8.** La mano sí cambia. Pero el color no distingue manos, y entonces los quarks dejan una inconsistencia cuántica que el único campo compensador de la cuerda no puede quitar.
+- **D = 4.** Queda. Y dentro de él, si una sola dirección interna estuviera quieta, cada partícula tendría un gemelo de la otra mano con las mismas cargas. No se ven. Luego giran las seis.
+
+| frase | ayer | hoy |
+|---|---|---|
+| hay una cuerda heterótica débilmente acoplada, con un lado de supercuerda | impuesta | **impuesta** |
+| actúa una sola operación | impuesta | sobra: vale con varias |
+| la operación conserva una supercarga de cada clase | impuesta | sobra |
+| lo que queda quieto es espacio | impuesta | **se deduce** |
+| el giro es de un tercio | impuesta | **impuesta** |
+
+*Demostrado a mano por un autor de esta línea. No es una revisión externa; se la hemos pedido a Astra.*
+
+**2. Lo que la ley no dice.** La mano se midió en un mundo de cuatro dimensiones. La ley **une dos hechos**; no explica por qué hay cuatro. Tampoco da el 3: los cuartos de vuelta también sirven, y no hemos encontrado una razón nueva. Y si el hecho se dice de forma más floja, «el quark derecho no siente la débil», no basta: hay cuerdas de diez y de seis dimensiones que lo cumplen.
+
+**3. La versión A: tres líneas no, una quizá (R11700 a R11713).** En esta versión nada girado empieza bajo cero y no hay supersimetría. Sus cuerdas nacen de M50 y sus fuerzas se cortan con líneas de Wilson, una por plano como mucho.
+
+- **Tres líneas.** De 184 490 tríos, 17 clases separan el color y la débil, y tres tienen tres dobletes de quarks netos. A las tres les sobra una fuerza sobre los quarks, con cualquier hipercarga. *Lista completa, por código. Queda un caso sin decidir, con el color dentro de una fuerza de cuatro cargas.*
+- **Dos líneas.** Las 44 clases con la hipercarga en 5/3 fallan todas por la misma fuerza: no toca a los quarks dobles y empuja en sentidos opuestos a los dos antiquarks ligeros. *Es un hecho de la lista; no tenemos demostración.*
+- **Una línea.** Si parte de la hipercarga sale de una fuerza oculta, 102 lecturas con 5/3 se libran, contando solo cargas. La mejor es **M57**.
+
+**4. M57 pasa a la reserva el mismo día (R11840 a R11851).** Para quedarse solo con nuestras fuerzas necesita 18 campos encendidos. Quince cumplen la primera condición para salir gratis, que sus cargas se compensen (D = 0). Los otros tres son los tres colores de una fuerza *oculta* y cuestan energía, salvo que una corrección cuántica les dé masa al cuadrado negativa, como la del Higgs. Lo hemos calculado a un lazo, en los dos planos sin línea:
+
+| campo | masa² (en unidades de 0,0127 g² M_s²) |
+|---|---|
+| el triplete oculto, el que queríamos encender | −4,57 |
+| los campos con el **color de verdad** | **−5,26** |
+
+El signo que buscábamos sale. Pero sale también para los 68 campos sin girar de esos planos, y 18 tienen color. Encendidos, romperían la fuerza fuerte y el electromagnetismo. Hay un segundo problema: los quince no pueden estar encendidos a la vez sin chocar entre sí (F = 0). Así que harían falta **dos** masas al cuadrado negativas, no una. Y si solo encendemos los quince, queda viva una fuerza sobre el número bariónico, unas 10³⁶ veces la gravedad (*estimación*). No existe.
+
+**La versión A sola no tiene hoy ninguna candidata probada.** Tampoco está muerta: esto es una pendiente en el punto más simétrico. No hemos calculado el mínimo con los quince encendidos ni la masa de 135 campos de los puntos fijos.
+
+**5. ¿Obligan los hechos a la supersimetría interna? En general, no está demostrado (R11826 a R11832, R11860 a R11870).** Pedimos tres cosas: materia con mano, solo nuestras fuerzas y ningún taquión a primer orden. Ninguna cuerda mirada sin supersimetría las pasa todas, pero tampoco hay un argumento que la obligue.
+
+- **M50 con sus cuatro fuerzas débiles juntas** es la que más se acerca. Sin gastar energía de cargas (D = 0) quedan **exactamente nuestras 12 fuerzas, de 84**. Al exigir que se anulen también las interacciones entre los campos encendidos (F = 0), quedan siempre **19 o más**. No es que no hayamos sabido buscar: *está demostrado a mano, por un autor, a primer orden y con interacciones de tres campos*. Por eso esta cuerda queda **apartada**.
+- **Con** supersimetría, M51 las pasa en un punto concreto.
+
+**Por qué 19, en tres pasos.**
+
+1. Los campos que podrían apagar la fuerza de más son flechas entre tres sitios, x → y → z → x. Hay 2 copias de x, 2 de y y **una sola** de z.
+2. D = 0 pide que en cada sitio entre lo mismo que sale. F = 0 pide que el orden de los pasos no importe. Como todo circuito pasa por el único z, las dos juntas solo dejan usar una copia de y.
+3. La otra copia se queda sin campos. Su carga, bariones menos leptones, no la apaga nadie, y el leptón pasa a ser un **cuarto color**: SU(4) × SU(2) × U(1), 15 + 3 + 1 = 19.
+
+La cuerda supersimétrica de la que sale M50 sí puede apagarla, con campos que el signo elimina. *Es un caso con su mecanismo, no una regla general.* Falta contar los sitios en 81 cuerdas de la versión A.
+
+**6. Las dos versiones de la ley, juntas, no dan nuestra hipercarga (R11660 a R11676).** La versión B gira solo el lado derecho y conserva supersimetría. La A pide además que nada girado empiece bajo cero. Un estado de longitud p² empieza en p²/2 − 1: cero es p² = 2, y el primer escalón por debajo es p² = 5/3, o sea −1/6.
+
+| escalones bajo cero | cuerdas construidas | menor k_Y con tres familias |
+|---|---|---|
+| 0 | 321 | **7/3** |
+| 1 | 49 804 | **5/3**, en 473 |
+
+k_Y mide cuánto pesa la hipercarga frente a la fuerza débil, y hace falta cerca de 5/3 o menos. *Listas completas por código en las 17 redes de bloques grandes; faltan dos de bloques pequeños en el caso menos estricto.* La consecuencia es práctica: **«nada bajo cero» deja de ser una condición para nuestra cuerda**. El escalón de −1/6 no trae un taquión, porque el lado derecho no baja de cero.
+
+De las 473, en 70 pesa un solo quark up a primer orden, y en 15 de ellas toda carga fraccionaria queda encerrada. La mejor es **M58**: tres familias, 5/3, 64 paridades que no dejan ninguna fuerza de más sobre la materia, y solo tres parejas de quarks d de sobra. **Lo primero que le falla es el protón:** esas tres parejas pueden deshacerlo, y en M56 no. Tampoco se ha mirado F = 0. Va detrás de M56.
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| las clases 2, 6, 29 y 30, con cargas enteras, se quedan solo con nuestras fuerzas | solo contando cargas. Sin gastar energía les quedan 2 o 3 de más, una de ellas anómala. **Apartadas** |
+| con supersimetría, la fuerza de más se apaga | la supersimetría da el campo que puede apagarla, no asegura que sea gratis. Las diez cuerdas de la versión B pasan porque se comprobó una a una |
+| la fuerza que sobra solo puede ser B − L | eso pide que los quarks lleven esa carga en total. Muón menos tau escapa, y cae solo porque las familias se mezclan |
+| una operación deja 8, 4 o 2 direcciones quietas | cierto para una; con varias también puede quedar 1 |
+| media vuelta no puede separar materia de antimateria | cierto contando el orden sobre los espinores, o con supersimetría. Media vuelta en los tres planos sí las separa |
+| con hipercarga 5/3 siempre sobra una fuerza | en nuestras listas, si la hipercarga se hace solo de fuerzas como el electromagnetismo |
+| M50 está en un mínimo de energía | solo respecto a los tamaños del toro |
+| con un escalón bajo cero, los quarks up pesados salen de dos en dos | solo en las dos redes que habíamos mirado; en otras hay 70 cuerdas con uno |
+| «nada bajo cero» deja sin top | no siempre: una cuerda de D₈³ lo tiene, con k_Y = 7/3 |
+
+**Estado.** **M56**, candidata y cuerda de trabajo, sin cambio. **M57**, en reserva. **Clases 2, 6, 29 y 30**, apartadas. **M58**, abierta, detrás de M56. **M50 con cuatro débiles juntas**, apartada. **Tres líneas**, descartadas salvo el caso abierto. **Clases 10, 14, 25, 27 y 34**, en reserva. Ninguna está viva.
+
+**En marcha, sin conclusiones.** `core-m56`: fuerzas y protón de M56 a la vez. `core-check56`: M56 con otro programa. `core-filter70`: las 70 cuerdas de un solo up pesado por las pruebas de M56.
+
+*Registro: 69 resultados nuevos (R11660 a R11676, R11700 a R11714, R11820 a R11833, R11840 a R11851 y R11860 a R11870) y notas en 24 anteriores. R11714 queda sustituida por R11851. El informe `core-triple` llama M56 a M57, y `core-direct` llama M57 a M58. Detalle técnico: secciones 465 a 470 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (segunda entrada) · La ley queda en tres pasos, cada uno con el hecho observado que usa: 26 = 2 + 24, 10 = 2 + 8 y 4 = 2 + (8 − 6). Y cambiamos de cuerda de trabajo: M56 tiene un solo quark up pesado y puede quedarse sin fuerzas de más
 
 **La idea.** En la entrada anterior había dos versiones de la ley, y a cada una le faltaba una causa. Hoy hemos buscado qué hecho medido obliga al tercer paso. Uno aguanta con cualquier cuerda de partida; otro, que parecía mejor, ha caído el mismo día. Un autor por informe, sin revisar y a primer orden, salvo donde se dice.

@@ -1,6 +1,152 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, segunda entrada): por qué que la materia no sea el espejo de la antimateria pide cuatro dimensiones
+## Lo último (30 de diciembre, tercera entrada): por qué las seis direcciones escondidas tienen que girar
+
+**En una frase.** Si una sola dirección interna de la cuerda se quedara quieta, cada partícula tendría un gemelo que gira al revés, y no lo vemos; por eso giran las seis, 8 − 6 = 2, y quedan cuatro dimensiones.
+
+### 1. La cuenta de siempre
+
+1. **24 + 2 = 26.** Hay una cuerda, con 24 maneras de vibrar.
+2. **8 + 2 = 10.** Hay electrones. Un lado de la cuerda lleva compañeros de espín y le caben 8 direcciones.
+3. **(8 − 6) + 2 = 4.** La materia no es el espejo de la antimateria.
+
+El 2 que se suma es siempre el tiempo y la dirección en que se avanza. Lo nuevo de hoy es de dónde sale el 6, y que hace falta suponer menos cosas.
+
+### 2. Cuatro signos que se multiplican
+
+Las 8 direcciones van de dos en dos: son **4 planos**. En la supercuerda, un fermión lleva un signo por cada plano, + o −, según hacia dónde gira en él.
+
+- El primer signo es el del plano de **espacio**. Es la *mano* de la partícula: + derecha, − izquierda.
+- Los otros tres son de los planos **internos**. No los vemos como giro.
+
+La supercuerda pone una regla: el producto de los cuatro tiene que ser, por ejemplo, +. Entonces:
+
+- (+)(+)(+)(+) = +. Permitido.
+- (−)(−)(+)(+) = +. Permitido.
+- (−)(+)(+)(+) = −. Prohibido.
+
+Mira las dos permitidas. De una a otra cambian **dos signos a la vez**: el del espacio y uno interno. Cambiar dos no altera el producto.
+
+### 3. El gemelo
+
+Ahora giremos los planos internos. Cada plano que gira le da a la partícula un pequeño retraso, una *fase*, que depende de su signo. La cuerda solo conserva los estados cuya fase total cuadra.
+
+1. Supongamos que el primer plano interno está **quieto**. Entonces su signo no da ninguna fase.
+2. Toma una partícula que cuadre, por ejemplo (+)(+)(+)(+).
+3. Cámbiale el signo del espacio y el de ese plano quieto: (−)(−)(+)(+).
+4. El producto no cambia. La fase tampoco, porque el plano está quieto. Las cargas tampoco, porque viven en el otro lado de la cuerda.
+5. **La segunda también existe.** Es la misma partícula con la otra mano.
+
+Cada partícula tendría así un gemelo de la mano contraria, con las mismas cargas. En nuestro mundo no pasa: el quark izquierdo siente la fuerza débil y no hay ningún quark derecho que la sienta.
+
+Si el plano **gira**, el paso 4 falla. Al cambiar su signo cambia la fase, y el gemelo con las mismas cargas se queda fuera. Tiene que fallar en los tres planos: 3 × 2 = 6 direcciones que giran. **8 − 6 = 2, y 2 + 2 = 4.**
+
+*Demostrado a mano por esta línea; hemos pedido que otro modelo lo revise.*
+
+### 4. Qué nos ahorramos
+
+Ayer pedíamos cuatro cosas para el tercer paso. Tres sobran:
+
+- que actúe **una sola** operación. El argumento vale con varias, si ninguna dirección se queda quieta para todas;
+- que la operación respete la **supersimetría**. No aparece en ningún paso;
+- que lo quieto sea **espacio**. Ahora sale solo: lo interno gira entero, y lo único quieto que queda es el espacio.
+
+Sigue puesto a mano que haya una cuerda de este tipo, que sus choques sean poco intensos, y que el giro sea de **un tercio**.
+
+¿Y las otras dimensiones? En 6 y en 10 la antipartícula tiene la misma mano que la partícula, y un antiquark izquierdo sentiría la débil. No la siente. En 8, los quarks crean un desajuste cuántico que la cuerda no puede compensar. Queda el 4.
+
+El aviso de siempre: la mano se midió en cuatro dimensiones. Hemos atado dos hechos. **No hemos explicado por qué hay cuatro.**
+
+### 5. Masa al cuadrado negativa: la bola en lo alto
+
+La otra historia de hoy va de un número con signo menos. Un campo encendido cuesta energía. Si su valor es φ y es pequeño, la energía es
+
+    energía = m² × φ²
+
+- Si **m² es positiva**, dibuja un cuenco. Con φ = 1 la energía es m²; con φ = 2, cuatro veces más. La bola vuelve al fondo, φ = 0: campo apagado.
+- Si **m² es negativa**, el cuenco se da la vuelta. Con φ = 1 la energía *baja*. La bola está en lo alto de una colina y rueda. El campo **se enciende solo**.
+
+No quiere decir que haya una partícula con masa imaginaria. Quiere decir que φ = 0 no es el sitio de reposo.
+
+El **Higgs** hace justo eso. Su m² en lo alto es negativa. Rueda, y lo frena otro término que crece más deprisa, con φ⁴. Donde se para, la fuerza débil queda apagada a distancia y las partículas tienen masa.
+
+¿Quién pone el signo? En parte, las **correcciones cuánticas**. El vacío está lleno de vibraciones. Encender un campo cambia la masa de las partículas que lo notan, y con ella la energía de esas vibraciones. Las de espín entero suman y las de espín 1/2 restan. Según quién gane, sale un cuenco o una colina.
+
+### 6. M57: la bola correcta y la equivocada
+
+**M57** es una cuerda sin supersimetría. Tiene tres familias, buena hipercarga y algunas fuerzas de más. Se apagan encendiendo 18 campos neutros:
+
+1. 15 tienen cargas que se compensan entre sí;
+2. los otros 3 cuestan energía, a menos que su m² sea negativa.
+
+Tocaba calcular esa m². Al cerrarse, la cuerda puede volver girada o sin girar, y cada caso aporta un trozo:
+
+| campo | con giro | sin giro | m² total |
+|---|---|---|---|
+| los 3 que queremos encender | +2 | −6,57 | **−4,57** |
+| campos con el color de los quarks | 0 | −5,26 | **−5,26** |
+
+La primera fila es una buena noticia: negativa, se encienden solos. La segunda lo estropea. **También los campos con color están en lo alto de una colina, y más empinada.**
+
+¿Por qué es malo, si con el Higgs es bueno? Porque un campo encendido frena a las fuerzas que lo notan:
+
+- el Higgs nota la débil. La débil se vuelve de corto alcance. Es lo que vemos;
+- un campo con color nota la fuerza fuerte. Parte de los gluones ganaría masa. Y como lleva carga eléctrica, el **fotón** también: la luz no viajaría como viaja.
+
+Así que el punto de partida de M57 no puede ser nuestro mundo. La guardamos en **reserva**, porque no hemos seguido la bola hasta el fondo: quizá en otro punto el color aguante. Además hay un segundo obstáculo, el del apartado siguiente: los 15 tampoco pueden estar todos encendidos a la vez. *Calculado por código, a la primera corrección y solo en el punto más simétrico.*
+
+### 7. ¿Hace falta entonces la supersimetría?
+
+La supersimetría empareja cada partícula de espín entero con una de espín 1/2. Mientras no se rompe, sus correcciones se cancelan, +1 − 1 = 0, y nadie empuja a los campos que deben quedarse quietos. Es cómoda. ¿Es **obligatoria**?
+
+**No lo sabemos.** Ningún argumento la obliga, y ninguna cuerda sin ella de las que hemos mirado pasa todas las pruebas. Pero en una de ellas, M50 con sus cuatro fuerzas débiles atadas, ya entendemos **por qué** falla. Tiene 84 fuerzas y hay que quedarse con 12 (8 del color, 3 de la débil y 1 de la hipercarga).
+
+Para apagar las que sobran se encienden campos. Aquí esos campos se pueden dibujar como **flechas entre tres sitios**:
+
+    x → y → z → x        con 2 copias de x, 2 de y y 1 de z
+
+1. **Primera condición: las cargas se compensan.** En cada sitio, lo que entra es igual a lo que sale, como en un cruce de calles. Con ella sola quedan exactamente nuestras 12 fuerzas.
+2. **Segunda condición: los campos no chocan entre sí.** Hay una flecha de cada clase por cada uno de los tres planos internos. Ir por el plano 1 y luego por el 2 debe dar lo mismo que al revés.
+3. **Las dos a la vez.** Todos los circuitos pasan por z, y z es uno solo: es un cuello de botella. La cuenta obliga a que todas las flechas usen la misma copia de y. La otra se queda vacía.
+
+Y una copia sin campos conserva su fuerza encendida. Es **bariones menos leptones**, contada en tercios: +1 en cada quark y −3 en cada leptón. Con ella siguen vivas seis fuerzas más, las que convierten un quark en un leptón. El color pasaría de 3 a **4 colores, con el leptón como cuarto**. ¿Cuántas fuerzas son? Con n colores hay n² − 1:
+
+    4² − 1 = 15   (con 3 colores serían 3² − 1 = 8)
+    15 + 3 de la débil + 1 = 19, no 12
+
+En nuestro mundo un electrón no siente la fuerza fuerte. Esa cuerda queda **apartada**. *Demostrado a mano por un autor, a primer orden y con interacciones de tres campos.*
+
+¿Y la supersimetría? La cuerda supersimétrica de la que sale M50 tiene más copias de y, y con ellas la fuerza sí se apaga. Al quitar la supersimetría se pierden esos campos. Es un caso, no una ley: hay otras 81 cuerdas donde falta contar los sitios.
+
+### 8. Un escalón bajo cero
+
+Buscamos una regla que elija nuestra cuerda. Una candidata era esta: *ninguna vibración girada empieza por debajo de cero*. La energía a la que empieza un estado sale de una longitud p²:
+
+    energía = p² ÷ 2 − 1
+
+- con p² = 2, la energía es 1 − 1 = 0. Justo en cero;
+- con p² = 5/3, es 5/6 − 1 = −1/6. Es el primer escalón por debajo.
+
+Hemos construido todas las cuerdas de 17 redes con el giro solo a la derecha, y hemos mirado un número, **k_Y**. Dice cuánto pesa la hipercarga frente a la fuerza débil. Si vale cerca de 5/3 o menos, las tres fuerzas pueden juntarse a energías altas. Si vale más, se juntan demasiado pronto.
+
+1. **Ningún escalón bajo cero.** 321 cuerdas. El menor k_Y con tres familias es 7/3 = 2,33. Demasiado.
+2. **Un escalón.** 49 804 cuerdas. Aparece 5/3 = 1,67, en 473 de ellas.
+
+Así que la regla no elige nuestra cuerda. Ceder un escalón no es peligroso: para que haya un *taquión*, un campo que lo desestabiliza todo, tienen que bajar de cero los dos lados de la cuerda, y el derecho no baja.
+
+La mejor de las 473 se llama **M58**. Tiene tres familias, k_Y = 5/3 y un solo quark muy pesado, como el *top*. Lo que le sobra son tres parejas de quarks de tipo *down*. Y ahí está su primer problema: intercambiando una de ellas, un protón podría deshacerse. En **M56**, nuestra cuerda de trabajo, una simetría lo prohíbe. M58 queda **abierta**, en segundo lugar. *Contado por código, un programa y un autor.*
+
+### 9. Lo que corregimos
+
+- Dijimos que cuatro clases de cuerdas con cargas enteras se quedaban solo con nuestras fuerzas. Es cierto si se paga energía. Gratis, les sobran dos o tres. **Quedan apartadas.**
+- Dijimos que la supersimetría apaga la fuerza que sobra. Da el campo que puede apagarla, pero no garantiza que encenderlo sea gratis.
+- «Media vuelta no distingue materia de antimateria» necesita un matiz. Media vuelta en los tres planos a la vez sí las distingue. Lo que no hace es conservar la supersimetría.
+- Tres líneas de Wilson no sirven en las cuerdas nacidas de M50: siempre sobra una fuerza sobre los quarks. Falta decidir un caso.
+- Con un escalón bajo cero dijimos que los quarks pesados de tipo *up* salían de dos en dos. Era así en las redes que habíamos mirado. En otras hay 70 cuerdas con uno solo.
+
+**Qué viene.** Seguimos con **M56**, la cuerda de trabajo, que sí tiene supersimetría interna: ver si las fuerzas y el protón aguantan a la vez, y repetir la cuenta con otro programa. También pasamos por sus mismas pruebas las 70 cuerdas de un solo quark pesado. Y seguimos sin una razón para el 3.
+
+## 30 de diciembre (segunda entrada): por qué que la materia no sea el espejo de la antimateria pide cuatro dimensiones
 
 **En una frase.** La ley 26 → 10 → 4 cabe ya en tres pasos, y el último se apoya en algo medido: un quark y un antiquark que giran igual no sienten las mismas fuerzas; eso solo puede pasar en cuatro dimensiones, si se aceptan las condiciones que ponemos.
 

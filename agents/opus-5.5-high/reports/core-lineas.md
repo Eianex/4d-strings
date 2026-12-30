@@ -2,6 +2,8 @@
 
 **La sospecha del encargo es falsa.** Contando las líneas no reaparecen el 2 y el 3. Hay cuerdas de D = 6 con las dos fuerzas enteras usando solo el 3, y otra usando solo el 2.
 
+> **Nota del 30 de diciembre de 2026, integración 68.** El tercer paso, 4 = 2 + (8 − 6), se mantiene con menos frases impuestas: «una operación», «una supercarga de cada clase» y «lo quieto es espacio» sobran si el hecho observado se dice en su forma fuerte, quark izquierdo frente a *antiquark izquierdo* (R11820 y R11821).
+
 # core-lineas: ¿sobrevive la deducción a las líneas de Wilson?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11780 a R11791, solo propuestas. Rama `opus-5.5-high/core-lineas`. Un autor, sin revisar, a nivel árbol. Programa: [core_lineas.py](../scripts/core_lineas.py), unos dos minutos; salida en [core_lineas.txt](../data/core_lineas.txt).

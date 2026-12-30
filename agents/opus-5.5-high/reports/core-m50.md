@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: M50 pasa de ilustración a laboratorio, pero no a candidato. Con dos líneas de Wilson da color × fuerza débil × hipercarga, tres familias y Higgs. Su hipercarga sigue siendo 17/3, y eso la aleja de nuestro universo.**
 
+> **Nota del 30 de diciembre de 2026, integración 68.** El mínimo de R11109 lo es **solo respecto a los tamaños del toro**. En el punto SU(3)³ los campos cargados sin girar ya reciben masa² negativa de la parte del toro; en el punto E₆ no está calculado (`core-m57`).
+
 # core-m50: la cuerda que sale de la ley
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11100 a R11111, solo propuestas. Rama `opus-5.5-high/core-m50`. Un autor, sin revisar. Programas: [core_m50.py](../scripts/core_m50.py) (listas, media hora) y [core_m50_energy.py](../scripts/core_m50_energy.py) (energía, dos minutos). Salidas: [core_m50.txt](../data/core_m50.txt) y [core_m50.json](../data/core_m50.json).

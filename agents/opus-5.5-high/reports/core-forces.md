@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la cuerda de trabajo de la versión B pasa de M43 a su hija 51. M43 supera la prueba de «solo nuestras fuerzas», pero hace iguales charm y top. La hija 51 supera la misma prueba, hace pesado un solo quark up y prohíbe que los pares extra de d destruyan el protón.**
 
+> **Nota del 30 de diciembre de 2026, integración 68.** Tres precisiones. En 4.3, las clases 2, 6, 29 y 30 pasan solo por cargas, no con D = 0; M54 basta para la conclusión (R11828). En 4.1, si la fuerza no es igual en las tres familias, hace falta que la suma de cargas de los quarks no sea cero, o usar las mezclas observadas: L_μ − L_τ escapa (R11826). Y la supersimetría da el escalar, no una dirección con D = 0 (R11827).
+
 # core-forces: solo nuestras fuerzas, en las cuerdas de la versión B
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. CORE-52. IDs R11720 a R11732, solo propuestas. Rama `opus-5.5-high/core-forces`. Un autor, sin revisar, a nivel árbol. Programa: [core_forces.py](../scripts/core_forces.py). Salidas: [core_forces.txt](../data/core_forces.txt) y [core_forces_51.json](../data/core_forces_51.json).

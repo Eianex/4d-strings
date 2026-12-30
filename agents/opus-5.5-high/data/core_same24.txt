@@ -1,0 +1,39 @@
+tree: at R^2 = alpha', n = w = 1: pL^2 = 4/alpha', pR = 0; q^2 = 32 pi G/alpha' = g^2 (level 1, charge 1 of an SU(2) current)
+      so g^2 k = 32 pi G/alpha', 1/sqrt(alpha') = 1.218e+18 g GeV; with the one-loop constant M_s = 5.265e+17 g GeV, ratio 0.4324
+
+measured forces, known particles only (1/alpha in DR at the string)
+  one loop: M_s 2.71e+17  1/alpha colour 48.16 weak 47.55 Y 59.71 (3/5 of it 35.83);  colour - weak +0.61;  k_Y needed 1.256 (weak) 1.240 (colour);  colour and weak cross at 9.51e+16
+  two loops: M_s 2.71e+17  1/alpha colour 48.61 weak 47.27 Y 59.35 (3/5 of it 35.61);  colour - weak +1.34;  k_Y needed 1.256 (weak) 1.221 (colour);  colour and weak cross at 3e+16
+  control, at M_Planck: g3 0.4872 g2 0.5053 gY 0.4772
+  a3 +- 0.0009: colour - weak -0.062, (3/5) Y - weak +0.000
+  mt +- 0.6: colour - weak +0.004, (3/5) Y - weak -0.015
+  mw +- 0.008: colour - weak +0.006, (3/5) Y - weak +0.043
+  MISMATCH colour - weak at the string scale: 1.34 +- 0.06;  hypercharge with 5/3: -11.65 +- 0.05
+  as string correction: Delta(weak) - Delta(colour) = -16.8, Delta(Y)/kY - Delta(weak) = -146 (typical sizes: order 1)
+  alpha_3(M_Z) that would make the mismatch zero: 0.1401, measured 0.1180 +- 0.0009 (matching of 1307.3536 linearised: rough)
+  common string shift -5 in 1/alpha: M_s 2.87e+17, colour - weak 1.37
+  common string shift +5 in 1/alpha: M_s 2.58e+17, colour - weak 1.31
+  chance that the crossing falls this near, scale equally likely per factor ten:
+    1e+03 to 1e+19 GeV: 0.12
+    1e+10 to 1e+19 GeV: 0.21
+    1e+02 to 1e+40 GeV: 0.05
+
+whole free charges at every mass (k_Y = 4 N - k2 - 4 k3 / 3), equal levels, 1.15 <= k_Y/k <= 1.35:
+  k = 8: 1.167; k = 9: 1.222; k = 10: 1.267; k = 11: 1.303; k = 12: 1.333
+
+size of one plane needed if the string alone corrects: Delta_a - Delta_b = -db ln(T U |eta(T) eta(U)|^4), U = i
+  at T = 1: 2.11 per unit of db, 0.17 in 1/alpha
+  db = 1: T = 20 for colour - weak, 146 for hypercharge (extra over T = 1)
+  db = 3: T = 8 for colour - weak, 51 for hypercharge (extra over T = 1)
+  db = 10: T = 4 for colour - weak, 18 for hypercharge (extra over T = 1)
+
+extra matter
+  one u pair at 1.4e+12 GeV joins colour, weak and gravity: M_s 2.71e+17, 1/alpha 47.3, k_Y needed 1.182
+  one d pair at 1.4e+12 GeV joins colour, weak and gravity: M_s 2.71e+17, 1/alpha 47.3, k_Y needed 1.237
+  k_Y = 5/3, pairs with whole charges above 1500 GeV, each kind at its mean mass, miss under 0.15: least number of pairs 4
+    2Q 2d : miss 0.11, 1/alpha 32.0, M_s 3.3e+17, mean masses Q 9e+06, d 3e+04
+    two loops 2Q 2d : miss 0.00, M_s 3.3e+17, 1/alpha 32.0, masses Q 2.9e+07, d 1.2e+05
+  levels (k3, k2, k_Y) = (2, 1, 13/3), three Q pairs of one mass (hep-ph/0606012 finds 653 to 823 GeV):
+    alpha_3 0.1171: mass 997 GeV, M_s 5.18e+17, k_Y needed 4.225 against 4.333
+    alpha_3 0.118: mass 959 GeV, M_s 5.19e+17, k_Y needed 4.240 against 4.333
+    alpha_3 0.1189: mass 922 GeV, M_s 5.2e+17, k_Y needed 4.256 against 4.333

@@ -4,6 +4,8 @@
 
 # core-m1scale: ¿hay una sola escala que sirva para todo en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 83.** R13289 comprobada: el vacío del punto de 37 valores no es exacto (R13308), así que el tamaño de W de R13282 no lo describe. El suelo del protón se confirma con la vara común (R13421).
+
 > **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13280 a R13289; un autor. Repetido entero al integrar, con la misma salida. **Alcance:** habla del punto de 37 valores de `core-fair1`. En los puntos P1 y P2 de `core-m1both` las fuerzas sí se juntan; el choque entre el Higgs y el protón sigue.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13280 a R13289, solo propuestas. Rama `opus-5.5-high/core-m1scale`. Un autor, sin revisar. Programa: [core_m1scale.py](../scripts/core_m1scale.py). Salidas: [core_m1scale.txt](../data/core_m1scale.txt), [core_m1scale.json](../data/core_m1scale.json). M1 = 551D40AD725A.

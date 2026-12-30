@@ -4,6 +4,8 @@
 
 # core-m62: M62 y M63 con la misma vara que M1
 
+> **Nota del 30 de diciembre de 2026, integración 83.** **CORRECCIÓN:** con seis campos el punto guardado aguanta, y con siete cae (R13440 a R13442). Las fuerzas, el protón y los neutrinos de este informe son de ese punto. M62 no va por delante de M1 (R13351, retirado). Para cuatro campos girados sí hay método (R8946).
+
 > **Nota del 30 de diciembre de 2026, integración 82.** La comparación con M61 cae: su punto no es un vacío (R13362). M62 queda candidata junto a M1, y falta la misma prueba de signos con seis campos (`core-pairtest`, en marcha).
 
 > **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13340 a R13351; un autor. No repetido al integrar. **PRECISIONES:** (1) la columna de M1 es la del punto de `core-fair1`; en P1 y P2 (`core-m1both`, cerrado minutos antes) M1 también junta las fuerzas a un factor 3 (R13400), y el protón pide de 1,9 · 10⁹ a 2,4 · 10¹⁰ GeV. (2) El segundo up ÷ top de M1 es 0,011 a 0,030; el 0,57 mezclaba dos Higgs (R13167). M62 queda a la par de M1 o por delante, no claramente delante.

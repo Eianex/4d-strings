@@ -2,6 +2,8 @@
 
 # core-cause4: ¿puede una fuerza preferir cuatro dimensiones grandes?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** R13569 queda contestada con condiciones (R13689, `core-leave`): con la intensidad sujeta a mano, la fuerza oculta de M56 empuja hacia dentro a energía cero y nunca abre una quinta dirección grande. En el punto de 28 valores sigue abierta (R13690). Van cuatro intentos de causa y ninguno la da.
+
 > **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13560 a R13569; un autor. Repetido entero, misma salida. Alcance: solo cuerdas cerradas débiles con la intensidad libre.
 
 ## Una página para el propietario

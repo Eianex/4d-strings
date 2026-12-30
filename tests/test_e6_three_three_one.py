@@ -9815,3 +9815,119 @@ def test_r13300_r13569_integration_83() -> None:
         if row:
             basis[row.bit_length()] = row
     assert (len(couples), len(basis)) == (20, 15)
+
+
+def test_r13500_r13712_integration_84():
+    """Integration 84: short sums redone here plus stored outputs of the eight reports."""
+    import cmath
+    import math
+    import pathlib
+
+    import sympy as sp
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def load(name):
+        return json.loads((data / f"{name}.json").read_text())
+
+    # core-generic: directions against equations, with the exact products of 3 and 4 fields
+    g = load("core_generic")
+    stored = g["stored points, exact 3 and 4 fields"]
+    for key, want in {
+        "m1 37": (21, 10, 11, 62, 20, 26, 16),
+        "m1 P1": (21, 10, 11, 62, 20, 26, 16),
+        "m1 P2": (21, 10, 11, 62, 20, 26, 16),
+        "m62 0": (19, 8, 11, 74, 16, 32, 26),
+    }.items():
+        x = stored[key]
+        assert tuple(x[k] for k in ("directions", "equations", "flat", "even", "eaten", "massive",
+                                    "massless")) == want
+        assert x["flat"] == x["directions"] - x["equations"]
+        assert x["even"] == x["eaten"] + x["massive"] + x["massless"]
+    assert [stored["m61 40"][k] for k in ("directions", "equations", "flat")] == [24, 5, 19]
+    against = g["equations against directions"]
+    assert all(against[f"clean {n}"]["supports"] == 6791
+               and against[f"clean {n}"]["no_one_term_equation"] == 0 for n in range(4, 8))
+    assert [against[f"case {n}"]["no_one_term_equation"] for n in range(4, 8)] == [0, 0, 5, 52]
+    assert all(g["cases that pass the count"][str(n)]["solvable"] == 0 for n in range(4, 8))
+    generic = [*g["generic place, case"].values(), *g["generic place, clean"].values()]
+    assert all(x["non_degenerate"] == 0 for x in generic)
+    assert min(x["fewest_massless_when_solvable"] for x in generic if x["solvable"]) == 5
+    assert [(g[f"complete sets {m}"]["sets"], g[f"complete sets {m}"]["both"])
+            for m in ("m1", "m62")] == [(15, 5), (83, 22)]
+    assert all(x["all nine"] == 0 for m in ("m1", "m62") for x in g[f"symmetries {m}"].values())
+    s, h = sp.symbols("s h")
+    fifth = sp.Rational(1, 5)
+    equal = [-3 * h - (s + h), s + h + 3 * fifth * s + 21 * fifth * h]
+    assert sp.solve(equal, [s, h]) == {s: 0, h: 0}
+
+    # core-held: a product of two neighbouring orders, any D > 2
+    u, a, b, d = sp.symbols("u a b D", positive=True)  # u = g^2
+    p = 2 / (d - 2)  # V = g^(4/(D-2)) (-a + b g^2) in Einstein frame
+    v = u**p * (-a + b * u)
+    star = 2 * a / (d * b)
+    assert sp.simplify(sp.diff(v, u).subs(u, star)) == 0
+    assert sp.simplify((-a + b * star) - a * (2 - d) / d) == 0  # negative for D > 2
+    flat = u**p * (1 - 2 * u + u**2)
+    assert sp.simplify(flat.subs(u, 1)) == 0 and sp.simplify(sp.diff(flat, u).subs(u, 1)) == 0
+
+    # core-weakest: right vacuum -1/2 + (sum of angles)/2; the step 2 cost is 1/16
+    def right(*angles):
+        return -Fr(1, 2) + sum(angles, Fr(0)) / 2
+
+    assert right(Fr(1, 8), Fr(2, 8), Fr(3, 8)) == -2 * Fr(1, 16)
+    assert right(Fr(1, 6), Fr(1, 6), Fr(2, 6)) == -Fr(1, 6)
+
+    # core-review5: the turn exists iff the odd core fixes no vector, inside the hypotheses only
+    r5 = load("core_review5")
+    assert all((x["turns"] > 0) == (x["core_fixed"] == 0) for x in r5["groups"].values())
+    assert r5["outside"]["Z10"]["core_fixed"] == 0 and r5["outside"]["Z10"]["turns"] == 0
+    assert [r5["count"][k] for k in ("even", "even_with_turn", "twice_odd")] == [160, 42, 46]
+
+    # core-leave: no winding, and the hidden force gains on colour most at the closed point
+    assert [2 * t - 2 * casimir for t, casimir in ((1, 6), (4, 3))] == [-10, 2]
+    det = math.prod(2 - 2 * math.cos(2 * math.pi * k / 6) for k in (1, 1, 2))
+    assert abs(det - 3) < 1e-12
+
+    def eta(t):
+        q = cmath.exp(2j * math.pi * t)
+        return cmath.exp(2j * math.pi * t / 24) * math.prod(1 - q**n for n in range(1, 80))
+
+    def size(t):
+        return 3 * t.imag**2 * abs(eta(t) * eta(3 * t)) ** 4
+
+    closed = complex(-0.5, 1 / (2 * math.sqrt(3)))
+    assert abs(-math.log(size(closed)) - 2.067039) < 1e-5
+    assert all(size(closed) > size(complex(x / 20, 0.15 + y / 20)) - 1e-12
+               for x in range(-10, 11) for y in range(40))
+
+    # core-sameturn: the colour-weak shift closes only with the weak sign odd
+    c = [Fr(x, 6) for x in (2, 2, -4, 3, -3)]
+    y = [Fr(x, 6) for x in (-2, -2, -2, 3, 3)]
+    assert 6 * sum(x * x for x in c) == 7
+    assert 6 * (sum(x * x for x in c) - Fr(1 + 1 + 4, 36)) == 6
+    assert 6 * sum((m_ + n) ** 2 for m_, n in zip(c, y, strict=True)) - 1 == 11
+    for k3 in range(1, 7):
+        for k2 in range(1, 7):
+            assert ((4 * k3 + 3 * k2 - 1) % 2 == 0) == (k2 % 2 == 1)
+    assert Fr(4 + 3, 6) % 1 == Fr(1, 6)
+
+    # core-m1ten: with 131 off no equation keeps a single product
+    ten = load("core_m1ten")
+    point = ten["points"]["131.0 off, to 12 fields"]
+    assert "131.0" not in point["names"] and all(len(e) > 1 for e in point["equations"].values())
+    draws = ten["masses, forces (four draws, lists to 11 values)"]["131.0 off"]["draws"]
+    assert all(min(x["leptons"]) < 1e-9 and min(x["d"]) < 2e4 for x in draws)
+
+    # core-m1sheet: heavy pairs, three forces, proton floor
+    sheet = load("core_m1sheet")
+    for key, floor in {"P1": (8.3e9, 8.7e9), "P2": (1.5e10, 1.6e10)}.items():
+        x = sheet[key]
+        assert len(x["draws"]) == 8
+        for draw in x["draws"]:
+            assert sum(len(draw[k]) for k in ("Q", "d", "e", "L", "8", "W")) == 18
+            assert 1e12 < min(draw["d"]) < 5e12
+            assert all(len(draw[k]) == 3 and min(draw[k]) > 0 for k in ("up", "down", "leptons"))
+        assert all(f["3"][1] < 0.5 < f["1"][0] for f in x["forces"].values())
+        floors = [w["uude"]["floor, GeV"] for w in x["proton"]["draws"]]
+        assert (min(floors), max(floors)) == floor and floor[0] > 1.5e8

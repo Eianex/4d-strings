@@ -1,0 +1,1340 @@
+{
+ "stored points, exact 3 and 4 fields": {
+  "m1 37": {
+   "on": 37,
+   "F": 1.544e-17,
+   "directions": 21,
+   "equations": 10,
+   "flat": 11,
+   "even": 62,
+   "eaten": 20,
+   "massive": 26,
+   "massless": 16
+  },
+  "m1 P1": {
+   "on": 37,
+   "F": 3.496e-18,
+   "directions": 21,
+   "equations": 10,
+   "flat": 11,
+   "even": 62,
+   "eaten": 20,
+   "massive": 26,
+   "massless": 16
+  },
+  "m1 P2": {
+   "on": 37,
+   "F": 2.638e-18,
+   "directions": 21,
+   "equations": 10,
+   "flat": 11,
+   "even": 62,
+   "eaten": 20,
+   "massive": 26,
+   "massless": 16
+  },
+  "m62 0": {
+   "on": 33,
+   "F": 1.552e-17,
+   "directions": 19,
+   "equations": 8,
+   "flat": 11,
+   "even": 74,
+   "eaten": 16,
+   "massive": 32,
+   "massless": 26
+  },
+  "m62 1": {
+   "on": 33,
+   "F": 2.502e-17,
+   "directions": 19,
+   "equations": 8,
+   "flat": 11,
+   "even": 74,
+   "eaten": 16,
+   "massive": 32,
+   "massless": 26
+  },
+  "m62 2": {
+   "on": 33,
+   "F": 1.552e-17,
+   "directions": 19,
+   "equations": 8,
+   "flat": 11,
+   "even": 74,
+   "eaten": 16,
+   "massive": 32,
+   "massless": 26
+  },
+  "m62 3": {
+   "on": 33,
+   "F": 1.388e-17,
+   "directions": 19,
+   "equations": 8,
+   "flat": 11,
+   "even": 74,
+   "eaten": 16,
+   "massive": 32,
+   "massless": 26
+  },
+  "m61 40": {
+   "on": 40,
+   "F": 2.126e-17,
+   "directions": 24,
+   "equations": 5,
+   "flat": 19,
+   "equations by fields (core-m61)": {
+    "3": 4,
+    "4": 5,
+    "5": 22,
+    "6": 36,
+    "7": 44,
+    "8": 58
+   }
+  }
+ },
+ "equations against directions": {
+  "case 4": {
+   "supports": 1636,
+   "equations_enough": 58,
+   "all_forces_broken": 43,
+   "D_zero": 43,
+   "every_mass": 43,
+   "no_one_term_equation": 0
+  },
+  "case 5": {
+   "supports": 1636,
+   "equations_enough": 149,
+   "all_forces_broken": 78,
+   "D_zero": 78,
+   "every_mass": 78,
+   "no_one_term_equation": 0
+  },
+  "case 6": {
+   "supports": 1636,
+   "equations_enough": 363,
+   "all_forces_broken": 267,
+   "D_zero": 267,
+   "every_mass": 267,
+   "no_one_term_equation": 5
+  },
+  "case 7": {
+   "supports": 1636,
+   "equations_enough": 525,
+   "all_forces_broken": 411,
+   "D_zero": 411,
+   "every_mass": 411,
+   "no_one_term_equation": 52
+  },
+  "clean 4": {
+   "supports": 6791,
+   "equations_enough": 1,
+   "all_forces_broken": 0,
+   "D_zero": 0,
+   "every_mass": 0,
+   "no_one_term_equation": 0
+  },
+  "clean 5": {
+   "supports": 6791,
+   "equations_enough": 1,
+   "all_forces_broken": 0,
+   "D_zero": 0,
+   "every_mass": 0,
+   "no_one_term_equation": 0
+  },
+  "clean 6": {
+   "supports": 6791,
+   "equations_enough": 97,
+   "all_forces_broken": 58,
+   "D_zero": 54,
+   "every_mass": 54,
+   "no_one_term_equation": 0
+  },
+  "clean 7": {
+   "supports": 6791,
+   "equations_enough": 221,
+   "all_forces_broken": 166,
+   "D_zero": 145,
+   "every_mass": 145,
+   "no_one_term_equation": 0
+  }
+ },
+ "lists": [
+  1636,
+  6791
+ ],
+ "cases that pass the count": {
+  "4": {
+   "pass_the_count": 0,
+   "solvable": 0,
+   "fewest_massless": null
+  },
+  "5": {
+   "pass_the_count": 0,
+   "solvable": 0,
+   "fewest_massless": null
+  },
+  "6": {
+   "pass_the_count": 5,
+   "solvable": 0,
+   "fewest_massless": 9
+  },
+  "7": {
+   "pass_the_count": 52,
+   "solvable": 0,
+   "fewest_massless": 3
+  },
+  "directions W never sees: cases": {
+   "0": 1597,
+   "3": 9,
+   "4": 22,
+   "5": 8
+  }
+ },
+ "generic place, case": {
+  "4": {
+   "supports": 1636,
+   "solvable": 0,
+   "non_degenerate": 0,
+   "fewest_massless_when_solvable": null
+  },
+  "5": {
+   "supports": 1636,
+   "solvable": 42,
+   "non_degenerate": 0,
+   "fewest_massless_when_solvable": 13
+  },
+  "6": {
+   "supports": 1636,
+   "solvable": 193,
+   "non_degenerate": 0,
+   "fewest_massless_when_solvable": 6
+  },
+  "7": {
+   "supports": 1636,
+   "solvable": 208,
+   "non_degenerate": 0,
+   "fewest_massless_when_solvable": 5
+  }
+ },
+ "generic place, clean": {
+  "7": {
+   "supports": 6791,
+   "solvable": 2290,
+   "non_degenerate": 0,
+   "fewest_massless_when_solvable": 5
+  }
+ },
+ "complete sets m1": {
+  "sets": 15,
+  "all_forces_broken": 9,
+  "non_degenerate": 7,
+  "both": 5,
+  "passing": [
+   {
+    "even": 58,
+    "massive": 38,
+    "from_order": 8,
+    "cases": 29,
+    "D_zero": true,
+    "least_largest_value": 0.092
+   },
+   {
+    "even": 62,
+    "massive": 46,
+    "from_order": 8,
+    "cases": 198,
+    "D_zero": true,
+    "least_largest_value": 0.083
+   },
+   {
+    "even": 75,
+    "massive": 59,
+    "from_order": 7,
+    "cases": 447,
+    "D_zero": true,
+    "least_largest_value": 0.08
+   },
+   {
+    "even": 66,
+    "massive": 50,
+    "from_order": 7,
+    "cases": 70,
+    "D_zero": true,
+    "least_largest_value": 0.071
+   },
+   {
+    "even": 75,
+    "massive": 59,
+    "from_order": 7,
+    "cases": 418,
+    "D_zero": true,
+    "least_largest_value": 0.08
+   }
+  ],
+  "massless_at_5_and_6": [
+   [
+    58,
+    [
+     false,
+     32
+    ],
+    [
+     false,
+     28
+    ]
+   ],
+   [
+    62,
+    [
+     false,
+     40
+    ],
+    [
+     false,
+     32
+    ]
+   ],
+   [
+    75,
+    [
+     false,
+     14
+    ],
+    [
+     false,
+     1
+    ]
+   ],
+   [
+    66,
+    [
+     false,
+     30
+    ],
+    [
+     false,
+     1
+    ]
+   ],
+   [
+    75,
+    [
+     false,
+     14
+    ],
+    [
+     false,
+     1
+    ]
+   ]
+  ]
+ },
+ "symmetries m1": {
+  "order 2, W charge 0": {
+   "extra pairs": 9444,
+   "one H without partner": 756,
+   "all H have partner": 7620,
+   "up 3": 196,
+   "up 3, down 3": 0,
+   "all nine": 0
+  },
+  "order 3, W charge 0": {
+   "extra pairs": 628155,
+   "one H without partner": 175752,
+   "all H have partner": 406521,
+   "up 3": 37026,
+   "up 3, down 3": 5940,
+   "all nine": 0
+  },
+  "order 3, W charge 1": {
+   "extra pairs": 207765,
+   "one H without partner": 67041,
+   "all H have partner": 93267,
+   "up 3": 15183,
+   "up 3, down 3": 1449,
+   "all nine": 0
+  }
+ },
+ "zeros on complete sets m1": {
+  "follow_62_8_1": [
+   {
+    "seed": 1,
+    "F": 9.199e-15,
+    "D": 1.042e-15,
+    "values": [
+     0.0253,
+     0.362,
+     1.187
+    ],
+    "massive": 46,
+    "lightest": 0.1222,
+    "W": 0.3587,
+    "size_by_order": [
+     1.628,
+     1.241,
+     1.235,
+     2.451,
+     2.662,
+     2.964,
+     127.0
+    ],
+    "push": 133.3,
+    "shift": 850.2,
+    "followed": 1.0,
+    "factor": [
+     41.38,
+     1.694
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.754e-15,
+    "D": 6.742e-16,
+    "values": [
+     0.07334,
+     0.3004,
+     0.7342
+    ],
+    "massive": 46,
+    "lightest": 0.1913,
+    "W": 0.08668,
+    "size_by_order": [
+     0.3702,
+     0.3119,
+     0.1789,
+     0.6168,
+     1.145,
+     1.092,
+     3.006
+    ],
+    "push": 3.276,
+    "shift": 12.92,
+    "followed": 1.0,
+    "factor": [
+     5.467,
+     1.407
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.808e-15,
+    "D": 3.816e-16,
+    "values": [
+     0.03195,
+     0.3089,
+     0.881
+    ],
+    "massive": 46,
+    "lightest": 0.08464,
+    "W": 0.1226,
+    "size_by_order": [
+     0.4994,
+     0.3518,
+     0.117,
+     0.7049,
+     0.5212,
+     0.6445,
+     6.261
+    ],
+    "push": 6.182,
+    "shift": 121.7,
+    "followed": 1.0,
+    "factor": [
+     4.083,
+     1.473
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.327e-15,
+    "D": 1.646e-16,
+    "values": [
+     0.02913,
+     0.2853,
+     0.7258
+    ],
+    "massive": 46,
+    "lightest": 0.05075,
+    "W": 0.03828,
+    "size_by_order": [
+     0.5089,
+     0.1939,
+     0.2317,
+     0.4327,
+     0.3253,
+     0.5095,
+     0.9079
+    ],
+    "push": 0.9382,
+    "shift": 26.82,
+    "followed": 1.0,
+    "factor": [
+     7.826,
+     1.365
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 4.052e-13,
+    "D": 4.329e-16,
+    "values": [
+     0.04325,
+     0.3403,
+     0.7447
+    ],
+    "massive": 46,
+    "lightest": 0.1627,
+    "W": 0.3024,
+    "size_by_order": [
+     0.612,
+     0.2943,
+     0.2447,
+     0.6083,
+     0.6959,
+     0.7853,
+     2.399
+    ],
+    "push": 1.678,
+    "shift": 17.85,
+    "followed": 1.0,
+    "factor": [
+     4.224,
+     1.358
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 2.626e-15,
+    "D": 5.594e-16,
+    "values": [
+     0.02713,
+     0.3129,
+     0.7449
+    ],
+    "massive": 46,
+    "lightest": 0.1442,
+    "W": 0.3682,
+    "size_by_order": [
+     0.5021,
+     0.2937,
+     0.1111,
+     0.5097,
+     0.6721,
+     0.8239,
+     4.404
+    ],
+    "push": 4.266,
+    "shift": 122.1,
+    "followed": 1.0,
+    "factor": [
+     9.033,
+     1.412
+    ]
+   }
+  ],
+  "follow_75_7_1": [
+   {
+    "seed": 1,
+    "F": 1.863e-14,
+    "D": 7.69e-15,
+    "values": [
+     0.02125,
+     0.4081,
+     1.434
+    ],
+    "massive": 59,
+    "lightest": 0.1679,
+    "W": 0.7549,
+    "size_by_order": [
+     1.569,
+     1.479,
+     2.713,
+     5.915,
+     6.271,
+     635.0
+    ],
+    "push": 398.0,
+    "shift": 1746.0,
+    "followed": 0.5081,
+    "factor": null
+   }
+  ]
+ },
+ "complete sets m62": {
+  "sets": 83,
+  "all_forces_broken": 75,
+  "non_degenerate": 30,
+  "both": 22,
+  "passing": [
+   {
+    "even": 62,
+    "massive": 46,
+    "from_order": 8,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.159
+   },
+   {
+    "even": 62,
+    "massive": 46,
+    "from_order": 8,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.159
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 78,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.138
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.138
+   },
+   {
+    "even": 62,
+    "massive": 46,
+    "from_order": 8,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.159
+   },
+   {
+    "even": 62,
+    "massive": 46,
+    "from_order": 8,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.159
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.142
+   },
+   {
+    "even": 86,
+    "massive": 66,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.13
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.138
+   },
+   {
+    "even": 74,
+    "massive": 58,
+    "from_order": 7,
+    "cases": null,
+    "D_zero": true,
+    "least_largest_value": 0.138
+   }
+  ],
+  "massless_at_5_and_6": [
+   [
+    62,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     40
+    ]
+   ],
+   [
+    62,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     40
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     6
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     33
+    ],
+    [
+     false,
+     7
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     6
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     33
+    ],
+    [
+     false,
+     7
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     52
+    ],
+    [
+     false,
+     3
+    ]
+   ],
+   [
+    78,
+    [
+     false,
+     52
+    ],
+    [
+     false,
+     42
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     52
+    ],
+    [
+     false,
+     3
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     18
+    ],
+    [
+     false,
+     1
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     18
+    ],
+    [
+     false,
+     1
+    ]
+   ],
+   [
+    62,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     40
+    ]
+   ],
+   [
+    62,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     40
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     6
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     33
+    ],
+    [
+     false,
+     7
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     42
+    ],
+    [
+     false,
+     6
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     33
+    ],
+    [
+     false,
+     7
+    ]
+   ],
+   [
+    86,
+    [
+     false,
+     60
+    ],
+    [
+     false,
+     12
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     52
+    ],
+    [
+     false,
+     3
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     52
+    ],
+    [
+     false,
+     3
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     18
+    ],
+    [
+     false,
+     1
+    ]
+   ],
+   [
+    74,
+    [
+     false,
+     18
+    ],
+    [
+     false,
+     1
+    ]
+   ]
+  ]
+ },
+ "symmetries m62": {
+  "order 2, W charge 0": {
+   "extra pairs": 8390,
+   "one H without partner": 1212,
+   "all H have partner": 6304,
+   "up 3": 276,
+   "up 3, down 3": 0,
+   "all nine": 0
+  },
+  "order 3, W charge 0": {
+   "extra pairs": 809871,
+   "one H without partner": 254502,
+   "all H have partner": 384951,
+   "up 3": 46110,
+   "up 3, down 3": 5412,
+   "all nine": 0
+  },
+  "order 3, W charge 1": {
+   "extra pairs": 778998,
+   "one H without partner": 252933,
+   "all H have partner": 361947,
+   "up 3": 51426,
+   "up 3, down 3": 6810,
+   "all nine": 0
+  }
+ },
+ "zeros on complete sets m62": {
+  "follow_62_8_1": [
+   {
+    "seed": 1,
+    "F": 9.282e-14,
+    "D": 1.908e-15,
+    "values": [
+     0.01063,
+     0.4554,
+     1.409
+    ],
+    "massive": 46,
+    "lightest": 0.1359,
+    "W": 1.418,
+    "size_by_order": [
+     3.177,
+     0.07421,
+     0.7582,
+     2.152,
+     2.444,
+     4.597,
+     594.5
+    ],
+    "push": 784.4,
+    "shift": 3318.0,
+    "followed": 1.0,
+    "factor": [
+     31.95,
+     1.686
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 7.605e-13,
+    "D": 7.112e-15,
+    "values": [
+     0.005211,
+     0.5877,
+     2.022
+    ],
+    "massive": 46,
+    "lightest": 2.041,
+    "W": 12.4,
+    "size_by_order": [
+     16.33,
+     0.01121,
+     56.49,
+     35.48,
+     77.89,
+     83.78,
+     13980.0
+    ],
+    "push": 4495.0,
+    "shift": 5163.0,
+    "followed": 1.0,
+    "factor": [
+     13.92,
+     1.944
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 2.092e-13,
+    "D": 9.923e-16,
+    "values": [
+     0.02212,
+     0.4403,
+     1.229
+    ],
+    "massive": 46,
+    "lightest": 0.2582,
+    "W": 0.8402,
+    "size_by_order": [
+     2.632,
+     1.225,
+     1.848,
+     1.851,
+     2.876,
+     4.415,
+     193.1
+    ],
+    "push": 225.5,
+    "shift": 210.1,
+    "followed": 1.0,
+    "factor": [
+     21.61,
+     1.874
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 7.772e-14,
+    "D": 1.173e-15,
+    "values": [
+     0.06186,
+     0.3037,
+     0.8371
+    ],
+    "massive": 46,
+    "lightest": 0.1227,
+    "W": 0.06332,
+    "size_by_order": [
+     0.7487,
+     0.05583,
+     0.7227,
+     0.6662,
+     0.7654,
+     1.281,
+     11.72
+    ],
+    "push": 7.751,
+    "shift": 49.5,
+    "followed": 1.0,
+    "factor": [
+     15.13,
+     1.442
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.291e-13,
+    "D": 4.354e-15,
+    "values": [
+     0.00673,
+     0.3589,
+     2.309
+    ],
+    "massive": 46,
+    "lightest": 0.124,
+    "W": 3.164,
+    "size_by_order": [
+     8.076,
+     0.1371,
+     1.244,
+     5.992,
+     9.456,
+     13.14,
+     38160.0
+    ],
+    "push": 47180.0,
+    "shift": 59340.0,
+    "followed": 1.0,
+    "factor": [
+     33.49,
+     2.08
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.302e-12,
+    "D": 4.122e-15,
+    "values": [
+     0.02101,
+     0.5613,
+     2.357
+    ],
+    "massive": 46,
+    "lightest": 0.1627,
+    "W": 1.38,
+    "size_by_order": [
+     4.75,
+     4.905,
+     3.953,
+     11.49,
+     17.08,
+     21.27,
+     4092.0
+    ],
+    "push": 5327.0,
+    "shift": 1328.0,
+    "followed": 1.0,
+    "factor": [
+     27.49,
+     2.816
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.784e-14,
+    "D": 1.048e-15,
+    "values": [
+     0.001383,
+     0.4915,
+     1.069
+    ],
+    "massive": 46,
+    "lightest": 1.075,
+    "W": 1.072,
+    "size_by_order": [
+     1.462,
+     0.4662,
+     3.741,
+     1.587,
+     9.244,
+     10.25,
+     276.8
+    ],
+    "push": 144.3,
+    "shift": 883.8,
+    "followed": 1.0,
+    "factor": [
+     47.57,
+     1.741
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 3.819e-11,
+    "D": 7.473e-15,
+    "values": [
+     0.00142,
+     0.6979,
+     3.292
+    ],
+    "massive": 46,
+    "lightest": 0.06219,
+    "W": 1.721,
+    "size_by_order": [
+     20.97,
+     0.04771,
+     5.82,
+     16.99,
+     14.72,
+     27.64,
+     35610.0
+    ],
+    "push": 158000.0,
+    "shift": 19760.0,
+    "followed": 1.0,
+    "factor": [
+     57.32,
+     3.546
+    ]
+   }
+  ],
+  "follow_stored_7_1": [
+   {
+    "seed": 1,
+    "F": 4.329e-15,
+    "D": 1.561e-16,
+    "values": [
+     0.03607,
+     0.2896,
+     0.6992
+    ],
+    "massive": 58,
+    "lightest": 0.05643,
+    "W": 0.07494,
+    "size_by_order": [
+     0.2879,
+     0.4194,
+     0.2726,
+     0.4221,
+     0.4821,
+     1.915
+    ],
+    "push": 1.876,
+    "shift": 22.46,
+    "followed": 1.0,
+    "factor": [
+     7.053,
+     1.513
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 3.807e-14,
+    "D": 1.894e-15,
+    "values": [
+     0.02418,
+     0.4462,
+     1.376
+    ],
+    "massive": 58,
+    "lightest": 0.2802,
+    "W": 1.021,
+    "size_by_order": [
+     3.679,
+     1.852,
+     3.044,
+     3.337,
+     6.736,
+     329.2
+    ],
+    "push": 174.5,
+    "shift": 526.4,
+    "followed": 1.0,
+    "factor": [
+     9.637,
+     1.655
+    ]
+   },
+   {
+    "seed": 1,
+    "F": 1.383e-15,
+    "D": 7.216e-16,
+    "values": [
+     0.02086,
+     0.3105,
+     1.039
+    ],
+    "massive": 58,
+    "lightest": 0.0564,
+    "W": 0.2025,
+    "size_by_order": [
+     0.3547,
+     0.1172,
+     0.3027,
+     0.3431,
+     0.4785,
+     2.555
+    ],
+    "push": 3.225,
+    "shift": 21.82,
+    "followed": 1.0,
+    "factor": [
+     17.69,
+     1.388
+    ]
+   }
+  ]
+ }
+}

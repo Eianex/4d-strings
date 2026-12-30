@@ -4,7 +4,89 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimonovena entrada) · Dónde está la ley: el 26 y el 10 se deducen, el 4 lo eligen dos hechos, y ninguno de los cuatro intentos de causa sirve. Además, por qué se nos caen los equilibrios
+
+**1. La ley, hoy (R13640 a R13645).** La frase no cambia. Lo que queda más claro es de qué clase es cada paso.
+
+| paso | cuenta | qué es |
+|---|---|---|
+| 1 | 24 + 2 = 26 | se deduce |
+| 2 | 8 + 2 = 10 | se deduce |
+| 3 | 8 − 6 = 2, y 2 + 2 = 4 | una cuenta: *por qué se cierran seis* no tiene causa |
+
+El 4 está **seleccionado** por dos hechos observados que no dependen uno de otro: la mano de la fuerza débil, y un protón ligero cuyo peso no viene de sus quarks. Cada uno lleva sus condiciones. *Elegir no es explicar.*
+
+Hemos probado cuatro causas, y ninguna vale para nuestras cuerdas:
+
+| intento | por qué no |
+|---|---|
+| una fuerza que abre cuatro (entrada anterior) | la intensidad se escurre antes |
+| átomos ligeros (entrada anterior) | en 2 y 3 también caben cuerpos ligeros |
+| solo en 4 se sujeta la intensidad (R13580 a R13591) | hay mundos sujetos con 3 y con 7 dimensiones |
+| cuerdas enrolladas (R13680 a R13683) | en las nuestras no queda nada enrollado tras el giro |
+
+Todas chocan con lo mismo: la supercuerda plana de 10 dimensiones es cerrada, débil y dura. Una regla hecha solo con esas palabras no puede dar 4. *Argumento a mano sobre hechos conocidos.* La única clase de causa sin cerrar del todo es una historia del universo distinta de las miradas.
+
+**2. Lo que aprendimos por el camino.**
+
+- **Dos fuerzas ocultas solo se frenan siendo débiles en 4 dimensiones (R13582).** En 5 o más se apagan; en 3 van con la misma potencia. Da un techo, «4 como mucho», con el mundo plano y las supercompañeras conservadas hasta esa escala. Harían falta dos fuerzas ocultas: M56 tiene una, y M1, M61 y M62, ninguna.
+- **El criterio de Astra para el giro de un sexto se sostiene (su R8397; revisión nuestra, R13600 y R13601).** Vale con sus hipótesis: imagen derecha en SU(3), orden par y red de rango seis. Si se quita una, hay contraejemplo.
+- **Los dos sextos no están obligados a ser uno (R13700 a R13712).** El de la carga del quark y el del giro interno se pueden atar, y es bonito: 7 − 1 = 6 cierra solo con ese giro. Pero quedan cargas sueltas de 1/6, y no hay leptones ni Higgs.
+- **Para el 4 no hace falta ningún sexto (R13641).** El giro (1, 2, 5)/8 da 4 dimensiones y materia de una sola mano.
+- **La fuerza oculta de M56 cierra la quinta dirección (R13685 a R13690).** O la abre un poco, nunca hasta un tamaño grande, y siempre con la intensidad sujeta a mano.
+
+**3. Por qué caen los equilibrios (R13500 a R13511).** Hay más direcciones que ecuaciones. Con x · y = 0,1 y nada más, x queda libre, y el siguiente empujón se la lleva.
+
+| punto | direcciones | ecuaciones | sin fijar |
+|---|---:|---:|---:|
+| M1 (también P1 y P2) | 21 | 10 | **11** |
+| M62 | 19 | 8 | **11** |
+| M61 | 24 | 5 | **19** |
+
+Ninguno de los 1636 casos ni de los 6791 conjuntos guardados de M1 cumple la regla. Encendiendo todos los campos neutros permitidos sí se cumple en la forma: 5 conjuntos de 15 en M1 y 22 de 83 en M62. Pero los valores salen grandes, y el orden siguiente mueve alguno entre 4 y 57 veces.
+
+**Lo que pelea es el Higgs ligero, no las 12 fuerzas.** Lo aligerábamos a mano con las direcciones sin fijar. Ninguna simetría de orden 2 o 3 de M1 o M62 lo protege y deja a la vez las nueve masas. *Calculado con código; no cubre órdenes mayores.*
+
+**4. M1: apagar uno de los diez campos (R13620 a R13629).**
+
+| se apaga | qué pasa |
+|---|---|
+| 3, 48 o 59 | las fuerzas ocultas no se equilibran |
+| 35.1, 56, 115 o 118 | queda otro empujón solo |
+| 131 | aguanta 12 campos; el electrón queda sin masa y una pareja d baja a 10³–10⁴ GeV |
+| 123 | aguanta 10 campos, con las nueve masas; las fuerzas fallan por 0,5 a 1,1, y faltan dos números de once campos |
+| 60 | protegido a todo orden, pero se borran masas de familias |
+
+*Lo que protege el equilibrio es lo que borra las masas.* No hay un campo que lo arregle todo.
+
+**5. M1: la hoja de P1 y P2, rehecha (R13660 a R13669).**
+
+| | P1 | P2 | hace falta |
+|---|---|---|---|
+| fuerzas y parejas de más | 12; todas pesan | 12; todas pesan | eso |
+| error de las fuerzas, margen 3 | 0,1 a 0,4 | 0 a 0,04 | menos de 0,5 |
+| error sin margen | 1,2 a 1,9 | 0,8 a 1,5 | menos de 0,5 |
+| mínimo que pide el protón, GeV | 8,5 · 10⁹ | 1,6 · 10¹⁰ | menos de 1,5 · 10⁸ |
+
+Una sola pareja d, de unos 10¹² GeV, estropea las fuerzas y el protón. Harían falta unos 10¹⁶, y con estos 37 campos no se ve cómo. Si las supercompañeras no mezclan familias, el mínimo bajaría a 2–4 · 10⁸ y rozaría el techo del Higgs. *Eso es una conjetura, sin calcular el lazo.*
+
+**Decisión, provisional: M1 sigue primera, y detrás M56, M62 y M61.** Ninguna tiene las fuerzas, el Higgs y el protón en un punto resuelto. **Medidas reproducidas: ninguna.**
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| 8 − 6 = 2 es la causa del 4 | es la cuenta |
+| el giro de 1/6 hace falta para nuestra materia | describe algunas cuerdas; hay otras sin él |
+| el quark paga 1/6 al nacer, y es el 1/6 de su carga | lo paga su compañero sin espín, y es otro 1/6 |
+| con 123 o 131 apagado siempre queda otro término en M1 | el producto de diez es el único, y se puede anular |
+| las direcciones libres sirven para ajustar masas | son por donde el punto se pierde |
+
+**Qué viene.** `core-onehiggs`, en marcha: releer las trece cuerdas guardadas en las que una simetría deja un solo Higgs ligero por una razón. En marcha también `core-small60`. Sin conclusiones todavía.
+
 ## 30 de diciembre de 2026 (decimoctava entrada) · Corrección: los átomos ligeros no eligen el 4; lo elige el protón, que es ligero sin que sus quarks lo sean. Y el equilibrio de M62 cae: M1 vuelve a ir delante
+
+> **Precisión, 30 de diciembre, decimonovena entrada.** El mínimo que pide el protón en P1 y P2 de M1, con los puntos resueltos a ocho campos, es de 8,3 · 10⁹ a 1,6 · 10¹⁰ GeV (R13665). Y apagar uno de los diez campos no lo arregla todo (R13620 a R13627).
 
 **1. Lo primero, la corrección (R13460, R13463, R13526 a R13528, R13548).** La entrada anterior decía: fuerza débil en la cuerda y átomos ligeros dan 4 dimensiones. **Lo retiramos.** La mitad se mantiene: con 5 o más no hay átomos ligeros. La otra mitad es falsa. Con 2 y 3 dimensiones también puede haber cuerpos ligeros, si las piezas lo son. Habíamos mirado dos piezas que se atraen y nada más; con cargas muy ligeras, el vacío responde y tapa la fuerza.
 
@@ -265,6 +347,8 @@ En total, 2 puestas a mano, 5 observadas y 8 deducidas; la tabla junta tres en u
 El color y la fuerza débil nacen iguales en M1, y los separa una fase de un tercio. Y hay algo que M56 no tiene: un quark, el Q ligero, cuyo compañero sin espín usa la vibración de 1/6. **Ninguna de las dos dice por qué D = 4**: en ambas se eligieron a mano las seis direcciones, los tres planos y las tres familias.
 
 **4. El paso donde nace una partícula no dice cuánto pesa (R13160 a R13169).** Era bonito pensar que sí. En M1 dos quarks Q pagan el mismo 1/6; uno es ligero y el otro pesa 3 · 10¹⁷ GeV. Los separa una carga oculta, no el paso. **Vía cerrada.** Queda algo útil, exacto en todo M1: solo uno de los tres quarks up puede tener masa directa, así que hay **como mucho un up muy pesado**. Cuánto más ligeros son los otros, los pasos no lo dicen.
+
+> **Corrección, 30 de diciembre, decimonovena entrada.** Quien paga el 1/6 es el compañero sin espín del quark, no el quark. Y ese 1/6 no es el de su carga (R13711).
 
 **5. Qué tumbaría la ley (R13180 a R13191 y R13220 a R13227).** En una cuerda cerrada que interactúa poco, la gravedad y las demás fuerzas viven en el mismo sitio, y toda copia pesada del gravitón trae una del gluon y otra del fotón. De ahí la frase: **si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras, ni siquiera una que solo note la gravedad. Encontrarla tumbaría la ley; no encontrarla no confirma nada.** Hay laboratorios buscándola: una dirección circular tendría hoy menos de 30 milésimas de milímetro de radio. También la tumbaría ver una vibración de la cuerda en un acelerador, porque tendría que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV, si no aparecen fuerzas nuevas por el camino. Son prohibiciones: no ver nada no la confirma, y **ninguna prueba en la práctica el camino 26 → 10 → 4**. *A mano; la prueba de la gravedad la ha revisado un lector hostil de esta misma línea, que no es una revisión de fuera.*
 
@@ -1814,6 +1898,8 @@ Un autor por informe, a primer orden (nivel árbol), sin revisión externa. Al i
 | cuatro de paso 1 y cuatro de 1/5 | 4 × (1 + 1/5) ÷ 24 = 1/5 | 6 | tiene un taquión, es inestable |
 | dos de cada paso: 1, 1/2, 1/3 y 1/6 | 2 × (1 + 1/2 + 1/3 + 1/6) ÷ 24 = 1/6 | 4 | estable a primer orden, con materia de una sola mano |
 
+> **Corrección, 30 de diciembre, decimonovena entrada.** Es una de las listas posibles, no la única. El giro (1, 2, 5)/8 da 4 dimensiones y materia de una sola mano sin ningún sexto (R13641).
+
 El orden 5 cae además por un hecho observado: en seis dimensiones la materia no puede distinguirse de su antimateria de la misma mano. **Lo impuesto:** la supercuerda en un lado, los dos bloques E₈, una sola operación que no gira el toro en el lado de las cargas, y las dos condiciones. M30 y M51 no las cumplen, y eso no es un defecto suyo. Las cuatro dimensiones se leen en el giro del otro lado; la cuenta no las deduce.
 
 En la cuerda que gira con la hipercarga la regla vale para **toda** su materia: sus 612 estados netos están un solo cuanto por encima del suelo de su clase (R11230). Le faltan las tres familias. Las cuerdas con tres familias que hemos mirado, M30 y M51, pierden la regla. *(Corregido en la decimosexta entrada: cuántos estados la cumplen depende de la cuerda madre desde la que se escriba.)*
@@ -2091,6 +2177,8 @@ Así que D = 4 queda **atado** a un hecho medido. No está deducido de la consis
 3. **Se añade la de orden 3.** El vacío es −1/6. Queda SU(6) × **SU(3)** × SU(2): aparece el color.
 
 Ese elemento es exp(2πiY), con Y la hipercarga conocida. El campo que siente los dos primos es el doblete de quarks, y por eso su hipercarga es 1/6. La cuerda tiene vacío −1/6 en los dos lados, 692 campos, ninguna anomalía y ningún taquión. *Las fuerzas, exactas; el espectro, calculado con un programa.* Los números 1/8 + 2/9 + 35/72 = 5/6 los hemos rehecho a mano.
+
+> **Corrección, 30 de diciembre, decimonovena entrada.** El 1/6 de la hipercarga del quark y el 1/6 del giro interno no están obligados a ser la misma operación (R13711). Aquí coinciden en una clase de cuerdas.
 
 **5. Lo que falla, sin adornos.**
 

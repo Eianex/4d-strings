@@ -4,6 +4,8 @@
 
 # core-m1open: ¿se abre M1 a seis dimensiones?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12920 a R12929; un autor. Responde a R12611.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12920 a R12929, solo propuestas. Rama `opus-5.5-high/core-m1open`. Un autor, sin revisar, nivel árbol y supersimetría exacta. Cierra la pregunta R12611 de `core-open`. Programa: [core_m1open.py](../scripts/core_m1open.py), cuatro órdenes, menos de 30 segundos en total; salida en [core_m1open.txt](../data/core_m1open.txt).
 
 ## 1. Una página para el propietario

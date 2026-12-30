@@ -2,6 +2,8 @@
 
 # core-honest: ¿qué cuerda junta las fuerzas sin repartir las masas a la carta?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12860 a R12867; un autor. Un test aparte repite, desde las parejas guardadas, los repartos de M43, M56 y M60.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12860 a R12867, solo propuestas. Rama `opus-5.5-high/core-honest`. Un autor, sin revisar. Un lazo, sin correcciones de la cuerda. No se resuelve ningún vacío ni se ajusta ninguna masa. Programa: [core_honest.py](../scripts/core_honest.py). Salidas: [core_honest.txt](../data/core_honest.txt) y [core_honest.json](../data/core_honest.json).
 
 ## 1. Una página para el propietario

@@ -4,6 +4,8 @@
 
 # core-hold: ¿se queda alguna cuerda nuestra en cuatro dimensiones por sí misma?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** La pregunta sobre M1 (R12611) está respondida: su trío, él solo, abre D = 6 (R12920 a R12929). En el punto de 35 valores no está demostrado.
+
 > **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN** (`core-point51`): los puntos de M51 conservan 13 fuerzas, no 12; sobra una B − L (R12563). P no está sujeto (R12562). `origin6_other_models.m1` ya está arreglado (R12568). «Sigue impuesto» en R12491 queda reescrito por R12680.
 
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12480 a R12491. Las seis órdenes repetidas al integrar dan la misma salida, y los 131 campos neutros de M1 salen otra vez con código aparte, en la prueba. **CORRECCIÓN:** «M1 se abre a D = 6» es probable, no demostrado: M1 gira también la izquierda (R12611).

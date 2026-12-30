@@ -4,6 +4,8 @@
 
 # core-baryon60: ¿puede M60 romper su fuerza de número bariónico?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12720 a R12731; un autor.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12720 a R12731, solo propuestas. Rama `opus-5.5-high/core-baryon60`. Un autor, sin revisar, nivel árbol y con supersimetría. Programa: [core_baryon60.py](../scripts/core_baryon60.py). Salidas: [core_baryon60.txt](../data/core_baryon60.txt) y [core_baryon60.json](../data/core_baryon60.json).
 
 ## 1. Una página para el propietario

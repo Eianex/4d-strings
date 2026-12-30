@@ -1,6 +1,127 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, duodécima entrada): por qué ocho dimensiones no valen, contado con los dedos
+## Lo último (30 de diciembre, decimotercera entrada): por qué hacer trampa con las masas siempre sale bien
+
+**En una frase.** Creíamos que en varias de nuestras cuerdas las tres fuerzas se juntaban. Hemos repetido la prueba sin dejar que las masas valgan lo que nos convenga. En sus puntos de trabajo, no pasa ninguna de las tres que más miramos.
+
+### 1. Qué se tiene que juntar
+
+Hay tres fuerzas en la materia: la del color, la débil y la de la *hipercarga*, de la que sale parte de la electricidad. Cada una tiene una intensidad, α. Es más cómodo usar **1/α**, uno dividido por la intensidad: cuanto mayor es el número, más débil es la fuerza.
+
+Esos números cambian con la energía. Los medimos en el laboratorio y calculamos cuánto valdrían a la energía de la cuerda:
+
+| fuerza | 1/α a la energía de la cuerda |
+|---|---|
+| hipercarga (con su escala) | 26,2 |
+| débil | 29,8 |
+| color | 31,2 |
+
+En una cuerda como las nuestras las tres nacen de un mismo número. Tendrían que ser iguales y no lo son: sobran 29,8 − 26,2 = **3,6** en la débil y 31,2 − 26,2 = **5,0** en el color.
+
+*Para llegar a estos números suponemos que cada partícula tiene una supercompañera pesada. No se ha visto ninguna.*
+
+### 2. Una partícula de más empuja la aguja
+
+Todas nuestras cuerdas traen parejas de partículas que no conocemos. Si existen, cambian el recorrido. Una pareja de quarks d de más, por ejemplo, baja el número del color en 0,37 por **cada factor diez** que pesa menos que la cuerda:
+
+| la pareja pesa | la cuenta | el color baja |
+|---|---|---|
+| 10 veces menos | 1 × 0,37 | 0,37 |
+| 100 veces menos | 2 × 0,37 | 0,74 |
+| 1000 veces menos | 3 × 0,37 | 1,11 |
+
+Un cero más, otros 0,37. *Sigue tú:* con 10 000 veces menos baja 1,48.
+
+¿De dónde sale el 0,37? Es el logaritmo de 10, 2,30, dividido por 2π, 6,28. El logaritmo aparece porque cada tramo de energía diez veces mayor cuenta igual que el anterior.
+
+Cada pareja empuja solo las fuerzas que siente. Una con color empuja el color. Una con carga débil, la débil. Una que solo tiene carga eléctrica empuja la hipercarga y deja quietas las otras dos.
+
+### 3. Por qué con masas libres siempre sale
+
+M56, nuestra cuerda de trabajo, tiene **41** parejas de más. Si puedo elegir la masa de cada una, tengo 41 mandos para mover 3 agujas. Claro que las junto.
+
+La prueba de que eso no vale nada es bonita. Repetimos la cuenta inventándonos otra fuerza del color. La real vale 0,118. Con las masas libres encajaba 0,118, y también 0,12, y 0,3, y 0,58. *Un examen que aprueba cualquier respuesta no es un examen.*
+
+### 4. La regla honesta
+
+Las masas no son mandos sueltos. En la cuerda hay unos pocos campos encendidos, como el Higgs, y ellos dan la masa a todas las parejas a la vez. Así que:
+
+1. se elige un punto, es decir, cuánto vale cada campo encendido;
+2. se estima la masa de cada pareja **en ese punto**;
+3. solo se deja un margen, porque la estimación es tosca: hasta 3 o 10 veces más o menos;
+4. se mira si las tres fuerzas se juntan con un error de 0,5 como mucho.
+
+| cuerda | error con sus masas y un margen de 10 | ¿pasa? |
+|---|---|---|
+| M1 | 1,4 a 1,7 | no |
+| M56 | 3,1 a 3,3 | no |
+| M60 | 7,3 a 7,6 | no |
+
+M56 se ha intentado arreglar moviendo sus campos, y lo mejor encontrado se queda en 3,5 con un margen algo más estricto.
+
+*Calculado con código. Falta una corrección propia de la cuerda que no sabemos calcular en estos puntos, y podría mover el resultado. Decimos que sus masas no hacen el trabajo, no que esas cuerdas sean imposibles.*
+
+Hay una excepción que conviene contar. M1 tiene otros dos puntos, más antiguos, donde las fuerzas sí se juntaban con las masas que salían. Pero allí fallan el Higgs, el quark up y los neutrinos. Arreglar una cosa ha estropeado siempre otra.
+
+### 5. Por qué M56 empuja al revés
+
+Una idea que parecía buena: buscar cuerdas que empujen las tres fuerzas por igual. Probemos a bajar 2 a cada una:
+
+> 26,2 − 2 = 24,2 · 29,8 − 2 = 27,8 · 31,2 − 2 = 29,2
+
+Las diferencias siguen siendo 3,6 y 5,0. Empujar por igual no arregla nada. Hace falta empujar **mucho el color, bastante la débil y poco la hipercarga**.
+
+| empuje total de las parejas de más | hipercarga | débil | color |
+|---|---|---|---|
+| lo que hace falta | poco | más | lo que más |
+| M1 | 4,4 | 5,0 | **6,5** |
+| M56 | 11,2 | 12 | **4** |
+
+M1 empuja en el orden correcto. En M56 el color es el que menos se mueve, justo el que más debería.
+
+### 6. ¿Cuánto habría que forzar las masas?
+
+Se puede calcular a mano. En M56 el color tiene que bajar unos 6,7 (algo más de 5,0, porque las otras dos también bajan). Sus 4 parejas con color lo bajan 4 × 0,37 = 1,47 por cada factor diez.
+
+> 6,7 ÷ 1,47 = 4,6 factores de diez, unas 36 000 veces.
+
+En M60 hay 9 parejas con color y hace falta bajar 6,2:
+
+> 9 × 0,37 = 3,3 · 6,2 ÷ 3,3 = 1,9 factores de diez, unas 75 veces.
+
+El programa da 31 000 y 73. **Cuantas más parejas con color, menos hay que forzar.** Hicimos la cuenta con 15 cuerdas: M51 pide un factor 3,8, M1 un factor 5,4, y M56 es la penúltima. *Es lo mínimo que haría falta, no lo que cada cuerda da.*
+
+### 7. Dos buenas noticias
+
+**M56 no se cae por sus medias cargas.** Tiene partículas con la mitad de la carga del electrón. No las vemos, así que deben pesar mucho, y a cuatro parejas no les encontrábamos la masa. Ya aparece: viene de multiplicar 9 campos encendidos en dos de ellas, y 12 en las otras dos. La más ligera pesaría unos 500 000 millones de veces lo que un protón. *Hemos comprobado que el término no es cero por ningún motivo conocido; su valor exacto no está calculado.*
+
+**M60 puede quitarse una fuerza de encima.** Traía una fuerza que siente cuántos quarks hay, y no vemos nada parecido. Se apaga encendiendo dos campos a la vez, uno con carga +1 y otro con −1:
+
+> +1 − 1 = 0, y el equilibrio se mantiene.
+
+De paso aprendimos un truco. Un producto que mataba al protón era en realidad cero. Medía el volumen de una caja hecha con tres flechas, y las tres eran la misma. *Una caja sin ancho ni fondo no tiene volumen.*
+
+### 8. M1 también puede crecer
+
+M1 era la única de nuestras cuerdas que quizá se quedaba en cuatro dimensiones ella sola. Tampoco: si tres de sus campos crecen juntos, dos direcciones escondidas se hacen grandes. Había una cuenta que podía desmentirlo. En seis dimensiones la gravedad solo funciona si al restar las fuerzas de la materia salen 244:
+
+> 160 + 128 − 44 = **244**.
+
+Sale. *Demostrado a primer orden y para esos tres campos solos.* La ley dice que nuestro quark y las cuatro dimensiones van juntos. No dice qué impide que las otras seis crezcan, y ese sigue siendo el hueco.
+
+### 9. Empate a tres
+
+| | lo mejor | lo que falla |
+|---|---|---|
+| **M56** | da masa a todas las familias | las fuerzas; el charm, demasiado pesado; medias cargas sueltas |
+| **M1** | justo nuestras 12 fuerzas, cargas enteras, Higgs ligero por simetría | up, down, electrón y muon sin masa; las fuerzas, por menos |
+| **M60** | un solo giro, charm ligero | las fuerzas, por mucho; el tau y el muon; los neutrinos |
+
+M56 sigue delante porque es la única con masa para todas las familias, pero está más débil que ayer. Si cae, la siguiente es M1.
+
+**Qué viene.** Dos cuentas en marcha, todavía sin respuesta. Una calcula cuánto pesan en M1 dos partículas que podrían arreglar sus fuerzas: una con color y otra con carga débil. La otra juzga a M1 con las mismas reglas que a M56. **La ley, 26 → 10 → 4, no cambia con nada de esto.**
+
+## 30 de diciembre (duodécima entrada): por qué ocho dimensiones no valen, contado con los dedos
 
 **En una frase.** Hemos rehecho desde cero la cuenta que descarta las ocho dimensiones, y aguanta. De paso hemos visto que nuestra frase de la ley se callaba dos cosas, y que el 3 de los tres colores no sale de ella.
 

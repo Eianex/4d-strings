@@ -2,6 +2,8 @@
 
 # core-zeros56: ¿son cero los productos largos de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12840 a R12848; un autor.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12840 a R12848, solo propuestas. Rama `opus-5.5-high/core-zeros56`. Un autor, sin revisar, nivel árbol y con supersimetría. Programa: [core_zeros56.py](../scripts/core_zeros56.py). Salida: [core_zeros56.txt](../data/core_zeros56.txt).
 
 ## 1. Una página para el propietario

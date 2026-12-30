@@ -41,7 +41,7 @@
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14520 a R14531, solo propuestas. Programa: [core_local.py](../scripts/core_local.py), menos de un segundo. Salida: [core_local.txt](../data/core_local.txt).
+Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R14520 a R14529, solo propuestas. Programa: [core_local.py](../scripts/core_local.py), menos de un segundo. Salida: [core_local.txt](../data/core_local.txt).
 
 ## 1. Primero: qué hacen los libros
 

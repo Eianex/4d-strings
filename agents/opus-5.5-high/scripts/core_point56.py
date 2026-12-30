@@ -8,6 +8,8 @@ texture    exact one-value matrices of bottom and tau for any mixture of the Hig
 list       every up, down and lepton term with up to four values: allowed, and not zero (writes yuk4.json in CORE_TMP; needed by the programmes)
 seta       the 27 values of core-m56: masses of the three families for the three choices of the light Higgs
 joint X    the integer programme X of JOBS (D = 0, F to six fields, only our forces, orders of the extra pairs, charm, muon against strange)
+sizes ms x  the same programme with the three forces at m_S = ms and 1/alpha = x and the sizes of the values
+point X    D = 0 of the whole hidden group and F to four fields with exact coefficients on the set X (stored = the 27 values of core-m56)
 Run: PYTHONPATH=../../../src:. CORE_DATA=<folder with the stored data> CORE_TMP=<scratch> python core_point56.py <command>
 """
 import itertools
@@ -417,6 +419,87 @@ def joint(*names):
             f.write(json.dumps(r) + "\n")
 
 
+def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="3000", need="cs"):
+    """charm, muon against strange, D = 0, F to six fields (true terms) and the three forces at m_S in ONE programme that also chooses the sizes"""
+    from core_m56 import Joint, string
+    from guarded_build_window import partner
+    C, *_, o = base()
+    M, r = string(51)
+    J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=0, deg=4, top=int(top), light=partner(M, int(h)), mu=False)
+    assert (J.odd == o).all()
+    W, t0, done = J.W, time.time(), set()
+    J.ub[J.e] = float(err)
+    for ms_ in ([charm(int(h))] if "c" in need else []) + ([split()] if "s" in need else []):
+        ms_ = [m for m in ms_ if set(m) <= set(W.C)]
+        W.add({J.mono(m): 1 for m in ms_}, 1, np.inf)
+    F = {k: [(m, n) for m, n in l if set(m) <= set(W.C)] for k, l in fterms().items()}
+    rng = np.random.default_rng(0)
+    while time.time() - t0 < float(tmax):
+        z = J.solve(float(limit), {J.e: 0.})
+        if z.x is None:
+            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "none, proved" if z.status == 2 else "open", z.message, round(time.time() - t0), "s", flush=True)
+            return
+        X = {W.C[j]: float(z.x[W.n + j]) for j in range(W.n) if z.x[j] > .5}
+        cut, k = [], W.directions(sorted(X))
+        if len(k):
+            v = rng.normal(size=len(k)) @ k
+            W.add({W.at[f]: 1 for f in W.C if abs(M.P[f] @ v) > 1e-6}, 1, np.inf)
+            cut.append("force")
+        for f, l in F.items():
+            a = [(m, n) for m, n in l if set(m) <= set(X)]
+            n0 = min((n for _, n in a), default=0)
+            b = [m for m, n in a if n == n0]
+            if len(b) == 1:
+                d = Counter({J.mono(m): 1 for m, n in l if n <= n0 and m != b[0]})
+                d[J.mono(b[0])] -= 1
+                W.add(d, 0, np.inf)
+                cut.append((C.c(f), n0))
+        print("  values", len(X), "miss", round(z.x[J.e], 2), "cuts", cut, round(time.time() - t0), "s", flush=True)
+        if not cut:
+            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "set", len(X), {C.c(k): round(v, 3) for k, v in X.items()}, flush=True)
+            with open(TMP / "sizes.jsonl", "a") as g:
+                g.write(json.dumps({"ms": ms, "x": x, "h": h, "need": need, "top": top, "err": err, "X": X}) + "\n")
+            return
+    print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "open: time", flush=True)
+
+
+def point(which="stored", floor="0.05", seeds="8"):
+    """D = 0 of the whole hidden group and F = 0 to four fields with the exact coefficients on a set of values (stored: the 27 of core-m56; joint: the last set of `joint joint`), values lowered or raised from the chosen sizes as little as possible"""
+    from core_charm56 import ETA, Exact, Point
+    from scipy.optimize import least_squares
+    C, *_, o = base()
+    if which == "stored":
+        X = {int(k): v for k, v in stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["X"].items()}
+    else:
+        X = next({int(k): max(v, float(floor)) for k, v in r["X"].items()} for r in map(json.loads, reversed((TMP / "joint.jsonl").read_text().splitlines())) if r["job"] == which and "X" in r)
+    on, E = sorted(X), [int(i) for i in C.free if not o[i]]
+    p = Point(C, Exact(C.M), o, on, E, E)
+    print("set", which, "values", len(on), "| rank of D", len(p.H), "| F equations with terms, exact coefficients / 2 pi:")
+    for x in E:
+        t = [(m, p.W(x, *m) * ETA**(len(m) - 2)) for ms in p.T.coupled((x,), top=3).values() for m in ms]
+        if t:
+            print("   F of", C.c(x), [([C.c(i) for i in m], np.round(abs(c) / 2 / np.pi, 4).item(), f"phase {np.degrees(np.angle(c)):.0f}") for m, c in t])
+    out = []
+    for s in range(int(seeds)):
+        r = np.random.default_rng(s)
+        a = np.sqrt([X[i] for i in on]) * np.exp(2j * np.pi * r.random(len(on)))
+        L = np.log([X[i] for i in on])
+        f = lambda v, w: np.r_[p.res(v), w * (np.log(np.maximum(v[:p.k]**2 + v[p.k:]**2, 1e-12)) - L)]
+        v = np.r_[a.real, a.imag]
+        for w in (.3, .1, .03, .01, 1e-3, 1e-4):
+            v = least_squares(f, v, args=(w,), max_nfev=300).x
+        v = least_squares(p.res, v, xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=2000).x
+        x = v[:p.k]**2 + v[p.k:]**2
+        z = np.zeros(len(C.M.P), complex)
+        z[on] = v[:p.k] + 1j * v[p.k:]
+        D = max(np.abs(C.G.U @ (C.M.P.T @ abs(z)**2) + C.G.U @ C.G.anom / 12).max(), max(abs(z.conj() @ m @ z) for m in C.G.E.values()))
+        out.append({"violation": float(np.abs(p.res(v)).max()), "D of the whole group": float(D), "forces left": int(C.G.left(z)[0]), "least X": float(x.min()), "largest change of log X": float(np.abs(np.log(x) - L).max()), "X": {str(i): float(q) for i, q in zip(on, x, strict=True)}})
+        print("   seed", s, {k: v for k, v in out[-1].items() if k != "X"}, flush=True)
+    b = min((q for q in out if q["violation"] < 1e-11), key=lambda q: q["largest change of log X"], default=None)
+    print("closest solution", b and {C.c(int(k)): (round(X[int(k)], 3), round(v, 3)) for k, v in b["X"].items()})
+    (TMP / f"point_{which}.json").write_text(json.dumps(out))
+
+
 if __name__ == "__main__":
     warnings.filterwarnings("ignore")
-    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint}[sys.argv[1]](*sys.argv[2:])
+    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint, "sizes": sizes, "point": point}[sys.argv[1]](*sys.argv[2:])

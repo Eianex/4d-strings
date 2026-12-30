@@ -1,0 +1,70 @@
+== hand
+weight of a pair in 5/3 / a3 - 1 / aY: {'d': 1.0, 'triplet of half charge': 1.5, 'Higgs or L': -1.0, 'single of charge 1/2': -0.5, 'doublet of half charges': 0.0} | in 1 / a3 - 1 / a2: {'d': 1, 'triplet of half charge': 1, 'Higgs or L': -1, 'single of charge 1/2': 0, 'doublet of half charges': -1}
+m_S 1e+07, 1/alpha 14: needed, in powers of ten of mass: 25.1 (with a miss of 0.5: 21.5); in 1/a3 - 1/a2: 4.5
+m_S 1e+07, 1/alpha 20: needed, in powers of ten of mass: 23.9 (with a miss of 0.5: 20.3); in 1/a3 - 1/a2: 4.2
+m_S 1e+07, 1/alpha 26: needed, in powers of ten of mass: 23.0 (with a miss of 0.5: 19.4); in 1/a3 - 1/a2: 4.0
+m_S 1e+08, 1/alpha 14: needed, in powers of ten of mass: 25.0 (with a miss of 0.5: 21.3); in 1/a3 - 1/a2: 4.3
+m_S 1e+08, 1/alpha 20: needed, in powers of ten of mass: 23.7 (with a miss of 0.5: 20.1); in 1/a3 - 1/a2: 4.0
+m_S 1e+08, 1/alpha 26: needed, in powers of ten of mass: 22.8 (with a miss of 0.5: 19.2); in 1/a3 - 1/a2: 3.8
+m_S 1e+09, 1/alpha 14: needed, in powers of ten of mass: 24.8 (with a miss of 0.5: 21.2); in 1/a3 - 1/a2: 4.2
+m_S 1e+09, 1/alpha 20: needed, in powers of ten of mass: 23.6 (with a miss of 0.5: 19.9); in 1/a3 - 1/a2: 3.9
+m_S 1e+09, 1/alpha 26: needed, in powers of ten of mass: 22.7 (with a miss of 0.5: 19.0); in 1/a3 - 1/a2: 3.6
+m_S 1e+11, 1/alpha 14: needed, in powers of ten of mass: 24.5 (with a miss of 0.5: 20.8); in 1/a3 - 1/a2: 3.8
+m_S 1e+11, 1/alpha 20: needed, in powers of ten of mass: 23.2 (with a miss of 0.5: 19.6); in 1/a3 - 1/a2: 3.5
+m_S 1e+11, 1/alpha 26: needed, in powers of ten of mass: 22.3 (with a miss of 0.5: 18.7); in 1/a3 - 1/a2: 3.3
+28-value point, powers of ten below the string scale: {'d': 1.9, 'triplet of half charge': 1.8, 'Higgs or L': 5.0, 'single of charge 1/2': 31.5, 'doublet of half charges': 17.2} | sum with the weights -16.1, so the miss is at least 5.37
+== stored point with margins
+stored point, m_S 1e+07: 3 above and 10 below: (4.13, 23.5)
+stored point, m_S 1e+08: 3 above and 10 below: (3.95, 24.5)
+stored point, m_S 1e+09: 3 above and 10 below: (4.03, 25.5)
+== fixed
+m_S 100000000.0 | the 28 values, terms to 9
+   66 starts, least miss by 1/alpha {23.0: 4.08, 24.0: 3.53, 25.0: 3.58, 26.0: 4.59}
+m_S 100000000.0 | all 50 fields, sizes down to 1e-5, terms to 6
+   52 starts, least miss by 1/alpha {23.0: 4.9, 24.0: 3.88, 25.0: 3.12, 26.0: 3.53}
+m_S 100000000.0 | 49 fields, 46 off, sizes down to 1e-5, terms to 7
+   43 starts, least miss by 1/alpha {23.0: 3.4, 24.0: 2.61, 25.0: 2.54, 26.0: 3.12}
+== draws 1e8 70
+sets 37 | (least miss, 1/alpha, values, is 46 on): (3.63, 23, 18, False), (5.02, 23, 20, False), (5.43, 23, 20, True), (6.6, 23, 19, False), (7.58, 23, 19, False), (8.62, 23, 21, True)
+== search (limit 150 to 420 s a window)
+RESULT {'1/alpha': [8.5, 11.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 3, 'X': None}
+RESULT {'1/alpha': [12.5, 15.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 3, 'X': None}
+RESULT {'1/alpha': [15.5, 18.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 45, 'X': None}
+RESULT {'1/alpha': [18.5, 21.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 71, 'X': None}
+RESULT {'1/alpha': [25.5, 28.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 4, 'X': None}
+RESULT {'1/alpha': [28.5, 31.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 6, 'X': None}
+RESULT {'1/alpha': [12.5, 15.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 6, 'X': None}
+RESULT {'1/alpha': [15.5, 18.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 4, 'X': None}
+RESULT {'1/alpha': [18.5, 21.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 54, 'X': None}
+RESULT {'1/alpha': [25.5, 28.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 11, 'X': None}
+RESULT {'1/alpha': [12.5, 15.5], 'm_S': '1e7', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 34, 'X': None}
+RESULT {'1/alpha': [15.5, 18.5], 'm_S': '1e7', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 23, 'X': None}
+RESULT {'1/alpha': [25.5, 28.5], 'm_S': '1e7', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 3, 'X': None}
+RESULT {'1/alpha': [11.5, 12.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 3, 'X': None}
+RESULT {'1/alpha': [21.5, 22.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 243, 'X': None}
+RESULT {'1/alpha': [24.5, 25.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 11, 'X': None}
+RESULT {'1/alpha': [22.5, 23.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 243, 'X': None}
+RESULT {'1/alpha': [23.5, 24.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 187, 'X': None}
+RESULT {'1/alpha': [9.5, 12.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 3, 'X': None}
+RESULT {'1/alpha': [21.5, 22.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 60, 'X': None}
+RESULT {'1/alpha': [24.5, 25.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 21, 'X': None}
+RESULT {'1/alpha': [22.5, 23.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 122, 'X': None}
+RESULT {'1/alpha': [23.5, 24.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 153, 'X': None}
+RESULT {'1/alpha': [23.5, 24.0], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 422, 'X': None}
+RESULT {'1/alpha': [24.0, 24.5], 'm_S': '1e9', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 423, 'X': None}
+RESULT {'1/alpha': [21.5, 22.0], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'none', 'conditions': 110, 's': 126, 'X': None}
+RESULT {'1/alpha': [23.0, 23.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 422, 'X': None}
+RESULT {'1/alpha': [22.0, 22.5], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 422, 'X': None}
+RESULT {'1/alpha': [22.5, 23.0], 'm_S': '1e8', 'miss allowed': '.5', 'F terms to': 4, 'up': '3', 'down': '10', 'floors': '1', 'answer': 'open', 'conditions': 110, 's': 423, 'X': None}
+== m60
+(3,1) 1.0 [('value', 13, 680000000000.0), ('value', 14, 12000000000000.0), ('value', 2, 2e+17)] 3 s
+(3,1) -2.0 [('value', 2, 1.9e+17), ('value', 2, 1.9e+17), ('value', 2, 2e+17), ('value', 2, 2e+17), ('value', 2, 2e+17), ('value', 2, 2e+17)] 15 s
+(1,2) 0.0 [('E', 15, 1400000000000.0), ('E', 15, 1400000000000.0), ('E', 15, 6700000000000.0), ('E', 15, 6700000000000.0), ('E', 15, 6900000000000.0), ('E', 15, 6900000000000.0), ('value', 12, 17000000000000.0), ('value', 12, 17000000000000.0), ('value', 12, 17000000000000.0), ('value', 12, 17000000000000.0), ('value', 12, 75000000000000.0), ('value', 12, 75000000000000.0), ('value', 12, 75000000000000.0), ('value', 12, 75000000000000.0), ('value', 16, 63000000000.0), ('value', 16, 63000000000.0), ('value', 16, 87000000000.0), ('value', 16, 87000000000.0)] 30 s
+(1,2) 3.0 [('value', 2, 3.7e+16), ('value', 2, 3.7e+16), ('value', 2, 4000000000000000.0), ('value', 2, 4100000000000000.0), ('value', 2, 9300000000000000.0), ('value', 8, 270000000000000.0)] 44 s
+(1,1) 3.0 [('E', 0, 5.4e+17), ('E', 0, 5.4e+17), ('E', 0, 5.4e+17), ('E', 0, 5.4e+17), ('E', 1, 2.3e+17), ('E', 1, 2.3e+17), ('value', 1, 2.7e+17), ('value', 1, 3.5e+16), ('value', 1, 3.9e+17), ('value', 1, 3.9e+17), ('value', 1, 3.9e+17), ('value', 1, 5.6e+16), ('value', 14, 1000000000000.0), ('value', 2, 1.1e+17), ('value', 2, 1.3e+16), ('value', 2, 1.4e+16), ('value', 2, 1.8e+17), ('value', 2, 1.9e+17), ('value', 2, 1.9e+17), ('value', 2, 2.3e+16), ('value', 2, 2.6e+16), ('value', 2, 2e+17), ('value', 2, 2e+17), ('value', 2, 2e+17), ('value', 2, 2e+17), ('value', 2, 3.8e+16), ('value', 2, 4.7e+16), ('value', 2, 4e+16), ('value', 2, 5.1e+16), ('value', 2, 7.3e+16), ('value', 5, 600000000000000.0), ('value', 6, 1600000000000000.0), ('value', 9, 5100000000000.0)] 509 s
+== forces60
+M60 at Azc, m_S 1e+08: (miss, 1/alpha) {'own': (10.86, 16.0), '3 above, 10 below': (8.22, 15.5), 'the same, singles set aside': (8.22, 15.5), 'free down to m_S': (0.0, 4.0)}
+M60 at Azc, m_S 1e+09: (miss, 1/alpha) {'own': (10.38, 17.0), '3 above, 10 below': (7.75, 16.5), 'the same, singles set aside': (7.75, 16.5), 'free down to m_S': (0.0, 4.0)}
+M60 at Azc, m_S 1e+10: (miss, 1/alpha) {'own': (9.88, 18.0), '3 above, 10 below': (7.26, 17.5), 'the same, singles set aside': (7.26, 17.5), 'free down to m_S': (0.0, 7.5)}
+M60 at Azc, m_S 1e+11: (miss, 1/alpha) {'own': (9.1, 19.0), '3 above, 10 below': (6.62, 18.5), 'the same, singles set aside': (6.62, 18.5), 'free down to m_S': (0.0, 11.5)}
+M60 at Azc, m_S 1e+12: (miss, 1/alpha) {'own': (8.4, 20.5), '3 above, 10 below': (6.27, 20.0), 'the same, singles set aside': (6.27, 20.0), 'free down to m_S': (0.25, 15.5)}

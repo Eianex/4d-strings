@@ -662,3 +662,13 @@
 ~leytrescolores|leyfamiliaentera|el 1/6 es 1/2 entre tres colores
 ~leytrespartes|leynocrecen|los tamaños siguen sin sujetar
 ~tercioambos|wmenos|salen de esa lista de 38
+~pruebahonesta|m56|falla con sus propias masas
+~pruebahonesta|m60|falla con sus propias masas
+~pruebahonesta|x551D40|la que menos falla de las tres
+~pruebahonesta|x551lev|un punto antiguo que sí las junta
+~filtroreparto|m51|la que menos reparto pide
+~filtroreparto|x551D40|la única que empuja en el orden correcto
+~filtroreparto|m56|la penúltima de quince
+~m1fuerzas|x551D40|su octete y su triplete
+~m1abre|leynocrecen|tampoco M1 se sujeta sola
+~m56medias|m60barion|la regla que anulaba los productos de M60

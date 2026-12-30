@@ -9043,3 +9043,167 @@ def test_r12760_r12807_stored_data_of_integration_77() -> None:
     assert len(re.findall(r"^   \d+ \w .*must sit at fixed points: \['", zero, re.M)) == 9
     counts = [int(x) for x in re.findall(r"light family member.*: (\d+)$", zero, re.M)]
     assert counts == [14, 15, 9] and sum(counts) == 38
+
+
+def test_r12580_r12947_stored_data_of_integration_78() -> None:
+    """Integration 78: forces with own masses, long products, M60 and M1."""
+    import math
+    import re
+    from pathlib import Path
+
+    import numpy as np
+    from scipy.optimize import linprog
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    # one pair: twice the sum over components of (Y^2, weak^2, colour^2)
+    third, half = Fr(1, 3), Fr(1, 2)
+    push = {
+        "d": (2 * 3 * third**2, 0, 1),
+        "(3,1)_1/6": (2 * 3 * Fr(1, 6) ** 2, 0, 1),
+        "(1,2)_0": (0, 1, 0),
+        "(1,1)_1/2": (2 * half**2, 0, 0),
+        "H": (2 * 2 * half**2, 1, 0),
+        "Q": (2 * 6 * Fr(1, 6) ** 2, 3, 2),
+        "u": (2 * 3 * (2 * third) ** 2, 0, 1),
+        "e": (2, 0, 0),
+    }
+    # R12580: weight in 5/3 / a3 - 1 / aY; R12581: the 28-value point of M56
+    weight = {k: Fr(5, 3) * c - y for k, (y, _, c) in push.items()}
+    kinds = ("d", "(3,1)_1/6", "(1,2)_0", "(1,1)_1/2", "H")
+    assert [weight[k] for k in kinds] == [1, Fr(3, 2), 0, -half, -1]
+    tens = (1.9, 1.8, 17.2, 31.5, 5.0)
+    assert abs(sum(float(weight[k]) * x for k, x in zip(kinds, tens, strict=True)) + 16.1) < 0.1
+    # R12861: a whole family pushes 4, 4, 4 per level at 5/3
+    family = [sum(push[k][i] for k in ("Q", "u", "d", "H", "e")) for i in range(3)]
+    assert [family[0] / Fr(5, 3), *family[1:]] == [4, 4, 4]
+
+    f56 = (data / "core_forces56.txt").read_text()
+    shape = r"RESULT \{'1/alpha': \[(\S+), (\S+)\], 'm_S': '(\S+)', .*?'answer': '(\w+)'"
+    windows = re.findall(shape, f56)
+
+    def closed(scale):
+        grid = {x / 2 for x in range(6, 90)}
+        none = [(float(a), float(b)) for a, b, m, r in windows if m == scale and r == "none"]
+        return sorted(x for x in grid if any(a <= x and x + 0.5 <= b for a, b in none))
+
+    def steps(a, b):
+        return [a + i / 2 for i in range(round(2 * (b - a)))]
+
+    assert closed("1e8") == steps(8.5, 22) + steps(23.5, 31.5)  # R12585
+    assert closed("1e9") == steps(9.5, 23.5) + steps(24.5, 28.5)
+    shape = r"'3 above, 10 below': \((\S+), .*?set aside': \((\S+), .*?m_S': \((\S+),"
+    rows = re.findall(shape, f56)
+    own = [float(a) for a, _, _ in rows]
+    assert len(rows) == 5 and min(own) == 6.27 and max(own) == 8.22  # R12586
+    assert all(a == b and float(c) <= 0.25 for a, b, c in rows)
+
+    # R12860 to R12864: pushes from the stored pairs, and the least miss and spread by a new program
+    strings = json.loads((data / "core_honest.json").read_text())["strings"]
+    order = [
+        n
+        for n, s in strings.items()
+        if s["per level"][2] > s["per level"][1] > s["per level"][0]
+    ]
+    assert len(strings) == 15 and order == ["M1"]
+
+    def high(scale):
+        """1/alpha at M_Z minus the running up; scalars at `scale`, partners at 3 TeV"""
+        low = np.array([127.95 * (1 - 0.23122), 127.95 * 0.23122, 1 / 0.118])
+        sm, light, susy = np.array([[41 / 6, -19 / 6, -7], [2 / 3, 2, 2], [11, 1, -3]])
+        t = (math.log(3e3 / 91.19), math.log(scale / 3e3))
+        return low - (sm * t[0] + (sm + light) * t[1]) / (2 * math.pi), susy
+
+    def solve(name, ratio, scale=1e8):
+        """least miss over 1/alpha and the masses, all between M and ratio x M"""
+        s = strings[name]
+        low, susy = high(scale)
+        level = np.array(s["k"], float)
+        b = np.array([n * np.array(p) for _, n, p in s["pairs"]], float) / (2 * math.pi)
+        best = 99.0
+        for x in np.arange(3, 45, 0.5):
+            top = math.log(5.27e17 * math.sqrt(4 * math.pi / x) / scale)
+            gap = low - susy * top / (2 * math.pi) - level * x
+            # variables: depth of each kind below the string scale, least depth, miss
+            n = len(b)
+            rows, right = [], []
+            for i in range(3):
+                for sign in (1, -1):
+                    rows.append([*(-sign * b[:, i]), 0, -1])
+                    right.append(-sign * gap[i])
+            for j in range(n):
+                rows.append([*(-1.0 * (np.arange(n) == j)), 1, 0])
+                right.append(0)
+                rows.append([*(1.0 * (np.arange(n) == j)), -1, 0])
+                right.append(math.log(ratio))
+            limits = [(0, top)] * (n + 1) + [(0, None)]
+            r = linprog([0] * (n + 1) + [1], rows, right, bounds=limits)
+            best = min(best, r.fun)
+        return best
+
+    for name, spread in {"M43": 24, "M60": 73, "M56": 31000}.items():
+        assert solve(name, spread * 1.1) < 0.52 and solve(name, spread / 1.5) > 0.52
+        assert solve(name, 1) > 3
+    assert 1.4 < solve("M1", 1) < 1.6  # R12862: 1.6 on a grid of powers of ten
+
+    # R12825 to R12829: M1, eight draws; the stored misses of M56 again
+    f1 = (data / "core_forces1.txt").read_text()
+    three = re.findall(r"m_f (\S+) \| point .*? \| x3 (\S+) to (\S+) \|", f1)
+    assert [(a, b) for m, a, b in three if m in ("2.5e+03", "3.0e+03")] == [
+        ("1.90", "2.33"),
+        ("1.90", "2.29"),
+        ("1.94", "2.23"),
+        ("1.96", "2.22"),
+        ("1.87", "2.21"),
+    ]
+    stored = re.findall(r"M56, 41 pairs, .*?\[\S+, (\S+), \S+, \S+\]", f1)
+    assert [float(x) for x in stored] == [4.4, 4.29, 4.37]
+    rule = json.loads((data / "core_forces1.json").read_text())["rule"]
+    assert len(rule) == 322 and sorted(Counter(rule.values()).values()) == [76, 82, 164]
+
+    # R12841 to R12845
+    z = (data / "core_zeros56.txt").read_text()
+    assert "{'not zero': 2307, 'sum': 980, 'choice': 465}" in z and 980 + 465 == 1445
+    assert z.count("pairs with mass 8 of 8") == 2 and z.count("pairs with mass 25 of 25") == 2
+    assert z.count("to 9 values: pairs with mass 3 of 3") == 1 and 8 + 25 + 3 + 4 + 1 == 41
+    # R12723, R12724
+    b60 = (data / "core_baryon60.txt").read_text()
+    assert re.search(r"^as stored .*u d d E \{11: 75\}$", b60, re.M)
+    assert re.search(r"^turned .*u d d E \{\}$", b60, re.M)
+    assert 8 + 5 + 2 == 12 + 3 == 16 - 1
+
+    # R12923 to R12926
+    m1 = (data / "core_m1open.txt").read_text()
+    ends = re.findall(r"forces (\d+) ; matter (\S+) \+ exchange sector (\S+) ", m1)
+    assert [(int(f), float(a), float(b)) for f, a, b in ends] == [(44, 160, 128), (64, 180, 128)]
+    assert all(float(a) + float(b) - int(f) == 244 for f, a, b in ends)
+    assert 28 + 197 + 44 + 3 == 272 and 5 + 8 + 9 == 22
+    assert (8 * (4 + 38 + 54), 8 * (3 + 117)) == (768, 960)
+    plane, corner = (1, 1, 0, 1, 2), (3 - 1, 2, 7 - 4, 7 - 5, 3 - 2)
+    assert [a + b for a, b in zip(plane, corner, strict=True)] == [3] * 5
+
+    # R12940, R12942, R12944: the smallest over c of max |shift_a - k_a c|
+    th = json.loads((data / "core_thresh.json").read_text())["M56"]["Delta/k"][:3]
+    colour, weak, hyper = (d / (4 * math.pi) for d in th)
+    assert abs(colour - weak + 0.175) < 1e-3 and abs(colour - hyper + 0.267) < 1e-3
+    old = [d / (4 * math.pi) for d in (-6.65713, -6.27656, -6.82010)]  # R7746
+    for k, shift, bound in (
+        ((1, 1, 5 / 3), (colour, weak, hyper), 0.167),
+        ((2, 2, 10 / 3), old, 0.054),
+    ):
+        best = min(
+            max(abs(n * (s - c / 1e4)) for n, s in zip(k, shift, strict=True))
+            for c in range(-9000, 1)
+        )
+        assert abs(best - bound) < 2e-3
+
+    # R12884 to R12886: averages of the four runs of each product, and the two masses
+    o8 = json.loads((data / "core_octet.json").read_text())
+    for names, mean, err in ((("9a", "9b"), -0.863, 0.019), (("10",), 0.227, 0.015)):
+        runs = [v["cut 1e4"] for n, v in o8["r"].items() if n.split()[0] in names]
+        w = [1 / e**2 for _, e, _ in runs]
+        assert len(runs) == 4
+        assert abs(sum(a * r[0] for a, r in zip(w, runs, strict=True)) / sum(w) - mean) < 2e-3
+        assert abs(sum(w) ** -0.5 - err) < 1e-3
+    assert 0.694 * 0.227 < 0.3 * 0.699 * 0.863
+    assert abs(0.699 * 0.863 + 0.694 * 0.227 - 0.76) < 0.01
+    assert abs(0.699 * 0.863 - 0.694 * 0.227 - 0.45) < 0.01

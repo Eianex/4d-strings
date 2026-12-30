@@ -4,6 +4,8 @@
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** **CORRECCIÓN** (`core-forces56`, `core-baryon60`): en el punto A las fuerzas se juntan solo con masas libres. No se ha rehecho en A; en Azc falla por 6 o más (R12586). El límite del protón puede apoyarse en un término nulo (R12724).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** En A y B el número bariónico es una fuerza entera, contado con enteros: E y G′ están apagados (R12663, R12667). El corte de `unbroken` es bueno en los puntos guardados.
 
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al «abierto 3».** El problema de los neutrinos es anterior a Q d L y L L e: el término L T Ψ H_u ata dos o tres neutrinos a campos sin masa, hasta cuatro campos (R12465 a R12467). «Las tres fuerzas se juntan» usa la misma libertad que en M56, cada masa libre hasta m_S; no se ha rehecho con un suelo (R12407).

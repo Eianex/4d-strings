@@ -4,6 +4,8 @@
 
 # core-open: revisión de R8501
 
+> **Nota del 30 de diciembre de 2026, integración 78.** La demostración general no cubría a M1. `core-m1open` la amplía a cuerdas divididas por un intercambio (R12920).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** Se afina el §5: hay una familia en **cada** extremo, 1 + 1 + 1 (R12620, R12621, `core-ends`).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12600 a R12611. Las tres órdenes repetidas al integrar dan la misma salida. R12604 entra como `symbolic` y R12611 como `conjecture`: es una pregunta abierta.

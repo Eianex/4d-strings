@@ -4,6 +4,96 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimotercera entrada) · Prueba honesta de las tres fuerzas: con las masas de su punto de trabajo no pasa ninguna de nuestras tres cuerdas, y lo de antes salía por exceso de libertad. M56 empuja el color al revés. M56 no cae por sus medias cargas, M60 puede librarse de la fuerza que le sobraba y M1 también puede abrirse a seis dimensiones. Las tres quedan a la par
+
+**La ley no cambia.** 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**, con las condiciones de la entrada anterior. Lo de hoy es trabajo de laboratorio: qué cuerda concreta se parece más a nuestro mundo.
+
+**1. La prueba honesta (R12580 a R12587, R12825 y R12729).** Medimos tres fuerzas con intensidades distintas. Una cuerda dice que, a su escala, las tres son la misma. Entre medias están las parejas de partículas de más que trae cada cuerda, y su masa decide si las tres llegan juntas.
+
+Hasta ahora dejábamos que cada masa bajara lo que hiciera falta. Así salía bien casi siempre, y por eso no probaba nada: en M56 habría encajado igual una fuerza fuerte de 0,12 que de 0,58 (se mide 0,118). Ahora usamos las masas que da el propio punto de cada cuerda. El error se mide en 1/α, que es mayor cuanto más débil es la fuerza, y admitimos 0,5:
+
+| qué se permite a cada masa | M1 | M56 | M60 (punto Azc) |
+|---|---|---|---|
+| nada: la del punto | 2,7 a 3,5 | 5,5 | 8 a 11 |
+| un factor 10 arriba y abajo | 1,4 a 1,7 | 3,1 a 3,3 | 7,3 a 7,6 |
+| bajar sin límite (lo de antes) | 0 | 0 | 0 en casi todos los casos |
+
+Con el margen que nos parece justo, M1 falla por unas 2 unidades, M56 por 3,5 en su mejor caso y M60 por 6 a 8. **Ninguna pasa en su punto de trabajo.** *Calculado con código, a un lazo. Las masas son estimaciones de tamaño. Falta la corrección propia de la cuerda en el punto de trabajo; en el de partida es pequeña, como se ve ahora. No es una prueba de que estas cuerdas sean imposibles.*
+
+**Tampoco lo arregla la propia cuerda (R12940 a R12947).** Una cuerda vibra de infinitas maneras, y toda esa torre de partículas muy pesadas también empuja un poco cada fuerza. En el punto simétrico, con los campos apagados, el error de M1 baja 0,05 como mucho y el de M56 **sube** hasta 0,2. *Calculado con código, y repetido al integrar. En M1 ya lo teníamos (R7746). En los puntos de trabajo, con unos treinta campos encendidos, no se conoce.*
+
+**Y el arreglo más sencillo de M1 no está (R12880 a R12888).** A M1 le bastaría con que dos partículas de más, un octete de color y un triplete débil, pesaran 10¹⁵ GeV o menos. Su masa sale de dos productos, de 9 y de 10 valores, con un número delante que nadie había calculado. Ya está: −0,86 ± 0,02 y 0,23 ± 0,02. No son cero y no se compensan, así que pesan de 6 · 10¹⁷ a 10¹⁸ GeV, casi como la propia cuerda, y las fuerzas de M1 siguen fallando por 1,7 a 2,3 con un margen de 3. *Integral numérica, de un autor, en el punto de 35 valores. Falta comprobar aparte el signo entre los dos productos; por eso damos dos masas.*
+
+En M56 hemos buscado además otros juegos de valores. Con 10⁸ GeV para las supercompañeras, un programa que recorre los casos no encuentra ninguno en casi todo el rango de intensidades; queda una franja sin decidir, 1/α de 22 a 23,5. *Es un resultado numérico, no una demostración.*
+
+*Un matiz a favor de M1, visto al integrar.* M1 tiene dos equilibrios más antiguos donde las fuerzas sí se juntan con las masas que salen: en uno el error va de 0,10 a 0,34, visto por dos programas (R7824); en el otro pasa en 4 de 8 sorteos (R7833). No son puntos de trabajo: solo resuelven términos de hasta siete campos, con coeficientes en parte sorteados, y en ellos fallan la masa del Higgs, el quark up y los neutrinos. No se han repetido con la regla de hoy. El primero se encontró bajando dos campos para que las fuerzas encajaran.
+
+**2. Por qué, a mano.** Hay una resta que no depende de la intensidad de la cuerda: 5/3 de 1/α del color, menos 1/α de la hipercarga. Cada pareja de más suma o resta puntos en ella, tantos como factores de diez pesa por debajo de la cuerda:
+
+| pareja de más | puntos por cada factor diez |
+|---|---|
+| con color y carga 1/2 | +3/2 |
+| quark d | +1 |
+| doblete de cargas 1/2 | 0 |
+| suelta de carga 1/2 | −1/2 |
+| tipo Higgs | −1 |
+
+Las medidas piden unos **+24** puntos. M56, en su punto, da **−16**. Tiene 25 parejas sueltas que restan y solo 4 con color que suman, y todas sacan la masa de los mismos valores: si aligeramos el color, se aligeran también las que estorban.
+
+**3. El filtro sobre 15 cuerdas guardadas (R12860 a R12867).** Una pregunta más simple, que solo usa las cargas: ¿cuántas veces más ligeras que otras tendrían que ser las parejas de más para que las fuerzas se junten?
+
+| cuerda | reparto mínimo |
+|---|---|
+| M51 | 3,8 |
+| M1 | 5,4 |
+| M43 | 24 |
+| M60 | 73 |
+| M59 | 310 |
+| **M56** | **31 000** |
+| M54 | no hay ninguno |
+
+M56 es la penúltima de las quince. La regla que sale es corta: hay que empujar más el color, después la fuerza débil y lo menos posible la hipercarga. De las quince, solo M1 lo hace en ese orden. *Son mínimos necesarios, no las masas que cada cuerda da de verdad.* Pensábamos que bastaba con empujar las tres por igual, y es falso: así las diferencias no se mueven.
+
+**4. Lo que sí ha salido bien.**
+
+- **M56 no cae por sus medias cargas (R12840 a R12848).** Le faltaba la masa de cuatro parejas de carga 1/2. Las cuatro tienen un término que pasa la prueba de ceros, con 9 y con 12 valores encendidos. Ya son 41 de 41. La más ligera pesaría unos 5 · 10¹¹ GeV. *Los coeficientes no están calculados, y podrían anularse por una razón que no conozcamos.*
+- **M60 puede romper la fuerza que le sobraba, la que cuenta quarks (R12720 a R12731).** Los dos campos que la rompen se encienden a la vez, con el equilibrio resuelto hasta cuatro campos, y quedan 15 fuerzas: las 12 nuestras y tres ocultas que la materia corriente no siente. Queda un aviso: productos de 17 a 20 valores podrían volver a apagarlos.
+
+**5. M1 también puede abrirse (R12920 a R12929).** Era la única que quizá se quedaba en cuatro dimensiones por sí sola, porque gira los dos lados de la cuerda. No es así: si un trío de campos crece él solo, se abren dos direcciones más. La cuenta que podía fallar ha salido: en seis dimensiones hace falta materia menos fuerzas = 244, y da 160 + 128 − 44 = **244**. *Demostrado a primer orden, con supersimetría exacta y solo para el trío. En su punto de trabajo, de 35 valores, no está demostrado.* Ninguna de nuestras cuatro cuerdas sujeta sola sus direcciones escondidas.
+
+**6. A la par.** Así quedan las tres:
+
+| | M1 | M56 | M60 |
+|---|---|---|---|
+| ¿solo nuestras fuerzas? | **sí, 12 justas** | sobre la materia, sí; hay ocultas | puede: 12 y tres ocultas |
+| ¿cargas enteras? | **sí** | no, medias cargas pesadas | no, medias cargas ligeras |
+| ¿se juntan las fuerzas en su punto? | no, por unas 2 | no, por 3,5 a 5,5 | no, por 6 o más |
+| ¿Higgs ligero? | **por simetría** | puesto a mano | puesto a mano |
+| ¿familias con masa? | no: up, down, electrón y muon a cero | **las tres**; el charm pesa demasiado | no: up a cero; fallan tau y muon |
+| ¿neutrinos? | dos sin masa | tres, demasiado ligeros | dos o tres demasiado pesados, hasta cuatro campos |
+| ¿protón? | a salvo con supercompañeras desde 10⁸ GeV | a salvo desde 2 · 10⁶ GeV | cabe por poco, en estimación |
+| ¿puede abrirse? | sí | sí | sí |
+
+**M56 sigue de candidata, pero debilitada**, y solo por una razón: es la única que da masa a todas las familias. Si cae, la primera que hay que mirar es M1, y después M60. **M51** pide menos reparto que ninguna, pero sigue en reserva por otros fallos: le sobra una fuerza y nada protege al protón.
+
+**7. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| M56 junta las fuerzas con error 0 (R11804, R11805, R12086) | solo con masas libres. El equilibrio de esos puntos sigue en pie |
+| M60 junta las fuerzas de 10⁹ a 10¹² GeV (R12133, R12272) | solo con masas libres |
+| en M60 el protón lo limita un término de 11 valores (R12270) | ese término vale cero exacto; el primero posible lleva 19. El límite casi no cambia, pero ya es solo una estimación |
+| al tau de M60 le falta un factor 70 (R12269) | contaba hasta 13 valores; con más, no está decidido |
+| cuatro parejas de M56 se quedan sin masa (R12405) | solo si se para en 8 valores |
+| 1445 ceros de M56 sin explicar (R12404) | 465 ya tienen causa; quedan 980 |
+| en M1 las fuerzas y el protón chocan (R10162) | chocan si todas las supercompañeras pesan igual. Si no, fallan las fuerzas solas |
+
+**Lo que no sale.** Ningún número medible, ni predicho ni reproducido.
+
+**Qué viene.** Una cuenta en marcha, sin conclusiones, decide la cuerda: `core-fair1`, M1 juzgada con la misma regla que M56, con el Higgs puesto a mano. `core-places`, sobre la ley, se ha cerrado después de abrir esta integración y entra en la siguiente. Según salga `core-fair1` se decidirá cuál es la cuerda de trabajo. Siguen en pie los dos resultados de Astra: la cuenta de las familias enteras ([R8392](https://github.com/Eianex/4d-strings/pull/1127)) y el aviso sobre los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+
+*Registro: 75 resultados nuevos (R12580 a R12587, R12720 a R12731, R12820 a R12830, R12840 a R12848, R12860 a R12867, R12880 a R12888, R12920 a R12929 y R12940 a R12947), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 515 a 520 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (duodécima entrada) · Por qué no caben ocho dimensiones: la cuenta rehecha desde cero aguanta, y aparece una segunda suma que lleva a lo mismo. La frase corta de la ley estaba incompleta y se corrige. El 3 del color lo observamos, no lo deducimos. Y que tres planos girados den las tres partes de la energía cero es contabilidad
 
 **LA LEY, bien dicha.** Hay una cuerda **cerrada** que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, y además vemos que:

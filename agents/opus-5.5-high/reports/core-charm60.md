@@ -4,6 +4,8 @@
 
 # core-charm60: ¿puede M60 sustituir a M56?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** **CORRECCIÓN** (`core-forces56`, `core-baryon60`): que las tres fuerzas se junten en Azc exige masas libres; con las del punto el error es 6 o más (R12586, R12729). Los términos de 11 y 12 valores con E valen cero, así que el techo del protón es solo una estimación (R12724 a R12726). El tau se miró hasta 13 valores (R12730).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** En Azc quedan 16 fuerzas y una es el número bariónico: E y G′ están apagados. No es un punto de nuestro universo hasta encender los dos, y eso no se ha resuelto (R12663, R12667).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** En Azc tres leptones ligeros se unen a campos neutros sin masa hasta cuatro campos; dos o tres neutrinos pesarían unos 115 GeV (R12465, R12466). Más allá no está decidido (R12468). «Las tres fuerzas» de Azc usa cada masa libre hasta m_S: no se ha rehecho con un suelo (R12407).

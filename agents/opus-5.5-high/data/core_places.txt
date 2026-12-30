@@ -1,0 +1,60 @@
+## 1. Table of places, one observed family, left minus right
+D = 2: 2 places, antiparticle changes hand: False; fillings 3; not zero: {'YY': '-2', 'WW': '4'}
+    levels that let one two-form pay everything: none (must vanish, a3 = 2 k3/kY, a2 = 2 k2/kY: ['2*a3', '2*(a2 + 2)'])
+D = 4: 3 places, antiparticle changes hand: True; fillings 5; not zero: none
+    levels that let one two-form pay everything: nothing to pay
+D = 6: 4 places, antiparticle changes hand: False; fillings 10; not zero: {'YYYY': '-3/2', 'WWYY': '1/3', 'WWWW': '4', 'CCYY': '-1/2', 'CCWW': '1'}
+    levels that let one two-form pay everything: ['k3 = 3, k2 = 1, kY = 3']
+D = 8: 5 places, antiparticle changes hand: True; fillings 14; not zero: {'YYYYY': '5/9', 'WWYYY': '-1/9', 'CCYYY': '-1/4', 'CCWWY': '1/6', 'CCCYY': '-1/2', 'CCCWW': '1'}
+    levels that let one two-form pay everything: none (must vanish, a3 = 2 k3/kY, a2 = 2 k2/kY: ['-a3/2', '-a3/4'])
+D = 10: 6 places, antiparticle changes hand: False; fillings 23; not zero: {'YYYYYY': '-89/72', 'WWYYYY': '7/108', 'WWWWYY': '1/3', 'WWWWWW': '4', 'CCYYYY': '-5/24', 'CCWWYY': '1/36', 'CCWWWW': '1', 'CCCYYY': '-1/4', 'CCCWWY': '1/6', 'CCCCYY': '-1/2', 'CCCCWW': '1'}
+    levels that let one two-form pay everything: none (must vanish, a3 = 2 k3/kY, a2 = 2 k2/kY: ['-a3/12', '-a3/24'])
+fillings of three places: ['YYY', 'GGY', 'WWY', 'CCY', 'CCC']
+smallest number of places with colour AND weak force in one sum: 2 + 2 = 4 (D = 6); smallest ODD number: 3 + 2 = 5 (D = 8)
+
+## 2. The two sums that no choice of charges repairs
+D = 2, weak.weak: 3 (Q) + 1 (L) = 4; colour.colour: 2 - 1 - 1 = 0, so a payer (it pays both in proportion to the levels) pays nothing
+D = 8, colour^3 weak^2: 1 (Q only); colour^3 gravity^2 and colour^5: 2 - 1 - 1 = 0, so the payer pays nothing
+
+## 3. Three places, one of them for Y: the charges (left-handed fields)
+colour.colour.Y, weak.weak.Y, gravity.gravity.Y give u + d = -2q, l = -3q, e = 6*q
+Y.Y.Y becomes 18*q*(3*q - t)*(3*q + t) = 0  ->  t = +-3q (u, d = 2q, -4q or exchanged) or q = 0 (u = -d, the rest 0)
+without gravity: e**3 - 54*q**3 - 18*q*t**2 = 0
+   with q = 1, e = 6/(v+x), t = 3(v-x)/(v+x): -216*(v**3 + x**3 - 1)/(v + x)**3 = 0  ->  v^3 + x^3 = 1, rational only v or x = 0 (Fermat, Euler): gravity not needed if charges are fractions
+with a right neutrino (e, n = 3q +- s): 18*q*(s - t)*(s + t) = 0  ->  s = +-t: one free number, Y + a (B - L)
+   checked for every a
+equations left out one by one (no right neutrino, q = 1, real charges, near the observed solution):
+   all four: rank 4 of 4 unknowns, isolated
+   without CCY: rank 3, a continuous family of real charges
+   without WWY: rank 3, a continuous family of real charges
+   without GGY: rank 3, a continuous family of real charges
+   without YYY: rank 3, a continuous family of real charges
+
+## 4. The common factor: photon = T3 + Y, and what each sum says
+left up, down, neutrino, electron: q + 1/2, q - 1/2, l + 1/2, l - 1/2
+proton + electron = l + 3*q = the weak.weak.Y sum: hydrogen is neutral with that sum alone
+neutron + neutrino = l + 3*q = the same sum
+if every charged particle has a partner of the other hand: colour.colour.Y = 0
+   gravity.gravity.Y = -(6*q - 1)/2 = charge of the neutrino;  Y.Y.Y = -(6*q - 1)**3/8 = the same, cubed.  Both say: neutral neutrino, q = 1/6
+   q = 1/6, then {u: -2/3, d: 1/3, l: -1/2, e: 1}
+
+## 5. One quark Q = (3, 2) with Y = q not 0: the fewest companions
+pieces besides Q (total, antitriplets, doublets, singlets): [(4, 2, 1, 1), (5, 2, 1, 2), (6, 2, 1, 3)]
+with (3bar, 2) of charge q' instead: colour^2 Y gives q' = -q, the mirror: no hand
+
+## 6. Weak doublets must be even in number (Witten): the examples of core-family section 4
+   1/2: two quark families + quark multiplet -1/3: 9 doublets, ODD: not consistent as written; doubled it is
+   1/3: quark family + quark multiplet -1/6: 6 doublets, even
+   1/4: quark multiplet -1/12 + lepton multiplet 1/4: 4 doublets, even
+   1/6: quark multiplet 0 alone: 3 doublets, ODD: not consistent as written; doubled it is
+   halves: 3 (n_Q + z) + n_L with n_L = n_Q - 2z is 4 n_Q + z: z must be even
+
+## 7. A force that the two-form pays (its boson is heavy) is not fixed
+   charges (Q, u, d, L, e) = 0, 1, 1, 2, 14: colour 1, weak 1, gravity 1, level 922, largest cost 7/12 < 1: allowed
+
+## 8. Cost of each piece at levels (1, 1, 5/3), limit 1
+   Q 3/5
+   u 3/5
+   d 2/5
+   L 2/5
+   e 3/5

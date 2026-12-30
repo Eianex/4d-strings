@@ -8391,7 +8391,7 @@ def test_r12120_r12231_stored_data_of_integration_72():
     assert 1200 < 4 * (2 * pi * 25 / 9) ** 2 < 1230
 
 
-def test_r12240_r12313_stored_data_of_integration_73():
+def test_r12240_r12349_stored_data_of_integration_73():
     """Integration 73: whole families, the law in three steps and the least number of families."""
     import json
     import re
@@ -8506,6 +8506,53 @@ def test_r12240_r12313_stored_data_of_integration_73():
     # R12306, R12307
     assert number.count("copies of the points from the anomalies: [3.0]") == 14
     assert 104 + 362 + 140 + 25 == 631 and "only zero: 104" in number
+    # R12320 to R12328: the plane of M56 turned by 1/3
+    grow = (data / "core_grow.txt").read_text()
+    assert "give the same 62 couplings; |coefficient| from 1.0 to 1.0" in grow
+    for scale, least in ((1e6, 0.48), (1e8, 0.58), (1e10, 0.72), (1e12, 0.96)):
+        assert abs(16 * np.pi**2 / (12 * np.log(8.6e17 / scale)) - least) < 0.006
+    gamma, charge, whole = {}, {}, {}
+    table = r"^  \[([\d, ]+)\] \| \S+ \| (\d+), (\d+) \| \S+ \| (\d+) \| \S+ \| (\S+) \| (\w+)"
+    for names, one_, two, force, q, ours in re.findall(table, grow, re.M):
+        for name in map(int, names.split(",")):
+            gamma[name] = int(one_) + int(two) - int(force)
+            charge[name], whole[name] = int(q), ours == "True"
+    assert len(gamma) == 32 and {n for n in gamma if gamma[n] > 0} == {25, 46, 58, 59, 60, 61}
+    trios = [tuple(map(int, x.split())) for x in re.findall(r"trio \[([\d ]+)\]", grow)]
+    assert len(trios) == 10 and not any(sum(charge[n] for n in x) for x in trios)
+    kept = [x for x in trios if all(whole[n] for n in x)]
+    assert len(kept) == 3 and all(25 in x and sum(gamma[n] for n in x) == -4 for x in kept)
+    assert sorted(sum(gamma[n] for n in x) for x in trios) == [-4] * 6 + [2] * 4
+    # R12340: every A2 of D4 has the plane A2(2) as complement
+    d4 = [np.array(v) for v in product(range(-1, 2), repeat=4) if sum(x * x for x in v) == 2]
+    systems = {}
+    for u in d4:
+        for v in d4:
+            if u @ v == -1:
+                six = frozenset(tuple(x) for x in (u, v, u + v, -u, -v, -u - v))
+                systems[six] = (u, v)
+    assert len(d4) == 24 and len(systems) == 16
+    around = [np.array(v) for v in product(range(-2, 3), repeat=4) if sum(v) % 2 == 0 and any(v)]
+    for u, v in systems.values():
+        normal = [x for x in around if x @ u == 0 and x @ v == 0]
+        least = min(x @ x for x in normal)
+        assert least == 4 and sum(x @ x == 4 for x in normal) == 6
+    # R12342, R12344, R12346, R12348, R12349
+    bridge = (data / "core_bridge4.txt").read_text()
+    assert "{0: 16, 1: 16, 2: 0, 3: 0, 4: 0, 5: 1}" in bridge
+    axes = [((F(n, 6) * 2) % 1, (F(n, 6) * 3) % 1) for n in (1, 2, 3)]
+    assert [x[0] == 0 for x in axes] == [False, False, True]
+    assert [x[1] == 0 for x in axes] == [False, True, False]
+    split = {}
+    for p1, p2 in product(range(6), repeat=2):
+        three = (p1, p2, (p1 + p2) % 6)
+        if all(three):
+            kind = tuple(sorted(min(x, 6 - x) for x in three))
+            split[kind] = split.get(kind, 0) + 1
+    assert split == {(1, 2, 3): 12, (1, 1, 2): 6, (2, 2, 2): 2}
+    casimir = {3: F(4, 3), 8: F(3), 6: F(10, 3), 15: F(16, 3), 10: F(6)}
+    assert [c / (3 + 3) for c in casimir.values()] == [F(2, 9), F(1, 2), F(5, 9), F(8, 9), F(1)]
+    assert -1 + 4 * F(1, 9) == -F(5, 9) and -1 + 6 * F(1, 9) == -F(1, 3)
     # R12308: copies = sqrt(16 / det N), N = vectors of D6 that the half turn reverses
     sign = np.diag([-1, -1, -1, -1, 1, 1])
     swap = np.eye(6)[[1, 0, 3, 2, 4, 5]] @ np.diag([1, 1, 1, 1, -1, -1])

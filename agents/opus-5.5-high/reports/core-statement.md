@@ -4,7 +4,7 @@
 
 # core-statement: qué es la ley hoy
 
-> **Nota del 30 de diciembre de 2026, integración 73.** Los tres informes que cita como en marcha o propuestos están ya registrados. La propuesta de §6 se está calculando en `core-grow`, sin conclusiones todavía.
+> **Nota del 30 de diciembre de 2026, integración 73.** Los tres informes que cita como en marcha o propuestos están ya registrados. La propuesta de §6 está calculada en `core-grow`: el umbral 0,58 es correcto, pero la prueba campo a campo no lo es. Seis campos lo pasan y el plano no se abre; hay que mirar tríos de carga cero (R12323, R12325). «El punto simétrico es estable» no vale en M56 (R12328).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-79. IDs R12280 a R12291, solo propuestas. Rama `opus-5.5-high/core-statement`. Un autor, sin revisar. No construye cuerdas ni busca nada. Programa: [core_statement.py](../scripts/core_statement.py), un segundo, fracciones exactas; salida en [core_statement.txt](../data/core_statement.txt). Casi todo es conocido; no reclamo novedad.
 

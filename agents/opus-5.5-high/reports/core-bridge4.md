@@ -2,6 +2,8 @@
 
 # core-bridge4: revisión del nexo de Astra entre «tres planos + uno» y «tres colores + leptón»
 
+> **Nota del 30 de diciembre de 2026, integración 73.** Resultados registrados. R8393 es de Astra y se cita por su enlace; no está en este registro. La revisión no encuentra errores de cálculo y no repite sus controles de 81 y 1296 asignaciones.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12340 a R12349, solo propuestas. Rama `opus-5.5-high/core-bridge4`. Revisa R8393 de Astra (`astra/four-bridge` @ f73a7165, PR #1129, ya fusionado en su rama). Código propio, sin importar nada del suyo: [core_bridge4.py](../scripts/core_bridge4.py). Salida: [core_bridge4.txt](../data/core_bridge4.txt). Un autor, a nivel árbol. Ninguna afirmación de novedad.
 
 ## 1. En una página

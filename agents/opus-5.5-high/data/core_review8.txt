@@ -1,0 +1,19 @@
+ways to close: {1: 1, 2: 3, 3: 4, 4: 6, 5: 6, 6: 12, 7: 8, 8: 12, 9: 12, 10: 18, 11: 12, 12: 24, 13: 14, 14: 24, 15: 24, 16: 24}
+new prime after the sign: {3: 12, 5: 18, 7: 24, 11: 36}
+-- with the sign as a power of the operation
+sign: D=10 N=2 ways=3 share=1 level-matched=4 obey Zero=1 example=((1, 0, 0, 0, 0, 0, 0, 0), (1, 0, 0, 0, 0, 0, 0, 0), ['0'])
+half, D=8: D=8 N=4 ways=6 share=3/2 level-matched=14 obey Zero=0 example=None
+third, D=8: D=8 N=6 ways=12 share=3 level-matched=68 obey Zero=0 example=None
+(1,2)/3: D=6 N=6 ways=12 share=2 level-matched=66 obey Zero=0 example=None
+half x3: D=4 N=4 ways=6 share=1/2 level-matched=14 obey Zero=1 example=((0, 0, 0, 0, 0, 1, 0, 0), (0, 1, 0, 0, 0, 0, 0, 0), ['0', '0', '0'])
+third x3: D=4 N=6 ways=12 share=1 level-matched=64 obey Zero=2 example=((0, 0, 0, 0, 1, 0, 0, 0), (1, 0, 0, 0, 0, 1, 0, 0), ['0', '0', '0', '0', '0'])
+(1,1,1)/4: D=4 N=8 ways=12 share=1 level-matched=252 obey Zero=0 example=None
+(1,2,2)/4: D=4 N=8 ways=12 share=1 level-matched=254 obey Zero=0 example=None
+-- without the sign (Own step removed)
+third, no sign, D=8: D=8 N=3 ways=4 share=1 level-matched=5 obey Zero=1 example=((0, 1, 0, 0, 0, 0, 0, 0), (0, 1, 0, 0, 0, 0, 0, 0), ['0', '0'])
+half x2, no sign, D=6: D=6 N=2 ways=3 share=1/2 level-matched=2 obey Zero=1 example=((0, 0, 0, 0, 0, 0, 0, 1), (1, 0, 0, 0, 0, 0, 0, 0), ['0'])
+right starts (vector, spinor): {((2,), 3): ['-1/3', '0'], ((1, 1), 2): ['0', '0'], ((1, 1, 1), 4): ['1/8', '0'], ((1, 2, 2), 4): ['1/8', '0']}
+-- two commuting operations: sign s and half turn h of two planes, D=6 (One removed)
+s left start 0
+h left start 0
+sh left start 0

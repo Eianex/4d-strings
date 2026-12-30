@@ -4,6 +4,8 @@
 
 # core-third: ¿puede ser nuestro mundo la cuerda del tercio, sin ningún 2?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** **Corrección.** El coeficiente del top es √2 veces mayor, 2,23526 y no 1,58057: faltaba la norma de las tres copias (R12260; R12124 queda sustituido). El top en A pasa a 0,93 y 0,70 con 1/α = 12 y 16. F a seis campos se resuelve apagando 11 valores pequeños (R12271), y el término directo del charm, al que aquí se daba 0,1 por tamaño, es cero (R12263). Lo primero que falla ahora son el tau y el muon (R12269, `core-charm60`).
+
 > **Nota del 30 de diciembre de 2026, integración 73.** En M60 todo número neto es múltiplo de tres, porque su red derecha es E₆ y nada más toca ese lado (R12300). Es una razón a favor, no una predicción.
 
 > **Nota del 30 de diciembre de 2026, integración 72.** La cuerda N3 de este informe se llama **M60**. M59 ya era N(D₆⁴) − A₂ (16, 28, 40, 17). En el mapa queda **abierta**, no candidata: faltan F = 0 a seis campos y el charm. M56 sigue como candidata, no viva. En B el primer término de F lleva nueve valores, diez campos con el suyo.

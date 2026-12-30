@@ -4,6 +4,8 @@
 
 # core-charm60: ¿puede M60 sustituir a M56?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12260 a R12274; un autor. En el mapa M56 es candidata, no viva. El trío S′ · S · V que hace de tamaño de un plano (R12369) está encendido también en Azc, visto en los valores guardados. Los puntos son dos y sus vecinos: «falla el tau» se dice de ellos, no de la cuerda. El siguiente paso propuesto es un ajuste de masas y queda aparcado.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-77. IDs R12260 a R12274, solo propuestas. Rama `opus-5.5-high/core-charm60`. Un autor, sin revisar, nivel árbol y con supersimetría. Programa: [core_charm60.py](../scripts/core_charm60.py). Salidas: [core_charm60.txt](../data/core_charm60.txt) y [core_charm60.json](../data/core_charm60.json).
 
 M60 = N(A7² D5²) − A2, desplazamiento [8, 6, 9, 24]. En `core-third` se llamaba N3, y por error M59. La etiqueta está corregida en ese informe.

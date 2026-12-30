@@ -4,6 +4,8 @@
 
 # core-side: ¿pide algún hecho medido que la izquierda no gire?
 
+> **Nota del 30 de diciembre de 2026, integración 74.** Registrado como R12380 a R12389; un autor. M1 no tiene tamaños neutros, pero tampoco está cerrada: con campos con carga abre dos direcciones (R9004).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-83. IDs R12380 a R12389, solo propuestas. Rama `opus-5.5-high/core-side`. Un autor, sin revisar, a nivel árbol. No construye cuerdas ni busca nada. Programa: [core_side.py](../scripts/core_side.py), unos diez segundos; salida en [core_side.txt](../data/core_side.txt). Casi todo es conocido; no reclamo novedad.
 
 ## 1. Una página para el propietario

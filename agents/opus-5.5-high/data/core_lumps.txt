@@ -1,0 +1,47 @@
+[ok] d = 3 gives back the known 1/8 of Lieb-Yau
+[ok] d = 4: kappa = 1/16
+[ok] d = 4: collapse number 64/(q a^2 m^6)
+[ok] d = 4: classical constant 1/(96 pi^2)
+[ok] electrostatic inequality, d = 4, 4000 random lumps, least margin 0.008
+[ok] electrostatic inequality, d = 5, 4000 random lumps, least margin 0.000
+[ok] electrostatic inequality, d = 6, 4000 random lumps, least margin 0.000
+[ok] Hardy in a ball, d = 4, R = 1, t = 1: least eigenvalue 1.0000
+[ok] Hardy in a ball, d = 4, R = 6, t = 1: least eigenvalue 0.0500
+[ok] Hardy in a ball, d = 4, R = 30, t = 0.5: least eigenvalue 0.0004
+[ok] Hardy in a ball, d = 5, R = 8, t = 1: least eigenvalue 0.0047
+[ok] Hardy in a ball, d = 9, R = 5, t = 0.7: least eigenvalue 0.0000
+
+D, spin states q of one charged fermion, a_max for light pieces (m -> 0), Z = 1
+   5  q =  2  a_max = 0.0578   (1/a_max = 17.3)
+   6  q =  4  a_max = 0.0408   (1/a_max = 24.5)
+   7  q =  4  a_max = 0.0285   (1/a_max = 35.1)
+   8  q =  8  a_max = 0.0172   (1/a_max = 58.2)
+   9  q =  8  a_max = 0.0108   (1/a_max = 92.7)
+  10  q = 16  a_max = 0.0062   (1/a_max = 162.1)
+[ok] a = 1/25 is covered in D = 5 and 6
+Same bound if the charge is spread on a sphere of diameter s l, a still taken at l
+   5  s = 2: a_max = 0.116   s needed for a = 1/25: 1.00
+   6  s = 2: a_max = 0.163   s needed for a = 1/25: 1.00
+   7  s = 2: a_max = 0.228   s needed for a = 1/25: 1.12
+   8  s = 2: a_max = 0.275   s needed for a = 1/25: 1.24
+   9  s = 2: a_max = 0.345   s needed for a = 1/25: 1.30
+  10  s = 2: a_max = 0.395   s needed for a = 1/25: 1.37
+D = 5, q = 2, other cases
+  Z = 2, m = 0: a_max = 0.0408
+  Z = 3, m = 0: a_max = 0.0317
+  Z = 6, m = 0: a_max = 0.0194
+  Z = 1, m = 0.1: a_max = 0.0467
+  Z = 1, m = 1: a_max = 0.0174
+  q = 4: a_max = 0.0504
+  q = 8: a_max = 0.0438
+  q = 16: a_max = 0.0378
+
+Gravity in D = 5, slow fermions, uniform ball, attraction a m^2 (imposed)
+  collapse above N = 2.0e+112, mass 1.8e+55 suns
+  proved unbound with charges and Newton up to N = 1.5e+37
+  size where pieces become fast 2.8e+46, horizon 2.8e+46 string lengths
+  star held by a screened repulsion: range above about 2.8e+28 string lengths = 5.7e-06 m (l = 2e-34 m)
+  bosons of both signs, pair model: collapse from N ~ a^-5 = 1e+07
+  boson lump of a light scalar (Q-ball): at least ~1/(a m) = 2e+19 strings
+
+13 of 13 checks passed

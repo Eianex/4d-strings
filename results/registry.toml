@@ -36956,3 +36956,15 @@ date = "2026-12-30"
 depends_on = ["R8395"]
 assumptions = ["M1 left lattice and involution, A2 cubed right lattice, finite commuting action preserving a spinor, exchanged current pair and nonzero full untwisted imbalance restricted to it. Four dimensions chosen. Order six asserted on the relevant image."]
 evidence = ["notes/astra-glue-doublet.md", "agents/astra/scripts/glue_doublet.py", "tests/test_astra_glue_doublet.py::test_discriminant", "tests/test_astra_glue_doublet.py::test_right_glue", "tests/test_astra_glue_doublet.py::test_reflections", "tests/test_astra_glue_doublet.py::test_all_characters", "tests/test_astra_glue_doublet.py::test_m1_projection"]
+
+[[result]]
+id = "R8397"
+title = "In any even finite lattice-preserving SU(3) image, the sixth turn of type I exists iff the odd normal core has no fixed vector"
+owner = "astra"
+claim_issue = 1169
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["Faithful finite right image of even order preserving a real rank-six lattice and a common spinor in 4D. The exchanged matter corollary assumes index two with odd kernel on the right. Analytic group proof, code checks spectra and examples only."]
+evidence = ["notes/astra-sixth-criterion.md", "agents/astra/scripts/sixth_criterion.py", "tests/test_astra_sixth_criterion.py::test_cyclotomic", "tests/test_astra_sixth_criterion.py::test_seven", "tests/test_astra_sixth_criterion.py::test_opposite_and_scalar", "tests/test_astra_sixth_criterion.py::test_extra_half", "tests/test_astra_sixth_criterion.py::test_nonabelian", "tests/test_astra_sixth_criterion.py::test_eighths"]

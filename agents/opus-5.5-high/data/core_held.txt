@@ -1,0 +1,54 @@
+== powers of g
+  Einstein factor g^(2D/(D-2)): {3: '6', 4: '4', 5: '10/3', 6: '3', 8: '8/3', 10: '5/2'} | D = 2: no Einstein frame
+  tree -A/g^2 + loop B: g^2 = 2*A/(B*D) | V_S there = -B*(D - 2)/2 | second derivative in ln g = 4*B*D/(D - 2)
+  check ok   two neighbouring orders: stationary at g^2 = 2A/(DB), a minimum, with V < 0 for every D > 2
+  three orders with V = V' = 0: {A: C*g**4, B: 2*C*g**2} (same in every D: the Einstein factor drops out)
+  check ok   flat and held by powers asks A : B : C = g^4 : 2 g^2 : 1
+  at 1/alpha = 25 the loop number alpha/4pi = 3.2e-03: first order smaller than natural by 1e-05, second by 6e-03
+== D = 7: S^3 with NS flux n, one-loop energy Lam > 0, no supersymmetry
+  n = 1e+02: g10 = 1.19e-01, R = 6.69e+00, V < 0: True, AdS length / R = 3.4641, residue 0e+00
+  n = 1e+04: g10 = 1.19e-02, R = 6.69e+01, V < 0: True, AdS length / R = 3.4641, residue 1e-11
+  n = 1e+06: g10 = 1.19e-03, R = 6.69e+02, V < 0: True, AdS length / R = 3.4641, residue 2e-11
+  g10 falls as n^-0.500; g^2 R^2 Lam = 1.0000 (string frame)
+  check ok   weak at will: g ~ n^-1/2 and Lam g^2 R^2 = 1 as in 1612.08566; AdS length = sqrt(12) R, by hand from the ten-dimensional equations too
+== energy of a gauge force, strength a at the string length (string units); b = 11 N / 3, no matter
+  1/a = 25, SU(3): D=2: 3e-02 | D=3: 3e-04 | D=4: 2e-25 | D=5: never strong | D=6: never strong | D=8: never strong | D=10: never strong
+  1/a = 25, SU(10): D=2: 1e-01 | D=3: 7e-03 | D=4: 4e-08 | D=5: never strong | D=6: never strong | D=8: never strong | D=10: never strong
+  1/a = 50, SU(3): D=2: 2e-02 | D=3: 4e-05 | D=4: 2e-50 | D=5: never strong | D=6: never strong | D=8: never strong | D=10: never strong
+  1/a = 50, SU(10): D=2: 6e-02 | D=3: 1e-03 | D=4: 1e-15 | D=5: never strong | D=6: never strong | D=8: never strong | D=10: never strong
+  check ok   D = 3: two forces give c1 g^6 + c2 g^6, one power, no balance at leading order
+  check ok   D = 4: exp(-c1/a) and exp(-c2/a) balance at 1/a = ln(ratio)/(c2 - c1), small a allowed
+== D = 4: loops against the race, 1/alpha = 25
+  M_s = 8.6e+17 GeV
+  partners at the gravitino mass: loop / depth = S / 7540, S = Str M^2 / m32^2 (S = 600: 0.08)
+  no supersymmetry at M_s, gravitino scale 1e+08: loop number must be below 3e-19 (natural 0.03 to 0.12)
+  no supersymmetry at M_s, gravitino scale 1e+10: loop number must be below 3e-15 (natural 0.03 to 0.12)
+  no supersymmetry at M_s, gravitino scale 1e+12: loop number must be below 3e-11 (natural 0.03 to 0.12)
+  check ok   natural loop energy beats the race by more than 1e6 up to 1e12 GeV
+== pairs of hidden forces, level 1, room = 22 - 4 = 18 (or 16 - 4 = 12)
+  room 18: 241 pairs; largest smaller-group C = 18
+    E7      x SO(22)  rank 18: 1/alpha for P1/P2 = 1, 3, 10: 0.0 31.3 65.9 | at 25: P1/P2 = 2.4, gravitino 3e+13 GeV, matter index of the larger >= about 6
+    E6      x SU(13)  rank 18: 1/alpha for P1/P2 = 1, 3, 10: 0.0 27.2 57.1 | at 25: P1/P2 = 2.7, gravitino 2e+11 GeV, matter index of the larger >= about 3
+    SO(18)  x E7      rank 16: 1/alpha for P1/P2 = 1, 3, 10: 0.0 25.0 52.7 | at 25: P1/P2 = 3, gravitino 9e+12 GeV, matter index of the larger >= about 6
+    SU(11)  x SO(14)  rank 17: 1/alpha for P1/P2 = 1, 3, 10: 0.0 23.0 48.3 | at 25: P1/P2 = 3.3, gravitino 5e+10 GeV, matter index of the larger >= about 3
+    SU(11)  x E6      rank 16: 1/alpha for P1/P2 = 1, 3, 10: 0.0 23.0 48.3 | at 25: P1/P2 = 3.3, gravitino 5e+10 GeV, matter index of the larger >= about 3
+    SO(16)  x SO(18)  rank 17: 1/alpha for P1/P2 = 1, 3, 10: 0.0 19.4 41.0 | at 25: P1/P2 = 4.1, gravitino 2e+12 GeV, matter index of the larger >= about 6
+  check ok   equal prefactors never give a weak strength (1/alpha < 3 for all pairs)
+    1/alpha = 25 and gravitino 1e+03 to 1e+06 GeV: 29 pairs, e.g. SU(6) x SU(7), SO(8) x SU(7), SU(5) x SU(6), SU(5) x SO(8) | smaller C [5, 6]
+    1/alpha = 25 and gravitino 1e+07 to 1e+09 GeV: 30 pairs, e.g. SU(8) x SU(9), SO(10) x SU(9), SU(7) x SU(8), SU(7) x SO(10) | smaller C [7, 8]
+    1/alpha = 25 and gravitino 1e+09 to 5e+11 GeV: 46 pairs, e.g. E6 x SU(13), SU(11) x SO(14), SU(11) x E6, SO(12) x SU(11) | smaller C [8, 9, 10, 11, 12]
+  room 12: 86 pairs; largest smaller-group C = 10
+    SO(12)  x E6      rank 12: 1/alpha for P1/P2 = 1, 3, 10: 0.0 10.4 21.9 | at 25: P1/P2 = 14, gravitino 3e+10 GeV, matter index of the larger >= about 6
+    SU(7)   x SO(10)  rank 11: 1/alpha for P1/P2 = 1, 3, 10: 0.0 9.7 20.5 | at 25: P1/P2 = 17, gravitino 2e+07 GeV, matter index of the larger >= about 3
+    SU(6)   x SU(7)   rank 11: 1/alpha for P1/P2 = 1, 3, 10: 0.0 7.3 15.4 | at 25: P1/P2 = 42, gravitino 4e+05 GeV, matter index of the larger >= about 3
+    SO(8)   x SU(7)   rank 10: 1/alpha for P1/P2 = 1, 3, 10: 0.0 7.3 15.4 | at 25: P1/P2 = 42, gravitino 4e+05 GeV, matter index of the larger >= about 3
+    SO(10)  x SO(12)  rank 11: 1/alpha for P1/P2 = 1, 3, 10: 0.0 6.9 14.6 | at 25: P1/P2 = 51, gravitino 5e+08 GeV, matter index of the larger >= about 6
+    SU(5)   x SU(6)   rank  9: 1/alpha for P1/P2 = 1, 3, 10: 0.0 5.2 11.0 | at 25: P1/P2 = 1.9e+02, gravitino 2e+03 GeV, matter index of the larger >= about 3
+    1/alpha = 25 and gravitino 1e+03 to 1e+06 GeV: 17 pairs, e.g. SU(6) x SU(7), SO(8) x SU(7), SU(5) x SU(6), SU(5) x SO(8) | smaller C [5, 6]
+    1/alpha = 25 and gravitino 1e+07 to 1e+09 GeV: 6 pairs, e.g. SU(7) x SO(10), SO(10) x SO(12), SO(10) x SO(14), SO(10) x E6 | smaller C [7, 8]
+    1/alpha = 25 and gravitino 1e+09 to 5e+11 GeV: 2 pairs, e.g. SO(12) x E6, SO(10) x E7 | smaller C [8, 10]
+  C1 = 5: 1/alpha for a gravitino of 1e10 and 1e4 GeV: 13 24
+  C1 = 7: 1/alpha for a gravitino of 1e10 and 1e4 GeV: 19 34
+  C1 = 9: 1/alpha for a gravitino of 1e10 and 1e4 GeV: 24 43
+  C1 = 18: 1/alpha for a gravitino of 1e10 and 1e4 GeV: 47 86
+7 of 7 checks pass

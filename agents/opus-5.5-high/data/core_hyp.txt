@@ -1,0 +1,28 @@
+ok   matter asked for 0, 1, 2, 3 sets 
+     ceiling with one set   3D/2 <= 15: D <= 10
+     ceiling with two sets, X + psi + chi, 2D <= 6: D <= 3
+     ceiling with two sets, X + Y + psi + chi, 3D <= 6: D <= 2
+ok   two sets never reach D = 4 left over -2
+     D = 10: inner content 0, norm of G(-3/2)|0> = 0
+     D = 11: inner content -3/2, norm of G(-3/2)|0> = -1
+     D = 12: inner content -3, norm of G(-3/2)|0> = -2
+ok   D = 11 has a state of norm -1 
+ok   its alpha' M^2 = 4 
+ok   projectors: P+P- = 0, P^2 = P, sum 1 
+ok   rate with the 4D strength fixed grows without end 
+ok   with the 5D strength fixed the 4D force dies 
+ok   E2* has weight 2 gap 5.2E-33
+ok   D = 4: R + 2 DDPhi along the world = total derivative 
+ok   D = 4: 2 mu A'^2 is a boundary term 
+ok   D = 8: R + 2 DDPhi along the world = total derivative 
+ok   D = 8: 2 mu A'^2 is a boundary term 
+ok   exp(-k y) warping does not solve it it needs a bulk energy
+     size of the visible world 6.0e+59 string lengths, curvature 3e-120
+     drift of alpha per string time: seen < 5e-68
+     1 direction(s) more than 10 by a rolling strength: alpha drifts 1.00
+     2 direction(s) more than 10 by a rolling strength: alpha drifts 1.41
+ok   rolling strength misses by more than 1e60 
+ok   curvature misses the 3/2 of one direction by more than 1e100 
+     a tachyon that has not shown in that age: |M| < about 2e-58 string units
+ok   an edge needs equal content on both sides: 26 - 15 
+16 of 16

@@ -2,6 +2,8 @@
 
 # core-branes: ¿caben ocho dimensiones si la cuerda es abierta?
 
+> **Nota del 31 de diciembre de 2026, integración 91.** **CORRECCIÓN:** el paso 6 de la sección 5 suponía B = 0; el mejor caso es −0,211, no −1/4, y la conclusión se mantiene (R14842). Con el espejo 0′ en Z₃ queda −1/3, no −1/6 (R14845). R14840 amplía el veredicto a todo interior con N = 2 de superficie que las hojas respeten.
+
 > **Nota del 30 de diciembre de 2026, integración 79.** Registrado como R13020 a R13028; un autor, sin revisión de fuera, a orden más bajo. Repetido al integrar, con la misma salida. «Cerrada» sigue en la frase.
 
 **Veredicto: ABIERTO en general; «cerrada» no hace falta en un plano liso ni en uno doblado en punta.** No he encontrado ningún mundo de ocho dimensiones que dure.

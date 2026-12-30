@@ -1,0 +1,89 @@
+1. Polarisations of massless waves (exact)
+   D  light D-2  gravity D(D-3)/2
+   2       0       0
+   3       1       0
+   4       2       2
+   5       3       5
+   6       4       9
+   7       5      14
+   8       6      20
+   9       7      27
+  10       8      35
+  11       9      44
+  12      10      54
+
+2. Mass dimension of each coupling: >= 0 can matter far away (exact power counting)
+                           D=3    D=4    D=5    D=6    D=7    D=8    D=9    D=10   D=11   D=12   
+   gauge force on a quark  1/2    0      -1/2   -1     -3/2   -2     -5/2   -3     -7/2   -4     
+   gauge force on itself   1/2    0      -1/2   -1     -3/2   -2     -5/2   -3     -7/2   -4     
+   scalar^3                3/2    1      1/2    0      -1/2   -1     -3/2   -2     -5/2   -3     
+   scalar^4                1      0      -1     -2     -3     -4     -5     -6     -7     -8     
+   scalar x quark x quark  1/2    0      -1/2   -1     -3/2   -2     -5/2   -3     -7/2   -4     
+   four quarks             -1     -2     -3     -4     -5     -6     -7     -8     -9     -10    
+   non-negative: {'gauge force on a quark': [3, 4], 'gauge force on itself': [3, 4], 'scalar^3': [3, 4, 5, 6], 'scalar^4': [3, 4], 'scalar x quark x quark': [3, 4], 'four quarks': []}
+
+3. Strength of colour one fermi away, 1e18 string lengths, a0 = 1/50, no loops
+  D= 4: 10^(-1.7)
+  D= 5: 10^(-19.7)
+  D= 6: 10^(-37.7)
+  D= 7: 10^(-55.7)
+  D= 8: 10^(-73.7)
+  D= 9: 10^(-91.7)
+  D=10: 10^(-109.7)
+  D=11: 10^(-127.7)
+  D=12: 10^(-145.7)
+
+4. ESTIMATE with one loop: strength at the string needed to grow, 2 pi (D-4)/b,
+   and decimals to which it must be tuned to become strong only at 1e18 lengths
+   D   b=7    b=11   decimals
+   5   0.90   0.57   18
+   6   1.80   1.14   36
+   7   2.69   1.71   54
+   8   3.59   2.28   72
+   9   4.49   2.86   90
+  10   5.39   3.43   108
+  11   6.28   4.00   126
+  12   7.18   4.57   144
+
+5. n directions closed at R: a4 = a0 / R^n, measured 1/a4 = 50 (25 with partners)
+   n   R<= (a0=1, 1/50)   R<= (a0=1, 1/25)   R<= (a0=1/2, 1/50)
+   1          50.0               25.0               25.0
+   2           7.1                5.0                5.0
+   3           3.7                2.9                2.9
+   4           2.7                2.2                2.2
+   5           2.2                1.9                1.9
+   6           1.9                1.7                1.7
+   If R is larger the proton is lighter still: n = 1, a0 = 1/50, b = 7
+   R = 1: body = 10^(-19) string masses
+   R = 2: body = 10^(-39) string masses
+   R = 4: body = 10^(-79) string masses
+   R = 8: body = 10^(-157) string masses
+
+6. Classical lump of size R: M R = 1/a(R), so M = R^(D-5)/a0
+  D=4: M(R=1), M(R=10), M(R=100) at a0 = 1/25: ['25', '2.5', '0.25']
+  D=5: M(R=1), M(R=10), M(R=100) at a0 = 1/25: ['25', '25', '25']
+  D=6: M(R=1), M(R=10), M(R=100) at a0 = 1/25: ['25', '250', '2500']
+  D=7: M(R=1), M(R=10), M(R=100) at a0 = 1/25: ['25', '2500', '250000']
+  D=8: M(R=1), M(R=10), M(R=100) at a0 = 1/25: ['25', '25000', '2.5e+07']
+
+7. Size times mass of the proton: 0.84 fm x 938 MeV / 197.3 MeV fm = 3.99
+
+8. Three equal pieces in D dimensions do not bind if a <= (D-3)^2/2 (R13462)
+   {5: 2.0, 6: 4.5, 7: 8.0, 8: 12.5, 9: 18.0, 10: 24.5, 11: 32.0, 12: 40.5}
+
+9. What each fact leaves, D = 2 to 26
+   hand (CPT):       [4, 8, 12, 16, 20, 24]
+   two-way waves:    4 and above
+   self-made proton: 4 and below (estimate); D = 2, 3 stay in with light pieces
+
+Checks: 10 of 10
+   ok   two polarisations of light, or a shear wave, need D >= 4
+   ok   nothing that touches a quark or a gauge field survives above D = 4
+   ok   the only exception is scalar^3, and only up to D = 6
+   ok   D = 4, 1/a = 48: more than 1e18 lengths
+   ok   D >= 5 with a0 <= 1/2: never strong, b = 7 or 11
+   ok   no quark, D = 5: threshold is 2 pi/11
+   ok   above D = 4 no classical lump is lighter than 1/a0 string masses
+   ok   waves + proton leave only 4
+   ok   hand + proton leave only 4
+   ok   hand alone, with ceiling 10, leaves 4 and 8

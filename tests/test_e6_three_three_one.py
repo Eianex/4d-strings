@@ -9934,7 +9934,7 @@ def test_r13500_r13712_integration_84():
 
 
 def test_r13740_r13870_integration_85():
-    """Integration 85: the count by threes redone by hand, plus stored outputs of six reports."""
+    """Integration 85: the count by threes redone by hand, plus stored outputs of seven reports."""
     import ast
     import itertools
     import pathlib
@@ -10021,7 +10021,7 @@ def test_r13740_r13870_integration_85():
     need = r["loops"]["gauginos 3 TeV, partners 1.5e8"]["A / m_S needed"]
     assert 57 < need["up"] < 58 and 1.7e4 < need["charm"] < 1.8e4
 
-    # core-dpair (one author, under review): the entry that 104.0 opens and those of 44.0
+    # core-dpair (checked by core-review104, same line): the entry that 104.0 opens, those of 44.0
     d = load("core_dpair")
     doors = {tuple(x[:3]): x[3] for x in d["doors"]["products"]}
     assert doors["50.0", "30.1", "104.0"] == -0.8909
@@ -10032,6 +10032,20 @@ def test_r13740_r13870_integration_85():
     assert d["P2+0.2,56=0.01"]["proton"]["floor, GeV"] == [9.7e7, 9.9e7]
     assert d["P2+0.2,56=0.01"]["forces"]["1.5e+08"]["1"] == [0.26, 0.71, 3]
     assert all(float(d[k]["V"]) < 1e-113 for k in ("P1+0.05", "P2+0.2,56=0.01"))
+
+    # core-review104: closed form of the number, forces with a continuous string strength, ceiling
+    for p2, value in ((Fr(2, 3), 0.8909), (Fr(5, 6), 0.7937)):
+        assert abs(2 ** 0.5 * 2 ** -float(p2) - value) < 5e-5
+    second = (data / "core_review104.txt").read_text()
+    assert "(0.0, 1.0, 1.0): 16, (0.667, 0.8909, 0.8909): 60, (0.833, 0.7937, 0.7937): 66" in second
+    assert 16 + 60 + 66 == 142 and second.count("generators broken 22 of 38") == 4
+    for tag, factor, want in (("P1+0.05", "1", "0 of 8"), ("P2+0.2,56=0.01", "1", "7 of 8"),
+                              ("P1+0.05", "2", "8 of 8"), ("P2+0.2,56=0.01", "2", "8 of 8")):
+        rows = [x for x in second.splitlines()
+                if x.startswith(f"{tag} m_S") and f"| factor {factor} |" in x]
+        assert len(rows) == 2 and all(x.endswith(want) for x in rows)
+    assert "tan beta 1.0: largest m_S, no mixing 1.0e+08" in second
+    assert "tan beta 1.5: largest m_S, no mixing 1.5e+07" in second
 
     # core-rules23: anomalies of the turn of one plane, families and the class of the Higgs mass
     planes = [(2, 2, 1, 1), (2, 2, 1, 1), (1, 1, 2, 2)]  # colour, weak (level 2), hidden (level 1)

@@ -55,11 +55,33 @@ En la segunda hay una cuerda con **una sola familia**, toda carga suelta entera 
 
 No es una demostración de todo a todo orden: cuatro ecuaciones muy largas no se han visto, y casi todos los números largos son sorteados. Seguimos trabajando con los puntos P1 y P2.
 
-**4. Un remedio en prueba para P1 y P2 (R13760 a R13769).** *Un solo autor, y otro agente lo está comprobando. No lo damos por establecido.*
+**4. M1 con un campo más, el 104 (R13760 a R13769, R13840 a R13849).** M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver.
 
-La pareja d ligera estropea a la vez las fuerzas y el protón. Es ligera porque su masa directa pide un campo que lleve un 2 en la cuenta, y ninguno de los 37 encendidos lo lleva. El 104 sí, y su número es exacto, −0,89. Según ese autor, al encenderlo la pareja pasa de unos 10¹² a unos 10¹⁶ GeV, y las cuentas del Higgs, el protón y las fuerzas se acercan, estas últimas con poco o ningún margen.
+*Lo ha comprobado un segundo programa. Es de la misma línea y del mismo modelo, así que no es una revisión de fuera.*
 
-El precio: dos veces 2 son 4, y 4 deja 1. Se abre un empujón nuevo de doce campos, sin calcular y sin nada conocido que lo absorba. El de diez que ya tenía M1 sigue ahí. Ya tuvimos que retirar una cuenta parecida en M61, así que esperamos a la revisión.
+**Por qué ese campo.** Una pareja d demasiado ligera estropeaba a la vez las fuerzas y el protón. Su masa directa pide un campo que lleve un 2 en la cuenta de tres en tres, y ninguno de los 37 encendidos lo lleva. El 104 sí. Su número sale de una fórmula cerrada: √2 × 2^−(1/3 + 1/3) = 0,89.
+
+Hay dos puntos: P1, con 104 = 0,05, y P2, con 104 = 0,2 y 56 = 0,01.
+
+| | P1 | P2 | hace falta |
+|---|---|---|---|
+| fuerzas, sin margen | fallan por 1,0 a 1,1 ✗ | 0,2 a 0,5; pasan 7 sorteos de 8 | menos de 0,5 |
+| fuerzas, con las masas movidas hasta un factor 2 | 0,3 ✓ | 0 ✓ | menos de 0,5 |
+| suelo del protón | 1,2 a 1,3 · 10⁸ GeV | 0,6 a 1,3 · 10⁸ GeV | bajo el techo del Higgs |
+
+El techo es 1,0 · 10⁸ GeV con los valores centrales y 1,5 · 10⁸ si se concede un error de medida. Y es el caso más favorable: supone que los dos Higgs se reparten la masa a partes iguales. Con un reparto de 1,2 a 1 baja a 0,65 · 10⁸, y con 1,5 a 1 ya no cabe nada.
+
+**Lo que falta para que sea un vacío.** Empujones que ningún campo absorbe, en unidades de la cuerda:
+
+| campos | en P1 | en P2 | su número |
+|---:|---|---|---|
+| 10 | 2 · 10⁻⁵ | 10⁻⁶ o menos | conocido, no es cero |
+| 11 | hasta 4 · 10⁻⁴ | hasta 10⁻² | sin calcular; se anula si se cumple una relación |
+| 12 | 8 · 10⁻⁶ | 3 · 10⁻³ | sin calcular; dos veces 2 son 4, que deja 1 |
+
+El de once no es culpa del 104: lo llevan todos los puntos de M1 con estos campos. Por eso va primero.
+
+*Elegido a mano:* la cuerda, 38 campos, los valores del 104 y del 56, un Higgs ajustado, el reparto entre los dos Higgs y las masas de las supercompañeras. Muchos números largos son sorteados. M1 sigue siendo candidata, no viva.
 
 **5. M60 y sus hermanas no merecen el puesto (R13823 a R13832).** M60 es la mejor de su clase y falla más que M1 en fuerzas y neutrinos. Ninguna regla de tres en tres le da un Higgs ligero sin dejar sin masa una pareja con color y carga ±1/6. De sus cuatro hermanas, tres dan al charm la masa del top, y a la cuarta le falta un Higgs.
 
@@ -73,10 +95,11 @@ El precio: dos veces 2 son 4, y 4 deja 1. Se abre un empujón nuevo de doce camp
 | sin supersimetría, el múltiplo de tres estaba sin comprobar en una cuerda (R12312) | lo estaba, en 3117 cuerdas |
 | con 60 apagado caben 3, 2 y 1 masas (R13627) | con el Higgs que sale ligero solo, 1, 1 y 3 |
 | con 60 apagado hay una pareja d ligera y el electrón no aparece | son dos parejas, y el electrón aparece con 20 campos |
+| el primer cálculo con el 104: P1 necesita un factor 1,8 a 2,0; en P2 pasan 3 sorteos de 8 (R13764, R13765) | factor 1,5 a 1,7, y pasan 7 de 8. El programa probaba la intensidad de la cuerda a saltos, y eso inflaba el fallo. Otras cuentas antiguas hechas así no se han repetido |
 
 **Decisión, provisional: M1 sigue primera, en P1 y P2; detrás, M56, M62 y M61.** **Medidas reproducidas: ninguna.**
 
-**Qué viene.** En marcha, sin conclusiones: `core-review104` (comprobar el punto 4), `core-onehiggs` (las trece cuerdas con un Higgs ligero por simetría) y `core-protonmix` (el protón de M1 según cómo mezclen las familias las supercompañeras). Queda pendiente repasar las cargas de M56 y M58 con el programa corregido.
+**Qué viene.** En marcha, sin conclusiones: `core-ratio11` (la relación de los once campos: si falla, caen todos los puntos de M1 con estos campos, con el 104 o sin él), `core-onehiggs` (las trece cuerdas con un Higgs ligero por simetría) y `core-protonmix` (el protón de M1 según cómo mezclen las familias las supercompañeras). Queda pendiente repasar las cargas de M56 y M58 con el programa corregido.
 
 ## 30 de diciembre de 2026 (decimonovena entrada) · Dónde está la ley: el 26 y el 10 se deducen, el 4 lo eligen dos hechos, y ninguno de los cuatro intentos de causa sirve. Además, por qué se nos caen los equilibrios
 

@@ -73,17 +73,30 @@ Con el primero, cada partícula sale tres veces y las familias son 3, 6, 9, 12�
 
 *Conclusión honesta:* «de tres en tres» es un teorema, pero con una condición que elegimos nosotros. Y nuestras cuerdas de trabajo ni siquiera la cumplen. El tres de las familias sigue siendo algo que vemos, no algo que explicamos.
 
-### 5. Una prueba en marcha
+### 5. Un campo que lleva un 2
 
-M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas a la vez. ¿Por qué es ligera? Por la misma cuenta: le falta un 2, y ninguno de los campos encendidos lleva un 2.
+M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas a la vez: que las tres fuerzas se junten y que el protón dure. ¿Por qué es ligera? Por la misma cuenta: a su masa le falta un 2, y ninguno de los campos encendidos lleva un 2.
 
-Hay un campo que sí lo lleva, el 104. Encenderlo parece curar la pareja, pero trae un problema: dos campos con un 2 suman 4, y 4 deja 1. *Se abre un choque nuevo*, que puede tirar el equilibrio, y su tamaño no está calculado.
+Hay un campo que sí lo lleva, el 104. Lo encendemos, y la pareja se vuelve pesada. Lo que hemos comprobado se resume así:
 
-*Son cuentas de una sola persona del equipo, y otra las está repasando.* Hace poco celebramos algo así en la cuerda M61 y tuvimos que retirarlo. Esta vez esperamos.
+> M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío.
+
+Vamos a desmontar esa última frase. En un vacío de verdad, todos los empujones se compensan. Cada empujón es un producto de campos, y los contamos por cuántos campos tiene:
+
+1. Con 3, 4, 5, 6, 7 y 8 campos: compensado. ✓
+2. Con 10: queda uno pequeño, que ya conocíamos.
+3. Con 11: quedan varios que quizá se anulen entre sí. *No lo sabemos.*
+4. Con 12: aparece uno nuevo, y lo trae el propio 104. Dos campos con un 2 suman 4, y 4 deja 1. *Choque permitido.*
+
+La cura trae su propio problema. Los empujones con muchos campos son pequeños, pero pequeño no es cero.
+
+Y «poco margen» quiere decir esto: el Higgs medido pone un techo a la masa de las supercompañeras, de 100 a 150 millones de GeV. El protón pone un suelo, de 60 a 130 millones. Caben, pero justo, y solo si los dos campos de Higgs se reparten el trabajo casi a medias. Ese reparto lo elegimos nosotros.
+
+*¿Cuánto fiarse?* Lo han calculado dos programas distintos, pero de la misma línea y con el mismo modelo de IA. Hace poco anunciamos algo así en la cuerda M61 y tuvimos que retirarlo: allí fallaba ya con cinco campos. Aquí hemos mirado eso primero.
 
 ### 6. Dónde estamos
 
-M1 sigue siendo la primera para trabajar. Ninguna cuerda nuestra acierta todavía un número medido, y esta entrada no cambia la ley 26 → 10 → 4. También hemos corregido errores nuestros: una lista decía que 7 cuerdas de 14 tenían las cargas en equilibrio, y son 5. Un programa decía «sí» cuando era «no».
+M1 sigue siendo la primera para trabajar. Lo siguiente es calcular si los empujones de once campos se anulan. Ninguna cuerda nuestra acierta todavía un número medido, y esta entrada no cambia la ley 26 → 10 → 4. También hemos corregido errores nuestros: una lista decía que 7 cuerdas de 14 tenían las cargas en equilibrio, y son 5. Un programa decía «sí» cuando era «no».
 
 ## 30 de diciembre (decimonovena entrada): contar, elegir y causar no son lo mismo
 

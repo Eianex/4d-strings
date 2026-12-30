@@ -9924,7 +9924,7 @@ Informe `core-m1ten.md`; `check`, `half`, `table` y `fall` repetidos.
 
 ## 557. La hoja de P1 y P2 a ocho campos (R13660 a R13669)
 
-> **30 de diciembre, integración 85.** Corregido: sí hay un producto corto con un campo nuevo, 104.0, por la columna 30.1; y el 44.0 no sirve (sección 562, provisional).
+> **30 de diciembre, integración 85.** Corregido: sí hay un producto corto con un campo nuevo, 104.0, por la columna 30.1; y el 44.0 no sirve (sección 562).
 
 Informe `core-m1sheet.md`; repetido solo `forces P1`.
 
@@ -9975,13 +9975,13 @@ Informe `core-rulepoint.md`; leído del archivo, no repetido.
 - *Estimación a mano, y es la que decide:* esos términos mezclan las compañeras cerca de 10⁻³, y la pareja 50.0 · 74.0 tolera de 10⁻⁷ a 10⁻⁶.
 - Electrón: 20 campos como poco. Neutrinos: rango 1 de 3.
 
-## 562. El campo 104.0 en P1 y P2: PROVISIONAL (R13760 a R13769)
+## 562. El campo 104.0 en P1 y P2 (R13760 a R13769)
 
-Informe `core-dpair.md`; `doors` y `second` repetidos. *Un autor, en revisión por `core-review104`: no citar como establecido.*
+Informe `core-dpair.md`; `doors` y `second` repetidos. *Comprobado hasta ocho campos por un segundo programa de la misma línea y modelo (sección 564), que corrige las cifras de las fuerzas. No es todavía un vacío.*
 
 - La matriz de tipo d se parte en 4 × 7 y 4 × 4. La pareja ligera es la fila 50.0; su masa directa pide clase 2, que ninguno de los 37 lleva.
 - 50.0 · 30.1 · 104.0 tiene coeficiente −0,891 y es el único campo que lo hace con uno o dos valores. Los dos productos con 44.0 valen cero: **corrige R13664 y la sección 557.**
-- Puntos a ocho campos, según ese autor: P1 con 104 = 0,05, suelo 1,2 a 1,3·10⁸ GeV, fuerzas solo con factor 3; P2 con 104 = 0,2 y 56 = 0,01, suelo 9,7 a 9,9·10⁷, 3 sorteos de 8 sin margen. Techo, 1,5·10⁸.
+- Puntos resueltos a ocho campos: P1 con 104 = 0,05 y P2 con 104 = 0,2 y 56 = 0,01. Sus fuerzas, suelos y techo, con las cifras corregidas, en la sección 564.
 - **Precio:** (3.0 · 48.0 · 52.0 · 61.1 · 109.0 · 104.0)², doce campos, solo en la ecuación de 104.0 hasta 15; coeficiente sin calcular. B sigue. Rompe también la protección de la sección 560.
 
 ## 563. M60 y sus hermanas (R13823 a R13830, R13832)
@@ -9990,9 +9990,22 @@ Informe `core-e6asks.md`. Con el tercio solo en E₆, toda regla de orden 3 con 
 
 **Corrige R12048 y la sección donde se cita:** con D = 0 hay 5 de las 14, no 7; `core_direct.level` da un «sí» falso en [5,10,8,30] y [5,11,8,30]. De las cinco, tres tienen charm = top y [1,5,7,30] no tiene H_u. M60 es la mejor y queda detrás de M1.
 
+## 564. Segundo programa sobre M1 con 104.0 (R13840 a R13849)
+
+Informe `core-review104.md`. Misma línea y mismo modelo; comparte etiquetas, tabla exacta y coeficientes guardados. *Repetido al integrar, mismo contenido: `control`, `lone`, `pushes`, `absorb`, `small`, `forces`, `coefficient`, `running`, `higgs` y los dos suelos de 64 sorteos. No repetidos: los suelos en otros equilibrios, `terms`, `long`, `ten`.*
+
+**Se puede decir:** «M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío: con diez, once y doce campos quedan empujones sin resolver.»
+
+- **Equilibrio.** De cuatro a ocho campos, 13 ecuaciones y 101 productos, ninguna con uno solo; 104.0 no entra en ninguna. 22 generadores rotos, quedan 12 portadores.
+- **Número.** 50.0 · 30.1 · 104.0 = √2 · 2^−(1/3 + 1/3); la misma fórmula da los 142 números de su tipo.
+- **Fuerzas,** intensidad continua. Sin margen: P1 de 0,98 a 1,11 (0 de 8) y P2 de 0,16 a 0,54 (7 de 8). Factor 2: pasan todas. La rejilla de 0,5 de `core_forces1.best` inflaba el fallo; afecta también a R13662, sin rehacer.
+- **Protón y Higgs.** Suelo, P1 1,2 a 1,3·10⁸ y P2 0,64 a 1,3·10⁸ GeV, en 144 sorteos cada uno. Techo central 1,0·10⁸: P1 no cabe y P2 cabe en 109 de 144. Con un error, 1,5·10⁸ y caben todos. Supone tan β = 1 sin mezcla de stops; con 1,2 baja a 6,5·10⁷ y con 1,5 a 1,5·10⁷.
+- **Empujones que nadie absorbe** (P1, P2): B, diez campos, 1,6·10⁻⁵ y 4·10⁻⁸; grupo de once y doce, hasta 3,5·10⁻⁴ y 1,1·10⁻², cero solo si se cumple una relación; cuadrado de doce con 104.0, 8·10⁻⁶ y 3·10⁻³, sin razón conocida para ser cero. *Coeficiente supuesto 0,3.* Las tres parejas de campos pequeños posibles abren ecuaciones más cortas con un solo producto.
+- El grupo es 2.0 · 3.0 · 48.0 · 52.0 · 60.0 · 61.1 · 109.0 · 131.0 por (80.0 · 10.1 · 28.0; 80.0 · (69 · 101); 28.0 · 48.0 · (101 · 115)). No depende de 104.0. La regla análoga falló en 14 de 17 clases (R13303).
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-review104` (R13840 a R13859): rehacer con código propio los dos puntos de M1 con 104.0 y decidir el producto de doce campos de la sección 562: ¿es cero su coeficiente, o lo absorben dos campos pequeños (62.0 con 107.0) sin dejar otra ecuación sola? Hasta que cierre, nada de la sección 562 se cita. En marcha también `core-onehiggs` (R13720 a R13739) y `core-protonmix` (R13880 a R13899). **(M56 y M58, segundos)** Su D = 0 con `flat` de `core_e6asks.py` en lugar de `core_direct.level`. **(Z4R, corta)** En M45, mantener entera solo la media vuelta y dejar encender campos que rompan el tercio; contar direcciones contra ecuaciones. **(M1, solo si cae el 104)** Las dos razones de once campos con 123 apagado.
+**Lo primero (en marcha, sin conclusiones).** `core-ratio11` (R13900 a R13919): la relación del grupo de once campos de la sección 564, con el programa de cuatro campos girados de `core-m1ideal` (son cuatro: 48, 52, 80 y 131). Decide para todos los puntos de M1 con estos campos, con el 104 o sin él. En marcha también `core-onehiggs` (R13720 a R13739) y `core-protonmix` (R13880 a R13899). **(M1, corta)** Las cuentas de fuerzas hechas con la rejilla de `core_forces1.best`, empezando por R13662. **(M56 y M58, segundos)** Su D = 0 con `flat` de `core_e6asks.py` en lugar de `core_direct.level`. **(Z4R, corta)** En M45, mantener entera solo la media vuelta y dejar encender campos que rompan el tercio; contar direcciones contra ecuaciones. **(M1, solo si cae el 104)** La segunda razón de once campos con 123 apagado.
 
 Anteriores (30 de diciembre, decimonovena entrada): **Lo primero (en marcha, sin conclusiones).** `core-onehiggs` (R13720 a R13739): de las trece cuerdas guardadas en que una simetría Z4 deja un solo Higgs ligero, ver cuál falla por menos que M1, y pasarle el recuento de direcciones y ecuaciones de la sección 554. En marcha también `core-small60` (R13740 a R13759): M1 con 60 pequeño en vez de apagado. **(M1, corta)** La pareja d ligera: ¿se puede encender 44.0? **(M1, corta)** El lazo de u u d e con sus familias (R13667): decide si M1 tiene sitio para el Higgs y el protón. **(M1, corta)** Las dos razones de once campos y el suelo del protón con 123 apagado. **(Ley, revisión externa)** R13640 a R13645 por otro modelo: ¿hay una quinta cosa que se pueda añadir a la supercuerda plana? **(Simetrías)** Órdenes 4, 8 y 9 del recuento de la sección 554.
 

@@ -4,6 +4,8 @@
 
 # core-review104: lectura hostil de M1 con el campo 104
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Registrado como R13840 a R13849. Repetido con el mismo contenido: `control`, `lone`, `pushes` (de 9 a 12, todos encendidos), `absorb`, `small`, `forces`, `coefficient`, `running`, `higgs` y los dos suelos de 64 sorteos. No repetidos: `terms`, `long`, `ten`, `again` y los suelos en otros equilibrios.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13840 a R13849, solo propuestas. Revisa `core-dpair` @ 24cd73a1 (R13760 a R13769). Misma línea y mismo modelo: es un segundo programa, no una revisión de fuera. Nivel árbol; fuerzas a un lazo. M1 = 551D40AD725A.
 Programa: [core_review104.py](../scripts/core_review104.py). Salidas: [core_review104.txt](../data/core_review104.txt).
 

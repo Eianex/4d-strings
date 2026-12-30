@@ -715,4 +715,5 @@
 ~reglatres|leytresmenor|otro papel del tercio: aquí decide choques, allí copias
 ~reglatres|x551p104|el campo que lleva el 2 que faltaba
 ~x551p104|x551p1p2|parte de esos dos puntos
+~x551p104|higgsproton|caben, con poco margen
 ~unafamilia|a2c|la misma red derecha

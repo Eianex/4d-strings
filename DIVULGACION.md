@@ -1,6 +1,193 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimoctava entrada): no son los átomos, es el protón
+## Lo último (30 de diciembre, vigésima entrada): contar de tres en tres
+
+**En una frase.** El número 3 deja una huella en nuestras cuatro dimensiones: una cuenta sencilla que decide qué choques entre partículas existen. Y sobre las tres familias, hemos aprendido cuándo salen de tres en tres y que esa condición la elegimos nosotros.
+
+### 1. Una cuenta que cabe en los dedos
+
+Coge un número y quítale grupos de tres hasta que no puedas más. Lo que sobra es lo que nos importa:
+
+> 1 deja 1. 2 deja 2. 3 deja 0. 4 deja 1. 5 deja 2. 6 deja… *sigue tú*.
+
+Es un reloj de tres horas. En **M1**, la cuerda con la que trabajamos, cada partícula lleva un 0, un 1 o un 2. La regla es esta: **un choque existe solo si la suma deja 1.**
+
+Una masa también es un choque: el de una partícula con el campo de Higgs. M1 usa dos campos de Higgs, uno que lleva un 1 y otro que lleva un 2. Probemos:
+
+1. **El top.** Sus dos mitades, la zurda y la diestra, llevan 0 y 0, y su Higgs lleva 1. Suma: 0 + 0 + 1 = 1. Deja 1. *Existe: el top pesa.*
+2. **El bottom.** Llevan 1 y 1, y su Higgs lleva 2. Suma: 1 + 1 + 2 = 4. Quita un grupo de tres: 4 − 3 = 1. *Existe: el bottom pesa.*
+3. **El propio Higgs.** Para pesar por su cuenta tendrían que chocar los dos: 1 + 2 = 3. Deja 0. *No existe: el Higgs queda ligero.*
+
+Ahora el charm: 0, 1 y un Higgs con 1. *Haz tú la suma.* Sale 2, y 2 no vale. El charm se queda sin masa.
+
+### 2. De dónde sale la cuenta
+
+En la cuerda hay seis direcciones que no vemos. Forman tres planos, y cada uno es una red de triángulos.
+
+Gira **un solo plano** un tercio de vuelta. Los triángulos caen encima de triángulos y nada ha cambiado. Eso es una simetría, y toda simetría deja una regla. Esta deja la nuestra: el 0, el 1 y el 2 dicen cuántos tercios de vuelta gasta cada partícula.
+
+¿Y si giras los tres planos a la vez? Es lo que se hace para construir la cuerda. Entonces 1/3 + 1/3 + 1/3 = 1, una vuelta entera, como no hacer nada. *Por eso la regla no sale de la construcción, sino de su hermana de un solo plano.* Comprobado con números exactos en los 128 campos neutros de M1.
+
+### 3. Lo que acierta y lo que falla
+
+| | con la regla entera | en el mundo |
+|---|---|---|
+| top, bottom, tau, muon | pueden pesar | pesan ✓ |
+| Higgs | ligero, sin tocar nada | ligero ✓ |
+| up, down, extraño, charm | masa cero | pesan ✗ |
+| protón | la regla no lo protege | dura muchísimo ✗ |
+
+Lo del Higgs es bonito: normalmente hay que ajustarlo a mano. Pero el precio es alto, y no es mala suerte de M1. Al sumar los números de todas las partículas sale una cuenta obligada:
+
+> **Higgs = 1 + (lo que falta en los quarks de tipo down) − (lo que falta en los electrones y sus primos)**
+
+- Si no falta nada: 1 + 0 − 0 = 1. Y 1 es lo permitido, así que el Higgs pesa muchísimo. *Mal.*
+- En M1 falta un 2 en los quarks: 1 + 2 − 0 = 3, que deja 0. El Higgs es ligero, y a cambio hay quarks sin masa.
+
+O sea, con esta regla entera no se puede tener todo. *Demostrado a mano, para cuerdas con cargas enteras y sin más parejas ligeras.* Nos ahorra buscar algo que no existe.
+
+¿Y romper la regla un poquito? Lo hemos mirado. Para que el quark extraño pese lo suyo hace falta romperla en una décima. El equilibrio aguanta una millonésima. Ese punto de M1 se queda en la reserva: es el más firme que tenemos, pero le faltan cuatro quarks.
+
+### 4. ¿Y las tres familias?
+
+La materia viene en tres copias: el electrón, el muon y el tau son iguales salvo en la masa. ¿Las hace el tercio de vuelta?
+
+**Paso 1: los puntos quietos de un plano.** Pinta una red de triángulos y gírala un tercio alrededor de una esquina. ¿Qué puntos no se mueven? La esquina, el centro de un triángulo que apunta hacia arriba y el centro de uno que apunta hacia abajo. **Tres puntos.** (Las demás esquinas y centros son copias de esos.)
+
+**Paso 2: tres planos.** Cada plano aporta 3: 3 × 3 × 3 = **27** sitios donde puede quedarse pegada una partícula.
+
+**Paso 3: repartirlos.** Aquí la cuerda es especial. Tiene dos lados, y solo giramos uno, el derecho. Por eso los 27 sitios no son todos copias. Una parte solo son etiquetas, que unen el lado que gira con el lado de las cargas. Con etiquetas distintas, las partículas son distintas, no copias. La cuenta es:
+
+> copias × copias × etiquetas = 27
+
+Y las etiquetas dependen de cómo esté hecho el espacio interno. Hay dos maneras posibles:
+
+| espacio interno | etiquetas | la cuenta | puntos quietos que son copias |
+|---|---:|---|---:|
+| el más trabado (se llama E₆) | 3 | 3 × 3 × 3 = 27 | **3** |
+| tres planos sueltos | 27 | 1 × 1 × 27 = 27 | **1** |
+
+Con el primero, cada partícula sale tres veces y las familias son 3, 6, 9, 12… Con el segundo salen de una en una. Lo hemos calculado: con el primero, solo múltiplos de tres. Con el segundo, 1, 2, 3, 4, 5, 6, 7, 8, 9 y 12.
+
+**Paso 4: ¿nos obliga algo a usar el primero?** Hemos buscado una razón en lo que se observa, y no aparece. Hay una cuerda del segundo tipo con una sola familia, nuestras 12 fuerzas y ninguna carga rara suelta. No es nuestro mundo, porque tiene una familia y no tres. Pero demuestra que nada de lo demás prohíbe esa opción.
+
+*Conclusión honesta:* «de tres en tres» es un teorema, pero con una condición que elegimos nosotros. Y nuestras cuerdas de trabajo ni siquiera la cumplen. El tres de las familias sigue siendo algo que vemos, no algo que explicamos.
+
+### 5. Un campo que lleva un 2
+
+M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas a la vez: que las tres fuerzas se junten y que el protón dure. ¿Por qué es ligera? Por la misma cuenta: a su masa le falta un 2, y ninguno de los campos encendidos lleva un 2.
+
+Hay un campo que sí lo lleva, el 104. Lo encendemos, y la pareja se vuelve pesada. Lo que hemos comprobado se resume así:
+
+> M1, con un campo más encendido, tiene un punto elegido a mano donde el equilibrio se cumple hasta ocho campos, quedan justo nuestras 12 fuerzas, y las tres intensidades, el Higgs y el protón caben a la vez, con poco margen. No es todavía un vacío.
+
+Vamos a desmontar esa última frase. En un vacío de verdad, todos los empujones se compensan. Cada empujón es un producto de campos, y los contamos por cuántos campos tiene:
+
+1. Con 3, 4, 5, 6, 7 y 8 campos: compensado. ✓
+2. Con 10: queda uno pequeño, que ya conocíamos.
+3. Con 11: quedan varios que quizá se anulen entre sí. *No lo sabemos.*
+4. Con 12: aparece uno nuevo, y lo trae el propio 104. Dos campos con un 2 suman 4, y 4 deja 1. *Choque permitido.*
+
+La cura trae su propio problema. Los empujones con muchos campos son pequeños, pero pequeño no es cero.
+
+Y «poco margen» quiere decir esto: el Higgs medido pone un techo a la masa de las supercompañeras, de 100 a 150 millones de GeV. El protón pone un suelo, de 60 a 130 millones. Caben, pero justo, y solo si los dos campos de Higgs se reparten el trabajo casi a medias. Ese reparto lo elegimos nosotros.
+
+*¿Cuánto fiarse?* Lo han calculado dos programas distintos, pero de la misma línea y con el mismo modelo de IA. Hace poco anunciamos algo así en la cuerda M61 y tuvimos que retirarlo: allí fallaba ya con cinco campos. Aquí hemos mirado eso primero.
+
+### 6. Dónde estamos
+
+M1 sigue siendo la primera para trabajar. Lo siguiente es calcular si los empujones de once campos se anulan. Ninguna cuerda nuestra acierta todavía un número medido, y esta entrada no cambia la ley 26 → 10 → 4. También hemos corregido errores nuestros: una lista decía que 7 cuerdas de 14 tenían las cargas en equilibrio, y son 5. Un programa decía «sí» cuando era «no».
+
+## 30 de diciembre (decimonovena entrada): contar, elegir y causar no son lo mismo
+
+*Precisión, 30 de diciembre, vigésima entrada: el punto de M1 que protege el equilibrio tiene también un Higgs ligero sin ajuste, pero cuatro quarks le quedan sin masa. Está en reserva.*
+
+**En una frase.** El 26 y el 10 salen obligados por una cuenta. El 4 lo elegimos mirando nuestro mundo, y dos cosas distintas que vemos señalan el mismo 4. Qué lo *causa* sigue sin saberse.
+
+### 1. Tres palabras que se confunden
+
+Imagina un ascensor parado en la cuarta planta.
+
+- **Contar.** El edificio tiene 10 plantas y hay 6 por encima. Entonces está en la 10 − 6 = 4. La resta es correcta, pero usa el 6, y el 6 es otra manera de decir dónde está.
+- **Elegir.** Ves un árbol por la ventana, justo a la altura que solo tiene la cuarta. Ya sabes en qué planta estás. El árbol no paró el ascensor.
+- **Causar.** Alguien pulsó el botón.
+
+Ahora la ley, paso a paso. El «+ 2» de cada línea es el largo de la cuerda y el tiempo:
+
+1. Una cuerda que vibra. Cada dirección aporta 1/24, y la primera vibración cuesta 1. Hacen falta 24. **24 + 2 = 26.** *Obligado.*
+2. Con materia de espín 1/2, como el quark. Cada dirección aporta 1/16, y la vibración cuesta 1/2. Hacen falta 8. **8 + 2 = 10.** *Obligado.*
+3. Seis de las ocho se cierran. **8 − 6 = 2, y 2 + 2 = 4.** Esto es *contar*. ¿Por qué se cierran seis? No lo sabemos.
+
+Alguna vez escribimos que 8 − 6 = 2 era la causa. No lo es, y lo hemos corregido donde lo decía.
+
+### 2. Los dos árboles de la ventana
+
+**Primero: la mano.** La fuerza débil solo toca a las partículas zurdas. Un quark zurdo la siente; un antiquark zurdo, no. Bajamos de dos en dos: en 10 dimensiones eso no cabe, en 8 no, en 6 no, **en 4 sí**. *Con sus condiciones: entre ellas, que el color trate igual a las dos manos.*
+
+**Segundo: el protón.** Pesa poquísimo comparado con una cuerda, y casi nada de su peso viene de sus quarks. Eso encaja en 4, con nuestros seis quarks.
+
+Son dos hechos que no dependen uno de otro. Que señalen el mismo número da confianza. Pero siguen siendo árboles, no el botón.
+
+### 3. Cuatro botones que no funcionan
+
+Hemos probado cuatro causas, y ninguna sirve en nuestras cuerdas:
+
+| la idea | qué pasa |
+|---|---|
+| una fuerza empuja a abrir cuatro | la intensidad se escurre a cero antes de empujar |
+| los átomos ligeros | los cuerpos ligeros también caben en 2 y 3 |
+| solo en 4 se puede sujetar la intensidad | hay mundos sujetos con 3 y con 7 |
+| cuerdas enrolladas que aprietan como gomas | en las nuestras no hay goma: tras el giro no queda nada enrollado |
+
+La tercera deja algo bonito. Dos fuerzas ocultas pueden frenarse una a otra siendo débiles **solo con 4 dimensiones**. En 5 o más se apagan. En 3 las dos crecen igual de deprisa, y ninguna frena a la otra. Pero hay más maneras de sujetar la intensidad, y por eso no basta.
+
+¿Por qué fallan todas? Porque hay un mundo de manual, plano, con 10 dimensiones, donde las cuerdas interactúan tan poco como se quiera y que dura para siempre. Cualquier regla que se cumpla en 4 y también ahí no puede ser el botón.
+
+### 4. Dos sextos que no son el mismo
+
+El quark lleva una carga de 1/6. Y en una de nuestras cuerdas, dos planos escondidos giran 1/6 de vuelta. ¿Será lo mismo?
+
+- La carga: 1/3 + 1/2 + 1/6 = 1. Una vuelta entera.
+- El giro: 1/6 + 1/6 − 2/6 = 0. Ninguna.
+
+Se pueden atar en una cuerda. Entonces, por cada vuelta queda una carga suelta:
+
+> 1/6, 2/6, 3/6… *sigue tú*.
+
+Esas cargas no se han visto, y a esa cuerda le faltan el electrón y el Higgs. Nada de lo observado obliga a que sean la misma cosa. Tampoco el giro de 1/6 es imprescindible: hay cuerdas de 4 dimensiones que giran en octavos.
+
+Astra ha encontrado una regla para saber cuándo aparece ese giro de 1/6. La hemos repasado por nuestra cuenta y aguanta, con sus condiciones.
+
+### 5. Por qué se nos caen los equilibrios
+
+Un mundo que dura necesita que todos los empujones sumen cero. Cada campo pone una ecuación. Empecemos por lo más pequeño:
+
+1. **Un número y una ecuación.** x · x = 0,1. Entonces x = 0,316. Si llega un empujón minúsculo, x se mueve un poco y ya está. *Aguanta.*
+2. **Dos números y una ecuación.** x · y = 0,1. Puede ser x = 1, y = 0,1. O x = 2, y = 0,05. O x = 4, y = 0,025. *Sigue tú.* Hay toda una línea de respuestas.
+3. **Llega un empujón nuevo que solo depende de x.** Nadie lo frenaba, y x se va de paseo por la línea. *Se pierde.*
+
+Es una bola en una mesa plana: el primer soplo se la lleva. En un cuenco, vuelve al fondo. A nuestras cuerdas les pasa lo de la mesa:
+
+| | números | ecuaciones | sin sujetar |
+|---|---:|---:|---:|
+| M1 | 21 | 10 | 11 |
+| M62 | 19 | 8 | 11 |
+| M61 | 24 | 5 | 19 |
+
+¿Y si encendemos todos los campos, para tener tantas ecuaciones como números? Funciona sobre el papel, pero cuesta dos cosas. Los valores salen grandes y la cuenta deja de ser de fiar. Y se pierde el **Higgs ligero**, porque lo aligerábamos a mano usando justo esos números sueltos.
+
+### 6. M1 sigue la primera, con sus pegas
+
+- **Quitar el empujón.** El problema de M1 era un empujón hecho con diez campos. Probamos a apagarlos uno a uno. Con dos de ellos se quita, pero en un caso el electrón se queda sin masa, y en el otro las fuerzas no se juntan. Con un tercero el equilibrio queda protegido para siempre, y se borran masas de quarks y electrones.
+- **Las fuerzas y el protón.** En sus dos mejores puntos, las tres fuerzas se juntan solo si dejamos a cada masa un margen de 3. El protón y el Higgs siguen sin caber a la vez. Una sola pareja de partículas, demasiado ligera, estropea las dos cosas.
+
+*Son cuentas con código, en parte con números sorteados, de un solo autor.* Ninguna cuerda nuestra acierta todavía un número medido.
+
+**Lo que viene.** Tenemos guardadas trece cuerdas con una simetría que deja ligero un solo Higgs **por una razón**, no a mano. Las estamos releyendo.
+
+## 30 de diciembre (decimoctava entrada): no son los átomos, es el protón
+
+*Precisión, 30 de diciembre, decimonovena entrada: en los otros dos puntos de M1 ya están rehechas las cuentas. Las tres fuerzas se juntan solo con margen, y el protón y el Higgs siguen sin caber a la vez.*
 
 **En una frase.** Dijimos que los átomos ligeros señalan las 4 dimensiones, y era demasiado. Lo que las señala es el protón, que pesa poquísimo aunque su peso casi no venga de sus piezas.
 
@@ -437,6 +624,8 @@ Ese intercambio tiene su gracia: en M1 el color y la fuerza débil nacen iguales
 La ley tiene pasos: sin giro, media vuelta, un tercio y un sexto. ¿Y si el paso donde nace una partícula dijera cuánto pesa?
 
 En M1 hay dos quarks que nacen pagando el mismo 1/6. Uno es ligero. El otro pesa trescientos mil billones de veces más que un protón. Los separa una carga oculta, no el paso. *Es exacto, y cierra la idea.*
+
+*Corrección, 30 de diciembre, decimonovena entrada: quien paga ese 1/6 es el compañero sin espín de cada quark, no el quark. Y no es el 1/6 de su carga: son dos números iguales de cosas distintas.*
 
 Queda un premio pequeño. Para tener masa directa, un quark up tiene que juntarse con otro quark y con el Higgs, y los tres giros tienen que sumar vueltas enteras. De los tres up de M1 solo uno lo consigue. **Por eso cabe como mucho un up muy pesado**, y en la naturaleza hay uno, el top. Que quepa uno no dice cuánto pesan los otros dos.
 
@@ -1188,6 +1377,8 @@ Tiene una virtud: todas sus cargas son enteras. Las medias cargas sueltas no se 
 
 ## 30 de diciembre (octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
 
+*Precisión, 30 de diciembre, vigésima entrada: «de tres en tres» pide un espacio interno que elegimos nosotros. Con el otro posible hay una cuerda de una sola familia.*
+
 **En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
 
 ### 1. La regla, en tres pasos
@@ -1278,6 +1469,8 @@ Hay una cuerda nuestra hecha así, **M60**. En nuestra cuerda principal, **M56**
 ### 5. Unos números que no eran la causa
 
 Durante días escribimos el tercer paso con los números 1/6, 1/72 y 1/144. La cuenta está bien hecha, pero **no son la causa del 4**. Describen el giro concreto de M56, el que lleva la media vuelta de más. Si se quita, la energía de ese lado es 0, y las dimensiones siguen siendo cuatro. La causa que tenemos es más sencilla: 8 − 6 = 2.
+
+*Corrección, 30 de diciembre, decimonovena entrada: 8 − 6 = 2 es la cuenta, no la causa. Dice cuántas direcciones quedan si seis giran; no dice por qué giran seis.*
 
 También decíamos que la cuerda gira por un solo lado *porque* hay materia con mano. No es verdad: eso lo ponemos aparte.
 
@@ -2518,6 +2711,8 @@ Un bloque de fuerzas tiene 240 piezas con carga. La operación las clasifica por
 
 Suma: 36 + 45 + 40 + 45 + 36 + 38 = **240**. El sexto es la semilla.
 
+*Corrección, 30 de diciembre, decimonovena entrada: el sexto es la semilla de esta cuenta concreta. Hay cuerdas de 4 dimensiones con materia de una sola mano y ningún sexto.*
+
 ¿Y qué pasa con cada pieza? La operación deja en la cuerda lo que acaba sin girar.
 
 - Una vibración del espacio que no gira: **gravedad**.
@@ -2556,6 +2751,8 @@ Una partícula sin masa tiene que pagar esa deuda. La paga subiendo un peldaño.
 1. Paso uno: 24 vibraciones de paso 1. Suma 24. 24 ÷ 24 = **1**. Un peldaño de 1 paga. Dimensiones: 2 + 24 = 26.
 2. Paso dos: 8 parejas, cada una con pasos 1 y 1/2. Suma 8 × 3/2 = 12. 12 ÷ 24 = **1/2**. Un peldaño de 1/2 paga. Dimensiones: 2 + 8 = 10.
 3. Paso tres: 2 grupos, cada uno con pasos 1, 1/2, 1/3 y 1/6. Cada grupo suma 2; los dos, 4. 4 ÷ 24 = **1/6**. Un peldaño de 1/6 paga. Y tenemos 4 dimensiones.
+
+*Corrección, 30 de diciembre, decimonovena entrada: esto describe un giro concreto, no deduce el 4. Un giro en octavos, sin ningún 1/6, también da 4.*
 
 Mira lo que se repite: la deuda total es **justo** el peldaño más pequeño. ¿Es normal?
 
@@ -2692,6 +2889,8 @@ Seguimos y sale 1, 2, 7, 16, 39, 80… Y cuando contamos los estados de verdad d
 
 Así que 1/144 es la huella de una vibración que sube de sexto en sexto. Hay dos, y por eso el primer escalón sin masa tiene 36 × 2 = 72 estados: es materia, con color y con fuerza débil.
 
+*Corrección, 30 de diciembre, decimonovena entrada: vale para esa cuerda. Otras tienen materia y 4 dimensiones sin ningún 1/144.*
+
 ### 5. La ley en una frase
 
 Para llegar a masa cero hay que pagar la energía mínima, que es la suma de los pasos entre 24. O sea: **el primer escalón es la suma de los pasos entre 24.** Probémoslo.
@@ -2802,6 +3001,8 @@ Lo que sí es del mundo: un electrón y un positrón de la misma mano sienten fu
 ### 6. ¿Y el 2?
 
 El 2 ya trabajó una vez: trajo a los compañeros. Pero en la ley aparece también un coste de 1/6, y 6 es 2 × 3. ¿Cómo se juntan?
+
+*Corrección, 30 de diciembre, decimonovena entrada: el 1/6 aparece en la cuenta de M56, no en la ley.*
 
 Lo ha visto **Astra**. Busca una operación que, hecha dos veces, dé el giro de tercios. En cada plano solo hay dos opciones:
 

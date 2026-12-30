@@ -1,0 +1,128 @@
+== classes
+neutral fields by (parity, class) {(1, 1): 19, (0, 2): 8, (1, 0): 27, (0, 1): 17, (0, 0): 37, (1, 2): 20} | products tested against the full rule 3107
+   Q {(0, 0): ['34.0', '41.0'], (0, 1): ['126.0'], (1, 0): ['117.0']}
+   u {(1, 0): ['98.0'], (1, 1): ['36.0', '42.0']}
+   d {(0, 0): ['22.0', '30.1'], (0, 1): ['102.0'], (0, 2): ['74.0'], (1, 0): ['21.0', '127.0'], (1, 1): ['55.0', '66.0', '81.0', '96.0'], (1, 2): ['30.0']}
+   e {(1, 0): ['114.0'], (1, 1): ['99.0'], (1, 2): ['8.0', '38.0', '45.0']}
+   L {(0, 0): ['5.0', '39.0', '43.0'], (0, 1): ['15.0', '128.0'], (0, 2): ['82.0'], (1, 1): ['39.1'], (1, 2): ['53.0', '103.0']}
+   H {(0, 0): ['125.0'], (0, 1): ['78.0'], (0, 2): ['106.0'], (1, 0): ['14.0'], (1, 1): ['51.0'], (1, 2): ['37.0']}
+   Qb {(1, 1): ['49.0']}
+   db {(0, 0): ['46.0'], (0, 1): ['75.0', '108.0'], (0, 2): ['50.0'], (1, 0): ['29.0', '97.0', '105.0'], (1, 2): ['77.0']}
+   eb {(1, 1): ['71.0'], (1, 2): ['11.0']}
+light {'Q': [(0, 0), (0, 0), (0, 1)], 'u': [(1, 0), (1, 1), (1, 1)], 'd': [(1, 0), (1, 0), (1, 1)], 'e': [(1, 1), (1, 2), (1, 2)], 'L': [(0, 0), (0, 0), (0, 1), (1, 2)], 'H': [(1, 1)]}
+light classes {'Q': [0, 0, 1], 'u': [0, 1, 1], 'd': [0, 0, 1], 'e': [1, 2, 2], 'L': [0, 0, 1]} Hu 1 Hd 2 | Hu Hd adds to 0 (a mass needs 1)
+   up sum of classes, 1 = allowed [[1, 2, 2], [1, 2, 2], [2, 0, 0]]
+   down sum of classes, 1 = allowed [[2, 2, 0], [2, 2, 0], [0, 0, 1]]
+   leptons sum of classes, 1 = allowed [[0, 1, 1], [0, 1, 1], [1, 2, 2]]
+   extra pair D of class 0: {'Q Q Dc': 3, 'Q L D': 4, 'u e Dc': 4, 'u d D': 5} | u u d e through it True | Q Q Q L through it True
+   extra pair D of class 1: {'Q Q Dc': 2, 'Q L D': 4, 'u e Dc': 1, 'u d D': 2} | u u d e through it False | Q Q Q L through it True
+   extra pair D of class 2: {'Q Q Dc': 1, 'Q L D': 1, 'u e Dc': 4, 'u d D': 2} | u u d e through it True | Q Q Q L through it False
+   direct: Q Q Q L 8 u u d e 9
+   neutrinos: L L Hu Hu allowed [[False, False, False], [False, False, False], [False, False, True]]
+== loops
+up sums [[1, 2, 2], [1, 2, 2], [2, 0, 0]] | rank of mass + trilinear terms with F in class 0 only 1 | F in classes 0 and 1 2 | 0 and 2 3 | all 3
+down sums [[2, 2, 0], [2, 2, 0], [0, 0, 1]] | rank of mass + trilinear terms with F in class 0 only 1 | F in classes 0 and 1 2 | 0 and 2 3 | all 3
+gauginos 3 TeV, partners 1.5e8: alpha_s 0.041, loop for A = m_S 1.7e-07 (best gluino mass 4.9e-03) | A / m_S needed {'up': '58', 'down': '1.7e+02', 'strange': '2.9e+03', 'charm': '1.7e+04'}
+all at 1.5e8: alpha_s 0.041, loop for A = m_S 4.2e-03 (best gluino mass 4.9e-03) | A / m_S needed {'up': '0.0024', 'down': '0.0071', 'strange': '0.12', 'charm': '0.71'}
+all at 5e11: alpha_s 0.030, loop for A = m_S 3.2e-03 (best gluino mass 3.6e-03) | A / m_S needed {'up': '0.0031', 'down': '0.0094', 'strange': '0.16', 'charm': '0.94'}
+bounce: start 8.672, S0 204.4, check K + 2 V = 0.00 | a life longer than the universe (action 400) asks A / m_S below 1.43 (light Higgs) to 1.75
+== proton
+      46.0 102.0 2.7e+17 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '8.8e-02', 'Q Q Dc': '0.0e+00', 'Q L D': '2.9e-06', 'same scalar': '2.6e-07', 'scalars mixed': '0.0e+00'}
+      75.0 30.1 2.0e+17 GeV | k, uude 1.9e-01 QQQL 2.6e-01 | {'u e Dc': '2.2e-01', 'u d D': '2.5e-01', 'Q Q Dc': '2.2e-01', 'Q L D': '2.5e-01', 'same scalar': '6.2e-02', 'scalars mixed': '5.6e-02'}
+      97.0 66.0 9.4e+16 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      108.0 22.0 3.5e+16 GeV | k, uude 1.1e+01 QQQL 1.5e+01 | {'u e Dc': '7.7e-01', 'u d D': '7.3e-01', 'Q Q Dc': '7.6e-01', 'Q L D': '7.5e-01', 'same scalar': '5.9e-01', 'scalars mixed': '5.7e-01'}
+      29.0 55.0 2.6e+16 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      105.0 96.0 3.1e+15 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      50.0 74.0 4.0e+09 GeV | k, uude 1.1e+08 QQQL 0.0e+00 | {'u e Dc': '9.0e-01', 'u d D': '7.3e-01', 'Q Q Dc': '0.0e+00', 'Q L D': '3.3e-16', 'same scalar': '2.4e-16', 'scalars mixed': '6.5e-01'}
+      77.0 30.0 1.2e+05 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+60.0 off, to 10 fields | two lightest d pairs [(['50.0', '74.0'], '4.0e+09 to 4.0e+09'), (['77.0', '30.0'], '7.6e+04 to 3.7e+05')] | k uude 1.1e+08 to 1.2e+08 QQQL 1.5e+01 to 3.5e+02 
+    floor, gauginos 3 TeV 2.2e+11 to 2.4e+11 | amplitude over the limit at m_S 1.5e8 2.2e+06 to 2.5e+06 | Q Q Q L alone 8.2e+07 to 4.0e+08 | direct terms alone 6.1e+06 to 6.6e+06 | all superpartners at m_S 8.4e+18 to 9.3e+18 | scalars at 1.5e8 over the limit 4.9e+10 to 5.5e+10
+      | mass (x M_s) | (2.6e-09, '50.0 74.0', '3.0 27.0 28.0 35.1 48.0 48.0 48.0 52.0 52.0 52.0 56.0 56.0 56.0 59.1 95.0 101.2 109.0 109.0 131.0') | (2.6e-09, '50.0 74.0', '3.0 27.0 28.0 35.1 48.0 48.0 48.0 52.0 52.0 52.0 56.0 56.0 56.0 59.2 95.0 101.1 109.0 109.0 131.0')
+      | u e Dc | (0.89, '36.0 99.0 50.0', '') | (0.89, '98.0 38.0 50.0', '') | (0.014, '36.0 99.0 50.0', '10.1 28.0 48.0 52.0 56.0 109.0 131.0')
+      | u d D | (0.73, '36.0 81.0 74.0', '') | (0.013, '36.0 81.0 74.0', '10.1 28.0 48.0 52.0 56.0 109.0 131.0') | (0.0075, '36.0 81.0 74.0', '48.0 52.0 56.0 69.1 101.1 109.0 131.0') | (0.73, '36.0 74.0 81.0', '') | (0.013, '36.0 74.0 81.0', '10.1 28.0 48.0 52.0 56.0 109.0 131.0') | (0.0075, '36.0 74.0 81.0', '48.0 52.0 56.0 69.1 101.1 109.0 131.0')
+      | Q Q Dc
+      | Q L D
+      46.0 102.0 3.2e+17 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '1.5e-01', 'Q Q Dc': '0.0e+00', 'Q L D': '2.4e-06', 'same scalar': '3.7e-07', 'scalars mixed': '0.0e+00'}
+      75.0 30.1 2.2e+17 GeV | k, uude 1.1e-01 QQQL 1.4e-01 | {'u e Dc': '1.6e-01', 'u d D': '2.3e-01', 'Q Q Dc': '1.5e-01', 'Q L D': '2.3e-01', 'same scalar': '5.4e-02', 'scalars mixed': '3.6e-02'}
+      97.0 66.0 1.2e+17 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      29.0 55.0 5.2e+16 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      108.0 22.0 3.2e+16 GeV | k, uude 1.2e+01 QQQL 1.7e+01 | {'u e Dc': '7.8e-01', 'u d D': '7.6e-01', 'Q Q Dc': '7.8e-01', 'Q L D': '7.5e-01', 'same scalar': '6.1e-01', 'scalars mixed': '5.9e-01'}
+      105.0 96.0 5.5e+15 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+      50.0 74.0 2.8e+10 GeV | k, uude 1.5e+07 QQQL 0.0e+00 | {'u e Dc': '8.9e-01', 'u d D': '7.0e-01', 'Q Q Dc': '0.0e+00', 'Q L D': '1.2e-16', 'same scalar': '8.4e-17', 'scalars mixed': '6.3e-01'}
+      77.0 30.0 1.9e+09 GeV | k, uude 0.0e+00 QQQL 0.0e+00 | {'u e Dc': '0.0e+00', 'u d D': '0.0e+00', 'Q Q Dc': '0.0e+00', 'Q L D': '0.0e+00', 'same scalar': '0.0e+00', 'scalars mixed': '0.0e+00'}
+60.0 off, to 12 fields | two lightest d pairs [(['50.0', '74.0'], '2.8e+10 to 2.8e+10'), (['77.0', '30.0'], '1.9e+09 to 1.2e+10')] | k uude 1.3e+07 to 1.7e+07 QQQL 1.3e+01 to 4.7e+01 
+    floor, gauginos 3 TeV 7.9e+10 to 9.0e+10 | amplitude over the limit at m_S 1.5e8 2.8e+05 to 3.6e+05 | Q Q Q L alone 7.7e+07 to 1.5e+08 | direct terms alone 2.6e+06 to 2.8e+06 | all superpartners at m_S 1.0e+18 to 1.3e+18 | scalars at 1.5e8 over the limit 1.3e+08 to 1.6e+08
+      | mass (x M_s) | (1e-08, '50.0 74.0', '3.0 27.0 28.0 35.1 48.0 48.0 48.0 52.0 52.0 52.0 56.0 56.0 56.0 59.1 95.0 101.2 109.0 109.0 131.0') | (1e-08, '50.0 74.0', '3.0 27.0 28.0 35.1 48.0 48.0 48.0 52.0 52.0 52.0 56.0 56.0 56.0 59.2 95.0 101.1 109.0 109.0 131.0')
+      | u e Dc | (0.89, '36.0 99.0 50.0', '') | (0.89, '98.0 38.0 50.0', '') | (0.0085, '36.0 99.0 50.0', '48.0 52.0 56.0 69.0 101.2 109.0 131.0')
+      | u d D | (0.62, '36.0 81.0 74.0', '') | (0.0067, '36.0 81.0 74.0', '48.0 52.0 56.0 69.0 101.2 109.0 131.0') | (0.0063, '36.0 81.0 74.0', '48.0 52.0 56.0 69.1 101.1 109.0 131.0') | (0.62, '36.0 74.0 81.0', '') | (0.0067, '36.0 74.0 81.0', '48.0 52.0 56.0 69.0 101.2 109.0 131.0') | (0.0063, '36.0 74.0 81.0', '48.0 52.0 56.0 69.1 101.1 109.0 131.0')
+      | Q Q Dc
+      | Q L D
+== mixing
+60.0 off, to 10 fields | Higgs mass / next pair 0.0e+00 | up 8.8e-01 to 9.2e-01; 0.0e+00; 0.0e+00 | down 6.9e-03 to 7.5e-03; 0.0e+00; 0.0e+00 | leptons 5.3e-03 to 2.1e-02; 6.7e-05 to 3.7e-04; 2.5e-39 to 1.6e-36 | overlap of the doublet of the top with that of the bottom 0.0e+00 
+     coupling Q 30.0 Hd 1.2e-03 to 6.3e-03 | after mixing with 77.0 30.0 {'1.5e+08': ['bottom 1.2e-03 to 6.3e-03', 'V_tb 1 to 1'], '5.0e+11': ['bottom 1.2e-03 to 6.3e-03', 'V_tb 1 to 1']}
+60.0 off, to 12 fields | Higgs mass / next pair 0.0e+00 | up 8.9e-01 to 9.0e-01; 0.0e+00; 0.0e+00 | down 7.6e-03 to 1.0e-02; 0.0e+00; 0.0e+00 | leptons 1.3e-02 to 3.8e-02; 3.9e-04 to 2.0e-03; 3.7e-38 to 2.6e-36 | overlap of the doublet of the top with that of the bottom 0.0e+00 
+     coupling Q 30.0 Hd 4.2e-03 to 1.4e-02 | after mixing with 77.0 30.0 {'1.5e+08': ['bottom 7.6e-03 to 1.0e-02', 'V_tb 0.0069 to 0.095'], '5.0e+11': ['bottom 4.2e-03 to 1.4e-02', 'V_tb 1 to 1']}
+== electron
+{'5.0 8.0 53.0': [[0, 2, 2], [6]], '5.0 8.0 103.0': [[0, 2, 2], [8]], '5.0 38.0 53.0': [[0, 2, 2], [5]], '5.0 38.0 103.0': [[0, 2, 2], [8]], '5.0 45.0 53.0': [[0, 2, 2], [7]], '5.0 45.0 103.0': [[0, 2, 2], [6]], '15.0 99.0 53.0': [[1, 1, 2], [20]], '15.0 99.0 103.0': [[1, 1, 2], [4]], '39.0 8.0 53.0': [[0, 2, 2], [9]], '39.0 8.0 103.0': [[0, 2, 2], [7]], '39.0 38.0 53.0': [[0, 2, 2], [3]], '39.0 38.0 103.0': [[0, 2, 2], [7]], '39.0 45.0 53.0': [[0, 2, 2], [5]], '39.0 45.0 103.0': [[0, 2, 2], [7]], '43.0 8.0 53.0': [[0, 2, 2], [7]], '43.0 8.0 103.0': [[0, 2, 2], [6]], '43.0 38.0 53.0': [[0, 2, 2], [8]], '43.0 38.0 103.0': [[0, 2, 2], [6]], '43.0 45.0 53.0': [[0, 2, 2], [9]], '43.0 45.0 103.0': [[0, 2, 2], [3]], '128.0 99.0 53.0': [[1, 1, 2], [8]], '128.0 99.0 103.0': [[1, 1, 2], [7]]} 2 s
+      60.0 off, to 10 fields 15 99 53 1.1e-05 [22]
+      60.0 off, to 10 fields 128 99 53 8.6e-03 [11]
+      60.0 off, to 10 fields 15 99 103 2.8e-01 [4]
+      60.0 off, to 10 fields 125 15 0.0e+00 []
+      60.0 off, to 10 fields 125 128 2.3e-02 [4]
+      60.0 off, to 10 fields 37 53 1.6e-05 [19]
+      60.0 off, to 10 fields 37 103 3.9e-01 [1]
+    60.0 off, to 10 fields electron coupling, upper size: direct, through 128.0, through 103.0 ['1e-05', '0e+00', '1e-05'] 7 s
+      60.0 off, to 12 fields 15 99 53 5.6e-05 [20]
+      60.0 off, to 12 fields 128 99 53 2.1e-02 [9]
+      60.0 off, to 12 fields 15 99 103 4.3e-01 [4]
+      60.0 off, to 12 fields 125 15 0.0e+00 []
+      60.0 off, to 12 fields 125 128 3.3e-02 [4]
+      60.0 off, to 12 fields 37 53 5.5e-05 [17]
+      60.0 off, to 12 fields 37 103 4.3e-01 [1]
+    60.0 off, to 12 fields electron coupling, upper size: direct, through 128.0, through 103.0 ['6e-05', '0e+00', '6e-05'] 9 s
+== forces 0
+60.0 off, to 10 fields m_S 1.5e+08 | miss, masses as they are 3.45 to 3.70 | factor 3 1.72 to 1.88 | needed: colour - Y +2.84, weak - Y +2.01; all pairs give +3.77 to +3.81 and -0.01 to +0.02
+      Q   3.1e+17 to 3.3e+17 GeV | colour - Y +0.08 | weak - Y +0.13 | miss if only this one could go anywhere 1.18 to 1.26 at 2e+16 GeV
+      d   2.7e+17 to 2.7e+17 GeV | colour - Y +0.04 | weak - Y -0.02 | miss if only this one could go anywhere 2.32 to 2.67 at 3e+11 GeV
+      d   1.9e+17 to 2.0e+17 GeV | colour - Y +0.05 | weak - Y -0.03 | miss if only this one could go anywhere 2.32 to 2.67 at 3e+11 GeV
+      d   9.2e+16 to 9.5e+16 GeV | colour - Y +0.09 | weak - Y -0.06 | miss if only this one could go anywhere 2.32 to 2.67 at 3e+11 GeV
+      d   3.1e+16 to 3.7e+16 GeV | colour - Y +0.13 | weak - Y -0.09 | miss if only this one could go anywhere 2.32 to 2.67 at 6e+09 GeV
+      d   5.6e+15 to 2.6e+16 GeV | colour - Y +0.18 | weak - Y -0.12 | miss if only this one could go anywhere 2.32 to 2.67 at 6e+09 GeV
+      d   3.1e+15 to 3.4e+15 GeV | colour - Y +0.25 | weak - Y -0.16 | miss if only this one could go anywhere 2.32 to 2.67 at 6e+09 GeV
+      d   4.0e+09 to 4.0e+09 GeV | colour - Y +0.90 | weak - Y -0.60 | miss if only this one could go anywhere 1.89 to 2.32 at 6e+17 GeV
+      d   7.6e+04 to 3.5e+05 GeV | colour - Y +1.05 | weak - Y -0.70 | miss if only this one could go anywhere 1.43 to 1.97 at 6e+17 GeV
+      e   3.5e+17 to 3.6e+17 GeV | colour - Y -0.04 | weak - Y -0.04 | miss if only this one could go anywhere 2.32 to 2.67 at 1e+13 GeV
+      e   1.6e+17 to 1.6e+17 GeV | colour - Y -0.12 | weak - Y -0.12 | miss if only this one could go anywhere 2.32 to 2.67 at 1e+13 GeV
+      L   4.7e+17 to 4.8e+17 GeV | colour - Y -0.01 | weak - Y +0.01 | miss if only this one could go anywhere 0.84 to 0.93 at 2e+08 GeV
+      L   7.8e+14 to 1.0e+15 GeV | colour - Y -0.31 | weak - Y +0.21 | miss if only this one could go anywhere 0.84 to 0.93 at 2e+08 GeV
+      L   3.3e+17 to 3.4e+17 GeV | colour - Y -0.03 | weak - Y +0.02 | miss if only this one could go anywhere 0.84 to 0.93 at 2e+08 GeV
+      L   6.2e+16 to 6.3e+16 GeV | colour - Y -0.11 | weak - Y +0.07 | miss if only this one could go anywhere 0.84 to 0.93 at 2e+08 GeV
+      L   1.6e+14 to 1.5e+15 GeV | colour - Y -0.32 | weak - Y +0.21 | miss if only this one could go anywhere 0.84 to 0.93 at 2e+08 GeV
+      8o  1.5e+14 GeV | colour - Y +1.96 | weak - Y +0.00 | miss if only this one could go anywhere 2.32 to 2.67 at 1e+13 GeV
+      W   1.5e+14 GeV | colour - Y +0.00 | weak - Y +1.31 | miss if only this one could go anywhere 0.00 at 2e+08 GeV
+      two light d at 1e16, Q / 1 [2.19, 2.16, 2.23] [0.29, 0.41, 0.32] (as they are; factor 3)
+      two light d at 1e16, Q / 15 [1.21, 0.86, 1.21] [0.0, 0.0, 0.0] (as they are; factor 3)
+      two light d at 1e16, Q / 100 [0.72, 0.19, 0.68] [0.0, 0.0, 0.0] (as they are; factor 3)
+== forces 1
+60.0 off, to 12 fields m_S 1.5e+08 | miss, masses as they are 2.51 to 2.88 | factor 3 1.10 to 1.13 | needed: colour - Y +2.84, weak - Y +2.01; all pairs give +3.51 to +3.63 and +0.14 to +0.20
+      Q   3.2e+17 to 3.4e+17 GeV | colour - Y +0.07 | weak - Y +0.12 | miss if only this one could go anywhere 0.52 to 0.66 at 4e+14 GeV
+      d   3.2e+17 to 3.2e+17 GeV | colour - Y +0.03 | weak - Y -0.02 | miss if only this one could go anywhere 2.61 to 2.68 at 6e+17 GeV
+      d   2.2e+17 to 2.3e+17 GeV | colour - Y +0.04 | weak - Y -0.03 | miss if only this one could go anywhere 2.61 to 2.68 at 6e+17 GeV
+      d   1.2e+17 to 1.2e+17 GeV | colour - Y +0.07 | weak - Y -0.05 | miss if only this one could go anywhere 2.57 to 2.68 at 6e+17 GeV
+      d   3.8e+16 to 5.3e+16 GeV | colour - Y +0.12 | weak - Y -0.08 | miss if only this one could go anywhere 2.45 to 2.68 at 6e+17 GeV
+      d   2.1e+16 to 3.2e+16 GeV | colour - Y +0.15 | weak - Y -0.10 | miss if only this one could go anywhere 2.40 to 2.68 at 6e+17 GeV
+      d   5.0e+15 to 5.5e+15 GeV | colour - Y +0.22 | weak - Y -0.15 | miss if only this one could go anywhere 2.23 to 2.68 at 6e+17 GeV
+      d   2.8e+10 to 2.8e+10 GeV | colour - Y +0.80 | weak - Y -0.54 | miss if only this one could go anywhere 0.99 to 1.43 at 6e+17 GeV
+      d   1.9e+09 to 9.5e+09 GeV | colour - Y +0.90 | weak - Y -0.60 | miss if only this one could go anywhere 0.79 to 1.17 at 6e+17 GeV
+      e   3.8e+17 to 3.8e+17 GeV | colour - Y -0.04 | weak - Y -0.04 | miss if only this one could go anywhere 2.61 to 2.68 at 6e+17 GeV
+      e   1.8e+17 to 1.8e+17 GeV | colour - Y -0.11 | weak - Y -0.11 | miss if only this one could go anywhere 2.61 to 2.68 at 6e+17 GeV
+      L   5.2e+17 to 5.2e+17 GeV | colour - Y -0.00 | weak - Y +0.00 | miss if only this one could go anywhere 0.42 to 0.49 at 2e+08 GeV
+      L   1.5e+15 to 2.2e+15 GeV | colour - Y -0.28 | weak - Y +0.18 | miss if only this one could go anywhere 0.49 to 0.63 at 2e+08 GeV
+      L   3.6e+17 to 3.8e+17 GeV | colour - Y -0.02 | weak - Y +0.01 | miss if only this one could go anywhere 0.42 to 0.49 at 2e+08 GeV
+      L   8.2e+16 to 9.3e+16 GeV | colour - Y -0.09 | weak - Y +0.06 | miss if only this one could go anywhere 0.42 to 0.49 at 2e+08 GeV
+      L   3.8e+14 to 3.6e+15 GeV | colour - Y -0.28 | weak - Y +0.19 | miss if only this one could go anywhere 0.49 to 0.54 at 2e+08 GeV
+      8o  1.5e+14 GeV | colour - Y +1.96 | weak - Y +0.00 | miss if only this one could go anywhere 2.61 to 2.68 at 4e+14 GeV
+      W   1.5e+14 GeV | colour - Y +0.00 | weak - Y +1.31 | miss if only this one could go anywhere 0.00 to 0.02 at 2e+08 GeV
+      two light d at 1e16, Q / 1 [1.59, 2.03, 1.7] [0.29, 0.3, 0.31] (as they are; factor 3)
+      two light d at 1e16, Q / 15 [1.59, 1.21, 1.56] [0.0, 0.0, 0.0] (as they are; factor 3)
+      two light d at 1e16, Q / 100 [1.32, 0.88, 1.21] [0.0, 0.0, 0.0] (as they are; factor 3)

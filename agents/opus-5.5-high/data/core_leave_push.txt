@@ -1,0 +1,27 @@
+== size
+-ln F at the symmetric point 2.067039 | two-torus at its most symmetric point: 2.067039
+least of -ln F + ln F(0) over the disc: -8.9e-16
+growth S of the pair (core_stop.txt), sigma, u = tanh(sigma/2), rise of -ln F over all phases, change of 1/alpha(SO(8)) - 1/alpha(colour), of SO(8) alone with b' = -10
+  S   1  sigma 0.19  u 0.095  rise 0.0180 to 0.0180 (-2 ln(1-u^2) = 0.0180)   -0.0086 to -0.0086   -0.0072 to -0.0072
+  S   2  sigma 0.30  u 0.149  rise 0.0447 to 0.0449 (-2 ln(1-u^2) = 0.0448)   -0.0214 to -0.0215   -0.0178 to -0.0179
+  S   3  sigma 0.38  u 0.188  rise 0.0713 to 0.0722 (-2 ln(1-u^2) = 0.0718)   -0.0341 to -0.0345   -0.0284 to -0.0287
+  S   4  sigma 0.45  u 0.221  rise 0.0993 to 0.1016 (-2 ln(1-u^2) = 0.1004)   -0.0474 to -0.0485   -0.0395 to -0.0404
+  S   8  sigma 0.66  u 0.319  rise 0.2037 to 0.2243 (-2 ln(1-u^2) = 0.2140)   -0.0972 to -0.1071   -0.0810 to -0.0892
+  S  20  sigma 1.06  u 0.485  rise 0.4105 to 0.6683 (-2 ln(1-u^2) = 0.5373)   -0.1960 to -0.3191   -0.1633 to -0.2659
+  S 100  sigma 2.40  u 0.834  rise 0.0273 to 7.8485 (-2 ln(1-u^2) = 2.3748)   -0.0130 to -3.7474   -0.0109 to -3.1228
+== push
+near u = 0: energy = (s - 3) + 2 (s - 2) |u|^2
+  s   0.0: slope in |u|^2 -4.002 (rule -4.0) | least energy -4.7618 at |u| = 0.58, tau = -0.57+0.08j, distance 1.32, size x 3.76 | centre -3.0000, on the rim -4.6139 to 102376819670023356416.0000
+  s   1.0: slope in |u|^2 -2.001 (rule -2.0) | least energy -3.1745 at |u| = 0.58, tau = -0.57+0.08j, distance 1.32, size x 3.76 | centre -2.0000, on the rim -2.8581 to 102477519044918951936.0000
+  s   2.0: slope in |u|^2 +0.000 (rule +0.0) | least energy -1.5872 at |u| = 0.58, tau = -0.57+0.08j, distance 1.32, size x 3.76 | centre -1.0000, on the rim -1.3608 to 102578218419814547456.0000
+  s   2.5: slope in |u|^2 +1.001 (rule +1.0) | least energy -0.7935 at |u| = 0.58, tau = -0.57+0.08j, distance 1.32, size x 3.76 | centre -0.5000, on the rim -0.6163 to 102628568107262345216.0000
+  s   3.0: slope in |u|^2 +2.002 (rule +2.0) | least energy 0.0000 at |u| = 0.00, tau = -0.50+0.29j, distance 0.00, size x 1.00 | centre 0.0000, on the rim 0.1159 to 102678917794710142976.0000
+  s   4.0: slope in |u|^2 +4.003 (rule +4.0) | least energy 1.0000 at |u| = 0.00, tau = -0.50+0.29j, distance 0.00, size x 1.00 | centre 1.0000, on the rim 1.2390 to 102779617169605738496.0000
+  s 100.0: slope in |u|^2 +196.118 (rule +196.0) | least energy 97.0000 at |u| = 0.00, tau = -0.50+0.29j, distance 0.00, size x 1.00 | centre 97.0000, on the rim 109.0103 to 112446757159582908416.0000
+== lattice
+colour | matter T by charge along the pair {0: 4.0, 0.5: 6.0, 1: 0.0, 2: 0.0} | b 1.0 | each step of the tower b' = 2 T(0) - 2 C = 2.0 | feels the pair's own force: False
+SO(8) | matter T by charge along the pair {0: 1.0, 0.5: 2.0, 1: 0.0, 2: 0.0} | b -15.0 | each step of the tower b' = 2 T(0) - 2 C = -10.0 | feels the pair's own force: False
+lattice of the massless fields and carriers: rank 31 det -4 -> three possible completions, all tested
+  parent string: det -1, whole; coloured triplet with nothing else on the left allowed: False | plane current: 5 roots, all right currents of the parent: True | right currents they touch: 24 of rank 4 (D4)
+  parent string: det -1, whole; coloured triplet with nothing else on the left allowed: False | plane current: 5 roots, all right currents of the parent: True | right currents they touch: 24 of rank 4 (D4)
+  parent string: det -1, whole; coloured triplet with nothing else on the left allowed: False | plane current: 5 roots, all right currents of the parent: True | right currents they touch: 24 of rank 4 (D4)

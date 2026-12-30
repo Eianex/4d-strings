@@ -8,6 +8,8 @@
 
 # core-second2: ¿qué obliga al 2 de la operación 2 × 3?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Corregido: con D = 0 quedan 5 de las 14 cuerdas, no 7. Los «sí» de [5,10,8,30] y [5,11,8,30] eran falsos, de la función `level` de `core_direct.py` (R13827).
+
 > **Nota del 30 de diciembre de 2026, integración 73.** Las listas de R12047 no prueban las tres copias de los puntos fijos: el programa multiplica por 3 a mano. La cuenta de anomalías de las 14 cuerdas las confirma (R12306). Las tres familias de esas 14 son un filtro.
 
 > **Nota del 30 de diciembre de 2026, integración 72 (segunda).** «Pierde un solo quark up pesado» vale para el término de tres campos. En una de las 14 cuerdas, M60 = [8, 6, 9, 24], el primer término lleva un valor y da una sola masa (R12121, R12123). El segundo 2 pierde así su única razón conocida, el top.

@@ -4,6 +4,8 @@
 
 # core-statement: qué es la ley hoy
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Donde el apartado 7 dice «la causa que tenemos es 8 − 6 = 2» debe leerse **la cuenta**, no la causa. El 6 es justo lo que habría que explicar, y el 4 se elige también sin seis direcciones libres (R12520, R13642). La ley no cambia.
+
 > **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN al §4** (R12680, R12687, `core-trunk`): la frase impuesta 2 se reparte. «Dos» sale de la mano del quark. «Las otras no» pasa a un techo que pide cuerda débil a toda distancia. «El vacío dura» sigue impuesto y es el primer hueco (R12688).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN al eslabón 3 y al §4.** «Campos internos libres» no hace falta para D = 4 (R12520, `core-free`; ya estaba en R8300 y R8340). Basta un interior normal, con probabilidades positivas y energías separadas. La frase sí hace falta para «las seis giran», 48 de 192, los 132 tamaños y las energías por dirección (R12523).

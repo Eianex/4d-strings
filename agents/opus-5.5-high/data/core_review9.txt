@@ -1,0 +1,12 @@
+order 6: weight -1, orders at the cusps 1/c: {1: '0', 2: '0', 3: '0', 6: '-1'}
+   faithful turns: 4  whole number of ground states: [((1, 1, 2), 36), ((1, 2, 3), 72), ((2, 2, 2), 108), ((2, 3, 3), 144)]
+order 8: weight -1, orders at the cusps 1/c: {1: '0', 2: '0', 4: '0', 8: '-1'}
+   faithful turns: 8  whole number of ground states: [((1, 2, 3), 32)]
+    (2, 2, 2) multiplicity squared: 2048
+    (2, 4, 4) multiplicity squared: 8192
+    (1, 3, 4) multiplicity squared: 2048
+order 9: weight -1, orders at the cusps 1/c: {1: '0', 3: '0', 9: '-1'}
+   faithful turns: 19  whole number of ground states: [((1, 2, 4), 27)]
+order 11: exponents 1/5 -11/5  trace on weight one -1/5
+E8 vectors of norm 0..6: 9121
+stored order 8: left levels of the class of g: {'0': 8, '1/8': 32} | times 2 of the left torus: {'0': 16, '1/8': 64} | F by S: 16 (1 + 4 q^(1/8) + ...)

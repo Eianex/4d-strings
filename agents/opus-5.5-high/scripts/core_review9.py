@@ -16,8 +16,11 @@ PHI = {6: [1, -1, 1], 8: [1, 0, 0, 0, 1], 9: [1, 0, 0, 1, 0, 0, 1]}
 
 def cusps(n, r):
     """order of the quotient at the cusps 1/c of Gamma0(n), in units of the local parameter"""
-    return {c: sum(F(gcd(c, d) ** 2 * x, d) for d, x in r.items()) * n / (24 * gcd(c, n // c) * c)
-            for c in range(1, n + 1) if n % c == 0}
+    return {
+        c: sum(F(gcd(c, d) ** 2 * x, d) for d, x in r.items()) * n / (24 * gcd(c, n // c) * c)
+        for c in range(1, n + 1)
+        if n % c == 0
+    }
 
 
 def rational(poly, n):
@@ -54,8 +57,14 @@ def acts(turn, n):
     """can a lift of the turn a/n act on vectors and spinors together with order exactly n?"""
     for lift in (0, n):
         t = (turn[0] + lift, *turn[1:])
-        sp = [sum(e * a for e, a in zip(s, t, strict=True)) for s in product((1, -1), repeat=3)]   # units 1/(2n)
-        good = [k for k in range(1, 4 * n) if all(k * a % n == 0 for a in t) and all(k * x % (2 * n) == 0 for x in sp)]
+        sp = [
+            sum(e * a for e, a in zip(s, t, strict=True)) for s in product((1, -1), repeat=3)
+        ]
+        good = [
+            k
+            for k in range(1, 4 * n)
+            if all(k * a % n == 0 for a in t) and all(k * x % (2 * n) == 0 for x in sp)
+        ]
         if good[0] == n:
             return True
     return False
@@ -75,6 +84,7 @@ def e8(top):
             for x in rng:
                 if x * x <= left:
                     rec([*v, x], left - x * x)
+
         rec([], 4 * top)
     return out
 
@@ -82,7 +92,9 @@ def e8(top):
 def shifted(lab, n, vecs, top):
     """number of vectors of V + E8 by half norm; V from the Kac labels (Bourbaki), up to 'top'"""
     simple = [[F(1, 2)] + [F(-1, 2)] * 6 + [F(1, 2)], [F(1), F(1)] + [F(0)] * 6]
-    simple += [[F(-1) if j == i else F(1) if j == i + 1 else F(0) for j in range(8)] for i in range(6)]
+    simple += [
+        [F(-1) if j == i else F(1) if j == i + 1 else F(0) for j in range(8)] for i in range(6)
+    ]
     # solve simple . V = lab / n by elimination
     m = [r + [F(x, n)] for r, x in zip(simple, lab[1:], strict=True)]
     for c in range(8):
@@ -124,22 +136,30 @@ def stored():
         e = start + x + y + z
         if e <= F(1, 8):
             tot[e] = tot.get(e, 0) + i * j * k
-    print("stored order 8: left levels of the class of g:", {str(e): c for e, c in sorted(tot.items())},
-          "| times 2 of the left torus:", {str(e): 2 * c for e, c in sorted(tot.items())},
-          "| F by S: 16 (1 + 4 q^(1/8) + ...)")
+    print(
+        "stored order 8: left levels of the class of g:",
+        {str(e): c for e, c in sorted(tot.items())},
+        "| times 2 of the left torus:",
+        {str(e): 2 * c for e, c in sorted(tot.items())},
+        "| F by S: 16 (1 + 4 q^(1/8) + ...)",
+    )
 
 
 def main():
     for n, r in QUOT.items():
-        print(f"order {n}: weight {F(sum(r.values()), 2)}, orders at the cusps 1/c:",
-              {c: str(x) for c, x in cusps(n, r).items()})
+        print(
+            f"order {n}: weight {F(sum(r.values()), 2)}, orders at the cusps 1/c:",
+            {c: str(x) for c, x in cusps(n, r).items()},
+        )
         faithful = [t for t in combinations_with_replacement(range(1, n // 2 + 1), 3) if acts(t, n)]
         ok = [(t, isqrt(int(whole(t, n)[0]))) for t in faithful if whole(t, n)[1]]
         print("   faithful turns:", len(faithful), " whole number of ground states:", ok)
         if n == 8:
             for t in ((2, 2, 2), (2, 4, 4), (1, 3, 4)):
                 print("   ", t, "multiplicity squared:", whole(t, n)[0])
-    print("order 11: exponents", str(F(1, 5)), str(F(-11, 5)), " trace on weight one", str(-F(1, 5)))
+    print(
+        "order 11: exponents", str(F(1, 5)), str(F(-11, 5)), " trace on weight one", str(-F(1, 5))
+    )
     stored()
 
 

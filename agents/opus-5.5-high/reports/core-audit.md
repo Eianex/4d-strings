@@ -12,6 +12,8 @@
 
 # core-audit: revisión del tercer paso de la ley
 
+> **Nota del 30 de diciembre de 2026, integración 88.** R11833, afinado en `core-equal3` (R14280 a R14289).
+
 > **Nota del 30 de diciembre de 2026, integración 77.** La frase en tres pasos se lee con sus condiciones: cuerda cerrada, color sin mano neta y nada más con mano que lleve a la vez color y fuerza débil (R12780, R12785).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** R11821 no necesita campos internos libres para D = 4; solo para «seis direcciones giran» (R12520). «Sin restos con mano» se puede pedir solo a lo que lleva color y fuerza débil a la vez (R12522).

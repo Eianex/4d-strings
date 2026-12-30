@@ -4,6 +4,8 @@
 
 # core-m1ten: ¿qué campo de los diez se puede apagar en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Lo que se pide a cada grupo de once campos es una suma de tres números, no un cociente (R13900). La del primero es compatible con cero, sin demostrar (R13903).
+
 > **Nota del 30 de diciembre de 2026, integración 85.** Los rangos 3, 2 y 1 con el campo 60 apagado son los de un Higgs ajustado a mano; con el que deja ligero la regla son 1, 1 y 3 (R13742). Ese punto, que aquí quedaba sin resolver, lo está hasta doce campos (R13741), y pasa a reserva (R13811).
 
 > **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13620 a R13629; un autor. Repetidos `check`, `half`, `table` y `fall`, misma salida; las masas y las fuerzas se leyeron de la salida guardada.

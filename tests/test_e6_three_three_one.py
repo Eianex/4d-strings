@@ -10302,3 +10302,104 @@ def test_r14100_r14188_integration_87():
     a, b = 1 - Fr(1, 2), 1 - Fr(1, 3)
     assert [24 / x for x in (Fr(1), a, b / 2, a * b / 2)] == [24, 48, 72, 144]
     assert "16 of 16 checks passed" in text("core_signcount")
+
+
+def test_r14200_r14289_integration_88():
+    """Integration 88: the counts of six reports by hand."""
+    import itertools
+    import json
+    import math
+    import pathlib
+    import re
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    def ways(n):
+        primes = [p for p in range(2, n + 1) if n % p == 0 and all(p % k for k in range(2, p))]
+        return int(n * math.prod(1 + Fr(1, p) for p in primes))
+
+    # core-review8: the bound (D - 2) x ways <= 24, order N = 2m; order 8 fills it
+    fits = {d: [n for n in range(2, 60, 2) if (d - 2) * ways(n) <= 24] for d in (4, 6, 8, 10)}
+    assert fits == {4: [2, 4, 6, 8], 6: [2, 4], 8: [2], 10: [2]} and 2 * ways(8) == 24
+    assert [p for p in (3, 5, 7, 11, 13) if (4 - 2) * 3 * (1 + p) <= 24] == [3]
+    review = text("core_review8")
+    for row in (
+        "(1,1,1)/4: D=4 N=8 ways=12 share=1 level-matched=252 obey Zero=0",
+        "(1,2,2)/4: D=4 N=8 ways=12 share=1 level-matched=254 obey Zero=0",
+    ):
+        assert row in review
+
+    # core-fourhours: one Higgs, hours of Q, u, d, L, e; a shared clock keeps gcd(4, n) hours
+    def solutions(n):
+        return [
+            (q, u, d, l_, e, -(q + u) % n)
+            for q, u, d, l_, e in itertools.product(range(n), repeat=5)
+            if all(2 * x % n for x in (q, u, d, l_, e))
+            and not (2 * q + u + d) % n
+            and not (l_ + e + q + u) % n
+        ]
+
+    count = {n: (len(s), sum(x[5] > 0 for x in s)) for n in (3, 4, 5, 6) for s in [solutions(n)]}
+    assert count == {3: (4, 0), 4: (8, 4), 5: (40, 24), 6: (32, 16)}
+    weak = [x for x in solutions(4) if x[5] and not 3 * (3 * x[0] + x[3]) % 4]
+    assert sorted(x[:5] for x in weak) == [(1,) * 5, (3,) * 5]
+    assert all(sum(4 * k % n == 0 for k in range(n)) == math.gcd(4, n) for n in range(2, 20))
+    half = {
+        sum(s) * Fr(1, 4) % 1 for s in itertools.product((1, -1), repeat=3) if math.prod(s) == 1
+    }
+    assert half == {Fr(3, 4)}
+
+    # core-allzero: starts at zero and room left
+    assert -1 + Fr(1, 4) + Fr(3, 4) == -1 + Fr(1, 3) + Fr(2, 3) == -1 + Fr(3, 8) + Fr(5, 8) == 0
+    assert [Fr(s * ways(n), 24) for s, n in ((4, 2), (2, 3), (2, 4), (2, 6))] == [
+        Fr(1, 2),
+        Fr(1, 3),
+        Fr(1, 2),
+        1,
+    ]
+    zero = text("core_allzero")
+    assert (
+        zero.count("starts ['0'] in 7 classes") == 2
+        and "|linear anomaly| 0;" in zero
+        and 272 + 224 == 496
+    )
+
+    # core-protonthree: N (b + l) = 0 mod n, b + l not 0; the stored parities
+    def shortest(families):
+        return next(
+            (n for n in range(2, 13) if any(k * families % n == 0 for k in range(1, n))), None
+        )
+
+    assert [shortest(f) for f in range(1, 7)] == [None, 2, 3, 2, 5, 2]
+    assert [n for n in range(2, 13) if any(3 * k % n == 0 for k in range(1, n))] == [3, 6, 9, 12]
+    total = {}
+    pattern = r"x (\d+) (baryon|lepton|matter) parity weak 0 colour 0 .*: (odd|even)"
+    for hit in re.finditer(pattern, text("core_protonthree")):
+        total[hit[2], hit[3]] = total.get((hit[2], hit[3]), 0) + int(hit[1])
+    assert total == {("baryon", "odd"): 6220, ("lepton", "odd"): 3940, ("matter", "even"): 22174}
+
+    # core-equal3: the start -1/2 + (sum of angles) / 2, and quark doublets from the planes
+    start = lambda *t: -Fr(1, 2) + sum(min(x % 1, -x % 1) for x in t) / 2  # noqa: E731
+    assert all(start(*[Fr(1, n)] * n) == 0 for n in (2, 3, 4)) and start(
+        Fr(1, 6), Fr(1, 6), Fr(1, 3)
+    ) == -Fr(1, 6)
+    assert start(Fr(1, 4), Fr(1, 4), Fr(1, 2)) == 0 and start(*[Fr(1, 2)] * 3) == Fr(1, 4)
+    rows = re.findall(r"planes \+ points: Q (-?\d+)\+(-?\d+) ", text("core_equal3"))
+    assert len(rows) == 26 and rows.count(("3", "0")) == 8 and rows.count(("0", "3")) == 18
+    net = {
+        sum(x == 1 for x in f) - sum(x == 2 for x in f)
+        for f in itertools.product(range(3), repeat=6)
+        if sum(f) % 3 == 0
+    }
+    assert {abs(x) for x in net} == {0, 3, 6}
+
+    # core-ratio11: a sum of three numbers, compatible with zero and not more
+    c1, c2, c3 = 0.0136, -0.0158, 0.0026
+    left = c1 + c2 - c3 / 1.5874
+    assert (
+        abs(left + 0.0039) < 1e-4 and abs(left) < 2 * 0.0028 and abs((c1 - c2) / 2 - 0.0147) < 1e-4
+    )
+    assert json.loads((data / "core_ratio11.json").read_text())

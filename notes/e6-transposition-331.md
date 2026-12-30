@@ -9196,9 +9196,77 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - Ciclo de colores: 2 gluones. Ciclo de tres bloques: 8, a nivel 3 (R12347). A ese nivel la lista R12220 no vale y k₃/k₂ = 3 no junta las fuerzas (R12348). El ciclo arrastra otros dos bloques: vacío izquierdo −1/3 (R12349; condición necesaria).
 - **Decisión:** no construir sobre «los cuatro planos son color más leptón» en M56.
 
+## 493. Qué necesita el lado de las cargas (R12380 a R12389)
+
+`core_side.py`. A primer orden.
+
+- Rango izquierdo 22; nuestras fuerzas, 2 + 1 + 1 = 4; libres 18 = 9 planos. Con k planos girados 1/3: cargas 22 − 2k, tamaños neutros 6k, energía del vacío girado −1 + k/9 (R12380, R12381). A media vuelta: 0 tamaños y +1/8 por plano.
+
+| k | cargas | estados de fuerza neutros | tamaños neutros | vacío girado |
+|---|---|---|---|---|
+| 0 | 22 | 44 | 0 | −1 |
+| 1 | 20 | 40 | 6 | −8/9 |
+| 2 | 18 | 36 | 12 | −7/9 |
+| 3 | 16 | 32 | 18 | −2/3 |
+| 9 | 4 | 8 | 54 | 0 |
+
+- Ningún hecho medido de los probados pide k = 0. **«Solo a la derecha» se cambia por «no mueve nuestras cuatro cargas», que se observa.** A nivel 1 tampoco mueve los portadores del color y la débil.
+- Q en una clase girada: 5/12 ÷ 1/9 = 3,75, luego k ≤ 3; a nivel 2, k ≤ 4.
+- «Ningún tamaño neutro» pide que los dos lados no compartan ángulo. No basta para «ninguna fuerza nueva»: el dilatón queda igual con la izquierda quieta.
+- R12389: las cinco frases impuestas de R12291 quedan revisadas; el primer hueco (R12285) deja de ser un eslabón.
+
+## 494. El nivel 1 es un dato de una rama (R12420 a R12431)
+
+`core_levels.py`. Fracciones exactas; cierre a primer orden.
+
+- Coste del color (4/3) ÷ (k + 3): 1/3 a nivel 1, 4/15 a nivel 2. De la débil (3/4) ÷ (k + 2): 1/4 y 3/16.
+- Clases ligeras con carga entera: 7 a nivel (1, 1, 5/3); 20 a (2, 2, 10/3), con triplete débil (1/2), octete (3/5) y sextete (7/10) (R12420, R12421).
+- A nivel 2 las anomalías ya no fuerzan familias: excepción mínima de 17 componentes (R12423). La descarta el Z: 7 neutrinos frente a 2,984 ± 0,008. **CORRECCIÓN** al ejemplo de 48 de R12248: correcto, no mínimo.
+- k_Y/k = 4N/k − 7/3 con N ≥ 2: 5/3 es el único valor entre 1 y 8/3 para k = 2, 3 y 4 (8/3 queda en el borde a k = 4). Supone que toda carga pesada es entera (R12426).
+- Subir de nivel empeora el encuentro de las fuerzas: de 12,4 a 13,0 y de 4,9 a 5,5.
+- Precio: un octete o un triplete ligero ya no refuta la ley, solo la rama de nivel 1 (matiza R12220 y R12221).
+- M1: 272 estados, niveles (2, 2, 10/3), tres familias netas y nada más con mano (R12429). Los 80 conjuntos de R10166 y R10226 pedían una simetría para el Higgs que no se pide a M56 ni a M60 (R12430; veredicto).
+
+## 495. Las seis direcciones pueden crecer (R12360 a R12373)
+
+`core_close.py`. A primer orden, clase por clase.
+
+- **CORRECCIÓN a R12327 y a §491:** el cierre vale solo sin campos girados.
+- M56 tiene 17 clases de campos. Los campos 289 y 297 (o 293 y 306), de sector girado, tienen cargas opuestas. La fuerza que sobrevive exige 2a² = 2(b² − bc + c²), y (1, 1, 0) la cumple. Se abre una dirección: rango 21 = 26 − 5, D = 5, con nuestras fuerzas y la paridad del protón enteras (R12364, R12365).
+- El trío sin girar anterior pedía a² − ab + b² = 2(c² − cd + d²), sin solución entera salvo cero.
+- Dos clases del sector 2 abrirían D = 6; las cierra la paridad del protón (R12363, R12364).
+- Con 17 valores y la pareja encendida, D = 0 y ningún término hasta ocho campos la frena (R12366). En el punto de 27 valores, 110 · 289 se opone. **En el de 28, 289 y 297 están encendidos: sin decidir.**
+- M60: cada uno de sus tres planos tiene 32 campos con carga y dos tríos a nivel 1 (R12368). El trío S′ · S · V está encendido en A, en B y también en Azc (0,49, 0,49 y 0,52, leído de los datos al integrar): tamaño libre hasta cuatro campos, D = 6, 20 = 26 − 6 (R12369).
+- «Puede abrirse» no es «se abre», y la cuerda D = 5 no está construida. **«Seis direcciones pequeñas» sigue impuesto (R12371).**
+
+## 496. Un punto de M56 con todo a la vez (R12080 a R12092)
+
+`core_point56.py`. **En revisión (`core-check70`).** 28 valores.
+
+- D = 0 con el grupo oculto entero (2 · 10⁻¹⁴); F = 0 hasta cuatro campos (2 · 10⁻¹⁵) con coeficientes exactos; ningún término suelto a seis. Abierto a siete.
+- Parejas sobrantes con masa, la menor 1,8 · 10¹⁴ GeV; fuerzas a 0,0 con m_S = 10⁷, 10⁸ y 10⁹ GeV; protón, m_S ≥ 2,1 · 10⁶ GeV.
+- Falla: charm/top 0,45 (0,003), bottom/tau 0,11 (≈ 1), muon/tau 0,7 (0,06). Medianas de 12 sorteos.
+- Valores f de 0,6 a 0,7. X ≤ 3 imposible; X ≤ 4 posible con f ≈ 0,58 a 10⁷ GeV.
+- Dos reglas de cero: la reflexión del plano (R12080) y las dos copias. Términos de W con coeficiente no nulo: 14, 18, 0 y 7; por cargas salían 14, 18, 8 y 109.
+- **CORRECCIÓN a R11807, hallada en parte al integrar:** la mayoría de los términos sueltos de seis campos son cero. En el juego de 27 valores quedan cuatro: 4 · 27 · 74 · 106 por 268, 267, 217 y 216, en las ecuaciones de 216, 217, 267 y 268.
+- Strange = muon solo con los productos más cortos (R12083).
+
+## 497. M60 con el charm ligero (R12260 a R12274)
+
+`core_charm60.py`.
+
+- **CORRECCIÓN a R12124 (sustituido por R12260):** el coeficiente de cuatro campos es 2,23526 = √2 · 1,58057. Top 0,93 con 1/α = 12 y 0,70 con 16.
+- A y B siguen valiendo a seis campos (R12271). Punto Azc: F hasta ocho campos, fuerzas a 10⁹–10¹² GeV y protón.
+- charm/top = 0,003 **elegido** con la mezcla del Higgs; el término directo es cero (R12263).
+- Falla: tau unas 70 veces ligero, y el muon. En B, bottom y tau no bajan a la vez de 0,38; hace falta 0,014.
+- Seis dobletes de carga ±1/2 por debajo de ~4 · 10⁶ GeV con m_S = 10¹¹ GeV: el protón limita al campo que les da masa.
+- Se dice de dos puntos y sus vecinos, no de la cuerda.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez. **(M56, libre)** En el punto de 27 valores, ¿algún conjunto de carga cero con campos girados, y con 2, 3, 4, 26, 27, 28 y 46, mueve el plano de 1/3 sin tocar nuestras fuerzas? **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos y el charm de M60. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300, R12302 y R12327.
+**(En marcha, sin conclusiones)** `core-check70`: revisar el punto de 28 valores de M56 y ver si charm/top está obligado o queda libre. **(En marcha, sin conclusiones)** `core-stop`: en ese punto, ¿algo frena la dirección de la pareja 289 y 297, o le da masa? Decide si M56 se queda en cuatro dimensiones. **(En marcha, sin conclusiones)** `core-neutral`: los neutrinos de M56, M60 y M1 con el mismo examen. **(Después, según `core-stop`)** Si nada la frena, la misma cuenta con el trío S′ · S · V de M60. **(Libre, corta)** La cuenta clase por clase de `core-close` en M1, que ya tiene dos direcciones conocidas con campos con carga (R9004). **(Regla)** «Seis direcciones pequeñas» no se vuelve a escribir como deducido. Los ajustes de masas siguen aparcados. **(Revisión externa)** R12365 y R12369 primero; R12088, R12381, R12389, R12423 y R12260.
+
+Anteriores (30 de diciembre, octava entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez. **(M56, libre)** En el punto de 27 valores, ¿algún conjunto de carga cero con campos girados, y con 2, 3, 4, 26, 27, 28 y 46, mueve el plano de 1/3 sin tocar nuestras fuerzas? **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos y el charm de M60. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300, R12302 y R12327.
 
 Anteriores (30 de diciembre, séptima entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: primero, los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 valores, resueltas con D = 0 del grupo oculto entero; después, un valor que note el cuarto color, el charm con coeficiente distinto de cero y las parejas de carga ±1/2 con masa. **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos en el punto A de M60 y el coeficiente del charm; `core-family`, si la lista cerrada y las anomalías obligan a familias enteras. **(Corta)** ¿Sale siempre 1/2 con k_Y = 5/3 y el giro 2 × 3, o lo ha escogido la búsqueda? **(En M56, una sola comprobación)** Con los 27 valores encendidos, ¿algún conjunto plano de las clases giradas mezcla el plano de 1/3 (campos 4, 25 y 27) y deja enteras nuestras fuerzas? Prueba de R8501: un vector entero de longitud cero en las clases de índice 1. **(θ)** En M45, ¿hay D = 0 con Z₄R y los tercios enteros a la vez? Giraría W en 1/6. Si no, CP exacta rota solo por los valores. **(Regla)** No abrir más búsquedas de una razón para el giro de un tercio sin una idea nueva. **(Revisión externa)** R12222 primero; R12121, R12146, R12182, R12201 y R12209.
 

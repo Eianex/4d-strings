@@ -4,6 +4,93 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (novena entrada) · La ley pierde dos de las cosas que poníamos a mano: que el giro actúe en un solo lado y que cada fuerza entre una sola vez. Lo que sigue a mano, y ahora se ve que no se deduce, es que las direcciones escondidas sigan siendo pequeñas: en M56 puede abrirse una y en M60 un plano. M56 tiene por primera vez un punto que cumple a la vez todas las condiciones de existencia, en revisión, pero su charm pesa casi como el top. En M60 el charm sale ligero, puesto a mano, y fallan el tau y el muon. M1 vuelve a competir
+
+**La idea.** La entrada anterior escribía la ley 26 → 10 → 4 con cinco cosas puestas a mano. Hemos cogido las tres más sospechosas y hemos preguntado a cada una si hace falta de verdad. Dos sobran. La tercera hace falta y no sale de la ley. En paralelo, las dos cuerdas de trabajo, M56 y M60, han llegado a su prueba más completa. Son cinco informes de un autor cada uno, sin revisar. Todo vale a primer orden.
+
+**1. Dos cosas menos a mano.**
+
+| poníamos | ahora | por qué |
+|---|---|---|
+| el giro actúa en un solo lado de la cuerda | basta con que **no mueva nuestras cuatro cargas**, y eso se observa | 26, 10 y 4 salen igual, y ningún hecho medido de los que probamos pide más |
+| cada fuerza entra una sola vez (nivel 1) | solo lo necesita una rama, la de las familias enteras | el paso a 4 dimensiones no lo usa, y ningún hecho medido lo pide |
+
+*El lado de las cargas (R12380 a R12389).* Ese lado tiene 22 direcciones internas, y cada una es una carga. Nuestras fuerzas usan 2 del color, 1 de la débil y 1 de la hipercarga: 2 + 1 + 1 = 4. Sobran 22 − 4 = **18**, que forman 9 planos. Si giramos un tercio de vuelta esos planos, uno a uno:
+
+1. con 1 plano quedan 20 cargas y aparecen 6 tamaños neutros;
+2. con 2 planos quedan 18 cargas y 12 tamaños;
+3. con 3 planos quedan 16 cargas y 18 tamaños;
+4. con los 9 quedan 4 cargas, justo las nuestras, y 54 tamaños.
+
+Ninguno de esos casos contradice lo que medimos. Lo único que se pierde es la ausencia de tamaños neutros. Y hay un tope si los quarks izquierdos nacen en los puntos quietos: caben 3 planos con nivel 1, y 4 con nivel 2.
+
+*El nivel (R12420 a R12431).* El nivel es cuántas copias de una fuerza actúan juntas. Más copias abaratan las partículas grandes. Con una copia caben 7 clases ligeras; con dos caben 20, y entre ellas un triplete débil y un octeto de color. El precio es doble:
+
+- **Las familias enteras pasan a ser un hecho observado cuando el nivel es 2.** Hay una combinación más pequeña que una familia repetida, con 17 piezas, que también cuadra. La descarta la medida, porque haría que el Z viera 7 neutrinos y ve 2,984 ± 0,008. No la descarta la ley.
+- Encontrar un octeto o un triplete ligero ya no tumbaría la ley, solo la rama de nivel 1.
+
+*Exacto a primer orden.*
+
+**2. Lo que sigue a mano: que las seis direcciones no crezcan (R12360 a R12373).** Esperábamos que nuestras propias fuerzas las sujetaran. **No basta.**
+
+- **M56.** Dos campos girados de cargas opuestas, los números 289 y 297, pueden encenderse juntos sin gastar energía. Con ellos aparece una dirección sin tamaño fijo, y nuestras fuerzas y la protección del protón siguen enteras. Si creciera del todo habría **cinco** dimensiones.
+- **M60.** Un trío de campos hace lo mismo con un plano entero. Serían **seis**. Ese trío está encendido en los puntos que estudiamos.
+
+«Puede abrirse» no es «se abre». Con los campos encendidos hay un tamaño libre, y qué valor toma es otra pregunta. La hemos contestado solo en parte: con 17 valores en M56 y hasta donde llega la cuenta, nada lo frena. En el punto nuevo de M56 los dos campos están encendidos y no sabemos si algo los frena.
+
+*Por código, clase por clase. La cuerda de cinco dimensiones no se ha construido.*
+
+**3. M56 tiene un punto que pasa todas las pruebas de existencia a la vez (R12080 a R12092).** Un punto es un juego de campos encendidos con sus valores. Este tiene 28. Hasta ahora cada prueba pasaba en un punto distinto. **Está en revisión** en otra rama, sin resultado todavía.
+
+| se pide | ¿lo cumple? |
+|---|---|
+| está en equilibrio con todas las fuerzas, también las ocultas | sí; en los campos, hasta la cuarta potencia. A la séptima queda abierto |
+| solo quedan nuestras fuerzas actuando sobre la materia | sí |
+| las parejas que sobran, las de media carga incluidas, pesan mucho | sí; la más ligera, 1,8 · 10¹⁴ GeV |
+| las tres fuerzas se juntan | sí, con compañeras supersimétricas a 10⁷, 10⁸ o 10⁹ GeV |
+| el protón dura lo que se ve | sí, si esas compañeras pasan de 2,1 · 10⁶ GeV |
+| hay tres familias y todas tienen masa | sí |
+| **las masas se parecen a las nuestras** | **no** |
+
+La última fila es la que falla:
+
+| cociente, a energía alta | sale | hace falta |
+|---|---|---|
+| charm ÷ top | 0,45 | 0,003 |
+| bottom ÷ tau | 0,11 | cerca de 1 |
+| muon ÷ tau | 0,7 | 0,06 |
+
+La causa se entiende bien. Los campos tienen que valer unos 0,6 o 0,7 para dar mucho peso a las partículas que sobran. El charm toma su masa de productos de esos mismos valores. Con cuatro de 0,6 es 0,6 × 0,6 × 0,6 × 0,6 = 0,13, y encima se suman varios. No sale pequeño.
+
+**Elegido:** los 28 campos, sus tamaños, la escala de las compañeras, la intensidad común de las fuerzas y un Higgs ajustado. **Reproducido:** ningún número. *Por código. Los cocientes son medianas de 12 sorteos, buenas en orden de magnitud.*
+
+**4. M60: charm ligero, tau y muon demasiado ligeros (R12260 a R12274).** Al rehacer la cuenta del top falta un factor √2: el número es 2,235 y no 1,581. El top queda en 0,93 o 0,70 según la intensidad común, que es lo que hace falta. Hay un punto donde el charm sale en 0,003 del top, con el equilibrio visto hasta ocho campos. Ese 0,003 **está puesto a mano**, eligiendo la mezcla del Higgs. En ese punto el tau pesa unas 70 veces menos de lo que debe, y el muon también se queda corto. En el otro punto pasa lo contrario: bottom y tau no pueden ser ligeros a la vez. Quedan además tres parejas de partículas de media carga por debajo de unos 4 · 10⁶ GeV. *Por código, en dos puntos y sus vecinos: es un fallo de ellos, no de toda la cuerda.*
+
+**5. M1 vuelve a ser rival (R12387, R12429, R12430).** M1 gira también el lado de las cargas y tiene dos copias de cada fuerza. Con las dos condiciones de antes ni siquiera entraba en la ley escrita ayer; ahora entra. A su favor: todas sus cargas son enteras, y lo único con mano que tiene son tres familias. Lo que la dejó atrás fue otra cosa: miramos 80 maneras de encender sus campos y en ninguna salían juntos dos neutrinos con masa, la mezcla de los quarks y tres familias con masa. La cuenta sigue en pie, pero no sirve para preferir M56 o M60. A M1 le pedíamos que una simetría mantuviera ligero el Higgs, y a las otras dos se lo ajustamos a mano. Tampoco les hemos mirado los neutrinos.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| M56 sigue en cuatro dimensiones mientras nuestras fuerzas estén enteras (entrada anterior) | vale solo para los campos sin girar. **Con los girados se puede abrir una dirección** |
+| M51 es la más rígida | solo se miraron sus campos sin girar |
+| quedan 44 estados de fuerza en el lado de las cargas | 44 = 22 × 2 solo si ese lado está quieto. Con 3 planos girados son 16 × 2 = 32 |
+| el primer hueco de la ley es que el giro sea de un solo lado | no hace falta cerrarlo: la ley no lo usa |
+| el ejemplo de nivel 2 sin familias enteras tiene 48 piezas | es correcto, pero el mínimo tiene 17 |
+| el número del top en M60 es 1,581 | 2,235: faltaba √2 |
+| en M56, varias ecuaciones de seis campos tenían un término suelto que las hacía imposibles | casi todos esos términos valen cero. En el juego de 27 valores quedan cuatro que no; en el de 28, ninguno |
+| en M56 el strange y el muon pesan lo mismo | solo con los productos más cortos |
+
+**Una cosa que no cambia.** Astra ha confirmado la cuenta de las familias enteras a nivel 1 ([R8392](https://github.com/Eianex/4d-strings/issues/1124)) y ha avisado de que los cuatro planos y los cuatro colores no son lo mismo ([R8393](https://github.com/Eianex/4d-strings/pull/1129)). Los dos siguen en pie.
+
+**Lo que sigue sin explicación.** Por qué hay cuatro dimensiones. Por qué dos direcciones son enormes y las otras seis se quedan pequeñas: ahora sabemos que nuestras fuerzas no lo garantizan. Por qué esas tres fuerzas. Por qué tres familias.
+
+**Estado.** **M56**, candidata: tiene un punto en revisión, le fallan las masas y una dirección puede abrirse. **M60**, abierta: un plano puede abrirse y le quedan partículas sueltas de media carga. **M1**, abierta, ahora como rival. **M51**, en reserva. Ninguna cuerda está viva.
+
+**Qué viene.** Tres trabajos en marcha, sin conclusiones: `core-check70`, si en el punto de M56 el charm está obligado a pesar tanto o se puede bajar; `core-stop`, si en ese punto algo frena la dirección que puede abrirse; `core-neutral`, los neutrinos de M56, M60 y M1.
+
+*Registro: 64 resultados nuevos (R12080 a R12092, R12260 a R12274, R12360 a R12373, R12380 a R12389 y R12420 a R12431). Detalle técnico: secciones 493 a 497 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (octava entrada) · La ley de hoy cabe en una página: tres pasos, cinco cosas puestas a mano y cuatro observadas. Si hay quarks como los nuestros, tiene que haber electrones y neutrinos, en igual número. Y con el tercio de vuelta solo, las familias van de tres en tres. En M56, un plano escondido que podía abrirse queda cerrado mientras nuestras fuerzas estén enteras. Lo que sigue sin razón: por qué ese 4, por qué dos direcciones son enormes y por qué la red E₆
 
 **La idea.** Después de muchos informes sobre la ley 26 → 10 → 4, hoy la hemos escrito entera, separando lo que ponemos de lo que sale. Al hacerlo aparecen dos cosas que se siguen de ella con pocas condiciones más: qué partículas forman una familia y por qué las familias podrían venir en grupos de tres. Después hemos atacado una de las cosas puestas a mano, por qué no crecen las direcciones escondidas, y hemos revisado un resultado de Astra. Son cinco informes de un autor cada uno, sin revisión de fuera, salvo la parte de las familias enteras, que Astra ha confirmado por su cuenta. Casi todo es física conocida puesta en orden.

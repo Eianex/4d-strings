@@ -1,6 +1,91 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
+## Lo último (30 de diciembre, novena entrada): una dirección quieta no es una dirección grande, y por qué el quark charm nos sale tan pesado
+
+**En una frase.** A la regla 26 → 10 → 4 le sobraban dos condiciones. La que le falta por explicar es por qué seis direcciones no crecen. Y nuestra cuerda principal ya cumple casi todo en un mismo punto, salvo lo que pesan las partículas.
+
+### 1. Dos condiciones que sobraban
+
+Una cuerda cerrada tiene dos lados, como dos orquestas que tocan a la vez. Un lado lleva el espín de las partículas. El otro lleva sus cargas.
+
+Para bajar de 10 a 4 dimensiones giramos tres hojas del lado del espín. Hasta ayer exigíamos también que el lado de las cargas estuviera **quieto del todo**. ¿Hace falta? Contemos:
+
+- ese lado tiene 22 direcciones, y cada una guarda una carga;
+- el color usa 2, la fuerza débil 1 y la hipercarga 1: 2 + 1 + 1 = 4;
+- sobran 22 − 4 = 18.
+
+Esas 18 pueden girar sin que cambie nada de lo que hemos medido. Lo que hace falta es más poco: **que el giro no toque nuestras cuatro cargas**. Y eso no lo suponemos, se ve: el color, la fuerza débil y la hipercarga están ahí.
+
+La otra condición era que cada fuerza entrara una sola vez. Tampoco la pide el paso a 4 dimensiones. La necesita solo otro resultado, el de «si hay quarks, hay electrones». Con dos copias de cada fuerza hay combinaciones raras que también cuadran. La más pequeña tiene 17 piezas y daría 7 clases de neutrinos ligeros. Los aceleradores cuentan 3, así que no es nuestro mundo. Pero quien la descarta es el experimento, no la regla.
+
+*La cuenta es exacta a primer orden, de un solo autor.*
+
+### 2. Quieta no es lo mismo que grande
+
+La regla dice que al final **se mueven libremente** dos direcciones de vibración, más las dos de siempre: 2 + 2 = 4. Las otras seis están escondidas porque son diminutas. Aquí hay que separar tres situaciones. Piensa en una puerta:
+
+1. **Con cerrojo.** El tamaño de la dirección escondida está fijado. No hay nada que mover.
+2. **Sin cerrojo.** Se puede abrir sin esfuerzo, pero nadie dice que esté abierta.
+3. **Abierta de par en par.** La dirección es enorme y la vemos como espacio.
+
+El giro pone el cerrojo. Al girar una hoja un tercio de vuelta, solo casan con el giro unos tamaños muy concretos.
+
+Pero hay campos que pueden quitarlo. Un campo es algo que tiene un valor en cada punto del espacio, como la temperatura. Si está «encendido», ese valor no es cero. Veamos qué pasa al encender uno, y luego dos:
+
+1. **Uno solo.** Tiene carga, digamos +1. Una carga sin compensar cuesta energía, y vuelve a apagarse.
+2. **Dos con cargas opuestas.** +1 − 1 = 0. Ya no cuesta energía. Pueden encenderse poco o mucho, y todo sale gratis.
+3. **Ese «poco o mucho» es un mando nuevo.** Y resulta que es el tamaño de una dirección escondida. La puerta se ha quedado sin cerrojo.
+
+En nuestra cuerda principal, **M56**, hay una pareja así. Lo importante es que no estropea ni el color, ni la fuerza débil, ni la hipercarga, ni la protección del protón. En **M60** no es una pareja, es un trío, y suelta una hoja entera, es decir, dos direcciones:
+
+| cuerda | qué se enciende | direcciones sin cerrojo | dimensiones si se abrieran |
+|---|---|---|---|
+| M56 | una pareja | 1 | 4 + 1 = 5 |
+| M60 | un trío | 2 | 4 + 2 = 6 |
+
+¿Vivimos entonces en cinco dimensiones? No se ha visto ninguna quinta. Lo que esto dice es que nuestras fuerzas **no bastan** para mantener cerradas las puertas. Hace falta otra cosa que las cierre, y todavía no la tenemos.
+
+**Aquí corregimos la entrada anterior.** Decíamos que la hoja de M56 estaba cerrada a medias y que faltaba mirar los campos que nacen en los puntos quietos. Los hemos mirado, y esa es la pareja.
+
+*Está calculado con un programa, clase por clase. La cuerda de cinco dimensiones no la hemos construido.*
+
+### 3. El tira y afloja del charm
+
+M56 tiene un punto nuevo, es decir, una lista de 28 campos encendidos con sus valores. En él pasan juntas todas las pruebas de existencia: está en equilibrio, solo se notan nuestras fuerzas, las tres se juntan a energía alta, el protón dura y hay tres familias con masa. Es la primera vez. **Otra rama lo está revisando**, y hasta entonces no lo damos por bueno.
+
+Falla el peso de las partículas. El quark charm debería pesar unas 300 veces menos que el top. Sale a menos de la mitad del top. ¿Por qué?
+
+En la cuerda, la masa de una partícula suele ser un **producto** de valores de campos. Llamemos f a un valor típico, un número menor que 1. Cuantos más factores, más pequeño:
+
+| factores | cuenta | con f = 0,6 | con f = 0,2 |
+|---|---|---|---|
+| 1 | f | 0,6 | 0,2 |
+| 2 | f × f | 0,36 | 0,04 |
+| 3 | f × f × f | 0,22 | 0,008 |
+| 4 | f × f × f × f | 0,13 | 0,0016 |
+
+El top no necesita ninguno, y por eso pesa mucho. El charm necesita varios. Ahora vienen los dos tirones:
+
+- **Tirón hacia arriba.** La cuerda trae partículas de más, que nadie ha visto. Para que pesen muchísimo hace falta una f grande. En este punto está entre 0,6 y 0,7.
+- **Tirón hacia abajo.** Para que el charm sea ligero hace falta una f pequeña. Con 0,2 bastarían cuatro factores: 0,0016.
+
+Son **los mismos campos**. Lo que hace pesadas a las que sobran hace pesado al charm. Con 0,6 y cuatro factores sale 0,13, y además se suman varios productos parecidos. Así se llega a 0,45, cuando tocaba 0,003.
+
+¿Tiene arreglo? Quizá: que un producto reste a otro, o que el charm necesite más factores. Es justo lo que se está mirando.
+
+En M60 hay un punto con el charm en su sitio, pero lo hemos colocado nosotros. Y allí el tau sale unas 70 veces demasiado ligero, y el muon tampoco llega. Es el mismo tira y afloja, perdido por el otro lado.
+
+**Elegido y obtenido.** En los dos casos hemos elegido qué campos se encienden y cuánto. Ningún número medido ha salido solo.
+
+### 4. Una cuerda que vuelve
+
+**M1** es una cuerda más antigua. Gira los dos lados, y en ella cada fuerza entra dos veces. Son justo las dos cosas que la regla escrita ayer prohibía y la de hoy no.
+
+Tiene una virtud: todas sus cargas son enteras. Las medias cargas sueltas no se han visto nunca, y M56 y M60 las traen. Se quedó atrás en un examen de neutrinos y mezclas de quarks. Pero ese examen se lo pusimos más difícil que a las otras dos, que ni siquiera lo han hecho. Así que vuelve a competir, sin ser mejor que ellas.
+
+**Qué viene.** Tres cuentas en marcha, que todavía no dicen nada: si el charm de M56 puede bajar, si algo cierra su puerta en el punto nuevo, y cómo salen los neutrinos en las tres cuerdas.
+
+## 30 de diciembre (octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
 
 **En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
 

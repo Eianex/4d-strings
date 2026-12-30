@@ -8150,3 +8150,136 @@ def test_r12140_r12151_stored_output_of_core_charm59():
     assert "baryon parity symmetries 192 different sets 96" in t
     # R12151
     assert "takes some quark Q to a lepton L: False ; k_Y 1.6667" in t
+
+
+def test_r12160_r12211_stored_data_of_integration_72():
+    """Integration 72: the axion of step three, the two roads to D = 4 and the inner sizes."""
+    import json
+    import re
+    from fractions import Fraction as F
+    from itertools import product
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    axion, halves, sizes = (
+        (data / f"core_{n}.txt").read_text() for n in ("axion", "halves", "sizes")
+    )
+
+    # R12180: energy of one still or turned direction with its partner, turn t from 0 to 1/2
+    def boson(t):
+        return -F(1, 24) + t * (1 - t) / 4
+
+    def energy(t):
+        return boson(t), -boson(F(1, 2) - t)
+
+    half, third = F(1, 2), F(1, 3)
+    assert energy(F(0)) == (-F(1, 24), -F(1, 48)) and sum(energy(F(0))) == -F(1, 16)
+    assert energy(half) == (F(1, 48), F(1, 24)) and sum(energy(half)) == F(1, 16)
+    assert energy(third) == (F(1, 72), F(1, 144)) and sum(energy(third)) == F(1, 48)
+    assert 4 * sum(energy(F(0))) + 4 * sum(energy(half)) == 0
+    assert 2 * sum(energy(F(0))) + 6 * sum(energy(third)) == 0
+
+    # R12181: still directions = average trace on the eight; 8, 4, 2, 1 with commuting half turns
+    def group(*gens):
+        orders = [max(x.denominator for x in g) for g in gens]
+        return [
+            tuple(sum(k * g[i] for k, g in zip(ks, gens, strict=True)) % 1 for i in range(4))
+            for ks in product(*map(range, orders))
+        ]
+
+    def trace(g):
+        return round(sum(2 * np.cos(2 * np.pi * float(x)) for x in g), 9)
+
+    o = F(0)
+    h1, h2 = (o, o, half, half), (o, half, o, half)
+    roads = {
+        "none": group((o, o, o, o)),
+        "one half turn": group(h1),
+        "halves": group(h1, h2),
+        "third": group((o, third, third, third)),
+        "sixth": group((o, F(1, 6), F(1, 6), -third)),
+    }
+    still = {k: round(sum(map(trace, g)) / len(g), 6) for k, g in roads.items()}
+    assert [still[k] for k in ("none", "one half turn", "halves", "third")] == [8, 4, 2, 2]
+
+    # R12189, R12190 (after Astra's R8391): pairs with no common inner axis
+    def free(g, h):
+        return not any(g[i] == h[i] == 0 for i in (1, 2, 3))
+
+    pairs = {k: [p for p in product(roads[k], repeat=2) if free(*p)] for k in ("halves", "third")}
+    assert [len(pairs["halves"]), len(pairs["third"])] == [6, 8]
+    own_inverse = [
+        all(g == tuple(-x % 1 for x in g) for g in roads[k]) for k in ("halves", "third")
+    ]
+    assert own_inverse == [True, False]
+
+    # R12200: neutral sizes = average of (left trace) x (right inner trace)
+    def count(g, both):
+        left = [trace(x) - 2 + 16 if both else 22 for x in g]
+        return round(sum(a * (trace(x) - 2) for a, x in zip(left, g, strict=True)) / len(g), 6)
+
+    assert count(roads["none"], True) == 132
+    assert [count(roads[k], True) for k in ("third", "sixth", "halves", "one half turn")] == [
+        18,
+        10,
+        12,
+        52,
+    ]
+    assert [count(roads[k], False) for k in ("third", "sixth", "halves", "one half turn")] == [
+        0,
+        0,
+        0,
+        44,
+    ]
+
+    # R12160 to R12163: the stored phases of M56
+    rows = [
+        json.loads(x[x.index("{") :])
+        for x in axion.splitlines()
+        if re.match(r"(set \d+|2[17] values) \{", x)
+    ]
+    assert len(rows) == 14 and "W least k with k times its class neutral: 3" in axion
+    left = [r["phases left with the universal one"] for r in rows]
+    assert left == [r["values"] - 13 + 1 for r in rows] and (min(left), max(left)) == (2, 15)
+    lengths = [n for r in rows for n in r["neutral products: fields"]]
+    assert (min(lengths), max(lengths)) == (4, 33)
+    assert all(len(r["neutral products: fields"]) == n - 1 for r, n in zip(rows, left, strict=True))
+    assert min(r["weakest push over 1e-10 chi (log10)"] for r in rows) > 48.8
+    assert [i for i, r in enumerate(rows) if r["order of the symmetry of W"] == 3] == [5, 10]
+    direct = [r["least product with the charge of W"] for r in rows]
+    assert sorted({d[0] for d in direct if d != "forbidden"}) == [2, 6, 7, 11]
+    # R12164: m^5 / M_P against 1e-10 times the push of the strong force
+    allowed, planck = 1e-10 * 0.0755**4, 2.435e18
+    assert 1e36 < 1e8**5 / planck / allowed < 2e36
+    assert np.isclose((allowed * planck) ** 0.2, 6.0, atol=0.1)
+    # R12168
+    assert [F(8, 3) * c / (c - 3) for c in (6, 5, 4)] == [F(16, 3), F(20, 3), F(32, 3)]
+
+    # R12186: a Higgs from an unturned plane, or from a turned class; R12187
+    assert halves.count("masses [1.0, 0.0, 0.0]") == 3 and "(kind, spin, phase" in halves
+    two = halves.split("two half turns on E8")[1].splitlines()[:2]
+    assert re.findall(r"'([A-E\d ]+)'", two[0]) == ["E6", "A1 A1 D6", "A7", "D4 D4"]
+    assert "False" in two[1]
+
+    # R12206, R12207: flat directions of each plane, all fields and those neutral under our forces
+    flat = {}
+    for block in re.split(r"\n(?=M\d+: )", sizes.split("## strings\n")[1]):
+        found = re.findall(r"plane \d: \d+ fields, c = (\d).*?fields, c = (\d)", block)
+        flat[block.split(":")[0]] = [tuple(map(int, x)) for x in found]
+        assert set(re.findall(r"\d: (\d\.\d)", block.splitlines()[0])) == {"2.0"}  # R12201
+    z = (0, 0)
+    assert flat == {
+        "M30": [z, z, (3, 1)],
+        "M43": [z, z, (1, 0)],
+        "M44": [z, z, (2, 1)],
+        "M56": [z, z, (3, 1)],
+        "M51": [z, z, z],
+    }
+    values = {a * a - a * b + b * b for a, b in product(range(-9, 10), repeat=2)}
+    assert 2 not in values and {1, 3, 4, 7} <= values
+    # R12209: the control in D = 6
+    assert "need 1 or 5: none, charged ones included" in sizes and 506 - 262 == 244
+    total = float(re.search(r"sum \[ +2\. (-\d+)\.\]", sizes).group(1))
+    assert -(total - 8) / 2 == 244

@@ -1,0 +1,61 @@
+== hand
+CPT: a left Weyl fermion in R has its antiparticle
+  D = 2: left, in R-bar: a left antiquark feels the weak force
+  D = 4: right, in R-bar
+  D = 6: left, in R-bar: a left antiquark feels the weak force
+  D = 8: right, in R-bar
+  D = 10: left, in R-bar: a left antiquark feels the weak force
+  D = 3: SO(1) has one spinor only: every state of R has one of R-bar with the same spin
+  D = 5: SO(3) has one spinor only: every state of R has one of R-bar with the same spin
+  D = 7: SO(5) has one spinor only: every state of R has one of R-bar with the same spin
+  D = 9: SO(7) has one spinor only: every state of R has one of R-bar with the same spin
+D = 4: sum = tr F3^3 x [(2*a + 3*a3 - b)/6]
+D = 8: sum = tr F3^3 x [three terms]
+   coefficient of p1         -(2*a + 3*a3 - b)/144
+   coefficient of tr F3^2    (2*a + 3*a3 - b)/144
+   coefficient of z^2 = trF2^2/2 (a + 4*a3)/6
+D = 8, one two-form B: the bracket must be c (p1 - k3 tr F3^2 - k2 tr F2^2) =>
+   k3 = 1 and k2 = 12 (a + 4 a3) / (2 a + 3 a3 - b); balanced colour (2a + 3a3 = b) => a + 4 a3 = 0 => a = a3 = 0
+   without balance the sums allow, with doublets only and k2 a whole number up to 40:
+   (quarks, antiquarks, k2, left central charge used by colour + weak, at most 18): [(1, 0, 6, '17/4'), (1, 1, 12, '32/7'), (2, 0, 6, '17/4'), (2, 1, 8, '22/5'), (2, 2, 12, '32/7'), (2, 3, 24, '62/13'), (3, 0, 6, '17/4'), (3, 2, 9, '49/11'), (3, 3, 12, '32/7'), (3, 4, 18, '47/10'), (3, 5, 36, '92/19'), (4, 0, 6, '17/4'), (4, 2, 8, '22/5'), (4, 4, 12, '32/7'), (4, 5, 16, '14/3'), (4, 6, 24, '62/13')]
+== sextet
+sextets in D = 8: the whole colour-odd ten-form is 0
+== weights
+D = 4, colour^3: weight 14; forms without the vacuum pole: 0 => the sum is zero
+D = 8, colour^3: weight 12; forms without the vacuum pole: 1 => free (one payer)
+D = 8, colour^3 weak^2: weight 14; forms without the vacuum pole: 0 => the sum is zero
+With D/2 + 1 forces the weight is (26 - D)/2 + D/2 + 1 = 14 in every D, and 14 has no such form
+== spinors
+   phase 0, hand other: 1
+   phase 0, hand same: 1
+   phase 1/3, hand same: 3
+   phase 2/3, hand other: 3
+   the lone one has the same phase (0) on both hands: it adds zero; the others are three
+== plane
+A2 + A2 + A2, plane 1 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+A2 + A2 + A2, plane 2 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+A2 + A2 + A2, plane 3 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+E6, plane 1 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+E6, plane 2 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+E6, plane 3 alone by a third: symmetry of the lattice True, leaves every class of N*/N as it is True
+The two supercharges of D = 4 have phase +-1/6 under a third of a turn of one plane, so W, two of them, turns by 1/3.
+Right shift v in that plane inside an operation h: (1 - w) v must lie in N, or h changes by a translation.
+   shifts of order 2 in A2 / 2: 1 of 4 are allowed (0 included)
+   shifts of order 3 in A2 / 3: 3 of 9 are allowed (0 included)
+== threes
+E6: 72 roots, det 3, det(1 - w) = 27, (1 - w) N* inside N: True
+   translations that commute with the third, modulo the ones a gauge phase copies: [1, 1, 1, 1, 3, 3]
+   commutator form on N modulo 3 has rank 2: every state of a turned class comes 3 times
+   a further operation with a right shift v of that group and no turn acts on the triple with phases 1, w, w^2: it keeps one copy, or three with different left states
+A2 + A2 + A2: 18 roots, det 27, det(1 - w) = 27, (1 - w) N* inside N: True
+   translations that commute with the third, modulo the ones a gauge phase copies: [1, 1, 1, 1, 1, 1]
+   commutator form on N modulo 3 has rank 0: every state of a turned class comes 1 times
+== copies
+E6, plane 1 alone: rank of (turn - 1) on the 3 x 3 group = 1 (it mixes the family operations)
+E6, plane 2 alone: rank of (turn - 1) on the 3 x 3 group = 1 (it mixes the family operations)
+E6, plane 3 alone: rank of (turn - 1) on the 3 x 3 group = 1 (it mixes the family operations)
+a turn by -1 on the group: rank of (turn - 1) = 2 => only the identity stays
+== count
+M1: 272 states, 959 non-zero products of three and four fields, neutral lattice of rank 254
+   phases that leave W as it is, modulo gauge: group trivial
+   phases that turn W as a whole, modulo gauge: group {3: 1}

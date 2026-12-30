@@ -1,0 +1,5 @@
+t.t on one 16: 11.25 (weight 45/4 / 18 = 5/8); values on 16 x 16: [-6.75 -0.75  1.25]
+t.t on the antisymmetric 120: -0.75 dimension 120 error 0e+00 -> [J, j] = 0.75 j and <JJ> = 0.75
+scaled so that j has charge 3/2: level 3.0 ; weight of j carried by J: 0.375
+four spinors: R = 1 + c x with R(1) = 1 -> c = [0] ; channel Sigma Sigma^+: 1 + 3*x/4 + 21*x**2/32 + O(x**3)
+lattice: roots of the half 40 , with the spinors 72 ; norms mod 2 {Fraction(0, 1)} ; products mod 1 {Fraction(0, 1)}

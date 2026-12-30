@@ -22,7 +22,7 @@
 
 *Regla: si vuelve igual o con el signo cambiado, la carga es entera y la materia paga 1/6. Y al revés.*
 
-**Paso 3. Qué quiere decir.** «Vuelve igual» es supersimetría: cada partícula tiene su compañera. «Vuelve con un signo» es una cuerda a la que solo le falta eso. Se quita la mitad de estados que da el signo malo, se añaden las compañeras de la otra mitad, y sale una cuerda supersimétrica.
+**Paso 3. Qué quiere decir.** «Vuelve igual» es supersimetría: cada partícula tiene su compañera. «Vuelve con un signo» es una cuerda a la que solo le falta eso. Se quita la mitad de estados que da el signo malo, se añaden las compañeras de la otra mitad, y sale una cuerda supersimétrica. *La carga común no se pone: aparece sola al juntar dos de esos operadores, con el tamaño justo.*
 
     precio 1/6 = supersimetría, quitando como mucho un signo
 
@@ -39,11 +39,11 @@
 2. Media unidad de espín: 8 direcciones. Lo pide que existan electrones.
 3. Tres planos que giran: 2 direcciones, D = 4. Lo piden los quarks de una mano. **El precio 1/6 es un añadido que nadie fuerza.**
 
-**Confianza.** *Demostrado a mano, con una pieza de la literatura; comprobado con código. Un autor de esta línea, sin revisión externa.*
+**Confianza.** *Demostrado a mano, con las constantes comprobadas por código. Supone que el signo es una simetría de todas las interacciones de la cuerda, no solo de su lista de estados. Otro modelo (Astra) ha leído el paso del 1/6; la equivalencia nueva, todavía no.*
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14740 a R14749, solo propuestas. Orden más bajo en la fuerza de la cuerda. Programa: [core_price.py](../scripts/core_price.py), 21 segundos. Salida: [core_price.txt](../data/core_price.txt). Sin pretensión de novedad: el ingrediente (flujo espectral) es conocido.
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R14740 a R14749, solo propuestas. **Repaso final** tras la lectura de Astra de dc18d60a: cambian el paso A, un signo y la sección 3 entera. Orden más bajo en la fuerza de la cuerda. Segundo programa: [core_price_pass.py](../scripts/core_price_pass.py), con [salida](../data/core_price_pass.txt). Programa: [core_price.py](../scripts/core_price.py), 21 segundos. Salida: [core_price.txt](../data/core_price.txt). Sin pretensión de novedad: el ingrediente (flujo espectral) es conocido.
 
 | Impuesto | Observado | Deducido | Contraejemplo |
 |---|---|---|---|
@@ -93,11 +93,16 @@ Basta radio² ≥ **8** α′ en cada dirección (R14682 decía 16, que también
 
 La sección 5.3 de core-noplanes usaba exp(3iH) «porque es local con todo». Con q semientero ese campo cambia de signo alrededor de un fermión, y no toca el espín exterior. *La objeción es correcta: como estaba, no era una prueba.* Sigo su propuesta.
 
-**Paso A. En los fermiones q es semientero (deducido).**
+**Paso A. En los fermiones q es semientero (prueba de Astra, comprobada a mano).** No usa productos de fermiones ni vacío único.
 
-1. El producto de dos fermiones es un bosón, y también el de uno por el conjugado de otro. Con vacío único esos productos no son cero. Luego 2q es entero y las diferencias también: o todos los fermiones tienen q entero, o todos semientero.
-2. Si todos lo tuvieran entero, la traza completa tendría periodo (1, 0) en los ángulos de (q, s). La transformación S lo convierte en un flujo con dq = 3 y dh = q + 3/2, sin tocar la izquierda.
-3. El gravitón (q = 0) iría a un estado con h_L − h_R semientero. Eso contradice τ → τ+1. ∎
+Sea Z = bosones − fermiones, la traza completa con ángulos para q y s. U suma una vuelta a un ángulo y V es su conjugada por S.
+
+1. En los fermiones s es semientero, así que (1 + U_s) Z = 2 × bosones. «q entero en los bosones» es *lo mismo* que U_q (1 + U_s) Z = (1 + U_s) Z.
+2. Conjugando con S: V_q (1 + V_s) Z = (1 + V_s) Z.
+3. Miremos solo s semientero. V_s cambia s en 1 y el peso en s + 1/2, que es entero. Los términos de Z y de V_s Z son todos de fermión, con el *mismo signo*: ninguno se cancela, y todos cumplen h_L − h_R entero respecto al comienzo.
+4. V_q lleva ese conjunto en sí mismo. Cambia el peso derecho en q + 3/2 y no toca s ni la izquierda. Luego q + 3/2 es entero en cada término. ∎
+
+*Lo que pide:* una traza completa que separe todas las multiplicidades, no un índice; y que S actúe sobre ella solo con el factor exp[iπ(3z_q² + z_s²)/τ], sin fase relativa entre las condiciones de contorno. Es así porque J y s son corrientes de la cuerda: sus ángulos no cambian el peso de cada condición. *Mi prueba anterior, con productos de dos fermiones, no hace falta y se retira.*
 
 **Paso B. El flujo.**
 
@@ -107,30 +112,69 @@ La sección 5.3 de core-noplanes usaba exp(3iH) «porque es local con todo». Co
 4. (−3/2, +1/2) → (3/2, −1/2) con dh = −3/2 − 1/2 + 2 = 0. Y (−3/2, −1/2) → (3/2, +1/2) con dh = 0.
 5. Sumando: los estados con |q| = 3/2 tienen mano neta cero, en cada representación izquierda. Quedan los de |q| = 1/2, que pagan 1/8 + 1/24 = 1/6. ∎
 
-No se supone que «todo campo local esté». *Hipótesis:* vacío único, función de un lazo invariante y corrientes J y s conservadas. *Comprobado en M50:* periodos con error 10⁻¹⁵, los dos flujos con 3·10⁻¹¹; el periodo (1, 0) falla, como debe.
+No se supone que «todo campo local esté». *Hipótesis:* función de un lazo completa e invariante, y corrientes J y s conservadas de niveles 3 y 1. *Comprobado en M50:* periodos con error 10⁻¹⁵, los dos flujos con 3·10⁻¹¹; el periodo (1, 0) falla, como debe.
 
-## 3. La propiedad P (R14742 a R14744)
+## 3. La propiedad P (R14742 a R14744, R14750 a R14752)
 
-**P.** *El lado con espín tiene un operador de medio espín Q (peso 3/8 interior + 1/8 exterior) que, llevado alrededor de cualquier estado de la cuerda, vuelve multiplicado por +1 o por −1.*
+**P, con su hipótesis escrita.** *La teoría de superficie tiene una simetría κ de orden 1 o 2, que respeta todos los productos de campos y a G. En su sector girado hay un campo solo derecho Q, espinor exterior por un campo interior Σ de peso 3/8. Los productos de varios Q, con su línea κ, son asociativos y de norma positiva.*
 
-Forma equivalente: **la cuerda es supersimétrica, o es el cociente de una supersimétrica por una operación κ de orden 2 que cambia el signo de su supercarga.**
+«κ respeta todos los productos» es más que «Q vuelve con un signo en la lista de estados». Ahí estaba el hueco que señaló Astra.
 
-**S ⇒ P.**
+### 3.1 El truco: diez fermiones en lugar de dos
 
-1. Con J de nivel 3 se define Q = S_α exp(i√3 H/2), de peso 1/8 + 9/24 = 1/2. En términos de q es medio flujo: (dq, ds) = (3/2, 1/2).
-2. Su vuelta alrededor de un estado da κ = −exp(iπ(q + s)). Por el paso A, q + s es entero en todos: κ = ±1.
-3. Si κ = +1 siempre, el periodo es (1/2, 1/2) y el medio flujo lleva la cuerda a sí misma: es supersimétrica.
-4. Si no, sea H₊ la mitad con κ = +1. Contiene al gravitón. Su medio flujo sube el peso en (q + s + 1)/2, que es entero en H₊. Luego H₊ ⊕ flujo(H₊) es invariante modular y tiene un gravitino: del gravitón (0, −1) sale (3/2, −1/2) con dh = 0. ∎
+Sea 𝒞 el interior (izquierda completa, derecha con c = 9 y G). Se cambian los 2 fermiones exteriores por 10, y se suma sobre las mismas condiciones de contorno, con un E₈ derecho de relleno. Es el mapa habitual a la cuerda bosónica. Sale una teoría 𝓑 local, unitaria y sin fantasmas. En ella el espinor exterior pesa 5/8, y
 
-**P ⇒ S.**
+    5/8 + 3/8 = 1:  Q pasa a ser una corriente j en el 16 de SO(10)
 
-1. En el producto Q Q† el signo se cancela. Lo que aparece en él es local con todo.
-2. Ese producto contiene una corriente J de nivel 3, y Q lleva q = 3/2. *Es el argumento de Banks, Dixon, Friedan y Martinec; solo mira el lado derecho.*
-3. J completa G a N = 2: el modo G₀ anula a Q (peso 9/24), así que G Q tiene solo la singularidad z^(−1/2), y G se parte en q = +1 y q = −1.
-4. En la forma cociente, κ cambia Q y Q†, y deja J quieta: J sigue en la cuerda.
-5. La vuelta de Q alrededor de un bosón vale ± exp(iπq). Si es ±1, q es entero. ∎
+*Así los cuatro espinores se cruzan con álgebra de corrientes, sin signos de fantasmas.*
 
-*Comprobado en M50:* la mitad H₊ tiene bosones − fermiones = 1508232935,058 en el punto elegido, y la mitad añadida −1508232935,058. Suma cero con 13 cifras.
+### 3.2 P ⇒ S: J aparece y su nivel es 3 (R14751)
+
+1. En j × j† las líneas κ se cierran. Lo que sale es un campo de 𝓑, solo derecho.
+2. *j con j.* El conmutador es antisimétrico: 16 ∧ 16 = 120. Una corriente en el 120 no cabe con SO(10) a nivel 1. Luego [j, j] = 0.
+3. *j con j†.* Las corrientes posibles están en 1 + 45 + 210, y el 210 tampoco cabe. Queda [j_a, j†ᵇ] = t·T + δ_aᵇ J, con J neutra bajo SO(10).
+4. *Cruce de cuatro (Jacobi).* De [j, j] = 0 sale [[j_a, j†ᵇ], j_c] = [[j_c, j†ᵇ], j_a]. El producto t·t en el 120 vale (21 − 45/2)/2 = **−3/4**. Luego
+
+       [J, j] = +3/4 j     y     ⟨J J⟩ = 3/4
+
+   *J no puede ser cero.* Tampoco hay mezcla: J actúa sobre j como un número.
+5. Con q(j) = 3/2 la escala es 2, y el nivel es 4 × 3/4 = **3**. El peso que lleva J es (3/4)/2 = **3/8**: todo el de Σ. Por tanto Σ = exp(i√3 H/2) exactamente.
+6. *Control sin SO(10):* ⟨ΣΣ†ΣΣ†⟩ = (z₁₂z₁₄z₂₃z₃₄)^(−3/4) (z₁₃z₂₄)^(3/4) R(x). R no tiene polos en 0 ni 1 y a lo sumo crece como x. La norma positiva da R(0) = R(1) = 1, luego R = 1. El primer término es (3/4) x: el mismo J.
+7. J es neutra bajo SO(10) y de peso (0, 1): está en 𝒞, y en la cuerda.
+8. *N = 2.* G₀² Σ = (9/24 − 9/24) Σ = 0, así que G Σ no es más singular que z^(−1/2). Una parte de G con carga q aporta z^(±q/2). Luego |q| ≤ 1. Al ser Σ de tipo Ramond, q es impar: G = G⁺ + G⁻. El producto G⁺G⁻ da J con coeficiente fijo y T. Es N = 2 con c = 9.
+9. Alrededor de un bosón, Q da ±exp(iπq), y κ = ±1. Luego q es entero. ∎
+
+*No hace falta el argumento de Banks, Dixon, Friedan y Martinec, que solo he leído en resumen. La conclusión es la suya.*
+
+### 3.3 S ⇒ P, con interacciones (R14750)
+
+1. En 𝓑, S es la invariancia de la sección 2 con SO(10) en lugar de s. El flujo (3, vector) del vacío da un estado de peso derecho 3/2 + 1/2 = 2 e izquierdo 0. La carga gasta los 3/2: el campo es X = exp(i√3 H) ψᵃ, y **está en 𝓑**.
+2. J, SO(10) y X forman el álgebra de un retículo par L. Sus 40 raíces son las de SO(10). Al añadir el vector w = (espinor; 3/2), de norma 5/4 + 3/4 = 2, L pasa a ser el retículo **E₆**, con 72 raíces. L es exactamente la mitad de E₆.
+3. κ = exp(2πi w·λ) es una rotación por corrientes de 𝓑: respeta todos los productos. Como 2w está en L, κ² = 1.
+4. Su sector girado se construye multiplicando por exp(i w·H). Los productos son los de 𝓑, por los conocidos del retículo. El signo de reordenación se arregla con los factores habituales, porque E₆ es par.
+5. Los productos entre estados con w y sin w son locales en la mitad κ = +1, y ahí está j. **𝓑/κ contiene E₆ a nivel 1.** Al volver a 2 fermiones, j es Q: una supercarga local. ∎
+
+**Tres formas de lo mismo:**
+
+| Con carga entera (S) | Con el espín (P) | Con el retículo |
+|---|---|---|
+| J de nivel 3, q entero en bosones | Q vuelve igual o con signo | el lado derecho de 𝓑 contiene L, la mitad de E₆ |
+| | si vuelve igual | contiene E₆ entero: supersimetría |
+
+La última da un criterio sin κ: ser local con X equivale a q entero en los bosones.
+
+### 3.4 El signo de un lazo (corrección de Astra)
+
+κ = −exp(iπ(q + s)). Si κ = +1 en todo el espectro, q + s es *impar* y (1/2, 1/2) es un **antiperiodo**: Z(z + ½) = −Z(z). No es un periodo, como decía la versión anterior. Al conjugar, el medio flujo lleva Z a −Z. Ese signo es justo el cambio bosón ↔ fermión, y en z = 0 da bosones = fermiones.
+
+Si κ no es trivial, las cuatro funciones del cociente son Z, −U Z, −V Z y su imagen por T, con U y V de medio paso. U y V conmutan: la fase es exp(2πi(3/4 + 1/4)) = 1. *Comprobado en M50:* la mitad κ = +1 da 1508232935,058 y su medio flujo −1508232935,058; suman cero con 13 cifras.
+
+### 3.5 Qué queda demostrado y qué no (R14752)
+
+- **Demostrado, a nivel de traza:** S ⇒ precio 1/6, el flujo y el espectro de la cuerda madre.
+- **Demostrado, para productos en la esfera:** S ⇔ P, con P como está escrita arriba, y la madre como cociente por κ.
+- **Conjetura:** que baste con *«un campo derecho que vuelve con ± alrededor de cada estado de la lista»*. Paso que falta: que ese signo sea compatible con todos los productos, y que cuatro de esos campos tengan una función asociativa y positiva. Sin eso Q puede ser un entrelazador externo, y 3.2 no empieza.
+- **No calculado:** las amplitudes de la cuerda madre con más lazos, con su medida de supermóduli. Que el cociente cierre en toda superficie es el resultado general de cosido para una κ sin anomalía. Aquí no la hay, porque j tiene espín entero.
 
 **Atención a la lectura floja.** «Ese lado tiene *algún* operador de medio espín, aunque el otro lado lo quite» **no sirve**. Campos así hay localmente en B, porque ψ es libre. Hace falta que vuelva a sí mismo.
 
@@ -141,7 +185,7 @@ Forma equivalente: **la cuerda es supersimétrica, o es el cociente de una super
 | con otra fase | sí | no | R9591: fases 1/4 y 3/4 en las ocho opciones de Q |
 | mezclado con otros | no | – | B: γ₂γ₄ y γ₄γ₆ anticonmutan |
 
-**¿Es solo cambiar de palabras?** En parte sí: P es la cara «espín» de la misma carga. Lo que añade es la lectura (supersimetría salvo un signo) y la construcción explícita de la cuerda madre.
+**¿Es solo cambiar de palabras?** En parte sí: P es la cara «espín» de la misma carga. Lo que añade es la lectura (supersimetría salvo un signo), que J no se supone sino que sale, y la construcción de la cuerda madre. Que E₆ y la supersimetría van juntas es conocido (Lerche, Schellekens y Warner).
 
 ## 4. Las otras dos candidatas caen (R14745, R14746)
 
@@ -190,7 +234,7 @@ Forma equivalente: **la cuerda es supersimétrica, o es el cociente de una super
 ## 7. Correcciones a core-noplanes
 
 - **R14682:** confirmada. Cambiar «at least 16» por «at least 8», y añadir «con radio₄² < 2 α′ tiene taquión».
-- **R14684:** el enunciado queda; *la prueba 5.3 se sustituye por la sección 2.* Añadir hipótesis: vacío único e invariancia modular de la traza refinada.
+- **R14684:** el enunciado queda; *la prueba 5.3 se sustituye por la sección 2.* Añadir hipótesis: traza refinada completa y covariante.
 - **R14683:** añadir que J *entera* equivale a supersimetría salvo un signo.
 - **R14686:** se mantiene, con P al lado. «Sin supersimetría en el espacio» es cierto, pero toda cuerda así es media cuerda supersimétrica.
 - **R14680, R14685, R14687:** sin cambios. **R14681 (cuerda A):** no revisada. El veredicto no la necesita, porque B se mantiene.
@@ -198,32 +242,48 @@ Forma equivalente: **la cuerda es supersimétrica, o es el cociente de una super
 ## 8. Límites
 
 - Orden más bajo y un lazo. De B no se conocen ni la energía ni la fuerza que fija sus radios. No es candidata.
-- P ⇒ S usa literatura leída solo en resumen; el razonamiento escrito aquí es mío.
-- S ⇒ P: probada la invariancia modular y el espectro de la cuerda madre. Que sus interacciones cierren es el cociente Z₂ habitual, no recalculado.
+- S ⇔ P vale con la hipótesis escrita al empezar la sección 3; su alcance, en 3.5.
+- El mapa de 2 a 10 fermiones y el cociente por una rotación de corrientes son construcciones habituales, usadas y no rehechas.
 - Quíntica: sin cálculo nuevo; es supersimétrica y por eso κ = +1.
 - R9591, M50 con campos encendidos y sus hijas: datos guardados, no repetidos.
-- Corrido: `core_price.py` y `ruff` sobre él. Ni pytest ni Lean.
+- Corrido: `core_price.py` (primera versión), `core_price_pass.py` y `ruff` sobre los dos. Ni pytest ni Lean.
+
+**Quién ha leído qué**
+
+| Pieza | Autor | Astra | Otro código |
+|---|---|---|---|
+| Cuerda B: signos y pasos | core-noplanes | comprobados | sí, este informe |
+| Cuerda B: espinores, un lazo, índice | este informe | no consta | no |
+| Sección 2, paso A | Astra | es suyo | comprobado a mano aquí |
+| Sección 2, paso B | idea de Astra, escrito aquí | de acuerdo | M50 |
+| Signo de 3.4 | Astra | es suyo | M50 |
+| 3.1 a 3.3 y 3.5 | este informe | **sin leer** | constantes, por código |
+| Secciones 4 a 6 | este informe | no consta | no |
 
 ## 9. Registro propuesto
 
 | ID | Title | Status |
 |---|---|---|
 | R14740 | String B of R14682 stands: its 256 products close on spinors, the sum over commuting pairs is modular invariant because left and right carry the same shifts, the index gives 12 net 16 of SO(10), no right current survives, and it has no tachyon for radius squared at least 8 alpha' (it has one if the radius of direction 4 squared is below 2 alpha') | symbolic; numerical, 1e-14 |
-| R14741 | Repaired proof of R14684: one vacuum and modular invariance make the common charge half-whole on fermions, the refined trace then has periods (1,-1) and (1,1), and the flow (3,-+1) pairs the two hands of every state with charge 3/2 at equal left labels | symbolic; flow checked on M50, 3e-11; idea of the repair by Astra |
-| R14742 | A level-3 common charge with whole values on bosons exists if and only if the spin side has a half-spin operator that comes back as plus or minus itself around every state | symbolic; one direction uses literature |
-| R14743 | Equivalent form: the string is spacetime supersymmetric, or is the order-two quotient of a supersymmetric one by an operation that flips its supercharge; the parent is the kept half plus its half flow | symbolic; checked on M50 to 13 digits |
+| R14741 | Repaired proof of R14684: the refined trace has periods (1,-1) and (1,1), and the flow (3,-+1) pairs the two hands of every state with charge 3/2 at equal left labels, so handed matter has charge 1/2 and pays 1/6 | symbolic; flow checked on M50, 3e-11; idea of the repair by Astra |
+| R14742 | A level-3 common charge with whole values on bosons exists if and only if the surface theory has a symmetry of order one or two, compatible with all products, whose twisted sector holds a purely right half-spin operator with associative, positive products | symbolic, at the level of products on the sphere; hypothesis stated |
+| R14743 | Equivalent form: the string is spacetime supersymmetric, or is the order-two quotient of a supersymmetric one by an operation that flips its supercharge | symbolic for the spectrum and the products; M50 to 13 digits; amplitudes beyond one loop not computed |
 | R14744 | The loose form 'the spin side has some half-spin operator' does not decide: in B it exists locally and mixes with others, in R9591 it returns with a quarter phase | symbolic |
 | R14745 | Absence of tachyons at every inner size is neither implied by the whole common charge (M50 with fields on) nor implies it (R9591, which has no neutral size to vary) | symbolic, on stored data |
 | R14746 | 'All handed matter pays the same' follows from the whole charge; the converse fails sector by sector (B) and is open when one common charge is assumed | symbolic; converse open |
 | R14747 | No measurable consequence of the property was found: no equal masses, no small vacuum energy, no exclusion of B by a heavy top | heuristic |
 | R14748 | VERDICT: step 3 is handed matter (three turned planes, D = 4, an observed fact) plus a separate choice, supersymmetry up to one sign, that gives the price 1/6 and that nothing observed forces | verdict |
+| R14749 | The common charge is half-whole on every fermion if it is whole on every boson: proof from the refined trace alone, without products of fermions | symbolic; proof by Astra |
+| R14750 | With two outer fermions traded for ten, whole charge is the same as the right side containing the even lattice L with the 40 roots of SO(10), half of E6; the spinor of charge 3/2 completes it to E6 at level one, the supersymmetric case | symbolic; roots 40 and 72 by code; the link of E6 with supersymmetry is literature |
+| R14751 | The current J is forced: the 16 and 16bar of weight-one currents at SO(10) level one satisfy the Jacobi identity only with a neutral current of strength 3/4, level 3 when the operator has charge 3/2, and it carries all the inner weight 3/8 | symbolic; constant checked by code |
+| R14752 | CONJECTURE: a right field that returns with a sign around every state of the spectrum is enough for the whole charge; missing: the sign respects all products and four such fields have an associative positive function | conjecture |
 
-R14749 a R14759 quedan libres. **Dependencias:** R14740 de R14682; R14741 de R14685; R14742 de R14741; R14743 y R14744 de R14742; R14745 de R11471 y R9591; R14746 de R14740 y R14741; R14747 y R14748 de R14740 a R14746 y R11820.
+R14753 a R14759 quedan libres. **Dependencias:** R14740 de R14682; R14749 de R14685; R14741 de R14749; R14750 de R14741; R14751 de ninguna; R14742 de R14750 y R14751; R14743 y R14744 de R14742; R14745 de R11471 y R9591; R14746 de R14740 y R14741; R14747 y R14748 de R14740 a R14746 y R11820.
 
-**Fuentes (resúmenes abiertos):** Banks, Dixon, Friedan y Martinec, [Nucl. Phys. B 299 (1988) 613](https://inspirehep.net/literature/249342). Groot Nibbelink y otros, [1710.09237](https://arxiv.org/abs/1710.09237).
+**Fuentes (resúmenes abiertos):** Banks, Dixon, Friedan y Martinec, [Nucl. Phys. B 299 (1988) 613](https://inspirehep.net/literature/249342). Groot Nibbelink y otros, [1710.09237](https://arxiv.org/abs/1710.09237). Lerche, Schellekens y Warner, *Lattices and Strings*, [Phys. Rept. 177](https://inspirehep.net/literature/266760): álgebras excepcionales y supersimetría.
 
 **Mapa:** ninguna cuerda cambia de estado. B: *descartada* como mundo, confirmada como contraejemplo. Vía «24 × 1/6 = 4 como ley universal»: *descartada*; queda como propiedad de las cuerdas supersimétricas salvo un signo.
 
 ## 10. Siguiente paso
 
-Cerrar el 1/6. No buscar más razones para él. Para la ley, trabajar con 3a: lo único que lleva a D = 4 es un dato (quark y antiquark izquierdos distintos). Pregunta concreta para otro lector: atacar el paso A de la sección 2 (¿pueden ser cero los productos de dos fermiones?).
+Cerrar el 1/6. No buscar más razones para él. Para la ley, trabajar con 3a: lo único que lleva a D = 4 es un dato (quark y antiquark izquierdos distintos). Pregunta concreta para otro lector: atacar 3.2, puntos 1 a 4, y 3.3, punto 4.

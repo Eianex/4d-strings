@@ -1,0 +1,66 @@
+== signs
+signs that commuting pairs can feel: (h1,h2) 1, (line, half turn that leaves it still) 6, (line, line) two planes 12, same plane 3: total 22
+left by the round: 1 + 2 + 4 + 1 = 8
+== house
+A3, momentum signs (o1,o2,o3) of the still planes -> (h1 and h2 commute on spinors, their squares on spinors)
+   (0, 0, 0) (False, [-1, -1, -1])
+   (0, 0, 1) (True, [-1, -1, 1])
+   (0, 1, 0) (True, [-1, 1, -1])
+   (0, 1, 1) (False, [-1, 1, 1])
+   (1, 0, 0) (True, [1, -1, -1])
+   (1, 0, 1) (False, [1, -1, 1])
+   (1, 1, 0) (False, [1, 1, -1])
+   (1, 1, 1) (True, [1, 1, 1])
+   all three signs -1: squares [1, 1, 1]  all commute: True  the round takes h1 -> h2 -> h3 -> h1 with signs [-1, -1, 1]  its cube is a number: True
+   classes of D3*/D3 under the round (0, v, s, c): (1/2,1/2,1/2) and (1/2,1/2,-1/2) go to themselves up to D3: unmoved
+   as phases of SU(4): x1.x1 = 1/2  x1.x2 = 1/4  two factors plus spin: 3/2 1/4  left V1.V1 = 1/2, V1.V2 = -1/4: differences 1 1/2 (needed: integer, half-integer)
+== higgs
+sign that keeps the ten -> what the free cut leaves in each plane, number of cases: {('sign -1', 'doublets stay'): 39433, ('sign +1', 'triplets stay'): 5086}
+== hidden
+pairs of unmoved short vectors (s, t) of the first E8 that leave SU(5) alone: 60480
+signs (odd lines, even lines) needed to keep the ten of class 1: {(0, 1): 8640, (1, 0): 8640, (1, 1): 43200}
+(norm of s, norm of t, does the second E8 admit partners) -> pairs: {(2, 4, False): 8640, (4, 2, True): 1}
+W1, W3, W5:
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.75, 0.25, -0.25, 0.25, 0.25, -0.25, 0.25, -0.25]
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, -0.25, 0.75, 0.25, -0.25, 0.25, 0.25, 0.25, -0.25]
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.25, -0.25, 0.75, 0.25, -0.25, 0.25, 0.25, -0.25]
+  W2 = W4 = W6:
+  [0.25, 0.25, 0.25, -0.25, 0.25, 0.25, 0.25, -0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.5, 0.5]
+  all rules of order two:
+  True
+2592 hidden parts, 24 tried: (hidden forces, class 1: tens, anti-tens, anti-fives, fives) -> {('A1 A1 A1 A1', (2, 0, 2, 0)): 24}
+
+== spectrum
+pairs of unmoved short vectors (s, t) of the first E8 that leave SU(5) alone: 60480
+signs (odd lines, even lines) needed to keep the ten of class 1: {(0, 1): 8640, (1, 0): 8640, (1, 1): 43200}
+(norm of s, norm of t, does the second E8 admit partners) -> pairs: {(2, 4, False): 8640, (4, 2, True): 1}
+W1, W3, W5:
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.75, 0.25, -0.25, 0.25, 0.25, -0.25, 0.25, -0.25]
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, -0.25, 0.75, 0.25, -0.25, 0.25, 0.25, 0.25, -0.25]
+  [0.5, 0.5, 0.5, 0.5, 0.0, 0.0, 0.0, 0.0, 0.25, -0.25, 0.75, 0.25, -0.25, 0.25, 0.25, -0.25]
+  W2 = W4 = W6:
+  [0.25, 0.25, 0.25, -0.25, 0.25, 0.25, 0.25, -0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.5, 0.5]
+  all rules of order two:
+  True
+forces of the start: first E8 A4 | second E8 A1 A1 A1 A1 | rank 16
+SU(5) highest weights (0100 = ten, 0001 = anti-five, 1000 = five, 0000 = no SU(5) charge)
+  plane 1, unturned: {'1000': 1, '0001': 1, '0000': 2}   class 1, turned: {'0100': 2, '0001': 2, '0000': 50}
+  plane 2, unturned: {'1000': 1, '0001': 1, '0000': 2}   class 2, turned: {'0100': 2, '0001': 2, '0000': 50}
+  plane 3, unturned: {'1000': 1, '0001': 1, '0000': 2}   class 3, turned: {'0100': 2, '0001': 2, '0000': 50}
+  the round takes the fields 1 to the fields 2, all 16 charges: True
+  the round takes the fields 2 to the fields 3, all 16 charges: True
+  the round takes the fields 3 to the fields 1, all 16 charges: True
+  sum of charges (units 1/8): [-48, -48, -48, 432, 144, 144, 144, -144, 0, 0, 0, 0, 0, 0, -288, 288]  cubic anomalies of all 16 charges cancel with one axion: True  unmoved by the round: True
+  the other five signs of the round, 32 choices: (net tens by class, net anti-fives by class, anomalies cancel) -> choices {((2, 2, 2), (2, 2, 2), True): 4, ((-2, -2, -2), (-2, -2, -2), True): 4, ((1, 1, 1), (1, 1, 1), True): 8, ((-1, -1, -1), (-1, -1, -1), True): 8, ((0, 0, 0), (0, 0, 0), True): 8}
+free cuts that respect the round and leave SU(3) x SU(2) x U(1): (weak doublets, colour triplets) left in each plane: [((0, 2), (0, 2), (0, 2))]
+chosen line of tau: [0.375, 0.375, 0.375, 0.125, 0.375, 0.375, 0.375, 0.125, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.25, 0.25]  order four: True  unmoved by the round: True  hidden forces: A1 A1 A1 A1
+hypercharge: k_Y = 2 Y.Y = 5/3  sum of Y over all fields: 0.0
+  class 1: tau joins the points two by two with equal content: True;  states (kind, Y): {('colour only', '-2/3'): 3, ('colour only', '1/3'): 3, ('coloured doublet', '1/6'): 6, ('neither', '0'): 25, ('neither', '1'): 1, ('weak only', '-1/2'): 2}
+  class 2: tau joins the points two by two with equal content: True;  states (kind, Y): {('colour only', '-2/3'): 3, ('colour only', '1/3'): 3, ('coloured doublet', '1/6'): 6, ('neither', '0'): 25, ('neither', '1'): 1, ('weak only', '-1/2'): 2}
+  class 3: tau joins the points two by two with equal content: True;  states (kind, Y): {('colour only', '-2/3'): 3, ('colour only', '1/3'): 3, ('coloured doublet', '1/6'): 6, ('neither', '0'): 25, ('neither', '1'): 1, ('weak only', '-1/2'): 2}
+  plane 1, unturned: {('colour only', '-1/3'): 3, ('colour only', '1/3'): 3, ('neither', '0'): 2}
+  plane 2, unturned: {('colour only', '-1/3'): 3, ('colour only', '1/3'): 3, ('neither', '0'): 2}
+  plane 3, unturned: {('colour only', '-1/3'): 3, ('colour only', '1/3'): 3, ('neither', '0'): 2}
+first-order Q u H: Higgs of plane i gives mass to family i: [0, 0, 0]   Q d H: [0, 0, 0]
+first-order H(plane 1) Hbar(plane 2) N(plane 3), and with bars exchanged: 0 couplings; N(plane 3): [[1.0, -1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [-1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]]
+

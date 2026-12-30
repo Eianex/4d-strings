@@ -8827,3 +8827,11 @@ def test_r12400_r12525_stored_data_of_integration_75() -> None:
     assert [float(x) for x in means] == [0.7, 0.71, 0.74]
     loop = 1 - 0.71  # with the dilaton alone; c is the share of the breaking of the 1/6 planes
     assert abs(1 - 1.5 * 0.59 - (1 - 0.59) * loop) < 0.01
+
+    # R12542: cells V = 1/alpha at g_s = 1; one direction, two or six alike
+    room = (data / "core_room.txt").read_text()
+    for inverse, order in ((12, 3), (19, 6), (25, 1), (50, 6)):
+        cells = inverse * order
+        line = rf"^\s+{inverse}\s+{order}\s+{cells}\s+\S+\s+\S+\s+(\S+)\s+(\S+)$"
+        two, six = map(float, re.search(line, room, re.M).groups())
+        assert abs(two - cells**0.5) < 0.06 and abs(six - cells ** (1 / 6)) < 0.06

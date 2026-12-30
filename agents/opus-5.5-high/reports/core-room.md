@@ -4,6 +4,8 @@
 
 # core-room: ¿cuánto sitio dejan nuestras fuerzas a las otras seis direcciones?
 
+> **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12540 a R12551. Repetido al integrar, con la misma salida. Es un techo, no un freno: «dos grandes, seis no» sigue impuesto, y ahora se apoya en «cuerda débil».
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12540 a R12551, solo propuestas. Rama `opus-5.5-high/core-room`. Un autor, sin revisar. Programa: [core_room.py](../scripts/core_room.py), un segundo; salida en [core_room.txt](../data/core_room.txt).
 
 **No es nuevo.** El argumento es de Kaplunovsky (1985). Lo leo en la revisión de [Caceres, Kaplunovsky y Mandelberg](https://arxiv.org/abs/hep-th/9606036) y en [Witten](https://arxiv.org/abs/hep-th/9602070). En el registro ya estaba apuntado, sin número, en R11368: «con acoplos como los medidos el volumen no puede crecer mucho». Lo que añado: el factor comprobado, los contraejemplos uno a uno y la cuenta en M56 y M60.

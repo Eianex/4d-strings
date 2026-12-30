@@ -56901,7 +56901,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-29"
 depends_on = ["R11109"]
-assumptions = ["v is the inner volume; one loop, large torus; with couplings like the measured ones the volume cannot grow much", "one author, one code, unreviewed"]
+assumptions = ["v is the inner volume; one loop, large torus; with couplings like the measured ones the volume cannot grow much", "one author, one code, unreviewed", "2026-12-30, integration 75: the sentence on the volume now has a number, at most about 1/alpha cells, and needs weak coupling in ten dimensions (R12542, R12543)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11260_r11472_stored_data_of_integration_64", "agents/opus-5.5-high/reports/core-nine.md", "agents/opus-5.5-high/scripts/core_nine.py", "agents/opus-5.5-high/data/core_nine.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64779,7 +64779,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12365", "R12368"]
-assumptions = ["VERDICT", "that six are small is observed, not explained", "one author, one code, unreviewed"]
+assumptions = ["VERDICT", "that six are small is observed, not explained", "one author, one code, unreviewed", "2026-12-30, integration 75: 'six not large' can be told as a ceiling of about a hundred string lengths if the string is weak in ten dimensions too; it is not a brake (R12542, R12551)"]
 evidence = ["agents/opus-5.5-high/reports/core-close.md", "agents/opus-5.5-high/scripts/core_close.py", "agents/opus-5.5-high/data/core_close.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65829,3 +65829,147 @@ date = "2026-12-30"
 depends_on = ["R12507"]
 assumptions = ["VERDICT", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12540"
+title = "Heterotic tree level: k g^2 = 4 kappa^2/alpha' and G = alpha alpha'/8 at k = 1, checked with the W boson of the self-dual circle"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["known argument (Kaplunovsky 1985), read in hep-th/9606036; no novelty claimed", "hep-th/9602070 writes alpha'/4: conventions differ, a factor 2 does not change the argument", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12541"
+title = "1/alpha = k v/(N g_s^2), v the product of the six R/sqrt(alpha') and 2 kappa_10^2 = (2 pi)^7 g_s^2 alpha'^4; Newton's constant fixes alpha', not v"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12540"]
+assumptions = ["known argument (Kaplunovsky 1985), read in hep-th/9606036; no novelty claimed", "tree level", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12542"
+title = "With g_s <= 1 the quotient volume is at most 1/alpha cells (2 pi)^6 alpha'^3: 12 to 50; one direction of an order 6 quotient at most about 100 to 300 string lengths; 4 times less for g_s <= 1/2, and no room with 16 pi^2 g_s^2 <= 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12541"]
+assumptions = ["IMPOSED: weak coupling, g_s <= 1 in ten dimensions; the relation is exact, the ceiling an order of magnitude", "OBSERVED: the strengths of our three forces; 1/alpha at the string scale also needs hypotheses on the missing particles", "known argument (Kaplunovsky 1985), read in hep-th/9606036; no novelty claimed", "a string that interacts strongly has no such ceiling", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12543"
+title = "The ceiling needs weak coupling in ten dimensions: along a flat direction at fixed 4D dilaton 1/alpha stays and g_s grows"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12541"]
+assumptions = ["FIRST FAILURE of the argument: a ceiling, not a brake", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12544"
+title = "Every perturbative heterotic force, twisted classes included, is a left current with 1/alpha = k/alpha_st, so none escapes the ceiling; small-instanton forces have k = 0 and do"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12521"]
+assumptions = ["by hand; k = 0 for small instantons read in hep-th/9606036", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12545"
+title = "One open plane with eight supercharges: slopes n/2 and -n/2 for the two E8; for our r > 0 a hidden force with -r gives T <= 1/(alpha r) without asking g_s <= 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R6044"]
+assumptions = ["T measured as in R6044; other turns change it by a factor of order 1", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12546"
+title = "For r < 0 the loop term can cancel the tree growth at one value of g_s, 0.47 for r = -3/2, N = 6 and four directions at size one: g_s <= 1 alone does not give a ceiling there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12545"]
+assumptions = ["asks a fine choice of g_s, and three nearly equal slopes for our three forces", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12547"
+title = "Without weak coupling the opened bounds are far looser: 1/R >= 300 GeV if all forces feel one extra direction, 1/R >= 4e7 GeV for the six of strongly coupled E8 x E8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-30"
+depends_on = []
+assumptions = ["hep-ph/0012100 read only in abstract, from the year 2000; newer bounds not opened", "one author, one code, unreviewed"]
+evidence = ["arXiv:hep-ph/0012100", "arXiv:hep-th/9606036", "agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12548"
+title = "M56, pair 289 + 297: g_s = 1/2 to 1 is reached at 28 to 530 times the symmetric size, far beyond the 1.5 where the field expansion holds"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12542", "R12447"]
+assumptions = ["the direction is not a known circle; the open string is not built", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12549"
+title = "M60, trio S' S V: g_s = 1/2 to 1 is reached at 3 to 13 times the symmetric size per direction"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12542", "R12369"]
+assumptions = ["for M60 the range where the field expansion holds is not computed", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12550"
+title = "The strength of a force at distance d does not depend on the extent of directions longer than d, so the ceiling binds inner directions and not space"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12541"]
+assumptions = ["by hand", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12551"
+title = "'Six not large' follows, as a ceiling, from weak coupling plus the measured strengths; its stability and 'two large' stay imposed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12542", "R12543"]
+assumptions = ["VERDICT", "more is loaded on an imposed sentence that was already there", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-room.md", "agents/opus-5.5-high/scripts/core_room.py", "agents/opus-5.5-high/data/core_room.txt", "notes/e6-transposition-331.md"]

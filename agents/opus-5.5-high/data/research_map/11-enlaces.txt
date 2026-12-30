@@ -682,3 +682,7 @@
 ~x551p37|m1clases|rompe la simetría que lo impedía
 ~leyabiertas|leyd8|con extremos, las sumas salen y falla la estabilidad
 ~leytres24|numeros|el 24 del primer paso cuenta vibraciones
+~leym1|x551D40|la misma ley, con dos cambios
+~leypalabras|leyabiertas|una de las dos palabras
+~leygravsola|leypalabras|pone a prueba las dos palabras
+~leyunup|x551p37|solo con uno de los dos Higgs hay top directo

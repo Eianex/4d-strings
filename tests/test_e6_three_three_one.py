@@ -9327,7 +9327,7 @@ def test_r12900_r13069_stored_data_of_integration_79() -> None:
 
 
 def test_r13040_r13191_stored_data_of_integration_80() -> None:
-    """Integration 80: review of the 37 values of M1, the law told with M1, its two imposed words."""
+    """Integration 80: review of the 37 values of M1, the law with M1, its two words."""
     import cmath
     from collections import Counter
     from math import comb, sqrt
@@ -9382,7 +9382,8 @@ def test_r13040_r13191_stored_data_of_integration_80() -> None:
     )
     sums = set()
     for names in six:
-        sums.add(tuple(map(sum, zip(*(fields[raw[n]]["charge"] for n in names.split()), strict=True))))
+        rows = [fields[raw[n]]["charge"] for n in names.split()]
+        sums.add(tuple(map(sum, zip(*rows, strict=True))))
     left = [tuple(-v for v in s) for s in sums]
     assert len(sums) == 1 and any(tuple(f["charge"]) == left[0] for f in fields)
 
@@ -9404,7 +9405,10 @@ def test_r13040_r13191_stored_data_of_integration_80() -> None:
     # R13144, R13146: matter asked by n sets of spin partners; negative norm above ten
     spins = [2, Fr(3, 2), 1, Fr(1, 2)]
     ask = [
-        sum(comb(n, k) * (-1) ** k * 2 * (6 * j * j - 6 * j + 1) for k, j in enumerate(spins[: n + 1]))
+        sum(
+            comb(n, k) * (-1) ** k * 2 * (6 * j * j - 6 * j + 1)
+            for k, j in enumerate(spins[: n + 1])
+        )
         for n in range(4)
     ]
     assert ask == [26, 15, 6, 0]

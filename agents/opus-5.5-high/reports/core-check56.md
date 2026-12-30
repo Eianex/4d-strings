@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: M56 es segura para construir encima. Un segundo programa, hecho por otro camino, da la misma cuerda estado por estado. Lo que M56 dice sea cual sea su vacío existe, pero es poco y casi todo está a la masa de la cuerda.**
 
+> **Nota del 30 de diciembre de 2026, integración 71.** Sigue siendo cierto que color y fuerza débil no salen de una sola fuerza unificada. Pero el 5/3 de M56 tiene una razón: con la parte de orden 3 sola su hipercarga cabe entera en SU(4) × SU(2), 2/3 + 1 (R12044, R12045, `core-second2`). Es propio de M56 y M38 (R12114).
+
 # core-check56: M56 por un segundo camino y lo que predice sin elegir vacío
 
 > **Nota del 30 de diciembre de 2026, integración 69.** En §3, «el 2 + 1 de cada lista sale de los puntos fijos» necesita una precisión: la pareja y la suelta tienen cargas distintas y vienen de **dos** tríos, no de uno. De cada trío quedan dos copias o una, nunca tres (R11944, `core-two-one`). El 2 × 3 no hace las tres familias (R11952).

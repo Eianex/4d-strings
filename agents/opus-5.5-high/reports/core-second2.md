@@ -2,6 +2,8 @@
 
 **Veredicto: nada de lo observado obliga al segundo 2.** El tercio solo ya da D = 4, tres familias, color y fuerza débil separados y k_Y = 5/3, en la misma red de partida que M56. Pierde una cosa: *un solo quark up pesado* a primer orden.
 
+> **Nota del 30 de diciembre de 2026, integración 71.** El patrón de M56 (SU(4) × SU(2) × SU(2), seis familias y k_Y = 2/3 + 1) **no** es la causa común del 5/3 que pregunta el §11: `core-fourth` lo encuentra en 20 de 473 cuerdas, ninguna de ellas con un solo up pesado (R12105, R12107, R12114). Es cierto dentro de M56 y M38. En §7, «ahí termina la ley» vale para la versión B y con supersimetría.
+
 # core-second2: ¿qué obliga al 2 de la operación 2 × 3?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-68. IDs R12040 a R12053, solo propuestas. Rama `opus-5.5-high/core-second2`. Un autor, sin revisar, a nivel árbol y con supersimetría en el espacio. Programas: [core_second2.py](../scripts/core_second2.py) y [core_second2_torus.py](../scripts/core_second2_torus.py). Salidas: [core_second2.txt](../data/core_second2.txt) y [core_second2.json](../data/core_second2.json).

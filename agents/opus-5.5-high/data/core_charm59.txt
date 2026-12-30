@@ -1,0 +1,137 @@
+== build
+1 shifts, 1 readings; extra pairs Q, u, d, e: {'[0, 0, 2, 0]': 1}
+loose fractions: Counter({True: 1})
+order 2 {'1': 160, 'baryon parity': 192, 'matter parity': 320, 'lepton parity': 32, '010101': 128}
+order 3 {'1': 315, 'baryon and lepton triality': 336}
+== masses
+{'QLd': True, 'udd': False, 'QQQL': False, 'uude': False, 'pairs': 'QQ~D+udD', 'pairs safe': True, 'mu': True, 'Majorana': True} {'L': [264, 266, 272, 274, 315], 'Hd': [263, 265, 271, 273, 314], 'Hu': [286, 291], 'd': [33, 106, 111]}
+W of the 85 even neutral fields: three fields 16 ; four 24 with |lambda| / 2 pi {1.99139}
+   up 173 53 286 values 5 terms 18 [(4, 107, 142, 217, 300), (4, 108, 142, 217, 299), (4, 112, 142, 225, 300)]
+   up 173 88 286 values 4 terms 4 [(107, 142, 217, 302), (108, 142, 217, 301), (112, 142, 225, 302)]
+   up 173 88 291 values 4 terms 6 [(101, 128, 297, 300), (101, 128, 298, 299), (102, 128, 295, 300)]
+   up 173 145 286 values 4 terms 20 [(4, 20, 282, 300), (4, 20, 283, 299), (5, 20, 282, 298)]
+   up 173 145 291 values 0 terms 1 [((), 1.0)]
+   up 179 53 286 values 1 terms 1 [((142,), 1.9914)]
+   up 179 88 286 values 4 terms 16 [(4, 142, 282, 300), (4, 142, 283, 299), (5, 142, 282, 298)]
+   up 179 145 286 values 1 terms 1 [((44,), 1.9914)]
+   up 185 53 286 values 3 terms 2 [(142, 282, 302), (142, 283, 301)]
+   up 185 88 286 values 1 terms 1 [((142,), 1.9914)]
+   up 185 145 286 values 1 terms 1 [((79,), 1.9914)]
+   down 176 33 263 values 1 terms 1 [((225,), 1.5806)]
+   down 176 33 265 values 1 terms 1 [((223,), 1.5806)]
+   down 176 33 271 values 1 terms 1 [((217,), 1.5806)]
+   down 176 33 273 values 1 terms 1 [((215,), 1.5806)]
+   down 182 33 263 values 1 terms 1 [((222,), 1.5806)]
+   down 182 33 271 values 1 terms 1 [((220,), 1.5806)]
+   down 182 106 263 values 1 terms 1 [((128,), 1.9914)]
+   down 182 111 271 values 1 terms 1 [((128,), 1.9914)]
+   down 188 33 265 values 1 terms 1 [((222,), 1.5806)]
+   down 188 33 273 values 1 terms 1 [((220,), 1.5806)]
+   down 188 106 265 values 1 terms 1 [((128,), 1.9914)]
+   down 188 111 273 values 1 terms 1 [((128,), 1.9914)]
+   lepton 264 140 273 values 2 terms 1 [(28, 128)]
+   lepton 266 140 271 values 2 terms 1 [(28, 128)]
+   lepton 272 140 265 values 2 terms 1 [(28, 128)]
+   lepton 274 140 263 values 2 terms 1 [(28, 128)]
+H_u 286 all least number of values, rows Q, columns u: [[5, 4, 4], [1, 4, 1], [3, 1, 1]]
+H_u 286 142 off least number of values, rows Q, columns u: [[5, 5, 4], [5, 5, 1], [5, 5, 1]]
+H_u 286 142, 44, 79 off least number of values, rows Q, columns u: [[5, 5, 4], [None, None, None], [None, None, None]]
+H_u 291 all least number of values, rows Q, columns u: [[6, 4, 0], [13, 13, 11], [13, 13, 13]]
+H_u 291 142 off least number of values, rows Q, columns u: [[6, 4, 0], [None, None, None], [None, None, None]]
+H_u 291 142, 44, 79 off least number of values, rows Q, columns u: [[6, 4, 0], [None, None, None], [None, None, None]]
+H_u 286 with H_d: {263: 2, 265: 2, 271: 2, 273: 2, 314: 1}
+H_u 291 with H_d: {263: 8, 265: 8, 271: 8, 273: 8, 314: 4}
+coloured pair 239 {36: 4, 71: 4}
+coloured pair 242 {36: 4, 71: 4}
+coloured pair 227 {15: 13, 16: 13}
+coloured pair 230 {15: 14, 16: 14}
+coloured pair 233 {17: 11, 18: 11}
+coloured pair 236 {17: 10, 18: 10}
+== pattern
+turn applied 1 times: A1+A1+A1+A1+A1+A1+A2+A2 | colour in ['A2'] | weak force in ['A1'] | 2 Y^2 inside each part []
+turn applied 2 times: A1+A1+A1+A1+A1+A1+A2+D3+D3+D3 | colour in ['A2'] | weak force in ['A1'] | 2 Y^2 inside each part [0.25, 0.25, 0.5]
+turn applied 3 times: A1+A1+D3+D3+D3+D3+D5 | colour in ['D5'] | weak force in ['D3'] | 2 Y^2 inside each part [0.25, 0.25, 0.167]
+a force of the squared turn takes some quark Q to a lepton L: False ; k_Y 1.6667
+== up
+seed
+    0
+    4e-29
+    X142, X44, X79
+    [1.9967, 0.0056, 0.0]
+    (1.0, 'charm/top 0.9986 up/charm 0.0000')
+    (0.3, 'charm/top 0.1019 up/charm 1.0000')
+    (0.1, 'charm/top 0.0326 up/charm 1.0000')
+    (0.03, 'charm/top 0.0097 up/charm 1.0000')
+    (0.01, 'charm/top 0.0032 up/charm 1.0000')
+    (0.003, 'charm/top 0.0010 up/charm 1.0000')
+    (0.001, 'charm/top 0.0003 up/charm 1.0000')
+seed
+    1
+    3e-29
+    X142, X44, X79
+    [2.0003, 0.0001, 0.0001]
+    (1.0, 'charm/top 1.0000 up/charm 0.0000')
+    (0.3, 'charm/top 0.1020 up/charm 1.0000')
+    (0.1, 'charm/top 0.0326 up/charm 1.0000')
+    (0.03, 'charm/top 0.0097 up/charm 1.0000')
+    (0.01, 'charm/top 0.0032 up/charm 1.0000')
+    (0.003, 'charm/top 0.0010 up/charm 1.0000')
+    (0.001, 'charm/top 0.0003 up/charm 1.0000')
+seed
+    2
+    3e-29
+    X142, X44, X79
+    [2.0047, 0.0003, 0.0001]
+    (1.0, 'charm/top 0.9999 up/charm 0.0000')
+    (0.3, 'charm/top 0.1021 up/charm 1.0000')
+    (0.1, 'charm/top 0.0326 up/charm 1.0000')
+    (0.03, 'charm/top 0.0097 up/charm 1.0000')
+    (0.01, 'charm/top 0.0032 up/charm 1.0000')
+    (0.003, 'charm/top 0.0010 up/charm 1.0000')
+    (0.001, 'charm/top 0.0003 up/charm 1.0000')
+== frames
+1. two directions of B parallel to psi, not zero: B = 295 only | charge that forbids D = 0: None
+1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 | charge that forbids D = 0: {'positive': 31, 'negative, all of them off': {5: -0.167, 6: -0.333, 67: -0.167, 68: -0.333, 102: -0.167, 103: -0.333, 299: -0.167, 300: -0.167, 301: -0.167, 302: -0.167}}
+2. B = 0, phi turned to 4 | charge that forbids D = 0: {'positive': 23, 'negative, all of them off': {6: -0.5, 297: -0.5, 298: -0.5, 299: -0.5, 300: -0.5, 301: -0.5, 302: -0.5}}
+3. psi = psi' = 0, phi turned to 4 | charge that forbids D = 0: {'positive': 15, 'negative, all of them off': {6: -0.5, 67: -0.5, 68: -0.5, 102: -0.5, 103: -0.5}}
+set 0 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 1 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 2 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 3 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 4 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 5 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 6 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+set 7 | no frame: 0 | {'1. two directions of B parallel to psi, not zero: B = 295 only (W to 3)': 2, '1. two directions of B parallel to psi, not zero: B = 295 only (W to 4)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 3)': 2, '1 again, with phi turned: 6 = 0 (F of 283), 5 = 0 (W to 4)': 2, '2. B = 0, phi turned to 4 (W to 3)': 2, '2. B = 0, phi turned to 4 (W to 4)': 2, "3. psi = psi' = 0, phi turned to 4 (W to 3)": 2, "3. psi = psi' = 0, phi turned to 4 (W to 4)": 2} (0 there is one, 2 none)
+== forces
+masses with 1/alpha = 20.0 {'(3,1) -2': [(4, '1e+11'), (4, '1e+11')], '(3,1) 1': [(15, None), (15, None), (15, None), (15, None)]}
+   m_S 1e+07: miss at 1/alpha = 12: 1.29, best 0.0 at 11.0
+   m_S 1e+08: miss at 1/alpha = 12: 0.37, best 0.0 at 11.5
+   m_S 1e+09: miss at 1/alpha = 12: 0.88, best 0.74 at 12.5
+   m_S 1e+10: miss at 1/alpha = 12: 3.81, best 1.85 at 14.0
+masses with 1/alpha = 12.0 {'(3,1) -2': [(4, '4e+11'), (4, '4e+11')], '(3,1) 1': [(15, None), (15, None), (15, None), (15, None)]}
+   m_S 1e+07: miss at 1/alpha = 12: 0.42, best 0.0 at 11.5
+   m_S 1e+08: miss at 1/alpha = 12: 0.0, best 0.0 at 12.0
+   m_S 1e+09: miss at 1/alpha = 12: 0.88, best 0.39 at 12.5
+   m_S 1e+10: miss at 1/alpha = 12: 3.81, best 1.49 at 14.5
+coloured fractional pairs with every even field at X = 1.0 [(10, '2e+11'), (11, '6e+10'), (13, '3e+09'), (14, '7e+08')] GeV, coefficient 1
+coloured fractional pairs with every even field at X = 2.0 [(10, '8e+12'), (11, '3e+12'), (13, '3e+11'), (14, '9e+10')] GeV, coefficient 1
+coloured fractional pairs with every even field at X = 6.0 [(10, '2e+15'), (11, '1e+15'), (13, '3e+14'), (14, '2e+14')] GeV, coefficient 1
+== program
+largest size 6.0 | charm with 142 | status None values 24 least proved True {5: 2.0, 6: 2.0, 28: 2.0, 66: 0.0, 67: 2.0, 79: 0.0, 128: 5.0, 131: 1.0, 133: 1.0, 142: 2.0, 169: 0.0, 170: 0.0, 193: 0.0, 194: 0.0, 198: 0.0, 201: 0.0, 217: 0.0, 220: 0.0, 222: 0.0, 225: 0.0, 295: 1.0, 296: 1.0, 297: 0.0, 298: 0.0} 47 s
+largest size 6.0 | charm with five values, 142 off | status 2 values None least proved None {} 48 s
+largest size 8.0 | charm with 142 | status None values 24 least proved True {5: 1.0, 6: 3.01, 28: 2.0, 43: 0.0, 66: 2.0, 67: 0.0, 79: 0.0, 128: 5.01, 131: 1.0, 133: 1.0, 142: 2.0, 169: 0.0, 170: 0.0, 193: 0.0, 194: 0.0, 198: 0.0, 201: 0.0, 220: 0.0, 222: 0.0, 225: 0.0, 295: 0.0, 296: 1.0, 297: 1.0, 298: 0.0} 96 s
+largest size 8.0 | charm with five values, 142 off | status None values 26 least proved True {4: 0.0, 5: 4.01, 28: 2.0, 44: 2.0, 66: 2.0, 67: 0.0, 68: 2.0, 128: 7.01, 131: 1.0, 133: 1.0, 169: 0.0, 170: 0.0, 193: 0.0, 194: 0.0, 198: 0.0, 201: 0.0, 217: 0.0, 220: 0.0, 222: 0.0, 223: 0.0, 295: 0.0, 296: 0.0, 297: 3.0, 298: 3.0, 299: 0.0, 300: 0.0} 124 s
+== vacuum
+three fields, seed 0 4e-29 forces left 12 {28: 2.0, 128: 7.02, 142: 2.0, 44: 0.01, 79: 0.0, 301: 0.0, 302: 0.0} largest psi x B 1.5
+three fields, seed 1 3e-29 forces left 12 {28: 2.0, 128: 7.0, 142: 2.0, 44: 0.0, 79: 0.0, 301: 0.0, 302: 0.0} largest psi x B 2.24
+three fields, seed 2 3e-29 forces left 12 {28: 2.0, 128: 7.01, 142: 2.0, 44: 0.0, 79: 0.0, 301: 0.0, 302: 0.0} largest psi x B 1.52
+four fields, 12 seeds: [1.766]
+three fields, X142 fixed at 1.0 2.9e-29 {142: 1.0, 44: 0.482, 79: 0.52, 128: 8.009}
+three fields, X142 fixed at 0.3 2.7e-29 {142: 0.3, 44: 0.42, 79: 1.28, 128: 8.702}
+three fields, X142 fixed at 0.1 3.4e-29 {142: 0.1, 44: 0.846, 79: 1.083, 128: 8.973}
+three fields, X142 fixed at 0.01 3.3e-29 {142: 0.01, 44: 0.512, 79: 1.483, 128: 9.005}
+control: no symmetry, all 143 neutral fields, four fields: ['5e-29', '5e-29', '3e-29'] 42 s
+baryon parity symmetries 192 different sets 96 {(65, 'no D = 0 for the whole group'): 8, (85, 'no F = 0 to four fields'): 8, (73, 'no D = 0'): 16, (69, 'no D = 0'): 4, (77, 'no D = 0'): 36, (73, 'no F = 0 to three fields'): 24} 328 s
+lepton parity symmetries 32 different sets 16 {(66, 'extra force'): 12, (70, 'no D = 0'): 4} 328 s
+matter parity symmetries 320 different sets 160 {(80, 'extra force'): 12, (60, 'no D = 0'): 12, (72, 'no D = 0'): 100, (68, 'no D = 0'): 36} 328 s
+baryon and lepton triality symmetries 336 different sets 168 {(50, 'extra force'): 8, (49, 'no D = 0'): 16, (55, 'extra force'): 48, (45, 'no D = 0'): 96} 329 s

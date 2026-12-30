@@ -2,6 +2,8 @@
 
 **No hay una sola frase que dé 26, 10 y 4 como únicas salidas.** La ley honesta más corta tiene dos.
 
+> **Nota del 30 de diciembre de 2026, integración 71.** La frase «una operación que junta dos primos distintos» es suficiente, pero en la versión B no hace falta: con supersimetría y materia distinta de la antimateria, el tercio de vuelta en tres planos ya da D = 4 (R12031, R12053). La fórmula con −1/6, 1/72 y 1/144 describe el giro con el 2 de más, no la causa del 4 (R12052).
+
 # core-steps: una frase para los tres pasos, y por qué 2 × 3
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11740 a R11752, solo propuestas. Rama `opus-5.5-high/core-steps`. Un autor, sin revisar, a nivel árbol. Programa: [core_steps.py](../scripts/core_steps.py), diez segundos; salida en [core_steps.txt](../data/core_steps.txt).

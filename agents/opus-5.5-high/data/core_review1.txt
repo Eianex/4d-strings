@@ -1,0 +1,206 @@
+$ core_review1.py point
+states on 37 | largest |D| of 22 charges 1.79e-40 | of 16 roots 3.22e-41 with products in 2 of them
+sum of all charges [0, 0, 0, 0, -1728, 5184, 576, 1152, 1152, 576, 1152, 576, -1152, -576, 0, 0, 1152, 576, 1152, 576, 0, 0] | FI term, largest 0.0253
+equations F with some product, over all 272 states: 10 | products {3: 2, 5: 2, 6: 2, 14: 4, 15: 2, 35: 3, 105: 3, 172: 3, 181: 2, 195: 2} | equations of states that are ON []
+largest |F| 8.88e-19 | largest |F| / sum of moduli 1.38e-17 | smallest sum of moduli 0.0088
+V = sum |F|^2 + |D|^2 1.05e-36 | W to four fields: products with every state on 0.0
+W of 3 fields: change under the 16 roots / size 2.06e-52 | terms whose charges do not add to zero 0
+W of 4 fields: change under the 16 roots / size 9.98e-10 | terms whose charges do not add to zero 0
+$ core_review1.py forces
+generators of the gauge group: 18 charges + 16 roots = 34
+singular values of T x: 1.81e+00 6.35e-01 4.95e-01 4.76e-01 4.39e-01 4.27e-01 4.27e-01 3.52e-01 3.52e-01 3.47e-01 3.38e-01 3.36e-01 3.10e-01 2.95e-01 2.75e-01 2.75e-01 2.17e-01 1.98e-01 1.73e-01 1.51e-01 1.41e-01 8.70e-02 1.04e-16 6.35e-17 2.37e-17 2.23e-17 1.04e-17 7.77e-18 2.89e-19 1.10e-33 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00 0.00e+00
+largest gap after 22 ratio 8.3e+14 | forces left 12
+vector masses squared (all 38 real generators, arbitrary normalisation): 3.3e+00 4.1e-01 3.6e-01 3.6e-01 2.8e-01 2.3e-01 2.3e-01 2.2e-01 2.1e-01 2.1e-01 1.9e-01 1.9e-01 1.5e-01 1.1e-01 1.0e-01 9.1e-02 4.8e-02 3.9e-02 3.0e-02 2.3e-02 2.0e-02 7.6e-03 8.3e-17 5.7e-17 9.6e-18 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 -2.0e-20 -1.0e-17 -2.6e-17 -9.5e-17 -1.3e-16
+exact rank of the charges of the 37 states on: 14
+rank with the SM-charged states added 18 | colour 2 + weak 1 + hypercharge 1 = 4 expected above the vacuum
+6Y on the 37 states {'0'} | 6Y takes the values [-6, -4, -3, -2, -1, 0, 1, 2, 3, 6] whole: True
+projected charges: rank on 14 | with one e added 15 | with all matter 15 => charges on matter besides 6Y: 0
+electric charge, whole for every colour singlet combination: Counter({'0': 176, '2/3': 48, '1/3': 48}) Counter({'0': 272})
+only charges without the 8 hidden root pairs rank of T x 14
+$ core_review1_terms.py control
+non-zero neutral coefficients to four fields: allowed 301 forbidden by my rules 0
+allowed by my rules {(3, 'in the table'): 81, (3, 'with an oscillator singlet'): 9, (4, 'in the table'): 220, (4, 'with an oscillator singlet'): 21} | of the extra ones, listed in the table with value zero 0 | oscillator states in the table 6 1 s
+$ core_review1_terms.py four 8
+to 3 fields: equations 10 (fields on: 0), with one product 4, independent 10 | products with every field on, all orders so far {} | names of new  0 s
+to 4 fields: equations 10 (fields on: 0), with one product 0, independent 10 | products with every field on, all orders so far {} | names of new ['0.3', '0.5', '1.0', '6.0', '7.0', '16.0', '44.0', '79.0', '84.0', '94.1'] 0 s
+to 5 fields: equations 11 (fields on: 0), with one product 0, independent 11 | products with every field on, all orders so far {} | names of new  0 s
+to 6 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 7 fields: equations 12 (fields on: 0), with one product 0, independent 12 | products with every field on, all orders so far {} | names of new  0 s
+to 8 fields: equations 25 (fields on: 12), with one product 0, independent 25 | products with every field on, all orders so far {8: 4} | names of new  0 s
+unknowns: 37 values - 22 removed by the broken generators (complex)
+$ core_review1_terms.py eight
+products of eight values, every field on: ['3.0 35.1 48.0 59.1 60.0 111.0 115.1 119.0', '3.0 35.1 48.0 59.1 60.0 112.0 115.1 118.0', '3.0 35.1 48.0 59.2 60.0 111.0 115.0 119.0', '3.0 35.1 48.0 59.2 60.0 112.0 115.0 118.0']
+exponent vectors 4 rank 3 => F = 0 of the fields on, with these products alone, leaves a balance
+size of each product of values ['3.0e-06', '3.0e-06', '6.8e-06', '6.8e-06'] | times (GST LAM)^5, the size of the drawn coefficients ['3.0e-04', '3.0e-04', '6.7e-04', '6.7e-04']
+GST LAM |value|, the factor per extra field in the law of the draws: largest [1.27 1.04 0.97 0.79 0.75 0.75 0.73 0.73] | values above 1: 2 above 1/2: 14
+median |coefficient|, exact: three fields 0.79 four 1.41
+$ core_review1_terms.py flat
+largest |F| 7.0e-18 | W'' T x (must vanish) 9.7e-18
+neutral states 131 (3 of them belong to the octet and the triplet of the weak force) | rank of W'' 64 gap 1.5e-02 2.8e-16 | taken by the broken forces 22 | massless to four fields, complex, these 3 not counted 42
+on the 37 values: 74 real numbers, conditions 36 (F 20, D 16) | phases of the forces that stay on the 37 values 16 | free real directions inside the 37 values 22
+$ core_review1_terms.py hidden
+equation 16.0: (69 101) / (10.1 28.0) = (1+0j) | equation 79.0: 48 (101 115) / (10.1 80.0) = (-0.503265-0j)
+   products of 16.0 to eight fields: [(3, '10.1 28.0', '-1.0000+0.0000i'), (3, '69.1 101.1', '-1.0000+0.0000i'), (3, '69.0 101.2', '1.0000+0.0000i')]
+   products of 79.0 to eight fields: [(3, '10.1 80.0', '1.0000+0.0000i'), (4, '48.0 101.1 115.1', '1.9870+0.0000i'), (4, '48.0 101.2 115.0', '1.9870+0.0000i')]
+   products of 87.1 to eight fields: [(6, '10.1 28.0 48.0 80.0 118.0', '1.2421-11.7316i'), (6, '48.0 69.1 80.0 101.1 118.0', '4.7276-7.0396i'), (6, '48.0 69.0 80.0 101.2 118.0', '-4.7276+7.0396i'), (7, '28.0 48.0 48.0 101.1 115.1 118.0', '-0.8675+21.4692i'), (7, '28.0 48.0 48.0 101.2 115.0 118.0', '-0.8675+21.4692i')]
+   coefficient of 10.1 28.0 48.0 80.0 118.0 | its value / (10.1 28.0 48.0 80.0 118.0 x coefficient) (1-0j)
+   coefficient of 48.0 69.1 80.0 101.1 118.0 | its value / (10.1 28.0 48.0 80.0 118.0 x coefficient) (-2.4434-0.0366j)
+   coefficient of 48.0 69.0 80.0 101.2 118.0 | its value / (10.1 28.0 48.0 80.0 118.0 x coefficient) (-1.4434-0.0366j)
+   coefficient of 28.0 48.0 48.0 101.1 115.1 118.0 | its value / (10.1 28.0 48.0 80.0 118.0 x coefficient) (-1.2297-0.0184j)
+   coefficient of 28.0 48.0 48.0 101.2 115.0 118.0 | its value / (10.1 28.0 48.0 80.0 118.0 x coefficient) (0.7264+0.0184j)
+   F of 0.3 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('67.0', '0.11'), ('112.0', '0.08'), ('69.1', '0.05')]
+   F of 0.5 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('67.0', '0.14'), ('112.0', '0.11'), ('69.0', '0.05')]
+   F of 1.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('112.0', '0.26'), ('120.0', '0.18'), ('70.1', '0.05')]
+   F of 6.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('65.0', '0.13'), ('57.1', '0.13'), ('63.0', '0.07')]
+   F of 7.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('65.0', '0.29'), ('111.0', '0.07'), ('40.0', '0.05')]
+   F of 16.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('10.1', '0.24'), ('69.1', '0.24'), ('124.0', '0.15')]
+   F of 44.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('89.0', '0.32'), ('120.0', '0.14'), ('40.0', '0.12')]
+   F of 79.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('10.1', '0.30'), ('115.1', '0.24'), ('101.2', '0.14')]
+   F of 84.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('63.0', '0.51'), ('67.0', '0.29'), ('35.1', '0.04')]
+   F of 94.1 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('112.0', '0.29'), ('111.0', '0.13'), ('119.0', '0.11')]
+   F of 54.0 | part that no small value of any neutral field absorbs 1.000 | strongest mass partners [('0.0', '0.00'), ('93.0', '0.00'), ('92.2', '0.00')]
+   F of 87.1 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('124.0', '0.11'), ('0.0', '0.00'), ('92.2', '0.00')]
+   F of 124.0 | part that no small value of any neutral field absorbs 0.000 | strongest mass partners [('16.0', '0.15'), ('87.1', '0.11'), ('79.0', '0.09')]
+$ core_review1_terms.py singlets
+states seen by the octet and the triplet 3 | singlet combinations 3 [[-0.577, 0.577, -0.577, 0.0, 0.0, 0.0], [-0.0, -0.0, -0.0, 0.707, -0.707, -0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 1.0]] | products of a singlet with neutral fields:  Counter({4: 5, 3: 3}) | of them pure singlets 8 | with every other field on at the point 0
+$ core_review1_terms.py classes
+class of W is trivial (no R symmetry left): True | classes of the 128 neutral fields 2 | of the zero class 62
+   Q [['34.0', '41.0', '126.0'], ['117.0']]
+   Qb [['49.0']]
+   u [['36.0', '42.0', '98.0']]
+   d [['21.0', '30.0', '55.0', '66.0', '81.0', '96.0', '127.0'], ['22.0', '30.1', '74.0', '102.0']]
+   db [['29.0', '77.0', '97.0', '105.0'], ['46.0', '50.0', '75.0', '108.0']]
+   e [['8.0', '38.0', '45.0', '99.0', '114.0']]
+   eb [['11.0', '71.0']]
+   L [['5.0', '15.0', '39.0', '43.0', '82.0', '128.0'], ['39.1', '53.0', '103.0']]
+   H [['14.0', '37.0', '51.0'], ['78.0', '106.0', '125.0']]
+   8 [['12.0']]
+   W [['13.0']]
+   entries allowed to every order {'Q': (1, 'of', 4), 'd': (44, 'of', 88), 'e': (10, 'of', 10), 'L': (27, 'of', 54), '8': (1, 'of', 1), 'W': (1, 'of', 1), 'yu': (36, 'of', 72), 'yd': (189, 'of', 396), 'ye': (90, 'of', 405)}
+   u d d allowed for some fields, all pairs heavy and light together: 168
+   Q d L allowed for some fields, all pairs heavy and light together: 189
+   L L e allowed for some fields, all pairs heavy and light together: 180
+   Q Q Q L allowed for some fields, all pairs heavy and light together: 300
+   u u d e allowed for some fields, all pairs heavy and light together: 315
+$ core_review1_terms.py parity
+light families, allowed products to every order: u d d 0 | Q d L 0 | L L e 0 | Q Q Q L 162 | u u d e 315
+   with H 14.0 : L H 0 of 6 | Q u H 9 of 9 | with the three other L 3 of 3
+   with H 78.0 : L H 6 of 6 | Q u H 0 of 9 | with the three other L 0 of 3
+$ core_review1_terms.py rank 2
+* all allowed products to eleven values, exact zeros out
+    H pairs | 5e-01..5e-01  1e-02..3e-02  8e-03..1e-02
+    Q | 2e-01..3e-01
+    d | 4e-01..4e-01  3e-01..3e-01  2e-01..2e-01  1e-01..1e-01  6e-02..1e-01  4e-02..5e-02  2e-02..3e-02  4e-05..1e-04
+    e | 4e-01..4e-01  1e-01..1e-01
+    L | 4e-01..5e-01  1e-01..2e-01  3e-03..3e-03
+    8 | 4e-02..9e-02
+    W | 2e-02..1e-01
+    up | 5e-01..5e-01  2e-01..2e-01  5e-02..5e-02
+    down | 1e-01..2e-01  8e-02..1e-01  1e-04..3e-03
+    lepton | 1e-01..3e-01  1e-02..2e-02  3e-04..2e-03
+* without the undecided ones (more than two twist fields)
+    H pairs | 5e-01..5e-01  1e-03..6e-03  0e+00..0e+00
+    Q | 2e-01..3e-01
+    d | 4e-01..4e-01  3e-01..3e-01  2e-01..2e-01  7e-02..7e-02  5e-02..6e-02  1e-02..2e-02  3e-64..3e-63  0e+00..9e-125
+    e | 4e-01..4e-01  1e-01..1e-01
+    L | 2e-02..2e-02  0e+00..0e+00  0e+00..0e+00
+    8 | 1e-01..1e-01
+    W | 1e-01..1e-01
+    up | 9e-01..9e-01  0e+00..0e+00  0e+00..0e+00
+    down | 1e-03..3e-03  3e-65..3e-65  0e+00..0e+00
+    lepton | 0e+00..0e+00  0e+00..0e+00  0e+00..0e+00
+* only the products computed exactly
+    H pairs | 5e-01..5e-01  0e+00..0e+00  0e+00..0e+00
+    Q | 3e-01..3e-01
+    d | 4e-01..4e-01  3e-01..3e-01  2e-01..2e-01  7e-02..7e-02  2e-02..2e-02  1e-62..1e-62  2e-126..2e-126  0e+00..0e+00
+    e | 4e-01..4e-01  1e-01..1e-01
+    L | 0e+00..0e+00  0e+00..0e+00  0e+00..0e+00
+    8 | 0e+00..0e+00
+    W | 0e+00..0e+00
+    up | 0e+00..0e+00  0e+00..0e+00  0e+00..0e+00
+    down | 0e+00..0e+00  0e+00..0e+00  0e+00..0e+00
+    lepton | 0e+00..0e+00  0e+00..0e+00  0e+00..0e+00
+$ core_review1_terms.py mixing 6
+draw 0 us cb ub [0.163 0.014 0.986] | second / first up quark 0.415
+draw 1 us cb ub [0.127 0.041 0.991] | second / first up quark 0.39
+draw 2 us cb ub [0.956 0.961 0.104] | second / first up quark 0.044
+draw 3 us cb ub [0.17  0.012 0.985] | second / first up quark 0.331
+draw 4 us cb ub [0.129 0.019 0.991] | second / first up quark 0.231
+draw 5 us cb ub [0.135 0.01  0.991] | second / first up quark 0.164
+$ core_review1_terms.py seesaw 3
+odd neutral fields left 64 | lightest 4e+12 GeV | rank of L H N 3 | light neutrinos, eV (one draw, size only) ['4e-02', '4e-06', '1e-08']
+$ core_review1_terms.py orders 0 "2 1"
+least number of values in the block (14, 37, 51) x (39.1, 53, 103): [[4, 10, None], [10, None, 1], [None, 5, 6]] | tuned entry 2 1
+    H pairs [1.0, 4.0, 5.77]
+    Q [1.0]
+    d [1.0, 1.0, 2.0, 2.0, 2.0, 4.0, 9.0, 14.0]
+    e [1.0, 1.0]
+    L [3.0, 4.0, 7.0]
+    8 [4.0]
+    W [4.0]
+    up [0.0, 9.0, 14.0]
+    down [2.0, 6.0, 14.0]
+    lepton [4.0, 9.0, 15.0]
+$ core_review1_terms.py orders 0 "0 0"
+least number of values in the block (14, 37, 51) x (39.1, 53, 103): [[4, 10, None], [10, None, 1], [None, 5, 6]] | tuned entry 0 0
+    H pairs [1.0, 5.0, 1.81]
+    Q [1.0]
+    d [1.0, 1.0, 2.0, 2.0, 2.0, 4.0, 9.0, 14.0]
+    e [1.0, 1.0]
+    L [3.0, 4.0, 7.0]
+    8 [4.0]
+    W [4.0]
+    up [2.0, 2.0, 3.0]
+    down [2.0, 8.0, 11.0]
+    lepton [5.0, 7.0, 12.0]
+$ core_review1_terms.py shift 5 3 10
+exact zeros taken out 9 of 96
+to 5 fields, draw 0 | equations 11 with one product [] | at the old point, |F| / sum of moduli up to 0.81 | after solving 9e-30 | sizes changed by a factor 0.76 to 1.24, values 0.024 to 0.50 | not solved [] | broken 22 smallest 9e-02 | added: {} | values under 0.005: [] 4 s
+to 5 fields, draw 1 | equations 11 with one product [] | at the old point, |F| / sum of moduli up to 0.93 | after solving 1e-29 | sizes changed by a factor 0.73 to 1.44, values 0.025 to 0.51 | not solved [] | broken 22 smallest 9e-02 | added: {} | values under 0.005: [] 8 s
+to 5 fields, draw 2 | equations 11 with one product [] | at the old point, |F| / sum of moduli up to 0.61 | after solving 7e-30 | sizes changed by a factor 0.67 to 1.36, values 0.024 to 0.49 | not solved [] | broken 22 smallest 8e-02 | added: {} | values under 0.005: [] 15 s
+$ core_review1_terms.py shift 6 3 10
+exact zeros taken out 9 of 96
+to 6 fields, draw 0 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.71 | after solving 2e-10 | sizes changed by a factor 0.00 to 3.30, values 0.000 to 0.68 | not solved [] | broken 22 smallest 1e-01 | added: {} | values under 0.005: ['10.1'] 82 s
+$ core_review1_terms.py shift 7 3 10
+exact zeros taken out 9 of 96
+to 7 fields, draw 0 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.63 | after solving 3e-10 | sizes changed by a factor 0.00 to 3.06, values 0.000 to 0.65 | not solved [] | broken 22 smallest 1e-01 | added: {} | values under 0.005: ['10.1'] 11 s
+$ core_review1_terms.py shift 8 3 10
+exact zeros taken out 9 of 96
+to 8 fields, draw 0 | equations 25 with one product [] | at the old point, |F| / sum of moduli up to 1.00 | after solving 9e-01 | sizes changed by a factor 0.18 to 3.00, values 0.010 to 0.53 | not solved ['59.1', '59.2', '115.0', '115.1', '124.0'] | broken 22 smallest 9e-02 | added: {} | values under 0.005: [] 2 s
+to 8 fields, draw 1 | equations 25 with one product [] | at the old point, |F| / sum of moduli up to 1.00 | after solving 1e+00 | sizes changed by a factor 0.13 to 3.47, values 0.012 to 0.57 | not solved ['124.0'] | broken 22 smallest 1e-01 | added: {} | values under 0.005: [] 3 s
+to 8 fields, draw 2 | equations 25 with one product [] | at the old point, |F| / sum of moduli up to 0.99 | after solving 9e-01 | sizes changed by a factor 0.17 to 3.20, values 0.015 to 0.51 | not solved ['59.1', '59.2', '115.0', '115.1', '124.0'] | broken 22 smallest 9e-02 | added: {} | values under 0.005: [] 5 s
+# EXTRA="124.0", own WORK folder
+$ core_review1_terms.py shift 6 3 10
+exact zeros taken out 9 of 96
+to 6 fields, draw 0 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.62 | after solving 1e-29 | sizes changed by a factor 0.54 to 1.27, values 0.018 to 0.48 | not solved [] | broken 22 smallest 9e-02 | added: {'124.0': '0.0202'} | values under 0.005: [] 1 s
+to 6 fields, draw 1 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.75 | after solving 1e-29 | sizes changed by a factor 0.39 to 1.52, values 0.015 to 0.43 | not solved [] | broken 22 smallest 8e-02 | added: {'124.0': '0.0216'} | values under 0.005: [] 1 s
+to 6 fields, draw 2 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.53 | after solving 7e-30 | sizes changed by a factor 0.65 to 1.42, values 0.021 to 0.46 | not solved [] | broken 22 smallest 8e-02 | added: {'124.0': '0.0209'} | values under 0.005: [] 1 s
+$ core_review1_terms.py shift 7 3 10
+exact zeros taken out 9 of 96
+to 7 fields, draw 0 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.45 | after solving 6e-30 | sizes changed by a factor 0.44 to 1.40, values 0.015 to 0.48 | not solved [] | broken 22 smallest 8e-02 | added: {'124.0': '0.0154'} | values under 0.005: [] 0 s
+to 7 fields, draw 1 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.66 | after solving 8e-30 | sizes changed by a factor 0.36 to 1.81, values 0.015 to 0.45 | not solved [] | broken 22 smallest 8e-02 | added: {'124.0': '0.0193'} | values under 0.005: [] 1 s
+to 7 fields, draw 2 | equations 12 with one product [] | at the old point, |F| / sum of moduli up to 0.52 | after solving 9e-30 | sizes changed by a factor 0.63 to 1.49, values 0.020 to 0.45 | not solved [] | broken 22 smallest 8e-02 | added: {'124.0': '0.0204'} | values under 0.005: [] 1 s
+$ core_review1_terms.py shift 8 2 14
+exact zeros taken out 9 of 96
+to 8 fields, draw 0 | equations 29 with one product [] | at the old point, |F| / sum of moduli up to 1.00 | after solving 2e+00 | sizes changed by a factor 0.27 to 2.43, values 0.023 to 0.50 | not solved ['0.3', '0.5', '1.0', '3.0', '6.0', '10.1', '16.0', '35.1', '44.0', '48.0', '52.0', '54.0', '59.1', '59.2', '60.0', '79.0', '87.1', '94.1', '109.0', '111.0', '112.0', '115.0', '115.1', '118.0', '119.0', '124.0', '131.0'] | broken 22 smallest 9e-02 | added: {'124.0': '0.0234'} | values under 0.005: [] 7 s
+to 8 fields, draw 1 | equations 29 with one product [] | at the old point, |F| / sum of moduli up to 0.99 | after solving 4e+00 | sizes changed by a factor 0.16 to 2.41, values 0.010 to 0.58 | not solved ['0.3', '0.5', '1.0', '3.0', '6.0', '7.0', '10.1', '16.0', '35.1', '44.0', '48.0', '52.0', '54.0', '59.1', '59.2', '60.0', '79.0', '84.0', '87.1', '94.1', '109.0', '111.0', '112.0', '115.0', '115.1', '118.0', '119.0', '124.0', '131.0'] | broken 22 smallest 7e-02 | added: {'124.0': '0.0380'} | values under 0.005: [] 14 s
+# without EXTRA again
+$ core_review1_terms.py orders
+least number of values in the block (14, 37, 51) x (39.1, 53, 103): [[4, 10, None], [10, None, 1], [None, 5, 6]] | tuned entry None
+    H pairs [1.0, 4.0, 5.0]
+    Q [1.0]
+    d [1.0, 1.0, 2.0, 2.0, 2.0, 4.0, 9.0, 14.0]
+    e [1.0, 1.0]
+    L [3.0, 4.0, 7.0]
+    8 [4.0]
+    W [4.0]
+    up [0.0, 9.0, 10.0]
+    down [2.0, 6.0, 14.0]
+    lepton [4.0, 9.0, 15.0]
+$ core_review1_terms.py survive 0.25 12
+share switched off 0.25 | survive, of 12 {'d': 12, 'L': 12, '8': 12, 'W': 12, 'up': 12, 'down': 12, 'lepton': 12, 'all': 12}
+$ core_review1_terms.py converge 4
+to 7 values, medians: {'d': ['3.9e-01', '3.1e-01', '2.1e-01', '1.3e-01', '8.5e-02', '4.5e-02', '1.1e-02', '0.0e+00'], 'L': ['4.2e-01', '1.5e-01', '3.4e-05'], 'up': ['4.8e-01', '1.9e-01', '4.8e-02'], 'down': ['1.9e-01', '6.9e-05', '7.0e-18'], 'lepton': ['2.2e-01', '1.4e-01', '1.1e-03']}
+to 9 values, medians: {'d': ['3.9e-01', '3.0e-01', '2.1e-01', '1.3e-01', '8.9e-02', '4.9e-02', '2.2e-02', '1.0e-62'], 'L': ['4.2e-01', '1.5e-01', '3.0e-03'], 'up': ['4.8e-01', '1.9e-01', '4.9e-02'], 'down': ['2.1e-01', '7.0e-02', '2.5e-05'], 'lepton': ['2.6e-01', '4.5e-03', '1.4e-03']}
+to 11 values, medians: {'d': ['3.9e-01', '2.9e-01', '2.1e-01', '1.4e-01', '9.2e-02', '5.2e-02', '2.5e-02', '5.6e-05'], 'L': ['4.2e-01', '1.5e-01', '3.0e-03'], 'up': ['5.0e-01', '1.8e-01', '5.1e-02'], 'down': ['1.8e-01', '8.7e-02', '2.6e-03'], 'lepton': ['1.7e-01', '1.7e-02', '2.1e-03']}
+second / first up quark in the draws ['0.41', '0.39', '0.04', '0.33'] | down ['0.53', '0.44', '0.63', '0.47']

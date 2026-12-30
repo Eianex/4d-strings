@@ -1,0 +1,74 @@
+core_ratio11.py, outputs (30 December 2026)
+== relation
+16.0 10.1 28.0 coefficient -1.0
+16.0 69.0 101.2 coefficient 1.0
+16.0 69.1 101.1 coefficient -1.0
+79.0 10.1 80.0 coefficient 1.0
+79.0 48.0 101.2 115.0 coefficient [7.943e-01 3.000e-04] exact size 0.7937
+79.0 48.0 101.1 115.1 coefficient [7.943e-01 3.000e-04] exact size 0.7937
+so F = 0 says (69 101) = (10.1 28) and 48 (101 115) = -(10.1 80) / 0.7937;  a group X x [c1 80 (10.1 28) + c2 80 (69 101) + c3 / 2 28 48 (101 115)] vanishes if c1 + c2 = c3 / 1.5874
+== divisors
+square | equations with a product inside: {}
+B | equations with a product inside: {'94.1': ['56.0 118.0 123.0 131.0'], '112.0': ['3.0 35.1 48.0 59.1 60.0 115.1 118.0']}
+first group, 10.1 28 | equations with a product inside: {'16.0': ['10.1 28.0'], '79.0': ['10.1 80.0']}
+first group, twelve fields | equations with a product inside: {'79.0': ['48.0 101.2 115.0']}
+second group, 10.1 28 | equations with a product inside: {'16.0': ['10.1 28.0'], '79.0': ['10.1 80.0'], '87.1': ['10.1 28.0 48.0 80.0 118.0']}
+== square
+sq places where the integrand is zero: 0 of 145 | exchanged / not, median: 3.0 1.0  61.1 1.0  109.0 1.0  104.0 1.0  
+sqo1 places where the integrand is zero: 0 of 145 | exchanged / not, median: 3.0 1.0  61.1 1.0  109.0 1.0  104.0 1.0  
+== summary
+a ['a1o1', 'a2o1', 'a3o2'] runs 17 steps 24565 | means [ 0.0136 -0.0158  0.0026] +- [0.0013 0.0013 0.0027] | chi2 64.2 for 48
+   c1 + c2 - c3 / 1.5874 = -0.0039 +- 0.0024; without c3: -0.0022 +- 0.0018; size (c1 - c2) / 2 = 0.0147 +- 0.0009; c2 / c1 = [-1.162  0.145]
+c ['c1', 'c1o1', 'one'] runs 3 steps 5557 | means [-0.5866 -0.586   0.7383] +- [0.0006 0.0006 0.0007] | chi2 10.1 for 6
+   control: number / 1 = [-0.7945  0.001 ] [-0.7937  0.0015] exact -0.7937
+B ['r9', 'A', 'B'] runs 4 steps 4239 | means [ 0.1208  0.1074 -0.1005] +- [0.0049 0.005  0.0055] | chi2 8.4 for 9
+   A / r9 = [0.889 0.06 ] asked 0.7937 ; B / r9 = [-0.832  0.061] asked 0, core-m1ideal -0.737 ; B from zero: 18.4 errors
+== symmetry
+the half turn on the nine factors: [1, 0, 2, 4, 3, 5, 6, 7, 8] | products of the nine vectors (3 and 0 = orthogonal): [0, 3]
+exchanges that commute with it: 960
+a1 -> a2: exchanges that work 0 []
+b1 -> b2: exchanges that work 0 []
+a1 -> b1: exchanges that work 0 []
+B -> itself: exchanges that work 4 [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 1, 2, 4, 3, 5, 6, 7, 8), (1, 0, 2, 3, 4, 5, 6, 7, 8), (1, 0, 2, 4, 3, 5, 6, 7, 8)]
+B -> other half: exchanges that work 4 [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 1, 2, 4, 3, 5, 6, 7, 8), (1, 0, 2, 3, 4, 5, 6, 7, 8), (1, 0, 2, 4, 3, 5, 6, 7, 8)]
+square -> itself: exchanges that work 2 [(0, 1, 2, 3, 4, 5, 6, 7, 8), (1, 0, 2, 4, 3, 5, 6, 7, 8)]
+bracket of 94.1: exchanges that work 4 [(0, 1, 2, 3, 4, 5, 6, 7, 8), (0, 1, 2, 4, 3, 5, 6, 7, 8), (1, 0, 2, 3, 4, 5, 6, 7, 8), (1, 0, 2, 4, 3, 5, 6, 7, 8)]
+two halves of 87.1: exchanges that work 0 []
+10.1 28 -> 69 101 alone: exchanges that work 48 
+   2.0 (0, 0, 0, 6, 6, 6, 6, 6, 6)
+   3.0 (0, 0, 0, 6, 6, 6, 6, 6, 6)
+   48.0 (4, 4, 6, 4, 4, 0, 0, 6, 6)
+   52.0 (4, 4, 6, 4, 4, 0, 6, 0, 6)
+   80.0 (2, 2, 6, 4, 4, 0, 6, 6, 6)
+   131.0 (4, 4, 6, 4, 4, 6, 6, 0, 0)
+   60.0 (6, 6, 0, 6, 6, 6, 0, 6, 0)
+   61.1 (6, 6, 0, 6, 6, 6, 6, 0, 0)
+   109.0 (6, 6, 6, 0, 0, 6, 0, 6, 6)
+   10.1 (6, 6, 6, 6, 6, 6, 0, 0, 0)
+   28.0 (0, 6, 6, 6, 0, 0, 6, 6, 6)
+   69.0 (6, 6, 6, 6, 6, 0, 0, 6, 0)
+   101.2 (0, 6, 6, 6, 0, 6, 6, 0, 6)
+   115.0 (6, 6, 6, 0, 0, 6, 6, 6, 0)
+   118.0 (0, 0, 6, 6, 6, 6, 0, 6, 6)
+   119.0 (0, 0, 6, 6, 6, 6, 0, 6, 6)
+   104.0 (0, 6, 6, 6, 0, 6, 6, 6, 0)
+== margin
+a1o1 worst margins 0.31 (3.0 at 1), 0.33; a2o1 0.33 (x with 109.0; 3.0 at 1; 109.0 at oo); a3o2 0.07 (28.0 at 1; looked at closer, 0.17 to 0.23 between 1e-3 and 1e-5 with a small amplitude, same with the cut 4), then 0.33
+== ratio B, c and a (cut: means, before 'more levels')
+a seed 11 (first program, 235 s): stored in core_ratio11.json
+a seed 21 w3 0.7 steps 1482 | means [ 0.012  -0.0181  0.0043] +- [0.0044 0.0054 0.0104] | more levels add [-0.0015  0.0003 -0.0015] +- [0.0011 0.0009 0.0036] | mean sizes [0.304 0.317 0.792] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 22 w3 0.7 steps 1477 | means [ 0.01   -0.0083  0.0216] +- [0.0046 0.0053 0.0101] | more levels add [-0.0009 -0.0004  0.0018] +- [0.0012 0.0011 0.0031] | mean sizes [0.302 0.323 0.792] | moves [0.25 0.22 0.26 0.03 0.43]
+a seed 23 w3 0.7 steps 1478 | means [ 0.0104 -0.0187  0.0167] +- [0.0049 0.0048 0.0098] | more levels add [0.     0.001  0.0037] +- [0.0013 0.001  0.0031] | mean sizes [0.31  0.3   0.808] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 24 w3 0.7 steps 1464 | means [ 0.0095 -0.012  -0.0044] +- [0.0044 0.0052 0.0101] | more levels add [ 0.0011 -0.001   0.0015] +- [0.0013 0.0011 0.0039] | mean sizes [0.303 0.312 0.802] | moves [0.25 0.22 0.25 0.03 0.44]
+a seed 25 w3 0.7 steps 1487 | means [ 0.0089 -0.0188  0.0001] +- [0.0052 0.0046 0.0109] | more levels add [0.0036 0.0009 0.0045] +- [0.0013 0.0012 0.0032] | mean sizes [0.309 0.3   0.81 ] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 26 w3 0.7 steps 1491 | means [ 0.0197 -0.0191 -0.0123] +- [0.0045 0.0049 0.0109] | more levels add [ 0.0011 -0.0011  0.0007] +- [0.0014 0.0011 0.0047] | mean sizes [0.303 0.301 0.81 ] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 27 w3 0.7 steps 1488 | means [ 0.0171 -0.0227  0.0164] +- [0.0048 0.0048 0.0104] | more levels add [-0.0006 -0.0027  0.0044] +- [0.0011 0.0011 0.0033] | mean sizes [0.325 0.293 0.801] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 28 w3 0.7 steps 1480 | means [ 0.0162 -0.014  -0.006 ] +- [0.0048 0.0044 0.0104] | more levels add [0.0015 0.0018 0.0065] +- [0.0011 0.0011 0.0046] | mean sizes [0.309 0.292 0.817] | moves [0.25 0.22 0.25 0.03 0.44]
+a seed 29 w3 0.7 steps 1491 | means [ 0.006  -0.0182 -0.0029] +- [0.0044 0.0051 0.0101] | more levels add [0.0021 0.0016 0.0031] +- [0.0013 0.0014 0.0049] | mean sizes [0.298 0.303 0.819] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 30 w3 0.7 steps 1482 | means [ 0.0082 -0.0156  0.0086] +- [0.0049 0.0053 0.0103] | more levels add [ 0.0024  0.0001 -0.0043] +- [0.0013 0.0012 0.0048] | mean sizes [0.304 0.304 0.809] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 31 w3 0.7 steps 1488 | means [ 0.0057 -0.019  -0.0163] +- [0.005  0.0048 0.0102] | more levels add [ 0.0005 -0.0008 -0.0001] +- [0.0014 0.001  0.0037] | mean sizes [0.316 0.291 0.809] | moves [0.25 0.22 0.25 0.03 0.43]
+a seed 32 w3 0.7 steps 1478 | means [ 0.016  -0.0085  0.0057] +- [0.0058 0.0051 0.0107] | more levels add [0.0003 0.0005 0.0062] +- [0.0012 0.001  0.003 ] | mean sizes [0.303 0.28  0.839] | moves [0.25 0.22 0.25 0.03 0.44]
+a seed 33 w3 0.7 steps 1496 | means [ 0.0197 -0.006   0.0209] +- [0.006  0.0056 0.0107] | more levels add [-0.0003 -0.0004  0.0063] +- [0.0011 0.001  0.0035] | mean sizes [0.312 0.301 0.802] | moves [0.25 0.22 0.25 0.03 0.44]
+a seed 34 w3 0.7 steps 1495 | means [ 0.0103 -0.0232 -0.0247] +- [0.005  0.0051 0.0099] | more levels add [-0.0004 -0.001   0.005 ] +- [0.0013 0.001  0.0044] | mean sizes [0.316 0.307 0.79 ] | moves [0.25 0.22 0.25 0.03 0.44]
+a seed 35 w3 0.7 steps 1495 | means [ 0.0121 -0.0037 -0.004 ] +- [0.0049 0.0054 0.0104] | more levels add [ 0.0011 -0.0009  0.0013] +- [0.0013 0.001  0.0054] | mean sizes [0.312 0.304 0.799] | moves [0.25 0.22 0.26 0.03 0.44]
+a seed 36 w3 0.7 steps 1493 | means [ 0.0246 -0.0215 -0.0107] +- [0.0057 0.0052 0.0101] | more levels add [ 0.0003  0.0008 -0.0032] +- [0.0011 0.0009 0.0035] | mean sizes [0.314 0.295 0.809] | moves [0.25 0.22 0.25 0.03 0.44]

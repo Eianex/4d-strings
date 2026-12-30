@@ -1,6 +1,98 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, vigesimosegunda entrada): lo que un signo no puede separar
+## Lo último (30 de diciembre, vigesimotercera entrada): quitar los tablones de uno en uno
+
+**En una frase.** Nuestra escalera 26, 10, 4 se apoya en cinco suposiciones. Las hemos quitado una a una para ver qué se cae: hacen falta las cinco, y la que más peso aguanta es la que menos entendemos.
+
+### 1. La escalera, otra vez
+
+Una cuerda cerrada es un lazo que vibra. Hasta en reposo tiene un poco de energía, y hay un presupuesto: 1, en las unidades de la cuerda.
+
+Dos reglas:
+
+- cada dirección del espacio en la que vibra gasta **1/24**;
+- lo gasta **en cada manera de cerrar el lazo**.
+
+¿Qué es una manera de cerrar? El lazo puede volver a su principio tal cual, o volver *transformado*: con un signo cambiado, o girado. Cuantas más transformaciones permitimos, más maneras.
+
+1. **Ninguna transformación.** 1 manera. Caben 24 ÷ 1 = 24 direcciones. Con el tiempo y el largo de la cuerda, que son 2 más: 24 + 2 = **26**.
+2. **Un signo.** 1 + 2 = 3 maneras. Caben 24 ÷ 3 = 8. Y 8 + 2 = **10**.
+3. **El signo y un tercio de vuelta.** (1 + 2) × (1 + 3) = 12 maneras. Caben 24 ÷ 12 = 2. Y 2 + 2 = **4**.
+
+La regla para pasar de un paso a otro: un número primo p multiplica las maneras por 1 + p. *Prueba tú con el 5 en lugar del 3:* 3 × (1 + 5) = 18, y 24 ÷ 18 = 1,33. Cabe una dirección entera, no dos. **Después del signo, el 3 es el único que cabe.**
+
+### 2. Las cinco frases, y qué vuelve si las quitas
+
+Suena a demostración del 4. No lo es: hemos supuesto cosas por el camino.
+
+| Frase | En cristiano | Si la quitas, vuelve… |
+|---|---|---|
+| **Espín** | uno de los dos lados del lazo sabe hacer electrones | la cuerda sin signo: no hay segundo paso, ni 10 |
+| **Una** | hay una sola transformación, repetida las veces que haga falta | un mundo de 6 dimensiones |
+| **Todo gira** | cada dirección escondida se mueve | cualquier número de dimensiones |
+| **Paso propio** | si repites la transformación, llega un momento en que lo único que queda es el signo | mundos de 8 y de 6 |
+| **Cero** | ningún lazo transformado empieza con menos energía que cero, por el lado de las cargas | todo: sin ella no hay presupuesto |
+
+La primera tiene algo detrás: existen los electrones. Las otras cuatro, no.
+
+Y fíjate en la última. **Cero** es la que sostiene la cuenta entera, y es la más floja. No conocemos una razón física para ella en el tercer paso. Hasta cambia según cómo escribamos la misma cuerda. M1 y M56, las cuerdas con las que más trabajamos, no la cumplen.
+
+**¿Hay una lista más corta?** Sí, con dos frases y algo que se ve:
+
+1. la cuerda es cerrada e interactúa poco;
+2. un lado sabe hacer electrones;
+3. y el dato: el quark zurdo siente la fuerza débil, y ningún antiquark zurdo la siente.
+
+Las dos frases dan 26 y 10 como topes. El dato deja solo el 4. Es más corta y más honrada, pero cuidado: ese dato lo medimos *viviendo en cuatro dimensiones*. **Encaja con el 4; no lo explica.** Es como deducir que vives en una isla porque ves mar en todas direcciones: es verdad, y no te dice por qué hay una isla.
+
+*Quién lo ha comprobado:* la misma línea, con el mismo modelo de IA, empezando de cero. No es una revisión de fuera. Ha encontrado una condición que no estaba escrita: una transformación de ocho pasos también llena el presupuesto, y solo sabemos quitarla en un caso. No cambia el 4, porque ella también da 4.
+
+### 3. ¿Reloj de tres horas o de cuatro? Se quedan los dos
+
+En la entrada anterior la dejamos abierta. Cada partícula lleva una hora, y en cada choque las horas suman cero. Si toda la materia lleva la misma hora x, las masas del up y del down piden x + x + x + x = 0. Con cuatro horas sale. Con tres, no.
+
+La trampa está en «la misma hora para toda la materia». Probemos otra cosa: **contar quarks menos antiquarks**.
+
+- quark izquierdo: +1;
+- contrario del quark derecho: −1, porque es un antiquark;
+- Higgs: 0.
+
+La masa es el choque de los tres: 1 − 1 + 0 = 0. Sale siempre, con tres horas, con cinco o con las que quieras.
+
+Así que el cuatro solo gana si toda la materia comparte una hora *y* el reloj sigue funcionando hoy. ¿Se podría ver? Tendría una consecuencia: la **desintegración doble beta sin neutrinos**, que se busca desde hace décadas, no ocurriría nunca. Si un día se ve, el cuatro exacto cae. Pero el tres no gana por eso. *Es una predicción de ese reloj, ya conocida, no de nuestra escalera.*
+
+### 4. Tres ideas bonitas para el 3, y por qué no bastan
+
+**Primera: «todo empieza justo en cero».** Si ninguna manera girada gasta ni ahorra, el espacio tendría que gastar justo 1. Pero la cuenta tiene otra casilla, estados que se cancelan entre sí, como +1 y −1. Con el tercio solo, sin signo, todo empieza en cero y el espacio gasta 2 × 4 ÷ 24 = 1/3. Sobran 2/3. *Contraejemplo; idea descartada.*
+
+**Segunda: «el 3 es el número de planos».** Hay seis direcciones escondidas, o sea tres planos. Si los tres giran lo mismo y entre los tres dan una vuelta, cada uno gira 1/3. Bonito y cierto. Pero hemos *supuesto* que giran lo mismo. M1 y M56 giran un sexto, un sexto y un tercio. Y esa condición es, casi palabra por palabra, la de la supersimetría.
+
+**Tercera: el protón.** Esta tiene más miga.
+
+1. La fuerza débil puede, rarísima vez, crear de golpe un barión (como el protón) y un leptón (como el electrón) *por cada familia*. Con tres familias: tres y tres.
+2. Supón que el protón es eterno porque lo guarda un reloj. Ese salto tiene que sumar cero en el reloj.
+3. Digamos que un barión y un leptón juntos marcan s. Entonces 3 × s = 0. Pero s no puede ser 0, porque entonces el protón podría acabar en un positrón.
+4. ¿Con cuántas horas pasa eso? Con dos: 3 × 1 = 3, que es 1. No vale. Con tres: 3 × 1 = 3, que es 0. **Vale.**
+
+Con tres familias hace falta un múltiplo de tres. *Prueba con cuatro familias y dos horas:* 4 × 1 = 4, que es 0. Bastarían dos.
+
+¿Por qué no es la respuesta? Porque nadie ha visto que el protón sea eterno; solo que dura más de 10³⁴ años, y eso puede pasar sin reloj. Además, este reloj no es el del giro. *Conocido en lo esencial; útil para elegir cuerdas.*
+
+### 5. Un error nuestro
+
+Un programa decidía qué partículas de más pueden ser pesadas. Para pesar, una partícula necesita pareja. El programa dejaba que algunas se emparejaran *consigo mismas*, y para esas la cuenta da cero: no pesan.
+
+Por eso dijimos que 3 de 70 cuerdas pasaban un examen, con **M59** a la cabeza. Corregido: **no lo pasa ninguna entera**. En M59, lo que guarda al protón deja sin masa dos grupos de partículas de media carga. Ya estaba en la reserva, y ahí sigue.
+
+### 6. M1, en dos líneas
+
+Temíamos que un empujón pequeño la tumbara. Son tres números que deben sumar cero, y suman −0,004 ± 0,003. Puede ser cero. *No está demostrado.* Su límite sigue siendo otro empujón que ya conocíamos.
+
+*Lo próximo:* ya hemos preguntado a la mano del quark, a las masas, a las familias y al protón, y ninguno pide el tercio de vuelta. Dejamos de buscarlo ahí. Ahora miramos lo que comparten todas las cuerdas a la vez.
+
+## 30 de diciembre (vigesimosegunda entrada): lo que un signo no puede separar
+
+*Precisión, 30 de diciembre, vigesimotercera entrada: la pregunta de las tres horas o cuatro ya está cerrada. Se quedan los dos relojes; el cuatro solo gana si toda la materia comparte una hora.*
 
 **En una frase.** El tercer paso de nuestra ley trae algo concreto: una etiqueta que distingue la materia de la antimateria. Sabemos que un signo no basta. Lo que no sabemos es si el reloj de esa etiqueta tiene tres horas o cuatro.
 
@@ -1897,6 +1989,8 @@ Entonces, si un acelerador encontrara una partícula ligera de carga 2, y fuera 
 **Qué viene.** La regla queda así: hay una cuerda, 24 + 2 = 26; hay electrones, 8 + 2 = 10; y la materia no es el espejo de la antimateria, 2 + 2 = 4. Dejamos de buscar razones para el tercio hasta que aparezca una idea nueva. Seguimos con M56, buscando un punto donde todo encaje a la vez. Con M60, para ver si se queda en reposo y cuánto pesa su charm. Y con una pregunta que sale del presupuesto: si obliga a que las partículas vengan en familias completas. Las tres cuentas están en marcha, y todavía no dicen nada.
 
 ## 30 de diciembre (sexta entrada): el 3 basta para las cuatro dimensiones; el 2 de más sirve para que el top pese tanto
+
+*Corrección, 30 de diciembre, vigesimotercera entrada: de las 70 cuerdas no pasa ninguna el examen entero. A M59 le quedan sin masa dos grupos de partículas de media carga; nuestro programa las emparejaba consigo mismas.*
 
 **En una frase.** Un tercio de vuelta en los tres planos escondidos ya deja cuatro dimensiones y permite tres familias; la media vuelta que añadíamos nosotros solo sirve para que un quark pueda pesar mucho más que los otros.
 

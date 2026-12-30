@@ -1,0 +1,85 @@
+Outputs of core_push.py (report core-push.md). Fields by number of the stored engine, X = size of a value, masses squared in units of the gravitino.
+== rule
+m^2 / gravitino^2 = 1 - 12 (pairs - force) g^2 L / 16 pi^2, two derivations agree
+   N = 4 theory with SU(2): pairs 4, force 4, gamma 0: a coupling of size 1 is g
+   N = 4 theory with SU(3): pairs 6, force 6, gamma 0: a coupling of size 1 is g
+   N = 4 theory with SU(5): pairs 10, force 10, gamma 0: a coupling of size 1 is g
+total charge of the pair, largest component: 4e-16 | under the anomalous force: [24, -24] so every D term cancels in the mean
+== nine
+fields 310 | different (left charge, right charge, plane charge): 310 | left charge squared [2.0] | right squared [1.0] | sum of plane charges [1.0]
+three-field couplings: 174 | the same list as exact conservation: True | sizes of the exact program: [1.0] | by sectors: {(0, 0, 0): 30, (0, 3, 3): 32, (1, 2, 3): 54, (2, 2, 2): 58}
+field 289 289s3[A1.2(-1,)] sector 3 plane charges [0.5, 0.5, 0.0]
+   (60, 289, 292) sectors [0, 3, 3] | known (core-grow) | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['off', 'on', 'off']
+   (61, 289, 291) sectors [0, 3, 3] | known (core-grow) | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['off', 'on', 'off']
+   (66, 196, 289) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+   (110, 186, 289) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['on', 'off', 'on']
+   (111, 187, 289) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+field 297 297s3[A1.2(1,)] sector 3 plane charges [0.5, 0.5, 0.0]
+   (47, 297, 305) sectors [0, 3, 3] | known (core-grow) | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['off', 'on', 'off']
+   (48, 297, 303) sectors [0, 3, 3] | known (core-grow) | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'on', 'odd']
+   (49, 297, 304) sectors [0, 3, 3] | known (core-grow) | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'on', 'odd']
+   (67, 135, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+   (75, 161, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['off', 'off', 'on']
+   (76, 160, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+   (77, 162, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+   (87, 250, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['odd', 'odd', 'on']
+   (93, 197, 297) sectors [1, 2, 3] | one of the nine | size 1.0 g | picture changes 0 | fields with a second copy 0 | state at the 28 values: ['off', 'off', 'on']
+== sign
+pairs, force, gamma / g^2: {289: (5, 3, 2), 297: (9, 3, 6)}
+1/alpha 15.0: mean m^2 at {'1e+06': -1.3, '1e+08': -1.19, '1e+10': -1.05, '1e+12': -0.85, '1e+13': -0.71, '1e+14': -0.54, '1e+15': -0.31, '1e+16': 0.01, '1e+17': 0.46} | first order [-6.0, -4.83, -3.65, -2.48, -1.89, -1.31, -0.72, -0.13, 0.45]
+     289 and 297 at 1e8: [-0.38, -1.99] | the sign turns at 8.7e+15 GeV (first order 1.7e+16) | resting size v: ['6.3e+15 GeV, X = 1.3e-03'] | energy above it positive up to 5e+17 True
+1/alpha 17.5: mean m^2 at {'1e+06': -1.21, '1e+08': -1.09, '1e+10': -0.94, '1e+12': -0.74, '1e+13': -0.6, '1e+14': -0.42, '1e+15': -0.19, '1e+16': 0.12, '1e+17': 0.53} | first order [-5.0, -3.99, -2.99, -1.98, -1.48, -0.98, -0.47, 0.03, 0.53]
+     289 and 297 at 1e8: [-0.34, -1.85] | the sign turns at 4.1e+15 GeV (first order 8.8e+15) | resting size v: ['3.0e+15 GeV, X = 3.5e-04'] | energy above it positive up to 5e+17 True
+1/alpha 20.0: mean m^2 at {'1e+06': -1.12, '1e+08': -1.01, '1e+10': -0.85, '1e+12': -0.63, '1e+13': -0.49, '1e+14': -0.31, '1e+15': -0.08, '1e+16': 0.21, '1e+17': 0.59} | first order [-4.25, -3.37, -2.49, -1.61, -1.17, -0.73, -0.29, 0.15, 0.59]
+     289 and 297 at 1e8: [-0.3, -1.72] | the sign turns at 2.0e+15 GeV (first order 4.6e+15) | resting size v: ['1.6e+15 GeV, X = 1.0e-04'] | energy above it positive up to 5e+17 True
+1/alpha 25.0: mean m^2 at {'1e+06': -0.98, '1e+08': -0.85, '1e+10': -0.69, '1e+12': -0.46, '1e+13': -0.31, '1e+14': -0.14, '1e+15': 0.08, '1e+16': 0.35, '1e+17': 0.67} | first order [-3.2, -2.5, -1.79, -1.09, -0.74, -0.38, -0.03, 0.32, 0.67]
+     289 and 297 at 1e8: [-0.21, -1.49] | the sign turns at 4.5e+14 GeV (first order 1.2e+15) | resting size v: ['3.9e+14 GeV, X = 8.4e-06'] | energy above it positive up to 5e+17 True
+string scale 4e17, 2e18, 1/alpha 17.5: mean m^2 at 1e8, 1e16 GeV [[-1.07, 0.25], [-1.12, -0.0]]
+== place
+the 28-value point, 1/alpha 15: m^2 289 +0.77, 297 +0.62, mean +0.70 | without the help of the forces +0.65
+the 28-value point, 1/alpha 19: m^2 289 +0.80, 297 +0.63, mean +0.71 | without the help of the forces +0.64
+     289 logarithm of each coupling {(60, 292): 1.5, (61, 291): 1.5, (66, 196): 0.8, (110, 186): 0.4, (111, 187): 1.2} forces 1.5
+     297 logarithm of each coupling {(47, 305): 1.1, (48, 303): 1.1, (49, 304): 1.1, (67, 135): 0.9, (75, 161): 1.0, (76, 160): 1.0, (77, 162): 0.7, (87, 250): 1.1, (93, 197): 1.0} forces 1.5
+the 28-value point, 1/alpha 25: m^2 289 +0.82, 297 +0.66, mean +0.74 | without the help of the forces +0.65
+the same, mass terms with one value only, 1/alpha 15: m^2 289 +0.80, 297 +0.62, mean +0.71 | without the help of the forces +0.66
+the same, mass terms with one value only, 1/alpha 19: m^2 289 +0.82, 297 +0.63, mean +0.72 | without the help of the forces +0.65
+     289 logarithm of each coupling {(60, 292): 1.5, (61, 291): 1.5, (66, 196): 0.9, (110, 186): 0.4, (111, 187): 0.7} forces 1.5
+     297 logarithm of each coupling {(47, 305): 1.1, (48, 303): 1.1, (49, 304): 1.1, (67, 135): 0.9, (75, 161): 1.1, (76, 160): 1.1, (77, 162): 0.7, (87, 250): 1.1, (93, 197): 1.1} forces 1.5
+the same, mass terms with one value only, 1/alpha 25: m^2 289 +0.84, 297 +0.65, mean +0.75 | without the help of the forces +0.66
+the pair at 3 times its size, 1/alpha 15: m^2 289 +0.90, 297 +0.79, mean +0.84 | without the help of the forces +0.83
+the pair at 3 times its size, 1/alpha 19: m^2 289 +0.87, 297 +0.74, mean +0.81 | without the help of the forces +0.78
+     289 logarithm of each coupling {(60, 292): 0.8, (61, 291): 0.8, (66, 196): 0.5, (110, 186): 0.3, (111, 187): 0.5} forces 0.4
+     297 logarithm of each coupling {(47, 305): 0.7, (48, 303): 0.7, (49, 304): 0.7, (67, 135): 0.6, (75, 161): 0.6, (76, 160): 0.7, (77, 162): 0.5, (87, 250): 0.7, (93, 197): 0.7} forces 0.4
+the pair at 3 times its size, 1/alpha 25: m^2 289 +0.88, 297 +0.74, mean +0.81 | without the help of the forces +0.76
+the pair nearly closed, 1/alpha 15: m^2 289 +0.33, 297 +0.55, mean +0.44 | without the help of the forces +0.35
+the pair nearly closed, 1/alpha 19: m^2 289 +0.45, 297 +0.57, mean +0.51 | without the help of the forces +0.40
+     289 logarithm of each coupling {(60, 292): 5.4, (61, 291): 5.4, (66, 196): 1.0, (110, 186): 0.5, (111, 187): 0.9} forces 2.1
+     297 logarithm of each coupling {(47, 305): 1.3, (48, 303): 1.3, (49, 304): 1.3, (67, 135): 1.0, (75, 161): 1.2, (76, 160): 1.2, (77, 162): 0.8, (87, 250): 1.3, (93, 197): 1.3} forces 2.1
+the pair nearly closed, 1/alpha 25: m^2 289 +0.56, 297 +0.61, mean +0.59 | without the help of the forces +0.47
+string scale 4e17: mean m^2 +0.89
+string scale 2e18: mean m^2 +0.54
+289 off, massless loops down to 1e8: mean m^2 -0.21
+289 off, massless loops down to 1e6: mean m^2 -0.23
+to turn the sign at the 28-value point every one of the 14 logarithms would have to grow by 2.0
+masses from the pair alone, 1/alpha 15: mean m^2 +0.66
+   closing the pair with the other values kept, X289 where the mean turns: 6e-10 ; least mean for X289 from 1e-3 to 10: 0.46
+masses from the pair alone, 1/alpha 19: mean m^2 +0.69
+   closing the pair with the other values kept, X289 where the mean turns: 1e-12 ; least mean for X289 from 1e-3 to 10: 0.53
+masses from the pair alone, 1/alpha 25: mean m^2 +0.72
+   closing the pair with the other values kept, X289 where the mean turns: never ; least mean for X289 from 1e-3 to 10: 0.6
+sum of |field|^2 of the 28 values in Planck units, 1/alpha 19: 0.29 | logarithm with no masses at all, to 1e8 GeV: 22.9
+== pattern
+mean m^2 / gravitino^2 = -B*(1 - c) - 3*c*s/2 + 1 | equal planes: (B - 1)*(c - 1) | only plane 3: B*c - B + 1 | only planes 1, 2 turns at c = [2*(B - 1)/(2*B - 3)]
+B at the 28-value point and at the symmetric point (1e8 GeV): {15.0: (0.3, 2.19), 19.0: (0.29, 2.04), 25.0: (0.26, 1.85)}
+  28-value point, 1/alpha 19, share of planes 1 and 2 = 0.00: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [0.71, 0.79, 0.86, 0.93, 1.0]
+  28-value point, 1/alpha 19, share of planes 1 and 2 = 0.67: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [0.71, 0.54, 0.36, 0.18, 0.0]
+  28-value point, 1/alpha 19, share of planes 1 and 2 = 1.00: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [0.71, 0.41, 0.11, -0.2, -0.5]
+  symmetric point, 1/alpha 19, share of planes 1 and 2 = 0.00: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [-1.04, -0.53, -0.02, 0.49, 1.0]
+  symmetric point, 1/alpha 19, share of planes 1 and 2 = 0.67: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [-1.04, -0.78, -0.52, -0.26, 0.0]
+  symmetric point, 1/alpha 19, share of planes 1 and 2 = 1.00: m^2 for cos^2 = 0, 1/4, 1/2, 3/4, 1: [-1.04, -0.9, -0.77, -0.63, -0.5]
+plane charges by sector: {(0, (0.0, 0.0, 1.0)): 32, (0, (0.0, 1.0, 0.0)): 16, (0, (1.0, 0.0, 0.0)): 16, (1, (0.17, 0.17, 0.67)): 49, (2, (0.33, 0.33, 0.33)): 166, (3, (0.5, 0.5, 0.0)): 31}
+== trios
+1/alpha 15.0: least mean m^2 over all flat directions of the 32 unturned fields, any force broken: {'1e+06': 0.16, '1e+07': 0.17, '1e+08': 0.18, '1e+09': 0.19, '1e+10': 0.21, '1e+11': 0.23, '1e+12': 0.27} | field 25 alone at 1e8: -0.01
+1/alpha 17.5: least mean m^2 over all flat directions of the 32 unturned fields, any force broken: {'1e+06': 0.17, '1e+07': 0.18, '1e+08': 0.19, '1e+09': 0.21, '1e+10': 0.23, '1e+11': 0.26, '1e+12': 0.31} | field 25 alone at 1e8: 0.02
+1/alpha 20.0: least mean m^2 over all flat directions of the 32 unturned fields, any force broken: {'1e+06': 0.19, '1e+07': 0.2, '1e+08': 0.22, '1e+09': 0.24, '1e+10': 0.26, '1e+11': 0.3, '1e+12': 0.35} | field 25 alone at 1e8: 0.06
+1/alpha 25.0: least mean m^2 over all flat directions of the 32 unturned fields, any force broken: {'1e+06': 0.22, '1e+07': 0.24, '1e+08': 0.26, '1e+09': 0.29, '1e+10': 0.33, '1e+11': 0.37, '1e+12': 0.42} | field 25 alone at 1e8: 0.13

@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: ninguna de las 70 cuerdas supera a M56 en conjunto. La cuerda de trabajo sigue siendo M56. La primera candidata detrás pasa a ser la D6⁴ (16, 28, 40, 17), para la que propongo la etiqueta M59, y adelanta a M58. Protege el protón mejor que M56 y junta mejor las fuerzas, pero deja el quark charm casi sin masa.**
 
+> **Nota del 30 de diciembre de 2026, integración 71.** En el mapa M56 es **candidata**, no viva. Visto al leer los datos: en el punto de M59 con error 0,21, y en los otros 20, dos dobletes débiles de carga ±1/2 no tienen ningún término de masa hasta 16 valores (campo `no term` de `branches_59…`); con los 85 campos pares encendidos los tienen con 15 y 21. El «ninguna» de la tabla del §3 es con todo encendido. A cambio, `core-fourth` anota a favor de M59 que ninguna simetría la obliga a strange = muon (R12113).
+
 # core-filter70: ¿cuál es nuestra mejor cuerda un peldaño por debajo de Cero?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-61. IDs R11900 a R11919, solo propuestas. Rama `opus-5.5-high/core-filter70`. Un autor, un programa, sin revisar, a nivel árbol y con supersimetría. Programa: [core_filter70.py](../scripts/core_filter70.py). Salidas: [core_filter70.txt](../data/core_filter70.txt) y [core_filter70.json](../data/core_filter70.json).

@@ -8006,3 +8006,103 @@ def test_r11800_r12068_stored_data_of_integration_70():
     ]
     assert len(runs) > 20 and set(runs) == {"none, proved"}
     assert "sums over the massless fields: q 0 q^3 0 q Y^2 0.0" in text["core_m56"]
+
+
+def test_r11900_r12114_stored_data_of_integration_71():
+    """Integration 71: the third alone, the extra 2, the rule of the families and the 70 strings."""
+    import json
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import product
+    from math import gcd
+    from pathlib import Path
+
+    import numpy as np
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    second, fourth, funnel = (
+        json.loads((base / f"core_{n}.json").read_text()) for n in ("second2", "fourth", "filter70")
+    )
+    text = {n: (base / f"core_{n}.txt").read_text() for n in ("second2", "fourth", "filter70")}
+
+    # R12040, R12041: 27 / 3^k; rank 6 leaves k = 1 (E6, three copies) and k = 3 (one copy)
+    rank_mod_8 = {0: {0}, 1: {2, 6}, 2: {0, 4}, 3: {2, 6}}
+    assert [k for k, r in rank_mod_8.items() if 6 in r] == [1, 3]
+    assert [27 // 3**k for k in (1, 3)] == [3**2, 1]
+    # R12042: the coupling of three distinct copies, for any direction of the Higgs: (m, m, 0)
+    eps = np.array(
+        [[[(i - j) * (j - k) * (k - i) / 2 for k in range(3)] for j in range(3)] for i in range(3)]
+    )
+    v = np.array([0.3, -1.1, 0.7])
+    masses = np.linalg.svd(eps @ v, compute_uv=False)
+    assert np.allclose(masses, [np.linalg.norm(v)] * 2 + [0])
+    # R12052: right vacuum -1/2 + (sum of the angles)/2, for g and for its order-3 part
+    assert [-F(1, 2) + sum(t) / 2 for t in ((F(1, 6), F(1, 6), F(1, 3)), (F(1, 3),) * 3)] == [
+        -F(1, 6),
+        0,
+    ]
+    # R12044 to R12046: the order-3 part of M56, and 2/3 + 1 = 5/3
+    assert F(2, 3) + 1 == F(5, 3)
+    t = text["second2"]
+    assert "forces A1+A1+A1+A2+D3+D3+D4 82" in t and "2 Y^2 = 1.666667 of k_Y = 1.666667" in t
+    # R12047, R12048: 0 + 7 + 6 + 1 = 14 shifts
+    places = ("E6^4-E6", "A7^2 D5^2-A7", "A7^2 D5^2-D5", "A11 D7 E6-E6")
+    assert [len(second[p]["list"]) for p in places] == [0, 7, 6, 1]
+    # R12049: the phase of the order-2 part is not the same in the three families
+    assert t.count("{('1/2', 2): 1, ('0', 1): 1}") + t.count("{('0', 1): 1, ('1/2', 2): 1}") == 5
+
+    # R12100: 1 + 3 + 8 + 24 pairs; those of order 2 leave a plane unturned
+    pairs = Counter(6 // gcd(gcd(a, b), 6) for a, b in product(range(6), repeat=2))
+    assert pairs == {1: 1, 2: 3, 3: 8, 6: 24}
+    angles = np.array([1, 1, -2]) / 6
+    hand = [abs(np.prod(2 * np.sin(np.pi * k * angles))) for k in (1, 2, 3)]
+    assert np.allclose(hand, [3**0.5, 3 * 3**0.5, 0])
+    # R12101, R12102: which numbers of the order-3 part can give three families
+    ways = {3 * (a + b) for a, b, c in product(range(4), repeat=3) if 2 * a + b + c == 3}
+    assert ways == {0, 3, 6, 9}
+    # R12105 to R12110, from the stored lists
+    col = fourth["columns"]
+    stored, control = fourth["stored strings"], fourth["control"]
+    kind = next(i for i, x in enumerate(stored[0]) if x == "SU(5)")
+    assert len(stored) == 561 and len(control) == 1784 and len(col) == 9
+    ours = [r for r in stored if abs(r[2] - 5 / 3) < 1e-3]
+    named = {
+        k: {(r[0], tuple(r[1])) for r in ours if r[kind] == k} for k in {r[kind] for r in ours}
+    }
+    assert len(ours) == 508 and len(set().union(*named.values())) == 473
+    assert sorted(map(len, named.values())) == [20, 23, 213, 227]
+    assert Counter(r[5][0] for r in ours) == {0: 5, 3: 115, 6: 372, 9: 16}
+    single = [r for r in ours if r[3] == 1]
+    assert len(single) == 81 and len({(r[0], tuple(r[1])) for r in single}) == 70
+    assert Counter(r[5][0] for r in single) == {3: 20, 6: 51, 9: 10}
+    assert not [r for r in single if r[kind] in ("SU(5)", "fourth colour") or r[7] > 0.999]
+    assert Counter(r[5][0] for r in control)[6] == 1297
+    five = [r for r in control if r[kind] == "SU(5)"]
+    rest = [r for r in control if r[kind] != "SU(5)"]
+    assert (len(five), len(rest)) == (81, 1703)
+    assert [sum(abs(r[2] - 5 / 3) < 1e-3 for r in z) for z in (five, rest)] == [36, 59]
+    whole = re.findall(r"^(M\d+|daughter 110) .*'Y inside': ([\d.]+)", text["fourth"], re.M)
+    assert len(whole) == 12 and [n for n, y in whole if float(y) > 0.999] == ["M38", "M56"]
+
+    # R11900 to R11903: the funnel of the 70
+    row = funnel["funnel, strings of 70"]
+    harmless = {k: r.get("pairs harmless", 0) for k, r in row.items()}
+    assert harmless["matter parity alone"] == 1 and harmless["baryon parity alone"] == 18
+    assert harmless["lepton parity alone"] == 7 and harmless["baryon and lepton triality"] == 4
+    # R11904, R11905: the best points of M59
+    points = funnel["branches_59_baryon_parity_alone"]
+    best = min(points, key=lambda b: b["point"]["1e+08"][0])
+    assert len(points) == 21 and best["values"] == 54 and best["forces left"] == 12
+    assert [best["point"][k][0] for k in ("1e+07", "1e+08", "1e+09", "1e+10")] == [
+        0.77,
+        0.21,
+        0.88,
+        1.85,
+    ]
+    assert all(b["no term"]["(1,2) 0"] == 2 for b in points)
+    # R11906: the charm of M59; R11909: the half charges of M58
+    assert funnel["deep_59_baryon_parity_alone"]["up"] == [[6, 4, 0], [13, 13, 11], [13, 13, 13]]
+    m58 = funnel["rest_78_lepton_parity_alone"][0]
+    assert m58["off at every D = 0 point found"] == [47, 48, 85, 86, 153, 154, 159, 160]
+    assert m58["no term"] == {"(1,1) 3": 10, "(1,2) 0": 2}

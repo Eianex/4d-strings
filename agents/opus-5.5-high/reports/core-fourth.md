@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la lectura no sobrevive como ley. «Hipercarga 5/3» y «tres = 6 ÷ 2» no entran en el tercer paso: el patrón de M56 no aparece en ninguna de las 70 cuerdas con un solo quark up pesado. Sí queda un filtro nuevo para elegir cuerda: en M56 una simetría iguala strange con muon y bottom con tau. En las 70, entre ellas M59 y M58, esa simetría no existe.**
 
+> **Nota del 30 de diciembre de 2026, integración 71.** En el mapa M56 es **candidata**, no viva: no tiene un vacío resuelto. La lectura «cargas y familias de las dos partes» queda descartada como ley.
+
 # core-fourth: ¿salen las cargas y las familias de las dos partes de la operación?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-71. IDs R12100 a R12114, solo propuestas. Rama `opus-5.5-high/core-fourth`. Un autor, sin revisar, a nivel árbol. Programa: [core_fourth.py](../scripts/core_fourth.py). Salidas: [core_fourth.txt](../data/core_fourth.txt) y [core_fourth.json](../data/core_fourth.json).

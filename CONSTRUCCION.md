@@ -56,6 +56,10 @@ A energía 1/3 los ciclos aportan cuatro modos individuales y tres combinaciones
 
 **Qué depende de la descripción.** En el ejemplo de hipercarga doble sobre la red E6, [core-check](https://github.com/Eianex/4d-strings/blob/72f6785f/agents/opus-5.5-high/reports/core-check.md) encuentra el mismo espectro con vacíos derechos −1/6, 0 y −1/12. El reparto derecho en 1/72 y 1/144 selecciona una escritura. Las interacciones siguen sin comparar. En la izquierda hay una prueba distinta. [Las transiciones de un sexto generan las de un tercio](notes/astra-spin-towers.md) y el resto de las cargas antes de proyectar. Separar las polarizaciones deja cero torres internas de paso entero en cuatro dimensiones. Exigir que nunca aparezcan restas entre torres completas sería una hipótesis nueva.
 
+### Dónde interviene el tres en las cargas
+
+En la versión con una supercarga de cada tipo, una operación con dos primos en el giro derecho y una izquierda que solo recibe fases, [la revisión por parejas](notes/astra-chiral-pairs.md) deja tres giros candidatos. En los tres, la parte de orden tres es necesaria en cada contribución que distinga las manos de los fermiones. Puede intervenir en el filtro temporal. Esta prueba usa la helicidad en 4D y no deriva la elección inicial de dos primos. Tampoco identifica el giro con una energía de vacío de −1/6.
+
 ## 4. Qué puede cambiar en el 24
 
 En la permutación permanecen los 24 bosones. Si multiplicamos la magnitud del vacío de cada sector por 24, el resultado efectivo cambia de 24 a 12 y a 4. Este número mide energía en unidades de un bosón periódico. El número de campos originales permanece fijo.

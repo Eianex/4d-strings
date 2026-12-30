@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, segunda sesión): por qué un quark necesita compañeros
+## Lo último (30 de diciembre, tercera sesión): un plano triangular contiene la dirección del leptón
+
+En una de las redes con cuatro planos intercambiables hemos localizado el mismo bloque de cargas que usa M56. Si hacemos girar cíclicamente rojo, verde y azul, hay un plano que permanece quieto. En él hay tres maneras geométricas de añadir un leptón a esos colores.
+
+Las cuatro posiciones forman un tetraedro regular. Mirado desde uno de sus vértices, ese vértice destaca y los otros tres quedan a la misma altura. Al calcular esas alturas en la dirección que elige M56 salen −1/2 para el leptón y +1/6 para cada color. Es la parte de la hipercarga que distingue a quarks y leptones.
+
+[El cálculo exacto](notes/astra-four-bridge.md) también muestra por qué no podemos asignar un color a cada plano. Cambiar al leptón por un color mueve el plano dentro de un bloque. Cambiar el papel del espacio exterior intercambia bloques enteros. Las dos estructuras comparten geometría. Falta construir una cuerda donde la misma operación física determine ambos repartos.
+
+Un control físico limita la identificación directa. La fase de M56 conserva los ocho gluones del color. Al aplicar además el ciclo que permuta los colores solo quedan dos combinaciones de esos ocho. Al girar también tres bloques entre sí, recuperamos ocho combinaciones con las relaciones correctas del color. La intensidad se normaliza de otra manera y queda por construir la cuerda completa.
+
+## 30 de diciembre (segunda sesión): por qué un quark necesita compañeros
 
 El límite de energía de la cuerda deja pocas posibilidades de carga. Al exigir que las contribuciones cuánticas incompatibles con las fuerzas se cancelen, [sale una relación exacta](notes/astra-hidden-families.md). En el caso más sencillo, por cada familia neta de quarks hace falta una de leptones. La cuenta deja libre cuántas hay.
 

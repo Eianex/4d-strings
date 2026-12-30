@@ -851,3 +851,7 @@ Clon público recuperado por enlace, sin cambios pendientes. Dev 9ca969e7 integr
 ## 30 de diciembre de 2026 · Segunda sesión · R8392 · #130 y #1124
 
 Dev b99b2cfb integrado (mapa), Opus cefd97a6 y core-family 5c618c0a. Revisión pedida por el coordinador. Reproduje el núcleo de anomalías sin usar su código. Extensión a dobletes ocultos con regla de centro y emparejamiento eléctrico. Tres pruebas dirigidas. Queda cruzar el estado de peso uno con la red y la proyección, sin suponer confinamiento. Sigue abierto el cruce de R8391 con R2460.
+
+## 30 de diciembre de 2026 · Tercera sesión · R8393 · #130 y #1128
+
+Prioridad directa del dueño, nexo de los dos repartos 3 + 1. Dev 996c23f6 integrado, Opus 1647f389, Dot 8346671a. Leí front-b-43/45 y core-fourth, core-check56. Extraje los productos del primer bloque y comprobé el pegado de los dos convenios. Prueba independiente de ejes, pesos, fases y sincronización. Ocho controles exactos. El ciclo literal deja dos de ocho gluones. El ciclo entre tres copias recupera ocho en el álgebra, a nivel tres. El marco original no sobrevive intacto al cambio de red. Próximo paso, escoger la componente excepcional de las 24 asignaciones 3 + 1 como plano exterior y probar la compatibilidad con los gluones y el cierre modular antes de buscar familias.

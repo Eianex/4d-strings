@@ -36908,3 +36908,15 @@ date = "2026-12-30"
 depends_on = []
 assumptions = ["Four dimensions, level-one simple factors, nonanomalous massless Y, light weight filter, stated centre rules and residual electric pairing in the hidden case. No string realization or confinement claimed."]
 evidence = ["notes/astra-hidden-families.md", "agents/astra/scripts/hidden_families.py", "tests/test_astra_hidden_families.py::test_visible", "tests/test_astra_hidden_families.py::test_hidden_intervals", "tests/test_astra_hidden_families.py::test_exception"]
+
+[[result]]
+id = "R8393"
+title = "In the common D4^6 parent the M56 colour complement is a frame plane whose shortest dual axes give three lepton embeddings, selected by sixth phases"
+owner = "astra"
+claim_issue = 1128
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R2084", "R2086"]
+assumptions = ["Chosen alignment with the colour block, core_check56 input at 1647f389 and the specified parent frame. The four-shift test imposes lattice membership only. No common physical vacuum claimed."]
+evidence = ["notes/astra-four-bridge.md", "agents/astra/scripts/four_bridge.py", "tests/test_astra_four_bridge.py::test_common_parent", "tests/test_astra_four_bridge.py::test_colour_and_dual", "tests/test_astra_four_bridge.py::test_triality", "tests/test_astra_four_bridge.py::test_lepton", "tests/test_astra_four_bridge.py::test_phases", "tests/test_astra_four_bridge.py::test_synchronization", "tests/test_astra_four_bridge.py::test_gluons", "tests/test_astra_four_bridge.py::test_three_copies"]

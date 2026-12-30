@@ -60,6 +60,12 @@ A energía 1/3 los ciclos aportan cuatro modos individuales y tres combinaciones
 
 En la versión con una supercarga de cada tipo, una operación con dos primos en el giro derecho y una izquierda que solo recibe fases, [la revisión por parejas](notes/astra-chiral-pairs.md) deja tres giros candidatos. En los tres, la parte de orden tres es necesaria en cada contribución que distinga las manos de los fermiones. Puede intervenir en el filtro temporal. Esta prueba usa la helicidad en 4D y no deriva la elección inicial de dos primos. Tampoco identifica el giro con una energía de vacío de −1/6.
 
+### El plano que distingue al leptón
+
+El [puente de los cuatro planos con M56](notes/astra-four-bridge.md) se puede construir en una red madre común. Un ciclo de los tres colores fija un plano triangular. Sus tres ejes mínimos duales dan tres posibilidades de cuarto color. Las fases 1/6 y 1/3 se suman en la raíz de fase 1/2 que conecta quark y leptón. Es una composición de cargas. Para que explique el tercer paso hay que justificar en un mismo vacío la elección del plano exterior y la conservación del color al proyectar. Por ahora son decisiones independientes.
+
+Un control físico limita la identificación directa. La fase de M56 conserva los ocho gluones del color. Al aplicar además el ciclo que permuta los colores solo quedan dos combinaciones de esos ocho. Al girar también tres bloques entre sí, recuperamos ocho combinaciones con las relaciones correctas del color. La intensidad se normaliza de otra manera y queda por construir la cuerda completa.
+
 ## 4. Qué puede cambiar en el 24
 
 En la permutación permanecen los 24 bosones. Si multiplicamos la magnitud del vacío de cada sector por 24, el resultado efectivo cambia de 24 a 12 y a 4. Este número mide energía en unidades de un bosón periódico. El número de campos originales permanece fijo.

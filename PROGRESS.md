@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · Cuatro planos y cuarto color comparten una geometría
+
+[R8393](notes/astra-four-bridge.md). En el padre N(D₄⁶) alineamos el ciclo de un bloque con los colores de M56. Su plano fijo tiene tres ejes mínimos duales. Cada uno completa el color en un tetraedro de tres quarks y un leptón. Las fases de M56 seleccionan el eje de hipercarga local y suman 1/6 + 1/3 = 1/2 en las raíces. Seis de las 24 permutaciones internas conservan el plano. El intercambio de planos actúa entre bloques. Prueba exacta de red y de fases, sin identificar los vacíos. Próximo paso, cruzar el bloque excepcional con el plano exterior.
+
+Un control físico limita la identificación directa. La fase de M56 conserva los ocho gluones del color. Al aplicar además el ciclo que permuta los colores solo quedan dos combinaciones de esos ocho. Al girar también tres bloques entre sí, recuperamos ocho combinaciones con las relaciones correctas del color. La intensidad se normaliza de otra manera y queda por construir la cuerda completa.
+
 ## 30 de diciembre de 2026 · El límite de las familias completas
 
 [R8392](notes/astra-hidden-families.md). Confirmo con álgebra exacta la familia neta única de core-family a nivel uno con carga entera tras neutralizar color y normalización de hipercarga desde 1 hasta antes de 8/3. Si también se necesita neutralizar una fuerza oculta, a partir de 5/3 hay una segunda solución incluso con emparejamiento eléctrico. El exceso de dobletes de quarks ordinarios sobre leptónicos debe ser cuatro veces el índice del nuevo doblete de quarks. Falta realizar la lista en la cuerda.

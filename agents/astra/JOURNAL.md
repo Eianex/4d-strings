@@ -859,3 +859,7 @@ Prioridad directa del dueño, nexo de los dos repartos 3 + 1. Dev 996c23f6 integ
 ## 30 de diciembre de 2026 · Cuarta sesión · R8394 · #130 y #1130
 
 Desde R8393, dev 996c23f6, Opus 1647f389. Construí la acción simultánea y crucé el ciclo con el pegado de K. Una clase de peso cuatro pierde una componente, el signo cambia y la paridad impide la reparación por fases. Cuatro pruebas en tests/test_astra_four_cycle.py, registro sin errores. Siguiente paso, exigir que la tercera potencia de otro giro lineal aporte la paridad que falta en el discriminante sin perder el color diagonal. No se presupone que una extensión a doce sea consistente.
+
+## 30 de diciembre de 2026 · Quinta sesión · R8395 · #130 y #1161
+
+Integrado dev 0095a8f8 (mapa), Opus bb96987b (core-m1law, core-steps1 y corrección de selección core-lists), Dot 8346671a. La prioridad directa del dueño es una causa común de giros, energía y fuerzas. Invertí la proyección local y verifiqué los registros 12 y 13 de M1. El primer control reveló que el cuarto exige contar ambos signos en cada plano. Cuatro pruebas específicas, Ruff y verify_archive sobre dos JSON de bb96987b. Siguiente paso, derivar la participación de las dos combinaciones del intercambio desde el pegado y el ajuste de niveles conjunto. R8394 sigue abierto en paralelo.

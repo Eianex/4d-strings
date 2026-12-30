@@ -89,3 +89,7 @@ El primer resultado conjunto debe identificar un estado por su origen, energía,
 ## Prueba común de los dos repartos 3 + 1
 
 [R8394](notes/astra-four-cycle.md) construye una sola operación en la red madre. Entre cuatro planos marcados distingue uno y en un cuarteto elegido separa el leptón de los tres colores. La prueba física exige conservar el orden seis al reservar ese plano para el espacio. Con la unión estudiada pasa a doce y toda reparación por fases que mantiene el color restaura el cuarteto. Buscar una compensación del signo en los grados internos antes de contar familias. Cuatro dimensiones se eligieron al construir la unión.
+
+## Camino inverso desde una carga
+
+[R8395](notes/astra-thirds-lock.md) parte de dos copias intercambiadas de una fuerza. Si la suma de giros es entera, al menos un plano queda quieto y cada plano girado aporta un doblete del mismo origen con balance total distinto de cero entre cargas opuestas, se giran tres planos. Exigir que participen las combinaciones simétrica y antisimétrica fija los giros absolutos 1/6, 1/6, 1/3. El vacío derecho vale −1/6. M1 realiza el mecanismo en la primera proyección y la segunda conserva un doblete. Pendiente justificar esas condiciones y el tamaño de las direcciones libres.

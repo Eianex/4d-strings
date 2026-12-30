@@ -1,0 +1,56 @@
+1. N | tr c^3 | charges of a family = their opposites? (with Y)
+   1 | zero | yes: no hand
+   2 | zero | no: it has a hand
+   3 | not zero | no: it has a hand
+   4 | not zero | no: it has a hand
+   5 | not zero | no: it has a hand
+   6 | not zero | no: it has a hand
+2. D = 8. One net quark doublet, A extra net N-plets without weak force; colour and weak only
+   N = 2: every sum is identically zero: nothing forbids it, no hand either
+   N = 3: [{A: -2*(k2 - 6)/k2, k3: 1}]
+   N = 4: [{A: -2*(k2 - 6)/k2, k3: 1}]
+   N = 5: []
+   N = 6: []
+   with A = -2 (colour without net hand):
+   N = 3: S_3 = 0 and S_5 = tr c^3 tr w^2 / 12: excluded at every level
+   N = 4: S_3 = 0 and S_5 = tr c^3 tr w^2 / 12: excluded at every level
+   N = 5: S_3 = 0 and S_5 = tr c^3 tr w^2 / 12: excluded at every level
+   N = 6: S_3 = 0 and S_5 = tr c^3 tr w^2 / 12: excluded at every level
+   the sum colour^2 weak^2 Y, for every N: coefficient in S_5 of one doublet of hypercharge y
+   = y tr c^2 tr w^2 / 4, so 12 y = k3 Yw + k2 Yc; a whole family has Yw = Yc = 0 and is excluded
+   quarks alone, no leptons: levels that D = 8 asks for (Y of the quark = y / 2N)
+   N = 2: [{k2: 1, k3: 6, kY: 3/2}]
+          with baryon number: [{k2: 1, k3: 6, kY: 8}]
+   N = 3: no solution
+          with baryon number: no solution
+   N = 4: no solution
+          with baryon number: no solution
+   N = 5: no solution
+          with baryon number: no solution
+3. N | Y of the doublet | u, d | baryon charges | fermion? | doublets per family | R for u, d, s
+   1 | 1/2 | 1, 0 | 0 .. 1 | yes | 2 | 1
+   2 | 1/4 | 3/4, -1/4 | -1/2 .. 3/2 | no | 3 | 11/8
+   3 | 1/6 | 2/3, -1/3 | -1 .. 2 | yes | 4 | 2
+   4 | 1/8 | 5/8, -3/8 | -3/2 .. 5/2 | no | 5 | 43/16
+   5 | 1/10 | 3/5, -2/5 | -2 .. 3 | yes | 6 | 17/5
+   6 | 1/12 | 7/12, -5/12 | -5/2 .. 7/2 | no | 7 | 33/8
+   7 | 1/14 | 4/7, -3/7 | -3 .. 4 | yes | 8 | 34/7
+4. N | cost of Q, u, d with k_Y = 5/3 | least k_Y that lets every member in
+   1 | 2/5, 3/5, 0 | 1 (the electron)
+   2 | 43/80, 47/80, 23/80 | 1 (the electron)
+   3 | 3/5, 3/5, 2/5 | 1 (the electron)
+   4 | 203/320, 39/64, 147/320 | 1 (the electron)
+   5 | 82/125, 77/125, 62/125 | 1 (the electron)
+   7 | 167/245, 153/245, 132/245 | 1 (the electron)
+   9 | 94/135, 17/27, 76/135 | 1 (the electron)
+   21 | 178/245, 157/245, 30/49 | 1 (the electron)
+   room of 22: k (N^2 - 1)/(k + N) + 3k/(k + 2) + 1 <= 22, equal levels k; largest N:
+   k = 1: 21
+   k = 2: 11
+   k = 3: 8
+   k = 4: 7
+   k = 6: 6
+   k = 10: 5
+   k = 100: 4
+5. whole family in one spinor of SO(2N + 4): [3]
+   two colours antisymmetrised = one anticolour: [3]

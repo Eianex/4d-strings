@@ -1,0 +1,90 @@
+== hand
+g^1: hand trace of the three planes, sum e(k a) - c.c. = +1.732051 i ; product of 2 sin = -1.732051
+g^2: hand trace of the three planes, sum e(k a) - c.c. = +5.196152 i ; product of 2 sin = -5.196152
+g^3: hand trace of the three planes, sum e(k a) - c.c. = +0.000000 i ; product of 2 sin = -0.000000
+g^4: hand trace of the three planes, sum e(k a) - c.c. = -5.196152 i ; product of 2 sin = +5.196152
+g^5: hand trace of the three planes, sum e(k a) - c.c. = -1.732051 i ; product of 2 sin = +1.732051
+pairs (class, inserted power) by the order of what they generate: {1: 1, 6: 24, 3: 8, 2: 3} -> net number = [N of g^2] x 3/6 + (24 pairs of order 6)/6; the 3 pairs of order 2 give zero
+k_Y inside SU(4) x SU(2)_R: 2 x [(2/3)^2 / (4/3) + 1^2 / 2] = 1.6666666666666665
+inside SU(5): 2 x (5/6)^2 / (2 - 2/3 - 1/2) = 1.6666666666666665
+inside SU(3) x SU(3)_L x SU(3)_R: SU(3)_L part 2 x (1/2)^2 / (2 - 1/2) = 0.3333333333333333 ; SU(3)_R part, simple roots with Y = 1, 0: 2 x 2/3 = 1.3333333333333333
+== named
+M30 k_Y 3.0 {'forces g2': 142, 'group g2': 'A2+A2+A2+A2+D4+E6', 'colour in': 'A2', 'weak in': 'A2', 'same factor': False, 'Y in factors': [['A2', 'c', 0.0], ['A2', 'w', 0.3333]], 'Y inside': 0.1111, 'net g2': {'Q': 12, 'u': 12, 'd': 12, 'L': 12, 'e': 12}, 'LQ': {}, 'WR': {2: 2, 1: 4, 4: 4, 5: 6}, 'X': {}, 'QL': {1: 1, 4: 2}, 'HL': {3: 1}, 'D': {4: 1, 1: 2}}
+M33 k_Y 1.6667 {'forces g2': 82, 'group g2': 'A1+A1+A1+A1+A1+A1+D3+D3+D4', 'colour in': 'D3', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['D3', 'c', 0.1667]], 'Y inside': 0.1, 'net g2': {'Q': 6, 'u': 6, 'd': 6, 'L': 6, 'e': 6}, 'LQ': {5: 1}, 'WR': {1: 1}, 'X': {}, 'QL': {}, 'HL': {}, 'D': {4: 1, 3: 1}}
+M36 k_Y 1.6667 {'forces g2': 82, 'group g2': 'A2+A2+D3+D3+D4', 'colour in': 'A2', 'weak in': 'D3', 'same factor': False, 'Y in factors': [['A2', 'c', 0.0], ['D3', 'w', 0.0], ['D3', '', 0.5]], 'Y inside': 0.3, 'net g2': {'Q': 3, 'u': 6, 'd': 12, 'L': -3, 'e': 6}, 'LQ': {5: 1}, 'WR': {1: 1}, 'X': {}, 'QL': {}, 'HL': {}, 'D': {5: 1, 2: 1}}
+M37 k_Y 1.6667 {'forces g2': 76, 'group g2': 'A1+A1+A1+A2+A2+D3+D4', 'colour in': 'A2', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A2', '', 0.3333], ['A2', 'c', 0.0]], 'Y inside': 0.2, 'net g2': {'Q': 6, 'u': 9, 'd': 9, 'L': 6, 'e': 9}, 'LQ': {5: 1}, 'WR': {1: 1}, 'X': {}, 'QL': {}, 'HL': {}, 'D': {5: 1, 2: 1}}
+M38 k_Y 1.6667 {'forces g2': 94, 'group g2': 'A1+A1+A1+A2+D3+D4+D4', 'colour in': 'D3', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A1', '', 1.0], ['D3', 'c', 0.6667]], 'Y inside': 1.0, 'net g2': {'Q': 6, 'u': 6, 'd': 6, 'L': 6, 'e': 6}, 'LQ': {3: 1}, 'WR': {3: 1}, 'X': {}, 'QL': {}, 'HL': {5: 2, 4: 2}, 'D': {1: 1, 2: 1}}
+M43 k_Y 1.6667 {'forces g2': 82, 'group g2': 'A2+A2+D3+D3+D4', 'colour in': 'D3', 'weak in': 'A2', 'same factor': False, 'Y in factors': [['A2', 'w', 0.3333], ['D3', 'c', 0.1667]], 'Y inside': 0.3, 'net g2': {'Q': 3, 'u': 0, 'd': 0, 'L': 3, 'e': 0}, 'LQ': {}, 'WR': {}, 'X': {}, 'QL': {}, 'HL': {4: 1, 3: 1}, 'D': {3: 1}}
+M56 k_Y 1.6667 {'forces g2': 82, 'group g2': 'A1+A1+A1+A2+D3+D3+D4', 'colour in': 'D3', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A1', '', 1.0], ['D3', 'c', 0.6667]], 'Y inside': 1.0, 'net g2': {'Q': 6, 'u': 6, 'd': 6, 'L': 6, 'e': 6}, 'LQ': {3: 1}, 'WR': {3: 1}, 'X': {}, 'QL': {}, 'HL': {5: 1, 4: 1}, 'D': {1: 1, 2: 1, 4: 1, 5: 1}}
+daughter 110 k_Y 1.6667 {'forces g2': 82, 'group g2': 'A1+A1+A1+A2+D3+D3+D4', 'colour in': 'D3', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A1', '', 0.25], ['A1', '', 0.25], ['D3', 'c', 0.0417], ['D3', '', 0.5]], 'Y inside': 0.625, 'net g2': {'Q': 6, 'u': 3, 'd': 3, 'L': 6, 'e': 3}, 'LQ': {}, 'WR': {}, 'X': {}, 'QL': {}, 'HL': {2: 2, 1: 1}, 'D': {1: 1, 5: 1}}
+M44 k_Y 1.6667 {'forces g2': 76, 'group g2': 'A1+A1+A1+A2+A2+D3+D4', 'colour in': 'A2', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A2', 'c', 0.0]], 'Y inside': 0.0, 'net g2': {'Q': 6, 'u': 9, 'd': 3, 'L': 12, 'e': 9}, 'LQ': {2: 1}, 'WR': {4: 1}, 'X': {}, 'QL': {}, 'HL': {5: 2, 2: 2}, 'D': {5: 2}}
+M46 k_Y 1.5 {'forces g2': 58, 'group g2': 'A1+A1+A1+A2+A2+A2+D3', 'colour in': 'A2', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A2', 'c', 0.0]], 'Y inside': 0.0, 'net g2': {'Q': 3, 'u': 3, 'd': 3, 'L': 6, 'e': 6}, 'LQ': {}, 'WR': {1: 1}, 'X': {}, 'QL': {1: 1}, 'HL': {}, 'D': {}}
+M47 k_Y 1.5 {'forces g2': 58, 'group g2': 'A1+A1+A1+A2+A2+A2+D3', 'colour in': 'A2', 'weak in': 'A1', 'same factor': False, 'Y in factors': [['A1', 'w', 0.0], ['A2', 'c', 0.0]], 'Y inside': 0.0, 'net g2': {'Q': 3, 'u': 3, 'd': 3, 'L': 6, 'e': 6}, 'LQ': {}, 'WR': {1: 1}, 'X': {}, 'QL': {1: 1}, 'HL': {}, 'D': {}}
+M54 k_Y 2.3333 {'forces g2': 88, 'group g2': 'A1+A1+A1+A4+A4+A4', 'colour in': 'A4', 'weak in': 'A4', 'same factor': True, 'Y in factors': [['A4', 'cw', 0.0667], ['A4', '', 0.6], ['A4', '', 0.2667]], 'Y inside': 0.4, 'net g2': {'Q': 6, 'u': 9, 'd': 3, 'L': 12, 'e': 3}, 'LQ': {}, 'WR': {5: 1, 2: 1, 1: 3}, 'X': {}, 'QL': {1: 1, 4: 1, 3: 1}, 'HL': {2: 1}, 'D': {5: 1, 2: 1, 1: 1}}
+== twins
+M56 Q u Hu 2 ['S2#270 P2#140 P2#183', 'S2#270 P2#141 P2#182']
+M56 L N Hu 6 ['P2#277 S2#135 P2#183', 'P2#278 S2#135 P2#182', 'S2#232 S3#301 S1#102', 'S2#232 S3#302 S1#100', 'S3#292 S3#289 S0#60', 'S3#299 S3#306 S0#60']
+M56 Q d Hd 0 []
+M56 L e Hd 4 ['P2#275 P2#245 S2#212', 'P2#276 P2#244 S2#212', 'S2#213 P2#244 P2#278', 'S2#213 P2#245 P2#277']
+M38 Q u Hu 4 ['P2#301 S2#239 P2#290', 'P2#302 S2#239 P2#289', 'S2#204 P2#209 P2#232', 'S2#204 P2#210 P2#231']
+M38 L N Hu 19 ['P0#14 P0#13 S0#1', 'P0#15 P0#12 S0#1', 'P0#16 P0#13 S0#4', 'P0#17 P0#12 S0#4', 'P2#235 S2#179 P2#232', 'P2#236 S2#179 P2#231', 'S1#38 S2#175 S3#331', 'S1#39 S2#177 S3#331', 'S2#195 S1#60 S3#331', 'S2#195 S3#327 S1#76', 'S2#249 S1#45 S3#331', 'S2#254 P2#255 P2#290']
+M38 Q d Hd 3 ['P2#299 P2#260 S2#249', 'P2#300 P2#259 S2#249', 'S2#203 S1#62 S3#328']
+M38 L e Hd 6 ['P2#233 P2#206 S2#195', 'P2#234 P2#205 S2#195', 'S1#56 S2#237 S3#328', 'S2#196 P2#205 P2#236', 'S2#196 P2#206 P2#235', 'S3#329 S2#237 S1#57']
+== tally (stored strings)
+===== scan.json 561 readings, 482 strings | rule N = 2 a + b + T, N(g^2) = 3 (a + b) exact in 561
+--- nothing below zero : 53 readings, 9 strings
+   SU(5): 9 readings, 2 strings | Y wholly in the simple factors of g^2: 3 | net Q of g^2 {6: 9} | six of Q, u and e: 9 | heavy ups {2: 9}
+   fourth colour: 13 readings, 4 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 13} | six of Q, u and e: 8 | heavy ups {0: 12, 1: 1}
+   flipped SU(5): 13 readings, 3 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 13} | six of Q, u and e: 0 | heavy ups {0: 8, 1: 5}
+   none: 18 readings, 5 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 18} | six of Q, u and e: 2 | heavy ups {0: 1, 1: 17}
+   net Q of g^2, readings: {6: 53} ; strings: {6: 9} ; (kept twice, once, other classes): [((1, 1, 0), 44), ((0, 2, 1), 9)]
+   share of Y inside, below 1: [(0.6154, 5), (0.3928, 3), (0.7177, 2), (0.6071, 2), (0.5474, 2)] ; phases of X, in sixths: {'3': 9} ; fourth colour: {'1': 6, '5': 15, '3': 13, '2': 20}
+   lattices (readings: SU(5) / fourth colour / flipped / none): {'A11 D7 E6-A11': '0/2/0/2', 'A11 D7 E6-E6': '0/0/0/6', 'D8^3-D8': '0/11/0/10', 'E6^4-E6': '9/0/13/0'}
+--- k_Y = 5/3 : 508 readings, 473 strings
+   SU(5): 227 readings, 227 strings | Y wholly in the simple factors of g^2: 227 | net Q of g^2 {6: 227} | six of Q, u and e: 227 | heavy ups {0: 28, 2: 199}
+   fourth colour: 24 readings, 20 strings | Y wholly in the simple factors of g^2: 24 | net Q of g^2 {6: 24} | six of Q, u and e: 24 | heavy ups {0: 24}
+   flipped SU(5): 30 readings, 23 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 27, 9: 3} | six of Q, u and e: 25 | heavy ups {0: 15, 1: 15}
+   none: 227 readings, 213 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {0: 5, 3: 115, 6: 94, 9: 13} | six of Q, u and e: 31 | heavy ups {0: 130, 1: 66, 2: 31}
+   net Q of g^2, readings: {0: 5, 3: 115, 6: 372, 9: 16} ; strings: {0: 5, 3: 107, 6: 348, 9: 14} ; (kept twice, once, other classes): [((1, 1, 0), 372), ((1, 0, 1), 114), ((0, 3, 0), 16), ((0, 0, 3), 5), ((2, -1, 0), 1)]
+   share of Y inside, below 1: [(0.2, 70), (0.4, 15), (0.15, 15), (0.0, 13), (0.375, 12)] ; phases of X, in sixths: {'3': 227} ; fourth colour: {'5': 262, '2': 224, '3': 24, '1': 6, '4': 1}
+   lattices (readings: SU(5) / fourth colour / flipped / none): {'A11 D7 E6-A11': '95/0/3/5', 'A11 D7 E6-D7': '62/0/7/1', 'A11 D7 E6-E6': '2/0/0/7', 'A12^2-A12': '0/0/0/1', 'A15 D9-A15': '1/0/0/0', 'A15 D9-D9': '8/0/1/1', 'A17 E7-A17': '0/0/0/1', 'A6^4-A6': '0/0/0/28', 'A7^2 D5^2-A7': '5/0/5/56', 'A7^2 D5^2-D5': '1/0/3/53', 'A8^3-A8': '0/0/0/17', 'A9^2 D6-A9': '4/24/4/23', 'A9^2 D6-D6': '0/0/0/8', 'D10 E7^2-D10': '4/0/0/0', 'D10 E7^2-E7': '1/0/0/0', 'D12^2-D12': '3/0/0/0', 'D16 E8-D16': '1/0/0/0', 'D6^4-D6': '2/0/7/18', 'D8^3-D8': '9/0/0/8', 'E6^4-E6': '29/0/0/0'}
+--- k_Y = 5/3, one heavy up : 81 readings, 70 strings
+   flipped SU(5): 15 readings, 8 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 15} | six of Q, u and e: 14 | heavy ups {1: 15}
+   none: 66 readings, 62 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {3: 20, 6: 36, 9: 10} | six of Q, u and e: 2 | heavy ups {1: 66}
+   net Q of g^2, readings: {3: 20, 6: 51, 9: 10} ; strings: {3: 18, 6: 44, 9: 8} ; (kept twice, once, other classes): [((1, 1, 0), 51), ((1, 0, 1), 20), ((0, 3, 0), 10)]
+   share of Y inside, below 1: [(0.2, 15), (0.54, 8), (0.0, 7), (0.3, 7), (0.25, 6)] ; phases of X, in sixths: {} ; fourth colour: {'5': 19, '2': 10}
+   lattices (readings: SU(5) / fourth colour / flipped / none): {'A11 D7 E6-A11': '0/0/0/1', 'A11 D7 E6-D7': '0/0/1/0', 'A11 D7 E6-E6': '0/0/0/2', 'A12^2-A12': '0/0/0/1', 'A17 E7-A17': '0/0/0/1', 'A6^4-A6': '0/0/0/2', 'A7^2 D5^2-A7': '0/0/4/20', 'A7^2 D5^2-D5': '0/0/2/15', 'A8^3-A8': '0/0/0/8', 'A9^2 D6-A9': '0/0/2/6', 'D6^4-D6': '0/0/6/10'}
+--- k_Y = 5/3, one heavy up, fractions bound : 19 readings, 15 strings
+   flipped SU(5): 8 readings, 4 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {6: 8} | six of Q, u and e: 8 | heavy ups {1: 8}
+   none: 11 readings, 11 strings | Y wholly in the simple factors of g^2: 0 | net Q of g^2 {3: 4, 6: 3, 9: 4} | six of Q, u and e: 0 | heavy ups {1: 11}
+   net Q of g^2, readings: {3: 4, 6: 11, 9: 4} ; strings: {3: 4, 6: 7, 9: 4} ; (kept twice, once, other classes): [((1, 1, 0), 11), ((1, 0, 1), 4), ((0, 3, 0), 4)]
+   share of Y inside, below 1: [(0.54, 8), (0.2, 4), (0.4, 4), (0.04, 1), (0.5, 1)] ; phases of X, in sixths: {} ; fourth colour: {'2': 5, '5': 8}
+   lattices (readings: SU(5) / fourth colour / flipped / none): {'A11 D7 E6-E6': '0/0/0/1', 'A7^2 D5^2-A7': '0/0/4/6', 'A7^2 D5^2-D5': '0/0/0/3', 'A9^2 D6-A9': '0/0/2/0', 'D6^4-D6': '0/0/2/1'}
+k_Y: readings by kind, first values: {1.66667: {'SU(5)': 227, 'none': 227, 'flipped SU(5)': 30, 'fourth colour': 24}}
+== control (readings of least k_Y)
+readings 3444 | rule exact in 3444 | heavy ups with SU(5) in g^2, all readings: {0: 18, 2: 820, 1: 1}
+all 1784 strings; net Q of g^2 {0: 26, 3: 378, 6: 1297, 9: 83}
+   SU(5): 81, with k_Y = 5/3: 36, with one heavy up: 1, least k_Y 1.66667
+   fourth colour: 187, with k_Y = 5/3: 0, with one heavy up: 37, least k_Y 2.0
+   flipped SU(5): 58, with k_Y = 5/3: 0, with one heavy up: 17, least k_Y 1.91667
+   none: 1458, with k_Y = 5/3: 59, with one heavy up: 399, least k_Y 1.66667
+A11 D7 E6-E6 275 strings; net Q of g^2 {0: 14, 3: 93, 6: 161, 9: 7}
+   SU(5): 1, with k_Y = 5/3: 1, with one heavy up: 0, least k_Y 1.66667
+   fourth colour: 94, with k_Y = 5/3: 0, with one heavy up: 16, least k_Y 2.11111
+   flipped SU(5): 5, with k_Y = 5/3: 0, with one heavy up: 1, least k_Y 1.91667
+   none: 175, with k_Y = 5/3: 6, with one heavy up: 108, least k_Y 1.66667
+A7^2 D5^2-A7 1260 strings; net Q of g^2 {0: 9, 3: 247, 6: 937, 9: 67}
+   SU(5): 12, with k_Y = 5/3: 1, with one heavy up: 1, least k_Y 1.66667
+   fourth colour: 38, with k_Y = 5/3: 0, with one heavy up: 16, least k_Y 2.0
+   flipped SU(5): 19, with k_Y = 5/3: 0, with one heavy up: 6, least k_Y 1.91667
+   none: 1191, with k_Y = 5/3: 48, with one heavy up: 254, least k_Y 1.66667
+D8^3-D8 123 strings; net Q of g^2 {3: 13, 6: 107, 9: 3}
+   SU(5): 9, with k_Y = 5/3: 8, with one heavy up: 0, least k_Y 1.66667
+   fourth colour: 53, with k_Y = 5/3: 0, with one heavy up: 5, least k_Y 2.66667
+   flipped SU(5): 1, with k_Y = 5/3: 0, with one heavy up: 0, least k_Y 5.66667
+   none: 60, with k_Y = 5/3: 5, with one heavy up: 37, least k_Y 1.66667
+E6^4-E6 126 strings; net Q of g^2 {0: 3, 3: 25, 6: 92, 9: 6}
+   SU(5): 59, with k_Y = 5/3: 26, with one heavy up: 0, least k_Y 1.66667
+   fourth colour: 2, with k_Y = 5/3: 0, with one heavy up: 0, least k_Y 2.66667
+   flipped SU(5): 33, with k_Y = 5/3: 0, with one heavy up: 10, least k_Y 2.16667
+   none: 32, with k_Y = 5/3: 0, with one heavy up: 0, least k_Y 2.29167

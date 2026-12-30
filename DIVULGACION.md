@@ -1,6 +1,127 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimocuarta entrada): la frase de la ley tenía un agujero, y una misma regla da el 4 y las cargas
+## Lo último (30 de diciembre, decimoquinta entrada): M1 se pone la primera, con una pata coja, y la ley se queda en dos palabras
+
+**En una frase.** Nuestra cuerda M1 ha pasado una revisión hecha para tumbarla y va por delante de M56, aunque su equilibrio aún no está cerrado. Y de todo lo que la ley daba por supuesto, solo dos palabras no se ven ni se deducen: «cerrada» y «poco».
+
+### 1. Qué es un equilibrio de 38 valores
+
+Una cuerda tiene muchos campos, como el Higgs. Cada uno puede estar apagado o encendido, y encendido tiene un valor. M1 tenía 37 encendidos.
+
+Los campos se empujan unos a otros. Si queda un empujón sin compensar, los valores se mueven y ese mundo no dura. Así que hay que pedir que **cada empujón tenga otro enfrente**.
+
+Un empujón es un producto de valores. Por ejemplo:
+
+> 0,3 × 0,2 = 0,06 hacia un lado; 0,1 × 0,6 = 0,06 hacia el otro. Total: 0,06 − 0,06 = **0**.
+
+Los hay cortos y largos. Imagina que todos los valores fueran 1/3:
+
+| valores que se multiplican | la cuenta | tamaño |
+|---|---|---|
+| 2 | 1/3 × 1/3 | 1/9 |
+| 3 | 1/9 × 1/3 | 1/27 |
+| 4 | 1/27 × 1/3 | 1/81 |
+
+Un valor más, tres veces menos. *Sigue tú:* con 5 sale 1/243. Por eso se empieza por los cortos y luego se añaden los largos. En M1 los valores no son tan pequeños, y los largos pesan más de lo que nos gustaría.
+
+### 2. La pata coja
+
+Con los empujones cortos, M1 está en equilibrio, y ahí los números son los de verdad, sin sorteos. Lo han visto dos programas. Al añadir productos de seis campos pasó algo que vale la pena ver con números inventados:
+
+1. Una ecuación dice que dos empujones son iguales: **P = Q**.
+2. Otra ecuación, más larga, dice: 2 × P + 5 × Q = 0. Parece que hay dos empujones que se pueden compensar.
+3. Pero si Q es igual a P, lo que queda es 2 × P + 5 × P = **7 × P**. Era uno solo, disfrazado.
+4. 7 × P = 0 obliga a que P valga 0. Y P es un producto de campos encendidos: no vale 0.
+
+En M1 eran cinco empujones disfrazados de cinco cosas distintas, y los cinco eran el mismo. *Esto es exacto. Solo se salvaría si los números de delante sumaran cero, y no los conocemos.*
+
+El arreglo es encender un campo más, muy poco, para que empuje al revés: 37 + 1 = **38 valores**. Con él hay equilibrio contando productos de hasta siete campos. *Lo hemos comprobado con tres juegos de números sorteados.* Con ocho no hemos encontrado solución. **No quiere decir que no exista: queda abierto.**
+
+### 3. Por qué M1 va delante, y cuánto
+
+| | M1 | M56 |
+|---|---|---|
+| ¿solo nuestras 12 fuerzas? | sí, justas | hay más, aunque no tocan la materia |
+| ¿cargas enteras? | sí | no todas |
+| ¿todas las familias con masa? | sí, si 249 productos sin calcular no son casi todos cero | sí |
+| ¿se juntan las tres fuerzas? (se admite 0,5) | falla por unas 2 | falla por unas 4 |
+| ¿acierta algún número medido? | **no** | **no** |
+
+M1 es la primera candidata y M56 la segunda. **Es provisional.** A M1 le buscamos un buen punto entre 7950 casos, y a M56 no le hemos dado esa oportunidad. Otra cuenta está calculando los números que faltan.
+
+También nos corregimos. Dijimos que en M1 la escalera de masas, uno pesadísimo y dos ligeros, «salía sola». No: habíamos contado un valor que el propio ajuste del Higgs borra. Y el segundo quark salía entre 0,012 y 0,57 veces el top porque mezclábamos dos Higgs distintos. Con uno sale de 0,011 a 0,030; con el otro, de 0,13 a 0,51. Se mide 0,003. *Fallan los dos.*
+
+### 4. La ley, en dos palabras
+
+La frase sigue igual:
+
+**Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.**
+
+En la entrada anterior llevaba al lado una lista de cosas supuestas. Hemos preguntado a cada una: ¿te vemos, o sales de otra?
+
+| condición | ¿medida? | cómo lo sabemos |
+|---|---|---|
+| el mundo es plano | **sí** | no se ve que se curve en todo el universo visible |
+| es igual en todas partes | **sí** | las mismas leyes en cualquier sitio |
+| las fuerzas no cambian con el tiempo | **sí** | si cambian, es menos de dos partes en un trillón cada año |
+| dura | **sí**, lo bastante | aquí estamos; no hace falta que sea para siempre |
+| lo escondido tiene energías separadas, como peldaños | no, se deduce de «poco» | sección 5 |
+| la cuerda interactúa **poco** | no del todo | nuestras fuerzas son flojas; dentro de lo escondido no lo sabemos |
+| la cuerda es **cerrada** | no | no conocemos ninguna medida que lo decida |
+
+Las dos últimas son las que ponemos nosotros.
+
+### 5. Por qué los peldaños salen de «poco»
+
+En una cuerda cerrada, cada peldaño de lo escondido da una copia pesada del gluon, el portador del color. Dos gluones que chocan con energía de sobra pueden fabricar cualquiera de ellas en parejas. Cada tipo de copia suma lo mismo:
+
+> 1 copia: una parte. 2 copias: 1 + 1 = 2 partes. 3 copias: 2 + 1 = 3 partes.
+
+Si no hubiera peldaños sino una rampa continua, las copias serían infinitas, y la suma también. Eso es lo contrario de interactuar poco. *Es un argumento a mano. Lo hemos atacado a propósito y aguanta con tres condiciones: que nuestro espacio y lo escondido no se mezclen, que haya una fuerza que llegue lejos y que la primera corrección no sea infinita. Nadie de fuera lo ha revisado.*
+
+**Lo que esto no hace.** No dice por qué hay cuatro dimensiones. Y seguimos sin una cuerda en la que se demuestre que el mundo dura.
+
+### 6. ¿Se puede contar la ley con M1?
+
+Sí, y las tres sumas son las mismas: 24 + 2 = 26, 8 + 2 = 10 y 8 − 6 + 2 = 4. Hay dos diferencias con M56.
+
+*Una.* M56 usa una sola operación y M1 usa dos. Pero en M1 basta la primera para girar las seis direcciones que desaparecen.
+
+*Otra.* El lado de la cuerda que lleva las cargas tiene 24 direcciones. En M56 están todas quietas. En M1, 4 se intercambian. Una quieta cuesta −1/24 y una intercambiada devuelve +1/48:
+
+1. quietas: 20 × (−1/24) = −20/24;
+2. intercambiadas: 4 × 1/48 = 4/48 = 2/24;
+3. total: −20/24 + 2/24 = −18/24 = **−3/4**. En M56 sale −1.
+
+Ese intercambio tiene su gracia: en M1 el color y la fuerza débil nacen iguales, y un tercio de vuelta los hace distintos. **Pero ninguna de las dos explica el 4.** En ambas elegimos nosotros las seis direcciones que se giran.
+
+### 7. Una idea bonita que no funciona
+
+La ley tiene pasos: sin giro, media vuelta, un tercio y un sexto. ¿Y si el paso donde nace una partícula dijera cuánto pesa?
+
+En M1 hay dos quarks que nacen pagando el mismo 1/6. Uno es ligero. El otro pesa trescientos mil billones de veces más que un protón. Los separa una carga oculta, no el paso. *Es exacto, y cierra la idea.*
+
+Queda un premio pequeño. Para tener masa directa, un quark up tiene que juntarse con otro quark y con el Higgs, y los tres giros tienen que sumar vueltas enteras. De los tres up de M1 solo uno lo consigue. **Por eso cabe como mucho un up muy pesado**, y en la naturaleza hay uno, el top. Que quepa uno no dice cuánto pesan los otros dos.
+
+### 8. Qué experimento tumbaría la ley
+
+Imagina una dirección escondida y enrollada. Una onda tiene que caber en ella un número entero de veces, así que cada partícula tendría copias pesadas:
+
+> 1 onda: masa m. 2 ondas: 2 × m. 3 ondas: 3 × m. *La cuarta ya la sabes.*
+
+En una cuerda cerrada que interactúa poco, la gravedad y las demás fuerzas viven en el mismo sitio. Si el gravitón tiene una copia de masa m, **el gluon y el fotón tienen la suya, con la misma masa a primer orden**. Las correcciones la mueven un poco: entre un 13 y un 22 % en un ejemplo sencillo.
+
+Los aceleradores no han visto copias del gluon hasta miles de veces la masa del protón. Luego una dirección así tiene que ser diminuta, menor que 10⁻¹⁹ metros. Pero hay laboratorios que miran si *solo la gravedad* nota una dirección mucho mayor, de milésimas o centésimas de milímetro. Si hay una dirección circular así, su radio mide menos de 30 milésimas de milímetro. La frase completa es esta:
+
+> Si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras (milésimas de milímetro), ni siquiera una que solo note la gravedad. **Encontrarla tumbaría la ley. No encontrarla no confirma nada.**
+
+Tumbaría las dos palabras *juntas*, «cerrada» y «poco». Hay cuerdas cerradas que interactúan mucho y sí tienen una dirección solo para la gravedad, así que no sabríamos cuál de las dos falla. Y la idea no es nuestra: la escribió Ignatios Antoniadis hace más de veinte años (hep-ph/0512182, hep-th/0102202), y Montero, Vafa y Valenzuela llegan a ella desde el otro lado (arXiv:2205.12293).
+
+*Que no la encuentren no nos da la razón: sin cuerdas diríamos lo mismo. Y ninguna prueba que se pueda hacer hoy toca el camino de 26 a 10 y a 4. Este argumento lo hemos atacado nosotros mismos; nadie de fuera lo ha revisado.*
+
+**Qué viene.** Tres cuentas en marcha: si M1 tiene un equilibrio de verdad, si en nuestras listas hay una cuerda que junte mejor las fuerzas, y si la palabra «poco» se puede deducir de algo que se vea. Las secciones 5 y 8 descansan en ella.
+
+## 30 de diciembre (decimocuarta entrada): la frase de la ley tenía un agujero, y una misma regla da el 4 y las cargas
 
 **En una frase.** Nuestra frase de la ley dejaba escapar un mundo de ocho dimensiones. La hemos corregido, y al hacerlo hemos visto que la regla que da el 4 es la misma que fija la carga del quark.
 
@@ -75,6 +196,7 @@ No. Que el quark zurdo siente la fuerza débil lo hemos medido aquí, en cuatro 
 Es una deducción **si aceptas las hipótesis**, y conviene verlas:
 
 - *Ponemos nosotros:* un mundo plano, igual en todas partes y sin bordes; una cuerda que interactúa poco; que los quarks y las fuerzas sean vibraciones de esa cuerda cerrada; y un interior con energías separadas, como peldaños.
+  *Corregido en la decimoquinta entrada: de esta lista solo «cerrada» y «poco» las ponemos nosotros; el resto se ve o se deduce.*
 - *Vemos en nuestro mundo:* tantos quarks zurdos como antiquarks zurdos; que solo ellos llevan color con mano; y que la fuerza débil tiene dos caras, up y down.
 - *Manera de leerla:* antes de que actúe el Higgs, y sin contar parejas que sean espejo una de otra.
 
@@ -137,7 +259,7 @@ Con la misma regla para las dos, M1 mejora mucho. Encendiendo un campo más enco
 | el segundo | 3 | 1/3 × 1/3 × 1/3 | 1/27 |
 | el primero | 7 | 1/3, siete veces | 1/2187 |
 
-La escalera sale sola: uno pesadísimo y dos ligeros. *Con los valores de verdad la escalera es más suave, y todavía no acierta.*
+*Corregido en la decimoquinta entrada: en la cuenta sobraba un valor, y la escalera no sale sola. Son 0, 9 y 10 factores o más, y dependen de qué Higgs es el ligero.* La cuenta de entonces daba uno pesadísimo y dos ligeros. *Con los valores de verdad la escalera es más suave, y todavía no acierta.*
 
 | | M1 | M56 |
 |---|---|---|

@@ -1,0 +1,32 @@
+1. identity on the closed example, D = 4, k = 3
+   hermitian norm of the cubic: 4  so |kappa|^2 = 1/2 (central charge 3 of six fermions)
+   S^01: rotated graviton x 1; chi^01 x -2 kappa, norm -2
+   S^02: rotated graviton x 1; chi^02 x -2 kappa, norm -2
+   S^03: rotated graviton x 1; chi^03 x -2 kappa, norm -2
+   S^12: rotated graviton x -; chi^12 x -2 kappa, norm 2
+   S^13: rotated graviton x 1; chi^13 x -2 kappa, norm 2
+   S^23: rotated graviton x 1; chi^23 x -2 kappa, norm 2
+   negative-norm states caught: 3
+2. throat of the 6-brane, D = 8: left fermions in the 120 of SU(16)
+   b = triplets minus antitriplets, all levels 1
+   16 = 3 + 1 x 2 + 11 x 1: quark doublets N = 1, b = 12, b k2 = 12, 12 N k3 = 12
+   16 = 3 + 2 x 2 + 9 x 1: quark doublets N = 2, b = 12, b k2 = 24, 12 N k3 = 24
+   16 = 3 + 3 x 2 + 7 x 1: quark doublets N = 3, b = 12, b k2 = 36, 12 N k3 = 36
+   16 = 3 + 4 x 2 + 5 x 1: quark doublets N = 4, b = 12, b k2 = 48, 12 N k3 = 48
+   16 = 3 + 5 x 2 + 3 x 1: quark doublets N = 5, b = 12, b k2 = 60, 12 N k3 = 60
+   16 = 3 + 6 x 2 + 1 x 1: quark doublets N = 6, b = 12, b k2 = 72, 12 N k3 = 72
+   tr_120 F^5 = 10 tr F^2 tr F^3 exactly: one B field pays all of it
+3. D8-branes on 1-cycles of a two-torus, D = 8: own example, not from a paper
+   charges of the branes add to zero; hypercharge has no mixed term: massless
+   ab: 1 left field(s), sizes 3 x 2, (s, t*), Y = 1/6
+   ac: 1 left field(s), sizes 3 x 1, (s*, t), Y = -2/3
+   ad: 1 left field(s), sizes 3 x 1, (s*, t), Y = 1/3
+   bc: 1 left field(s), sizes 2 x 1, (s, t*), Y = 1/2
+   bd: 2 left field(s), sizes 2 x 1, (s, t*), Y = -1/2
+   cd: 1 left field(s), sizes 1 x 1, (s*, t), Y = 1
+   ten-form anomaly = sum of products X_k Y_(5-k), k = 1..4: True
+   left {'triplets': 2, 'antitriplets': 2} ; antiquarks with weak force: 0; one angle at each crossing: tachyon
+4. dilaton linear in time: a ~ t, strength ~ t^-(D-2) (Hellerman-Swanson 2.41-2.47)
+   D = 4: |d alpha/dt|/alpha = 1.4e-10 per year, 7e+07 times the clock limit
+   D = 8: |d alpha/dt|/alpha = 4.3e-10 per year, 2e+08 times the clock limit
+carriers of a side of 12, 3 (10 - D): {9: 3, 8: 6, 6: 12, 4: 18}

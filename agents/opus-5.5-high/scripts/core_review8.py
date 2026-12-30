@@ -8,11 +8,11 @@ labels, the shortest vector of a class is found in the affine alcove.  Exact.
 from fractions import Fraction as F
 from functools import lru_cache
 from itertools import product
-from math import gcd
 
 EDGES = [(0, 2), (2, 3), (1, 3), (3, 4), (4, 5), (5, 6), (6, 7)]  # Bourbaki E8
 MARKS = (2, 3, 4, 6, 5, 4, 3, 2)
-CARTAN = [[2 if i == j else -1 if (min(i, j), max(i, j)) in EDGES else 0 for j in range(8)] for i in range(8)]
+CARTAN = [[2 if i == j else -int((min(i, j), max(i, j)) in EDGES) for j in range(8)]
+          for i in range(8)]
 
 
 def inverse(m):
@@ -24,12 +24,13 @@ def inverse(m):
         a[c] = [x / a[c][c] for x in a[c]]
         for r in range(n):
             if r != c and a[r][c] != 0:
-                a[r] = [x - a[r][c] * y for x, y in zip(a[r], a[c])]
+                a[r] = [x - a[r][c] * y for x, y in zip(a[r], a[c], strict=True)]
     return [r[n:] for r in a]
 
 
 INV = [[int(x) for x in r] for r in inverse(CARTAN)]
-THETA = [sum(CARTAN[i][j] * MARKS[j] for j in range(8)) for i in range(8)]  # labels of the highest root
+# labels of the highest root
+THETA = [sum(CARTAN[i][j] * MARKS[j] for j in range(8)) for i in range(8)]
 
 
 @lru_cache(None)
@@ -43,7 +44,7 @@ def shortest(lab, n):
                 a = [a[j] - x * CARTAN[i][j] for j in range(8)]
                 break
         else:
-            over = sum(m * x for m, x in zip(MARKS, a)) - n
+            over = sum(m * x for m, x in zip(MARKS, a, strict=True)) - n
             if over <= 0:
                 return sum(a[i] * INV[i][j] * a[j] for i in range(8) for j in range(8))
             a = [a[j] - over * THETA[j] for j in range(8)]
@@ -77,7 +78,7 @@ def right_start(turn, m, k=1):
     th = [F(0)] + [F(k * a, m) for a in turn] + [F(0)] * (3 - len(turn))
     best = []
     for half in (0, 1):
-        e = min(sum((x + t) ** 2 for x, t in zip(r, th))
+        e = min(sum((x + t) ** 2 for x, t in zip(r, th, strict=True))
                 for r in product([F(j) + F(half, 2) for j in range(-3, 3)], repeat=4)
                 if (sum(r) - 1 + half) % 2 == 0)
         best.append(e / 2 - F(1, 2) + torus(turn, m, k))
@@ -94,7 +95,8 @@ def scan(name, turn, m, n):
     tor = [torus(turn, m, k) for k in range(1, n)]
     for i, v in enumerate(vs):
         for w in vs[i:]:
-            low = [-1 + t + F(a + b, 2 * n * n) for t, a, b in zip(tor, table[v], table[w])]
+            low = [-1 + t + F(a + b, 2 * n * n)
+                   for t, a, b in zip(tor, table[v], table[w], strict=True)]
             if (n * (low[0] - e_r)).denominator != 1:
                 continue
             good += 1
@@ -122,19 +124,18 @@ def main():
           [((2,), 3), ((1, 1), 2), ((1, 1, 1), 4), ((1, 2, 2), 4)]})
     print("-- two commuting operations: sign s and half turn h of two planes, D=6 (One removed)")
     # E8 labels: d1 norm 4, v1 root; v2, d2 norm 4; exact search in E8/2E8
-    root = (0, 0, 0, 0, 0, 0, 0, 1)
     vecs = [x for x in product((0, 1), repeat=8) if any(x)]
     q = {x: shortest(x, 2) for x in vecs}
 
     def add(x, y):
-        return tuple((i + j) % 2 for i, j in zip(x, y))
+        return tuple((i + j) % 2 for i, j in zip(x, y, strict=True))
     v1 = next(x for x in vecs if q[x] == 2)
     d1 = next(x for x in vecs if q[x] == 4 and x != v1 and q[add(x, v1)] == 4)
     v2 = next(x for x in vecs if q[x] == 4)
     d2 = next(x for x in vecs if q[x] == 4 and x != v2 and q[add(x, v2)] == 2)
-    for nm, a, b, t in [("s", d1, d2, ()), ("h", v1, v2, (1, 1)), ("sh", add(v1, d1), add(v2, d2), (1, 1))]:
+    cases = [("s", d1, d2, ()), ("h", v1, v2, (1, 1)), ("sh", add(v1, d1), add(v2, d2), (1, 1))]
+    for nm, a, b, t in cases:
         print(nm, "left start", -1 + torus(t, 2, 1) + F(q[a] + q[b], 8))
-    assert root and gcd(2, 3) == 1
 
 
 if __name__ == "__main__":

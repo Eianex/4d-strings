@@ -1,7 +1,40 @@
 $ core_m1scale.py power
 fields on 37 | powers of 60.0 in two allowed products differ by multiples of 3 | the same without 60.0 but any other field: {1}
 least products (eight fields) hold 60.0 {1} times | listed, fields: (products, powers of 60.0) {3: (0, []), 4: (0, []), 5: (0, []), 6: (0, []), 7: (0, []), 8: (4, [1]), 9: (1, [1]), 10: (4, [1])}
-other neutral fields: 91 | keep the rule when they are on too: 28 | 124.0 among them: True | break it: 63
+class of the other 91 neutral fields (60.0 has 1, the other 36 on have 0): {0: 28, 1: 35, 2: 28} | without a single class: 0 | one rule for all of them together, sum of classes = 1 mod 3: True
+   class 1: 0.0 0.3 0.5 1.0 4.0 4.1 6.0 7.0 9.0 16.0 23.1 23.3 24.0 25.0 28.1 44.0 54.0 59.0 67.1 68.0 79.0 80.1 84.0 85.0 87.1 94.1 101.0 110.0 111.1 112.1 113.0 116.0 121.1 121.2 123.1 
+   class 2: 0.1 10.0 17.0 18.0 19.0 23.4 27.1 27.2 31.2 32.0 33.0 35.0 47.0 57.0 61.0 69.2 70.0 76.1 76.2 83.0 92.2 93.0 104.0 107.0 115.2 121.0 129.0 130.0 
+   124.0, 94.1, 79.0, 87.1: [[0], [1], [1], [1]]
+$ core_m1scale.py size 37
+37 values | class 1 fields (60.0 ...) 0 times | none
+37 values | class 1 fields (60.0 ...) 1 times | least fields 8 size 6.7e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
+37 values | class 1 fields (60.0 ...) 2 times | none
+37 values | class 1 fields (60.0 ...) 3 times | none
+37 values | class 1 fields (60.0 ...) 4 times | least fields 25 size 1.9e-09 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
+   W = -3 x (that product): shortest 5.8e-09 -> 2e+09 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['1e-12', '5e-10', '6e-07'] -> ['6e+05 GeV', '2e+08 GeV', '3e+11 GeV']
+37 values | class 1 fields (60.0 ...) 7 times | least fields 45 size 4.8e-14 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
+first power, eight fields, as if F(60.0) = 0 were not asked: W ['2e-04', '8e-04', '2e-03'] -> ['1e+14 GeV', '4e+14 GeV', '8e+14 GeV']
+W needed: {'1e+07 GeV': '2e-11', '1e+09 GeV': '2e-09', '1e+10 GeV': '2e-08', '1e+11 GeV': '2e-07', '1e+13 GeV': '2e-05', '1e+15 GeV': '2e-03'}
+$ core_m1scale.py size 38
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 0 times | none
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 1 times | least fields 8 size 3.0e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 2 times | none
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 3 times | none
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 4 times | least fields 19 size 1.1e-10 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
+   W = -3 x (that product): shortest 3.2e-10 -> 1e+08 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['3e-12', '4e-10', '2e-06'] -> ['1e+06 GeV', '2e+08 GeV', '7e+11 GeV']
+38 values, 124.0 = 0.02 | class 1 fields (60.0 ...) 7 times | least fields 32 size 1.8e-17 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
+first power, eight fields, as if F(60.0) = 0 were not asked: W ['2e-04', '9e-04', '2e-03'] -> ['1e+14 GeV', '4e+14 GeV', '8e+14 GeV']
+W needed: {'1e+07 GeV': '2e-11', '1e+09 GeV': '2e-09', '1e+10 GeV': '2e-08', '1e+11 GeV': '2e-07', '1e+13 GeV': '2e-05', '1e+15 GeV': '2e-03'}
+$ core_m1scale.py size 41
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 0 times | none
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 1 times | least fields 3 size 3.1e-05 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 2 times | none
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 3 times | none
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 4 times | least fields 12 size 3.4e-15 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
+   W = -3 x (that product): shortest 1.0e-14 -> 4e+03 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['2e-12', '9e-10', '4e-07'] -> ['8e+05 GeV', '4e+08 GeV', '2e+11 GeV']
+41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001 | class 1 fields (60.0 ...) 7 times | least fields 21 size 3.8e-25 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
+first power, eight fields, as if F(60.0) = 0 were not asked: W ['2e-04', '8e-04', '2e-03'] -> ['1e+14 GeV', '4e+14 GeV', '7e+14 GeV']
+W needed: {'1e+07 GeV': '2e-11', '1e+09 GeV': '2e-09', '1e+10 GeV': '2e-08', '1e+11 GeV': '2e-07', '1e+13 GeV': '2e-05', '1e+15 GeV': '2e-03'}
 $ core_m1scale.py higgs
 control, all partners at m_S, inputs of 1307.3536: log10 of the largest m_S 10.13 | high_scale_higgs 10.1, 1407.4081 about 10.3
 control, gauginos and higgsinos at 1 TeV, inputs of 1108.6077 (173.2, 0.1184): largest m_S for 126 and 127 GeV: log10 7.98 8.29 | published: 'below a few 1e8', 'about 1e8' for 127
@@ -11,27 +44,6 @@ gauginos and higgsinos at 1e+06 GeV | largest m_S, central, one, two standard er
 gauginos and higgsinos at 1e+07 GeV | largest m_S, central, one, two standard errors: ['1.8e+09', '3.3e+09', '6.1e+09']
 gauginos and higgsinos at 1e+08 GeV | largest m_S, central, one, two standard errors: ['4.7e+09', '9.2e+09', '1.8e+10']
 gauginos and higgsinos at m_S | largest m_S, central, one, two standard errors: ['9.0e+10', '5.3e+11', '5.2e+12']
-$ core_m1scale.py size
-37 values | 60.0 to the power 0 | none
-37 values | 60.0 to the power 1 | least fields 8 size 6.7e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
-37 values | 60.0 to the power 2 | none
-37 values | 60.0 to the power 3 | none
-37 values | 60.0 to the power 4 | least fields 25 size 1.9e-09 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
-   W = -3 x (that product): shortest 5.8e-09 -> 2e+09 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['1e-12', '1e-09', '6e-07'] -> ['6e+05 GeV', '4e+08 GeV', '3e+11 GeV']
-37 values | 60.0 to the power 5 | none
-37 values | 60.0 to the power 6 | none
-37 values | 60.0 to the power 7 | least fields 45 size 4.8e-14 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
-38 values, 124.0 = 0.02 | 60.0 to the power 0 | none
-38 values, 124.0 = 0.02 | 60.0 to the power 1 | least fields 8 size 3.0e-04 | largest product: fields 11 size 7.4e-04 | rules of the other program [True, True] 
-38 values, 124.0 = 0.02 | 60.0 to the power 2 | none
-38 values, 124.0 = 0.02 | 60.0 to the power 3 | none
-38 values, 124.0 = 0.02 | 60.0 to the power 4 | least fields 19 size 1.1e-10 | largest product: fields 30 size 1.6e-08 | rules of the other program [True, True] 2.0^2 3.0^4 23.5^2 27.0^2 48.0^2 52.0^2 59.2^2 60.0^4 61.1^2 80.0^4 115.0^2 118.0^2
-   W = -3 x (that product): shortest 3.2e-10 -> 1e+08 GeV, largest 4.8e-08 -> 2e+10 GeV | with moved values and drawn coefficient, 5, 50, 95 per cent: ['7e-12', '7e-10', '7e-07'] -> ['3e+06 GeV', '3e+08 GeV', '3e+11 GeV']
-38 values, 124.0 = 0.02 | 60.0 to the power 5 | none
-38 values, 124.0 = 0.02 | 60.0 to the power 6 | none
-38 values, 124.0 = 0.02 | 60.0 to the power 7 | least fields 32 size 1.8e-17 | largest product: fields 50 size 1.3e-13 | rules of the other program [True, True] 
-first power, eight fields, as if F(60.0) = 0 were not asked: W ['2e-04', '9e-04', '2e-03'] -> ['1e+14 GeV', '4e+14 GeV', '8e+14 GeV']
-W needed: {'1e+07 GeV': '2e-11', '1e+09 GeV': '2e-09', '1e+10 GeV': '2e-08', '1e+11 GeV': '2e-07', '1e+13 GeV': '2e-05', '1e+15 GeV': '2e-03'}
 $ core_m1scale.py table
 proton, least m_S: gauginos at 3 TeV 1.2e+09 to 4.2e+09 | all partners at m_S 6.7e+13 to 7.4e+14 (older normalisation) 2.6e+14 to 2.9e+15 | times 0.04 for the family change 3e+12 to 1e+14
 m_S 1e+07 gauginos 3e+03 | miss, own masses 2.91 to 3.71, factor 3 2.01 to 2.29 | 1/alpha of the string 24.0 to 24.0 | Higgs at least 121.2 +- 0.6 GeV, -6.8 errors | proton passes in 0 of 4

@@ -1,13 +1,13 @@
 # ruff: noqa: E501, E731, B023
 r"""core-m1scale: is there ONE superpartner scale m_S for everything M1 (551D40AD725A) needs at its 37-value point?  (report core-m1scale.md, R13280 to R13299)
 
-power  : exact integers: in every product of the fields that are on, field 60.0 appears 1, 4, 7 ... times; which other neutral fields keep that rule; check by listing to ten fields
+power  : exact integers: in every product of the fields that are on, field 60.0 appears 1, 4, 7 ... times; the class mod 3 of every other neutral field; check by listing to ten fields
 size   : W at a true equilibrium (first products with four 60.0): least number of fields, largest products, spread over drawn values and coefficients; gravitino mass
 higgs  : Higgs mass that supersymmetry gives against m_S, tan(beta) = 1 (the least), gauginos and higgsinos at m_S or lighter; largest m_S that fits the measured mass; published controls
 table  : m_S | miss of the three forces with the point's own masses | Higgs mass | proton
 Conventions: W and values in units of the string mass MS (canonical fields, so exp(K/2) is inside the coefficients), gravitino = W MS^3 / MP^2;  size law of core-fair1: coefficient 2.5^(n-3) for n fields;
 forces: core_forces1.miss (one loop, levels 10/3, 2, 2);  Higgs: high_scale_higgs (two loops below, one-loop matching) plus the one-loop split equations of 1108.6077 between gauginos and m_S.
-Run: PYTHONPATH=../../../src:. python core_m1scale.py power | size | higgs | table        (each about a minute or less; LABELS = L.pkl of task m1-joint for power and size)
+Run: PYTHONPATH=../../../src:. python core_m1scale.py power | size 37 | size 38 | size 41 | higgs | table        (each about a minute or less; LABELS = L.pkl of task m1-joint for power and size)
 """
 import json
 import sys
@@ -86,10 +86,18 @@ def power():
     first = {r.count(s) for r in t.pure(8)}
     more = {k: (len(p), sorted({r.count(s) for r in p})) for k in range(3, 11) for p in [t.pure(k)]}
     print("least products (eight fields) hold 60.0", first, "times | listed, fields: (products, powers of 60.0)", more)
-    even = [j for j in t.NEU if j not in on]
-    ok = [j for j in even if step([*on, j], s) % 3 == 0]
-    print("other neutral fields:", len(even), "| keep the rule when they are on too:", len(ok), "| 124.0 among them:", t.NAME.index("124.0") in ok, "| break it:", len(even) - len(ok))
-    store(power={"step of the power of 60.0": step(on, s), "products by number of fields": {str(k): v for k, v in more.items()}, "keep the rule": [t.NAME[j] for j in ok]})
+    cl = {}
+    for j in t.NEU:                                                      # class of a field: c with (power of 60.0) + c (power of j) = 1 mod 3 in every product
+        if j not in on:
+            K = kernel(system([*on, j])[0])
+            cl[j] = [c for c in range(3) if all((v[s] + c * v[len(on)]) % 3 == 0 for v in K)]
+    every = [*on, *(j for j in cl if len(cl[j]) == 1)]
+    c = [int(i == s) for i in range(len(on))] + [cl[j][0] for j in every[len(on):]]
+    joint = all(sum(a * b for a, b in zip(c, v, strict=False)) % 3 == 0 for v in kernel(system(every)[0]))
+    names = {k: [t.NAME[j] for j in every[len(on):] if cl[j] == [k]] for k in range(3)}
+    print("class of the other", len(cl), "neutral fields (60.0 has 1, the other 36 on have 0):", {k: len(v) for k, v in names.items()}, "| without a single class:", len(cl) - len(every) + len(on), "| one rule for all of them together, sum of classes = 1 mod 3:", joint)
+    print("   class 1:", " ".join(names[1]), "\n   class 2:", " ".join(names[2]), "\n   124.0, 94.1, 79.0, 87.1:", [cl[t.NAME.index(n)] for n in ("124.0", "94.1", "79.0", "87.1")])
+    store(power={"step of the power of 60.0": step(on, s), "products by number of fields": {str(k): v for k, v in more.items()}, "classes": names, "one rule for all": joint})
 
 
 def least(fields, s, count, cost, rng=None):
@@ -97,29 +105,32 @@ def least(fields, s, count, cost, rng=None):
     rows, rhs = system(fields)
     n = len(fields)
     r = [0] * (n + 8)
-    r[s] = 1
+    for i in np.atleast_1d(s):                                          # s: the class 1 fields
+        r[i] = 1
     A, b = np.array([*rows, r], float), np.array([*rhs, count], float)
     z = milp(np.r_[cost, np.zeros(8)], constraints=LinearConstraint(A, b, b), integrality=np.ones(n + 8), bounds=Bounds(np.r_[np.zeros(n + 5), np.zeros(3)], np.r_[np.full(n, 12), np.full(8, 200)]), options={"time_limit": 20})
     return None if z.x is None else np.rint(z.x[:n]).astype(int)
 
 
-def size():
+def size(which="37"):
     import core_review1_terms as t
     on, v = list(t.ON), abs(t.X)
     s, rng, res = on.index(t.NAME.index("60.0")), np.random.default_rng(5), {}
-    extra = t.NAME.index("124.0")
-    for tag, f, a in (("37 values", on, v), ("38 values, 124.0 = 0.02", [*on, extra], np.r_[v, .02])):
+    new = [t.NAME.index(n) for n in ("124.0", "94.1", "79.0", "87.1")]
+    cases = {"37": ("37 values", on, v, [s]), "38": ("38 values, 124.0 = 0.02", [*on, new[0]], np.r_[v, .02], [s]),
+             "41": ("41 values of core-m1vac: 124.0, 94.1, 79.0, 87.1 = 0.001, 0.005, 0.003, 0.001", [*on, *new], np.r_[v, .001, .005, .003, .001], [s, 38, 39, 40])}
+    for tag, f, a, s in (cases[which],):
         w = lambda e, q=a: float(np.exp(np.sum(e * np.log(q)) + (e.sum() - 3) * np.log(t.SCALE)))
-        for c in (0, 1, 2, 3, 4, 5, 6, 7):
+        for c in (0, 1, 2, 3, 4, 7):
             short, big = least(f, s, c, np.ones(len(f))), least(f, s, c, -np.log(np.clip(a * t.SCALE, None, .98)))
             if short is None:
-                print(tag, "| 60.0 to the power", c, "| none")
+                print(tag, "| class 1 fields (60.0 ...)", c, "times | none")
                 continue
             ids = lambda e: [f[i] for i in np.repeat(np.arange(len(f)), e)]
-            print(tag, "| 60.0 to the power", c, "| least fields", short.sum(), f"size {w(short):.1e}", "| largest product: fields", big.sum(), f"size {w(big):.1e}", "| rules of the other program", [t.right(ids(q)) is not None for q in (short, big)], " ".join(f"{t.NAME[f[i]]}^{k}" for i, k in enumerate(big) if k) if c == 4 else "")
+            print(tag, "| class 1 fields (60.0 ...)", c, "times | least fields", short.sum(), f"size {w(short):.1e}", "| largest product: fields", big.sum(), f"size {w(big):.1e}", "| rules of the other program", [t.right(ids(q)) is not None for q in (short, big)], " ".join(f"{t.NAME[f[i]]}^{k}" for i, k in enumerate(big) if k) if c == 4 else "")
             if c == 4:
                 m = []
-                for _ in range(100):                                    # values moved by up to the 0.36 ... 1.8 of core-review1, coefficient of modulus drawn, 60.0 included
+                for _ in range(60):                                    # values moved by up to the 0.36 ... 1.8 of core-review1, coefficient of modulus drawn, 60.0 included
                     q = a * np.exp(rng.uniform(np.log(.36), np.log(1.8), len(a)))
                     e = least(f, s, 4, -np.log(np.clip(q * t.SCALE, None, .98)))
                     m.append(3 * w(e, q) * abs(complex(*rng.normal(size=2))) / 2**.5)
@@ -131,7 +142,7 @@ def size():
     p = np.percentile(m, [5, 50, 95])
     print("first power, eight fields, as if F(60.0) = 0 were not asked: W", [f"{x:.0e}" for x in p], "->", [f"{x * GEV:.0e} GeV" for x in p])
     print("W needed:", {f"{q:.0e} GeV": f"{q / GEV:.0e}" for q in (1e7, 1e9, 1e10, 1e11, 1e13, 1e15)})
-    store(size=res | {"first power, 5, 50, 95 per cent": p.tolist(), "gravitino GeV for W = 1": GEV})
+    store(**{"size " + which: res | {"first power, 5, 50, 95 per cent": p.tolist(), "gravitino GeV for W = 1": GEV}})
 
 
 # ------------------------------------------------------------------ Higgs

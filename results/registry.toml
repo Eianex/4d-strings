@@ -59495,7 +59495,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11102"]
-assumptions = ["the list of triples NOT run again while integrating; the classes from the stored list run again: same output", "classes by a label; 12 members of each compared by their full spectrum, not all 15862", "one author, one code, unreviewed"]
+assumptions = ["the list of triples and its classes run again while integrating: same output", "classes by a label; 12 members of each compared by their full spectrum, not all 15862", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11700_r11851_stored_data_of_integration_68", "agents/opus-5.5-high/reports/core-triple.md", "agents/opus-5.5-high/scripts/core_triple.py", "agents/opus-5.5-high/data/core_triple.txt", "notes/e6-transposition-331.md"]
 
 [[result]]

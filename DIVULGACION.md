@@ -109,7 +109,7 @@ Para apagar las que sobran se encienden campos. Aquí esos campos se pueden dibu
 2. **Segunda condición: los campos no chocan entre sí.** Hay una flecha de cada clase por cada uno de los tres planos internos. Ir por el plano 1 y luego por el 2 debe dar lo mismo que al revés.
 3. **Las dos a la vez.** Todos los circuitos pasan por z, y z es uno solo: es un cuello de botella. La cuenta obliga a que todas las flechas usen la misma copia de y. La otra se queda vacía.
 
-Y una copia sin campos conserva su fuerza encendida. Es **bariones menos leptones**, +1 en cada quark y −3 en cada leptón. Con ella siguen vivas seis fuerzas más, las que convierten un quark en un leptón. El color pasaría de 3 a **4 colores, con el leptón como cuarto**. ¿Cuántas fuerzas son? Con n colores hay n² − 1:
+Y una copia sin campos conserva su fuerza encendida. Es **bariones menos leptones**, contada en tercios: +1 en cada quark y −3 en cada leptón. Con ella siguen vivas seis fuerzas más, las que convierten un quark en un leptón. El color pasaría de 3 a **4 colores, con el leptón como cuarto**. ¿Cuántas fuerzas son? Con n colores hay n² − 1:
 
     4² − 1 = 15   (con 3 colores serían 3² − 1 = 8)
     15 + 3 de la débil + 1 = 19, no 12

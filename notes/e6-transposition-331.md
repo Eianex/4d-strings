@@ -8733,7 +8733,7 @@ Tres hechos: materia con mano, solo nuestras fuerzas, ningún taquión a nivel �
 
 ## 469. D = 0 y F = 0 en M50 con cuatro débiles: siempre B − L y un cuarto color (R11860 a R11870)
 
-`core_fzero.py`, @FZ@. Nivel árbol, W cúbico, un autor.
+`core_fzero.py`, repetido entero, misma salida. Nivel árbol, W cúbico, un autor.
 
 Neutros sin girar del primer E₈, por plano i = 1, 2, 3: flechas entre x (2 copias), y (2) y z (1). A: z → x, B: x → y, S: y → z. Los tríos cúbicos son solo los circuitos (R11860).
 
@@ -8757,7 +8757,7 @@ Neutros sin girar del primer E₈, por plano i = 1, 2, 3: flechas entre x (2 cop
 
 ## 470. Cero y el giro solo a la derecha dan k_Y ≥ 7/3; un escalón por debajo, 5/3 (R11660 a R11676)
 
-`core_direct.py` y `core_direct.cpp`; @DI@. L = Niemeier menos A₂, derecha E₆, giro (1, 1, 2)/6, un V con 6V ∈ L.
+`core_direct.py` y `core_direct.cpp`; repetidas aquí solo las cotas a mano; las listas, no, solo sus sumas. L = Niemeier menos A₂, derecha E₆, giro (1, 1, 2)/6, un V con 6V ∈ L.
 
 - **Cotas (R11660):** p² ≥ 2 en L* + V, L* + 2V y L + 3V. Un estado con p² tiene energía p²/2 − 1; los siguientes valores son 5/3, 4/3 y 1, o sea −1/6, −1/3 y −1/2.
 - **Cero estricto (R11661, R11662):** fuerzas = 18 + [8(h − 3) + 2x]/3, x de 0 a h − 3. Con toda fracción encerrada, k_Y = 17/3 − 2w² ≤ 5/3 pide cuatro SU(2) ocultos: 30 + 8 = 38 fuerzas, luego h ≥ 9.

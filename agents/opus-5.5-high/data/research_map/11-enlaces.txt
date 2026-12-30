@@ -711,3 +711,8 @@
 ~leypalabras|leyabiertas|una de las dos palabras
 ~leygravsola|leypalabras|pone a prueba las dos palabras
 ~leyunup|x551p37|solo con uno de los dos Higgs hay top directo
+~reglatres|x551p60|entera, deja ligero un Higgs y cuatro quarks sin masa
+~reglatres|leytresmenor|otro papel del tercio: aquí decide choques, allí copias
+~reglatres|x551p104|el campo que lleva el 2 que faltaba
+~x551p104|x551p1p2|parte de esos dos puntos
+~unafamilia|a2c|la misma red derecha

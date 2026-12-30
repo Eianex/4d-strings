@@ -9934,7 +9934,7 @@ def test_r13500_r13712_integration_84():
 
 
 def test_r13740_r13870_integration_85():
-    """Integration 85: the count by threes redone here by hand, plus stored outputs of the six reports."""
+    """Integration 85: the count by threes redone by hand, plus stored outputs of six reports."""
     import ast
     import itertools
     import pathlib
@@ -9946,11 +9946,11 @@ def test_r13740_r13870_integration_85():
     def load(name):
         return json.loads((data / f"{name}.json").read_text())
 
-    # core-copies3: right translations d with (1 - z) d in the lattice, modulo those that read the charge
+    # core-copies3: translations d with (1 - z) d in the lattice, modulo those that read the charge
     a2 = np.array([[2, -1], [-1, 2]])
     gram = np.kron(np.eye(3, dtype=int), a2)
     third = np.kron(np.eye(3, dtype=int), np.array([[0, -1], [1, -1]]))
-    weight = np.array([Fr(1, 3), Fr(2, 3)])  # one weight of A2 in simple roots; E6 glues A2^3 with (1,1,1)
+    weight = np.array([Fr(1, 3), Fr(2, 3)])  # weight of A2; E6 = A2^3 glued by (1,1,1)
     glue = [np.concatenate([k * g * weight for g in (1, 1, 1)]) for k in range(3)]
 
     def inside(v, lattice):
@@ -9967,28 +9967,31 @@ def test_r13740_r13870_integration_85():
         assert Fr(len(move), len(blind)) == order
         phases = {Fr(a @ gram @ (b - third @ b)) % 1 for a in move for b in move}
         assert phases == ({Fr(0), Fr(1, 3), Fr(2, 3)} if order == 9 else {Fr(0)})
-    # the least number of classes: |x| / sqrt(d) = 1 needs rank 0 mod 8 for d = 1, and +-1 mod 8 for d = 2
+    # least number of classes: d = 1 needs rank 0 mod 8 and d = 2 needs rank +-1 mod 8
     assert 6 % 8 != 0 and 6 % 8 not in (1, 7)
     text = (data / "core_copies3.txt").read_text()
     for name, classes in {"M1": 4, "M61": 6, "M62": 3}.items():
         part = text.split(f"\n{name} : right lattice A2^3")[1].split(f"\n{name} total")[0]
-        q = [ast.literal_eval(x[x.index("{"):])["Q"] for x in part.splitlines() if x.startswith("   (")]
+        rows = [x for x in part.splitlines() if x.startswith("   (")]
+        q = [ast.literal_eval(x[x.index("{"):])["Q"] for x in rows]
         assert abs(sum(q)) == 3 and sum(x != 0 for x in q) == classes
 
     # core-e6asks: families of both lattices, copies under a rule of order three
     e = load("core_e6asks")
-    nets = {k: {abs(x[0]) for r in e[k]["rows"] for x in r["families [N, colour in, weak in]"]} for k in e}
+    key = "families [N, colour in, weak in]"
+    nets = {k: {abs(x[0]) for r in e[k]["rows"] for x in r[key]} for k in e}
     assert nets["A2+A2+A2"] == {1, 2, 3, 4, 5, 6, 7, 8, 9, 12} and nets["E6"] == {3, 6, 9, 12, 18}
     assert (e["A2+A2+A2"]["tried"], e["E6"]["tried"]) == (235, 74)
     for alpha, beta in itertools.product(range(3), repeat=2):
         copies = sorted((alpha + beta * a + 2 * a * a) % 3 for a in range(3))
         assert any(sorted([x, (x - 1) % 3, (x - 1) % 3]) == copies for x in range(3))
-    # n triples against n mirror triples: the charges of all entries of a determinant add to 2 n, W asks 3 n
+    # n triples against n mirror triples: the charges in a determinant add to 2 n, W asks 3 n
     for n in range(1, 7):
         for x, y in itertools.product(range(3), repeat=2):
             total = n * (x + 2 * (x - 1) + y + 2 * (y - 1))
             assert ((total - 3 * n) % 3 == 0) == (n % 3 == 0)
-    five = (data / "core_e6asks.txt").read_text().split("== five")[1].split("\n== ")[0].splitlines()[1:]
+    five = (data / "core_e6asks.txt").read_text().split("== five")[1]
+    five = five.split("\n== ")[0].splitlines()[1:]
     yes = {x.split("|")[0].split(" ", 1)[1] for x in five if "| D = 0 yes" in x}
     old = {x.split("|")[0].split(" ", 1)[1] for x in five if "(stored: yes)" in x}
     assert len(yes) == 5 and len(old) == 7 and yes < old
@@ -10018,7 +10021,7 @@ def test_r13740_r13870_integration_85():
     need = r["loops"]["gauginos 3 TeV, partners 1.5e8"]["A / m_S needed"]
     assert 57 < need["up"] < 58 and 1.7e4 < need["charm"] < 1.8e4
 
-    # core-dpair (one author, under review): the entry that 104.0 opens and the one that 44.0 does not
+    # core-dpair (one author, under review): the entry that 104.0 opens and those of 44.0
     d = load("core_dpair")
     doors = {tuple(x[:3]): x[3] for x in d["doors"]["products"]}
     assert doors["50.0", "30.1", "104.0"] == -0.8909

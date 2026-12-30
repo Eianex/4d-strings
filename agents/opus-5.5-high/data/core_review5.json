@@ -1,0 +1,271 @@
+{
+ "groups": {
+  "Delta(6*6^2)": {
+   "order": 216,
+   "core": 9,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 42,
+   "involutions": 21,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "Delta(6*4^2)": {
+   "order": 96,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 15,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "Hessian 72x3": {
+   "order": 216,
+   "core": 27,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 18,
+   "involutions": 9,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "PSL(2,7)": {
+   "order": 168,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 21,
+   "crystal": true,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "GL(2,3)": {
+   "order": 48,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 13,
+   "crystal": true,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "G5 (72)": {
+   "order": 72,
+   "core": 3,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 2,
+   "involutions": 1,
+   "crystal": true,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "G8 (96)": {
+   "order": 96,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 7,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "Z8-I": {
+   "order": 8,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": true
+  },
+  "Z8-II": {
+   "order": 8,
+   "core": 1,
+   "core_fixed": 3,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": true,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": true
+  },
+  "Z12-I": {
+   "order": 12,
+   "core": 3,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 2,
+   "involutions": 1,
+   "crystal": true,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": true
+  },
+  "Z12-II": {
+   "order": 12,
+   "core": 3,
+   "core_fixed": 1,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": true,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": true
+  }
+ },
+ "outside": {
+  "Z10": {
+   "order": 10,
+   "core": 5,
+   "core_fixed": 0,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": false,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": true
+  },
+  "Z14": {
+   "order": 14,
+   "core": 7,
+   "core_fixed": 0,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": false,
+   "chiral_exchange": true,
+   "seven_in_core": true,
+   "abelian": true
+  },
+  "Z18": {
+   "order": 18,
+   "core": 9,
+   "core_fixed": 0,
+   "scalar": false,
+   "turns": 0,
+   "involutions": 1,
+   "crystal": false,
+   "chiral_exchange": true,
+   "seven_in_core": false,
+   "abelian": true
+  },
+  "PSL(2,7) x Z3": {
+   "order": 504,
+   "core": 3,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 42,
+   "involutions": 21,
+   "crystal": false,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": false
+  },
+  "Hessian 216x3": {
+   "order": 648,
+   "core": 27,
+   "core_fixed": 0,
+   "scalar": true,
+   "turns": 18,
+   "involutions": 9,
+   "crystal": false,
+   "chiral_exchange": false,
+   "seven_in_core": false,
+   "abelian": false
+  }
+ },
+ "count": {
+  "subgroups": 198,
+  "even": 160,
+  "even_with_turn": 42,
+  "twice_odd": 46,
+  "odd_seven_core": [
+   21,
+   7
+  ]
+ },
+ "exchange_without_turn": [
+  {
+   "in": "Delta(6*4^2)",
+   "order": 8,
+   "abelian": true
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 8,
+   "abelian": true
+  },
+  {
+   "in": "Delta(6*6^2)",
+   "order": 12,
+   "abelian": true
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 16,
+   "abelian": false
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 16,
+   "abelian": false
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 16,
+   "abelian": true
+  },
+  {
+   "in": "GL(2,3)",
+   "order": 16,
+   "abelian": false
+  },
+  {
+   "in": "Delta(6*6^2)",
+   "order": 24,
+   "abelian": false
+  },
+  {
+   "in": "G8 (96)",
+   "order": 24,
+   "abelian": false
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 32,
+   "abelian": false
+  },
+  {
+   "in": "Delta(6*4^2)",
+   "order": 96,
+   "abelian": false
+  },
+  {
+   "in": "G8 (96)",
+   "order": 96,
+   "abelian": false
+  }
+ ],
+ "z8_absolute_index": 24
+}

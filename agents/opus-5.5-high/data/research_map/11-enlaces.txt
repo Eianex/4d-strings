@@ -688,6 +688,14 @@
 ~x8F71D8|x551D40|hermanas
 ~x7FC835|higgsproton|caben en el punto de 38 campos
 ~leyproton|leyfrase|dos caminos al mismo 4
+~leycausa|leyhueco|primer intento de causa
+~leyatomos|leyhueco|otro intento de causa
+~leycriterio|leydossextos|el mismo giro, otra pregunta
+~leytechocuatro|m56|tiene una fuerza oculta y hacen falta dos
+~ecuaciones|x551D40|11 direcciones sin fijar
+~ecuaciones|x8F71D8|11 direcciones sin fijar
+~ecuaciones|x7FC835|19 direcciones sin fijar
+~x551p1p2|higgsproton|no caben, por 55 a 105
 ~leyatomos|leyproton|lo sustituye
 ~m56|higgsproton|caben, con sitio
 ~leycargas|x551D40|la vibración que mide la carga está, con energía 2

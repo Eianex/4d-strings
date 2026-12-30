@@ -1,0 +1,26 @@
+fields 50 rank of the charges 13 free rank of the couplings 13
+order 2 : 2 ^ 13 characters; charge of W on the generators [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+order 3 : 3 ^ 14 characters; charge of W on the generators [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2]
+    different sets 1587711 largest 36 8 s
+    conditions used {'D = 0': 326, 'a force left on matter': 8} ; sets with D = 0 and only our forces on ordinary matter: 14759 sizes {36: 1, 33: 3, 31: 10, 30: 9, 29: 11, 28: 43, 27: 72, 26: 177, 25: 307, 24: 646, 23: 1147, 22: 1849, 21: 2518, 20: 2853, 19: 2421, 18: 1615, 17: 711, 16: 309, 15: 50, 14: 7} 92 s
+    extra pairs that the symmetry keeps without mass: number of sets {2.0: 2, 4.0: 32, 5.0: 96, 6.0: 287, 7.0: 746, 8.0: 1379, 9.0: 1887, 10.0: 2352, 11.0: 2392, 12.0: 2065, 13.0: 1513, 14.0: 988, 15.0: 556, 16.0: 253, 17.0: 132, 18.0: 57, 19.0: 14, 20.0: 6, 21.0: 1, 22.0: 1} ; best (2.0, 20, {'(3,1) -2 True': 0.0, '(3,1) 1 False': 0.0, '(1,2) 3 True': 0.0, 'Higgs doublets, beyond one light pair': 0, '(1,1) 3 True': 0.0, '(1,1) 3 False': 0.0, '(1,2) 0 True': 1.0, '(1,2) 0 False': 1.0})
+fields 56 rank of the charges 14 free rank of the couplings 14
+order 2 : 2 ^ 14 characters; charge of W on the generators [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+order 3 : 3 ^ 15 characters; charge of W on the generators [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2]
+    different sets 4763133 largest 40 24 s
+    conditions used {'D = 0': 631, 'a force left on matter': 10} ; sets with D = 0 and only our forces on ordinary matter: 49220 sizes {40: 1, 37: 5, 35: 7, 34: 12, 33: 17, 32: 52, 31: 38, 30: 183, 29: 284, 28: 565, 27: 1205, 26: 2307, 25: 3982, 24: 6119, 23: 7823, 22: 8879, 21: 7551, 20: 5095, 19: 3121, 18: 1352, 17: 476, 16: 130, 15: 16} 234 s
+    extra pairs that the symmetry keeps without mass: number of sets {0.0: 4, 1.0: 16, 2.0: 106, 3.0: 562, 4.0: 1798, 5.0: 3412, 6.0: 5906, 7.0: 7263, 8.0: 7637, 9.0: 7279, 10.0: 5808, 11.0: 4131, 12.0: 2429, 13.0: 1487, 14.0: 755, 15.0: 354, 16.0: 156, 17.0: 67, 18.0: 37, 19.0: 11, 21.0: 1, 22.0: 1} ; best (0.0, 25, {'(3,1) -2 True': 0.0, '(3,1) 1 both': 0.0, '(1,2) 3 True': 0.0, 'Higgs doublets, beyond one light pair': 0, '(1,1) 3 both': 0.0, '(1,2) 0 both': 0.0})
+charges {q: fields} {0: 216, 1: 44, -1: 44, 2: 3, -2: 3} ; q odd exactly for fractional charge (centre of colour taken out): True
+on ordinary matter: greatest |q| 0 ; neutral fields with q = 2 or -2: [163, 188, 189, 210, 211, 215] all odd: True
+sums over the massless fields: q 0 q^3 0 q Y^2 0.0 q^2 Y -0.0 q Y 1.999999 ; tree overlap with Y 1.4186183320384016e-16 ; |v|^2 4.0
+one-loop kinetic mixing, about 0.006873291750900205
+masses to 5 F to 3 ('(3,1)', -2.0) rows 3 without a term: least 0 proved bound 0.0
+masses to 5 F to 3 ('(3,1)', 1.0) rows 1 without a term: least 1 proved bound 1.0
+masses to 5 F to 3 ('(1,2)', 3.0) rows 4 without a term: least 0 proved bound 0.0
+masses to 5 F to 3 ('(1,1)', 3.0) rows 25 without a term: least 2 proved bound 2.0
+masses to 5 F to 3 ('(1,2)', 0.0) rows 16 without a term: least 6 proved bound 6.0
+masses to 5 F to 4 ('(3,1)', -2.0) rows 3 without a term: least 1 proved bound 1.0
+masses to 5 F to 4 ('(3,1)', 1.0) rows 1 without a term: least 1 proved bound 1.0
+masses to 5 F to 4 ('(1,2)', 3.0) rows 4 without a term: least 0 proved bound 0.0
+masses to 5 F to 4 ('(1,1)', 3.0) rows 25 without a term: least 2 proved bound 2.0
+masses to 5 F to 4 ('(1,2)', 0.0) rows 16 without a term: least 8 proved bound 8.0

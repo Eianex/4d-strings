@@ -8654,7 +8654,7 @@ Se cruzan en M54 (Cero, Carga y Fase; no Peldaño, porque conserva supersimetrí
 
 - Un solo up cúbico. 256 paridades hacen impares los tres pares d de más; 192 pasan todo por cargas y D = 0. Entonces QQd̃, QLd y ued̃ están prohibidos mientras la paridad viva.
 - 12 conjuntos de 14 a 21 valores, 1 a 8 escalas libres, sin obstáculo a F = 0 hasta cuatro campos y sin QQQL ni uude hasta cuatro valores.
-- **Primer fallo, las fuerzas:** con gauginos y higgsinos a 3 TeV, error 0,32 a 0,82 a 10⁹ GeV (7 de 12 bajo 0,5) y 0,93 a 1,52 a 10¹⁰. M43 da 0 en la misma prueba. Prueba necesaria, no suficiente.
+- **Primer fallo, las fuerzas:** *Corregido el 30 de diciembre, integración 70 (sección 478): con las masas de verdad ninguno de los 12 junta las fuerzas.* Con gauginos y higgsinos a 3 TeV, error 0,32 a 0,82 a 10⁹ GeV (7 de 12 bajo 0,5) y 0,93 a 1,52 a 10¹⁰. M43 da 0 en la misma prueba. Prueba necesaria, no suficiente.
 - Quedan una fuerza oculta de más, sin calcular su mezcla con la hipercarga, y al menos 25 pares de carga ±1/2. Sin vacío.
 
 ## 465. El tercer paso con menos frases impuestas (R11820 a R11827, R11833)
@@ -8810,7 +8810,7 @@ Neutros sin girar del primer E₈, por plano i = 1, 2, 3: flechas entre x (2 cop
 | masa up a primer orden | 311; 229 con dos iguales |
 
 - **Regla de la masa en g² (R11947):** solo el determinante de los tres puntos; vive solo suelta × pareja × pareja. Higgs en pareja, una masa; Higgs suelto, (m, m) (R11948).
-- **M56 (R11949 a R11951):** con el Higgs del top y valores sueltos, rango up ≤ 2 a todo orden, salvo que el Higgs ligero mezcle los dobletes 60, 100 o 102. Valores mínimos: top 0, Q pareja × u suelto 1, Q pareja × u pareja 3. El término de un valor usa el neutro **25**, permitido y apagado en los 12 conjuntos. Coeficiente y F = 0, sin calcular.
+- **M56 (R11949 a R11951):** con el Higgs del top y valores sueltos, rango up ≤ 2 a todo orden, salvo que el Higgs ligero mezcle los dobletes 60, 100 o 102. Valores mínimos: top 0, Q pareja × u suelto 1, Q pareja × u pareja 3. El término de un valor usa el neutro **25**, permitido y apagado en los 12 conjuntos. *Integración 70 (sección 477): su coeficiente no es cero, pero el 25 no puede encenderse.*
 - **Veredicto (R11952):** «tres familias, una distinta» no es consecuencia de 2 × 3. El reparto viene de dos planos iguales y uno distinto; también sale con orden 4 (R11266).
 
 ## 473. El peldaño de 1/6 no es el origen de k_Y = 5/3 (R11920 a R11931)
@@ -8857,12 +8857,91 @@ Neutros sin girar del primer E₈, por plano i = 1, 2, 3: flechas entre x (2 cop
 | 2, 9, 11 / 3 / 8 / 7 | con 7 / 9 / 11 / 22 campos |
 
 - Ninguno da la constante que frenaría el dilatón (R11992, compensaciones sin buscar en cinco).
-- **Fuerzas con m_S = m₃/₂ del SO(8) (R11993, R11994):** gauginos a 3 TeV, 10 de 12 en el mínimo con constante, x = 17,5 a 18,5, m_S = 8·10⁷ a 4·10⁸ GeV; gauginos a m_S/100, 0 de 12. Elegidos: gauginos, constante, conjunto y factores. Reproducidos: ninguno.
+- **Fuerzas con m_S = m₃/₂ del SO(8) (R11993, R11994):** *Corregido el 30 de diciembre, integración 70 (sección 478): con las masas de verdad ninguno de los 12 junta las fuerzas.* Gauginos a 3 TeV, 10 de 12 en el mínimo con constante, x = 17,5 a 18,5, m_S = 8·10⁷ a 4·10⁸ GeV; gauginos a m_S/100, 0 de 12. Elegidos: gauginos, constante, conjunto y factores. Reproducidos: ninguno.
 - **Veredicto (R11996):** M56 sigue candidata; comparte la huida del dilatón.
+
+## 475. Tres planos, tres clases: una razón para el 3 en la versión B (R12007 a R12009, R12020 a R12034)
+
+`core_gauge2d.py`, `core_classes.py`. Lado derecho, n planos internos, D = 10 − 2n. Estado r = (r₀; r₁ … rₙ); q = Σ rᵢ; clase c = q − n r₀ módulo n.
+
+| n | D | 8 bosones sin masa = fuerzas + (q = +1) + (q = −1) | con supersimetría, q ~ q − n |
+|---|---|---|---|
+| 1 | 8 | 6 + 1 + 1 | +1 = 0: materia y fuerza, iguales |
+| 2 | 6 | 4 + 2 + 2 | +1 = −1: materia y antimateria, iguales |
+| **3** | **4** | **2 + 3 + 3** | **tres restos distintos** |
+| 4 | 2 | 0 + 4 + 4 | distintos, pero sin fuerzas |
+
+- **Cuenta (R12007):** un paso de flujo espectral lleva un escalar de materia (peso 1/2, q = +1) a q = 1 − n con peso (n − 1)/2: 0, 1/2, 1, 3/2. Interior no supuesto libre. En 7 giros con n = 3 ningún escalar tiene imagen sin masa; en 4 con n = 2, todos (R12009).
+- **Ley condicional (R12031, a mano, un autor).** Impuesto: heterótica con supercuerda a la derecha, supersimetría en el espacio, D par. Observado: hay fuerzas que viajan (quita n = 4); materia ≠ antimateria a igual mano (quita n = 1, 2). Deducido: n = 3, D = 4. Son hechos conocidos puestos juntos; une hechos medidos en 4D, no explica el 4.
+- Clases = espín (2) × c (3) = Z₂ × Z₃; las seis, ocupadas (R12021). El giro (1, 1, 1)/3 las mide todas, y su cubo es (−1)^F (R12022).
+- **LÍMITE 1, sin supersimetría no hace falta el 3.** M50: 766 lados izquierdos, una clase cada uno (R12023); pero la clase 0 lleva 88 + 88 fermiones con carga de cada mano (R12024) y la clase no fija la mano: 360 y 360 con c = +1 (R12025, limita R12009). Contraejemplo: media vuelta en los tres planos, fases 1/4 y 3/4 (R12026, solo sector sin girar). Un tercio de vuelta da tres fases también en D = 8 y 6 (R12027).
+- **LÍMITE 2, el 2 × 3 de la operación de B no es el de las clases (R12028).** De (1, 1, −2)/6, g² mide c; g³ no ve el espín, separa la pareja de planos del suelto. Qué obliga a ese segundo 2, abierto (`core-second2`, terminado, se escribe en la integración 71).
+- **LÍMITE 3:** no sale ni −1/6, ni 1/72, ni 1/144, ni 24/12 = 2; solo 8 − 2n (R12029, R12030).
+- **CORRECCIÓN a R11833** («ninguna razón nueva para el 3»): hay una, con supersimetría, para tres planos; no para el giro de un tercio.
+
+## 476. Una supersimetría más en la superficie: 26 y 10 sí, el 4 no es el nuestro (R12000 a R12006, R12010 a R12012)
+
+`core_gauge2d.py`. Casi todo, literatura.
+
+| N | piden los fantasmas | D | vibran | energía | la ley del dueño |
+|---|---|---|---|---|---|
+| 0 | 26 | 26 | 24 | −1 | 24, −1 |
+| 1 | 15 | 15 ÷ 3/2 = 10 | 8 | −1/2 | 8, −1/2 |
+| 2 | 6 | 6 ÷ 3/2 = 4 | **0** | **0** | **2, −1/6** |
+| 3, 4 | 0 | – | – | – | – |
+
+- Se acaba en N = 3 porque la carga del fantasma es cuadrática en el espín y su tercera diferencia es cero (R12000).
+- La cuerda N = 2 tiene (2, 2) o (4, 0) y una partícula; la heterótica con ese lado derecho, 2 + 1 o 1 + 1 dimensiones (R12003).
+- **CORRECCIÓN a la duda de `core-mode` §5:** la forma N = 2 de Berkovits y Vafa, 6 = 3(D − 6)/2 + 3(10 − D)/2, vale para todo D par: es otro lenguaje, no el tercer paso (R12006). La equivalencia no la hemos comprobado.
+- Rival publicado: D = 2 + 16/K = 10, 6, 4, 3, doblando K; primera excitación 1/5 en D = 4, y una revisión posterior no admite más de tres dimensiones con K = 8 (R12011).
+- **Veredicto (R12012):** apartada como ley de los tres pasos; queda como causa común de 26 y 10.
+
+## 477. M56: el campo 25 no da el charm, y el juego 5 cae por dos masas (R11960 a R11969, R12060 a R12068)
+
+`core_charm56.py`, `core_ratio56.py`. Árbol, supersimetría exacta, juegos contados desde 0.
+
+- **Campo 25.** Par en las 2048 paridades de materia; |λ(Q u H 25)| = 9,931 = π (Γ(1/3)/Γ(2/3))³/√6 (R11961). Con él encendido siempre queda una F con un solo término, en las 192 buenas (R11962; una a mano, el resto programa entero, *numérico*). **CORRECCIÓN a la sección 472 y R11951:** no es la vía al charm.
+- **Higgs mezclado (R11963 a R11967):** 12 juegos con simetría R de orden 3; en 10, charm/top ≈ 0,49 √X₂₆, con X₂₆ elegido. Un up, dos down y dos leptones quedan sin masa.
+- **Juego 5, Higgs 60 y 18 (R11968):** top, bottom y tau con un valor, 268, y el mismo coeficiente, 1,58057 (dividido por 2π). Por cargas, charm, strange y muon llevan 268 · 2 · 26; primera familia y una pareja d, sin masa.
+
+Los valores se cancelan entre columnas: prueba sin números libres.
+
+| | cuerda | medido a 2 · 10¹⁶ GeV, con supersimetría |
+|---|---|---|
+| charm/top | **0** | 0,0028 |
+| muon/strange | **1** | 4,3 |
+| tau/bottom | 1 | 1,3 |
+
+- **Strange = muon (R12060):** el reflejo en la raíz rota Q269 − L275 (leptón como cuarto color) deja fijos el Higgs 18 y 268, 2 y 26. Con A₀ = π (Γ(1/3)/Γ(2/3))³ = 24,326, c = A₀³/[2 √54 (2π)³] = 3,9486 (R12061).
+- **Charm (R12062):** dos triángulos de raíces con signo contrario; cero en los 60 repartos y tres marcos. Siguiente término, 16 valores. También es cero el charm 3 · 28 · 267 del juego 10. **CORRECCIÓN a R11968:** las tres columnas iguales lo son solo por cargas.
+- **Lección:** un término permitido no es una masa. Calcular el coeficiente antes de aceptar un punto.
+- **Salida (R12064, R12065):** 267 · 295 · 308 da 7,91 al muon y 0,00 ± 0,12 al strange. Pide el 295, y un segundo término en la F del 25. Sin resolver.
+- **Veredicto (R12068):** cae el punto; M56 sigue candidata.
+
+## 478. M56: fuerzas y protón en un mismo juego, y los 12 anteriores fuera (R11800 a R11816)
+
+`core_m56.py`. Un lazo, coeficientes 1, margen 3 por masa, gauginos y higgsinos a 3 TeV, un programa. Límite del error, 0,5.
+
+- Las 192 paridades son 5 clases bajo reflexiones ocultas; con SO(8) entero, un solo problema de 50 campos (R11800).
+
+| m_S (GeV) | 10⁷ | 10⁸ | 10⁹ | 10¹⁰ |
+|---|---|---|---|---|
+| 27 valores, solo D = 0 | 0 | 0 | 0 | 0,46 |
+| los mismos, con F = 0 a cuatro campos | 0 | 0 | 0,32 | **0,84** |
+| los 12 guardados, el mejor | 9,6 | 8,4 | 7,1 | **6,5** |
+
+- **Juego de 27 (R11804 a R11807):** todas las parejas de más con masa, la menor 4 · 10¹⁴ GeV; intercambio de d extra, cero; QQQL pide m_S ≥ 3,2 · 10⁶ GeV. A 10⁸, 1/α = 17,5. **Primer fallo, F a seis campos:** productos solos de cinco valores. Elegidos: 27 campos, 14 tamaños, m_S, 1/α, gauginos, un Higgs ajustado. Predicho: nada. Sin mirar: charm, familias ligeras, neutrinos.
+- **CORRECCIÓN a las secciones 464 y 474 (R11808):** «7 de 12» (R11732) y «10 de 12» (R11993) caen. A las parejas de carga ±1/2 sin término se les había puesto un tope de orden 5. Con las masas de verdad, 0 de 12. El «0 de 12» con gauginos a m_S/100 (R11994) usaba lo mismo y no se ha rehecho.
+- Con masas de cinco valores o menos el programa no encuentra juego a 10⁹ ni a 10¹⁰ GeV en las intensidades probadas (R11802, R11803; coma flotante, no es prueba formal).
+- Simetrías: ninguna de orden 2 carga W; las de orden 3 dejan dos parejas sin masa, o una F con un término solo de dos valores (R11810 a R11812).
+- **La U(1) oculta que queda es inofensiva (R11813 a R11815):** sin anomalía, nula sobre la materia ordinaria; mezcla con Y cero a nivel árbol y ≈ 0,007 a un lazo.
+- **Hija 110 (R11816):** error 0 de 10⁷ a 10¹⁰ con 31 valores, pero sus pares d son pares: m_S ≥ 6,4 · 10⁷ GeV. F = 0 sin mirar. Reserva fuerte.
 
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0, masas reales, fuerzas y protón a la vez. Con dos cambios de la sección 474: m_S = gravitino del SO(8), de 10⁷ a 4·10⁸ GeV, en lugar de 10⁹ a 10¹⁰; y quitar o completar los conjuntos 2, 3, 7, 8, 9 y 11. Si ninguna de las 192 paridades aguanta, M56 cae y se prueba la hija 110. **(En marcha, sin conclusiones)** `core-charm56`, M56 con el neutro 25 encendido: coeficiente de Q u H 25, D = 0 y F = 0; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado. **(Después, corta)** En los conjuntos que aguanten: a qué orden ganan masa las 28 componentes de carga 1/2 sin carga oculta, y qué temperatura máxima del universo primitivo admiten. **(Dilatón, a mano)** En los conjuntos 5, 6 o 10, con W = 0 a todo orden: ¿cambian con x los valores que pide D = 0 lo bastante para que la masa de los octetes frene la caída? R7006 sugiere que no. **(Revisión externa)** R11820, R11821 y R11824, pedida a Astra. **(Baja prioridad)** Los sitios x, y, z en las 81 cuerdas de la versión A.
+**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: D = 0; ninguna F con un término solo hasta seis campos; las parejas de carga ±1/2 con masa, contando productos de 7 y 8 valores; m_S ≈ 10⁸ GeV con 1/α de 17 a 18; un término de charm con coeficiente calculado y distinto de cero; y un producto que separe muon de strange, como 267 · 295 · 308 con uno de los cuatro que cancelan la F del 25. Una sola pregunta al programa entero. Antes, la regla que hace cero tres campos de orden 3 con tres del plano girado 1/3. Si no hay punto, las mismas preguntas a la hija 110. **(En marcha, sin conclusiones)** `core-second2`, qué se pierde si la operación 2 × 3 de la versión B se queda en su parte de orden 3; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado. **(Después)** Los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27. **(Revisión externa)** R12031, R11820, R11821 y R11824. **(Baja prioridad)** Las 81 cuerdas de la versión A.
+
+Anteriores (30 de diciembre, cuarta entrada): **Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0, masas reales, fuerzas y protón a la vez. Con dos cambios de la sección 474: m_S = gravitino del SO(8), de 10⁷ a 4·10⁸ GeV, en lugar de 10⁹ a 10¹⁰; y quitar o completar los conjuntos 2, 3, 7, 8, 9 y 11. Si ninguna de las 192 paridades aguanta, M56 cae y se prueba la hija 110. **(En marcha, sin conclusiones)** `core-charm56`, M56 con el neutro 25 encendido: coeficiente de Q u H 25, D = 0 y F = 0; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado. **(Después, corta)** En los conjuntos que aguanten: a qué orden ganan masa las 28 componentes de carga 1/2 sin carga oculta, y qué temperatura máxima del universo primitivo admiten. **(Dilatón, a mano)** En los conjuntos 5, 6 o 10, con W = 0 a todo orden: ¿cambian con x los valores que pide D = 0 lo bastante para que la masa de los octetes frene la caída? R7006 sugiere que no. **(Revisión externa)** R11820, R11821 y R11824, pedida a Astra. **(Baja prioridad)** Los sitios x, y, z en las 81 cuerdas de la versión A.
 
 Anteriores (30 de diciembre, tercera entrada): **Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0 hasta cuatro campos y masas reales, con las fuerzas y el protón a la vez; si ninguna de las 192 paridades baja de 0,5 a 10¹⁰ GeV, M56 cae y se prueba la hija 110. **(En marcha, sin conclusiones)** `core-check56`, el espectro de M56 con otro programa; `core-filter70`, las 70 cuerdas de n = 1 con un solo up pesado por las pruebas de M56, M58 incluida. **(Revisión externa)** R11820, R11821 y R11824, pedida a Astra. **(Versión A, solo si se vuelve a ella)** La energía a un lazo de M57 a lo largo de sus campos gratis sin girar: si el triplete de color sigue negativo en el mínimo, M57 cae; hacen falta dos masas² negativas (R11869). **(Libre, solo cargas)** Contar los sitios x, y, z en las 81 cuerdas de `core-diag` con dos o tres débiles juntas: ¿sale siempre el mismo cuello de botella? **(Libre)** El sitio SU(4) × SU(2) de tres líneas (R11712), y las lecturas (1, 2) y (1, 3) de `core-diag`.
 

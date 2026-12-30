@@ -7888,3 +7888,121 @@ def test_r11880_r11996_stored_data_of_integration_69():
     flat = sp.solve(sp.diff(V, s).subs(at), w[1])
     mean = [sp.simplify(sp.diff(V, s, c).subs(at).subs(w[1], x) / w[0] ** 2) for x in flat]
     assert set(mean) <= {-4, sp.nan} and -4 in mean
+
+
+def test_r11800_r12068_stored_data_of_integration_70():
+    """Integration 70: three planes, three classes; surface supersymmetry; M56 forces and masses."""
+    import json
+    import re
+    from collections import Counter
+    from fractions import Fraction as F
+    from itertools import product
+    from math import comb, gamma, pi, sqrt
+    from pathlib import Path
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = {
+        n: (base / f"{n}.txt").read_text()
+        for n in ("core_classes", "core_gauge2d", "core_charm56", "core_ratio56", "core_m56")
+    }
+
+    # R12000, R12001: what the ghosts of N surface supersymmetries ask from matter
+    def ghost(s):
+        c = -2 * (6 * s * s - 6 * s + 1)
+        return c if s.denominator == 1 else -c
+
+    asks = [-sum(comb(n, k) * ghost(2 - F(k, 2)) for k in range(n + 1)) for n in range(6)]
+    assert asks == [26, 15, 6, 0, 0, 0]
+    assert -(ghost(F(2)) + 4 * ghost(F(3, 2)) + 3 * ghost(F(1))) == -12
+    # R12002: the third string has no free vibration
+    size = [F(1), F(3, 2), F(3, 2)]
+    dims = [a / s for a, s in zip(asks, size, strict=False)]
+    assert dims == [26, 10, 4]
+    assert [d - r for d, r in zip(dims, (2, 2, 4), strict=True)] == [24, 8, 0]
+    # R12006, R12011
+    assert all(F(3 * (d - 6), 2) + F(3 * (10 - d), 2) == 6 for d in range(2, 11, 2))
+    assert [2 + F(16, k) for k in (2, 4, 8, 16)] == [10, 6, 4, 3]
+
+    # R12020, R12031: 8 = (8 - 2n) + n + n, and the classes left by q ~ q - n
+    half = F(1, 2)
+    vectors = [tuple(s * (i == j) for j in range(4)) for i in range(4) for s in (1, -1)]
+    spinors = [r for r in product((half, -half), repeat=4) if sum(r) % 2 == 0]
+    alive = []
+    for n in range(1, 5):
+        q = Counter(sum(r[4 - n :]) for r in vectors)
+        assert (q[0], q[1], q[-1]) == (8 - 2 * n, n, n)
+        if len({0, 1 % n, -1 % n}) == 3 and q[0]:
+            alive.append((n, 10 - 2 * n))
+    assert alive == [(3, 4)]
+
+    def cls(r, n=3):
+        return (sum(r[4 - n :]) - n * r[0]) % n
+
+    assert Counter(map(cls, vectors)) == Counter(map(cls, spinors)) == {0: 2, 1: 3, 2: 3}
+    # R12022: a third of a turn in the three planes tells the six classes; its cube is the sign
+    phase = {(2 * r[0] % 2, cls(r)): F(sum(r[1:])) / 3 % 1 for r in vectors + spinors}
+    assert len(phase) == len(set(phase.values())) == 6
+    assert all(3 * v % 1 == f * half for (f, _), v in phase.items())
+    # R12028: in (1,1,-2)/6 the square measures the class and the cube is blind to spin
+    turn = (0, F(1, 6), F(1, 6), F(-1, 3))
+    states = [(r, sum(a * b for a, b in zip(r, turn, strict=True))) for r in vectors + spinors]
+    assert all((2 * w - F(cls(r)) / 3) % 1 == 0 for r, w in states)
+    cube = {f: Counter((cls(r), 3 * w % 1) for r, w in states if 2 * r[0] % 2 == f) for f in (0, 1)}
+    assert cube[0] == cube[1]
+    # R12026: half a turn in the three planes separates one-hand fermions without a 3
+    hand = {
+        s: {F(sum(r[1:])) / 2 % 1 for r in spinors if r[0] == s and abs(sum(r[1:])) == half}
+        for s in (half, -half)
+    }
+    assert hand[half].isdisjoint(hand[-half]) and set().union(*hand.values()) == {F(1, 4), F(3, 4)}
+    # R12023 to R12025: M50
+    t = text["core_classes"].split("PART 3")[0]
+    assert "left sides: 766; carrying two different classes: 0" in t
+    fermions = Counter()
+    for h, c, n in re.findall(r"fermion  hand ([+-]) class (\d): (\d+)", t):
+        fermions[h, int(c)] += int(n)
+    assert fermions["+", 1] == fermions["-", 1] == 360 and fermions["+", 0] == 176
+
+    # R11960 to R11962: field 25 is even, its coefficient is not zero, and it cannot be on
+    t = text["core_charm56"]
+    assert "matter parities of M56 2048 ; 25 even in 2048" in t
+    assert "that pass the rest 192 ; 25 even in 192" in t
+    assert "SO(8) free to break | different sets of even neutral fields 192" in t
+    assert "(with 25, without) 0 = there is one, 2 = none: {(2, 0): 192}" in t
+    a0 = pi * (gamma(1 / 3) / gamma(2 / 3)) ** 3
+    assert abs(a0 / sqrt(6) - 9.93100088043167) < 1e-12
+    # R12061, R12062, R12067
+    c4, c6 = a0 / (2 * pi * sqrt(6)), a0**3 / (2 * sqrt(54) * (2 * pi) ** 3)
+    assert abs(c4 - 1.58057) < 1e-5 and abs(c6 - 3.9486) < 1e-4
+    assert abs(c6 / c4 - (a0 / (2 * pi)) ** 2 / 6) < 1e-12
+    eta2 = 4 * pi / 24 / (2 * pi) ** 2
+    assert abs(c6 / c4 * eta2 - 0.0331) < 1e-4
+    t = text["core_ratio56"]
+    assert "charm choices of fermions and picture -1: 60 ; with no piece left 60" in t
+    assert t.count("; with no piece left 0") == 2
+    for value in map(float, re.findall(r"mu6 = ([\d.]+)", t)):
+        assert abs(value - c6) < 0.03
+    # R12068: charm absent, and muon / strange outside a factor-two band around 1
+    assert min(map(float, re.findall(r"muon / strange ([\d.]+)", t))) > 2
+
+    # R11804 to R11808: forces of M56 with the true masses
+    d = json.loads((base / "core_m56.json").read_text())
+    key = next(k for k in d if k.startswith("the same with F to 4 fields solved"))
+    new = d["sizes chosen at 1e9 GeV, F to 4 fields"]
+    assert new["values"] == len(new["X"]) == len(d[key][1]) == 27
+    assert [d[key][2][s][0] for s in ("1e7", "1e8", "1e9", "1e10")] == [0, 0, 0.32, 0.84]
+    assert new["F equations with a term to 9 values {field: {values: terms}}"]["93"]["5"] == 1
+    masses = [m for rows in new["pairs: values, GeV"].values() for _, m in rows]
+    assert all(masses) and min(masses) > 4e14
+    old = d["stored 12 sets"]
+    assert len(old) == 12 and min(m for s in old for m, _ in s["miss"].values()) == 6.5
+    assert sum(s["never to 24"] > 0 for s in old) == 11
+    # R11802: the programme with masses to five values finds nothing at the couplings tried
+    runs = [
+        r["answer"]
+        for r in d["programmes"]
+        if (r["content"], r["masses to"], r["F to"], r["loose"]) == (51, "5", "4", "0")
+        and r.get("miss allowed", "0.5") == "0.5"
+    ]
+    assert len(runs) > 20 and set(runs) == {"none, proved"}
+    assert "sums over the massless fields: q 0 q^3 0 q Y^2 0.0" in text["core_m56"]

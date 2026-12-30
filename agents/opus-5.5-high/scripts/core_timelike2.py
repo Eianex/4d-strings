@@ -137,6 +137,29 @@ def main():
     print("   S'^{01}_1 C_-3/2 |p> is proportional to chi^{01}_-1/2 |p>:",
           set(out) == {key} and out[key] != 0)
 
+    print("3b. the same from a PHYSICAL polarisation: S'^{01}_1 G_-3/2 (u.J_1) G_-1/2 on e = u = 2")
+    one = PAIRS.index((0, 1)) + 4
+    friends = [([q for q in t[:3] if q != one], t[3]) for t in cubic if one in t[:3]]
+
+    def turn(v):
+        """S'^{01}_1 on states whose chi modes are all -1/2."""
+        w = {}
+        for (a, b), x in friends:
+            acc(w, s.psi(s.psi(v, b, H), a, H), x)
+        return w
+
+    g = s.psi(VAC, 2, -H)
+    print("   e.p = 0, killed by G_1/2:", not s.G(g, H, base, 2) and not s.G(g, H, cub, 2))
+    back = s.alpha(s.G(g, -H, base, 2), 2, 1)
+    print("   (u.J_1) G_-1/2 |e psi, p> = |p>:", back == VAC,
+          " cubic part gives 0:", not s.alpha(s.G(g, -H, cub, 2), 2, 1))
+    even = turn(s.G(back, -3 * H, cub, 2))
+    print("   S' G_-3/2 |p> only chi^{01}:", set(even) == {key} and even[key] != 0,
+          " psi.J part gives 0:", not turn(s.G(back, -3 * H, base, 2)))
+    mix_u = add(scale(g, F(3)), scale(s.psi(VAC, 9, -H), F(5)))
+    back = add(*(s.alpha(s.G(mix_u, -H, c, 2), 2, 1) for c in (base, cub)))
+    print("   mixed U = 3 psi + 5 (foreign fermion) gives 3 |p>:", back == scale(VAC, F(3)))
+
     print("4. forbidden extra term psi psi chi: the square gets terms linear in J")
     mix = ([], [(a, b, 4 + n, F(1)) for n, (a, b) in enumerate(PAIRS)])
     p = poles(s, [(base, mix, 1), (mix, base, 1)])

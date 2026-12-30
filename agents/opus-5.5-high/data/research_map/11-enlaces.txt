@@ -573,3 +573,13 @@
 ~leyapaga|m47|con paridad conserva una fuerza
 ~leyapaga|m56|aquí funciona
 ~leysieteocho|leyordenes|la misma pregunta en la versión A
+~m57|m50|es hija suya, con una línea
+~m57|m50sinextra|la misma cuerda que la clase 2, con otra hipercarga
+~m57|leycadena|cumple las cinco frases
+~m57|m55|el mismo tipo de fuerza de más
+~m50treslineas|m50|son hijas suyas
+~m50unalinea|m50copias|cuatro de las mismas clases, leídas de otra manera
+~leysupersimetria|leyapaga|lo que aporta la supersimetría
+~leysupersimetria|m50cuatro|un casi-contraejemplo
+~leysupersimetria|m57|otro casi-contraejemplo
+~leysupersimetria|m51|la que pasa con supersimetría

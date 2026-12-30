@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: M53 no pasa a ser la candidata de la línea. No cae por la carga 1/2, que sí puede hacerse pesada. Cae porque le sobra una fuerza de largo alcance, B − L, que ninguna de sus partículas sin masa puede apagar. Lo mismo, con esa fuerza u otra parecida, les pasa a las 44 clases con k_Y = 5/3 que cumplen Cero.**
 
+> **Nota del 30 de diciembre de 2026, integración 68.** Las clases 2, 6, 29 y 30 a 17/3 (R11646) se quedan sin fuerzas de más **solo contando cargas**, con todos los campos neutros encendidos. Eso cuesta energía. Con D = 0 les quedan 2 o 3 fuerzas, una de ellas anómala (R11828). Y R11645 vale para hipercargas hechas de fuerzas de tipo U(1) (R11713).
+
 # core-m53: ¿es M53 nuestra cuerda?
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11640 a R11653, solo propuestas. Rama `opus-5.5-high/core-m53`. Un autor, sin revisar, a nivel árbol. Programa: [core_m53.py](../scripts/core_m53.py); salida: [core_m53.txt](../data/core_m53.txt).

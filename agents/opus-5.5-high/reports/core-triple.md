@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: la ley en su versión A vuelve a tener una cuerda candidata. Con tres líneas de Wilson no cabe nuestro universo, pero con UNA sí queda una cuerda con tres familias, k_Y = 5/3 y sin fuerzas de más, siempre que un campo concreto se encienda. No hace falta pasar a la versión B por este motivo.**
 
+> **Nota del 30 de diciembre de 2026, integración 68.** La cuerda que este informe llama **M56** es **M57** en todos los demás textos: M56 ya era la hija 51 de M43. Además, `core-m57` ha calculado lo que faltaba: el triplete oculto recibe masa² negativa, pero los tripletes de color la reciben más negativa en el mismo punto. **M57 queda en reserva** (R11851, que sustituye a R11714) y la versión A sola no tiene hoy candidata probada.
+
 # core-triple: ¿solo nuestras fuerzas?
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11700 a R11714, solo propuestas. Rama `opus-5.5-high/core-triple`. Un autor, sin revisar, a nivel árbol. Programa: [core_triple.py](../scripts/core_triple.py), unos doce minutos. Salidas: [core_triple.txt](../data/core_triple.txt) y [core_triple.json](../data/core_triple.json).

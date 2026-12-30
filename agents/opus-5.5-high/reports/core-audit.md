@@ -4,6 +4,8 @@
 
 **Una cosa dicha antes es falsa a nivel árbol:** que las clases 2, 6, 29 y 30 de la versión A «se quedan solo con nuestras fuerzas» (R11646). Solo pasa si se gasta energía. Sin gastarla les queda al menos una fuerza de más.
 
+> **Nota del 30 de diciembre de 2026, integración 68.** La masa² de M57 ya está calculada (`core-m57`, R11842 a R11851). Es negativa en dos planos, pero la de los tripletes de color lo es más en el mismo punto. Por eso M57 no sirve hoy como contraejemplo, y donde aquí se lee «candidata condicional» vale «en reserva».
+
 # core-audit: revisión del tercer paso de la ley
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R11820 a R11833, solo propuestas. Rama `opus-5.5-high/core-audit`. Un autor, de la misma línea que lo revisado: **no es una revisión externa**. Programa: [core_audit.py](../scripts/core_audit.py), unos tres minutos. Salidas: [core_audit.txt](../data/core_audit.txt) y [core_audit.json](../data/core_audit.json).

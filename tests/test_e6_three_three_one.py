@@ -7546,3 +7546,117 @@ def test_r11680_r11791_stored_data_of_integration_67():
     deep = [s for s in sets if s["deg"] == 4 and s["whole"]]
     assert len(deep) == 12 and {len(s["X"]) for s in deep} <= set(range(14, 22))
     assert {s["free"] for s in deep} <= set(range(1, 9))
+
+
+def test_r11700_r11851_stored_data_of_integration_68():
+    """Integration 68: step 3 with fewer hypotheses, three lines, M57 and its colour triplets."""
+    import json
+    import re
+    from fractions import Fraction as F
+    from itertools import product
+    from math import prod
+    from pathlib import Path
+
+    base = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = {n: (base / f"core_{n}.txt").read_text() for n in ("audit", "triple", "m57")}
+
+    # R11821, R11825: hand of the antiparticle; phases of the four states of each hand
+    for dim, same in ((4, False), (6, True), (8, False), (10, True)):
+        planes = (dim - 2) // 2
+        right = {s for s in product((1, -1), repeat=planes) if prod(s) == 1}
+        assert ({tuple(-x for x in s) for s in right} == right) is same
+
+    def phases(turn, hand):
+        states = (s for s in product((1, -1), repeat=3) if prod(s) == hand)
+        return sorted(sum(x * t for x, t in zip(s, turn, strict=True)) / 2 % 1 for s in states)
+
+    half, third = (F(1, 2),) * 3, (F(1, 3), F(1, 3), F(-2, 3))
+    assert phases(half, 1) == [F(3, 4)] * 4 and phases(half, -1) == [F(1, 4)] * 4
+    assert phases(third, 1) == [0] + [F(1, 3)] * 3 and phases(third, -1) == [0] + [F(2, 3)] * 3
+    still = (F(1, 2), F(-1, 2), F(0))  # R11820: a still plane pairs the two hands
+    assert phases(still, 1) == phases(still, -1)
+
+    # R11824: degree five in D = 8, N (3,2) + 2N (3bar,1)
+    col, weak = (F(1), F(2), F(-3)), (F(5, 2), F(-5, 2))
+    tr = lambda x, n: sum(v**n for v in x)  # noqa: E731
+    left = sum((c + w) ** 5 for c in col for w in weak) - 2 * tr(col, 5)
+    assert left / 120 == tr(col, 3) * tr(weak, 2) / 12 != 0
+
+    # R11826: extra force X = (q_i, l_i), u = d = -q, e = -l, Higgs neutral
+    def sums(q, lep):
+        weak2 = sum(3 * a + b for a, b in zip(q, lep, strict=True))
+        grav = sum(6 * a - 3 * a - 3 * a + 2 * b - b for a, b in zip(q, lep, strict=True))
+        return weak2, grav, sum(b**3 for b in lep)
+
+    assert sums((F(1, 3),) * 3, (-1,) * 3) == (0, -3, -3)
+    assert sums((F(1, 3),) * 3, (0, 0, -3)) == (0, -3, -27)
+    assert sums((0, 0, 0), (0, 1, -1)) == (0, 0, 0)
+
+    # R11828: classes 2, 6, 29, 30 with all neutral fields and with D = 0
+    rows = re.findall(
+        r"(\d+) of (\d+) fields; commuting forces left besides ours (\d+)", text["audit"]
+    )
+    every = [r for r in rows if r[0] == r[1]]
+    assert len(every) == 6 and {r[2] for r in every} == {"0"}
+    flat = re.findall(
+        r"  D = 0: (\d+) of (\d+) fields; .*? ours (\d+), on QudLe; one of them", text["audit"]
+    )
+    assert set(flat) == {("42", "48", "2"), ("24", "36", "3")}
+    # R11830, R11831: M50 with four weak copies; the force that F = 0 brings back
+    assert re.findall(r"forces left (\d+) of 84", text["audit"]) == ["12"] * 3 + ["19"] * 3
+    charge = {"Q": (F(1, 3), F(1, 6)), "u": (F(-1, 3), F(-2, 3)), "d": (F(-1, 3), F(1, 3)),
+              "L": (F(-1), F(-1, 2)), "e": (F(1), F(1))}
+    pred = {k: 4 * bl - 2 * y for k, (bl, y) in charge.items()}
+    assert pred == {"Q": 1, "u": 0, "d": -2, "L": -3, "e": 2}
+    found = re.findall(r"net copies: (\{.*\})", text["audit"])
+    assert len(found) == 3
+    for line in found:
+        got = {k: float(v) for k, v in re.findall(r"'(\w)': \{(-?[\d.]+): 3\}", line)}
+        assert all(abs(got[k] - got["Q"] * float(pred[k])) < 5e-3 for k in pred)
+
+    # R11700 to R11706: list of three lines, places blocked, readings with k_Y = 5/3
+    assert "184490" in text["triple"] and "keep candidates 15862 ; classes 17" in text["triple"]
+    places = {}
+    listed = r"^   (one|two|three)\s.*?(blocked|open) \|.* : (\d+) \d+$"
+    for n, verdict, k in re.findall(listed, text["triple"], re.M):
+        places[n, verdict] = places.get((n, verdict), 0) + int(k)
+    lines44 = re.findall(
+        r"found by core-hyper blocked \| \d 1 0 on Q.* : (\d+) \d+$", text["triple"], re.M
+    )
+    assert sum(map(int, lines44)) == 44
+    assert places == {("one", "blocked"): 22, ("one", "open"): 48, ("three", "blocked"): 3,
+                      ("two", "blocked"): 162, ("two", "open"): 40}
+    free = re.findall(
+        r"(\d+) readings \('no extra charge left'.*?D = 0', (\d+)\) \[(.*?)\]", text["triple"]
+    )
+    assert sum(int(n) for n, _, _ in free) == 102 and min(int(m) for _, m, _ in free) == 1
+    assert {c for *_, x in free for c in x.split(", ")} == {"2", "6", "10", "14", "25", "27", "34"}
+
+    # R11707, R11841: M57, k_Y and the turned part of its hidden triplet
+    kept = json.loads((base / "core_triple.json").read_text())["kept"]
+    assert F(2) * sum(F(x) ** 2 for x in kept["six_Y"]) / 36 == F(5, 3)
+    insertion = (0, 24, 24, 24, 24, 0, 0, 0, 0, -12, 0, 0, 0, 0, 0, 12)
+    triplet = (1, 1, -1, 1, 1, 1, -1, 1) + (0,) * 8
+    assert F(sum(a * b for a, b in zip(insertion, triplet, strict=True)), 2) / 12 == 2
+    # R11842 to R11844: every untwisted scalar in the planes without line is negative
+    fields = re.findall(
+        r"(\d+) fields per plane, colour (\d).*?planes 2, 3: (\S+);", text["m57"]
+    )
+    assert 2 * sum(int(n) for n, _, _ in fields) == 68
+    assert all(float(m) < 0 for _, _, m in fields)
+    assert {float(m) for _, c, m in fields if c == "3"} == {-5.26}
+    assert 2 * sum(int(n) for n, c, _ in fields if c == "3") == 18
+    # R11845: wherever the hidden triplet is negative, the colour triplets are more negative
+    sizes = re.findall(r"^  \([\d., ]+\)  V .*$", text["m57"], re.M)
+    assert len(sizes) == 11
+    for line in sizes:
+        blocks = re.findall(r"\[([^\]]+)\] triplet (\S+)", line)
+        assert len(blocks) == 4
+        for torus, hidden in (blocks[1], blocks[3]):
+            if float(hidden) < 0:
+                assert float(torus.split()[2]) < float(hidden)
+    # three weights with products 2 and 1: each |m^2| must exceed a quarter of the sum
+    masses = (3.19, 4.57, 4.57)
+    assert min(masses) > sum(masses) / 4 and -0.78 < sum((-0.78, 4.57, 4.57)) / 4
+    # R11850: 11 - f/3 - b/6 with 36 Weyl triplets and 12 complex ones
+    assert 11 - F(36, 3) - F(12, 6) == -3

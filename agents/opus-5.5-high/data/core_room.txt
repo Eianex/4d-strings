@@ -1,0 +1,52 @@
+factor: g^2 = 4 kappa^2/alpha' (W boson, self-dual circle)
+alpha = N g_s^2 / v; G = alpha alpha'/8
+CKM loop parameter lambda^2/(2 pi)^5 = 16*pi**2*g_s**2
+slopes: r = n/2 and -n/2 for the two E8 blocks; the sum is zero
+
+measured 1/alpha carried up with the known particles only (one loop)
+  1e+16 GeV: colour 44.5, weak 45.9
+  6e+17 GeV: colour 49.1, weak 48.0
+  1e+18 GeV: colour 49.6, weak 48.2
+
+weak coupling: v <= N g_s^2 / alpha
+ 1/alpha  N   v(g=1)  v(g=1/2)  v(16pi^2 g^2=1)  two(g=1)  six(g=1)
+    12    1      12      3.0        0.08           3.5       1.5
+    12    3      36      9.0        0.23           6.0       1.8
+    19    1      19      4.8        0.12           4.4       1.6
+    19    6     114     28.5        0.72          10.7       2.2
+    25    1      25      6.2        0.16           5.0       1.7
+    25    6     150     37.5        0.95          12.2       2.3
+    50    1      50     12.5        0.32           7.1       1.9
+    50    6     300     75.0        1.90          17.3       2.6
+
+second estimate: loop factor of a (4+n)-dimensional force at energy 1/sqrt(alpha')
+  1/alpha 19, 1 open, C = 3: length^n = 375, r (circle) = 59.7
+  1/alpha 19, 1 open, C = 6: length^n = 188, r (circle) = 29.8
+  1/alpha 12, 2 open, C = 3: length^n = 1263, r (circle) = 5.7
+  1/alpha 25, 1 open, C = 3: length^n = 493, r (circle) = 78.5
+  1/alpha 25, 2 open, C = 3: length^n = 2632, r (circle) = 8.2
+
+string mass g M_P / 2 and the lightest motion at the ceiling (g_s = 1, one direction)
+  1/alpha 19: 1/sqrt(alpha') = 9.90e+17 GeV = 1/(2.0e-34 m); 1/R = 8.7e+15 GeV; R = 2.3e-32 m
+  1/alpha 12: 1/sqrt(alpha') = 1.25e+18 GeV = 1/(1.6e-34 m); 1/R = 3.5e+16 GeV; R = 5.7e-33 m
+  1/alpha 25: 1/sqrt(alpha') = 8.63e+17 GeV = 1/(2.3e-34 m); 1/R = 5.8e+15 GeV; R = 3.4e-32 m
+  1/alpha 50: 1/sqrt(alpha') = 6.10e+17 GeV = 1/(3.2e-34 m); 1/R = 2.0e+15 GeV; R = 9.7e-32 m
+  300 GeV is r = 3e+15; 4e7 GeV is r = 2e+10
+
+one open plane, 1/alpha = T (A + r/2), A = v4 / (N g_s^2)
+ partner force stays finite if T <= 1/(alpha r), r > 0:
+  1/alpha 12: r=0.5: 24.0, r=1.5: 8.0, r=6: 2.0
+  1/alpha 19: r=0.5: 38.0, r=1.5: 12.7, r=6: 3.2
+  1/alpha 25: r=0.5: 50.0, r=1.5: 16.7, r=6: 4.2
+ r < 0: no ceiling at g_s^2 = 2 v4 / (N |r|):
+  N 3: r=-0.5: g_s=1.15, r=-1.5: g_s=0.67, r=-6: g_s=0.33
+  N 6: r=-0.5: g_s=0.82, r=-1.5: g_s=0.47, r=-6: g_s=0.24
+
+stored points: g_s^2 = alpha v / N, v between the E6 point sqrt(3)/8 and 1
+  M56 size 1: g_s 0.044 to 0.094; 16 pi^2 g_s^2 = 0.30 to 1.39
+  M56 size 1.2: g_s 0.048 to 0.103; 16 pi^2 g_s^2 = 0.36 to 1.66
+  M56 size 1.5: g_s 0.053 to 0.115; 16 pi^2 g_s^2 = 0.45 to 2.08
+  M56: size at g_s = 1/2 (v0 = 1, E6): 28, 132; at g_s = 1: 114, 527
+  M60 size 1: g_s 0.078 to 0.167; 16 pi^2 g_s^2 = 0.95 to 4.39
+  M60 size 1.5: g_s 0.116 to 0.250; 16 pi^2 g_s^2 = 2.14 to 9.87
+  M60: size at g_s = 1/2 (v0 = 1, E6): 3, 6; at g_s = 1: 6, 13

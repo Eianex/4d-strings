@@ -75,7 +75,7 @@ El techo es 1,5 · 10⁸ GeV: queda un factor 3,4. En vida del protón son 3,4�
 - **La de core-m1scale:** sin constante de fuerza ni factor de familia, y con toda mezcla al máximo. Es pesimista. Un lazo real llevaría además una constante g² ≈ 0,4 y los suelos bajarían a unas dos terceras partes.
 - **Acoplos y términos directos:** todos los productos hasta **siete** valores en las cuatro. De tres a siete, M1 y M62 cambian menos de un 10 % en casi todos los sorteos (uno de M62 se dobla de tres a cuatro). M61 sube de unos 6 · 10⁶ a unos 3 · 10⁷ GeV: ahí siete no garantiza que haya parado.
 - **Masas de los quarks de más:** hasta **once** valores en M1, M61 y M62. No pueden cortarse pronto: con ocho, en M1 queda un cuarto quark d sin masa y su suelo sale falso, 4 · 10⁷ GeV.
-- **Ceros exactos:** buscados en las masas de los d hasta ocho valores (todas en M1 y M62; 128 de 394 en M61, las más cortas) y en el resto hasta cinco (en M61, 126 de 171). Lo no probado se deja puesto.
+- **Ceros exactos:** buscados en las masas de los d hasta ocho valores (todas en M1 y M62; 128 de 394 en M61, las más cortas) y en el resto hasta cinco (en M61, 254 de 299). Lo no probado se deja puesto.
 - **M56** va con su propio programa y la misma ley de tamaños. Su paridad prohíbe el intercambio. Solo queda Q Q Q L directo, desde seis valores. Los productos de ocho y nueve (R12847) lo subirían como mucho a 9 · 10⁶ GeV.
 - **Leptones:** el estado ligero sale de la paridad de materia guardada; toda mezcla, la peor.
 

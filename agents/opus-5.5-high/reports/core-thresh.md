@@ -4,6 +4,8 @@
 
 # core-thresh: ¿arregla la propia cuerda las tres fuerzas?
 
+> **Nota del 30 de diciembre de 2026, integración 84.** Los peldaños a medias que aquí faltaban ya están contados para la diferencia entre SO(8) y color: no cambian el orden (R13686). Para la fuerza débil y el hipercargo siguen sin contar.
+
 > **Nota del 30 de diciembre de 2026, integración 78.** Registrado como R12940 a R12947; un autor. Repetido al integrar, con la misma salida.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12940 a R12947, solo propuestas. Rama `opus-5.5-high/core-thresh`. Un autor, sin revisar. Un lazo, supersimetría exacta, punto simétrico. Programa: [core_thresh.py](../scripts/core_thresh.py). Salida: [core_thresh.json](../data/core_thresh.json).

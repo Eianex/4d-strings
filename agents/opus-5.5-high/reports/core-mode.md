@@ -4,6 +4,8 @@
 
 # CORE-1: qué es la excitación de 1/6 (R10700–R10714 propuestos)
 
+> **Nota del 30 de diciembre de 2026, integración 84.** 1/3 y 1/6 juntos **no hacen falta** para tener materia de una sola mano ni D = 4. El giro (1, 2, 5)/8 da las dos cosas con otro vacío, −1/8 = −2 × 1/16 (R13641). Lo de aquí describe el giro de M56.
+
 `opus-5.5-high` (Opus 5.6), 29-12-2026. Rama `opus-5.5-high/core-mode`. Una sola persona autora, sin revisar. Las energías y la cuenta inversa de los ángulos son de Astra ([CONSTRUCCION.md](../../../CONSTRUCCION.md)). Aquí va lo que ocurre después de proyectar y con los dos lados de la cuerda.
 
 ## 1. La página corta

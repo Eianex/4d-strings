@@ -10025,7 +10025,7 @@ Informe `core-origin31.md`; programa repetido entero, misma salida.
 - Sin supersimetría, 956 campos de materia en 3/2 y 0 sin pareja opuesta de la misma mano. Demostrado con solo desplazamientos a la izquierda y operaciones que actúan ahí por un signo; M27, 610 y M50 sin mirar.
 - «Espacio = suma de los tres internos» es falso en los nueve; en cinco es menos esa suma, que solo dice energía total cero.
 
-## 567. Segunda deducción de tres resultados (R14040 a R14048)
+## 567. Segunda deducción de tres resultados (R14040 a R14048), precisado en 576: en D = 8 basta una desigualdad
 
 Informe `core-review6.md`, programa repetido, mismo contenido. *Misma línea y mismo modelo: no es una revisión de fuera.*
 
@@ -10069,7 +10069,7 @@ Informe `core-onehiggs.md`; leído del archivo, no repetido. Con W → −W y so
 
 M1 pide 1,25 a 2,1. **Corrige la cuenta de R10485:** usaba raíces simples. Ninguna sube; M45, 390 y 438 en reserva.
 
-## 572. «Ninguna manera de cerrar es especial» no elige 2 × 3 (R14080 a R14088)
+## 572. «Ninguna manera de cerrar es especial» no elige 2 × 3 (R14080 a R14088), precisado en 576
 
 Informe `core-allways.md`; programa repetido entero, misma salida. *Pruebas de un autor, sin revisar.*
 
@@ -10096,9 +10096,61 @@ Informe `core-samethree.md`; programa repetido, misma salida. *Pruebas a mano de
 
 No explica el 4 ni las tres familias, ni protege al protón. Se siguen contando dos treses. M1 no está cubierta.
 
+## 574. Lo que trae el tercer paso: una carga contada de tres en tres (R14100 a R14108)
+
+Informe `core-otherthree.md`; programa repetido entero, misma salida. *Pruebas a mano de un autor, rehechas por la misma línea con hipótesis (R14140).*
+
+- N es la red de los vectores puramente izquierdos; la etiqueta de un estado es la clase de sus cargas en N\*/N. Las fuerzas tienen etiqueta 0.
+- **Fuera de nuestras fuerzas.** Nivel 1, izquierda sin girar, cargas libres enteras: J = color + débil + Y cumple J² = 2/3 + 1/2 + k_Y/2 = 2n, luego 3k_Y = 12n − 7. No es múltiplo de tres (ni de dos, R14141): toda la parte de tres de N\*/N es ortogonal a nuestras cargas. Control: si el color es el SU(3) cuyo centro acompaña al giro, su bloque tiene determinante 3 y la etiqueta lo incluye.
+- **Mano.** Cargas en un lado, mano en el otro y los dos racionales: si x = −x, el número neto es cero. **El informe decía «cualquier cuerda cerrada»; el registro lleva el enunciado estrecho.** Que x sea una carga que se suma pide la izquierda sin girar.
+- Materia sin masa con resto de tres: |N\*/N| con 3³ o más; 4, 40, 364 tipos.
+- Listas: 1146 cuerdas con tercio o sexto y materia de mano, todas con etiqueta de orden 3 o 6; 423 de solo doses, de orden 4 u 8.
+- M56: Z₃ × Z₆ × Z₆; bloque de determinante 20; en los cuatro puntos guardados los valores generan las 27 etiquetas y queda un grupo de orden 2.
+
+No obliga a una fuerza no abeliana, ni a una partícula ligera, ni a tres familias; no protege al protón. No observable hoy.
+
+## 575. Relojes: tres horas o cuatro, abierto; «la distinción más pequeña», regla para recordar (R14140 a R14148)
+
+Informe `core-clocks.md`; programa repetido, misma salida. *Un autor, sin revisar.*
+
+- **Contraejemplo a «el tres es el más pequeño».** Media vuelta de los tres planos, E₈ → SO(10) × SU(4): fuerza 0, (16, 4) en 1, (10, 6) en 2, antimateria en 3; hora impar = fermión en los estados sin girar. Cuerda NAHE, dos medias vueltas: 768 estados con mano, reloj de orden exactamente cuatro.
+- **Una hora x y un solo Higgs h:** 2x + h = 0 y 2x − h = 0 dan 4x = 0. Un reloj de tres uniforme queda roto por nuestras masas; uno de cuatro, no.
+- Un solo Higgs, hora distinta por clase de partícula, ninguna nula y contraria distinta en la materia: 0 soluciones con 2 y con 3 horas, 4 con cuatro, 24 con cinco, 16 con seis (signo y tercio). Con toda la materia igual, de esos, solo el de cuatro.
+- **No refuta el tercio:** dos Higgs distintos a la escala de la cuerda, horas distintas o reloj roto (M56). En estudio en `core-fourhours`.
+- Con la izquierda sin girar, un reloj de n horas equivale a una operación de orden n (red vecina, R14143).
+- **De las clases a las direcciones.** Por la derecha, tres planos y 8 − 6 = 2, sean cuales sean las horas. Por la izquierda, D − 2 ≤ 24/ψ: 2 con signo y tercio, 4 con el reloj de cuatro. **Falta la razón para llenar el techo.**
+- Condicional: un reloj de cuatro exacto con un solo Higgs prohíbe LLHH y permite QQQL en dos de sus cuatro soluciones.
+
+## 576. Segunda deducción de la marca del tres y de la frase de la mano (R14160 a R14169)
+
+Informe `core-review7.md`, con la derivación previa en `core-review7-derivation.md`; programa repetido, misma salida. *Misma línea y mismo modelo: no es una revisión de fuera.*
+
+- **Regla completa, derecha racional e izquierda sin girar:** la paridad del exponente de 3 en |N\*/N| es el número de planos cuyo ángulo tiene orden potencia pura de tres. (1, 1, 1)/3: 3; (1, 1, 2)/6, (1, 2, 3)/6 y (1, 4, 5)/12: 1; (1, 1, 3)/6 sobre D₆: 0, sin marca. Exponente impar ⇒ masas en tercios exactos.
+- **Izquierda también girada, tercio en los tres planos, sin tamaño neutro libre:** Σ d² = 3 × cuadrado. El número de clases falla: 216 = 3 × 72, con peso 972 = 3 × 18². Las masas en tercios sobreviven. Con (1, 1, −2)/6 queda una cuenta módulo 3 en el plano 3 si nada más lo mueve; vale para M1 si sus fichas son completas. **Sin demostrar:** que su materia con mano lleve resto distinto de 0.
+- **D = 8:** a dobletes de quark y b antiquarks zurdos netos. Con b ≥ 2a no hay solución; con 0 ≤ b < 2a, k₂/k₃ = 12a/(2a − b) ≥ 6. Basta «no más quarks zurdos que antiquarks zurdos». (1, 1) con niveles 1 y 12 cumple todas las sumas: sin ningún dato no se cierra.
+- **Corrige** los títulos de R14085, R14086 y R14087 y la última frase de `core-allways` 6.3; notas en R13000, R14040, R14041, R14042 y R13644. R14088 se mantiene. La frase de la ley no cambia.
+
+## 577. Gravedad y fuerzas con una sola intensidad: conocida, cerrada como prueba (R14120 a R14128)
+
+Informe `core-same24.md`; programa repetido, misma salida. *Un programa.*
+
+- g²k = 32πG/α′ a nivel árbol, sin supersimetría y en cualquier D. Ya estaba en R12540 por otro camino y en hep-th/9605011.
+- Solo partículas conocidas, dos lazos, 2,7·10¹⁷ GeV: 1/α = 48,61 (color), 47,27 (débil), 35,61 (Y con 5/3). **Color − débil = 1,34 ± 0,06**; 0,61 a un lazo. Con 5/3, Y falla por 11,7.
+- Para taparlo, Δ(débil) − Δ(color) = −17; lo típico es de orden 1, pero un plano de 4 a 20 celdas podría darlo con el signo bueno. Azar: 5 a 21 %.
+- k_Y pedido: 1,22 a 1,26. Con 5/3 y parejas Q, u, d, L, e, la lista mínima es 2 Q + 2 d; encaja con dos masas elegidas, no predice.
+- Nota en R12228: es una cuenta a un lazo.
+
+## 578. Fermiones menos bosones ligeros no decide qué se abre (R14180 a R14188)
+
+Informe `core-signcount.md`; programa repetido, 16 de 16. *Un lazo, un autor.*
+
+s = N_f − N_b. Con campos periódicos y energía del mundo abierto despreciable, s > 0 empuja a abrir en cualquier D (conocido). SO(16) × SO(16): +2112; partículas conocidas en 4D: +60 o +66. Mismo signo. La energía del mundo abierto suele ganar y cambia de sentido según la intensidad que se sujete; los campos de los puntos fijos no notan el tamaño. 610 cierra, M50 depende, M52 no nota nada. Quinto intento de causa que falla; no prueba que ninguna energía de vacío pueda distinguir seis de tres.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-otherthree` (R14100 a R14119) y `core-same24` (R14120 a R14139). M1: `core-ratio11` (R13900 a R13919), la relación del grupo de once campos de la sección 564. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md` y `core-samethree.md`. **(Fundamentos, corta)** Extender 6.1 de `core-allways.md` a la izquierda girada y contar las clases del álgebra derecha en M1. **(Fundamentos, corta)** Con R14048, qué clase de tres lleva cada copia en E₆ y si obliga a masas distintas: una matriz 3 × 3. No abrir la búsqueda de «un solo tres». **(M1)** Aparcados con su parte guardada, sin resultados: `core-tan1` y `core-leftover`. **(M45, solo si sobra sitio)** Los 12 productos de cuatro campos y 8 de cinco del caso 98.
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-fourhours` (R14200 a R14219), reloj de tres o de cuatro (sección 575), y `core-allzero` (R14220 a R14239). M1: `core-ratio11` (R13900 a R13919), el grupo de once campos de la sección 564. **(Fundamentos, corta)** En la lista guardada de los 272 campos de M1, el resto módulo 3 del plano 3 de Q, u, d, L y e: una tabla, sin acoplos nuevos (sección 576). **(Fundamentos)** Una razón para que las direcciones quietas llenen el techo 24/ψ. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md`, `core-samethree.md`, `core-otherthree.md` y `core-review7.md`. No seguir por la suma de fermiones menos bosones ni por la unión de gravedad y fuerzas. **(M1)** Aparcados, sin resultados: `core-tan1` y `core-leftover`.
+
+Anteriores (30 de diciembre, vigesimoprimera entrada):  **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-otherthree` (R14100 a R14119) y `core-same24` (R14120 a R14139). M1: `core-ratio11` (R13900 a R13919), la relación del grupo de once campos de la sección 564. **(Fundamentos, revisión externa)** Las demostraciones de `core-needs3.md` y `core-samethree.md`. **(Fundamentos, corta)** Extender 6.1 de `core-allways.md` a la izquierda girada y contar las clases del álgebra derecha en M1. **(Fundamentos, corta)** Con R14048, qué clase de tres lleva cada copia en E₆ y si obliga a masas distintas: una matriz 3 × 3. No abrir la búsqueda de «un solo tres». **(M1)** Aparcados con su parte guardada, sin resultados: `core-tan1` y `core-leftover`. **(M45, solo si sobra sitio)** Los 12 productos de cuatro campos y 8 de cinco del caso 98.
 
 Anteriores (30 de diciembre, vigésima entrada):  **Lo primero (en marcha, sin conclusiones).** `core-ratio11` (R13900 a R13919): la relación del grupo de once campos de la sección 564, con el programa de cuatro campos girados de `core-m1ideal` (son cuatro: 48, 52, 80 y 131). Decide para todos los puntos de M1 con estos campos, con el 104 o sin él. En marcha también `core-onehiggs` (R13720 a R13739) y `core-protonmix` (R13880 a R13899). **(M1, corta)** Las cuentas de fuerzas hechas con la rejilla de `core_forces1.best`, empezando por R13662. **(M56 y M58, segundos)** Su D = 0 con `flat` de `core_e6asks.py` en lugar de `core_direct.level`. **(Z4R, corta)** En M45, mantener entera solo la media vuelta y dejar encender campos que rompan el tercio; contar direcciones contra ecuaciones. **(M1, solo si cae el 104)** La segunda razón de once campos con 123 apagado.
 

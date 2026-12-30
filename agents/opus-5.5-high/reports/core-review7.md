@@ -5,6 +5,8 @@
 
 # core-review7: la marca del tres y la frase del 4, deducidas otra vez
 
+> **Nota del 30 de diciembre de 2026, integración 87.** Registrado como R14160 a R14169, con las correcciones de la sección 4 ya puestas en el registro. Programa repetido, misma salida. Es la misma línea y el mismo modelo, no una revisión de fuera.
+
 ## Una página para el propietario
 
 | Enunciado | Veredicto | Paso más débil |

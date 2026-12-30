@@ -7,6 +7,8 @@
 
 # core-signcount: ¿decide una cuenta qué direcciones se abren?
 
+> **Nota del 30 de diciembre de 2026, integración 87.** Registrado como R14180 a R14188. Programa repetido, 16 de 16.
+
 ## Una página para el propietario
 
 **La idea.** Una dirección cerrada tiene energía de vacío, la de Casimir. Los bosones la hacen negativa y los fermiones, positiva. Llamo s a los estados fermiónicos ligeros menos los bosónicos.

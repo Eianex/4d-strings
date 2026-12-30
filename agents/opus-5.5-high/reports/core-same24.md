@@ -7,6 +7,8 @@
 
 # core-same24: ¿vienen la gravedad y las fuerzas de las mismas 24 vibraciones?
 
+> **Nota del 30 de diciembre de 2026, integración 87.** Registrado como R14120 a R14128. La relación ya estaba en R12540 por otro camino. Programa repetido, misma salida. *Aviso:* en la tabla de la sección 3, los tamaños para la hipercarga dicen 156, 55 y 19; la salida guardada da 146, 51 y 18. El veredicto no cambia: con δb = 1 o 3 pasan del techo de 47.
+
 ## Para el propietario
 
 **La idea.** Una cuerda cerrada tiene 24 vibraciones a la izquierda: 24 = 2 + 22. Si vibra una de las 2 del espacio, es un gravitón. Si vibra una de las 22 internas, es un portador de fuerza. *El lado derecho es el mismo en los dos casos.*

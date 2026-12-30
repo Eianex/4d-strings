@@ -7,6 +7,8 @@
 
 # core-review6: tres resultados centrales, deducidos otra vez desde cero
 
+> **Nota del 30 de diciembre de 2026, integración 87.** En D = 8 no hace falta pedir que el color esté equilibrado: basta que no haya más quarks zurdos que antiquarks zurdos (R14166). Sigue siendo un dato de 4D, y la frase no cambia.
+
 ## Una página para el propietario
 
 **Cómo lo he hecho.** Conocía los tres enunciados. Los he deducido por mi cuenta, con programa propio, antes de abrir los informes. Después he comparado.

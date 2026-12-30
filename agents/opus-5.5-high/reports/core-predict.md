@@ -4,6 +4,8 @@
 
 # core-predict: lo que dice sobre la naturaleza toda cuerda del paso 3
 
+> **Nota del 30 de diciembre de 2026, integración 87.** R12228 es una cuenta a un lazo. A dos lazos, color menos débil pasa de 0,6 a 1,34 ± 0,06 a 2,7 · 10¹⁷ GeV (R14121).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN al §8** (R12689, `core-trunk`): el tronco sí tiene una prohibición propia, aparte de la lista de nivel 1: ninguna escalera de copias del gluon a nuestro alcance. Pone a prueba «cuerda débil», no el camino 26 → 10 → 4.
 
 > **Nota del 30 de diciembre de 2026, integración 74.** Todo lo prohibido aquí pertenece a la rama de nivel 1, que es un dato de entrada y no algo medido (R12427). A nivel (2, 2, 10/3) caben 20 clases, entre ellas un octete, un triplete débil y una carga 2 dentro de un triplete: ya no tumbarían la ley, solo esa rama (R12420, R12421, R12431).

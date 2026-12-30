@@ -1,6 +1,128 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, vigesimoprimera entrada): los tercios del quark no obligan al espacio a girar por tercios
+## Lo último (30 de diciembre, vigesimosegunda entrada): lo que un signo no puede separar
+
+**En una frase.** El tercer paso de nuestra ley trae algo concreto: una etiqueta que distingue la materia de la antimateria. Sabemos que un signo no basta. Lo que no sabemos es si el reloj de esa etiqueta tiene tres horas o cuatro.
+
+### 1. Relojes
+
+Un reloj de pared cuenta y, al llegar arriba, vuelve a empezar. Hagamos relojes más pequeños. La regla: *cuando la suma llega al número de horas, vuelve a 0*.
+
+Cada partícula lleva una hora. Su antipartícula lleva la hora **contraria**: la que, sumada, da 0. En cada choque las horas se conservan.
+
+**Reloj de dos horas (0 y 1).** ¿Cuál es la contraria de 1? Probamos:
+
+- 1 + 1 = 2, que vuelve a 0. *La contraria de 1 es 1.*
+
+Una partícula y su antipartícula tendrían la misma hora. Este reloj es un signo, más o menos, y sirve para separar bosones de fermiones. No para separar materia de antimateria.
+
+**Reloj de tres horas (0, 1 y 2).** Contraria de 1:
+
+- 1 + 1 = 2. No es 0.
+- 1 + 2 = 3, que vuelve a 0. *La contraria de 1 es 2.*
+
+¡Ya son distintas! Fuerza en el 0, materia en el 1, antimateria en el 2.
+
+**Reloj de cuatro horas (0, 1, 2 y 3).** Contraria de 1: 1 + 3 = 4, que vuelve a 0. Es 3, también distinta. ¿Y la contraria de 2? *Haz tú la suma.*
+
+Sale 2 + 2 = 4, o sea 0: el 2 es su propio contrario. Guárdalo, que luego sirve.
+
+### 2. Lo que trae el tercer paso
+
+Recuerda la escalera:
+
+1. 2 + 24 = **26**: una cuerda que vibra, sin más.
+2. 2 + 8 = **10**: entra un signo, y con él los fermiones.
+3. 2 + 2 = **4**: giramos los tres planos escondidos, y entra… ¿qué?
+
+Ahora podemos contestar. Si giran un tercio de vuelta, entra una etiqueta con reloj de tres horas. Toda la materia que distingue izquierda de derecha la lleva. Las fuerzas están en el 0.
+
+*¿No será el color, que también va de tres en tres?* No. El color, la fuerza débil y la hipercarga cierran sus cuentas entre ellos, y no dejan ningún tres suelto. La etiqueta está en otras cargas que nadie ha visto.
+
+**Lo que no trae.** Ni una fuerza nueva obligada, ni una partícula que podamos buscar, ni el número tres de las familias, ni un protón estable. En M56, una de nuestras cuerdas, los campos encendidos borran la etiqueta: hoy no se puede observar.
+
+*¿Cuánto fiarse?* Es una demostración a mano, con condiciones, de un solo autor. La misma línea la ha rehecho y aguanta, y encaja en 1636 cuerdas guardadas. Nadie de fuera la ha revisado.
+
+### 3. ¿Y si fueran cuatro horas?
+
+Hay una cuerda conocida en la que los planos giran *media* vuelta, y no un tercio. Su reloj tiene cuatro horas:
+
+| hora | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| qué hay | fuerzas | materia | Higgs | antimateria |
+
+Lo que se parece al Higgs cae en el 2, la hora que es su propia contraria. Y separa materia de antimateria igual de bien, sin ningún tres.
+
+¿Podemos saber cuál es el nuestro? Las masas dan una pista. Una masa es un choque: las dos mitades de la partícula, zurda y diestra, con el Higgs. Las horas tienen que sumar 0. Supongamos dos cosas: que toda la materia está en la misma hora, x, y que hay un solo Higgs, en la hora h.
+
+1. **El quark up** usa el Higgs: x + x + h = 0.
+2. **El quark down** usa el Higgs contrario: x + x − h = 0.
+3. **Sumamos las dos.** La h se va: x + x + x + x = 0, es decir, **4x = 0**.
+
+Probemos con x = 1, que da 4:
+
+- reloj de tres: 4 − 3 = 1. *No es 0.*
+- reloj de cuatro: 4 − 4 = 0. **Sí.** Entonces h = 2, y se comprueba: 1 + 1 + 2 = 4, que es 0, y 1 + 1 − 2 = 0.
+
+¿Gana el cuatro? **No tan deprisa.** Hemos supuesto dos cosas, y pueden fallar:
+
+- puede haber dos campos de Higgs distintos, cada uno con su hora;
+- cada clase de partícula puede tener una hora distinta;
+- o el reloj puede estar ya roto en nuestro mundo, como en M56.
+
+En los tres casos el tres sigue siendo posible. *Es una pregunta abierta y la estamos mirando.*
+
+### 4. Una frase bonita que no es una ley
+
+«Cada paso añade la distinción más pequeña que faltaba.» Primero nada, luego un signo, luego un tres. Suena a ley.
+
+No lo es, y el reloj de cuatro lo enseña. ¿Quién es más pequeño?
+
+- Si cuentas las horas del reloj nuevo: 3 contra 4. *Gana el tres.*
+- Si cuentas todas las horas, el signo y el tres juntos hacen 2 × 3 = 6. El de cuatro ya lleva el signo dentro: las horas impares son los fermiones. 6 contra 4. *Gana el cuatro.*
+
+Depende de lo que cuentes, así que no lo decide la naturaleza: lo decides tú. **Queda como truco para recordar los pasos.**
+
+Lo que sí aguanta es más sobrio. Para que la materia no sea el espejo de su antimateria tienen que girar los tres planos, que son 6 direcciones. De 8 quedan 8 − 6 = 2, y con las dos de siempre, 4. Con tres horas o con cuatro. *Une dos cosas que vemos; no explica por qué.*
+
+### 5. Repasar lo nuestro
+
+La misma línea, con el mismo modelo de IA, ha vuelto a deducir tres resultados. Aguantan, con condiciones. El más bonito es la marca que deja el tres:
+
+1. un plano que gira un tercio aporta un 3;
+2. dos aportan 3 × 3 = 9, que es un cuadrado perfecto, y el tres se esconde dentro;
+3. tres aportan 3 × 3 × 3 = 27 = 3 × 9: *queda un tres suelto*.
+
+Lo demás que se le haga a la cuerda solo multiplica por cuadrados, así que ese tres no se puede quitar. *¿Y cuatro planos? 3 × 27 = 81 = 9 × 9: otra vez escondido.*
+
+En M1 giran los dos lados de la cuerda y la cuenta simple falla, pero hay otra que funciona: dar a cada clase un peso.
+
+También hemos corregido cosas nuestras. La principal: para descartar un mundo de 8 dimensiones pedíamos que hubiera tantos quarks zurdos como antiquarks zurdos. Basta con que no haya más.
+
+### 6. Gravedad y fuerzas, con la misma cuerda
+
+Una sola cuerda puede vibrar como gravitón o como portador de una fuerza. Es *la misma* cuerda, así que las intensidades van atadas. Eso es exacto en primera aproximación, y se sabe desde hace décadas.
+
+¿Se ve en los datos? Subimos las fuerzas medidas hasta la energía donde deberían encontrarse con la gravedad. Miramos 1 ÷ intensidad:
+
+> color 48,6 − fuerza débil 47,3 ≈ **1,3**, con un error de 0,06.
+
+Cerca, pero no se tocan. ¿Es una señal? No podemos decirlo. La propia cuerda añade una corrección que no sabemos calcular en general y que podría tapar ese hueco. Y quedar así de cerca por casualidad pasa entre 5 y 21 veces de cada 100. **Una prueba que no puede fallar no es una prueba**, así que la cerramos.
+
+### 7. Un camino que no llevaba a ningún sitio
+
+¿Por qué se cierran seis direcciones? Probamos una idea: contar partículas ligeras. Más fermiones que bosones empuja a abrir una dirección; menos, a cerrarla.
+
+- Nuestro mundo: 90 − 30 = **+60**. Abrir.
+- Un mundo de diez dimensiones sin supersimetría: 4096 − 1984 = **+2112**. También abrir.
+
+La cuenta no distingue uno de otro. Si acaso, prefiere diez. Es la quinta idea que falla. *Seguimos sin saber por qué se cierran seis.*
+
+*Lo próximo:* tres horas o cuatro. Y mirar si la materia de M1 lleva la etiqueta.
+
+## 30 de diciembre (vigesimoprimera entrada): los tercios del quark no obligan al espacio a girar por tercios
+
+*Precisión, 30 de diciembre, vigesimosegunda entrada: para descartar las 8 dimensiones no hay que suponer que el color está equilibrado; basta que no haya más quarks zurdos que antiquarks zurdos. Y las masas en tercios también aparecen en cuerdas como M1, que giran los dos lados.*
 
 **En una frase.** El quark lleva cargas en tercios, y nuestra ley usa un tercio de vuelta del espacio escondido. Pensábamos que una cosa podía obligar a la otra. Con todo lo que hemos probado, no obliga.
 

@@ -1,5 +1,7 @@
 # core-otherthree: ¿qué trae el tres del tercer paso, si no es el color?
 
+> **Nota del 30 de diciembre de 2026, integración 87.** Registrado como R14100 a R14108. Releído por `core-clocks` (misma línea): se mantiene con hipótesis (R14140). **PRECISIÓN a 3.1 y a la sección 6:** «cualquier cuerda cerrada» es demasiado. Hacen falta las cargas en un lado, la mano en el otro y los dos racionales; y que la clase sea una *carga* que se suma pide la izquierda sin girar. **Para M1 no está probado.** `core-review7` añade que en la izquierda girada sobreviven el recuento con peso, las masas en tercios y, con (1, 1, −2)/6, una cuenta de tres en tres (R14162 a R14165); falta ver si la materia de M1 la lleva. Y un reloj de cuatro separa igual materia de antimateria (R14142).
+
 - **Eslabón de la ley:** paso 3. ¿Qué entidad trae el 1/3, como el 1/2 trajo los fermiones? **Decisión en 4D que cambia:** se deja de buscar una fuerza o una partícula obligada por el tres. Lo que trae es una carga contada de tres en tres.
 - **Impuesto:** cuerda cerrada, D = 4, giro solo a la derecha con un tercio en los tres planos, nivel 1, cargas libres enteras (o medias).
 - **Deducido:** el compañero del tres existe siempre y está **fuera** del color, de la fuerza débil y de Y. En las 1177 cuerdas guardadas lo lleva toda partícula con mano y ninguna fuerza.

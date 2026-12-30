@@ -5,6 +5,8 @@
 
 # core-review8: repaso de la cadena, del reloj de cuatro horas y de las clases
 
+> **Nota del 30 de diciembre de 2026, integración 89.** **CORRECCIÓN a 1.3:** la hipótesis «toro girado igual en los dos lados» sobra (`core-review9`, R14343). La lista de R14261 queda como control.
+
 > **Nota del 30 de diciembre de 2026, integración 88.** Registrado como R14260 a R14267. Programa repetido, misma salida. Sus tres correcciones están puestas en R11480, R14203 y R14209, y la frase sobre M1 de `core-otherthree`, tachada. Para la pregunta final hay una propuesta de Astra (R8399, suya), en lectura en `core-review9`, sin conclusión.
 
 ## Para el propietario

@@ -1,0 +1,7 @@
+content 24, cost 1, extra current 0: closes = True
+content 23, cost 1, extra current 0: closes = False
+content 12, cost 1/2, extra current 0: closes = False
+content 12, cost 1/2, extra current 1: closes = True
+content 18, cost 3/4, extra current 1/2: closes = True
+content 12, cost 1/2, extra current 1/2: closes = False
+content 13, cost 1/2, extra current 1: closes = False

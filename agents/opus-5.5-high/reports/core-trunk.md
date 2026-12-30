@@ -1,5 +1,7 @@
 # LA LEY (texto para el propietario)
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12680 a R12690; un autor. Repetido al integrar, con la misma salida. «Que dura» no ha desaparecido de lo impuesto: es parte de la frase (c).
+
 **Hay una cuerda que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, ese mundo tiene 4 dimensiones.**
 
 En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Lo que cambia es cuántas direcciones quedan para vibrar.

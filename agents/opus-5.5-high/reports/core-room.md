@@ -4,6 +4,8 @@
 
 # core-room: ¿cuánto sitio dejan nuestras fuerzas a las otras seis direcciones?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** **CORRECCIÓN al §7** (R12683, R12684, `core-trunk`): el techo ya tiene una versión para interiores sin forma de espacio, un centenar de copias de cada gluon como mucho. «Dos grandes» ya no se impone (R12680); que duren, sí.
+
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12540 a R12551. Repetido al integrar, con la misma salida. Es un techo, no un freno: «dos grandes, seis no» sigue impuesto, y ahora se apoya en «cuerda débil».
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12540 a R12551, solo propuestas. Rama `opus-5.5-high/core-room`. Un autor, sin revisar. Programa: [core_room.py](../scripts/core_room.py), un segundo; salida en [core_room.txt](../data/core_room.txt).

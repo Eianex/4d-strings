@@ -4,6 +4,8 @@
 
 # core-push15: ¿alguna de las 15 direcciones libres de M56 sale hacia fuera?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12640 a R12651; un autor, condicional. Repetido al integrar, con la misma salida. Donde dice que «dos grandes y seis no» sigue impuesto, léase con R12680: lo que falta es la causa que sujete el interior y el dilatón.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12640 a R12651, solo propuestas. Rama `opus-5.5-high/core-push15`. Un autor, sin revisar, un lazo. Programa: [core_push15.py](../scripts/core_push15.py), medio minuto; salida en [core_push15.txt](../data/core_push15.txt). Sigue a `core-push`.
 
 ## 1. Una página para el propietario

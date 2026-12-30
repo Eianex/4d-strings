@@ -4,6 +4,8 @@
 
 # core-ends: la familia del segmento y las dos de los extremos
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12620 a R12629; un autor. Repetido al integrar, con la misma salida. Las 74 parejas de los extremos se han contado también con otro código en la prueba de la integración.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12620 a R12629, solo propuestas. Rama `opus-5.5-high/core-ends`. Un autor, sin revisar. Nivel árbol y supersimetría exacta. Programa: [core_ends.py](../scripts/core_ends.py), menos de un minuto; salida en [core_ends.txt](../data/core_ends.txt). Sigue a `core-open`.
 
 ## 1. Una página para el propietario

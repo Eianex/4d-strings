@@ -4,6 +4,8 @@
 
 # core-push: ¿la supersimetría rota sujeta o suelta al par 289 + 297 de M56?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Las otras direcciones ya se han mirado: con la misma hipótesis ninguna sale hacia fuera (R12642). El dilatón lleva carga, y quien la pague puede cambiar el signo (R12645). El plano de 1/3 refuerza el par, pero da la vuelta al campo 4 (R12648).
+
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12500 a R12509; R12448 y R12326 pasan a sustituidos. Condicional: no se conoce un vacío en el que solo el dilatón rompa la supersimetría a energía cero. Repetidas las seis órdenes al integrar, con la misma salida.
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12500 a R12509, solo propuestas. Rama `opus-5.5-high/core-push`. Un autor, sin revisar, un lazo. Programa: [core_push.py](../scripts/core_push.py); salida en [core_push.txt](../data/core_push.txt). Sigue a `core-stop` §6 y `core-grow` §3.

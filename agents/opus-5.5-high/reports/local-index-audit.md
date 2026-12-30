@@ -1,5 +1,7 @@
 # Auditoría del índice Z6-I: qué esconden los huecos de los resultados negativos
 
+> **Nota del 30 de diciembre de 2026, integración 76.** R6414 queda **sin confirmar**: su cuenta de fuerzas usa un corte del tamaño del error (R12668). No quiere decir que sea falsa.
+
 Tarea `index-audit`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Parte de model/opus-5.5-high 3d21d9d5.
 Identificadores propuestos: R6410 a R6419.
 

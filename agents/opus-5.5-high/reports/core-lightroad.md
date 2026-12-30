@@ -143,7 +143,7 @@ Con supercompañeras se cambia 50 por 25. *Esto sí dice algo que no se ve:* el 
 | Los dos | **4** | estimación solo en 8, 12, 16… |
 
 - *No usa* los topes 26 y 10, ni O1, ni el equilibrio de color.
-- Quita la cuerda **abierta** de D = 8 de core-attack, la que cumplía todos los hechos de la lista. Con color débil no tendría protón.
+- Quita la cuerda **abierta** de D = 8 de core-attack, la que cumplía todos los hechos de la lista. Con color débil no tendría protón. (core-closed, R14840 a R14847, sin integrar, la echa por otra vía: tiene taquiones.)
 - core-weakest ya tenía los dos hechos como caminos aparte. *Lo nuevo es cruzarlos:* cada uno tapa el hueco del otro.
 - Los dos hechos se miran a la misma distancia, entre 10⁻¹⁸ y 10⁻¹⁵ metros.
 

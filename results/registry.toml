@@ -69889,7 +69889,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13101"]
-assumptions = ["filters: own factor, whole charges, one heavy up allowed", "the count of 21 separate contents, three of them with loose fractional charges, read again in the stored file", "NOT run again while integrating; stored output read", "one author, unreviewed"]
+assumptions = ["filters: own factor, whole charges, one heavy up allowed", "the count of 21 separate contents, three of them with loose fractional charges, read again in the stored file", "2026-12-30, scope (core-swap, branch opus-5.5-high/core-swap c666d12c, proposed R13388, one author, not integrated yet): that all 18 are of the class of M1 is mostly a selection effect and is no evidence for the class; 17 of the 18 come from lists stored with a forces rule (17 of 234), lists without it give 1 of 191, level one gives 3 or 4 of 637, and 425 of the 433 contents with separate forces and whole charges are of this class", "NOT run again while integrating; stored output read", "one author, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13100_r13400_stored_data_of_integration_81", "agents/opus-5.5-high/reports/core-lists.md", "agents/opus-5.5-high/data/core_lists.json", "agents/opus-5.5-high/scripts/core_lists.py", "notes/e6-transposition-331.md"]
 
 [[result]]

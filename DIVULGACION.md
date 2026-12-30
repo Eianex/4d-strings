@@ -122,7 +122,9 @@ Lo que hemos mirado es qué significa «poco». Hay dos maneras de interactuar p
 
 Pues bien, para llegar a las 4 dimensiones **la segunda no parece hacer falta**. Hemos puesto la cuerda fuerte por dentro de las dos maneras que se conocen, y el mundo rival, el de 8 dimensiones, sigue sin salir. *No es una demostración. Esas dos maneras se apoyan en equivalencias muy comprobadas pero no probadas, y hay interiores raros donde nadie sabe hacer la cuenta.* Donde sí hace falta es en la prueba que contamos la otra vez, la de buscar una dimensión escondida que solo note la gravedad.
 
-**Qué viene.** Tres cuentas en marcha: si el punto de M61 aguanta con empujones de cinco y seis campos, si el equilibrio de M1 es exacto, y por qué son justo estas hermanas las que juntan las fuerzas. En todas ellas el color y la fuerza débil salen de dos copias que se intercambian, y puede que la razón sea esa.
+**Un aviso sobre las hermanas.** Las 18 mejores cuerdas de nuestras listas son todas hermanas de M1. Suena a que esa familia de cuerdas es especial, y no lo prueba: 17 de las 18 vienen de listas que ya habíamos filtrado por las fuerzas. *Es como buscar gente alta en un vestuario de baloncesto.* En las listas sin ese filtro solo pasa 1 de 191, más o menos la misma proporción que en otras clases de cuerdas, 3 o 4 de 637.
+
+**Qué viene.** Dos cuentas en marcha: si el punto de M61 aguanta con empujones de cinco y seis campos, y si el equilibrio de M1 es exacto.
 
 ## 30 de diciembre (decimoquinta entrada): M1 se pone la primera, con una pata coja, y la ley se queda en dos palabras
 

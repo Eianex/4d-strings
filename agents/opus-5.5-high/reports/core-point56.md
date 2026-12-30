@@ -2,6 +2,8 @@
 
 # core-point56: ¿cabe M56 en un solo punto con todas las pruebas a la vez?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** **PRECISIÓN** (`core-zeros56`): las cuatro parejas «sin masa» lo estaban hasta ocho valores; ganan término con 9 y con 12 (R12843, R12845).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** El campo 60 no puede ser el Higgs ligero con el par encendido: el par lo hace pesado con el 292 (R12620, `core-ends`). Las direcciones libres son 13, no 15 (R12640).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** **CORRECCIÓN.** Un segundo programa (R12400 a R12410, `core-check70`) confirma el vacío, las fuerzas que quedan y las tres familias con masa. **No** confirma que las tres fuerzas se junten: con las masas del propio punto fallan por 4,3 a 4,4 en 1/α. El 0,0 de aquí dejaba caer cada masa libremente hasta m_S, y esa libertad también ajustaría una fuerza fuerte de 0,12 a 0,58. Además: el Higgs ligero es sobre todo el campo 100, no el 60 (R12409, R12470); Q Q Q L mide 0,011, no 0,007; cuatro de las 41 parejas de más no tienen masa comprobada hasta ocho valores, y la más ligera pesaría unos 10¹² GeV, no 1,8 · 10¹⁴; los ceros sin explicar son 1445, no 496. R12088 pasa a sustituido.

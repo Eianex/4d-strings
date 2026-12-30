@@ -2,6 +2,8 @@
 
 # core-check70: segunda comprobación del punto de 28 valores de M56
 
+> **Nota del 30 de diciembre de 2026, integración 78.** **PRECISIÓN** (`core-zeros56`): 465 de los 1445 ceros tienen causa y quedan 980 (R12841); dos productos de dobletes usados en las fuerzas valen cero (R12844); el mejor error moviendo los tamaños es 3,5 (R12582).
+
 > **Nota del 30 de diciembre de 2026, integración 76.** Se afina el §6: el campo 60 no llega a ser el Higgs ligero porque el par lo hace pesado (R12620). Recuento de fuerzas confirmado con enteros: 41 (R12661).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12400 a R12410. Segundo programa de la misma línea, no una revisión de fuera. Repetidas al integrar todas las órdenes baratas, con la misma salida; `masses`, `deep` y la prueba exacta de ceros de las parejas se han leído de lo guardado.

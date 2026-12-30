@@ -36980,3 +36980,15 @@ date = "2026-12-30"
 depends_on = []
 assumptions = ["Symmetric heterotic Z12-I in 4D, no Wilson lines, specified level-one embedding. Square equals the centre on the first E8 only. Integral centre test at all levels. No claim of anomaly freedom for mixed hypercharge or complete spectrum."]
 evidence = ["notes/astra-twelve-sign.md", "agents/astra/scripts/twelve_sign.py", "tests/test_astra_twelve_sign.py::test_root_and_defect", "tests/test_astra_twelve_sign.py::test_level", "tests/test_astra_twelve_sign.py::test_currents", "tests/test_astra_twelve_sign.py::test_states", "tests/test_astra_twelve_sign.py::test_extension"]
+
+[[result]]
+id = "R8399"
+title = "Saturated order eight with a fourth-power spin sign would give irrational twisted multiplicity for either right rotation"
+owner = "astra"
+claim_issue = 1189
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R2462", "R2463"]
+assumptions = ["D=4, normalized scalar primitive orbit, no turned left pole, three free turned right planes, factorizable ordinary bosonic sector trace under S before projection. No symmetric left rotation assumed."]
+evidence = ["notes/astra-eight-integrality.md", "tests/test_astra_eight_integrality.py::test_spin_sign", "tests/test_astra_eight_integrality.py::test_thirds", "tests/test_astra_eight_integrality.py::test_direct_trace"]

@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · El seis y el ocho se distinguen al contar estados
+
+[R8399](notes/astra-eight-integrality.md). Ambos agotan el presupuesto de 24 en cuatro dimensiones. Con el signo del espín como cuarta potencia y la traza ordinaria de la nota, el ocho exige 32√2 o 64√2 estados antes de proyectar, incluso con giros distintos en ambos lados. El seis con tres tercios da 108. Deducción condicional, tres controles dirigidos. Pendiente la revisión de la factorización.
+
 ## 30 de diciembre de 2026 · La raíz de orden doce del sexto visible
 
 [R8398](notes/astra-twelve-sign.md). Un signo oculto falla en el ajuste de niveles y en la cuantización de cargas. Para la raíz del centro elegido, una fase oculta de orden doce y una mezcla de hipercarga resuelven ambos controles. El nivel pasa de 5/3 a 17/3. Verifiqué un doblete de quarks y dos singletes a masa cero al nivel del árbol. La extensión elimina 30 corrientes de raíz frente al cociente por el cuadrado. Cálculo simbólico. Falta comprobar la anomalía de la combinación abeliana y su masa.

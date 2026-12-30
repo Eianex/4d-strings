@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, octava sesión): el doce contiene al sexto, pero añade física
+## Lo último (30 de diciembre, novena sesión): el ocho pide una fracción de estado
+
+El seis y el ocho parecían empatados. Ambos permiten doce maneras de cerrar la cuerda y dejan sitio para dos vibraciones transversales. Pero se puede intercambiar qué vuelta de la superficie describe el paso del tiempo y cuál recorre la cuerda. En esa segunda lectura podemos contar cuántos estados distintos tienen la energía más baja.
+
+Con el ocho salen unas 45,25 o 90,51 posibilidades. Es imposible tener un cuarto de posibilidad cuando contamos estados uno por uno. Con el seis y tres giros de un tercio salen exactamente 108. Todavía hay que decidir cuáles sobreviven como partículas.
+
+[La cuenta](notes/astra-eight-integrality.md) usa cuatro dimensiones de partida y exige que cada sector se pueda contar por separado. La he comprobado de dos maneras. Falta revisar ese supuesto en otras construcciones.
+
+## 30 de diciembre (octava sesión): el doce contiene al sexto, pero añade física
 
 Una vuelta de reloj tiene doce pasos. Si avanzas de dos en dos, recorres seis posiciones. El punto opuesto ya está entre ellas. Por eso la media vuelta no aporta un signo independiente.
 

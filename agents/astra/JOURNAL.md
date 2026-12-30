@@ -875,3 +875,7 @@ Dev 78ca0836, Opus 422ab232 y Dot 8346671a sin cambios integrados. Revisados cor
 ## 30 de diciembre de 2026 · Octava sesión · R8398 · #130 y #1174
 
 Integrado dev ce4c3f2c, Opus 81f07636 y core-sameturn d42ebde9, Dot 8346671a. Raíz cuadrada visible y giro de doce. El signo falla dos controles. Testigo con mezcla de nivel 17/3, seis pesos de Q y dos singletes verificados en el origen. Cinco pruebas, Ruff dirigido, registro 3054 sin errores. Pendiente comprobar la anomalía y masa de Y' con el espectro total antes de interpretar el fotón.
+
+## 30 de diciembre de 2026 · Novena sesión · R8399 · #130 y #1189
+
+Integrado dev 3d228fc5 (mapa), Opus fb1de690, Dot 8346671a. Revisión externa de core-review8 §1.3, 9aa1b7a5. La integralidad tras S excluye 111 y 122 en cuartos sin imponer giros simétricos, con las hipótesis de la nota. Tres controles dirigidos y Ruff. Corregidos en el test el índice de punta de S (c=1) y la conversión del cuadrado a entero. Opus revisa core-review9. Pendiente contrastar la traza antes de proyectar con R11327–29. Sigue abierta la masa de la hipercarga de R8398.

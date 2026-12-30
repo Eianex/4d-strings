@@ -217,3 +217,9 @@ R11613 a R11619 quedan libres.
 - **Ampliación (R11622, R11623).** En E8 × E8 × E6 hay 12 cuerdas con nada girado bajo cero, no dos. Y hay tres con tres familias en N(E6⁴) − A2.
 - «Hipercarga más baja vista con tres familias, 17/3» en la versión A era con cargas enteras: con cargas 1/2 sueltas es 5/3 (R11543).
 - El orden de la frase «2 × 3» es el del giro derecho (R11621).
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- «2 × 3» puede cambiarse por «dos primos distintos» (`core-steps`, R11741).
+- **CORRECCIÓN (R11746).** El orden 12 tiene un solo giro con D = 4 a la derecha, (1, 4, 5)/12. El otro, (1, 5, 6)/12, falla en su segunda potencia. La conclusión no cambia.
+- La recomendación R11612 queda sustituida por R11791.

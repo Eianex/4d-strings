@@ -560,3 +560,16 @@
 ~m55|m50copias|la misma idea
 ~m52sexto|m30|allí el 1/6 es otra cosa
 ~m52sexto|leymodo|la otra manera de tener un 1/6
+~leytrespasos|leydos|el hecho observado del tercer paso
+~leytrespasos|leyporque|lo que falta para tener el 3
+~leytrespasos|leyversionb|otra manera de llegar al 4
+~leydosfuerzas|leyminimo|el mismo elemento, el más corto que da las dos fuerzas
+~leydosfuerzas|leytrespasos|la vía que no aguanta las líneas
+~leyd6lineas|leyd6|una de ellas es la misma cuerda
+~leyapaga|m43|le quedan solo los 12 portadores conocidos
+~leyapaga|m53|aquí falta la compañera
+~leyapaga|m55|aquí falta la compañera
+~leyapaga|m46|con paridad conserva una fuerza
+~leyapaga|m47|con paridad conserva una fuerza
+~leyapaga|m56|aquí funciona
+~leysieteocho|leyordenes|la misma pregunta en la versión A

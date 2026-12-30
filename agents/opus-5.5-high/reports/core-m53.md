@@ -202,3 +202,9 @@ R11654 a R11659 quedan libres.
 - Se ha repetido `core_m53.py all`: misma salida. La prueba rehace el valor de B − L de las partículas conocidas y los recuentos guardados.
 - **Signo.** El vector de B − L va con las cargas de mano contraria: aquí 6Y es menos la de `core-hyper`. Con el mismo criterio, B − L · Y = 2/3.
 - La criba «¿queda una fuerza de más sobre la materia?» no se ha pasado aquí a M54 ni a M55. En M55 queda un U(1) además de la hipercarga (R11589), y no se ha mirado sobre qué actúa.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- La criba se ha pasado a M55, que falla (R11680), y a M54, que la pasa con D = 0 entero (`core-forces`, R11726).
+- La carga B − L no es demasiado grande para un estado ligero (R11728). Con el escalar compañero de cada fermión neutro, M53 se libraría de la fuerza (R11725).
+- `left_over` vale con todos los escalares encendidos. Con una paridad cuenta de menos: hay que usar D = 0 del grupo entero.

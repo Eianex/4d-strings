@@ -1,6 +1,124 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, primera entrada): el 2 y el 3 juntos solo dejan un plano para el espacio
+## Lo último (30 de diciembre, segunda entrada): por qué que la materia no sea el espejo de la antimateria pide cuatro dimensiones
+
+**En una frase.** La ley 26 → 10 → 4 cabe ya en tres pasos, y el último se apoya en algo medido: un quark y un antiquark que giran igual no sienten las mismas fuerzas; eso solo puede pasar en cuatro dimensiones, si se aceptan las condiciones que ponemos.
+
+### 1. Los tres pasos
+
+Una cuerda vibra de lado, como la de una guitarra. No cuenta el tiempo ni la dirección en que avanza. Son **2** dimensiones que hay que sumar siempre al final.
+
+1. **24 + 2 = 26.** La cuerda más sencilla tiene 24 maneras de vibrar.
+2. **8 + 2 = 10.** Existen los electrones. Tienen espín 1/2: hay que darles dos vueltas para que vuelvan a estar igual. Para tenerlos, uno de los dos lados de la cuerda necesita compañeros de espín, y entonces le caben 8 direcciones.
+3. **(8 − 6) + 2 = 4.** La materia no es el espejo de la antimateria. Para eso, 6 de las 8 tienen que ser internas y girar, y quedan 2.
+
+Los dos primeros son conocidos desde hace décadas. Vamos al tercero.
+
+### 2. Qué es la mano de una partícula
+
+Una partícula sin masa avanza y a la vez gira sobre sí misma. Pon el pulgar de la mano derecha hacia donde avanza. Si gira como se cierran los dedos, es de **mano derecha**. Si gira al revés, es de **mano izquierda**.
+
+Con tres direcciones de espacio, avanza en una y quedan dos para girar. Dos direcciones son **un plano**. Hay un solo giro: + o −.
+
+Con más dimensiones hay más planos. Cada uno tiene su signo, y la mano es el **producto** de todos:
+
+- D = 4: 4 − 2 = 2 direcciones, 1 plano. La mano es un signo.
+- D = 6: 6 − 2 = 4 direcciones, 2 planos. La mano es signo × signo.
+- D = 8: 3 planos.
+- D = 10: 4 planos.
+
+La regla: cada dos dimensiones más, un plano más.
+
+### 3. Qué mano tiene la antipartícula
+
+La antipartícula de una partícula sin masa tiene las cargas contrarias **y gira al revés en todos los planos**. Cambian todos los signos. Contemos qué le pasa al producto:
+
+1. D = 4, un signo: + pasa a −. **La otra mano.**
+2. D = 6, dos signos: (+)(+) = + pasa a (−)(−) = +. **La misma mano.**
+3. D = 8, tres signos: + pasa a −. La otra.
+4. D = 10, cuatro signos: la misma.
+
+Se alternan. Puedes seguir tú: en D = 12, con cinco planos, sería otra vez la otra.
+
+### 4. Lo que se ha medido
+
+Un quark de mano izquierda siente la fuerza débil. ¿Hay algún **antiquark de mano izquierda** que la sienta? No. Es la antipartícula del quark de mano derecha, y ninguno de los dos la nota.
+
+Imagina ahora un mundo de D = 6. Allí hay un quark izquierdo con fuerza débil. Su antipartícula tiene la misma mano, así que también es izquierda, y también nota la débil. Habría siempre un antiquark izquierdo que la siente. **No es lo que vemos.** Lo mismo pasa en D = 10.
+
+Queda D = 4. ¿Y D = 8? Por esta cuenta podría ser, pero para llegar ahí habría que girar un solo plano. Pedimos que los giros se compensen, y uno solo no tiene con qué compensarse. Dos planos sí: 1/3 − 1/3 = 0, y dan D = 6. Tres también: 1/3 + 1/3 + 1/3 = 1, una vuelta entera, y dan D = 4.
+
+*Demostrado a mano, con cuatro condiciones que ponemos nosotros: un lado de supercuerda, una sola operación, giros que se compensan y que el espacio sea lo que queda quieto.*
+
+### 5. Lo que esto no explica
+
+La mano se midió en laboratorios de un mundo de cuatro dimensiones. Así que no hemos descubierto por qué hay cuatro. Hemos encontrado que **dos hechos que parecían ajenos van atados**: que la materia no sea el espejo de la antimateria y que el espacio tenga tres direcciones.
+
+Tampoco sale el 3 obligado. Media vuelta no sirve, porque media vuelta a un lado y media al otro son lo mismo: no distingue una partícula de su contraria. Un tercio ya sí. Pero un cuarto también. El 3 es **el primero** que sirve, no el único.
+
+### 6. Una pista que se nos cayó
+
+Había otra idea muy bonita. El color tiene tres cargas y la fuerza débil dos. ¿Y si tener las dos fuerzas por separado obliga al 2 × 3?
+
+Empecemos con la gran fuerza de una supercuerda de 10 dimensiones y cortémosla con una operación. El *orden* es cuántas veces hay que repetirla para volver al principio.
+
+- Orden 2: aparece la débil. El color no.
+- Orden 3: aparece el color. La débil no.
+- Orden 4: otra vez solo la débil.
+- Orden 2 × 3 = 6: **las dos.**
+
+Y con seis dimensiones solo caben los órdenes 2, 3 y 4. Parecía redondo: dos fuerzas, luego cuatro dimensiones.
+
+Falla porque hay un segundo cuchillo: la **línea de Wilson**. Imagina un anillo con un campo magnético encerrado en el agujero. Un electrón que da la vuelta no toca el campo, pero su onda vuelve corrida: ha ganado una *fase*. Se ha medido, y se llama efecto Aharonov–Bohm. En una dimensión enrollada puede pasar lo mismo con cualquier carga.
+
+¿Por qué corta una fuerza? Una onda sin masa tiene que cerrar justa al dar la vuelta. Si vuelve corrida un tercio, tiene que doblarse un poco más para cerrar, y doblarse cuesta energía. Esa partícula de fuerza **gana masa** y su fuerza deja de llegar lejos. Las que no ganan fase siguen igual.
+
+Un ejemplo con seis cargas y tercios:
+
+- tres cargas con fase 0;
+- dos con fase 1/3;
+- una con fase 2/3.
+
+Una partícula de fuerza que cambia una carga por otra gana la diferencia. Dentro del grupo de tres la diferencia es 0: queda una fuerza de tres cargas, como el **color**. Dentro del grupo de dos, también: una de dos cargas, como la **débil**. Y todo con tercios, sin ningún 2.
+
+Así hemos encontrado tres cuerdas de seis dimensiones con el color y la débil separados: dos usan solo el 3 y una solo el 2. La gravedad en seis dimensiones exige que materia menos fuerzas sea 244, y las tres lo cumplen: 320 − 76, 278 − 34 y 288 − 44. *Calculado por código.* La pista ya no es una ley. Sirve para buscar cuerdas sin líneas.
+
+### 7. Cómo se apaga una fuerza que sobra
+
+Todas nuestras cuerdas traen fuerzas de más. La peor actúa sobre bariones y leptones: con ella no habría planetas. ¿Cómo se apaga una fuerza?
+
+Como lo hace el Higgs con la débil. Un campo que **nota** esa fuerza toma un valor en todo el espacio. El portador de la fuerza ya no viaja libre: choca con el campo en todas partes, gana masa y deja de llegar lejos. Hacen falta dos cosas:
+
+- que el campo note la fuerza que sobra. Si no la nota, no la frena;
+- que **no tenga espín**, y que no note el color ni la electricidad. Un campo con espín encendido señalaría una dirección en el vacío, y el espacio es igual en todas. Uno con carga apagaría también la luz.
+
+Un campo así, sin espín, se llama *escalar*. ¿Y si la cuerda no lo tiene? Aquí ayuda la **supersimetría**, que empareja cada partícula de espín 1/2 con una sin espín y las mismas cargas:
+
+1. La fuerza que sobra es bariones menos leptones. Sumada sobre una familia conocida no da cero: falta el neutrino de mano derecha, que nadie ha visto.
+2. Una cuerda siempre cuadra. Así que trae partículas neutras que tapan el hueco.
+3. Con supersimetría, cada una viene con su compañera sin espín.
+4. Esa compañera es justo el campo que hacía falta. Se enciende, y la fuerza se apaga.
+
+Las diez cuerdas de la versión B tienen supersimetría, y **las diez pasan esta prueba**. M53 y M55, de la versión A, no la tienen, y las dos fallan. Aquí la supersimetría hace un trabajo de verdad; no es un adorno. *El argumento es a mano; la prueba, calculada por código. Nadie ha visto esas compañeras: tendrían que ser pesadas.*
+
+### 8. La nueva cuerda de trabajo: M56
+
+Es una hija de M43, con un corte más. Tiene tres familias. ¿Qué gana?
+
+- **Un solo quark pesado.** El top pesa más de cien veces lo que el charm. M43 daba los dos iguales. En M56 solo uno pesa de entrada.
+- **Un protón más seguro.** Tiene partículas de más que podrían destruirlo. En M56 llevan una etiqueta, par o impar, que se lo prohíbe.
+
+¿Y qué falla primero? **Las fuerzas.** Las tres que conocemos cambian un poco con la energía. En una cuerda deberían encontrarse muy arriba. En M56, poniendo las masas a nuestro favor, solo se juntan cerca de 10⁹ GeV, en 7 de 12 casos mirados. A 10¹⁰ ya en ninguno. Es un margen muy estrecho, y M43 lo tenía mayor. Todavía no es nuestro universo: es la mejor mesa de trabajo.
+
+### 9. Lo que corregimos
+
+- En la entrada anterior escribimos que M55 dependía de un signo. No: le sobra una fuerza sobre protones y neutrones, y ninguno de sus campos neutros la nota. **Queda apartada.**
+- Dijimos en un informe que dos fuerzas separadas dan D = 4. Falta decir: sin líneas de Wilson.
+- «El quark necesita el 2 y el 3» es falso. Hay casos con el 2 solo.
+
+**Qué viene.** Poner masas de verdad en M56 y ver si las fuerzas y el protón aguantan juntos. Y buscar una razón para el 3 que no sea «el más corto».
+
+## 30 de diciembre (primera entrada): el 2 y el 3 juntos solo dejan un plano para el espacio
 
 **En una frase.** Hay otra manera de deducir las cuatro dimensiones: si la cuerda gira por dentro con el 2 y el 3 a la vez, solo queda sitio para un plano de espacio; y por primera vez tenemos cuerdas de la ley con tres familias y una hipercarga creíble, aunque a casi todas les sobra una fuerza que no existe.
 
@@ -91,7 +209,7 @@ Lo que comparan los datos es la hipercarga *dividida* por la fuerza débil. Con 
 2. dos débiles y un color: 14/3 ÷ 2 = 2,3. Mejor, pero el color queda el doble de fuerte que la débil, y a esa energía deberían ser iguales;
 3. dos de cada: 10/3 ÷ 2 = **5/3**, y las dos iguales.
 
-De 138 cuerdas, una lo hace con tres familias: **M55**. Su problema es otro. El campo que ata las dos fuerzas débiles no quiere encenderse: hacerlo cuesta energía. Quizá la primera corrección cuántica lo empuje. Es un solo signo, más o menos, y se está calculando.
+De 138 cuerdas, una lo hace con tres familias: **M55**. Su problema es otro. El campo que ata las dos fuerzas débiles no quiere encenderse: hacerlo cuesta energía. Quizá la primera corrección cuántica lo empuje. Es un solo signo, más o menos, y se está calculando. *(Corregido en la segunda entrada del día: ya no depende de eso. Le sobra una fuerza y queda apartada.)*
 
 ### 7. ¿Qué partícula trae el 1/6?
 

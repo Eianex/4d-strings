@@ -198,3 +198,7 @@ Una pregunta corta decide si M51 se cierra: ¿hay un punto con F = 0 hasta seis 
 ## Nota al integrar (29 de diciembre, integración 63)
 
 - Sección 5 y R11149: la clase de g de esta escritura. Desde otra madre M51 tiene los vacíos −1/6, −1/3, −1/2 (R11243). Los dos fallos de la sección 1 no cambian.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- M51 pasa la prueba de fuerzas de más con sus datos guardados (`core-forces`, sección 2). No se ha recalculado.

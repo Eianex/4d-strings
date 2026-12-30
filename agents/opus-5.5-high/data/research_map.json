@@ -7370,8 +7370,8 @@
     "R12860-R12866",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Resultado: las 18 son hermanas de M1. En una, M61, bastaría que todas las partículas de más pesaran lo mismo, 4 · 10¹⁵ GeV.",
-   "text": "Es una condición necesaria: dice qué masas harían falta, no las que da cada cuerda. Corrige lo que habíamos escrito, que ninguna cuerda junta las fuerzas con una sola masa: valía solo para las quince que habíamos mirado. A un lazo, sin la corrección propia de la cuerda. La cuenta de M61 se ha rehecho con otro código de la misma línea."
+   "reason": "Resultado: las 18 son hermanas de M1, sobre todo por cómo se guardaron las listas; no es una prueba a favor de esa clase. En una, M61, bastaría que todas las partículas de más pesaran lo mismo, 4 · 10¹⁵ GeV.",
+   "text": "Es una condición necesaria: dice qué masas harían falta, no las que da cada cuerda. De las 18, 17 salen de listas ya filtradas por las fuerzas, 17 de 234; en las listas sin ese filtro pasa 1 de 191, y en las cuerdas donde cada fuerza entra una sola vez, 3 o 4 de 637. Corrige lo que habíamos escrito, que ninguna cuerda junta las fuerzas con una sola masa: valía solo para las quince que habíamos mirado. A un lazo, sin la corrección propia de la cuerda. La cuenta de M61 se ha rehecho con otro código de la misma línea."
   },
   {
    "id": "higgsproton",

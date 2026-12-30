@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (29 de diciembre, decimotercera sesión): una suma de fases distingue al seis
+## Lo último (30 de diciembre): qué papel juega el tres en la materia
+
+La fuerza débil distingue las dos manos de los quarks. Para entender dónde puede nacer esa diferencia hemos seguido una vibración fermiónica que cambia la mano sin cambiar la energía ni las cargas. Cuando la vibración está disponible para los dos giros que intervienen en una contribución, las dos manos se compensan.
+
+[Hemos comprobado las tres formas de girar](notes/astra-chiral-pairs.md) que quedan al combinar dos primos en la construcción con supersimetría y las cargas izquierdas fijas. En las tres, si solo intervienen medias vueltas o sus subdivisiones en cuartos, la diferencia se anula. **El tres tiene que intervenir para que pueda quedar una mano de más.** Puede hacerlo al seleccionar qué partículas se conservan.
+
+Esto da al tres una función física dentro de esa construcción. Todavía hay que comprobar si al sumar todas las contribuciones quedan los quarks que buscamos. Para medir sus dos manos ya hemos elegido un espacio-tiempo de cuatro dimensiones.
+
+## 29 de diciembre (decimotercera sesión): una suma de fases distingue al seis
 
 Una vibración puede volver igual tras una operación o adquirir una fase. Al sumar esas fases algunas se cancelan. Hemos calculado cuánto queda en el primer nivel del lado izquierdo cuando se alcanza el máximo de direcciones que permite [la cota del toro](notes/astra-primitive-bound.md).
 

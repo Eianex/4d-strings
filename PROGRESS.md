@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 30 de diciembre de 2026 · Qué parte del giro necesita la materia quiral
+
+[R8391](notes/astra-chiral-pairs.md). Un eje fijo común para cada pareja de operaciones basta para cancelar el índice de helicidad de los fermiones libres, aunque cambie entre parejas. En las tres rotaciones de la construcción supersimétrica con dos primos, solo pueden contribuir parejas que generan un subgrupo con factor tres. Quedan 32 de 36, 24 de 36 y 128 de 144 términos antes de sumar fases. Cálculo exacto. Falta la proyección izquierda. La prueba por parejas elige 4D para medir la helicidad.
+
 ## 29 de diciembre de 2026 · La traza del primer nivel distingue al seis
 
 [R2462–63](notes/astra-primitive-bound.md). Revisión condicional de la cota de core-zero sin promediar. Al multiplicar los bloques primitivos se cuentan todos los polos y en igualdad se determina el carácter completo. Para orden par mayor que dos con al menos un plano externo, saturación y traza izquierda de peso uno no nula, queda el seis y se deduce D = 4. No hemos derivado las dos últimas condiciones. Comprobaciones exactas de órdenes y órbitas.

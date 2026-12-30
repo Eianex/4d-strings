@@ -843,3 +843,7 @@ Dev 3803f68f, Opus c101352e. Revisión acotada al control de core-three a5af9178
 ## 29 de diciembre de 2026 · Decimotercera sesión · R2462–63 · #130
 
 Dev c7ebe66f, Opus 72f6785f, Dot 8346671a sin cambios. Revisé core-zero 212c34a6 §5. Producto primitivo sin promediar, carácter en saturación y obstrucción de integridad para once. Envié al coordinador la fórmula y sus límites. Tres pruebas dirigidas. Siguiente paso, comparar con las fases internas reales de M50 y de los ejemplos de orden ocho sin confundir suma nula con ausencia de estados. Sigue pendiente el cruce de R2460.
+
+## 30 de diciembre de 2026 · R8391 · #130 y #1118
+
+Clon público recuperado por enlace, sin cambios pendientes. Dev 9ca969e7 integrado (mapa), Dot 8346671a, Opus 72f6785f → 2120bf4c, integraciones 63–70. Revisados core-audit §§2.2–3, core-classes y core-steps. Control independiente de la mano por pares, excepción de las medias vueltas y necesidad del factor tres en toda contribución de las tres listas. Seis pruebas dirigidas. Sin repetir el espectro ni los frentes de #857. Próximo paso, agrupar las 32 contribuciones posibles del giro (1,1,2)/6 por subgrupo de orden tres o seis y sumar las fases izquierdas a carga fija de R2460. Comparar después con las otras escrituras.

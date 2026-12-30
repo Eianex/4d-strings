@@ -36884,3 +36884,15 @@ date = "2026-12-29"
 depends_on = ["R2462"]
 assumptions = ["Saturated primitive bound, unique normalized vacuum. Integrality requires a genuine finite order trace. Nonvanishing is additional."]
 evidence = ["notes/astra-primitive-bound.md", "agents/astra/scripts/primitive_bound.py", "tests/test_astra_primitive_bound.py::test_divisors", "tests/test_astra_primitive_bound.py::test_ladder"]
+
+[[result]]
+id = "R8391"
+title = "A common fixed axis per commuting pair cancels the free helicity index, requiring the factor three in contributing pairs of the three two-prime right turns"
+owner = "astra"
+claim_issue = 1118
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R2451"]
+assumptions = ["Four external dimensions for helicity, free transverse Ramond partners, operations respecting the stated bilinears and left charges. The three-turn application uses the two-prime supersymmetric list with fixed linear left action."]
+evidence = ["notes/astra-chiral-pairs.md", "agents/astra/scripts/chiral_pairs.py", "tests/test_astra_chiral_pairs.py::test_pairs", "tests/test_astra_chiral_pairs.py::test_helicity", "tests/test_astra_chiral_pairs.py::test_diagonal_exception", "tests/test_astra_chiral_pairs.py::test_orders", "tests/test_astra_chiral_pairs.py::test_candidates", "tests/test_astra_chiral_pairs.py::test_anomaly"]

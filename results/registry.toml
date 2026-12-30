@@ -64797,7 +64797,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12367", "R12086"]
-assumptions = ["the eight-field term of the 27-value point is only 'not found zero'", "whether the pair is massive or stopped at the working point is not decided (core-stop, running)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["2026-12-30, integration 74: the eight-field term of the 27-value point is exactly zero, and the term 110 289 is real but does not hold the pair, since 110 adapts and 186 shifts (R12441, R12442)", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-close.md", "agents/opus-5.5-high/scripts/core_close.py", "agents/opus-5.5-high/data/core_close.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65063,3 +65063,147 @@ date = "2026-12-30"
 depends_on = ["R12240", "R12389"]
 assumptions = ["VERDICT", "COST: a light octet or weak triplet no longer refutes the law", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-levels.md", "agents/opus-5.5-high/scripts/core_levels.py", "agents/opus-5.5-high/data/core_levels.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12440"
+title = "At the 28-value point of M56 the pair 289, 297 is already on (X = 2.12 and 5.66); to six fields it enters W only through 110 186 289, 75 161 297, 93 197 297 and 75 297 times five products"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12088", "R12365"]
+assumptions = ["uses the 28-value point of core-point56, under review (core-check70)", "coefficients exact to four fields; the five products are only 'not zero'", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12440_r12451_stored_data_of_core_stop", "agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12441"
+title = "The 17 allowed terms of M56 with 289 or 297, five to eight fields and at most one field off, that contain neither 110 289 nor any of 75, 161, 93, 197, have coefficient exactly zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12440"]
+assumptions = ["exact cancellation in the program", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12442"
+title = "To seven fields the size 289 297 drops out of all F equations at that point: 110 289 = A fixes only 110, and fields 186 and 161 absorb the longer terms"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12440", "R12441"]
+assumptions = ["by hand", "not a proof that the vacuum exists at seven fields: the equations of 190 and 191 keep one lone product there, without the pair", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12443"
+title = "At eight fields four terms with 110 and without 289 remain; they scale as 1 / 289, so they weaken as the pair grows and cannot hold it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12442"]
+assumptions = ["for the scaling; the coefficients are not computed", "nine fields and more not looked at", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12444"
+title = "The growth of the pair is one of the 15 free directions of the 28-value point: 91 per cent of the pure pair direction lies in them; the pure pair alone pairs with field 186"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12440", "R12091"]
+assumptions = ["uses the 28-value point of core-point56, under review (core-check70)", "to four fields", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12440_r12451_stored_data_of_core_stop", "agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12445"
+title = "Of the pairs and trios of zero charge listed in core-close, only 289 + 297 is free at the 28-value point; field 25 and the pair 294, 301 are massive, the others contain odd fields"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12444", "R12365"]
+assumptions = ["sets that mix classes not looked at", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12446"
+title = "D = 0 of the whole hidden group and F = 0 to four fields have a solution for sqrt(X289 X297) from 0.001 to 300 times the stored one, always with 15 free directions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12444"]
+assumptions = ["uses the 28-value point of core-point56, under review (core-check70)", "reliable only to about three times (R12447); family masses and forces not followed along the way", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12440_r12451_stored_data_of_core_stop", "agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12447"
+title = "The expansion in fields stops being reliable at three times the stored size of the pair (X about 12), where the direction is about 1.5 times its symmetric size"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12446"]
+assumptions = ["size by hand: ln(size) = 2 v / M_P with v = M_P g sqrt(X) / 4 pi and 1/alpha = 19", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12440_r12451_stored_data_of_core_stop", "agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12448"
+title = "One-loop sign of the pair of M56 with dilaton breaking: positive with the five couplings known to be g, negative if the nine couplings among twisted fields are g too"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12322", "R12440"]
+assumptions = ["OPEN: decided by the size of nine three-field couplings", "dilaton alone, zero energy, no such vacuum found", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12449"
+title = "M60: the trio (S', S, V) is free to five fields at points A and B; at A six fields are not decided"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12369", "R12135"]
+assumptions = ["selection rules of core-third, not recomputed", "the trio is also on at the point Azc of core-charm60 (read from the stored values while integrating)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12450"
+title = "The direction opened by the pair 289, 297 is a segment, not a circle, as a four-dimensional spectrum of one hand requires"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12365"]
+assumptions = ["by hand, not checked with a program", "the D = 5 string is not built", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12451"
+title = "'Two directions large, six not' is imposed also at the working point of M56"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12446", "R12371"]
+assumptions = ["VERDICT", "that six are small is observed, not explained", "uses the 28-value point of core-point56, under review (core-check70)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-stop.md", "agents/opus-5.5-high/scripts/core_stop.py", "agents/opus-5.5-high/data/core_stop.txt", "notes/e6-transposition-331.md"]

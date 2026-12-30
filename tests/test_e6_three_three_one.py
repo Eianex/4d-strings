@@ -8699,3 +8699,28 @@ def test_r12080_r12431_stored_data_of_integration_74():
     levels = (data / "core_levels.txt").read_text()
     assert "rank 18 levels [2.0, 2.0, 2.0] k_Y 3.333333" in levels
     assert "net numbers: +3 Q, -3 d, -3 u, -3 anti-L or Higgs, +3 e | sums" in levels
+
+
+def test_r12440_r12451_stored_data_of_core_stop() -> None:
+    """The steps of the pair 289, 297 of M56 as stored, and the size formula by its own arithmetic."""
+    import math
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    text = (data / "core_stop.txt").read_text(encoding="utf-8")
+    pattern = r"S x (\S+): error (\S+), D (\S+) \| X289 (\S+), X297 (\S+), X110 (\S+) "
+    rows = re.findall(pattern + r".*? size x (\S+) .*?free directions (\d+)", text)
+    assert len(rows) >= 10
+    start = next(r for r in rows if float(r[0]) == 1)
+    s0 = math.sqrt(float(start[3]) * float(start[4]))
+    for scale, err, dterm, x289, x297, x110, size, free in rows:
+        assert float(err) < 1e-12 and float(dterm) < 1e-11 and int(free) == 15
+        x289, x297 = float(x289), float(x297)
+        if x289 > 1:
+            assert abs(math.sqrt(x289 * x297) / (float(scale) * s0) - 1) < 0.02
+            # ln(size) = 2 v / M_P, v = g sqrt(X) / 4 pi, 1/alpha = 19
+            v = math.sqrt(4 * math.pi / 19) * math.sqrt(min(x289, x297)) / (4 * math.pi)
+            assert abs(math.exp(2 * v) / float(size) - 1) < 0.03
+        assert float(x110) < 2.2
+    assert min(float(r[0]) for r in rows) <= 0.001 and max(float(r[0]) for r in rows) >= 300

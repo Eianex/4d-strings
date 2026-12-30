@@ -1,0 +1,318 @@
+
+right neutrino in each family: False
+N = 1: hours that forbid p -> e+ pi0: [] | all decays: [] | all decays, cubic too: [] | none of it: [2]
+      shortest: None None
+N = 2: hours that forbid p -> e+ pi0: [2, 4] | all decays: [2] | all decays, cubic too: [2] | none of it: []
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+N = 3: hours that forbid p -> e+ pi0: [3, 6] | all decays: [3, 6] | all decays, cubic too: [3, 6] | none of it: [2]
+      shortest: 3 [(1, 0, 'cubic'), (2, 0, 'cubic')]
+        n = 2 {'stops no e+pi0': 1, 'stops no e+pi0, cubic too': 1}
+        n = 3 {'stops e+pi0 only': 4, 'stops all': 2, 'stops all, cubic too': 2, 'stops no e+pi0': 2}
+        n = 4 {}
+        n = 5 {}
+        n = 6 {'stops e+pi0 only': 4, 'stops all': 2, 'stops all, cubic too': 2, 'stops no e+pi0': 2}
+        n = 7 {}
+        n = 8 {}
+        n = 9 {}
+        n = 10 {}
+        n = 11 {}
+        n = 12 {}
+N = 4: hours that forbid p -> e+ pi0: [2, 4, 8] | all decays: [2, 4] | all decays, cubic too: [2, 4] | none of it: []
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+N = 5: hours that forbid p -> e+ pi0: [5, 10] | all decays: [5, 10] | all decays, cubic too: [5, 10] | none of it: [2]
+      shortest: 5 [(1, 0, 'cubic'), (2, 0, 'cubic'), (3, 0, 'cubic'), (4, 0, 'cubic')]
+N = 6: hours that forbid p -> e+ pi0: [2, 3, 4, 6, 12] | all decays: [2, 3, 6, 12] | all decays, cubic too: [2, 3, 6] | none of it: []
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+
+right neutrino in each family: True
+N = 1: hours that forbid p -> e+ pi0: [] | all decays: [] | all decays, cubic too: [] | none of it: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      shortest: None None
+N = 2: hours that forbid p -> e+ pi0: [2, 4, 6, 8, 10, 12] | all decays: [2, 6, 10] | all decays, cubic too: [2, 6, 10] | none of it: [3, 5, 7, 9, 11]
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+N = 3: hours that forbid p -> e+ pi0: [3, 6, 9, 12] | all decays: [3, 6, 12] | all decays, cubic too: [3, 6, 12] | none of it: [2, 4, 5, 7, 8, 10, 11]
+      shortest: 3 [(1, 0, 'cubic'), (2, 0, 'cubic')]
+        n = 2 {'stops no e+pi0': 1, 'stops no e+pi0, cubic too': 1}
+        n = 3 {'stops e+pi0 only': 4, 'stops e+pi0 only, cubic too': 4, 'stops all': 2, 'stops all, cubic too': 2, 'stops no e+pi0': 2, 'stops no e+pi0, cubic too': 2}
+        n = 4 {'stops no e+pi0': 2, 'stops no e+pi0, cubic too': 2}
+        n = 5 {'stops no e+pi0': 4, 'stops no e+pi0, cubic too': 4}
+        n = 6 {'stops e+pi0 only': 4, 'stops e+pi0 only, cubic too': 4, 'stops all': 2, 'stops all, cubic too': 2, 'stops no e+pi0': 2, 'stops no e+pi0, cubic too': 2}
+        n = 7 {'stops no e+pi0': 6, 'stops no e+pi0, cubic too': 6}
+        n = 8 {'stops no e+pi0': 4, 'stops no e+pi0, cubic too': 4}
+        n = 9 {'stops e+pi0 only': 12, 'stops e+pi0 only, cubic too': 12, 'stops no e+pi0': 6, 'stops no e+pi0, cubic too': 6}
+        n = 10 {'stops no e+pi0': 4, 'stops no e+pi0, cubic too': 4}
+        n = 11 {'stops no e+pi0': 10, 'stops no e+pi0, cubic too': 10}
+        n = 12 {'stops all': 4, 'stops all, cubic too': 4, 'stops e+pi0 only': 8, 'stops e+pi0 only, cubic too': 8, 'stops no e+pi0': 4, 'stops no e+pi0, cubic too': 4}
+N = 4: hours that forbid p -> e+ pi0: [2, 4, 6, 8, 10, 12] | all decays: [2, 4, 6, 10, 12] | all decays, cubic too: [2, 4, 6, 10, 12] | none of it: [3, 5, 7, 9, 11]
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+N = 5: hours that forbid p -> e+ pi0: [5, 10] | all decays: [5, 10] | all decays, cubic too: [5, 10] | none of it: [2, 3, 4, 6, 7, 8, 9, 11, 12]
+      shortest: 5 [(1, 0, 'cubic'), (2, 0, 'cubic'), (3, 0, 'cubic'), (4, 0, 'cubic')]
+N = 6: hours that forbid p -> e+ pi0: [2, 3, 4, 6, 8, 9, 10, 12] | all decays: [2, 3, 6, 10, 12] | all decays, cubic too: [2, 3, 6, 10, 12] | none of it: [5, 7, 11]
+      shortest: 2 [(0, 1, 'cubic'), (1, 0, 'cubic')]
+
+baryon number modulo N, all conditions: [(2, []), (2, []), (3, []), (3, []), (4, []), (4, []), (5, []), (5, []), (6, []), (6, []), (7, []), (7, []), (8, []), (8, []), (9, []), (9, []), (10, []), (10, []), (11, []), (11, []), (12, []), (12, [])]
+
+levels (1, 1) hours of a clock that forbids p -> e+ pi0: {1: [], 2: [2, 4, 6, 8, 10, 12], 3: [3, 6, 9, 12], 4: [2, 4, 6, 8, 10, 12], 5: [5, 10], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+levels (2, 2) hours of a clock that forbids p -> e+ pi0: {1: [], 2: [2, 4, 6, 8, 10, 12], 3: [3, 6, 9, 12], 4: [2, 4, 6, 8, 10, 12], 5: [5, 10], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+levels (3, 3) hours of a clock that forbids p -> e+ pi0: {1: [], 2: [2, 4, 6, 8, 10, 12], 3: [3, 6, 9, 12], 4: [2, 4, 6, 8, 10, 12], 5: [5, 10], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+levels (1, 2) hours of a clock that forbids p -> e+ pi0: {1: [], 2: [2, 4, 6, 8, 10, 12], 3: [3, 6, 9, 12], 4: [2, 4, 6, 8, 10, 12], 5: [5, 10], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+levels (2, 1) hours of a clock that forbids p -> e+ pi0: {1: [2, 4, 6, 8, 10, 12], 2: [2, 4, 6, 8, 10, 12], 3: [2, 3, 4, 6, 8, 9, 10, 12], 4: [2, 4, 6, 8, 10, 12], 5: [2, 4, 5, 6, 8, 10, 12], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+levels (3, 1) hours of a clock that forbids p -> e+ pi0: {1: [3, 6, 9, 12], 2: [2, 3, 4, 6, 8, 9, 10, 12], 3: [3, 6, 9, 12], 4: [2, 3, 4, 6, 8, 9, 10, 12], 5: [3, 5, 6, 9, 10, 12], 6: [2, 3, 4, 6, 8, 9, 10, 12]}
+
+reading 0 A6^4-A6 [2, 10, 19, 8] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 64 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 40 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 50 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 94 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 1 A6^4-A6 [2, 33, 10, 10] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 60 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 64 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 36 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 60 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 2 A7^2 D5^2-A7 [13, 61, 102, 269] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 84 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 80 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 3 A7^2 D5^2-A7 [36, 61, 95, 274] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 224 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 32 100010 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 74 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 4 A7^2 D5^2-A7 [39, 61, 77, 299] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 212 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 144 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 60 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 5 A7^2 D5^2-A7 [43, 12, 23, 21] | weak doublets 24 real (6Y = 0, no colour) 10
+    x 256 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 384 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 6 A7^2 D5^2-A7 [48, 7, 51, 68] | weak doublets 34 real (6Y = 0, no colour) 20
+    x 128 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 7 A7^2 D5^2-A7 [48, 61, 68, 284] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 98 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 116 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 8 A7^2 D5^2-A7 [50, 14, 42, 13] | weak doublets 30 real (6Y = 0, no colour) 10
+    x 54 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+reading 9 A7^2 D5^2-A7 [52, 5, 14, 28] | weak doublets 36 real (6Y = 0, no colour) 20
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 288 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 192 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 10 A7^2 D5^2-A7 [52, 61, 68, 302] | weak doublets 32 real (6Y = 0, no colour) 16
+    x 64 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 48 100010 weak 1 colour 1 real doublets with odd hour: even
+    x 144 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 48 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 112 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 11 A7^2 D5^2-A7 [66, 10, 63, 380] | weak doublets 28 real (6Y = 0, no colour) 12
+    x 128 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 384 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 288 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 512 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 12 A7^2 D5^2-A7 [75, 5, 83, 138] | weak doublets 36 real (6Y = 0, no colour) 20
+reading 13 A7^2 D5^2-A7 [75, 5, 95, 142] | weak doublets 36 real (6Y = 0, no colour) 20
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 288 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 192 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 14 A7^2 D5^2-A7 [75, 21, 114, 371] | weak doublets 24 real (6Y = 0, no colour) 6
+    x 36 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 36 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 8 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 16 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 15 A7^2 D5^2-A7 [78, 28, 113, 363] | weak doublets 30 real (6Y = 0, no colour) 14
+    x 96 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+reading 16 A7^2 D5^2-A7 [85, 32, 61, 119] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 192 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+reading 17 A7^2 D5^2-A7 [86, 26, 113, 339] | weak doublets 32 real (6Y = 0, no colour) 14
+reading 18 A7^2 D5^2-A7 [88, 10, 114, 342] | weak doublets 30 real (6Y = 0, no colour) 12
+    x 32 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 120 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 272 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 19 A7^2 D5^2-A7 [88, 21, 64, 320] | weak doublets 24 real (6Y = 0, no colour) 6
+    x 8 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 20 A7^2 D5^2-A7 [88, 32, 112, 131] | weak doublets 30 real (6Y = 0, no colour) 14
+    x 128 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 256 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 21 A7^2 D5^2-A7 [89, 5, 69, 124] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1120 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 22 A7^2 D5^2-A7 [89, 5, 69, 124] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 848 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 23 A7^2 D5^2-A7 [90, 3, 61, 160] | weak doublets 28 real (6Y = 0, no colour) 12
+    x 192 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 128 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 24 A7^2 D5^2-A7 [92, 5, 83, 119] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 848 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 25 A7^2 D5^2-A7 [92, 5, 83, 119] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1120 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 26 A7^2 D5^2-D5 [5, 230, 24, 36] | weak doublets 30 real (6Y = 0, no colour) 16
+    x 416 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 27 A7^2 D5^2-D5 [5, 454, 25, 50] | weak doublets 30 real (6Y = 0, no colour) 12
+    x 160 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 6 100010 weak 1 colour 1 real doublets with odd hour: even
+reading 28 A7^2 D5^2-D5 [11, 305, 17, 21] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 120 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 48 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 29 A7^2 D5^2-D5 [14, 57, 4, 19] | weak doublets 38 real (6Y = 0, no colour) 14
+reading 30 A7^2 D5^2-D5 [14, 57, 4, 19] | weak doublets 38 real (6Y = 0, no colour) 14
+    x 64 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 31 A7^2 D5^2-D5 [19, 63, 6, 27] | weak doublets 34 real (6Y = 0, no colour) 20
+    x 128 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 128 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 32 A7^2 D5^2-D5 [32, 51, 11, 22] | weak doublets 30 real (6Y = 0, no colour) 12
+    x 48 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 384 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 288 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 33 A7^2 D5^2-D5 [32, 51, 19, 6] | weak doublets 30 real (6Y = 0, no colour) 12
+    x 160 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 448 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 384 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 34 A7^2 D5^2-D5 [36, 204, 24, 48] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 224 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 48 100010 weak 1 colour 1 real doublets with odd hour: even
+    x 192 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 80 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 35 A7^2 D5^2-D5 [37, 206, 24, 49] | weak doublets 28 real (6Y = 0, no colour) 14
+    x 196 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 72 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 96 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 36 A7^2 D5^2-D5 [94, 421, 11, 42] | weak doublets 36 real (6Y = 0, no colour) 18
+    x 16 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+reading 37 A7^2 D5^2-D5 [101, 400, 4, 48] | weak doublets 36 real (6Y = 0, no colour) 20
+reading 38 A7^2 D5^2-D5 [102, 399, 4, 48] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 704 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 39 A7^2 D5^2-D5 [102, 399, 4, 48] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1344 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 40 A7^2 D5^2-D5 [110, 521, 24, 13] | weak doublets 30 real (6Y = 0, no colour) 14
+    x 96 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 192 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 41 A7^2 D5^2-D5 [115, 499, 28, 20] | weak doublets 22 real (6Y = 0, no colour) 8
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 128 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 42 A7^2 D5^2-D5 [125, 489, 24, 4] | weak doublets 30 real (6Y = 0, no colour) 12
+    x 64 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 480 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 43 A8^3-A8 [15, 41, 70] | weak doublets 34 real (6Y = 0, no colour) 14
+reading 44 A8^3-A8 [20, 106, 357] | weak doublets 24 real (6Y = 0, no colour) 6
+    x 144 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 100010 weak 1 colour 1 real doublets with odd hour: even
+reading 45 A8^3-A8 [60, 155, 106] | weak doublets 30 real (6Y = 0, no colour) 14
+    x 80 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 224 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 256 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 46 A8^3-A8 [63, 138, 120] | weak doublets 26 real (6Y = 0, no colour) 12
+    x 132 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+reading 47 A8^3-A8 [68, 138, 140] | weak doublets 26 real (6Y = 0, no colour) 6
+    x 50 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 64 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 186 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 192 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 48 A8^3-A8 [75, 194, 373] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 64 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 256 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 128 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+reading 49 A8^3-A8 [75, 194, 373] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 48 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 80 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 160 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 160 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 50 A8^3-A8 [77, 142, 85] | weak doublets 26 real (6Y = 0, no colour) 6
+    x 220 010101 weak 1 colour 1 real doublets with odd hour: even
+reading 51 D6^4-D6 [12, 22, 97, 70] | weak doublets 38 real (6Y = 0, no colour) 14
+reading 52 D6^4-D6 [12, 22, 97, 70] | weak doublets 38 real (6Y = 0, no colour) 14
+    x 64 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 53 D6^4-D6 [12, 24, 38, 29] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 848 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 54 D6^4-D6 [12, 24, 38, 29] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1120 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 55 D6^4-D6 [12, 38, 39, 16] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 704 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 56 D6^4-D6 [12, 38, 39, 16] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1344 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 57 D6^4-D6 [12, 96, 95, 21] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 704 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 58 D6^4-D6 [12, 96, 95, 21] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1344 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 59 D6^4-D6 [16, 28, 40, 17] | weak doublets 34 real (6Y = 0, no colour) 16
+    x 128 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 192 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 320 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 60 D6^4-D6 [22, 28, 33, 21] | weak doublets 34 real (6Y = 0, no colour) 16
+    x 512 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 32 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 512 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 61 D6^4-D6 [22, 86, 109, 6] | weak doublets 38 real (6Y = 0, no colour) 24
+    x 384 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 224 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 320 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 62 D6^4-D6 [26, 33, 91, 64] | weak doublets 34 real (6Y = 0, no colour) 14
+    x 224 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 96 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 63 D6^4-D6 [26, 90, 93, 26] | weak doublets 34 real (6Y = 0, no colour) 18
+    x 48 100010 weak 1 colour 1 real doublets with odd hour: even
+reading 64 D6^4-D6 [33, 92, 97, 39] | weak doublets 34 real (6Y = 0, no colour) 20
+    x 136 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 64 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 152 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+reading 65 D6^4-D6 [36, 90, 94, 49] | weak doublets 34 real (6Y = 0, no colour) 20
+    x 168 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 80 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 134 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 10 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 66 D6^4-D6 [40, 46, 92, 71] | weak doublets 34 real (6Y = 0, no colour) 18
+    x 160 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 224 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 320 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 67 A9^2 D6-A9 [24, 6, 65] | weak doublets 32 real (6Y = 0, no colour) 8
+    x 1120 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 68 A9^2 D6-A9 [24, 6, 65] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 848 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 69 A9^2 D6-A9 [41, 32, 385] | weak doublets 34 real (6Y = 0, no colour) 16
+    x 192 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 96 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+reading 70 A9^2 D6-A9 [48, 38, 384] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 224 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 160 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+reading 71 A9^2 D6-A9 [160, 39, 514] | weak doublets 36 real (6Y = 0, no colour) 22
+reading 72 A9^2 D6-A9 [171, 39, 493] | weak doublets 22 real (6Y = 0, no colour) 8
+    x 84 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 84 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 184 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 73 A9^2 D6-A9 [171, 39, 493] | weak doublets 22 real (6Y = 0, no colour) 8
+    x 46 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 152 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+reading 74 A9^2 D6-A9 [208, 39, 510] | weak doublets 36 real (6Y = 0, no colour) 18
+    x 48 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 194 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 36 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 256 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 75 A11 D7 E6-A11 [48, 16, 1056] | weak doublets 46 real (6Y = 0, no colour) 32
+    x 16 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 224 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 76 A11 D7 E6-D7 [266, 19, 50] | weak doublets 26 real (6Y = 0, no colour) 0
+reading 77 A11 D7 E6-E6 [98, 117, 11, 18] | weak doublets 30 real (6Y = 0, no colour) 12
+reading 78 A11 D7 E6-E6 [200, 41, 12, 19] | weak doublets 32 real (6Y = 0, no colour) 12
+    x 256 010101 weak 1 colour 1 real doublets with odd hour: even
+    x 192 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 64 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 576 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 79 A12^2-A12 [105, 156] | weak doublets 24 real (6Y = 0, no colour) 8
+    x 4 100010 weak 1 colour 1 real doublets with odd hour: even
+    x 6 baryon parity weak 0 colour 0 real doublets with odd hour: odd
+    x 72 lepton parity weak 0 colour 0 real doublets with odd hour: odd
+    x 72 matter parity weak 0 colour 0 real doublets with odd hour: even
+reading 80 A17 E7-A17 [18, 263] | weak doublets 34 real (6Y = 0, no colour) 10
+    x 96 010101 weak 1 colour 1 real doublets with odd hour: even

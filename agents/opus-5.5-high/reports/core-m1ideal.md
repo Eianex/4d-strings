@@ -4,6 +4,8 @@
 
 # core-m1ideal: ¿es exacto el vacío de M1?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** B, comprobado con otro muestreo: −0,25 ± 0,02 (R13906). La duda de las colas largas queda resuelta.
+
 > **Nota del 30 de diciembre de 2026, integración 84.** El §10 decía que con 123 o 131 apagados siempre queda otro término en la ecuación. **No es así:** el producto de diez campos es el único hasta diez, y se anula si 59 y 115 van paralelos (R13622, `core-m1ten`). Con 131 apagado el punto aguanta doce campos, pero la pareja d ligera baja a 10³–10⁴ GeV y el electrón queda sin masa.
 
 > **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13300 a R13309; un autor. Las integrales no se han repetido; un test rehace los promedios de A y B. También afecta a P1 y P2 (R13446).

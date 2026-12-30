@@ -2,6 +2,8 @@
 
 # core-chain: la ley 26 → 10 → 4 dicha una sola vez
 
+> **Nota del 30 de diciembre de 2026, integración 88.** Deducida otra vez por la misma línea (`core-review8`, R14260): se mantiene con hipótesis. **Faltaba una:** el orden 8 llena el sitio, 2 × 12 = 24, y solo se excluye si el toro gira igual en los dos lados. D no cambia. Ninguna de las cinco frases sobra (R14262), y la más débil es la de «nada bajo cero».
+
 > **Nota del 30 de diciembre de 2026, integración 84.** «Una D impar deja una dirección interna quieta» vale con **una** operación; con varias se llega a D = 3 (R11822). D = 2 cae solo por el argumento de la mano, y R12520 cubre de 3 a 10. Hay que decir las dos cosas juntas.
 
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11480 a R11492, solo propuestas. Rama `opus-5.5-high/core-chain`. Un autor, sin revisar, a nivel árbol. Programa: [core_chain.py](../scripts/core_chain.py), menos de tres minutos; salida en [core_chain.txt](../data/core_chain.txt).

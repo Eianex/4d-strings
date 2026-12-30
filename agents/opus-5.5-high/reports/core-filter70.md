@@ -4,6 +4,8 @@
 
 # core-filter70: ¿cuál es nuestra mejor cuerda un peldaño por debajo de Cero?
 
+> **Nota del 30 de diciembre de 2026, integración 88.** **CORRECCIÓN** (`core-protonthree`, R14245, R14246). `lists` y `lost` emparejan un doblete real consigo mismo, y ese término vale cero. Con paridad bariónica o leptónica quedan siempre dos dobletes de carga ±1/2 sin masa hasta el Higgs. «Parejas de más sin masa: ninguna» es falso para M59, 3 y 34: ninguna de las 70 pasa el filtro entero. Los recuentos por cargas y las trialidades se mantienen. Programa por corregir.
+
 > **Nota del 30 de diciembre de 2026, integración 78.** El error 0,21 de M59 es con masas libres. Por sus cargas necesita un reparto de 310 (R12863).
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-61. IDs R11900 a R11919, solo propuestas. Rama `opus-5.5-high/core-filter70`. Un autor, un programa, sin revisar, a nivel árbol y con supersimetría. Programa: [core_filter70.py](../scripts/core_filter70.py). Salidas: [core_filter70.txt](../data/core_filter70.txt) y [core_filter70.json](../data/core_filter70.json).

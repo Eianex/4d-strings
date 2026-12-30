@@ -1,0 +1,65 @@
+== turns
+turns with no still plane: 40
+  order  2 (1/2, 1/2, 1/2)      start 1/4    lowest of the powers 1/4    supercharge up to sign False
+  order  3 (1/3, 1/3, 1/3)      start 0      lowest of the powers 0      supercharge up to sign True
+  order  4 (1/4, 1/4, 1/2)      start 0      lowest of the powers 0      supercharge up to sign True
+  order  6 (1/6, 1/6, 1/3)      start -1/6   lowest of the powers -1/6   supercharge up to sign True
+  order  6 (1/6, 1/3, 1/2)      start 0      lowest of the powers -1/6   supercharge up to sign True
+  order  7 (1/7, 2/7, 3/7)      start -1/14  lowest of the powers -1/14  supercharge up to sign True
+  order  8 (1/8, 1/4, 3/8)      start -1/8   lowest of the powers -1/8   supercharge up to sign True
+  order  8 (1/8, 3/8, 1/2)      start 0      lowest of the powers -1/4   supercharge up to sign True
+  order 12 (1/12, 1/3, 5/12)    start -1/12  lowest of the powers -1/4   supercharge up to sign True
+  order 12 (1/12, 5/12, 1/2)    start 0      lowest of the powers -1/3   supercharge up to sign True
+no power below 0 3 (1/2, 1/2, 1/2) (1/3, 1/3, 1/3) (1/4, 1/4, 1/2)
+equal planes 4 (1/2, 1/2, 1/2) (1/3, 1/3, 1/3) (1/4, 1/4, 1/4) (1/6, 1/6, 1/6)
+g at 0 5 (1/3, 1/3, 1/3) (1/4, 1/4, 1/2) (1/6, 1/3, 1/2) (1/8, 3/8, 1/2) (1/12, 5/12, 1/2)
+g at 0, no power below 2 (1/3, 1/3, 1/3) (1/4, 1/4, 1/2)
+supercharge up to sign 9 (1/3, 1/3, 1/3) (1/4, 1/4, 1/2) (1/6, 1/6, 1/3) (1/6, 1/3, 1/2) (1/7, 2/7, 3/7) (1/8, 1/4, 3/8) (1/8, 3/8, 1/2) (1/12, 1/3, 5/12) (1/12, 5/12, 1/2)
+equal, supercharge 1 (1/3, 1/3, 1/3)
+equal planes, start by number of planes n and angle t
+  n 1 {'1/6': '-5/12', '1/4': '-3/8', '1/3': '-1/3', '1/2': '-1/4'}
+  n 2 {'1/6': '-1/3', '1/4': '-1/4', '1/3': '-1/6', '1/2': '0'}
+  n 3 {'1/6': '-1/4', '1/4': '-1/8', '1/3': '0', '1/2': '1/4'}
+  n 4 {'1/6': '-1/6', '1/4': '0', '1/3': '1/6', '1/2': '1/2'}
+== planes
+net copies of (3,2) with phase 1/3 minus 2/3; each comes once per plane, three planes
+  A4 roots 20: (number of (3,2), roots left over) -> possible net: {(1, 0): [0, 1]}
+  A5 roots 30: (number of (3,2), roots left over) -> possible net: {(1, 0): [0, 1]}
+  A7 roots 56: (number of (3,2), roots left over) -> possible net: {(1, 6): [0, 1]}
+  D5 roots 40: (number of (3,2), roots left over) -> possible net: {(2, 2): [0, 1, 2]}
+  D6 roots 60: (number of (3,2), roots left over) -> possible net: {(2, 2): [0, 1, 2]}
+  D7 roots 84: (number of (3,2), roots left over) -> possible net: {(2, 6): [0, 1, 2]}
+  D8 roots 112: (number of (3,2), roots left over) -> possible net: {(2, 14): [0, 1, 2]}
+  E6 roots 72: (number of (3,2), roots left over) -> possible net: {(3, 6): [0, 1, 2, 3]}
+  E7 roots 126: (number of (3,2), roots left over) -> possible net: {(4, 12): [0, 1, 2, 3, 4]}
+  E8 roots 240: (number of (3,2), roots left over) -> possible net: {(6, 30): [0, 3, 6]}
+== fourteen
+   A7^2 D5^2-A7 strings 7
+    planes + points: Q 0+3 u 0+3 d -9+12 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+    planes + points: Q 0+3 u 0+3 d 3+0 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 4 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d 0+3 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 2 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d 0+3 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 2 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d 3+0 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 4 | up {'one class': 1}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 2 | up {}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 2 | up {}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 3 | up {}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 3 | up {}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 5 | up {}
+    planes + points: Q 3+0 u 0+3 d 9-6 L 9-6 e 0+3 | k_Y 1.667 | Hu classes 5 | up {}
+    planes + points: Q 0+3 u 0+3 d 3+0 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 4 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d -3+6 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+   A7^2 D5^2-D5 strings 6
+    planes + points: Q 0+3 u 3+0 d 0+3 L 0+3 e 3+0 | k_Y 1.667 | Hu classes 0 | up {}
+    planes + points: Q 0+3 u 0+3 d -3+6 L 6-3 e 0+3 | k_Y 1.667 | Hu classes 1 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d -3+6 L 6-3 e 0+3 | k_Y 1.667 | Hu classes 1 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d -12+15 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 1 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d 0+3 L 15-12 e 0+3 | k_Y 1.667 | Hu classes 4 | up {}
+    planes + points: Q 0+3 u 0+3 d 0+3 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 1 | up {'one class': 1}
+    planes + points: Q 0+3 u 0+3 d -3+6 L 12-9 e 0+3 | k_Y 1.667 | Hu classes 6 | up {'one class': 1}
+    planes + points: Q 3+0 u 0+3 d 0+3 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+    planes + points: Q 3+0 u 0+3 d 0+3 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+    planes + points: Q 0+3 u 0+3 d 9-6 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+    planes + points: Q 0+3 u 0+3 d 9-6 L 0+3 e 0+3 | k_Y 1.667 | Hu classes 0 | up {}
+   A11 D7 E6-E6 strings 1
+    planes + points: Q 0+3 u 0+3 d -3+6 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 1 | up {}
+    planes + points: Q 0+3 u 0+3 d -3+6 L 3+0 e 0+3 | k_Y 1.667 | Hu classes 1 | up {}

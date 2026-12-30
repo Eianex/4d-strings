@@ -4,7 +4,99 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (vigesimotercera entrada) · La cadena 26 → 10 → 4, repasada desde cero: se sostiene con cinco frases puestas a mano, y la que más carga es la más débil
+
+**1. La cadena, rehecha (R14260 a R14264).** Cada dirección de espacio gasta 1/24 en cada manera de cerrar la cuerda. Hay 1 para gastar.
+
+1. *Sin operación:* 1 manera. Caben 24 ÷ 1 = 24. D = 24 + 2 = **26**.
+2. *Con un signo:* 1 + 2 = 3 maneras. Caben 24 ÷ 3 = 8. D = 8 + 2 = **10**.
+3. *Con el signo y un tercio de vuelta:* (1 + 2) × (1 + 3) = 12 maneras. Caben 24 ÷ 12 = 2. D = 2 + 2 = **4**.
+
+¿Por qué el 3 y no el 5? Un primo nuevo p multiplica las maneras por 1 + p. Con el 5 salen 3 × 6 = 18, y 24 ÷ 18 no llega a 2. Con el 3 salen 12, y caben 2 justas. No hace falta suponer D = 4.
+
+La cuenta descansa en cinco frases que ponemos nosotros. Las hemos quitado de una en una:
+
+| frase | qué quiere decir | si se quita |
+|---|---|---|
+| **Espín** | un lado de la cuerda es el de la supercuerda, el que da electrones | no hay signo, ni 10 |
+| **Una** | todo lo hace una sola operación repetida | vuelve D = 6 |
+| **Todo gira** | lo que no es espacio gira | vuelve cualquier D |
+| **Paso propio** | al repetir la operación sale el signo solo | vuelven D = 8 y D = 6 |
+| **Cero** | nada girado empieza bajo cero, por el lado de las cargas | desaparece la cuenta entera |
+
+No sobra ninguna. **La más débil es Cero, y es la que más carga:** no le conocemos causa en el paso 3, depende de cómo se escriba la cuerda, y M1 y M56 no la cumplen. *Segunda deducción de la misma línea, no una revisión de fuera.*
+
+**La lista más corta usa un dato.** «Cuerda cerrada que interactúa poco» y «un lado con espín» dan 26 y 10 como máximos. El 4 lo pone lo que vemos: el quark zurdo siente la fuerza débil y ningún antiquark zurdo la siente. Son dos frases y un dato en vez de cinco frases. Pero ese dato se midió en cuatro dimensiones: **encaja con el 4, no lo explica.**
+
+*Faltaba una hipótesis.* El orden 8 llena el sitio igual de bien, 2 × 12 = 24. Solo lo quitamos si el toro gira igual en los dos lados (R14261). Con un lado de cargas general, no está demostrado. El 4 no cambia, porque el orden 8 también da 4. Lo que queda condicionado es «solo la media vuelta o el tercio».
+
+**2. ¿Tres horas o cuatro? Cerrado: se quedan los dos (R14200 a R14212, R14265, R14266).** La entrada anterior lo dejaba abierto. El argumento era 4x = 0: si toda la materia lleva la misma hora x, un reloj de tres no sobrevive a las masas. Es correcto, pero «la misma hora para toda la materia» es una suposición. Hay otra manera de contar:
+
+| | quark izquierdo | contrario del quark derecho | Higgs |
+|---|---|---|---|
+| reloj de la **mano** | 1 | 1 | 2 |
+| reloj de la **especie** | 1 | −1 | 0 |
+
+El segundo cuenta quarks menos antiquarks, y funciona con tres horas y un solo Higgs. *Aviso:* en los quarks, ese reloj de tres es el propio color; lo nuevo estaría en los leptones.
+
+> **Observar solo elige el cuatro si toda la materia comparte una hora y el reloj sigue exacto hoy.** No hay dato que lo confirme ni que lo excluya.
+
+- Si fuera así, sería el conocido B − L contado de cuatro en cuatro: cada familia con 15 + 1 piezas, y nunca desintegración doble beta sin neutrinos. Verla quitaría el cuatro exacto, y no daría la razón al tres.
+- El giro (1, 1, −2)/6 no trae un reloj de cuatro. Su cubo gira media vuelta *dos* planos, no tres.
+- 24 + 2, 8 + 2 y 8 − 6 + 2 no dependen del reloj. 1/6, 1/72 y 1/144 son solo del camino del tercio.
+
+**3. «Cada manera girada empieza justo en cero», por el lado de las cargas, no elige el 2 × 3 (R14220 a R14225).** Parecía la pieza que faltaba para pasar de «como mucho» a «exactamente». Falta un término en la cuenta:
+
+> 1 = lo que gasta el espacio + lo que empieza por encima de cero + ceros interiores
+
+Los *ceros interiores* son formas de la cuerda en las que los estados, contados con su signo, se cancelan. Así, todo puede empezar en cero y sobrar sitio. Hay contraejemplos exactos en cuatro dimensiones, y en todos la materia distingue izquierda de derecha:
+
+| operación | gasta el espacio | sobra |
+|---|---|---|
+| un tercio solo | 2 × 4 ÷ 24 = 1/3 | 2/3 |
+| signo y media vuelta de tres planos, orden 4 | 2 × 6 ÷ 24 = 1/2 | 1/2 |
+| signo y dos medias vueltas, solo doses | cuenta de una operación, no vale aquí | – |
+
+Además depende de la escritura: la misma cuerda E₈ × E₈ de diez dimensiones la cumple escrita de una manera y no de otra. **Descartada como selector.** 24 ÷ maneras sigue siendo un techo sin razón conocida para llenarse.
+
+**4. ¿Es el 3 el número de planos? Cierto, pero es supersimetría con otras palabras (R14280 a R14289).** El lado que gira empieza en −1/2, y cada plano girado una fracción t lo sube t/2. Pedimos que acabe en cero:
+
+1. Dos planos iguales: t + t = 1, media vuelta. D = 6.
+2. Tres planos iguales: t + t + t = 1, **un tercio**. D = 4.
+3. La regla es t = 1 ÷ número de planos.
+
+Con tres planos iguales, eso es lo mismo que pedir que quede una supercarga, salvo un signo. Y «planos iguales» hay que ponerlo a mano: nada observado lo pide. La simetría sola prefiere al rival, la media vuelta. M1 y M56 giran (1, 1, −2)/6, con planos desiguales. *Las tres familias tampoco pueden ser hoy tres planos idénticos:* algunas mezclas entre quarks saldrían cero, y se miden las nueve distintas de cero.
+
+**5. El protón y las tres familias (R14240 a R14250).** Aquí sí aparece un tres:
+
+1. Las masas dejan contar solo bariones y leptones.
+2. La fuerza débil puede crear de golpe un barión y un lepton por familia: con tres familias, tres y tres.
+3. Un reloj exacto que impida al protón acabar en un positrón tiene que marcar cero tras ese salto, sin que un barión y un leptón sumen cero. *Entonces sus horas comparten un divisor con el número de familias.* Con tres familias, son múltiplo de 3. Con cuatro bastan 2.
+
+La idea es conocida en lo esencial. **No es una causa del tercio:** el protón también puede durar sin ningún reloj, y este no es el reloj del giro. Sirve para filtrar cuerdas.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| ¿tres horas o cuatro?, abierto | cerrado: los dos se quedan |
+| las cinco frases dejan solo la media vuelta o el tercio (R11480) | si además el toro gira igual en los dos lados; D no cambia |
+| la materia de M1 lleva una carga de más de dos horas (`core-otherthree`, 6) | no se sigue: solo que su clase es distinta de la opuesta |
+| tres de las 70 cuerdas pasan el filtro del protón, M59 entre ellas, con masa para todo lo que sobra (R11902, R11903) | **ninguna lo pasa entero.** El programa emparejaba un doblete consigo mismo, y eso no da masa: con esa protección quedan dos dobletes de carga 1/2 sin masa hasta que actúa el Higgs (R14245, R14246) |
+| M58, con el protón a salvo | igual: a cambio de esos dos dobletes |
+| el empujón de once campos de M1, hasta 4 · 10⁻⁴ y 10⁻² (R13842) | 3 · 10⁻⁵ y 10⁻³ como mucho |
+
+M59 y M58 siguen en reserva, con esta razón de más. El programa está por corregir.
+
+**7. M1, corto (R13900 a R13908).** Con once campos aparecía un empujón que podía tumbarla. Son tres números que tienen que sumar cero. Medidos: −0,004 ± 0,003, contra mitades de 0,015. **Compatible con cero, no demostrado**, y ninguna simetría lo obliga. Lo que la limita es lo de antes: con todos los campos encendidos aguanta nueve y cae con diez, confirmado con otro muestreo (−0,25 ± 0,02). *Un autor.* Las pruebas de equilibrio de M1 se paran aquí.
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61, en ese orden.** Ninguna medida se reproduce sin elegirla. Ni la mano, ni las masas, ni las familias, ni el protón piden el tercio de vuelta: no lo buscaremos en otra propiedad observada más.
+
+**Qué viene.** En marcha, sin conclusiones: `core-torsion` y `core-seen24`, de los fundamentos; `core-m1mark`, si M1 lleva la marca de la ley; y `core-review9`, que lee la respuesta que Astra ha propuesto (R8399, suyo) a lo que dejamos abierto del orden 8.
+
 ## 30 de diciembre de 2026 (vigesimosegunda entrada) · Lo que trae el tercer paso: una carga que separa la materia de la antimateria. Con tres horas o con cuatro, está por decidir
+
+> **Correcciones, 30 de diciembre, vigesimotercera entrada.** El punto 2 ya no está abierto: los dos relojes se quedan, y el cuatro solo gana si toda la materia comparte una hora y el reloj es exacto hoy (R14212). Al reloj de tres le basta contar quarks menos antiquarks, con un solo Higgs (R14200).
 
 **1. Qué trae el tercer paso (R14100 a R14108).** El paso 2 trajo un signo: bosones con más, fermiones con menos. Preguntábamos qué trae el 3.
 
@@ -1393,6 +1485,8 @@ El quark izquierdo gasta 1/3 + 1/4 + 1/60 = 3/5. Con carga entera fuera del colo
 *Registro: 65 resultados nuevos (R12120 a R12136, R12160 a R12171, R12180 a R12191, R12200 a R12211 y R12220 a R12231). Detalle técnico: secciones 483 a 487 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (sexta entrada) · La ley termina en un tercio de vuelta en tres planos. El otro 2 de nuestras cuerdas lo elegimos nosotros, y sirve para que un quark pese mucho más que los demás. M56 aguanta frente a 70 rivales, y la mejor de ellas, M59, no tiene un vacío que valga
+
+> **Corrección, 30 de diciembre, vigesimotercera entrada.** Ninguna de las 70 pasa entero el filtro del punto 3. La protección de M59 y la de M58 dejan dos dobletes de carga 1/2 sin masa hasta que actúa el Higgs: el programa los emparejaba consigo mismos (R14245, R14246).
 
 > **Corrección, 30 de diciembre, vigésima entrada.** Donde dice 7 de las 14 cuerdas con las cargas compensadas, son 5 (R13827).
 

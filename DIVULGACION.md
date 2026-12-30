@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, decimonovena entrada): contar, elegir y causar no son lo mismo
+## Lo último (30 de diciembre, vigésima entrada): contar de tres en tres
+
+**En una frase.** El número 3 deja una huella en nuestras cuatro dimensiones: una cuenta sencilla que decide qué choques entre partículas existen. Y sobre las tres familias, hemos aprendido cuándo salen de tres en tres y que esa condición la elegimos nosotros.
+
+### 1. Una cuenta que cabe en los dedos
+
+Coge un número y quítale grupos de tres hasta que no puedas más. Lo que sobra es lo que nos importa:
+
+> 1 deja 1. 2 deja 2. 3 deja 0. 4 deja 1. 5 deja 2. 6 deja… *sigue tú*.
+
+Es un reloj de tres horas. En **M1**, la cuerda con la que trabajamos, cada partícula lleva un 0, un 1 o un 2. La regla es esta: **un choque existe solo si la suma deja 1.**
+
+Una masa también es un choque: el de una partícula con el campo de Higgs. M1 usa dos campos de Higgs, uno que lleva un 1 y otro que lleva un 2. Probemos:
+
+1. **El top.** Sus dos mitades, la zurda y la diestra, llevan 0 y 0, y su Higgs lleva 1. Suma: 0 + 0 + 1 = 1. Deja 1. *Existe: el top pesa.*
+2. **El bottom.** Llevan 1 y 1, y su Higgs lleva 2. Suma: 1 + 1 + 2 = 4. Quita un grupo de tres: 4 − 3 = 1. *Existe: el bottom pesa.*
+3. **El propio Higgs.** Para pesar por su cuenta tendrían que chocar los dos: 1 + 2 = 3. Deja 0. *No existe: el Higgs queda ligero.*
+
+Ahora el charm: 0, 1 y un Higgs con 1. *Haz tú la suma.* Sale 2, y 2 no vale. El charm se queda sin masa.
+
+### 2. De dónde sale la cuenta
+
+En la cuerda hay seis direcciones que no vemos. Forman tres planos, y cada uno es una red de triángulos.
+
+Gira **un solo plano** un tercio de vuelta. Los triángulos caen encima de triángulos y nada ha cambiado. Eso es una simetría, y toda simetría deja una regla. Esta deja la nuestra: el 0, el 1 y el 2 dicen cuántos tercios de vuelta gasta cada partícula.
+
+¿Y si giras los tres planos a la vez? Es lo que se hace para construir la cuerda. Entonces 1/3 + 1/3 + 1/3 = 1, una vuelta entera, como no hacer nada. *Por eso la regla no sale de la construcción, sino de su hermana de un solo plano.* Comprobado con números exactos en los 128 campos neutros de M1.
+
+### 3. Lo que acierta y lo que falla
+
+| | con la regla entera | en el mundo |
+|---|---|---|
+| top, bottom, tau, muon | pueden pesar | pesan ✓ |
+| Higgs | ligero, sin tocar nada | ligero ✓ |
+| up, down, extraño, charm | masa cero | pesan ✗ |
+| protón | la regla no lo protege | dura muchísimo ✗ |
+
+Lo del Higgs es bonito: normalmente hay que ajustarlo a mano. Pero el precio es alto, y no es mala suerte de M1. Al sumar los números de todas las partículas sale una cuenta obligada:
+
+> **Higgs = 1 + (lo que falta en los quarks de tipo down) − (lo que falta en los electrones y sus primos)**
+
+- Si no falta nada: 1 + 0 − 0 = 1. Y 1 es lo permitido, así que el Higgs pesa muchísimo. *Mal.*
+- En M1 falta un 2 en los quarks: 1 + 2 − 0 = 3, que deja 0. El Higgs es ligero, y a cambio hay quarks sin masa.
+
+O sea, con esta regla entera no se puede tener todo. *Demostrado a mano, para cuerdas con cargas enteras y sin más parejas ligeras.* Nos ahorra buscar algo que no existe.
+
+¿Y romper la regla un poquito? Lo hemos mirado. Para que el quark extraño pese lo suyo hace falta romperla en una décima. El equilibrio aguanta una millonésima. Ese punto de M1 se queda en la reserva: es el más firme que tenemos, pero le faltan cuatro quarks.
+
+### 4. ¿Y las tres familias?
+
+La materia viene en tres copias: el electrón, el muon y el tau son iguales salvo en la masa. ¿Las hace el tercio de vuelta?
+
+**Paso 1: los puntos quietos de un plano.** Pinta una red de triángulos y gírala un tercio alrededor de una esquina. ¿Qué puntos no se mueven? La esquina, el centro de un triángulo que apunta hacia arriba y el centro de uno que apunta hacia abajo. **Tres puntos.** (Las demás esquinas y centros son copias de esos.)
+
+**Paso 2: tres planos.** Cada plano aporta 3: 3 × 3 × 3 = **27** sitios donde puede quedarse pegada una partícula.
+
+**Paso 3: repartirlos.** Aquí la cuerda es especial. Tiene dos lados, y solo giramos uno, el derecho. Por eso los 27 sitios no son todos copias. Una parte solo son etiquetas, que unen el lado que gira con el lado de las cargas. Con etiquetas distintas, las partículas son distintas, no copias. La cuenta es:
+
+> copias × copias × etiquetas = 27
+
+Y las etiquetas dependen de cómo esté hecho el espacio interno. Hay dos maneras posibles:
+
+| espacio interno | etiquetas | la cuenta | puntos quietos que son copias |
+|---|---:|---|---:|
+| el más trabado (se llama E₆) | 3 | 3 × 3 × 3 = 27 | **3** |
+| tres planos sueltos | 27 | 1 × 1 × 27 = 27 | **1** |
+
+Con el primero, cada partícula sale tres veces y las familias son 3, 6, 9, 12… Con el segundo salen de una en una. Lo hemos calculado: con el primero, solo múltiplos de tres. Con el segundo, 1, 2, 3, 4, 5, 6, 7, 8, 9 y 12.
+
+**Paso 4: ¿nos obliga algo a usar el primero?** Hemos buscado una razón en lo que se observa, y no aparece. Hay una cuerda del segundo tipo con una sola familia, nuestras 12 fuerzas y ninguna carga rara suelta. No es nuestro mundo, porque tiene una familia y no tres. Pero demuestra que nada de lo demás prohíbe esa opción.
+
+*Conclusión honesta:* «de tres en tres» es un teorema, pero con una condición que elegimos nosotros. Y nuestras cuerdas de trabajo ni siquiera la cumplen. El tres de las familias sigue siendo algo que vemos, no algo que explicamos.
+
+### 5. Una prueba en marcha
+
+M1 tiene una pareja de quarks de más, demasiado ligera, que estropea dos cosas a la vez. ¿Por qué es ligera? Por la misma cuenta: le falta un 2, y ninguno de los campos encendidos lleva un 2.
+
+Hay un campo que sí lo lleva, el 104. Encenderlo parece curar la pareja, pero trae un problema: dos campos con un 2 suman 4, y 4 deja 1. *Se abre un choque nuevo*, que puede tirar el equilibrio, y su tamaño no está calculado.
+
+*Son cuentas de una sola persona del equipo, y otra las está repasando.* Hace poco celebramos algo así en la cuerda M61 y tuvimos que retirarlo. Esta vez esperamos.
+
+### 6. Dónde estamos
+
+M1 sigue siendo la primera para trabajar. Ninguna cuerda nuestra acierta todavía un número medido, y esta entrada no cambia la ley 26 → 10 → 4. También hemos corregido errores nuestros: una lista decía que 7 cuerdas de 14 tenían las cargas en equilibrio, y son 5. Un programa decía «sí» cuando era «no».
+
+## 30 de diciembre (decimonovena entrada): contar, elegir y causar no son lo mismo
+
+*Precisión, 30 de diciembre, vigésima entrada: el punto de M1 que protege el equilibrio tiene también un Higgs ligero sin ajuste, pero cuatro quarks le quedan sin masa. Está en reserva.*
 
 **En una frase.** El 26 y el 10 salen obligados por una cuenta. El 4 lo elegimos mirando nuestro mundo, y dos cosas distintas que vemos señalan el mismo 4. Qué lo *causa* sigue sin saberse.
 
@@ -1276,6 +1363,8 @@ Tiene una virtud: todas sus cargas son enteras. Las medias cargas sueltas no se 
 **Qué viene.** Dos cuentas en marcha, que todavía no dicen nada: si el charm de M56 puede bajar y cómo salen los neutrinos en las tres cuerdas. Después toca buscar qué cierra la puerta. El mejor candidato es la rotura de la supersimetría, la simetría que da a cada partícula una compañera. Puede empujar hacia dentro o hacia fuera, y aún no sabemos hacia dónde.
 
 ## 30 de diciembre (octava entrada): si hay quarks, tiene que haber electrones; y por qué las familias podrían venir de tres en tres
+
+*Precisión, 30 de diciembre, vigésima entrada: «de tres en tres» pide un espacio interno que elegimos nosotros. Con el otro posible hay una cuerda de una sola familia.*
 
 **En una frase.** La regla que lleva de 26 a 10 y a 4 dimensiones cabe en tres pasos. Con ella y unas pocas condiciones más, la materia solo puede venir en familias completas. Y si el giro es de un tercio, y se elige bien una pieza, las familias salen en grupos de tres.
 

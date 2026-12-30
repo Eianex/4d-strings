@@ -1,0 +1,180 @@
+$ states
+P1+0.05 H_u {'14.0': (0.9978, [0.996, 1.0], 'B', [-0.3333, -0.6667, 0.0]), '51.0': (0.0022, [0.0, 0.004], 'AB2', [-0.8333, -0.5, -0.6667])}
+P1+0.05 H_d {'39.1': (0.0034, [0.002, 0.005], 'AB', [-0.5, -0.8333, -0.6667]), '53.0': (0.9966, [0.995, 0.998], 'AB2', [-0.8333, -0.5, -0.6667])}
+   largest up coupling 2.7e-01 to 2.7e-01 | number to tune, GeV 2.6e+13 to 2.6e+14
+      up, light [0.242, 0.238, 0.253]
+      up, all [0.242, 0.238, 0.253]
+      up, heavy x log [0.0, 0.0, 0.0]
+      down, light [0.000262, 0.000145, 0.000339]
+      down, all [0.00114, 0.000958, 0.00172]
+      down, heavy x log [0.00249, 0.00179, 0.00434]
+      H_u L N x log [0.00337, 0.00037, 0.00594]
+      H_d H N x log [1.54, 1.5, 1.57]
+P2+0.2,56=0.01 H_u {'14.0': (0.9997, [0.999, 1.0], 'B', [-0.3333, -0.6667, 0.0]), '51.0': (0.0003, [0.0, 0.001], 'AB2', [-0.8333, -0.5, -0.6667])}
+P2+0.2,56=0.01 H_d {'39.1': (0.0001, [0.0, 0.0], 'AB', [-0.5, -0.8333, -0.6667]), '53.0': (0.9999, [1.0, 1.0], 'AB2', [-0.8333, -0.5, -0.6667])}
+   largest up coupling 6.7e-01 to 7.0e-01 | number to tune, GeV 1.3e+14 to 8.2e+14
+      up, light [1.88, 1.79, 1.91]
+      up, all [1.88, 1.79, 1.91]
+      up, heavy x log [0.0, 0.0, 0.0]
+      down, light [0.000652, 0.000114, 0.0048]
+      down, all [0.0172, 0.0124, 0.0294]
+      down, heavy x log [0.0591, 0.0372, 0.103]
+      H_u L N x log [0.00193, 0.000224, 0.0116]
+      H_d H N x log [1.81, 1.34, 2.27]
+P1 H_u {'14.0': (0.875, [0.0, 1.0], 'B', [-0.3333, -0.6667, 0.0]), '51.0': (0.125, [0.0, 1.0], 'AB2', [-0.8333, -0.5, -0.6667])}
+P1 H_d {'39.1': (0.875, [0.0, 1.0], 'AB', [-0.5, -0.8333, -0.6667]), '53.0': (0.125, [0.0, 1.0], 'AB2', [-0.8333, -0.5, -0.6667])}
+   largest up coupling 2.7e-01 to 9.0e-01 | number to tune, GeV 6.5e+14 to 2.6e+15
+      up, light [0.228, 0.224, 2.46]
+      up, all [0.228, 0.224, 2.46]
+      up, heavy x log [0.0, 0.0, 0.0]
+      down, light [0.0321, 6.53e-05, 0.0498]
+      down, all [0.0811, 0.00101, 0.0981]
+      down, heavy x log [0.0485, 0.00366, 0.055]
+      H_u L N x log [9.44e-06, 1.2e-06, 1.59]
+      H_d H N x log [6.89e-06, 9.12e-08, 1.55]
+P2 H_u {'14.0': (0.5224, [0.0, 0.998], 'B', [-0.3333, -0.6667, 0.0]), '51.0': (0.4776, [0.002, 1.0], 'AB2', [-0.8333, -0.5, -0.6667])}
+P2 H_d {'39.1': (0.5252, [0.001, 0.999], 'AB', [-0.5, -0.8333, -0.6667]), '53.0': (0.4748, [0.001, 0.999], 'AB2', [-0.8333, -0.5, -0.6667])}
+   largest up coupling 2.8e-01 to 8.9e-01 | number to tune, GeV 8.7e+14 to 1.8e+15
+      up, light [1.12, 0.254, 2.38]
+      up, all [1.12, 0.254, 2.38]
+      up, heavy x log [0.0, 0.0, 0.0]
+      down, light [0.0246, 4.7e-05, 0.0564]
+      down, all [0.159, 0.000419, 0.278]
+      down, heavy x log [0.282, 0.00135, 0.491]
+      H_u L N x log [1.07, 0.00542, 6.07]
+      H_d H N x log [0.926, 0.00119, 2.27]
+fields with opposite left charges: [] of 15
+H L N of three fields: {'37.0 103.0': ['48.0'], '51.0 128.0': ['17.0', '18.0', '19.0'], '106.0 103.0': ['91.0'], '125.0 53.0': ['17.0', '18.0', '19.0']}
+$ run
+m_S 1.0e+07 {'equal masses, measured top': 2.006, 'm^2 of H_u, H_d, Q3, u3 at m_S': [0.249, 1.0, 0.75, 0.499], 'top coupling at m_S and at the string': [0.704, 0.503]} | 1/alpha at the string x k/2 (1, 2, 3): [22.3 23.7 23.1]
+     no extra pairs 2.009 
+     with heavy fields of the point 1.969 
+     P2 with 104 and 56, with its heavy fields 1.961 
+     A = m0 2.42 
+     A = -m0 2.42 
+     A = 2 m0 None 
+     higgsino at m_S 1.507 
+     higgsino at 2 m_S 1.235 
+     gauginos at m_S (M = m0), higgsino light 2.104 
+     gauginos and higgsino at m_S 1.464 
+     top of the point P1 1.228 y_t at m_S 0.37 against 0.63
+     top of the point P1, heavy fields 1.192 y_t at m_S 0.36 against 0.63
+     H_u, H_d equal, squarks zero at the string 1.225 
+     squarks^2 = half 1.53 
+     squarks^2 = 2 None 
+m_S 1.5e+07 {'equal masses, measured top': 1.962, 'm^2 of H_u, H_d, Q3, u3 at m_S': [0.26, 1.0, 0.753, 0.506], 'top coupling at m_S and at the string': [0.7, 0.504]} | 1/alpha at the string x k/2 (1, 2, 3): [22.4 23.9 23.2]
+     no extra pairs 1.966 
+     with heavy fields of the point 1.926 
+     P2 with 104 and 56, with its heavy fields 1.918 
+     A = m0 2.348 
+     A = -m0 2.348 
+     A = 2 m0 None 
+     higgsino at m_S 1.488 
+     higgsino at 2 m_S 1.225 
+     gauginos at m_S (M = m0), higgsino light 2.054 
+     gauginos and higgsino at m_S 1.448 
+     top of the point P1 1.22 y_t at m_S 0.36 against 0.62
+     top of the point P1, heavy fields 1.184 y_t at m_S 0.36 against 0.62
+     H_u, H_d equal, squarks zero at the string 1.219 
+     squarks^2 = half 1.513 
+     squarks^2 = 2 None 
+m_S 3.0e+07 {'equal masses, measured top': 1.894, 'm^2 of H_u, H_d, Q3, u3 at m_S': [0.279, 1.0, 0.76, 0.519], 'top coupling at m_S and at the string': [0.693, 0.506]} | 1/alpha at the string x k/2 (1, 2, 3): [22.6 24.1 23.4]
+     no extra pairs 1.897 
+     with heavy fields of the point 1.859 
+     P2 with 104 and 56, with its heavy fields 1.85 
+     A = m0 2.239 
+     A = -m0 2.239 
+     A = 2 m0 None 
+     higgsino at m_S 1.457 
+     higgsino at 2 m_S 1.209 
+     gauginos at m_S (M = m0), higgsino light 1.976 
+     gauginos and higgsino at m_S 1.421 
+     top of the point P1 1.206 y_t at m_S 0.35 against 0.61
+     top of the point P1, heavy fields 1.171 y_t at m_S 0.35 against 0.61
+     H_u, H_d equal, squarks zero at the string 1.21 
+     squarks^2 = half 1.485 
+     squarks^2 = 2 5.715 
+m_S 1.0e+08 {'equal masses, measured top': 1.79, 'm^2 of H_u, H_d, Q3, u3 at m_S': [0.312, 1.0, 0.771, 0.541], 'top coupling at m_S and at the string': [0.681, 0.51]} | 1/alpha at the string x k/2 (1, 2, 3): [23.  24.5 23.8]
+     no extra pairs 1.793 
+     with heavy fields of the point 1.756 
+     P2 with 104 and 56, with its heavy fields 1.748 
+     A = m0 2.078 
+     A = -m0 2.078 
+     A = 2 m0 None 
+     higgsino at m_S 1.408 
+     higgsino at 2 m_S 1.185 
+     gauginos at m_S (M = m0), higgsino light 1.859 
+     gauginos and higgsino at m_S 1.379 
+     top of the point P1 1.185 y_t at m_S 0.34 against 0.59
+     top of the point P1, heavy fields 1.15 y_t at m_S 0.33 against 0.59
+     H_u, H_d equal, squarks zero at the string 1.193 
+     squarks^2 = half 1.44 
+     squarks^2 = 2 3.863 
+$ meet
+    ceiling, 3 TeV {1.0: 100000000.0, 1.1: 89000000.0, 1.2: 65000000.0, 1.3: 42000000.0, 1.4: 25000000.0, 1.5: 15000000.0, 1.7: 5400000.0, 1.9: 2200000.0, 2.0: 1500000.0}
+    ceiling, all at m_S {1.0: 90000000000.0, 1.2: 29000000000.0, 1.5: 1100000000.0, 1.7: 170000000.0, 2.0: 19000000.0}
+    equal masses {'m_S, GeV': 300000.0, 'tan beta': 2.56}
+    equal masses, heavy fields {'m_S, GeV': 370000.0, 'tan beta': 2.47}
+    equal masses, A = m0 {'m_S, GeV': None, 'tan beta': None}
+    squarks^2 = half {'m_S, GeV': 14000000.0, 'tan beta': 1.52}
+    Higgs +1 GeV (theory) {'m_S, GeV': 650000.0, 'tan beta': 2.4}
+    Higgs -1 GeV (theory) {'m_S, GeV': 150000.0, 'tan beta': 2.73}
+    all at m_S, M = m0, higgsino too {'m_S, GeV': 4500000000.0, 'tan beta': 1.27}
+proton floor 1.5e+07
+$ ratio
+squarks^2 / m^2(H_d) = 1.0 m_S 1.5e+07 {'ratio for tan beta 1': 2.93, 'ratio, from to': [1.41], 'tan beta at the ends': [1.5]} | half width 
+squarks^2 / m^2(H_d) = 1.0 m_S 3.0e+07 {'ratio for tan beta 1': 2.81, 'ratio, from to': [1.57, 6.66], 'tan beta at the ends': [1.37, 0.73]} | half width [0.91]
+squarks^2 / m^2(H_d) = 1.0 m_S 6.0e+07 {'ratio for tan beta 1': 2.69, 'ratio, from to': [1.83, 4.31], 'tan beta at the ends': [1.22, 0.82]} | half width [0.46]
+squarks^2 / m^2(H_d) = 0.5 m_S 1.5e+07 {'ratio for tan beta 1': 2.29, 'ratio, from to': [1.02, 7.7], 'tan beta at the ends': [1.5, 0.71]} | half width [1.46]
+squarks^2 / m^2(H_d) = 0.5 m_S 3.0e+07 {'ratio for tan beta 1': 2.2, 'ratio, from to': [1.16, 5.5], 'tan beta at the ends': [1.37, 0.73]} | half width [0.98]
+squarks^2 / m^2(H_d) = 0.5 m_S 6.0e+07 {'ratio for tan beta 1': 2.13, 'ratio, from to': [1.4, 3.5], 'tan beta at the ends': [1.22, 0.82]} | half width [0.49]
+$ higgsino
+control, m_g = m_S: gap here and in core_m1scale.py 0.007437559234625208 0.00743754511347037
+{'ceiling by tan beta, gauginos 3 TeV': {1.0: 1e+16, 1.2: 1e+16, 1.5: 380000000000.0, 1.7: 1500000000.0, 2.0: 40000000.0}}
+quartic at 1e8, 1e10, 1e12 GeV: Standard Model [0.014, 0.0018, -0.0055] | distance to the supersymmetric value at tan beta 1 with light gauginos, higgsino heavy [np.float64(0.021), np.float64(0.0125), np.float64(0.0091)] | higgsino light [np.float64(0.0001), np.float64(-0.0233)] | all heavy [np.float64(0.0164), np.float64(0.004), np.float64(-0.0034)]
+wino mass left by the higgsino loop, m_S 3e+07: 1.3e+05 GeV
+wino mass left by the higgsino loop, m_S 1e+08: 4.2e+05 GeV
+wino mass left by the higgsino loop, m_S 1e+09: 4.2e+06 GeV
+gauginos 3e+03, higgsino = m_S {'ceiling': 1e+16, 'tan beta there': 1.04}
+gauginos 3e+03, higgsino = m_S / 3 {'ceiling': 1e+16, 'tan beta there': 1.07}
+gauginos 3e+03, higgsino = 2 m_S {'ceiling': 1e+16, 'tan beta there': 1.02}
+gauginos 3e+03, higgsino = m_S, A = m0 {'ceiling': 1e+16, 'tan beta there': 1.05}
+gauginos 3e+03, higgsino = m_S, squarks^2 = 2 {'ceiling': 1e+16, 'tan beta there': 1.04}
+gauginos 3e+03, higgsino = m_S, Higgs -1 GeV {'ceiling': 1e+16, 'tan beta there': 1.04}
+gauginos 3e+03, higgsino = m_S, top + 0.27 {'ceiling': 1e+16, 'tan beta there': 1.04}
+gauginos 3e+03, higgsino = m_S, without the finite part {'ceiling': 1e+16, 'tan beta there': 1.04}
+gauginos 1e+05, higgsino = m_S {'ceiling': 420000000000.0, 'tan beta there': 1.19}
+gauginos 1e+06, higgsino = m_S {'ceiling': 21000000000.0, 'tan beta there': 1.27}
+$ wino
+m_S 3e+07, wino 1e+05, gluino 3e+03 {'miss, factor 1': [1.72, 2.16], 'miss, factor 2': [0.97, 1.06], 'miss, factor 3': [0.69, 0.78]}
+m_S 3e+07, wino 1e+05, gluino 3e+04 {'miss, factor 1': [1.72, 2.16], 'miss, factor 2': [0.97, 1.06], 'miss, factor 3': [0.69, 0.78]}
+m_S 1e+08, wino 4e+05, gluino 3e+03 {'miss, factor 1': [2.08, 2.52], 'miss, factor 2': [1.29, 1.38], 'miss, factor 3': [0.76, 1.09]}
+m_S 1e+08, wino 4e+05, gluino 3e+04 {'miss, factor 1': [2.08, 2.52], 'miss, factor 2': [1.29, 1.38], 'miss, factor 3': [0.76, 1.09]}
+m_S 1e+09, wino 4e+06, gluino 3e+03 {'miss, factor 1': [2.29, 2.58], 'miss, factor 2': [1.61, 1.7], 'miss, factor 3': [1.33, 1.41]}
+m_S 1e+09, wino 4e+06, gluino 3e+04 {'miss, factor 1': [2.29, 2.58], 'miss, factor 2': [1.61, 1.7], 'miss, factor 3': [1.33, 1.41]}
+$ classes
+three planes together {'masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)': [1.0, 2.0, 2.0], 'cos^2 theta that keeps the window': [0.23, 0.47], 'tan beta': {'0.0': 1.96, '0.1': 1.77, '0.2': 1.56, '0.3': 1.31, '0.4': 0.99, '0.5': None}}
+plane 1 {'masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)': [1.0, 2.5, 1.5], 'cos^2 theta that keeps the window': [0.24, 0.39], 'tan beta': {'0.0': 1.96, '0.1': 1.8, '0.2': 1.59, '0.3': 1.32, '0.4': None, '0.5': None}}
+plane 2 {'masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)': [2.0, 1.5, 2.5], 'cos^2 theta that keeps the window': None, 'tan beta': {'0.0': 1.96, '0.1': 1.93, '0.2': 1.88, '0.3': 1.8, '0.4': None, '0.5': None}}
+plane 3 {'masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)': [-0.0, 2.0, 2.0], 'cos^2 theta that keeps the window': [0.15, 0.44], 'tan beta': {'0.0': 1.96, '0.1': 1.63, '0.2': 1.35, '0.3': 1.08, '0.4': 0.81, '0.5': None}}
+dilaton alone, all partners at m_S = 5e10, higgsino / m_S 0.0 tan beta 2.3214556469319567 | masses^2 H_u H_d Q3 u3 [0.28 1.53 2.11 1.35]
+dilaton alone, all partners at m_S = 5e10, higgsino / m_S 1.0 tan beta 1.403539396934414 | masses^2 H_u H_d Q3 u3 [0.02 1.53 2.02 1.17]
+dilaton alone, all partners at m_S = 5e10, higgsino / m_S 2.0 tan beta 1.1428098412328074 | masses^2 H_u H_d Q3 u3 [-0.17  1.53  1.96  1.05]
+dilaton alone, all partners at m_S = 5e10, higgsino / m_S 3.0 tan beta 1.0698585846086899 | masses^2 H_u H_d Q3 u3 [-0.24  1.53  1.93  1.  ]
+$ gauginos
+gauginos 3000.0 {'ceiling at tan beta 1, 1.5': [100000000.0, 15000000.0], 'ceiling for equal masses, tan beta there': [300000.0, 2.56], 'proton floor': 15000000.0, 'forces, m_S 1.5e+07': {'miss, factor 1': [1.63, 2.07], 'miss, factor 3': [0.06, 0.32], 'factor needed': [1.75, 1.875]}, 'forces, m_S 1.0e+08': {'miss, factor 1': [1.6, 2.04], 'miss, factor 3': [0.16, 0.29], 'factor needed': [1.75, 2.0]}}
+gauginos 30000.0 {'ceiling at tan beta 1, 1.5': [200000000.0, 29000000.0], 'ceiling for equal masses, tan beta there': [710000.0, 2.44], 'proton floor': 47000000.0, 'forces, m_S 1.5e+07': {'miss, factor 1': [2.36, 2.51], 'miss, factor 3': [0.61, 0.74], 'factor needed': [2.875, 3.125]}, 'forces, m_S 1.0e+08': {'miss, factor 1': [1.41, 1.8], 'miss, factor 3': [0.42, 0.51], 'factor needed': [2.875, 3.125]}}
+gauginos 300000.0 {'ceiling at tan beta 1, 1.5': [450000000.0, 62000000.0], 'ceiling for equal masses, tan beta there': [2100000.0, 2.28], 'proton floor': 150000000.0, 'forces, m_S 1.5e+07': {'miss, factor 1': [2.17, 2.61], 'miss, factor 3': [0.85, 0.95], 'factor needed': [9.0, 9.0]}, 'forces, m_S 1.0e+08': {'miss, factor 1': [1.82, 2.27], 'miss, factor 3': [0.79, 0.88], 'factor needed': [9.0, 9.0]}}
+gauginos m_S {'ceiling at tan beta 1, 1.5': [90000000000.0, 1100000000.0], 'ceiling for equal masses, tan beta there': [3500000.0, 2.25], 'proton floor': '2e10 (d = 0.01) to 1.7e11 (d = 0.1), core-protonmix', 'forces, m_S 5.0e+10': {'miss, factor 1': [3.93, 4.37], 'miss, factor 3': [2.68, 2.77], 'factor needed': [9.0, 9.0]}}
+$ gauh
+gauginos 3000.0 {'forces, m_S 1.0e+08': {'miss, factor 1': [1.46, 1.91], 'miss, factor 3': [0.16, 0.26], 'factor needed': [2.125, 2.25]}, 'forces, m_S 1.0e+10': {'miss, factor 1': [1.61, 2.06], 'miss, factor 3': [0.31, 0.4], 'factor needed': [2.5, 2.625]}}
+gauginos 30000.0 {'forces, m_S 1.0e+08': {'miss, factor 1': [1.95, 2.4], 'miss, factor 3': [0.42, 0.65], 'factor needed': [3.0, 3.125]}, 'forces, m_S 1.0e+10': {'miss, factor 1': [2.1, 2.54], 'miss, factor 3': [0.56, 0.8], 'factor needed': [3.5, 3.75]}}
+gauginos 300000.0 {'forces, m_S 1.0e+08': {'miss, factor 1': [2.44, 2.89], 'miss, factor 3': [0.82, 1.14], 'factor needed': [9.0, 9.0]}, 'forces, m_S 1.0e+10': {'miss, factor 1': [2.59, 3.03], 'miss, factor 3': [0.88, 1.28], 'factor needed': [9.0, 9.0]}}
+$ control
+m^2(H_u) by the program and 1 - 3/2 (1 - I): 0.1512246891516295 0.15122530080140817
+higgsino heavy | m_h at tan beta 2.2, m_S 1e6, gauginos 8 TeV, top 173.2: 122.8
+higgsino light | m_h at tan beta 2.2, m_S 1e6, gauginos 8 TeV, top 173.2: 125.9
+equal masses, higgsino at m_S, Higgs of the program too light by 0 GeV: ceiling 1.0e+16, tan beta 1.04
+equal masses, higgsino at m_S, Higgs of the program too light by 1 GeV: ceiling 1.0e+16, tan beta 1.04
+equal masses, higgsino at m_S, Higgs of the program too light by 3 GeV: ceiling 1.7e+09, tan beta 1.31
+equal masses, higgsino at m_S, Higgs of the program too light by 4 GeV: ceiling 1.3e+08, tan beta 1.40

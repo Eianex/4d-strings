@@ -1,0 +1,1144 @@
+{
+"states": {
+"P1+0.05": {
+"H_u": {
+"14.0": {
+"weight": 0.9978,
+"from, to": [
+0.996,
+1.0
+],
+"class": "B",
+"modular weights": [
+-0.3333,
+-0.6667,
+0.0
+]
+},
+"51.0": {
+"weight": 0.0022,
+"from, to": [
+0.0,
+0.004
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"H_d": {
+"39.1": {
+"weight": 0.0034,
+"from, to": [
+0.002,
+0.005
+],
+"class": "AB",
+"modular weights": [
+-0.5,
+-0.8333,
+-0.6667
+]
+},
+"53.0": {
+"weight": 0.9966,
+"from, to": [
+0.995,
+0.998
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"top": [
+0.271,
+0.275
+],
+"tuned, GeV": [
+258000000000000.0,
+115000000000000.0,
+95900000000000.0,
+137000000000000.0,
+203000000000000.0,
+133000000000000.0,
+25600000000000.0,
+185000000000000.0
+],
+"couplings, median least largest": {
+"up, light": [
+0.242,
+0.238,
+0.253
+],
+"up, all": [
+0.242,
+0.238,
+0.253
+],
+"up, heavy x log": [
+0.0,
+0.0,
+0.0
+],
+"down, light": [
+0.000262,
+0.000145,
+0.000339
+],
+"down, all": [
+0.00114,
+0.000958,
+0.00172
+],
+"down, heavy x log": [
+0.00249,
+0.00179,
+0.00434
+],
+"H_u L N x log": [
+0.00337,
+0.00037,
+0.00594
+],
+"H_d H N x log": [
+1.54,
+1.5,
+1.57
+]
+}
+},
+"P2+0.2,56=0.01": {
+"H_u": {
+"14.0": {
+"weight": 0.9997,
+"from, to": [
+0.999,
+1.0
+],
+"class": "B",
+"modular weights": [
+-0.3333,
+-0.6667,
+0.0
+]
+},
+"51.0": {
+"weight": 0.0003,
+"from, to": [
+0.0,
+0.001
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"H_d": {
+"39.1": {
+"weight": 0.0001,
+"from, to": [
+0.0,
+0.0
+],
+"class": "AB",
+"modular weights": [
+-0.5,
+-0.8333,
+-0.6667
+]
+},
+"53.0": {
+"weight": 0.9999,
+"from, to": [
+1.0,
+1.0
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"top": [
+0.67,
+0.697
+],
+"tuned, GeV": [
+127000000000000.0,
+291000000000000.0,
+665000000000000.0,
+291000000000000.0,
+628000000000000.0,
+431000000000000.0,
+821000000000000.0,
+289000000000000.0
+],
+"couplings, median least largest": {
+"up, light": [
+1.88,
+1.79,
+1.91
+],
+"up, all": [
+1.88,
+1.79,
+1.91
+],
+"up, heavy x log": [
+0.0,
+0.0,
+0.0
+],
+"down, light": [
+0.000652,
+0.000114,
+0.0048
+],
+"down, all": [
+0.0172,
+0.0124,
+0.0294
+],
+"down, heavy x log": [
+0.0591,
+0.0372,
+0.103
+],
+"H_u L N x log": [
+0.00193,
+0.000224,
+0.0116
+],
+"H_d H N x log": [
+1.81,
+1.34,
+2.27
+]
+}
+},
+"P1": {
+"H_u": {
+"14.0": {
+"weight": 0.875,
+"from, to": [
+0.0,
+1.0
+],
+"class": "B",
+"modular weights": [
+-0.3333,
+-0.6667,
+0.0
+]
+},
+"51.0": {
+"weight": 0.125,
+"from, to": [
+0.0,
+1.0
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"H_d": {
+"39.1": {
+"weight": 0.875,
+"from, to": [
+0.0,
+1.0
+],
+"class": "AB",
+"modular weights": [
+-0.5,
+-0.8333,
+-0.6667
+]
+},
+"53.0": {
+"weight": 0.125,
+"from, to": [
+0.0,
+1.0
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"top": [
+0.265,
+0.905
+],
+"tuned, GeV": [
+2450000000000000.0,
+1670000000000000.0,
+2590000000000000.0,
+2050000000000000.0,
+1750000000000000.0,
+651000000000000.0,
+1500000000000000.0,
+2250000000000000.0
+],
+"couplings, median least largest": {
+"up, light": [
+0.228,
+0.224,
+2.46
+],
+"up, all": [
+0.228,
+0.224,
+2.46
+],
+"up, heavy x log": [
+0.0,
+0.0,
+0.0
+],
+"down, light": [
+0.0321,
+6.53e-05,
+0.0498
+],
+"down, all": [
+0.0811,
+0.00101,
+0.0981
+],
+"down, heavy x log": [
+0.0485,
+0.00366,
+0.055
+],
+"H_u L N x log": [
+9.44e-06,
+1.2e-06,
+1.59
+],
+"H_d H N x log": [
+6.89e-06,
+9.12e-08,
+1.55
+]
+}
+},
+"P2": {
+"H_u": {
+"14.0": {
+"weight": 0.5224,
+"from, to": [
+0.0,
+0.998
+],
+"class": "B",
+"modular weights": [
+-0.3333,
+-0.6667,
+0.0
+]
+},
+"51.0": {
+"weight": 0.4776,
+"from, to": [
+0.002,
+1.0
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"H_d": {
+"39.1": {
+"weight": 0.5252,
+"from, to": [
+0.001,
+0.999
+],
+"class": "AB",
+"modular weights": [
+-0.5,
+-0.8333,
+-0.6667
+]
+},
+"53.0": {
+"weight": 0.4748,
+"from, to": [
+0.001,
+0.999
+],
+"class": "AB2",
+"modular weights": [
+-0.8333,
+-0.5,
+-0.6667
+]
+}
+},
+"top": [
+0.276,
+0.892
+],
+"tuned, GeV": [
+1080000000000000.0,
+1840000000000000.0,
+1110000000000000.0,
+1730000000000000.0,
+1690000000000000.0,
+1780000000000000.0,
+1570000000000000.0,
+869000000000000.0
+],
+"couplings, median least largest": {
+"up, light": [
+1.12,
+0.254,
+2.38
+],
+"up, all": [
+1.12,
+0.254,
+2.38
+],
+"up, heavy x log": [
+0.0,
+0.0,
+0.0
+],
+"down, light": [
+0.0246,
+4.7e-05,
+0.0564
+],
+"down, all": [
+0.159,
+0.000419,
+0.278
+],
+"down, heavy x log": [
+0.282,
+0.00135,
+0.491
+],
+"H_u L N x log": [
+1.07,
+0.00542,
+6.07
+],
+"H_d H N x log": [
+0.926,
+0.00119,
+2.27
+]
+}
+}
+},
+"run": {
+"1.0e+07": {
+"equal masses, measured top": 2.006,
+"m^2 of H_u, H_d, Q3, u3 at m_S": [
+0.249,
+1.0,
+0.75,
+0.499
+],
+"top coupling at m_S and at the string": [
+0.704,
+0.503
+],
+"no extra pairs": 2.009,
+"with heavy fields of the point": 1.969,
+"P2 with 104 and 56, with its heavy fields": 1.961,
+"A = m0": 2.42,
+"A = -m0": 2.42,
+"A = 2 m0": null,
+"higgsino at m_S": 1.507,
+"higgsino at 2 m_S": 1.235,
+"gauginos at m_S (M = m0), higgsino light": 2.104,
+"gauginos and higgsino at m_S": 1.464,
+"top of the point P1": 1.228,
+"top of the point P1, heavy fields": 1.192,
+"H_u, H_d equal, squarks zero at the string": 1.225,
+"squarks^2 = half": 1.53,
+"squarks^2 = 2": null
+},
+"1.5e+07": {
+"equal masses, measured top": 1.962,
+"m^2 of H_u, H_d, Q3, u3 at m_S": [
+0.26,
+1.0,
+0.753,
+0.506
+],
+"top coupling at m_S and at the string": [
+0.7,
+0.504
+],
+"no extra pairs": 1.966,
+"with heavy fields of the point": 1.926,
+"P2 with 104 and 56, with its heavy fields": 1.918,
+"A = m0": 2.348,
+"A = -m0": 2.348,
+"A = 2 m0": null,
+"higgsino at m_S": 1.488,
+"higgsino at 2 m_S": 1.225,
+"gauginos at m_S (M = m0), higgsino light": 2.054,
+"gauginos and higgsino at m_S": 1.448,
+"top of the point P1": 1.22,
+"top of the point P1, heavy fields": 1.184,
+"H_u, H_d equal, squarks zero at the string": 1.219,
+"squarks^2 = half": 1.513,
+"squarks^2 = 2": null
+},
+"3.0e+07": {
+"equal masses, measured top": 1.894,
+"m^2 of H_u, H_d, Q3, u3 at m_S": [
+0.279,
+1.0,
+0.76,
+0.519
+],
+"top coupling at m_S and at the string": [
+0.693,
+0.506
+],
+"no extra pairs": 1.897,
+"with heavy fields of the point": 1.859,
+"P2 with 104 and 56, with its heavy fields": 1.85,
+"A = m0": 2.239,
+"A = -m0": 2.239,
+"A = 2 m0": null,
+"higgsino at m_S": 1.457,
+"higgsino at 2 m_S": 1.209,
+"gauginos at m_S (M = m0), higgsino light": 1.976,
+"gauginos and higgsino at m_S": 1.421,
+"top of the point P1": 1.206,
+"top of the point P1, heavy fields": 1.171,
+"H_u, H_d equal, squarks zero at the string": 1.21,
+"squarks^2 = half": 1.485,
+"squarks^2 = 2": 5.715
+},
+"1.0e+08": {
+"equal masses, measured top": 1.79,
+"m^2 of H_u, H_d, Q3, u3 at m_S": [
+0.312,
+1.0,
+0.771,
+0.541
+],
+"top coupling at m_S and at the string": [
+0.681,
+0.51
+],
+"no extra pairs": 1.793,
+"with heavy fields of the point": 1.756,
+"P2 with 104 and 56, with its heavy fields": 1.748,
+"A = m0": 2.078,
+"A = -m0": 2.078,
+"A = 2 m0": null,
+"higgsino at m_S": 1.408,
+"higgsino at 2 m_S": 1.185,
+"gauginos at m_S (M = m0), higgsino light": 1.859,
+"gauginos and higgsino at m_S": 1.379,
+"top of the point P1": 1.185,
+"top of the point P1, heavy fields": 1.15,
+"H_u, H_d equal, squarks zero at the string": 1.193,
+"squarks^2 = half": 1.44,
+"squarks^2 = 2": 3.863
+}
+},
+"meet": {
+"ceiling, 3 TeV": {
+"1.0": 100000000.0,
+"1.1": 89000000.0,
+"1.2": 65000000.0,
+"1.3": 42000000.0,
+"1.4": 25000000.0,
+"1.5": 15000000.0,
+"1.7": 5400000.0,
+"1.9": 2200000.0,
+"2.0": 1500000.0
+},
+"ceiling, all at m_S": {
+"1.0": 90000000000.0,
+"1.2": 29000000000.0,
+"1.5": 1100000000.0,
+"1.7": 170000000.0,
+"2.0": 19000000.0
+},
+"equal masses": {
+"m_S, GeV": 300000.0,
+"tan beta": 2.56
+},
+"equal masses, heavy fields": {
+"m_S, GeV": 370000.0,
+"tan beta": 2.47
+},
+"equal masses, A = m0": {
+"m_S, GeV": null,
+"tan beta": null
+},
+"squarks^2 = half": {
+"m_S, GeV": 14000000.0,
+"tan beta": 1.52
+},
+"Higgs +1 GeV (theory)": {
+"m_S, GeV": 650000.0,
+"tan beta": 2.4
+},
+"Higgs -1 GeV (theory)": {
+"m_S, GeV": 150000.0,
+"tan beta": 2.73
+},
+"all at m_S, M = m0, higgsino too": {
+"m_S, GeV": 4500000000.0,
+"tan beta": 1.27
+}
+},
+"classes": {
+"three planes together": {
+"masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)": [
+1.0,
+2.0,
+2.0
+],
+"cos^2 theta that keeps the window": [
+0.23,
+0.47
+],
+"tan beta": {
+"0.0": 1.96,
+"0.1": 1.77,
+"0.2": 1.56,
+"0.3": 1.31,
+"0.4": 0.99,
+"0.5": null
+}
+},
+"plane 1": {
+"masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)": [
+1.0,
+2.5,
+1.5
+],
+"cos^2 theta that keeps the window": [
+0.24,
+0.39
+],
+"tan beta": {
+"0.0": 1.96,
+"0.1": 1.8,
+"0.2": 1.59,
+"0.3": 1.32,
+"0.4": null,
+"0.5": null
+}
+},
+"plane 2": {
+"masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)": [
+2.0,
+1.5,
+2.5
+],
+"cos^2 theta that keeps the window": null,
+"tan beta": {
+"0.0": 1.96,
+"0.1": 1.93,
+"0.2": 1.88,
+"0.3": 1.8,
+"0.4": null,
+"0.5": null
+}
+},
+"plane 3": {
+"masses^2 fall per cos^2 theta (H_u, H_d, Q3 = u3)": [
+-0.0,
+2.0,
+2.0
+],
+"cos^2 theta that keeps the window": [
+0.15,
+0.44
+],
+"tan beta": {
+"0.0": 1.96,
+"0.1": 1.63,
+"0.2": 1.35,
+"0.3": 1.08,
+"0.4": 0.81,
+"0.5": null
+}
+},
+"dilaton alone, m_S 5e10, higgsino 0 m_S": 2.32,
+"dilaton alone, m_S 5e10, higgsino 1 m_S": 1.4,
+"dilaton alone, m_S 5e10, higgsino 2 m_S": 1.14,
+"dilaton alone, m_S 5e10, higgsino 3 m_S": 1.07
+},
+"wino": {
+"P1+0.05": {
+"m_S 3e+07, wino 1e+05, gluino 3e+03": {
+"miss, factor 1": [
+1.72,
+2.16
+],
+"miss, factor 2": [
+0.97,
+1.06
+],
+"miss, factor 3": [
+0.69,
+0.78
+]
+},
+"m_S 3e+07, wino 1e+05, gluino 3e+04": {
+"miss, factor 1": [
+1.72,
+2.16
+],
+"miss, factor 2": [
+0.97,
+1.06
+],
+"miss, factor 3": [
+0.69,
+0.78
+]
+},
+"m_S 1e+08, wino 4e+05, gluino 3e+03": {
+"miss, factor 1": [
+2.08,
+2.52
+],
+"miss, factor 2": [
+1.29,
+1.38
+],
+"miss, factor 3": [
+0.76,
+1.09
+]
+},
+"m_S 1e+08, wino 4e+05, gluino 3e+04": {
+"miss, factor 1": [
+2.08,
+2.52
+],
+"miss, factor 2": [
+1.29,
+1.38
+],
+"miss, factor 3": [
+0.76,
+1.09
+]
+},
+"m_S 1e+09, wino 4e+06, gluino 3e+03": {
+"miss, factor 1": [
+2.29,
+2.58
+],
+"miss, factor 2": [
+1.61,
+1.7
+],
+"miss, factor 3": [
+1.33,
+1.41
+]
+},
+"m_S 1e+09, wino 4e+06, gluino 3e+04": {
+"miss, factor 1": [
+2.29,
+2.58
+],
+"miss, factor 2": [
+1.61,
+1.7
+],
+"miss, factor 3": [
+1.33,
+1.41
+]
+}
+}
+},
+"gauginos": {
+"P1+0.05": {
+"3e+03": {
+"ceiling at tan beta 1, 1.5": [
+100000000.0,
+15000000.0
+],
+"ceiling for equal masses, tan beta there": [
+300000.0,
+2.56
+],
+"proton floor": 15000000.0,
+"forces, m_S 1.5e+07": {
+"miss, factor 1": [
+1.63,
+2.07
+],
+"miss, factor 3": [
+0.06,
+0.32
+],
+"factor needed": [
+1.75,
+1.875
+]
+},
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+1.6,
+2.04
+],
+"miss, factor 3": [
+0.16,
+0.29
+],
+"factor needed": [
+1.75,
+2.0
+]
+}
+},
+"3e+04": {
+"ceiling at tan beta 1, 1.5": [
+200000000.0,
+29000000.0
+],
+"ceiling for equal masses, tan beta there": [
+710000.0,
+2.44
+],
+"proton floor": 47000000.0,
+"forces, m_S 1.5e+07": {
+"miss, factor 1": [
+2.36,
+2.51
+],
+"miss, factor 3": [
+0.61,
+0.74
+],
+"factor needed": [
+2.875,
+3.125
+]
+},
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+1.41,
+1.8
+],
+"miss, factor 3": [
+0.42,
+0.51
+],
+"factor needed": [
+2.875,
+3.125
+]
+}
+},
+"3e+05": {
+"ceiling at tan beta 1, 1.5": [
+450000000.0,
+62000000.0
+],
+"ceiling for equal masses, tan beta there": [
+2100000.0,
+2.28
+],
+"proton floor": 150000000.0,
+"forces, m_S 1.5e+07": {
+"miss, factor 1": [
+2.17,
+2.61
+],
+"miss, factor 3": [
+0.85,
+0.95
+],
+"factor needed": [
+9.0,
+9.0
+]
+},
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+1.82,
+2.27
+],
+"miss, factor 3": [
+0.79,
+0.88
+],
+"factor needed": [
+9.0,
+9.0
+]
+}
+},
+"m_S": {
+"ceiling at tan beta 1, 1.5": [
+90000000000.0,
+1100000000.0
+],
+"ceiling for equal masses, tan beta there": [
+3500000.0,
+2.25
+],
+"proton floor": "2e10 (d = 0.01) to 1.7e11 (d = 0.1), core-protonmix",
+"forces, m_S 5.0e+10": {
+"miss, factor 1": [
+3.93,
+4.37
+],
+"miss, factor 3": [
+2.68,
+2.77
+],
+"factor needed": [
+9.0,
+9.0
+]
+}
+}
+}
+},
+"higgsino": {
+"ceiling by tan beta, gauginos 3 TeV": {
+"1.0": 1e+16,
+"1.2": 1e+16,
+"1.5": 380000000000.0,
+"1.7": 1500000000.0,
+"2.0": 40000000.0
+},
+"gauginos 3e+03, higgsino = m_S": {
+"ceiling": 1e+16,
+"tan beta there": 1.04
+},
+"gauginos 3e+03, higgsino = m_S / 3": {
+"ceiling": 1e+16,
+"tan beta there": 1.07
+},
+"gauginos 3e+03, higgsino = 2 m_S": {
+"ceiling": 1e+16,
+"tan beta there": 1.02
+},
+"gauginos 3e+03, higgsino = m_S, A = m0": {
+"ceiling": 1e+16,
+"tan beta there": 1.05
+},
+"gauginos 3e+03, higgsino = m_S, squarks^2 = 2": {
+"ceiling": 1e+16,
+"tan beta there": 1.04
+},
+"gauginos 3e+03, higgsino = m_S, Higgs -1 GeV": {
+"ceiling": 1e+16,
+"tan beta there": 1.04
+},
+"gauginos 3e+03, higgsino = m_S, top + 0.27": {
+"ceiling": 1e+16,
+"tan beta there": 1.04
+},
+"gauginos 3e+03, higgsino = m_S, without the finite part": {
+"ceiling": 1e+16,
+"tan beta there": 1.04
+},
+"gauginos 1e+05, higgsino = m_S": {
+"ceiling": 420000000000.0,
+"tan beta there": 1.19
+},
+"gauginos 1e+06, higgsino = m_S": {
+"ceiling": 21000000000.0,
+"tan beta there": 1.27
+}
+},
+"gauginos, higgsino at m_S": {
+"P1+0.05": {
+"3e+03": {
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+1.46,
+1.91
+],
+"miss, factor 3": [
+0.16,
+0.26
+],
+"factor needed": [
+2.125,
+2.25
+]
+},
+"forces, m_S 1.0e+10": {
+"miss, factor 1": [
+1.61,
+2.06
+],
+"miss, factor 3": [
+0.31,
+0.4
+],
+"factor needed": [
+2.5,
+2.625
+]
+}
+},
+"3e+04": {
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+1.95,
+2.4
+],
+"miss, factor 3": [
+0.42,
+0.65
+],
+"factor needed": [
+3.0,
+3.125
+]
+},
+"forces, m_S 1.0e+10": {
+"miss, factor 1": [
+2.1,
+2.54
+],
+"miss, factor 3": [
+0.56,
+0.8
+],
+"factor needed": [
+3.5,
+3.75
+]
+}
+},
+"3e+05": {
+"forces, m_S 1.0e+08": {
+"miss, factor 1": [
+2.44,
+2.89
+],
+"miss, factor 3": [
+0.82,
+1.14
+],
+"factor needed": [
+9.0,
+9.0
+]
+},
+"forces, m_S 1.0e+10": {
+"miss, factor 1": [
+2.59,
+3.03
+],
+"miss, factor 3": [
+0.88,
+1.28
+],
+"factor needed": [
+9.0,
+9.0
+]
+}
+}
+}
+},
+"ratio": {
+"squarks^2 1, m_S 1.5e+07": {
+"ratio for tan beta 1": 2.93,
+"ratio, from to": [
+1.41
+],
+"tan beta at the ends": [
+1.5
+]
+},
+"squarks^2 1, m_S 3.0e+07": {
+"ratio for tan beta 1": 2.81,
+"ratio, from to": [
+1.57,
+6.66
+],
+"tan beta at the ends": [
+1.37,
+0.73
+]
+},
+"squarks^2 1, m_S 6.0e+07": {
+"ratio for tan beta 1": 2.69,
+"ratio, from to": [
+1.83,
+4.31
+],
+"tan beta at the ends": [
+1.22,
+0.82
+]
+},
+"squarks^2 0.5, m_S 1.5e+07": {
+"ratio for tan beta 1": 2.29,
+"ratio, from to": [
+1.02,
+7.7
+],
+"tan beta at the ends": [
+1.5,
+0.71
+]
+},
+"squarks^2 0.5, m_S 3.0e+07": {
+"ratio for tan beta 1": 2.2,
+"ratio, from to": [
+1.16,
+5.5
+],
+"tan beta at the ends": [
+1.37,
+0.73
+]
+},
+"squarks^2 0.5, m_S 6.0e+07": {
+"ratio for tan beta 1": 2.13,
+"ratio, from to": [
+1.4,
+3.5
+],
+"tan beta at the ends": [
+1.22,
+0.82
+]
+}
+}
+}

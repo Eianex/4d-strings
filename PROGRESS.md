@@ -4,6 +4,173 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 30 de diciembre de 2026 (decimoquinta entrada) · M1 pasa a primera candidata y M56 a segunda, de forma provisional: la revisión confirma casi todo, pero le quita parte del equilibrio y nada medido sale todavía. La ley solo pone a mano dos palabras, «cerrada» y «poco». Se puede contar con M1, y ya sabemos qué experimento la tumbaría
+
+**La frase de la ley no cambia:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. Los tres pasos tampoco: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
+
+**1. M1, revisada (R13040 a R13052).** Otro agente de esta línea ha rehecho con su propio programa el punto de M1 de la entrada anterior, buscando el error. Un *punto* es una lista de valores para los campos encendidos.
+
+*Lo que aguanta:*
+
+- quedan **justo nuestras 12 fuerzas**, y todas las partículas ligeras tienen carga entera;
+- las nueve masas de quarks y leptones, la mezcla de los quarks y tres neutrinos ligeros;
+- un solo número ajustado a mano para el Higgs.
+
+*Lo que pierde:*
+
+1. **El equilibrio es exacto solo hasta cuatro campos.** Cada campo encendido empuja a los demás, y en equilibrio los empujones se compensan. Al contar los productos de seis campos, a una ecuación le queda un único empujón, sin nadie enfrente.
+2. **Se arregla con un valor más, el 38.** Encendiendo un poco el campo que habíamos apagado, hay solución hasta siete campos en los tres sorteos probados. Con ocho no la hemos encontrado: queda abierto, no refutado.
+3. **Las masas descansan en 249 productos sin decidir**, de 366. Si todos valieran cero, solo tendrían masa un quark up y uno down, y ningún leptón. No es lo probable: apagando al azar uno de cada cuatro, todas sobreviven 12 veces de 12.
+4. **Las tres fuerzas siguen sin juntarse**, por unas 2 unidades cuando se admite 0,5.
+5. **No se reproduce ningún número medido.** A mano quedan la cuerda, los campos, 22 direcciones, el Higgs y dos masas de supercompañeras.
+
+*Calculado con código. La revisión es de la misma línea y del mismo modelo de IA, no de fuera. Los productos largos llevan números sorteados.*
+
+**Decisión: M1, primera; M56, segunda. Es provisional.** M1 va delante por tres cosas comprobadas: solo 12 fuerzas, cargas enteras y un fallo menor en las fuerzas (2 frente a 4; fallan las dos). Hay una ventaja que no es justa: M1 pasó por una búsqueda de 7950 casos y M56 no. `core-m1vac`, en marcha, calcula los coeficientes que dicen si el punto de M1 es un equilibrio de verdad.
+
+**2. La ley pone a mano dos palabras (R13140 a R13150).** En la entrada anterior había cuatro hipótesis impuestas. Las hemos partido en 15 piezas y hemos preguntado a cada una si se ve o si sale de otra:
+
+| pieza | tipo | por qué |
+|---|---|---|
+| **cerrada** | **puesta a mano** | con extremos hay dos campos que pagan, y la suma ya no quita las 8 dimensiones |
+| **poco**, a toda distancia | **puesta a mano** | medimos que nuestras fuerzas son flojas; que la cuerda lo sea también en el interior, no |
+| mundo plano, igual en todas partes y de intensidad constante | observada | para esconder una dimensión de más, la intensidad tendría que cambiar por completo en cada latido de la cuerda; se ve un cambio menor que 10⁻⁶⁷ |
+| que dura | observada, lo suficiente | el número de dimensiones es entero; «siempre» no hace falta |
+| probabilidades positivas | observada, y extendida a la masa de la cuerda | con 11 dimensiones saldría una negativa |
+| sin bordes | deducida | un borde distingue unos sitios de otros |
+| basta el primer orden | deducida de «poco» | se cuentan números enteros |
+| como mucho un juego de compañeros de espín por lado | deducida | con dos no cabrían más de 3 dimensiones |
+| interior de energías separadas | deducida de «poco», con tres condiciones | si no, habría infinitas copias del gluon |
+| un solo vacío | deducida | dos vacíos son dos mundos que no se tocan |
+| el interior no cambia la escala de nuestro espacio | deducida, a primer orden | nadie la había escrito |
+
+En total, 2 puestas a mano, 5 observadas y 8 deducidas; la tabla junta tres en una fila y deja fuera dos que salen de «cerrada». *Argumentos a mano, de un autor; casi todo es física conocida.* El eslabón más débil era el de las energías separadas. Lo ha atacado un lector hostil de esta misma línea, y se sostiene si se escriben tres condiciones: que nuestro espacio y el interior no se mezclen, que haya una fuerza de largo alcance y que la primera corrección sea finita. **Esto no explica por qué hay cuatro dimensiones**, y seguimos sin una cuerda con un mundo que dure demostrado.
+
+**3. La ley, contada con M1 (R13120 a R13129).** Las tres cuentas salen igual que en M56. Cambian dos frases:
+
+- *No es «una sola operación».* M1 usa dos. Pero una sola, la de orden 2 × 3 = 6, gira ya las seis direcciones: de ahí sale el 4.
+- *El lado de las cargas sí se mueve.* De sus 24 direcciones, 20 están quietas y 4 se intercambian: 20 × (−1/24) + 4 × (1/48) = −3/4, en lugar de −1.
+
+El color y la fuerza débil nacen iguales en M1, y los separa una fase de un tercio. Y hay algo que M56 no tiene: un quark, el Q ligero, cuyo compañero sin espín usa la vibración de 1/6. **Ninguna de las dos dice por qué D = 4**: en ambas se eligieron a mano las seis direcciones, los tres planos y las tres familias.
+
+**4. El paso donde nace una partícula no dice cuánto pesa (R13160 a R13169).** Era bonito pensar que sí. En M1 dos quarks Q pagan el mismo 1/6; uno es ligero y el otro pesa 3 · 10¹⁷ GeV. Los separa una carga oculta, no el paso. **Vía cerrada.** Queda algo útil, exacto en todo M1: solo uno de los tres quarks up puede tener masa directa, así que hay **como mucho un up muy pesado**. Cuánto más ligeros son los otros, los pasos no lo dicen.
+
+**5. Qué tumbaría la ley (R13180 a R13191 y R13220 a R13227).** En una cuerda cerrada que interactúa poco, la gravedad y las demás fuerzas viven en el mismo sitio, y toda copia pesada del gravitón trae una del gluon y otra del fotón. De ahí la frase: **si nuestras fuerzas y quarks son vibraciones de una cuerda cerrada que interactúa poco a toda distancia, no puede haber una dimensión escondida de micras, ni siquiera una que solo note la gravedad. Encontrarla tumbaría la ley; no encontrarla no confirma nada.** Hay laboratorios buscándola: una dirección circular tendría hoy menos de 30 milésimas de milímetro de radio. También la tumbaría ver una vibración de la cuerda en un acelerador, porque tendría que pesar entre 6 · 10¹⁷ y 4 · 10¹⁸ GeV, si no aparecen fuerzas nuevas por el camino. Son prohibiciones: no ver nada no la confirma, y **ninguna prueba en la práctica el camino 26 → 10 → 4**. *A mano; la prueba de la gravedad la ha revisado un lector hostil de esta misma línea, que no es una revisión de fuera.*
+
+Esa revisión (R13220 a R13227) puso límites que hay que decir siempre:
+
+- *Prueba las dos palabras a la vez.* Hay cuerdas cerradas muy fuertes con una dirección que solo nota la gravedad. Si apareciera, no sabríamos cuál de las dos palabras falla.
+- *La misma masa, solo a primer orden.* En un ejemplo que no es nuestra cuerda, la primera corrección mueve la copia del gluon entre un 13 y un 22 %.
+- *No es una idea nuestra.* La escribió Antoniadis hace más de veinte años, y Montero, Vafa y Valenzuela llegan a ella desde el otro lado.
+- *Ver una copia pesada del gluon en un acelerador también la tumbaría.*
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| las masas de M1 cuestan 0, 3, 7 valores (up); 2, 6, 11 (down); 4, 7, 10 (leptones) | 0, 9, 10 o más; 2, 6, 14; 4, 9, 15. La escalera no «sale sola» |
+| segundo up ÷ top, de 0,012 a 0,57 | eran dos Higgs distintos: 0,011 a 0,030 con el campo 51, que da masa directa al top, y 0,13 a 0,51 con el 14. Se mide 0,003: fallan los dos |
+| «ninguna ecuación de equilibrio con un solo término hasta ocho campos» | cierto una a una; al juntarlas, una se queda con uno solo a los seis |
+| 16 direcciones libres en el punto de M1 | 22 |
+| la ley pone a mano cuatro frases | dos palabras |
+| en M1 la vibración de 1/6 la usa solo la clase de la operación de orden 6 | la usan 123 de los 272 campos, en cuatro clases |
+
+**Qué viene.** En marcha, sin conclusiones: `core-m1vac`, si M1 tiene un equilibrio de verdad; `core-lists`, si en nuestras listas hay una cuerda que junte mejor las fuerzas; y `core-weakall`, si «poco a toda distancia» se puede deducir de algo que se vea, o al menos partir. Esa palabra sostiene la prueba de la gravedad y los peldaños.
+
+*Registro: 64 resultados nuevos (R13040 a R13052, R13120 a R13129, R13140 a R13150, R13160 a R13169, R13180 a R13191 y R13220 a R13227), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 527 a 532 de `notes/e6-transposition-331.md`.*
+
+## 30 de diciembre de 2026 (decimocuarta entrada) · Corregimos la frase de la ley, dos veces en un día: «un quark que no es el espejo de su antiquark» no quitaba las ocho dimensiones. La fuerza débil se observa, no se deduce. Una misma regla da el 4 y las cargas eléctricas. El 24 no explica las tres familias. Y M1, juzgada con la misma regla que M56, da masa a todas las familias y se propone por delante, en revisión
+
+**CORRECCIÓN. LA LEY queda así:** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones.
+
+Los tres pasos no cambian: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
+
+**1. Qué estaba mal (R12989 a R12991 y R13000 a R13008).** La frase ha fallado dos veces hoy, siempre en 8 dimensiones:
+
+1. *«Un quark que no es el espejo de su antiquark».* Hay una lista de 24 piezas con color y dos cargas, sin fuerza débil, que lo cumple. Todas sus sumas salen en 8 dimensiones.
+2. *«Una fuerza que ningún antiquark de la misma mano siente».* Tampoco basta. Una pieza de seis colores, un sextete, puede compensar lo que nadie compensaba. Y si la fuerza es una simple carga con portador pesado ya en la cuerda, otro campo paga la suma.
+3. *La de ahora* nombra la fuerza débil y dice quién lleva color. Con eso, el 8 cae.
+
+Cómo cae cada dimensión:
+
+| dimensiones | fuerzas en cada suma: D ÷ 2 + 1 | mano de la antipartícula | ¿cabe nuestro quark? |
+|---:|---:|---|---|
+| 2 | 1 + 1 = 2 | la misma | no |
+| **4** | 2 + 1 = 3 | la contraria | **sí** |
+| 6 | 3 + 1 = 4 | la misma | no |
+| 8 | 4 + 1 = 5 | la contraria | no: la suma no da 0 |
+| 10 | 5 + 1 = 6 | la misma | no |
+
+La mano del quark se midió en cuatro dimensiones. La frase **une dos hechos, no explica por qué hay cuatro**. Tampoco tenemos una cuerda con un mundo que dure demostrado.
+
+*Demostrado con fracciones exactas, por un autor; las dos listas de contraejemplo están recalculadas con otro código de esta misma línea. Son sumas: no conocemos ninguna cuerda con esas piezas. Que una cuerda cerrada paga con un solo campo lo tomamos de la literatura. Falta una revisión de fuera.*
+
+**La frase queda deducida con estas hipótesis (R13080 a R13086).** Otro agente de la línea, del mismo modelo, la dedujo por su cuenta antes de leer los informes y después intentó romperla. Aguanta sin cambiar una palabra. Las hipótesis son ocho:
+
+| | hipótesis | tipo |
+|---|---|---|
+| 1 | mundo plano, igual en todas partes, sin bordes, con la intensidad constante | puesta a mano |
+| 2 | vale el primer orden, con un solo juego de compañeros de espín | puesta a mano |
+| 3 | los quarks y las fuerzas son vibraciones de la cuerda cerrada | puesta a mano |
+| 4 | un interior normal, de energías separadas y con un solo vacío | puesta a mano |
+| 5 | hay tantos quarks zurdos como antiquarks zurdos | observada en 4D |
+| 6 | con mano, el color solo lo llevan quarks y antiquarks | observada en 4D |
+| 7 | la fuerza débil es de dos caras, no una carga suelta | observada en 4D |
+| 8 | se mira antes de encender el Higgs y sin contar parejas espejo | manera de leer la frase |
+
+*Corregido en la decimoquinta entrada: de las cuatro puestas a mano solo quedan dos palabras, «cerrada» y «poco». Las demás se observan o se deducen.*
+
+La cuerda hace falta en dos sitios: pone el tope de 10 y quita el 8. En 12 la suma sí podría pagarse; el 12 cae solo por ese tope. Dejamos la frase quieta mientras no aparezca un contraejemplo.
+
+**2. La fuerza débil es un dato (R12980 a R12988).** Queríamos saber si el quark la obliga. No: hay mundos de cuatro dimensiones sin ella que pasan todo lo que pedimos.
+
+- Con dos tipos de quark, tres colores y sus antiquarks: 2 × 3 × 2 = **12** piezas.
+- Con un electrón cuya masa salga del mismo campo: 12 + 3 = **15**. Si las cargas libres son enteras, solo queda u = 2/3 y d = −1/3.
+
+*Lo que sí se deduce* es menos: además del fotón hace falta **otra fuerza neutra, rota**, con un portador pesado. Que u y d sean dos caras de una misma fuerza se observa. Todos los datos que descartan el mundo sin ella, como que el neutrón se desintegra, son la propia fuerza débil. *Exacto, un autor; tampoco aquí mostramos una cuerda.*
+
+**3. El puente: una regla, usada dos veces (R12960 a R12968).** Cada suma tiene D ÷ 2 + 1 plazas, y cada plaza la ocupa una fuerza.
+
+- *Primer uso, el 4.* Las plazas tienen que ser impares, para que quark y antiquark se distingan, y menos que 3 + 2 = 5, para que color y fuerza débil no llenen una misma suma. Quedan 3 plazas: D = 4.
+- *Segundo uso, las cargas.* Con D = 4 ponemos la hipercarga, Y, en una de las tres plazas. Débil, débil, Y: 3 × Y del quark tiene que compensar el −1/2 del leptón. Luego Y = 1/6, porque 3 × 1/6 = 1/2. Las demás sumas dan 2/3, −1/3 y −1, y el átomo de hidrógeno sale neutro.
+
+No es una sola deducción. El 4 necesita la cuerda cerrada; las cargas salen igual sin cuerda. **La gravedad la trae la cuerda cerrada desde el paso 1**, no las plazas. Y el 6 solo cae por ser par su número de plazas: sus sumas sí podrían pagarse. *Casi todo es física conocida, puesta en orden.*
+
+**4. Otras dos preguntas sobre la ley.**
+
+- *¿Hace falta decir «cerrada»? (R13020 a R13028).* Con cuerdas abiertas las sumas de 8 dimensiones sí salen, porque hay dos campos que pagan. Lo que falla entonces es que el mundo no dura: si lo escondido es un plano, liso o doblado en punta, siempre queda un taquión. Con espejo en la punta es un argumento físico, no una demostración, y para otros interiores está abierto. «Cerrada» se queda, puesta a mano. No hemos encontrado ningún contraejemplo que dure.
+- *¿Pide el 24 tres familias? (R13060 a R13069).* No. Hay una idea publicada que lo sugiere: 8 por familia, y 8 × 3 = 24. Pero la cuerda no exige ese múltiplo. Hay cuerdas cerradas con 1, 2, 4, 5, 7, 8 y 100 familias, y todas tienen el mismo 24, que cuenta vibraciones. *Las primeras las hemos recontado con código; la de 100 sale a mano. Sus fuerzas no son las nuestras.* **Las tres familias se observan; no sabemos la causa.**
+
+**5. M1 con la regla de M56 (R12900 a R12911).** A M1 le pedíamos que una simetría mantuviera ligero el Higgs. A M56 le dejábamos ajustarlo a mano. Esa simetría de M1 era justo la que borraba las masas de las familias ligeras. Con la misma regla para las dos, y un campo más encendido, sale un punto resuelto de 37 valores:
+
+| | M1, punto nuevo | M56 |
+|---|---|---|
+| fuerzas que quedan | **justo nuestras 12** | 41; las de más no tocan la materia |
+| cargas enteras | **sí** | no: medias cargas pesadas |
+| nueve masas y mezcla | sí | sí |
+| tres neutrinos ligeros | sí, unas diez veces flojos | sí, unas mil veces flojos |
+| segundo quark up ÷ top (medido, 0,003) | **falla**: 0,012 a 0,57 | **falla**: 0,55 |
+| tres fuerzas, margen 3 (se admite 0,5) | **falla**: 2,0 a 2,3 | **falla**: 4,3 a 4,4 |
+| protón: supercompañeras desde | 1,3 · 10⁹ a 4,2 · 10⁹ GeV | **2 · 10⁶ GeV** |
+
+*Corregido en la decimoquinta entrada: el 0,012 a 0,57 mezclaba dos Higgs distintos, y con seis campos hace falta encender un valor más.* El equilibrio está resuelto hasta cuatro campos; con cinco o más, no. Los tamaños de las masas son estimaciones, con números sorteados. Se eligen a mano los campos, la masa del Higgs y la escala de las supercompañeras. **No se reproduce ningún número medido.** Y M56 no ha pasado por esta misma búsqueda: podría tener también un punto mejor.
+
+**Decisión.** M1 sigue *abierta*, ahora **propuesta por delante de M56**. Otra cuenta la está revisando. Hasta que cierre, la cuerda de trabajo es M56.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| «un quark que no es el espejo de su antiquark» da 4 dimensiones | hay que decir que siente la fuerza débil y ningún antiquark de su mano la siente, y que con mano solo quarks y antiquarks llevan color |
+| caben conjuntos con cargas de 1/2 y de 1/6 tal como estaban escritos (R12246, R12247) | solo duplicados: el número de dobletes débiles tiene que ser par. La conclusión no cambia |
+| con cuerdas abiertas, el taquión de 8 dimensiones está en las hojas (R12784) | en un plano liso, sí; en la punta de un cono está en la cuerda cerrada |
+| M1 no puede dar masas, mezcla y neutrinos a la vez (R10166) | solo cuando el Higgs es ligero por simetría |
+| «M1: up, down, electrón y muon a cero», en la tabla de la entrada anterior | es su vacío de 35 valores, no la cuerda. También el límite del protón de 10⁸ GeV |
+
+**Qué viene.** En marcha, sin conclusiones: `core-review1`, que rehace el punto de M1; `core-lists`, que busca en nuestras listas una cuerda mejor que M1 empezando por las fuerzas; y `core-m1law`, si la ley se cuenta igual de bien con M1 que con M56.
+
+*Registro: 68 resultados nuevos (R12900 a R12911, R12960 a R12968, R12980 a R12991, R13000 a R13008, R13020 a R13028, R13060 a R13069 y R13080 a R13086), cada uno de un solo autor y sin revisión de fuera. Detalle técnico: secciones 521 a 526 de `notes/e6-transposition-331.md`.*
+
 ## 30 de diciembre de 2026 (decimotercera entrada) · Prueba honesta de las tres fuerzas: con las masas de su punto de trabajo no pasa ninguna de nuestras tres cuerdas, y lo de antes salía por exceso de libertad. M56 empuja el color al revés. M56 no cae por sus medias cargas, M60 puede librarse de la fuerza que le sobraba y M1 también puede abrirse a seis dimensiones. Las tres quedan a la par
 
 **La ley no cambia.** 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**, con las condiciones de la entrada anterior. Lo de hoy es trabajo de laboratorio: qué cuerda concreta se parece más a nuestro mundo.
@@ -96,14 +263,9 @@ M56 es la penúltima de las quince. La regla que sale es corta: hay que empujar 
 
 ## 30 de diciembre de 2026 (duodécima entrada) · Por qué no caben ocho dimensiones: la cuenta rehecha desde cero aguanta, y aparece una segunda suma que lleva a lo mismo. La frase corta de la ley estaba incompleta y se corrige. El 3 del color lo observamos, no lo deducimos. Y que tres planos girados den las tres partes de la energía cero es contabilidad
 
-**LA LEY, bien dicha.** Hay una cuerda **cerrada** que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, y además vemos que:
+**LA LEY, bien dicha.** Hay una cuerda **cerrada** que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. *(Frase corregida en la decimocuarta entrada.)* Los tres pasos no cambian: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
 
-- el color está equilibrado: no prefiere una mano;
-- nada más con mano lleva a la vez color y fuerza débil,
-
-entonces ese mundo tiene 4 dimensiones. Los tres pasos no cambian: 24 + 2 = **26**; 8 + 2 = **10**; 8 − 6 + 2 = **4**.
-
-En la entrada anterior escribíamos la frase sin «cerrada» y sin las dos observaciones. Estaban en la tabla, pero no en la frase, y sin ellas el 8 no queda excluido. Ya está corregida en los textos de esta rama.
+En la entrada anterior escribíamos la frase sin «cerrada» y sin las dos observaciones. Estaban en la tabla, pero no en la frase, y sin ellas el 8 no queda excluido. *Corrección posterior:* la primera versión de esta entrada decía «un quark que no es el espejo de su antiquark». No bastaba: hay que decir qué fuerza los distingue.
 
 **1. El paso delicado, rehecho (R12780 a R12785).** De 10 a 4 hay que descartar el 8 y el 6. El 6 cae solo: allí quark y antiquark tienen la misma mano y sentirían lo mismo. El 8 no, porque en 8 la mano sí sirve. Lo descarta una suma de cargas que tiene que dar cero.
 
@@ -150,7 +312,7 @@ La energía cero a primer orden es fácil. Lo difícil es que dure, y girar igua
 
 | decíamos | es |
 |---|---|
-| «hay una cuerda que interactúa poco», sin más condiciones, da 4 | cuerda **cerrada**, color equilibrado y nada más con mano que lleve color y fuerza débil |
+| «hay una cuerda que interactúa poco», sin más condiciones, da 4 | cuerda **cerrada**, color equilibrado y llevado solo por quarks y antiquarks, y una fuerza débil que sienten los quarks zurdos y ningún antiquark zurdo |
 | en 8 dimensiones harían falta 12 k₃ ÷ k₂ tripletes por doblete (R12522) | 12 ÷ k₂; las k son los niveles, la escala con que entra cada fuerza. La conclusión no cambia |
 | «dilatón más un segmento, 1 + 2 = 3», contado como cosa de M56 | vale igual en toda dimensión, de 3 a 9 |
 
@@ -164,13 +326,13 @@ La energía cero a primer orden es fácil. Lo difícil es que dure, y girar igua
 
 ## 30 de diciembre de 2026 (undécima entrada) · La ley en una página: «dos direcciones grandes y seis no» deja de ponerse a mano. Lo primero que falta es una cuerda con un vacío que dure. Contadas con enteros, a M60 y a un punto de M51 les sobra una fuerza; a M56 y a M1, no. Y el tamaño de la dirección que se abre en M56 no explica por qué una familia pesa tanto
 
-**LA LEY.** Hay una cuerda cerrada que interactúa poco. Si en su mundo existe un quark que no es el espejo de su antiquark, el color está equilibrado y nada más con mano lleva a la vez color y fuerza débil, ese mundo tiene 4 dimensiones. *(Frase completada en la duodécima entrada.)*
+**LA LEY.** Hay una cuerda cerrada que interactúa poco. En su mundo el color está equilibrado y, con mano, solo lo llevan quarks y antiquarks. Si allí los quarks zurdos sienten la fuerza débil y ningún antiquark zurdo la siente, ese mundo tiene 4 dimensiones. *(Frase corregida dos veces; la buena es esta.)*
 
 En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Cambia cuántas direcciones quedan para vibrar.
 
 1. **Hay una cuerda.** Cada dirección aporta 1/24 y la primera vibración cuesta 1. Como 24 × 1/24 = 1, son 24 direcciones: 24 + 2 = **26**.
 2. **Hay un quark, con espín 1/2.** En un lado de la cuerda cada dirección lleva un compañero de espín y aporta 1/24 + 1/48 = 1/16. La primera vibración cuesta 1/2. Como 8 × 1/16 = 1/2, son 8: 8 + 2 = **10**.
-3. **El quark no es el espejo de su antiquark.** A igual mano, uno siente la fuerza débil y el otro no. Bajamos desde 10 y preguntamos si cabe:
+3. **El quark siente una fuerza que su antiquark no.** A igual mano, el quark siente la fuerza débil y el antiquark no. Bajamos desde 10 y preguntamos si cabe:
    - 10: quark y antiquark comparten mano, luego sienten lo mismo. No.
    - 8: la mano sirve, pero una suma cuántica no da cero. No.
    - 6: vuelven a compartir mano. No.
@@ -181,7 +343,7 @@ En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la
 |---|---|---|---|
 | una cuerda cerrada que interactúa poco, a toda distancia | el quark zurdo siente la fuerza débil y el antiquark zurdo no | 26, y 10 como máximo | qué sujeta las direcciones escondidas |
 | como mucho un juego de compañeros de espín en cada lado | el color no prefiere una mano | solo un lado lleva compañeros | qué sujeta el dilatón, que fija la intensidad de las fuerzas |
-| un espacio plano, vacío, igual en todas partes y que dura | nada más con mano lleva a la vez color y fuerza débil | **4 dimensiones** | por qué la energía del vacío es tan pequeña |
+| un espacio plano, vacío, igual en todas partes y que dura | con mano, solo quarks y antiquarks llevan color | **4 dimensiones** | por qué la energía del vacío es tan pequeña |
 | un interior normal, con energías separadas | la intensidad de las fuerzas, y la gravedad | un techo para lo escondido: unas cien longitudes de cuerda | por qué estos quarks, estas fuerzas y tres familias |
 
 *Demostrado a mano, con teoremas publicados; un autor, sin revisión de fuera (R12680 a R12690).*

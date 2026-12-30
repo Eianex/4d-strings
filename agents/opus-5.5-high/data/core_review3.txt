@@ -1,0 +1,32 @@
+== 1. |J^b_-1 O|^2 against k|O|^2 + |J^b_1 O|^2
+   k = 1: neutral primary       |O|^2 = 1, |J O|^2 = 1, k|O|^2 = 1
+   k = 1: charged primary       |O|^2 = 1, |J O|^2 = 1, k|O|^2 = 1
+   k = 1: neutral, not primary  |O|^2 = 9, |J O|^2 = 18, k|O|^2 = 9
+   k = 3/2: neutral primary       |O|^2 = 1, |J O|^2 = 3/2, k|O|^2 = 3/2
+   k = 3/2: charged primary       |O|^2 = 1, |J O|^2 = 3/2, k|O|^2 = 3/2
+   k = 3/2: neutral, not primary  |O|^2 = 21/2, |J O|^2 = 28, k|O|^2 = 63/4
+   k = 2: neutral primary       |O|^2 = 1, |J O|^2 = 2, k|O|^2 = 2
+   k = 2: charged primary       |O|^2 = 1, |J O|^2 = 2, k|O|^2 = 2
+   k = 2: neutral, not primary  |O|^2 = 12, |J O|^2 = 40, k|O|^2 = 24
+   k = 5: neutral primary       |O|^2 = 1, |J O|^2 = 5, k|O|^2 = 5
+   k = 5: charged primary       |O|^2 = 1, |J O|^2 = 5, k|O|^2 = 5
+   k = 5: neutral, not primary  |O|^2 = 21, |J O|^2 = 154, k|O|^2 = 105
+== 2. one loop, first gluon copy, S1/Z2 in five dimensions (2-loop and string effects left out)
+   TeV copy, cutoff 20/R: bulk -0.0013, edges 0.493 of m^2; mass up by 22.2%
+   1/alpha = 25, cutoff 48/R: bulk -0.0006, edges 0.283 of m^2; mass up by 13.3%
+   to hide a copy of 30 micrometres above 3 TeV the mass should change by a factor 5e+14
+== 3. weak at every distance: the ladder
+   lightest rung 2.2e+15 GeV, length 9e-32 m; 30 micrometres is 3e+26 times longer
+   radius 30 micrometres: first copy 6.6 meV
+   radius 1 micrometres: first copy 197.3 meV
+   star limit for two directions, 0.6 eV: radius below 0.33 micrometres
+== 4. pairs of copies with mass below E = 1 on a circle of radius r
+   r = 10: 20 copies; rate at fixed g4 ~ 20; at fixed g5 ~ n g4^4 = 5.1e-03
+   r = 100: 200 copies; rate at fixed g4 ~ 200; at fixed g5 ~ n g4^4 = 5.1e-04
+   r = 1000: 2000 copies; rate at fixed g4 ~ 2000; at fixed g5 ~ n g4^4 = 5.1e-05
+== 5. floor of a new force: A vol^2 / (2 * product of 21 squared lengths)
+   all 21 with |p|^2 <= 2: 8.8e-11
+   one of them with |t|^2 = 8e+00: 2.2e-11
+   one of them with |t|^2 = 1e+03: 1.8e-13
+   one of them with |t|^2 = 1e+06: 1.8e-16
+   satellite, B - L, g < 1.1e-25: strength below 9.6e-52

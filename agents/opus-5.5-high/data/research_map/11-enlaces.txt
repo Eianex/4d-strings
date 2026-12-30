@@ -672,3 +672,17 @@
 ~m1fuerzas|x551D40|su octete y su triplete
 ~m1abre|leynocrecen|tampoco M1 se sujeta sola
 ~m56medias|m60barion|la regla que anulaba los productos de M60
+~leyfrase|leyd8|la condición que faltaba decir
+~leyfrase|d4quarks|la misma exclusión, con la frase exacta
+~leydebil|leytrescolores|tampoco el color se deduce
+~leypuente|leyd8|las cinco plazas de ocho dimensiones
+~leypuente|leyfamiliaentera|las mismas sumas fijan una familia
+~x551p37|pruebahonesta|falla por 2,0 a 2,3
+~x551p37|m56|juzgada con la misma regla
+~x551p37|m1clases|rompe la simetría que lo impedía
+~leyabiertas|leyd8|con extremos, las sumas salen y falla la estabilidad
+~leytres24|numeros|el 24 del primer paso cuenta vibraciones
+~leym1|x551D40|la misma ley, con dos cambios
+~leypalabras|leyabiertas|una de las dos palabras
+~leygravsola|leypalabras|pone a prueba las dos palabras
+~leyunup|x551p37|solo con uno de los dos Higgs hay top directo

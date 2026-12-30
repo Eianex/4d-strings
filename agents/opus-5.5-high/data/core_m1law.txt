@@ -1,0 +1,61 @@
+== planes
+one direction: boson, fermion of the surface (half-integer modes when the direction is still), sum; and the plane = -1/8 + t/2
+   t = 0: -1/24 -1/48 = -1/16; plane -1/8
+   t = 1/6: -1/144 -1/72 = -1/48; plane -1/24
+   t = 1/3: 1/72 1/144 = 1/48; plane 1/24
+   t = 1/2: 1/48 1/24 = 1/16; plane 1/8
+left: still -1/24 ; exchanged and odd 1/48 ; class with the exchange: 20 x -1/24 + 4 x 1/48 = -3/4
+still direction by class, divided by the order:  ['1/24', '1/48', '1/72', '1/144'] sum 1/12 ; space over the 12 ways: 2 x 12/24 = 1
+== classes
+lattice 622222222 ; exchange of blocks [0, 7, 2, 3, 4, 8, 6, 1, 5] signs [1, -1, 1, 1, 1, 1, 1, -1, 1] ; left directions still 18 of 22, moved 4 ; plus 2 of space
+levels [2.0, 2.0, 2.0] k_Y 3.333333
+A^0 B^0: right turn (0, 0, 0), planes still 4, right start -1/2; left start -1, below zero {'-1': 1, '-1/3': 36}; fields 21, left oscillators used {'0': 21}; {'neutral': 17, 'L': 1, 'e': 1, 'anti-e': 1}
+A^0 B^1: right turn (1/3, 1/3, 0), planes still 2, right start -1/6; left start -2/3, below zero {'-2/3': 1, '-1/3': 9}; fields 43, left oscillators used {'0': 43}; {'octet': 1, 'neutral': 22, 'weak triplet': 1, 'anti-L': 1, 'L': 1, 'd': 2, 'anti-d': 1}
+A^1 B^0: right turn (1/6, 1/6, 1/3), planes still 1, right start -1/6; left start -1/3, below zero {'-1/3': 3, '-1/6': 15}; fields 16, left oscillators used {'0': 16}; {'anti-L': 1, 'Q': 1, 'd': 1, 'L': 1, 'neutral': 3}
+A^1 B^1: right turn (1/2, 1/6, 1/3), planes still 1, right start 0; left start -1/6, below zero {'-1/6': 4}; fields 47, left oscillators used {'0': 47}; {'d': 2, 'neutral': 10, 'Q': 2, 'u': 2, 'anti-L': 1, 'e': 2, 'L': 3, 'anti-d': 1}
+A^1 B^2: right turn (1/6, 1/2, 1/3), planes still 1, right start 0; left start -1/3, below zero {'-1/3': 1, '-1/6': 7}; fields 21, left oscillators used {'0': 21}; {'neutral': 5, 'anti-Q': 1, 'anti-d': 1, 'anti-L': 1, 'L': 1, 'd': 1}
+A^2 B^0: right turn (1/3, 1/3, 1/3), planes still 1, right start 0; left start -1/3, below zero {'-1/3': 6}; fields 40, left oscillators used {'0': 40}; {'neutral': 20, 'd': 2, 'anti-d': 2, 'u': 1, 'e': 1, 'L': 1, 'anti-L': 1}
+A^2 B^1: right turn (1/3, 0, 1/3), planes still 2, right start -1/6; left start -1/3, below zero {'-1/3': 12}; fields 32, left oscillators used {'0': 32}; {'neutral': 23, 'd': 1, 'Q': 1}
+A^2 B^2: right turn (0, 1/3, 1/3), planes still 2, right start -1/6; left start -1/3, below zero {'-1/3': 9}; fields 32, left oscillators used {'0': 32}; {'neutral': 21, 'anti-e': 1, 'd': 1, 'anti-d': 2, 'e': 1}
+A^3 B^0: right turn (1/2, 1/2, 0), planes still 2, right start 0; left start -1/6, below zero {'-1/6': 4}; fields 18, left oscillators used {'0': 18}; {'neutral': 8, 'anti-d': 1, 'anti-L': 1, 'd': 1, 'L': 1}
+A^3 B^1: right turn (1/6, 1/6, 0), planes still 2, right start -1/3; left start -1/6, below zero {'-1/6': 1}; fields 2, left oscillators used {'0': 2}; {'neutral': 2}
+== balance
+M1, g = A^1 B^0, right turn ('1/6', '1/6', '1/3'); g^2 ('1/3', '1/3', '1/3'), g^3 ('1/2', '1/2', '0')
+      class g^0, left levels up to zero that survive: {'-1': 1.0, '0': 57.0}
+      class g^1, left levels up to zero that survive: {'-1/3': 1.7321, '-1/6': 8.6603, '0': 42.7239}
+      class g^2, left levels up to zero that survive: {'-1/3': 1.1547, '0': 2.8868}
+      class g^3, left levels up to zero that survive: {'0': 12.0}
+   balance: depths g, g^2, g^3 = ['1/3', '1/3', '0']; 1 + 2 + 1 + 0 = 4 = space 1 + zeros 3
+M1, g = A^1 B^1, right turn ('1/2', '1/6', '1/3'); g^2 ('0', '1/3', '1/3'), g^3 ('1/2', '1/2', '0')
+      class g^0, left levels up to zero that survive: {'-1': 1.0, '0': 12.0}
+      class g^1, left levels up to zero that survive: {'-1/6': 2.3094, '0': 30.0222}
+      class g^2, left levels up to zero that survive: {'-1/3': 1.7321, '0': 2.3094}
+      class g^3, left levels up to zero that survive: {'0': 12.0}
+   balance: depths g, g^2, g^3 = ['1/6', '1/3', '0']; 1 + 1 + 1 + 0 = 3 = space 1 + zeros 2
+M1, g = A^1 B^2, right turn ('1/6', '1/2', '1/3'); g^2 ('1/3', '0', '1/3'), g^3 ('1/2', '1/2', '0')
+      class g^0, left levels up to zero that survive: {'-1': 1.0, '0': 21.0}
+      class g^1, left levels up to zero that survive: {'-1/3': 0.5774, '-1/6': 4.0415, '0': 23.094}
+      class g^2, left levels up to zero that survive: {'-1/3': 1.1547, '0': 0.5774}
+      class g^3, left levels up to zero that survive: {'0': 6.0}
+   balance: depths g, g^2, g^3 = ['1/3', '1/3', '0']; 1 + 2 + 1 + 0 = 4 = space 1 + zeros 3
+M56, one operation of order 6, right turn (1, 1, 2)/6, no left turn
+      class g^1: left energy: (states, |sum of phases|) {'-1/3': (1, 1.0), '-1/6': (12, 12.0)}
+      class g^2: left energy: (states, |sum of phases|) {'-1/3': (3, 1.0)}
+      class g^3: left energy: (states, |sum of phases|) {}
+   balance: depths g, g^2, g^3 = ['1/3', '1/3', '0']; 1 + 2 + 1 + 0 = 4 = space 1 + zeros 3
+== law
+M1, left-handed, (colour, weak, Y): copies {'(-3, 1, -2/3)': 3, '(-3, 1, 1/3)': 11, '(-3, 2, -1/6)': 1, '(1, 1, -1)': 2, '(1, 1, 0)': 128, '(1, 1, 1)': 5, '(1, 2, -1/2)': 9, '(1, 2, 1/2)': 6, '(1, 3, 0)': 1, '(3, 1, -1/3)': 8, '(3, 2, 1/6)': 4, '(8, 1, 0)': 1} | components 272
+   net: {'(3, 2, 1/6)': 3, '(-3, 1, 1/3)': 3, '(-3, 1, -2/3)': 3, '(1, 2, -1/2)': 3, '(1, 1, 1)': 3}
+   sextets 0 ; net octets 0 ; octets, weak triplets 1 1
+   left quarks - left antiquarks (components with colour 3 and 3bar): 0 ; antiquark doublets, all and net: 1 0
+M56, from the numbers stored in core-check56: net Q, u, d, L, e = 3 each; colour levels one: no octet and no sextet of matter fits
+   level 1: quark 1/3, octet 3/4, sextet 5/6 (allowed: False); weak doublet 1/4; Q = 3/5; sextet doublet with Y = 1/6 = 11/10, without Y 13/12; sextet singlet with Y = -1/3 = 9/10
+   level 2: quark 4/15, octet 3/5, sextet 2/3 (allowed: True); weak doublet 3/16; Q = 37/80; sextet doublet with Y = 1/6 = 69/80, without Y 41/48; sextet singlet with Y = -1/3 = 7/10
+   sextet at colour level 2 with a doublet at weak level 1, without Y: 11/12
+== four
+words by (E6 used, number of A2 used): {(1, 4): 10, (0, 6): 8, (1, 7): 8, (0, 0): 1} ; norms of the glue [(Fraction(0, 1), 1), (Fraction(4, 1), 18), (Fraction(6, 1), 8)]
+symmetries of the code 64 ; that commute with the exchange 64 ; exchanged planes [1, 5, 7, 8] pairs [(1, 7), (5, 8)]
+   images of the four exchanged planes: {(1, 5, 7, 8): 8, (1, 8, 7, 5): 8, (5, 1, 8, 7): 8, (5, 7, 8, 1): 8, (7, 5, 1, 8): 8, (7, 8, 1, 5): 8, (8, 1, 5, 7): 8, (8, 7, 5, 1): 8} ; the colour pair goes to the weak pair: True
+   A2 blocks that the whole code symmetry mixes: [[2, 3, 4, 6], [1, 5, 7, 8]]
+   pair (1, 7) phases of h on the simple roots: ['0', '1/3', '1/3', '0'] of s: ['0', '1/3', '1/3', '0']
+   pair (5, 8) phases of h on the simple roots: ['0', '0', '0', '0'] of s: ['0', '0', '0', '0']

@@ -10,6 +10,7 @@ seta       the 27 values of core-m56: masses of the three families for the three
 joint X    the integer programme X of JOBS (D = 0, F to six fields, only our forces, orders of the extra pairs, charm, muon against strange)
 sizes ms x  the same programme with the three forces at m_S = ms and 1/alpha = x and the sizes of the values
 point X    D = 0 of the whole hidden group and F to four fields with exact coefficients on the set X (stored = the 27 values of core-m56)
+full X h pair part  the solution of `point X`: masses, forces, proton, F to eight fields, families
 Run: PYTHONPATH=../../../src:. CORE_DATA=<folder with the stored data> CORE_TMP=<scratch> python core_point56.py <command>
 """
 import itertools
@@ -419,14 +420,14 @@ def joint(*names):
             f.write(json.dumps(r) + "\n")
 
 
-def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="3000", need="cs", loose="1"):
+def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="3000", need="cs", loose="1", xmax="6"):
     """charm, muon against strange, D = 0, F to six fields (true terms) and the three forces at m_S in ONE programme that also chooses the sizes.
     A pair without a term up to `top` values weighs a term of top + 1 values of size `loose` in the programme; whether it has a real one (CAP) is checked on every proposal"""
     from core_m56 import Joint, string
     from guarded_build_window import partner
     C, *_, o = base()
     M, r = string(51)
-    J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=float(loose), deg=4, top=int(top), light=partner(M, int(h)), mu=False)
+    J = Joint(M, r, stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["z"], ms=float(ms), x0=float(x), loose=float(loose), xmax=float(xmax), deg=4, top=int(top), light=partner(M, int(h)), mu=False)
     P = Programme(int(h))
     assert (J.odd == o).all()
     W, t0, done = J.W, time.time(), set()
@@ -439,7 +440,7 @@ def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="300
     while time.time() - t0 < float(tmax):
         z = J.solve(float(limit), {J.e: 0.})
         if z.x is None:
-            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "none, proved" if z.status == 2 else "open", z.message, round(time.time() - t0), "s", flush=True)
+            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "largest value", xmax, "none, proved" if z.status == 2 else "open", z.message, round(time.time() - t0), "s", flush=True)
             return
         X = {W.C[j]: float(z.x[W.n + j]) for j in range(W.n) if z.x[j] > .5}
         cut, k = [], W.directions(sorted(X))
@@ -467,11 +468,22 @@ def sizes(ms="1e8", x="17.5", err="0.5", limit="900", h="60", top="5", tmax="300
                 cut.append(f"{q[0]} {q[1]:g} {q[2]}")
         print("  values", len(X), "miss", round(z.x[J.e], 2), "cuts", cut, round(time.time() - t0), "s", flush=True)
         if not cut:
-            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "set", len(X), {C.c(k): round(v, 3) for k, v in X.items()}, flush=True)
+            print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "largest value", xmax, "set", len(X), {C.c(k): round(v, 3) for k, v in X.items()}, flush=True)
             with open(TMP / "sizes.jsonl", "a") as g:
-                g.write(json.dumps({"ms": ms, "x": x, "h": h, "need": need, "top": top, "err": err, "X": X}) + "\n")
+                g.write(json.dumps({"ms": ms, "x": x, "h": h, "need": need, "top": top, "err": err, "xmax": xmax, "X": X}) + "\n")
             return
-    print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "open: time", flush=True)
+    print("RESULT", ms, x, "Higgs", h, "needs", need, "masses to", top, "miss", err, "largest value", xmax, "open: time", flush=True)
+
+
+def chosen(which, floor=.05):
+    """sizes chosen by the programmes: stored (27 values of core-m56), a job of `joint`, or sizes0, sizes1, ... (lines of `sizes`)"""
+    if which == "stored":
+        return {int(k): v for k, v in stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["X"].items()}
+    if which.startswith("sizes"):
+        X = json.loads((TMP / "sizes.jsonl").read_text().splitlines()[int(which[5:])])["X"]
+    else:
+        X = next(r["X"] for r in map(json.loads, reversed((TMP / "joint.jsonl").read_text().splitlines())) if r["job"] == which and "X" in r)
+    return {int(k): max(v, floor) for k, v in X.items()}
 
 
 def point(which="stored", floor="0.05", seeds="8"):
@@ -479,10 +491,7 @@ def point(which="stored", floor="0.05", seeds="8"):
     from core_charm56 import ETA, Exact, Point
     from scipy.optimize import least_squares
     C, *_, o = base()
-    if which == "stored":
-        X = {int(k): v for k, v in stored()["sizes chosen at 1e9 GeV, F to 4 fields"]["X"].items()}
-    else:
-        X = next({int(k): max(v, float(floor)) for k, v in r["X"].items()} for r in map(json.loads, reversed((TMP / "joint.jsonl").read_text().splitlines())) if r["job"] == which and "X" in r)
+    X = chosen(which, float(floor))
     on, E = sorted(X), [int(i) for i in C.free if not o[i]]
     p = Point(C, Exact(C.M), o, on, E, E)
     print("set", which, "values", len(on), "| rank of D", len(p.H), "| F equations with terms, exact coefficients / 2 pi:")
@@ -511,6 +520,33 @@ def point(which="stored", floor="0.05", seeds="8"):
     (TMP / f"point_{which}.json").write_text(json.dumps(out))
 
 
+def full(which="stored", h="182", pair="17 183", part="masses F families", ms="1e7 1e8 1e9"):
+    """the closest solution of `point`: true orders and masses of every pair, forces, proton, F equations with one term to eight fields, families with one entry of the Higgs mass tuned"""
+    from core_m56 import forces, proton, spectrum, string
+    from guarded_build_window import partner
+    C, *_, o = base()
+    M, r = string(51)
+    X0 = chosen(which)
+    b = [q for q in json.loads((TMP / f"point_{which}.json").read_text()) if q["violation"] < 1e-11 and q["least X"] > 1e-3]
+    if not b:
+        print("set", which, "no solution with every value on")
+        return
+    X = {int(k): v for k, v in min(b, key=lambda q: q["largest change of log X"])["X"].items()}
+    light, on = partner(M, int(h)), sorted(X)
+    for nm, Y in (("chosen sizes", X0), ("sizes that solve D = F = 0", X)) if "masses" in part else ():
+        S = spectrum(M, o, Y, light, top=8, x=19.)
+        print(which, nm, "| miss", {m: min((round(forces(S, r["kY"], float(m), x), 2), float(x)) for x in np.arange(12., 26., .5)) for m in ms.split()}, "\n   orders", {f"{a} {b:g} {'odd' if w else 'even'}": [e[0] for e in v] for a, b, w, v in S}, "\n   lightest pair (GeV)", min((e[1] for *_, v in S for e in v if e[1]), default=None), "\n   proton", proton(M, o, Y, light, x=19., top=8, S=S), flush=True)
+    T, F = C.terms(o, on, 7), {}
+    for k in [int(i) for i in C.free if not o[i]] if "F" in part else ():
+        n = {d: g for d, t in T.coupled((k,), lo=1, top=7).items() if (g := sum(not vanishes((k, *m), 6) for m in t))}
+        if n:
+            F[C.c(k)] = n
+    if "F" in part:
+        print(which, "F equations, {values: terms that are not zero}", F, flush=True)
+    if "families" in part:
+        print(which, "Higgs", h, "families", families(X, tuple(map(int, pair.split()))), flush=True)
+
+
 if __name__ == "__main__":
     warnings.filterwarnings("ignore")
-    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint, "sizes": sizes, "point": point}[sys.argv[1]](*sys.argv[2:])
+    {"rule": rule, "copies": copies, "break": broken, "texture": texture, "list": table, "seta": seta, "joint": joint, "sizes": sizes, "point": point, "full": full}[sys.argv[1]](*sys.argv[2:])

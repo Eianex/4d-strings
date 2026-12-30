@@ -1,0 +1,24 @@
+1. sides
+   normal part of the right side, two writings: 1/2 1/2
+   bosonic    left 24, right 24, coupling kappa = 0, tangent 0, normal 0
+   heterotic  left 24, right 12, coupling kappa = 1, tangent 1/2, normal 1/2
+   type II    left 12, right 12, coupling kappa = 0, tangent 0, normal 0
+   ceiling of D, plain side: 24 / 1 + 2 = 26 ; side with a spin fermion per direction: 12 / (3/2) + 2 = 10
+   D = 10: left inside 16, right inside 0, left - right 12
+   D = 6: left inside 20, right inside 6, left - right 12
+   D = 4: left inside 22, right inside 9, left - right 12
+2. root: allowed spin levels k of the right side, left side plain
+   D = 4: k = 1, cost 1/2, right content 12; roots 1 and 1
+   D = 5: k = 1, cost 1/2, right content 12; roots 1 and 0
+   D = 6: k = 1, cost 1/2, right content 12; roots 1 and -1
+   D = 7: k = 1, cost 1/2, right content 12; roots 1 and -2
+   D = 8: k = 1, cost 1/2, right content 12; roots 1 and -3
+   D = 9: k = 1, cost 1/2, right content 12; roots 1 and -4
+   D = 10: k = 1, cost 1/2, right content 12; roots 1 and -5
+   cost 1/6 for the spin itself (k = 3 in D = 4): left - right = 20 against 12 k = 36: excluded
+3. fermions: left - right read from the massless fermions, 3 / r
+   no supersymmetry, M50 and daughters of one line: 31 strings, 30 readable, 1 with zero sum of charges; 3 / r from 12.000000000 to 12.000000000; worst failure 1.3e-11
+4. sizes
+   light around the line: (k_2 + k_Y) alpha / 2 = 9.73e-03 rad = 0.56 degrees with k_2 + k_Y = 8/3
+   gravitational waves of 100 Hz, axion turning once per age of the universe: q H0 / (4 pi^2 M_P^2) = 2e-101
+   tension: G mu = alpha k / (16 pi) = 8.0e-04 with 1/alpha = 25; limit 1.1e-7 (arXiv:1603.01275)

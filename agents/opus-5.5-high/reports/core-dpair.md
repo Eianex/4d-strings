@@ -4,6 +4,8 @@
 
 # core-dpair: ¿por qué es ligera la pareja d de M1, y qué la cura?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Un solo autor, en revisión por `core-review104` cuando se integró. Mientras no cierre, los puntos con 104.0 son provisionales y no deben citarse como establecidos.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13760 a R13769, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_dpair.py](../scripts/core_dpair.py). Datos: [core_dpair.json](../data/core_dpair.json), [core_dpair.txt](../data/core_dpair.txt).
 
 ## 1. Una página para el propietario

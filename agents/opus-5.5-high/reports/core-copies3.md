@@ -2,6 +2,8 @@
 
 # core-copies3: ¿da el tercio las familias de tres en tres?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** La puerta que quedaba abierta en la sección 5 la cierra `core-e6asks` en contra de E6: hay cuerdas de una familia con color y fuerza débil separados y toda carga libre entera (R13820, R13822).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13780 a R13790, solo propuestas. Rama `opus-5.5-high/core-copies3`. Un autor, sin revisar, nivel árbol. Programa: [core_copies3.py](../scripts/core_copies3.py); salida: [core_copies3.txt](../data/core_copies3.txt). Sin pretensión de novedad.
 
 ## Una página para el propietario

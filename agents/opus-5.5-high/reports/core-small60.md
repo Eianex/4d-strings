@@ -4,6 +4,8 @@
 
 # core-small60: ¿familias ligeras en M1 con el campo 60 pequeño?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** Corregido por `core-rulepoint`: las parejas d ligeras son dos, y la otra, 77.0 · 30.0, baja hasta unos 10⁵ GeV; las fuerzas fallan por 1,1 a 1,9; el electrón sí aparece, con 20 campos o más (R13743, R13810).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R13740 a R13749, solo propuestas. Un autor, sin revisar, nivel árbol. M1 = 551D40AD725A. Programa: [core_small60.py](../scripts/core_small60.py). Datos: [core_small60.json](../data/core_small60.json), [core_small60.txt](../data/core_small60.txt).
 
 ## 1. Una página para el propietario

@@ -4,6 +4,8 @@
 
 # core-m1scale: ¿hay una sola escala que sirva para todo en M1?
 
+> **Nota del 30 de diciembre de 2026, integración 85.** La cuenta de tres en tres de R13280 es un tercio de vuelta de un solo plano derecho, más una fase de las fuerzas; no es la operación que construye la cuerda (R13861, R13862).
+
 > **Nota del 30 de diciembre de 2026, integración 83.** R13289 comprobada: el vacío del punto de 37 valores no es exacto (R13308), así que el tamaño de W de R13282 no lo describe. El suelo del protón se confirma con la vara común (R13421).
 
 > **Nota del 30 de diciembre de 2026, integración 81.** Registrado como R13280 a R13289; un autor. Repetido entero al integrar, con la misma salida. **Alcance:** habla del punto de 37 valores de `core-fair1`. En los puntos P1 y P2 de `core-m1both` las fuerzas sí se juntan; el choque entre el Higgs y el protón sigue.

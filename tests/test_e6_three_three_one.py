@@ -9931,3 +9931,117 @@ def test_r13500_r13712_integration_84():
         assert all(f["3"][1] < 0.5 < f["1"][0] for f in x["forces"].values())
         floors = [w["uude"]["floor, GeV"] for w in x["proton"]["draws"]]
         assert (min(floors), max(floors)) == floor and floor[0] > 1.5e8
+
+
+def test_r13740_r13870_integration_85():
+    """Integration 85: the count by threes redone here by hand, plus stored outputs of the six reports."""
+    import ast
+    import itertools
+    import pathlib
+
+    import numpy as np
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def load(name):
+        return json.loads((data / f"{name}.json").read_text())
+
+    # core-copies3: right translations d with (1 - z) d in the lattice, modulo those that read the charge
+    a2 = np.array([[2, -1], [-1, 2]])
+    gram = np.kron(np.eye(3, dtype=int), a2)
+    third = np.kron(np.eye(3, dtype=int), np.array([[0, -1], [1, -1]]))
+    weight = np.array([Fr(1, 3), Fr(2, 3)])  # one weight of A2 in simple roots; E6 glues A2^3 with (1,1,1)
+    glue = [np.concatenate([k * g * weight for g in (1, 1, 1)]) for k in range(3)]
+
+    def inside(v, lattice):
+        return any(all(x.denominator == 1 for x in v - g) for g in lattice)
+
+    def dual(v, lattice):
+        return all((g @ gram @ v).denominator == 1 for g in lattice) and all(
+            Fr(x).denominator == 1 for x in gram @ v)
+
+    points = [np.array([Fr(x, 3) for x in v]) for v in itertools.product(range(3), repeat=6)]
+    for lattice, order in ((glue, 9), ([glue[0]], 1)):
+        move = [v for v in points if inside(v - third @ v, lattice)]
+        blind = [v for v in move if dual(v, lattice)]
+        assert Fr(len(move), len(blind)) == order
+        phases = {Fr(a @ gram @ (b - third @ b)) % 1 for a in move for b in move}
+        assert phases == ({Fr(0), Fr(1, 3), Fr(2, 3)} if order == 9 else {Fr(0)})
+    # the least number of classes: |x| / sqrt(d) = 1 needs rank 0 mod 8 for d = 1, and +-1 mod 8 for d = 2
+    assert 6 % 8 != 0 and 6 % 8 not in (1, 7)
+    text = (data / "core_copies3.txt").read_text()
+    for name, classes in {"M1": 4, "M61": 6, "M62": 3}.items():
+        part = text.split(f"\n{name} : right lattice A2^3")[1].split(f"\n{name} total")[0]
+        q = [ast.literal_eval(x[x.index("{"):])["Q"] for x in part.splitlines() if x.startswith("   (")]
+        assert abs(sum(q)) == 3 and sum(x != 0 for x in q) == classes
+
+    # core-e6asks: families of both lattices, copies under a rule of order three
+    e = load("core_e6asks")
+    nets = {k: {abs(x[0]) for r in e[k]["rows"] for x in r["families [N, colour in, weak in]"]} for k in e}
+    assert nets["A2+A2+A2"] == {1, 2, 3, 4, 5, 6, 7, 8, 9, 12} and nets["E6"] == {3, 6, 9, 12, 18}
+    assert (e["A2+A2+A2"]["tried"], e["E6"]["tried"]) == (235, 74)
+    for alpha, beta in itertools.product(range(3), repeat=2):
+        copies = sorted((alpha + beta * a + 2 * a * a) % 3 for a in range(3))
+        assert any(sorted([x, (x - 1) % 3, (x - 1) % 3]) == copies for x in range(3))
+    # n triples against n mirror triples: the charges of all entries of a determinant add to 2 n, W asks 3 n
+    for n in range(1, 7):
+        for x, y in itertools.product(range(3), repeat=2):
+            total = n * (x + 2 * (x - 1) + y + 2 * (y - 1))
+            assert ((total - 3 * n) % 3 == 0) == (n % 3 == 0)
+    five = (data / "core_e6asks.txt").read_text().split("== five")[1].split("\n== ")[0].splitlines()[1:]
+    yes = {x.split("|")[0].split(" ", 1)[1] for x in five if "| D = 0 yes" in x}
+    old = {x.split("|")[0].split(" ", 1)[1] for x in five if "(stored: yes)" in x}
+    assert len(yes) == 5 and len(old) == 7 and yes < old
+
+    # core-small60 and core-rulepoint: 60.0 off, thirteen equations, four quarks at exactly zero
+    for p in load("core_small60")["points"].values():
+        assert "60.0" not in p["names"] and "60.0" in p["equations"] and len(p["equations"]) == 13
+        assert min(len(x) for x in p["equations"].values()) > 1
+    r = load("core_rulepoint")
+    light = r["classes"]["light"]
+    assert light == {"Q": [0, 0, 1], "u": [0, 1, 1], "d": [0, 0, 1], "e": [1, 2, 2], "L": [0, 0, 1]}
+    hu, hd = r["classes"]["Hu"], r["classes"]["Hd"]
+
+    def rank(a, b, h, *more):  # best rank when the class misses 1 by one of `more`
+        table = [[(1 - x - y - h) % 3 in (0, *more) for y in light[b]] for x in light[a]]
+        return max(sum(table[i][p[i]] for i in range(3)) for p in itertools.permutations(range(3)))
+
+    assert (hu + hd) % 3 == 0  # no Higgs mass
+    assert (rank("Q", "u", hu), rank("Q", "d", hd), rank("L", "e", hd)) == (1, 1, 3)
+
+    assert [(rank("Q", "u", hu, c), rank("Q", "d", hd, c)) for c in (1, 2)] == [(2, 2), (3, 3)]
+    for draws in r["mixing"].values():
+        assert all(x["up"][1] < 1e-12 and x["down"][1] < 1e-12 and x["V_tb"] < 1e-9 for x in draws)
+    miss = [x for f in r["forces"].values() for x in f["miss"]["3"]]
+    assert 1.05 < min(miss) and max(miss) < 1.95
+    assert r["electron"]["15.0 99.0 53.0"][1] == [20]
+    need = r["loops"]["gauginos 3 TeV, partners 1.5e8"]["A / m_S needed"]
+    assert 57 < need["up"] < 58 and 1.7e4 < need["charm"] < 1.8e4
+
+    # core-dpair (one author, under review): the entry that 104.0 opens and the one that 44.0 does not
+    d = load("core_dpair")
+    doors = {tuple(x[:3]): x[3] for x in d["doors"]["products"]}
+    assert doors["50.0", "30.1", "104.0"] == -0.8909
+    assert doors["46.0", "22.0", "44.0 119.0"] == doors["46.0", "30.1", "44.0 80.0"] == 0
+    length, term = d["flat"]["every field on"]
+    assert length == 12 and term.split().count("104.0") == 2 and "60.0" not in term.split()
+    assert d["P1+0.05"]["proton"]["floor, GeV"] == [1.2e8, 1.3e8]
+    assert d["P2+0.2,56=0.01"]["proton"]["floor, GeV"] == [9.7e7, 9.9e7]
+    assert d["P2+0.2,56=0.01"]["forces"]["1.5e+08"]["1"] == [0.26, 0.71, 3]
+    assert all(float(d[k]["V"]) < 1e-113 for k in ("P1+0.05", "P2+0.2,56=0.01"))
+
+    # core-rules23: anomalies of the turn of one plane, families and the class of the Higgs mass
+    planes = [(2, 2, 1, 1), (2, 2, 1, 1), (1, 1, 2, 2)]  # colour, weak (level 2), hidden (level 1)
+    rules = (data / "core_rules23.txt").read_text().splitlines()
+    for k, want in enumerate(planes, 1):
+        line = next(x for x in rules if x.startswith(f"turn of plane {k} alone"))
+        got = ast.literal_eval(line.split("modulo 3} ")[1])
+        assert tuple(int(v[1]) for v in got.values()) == want
+        assert want[0] == want[1] == 2 * want[2] % 3 == 2 * want[3] % 3
+    for n, q, h1, h2 in itertools.product(range(1, 7), *[range(3)] * 3):
+        u, dn = 1 - q - h1, 1 - q - h2
+        colour = 2 * 3 * 2 + n * (2 * (q - 2) + (u - 2) + (dn - 2))
+        assert (colour + n * (h1 + h2)) % 3 == 0
+    down = (sum(light["Q"]) + sum(light["d"]) + 3 * hd - 3) % 3
+    lepton = (sum(light["L"]) + sum(light["e"]) + 3 * hd - 3) % 3
+    assert (down, lepton) == (2, 0) and (1 + down - lepton - hu - hd) % 3 == 0

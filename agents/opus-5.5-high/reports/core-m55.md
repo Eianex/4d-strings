@@ -123,3 +123,8 @@ R11687 a R11699 quedan libres.
 **Mapa.** M55: **apartada**, le queda un fotón sin masa que actúa sobre protones y neutrones.
 
 **Siguiente paso.** Pasar este filtro a las otras lecturas de `core-diag` con copias juntadas, antes de mirar energías: las 67 cuerdas de (1, 2) y las 14 de (1, 3). Sus listas no están guardadas; hay que repetir `core_diag.py wide daughters`. M50 con (1, 4) lo pasa, pero no tiene Higgs y su color es demasiado fuerte.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- Repetido entero: misma salida, salvo la redacción de una línea. La prueba rehace el nivel 16/3, las netas y las sumas de anomalía.
+- Los 106 escalares de la última línea de la salida cuentan una sola vez las copias de puntos fijos iguales; los 282, todas.

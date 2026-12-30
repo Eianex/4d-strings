@@ -209,3 +209,9 @@ R11733 a R11739 quedan libres.
 ## 10. Siguiente paso
 
 El de §5: en la hija 51, órdenes de masa más bajos para el tercer par de d y los dobletes, y con ellos fuerzas y protón en el mismo conjunto. Decide si la 51 sigue siendo la candidata.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- La hija 51 de M43 se llama **M56** en los textos.
+- Repetidos `length`, `classes`, `point`, `window` y `partner`: misma salida. No se han repetido `table`, `daughters`, `lean`, `oddd` ni `look`. La prueba rehace los recuentos guardados.
+- M33 y M38 figuraban apartadas en el mapa por sus fuerzas. Pasan a «en reserva» por orden del coordinador; sus fallos no cambian.

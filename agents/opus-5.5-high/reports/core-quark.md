@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: los quarks no obligan a poner «dos primos». Pero hay una frase mejor para el tercer paso. Si la operación actúa sobre una de las dos supercuerdas heteróticas de D = 10 y deja el color y la fuerza débil como fuerzas enteras y separadas, D = 4 sale sin poner ningún primo.**
 
+*Corrección del 30-12-2026, integración 67 (`core-lineas`, R11788):* «D = 4 sale sin poner ningún primo» solo es cierto **sin líneas de Wilson**.
+
 **No es una ley general.** Vale partiendo de E8 × E8 o de SO(32) sin líneas de Wilson. M20, M30, M43 y M54 parten de otras redes.
 
 # core-quark: ¿pide el quark los dos primos?
@@ -197,3 +199,8 @@ R11772 a R11779 quedan libres.
 **Mapa.** Ningún modelo cambia de estado.
 
 **Siguiente paso.** Una sola pregunta: ¿qué hace una línea de Wilson a este resultado? Tomar E8 × E8 en D = 6 con orden 3 y una línea del mismo orden, a mano con el dibujo de nueve puntos, y ver si es la línea la que trae el segundo primo o si basta el 3. Si toda línea que separa las dos fuerzas en D = 6 tiene orden par, los dos primos volverían a salir de las fuerzas. La cuerda de M20 en D = 6 (R11080) es el caso de prueba: hay que escribirla desde E8 × E8 y leer el orden de su línea.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- Repetido entero: misma salida.
+- **CORRECCIÓN (`core-lineas`, R11788).** La primera línea de este informe necesita «y sin líneas de Wilson». Con líneas hay cuerdas de D = 6 con las dos fuerzas enteras. El resultado queda como regla de búsqueda, no como ley.

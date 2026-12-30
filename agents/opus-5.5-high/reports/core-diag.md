@@ -218,3 +218,7 @@ R11595 a R11599 quedan libres.
 - La hija 171 se llama **M55** en los textos. Queda **en reserva**.
 - Se ha repetido solo `forces`: misma salida. Las búsquedas, las masas y los puntos con D = 0 no se han repetido. La prueba rehace la cuenta de k_Y y el 10/3 de M55.
 - «Tres familias» es la cuenta neta. No hay vacío.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- **CORRECCIÓN (`core-m55`, R11680 a R11685).** M55 está **apartada**. El segundo U(1) de R11589 es B′, bariónico en los quarks y sin anomalía, y ningún escalar neutro lo rompe. La masa a un lazo del campo que junta las débiles no se ha calculado y ya no decide.

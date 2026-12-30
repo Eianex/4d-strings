@@ -246,3 +246,8 @@ R11792 a R11799 quedan libres.
 **Mapa.** Vía «dos fuerzas separadas, luego D = 4»: **apartada** como ley; queda como regla de búsqueda sin líneas. Las tres cuerdas de D = 6: **apartadas**, controles.
 
 **Siguiente paso.** El tercer paso tiene un hecho observado; falta un motivo para el 3 que no sea «lo más corto». Pregunta concreta, dentro de D = 4: comparar el orden 3 con el 4 en una sola propiedad que dependa del giro y no de las líneas. La candidata es el número neto de copias por clase de puntos fijos. Con (1, 1, 1)/3 es múltiplo de 3 mientras ninguna línea separe los puntos. Hay que ver qué da (1, 1, 2)/4 en las mismas condiciones, y si las tres familias observadas distinguen los dos casos sin elegir las líneas a mano.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- Repetido entero: misma salida. La prueba rehace desde los vectores guardados las fuerzas (34, 76 y 44) y el número de elementos (27, 9 y 32); la materia no se rehace.
+- La vía (b) es la forma recomendada de la ley (R11791).

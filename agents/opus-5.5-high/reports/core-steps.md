@@ -228,3 +228,9 @@ R11753 a R11759 quedan libres.
 **Mapa.** Ningún modelo cambia de estado. M54: **laboratorio**, la única de las cuatro en que la fórmula del tercer paso sale por los dos lados. Órdenes 7 y 8 solo a la derecha: **abierto**, sin cuerda construida.
 
 **Siguiente paso.** Buscar por qué harían falta dos primos. Pregunta concreta: en una cuerda de B, ¿obliga el doblete de quarks, con el color y la débil separados y sin U(1) de más en su bloque, a que el orden derecho contenga el 2 y el 3, sin suponer que la operación es exp(2πiY)? En un E8 sin U(1) sí ocurre a la izquierda. Falta saber si vale cuando los grupos vienen de varias piezas, como en M30 y M43. Si M43 lo cumple por esa razón, el dato de los quarks daría los dos primos y, con ellos, D = 4.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- Repetido entero: misma salida. La prueba rehace aparte los giros con sus potencias y las maneras de cerrar.
+- La forma recomendada de la ley es desde ahora la de `core-lineas`, sección 7 (R11791). «Dos primos distintos» sigue siendo la forma más corta de la versión B.
+- En R11747 el título del registro dice «0 o 1» donde la tabla guardada tiene ceros en algunas clases.

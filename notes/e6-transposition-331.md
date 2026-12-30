@@ -8530,6 +8530,8 @@ Contraejemplo que decide: una cuerda con Cero, tres familias y k_Y ≤ 5/3. En l
 
 ## 455. Fuerzas como parte común: M55 (R11580 a R11594)
 
+*Corregido el 30 de diciembre, integración 67: M55 está apartada (sección 462).*
+
 `core_diag.py`; repetido solo `forces`. m colores y n débiles de nivel 1 unidos por campos neutros; cargas enteras: k_Y = 4N − 4m/3 − n, N = 2.
 
 | (m, n) | k_Y | k_Y/k₂ | k₃/k₂ | cuerdas con tres familias y campo que une |
@@ -8579,14 +8581,85 @@ Contraejemplo que decide: una cuerda con Cero, tres familias y k_Y ≤ 5/3. En l
 |---|---|---|
 | impuesto | Espín, Una, Todo gira, Peldaño, **Cero** | Espín, Una, Todo gira, Carga, Fase, **2 × 3** |
 | deducido | D = 4; el 3 si el primo es nuevo; quiralidad; sin supersimetría | D = 4; ángulos (1, 1, 2)/6 o (1, 2, 3)/6 |
-| ejemplo más cercano | M55, 5/3 con cargas enteras y un campo que cuesta energía; M53 y las otras 43 con 5/3, apartadas: sobra una fuerza | M43, 5/3 y dos up iguales |
+| ejemplo más cercano | ninguno en pie: M55 (corregido, sección 462), M53 y las otras 43 con 5/3, apartadas porque sobra una fuerza | M43, 5/3 y dos up iguales |
 | falta | causa de Cero: probadas consistencia, menos fuerzas, estabilidad, peso de los puntos fijos y energía | causa del 2 × 3 |
 
 Se cruzan en M54 (Cero, Carga y Fase; no Peldaño, porque conserva supersimetría).
 
+## 459. El tercer paso con un hecho observado (R11790, R11791)
+
+`core_lineas.py`; el argumento, de R10729.
+
+| paso | cuenta | impuesto | observado |
+|---|---|---|---|
+| 1 | 26 = 2 + 24 | cuerda de solo bosones | – |
+| 2 | 10 = 2 + 8 | supercuerda a la derecha | espín 1/2 |
+| 3 | 4 = 2 + (8 − 6) | una operación; una supercarga de cada clase; lo quieto es espacio | materia ≠ antimateria a igual mano |
+
+- Planos girados 0, 2 o 3: D = 10, 6 o 4. La antipartícula invierte los (D − 2)/2 signos de espín, y la mano se multiplica por (−1)^((D − 2)/2): −1, +1, −1, +1 en D = 4, 6, 8, 10. En D = 6 y 10 las cargas de una mano incluyen las opuestas.
+- Vale para toda red izquierda y cualesquiera líneas. Cubre M20, M30, M43 y M54.
+- **No da** el 2 × 3 ni, sin «la más corta», el 3 (orden 4: R11166, R11263). La mano se midió en D = 4: une dos hechos, no explica D = 4.
+- R11612 queda sustituida por R11791. R11604 sigue en pie.
+
+## 460. «Dos fuerzas enteras, luego D = 4» y las líneas de Wilson (R11760 a R11771, R11780 a R11789)
+
+`core_quark.py` y `core_lineas.py`, repetidos enteros.
+
+- **Sin líneas (R11762):** en E₈ × E₈ y Spin(32)/Z₂ los órdenes 2, 3 y 4 no dejan SU(3) y SU(2) enteros a la vez. Son los de D = 6 en la versión B. Quedan 6, 7, 8 y 12, y D = 4. Segunda vía: las 256, 6561 y 65 536 clases de E₈/nE₈ (R11780).
+- **Con líneas (R11788), falso:**
+
+| cuerda de D = 6 | grupo | H − V | SU(3) y SU(2) |
+|---|---|---|---|
+| T⁴/Z₃, una línea | Z₃², 9 | 320 − 76 | en distinto E₈ |
+| T⁴/Z₃, dos líneas = R11080 | Z₃³, 27 | 278 − 34 | en el mismo E₈ |
+| T⁴/Z₂, cuatro líneas | Z₂⁵, 32 | 288 − 44 | en el mismo E₈ |
+
+- En T⁴/Z₃ las líneas son de orden 3, como mucho dos, y det I = 9 elevado al número de líneas (R11783). Color solo con elementos de orden 2: hacen falta 4, 5 o 6 (R11786).
+- **Múltiplo de 6 (R11763):** si color y débil nacen de fuerzas mayores sin U(1) nueva en esos bloques. En E₈ × E₈ el bloque es siempre exp(2πiY) (R11764).
+- **Falso:** «Q pide los dos primos» (R11766). Menor orden con ambas fuerzas en SU(5), SO(10), E₆, E₇ y E₈: 2, 3, 4, 5 y 6.
+- **Falso:** «con líneas el orden total es múltiplo de 2 y 3».
+
+## 461. Dos primos distintos (R11740 a R11752)
+
+`core_steps.py`, repetido entero.
+
+- Giro (0, a, b, a + b) sobre rango ≤ 6 con dos primos: solo 2 y 3 (R11740). En la versión B, «2 × 3» se cambia por «dos primos distintos», y D = 4 (R11741).
+- **CORRECCIÓN (R11746):** el determinante se pide también a las potencias. Cae (1, 5, 6)/12, cuyo cuadrado es (1, 5, 0)/6. Quedan (1, 1, 2)/6, (1, 2, 3)/6 y (1, 4, 5)/12. En la tabla de la sección 452, el orden 12 solo tiene det 3.
+- Versión A: 2 × maneras ≤ 24 con dos primos solo en el orden 6; techos 24, 8, 2 y 1/3 (R11742, R11743).
+- **Falla (R11744, R11752):** en B el orden 2 da D = 6. Ninguna frase probada da 26, 10 y 4 como únicas salidas.
+- Rivales con un solo primo: 7 y 8 (R11750). M54 es la única de M30, M43, M51 y M54 con la fórmula en los dos lados (R11749).
+
+## 462. M55, apartada (R11680 a R11686)
+
+`core_m55.py`, repetido entero. **CORRECCIÓN de las secciones 455 y 458.**
+
+- Con todo lo neutro encendido sobra una U(1): B′ = (0⁸; −1, −1, −1, −1, 1, 1, 3, 3)/3. Vale 1/3 en Q, −1/3 en u y d, 0 en los L y e netos y en los Higgs. Sin anomalía.
+- Los 282 escalares sin color ni carga tienen B′ = 0. Leptones: 6 − 3, con 3 L y 3 e sin masa a ningún orden.
+- La masa a un lazo del campo que une las débiles no se ha calculado; ya no decide.
+
+## 463. Solo nuestras fuerzas, en la versión B (R11720 a R11729)
+
+`core_forces.py`; repetidos `length`, `classes`, `point`, `window` y `partner`, no `table`, `daughters`, `lean`, `oddd` ni `look`.
+
+- Con todos los escalares y D = 0 del grupo entero, ninguna fuerza de más sobre la materia en M30, M33, M36, M37, M38, M43, M44, M46 y M47. M51, por datos guardados. M43 conserva 12 de 66.
+- Con su paridad guardada, M46 y M47 conservan B − L (como R10680).
+- **Por qué (R11724, a mano, solo cargas):** L = −3Q por la anomalía débil; X = b (B − L) + hipercarga; la suma por familia es −b; los neutros suman +3b; con supercarga derecha cada uno trae un escalar con la misma X. No incluye D = 0 ni la paridad.
+- Prueba al revés (R11725): añadidos los escalares que faltan en la versión A, se libran 397 de 397 (17/3), 48 de 48 (8/3) y 184 de 464 (5/3).
+- **Falso:** «hacen falta estados bajo cero» (M54, R11726). Con h ≤ 6 sí, por R11627.
+- **CORRECCIÓN a R10662 (R11729):** con la paridad guardada y D = 0 entero queda algo vivo en 128, 164, 172, 205 (una) y 203 (dos); en 72 y 122 no se halla D = 0.
+
+## 464. M56, la hija 51 de M43 (R11730 a R11732)
+
+- Un solo up cúbico. 256 paridades hacen impares los tres pares d de más; 192 pasan todo por cargas y D = 0. Entonces QQd̃, QLd y ued̃ están prohibidos mientras la paridad viva.
+- 12 conjuntos de 14 a 21 valores, 1 a 8 escalas libres, sin obstáculo a F = 0 hasta cuatro campos y sin QQQL ni uude hasta cuatro valores.
+- **Primer fallo, las fuerzas:** con gauginos y higgsinos a 3 TeV, error 0,32 a 0,82 a 10⁹ GeV (7 de 12 bajo 0,5) y 0,93 a 1,52 a 10¹⁰. M43 da 0 en la misma prueba. Prueba necesaria, no suficiente.
+- Quedan una fuerza oculta de más, sin calcular su mezcla con la hipercarga, y al menos 25 pares de carga ±1/2. Sin vacío.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-triple`, sin conclusiones).** Tres líneas de M50, el único caso de la versión A sin mirar: ¿por qué sobrevive siempre una fuerza de más? Si el motivo vale para cualquier número de líneas, la versión A sola no basta; si no, lista exacta con `left_over` como criba. **Primera criba de toda cuerda:** ¿hay un escalar neutro sin masa que rompa cada U(1) no anómalo de más? Falta pasarla a M54 y M55. **(En marcha, `core-direct`)** Desplazamientos con nada girado bajo cero en las redes con h ≥ 7, solo a la derecha. **(En marcha, `core-m55`)** El signo de la masa² a un lazo del campo que une las dos débiles de M55: negativo, candidata; positivo, se aparta. **(Ley, a mano)** Una causa para el 2 × 3 en la versión B, o para Cero en la A; la versión B no distingue el 6 del 7, el 8 y el 12. **(M52, libre)** La masa a un lazo de sus campos de los puntos fijos con carga abeliana, y otra comprobación del signo bosónico. **(Orden 9, libre, corta)** Su única línea de orden 3.
+**Lo primero (en marcha, `core-m56`, sin conclusiones).** En M56, un solo conjunto con D = 0 y F = 0 hasta cuatro campos y masas reales, con las fuerzas y el protón a la vez. Parada rápida: si ninguna de las 192 paridades baja de 0,5 a 10¹⁰ GeV, M56 cae y se prueba la hija 110. **(La ley, libre, a mano)** Dentro de D = 4, si algo del giro que no dependa de las líneas distingue el orden 3 del 4: comparar el número neto de copias por clase de puntos fijos de (1, 1, 1)/3 y (1, 1, 2)/4 en las mismas condiciones. **(Criba de fuerzas de más, libre)** Las lecturas (1, 2) y (1, 3) de `core-diag`, 67 y 14 cuerdas. **(En marcha, sin conclusiones)** `core-triple`, tres líneas en las hijas de M50; `core-direct`, nada girado bajo cero en las redes con h ≥ 7.
+
+Anteriores (30 de diciembre, primera entrada): **Lo primero (en marcha, `core-triple`, sin conclusiones).** Tres líneas de M50, el único caso de la versión A sin mirar: ¿por qué sobrevive siempre una fuerza de más? Si el motivo vale para cualquier número de líneas, la versión A sola no basta; si no, lista exacta con `left_over` como criba. **Primera criba de toda cuerda:** ¿hay un escalar neutro sin masa que rompa cada U(1) no anómalo de más? Falta pasarla a M54 y M55. **(En marcha, `core-direct`)** Desplazamientos con nada girado bajo cero en las redes con h ≥ 7, solo a la derecha. **(En marcha, `core-m55`)** El signo de la masa² a un lazo del campo que une las dos débiles de M55: negativo, candidata; positivo, se aparta. **(Ley, a mano)** Una causa para el 2 × 3 en la versión B, o para Cero en la A; la versión B no distingue el 6 del 7, el 8 y el 12. **(M52, libre)** La masa a un lazo de sus campos de los puntos fijos con carga abeliana, y otra comprobación del signo bosónico. **(Orden 9, libre, corta)** Su única línea de orden 3.
 
 Anteriores (29 de diciembre, decimoctava entrada): **Lo primero (en marcha, `core-hyper`, sin conclusiones).** Las 404 clases de dos líneas de M50 con color y fuerza débil separados: leer k_Y = 5/3 admitiendo cargas fraccionarias que una fuerza oculta encierre. **(Libre, a mano, corta)** Por qué en las 41 líneas de M52 con tres familias y fuerzas separadas alguna clase de g baja de cero: si las familias necesitan ese hueco, Cero debe salir de la ley. **(Si `core-hyper` da que no)** Escribir la cadena para cuerdas con supersimetría, donde el dato es materia distinta de antimateria (R10729), y ver qué ocupa el sitio de Cero. **(En marcha, sin conclusiones)** `core-min`, si la energía elige el techo; `core-sixth`, qué es el 1/6 de M52. **(M52, libre)** La masa a un lazo de sus campos sin girar. **(Orden 9, libre, corta)** Su única línea de orden 3. **(Orden 4, libre)** Otro programa para el contraejemplo de la red E₇² × SO(8)².
 

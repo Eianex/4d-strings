@@ -233,3 +233,8 @@ R11634 a R11639 quedan libres.
 - Se han repetido `hand` y `series`: misma salida. El recuento de las listas y las búsquedas de familias no se han repetido.
 - **Corrección de una suma.** Las ocho listas de la sección 3 suman **2 050 518** desplazamientos, no 2 050 519. El registro lleva el número corregido.
 - M53 está apartada desde `core-m53`: conserva una fuerza B − L sin masa (R11644). Su 5/3 sigue siendo cierto.
+
+## Nota al integrar (30 de diciembre, integración 67)
+
+- **CORRECCIÓN (`core-steps`, R11746).** El giro (1, 5, 6)/12 de la tabla del orden 12 no cabe girando solo a la derecha: su cuadrado es (1, 5, 0)/6. La conclusión no cambia.
+- M54 se queda sin fuerzas de más sobre la materia con D = 0 entero (`core-forces`, R11726).

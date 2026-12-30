@@ -4,9 +4,9 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 30 de diciembre de 2026 (octava entrada) · La ley de hoy cabe en una página: tres pasos, cinco cosas puestas a mano y cuatro observadas. Si hay quarks como los nuestros, tiene que haber electrones y neutrinos, en igual número. Y con el tercio de vuelta solo, las familias van de tres en tres. Lo que sigue sin razón: por qué ese 4, por qué dos direcciones son enormes y por qué la red E₆
+## 30 de diciembre de 2026 (octava entrada) · La ley de hoy cabe en una página: tres pasos, cinco cosas puestas a mano y cuatro observadas. Si hay quarks como los nuestros, tiene que haber electrones y neutrinos, en igual número. Y con el tercio de vuelta solo, las familias van de tres en tres. En M56, un plano escondido que podía abrirse queda cerrado mientras nuestras fuerzas estén enteras. Lo que sigue sin razón: por qué ese 4, por qué dos direcciones son enormes y por qué la red E₆
 
-**La idea.** Después de muchos informes sobre la ley 26 → 10 → 4, hoy la hemos escrito entera, separando lo que ponemos de lo que sale. Al hacerlo aparecen dos cosas que se siguen de ella con pocas condiciones más: qué partículas forman una familia y por qué las familias podrían venir en grupos de tres. Son tres informes de un autor cada uno, sin revisión de fuera, salvo la parte de las familias enteras, que Astra ha confirmado por su cuenta. Casi todo es física conocida puesta en orden.
+**La idea.** Después de muchos informes sobre la ley 26 → 10 → 4, hoy la hemos escrito entera, separando lo que ponemos de lo que sale. Al hacerlo aparecen dos cosas que se siguen de ella con pocas condiciones más: qué partículas forman una familia y por qué las familias podrían venir en grupos de tres. Después hemos atacado una de las cosas puestas a mano, por qué no crecen las direcciones escondidas, y hemos revisado un resultado de Astra. Son cinco informes de un autor cada uno, sin revisión de fuera, salvo la parte de las familias enteras, que Astra ha confirmado por su cuenta. Casi todo es física conocida puesta en orden.
 
 **1. La ley, entera (R12280 a R12291).** En los tres pasos se suma el mismo 2: el tiempo y la dirección en que avanza la cuerda. Lo que cambia es cuántas direcciones quedan libres para vibrar.
 
@@ -65,7 +65,27 @@ Es una razón, no una predicción:
 
 *Simbólico, y por código en las cuerdas guardadas. Las copias ya estaban publicadas ([arXiv:1311.4687](https://arxiv.org/abs/1311.4687)).* Es un punto a favor de **M60**, hecha con el tercio solo. En **M56** el número tres no está protegido por nada.
 
-**4. Lo que corregimos.**
+**4. En M56, las escondidas no se abren mientras nuestras fuerzas estén enteras (R12320 a R12331).** Era la grieta de la entrada anterior: el plano que gira un tercio podía hacerse grande. Lo mueven 32 campos con carga. La cuenta, por pasos:
+
+1. Ningún campo suelto mueve el plano. Para hacerlo sin gastar energía las cargas tienen que sumar cero, y eso pide **tres a la vez**. Hay diez tríos.
+2. Solo tres de los diez dejan enteros el color, la fuerza débil y la hipercarga.
+3. Los tres necesitan el mismo campo, el número 25.
+4. El 25 no puede encenderse en ninguna de las 192 maneras buenas de proteger la materia: el equilibrio lo prohíbe.
+
+**Ese camino queda cerrado.** *Por código, con el equilibrio mirado hasta cuatro campos.* La letra pequeña:
+
+- La prueba que habíamos propuesto era mala. Miraba los campos de uno en uno, y seis de ellos *no* la pasan. No importa, porque uno solo no mueve nada.
+- Si se rompe alguna de nuestras fuerzas, no está decidido. Tampoco hemos mirado los campos girados.
+- **Es una propiedad de M56, no de la ley.** No sale de los tres planos ni del 2 y el 3, y no explica por qué las otras dos direcciones son enormes.
+
+**5. Tres planos y uno, tres colores y uno: no son lo mismo (R12340 a R12349).** Nuestras cuerdas tienen dos veces un «tres más uno»: tres planos escondidos y el del espacio; tres colores y el leptón, que en M56 hace de cuarto color. Astra ([R8393](https://github.com/Eianex/4d-strings/pull/1129)) los ha comparado en la misma red de partida y avisa de que no son la misma cosa. La revisión, con otro programa, no encuentra errores y lo cierra más:
+
+- La red tiene seis bloques. Los tres colores y el leptón caben en **uno**. Los cuatro planos necesitan **cuatro**, y en M56 solo quedan tres que los conserven.
+- El giro que define los cuatro planos dejaría 2 gluones de 8.
+
+*Exacto, con listas completas; quedan fuera los planos que mezclen bloques.* Es una pista menos para el 4.
+
+**6. Lo que corregimos.**
 
 | decíamos | es |
 |---|---|
@@ -74,17 +94,18 @@ Es una razón, no una predicción:
 | la materia con mano de carga entera viene siempre en familias | hace falta añadir: sin una fuerza oculta que ate (excepción de Astra) |
 | hay que meter el electrón como dato | sale. Basta el quark |
 | las dos medias vueltas en la red D₆ dan 2, 2 y 2 copias | según cómo se coloquen: 2, 2, 2; 1, 2, 1; o 1, 1, 1. Con 2, 2, 2 no caben tres familias |
+| en M56 basta con que un campo pase de 0,58 para que el plano se abra | uno solo no lo mueve. Hay que mirar tríos |
 | las listas de cuerdas de orden 3 muestran las tres copias de los puntos | las suponían. Las comprueba ahora otra cuenta, la de las anomalías, en las 14 cuerdas |
 
 Además hay un dato que usábamos sin decirlo: que el color no distinga manos. Sin él, ocho dimensiones no quedan descartadas.
 
 **Lo que sigue sin explicación.** Por qué hay cuatro dimensiones. Por qué dos direcciones son enormes y seis no. Por qué esas tres fuerzas. Por qué la red E₆, y con ella el tres.
 
-**Estado.** **M56**, candidata y cuerda de trabajo, sin cambio. **M60**, abierta, gana la razón de las familias. La vía **«el número tres sale de la ley»**, en reserva. La vía **«1/72 y 1/144 como causa del 4»**, apartada para nuestra versión de la ley. Ninguna cuerda está viva.
+**Estado.** **M56**, candidata y cuerda de trabajo, sin cambio de estado: su plano escondido queda cerrado en la parte mirada. **M60**, abierta, gana la razón de las familias. La vía **«el número tres sale de la ley»**, en reserva. La vía **«1/72 y 1/144 como causa del 4»**, apartada para nuestra versión de la ley. Ninguna cuerda está viva.
 
-**Qué viene.** En marcha, sin conclusiones: `core-grow`, por qué no crecen las seis direcciones escondidas, empezando por 32 campos de M56; `core-point56`, un punto de M56 con todo a la vez; `core-charm60`, el equilibrio con seis campos y el charm de M60; `core-bridge4`, la revisión de un resultado de Astra sobre M56 y los cuatro planos ([R8393](https://github.com/Eianex/4d-strings/pull/1129)).
+**Qué viene.** En marcha, sin conclusiones: `core-point56`, un punto de M56 con todo a la vez; `core-charm60`, el equilibrio con seis campos y el charm de M60. Libre: si los campos girados de M56 pueden abrir el plano sin tocar nuestras fuerzas.
 
-*Registro: 38 resultados nuevos (R12240 a R12251, R12280 a R12291 y R12300 a R12313). Detalle técnico: secciones 488 a 490 de `notes/e6-transposition-331.md`.*
+*Registro: 60 resultados nuevos (R12240 a R12251, R12280 a R12291, R12300 a R12313, R12320 a R12331 y R12340 a R12349). Detalle técnico: secciones 488 a 492 de `notes/e6-transposition-331.md`.*
 
 ## 30 de diciembre de 2026 (séptima entrada) · Una revisión independiente confirma el paso a cuatro dimensiones, y le quita el 3: se llega a 4 con un tercio de vuelta o con dos medias vueltas. Ya se sabe por qué las seis direcciones escondidas pierden su tamaño, con una excepción en M56. El axión de la cuerda no arregla el problema del neutrón. El tercio solo, sin ningún 2, ya deja un único quark up pesado en una cuerda. Y hay partículas que un acelerador no debería ver
 

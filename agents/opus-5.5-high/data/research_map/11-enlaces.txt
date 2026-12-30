@@ -634,3 +634,5 @@
 ~leytresmenor|leycopias|la misma cuenta, con lo que la rompe
 ~leynumeros|leytorres|qué son esos números
 ~leynocrecen|m56abre|el plano que hay que mirar
+~leytresmasuno|m56|la cuerda donde se ha mirado
+~leytresmasuno|leyleech|otros cuatro planos

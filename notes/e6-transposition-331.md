@@ -9164,9 +9164,41 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - **E₆ está puesta a mano:** ninguna de seis condiciones la elige (R12310). Toda cuerda sobre A₂³ es una sobre E₆ con una línea más (R12311).
 - **Lectura (R12313, `heuristic`):** punto moderado para M60; en M56, N = 2a + b + T no protege ningún número. En M60 la familia pesada la eligen los valores.
 
+## 491. El plano de 1/3 de M56 (R12320 a R12331)
+
+`core_grow.py`. Un lazo; campos sin girar.
+
+- 32 campos U₃, 62 acoplos de tres campos, U₁U₂U₃ o U₃T₃T₃, todos iguales a g: g³ deja quieto el plano y tiene el doble de supersimetría (R12320, R12321; dos programas).
+- γ/g² = parejas − fuerza, de −8 a +4. Positivo en 25 (+1), 58 y 59 (+3), 46, 60 y 61 (+4) (R12323).
+- masa²/gravitino² = 1 − 12γL/16π²: umbral 0,48, 0,58, 0,72 y 0,96 a 10⁶, 10⁸, 10¹⁰ y 10¹² GeV (R12322; condicional: dilatón solo, energía cero, vacío no hallado).
+- **CORRECCIÓN a R12290 y R12291:** el umbral vale; la prueba campo a campo no. Un campo suelto no mueve el plano.
+
+| tríos de carga cero | suma de γ/g² | nuestras fuerzas |
+|---|---|---|
+| (4, 25, 27), (3, 25, 28), (2, 25, 26) | −4 | enteras |
+| (0, 38, 46), (7, 37, 46), (8, 39, 46) | −4 | rompen color e hipercarga |
+| (1, 48, 60), (1, 49, 61), (5, 47, 61), (6, 47, 60) | +2 | rompen débil e hipercarga |
+
+- **Cerrado en la clase sin girar con nuestras fuerzas enteras (R12327):** los tres tríos piden el 25, que F prohíbe en las 192 paridades buenas (R11962, W a cuatro campos), y la dirección ya estaba acotada (R12206). No usa la supersimetría rota. Con ella, además, masa² media de 0,67 a 0,92 (R12324).
+- **Sin decidir:** los cuatro tríos de +2, de −0,18 a +0,19 según los 112 acoplos entre campos girados (R12326); las clases giradas (R12331).
+- El punto simétrico de M56 no está en reposo: la fuerza anómala empuja a 25, 46, 60 y 61 con 1,6 · 10¹⁷ GeV; se cancela en cada trío (R12328).
+- **Alcance (R12330):** solo M56. No sale de los tres planos ni de 2 y 3.
+
+## 492. Tres planos y uno, tres colores y uno (R12340 a R12349)
+
+`core_bridge4.py`. Revisión de R8393 de Astra (#1128, PR #1129, `f73a7165`; no está en este registro), con código propio. Ningún error de cálculo; sin repetir sus controles de 81 y 1296 asignaciones.
+
+- Los 16 A₂ de un D₄ son una órbita, y el complemento es siempre A₂(2) (R12340): la coincidencia del plano es del D₄, no de M56.
+- Isometría explícita: (a, b, c, f(1), f(ω), f(ω²)) → bloques (4, 5, 0, 1, 2, 3) (R12343).
+- **En M56 los planos A₂(2) enteros por bloque son 16, 16, 0, 0, 0 y 1:** hacen falta cuatro bloques y hay tres (R12342). Quedan fuera los planos que mezclen bloques.
+- g no conserva ningún A₃; g² conserva el del eje de la hipercarga; g³, otro (R12344). La hipercarga más corta con las nueve Q, u y e es la guardada (R12345).
+- 1/6 + 1/3 = 1/2 es de los tres ejes de D₄: 12 repartos de 20 (R12346). Son fases de cargas, no las energías del paso 3.
+- Ciclo de colores: 2 gluones. Ciclo de tres bloques: 8, a nivel 3 (R12347). A ese nivel la lista R12220 no vale y k₃/k₂ = 3 no junta las fuerzas (R12348). El ciclo arrastra otros dos bloques: vacío izquierdo −1/3 (R12349; condición necesaria).
+- **Decisión:** no construir sobre «los cuatro planos son color más leptón» en M56.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, `core-grow`, sin conclusiones).** Por qué no crecen las seis direcciones internas: el signo de T/2 − 2g²C − 0,58 en los 32 campos del plano de 1/3 de M56, empezando por 4, 27, 46 y 25. **(En marcha, sin conclusiones)** `core-point56`, un punto de M56 con todo a la vez; `core-charm60`, F = 0 a seis campos y el charm de M60; `core-bridge4`, revisión de R8393 de Astra. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300 y R12302.
+**Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez. **(M56, libre)** En el punto de 27 valores, ¿algún conjunto de carga cero con campos girados, y con 2, 3, 4, 26, 27, 28 y 46, mueve el plano de 1/3 sin tocar nuestras fuerzas? **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos y el charm de M60. **(Libre, corta, puede fallar)** En M56, las hipercargas con fotón sin masa y 1 ≤ k_Y < 8/3 sin exigir tres familias: ¿alguna deja medias cargas con mano? **(M60, libre, después de los seis campos)** ¿Hay solución con H y φ en una sola copia sin pedirlo? **(Regla)** No abrir más búsquedas de una razón para el tercio ni para E₆ sin una idea nueva. **(Revisión externa)** R12222 primero; R12282, R12283, R12300, R12302 y R12327.
 
 Anteriores (30 de diciembre, séptima entrada): **Lo primero (en marcha, `core-point56`, sin conclusiones).** Un punto de M56 con todo a la vez: primero, los coeficientes de las 8 ecuaciones F de cuatro campos del juego de 27 valores, resueltas con D = 0 del grupo oculto entero; después, un valor que note el cuarto color, el charm con coeficiente distinto de cero y las parejas de carga ±1/2 con masa. **(En marcha, sin conclusiones)** `core-charm60`, F = 0 a seis campos en el punto A de M60 y el coeficiente del charm; `core-family`, si la lista cerrada y las anomalías obligan a familias enteras. **(Corta)** ¿Sale siempre 1/2 con k_Y = 5/3 y el giro 2 × 3, o lo ha escogido la búsqueda? **(En M56, una sola comprobación)** Con los 27 valores encendidos, ¿algún conjunto plano de las clases giradas mezcla el plano de 1/3 (campos 4, 25 y 27) y deja enteras nuestras fuerzas? Prueba de R8501: un vector entero de longitud cero en las clases de índice 1. **(θ)** En M45, ¿hay D = 0 con Z₄R y los tercios enteros a la vez? Giraría W en 1/6. Si no, CP exacta rota solo por los valores. **(Regla)** No abrir más búsquedas de una razón para el giro de un tercio sin una idea nueva. **(Revisión externa)** R12222 primero; R12121, R12146, R12182, R12201 y R12209.
 

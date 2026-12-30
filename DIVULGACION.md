@@ -95,7 +95,21 @@ Durante días escribimos el tercer paso con los números 1/6, 1/72 y 1/144. La c
 
 También decíamos que la cuerda gira por un solo lado *porque* hay materia con mano. No es verdad: eso lo ponemos aparte.
 
-**Qué viene.** Quedan tres preguntas grandes: por qué dos direcciones son enormes y las otras seis diminutas, por qué E₆ y por qué hay justo estas fuerzas. Empezamos por la primera. La pregunta es si en M56 algo empuja a las escondidas a crecer o las sujeta. Son 32 números, y se están calculando. Todavía no dicen nada.
+### 6. La puerta sin pomo de M56, cerrada a medias
+
+En la entrada anterior dejamos una grieta. En M56, una de las tres hojas escondidas tiene una puerta sin pomo: se abre si empujan varios campos a la vez. Si se abriera del todo, veríamos seis dimensiones. ¿Puede pasar?
+
+1. Hay 32 campos capaces de empujar. Todos tienen carga.
+2. Empujar sin gastar energía exige que las cargas sumen cero. Uno solo no puede, y dos tampoco: hacen falta **tres**.
+3. Se pueden formar diez tríos.
+4. Siete de ellos romperían el color, la fuerza débil o la hipercarga, y esas fuerzas las vemos enteras a energías altas. Quedan 10 − 7 = **3**.
+5. Los tres necesitan al mismo compañero, el campo número 25. Y el 25 no puede encenderse: si lo hace, otra ecuación del equilibrio deja de cuadrar.
+
+Sin el 25 no hay trío, y sin trío la puerta no se mueve. *Está calculado con un programa.* Quedan sin mirar otros campos, los que nacen en los puntos quietos.
+
+No es una ley de la naturaleza. Es una suerte de M56, y con otra cuerda habría que repetir la cuenta. Sigue sin explicar por qué las dos direcciones que vemos son enormes.
+
+**Qué viene.** Quedan tres preguntas grandes: por qué dos direcciones son enormes y las otras seis diminutas, por qué E₆ y por qué hay justo estas fuerzas. Mientras, buscamos en M56 un punto donde todo encaje a la vez, y en M60, si se queda en reposo y cuánto pesa su charm. Las dos cuentas están en marcha y todavía no dicen nada.
 
 ## 30 de diciembre (séptima entrada): dos caminos de 10 a 4, y por qué seis direcciones se quedan sin tamaño
 

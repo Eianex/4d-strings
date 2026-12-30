@@ -4,6 +4,8 @@
 
 # core-hidden: ¿pueden las fuerzas ocultas de M56 sujetar su mundo?
 
+> **Nota del 30 de diciembre de 2026, integración 76.** Registrado como R12700 a R12709; un autor. La fórmula 2 − 6p² es un criterio conocido: aquí p es la parte de |F|². R12701 queda como pregunta abierta.
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. IDs R12700 a R12709, solo propuestas. Rama `opus-5.5-high/core-hidden`. Un autor, sin revisar. Programa: [core_hidden.py](../scripts/core_hidden.py). Salida: [core_hidden.txt](../data/core_hidden.txt). La mayor parte de la pregunta ya estaba respondida en [core-hidden56](core-hidden56.md) (R11980 a R11996); aquí se aplica al punto de 28 valores y se añaden dos cosas nuevas (§3 y §5).
 
 ## 1. Una página para el propietario

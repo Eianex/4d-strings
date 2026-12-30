@@ -4,7 +4,7 @@
 
 # core-push: ¿la supersimetría rota sujeta o suelta al par 289 + 297 de M56?
 
-> **Nota del 30 de diciembre de 2026, integración 76.** Las otras direcciones ya se han mirado: con la misma hipótesis ninguna sale hacia fuera (R12642). El dilatón lleva carga, y quien la pague puede cambiar el signo (R12645). El plano de 1/3 refuerza el par, pero da la vuelta al campo 4 (R12648).
+> **Nota del 30 de diciembre de 2026, integración 76.** Las otras direcciones ya se han mirado: con la misma hipótesis ninguna sale hacia fuera (R12642). El dilatón lleva carga, y quien la pague puede cambiar el signo (R12645). El plano de 1/3 refuerza el par, pero da la vuelta al campo 4 (R12648). **CORRECCIÓN** (`core-hidden`, R12707): con la métrica más simple, «solo el dilatón rompe la supersimetría, a energía cero» no es solo algo no hallado: está excluido. La cuenta es correcta, pero de una situación que no puede darse así. El dilatón puede poner como mucho el 58 % (R12706).
 
 > **Nota del 30 de diciembre de 2026, integración 75.** Registrado como R12500 a R12509; R12448 y R12326 pasan a sustituidos. Condicional: no se conoce un vacío en el que solo el dilatón rompa la supersimetría a energía cero. Repetidas las seis órdenes al integrar, con la misma salida.
 

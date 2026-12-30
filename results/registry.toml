@@ -61289,7 +61289,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R6712"]
-assumptions = ["K = -ln(S + S*), one field only; escapes: another field that adds energy, or another metric", "simplest case of a known result (arXiv:0804.1073, abstract read)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["K = -ln(S + S*), one field only; escapes: another field that adds energy, or another metric", "simplest case of a known result (arXiv:0804.1073, abstract read)", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: extended to a second field with a simple metric: 2 - 6 p^2, and -4 again when all the breaking goes through the dilaton (R12706)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r11880_r11996_stored_data_of_integration_69", "agents/opus-5.5-high/reports/core-hidden56.md", "agents/opus-5.5-high/scripts/core_hidden56.py", "agents/opus-5.5-high/data/core_hidden56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64067,7 +64067,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12290"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "one loop, everything massless down to the final scale, start at 8.6e17 GeV", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "one loop, everything massless down to the final scale, start at 8.6e17 GeV", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12240_r12349_stored_data_of_integration_73", "agents/opus-5.5-high/reports/core-grow.md", "agents/opus-5.5-high/scripts/core_grow.py", "agents/opus-5.5-high/data/core_grow.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -64117,7 +64117,7 @@ superseded_by = "R12508"
 reason = "the couplings left open all have size g; under the same hypotheses the sign is positive, +0.16 to +0.42"
 date = "2026-12-30"
 depends_on = ["R12325"]
-assumptions = ["OPEN", "CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["OPEN", "CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-grow.md", "agents/opus-5.5-high/scripts/core_grow.py", "agents/opus-5.5-high/data/core_grow.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65723,7 +65723,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12322"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "one loop", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: exact with a neutral dilaton; its charge under the anomalous force adds a cost, -0.015 for the pair if paid in the cheapest way (R12644, R12645)"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; such a vacuum has not been found (R11988)", "one loop", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: exact with a neutral dilaton; its charge under the anomalous force adds a cost, -0.015 for the pair if paid in the cheapest way (R12644, R12645)", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65759,7 +65759,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12500", "R12502"]
-assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "a control only: M56 cannot have every value off", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "a control only: M56 cannot have every value off", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65771,7 +65771,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12503"]
-assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "leading potential", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988)", "leading potential", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65783,7 +65783,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12500", "R12502", "R12400"]
-assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); it does not say that M56 is held at D = 4", "the logarithms there are about 1: uncomputed one-loop constants matter, the sign survives up to 2.0 per coupling", "loops cut at tree masses, an estimate; only the pair, not the other 14 free directions", "light partners of the pair, as R12407 would ask to join the forces, could change the sign", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: the other 12 free directions are now looked at: none is pushed out under the same hypothesis (R12642); with curvature and finite parts the pair has +0.85 to +0.90"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); it does not say that M56 is held at D = 4", "the logarithms there are about 1: uncomputed one-loop constants matter, the sign survives up to 2.0 per coupling", "loops cut at tree masses, an estimate; only the pair, not the other 14 free directions", "light partners of the pair, as R12407 would ask to join the forces, could change the sign", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: the other 12 free directions are now looked at: none is pushed out under the same hypothesis (R12642); with curvature and finite parts the pair has +0.85 to +0.90", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12400_r12525_stored_data_of_integration_75", "agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65807,7 +65807,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12505", "R12506"]
-assumptions = ["VERDICT, OPEN", "one author, one code, unreviewed"]
+assumptions = ["VERDICT, OPEN", "one author, one code, unreviewed", "2026-12-30, integration 76: narrowed: the dilaton can carry at most 58 per cent (R12706); with equal planes the pair is still pulled inwards, other shares push it out (R12708)"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -65819,7 +65819,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12501", "R12325"]
-assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); symmetric point", "SETTLES R12326 under its hypotheses", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL on dilaton breaking at zero energy (R11988); symmetric point", "SETTLES R12326 under its hypotheses", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-push.md", "agents/opus-5.5-high/scripts/core_push.py", "agents/opus-5.5-high/data/core_push.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66419,7 +66419,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12640", "R12500"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "one loop; logarithms near 1, uncomputed constants at the string scale weigh as much", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "one loop; logarithms near 1, uncomputed constants at the string scale weigh as much", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66431,7 +66431,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "with the 50 even fields the pair 294, 301 is negative; it is closed today by its supersymmetric mass", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "with the 50 even fields the pair 294, 301 is negative; it is closed today by its supersymmetric mass", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66455,7 +66455,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642", "R12644"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "who pays is not known; 1.47 is at the edge of what can be computed (1.5)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "who pays is not known; 1.47 is at the edge of what can be computed (1.5)", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66467,7 +66467,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66479,7 +66479,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642", "R12407"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "R12407 needs such masses to join the forces; subsets not tried, so it is a clash, not an exclusion", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "R12407 needs such masses to join the forces; subsets not tried, so it is a clash, not an exclusion", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66491,7 +66491,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66503,7 +66503,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642"]
-assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; no such vacuum is known (R11988)", "F not imposed at the end; that end was not looked for", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["CONDITIONAL: only the dilaton breaks supersymmetry, at zero energy; excluded with the leading metric (R12707)", "F not imposed at the end; that end was not looked for", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66527,7 +66527,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12642", "R12650"]
-assumptions = ["VERDICT", "the report adds that 'two large, six not' stays imposed; with R12680 what stays open is what holds the interior and the dilaton", "one author, one code, unreviewed"]
+assumptions = ["VERDICT", "the report adds that 'two large, six not' stays imposed; with R12680 what stays open is what holds the interior and the dilaton", "one author, one code, unreviewed", "2026-12-30, integration 76: with the leading metric this hypothesis is excluded, not only unfound (R12707): the count is right for a situation that cannot happen as stated"]
 evidence = ["agents/opus-5.5-high/reports/core-push15.md", "agents/opus-5.5-high/scripts/core_push15.py", "agents/opus-5.5-high/data/core_push15.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66781,3 +66781,123 @@ date = "2026-12-30"
 depends_on = ["R12521"]
 assumptions = ["VERDICT", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-trunk.md", "agents/opus-5.5-high/scripts/core_trunk.py", "agents/opus-5.5-high/data/core_trunk.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12700"
+title = "At the 28-value point of M56 the only hidden force that grows strong is SO(8) with three octets; an eight-value term, exactly nonzero, gives mass to two of them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12400"]
+assumptions = ["the masses use drawn coefficients of size 1", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12701"
+title = "Whether the third octet of SO(8) stays massless: no term up to ten values, and four terms with eleven values allowed by the known rules of zeros"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12700"]
+assumptions = ["OPEN: the exact test asks for 29 to 50 million terms and was not done", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12702"
+title = "With the matter parity of that point no set of even neutral values has D = 0 with either hidden SU(2), the SU(3) or a root SU(2) of it whole"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12700"]
+assumptions = ["linear programme on all commuting charges, floating point; diagonal SU(2)s not searched", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12703"
+title = "Hence no race of two hidden forces in M56 with that parity"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12702", "R11987"]
+assumptions = ["VERDICT", "diagonal SU(2)s are not searched, but R11987 already excludes them against SO(8)", "one author, one code, unreviewed"]
+evidence = ["agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12704"
+title = "At that point SO(8) gives a gravitino of 8e4 to 4e6 GeV at 1/alpha = 25 (9e2 to 5e4 if the third octet is massless) and reaches 1e7 to 1e9 GeV only near 1/alpha 17.5 to 20"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12700"]
+assumptions = ["order of magnitude; no string thresholds", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12705"
+title = "Neither one condensate nor one with a constant has zero energy: positive and running, or -3 (gravitino M_P)^2; a term added by hand must match about 100 decimals"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12704"]
+assumptions = ["the usual problem of the vacuum energy, not proper to M56", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12706"
+title = "With K = -ln(S + S*) + abs(phi)^2 and any W, at V = V' = 0 the mean mass squared along the breaking direction is 2 - 6 p^2 gravitino masses squared, p the share of the dilaton in F^2: p below 0.577 is necessary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R11988"]
+assumptions = ["known criterion (arXiv:hep-th/0602246, arXiv:0804.1073, abstracts read)", "necessary, not sufficient; escapes: another metric for the dilaton, or negative curvature of the other field", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12707"
+title = "'Only the dilaton breaks supersymmetry at zero energy', the hypothesis of R12500 to R12508, is excluded with the leading metric for any W and any hidden force"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12706"]
+assumptions = ["corrections to the metric of the dilaton are not computed; its curvature would have to fall from 2 below 2/3", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12708"
+title = "With the leading metrics of dilaton and three planes the shares must have a sum of squares below 1/3; with equal planes the pair 289, 297 is still pulled inwards (0 to +0.36), but other allowed shares push it outwards (to -0.21)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12706", "R12506"]
+assumptions = ["CONDITIONAL, a model of masses: M56 has no such sizes as neutral fields", "only the pair, with B of R12505", "run again while integrating: same output", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R12709"
+title = "The one hidden SU(2) left in M60 gives a gravitino of 1e1 to 8e2 GeV at 1/alpha = 12, against 1e11 GeV asked there"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-30"
+depends_on = ["R12663"]
+assumptions = ["level 1 and heavy hidden matter assumed", "one author, one code, unreviewed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]

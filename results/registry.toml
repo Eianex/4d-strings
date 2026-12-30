@@ -63191,7 +63191,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12182"]
-assumptions = ["examples, not a classification; no string built, the left charges not looked at", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 73: CORRECTED: on D6 '2, 2, 2' is one placing of the half turns; (1, 2, 1) and (1, 1, 1) also exist (R12308)", "2026-12-31, integration 90: WARNING, not checked by code (core-tetra): on A3 + A3 the two half turns lifted to the spinors commute only up to a sign in the odd classes, so left phases alone may not suffice there"]
+assumptions = ["examples, not a classification; no string built, the left charges not looked at", "run again while integrating: same output", "one author, one code, unreviewed", "2026-12-30, integration 73: CORRECTED: on D6 '2, 2, 2' is one placing of the half turns; (1, 2, 1) and (1, 1, 1) also exist (R12308)", "2026-12-31, integration 90: CONDITION for the row A3 + A3 (R14568): an odd number of the half turns must reverse the momentum of the plane they leave still; then the two commute on the spinors. The warning of core-tetra saw the case without signs"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12160_r12211_stored_data_of_integration_72", "agents/opus-5.5-high/reports/core-halves.md", "agents/opus-5.5-high/scripts/core_halves.py", "agents/opus-5.5-high/data/core_halves.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -76873,7 +76873,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14440", "R10902"]
-assumptions = ["HYPOTHESIS V: in every operation the three right turns add to a whole number with suitable signs (one supercharge up to a sign); free inner fields; tree level, massless states", "the proof with the left side also turned (M1) has not been attacked by a second reader", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["HYPOTHESIS V: in every operation the three right turns add to a whole number with suitable signs (one supercharge up to a sign); free inner fields; tree level, massless states", "the proof with the left side also turned (M1) has not been attacked by a second reader", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: PRECISION (R14684): V must be read with the same signs in every operation, because it is the whole charge of one common current; it is a case of R14684, where planes are not needed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -76909,7 +76909,7 @@ status = "symbolic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14440"]
-assumptions = ["run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: nor is the 1/6 general: it asks for a common charge with whole values on bosons (R14686)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r14300_r14508_integration_89", "agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -76945,7 +76945,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R14441", "R14442", "R14443"]
-assumptions = ["VERDICT", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["VERDICT", "run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 90: the cost 1/6 is not even defined in strings with handed matter and no common charge (R14681, R14686): it describes a class of strings"]
 evidence = ["agents/opus-5.5-high/reports/core-mattercost.md", "agents/opus-5.5-high/scripts/core_mattercost.py", "agents/opus-5.5-high/data/core_mattercost.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77334,14 +77334,14 @@ evidence = ["agents/opus-5.5-high/reports/core-tetra.md", "agents/opus-5.5-high/
 
 [[result]]
 id = "R14494"
-title = "Verdict: 2 and 3 as one group leave a conditional trace in families and mixings; the use that brings back 1/72 and 1/144 is the one that forbids three families; no string with our forces is known"
+title = "Verdict: 2 and 3 as one group leave a conditional trace in families and mixings; the use that brings back 1/72 and 1/144 is the one that forbids three families"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14481", "R14482", "R14484", "R14486"]
-assumptions = ["VERDICT; the two gains exclude each other under R14400", "exact equality of the planes today contradicts the data (R14285)", "tree level, free inner fields, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["VERDICT; the two gains exclude each other under R14400", "exact equality of the planes today contradicts the data (R14285)", "the report knew no string with our forces; R14563 has them, without a Higgs", "tree level, free inner fields, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-tetra.md", "agents/opus-5.5-high/scripts/core_tetra.py", "agents/opus-5.5-high/data/core_tetra.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -77655,6 +77655,150 @@ date = "2026-12-31"
 depends_on = ["R13181", "R14540", "R14541", "R14542", "R14554"]
 assumptions = ["VERDICT; CORRECTED before registering (R14646): the prohibitions are shared by every weak closed string; the line is closed", "tree level; from the inside only its contents 22 and 9, positive norms, separate energies and one vacuum; 'local' stays a hypothesis (R14467)", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-mustsee.md", "agents/opus-5.5-high/scripts/core_mustsee.py", "agents/opus-5.5-high/data/core_mustsee.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14560"
+title = "A Z2 x Z2 string with six order-two lines has 22 signs that commuting pairs can feel; an exact round of the three planes leaves 8"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14561"
+title = "With the usual SU(5) hypercharge in one E8 a round of order three that leaves our charges alone is, there, the 3-cycle of five objects; unmoved lines are {45}, {1234} or {1235} and the shifts are {23}, {31}, {12} or nothing"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand; usual hypercharge, a round that touches none of our charges", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14562"
+title = "EXPLICIT STRING: E8 x E8 on three equal planes with two half turns and the round exact has SU(5) with 2 + 2 + 2 net families and no spare turned pairs; the round maps the 16 charges class to class and all cubic anomalies cancel with one axion"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14403", "R14561"]
+assumptions = ["by code, exact; first solution in a fixed order; values of the fields and equilibrium not studied", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "arXiv:0911.4905", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14563"
+title = "Its free cut of order four, unmoved by the round, leaves SU(3) x SU(2) x U(1) with 1 + 1 + 1 families, k_Y = 5/3 and no fractional charges, but no Higgs doublet: three pairs of colour triplets stay"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14562"]
+assumptions = ["NOT our world: without a Higgs", "the cut rests on the conditions of arXiv:0911.4905; the partition function with it is not computed", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "arXiv:0911.4905", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14564"
+title = "For its lines the 32 remaining round signs give net families 0, 1 or 2 per class, always equal in the three classes and free of anomaly"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14562"]
+assumptions = ["complete list for this string, without the free cut", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14565"
+title = "An unturned doublet that couples at first order to the Q and u of class i survives the free cut exactly if the sign (even line, half turn that leaves it still) is -1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14561"]
+assumptions = ["by hand; 39433 and 5086 cases by code, a sample", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14566"
+title = "With a common free cut tau, tau^2 = e2 e4 e6, the three signs multiply to +1; with the round each is +1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["by hand; needs an outside check: the signs are taken as a torsion of the whole group", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14567"
+title = "RULE: a common free cut of SU(5) cannot give a first-order up mass from its own plane in all three classes, two at most; with the round exact, in none"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14565", "R14566"]
+assumptions = ["unturned Higgs only; compatible with the 2 + 1 + 0 of arXiv:0911.4905, whose spectrum was not redone", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14568"
+title = "On A3 + A3 two right-only half turns commute on spinors exactly when an odd number of them reverse the still momentum; the A3 + A3 row of R12183 stands with that condition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R12183"]
+assumptions = ["exact matrices; answers the warning of core-tetra", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14569"
+title = "A3 + A3 admits the round without moving its classes, with one copy per class and all three signs -1; the usual left shifts match the levels"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14568"]
+assumptions = ["right side and level matching only; no string built", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14570"
+title = "D-flatness never forces the round to break: the average over the round of a solution is a solution; equal planes in the Higgs give three equal up masses, against data"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14406"]
+assumptions = ["the round must be broken today; that it breaks is allowed, not deduced", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14571"
+title = "Verdict: the road of half turns plus round holds our forces and three families; its shortest form has no Higgs; open for shifts that also touch the second E8 and for cuts by order-two lines"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14563", "R14567"]
+assumptions = ["VERDICT; it adds no sentence to the law: the 3 is still 'the planes are equal', imposed", "24 of 2592 hidden parts tried, none with a turned Higgs: a search, not a proof", "tree level, spacetime supersymmetry", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-round.md", "agents/opus-5.5-high/scripts/core_round.py", "agents/opus-5.5-high/data/core_round.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R14580"
@@ -78063,3 +78207,99 @@ date = "2026-12-31"
 depends_on = ["R14463", "R14662", "R14587", "R14665"]
 assumptions = ["VERDICT; premises 3 and 4 can replace 'each side is boosted point by point' only if R14602 holds; with that sentence instead, R14463 is used", "OBSERVED IN 4D: gravity and relativity; the weak force acts on left quarks and on no left antiquark, before the Higgs and without mirror pairs; no more left quarks than left antiquarks; with colour and one hand, only triplets and antitriplets", "CONDITION, Astra's third reading (hers): right only if a common external factor and the separation of the two sides are imposed openly; locality alone does not give them; core-joints3 writes it", "by hand; the code does not check the hypothesis; first run stored while integrating", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-joints2.md", "agents/opus-5.5-high/scripts/core_joints2.py", "agents/opus-5.5-high/data/core_joints2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14680"
+title = "In D = 4 the net hand of massless fermions is the index of the inner side with one surface supercharge, graded by a sign only; every massless fermion pays 3/24 (spin) + 9/24 (inner content), with no planes, no common current and no spacetime supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["standard; by hand", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14681"
+title = "COUNTEREXAMPLE: the inner side made of four N = 1 minimal models m = 4 and four m = 6 (content 9, one vacuum) has no right current of weight 1/2 or 1, and with SO(10) x E8 on the left gives exactly one net 16; tachyonic"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14680"]
+assumptions = ["not a candidate: it has tachyons", "modular invariance numerical, 1e-13 at two points", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14682"
+title = "COUNTEREXAMPLE without tachyon at tree level: E8 x E8 on T6/Gamma with point group Z2^4 of signs, no invariant 2-form, irreducible inner spinor, Euler number 24 and 12 net 16 of SO(10), for radius squared at least 16 alpha'"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14680"]
+assumptions = ["UNREVIEWED and the point to attack: no partition function written; existence by a closed group of spinor signs; being checked in core-price", "not a candidate; radii and one loop not looked at", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14683"
+title = "Hand, zero energy, one vacuum and content 9 do not force the level 3 current; spacetime supersymmetry does"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14680", "R14681"]
+assumptions = ["the second half is Banks, Dixon, Friedan and Martinec 1988 (abstract read)", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14684"
+title = "With an N = 2 current of integer charge on the bosonic sector and content 9, every massless fermion with a net hand has common charge 1/2 in size and pays 1/8 + 1/24 = 1/6, without planes and without spacetime supersymmetry; generalises R14441"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14680", "R14685"]
+assumptions = ["written proof, step 3 not attacked by a second reader; checked on the untwisted states of the quintic", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14685"
+title = "The level of the common charge is content/3 = 3 in every presentation, but level alone does not fix the price: the charge must be integer on bosons (R9591 pays 1/8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14446"]
+assumptions = ["tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r14480_r14667_integration_90", "agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14686"
+title = "VERDICT: 1/6 is not universal for handed matter; what survives of step 3 is 'matter = zero energy states of the inner side counted with a sign', which does not select D = 4 or a third"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14681", "R14683", "R14684"]
+assumptions = ["VERDICT; 24 x 1/6 = 4 describes a class of strings, not a law of matter; in M1, M43, M56 and M60 the 1/6 of the fermion stands where hypothesis V holds", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R14687"
+title = "With a non-zero net hand and an unbroken quantised hypercharge, k_Y/k_2 is constant under continuous deformation, by the index alone"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R14680"]
+assumptions = ["known: Banks, Dixon, Friedan and Martinec 1988 (abstract read); tree level, at the string scale; it does not say which value", "tree level, massless states", "run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-noplanes.md", "agents/opus-5.5-high/scripts/core_noplanes.py", "agents/opus-5.5-high/data/core_noplanes.txt", "notes/e6-transposition-331.md"]

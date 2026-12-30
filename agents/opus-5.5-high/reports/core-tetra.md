@@ -1,6 +1,6 @@
 # core-tetra: ¿son el 2 y el 3 un solo grupo?
 
-> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14480 a R14494. Programa repetido, misma salida. R8391 es de Astra y no está en nuestro registro.
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14480 a R14494. Programa repetido, misma salida. R8391 es de Astra y no está en nuestro registro. **Continuado en `core-round`** (R14560 a R14571): hay una cuerda con la ronda exacta, nuestras fuerzas y tres familias, sin Higgs; y el aviso sobre A3 + A3 de la sección 6 se resuelve con una condición de signos (R14568).
 
 - **Eslabón de la ley:** por dónde entra el 3 en el tercer paso. **Decisión en 4D que cambia:** el camino de las medias vueltas gana un 3 propio, *mover los planos en ronda*, que no necesita ningún ángulo. La ley no gana ninguna frase obligada.
 - **Impuesto:** cuatro planos que se barajan, ninguna pareja especial, una supercarga; y qué parte del grupo guarda cada clase de partícula.

@@ -10233,7 +10233,7 @@ Informe `core-seen24.md`; programa repetido, misma salida. *Argumento físico co
 - En las cargas: c_L − c_R = 3/r, 12 en 30 de 31 cuerdas de la clase de M50; la otra tiene suma nula y no se lee.
 - No medible: luz 0,56° y solo niveles; ondas 10⁻¹⁰¹; Gμ = 8 · 10⁻⁴ frente a 1,1 · 10⁻⁷. No distingue D.
 
-## 587. Los tres pasos en la lengua del coste (R14440 a R14447)
+## 587. Los tres pasos en la lengua del coste (R14440 a R14447), corregida en 598
 
 Informe `core-mattercost.md`; programa repetido, misma salida. *Un autor, nivel árbol, campos internos libres.*
 
@@ -10328,7 +10328,7 @@ Informes `core-mustsee.md` y `core-forbid.md`; programas repetidos, misma salida
 - **R14547 entra corregido (R14647):** un quark sin masa con su espín en el lado de 12 gasta allí 1/8 + 3/8 = 1/2; no puede sentir una fuerza de ese lado, tenga mano o no.
 - **Ninguna de las dos separa 26, 10, 4 de otra cuerda cerrada floja (R14646).**
 
-## 596. El 2 y el 3 como un solo grupo: el tetraedro (R14480 a R14494)
+## 596. El 2 y el 3 como un solo grupo: el tetraedro (R14480 a R14494, R14560 a R14571)
 
 Informe `core-tetra.md`; programa repetido, misma salida. *Un autor, nivel árbol, supersimetría en el espacio.*
 
@@ -10336,8 +10336,14 @@ Informe `core-tetra.md`; programa repetido, misma salida. *Un autor, nivel árbo
 - La ronda empieza en −1/6 a la derecha, con 1/72 y 1/144 y sin elegir ángulo; su clase no lleva mano (R14482).
 - **Como simetría que queda:** familias 0, 3, 6, 12 (R14403), trío del grupo (R14486). **Dividiendo también por ella:** neto ÷ 3; con R14400, nunca tres (R14483, R14484). Las 15 geometrías de arXiv:1304.7742 dan 0, 2, 4, 8, 16. *Lo que devuelve 1/72 y 1/144 es lo que quita las tres familias* (R14494).
 - Exacta hoy choca: charm = up a primer orden (R14487) y quarks sin mezcla. Leptones: columna de tercios, sen²θ₁₂ = 0,341, a 3,6 σ de JUNO (R14488); con intercambios, 2/3, 1/6, 1/6, 0,318, a 1,0 σ, *escogida entre tres después de ver el dato* (R14490).
-- Ninguna cuerda conocida con nuestras fuerzas guarda la ronda. En arXiv:0911.4905 el corte de SU(5) trata igual los tres planos; los distinguen las líneas 1, 3 y 5 (R14493).
-- **Aviso a R12183, sin comprobar por código:** sobre A3 + A3 las medias vueltas conmutan salvo un signo en las clases impares.
+- En arXiv:0911.4905 el corte de SU(5) trata igual los tres planos; los distinguen las líneas 1, 3 y 5 (R14493).
+
+**Una cuerda con la ronda exacta (R14560 a R14571).** Informe `core-round.md`; programa repetido, misma salida. *Un autor, nivel árbol, supersimetría en el espacio.*
+
+- E8 × E8 con dos medias vueltas, líneas de orden dos y ronda exacta: SU(5) con 2 + 2 + 2, sin parejas giradas sueltas, anomalías cúbicas de las 16 cargas canceladas con un axión (R14562). El corte libre común τ = (e₂ + e₄ + e₆)/2 da nuestras fuerzas, 1 + 1 + 1 y k_Y = 5/3, **sin doblete Higgs**: quedan tres pares de tripletes (R14563).
+- **Regla (R14565 a R14567).** El doblete sin girar del plano i sobrevive solo con signo ηᵢ = −1; τ² = e₂e₄e₆ obliga a η₁η₂η₃ = +1. Dos planos como mucho; con ronda, ninguno. *La segunda mitad, a mano, pide revisión de fuera.*
+- **Condición a R12183 (R14568):** sobre A3 + A3 las medias vueltas conmutan en los espinores justo si un número impar de ellas invierte el momento del plano quieto. La fila se mantiene. Admite la ronda sin mover las clases, con una copia por clase (R14569).
+- Abierto: medias vueltas que toquen también el segundo E8 (24 de 2592 partes ocultas probadas, sin Higgs girado: búsqueda, no prueba), y cortes solo con líneas de orden dos.
 
 ## 597. La junta de D = 8, con una condición más por escribir (R14580 a R14588, R14660 a R14667)
 
@@ -10351,9 +10357,21 @@ Informes `core-joints.md` y `core-joints2.md`; programas repetidos, salida guard
 - **Tercera lectura de Astra:** correcto solo si se imponen a la vista el factor común y la separación de los dos lados; la localidad sola no los da. Las polarizaciones y el paso de la paridad piden su arreglo. Lo escribe `core-joints3`. Por eso R14580, R14583 a R14585, R14661, R14664 y R14665 entran como conjetura, y R14501 lo sigue siendo.
 - **Estado de la cadena (R14500, R14667): cerrada con hipótesis, con una condición más que se está escribiendo.** La premisa 2 de la sección 594 se amplía a las fuerzas y los quarks. Las premisas 3 y 4 dependen del paso en reparación; con «cada lado se empuja punto a punto» en su lugar se usa R14463. Une los quarks con D = 4; no explica el 4.
 
+## 598. El 1/6 de la materia no es universal (R14680 a R14687)
+
+Informe `core-noplanes.md`; programa repetido, misma salida. *Un autor, a mano y con código; orden más bajo.*
+
+- Todo fermión sin masa paga 3/24 + 9/24 = 1/2. La mano neta es el índice del interior con una supercarga de superficie: pide un signo, no una carga (R14680).
+- **Contraejemplo A (R14681):** 4 modelos mínimos N = 1 con m = 4 y 4 con m = 6, contenido 4 + 5 = 9, sin corriente derecha de peso 1/2 ni 1; un 16 neto. Tiene taquiones.
+- **Contraejemplo B (R14682, sin revisar; lo comprueba `core-price`):** E8 × E8 sobre T⁶/Γ con solo signos y pasos, ninguna forma de grado 2 invariante, Euler 24, 12 netos, sin taquión con radio² ≥ 16α′. Sin función de partición escrita.
+- **Teorema (R14684).** Con N = 2, c = 9 y cargas enteras en los bosones, todo fermión con mano neta lleva |q| = 1/2 y paga 1/8 + (1/4)/6 = 1/6, sin planos ni supersimetría en el espacio. El nivel 3 solo no basta: R9591 paga 1/8 (R14685).
+- **CORRECCIÓN a la sección 587 (R14441, R14447):** la hipótesis V se lee con los mismos signos en todas las operaciones, y es un caso de R14684. «24 × 1/6 = 4» describe una clase de cuerdas.
+- **Lo que queda del paso 3 (R14686):** materia = estados de energía cero del interior, contados con signo. No elige D = 4 ni el tercio.
+- Conocido (Banks, Dixon, Friedan y Martinec, 1988): k_Y/k₂ no cambia de forma continua mientras sobrevivan la hipercarga y la mano (R14687).
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-joints3` (R14700 a R14719), un solo texto de la cadena con el factor común impuesto a la vista y la paridad arreglada (sección 597); `core-timelike2` (R14720 a R14739), la sección 1.2 de `core-timelike` en el orden de Astra (sección 594); `core-noplanes` (R14680 a R14699), si el 1/6 de la materia sobrevive sin planos; `core-round` (R14560 a R14579), si las reglas de consistencia permiten una cuerda de partida 2 + 2 + 2 con la ronda exacta (sección 596). Comprobación: `core-review12` (R14620 a R14639). Después, actualizar R14500, R14501, R14580 a R14588, R14601, R14602, R14606 y R14661 a R14667 con lo que salga. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Código, corta)** El aviso a R12183 sobre A3 + A3. *Cerrado:* buscar más prohibiciones (sección 595).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-joints3` (R14700 a R14719), un solo texto de la cadena con el factor común impuesto a la vista y la paridad arreglada (sección 597); `core-timelike2` (R14720 a R14739), la sección 1.2 de `core-timelike` en el orden de Astra (sección 594); `core-price` (R14740 a R14759), comprobar la cuerda B y buscar la propiedad física que equivale a la carga común entera (sección 598). Comprobación: `core-review12` (R14620 a R14639). Después, actualizar R14500, R14501, R14580 a R14588, R14601, R14602, R14606 y R14661 a R14667 con lo que salga. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Fundamentos, corta, sin prisa)** Medias vueltas que toquen el segundo E8: ¿hay un cinco girado que sobreviva? Si no, y tampoco con líneas de orden dos, se cierra la ronda (sección 596). *Cerrado:* buscar más prohibiciones (sección 595).
 
 Anteriores (30 de diciembre, vigesimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-local` (R14520 a R14539), si la unión local de dos cuerdas obliga a que el giro propio sea una corriente de cada lado (sección 585, R14467); `core-joints` (R14580 a R14599), la junta que falta en la cadena entera (sección 593, R14501); `core-mustsee` (R14540 a R14559) y `core-round` (R14560 a R14579). `core-tetra` (R14480 a R14494) está acabado y espera a la próxima integración. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). Para el 4, mirar el interior de contenido 9, no los lados. **(Fundamentos, corta)** Un segundo lector para la prueba de R14441 cuando la izquierda también gira. **(Medias vueltas, a mano)** ¿Se llega a nuestras fuerzas sin distinguir los tres planos, con una familia en cada uno? No seguir por el orden ocho, la cota, la marca de M1, los primos de todas las cuerdas ni el 1/6 como causa. Aparcados: `core-tan1` y `core-leftover`.
 

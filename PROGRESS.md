@@ -79,11 +79,32 @@ Es un 3 genuino. Pero tiene dos usos, y no se cobran a la vez:
 - *Choca con los datos si es exacta hoy:* daría charm igual a up, y quarks sin mezcla. Tendría que romperse.
 - *En los neutrinos* la forma simple falla por 3,6 veces el error. Otra columna, 2/3, 1/6, 1/6, queda a un error; se escogió entre tres *después* de ver el dato. No es una predicción.
 - *El plano quieto es la suma de los cuatro,* no uno de ellos. Y barajar planos lo ponemos nosotros.
-- No conocemos ninguna cuerda con nuestras fuerzas que guarde la ronda.
 
-**Confianza.** *Demostrado a mano y con listas completas por código; un autor, con supersimetría en el espacio. Queda abierto; dividir también por la ronda, apartado.*
+*¿Existe una cuerda así? Sí, y le falta el Higgs (R14560 a R14571).* Está escrita entera: tres planos exactamente iguales, nuestras fuerzas, hipercarga 5/3 y una familia por plano, 1 + 1 + 1 = 3. Lo que falla se ve en una cuenta de signos:
 
-**4. La cadena hasta el 4: cerrada con hipótesis, con una condición más que se está escribiendo a las claras (R14580 a R14588, R14660 a R14667).** La junta que faltaba era ver que, en 8 dimensiones, el color no cabe en el lado de 12.
+1. Para conservar su Higgs, un plano necesita un signo −1.
+2. El corte que separa el color de la débil es común a los tres planos, y pide que los tres signos multiplicados den +1.
+3. Con la ronda los tres son iguales, y (−1) × (−1) × (−1) = −1. No puede ser. Queda (+1) × (+1) × (+1): se pierde el Higgs en los tres.
+
+Sin ronda, como mucho dos planos conservan el suyo. Quedan dos puertas por mirar: un Higgs que viva en una cuerda girada, y otra manera de cortar. *El camino no añade ninguna frase a la ley: que los planos sean iguales lo ponemos nosotros.*
+
+**Confianza.** *Demostrado a mano y con código; un autor cada parte, con supersimetría en el espacio. La regla del producto de signos pide una revisión de fuera. Queda abierto; dividir también por la ronda, apartado.*
+
+**4. El 1/6 no es de toda la materia (R14680 a R14687).** Decíamos que un quark paga 1/8 por el espín y 1/24 por una carga común de los tres planos: 1/8 + 1/24 = 1/6. ¿Y si por dentro no hay planos?
+
+1. *Lo que se paga siempre:* 3/24 por el espín y 9/24 por el interior. 12/24 = 1/2.
+2. *Lo que distingue una mano de la otra* es solo un signo. Se cuentan los +, se restan los −, y sale el número neto de familias. No hace falta ninguna carga.
+3. *El 1/6 sale* si además hay una carga común que vale un número entero en las fuerzas y en el Higgs. Entonces no hacen falta planos, ni supersimetría en el espacio.
+
+Hay dos cuerdas con materia de una mano y sin esa carga. A no tiene planos, da una familia y es inestable. B no tiene taquión con radios grandes y da doce. *Son contraejemplos, no candidatas.*
+
+> **Consecuencia.** «24 × 1/6 = 4» describe una clase de cuerdas, no una ley de la materia. Lo que queda del paso 3 es más corto: la materia son los estados de energía cero del interior, contados con signo. *Eso no elige ni el 4 ni el tercio.*
+
+En M1, M43, M56 y M60 el 1/6 de quarks y leptones sigue en pie donde los giros de cada operación sumen vueltas enteras.
+
+**Confianza.** *Demostrado a mano y comprobado con código en los ejemplos; un autor. La cuerda B está sin revisar, y se está comprobando; con A basta para la conclusión.*
+
+**5. La cadena hasta el 4: cerrada con hipótesis, con una condición más que se está escribiendo a las claras (R14580 a R14588, R14660 a R14667).** La junta que faltaba era ver que, en 8 dimensiones, el color no cabe en el lado de 12.
 
 1. La primera reparación usaba «al unir cuerdas del mundo salen cuerdas del mundo». Astra vio que no basta. *Se retira.*
 2. Se cambia por: cada cuerda toca la superficie en un punto, y pasear un punto alrededor de otro no cambia nada. Vale para la gravedad, las fuerzas y los quarks.
@@ -94,7 +115,7 @@ Es un 3 genuino. Pero tiene dos usos, y no se cobran a la vez:
 
 *Se mira antes del Higgs y sin las parejas espejo. A la frase le falta la condición del punto 4, y su «reglas sencillas» usa el paso en reparación del punto 1.* Las piezas nuevas (R14661, R14664, R14665) están registradas como *conjetura*. **Une nuestros quarks con el 4; no lo explica:** esos datos se midieron en cuatro dimensiones.
 
-**5. Lo que corregimos.**
+**6. Lo que corregimos.**
 
 | decíamos | es |
 |---|---|
@@ -103,10 +124,11 @@ Es un 3 genuino. Pero tiene dos usos, y no se cobran a la vez:
 | ver un espín 3/2 elemental con carga tumbaría la ley | solo si se demuestra que no es compuesto (R14549) |
 | la mano de los quarks prohíbe fuerzas en el lado de 12 | para nuestras fuerzas ni hace falta la mano (R14547) |
 | todo quark siente otra carga (R14108, R14145) | en general, solo una etiqueta oculta; en M1 sí es una carga |
+| la materia de una mano paga 1/6 por los tres planos (R14441, R14447) | lo paga si hay una carga común entera, con planos o sin ellos; sin ella, no |
 
 **Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida se reproduce sin elegirla.
 
-**Qué viene.** En marcha, sin conclusiones: `core-joints3`, el texto único de la cadena con su condición; `core-timelike2`, la reparación del paso 1; `core-noplanes`, si el 1/6 de la materia sobrevive sin planos; `core-round`, si las reglas permiten una cuerda con la ronda; y `core-review12`, el repaso del filtro del protón.
+**Qué viene.** En marcha, sin conclusiones: `core-joints3`, el texto único de la cadena con su condición; `core-timelike2`, la reparación del paso 1; `core-price`, que comprueba la cuerda B y busca qué propiedad física equivale a la carga común; y `core-review12`, el repaso del filtro del protón.
 
 ## 30 de diciembre de 2026 (vigesimocuarta entrada) · Por qué 24 y 12: salen de que exista la gravedad, si cada lado de la cuerda gira punto a punto. El 4 no sale de ahí
 

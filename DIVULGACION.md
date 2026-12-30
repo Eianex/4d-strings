@@ -94,9 +94,30 @@ Cambia ahora los vértices por cuatro planos de vibración. Al barajarlos solo q
 
 ¿Y las familias? Si el tercio de vuelta queda como simetría, vienen de tres en tres. Si además lo usamos para cerrar la cuerda, recuperamos nuestros 1/72 y 1/144… y se pierde el tres. *Los dos premios no se cobran a la vez.*
 
-Hay otro problema. Con los tres planos iguales de verdad, el quark charm pesaría lo mismo que el up. Pesa unas 500 veces más. La simetría tendría que estar rota, y no conocemos ninguna cuerda con nuestras fuerzas que la tenga. *Demostrado a mano y con código; un autor. Queda abierto.*
+Hay otro problema. Con los tres planos iguales de verdad, el quark charm pesaría lo mismo que el up. Pesa unas 500 veces más. La simetría tendría que estar rota hoy.
 
-### 7. El eslabón del 8
+¿Existe una cuerda así? *Sí, la hemos escrito.* Tiene nuestras fuerzas y tres familias, una por plano: 1 + 1 + 1. Pero le falta el Higgs, y la razón cabe en una línea. Para conservar su Higgs, cada plano necesita un signo −1. Las reglas piden que los tres signos, multiplicados, den +1. Si los tres planos son iguales:
+
+- (−1) × (−1) × (−1) = −1. Prohibido.
+- (+1) × (+1) × (+1) = +1. Permitido, y sin Higgs.
+
+*Demostrado a mano y con código; un autor. Queda abierto: aún hay dos maneras de esquivarlo que no hemos mirado.*
+
+### 7. El 1/6 no es de todos
+
+Esto nos quita una idea bonita. Un quark sin masa paga 1/6 en nuestras cuerdas: 1/8 por girar y 1/24 por una carga que llevan los tres planos escondidos. Y 24 × 1/6 = 4. ¿Es una ley?
+
+Para verlo buscamos una cuerda con quarks de una sola mano y *sin* esa carga. La hay. La primera ni siquiera tiene planos dentro.
+
+¿Qué es entonces lo que siempre se cumple?
+
+1. El espín paga 3/24 y el interior 9/24. Total, 12/24 = 1/2. *Siempre.*
+2. Zurdos y diestros se distinguen por un signo del interior, + o −.
+3. Contamos: los + menos los −. Si hay 5 y 2, sobran 5 − 2 = 3. Ese resto son las familias, y no cambia al deformar un poco la cuerda, porque es un número entero.
+
+El 1/6 aparece solo si además existe esa carga común y vale números enteros. Así que *describe una clase de cuerdas, no a toda la materia*, y no elige el 4. *Demostrado a mano, con ejemplos por código; un autor.* La primera cuerda es inestable y da una familia; la segunda da doce y está por revisar. Ninguna es nuestro mundo.
+
+### 8. El eslabón del 8
 
 En la entrada anterior, la cadena que baja de 10 a 4 tenía un eslabón suelto. En 8 dimensiones había que ver que el color no cabe en el lado de 12. Quedan 3 de sitio. Si cada gluon ocupa 1/2, caben 3 ÷ 1/2 = 6, y hay 8.
 
@@ -106,7 +127,7 @@ Astra la ha leído. Es correcta, dice, si añadimos otra condición a la vista: 
 
 Y aun así **no explica el 4**. Une dos hechos: nuestros quarks son como son, y vivimos en cuatro dimensiones.
 
-*Lo próximo:* terminar esas dos reparaciones, y ver si el 1/6 de la materia sigue ahí cuando no hay planos escondidos.
+*Lo próximo:* terminar esas dos reparaciones, y buscar qué propiedad física hay detrás de la carga común que da el 1/6.
 
 ## 30 de diciembre (vigesimocuarta entrada): por qué 24
 

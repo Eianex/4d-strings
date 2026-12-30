@@ -5,6 +5,8 @@
 
 # core-noplanes: ¿cuesta 1/6 la materia si no hay planos?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14680 a R14687. Programa repetido, misma salida. La cuerda B está sin revisar; la comprueba `core-price`. Con la A basta para el veredicto.
+
 ## Una página para el propietario
 
 **La pregunta.** Decíamos: un quark paga 1/8 por el espín y 1/24 por una *carga común*, y 1/8 + 1/24 = 1/6. Esa carga es girar a la vez los tres planos internos. ¿Y si por dentro no hay planos?

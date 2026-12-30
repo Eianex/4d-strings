@@ -4,7 +4,7 @@
 
 # core-halves: dos medias vueltas o un tercio
 
-> **Nota del 31 de diciembre de 2026, integración 90.** **AVISO a R12183, sin comprobar por código:** sobre A3 + A3 las dos medias vueltas conmutan salvo un signo en las clases impares (`core-tetra`, sección 6).
+> **Nota del 31 de diciembre de 2026, integración 90.** **CONDICIÓN a R12183** (`core-round`, R14568): sobre A3 + A3, un número impar de medias vueltas tiene que invertir el momento del plano que deja quieto.
 
 > **Nota del 30 de diciembre de 2026, integración 73.** En la tabla del §3, «D6: 2, 2 y 2» vale para una manera de colocar las medias vueltas. Según cómo giren, las copias son 2, 2, 2; 1, 2, 1; o 1, 1, 1 (R12308). Con 2, 2, 2 no caben tres familias (R12309).
 

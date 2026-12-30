@@ -1,5 +1,7 @@
 # core-round: ¿cabe nuestro mundo con los tres planos en ronda?
 
+> **Nota del 31 de diciembre de 2026, integración 90.** Registrado como R14560 a R14571. Programa repetido, misma salida.
+
 - **Eslabón de la ley:** el tercer paso por el camino «2 = medias vueltas, 3 = mover los tres planos en ronda». **Decisión en 4D que cambia:** el camino no está cerrado para fuerzas y familias, pero su forma más corta no tiene Higgs.
 - **Impuesto:** dos medias vueltas, ronda exacta al principio, líneas 2, 4 y 6 iguales, nuestras fuerzas.
 - **Deducido:** una familia por plano, tres en total, hipercarga 5/3; y una regla que quita el Higgs.

@@ -10527,7 +10527,7 @@ def test_r14300_r14508_integration_89():
 
 
 def test_r14480_r14667_integration_90():
-    """Integration 90: the counts of seven reports by hand."""
+    """Integration 90: the counts of nine reports by hand."""
     import itertools
     import math
     import pathlib
@@ -10658,6 +10658,52 @@ def test_r14480_r14667_integration_90():
     assert abs(1e5 * (1.616e-35 / 3e-5) ** 2 / (45 * math.pi) / 2.1e-58 - 1) < 0.03
     assert abs(1600 / 6.58e-12 / 2.43e14 - 1) < 0.01  # copies in one direction of the circle
     assert "gluon copies below 1.6 TeV: 4.9e+14" in text("core_forbid")
+
+    # core-round: signs, three equal signs that multiply to one, half turns on spinors of A3 + A3
+    planes = [(i, k) for i in range(3) for k in range(2)]
+    apart = sum(a[0] != b[0] for a, b in itertools.combinations(planes, 2))
+    assert (apart, 1 + 6 + apart + 3, 1 + 6 // 3 + apart // 3 + 1) == (12, 22, 8)
+    etas = {
+        (b * c, a * c, a * b) for a, b, c in itertools.product((1, -1), repeat=3)
+    }  # sign -1 keeps the Higgs of a plane
+    assert all(math.prod(e) == 1 for e in etas)
+    assert max(e.count(-1) for e in etas) == 2 and [e for e in etas if len(set(e)) == 1] == [
+        (1, 1, 1)
+    ]
+    for signs in itertools.product((0, 1), repeat=3):
+        assert f"   {signs} ({sum(signs) % 2 == 1}," in text("core_round")
+    assert "{('sign -1', 'doublets stay'): 39433, ('sign +1', 'triplets stay'): 5086}" in text(
+        "core_round"
+    )
+    assert "k_Y = 2 Y.Y = 5/3" in text("core_round")
+
+    # core-noplanes: content, zero energies, price with a common charge, group of string B
+    def ground(m):  # N = 1 minimal model: content and content / 24
+        return Fr(3, 2) * (1 - Fr(8, m * (m + 2)))
+
+    assert (ground(4), ground(6)) == (1, Fr(5, 4)) and 4 * ground(4) + 4 * ground(6) == 9
+    assert 4 * ground(4) / 24 + 4 * ground(6) / 24 == Fr(3, 8) and 9 + 5 + 8 == 22
+    assert [q for q in (h, 3 * h) if Fr(1, 8) + q * q / 6 == Fr(1, 6)] == [h]
+    assert Fr(1, 8) + (3 * h) ** 2 / 6 == h and Fr(3, 24) + Fr(9, 24) == h
+    quintic = {}
+    for ls in itertools.product(range(4), repeat=5):  # charge (l + 1) / 5 - 1 / 2 for each piece
+        q = sum((Fr(x + 1, 5) - h for x in ls), Fr(0))
+        quintic[q] = quintic.get(q, 0) + 1
+    kept = {q: n for q, n in quintic.items() if (q - h).denominator == 1}
+    assert kept == {-3 * h: 1, -h: 101, h: 101, 3 * h: 1} and sum(quintic.values()) == 1024
+    signs = [(-1, -1, -1, -1, 1, 1), (1, 1, -1, -1, -1, -1)]
+    signs += [(1, -1, 1, -1, 1, 1), (1, 1, 1, -1, 1, -1)]
+    points = {(1,) * 6}
+    for g in signs:
+        points |= {tuple(x * y for x, y in zip(g, p, strict=True)) for p in points}
+    assert len(points) == 16
+
+    def kept_forms(k):
+        sets = itertools.combinations(range(6), k)
+        return sum(all(math.prod(p[i] for i in c) == 1 for p in points) for c in sets)
+
+    forms = [kept_forms(k) for k in range(7)]
+    assert forms == [1, 0, 0, 2, 0, 0, 1] and Fr(96, 4) / 2 == 12
 
     # core-joints and core-joints2: room for carriers; the control of Astra; the pairs of su(3)
     assert [n for n in range(1, 20) if Fr(n * n, 2 * 3) <= n][-1] == 6 < 8

@@ -9483,9 +9483,82 @@ Los valores se cancelan entre columnas: prueba sin números libres.
 - De las 38 guardadas en R8565, las 9 no bloqueadas por R8566 necesitan familias en puntos fijos; las 14 que podrían tenerlas todas sin girar están bloqueadas (R12771, lista guardada). Las 9, **en reserva**, sin estudiar.
 - «Un espacio que dure» sigue siendo el primer hueco. Tema cerrado; se reabre con un mecanismo que obligue a 1/2 por dirección en otra dimensión, o con una cuerda de esta clase con toda la materia ligera sin girar.
 
+## 515. La prueba honesta de las tres fuerzas (R12580 a R12587, R12820 a R12830)
+
+`core_forces56.py`, `core_forces1.py`; informes `core-forces56.md`, `core-forces1.md`. Un lazo, coeficientes de tamaño 1, sin la corrección propia de la cuerda, que va al final.
+
+Error en 1/α; se admite 0,5.
+
+| margen de cada masa | M1 | M56 | M60, Azc |
+|---|---|---|---|
+| ninguno | 2,7 a 3,5 | 5,5 | 8 a 11 |
+| factor 10 arriba y abajo | 1,4 a 1,7 | 3,1 a 3,3 | 7,3 a 7,6 |
+| sin suelo hasta m_S | 0 | 0 | 0 en casi todos los casos |
+
+- La combinación (5/3)/α₃ − 1/α_Y no depende de la cuerda. Por factor diez: d +1; color con carga 1/2 +3/2; doblete de cargas 1/2, 0; suelta de carga 1/2 −1/2; tipo Higgs −1. Piden +24; el punto de M56 da −16.
+- M56: con otros tamaños u otros juegos, el mejor da 2,5 a 3,6 (R12582 a R12584). A m_S = 10⁸ GeV el programa que recorre los casos da «no factible» salvo en 1/α de 22 a 23,5, sin decidir. Es numérico, no una demostración.
+- **CORRECCIÓN** a R11804, R11805, R12086, R12133 y R12272: «se juntan» exige masas libres. D = 0, F = 0 y el charm no cambian.
+- M1: un octete y un triplete débil hacia 3 · 10¹² GeV cerrarían las dos diferencias (R12820 a R12824); la estimación daba de 7 · 10¹⁷ a 3 · 10¹⁸.
+- **Octete de M1** (R12880 a R12888, `core_octet.py`, informe `core-octet.md`). Los dos productos que mandan tienen coeficientes r = −0,863 ± 0,019 (9 valores, dos disposiciones de los puntos) y 0,227 ± 0,015 (10 valores, una). F = 0 del campo 10.0 los iguala en tamaño y los opone en signo; solo se anularían con r iguales. Masa 0,45 o 0,76 en unidades de la cuerda, 6 · 10¹⁷ o 10¹⁸ GeV; el signo relativo no está comprobado aparte. Fallo de M1, 1,7 a 2,3. No hay cero en 34 de los 80 conjuntos de campos; en 46 no se sabe.
+- **CORRECCIÓN a R12824:** la regla de los ceros R7972 no «dejaba vivos» esos productos: se los saltaba, porque sus exponentes van en tercios. «Sin cero encontrado» exige mirar antes si la regla se aplicó.
+- **Matiz visto al integrar:** «M1 no pasa» vale para sus puntos de trabajo. R7824 (error 0,10 a 0,34) y R7833 (4 de 8 sorteos) sí juntan las fuerzas con masas generadas, con equilibrio a siete campos y coeficientes en parte sorteados; ahí fallan el Higgs, el up y los neutrinos. Sin repetir con esta regla.
+
+- **Umbrales de la cuerda, punto simétrico** (R12940 a R12947, `core_thresh.py`, informe `core-thresh.md`). M56: Δ/k = −4,963, −2,761 y −1,602 (color, débil, hipercarga); M1, de R7746. El error no puede moverse más de 0,054 en M1 y 0,167 en M56 a escala de la cuerda fija (R12944). M1 mejora de 0,03 a 0,05; M56 empeora de 0,14 a 0,20. En los puntos de trabajo no se conocen. Los pasos enteros de la torre del par 289 + 297 empujan 2, 10 y 14: signo malo, sin contar los medios pasos (R12946).
+
+## 516. Filtro de quince cuerdas por el reparto de masas (R12860 a R12867)
+
+`core_honest.py`; informe `core-honest.md`. Solo cargas: son mínimos necesarios.
+
+- Cociente mínimo entre la pareja más pesada y la más ligera, m_S = 10⁸ GeV, error 0,5: M51 3,8; M1 5,4; M43 24; M60 73; M59 310; M56 31 000; M54 ninguno.
+- Empujar las tres por igual no cambia las diferencias (R12861). Con una sola masa común no pasa ninguna; la mejor es M1, 1,6 en la rejilla y 1,49 en el óptimo continuo (R12862, test).
+- Solo M1 empuja más el color, después la fuerza débil y menos la hipercarga (R12864).
+
+## 517. Las medias cargas de M56 (R12840 a R12848)
+
+`core_zeros56.py`; informe `core-zeros56.md`.
+
+- Las cuatro parejas que faltaban tienen término con 9 y con 12 valores: 41 de 41 (R12843, R12845). El integrando no es cero; la integral no está calculada. **PRECISIÓN a R12405:** «sin masa» era «hasta ocho valores».
+- La más ligera, unos 5 · 10¹¹ GeV (de 2 · 10¹⁰ a 4 · 10¹²), y es estable.
+- Dos productos de dobletes usados en R12407 y en §515 valen cero (R12844). El error de las fuerzas no se ha rehecho sin ellos.
+- 465 de los 1445 ceros de R12404 ya tienen causa; quedan 980.
+
+## 518. M60 puede romper la fuerza que cuenta quarks (R12720 a R12731)
+
+`core_baryon60.py`; informe `core-baryon60.md`.
+
+- En Azc, E y G′ se encienden juntos con D = 0 y F = 0 hasta cuatro campos, a cualquier tamaño pequeño: 16 → 15 fuerzas, 12 nuestras y tres ocultas.
+- **CORRECCIÓN a R12270:** los términos de 11 y 12 valores en que se apoyaba valen cero (tres veces el mismo campo). El primero posible lleva 19; el techo, unos 6 · 10¹⁰ GeV, pasa a `heuristic`.
+- **PRECISIÓN a R12269:** el tau se miró hasta 13 valores.
+- Sin decidir: productos de 17 a 20 valores que podrían dar masa a E y G′.
+
+## 519. M1 también se abre a D = 6 (R12920 a R12929)
+
+`core_m1open.py`; informe `core-m1open.md`. Nivel árbol, supersimetría exacta; a mano y con retículo exacto.
+
+- M1 es una cuerda P dividida por un intercambio que mueve 4 de las 22 direcciones izquierdas; el trío vive en las otras 18 y el intercambio actúa sobre él con signo +. Responde a R12611: sí.
+- Materia menos fuerzas en D = 6: 160 + 128 − 44 = 244, y con el otro trío 180 + 128 − 64 = 244. La misma rutina da los 104 campos del sector de intercambio en D = 4.
+- Con el trío, 44 campos forman 22 parejas pesadas y 225 siguen sin masa. Las familias no se reparten enteras.
+- En el punto de 35 valores no se ha visto freno, y crecer sin límite no está demostrado (R12928).
+- **Aviso para R12607 y R12608:** en M1 los medios pasos de la torre llevan más estados, 960 frente a 768; en M56 no se han contado.
+
+## 520. M1, M56 y M60 a la par
+
+| | M1 | M56 | M60 |
+|---|---|---|---|
+| fuerzas nuestras | 12 justas | sí sobre la materia; hay ocultas | puede: 12 y tres ocultas |
+| cargas enteras | sí | medias cargas pesadas | medias cargas ligeras |
+| fuerzas juntas en su punto | no, unas 2 | no, 3,5 a 5,5 | no, 6 o más |
+| Higgs ligero | por simetría | a mano | a mano |
+| familias con masa | no: up, down, electrón, muon | las tres | no: up; fallan tau y muon |
+| se abre | sí | sí | sí |
+
+**Veredicto (`heuristic`, R12848, R12867, R12929).** M56 sigue de candidata, debilitada, solo por la masa de las familias. Después, M1 y luego M60. M51 pide el menor reparto y sigue en reserva por otros fallos.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Qué cuerda es la de trabajo: `core-forces56` y `core-forces1`, la misma prueba de las tres fuerzas para M56 y M1 con las masas de su propio punto y un suelo de la estimación dividida por 10; y `core-baryon60`, ¿pueden encenderse E y G′ en M60 con D = F = 0 y quedar 15 fuerzas? Al cerrarse, una tabla con las mismas filas para M1, M56 y M60, y corregir R11804, R12086, R12133 y R12272, que usaron masas libres. **(Ley, revisión externa)** R12780 y R12801 primero: comparten «un solo campo que compensa»; abrir el original de Schellekens y Warner. **(Ley, solo para quitar «cerrada»)** ¿Existe una cuerda abierta de D = 8, sin taquiones, con n_Q ≠ 0 y N₃ = 0? No es prioritario. **(Cerrado)** «Tres partes, tres planos» y el 3 del color. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños. Fuerzas: masas del punto con un suelo. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
+**Lo primero (en marcha, sin conclusiones).** Cuál es la cuerda de trabajo. `core-fair1`: M1 con las reglas de M56, Higgs a mano; que mire también los dos equilibrios de R7824 y R7833. Con eso se decide entre M56 y M1. **(M1, corta)** Pasar `core_octet.py covered` por los 82 términos de R12822 sin cero encontrado y los 164 no cubiertos. **(M56, corta)** Los medios pasos de la torre de su trío (R12607, R12608), como en M1 (R12925). **(M56, corta)** El error de las fuerzas sin los dos productos nulos de R12844. **(M60, corta)** ¿Son cero los productos de 17 a 20 valores que darían masa a E y G′? **(Cerrado)** R12611: M1 también se abre. **(Ley, revisión externa)** R12780 y R12801 primero; abrir el original de Schellekens y Warner. **(Regla)** Fuerzas: masas del punto con un margen de 10, nunca libres; decir siempre hasta cuántos valores se ha mirado. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
+
+Anteriores (30 de diciembre, duodécima entrada): **Lo primero (en marcha, sin conclusiones).** Qué cuerda es la de trabajo: `core-forces56` y `core-forces1`, la misma prueba de las tres fuerzas para M56 y M1 con las masas de su propio punto y un suelo de la estimación dividida por 10; y `core-baryon60`, ¿pueden encenderse E y G′ en M60 con D = F = 0 y quedar 15 fuerzas? Al cerrarse, una tabla con las mismas filas para M1, M56 y M60, y corregir R11804, R12086, R12133 y R12272, que usaron masas libres. **(Ley, revisión externa)** R12780 y R12801 primero: comparten «un solo campo que compensa»; abrir el original de Schellekens y Warner. **(Ley, solo para quitar «cerrada»)** ¿Existe una cuerda abierta de D = 8, sin taquiones, con n_Q ≠ 0 y N₃ = 0? No es prioritario. **(Cerrado)** «Tres partes, tres planos» y el 3 del color. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños. Fuerzas: masas del punto con un suelo. La frase corta de la ley lleva siempre «cerrada» y las dos observaciones.
 
 Anteriores (30 de diciembre, undécima entrada): **Lo primero (en marcha, `core-zero`, sin conclusiones).** ¿Es «3 partes pedidas, 3 planos que giran» propio de D = 4 o vale en toda dimensión? Tabla a mano para D = 10, 8, 6 y 4; si vale en todas, no elige el 4. Después, qué conserva de la ley un tercio de vuelta igual en los dos lados. **(En marcha, sin conclusiones)** `core-baryon60`: el número bariónico de M60. **(Cerrado cuerda por cuerda)** «Que dura»: se reabre con una cuerda de tres tamaños independientes y nuestras fuerzas enteras. **(En marcha, sin conclusiones)** `core-forces56`: ¿algún juego de M56 con error 0,5 en las tres fuerzas cuando ninguna masa baja de su valor dividido por 10? Si no, M56 cae por las fuerzas; la misma cuenta en M60. **(M56, corta)** Al encogerse el punto con D = F = 0, ¿se apaga el par antes de que las masas bajen 8 veces? **(M60, corta)** ¿Existe Azc con E y G′ encendidos a unos 10¹⁰ GeV, D = F = 0 hasta cuatro campos, y quedan 15 fuerzas? **(M60, corta)** El coeficiente de ocho valores que une Ψ con los B libres en Azc. **(M1, corta)** Las mitades izquierdas de 186, 187 y 189 (R12611). **(Regla)** Generadores: rango entero o salto entre tamaños, nunca un corte fijo. Fuerzas: las masas del punto con un suelo. No usar «solo el dilatón» como apoyo. **(Revisión externa)** R12681 y R12706 primero; R12563, R12663 y R12407.
 

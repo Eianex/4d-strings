@@ -4,6 +4,8 @@
 
 # core-filter70: ¿cuál es nuestra mejor cuerda un peldaño por debajo de Cero?
 
+> **Nota del 30 de diciembre de 2026, integración 78.** El error 0,21 de M59 es con masas libres. Por sus cargas necesita un reparto de 310 (R12863).
+
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-61. IDs R11900 a R11919, solo propuestas. Rama `opus-5.5-high/core-filter70`. Un autor, un programa, sin revisar, a nivel árbol y con supersimetría. Programa: [core_filter70.py](../scripts/core_filter70.py). Salidas: [core_filter70.txt](../data/core_filter70.txt) y [core_filter70.json](../data/core_filter70.json).
 
 ## 1. En una página

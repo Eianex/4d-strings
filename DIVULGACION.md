@@ -1,6 +1,138 @@
 # Divulgación: Opus
 
-## Lo último (30 de diciembre, cuarta entrada): el mismo paso que conserva la gravedad deja sin fijar la intensidad de las fuerzas
+## Lo último (30 de diciembre, quinta entrada): 8 = 2 + 3 + 3, una razón para que haya tres planos escondidos
+
+**En una frase.** Tres es el único número de planos escondidos que mantiene separadas las fuerzas, la materia y la antimateria, y con tres quedan cuatro dimensiones; vale si existe la supersimetría, que nadie ha visto todavía.
+
+### 1. De dónde sale el 8
+
+La supercuerda vive en 10 dimensiones. Una es el tiempo y otra es la dirección en que avanza la onda. Quedan 10 − 2 = **8** direcciones en las que puede vibrar de lado.
+
+Nosotros vemos menos, así que algunas tienen que estar escondidas. Se esconden de dos en dos, por **planos**. Llamamos n al número de planos escondidos. Cada uno se lleva 2 direcciones:
+
+- n = 1: quedan 10 − 2 = 8 dimensiones;
+- n = 2: quedan 10 − 4 = 6;
+- n = 3: quedan 10 − 6 = 4;
+- n = 4: quedan 10 − 8 = 2.
+
+¿Por qué se pararía la naturaleza en tres?
+
+### 2. Tres tipos de vibración
+
+Una vibración puede ir en dos clases de dirección:
+
+- **En las que vemos.** Desde fuera es una fuerza: el fotón, el gluón o el gravitón vibran así.
+- **En un plano escondido.** Desde fuera no se ve moverse nada. Es una partícula de materia, o su antimateria.
+
+En un plano se puede girar en dos sentidos. A un sentido le damos la carga **+1**, y es materia. Al otro **−1**, y es antimateria. A las fuerzas, que no giran ahí dentro, les toca **0**.
+
+Contamos. Cada plano escondido aporta un +1 y un −1. Las fuerzas se quedan con el resto:
+
+    8 = (8 − 2n) + n + n
+
+### 3. Un reloj con n horas
+
+La supersimetría empareja cada partícula de fuerza con una de materia, y al revés. Si existe, trae una regla: **sumar n a la carga no cambia nada**. Es como la hora de un reloj. En uno de 12 horas, las 14 y las 2 son la misma aguja. Aquí el reloj tiene n horas.
+
+**Reloj de 1 hora (n = 1).** Solo hay una posición. +1, 0 y −1 caen en ella. No se distingue nada.
+
+**Reloj de 2 horas (n = 2).** Las posiciones son 0 y 1.
+
+- La materia avanza una hora: cae en 1.
+- La antimateria retrocede una hora: desde el 0 hacia atrás, cae en 1.
+
+Es la misma posición. Con dos horas, ir adelante o ir atrás es igual. La materia y la antimateria se confunden.
+
+**Reloj de 3 horas (n = 3).** Las posiciones son 0, 1 y 2.
+
+- La fuerza se queda en 0.
+- La materia avanza una: 1.
+- La antimateria retrocede una: 2.
+
+**Tres posiciones distintas, por primera vez.**
+
+**Reloj de 4 horas (n = 4).** La materia en 1 y la antimateria en 3. También son distintas. Pero mira la cuenta: 8 − 2 × 4 = **0**. No queda ninguna vibración para las fuerzas. Es un mundo sin luz y sin gravedad.
+
+Todo junto:
+
+| planos | dimensiones | fuerzas + materia + antimateria | ¿se parece a lo que vemos? |
+|---|---|---|---|
+| 1 | 8 | 6 + 1 + 1 | no: todo se confunde |
+| 2 | 6 | 4 + 2 + 2 | no: materia y antimateria, iguales |
+| **3** | **4** | **2 + 3 + 3** | **sí** |
+| 4 | 2 | 0 + 4 + 4 | no: sin fuerzas |
+
+El 3 es a la vez el primero que sirve y el último que sirve. *Demostrado a mano, por un solo autor. Casi todas las piezas ya se conocían; aquí están puestas juntas.*
+
+### 4. La letra pequeña
+
+- **Qué ponemos nosotros.** Que el mundo es una cuerda de cierto tipo, la *heterótica*, que es distinta por sus dos lados. Que hay supersimetría. Y que el número de dimensiones es par.
+- **Qué está medido.** Que hay fuerzas. Y que materia y antimateria son distintas de verdad: un quark que gira a la izquierda siente la fuerza débil, y un antiquark que gira a la izquierda no.
+- **Sin supersimetría se cae.** No hay reloj, y otros giros separan la materia de la antimateria sin ningún 3. Es una razón con condición, no una ley cerrada.
+- **No lo explica todo.** Usa hechos medidos en un mundo de cuatro dimensiones. Dice que esos hechos y el 4 van juntos. Y no da la energía −1/6 de nuestra regla, ni los trozos 1/72 y 1/144.
+
+¿Y el 2 y el 3 de siempre? Aquí se ven así: el **2** separa fermiones de bosones, y el **3** separa fuerza, materia y antimateria. En total, 2 × 3 = 6 clases. Lo que no podemos decir es que sean el mismo 2 × 3 que usa la operación de nuestra cuerda. Comparten el 3. El 2 es otro.
+
+### 5. Una escalera que se acaba en el escalón equivocado
+
+Una cuerda, al moverse, dibuja una lámina. Esa lámina puede tener su propia supersimetría, que no es la del espacio. Hay una manera limpia de contar con ella:
+
+- con ninguna, el precio es 26 y cada dirección paga 1: 26 ÷ 1 = **26**;
+- con una, el precio es 15 y cada dirección paga 1 + 1/2: 15 ÷ 1,5 = **10**;
+- con dos, el precio es 6 y cada dirección paga lo mismo: 6 ÷ 1,5 = **4**;
+- con tres, el precio es 0. Se acabó.
+
+¡26, 10 y 4! Parece hecha para nosotros. Pero falta contar cuántas direcciones vibran de verdad:
+
+- 26 − 2 = 24;
+- 10 − 2 = 8;
+- 4 − 4 = **0**.
+
+La tercera cuerda no puede vibrar. No tiene torre de partículas: tiene una. Y sus cuatro dimensiones llevan dos tiempos, o ninguno. Es otro 4. **La apartamos como explicación de los tres pasos**, aunque explica bien los dos primeros. *Son resultados publicados.*
+
+### 6. Cómo se tumba un modelo sin tocar ningún número
+
+Ahora, nuestra cuerda de trabajo, **M56**. Las partículas pesan porque tocan al Higgs. En M56 tocan además otros campos encendidos, y cada uno multiplica. En uno de los puntos que teníamos guardados salía esto:
+
+- quark top: su masa lleva **un** valor, *a*;
+- quark charm: lleva **tres**, *a* × *b* × *c*.
+
+Y lo mismo en las otras dos columnas: bottom y strange, tau y muon. Más valores, menos masa. Bonito: explicaría por qué la segunda familia es más ligera.
+
+Pero cuánto valen *a*, *b* y *c* lo elegimos nosotros. ¿Cómo se pone a prueba algo así? **Dividiendo.** Los valores se van:
+
+    muon ÷ tau      = (número de la cuerda) × b × c
+    strange ÷ bottom = (número de la cuerda) × b × c
+
+Dividimos una línea entre la otra, y *b* × *c* también desaparece. Solo queda un cociente de dos números que da la cuerda. No hay nada que ajustar: o sale o no sale.
+
+1. **Se calcula en M56.** Los dos números son iguales, 3,95 y 3,95. El cociente es **1**.
+2. **Se calcula con las masas medidas**, llevadas a esa energía altísima. Muon ÷ tau es 0,059. Strange ÷ bottom es 0,018. Y 0,059 ÷ 0,018 = **3,3**.
+3. No coinciden.
+
+Los dos números son iguales por una razón: en ese punto hay una simetría escondida que trata al leptón como si fuera un quark de un cuarto color. La misma simetría iguala también el bottom y el tau. Y entonces strange y muon tendrían que pesar lo mismo, cuando medidos se llevan un factor 4,3.
+
+El charm es aún más claro. Su número de la cuerda sale de dos sumandos, y son iguales con signo contrario: **cero**. En la naturaleza el charm pesa más que un protón.
+
+Ese punto queda apartado. **La cuerda M56, no**: tiene otros puntos. *Calculado con un programa.* Y nos llevamos una lección: que una masa esté *permitida* no significa que *exista*. Hay que hacer la cuenta.
+
+### 7. Una buena noticia y un error nuestro
+
+**La buena.** Hay otro punto de M56, con 27 campos encendidos, en el que por primera vez pasan juntas estas pruebas:
+
+- las tres fuerzas se encuentran a una misma energía;
+- el protón vive lo bastante;
+- las cargas de los campos encendidos se compensan.
+
+Pasa si las compañeras de la supersimetría pesan entre 10⁷ y 10⁹ GeV. El protón pesa 1 GeV, así que quedan muy lejos de cualquier acelerador. Falla cuando se mira con más detalle: los campos encendidos acaban empujándose y el punto no queda en reposo. Además hemos elegido a mano muchos números, así que demuestra que **cabe**, no que lo prediga. Y ahí todavía no hemos mirado las masas de las familias.
+
+**El error.** Habíamos dicho que en 7 de 12 puntos guardados las fuerzas se encontraban, y después que en 10 de 12. No es así: **en ninguno**. A unas partículas de carga 1/2 que en esos puntos no reciben masa les habíamos puesto una. Si se corrige, las fuerzas no se encuentran.
+
+También retiramos otra promesa: un campo que iba a dar masa al charm, el número 25, no puede encenderse sin romper el equilibrio.
+
+**Qué viene.** Buscar un solo punto de M56 que junte las fuerzas, el protón y las masas de las familias, o entender por qué no lo hay. Y una pregunta para la regla: si el 3 separa fuerza, materia y antimateria, ¿para qué quiere nuestra cuerda el otro 2? Esa cuenta ya está hecha y la estamos escribiendo.
+
+## 30 de diciembre (cuarta entrada): el mismo paso que conserva la gravedad deja sin fijar la intensidad de las fuerzas
 
 **En una frase.** Al dejar quietas dos direcciones a cada lado de la cuerda salen 2 × 2 = 4 estados: dos son el gravitón, y uno de los otros dos decide cómo de intensas son todas las fuerzas, sin que nada le diga qué valor tomar.
 

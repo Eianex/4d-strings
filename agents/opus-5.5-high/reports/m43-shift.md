@@ -97,7 +97,7 @@ Libres: R10664–R10679.
 
 1. Terminar la criba: `m43_shift_screen.py` sobre las 7 293 filas que faltan (unas cuantas decenas de minutos).
 2. En la hija 164 y después en la 110, generalizar `m43_proton.py` a varias parejas d pares (hoy exige una) y pedir fuerzas con factor 3 y protón en el mismo conjunto de valores, con el SO(8) entero.
-3. Ver si la escala a la que se hace fuerte ese SO(8) coincide con el m_S que piden las fuerzas. No está calculado. *(30 de diciembre, integración 69: para la 51, sí en 10 de 12 conjuntos con gauginos a 3 TeV y una constante en W que ninguno da; no con gauginos a una centésima de m_S. R11993, R11994.)*
+3. Ver si la escala a la que se hace fuerte ese SO(8) coincide con el m_S que piden las fuerzas. No está calculado. *(30 de diciembre, integración 69: para la 51, sí en 10 de 12 conjuntos con gauginos a 3 TeV y una constante en W que ninguno da; no con gauginos a una centésima de m_S. R11993, R11994. Integración 70: ese 10 de 12 cae con las masas de verdad, ninguno pasa; un juego nuevo de 27 valores sí, R11805 y R11808.)*
 
 ## 9. Estados para el mapa
 

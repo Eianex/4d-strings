@@ -594,3 +594,12 @@
 ~leysumas|m56|sirven para revisarla
 ~leydilaton|m56|nada lo fija; su SO(8) da la escala de la supersimetría
 ~a11tresq|m58|la misma red, otro desplazamiento
+~leyclases|leydos|el mismo hecho observado, visto desde la superficie de la cuerda
+~leyclases|leyversionb|razón para sus tres planos, no para su 2 × 3
+~leyclases|leytres|otra razón para un 3
+~leyclases|leysupersimetria|necesita que la haya
+~leyclasesa|m50|lista completa de sus estados
+~leysuperficie|leyclases|de ahí sale la carga que separa las clases
+~m56j5|leysupersimetria|el umbral que podría corregir el strange lo dan las supercompañeras
+~m56j27|m56j5|uno junta las fuerzas y el otro se acercaba a las familias
+~m56j27|leydilaton|su intensidad cae donde el SO(8) la pondría

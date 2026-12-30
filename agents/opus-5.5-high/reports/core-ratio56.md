@@ -173,4 +173,4 @@ Los cinco comandos del programa, una vez cada uno en su forma final: `symmetry`,
 2. Aplicar antes de nada este filtro a cualquier punto nuevo: calcular si el término del charm es cero, no solo si está permitido.
 3. Dar una razón en una línea para el cero de tres campos de orden 3 con tres del plano 3.
 
-Estado para el mapa: M56, **vivo**; su juego 5 con Higgs 60 y 18, **apartado** (charm sin masa, strange = muon).
+Estado para el mapa: M56, **vivo** *(al integrar: candidata, no tiene un vacío resuelto)*; su juego 5 con Higgs 60 y 18, **apartado** (charm sin masa, strange = muon).

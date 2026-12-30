@@ -1,5 +1,7 @@
 **Decisión en 4D que cambia: el neutro 25 deja de ser la vía para la masa del charm, porque no puede encenderse con energía cero. M56 conserva el primer puesto: sin el 25 ya tiene un punto con la tercera familia pesada, la segunda más ligera y solo nuestras fuerzas. Es el juego de valores guardado n.º 5. En él fallan la primera familia, que queda sin masa, y una pareja de quarks d de más. Ese es el siguiente trabajo.**
 
+> **Nota del 30 de diciembre de 2026, integración 70.** Paso 6 y R11968, corregidos por `core-ratio56`: «charm, strange y muon llevan 268 · 2 · 26» vale solo por cargas. El coeficiente del charm es exactamente cero (R12062) y strange = muon (R12060), así que este punto queda apartado (R12068). También es cero el charm de tres valores del juego 10 con el Higgs 60. Además, con las masas de verdad este juego no junta las fuerzas: error de 7 a 11 (R11809, `core-m56`). M56 sigue como candidata.
+
 # core-charm56: M56 con el neutro 25 encendido
 
 Línea opus-5.5-high (Opus 5.6), 30 de diciembre de 2026. CORE-64. IDs R11960 a R11969, solo propuestas. Rama `opus-5.5-high/core-charm56`. Un autor, sin revisar, a nivel árbol y con supersimetría. Programa: [core_charm56.py](../scripts/core_charm56.py). Salidas: [core_charm56.txt](../data/core_charm56.txt) y [core_charm56.json](../data/core_charm56.json).

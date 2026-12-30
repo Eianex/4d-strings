@@ -1,0 +1,101 @@
+== steps
+class, order, right start, excitation, weight reached with the ground vibration alone, turn of the plane that vibrates: fields
+   A0B1 thirds -1/6 1/6 1 1/3 : 43
+   A1B0 sixths -1/6 1/6 1 1/3 : 16
+   A1B1 sixths 0 0 1 none : 47
+   A1B2 sixths 0 0 1 none : 21
+   A2B0 thirds 0 0 1 none : 40
+   A2B1 thirds -1/6 1/6 1 1/3 : 32
+   A2B2 thirds -1/6 1/6 1 1/3 : 32
+   A3B0 halves 0 0 1 none : 18
+   A3B1 sixths -1/3 1/3 1 1/6 : 2
+   still no turn -1/2 1/2 1 0 : 21
+Q ['34.0(A1B1) sixths 0', '41.0(A1B1) sixths 0', '117.0(A2B1) thirds 1/6', '126.0(A1B0) sixths 1/6']
+Qb ['49.0(A1B2) sixths 0']
+u ['36.0(A1B1) sixths 0', '42.0(A1B1) sixths 0', '98.0(A2B0) thirds 0']
+d ['21.0(A0B1) thirds 1/6', '22.0(A0B1) thirds 1/6', '30.0(A1B1) sixths 0', '30.1(A1B1) sixths 0', '55.0(A1B2) sixths 0', '66.0(A2B1) thirds 1/6', '74.0(A2B2) thirds 1/6', '81.0(A3B0) halves 0', '96.0(A2B0) thirds 0', '102.0(A2B0) thirds 0', '127.0(A1B0) sixths 1/6']
+db ['29.0(A0B1) thirds 1/6', '46.0(A1B1) sixths 0', '50.0(A1B2) sixths 0', '75.0(A2B2) thirds 1/6', '77.0(A3B0) halves 0', '97.0(A2B0) thirds 0', '105.0(A2B0) thirds 0', '108.0(A2B2) thirds 1/6']
+e ['8.0(still) no turn 1/2', '38.0(A1B1) sixths 0', '45.0(A1B1) sixths 0', '99.0(A2B0) thirds 0', '114.0(A2B2) thirds 1/6']
+eb ['11.0(still) no turn 1/2', '71.0(A2B2) thirds 1/6']
+L ['5.0(still) no turn 1/2', '15.0(A0B1) thirds 1/6', '39.0(A1B1) sixths 0', '39.1(A1B1) sixths 0', '43.0(A1B1) sixths 0', '53.0(A1B2) sixths 0', '82.0(A3B0) halves 0', '103.0(A2B0) thirds 0', '128.0(A1B0) sixths 1/6']
+H ['14.0(A0B1) thirds 1/6', '37.0(A1B1) sixths 0', '51.0(A1B2) sixths 0', '78.0(A3B0) halves 0', '106.0(A2B0) thirds 0', '125.0(A1B0) sixths 1/6']
+== first
+yu | allowed by steps 3 ['34.0(A1B1) 98.0(A2B0) 51.0(A1B2)', '41.0(A1B1) 98.0(A2B0) 51.0(A1B2)', '126.0(A1B0) 98.0(A2B0) 78.0(A3B0)'] | exist ['34.0(A1B1) 98.0(A2B0) 51.0(A1B2)']
+yd | allowed by steps 20  | exist ['34.0(A1B1) 74.0(A2B2) 82.0(A3B0)', '41.0(A1B1) 22.0(A0B1) 128.0(A1B0)', '117.0(A2B1) 66.0(A2B1) 5.0(still)', '126.0(A1B0) 22.0(A0B1) 43.0(A1B1)']
+ye | allowed by steps 9  | exist []
+== fixed
+mirror Q: neutral fields that pair it at first order [['34.0', ['100.0']], ['41.0', []], ['117.0', ['56.0']], ['126.0', ['17.0', '18.0', '19.0']]] | on at the point ['56.0']
+Q that may pair with the mirror in the 80 stored sets, every order: {'34.0': 13, '34.0 41.0': 13, '117.0': 33, '41.0 117.0': 18, '41.0': 2, '34.0 41.0 117.0': 1}
+Q rows 1 columns 4 | heavy pairs possible 1 | light left 3 | can be heavy ['117.0(A2B1)'] | always light ['34.0(A1B1)', '41.0(A1B1)', '126.0(A1B0)']
+    a block: 1 mirrors ['49.0(A1B2)'] for 1 ['117.0(A2B1)']
+d rows 8 columns 11 | heavy pairs possible 8 | light left 3 | can be heavy ['21.0(A0B1)', '22.0(A0B1)', '30.0(A1B1)', '30.1(A1B1)', '55.0(A1B2)', '66.0(A2B1)', '74.0(A2B2)', '81.0(A3B0)', '96.0(A2B0)', '102.0(A2B0)', '127.0(A1B0)'] | always light []
+    a block: 4 mirrors ['29.0(A0B1)', '77.0(A3B0)', '97.0(A2B0)', '105.0(A2B0)'] for 7 ['21.0(A0B1)', '30.0(A1B1)', '55.0(A1B2)', '66.0(A2B1)', '81.0(A3B0)', '96.0(A2B0)', '127.0(A1B0)']
+    a block: 4 mirrors ['46.0(A1B1)', '50.0(A1B2)', '75.0(A2B2)', '108.0(A2B2)'] for 4 ['22.0(A0B1)', '30.1(A1B1)', '74.0(A2B2)', '102.0(A2B0)']
+e rows 2 columns 5 | heavy pairs possible 2 | light left 3 | can be heavy ['8.0(still)', '38.0(A1B1)', '45.0(A1B1)', '99.0(A2B0)', '114.0(A2B2)'] | always light []
+    a block: 2 mirrors ['11.0(still)', '71.0(A2B2)'] for 5 ['8.0(still)', '38.0(A1B1)', '45.0(A1B1)', '99.0(A2B0)', '114.0(A2B2)']
+L rows 6 columns 9 | heavy pairs possible 6 | light left 3 | can be heavy ['5.0(still)', '15.0(A0B1)', '39.0(A1B1)', '39.1(A1B1)', '43.0(A1B1)', '53.0(A1B2)', '82.0(A3B0)', '103.0(A2B0)', '128.0(A1B0)'] | always light []
+    a block: 3 mirrors ['14.0(A0B1)', '37.0(A1B1)', '51.0(A1B2)'] for 3 ['39.1(A1B1)', '53.0(A1B2)', '103.0(A2B0)']
+    a block: 3 mirrors ['78.0(A3B0)', '106.0(A2B0)', '125.0(A1B0)'] for 6 ['5.0(still)', '15.0(A0B1)', '39.0(A1B1)', '43.0(A1B1)', '82.0(A3B0)', '128.0(A1B0)']
+== light
+how much of each field is in the three light ones: 1 = whole, 0 = nothing; median [least, most] of 40 draws
+   Q 34.0(A1B1) 1.00 [1.00, 1.00], 41.0(A1B1) 1.00 [1.00, 1.00], 126.0(A1B0) 1.00 [1.00, 1.00]
+      by order of the turn, of 3: {'sixths': '3.00 [3.00, 3.00]', 'thirds': '0.00 [0.00, 0.00]'}
+      by excitation, of 3: {'0': '2.00 [2.00, 2.00]', '1/6': '1.00 [1.00, 1.00]'}
+   d 30.0(A1B1) 1.00 [1.00, 1.00], 21.0(A0B1) 0.99 [0.94, 1.00], 127.0(A1B0) 0.55 [0.05, 0.86], 81.0(A3B0) 0.42 [0.12, 0.87], 55.0(A1B2) 0.04 [0.01, 0.35], 66.0(A2B1) 0.01 [0.00, 0.10]
+      by order of the turn, of 3: {'thirds': '1.01 [0.95, 1.09]', 'sixths': '1.57 [1.10, 1.88]', 'halves': '0.42 [0.12, 0.87]'}
+      by excitation, of 3: {'1/6': '1.56 [1.08, 1.85]', '0': '1.44 [1.15, 1.92]'}
+   e 99.0(A2B0) 1.00 [1.00, 1.00], 45.0(A1B1) 0.99 [0.99, 1.00], 38.0(A1B1) 0.97 [0.94, 0.99], 8.0(still) 0.04 [0.02, 0.06]
+      by order of the turn, of 3: {'no turn': '0.04 [0.02, 0.06]', 'sixths': '1.96 [1.94, 1.98]', 'thirds': '1.00 [1.00, 1.00]'}
+      by excitation, of 3: {'1/2': '0.04 [0.02, 0.06]', '0': '2.96 [2.94, 2.98]', '1/6': '0.00 [0.00, 0.00]'}
+   L 15.0(A0B1) 1.00 [1.00, 1.00], 43.0(A1B1) 0.99 [0.37, 1.00], 39.0(A1B1) 0.93 [0.90, 0.96], 5.0(still) 0.07 [0.04, 0.10], 82.0(A3B0) 0.01 [0.00, 0.64]
+      by order of the turn, of 3: {'no turn': '0.07 [0.04, 0.10]', 'thirds': '1.00 [1.00, 1.00]', 'sixths': '1.92 [1.31, 1.95]', 'halves': '0.01 [0.00, 0.64]'}
+      by excitation, of 3: {'1/2': '0.07 [0.04, 0.10]', '1/6': '1.00 [1.00, 1.00]', '0': '1.93 [1.90, 1.96]'}
+== higgs
+mass matrix of the pairs, least number of values: {'14.0(A0B1) 39.1(A1B1)': 4, '14.0(A0B1) 53.0(A1B2)': 10, '37.0(A1B1) 39.1(A1B1)': 10, '37.0(A1B1) 103.0(A2B0)': 1, '51.0(A1B2) 53.0(A1B2)': 5, '51.0(A1B2) 103.0(A2B0)': 6}
+  Q u with 14.0(A0B1) {'34.0(A1B1) 36.0(A1B1)': 4, '34.0(A1B1) 42.0(A1B1)': 2, '34.0(A1B1) 98.0(A2B0)': 10, '41.0(A1B1) 36.0(A1B1)': 2, '41.0(A1B1) 42.0(A1B1)': 3, '41.0(A1B1) 98.0(A2B0)': 8, '126.0(A1B0) 98.0(A2B0)': 3}
+  Q u with 37.0(A1B1) {}
+  Q u with 51.0(A1B2) {'34.0(A1B1) 98.0(A2B0)': 0, '126.0(A1B0) 36.0(A1B1)': 9}
+the eight draws of core-fair1 come back to 1 %; light Higgs in each: ['14.0(A0B1)', '51.0(A1B2)', '14.0(A0B1)', '51.0(A1B2)', '14.0(A0B1)', '14.0(A0B1)', '14.0(A0B1)', '51.0(A1B2)']
+smallest of the three pair masses, that is the pair which core-fair1 takes as tuned: {'37.0(A1B1)': 0, '51.0(A1B2)': 14, '14.0(A0B1)': 26}
+== light Higgs mostly 37.0(A1B1) | purity 37.0(A1B1) 1.00 [1.00, 1.00] main in 40/40 | partner 103.0(A2B0) 1.00 [1.00, 1.00] main in 40/40 | the number tuned 0.431 to 0.474
+  up: couplings ['0.0018 to 0.013', '8.6e-05 to 0.00065', '2.4e-05 to 0.00013'] | second / third 0.0127 to 0.308, median 0.0621
+     when the light Higgs is one field to 99 %: 40 draws, second / third 0.0127 to 0.308, median 0.0621
+      third family: Q 34.0(A1B1) 1.00 [0.99, 1.00] main in 40/40 | u 98.0(A2B0) 1.00 [1.00, 1.00] main in 40/40
+      second family: Q 41.0(A1B1) 0.99 [0.16, 1.00] main in 38/40 | u 42.0(A1B1) 0.68 [0.03, 0.77] main in 35/40, 36.0(A1B1) 0.32 [0.23, 0.97] main in 5/40
+      first family: Q 126.0(A1B0) 0.99 [0.16, 1.00] main in 38/40 | u 36.0(A1B1) 0.68 [0.03, 0.77] main in 35/40, 42.0(A1B1) 0.32 [0.23, 0.97] main in 5/40
+  down: couplings ['0.067 to 0.08', '0.0044 to 0.023', '0.00028 to 0.004'] | second / third 0.0591 to 0.344, median 0.158
+      third family: Q 126.0(A1B0) 1.00 [0.98, 1.00] main in 40/40 | d 21.0(A0B1) 0.96 [0.85, 0.99] main in 40/40
+      second family: Q 41.0(A1B1) 0.97 [0.08, 1.00] main in 38/40 | d 30.0(A1B1) 0.75 [0.06, 0.99] main in 34/40
+      first family: Q 34.0(A1B1) 0.97 [0.08, 1.00] main in 38/40 | d 127.0(A1B0) 0.32 [0.01, 0.82] main in 18/40, 30.0(A1B1) 0.24 [0.00, 0.93] main in 13/40, 81.0(A3B0) 0.23 [0.03, 0.82] main in 9/40
+  lepton: couplings ['0.066 to 0.57', '0.004 to 0.014', '2.8e-05 to 0.003'] | second / third 0.00698 to 0.192, median 0.0249
+      third family: L 43.0(A1B1) 0.98 [0.28, 1.00] main in 39/40 | e 45.0(A1B1) 0.99 [0.85, 0.99] main in 40/40
+      second family: L 15.0(A0B1) 0.81 [0.03, 0.99] main in 33/40, 39.0(A1B1) 0.17 [0.01, 0.86] main in 7/40 | e 38.0(A1B1) 0.88 [0.47, 0.97] main in 39/40
+      first family: L 39.0(A1B1) 0.74 [0.03, 0.92] main in 33/40, 15.0(A0B1) 0.19 [0.01, 0.97] main in 7/40 | e 99.0(A2B0) 0.93 [0.49, 1.00] main in 40/40
+== light Higgs mostly 51.0(A1B2) | purity 51.0(A1B2) 1.00 [0.91, 1.00] main in 40/40 | partner 53.0(A1B2) 1.00 [0.91, 1.00] main in 40/40 | the number tuned 0.013 to 0.031
+  up: couplings ['0.77 to 1', '0.0088 to 0.14', '0.00012 to 0.011'] | second / third 0.0107 to 0.167, median 0.0138
+     when the light Higgs is one field to 99 %: 38 draws, second / third 0.0107 to 0.0303, median 0.0137
+      third family: Q 34.0(A1B1) 1.00 [1.00, 1.00] main in 40/40 | u 98.0(A2B0) 1.00 [1.00, 1.00] main in 40/40
+      second family: Q 126.0(A1B0) 0.99 [0.00, 1.00] main in 35/40 | u 36.0(A1B1) 1.00 [0.29, 1.00] main in 36/40
+      first family: Q 41.0(A1B1) 0.99 [0.00, 1.00] main in 35/40 | u 42.0(A1B1) 1.00 [0.29, 1.00] main in 36/40
+  down: couplings ['0.06 to 0.21', '0.015 to 0.11', '0.00088 to 0.014'] | second / third 0.0974 to 0.885, median 0.647
+      third family: Q 34.0(A1B1) 1.00 [0.00, 1.00] main in 31/40 | d 30.0(A1B1) 0.99 [0.00, 1.00] main in 31/40
+      second family: Q 126.0(A1B0) 0.85 [0.00, 1.00] main in 30/40 | d 127.0(A1B0) 0.40 [0.00, 0.84] main in 18/40, 81.0(A3B0) 0.25 [0.00, 0.86] main in 13/40
+      first family: Q 41.0(A1B1) 0.95 [0.19, 1.00] main in 39/40 | d 21.0(A0B1) 0.98 [0.58, 1.00] main in 40/40
+  lepton: couplings ['0.074 to 0.24', '0.0086 to 0.059', '0.00012 to 0.035'] | second / third 0.0633 to 0.499, median 0.179
+      third family: L 39.0(A1B1) 0.91 [0.58, 0.95] main in 40/40 | e 38.0(A1B1) 0.49 [0.03, 0.92] main in 21/40, 45.0(A1B1) 0.48 [0.06, 0.94] main in 19/40
+      second family: L 43.0(A1B1) 0.96 [0.24, 1.00] main in 38/40 | e 99.0(A2B0) 0.42 [0.00, 0.91] main in 22/40, 45.0(A1B1) 0.22 [0.01, 0.91] main in 11/40, 38.0(A1B1) 0.17 [0.01, 0.73] main in 7/40
+      first family: L 15.0(A0B1) 1.00 [0.20, 1.00] main in 38/40 | e 99.0(A2B0) 0.54 [0.07, 0.96] main in 24/40, 45.0(A1B1) 0.19 [0.00, 0.70] main in 6/40, 38.0(A1B1) 0.18 [0.00, 0.76] main in 10/40
+== light Higgs mostly 14.0(A0B1) | purity 14.0(A0B1) 1.00 [0.91, 1.00] main in 40/40 | partner 39.1(A1B1) 1.00 [0.91, 1.00] main in 40/40 | the number tuned 0.002 to 0.027
+  up: couplings ['0.45 to 0.5', '0.058 to 0.29', '0.017 to 0.061'] | second / third 0.126 to 0.628, median 0.32
+     when the light Higgs is one field to 99 %: 38 draws, second / third 0.126 to 0.51, median 0.308
+      third family: Q 41.0(A1B1) 0.97 [0.92, 0.99] main in 40/40 | u 42.0(A1B1) 0.73 [0.65, 0.82] main in 40/40, 36.0(A1B1) 0.26 [0.18, 0.35] main in 0/40
+      second family: Q 126.0(A1B0) 1.00 [0.10, 1.00] main in 38/40 | u 98.0(A2B0) 1.00 [0.81, 1.00] main in 40/40
+      first family: Q 34.0(A1B1) 0.97 [0.10, 0.98] main in 38/40 | u 36.0(A1B1) 0.73 [0.54, 0.82] main in 40/40, 42.0(A1B1) 0.26 [0.18, 0.35] main in 0/40
+  down: couplings ['0.12 to 0.34', '0.032 to 0.13', '0.00023 to 0.0051'] | second / third 0.112 to 0.984, median 0.351
+      third family: Q 126.0(A1B0) 1.00 [0.34, 1.00] main in 39/40 | d 30.0(A1B1) 1.00 [0.33, 1.00] main in 39/40
+      second family: Q 34.0(A1B1) 1.00 [0.34, 1.00] main in 39/40 | d 21.0(A0B1) 0.93 [0.32, 0.99] main in 39/40
+      first family: Q 41.0(A1B1) 1.00 [0.99, 1.00] main in 40/40 | d 127.0(A1B0) 0.51 [0.04, 0.84] main in 23/40, 81.0(A3B0) 0.35 [0.10, 0.79] main in 16/40
+  lepton: couplings ['0.086 to 0.37', '0.0051 to 0.09', '0.00035 to 0.034'] | second / third 0.0226 to 0.373, median 0.054
+      third family: L 15.0(A0B1) 1.00 [0.94, 1.00] main in 40/40 | e 38.0(A1B1) 0.92 [0.44, 0.95] main in 39/40
+      second family: L 43.0(A1B1) 0.91 [0.03, 0.99] main in 37/40 | e 99.0(A2B0) 0.55 [0.01, 0.96] main in 24/40, 45.0(A1B1) 0.39 [0.00, 0.98] main in 15/40
+      first family: L 39.0(A1B1) 0.88 [0.03, 0.95] main in 38/40 | e 45.0(A1B1) 0.61 [0.02, 0.99] main in 26/40, 99.0(A2B0) 0.31 [0.00, 0.96] main in 14/40

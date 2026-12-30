@@ -9709,7 +9709,7 @@ Error en 1/α; se admite 0,5.
 - **PRIMER FALLO:** con cinco campos, 22 ecuaciones y tres de un solo término; con seis, 36 y ninguna, sin resolver. Contra los datos: neutrino mayor 4 · 10⁻⁵ eV, segundo up ÷ top 0,016 a 0,032, mezcla 2-1 casi total.
 - Elegido: la cuerda, el conjunto, el mejor de once ceros, un Higgs, m_S y gauginos. Reproducido: nada.
 
-## 535. M62 y M63 (R13340 a R13351)
+## 535. M62 y M63 (R13340 a R13351), CORREGIDO en 549: el punto de M62 cae con siete campos
 
 `core_m62.py`; informe `core-m62.md`.
 
@@ -9717,7 +9717,7 @@ Error en 1/α; se admite 0,5.
 - *Primer fallo:* con seis campos, 129 · 28.1 · 41 · 62 · 102 · 117 y el mismo en 104 · 116 tienen que llevar coeficientes opuestos. Conjetura por una regla de signo vista en 7 de 7 (R13345).
 - **M63:** ocho de doce paridades dejan rango 13 de 14, una fuerza más sobre la materia (exacto). Con las otras cuatro no hay conjunto dentro de los topes (respuesta numérica de un programa entero). En reserva.
 
-## 536. El equilibrio de M1 hasta ocho campos (R13200 a R13207)
+## 536. El equilibrio de M1 hasta ocho campos (R13200 a R13207), completado en 547: cae con diez
 
 `core_m1vac.py`; informe `core-m1vac.md`.
 
@@ -9725,7 +9725,7 @@ Error en 1/α; se admite 0,5.
 - W de ocho campos = (94.1 + κT)(111 · 119 − 112 · 118 + …): lo absorbe 94.1 = 0,005. Ceros en 3 sorteos de 3 con 48 coeficientes calculados y 28 sorteados.
 - Nueve campos: un producto con 10.1 · 80, lo absorbe 79.0. Diez: dos números independientes con cuatro campos girados de orden dos, sin calcular (R13205). F ≈ 10⁻³ a nueve, diez y once campos: no se ve bajar.
 
-## 537. M1: una escala para todo y el tamaño de W (R13280 a R13289)
+## 537. M1: una escala para todo y el tamaño de W (R13280 a R13289), CORREGIDO en 547: el vacío no es exacto
 
 `core_m1scale.py`; informe `core-m1scale.md`. Punto de 37 valores.
 
@@ -9756,7 +9756,7 @@ Error en 1/α; se admite 0,5.
 - α · N ≈ 5,2 g², con N el número de copias. Ningún hecho mirado excluye g grande por dentro.
 - **RESTRINGE R13150.** Abierto: interior sin geometría a cuerda fuerte (R13249).
 
-## 540. El punto de M61 no es un vacío (R13360 a R13366)
+## 540. El punto de M61 no es un vacío (R13360 a R13366), CORREGIDO en 548: el protón sí cabe con 38 valores
 
 `core_m61vac.py`, `core_m61vac_build/`; informe `core-m61vac.md`. Un autor. Repetidos `check` y `forces`, misma salida; la razón, con otro código en el test.
 
@@ -9786,7 +9786,7 @@ Error en 1/α; se admite 0,5.
 - En M1 ese estado está en la red, con energía 2. Solo el color y la débil son mitades comunes: 4/5 de la hipercarga está en planos sin intercambio.
 - La ventana 1,25 a 1,45 de las partículas conocidas excluye 5/3: hace falta materia nueva.
 
-## 543. Segunda vía al 4: átomos ligeros (R13460 a R13470)
+## 543. Segunda vía al 4: átomos ligeros (R13460 a R13470), CORREGIDO en 544: no lo eligen los átomos
 
 `core_light.py` (18 comprobaciones, repetidas); informe `core-light.md`. A mano y con código; casi todo conocido.
 
@@ -9797,9 +9797,74 @@ Error en 1/α; se admite 0,5.
 - La mano no sale: una regla discreta, supersimetría baja o un ajuste también protegen la masa, y la mano la protege en toda D par.
 - *Primer fallo:* sin causa para la escala tan baja a la que se rompen las fuerzas. *Eslabón más flojo:* R13462 con muchas piezas y con fuerzas de espín.
 
+## 544. Átomos ligeros no eligen el 4; el protón, sí (R13520 a R13530, R13540 a R13549)
+
+Informes `core-lowmass.md` y `core-review4.md`; programas repetidos, misma salida. La revisión es del mismo modelo que las cuentas. Corrige 543.
+
+- **Falso:** «débil + átomos ligeros → D = 4» (R13460, refutado). D = 2: con una carga sin masa, √(2a/π) = 0,16 con a = 1/25, y no 0,31; con dos, el par baja a cero con la masa de las piezas. D = 3: el vacío apantalla la fuerza a 3m/N, y con pocas especies hay piones ligeros.
+- **Se mantiene:** en D ≥ 5 no hay átomos ligeros.
+- **Color, un lazo:** ln r* = ln[1 + 2π(4−D)/(b a)]/(4−D). D = 4: 2π/(b a) con b = 7. D > 4: solo existe si a > 2π(D−4)/b, 22 veces 1/25 o más. D = 3: cuerpo de unas 15 a, 0,3 con a = 1/50. *Estimación fuera de D = 4.*
+- **Selector (R13526, R13549):** un cuerpo ligero cuyo peso no viene de sus piezas, con seis quarks. En D = 2 la razón quark/cuerpo sería 5·10⁻⁶ y se observa 4·10⁻³; con 17 quarks en D = 2 o 22 en D = 3 el argumento falla.
+- Impuesto: a débil en la cuerda y las especies. Observado: el protón. *Selección, no explicación.* No salen la masa del electrón ni el valor 1/50 (medido y llevado a 10¹⁸ GeV: 49,7 y 50,2).
+- La frase de la ley (R13000) no cambia.
+
+## 545. Montones de piezas ligeras en D ≥ 5 (R13480 a R13490, R13540 a R13547)
+
+Informes `core-lumps.md` y `core-review4.md`; dos caminos independientes, los dos nuestros.
+
+| D | un signo se excluye, Z = 1 | los dos signos, una clase | los dos, tres familias (42 estados) |
+|---:|---:|---:|---:|
+| 5 | 0,058 | 0,116 | 0,061 |
+| 6 | 0,041 | 0,082 | 0,055 |
+| 7 | 0,028 | 0,057 | 0,042 |
+
+- Si a queda por debajo, H ≥ 0 para todo número de piezas. Con a = 1/25, tres familias entran en D = 5, 6 y 7 solo si las piezas ligeras de los dos signos son fermiones.
+- *Hipótesis:* fuerza eléctrica instantánea, carga repartida en una esfera (un modelo, R13545), especies acotadas. D = 8 a 10: estimación.
+- *Primer fallo:* bosones cargados ligeros de los dos signos. Mínimo cerca de 4·10¹² piezas en D = 5, no 10⁷ (R13487, corregido antes de registrarlo).
+- El magnetismo de piezas rápidas es del mismo orden en a, y sin margen (R13546). La gravedad o un escalar ligero sí pueden sostener cuerpos (R13488).
+
+## 546. Una causa publicada que no pasa a nuestras cuerdas (R13560 a R13569)
+
+`core_cause4.py` (19 comprobaciones, repetidas); informe `core-cause4.md`. El mecanismo de arXiv:2607.28615 pide una intensidad fija. En la cuerda cerrada débil la intensidad común es un campo: su pendiente hacia el acoplo débil es −51, contra +1 a +7 del empuje sobre los tamaños (1/α = 25, b = 18). El cociente 3,5·10⁴ del ejemplo sale de un prefactor puesto a mano, 10⁻¹²; con prefactores de orden uno es 1,9. El freno de la cuarta dirección pide un intervalo. Sin supersimetría, el color pierde contra Casimir por 10³⁶. *Alcance:* solo cuerdas cerradas débiles con la intensidad libre. El 4 sigue siendo una selección.
+
+## 547. M1 con diez campos (R13300 a R13309)
+
+Informe `core-m1ideal.md`. Las integrales no se han repetido; los promedios, sí. Cierra lo que dejaban abierto 536 y 537.
+
+- A = 0,103(6) y la ecuación de 79 pide 0,119(4): bien. **B = −0,221(17)**, o −0,255(76) sin pesos, en 24 tandas; la de 94.1 pide 0.
+- F(60) y F(94.1) no se anulan a la vez con 56, 118, 123 y 131 encendidos. Empujón de unos 10⁻⁴. *Indicio numérico fuerte; no se excluye ayuda de productos más largos.*
+- W no se construye en general con sus propias ecuaciones F: lo cumplen 3 de 17 grupos de cinco campos (R13303).
+- Cae el punto de 37 valores, no la cuerda.
+
+## 548. Una sola vara para el protón (R13420 a R13428)
+
+Informe `core-proton.md`. Acoplos hasta siete valores y masas de d hasta once, gauginos a 3 TeV; techo del Higgs, 1,5·10⁸ GeV. Suelos recalculados desde los datos guardados; las listas de productos, no repetidas.
+
+| | suelo, GeV | |
+|---|---|---|
+| M56 | 4,9 a 6,5·10⁶ | cabe |
+| M61, 38 valores | 1,8 a 4,4·10⁷ | cabe; corrige R13366 |
+| M62, guardado | 2,4·10⁸ a 1,1·10⁹ | se rozan |
+| M1, 37 valores | 1,1 a 4,0·10⁹ | no |
+| M1, P1 y P2 | 1,4 a 2,2·10¹⁰ | no |
+
+Cortar las masas en ocho valores no vale: en M1 deja un d sin masa y el suelo sale treinta veces bajo; en M61 lo subía diez. *Estimación pesimista con coeficientes sorteados.* Ninguna cuerda tiene fuerzas, Higgs y protón en un punto resuelto.
+
+## 549. La prueba de los signos en M62, P1 y P2 (R13440 a R13449)
+
+Informe `core-pairtest.md`; `point`, `swap` y `fall` repetidos, misma salida; las integrales, no.
+
+- **M62, seis campos:** −0,137(3) y +0,131(4), razón −1 al 4 %. Aguanta. **Siete:** las ecuaciones de 0.7, 7, 51, 54 y 73 tienen un solo producto, +0,498, −0,664, −0,795, −0,061 y +0,632. No es un vacío. Harían falta 19 campos más, según un programa entero y solo con los productos listados.
+- **Arreglo:** 23 apagado, 72 y 118 pequeños; 34 campos, equilibrio hasta siete, V < 10⁻⁹⁵, nada sorteado; F(25.1) cierra salvo un producto de nueve campos. Una pareja de dobletes sin masa hasta ocho campos; fuerzas, 0,8 a 2,4; protón, 4 a 6·10⁷ GeV.
+- **M1, P1 y P2:** ceros hasta ocho campos, 28 de 101 coeficientes sorteados, valores movidos de 0,57 a 1,56. B (547) les llega, con un empujón de 200 a 1100 veces menor. Fuerzas y protón no rehechos en los puntos movidos.
+- **Signos:** cambiar parejas ocultas conserva el tamaño; el signo encaja con uno por campo, 20 casos, rango 15, cinco relaciones. *Conjetura.*
+- R13351 retirado. Orden de trabajo, provisional: M1, M56, M62, M61.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** `core-pairtest`: en M62 (seis campos) y en P1 y P2 de M1, para cada ecuación nueva con dos productos, calcular los dos coeficientes y ver si las ecuaciones anteriores permiten la razón −1; después, y no antes, medir fuerzas. `core-proton`: el suelo del protón de M1, M62 y M56 con la misma longitud de productos, y la tabla de Higgs y protón de M56. `core-m1ideal`: ¿es exacto el vacío de M1 (R13289)? **(Ley, revisión externa)** R13462 con espín y muchas piezas: con a = 1/25 en D = 5, ¿se ata un montón neutro de N piezas ligeras para algún N? **(Ley, corta)** ¿Se puede cambiar «a toda masa» (R13403) por una cota finita, calculando la fracción suelta más ligera de las cuerdas guardadas de nivel 1? **(M62, corta)** Si `four.py` de `core_m61vac_build` calcula el producto de seis campos con cuatro girados que le falta. **(M61, libre)** Los otros conjuntos de campos, con la prueba de signos primero. **(Clase de M1, solo si se quiere defender)** Una muestra del caso 17 sin mirar las parejas (R13388).
+**Lo primero (en marcha, sin conclusiones).** `core-m1ten`: en M1, partiendo de P1 y P2, apagar uno de los diez campos de B y pasar antes el recuento de `core_pairtest.py fall` a cada conjunto; después, y no antes, fuerzas y protón. En marcha también `core-generic`, `core-held` y `core-review5`. **(Ley, revisión externa)** R13549 y R13526 por otro modelo: ¿qué queda si no se fija en seis el número de quarks? **(Ley, corta)** El magnetismo de las piezas rápidas en D = 5 (R13546), con su propia energía de campo. **(M1, corta)** Fuerzas y protón en P1 y P2 movidos a ocho campos. **(M62, solo si M1 cae)** Los arreglos sin 38, sin 52.1 o sin 112, que conservan el 23. **(M56, corta)** Las dos pruebas de ceros que no coinciden en sus Q Q Q L de seis valores (R13427). **(Segunda frase, corta)** ¿Se puede cambiar «a toda masa» (R13403) por una cota finita?
+
+Anteriores (30 de diciembre, decimoséptima entrada): **Lo primero (en marcha, sin conclusiones).** `core-pairtest`: en M62 (seis campos) y en P1 y P2 de M1, para cada ecuación nueva con dos productos, calcular los dos coeficientes y ver si las ecuaciones anteriores permiten la razón −1; después, y no antes, medir fuerzas. `core-proton`: el suelo del protón de M1, M62 y M56 con la misma longitud de productos, y la tabla de Higgs y protón de M56. `core-m1ideal`: ¿es exacto el vacío de M1 (R13289)? **(Ley, revisión externa)** R13462 con espín y muchas piezas: con a = 1/25 en D = 5, ¿se ata un montón neutro de N piezas ligeras para algún N? **(Ley, corta)** ¿Se puede cambiar «a toda masa» (R13403) por una cota finita, calculando la fracción suelta más ligera de las cuerdas guardadas de nivel 1? **(M62, corta)** Si `four.py` de `core_m61vac_build` calcula el producto de seis campos con cuatro girados que le falta. **(M61, libre)** Los otros conjuntos de campos, con la prueba de signos primero. **(Clase de M1, solo si se quiere defender)** Una muestra del caso 17 sin mirar las parejas (R13388).
 
 Anteriores (30 de diciembre, decimosexta entrada): **Lo primero (en marcha, sin conclusiones).** `core-m61vac`: resolver el punto guardado de M61 con las 36 ecuaciones de cinco y seis campos. Si aguanta y los octetos no se mueven más de un factor 3, M61 pasa a cuerda de referencia; si no, los otros conjuntos de la paridad 4. `core-m1ideal`: ¿es G una mezcla de las ecuaciones antiguas de M1 a todo orden (R13289)? Entonces el vacío es exacto. `core-swap`, cerrado, por integrar (R13380 a R13389): el intercambio de dos copias es una razón parcial, no la causa. **(Ley)** Al menos dos plazas vuelven a ella. **(M62, corta)** El cociente de los dos coeficientes de seis campos de la sección 535, comparando integrandos. **(M1, corta)** P2 con 124.0 a ocho campos, y el suelo del protón de M1 con productos de cinco valores o más, como en M61. **(M56, corta)** Su tabla de Higgs y protón, el fallo de las fuerzas sin los dos productos nulos (R12844) y los medios pasos de su torre (R12607, R12608).
 

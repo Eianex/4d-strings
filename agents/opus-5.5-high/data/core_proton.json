@@ -1,0 +1,8373 @@
+{
+"M56, 28 values": {
+"draws": [
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0581,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0581,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0553,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0553,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0808,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0808,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0904,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0904,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0889,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0889,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0662,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0662,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0526,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0526,
+"uude": 0.0
+}
+},
+{
+"3": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"4": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"5": {
+"QQQL": 0.0,
+"uude": 0.0
+},
+"6": {
+"QQQL": 0.0788,
+"uude": 0.0
+},
+"7": {
+"QQQL": 0.0788,
+"uude": 0.0
+}
+}
+],
+"products by number of values": {
+"QQQL": {
+"6": 14
+},
+"uude": {},
+"fast u d d": {},
+"fast Q L d": {}
+}
+},
+"M61, 38 values": {
+"draws": [
+{
+"d pairs, GeV": [
+3.2e+17,
+2.3e+17,
+1.8e+17,
+9.3e+16,
+1.1e+16,
+830000000000000.0,
+210000000000000.0,
+28000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 5.53e-16,
+"uude direct": 0.0,
+"QQQL exchange": 0.113,
+"QQQL direct": 0.00793,
+"uude": 5.53e-16,
+"QQQL": 0.113
+},
+"4": {
+"uude exchange": 5.53e-16,
+"uude direct": 0.0237,
+"QQQL exchange": 0.113,
+"QQQL direct": 0.00793,
+"uude": 0.0237,
+"QQQL": 0.113
+},
+"5": {
+"uude exchange": 0.422,
+"uude direct": 0.0237,
+"QQQL exchange": 0.114,
+"QQQL direct": 0.00793,
+"uude": 0.422,
+"QQQL": 0.114
+},
+"6": {
+"uude exchange": 0.454,
+"uude direct": 0.0517,
+"QQQL exchange": 1.46,
+"QQQL direct": 0.00883,
+"uude": 0.447,
+"QQQL": 1.46
+},
+"7": {
+"uude exchange": 1.29,
+"uude direct": 0.0542,
+"QQQL exchange": 3.34,
+"QQQL direct": 0.00883,
+"uude": 1.29,
+"QQQL": 3.34
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.1e+17,
+1.7e+17,
+9.1e+16,
+1.1e+16,
+750000000000000.0,
+210000000000000.0,
+51000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 1.1e-15,
+"uude direct": 0.0,
+"QQQL exchange": 0.0905,
+"QQQL direct": 0.00704,
+"uude": 1.1e-15,
+"QQQL": 0.0905
+},
+"4": {
+"uude exchange": 1.1e-15,
+"uude direct": 0.026,
+"QQQL exchange": 0.177,
+"QQQL direct": 0.00704,
+"uude": 0.026,
+"QQQL": 0.177
+},
+"5": {
+"uude exchange": 0.164,
+"uude direct": 0.026,
+"QQQL exchange": 0.15,
+"QQQL direct": 0.00704,
+"uude": 0.164,
+"QQQL": 0.15
+},
+"6": {
+"uude exchange": 0.177,
+"uude direct": 0.0678,
+"QQQL exchange": 1.51,
+"QQQL direct": 0.00661,
+"uude": 0.174,
+"QQQL": 1.51
+},
+"7": {
+"uude exchange": 0.336,
+"uude direct": 0.0643,
+"QQQL exchange": 3.84,
+"QQQL direct": 0.00661,
+"uude": 0.336,
+"QQQL": 3.84
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.3e+17,
+1.8e+17,
+9e+16,
+1.1e+16,
+770000000000000.0,
+230000000000000.0,
+38000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 1.86e-15,
+"uude direct": 0.0,
+"QQQL exchange": 0.0949,
+"QQQL direct": 0.00534,
+"uude": 1.86e-15,
+"QQQL": 0.0949
+},
+"4": {
+"uude exchange": 1.86e-15,
+"uude direct": 0.0319,
+"QQQL exchange": 0.114,
+"QQQL direct": 0.00534,
+"uude": 0.0319,
+"QQQL": 0.114
+},
+"5": {
+"uude exchange": 0.171,
+"uude direct": 0.0319,
+"QQQL exchange": 0.152,
+"QQQL direct": 0.00534,
+"uude": 0.171,
+"QQQL": 0.152
+},
+"6": {
+"uude exchange": 0.182,
+"uude direct": 0.0537,
+"QQQL exchange": 1.11,
+"QQQL direct": 0.00547,
+"uude": 0.194,
+"QQQL": 1.11
+},
+"7": {
+"uude exchange": 0.438,
+"uude direct": 0.0576,
+"QQQL exchange": 0.702,
+"QQQL direct": 0.00547,
+"uude": 0.438,
+"QQQL": 0.702
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2.1e+17,
+1.7e+17,
+9.5e+16,
+9300000000000000.0,
+590000000000000.0,
+160000000000000.0,
+24000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 1.23e-16,
+"uude direct": 0.0,
+"QQQL exchange": 0.0269,
+"QQQL direct": 0.000536,
+"uude": 1.23e-16,
+"QQQL": 0.0269
+},
+"4": {
+"uude exchange": 1.23e-16,
+"uude direct": 0.0291,
+"QQQL exchange": 0.216,
+"QQQL direct": 0.000536,
+"uude": 0.0291,
+"QQQL": 0.216
+},
+"5": {
+"uude exchange": 0.595,
+"uude direct": 0.0291,
+"QQQL exchange": 0.247,
+"QQQL direct": 0.000536,
+"uude": 0.595,
+"QQQL": 0.247
+},
+"6": {
+"uude exchange": 0.601,
+"uude direct": 0.0754,
+"QQQL exchange": 1.69,
+"QQQL direct": 0.000527,
+"uude": 0.6,
+"QQQL": 1.69
+},
+"7": {
+"uude exchange": 1.47,
+"uude direct": 0.089,
+"QQQL exchange": 4.14,
+"QQQL direct": 0.000527,
+"uude": 1.47,
+"QQQL": 4.14
+}
+},
+{
+"d pairs, GeV": [
+2.9e+17,
+2.1e+17,
+1.7e+17,
+9e+16,
+1e+16,
+860000000000000.0,
+240000000000000.0,
+38000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 3.39e-16,
+"uude direct": 0.0,
+"QQQL exchange": 0.013,
+"QQQL direct": 0.000108,
+"uude": 3.39e-16,
+"QQQL": 0.013
+},
+"4": {
+"uude exchange": 3.39e-16,
+"uude direct": 0.0181,
+"QQQL exchange": 0.203,
+"QQQL direct": 0.000108,
+"uude": 0.0181,
+"QQQL": 0.203
+},
+"5": {
+"uude exchange": 0.204,
+"uude direct": 0.0181,
+"QQQL exchange": 0.214,
+"QQQL direct": 0.000108,
+"uude": 0.204,
+"QQQL": 0.214
+},
+"6": {
+"uude exchange": 0.22,
+"uude direct": 0.116,
+"QQQL exchange": 0.745,
+"QQQL direct": 0.000103,
+"uude": 0.22,
+"QQQL": 0.745
+},
+"7": {
+"uude exchange": 0.404,
+"uude direct": 0.0987,
+"QQQL exchange": 0.787,
+"QQQL direct": 0.000103,
+"uude": 0.404,
+"QQQL": 0.787
+}
+},
+{
+"d pairs, GeV": [
+3.1e+17,
+2e+17,
+1.6e+17,
+9.3e+16,
+1e+16,
+800000000000000.0,
+310000000000000.0,
+53000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 7.35e-16,
+"uude direct": 0.0,
+"QQQL exchange": 0.0663,
+"QQQL direct": 0.00303,
+"uude": 7.35e-16,
+"QQQL": 0.0663
+},
+"4": {
+"uude exchange": 7.35e-16,
+"uude direct": 0.0221,
+"QQQL exchange": 0.166,
+"QQQL direct": 0.00303,
+"uude": 0.0221,
+"QQQL": 0.166
+},
+"5": {
+"uude exchange": 0.363,
+"uude direct": 0.0221,
+"QQQL exchange": 0.196,
+"QQQL direct": 0.00303,
+"uude": 0.363,
+"QQQL": 0.196
+},
+"6": {
+"uude exchange": 0.345,
+"uude direct": 0.0886,
+"QQQL exchange": 0.938,
+"QQQL direct": 0.00328,
+"uude": 0.344,
+"QQQL": 0.938
+},
+"7": {
+"uude exchange": 0.453,
+"uude direct": 0.0965,
+"QQQL exchange": 2.05,
+"QQQL direct": 0.00328,
+"uude": 0.453,
+"QQQL": 2.05
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2e+17,
+1.6e+17,
+9.1e+16,
+1.3e+16,
+620000000000000.0,
+300000000000000.0,
+17000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 8.7e-17,
+"uude direct": 0.0,
+"QQQL exchange": 0.203,
+"QQQL direct": 0.0252,
+"uude": 8.7e-17,
+"QQQL": 0.203
+},
+"4": {
+"uude exchange": 8.7e-17,
+"uude direct": 0.0275,
+"QQQL exchange": 0.203,
+"QQQL direct": 0.0252,
+"uude": 0.0275,
+"QQQL": 0.203
+},
+"5": {
+"uude exchange": 0.948,
+"uude direct": 0.0275,
+"QQQL exchange": 0.204,
+"QQQL direct": 0.0252,
+"uude": 0.948,
+"QQQL": 0.204
+},
+"6": {
+"uude exchange": 0.924,
+"uude direct": 0.0275,
+"QQQL exchange": 1.28,
+"QQQL direct": 0.0251,
+"uude": 0.922,
+"QQQL": 1.28
+},
+"7": {
+"uude exchange": 2.44,
+"uude direct": 0.0274,
+"QQQL exchange": 2.98,
+"QQQL direct": 0.0251,
+"uude": 2.44,
+"QQQL": 2.98
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.4e+17,
+1.9e+17,
+9e+16,
+1e+16,
+570000000000000.0,
+290000000000000.0,
+37000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 6.99e-17,
+"uude direct": 0.0,
+"QQQL exchange": 0.0479,
+"QQQL direct": 0.00157,
+"uude": 6.99e-17,
+"QQQL": 0.0479
+},
+"4": {
+"uude exchange": 6.99e-17,
+"uude direct": 0.015,
+"QQQL exchange": 0.331,
+"QQQL direct": 0.00157,
+"uude": 0.015,
+"QQQL": 0.331
+},
+"5": {
+"uude exchange": 0.644,
+"uude direct": 0.015,
+"QQQL exchange": 0.323,
+"QQQL direct": 0.00157,
+"uude": 0.644,
+"QQQL": 0.323
+},
+"6": {
+"uude exchange": 0.73,
+"uude direct": 0.0401,
+"QQQL exchange": 0.604,
+"QQQL direct": 0.00151,
+"uude": 0.721,
+"QQQL": 0.604
+},
+"7": {
+"uude exchange": 1.41,
+"uude direct": 0.0468,
+"QQQL exchange": 1.83,
+"QQQL direct": 0.00151,
+"uude": 1.41,
+"QQQL": 1.83
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M62, point 0": {
+"draws": [
+{
+"d pairs, GeV": [
+1.3e+17,
+7.2e+16,
+6.4e+16,
+5.3e+16,
+1.7e+16,
+1.6e+16,
+6400000000000000.0,
+370000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 463.0,
+"QQQL direct": 0.108,
+"uude": 0.0,
+"QQQL": 463.0
+},
+"4": {
+"uude exchange": 57.4,
+"uude direct": 0.0,
+"QQQL exchange": 463.0,
+"QQQL direct": 0.115,
+"uude": 57.4,
+"QQQL": 463.0
+},
+"5": {
+"uude exchange": 57.3,
+"uude direct": 0.0,
+"QQQL exchange": 507.0,
+"QQQL direct": 0.115,
+"uude": 57.3,
+"QQQL": 507.0
+},
+"6": {
+"uude exchange": 57.8,
+"uude direct": 0.0638,
+"QQQL exchange": 507.0,
+"QQQL direct": 0.115,
+"uude": 57.8,
+"QQQL": 507.0
+},
+"7": {
+"uude exchange": 57.9,
+"uude direct": 0.0703,
+"QQQL exchange": 511.0,
+"QQQL direct": 0.12,
+"uude": 57.9,
+"QQQL": 511.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.4e+16,
+6e+16,
+5.5e+16,
+5e+16,
+1.7e+16,
+1.4e+16,
+290000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 55.4,
+"QQQL direct": 0.0424,
+"uude": 0.0,
+"QQQL": 55.4
+},
+"4": {
+"uude exchange": 246.0,
+"uude direct": 0.0,
+"QQQL exchange": 55.4,
+"QQQL direct": 0.0475,
+"uude": 246.0,
+"QQQL": 55.4
+},
+"5": {
+"uude exchange": 246.0,
+"uude direct": 0.0,
+"QQQL exchange": 84.9,
+"QQQL direct": 0.0475,
+"uude": 246.0,
+"QQQL": 84.9
+},
+"6": {
+"uude exchange": 239.0,
+"uude direct": 0.0679,
+"QQQL exchange": 84.5,
+"QQQL direct": 0.0597,
+"uude": 239.0,
+"QQQL": 84.5
+},
+"7": {
+"uude exchange": 239.0,
+"uude direct": 0.0683,
+"QQQL exchange": 88.8,
+"QQQL direct": 0.0644,
+"uude": 239.0,
+"QQQL": 88.8
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.6e+16,
+6.3e+16,
+5.7e+16,
+5.2e+16,
+1.7e+16,
+1.2e+16,
+140000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 1560.0,
+"QQQL direct": 0.283,
+"uude": 0.0,
+"QQQL": 1560.0
+},
+"4": {
+"uude exchange": 172.0,
+"uude direct": 0.0,
+"QQQL exchange": 1550.0,
+"QQQL direct": 0.275,
+"uude": 172.0,
+"QQQL": 1550.0
+},
+"5": {
+"uude exchange": 172.0,
+"uude direct": 0.0,
+"QQQL exchange": 1550.0,
+"QQQL direct": 0.275,
+"uude": 172.0,
+"QQQL": 1550.0
+},
+"6": {
+"uude exchange": 196.0,
+"uude direct": 0.108,
+"QQQL exchange": 1570.0,
+"QQQL direct": 0.267,
+"uude": 196.0,
+"QQQL": 1570.0
+},
+"7": {
+"uude exchange": 196.0,
+"uude direct": 0.109,
+"QQQL exchange": 1560.0,
+"QQQL direct": 0.269,
+"uude": 196.0,
+"QQQL": 1560.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.9e+16,
+6.2e+16,
+5.4e+16,
+5.3e+16,
+1.7e+16,
+1.1e+16,
+160000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 2420.0,
+"QQQL direct": 0.0617,
+"uude": 0.0,
+"QQQL": 2420.0
+},
+"4": {
+"uude exchange": 109.0,
+"uude direct": 0.0,
+"QQQL exchange": 2420.0,
+"QQQL direct": 0.0588,
+"uude": 109.0,
+"QQQL": 2420.0
+},
+"5": {
+"uude exchange": 108.0,
+"uude direct": 0.0,
+"QQQL exchange": 2390.0,
+"QQQL direct": 0.0588,
+"uude": 108.0,
+"QQQL": 2390.0
+},
+"6": {
+"uude exchange": 105.0,
+"uude direct": 0.18,
+"QQQL exchange": 2470.0,
+"QQQL direct": 0.0558,
+"uude": 105.0,
+"QQQL": 2470.0
+},
+"7": {
+"uude exchange": 105.0,
+"uude direct": 0.18,
+"QQQL exchange": 2480.0,
+"QQQL direct": 0.0609,
+"uude": 105.0,
+"QQQL": 2480.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.6e+16,
+6.4e+16,
+5.5e+16,
+3.3e+16,
+1.7e+16,
+9800000000000000.0,
+460000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 187.0,
+"QQQL direct": 0.0806,
+"uude": 0.0,
+"QQQL": 187.0
+},
+"4": {
+"uude exchange": 113.0,
+"uude direct": 0.0,
+"QQQL exchange": 187.0,
+"QQQL direct": 0.0841,
+"uude": 113.0,
+"QQQL": 187.0
+},
+"5": {
+"uude exchange": 113.0,
+"uude direct": 0.0,
+"QQQL exchange": 192.0,
+"QQQL direct": 0.0841,
+"uude": 113.0,
+"QQQL": 192.0
+},
+"6": {
+"uude exchange": 115.0,
+"uude direct": 0.061,
+"QQQL exchange": 196.0,
+"QQQL direct": 0.0556,
+"uude": 115.0,
+"QQQL": 196.0
+},
+"7": {
+"uude exchange": 115.0,
+"uude direct": 0.0611,
+"QQQL exchange": 199.0,
+"QQQL direct": 0.0577,
+"uude": 115.0,
+"QQQL": 199.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.5e+16,
+6.2e+16,
+5.3e+16,
+4.1e+16,
+1.7e+16,
+6100000000000000.0,
+370000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 452.0,
+"QQQL direct": 0.0325,
+"uude": 0.0,
+"QQQL": 452.0
+},
+"4": {
+"uude exchange": 84.7,
+"uude direct": 0.0,
+"QQQL exchange": 452.0,
+"QQQL direct": 0.0321,
+"uude": 84.7,
+"QQQL": 452.0
+},
+"5": {
+"uude exchange": 84.6,
+"uude direct": 0.0,
+"QQQL exchange": 497.0,
+"QQQL direct": 0.0321,
+"uude": 84.6,
+"QQQL": 497.0
+},
+"6": {
+"uude exchange": 89.5,
+"uude direct": 0.0616,
+"QQQL exchange": 488.0,
+"QQQL direct": 0.0391,
+"uude": 89.5,
+"QQQL": 488.0
+},
+"7": {
+"uude exchange": 89.6,
+"uude direct": 0.0611,
+"QQQL exchange": 491.0,
+"QQQL direct": 0.0405,
+"uude": 89.6,
+"QQQL": 491.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.2e+16,
+6.2e+16,
+5.2e+16,
+1.7e+16,
+6300000000000000.0,
+4600000000000000.0,
+750000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 703.0,
+"QQQL direct": 0.225,
+"uude": 0.0,
+"QQQL": 703.0
+},
+"4": {
+"uude exchange": 15.7,
+"uude direct": 0.0,
+"QQQL exchange": 704.0,
+"QQQL direct": 0.232,
+"uude": 15.7,
+"QQQL": 704.0
+},
+"5": {
+"uude exchange": 15.7,
+"uude direct": 0.0,
+"QQQL exchange": 702.0,
+"QQQL direct": 0.232,
+"uude": 15.7,
+"QQQL": 702.0
+},
+"6": {
+"uude exchange": 18.1,
+"uude direct": 0.0637,
+"QQQL exchange": 702.0,
+"QQQL direct": 0.241,
+"uude": 18.1,
+"QQQL": 702.0
+},
+"7": {
+"uude exchange": 18.2,
+"uude direct": 0.0651,
+"QQQL exchange": 701.0,
+"QQQL direct": 0.242,
+"uude": 18.1,
+"QQQL": 701.0
+}
+},
+{
+"d pairs, GeV": [
+1.3e+17,
+7.7e+16,
+6.3e+16,
+5e+16,
+3.1e+16,
+1.6e+16,
+1.2e+16,
+170000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 490.0,
+"QQQL direct": 0.0383,
+"uude": 0.0,
+"QQQL": 490.0
+},
+"4": {
+"uude exchange": 150.0,
+"uude direct": 0.0,
+"QQQL exchange": 491.0,
+"QQQL direct": 0.0407,
+"uude": 150.0,
+"QQQL": 491.0
+},
+"5": {
+"uude exchange": 150.0,
+"uude direct": 0.0,
+"QQQL exchange": 584.0,
+"QQQL direct": 0.0407,
+"uude": 150.0,
+"QQQL": 584.0
+},
+"6": {
+"uude exchange": 161.0,
+"uude direct": 0.057,
+"QQQL exchange": 568.0,
+"QQQL direct": 0.0374,
+"uude": 161.0,
+"QQQL": 568.0
+},
+"7": {
+"uude exchange": 161.0,
+"uude direct": 0.0608,
+"QQQL exchange": 570.0,
+"QQQL direct": 0.0381,
+"uude": 161.0,
+"QQQL": 570.0
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M62, point 1": {
+"draws": [
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+5.8e+16,
+2.8e+16,
+1.7e+16,
+9500000000000000.0,
+520000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 344.0,
+"QQQL direct": 0.256,
+"uude": 0.0,
+"QQQL": 344.0
+},
+"4": {
+"uude exchange": 23.0,
+"uude direct": 0.0,
+"QQQL exchange": 343.0,
+"QQQL direct": 0.308,
+"uude": 23.0,
+"QQQL": 343.0
+},
+"5": {
+"uude exchange": 27.1,
+"uude direct": 0.0,
+"QQQL exchange": 340.0,
+"QQQL direct": 0.308,
+"uude": 27.1,
+"QQQL": 340.0
+},
+"6": {
+"uude exchange": 30.9,
+"uude direct": 0.0576,
+"QQQL exchange": 335.0,
+"QQQL direct": 0.301,
+"uude": 30.9,
+"QQQL": 335.0
+},
+"7": {
+"uude exchange": 30.6,
+"uude direct": 0.0565,
+"QQQL exchange": 341.0,
+"QQQL direct": 0.302,
+"uude": 30.6,
+"QQQL": 341.0
+}
+},
+{
+"d pairs, GeV": [
+1.7e+17,
+1.5e+17,
+1.3e+17,
+7.2e+16,
+5.5e+16,
+2.2e+16,
+8900000000000000.0,
+410000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 118.0,
+"QQQL direct": 0.0847,
+"uude": 0.0,
+"QQQL": 118.0
+},
+"4": {
+"uude exchange": 18.5,
+"uude direct": 0.0,
+"QQQL exchange": 121.0,
+"QQQL direct": 0.0847,
+"uude": 18.5,
+"QQQL": 121.0
+},
+"5": {
+"uude exchange": 28.1,
+"uude direct": 0.0,
+"QQQL exchange": 118.0,
+"QQQL direct": 0.0912,
+"uude": 28.1,
+"QQQL": 118.0
+},
+"6": {
+"uude exchange": 28.6,
+"uude direct": 0.0741,
+"QQQL exchange": 115.0,
+"QQQL direct": 0.0916,
+"uude": 28.6,
+"QQQL": 115.0
+},
+"7": {
+"uude exchange": 29.1,
+"uude direct": 0.07,
+"QQQL exchange": 121.0,
+"QQQL direct": 0.0818,
+"uude": 29.1,
+"QQQL": 121.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+6e+16,
+4.6e+16,
+2.1e+16,
+1.1e+16,
+620000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 424.0,
+"QQQL direct": 0.453,
+"uude": 0.0,
+"QQQL": 424.0
+},
+"4": {
+"uude exchange": 9.5,
+"uude direct": 0.0,
+"QQQL exchange": 423.0,
+"QQQL direct": 0.441,
+"uude": 9.5,
+"QQQL": 423.0
+},
+"5": {
+"uude exchange": 17.0,
+"uude direct": 0.0,
+"QQQL exchange": 428.0,
+"QQQL direct": 0.441,
+"uude": 17.0,
+"QQQL": 428.0
+},
+"6": {
+"uude exchange": 14.3,
+"uude direct": 0.0472,
+"QQQL exchange": 429.0,
+"QQQL direct": 0.443,
+"uude": 14.3,
+"QQQL": 428.0
+},
+"7": {
+"uude exchange": 13.4,
+"uude direct": 0.0519,
+"QQQL exchange": 432.0,
+"QQQL direct": 0.455,
+"uude": 13.4,
+"QQQL": 432.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+7.3e+16,
+5.1e+16,
+2.9e+16,
+1.9e+16,
+700000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 601.0,
+"QQQL direct": 0.154,
+"uude": 0.0,
+"QQQL": 601.0
+},
+"4": {
+"uude exchange": 5.7,
+"uude direct": 0.0,
+"QQQL exchange": 601.0,
+"QQQL direct": 0.149,
+"uude": 5.7,
+"QQQL": 601.0
+},
+"5": {
+"uude exchange": 18.4,
+"uude direct": 0.0,
+"QQQL exchange": 599.0,
+"QQQL direct": 0.149,
+"uude": 18.4,
+"QQQL": 599.0
+},
+"6": {
+"uude exchange": 15.7,
+"uude direct": 0.0545,
+"QQQL exchange": 600.0,
+"QQQL direct": 0.149,
+"uude": 15.7,
+"QQQL": 600.0
+},
+"7": {
+"uude exchange": 15.0,
+"uude direct": 0.0538,
+"QQQL exchange": 608.0,
+"QQQL direct": 0.159,
+"uude": 15.0,
+"QQQL": 608.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+5.4e+16,
+3.7e+16,
+2.3e+16,
+1.7e+16,
+700000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 238.0,
+"QQQL direct": 0.28,
+"uude": 0.0,
+"QQQL": 238.0
+},
+"4": {
+"uude exchange": 23.3,
+"uude direct": 0.0,
+"QQQL exchange": 238.0,
+"QQQL direct": 0.339,
+"uude": 23.3,
+"QQQL": 238.0
+},
+"5": {
+"uude exchange": 23.3,
+"uude direct": 0.0,
+"QQQL exchange": 228.0,
+"QQQL direct": 0.339,
+"uude": 23.3,
+"QQQL": 228.0
+},
+"6": {
+"uude exchange": 22.2,
+"uude direct": 0.0719,
+"QQQL exchange": 237.0,
+"QQQL direct": 0.333,
+"uude": 22.2,
+"QQQL": 237.0
+},
+"7": {
+"uude exchange": 22.2,
+"uude direct": 0.0729,
+"QQQL exchange": 238.0,
+"QQQL direct": 0.33,
+"uude": 22.2,
+"QQQL": 238.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+5.8e+16,
+4.2e+16,
+1.3e+16,
+1.1e+16,
+220000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 1240.0,
+"QQQL direct": 0.0807,
+"uude": 0.0,
+"QQQL": 1240.0
+},
+"4": {
+"uude exchange": 30.4,
+"uude direct": 0.0,
+"QQQL exchange": 1240.0,
+"QQQL direct": 0.0807,
+"uude": 30.4,
+"QQQL": 1240.0
+},
+"5": {
+"uude exchange": 39.5,
+"uude direct": 0.0,
+"QQQL exchange": 1270.0,
+"QQQL direct": 0.0785,
+"uude": 39.5,
+"QQQL": 1270.0
+},
+"6": {
+"uude exchange": 37.1,
+"uude direct": 0.0316,
+"QQQL exchange": 1260.0,
+"QQQL direct": 0.0794,
+"uude": 37.1,
+"QQQL": 1260.0
+},
+"7": {
+"uude exchange": 36.7,
+"uude direct": 0.0306,
+"QQQL exchange": 1270.0,
+"QQQL direct": 0.0797,
+"uude": 36.7,
+"QQQL": 1270.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+6.2e+16,
+1.5e+16,
+9100000000000000.0,
+2900000000000000.0,
+1300000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 468.0,
+"QQQL direct": 0.508,
+"uude": 0.0,
+"QQQL": 468.0
+},
+"4": {
+"uude exchange": 4.88,
+"uude direct": 0.0,
+"QQQL exchange": 468.0,
+"QQQL direct": 0.541,
+"uude": 4.88,
+"QQQL": 468.0
+},
+"5": {
+"uude exchange": 4.98,
+"uude direct": 0.0,
+"QQQL exchange": 469.0,
+"QQQL direct": 0.541,
+"uude": 4.98,
+"QQQL": 469.0
+},
+"6": {
+"uude exchange": 5.6,
+"uude direct": 0.0341,
+"QQQL exchange": 466.0,
+"QQQL direct": 0.535,
+"uude": 5.6,
+"QQQL": 466.0
+},
+"7": {
+"uude exchange": 5.48,
+"uude direct": 0.0438,
+"QQQL exchange": 466.0,
+"QQQL direct": 0.535,
+"uude": 5.49,
+"QQQL": 466.0
+}
+},
+{
+"d pairs, GeV": [
+1.8e+17,
+1.5e+17,
+1.3e+17,
+6e+16,
+2.9e+16,
+2.4e+16,
+1.6e+16,
+520000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 407.0,
+"QQQL direct": 0.0699,
+"uude": 0.0,
+"QQQL": 407.0
+},
+"4": {
+"uude exchange": 11.7,
+"uude direct": 0.0,
+"QQQL exchange": 407.0,
+"QQQL direct": 0.0736,
+"uude": 11.7,
+"QQQL": 407.0
+},
+"5": {
+"uude exchange": 21.6,
+"uude direct": 0.0,
+"QQQL exchange": 423.0,
+"QQQL direct": 0.0736,
+"uude": 21.6,
+"QQQL": 423.0
+},
+"6": {
+"uude exchange": 18.9,
+"uude direct": 0.0289,
+"QQQL exchange": 421.0,
+"QQQL direct": 0.0843,
+"uude": 18.9,
+"QQQL": 421.0
+},
+"7": {
+"uude exchange": 17.1,
+"uude direct": 0.0333,
+"QQQL exchange": 423.0,
+"QQQL direct": 0.0894,
+"uude": 17.1,
+"QQQL": 423.0
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M62, point 2": {
+"draws": [
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.8e+16,
+9.5e+16,
+7900000000000000.0,
+4700000000000000.0,
+860000000000000.0,
+60000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 6770.0,
+"QQQL direct": 0.171,
+"uude": 0.0,
+"QQQL": 6770.0
+},
+"4": {
+"uude exchange": 111.0,
+"uude direct": 0.0,
+"QQQL exchange": 6770.0,
+"QQQL direct": 0.171,
+"uude": 111.0,
+"QQQL": 6770.0
+},
+"5": {
+"uude exchange": 111.0,
+"uude direct": 0.0,
+"QQQL exchange": 6760.0,
+"QQQL direct": 0.171,
+"uude": 111.0,
+"QQQL": 6760.0
+},
+"6": {
+"uude exchange": 111.0,
+"uude direct": 0.0558,
+"QQQL exchange": 6760.0,
+"QQQL direct": 0.171,
+"uude": 111.0,
+"QQQL": 6760.0
+},
+"7": {
+"uude exchange": 112.0,
+"uude direct": 0.0621,
+"QQQL exchange": 6760.0,
+"QQQL direct": 0.173,
+"uude": 112.0,
+"QQQL": 6760.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+1e+17,
+9.7e+16,
+4e+16,
+9100000000000000.0,
+950000000000000.0,
+13000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 28500.0,
+"QQQL direct": 0.0823,
+"uude": 0.0,
+"QQQL": 28500.0
+},
+"4": {
+"uude exchange": 669.0,
+"uude direct": 0.0,
+"QQQL exchange": 28500.0,
+"QQQL direct": 0.0819,
+"uude": 669.0,
+"QQQL": 28500.0
+},
+"5": {
+"uude exchange": 669.0,
+"uude direct": 0.0,
+"QQQL exchange": 28500.0,
+"QQQL direct": 0.0819,
+"uude": 669.0,
+"QQQL": 28500.0
+},
+"6": {
+"uude exchange": 669.0,
+"uude direct": 0.032,
+"QQQL exchange": 28500.0,
+"QQQL direct": 0.0823,
+"uude": 669.0,
+"QQQL": 28500.0
+},
+"7": {
+"uude exchange": 669.0,
+"uude direct": 0.0312,
+"QQQL exchange": 28300.0,
+"QQQL direct": 0.0866,
+"uude": 669.0,
+"QQQL": 28300.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.7e+16,
+9.6e+16,
+1.7e+16,
+8100000000000000.0,
+1000000000000000.0,
+70000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 6880.0,
+"QQQL direct": 0.234,
+"uude": 0.0,
+"QQQL": 6880.0
+},
+"4": {
+"uude exchange": 39.4,
+"uude direct": 0.0,
+"QQQL exchange": 6880.0,
+"QQQL direct": 0.234,
+"uude": 39.4,
+"QQQL": 6880.0
+},
+"5": {
+"uude exchange": 39.2,
+"uude direct": 0.0,
+"QQQL exchange": 6880.0,
+"QQQL direct": 0.234,
+"uude": 39.2,
+"QQQL": 6880.0
+},
+"6": {
+"uude exchange": 41.6,
+"uude direct": 0.0593,
+"QQQL exchange": 6880.0,
+"QQQL direct": 0.234,
+"uude": 41.6,
+"QQQL": 6880.0
+},
+"7": {
+"uude exchange": 56.2,
+"uude direct": 0.0594,
+"QQQL exchange": 6880.0,
+"QQQL direct": 0.235,
+"uude": 56.2,
+"QQQL": 6880.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+1e+17,
+9.8e+16,
+3.6e+16,
+1.1e+16,
+1500000000000000.0,
+23000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 14400.0,
+"QQQL direct": 0.0443,
+"uude": 0.0,
+"QQQL": 14400.0
+},
+"4": {
+"uude exchange": 164.0,
+"uude direct": 0.0,
+"QQQL exchange": 14400.0,
+"QQQL direct": 0.0442,
+"uude": 164.0,
+"QQQL": 14400.0
+},
+"5": {
+"uude exchange": 170.0,
+"uude direct": 0.0,
+"QQQL exchange": 14400.0,
+"QQQL direct": 0.0442,
+"uude": 170.0,
+"QQQL": 14400.0
+},
+"6": {
+"uude exchange": 257.0,
+"uude direct": 0.0638,
+"QQQL exchange": 14400.0,
+"QQQL direct": 0.0441,
+"uude": 257.0,
+"QQQL": 14400.0
+},
+"7": {
+"uude exchange": 267.0,
+"uude direct": 0.0652,
+"QQQL exchange": 14400.0,
+"QQQL direct": 0.0465,
+"uude": 267.0,
+"QQQL": 14400.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.7e+16,
+9.6e+16,
+2.6e+16,
+6500000000000000.0,
+1300000000000000.0,
+21000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 13400.0,
+"QQQL direct": 0.164,
+"uude": 0.0,
+"QQQL": 13400.0
+},
+"4": {
+"uude exchange": 797.0,
+"uude direct": 0.0,
+"QQQL exchange": 13400.0,
+"QQQL direct": 0.164,
+"uude": 797.0,
+"QQQL": 13400.0
+},
+"5": {
+"uude exchange": 797.0,
+"uude direct": 0.0,
+"QQQL exchange": 13400.0,
+"QQQL direct": 0.164,
+"uude": 797.0,
+"QQQL": 13400.0
+},
+"6": {
+"uude exchange": 797.0,
+"uude direct": 0.0464,
+"QQQL exchange": 13400.0,
+"QQQL direct": 0.165,
+"uude": 797.0,
+"QQQL": 13400.0
+},
+"7": {
+"uude exchange": 797.0,
+"uude direct": 0.0452,
+"QQQL exchange": 13400.0,
+"QQQL direct": 0.166,
+"uude": 797.0,
+"QQQL": 13400.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.8e+16,
+9.7e+16,
+1.4e+16,
+1.2e+16,
+1000000000000000.0,
+110000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 6210.0,
+"QQQL direct": 0.0465,
+"uude": 0.0,
+"QQQL": 6210.0
+},
+"4": {
+"uude exchange": 75.2,
+"uude direct": 0.0,
+"QQQL exchange": 6210.0,
+"QQQL direct": 0.0463,
+"uude": 75.2,
+"QQQL": 6210.0
+},
+"5": {
+"uude exchange": 75.3,
+"uude direct": 0.0,
+"QQQL exchange": 6210.0,
+"QQQL direct": 0.0463,
+"uude": 75.3,
+"QQQL": 6210.0
+},
+"6": {
+"uude exchange": 75.2,
+"uude direct": 0.0204,
+"QQQL exchange": 6210.0,
+"QQQL direct": 0.0451,
+"uude": 75.2,
+"QQQL": 6210.0
+},
+"7": {
+"uude exchange": 75.2,
+"uude direct": 0.0194,
+"QQQL exchange": 6210.0,
+"QQQL direct": 0.0463,
+"uude": 75.2,
+"QQQL": 6210.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.9e+16,
+9.7e+16,
+3.6e+16,
+1.3e+16,
+930000000000000.0,
+51000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 8780.0,
+"QQQL direct": 0.164,
+"uude": 0.0,
+"QQQL": 8780.0
+},
+"4": {
+"uude exchange": 154.0,
+"uude direct": 0.0,
+"QQQL exchange": 8780.0,
+"QQQL direct": 0.164,
+"uude": 154.0,
+"QQQL": 8780.0
+},
+"5": {
+"uude exchange": 153.0,
+"uude direct": 0.0,
+"QQQL exchange": 8780.0,
+"QQQL direct": 0.164,
+"uude": 153.0,
+"QQQL": 8780.0
+},
+"6": {
+"uude exchange": 153.0,
+"uude direct": 0.011,
+"QQQL exchange": 8780.0,
+"QQQL direct": 0.163,
+"uude": 153.0,
+"QQQL": 8780.0
+},
+"7": {
+"uude exchange": 153.0,
+"uude direct": 0.0127,
+"QQQL exchange": 8780.0,
+"QQQL direct": 0.161,
+"uude": 153.0,
+"QQQL": 8780.0
+}
+},
+{
+"d pairs, GeV": [
+2.5e+17,
+1.1e+17,
+9.8e+16,
+9.5e+16,
+1e+16,
+9800000000000000.0,
+1300000000000000.0,
+74000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 4240.0,
+"QQQL direct": 0.0314,
+"uude": 0.0,
+"QQQL": 4240.0
+},
+"4": {
+"uude exchange": 74.3,
+"uude direct": 0.0,
+"QQQL exchange": 4250.0,
+"QQQL direct": 0.0316,
+"uude": 74.3,
+"QQQL": 4250.0
+},
+"5": {
+"uude exchange": 75.3,
+"uude direct": 0.0,
+"QQQL exchange": 4240.0,
+"QQQL direct": 0.0316,
+"uude": 75.3,
+"QQQL": 4240.0
+},
+"6": {
+"uude exchange": 75.2,
+"uude direct": 0.0255,
+"QQQL exchange": 4240.0,
+"QQQL direct": 0.0327,
+"uude": 75.2,
+"QQQL": 4240.0
+},
+"7": {
+"uude exchange": 75.2,
+"uude direct": 0.0278,
+"QQQL exchange": 4240.0,
+"QQQL direct": 0.0442,
+"uude": 75.2,
+"QQQL": 4240.0
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M62, point 3": {
+"draws": [
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+5.9e+16,
+3.7e+16,
+2.3e+16,
+4700000000000000.0,
+1700000000000000.0,
+2600000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 241000.0,
+"QQQL direct": 0.604,
+"uude": 0.0,
+"QQQL": 241000.0
+},
+"4": {
+"uude exchange": 17500.0,
+"uude direct": 0.0,
+"QQQL exchange": 241000.0,
+"QQQL direct": 0.604,
+"uude": 17500.0,
+"QQQL": 241000.0
+},
+"5": {
+"uude exchange": 17500.0,
+"uude direct": 0.0,
+"QQQL exchange": 241000.0,
+"QQQL direct": 0.604,
+"uude": 17500.0,
+"QQQL": 241000.0
+},
+"6": {
+"uude exchange": 17500.0,
+"uude direct": 0.0336,
+"QQQL exchange": 241000.0,
+"QQQL direct": 0.604,
+"uude": 17500.0,
+"QQQL": 241000.0
+},
+"7": {
+"uude exchange": 17500.0,
+"uude direct": 0.0564,
+"QQQL exchange": 241000.0,
+"QQQL direct": 0.604,
+"uude": 17500.0,
+"QQQL": 241000.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+9.7e+16,
+5.9e+16,
+3.1e+16,
+1.8e+16,
+4800000000000000.0,
+14000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 16700.0,
+"QQQL direct": 0.454,
+"uude": 0.0,
+"QQQL": 16700.0
+},
+"4": {
+"uude exchange": 7710.0,
+"uude direct": 0.0,
+"QQQL exchange": 16700.0,
+"QQQL direct": 0.453,
+"uude": 7710.0,
+"QQQL": 16700.0
+},
+"5": {
+"uude exchange": 7710.0,
+"uude direct": 0.0,
+"QQQL exchange": 16700.0,
+"QQQL direct": 0.453,
+"uude": 7710.0,
+"QQQL": 16700.0
+},
+"6": {
+"uude exchange": 7710.0,
+"uude direct": 0.0412,
+"QQQL exchange": 16700.0,
+"QQQL direct": 0.453,
+"uude": 7710.0,
+"QQQL": 16700.0
+},
+"7": {
+"uude exchange": 7710.0,
+"uude direct": 0.0492,
+"QQQL exchange": 16700.0,
+"QQQL direct": 0.453,
+"uude": 7710.0,
+"QQQL": 16700.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+9.9e+16,
+6e+16,
+2.6e+16,
+9200000000000000.0,
+7400000000000000.0,
+11000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 51700.0,
+"QQQL direct": 0.654,
+"uude": 0.0,
+"QQQL": 51700.0
+},
+"4": {
+"uude exchange": 4810.0,
+"uude direct": 0.0,
+"QQQL exchange": 51700.0,
+"QQQL direct": 0.654,
+"uude": 4810.0,
+"QQQL": 51700.0
+},
+"5": {
+"uude exchange": 4810.0,
+"uude direct": 0.0,
+"QQQL exchange": 51700.0,
+"QQQL direct": 0.654,
+"uude": 4810.0,
+"QQQL": 51700.0
+},
+"6": {
+"uude exchange": 4800.0,
+"uude direct": 0.132,
+"QQQL exchange": 51700.0,
+"QQQL direct": 0.654,
+"uude": 4800.0,
+"QQQL": 51700.0
+},
+"7": {
+"uude exchange": 4800.0,
+"uude direct": 0.132,
+"QQQL exchange": 51700.0,
+"QQQL direct": 0.654,
+"uude": 4800.0,
+"QQQL": 51700.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+9.8e+16,
+5.9e+16,
+1.8e+16,
+1.1e+16,
+7500000000000000.0,
+6200000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 108000.0,
+"QQQL direct": 0.193,
+"uude": 0.0,
+"QQQL": 108000.0
+},
+"4": {
+"uude exchange": 7390.0,
+"uude direct": 0.0,
+"QQQL exchange": 108000.0,
+"QQQL direct": 0.193,
+"uude": 7390.0,
+"QQQL": 108000.0
+},
+"5": {
+"uude exchange": 7390.0,
+"uude direct": 0.0,
+"QQQL exchange": 108000.0,
+"QQQL direct": 0.193,
+"uude": 7390.0,
+"QQQL": 108000.0
+},
+"6": {
+"uude exchange": 7380.0,
+"uude direct": 0.267,
+"QQQL exchange": 108000.0,
+"QQQL direct": 0.193,
+"uude": 7380.0,
+"QQQL": 108000.0
+},
+"7": {
+"uude exchange": 7380.0,
+"uude direct": 0.267,
+"QQQL exchange": 108000.0,
+"QQQL direct": 0.193,
+"uude": 7380.0,
+"QQQL": 108000.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+7.8e+16,
+5.5e+16,
+2.6e+16,
+1.7e+16,
+5500000000000000.0,
+9200000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 49500.0,
+"QQQL direct": 0.493,
+"uude": 0.0,
+"QQQL": 49500.0
+},
+"4": {
+"uude exchange": 12100.0,
+"uude direct": 0.0,
+"QQQL exchange": 49500.0,
+"QQQL direct": 0.493,
+"uude": 12100.0,
+"QQQL": 49500.0
+},
+"5": {
+"uude exchange": 12100.0,
+"uude direct": 0.0,
+"QQQL exchange": 49400.0,
+"QQQL direct": 0.493,
+"uude": 12100.0,
+"QQQL": 49400.0
+},
+"6": {
+"uude exchange": 12100.0,
+"uude direct": 0.052,
+"QQQL exchange": 49400.0,
+"QQQL direct": 0.493,
+"uude": 12100.0,
+"QQQL": 49400.0
+},
+"7": {
+"uude exchange": 12100.0,
+"uude direct": 0.0676,
+"QQQL exchange": 49400.0,
+"QQQL direct": 0.493,
+"uude": 12100.0,
+"QQQL": 49400.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+7.4e+16,
+5.9e+16,
+1.3e+16,
+8100000000000000.0,
+2600000000000000.0,
+18000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 34600.0,
+"QQQL direct": 0.12,
+"uude": 0.0,
+"QQQL": 34600.0
+},
+"4": {
+"uude exchange": 5410.0,
+"uude direct": 0.0,
+"QQQL exchange": 34600.0,
+"QQQL direct": 0.12,
+"uude": 5410.0,
+"QQQL": 34600.0
+},
+"5": {
+"uude exchange": 5410.0,
+"uude direct": 0.0,
+"QQQL exchange": 34600.0,
+"QQQL direct": 0.12,
+"uude": 5410.0,
+"QQQL": 34600.0
+},
+"6": {
+"uude exchange": 5410.0,
+"uude direct": 0.119,
+"QQQL exchange": 34600.0,
+"QQQL direct": 0.12,
+"uude": 5410.0,
+"QQQL": 34600.0
+},
+"7": {
+"uude exchange": 5410.0,
+"uude direct": 0.119,
+"QQQL exchange": 34600.0,
+"QQQL direct": 0.12,
+"uude": 5410.0,
+"QQQL": 34600.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+6.2e+16,
+2.8e+16,
+2.3e+16,
+1.4e+16,
+4600000000000000.0,
+7000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 120000.0,
+"QQQL direct": 0.58,
+"uude": 0.0,
+"QQQL": 120000.0
+},
+"4": {
+"uude exchange": 5260.0,
+"uude direct": 0.0,
+"QQQL exchange": 120000.0,
+"QQQL direct": 0.58,
+"uude": 5260.0,
+"QQQL": 120000.0
+},
+"5": {
+"uude exchange": 5260.0,
+"uude direct": 0.0,
+"QQQL exchange": 120000.0,
+"QQQL direct": 0.58,
+"uude": 5260.0,
+"QQQL": 120000.0
+},
+"6": {
+"uude exchange": 5250.0,
+"uude direct": 0.0211,
+"QQQL exchange": 120000.0,
+"QQQL direct": 0.58,
+"uude": 5250.0,
+"QQQL": 120000.0
+},
+"7": {
+"uude exchange": 5250.0,
+"uude direct": 0.022,
+"QQQL exchange": 120000.0,
+"QQQL direct": 0.58,
+"uude": 5250.0,
+"QQQL": 120000.0
+}
+},
+{
+"d pairs, GeV": [
+1.9e+17,
+1.1e+17,
+7e+16,
+5.1e+16,
+2.4e+16,
+1.5e+16,
+1e+16,
+11000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.0,
+"uude direct": 0.0,
+"QQQL exchange": 47900.0,
+"QQQL direct": 0.134,
+"uude": 0.0,
+"QQQL": 47900.0
+},
+"4": {
+"uude exchange": 5730.0,
+"uude direct": 0.0,
+"QQQL exchange": 47900.0,
+"QQQL direct": 0.134,
+"uude": 5730.0,
+"QQQL": 47900.0
+},
+"5": {
+"uude exchange": 5730.0,
+"uude direct": 0.0,
+"QQQL exchange": 48000.0,
+"QQQL direct": 0.134,
+"uude": 5730.0,
+"QQQL": 48000.0
+},
+"6": {
+"uude exchange": 5730.0,
+"uude direct": 0.0553,
+"QQQL exchange": 48000.0,
+"QQQL direct": 0.134,
+"uude": 5730.0,
+"QQQL": 48000.0
+},
+"7": {
+"uude exchange": 5730.0,
+"uude direct": 0.0909,
+"QQQL exchange": 48000.0,
+"QQQL direct": 0.134,
+"uude": 5730.0,
+"QQQL": 48000.0
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M1, 37 values": {
+"draws": [
+{
+"d pairs, GeV": [
+5.3e+17,
+4e+17,
+3.1e+17,
+1.9e+17,
+1.8e+17,
+5.6e+16,
+4e+16,
+47000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 4240.0,
+"uude direct": 0.0479,
+"QQQL exchange": 0.12,
+"QQQL direct": 0.0175,
+"uude": 4240.0,
+"QQQL": 0.12
+},
+"4": {
+"uude exchange": 4240.0,
+"uude direct": 0.035,
+"QQQL exchange": 0.12,
+"QQQL direct": 0.0804,
+"uude": 4240.0,
+"QQQL": 0.12
+},
+"5": {
+"uude exchange": 4240.0,
+"uude direct": 0.0523,
+"QQQL exchange": 0.12,
+"QQQL direct": 0.0804,
+"uude": 4240.0,
+"QQQL": 0.12
+},
+"6": {
+"uude exchange": 4240.0,
+"uude direct": 0.0528,
+"QQQL exchange": 0.205,
+"QQQL direct": 0.203,
+"uude": 4240.0,
+"QQQL": 0.203
+},
+"7": {
+"uude exchange": 4450.0,
+"uude direct": 0.0522,
+"QQQL exchange": 0.201,
+"QQQL direct": 0.203,
+"uude": 4450.0,
+"QQQL": 0.203
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.5e+17,
+3.1e+17,
+1.9e+17,
+1e+17,
+8.9e+16,
+5e+16,
+83000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 3180.0,
+"uude direct": 0.0495,
+"QQQL exchange": 0.312,
+"QQQL direct": 0.018,
+"uude": 3180.0,
+"QQQL": 0.312
+},
+"4": {
+"uude exchange": 3180.0,
+"uude direct": 0.0731,
+"QQQL exchange": 0.312,
+"QQQL direct": 0.0827,
+"uude": 3180.0,
+"QQQL": 0.312
+},
+"5": {
+"uude exchange": 3180.0,
+"uude direct": 0.0704,
+"QQQL exchange": 0.312,
+"QQQL direct": 0.0827,
+"uude": 3180.0,
+"QQQL": 0.312
+},
+"6": {
+"uude exchange": 3190.0,
+"uude direct": 0.07,
+"QQQL exchange": 0.312,
+"QQQL direct": 0.203,
+"uude": 3190.0,
+"QQQL": 0.312
+},
+"7": {
+"uude exchange": 3180.0,
+"uude direct": 0.0735,
+"QQQL exchange": 0.33,
+"QQQL direct": 0.203,
+"uude": 3180.0,
+"QQQL": 0.33
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.4e+17,
+3.1e+17,
+1.8e+17,
+1.6e+17,
+1.1e+17,
+2.8e+16,
+5400000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 37100.0,
+"uude direct": 0.0442,
+"QQQL exchange": 0.123,
+"QQQL direct": 0.0179,
+"uude": 37100.0,
+"QQQL": 0.123
+},
+"4": {
+"uude exchange": 37100.0,
+"uude direct": 0.0535,
+"QQQL exchange": 0.123,
+"QQQL direct": 0.0822,
+"uude": 37100.0,
+"QQQL": 0.123
+},
+"5": {
+"uude exchange": 37100.0,
+"uude direct": 0.068,
+"QQQL exchange": 0.123,
+"QQQL direct": 0.0822,
+"uude": 37100.0,
+"QQQL": 0.123
+},
+"6": {
+"uude exchange": 36600.0,
+"uude direct": 0.0675,
+"QQQL exchange": 0.253,
+"QQQL direct": 0.203,
+"uude": 36600.0,
+"QQQL": 0.238
+},
+"7": {
+"uude exchange": 35100.0,
+"uude direct": 0.0685,
+"QQQL exchange": 0.572,
+"QQQL direct": 0.203,
+"uude": 35100.0,
+"QQQL": 0.561
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.3e+17,
+2.9e+17,
+1.8e+17,
+8.7e+16,
+6.5e+16,
+3.6e+16,
+35000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 5240.0,
+"uude direct": 0.0873,
+"QQQL exchange": 0.199,
+"QQQL direct": 0.0169,
+"uude": 5240.0,
+"QQQL": 0.199
+},
+"4": {
+"uude exchange": 6070.0,
+"uude direct": 0.148,
+"QQQL exchange": 0.199,
+"QQQL direct": 0.0779,
+"uude": 6070.0,
+"QQQL": 0.199
+},
+"5": {
+"uude exchange": 5820.0,
+"uude direct": 0.151,
+"QQQL exchange": 0.199,
+"QQQL direct": 0.0779,
+"uude": 5820.0,
+"QQQL": 0.199
+},
+"6": {
+"uude exchange": 6590.0,
+"uude direct": 0.149,
+"QQQL exchange": 0.208,
+"QQQL direct": 0.203,
+"uude": 6590.0,
+"QQQL": 0.203
+},
+"7": {
+"uude exchange": 6380.0,
+"uude direct": 0.141,
+"QQQL exchange": 0.202,
+"QQQL direct": 0.203,
+"uude": 6380.0,
+"QQQL": 0.293
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.2e+17,
+3.1e+17,
+1.7e+17,
+1.4e+17,
+3.8e+16,
+3.4e+16,
+11000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 25300.0,
+"uude direct": 0.0298,
+"QQQL exchange": 0.347,
+"QQQL direct": 0.0175,
+"uude": 25300.0,
+"QQQL": 0.347
+},
+"4": {
+"uude exchange": 25300.0,
+"uude direct": 0.0202,
+"QQQL exchange": 0.347,
+"QQQL direct": 0.0806,
+"uude": 25300.0,
+"QQQL": 0.347
+},
+"5": {
+"uude exchange": 25300.0,
+"uude direct": 0.0211,
+"QQQL exchange": 0.347,
+"QQQL direct": 0.0806,
+"uude": 25300.0,
+"QQQL": 0.347
+},
+"6": {
+"uude exchange": 25300.0,
+"uude direct": 0.021,
+"QQQL exchange": 0.347,
+"QQQL direct": 0.203,
+"uude": 25300.0,
+"QQQL": 0.347
+},
+"7": {
+"uude exchange": 24200.0,
+"uude direct": 0.0212,
+"QQQL exchange": 0.493,
+"QQQL direct": 0.203,
+"uude": 24200.0,
+"QQQL": 0.513
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.1e+17,
+2.7e+17,
+1.9e+17,
+1.7e+17,
+8.7e+16,
+3.2e+16,
+57000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 4760.0,
+"uude direct": 0.0979,
+"QQQL exchange": 0.178,
+"QQQL direct": 0.0177,
+"uude": 4760.0,
+"QQQL": 0.178
+},
+"4": {
+"uude exchange": 4760.0,
+"uude direct": 0.15,
+"QQQL exchange": 0.178,
+"QQQL direct": 0.0816,
+"uude": 4760.0,
+"QQQL": 0.178
+},
+"5": {
+"uude exchange": 4750.0,
+"uude direct": 0.118,
+"QQQL exchange": 0.178,
+"QQQL direct": 0.0816,
+"uude": 4750.0,
+"QQQL": 0.178
+},
+"6": {
+"uude exchange": 4700.0,
+"uude direct": 0.118,
+"QQQL exchange": 0.178,
+"QQQL direct": 0.203,
+"uude": 4700.0,
+"QQQL": 0.203
+},
+"7": {
+"uude exchange": 5090.0,
+"uude direct": 0.123,
+"QQQL exchange": 0.183,
+"QQQL direct": 0.203,
+"uude": 5090.0,
+"QQQL": 0.203
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.2e+17,
+3.1e+17,
+1.4e+17,
+1.2e+17,
+6.3e+16,
+2e+16,
+87000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 3110.0,
+"uude direct": 0.0374,
+"QQQL exchange": 0.103,
+"QQQL direct": 0.0146,
+"uude": 3110.0,
+"QQQL": 0.103
+},
+"4": {
+"uude exchange": 3110.0,
+"uude direct": 0.0273,
+"QQQL exchange": 0.103,
+"QQQL direct": 0.0674,
+"uude": 3110.0,
+"QQQL": 0.103
+},
+"5": {
+"uude exchange": 3110.0,
+"uude direct": 0.0299,
+"QQQL exchange": 0.103,
+"QQQL direct": 0.0674,
+"uude": 3110.0,
+"QQQL": 0.103
+},
+"6": {
+"uude exchange": 3110.0,
+"uude direct": 0.0299,
+"QQQL exchange": 0.178,
+"QQQL direct": 0.203,
+"uude": 3110.0,
+"QQQL": 0.221
+},
+"7": {
+"uude exchange": 2990.0,
+"uude direct": 0.0288,
+"QQQL exchange": 0.182,
+"QQQL direct": 0.203,
+"uude": 2990.0,
+"QQQL": 0.225
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.6e+17,
+2.7e+17,
+1.6e+17,
+1.1e+17,
+6.5e+16,
+2.6e+16,
+120000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 2760.0,
+"uude direct": 0.115,
+"QQQL exchange": 0.151,
+"QQQL direct": 0.0177,
+"uude": 2760.0,
+"QQQL": 0.151
+},
+"4": {
+"uude exchange": 2760.0,
+"uude direct": 0.0873,
+"QQQL exchange": 0.151,
+"QQQL direct": 0.0815,
+"uude": 2760.0,
+"QQQL": 0.151
+},
+"5": {
+"uude exchange": 2760.0,
+"uude direct": 0.0902,
+"QQQL exchange": 0.151,
+"QQQL direct": 0.0815,
+"uude": 2760.0,
+"QQQL": 0.151
+},
+"6": {
+"uude exchange": 2760.0,
+"uude direct": 0.0912,
+"QQQL exchange": 0.151,
+"QQQL direct": 0.203,
+"uude": 2760.0,
+"QQQL": 0.203
+},
+"7": {
+"uude exchange": 2820.0,
+"uude direct": 0.0998,
+"QQQL exchange": 0.147,
+"QQQL direct": 0.203,
+"uude": 2820.0,
+"QQQL": 0.228
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M1, P1": {
+"draws": [
+{
+"d pairs, GeV": [
+3e+17,
+2.6e+17,
+8.9e+16,
+2.8e+16,
+1.9e+16,
+6600000000000000.0,
+1700000000000000.0,
+930000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 479000.0,
+"uude direct": 5.76e-05,
+"QQQL exchange": 0.0405,
+"QQQL direct": 0.00824,
+"uude": 479000.0,
+"QQQL": 0.0405
+},
+"4": {
+"uude exchange": 479000.0,
+"uude direct": 5.76e-05,
+"QQQL exchange": 0.0405,
+"QQQL direct": 0.0548,
+"uude": 479000.0,
+"QQQL": 0.0548
+},
+"5": {
+"uude exchange": 479000.0,
+"uude direct": 5.76e-05,
+"QQQL exchange": 0.0405,
+"QQQL direct": 0.0548,
+"uude": 479000.0,
+"QQQL": 0.0548
+},
+"6": {
+"uude exchange": 479000.0,
+"uude direct": 5.76e-05,
+"QQQL exchange": 0.0586,
+"QQQL direct": 0.0605,
+"uude": 479000.0,
+"QQQL": 0.0605
+},
+"7": {
+"uude exchange": 481000.0,
+"uude direct": 5.73e-05,
+"QQQL exchange": 0.0584,
+"QQQL direct": 0.0605,
+"uude": 481000.0,
+"QQQL": 0.0605
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.5e+16,
+2.6e+16,
+1.8e+16,
+7300000000000000.0,
+1700000000000000.0,
+1000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 457000.0,
+"uude direct": 2.68e-05,
+"QQQL exchange": 0.143,
+"QQQL direct": 0.0081,
+"uude": 457000.0,
+"QQQL": 0.143
+},
+"4": {
+"uude exchange": 457000.0,
+"uude direct": 2.68e-05,
+"QQQL exchange": 0.143,
+"QQQL direct": 0.0539,
+"uude": 457000.0,
+"QQQL": 0.143
+},
+"5": {
+"uude exchange": 457000.0,
+"uude direct": 2.68e-05,
+"QQQL exchange": 0.143,
+"QQQL direct": 0.0539,
+"uude": 457000.0,
+"QQQL": 0.143
+},
+"6": {
+"uude exchange": 457000.0,
+"uude direct": 2.89e-05,
+"QQQL exchange": 0.143,
+"QQQL direct": 0.0522,
+"uude": 457000.0,
+"QQQL": 0.143
+},
+"7": {
+"uude exchange": 454000.0,
+"uude direct": 2.89e-05,
+"QQQL exchange": 0.145,
+"QQQL direct": 0.0522,
+"uude": 454000.0,
+"QQQL": 0.145
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.9e+16,
+2.6e+16,
+2.5e+16,
+7100000000000000.0,
+1300000000000000.0,
+970000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 481000.0,
+"uude direct": 0.000325,
+"QQQL exchange": 0.0336,
+"QQQL direct": 0.00826,
+"uude": 481000.0,
+"QQQL": 0.0336
+},
+"4": {
+"uude exchange": 481000.0,
+"uude direct": 0.000325,
+"QQQL exchange": 0.0336,
+"QQQL direct": 0.0549,
+"uude": 481000.0,
+"QQQL": 0.0549
+},
+"5": {
+"uude exchange": 481000.0,
+"uude direct": 0.000325,
+"QQQL exchange": 0.0336,
+"QQQL direct": 0.0549,
+"uude": 481000.0,
+"QQQL": 0.0549
+},
+"6": {
+"uude exchange": 481000.0,
+"uude direct": 0.000727,
+"QQQL exchange": 0.0336,
+"QQQL direct": 0.0497,
+"uude": 481000.0,
+"QQQL": 0.0497
+},
+"7": {
+"uude exchange": 478000.0,
+"uude direct": 0.000727,
+"QQQL exchange": 0.0334,
+"QQQL direct": 0.0497,
+"uude": 478000.0,
+"QQQL": 0.0497
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.6e+16,
+2.6e+16,
+1.9e+16,
+7000000000000000.0,
+1700000000000000.0,
+1000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 466000.0,
+"uude direct": 0.000112,
+"QQQL exchange": 0.0173,
+"QQQL direct": 0.00824,
+"uude": 466000.0,
+"QQQL": 0.0173
+},
+"4": {
+"uude exchange": 466000.0,
+"uude direct": 0.000112,
+"QQQL exchange": 0.0173,
+"QQQL direct": 0.0548,
+"uude": 466000.0,
+"QQQL": 0.0548
+},
+"5": {
+"uude exchange": 466000.0,
+"uude direct": 0.000112,
+"QQQL exchange": 0.0173,
+"QQQL direct": 0.0548,
+"uude": 466000.0,
+"QQQL": 0.0548
+},
+"6": {
+"uude exchange": 466000.0,
+"uude direct": 0.000198,
+"QQQL exchange": 0.0346,
+"QQQL direct": 0.0535,
+"uude": 466000.0,
+"QQQL": 0.0794
+},
+"7": {
+"uude exchange": 465000.0,
+"uude direct": 0.000198,
+"QQQL exchange": 0.0345,
+"QQQL direct": 0.0535,
+"uude": 465000.0,
+"QQQL": 0.0791
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.6e+17,
+8.8e+16,
+2.8e+16,
+1.5e+16,
+8000000000000000.0,
+1300000000000000.0,
+990000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 460000.0,
+"uude direct": 0.000282,
+"QQQL exchange": 0.134,
+"QQQL direct": 0.00818,
+"uude": 460000.0,
+"QQQL": 0.134
+},
+"4": {
+"uude exchange": 460000.0,
+"uude direct": 0.000282,
+"QQQL exchange": 0.134,
+"QQQL direct": 0.0544,
+"uude": 460000.0,
+"QQQL": 0.134
+},
+"5": {
+"uude exchange": 460000.0,
+"uude direct": 0.000282,
+"QQQL exchange": 0.134,
+"QQQL direct": 0.0544,
+"uude": 460000.0,
+"QQQL": 0.134
+},
+"6": {
+"uude exchange": 460000.0,
+"uude direct": 0.000282,
+"QQQL exchange": 0.134,
+"QQQL direct": 0.0517,
+"uude": 460000.0,
+"QQQL": 0.134
+},
+"7": {
+"uude exchange": 458000.0,
+"uude direct": 0.000282,
+"QQQL exchange": 0.136,
+"QQQL direct": 0.0517,
+"uude": 458000.0,
+"QQQL": 0.136
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.4e+16,
+2.7e+16,
+1.2e+16,
+4000000000000000.0,
+220000000000000.0,
+1000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 450000.0,
+"uude direct": 0.00296,
+"QQQL exchange": 0.012,
+"QQQL direct": 0.00827,
+"uude": 450000.0,
+"QQQL": 0.012
+},
+"4": {
+"uude exchange": 450000.0,
+"uude direct": 0.00296,
+"QQQL exchange": 0.012,
+"QQQL direct": 0.055,
+"uude": 450000.0,
+"QQQL": 0.055
+},
+"5": {
+"uude exchange": 450000.0,
+"uude direct": 0.00296,
+"QQQL exchange": 0.012,
+"QQQL direct": 0.055,
+"uude": 450000.0,
+"QQQL": 0.055
+},
+"6": {
+"uude exchange": 450000.0,
+"uude direct": 0.00297,
+"QQQL exchange": 0.0382,
+"QQQL direct": 0.0549,
+"uude": 450000.0,
+"QQQL": 0.0912
+},
+"7": {
+"uude exchange": 451000.0,
+"uude direct": 0.00297,
+"QQQL exchange": 0.0382,
+"QQQL direct": 0.0549,
+"uude": 451000.0,
+"QQQL": 0.0912
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.8e+16,
+2.7e+16,
+2.1e+16,
+7300000000000000.0,
+900000000000000.0,
+1100000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 440000.0,
+"uude direct": 0.000749,
+"QQQL exchange": 0.0594,
+"QQQL direct": 0.00816,
+"uude": 440000.0,
+"QQQL": 0.0594
+},
+"4": {
+"uude exchange": 440000.0,
+"uude direct": 0.000749,
+"QQQL exchange": 0.0594,
+"QQQL direct": 0.0543,
+"uude": 440000.0,
+"QQQL": 0.0594
+},
+"5": {
+"uude exchange": 440000.0,
+"uude direct": 0.000749,
+"QQQL exchange": 0.0594,
+"QQQL direct": 0.0543,
+"uude": 440000.0,
+"QQQL": 0.0594
+},
+"6": {
+"uude exchange": 440000.0,
+"uude direct": 0.00075,
+"QQQL exchange": 0.0594,
+"QQQL direct": 0.0531,
+"uude": 440000.0,
+"QQQL": 0.0768
+},
+"7": {
+"uude exchange": 434000.0,
+"uude direct": 0.000742,
+"QQQL exchange": 0.0597,
+"QQQL direct": 0.0531,
+"uude": 434000.0,
+"QQQL": 0.0769
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.6e+16,
+2.7e+16,
+9700000000000000.0,
+2200000000000000.0,
+2000000000000000.0,
+1000000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 456000.0,
+"uude direct": 0.00149,
+"QQQL exchange": 0.0489,
+"QQQL direct": 0.00824,
+"uude": 456000.0,
+"QQQL": 0.0489
+},
+"4": {
+"uude exchange": 456000.0,
+"uude direct": 0.00149,
+"QQQL exchange": 0.0489,
+"QQQL direct": 0.0548,
+"uude": 456000.0,
+"QQQL": 0.0548
+},
+"5": {
+"uude exchange": 456000.0,
+"uude direct": 0.00149,
+"QQQL exchange": 0.0489,
+"QQQL direct": 0.0548,
+"uude": 456000.0,
+"QQQL": 0.0548
+},
+"6": {
+"uude exchange": 456000.0,
+"uude direct": 0.00149,
+"QQQL exchange": 0.0542,
+"QQQL direct": 0.0532,
+"uude": 456000.0,
+"QQQL": 0.106
+},
+"7": {
+"uude exchange": 460000.0,
+"uude direct": 0.0015,
+"QQQL exchange": 0.0539,
+"QQQL direct": 0.0532,
+"uude": 460000.0,
+"QQQL": 0.106
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M1, P2": {
+"draws": [
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+6300000000000000.0,
+1400000000000000.0,
+430000000000000.0,
+490000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 977000.0,
+"uude direct": 0.00196,
+"QQQL exchange": 0.383,
+"QQQL direct": 0.011,
+"uude": 977000.0,
+"QQQL": 0.383
+},
+"4": {
+"uude exchange": 977000.0,
+"uude direct": 0.00196,
+"QQQL exchange": 0.383,
+"QQQL direct": 0.0357,
+"uude": 977000.0,
+"QQQL": 0.383
+},
+"5": {
+"uude exchange": 977000.0,
+"uude direct": 0.00196,
+"QQQL exchange": 0.383,
+"QQQL direct": 0.0357,
+"uude": 977000.0,
+"QQQL": 0.383
+},
+"6": {
+"uude exchange": 977000.0,
+"uude direct": 0.00196,
+"QQQL exchange": 0.383,
+"QQQL direct": 0.0362,
+"uude": 977000.0,
+"QQQL": 0.383
+},
+"7": {
+"uude exchange": 976000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.384,
+"QQQL direct": 0.0362,
+"uude": 976000.0,
+"QQQL": 0.384
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+1.1e+16,
+4600000000000000.0,
+1400000000000000.0,
+490000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 977000.0,
+"uude direct": 6.19e-05,
+"QQQL exchange": 1.67,
+"QQQL direct": 0.0107,
+"uude": 977000.0,
+"QQQL": 1.67
+},
+"4": {
+"uude exchange": 977000.0,
+"uude direct": 6.19e-05,
+"QQQL exchange": 1.67,
+"QQQL direct": 0.0348,
+"uude": 977000.0,
+"QQQL": 1.67
+},
+"5": {
+"uude exchange": 977000.0,
+"uude direct": 6.19e-05,
+"QQQL exchange": 1.67,
+"QQQL direct": 0.0348,
+"uude": 977000.0,
+"QQQL": 1.67
+},
+"6": {
+"uude exchange": 977000.0,
+"uude direct": 6.19e-05,
+"QQQL exchange": 1.67,
+"QQQL direct": 0.0307,
+"uude": 977000.0,
+"QQQL": 1.67
+},
+"7": {
+"uude exchange": 977000.0,
+"uude direct": 6.2e-05,
+"QQQL exchange": 1.68,
+"QQQL direct": 0.0307,
+"uude": 977000.0,
+"QQQL": 1.68
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+7600000000000000.0,
+3100000000000000.0,
+1100000000000000.0,
+470000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1020000.0,
+"uude direct": 0.00192,
+"QQQL exchange": 0.359,
+"QQQL direct": 0.0113,
+"uude": 1020000.0,
+"QQQL": 0.359
+},
+"4": {
+"uude exchange": 1020000.0,
+"uude direct": 0.00192,
+"QQQL exchange": 0.359,
+"QQQL direct": 0.0368,
+"uude": 1020000.0,
+"QQQL": 0.359
+},
+"5": {
+"uude exchange": 1020000.0,
+"uude direct": 0.00192,
+"QQQL exchange": 0.359,
+"QQQL direct": 0.0368,
+"uude": 1020000.0,
+"QQQL": 0.359
+},
+"6": {
+"uude exchange": 1020000.0,
+"uude direct": 0.00192,
+"QQQL exchange": 0.359,
+"QQQL direct": 0.0342,
+"uude": 1020000.0,
+"QQQL": 0.359
+},
+"7": {
+"uude exchange": 1020000.0,
+"uude direct": 0.00192,
+"QQQL exchange": 0.358,
+"QQQL direct": 0.0342,
+"uude": 1020000.0,
+"QQQL": 0.358
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+9200000000000000.0,
+3900000000000000.0,
+1400000000000000.0,
+470000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1030000.0,
+"uude direct": 0.000328,
+"QQQL exchange": 0.184,
+"QQQL direct": 0.0109,
+"uude": 1030000.0,
+"QQQL": 0.184
+},
+"4": {
+"uude exchange": 1030000.0,
+"uude direct": 0.000328,
+"QQQL exchange": 0.184,
+"QQQL direct": 0.0355,
+"uude": 1030000.0,
+"QQQL": 0.184
+},
+"5": {
+"uude exchange": 1030000.0,
+"uude direct": 0.000328,
+"QQQL exchange": 0.184,
+"QQQL direct": 0.0355,
+"uude": 1030000.0,
+"QQQL": 0.184
+},
+"6": {
+"uude exchange": 1030000.0,
+"uude direct": 0.000328,
+"QQQL exchange": 0.184,
+"QQQL direct": 0.0384,
+"uude": 1030000.0,
+"QQQL": 0.184
+},
+"7": {
+"uude exchange": 1030000.0,
+"uude direct": 0.000328,
+"QQQL exchange": 0.184,
+"QQQL direct": 0.0384,
+"uude": 1030000.0,
+"QQQL": 0.184
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+9800000000000000.0,
+3900000000000000.0,
+1000000000000000.0,
+480000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 999000.0,
+"uude direct": 0.000614,
+"QQQL exchange": 1.27,
+"QQQL direct": 0.01,
+"uude": 999000.0,
+"QQQL": 1.27
+},
+"4": {
+"uude exchange": 999000.0,
+"uude direct": 0.000614,
+"QQQL exchange": 1.27,
+"QQQL direct": 0.0327,
+"uude": 999000.0,
+"QQQL": 1.27
+},
+"5": {
+"uude exchange": 999000.0,
+"uude direct": 0.000614,
+"QQQL exchange": 1.27,
+"QQQL direct": 0.0327,
+"uude": 999000.0,
+"QQQL": 1.27
+},
+"6": {
+"uude exchange": 999000.0,
+"uude direct": 0.000614,
+"QQQL exchange": 1.27,
+"QQQL direct": 0.0329,
+"uude": 999000.0,
+"QQQL": 1.27
+},
+"7": {
+"uude exchange": 1000000.0,
+"uude direct": 0.000614,
+"QQQL exchange": 1.27,
+"QQQL direct": 0.0329,
+"uude": 1000000.0,
+"QQQL": 1.27
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+1.5e+16,
+4200000000000000.0,
+180000000000000.0,
+500000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 952000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.0114,
+"uude": 952000.0,
+"QQQL": 0.112
+},
+"4": {
+"uude exchange": 952000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.0372,
+"uude": 952000.0,
+"QQQL": 0.112
+},
+"5": {
+"uude exchange": 952000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.0372,
+"uude": 952000.0,
+"QQQL": 0.112
+},
+"6": {
+"uude exchange": 952000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.0367,
+"uude": 952000.0,
+"QQQL": 0.112
+},
+"7": {
+"uude exchange": 953000.0,
+"uude direct": 0.00195,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.0367,
+"uude": 953000.0,
+"QQQL": 0.112
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.8e+16,
+1.7e+16,
+6100000000000000.0,
+2800000000000000.0,
+740000000000000.0,
+460000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1040000.0,
+"uude direct": 0.0052,
+"QQQL exchange": 0.649,
+"QQQL direct": 0.00932,
+"uude": 1040000.0,
+"QQQL": 0.649
+},
+"4": {
+"uude exchange": 1040000.0,
+"uude direct": 0.0052,
+"QQQL exchange": 0.649,
+"QQQL direct": 0.0304,
+"uude": 1040000.0,
+"QQQL": 0.649
+},
+"5": {
+"uude exchange": 1040000.0,
+"uude direct": 0.0052,
+"QQQL exchange": 0.649,
+"QQQL direct": 0.0304,
+"uude": 1040000.0,
+"QQQL": 0.649
+},
+"6": {
+"uude exchange": 1040000.0,
+"uude direct": 0.0052,
+"QQQL exchange": 0.649,
+"QQQL direct": 0.029,
+"uude": 1040000.0,
+"QQQL": 0.649
+},
+"7": {
+"uude exchange": 1040000.0,
+"uude direct": 0.0052,
+"QQQL exchange": 0.649,
+"QQQL direct": 0.029,
+"uude": 1040000.0,
+"QQQL": 0.649
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+1.3e+16,
+4000000000000000.0,
+1700000000000000.0,
+490000000000.0
+],
+"light": {
+"Q": 3,
+"d": 3,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 980000.0,
+"uude direct": 0.000495,
+"QQQL exchange": 0.516,
+"QQQL direct": 0.0109,
+"uude": 980000.0,
+"QQQL": 0.516
+},
+"4": {
+"uude exchange": 980000.0,
+"uude direct": 0.000495,
+"QQQL exchange": 0.516,
+"QQQL direct": 0.0354,
+"uude": 980000.0,
+"QQQL": 0.516
+},
+"5": {
+"uude exchange": 980000.0,
+"uude direct": 0.000495,
+"QQQL exchange": 0.516,
+"QQQL direct": 0.0354,
+"uude": 980000.0,
+"QQQL": 0.516
+},
+"6": {
+"uude exchange": 980000.0,
+"uude direct": 0.000542,
+"QQQL exchange": 0.516,
+"QQQL direct": 0.0345,
+"uude": 980000.0,
+"QQQL": 0.516
+},
+"7": {
+"uude exchange": 982000.0,
+"uude direct": 0.000542,
+"QQQL exchange": 0.516,
+"QQQL direct": 0.0345,
+"uude": 982000.0,
+"QQQL": 0.516
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M61, 38 values, masses to 8": {
+"draws": [
+{
+"d pairs, GeV": [
+3.2e+17,
+2.3e+17,
+1.8e+17,
+9.3e+16,
+1.1e+16,
+820000000000000.0,
+220000000000000.0,
+120000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 1.98e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.00793,
+"uude": 1.98e-29,
+"QQQL": 0.112
+},
+"4": {
+"uude exchange": 1.98e-29,
+"uude direct": 2.02e-15,
+"QQQL exchange": 0.113,
+"QQQL direct": 0.00793,
+"uude": 2.02e-15,
+"QQQL": 0.113
+},
+"5": {
+"uude exchange": 99.1,
+"uude direct": 0.00111,
+"QQQL exchange": 4.02,
+"QQQL direct": 0.00793,
+"uude": 99.1,
+"QQQL": 4.02
+},
+"6": {
+"uude exchange": 107.0,
+"uude direct": 0.0549,
+"QQQL exchange": 3.92,
+"QQQL direct": 0.00883,
+"uude": 107.0,
+"QQQL": 3.92
+},
+"7": {
+"uude exchange": 263.0,
+"uude direct": 0.0598,
+"QQQL exchange": 122.0,
+"QQQL direct": 0.00883,
+"uude": 263.0,
+"QQQL": 122.0
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.1e+17,
+1.7e+17,
+9.1e+16,
+1.1e+16,
+750000000000000.0,
+200000000000000.0,
+100000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 1.31e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0955,
+"QQQL direct": 0.00704,
+"uude": 1.31e-29,
+"QQQL": 0.0955
+},
+"4": {
+"uude exchange": 1.31e-29,
+"uude direct": 5.3e-16,
+"QQQL exchange": 0.135,
+"QQQL direct": 0.00704,
+"uude": 5.3e-16,
+"QQQL": 0.135
+},
+"5": {
+"uude exchange": 89.0,
+"uude direct": 0.00223,
+"QQQL exchange": 7.17,
+"QQQL direct": 0.00704,
+"uude": 89.0,
+"QQQL": 7.17
+},
+"6": {
+"uude exchange": 88.0,
+"uude direct": 0.0753,
+"QQQL exchange": 7.12,
+"QQQL direct": 0.00662,
+"uude": 88.0,
+"QQQL": 7.12
+},
+"7": {
+"uude exchange": 212.0,
+"uude direct": 0.0776,
+"QQQL exchange": 233.0,
+"QQQL direct": 0.00662,
+"uude": 212.0,
+"QQQL": 233.0
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.3e+17,
+1.8e+17,
+9e+16,
+1.1e+16,
+760000000000000.0,
+190000000000000.0,
+150000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 3.14e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0902,
+"QQQL direct": 0.00534,
+"uude": 3.14e-29,
+"QQQL": 0.0902
+},
+"4": {
+"uude exchange": 3.14e-29,
+"uude direct": 3.12e-15,
+"QQQL exchange": 0.0905,
+"QQQL direct": 0.00534,
+"uude": 3.12e-15,
+"QQQL": 0.0905
+},
+"5": {
+"uude exchange": 43.7,
+"uude direct": 0.00139,
+"QQQL exchange": 5.32,
+"QQQL direct": 0.00534,
+"uude": 43.7,
+"QQQL": 5.32
+},
+"6": {
+"uude exchange": 44.9,
+"uude direct": 0.0588,
+"QQQL exchange": 5.27,
+"QQQL direct": 0.00547,
+"uude": 44.9,
+"QQQL": 5.27
+},
+"7": {
+"uude exchange": 115.0,
+"uude direct": 0.0565,
+"QQQL exchange": 127.0,
+"QQQL direct": 0.00547,
+"uude": 115.0,
+"QQQL": 127.0
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2.1e+17,
+1.7e+17,
+9.5e+16,
+9300000000000000.0,
+590000000000000.0,
+160000000000000.0,
+320000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 4.84e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.026,
+"QQQL direct": 0.000535,
+"uude": 4.84e-29,
+"QQQL": 0.026
+},
+"4": {
+"uude exchange": 4.84e-29,
+"uude direct": 2.95e-15,
+"QQQL exchange": 0.0266,
+"QQQL direct": 0.000535,
+"uude": 2.95e-15,
+"QQQL": 0.0266
+},
+"5": {
+"uude exchange": 49.9,
+"uude direct": 0.0029,
+"QQQL exchange": 1.79,
+"QQQL direct": 0.000535,
+"uude": 49.9,
+"QQQL": 1.79
+},
+"6": {
+"uude exchange": 50.9,
+"uude direct": 0.0816,
+"QQQL exchange": 1.79,
+"QQQL direct": 0.000527,
+"uude": 50.9,
+"QQQL": 1.79
+},
+"7": {
+"uude exchange": 122.0,
+"uude direct": 0.0812,
+"QQQL exchange": 228.0,
+"QQQL direct": 0.000527,
+"uude": 122.0,
+"QQQL": 228.0
+}
+},
+{
+"d pairs, GeV": [
+2.9e+17,
+2.1e+17,
+1.7e+17,
+9e+16,
+1e+16,
+870000000000000.0,
+220000000000000.0,
+160000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 4.36e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0131,
+"QQQL direct": 0.000109,
+"uude": 4.36e-29,
+"QQQL": 0.0131
+},
+"4": {
+"uude exchange": 4.36e-29,
+"uude direct": 5.86e-16,
+"QQQL exchange": 0.0884,
+"QQQL direct": 0.000109,
+"uude": 5.86e-16,
+"QQQL": 0.0884
+},
+"5": {
+"uude exchange": 49.7,
+"uude direct": 0.00212,
+"QQQL exchange": 0.762,
+"QQQL direct": 0.000109,
+"uude": 49.7,
+"QQQL": 0.762
+},
+"6": {
+"uude exchange": 48.9,
+"uude direct": 0.12,
+"QQQL exchange": 1.03,
+"QQQL direct": 0.000103,
+"uude": 48.9,
+"QQQL": 1.03
+},
+"7": {
+"uude exchange": 121.0,
+"uude direct": 0.13,
+"QQQL exchange": 145.0,
+"QQQL direct": 0.000103,
+"uude": 121.0,
+"QQQL": 145.0
+}
+},
+{
+"d pairs, GeV": [
+3.1e+17,
+2e+17,
+1.6e+17,
+9.3e+16,
+1e+16,
+790000000000000.0,
+310000000000000.0,
+330000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 3.66e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.066,
+"QQQL direct": 0.00303,
+"uude": 3.66e-29,
+"QQQL": 0.066
+},
+"4": {
+"uude exchange": 3.66e-29,
+"uude direct": 3.64e-15,
+"QQQL exchange": 0.0662,
+"QQQL direct": 0.00303,
+"uude": 3.64e-15,
+"QQQL": 0.0662
+},
+"5": {
+"uude exchange": 56.4,
+"uude direct": 0.00473,
+"QQQL exchange": 4.39,
+"QQQL direct": 0.00303,
+"uude": 56.4,
+"QQQL": 4.39
+},
+"6": {
+"uude exchange": 52.8,
+"uude direct": 0.0939,
+"QQQL exchange": 4.36,
+"QQQL direct": 0.00328,
+"uude": 52.8,
+"QQQL": 4.36
+},
+"7": {
+"uude exchange": 87.4,
+"uude direct": 0.0845,
+"QQQL exchange": 145.0,
+"QQQL direct": 0.00328,
+"uude": 87.4,
+"QQQL": 145.0
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2e+17,
+1.6e+17,
+9e+16,
+1.3e+16,
+610000000000000.0,
+270000000000000.0,
+230000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 7.67e-30,
+"uude direct": 0.0,
+"QQQL exchange": 0.206,
+"QQQL direct": 0.0252,
+"uude": 7.67e-30,
+"QQQL": 0.206
+},
+"4": {
+"uude exchange": 7.67e-30,
+"uude direct": 4.86e-16,
+"QQQL exchange": 0.206,
+"QQQL direct": 0.0252,
+"uude": 4.86e-16,
+"QQQL": 0.206
+},
+"5": {
+"uude exchange": 61.4,
+"uude direct": 0.000693,
+"QQQL exchange": 12.3,
+"QQQL direct": 0.0252,
+"uude": 61.4,
+"QQQL": 12.3
+},
+"6": {
+"uude exchange": 60.6,
+"uude direct": 0.0198,
+"QQQL exchange": 12.5,
+"QQQL direct": 0.0251,
+"uude": 60.6,
+"QQQL": 12.5
+},
+"7": {
+"uude exchange": 160.0,
+"uude direct": 0.0193,
+"QQQL exchange": 203.0,
+"QQQL direct": 0.0251,
+"uude": 160.0,
+"QQQL": 203.0
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.4e+17,
+1.9e+17,
+9e+16,
+1e+16,
+580000000000000.0,
+270000000000000.0,
+360000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 6,
+"L": 3
+},
+"3": {
+"uude exchange": 3.1e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0474,
+"QQQL direct": 0.00158,
+"uude": 3.1e-29,
+"QQQL": 0.0474
+},
+"4": {
+"uude exchange": 3.1e-29,
+"uude direct": 2.05e-15,
+"QQQL exchange": 0.0475,
+"QQQL direct": 0.00158,
+"uude": 2.05e-15,
+"QQQL": 0.0475
+},
+"5": {
+"uude exchange": 63.0,
+"uude direct": 0.000636,
+"QQQL exchange": 3.12,
+"QQQL direct": 0.00158,
+"uude": 63.0,
+"QQQL": 3.12
+},
+"6": {
+"uude exchange": 71.0,
+"uude direct": 0.0413,
+"QQQL exchange": 3.11,
+"QQQL direct": 0.00151,
+"uude": 71.0,
+"QQQL": 3.11
+},
+"7": {
+"uude exchange": 134.0,
+"uude direct": 0.0464,
+"QQQL exchange": 212.0,
+"QQQL direct": 0.00151,
+"uude": 134.0,
+"QQQL": 212.0
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M61, 38 values, only tested products beyond eight": {
+"draws": [
+{
+"d pairs, GeV": [
+3.2e+17,
+2.3e+17,
+1.8e+17,
+9.3e+16,
+1.1e+16,
+820000000000000.0,
+220000000000000.0,
+22000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 5.48e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.112,
+"QQQL direct": 0.00793,
+"uude": 5.48e-29,
+"QQQL": 0.112
+},
+"4": {
+"uude exchange": 5.48e-29,
+"uude direct": 2.33e-15,
+"QQQL exchange": 0.113,
+"QQQL direct": 0.00793,
+"uude": 2.33e-15,
+"QQQL": 0.113
+},
+"5": {
+"uude exchange": 0.574,
+"uude direct": 0.00225,
+"QQQL exchange": 0.114,
+"QQQL direct": 0.00793,
+"uude": 0.574,
+"QQQL": 0.114
+},
+"6": {
+"uude exchange": 0.618,
+"uude direct": 0.0545,
+"QQQL exchange": 0.102,
+"QQQL direct": 0.00883,
+"uude": 0.624,
+"QQQL": 0.102
+},
+"7": {
+"uude exchange": 1.68,
+"uude direct": 0.0552,
+"QQQL exchange": 0.85,
+"QQQL direct": 0.00883,
+"uude": 1.68,
+"QQQL": 0.85
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.1e+17,
+1.7e+17,
+9.1e+16,
+1.1e+16,
+750000000000000.0,
+200000000000000.0,
+22000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 4.09e-30,
+"uude direct": 0.0,
+"QQQL exchange": 0.0955,
+"QQQL direct": 0.00704,
+"uude": 4.09e-30,
+"QQQL": 0.0955
+},
+"4": {
+"uude exchange": 4.09e-30,
+"uude direct": 5.14e-16,
+"QQQL exchange": 0.177,
+"QQQL direct": 0.00704,
+"uude": 5.14e-16,
+"QQQL": 0.177
+},
+"5": {
+"uude exchange": 0.41,
+"uude direct": 0.00377,
+"QQQL exchange": 0.15,
+"QQQL direct": 0.00704,
+"uude": 0.41,
+"QQQL": 0.15
+},
+"6": {
+"uude exchange": 0.416,
+"uude direct": 0.0717,
+"QQQL exchange": 0.148,
+"QQQL direct": 0.00661,
+"uude": 0.41,
+"QQQL": 0.148
+},
+"7": {
+"uude exchange": 0.872,
+"uude direct": 0.0747,
+"QQQL exchange": 1.35,
+"QQQL direct": 0.00661,
+"uude": 0.872,
+"QQQL": 1.35
+}
+},
+{
+"d pairs, GeV": [
+2.8e+17,
+2.3e+17,
+1.8e+17,
+9e+16,
+1.1e+16,
+760000000000000.0,
+190000000000000.0,
+22000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 4.63e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0902,
+"QQQL direct": 0.00534,
+"uude": 4.63e-29,
+"QQQL": 0.0902
+},
+"4": {
+"uude exchange": 4.63e-29,
+"uude direct": 1.17e-15,
+"QQQL exchange": 0.111,
+"QQQL direct": 0.00534,
+"uude": 1.17e-15,
+"QQQL": 0.111
+},
+"5": {
+"uude exchange": 0.3,
+"uude direct": 0.000902,
+"QQQL exchange": 0.148,
+"QQQL direct": 0.00534,
+"uude": 0.3,
+"QQQL": 0.148
+},
+"6": {
+"uude exchange": 0.315,
+"uude direct": 0.0593,
+"QQQL exchange": 0.148,
+"QQQL direct": 0.00547,
+"uude": 0.313,
+"QQQL": 0.148
+},
+"7": {
+"uude exchange": 0.903,
+"uude direct": 0.0564,
+"QQQL exchange": 0.667,
+"QQQL direct": 0.00547,
+"uude": 0.904,
+"QQQL": 0.667
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2.1e+17,
+1.7e+17,
+9.5e+16,
+9300000000000000.0,
+590000000000000.0,
+160000000000000.0,
+21000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 4.49e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.026,
+"QQQL direct": 0.000536,
+"uude": 4.49e-29,
+"QQQL": 0.026
+},
+"4": {
+"uude exchange": 4.49e-29,
+"uude direct": 5.77e-15,
+"QQQL exchange": 0.201,
+"QQQL direct": 0.000536,
+"uude": 5.77e-15,
+"QQQL": 0.201
+},
+"5": {
+"uude exchange": 0.782,
+"uude direct": 0.00227,
+"QQQL exchange": 0.23,
+"QQQL direct": 0.000536,
+"uude": 0.782,
+"QQQL": 0.23
+},
+"6": {
+"uude exchange": 0.804,
+"uude direct": 0.0828,
+"QQQL exchange": 0.229,
+"QQQL direct": 0.000527,
+"uude": 0.804,
+"QQQL": 0.229
+},
+"7": {
+"uude exchange": 2.0,
+"uude direct": 0.0823,
+"QQQL exchange": 3.81,
+"QQQL direct": 0.000527,
+"uude": 2.0,
+"QQQL": 3.81
+}
+},
+{
+"d pairs, GeV": [
+2.9e+17,
+2.1e+17,
+1.7e+17,
+9e+16,
+1e+16,
+870000000000000.0,
+220000000000000.0,
+21000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 5.53e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0131,
+"QQQL direct": 0.000108,
+"uude": 5.53e-29,
+"QQQL": 0.0131
+},
+"4": {
+"uude exchange": 5.53e-29,
+"uude direct": 6.89e-16,
+"QQQL exchange": 0.204,
+"QQQL direct": 0.000108,
+"uude": 6.89e-16,
+"QQQL": 0.204
+},
+"5": {
+"uude exchange": 0.381,
+"uude direct": 0.00171,
+"QQQL exchange": 0.215,
+"QQQL direct": 0.000108,
+"uude": 0.381,
+"QQQL": 0.215
+},
+"6": {
+"uude exchange": 0.394,
+"uude direct": 0.121,
+"QQQL exchange": 0.217,
+"QQQL direct": 0.000103,
+"uude": 0.394,
+"QQQL": 0.217
+},
+"7": {
+"uude exchange": 0.736,
+"uude direct": 0.112,
+"QQQL exchange": 0.845,
+"QQQL direct": 0.000103,
+"uude": 0.736,
+"QQQL": 0.845
+}
+},
+{
+"d pairs, GeV": [
+3.1e+17,
+2e+17,
+1.6e+17,
+9.3e+16,
+1e+16,
+790000000000000.0,
+310000000000000.0,
+23000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 5.7e-30,
+"uude direct": 0.0,
+"QQQL exchange": 0.066,
+"QQQL direct": 0.00303,
+"uude": 5.7e-30,
+"QQQL": 0.066
+},
+"4": {
+"uude exchange": 5.7e-30,
+"uude direct": 1.8e-15,
+"QQQL exchange": 0.165,
+"QQQL direct": 0.00303,
+"uude": 1.8e-15,
+"QQQL": 0.165
+},
+"5": {
+"uude exchange": 0.809,
+"uude direct": 0.00503,
+"QQQL exchange": 0.195,
+"QQQL direct": 0.00303,
+"uude": 0.809,
+"QQQL": 0.195
+},
+"6": {
+"uude exchange": 0.76,
+"uude direct": 0.0931,
+"QQQL exchange": 0.193,
+"QQQL direct": 0.00328,
+"uude": 0.761,
+"QQQL": 0.193
+},
+"7": {
+"uude exchange": 1.12,
+"uude direct": 0.0863,
+"QQQL exchange": 1.92,
+"QQQL direct": 0.00328,
+"uude": 1.12,
+"QQQL": 1.92
+}
+},
+{
+"d pairs, GeV": [
+3.2e+17,
+2e+17,
+1.6e+17,
+9e+16,
+1.3e+16,
+610000000000000.0,
+270000000000000.0,
+22000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 3.51e-28,
+"uude direct": 0.0,
+"QQQL exchange": 0.207,
+"QQQL direct": 0.0252,
+"uude": 3.51e-28,
+"QQQL": 0.207
+},
+"4": {
+"uude exchange": 3.51e-28,
+"uude direct": 1.36e-15,
+"QQQL exchange": 0.206,
+"QQQL direct": 0.0252,
+"uude": 1.36e-15,
+"QQQL": 0.206
+},
+"5": {
+"uude exchange": 0.638,
+"uude direct": 0.00338,
+"QQQL exchange": 0.206,
+"QQQL direct": 0.0252,
+"uude": 0.638,
+"QQQL": 0.206
+},
+"6": {
+"uude exchange": 0.638,
+"uude direct": 0.0187,
+"QQQL exchange": 0.19,
+"QQQL direct": 0.0251,
+"uude": 0.639,
+"QQQL": 0.19
+},
+"7": {
+"uude exchange": 1.71,
+"uude direct": 0.0194,
+"QQQL exchange": 1.92,
+"QQQL direct": 0.0251,
+"uude": 1.71,
+"QQQL": 1.92
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.4e+17,
+1.9e+17,
+9e+16,
+1e+16,
+580000000000000.0,
+270000000000000.0,
+21000000000000.0
+],
+"light": {
+"Q": 4,
+"d": 3,
+"e": 5,
+"L": 3
+},
+"3": {
+"uude exchange": 1.94e-29,
+"uude direct": 0.0,
+"QQQL exchange": 0.0474,
+"QQQL direct": 0.00157,
+"uude": 1.94e-29,
+"QQQL": 0.0474
+},
+"4": {
+"uude exchange": 1.94e-29,
+"uude direct": 1.63e-15,
+"QQQL exchange": 0.313,
+"QQQL direct": 0.00157,
+"uude": 1.63e-15,
+"QQQL": 0.313
+},
+"5": {
+"uude exchange": 1.08,
+"uude direct": 0.00125,
+"QQQL exchange": 0.305,
+"QQQL direct": 0.00157,
+"uude": 1.08,
+"QQQL": 0.305
+},
+"6": {
+"uude exchange": 1.2,
+"uude direct": 0.041,
+"QQQL exchange": 0.305,
+"QQQL direct": 0.00151,
+"uude": 1.21,
+"QQQL": 0.305
+},
+"7": {
+"uude exchange": 2.53,
+"uude direct": 0.0468,
+"QQQL exchange": 3.55,
+"QQQL direct": 0.00151,
+"uude": 2.53,
+"QQQL": 3.55
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M61 lift": {
+"d (165, 106) (11, 12, 18, 22, 26, 27, 31, 31, 33)": "not covered",
+"d (165, 106) (12, 12, 18, 22, 26, 26, 31, 31, 33)": "not covered",
+"d (165, 106) (5, 12, 18, 22, 26, 31, 31, 33, 37)": "free",
+"d (165, 106) (5, 11, 18, 22, 27, 31, 31, 33, 37)": "free",
+"d (165, 106) (11, 11, 18, 22, 27, 27, 31, 31, 33)": "not covered",
+"d (165, 106) (2, 5, 9, 12, 12, 18, 22, 26, 31, 31)": "not covered",
+"d (165, 106) (2, 5, 9, 11, 12, 18, 22, 27, 31, 31)": "not covered",
+"d (165, 106) (2, 5, 10, 11, 12, 18, 22, 26, 31, 31)": "not covered",
+"d (165, 106) (2, 5, 5, 9, 12, 18, 22, 31, 31, 37)": "stopped"
+},
+"M1, 37 values, masses to 8": {
+"draws": [
+{
+"d pairs, GeV": [
+5.3e+17,
+4.2e+17,
+3e+17,
+1.9e+17,
+1.8e+17,
+5e+16,
+2.5e+16,
+29.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.18,
+"uude direct": 0.0732,
+"QQQL exchange": 3.17,
+"QQQL direct": 0.0174,
+"uude": 1.18,
+"QQQL": 3.17
+},
+"4": {
+"uude exchange": 1.18,
+"uude direct": 0.0591,
+"QQQL exchange": 3.17,
+"QQQL direct": 0.0801,
+"uude": 1.18,
+"QQQL": 3.17
+},
+"5": {
+"uude exchange": 1.18,
+"uude direct": 0.0791,
+"QQQL exchange": 3.17,
+"QQQL direct": 0.0801,
+"uude": 1.18,
+"QQQL": 3.17
+},
+"6": {
+"uude exchange": 1.18,
+"uude direct": 0.0801,
+"QQQL exchange": 3.17,
+"QQQL direct": 0.203,
+"uude": 1.18,
+"QQQL": 3.17
+},
+"7": {
+"uude exchange": 1.24,
+"uude direct": 0.0786,
+"QQQL exchange": 3.1,
+"QQQL direct": 0.203,
+"uude": 1.24,
+"QQQL": 3.1
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.5e+17,
+3.2e+17,
+1.8e+17,
+9.6e+16,
+6.9e+16,
+4.3e+16,
+24.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.38,
+"uude direct": 0.0178,
+"QQQL exchange": 4.47,
+"QQQL direct": 0.0179,
+"uude": 1.38,
+"QQQL": 4.47
+},
+"4": {
+"uude exchange": 1.35,
+"uude direct": 0.038,
+"QQQL exchange": 4.47,
+"QQQL direct": 0.0824,
+"uude": 1.35,
+"QQQL": 4.47
+},
+"5": {
+"uude exchange": 1.34,
+"uude direct": 0.0302,
+"QQQL exchange": 4.47,
+"QQQL direct": 0.0824,
+"uude": 1.34,
+"QQQL": 4.47
+},
+"6": {
+"uude exchange": 1.33,
+"uude direct": 0.03,
+"QQQL exchange": 4.47,
+"QQQL direct": 0.203,
+"uude": 1.33,
+"QQQL": 4.47
+},
+"7": {
+"uude exchange": 1.34,
+"uude direct": 0.0323,
+"QQQL exchange": 4.7,
+"QQQL direct": 0.203,
+"uude": 1.34,
+"QQQL": 4.7
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.2e+17,
+3e+17,
+1.6e+17,
+1.6e+17,
+9.3e+16,
+2.5e+16,
+28.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.37,
+"uude direct": 0.0264,
+"QQQL exchange": 3.99,
+"QQQL direct": 0.0177,
+"uude": 1.37,
+"QQQL": 3.99
+},
+"4": {
+"uude exchange": 1.37,
+"uude direct": 0.0312,
+"QQQL exchange": 3.99,
+"QQQL direct": 0.0814,
+"uude": 1.37,
+"QQQL": 3.99
+},
+"5": {
+"uude exchange": 1.37,
+"uude direct": 0.0376,
+"QQQL exchange": 3.99,
+"QQQL direct": 0.0814,
+"uude": 1.37,
+"QQQL": 3.99
+},
+"6": {
+"uude exchange": 1.37,
+"uude direct": 0.0375,
+"QQQL exchange": 3.99,
+"QQQL direct": 0.203,
+"uude": 1.37,
+"QQQL": 3.99
+},
+"7": {
+"uude exchange": 1.29,
+"uude direct": 0.0385,
+"QQQL exchange": 3.96,
+"QQQL direct": 0.203,
+"uude": 1.29,
+"QQQL": 3.96
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.1e+17,
+3e+17,
+1.7e+17,
+8.4e+16,
+6.9e+16,
+4.2e+16,
+32.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 2.68,
+"uude direct": 0.0592,
+"QQQL exchange": 2.92,
+"QQQL direct": 0.017,
+"uude": 2.68,
+"QQQL": 2.92
+},
+"4": {
+"uude exchange": 2.67,
+"uude direct": 0.0995,
+"QQQL exchange": 2.92,
+"QQQL direct": 0.0781,
+"uude": 2.67,
+"QQQL": 2.92
+},
+"5": {
+"uude exchange": 2.66,
+"uude direct": 0.104,
+"QQQL exchange": 2.92,
+"QQQL direct": 0.0781,
+"uude": 2.66,
+"QQQL": 2.92
+},
+"6": {
+"uude exchange": 2.66,
+"uude direct": 0.102,
+"QQQL exchange": 2.92,
+"QQQL direct": 0.203,
+"uude": 2.66,
+"QQQL": 2.92
+},
+"7": {
+"uude exchange": 2.7,
+"uude direct": 0.0968,
+"QQQL exchange": 2.83,
+"QQQL direct": 0.203,
+"uude": 2.7,
+"QQQL": 2.83
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.1e+17,
+3.2e+17,
+1.6e+17,
+1.5e+17,
+4.4e+16,
+2.9e+16,
+53.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.26,
+"uude direct": 0.0454,
+"QQQL exchange": 3.2,
+"QQQL direct": 0.0176,
+"uude": 1.26,
+"QQQL": 3.2
+},
+"4": {
+"uude exchange": 1.31,
+"uude direct": 0.0388,
+"QQQL exchange": 3.2,
+"QQQL direct": 0.0812,
+"uude": 1.31,
+"QQQL": 3.2
+},
+"5": {
+"uude exchange": 1.32,
+"uude direct": 0.0492,
+"QQQL exchange": 3.2,
+"QQQL direct": 0.0812,
+"uude": 1.32,
+"QQQL": 3.2
+},
+"6": {
+"uude exchange": 1.33,
+"uude direct": 0.0486,
+"QQQL exchange": 3.2,
+"QQQL direct": 0.203,
+"uude": 1.33,
+"QQQL": 3.2
+},
+"7": {
+"uude exchange": 1.24,
+"uude direct": 0.0485,
+"QQQL exchange": 3.31,
+"QQQL direct": 0.203,
+"uude": 1.24,
+"QQQL": 3.31
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.1e+17,
+2.8e+17,
+1.9e+17,
+1.7e+17,
+8.3e+16,
+3.3e+16,
+63.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.933,
+"uude direct": 0.0913,
+"QQQL exchange": 3.28,
+"QQQL direct": 0.0178,
+"uude": 0.933,
+"QQQL": 3.28
+},
+"4": {
+"uude exchange": 0.932,
+"uude direct": 0.117,
+"QQQL exchange": 3.28,
+"QQQL direct": 0.0817,
+"uude": 0.932,
+"QQQL": 3.28
+},
+"5": {
+"uude exchange": 0.932,
+"uude direct": 0.0996,
+"QQQL exchange": 3.28,
+"QQQL direct": 0.0817,
+"uude": 0.932,
+"QQQL": 3.28
+},
+"6": {
+"uude exchange": 0.929,
+"uude direct": 0.0992,
+"QQQL exchange": 3.28,
+"QQQL direct": 0.203,
+"uude": 0.929,
+"QQQL": 3.28
+},
+"7": {
+"uude exchange": 0.904,
+"uude direct": 0.101,
+"QQQL exchange": 3.25,
+"QQQL direct": 0.203,
+"uude": 0.903,
+"QQQL": 3.25
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.3e+17,
+3e+17,
+1.4e+17,
+1.1e+17,
+4.7e+16,
+2.5e+16,
+24.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.28,
+"uude direct": 0.0272,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.0147,
+"uude": 1.28,
+"QQQL": 3.03
+},
+"4": {
+"uude exchange": 1.28,
+"uude direct": 0.0231,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.0676,
+"uude": 1.28,
+"QQQL": 3.03
+},
+"5": {
+"uude exchange": 1.28,
+"uude direct": 0.0279,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.0676,
+"uude": 1.28,
+"QQQL": 3.03
+},
+"6": {
+"uude exchange": 1.28,
+"uude direct": 0.0279,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.203,
+"uude": 1.29,
+"QQQL": 3.03
+},
+"7": {
+"uude exchange": 1.28,
+"uude direct": 0.0259,
+"QQQL exchange": 3.19,
+"QQQL direct": 0.203,
+"uude": 1.28,
+"QQQL": 3.19
+}
+},
+{
+"d pairs, GeV": [
+5.3e+17,
+4.6e+17,
+2.6e+17,
+1.6e+17,
+1e+17,
+6.9e+16,
+2.8e+16,
+28.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.52,
+"uude direct": 0.0755,
+"QQQL exchange": 2.46,
+"QQQL direct": 0.0176,
+"uude": 1.52,
+"QQQL": 2.46
+},
+"4": {
+"uude exchange": 1.56,
+"uude direct": 0.0417,
+"QQQL exchange": 2.46,
+"QQQL direct": 0.0809,
+"uude": 1.56,
+"QQQL": 2.46
+},
+"5": {
+"uude exchange": 1.53,
+"uude direct": 0.0454,
+"QQQL exchange": 2.46,
+"QQQL direct": 0.0809,
+"uude": 1.53,
+"QQQL": 2.46
+},
+"6": {
+"uude exchange": 1.5,
+"uude direct": 0.0457,
+"QQQL exchange": 2.46,
+"QQQL direct": 0.203,
+"uude": 1.49,
+"QQQL": 2.46
+},
+"7": {
+"uude exchange": 1.5,
+"uude direct": 0.0504,
+"QQQL exchange": 2.29,
+"QQQL direct": 0.203,
+"uude": 1.49,
+"QQQL": 2.29
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M1, P1, masses to 8": {
+"draws": [
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.9e+16,
+2.8e+16,
+1.9e+16,
+7200000000000000.0,
+1700000000000000.0,
+8.8
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 4.76,
+"uude direct": 2.66e-11,
+"QQQL exchange": 9.51,
+"QQQL direct": 0.00824,
+"uude": 4.76,
+"QQQL": 9.51
+},
+"4": {
+"uude exchange": 4.76,
+"uude direct": 2.66e-11,
+"QQQL exchange": 9.51,
+"QQQL direct": 0.0548,
+"uude": 4.76,
+"QQQL": 9.51
+},
+"5": {
+"uude exchange": 4.76,
+"uude direct": 2.66e-11,
+"QQQL exchange": 9.51,
+"QQQL direct": 0.0548,
+"uude": 4.76,
+"QQQL": 9.51
+},
+"6": {
+"uude exchange": 4.76,
+"uude direct": 2.12e-08,
+"QQQL exchange": 9.51,
+"QQQL direct": 0.0605,
+"uude": 4.76,
+"QQQL": 9.51
+},
+"7": {
+"uude exchange": 4.79,
+"uude direct": 2.12e-08,
+"QQQL exchange": 9.46,
+"QQQL direct": 0.0605,
+"uude": 4.79,
+"QQQL": 9.46
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.5e+16,
+2.6e+16,
+1.8e+16,
+7000000000000000.0,
+1700000000000000.0,
+7.6
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.397,
+"uude direct": 4.38e-11,
+"QQQL exchange": 0.796,
+"QQQL direct": 0.0081,
+"uude": 0.397,
+"QQQL": 0.796
+},
+"4": {
+"uude exchange": 0.397,
+"uude direct": 4.36e-11,
+"QQQL exchange": 0.796,
+"QQQL direct": 0.0539,
+"uude": 0.397,
+"QQQL": 0.796
+},
+"5": {
+"uude exchange": 0.397,
+"uude direct": 4.36e-11,
+"QQQL exchange": 0.796,
+"QQQL direct": 0.0539,
+"uude": 0.397,
+"QQQL": 0.796
+},
+"6": {
+"uude exchange": 0.397,
+"uude direct": 2.3e-08,
+"QQQL exchange": 0.796,
+"QQQL direct": 0.0522,
+"uude": 0.397,
+"QQQL": 0.796
+},
+"7": {
+"uude exchange": 0.394,
+"uude direct": 2.3e-08,
+"QQQL exchange": 0.81,
+"QQQL direct": 0.0522,
+"uude": 0.394,
+"QQQL": 0.81
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.6e+17,
+8.9e+16,
+2.6e+16,
+2.5e+16,
+7400000000000000.0,
+1300000000000000.0,
+5.9
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 2.49,
+"uude direct": 1.93e-11,
+"QQQL exchange": 5.01,
+"QQQL direct": 0.00826,
+"uude": 2.49,
+"QQQL": 5.01
+},
+"4": {
+"uude exchange": 2.49,
+"uude direct": 1.97e-11,
+"QQQL exchange": 5.01,
+"QQQL direct": 0.0549,
+"uude": 2.49,
+"QQQL": 5.01
+},
+"5": {
+"uude exchange": 2.49,
+"uude direct": 2.1e-11,
+"QQQL exchange": 5.01,
+"QQQL direct": 0.0549,
+"uude": 2.49,
+"QQQL": 5.01
+},
+"6": {
+"uude exchange": 2.49,
+"uude direct": 6.61e-08,
+"QQQL exchange": 5.01,
+"QQQL direct": 0.0496,
+"uude": 2.49,
+"QQQL": 5.01
+},
+"7": {
+"uude exchange": 2.45,
+"uude direct": 6.61e-08,
+"QQQL exchange": 5.0,
+"QQQL direct": 0.0496,
+"uude": 2.45,
+"QQQL": 5.0
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.6e+16,
+2.6e+16,
+1.9e+16,
+7500000000000000.0,
+1700000000000000.0,
+5.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.907,
+"uude direct": 1.37e-11,
+"QQQL exchange": 1.82,
+"QQQL direct": 0.00824,
+"uude": 0.907,
+"QQQL": 1.82
+},
+"4": {
+"uude exchange": 0.907,
+"uude direct": 1.29e-11,
+"QQQL exchange": 1.82,
+"QQQL direct": 0.0548,
+"uude": 0.907,
+"QQQL": 1.82
+},
+"5": {
+"uude exchange": 0.907,
+"uude direct": 1.29e-11,
+"QQQL exchange": 1.82,
+"QQQL direct": 0.0548,
+"uude": 0.907,
+"QQQL": 1.82
+},
+"6": {
+"uude exchange": 0.907,
+"uude direct": 2.68e-08,
+"QQQL exchange": 1.82,
+"QQQL direct": 0.0535,
+"uude": 0.907,
+"QQQL": 1.82
+},
+"7": {
+"uude exchange": 0.91,
+"uude direct": 2.68e-08,
+"QQQL exchange": 1.8,
+"QQQL direct": 0.0535,
+"uude": 0.91,
+"QQQL": 1.8
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.7e+16,
+2.8e+16,
+1.5e+16,
+7600000000000000.0,
+1300000000000000.0,
+10.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 4.05,
+"uude direct": 8.97e-11,
+"QQQL exchange": 8.11,
+"QQQL direct": 0.00819,
+"uude": 4.05,
+"QQQL": 8.11
+},
+"4": {
+"uude exchange": 4.05,
+"uude direct": 8.98e-11,
+"QQQL exchange": 8.11,
+"QQQL direct": 0.0545,
+"uude": 4.05,
+"QQQL": 8.11
+},
+"5": {
+"uude exchange": 4.05,
+"uude direct": 8.98e-11,
+"QQQL exchange": 8.11,
+"QQQL direct": 0.0545,
+"uude": 4.05,
+"QQQL": 8.11
+},
+"6": {
+"uude exchange": 4.05,
+"uude direct": 5.65e-09,
+"QQQL exchange": 8.11,
+"QQQL direct": 0.0517,
+"uude": 4.05,
+"QQQL": 8.11
+},
+"7": {
+"uude exchange": 4.05,
+"uude direct": 5.65e-09,
+"QQQL exchange": 8.24,
+"QQQL direct": 0.0517,
+"uude": 4.05,
+"QQQL": 8.24
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.5e+16,
+2.7e+16,
+1.2e+16,
+3800000000000000.0,
+220000000000000.0,
+5.8
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.5,
+"uude direct": 2.24e-10,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.00827,
+"uude": 1.5,
+"QQQL": 3.03
+},
+"4": {
+"uude exchange": 1.5,
+"uude direct": 2.03e-10,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.055,
+"uude": 1.5,
+"QQQL": 3.03
+},
+"5": {
+"uude exchange": 1.5,
+"uude direct": 1.99e-10,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.055,
+"uude": 1.5,
+"QQQL": 3.03
+},
+"6": {
+"uude exchange": 1.5,
+"uude direct": 2.75e-09,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.055,
+"uude": 1.5,
+"QQQL": 3.03
+},
+"7": {
+"uude exchange": 1.48,
+"uude direct": 2.75e-09,
+"QQQL exchange": 3.03,
+"QQQL direct": 0.055,
+"uude": 1.48,
+"QQQL": 3.03
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.8e+16,
+2.7e+16,
+2.1e+16,
+7400000000000000.0,
+910000000000000.0,
+13.0
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.272,
+"uude direct": 3.65e-11,
+"QQQL exchange": 0.264,
+"QQQL direct": 0.00816,
+"uude": 0.272,
+"QQQL": 0.264
+},
+"4": {
+"uude exchange": 0.272,
+"uude direct": 3.64e-11,
+"QQQL exchange": 0.264,
+"QQQL direct": 0.0543,
+"uude": 0.272,
+"QQQL": 0.264
+},
+"5": {
+"uude exchange": 0.272,
+"uude direct": 3.64e-11,
+"QQQL exchange": 0.264,
+"QQQL direct": 0.0543,
+"uude": 0.272,
+"QQQL": 0.264
+},
+"6": {
+"uude exchange": 0.272,
+"uude direct": 2.33e-08,
+"QQQL exchange": 0.264,
+"QQQL direct": 0.0531,
+"uude": 0.272,
+"QQQL": 0.264
+},
+"7": {
+"uude exchange": 0.269,
+"uude direct": 2.33e-08,
+"QQQL exchange": 0.266,
+"QQQL direct": 0.0531,
+"uude": 0.269,
+"QQQL": 0.266
+}
+},
+{
+"d pairs, GeV": [
+3e+17,
+2.5e+17,
+8.6e+16,
+2.7e+16,
+9600000000000000.0,
+2200000000000000.0,
+2000000000000000.0,
+8.2
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.3,
+"uude direct": 3.76e-10,
+"QQQL exchange": 2.63,
+"QQQL direct": 0.00824,
+"uude": 1.3,
+"QQQL": 2.63
+},
+"4": {
+"uude exchange": 1.3,
+"uude direct": 3.76e-10,
+"QQQL exchange": 2.63,
+"QQQL direct": 0.0548,
+"uude": 1.3,
+"QQQL": 2.63
+},
+"5": {
+"uude exchange": 1.3,
+"uude direct": 3.76e-10,
+"QQQL exchange": 2.63,
+"QQQL direct": 0.0548,
+"uude": 1.3,
+"QQQL": 2.63
+},
+"6": {
+"uude exchange": 1.3,
+"uude direct": 6.68e-08,
+"QQQL exchange": 2.63,
+"QQQL direct": 0.0531,
+"uude": 1.3,
+"QQQL": 2.63
+},
+"7": {
+"uude exchange": 1.29,
+"uude direct": 6.68e-08,
+"QQQL exchange": 2.59,
+"QQQL direct": 0.0531,
+"uude": 1.29,
+"QQQL": 2.59
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"M1, P2, masses to 8": {
+"draws": [
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+6200000000000000.0,
+1400000000000000.0,
+340000000000000.0,
+6.4
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.395,
+"uude direct": 1.3e-10,
+"QQQL exchange": 0.79,
+"QQQL direct": 0.0109,
+"uude": 0.395,
+"QQQL": 0.79
+},
+"4": {
+"uude exchange": 0.395,
+"uude direct": 1.3e-10,
+"QQQL exchange": 0.79,
+"QQQL direct": 0.0353,
+"uude": 0.395,
+"QQQL": 0.79
+},
+"5": {
+"uude exchange": 0.395,
+"uude direct": 1.3e-10,
+"QQQL exchange": 0.79,
+"QQQL direct": 0.0353,
+"uude": 0.395,
+"QQQL": 0.79
+},
+"6": {
+"uude exchange": 0.395,
+"uude direct": 2.77e-09,
+"QQQL exchange": 0.79,
+"QQQL direct": 0.0358,
+"uude": 0.395,
+"QQQL": 0.79
+},
+"7": {
+"uude exchange": 0.395,
+"uude direct": 2.77e-09,
+"QQQL exchange": 0.79,
+"QQQL direct": 0.0358,
+"uude": 0.395,
+"QQQL": 0.79
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+1.1e+16,
+4300000000000000.0,
+1400000000000000.0,
+7.6
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.25,
+"uude direct": 1.5e-11,
+"QQQL exchange": 2.7,
+"QQQL direct": 0.0107,
+"uude": 1.25,
+"QQQL": 2.7
+},
+"4": {
+"uude exchange": 1.25,
+"uude direct": 1.41e-11,
+"QQQL exchange": 2.7,
+"QQQL direct": 0.0348,
+"uude": 1.25,
+"QQQL": 2.7
+},
+"5": {
+"uude exchange": 1.25,
+"uude direct": 1.39e-11,
+"QQQL exchange": 2.7,
+"QQQL direct": 0.0348,
+"uude": 1.25,
+"QQQL": 2.7
+},
+"6": {
+"uude exchange": 1.25,
+"uude direct": 2.81e-09,
+"QQQL exchange": 2.7,
+"QQQL direct": 0.0307,
+"uude": 1.25,
+"QQQL": 2.7
+},
+"7": {
+"uude exchange": 1.25,
+"uude direct": 2.81e-09,
+"QQQL exchange": 2.71,
+"QQQL direct": 0.0307,
+"uude": 1.25,
+"QQQL": 2.71
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+7500000000000000.0,
+3000000000000000.0,
+1100000000000000.0,
+5.5
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.83,
+"uude direct": 5.44e-11,
+"QQQL exchange": 3.72,
+"QQQL direct": 0.0113,
+"uude": 1.83,
+"QQQL": 3.72
+},
+"4": {
+"uude exchange": 1.83,
+"uude direct": 5.41e-11,
+"QQQL exchange": 3.72,
+"QQQL direct": 0.0367,
+"uude": 1.83,
+"QQQL": 3.72
+},
+"5": {
+"uude exchange": 1.83,
+"uude direct": 5.39e-11,
+"QQQL exchange": 3.72,
+"QQQL direct": 0.0367,
+"uude": 1.83,
+"QQQL": 3.72
+},
+"6": {
+"uude exchange": 1.83,
+"uude direct": 8.55e-09,
+"QQQL exchange": 3.72,
+"QQQL direct": 0.0342,
+"uude": 1.83,
+"QQQL": 3.72
+},
+"7": {
+"uude exchange": 1.82,
+"uude direct": 8.55e-09,
+"QQQL exchange": 3.72,
+"QQQL direct": 0.0342,
+"uude": 1.82,
+"QQQL": 3.72
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+9100000000000000.0,
+4100000000000000.0,
+1400000000000000.0,
+3.4
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.786,
+"uude direct": 2.24e-11,
+"QQQL exchange": 1.74,
+"QQQL direct": 0.0108,
+"uude": 0.786,
+"QQQL": 1.74
+},
+"4": {
+"uude exchange": 0.786,
+"uude direct": 2.58e-11,
+"QQQL exchange": 1.74,
+"QQQL direct": 0.0353,
+"uude": 0.786,
+"QQQL": 1.74
+},
+"5": {
+"uude exchange": 0.786,
+"uude direct": 2.55e-11,
+"QQQL exchange": 1.74,
+"QQQL direct": 0.0353,
+"uude": 0.786,
+"QQQL": 1.74
+},
+"6": {
+"uude exchange": 0.786,
+"uude direct": 3.19e-09,
+"QQQL exchange": 1.74,
+"QQQL direct": 0.0382,
+"uude": 0.786,
+"QQQL": 1.74
+},
+"7": {
+"uude exchange": 0.787,
+"uude direct": 3.19e-09,
+"QQQL exchange": 1.74,
+"QQQL direct": 0.0382,
+"uude": 0.787,
+"QQQL": 1.74
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+9700000000000000.0,
+4000000000000000.0,
+1000000000000000.0,
+6.5
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.69,
+"uude direct": 1.63e-11,
+"QQQL exchange": 3.39,
+"QQQL direct": 0.00991,
+"uude": 1.69,
+"QQQL": 3.39
+},
+"4": {
+"uude exchange": 1.69,
+"uude direct": 1.57e-11,
+"QQQL exchange": 3.39,
+"QQQL direct": 0.0323,
+"uude": 1.69,
+"QQQL": 3.39
+},
+"5": {
+"uude exchange": 1.69,
+"uude direct": 1.57e-11,
+"QQQL exchange": 3.39,
+"QQQL direct": 0.0323,
+"uude": 1.69,
+"QQQL": 3.39
+},
+"6": {
+"uude exchange": 1.69,
+"uude direct": 7.34e-10,
+"QQQL exchange": 3.39,
+"QQQL direct": 0.0325,
+"uude": 1.69,
+"QQQL": 3.39
+},
+"7": {
+"uude exchange": 1.69,
+"uude direct": 7.34e-10,
+"QQQL exchange": 3.41,
+"QQQL direct": 0.0325,
+"uude": 1.69,
+"QQQL": 3.41
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+1e+17,
+1.7e+16,
+1.5e+16,
+4400000000000000.0,
+180000000000000.0,
+8.7
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 2.78,
+"uude direct": 4.95e-11,
+"QQQL exchange": 3.78,
+"QQQL direct": 0.0114,
+"uude": 2.78,
+"QQQL": 3.78
+},
+"4": {
+"uude exchange": 2.78,
+"uude direct": 4.58e-11,
+"QQQL exchange": 3.78,
+"QQQL direct": 0.0371,
+"uude": 2.78,
+"QQQL": 3.78
+},
+"5": {
+"uude exchange": 2.78,
+"uude direct": 4.66e-11,
+"QQQL exchange": 3.78,
+"QQQL direct": 0.0371,
+"uude": 2.78,
+"QQQL": 3.78
+},
+"6": {
+"uude exchange": 2.78,
+"uude direct": 3.14e-10,
+"QQQL exchange": 3.78,
+"QQQL direct": 0.0365,
+"uude": 2.78,
+"QQQL": 3.78
+},
+"7": {
+"uude exchange": 2.78,
+"uude direct": 3.14e-10,
+"QQQL exchange": 3.78,
+"QQQL direct": 0.0365,
+"uude": 2.78,
+"QQQL": 3.78
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.8e+16,
+1.7e+16,
+6100000000000000.0,
+2800000000000000.0,
+740000000000000.0,
+2.5
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 1.22,
+"uude direct": 3.73e-11,
+"QQQL exchange": 2.5,
+"QQQL direct": 0.00941,
+"uude": 1.22,
+"QQQL": 2.5
+},
+"4": {
+"uude exchange": 1.22,
+"uude direct": 3.99e-11,
+"QQQL exchange": 2.5,
+"QQQL direct": 0.0307,
+"uude": 1.22,
+"QQQL": 2.5
+},
+"5": {
+"uude exchange": 1.22,
+"uude direct": 4.01e-11,
+"QQQL exchange": 2.5,
+"QQQL direct": 0.0307,
+"uude": 1.22,
+"QQQL": 2.5
+},
+"6": {
+"uude exchange": 1.22,
+"uude direct": 3e-09,
+"QQQL exchange": 2.5,
+"QQQL direct": 0.0293,
+"uude": 1.22,
+"QQQL": 2.5
+},
+"7": {
+"uude exchange": 1.22,
+"uude direct": 3e-09,
+"QQQL exchange": 2.51,
+"QQQL direct": 0.0293,
+"uude": 1.22,
+"QQQL": 2.51
+}
+},
+{
+"d pairs, GeV": [
+3.3e+17,
+2.9e+17,
+9.9e+16,
+1.7e+16,
+1.3e+16,
+4400000000000000.0,
+1700000000000000.0,
+4.8
+],
+"light": {
+"Q": 3,
+"d": 4,
+"e": 3,
+"L": 3
+},
+"3": {
+"uude exchange": 0.728,
+"uude direct": 1.21e-11,
+"QQQL exchange": 1.44,
+"QQQL direct": 0.0108,
+"uude": 0.728,
+"QQQL": 1.44
+},
+"4": {
+"uude exchange": 0.728,
+"uude direct": 1.12e-11,
+"QQQL exchange": 1.44,
+"QQQL direct": 0.0352,
+"uude": 0.728,
+"QQQL": 1.44
+},
+"5": {
+"uude exchange": 0.728,
+"uude direct": 1.12e-11,
+"QQQL exchange": 1.44,
+"QQQL direct": 0.0352,
+"uude": 0.728,
+"QQQL": 1.44
+},
+"6": {
+"uude exchange": 0.728,
+"uude direct": 8.73e-09,
+"QQQL exchange": 1.44,
+"QQQL direct": 0.0343,
+"uude": 0.728,
+"QQQL": 1.44
+},
+"7": {
+"uude exchange": 0.726,
+"uude direct": 8.73e-09,
+"QQQL exchange": 1.44,
+"QQQL direct": 0.0343,
+"uude": 0.726,
+"QQQL": 1.44
+}
+}
+],
+"listed": {
+"Q": 9,
+"d": 11,
+"e": 11,
+"L": 9,
+"ued": 7,
+"udd": 7,
+"QQd": 7,
+"QLd": 7,
+"uude": 7,
+"QQQL": 7
+}
+},
+"table": {
+"M56, 28 values": {
+"k": [
+0.0526,
+0.0904
+],
+"largest k by length 3..7": [
+0.0,
+0.0,
+0.0,
+0.0904,
+0.0904
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+4936266.468844524,
+6471276.237821947
+],
+"floor, K+ only": [
+3076726.022187407,
+4033482.4149658196
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.3529818842114374e+39,
+6.949986422702849e+39
+],
+[
+1.2667373294945085e+40,
+3.741553345646837e+40
+],
+[
+7.551738479063403e+40,
+2.2305518053269075e+41
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+987253.2937689048,
+1294255.2475643894
+],
+"floor, K+ only": [
+615345.2044374815,
+806696.482993164
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.4706136776321478e+42,
+4.343741514189279e+42
+],
+[
+7.917108309340679e+42,
+2.3384708410292733e+43
+],
+[
+4.7198365494146245e+43,
+1.3940948783293175e+44
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+4061121108.573131,
+6979569357.699828
+],
+"floor, K+ only": [
+1577707169.2675245,
+2711496731.973083
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+6.458789122225101e+36,
+1.9077281048259712e+37
+],
+[
+2.2751489258871386e+38,
+6.720091748535407e+38
+],
+[
+2.2002586960813623e+40,
+6.498888991371949e+40
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+162444844.3429252,
+279182774.3079931
+],
+"floor, K+ only": [
+63108286.770700954,
+108459869.27892332
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+4.036743201390688e+39,
+1.192330065516233e+40
+],
+[
+1.4219680786794617e+41,
+4.2000573428346335e+41
+],
+[
+1.3751616850508517e+43,
+4.061805619607472e+43
+]
+]
+}
+},
+"M61, 38 values": {
+"k": [
+0.702,
+4.14
+],
+"largest k by length 3..7": [
+0.203,
+0.331,
+0.948,
+1.69,
+4.14
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+18033261.46842006,
+43793120.702396706
+],
+"floor, K+ only": [
+11239953.34834203,
+27295818.592507564
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.1219015866693125e+36,
+3.9019456893363964e+37
+],
+[
+6.039802641019541e+36,
+2.1006282689673462e+38
+],
+[
+3.6006683428471365e+37,
+1.2523034538896345e+39
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+3606652.2936840113,
+8758624.140479341
+],
+"floor, K+ only": [
+2247990.669668406,
+5459163.718501513
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+7.0118849166832e+38,
+2.438716055835247e+40
+],
+[
+3.774876650637211e+39,
+1.312892668104591e+41
+],
+[
+2.2504177142794613e+40,
+7.826896586810216e+41
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+54199753198.067245,
+319639570142.4479
+],
+"floor, K+ only": [
+21056091878.817524,
+124176952105.84695
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+2,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.079550171129026e+33,
+1.0710598557049676e+35
+],
+[
+1.0847908379529181e+35,
+3.772875432459525e+36
+],
+[
+1.0490831819743907e+37,
+3.648685097070696e+38
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+2167990127.92269,
+12785582805.697916
+],
+"floor, K+ only": [
+842243675.152701,
+4967078084.233878
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.9247188569556416e+36,
+6.694124098156046e+37
+],
+[
+6.779942737205739e+37,
+2.358047145287203e+39
+],
+[
+6.556769887339941e+39,
+2.2804281856691845e+41
+]
+]
+}
+},
+"M62, point 0": {
+"k": [
+199.0,
+2480.0
+],
+"largest k by length 3..7": [
+2420.0,
+2420.0,
+2390.0,
+2470.0,
+2480.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+303621318.4414054,
+1071843957.6251264
+],
+"floor, K+ only": [
+189244162.00695676,
+668069727.7919645
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.1264542850672056e+30,
+4.8556714312460085e+32
+],
+[
+1.6831393298975434e+31,
+2.6140703857482995e+33
+],
+[
+1.0034146580557814e+32,
+1.5583953720628955e+34
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+60724263.68828108,
+214368791.5250253
+],
+"floor, K+ only": [
+37848832.40139135,
+133613945.55839293
+],
+"room": "touching",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+4,
+6,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.9540339281670024e+33,
+3.0347946445287565e+35
+],
+[
+1.051962081185964e+34,
+1.6337939910926873e+36
+],
+[
+6.27134161284863e+34,
+9.739971075393097e+36
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+15364317502016.217,
+191474911582915.66
+],
+"floor, K+ only": [
+5968892142285.881,
+74386193532004.94
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+8.581922820155285e+27,
+1.3328516480160364e+30
+],
+[
+3.0230360702032123e+29,
+4.695053419403002e+31
+],
+[
+2.923527917821323e+31,
+4.5405080946865635e+33
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+614572700080.6487,
+7658996463316.627
+],
+"floor, K+ only": [
+238755685691.43524,
+2975447741280.198
+],
+"room": "touching",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+7
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+5.363701762597051e+30,
+8.330322800100226e+32
+],
+[
+1.8893975438770064e+32,
+2.934408387126877e+34
+],
+[
+1.827204948638326e+34,
+2.8378175591791024e+36
+]
+]
+}
+},
+"M62, point 1": {
+"k": [
+121.0,
+1270.0
+],
+"largest k by length 3..7": [
+1240.0,
+1240.0,
+1270.0,
+1260.0,
+1270.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+236754590.6912594,
+767021582.0716102
+],
+"floor, K+ only": [
+147566792.56471264,
+478076958.7772039
+],
+"room": "touching",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+1
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.1921969393562737e+31,
+1.313362778148852e+33
+],
+[
+6.418240519934185e+31,
+7.070541721604977e+33
+],
+[
+3.8262765905550715e+32,
+4.21515027177534e+34
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+47350918.138251886,
+153404316.41432205
+],
+"floor, K+ only": [
+29513358.51294253,
+95615391.75544079
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+6,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+7.451230870976709e+33,
+8.208517363430323e+35
+],
+[
+4.0114003249588646e+34,
+4.419088576003108e+36
+],
+[
+2.391422869096921e+35,
+2.634468919859587e+37
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+9342122702230.967,
+98053684560606.0
+],
+"floor, K+ only": [
+3629326377972.8223,
+38092929752276.73
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.2725065480242455e+28,
+3.605099249578789e+30
+],
+[
+1.1527609303848863e+30,
+1.2699187928541647e+32
+],
+[
+1.1148159281894885e+32,
+1.2281173489357461e+34
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+373684908089.2386,
+3922147382424.2397
+],
+"floor, K+ only": [
+145173055118.91287,
+1523717190091.0688
+],
+"room": "touching",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+1,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.045316592515154e+31,
+2.2531870309867435e+33
+],
+[
+7.204755814905543e+32,
+7.9369924553385325e+34
+],
+[
+6.967599551184305e+34,
+7.675733430848417e+36
+]
+]
+}
+},
+"M62, point 2": {
+"k": [
+4240.0,
+28300.0
+],
+"largest k by length 3..7": [
+28500.0,
+28500.0,
+28500.0,
+28500.0,
+28300.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+1401485638.9694655,
+3620753351.635356
+],
+"floor, K+ only": [
+873532124.4010245,
+2256779719.492418
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.400947000821252e+28,
+1.0696057557670285e+30
+],
+[
+1.2925595443321604e+29,
+5.758265916808607e+30
+],
+[
+7.705679322886128e+29,
+3.432828360240674e+31
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+280297127.7938931,
+724150670.3270711
+],
+"floor, K+ only": [
+174706424.8802049,
+451355943.89848346
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.5005918755132833e+31,
+6.685035973543933e+32
+],
+[
+8.078497152076008e+31,
+3.5989161980053813e+33
+],
+[
+4.816049576803833e+32,
+2.145517725150422e+34
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+327360332706275.1,
+2184975805563110.0
+],
+"floor, K+ only": [
+127176395393427.8,
+848842450385379.0
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+6.590450388078646e+25,
+2.9360013635347917e+27
+],
+[
+2.3215274315046805e+27,
+1.0342248712941567e+29
+],
+[
+2.245110577703338e+29,
+1.000181676406654e+31
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+13094413308251.004,
+87399032222524.4
+],
+"floor, K+ only": [
+5087055815737.111,
+33953698015415.16
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+4.119031492549154e+28,
+1.8350008522092452e+30
+],
+[
+1.4509546446904246e+30,
+6.463905445588481e+31
+],
+[
+1.4031941110645863e+32,
+6.25113547754159e+33
+]
+]
+}
+},
+"M62, point 3": {
+"k": [
+16700.0,
+241000.0
+],
+"largest k by length 3..7": [
+241000.0,
+241000.0,
+241000.0,
+241000.0,
+241000.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+2781403258.9602857,
+10566088522.86133
+],
+"floor, K+ only": [
+1733621116.0908275,
+6585738374.580257
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.310711667305544e+26,
+6.8948131646446035e+28
+],
+[
+1.7823350380678443e+27,
+3.711850598659631e+29
+],
+[
+1.0625508364019687e+28,
+2.2128443160049753e+30
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+556280651.7920572,
+2113217704.5722663
+],
+"floor, K+ only": [
+346724223.2181655,
+1317147674.9160516
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.0691947920659648e+29,
+4.309258227902875e+31
+],
+[
+1.113959398792402e+30,
+2.3199066241622692e+32
+],
+[
+6.640942727512306e+30,
+1.3830276975031094e+33
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+1289367348159149.8,
+1.8607037778823656e+16
+],
+"floor, K+ only": [
+500907029026001.0,
+7228658323069834.0
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+9.087697889685627e+23,
+1.8925833881846987e+26
+],
+[
+3.2011985065990322e+25,
+6.666743535507848e+27
+],
+[
+3.095825847655562e+27,
+6.447296821602879e+29
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+51574693926365.984,
+744281511152946.2
+],
+"floor, K+ only": [
+20036281161040.04,
+289146332922793.4
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+5.6798111810535144e+26,
+1.1828646176154368e+29
+],
+[
+2.000749066624395e+28,
+4.166714709692405e+30
+],
+[
+1.934891154784726e+30,
+4.0295605135017984e+32
+]
+]
+}
+},
+"M1, 37 values": {
+"k": [
+2820.0,
+35100.0
+],
+"largest k by length 3..7": [
+37100.0,
+37100.0,
+37100.0,
+36600.0,
+35100.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+1142958015.7641704,
+4032359849.9414926
+],
+"floor, K+ only": [
+712394416.2180659,
+2513329975.081915
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.5607782757345585e+28,
+2.4180051852116765e+30
+],
+[
+8.40251307586939e+28,
+1.301742887002898e+31
+],
+[
+5.009213815558539e+29,
+7.7604264283817155e+31
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+228591603.1528341,
+806471969.9882985
+],
+"floor, K+ only": [
+142478883.24361318,
+502665995.016383
+],
+"room": "touching",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+2
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+9.754864223340989e+30,
+1.5112532407572974e+33
+],
+[
+5.251570672418368e+31,
+8.13589304376811e+33
+],
+[
+3.1307586347240867e+32,
+4.850266517738571e+34
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+217725504299928.28,
+2709987659903363.0
+],
+"floor, K+ only": [
+84584300709779.81,
+1052804593940876.5
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+4.284239422819868e+25,
+6.637274044701356e+27
+],
+[
+1.509150172983809e+27,
+2.338021357851445e+29
+],
+[
+1.4594740388282774e+29,
+2.2610615796197707e+31
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+8709020171997.13,
+108399506396134.5
+],
+"floor, K+ only": [
+3383372028391.192,
+42112183757635.055
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.677649639262418e+28,
+4.1482962779383487e+30
+],
+[
+9.43218858114881e+29,
+1.461263348657154e+32
+],
+[
+9.121712742676736e+31,
+1.413163487262357e+34
+]
+]
+}
+},
+"M1, P1": {
+"k": [
+434000.0,
+481000.0
+],
+"largest k by length 3..7": [
+481000.0,
+481000.0,
+481000.0,
+481000.0,
+481000.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+14179162780.716688,
+14927196910.071705
+],
+"floor, K+ only": [
+8837731790.940773,
+9303974058.41091
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+8.311229824766202e+25,
+1.0208830318586785e+26
+],
+[
+4.47438424566018e+26,
+5.495965158849118e+26
+],
+[
+2.6674337995194857e+27,
+3.27645602630459e+27
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+2835832556.1433377,
+2985439382.014341
+],
+"floor, K+ only": [
+1767546358.1881545,
+1860794811.6821818
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+5.194518640478877e+28,
+6.380518949116745e+28
+],
+[
+2.7964901535376117e+29,
+3.434978224280699e+29
+],
+[
+1.6671461246996792e+30,
+2.047785016440369e+30
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+3.3508109527010236e+16,
+3.713686793200905e+16
+],
+"floor, K+ only": [
+1.3017583868100864e+16,
+1.4427322213263864e+16
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.2813809636491477e+23,
+2.8022605127037663e+23
+],
+[
+8.036307349197932e+24,
+9.871138188418653e+24
+],
+[
+7.771779213336845e+26,
+9.546213609212483e+26
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+1340324381080409.5,
+1485474717280361.8
+],
+"floor, K+ only": [
+520703354724034.56,
+577092888530554.5
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.4258631022807177e+26,
+1.7514128204398543e+26
+],
+[
+5.022692093248709e+27,
+6.169461367761659e+27
+],
+[
+4.8573620083355285e+29,
+5.966383505757801e+29
+]
+]
+}
+},
+"M1, P2": {
+"k": [
+953000.0,
+1040000.0
+],
+"largest k by length 3..7": [
+1040000.0,
+1040000.0,
+1040000.0,
+1040000.0,
+1040000.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+21011263726.8595,
+21949386870.31645
+],
+"floor, K+ only": [
+13096112674.525702,
+13680835542.650337
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.7778240047038951e+25,
+2.1172378202459265e+25
+],
+[
+9.570987550482473e+25,
+1.1398235576394688e+26
+],
+[
+5.705807611784646e+26,
+6.795133623324888e+26
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+4202252745.3719,
+4389877374.06329
+],
+"floor, K+ only": [
+2619222534.90514,
+2736167108.5300674
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.1111400029399346e+28,
+1.323273637653705e+28
+],
+[
+5.9818672190515436e+28,
+7.1238972352466835e+28
+],
+[
+3.566129757365403e+29,
+4.246958514578057e+29
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+7.357886723327363e+16,
+8.029593066380334e+16
+],
+"floor, K+ only": [
+2.8584694530645444e+16,
+3.1194210190840784e+16
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+4.880016467555755e+22,
+5.811686309327817e+22
+],
+[
+1.7190163689143705e+24,
+2.0472029066192734e+24
+],
+[
+1.6624321473528346e+26,
+1.9798158910303983e+26
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+2943154689330945.5,
+3211837226552133.5
+],
+"floor, K+ only": [
+1143387781225818.0,
+1247768407633631.2
+],
+"room": "no",
+"room, K+ only": "no",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.0500102922223485e+25,
+3.6323039433298845e+25
+],
+[
+1.0743852305714818e+27,
+1.2795018166370454e+27
+],
+[
+1.0390200920955219e+29,
+1.2373849318939982e+29
+]
+]
+}
+},
+"M61, 38 values, masses to 8": {
+"k": [
+127.0,
+263.0
+],
+"largest k by length 3..7": [
+0.206,
+0.206,
+99.1,
+107.0,
+263.0
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+242553521.38520604,
+349046749.38637364
+],
+"floor, K+ only": [
+151181208.65823913,
+217557383.41418278
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.7799945690811397e+32,
+1.1921969393562731e+33
+],
+[
+1.4966213382587344e+33,
+6.418240519934181e+33
+],
+[
+8.922207221307632e+33,
+3.826276590555072e+34
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+48510704.277041204,
+69809349.87727472
+],
+"floor, K+ only": [
+30236241.731647823,
+43511476.682836555
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.7374966056757124e+35,
+7.451230870976712e+35
+],
+[
+9.35388336411709e+35,
+4.011400324958865e+36
+],
+[
+5.57637951331727e+36,
+2.391422869096921e+37
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+9805368456060.602,
+20305605542865.652
+],
+"floor, K+ only": [
+3809292975227.673,
+7888535846337.621
+],
+"room": "no",
+"room, K+ only": "touching",
+"draws with room at the central / one / two error ceiling": [
+0,
+0,
+0
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+7.630912419303889e+29,
+3.272506548024245e+30
+],
+[
+2.6880366994141636e+31,
+1.1527609303848863e+32
+],
+[
+2.599555596548781e+33,
+1.1148159281894885e+34
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+392214738242.42395,
+812224221714.626
+],
+"floor, K+ only": [
+152371719009.10687,
+315541433853.5048
+],
+"room": "touching",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+0,
+3,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+4.76932026206493e+32,
+2.0453165925151545e+33
+],
+[
+1.6800229371338528e+34,
+7.204755814905542e+34
+],
+[
+1.6247222478429887e+36,
+6.967599551184307e+36
+]
+]
+}
+},
+"M61, 38 values, only tested products beyond eight": {
+"k": [
+0.845,
+3.81
+],
+"largest k by length 3..7": [
+0.207,
+0.313,
+1.08,
+1.21,
+3.81
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+19784909.9564805,
+42011502.259392105
+],
+"floor, K+ only": [
+12331738.510053998,
+26185353.4545742
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.3246632659514153e+36,
+2.6930351787230617e+37
+],
+[
+7.131378355482429e+36,
+1.449806398179594e+38
+],
+[
+4.2514184339500816e+37,
+8.64311685572113e+38
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+3956981.9912961004,
+8402300.451878421
+],
+"floor, K+ only": [
+2466347.7020108,
+5237070.69091484
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+8.279145412196342e+38,
+1.6831469867019116e+40
+],
+[
+4.4571114721765166e+39,
+9.061289988622457e+40
+],
+[
+2.6571365212188e+40,
+5.401948034825698e+41
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+65240443664.34021,
+294161053681.818
+],
+"floor, K+ only": [
+25345295780.058136,
+114278789256.83017
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+2,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.6361183866936065e+33,
+7.392214294048956e+34
+],
+[
+1.2808454782054298e+35,
+2.6039537895980998e+36
+],
+[
+1.2386843646549876e+37,
+2.5182404125581406e+38
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+2609617746.5736084,
+11766442147.27272
+],
+"floor, K+ only": [
+1013811831.2023253,
+4571151570.273207
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.2725739916835043e+36,
+4.620133933780598e+37
+],
+[
+8.005284238783936e+37,
+1.627471118498813e+39
+],
+[
+7.741777279093673e+39,
+1.5739002578488379e+41
+]
+]
+}
+},
+"M1, 37 values, masses to 8": {
+"k": [
+2.29,
+4.7
+],
+"largest k by length 3..7": [
+4.47,
+4.47,
+4.47,
+4.47,
+4.7
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+32570427.94115336,
+46661065.600769155
+],
+"floor, K+ only": [
+20300825.296366848,
+29083380.255702708
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+8.704818666762037e+35,
+3.6667768415700174e+36
+],
+[
+4.6862743932104324e+36,
+1.9740241670833588e+37
+],
+[
+2.793753514217418e+37,
+1.176827580119806e+38
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+6514085.588230672,
+9332213.120153831
+],
+"floor, K+ only": [
+4060165.05927337,
+5816676.051140542
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+5.440511666726269e+38,
+2.2917355259812594e+39
+],
+[
+2.928921495756519e+39,
+1.2337651044270989e+40
+],
+[
+1.7460959463858858e+40,
+7.355172375748784e+40
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+176805462711.6439,
+362875840499.8805
+],
+"floor, K+ only": [
+68687251285.60134,
+140973834516.29968
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+0,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.3894186560924878e+33,
+1.0065074676890803e+34
+],
+[
+8.416876888265204e+34,
+3.5454856021391345e+35
+],
+[
+8.139821686631175e+36,
+3.4287801731027745e+37
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+7072218508.465755,
+14515033619.995218
+],
+"floor, K+ only": [
+2747490051.4240537,
+5638953380.651987
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.4933866600578053e+36,
+6.290671673056752e+36
+],
+[
+5.260548055165753e+37,
+2.2159285013369587e+38
+],
+[
+5.087388554144485e+39,
+2.1429876081892342e+40
+]
+]
+}
+},
+"M1, P1, masses to 8": {
+"k": [
+0.269,
+9.46
+],
+"largest k by length 3..7": [
+9.51,
+9.51,
+9.51,
+9.51,
+9.46
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+11163024.13238329,
+66198979.07995519
+],
+"floor, K+ only": [
+6957802.430477229,
+41261168.306664415
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.1486870762035006e+35,
+2.6573630042256645e+38
+],
+[
+1.156754391987833e+36,
+1.4306021385279143e+39
+],
+[
+6.896067913531854e+36,
+8.528629390011576e+39
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+2232604.8264766578,
+13239795.815991038
+],
+"floor, K+ only": [
+1391560.4860954455,
+8252233.661332883
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.3429294226271883e+38,
+1.6608518776410425e+41
+],
+[
+7.229714949923958e+38,
+8.941263365799476e+41
+],
+[
+4.3100424459574087e+39,
+5.330393368757238e+42
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+20768851296.69529,
+730384138538.0574
+],
+"floor, K+ only": [
+8068502443.592473,
+283747335005.1479
+],
+"room": "touching",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+2,
+6,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+5.898012563534796e+32,
+7.294296390746816e+35
+],
+[
+2.0776118704077063e+34,
+2.569461594806294e+37
+],
+[
+2.009223894283739e+36,
+2.4848835844955507e+39
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+830754051.8678116,
+29215365541.522297
+],
+"floor, K+ only": [
+322740097.7436989,
+11349893400.205917
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.686257852209247e+35,
+4.558935244216762e+38
+],
+[
+1.2985074190048163e+37,
+1.6059134967539343e+40
+],
+[
+1.2557649339273363e+39,
+1.5530522403097197e+42
+]
+]
+}
+},
+"M1, P2, masses to 8": {
+"k": [
+0.79,
+3.78
+],
+"largest k by length 3..7": [
+3.78,
+3.78,
+3.78,
+3.78,
+3.78
+],
+"gauginos 3 TeV, family 1": {
+"floor": [
+19130189.37505354,
+41845775.766211085
+],
+"floor, K+ only": [
+11923657.653225876,
+26082057.772026647
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+1.345773105097655e+36,
+3.0810678472804593e+37
+],
+[
+7.245024029703705e+36,
+1.6587053572507369e+38
+],
+[
+4.319169055252007e+37,
+9.888481834491714e+38
+]
+]
+},
+"gauginos 3 TeV, family 0.04": {
+"floor": [
+3826037.8750107083,
+8369155.153242217
+],
+"floor, K+ only": [
+2384731.530645176,
+5216411.55440533
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+8.411081906860338e+38,
+1.925667404550285e+40
+],
+[
+4.5281400185648147e+39,
+1.0366908482817092e+41
+],
+[
+2.6994806595325033e+40,
+6.180301146557314e+41
+]
+]
+},
+"gauginos all at m_S, family 1": {
+"floor": [
+60994024254.23523,
+291844824912.6698
+],
+"floor, K+ only": [
+23695601971.88867,
+113378956270.55591
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+1,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+3.69406358396203e+33,
+8.457339867502494e+34
+],
+[
+1.3012570369095098e+35,
+2.979150944748891e+36
+],
+[
+1.258424043683566e+37,
+2.8810873426964048e+38
+]
+]
+},
+"gauginos all at m_S, family 0.04": {
+"floor": [
+2439760970.1694098,
+11673792996.506792
+],
+"floor, K+ only": [
+947824078.875547,
+4535158250.822236
+],
+"room": "yes",
+"room, K+ only": "yes",
+"draws with room at the central / one / two error ceiling": [
+8,
+8,
+8
+],
+"K+ years at the ceiling, central / one / two errors": [
+[
+2.3087897399762692e+36,
+5.285837417189055e+37
+],
+[
+8.132856480684437e+37,
+1.8619693404680566e+39
+],
+[
+7.865150273022289e+39,
+1.800679589185252e+41
+]
+]
+}
+}
+},
+"ceilings": {
+"3 TeV": [
+101361215.72566447,
+154396982.09598485,
+241256431.84761164
+],
+"all at m_S": [
+89713671855.01689,
+532461234128.5952,
+5236244926615.547
+]
+}
+}

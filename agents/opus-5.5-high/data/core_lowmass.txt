@@ -1,0 +1,71 @@
+== 1. The flow: distance where the force becomes strong
+[ok] solution of da/dt = e a + B a^2
+[ok] strong at t* = ln(1 + e/(B a))/e; D -> 4 gives 1/(B a)
+  D=5: strong far away only if a > 2 pi (D-4)/7 = 0.90; 22 x 1/25
+[ok] D=5: 1/25 and 1/50 fade
+  D=6: strong far away only if a > 2 pi (D-4)/7 = 1.80; 45 x 1/25
+[ok] D=6: 1/25 and 1/50 fade
+  D=7: strong far away only if a > 2 pi (D-4)/7 = 2.69; 67 x 1/25
+[ok] D=7: 1/25 and 1/50 fade
+  D=8: strong far away only if a > 2 pi (D-4)/7 = 3.59; 90 x 1/25
+[ok] D=8: 1/25 and 1/50 fade
+  D=9: strong far away only if a > 2 pi (D-4)/7 = 4.49; 112 x 1/25
+[ok] D=9: 1/25 and 1/50 fade
+  D=10: strong far away only if a > 2 pi (D-4)/7 = 5.39; 135 x 1/25
+[ok] D=10: 1/25 and 1/50 fade
+== 2. Mass that colour alone makes (no quarks needed), string units
+  D=3: lightest glue body = 15.0 a; D=2: sqrt(sigma) = sqrt(4a/3)
+  a=1/25: D=2 0.23 (string tension only: no glue body), D=3 0.60, D=4 b=11 6.3e-07, b=7 1.8e-10
+  a=1/50: D=2 0.16 (string tension only: no glue body), D=3 0.30, D=4 b=11 3.9e-13, b=7 3.2e-20
+  goal 1e-10: D=2 a<8e-21; D=3 a<7e-12; D=4 1/a>40.3 (b=11), >25.7 (b=7), i.e. 3.665 b
+  goal 1e-18: D=2 a<8e-37; D=3 a<7e-20; D=4 1/a>72.6 (b=11), >46.2 (b=7), i.e. 6.596 b
+  largest b with a body below 1e-10 at a=1/50: 13.6
+    glue alone, SU(3): b=11.0, a=1/50 -> 3.9e-13
+    glue alone, SU(4): b=14.7, a=1/50 -> 5.0e-10
+    glue alone, SU(5): b=18.3, a=1/50 -> 3.6e-08
+    glue alone, E8: b=110.0, a=1/50 -> 5.7e-02
+== 3. Our colour, measured value run up
+[ok] coefficients with six quarks
+  alpha_s(MZ)=0.117: 1/a3(1e18 GeV) = 49.8 one loop, 50.3 two loops; 1e18 exp(-2 pi/7a) = 0.04, 0.02 GeV
+  alpha_s(MZ)=0.118: 1/a3(1e18 GeV) = 49.7 one loop, 50.2 two loops; 1e18 exp(-2 pi/7a) = 0.04, 0.03 GeV
+  alpha_s(MZ)=0.119: 1/a3(1e18 GeV) = 49.6 one loop, 50.1 two loops; 1e18 exp(-2 pi/7a) = 0.05, 0.03 GeV
+  one unit more in 1/a divides the mass by 2.45
+  quarks as heavy as the string, 1/a = 48.5:
+    0 light quarks: 1e18 x 9.3e-13 = 9.3e+05 GeV
+    2 light quarks: 1e18 x 2.0e-14 = 2.0e+04 GeV
+    3 light quarks: 1e18 x 2.0e-15 = 2.0e+03 GeV
+    6 light quarks: 1e18 x 1.2e-19 = 1.2e-01 GeV
+== 4. How much matter
+  first loop: n <= 16 since b(16) = 1/3  b(17) = -1/3
+  second loop changes sign at n = 8.052631578947368
+[ok] 16 yes, 17 no
+  M62: with superpartners b = 3 - 14 = -11 while all is light
+  M1: with superpartners b = 3 - 13 = -10 while all is light
+  ln(M_s/M) = 2 pi/(7a) + (4/7) ln(M_s/m_S) + (extra/7) ln(M_s/M_x):
+    a=1/25, m_S=3000: 22.4 + 18.5 -> 5.9e-01 GeV
+    a=1/25, m_S=1e+08: 22.4 + 12.6 -> 2.3e+02 GeV
+== 5. Escape in D = 2 and 3: light bodies made of light pieces
+  D=2: M ~ m^(1/(1+c)) g^(c/(1+c)), c = 8/(3(3+n)) (hep-ph/0502193), so m/M ~ (M/g)^c
+  D=3: conformal for many flavours; leading 1/n: m/M ~ (M/g^2)^c, c = 64 (8/3)/(6 pi^2 n)
+  seen: m/M = 3.6e-03 with M = 1e-18 M_s, i.e. c = 0.136
+    n=2: D=2 c=0.533, m/M=2.5e-10; D=3 c=1.441, m/M=1.2e-26
+    n=6: D=2 c=0.296, m/M=4.6e-06; D=3 c=0.480, m/M=2.3e-09
+    n=12: D=2 c=0.178, m/M=6.3e-04; D=3 c=0.240, m/M=4.8e-05
+    n=16: D=2 c=0.140, m/M=3.0e-03; D=3 c=0.180, m/M=5.7e-04
+    n=17: D=2 c=0.133, m/M=4.0e-03; D=3 c=0.170, m/M=8.9e-04
+    n=22: D=2 c=0.107, m/M=1.2e-02; D=3 c=0.131, m/M=4.4e-03
+  D=3 threshold for SU(3): 11.5 quarks (1606.07067 quoting Schwinger-Dyson)
+[ok] six quarks are below the D=3 threshold
+[ok] six quarks miss the seen pair of ratios in D=2 by more than 100
+== 6. Electric atoms in D = 2 and 3 (correction to R13463)
+  D=2, a=1/25: one massless species: exact mass e/sqrt(pi) = 0.160; R13463 said at least 0.311
+[ok] the exact Schwinger mass is below that 'least mass'
+  D=2, a=1/50: one massless species: exact mass e/sqrt(pi) = 0.113; R13463 said at least 0.220
+[ok] the exact Schwinger mass is below that 'least mass'
+[ok] D=3 screening: q -> 0 gives N e^2/(6 pi m)
+[ok] D=3 screening: massless limit N e^2/(8 q)
+  so for m << N e^2 the far force has strength e_far^2/2 pi = 3 m/N: it scales with m
+  D=3 electric threshold 32/pi^2 = 3.24 species; our charges squared add to 8, the leptons alone to 3
+== 7. World without a Higgs value (0901.3958)
+  M_W = g f/2 = 28 MeV with f = 87 MeV: colour itself breaks the weak force
+16 of 16 checks

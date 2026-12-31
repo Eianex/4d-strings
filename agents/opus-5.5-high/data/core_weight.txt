@@ -1,0 +1,48 @@
+1. eps for three quarks, g^2 in string units
+  D=5: eps = 1.543e-02 g^2; at 4 pi 0.194, missing weight at most 1.9e-02
+  D=6: eps = 5.375e-03 g^2; at 4 pi 0.068, missing weight at most 2.3e-03
+  D=8: eps = 1.583e-03 g^2; at 4 pi 0.020, missing weight at most 2.0e-04
+  [ok] 0.194, 0.068, 0.020 as in core-nobind
+2. Heterotic, tree level: g^2 = 2 (2 pi)^(D-3) g_s^2 / V, units sqrt(alpha')
+   smallest cut (in sqrt(alpha')) with eps < 1:  g_s^2/V = 1    1/25
+  D=5: g^2 = 79 g_s^2/V      1.22    0.05
+  [ok] D=5: with length 2 pi sqrt(alpha') it is 4 pi g_s^2/V
+  D=6: g^2 = 496 g_s^2/V      1.63    0.33
+  [ok] D=6: with length 2 pi sqrt(alpha') it is 4 pi g_s^2/V
+  D=8: g^2 = 1.96e+04 g_s^2/V      2.36    1.06
+  [ok] D=8: with length 2 pi sqrt(alpha') it is 4 pi g_s^2/V
+  D=10: g^2 = 7.73e+05 g_s^2/V      2.98    1.74
+  [ok] D=10: with length 2 pi sqrt(alpha') it is 4 pi g_s^2/V
+3. Lattice threshold g_c^2 (spacing = 1); above it colour confines
+  SU(3) D=5: 1.33 to 1.43;  SU(3) model bound eps = 1 at 65
+  [ok] SU(3) D=5: 4 pi is on the confining side, eps < 1 there too
+  SU(2) D=5: 2.41 to 2.46;  SU(3) model bound eps = 1 at 65
+  [ok] SU(2) D=5: 4 pi is on the confining side, eps < 1 there too
+  SU(2) D=6: 2.76 to 3.10;  SU(3) model bound eps = 1 at 186
+  [ok] SU(2) D=6: 4 pi is on the confining side, eps < 1 there too
+  SU(2) D=7: 3.15 to 3.74;  SU(3) model bound eps = 1 at 383
+  [ok] SU(2) D=7: 4 pi is on the confining side, eps < 1 there too
+  SU(2) D=8: 3.85 to 4.65;  SU(3) model bound eps = 1 at 632
+  [ok] SU(2) D=8: 4 pi is on the confining side, eps < 1 there too
+4. Two massless pieces with sigma r and no other force (kappa = 0)
+  D=5 sigma=1e-02: weight below 4.0e-01 strings
+  D=5 sigma=1e-04: weight below 4.0e-02 strings
+  D=5 sigma=1e-06: weight below 4.0e-03 strings
+  [ok] D=5: weight / sqrt(sigma) constant (4.000)
+  [ok] D=5: it is 2 sqrt(d sigma)
+  D=8 sigma=1e-02: weight below 5.3e-01 strings
+  D=8 sigma=1e-04: weight below 5.3e-02 strings
+  D=8 sigma=1e-06: weight below 5.3e-03 strings
+  [ok] D=8: weight / sqrt(sigma) constant (5.292)
+  [ok] D=8: it is 2 sqrt(d sigma)
+5. Smooth cut: phi |p| phi / (4 A d vol) on the unit ball, must be <= 1
+  [ok] D=5: 1.0000
+  [ok] D=6: 1.0000
+  [ok] D=7: 1.0000
+  [ok] D=8: 1.0000
+  [ok] D=9: 1.0000
+  [ok] D=10: 1.0000
+  [ok] phi^2 >= 1/2 for r <= 1/2
+6. Proton against its quarks, PDG 2024, masses at 2 GeV
+  sum 9.02 MeV, 0.96% of the proton, ratio 104
+21 of 21 checks

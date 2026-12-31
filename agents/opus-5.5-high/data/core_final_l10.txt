@@ -1,0 +1,3 @@
+ok: two conjugate branches in D = 4 only; D = 5 term -i p3 (e.a)(e.b), p3 free;
+    none in SO(5); same branch (0, 0, 0), opposite (0, 1, -1);
+    alternating chain: only its 3 poles; same branch at the joint: extra {(2, 3), (0, 1, 3)}

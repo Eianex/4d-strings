@@ -1,0 +1,6 @@
+A. contour - G(W), side of 24: elements 260, with first-order part 100, lam ['0'], mismatch where W_0 = 0: 0
+   Neumann closed form against contour, value and slope: worst difference 1.4e-14
+B. contour - G(W) - E, side of 12: elements 340, with first-order part 130, lam ['1'], mismatch where W_0 = 0: 0
+B'. control without E (must fail): elements 340, with first-order part 62, lam ['1'], mismatch where W_0 = 0: 68
+C. E against the second term of Lemma 6 at p = 0: states 76, differences 0
+PASS

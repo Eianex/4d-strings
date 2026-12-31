@@ -1,0 +1,2 @@
+24: 2 positions + 22: asked by Pushed, n = 1..4, failures 0/4; other states up to level 3, failures 0/34; first: []
+12: 2 positions + own turn + 9: asked by Pushed, n = 1..4, failures 0/4; other states up to level 3, failures 25/58; first: [((2, 2),)]

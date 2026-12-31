@@ -12,6 +12,7 @@ vacuum PLACE [HOW]: strict count of the forces with only the neutral fields that
 relax PLACE      : the same, switching fields off one by one
 proton PLACE ... : matter parity and first-order couplings that break the proton
 parity PLACE     : every sign rule, and D = 0 with its even fields
+wide PLACE       : the same with extra pairs of Q and u of any sign
 eights PLACE ... : octets of the SU(3) of the three
 scale PLACE ...  : where the SU(3) of the three binds
 """
@@ -238,4 +239,20 @@ def eights(*places):
         n = np.array([[s.find(i, j)[0] if s.paid(i, j) else 99 for j in J] for i in I]); g = s.x["g"]; r = np.round(g @ d[:2].T).astype(int); eaten = int((r == (1, 1)).all(1).sum()); print("string", s.o, "weights (1,1)", len(I), "(-1,-1)", len(J), "| bosons with that weight, eaten:", eaten, "| pairs with a mass at 1, 2, 3, 4 fields, or some:", [int((match(csr_matrix(n <= k), "column") >= 0).sum()) for k in (1, 2, 3, 4)], int((match(csr_matrix(np.array([[s.paid(i, j) for j in J] for i in I])), "column") >= 0).sum()), flush=True)
 
 
-if __name__ == "__main__": {"classes": classes, "lines": lines, "rules": rules, "twins": twins, "vacuum": vacuum, "tops": tops, "relax": relax, "proton": proton, "scale": scale, "parity": parity, "eights": eights}[sys.argv[1]](*sys.argv[2:])
+def wide(o):
+    """as parity, but only the net families must be odd (extra pairs of Q and u may be even): every sign rule that leaves our forces, SO(8) and the joint SU(3) alone (added in the pass build-six2)"""
+    import build_count74 as B
+    from build_fewloose import solve
+    s = B.String(o); O = L.classes(); d = together(three(s.o, O)[1], s.X, s.X @ np.r_[lost(s.o, O), np.zeros(21)]); g = s.x["g"]; z = s.x["sm"][:3]; ours = g[abs(g - g @ np.linalg.pinv(z) @ z).max(1) < 1e-6]; keep = np.vstack([s.root, ours, d]); Z = L.integers(np.vstack([s.X, keep])); R, Z = Z[len(s.X):], Z[:len(s.X)]; E = s.A[(abs(s.X[s.A] @ d.T) < 1e-6).all(1)]
+    at = lambda z, w, y: [int(i) for i in np.flatnonzero((s.c == z).all(1) & (s.w == w) & (abs(s.y - y) < .01))]; o0 = (0, 0); groups = [(at((1, 0), 1, 1), at((-1, 0), -1, -1)), (at((-1, 0), 0, -4), at((1, 0), 0, 4)), (at((-1, 0), 0, 2), at((1, 0), 0, -2)), (at(o0, 1, -3), at(o0, -1, 3)), (at(o0, 0, 6), at(o0, 0, -6))]
+    top = [(q, u, h) for q in groups[0][0] for u in groups[1][0] for h in at(o0, -1, 3) if s.h[[q, u, h]].sum() == 0 and s.good([q, u, h])]; x, k = solve(R, [0] * len(R), 2); n, sets, tot = 2**len(k), {}, 0; assert not x.any() and n < 2**21, n
+    for part in range(0, n, 2**13):
+        K = (np.arange(part, min(n, part + 2**13))[:, None] >> np.arange(len(k))) & 1; P = (Z @ ((K @ k) % 2).T) % 2; ok = np.all([P[a].sum(0) - P[b].sum(0) == 3 for a, b in groups], 0); up = np.any([(P[q] == 1) & (P[u] == 1) & (P[h] == 0) for q, u, h in top], 0); tot += int(ok.sum())
+        for j in np.flatnonzero(ok & up): sets.setdefault(tuple(int(i) for i in E if not P[i, j]), P[:, j])
+    good = [e for e in sets if len(e) and L.flat(s.X[list(e)], s.t) is not None]; print("string", s.o, "sign rules", n, "| three net odd families", tot, "| even sets with a first-order top", len(sets), "| with D = 0", len(good), flush=True)
+    for e in sorted(good, key=len, reverse=True)[:3]:
+        s.set(np.array(e)); r = B.content(s, 3); m = B.score(*r[:3], show=False); t = np.round(s.X @ d[:2].T).astype(int); I, J = np.flatnonzero((t == (1, 0)).all(1)), np.flatnonzero((t == (-1, 0)).all(1)); pay = int((match(csr_matrix(np.array([[s.paid(i, j) for j in J] for i in I])), "column") >= 0).sum())
+        print("   even", len(e), "on", len(s.N), "rank", len(s.B), "of 12 | pairs of ours without a mass (one is the Higgs)", sum(r[1].values()), "| triplets with a mass", pay, "of", len(I), "| miss", round(m[0], 1), flush=True)
+
+
+if __name__ == "__main__": {"classes": classes, "lines": lines, "rules": rules, "twins": twins, "vacuum": vacuum, "tops": tops, "relax": relax, "proton": proton, "scale": scale, "parity": parity, "eights": eights, "wide": wide}[sys.argv[1]](*sys.argv[2:])

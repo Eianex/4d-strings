@@ -1,6 +1,110 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima entrada): un examen con la nota puesta antes, un freno que se puede refutar y tríos que hay que tratar por igual
+## Lo último (31 de diciembre, vigésima primera entrada): tres familias que no vienen de los tres planos, una cuña que se desvanece y una regla para contar antes de construir
+
+**En una frase.** Hemos construido dos mundos nuevos que cumplen lo que les pedíamos por dentro, y los dos suspenden el mismo examen: que las fuerzas se junten. *Ningún número medido sale todavía.*
+
+### 1. De dónde salen las tres familias
+
+La materia viene repetida tres veces: el electrón, el muon y el tau son iguales salvo en la masa. Son las tres **familias**. Nadie sabe por qué son tres.
+
+**Paso 1. Los planos.** En nuestras cuerdas hay seis dimensiones pequeñas. Dos dimensiones forman un plano, así que son 6 ÷ 2 = 3 planos. Hasta ahora sacábamos de ahí el tres: una familia por plano.
+
+**Paso 2. El choque.** Esas cuerdas tienen también partículas escondidas que se dan masa *de tres en tres*. El problema es que usan el mismo tres. Al quedarnos con tres familias, rompíamos los tríos.
+
+**Paso 3. Otro tres.** Hay cuerdas que solo se cierran después de un giro. Vienen en tres clases, y cada clase deja quieto un plano distinto. En la cuerda **M70** los quarks u y d y los leptones vienen de ahí: una familia por clase. *Los tríos quedan enteros.*
+
+**Paso 4. Un regalo.** Para que un protón se deshaga tienen que juntarse ciertas partículas, y en cada unión las cargas deben sumar cero. En M70 esas sumas no dan cero nunca, por muchos campos que añadas. *Aviso:* no hemos contado el intercambio de partículas muy pesadas.
+
+### 2. Por qué M70 no es nuestro mundo
+
+En M70 queda encendida una fuerza de más, que actúa sobre la mano derecha de las partículas. Para apagarla hay que encender un campo que la sienta.
+
+**Paso 1.** Encender una carga cuesta energía, salvo que otra igual y contraria la compense: +1 − 1 = 0.
+
+**Paso 2.** Solo seis campos podrían hacerlo sin estropear nuestras fuerzas. Todos tienen esa carga del *mismo* lado, +0,41. Suma los que quieras: +0,41, +0,82, +1,23… Nunca vuelve a cero. **La fuerza no se puede apagar.**
+
+**Paso 3. El precio.** Medimos cada fuerza con 1/α: cuanto más grande, más débil es. Al subir la energía, las tres deberían acabar en el mismo número. La fuerza de más desvía a una de ellas, la de la hipercarga, unas 2,6 unidades cada vez que la energía se multiplica por diez. Entre 10⁷ GeV y la cuerda hay unos once pasos de esos *(un GeV es más o menos la masa de un protón)*:
+
+> 2,6 × 11 = 28,6
+
+El cálculo da 28,7. *Se admitía 1.* **M70, descartada.**
+
+Lo bonito es la causa: esa fuerza era justo lo que mantenía unidas las tres familias. *El pegamento era el problema.*
+
+### 3. La cuña que se desvanece
+
+El **dilatón** es el mando del volumen de todas las fuerzas. Para sujetarlo queremos un muelle y una **cuña**: un número muy pequeño, entre 0,0000000001 y 0,00000001. ¿De dónde sale?
+
+**Paso 1.** De multiplicar campos pequeños. Pero los campos no valen lo que uno quiera: se colocan donde la cuenta total W *no cambia al moverlos un poco*, como una bola en un sitio llano.
+
+**Paso 2. Con un solo producto.** Pon W = a⁶. ¿Dónde es llana? Su pendiente es 6a⁵, y vale cero solo si a = 0. Entonces W = 0. **La cuña desaparece.**
+
+**Paso 3. Con dos productos distintos.** Pon W = a⁶ − c × a⁹, con c un número fijo. La pendiente es 6a⁵ − 9c × a⁸, y ahora también es cero en otro sitio: donde c × a³ = 6 ÷ 9 = 2/3. Ahí
+
+> W = a⁶ × (1 − 2/3) = a⁶ ÷ 3.
+
+*Ya no es cero.* Hacen falta dos.
+
+**Paso 4. La trampa.** Si te cansas de contar y te paras en los productos de cinco campos, el ordenador te da cuñas preciosas, del tamaño justo. Son falsas: al añadir los productos siguientes, la bola rueda y la cuña se va.
+
+**Lo que hay.** En las cuerdas miradas, ninguna cuña aguanta. Hay una en duda, la clase 53-4: da el tamaño pedido en dos sitios distintos, pero ninguno resiste todos los productos. *No haberla encontrado no quiere decir que no exista.* Hemos buscado cerca y con números sorteados.
+
+### 4. Un corte que abre todas las piezas igual
+
+La **supersimetría** da a cada partícula una compañera que nadie ha visto. También construimos cuerdas sin ella, dividiendo por una operación.
+
+**Paso 1.** Hay piezas de diez partes. Se abren en dos mitades: 10 = 6 + 4. El 6 es una partícula de color; el 4 es un Higgs.
+
+**Paso 2.** La división deja una mitad como materia y la otra como un campo que se puede encender. En nuestras cuerdas anteriores unas piezas se abrían de una forma y otras de la contraria. De las contrarias salían partículas de sobra y un peligro para el protón.
+
+**Paso 3.** La última vez preguntábamos si había una división que las abriera *todas igual*. **La hay.** La condición cabe en una línea, y la cuerda que la cumple se llama **D19**: tres familias, cuatro Higgs y ni una pieza al revés.
+
+**Paso 4. El examen.** Una partícula pesa al cruzarse con campos encendidos, y cada campo multiplica por 0,17, un tamaño *estimado* antes. La escala de esta cuerda es 2,9 × 10¹⁷ GeV:
+
+| Partículas de sobra | Campos que hacen falta | Masa |
+|---|---:|---|
+| con color | 1 | 0,17 × 2,9 × 10¹⁷ = 5 × 10¹⁶ GeV |
+| débiles, con media carga | 4 | 0,17 × 0,17 × 0,17 × 0,17 × 2,9 × 10¹⁷ = 2 × 10¹⁴ GeV |
+
+Las ligeras son las que más empujan, y aquí son justo las débiles. *Necesitábamos lo contrario.* Las fuerzas quedan a 7,7 unidades y se admitía 1. **Suspenso.** Como D17 y D18 antes que ella. Este camino descansa hasta saber si esas partículas pueden pesar con un solo campo.
+
+### 5. Contar antes de construir
+
+Cada cuerda trae familias de más, y cuestan. Esta es la cuenta.
+
+**Paso 1.** Sin familias extra, y con las compañeras supersimétricas a 10⁸ GeV, la cuerda tiene 1/α = 26.
+
+**Paso 2.** Cada familia extra baja ese número 0,37 por cada factor de diez entre su masa y la cuerda. Así que el **coste** es
+
+> familias extra × factores de diez.
+
+**Paso 3. Un ejemplo.** Tres familias extra a 10¹⁴ GeV. De ahí a la cuerda, 5 × 10¹⁷ GeV, hay 3,7 factores de diez. El coste es 3 × 3,7 = 11. Y 11 × 0,37 = 4, así que 1/α baja de 26 a 22.
+
+**Paso 4. ¿Sirve?** Una fuerza escondida SU(3), hermana de la de color, pide justo 22 para sujetar el dilatón. *Encaja.* En general SU(3) acepta un coste de 6 a 16, y SU(2), hermana de la débil, de 25 a 31.
+
+¿Y el **quark top**? Casi no nota esas familias. Lo que pide es que las compañeras pesen unos 4 × 10⁷ GeV o más.
+
+*Que nadie se entusiasme:* esto dice qué pedir, no que exista. Con las reglas que escribimos antes de calcular, de 63 combinaciones pasa **una**, y un cambio pequeño la tumba. Después miramos con una regla más ancha y pasan doce, pero *cambiar la regla después no vale como acierto*.
+
+### 6. Lo que hemos corregido hoy
+
+- Primero dijimos que a M70 le sobraban dos fuerzas pequeñas. *Era una sola y más grande.* También nos ilusionó que su 1/α de 15 cayera entre los 15 y 17 que pedía el freno. Faltaban piezas en la cuenta: no vale.
+- La cuña de M67, la del producto de 12 campos, *no existe*. Aquel producto estaba solo, como en el paso 2 de la sección 3.
+- El equilibrio de la cuerda M69 no aguanta los productos largos.
+
+### 7. ¿Cuánto hay que creerse?
+
+- **La fuerza que no se apaga, la regla de los dos productos y la condición de las piezas de diez:** a mano, con comprobaciones por código.
+- **Las listas de cuerdas, las familias y el protón:** por código, en la primera aproximación.
+- **Las fuerzas de D19:** por código, con el tamaño 0,17 estimado.
+- **La regla del coste:** por código, con el Higgs medido y con dos masas elegidas para que las tres fuerzas se junten.
+- **Que ninguna cuña aguante:** es una búsqueda, no una prueba.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** De dónde sale una constante pequeña: [arXiv:0812.2120](https://arxiv.org/abs/0812.2120). Tres familias completas con compañeros y un Higgs atado a una fuerza nueva: [hep-ph/0510419](https://arxiv.org/abs/hep-ph/0510419). El Higgs y unas compañeras muy pesadas: [arXiv:1108.6077](https://arxiv.org/abs/1108.6077).
+
+## 31 de diciembre (vigésima entrada): un examen con la nota puesta antes, un freno que se puede refutar y tríos que hay que tratar por igual
 
 **En una frase.** Tenemos cuerdas sin supersimetría que ya no se caen y traen justo tres familias, pero sus fuerzas no se juntan; y el freno que sujeta la intensidad de las fuerzas aguanta un paso más. *Ningún número medido sale todavía.*
 
@@ -135,6 +239,8 @@ La *n* cuenta cuántas veces aparece ese campo en P. Un ejemplo: con fuerzas de 
 > 0,37 × 0,37 × … (12 veces) = 0,000007
 
 Es el tamaño que hace falta. *Sale de contar campos,* suponiendo que los números que van delante son parecidos a 1.
+
+> **Corrección (vigésima primera entrada).** Un solo producto no basta: en el equilibrio que encontramos para M67, esa cuña vale cero.
 
 **Lo que falla.** La cuenta usa las ecuaciones en su forma más sencilla y deja la energía del vacío negativa; subirla a cero está por hacer. Y las dos cuerdas donde lo probamos, M66 y M67, han caído: su materia escondida necesita 14 y 13 campos encendidos para pesar. Es el mismo truco de la cuña, pero en contra. *Si multiplicas 13 números pequeños, esa materia casi no pesa,* y frena al muelle. Con las masas de verdad, el mando de M67 se para en una fuerza casi tres veces demasiado intensa.
 

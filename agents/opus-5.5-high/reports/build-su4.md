@@ -5,6 +5,8 @@
 
 # build-su4: ¿se sostiene la cuerda con una SU(4) limpia?
 
+> **Corrección (build-const, 31 de diciembre de 2026):** con todos los productos hasta 12 campos M67 sí tiene un equilibrio con las dos uniones (19 campos, sin pedir el top), y en él *no hay constante*, mirando productos de hasta 40 campos. La constante de orden 12 cae (R17558, sustituida por R17655). Ver [build-const](build-const.md).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17514 a R17516 y R17547 a R17566, solo propuestas. Un autor, un programa, sin lector. M66 es la larga de [build-half6](build-half6.md) y M67 la corta. Programa: [build_su4.py](../scripts/build_su4.py). Salida: [build_su4.txt](../data/build_su4.txt). Punto: [build_su4_points.json](../data/build_su4_points.json).
 
 ## 1. Una página

@@ -1,0 +1,262 @@
+$ python build_ladder.py test_integrals
+Selberg integral of the plane, two points: ratio 1.0
+$ python build_ladder.py test_moebius
+value -12.26650017 ratios after exchanging the points ['1.0', '1.0', '1.0', '1.0', '1.0']
+value -21.64207052 ratios after exchanging the points ['1.0', '1.0', '1.0', '1.0', '1.0']
+value 0.3156493155 ratios after exchanging the points ['1.0', '1.0', '1.0', '1.0', '1.0']
+value 35.0463148 ratios after exchanging the points ['1.0', '1.0', '1.0', '1.0', '1.0']
+value -5.283767601 ratios after exchanging the points ['1.0', '1.0', '1.0', '1.0', '1.0']
+value 0.1054267701 ratios after exchanging the points ['0.999999999814', '1.0', '1.0', '1.0', '1.0']
+$ python build_ladder.py test_symmetry S1 5 01122
+(76, 82, 91, 377, 280) sectors 01122 massless exchange {False} N5 4.24368025 largest relative difference in 11 orders 3.3e-11
+(75, 99, 104, 331, 312) sectors 01122 massless exchange {False} N5 11.85335913 largest relative difference in 11 orders 3.3e-11
+(51, 145, 142, 352, 188) sectors 01122 massless exchange {False} N5 1.61778189 largest relative difference in 11 orders 4.8e-11
+(33, 117, 131, 287, 221) sectors 01122 massless exchange {False} N5 12.48574093 largest relative difference in 11 orders 4.4e-11
+(22, 93, 104, 373, 317) sectors 01122 massless exchange {False} N5 6.08984448 largest relative difference in 11 orders 3.1e-09
+$ python build_ladder.py test_symmetry S1 3 22233
+(191, 328, 303, 445, 424) sectors 22233 massless exchange {False} N5 3.83467196 largest relative difference in 11 orders 4.7e-10
+(215, 247, 381, 399, 415) sectors 22233 massless exchange {False} N5 9.08535366 largest relative difference in 11 orders 6.0e-11
+(219, 321, 298, 398, 423) sectors 22233 massless exchange {False} N5 11.0192894 largest relative difference in 11 orders 5.2e-11
+$ python build_ladder.py test_symmetry S2 3 01122
+(80, 85, 95, 221, 306) sectors 01122 massless exchange {False} N5 9.85079573 largest relative difference in 11 orders 4.4e-11
+(30, 93, 89, 338, 272) sectors 01122 massless exchange {False} N5 12.56959648 largest relative difference in 11 orders 4.4e-11
+(12, 84, 92, 234, 316) sectors 01122 massless exchange {False} N5 10.24234246 largest relative difference in 11 orders 3.1e-09
+$ python build_ladder.py ladder S1 ud
+== S1 u: three fields 2
+  4 fields: by charges 318, massless exchange 0, not zero 304, classes 94
+     largest per class on unit vectors: {3.1611: 70, 3.9828: 16, 4.1802: 4, 4.2167: 4}
+     rows: {3: [0.963, 1.529, 2.188, 2.281, 2.767, 3.011], 22: [0.963, 1.529, 2.188, 2.281, 2.767, 3.011], 45: [0.045, 0.406, 0.512, 0.8, 1.035, 1.066, 1.586, 1.784, 2.064, 2.395, 2.517, 2.6, 2.622, 2.976, 3.017, 3.059, 3.135, 3.95], 71: [0.312, 0.406, 0.512, 0.926, 1.066, 1.214, 1.696, 1.757, 2.064, 2.315, 2.389, 2.395, 2.6, 2.976, 3.017, 3.135, 3.243, 3.95], 287: [2.188, 2.281]}
+     sectors {(0, 2, 2, 2): 264, (0, 2, 1, 3): 32, (2, 2, 2, 0): 8} poles in {}
+  5 fields: by charges 290, massless exchange 0, not zero 176, classes 60
+     classes with the same field twice: {(False, 12.5901): 60}
+     largest per class on unit vectors: {12.5901: 60}
+     rows: {3: [6.09, 8.716, 9.085, 11.019], 22: [6.09, 8.716, 9.085, 11.019], 45: [4.244, 8.219, 9.537, 11.853], 71: [4.244, 8.219, 9.537, 11.853], 287: [8.716, 9.085]}
+     sectors {(0, 2, 2, 1, 1): 16, (0, 2, 1, 1, 2): 128, (2, 2, 2, 3, 3): 32} poles in {}
+== S1 d: three fields 6
+  4 fields: by charges 480, massless exchange 0, not zero 420, classes 142
+     largest per class on unit vectors: {3.1611: 132, 3.9828: 2, 4.1802: 4, 4.2167: 4}
+     rows: {6: [0.963, 1.529, 2.188, 2.281, 2.767, 3.011], 25: [0.963, 1.529, 2.188, 2.281, 2.767, 3.011], 48: [0.045, 0.406, 0.8, 1.035, 1.066, 1.586, 1.784, 2.064, 2.395, 2.517, 2.6, 2.622, 2.976, 3.017, 3.059, 3.135], 74: [0.312, 0.406, 0.926, 1.066, 1.214, 1.696, 1.757, 2.064, 2.315, 2.389, 2.395, 2.6, 2.976, 3.017, 3.135, 3.243], 290: [0.406, 2.064, 2.188, 2.281, 2.395, 3.135]}
+     sectors {(0, 2, 2, 2): 336, (0, 1, 2, 3): 4, (2, 2, 2, 0): 80} poles in {}
+  5 fields: by charges 58, massless exchange 0, not zero 16, classes 4
+     classes with the same field twice: {(False, 12.5901): 4}
+     largest per class on unit vectors: {12.5901: 4}
+     rows: {6: [], 25: [], 48: [], 74: [], 290: [8.716, 9.085]}
+     sectors {(2, 2, 2, 3, 3): 16} poles in {}
+$ python build_ladder.py ladder S2 ude
+== S2 u: three fields 2
+  4 fields: by charges 158, massless exchange 0, not zero 136, classes 48
+     largest per class on unit vectors: {3.1611: 36, 3.9828: 10, 4.1461: 1, 4.2652: 1}
+     rows: {3: [1.838, 2.226, 2.244, 2.572], 6: [1.838, 2.226, 2.244, 2.572], 28: [0.18, 0.227, 0.844, 0.961, 1.069, 1.602, 1.969, 2.008, 2.367, 2.473, 2.475, 2.978, 3.156, 3.976], 55: [0.18, 0.227, 1.016, 1.046, 1.476, 1.585, 1.969, 2.085, 2.131, 2.391, 2.473, 2.924, 3.156, 3.976]}
+     sectors {(0, 2, 2, 2): 116, (0, 3, 1, 2): 20} poles in {}
+  5 fields: by charges 22, massless exchange 0, not zero 0, classes 0
+     classes with the same field twice: {}
+     largest per class on unit vectors: {}
+     rows: {3: [], 6: [], 28: [], 55: []}
+     sectors {} poles in {}
+== S2 d: three fields 2
+  4 fields: by charges 316, massless exchange 0, not zero 300, classes 94
+     largest per class on unit vectors: {3.1611: 80, 3.9828: 8, 4.1461: 3, 4.2652: 3}
+     rows: {11: [1.838, 2.183, 2.226, 2.244, 2.286, 2.572], 14: [1.838, 2.183, 2.226, 2.244, 2.286, 2.572], 41: [0.18, 0.844, 0.961, 1.069, 1.602, 1.969, 2.008, 2.183, 2.286, 2.367, 2.473, 2.475, 2.48, 2.751, 2.88, 2.978, 3.116, 3.156], 68: [0.18, 1.016, 1.046, 1.476, 1.585, 1.969, 2.085, 2.131, 2.183, 2.286, 2.391, 2.473, 2.48, 2.751, 2.88, 2.924, 3.116, 3.156]}
+     sectors {(0, 2, 2, 2): 284, (0, 1, 2, 3): 8, (0, 3, 1, 2): 8} poles in {}
+  5 fields: by charges 172, massless exchange 0, not zero 108, classes 38
+     classes with the same field twice: {(False, 12.5901): 38}
+     largest per class on unit vectors: {12.5901: 38}
+     rows: {11: [7.322, 8.866, 8.939, 10.242], 14: [7.322, 8.866, 8.939, 10.242], 41: [0.718, 8.696, 9.105, 12.57], 68: [0.718, 8.696, 9.105, 12.57]}
+     sectors {(0, 1, 2, 1, 2): 60, (0, 2, 1, 1, 2): 32, (0, 2, 2, 1, 1): 16} poles in {}
+== S2 e: three fields 18
+  4 fields: by charges 246, massless exchange 0, not zero 208, classes 50
+     largest per class on unit vectors: {3.1611: 20, 3.9828: 14, 4.1461: 8, 4.2652: 8}
+     rows: {82: [2.75, 2.751, 2.805, 2.828, 2.88, 2.881], 97: [2.48, 2.75, 2.881, 3.116], 163: [0.18, 1.969, 2.473, 3.156], 185: [0.844, 1.016, 1.046, 1.069, 2.008, 2.131, 2.183, 2.286, 2.75, 2.751, 2.88, 2.881, 2.924, 2.978], 186: [0.961, 1.476, 1.585, 1.602, 2.085, 2.183, 2.286, 2.367, 2.391, 2.475, 2.75, 2.751, 2.88, 2.881], 241: [0.18, 0.844, 1.069, 1.585, 1.602, 2.085, 2.131, 2.367, 2.924, 3.156], 242: [0.18, 0.961, 1.016, 1.046, 1.476, 2.008, 2.391, 2.475, 2.978, 3.156], 261: [0.18, 0.844, 1.069, 1.585, 1.602, 2.085, 2.131, 2.367, 2.805, 2.828, 2.924, 3.156], 262: [0.18, 0.961, 1.016, 1.046, 1.476, 2.008, 2.391, 2.475, 2.805, 2.828, 2.978, 3.156], 336: [1.016, 1.069, 1.476, 1.602, 1.969, 2.008, 2.085, 2.473, 2.475, 2.48, 2.75, 2.881, 2.924, 3.116], 337: [0.844, 0.961, 1.046, 1.585, 1.969, 2.131, 2.367, 2.391, 2.473, 2.48, 2.75, 2.881, 2.978, 3.116], 338: [0.18, 2.183, 2.286, 3.156], 401: [], 402: []}
+     sectors {(1, 1, 2, 2): 8, (1, 2, 2, 1): 4, (1, 3, 2, 0): 8, (2, 0, 2, 2): 96, (2, 2, 2, 0): 72, (2, 2, 1, 1): 4, (2, 3, 1, 0): 8, (2, 1, 1, 2): 8} poles in {}
+  5 fields: by charges 596, massless exchange 0, not zero 232, classes 90
+     classes with the same field twice: {(False, 12.5901): 80, (False, 25.1802): 10}
+     largest per class on unit vectors: {12.5901: 80, 25.1802: 10}
+     rows: {82: [0.718, 1.437, 7.84, 9.851, 12.57, 25.139], 97: [0.718, 8.696, 9.105, 12.57], 163: [0.718, 12.57], 185: [8.696, 8.866, 8.939, 9.105, 17.388, 18.212], 186: [8.696, 8.866, 8.939, 9.105, 17.388, 18.212], 241: [0.718, 7.322, 8.866, 8.939, 10.242, 12.57], 242: [0.718, 7.322, 8.866, 8.939, 10.242, 12.57], 261: [0.718, 12.57], 262: [0.718, 12.57], 336: [7.322, 7.84, 9.851, 10.242, 17.388, 18.212], 337: [7.322, 7.84, 9.851, 10.242, 17.388, 18.212], 338: [1.437, 25.139], 401: [], 402: []}
+     sectors {(1, 1, 2, 0, 2): 32, (1, 0, 2, 1, 2): 20, (1, 2, 2, 0, 1): 4, (2, 0, 1, 1, 2): 20, (2, 0, 2, 1, 1): 16, (2, 2, 1, 0, 1): 4, (2, 3, 2, 2, 3): 104, (2, 1, 1, 0, 2): 32} poles in {}
+$ python build_ladder.py ladder S2 d 1
+== S2 d: three fields 2
+  4 fields: by charges 316, massless exchange 0, not zero 300, classes 94
+     largest per class on unit vectors: {3.1611: 80, 3.836: 3, 3.9828: 8, 4.45: 3}
+     rows: {11: [0.978, 1.775, 2.164, 2.304, 2.616, 3.006], 14: [0.978, 1.775, 2.164, 2.304, 2.616, 3.006], 41: [0.458, 0.743, 0.848, 0.863, 0.937, 1.467, 1.629, 1.806, 1.98, 2.052, 2.386, 2.523, 2.709, 2.767, 3.041, 3.072, 3.413, 3.871], 68: [0.149, 0.468, 0.743, 0.863, 0.937, 0.961, 1.145, 1.629, 1.925, 2.052, 2.387, 2.59, 2.709, 3.041, 3.072, 3.375, 3.413, 3.871]}
+     sectors {(0, 2, 2, 2): 284, (0, 1, 2, 3): 8, (0, 3, 1, 2): 8} poles in {}
+  5 fields: by charges 172, massless exchange 0, not zero 108, classes 38
+     classes with the same field twice: {(False, 12.5901): 38}
+     largest per class on unit vectors: {12.5901: 38}
+     rows: {11: [3.895, 8.62, 9.177, 11.972], 14: [3.895, 8.62, 9.177, 11.972], 41: [3.437, 6.488, 10.79, 12.112], 68: [3.437, 6.488, 10.79, 12.112]}
+     sectors {(0, 1, 2, 1, 2): 60, (0, 2, 1, 1, 2): 32, (0, 2, 2, 1, 1): 16} poles in {}
+$ python build_ladder.py ladder S4 ud
+== S4 u: three fields 2
+  4 fields: by charges 170, massless exchange 0, not zero 152, classes 52
+     largest per class on unit vectors: {3.1611: 48, 3.9828: 2, 4.066: 1, 4.3526: 1}
+     rows: {0: [1.297, 1.747, 2.635, 2.883], 3: [1.297, 1.747, 2.635, 2.883], 28: [1.026, 1.06, 1.085, 1.421, 1.436, 1.7, 1.718, 1.733, 2.164, 2.293, 2.644, 2.654, 2.665, 2.938, 2.941, 3.344], 55: [0.461, 1.448, 1.48, 1.7, 1.718, 1.733, 2.007, 2.045, 2.138, 2.164, 2.498, 2.54, 2.644, 2.654, 2.665, 3.344]}
+     sectors {(0, 2, 2, 2): 148, (0, 2, 1, 3): 4} poles in {}
+  5 fields: by charges 0, massless exchange 0, not zero 0, classes 0
+     classes with the same field twice: {}
+     largest per class on unit vectors: {}
+     rows: {0: [], 3: [], 28: [], 55: []}
+     sectors {} poles in {}
+== S4 d: three fields 0
+  4 fields: by charges 298, massless exchange 0, not zero 280, classes 96
+     largest per class on unit vectors: {3.1611: 92, 3.9828: 2, 4.066: 1, 4.3526: 1}
+     rows: {11: [1.297, 1.354, 1.747, 2.635, 2.856, 2.883], 14: [1.297, 1.354, 1.747, 2.635, 2.856, 2.883], 38: [1.026, 1.06, 1.085, 1.421, 1.436, 1.7, 1.718, 1.733, 2.184, 2.293, 2.644, 2.654, 2.665, 2.938, 2.941, 3.331], 65: [0.461, 1.448, 1.48, 1.7, 1.718, 1.733, 2.007, 2.045, 2.138, 2.184, 2.498, 2.54, 2.644, 2.654, 2.665, 3.331]}
+     sectors {(0, 2, 2, 2): 276, (0, 1, 2, 3): 4} poles in {}
+  5 fields: by charges 86, massless exchange 0, not zero 68, classes 26
+     classes with the same field twice: {(False, 12.5901): 24, (False, 25.1802): 2}
+     largest per class on unit vectors: {12.5901: 24, 25.1802: 2}
+     rows: {11: [5.164, 6.958, 10.327, 10.493, 11.482, 22.965], 14: [5.164, 6.958, 10.327, 10.493, 11.482, 22.965], 38: [6.772, 6.841, 6.903, 10.529, 10.569, 10.614], 65: [6.772, 6.841, 6.903, 10.529, 10.569, 10.614]}
+     sectors {(0, 1, 2, 1, 2): 60, (0, 2, 2, 1, 1): 8} poles in {}
+$ python build_ladder.py size S2 9
+S2 |sum P|^2 576.0 ; projections p.(sum P) of the neutral fields {-24.0: 2, -20.0: 8, -16.0: 2, -12.0: 14, -8.0: 17, 0.0: 33, 4.0: 64, 8.0: 19, 16.0: 10, 24.0: 10}
+  one field alone along the anomalous direction (not D = 0 in the others): S/M_P from 0.0798 to 0.1382
+  smallest sum of X 2.0 fields on: S/M_P {240: 0.0564, 269: 0.0564} sectors [2, 2]
+  300 corner solutions: each value S/M_P, percent 5 50 95 [0.0326 0.0564 0.0564] largest of each solution [0.0399 0.0564 0.0977] root of the sum [0.0798 0.1128 0.2257]
+   u least number of values, charges only (99: none up to 9 ), rows [3, 6, 28, 55] 
+ [[99 99 99 99 99 99 99  0]
+ [99 99 99 99 99 99 99  0]
+ [99 99 99 99 99  1  1 99]
+ [99 99 99 99 99  1  1 99]]
+      4 fields with these values: by charges 4 not zero {(28, 309, 187, 269): 2.473, (28, 310, 187, 269): 1.969, (55, 309, 187, 269): 1.969, (55, 310, 187, 269): 2.473} exchange []
+      5 fields with these values: by charges 0 not zero {} exchange []
+   d least number of values, charges only (99: none up to 9 ), rows [11, 14, 41, 68] 
+ [[99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99  0]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99  0]
+ [99 99 99 99 99 99 99  1  1 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99  1  1 99 99 99 99 99 99 99 99]]
+      4 fields with these values: by charges 4 not zero {(41, 158, 317, 269): 2.286, (41, 159, 317, 269): 2.183, (68, 158, 317, 269): 2.183, (68, 159, 317, 269): 2.286} exchange []
+      5 fields with these values: by charges 0 not zero {} exchange []
+   e least number of values, charges only (99: none up to 9 ), rows [82, 97, 163, 185, 186, 241, 242, 261, 262, 336, 337, 338, 401, 402] 
+ [[99 99 99 99 99 99 99 99 99 99 99 99 99  0 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99  0  0 99 99  0  0 99 99 99  0 99]
+ [99  1 99  1 99 99 99 99  0  0 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99  0  0 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99  0 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99  0 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99  0 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99  0 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99  0  0 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99  0  0 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99  0  0 99 99]
+ [99 99 99 99 99  0 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99  0 99 99 99 99 99 99 99 99 99 99]]
+      4 fields with these values: by charges 8 not zero {(185, 33, 317, 240): 2.286, (185, 60, 317, 240): 2.183, (186, 33, 317, 240): 2.183, (186, 60, 317, 240): 2.286, (338, 33, 164, 240): 2.286, (338, 33, 165, 240): 2.183, (338, 60, 164, 240): 2.183, (338, 60, 165, 240): 2.286} exchange []
+      5 fields with these values: by charges 0 not zero {} exchange []
+$ python build_ladder.py size S4 2
+S4 |sum P|^2 576.0 ; projections p.(sum P) of the neutral fields {-20.0: 10, -16.0: 1, -12.0: 4, -8.0: 26, 0.0: 23, 4.0: 64, 8.0: 4, 12.0: 20, 16.0: 9, 24.0: 10}
+  one field alone along the anomalous direction (not D = 0 in the others): S/M_P from 0.0874 to 0.1382
+  smallest sum of X 4.3333 fields on: S/M_P {27: 0.0326, 99: 0.0326, 162: 0.0564, 176: 0.0326, 179: 0.0326, 184: 0.0326, 187: 0.0326, 188: 0.0326, 191: 0.0326, 293: 0.0326, 359: 0.0326} sectors [0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 3]
+  300 corner solutions: each value S/M_P, percent 5 50 95 [0.0326 0.0564 0.0564] largest of each solution [0.0399 0.0564 0.0862] root of the sum [0.1262 0.1382 0.185 ]
+   u least number of values, charges only (99: none up to 2 ), rows [0, 3, 28, 55] 
+ [[99 99 99  1  0]
+ [99 99  1  1  0]
+ [99 99  1  1 99]
+ [99 99  1  1 99]]
+      4 fields with these values: by charges 16 not zero {(28, 221, 317, 162): 1.733, (28, 221, 318, 162): 2.644, (28, 310, 201, 188): 2.654, (28, 310, 205, 184): 2.654, (28, 310, 213, 176): 2.654, (55, 221, 317, 162): 2.644, (55, 221, 318, 162): 1.733, (55, 310, 201, 188): 1.718, (55, 310, 205, 184): 1.718, (55, 310, 213, 176): 1.718} exchange []
+      5 fields with these values: by charges 0 not zero {} exchange []
+   d least number of values, charges only (99: none up to 2 ), rows [11, 14, 38, 65] 
+ [[99 99 99 99 99 99  1 99 99]
+ [ 2 99 99 99 99 99 99  1 99]
+ [ 2 99 99 99 99 99  1  1 99]
+ [ 2 99 99 99 99 99  1  1 99]]
+      4 fields with these values: by charges 14 not zero {(38, 234, 275, 188): 2.654, (38, 234, 279, 184): 2.654, (38, 234, 287, 176): 2.654, (38, 298, 225, 162): 1.7, (38, 298, 226, 162): 2.665, (65, 234, 275, 188): 1.718, (65, 234, 279, 184): 1.718, (65, 234, 287, 176): 1.718, (65, 298, 225, 162): 2.665, (65, 298, 226, 162): 1.7} exchange []
+      5 fields with these values: by charges 5 not zero {(38, 98, 225, 99, 162): 6.772, (38, 98, 226, 99, 162): 10.614, (65, 98, 225, 99, 162): 10.614, (65, 98, 226, 99, 162): 6.772} exchange []
+   e least number of values, charges only (99: none up to 2 ), rows [114, 115, 119, 120, 124, 125, 129, 130, 134, 135, 139, 236, 237, 238, 240, 241, 274, 278, 282, 286, 290, 294, 295] 
+ [[99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99  1 99  1 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 99]]
+      4 fields with these values: by charges 36 not zero {(236, 33, 275, 188): 2.654, (236, 33, 279, 184): 2.654, (236, 33, 287, 176): 2.654, (236, 60, 275, 188): 1.718, (236, 60, 279, 184): 1.718, (236, 60, 287, 176): 1.718, (237, 33, 271, 191): 1.7, (237, 33, 275, 187): 1.7, (237, 33, 283, 179): 1.7, (237, 60, 271, 191): 2.665, (237, 60, 275, 187): 2.665, (237, 60, 283, 179): 2.665, (238, 33, 271, 191): 2.665, (238, 33, 275, 187): 2.665, (238, 33, 283, 179): 2.665, (238, 60, 271, 191): 1.7, (238, 60, 275, 187): 1.7, (238, 60, 283, 179): 1.7, (274, 33, 223, 191): 1.7, (274, 33, 224, 191): 2.665, (274, 60, 223, 191): 2.665, (274, 60, 224, 191): 1.7, (278, 33, 222, 188): 2.654, (278, 33, 223, 187): 1.7, (278, 33, 224, 187): 2.665, (278, 60, 222, 188): 1.718, (278, 60, 223, 187): 2.665, (278, 60, 224, 187): 1.7, (282, 33, 222, 184): 2.654, (282, 60, 222, 184): 1.718, (286, 33, 223, 179): 1.7, (286, 33, 224, 179): 2.665, (286, 60, 223, 179): 2.665, (286, 60, 224, 179): 1.7, (290, 33, 222, 176): 2.654, (290, 60, 222, 176): 1.718} exchange []
+      5 fields with these values: by charges 0 not zero {} exchange []
+$ python build_ladder.py quiet S2 8
+S2 index of colour times 24 over the sum of P: ratio 1.0 error 3.5e-13
+S2 index of weak times 24 over the sum of P: ratio 1.0 error 1.1e-12
+  heavy rows [3, 6] light rows [28, 55] ; neutral fields that give them a mass with one value: 18 of 179 ; D = 0 without them: 3.0
+  fields on: S/M_P {9: 0.0564, 161: 0.0564, 341: 0.0564}
+  least number of values for rows [3, 6, 28, 55] 
+ [[99 99 99 99 99 99 99  0]
+ [99 99 99 99 99 99 99  0]
+ [99 99 99 99 99 99 99 99]
+ [99 99 99 99 99 99 99 99]]
+$ python build_ladder.py far S2
+S2 light up quarks with 3 values, terms allowed by charges: {28: 1224, 55: 1224} e.g. {28: (28, 292, 120, 50, 89, 367), 55: (55, 292, 120, 50, 89, 367)}
+S2 light up quarks with 4 values, terms allowed by charges: {28: 1546, 55: 1546} e.g. {28: (28, 292, 122, 87, 341, 391, 407), 55: (55, 292, 122, 87, 341, 391, 407)}
+$ python build_ladder.py nature
+N4 3.161135759941329 3.9827814855255066 N5 12.590112977926927 N5/N4^2 1.2599210498948732 g 0.7089815403622064 g/(4 pi) 0.05641895835477563
+S/M_P 0.0326: step 2/step 1 = 0.103 or 0.130; step 3/step 2 = 0.130 or 0.103; mean ratio per step 0.116; y of steps 1 to 5 ['7.1e-01', '8.2e-02', '9.5e-03', '1.1e-03', '1.3e-04']
+     top values needed 0.1
+     charm values needed 2.9
+     up values needed 5.8
+     mixing 0.225 (ratio) values needed 0.7
+S/M_P 0.0564: step 2/step 1 = 0.178 or 0.225; step 3/step 2 = 0.225 or 0.178; mean ratio per step 0.200; y of steps 1 to 5 ['7.1e-01', '1.4e-01', '2.8e-02', '5.7e-03', '1.1e-03']
+     top values needed 0.2
+     charm values needed 3.9
+     up values needed 7.7
+     mixing 0.225 (ratio) values needed 0.9
+$ python build_ladder.py full lab 01122 40
+lab 01122 sets of classes by charges 333 Counter({(0, 1, 1): 136, (1, 0, 1): 136, (0, 0, 2): 61})
+    (0, 0, 2) finite  () : 8 e.g. (37, 236, 298, 380, 465)
+    (0, 1, 1) finite  () : 14 e.g. (152, 237, 268, 398, 448)
+    (1, 0, 1) finite  () : 18 e.g. (203, 234, 286, 437, 465)
+$ python build_ladder.py sample lab 25 00033 01113 03333
+lab fields 692 copies per class {(0, 1): 234, (1, 1): 72, (2, 2): 72, (2, 1): 90, (3, 1): 152}
+sectors 00033 sets 25 {((0, 0, 2), 'finite', 'no picture closes q'): 4, ((0, 2, 0), 'finite', 'adds up to zero'): 4, ((1, 1, 0), 'finite', 'adds up to zero'): 11, ((1, 1, 0), 'finite', 'no picture closes q'): 1, ((2, 0, 0), 'finite', 'adds up to zero'): 5}
+sectors 01113 sets 25 {((0, 0, 2), 'finite', 'no picture closes q'): 25}
+sectors 03333 sets 25 {((1, 1, 0), 'finite', 'adds up to zero'): 13, ((1, 1, 0), 'finite', 'no picture closes q'): 12}
+$ python build_ladder.py sample lab 25 12333 22233 11112
+lab fields 692 copies per class {(0, 1): 234, (1, 1): 72, (2, 2): 72, (2, 1): 90, (3, 1): 152}
+sectors 12333 sets 25 {((1, 1, 0), 'finite', 'adds up to zero'): 22, ((1, 1, 0), 'finite', 'no picture closes q'): 3}
+sectors 22233 sets 25 {((1, 1, 0), 'finite', 'adds up to zero'): 22, ((1, 1, 0), 'finite', 'no picture closes q'): 3}
+sectors 11112 sets 25 {((0, 0, 2), 'finite', 'no picture closes q'): 25}
+$ python build_ladder.py split S2 6
+  value 190 sector 2: Higgs -> singular values (two frames) {263: [[3.64, 1.304], [2.974, 2.542]], 264: [[3.794, 0.796], [3.439, 1.688]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+  value 191 sector 2: Higgs -> singular values (two frames) {263: [[2.984, 2.475], [3.585, 1.35]], 264: [[3.379, 1.879], [3.857, 0.649]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+  value 196 sector 2: Higgs -> singular values (two frames) {263: [[3.161, 0.0], [3.161, 0.0]], 264: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.0535, 99: 0.0178, 161: 0.0564, 196: 0.0178, 265: 0.0178, 341: 0.0535, 407: 0.0178} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 99, 99, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 1, 99, 99, 99], [99, 99, 99, 99, 1, 99, 99, 99]]
+  value 201 sector 2: Higgs -> singular values (two frames) {263: [[3.161, 0.0], [3.161, 0.0]], 264: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.0535, 99: 0.0178, 161: 0.0564, 201: 0.0178, 265: 0.0178, 341: 0.0535, 406: 0.0178} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 99, 99, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 1, 99, 99, 99, 99], [99, 99, 99, 1, 99, 99, 99, 99]]
+  value 206 sector 2: Higgs -> singular values (two frames) {263: [[3.161, 0.0], [3.161, 0.0]], 264: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.0535, 99: 0.0178, 161: 0.0564, 206: 0.0178, 265: 0.0178, 341: 0.0535, 405: 0.0178} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 99, 99, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 1, 99, 99, 99, 99, 99], [99, 99, 1, 99, 99, 99, 99, 99]]
+  value 211 sector 2: Higgs -> singular values (two frames) {263: [[3.161, 0.0], [3.161, 0.0]], 264: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.0535, 99: 0.0178, 161: 0.0564, 211: 0.0178, 265: 0.0178, 341: 0.0535, 404: 0.0178} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 99, 99, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 1, 99, 99, 99, 99, 99, 99], [99, 1, 99, 99, 99, 99, 99, 99]]
+  value 216 sector 2: Higgs -> singular values (two frames) {263: [[3.161, 0.0], [3.161, 0.0]], 264: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.0535, 99: 0.0178, 161: 0.0564, 216: 0.0178, 265: 0.0178, 341: 0.0535, 403: 0.0178} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 99, 99, 0], [99, 99, 99, 99, 99, 1, 1, 0], [1, 99, 99, 99, 99, 99, 99, 99], [1, 99, 99, 99, 99, 99, 99, 99]]
+  value 269 sector 2: Higgs -> singular values (two frames) {187: [[3.161, 3.161], [3.161, 3.161]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+  value 272 sector 2: Higgs -> singular values (two frames) {128: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 89: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 272: 0.0178, 341: 0.055, 407: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 1, 99, 99, 1], [99, 99, 99, 99, 1, 99, 99, 1]]
+  value 273 sector 2: Higgs -> singular values (two frames) {128: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 89: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 273: 0.0178, 341: 0.055, 407: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 1, 99, 99, 1], [99, 99, 99, 99, 1, 99, 99, 1]]
+  value 276 sector 2: Higgs -> singular values (two frames) {126: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 88: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 276: 0.0178, 341: 0.055, 406: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 1, 99, 99, 99, 1], [99, 99, 99, 1, 99, 99, 99, 1]]
+  value 277 sector 2: Higgs -> singular values (two frames) {126: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 88: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 277: 0.0178, 341: 0.055, 406: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 1, 99, 99, 99, 1], [99, 99, 99, 1, 99, 99, 99, 1]]
+  value 280 sector 2: Higgs -> singular values (two frames) {124: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 87: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 280: 0.0178, 341: 0.055, 405: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 1, 99, 99, 99, 99, 1], [99, 99, 1, 99, 99, 99, 99, 1]]
+  value 281 sector 2: Higgs -> singular values (two frames) {124: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 87: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 281: 0.0178, 341: 0.055, 405: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 1, 99, 99, 99, 99, 1], [99, 99, 1, 99, 99, 99, 99, 1]]
+  value 284 sector 2: Higgs -> singular values (two frames) {122: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 86: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 284: 0.0178, 341: 0.055, 404: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 1, 99, 99, 99, 99, 99, 1], [99, 1, 99, 99, 99, 99, 99, 1]]
+  value 285 sector 2: Higgs -> singular values (two frames) {122: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 86: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 285: 0.0178, 341: 0.055, 404: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [99, 1, 99, 99, 99, 99, 99, 1], [99, 1, 99, 99, 99, 99, 99, 1]]
+  value 288 sector 2: Higgs -> singular values (two frames) {120: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 85: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 288: 0.0178, 341: 0.055, 403: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [1, 99, 99, 99, 99, 99, 99, 1], [1, 99, 99, 99, 99, 99, 99, 1]]
+  value 289 sector 2: Higgs -> singular values (two frames) {120: [[3.983, 0.0], [3.983, 0.0]], 187: [[3.161, 0.0], [3.161, 0.0]]} ; D = 0 with it on (X >= 0.1) and the other 17 off: yes
+       smallest solution S/M_P {9: 0.052, 85: 0.0126, 161: 0.052, 240: 0.0219, 253: 0.0126, 265: 0.0126, 267: 0.0126, 289: 0.0178, 341: 0.055, 403: 0.0126} least number of values for rows [3, 6, 28, 55] [[99, 99, 99, 99, 99, 1, 1, 0], [99, 99, 99, 99, 99, 1, 1, 0], [1, 99, 99, 99, 99, 99, 99, 1], [1, 99, 99, 99, 99, 99, 99, 1]]

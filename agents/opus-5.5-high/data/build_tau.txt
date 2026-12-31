@@ -1,0 +1,516 @@
+# build_tau.py table
+Q u d (0, 0, 0) -> D* 0 L 0 e 0 Hu 0 Hd 0 | masses up, down, lepton (2, 2, 2) | SU(5) that keeps colour and weak together: ['usual (u)', 'flipped (d)', 'third (D*)']
+Q u d (0, 0, 1) -> D* 2 L 1 e 0 Hu 0 Hd 2 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (0, 0, 2) -> D* 1 L 2 e 0 Hu 0 Hd 1 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (0, 1, 0) -> D* 2 L 1 e 2 Hu 2 Hd 0 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (0, 1, 1) -> D* 1 L 2 e 2 Hu 2 Hd 2 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (0, 1, 2) -> D* 0 L 0 e 2 Hu 2 Hd 1 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (0, 2, 0) -> D* 1 L 2 e 1 Hu 1 Hd 0 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (0, 2, 1) -> D* 0 L 0 e 1 Hu 1 Hd 2 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (0, 2, 2) -> D* 2 L 1 e 1 Hu 1 Hd 1 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (1, 0, 0) -> D* 0 L 2 e 2 Hu 2 Hd 2 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (1, 0, 1) -> D* 2 L 0 e 2 Hu 2 Hd 1 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (1, 0, 2) -> D* 1 L 1 e 2 Hu 2 Hd 0 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (1, 1, 0) -> D* 2 L 0 e 1 Hu 1 Hd 2 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (1, 1, 1) -> D* 1 L 1 e 1 Hu 1 Hd 1 | masses up, down, lepton (2, 2, 2) | SU(5) that keeps colour and weak together: ['usual (u)', 'flipped (d)', 'third (D*)']
+Q u d (1, 1, 2) -> D* 0 L 2 e 1 Hu 1 Hd 0 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (1, 2, 0) -> D* 1 L 1 e 0 Hu 0 Hd 2 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (1, 2, 1) -> D* 0 L 2 e 0 Hu 0 Hd 1 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (1, 2, 2) -> D* 2 L 0 e 0 Hu 0 Hd 0 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (2, 0, 0) -> D* 0 L 1 e 1 Hu 1 Hd 1 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (2, 0, 1) -> D* 2 L 2 e 1 Hu 1 Hd 0 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (2, 0, 2) -> D* 1 L 0 e 1 Hu 1 Hd 2 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (2, 1, 0) -> D* 2 L 2 e 0 Hu 0 Hd 1 | masses up, down, lepton (1, 1, 1) | SU(5) that keeps colour and weak together: ['third (D*)']
+Q u d (2, 1, 1) -> D* 1 L 0 e 0 Hu 0 Hd 0 | masses up, down, lepton (1, 1, 2) | SU(5) that keeps colour and weak together: none
+Q u d (2, 1, 2) -> D* 0 L 1 e 0 Hu 0 Hd 2 | masses up, down, lepton (1, 2, 1) | SU(5) that keeps colour and weak together: ['flipped (d)']
+Q u d (2, 2, 0) -> D* 1 L 0 e 2 Hu 2 Hd 1 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (2, 2, 1) -> D* 0 L 1 e 2 Hu 2 Hd 0 | masses up, down, lepton (2, 1, 1) | SU(5) that keeps colour and weak together: ['usual (u)']
+Q u d (2, 2, 2) -> D* 2 L 2 e 2 Hu 2 Hd 2 | masses up, down, lepton (2, 2, 2) | SU(5) that keeps colour and weak together: ['usual (u)', 'flipped (d)', 'third (D*)']
+6 choices: up, down, lepton (1, 1, 1) ; colour and weak still together in ('third (D*)',)
+6 choices: up, down, lepton (1, 1, 2) ; colour and weak still together in no SU(5)
+6 choices: up, down, lepton (1, 2, 1) ; colour and weak still together in ('flipped (d)',)
+6 choices: up, down, lepton (2, 1, 1) ; colour and weak still together in ('usual (u)',)
+3 choices: up, down, lepton (2, 2, 2) ; colour and weak still together in ('usual (u)', 'flipped (d)', 'third (D*)')
+Hu in the spent plane 0; shifts Q = 2, u = d = 1, L = e = 0
+  Hd in plane 0 ; also spent in plane 0: nothing ; up [(1, 2)] down [(1, 2)] lepton (L, e) [(1, 2), (2, 1)] -> (1, 1, 2)
+  Hd in plane 0 ; also spent in plane 0: ('L',) ; up [(1, 2)] down [(1, 2)] lepton (L, e) [(1, 2), (2, 1)] -> (1, 1, 2)
+  Hd in plane 0 ; also spent in plane 0: ('e',) ; up [(1, 2)] down [(1, 2)] lepton (L, e) [(1, 2), (2, 1)] -> (1, 1, 2)
+  Hd in plane 0 ; also spent in plane 0: ('L', 'e') ; up [(1, 2)] down [(1, 2)] lepton (L, e) [(1, 2), (2, 1)] -> (1, 1, 2)
+  Hd in plane 1 ; also spent in plane 0: nothing ; up [(1, 2)] down [(2, 0)] lepton (L, e) [(0, 2), (2, 0)] -> (1, 1, 2)
+  Hd in plane 1 ; also spent in plane 0: ('L',) ; up [(1, 2)] down [(2, 0)] lepton (L, e) [(2, 0)] -> (1, 1, 1)
+  Hd in plane 1 ; also spent in plane 0: ('e',) ; up [(1, 2)] down [(2, 0)] lepton (L, e) [(0, 2)] -> (1, 1, 1)
+  Hd in plane 1 ; also spent in plane 0: ('L', 'e') ; up [(1, 2)] down [(2, 0)] lepton (L, e) [] -> (1, 1, 0)
+  Hd in plane 2 ; also spent in plane 0: nothing ; up [(1, 2)] down [] lepton (L, e) [(0, 1), (1, 0)] -> (1, 0, 2)
+  Hd in plane 2 ; also spent in plane 0: ('L',) ; up [(1, 2)] down [] lepton (L, e) [(1, 0)] -> (1, 0, 1)
+  Hd in plane 2 ; also spent in plane 0: ('e',) ; up [(1, 2)] down [] lepton (L, e) [(0, 1)] -> (1, 0, 1)
+  Hd in plane 2 ; also spent in plane 0: ('L', 'e') ; up [(1, 2)] down [] lepton (L, e) [] -> (1, 0, 0)
+
+# cells, two copies
+0 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 13, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 1): 1, ('plane', 1, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 1): 1, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 1): 1}
+1 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 12, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('plane', 2, 1, 1): 1, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 3, ('turned', 2, 0, 1): 1}
+2 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 13, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 1): 1, ('plane', 1, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 1): 1, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 1): 1}
+3 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 12, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('plane', 2, 1, 1): 1, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 3, ('turned', 2, 0, 1): 1}
+4 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 13, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 1): 1, ('plane', 1, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 1): 1, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 1): 1}
+5 Hu (class, up masses from planes, all): {('plane', 1, 1): 4, ('plane', 0, 0): 2, ('turned', 0, 0): 12, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 1, 2): 1, ('plane', 1, 2, 2): 5, ('plane', 1, 2, 3): 2, ('plane', 2, 1, 1): 1, ('turned', 0, 0, 0): 4, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 3, ('turned', 2, 0, 1): 1}
+6 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 2, 2): 1, ('plane', 0, 0): 2, ('turned', 0, 0): 15, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 2, 2): 1, ('plane', 1, 1, 1): 2, ('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 6): 1, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 1): 2, ('turned', 1, 0, 2): 2, ('turned', 1, 0, 3): 2, ('turned', 2, 0, 0): 1}
+7 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 2, 2): 1, ('plane', 0, 0): 2, ('turned', 0, 0): 15, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 2, 2): 1, ('plane', 1, 1, 1): 2, ('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 6): 1, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 1): 2, ('turned', 1, 0, 2): 2, ('turned', 1, 0, 3): 2, ('turned', 2, 0, 0): 1}
+8 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 2, 2): 1, ('plane', 0, 0): 2, ('turned', 0, 0): 15, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 2, 2): 1, ('plane', 1, 1, 1): 2, ('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 6): 1, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 1): 2, ('turned', 1, 0, 2): 2, ('turned', 1, 0, 3): 2, ('turned', 2, 0, 0): 1}
+9 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 6, ('turned', 0, 0, 1): 6}
+10 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 4, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 3, ('turned', 1, 0, 0): 3}
+11 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 4, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 3, ('turned', 1, 0, 0): 3}
+12 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 6, ('turned', 0, 0, 1): 6}
+13 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 4, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 3, ('turned', 1, 0, 0): 3}
+14 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('plane', 0, 0): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 0, 0, 0): 3, ('plane', 1, 2, 2): 6, ('turned', 0, 0, 1): 6}
+15 Hu (class, up masses from planes, all): {('plane', 1, 1): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('plane', 1, 2, 3): 6, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 1): 3}
+16 Hu (class, up masses from planes, all): {('plane', 1, 1): 6, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('plane', 1, 2, 3): 6, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 1): 3}
+17 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 6, ('turned', 2, 0, 1): 1}
+18 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 1): 2, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 0): 1}
+19 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 6, ('turned', 2, 0, 1): 1}
+20 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 1): 2, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 0): 1}
+21 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 1): 2, ('turned', 1, 0, 0): 5, ('turned', 2, 0, 0): 1}
+22 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 13} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 0): 3, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 6, ('turned', 2, 0, 1): 1}
+23 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 2): 3, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('turned', 0, 0, 2): 6, ('turned', 2, 0, 2): 6}
+24 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 2): 3, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 3): 6, ('turned', 0, 0, 4): 3, ('turned', 2, 0, 0): 3, ('turned', 2, 0, 3): 6}
+
+# cells, one copy
+0 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 6, ('turned', 1, 0, 0): 9}
+1 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 6, ('turned', 0, 1): 3} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 4): 3, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 2): 3}
+2 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 5): 6, ('turned', 0, 0, 2): 9}
+3 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 6, ('turned', 0, 1): 3} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 3): 3, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 1): 3}
+4 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 7, ('turned', 0, 1): 2} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 3): 2, ('turned', 1, 0, 0): 5, ('turned', 1, 0, 1): 2}
+5 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 7, ('turned', 0, 1): 2} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 4, ('turned', 0, 0, 4): 1, ('turned', 0, 0, 7): 1, ('turned', 1, 0, 1): 7}
+6 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 4} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 4, ('turned', 0, 0, 2): 3, ('turned', 0, 0, 6): 2, ('turned', 1, 0, 2): 4}
+7 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 8, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 4): 1, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 6}
+8 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 5, ('turned', 0, 1): 4} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 3): 3, ('turned', 0, 0, 4): 1, ('turned', 1, 0, 1): 4, ('turned', 1, 0, 5): 1}
+9 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 2, ('turned', 0, 0): 7} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 3): 2, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 4, ('turned', 1, 0, 2): 1}
+10 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 4} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 6): 2, ('turned', 0, 0, 2): 4, ('turned', 0, 0, 4): 1, ('turned', 1, 0, 1): 2, ('turned', 1, 0, 2): 2}
+11 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 7, ('turned', 0, 1): 2} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 3): 2, ('turned', 1, 0, 0): 5, ('turned', 1, 0, 1): 2}
+12 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 4} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 7): 2, ('turned', 0, 0, 2): 3, ('turned', 0, 0, 3): 2, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 2): 1}
+13 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 3, ('turned', 0, 0): 6} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 3): 6, ('turned', 0, 0, 2): 3, ('turned', 1, 0, 0): 6}
+14 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 6, ('turned', 0, 1): 3} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 5): 3, ('turned', 1, 0, 2): 3, ('turned', 1, 0, 3): 3}
+15 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 0): 8, ('turned', 0, 1): 1} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 3): 2, ('turned', 0, 0, 2): 1, ('turned', 1, 0, 0): 2, ('turned', 1, 0, 1): 6}
+16 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 3, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 3, ('turned', 0, 0, 4): 1, ('turned', 1, 0, 0): 6, ('turned', 1, 0, 1): 2}
+17 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 6, ('turned', 0, 0): 6} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 8): 2, ('turned', 0, 0, 2): 6, ('turned', 0, 0, 4): 1, ('turned', 1, 0, 0): 3, ('turned', 1, 0, 1): 2}
+18 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 6, ('turned', 0, 0): 6} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 4, ('plane', 1, 2, 9): 2, ('turned', 0, 0, 4): 7, ('turned', 1, 0, 1): 3, ('turned', 1, 0, 7): 1, ('turned', 1, 0, 10): 1}
+19 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 2, ('turned', 0, 0): 10} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 3): 1, ('turned', 1, 0, 0): 8, ('turned', 1, 0, 1): 1}
+20 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 7} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 7): 2, ('turned', 0, 0, 4): 4, ('turned', 0, 0, 7): 2, ('turned', 1, 0, 0): 1, ('turned', 1, 0, 2): 5}
+21 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 7} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 1, ('turned', 0, 0, 3): 2, ('turned', 0, 0, 4): 2, ('turned', 0, 0, 6): 1, ('turned', 1, 0, 1): 5, ('turned', 1, 0, 3): 1}
+22 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 3, ('turned', 0, 0): 9} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 3): 2, ('turned', 0, 0, 5): 2, ('turned', 1, 0, 0): 5, ('turned', 1, 0, 1): 2, ('turned', 1, 0, 2): 1}
+23 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 4, ('turned', 0, 0): 8} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 4): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 3): 5, ('turned', 1, 0, 0): 6, ('turned', 1, 0, 5): 1}
+24 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 4, ('turned', 0, 0): 8} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 2): 2, ('plane', 1, 2, 3): 2, ('plane', 1, 2, 6): 2, ('turned', 0, 0, 3): 2, ('turned', 0, 0, 5): 2, ('turned', 0, 0, 6): 1, ('turned', 1, 0, 1): 5, ('turned', 1, 0, 2): 1, ('turned', 1, 0, 3): 1}
+25 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 7} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 3): 2, ('plane', 1, 2, 4): 2, ('plane', 1, 2, 5): 2, ('turned', 0, 0, 2): 2, ('turned', 0, 0, 3): 2, ('turned', 0, 0, 4): 2, ('turned', 1, 0, 1): 4, ('turned', 1, 0, 2): 2}
+26 Hu (class, up masses from planes, all): {('plane', 1, 1): 3, ('turned', 0, 1): 5, ('turned', 0, 0): 7} ; Hd (class, down, lepton from planes, lepton all): {('plane', 1, 2, 4): 6, ('turned', 0, 0, 3): 4, ('turned', 0, 0, 5): 1, ('turned', 0, 0, 7): 1, ('turned', 1, 0, 2): 3, ('turned', 1, 0, 3): 2, ('turned', 1, 0, 4): 1}
+
+# stored points of build_planefam.json
+point 0 string 4 top Higgs U(plane 2)/1 up 1 ; whole light Hd by (down, lepton): plane {(1, 0): 2} turned {(0, 0): 3, (1, 0): 5}
+point 1 string 6 top Higgs U(plane 0)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 0): 1, (0, 2): 1, (1, 1): 1} turned {(0, 0): 3, (0, 1): 2, (0, 2): 1, (1, 0): 2}
+point 2 string 7 top Higgs U(plane 2)/1 up 0 ; whole light Hd by (down, lepton): plane {(1, 0): 2, (1, 1): 1} turned {(0, 0): 1, (0, 1): 1, (0, 2): 1, (1, 0): 3}
+point 5 string 10 top Higgs U(plane 0)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 1): 2, (1, 0): 2, (1, 3): 2} turned {(0, 0): 1, (0, 2): 2, (1, 1): 2}
+point 6 string 11 top Higgs U(plane 2)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 0): 1, (0, 1): 1, (1, 2): 1} turned {(0, 0): 5, (0, 1): 1, (1, 0): 2}
+point 7 string 12 top Higgs U(plane 0)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 1): 1, (1, 0): 1, (1, 4): 1} turned {(0, 0): 2, (0, 1): 3, (1, 0): 2}
+point 8 string 13 top Higgs U(plane 2)/1 up 0 ; whole light Hd by (down, lepton): plane {(0, 0): 1, (1, 0): 1} turned {(0, 0): 2, (0, 1): 1, (1, 0): 3}
+point 9 string 16 top Higgs U(plane 2)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 2): 1, (1, 0): 1} turned {(0, 1): 2, (1, 0): 6}
+point 10 string 17 top Higgs U(plane 2)/1 up 1 ; whole light Hd by (down, lepton): plane {(1, 0): 2, (1, 5): 1} turned {(0, 0): 1, (0, 2): 5, (1, 0): 3}
+point 11 string 22 top Higgs U(plane 0)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 0): 1, (1, 0): 1} turned {(0, 1): 1, (1, 0): 3, (1, 1): 1}
+point 12 string 23 top Higgs U(plane 0)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 0): 1, (1, 0): 1, (1, 1): 1, (1, 2): 1} turned {(1, 0): 6}
+point 13 string 24 top Higgs U(plane 2)/1 up 1 ; whole light Hd by (down, lepton): plane {(0, 1): 1, (1, 2): 1} turned {(0, 0): 1, (0, 1): 2, (0, 4): 1, (1, 1): 2}
+
+# good, two copies (6 s per search)
+string 0 top Higgs U(plane 0)/1 ; Hd U(plane 0)/2 ; cells emptied [('U(plane 1)/2', 'U(plane 2)/2')] ; fields on 30 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (4, 1), 'u': (3, 0), 'd': (8, 5), 'L': (13, 10), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 8, (1, 0): 3}
+   string 0 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 0
+string 0 top Higgs U(plane 0)/1 ; Hd t/2 ; cells emptied [] ; fields on 30 ; D 2e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (4, 1), 'u': (3, 0), 'd': (11, 8), 'L': (13, 10), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 6, (0, 1): 1, (1, 0): 4}
+   string 0 Hu U(plane 0)/1 ; Hd turned ; candidates 14 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+   string 0 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 1
+   string 0 Hu U(plane 2)/1 ; Hd turned ; candidates 14 ; tried {} ; seconds 1
+   string 0 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 1
+   string 0 Hu U(plane 1)/1 ; Hd turned ; candidates 14 ; tried {} ; seconds 1
+   string 1 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'impossible': 9} ; seconds 1
+   string 1 Hu U(plane 0)/1 ; Hd turned ; candidates 13 ; tried {'impossible': 12, 'a mirror of Q or u has no field': 1} ; seconds 2
+string 1 top Higgs U(plane 2)/1 ; Hd U(plane 0)/2 ; cells emptied [('U(plane 1)/2', 'U(plane 2)/2'), ('w/1+2', 'w/1+2')] ; fields on 29 ; D 8e-17 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (12, 9), 'L': (12, 9), 'e': (9, 6)} ; whole light Hd by (down, lepton): {(0, 0): 10, (1, 0): 2}
+   string 1 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 2
+string 1 top Higgs U(plane 2)/1 ; Hd t/2 ; cells emptied [] ; fields on 31 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (11, 8), 'L': (13, 10), 'e': (12, 9)} ; whole light Hd by (down, lepton): {(0, 0): 7, (0, 1): 4, (1, 0): 1}
+   string 1 Hu U(plane 2)/1 ; Hd turned ; candidates 13 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 2
+   string 1 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 2
+   string 1 Hu U(plane 1)/1 ; Hd turned ; candidates 13 ; tried {} ; seconds 2
+   string 2 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'impossible': 9} ; seconds 1
+   string 2 Hu U(plane 0)/1 ; Hd turned ; candidates 14 ; tried {'impossible': 13, 'a mirror of Q or u has no field': 1} ; seconds 2
+string 2 top Higgs U(plane 2)/1 ; Hd U(plane 2)/2 ; cells emptied [('U(plane 0)/2', 'U(plane 1)/2')] ; fields on 30 ; D 2e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (4, 1), 'u': (3, 0), 'd': (8, 5), 'L': (13, 10), 'e': (7, 4)} ; whole light Hd by (down, lepton): {(0, 0): 6, (1, 0): 3}
+   string 2 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 2
+string 2 top Higgs U(plane 2)/1 ; Hd t/2 ; cells emptied [] ; fields on 30 ; D 9e-17 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (4, 1), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 4, (0, 1): 1, (1, 0): 6}
+   string 2 Hu U(plane 2)/1 ; Hd turned ; candidates 14 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 2
+   string 2 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 2
+   string 2 Hu U(plane 1)/1 ; Hd turned ; candidates 14 ; tried {} ; seconds 2
+   string 3 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 3 Hu U(plane 0)/1 ; Hd turned ; candidates 13 ; tried {'a mirror of Q or u has no field': 13} ; seconds 1
+   string 3 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'impossible': 9} ; seconds 2
+   string 3 Hu U(plane 2)/1 ; Hd turned ; candidates 13 ; tried {'impossible': 12, 'a mirror of Q or u has no field': 1} ; seconds 2
+string 3 top Higgs U(plane 1)/1 ; Hd U(plane 2)/2 ; cells emptied [('U(plane 0)/2', 'U(plane 1)/2'), ('wtt/1+2', 'wtt/1+2')] ; fields on 28 ; D 6e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (14, 11), 'e': (12, 9)} ; whole light Hd by (down, lepton): {(0, 0): 10, (0, 1): 2, (1, 1): 1}
+   string 3 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 3 top Higgs U(plane 1)/1 ; Hd t/2 ; cells emptied [] ; fields on 27 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (12, 9), 'L': (13, 10), 'e': (12, 9)} ; whole light Hd by (down, lepton): {(0, 0): 8, (0, 1): 2, (1, 0): 1, (1, 1): 1}
+   string 3 Hu U(plane 1)/1 ; Hd turned ; candidates 13 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 4 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'impossible': 9} ; seconds 1
+   string 4 Hu U(plane 0)/1 ; Hd turned ; candidates 14 ; tried {'impossible': 14} ; seconds 2
+   string 4 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'impossible': 9} ; seconds 2
+   string 4 Hu U(plane 2)/1 ; Hd turned ; candidates 14 ; tried {'impossible': 13, 'a mirror of Q or u has no field': 1} ; seconds 3
+string 4 top Higgs U(plane 1)/1 ; Hd U(plane 1)/2 ; cells emptied [('U(plane 2)/2', 'U(plane 0)/2')] ; fields on 27 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (4, 1), 'u': (3, 0), 'd': (9, 6), 'L': (13, 10), 'e': (9, 6)} ; whole light Hd by (down, lepton): {(0, 0): 5, (1, 0): 5}
+   string 4 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+string 4 top Higgs U(plane 1)/1 ; Hd t/2 ; cells emptied [] ; fields on 27 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (16, 13), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 4, (0, 1): 4, (0, 2): 1, (1, 0): 3, (1, 1): 1}
+   string 4 Hu U(plane 1)/1 ; Hd turned ; candidates 14 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+string 5 top Higgs U(plane 0)/1 ; Hd U(plane 1)/2 ; cells emptied [('U(plane 2)/2', 'U(plane 0)/2'), ('wt/1+2', 'wt/1+2')] ; fields on 26 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (12, 9), 'L': (12, 9), 'e': (10, 7)} ; whole light Hd by (down, lepton): {(0, 0): 9}
+   string 5 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+string 5 top Higgs U(plane 0)/1 ; Hd t/2 ; cells emptied [] ; fields on 31 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (12, 9), 'L': (14, 11), 'e': (9, 6)} ; whole light Hd by (down, lepton): {(0, 0): 8, (0, 1): 2, (1, 1): 2}
+   string 5 Hu U(plane 0)/1 ; Hd turned ; candidates 13 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+   string 5 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 1
+   string 5 Hu U(plane 2)/1 ; Hd turned ; candidates 13 ; tried {} ; seconds 1
+   string 5 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {} ; seconds 1
+   string 5 Hu U(plane 1)/1 ; Hd turned ; candidates 13 ; tried {} ; seconds 1
+   string 6 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 6 Hu U(plane 0)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 1
+   string 6 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 6 Hu U(plane 2)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 3
+   string 6 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 3
+   string 6 Hu U(plane 1)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 4
+   string 7 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 7 Hu U(plane 0)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 2
+   string 7 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 7 Hu U(plane 2)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 3
+   string 7 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 3
+   string 7 Hu U(plane 1)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 4
+   string 8 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 8 Hu U(plane 0)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 2
+   string 8 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 8 Hu U(plane 2)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 3
+   string 8 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 3
+   string 8 Hu U(plane 1)/1 ; Hd turned ; candidates 16 ; tried {'a mirror of Q or u has no field': 16} ; seconds 4
+   string 9 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 9 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 9 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 9 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 9 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 9 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 10 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 10 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 10 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 10 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 10 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 10 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 11 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 11 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 11 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 11 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 11 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 11 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 12 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 12 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 12 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 12 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 12 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 12 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 13 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 13 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 13 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 13 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 13 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 13 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 14 Hu U(plane 0)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 14 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 14 Hu U(plane 2)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 14 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 14 Hu U(plane 1)/1 ; Hd plane ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 14 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 15 Hu U(plane 0)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 1
+   string 15 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 3, 'impossible': 3} ; seconds 2
+   string 15 Hu U(plane 2)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 3
+   string 15 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 3, 'impossible': 3} ; seconds 3
+   string 15 Hu U(plane 1)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 5
+   string 15 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'impossible': 3, 'a mirror of Q or u has no field': 3} ; seconds 5
+   string 16 Hu U(plane 0)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 1
+   string 16 Hu U(plane 0)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 3, 'impossible': 3} ; seconds 2
+   string 16 Hu U(plane 2)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 3
+   string 16 Hu U(plane 2)/1 ; Hd turned ; candidates 6 ; tried {'impossible': 3, 'a mirror of Q or u has no field': 3} ; seconds 3
+   string 16 Hu U(plane 1)/1 ; Hd plane ; candidates 12 ; tried {'impossible': 12} ; seconds 4
+   string 16 Hu U(plane 1)/1 ; Hd turned ; candidates 6 ; tried {'a mirror of Q or u has no field': 3, 'impossible': 3} ; seconds 5
+   string 17 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 17 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 2
+   string 17 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 3
+   string 17 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {'impossible': 10} ; seconds 4
+string 17 top Higgs U(plane 1)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 31 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (15, 12), 'e': (10, 7)} ; whole light Hd by (down, lepton): {(0, 0): 7, (0, 1): 1, (0, 2): 1, (1, 0): 1, (1, 1): 1, (1, 2): 1}
+   string 17 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+string 17 top Higgs U(plane 1)/1 ; Hd t/1 ; cells emptied [] ; fields on 27 ; D 4e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (15, 12), 'e': (11, 8)} ; whole light Hd by (down, lepton): {(0, 0): 5, (0, 1): 2, (0, 2): 2, (1, 0): 2, (1, 2): 1}
+   string 17 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 6
+   string 18 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 18 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 2
+   string 18 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 18 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 3
+   string 18 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 4
+   string 18 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {'impossible': 9, 'a mirror of Q or u has no field': 1} ; seconds 6
+string 19 top Higgs U(plane 0)/1 ; Hd U(plane 2)/1 ; cells emptied [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')] ; fields on 30 ; D 5e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (16, 13), 'e': (7, 4)} ; whole light Hd by (down, lepton): {(0, 0): 7, (0, 1): 1, (0, 2): 1, (1, 0): 2, (1, 1): 1, (1, 2): 1}
+   string 19 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+string 19 top Higgs U(plane 0)/1 ; Hd t/1 ; cells emptied [] ; fields on 31 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (13, 10), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 5, (0, 1): 2, (0, 2): 1, (1, 0): 1}
+   string 19 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+   string 19 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 1
+   string 19 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {} ; seconds 1
+   string 19 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 1
+   string 19 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {} ; seconds 1
+   string 20 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 1
+   string 20 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'impossible': 9, 'a mirror of Q or u has no field': 1} ; seconds 3
+   string 20 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 3
+   string 20 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 4
+   string 20 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 5
+   string 20 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 6
+   string 21 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 21 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 2
+   string 21 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 2, 'impossible': 4} ; seconds 3
+   string 21 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {'impossible': 9, 'a mirror of Q or u has no field': 1} ; seconds 4
+   string 21 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 5
+   string 21 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {'a mirror of Q or u has no field': 10} ; seconds 6
+   string 22 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 1
+   string 22 Hu U(plane 0)/1 ; Hd turned ; candidates 10 ; tried {'impossible': 10} ; seconds 3
+string 22 top Higgs U(plane 2)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 32 ; D 2e-14 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (12, 9), 'L': (12, 9), 'e': (8, 5)} ; whole light Hd by (down, lepton): {(0, 0): 5, (0, 1): 1, (1, 0): 2, (1, 1): 1}
+   string 22 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+string 22 top Higgs U(plane 2)/1 ; Hd t/1 ; cells emptied [] ; fields on 30 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (15, 12), 'e': (9, 6)} ; whole light Hd by (down, lepton): {(0, 0): 5, (0, 1): 1, (0, 2): 3, (0, 3): 1, (1, 0): 1}
+   string 22 Hu U(plane 2)/1 ; Hd turned ; candidates 10 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+   string 22 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 4
+   string 22 Hu U(plane 1)/1 ; Hd turned ; candidates 10 ; tried {} ; seconds 4
+string 23 top Higgs U(plane 0)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 34 ; D 5e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (4, 1), 'L': (8, 5), 'e': (10, 7)} ; whole light Hd by (down, lepton): {(0, 0): 3, (1, 0): 2}
+   string 23 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 23 top Higgs U(plane 0)/1 ; Hd w/1+2 ; cells emptied [('w/1+2', 'U(plane 0)/1'), ('wtt/1+2', 't/1')] ; fields on 31 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (6, 3), 'L': (10, 7), 'e': (10, 7)} ; whole light Hd by (down, lepton): {(0, 0): 2, (0, 1): 3, (1, 0): 1, (1, 1): 3}
+   string 23 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'time': 1, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 10
+   string 23 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 10
+   string 23 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 10
+   string 23 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 10
+   string 23 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 10
+string 24 top Higgs U(plane 0)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1'), ('w/1+2', 'w/1+2')] ; fields on 35 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (6, 3), 'L': (9, 6), 'e': (7, 4)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 1): 1, (0, 2): 1, (1, 0): 4, (1, 1): 1}
+   string 24 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 24 top Higgs U(plane 0)/1 ; Hd t/1 ; cells emptied [('t/1', 't/1'), ('t/1', 't/1'), ('t/1', 't/1'), ('t/1', 't/1'), ('w/1+2', 'wt/1+2')] ; fields on 30 ; D 2e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (5, 2), 'L': (9, 6), 'e': (7, 4)} ; whole light Hd by (down, lepton): {(0, 0): 4, (0, 1): 1, (0, 2): 1, (1, 0): 1, (1, 1): 1}
+   string 24 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'time': 5, 'impossible': 2, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 41
+   string 24 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 41
+   string 24 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 41
+   string 24 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 41
+   string 24 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 41
+
+# good, one copy (1 s per search, strings cut after 9 s)
+   string 0 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'time': 6} ; seconds 7
+string 0 cut
+   string 2 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 2, 'a cell cannot be emptied': 4} ; seconds 1
+   string 2 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 2
+   string 2 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 4, 'impossible': 2} ; seconds 2
+   string 2 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 4
+   string 2 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 4, 'impossible': 2} ; seconds 4
+   string 2 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 5
+   string 3 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'time': 4, 'a cell cannot be emptied': 2} ; seconds 5
+string 3 cut
+   string 5 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 1
+   string 5 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 1
+   string 5 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 5 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+   string 5 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 2
+   string 5 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 3
+   string 6 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 2, 'time': 2, 'a cell cannot be emptied': 2} ; seconds 3
+string 6 top Higgs U(plane 0)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1'), ('U(plane 0)/1', 'w/1')] ; fields on 26 ; D 2e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (8, 5), 'L': (12, 9), 'e': (20, 17)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 1): 3, (0, 2): 1, (1, 0): 5, (1, 1): 1, (1, 2): 1}
+   string 6 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'time': 1, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 5
+   string 6 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 6
+   string 6 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 6
+string 6 cut
+   string 8 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 1
+   string 8 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'impossible': 9} ; seconds 2
+string 8 top Higgs U(plane 2)/1 ; Hd U(plane 2)/1 ; cells emptied [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1'), ('wtt/1', 'wtt/1')] ; fields on 31 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (6, 3), 'L': (8, 5), 'e': (28, 25)} ; whole light Hd by (down, lepton): {(0, 0): 4, (1, 0): 4}
+   string 8 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 2, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 8 top Higgs U(plane 2)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1'), ('wt/1', 'wtt/1')] ; fields on 30 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (6, 3), 'L': (11, 8), 'e': (27, 24)} ; whole light Hd by (down, lepton): {(0, 0): 2, (0, 1): 2, (0, 4): 1, (1, 0): 1, (1, 1): 2, (1, 2): 3}
+   string 8 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 8 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 3
+   string 8 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 3
+   string 9 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 9 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+string 9 top Higgs U(plane 2)/1 ; Hd U(plane 1)/1 ; cells emptied [('U(plane 2)/1', 'U(plane 0)/1'), ('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')] ; fields on 35 ; D 4e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (6, 3), 'L': (9, 6), 'e': (18, 15)} ; whole light Hd by (down, lepton): {(0, 0): 4, (0, 1): 1, (0, 2): 1, (1, 0): 1, (1, 1): 1, (1, 2): 1}
+   string 9 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'time': 1, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+string 9 top Higgs U(plane 2)/1 ; Hd wtt/1 ; cells emptied [('U(plane 2)/1', 'wtt/1')] ; fields on 33 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (7, 4), 'L': (12, 9), 'e': (16, 13)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 1): 3, (0, 2): 1, (0, 3): 1, (1, 0): 4, (1, 1): 1}
+   string 9 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+   string 9 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 4
+   string 9 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 4
+   string 10 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 2, 'a cell cannot be emptied': 4} ; seconds 1
+string 10 top Higgs U(plane 0)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1'), ('wtt/1', 'wt/1')] ; fields on 32 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (10, 7), 'e': (16, 13)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 2): 3, (1, 1): 3, (1, 2): 1, (1, 3): 1, (1, 4): 1}
+   string 10 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 10 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 4
+   string 10 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 4
+string 10 top Higgs U(plane 1)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 32 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (11, 8), 'e': (16, 13)} ; whole light Hd by (down, lepton): {(0, 0): 2, (0, 1): 3, (1, 1): 5, (1, 4): 1}
+   string 10 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+   string 10 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 4
+   string 11 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 11 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+   string 11 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 2
+   string 11 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+string 11 top Higgs U(plane 1)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 33 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (11, 8), 'e': (28, 25)} ; whole light Hd by (down, lepton): {(0, 0): 3, (0, 1): 2, (1, 0): 6}
+   string 11 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 11 top Higgs U(plane 1)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1')] ; fields on 32 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (12, 9), 'e': (26, 23)} ; whole light Hd by (down, lepton): {(0, 0): 3, (0, 1): 1, (1, 0): 6, (1, 1): 1, (1, 2): 1}
+   string 11 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 12 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 12 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 1
+string 12 top Higgs U(plane 2)/1 ; Hd U(plane 2)/1 ; cells emptied [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')] ; fields on 30 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (6, 3), 'L': (12, 9), 'e': (30, 27)} ; whole light Hd by (down, lepton): {(0, 0): 3, (0, 1): 1, (0, 2): 3, (1, 0): 3, (1, 1): 1, (1, 4): 1}
+   string 12 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 2
+string 12 top Higgs U(plane 2)/1 ; Hd wtt/1 ; cells emptied [('U(plane 2)/1', 'wtt/1')] ; fields on 31 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (6, 3), 'L': (12, 9), 'e': (31, 28)} ; whole light Hd by (down, lepton): {(0, 0): 2, (0, 1): 3, (0, 2): 2, (1, 0): 2, (1, 1): 1, (1, 3): 1, (1, 5): 1}
+   string 12 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 12 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 3
+   string 12 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 3
+string 13 top Higgs U(plane 0)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1'), ('w/1', 'w/1')] ; fields on 37 ; D 2e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (11, 8), 'e': (17, 14)} ; whole light Hd by (down, lepton): {(0, 0): 2, (0, 1): 2, (0, 2): 1, (0, 3): 1, (1, 0): 3}
+   string 13 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+string 13 top Higgs U(plane 0)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1')] ; fields on 37 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (13, 10), 'e': (17, 14)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 1): 3, (0, 2): 2, (0, 3): 1, (1, 0): 4, (1, 2): 2}
+   string 13 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+   string 13 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 1
+   string 13 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 1
+   string 13 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 1
+   string 13 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 1
+   string 14 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'time': 2} ; seconds 3
+string 14 cut
+   string 15 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 5, 'time': 1} ; seconds 3
+string 15 cut
+   string 17 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 4, 'impossible': 2} ; seconds 1
+   string 17 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 11, 'a cell cannot be emptied': 1} ; seconds 3
+   string 17 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 4
+   string 17 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 6
+   string 17 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 6
+   string 17 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {'a mirror of Q or u has no field': 12} ; seconds 7
+   string 18 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 2, 'impossible': 4} ; seconds 1
+   string 18 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 4, 'a cell cannot be emptied': 8} ; seconds 1
+   string 18 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 2
+   string 18 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 3
+   string 18 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'a cell cannot be emptied': 4, 'impossible': 2} ; seconds 3
+   string 18 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 4
+string 19 cut
+   string 20 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'time': 5, 'impossible': 1} ; seconds 7
+string 20 cut
+   string 21 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 21 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'a mirror of Q or u has no field': 12} ; seconds 2
+string 21 cut
+string 22 top Higgs U(plane 0)/1 ; Hd U(plane 1)/1 ; cells emptied [('U(plane 2)/1', 'U(plane 0)/1'), ('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')] ; fields on 29 ; D 1e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (11, 8), 'L': (12, 9), 'e': (37, 34)} ; whole light Hd by (down, lepton): {(0, 0): 7, (0, 1): 1, (1, 0): 3, (1, 1): 1}
+   string 22 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 1
+string 22 top Higgs U(plane 0)/1 ; Hd wt/1 ; cells emptied [('U(plane 1)/1', 'wt/1')] ; fields on 33 ; D 3e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (4, 1), 'd': (10, 7), 'L': (13, 10), 'e': (33, 30)} ; whole light Hd by (down, lepton): {(0, 0): 4, (0, 1): 3, (0, 2): 2, (1, 0): 1, (1, 1): 1}
+   string 22 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'time': 1, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+   string 22 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 3
+   string 22 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 3
+   string 22 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 3
+   string 22 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {} ; seconds 3
+   string 1 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'time': 4, 'a cell cannot be emptied': 2} ; seconds 5
+string 1 cut
+   string 4 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 4 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'a mirror of Q or u has no field': 9} ; seconds 2
+string 4 top Higgs U(plane 2)/1 ; Hd U(plane 0)/1 ; cells emptied [('U(plane 1)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')] ; fields on 29 ; D 3e-13 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (13, 10), 'e': (20, 17)} ; whole light Hd by (down, lepton): {(0, 0): 5, (0, 1): 2, (1, 0): 4, (1, 1): 1, (1, 3): 1}
+   string 4 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 4 top Higgs U(plane 2)/1 ; Hd wt/1 ; cells emptied [('U(plane 1)/1', 'wt/1')] ; fields on 30 ; D 8e-16 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (11, 8), 'e': (20, 17)} ; whole light Hd by (down, lepton): {(0, 0): 3, (0, 1): 2, (1, 0): 4, (1, 1): 1, (1, 3): 1}
+   string 4 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {'time': 2, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 6
+   string 4 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 6
+   string 4 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 6
+string 4 cut
+string 7 top Higgs U(plane 0)/1 ; Hd U(plane 2)/1 ; cells emptied [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')] ; fields on 31 ; D 2e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (9, 6), 'e': (30, 27)} ; whole light Hd by (down, lepton): {(0, 0): 1, (1, 0): 5, (1, 1): 1}
+   string 7 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'time': 1, 'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 3
+string 7 top Higgs U(plane 0)/1 ; Hd w/1 ; cells emptied [('U(plane 0)/1', 'w/1')] ; fields on 35 ; D 7e-15 ; cubic terms with two on 0 ; rank left 4 ; (light, mirrors) at first order {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (10, 7), 'e': (27, 24)} ; whole light Hd by (down, lepton): {(0, 0): 1, (0, 1): 2, (0, 2): 1, (1, 0): 3, (1, 1): 1, (1, 2): 1}
+   string 7 Hu U(plane 0)/1 ; Hd turned ; candidates 9 ; tried {'found': 1, ('checked', 1, (0, 0)): 1} ; seconds 4
+   string 7 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 4
+   string 7 Hu U(plane 2)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 4
+   string 7 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {} ; seconds 4
+   string 7 Hu U(plane 1)/1 ; Hd turned ; candidates 9 ; tried {} ; seconds 4
+   string 16 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 16 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'a mirror of Q or u has no field': 12} ; seconds 2
+   string 16 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 3
+   string 16 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 5
+   string 16 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 6
+string 16 cut
+   string 23 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 6} ; seconds 2
+   string 23 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 11, 'a cell cannot be emptied': 1} ; seconds 5
+string 23 cut
+   string 24 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 24 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'a mirror of Q or u has no field': 12} ; seconds 2
+   string 24 Hu U(plane 2)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 2
+   string 24 Hu U(plane 2)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 4
+   string 24 Hu U(plane 1)/1 ; Hd plane ; candidates 6 ; tried {'impossible': 4, 'a cell cannot be emptied': 2} ; seconds 4
+   string 24 Hu U(plane 1)/1 ; Hd turned ; candidates 12 ; tried {'impossible': 12} ; seconds 6
+   string 25 Hu U(plane 0)/1 ; Hd plane ; candidates 6 ; tried {'a mirror of Q or u has no field': 6} ; seconds 1
+   string 25 Hu U(plane 0)/1 ; Hd turned ; candidates 12 ; tried {'a mirror of Q or u has no field': 12} ; seconds 2
+string 25 cut
+string 26 cut
+
+# own, the 11 strings with a top; without the lines 'impossible' and 'no field'
+      2    string 0 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 0 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 0 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 1 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 1 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 17 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 17 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 17 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 19 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 19 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 19 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 2 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 2 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 2 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 22 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 22 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 22 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 23 Hu U(plane 2)/1 top (Q, u) planes [0, 1] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 3 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 3 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 4 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 4 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 1 : found -> (1, 0, 0)
+      2    string 4 Hu U(plane 1)/1 top (Q, u) planes [2, 0] ; Hd plane 2 : found -> (1, 0, 0)
+      2    string 5 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 0 : found -> (1, 0, 0)
+      2    string 5 Hu U(plane 0)/1 top (Q, u) planes [1, 2] ; Hd plane 2 : found -> (1, 0, 0)
+
+# orders (charges and classes)
+string 17 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [19, 2, 0, 45576] ; tau with 0, 1, 2 [18, 0, 0]
+string 23 ; every term has 3, 6, 9... fields: True ; terms with 0, 1, 2, 3 values, all Hd: bottom [12, 0, 0, 127494] ; tau with 0, 1, 2 [36, 0, 0]
+string 0 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [18, 3, 0, 10842] ; tau with 0, 1, 2 [28, 0, 0]
+string 1 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [15, 0, 0, 10251] ; tau with 0, 1, 2 [32, 0, 0]
+string 2 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [18, 3, 0, 10842] ; tau with 0, 1, 2 [28, 0, 0]
+string 3 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [15, 0, 0, 10251] ; tau with 0, 1, 2 [32, 0, 0]
+string 4 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [18, 3, 0, 10842] ; tau with 0, 1, 2 [28, 0, 0]
+string 5 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [15, 0, 0, 10251] ; tau with 0, 1, 2 [32, 0, 0]
+string 19 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [19, 2, 0, 45576] ; tau with 0, 1, 2 [18, 0, 0]
+string 22 ; every term has 3, 6, 9... fields: False ; terms with 0, 1, 2, 3 values, all Hd: bottom [19, 2, 0, 45576] ; tau with 0, 1, 2 [18, 0, 0]
+string 24 ; every term has 3, 6, 9... fields: True ; terms with 0, 1, 2, 3 values, all Hd: bottom [15, 0, 0, 146403] ; tau with 0, 1, 2 [48, 0, 0]
+
+# later, points of good in string 17
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 26 ; least number of values (order, how many pairs): {'bottom': [(3, 1), (10, 2), (12, 1), (13, 1), (14, 1)], 'tau': [(4, 2), (6, 3), (7, 3), (10, 8), (11, 5)]}
+string 17 turned Hd t/1 ; first-order mass terms of the point that the exact rule removes 0 of 22 ; least number of values (order, how many pairs): {'bottom': [(15, 1), (18, 1), (27, 1), (30, 2), (33, 1)], 'tau': [(6, 2), (12, 2), (15, 1), (18, 7), (21, 6)]}
+
+# both 17
+Hu U(plane 1)/1 Hd U(plane 0)/1 field 18 ; d with a bottom term of three values 2 ; (L, e) pairs with one 32 ; seconds 7
+   found: (up, down, lepton) at first order (1, 0, 0) ; bottom d t/1 ; tau (L, e) U(plane 0)/1 wtt/1+2 ; fields on 29 ; D 2e-16 ; cubic terms with two on 0
+   light parts of d, L, e: [1.0, 1.0, 1.0] ; sets on [(179, 234, 251)] [(232, 253, 335)]
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 26 ; least number of values (order, how many pairs): {'bottom': [(3, 1), (18, 5), (24, 1), (27, 1), (30, 1)], 'tau': [(3, 2), (6, 2), (9, 4), (12, 3), (15, 13)]}
+as found : values / M_P from 0.126 to 0.573 ; [([0.573, 0.126, 0.126], 'mass / top with 63.2 to 109.4 per three values', [0.4071, 0.7052]), ([0.458, 0.288, 0.178], 'mass / top with 63.2 to 109.4 per three values', [1.051, 1.8204])]
+smallest : values / M_P from 0.05 to 0.251 ; [([0.251, 0.153, 0.104], 'mass / top with 63.2 to 109.4 per three values', [0.1781, 0.3086]), ([0.185, 0.05, 0.171], 'mass / top with 63.2 to 109.4 per three values', [0.0704, 0.1219])]
+
+# ladder 17, plane Hd, 4 s each
+Hu U(plane 2)/1 ; cells emptied 3 ; (up, down, lepton) (0, 0, 0) ; file 1
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 32 ; least number of values (order, how many pairs): {'bottom': [(9, 2), (12, 1), (15, 1), (18, 3), (22, 1)], 'tau': [(6, 1), (7, 2), (9, 1), (10, 1), (12, 5)]}
+Hu U(plane 2)/1 ; cells emptied 3 ; (up, down, lepton) (0, 0, 0) ; file 2
+string 17 plane Hd U(plane 2)/1 ; first-order mass terms of the point that the exact rule removes 0 of 26 ; least number of values (order, how many pairs): {'bottom': [(6, 1), (15, 1)], 'tau': [(15, 1), (21, 2), (24, 1), (30, 2), (36, 1)]}
+Hu U(plane 2)/1 ; cells emptied 4 ; (up, down, lepton) (0, 0, 0) ; file 3
+string 17 plane Hd U(plane 1)/1 ; first-order mass terms of the point that the exact rule removes 0 of 28 ; least number of values (order, how many pairs): {'bottom': [(18, 1), (27, 1), (30, 2), (42, 2), (54, 1)], 'tau': [(6, 1), (12, 8), (15, 1), (18, 7), (21, 3)]}
+Hu U(plane 2)/1 ; cells emptied 3 ; (up, down, lepton) (0, 0, 0) ; file 4
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 27 ; least number of values (order, how many pairs): {'bottom': [(15, 1), (16, 1), (30, 1), (39, 1), (40, 2)], 'tau': [(6, 2), (7, 1), (9, 2), (10, 3), (12, 1)]}
+Hu U(plane 2)/1 ; cells emptied 3 ; (up, down, lepton) (0, 0, 0) ; file 5
+string 17 plane Hd U(plane 2)/1 ; first-order mass terms of the point that the exact rule removes 0 of 27 ; least number of values (order, how many pairs): {'bottom': [(9, 1), (21, 2), (24, 2), (27, 2), (28, 1)], 'tau': [(6, 4), (9, 2), (12, 3), (15, 11), (18, 17)]}
+Hu U(plane 2)/1 ; cells emptied 4 ; (up, down, lepton) (0, 0, 0) ; file 6
+string 17 plane Hd U(plane 1)/1 ; first-order mass terms of the point that the exact rule removes 0 of 29 ; least number of values (order, how many pairs): {'bottom': [(15, 2), (21, 2), (27, 1), (33, 2), (34, 1)], 'tau': [(9, 1), (12, 1), (18, 8), (21, 8), (22, 2)]}
+Hu U(plane 1)/1 ; cells emptied 3 ; (up, down, lepton) (1, 0, 0) ; file 7
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 26 ; least number of values (order, how many pairs): {'bottom': [(3, 1), (10, 2), (12, 1), (13, 1), (14, 1)], 'tau': [(4, 2), (6, 3), (7, 3), (10, 8), (11, 5)]}
+Hu U(plane 1)/1 ; cells emptied 3 ; (up, down, lepton) (1, 0, 0) ; file 8
+string 17 plane Hd U(plane 2)/1 ; first-order mass terms of the point that the exact rule removes 0 of 31 ; least number of values (order, how many pairs): {'bottom': [(6, 1), (27, 1), (33, 1), (34, 1), (39, 1)], 'tau': [(15, 1), (18, 4), (21, 1), (22, 1), (24, 3)]}
+Hu U(plane 1)/1 ; cells emptied 4 ; (up, down, lepton) (1, 0, 0) ; file 9
+string 17 plane Hd U(plane 1)/1 ; first-order mass terms of the point that the exact rule removes 0 of 28 ; least number of values (order, how many pairs): {'bottom': [(15, 1), (21, 1), (24, 3), (25, 1), (27, 1)], 'tau': [(6, 1), (12, 3), (15, 2), (18, 2), (21, 3)]}
+Hu U(plane 1)/1 ; cells emptied 3 ; (up, down, lepton) (1, 0, 0) ; file 10
+string 17 plane Hd U(plane 0)/1 ; first-order mass terms of the point that the exact rule removes 0 of 31 ; least number of values (order, how many pairs): {'bottom': [(3, 1), (10, 1), (15, 2), (16, 1), (18, 1)], 'tau': [(7, 2), (9, 3), (10, 7), (11, 1), (12, 5)]}
+Hu U(plane 1)/1 ; cells emptied 3 ; (up, down, lepton) (1, 0, 0) ; file 11
+string 17 plane Hd U(plane 2)/1 ; first-order mass terms of the point that the exact rule removes 0 of 30 ; least number of values (order, how many pairs): {'bottom': [(6, 1), (15, 1), (16, 1), (21, 1), (25, 1)], 'tau': [(12, 1), (18, 3), (19, 1), (21, 8), (24, 6)]}
+Hu U(plane 1)/1 ; cells emptied 4 ; (up, down, lepton) (1, 0, 0) ; file 12
+string 17 plane Hd U(plane 1)/1 ; first-order mass terms of the point that the exact rule removes 0 of 26 ; least number of values (order, how many pairs): {'bottom': [(15, 1), (24, 1), (27, 3), (28, 1), (39, 1)], 'tau': [(7, 2), (9, 2), (10, 1), (15, 1), (16, 1)]}

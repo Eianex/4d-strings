@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "draft: rows 12, pieces 19; imposed 9 rows" in law  # integration 95 rewrote two rows
+    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law  # rewritten in integration 96
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11134,7 +11134,7 @@ def test_r15320_r15407_integration_95():
             for x, y in (((1,), (1,)), ((1, 1), (1, 1)), ((1, 1), (1, -1)))] == [1, 2, 0]
     assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
     law = text("core_law4")
-    assert "draft: rows 12, pieces 19; imposed 9 rows" in law
+    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law
     assert "9 collisions obey relativity, any mass and any D: 2, 3, 4, 5" in law
 
     # core-lean1: closure on n = 1, 2; the sign of the hand

@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E701, E702, E731, E741, UP031, B023
 r"""BUILD-brane3, step 1: do the forces of the three-branes at C^3/Z_3 fit with (m, M_s) and nothing else?  (R17910 to R17914)
 
 At the point 1/alpha_3 = 1/alpha_2 = X and 1/alpha_Y = 11/3 X. One loop first, then two loops with the first-order quark coupling y = g(M_s).

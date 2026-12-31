@@ -1,3 +1,4 @@
+# ruff: noqa: E501, E701, E702, E731, E741, UP031, B023
 r"""BUILD-brane3, step 3: which cubic coupling of the three planes leaves ONE heavy quark?  (R17915 to R17919)
 
 W = sum over a, b, c of f_abc Q_a H_b R_c, f = p (123 + 231 + 312) + q (132 + 213 + 321) + r (111 + 222 + 333).

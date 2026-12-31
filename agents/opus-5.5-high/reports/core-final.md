@@ -1,7 +1,7 @@
-**SALE «4», A MANO, DE UN SOLO AUTOR, POR EL CAMINO QUE PROPUSO ASTRA. Astra es favorable a los pasos 3 y 4 de 4.3 y a la parte del Lema 4 que usan, dentro de la expansión de la unión que el texto declara; no ha leído la tabla entera de campos de los lemas 4 y 6, ni las clases de δ₁, ni toda la ley. No es una certificación.** *Hasta que llegue la lectura en frío, lo prudente es decir «4 u 8».* Astra leyó 7d1d1b8c; esta versión cambia un argumento por otro suyo, y esas líneas no las ha leído nadie más que su autor. **No se añade ninguna suposición:** 11 filas y siete con nombre.
+**SALE «4», A MANO, DE UN SOLO AUTOR, POR EL CAMINO QUE PROPUSO ASTRA. Astra es favorable a los pasos 3 y 4 de 4.3 y a la parte del Lema 4 que usan, dentro de la expansión de la unión que el texto declara; no ha leído la tabla entera de campos de los lemas 4 y 6, ni las clases de δ₁, ni toda la ley. No es una certificación.** *Hasta que llegue la lectura en frío, lo prudente es decir «4 u 8».* Astra leyó 7d1d1b8c; esta versión cambia un argumento por otro suyo, y esas líneas no las ha leído nadie más que su autor. **Hay una suposición más de las que decía 55dbcbda, y son ocho:** *(O), una cuerda corta, vista de lejos, actúa como un punto.* El texto la usaba y no la contaba; lo señaló Astra. Sin ella caen el 24, el 12, el 26, el 10 y «no 8», y solo queda «4, 8, 12, 16…». La cuenta: 11 filas y ocho suposiciones con nombre.
 
 - **Eslabón de la ley:** los tres pasos, 26 → 10 → 4, en un solo texto. **Decisión en 4D que cambia:** qué texto se da a leer a otro modelo.
-- **Impuesto:** las 11 filas de la sección 0, los hechos F1 a F4 y las siete suposiciones de la sección 5.
+- **Impuesto:** las 11 filas de la sección 0, los hechos F1 a F4 y las ocho suposiciones de la sección 5.
 - **Deducido:** sitio 24 o sitio 12 en cada lado; 26 y 10; la antipartícula; y D = 4.
 - **Seguir o cerrar:** se cierra el arreglo; *el veredicto espera a que Astra lea esta versión.*
 
@@ -22,19 +22,19 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 **Paso 3. Nuestros quarks.** Un quark siempre trae su antiquark; *antes se pedía, ahora se deduce.* La débil siente a un quark que gira de cierta manera, y a ningún antiquark que gire igual. En 5, 6, 7, 9 y 10 dimensiones ese antiquark existe siempre: fuera. En 8, el color y la débil dejan una cuenta sin pagar. Solo podría pagarla un pariente del gravitón. Hay uno por cada gravitón, y en un mismo mundo solo cabe un gravitón. Ese pariente se une también al color, y entonces descuadraría otra cuenta. Fuera. Queda **4**.
 
-**Qué se pide.** 11 condiciones, y ocho frases más, dichas con su nombre. *Ninguna está medida justo donde se usa.*
+**Qué se pide.** 11 condiciones, y nueve frases más, dichas con su nombre. *Ninguna está medida justo donde se usa.*
 
 **Lo que no dice.** *Selecciona el 4; no explica por qué el mundo es así.* **Confianza:** a mano, por partes. Astra, que es otro modelo, leyó una parte de la versión anterior y todavía no la da por cerrada. Después vio otro hueco en el 8, que se cerró por un camino suyo; esa parte le parece bien. *El resto de los arreglos no lo ha revisado nadie.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16198, propuestas. Cuarta pasada, tras tres lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16199, propuestas. Quinta pasada, tras cuatro lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
 
 # The proof
 
 ## 0. The list
 
-Everything is read at lowest order, except row 13. Marks (P), (W), (S′), (J), (R), (U), (A0) are the named assumptions of section 5.
+Everything is read at lowest order, except row 13. Marks (P), (W), (S′), (J), (R), (U), (A0) are the named assumptions of section 5, and so is (O), which is written only there: L4 and L6 use it where they say "by row 12".
 
 | Row | Statement |
 |---|---|
@@ -201,7 +201,7 @@ Proof. Contents are ≥ 0, and each side holds d coordinates, so d ≤ 24. On a 
 
 ## 5. Named assumptions
 
-Seven. Each is something that some line needs and no row gave before.
+Eight. Each is something that some line needs and no row gave before.
 
 | Name | In plain words | What falls without it | Why we believe it |
 |---|---|---|---|
@@ -210,8 +210,17 @@ Seven. Each is something that some line needs and no row gave before.
 | **(S′)** tremors | on a fixed piece of a very long calm string, each combination of tremors neither grows without bound nor dies out | L2, step B: 24, 12, 26, 10 | no known string breaks it; one case checked, a position folded on a circle, for single fields only. *Not deduced: cutting a long string at a cost that ignores its length would help* |
 | **(J)** no label on a piece | nothing on a single piece commutes with everything on it, except numbers | L2, step A: the same | it is true of the free fields we know, *from memory*. "Our world has no label" does not give it: that speaks of the whole string (Astra) |
 | **(R)** there and back | splitting is joining seen backwards | L5 and L10: the antiparticle returns as a row, and with it 24 and 12 lose L5 | probability is conserved; at real momenta it is the usual unitarity at lowest order. Positive norms alone do not give it (Astra) |
+| **(O)** a short string looks like a point | seen from far away, a very small string acts like a few fields at one point | L4 and L6; through them L5, L7, L8, Theorems 1 and 2, 4.2 and 4.3: **24, 12, 26, 10 and "no 8" all fall. "4, 8, 12, 16, …" is left** (L10 and 4.1 do not use it) | it is what is done with every known string. Row 12 says where three strings join, not that a whole short leg shrinks to a point (Astra) |
 | **(U)** how row 13 is read | the sums are done before weak breaking, with all particles, and their poles split in two | only "no 8": D = 4 or 8 | the usual reading at one loop. A string whose W is heavy at lowest order, joined to no string with a light W, stays outside |
 | **(A0)** ordinary fields | at low energy strings behave as ordinary fields | only "no 8": D = 4 or 8 | standard step, called a folk theorem in [hep-th/9702027](https://arxiv.org/abs/hep-th/9702027); the stability of the rules is a theorem without B ([hep-th/0002245](https://arxiv.org/abs/hep-th/0002245)). *Second half, locality at one loop: also standard, not proved here* |
+
+**(O), exactly.** *Take the joining V_ε of a short string of length ε to a long one, with the change of coordinates 𝒢 separated. For the emitters and sectors used here, between states of finite level,*
+
+> V_ε = Σ_{w ≤ 3} ε^(w−2) C_w + o(ε),
+
+*a finite sum of local fields C_w of weight w that act inside our strings. The C_w come from one vertex: they do not depend on the momentum or on the level of the long string. The rest is small also in the elements that 𝒢 transports.* **Order of limits:** the levels of the spectators are fixed first, then ε → 0; only afterwards may the levels be raised. *No convergence of a full series is asked.*
+
+**Where it is used, lemma by lemma.** L1, L3, L10 and 4.1: no. L2, A to E: no; F speaks of a joining field once it exists, and (O) is what gives such fields. L4 and L6: yes, from the first line. L5: through L4 (every string is pulled). L7, L8 and Theorem 1: through L6. Theorem 2: through Theorem 1. 4.2: through Theorem 1 and the charge of the gluon. 4.3, steps 3 and 4: yes.
 
 *Rows 2 and 9 now carry more:* the antiparticle rests on "one function, only poles" up to five-to-five collisions. **The half of the law without strings (4, 8, 12, …) uses none of this table, and it still takes the antiparticle as a fact.**
 
@@ -232,6 +241,8 @@ Seven. Each is something that some line needs and no row gave before.
 **What Astra's reading of 4f1c4a22 changed.** *The restriction on the index convinced her within the written list of fields.* The uniqueness of B did not follow: rank one of the couplings B–force–force is not one B, and k₃·α₀ = 0 does not give α₀ = 0. **R16186 is withdrawn as a reason why nothing pays.** Step 4 of 4.3 is new. Three things were checked besides: the pull on massless strings, that no two-index field lacks its h, and the unseen fields.
 
 **What changed after 7d1d1b8c, by section** *(for a reader of that version)*. First lines. **Section 2, Lemma 4:** the last paragraph; the spectators that "ride along" are gone, for that was not shown for every matrix element. **Section 4, 4.3, step 3:** m_μ is the whole entry; the count for the empty entry, now with its premises. **Step 4:** the pull quoted from Lemma 4, and why α₀′ would be seen. **Sections 6, 7, 10, 11 and 12:** this list, the table, the limits, the registry, the next step. *Nothing else.*
+
+**What changed after 55dbcbda, by section.** First lines; the count in the owner's page; **section 0,** the line of marks; **section 5,** (O), its exact words and where it is used; **section 8,** one number; **sections 9, 10 and 11.** *No lemma has changed.*
 
 ## 7. Status of each lemma: who has read it
 
@@ -257,7 +268,7 @@ Seven. Each is something that some line needs and no row gave before.
 
 1. **4.3, step 4.** *Exact questions:* does the pull Φ_a really see only the label μ, also on massless strings? Does a B with other pulls than the gluons really drop out of every lowest-order collision, contacts included? If not, the result goes back to "4 or 8". Then step 3, the unseen fields.
 2. **Lemmas 4 and 6.** Is the list of local fields complete, and does nothing unseen return? No outside reader since they changed.
-3. **Lemma 2, A and B, with (W), (S′), (J).** Three of the seven assumptions sit there, and 24, 12, 26 and 10 hang from it. *Exact question:* is (J) compatible with joining fields that are not densities?
+3. **Lemma 2, A and B, with (W), (S′), (J).** Three of the eight assumptions sit there, and 24, 12, 26 and 10 hang from it. *Exact question:* is (J) compatible with joining fields that are not densities?
 
 *Then 4.3, step 6, all the classes of δ₁; and Lemma 10, step 4: if that one fails, row 6 comes back and nothing else moves.*
 
@@ -265,13 +276,13 @@ Seven. Each is something that some line needs and no row gave before.
 
 - **Rows: 11** = 9 imposed + 2 extrapolated (3 and 9).
 - **Pieces: 19.** They were 20; the antiparticle leaves (−1); in row 4 one piece leaves and (W) enters (0). *If a reader accepts R16165, that covariant vertices follow too, 18.*
-- **Sentences besides those pieces: 8:** (P), (S′), (J), (R), the two halves of (U), and the two of (A0). **Total: 27.** *They were 25: (R) and the second half of (A0) were used in silence.*
+- **Sentences besides those pieces: 9:** (P), (S′), (J), (R), **(O)**, the two halves of (U), and the two of (A0). **Total: 28.** *They were 25, then 27: (R), the second half of (A0) and now (O) were used in silence.*
 - **Facts: 4,** measured in our world; the law compares other D with them. **Pieces measured where the law uses them: 0.**
 
 ## 10. Límites
 
 1. Un autor ha pegado el texto, a mano. *La prueba ocupa algo más de las 7 páginas pedidas:* no he quitado pasos para acortar. *Dos programas pequeños:* la forma del vértice de dos índices en una cinemática, y el control con dos B con el álgebra de los tres gravitones. No comprueban que la lista de campos esté completa. Ni pytest ni Lean.
-2. He seguido cada cita de filas y lemas, y rehecho a mano las cuentas de los lemas 2C, 7 y 8. **No he rehecho entera** la lista de campos de los lemas 4 y 6, ni la tabla de 4.3. *La lista de campos sostiene ahora también 4.3, pasos 3 y 4.* Que una cuerda corta entre como una suma de campos locales, Σ ε^(w−2)W, es la manera de leer la fila 12 con (W) desde el Lema 4; *no pruebo que esa expansión exista*.
+2. He seguido cada cita de filas y lemas, y rehecho a mano las cuentas de los lemas 2C, 7 y 8. **No he rehecho entera** la lista de campos de los lemas 4 y 6, ni la tabla de 4.3. *La lista de campos sostiene ahora también 4.3, pasos 3 y 4.* *Todos esos pasos dependen de (O), que no está demostrada.* Retiro lo que decía aquí 55dbcbda, que era solo una manera de leer la fila 12.
 3. Rigor de físico: dominios, productos de campos y compacidad, como en los libros.
 4. No explica el 4, ni usa el 1/6.
 
@@ -279,11 +290,11 @@ Seven. Each is something that some line needs and no row gave before.
 
 | ID | Title | Status |
 |---|---|---|
-| R16180 | VERDICT: with 11 rows (9 imposed, 2 extrapolated), seven named assumptions and F1 to F3, one text gives (1, 24) or (1/2, 12) per side, the ceilings 26 and 10, the antiparticle at lowest order, and D = 4; without (U) or (A0), D = 4 or 8 | heuristic as a whole, by hand; no reader of this version; Astra read parts of d4d6117f and 4f1c4a22 and promoted neither; replaces R15963 |
+| R16180 | VERDICT: with 11 rows (9 imposed, 2 extrapolated), eight named assumptions and F1 to F3, one text gives (1, 24) or (1/2, 12) per side, the ceilings 26 and 10, the antiparticle at lowest order, and D = 4; without (U) or (A0), D = 4 or 8; without (O), D = 4, 8, 12, 16, … | heuristic as a whole, by hand; no reader of this version; Astra read parts of d4d6117f and 4f1c4a22 and promoted neither; replaces R15963 |
 | R16181 | "No scale of its own", as deduced from relativity and joining, gives energies proportional to 1/length but not a complete set of local fields with definite separate weights, which Lemma 2 needs; it stays imposed in row 11, in place of the finite count in the calm state of the surface | symbolic, by reading; hypothesis 5 of 1403.4742; amends R16085 and R16080 |
 | R16182 | *Withdrawn as an argument (Astra):* having the interior of the graviton fixes only the symmetric part. Replaced by R16185 and R16186 | withdrawn |
 | R16183 | *Withdrawn as worded (Astra):* an injective joining passes relations one way only; replaced by R16187 | withdrawn |
-| R16184 | The final list has 19 pieces and 8 further sentences, 27 in all; none is measured where the law uses it | heuristic, bookkeeping |
+| R16184 | The final list has 19 pieces and 9 further sentences, 28 in all; none is measured where the law uses it | heuristic, bookkeeping |
 | R16185 | In D = 8 with sides 24 + 12, when a short force joins an equal long one into a 6 x 6 state, the first-order joining makes one index on each side, and only one of the two orders of (g, v) appears; so the graviton and the two-index field of the same interior couple to two equal forces with the same number up to a sign, and k3, k2 are not zero because gravity pulls | symbolic, by hand; kinematics exact in core_final_bgg.py; conditional on the field list of R15502; the same restriction proposed independently by Astra; no reader |
 | R16186 | *Withdrawn as a proof that only one B can pay (Astra).* What stands: at lowest order the couplings of the two-index fields to pairs of equal forces have rank one. A second B may still have a term with three gluons. Replaced by R16192 and R16193 | withdrawn |
 | R16187 | A relation of a piece holds at one length if and only if it holds at any other, given a non-zero joining that commutes with the piece and an algebra of the piece without classical label (J) | symbolic, by hand; gap and repair by Astra |
@@ -295,11 +306,12 @@ Seven. Each is something that some line needs and no row gave before.
 | R16193 | A two-index field with other pulls than the gluons has no lowest-order collision with gluons and W, contacts included, by soft emission of the graviton that tells them apart | symbolic, by hand; route by Astra; unread |
 | R16194 | The unseen fields of earlier orders do not give the forbidden entry (v, g): the coefficient zu needs three oscillators or zero modes of X besides a coloured rest | symbolic, by hand; scaling by Astra; unread |
 | R16195 | *Replaced by R16196.* The conclusion, the same pull on massless strings, stays; the argument with spectators in every matrix element is not used | replaced |
-| R16196 | The coefficient of z² at order ε⁰ in the joining of a short graviton is one operator of weights (0, 0), the same on massless and heavy strings: the identity on the oscillators and on the right vector, times a matrix in the interior label | symbolic, by hand; argument by Astra, rederived; uses the declared joining expansion |
-| R16197 | In the joining of two equal forces in D = 8 the entry (v, g) vanishes at first order, unseen fields included: by counting X at weights 3 and 2, and by reflecting one component of X at weight 1; with the symmetric vertex this fixes the antisymmetric one | symbolic, by hand; argument by Astra, rederived; replaces R16194 |
+| R16196 | The coefficient of z² at order ε⁰ in the joining of a short graviton is one operator of weights (0, 0), the same on massless and heavy strings: the identity on the oscillators and on the right vector, times a matrix in the interior label | symbolic, by hand; argument by Astra, rederived; conditional on (O) |
+| R16197 | In the joining of two equal forces in D = 8 the entry (v, g) vanishes at first order, unseen fields included: by counting X at weights 3 and 2, and by reflecting one component of X at weight 1; with the symmetric vertex this fixes the antisymmetric one | symbolic, by hand; argument by Astra, rederived; conditional on (O); replaces R16194 |
 | R16198 | A lowest-order term B' tr C³ would be seen in a collision of four massless particles in D = 8 | symbolic; core_final_twob.py; Astra |
+| R16199 | The joining of a short string is assumed to act, up to order ε, as a finite sum of local fields at one point (O); the rows place the joining of three strings at a point but do not give this; 24, 12, 26, 10 and the exclusion of D = 8 rest on it, and D = 4, 8, 12, 16, … does not | named assumption; symbolic, by reading; Astra |
 
-**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16196; R16193 de R16192, R16198 y R15861; R16194 de R16185 y R15881; R16196 de R15500 y R15962; R16197 de R16185 y R15881; R16198 de ninguna; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* Libre: R16199.
+**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16196; R16193 de R16192, R16198 y R15861; R16194 de R16185 y R15881; R16196 de R15500 y R15962; R16197 de R16185 y R15881; R16198 de ninguna; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* R16199 de R16122; R16196 y R16197 dependen también de R16199, y con ellos R15962, R16185, R16192 y R16180.
 
 **De dónde viene cada pieza:** core-proof @ 64ec7234; core-line @ 6c46a28e; core-settle @ cdfc43f5; core-review29 @ a828271b; core-shift @ 610441fa; core-review30 @ bdee4028; core-review31 @ 209f9258.
 

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
  "counts": {
-  "abierto": 262,
-  "resultado": 238,
-  "apartado": 483,
-  "descartado": 238,
-  "en reserva": 201,
+  "abierto": 266,
+  "resultado": 243,
+  "apartado": 486,
+  "descartado": 239,
+  "en reserva": 202,
   "candidato": 5,
   "fuera de alcance": 20
  },
@@ -17,14 +17,264 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
-   "cases": "más de 5000 resultados registrados",
-   "dates": "7–30 dic",
+   "cases": "más de 7600 resultados registrados",
+   "dates": "7–31 dic",
    "sources": [
     "MANDATE.md",
     "docs/origin/conversacion-original.md"
    ],
-   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4. La candidata de trabajo, de forma provisional, es M1, con justo nuestras 12 fuerzas y cargas enteras. Contando solo lo calculado, ninguna de las cuatro, M1, M56, M61 y M62, va hoy primera. Corregido: habíamos puesto delante a dos hermanas suyas, M61 y M62. El punto guardado de cada una no es un equilibrio: el de M61 cae con cinco campos y el de M62 con siete. Ninguna cuerda nuestra tiene hoy un vacío resuelto del todo. M1 tiene el equilibrio más avanzado, hasta nueve campos; con diez cae ese punto, según un cálculo numérico, y no la cuerda. Sigue de referencia. El Higgs y el protón caben a la vez en M56 y en un punto de M61, y no caben en M1 con sus 37 campos. Con un campo más, el 104, caben junto a las fuerzas, si los dos Higgs se reparten el trabajo casi a medias, en un punto elegido a mano y resuelto hasta ocho campos. Pero ahí el quark top falla: sale a 25 o a 124 GeV, y pesa 172,6. De 514 conjuntos de campos, solo uno, sin resolver, deja sitio a todo. No es todavía un vacío. M56, confirmada por un segundo programa, y M2 también son candidatas. Un punto de M56, con 28 campos encendidos, está en equilibrio según dos programas; pero está debilitada: con las masas de sus puntos las tres fuerzas no se juntan, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta. M56 y M60 no juntan las fuerzas en su punto de trabajo; M1 no lo hace en el antiguo y sí en dos nuevos, donde el protón y el Higgs piden escalas distintas si no se enciende un campo más. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, sujeta por sí sola sus seis direcciones escondidas, y ninguna tiene demostrado un equilibrio que dure. Eso es lo primero que falta. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
+   "reason": "Es la pregunta del proyecto: sigue abierta. Hoy ningún modelo merece la palabra «vivo»: desde el 29 de diciembre el centro es encontrar la ley que lleve de 26 a 10 y a 4, y desde el 31 de diciembre, construir la física que viene después de la supercuerda. La candidata de trabajo, de forma provisional, es M1, con justo nuestras 12 fuerzas y cargas enteras. Contando solo lo calculado, ninguna de las cuatro, M1, M56, M61 y M62, va hoy primera. Corregido: habíamos puesto delante a dos hermanas suyas, M61 y M62. El punto guardado de cada una no es un equilibrio: el de M61 cae con cinco campos y el de M62 con siete. Ninguna cuerda nuestra tiene hoy un vacío resuelto del todo. M1 tiene el equilibrio más avanzado, hasta nueve campos; con diez cae ese punto, según un cálculo numérico, y no la cuerda. Sigue de referencia. El Higgs y el protón caben a la vez en M56 y en un punto de M61, y no caben en M1 con sus 37 campos. Con un campo más, el 104, caben junto a las fuerzas, si los dos Higgs se reparten el trabajo casi a medias, en un punto elegido a mano y resuelto hasta ocho campos. Pero ahí el quark top falla: sale a 25 o a 124 GeV, y pesa 172,6. De 514 conjuntos de campos, solo uno, sin resolver, deja sitio a todo. No es todavía un vacío. M56, confirmada por un segundo programa, y M2 también son candidatas. Un punto de M56, con 28 campos encendidos, está en equilibrio según dos programas; pero está debilitada: con las masas de sus puntos las tres fuerzas no se juntan, y las masas de las familias le salen mal. M53 y M55, que nacen de la ley con tres familias y la hipercarga en 5/3, quedaron apartadas porque les sobra una fuerza, y M57, su hermana de una línea, está en reserva: hoy la versión A de la ley no tiene candidata. M59 y M58, las mejores de 70 parecidas, quedan en reserva: a M59 le falla el equilibrio y a M58 le quedan medias cargas sin masa. M60, hecha con el tercio de vuelta solo, queda abierta. M56 y M60 no juntan las fuerzas en su punto de trabajo; M1 no lo hace en el antiguo y sí en dos nuevos, donde el protón y el Higgs piden escalas distintas si no se enciende un campo más. Ninguna de las cuatro cuerdas miradas, M1, M51, M56 y M60, sujeta por sí sola sus seis direcciones escondidas, y ninguna tiene demostrado un equilibrio que dure. Eso es lo primero que falta. Ninguna tiene las masas bien. M50, M52 y M54, construidas con las operaciones de la propia ley, sirven de laboratorio.",
    "text": "Una cuerda bosónica pide 26 dimensiones y una supercuerda pide 10. En la conversación original apareció una regla con los primos 2 y 3 que, dada un paso más, da 4. El proyecto busca si existe una cuerda en la que esas 4 dimensiones salgan de una estructura algebraica, sin esconder otras 6 a mano, y si de ahí sale el Modelo Estándar (las partículas y fuerzas medidas). El mapa parte de aquí: cada rama es una vía que se ha mirado o que queda por mirar."
+  },
+  {
+   "id": "tras",
+   "parent": "raiz",
+   "type": "question",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Después de la supercuerda: ¿qué física nueva trae el 3?",
+   "cases": "trece piezas; ningún número medido todavía",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-three.md",
+    "agents/opus-5.5-high/reports/build-planefam.md",
+    "agents/opus-5.5-high/reports/build-steps.md",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: el frente de trabajo desde el 31 de diciembre. La ley 26 → 10 → 4 queda congelada como estaba, y ahora se construye.",
+   "text": "Paso 1: la primera cuerda no tiene operación extra. Paso 2: la segunda añade una de orden dos, y trae los fermiones. Paso 3: la siguiente añade una de orden tres. Aquí se mira qué trae, qué huella deja, y qué masas obliga. Todo está en la primera aproximación y con supersimetría, con un autor por resultado y sin lector. Lo mejor hasta hoy: con una familia por plano, separar el color y la fuerza débil deja un solo quark up pesado."
+  },
+  {
+   "id": "trasmano",
+   "parent": "tras",
+   "type": "class",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "El 3 trae materia de una sola mano",
+   "cases": "la misma cuerda con el 3 y sin él: fuerzas 170 y 352; 306 campos nuevos; seis familias",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-three.md",
+    "R17067-R17081",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: el 3 no trae otra clase de partícula ni otra fuerza. Trae la materia sin espejo.",
+   "text": "Se construyó la misma cuerda dos veces y se restó. Sin el 3, cada partícula de materia tiene su espejo. Con el 3 aparecen 306 campos, y muchos no lo tienen. Las copias salen de una fuerza escondida de tres colores, y hay dos: 3 + 3 = 6 familias, y no tres. El protón no queda protegido, y la hipercarga sale en 17/3, no en 5/3. Es una cuerda de laboratorio."
+  },
+  {
+   "id": "trashuella",
+   "parent": "tras",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "La huella: una partícula hecha por dos quarks distintos",
+   "cases": "masa M₁ ÷ √6 = 0,41 × M₁; unos 7 × 10¹⁷ GeV; con gluones no aparece",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-amp.md",
+    "R17107-R17117",
+    "agents/opus-5.5-high/reports/build-three.md",
+    "R17068",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: los peldaños nuevos van de sexto en sexto en la masa al cuadrado. El primero no se puede ver en un acelerador.",
+   "text": "Es el choque de cuatro quarks calculado entero, con la gravedad y las fuerzas en la misma fórmula. M₁ es la masa del primer peldaño corriente. Corregido: el peldaño 1/6 ya está con el 2 solo; el que solo trae el 3 es el 2/6. Una cuerda de ejemplo, en la primera aproximación."
+  },
+  {
+   "id": "trescuatro",
+   "parent": "tras",
+   "type": "condition",
+   "state": "apartado",
+   "certainty": "demostrado",
+   "name": "Una sola corriente de orden tres con cuatro direcciones",
+   "cases": "k × (3 − k) ÷ 6: 1/3, 1/3, 0, −2/3",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-cubic.md",
+    "R17127-R17135",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: lleva tres direcciones como mucho. Con cuatro el coste es negativo.",
+   "text": "En la supercuerda cada coordenada tiene un compañero en la superficie, unido por una corriente de orden dos. Con orden tres, juntar cuatro compañeros cuesta −2/3, y eso da probabilidades negativas. Vale para una sola pareja de corrientes y coordenadas libres. No se ha mirado con varias corrientes a la vez, así que no descarta una tercera cuerda."
+  },
+  {
+   "id": "trascolor",
+   "parent": "tras",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Atar los tres colores a los tres planos",
+   "cases": "siempre queda una partícula sin masa con diez colores; o cargas sueltas de 2/3",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-one31.md",
+    "R17087-R17091",
+    "agents/opus-5.5-high/reports/build-lock.md",
+    "R17147-R17162",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada en lo mirado, por dos caminos: los dos «tres más uno» no son la misma operación.",
+   "text": "Primer camino: si el centro del color va atado al tercio de vuelta de los planos, queda siempre una partícula de diez colores y una sola mano, con tres copias del color. Con seis copias o más no se ha mirado. Segundo camino: la corriente que los ataría cambia el color y no la carga, y choca con que todo lo que no tiene color lleve carga entera."
+  },
+  {
+   "id": "trasplanos",
+   "parent": "tras",
+   "type": "class",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "Una familia por plano: un solo quark up pesado",
+   "cases": "27 maneras de atar; 6588 de 6588 sin espejos en las clases giradas; 27 cuerdas con cargas enteras, todas con k_Y = 17/3",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-planefam.md",
+    "R17197-R17209",
+    "agents/opus-5.5-high/reports/build-one31.md",
+    "R17091",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta, y lo mejor del día: si la operación separa el color de la fuerza débil, pesa un solo quark up. Si no, pesan dos iguales.",
+   "text": "La fuerza de familia sí se puede atar a los planos. Cada quark lleva un número de familia y otro de plano. La misma operación que separa las dos fuerzas adelanta a Q y a u de manera distinta, y deja una sola pareja que casa. Falla la hipercarga: en las 27 cuerdas vale 17/3 y no 5/3, y las tres fuerzas no se juntan. Los leptones salen dos iguales. No explica por qué hay tres familias: también salen 0, 4 y 6. Lo siguiente es la misma idea con dos copias de nuestras fuerzas."
+  },
+  {
+   "id": "trasnivel",
+   "parent": "trasplanos",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Una familia por plano con una sola copia de cada fuerza",
+   "cases": "27 espectros, 42 contenidos; k_Y = 17/3 en todos",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-planefam.md",
+    "R17203",
+    "R17206",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: con cargas enteras la hipercarga sale siempre en 17/3, y las fuerzas medidas no se juntan.",
+   "text": "Quince de las 27 cuerdas tienen un punto en equilibrio hasta tres campos que deja solo nuestras fuerzas. Ninguna trae quarks Q de sobra, que harían falta para compensar. La idea sigue; lo que se aparta es hacerla con una sola copia."
+  },
+  {
+   "id": "trastriplete",
+   "parent": "tras",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Qué masas obliga una familia triple",
+   "cases": "misma fuerza escondida: (0, m, m); fuerzas distintas: (0, 0, m)",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-triplet.md",
+    "R17177-R17188",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: si las dos mitades del quark cuelgan de la misma fuerza escondida, salen dos pesados iguales. Eso es lo contrario de lo observado.",
+   "text": "En la naturaleza un quark up pesa muchísimo más que los otros dos. Para eso las dos mitades tienen que colgar de fuerzas distintas, o una de ellas de ninguna. La mezcla entre familias, en el caso de la misma fuerza, sale entre 2 y 5 veces grande."
+  },
+  {
+   "id": "trasocho",
+   "parent": "trastriplete",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Las ocho cuerdas guardadas con un solo quark pesado",
+   "cases": "filas 145, 146, 289, 344, 354, 355, 366 y 394",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-heavyone.md",
+    "R17189-R17192",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartadas: ninguna junta a la vez sus dos copias del color y sus dos copias de la fuerza débil.",
+   "text": "Contando solo cargas parecían valer, con 184 lecturas. Al mirar los campos ligeros, a todas les falta alguno para quedarse con nuestras fuerzas. El camino está cerrado en las cuerdas guardadas."
+  },
+  {
+   "id": "trasfila",
+   "parent": "trastriplete",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "La fila 349, lectura 5",
+   "cases": "9,756 × S h − 6,504 × (h·S): un quark pesado solo si S y h son perpendiculares",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-heavyone.md",
+    "R17193-R17196",
+    "R17237-R17239",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: puede dar un solo quark pesado, pero hay que elegir a mano hacia dónde mira el Higgs.",
+   "text": "La masa viene de un término con un campo más. Si el Higgs y ese campo miran igual, salen tres masas en proporción 1, 2 y 2. Si son perpendiculares, una sola. Nada en la cuerda lo decide todavía."
+  },
+  {
+   "id": "tras774",
+   "parent": "tras",
+   "type": "model",
+   "state": "abierto",
+   "certainty": "calculado con código",
+   "name": "La cuerda 7 + 7 + 4",
+   "cases": "tres familias sin espejos de Q, u ni e; cargas enteras; k_Y/k₂ = 5/3",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-one31.md",
+    "R17095-R17097",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta, no es candidata: su quark up necesita seis campos para pesar, y el down y el leptón no tienen masa con lo mirado.",
+   "text": "Salió al buscar una operación única para los planos y las cargas. Entre 38 contenidos distintos con tres familias, es el único donde se juntan las dos copias del color y de la fuerza débil. Las tres familias son tres copias de la misma pieza."
+  },
+  {
+   "id": "trasescalon",
+   "parent": "tras",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "calculado con código",
+   "name": "El segundo escalón de masas tiene número",
+   "cases": "3,16 o 3,98 delante de S ÷ M_P; el charm pide 4 a 7 diezmilésimas",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-mix.md",
+    "R17118-R17126",
+    "R17167-R17172",
+    "agents/opus-5.5-high/reports/build-steps.md",
+    "R17218",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: cada campo encendido de más multiplica la masa por S ÷ M_P, y ya está calculado el número de delante para el primero.",
+   "text": "Calculado en M30. El de cinco campos o más queda para otra entrega. En las direcciones guardadas de M30 los dos quarks ligeros no reciben masa por ahí. En M56, contando solo cargas, el campo 25 daría masa a un segundo quark up; está apagado en todo lo guardado."
+  },
+  {
+   "id": "trasneutrino",
+   "parent": "trasescalon",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "argumento físico o estimación",
+   "name": "El charm y el neutrino con el mismo campo",
+   "cases": "calculado: 0,015 a 0,018 eV; medido: 0,050 eV",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-steps.md",
+    "R17217-R17226",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta: el tamaño es bueno y el número se queda unas tres veces corto. No es una predicción cumplida.",
+   "text": "Si el charm usa un campo S y el neutrino el peldaño del medio, S se cancela y queda una relación entre los dos. Se han elegido un número y un peldaño entre tres. En M30 los términos existen, pero sus puntos guardados los tienen apagados, y ahí un neutrino pesaría demasiado."
+  },
+  {
+   "id": "trasorden",
+   "parent": "tras",
+   "type": "class",
+   "state": "resultado",
+   "certainty": "argumento físico o estimación",
+   "name": "Una cuerda de ejemplo, plana en toda la serie",
+   "cases": "dos bloques E₈ y un tercio de vuelta; siete comprobaciones exactas",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/core-exists5.md",
+    "R16992-R17005",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado, solo como ejemplo para la lista de la ley: su espacio sigue plano en todos los órdenes, por teoremas publicados aplicados a mano. Nunca será candidata.",
+   "text": "El contenido, las masas y las reglas están hechos por programa. Fuera de la serie de aproximaciones no se sabe nada. Queda sin decidir cómo se lee el hecho F3: si habla del color que queda o de toda la fuerza de color."
   },
   {
    "id": "numeros",
@@ -32006,6 +32256,56 @@
    "a": "segundasalida",
    "b": "cincocuerdas",
    "label": "la recortada sale de la primera"
+  },
+  {
+   "a": "trascolor",
+   "b": "dostresuno",
+   "label": "otra vez no: misma cuenta, distinta operación"
+  },
+  {
+   "a": "trascolor",
+   "b": "leytresmasuno",
+   "label": "atarlos deja diez colores"
+  },
+  {
+   "a": "trasplanos",
+   "b": "trascolor",
+   "label": "los planos pueden ser familias"
+  },
+  {
+   "a": "trastriplete",
+   "b": "trasmano",
+   "label": "las copias son una fuerza escondida"
+  },
+  {
+   "a": "trasescalon",
+   "b": "m30",
+   "label": "el número se calculó aquí"
+  },
+  {
+   "a": "trasescalon",
+   "b": "m56",
+   "label": "el campo 25, apagado"
+  },
+  {
+   "a": "trasplanos",
+   "b": "leyunapesada",
+   "label": "allí era azar; aquí tiene causa"
+  },
+  {
+   "a": "tras",
+   "b": "leyunica",
+   "label": "la ley queda congelada"
+  },
+  {
+   "a": "trasorden",
+   "b": "leyunica",
+   "label": "ejemplo para su lista"
+  },
+  {
+   "a": "trasmano",
+   "b": "m55",
+   "label": "allí las familias salen de una copia del color"
   }
  ]
 }

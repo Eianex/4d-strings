@@ -58,7 +58,7 @@ De las cuatro fuerzas de tres que caben en un bloque E₈, solo la de **familia*
 
 *Qué falla en el punto 4.* Hay 27 cuerdas con tres familias limpias y cargas enteras, y en 15 hay un punto en equilibrio hasta tres campos. En todas k_Y = 17/3, y no 5/3: k_Y es el número que dice cómo se compara la hipercarga con las otras dos fuerzas. Con 17/3 las tres no se juntan (R17203, R17206). Los leptones salen dos iguales. Y atar familias a planos *no explica por qué son tres:* también salen 0, 4 y 6.
 
-**6. El segundo escalón ya tiene número.** Un quark ligero puede pesar gracias a un campo encendido S. La regla es: *cada campo de más multiplica la masa por S ÷ M_P,* y S es pequeño frente a M_P, la escala de la gravedad. Faltaba el número de delante. Es **3,16 o 3,98** (R17121). Con cinco campos o más, nadie lo ha calculado.
+**6. El segundo escalón ya tiene número.** Un quark ligero puede pesar gracias a un campo encendido S. La regla es: *cada campo de más multiplica la masa por S ÷ M_P,* y S es pequeño frente a M_P, la escala de la gravedad. Faltaba el número de delante. Es **3,16 o 3,98** (R17121). Con cinco campos o más, queda para otra entrega.
 
 Con él sale una relación. Si el charm usa un campo S, y el neutrino el peldaño del medio, S se cancela:
 

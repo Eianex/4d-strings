@@ -5,6 +5,8 @@
 
 # core-best: ¿qué cuerda guardamos si solo podemos guardar una?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** **Precisión ([core-lighthiggs](core-lighthiggs.md)):** la identidad vale para *simetrías*. Que una masa permitida tenga de verdad un producto de valores pide además que cada valor entre en algún producto neutro (R14908); P1 y P2 lo cumplen. La cuenta que quedaba pendiente está hecha: en P1 y P2 el Higgs sale con cinco valores y hay que ajustarlo a mano (R14902, R14903).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Registrado como R14800 a R14805. Etiquetas e identidad repetidas en M1, M61 y M62, misma salida; los recuentos de orden 4 son de un programa que no se guardó.
 
 ## Una página para el propietario

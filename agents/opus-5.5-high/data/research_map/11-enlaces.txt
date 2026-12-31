@@ -774,3 +774,5 @@
 ~m1higgsregla|ecuaciones|cierra lo que quedaba sin mirar
 ~manorapida|cadenaentera|corrige su primera fila
 ~relevopremisa|gravedadpasos|sería otra prueba de los dos lados
+~ochochoque|cadenaentera|sería otra prueba de la fila del 8
+~m1higgslargo|m1higgsregla|cuenta lo que la regla deja abierto

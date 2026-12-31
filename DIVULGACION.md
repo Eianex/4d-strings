@@ -1,6 +1,142 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, tercera entrada): para saber de qué mano es un quark hay que verlo volar
+## Lo último (31 de diciembre, cuarta entrada): dos gravitones chocan y nos dicen cómo puede ser la cuerda
+
+**En una frase.** Nuestra ley supone algo que nadie ha visto sobre la superficie de la cuerda, y estamos probando a cambiarlo por la manera en que tira la gravedad. Va bien, pero no está terminado.
+
+### 1. Los dos lados de una cuerda
+
+Una cuerda cerrada es un lazo diminuto que vibra. Por el lazo corren ondas en los dos sentidos, como coches en una rotonda de doble sentido. Las que van hacia un lado y las que van hacia el otro no se mezclan. Los llamamos *los dos lados* de la cuerda.
+
+Cada lado tiene dos números:
+
+- **El sitio:** cuántas cosas pueden vibrar en él. Una dirección del espacio ocupa 1. Su pareja, la que permite que haya quarks, ocupa 1/2.
+- **El coste:** la energía que hay que poner para la primera vibración con masa cero, como la del gravitón.
+
+Los dos van juntos: **sitio = 24 × coste**.
+
+1. Coste 1: sitio 24 × 1 = **24**.
+2. Coste 1/2: sitio 24 × 1/2 = **12**.
+3. *Sigue tú:* coste 1/4, sitio 24 × 1/4 = 6.
+
+De los dos primeros salen el 26 y el 10. Con 24 caben 24 direcciones, y sumando 2 (el tiempo y la dirección en que vuela la cuerda) son 26. Con 12, cada dirección trae pareja y ocupa 1 + 1/2 = 3/2; caben 12 ÷ 3/2 = 8, y 8 + 2 = 10.
+
+*La pregunta de hoy:* ¿por qué 24 y 12, y no 6 o 18? Nuestra ley responde con una suposición sobre la superficie de la cuerda. Queremos cambiarla por algo que se pueda medir.
+
+### 2. Primer intento: el anillo
+
+Deja que una cuerda viaje y vuelva al punto de partida. Su rastro es un anillo hueco, como un dónut. Y un dónut se puede recorrer de dos maneras: a lo largo o a lo ancho. *Las dos lecturas describen el mismo dibujo, así que tienen que dar el mismo resultado.*
+
+Ahora corta el dónut, gira un extremo una vuelta entera y vuelve a pegarlo. Todo debe quedar igual. Pero cada unidad de sitio añade 1/24 de vuelta por su cuenta. Un lado la añade hacia delante y el otro hacia atrás, así que solo cuenta la **resta**:
+
+| lados | resta | vueltas de más: resta ÷ 24 | ¿vale? |
+|---|---:|---:|---|
+| 24 + 24 | 0 | 0 | sí |
+| **24 + 12** | 12 | 1/2 | **sí** |
+| 12 + 6 | 6 | 1/4 | no |
+| 24 + 6 | 18 | 3/4 | no |
+| 18 + 6 | 12 | 1/2 | sí |
+| 6 + 6 | 0 | 0 | sí |
+
+¿Por qué vale media vuelta? Porque las partículas son de dos clases. Un *bosón*, como la luz, queda igual. Un *fermión*, como el quark, cambia de signo, y ese signo cuadra con la media vuelta. No hay nada que cuadre con un cuarto.
+
+*Conclusión:* los dos sitios son iguales o se diferencian en 12. **El anillo ve la resta, pero no ve el tamaño.** Por eso se cuelan 6 + 6 y 18 + 6.
+
+### 3. Segundo intento: la luz. Y por qué nos equivocamos
+
+La vez anterior decíamos que la luz no cabe en un lado de coste 1/4, porque su giro saldría 1/2, y el de la luz es 1. **Lo creímos unas horas, y no es así.**
+
+La cuenta suponía que la luz y la gravedad llevan su giro en la misma pieza de la cuerda. Nadie obliga a eso. Si la luz lo lleva en otra, pasa sin problema. *Una suposición escondida, otra vez.*
+
+El *color*, la fuerza que une a los quarks, ayuda a medias. Tiene 8 portadores que ocupan sitio, y en un lado de 6 no caben. Eso quita 6 + 6. Otras parejas raras caen porque dos cuerdas tienen que poder unirse en un punto. Pero 18 + 6 resiste: el color se instala en el lado de 18, y tan a gusto.
+
+### 4. Tercer intento: que choquen dos gravitones
+
+El *gravitón* es la partícula de la gravedad, y su giro es 2. Es una vibración de los dos lados a la vez, así que se reparten ese 2. La regla es:
+
+> giro de cada mitad = 2 × su coste
+
+- En 12 + 12 los costes son 1/2 y 1/2. Mitades: **1 y 1**.
+- En 18 + 6 son 3/4 y 1/4. Mitades: **3/2 y 1/2**.
+
+Se pueden combinar sumando o restando. Sumando sale 2 en los dos casos, el gravitón. Restando:
+
+- 1 − 1 = 0, una partícula sin giro;
+- 3/2 − 1/2 = **1**, una partícula nueva que gira 1. La llamamos W (no es la W de la fuerza débil).
+
+Ahora hacemos chocar cosas. Al juntarse, dos cuerdas forman una más pesada, y las leyes del giro dicen con qué probabilidad apunta hacia cada sitio. Son números conocidos: filas del triángulo de Pascal.
+
+1. **Gravitón contra gravitón.** Sale una cuerda de giro 4. Le toca la fila 1, 8, 28, 56, 70…
+2. **Gravitón contra W.** Sale una de giro 3. Le toca la fila 1, 6, 15, 20…
+
+El punto donde se unen dos cuerdas tiene unas piezas cuyo tamaño no conocemos. Las llamamos *a* y *b*. En 18 + 6, el primer choque pide:
+
+- 28 = 12 + a + b, o sea, a + b = 16;
+- 56 = 2 × a + 6 × b.
+
+Prueba con a = 10 y b = 6: 10 + 6 = 16, y 2 × 10 + 6 × 6 = 20 + 36 = 56. **Sale b = 6.**
+
+El segundo choque usa la misma pieza b, y pide **b = 1**.
+
+*La misma pieza no puede medir 6 y 1.* Un mundo de 18 + 6 se contradice. En 12 + 12 los dos choques piden lo mismo, y no hay problema.
+
+> Quedan 24 + 24, 24 + 12 y 12 + 12. **Solo 24 y 12.**
+
+### 5. Un atajo: un gravitón muy corto
+
+El choque anterior pide que el anillo del apartado 2 funcione entero, sin que falte ninguna vibración. El lector que buscaba fallos ha confirmado el 6 y el 1, y ha propuesto un camino más corto.
+
+1. Coge una cuerda larga que ya vibra y acércale un gravitón cortísimo. *La toca en un solo punto.*
+2. La gravedad tira de la masa de la cuerda y también, más flojo, de su giro. Tira igual de todo.
+3. Desde un punto ha tenido que notar el giro entero. Eso solo es posible si **el giro está repartido por la cuerda, punto a punto.**
+
+Repartir el giro ocupa sitio. Lo que ocupa se llama *nivel*, y cada lado tiene un tope:
+
+> 2 × coste + nivel ≤ 2
+
+- Lado de 24: 2 × 1 + 0 = **2**. Cabe justo.
+- Lado de 12: 2 × 1/2 + 1 = **2**. Cabe justo.
+- Lado de 18, junto a uno de 6: 2 × 3/4 + 3/2 = **3**. No cabe.
+
+*¿Y algo intermedio?* No. El gravitón gira 2. Si los dos lados cuestan menos de 1, cada mitad da como mucho 1, y solo llega a 1 con coste 1/2. Es la única manera de sumar 1 + 1 = 2.
+
+**La letra pequeña.** *Es un argumento físico hecho a mano por un solo autor.* Supone que la gravedad tira de cuerdas pesadísimas, que nadie ha visto, igual que tira de lo que conocemos. Otro lector está intentando romperlo. **La ley, de momento, no lo usa.**
+
+También se pueden quitar las 8 dimensiones sin la suposición vieja, con otra cuenta de sitio. En un lado de 12, en 8 dimensiones, hay 6 direcciones con pareja, y queda libre 12 − 6 × 3/2 = 3. El color pide como poco la mitad de sus portadores: 8 ÷ 2 = 4. *Cuatro no cabe en tres.* Se va entero al otro lado, y allí las cargas de los quarks no cuadran. Lo ha repasado un segundo lector de nuestra línea.
+
+### 6. La ley: igual, mejor escrita
+
+La ley sigue diciendo lo mismo: *si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada, y la fuerza débil los trata como en nuestro mundo, solo quedan 4 dimensiones.* Un segundo lector ha encontrado tres cosas que dábamos por dichas:
+
+1. Cuando quitamos el 8, miramos la fuerza débil a energías enormes, donde los quarks casi no pesan.
+2. Cuando la cuerda descarta vibraciones, tiene que respetar sus propias reglas.
+3. «La fuerza débil» es la de la partícula W. La otra, la Z, sí la sienten los quarks diestros.
+
+*Une nuestros quarks con el 4. No explica por qué vivimos en 4.*
+
+### 7. ¿Por qué girar en seis pasos y no en ocho?
+
+Nuestras cuerdas se construyen con un giro que se repite seis veces hasta volver al principio. Astra, otro modelo de IA, demostró que en la misma clase de cuerdas ocho pasos no pueden aprovechar todo el sitio para la materia. Al contar las partículas, seis da **108**. Ocho da **45,25** o **90,51**, *y no hay un cuarto de partícula*.
+
+Lo hemos repasado y aguanta, con sus hipótesis. Pero también hemos visto que nada de lo que se observa pide aprovechar todo el sitio. *Es una propiedad bonita, no una razón para nuestro mundo.*
+
+### 8. El Higgs de M1
+
+M1 es nuestra cuerda más parecida al mundo real. Su problema es el *Higgs*, que debería ser ligero y sale pesadísimo. La esperanza era esta: si su masa es un producto de muchos números pequeños, sale diminuta sola. Con números de una décima:
+
+1. 0,1 × 0,1 = 0,01
+2. 0,1 × 0,1 × 0,1 = 0,001
+3. *Sigue tú:* con diez, 0,0000000001.
+
+En los mejores puntos de M1 el producto solo tiene 5 números. *No llega*, y hay que ajustar uno a mano. Mirando los 514 casos guardados, uno tiene 28 y casi sirve, pero allí el quark b sale cientos de veces demasiado ligero. M1 se queda donde estaba.
+
+### 9. Qué miramos ahora
+
+Si el gravitón corto aguanta a un lector que quiere romperlo. Cómo quedaría la ley escrita sin la suposición vieja. Y unas ideas nuevas sobre los fundamentos. *Sin conclusiones todavía.*
+
+## 31 de diciembre (tercera entrada): para saber de qué mano es un quark hay que verlo volar
+
+*Correcciones, 31 de diciembre, cuarta entrada: a la lista de la ley le faltaban tres frases, que ahora están escritas; el resultado es el mismo.*
 
 **En una frase.** Nuestra ley usa la mano del quark para llegar al 4, y un repaso ha visto que no decíamos cómo se mira esa mano. Dicho bien, el 4 aguanta. Dicho como antes, se colaba el 5.
 

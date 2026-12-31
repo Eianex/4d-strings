@@ -141,12 +141,18 @@ class Rule:
                 if best and best[0] == low: break
             if best is None: return orders, None, None, sure, "never"
             rows = np.vstack([rows, np.r_[best[1], 1]]); orders.append(best[0])
-        t = rows[-1]; p = float(share[: s.k] @ t[:-1])
+        s.rows = rows; t = rows[-1]; p = float(share[: s.k] @ t[:-1])
         if abs(p) < 1e-6: return orders, orders[-1], orders[-1], sure, "weight 0"
         a, b = sorted((1.0, p)); out = []
         for lo, hi in ((-np.inf, a - 1e-3), (a + 1e-3, b - 1e-3), (b + 1e-3, np.inf)):
             if lo < hi: n, _ = s.find([LinearConstraint(np.r_[share[: s.k], np.zeros(s.e)][None], lo, hi)], top, tl); out += [int(n.sum())] if n is not None else []
         return orders, orders[-1], min(out) if out else None, sure, f"weight {p:.3g}"
+
+    def chain(s, top):
+        """broken() with the products found, stopping at `top` fields: (orders, break or None, -, proved, why, products)"""
+        s.seen = []; f0 = s.find
+        def find(*a, **k): r = f0(*a, **k); s.seen += [r[0]] if r[0] is not None else []; return r
+        s.find = find; o = s.broken(top); s.find = f0; return (*o, s.seen)
 
 
 def m1(first="0", secs="55", C0="3"):

@@ -1,0 +1,55 @@
+$ build_allorders.py pieces
+r(N), three corners: N = 0, 3, 6, 9: [1, -1, 2, -8] | one corner: N = 1, 4, 7, 10: [1, 0, -6, 0]
+one block and one plane, coefficient of S^k = r(3k)^2 / (3k)!: ['1/1', '1/6', '4/720', '64/362880'] | the hypergeometric function of build-ninecoef: 1, 1/6, 1/180, 1/5670
+the same r(N) from sigma functions of the hexagonal torus with g3 = -1/27:  [1.0, -1.0, 2.0, -8.0, -152.0, -1240.0] [1.0, 0.0, -6.0, 0.0, -216.0]
+   terms that must vanish, largest 6e-17
+   k1 k2 k3 | u^(0, 0, 0): 1/1.0; u^(1, 1, 1): 1/-6.0; u^(2, 2, 2): 1/360.0; u^(3, 3, 3): 1/-45360.0
+   k1 k1 k1 | u^(1, 0, 0): 1/1.0; u^(2, 1, 1): 0; u^(3, 2, 2): 1/-840.0
+   k1 k1 -2k1 | u^(0, 0, 0): 1/1.0; u^(1, 1, 1): 0; u^(2, 2, 2): 1/-120.0; u^(3, 3, 3): 0
+   k1 k2 -2k3 | u^(1, 1, 0): 1/-2.0; u^(2, 2, 1): 1/60.0; u^(3, 3, 2): 1/-5040.0
+   k1 -2k2 -2k3 | u^(1, 0, 0): 1/1.0; u^(2, 1, 1): 1/12.0; u^(3, 2, 2): 1/630.0
+   -2k1 -2k2 -2k3 | u^(0, 0, 0): 1/1.0; u^(1, 1, 1): 1/3.0; u^(2, 2, 2): 1/90.0; u^(3, 3, 3): 1/-2387.37
+   seconds 0
+$ build_allorders.py use
+closed triple [84, 134, 154] with [183, 214, 240] | largest norm u, W/ttt with six, nine fields, all orders, K
+   u 0.2 x three-field [1.0229, 1.023] closed 1.023 K 0.0408 against -ln(1 - u^2) 0.0408 leading u^2 0.04
+   u 0.31 x three-field [1.0854, 1.0868] closed 1.0869 K 0.101 against -ln(1 - u^2) 0.101 leading u^2 0.0961
+   u 0.47 x three-field [1.2975, 1.3152] closed 1.3168 K 0.2496 against -ln(1 - u^2) 0.2496 leading u^2 0.2209
+   u 0.56 x three-field [1.5033, 1.5539] closed 1.5631 K 0.3763 against -ln(1 - u^2) 0.3763 leading u^2 0.3136
+   u 0.7 x three-field [1.983, 2.1762] closed 2.2818 K 0.6733 against -ln(1 - u^2) 0.6733 leading u^2 0.49
+   u 0.85 x three-field [2.7599, 3.3794] closed 4.5631 K 1.2819 against -ln(1 - u^2) 1.2819 leading u^2 0.7225
+derivative against differences, largest error 7e-12
+one block, one plane: |u|, phase of S, |b/a|, phase of x = (b/a)^3 (no change of names removes it)
+   0.31 0 0.738 0.0 check x 3e-16 |a| 1.087
+   0.31 45 0.753 35.3 check x 3e-16 |a| 1.062
+   0.31 90 0.797 75.3 check x 2e-16 |a| 1.002
+   0.31 180 0.875 180.0 check x 3e-16 |a| 0.916
+   0.47 0 0.942 0.0 check x 2e-23 |a| 1.317
+   0.47 45 0.986 16.8 check x 9e-16 |a| 1.231
+   0.47 90 1.155 39.6 check x 1e-16 |a| 1.027
+   0.47 180 1.724 180.0 check x 1e-15 |a| 0.72
+   seconds 6
+$ build_allorders.py table 0..2 3 local/six
+part 0 of 3 : 2080 of 6240 products; right number different from r(N1) r(N2) r(N3): 0
+part 1 of 3 : 2080 of 6240 products; right number different from r(N1) r(N2) r(N3): 0
+part 2 of 3 : 2080 of 6240 products; right number different from r(N1) r(N2) r(N3): 0
+   (sizes of the whole table: next command)
+$ build_allorders.py store 3 local/six
+t t t U^3 products 540 | gauge identities 2268 failures 0 | control, one sign changed: 10 failures
+t t t U^6 products 1632 | gauge identities 8028 failures 0 | control, one sign changed: 14 failures
+sizes of t t t U^3 equal to the table: True 648
+names matched on 570 products of three and six fields, unknowns 38 | overall signs of the two orders 0 0
+written 1632 products; the other 4608 vanish; sizes {0: 4608, 4: 108, 8: 72, 12: 72, 16: 144, 20: 126, 28: 36, 32: 162, 40: 36, 48: 36, 60: 90, 64: 144, 96: 36, 120: 252, 240: 288, 360: 6, 720: 24}
+   seconds 4
+$ build_allorders.py six_t
+corners of the t in the three planes: only [(0, 2, 1), (1, 0, 2), (2, 1, 0)]
+all different fields, U of one plane: 4320 | of 80 at random, right movers not zero: 0 || one U of each plane: 7992 | not zero 80 of 80
+    (88, 99, 107, 196, 205, 208, 216, 245, 256) nu +3.98 +0.57i +- 0.93
+    (107, 108, 139, 196, 205, 214, 218, 235, 240) nu +2.98 -0.56i +- 1.43
+    (107, 129, 139, 186, 189, 210, 214, 235, 240) nu +0.34 +0.46i +- 1.10
+    (88, 107, 156, 181, 196, 218, 229, 240, 243) nu -5.24 -0.87i +- 0.94
+stored vacua 57 values times 1.0 | push of three, six, t t t U^6, six t with U U U (size 4, random signs), median: [0.05699, 0.01229, 5e-05, 0.00017] | last two over six, median and largest [0.005, 0.461, 0.013, 0.547]
+stored vacua 57 values times 1.5 | push of three, six, t t t U^6, six t with U U U (size 4, random signs), median: [0.12823, 0.09329, 0.00139, 0.00428] | last two over six, median and largest [0.018, 1.557, 0.045, 1.845]
+   seconds 22
+$ ground(12, False), by the direct sum over 34650 orders
+-152

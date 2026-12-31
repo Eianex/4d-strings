@@ -1,0 +1,105 @@
+three copies: strings 7533 with fields of fractional charge 0
+join colour and weak in the three 1080 net [((6, 5, 9, 4, 1), 135), ((14, 6, 5, 19, 13), 135), ((0, 0, 1, -5, -5), 108), ((-1, -4, 7, -11, -2), 108), ((11, 8, 19, 1, 10), 108), ((0, 0, -1, 5, 5), 81), ((12, 12, 11, 17, 17), 81), ((0, -1, 2, 3, 0), 54)] octets Counter({2: 1080}) triplets Counter({2: 675, 3: 216, 4: 189})
+three clean families 54 with colour joins 0 weak 54
+== count
+decades needed by all the octets 7.5 by all the triplets 8.3
+  left 1 of each: octet at 10 to the 10.2 GeV, triplet at 10 to the 9.4
+  left 2 of each: octet at 10 to the 13.9 GeV, triplet at 10 to the 13.5
+  left 3 of each: octet at 10 to the 15.2 GeV, triplet at 10 to the 14.9
+one copy: decades of Q pairs 7.9 of d pairs 13.9 ; 1/alpha 23.8
+  copies 1 C 4 window over k C: 3.5 4.25
+  copies 1 C 5 window over k C: 3.6 4.2
+  copies 1 C 6 window over k C: 3.5 4.17
+  copies 2 C 3 window over k C: 3.67 4.33
+== joins
+vectors to norm 8 26641 expected 26641
+second copy 0 order 2 4 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 1, (False, None, None): 2, (True, None, 1.0): 1}
+second copy 0 order 3 9 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 1, (False, None, None): 6, (True, 1.333, None): 2}
+second copy 0 order 4 16 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 1, (False, None, None): 12, (True, 1.75, None): 2, (True, None, 1.0): 1}
+second copy 0 order 6 36 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 3, (False, None, None): 30, (True, 1.333, None): 2, (True, None, 1.0): 1}
+second copy 1 order 2 4 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 1, (False, None, None): 2, (False, None, 1.0): 1}
+second copy 1 order 3 9 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 3, (False, None, None): 4, (False, 1.333, None): 2}
+second copy 1 order 4 16 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 3, (False, None, None): 12, (False, None, 1.0): 1}
+second copy 1 order 6 36 (whole charges, least norm of a colour join, of a weak join): {(True, None, None): 5, (False, None, None): 28, (False, 1.333, None): 2, (False, None, 1.0): 1}
+== hidden s0.pkl
+{'both joins, an octet and a triplet': 91} 
+(no hypercharge anomaly, smallest C with no matter, ((C, index of the matter) of each force that grows)): strings
+   False None ((10, 10.0),) 3
+   False None ((10, 18.0),) 3
+   False None ((10, 19.0),) 3
+   False None ((10, 20.0), (6, 12.0)) 3
+   False None ((10, 20.0),) 1
+   False None ((12, 14.0),) 3
+   False None ((12, 15.0),) 6
+   False None ((12, 24.0), (8, 10.0)) 3
+   False None ((12, 30.0), (6, 6.0)) 3
+   False None ((12, 32.0), (6, 14.0)) 3
+   False None ((14, 10.0),) 1
+   False None ((6, 11.0),) 3
+   False None ((6, 2.0),) 3
+   False None ((6, 8.0),) 3
+   False None ((6, 9.0),) 3
+   False None ((7, 18.0),) 3
+   False None ((7, 19.0), (4, 9.0)) 3
+   False None ((8, 17.0),) 3
+   False None ((8, 18.0), (4, 10.0)) 3
+   False None ((8, 22.0), (6, 10.0)) 3
+   False None ((8, 23.0), (6, 15.0)) 1
+   True 12 ((12, 0.0),) 6
+   True 18 ((18, 0.0),) 4
+   True 30 ((30, 0.0),) 3
+   True 6 ((6, 0.0),) 3
+   True None ((10, 8.0),) 1
+   True None ((12, 9.0),) 4
+   True None ((18, 12.0),) 4
+   True None ((18, 6.0),) 6
+== e6
+shift x 36 (coordinates of build_planefam) [3.0, 3.0, 3.0, 9.0, 9.0, -15.0, -15.0, 15.0] norm 0.6667
+== (18, 92) E8 shift (1, 0, 1, 0, 0, 0, 1, 0, 0) E6 shift (0, 0, 1, 0, 1, 1, 0) fields 598 roots 114
+   sums q q q of copy 1, copy 2, both [0, 0, 0] linear [0, 0, 0]
+   unpaired octet with a doublet: 2  unpaired colour triplet with a weak triplet: 1
+   untwisted fields of the second E8 by plane {2: 28, 1: 29, 0: 29} ; cubic terms with the three planes (at least) 28
+== (18, 37) E8 shift (1, 0, 1, 0, 0, 0, 1, 0, 0) E6 shift (2, 0, 0, 1, 0, 1, 1) fields 586 roots 118
+   sums q q q of copy 1, copy 2, both [0, 0, 0] linear [0, 0, 0]
+   unpaired octet with a doublet: 2  unpaired colour triplet with a weak triplet: 1
+   untwisted fields of the second E8 by plane {2: 28, 1: 29, 0: 29} ; cubic terms with the three planes (at least) 28
+== (6, 23) E8 shift (0, 0, 0, 0, 0, 0, 2, 0, 0) E6 shift (0, 0, 0, 0, 1, 1, 2) fields 514 roots 122
+   sums q q q of copy 1, copy 2, both [0, 0, 0] linear [0, 0, 0]
+   unpaired octet with a doublet: 2  unpaired colour triplet with a weak triplet: 1
+   untwisted fields of the second E8 by plane {2: 81} ; cubic terms with the three planes (at least) 0
+== (14, 15) E8 shift (0, 0, 0, 1, 0, 0, 0, 0, 0) E6 shift (0, 0, 0, 0, 0, 3, 0) fields 544 roots 104
+   sums q q q of copy 1, copy 2, both [0, 0, 0] linear [0, 0, 0]
+   unpaired octet with a doublet: 2  unpaired colour triplet with a weak triplet: 1
+   untwisted fields of the second E8 by plane {2: 45, 1: 36, 0: 36} ; cubic terms with the three planes (at least) 180
+one 27 on: mass matrix of the other two, smallest eigenvalue in size 1.0
+== six s0.pkl
+other shifts 27 x 139 ; combinations that close 215 7.9 s
+strings 215 12 s; net Q Counter({2: 193, 4: 12, 1: 10}) ; unpaired octets with a doublet Counter({2: 193, 4: 12, 1: 10}) ; net: [((2, 3, -2, 24, 36), 49), ((2, -1, 2, 16, 40), 39), ((2, 7, -6, 32, 32), 21), ((2, 7, -6, 16, 39), 15), ((2, 1, 0, 20, 38), 15), ((2, 15, -14, 48, 24), 12), ((1, -1, 2, 24, 24), 10), ((2, -5, 6, 8, 44), 9)]
+== one o0.pkl
+shifts of the second E8 with SU(6) or SO(8): [(0, 0, 0, 0, 0, 0, 1, 0, 1), (0, 0, 0, 0, 0, 1, 0, 1, 0), (0, 0, 0, 1, 0, 0, 0, 0, 0), (0, 1, 1, 0, 0, 0, 0, 0, 0)] ; of the first with E6, SO(10) or SU(5): 7 ; close 227
+strings 227 11 s
+== look3 o0.pkl
+== 3 strings ((6, 5, 37), [72, 6, 30, 6, 12], 494) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 0, 0, 0, 0, 0, 1, 0, 1) families of E6 hidden (roots, index) (30, 60.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 12), ((0, 0, 0, 1, 0), 3), ((0, 0, 1, 0, 0), 3), ((1, 0, 0, 0, 0), 18))
+== 1 strings ((6, 5, 92), [72, 6, 30, 6, 2, 2, 2, 2], 530) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 0, 0, 0, 0, 0, 1, 0, 1) families of E6 hidden (roots, index) (30, 66.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 12), ((0, 0, 0, 1, 0), 3), ((0, 0, 1, 0, 0), 4), ((1, 0, 0, 0, 0), 18))
+== 3 strings ((6, 14, 119), [72, 6, 30, 6, 6, 6, 2, 2], 458) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 0, 0, 1, 0, 0, 0, 0, 0) families of E6 hidden (roots, index) (30, 42.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 6), ((0, 0, 0, 1, 0), 3), ((0, 0, 1, 0, 0), 2), ((1, 0, 0, 0, 0), 12))
+== 1 strings ((6, 14, 128), [72, 6, 30, 6, 2, 2, 2, 2], 530) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 0, 0, 1, 0, 0, 0, 0, 0) families of E6 hidden (roots, index) (30, 48.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 12), ((0, 0, 0, 1, 0), 3), ((0, 0, 1, 0, 0), 1), ((1, 0, 0, 0, 0), 18))
+== 3 strings ((6, 26, 23), [72, 6, 30, 2, 6, 2, 2, 2], 514) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 1, 1, 0, 0, 0, 0, 0, 0) families of E6 hidden (roots, index) (30, 44.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 17), ((0, 1, 0, 0, 0), 5), ((1, 0, 0, 0, 0), 7))
+== 1 strings ((6, 26, 138), [72, 6, 30, 6, 6, 6, 2, 2], 506) 
+   shift of the first E8 (0, 0, 0, 0, 0, 0, 2, 0, 0) of the second (0, 1, 1, 0, 0, 0, 0, 0, 0) families of E6 hidden (roots, index) (30, 50.0) 
+   sector, plane of the family fields: (((0, 2), 81),) | fields that feel both 0 
+   hidden fields by Dynkin labels (((0, 0, 0, 0, 1), 8), ((0, 0, 0, 1, 0), 2), ((0, 0, 1, 0, 0), 2), ((0, 1, 0, 0, 0), 5), ((1, 0, 0, 0, 0), 2))

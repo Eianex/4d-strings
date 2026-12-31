@@ -1,0 +1,60 @@
+$ products
+P1+0.05 sum of squares of the values 0.89, largest 0.39
+   0.8909  34.0 98.0 51.0 | -  coefficient used until now 0.89  values []
+   0.2677  41.0 42.0 14.0 | 52.0 109.0 131.0  coefficient used until now 15.69  values [0.314, 0.236, 0.2302]
+   0.0578  126.0 98.0 14.0 | 52.0 109.0 120.0  coefficient used until now 15.69  values [0.314, 0.236, 0.0497]
+   0.0461  41.0 36.0 14.0 | 3.0 89.0  coefficient used until now 6.27  values [0.3098, 0.0237]
+   0.0331  34.0 42.0 14.0 | 2.0 89.0  coefficient used until now 6.27  values [0.2224, 0.0237]
+   0.0184  126.0 98.0 14.0 | 70.1 109.0 123.0 131.0  coefficient used until now 39.28  values [0.2062, 0.236, 0.0418, 0.2302]
+   0.0002  34.0 36.0 14.0 | 23.5 69.0 112.0 115.1  coefficient used until now 39.28  values [0.0398, 0.0849, 0.0149, 0.1067]
+   0.0002  34.0 36.0 14.0 | 23.5 69.1 112.0 115.0  coefficient used until now 39.28  values [0.0398, 0.0845, 0.0149, 0.1072]
+   0.0000  126.0 36.0 51.0 | 3.0 80.0 95.0 94.1  coefficient used until now 39.28  values [0.3098, 0.2301, 0.0254, 0.0]
+P2+0.2,56=0.01 sum of squares of the values 1.70, largest 0.49
+   0.8909  34.0 98.0 51.0 | -  coefficient used until now 0.89  values []
+   0.6592  41.0 42.0 14.0 | 52.0 109.0 131.0  coefficient used until now 15.69  values [0.4652, 0.3614, 0.2499]
+   0.3830  126.0 98.0 14.0 | 52.0 109.0 120.0  coefficient used until now 15.69  values [0.4652, 0.3614, 0.1452]
+   0.1418  41.0 36.0 14.0 | 3.0 89.0  coefficient used until now 6.27  values [0.4852, 0.0466]
+   0.1082  34.0 42.0 14.0 | 2.0 89.0  coefficient used until now 6.27  values [0.3702, 0.0466]
+   0.0080  126.0 98.0 14.0 | 70.1 109.0 123.0 131.0  coefficient used until now 39.28  values [0.1079, 0.3614, 0.0208, 0.2499]
+   0.0001  34.0 36.0 14.0 | 23.5 69.0 112.0 115.1  coefficient used until now 39.28  values [0.0221, 0.0832, 0.0081, 0.1315]
+   0.0001  34.0 36.0 14.0 | 23.5 69.1 112.0 115.0  coefficient used until now 39.28  values [0.0221, 0.0825, 0.0081, 0.1326]
+   0.0000  126.0 36.0 51.0 | 3.0 80.0 95.0 94.1  coefficient used until now 39.28  values [0.4852, 0.3523, 0.0206, 0.0]
+$ rule
+cubic 34 98 51 | half-turn fields 2 | rule: free
+41 36 14 | 3 89 | half-turn fields 2 | rule: free
+34 42 14 | 2 89 | half-turn fields 2 | rule: free
+126 98 14 | 52 109 120 | half-turn fields 2 | rule: free
+top | half-turn fields 4 | rule: many
+pair0 | half-turn fields 4 | rule: many
+pair1 | half-turn fields 4 | rule: many
+other | half-turn fields 4 | rule: many
+$ control
+Standard Model at the Planck mass: y_t 0.3831 g_3 0.4873 g_2 0.5054 lambda -0.0151 | 1307.3536: y_t 0.3825, g_3 0.4873, g_2 0.5059, lambda -0.0143
+one loop above m_S, tan beta 2.006, 1e7 GeV: y_t at the string 0.5028 | core_tan1.py 0.503;  1/alpha_2, 1/alpha_3 [23.8 23.2] | 23.7, 23.1
+two loops: y_t 0.5036 1/alpha_2, 1/alpha_3 [23.2 22.9]
+$ premise
+P1+0.05 exact cubic                                        top  173.6 GeV | tan beta 1.00 | at the string y_t 0.922, y_t / g 1.26, g 0.732 (weak 0.729, colour 0.735)
+$ summary
+runs 4 mean -0.0018 +- 0.0009
+A P1+0.05 top 25.0, tan beta 40.00: Higgs 96.4 GeV
+A P2+0.2,56=0.01 top 124.3, tan beta 40.00: Higgs 106.4 GeV
+B P1+0.05 top 173.6, tan beta 1.00: Higgs 125.2 GeV
+B P2+0.2,56=0.01 top 174.4, tan beta 1.00: Higgs 126.4 GeV
+$ points P1+0.05
+   up matrix, g_st 1.12: [0.0365 0.0364 0.0262]
+P1+0.05 central                                            top   25.0 GeV | tan beta 40.00 | at the string y_t 0.030, y_t / g 0.04, g 0.711 (weak 0.706, colour 0.716)
+   up matrix, g_st 1.12: [0.2714 0.0364 0.0035]
+P1+0.05 old, guessed coefficient 1                         top  125.1 GeV | tan beta 40.00 | at the string y_t 0.220, y_t / g 0.30, g 0.730 (weak 0.725, colour 0.735)
+   up matrix, g_st 1.12: [0.0366 0.0364 0.0262]
+P1+0.05 coefficient at three errors (0.0045)               top   25.0 GeV | tan beta 40.00 | at the string y_t 0.030, y_t / g 0.04, g 0.711 (weak 0.706, colour 0.716)
+   up matrix, g_st 1.12: [0.0707 0.0365 0.0135]
+P1+0.05 field 51.0 at its largest share                    top   49.0 GeV | tan beta 40.00 | at the string y_t 0.067, y_t / g 0.09, g 0.719 (weak 0.712, colour 0.726)
+$ points P2+0.2,56=0.01
+   up matrix, g_st 1.12: [0.2413 0.1125 0.0858]
+P2+0.2,56=0.01 central                                     top  124.6 GeV | tan beta 40.00 | at the string y_t 0.218, y_t / g 0.29, g 0.750 (weak 0.752, colour 0.749)
+   up matrix, g_st 1.12: [0.6741 0.2413 0.0143]
+P2+0.2,56=0.01 old, guessed coefficient 1                  top  172.4 GeV | tan beta 1.33 | at the string y_t 0.618, y_t / g 0.82, g 0.753 (weak 0.757, colour 0.748)
+   up matrix, g_st 1.12: [0.2413 0.1126 0.0857]
+P2+0.2,56=0.01 coefficient at three errors (0.0045)        top  124.6 GeV | tan beta 40.00 | at the string y_t 0.218, y_t / g 0.29, g 0.750 (weak 0.752, colour 0.749)
+   up matrix, g_st 1.12: [0.2432 0.1125 0.0852]
+P2+0.2,56=0.01 field 51.0 at its largest share             top  125.5 GeV | tan beta 40.00 | at the string y_t 0.220, y_t / g 0.29, g 0.751 (weak 0.752, colour 0.749)

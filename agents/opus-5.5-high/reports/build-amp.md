@@ -12,7 +12,7 @@
 
 **La cuerda.** E8 × E8 × E6. La izquierda lleva exp(2πiY) en los dos E8. La derecha gira los tres planos internos 1/6, 1/6 y 1/3 de vuelta. La he elegido porque sus cargas son exactas y no tiene tamaños libres. No es un candidato: tiene demasiadas familias.
 
-**Paso 1. Cada partícula es una lista de números.** Un quark lleva una carga izquierda P, con 22 números y P² = 2. Lleva también una carga derecha R, con 9 números y R² = 3/4. El giro de los planos parece complicar el choque. En esta cuerda no lo hace: la suma sobre la red y las funciones hipergeométricas se juntan en un producto de potencias. Lo he comprobado con diez cifras o más.
+**Paso 1. Cada partícula es una lista de números.** Un quark lleva una carga izquierda P, con 22 números y P² = 2. Lleva también una carga derecha R, con 9 números y R² = 3/4. El giro de los planos parece complicar el choque. En esta cuerda no lo hace: la suma sobre la red y las funciones hipergeométricas se juntan en un producto de potencias. Lo he comprobado con once cifras o más.
 
 **Paso 2. El choque es un producto de potencias.** Se integra sobre la posición de una de las cuatro partículas y salen funciones Gamma. La fórmula está en la sección 3.
 
@@ -156,7 +156,7 @@ El Q pesado (287) choca con los ligeros en 1/3. La lectura del color sale de con
 ## 4. Comparación con las resonancias conocidas
 
 - **arXiv:0807.3333** (resumen y conclusiones abiertos). Cuerdas abiertas: los choques de cuatro gluones y de dos gluones con dos quarks son universales, con picos en las masas de Regge. Los de cuatro fermiones dependen de la geometría.
-- **arXiv:1110.5424** (secciones 3.4 y 4). Cuerdas abiertas en D6-branas: escalares con M² proporcional al ángulo, que es una cantidad libre. Es el precedente directo de los polos fraccionarios.
+- **arXiv:1110.5424** (final de la sección 3 y sección 4). Cuerdas abiertas en D6-branas: escalares con M² proporcional al ángulo, que es una cantidad libre. Es el precedente directo de los polos fraccionarios.
 - **arXiv:1911.03947** (CMS). Límites: 7,9 TeV para resonancias de cuerda y 7,5 TeV para diquarks escalares.
 
 **Qué añade esto.** El ángulo no es libre: es un sexto. El acoplo es el de las fuerzas y la gravedad está en la misma fórmula. El choque de quark sin girar y girado no depende de la geometría. *No he encontrado estas anchuras en los artículos abiertos; no es una búsqueda completa.*

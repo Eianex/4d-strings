@@ -11830,7 +11830,8 @@ def test_r17173_r17338_integration_105() -> None:
     assert math.isclose(one, 3 * gamma(1 / 3) ** 6 / (8 * math.sqrt(2) * math.pi**3))
     two = 2 ** (1 / 3) * one**2
     assert math.isclose(two, 12.59011298, rel_tol=1e-9)
-    assert "N4 3.161135759941329 3.9827814855255066 N5 12.590112977926927" in text("build_ladder.txt")
+    ladder = text("build_ladder.txt")
+    assert "N4 3.161135759941329 3.9827814855255066 N5 12.590112977926927" in ladder
     tower = text("build_tower.txt")
     assert f"BBBBDD 2.00000 ({2 * one**3:.5f})" in tower
     assert f"2 sqrt 3 ({2 * math.sqrt(3) * one**3:.5f})" in tower

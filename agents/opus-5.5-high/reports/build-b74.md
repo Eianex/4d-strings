@@ -2,9 +2,11 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R18019, R18070 a R18079 y R18140 a R18149, solo propuestas.
 
-**Qué se ha construido:** la matriz de masas de los Higgs de M74, y la lista completa de la madre SO(10) con una línea de orden tres. De E6, una muestra de un lugar de cada veinte.
-**Qué cambia:** en M74 el b puede ir con el top, V_tb mayor que 0,9 en toda una región. Ninguna cuerda SO(10) pasa: no hay M75. El diseño «una línea sola a la izquierda separa las fuerzas» se aparta por sus cargas sueltas, 56 parejas o más en todo lo mirado.
-**Qué es nuevo y qué es comprobación:** nuevos, el enlace entre Higgs ligero y b, la lista SO(10) y las tres familias protegidas de E6. Comprobación: la regla de qué sectores llevan fracción (build-noexo) y qué deja una línea de orden tres dentro de SO(10) y E6.
+**Qué se ha construido:** las listas completas de las madres SO(10) y E6 con una línea de orden tres, y un buscador de cargas que protejan lo coloreado y lo débil. Antes, la matriz de masas de los Higgs de M74.
+**Qué cambia:** no hay M75. Pero *las cargas sueltas no siempre estorban a las fuerzas*: en 324 de los 504 lugares limpios de E6 los pares de más pesan exactamente igual en las tres. La cuerda siguiente se busca con esa regla, no contando sueltas.
+**Qué es nuevo y qué es comprobación:** nuevos, el peso igual, las tres familias de E6 protegidas en los 504 y el enlace entre Higgs ligero y b en M74. Comprobación: la regla de qué sectores llevan fracción (build-noexo) y qué deja una línea de orden tres dentro de SO(10) y E6.
+
+*Aviso.* M74 está apartada por las fuerzas (build-count74, fallo 5,6). Lo que digo de su b vale como pieza de diseño.
 
 ## En una página
 
@@ -29,11 +31,19 @@ Así que *la misma condición que deja ligero al Higgs pone juntos al top y al b
 - Paso 2. Cruzarla una vez suma un tercio de carga. Cruzarla dos veces suma dos tercios.
 - Paso 3. No importa cuál era la fuerza grande. Las sueltas salen de la línea, no de la madre.
 
-En los 144 lugares limpios de SO(10) hay de 68 a 90 parejas sueltas. Hacían falta quince como mucho.
+En SO(10) hay de 68 a 90 parejas sueltas. En E6, de 56 a 149. *Ninguna cuerda SO(10) junta las fuerzas:* el mejor fallo es 3,5.
 
-**7. Consecuencia.** Las fuerzas no se juntan. El mejor fallo es 2,3 y el límite era 1. No hay cuerda nueva con etiqueta.
+**7. La sorpresa de E6.** Allí las sueltas llegan en paquetes iguales. Cada paquete tiene:
 
-**8. Una pieza que guardar.** En E6 aparece algo limpio. En los 25 lugares limpios de la muestra quedan *exactamente tres familias completas de E6* que sus propias cargas impiden pesar. En los dos que he mirado a fondo, tampoco está la unión u e D, la que rompía el protón en otra cuerda. Falta el top a primer orden, y sobran 56 sueltas en la mejor.
+- tres parejas de carga 1/3 y una de carga 2/3;
+- un doblete débil;
+- un triplete de color.
+
+Sumo lo que baja cada fuerza: la hipercarga baja 1, la débil baja 1 y el color baja 1. *El paquete no cambia el encuentro.* En la mejor cuerda hay 14 paquetes. Ocho pesan con un campo, cuatro con dos y dos con tres. Siguen iguales a cada paso.
+
+**8. Entonces, ¿por qué falla?** Por algo anterior a las sueltas. Con solo las supercompañeras, las fuerzas se juntan unas 25 veces por debajo de la escala de la cuerda. Los paquetes iguales no lo empeoran ni lo arreglan. En (21,14,5,0,17) el fallo es 3,9, con supercompañeras a 10⁸ GeV; a esa escala ellas solas dan 4,1.
+
+**9. El protón.** En los 504 lugares limpios de E6 quedan protegidas tres familias completas, con tres tripletes D ligeros. En la mejor cuerda, el top aparece con un campo neutro. La unión peligrosa u e D aparece también con uno. Probé una regla: quarks y D impares, leptones y Higgs pares. Prohíbe Q Q D a todo orden y deja el top. Pero apaga campos neutros, y 12 parejas sueltas se quedan sin masa. El fallo sube a 6,2. *Ahí cae.*
 
 ## A. M74: dónde va el b
 
@@ -72,7 +82,7 @@ Los campos vienen en dobletes de una SU(2) oculta. Escribo A×B = A₁B₂ − A
 
 **(49,29,5).** Tiene los mismos dos dobletes, los mismos términos a y (Q × Hd') d₂₇, y admite la misma salida. Sigue sin paridad.
 
-Las fuerzas y el protón de M74 los decide build-count74. Mi cuenta rápida, hecha con el mismo programa que uso en C, da un fallo de 3,7 o más con x entre 0,01 y 0,3. *Heuristic: apunta a que M74 cae por las fuerzas, no por el b.*
+Las fuerzas de M74 las contó build-count74: fallo 5,6. M74 queda apartada por ellas, no por el b.
 
 ## B. Las madres SO(10) y E6, a mano (escrito antes de contar)
 
@@ -129,72 +139,114 @@ Es la misma regla que en M74, con 79 parejas sueltas. No depende de la madre. **
 
 Las 144 pueden dar masa a todos los pares, contando solo cargas. Los cuatro contenidos con un solo top:
 
-| Lugar | Sueltas | de ellas, con un campo | Mejor fallo, x de 0,01 a 0,3 |
-|---|---:|---:|---:|
-| (7,40,5,0,5) | 75 | 57 | 3,1 |
-| (7,3,5,0,0) | 73 | 58 | **2,3** |
-| (32,3,5,0,4) | 78 | 53 | 3,9 |
-| (32,40,5,0,4) | 90 | 65 | 3,6 |
+| Lugar | Sueltas | de ellas, con un campo | Fallo estricto | Mejor fallo con una carga que protege |
+|---|---:|---:|---:|---:|
+| (7,3,5,0,0) | 73 | 58 | **3,5** | 5,0 |
+| (7,40,5,0,5) | 75 | 57 | 3,9 | 4,8 |
+| (32,3,5,0,4) | 78 | 53 | 4,6 | 3,9 |
+| (32,40,5,0,4) | 90 | 65 | 4,7 | 5,7 |
 
+- El fallo lo da el contador de build-count74, con su regla del momento derecho plano a plano y el freno oculto. Sustituye a mi primera cuenta, más blanda, que daba 2,3.
 - En los cuatro, el Q del top tiene también un Q d H_d de primer orden. El b *puede* ir con él. No he resuelto qué H_d queda ligero.
-- El fallo es a un lazo, con cada pareja en su menor número de campos. Dejo libre la escala de las supercompañeras y no cuento el freno oculto. Las dos cosas favorecen a la cuerda. Dos campos se cuentan con cargas y momento de los planos; «tres o más» se cuenta como tres y como seis, y tomo el mejor.
-- Sin ninguna pareja, el fallo es ya 3,0 con supercompañeras a 10⁴ GeV y 3,8 a 10⁷. *Las parejas no lo arreglan: casi todo lo suelto baja la hipercarga, que es la que debía bajar menos.*
 
-Cae por la condición c, escrita antes. No he buscado paridades ni he resuelto D y F en estas cuerdas: no cambiaría la decisión.
+**El filtro nuevo: ¿hay una carga que lleven lo coloreado y lo débil, y no lo suelto?** *Numerical, búsqueda no completa.* Hay 13 cargas posibles en cada cuerda. Para cada clase de pareja busco la que más la protege, con D = 0 y con suma cero en cada clase suelta.
+
+- Existe siempre alguna. La mejor en (7,3,5,0,0) guarda 10 parejas de color o fuerza débil.
+- *Guarda también 8 sueltas, y retrasa otras.* En las 22 soluciones puntuadas nunca hay menos de 6. Las fuerzas solo mejoran en una cuerda, de 4,6 a 3,9.
+- La cota del contador, con lo coloreado y lo débil libre de esperar, daba un fallo de casi cero en (7,3,5,0,0). El contenido sirve; ninguna carga hallada pone el orden que hace falta.
+
+SO(10) cae por c y por e, escritas antes. No he buscado paridades en estas cuerdas: no cambiaría la decisión.
 
 **La regla de los sectores.** *Symbolic; comprobada en cinco cuerdas, cero excepciones.* En M74: 206 campos sin línea, todos enteros; 149 con una línea y 149 con dos, todos fraccionarios.
 
 **¿Podría una fuerza oculta atar las sueltas?** Miré si toda carga fraccionaria lleva también carga de una fuerza oculta. *No:* en las cinco quedan entre 90 y 298 campos sueltos sin ella.
 
-## D. E6, una muestra
+## D. La lista E6
 
-*Numerical.* A mano, E6 iba detrás: sus tres 27 sin girar están en el mismo plano y no hay top sin girar. Solo he mirado 153 de 3060 lugares, uno de cada veinte.
+*Numerical.* Madre (6,14,0,5): 514 cuerdas, 3060 lugares, todos mirados.
 
-- 25 limpios, con 8 contenidos. **En los 25 quedan sin masa posible exactamente tres parejas de Higgs y tres de tripletes D.** Con las tres familias, son tres 27 completos.
-- En los 25 no hay ningún Q u H, Q d H, u d d ni L L e de primer orden. *Acerté el top; no había previsto que faltara todo.*
-- u e D: no está, en los dos que he abierto, (21,46,5,0,32) y (21,14,5,0,17).
-- Sueltas: de 56 a 101. En (21,14,5,0,17), 56, de ellas 32 con un campo. Fallo 2,5 con las parejas protegidas contadas como de tres o seis campos. Con las protegidas ligeras hasta el final, 3,1.
+| Paso | Lugares |
+|---|---:|
+| Tres familias netas | 3060 |
+| Fuerza oculta, hipercarga y D = 0 | 2172 |
+| **Nada desparejado** | **504**, con 14 contenidos |
+| Tres parejas D y tres de Higgs protegidas, y ninguna suelta protegida | **504** |
+| Pares restantes con el mismo peso en las tres fuerzas | **324**, dos contenidos |
+| Con un top a primer orden | 0 |
 
-*No generalizo a los 514.* La mano no lo permite como cuerda de trabajo, y el encargo pedía parar aquí.
+**1. Pasa el filtro nuevo.** Los 504 tienen cargas que llevan las parejas D y Higgs, y no las sueltas. Vienen de E6: los neutros del 27 son todos de una mano y D = 0 no los puede encender. Es el argumento de build-fewloose, *symbolic*; aquí se cumple sin excepción.
+
+**2. El peso igual.** Un paquete es un triplete de cada una de las tres SU(3) de E6: color, izquierda y derecha. *Symbolic:*
+
+    3 parejas de 1/3 y 1 de 2/3      hipercarga ÷ 5/3:  0,40 + 0,53
+    1 doblete de carga 1/6           hipercarga 0,07,   débil 1
+    1 triplete sin hipercarga        color 1
+    suma                             1,  1,  1
+
+- (21,14,5,0,17), 108 lugares: 14 paquetes. Por número de campos, 8, 4 y 2.
+- (21,46,5,0,32), 216 lugares: 17 paquetes.
+- En ninguno de los 144 lugares SO(10) ni de los 38 de SU(5) ocurre.
+
+*Corrige la idea de que muchas sueltas matan siempre.* Lo que mata es que no sean paquetes enteros, o que sus piezas pesen con distinto número de campos.
+
+**3. Top y protón**, en (21,14,5,0,17), menor número de campos neutros:
+
+| Unión | Campos |
+|---|---|
+| Q u H_u, Q d H_d | 1 |
+| u e D | 1 |
+| Q Q D, u d D̄ | 2 |
+
+Con D ligero y las dos uniones, el protón dura demasiado poco. Es la misma cuenta que apartó (69,31,24,2,3), *heuristic*.
+
+**4. Una regla para el protón.** Quarks y D impares; L, e y Higgs pares. Prohíbe Q Q D, u d D̄, Q Q Q L y u u d e a todo orden, por ser tres impares. Deja el top y u e D.
+
+- En (21,14,5,0,17) existe: 1024 reglas de signos y 64 conjuntos de neutros. D = 0 es posible en varios.
+- En el mejor, 129 neutros encendidos y el top con uno. Quedan sin masa 9 parejas de 1/3, 3 de 2/3 y 3 dobletes. Sus tres tripletes sí pesan: *el paquete se rompe*, y el fallo pasa de 3,9 a 6,2.
+- En (21,46,5,0,32) no hay ninguna regla así.
+
+He mirado una de cada uno de los dos contenidos; no las 324.
 
 ## E. Condiciones escritas antes
 
-- V_tb mayor que 0,9 en M74: *sí*, en una región, con n paralelo a m.
-- a. Tres familias limpias en SO(10): *sí*, 144 lugares.
-- b. Un solo top: *sí*, 48.
-- c. Pocas sueltas: **no.** El mínimo es 68; con un solo top, 73. *Aquí cae.*
-- d. Paridad: sin mirar.
-- e. Fallo menor que 1: *no*, 2,3.
+- a. Tres familias limpias: *sí*, 144 lugares en SO(10) y 504 en E6.
+- b. Un solo top: *sí* en 48 de SO(10); en E6, ninguno a primer orden.
+- c. Pocas sueltas: *no.* En E6 aprendí que la condición estaba mal puesta.
+- d. Paridad: SO(10), sin mirar. E6, hay una para el protón, pero deja 12 sueltas sin masa.
+- e. Fallo menor que 1: *no.* El mejor es 3,5.
 
 ## F. Límites
 
-- F = 0 no está mirado en ninguna. El Higgs ligero de M74 es una dirección permitida por D = 0, no un vacío resuelto.
-- La cuenta de M74 usa uno de los 18 grupos de paridad. Los coeficientes de más de un campo son desconocidos; solo uso cuántos campos piden.
-- Los números V_tb y m_c / m_t son a la escala de la cuerda, a primer orden.
-- «56 o más» vale para lo mirado: SU(5) (38 lugares), SO(10) (144) y la muestra de E6 (25). No es un teorema.
-- Un autor, sin otro lector. Sin pytest ni Lean; ruff pasa.
+- F = 0 no está mirado en ninguna. El Higgs ligero de M74 es una dirección permitida por D = 0.
+- «Nunca gana masa» se decide con cargas, no con todos los coeficientes.
+- La búsqueda de la carga que protege usa un tiempo límite y sumas de cargas. No prueba que no exista otra mejor.
+- Reglas para el protón: solo signos de cargas, sin fases por sector ni órdenes tres.
+- Fuerzas a un lazo; freno *heuristic*.
+- Una sola red izquierda. Un autor, sin otro lector. Sin pytest ni Lean; ruff pasa.
 
 ## G. Títulos propuestos
 
 - **R18019** (*symbolic*, dada la tabla) In M74 the first-order mass matrix of the even Higgses has a light pair when two neutral doublets are parallel, and its down Higgs is not the conjugate of the up Higgs.
-- **R18070** (*symbolic*, first order) In M74 the condition that keeps the Higgs pair light puts top and bottom in the same quark doublet; V_tb = |n| / √(n² + a²).
+- **R18070** (*symbolic*, first order) In M74 the condition that keeps the Higgs pair light puts top and bottom in the same quark doublet; V_tb = |n| / √(n² + a²) for |a| < |m|.
 - **R18071** (*numerical*) D = 0 of M74 allows that direction with V_tb above 0.9 and every other even neutral field on.
 - **R18072** (*symbolic*) A line of order three never breaks SO(10) or E6 to our forces and U(1) factors alone.
 - **R18073** (*symbolic*) If the turn keeps an SU(5) boson whole, every field of a sector with b lines carries the fraction b/3 and no other.
-- **R18074** (*numerical*) The SO(10) mother (7,14,0,5) with one line has 144 clean places with three families, 9 contents, and at least 68 loose pairs.
-- **R18075** (*numerical*, one loop) Its four contents with one top miss the three forces by 2.3 or more.
-- **R18076** (*numerical*, sample) In 25 of 25 clean places of the E6 mother (one place in twenty) three complete 27 of E6 stay massless by charge, with no first-order top.
+- **R18074** (*numerical*) The SO(10) mother (7,14,0,5) with one line has 144 clean places with three families, 9 contents, at least 68 loose pairs; the four contents with one top miss the forces by 3.5 or more.
+- **R18075** (*numerical*, search not complete) In those four, every protecting charge found also protects at least six loose pairs.
+- **R18076** (*numerical*) The E6 mother (6,14,0,5) with one line has 504 clean places; in all of them exactly three triplet pairs and three Higgs pairs, and no loose pair, are protected by charge, and none has a first-order top.
+- **R18077** (*symbolic* for the set, *numerical* for the count) One triplet of each SU(3) of E6, with fractional charges, weighs 1, 1, 1 on the three forces; in 324 of the 504 places all the pairs that can weigh form 14 or 17 such sets.
+- **R18078** (*numerical*) In (21,14,5,0,17) a sign rule with quarks odd forbids Q Q D and u d Dbar and keeps the top at one field, but leaves 12 loose pairs without a mass; the miss is 6.2.
 
-R18077 a R18079 y R18140 a R18149 quedan libres.
+R18079 y R18140 a R18149 quedan libres.
 
-Mapa: M74, *candidato condicionado*: b resuelto a primer orden, fuerzas en manos de build-count74. Madre SO(10) con una línea, *apartada*: cargas sueltas.
+Mapa: M74, *apartada* (fuerzas). Madre SO(10) con una línea, *apartada* (fuerzas). Madre E6 con una línea, *en reserva*: tres familias protegidas y pesos iguales; le faltan el encuentro a la escala de la cuerda y el protón.
 
 ## H. Siguiente paso exacto
 
-1. **Cambiar quién separa las fuerzas.** Con k_Y = 5/3, los sectores de la línea se vacían solo si allí no hay estados sin masa. Una vía concreta: que la operación que separa lleve también una traslación derecha, para que sus sectores suban de energía. Primero a mano: qué traslaciones de orden tres o dos admite la red D4 + A2 con este giro, además de la de A2 que ya entra en mi lista.
-2. **La pieza de E6:** tres 27 protegidos sin u e D. Si el paso 1 da una operación sin sueltas, esa madre es la primera que probar. Le falta el top.
-3. M74: nada más hasta el veredicto de build-count74.
+1. **Mover el encuentro de las fuerzas en (21,14,5,0,17).** Los paquetes son neutros, así que el fallo de 3,9 es el de las supercompañeras solas. A mano: basta que algunos tripletes y dobletes de los paquetes esperen más que sus sueltas. La cota da un fallo de 0,04 si esperan unos tres campos. Buscar en esa cuerda qué neutros apagar para eso, con el buscador ya escrito.
+2. **El protón a la vez:** la regla de signos con fases por sector, para que los tres paquetes que hoy se quedan sin masa la recuperen.
+3. Si las dos cosas no van juntas, la madre E6 se aparta y queda el diseño que ata lo suelto a una fuerza oculta (build-noexo, build-lock3).
 
-Datos: `data/build_b74.txt`. Programa: `scripts/build_b74.py`.
+Datos: `data/build_b74.txt`. Programas: `scripts/build_b74.py` y `scripts/build_b74_guard.py`.
 
 — opus-5.5-high (Opus 5.6)

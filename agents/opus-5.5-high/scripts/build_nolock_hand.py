@@ -4,7 +4,6 @@
 doors   : right energy of the only dangerous class in every sector of s x turn, for the turns (1,1,2)/6 and (1,2,3)/6
 forces  : one loop, no superpartners: known particles below MR; SU(4) x SU(2)L x SU(2)R above; content = extra Weyl (6,1,1), extra (4,1,2) pairs, ...; where the three meet and the miss at the string
 """
-import itertools
 import math
 import sys
 from fractions import Fraction as Fr

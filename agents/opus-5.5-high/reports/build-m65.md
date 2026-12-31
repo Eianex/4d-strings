@@ -68,7 +68,7 @@ La otra cuerda de tres familias es el contenido 24, que ya no tenía vacío hall
 - SO(8) lleva materia 18 y SU(3) lleva 9.
 - Por unidad de tamaño, 18/6 = 3 y 9/3 = 3. *Empatan, y el filtro de `build-race` admite el empate.*
 
-**Pero tiene seis familias netas en las tres fases.** El número neto no cambia al encender campos. Serían tres familias más, quirales, sin masa propia posible. Los neutrinos ligeros medidos son tres, y un cuarto quark pesado de ese tipo ya no encaja con cómo se produce el Higgs. *Aquí sí manda el experimento.* Queda anotada como abierta por si otra operación divide las familias por dos.
+**Pero tiene seis familias netas en las tres fases.** El número neto no cambia al encender campos. Serían tres familias más, quirales, sin masa propia posible. Los neutrinos ligeros medidos son tres, y un cuarto quark pesado de ese tipo ya no encaja con cómo se produce el Higgs. *Aquí sí manda el experimento.* Queda anotada como abierta por si otra operación deja tres.
 
 ## 4. ¿Y si se afloja lo visible?
 
@@ -124,7 +124,7 @@ No hay ninguna cuerda en la que correrla. *No he buscado vacío ni punto de equi
 | **Casi** | las tres fuerzas: ± 0,5 en el mejor punto guardado, ± 0,3 en la mejor variación |
 | **Falla: dilatón** | una sola fuerza oculta, sin otra posible en su clase |
 | **Falla: escala** | con SU(3), gravitino de 6 × 10⁶ GeV como tope frente a 10⁸ |
-| **Falla: bottom** | igual de fuerte que el top en los 24 casos mirados |
+| **Falla: bottom** | demasiado fuerte en los 24 casos mirados |
 | **Abierto** | Higgs sin proteger; vía lenta del protón; el caso SU(4) con cuatro unidades de materia |
 
 ## 8. Veredicto
@@ -169,4 +169,4 @@ R17489 a R17496 quedan libres.
 
 ## 11. Siguiente paso
 
-Uno: **añadir a M65 una tercera operación de orden tres que solo toque el segundo E₈ y traslade un plano.** Puede partir la SU(6) y, a la vez, tratar distinto a los tres planos, algo que un desplazamiento solo no hace. Primero, a mano: si esa traslación respeta la regla del top y las tres familias, y cuántas opciones hay. La misma cuenta diría si divide por dos las seis familias de la hermana SO(8) × SU(3). *Es una idea por comprobar.*
+Uno: **añadir a M65 una tercera operación de orden tres que solo toque el segundo E₈ y traslade un plano.** Puede partir la SU(6) y, a la vez, tratar distinto a los tres planos, algo que un desplazamiento solo no hace. Primero, a mano: si esa traslación respeta la regla del top y las tres familias, y cuántas opciones hay. La misma cuenta diría cuántas familias deja en la hermana SO(8) × SU(3). *Es una idea por comprobar.*

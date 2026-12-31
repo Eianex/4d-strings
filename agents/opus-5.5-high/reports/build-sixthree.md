@@ -4,6 +4,10 @@
 
 # build-sixthree: SU(6) rota a SU(3), preguntando qué pesa en el vacío
 
+> **Corrección (build-m70two, 31 de diciembre de 2026):** los ocho puntos guardados de M69 dejan entera una fuerza que toca nuestras cargas, una SU(2) en cinco y una SU(3) en tres. El programa la descartaba sin avisar, así que el desajuste de fuerzas publicado aquí está mal. La conclusión, que M69 no sustituye a M65, no cambia. Ver [build-m70two](build-m70two.md).
+
+> **Nota (31 de diciembre de 2026, tras `build-const`):** con los productos de 6 a 8 campos el punto guardado de M69 deja de ser un vacío (F falla por 2 × 10⁻⁴). En los vacíos que `build-const` encuentra al resolver de nuevo siguen los mismos dos tripletes tardíos, sin masa hasta tres valores. Su masa con seis valores no se ha recalculado ahí.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17571 a R17576 y R17631 a R17637, solo propuestas. Un autor, un programa, sin lector. Programa: [build_sixthree.py](../scripts/build_sixthree.py). Salida: [build_sixthree.txt](../data/build_sixthree.txt). Vacíos del filtro: [build_sixthree_survey.json](../data/build_sixthree_survey.json). Puntos guardados: [build_sixthree_points.json](../data/build_sixthree_points.json).
 
 **Elegido:** la tercera operación, la cuerda, la paridad, el top, el mínimo de 0,05 para una unión de cada tipo y el tope de 0,8 (0,6 en los puntos guardados). **Calculado:** qué campos se encienden, qué fuerzas quedan y qué parejas pesan. **No calculado:** los coeficientes de los acoplos. Se sortean entre 0,7 y 1,4, uno por cada producto invariante, y se ha hecho dos veces.

@@ -12340,3 +12340,92 @@ def test_r17531_r17690_integration_109() -> None:
     assert [sum(k == w for _, k in gate) for w in ("PASS", "low", "no")] == [5, 5, 15]
     off = [float(x) for x in re.findall(r"^   e: \{.*0\.17: '(\S+) ", few, re.M)]
     assert len(off) == 8 and (min(off), max(off)) == (-9.8, -3.7)
+
+
+def test_r17632_r17735_integration_110() -> None:
+    """Integration 110: M70 and its right-handed SU(3), the constant, D19, the cost rule."""
+    import json
+    import math
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17636: the products that make the proton decay are absent at any order
+    trio, two = text("build_trio.txt"), text("build_m70two.txt")
+    decay = trio.split("== proton 3 48")[1].split("==")[0]
+    for name in ("Dc u d", "Dc Q L", "D Q Q"):
+        assert re.search(rf"{name} least orders \{{'none': \d+\}}", decay)
+    # R17634: both trios whole in M70 (content 3)
+    row = next(x for x in trio.splitlines() if x.startswith("content 3 ; 15s"))
+    assert "15 15 15 allowed 2" in row and row.count(":U") == 3 and row.count(":t") == 3
+
+    # R17644: S and the neutrinos have first weights of one sign: no positive sum is zero
+    weights = re.search(r"weights of those \{(.*?)\} ;", two)
+    assert weights
+    first = [float(x) for x in re.findall(r"\((-?[\d.]+), ", weights[1])]
+    assert len(first) == 2 and min(first) > 0
+    assert "bosons (6 = one unit) [0, 6, -6, 6, -6, 0]" in two
+    # R17700: four bosons of hypercharge one move b_1 by 36/5 below the string
+    miss = re.search(r"1/alpha 12.0, broken at 1e\+07 GeV: hypercharge misses by ([\d.]+)", two)
+    assert miss and float(miss[1]) == 28.7
+    assert abs(36 / 5 * math.log(10) / (2 * math.pi) - (31.4 - 26.1) / 2) < 0.05
+    # R17704: every stored point of M69 leaves a whole force that touches our charges
+    left = re.findall(r"^M69 53-5 \d \d \{\((\d), True\): 1\}", two, re.M)
+    assert sorted(left) == ["2"] * 5 + ["6"] * 3
+    # R17705: allowed products of M70 come in multiples of three fields
+    assert "products 3: 128, 4: 0, 5: 0, 6: 24432" in two
+
+    # R17652: W = X (a - b) + a^6 + c b^9 has W = a^6 / 3 at F = 0; without b^9 only a = 0
+    c = 1.3
+    a = math.copysign(abs(2 / (3 * c)) ** (1 / 3), -1)
+    x = -6 * a**5  # dW/da = 0
+    assert abs(-x + 9 * c * a**8) < 1e-12  # dW/db = 0 at a = b
+    assert abs(a**6 + c * a**9 - a**6 / 3) < 1e-12
+    # R17654: the phases of the three classes are allowed by every product, equal ones are not
+    phases = text("build_const.txt").split("== phases")[1]
+    assert "allowed by the rule, up to eight fields 230" in phases
+    assert "with those phases 0" in phases and "equal 132" in phases
+
+    # R17680 to R17682: one point of 63, twelve with the share free, and the cost rule
+    table = json.loads(text("build_m70test.json"))
+    below = table["below"]
+
+    def passes(r: dict) -> bool:
+        return bool(r["top_ok"] and r["higgs"] and r["sure"] and r["brake"])
+
+    points = {k: v for k, v in table.items() if re.fullmatch(r"1e\+0[678] \d 1e\+\d\d", k)}
+    assert len(points) == 63
+    assert [k for k, v in points.items() if v and passes(v)] == ["1e+08 0 1e+16"]
+    wide = {k: v for k, v in below.items() if passes(v)}
+    assert len(wide) == 12 and all(k.startswith("1e+08") for k in wide)
+    groups = [n for v in wide.values() for n in v["brake"]]
+    assert (groups.count(2), groups.count(3), groups.count(4)) == (2, 9, 1)
+    assert abs(math.log(10) / (2 * math.pi) - 0.37) < 0.005
+    cost = {2: [], 3: []}  # type: dict[int, list[float]]
+    for k, v in (points | below).items():
+        n, mass = int(k.split()[1]), float(k.split()[2])
+        if v and k.startswith("1e+08") and n:
+            for group in v["brake"]:
+                if group in cost:
+                    cost[group].append(n * math.log10(5e17 / mass))
+    assert 5.5 < min(cost[3]) and max(cost[3]) < 16
+    assert 25 < min(cost[2]) and max(cost[2]) < 31
+
+    # R17691: a ten opens as (6) of matter with a scalar Higgs exactly when d.h = 1/2
+    for phase, matter, scalar in ((0.5, "6", "22"), (0.0, "22", "6")):
+        half = {"6": phase % 1, "22": (phase + 0.5) % 1}
+        assert half[matter] == 0.5 and half[scalar] == 0
+    # R17710 to R17712: the window by content and the test with the exact orders
+    ten = text("build_ten.txt")
+    gate = ten.split("## gate3")[1].split("## forces")[0]
+    rows = re.findall(r"^\d (\d+) \d \| \(6\) (\d+) \|.*5: (\S+)", gate, re.M)
+    assert len(rows) == 18
+    near = [n for n, _, off in rows if off != "none" and abs(float(off)) <= 1]
+    assert near == ["393"]
+    exact = ten.split("## forces19")[1].split("## look19")[0]
+    offs = [float(v) for v in re.findall(r"all on, \(6\) at 3, 3, 5, 5: (\+[\d.]+)", exact)]
+    assert min(offs) > 5 and "e 0.17: all on, (6) at 3, 3, 5, 5: +7.7" in exact

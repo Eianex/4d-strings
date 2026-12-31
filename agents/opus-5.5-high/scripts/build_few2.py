@@ -1,6 +1,6 @@
 # ruff: noqa: B023, E501, E731, E741
 """build-few2: how many weak-charged spares may sit at the size v of the scalars for the forces to meet; the gate on the stored contents; the best string with its symmetry vacuum.
-Commands: hand (written before the gate), gate, sym, vac, lines, pick (writes data/build_few2.json), look, table, orders (writes data/build_few2_orders.json), forces, proton, three.  Stored lists of build_deep.py in $NOSUSY13."""
+Commands: hand (written before the gate), gate, sym, vac, lines, pick (writes data/build_few2.json), look, table, orders (writes data/build_few2_orders.json), forces, proton, three.  Stored lists of build_deep.py in $NOSUSY13: they are not in the repository; make them (about 20 minutes) with build_deep.py blocks; tables B; net B 0 ... net B 16; dzero 1000; content 1500."""
 import collections
 import json
 import re

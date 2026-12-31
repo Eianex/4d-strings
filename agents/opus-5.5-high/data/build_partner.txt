@@ -1,0 +1,50 @@
+## couple
+only known particles below the string scale, 1/a3 = 49.1
+    proton 66.6  electron 2.0  Ti 64.042  Pt 63.851  Ti - Pt +0.1911 ; force between protons / gravity 4430 ; d ln Lambda 69.8, d ln alpha_em 2.13 ; d ln(m_p/m_e) / d ln alpha_em 30
+M56, 1/a3 = 19.5, partners follow the string scale
+    proton 27.1  electron 2.0  Ti 26.036  Pt 25.955  Ti - Pt +0.0809 ; force between protons / gravity 734 ; d ln Lambda 28.4, d ln alpha_em 0.85 ; d ln(m_p/m_e) / d ln alpha_em 29
+M56, 1/a3 = 25,   partners follow the string scale
+    proton 34.4  electron 2.0  Ti 33.079  Pt 32.977  Ti - Pt +0.1022 ; force between protons / gravity 1185 ; d ln Lambda 36.1, d ln alpha_em 1.09 ; d ln(m_p/m_e) / d ln alpha_em 30
+M56, 1/a3 = 19.5, partners and Higgs value follow SO(8)
+    proton 55.0  electron 42.8  Ti 54.394  Pt 54.353  Ti - Pt +0.0413 ; force between protons / gravity 3020 ; d ln Lambda 55.7, d ln alpha_em 1.38 ; d ln(m_p/m_e) / d ln alpha_em 9
+M64, 1/a3 = 24,   partners follow the string scale
+    proton 33.1  electron 2.0  Ti 31.798  Pt 31.700  Ti - Pt +0.0984 ; force between protons / gravity 1095 ; d ln Lambda 34.7, d ln alpha_em 1.05 ; d ln(m_p/m_e) / d ln alpha_em 30
+M56, 1/a3 = 19.5, three values in the electron mass
+    proton 27.9  electron 5.0  Ti 26.896  Pt 26.822  Ti - Pt +0.0743 ; force between protons / gravity 777 ; d ln Lambda 29.1, d ln alpha_em 0.88 ; d ln(m_p/m_e) / d ln alpha_em 26
+charges Ti - Pt (light quark mass, down - up, electron, electric): [-2.66453096e-03 -2.03123001e-04  3.28581325e-05 -1.99185222e-03]
+## data
+MICROSCOPE: |eta| < 7.0e-15 (centre plus two errors); Cassini: |gamma - 1| < 6.7e-05
+only known particles below the string scale, 1/a3 = 49.1
+    massless: eta +2.99e-03 = 4e+11 times the limit; gamma - 1 = -1.9995 = 3e+04 times; light bends 4431 times less than Einstein says for the same Newton constant; strength 4430: range < 9.6 um, mass > 20.5 meV
+M56, 1/a3 = 19.5, partners follow the string scale
+    massless: eta +3.11e-03 = 4e+11 times the limit; gamma - 1 = -1.9973 = 3e+04 times; light bends 735 times less than Einstein says for the same Newton constant; strength 734: range < 11.9 um, mass > 16.6 meV
+M56, 1/a3 = 25,   partners follow the string scale
+    massless: eta +3.10e-03 = 4e+11 times the limit; gamma - 1 = -1.9983 = 3e+04 times; light bends 1186 times less than Einstein says for the same Newton constant; strength 1185: range < 11.2 um, mass > 17.6 meV
+M56, 1/a3 = 19.5, partners and Higgs value follow SO(8)
+    massless: eta +7.59e-04 = 1e+11 times the limit; gamma - 1 = -1.9993 = 3e+04 times; light bends 3021 times less than Einstein says for the same Newton constant; strength 3020: range < 10.0 um, mass > 19.7 meV
+M64, 1/a3 = 24,   partners follow the string scale
+    massless: eta +3.10e-03 = 4e+11 times the limit; gamma - 1 = -1.9982 = 3e+04 times; light bends 1096 times less than Einstein says for the same Newton constant; strength 1095: range < 11.3 um, mass > 17.4 meV
+M56, 1/a3 = 19.5, three values in the electron mass
+    massless: eta +2.76e-03 = 4e+11 times the limit; gamma - 1 = -1.9974 = 3e+04 times; light bends 778 times less than Einstein says for the same Newton constant; strength 777: range < 11.8 um, mass > 16.7 meV
+strength 1, control with the paper (38.6 um, 5.1 meV): 38.6 um, 5.1 meV
+## hold
+V = a g^p + b g^q at rest: V'' / V = -p*q
+three loop orders at rest with V = 0: {c2: 2*c1/g**2, c3: c1/g**4} ; V'' = 8*c1*g**4
+massless pole minus graviton minus forces: m**2*n**2/2  = alpha alpha' m^2 m'^2 / 2, so alpha alpha' = 1
+M50 (R11109): V = +0.1158 M_s^4, M_s = 6.2e+17 GeV; sqrt(V'' / 2) / M_P = 1.5e+17 GeV (a slope, not a mass); slope d ln V / d(canonical field / M_P) = 2.83
+three equal orders ask c2 g^2 / c1 = -2; a usual loop factor g^2/16 pi^2 is 1.6e-03, so c2 has to be 1234 times its usual size
+## m64
+string SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; fields on 21 ; |S| / M_P from 0.0315 to 0.13 ; D error 7.216449660063518e-16
+neutral fields 187 ; with a first-order mass at most 90 ; eaten 44 ; light at least 53 ; of them free sizes of the fields on 3
+exponents of the colour thresholds over the fields on (last draw): [1.0, 0.0, 0.0, 0.0, 0.0, 3.32, 2.0, 2.0, 0.76, 0.0, 0.0, 0.0, 0.0, 1.58, 0.66, -2.0, -2.0, 2.0, 0.0, 0.68, 0.0]
+force of the three free sizes between protons / gravity, ten draws: [65.0, 67.0, 79.0, 79.0, 80.0, 81.0, 82.0, 87.0, 88.0, 93.0]
+pull on a light mass with one value, M_P / |S|: from 7.7 to 31.7 before projecting; largest after projecting 24.7
+## hidden agents/opus-5.5-high/data/build_partner_m64.json
+hidden SU(4) number 0 : index of its matter 18.0 ; b = 12 - index
+    Higgs kept light U(plane 0)/1 : no point of this form; The problem is infeasible. (HiGHS Status 8: model_status is 
+    Higgs kept light U(plane 2)/1 : no point of this form; The problem is infeasible. (HiGHS Status 8: model_status is 
+    Higgs kept light U(plane 1)/1 : no point of this form; The problem is infeasible. (HiGHS Status 8: model_status is 
+hidden SU(4) number 1 : index of its matter 18.0 ; b = 12 - index
+    Higgs kept light U(plane 0)/1 : point with 17 fields on, D error 3e-15, our forces and this SU(4) left; index of the matter still light at first order 9.0 , b = 3.0 ; wishes 19 of 34, bound 19.3
+    Higgs kept light U(plane 2)/1 : point with 18 fields on, D error 1e-13, our forces and this SU(4) left; index of the matter still light at first order 11.0 , b = 1.0 ; wishes 16 of 34, bound 19.1
+    Higgs kept light U(plane 1)/1 : point with 17 fields on, D error 2e-16, our forces and this SU(4) left; index of the matter still light at first order 9.0 , b = 3.0 ; wishes 20 of 34, bound 20.0

@@ -1,0 +1,230 @@
+== parity
+d norm 0.0 ; roots left 240 ; odd (fermions): [] ; even (scalars): ['H', 'L', 'L', 'Q', 'd', 'd', 'd*', 'e', 'n', 'n', 'u']
+d norm 1.0 ; roots left 112 ; odd (fermions): ['L', 'Q', 'd', 'e', 'n', 'u'] ; even (scalars): ['H', 'L', 'd', 'd*', 'n']
+d norm 0.5 ; roots left 128 ; odd (fermions): ['H', 'L', 'L', 'Q'] ; even (scalars): ['d', 'd', 'd*', 'e', 'n', 'n', 'u']
+d norm 0.5 ; roots left 128 ; odd (fermions): ['H', 'L', 'd', 'e', 'n', 'u'] ; even (scalars): ['L', 'Q', 'd', 'd*', 'n']
+d norm 0.5 ; roots left 128 ; odd (fermions): ['H', 'L', 'd', 'e', 'n', 'u'] ; even (scalars): ['L', 'Q', 'd', 'd*', 'n']
+d norm 1.0 ; roots left 112 ; odd (fermions): ['H', 'Q', 'd', 'd', 'n', 'n'] ; even (scalars): ['L', 'L', 'd*', 'e', 'u']
+d norm 1.0 ; roots left 112 ; odd (fermions): ['L', 'Q', 'd', 'e', 'n', 'u'] ; even (scalars): ['H', 'L', 'd', 'd*', 'n']
+d norm 0.5 ; roots left 128 ; odd (fermions): ['L', 'L', 'd', 'd', 'n', 'n'] ; even (scalars): ['H', 'Q', 'd*', 'e', 'u']
+== m50
+M50 at the E6 point: Weyl fermions 896 {('U', 0): 252, ('G', 0): 88, ('t', 0): 108, ('U', 1): 252, ('G', 1): 88, ('t', 1): 108} ; complex scalars {'U': 315, 't': 135}
+M50 at the E6 point: Weyl fermions 896 {('U', 0): 252, ('G', 0): 88, ('t', 0): 108, ('U', 1): 252, ('G', 1): 88, ('t', 1): 108} ; complex scalars {'U': 315, 't': 135}
+== right
+sector 1 class V ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', 'vector', '0', '0'): 2, ('0', 'scalar', '2', '0'): 1, ('0', 'scalar', '2', '2'): 1, ('0', 'scalar', '2', '1'): 1, ('0', 'scalar', '1', '2'): 1, ('0', 'scalar', '1', '1'): 1, ('0', 'scalar', '1', '0'): 1}
+sector 1 class S ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '0', '0'): 1, ('0', '-', '2', '0'): 1, ('0', '-', '2', '2'): 1, ('0', '-', '2', '1'): 1, ('0', '+', '1', '2'): 1, ('0', '+', '1', '1'): 1, ('0', '+', '1', '0'): 1, ('0', '+', '0', '0'): 1}
+sector 1 class O ; (energy, helicity, phase of t, phase of w, in thirds): number {('-1/2', 'scalar', '0', '0'): 1}
+sector 1 class C ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '1', '2'): 1, ('0', '-', '1', '1'): 1, ('0', '-', '1', '0'): 1, ('0', '-', '0', '0'): 1, ('0', '+', '0', '0'): 1, ('0', '+', '2', '0'): 1, ('0', '+', '2', '2'): 1, ('0', '+', '2', '1'): 1}
+sector t class V ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', 'scalar', '2', '1'): 1}
+sector t class S ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '+', '2', '1'): 1}
+sector t class O ; (energy, helicity, phase of t, phase of w, in thirds): number {}
+sector t class C ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '2', '1'): 1}
+sector w class V ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', 'scalar', '1', '1/3'): 1, ('0', 'scalar', '0', '1/3'): 1}
+sector w class S ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '1', '1/3'): 1, ('0', '+', '0', '1/3'): 1}
+sector w class O ; (energy, helicity, phase of t, phase of w, in thirds): number {('-1/6', 'scalar', '2', '4/3'): 1}
+sector w class C ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '0', '1/3'): 1, ('0', '+', '1', '1/3'): 1}
+sector wt class V ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', 'scalar', '2', '4/3'): 1, ('0', 'scalar', '1', '7/3'): 1}
+sector wt class S ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '2', '4/3'): 1, ('0', '+', '1', '7/3'): 1}
+sector wt class O ; (energy, helicity, phase of t, phase of w, in thirds): number {('-1/6', 'scalar', '0', '4/3'): 1}
+sector wt class C ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '1', '7/3'): 1, ('0', '+', '2', '4/3'): 1}
+sector wtt class V ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', 'scalar', '0', '1/3'): 1, ('0', 'scalar', '2', '7/3'): 1}
+sector wtt class S ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '0', '1/3'): 1, ('0', '+', '2', '7/3'): 1}
+sector wtt class O ; (energy, helicity, phase of t, phase of w, in thirds): number {('-1/6', 'scalar', '1', '7/3'): 1}
+sector wtt class C ; (energy, helicity, phase of t, phase of w, in thirds): number {('0', '-', '2', '7/3'): 1, ('0', '+', '0', '1/3'): 1}
+== survey, 27 strings with one copy
+SU(3) x SU(3) x SU(3) | SU(6) | - ; choices per block [1, 28, 64] ; d 903 ; worst cubic sum 7e-14 ; s 25
+   0 spectra 77 {('three', 'whole', 'tachyon'): 10, ('one up mass for each plane Higgs', True): 77, ('three', 'whole', 'no tachyon'): 4, ('other', 'whole', 'tachyon'): 26, ('complete', 'whole', 'tachyon'): 9, ('other', 'whole', 'no tachyon'): 4, ('other', 'loose', 'tachyon'): 18, ('three', 'loose', 'tachyon'): 6}
+   1 spectra 270 {('other', 'whole', 'tachyon'): 69, ('one up mass for each plane Higgs', True): 270, ('three', 'whole', 'no tachyon'): 5, ('three', 'whole', 'tachyon'): 43, ('other', 'loose', 'tachyon'): 127, ('other', 'loose', 'no tachyon'): 8, ('complete', 'whole', 'tachyon'): 15, ('other', 'whole', 'no tachyon'): 2, ('complete', 'whole', 'no tachyon'): 1}
+   2 spectra 89 {('three', 'whole', 'tachyon'): 11, ('one up mass for each plane Higgs', True): 89, ('three', 'whole', 'no tachyon'): 4, ('other', 'whole', 'tachyon'): 25, ('complete', 'whole', 'tachyon'): 5, ('other', 'loose', 'tachyon'): 38, ('other', 'loose', 'no tachyon'): 4, ('three', 'loose', 'tachyon'): 2}
+   3 spectra 276 {('other', 'loose', 'tachyon'): 130, ('one up mass for each plane Higgs', True): 276, ('three', 'whole', 'no tachyon'): 5, ('other', 'whole', 'tachyon'): 69, ('three', 'whole', 'tachyon'): 43, ('complete', 'whole', 'tachyon'): 15, ('other', 'loose', 'no tachyon'): 8, ('other', 'whole', 'no tachyon'): 2, ('complete', 'whole', 'no tachyon'): 1, ('three', 'loose', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(2) x SU(2) x SU(5) | SU(2) x SU(2) x SU(2) ; choices per block [1, 27, 27] ; d 364 ; worst cubic sum 9e-14 ; s 35
+   4 spectra 243 {('three', 'whole', 'tachyon'): 24, ('one up mass for each plane Higgs', True): 243, ('other', 'whole', 'tachyon'): 87, ('complete', 'whole', 'tachyon'): 28, ('other', 'loose', 'tachyon'): 99, ('three', 'loose', 'tachyon'): 5}
+   5 spectra 243 {('other', 'whole', 'tachyon'): 58, ('one up mass for each plane Higgs', True): 243, ('other', 'loose', 'tachyon'): 162, ('complete', 'whole', 'tachyon'): 8, ('three', 'whole', 'tachyon'): 13, ('three', 'loose', 'tachyon'): 2}
+   6 spectra 239 {('other', 'whole', 'tachyon'): 85, ('one up mass for each plane Higgs', True): 239, ('three', 'whole', 'tachyon'): 20, ('complete', 'whole', 'tachyon'): 18, ('other', 'loose', 'tachyon'): 115, ('three', 'loose', 'tachyon'): 1}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(2) x SU(2) x SU(2) ; choices per block [1, 25, 27] ; d 336 ; worst cubic sum 7e-14 ; s 10
+   7 spectra 215 {('other', 'whole', 'tachyon'): 65, ('one up mass for each plane Higgs', True): 215, ('three', 'whole', 'tachyon'): 18, ('other', 'loose', 'tachyon'): 117, ('three', 'loose', 'tachyon'): 3, ('complete', 'whole', 'tachyon'): 12}
+   8 spectra 223 {('three', 'whole', 'tachyon'): 17, ('one up mass for each plane Higgs', True): 223, ('other', 'whole', 'tachyon'): 85, ('complete', 'whole', 'tachyon'): 15, ('other', 'loose', 'tachyon'): 105, ('three', 'loose', 'tachyon'): 1}
+   9 spectra 266 {('three', 'whole', 'tachyon'): 38, ('one up mass for each plane Higgs', True): 266, ('other', 'whole', 'tachyon'): 111, ('other', 'loose', 'tachyon'): 90, ('complete', 'whole', 'tachyon'): 24, ('three', 'loose', 'tachyon'): 3}
+   10 spectra 215 {('three', 'whole', 'tachyon'): 24, ('one up mass for each plane Higgs', True): 215, ('other', 'whole', 'tachyon'): 82, ('other', 'loose', 'tachyon'): 93, ('complete', 'whole', 'tachyon'): 14, ('three', 'loose', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(2) x SU(2) x SU(5) | SU(3) ; choices per block [1, 27, 32] ; d 431 ; worst cubic sum 7e-14 ; s 23
+   11 spectra 269 {('other', 'whole', 'tachyon'): 98, ('one up mass for each plane Higgs', True): 269, ('three', 'whole', 'tachyon'): 48, ('complete', 'whole', 'tachyon'): 23, ('other', 'loose', 'tachyon'): 99, ('three', 'loose', 'tachyon'): 1}
+   12 spectra 268 {('three', 'whole', 'tachyon'): 53, ('one up mass for each plane Higgs', True): 268, ('other', 'whole', 'tachyon'): 72, ('other', 'loose', 'tachyon'): 117, ('complete', 'whole', 'tachyon'): 24, ('three', 'loose', 'tachyon'): 2}
+   13 spectra 403 {('three', 'whole', 'tachyon'): 47, ('one up mass for each plane Higgs', True): 403, ('other', 'whole', 'tachyon'): 114, ('other', 'loose', 'tachyon'): 199, ('complete', 'whole', 'tachyon'): 38, ('three', 'loose', 'tachyon'): 5}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(4) ; choices per block [1, 32, 20] ; d 319 ; worst cubic sum 7e-14 ; s 32
+   14 spectra 220 {('three', 'whole', 'tachyon'): 22, ('one up mass for each plane Higgs', True): 220, ('other', 'whole', 'tachyon'): 40, ('complete', 'whole', 'tachyon'): 14, ('other', 'loose', 'tachyon'): 137, ('three', 'loose', 'tachyon'): 7}
+   15 spectra 263 {('three', 'loose', 'tachyon'): 5, ('one up mass for each plane Higgs', True): 263, ('three', 'whole', 'tachyon'): 32, ('complete', 'whole', 'tachyon'): 17, ('other', 'loose', 'tachyon'): 129, ('other', 'whole', 'tachyon'): 80}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(6) | SU(3) x SU(3) ; choices per block [1, 14, 16] ; d 111 ; worst cubic sum 8e-14 ; s 35
+   16 spectra 111 {('other', 'whole', 'tachyon'): 40, ('one up mass for each plane Higgs', True): 111, ('three', 'whole', 'tachyon'): 8, ('complete', 'whole', 'tachyon'): 15, ('other', 'loose', 'tachyon'): 44, ('three', 'loose', 'tachyon'): 4}
+   17 spectra 111 {('other', 'loose', 'tachyon'): 56, ('one up mass for each plane Higgs', True): 111, ('other', 'whole', 'tachyon'): 42, ('three', 'whole', 'tachyon'): 9, ('complete', 'whole', 'tachyon'): 4}
+SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; choices per block [1, 28, 8] ; d 111 ; worst cubic sum 9e-14 ; s 39
+   18 spectra 83 {('other', 'whole', 'tachyon'): 32, ('one up mass for each plane Higgs', True): 83, ('other', 'loose', 'tachyon'): 42, ('three', 'whole', 'tachyon'): 6, ('complete', 'whole', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SO(10) x SU(2) | SU(2) x SU(2) x SU(2) ; choices per block [1, 18, 27] ; d 243 ; worst cubic sum 7e-14 ; s 47
+   19 spectra 162 {('other', 'whole', 'tachyon'): 86, ('one up mass for each plane Higgs', True): 162, ('three', 'whole', 'tachyon'): 35, ('complete', 'whole', 'tachyon'): 9, ('other', 'whole', 'no tachyon'): 4, ('other', 'loose', 'tachyon'): 28}
+   20 spectra 161 {('complete', 'whole', 'tachyon'): 13, ('one up mass for each plane Higgs', True): 161, ('three', 'whole', 'tachyon'): 16, ('other', 'whole', 'tachyon'): 30, ('other', 'loose', 'tachyon'): 96, ('other', 'whole', 'no tachyon'): 2, ('other', 'loose', 'no tachyon'): 1, ('three', 'loose', 'no tachyon'): 1, ('three', 'loose', 'tachyon'): 2}
+   21 spectra 241 {('other', 'loose', 'tachyon'): 122, ('one up mass for each plane Higgs', True): 241, ('other', 'whole', 'tachyon'): 53, ('three', 'whole', 'tachyon'): 27, ('complete', 'whole', 'tachyon'): 30, ('other', 'loose', 'no tachyon'): 1, ('other', 'whole', 'no tachyon'): 4, ('three', 'loose', 'no tachyon'): 1, ('three', 'loose', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(6) | SU(4) ; choices per block [1, 14, 20] ; d 139 ; worst cubic sum 9e-14 ; s 51
+   22 spectra 97 {('other', 'whole', 'tachyon'): 46, ('one up mass for each plane Higgs', True): 97, ('three', 'whole', 'tachyon'): 9, ('complete', 'whole', 'tachyon'): 6, ('other', 'loose', 'tachyon'): 33, ('three', 'loose', 'tachyon'): 1, ('other', 'whole', 'no tachyon'): 1, ('other', 'loose', 'no tachyon'): 1}
+   23 spectra 125 {('other', 'loose', 'tachyon'): 63, ('one up mass for each plane Higgs', True): 125, ('other', 'whole', 'tachyon'): 44, ('three', 'whole', 'tachyon'): 9, ('complete', 'whole', 'tachyon'): 7, ('other', 'whole', 'no tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(7) | SU(2) x SU(2) x SU(2) ; choices per block [1, 16, 27] ; d 215 ; worst cubic sum 6e-14 ; s 58
+   24 spectra 143 {('other', 'whole', 'tachyon'): 47, ('one up mass for each plane Higgs', True): 143, ('complete', 'whole', 'tachyon'): 11, ('three', 'whole', 'tachyon'): 13, ('other', 'loose', 'tachyon'): 72}
+   25 spectra 174 {('three', 'whole', 'tachyon'): 32, ('one up mass for each plane Higgs', True): 174, ('other', 'whole', 'tachyon'): 57, ('other', 'loose', 'tachyon'): 63, ('complete', 'whole', 'tachyon'): 22}
+SU(3) x SU(3) x SU(3) | SU(2) x SU(2) x SU(5) | SO(8) ; choices per block [1, 27, 11] ; d 146 ; worst cubic sum 7e-14 ; s 62
+   26 spectra 106 {('three', 'whole', 'tachyon'): 15, ('one up mass for each plane Higgs', True): 106, ('other', 'whole', 'tachyon'): 39, ('complete', 'whole', 'tachyon'): 13, ('other', 'whole', 'no tachyon'): 1, ('other', 'loose', 'tachyon'): 37, ('three', 'loose', 'tachyon'): 1}
+== survey, 25 strings with two copies
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 8e-14 ; s 5
+   0 spectra 175 {('other', 'whole', 'tachyon'): 53, ('one up mass for each plane Higgs', True): 175, ('three', 'whole', 'tachyon'): 10, ('complete', 'whole', 'tachyon'): 22, ('three', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('complete', 'loose', 'tachyon'): 2, ('none', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 8e-14 ; s 9
+   1 spectra 175 {('three', 'whole', 'tachyon'): 9, ('one up mass for each plane Higgs', True): 175, ('other', 'whole', 'tachyon'): 54, ('complete', 'whole', 'tachyon'): 21, ('none', 'whole', 'tachyon'): 3, ('three', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('complete', 'loose', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 9e-14 ; s 13
+   2 spectra 175 {('other', 'whole', 'tachyon'): 53, ('one up mass for each plane Higgs', True): 175, ('three', 'whole', 'tachyon'): 10, ('complete', 'whole', 'tachyon'): 22, ('three', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('complete', 'loose', 'tachyon'): 2, ('none', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 7e-14 ; s 18
+   3 spectra 175 {('three', 'whole', 'tachyon'): 9, ('one up mass for each plane Higgs', True): 175, ('other', 'whole', 'tachyon'): 54, ('complete', 'whole', 'tachyon'): 21, ('none', 'whole', 'tachyon'): 3, ('three', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('complete', 'loose', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 9e-14 ; s 22
+   4 spectra 175 {('three', 'whole', 'tachyon'): 10, ('one up mass for each plane Higgs', True): 175, ('other', 'whole', 'tachyon'): 53, ('complete', 'whole', 'tachyon'): 22, ('complete', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('three', 'loose', 'tachyon'): 2, ('none', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 8e-14 ; s 26
+   5 spectra 175 {('other', 'whole', 'tachyon'): 54, ('one up mass for each plane Higgs', True): 175, ('three', 'whole', 'tachyon'): 9, ('complete', 'whole', 'tachyon'): 21, ('none', 'whole', 'tachyon'): 3, ('complete', 'loose', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 84, ('three', 'loose', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 8e-14 ; s 31
+   6 spectra 183 {('other', 'whole', 'tachyon'): 58, ('one up mass for each plane Higgs', True): 183, ('complete', 'whole', 'tachyon'): 20, ('three', 'whole', 'tachyon'): 6, ('none', 'whole', 'tachyon'): 7, ('other', 'loose', 'tachyon'): 92}
+SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 9e-14 ; s 36
+   7 spectra 183 {('other', 'whole', 'tachyon'): 58, ('one up mass for each plane Higgs', True): 183, ('complete', 'whole', 'tachyon'): 20, ('three', 'whole', 'tachyon'): 6, ('none', 'whole', 'tachyon'): 7, ('other', 'loose', 'tachyon'): 92}
+SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; choices per block [1, 24, 16] ; d 191 ; worst cubic sum 8e-14 ; s 41
+   8 spectra 183 {('three', 'whole', 'tachyon'): 6, ('one up mass for each plane Higgs', True): 183, ('other', 'whole', 'tachyon'): 58, ('complete', 'whole', 'tachyon'): 20, ('none', 'whole', 'tachyon'): 7, ('other', 'loose', 'tachyon'): 92}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 9e-14 ; s 3
+   9 spectra 39 {('three', 'whole', 'tachyon'): 2, ('one up mass for each plane Higgs', True): 39, ('complete', 'whole', 'no tachyon'): 1, ('other', 'whole', 'tachyon'): 16, ('complete', 'whole', 'tachyon'): 3, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 1, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 9e-14 ; s 6
+   10 spectra 39 {('three', 'whole', 'tachyon'): 3, ('one up mass for each plane Higgs', True): 39, ('other', 'whole', 'tachyon'): 13, ('complete', 'whole', 'no tachyon'): 1, ('complete', 'whole', 'tachyon'): 4, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 1e-13 ; s 9
+   11 spectra 39 {('three', 'whole', 'tachyon'): 3, ('one up mass for each plane Higgs', True): 39, ('complete', 'whole', 'no tachyon'): 1, ('other', 'whole', 'tachyon'): 13, ('complete', 'whole', 'tachyon'): 4, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 7e-14 ; s 11
+   12 spectra 39 {('three', 'whole', 'tachyon'): 2, ('one up mass for each plane Higgs', True): 39, ('other', 'whole', 'tachyon'): 16, ('complete', 'whole', 'no tachyon'): 1, ('complete', 'whole', 'tachyon'): 3, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 1, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 7e-14 ; s 14
+   13 spectra 39 {('three', 'whole', 'tachyon'): 3, ('one up mass for each plane Higgs', True): 39, ('other', 'whole', 'tachyon'): 13, ('complete', 'whole', 'no tachyon'): 1, ('complete', 'whole', 'tachyon'): 4, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; choices per block [1, 8, 32] ; d 127 ; worst cubic sum 8e-14 ; s 17
+   14 spectra 39 {('three', 'whole', 'tachyon'): 2, ('one up mass for each plane Higgs', True): 39, ('other', 'whole', 'tachyon'): 16, ('complete', 'whole', 'no tachyon'): 1, ('complete', 'whole', 'tachyon'): 3, ('other', 'whole', 'no tachyon'): 1, ('none', 'whole', 'tachyon'): 1, ('other', 'loose', 'tachyon'): 15}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; choices per block [1, 16, 16] ; d 127 ; worst cubic sum 8e-14 ; s 20
+   15 spectra 47 {('complete', 'whole', 'tachyon'): 6, ('one up mass for each plane Higgs', True): 47, ('none', 'whole', 'no tachyon'): 1, ('other', 'whole', 'tachyon'): 11, ('complete', 'whole', 'no tachyon'): 1, ('three', 'whole', 'tachyon'): 4, ('none', 'whole', 'tachyon'): 1, ('other', 'loose', 'tachyon'): 22, ('three', 'loose', 'tachyon'): 1}
+SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; choices per block [1, 16, 16] ; d 127 ; worst cubic sum 8e-14 ; s 23
+   16 spectra 47 {('complete', 'whole', 'tachyon'): 5, ('one up mass for each plane Higgs', True): 47, ('none', 'whole', 'no tachyon'): 1, ('other', 'whole', 'tachyon'): 15, ('complete', 'whole', 'no tachyon'): 1, ('three', 'whole', 'tachyon'): 2, ('other', 'loose', 'tachyon'): 20, ('three', 'loose', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 8e-14 ; s 25
+   17 spectra 99 {('other', 'whole', 'tachyon'): 24, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 44, ('complete', 'whole', 'no tachyon'): 2, ('other', 'loose', 'no tachyon'): 1, ('complete', 'loose', 'tachyon'): 3, ('complete', 'whole', 'tachyon'): 21, ('three', 'loose', 'tachyon'): 1, ('three', 'whole', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 9e-14 ; s 28
+   18 spectra 99 {('other', 'whole', 'tachyon'): 39, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 49, ('complete', 'whole', 'tachyon'): 9, ('three', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 9e-14 ; s 30
+   19 spectra 99 {('other', 'whole', 'tachyon'): 24, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 44, ('complete', 'whole', 'no tachyon'): 2, ('other', 'loose', 'no tachyon'): 1, ('complete', 'loose', 'tachyon'): 3, ('complete', 'whole', 'tachyon'): 21, ('three', 'loose', 'tachyon'): 1, ('three', 'whole', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 9e-14 ; s 33
+   20 spectra 99 {('other', 'whole', 'tachyon'): 39, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 49, ('complete', 'whole', 'tachyon'): 9, ('three', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 1e-13 ; s 35
+   21 spectra 99 {('other', 'whole', 'tachyon'): 39, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 49, ('complete', 'whole', 'tachyon'): 9, ('three', 'whole', 'tachyon'): 2}
+SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; choices per block [1, 25, 8] ; d 99 ; worst cubic sum 8e-14 ; s 37
+   22 spectra 99 {('other', 'whole', 'tachyon'): 24, ('one up mass for each plane Higgs', True): 99, ('other', 'loose', 'tachyon'): 44, ('complete', 'whole', 'no tachyon'): 2, ('other', 'loose', 'no tachyon'): 1, ('complete', 'loose', 'tachyon'): 3, ('complete', 'whole', 'tachyon'): 21, ('three', 'loose', 'tachyon'): 1, ('three', 'whole', 'tachyon'): 3}
+SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; choices per block [1, 28, 4] ; d 55 ; worst cubic sum 7e-14 ; s 39
+   23 spectra 27 {('three', 'whole', 'tachyon'): 2, ('one up mass for each plane Higgs', True): 27, ('other', 'loose', 'tachyon'): 11, ('complete', 'whole', 'tachyon'): 8, ('complete', 'whole', 'no tachyon'): 2, ('three', 'loose', 'tachyon'): 2, ('complete', 'loose', 'tachyon'): 1, ('other', 'whole', 'tachyon'): 1}
+SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; choices per block [1, 28, 4] ; d 55 ; worst cubic sum 7e-14 ; s 41
+   24 spectra 27 {('three', 'whole', 'tachyon'): 2, ('one up mass for each plane Higgs', True): 27, ('other', 'loose', 'tachyon'): 11, ('complete', 'whole', 'tachyon'): 8, ('three', 'loose', 'tachyon'): 2, ('complete', 'whole', 'no tachyon'): 2, ('complete', 'loose', 'tachyon'): 1, ('other', 'whole', 'tachyon'): 1}
+== best
+0 string 0 norms [1.0, 0.0, 1.0] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (5, 10, 114) 
+    fermions {'e*': 28, 'n': 209, 'e': 31, 'L': 18, 'H': 15, 'u': 3, 'd': 16, 'd*': 13, 'Q': 3} 
+    of them from s = 1 {'e*': 18, 'n': 132, 'e': 24, 'L': 11, 'H': 5, 'd': 7, 'd*': 7} 
+    scalars {'e*': 18, 'n': 138, 'e': 24, 'L': 9, 'H': 3, 'd': 6, 'd*': 6} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 448 complex scalars 240 vectors 62
+1 string 1 norms [1.0, 0.0, 1.0] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (4, 8, 76) 
+    fermions {'e*': 45, 'n': 175, 'e': 48, 'L': 18, 'H': 15, 'u': 6, 'd': 13, 'd*': 10, 'u*': 3, 'Q': 3} 
+    of them from s = 1 {'e*': 23, 'n': 126, 'e': 25, 'L': 9, 'H': 7, 'u': 1, 'd': 6, 'd*': 6, 'u*': 1} 
+    scalars {'e*': 48, 'n': 82, 'e': 50, 'L': 7, 'H': 5, 'u': 1, 'd': 5, 'd*': 5, 'u*': 1} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 448 complex scalars 240 vectors 62
+2 string 2 norms [1.0, 0.0, 1.0] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (6, 10, 90) 
+    fermions {'e*': 25, 'n': 215, 'e': 28, 'L': 18, 'H': 15, 'u': 12, 'd': 7, 'd*': 4, 'u*': 9, 'Q': 3} 
+    of them from s = 1 {'e*': 15, 'n': 150, 'e': 9, 'L': 5, 'H': 11, 'u': 3, 'd': 4, 'd*': 4, 'u*': 3} 
+    scalars {'e*': 36, 'n': 114, 'e': 30, 'L': 3, 'H': 9, 'u': 3, 'd': 3, 'd*': 3, 'u*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 448 complex scalars 240 vectors 62
+3 string 3 norms [1.0, 0.0, 1.0] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (4, 8, 132) 
+    fermions {'e*': 39, 'n': 187, 'e': 42, (0, 0, 1, -9): 1, 'L': 17, 'H': 14, (0, 0, 1, 9): 1, 'u': 7, 'd': 11, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 8, 'u*': 4, 'Q': 3} 
+    of them from s = 1 {'e*': 25, 'n': 122, 'e': 27, (0, 0, 1, -9): 1, 'L': 8, 'H': 6, (0, 0, 1, 9): 1, 'u': 2, 'd': 4, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 4, 'u*': 2} 
+    scalars {'e*': 20, 'n': 138, 'e': 22, 'L': 7, 'H': 5, 'u': 1, 'd': 5, 'd*': 5, 'u*': 1} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 448 complex scalars 240 vectors 62
+4 string 0 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (5, 10, 74) 
+    fermions {'e*': 40, 'n': 251, 'e': 43, 'L': 18, 'H': 15, 'u': 3, 'd': 16, 'd*': 13, 'Q': 3} 
+    of them from s = 1 {'e*': 18, 'n': 126, 'e': 24, 'L': 11, 'H': 5, 'd': 7, 'd*': 7} 
+    scalars {'e*': 6, 'n': 90, 'e': 12, 'L': 9, 'H': 3, 'd': 6, 'd*': 6} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 514 complex scalars 168 vectors 62
+5 string 2 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (6, 10, 50) 
+    fermions {'e*': 37, 'n': 257, 'e': 40, 'L': 18, 'H': 15, 'u': 12, 'd': 7, 'd*': 4, 'u*': 9, 'Q': 3} 
+    of them from s = 1 {'e*': 15, 'n': 144, 'e': 9, 'L': 5, 'H': 11, 'u': 3, 'd': 4, 'd*': 4, 'u*': 3} 
+    scalars {'e*': 24, 'n': 66, 'e': 18, 'L': 3, 'H': 9, 'u': 3, 'd': 3, 'd*': 3, 'u*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 514 complex scalars 168 vectors 62
+6 string 1 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(5) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 15, 12] ; D = 0 (rank, roots left, fields on) (4, 8, 63) 
+    fermions {'e*': 57, 'n': 173, 'e': 60, 'L': 15, 'H': 12, 'u': 6, 'd': 14, 'd*': 11, 'u*': 3, 'Q': 3} 
+    of them from s = 1 {'e*': 18, 'n': 97, 'e': 21, 'L': 5, 'H': 5, 'u': 3, 'd': 8, 'd*': 5} 
+    scalars {'e*': 31, 'n': 65, 'e': 34, 'L': 6, 'H': 6, 'u': 3, 'd': 6, 'd*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 464 complex scalars 190 vectors 52
+7 string 1 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (5, 8, 82) 
+    fermions {'e*': 70, 'n': 191, 'e': 73, (0, 0, 1, -9): 1, 'L': 17, 'H': 14, (0, 0, 1, 9): 1, 'u': 6, 'd': 12, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 9, 'u*': 3, 'Q': 3} 
+    of them from s = 1 {'e*': 12, 'n': 144, 'e': 12, (0, 0, 1, -9): 1, 'L': 7, 'H': 7, (0, 0, 1, 9): 1, 'd': 6, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 6} 
+    scalars {'e*': 12, 'n': 84, 'e': 12, 'L': 6, 'H': 6, 'd': 6, 'd*': 6} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 514 complex scalars 168 vectors 62
+8 string 3 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(6) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 12, 12] ; D = 0 (rank, roots left, fields on) (5, 8, 82) 
+    fermions {'e*': 34, 'n': 263, 'e': 37, (0, 0, 1, -9): 1, 'L': 17, 'H': 14, (0, 0, 1, 9): 1, 'u': 6, 'd': 12, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 9, 'u*': 3, 'Q': 3} 
+    of them from s = 1 {'e*': 12, 'n': 144, 'e': 12, (0, 0, 1, -9): 1, 'L': 7, 'H': 7, (0, 0, 1, 9): 1, 'd': 6, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 6} 
+    scalars {'e*': 12, 'n': 84, 'e': 12, 'L': 6, 'H': 6, 'd': 6, 'd*': 6} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 514 complex scalars 168 vectors 62
+9 string 3 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(5) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 15, 12] ; D = 0 (rank, roots left, fields on) (4, 8, 95) 
+    fermions {'e*': 39, 'n': 209, 'e': 42, (0, 0, 1, -9): 1, 'L': 14, 'H': 11, (0, 0, 1, 9): 1, 'u': 7, 'd': 12, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 9, 'u*': 4, 'Q': 3} 
+    of them from s = 1 {'e*': 20, 'n': 93, 'e': 23, (0, 0, 1, -9): 1, 'L': 4, 'H': 4, (0, 0, 1, 9): 1, 'u': 4, 'd': 6, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 3, 'u*': 1} 
+    scalars {'e*': 15, 'n': 97, 'e': 18, 'L': 6, 'H': 6, 'u': 3, 'd': 6, 'd*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 464 complex scalars 190 vectors 52
+10 string 0 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 8, 8] ; D = 0 (rank, roots left, fields on) (5, 10, 102) 
+    fermions {'e*': 41, 'n': 219, 'e': 44, 'L': 16, 'H': 13, 'u': 4, 'd': 9, 'd*': 6, 'u*': 1, 'Q': 3} 
+    of them from s = 1 {'e*': 19, 'n': 112, 'e': 23, 'L': 7, 'H': 3, 'u': 1, 'd': 2, 'd*': 2, 'u*': 1} 
+    scalars {'e*': 10, 'n': 116, 'e': 14, 'L': 7, 'H': 3, 'd': 8, 'd*': 8} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 440 complex scalars 208 vectors 46
+11 string 1 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 8, 8] ; D = 0 (rank, roots left, fields on) (4, 8, 56) 
+    fermions {'e*': 47, 'n': 207, 'e': 50, 'L': 16, 'H': 13, 'u': 4, 'd': 9, 'd*': 6, 'u*': 1, 'Q': 3} 
+    of them from s = 1 {'e*': 17, 'n': 118, 'e': 19, 'L': 6, 'H': 4, 'd': 3, 'd*': 3} 
+    scalars {'e*': 40, 'n': 58, 'e': 42, 'L': 6, 'H': 4, 'u': 2, 'd': 6, 'd*': 6, 'u*': 2} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 440 complex scalars 208 vectors 46
+12 string 2 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 8, 8] ; D = 0 (rank, roots left, fields on) (6, 10, 74) 
+    fermions {'e*': 32, 'n': 237, 'e': 35, 'L': 16, 'H': 13, 'u': 7, 'd': 6, 'd*': 3, 'u*': 4, 'Q': 3} 
+    of them from s = 1 {'e*': 14, 'n': 130, 'e': 10, 'L': 3, 'H': 7, 'd': 3, 'd*': 3} 
+    scalars {'e*': 28, 'n': 88, 'e': 24, 'L': 3, 'H': 7, 'u': 5, 'd': 3, 'd*': 3, 'u*': 5} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 440 complex scalars 208 vectors 46
+13 string 3 norms [1.0, 0.5, 0.5] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 8, 8] ; D = 0 (rank, roots left, fields on) (4, 8, 104) 
+    fermions {'e*': 35, 'n': 231, 'e': 38, 'L': 16, 'H': 13, 'u': 4, 'd': 9, 'd*': 6, 'u*': 1, 'Q': 3} 
+    of them from s = 1 {'e*': 17, 'n': 118, 'e': 19, 'L': 6, 'H': 4, 'd': 3, 'd*': 3} 
+    scalars {'e*': 16, 'n': 106, 'e': 18, 'L': 6, 'H': 4, 'u': 2, 'd': 6, 'd*': 6, 'u*': 2} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 440 complex scalars 208 vectors 46
+14 string 0 norms [1.0, 1.0, 0.0] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 0, 0] ; D = 0 (rank, roots left, fields on) (6, 10, 150) 
+    fermions {'e*': 41, 'n': 223, 'e': 44, (0, 0, 1, -9): 1, 'L': 21, 'H': 18, (0, 0, 1, 9): 1, 'u': 3, 'd': 7, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 4, 'Q': 3} 
+    of them from s = 1 {'e*': 15, 'n': 168, 'e': 15, (0, 0, 1, -9): 1, 'L': 8, 'H': 8, (0, 0, 1, 9): 1, 'd': 4, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 4} 
+    scalars {'e*': 6, 'n': 168, 'e': 6, 'L': 3, 'H': 3, 'd': 12, 'd*': 12} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 456 complex scalars 264 vectors 46
+15 string 1 norms [1.0, 1.0, 0.0] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 0, 0] ; D = 0 (rank, roots left, fields on) (5, 10, 86) 
+    fermions {'e*': 52, 'n': 201, 'e': 55, (0, 0, 1, -9): 1, 'L': 21, 'H': 18, (0, 0, 1, 9): 1, 'u': 4, 'd': 6, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 3, 'u*': 1, 'Q': 3} 
+    of them from s = 1 {'e*': 26, 'n': 146, 'e': 26, (0, 0, 1, -9): 1, 'L': 8, 'H': 8, (0, 0, 1, 9): 1, 'u': 1, 'd': 3, (0, 1, 0, 8): 1, (1, 0, 0, -8): 1, 'd*': 3, 'u*': 1} 
+    scalars {'e*': 44, 'n': 92, 'e': 44, 'L': 3, 'H': 3, 'u': 3, 'd': 9, 'd*': 9, 'u*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 456 complex scalars 264 vectors 46
+16 string 2 norms [1.0, 1.0, 0.0] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 0, 0] ; D = 0 (rank, roots left, fields on) (7, 12, 114) 
+    fermions {'e*': 46, 'n': 213, 'e': 49, 'L': 22, 'H': 19, 'u': 5, 'd': 6, 'd*': 3, 'u*': 2, 'Q': 3} 
+    of them from s = 1 {'e*': 24, 'n': 150, 'e': 24, 'L': 9, 'H': 9, 'u': 2, 'd': 3, 'd*': 3, 'u*': 2} 
+    scalars {'e*': 24, 'n': 132, 'e': 24, 'L': 3, 'H': 3, 'u': 9, 'd': 3, 'd*': 3, 'u*': 9} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 456 complex scalars 264 vectors 46
+17 string 3 norms [1.0, 1.0, 0.0] SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; k_Y 5.667 ; tachyons with t w for w, three phases [0, 0, 0] ; D = 0 (rank, roots left, fields on) (5, 10, 126) 
+    fermions {'e*': 34, 'n': 237, 'e': 37, 'L': 22, 'H': 19, 'u': 3, 'd': 8, 'd*': 5, 'Q': 3} 
+    of them from s = 1 {'e*': 24, 'n': 150, 'e': 24, 'L': 9, 'H': 9, 'd': 5, 'd*': 5} 
+    scalars {'e*': 24, 'n': 132, 'e': 24, 'L': 3, 'H': 3, 'u': 3, 'd': 9, 'd*': 9, 'u*': 3} 
+    first-order masses {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3} ; Weyl 456 complex scalars 264 vectors 46
+== point, cubic terms not asked
+== 3 string 3 SU(2) x SU(2) x SU(3) | SU(6) | - ; scalars on 33 {'U': 16, 't': 9, 'w': 4, 'wt': 2, 'wtt': 2} ; sign 1 ; D 7e-17 ; rank left 4 ; roots left 8 ; cubic terms with two on 28 ; s 1
+    fields, mirrors, pairs heavy at first order at most: {'Q': (3, 0, 0), 'u': (7, 4, 4), 'd': (11, 8, 6), 'L': (17, 14, 8), 'e': (42, 39, 19)}
+    up masses from one Higgs component (class, how many): number of such components {('U', 1): 2, ('U', 0): 1, ('wtt', 1): 1, ('wtt', 0): 1}
+    down masses from one Higgs component (class, how many): number of such components {('U', 0): 1, ('U', 1): 2, ('w', 1): 2, ('wt', 0): 1, ('wt', 1): 1}
+    lepton masses from one Higgs component (class, how many): number of such components {('U', 1): 1, ('U', 0): 1, ('U', 2): 1, ('w', 0): 2, ('wt', 1): 2}
+== 9 string 3 SU(2) x SU(2) x SU(3) | SU(5) | - ; scalars on 27 {'U': 13, 't': 6, 'w': 4, 'wt': 1, 'wtt': 3} ; sign 1 ; D 7e-16 ; rank left 4 ; roots left 8 ; cubic terms with two on 24 ; s 1
+    fields, mirrors, pairs heavy at first order at most: {'Q': (3, 0, 0), 'u': (7, 4, 1), 'd': (12, 9, 4), 'L': (14, 11, 5), 'e': (42, 39, 20)}
+    up masses from one Higgs component (class, how many): number of such components {('U', 1): 2, ('U', 0): 1, ('wtt', 0): 3}
+    down masses from one Higgs component (class, how many): number of such components {('U', 0): 2, ('U', 1): 1, ('wt', 0): 2, ('wt', 1): 1}
+    lepton masses from one Higgs component (class, how many): number of such components {('U', 2): 1, ('U', 1): 1, ('U', 3): 1, ('wt', 0): 3}
+== 13 string 3 SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - ; scalars on 33 {'U': 14, 't': 11, 'w': 3, 'wt': 2, 'wtt': 3} ; sign 1 ; D 1e-16 ; rank left 4 ; roots left 8 ; cubic terms with two on 50 ; s 1
+    fields, mirrors, pairs heavy at first order at most: {'Q': (3, 0, 0), 'u': (4, 1, 1), 'd': (9, 6, 2), 'L': (16, 13, 10), 'e': (38, 35, 14)}
+    up masses from one Higgs component (class, how many): number of such components {('U', 1): 2, ('U', 0): 1, ('wtt', 1): 1}
+    down masses from one Higgs component (class, how many): number of such components {('U', 1): 3, ('w', 1): 2, ('wt', 0): 1}
+    lepton masses from one Higgs component (class, how many): number of such components {('U', 0): 2, ('U', 2): 1, ('w', 0): 2, ('wt', 0): 1}

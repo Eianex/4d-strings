@@ -11157,9 +11157,94 @@ $$m_\nu=\frac{N g^2 v^3}{M_P\,m_c}=0{,}015\ \text{a}\ 0{,}018\ \text{eV},\qquad\
 
 **Corregido.** R10322: «el bottom de M30 no tiene masa» vale para dos de sus Q. Aviso en `m30_quartic.lam`: no sumaba todos los puntos fijos. R16904: su programa necesita archivos que no están en el repositorio.
 
+## 668. Un solo up pesado con k_Y/k₂ = 5/3, sin necesidad de supercompañeras; la escalera hasta tres valores; el dilatón (R17173 a R17338)
+
+Informes `build-onetop`, `build-nosusytop`, `build-ladder`, `build-tower`, `build-stairs56` y `build-partner`. *Un autor por resultado, sin lector, nivel árbol. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. La regla 3 − 1 − 1 = 1** (`build-onetop`). Cada familia lleva dos etiquetas de tres valores atadas entre sí: familia y plano = familia + desplazamiento.
+
+- Con un Higgs quedan tres parejas (Q, u). «Familias distintas» tacha una; «planos distintos», otra. Con desplazamientos iguales tachan la misma: dos masas iguales. Con distintos, *una* (R17210). Una mezcla con parejas pesadas sube el rango en uno como mucho (R17211, a mano).
+- *Dos copias:* 25 contenidos con tres familias limpias, cargas enteras y niveles (2, 2, 10/3), luego k_Y/k₂ = 5/3 (R17212). En 14 hay punto con D = 0 de todo el grupo y F = 0 a tres campos (R17213); en 11 de ellos, un up pesado.
+- El campo que funde las copias vive en una clase que deja quieto un plano, y hace pesar su Q y su u. El top sale de los otros dos planos, con el Higgs del plano gastado (R17214).
+- **M64** (cuerda 17, R17215): 21 campos encendidos. Ligeras a primer orden, 5 parejas de d, 4 de e y 9 de dobletes. Acoplo del top √2 g (R17216). *Corregido:* no hace falta que sea 0,5.
+- *Después de cerrar esta sección,* `build-17` (@ d3c4505d) **aparta M64** como cuerda de trabajo: sus SU(4) ocultas van atadas a materia con nuestras cargas y sin pareja, y las fuerzas no se juntan. Sus fichas, en la próxima integración.
+
+**2. Sin supercompañeras** (`build-nosusytop`). Se divide por s = (−1)^F · exp(2πi d·P).
+
+- La cuenta del punto 1 no usa supersimetría: sin excepción en 7868 espectros (R17287). Si Q y u son impares, H_u y H_d son pares y quedan como escalares: 27 = 16 (impar) + 10 + 1 (R17288).
+- Una copia: 5293 espectros, 660 con tres familias limpias y cargas enteras, **18 sin taquión**, todos de una madre (R17291). Dos copias: 2575, 115 y **0** (R17292); como poco dos taquiones, neutros (R17293).
+- *Falla:* k_Y = 17/3 no casa por encima de 5 · 10¹³ GeV con ninguna masa de d, L, u y e (R17296, a mano, un lazo). De tres puntos con D = 0, dos no admiten F = 0 en la forma buscada y uno queda sin decidir (R17294).
+
+**3. La escalera** (`build-ladder`, `build-tower`; giro (1/6, 1/6, 1/3), lado derecho E₆). Con s = S/M_P, y = g N_n sⁿ. Sea
+
+$$\lambda=\frac{1}{\sqrt6}\left[\frac{\Gamma(1/3)}{\Gamma(2/3)}\right]^3=3{,}1611.$$
+
+| n | N_n | Fichas |
+|---:|---|---|
+| 1 | λ, 2^(1/3) λ | R17121 |
+| 2 | 2^(1/3) λ² = 12,590, o el doble | R17228, R17229 |
+| 3 | 2λ³ = 63,18 y 2√3 λ³ = 109,43 (exactos); 39,78 y 79,56 (muestreo) | R17261 a R17263 |
+
+- **Regla de los ceros** (R17257). Sea d = nº de D + nº de U1 + nº de U2. Cero si d es impar; si d = 0 y el nº de C+ no es 1 mód 3; si d = 2 y no es 0 mód 3; si d = 2 con dos U1 o dos U2. De 8594 términos tacha 920, todos cero. *Necesaria, no suficiente:* 146 de los 7674 restantes también lo son (R17259). Un mínimo de valores contado por cargas es una cota inferior.
+- Un mismo S entra como mucho dos veces en una masa con color: n = 3 pediría 2 · 3² = 18 = (3√2)², o sea Q, u y H con la misma carga (R17264).
+- S2: la solución mínima da s = g/(4π) = 0,056 (R17232), y los dos up ligeros iguales, 0,13 (R17234). Quince valores los separan, con tamaño libre (R17236). Con tres valores, 1224 términos por cargas y 670 vivos (R17265). *Sin mirar:* D = F = 0 con los tres encendidos.
+
+**4. M56, cerrado como vía al charm** (`build-stairs56`). Con las 192 paridades del protón, F(294) = 25 · 309 prohíbe el campo 25; con nueve valores queda fijado y diminuto (R17173, R17174). Con las parejas d pares, 6 de 18 clases lo admiten (R17175): masas up g (1; 3,161 S/M_P; 0) (R17176), con el tamaño libre (R17249). *Falla:* dos down pesados iguales y ajenos al top (R17250), fuerzas y protón (R17253). M56 sigue de candidata.
+
+**5. El dilatón** (`build-partner`). Con α = d ln m/d ln g, la fuerza es la gravedad por 1 + α α′ e^(−r/λ).
+
+- Estados pesados: α = 1 (R17327). Protón: α ≈ 1 + 4πX/9, con X = 1/α₃ en la cuerda: de 27 a 67 (R17328, un lazo).
+- Sin masa: η(Ti, Pt) ≈ 3 · 10⁻³ frente a 7 · 10⁻¹⁵ (R17329). Leída a su intensidad, la balanza de torsión pide **de 17 a 21 meV** (R17330). *Corrige los 5,1 meV de R12230.*
+- Para V = a g^p + b g^q, en reposo V″ = −p q V: con V > 0 y p, q > 0 es una cima (R17331). El problema es conocido.
+- El punto guardado de M64 no tiene fuerza oculta y su supersimetría está entera: descartado (R17333). Hay puntos con una SU(4) entera, índice ligero 9 u 11 (R17334). Todo tamaño libre tira igual que el dilatón (R17336).
+
+## 669. El top frente al bottom; M64 apartada; un tres sobre la intensidad; tres familias por puntos fijos; la regla del taquión; S2 (R17268 a R17409)
+
+Informes `build-topbottom`, `build-17`, `build-sfold`, `build-e6cube`, `build-nine3`, `build-nosusy13` y `build-charm2`. *Un autor por resultado, sin lector, nivel árbol. Ningún número medido queda reproducido. La ley sigue congelada.*
+
+**1. La regla 3 − 1 − 1 frente a dos masas** (`build-topbottom`; contenido mínimo, sin umbrales de la cuerda). Punto de partida y_t = √2 g (R17216, *heurístico*). Con los dos Higgs en el plano gastado, y_b = y_t (R17377).
+
+- *Los dos a primer orden:* tan β sale del bottom, de 64 a 76. Top a 190, 195 y 202 GeV con m_S = 3 · 10³, 10⁵ y 10⁸ GeV; el borde más bajo es 186 (R17378). **Descartado** frente a 172,6. El umbral del bottom mueve 1 GeV (R17380). Harían falta 0,74 a 0,75 g (R17381).
+- *Solo el top:* tan β sale de la masa del Higgs. De 193 a 174 GeV entre m_S = 3 · 10³ y 10⁹; 180 en 10⁶; 176 (173 a 178) en 10⁸ (R17382). **Vivo**, con m_S por encima de unos 10⁶ GeV y y_b/y_t de 0,010 a 0,020 en la cuerda (R17383).
+- Entre 0,7 g y 2 g, con m_S = 10⁸, el top va de 167 a 180: *solo, no prueba el √2* (R17384). Sin supercompañeras, 209 con √2 g y 190 con g (R17385).
+
+**2. M64, apartada** (`build-17`, R17309). La regla exacta del lado derecho deja 942 de 954 términos (R17268). Sin paridad hay u d d, Q d L y L L e a primer orden; el punto de 21 campos no vale (R17269).
+
+- Punto nuevo: 24 campos, D = 0, sin F hasta ocho campos (R17270). Up con 0, 3 y 12 valores, tamaños elegidos (R17274). El Higgs no está protegido (R17307).
+- *Fuerza oculta:* con una SU(4) entera, su índice ligero no baja de 4 (primera) o 6 (segunda) a ningún orden, y quedan leptones cargados y dobletes sin masa (R17310, R17311).
+- *Fuerzas:* en r_Y − (2/3) r_3 − r_2 las parejas pesan d 0, L 0, u +2, e +2, Q −4, y los datos piden −7,6. Solo una pareja Q ligera lo da: 3 · 10¹² GeV (R17272). M64 falla por 6 a 7, y nunca por menos de 2,8 con Q y u pesadas (R17273).
+
+**3. Un tres sobre la intensidad** (`build-sfold`). Sea τ con Im τ = 1/α. El elemento de orden tres deja fijo τ = e^(2πi/3), 1/α = √3/2.
+
+- *IIA en K3 × T²:* con el giro solo a la izquierda se va el dilatón heterótico, pero un sector torcido devuelve N = 4 y otra S (R17357); con el giro en los dos lados, no (R17358). El dilatón de la descripción calculable sobrevive siempre (R17359).
+- Un desplazamiento de carga de orden 3 conmuta con esa operación; uno de orden 2, no (R17362).
+- *IIB en T⁶/(θ, ρ)*, con θ = (1, 1, 1; 0)/3 y ρ = (1, −1, 1; −1)/3 más un tercio de período: χ/24 = 3 (R17364). Nueve puntos de carga −1/3 y una pila SU(3)³ con tres familias se compensan (R17365, *heurístico*).
+- **Cerrada para nuestras fuerzas:** 1/α = 1/(2√3) = 0,289 por fuerza (R17366), masas (m, m, 0) (R17367), y D = 0 no deja romper SU(3)_L sin romper SU(2) (R17368). El tamaño común sigue tirando, α² = 3/4 (R17369).
+
+**4. Sin el tercio de período: E₆³ en siete-branas** (`build-e6cube`). Las tres E₆ son paralelas (R17370) y se cruzan con curvas SU(3) en el orden 4 + 2 = 6, sin partículas sueltas (R17371). *Dual heterótico* (R17372, heurístico, dos cuentas que casan): T² en el punto E₆³ girado solo a la derecha, y T⁴/ℤ₃ en los dos lados. La intensidad es el dilatón heterótico (R17376). No es una segunda construcción. Las fuerzas ocultas del ejemplo tienen b = −18, −18, −18 y −27, y no lo sujetan (R17398).
+
+**5. Tres de nueve** (`build-nine3`). Nueve sitios. Con W = (0, y, z)/3 los niveles piden r·y = 0 y q(y) + q(z) = 0 módulo 3.
+
+- Si z ≠ 0 (módulo 3E₆*), solo el sitio n = 0 admite carga oculta igual a una raíz: 9/3 = 3 (R17400). Si z = 0, 3 · 3 · 21 = 189 líneas: 63 dan nueve y 126 dan tres y tres (R17401). Total, 58 860 + 189 = 59 049 (R17375).
+- *No es una razón general:* solo el 0,49 % de los desplazamientos da familias (R17402), y el tres de este giro era conocido ([1311.4687](https://arxiv.org/abs/1311.4687)).
+- *No es madre a nivel uno:* cargas enteras dejan SU(5) o más; SU(3)³ siempre trae cargas sueltas (R17405, por R2100). El top pide dos campos o más (R17407). Toda b oculta es negativa (R17408).
+- Tres copias permutadas fijan S₁ : S₂ : S₃ y dejan libre el tamaño común (R17409). *Vía cerrada.*
+
+**6. La regla del taquión** (`build-nosusy13`). Con s = (−1)^F exp(2πi d·P), la clase derecha baja a −1/6; hace falta P² = 2 − 1/3 = 5/3 en V + d con su fase (R17299). Densidad en 22 dimensiones, π¹¹ (5/3)¹⁰/(10! √3) = 7,7: media de 3,9 para (1/6, 1/6, 1/3) y 7,7 para ℤ₃ × ℤ₃ (R17300, *la lectura como probabilidad es heurística*).
+
+- **Corrección:** «con dos copias, siempre taquión» (R17292) es *probable, no una ley*: se esperaban 0,05 casos limpios entre 115. Los dos taquiones neutros de R17293 son de las cuerdas 6 a 8, no de M64.
+- M39, M40, M46 y M47, 3728 divisiones: 63 sin taquión, 31 con tres familias y la hipercarga guardada, *ninguna con ambas* (R17302). Con otra hipercarga, 9 de las 63; M47 (586) tiene además un solo up, con k_Y = 5/3 y cargas 1/4 y 1/2 sueltas (R17304, R17305).
+- *Sin comprobar:* función de partición, energía de vacío y D = 0. Que un taquión neutro acabe en un vacío estable queda abierto (R17319).
+
+**7. S2** (`build-charm2`). Punto con 14 campos, D = 0 y sin F hasta nueve: top sin valores y charm con tres, en el mismo Higgs ligero (R17280). Queda un tamaño x entre 0 y 1/3, y charm/top va de 0 a infinito (R17281); con el top en 0,54, 0,017 frente a 0,003 (R17282). Sobran parejas (R17283). En reserva.
+
 ## Siguiente paso
 
-**Lo primero.** Construir: una familia por plano con dos copias de nuestras fuerzas, la salida conocida hacia k_Y = 5/3 (sección 667, punto 6). *Pregunta exacta:* ¿hay una cuerda con tres familias limpias, k_Y/k₂ = 5/3 y desplazamientos distintos para Q y u? En marcha y sin conclusiones aquí: `build-onetop`, `build-stairs56` y `build-ladder`. *Cerrado:* la unión literal de los dos 3 + 1, el color atado a los planos y las ocho filas de R17188 (667). La ley no se toca salvo que un error alcance algo en uso.
+**Lo primero.** Las hermanas de M64, los otros 24 contenidos con dos copias (sección 669, puntos 1 y 2), por tres filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia nuestra suelta, una pareja Q sin masa a primer orden y el Higgs del bottom fuera del plano gastado? En marcha y sin conclusiones aquí: `build-sisters`, `build-tau` y `build-notachyon`; `build-race`, acabado, entra en la próxima. *Cerrado:* M64 como cuerda de trabajo, top y bottom a primer orden con √2 g, el tres sobre la intensidad para nuestras fuerzas y la E₆³ a nivel uno como madre (669). La ley no se toca salvo que un error alcance algo en uso.
+
+Anteriores (31 de diciembre, decimosexta entrada): **Lo primero.** Los otros 24 contenidos con dos copias (sección 668, punto 1), por dos filtros de cargas antes de buscar vacío. *Pregunta exacta:* ¿tiene alguno una fuerza oculta sin materia cargada suelta, y una pareja Q sin masa a primer orden? En marcha y sin conclusiones aquí: `build-sisters`, `build-charm2` y `build-nosusy13`; `build-17`, acabado, entra en la próxima. *Cerrado:* el campo 25 de M56 como charm con el protón protegido, y el punto guardado de M64 (668). La ley no se toca salvo que un error alcance algo en uso.
+
+Anteriores (31 de diciembre, decimoquinta entrada): **Lo primero.** Construir: una familia por plano con dos copias de nuestras fuerzas, la salida conocida hacia k_Y = 5/3 (sección 667, punto 6). *Pregunta exacta:* ¿hay una cuerda con tres familias limpias, k_Y/k₂ = 5/3 y desplazamientos distintos para Q y u? En marcha y sin conclusiones aquí: `build-onetop`, `build-stairs56` y `build-ladder`. *Cerrado:* la unión literal de los dos 3 + 1, el color atado a los planos y las ocho filas de R17188 (667). La ley no se toca salvo que un error alcance algo en uso.
 
 Anteriores (31 de diciembre, decimocuarta entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? Para la 104 y sin conclusiones aquí: `core-review42` (R16977 a R16981) y `core-exists5` (R16992 a R16998), acabados, y `core-clean` (R17007 a R17016), en marcha. *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
 

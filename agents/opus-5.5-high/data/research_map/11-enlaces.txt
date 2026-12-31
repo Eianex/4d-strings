@@ -817,3 +817,20 @@
 ~tras|leyunica|la ley queda congelada
 ~trasorden|leyunica|ejemplo para su lista
 ~trasmano|m55|allí las familias salen de una copia del color
+~trasregla|leyunapesada|allí era azar; aquí tiene causa
+~trasparidad|trasregla|la misma cuenta sin supercompañeras
+~trasparidad|m50|su mismo signo; a M50 le falta la segunda etiqueta
+~trasdilaton|leydura|sin esto el mundo no dura
+~trasdilaton|m56|empuja su SO(8); falta quien frene
+~trasdilaton|leydilaton|el mismo compañero, con números de caída
+~m64|trasdilaton|en su punto nada lo empuja
+~trass2|m30|son hermanas
+~trasceros|m56|sus cuentas por cargas son un mínimo
+~trastopbottom|m64|la misma escala que pide su protón, por otra razón
+~trassincuatro|m39|la misma cuerda, sin supercompañeras
+~trasm40s|m40|la misma cuerda, sin supercompañeras
+~trasm40s|m46|la misma cuerda, sin supercompañeras
+~trasm47s|m47|la misma cuerda, sin supercompañeras
+~trastaquion|trassindos|probable, no una ley
+~trase6cubo|trasnueve|la misma cuerda, contada en heterótica
+~trasdilaton|trassfold|quitarlo en vez de darle masa

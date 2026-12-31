@@ -4,6 +4,8 @@
 
 # build-onetop: un solo top porque el color y la débil se separan
 
+> **CORRECCIÓN, 31 de diciembre de 2026 (integración 105).** Donde dice que el acoplo del top «hace falta alrededor de 0,5» no es correcto: con supercompañeras, √2 veces nuestra fuerza baja hasta 174 a 182 GeV (`build-17` @ d3c4505d). Ese informe aparta además la cuerda 17 (M64) como cuerda de trabajo; la regla del top sigue viva.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17210 a R17216 y R17267, solo propuestas. Un autor, sin lector, nivel árbol, con supersimetría. Programa: [build_onetop.py](../scripts/build_onetop.py), que usa el de [build-planefam](build-planefam.md). Salida: [build_onetop.txt](../data/build_onetop.txt). Punto de la cuerda 17: [build_onetop_17.json](../data/build_onetop_17.json). Sin sorteos de modelos y sin ajustar masas.
 
 ## 1. La razón, por pasos

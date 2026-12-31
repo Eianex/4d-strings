@@ -1,0 +1,27 @@
+a, b: turn of planes 1 2 3 and of the tau torus, in thirds, for rho^a theta^b
+   0 0 [0, 0, 0, 0] - 
+   0 1 [1, 1, 1, 0] points [1, 2, 3]
+   0 2 [2, 2, 2, 0] points [1, 2, 3]
+   1 0 [1, 2, 1, 2] points [1, 2, 3]
+   1 1 [2, 0, 2, 2] curves at fixed points of planes [1, 3]
+   1 2 [0, 1, 0, 2] SEVEN-BRANE at 3 points of plane [2]
+   2 0 [2, 1, 2, 1] points [1, 2, 3]
+   2 1 [0, 2, 0, 1] SEVEN-BRANE at 3 points of plane [2]
+   2 2 [1, 0, 1, 1] curves at fixed points of planes [1, 3]
+order of g: E6 (IV*) 4, SU(3) (IV) 2; E6 meets SU(3): 6  E6 meets E6: 8  particles only below 6
+three-brane charge 504/24 = 21  = 9 points x 3 x (1 - 2/9) = 21
+V = 0 | level matching False
+V = root/3 in the second E6 | level matching True
+   fields 306 anomalies cancel, relative hand +1, -1: True False
+   (27, 27bar) of each whole E6: [(0.0, 0.0), None, (0.0, 0.0)]
+V = x/3 in the second E6, x.x = 8 | level matching True
+   fields 792 anomalies cancel, relative hand +1, -1: True False
+   (27, 27bar) of each whole E6: [(0.0, 9.0), None, (0.0, 9.0)]
+Wilson lines (0, y, z)/3 in plane 1: 59049 level matched of 531441
+   (27, 27bar) of the first E6: {(0, 3): 58860, (0, 9): 63, (3, 3): 126}
+   exactly three families of one hand: 58860
+   of them with the third E6 whole too: 0
+   3W (simple roots) = [0 0 0 0 0 0] [0 0 0 1 2 0] | roots kept in the three E6: [72, 30, 18] | (27, 27bar): [(0.0, 3.0), None, None] | anomalies cancel: True | charged fields 630
+      (E6, roots, rank, one-loop b): [(1, 72, 6, '27'), (2, 30, 5, '-18'), (3, 6, 2, '-18'), (3, 6, 2, '-18'), (3, 6, 2, '-27')]
+   3W (simple roots) = [0 0 0 0 0 0] [0 0 0 2 1 0] | roots kept in the three E6: [72, 30, 18] | (27, 27bar): [(0.0, 3.0), None, None] | anomalies cancel: True | charged fields 630
+      (E6, roots, rank, one-loop b): [(1, 72, 6, '27'), (2, 30, 5, '-18'), (3, 6, 2, '-18'), (3, 6, 2, '-18'), (3, 6, 2, '-27')]

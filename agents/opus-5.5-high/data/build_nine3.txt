@@ -1,0 +1,45 @@
+classes modulo 3 E6*: 243  shortest square -> classes: {np.int64(0): 1, np.int64(2): 72, np.int64(4): 90, np.int64(6): 80}
+roots per class of square 2: 1.0
+vectors of zero length orthogonal to the root: 21  exceptions 3 x 3 x that = 189 of which one third with nine: 63
+shifts V with the first E6 whole, modulo 3 E6*: 19764  with nine 27: 144 x 2/3 of the lifts
+cosets per class {0: 729, 1: 729, 2: 729}
+class 0 kinds of t or z: 8  of y: 8
+class 1 kinds of t or z: 6  of y: 9
+kinds of line W = (t, y, z): 282  choices: 86132808
+== ('E6',) | kinds of line 84 | choices 177147
+    net (Q,u,d,L,e) (0, 0, 0, 0, 0) whole charges ends in SU5 | readings 36
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) whole charges ends in E6 | readings 30
+    net (Q,u,d,L,e) (9, 9, 9, 9, 9) whole charges ends in E6 | readings 18
+== ('SO10',) | kinds of line 54 | choices 4782969
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges unpaired ends in SO10 | readings 36
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) whole charges ends in SO10 | readings 36
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges in pairs ends in SO10 | readings 18
+    net (Q,u,d,L,e) (0, 0, 0, 0, 0) whole charges ends in SU5 | readings 9
+    net (Q,u,d,L,e) (6, 6, 6, 6, 6) whole charges ends in SO10 | readings 9
+== ('SO8',) | kinds of line 23 | choices 16140060
+== ('SU2', 'SU5') | kinds of line 54 | choices 38263752
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges unpaired ends in SU5+SU2 | readings 108
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges in pairs ends in SU5+SU2 | readings 54
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) whole charges ends in SU5 | readings 36
+    net (Q,u,d,L,e) (6, 6, 6, 6, 6) whole charges ends in SU5 | readings 9
+    net (Q,u,d,L,e) (0, 0, 0, 0, 0) whole charges ends in SU5 | readings 9
+== ('SU3', 'SU3', 'SU3') | kinds of line 28 | choices 14171760
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges unpaired ends in SU3+SU3+SU3 | readings 30
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges in pairs ends in SU3+SU3+SU3 | readings 10
+== ('SU6',) | kinds of line 39 | choices 12597120
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) loose charges in pairs ends in SU6 | readings 39
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) whole charges ends in SU5 | readings 36
+    net (Q,u,d,L,e) (3, 3, 3, 3, 3) whole charges ends in SU6 | readings 3
+== first E6 whole, three families: hidden forces
+     SU6 b=-18 with ours 0; SU3 b=-18 with ours 0; SU3 b=-18 with ours 0; SU3 b=-27 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU4 b=-18 with ours 0; SO8 b=-9 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU2 b=-27 with ours 0; SU2 b=-36 with ours 0; SU2 b=-27 with ours 0; SU6 b=-9 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU2 b=-27 with ours 0; SU2 b=-27 with ours 0; SU2 b=-36 with ours 0; SU6 b=-9 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU2 b=-36 with ours 0; SU2 b=-27 with ours 0; SU2 b=-27 with ours 0; SU6 b=-9 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU3 b=-18 with ours 0; SU3 b=-18 with ours 0; SU3 b=-18 with ours 0; SU3 b=-27 with ours 0; SU3 b=-18 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+     SU3 b=-18 with ours 0; SU3 b=-18 with ours 0; SU3 b=-27 with ours 0; SU3 b=-18 with ours 0; SU3 b=-18 with ours 0 up mass, any neutral fields >= 1 with D = 0 >= 1 parity | kinds 1
+== second line in plane 3 on top of W [[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, -1, 0, 3, 0]]
+    point 0 of plane 3: {'Q': 1, 'u': 1, 'd': 2, 'd*': 1, 'L': 2, 'L*': 1, 'e': 1}
+    point 1 of plane 3: {'loose charge': 75}
+    point 2 of plane 3: {'loose charge': 69}
+    visible roots kept: 18

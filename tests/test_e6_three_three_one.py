@@ -11794,3 +11794,198 @@ def test_r16977_r17239_integration_104() -> None:
     exists = text("core_exists5.txt")
     assert "[ok] K: all four tables, copies included" in exists
     assert "one ratio c = 1/12" in exists
+
+
+def test_r17173_r17338_integration_105() -> None:
+    """Integration 105: one heavy up, no superpartners, the mass ladder and the dilaton."""
+    import itertools
+    import json
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17210: Higgs family 0; charge sums leave the pairs (q, u) with q + u + h = 0 mod 3
+    def masses(offsets: tuple[int, int, int], labels: bool, planes: bool) -> int:
+        left = 0
+        for q, u in ((q, -q % 3) for q in range(3)):
+            family = (q, u, 0)
+            plane = tuple((f + o) % 3 for f, o in zip(family, offsets, strict=True))
+            ok = [len(set(family)) == 3 or not labels, len(set(plane)) == 3 or not planes]
+            left += all(ok)
+        return left
+
+    for a, b in itertools.product(range(3), repeat=2):  # offsets that let the planes add to zero
+        if (a + b) % 3 == 0:
+            assert masses((a, b, 0), True, True) == (2 if a == b == 0 else 1)
+            assert masses((a, b, 0), True, False) == masses((a, b, 0), False, True) == 2
+
+    # R17228, R17229, R17261, R17262: closed numbers of the ladder
+    gamma = math.gamma
+    period = (gamma(1 / 3) / gamma(2 / 3)) ** 3
+    one = period / math.sqrt(6)
+    assert math.isclose(one, 3 * gamma(1 / 3) ** 6 / (8 * math.sqrt(2) * math.pi**3))
+    two = 2 ** (1 / 3) * one**2
+    assert math.isclose(two, 12.59011298, rel_tol=1e-9)
+    ladder = text("build_ladder.txt")
+    assert "N4 3.161135759941329 3.9827814855255066 N5 12.590112977926927" in ladder
+    tower = text("build_tower.txt")
+    assert f"BBBBDD 2.00000 ({2 * one**3:.5f})" in tower
+    assert f"2 sqrt 3 ({2 * math.sqrt(3) * one**3:.5f})" in tower
+    assert abs(39.78 - 2 ** (1 / 3) * one**3) < 0.10 and abs(79.56 - 2 ** (4 / 3) * one**3) < 0.08
+    # R17233: size of one step for S/M_P = g/(4 pi) and g/(4 pi sqrt 3) at alpha = 1/25
+    g = math.sqrt(4 * math.pi / 25)
+    small, large = g / (4 * math.pi * math.sqrt(3)), g / (4 * math.pi)
+    assert (round(one * small, 2), round(2 ** (1 / 3) * one * large, 2)) == (0.10, 0.22)
+    # R17259, R17264, R17265
+    assert 7528 + 920 + 146 == 8594 and 7528 + 146 == 7674
+    assert "allowed but zero 146 (2 + 144)" in tower
+    assert max(n for n in range(1, 9) if (n * n) * 2 <= 3 * 3 * 2) == 3
+    assert "3 values: by charges 1224, rule 860, right-moving function not zero 670" in tower
+
+    # R17212, R17215, R17216: two copies; levels (2, 2, 10/3); top sqrt 2 times our force
+    stored = json.loads(text("build_onetop_17.json"))
+    assert len(stored["on"]) == 21 and stored["D"] < 1e-14
+    assert math.isclose((10 / 3) / 2, 5 / 3)
+    assert round(math.sqrt(2) * math.sqrt(4 * math.pi / 24), 1) == 1.0
+
+    # R17288: 27 = 16 + 10 + 1; R17291, R17292: counts of the two lists
+    size = {"Q": 6, "u": 3, "e": 1, "n": 1, "d": 3, "L": 2}
+    assert sum(size.values()) == 16 and 2 + 2 + 3 + 3 + 1 == 11
+    parity = text("build_nosusytop.txt")
+    assert "odd (fermions): ['L', 'Q', 'd', 'e', 'n', 'u']" in parity
+    one_copy, two_copies = parity.split("== survey, ")[1:3]
+    two_copies = two_copies.split("== best")[0]
+
+    def total(part: str, key: str) -> int:
+        rows = [x.split(key)[1] for x in part.splitlines() if key in x]
+        return sum(int(x.split(",")[0].split("}")[0]) for x in rows)
+
+    clean, tachyon = "('three', 'whole', 'no tachyon'): ", "('three', 'whole', 'tachyon'): "
+    assert (total(one_copy, clean), total(one_copy, tachyon)) == (18, 642)
+    assert (total(two_copies, clean), total(two_copies, tachyon)) == (0, 115)
+
+    # R17296: K = 1/a_Y - 1/a_2 - (2/3)/a_3 has to be positive at the string scale
+    def balance(mu: float) -> float:
+        run = math.log(mu / 91.19) / (2 * math.pi)
+        a_y, a_2, a_3 = 98.4 - 41 / 6 * run, 29.6 + 19 / 6 * run, 1 / 0.118 + 7 * run
+        return a_y - a_2 - 2 / 3 * a_3
+
+    assert balance(1e13) > 3 and abs(balance(5e13)) < 0.3 and balance(1e17) < -17
+
+    # R17328 to R17330: proton, free fall and least mass
+    assert [round(1 + 4 * math.pi * x / 9) for x in (19.5, 24)] == [28, 35]
+    partner = text("build_partner.txt")
+    limit = 1.5e-15 + 2 * math.hypot(2.3e-15, 1.5e-15)
+    assert math.isclose(limit, 7.0e-15, rel_tol=0.01) and 4.2e11 < 2.99e-3 / limit < 4.5e11
+    assert "strength 4430: range < 9.6 um, mass > 20.5 meV" in partner
+    assert math.isclose(0.19733 / 9.6, 20.5e-3, rel_tol=0.01)  # eV times micrometre
+    # R17331, R17332: V'' = -p q V at rest; three orders 1 : -2 : 1 times g^4, g^6, g^8
+    for p, q in ((4, 6), (2, 5)):
+        a, b = q, -p  # p a + q b = 0 at g = 1
+        assert p * p * a + q * q * b == -p * q * (a + b)
+    assert 1 - 2 + 1 == 0 and 4 * 1 + 6 * -2 + 8 * 1 == 0 and 16 * 1 + 36 * -2 + 64 * 1 == 8
+    # R17334: the light index of the hidden SU(4) that can be kept
+    points = json.loads(text("build_partner_m64.json"))["points"]
+    assert sorted(round(x["light index"]) for x in points) == [9, 9, 11]
+    assert {x["kept SU(4)"] for x in points} == {1}
+
+
+def test_r17268_r17409_integration_106() -> None:
+    """Integration 106: M64 aside, the top against the bottom, order three on the strength."""
+    import itertools
+    import json
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17268 to R17274, R17307, R17308: stored output of M64
+    m64 = text("build_17.txt")
+    assert "exact 942 rule of build_onetop 954" in m64 and "by charges 10205 exact 2400" in m64
+    assert "first order u d d 12" in m64 and "Counter({90: 72" in m64
+    assert "F terms (one field off) with 3..8 fields [0, 0, 0, 0, 0, 0]" in m64
+    assert "first mass term with 8 values" in m64
+    point = json.loads(text("build_17_point.json"))
+    assert len(point["fields"]) == len(point["size"]) == 24
+    # R17272: the string coupling drops out; weight of a pair is b_Y - b_2 - (2/3) b_3
+    assert math.isclose(5 / 3 - 2 / 3 - 1, 0, abs_tol=1e-12)
+    pairs = {"Q": (3, 2, 1 / 6), "u": (3, 1, 2 / 3), "d": (3, 1, 1 / 3)}
+    pairs |= {"L": (1, 2, 1 / 2), "e": (1, 1, 1)}
+    weight = {}
+    for name, (colour, weak, y) in pairs.items():  # one pair, both hands, 2 T = 1
+        b_y = 2 * colour * weak * y * y
+        b_2 = colour if weak == 2 else 0
+        b_3 = weak if colour == 3 else 0
+        weight[name] = round(b_y - b_2 - 2 / 3 * b_3, 9)
+    assert weight == {"Q": -4, "u": 2, "d": 0, "L": 0, "e": 2}
+    # R17310, R17311: least light index of each hidden SU(4), and -1 = 3 - 4
+    assert "this one whole: 4.0" in m64 and "this one whole: 6.0" in m64
+    assert "'L': 11, 'e': 11" in m64 and "'L': -1, 'e': -1" in m64
+
+    # R17280 to R17282: one free size x of S2
+    s2 = text("build_charm2.txt")
+    assert "14 fields, rank 13, one free size" in s2 and ".011   .548   9.4e-3   .017" in s2
+    assert round(9.4e-3 / 0.548, 3) == 0.017 and 5 < 0.017 / 0.003 < 6
+
+    # R17299, R17300: norm 5/3 and the mean number of tachyons
+    assert math.isclose(2 * (1 - 1 / 6), 5 / 3)
+    density = math.pi**11 * (5 / 3) ** 10 / (math.factorial(10) * math.sqrt(3))
+    per_class = 3 * density / 3  # three classes, norms in steps of 1/3
+    assert round(per_class, 1) == 7.7 and round(per_class / 2, 2) in (3.86, 3.87)
+    # R17302: 3728 divisions, 63 without tachyon, none of them with three families
+    lists = json.loads(text("build_nosusy13.json"))
+    assert sum(v["elements with d^2 whole, orbits"] for v in lists.values()) == 3728
+    assert sum(v["tachyon counts"]["0"] for v in lists.values()) == 13 + 7 + 20 + 23 == 63
+    kept = [x for v in lists.values() for x in v["kept"]]
+    three = [x for x in kept if x["three families, stored hypercharge"]]
+    assert len(three) == 31 and min(x["tachyons"] for x in three) == 1
+    # R17317: known particles and k_Y = 7/5
+    x = (98.4 - 1.4 * 29.6) / (41 / 6 + 1.4 * 19 / 6)
+    weak, colour_force = 29.6 + 19 / 6 * x, 8.5 + 7 * x
+    assert 5e15 < 91.2 * math.exp(2 * math.pi * x) < 6.5e15
+    assert 0.03 < (weak - colour_force) / weak < 0.045
+
+    # R17362: an order-three shift is kept by the 120 degree turn, an order-two one is not
+    def quiet(p: int) -> int:
+        shifts = [s for s in itertools.product(range(p), repeat=2) if s != (0, 0)]
+        return sum(((-b) % p, (a - b) % p) == (a, b) for a, b in shifts)
+
+    assert (quiet(2), quiet(3)) == (0, 2)
+    # R17364 to R17366: charge -3 against one stack; 1/alpha and running
+    assert "shift 1 chi 72 three-branes 3" in text("build_sfold.txt") and 9 * (-1 / 3) + 3 == 0
+    each = math.sqrt(3) / 2 / 3
+    assert round(each, 3) == 0.289 and 83 < 24.5 / each < 87 and 3 * 3 - 3 * 3 == 0
+
+    # R17373, R17375, R17400, R17401: 21, and the exceptions 189 = 63 + 126 of 59049
+    assert round(9 * 3 * (1 - 2 / 9)) == 21
+    assert 3 * 3 * 21 == 189 == 63 + 126 and 59049 - 189 == 58860
+    assert "(0, 3): 58860, (0, 9): 63, (3, 3): 126" in text("build_e6cube.txt")
+    # the 243 classes of E6 modulo 3 E6*, counted from the Cartan matrix
+    cartan = [[2 * (i == j) for j in range(6)] for i in range(6)]
+    for i, j in ((0, 1), (1, 2), (2, 3), (3, 4), (2, 5)):
+        cartan[i][j] = cartan[j][i] = -1
+    lengths = [0, 0, 0]
+    for v in itertools.product(range(3), repeat=6):
+        lengths[sum(v[i] * cartan[i][j] * v[j] for i in range(6) for j in range(6)) // 2 % 3] += 1
+    assert [n // 3 for n in lengths] == [81, 72, 90]  # 3 E6*/3 E6 has order three
+    assert round(144 * 2 / 3 / 19764, 4) == 0.0049
+
+    # R17378 to R17385: the top against the bottom
+    mass = json.loads(text("build_topbottom.json"))
+    scales = ("3e+03", "1e+05", "1e+08")
+    both = [mass[f"band {k}"][f"A {k}"] for k in scales]
+    assert [round(x["top"]) for x in both] == [190, 195, 202]
+    assert min(x["band"][0] for x in both) > 186
+    lines = text("build_topbottom.txt").splitlines()
+    later = [x for x in lines if x.startswith("share from the Higgs")]
+    tops = [float(x.split("top")[1].split("|")[0]) for x in later]
+    assert (tops[0], tops[-1]) == (193.0, 174.3) and tops == sorted(tops, reverse=True)
+    pull = [float(x.split()[-1]) for x in lines if x.startswith("m_S 1e+08 start")]
+    assert [round(x) for x in pull] == [167, 174, 176, 180]

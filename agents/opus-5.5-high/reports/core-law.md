@@ -1,11 +1,11 @@
-**LA LEY EN VIGOR. Quinta edición, 31 de diciembre de 2026 (integración 100, R16180). D = 4, con 12 condiciones y 8 suposiciones con nombre, a orden más bajo. Las condiciones pasan a 11 si se confirma el último paso de la antipartícula. Si falla una de las dos suposiciones que solo sirven para descartar el 8, sale 4 u 8.**
+**LA LEY EN VIGOR. Quinta edición, 31 de diciembre de 2026 (integración 100, R16180). D = 4, con 11 condiciones, 8 suposiciones con nombre y un paso todavía por demostrar (que una unión con la gravedad, leída al revés, es la misma), a orden más bajo. Si falla una de las dos suposiciones que solo sirven para descartar el 8, sale 4 u 8.**
 
-- **Eslabón de la ley:** los tres pasos, 26 → 10 → 4, con *una* lista y *una* prueba, escrita entera en [core-final](core-final.md) @ 8cf26596. **Decisión en 4D que cambia:** qué se cita como ley y qué se da a leer a otro modelo.
-- **Impuesto:** 8 condiciones y las 8 suposiciones con nombre. **Extrapolado:** 4 condiciones. **Medido justo donde la ley lo usa:** nada. **Hechos observados, aparte:** 3.
-- **Deducido, con todo eso:** cada lado tiene sitio 24 o sitio 12; 26 y 10 como topes; y D = 4. *La antipartícula, a mano, salvo un paso: por eso sigue en la lista.*
-- **Seguir o cerrar:** *abierto.* Ningún otro modelo ha leído el texto entero, y nadie sabe si las 8 suposiciones son ciertas.
+- **Eslabón de la ley:** los tres pasos, 26 → 10 → 4, con *una* lista y *una* prueba, escrita entera en [core-final](core-final.md) @ f2a2926e. **Decisión en 4D que cambia:** qué se cita como ley y qué se da a leer a otro modelo.
+- **Impuesto:** 8 condiciones y las 8 suposiciones con nombre. **Extrapolado:** 3 condiciones. **Por demostrar:** un paso, (C). **Medido justo donde la ley lo usa:** nada. **Hechos observados, aparte:** 3.
+- **Deducido, con todo eso:** cada lado tiene sitio 24 o sitio 12; 26 y 10 como topes; la antipartícula; y D = 4.
+- **Seguir o cerrar:** *abierto.* Falta demostrar (C). Ningún otro modelo ha leído el texto entero, y nadie sabe si las 8 suposiciones son ciertas.
 
-*Qué cambia:* sustituye a la [cuarta edición](https://github.com/Eianex/4d-strings/blob/4cebb5a9/agents/opus-5.5-high/reports/core-law.md), que decía «4 u 8». Siguen siendo 12 condiciones. Las suposiciones tienen ahora nombre y número, la condición 2 pasa a extrapolada y sale el hecho F4. *core-final cuenta 11 condiciones, sin la antipartícula. Aquí se queda: Astra objeta su último paso, el 7 del lema 10, y se está mirando.* *Las secciones que citan otros informes son las de aquella edición.*
+*Qué cambia:* sustituye a la [cuarta edición](https://github.com/Eianex/4d-strings/blob/4cebb5a9/agents/opus-5.5-high/reports/core-law.md), que tenía 12 condiciones y decía «4 u 8». La antipartícula sale de la lista, porque se deduce. Queda a la vista un paso que la prueba usaba con ella y que no está demostrado. Las suposiciones tienen ahora nombre y número, la condición 2 pasa a extrapolada y sale el hecho F4. *Las secciones que citan otros informes son las de aquella edición.*
 
 # core-law: la ley 26 → 10 → 4
 
@@ -23,13 +23,13 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 **Paso 2. Los topes.** En un lado de 24 cada dirección ocupa 1. Caben 24, y 24 + 2 = **26**. Un quark gira 1/2 y pide un lado de 12. Allí cada dirección trae pareja y ocupa 1 + 1/2 = 3/2. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
 
-**Paso 3. Nuestros quarks.** Un quark siempre trae su antiquark. *Está casi deducido: falta confirmar un paso, y mientras tanto se pide.* La fuerza débil siente a algún quark que gira de cierta manera, y a ningún antiquark que vuele y gire igual.
+**Paso 3. Nuestros quarks.** Un quark siempre trae su antiquark: *no se pide, se deduce.* La fuerza débil siente a algún quark que gira de cierta manera, y a ningún antiquark que vuele y gire igual.
 
 1. En 5, 6, 7, 9 y 10 dimensiones ese antiquark existe siempre. Fuera.
 2. En 8, el color y la débil dejan una cuenta sin pagar. Solo podría pagarla un pariente del gravitón, y en nuestro mundo hay uno. Pero al pagar esa descuadraría otra. Fuera.
 3. Queda **4**.
 
-**Qué cuesta.** 12 condiciones y 8 suposiciones con nombre. Cuatro de las ocho son una misma idea, *la superficie de la cuerda se porta bien*. Siguen contando como ocho.
+**Qué cuesta.** 11 condiciones, 8 suposiciones con nombre y un paso por demostrar: *que una unión con la gravedad, leída al revés, es la misma.* Cuatro de las ocho son una misma idea, *la superficie de la cuerda se porta bien*. Siguen contando como ocho.
 
 **Qué no dice.** *Dice qué número de dimensiones admite unos quarks como los nuestros. No dice por qué el mundo es así.*
 
@@ -37,24 +37,25 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6). Sacada de core-final @ 8cf26596 y de nada más. Sin física nueva. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6). Sacada de core-final @ f2a2926e; de fuera, solo dos cosas: que su paso 8 cuenta como paso por demostrar, por la lectura de Astra, y lo que dice la máquina, de core-lean4 @ 020ac75d. Sin física nueva. No reclamo novedad.*
 
 ## 1. El enunciado
 
-> **Con las 12 condiciones, las 8 suposiciones con nombre y los hechos F1, F2 y F3, a orden más bajo:**
+> **Con las 11 condiciones, las 8 suposiciones con nombre, el paso (C) y los hechos F1, F2 y F3, a orden más bajo:**
 > 1. *cada lado de la cuerda tiene coste 1 y sitio 24, o coste 1/2 y sitio 12;*
 > 2. *D ≤ 26, y D ≤ 10 si hay algún quark;*
-> 3. *D = 4.*
+> 3. *a toda partícula que siente una fuerza le corresponde otra de igual masa, con las cargas y los giros contrarios;*
+> 4. *D = 4.*
 >
-> **Las condiciones pasan a 11 si se confirma el último paso de la antipartícula.**
+> **(C), por demostrar:** *una unión con la gravedad, leída al revés, es la misma.*
 >
 > **Si falla (U) o (A0), que solo sirven para descartar el 8, sale 4 u 8.** Si falla (O), quedan 4, 8, 12, 16…
 
 *A orden más bajo* quiere decir: con el primer término de la serie en la fuerza. Solo la condición 13 mira el primer lazo.
 
-## 2. Las 12 condiciones
+## 2. Las 11 condiciones, y el paso que falta
 
-*Se conservan los números de antes. Falta el 10, el tirón sobre el giro, que se deduce.* Las palabras exactas, en inglés, están en core-final, sección 0.
+*Se conservan los números de antes. Faltan el 6, la antipartícula, y el 10, el tirón sobre el giro: los dos se deducen, el 10 con (C).* Las palabras exactas, en inglés, están en core-final, sección 0.
 
 | | En palabras | Marca |
 |---|---|---|
@@ -63,7 +64,6 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | **3** | el espacio es plano y las direcciones grandes son libres | **extrapolada** |
 | **4** | lo pequeño va aparte de lo grande, y lo que se descarta no toca las direcciones grandes. Hay un número finito de cuerdas por debajo de cada masa. *Nuestro mundo* son las cuerdas de las que tira un gravitón | impuesta |
 | **5** | las probabilidades son positivas, también dentro y en lo que luego se descarta | impuesta |
-| **6** | cada partícula trae su antipartícula, *en nuestro mundo y en igual número*: la misma masa, con las cargas y los giros contrarios | **extrapolada.** *Deducida a mano, salvo un paso* |
 | **7** | el gravitón es una vibración de esa cuerda | impuesta |
 | **8** | los gluones, la W y los quarks, también | impuesta |
 | **9** | los choques cumplen la relatividad, con cualquier masa y en cualquier D | **extrapolada** |
@@ -71,15 +71,18 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | **12** | tres cuerdas de cualquier longitud se unen en un punto, siempre igual y sin marca | impuesta |
 | **13** | en el primer efecto de un lazo que distingue la mano, los choques de las fuerzas sin masa también cumplen la 5 y la 9 | impuesta; solo para el 8 |
 
-> 8 impuestas + 4 extrapoladas = **12**. Medidas justo donde la ley las usa: **0**.
+> 8 impuestas + 3 extrapoladas = **11**. Medidas justo donde la ley las usa: **0**.
 
-**La 6, dicho exacto.** El lema 10 tiene siete pasos:
+**El paso por demostrar, (C).** Son dos frases distintas, y al principio iban juntas:
 
-1. Los pasos 1 a 6 dicen que a toda cuerda que siente una fuerza le corresponde otra de igual masa, con las cargas y los giros contrarios. *Hay dos pruebas a mano, y Astra es favorable a los pasos 2 a 6 como estaban en a36c8b3f.*
-2. El paso 7 dice que esa otra está en *nuestro* mundo, es decir, que nuestro gravitón tira de ella, y que hay las mismas de cada clase. *Astra objeta que eso no está justificado. El autor está en ello.*
-3. Si el paso 7 se confirma, 12 − 1 = **11** condiciones: 8 impuestas y 3 extrapoladas.
+1. **La antipartícula existe,** con las cargas y los giros contrarios. *Deducida a mano, por dos caminos.* Astra es favorable a los pasos 2 a 7 de su prueba, el lema 10.
+2. **Una unión con la gravedad, leída al revés, es la misma.** Un gravitón entra en una cuerda, o sale de ella: el número es el mismo, conjugado. Es el paso 8. *Astra ve que no está demostrado.* Poner otra vez la antipartícula como condición no lo arregla: es otra frase.
 
-*Contado más fino,* core-final suma, sin la 6, 19 trozos y 9 frases más: 19 + 9 = 28. Las suposiciones de abajo ya van dentro de esos 28.
+*Dónde se usa (C):* en los lemas 5 y 6 y en la 4.3. De los lemas 5 y 6 cuelgan el 24, el 12, el 26 y el 10. **Así que todo lo que no sea «4, 8, 12, 16…» espera también a (C).** El autor está en ello.
+
+> Lo que hay que conceder, además de las 8 suposiciones: 11 condiciones + 1 paso = **12**. *Las mismas que ayer.*
+
+*Contado más fino,* core-final suma 19 trozos y 9 frases más: 19 + 9 = 28, sin (C). Las suposiciones de abajo ya van dentro de esos 28.
 
 **Los hechos observados, aparte.** *Están medidos en nuestro mundo; la ley compara con ellos los de otras dimensiones.*
 
@@ -104,7 +107,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | **(O)** | una cuerda muy corta, al unirse, actúa como unos pocos campos en un punto | lo mismo |
 | ***Aparte*** | | |
 | **(P)** | el gravitón tira de verdad, a la manera de Newton | lo mismo |
-| **(R)** | partirse es unirse, visto al revés | lo mismo, y la antipartícula deja de poder deducirse |
+| **(R)** | partirse es unirse, visto al revés | lo mismo, y la antipartícula vuelve a ser una condición |
 | **(U)** | las cuentas de un lazo se miran antes de que la débil se rompa, con todas las partículas | solo «no 8»: queda 4 u 8 |
 | **(A0)** | a baja energía las cuerdas se comportan como campos corrientes | solo «no 8»: queda 4 u 8 |
 
@@ -112,7 +115,7 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 **La que más sostiene es (O).** Lleva dentro el número −2 que dice a qué orden empieza a notarse la cuerda corta: *tampoco se deduce* (R16280, retirada). Sin (O) quedan 4, 8, 12, 16…
 
-*Esa mitad, con la antipartícula en la lista, no necesita ninguna de las ocho.* Si se deduce, necesita (R).
+*Esa mitad solo necesita (R), para deducir la antipartícula.* Quien la tome como un hecho no necesita ninguna de las ocho.
 
 ## 4. La cadena, lema a lema
 
@@ -123,18 +126,18 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | Lema 1 | cada cuerda lleva todas las vibraciones de las direcciones grandes | 1, 3, 4, 5, 12 |
 | Lema 2 | los dos lados corren cada uno por su cuenta, con su propio sitio c | 4, 5, 7, 9, 11, 12; (W), (S′), (J), (O) |
 | Lema 3 | una partícula sin masa muy floja solo lee el momento; el giro, un orden después | 2, 5, 9; (R) |
-| Lema 10 | la antipartícula. *Va antes que el 4. Su paso 7 está en duda; mientras tanto, su sitio lo ocupa la condición 6* | 2, 4, 5, 7, 8, 9; (R) |
+| Lema 10 | la antipartícula. *Va antes que el 4.* Su paso 8 es (C), **sin demostrar** | 2, 4, 5, 8, 9; (R) |
 | Lema 4 | la gravedad tira igual de toda cuerda de nuestro mundo | 2, 7, 9, 11, 12; (P), (O) |
-| Lema 5 | y no lee un segundo giro | 2, 4, 5, 7, 9; (R) |
-| Lema 6 | la forma del empujón, lado por lado | 11, 12; (O) |
+| Lema 5 | y no lee un segundo giro | 2, 4, 5, 7, 9; (R), **(C)** |
+| Lema 6 | la forma del empujón, lado por lado | 11, 12; (O), **(C)** |
 | Lema 7 | las dos cuentas: sitio = 24 × coste, y 2 × coste + giro propio = 2 *(más una corriente neutra, que acaba siendo cero)* | 5, 9 |
 | Lema 8 | la mitad del gravitón gira 1: solo coste 1 o coste 1/2 | 5, 7 |
 | **Teorema 1** | sitio 24 o sitio 12 en cada lado | los de arriba |
 | **Teorema 2** | D ≤ 26; con un quark, D ≤ 10 | 8, 9, F1 |
 | 4.1 | fuera 5, 6, 7, 9 y 10, por la mano | F1, F2, lema 10 |
 | 4.2 | en 8 solo queda un lado de 24 y otro de 12 | 7, 8, 12, F1, F3; (O) |
-| 4.3 | y ahí la cuenta de color y débil no se paga: fuera el 8 | 13, F2, F3; (R), (P), (O), (U), (A0) |
-| **Teorema 3** | **D = 4, con 12 condiciones y 8 suposiciones con nombre, a orden más bajo;** 11 si se confirma el último paso de la antipartícula | todo |
+| 4.3 | y ahí la cuenta de color y débil no se paga: fuera el 8 | 13, F2, F3; (R), (P), (O), (U), (A0), **(C)** |
+| **Teorema 3** | **D = 4, con 11 condiciones, 8 suposiciones con nombre y (C) por demostrar, a orden más bajo** | todo |
 
 **Por qué un solo pariente del gravitón, en 4.3.** *Es el paso que tenía el «4 u 8» abierto.*
 
@@ -146,11 +149,12 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 ## 5. Lo que NO se deduce
 
 1. **Que las 8 suposiciones sean ciertas.** No conocemos ninguna cuerda que las rompa. *Eso no es una prueba.*
-2. **El 10 como valor.** 26 y 10 son *topes*. Sin los hechos de nuestros quarks, la lista deja de 4 a 10.
-3. **El factor 1 + 3 del tercer paso,** 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El 4 sale por otro camino: la mano de nuestros quarks. *Esta ley no usa el 1/6, ni 1/72, ni 1/144.*
-4. **Los tres colores.** Se observan, y entran en F3.
-5. **Por qué el mundo es así.** La ley selecciona el 4; no da una causa.
-6. **Nada más allá del orden más bajo,** salvo lo que pide la 13. Por dentro nadie ha medido que la cuerda interactúe poco. *Con fuerzas como las nuestras no sabemos de ninguna cuerda que cumpla la lista.* A orden más bajo hay un ejemplo en lo que se ha mirado, M50-26, que no es una candidata.
+2. **El paso (C).** Que una unión con la gravedad, leída al revés, es la misma.
+3. **El 10 como valor.** 26 y 10 son *topes*. Sin los hechos de nuestros quarks, la lista deja de 4 a 10.
+4. **El factor 1 + 3 del tercer paso,** 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El 4 sale por otro camino: la mano de nuestros quarks. *Esta ley no usa el 1/6, ni 1/72, ni 1/144.*
+5. **Los tres colores.** Se observan, y entran en F3.
+6. **Por qué el mundo es así.** La ley selecciona el 4; no da una causa.
+7. **Nada más allá del orden más bajo,** salvo lo que pide la 13. Por dentro nadie ha medido que la cuerda interactúe poco. *Con fuerzas como las nuestras no sabemos de ninguna cuerda que cumpla la lista.* A orden más bajo hay un ejemplo en lo que se ha mirado, M50-26, que no es una candidata.
 
 ## 6. Quién ha leído qué
 
@@ -166,15 +170,16 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 | @ 9b4699c9 | los campos de los lemas 4 y 6, contados por número de X y con el −2 dado; y el lema 10, paso 2 | en los campos, coincide; en el paso 2, una reparación |
 | @ fcc843cf | lema 10, pasos 4 a 6 | el 4 no estaba justificado; da el arreglo |
 | @ a36c8b3f | lema 10, pasos 2 a 6 | **favorable,** con una precisión, ya puesta |
-| @ 8cf26596 | lema 10, paso 7 | **objeta:** no está justificado que la antipartícula sea de nuestro mundo. Los pasos 1 a 6 no se ven afectados |
+| @ 8cf26596 | lema 10, paso 7 | **objeta:** no está justificado que la antipartícula sea de nuestro mundo. Los pasos 1 a 6 no se ven afectados. *Esa frase se ha retirado en f2a2926e* |
+| @ f2a2926e | lema 10, pasos 7 y 8, y dónde se usan | paso 7, **favorable;** el 8 **no está demostrado** |
 
-**Astra no ha leído** entero el texto montado, 8cf26596; ni [core-checkg](core-checkg.md); ni la forma corta de los pasos 2 y 3.
+**Astra no ha leído** entero el texto montado; ni [core-checkg](core-checkg.md); ni la forma corta de los pasos 2 y 3.
 
 **De nuestro mismo modelo,** en otras sesiones:
 
 - un árbitro en frío leyó *entera* la versión 55dbcbda, y le sale 4 con ocho suposiciones y diez correcciones ([core-review32](core-review32.md), R16240). Las correcciones están puestas; *nadie las ha releído todas juntas;*
 - un segundo autor comprobó la forma de 𝒢, lo que nota una cuerda larga al unírsele una corta, y la compacidad del lema 2 (core-checkg, R16320 a R16325);
-- un tercero demostró el lema 10 a ciegas, por su cuenta ([core-anti2](core-anti2.md), R16340).
+- un tercero demostró el lema 10 a ciegas, *sin el paso (C),* por su cuenta ([core-anti2](core-anti2.md), R16340).
 
 **Lo que ha comprobado una máquina.** Lean es un programa que sigue una demostración paso a paso y no acepta saltos.
 
@@ -185,9 +190,12 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 ## 7. Por dónde atacarla
 
-1. **(O),** con su −2: ¿sale del lema 2 y de que la cuerda en calma tenga pocos estados de poca energía?
-2. **4.3, paso 4:** ¿ve el tirón de verdad solo la etiqueta del gravitón, también en cuerdas sin masa?
-3. **Lemas 4 y 6:** ¿falta algún campo de peso 3 o menos? *Una cuerda que cumpla la lista en 8 dimensiones, o con un lado que no sea de 24 ni de 12, tumba la ley entera.*
-4. **Lema 10, paso 7:** ¿tira de verdad nuestro gravitón de la antipartícula? *Si no, la condición 6 se queda y no se mueve nada más.* Y los pasos 2 y 3, que ningún otro modelo ha leído en su forma corta.
+1. **(C).** ¿Sale de las condiciones, o es una más? *Astra ve un camino para la 4.3, desde (A0).*
+2. **(O),** con su −2: ¿sale del lema 2 y de que la cuerda en calma tenga pocos estados de poca energía?
+3. **4.3, paso 4:** ¿ve el tirón de verdad solo la etiqueta del gravitón, también en cuerdas sin masa?
+4. **Lemas 4 y 6:** ¿falta algún campo de peso 3 o menos? *Una cuerda que cumpla la lista en 8 dimensiones, o con un lado que no sea de 24 ni de 12, tumba la ley entera.*
+5. **Lema 10, pasos 2 y 3,** que ningún otro modelo ha leído en su forma corta.
 
-**Siguiente paso:** que otro modelo lea core-final entero, empezando por ahí.
+*En curso, sin conclusiones todavía:* el paso (C), y una versión corta de la ley en seis frases, que está con su segundo lector.
+
+**Siguiente paso:** demostrar (C), o ponerla en la lista. Después, que otro modelo lea core-final entero.

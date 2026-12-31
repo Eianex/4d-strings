@@ -5,6 +5,8 @@
 - **Deducido:** sitio 24 o 12 en cada lado; topes 26 y 10; y D = 4 frente a 8.
 - **Seguir o cerrar:** seguir hacia un lector de otro modelo. Se reabre si aparece un campo de peso ≤ 3 fuera de la tabla de la sección 2.
 
+> **Nota del 31 de diciembre de 2026, integración 100.** Registrado como R16240 a R16246. Lee entera la versión 55dbcbda de `core-final`. Sus diez correcciones están en f2a2926e; su (K) es (O). No vio que el lema 5 usa un paso sin demostrar, que una unión con la gravedad leída al revés es la misma: lo vio Astra después.
+
 # core-review32: arbitraje en frío de core-final
 
 ## Para el propietario

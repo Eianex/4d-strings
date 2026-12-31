@@ -5,6 +5,8 @@
 - **Deducido por máquina:** que son compatibles; y que `Fit` sobra: basta que el empujón viva en un espacio de normas positivas.
 - **Seguir o cerrar:** las dos preguntas del encargo quedan cerradas. **Decisión en 4D que cambia:** se puede decir «el paso 1 está comprobado por la máquina, y no está vacío».
 
+> **Nota del 31 de diciembre de 2026, integración 100.** Registrado como R16260 a R16268. Los siete archivos, compilados otra vez uno a uno, en local. *La primera línea habla de las doce hipótesis de antes; con `CoreFit.law_four` son once, cuatro de ellas pasos a mano.* La cláusula propuesta para el lema 7 no está en `core-final`.
+
 # core-lean4: el paso 1 no está vacío, y `Fit` baja a un teorema
 
 ## Media página para el propietario

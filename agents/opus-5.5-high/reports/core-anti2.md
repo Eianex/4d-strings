@@ -1,5 +1,7 @@
 # core-anti2: DEDUCIDA (11 filas). La antipartícula sale de las filas que ya están, sin ninguna frase nueva
 
+> **Nota del 31 de diciembre de 2026, integración 100.** Registrado como R16340 a R16344. La antipartícula queda deducida y la ley cuenta 11 condiciones. **Una frase se retira:** «Numbers» usa el gravitón, y que la antipartícula sienta nuestro gravitón no está justificado (Astra). Los números iguales salen ahora de la propia fuerza (R16290). Programa repetido, mismos números.
+
 *Decisión de 4D que cambia: "D = 4, 8, 12, ..." se queda como resultado y no pasa a ser una fila más.*
 
 - **Eslabón de la ley:** el Lema 10 de core-final, "toda partícula con carga tiene una antipartícula de carga opuesta y mano opuesta (en D = 4, 8, 12, ...)".

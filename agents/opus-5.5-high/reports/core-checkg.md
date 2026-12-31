@@ -5,6 +5,8 @@
 - **Deducido:** la fórmula de 𝒢, salvo un número común sin efecto, y la existencia del estado límite de L2 B.
 - **Seguir o cerrar:** los dos puntos se cierran. *Las suposiciones siguen sin comprobar.*
 
+> **Nota del 31 de diciembre de 2026, integración 100.** Registrado como R16320 a R16325. Sus frases están en `core-final`. Programa repetido, mismos números.
+
 # core-checkg: los dos eslabones que nadie había comprobado
 
 ## Para el propietario

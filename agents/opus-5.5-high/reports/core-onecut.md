@@ -5,6 +5,8 @@
 - **Deducido:** (W), (S′), (J) y (O), y los trozos «sumas de partes», «superficie local», «una velocidad» y «se unen en un punto». *Con un paso sin cerrar: 3.1.*
 - **Seguir o cerrar:** **se cierra.** Caen más de dos, pero entran cosas que no estaban en la lista. *core-final se queda como está, con una línea más (sección 6).*
 
+> **Nota del 31 de diciembre de 2026, integración 100.** Registrado como R16300 a R16307. La línea se cierra: la ley sigue con ocho suposiciones, y (W), (S′), (J) y (O) se presentan como un paquete. Programa repetido, mismos números. Donde 3.5 deja suelta solo «no empieza con una derivada pura», hoy es el −2 entero lo que no se deduce (R16280, retirada).
+
 # core-onecut: ¿una sola frase en lugar de ocho?
 
 ## Para el propietario

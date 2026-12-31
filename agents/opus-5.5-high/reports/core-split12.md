@@ -5,6 +5,8 @@
 
 # core-split12: el quark no se puede repartir entre dos lados de 12
 
+> **Nota del 31 de diciembre de 2026, integración 95.** La regla {G, G} = 2T de cada lado de 12 sale de la lista del borrador, a mano, si aguantan R15081 y R15180 (R15322).
+
 > **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15260 a R15266. Programa repetido, misma salida. Un autor, sin revisar; la parte de 4 dimensiones es de una fuente publicada (Dixon, Kaplunovsky y Vafa, SLAC-PUB-4282). *Queda sin comprobar* que {G, G} = 2T salga en la versión de la ley sin la premisa 3.
 
 ## Una página para el propietario

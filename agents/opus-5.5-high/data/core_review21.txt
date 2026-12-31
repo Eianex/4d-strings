@@ -1,0 +1,24 @@
+1. SPINS OF THE LIGHTEST STRING WITH CIRCLE MOMENTUM
+   6 + 6: 16 states; spins {'0': 3, '3/2': 2, '2': 1}
+   18 + 6: 448 states; massless helicities >= 0 {'0': 166, '1/2': 110, '1': 28, '3/2': 2, '2': 1}
+   18 + 6, with circle momentum: spins {'0': 138, '1/2': 108, '1': 27, '3/2': 2, '2': 1}
+2. WHAT EACH CASE OF CHARGES ASKS FROM THOSE 16 STATES (negative = missing)
+   one particle of spin 3/2, groups j x (1/2 + 0 + 0): {'0': 2, '1/2': -1, '3/2': 1}
+   two, mass = charge (short), groups j x (1/2 + 0 + 0): the same list
+   two, mass > charge (long), groups of 16 (2j + 1): {'0': 2, '1/2': -2, '1': 1}
+   only a tensor charge c fills the gap: 4 M^2 = |c|^2 + M^2, so c^2 = 3 M^2
+3. ALL PAIRS OF LEVELS UP TO 4
+   6 + 6: one spin 3/2 fails at [(0, 0), (0, 1), (1, 0)]; two without charge fail at [(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (3, 0), (4, 0)]
+   18 + 6: one spin 3/2 fails at none; two without charge fail at [(0, 0), (1, 0), (2, 0), (3, 0), (4, 0)]
+   24 + 12: one spin 3/2 fails at none; two without charge fail at none
+   12 + 12: one spin 3/2 fails at none; two without charge fail at none
+   18 + 6 (0, 0) with momentum, one: {'0': 56, '1/2': 26, '3/2': 1} ; two without charge: {'0': 29, '1/2': -2, '1': 1}
+4. HELICITY CARRIED BY THE CIRCLES (2 x helicity of the vectors of equal length)
+   generic size, 0: spin groups ok; pairing FAILS {'0': 4, '1/2': -2, '3/2': 2}
+   generic, 1/2: spin groups ok; pairing FAILS {'0': -1, '1/2': 2, '2': 1}
+   generic, 1: spin groups BROKEN; pairing FAILS {'0': -2, '1/2': 1, '1': 2, '3/2': -1, '5/2': 1}
+   generic, 3/2: spin groups BROKEN; pairing FAILS {'0': 2, '1/2': -2, '3/2': 2, '2': -1, '3': 1}
+   generic, 2: spin groups BROKEN; pairing FAILS {'1/2': 1, '1': -2, '2': 2, '5/2': -1, '7/2': 1}
+   hexagonal torus, shell 1: spin groups ok; pairing ok {'1': 4, '5/2': 2}
+   hexagonal torus, shell 2: spin groups BROKEN; pairing FAILS {'0': -4, '1/2': 3, '1': 2, '3/2': -2, '2': 2, '5/2': 1, '7/2': 1}
+5. ANOTHER INTERIOR OF CONTENT 2 + 2: lightest neutral field, total weight below 0.807 so at most 0.4035 per side, under 1

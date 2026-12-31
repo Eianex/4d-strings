@@ -82,3 +82,4 @@ import FourDStrings.Math.NonsingularMinor
 import FourDStrings.Math.FiniteShtuka
 import FourDStrings.TwoCodes
 import FourDStrings.GluedGap
+import FourDStrings.CoreLaw

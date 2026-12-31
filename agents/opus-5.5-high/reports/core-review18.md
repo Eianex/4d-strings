@@ -7,6 +7,8 @@
 
 # core-review18: lectura hostil del paso 1 por la gravedad
 
+> **Nota del 31 de diciembre de 2026, integración 95.** **Astra ha leído la sección 2:** los 69 son columnas de una tabla de prueba, no operadores independientes ni un teorema de que no falte ninguno. Lo que pide escribir está en la nota de [core-law4](core-law4.md). «6 + 6 sigue vivo sin la unión en un punto» vale a tres cuerdas; con cuatro cae, con hipótesis (R15363).
+
 > **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15180 a R15187. Programa repetido, misma salida. *Mismo modelo que el autor: no es una revisión de fuera.* **P5′ ya se deduce, con hipótesis** ([core-lasttwo](core-lasttwo.md), R15241). «P3 pide más que 2a» sigue siendo cierto, y está ya en 2b y 2c de core-law (R15244).
 
 ## Una página para el propietario

@@ -2,6 +2,8 @@
 **Qué cambia:** la fuerza de leptones pasa sus dos pruebas, con una elección pequeña. La cuerda no lleva la etiqueta M74 por otra razón: con un solo tamaño de valores, sus tres fuerzas no se juntan. *El acierto de 0,01 a 4 · 10¹⁰ GeV deja de contar.*
 **Nuevo y comprobación, elegido:** nuevo, cómo ganan masa las partículas sueltas de carga 1/2 y el recuento por parejas. Conocido, que un sneutrino derecho puede romper una fuerza así (arXiv:1010.3968, resumen abierto). Elegidos, el valor v, el tamaño x y los acoplos pequeños.
 
+> **Continuación del 31 de diciembre de 2026 (build-twosizes, integración 116).** (29,90,254,0,445) queda *apartada*: tampoco con dos tamaños de valores hay un conjunto que junte sus fuerzas a menos de 0,5 (búsqueda completa, R18082). Los números de campos de este informe no llevan la regla del momento derecho y son mínimos.
+
 # 1. Una página para leer
 
 **Paso 1. La idea.** La cuerda trae una fuerza que cuenta leptones. En vez de quitarla, la dejo entera hasta abajo. Se rompe cuando un campo neutro de carga leptónica 1 toma un valor v.

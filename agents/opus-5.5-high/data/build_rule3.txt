@@ -1,0 +1,476 @@
+# build-rule3: outputs of build_rule3.py
+
+## sum
+2 A of the families, the gauginos and the light Higgs pair, in units of r, modulo 3; colour = a, weak = b
+  Higgs pair number 0 r (at m: protected); neutrinos: 0 masses; (colour, weak) = [(0, 1)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 0 r (at m: protected); neutrinos: 1 masses, some flavours without a term; (colour, weak) = [(0, 0), (0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 0 r (at m: protected); neutrinos: 2 masses, some flavours without a term; (colour, weak) = [(0, 0), (0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 0 r (at m: protected); neutrinos: 3 masses, some flavours without a term; (colour, weak) = [(0, 1)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 0 r (at m: protected); neutrinos: three masses; (colour, weak) = [(0, 1)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 1 r (mass allowed in W); neutrinos: 0 masses; (colour, weak) = [(0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 1 r (mass allowed in W); neutrinos: 1 masses, some flavours without a term; (colour, weak) = [(0, 0), (0, 1)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 1 r (mass allowed in W); neutrinos: 2 masses, some flavours without a term; (colour, weak) = [(0, 0), (0, 1)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 1 r (mass allowed in W); neutrinos: 3 masses, some flavours without a term; (colour, weak) = [(0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 1 r (mass allowed in W); neutrinos: three masses; (colour, weak) = [(0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 2 r (no mass even at m); neutrinos: 0 masses; (colour, weak) = [(0, 0)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 2 r (no mass even at m); neutrinos: 1 masses, some flavours without a term; (colour, weak) = [(0, 1), (0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 2 r (no mass even at m); neutrinos: 2 masses, some flavours without a term; (colour, weak) = [(0, 1), (0, 2)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 2 r (no mass even at m); neutrinos: 3 masses, some flavours without a term; (colour, weak) = [(0, 0)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  Higgs pair number 2 r (no mass even at m); neutrinos: three masses; (colour, weak) = [(0, 0)] -> d + u + 2 Q + 0 O = colour - A, D - T = weak - A
+  pure hidden SU(2) size 2 : A = 2 r
+  pure hidden SU(3) size 3 : A = 0 r
+  pure hidden SU(4) size 4 : A = 1 r
+  pure hidden SU(5) size 5 : A = 2 r
+  pure hidden SO(8), Sp(4)=3 size 6 : A = 0 r
+  pure hidden SO(10) size 8 : A = 2 r
+  pure hidden E6 size 12 : A = 0 r
+  pure hidden E7 size 18 : A = 0 r
+
+## gap none
+  order 3: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 1 of 3 values -> b2 - b3 = 2 modulo 3
+  order 4: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 4 of 4 values -> b2 - b3 not fixed
+  order 5: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 5 of 5 values -> b2 - b3 not fixed
+  order 6: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 2 of 6 values -> b2 - b3 = 2 modulo 3
+  order 7: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 7 of 7 values -> b2 - b3 not fixed
+  order 8: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 8 of 8 values -> b2 - b3 not fixed
+  order 9: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 3 of 9 values -> b2 - b3 = 2 modulo 3
+  order 10: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 10 of 10 values -> b2 - b3 not fixed
+  order 11: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 11 of 11 values -> b2 - b3 not fixed
+  order 12: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 4 of 12 values -> b2 - b3 = 2 modulo 3
+  order 13: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 13 of 13 values -> b2 - b3 not fixed
+  order 14: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 14 of 14 values -> b2 - b3 not fixed
+  order 15: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 5 of 15 values -> b2 - b3 = 2 modulo 3
+  order 16: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 16 of 16 values -> b2 - b3 not fixed
+  order 17: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 17 of 17 values -> b2 - b3 not fixed
+  order 18: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 6 of 18 values -> b2 - b3 = 2 modulo 3
+  order 19: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 19 of 19 values -> b2 - b3 not fixed
+  order 20: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 20 of 20 values -> b2 - b3 not fixed
+  order 21: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 7 of 21 values -> b2 - b3 = 2 modulo 3
+  order 22: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 22 of 22 values -> b2 - b3 not fixed
+  order 23: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 23 of 23 values -> b2 - b3 not fixed
+  order 24: quark and lepton numbers shift 2 A(weak) - 2 A(colour) by 8 of 24 values -> b2 - b3 = 2 modulo 3
+eights none heavy pairs (0, 0) | least miss for total b2 - b3: {0: 3.74, 1: 2.77, 2: 1.55, 3: 0.6, 4: 0.66, 5: 1.86, 6: 2.98, 7: 4.03}
+eights none heavy pairs (8, 10) | least miss for total b2 - b3: {0: 3.43, 1: 2.43, 2: 1.38, 3: 0.43, 4: 0.84, 5: 1.92, 6: 2.96, 7: 4.01}
+eights none heavy pairs (16, 20) | least miss for total b2 - b3: {0: 3.15, 1: 2.29, 2: 1.16, 3: 0.22, 4: 0.99, 5: 1.94, 6: 3.07, 7: 3.87}
+
+## gap eights
+eights eights heavy pairs (0, 0) | least miss for total b2 - b3: {0: 3.74, 1: 2.71, 2: 1.53, 3: 0.51, 4: 0.66, 5: 1.83, 6: 2.79, 7: 4.0}
+eights eights heavy pairs (8, 10) | least miss for total b2 - b3: {0: 3.43, 1: 2.36, 2: 1.38, 3: 0.5, 4: 0.86, 5: 1.9, 6: 2.94, 7: 3.98}
+eights eights heavy pairs (16, 20) | least miss for total b2 - b3: {0: 3.15, 1: 1.98, 2: 1.01, 3: 0.17, 4: 0.99, 5: 1.94, 6: 2.9, 7: 3.87}
+
+## gap four
+eights four heavy pairs (0, 0) | least miss for total b2 - b3: {0: 3.73, 1: 2.51, 2: 1.53, 3: 0.41, 4: 0.81, 5: 1.86, 6: 3.05, 7: 4.03}
+eights four heavy pairs (8, 10) | least miss for total b2 - b3: {0: 3.2, 1: 2.25, 2: 1.15, 3: 0.26, 4: 0.93, 5: 2.07, 6: 2.98, 7: 4.09}
+eights four heavy pairs (16, 20) | least miss for total b2 - b3: {0: 3.15, 1: 1.98, 2: 1.16, 3: 0.13, 4: 1.13, 5: 2.15, 6: 3.04, 7: 4.13}
+
+## tilt
+hypercharge eights: sum of ln(M/mass) 0 for d, 0 for doublets: least miss 1.71 {'d': 4, 'u': 1, 'Q': 3} m 4e+11 1/alpha 17 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 0 for d, 10 for doublets: least miss 0.89 {'d': 4, 'u': 1, 'Q': 3} m 5e+11 1/alpha 17 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 0 for d, 20 for doublets: least miss 0.21 {'d': 3, 'u': 2, 'Q': 3} m 8e+10 1/alpha 12 | contents below 0.5: 4
+hypercharge eights: sum of ln(M/mass) 0 for d, 30 for doublets: least miss 0.50 {'d': 4, 'Q': 2} m 3e+10 1/alpha 16 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 0 for d, 40 for doublets: least miss 1.23 {'d': 4, 'Q': 2} m 2e+10 1/alpha 15 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 5 for d, 5 for doublets: least miss 1.69 {'d': 4, 'u': 1, 'Q': 3} m 5e+11 1/alpha 17 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 5 for d, 15 for doublets: least miss 0.86 {'d': 4, 'u': 1, 'Q': 3} m 7e+11 1/alpha 16 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 5 for d, 25 for doublets: least miss 0.25 {'d': 4, 'u': 1, 'Q': 3} m 5e+11 1/alpha 15 | contents below 0.5: 6
+hypercharge eights: sum of ln(M/mass) 5 for d, 35 for doublets: least miss 0.46 {'d': 4, 'Q': 2} m 2e+10 1/alpha 15 | contents below 0.5: 1
+hypercharge eights: sum of ln(M/mass) 5 for d, 45 for doublets: least miss 1.26 {'d': 5, 'Q': 2, 'D': 1} m 2e+10 1/alpha 12 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 10 for d, 10 for doublets: least miss 1.66 {'d': 4, 'u': 1, 'Q': 3} m 7e+11 1/alpha 16 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 10 for d, 20 for doublets: least miss 0.84 {'d': 4, 'u': 1, 'Q': 3} m 9e+11 1/alpha 16 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 10 for d, 30 for doublets: least miss 0.30 {'d': 3, 'u': 2, 'Q': 3} m 9e+10 1/alpha 10 | contents below 0.5: 6
+hypercharge eights: sum of ln(M/mass) 10 for d, 40 for doublets: least miss 0.49 {'d': 4, 'Q': 2} m 3e+10 1/alpha 15 | contents below 0.5: 1
+hypercharge eights: sum of ln(M/mass) 10 for d, 50 for doublets: least miss 1.21 {'d': 4, 'Q': 2} m 2e+10 1/alpha 14 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 20 for d, 20 for doublets: least miss 1.61 {'d': 4, 'u': 1, 'Q': 3} m 5e+11 1/alpha 14 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 20 for d, 30 for doublets: least miss 0.85 {'d': 4, 'u': 1, 'Q': 3} m 8e+11 1/alpha 15 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 20 for d, 40 for doublets: least miss 0.18 {'d': 3, 'u': 2, 'Q': 3} m 2e+11 1/alpha 10 | contents below 0.5: 6
+hypercharge eights: sum of ln(M/mass) 20 for d, 50 for doublets: least miss 0.56 {'d': 4, 'Q': 2} m 3e+10 1/alpha 14 | contents below 0.5: 0
+hypercharge eights: sum of ln(M/mass) 20 for d, 60 for doublets: least miss 1.38 {'d': 5, 'Q': 2, 'D': 1} m 5e+10 1/alpha 11 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 0 for d, 0 for doublets: least miss 1.64 {'d': 3, 'u': 2, 'Q': 3} m 2e+11 1/alpha 16 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 0 for d, 10 for doublets: least miss 0.89 {'d': 3, 'u': 2, 'Q': 3} m 1e+11 1/alpha 14 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 0 for d, 20 for doublets: least miss 0.08 {'d': 3, 'u': 2, 'Q': 3} m 2e+11 1/alpha 14 | contents below 0.5: 6
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 0 for d, 30 for doublets: least miss 0.44 {'d': 3, 'u': 1, 'Q': 2} m 5e+09 1/alpha 14 | contents below 0.5: 4
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 0 for d, 40 for doublets: least miss 1.08 {'d': 3, 'Q': 1} m 8e+07 1/alpha 16 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 5 for d, 5 for doublets: least miss 1.59 {'d': 3, 'u': 2, 'Q': 3} m 3e+11 1/alpha 16 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 5 for d, 15 for doublets: least miss 0.77 {'d': 3, 'u': 2, 'Q': 3} m 3e+11 1/alpha 14 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 5 for d, 25 for doublets: least miss 0.10 {'d': 3, 'u': 2, 'Q': 3} m 2e+11 1/alpha 13 | contents below 0.5: 6
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 5 for d, 35 for doublets: least miss 0.50 {'d': 3, 'u': 1, 'Q': 2} m 7e+09 1/alpha 14 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 5 for d, 45 for doublets: least miss 1.36 {'d': 3, 'u': 1, 'Q': 2} m 9e+09 1/alpha 13 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 10 for d, 10 for doublets: least miss 1.54 {'d': 3, 'u': 2, 'Q': 3} m 4e+11 1/alpha 16 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 10 for d, 20 for doublets: least miss 0.73 {'d': 3, 'u': 2, 'Q': 3} m 3e+11 1/alpha 14 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 10 for d, 30 for doublets: least miss 0.19 {'d': 3, 'u': 2, 'Q': 3} m 2e+11 1/alpha 13 | contents below 0.5: 6
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 10 for d, 40 for doublets: least miss 0.56 {'d': 3, 'u': 1, 'Q': 2} m 9e+09 1/alpha 13 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 10 for d, 50 for doublets: least miss 1.29 {'d': 3, 'Q': 1} m 2e+08 1/alpha 15 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 20 for d, 20 for doublets: least miss 1.44 {'d': 3, 'u': 2, 'Q': 3} m 6e+11 1/alpha 15 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 20 for d, 30 for doublets: least miss 0.71 {'d': 3, 'u': 2, 'Q': 3} m 3e+11 1/alpha 12 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 20 for d, 40 for doublets: least miss 0.16 {'d': 3, 'u': 2, 'Q': 3} m 3e+11 1/alpha 11 | contents below 0.5: 6
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 20 for d, 50 for doublets: least miss 0.74 {'d': 3, 'u': 1, 'Q': 2} m 1e+10 1/alpha 12 | contents below 0.5: 0
+the same, SU(4) above 0.2 M: sum of ln(M/mass) 20 for d, 60 for doublets: least miss 1.50 {'d': 4, 'Q': 2} m 7e+10 1/alpha 14 | contents below 0.5: 0
+
+## decay
+  hu = 0 r: {'u d d': 'forbidden', 'Q L d': 'forbidden', 'L L e': 'forbidden', 'L Hu': 'forbidden', 'Q Q Q L': 'forbidden', 'u u d e': 'forbidden', 'Hu Hd': 'forbidden'}
+  hu = 1 r: {'u d d': 'allowed', 'Q L d': 'forbidden', 'L L e': 'forbidden', 'L Hu': 'forbidden', 'Q Q Q L': 'allowed', 'u u d e': 'forbidden', 'Hu Hd': 'forbidden'}
+  hu = 2 r: {'u d d': 'forbidden', 'Q L d': 'forbidden', 'L L e': 'forbidden', 'L Hu': 'forbidden', 'Q Q Q L': 'forbidden', 'u u d e': 'allowed', 'Hu Hd': 'forbidden'}
+
+## shop
+contents 2520 different slopes 795
+check against the table of build-light25 (0.34, 0.33, 0.39): (d, D, Q) = (3, 0, 2), (4, 1, 2), (5, 2, 2) in the eights of SU(8), heavy rest 8 d and 11 D at M x^n, x = 0.37
+   n 0 [(0.91, 20.0, '2e+10'), (0.78, 16.75, '2e+10'), (0.61, 16.0, '5e+10')]
+   n 1 [(0.72, 18.25, '2e+10'), (0.57, 16.25, '3e+10'), (0.44, 14.5, '4e+10')]
+   n 1.5 [(0.49, 18.0, '3e+10'), (0.44, 16.25, '4e+10'), (0.39, 14.5, '5e+10')]
+   n 2 [(0.31, 16.75, '2e+10'), (0.28, 15.0, '3e+10'), (0.29, 14.25, '7e+10')]
+   n 3 [(0.31, 16.25, '4e+10'), (0.26, 14.5, '5e+10'), (0.22, 13.0, '6e+10')]
+
+== no eights below the string; heavy pairs (0, 0): below 0.5: 0 of 2520, by (d + u + 2 Q, D - T) mod 3: {}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 0.0
+  the same, neutrinos free: 0, by chance 0.0
+  Higgs at m, any A, neutrinos assumed: 0, by chance 0.0
+
+== no eights below the string; heavy pairs (8, 10): below 0.5: 16 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 8, (2, 1): 8}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 1.5
+  the same, neutrinos free: 8, by chance 5.4
+      {'u': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'u': 2, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 1, 'D': 2, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 2, 'T': 1, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'d': 3, 'u': 2, 'Q': 2, 'T': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'d': 2, 'Q': 2, 'e': 2, 'D': 2, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+  Higgs at m, any A, neutrinos assumed: 0, by chance 5.3
+
+== no eights below the string; heavy pairs (16, 20): below 0.5: 23 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 8, (1, 0): 4, (2, 1): 11}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 2.2
+  the same, neutrinos free: 8, by chance 7.7
+      {'u': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'u': 2, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 1, 'D': 2, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 2, 'T': 1, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 3, 'u': 2, 'Q': 2, 'T': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 2, 'Q': 2, 'e': 2, 'D': 2, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+  Higgs at m, any A, neutrinos assumed: 0, by chance 7.7
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (0, 0): below 0.5: 0 of 2520, by (d + u + 2 Q, D - T) mod 3: {}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 0.0
+  the same, neutrinos free: 0, by chance 0.0
+  Higgs at m, any A, neutrinos assumed: 0, by chance 0.0
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (8, 10): below 0.5: 3 of 2520, by (d + u + 2 Q, D - T) mod 3: {(2, 1): 3}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 0.3
+  the same, neutrinos free: 0, by chance 1.0
+  Higgs at m, any A, neutrinos assumed: 0, by chance 1.0
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (16, 20): below 0.5: 31 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 17, (1, 0): 7, (2, 1): 7}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 3.0
+  the same, neutrinos free: 17, by chance 10.4
+      {'d': 1, 'u': 1, 'Q': 2, 'T': 1, 'O': 1} miss 0.34, 1/alpha 17.2, m 3e+11, size 6
+      {'u': 2, 'Q': 2, 'T': 1, 'O': 1} miss 0.40, 1/alpha 13.0, m 5e+10, size 6
+      {'d': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.34, 1/alpha 17.2, m 3e+11, size 6
+      {'d': 2, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.34, 1/alpha 17.2, m 3e+11, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'D': 2, 'O': 1} miss 0.40, 1/alpha 13.0, m 5e+10, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.40, 1/alpha 13.0, m 5e+10, size 6
+  Higgs at m, any A, neutrinos assumed: 0, by chance 10.3
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (0, 0): below 0.5: 10 of 2520, by (d + u + 2 Q, D - T) mod 3: {(1, 0): 7, (2, 1): 3}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 1.0
+  the same, neutrinos free: 0, by chance 3.3
+  Higgs at m, any A, neutrinos assumed: 0, by chance 3.3
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (8, 10): below 0.5: 20 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 2, (1, 0): 7, (2, 1): 11}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 1.9
+  the same, neutrinos free: 2, by chance 6.7
+      {'d': 1, 'u': 2, 'Q': 3, 'D': 2, 'O': 1} miss 0.38, 1/alpha 15.8, m 1e+12, size 6
+      {'d': 1, 'u': 2, 'Q': 3, 'e': 1, 'T': 1, 'O': 1} miss 0.38, 1/alpha 15.8, m 1e+12, size 6
+  Higgs at m, any A, neutrinos assumed: 0, by chance 6.7
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (16, 20): below 0.5: 50 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 14, (1, 0): 17, (2, 1): 19}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 4.8
+  the same, neutrinos free: 14, by chance 16.7
+      {'u': 1, 'Q': 1, 'T': 1, 'O': 1} miss 0.37, 1/alpha 17.0, m 3e+09, size 6
+      {'d': 1, 'Q': 1, 'D': 2, 'O': 1} miss 0.37, 1/alpha 17.0, m 3e+09, size 6
+      {'d': 1, 'Q': 1, 'e': 1, 'T': 1, 'O': 1} miss 0.37, 1/alpha 17.0, m 3e+09, size 6
+      {'u': 2, 'Q': 2, 'T': 1, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 4, 'Q': 1, 'T': 1} miss 0.37, 1/alpha 17.0, m 3e+09, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'D': 2, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+  Higgs at m, any A, neutrinos assumed: 0, by chance 16.6
+
+## bridge
+  b = 0 r: Q d Hd sums to {2} r, so the number of d shifts by [1] r
+  b = 1 r: Q d Hd sums to {1} r, so the number of d shifts by [0] r
+  b = 2 r: Q d Hd sums to {0} r, so the number of d shifts by [2] r
+  hu = 0 r: (Q Q D allowed, Q L D' allowed) for even triplets at m: [(False, False), (True, True)]
+  hu = 1 r: (Q Q D allowed, Q L D' allowed) for even triplets at m: [(False, False), (False, True), (True, False)]
+  hu = 2 r: (Q Q D allowed, Q L D' allowed) for even triplets at m: [(False, False), (False, True), (True, False)]
+== eights with hypercharge only, heavy pairs (0, 0): 0 of 790 contents below 0.5
+== eights with hypercharge only, heavy pairs (8, 10): 1 of 790 contents below 0.5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.50, 1/alpha 11.2, m 1e+11 | needs k_c = 2, k_l = 0
+== eights with hypercharge only, heavy pairs (16, 20): 6 of 790 contents below 0.5
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.22, 1/alpha 11.5, m 8e+10 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 1, 'Q': 3, 'e': 1} miss 0.22, 1/alpha 11.5, m 8e+10 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 3, 'e': 2} miss 0.22, 1/alpha 11.5, m 8e+10 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.30, 1/alpha 10.0, m 1e+11 | needs k_c = 2, k_l = 0
+      {'d': 4, 'u': 1, 'Q': 3, 'D': 1} miss 0.32, 1/alpha 13.8, m 6e+11 | needs k_c = 2, k_l = 0
+      {'d': 5, 'Q': 2, 'D': 2} miss 0.40, 1/alpha 13.0, m 5e+10 | needs k_c = 0, k_l = 1
+== the same, SU(4) x SU(2) x SU(2) above 0.2 M, heavy pairs (0, 0): 4 of 790 contents below 0.5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.41, 1/alpha 14.5, m 2e+11 | needs k_c = 2, k_l = 0
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.44, 1/alpha 15.2, m 1e+11 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 1, 'Q': 3, 'e': 1} miss 0.44, 1/alpha 15.2, m 1e+11 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 3, 'e': 2} miss 0.44, 1/alpha 15.2, m 1e+11 | needs k_c = 1, k_l = 2
+== the same, SU(4) x SU(2) x SU(2) above 0.2 M, heavy pairs (8, 10): 6 of 790 contents below 0.5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.26, 1/alpha 13.2, m 2e+11 | needs k_c = 2, k_l = 0
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.30, 1/alpha 14.8, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 1, 'Q': 3, 'e': 1} miss 0.30, 1/alpha 14.8, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 3, 'e': 2} miss 0.30, 1/alpha 14.8, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.38, 1/alpha 18.5, m 9e+10 | needs k_c = 2, k_l = 0
+      {'d': 4, 'u': 1, 'Q': 3, 'D': 1} miss 0.47, 1/alpha 16.2, m 9e+11 | needs k_c = 2, k_l = 0
+== the same, SU(4) x SU(2) x SU(2) above 0.2 M, heavy pairs (16, 20): 12 of 790 contents below 0.5
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.13, 1/alpha 13.5, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 1, 'Q': 3, 'e': 1} miss 0.13, 1/alpha 13.5, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 3, 'e': 2} miss 0.13, 1/alpha 13.5, m 2e+11 | needs k_c = 1, k_l = 2
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.18, 1/alpha 17.0, m 8e+10 | needs k_c = 2, k_l = 0
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.29, 1/alpha 11.5, m 2e+11 | needs k_c = 2, k_l = 0
+      {'d': 2, 'u': 1, 'Q': 2} miss 0.32, 1/alpha 15.0, m 6e+09 | needs k_c = 1, k_l = 2
+      {'d': 3, 'Q': 2, 'e': 1} miss 0.32, 1/alpha 15.0, m 6e+09 | needs k_c = 1, k_l = 2
+      {'d': 5, 'Q': 2, 'D': 2} miss 0.35, 1/alpha 15.0, m 1e+11 | needs k_c = 0, k_l = 1
+      {'d': 3, 'Q': 2} miss 0.43, 1/alpha 19.0, m 5e+10 | needs k_c = 1, k_l = 2
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.43, 1/alpha 12.2, m 8e+09 | needs k_c = 2, k_l = 0
+      {'d': 4, 'Q': 2, 'e': 1, 'D': 1} miss 0.43, 1/alpha 12.2, m 8e+09 | needs k_c = 2, k_l = 0
+      {'d': 4, 'u': 1, 'Q': 3, 'D': 1} miss 0.44, 1/alpha 16.0, m 1e+12 | needs k_c = 2, k_l = 0
+
+#### shop 1 (colour with one W more of anomaly)
+contents 2520 different slopes 795
+check against the table of build-light25 (0.34, 0.33, 0.39): (d, D, Q) = (3, 0, 2), (4, 1, 2), (5, 2, 2) in the eights of SU(8), heavy rest 8 d and 11 D at M x^n, x = 0.37
+   n 0 [(0.91, 20.0, '2e+10'), (0.78, 16.75, '2e+10'), (0.61, 16.0, '5e+10')]
+   n 1 [(0.72, 18.25, '2e+10'), (0.57, 16.25, '3e+10'), (0.44, 14.5, '4e+10')]
+   n 1.5 [(0.49, 18.0, '3e+10'), (0.44, 16.25, '4e+10'), (0.39, 14.5, '5e+10')]
+   n 2 [(0.31, 16.75, '2e+10'), (0.28, 15.0, '3e+10'), (0.29, 14.25, '7e+10')]
+   n 3 [(0.31, 16.25, '4e+10'), (0.26, 14.5, '5e+10'), (0.22, 13.0, '6e+10')]
+
+== no eights below the string; heavy pairs (0, 0): below 0.5: 0 of 2520, by (d + u + 2 Q, D - T) mod 3: {}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 0.0
+  the same, neutrinos free: 0, by chance 0.0
+  Higgs at m, any A, neutrinos assumed: 0, by chance 0.0
+
+== no eights below the string; heavy pairs (8, 10): below 0.5: 16 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 8, (2, 1): 8}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 8, by chance 1.5
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 2, 'u': 1, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 4, 'Q': 2, 'e': 1, 'D': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 3, 'Q': 1, 'D': 4, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+  the same, neutrinos free: 8, by chance 5.3
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 2, 'u': 1, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 4, 'Q': 2, 'e': 1, 'D': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 3, 'Q': 1, 'D': 4, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+  Higgs at m, any A, neutrinos assumed: 16, by chance 5.3
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'u': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'u': 2, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.47, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'u': 1, 'Q': 2, 'e': 1, 'D': 2, 'O': 1} miss 0.43, 1/alpha 15.5, m 8e+10, size 5
+
+== no eights below the string; heavy pairs (16, 20): below 0.5: 23 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 8, (1, 0): 4, (2, 1): 11}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 11, by chance 2.2
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.40, 1/alpha 15.8, m 1e+12, size 6
+      {'d': 2, 'u': 1, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 4, 'Q': 2, 'e': 1, 'D': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+  the same, neutrinos free: 11, by chance 7.6
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.40, 1/alpha 15.8, m 1e+12, size 6
+      {'d': 2, 'u': 1, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 4, 'Q': 2, 'e': 1, 'D': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+  Higgs at m, any A, neutrinos assumed: 23, by chance 7.7
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'u': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'u': 2, 'Q': 2, 'e': 1, 'T': 1, 'O': 1} miss 0.35, 1/alpha 15.0, m 1e+11, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 3, 'u': 1, 'Q': 2, 'D': 1} miss 0.41, 1/alpha 18.0, m 2e+11, size 6
+      {'d': 2, 'u': 2, 'Q': 3, 'e': 1} miss 0.22, 1/alpha 11.5, m 8e+10, size 5
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (0, 0): below 0.5: 0 of 2520, by (d + u + 2 Q, D - T) mod 3: {}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 0, by chance 0.0
+  the same, neutrinos free: 0, by chance 0.0
+  Higgs at m, any A, neutrinos assumed: 0, by chance 0.0
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (8, 10): below 0.5: 3 of 2520, by (d + u + 2 Q, D - T) mod 3: {(2, 1): 3}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 3, by chance 0.3
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+  the same, neutrinos free: 3, by chance 1.0
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+  Higgs at m, any A, neutrinos assumed: 3, by chance 1.0
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.50, 1/alpha 11.2, m 1e+11, size 5
+
+== 16 pairs of charge 1/2 in the eights of SU(8), b = 19; heavy pairs (16, 20): below 0.5: 31 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 17, (1, 0): 7, (2, 1): 7}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 7, by chance 2.9
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 2, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+  the same, neutrinos free: 7, by chance 10.3
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.30, 1/alpha 10.0, m 1e+11, size 5
+      {'d': 2, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+  Higgs at m, any A, neutrinos assumed: 31, by chance 10.3
+      {'d': 1, 'u': 1, 'Q': 2, 'T': 1, 'O': 1} miss 0.34, 1/alpha 17.2, m 3e+11, size 6
+      {'u': 2, 'Q': 2, 'T': 1, 'O': 1} miss 0.40, 1/alpha 13.0, m 5e+10, size 6
+      {'u': 1, 'Q': 3, 'e': 2, 'O': 1} miss 0.22, 1/alpha 11.5, m 8e+10, size 5
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.22, 1/alpha 11.5, m 8e+10, size 5
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.32, 1/alpha 13.8, m 6e+11, size 5
+      {'d': 2, 'Q': 2, 'D': 2, 'O': 1} miss 0.34, 1/alpha 17.2, m 3e+11, size 6
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (0, 0): below 0.5: 10 of 2520, by (d + u + 2 Q, D - T) mod 3: {(1, 0): 7, (2, 1): 3}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 3, by chance 0.9
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+  the same, neutrinos free: 3, by chance 3.3
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+      {'d': 3, 'u': 2, 'Q': 3, 'D': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+  Higgs at m, any A, neutrinos assumed: 10, by chance 3.3
+      {'u': 1, 'Q': 3, 'e': 2, 'O': 1} miss 0.44, 1/alpha 15.2, m 1e+11, size 5
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.44, 1/alpha 15.2, m 1e+11, size 5
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+      {'d': 1, 'u': 2, 'Q': 2, 'D': 1, 'T': 1, 'O': 1} miss 0.44, 1/alpha 15.2, m 1e+11, size 5
+      {'d': 3, 'u': 1, 'Q': 3, 'e': 1} miss 0.44, 1/alpha 15.2, m 1e+11, size 5
+      {'d': 1, 'u': 1, 'Q': 3, 'e': 2, 'D': 1, 'O': 1} miss 0.41, 1/alpha 14.5, m 2e+11, size 6
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (8, 10): below 0.5: 20 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 2, (1, 0): 7, (2, 1): 11}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 11, by chance 1.9
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.47, 1/alpha 16.2, m 9e+11, size 6
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.26, 1/alpha 13.2, m 2e+11, size 5
+      {'d': 3, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+  the same, neutrinos free: 11, by chance 6.6
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.47, 1/alpha 16.2, m 9e+11, size 6
+      {'u': 2, 'Q': 3, 'e': 1, 'D': 1, 'O': 1} miss 0.26, 1/alpha 13.2, m 2e+11, size 5
+      {'d': 3, 'Q': 1, 'D': 2, 'T': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+  Higgs at m, any A, neutrinos assumed: 20, by chance 6.7
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'u': 1, 'Q': 3, 'e': 2, 'O': 1} miss 0.30, 1/alpha 14.8, m 2e+11, size 6
+      {'d': 2, 'u': 2, 'Q': 3} miss 0.30, 1/alpha 14.8, m 2e+11, size 6
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.38, 1/alpha 18.5, m 9e+10, size 6
+      {'u': 2, 'Q': 3, 'D': 1, 'O': 1} miss 0.47, 1/alpha 16.2, m 9e+11, size 6
+
+== the same with SU(4) x SU(2) x SU(2) above 0.2 M; heavy pairs (16, 20): below 0.5: 50 of 2520, by (d + u + 2 Q, D - T) mod 3: {(0, 2): 14, (1, 0): 17, (2, 1): 19}
+  Higgs at m, A = 0 (SO(8)), neutrinos assumed: 19, by chance 4.7
+      {'Q': 1, 'D': 1, 'O': 1} miss 0.45, 1/alpha 18.8, m 1e+09, size 5
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.43, 1/alpha 12.2, m 8e+09, size 5
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.43, 1/alpha 12.2, m 8e+09, size 5
+  the same, neutrinos free: 19, by chance 16.6
+      {'Q': 1, 'D': 1, 'O': 1} miss 0.45, 1/alpha 18.8, m 1e+09, size 5
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'u': 1, 'Q': 2, 'e': 1, 'D': 1, 'O': 1} miss 0.43, 1/alpha 12.2, m 8e+09, size 5
+      {'d': 4, 'Q': 2, 'D': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'d': 1, 'Q': 2, 'e': 2, 'D': 1, 'O': 1} miss 0.43, 1/alpha 12.2, m 8e+09, size 5
+  Higgs at m, any A, neutrinos assumed: 50, by chance 16.7
+      {'Q': 1, 'D': 1, 'O': 1} miss 0.45, 1/alpha 18.8, m 1e+09, size 5
+      {'u': 1, 'Q': 1, 'T': 1, 'O': 1} miss 0.37, 1/alpha 17.0, m 3e+09, size 6
+      {'Q': 2, 'e': 1, 'O': 1} miss 0.43, 1/alpha 19.0, m 5e+10, size 6
+      {'u': 1, 'Q': 2, 'D': 1, 'O': 1} miss 0.18, 1/alpha 17.0, m 8e+10, size 6
+      {'Q': 2, 'e': 2, 'O': 1} miss 0.32, 1/alpha 15.0, m 6e+09, size 6
+      {'d': 2, 'u': 1, 'Q': 2} miss 0.32, 1/alpha 15.0, m 6e+09, size 6
+
+
+#### turns
+  (1,2,3)/6 on D4 + A2: determinant of each block [0.667, 0.333], orders of the number of W [3, 3] -> b2 - b3 = 2 modulo 3
+  (1,1,2)/6 on E6: determinant of each block [0.0], orders of the number of W [1] -> no order three
+  (1,1,2)/6 with the third plane apart: determinant of each block [0.333, 0.667], orders of the number of W [3, 3] -> b2 - b3 = 2 modulo 3
+  (1,2,3)/6 with three planes apart: determinant of each block [0.167, 0.333, 0.5], orders of the number of W [6, 3, 2] -> b2 - b3 = 2 modulo 3
+  (1,1,2)/4 with the third plane apart: determinant of each block [0.5, 0.5], orders of the number of W [2, 2] -> no order three
+  D4: roots of one change of picture by plane [np.int64(5), np.int64(6)] heights [[-5, 1], [-3, 3]]
+  A2: roots of one change of picture by plane [np.int64(3)] heights [[-2, 1]]
+
+#### build_rule3_strings.py anomaly, six strings
+string (5, 1, 0, 5) 8,5,5,0,3 | index of the matter {'colour': 50.0, 'weak': 50.0, 'SO(8)': 18.0, 'SU(8)': 36.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 0, 'weak': 12, 'SO(8)': 12, 'SU(8)': 12} | colour minus weak in units of W, modulo 3: 1.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 12, 'weak': 6, 'SO(8)': 6, 'SU(8)': 6} | colour minus weak in units of W, modulo 3: 1.0
+string (5, 1, 0, 5) 3,5,5,0,0 | index of the matter {'colour': 50.0, 'weak': 50.0, 'SO(8)': 18.0, 'SU(8)': 38.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 12, 'weak': 24, 'SO(8)': 24, 'SU(8)': 24} | colour minus weak in units of W, modulo 3: 1.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 0, 'weak': 12, 'SO(8)': 12, 'SU(8)': 12} | colour minus weak in units of W, modulo 3: 1.0
+string (5, 1, 0, 5) 3,5,5,1,0 | index of the matter {'colour': 66.0, 'weak': 66.0, 'SO(8)': 18.0, 'SU(8)': 46.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 0, 'weak': 12, 'SO(8)': 12, 'SU(8)': 12} | colour minus weak in units of W, modulo 3: 1.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 12, 'weak': 6, 'SO(8)': 6, 'SU(8)': 6} | colour minus weak in units of W, modulo 3: 1.0
+string (5, 2, 0, 3) 2,5,4,1,3 | index of the matter {'colour': 50.0, 'weak': 50.0, 'SO(8)': 18.0, 'SU(8)': 36.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 0, 'weak': 12, 'SO(8)': 12, 'SU(8)': 12} | colour minus weak in units of W, modulo 3: 1.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 12, 'weak': 6, 'SO(8)': 6, 'SU(8)': 6} | colour minus weak in units of W, modulo 3: 1.0
+string (9, 1, 0, 3) 8,5,4,0,9 | index of the matter {'colour': 42.0, 'weak': 48.0, 'SO(8)': 18.0, 'SU(8)': 14.0, 'SU(3) hidden': 64.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 0, 'weak': 0, 'SO(8)': 0, 'SU(8)': 0, 'SU(3) hidden': 0} | colour minus weak in units of W, modulo 3: 0.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 12, 'weak': 12, 'SO(8)': 12, 'SU(8)': 12, 'SU(3) hidden': 12} | colour minus weak in units of W, modulo 3: 0.0
+string (9, 1, 0, 3) 13,5,5,1,9 | index of the matter {'colour': 32.0, 'weak': 66.0, 'SO(8)': 14.0, 'SU(8)': 18.0, 'SU(4) hidden': 62.0}
+  control, every U(1): largest difference between forces 0.0
+  height in D4: W 24 modulo 36, 2 A modulo 36: {'colour': 24, 'weak': 24, 'SO(8)': 24, 'SU(8)': 24, 'SU(4) hidden': 24} | colour minus weak in units of W, modulo 3: 0.0
+  height in A2: W 6 modulo 18, 2 A modulo 18: {'colour': 6, 'weak': 6, 'SO(8)': 6, 'SU(8)': 6, 'SU(4) hidden': 6} | colour minus weak in units of W, modulo 3: 0.0
+
+#### mass (build_light25.py) on the E6 mothers, read by b2 - b3: (miss, parity, b2 - b3, (d, u, Q, D, e), SO(8) matter, Higgs, orders lacked); D = -1: no light doublet pair, Higgs by hand
+ == 8,5,5,0,3 lines 166
+ Higgs m b2-b3 mod 3, all: Counter({0.0: 15, 2.0: 11, 1.0: 9}) nine masses: Counter()
+   b2-b3=3: (1.48, False, 3.0, (5.0, 0, 2.0, 2.0, 0), (64, 0), 'm', (0.0, 22.5, 0.0))
+   b2-b3=3: (3.31, False, 3.0, (2.0, 0, 1.0, 0.0, 0), (16, 0), 'm', (0.0, 0.0, 22.5))
+   b2-b3=3: (3.91, False, 3.0, (5.0, 0, 1.0, 3.0, 0), (24, 0), 'm', (0.0, 7.5, 0.0))
+ Higgs W b2-b3 mod 3, all: Counter({0.0: 30, 2.0: 26, 1.0: 25}) nine masses: Counter({1.0: 7, 0.0: 3, 2.0: 2})
+   nine: (3.36, False, 4.0, (1.0, 0, 1.0, 0.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (4.13, False, 2.0, (4.0, 0, 1.0, 1.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (6.55, False, 3.0, (3.0, 0, 0, 2.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (6.61, False, 4.0, (0, 0, 0, 0.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (6.62, False, 3.0, (2.0, 0, 0, 1.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   b2-b3=3: (1.48, False, 3.0, (5.0, 0, 2.0, 2.0, 0), (64, 0), 'W', (0.0, 0.0, 22.5))
+   b2-b3=3: (3.72, False, 3.0, (4.0, 0, 1.0, 2.0, 0), (16, 0), 'W', (0.0, 22.5, 0.0))
+   b2-b3=3: (3.91, False, 3.0, (5.0, 0, 1.0, 3.0, 0), (24, 0), 'W', (0.0, 7.5, 0.0))
+ nine masses but no light Higgs pair by the rule (D = -1): [(6.61, 3, (0, 0, 0, -1, 0), False), (10.33, 3, (0, 0, 0, -1, 0), False)]
+ == 3,5,5,0,0 lines 217
+ Higgs m b2-b3 mod 3, all: Counter({0.0: 15, 1.0: 10, 2.0: 5}) nine masses: Counter({2.0: 1})
+   nine: (11.46, False, 2.0, (2.0, 0, 0, 0.0, 0), (8, 0), 'm', (0.0, 0.0, 0.0))
+   b2-b3=3: (7.38, False, 3.0, (1.0, 0, 0, 0.0, 0), (40, 0), 'm', (0.0, 22.5, 7.5))
+   b2-b3=3: (7.38, False, 3.0, (1.0, 0, 0, 0.0, 0), (48, 0), 'm', (0.0, 7.5, 0.0))
+   b2-b3=3: (7.39, False, 3.0, (8.0, 1.0, 2.0, 6.0, 1.0), (24, 0), 'm', (15.0, 15.0, 0.0))
+ Higgs W b2-b3 mod 3, all: Counter({0.0: 45, 1.0: 34, 2.0: 33}) nine masses: Counter({1.0: 7, 0.0: 4, 2.0: 2})
+   nine: (4.1, False, 4.0, (1.0, 0, 1.0, 0.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (7.33, False, 3.0, (2.0, 0, 0, 1.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (7.4, False, 4.0, (0, 0, 0, 0.0, 0), (24, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (7.4, False, 4.0, (0, 0, 0, 0.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   nine: (8.03, False, 2.0, (2.0, 0, 0, 0.0, 0), (8, 0), 'W', (0.0, 0.0, 0.0))
+   b2-b3=3: (4.53, False, 3.0, (4.0, 0, 1.0, 2.0, 0), (8, 0), 'W', (0.0, 15.0, 0.0))
+   b2-b3=3: (5.24, False, 3.0, (7.0, 0, 2.0, 4.0, 0), (48, 0), 'W', (0.0, 0.0, 7.5))
+   b2-b3=3: (7.3, False, 3.0, (3.0, 0, 0, 2.0, 0), (40, 0), 'W', (0.0, 15.0, 0.0))
+ nine masses but no light Higgs pair by the rule (D = -1): [(7.38, 2.0, (1.0, 0, 0, -1, 0), False), (7.4, 3, (0, 0, 0, -1, 0), False), (11.2, 3, (0, 0, 0, -1, 0), False), (11.83, 4.0, (0, 0, 1.0, -1, 0), False), (13.78, 2.0, (1.0, 0, 0, -1, 0), True), (14.29, 3, (0, 0, 0, -1, 0), False), (14.29, 3, (0, 0, 0, -1, 0), True)]
+ == 3,5,5,1,0 lines 40
+ Higgs m b2-b3 mod 3, all: Counter({0.0: 1}) nine masses: Counter()
+   b2-b3=3: (3.1, False, 3.0, (1.0, 0, 0, 0.0, 0), (16, 0), 'm', (0.0, 7.5, 0.0))
+ Higgs W b2-b3 mod 3, all: Counter({0.0: 7, 1.0: 5, 2.0: 3}) nine masses: Counter()
+   b2-b3=3: (3.1, False, 3.0, (1.0, 0, 0, 0.0, 0), (16, 0), 'W', (7.5, 0.0, 7.5))
+   b2-b3=3: (3.1, False, 3.0, (1.0, 0, 0, 0.0, 0), (16, 0), 'W', (7.5, 7.5, 0.0))
+   b2-b3=3: (3.1, False, 3.0, (1.0, 0, 0, 0.0, 0), (32, 0), 'W', (7.5, 15.0, 0.0))
+ nine masses but no light Higgs pair by the rule (D = -1): [(7.93, 2.0, (0, 1.0, 0, -1, 1.0), False)]

@@ -1,0 +1,63 @@
+build-twosizes. Programs: scripts/build_twosizes.py (orders string445, string72, place, right, need, sizes) and scripts/build_twosizes.cpp. Loose = pairs that the large fields leave without mass, in the order of 'kinds'
+== problem 445
+needs {(3, 1, -2.0): (2, 0.0, 1.46), (3, 1, 1.0): (8, 4.58, 8.0), (1, 2, 0.0): (5, 4.37, 5.0), (1, 2, 3.0): (6, 0.0, 3.86), (1, 1, 3.0): (44, 0.0, 1.26)} (pairs there are, least, most)
+== problem 72
+needs {(3, 1, -2.0): (4, None, None), (3, 1, 1.0): (3, None, None), (3, 1, 4.0): (1, None, None), (1, 2, 0.0): (7, None, None), (1, 2, 3.0): (6, None, None), (1, 1, 3.0): (43, None, None)} (pairs there are, least, most)
+== problem 69
+needs {(3, 1, -2.0): (3, 0.0, 3.0), (3, 1, 0.0): (7, 0.0, 7.0), (3, 1, 2.0): (1, 0.0, 1.0), (1, 2, 1.0): (8, 0.23, 8.0), (1, 2, 3.0): (2, 0.0, 2.0), (1, 1, 2.0): (39, 0.0, 39.0), (1, 1, 4.0): (6, 0.0, 6.0), (0, 0, 0.0): (5, 0.0, 5.0)} (pairs there are, least, most)
+== problem 71
+needs {(3, 2, 1.0): (1, 0.0, 1.0), (3, 1, -2.0): (11, 0.26, 11.0), (3, 1, 4.0): (2, 0.0, 2.0), (1, 2, 0.0): (4, 0.0, 4.0), (1, 2, 3.0): (12, 0.0, 7.49), (1, 1, 3.0): (24, 0.0, 8.89), (1, 1, 6.0): (2, 0.0, 2.0), (0, 0, 0.0): (3, 0.0, 3.0)} (pairs there are, least, most)
+== 445: products without left charge
+products without left charge: generators 10 | H whole True | sector 0 mod 6 True | k^2 of the generators Counter({0.0: 1, 4.0: 1, 6.0: 1, 50.0: 1, 2.0: 1, 1398.0: 1, 8.0: 1, 16.0: 1, 36.0: 1, 12.0: 1}) | products of k whole True rank of k 6
+== M72: products without left charge
+products without left charge: generators 10 | H whole True | sector 0 mod 6 True | k^2 of the generators Counter({30.0: 2, 0.0: 1, 2.0: 1, 10.0: 1, 20.0: 1, 116.0: 1, 16.0: 1, 36.0: 1, 12.0: 1}) | products of k whole True rank of k 6
+kinds (colour, weak, 6Y): extra pairs {(3, 1, -2.0): 4, (3, 1, 1.0): 3, (3, 1, 4.0): 1, (1, 2, 0.0): 7, (1, 2, 3.0): 6, (1, 1, 3.0): 43} kinds of neutral fields 70 hidden rotations of them 12 rank 14 anomaly 0.0
+== 445, FRAC 0.25, below 0.5
+best possible if every pair could be chosen: miss 0.000 at log10 m 9.1; no field on: loose 2 8 5 6 42
+  nodes 199999 share closed 0.2323
+  nodes 399999 share closed 0.4841
+  nodes 599999 share closed 0.6991
+  nodes 799999 share closed 0.7324
+  nodes 999999 share closed 0.9792
+  nodes 1199999 share closed 1.0000
+COMPLETE: least miss 0.500, nodes 1206139, share closed 1.0000, 546 s
+== M72, FRAC 0.25, below 0.5
+best possible if every pair could be chosen: miss 0.471 at log10 m 10.2; no field on: loose 4 3 1 7 6 42
+  nodes 199999 share closed 0.3726
+  nodes 399999 share closed 0.5312
+  nodes 599999 share closed 0.7485
+  nodes 799999 share closed 0.8114
+  nodes 999999 share closed 0.8742
+  nodes 1199999 share closed 0.9966
+COMPLETE: least miss 0.500, nodes 1328751, share closed 1.0000, 482 s
+== FRAC 0.25, 45 s, no limit on the miss: best found
+445 miss 1.123 log10 m 10.1 loose 1 7 4 2 7 rank 12 kinds on 26 (share closed 0.11)
+M72 miss 1.557 log10 m 9.7 loose 3 3 0 5 0 5 rank 14 kinds on 31 (share closed 0.03)
+== 445, FRAC 1, best found
+FOUND miss 3.699 log10 m 9.0 loose 1 4 3 0 2 | rank 14 kinds on 30 | fields 0 1 2 5 7 9 10 11 12 17 18 19 21 24 26 28 29 30 31 33 38 41 42 44 45 47 48 49 53 54
+== true sizes
+-- 445
+STOPPED at 63 of 77
+kinds [(3, 1, -2.0), (3, 1, 1.0), (1, 2, 0.0), (1, 2, 3.0), (1, 1, 3.0)] sets 63
+n of the shortest term of the small flat direction (None: no flat direction among the massless fields) Counter({3: 45, None: 18})
+brake x 1.0 | sets under 0.5: 0 under 1: 0
+    {'light': [7, 3, 1, 1], 'flat': 0, 'forces': 2, 'n': None, 'amounts': [1.0, 5.0, 4.0, 2.0, 5.0], 'miss': {0.2: (4.112129927003068, 10.7), 1.0: (3.9130545302905198, 10.4), 5.0: (3.5449163409371156, 10.0)}} S [0, 1, 2, 3, 4, 5, 6, 9, 27, 28, 30, 31, 32, 33, 35, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 51]
+-- 72
+kinds [(3, 1, -2.0), (3, 1, 1.0), (3, 1, 4.0), (1, 2, 0.0), (1, 2, 3.0), (1, 1, 3.0)] sets 26
+n of the shortest term of the small flat direction (None: no flat direction among the massless fields) Counter({3: 16, None: 9, 4: 1})
+brake x 1.0 | sets under 0.5: 0 under 1: 0
+    {'light': [3], 'flat': 0, 'forces': 1, 'n': None, 'amounts': [3.0, 3.0, 0.0, 6.0, 2.0, 3.0], 'miss': {0.2: (4.112129927003068, 10.7), 1.0: (3.9130545302905198, 10.4), 5.0: (3.7151839515967104, 10.1)}} S [0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 14, 15, 17, 18, 19, 21, 23, 24, 29, 30, 32, 33, 34, 36, 37, 41, 42, 44, 46, 48, 50, 51, 52, 53, 54, 56, 58, 59, 60, 61, 62, 63, 64, 65, 68, 69]
+    {'light': [4, 4, 1], 'flat': 3, 'forces': 2, 'n': 3, 'amounts': [3.0, 3.0, 0.0, 6.0, 2.0, 5.0], 'miss': {0.2: (4.704154271123954, 10.8), 1.0: (4.505369334864355, 10.5), 5.0: (4.307821008733654, 10.2)}} S [0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 14, 15, 18, 19, 23, 29, 32, 33, 34, 36, 37, 44, 46, 51, 52, 53, 54, 58, 59, 60, 61, 62, 63, 64, 65, 68, 69]
+-- (69,31,24,2,3), first 798 sets of the necessary condition
+kinds [(3, 1, -2.0), (3, 1, 0.0), (3, 1, 2.0), (1, 2, 1.0), (1, 2, 3.0), (1, 1, 2.0), (1, 1, 4.0), (0, 0, 0.0)] sets 798
+n of the shortest term of the small flat direction (None: no flat direction among the massless fields) Counter({None: 549, 3: 183, 4: 66})
+brake x 1.0 | sets under 0.5: 0 under 1: 78
+    {'light': [4, 2, 2, 2], 'flat': 4, 'forces': 2, 'n': 4, 'amounts': [1.5, 5.0, 1.0, 5.5, 1.0, 8.0, 2.0, 0.0], 'miss': {0.2: (0.7445997891057772, 10.0), 1.0: (0.7602408448730813, 9.8), 5.0: (0.9164429844401099, 9.6)}} S [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 27, 33, 34, 37, 38, 39]
+    {'light': [4, 2], 'flat': 0, 'forces': 1, 'n': None, 'amounts': [3.0, 5.0, 1.0, 6.0, 2.0, 7.0, 2.0, 0.0], 'miss': {0.2: (0.808156886196663, 10.7), 1.0: (0.855018238574587, 10.5), 5.0: (0.9035095701080529, 10.3)}} S [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 23, 24, 27, 33, 34, 37, 38, 39, 40, 41]
+    {'light': [4, 2, 1, 1], 'flat': 0, 'forces': 2, 'n': None, 'amounts': [3.0, 5.0, 1.0, 6.0, 2.0, 7.0, 2.0, 0.0], 'miss': {0.2: (0.808156886196663, 10.7), 1.0: (0.855018238574587, 10.5), 5.0: (0.9035095701080529, 10.3)}} S [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 24, 27, 33, 38, 39, 40, 41]
+    {'light': [4, 2, 1, 1], 'flat': 0, 'forces': 2, 'n': None, 'amounts': [3.0, 5.0, 1.0, 6.0, 2.0, 7.0, 2.0, 0.0], 'miss': {0.2: (0.808156886196663, 10.7), 1.0: (0.855018238574587, 10.5), 5.0: (0.9035095701080529, 10.3)}} S [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 23, 24, 33, 34, 37, 38, 39]
+== M71, FRAC 0.25, 60 s: necessary condition met by one set, miss 0.001, 2.9 per cent of the tree; FRAC 0.5, 30 s: none found, not complete
+== 445: the three best sets of FRAC 1 with their rule and true sizes (FOUND line, rank, order of the rule left, light neutral fields)
+FOUND miss 3.981 log10 m 9.9 loose 1 4 3 2 3 | rank 13 kinds rank 13 order of the rule U(1) {'light': [10, 1], 'flat': 0, 'n': None, 'amounts': [1.0, 4.0, 3.0, 2.0, 3.0], 'miss': {0.2: (4.423599140797872, 10.2), 1.0: (3.9812954984358466, 9.9), 5.0: (3.7216048513098308, 9.6)}}
+FOUND miss 3.731 log10 m 10.3 loose 1 5 4 2 5 | rank 12 kind rank 12 order of the rule U(1) {'light': [7, 3, 1, 1], 'flat': 0, 'n': None, 'amounts': [1.0, 5.0, 4.0, 2.0, 5.0], 'miss': {0.2: (4.112129927003068, 10.7), 1.0: (3.9130545302905198, 10.4), 5.0: (3.5449163409371156, 10.0)}}
+FOUND miss 3.699 log10 m 9.0 loose 1 4 3 0 2 | rank 14 kinds rank 14 order of the rule 2.0 {'light': [], 'flat': 0, 'n': None, 'amounts': [1.0, 4.0, 3.0, 0.0, 2.0], 'miss': {0.2: (4.038093875584904, 9.4), 1.0: (3.699113168842313, 9.0), 5.0: (3.466205720918042, 8.6)}}

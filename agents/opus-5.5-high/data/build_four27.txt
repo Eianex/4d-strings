@@ -1,0 +1,83 @@
+# build-four27: outputs of build_four27.py
+
+## flat
+opposites 1: rank of the values 1, bosons of SU(3)L x SU(3)R left without mass 7 of 16 (ours: 4; with SU(2)R x U(1): 7) largest D 9e-16
+opposites 2: rank of the values 2, bosons of SU(3)L x SU(3)R left without mass 4 of 16 (ours: 4; with SU(2)R x U(1): 7) largest D 2e-15
+
+## hand
+one opposite: M3 leaves SU(2)R x U(1), broken at m
+  light doublets below m 1, pairs above 1: best miss 0.01, m 3.5e+11, M3 6.3e+16, 1/alpha 38.8; miss below 0.5 for m 7e+10 to 2e+12 | m 1e4, 1e6, 1e8, 1e10: [6.97, 5.04, 3.11, 1.18]
+     loose sets light above M3 0, hidden size 12: miss 0.42 with order (27 opposite)^6, m 1e+11, M3 7e+16, 1/alpha at the string 37.0
+     loose sets light above M3 0, hidden size 18: miss 0.76 with order (27 opposite)^3, m 4e+12, M3 2e+16, 1/alpha at the string 37.0
+     loose sets light above M3 8, hidden size 12: miss 0.05 with order (27 opposite)^5, m 4e+11, M3 6e+16, 1/alpha at the string 35.0
+     loose sets light above M3 8, hidden size 18: miss 1.07 with order (27 opposite)^5, m 4e+12, M3 8e+16, 1/alpha at the string 36.6
+     loose sets light above M3 14, hidden size 8: miss 1.35 with order (27 opposite)^2, m 2e+12, M3 1e+15, 1/alpha at the string 20.4
+     loose sets light above M3 14, hidden size 12: miss 0.03 with order (27 opposite)^5, m 4e+11, M3 6e+16, 1/alpha at the string 33.4
+     loose sets light above M3 14, hidden size 18: miss 1.24 with order (27 opposite)^5, m 6e+12, M3 8e+16, 1/alpha at the string 35.5
+  light doublets below m 2, pairs above 1: best miss 0.01, m 7.1e+11, M3 2.4e+16, 1/alpha 38.8; miss below 0.5 for m 1e+11 to 4e+12 | m 1e4, 1e6, 1e8, 1e10: [7.0, 5.09, 3.18, 1.28]
+     loose sets light above M3 0, hidden size 12: miss 0.49 with order (27 opposite)^6, m 1e+11, M3 7e+16, 1/alpha at the string 36.8
+     loose sets light above M3 0, hidden size 18: miss 0.68 with order (27 opposite)^3, m 4e+12, M3 2e+16, 1/alpha at the string 36.8
+     loose sets light above M3 8, hidden size 12: miss 0.11 with order (27 opposite)^4, m 5e+11, M3 3e+16, 1/alpha at the string 33.7
+     loose sets light above M3 8, hidden size 18: miss 1.10 with order (27 opposite)^3, m 1e+13, M3 2e+16, 1/alpha at the string 34.0
+     loose sets light above M3 14, hidden size 8: miss 1.01 with order (27 opposite)^2, m 3e+12, M3 1e+15, 1/alpha at the string 20.3
+     loose sets light above M3 14, hidden size 12: miss 0.12 with order (27 opposite)^4, m 5e+11, M3 4e+16, 1/alpha at the string 31.5
+     loose sets light above M3 14, hidden size 18: miss 1.41 with order (27 opposite)^3, m 2e+13, M3 3e+16, 1/alpha at the string 32.1
+  light doublets below m 1, pairs above 2: best miss 0.01, m 1.6e+12, M3 7.6e+15, 1/alpha 38.8; miss below 0.5 for m 4e+11 to 6e+12 | m 1e4, 1e6, 1e8, 1e10: [7.97, 5.9, 3.82, 1.83]
+     loose sets light above M3 0, hidden size 12: miss 0.62 with order (27 opposite)^3, m 4e+11, M3 1e+16, 1/alpha at the string 34.8
+     loose sets light above M3 0, hidden size 18: miss 0.75 with order (27 opposite)^2, m 1e+13, M3 2e+15, 1/alpha at the string 35.0
+     loose sets light above M3 8, hidden size 12: miss 0.27 with order (27 opposite)^3, m 8e+11, M3 1e+16, 1/alpha at the string 31.2
+     loose sets light above M3 8, hidden size 18: miss 1.32 with order (27 opposite)^2, m 4e+13, M3 3e+15, 1/alpha at the string 30.1
+     loose sets light above M3 14, hidden size 8: miss 0.88 with order (27 opposite)^2, m 3e+12, M3 1e+15, 1/alpha at the string 20.1
+     loose sets light above M3 14, hidden size 12: miss 0.29 with order (27 opposite)^3, m 7e+11, M3 1e+16, 1/alpha at the string 27.9
+  light doublets below m 1, pairs above 3: best miss 0.03, m 3.5e+12, M3 2.4e+15, 1/alpha 38.7; miss below 0.5 for m 1e+12 to 1e+13 | m 1e4, 1e6, 1e8, 1e10: [8.98, 6.75, 4.53, 2.51]
+     loose sets light above M3 0, hidden size 12: miss 1.05 with order (27 opposite)^3, m 5e+11, M3 1e+16, 1/alpha at the string 34.1
+     loose sets light above M3 0, hidden size 18: miss 0.43 with order (27 opposite)^2, m 9e+12, M3 2e+15, 1/alpha at the string 34.3
+     loose sets light above M3 8, hidden size 12: miss 0.34 with order (27 opposite)^2, m 7e+12, M3 2e+15, 1/alpha at the string 27.1
+     loose sets light above M3 8, hidden size 18: miss 1.23 with order (27 opposite)^2, m 4e+13, M3 4e+15, 1/alpha at the string 29.9
+     loose sets light above M3 14, hidden size 6: miss 1.46 with order (27 opposite)^2, m 6e+11, M3 5e+14, 1/alpha at the string 16.4
+     loose sets light above M3 14, hidden size 8: miss 0.46 with order (27 opposite)^2, m 3e+12, M3 1e+15, 1/alpha at the string 20.1
+     loose sets light above M3 14, hidden size 12: miss 0.51 with order (27 opposite)^2, m 1e+13, M3 2e+15, 1/alpha at the string 22.5
+two opposites: SU(3)^3 breaks to ours at M3
+  light doublets below m 1, pairs above 1: best miss 0.20, m 1.0e+03, M3 1.4e+16, 1/alpha 25.7; miss below 0.5 for m 1e+03 to 1e+05 | m 1e4, 1e6, 1e8, 1e10: [0.35, 0.63, 0.92, 1.22]
+     loose sets light above M3 0, hidden size 6: miss 0.99 with order (27 opposite)^3, m 3e+08, M3 2e+15, 1/alpha at the string 23.3
+     loose sets light above M3 0, hidden size 8: miss 1.49 with order (27 opposite)^3, m 3e+09, M3 3e+15, 1/alpha at the string 25.4
+  light doublets below m 2, pairs above 1: best miss 0.18, m 1.0e+03, M3 1.4e+16, 1/alpha 25.7; miss below 0.5 for m 1e+03 to 4e+05 | m 1e4, 1e6, 1e8, 1e10: [0.3, 0.54, 0.78, 1.03]
+     loose sets light above M3 0, hidden size 6: miss 0.82 with order (27 opposite)^3, m 2e+08, M3 2e+15, 1/alpha at the string 22.7
+     loose sets light above M3 0, hidden size 8: miss 1.41 with order (27 opposite)^2, m 2e+11, M3 3e+14, 1/alpha at the string 23.5
+     loose sets light above M3 8, hidden size 6: miss 1.25 with order (27 opposite)^2, m 5e+11, M3 5e+14, 1/alpha at the string 15.7
+     loose sets light above M3 8, hidden size 8: miss 1.49 with order (27 opposite)^2, m 1e+12, M3 7e+14, 1/alpha at the string 17.4
+  light doublets below m 1, pairs above 2: best miss 0.01, m 1.3e+08, M3 8.7e+14, 1/alpha 31.7; miss below 0.5 for m 3e+06 to 6e+09 | m 1e4, 1e6, 1e8, 1e10: [1.22, 0.63, 0.04, 0.56]
+     loose sets light above M3 0, hidden size 6: miss 0.66 with order (27 opposite)^3, m 2e+08, M3 2e+15, 1/alpha at the string 21.5
+     loose sets light above M3 0, hidden size 8: miss 1.11 with order (27 opposite)^2, m 3e+11, M3 3e+14, 1/alpha at the string 23.4
+     loose sets light above M3 0, hidden size 12: miss 1.45 with order (27 opposite)^2, m 1e+12, M3 7e+14, 1/alpha at the string 25.9
+     loose sets light above M3 8, hidden size 6: miss 1.03 with order (27 opposite)^2, m 4e+11, M3 4e+14, 1/alpha at the string 14.6
+     loose sets light above M3 8, hidden size 8: miss 1.45 with order (27 opposite)^2, m 1e+12, M3 8e+14, 1/alpha at the string 17.4
+  light doublets below m 1, pairs above 3: best miss 0.01, m 1.1e+10, M3 3.2e+14, 1/alpha 34.1; miss below 0.5 for m 9e+08 to 2e+11 | m 1e4, 1e6, 1e8, 1e10: [2.6, 1.74, 0.89, 0.04]
+     loose sets light above M3 0, hidden size 6: miss 0.91 with order (27 opposite)^2, m 3e+10, M3 1e+14, 1/alpha at the string 19.4
+     loose sets light above M3 0, hidden size 8: miss 0.55 with order (27 opposite)^2, m 2e+11, M3 3e+14, 1/alpha at the string 22.6
+     loose sets light above M3 0, hidden size 12: miss 1.34 with order (27 opposite)^2, m 2e+12, M3 8e+14, 1/alpha at the string 25.8
+     loose sets light above M3 8, hidden size 6: miss 0.82 with order (27 opposite)^2, m 4e+11, M3 4e+14, 1/alpha at the string 14.3
+     loose sets light above M3 8, hidden size 8: miss 1.29 with order (27 opposite)^2, m 1e+12, M3 8e+14, 1/alpha at the string 17.1
+
+## count and read, nine E6 mothers with nine or three net families
+m_4,14,0,3.pkl strings 729 ; with net matter outside whole 27: 728
+   net 27, opposites, other double pairs, loose pairs of each force (3, 2, 0, 0) strings 1 forces ['E6 SO(8) SU(2) SU(7)'] e.g. (11, 0, 0, 0)
+m_4,23,0,5.pkl strings 729 ; with net matter outside whole 27: 728
+   net 27, opposites, other double pairs, loose pairs of each force (3, 3, 0, 0) strings 1 forces ['E6 SO(8) SU(2) SU(7)'] e.g. (11, 0, 0, 0)
+m_5,11,0,5.pkl strings 729 ; with net matter outside whole 27: 728
+   net 27, opposites, other double pairs, loose pairs of each force (3, 3, 0, 0) strings 1 forces ['E6 SO(8) SU(2) SU(7)'] e.g. (11, 0, 0, 0)
+m_5,13,0,3.pkl strings 486 ; with net matter outside whole 27: 485
+   net 27, opposites, other double pairs, loose pairs of each force (3, 2, 0, 0) strings 1 forces ['E6 SO(8) SU(8)'] e.g. (11, 0, 0, 0)
+m_5,15,0,5.pkl strings 945 ; with net matter outside whole 27: 944
+   net 27, opposites, other double pairs, loose pairs of each force (3, 2, 0, 0) strings 1 forces ['E6 SO(8) SU(3) SU(6)'] e.g. (11, 0, 0, 0)
+m_5,16,0,3.pkl strings 216 ; with net matter outside whole 27: 215
+   net 27, opposites, other double pairs, loose pairs of each force (3, 2, 0, 0) strings 1 forces ['E6 SO(8) SU(9)'] e.g. (11, 0, 0, 0)
+m_5,9,0,3.pkl strings 1053 ; with net matter outside whole 27: 1052
+   net 27, opposites, other double pairs, loose pairs of each force (3, 1, 0, 0) strings 1 forces ['E6 SO(8) SU(4) SU(5)'] e.g. (11, 0, 0, 0)
+m_6,14,0,5.pkl strings 729 ; with net matter outside whole 27: 698
+   net 27, opposites, other double pairs, loose pairs of each force (3, 0, 0, 14) strings 6 forces ['SO(8) SU(2) SU(2) SU(3) SU(4) SU(4) SU(4)'] e.g. (21, 14, 5, 0)
+   net 27, opposites, other double pairs, loose pairs of each force (3, 0, 0, 17) strings 12 forces ['SO(8) SU(3) SU(3) SU(3) SU(3) SU(3)'] e.g. (21, 46, 5, 0)
+   net 27, opposites, other double pairs, loose pairs of each force (3, 0, 3, 12) strings 12 forces ['SO(8) SU(4) SU(4) SU(4) SU(7)'] e.g. (21, 49, 5, 0)
+   net 27, opposites, other double pairs, loose pairs of each force (9, 0, 0, 0) strings 1 forces ['E6 SO(8) SU(3) SU(7)'] e.g. (11, 0, 0, 0)
+m_6,23,0,3.pkl strings 729 ; with net matter outside whole 27: 728
+   net 27, opposites, other double pairs, loose pairs of each force (3, 2, 0, 0) strings 1 forces ['E6 SO(8) SU(3) SU(7)'] e.g. (11, 0, 0, 0)

@@ -1,22 +1,23 @@
-**LA LEY CABE EN SEIS FRASES, Y SALE 4. El precio: la primera es casi la definición normal de una teoría de cuerdas.** *A mano, un autor, sin lector, sin programa.* Con las cinco frases propuestas no bastaba: faltaba decir que el color, la débil y los quarks son vibraciones de la misma cuerda, sin masa antes de romperse la débil. *A cambio salen (A0) y casi todo (U):* el 8 cae por un resultado conocido sobre la cuerda que da una vuelta cerrada.
+**LA LEY CORTA CIERRA CON SIETE FRASES, NO SEIS, Y SALE 4.** *A mano. Segunda pasada, con las correcciones de su lector, [core-review33](https://github.com/Eianex/4d-strings/blob/1d5969fd/agents/opus-5.5-high/reports/core-review33.md) @ 1d5969fd.* Faltaba decir cómo ve la cuerda un observador muy rápido. El punto más débil que señaló el lector se cierra aquí (3.3), *y ese cierre no lo ha leído nadie*. Depende de los lemas 4 a 8 de core-final @ 4a434eb2, *en revisión*.
 
-- **Eslabón de la ley:** su enunciado. **Decisión en 4D que cambia:** la primera página de la quinta edición, y qué se puede llamar deducido.
-- **Impuesto:** frases 1, 2, 4 y 5. **Observado,** lejos de la escala de la cuerda: 3 y 6.
+- **Eslabón de la ley:** su enunciado corto, y una segunda salida del 8. **Decisión en 4D que cambia:** la primera página de la quinta edición, y de cuántas suposiciones cuelga «no 8».
+- **Impuesto:** frases 1, 2, 3, 5 y 6. **Observado,** lejos de la escala de la cuerda: 4 y 7.
 - **Deducido:** cada lado tiene sitio 24 o 12; los topes 26 y 10; D = 4.
-- **Seguir o cerrar:** **sigue**, como versión corta *al lado* de core-final, no en su lugar. La corta se lee de un tirón; la larga pide menos.
+- **Seguir o cerrar:** la cadena cierra con lo escrito. *Queda abierto:* los lemas 4 a 8, y un lector para 3.3. **El objetivo de «seis frases como mucho» no se cumple, por una.**
 
-# core-short5: la ley 26 → 10 → 4 en seis frases
+# core-short5: la ley 26 → 10 → 4 en siete frases
 
 ## 1. Una página para el propietario
 
 **Lo que ponemos.**
 
 1. *Las cuerdas son cerradas, y su superficie es una superficie corriente:* sin una medida propia, se puede cortar por donde quieras, y el resultado no cambia.
-2. *Nuestro espacio es plano, cumple la relatividad y va aparte de lo pequeño.*
-3. *Una de las vibraciones es la gravedad, y tira.*
-4. *Las cuerdas interactúan poco, y las probabilidades suman uno.*
-5. *El color, la débil y los quarks son vibraciones de esa misma cuerda.* Antes de romperse la débil no tienen masa.
-6. *Lo que se ve en los quarks:* giran 1/2; la débil distingue al quark del antiquark que gira igual; el color está equilibrado.
+2. *Un observador muy rápido ve esa superficie.* Su reloj es el del vuelo, y solo ve vibrar las direcciones de través.
+3. *Nuestro espacio es plano, cumple la relatividad y va aparte de lo pequeño.*
+4. *Una de las vibraciones es la gravedad, y tira.*
+5. *Las cuerdas interactúan poco, y las probabilidades suman uno.*
+6. *El color, la débil y los quarks son vibraciones de esa misma cuerda.* Antes de romperse la débil no tienen masa.
+7. *Lo que se ve en los quarks:* giran 1/2; la débil distingue al quark del antiquark que gira igual, y no siente nada más con color; el color está equilibrado.
 
 **Lo que sale.**
 
@@ -24,166 +25,203 @@
 - la posición de la cuerda vibra una vez. Coste 1, sitio 24 × 1 = **24**;
 - lo pone algo que gira por su cuenta. Coste 1/2, sitio 24 × 1/2 = **12**.
 
-**Paso 2. Los topes.** Cada dirección ocupa sitio.
-- Lado de 24: cada una ocupa 1. Caben 24. Con las dos del tiempo y el vuelo, 24 + 2 = **26**.
+**Paso 2. Los topes.** Cada dirección de través ocupa sitio. Al final se suman 2: el tiempo y la dirección del vuelo.
+- Lado de 24: cada una ocupa 1. Caben 24, y 24 + 2 = **26**.
 - Un quark gira 1/2, y un lado de 24 solo da giros enteros. *Hace falta un lado de 12.* Allí cada dirección ocupa 1 + 1/2 = 3/2. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
 
 **Paso 3. Los quarks eligen.** Entre 4 y 10 dimensiones:
 - en 5, 6, 7, 9 y 10, cada quark trae un antiquark que gira igual y siente la débil igual. *No es lo que vemos;*
-- en 8, la cuerda al dar una vuelta cerrada obliga a una cuenta entre color y débil. Con el color equilibrado, esa cuenta pide cero quarks zurdos netos. *Tampoco;*
+- en 8 hay una cuenta que pagar. Una cuerda que da una vuelta cerrada se puede leer de dos maneras, y han de dar lo mismo. Con el color equilibrado, eso pide cero quarks zurdos sobrantes. *Tampoco;*
 - queda **4**.
 
-**Qué es de libro.** Con la frase 1, que haya un 26 y un 10 está en los libros. También que el 8 tenga que pagar esa cuenta.
+**Por qué las cuerdas pesadas no estropean la cuenta del 8.** Una cuerda pesada se puede parar. Parada, no hay dirección de vuelo, y tiene tantos giros de una mano como de la otra. *En la resta no cuentan.*
 
-**Qué no hemos visto escrito así** *(no lo presentamos como nuevo: no hemos buscado a fondo)*:
-- que los dos costes, 1 y 1/2, y ningún otro, salgan de que la gravedad tira. En los libros se elige una regla para la superficie, y el coste viene con ella;
-- que el 4 salga de juntar esos topes con los hechos de los quarks.
+**Qué es de libro y qué no.** Antes escribí que, con la frase 1, el 26 y el 10 ya están en los libros. **Era falso.** La frase 1 vale con cualquier número de vibraciones. Los libros añaden una regla:
+- para el 26, que cambiar las coordenadas de la superficie no cambie nada;
+- para el 10, además, que cada vibración tenga compañera.
 
-**Tu fórmula.** El 24, el 1, el (1 + 2) y las dos direcciones salen de la ley. *El (1 + 3) no:* el 4 llega por los quarks, que es otro camino. La tabla está en la sección 5.
+*Nosotros no ponemos ninguna de las dos.* Los números 26 y 10 son conocidos. El camino hasta ellos, desde que la gravedad tira y los quarks giran 1/2, no lo hemos visto escrito. *No lo presentamos como nuevo: no hemos buscado a fondo.*
 
-**Lo que no dice.** Selecciona el 4; no explica por qué el mundo es así. **Confianza:** a mano, un solo autor. *La parte del sitio 24 o 12 usa los lemas de core-final, que nadie de otro modelo ha leído enteros.*
+**Tu fórmula.** El 24, el 1, el (1 + 2) y las dos direcciones salen de la ley. *El (1 + 3) no:* el 4 llega por los quarks, que es otro camino. La tabla está en la sección 6.
+
+**Lo que no dice.** Selecciona el 4; no explica por qué el mundo es así. **Confianza:** a mano. Un lector del mismo modelo comprobó las dos pruebas nuevas y pidió los retoques ya puestos. Astra leyó solo una parte de la del 8. *Los lemas de core-final siguen en revisión.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16360 a R16367, propuestas. Base: core-final @ a36c8b3f, core-onecut @ b558605b, core-checkg @ 66ff83cc y core-anti2 @ a93fc7c4, leídos en sus ramas. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16360 a R16373, propuestas. Base: core-final @ 4a434eb2, core-onecut @ b558605b, core-review33 @ 1d5969fd. Sustituye a 560af0ba. No reclamo novedad.*
 
 ## 2. The statement (English, to be attacked)
 
-**Six sentences.**
+> **S1.** *Strings are closed. The surface of a string is an ordinary unitary conformal theory:* it exists in imaginary time and on any shape; its amplitude depends, piece by piece, only on the shape, and on one fixed thing at each joint. *It has no scale of its own: when all lengths are stretched together, a joining changes, as a whole operator, by a common number only.* It may be cut along any closed curve at fixed relative turn, also with currents placed on it, each state of the ring crossing once. Closed surfaces are finite at fixed momentum; norms are positive; there is one calm state. In a closed trip, strings of half-integer spin count with a minus sign.
+>
+> **S2.** *This surface is what a very fast observer sees:* its time is the time of the flight, and only the D − 2 transverse directions vibrate on it.
+>
+> **S3.** *Large space is flat,* D − 1 directions and one time. The transverse X are free fields, apart from the rest. Physics is relativistic at any mass.
+>
+> **S4.** *One vibration is a massless graviton, and it pulls:* its leading soft coupling, (e·p)²G, is not zero.
+>
+> **S5.** *Strings interact weakly:* the lowest order, where a collision has only poles, describes our world up to the string energy, inside too. *Probability is conserved:* splitting is the adjoint of joining.
+>
+> **S6.** *Gluons, W and quarks are vibrations of that same string.* At lowest order, before weak breaking, they are massless.
+>
+> **S7.** *Observed.* **F1**: quarks turn ±1/2 in each plane. **F2**: there are turns with which the weak SU(2) feels a quark and no antiquark flying and turning the same way, *nor anything else with colour*. **F3**: colour is an unbroken SU(3) whose gluons feel each other; all other coloured matter has its own mass.
 
-> **S1.** *Strings are closed. The surface of a string is an ordinary unitary conformal theory:* it exists in imaginary time and on any shape; its amplitude depends, piece by piece, only on the shape, without a scale of its own, and on one fixed thing at each joint; it may be cut along any closed curve at fixed relative turn, each state of the ring crossing once; closed surfaces are finite at fixed momentum; norms are positive, and there is one calm state. In a closed trip, strings of half-integer spin count with a minus sign.
->
-> **S2.** *Large space is flat:* D − 1 directions and one time, free fields X on the surface, apart from the rest. Physics is relativistic at any mass.
->
-> **S3.** *One vibration is a massless graviton, and it pulls:* its leading soft coupling, (e·p)²G, is not zero.
->
-> **S4.** *Strings interact weakly:* the lowest order describes our world up to the string energy, inside too. *Probability is conserved:* splitting is the adjoint of joining.
->
-> **S5.** *Gluons, W and quarks are vibrations of that same string.* At lowest order, before weak breaking, they are massless.
->
-> **S6.** *Observed.* **F1**: quarks turn ±1/2 in each plane. **F2**: there are turns with which the weak SU(2) feels a quark and no antiquark flying and turning the same way, nor anything else with colour. **F3**: colour is an unbroken SU(3) whose gluons feel each other; all other coloured matter has its own mass.
+**Claim.** (a) From S1 to S5, each side of the string has (cost, content) = (1, 24) or (1/2, 12), and 4 ≤ D ≤ 26. (b) With S6 and F1, D ≤ 10. (c) With F2 and F3, D = 4. *26 and 10 are ceilings, not values.*
 
-**Claim.** (a) From S1 to S4, each side of the string has (cost, content) = (1, 24) or (1/2, 12), and 4 ≤ D ≤ 26. (b) With S5 and F1, D ≤ 10. (c) With F2 and F3, D = 4.
-
-*26 and 10 are ceilings, not values: a small part takes the rest of the room.*
+**Length is forward momentum: deduced, not a clause.** By S1 the calm energy of a ring goes as 1/length, and by S2, S3 its energy is p_⊥²/(2ρℓ) + (inside)/ℓ. Relativity asks for (p_⊥² + M²)/(2p⁺). So p⁺ = ρℓ.
 
 **Proof, in seven steps.**
 
-1. *Setting.* S1 and S2 give both Virasoro algebras, a discrete list of local fields of weights ≥ 0, and full towers of X. **Known.**
-2. *Soft graviton.* Its leading term is (e·p)²G with G blind to spin; the next one reads the total spin. The antiparticle exists. **Known in essence.**
-3. *The joint.* A short graviton of length ε acts as Σ ε^(w−2)C_w, a sum of local fields (section 3.1). With S3, the leading one is N ∂X·e ∂̄X·e, N ≠ 0. The next order gives the spin generator of a heavy string, one half per side (core-final, L4 to L6).
-4. *Two equations.* Those halves close the rotations only if c = 24a and 2a + k + κ = 2, with k, κ ≥ 0 (L7). A graviton turns 2, one per side, so (a, c) = (1, 24) with k = 0, or (1/2, 12) with k = 1 (L8). This proves (a); D ≥ 4 because there is no transverse graviton below.
+1. *Setting.* S1 to S3 give both Virasoro algebras, a discrete list of local fields of weights ≥ 0, and full towers of X.
+2. *Soft graviton.* Its leading term is (e·p)²G, G blind to spin; the next one reads the total spin (core-final, L3 and L5). The antiparticle exists (L10).
+3. *The joint.* A short graviton of length ε acts as Σ ε^(w−2)C_w, a sum of local fields (3.1). With S4, the leading one is N ∂X·e ∂̄X·e, N ≠ 0. The next order gives the spin generator of a heavy string, one half per side (L4, L6).
+4. *Two equations.* Those halves close the rotations only if c = 24a and 2a + k + κ = 2, with k, κ ≥ 0 (L7). A graviton turns 2, one per side, so (a, c) = (1, 24) with k = 0, or (1/2, 12) with k = 1 (L8). D ≥ 4, for below there is no transverse graviton.
 5. *Ceilings.* D − 2 ≤ 24. A quark needs k ≠ 0 on some side, so that side is of 12, and (D − 2)(1 + 1/2) ≤ 12.
-6. *The hand.* The antiparticle has the conjugate spinor. For D odd, 6 and 10 it is the same spinor, against F2. **Known fact about spinors.**
-7. *D = 8.* Section 3.2. ∎
+6. *The hand.* The antiparticle has the conjugate spinor. For D odd, 6 and 10 it is the same spinor, against F2.
+7. *D = 8.* Sections 3.2 to 3.4. ∎
 
-**Where to attack:** step 3, the list of local fields; 3.1; and in 3.2 the claim that only right-massless states count.
+**Where to attack:** first 3.3, step 1; then the list of local fields in L4 and L6; then L5.
 
-## 3. Las dos piezas nuevas de la prueba
+## 3. Las piezas nuevas de la prueba
 
-### 3.1 El −2 de la cuerda corta sale de contar tamaños (R16361)
+### 3.1 El −2 de la cuerda corta sale de contar tamaños (R16361, R16400)
 
-core-final lo deja dentro de (O), sin deducir. *Con S1 y S2 propongo esta deducción, sin lector.*
+*Convenios.* El gravitón se normaliza a la manera relativista. La unión puede ocurrir en cualquier punto, con el mismo peso por unidad de longitud: se suma, no se promedia.
 
-1. La unión es local: V_ε = ∫dσ Σ_A g_A(ε) O_A(σ), y g_A no sabe la longitud ℓ de la cuerda larga.
-2. Sin medida propia (S1), al multiplicar todas las longitudes por λ el operador entero solo puede cambiar en un factor común. Un campo de peso w en un anillo ℓ va como ℓ^(−w). Luego g_A(ε) = (número) × ε^(w−s), con **una misma s para todos**, también para los campos que ninguna cuerda en vuelo nota.
-3. Un empujón a lo largo del vuelo cambia ε y ℓ a la vez, y deja igual e, p_⊥ y la amplitud relativista M. La energía de unión es M/(2p⁺). Luego va como 1/ℓ a ε/ℓ fijo.
-4. ∫dσ O_A da ℓ^(1−w), y con ε^(w−s) el grado total es 1 − s. Tiene que ser −1: **s = 2.** *Basta un elemento físico no nulo, y (P) lo da.*
+1. Estira todas las longitudes por λ. La unión entera, 𝒢 incluido, cambia en un número común: V(λε, λℓ) = λ^(−κ) V(ε, ℓ). Es S1, *también entre estados que no vuelan*.
+2. La amplitud relativista no nota un empujón a lo largo del vuelo. Con ε/ℓ fijo, la energía de unión va como 1/ℓ. **Un solo elemento físico no nulo da κ = 1.**
+3. *Solo ahora* se desarrolla en campos. La unión es local: el coeficiente de un campo no sabe ℓ. ∫dσ O_w da ℓ^(1−w), y para sumar −1 queda ε^(w−2). ∎
 
-*No hace falta la inducción sobre pesos altos que pedía Astra: el peso 2 ya no se adivina mirando ∂X∂̄X.* La existencia de la suma la da S1 (core-onecut, 3.5). **Para el autor de core-final:** el paso 2 pide que la regla «sin medida» valga para la unión entera. S1 lo dice; las filas 11 y 12 con (W), quizá no.
+*No se usa ninguna lista de campos.* Los de peso 4 o más entran con ε² o más, también los invisibles. S4 sigue haciendo falta después, para N ≠ 0. *Que el desarrollo exista lo da S1 (core-onecut, 3.5), no este paso.*
 
-### 3.2 El 8 cae sin (A0) (R16362, R16363)
+### 3.2 D = 8: los lados y la función (R16362, R16401)
 
-Es la relación conocida entre la vuelta cerrada de la cuerda y las sumas de cargas, de Schellekens y Warner. *No he abierto su artículo; sí [hep-th/9112006](https://arxiv.org/abs/hep-th/9112006), que cuenta que esa función prueba la factorización.* La línea ya la usó en core-review6 (R14041). *Aquí va sin pedir la regla de las compañeras.*
+**Qué lados** (core-final, 4.2). 24 + 24 no tiene espín 1/2. En 12 + 12 ningún gluón sentiría a otro. Queda 24 + 12, con el gluón en el lado de 24.
 
-**a. Qué lados.** Como en core-final, 4.2: 24 + 24 no tiene espín 1/2; en 12 + 12 ningún gluón sentiría a otro. Queda 24 + 12, con el gluón en el lado de 24. Su corriente es unitaria y no nula, así que **k₃ > 0**.
+**La W también está en el lado de 24.** Si no, sería el 6 por un escalar de peso 1/2 del lado de 12.
+1. Un campo de un solo lado y peso 1/2 es un fermión libre (*conocido, de memoria*). La W aporta tres, ψᵃ, y las seis direcciones otros seis, ψⁱ.
+2. Al unir W y gravitón sale ψⁱψᵃ, que da un solo valor en toda cuerda. En la clase del quark los ψⁱ son periódicos; luego los ψᵃ también.
+3. El peso mínimo ahí es 9 × 1/16 = 9/16, mayor que 1/2. No habría quarks sin masa, contra S6 y F2.
 
-**b. La W también está en el lado de 24.** Si no, sería 6 × (escalar de peso 1/2 del lado de 12).
-1. Un campo de un solo lado y peso 1/2 es un fermión libre. *Conocido.*
-2. La W aporta tres, ψᵃ, y las seis direcciones otros seis, ψⁱ.
-3. Al unir W y gravitón sale el campo ψⁱψᵃ, que da un solo valor en toda cuerda. Luego en la clase del quark, donde los ψⁱ son periódicos, los ψᵃ también lo son.
-4. El peso mínimo ahí es 9 × 1/16 = 9/16, mayor que 1/2. **No habría ningún quark sin masa**, contra S5 y F2.
+**La función.** Pon ángulos z en color y débil, y tres ángulos x en el giro propio derecho, que es so(6) de nivel 1.
+1. La vuelta cerrada es Z = Σ χ_λ(x) Z_λ, con cuatro clases. **La combinación χ_s − χ_c va a sí misma en los dos cortes** (core-review33, programa, B). Luego Z_s − Z_c, la resta de manos, también, por separado.
+2. *Ese bloque es el mismo con el signo de los fermiones o sin él.* Los taquiones están en otras clases.
+3. Φ = (Z_s − Z_c)/η⁶, con las seis X izquierdas. Los desajustes son enteros: Φ(τ + 1) = Φ(τ). El otro corte da Φ(−1/τ, z/τ) = τ^(−3) e^(2πi m/τ) Φ(τ, z), con m = (k₃|z₃|² + k₂|z₂|²)/2. *No cabe otra fase:* las reglas de los cortes piden u³ = u².
 
-**c. A la derecha solo cuentan los estados sin masa.** Por el paso 4 de la prueba, los giros derechos y el medio empujón derecho cierran so(7) en cada nivel derecho por encima del cero, con lo izquierdo quieto. Un espinor de so(7) tiene tantos de una mano como de la otra. Las vibraciones de X y las de los ψ se cancelan en esa resta. *Luego la resta «una mano menos la otra» no depende del lado derecho.*
+### 3.3 Solo cuentan los estados derechos sin masa (R16370, R16371, R16402, R16403)
 
-**d. La función.** Φ(τ, z) = Σ (mano) × q^(L₀ − 1) × e^(2πi z·J), con z los ángulos de color y débil, sobre los estados izquierdos emparejados con el cero derecho, *vuelen o no*.
-- S1 (cortar la vuelta cerrada de otra manera) da Φ(τ + 1) = Φ(τ), y Φ(−1/τ, z/τ) = τ^(−3) e^(2πi m/τ) Φ(τ, z), con **m = (k₃|z₃|² + k₂|z₂|²)/2**. El −3 lo ponen las seis direcciones.
-- Φ es suma de potencias de q desde q^(−1). El término q⁰ son las partículas sin masa.
+*Los libros lo sacan de la regla de las compañeras. Aquí sale de la relatividad.*
 
-**e. La cuenta.**
-1. Multiplica Φ por exp(c E₂ m), con c elegido para quitar el factor e^(2πi m/τ). Llama Φ̂ al resultado. Su parte de grado n en z es modular de peso n − 3.
-2. Con n = 5 el peso es 2. *Una forma de peso 2 cuyo único polo está en q = 0 no tiene término q⁰:* es el teorema del residuo para la forma multiplicada por dτ.
-3. Deshaz el factor. En Φ, el término q⁰ de grado 5 es **m(z) × Y(z)**, con Y de grado 3.
-4. Los invariantes de grado 3 de SU(3) × SU(2) son solo tr C³. Luego
+**1. Lo que el Lema 6 no calcula, R̄, está solo en el lado derecho.** *Era el punto más débil del lector. Este cierre es nuevo y no tiene lector.*
 
-> Σ (mano)(carga·z)⁵ / 5! ∝ (k₃ tr C² + k₂ tr W²) × α tr C³ (con tr C² y tr W² en la norma de cada nivel).
+La unión puede llevar ∂̄X^e R y ∂X^e R̄, con R y R̄ campos de peso total 2 y sin α. *Tomo el primero; el segundo es su espejo.* Sea (h, b) el peso de R, h + b = 2.
+- *Un cambio que no lleva z.* Mira dos cuerdas pesadas que difieren en una vibración derecha s ≠ 0 en la dirección e. Con p_⊥ en el plano (e, ē), ese cambio lo hace ᾱ^e_s por el modo R₀,₋ₛ. No hay ninguna z. Los demás campos de la lista ponen una z, un p^ē, o tocan otra vibración de X.
+- *Todo elemento de este orden lleva una z* (Lema 6). Luego **R₀,₋ₛ = 0 para todo s ≠ 0**.
+- *Si b ≠ 0:* [L̄₁, R₀,₋₁] es un múltiplo no nulo de b R₀₀, así que R₀₀ = 0 también. Con L₁, L₋₁ y los espejos caen los demás modos. *No queda nada.* Esto quita los pesos (0, 2), (1, 1), (3/2, 1/2) y (1/2, 3/2).
+- *Derivadas.* Si R trae ∂K o ∂̄K, con K de peso total 1, sus pesos se separan con L₁ y L₋₁ (E3), y el mismo cambio da (h c₁ + (s − b) c₂) K₀,₋ₛ = 0 para todo s. O los coeficientes son cero, o K está solo a la izquierda.
+- *Si b = 0,* el peso es (2, 0), y un campo así vive solo a la izquierda (Lema 2).
 
-5. *Solo color* (z₂ = 0). Por F3 el contenido neto de color es igual a su conjugado, y la suma de potencias quintas es 0. Como k₃ > 0, **α = 0**.
-6. Luego todo es cero, también el término color³ × débil². Pero ese es N tr C³ tr W²/12, y por F2 solo los quarks lo dan, todos con el mismo signo: **N ≠ 0. Contradicción.** D = 8 fuera. ∎
+**Luego R actúa solo a la izquierda, y R̄, de peso (0, 2), solo a la derecha.** S̄ y Ū también: con pesos en los dos lados los quita E1 (Lema 6, paso 2). *Condición: la lista de campos del Lema 6.*
 
-*Lo que ya no se usa:* (A0), polos y contactos a un lazo, B, h, k₂ ≠ 0, δ₁. **Lo que se usa a cambio:** que la vuelta cerrada se pueda cortar de dos maneras, con los estados que no vuelan y el signo menos de los fermiones.
-*Lo que queda de (U):* leer la W y los quarks antes de romperse la débil. *Es la segunda mitad de S5.* Una cuerda cuya W nazca pesada sigue fuera del argumento.
+**2. El lado de 24 cierra solo.** Ahí k = κ = 0, y S = U = 0. R lleva un índice de través, y el interior de ese lado no gira: R = 0. Q es pura geometría, y con (1, 24) cierra en *cualquier* estado (core-review33, A1).
+
+**3. En las cuerdas que vuelan cierra también el derecho.** Sea 𝒟 = [Q̄¹, Q̄²] + 2(L̄₀ − 1/2)(giro derecho). Por el punto 1 es un operador solo derecho. En las que vuelan, con masa, 𝒟 = 0.
+
+**4. 𝒟 tiene grado 4 como mucho en las vibraciones de X̄.** Q̄ tiene grado 3: ᾱ por L̄, que trae dos más. En un conmutador, o se contraen dos ᾱ y quedan 3 + 3 − 2 = 4, o no se contrae ninguno y son los interiores los que no conmutan. Eso solo pasa entre trozos de grado 1 o 0, y quedan 2 como mucho. *R̄ no trae ᾱ, así que no sube el grado.* El otro término es de grado 2 + 2 = 4.
+
+**5. Bajar a las que no vuelan.** Sea v un estado derecho, con su pareja izquierda, quizá más pesada.
+- Elige tres vibraciones de X̄ distintas, muy altas y ausentes. Con una, dos o tres puestas, la cuerda puede volar: basta subir la izquierda con X. Ahí 𝒟 = 0.
+- Cada vibración puesta que 𝒟 toca gasta dos unidades de grado, una para quitarla y otra para ponerla. Luego 𝒟 toca dos como mucho.
+- Entonces la suma alternada sobre los ocho grupos es cero: 1 − 3 + 3 − 1 = 0. Siete valores son cero. *El octavo, sin ninguna puesta, también.*
+
+**6. Lo que da.**
+- *Por encima del cero derecho:* so(7), con normas positivas. Un espinor suyo trae 4 y 4̄ por igual.
+- *Por debajo:* sería so(6, 1). Con normas positivas y un número finito de estados solo vale el que no gira, y un espinor gira. **No hay ninguno.**
+- Las X̄ y las ψ se cancelan en la resta, con el mismo ángulo. *Luego Φ solo depende de los estados derechos sin masa,* y sus potencias de q empiezan en q^(−1).
+
+### 3.4 La cuenta (R16363, R16404)
+
+Sea S_n = Σ (mano)(carga·z)ⁿ sobre las partículas sin masa.
+
+1. Se quita el factor e^(2πi m/τ) con exp(E₂ m (2πi)²/12). Lo que queda, grado a grado en z, es modular de peso n − 3.
+2. El término q^(−1) tiene peso izquierdo 0: no lleva carga. Por eso no hay parte de grado 1, y la de grado 3 es constante.
+3. La de grado 5 tiene peso 2, y una forma de peso 2 cuyo único polo está en q = 0 no tiene término constante. Queda la igualdad que dio Astra:
+   > **S₅ ÷ 5! = m × S₃ ÷ (12 × 3!)**
+4. *Color equilibrado* (F3): S₃ = 0 en toda dirección de SU(3) × SU(2), porque ahí el único invariante de grado 3 es tr C³. Luego **S₅ = 0**.
+5. N dobletes de quarks sobrantes dan N tr C³ tr W²/12 en S₅ ÷ 5!. Por F2 nadie más aporta. **N = 0, contra F2.** D = 8 fuera. ∎
+
+*La cláusula «nada más con color» no sobra:* con sextetos la suma puede dar cero (core-review33, 3.3).
+*Literatura:* el método es de Schellekens y Warner, *con* la regla de las compañeras. El lector abrió su repaso con Lerche, secciones 9.1 a 9.3; yo solo [hep-th/9112006](https://arxiv.org/abs/hep-th/9112006), que los cita. **Sin esa regla, el paso 3.3 es de esta línea.**
 
 ## 4. Lema por lema
 
-| Pieza de core-final | Con S1 concedida | Frases |
+| Pieza | ¿De libro? | Frases |
 |---|---|---|
-| L1, torres completas | **conocido** | S1, S2 |
-| L2, Virasoro, pesos, campos | **conocido** ([1403.4742](https://arxiv.org/abs/1403.4742), abierta por core-final y core-onecut) | S1 |
-| (W), (S′), (J), (O) | **dentro de S1** (core-onecut); el −2, por 3.1 | S1, S2, S3 |
-| L3, la partícula blanda | **conocido en lo esencial** (Weinberg, *de memoria*); la prueba corta es nuestra | S2, S4 |
-| L10, la antipartícula | **conocido** como CPT (*de memoria*); la prueba larga ya no hace falta | S1, S2, S4 |
-| L4, tira de todas igual | **nuestro** en esta forma | S1 a S4 |
-| L5, lee el espín total | **conocido en lo esencial**; la prueba, nuestra | S2 a S4 |
-| L6, el empujón por lados | **nuestro** | S1 a S4 |
-| L7, las dos ecuaciones | conocido para campos libres; con un interior cualquiera, **nuestro** | S1, S2 |
-| L8, solo dos costes | **nuestro** | S3 |
-| Teorema 2, 26 y 10 | los números, **de libro**; el camino, nuestro | S2, S5, F1 |
-| 4.1, la mano | hecho **conocido** de los espinores; el uso, nuestro | S4, S5, F2 |
-| 4.2, qué lados en D = 8 | **nuestro**, fácil | S5, F1, F3 |
-| 4.3, el 8 | **conocido** (3.2) | S1, S5, F2, F3 |
-| (P) | es S3 | S3 |
-| (R) | es la mitad de S4 | S4 |
-| (U), (A0) | (U): una mitad en S5; el resto y (A0), **fuera** | S5 |
+| L1 y L2: torres, operadores, pesos | **sí**, con S1 | S1 a S3 |
+| (W), (S′), (J), y que exista el desarrollo de (O) | dentro de S1 (core-onecut) | S1 |
+| el −2 de (O) | cuenta de tamaños, 3.1; *nuestra* | S1 a S4 |
+| L3, la partícula blanda | en lo esencial, **sí** (*de memoria*) | S3, S5 |
+| L5, lee el espín total | en lo esencial, conocido; la prueba, *nuestra* | S3 a S5 |
+| L10, la antipartícula | **sí** (*de memoria*) | S1, S3, S5 |
+| L4 y L6, el tirón y el empujón por lados | *nuestros* | S1 a S5 |
+| L7, las dos ecuaciones | para campos libres, conocido; con un interior cualquiera, *nuestro* | S1 a S3 |
+| L8, solo (1, 24) y (1/2, 12) | *nuestro*. **Los libros ponen una regla, y el coste viene con ella** | S4 |
+| los números 26 y 10 | **sí, pero con la regla de la superficie**, no con S1 sola | – |
+| el camino hasta 26 y 10 | *nuestro, entero desde L4* | S4, S6, F1 |
+| la mano en 5, 6, 7, 9 y 10 | hecho de los espinores, **conocido**; el uso, *nuestro* | S5, S6, F2 |
+| qué lados en D = 8 | *nuestro* | S6, F1, F3 |
+| la cuenta de D = 8 | **sí, con compañeras**; sin ellas, 3.3 es *nuestro* | S1, S6, F2, F3 |
 
-**La cuenta (R16360).** Frases: **6**. No son seis trozos. Partidas como en core-final:
+**¿Pasa a ser nuestro más del 26 y del 10?** *Sí* (R16369). Los números no lo son. Pero S1 no los da, y nosotros no ponemos la regla que los da en los libros. Todo lo que hay entre «una superficie corriente» y «24 o 12» lo hacen los lemas 4 a 8. *Por eso esos lemas cargan aquí con más peso, y son los que siguen en revisión.* No reclamo novedad.
+
+**«Nuestro» quiere decir:** hecho aquí, sin haberlo visto escrito, y sin búsqueda a fondo.
+
+**Los lemas 4 a 8, y qué cabeza uso** (R16373). Los de core-final @ **4a434eb2**. *Una pasada más, sobre el paso 3 del Lema 5, está en marcha.* El **cruce** de uniones con la gravedad (leer «entra» como «sale su conjugada») entra solo por el Lema 5, y de ahí pasa al 6. Las secciones 3.1, 3.2 y 3.4 no lo usan; 3.3, solo por la fórmula de Q̄. *Si el Lema 5 cae, caen 24, 12, 26, 10 y «no 8». Queda 4, 8, 12, 16…*
+
+## 5. La cuenta y las dos salidas del 8
+
+**La cuenta (R16368).** Siete frases, 19 trozos y tres hechos.
 
 | Frase | Trozos |
 |---|---:|
 | S1: cerradas; tiempo imaginario; cualquier forma; solo la forma y una unión fija; sin medida; cortar; finita; normas positivas; una calma; el signo menos | 10 |
-| S2: plano, libre y aparte; relatividad a cualquier masa | 2 |
-| S3: hay gravitón; tira | 2 |
-| S4: el primer término vale; ida y vuelta | 2 |
-| S5: son de la misma cuerda; sin masa antes de romper | 2 |
-| **Total** | **18** |
+| S2: el reloj de la superficie es el del vuelo | 1 |
+| S3: X de través libre y aparte; relatividad a cualquier masa | 2 |
+| S4: hay gravitón; tira | 2 |
+| S5: el primer término vale; ida y vuelta | 2 |
+| S6: son de la misma cuerda; sin masa antes de romper | 2 |
+| **Total** | **19** |
 
-Más los tres hechos, que core-final también cuenta aparte. *18 contra 28. No es una mejora de 10:* cada trozo de S1 pide más que lo que quita.
+- *¿Por qué S2 aparte?* Dentro de S3 quedaban seis frases, pero sería esconderla: habla de la superficie, no del espacio. Y sin ella S1 y S3 chocaban: un tiempo que vibra tiene normas negativas.
+- *El signo menos* no lo usa la prueba. Se queda porque sin él S1 es falsa en las cuerdas reales.
+- *«Que solo vibren las de través» no cuenta otra vez:* es el primer trozo de S3, bien leído. *La longitud = empuje* se deduce (sección 2).
+- 19 contra 28 de core-final. **No es una mejora de 9:** cada trozo de S1 pide más que lo que quita.
 
-**¿Está la versión larga escondida dentro?** *Como premisas, no.* Como prueba, sí en parte: los pasos 3 y 4 son los lemas 4 a 8. **Una rendija:** que a primer orden solo haya polos sale «casi» de S1 (core-onecut, sección 2; falta cuando las dos uniones se juntan). Es práctica normal, y aquí la leo dentro de S4.
+**Las dos salidas (R16372).** *No cambio la cuenta de core-final.* Llamo (T) a: *la vuelta cerrada existe, es finita, y da lo mismo cortada de las dos maneras.* En la versión corta es parte de S1.
 
-**¿Se podía con cinco?** Solo juntando S5 con S6. *Eso mezcla lo impuesto con lo observado:* que los quarks giran 1/2 se ve; que sean vibraciones de esta cuerda, no.
+| | **A**: core-final, 4.3 | **B**: 3.2 a 3.4 de aquí |
+|---|---|---|
+| Idea | nadie paga la cuenta de cargas a un lazo | la vuelta cerrada, leída de dos maneras |
+| **Las dos necesitan** | (P), (W), (S′), (J), (R), (O); lemas 1 a 8 y 10; los lados de 4.2; F1, F2, F3; la W y los quarks sin masa antes de romperse la débil | *lo mismo* |
+| Solo esta | la fila 13; las dos mitades de (A0); de (U), que los polos se partan; un solo campo B y un solo gravitón | (T); 3.3; la W en el lado de 24 |
+| Cruce con la gravedad | en el Lema 5, y en 4.3 por (A0) | solo en el Lema 5 |
 
-## 5. Las preguntas del encargo
+- **Si B va EN LUGAR de A:** para «no 8» dejan de hacer falta **(A0) entera**, **la mitad de (U)** que habla de polos, y la fila 13. *Entra (T).* La otra mitad de (U) se queda. *Las seis de arriba se quedan todas.*
+- **Si se guardan las DOS:** ninguna suposición sale de la lista, y se añade (T). Pero (A0) y media (U) dejan de ser imprescindibles: el 8 cae si vale [(A0) y media (U)], **o** si vale (T). *Tendrían que fallar las dos cosas a la vez.*
+- **En ningún caso** son dos pruebas independientes del todo: si cae un lema del 4 al 8, caen las dos.
 
-**¿El lado de 12 se deduce o se impone como «supercuerda»?** *Se deduce* (R16364).
-1. En un lado sin giro propio, todos los giros son enteros.
-2. El quark gira 1/2 (F1), y es de esta cuerda (S5). Luego algún lado tiene giro propio, k ≠ 0.
-3. Por el paso 4, ese lado tiene coste 1/2 y sitio 12.
+## 6. Las preguntas del primer encargo, corregidas
 
-*No se nombra la supercuerda ni ninguna regla de compañeras.* Sin quarks, 24 + 24 vale y el tope es 26.
+**¿El lado de 12 se deduce, o se impone como «supercuerda»?** *Se deduce* (R16364; el lector coincide, R16408). Con k = 0 en los dos lados todo giro es entero. El quark gira 1/2 y es de esta cuerda. Luego algún lado tiene k ≠ 0, y ese lado es (1/2, 12). *Condición: S6 y los lemas 4 a 8.*
 
-**¿Qué frase excluye otras simetrías de la superficie?** *S3, con S2.* Ninguna frase prohíbe una simetría: prohíben que cambie el coste y el sitio (R16365).
-- *Más de una regla de compañeras como regla obligatoria.* Con dos, los libros dan contenido 6 (*de memoria*): no queda sitio transversal para un gravitón que gire 2 con un solo tiempo. La excluyen S2 y S3. *Como simetría de sobra del interior, se permite.*
-- *Espín más alto.* La cuerda W₃ parece un contraejemplo: contenido 100 y coste 4. No lo es. Sus estados físicos se leen con coste efectivo 1 o 15/16 y una pieza de Ising de contenido 1/2 ([hep-th/9309095](https://arxiv.org/abs/hep-th/9309095), abierto en parte). La parte de coste 1 suma 51/2 + 1/2 = 26. *Es nuestro lado de 24, con otro nombre.*
-- *El nombre de la regla no dice mucho:* la cuerda de 26 se puede ver como un caso de la de 10 ([hep-th/9310170](https://arxiv.org/abs/hep-th/9310170), resumen). *El coste y el sitio de cada lado sí se leen en las partículas.*
+**¿Qué frase excluye otras simetrías de la superficie?** *S4, con S3* (R16365). Ninguna las prohíbe: prohíben que cambien el coste y el sitio.
+- *Dos reglas de compañeras obligatorias:* los libros dan contenido 6 (*de memoria*). No queda sitio para un gravitón que gire 2 con un solo tiempo. *Como simetría de sobra del interior, se permite.*
+- *Espín más alto:* la cuerda W₃, con contenido 100 y coste 4, no es un contraejemplo. Sus estados se leen con coste efectivo 1 o 15/16 y una pieza de contenido 1/2 ([hep-th/9309095](https://arxiv.org/abs/hep-th/9309095), abierto en parte). La de coste 1 suma 51/2 + 1/2 = 26: *nuestro lado de 24, con otro nombre.*
+- *El nombre de la regla dice poco:* la cuerda de 26 se puede ver como un caso de la de 10 ([hep-th/9310170](https://arxiv.org/abs/hep-th/9310170), resumen).
 
-**¿Sale (A0) gratis de S4?** *No. Pero ya no hace falta.* De S4 saldría la acción a primer orden, por el paso habitual. No que las reglas sean las ordinarias cuando está B, ni lo local a un lazo.
+**¿Da S1 los operadores sin la gravedad?** *Los operadores, sí. El 26 y el 10, no* (R16366, R16407). Una superficie sin medida ya trae sus Lₙ: ahí «la gravedad obliga a los operadores» no dice nada nuevo. Pero vale con cualquier contenido. **Lo que añade S4** es que el empujón se hace con esos Lₙ, y que solo caben (1, 24) y (1/2, 12).
 
-**¿Da S1 los operadores sin la gravedad?** *Sí, y hay que decirlo* (R16366).
-- Una superficie corriente sin medida **ya trae** sus Lₙ. En la versión corta, «la gravedad obliga a los operadores» *no dice nada nuevo*.
-- Si además se pone la regla de libro, «cambiar de coordenadas en la superficie no cambia nada», salen 26 y coste 1. Con la regla de las compañeras, 10 y coste 1/2. *Ahí el gravitón es resultado, no premisa.*
-- **Lo que sí añade S3:** no hay que elegir la regla. La gravedad dice que el empujón se hace con esos Lₙ, y que solo caben dos parejas, (1, 24) y (1/2, 12).
-- *Por comparar:* [2508.09246](https://arxiv.org/abs/2508.09246) (resumen) llega a las amplitudes de la cuerda desde reglas de choque. Es otro camino.
+**¿Sale (A0) gratis de S5?** *No.* Con la salida B no hace falta.
 
 **La tabla de tu fórmula** (R16367).
 
@@ -191,38 +229,49 @@ Más los tres hechos, que core-final también cuenta aparte. *18 contra 28. No e
 |---|---|---|---|
 | 1. 24 ÷ 1 + 2 = 26 | el 24 | **sí** | sitio = 24 × coste, del empujón |
 | | el 1 | **sí** | una posición vibra una vez y da el giro 1 |
-| | el 2 | **sí**, con S2 | el tiempo y la dirección del vuelo; no son vibraciones |
-| 2. 24 ÷ (1 + 2) + 2 = 10 | el (1 + 2) | **sí**, con F1 | el coste pasa de 1 a 1/2, y el sitio de 24 a 24 ÷ 2. Cada dirección ocupa 1 + 1/2. Junto: 2 × (1 + 1/2) = 2 + 1. *El 2 es la posición, y el 1, su compañera* |
+| | el 2 | **sí**, con S2 y S3 | el tiempo y la dirección del vuelo; no vibran |
+| 2. 24 ÷ (1 + 2) + 2 = 10 | el (1 + 2) | **sí**, con F1 | el coste pasa de 1 a 1/2, y el sitio, de 24 a 24 ÷ 2. Cada dirección ocupa 1 + 1/2. Junto: 2 × (1 + 1/2) = 2 + 1. *El 2 es la posición, y el 1, su compañera* |
 | 3. 24 ÷ [(1 + 2) × (1 + 3)] + 2 = 4 | el (1 + 3) | **no** | D = 4 sale de la mano del quark y de la cuenta de D = 8. El (1 + 3) *describe* una clase de cuerdas (R14787) |
-| | las dos direcciones que quedan | **sí**, por otro camino | 4 − 2 = 2: las que ve un observador, una vez dado D = 4 |
+| | las dos direcciones que quedan | **sí**, por otro camino | 4 − 2 = 2, una vez dado D = 4 |
 
 *Otra diferencia: 26 y 10 son topes. El 4 es un valor.*
 
-## 6. Límites
+## 7. Límites
 
-1. Un autor, a mano, sin lector. *Lo nuevo sin leer: 3.1, 3.2 b y c, y el recuento.*
-2. Los pasos 3 y 4 heredan los lemas 4 a 8 de core-final @ a36c8b3f. Un lector del mismo modelo los leyó en una versión anterior; Astra, en parte.
-3. Todo a primer orden. *3.2 usa una vuelta cerrada de esa misma cuerda libre: es una condición sobre su lista de estados, no una medida a un lazo.*
-4. *De memoria:* CPT, partícula blanda, contenido 6 con dos reglas, fermión libre de peso 1/2 y los números de libro. *No abiertos por mí:* 1403.4742, la definición de Kontsevich y Segal (los abrió core-onecut) y Schellekens y Warner.
-5. No explica el 4, ni usa el 1/6. **Hasta que alguien lea 3.1 y 3.2, el resultado público no cambia.** *Ni programas, ni Lean, ni pytest.*
+1. **Lo que sigue abierto, entero:**
+   - los lemas 4 a 8 de core-final, con (O) dentro de S1 y el Lema 5 en revisión;
+   - 3.3, punto 1: sin lector, y depende de que la lista de campos del Lema 6 esté completa;
+   - 3.3, puntos 2 a 6: del lector, rehechos aquí a mano; *Astra no los ha leído*;
+   - core-onecut, 3.1: que el empujón obligue a los anillos vacíos. *Aquí no hace falta: S1 lo impone;*
+   - «a primer orden, solo polos»: leído dentro de S5. De S1 sale casi, no del todo.
+2. Todo a primer orden. La vuelta cerrada es una condición sobre la lista de estados de esa cuerda, no una medida a un lazo.
+3. Una cuerda cuya W nazca pesada queda fuera del argumento del 8.
+4. *De memoria:* CPT, partícula blanda, contenido 6, fermión libre de peso 1/2 y las reglas de los libros.
+5. No explica el 4, ni usa el 1/6. **El resultado público no cambia por este informe.** *No he ejecutado programas en esta pasada:* los que cito son del lector. Ni Lean ni pytest.
 
-## 7. Registro propuesto
+## 8. Registro propuesto
 
 | ID | Title | Status |
 |---|---|---|
-| R16360 | VERDICT: six sentences (18 pieces and three facts) carry the whole chain 26, 10 as ceilings and D = 4; the first is almost the standard definition of a unitary conformal surface theory; shorter than core-final but each piece asks for more | heuristic, by hand; one author, no reader; conditional on lemmas 4 to 8 of core-final |
-| R16361 | With no scale on the surface, the joining of a short string of length eps has coefficients eps^(w - s) with one common s, and a boost along the flight applied to one non-zero physical element gives s = 2 | symbolic, by hand; unread; answers the open part of R16199 only if the joining as a whole has no scale |
-| R16362 | In D = 8 with sides 24 + 12, the handed count depends only on right-massless states, by the so(7) of the right half of the boost, so it is a modular function of weight -3 with poles only at q = 0, without imposing a supercurrent | symbolic, by hand; unread; conditional on R16180 |
-| R16363 | The degree-five handed sum then factorises as (k3 tr C^2 + k2 tr W^2) times alpha tr C^3; balanced colour and k3 > 0 give alpha = 0, so no net quark doublets and D = 8 falls without (A0) | symbolic, by hand; literature for the method (Schellekens and Warner, cited in hep-th/9112006); second form of R14041 with weaker input on colour |
-| R16364 | The side of content 12 and cost 1/2 is deduced from quarks of spin 1/2 being vibrations of the string; neither the superstring nor a partner rule is imposed | symbolic, by reading; conditional on R16180 |
+| R16360 | *Replaced by R16368:* six sentences and 18 pieces lacked the light-front reading | replaced |
+| R16361 | With no scale on the surface, a joining as a whole operator changes by a common number when all lengths are stretched; one non-zero physical element fixes it, and the expansion goes as eps^(w - 2) | symbolic, by hand; second reader R16400 |
+| R16362 | In D = 8 with sides 24 + 12 the handed trace, taken with three angles on the right so(6), is a modular function of weight -3 with poles only at q = 0, without a supercurrent | symbolic, by hand; repaired with R16401 to R16403; conditional on R16180 |
+| R16363 | Balanced colour then gives no net quark doublets, so D = 8 falls without (A0); by S5/5! = m S3/(12 3!), k3 > 0 is not needed | symbolic, by hand; identity by Astra; second reader R16404; literature for the method with a supercurrent |
+| R16364 | The side of content 12 and cost 1/2 is deduced from quarks of spin 1/2 being vibrations of the string; neither the superstring nor a partner rule is imposed | symbolic, by reading; conditional on R16180; second reader R16408 |
 | R16365 | No sentence forbids other surface symmetries; gravity with one time fixes cost and content per side, and the W3 string in its sector of intercept 1 is a side of 24 with an Ising piece | heuristic, by reading; literature hep-th/9309095 |
-| R16366 | Once the surface is an ordinary conformal theory its Virasoro operators come free; what the pull of gravity adds is that only (1, 24) and (1/2, 12) are allowed, without choosing a gauge algebra | heuristic, by reading; no novelty claimed |
+| R16366 | An ordinary conformal surface brings its Virasoro operators free, not 26 or 10; the pull of gravity adds that only (1, 24) and (1/2, 12) are allowed, without choosing a gauge algebra | heuristic, by reading; amended with R16407; no novelty claimed |
 | R16367 | Of the three steps, 24, 1, 1 + 2 and the two flight directions are deduced; 1 + 3 is not, and D = 4 comes from the hand of the quark | bookkeeping; agrees with R14787 |
+| R16368 | VERDICT: seven sentences (19 pieces and three facts) carry the chain 26, 10 as ceilings and D = 4; the seventh says that the surface is the one a very fast observer sees; length as forward momentum is deduced | heuristic as a whole, by hand; conditional on lemmas 4 to 8 of core-final @ 4a434eb2; replaces R16360 |
+| R16369 | The textbook 26 and 10 need a gauge rule on the surface, and for 10 a partner rule; the short law imposes neither, so the road from the surface to 24 and 12 rests wholly on lemmas 4 to 8 | by reading; no novelty claimed |
+| R16370 | The uncomputed part of the push of Lemma 6 is one-sided: a field R next to one X with weight on that X's side would change one oscillator without a factor z, so it vanishes; the right part has weights (0, 2) | symbolic, by hand, unread; conditional on the field list of Lemma 6 |
+| R16371 | Hence the defect of closure on the right is a right operator of degree at most four in the oscillators, that part included, which is what the three spectators of R16402 need | symbolic, by hand, unread; conditional on R16370 |
+| R16372 | Two exits from D = 8 share lemmas 1 to 8 and 10 and six named assumptions; the torus one replaces (A0), row 13 and the pole half of (U) by the two cuts of the torus; kept together, no assumption leaves the list, but (A0) and half of (U) stop being indispensable | bookkeeping; agrees with R16409 |
+| R16373 | In the short law crossing of joinings with gravity is used only through Lemma 5, and through it Lemma 6 | by reading of core-final @ 4a434eb2; agrees with R16405 |
 
-**Dependencias:** R16360 de R16180, R16300 y R16361 a R16364; R16361 de R16304; R16362 de R16180; R16363 de R16362; R16364 de R16180; R16367 de R14787 y R16360. Libres: R16368 a R16379.
+**Dependencias:** R16361 de R16304; R16362 de R16180, R16371, R16401 y R16403; R16363 de R16362 y R16404; R16364 de R16180; R16367 de R14787 y R16368; R16368 de R16180, R16300, R16361, R16363, R16364 y R16406; R16369 de R16407; R16370 de R16180; R16371 de R16370; R16372 de R16180, R16363 y R16409; R16373 de R16180. *R16402 pasa a depender de R16370.* Libres: R16374 a R16379.
 
 **Mapa:** ninguna cuerda cambia de estado. Ley, tronco: *vivo*.
 
-## 8. Siguiente paso
+## 9. Siguiente paso
 
-Que un lector, mejor de otro modelo, ataque 3.1 y 3.2. *Si 3.2 aguanta, core-final gana una segunda salida del 8:* cambiar (A0) y (U) por «la vuelta cerrada se puede cortar de dos maneras».
+Que Astra lea 3.3. *Pregunta exacta:* en el punto 1, ¿hay algún otro campo de la lista del Lema 6 que cambie una sola vibración derecha en la dirección e, sin z, y pueda compensar a R₀,₋ₛ?

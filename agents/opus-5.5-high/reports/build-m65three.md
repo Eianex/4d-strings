@@ -24,3 +24,12 @@ Dos copias a la vista, fuerza oculta SU(3), factor de delante puesto a 1. La reb
 7. *F = 0* con los productos de tres, seis y nueve campos, o lo que falte medido.
 
 **Qué se cuenta.** La fracción de vacíos que pasa cada condición y las dos distribuciones enteras, separación y gravitino. *No* el mejor punto.
+
+## B. Primera tanda, con acoplos sorteados (guardada, no se amplía)
+
+Los productos de seis y nueve campos van *sorteados*. Los de tres, sorteados al principio y exactos después (`build-m65coef`).
+
+- **La energía completa.** Los productos permitidos se construyen con invariantes de todas las fuerzas de la cuerda. En la SU(3), 50 campos encendidos, hay 28 productos de tres, 647 + 865 de seis y 28471 de nueve. Está todo lo que las cargas permiten para las masas. *(numerical)*
+- **Corrección a [build-m65two](build-m65two.md).** Allí los productos de seis eran solo productos de dos cúbicos. Faltaba la traza única (A B C A' B' C').
+- **Tamaño por número de campos**, con valores de hasta 0,5: cada escalón de tres campos baja F entre 3 y 10 veces. Los de doce empujan 0,002 o menos.
+- **Los vacíos no tienen todo encendido.** Quedan de 24 a 38 campos de 50, y siempre alguna pareja oculta casi sin masa: rebaja de 10⁻¹³ o menor. Ninguno pasa.

@@ -1,0 +1,10 @@
+D = 4, M = 0.0: real points with q0 = +0.39 and -0.97
+D = 4, M = 1.0: real points with q0 = +1.18 and -1.37
+D = 10, M = 0.0: real points with q0 = +0.97 and -1.20
+D = 10, M = 1.0: real points with q0 = +1.58 and -1.82
+D = 4: 1 states, Y turns opposite to X; massive: 2, same set
+D = 6: 2 states, Y turns like X; massive: 4, same set
+D = 8: 4 states, Y turns opposite to X; massive: 8, same set
+D = 10: 8 states, Y turns like X; massive: 16, same set
+outer p+ keep a positive real part along the half turn of k+
+double joining at x = 0: (a + b)**2 with k+ = a + b

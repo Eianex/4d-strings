@@ -1,0 +1,6 @@
+k+ = +0.7: slopes +0.7000, +0.0000; the A-B' joining is the first
+k+ = -0.7: slopes -0.7000, -0.0000; the A-B' joining is the last
+D = 4: antiparticle hand opposite
+D = 6: antiparticle hand same
+D = 8: antiparticle hand opposite
+D = 10: antiparticle hand same

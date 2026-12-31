@@ -6,6 +6,8 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17582 a R17590 y R17659 a R17661, solo propuestas. Un autor, sin lector, nivel árbol salvo las fuerzas (un lazo). Programa: [build_color.py](../scripts/build_color.py). Salidas: [build_color.txt](../data/build_color.txt) y [build_color.json](../data/build_color.json). Viene de [build-deep](build-deep.md).
 
+> **Corrección (build-tie6, R17666, propuesta).** La tabla del paso 5 pone a la escala de la cuerda las partículas que ganan masa con un solo escalar. En realidad pesan como v, y varias llevan fuerza débil. Con v = 0,17 veces la escala de la cuerda, los cuatro (6) tendrían que pesar unos 2000 GeV, no 10⁹. El ajuste existe, pero es mucho menos cómodo, y como prueba sin ajustar falla: ver [build-tie6](build-tie6.md).
+
 ## 1. Una página para el propietario
 
 **Paso 1. La duda sobre D16.** D16 tiene una fuerza oculta, SU(8), parecida a la de color pero con ocho cargas. Sus partículas con carga 8 son, además, dobletes de nuestra fuerza débil. Las del signo contrario no existen: lo que equilibra las cuentas es un campo antisimétrico, el (28). Así que, mientras SU(8) siga entera, esas partículas *no pueden tener masa a ningún orden*.

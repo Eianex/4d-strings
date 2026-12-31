@@ -11642,7 +11642,8 @@ def test_r15900_r16731_integration_102() -> None:
     # core-twocuts: one light family in D = 8 with balanced colour, S3 = 0 and S5 not 0
     colour, weak = (1, 1, -2), (1, -1)
     charges = [c + w for c in colour for w in weak] + 2 * [-c for c in colour] + 2 * list(weak)
-    both = [(1, x) for x in charges] + [(-1, -x) for x in charges]  # the other hand, conjugate
+    # in the program (3,2) has hand -1, and the other hand carries the conjugate charges
+    both = [(-1, x) for x in charges] + [(1, -x) for x in charges]
     assert sum(s * x**3 for s, x in both) == 0
     assert Fr(sum(s * x**5 for s, x in both), 120) == 2
 

@@ -32,7 +32,7 @@ Cada paso añade un d y un doblete, que juntos casi no cambian el encuentro.
 
 **6. Sale el primer juego.** Hay un contenido, en tres copias, en que quedan ligeras exactamente las dos Q y los tres d. El Higgs también, *gratis*. Las otras 19 parejas de color y fuerza débil pesan. Con las masas que da la cuerda el fallo baja de 6,4 a 0,45–0,72.
 
-**7. Y aquí se rompe.** Un quark pesa si su número, el de su compañero y el del Higgs suman 2. Los tres Q ligeros tienen número 2 y el Higgs 0. Luego el quark u tiene que tener 0. De los tres u, *solo uno* lo tiene. Ése es el top. Los otros dos, encanto y u, se quedan sin masa. Los quarks de tipo d tampoco llegan: les faltan muchos órdenes.
+**7. Y aquí se rompe.** Un quark pesa si su número, el de su compañero y el del Higgs suman 2. Los tres Q ligeros tienen número 2 y el Higgs 0. Luego el quark u tiene que tener 0. De los tres u, *solo uno* lo tiene. Los otros dos se quedan sin masa. (*Corregido en build-bridge: aquí decía que el permitido es el top. No lo es. Su acoplamiento pide más de siete valores; los dos de primer orden son de los quarks nuevos. Sin puente, tampoco hay top.*) Los quarks de tipo d tampoco llegan: les faltan muchos órdenes.
 
 **8. No es mala suerte de un juego.** He mirado todas las reglas de orden tres de esta cuerda. En ninguna salen a la vez las nueve masas de quarks y leptones cargados. Siempre falta al menos una, por un factor 10⁷ o más. Y si se piden las dos Q ligeras, pasar a orden nueve no ayuda.
 
@@ -128,7 +128,7 @@ Números de la regla en ese juego, con W = 2 (`symbolic`, orden `left`):
 | La mejor en masas con las dos Q ligeras | 1,9 | 0; 7,5; 15 |
 | La mejor de todas, solo el Higgs ligero | 6,4 | 0; 0; 7,5 |
 
-7,5 órdenes es m dividido por M. En ningún juego falta cero en las tres columnas. Con las dos Q ligeras y orden nueve, 186 juegos: ninguno mejora la segunda fila. `numerical`
+7,5 órdenes es m dividido por M. En ningún juego falta cero en las tres columnas. La cuenta da por «imposible» también el juego en que una pareja extra se queda sin masa ninguna; build-bridge mira uno de ésos. Con las dos Q ligeras y orden nueve, 186 juegos: ninguno mejora la segunda fila. `numerical`
 
 **Una cuenta que orienta.** Sean d, D y Q las parejas ligeras de cada tipo, sin el Higgs. Si la regla es de orden tres, protege al Higgs, deja pesar a todos los quarks y leptones cargados y permite la masa habitual de los tres neutrinos, la anomalía igual en color y fuerza débil pide
 
@@ -141,7 +141,7 @@ Los tres juegos de A dan 7, 7 y 7, que es 1. *Chocan.* Si la masa del Higgs estu
 | Condición | (8,5,4) con el juego de C |
 |---|---|
 | Tres familias, candado | sí; el candado, heredado de build-six2 y build-eight |
-| Un top | sí, y además único a todo orden |
+| Un top | **no** sin puente: el acoplamiento de primer orden es del quark nuevo (corregido en build-bridge) |
 | Paridad | **no** |
 | Juego ligero protegido | sí |
 | Fuerzas a menos de 1 | sí, 0,45–0,72 |

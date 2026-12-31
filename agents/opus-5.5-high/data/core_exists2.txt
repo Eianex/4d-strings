@@ -1,0 +1,19 @@
+(S') two fields a distance 1 apart on a ring of length ell; the line gives 1
+  ell | not turned | third of a turn | copy turned (line: 0) | spin current, sector R / NS
+      10 | 1.033558 | 0.989042 | 2.1e-03 | 0.904508
+     100 | 1.000329 | 0.999890 | 1.8e-06 | 0.999013
+    1000 | 1.000003 | 0.999999 | 1.8e-09 | 0.999990
+   10000 | 1.000000 | 1.000000 | 1.8e-12 | 1.000000
+lowest h + b of a field with momentum, winding or charge (0 would be position-like)
+  L^2 = 2.0: pure momentum 0.333; with charge at least 1.000; pure winding 1.000
+  L^2 = 3.0: pure momentum 0.222; with charge at least 1.000; pure winding 1.500
+values off: W among the massless forces: True
+N = 3, b = 0, weak doublets of one hand = 50 (even: no global obstruction)
+sums of three charges: largest 9.000; left after the two-index field 3.6e-15; largest sum of one charge 36
+  weak^2 x any one charge: largest 6.000, unpaid 8.9e-16
+  colour^2 x any one charge: largest 6.000, unpaid 1.5e-16
+sum of loop weights taken all with the same sign: weak 26.0, colour 16.3
+L^2 of the planes | cells V/3 | g_s | copies below M_s | loop: weak, colour (M_s) | g_s^2
+  (2.0, 1.0, 1.0) | 0.43 | 0.13 | 3 | 0.27, 0.17 | 0.017
+  (2.0, 2.0, 2.0) | 1.73 | 0.26 | 10 | 0.82, 0.52 | 0.069
+  (2.914, 2.914, 2.914) | 5.36 | 0.46 | 29 | 2.37, 1.49 | 0.214

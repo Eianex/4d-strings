@@ -7,6 +7,8 @@
 
 # core-attack2: cuerdas reales contra las premisas nuevas
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15280 a R15289. Programa repetido, misma salida. *Aguantar veintiocho clases no es una prueba,* y las lecturas de qué premisa falla son de un solo autor. Los tres retoques de la sección 5 están ya en el borrador [core-law4](core-law4.md).
+
 ## Una página para el propietario
 
 **La pregunta.** El camino nuevo dice: *si la gravedad es una vibración de la cuerda y tira igual de todas, cada lado es de 24 con coste 1 o de 12 con coste 1/2.* ¿Hay alguna cuerda publicada que cumpla lo primero y no lo segundo?

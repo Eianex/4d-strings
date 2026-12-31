@@ -11029,7 +11029,7 @@ def test_r15080_r15166_integration_93():
 
 
 def test_r15140_r15308_integration_94():
-    """Integration 94: the numbers of its seven reports by hand."""
+    """Integration 94: the numbers of its eight reports by hand."""
     import math
     import pathlib
 
@@ -11105,3 +11105,12 @@ def test_r15140_r15308_integration_94():
     three = text("core_threepulls")
     assert "charge -1/2: 101 states, spin + charge = 1/6" in three
     assert "spin   0 charge    0 price    0 rest 1/2" in three
+
+    # core-attack2: longitudinal tower, and one side of Green-Schwarz strings in D dimensions
+    assert [(d - 2) + (26 - d) for d in (4, 10, 25)] == [24, 24, 24]
+    assert [Fr(3 * (d - 2), 2) + 15 - Fr(3 * d, 2) for d in (4, 8)] == [12, 12]
+    green = {d: (Fr(3 * (d - 2), 2), Fr(d - 2, 16), Fr(d - 2, 8)) for d in (4, 6, 10)}
+    assert all(c == 24 * a for c, a, _ in green.values())
+    assert [2 * a + k for _, a, k in green.values()] == [Fr(1, 2), 1, 2]
+    assert [gap(c, a, k, 1) for c, a, k in green.values()] == [Fr(-3, 2), -1, 0]
+    assert "D = 25 True" in text("core_attack2")

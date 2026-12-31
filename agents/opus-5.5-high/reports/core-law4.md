@@ -7,7 +7,7 @@
 
 # core-law4: la ley 26 → 10 → 4 con la premisa 3 como consecuencia
 
-> **Nota del 31 de diciembre de 2026, integración 94.** *Sigue siendo un borrador condicional: la ley en vigor es la tercera edición de [core-law](core-law.md).* Registrado como R15200 a R15206. Programa repetido. Se ha aplicado el texto de la sección 5 de [core-lasttwo](core-lasttwo.md) (R15240 a R15247): **la condición 10 pasa de impuesta a deducida, y el recuento es 12 condiciones, 9 impuestas y 3 extrapoladas** (antes 13, con 10). El número 10 se queda libre para no mover los demás. R15206 queda contestada por R15242. *Un autor, a mano, sin revisar.* Los dos pasos más débiles son de core-lasttwo: que la matriz del choque se pueda invertir (1.2, paso 1) y que lo que hay en el punto de unión no dependa del momento (2.2, paso 4). *Sin comprobar aquí:* que {G, G} = 2T en el interior salga con un solo observador rápido; lo usa la prueba nueva contra 12 + 12 (R15261, R15266), no la de este texto.
+> **Nota del 31 de diciembre de 2026, integración 94.** *Sigue siendo un borrador condicional: la ley en vigor es la tercera edición de [core-law](core-law.md).* Registrado como R15200 a R15206. Programa repetido. Se ha aplicado el texto de la sección 5 de [core-lasttwo](core-lasttwo.md) (R15240 a R15247): **la condición 10 pasa de impuesta a deducida, y el recuento es 12 condiciones, 9 impuestas y 3 extrapoladas** (antes 13, con 10). El número 10 se queda libre para no mover los demás. R15206 queda contestada por R15242. *Un autor, a mano, sin revisar.* Los dos pasos más débiles son de core-lasttwo: que la matriz del choque se pueda invertir (1.2, paso 1) y que lo que hay en el punto de unión no dependa del momento (2.2, paso 4). *Sin comprobar aquí:* que {G, G} = 2T en el interior salga con un solo observador rápido; lo usa la prueba nueva contra 12 + 12 (R15261, R15266), no la de este texto. **De [core-attack2](core-attack2.md) (R15282, R15283):** se escriben a la vista «D ≥ 4» en el paso 1 y «de esa misma cuerda» en la condición 7; «caben 24» habla de sitio, no de número de direcciones.
 
 ## Una página para el propietario
 
@@ -15,7 +15,7 @@
 
 **La ley en cuatro líneas.**
 
-1. **26.** La gravedad tira de la masa y del giro de toda cuerda, también de las pesadas. Como las cuerdas se unen en un punto, eso ata cada lado por separado. Solo quedan dos clases: sitio 24 o sitio 12. Una posición ocupa 1. Caben 24, y 24 + 2 = **26**, como mucho.
+1. **26.** La gravedad tira de la masa y del giro de toda cuerda, también de las pesadas. Como las cuerdas se unen en un punto, eso ata cada lado por separado. Con 4 dimensiones o más solo quedan dos clases: sitio 24 o sitio 12. Una posición ocupa 1. Caben 24, y 24 + 2 = **26**, como mucho.
 2. **10.** Hay partículas que giran 1/2, como el quark. Piden un lado de 12. Allí cada posición trae pareja y ocupa 1 + 1/2 = 3/2. Caben 12 ÷ 3/2 = 8, y 8 + 2 = **10**, como mucho.
 3. **No 8.** En 8 dimensiones hay 6 posiciones a lo ancho, que ocupan 6 × 3/2 = 9. Quedan 12 − 9 = 3. El color tiene 8 portadores y pide 8 ÷ 2 = 4. *No cabe.* Va entero al otro lado, y entonces las cargas no cuadran.
 4. **4.** La fuerza débil siente al quark zurdo rápido y a ningún antiquark zurdo rápido. En dimensiones impares no hay zurdos rápidos. En 10, 6 y 2 el antiquark tiene la misma mano que su quark. El 8 ya ha caído. Queda el **4**.
@@ -58,11 +58,11 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206, s
 |---|---|---|---|
 | **1** | cerrada y orientada | sin extremos; los dos lados no se identifican | impuesto |
 | **2** | interactúa poco | orden más bajo, también por dentro | impuesto |
-| **3** | espacio plano, igual en todas partes, un tiempo | X libre; sin paredes; misma fuerza siempre | **extrapolado** |
+| **3** | espacio plano, igual en todas partes, un tiempo; *el paso 1 pide además D ≥ 4* | X libre; sin paredes; misma fuerza siempre | **extrapolado** |
 | **4** | lo pequeño va aparte | X y un resto ajeno a X; energías del resto separadas; un vacío | impuesto |
 | **5** | probabilidades positivas | normas positivas en la cuerda a lo ancho, *también en el interior y en las vibraciones que luego se descartan* | impuesto |
 | **6** | cada partícula trae su antipartícula | el mundo grande es local y de energía positiva | **extrapolado** |
-| **7** | la gravedad es una vibración suya | el gravitón es un estado de la cuerda | impuesto |
+| **7** | la gravedad es una vibración *de esa misma cuerda* | el gravitón es un estado de ella, no de otra | impuesto |
 | **8** | las fuerzas y los quarks también | gluones, W y quarks son estados de la misma cuerda | impuesto |
 | **9** | la gravedad tira de toda cuerda según su momento | los choques cumplen la relatividad con cualquier masa, y la gravedad tira de toda cuerda según su momento. *Que tire igual del giro se deduce* | **extrapolado** |
 | **11** | un observador muy rápido ve una suma de trozos | superficie local, sin escala propia, con longitud = p⁺; girar a lo ancho es una simetría | impuesto |

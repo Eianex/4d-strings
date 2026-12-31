@@ -78903,8 +78903,8 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14720"]
-assumptions = ["ten classes chosen by one author; surviving ten does not prove the sentence", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-attack.md", "agents/opus-5.5-high/scripts/core_attack.py", "agents/opus-5.5-high/data/core_attack.txt", "notes/e6-transposition-331.md"]
+assumptions = ["ten classes chosen by one author; surviving ten does not prove the sentence", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: with the new premises of step 1 only one of the three words is needed, constant strength (R15287); for the law in force nothing changes"]
+evidence = ["agents/opus-5.5-high/reports/core-attack.md", "agents/opus-5.5-high/scripts/core_attack.py", "agents/opus-5.5-high/data/core_attack.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-attack2.md"]
 
 [[result]]
 id = "R14761"
@@ -78939,8 +78939,8 @@ status = "literature"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["ten classes chosen by one author; surviving ten does not prove the sentence", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-attack.md", "agents/opus-5.5-high/scripts/core_attack.py", "agents/opus-5.5-high/data/core_attack.txt", "arXiv:hep-th/9310131", "notes/e6-transposition-331.md"]
+assumptions = ["ten classes chosen by one author; surviving ten does not prove the sentence", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: with the new premises it falls because D >= 4 is asked; a version with D >= 4 would fall because 2/3 + 2 is not 2 (R15282)"]
+evidence = ["agents/opus-5.5-high/reports/core-attack.md", "agents/opus-5.5-high/scripts/core_attack.py", "agents/opus-5.5-high/data/core_attack.txt", "arXiv:hep-th/9310131", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-attack2.md"]
 
 [[result]]
 id = "R14764"
@@ -80968,15 +80968,15 @@ evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-hig
 
 [[result]]
 id = "R15082"
-title = "Step 1 from gravity and a pointlike joining: with R15080 and R15081, c = 24a and 2a + k + kappa = 2 on each side, and the graviton leaves (24, 1) and (12, 1/2); 18 + 6, 6 + 6 and the cost 1/3 string fall without loop, colour or light"
+title = "Step 1 from gravity and a pointlike joining, for D >= 4: with R15080 and R15081, c = 24a and 2a + k + kappa = 2 on each side, and the graviton leaves (24, 1) and (12, 1/2); 18 + 6, 6 + 6 and the cost 1/3 string fall without loop, colour or light"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15080", "R15081", "R14460", "R14464"]
-assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "if one more term with one alpha appears at first order, the closure of step 9 falls and premise 3 stays", "it does not give the 4, the 1/6 or the primes 2 and 3", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED: the title said \"from gravity alone\"", "2026-12-31, integration 94: needs positive norms in the interior (R15184)", "2026-12-31, integration 94: needs that gravity reads no second conserved turn (P5'), deduced with hypotheses in R15241"]
-evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "tests/test_e6_three_three_one.py::test_r15080_r15166_integration_93", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md"]
+assumptions = ["EXTRAPOLATED: the pull of gravity up to first order, measured in 4D for light things, is the same for heavy strings", "if one more term with one alpha appears at first order, the closure of step 9 falls and premise 3 stays", "it does not give the 4, the 1/6 or the primes 2 and 3", "POSSIBLE FUTURE REPLACEMENT of premise 3 in step 1; the law (R14792) does not use it", "second reader core-review18 (R15180-R15187), same line and model: holds with hypotheses", "program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 94: CORRECTED: the title said \"from gravity alone\"", "2026-12-31, integration 94: needs positive norms in the interior (R15184)", "2026-12-31, integration 94: needs that gravity reads no second conserved turn (P5'), deduced with hypotheses in R15241", "2026-12-31, integration 94: D >= 4 is a premise that works (R15282), and the graviton must be a vibration of that same string (R15283)", "2026-12-31, integration 94: 28 classes of published strings give no counterexample (R15289)"]
+evidence = ["agents/opus-5.5-high/reports/core-partner.md", "agents/opus-5.5-high/scripts/core_partner.py", "agents/opus-5.5-high/data/core_partner.txt", "tests/test_e6_three_three_one.py::test_r15080_r15166_integration_93", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-review18.md", "agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-high/reports/core-attack2.md"]
 
 [[result]]
 id = "R15083"
@@ -81642,7 +81642,7 @@ evidence = ["agents/opus-5.5-high/reports/core-lasttwo.md", "agents/opus-5.5-hig
 
 [[result]]
 id = "R15260"
-title = "A massless state with own spin 1/2 on a side with world-sheet partners is neutral under every non-abelian charge of that side, and exists only if that side has no non-abelian force; two-line proof from G_0 = 0 at the bottom, for every D and level"
+title = "A massless state with own spin 1/2 on a side with world-sheet partners is neutral under every charge of that side, and exists only if that side has no non-abelian force; two-line proof from G_0 = 0 at the bottom, for every D and level"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "symbolic"
@@ -81831,3 +81831,123 @@ date = "2026-12-31"
 depends_on = ["R15302", "R15306", "R14748"]
 assumptions = ["VERDICT; the 1/6 does not select the 4", "HYPOTHESIS: a massless wave of spin 3/2 that pulls on every string. NEVER OBSERVED; it is supersymmetry in space said as a wave", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-threepulls.md", "agents/opus-5.5-high/scripts/core_threepulls.py", "agents/opus-5.5-high/data/core_threepulls.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15280"
+title = "Tree-level strings below the critical dimension meet the premises of step 1 with D >= 4 and still have sides of content 24 and cost 1 (12 and 1/2 when spinning): D - 2 transverse plus one longitudinal tower of 26 - D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15183", "R15288"]
+assumptions = ["symbolic for counting and closure (levels up to 12, up to 6 with spin); HEURISTIC, by hand, for the inheritance of the pointlike joining and the pull", "with loops this string does not close: step 1 does not use loops", "\"24\" is content, not a number of directions; the ceiling D <= 26 does not change", "tree level; readings of which premise fails are by hand, one author", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "doi:10.1103/PhysRevD.6.1655", "doi:10.1103/PhysRevD.7.535", "arXiv:hep-th/9310131", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15281"
+title = "For Green-Schwarz strings in D = 4, 6, 10 the light-cone side has c = 24a always and 2a + k = (D - 2)/4, so the rule of R15183 selects D = 10, as the literature does"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15183", "R15288"]
+assumptions = ["D = 3 escapes: one transverse direction, nothing to compare (R15282)", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "arXiv:1106.1374", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15282"
+title = "D >= 4 is a working premise of step 1: the published D = 3 light-cone strings close with free cost because there is only one transverse direction"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["reading by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "arXiv:1106.1374", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15283"
+title = "Large-N colour flux tubes coupled to gravity meet every premise except that the graviton is a vibration of that same string (content 2, cost 1/12 in D = 4)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["CONSEQUENCE: the sentence must say 'of that same string'", "tree level; readings of which premise fails are by hand, one author", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "arXiv:1203.1054", "arXiv:1302.6257", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15284"
+title = "Two decoupled worlds break P5', but also one vacuum and universal pull, and each world keeps sides of 24 or 12; the opposite turn S - Sbar is not conserved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15181"]
+assumptions = ["explicit example of three massless strings by code", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "arXiv:hep-th/0007220", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15285"
+title = "Over 28 classes the premises that alone exclude an honest theory are D >= 4, 'the graviton is a vibration of that same string' and the universal pull; constant strength excludes the time-like dilaton together with the boosts; one fast observer, pointlike joining and P5' exclude none alone"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15280", "R15281", "R15282", "R15283", "R15284", "R14760", "R15187"]
+assumptions = ["that no known case breaks a premise does not allow removing it: the proof uses the fast observer and the pointlike joining", "tree level; readings of which premise fails are by hand, one author", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15286"
+title = "No honest interacting theory in D >= 4 is known that escapes when the fast observer, the pointlike joining or P5' is dropped; the nearest are the D = 3 weight 4/3 string, the 6 + 6 spectrum and two decoupled worlds"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15005"]
+assumptions = ["a search without success is not a proof of impossibility", "tree level; readings of which premise fails are by hand, one author", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15287"
+title = "Step 1 in its new form needs neither loop closure nor local surface rules, unlike the wording of R14760"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15280", "R14763"]
+assumptions = ["CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15288"
+title = "Independent engine (two oscillators, generic interior Virasoro algebra, own spin of level k): the defect of the transverse boosts on alpha_-n u is (c/12 + k - 2) n^2 - (c/12 - 2a), with no other piece, for n = 1, 2, 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["agrees with R15183; own spin abelian, zero transverse momentum", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "tests/test_e6_three_three_one.py::test_r15140_r15308_integration_94", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15289"
+title = "VERDICT: ten plus eighteen classes of published strings, no counterexample to step 1 with the new premises; not a proof"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15280", "R15281", "R15282", "R15283", "R15284", "R14760", "R15187"]
+assumptions = ["VERDICT; the classes were chosen by the authors of this line, and most sources were read only as abstracts", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "notes/e6-transposition-331.md"]

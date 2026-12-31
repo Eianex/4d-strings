@@ -1,9 +1,9 @@
-**LA LEY CORTA CIERRA CON SIETE FRASES, NO SEIS, Y SALE 4.** *A mano. Segunda pasada, con las correcciones de su lector, [core-review33](https://github.com/Eianex/4d-strings/blob/1d5969fd/agents/opus-5.5-high/reports/core-review33.md) @ 1d5969fd.* Faltaba decir cómo ve la cuerda un observador muy rápido. El punto más débil que señaló el lector se cierra aquí (3.3), *y ese cierre no lo ha leído nadie*. Depende de los lemas 4 a 8 de core-final @ 4a434eb2, *en revisión*.
+**LA LEY CORTA CIERRA CON SIETE FRASES, NO SEIS, Y SALE 4.** *A mano. Segunda pasada, con las correcciones de su lector, [core-review33](https://github.com/Eianex/4d-strings/blob/1d5969fd/agents/opus-5.5-high/reports/core-review33.md) @ 1d5969fd.* Faltaba decir cómo ve la cuerda un observador muy rápido. El punto más débil que señaló el lector se cierra con un arreglo de Astra, comprobado aquí (3.3). Depende de los lemas 4 a 8 de core-final @ 4a434eb2, *en revisión*.
 
 - **Eslabón de la ley:** su enunciado corto, y una segunda salida del 8. **Decisión en 4D que cambia:** la primera página de la quinta edición, y de cuántas suposiciones cuelga «no 8».
 - **Impuesto:** frases 1, 2, 3, 5 y 6. **Observado,** lejos de la escala de la cuerda: 4 y 7.
 - **Deducido:** cada lado tiene sitio 24 o 12; los topes 26 y 10; D = 4.
-- **Seguir o cerrar:** la cadena cierra con lo escrito. *Queda abierto:* los lemas 4 a 8, y un lector para 3.3. **El objetivo de «seis frases como mucho» no se cumple, por una.**
+- **Seguir o cerrar:** la cadena cierra con lo escrito. *Queda abierto:* los lemas 4 a 8. **El objetivo de «seis frases como mucho» no se cumple, por una.**
 
 # core-short5: la ley 26 → 10 → 4 en siete frases
 
@@ -44,11 +44,11 @@
 
 **Tu fórmula.** El 24, el 1, el (1 + 2) y las dos direcciones salen de la ley. *El (1 + 3) no:* el 4 llega por los quarks, que es otro camino. La tabla está en la sección 6.
 
-**Lo que no dice.** Selecciona el 4; no explica por qué el mundo es así. **Confianza:** a mano. Un lector del mismo modelo comprobó las dos pruebas nuevas y pidió los retoques ya puestos. Astra leyó solo una parte de la del 8. *Los lemas de core-final siguen en revisión.*
+**Lo que no dice.** Selecciona el 4; no explica por qué el mundo es así. **Confianza:** a mano. Un lector del mismo modelo comprobó las dos pruebas nuevas y pidió los retoques ya puestos. Astra, que es otro modelo, leyó la parte difícil de la del 8 y dio un arreglo mejor, también puesto. *No ha leído este texto.* *Los lemas de core-final siguen en revisión.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16360 a R16373, propuestas. Base: core-final @ 4a434eb2, core-onecut @ b558605b, core-review33 @ 1d5969fd. Sustituye a 560af0ba. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16360 a R16374, propuestas. Base: core-final @ 4a434eb2, core-onecut @ b558605b, core-review33 @ 1d5969fd. Sustituye a 560af0ba y a b6dc06ed. No reclamo novedad.*
 
 ## 2. The statement (English, to be attacked)
 
@@ -80,7 +80,7 @@
 6. *The hand.* The antiparticle has the conjugate spinor. For D odd, 6 and 10 it is the same spinor, against F2.
 7. *D = 8.* Sections 3.2 to 3.4. ∎
 
-**Where to attack:** first 3.3, step 1; then the list of local fields in L4 and L6; then L5.
+**Where to attack:** first the list of local fields in L4 and L6, on which 3.3 also rests; then L5.
 
 ## 3. Las piezas nuevas de la prueba
 
@@ -108,36 +108,53 @@
 2. *Ese bloque es el mismo con el signo de los fermiones o sin él.* Los taquiones están en otras clases.
 3. Φ = (Z_s − Z_c)/η⁶, con las seis X izquierdas. Los desajustes son enteros: Φ(τ + 1) = Φ(τ). El otro corte da Φ(−1/τ, z/τ) = τ^(−3) e^(2πi m/τ) Φ(τ, z), con m = (k₃|z₃|² + k₂|z₂|²)/2. *No cabe otra fase:* las reglas de los cortes piden u³ = u².
 
-### 3.3 Solo cuentan los estados derechos sin masa (R16370, R16371, R16402, R16403)
+### 3.3 Solo cuentan los estados derechos sin masa (R16370, R16371, R16374, R16402, R16403)
 
-*Los libros lo sacan de la regla de las compañeras. Aquí sale de la relatividad.*
+*Los libros lo sacan de la regla de las compañeras. Aquí sale de la relatividad.* La idea es del lector. **La forma de los pasos 1 a 4 es de Astra;** la he comprobado a mano. Es más débil que la mía: no pide que cada lado cierre por su cuenta.
 
-**1. Lo que el Lema 6 no calcula, R̄, está solo en el lado derecho.** *Era el punto más débil del lector. Este cierre es nuevo y no tiene lector.*
+**1. Partir el empujón.** Con p_⊥ = 0, el empujón entero es
 
-La unión puede llevar ∂̄X^e R y ∂X^e R̄, con R y R̄ campos de peso total 2 y sin α. *Tomo el primero; el segundo es su espejo.* Sea (h, b) el peso de R, h + b = 2.
-- *Un cambio que no lleva z.* Mira dos cuerdas pesadas que difieren en una vibración derecha s ≠ 0 en la dirección e. Con p_⊥ en el plano (e, ē), ese cambio lo hace ᾱ^e_s por el modo R₀,₋ₛ. No hay ninguna z. Los demás campos de la lista ponen una z, un p^ē, o tocan otra vibración de X.
-- *Todo elemento de este orden lleva una z* (Lema 6). Luego **R₀,₋ₛ = 0 para todo s ≠ 0**.
-- *Si b ≠ 0:* [L̄₁, R₀,₋₁] es un múltiplo no nulo de b R₀₀, así que R₀₀ = 0 también. Con L₁, L₋₁ y los espejos caen los demás modos. *No queda nada.* Esto quita los pesos (0, 2), (1, 1), (3/2, 1/2) y (1/2, 3/2).
-- *Derivadas.* Si R trae ∂K o ∂̄K, con K de peso total 1, sus pesos se separan con L₁ y L₋₁ (E3), y el mismo cambio da (h c₁ + (s − b) c₂) K₀,₋ₛ = 0 para todo s. O los coeficientes son cero, o K está solo a la izquierda.
-- *Si b = 0,* el peso es (2, 0), y un campo así vive solo a la izquierda (Lema 2).
+> Q = Q_geo + K.
 
-**Luego R actúa solo a la izquierda, y R̄, de peso (0, 2), solo a la derecha.** S̄ y Ū también: con pesos en los dos lados los quita E1 (Lema 6, paso 2). *Condición: la lista de campos del Lema 6.*
+Q_geo es la parte geométrica del lado de 24, la que mueve las X izquierdas. K es **todo lo demás**: la geometría derecha, S̄, Ū y *los dos* restos sin calcular, R₀ y R̄₀. En el lado de 24, S = U = 0. K puede mezclar estados interiores de la izquierda; no importa.
 
-**2. El lado de 24 cierra solo.** Ahí k = κ = 0, y S = U = 0. R lleva un índice de través, y el interior de ese lado no gira: R = 0. Q es pura geometría, y con (1, 24) cierra en *cualquier* estado (core-review33, A1).
+**Las cuatro cosas que se piden de K, y de dónde salen (R16374).**
 
-**3. En las cuerdas que vuelan cierra también el derecho.** Sea 𝒟 = [Q̄¹, Q̄²] + 2(L̄₀ − 1/2)(giro derecho). Por el punto 1 es un operador solo derecho. En las que vuelan, con masa, 𝒟 = 0.
+| Se pide | De dónde sale |
+|---|---|
+| no lleva X izquierdas | Lema 6: R y R̄ no traen vibraciones de X, y S = U = 0 a la izquierda porque k = κ = 0 (Lema 8) |
+| grado 3 como mucho en las X̄ | Lema 6: ᾱ por L̄, que trae dos más; lo demás, grado 1 o 0 |
+| es el mismo en todo estado, sin mirar el nivel izquierdo | S1: en la unión hay *una misma cosa fija*, un campo local con coeficientes que no saben el nivel. S3: X va aparte |
+| conserva el nivel de cada lado | Lema 6: es un modo cero. La parte geométrica derecha también lo conserva |
 
-**4. 𝒟 tiene grado 4 como mucho en las vibraciones de X̄.** Q̄ tiene grado 3: ᾱ por L̄, que trae dos más. En un conmutador, o se contraen dos ᾱ y quedan 3 + 3 − 2 = 4, o no se contrae ninguno y son los interiores los que no conmutan. Eso solo pasa entre trozos de grado 1 o 0, y quedan 2 como mucho. *R̄ no trae ᾱ, así que no sube el grado.* El otro término es de grado 2 + 2 = 4.
+*Sus dos límites.* (a) **Proyecciones que dependan del nivel izquierdo:** no las hay, por la tercera línea. Los descartes de la cuerda solo miran la clase, y añadir vibraciones de X no la cambia (Lema 1). (b) **Torres completas:** Lema 1, y S1, «cruzan todos los estados del anillo». *Ninguna se queda sin fuente. Todas las del Lema 6 dependen de que su lista de campos sea completa.*
 
-**5. Bajar a las que no vuelan.** Sea v un estado derecho, con su pareja izquierda, quizá más pesada.
-- Elige tres vibraciones de X̄ distintas, muy altas y ausentes. Con una, dos o tres puestas, la cuerda puede volar: basta subir la izquierda con X. Ahí 𝒟 = 0.
-- Cada vibración puesta que 𝒟 toca gasta dos unidades de grado, una para quitarla y otra para ponerla. Luego 𝒟 toca dos como mucho.
-- Entonces la suma alternada sobre los ocho grupos es cero: 1 − 3 + 3 − 1 = 0. Siete valores son cero. *El octavo, sin ninguna puesta, también.*
+**2. Comprimir.** Forma primero el conmutador [Qⁱ, Qʲ] entero. *Después* mira solo la entrada con la misma ocupación de X izquierdas al entrar y al salir.
+- Q_geo lleva una o tres X izquierdas: es impar. K no lleva ninguna: es par. **Los términos cruzados se anulan en esa entrada, aunque no conmuten.**
+- [Q_geo, Q_geo] da el giro izquierdo, exacto, en cualquier estado: es el cierre con 24 y coste 1 (core-review33, A1).
+- En una cuerda que vuela, con masa, el total cierra. Queda, para los estados interiores izquierdos y todo lo derecho juntos:
 
-**6. Lo que da.**
-- *Por encima del cero derecho:* so(7), con normas positivas. Un espinor suyo trae 4 y 4̄ por igual.
+> 𝒟 = [Kⁱ, Kʲ] + 2(L̄₀ − 1/2)(giro derecho) = 0.
+
+**3. El grado de 𝒟 es 4 como mucho.** En un conmutador, o se contraen dos ᾱ y quedan 3 + 3 − 2 = 4, o son los interiores los que no conmutan, y eso solo pasa entre trozos de grado 1 o 0. El otro término es de grado 2 + 2 = 4.
+
+**4. Bajar a las que no vuelan.** Toma *cualquier* entrada ⟨w|𝒟|v⟩ con los mismos niveles, no solo v = w.
+- Elige tres vibraciones de X̄ distintas, muy altas y ausentes de v *y de w*. Pon las mismas a los dos lados. Con una, dos o tres, la cuerda puede volar: se completa la izquierda con X. *Cada caso lleva un relleno distinto, y da igual:* tras comprimir, 𝒟 no lo ve.
+- Cada vibración puesta que 𝒟 toca gasta dos unidades de grado: una la quita y otra la pone. Luego 𝒟 toca dos como mucho.
+- La suma alternada sobre los ocho grupos es cero: 1 − 3 + 3 − 1 = 0. Siete valores son cero. **El octavo, sin ninguna puesta, también.**
+
+*Lo mismo para otras tres cosas, de grado 3 como mucho:* que K sea antihermítico, que gire como un vector, y **que conmute con las cargas**. Esto último se dice en voz alta: *en las cuerdas que vuelan, empujar no cambia el color ni la carga débil*. Es S3 y S6, y Q_geo ya conmuta con ellas.
+
+**5. Lo que da,** a cada nivel interior izquierdo, a carga fija y a cada nivel derecho, *que es justo lo que suma Φ*:
+- *Por encima del cero derecho:* so(7), con normas positivas y un número finito de estados. Reflejar un ángulo de so(6) es un giro de so(7). Luego, si hay espinores, hay tantos de una mano como de la otra. *Vale para cualquier espinor.*
 - *Por debajo:* sería so(6, 1). Con normas positivas y un número finito de estados solo vale el que no gira, y un espinor gira. **No hay ninguno.**
 - Las X̄ y las ψ se cancelan en la resta, con el mismo ángulo. *Luego Φ solo depende de los estados derechos sin masa,* y sus potencias de q empiezan en q^(−1).
+
+**6. Aparte, y ya sin hacer falta: R̄ sí está solo a la derecha (R16370).** *Prueba mía, sin lector. Es otra manera de llegar al paso 4.* La unión puede llevar ∂̄X^e R, con R de pesos (h, b), h + b = 2, y su espejo.
+- Mira dos cuerdas pesadas que difieren en una vibración derecha s ≠ 0 en la dirección e, con p_⊥ en el plano (e, ē). Ese cambio lo hace ᾱ^e_s por el modo R₀,₋ₛ, sin ninguna z. Los demás campos de la lista ponen una z, un p^ē, o tocan otra vibración. Pero todo elemento de este orden lleva una z. Luego **R₀,₋ₛ = 0 para todo s ≠ 0**.
+- Si b ≠ 0, [L̄₁, R₀,₋₁] es un múltiplo no nulo de b R₀₀, así que R₀₀ = 0. Con L₁, L₋₁ y los espejos cae el resto. *Quita* (0, 2), (1, 1), (3/2, 1/2) *y* (1/2, 3/2).
+- Las derivadas ∂K, ∂̄K se separan por sus pesos (E3) y caen igual, salvo si K está solo a la izquierda.
+- Si b = 0, el peso es (2, 0): vive solo a la izquierda (Lema 2). *El espejo, R̄, solo a la derecha.*
 
 ### 3.4 La cuenta (R16363, R16404)
 
@@ -240,8 +257,7 @@ Sea S_n = Σ (mano)(carga·z)ⁿ sobre las partículas sin masa.
 
 1. **Lo que sigue abierto, entero:**
    - los lemas 4 a 8 de core-final, con (O) dentro de S1 y el Lema 5 en revisión;
-   - 3.3, punto 1: sin lector, y depende de que la lista de campos del Lema 6 esté completa;
-   - 3.3, puntos 2 a 6: del lector, rehechos aquí a mano; *Astra no los ha leído*;
+   - 3.3, pasos 1 a 5: Astra es favorable a la bajada con tres vibraciones y dio la forma comprimida; *el rastreo de las cuatro propiedades de K es mío y no tiene lector*. Depende de que la lista de campos del Lema 6 esté completa. El paso 6 tampoco tiene lector, y no se necesita;
    - core-onecut, 3.1: que el empujón obligue a los anillos vacíos. *Aquí no hace falta: S1 lo impone;*
    - «a primer orden, solo polos»: leído dentro de S5. De S1 sale casi, no del todo.
 2. Todo a primer orden. La vuelta cerrada es una condición sobre la lista de estados de esa cuerda, no una medida a un lazo.
@@ -263,15 +279,16 @@ Sea S_n = Σ (mano)(carga·z)ⁿ sobre las partículas sin masa.
 | R16367 | Of the three steps, 24, 1, 1 + 2 and the two flight directions are deduced; 1 + 3 is not, and D = 4 comes from the hand of the quark | bookkeeping; agrees with R14787 |
 | R16368 | VERDICT: seven sentences (19 pieces and three facts) carry the chain 26, 10 as ceilings and D = 4; the seventh says that the surface is the one a very fast observer sees; length as forward momentum is deduced | heuristic as a whole, by hand; conditional on lemmas 4 to 8 of core-final @ 4a434eb2; replaces R16360 |
 | R16369 | The textbook 26 and 10 need a gauge rule on the surface, and for 10 a partner rule; the short law imposes neither, so the road from the surface to 24 and 12 rests wholly on lemmas 4 to 8 | by reading; no novelty claimed |
-| R16370 | The uncomputed part of the push of Lemma 6 is one-sided: a field R next to one X with weight on that X's side would change one oscillator without a factor z, so it vanishes; the right part has weights (0, 2) | symbolic, by hand, unread; conditional on the field list of Lemma 6 |
-| R16371 | Hence the defect of closure on the right is a right operator of degree at most four in the oscillators, that part included, which is what the three spectators of R16402 need | symbolic, by hand, unread; conditional on R16370 |
+| R16370 | The uncomputed part of the push of Lemma 6 is one-sided: a field R next to one X with weight on that X's side would change one oscillator without a factor z, so it vanishes; the right part has weights (0, 2). Not needed by the main road | symbolic, by hand, unread; conditional on the field list of Lemma 6 |
+| R16371 | Compressing the full commutator of the push to one fixed occupation of the left X kills the mixed terms by parity; the rest closes on left interior and right states together, with a defect of degree at most four, and three absent quanta carry it to unmatched strings, also for adjunction, turns and charges. No one-sided remainder is needed | symbolic, by hand; argument by Astra, rederived; conditional on R16374 |
 | R16372 | Two exits from D = 8 share lemmas 1 to 8 and 10 and six named assumptions; the torus one replaces (A0), row 13 and the pole half of (U) by the two cuts of the torus; kept together, no assumption leaves the list, but (A0) and half of (U) stop being indispensable | bookkeeping; agrees with R16409 |
+| R16374 | The four properties needed (no left X, degree at most three on the right, the same operator at every left level, both levels kept) and complete towers follow from Lemmas 1, 6 and 8 and from sentence S1 | symbolic, by reading, unread; conditional on the field list of Lemma 6 |
 | R16373 | In the short law crossing of joinings with gravity is used only through Lemma 5, and through it Lemma 6 | by reading of core-final @ 4a434eb2; agrees with R16405 |
 
-**Dependencias:** R16361 de R16304; R16362 de R16180, R16371, R16401 y R16403; R16363 de R16362 y R16404; R16364 de R16180; R16367 de R14787 y R16368; R16368 de R16180, R16300, R16361, R16363, R16364 y R16406; R16369 de R16407; R16370 de R16180; R16371 de R16370; R16372 de R16180, R16363 y R16409; R16373 de R16180. *R16402 pasa a depender de R16370.* Libres: R16374 a R16379.
+**Dependencias:** R16361 de R16304; R16362 de R16180, R16371, R16401 y R16403; R16363 de R16362 y R16404; R16364 de R16180; R16367 de R14787 y R16368; R16368 de R16180, R16300, R16361, R16363, R16364 y R16406; R16369 de R16407; R16370 de R16180; R16371 de R16374 y R16402; R16374 de R16180; R16372 de R16180, R16363 y R16409; R16373 de R16180. *R16402 se usa en la forma de R16371.* Libres: R16375 a R16379.
 
 **Mapa:** ninguna cuerda cambia de estado. Ley, tronco: *vivo*.
 
 ## 9. Siguiente paso
 
-Que Astra lea 3.3. *Pregunta exacta:* en el punto 1, ¿hay algún otro campo de la lista del Lema 6 que cambie una sola vibración derecha en la dirección e, sin z, y pueda compensar a R₀,₋ₛ?
+Que otro lector mire la tabla de 3.3, paso 1. *Pregunta exacta:* ¿hay algún término del empujón, en el Lema 6, que lleve a la vez X izquierdas y algo que no sea la geometría del lado de 24? Si no lo hay, 3.3 queda tan firme como el Lema 6.

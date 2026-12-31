@@ -21,7 +21,7 @@ RULES = ["local rules, weight <= 2", "one energy", "usual ghosts, Q^2 = 0, Q pol
          "hermitian Q, nondegenerate pairing"]
 LEMMAS = {
     "form": [*STRING, *NORMS, *RULES, "graviton at a point", "overlap with J",
-             "same surface, local own spin", "projector respects sides, motions, turns"],
+             "same surface, local own spin", "projector respects sides, motions, turns, rules"],
     "content": ["form"],
     "class": ["form", "forces and quarks too"],  # local vertices, NS -1, R -1/2
     "carriers <= 6": ["class", "content", "path irrelevant"],
@@ -38,6 +38,7 @@ LEMMAS = {
     "2, 6, 10": ["hand", "antiparticle: local, positive energy"],
     "8": ["colour on 24", "carriers <= 2", "one two-form", "charge sums close (loops)",
           "hand", "antiparticle: local, positive energy", "weak force is SU(2)",
+          "weak force unbroken, quarks and W light against the string",
           "as many left antiquarks as quarks", "handed colour only 3 and 3bar"],
 }
 UNUSED = ["P4: each side counts separately", "P3: local density of the push",

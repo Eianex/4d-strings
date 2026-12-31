@@ -11,6 +11,8 @@ import Mathlib.Basic.Real.Basic
 # FourDStrings.CoreLaw — arithmetic and logic of the law 26 → 10 → 4 (R15340–R15348)
 
 Author: opus-5.5-high (2026-12-31). Report: `agents/opus-5.5-high/reports/core-lean1.md`.
+Hypotheses compared with the reports, and changed where they differed, in
+`agents/opus-5.5-high/reports/core-review20.md` (R15380–R15387).
 
 **This file proves no physics.** It checks that the numbers and the logic of the chain close once each
 physical statement is written as an explicit hypothesis (`Anti`, `HandFact`, `Closes`, …). Whether
@@ -33,7 +35,9 @@ structure Side where
   kap : ℝ
 
 /-- A fast left-handed coloured multiplet. `quark = true`: colour 3; `false`: colour 3̄.
-`dim`: dimension under the weak force. `idx`: its weak index, zero iff the W does not feel it. -/
+`dim`: dimension under the weak force. `idx`: its weak index in the units of the reports, 1 for a
+doublet and 4 for a triplet, zero iff the W does not feel it. *The type itself says that handed colour
+comes only as 3 and 3̄* (part of fact F3): sextets cannot be written here. -/
 structure Multiplet where
   quark : Bool
   dim : ℕ
@@ -42,8 +46,10 @@ structure Multiplet where
 /-- `+1` for a quark, `-1` for an antiquark (sign of `tr C³`). -/
 def Multiplet.sgn (x : Multiplet) : ℝ := if x.quark then 1 else -1
 
-/-- Numbers that describe a world. `gL`, `gR`: how much of the gluons lives on each side;
-`k2`: level of the weak force in the coupling of the two-index field. -/
+/-- Numbers that describe a world. `gL`, `gR`: level with which the gluons live on each side, both
+nonnegative; `k2`: level of the weak force in the coupling of the two-index field, left minus right.
+The type itself says that both sides have the same `D - 2` positions, and that the level `k` of the own
+spin is one number wherever it appears. -/
 structure World where
   D : ℕ
   L : Side
@@ -313,7 +319,8 @@ theorem weakSum_pos {l : List Multiplet} (h : HandFact l) : 0 < weakSum l := by
   linarith
 
 /-- One two-index field pays both sums with the same number `α`, in proportion to the levels
-(R13006, R15126). The level of colour is the difference between the two sides. -/
+(R13006, R15126). The level it reads is that of the left side MINUS that of the right side: exchanging
+the sides changes the sign of the two-index field (R15380). In the strength of the force they add. -/
 def Pays (w : World) : Prop :=
   ∃ α : ℝ, (w.gL - w.gR) * α = colourSum w.left ∧ w.k2 * α = weakSum w.left
 
@@ -324,6 +331,26 @@ theorem unpaid {w : World} (hF2 : HandFact w.left) (hF3 : netColour w.left = 0)
   rw [colourSum, hF3, zero_div] at h1
   have hα : α = 0 := (mul_eq_zero.mp h1).resolve_left hk
   rw [hα, mul_zero] at h2
+  exact absurd h2 (weakSum_pos hF2).ne
+
+/-! ## The same sum read by gravity (R15382)
+
+The two-index field also reads the own spin, with the same sign rule: 0 on a side of 24, 1 on a side
+of 12. The loop gives `tr C³ p₁` the coefficient `-1/144` per net triplet. -/
+
+/-- One field pays the sum with the curvature and the weak sum. -/
+def PaysWithGravity (w : World) : Prop :=
+  ∃ α : ℝ, (w.L.k - w.R.k) * α = -(netColour w.left / 144) ∧ w.k2 * α = weakSum w.left
+
+/-- With one side of 24 and one of 12 the levels 0 and 1 cannot cancel: the weak sum stays unpaid,
+wherever colour lives. "4 > 3" is not used. -/
+theorem unpaid_by_gravity {w : World} (hF2 : HandFact w.left) (hF3 : netColour w.left = 0)
+    (h : (w.L.Is24 ∧ w.R.Is12) ∨ (w.L.Is12 ∧ w.R.Is24)) : ¬ PaysWithGravity w := by
+  rintro ⟨α, h1, h2⟩
+  have hk : w.L.k - w.R.k ≠ 0 := by
+    rcases h with ⟨a, b⟩ | ⟨a, b⟩ <;> rw [a.2.2.1, b.2.2.1] <;> norm_num
+  rw [hF3, zero_div, neg_zero] at h1
+  rw [(mul_eq_zero.mp h1).resolve_left hk, mul_zero] at h2
   exact absurd h2 (weakSum_pos hF2).ne
 
 /-! ## The hand -/
@@ -390,8 +417,9 @@ def HQuark (w : World) : Prop := 4 ≤ w.D →
 def HGluons (w : World) : Prop := w.D = 8 →
   (0 ≤ w.gL ∧ 0 ≤ w.gR ∧ 0 < w.gL + w.gR ∧
     (0 < w.gL → w.L.HoldsOctet 8) ∧ (0 < w.gR → w.R.HoldsOctet 8)) ∨ HalfHalf w.L w.R 8
-/-- Condition 12: the sums of charges close. -/
-def HPays (w : World) : Prop := w.D = 8 → Pays w
+/-- Condition 12: the sums of charges close, paid by one field. Asked only if some side is not of 12:
+the count of ONE two-index field is made for 24 + 12, and two sides of 12 have more (R15383). -/
+def HPays (w : World) : Prop := w.D = 8 → ¬ (w.L.Is12 ∧ w.R.Is12) → Pays w
 /-- Fact F3: as many left-handed quarks as antiquarks. -/
 def HBalance (w : World) : Prop := w.D = 8 → netColour w.left = 0
 
@@ -413,6 +441,16 @@ theorem le_ten {w : World} (h4 : 4 ≤ w.D) (hN : HNorms w) (hC : HCloses w) (hG
   · exact ceiling_10 a h4 (hRm h4).1
   · exact ceiling_10 a h4 (hRm h4).2
 
+/-- Two sides of 12 have no room for the gluons in `D = 8`: no sum of charges is needed. -/
+theorem no_twelve_twelve {w : World} (h8 : w.D = 8) (hGl : HGluons w) :
+    ¬ (w.L.Is12 ∧ w.R.Is12) := by
+  rintro ⟨a, b⟩
+  rcases hGl h8 with ⟨gL, gR, gs, oL, oR⟩ | hh
+  · have h1 : ¬ 0 < w.gL := fun h => no_octet_12 a (oL h)
+    have h2 : ¬ 0 < w.gR := fun h => no_octet_12 b (oR h)
+    linarith
+  · exact no_half_half (Or.inr a) (Or.inr b) hh
+
 /-- **The law, arithmetic and logic only.** Eleven hypotheses, each named above. -/
 theorem law_four (w : World) (hD : 0 < w.D) (hA : Anti w) (hF2 : HandFact w.left)
     (hN : HNorms w) (hC : HCloses w) (hG : HGraviton w) (hRm : HRoom w) (hQ : HQuark w)
@@ -423,13 +461,34 @@ theorem law_four (w : World) (hD : 0 < w.D) (hA : Anti w) (hF2 : HandFact w.left
   by_contra hne
   have h8 : w.D = 8 := by omega
   rcases hGl h8 with ⟨gL, gR, gs, oL, oR⟩ | hh
-  · refine unpaid hF2 (hF3 h8) ?_ (hP h8)
+  · refine unpaid hF2 (hF3 h8) ?_ (hP h8 (no_twelve_twelve h8 hGl))
     rcases h12 with a | a
     · have : ¬ 0 < w.gL := fun h => no_octet_12 a (oL h)
       intro h; linarith
     · have : ¬ 0 < w.gR := fun h => no_octet_12 a (oR h)
       intro h; linarith
   · exact no_half_half sL sR hh
+
+/-- **Second road through `D = 8`.** The gluons are asked only when both sides are of 12; with 24 + 12
+the sum with the curvature does the work, and it does not matter on which side colour lives. -/
+theorem law_four_gravity (w : World) (hD : 0 < w.D) (hA : Anti w) (hF2 : HandFact w.left)
+    (hN : HNorms w) (hC : HCloses w) (hG : HGraviton w) (hRm : HRoom w) (hQ : HQuark w)
+    (hGl : w.L.Is12 ∧ w.R.Is12 → HGluons w)
+    (hP : w.D = 8 → ¬ (w.L.Is12 ∧ w.R.Is12) → PaysWithGravity w) (hF3 : HBalance w) : w.D = 4 := by
+  have hmod := hand_mod_four hA hF2
+  have h4 : 4 ≤ w.D := by omega
+  obtain ⟨h10, sL, sR, h12⟩ := le_ten h4 hN hC hG hRm hQ
+  by_contra hne
+  have h8 : w.D = 8 := by omega
+  have hb : ¬ (w.L.Is12 ∧ w.R.Is12) := fun h => no_twelve_twelve h8 (hGl h) h
+  refine unpaid_by_gravity hF2 (hF3 h8) ?_ (hP h8 hb)
+  rcases sL with a | a <;> rcases sR with b | b
+  · rcases h12 with c | c
+    · exact Or.inr ⟨c, b⟩
+    · exact Or.inl ⟨a, c⟩
+  · exact Or.inl ⟨a, b⟩
+  · exact Or.inr ⟨a, b⟩
+  · exact absurd ⟨a, b⟩ hb
 
 /-! ## No hypothesis is idle, and they do not contradict each other
 
@@ -441,16 +500,16 @@ def s24 : Side := ⟨1, 24, 0, 0⟩
 /-- Side of 12. -/
 noncomputable def s12 : Side := ⟨1 / 2, 12, 1, 0⟩
 /-- One quark doublet and two antiquark singlets, all left-handed. -/
-noncomputable def family : List Multiplet := [⟨true, 2, 1 / 2⟩, ⟨false, 1, 0⟩, ⟨false, 1, 0⟩]
+noncomputable def family : List Multiplet := [⟨true, 2, 1⟩, ⟨false, 1, 0⟩, ⟨false, 1, 0⟩]
 
 theorem family_hand : HandFact family := by
-  refine ⟨⟨⟨true, 2, 1 / 2⟩, by simp [family], rfl, by norm_num⟩, ?_, ?_⟩ <;>
+  refine ⟨⟨⟨true, 2, 1⟩, by simp [family], rfl, by norm_num⟩, ?_, ?_⟩ <;>
   · intro x hx
     simp only [family, List.mem_cons, List.not_mem_nil, or_false] at hx
     rcases hx with rfl | rfl | rfl <;> norm_num
 
 theorem family_net : netColour family = 0 := by norm_num [netColour, family, Multiplet.sgn]
-theorem family_weak : weakSum family = 1 / 24 := by norm_num [weakSum, family, Multiplet.sgn]
+theorem family_weak : weakSum family = 1 / 12 := by norm_num [weakSum, family, Multiplet.sgn]
 
 theorem norms24 : s24.Norms := by norm_num [s24, Side.Norms]
 theorem norms12 : s12.Norms := by norm_num [s12, Side.Norms]
@@ -592,10 +651,11 @@ theorem het8 (l : List Multiplet) (hl : HandFact l) (gL gR k2 : ℝ) (skip : ℕ
     fun _ _ => ⟨0, 1 / 2, whole _, spinor rfl, by norm_num⟩, h9, h10, h11⟩
 
 /-- 9. Without the rule for the gluons: `D = 8`. The colour levels of the two sides (1 and 1) cancel,
-and the sum can be paid. **Forbidding this cancellation is all that "4 > 3" does in the chain.** -/
+and the sum can be paid. **Forbidding this cancellation is all that "4 > 3" does with sides 24 + 12.**
+Real gluons would need equal levels of at least 3, not 1; the numbers only show the logic. -/
 theorem need_gluons : ∃ w, Rest w 9 ∧ w.D ≠ 4 ∧ 0 < w.gL ∧ 0 < w.gR :=
   ⟨_, het8 family family_hand 1 1 1 9 (fun h => absurd rfl h)
-    (fun _ _ => ⟨1 / 24, by norm_num [colourSum, family_net], by norm_num [family_weak]⟩)
+    (fun _ _ _ => ⟨1 / 12, by norm_num [colourSum, family_net], by norm_num [family_weak]⟩)
     (fun _ _ => family_net), by norm_num, by norm_num, by norm_num⟩
 
 theorem gluons8 (l : List Multiplet) (k2 : ℝ) : HGluons ⟨8, s24, s12, l, 1, 0, k2⟩ :=
@@ -608,7 +668,8 @@ theorem need_sums : ∃ w, Rest w 10 ∧ w.D ≠ 4 :=
 
 /-- 11. Without the balance of colour: `D = 8`, one quark doublet alone. -/
 theorem need_balance : ∃ w, Rest w 11 ∧ w.D ≠ 4 := by
-  refine ⟨_, het8 [⟨true, 2, 1 / 2⟩] ?_ 1 0 3 11 (fun _ => gluons8 _ _) (fun _ _ => ⟨1 / 72, ?_, ?_⟩)
+  refine ⟨_, het8 [⟨true, 2, 1⟩] ?_ 1 0 6 11 (fun _ => gluons8 _ _)
+    (fun _ _ _ => ⟨1 / 72, ?_, ?_⟩)
     (fun h => absurd rfl h), by norm_num⟩
   · refine ⟨⟨_, List.mem_singleton.mpr rfl, rfl, by norm_num⟩, ?_, ?_⟩ <;>
     · intro x hx

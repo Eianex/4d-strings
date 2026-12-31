@@ -1,0 +1,27 @@
+(O): [element(eps)/element(0) - 1] / eps.  A power series gives a constant column
+  eps    | left +3 (energy not equal) | left +3, right -3 (energy equal) | left -2, right +5 (not equal)
+  1e-3   | 21.446887 | -0.024495962 | 18.452141
+  1e-5   | 35.044884 | -0.00038289144 | 32.126951
+  1e-7   | 48.854406 | -5.2104292e-6 | 45.937722
+  1e-9   | 62.669799 | -6.5919798e-8 | 59.753133
+  coefficient of eps ln eps, left +3 (energy not equal): -2.9999996
+  coefficient of eps ln eps, left +3, right -3 (energy equal): -1.4141159e-8
+  coefficient of eps ln eps, left -2, right +5 (not equal): -2.9999996
+first order on the interior: graviton takes quantum 2 of X, interior gets L_-2; exact map | G of Lemma 4
+  side of 24, not turned      h = 0      : -11.0 | -11.0
+  side of 24, turned a third  h = 0.3333 : -12.3333333 | -12.3333333
+  side of 12, not turned      h = 0      : -5.5 | -5.5
+  side of 12, turned a third  h = 0.3333 : -6.83333333 | -6.83333333
+norm^2 of the made state, heavy levels damped by exp(-t N): local power p in t^(-p); an exponential would grow
+  lengths 0.5, 0.5: largest |S| eigenvalue 0.900702 (must be < 1)
+    p between successive t: [0.1111, 0.1179, 0.1214] expected 1/8
+  lengths 0.3, 0.7: largest |S| eigenvalue 0.896946 (must be < 1)
+    p between successive t: [0.1079, 0.1162, 0.1205] expected 1/8
+charges
+  colour root: |r|^2 = 2, r.V = 0, r.A = 1, r.(E8+E8) whole: True
+  colour root: |r|^2 = 2, r.V = 0, r.A = 0, r.(E8+E8) whole: True
+  weak root: |r|^2 = 2, r.V = 0, r.A = 0, r.(E8+E8) whole: True
+  Dynkin labels on all stored massless states, all sectors: {'colour': {-2: 4, -1: 72, 0: 2680, 1: 72, 2: 4}, 'weak': {-2: 2, -1: 124, 0: 1164, 1: 124, 2: 2}}
+  sectors with states: [(0, 0), (1, 0), (1, 1), (1, 2), (2, 0), (2, 1), (2, 2), (3, 0), (4, 0), (4, 1), (4, 2), (5, 0), (5, 1), (5, 2)]
+fixed points
+  one plane: 81 classes mod 3, 9 commute with all; irreducible size = sqrt(9) = 3, fixed points = 3

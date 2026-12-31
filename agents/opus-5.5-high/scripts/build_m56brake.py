@@ -1,6 +1,7 @@
 # ruff: noqa: E501, E701, E702, E731, E741
 r"""build-m56brake: M56 with one hidden force SO(8), a constant, and its three octets (report build-m56brake.md)
 
+budget, ends, octets, why8, point, stored, door, control : see their first lines; door and control need `core_forces56.py masks` once
 hand    : gravitino against 1/alpha for SO(8), rebate asked, mass asked to the octets, and what the superpartners of the brake ask to the three forces
 gravitino = A |W_cond| / M_P^2,  A = 4 pi x / 6,  W_cond = 6 Lambda^3,  Lambda^3 = M^3 (x / 4 pi) P exp(-2 pi (x + d) / 6),  P = (m1 m2 m3 / M^3)^(1/6),
 d = threshold of SO(8) at the symmetric point / 4 pi (core-thresh);  superpartners of build-brake: wino 0.05 m, gluino 0.1 m, higgsino 2 m, scalars m
@@ -170,7 +171,12 @@ def ends():
         print(f"{ms:.0e} |", *(round(float(q), 1) for q in hi[:2]), "|", *(round(float(q), 1) for q in lo), "|", *(round(float(q), 1) for q in hi[2:]))
 
 
-def door(ms, x0, w, err="0.5", limit="40", tmax="100", up="3", down="10", eight="1"):
+def control(limit="25"):
+    """the stored points 0 and 3 must be admitted by the programme, octets included, with a miss below their true one"""
+    for i in (0, 3): door("4e7", "22", "0.3", limit=limit, point=i)
+
+
+def door(ms, x0, w, err="0.5", limit="40", tmax="100", up="3", down="10", eight="1", point=None):
     """integer programme of core_forces56 (all sets of the 50 even neutral fields) with the superpartners of the brake instead of 3 TeV and, if eight, with the octets heavy enough for that gravitino (a product with nine or more values enters as if every X were 6)"""
     import core_check70 as K
     import core_forces56 as F
@@ -197,6 +203,15 @@ def door(ms, x0, w, err="0.5", limit="40", tmax="100", up="3", down="10", eight=
         for d in col.values(): s.add(d, -np.inf, 1)
         s.add(dict.fromkeys(t, 1), 6 * np.log(min(1, float(ms) / grav(x - h))), np.inf)
     F.Prog.__init__ = init
+    if point is not None:                                                                         # control: the stored sizes put in by hand
+        p = F.Prog(x0=x, window=h, tops={"d": 8, "triplet of half charge": 8, "Higgs or L": 4, "single of charge 1/2": 5, "doublet of half charges": 5}, ms=float(ms), up=float(up), down=float(down))
+        X = sets()[int(point)][1]
+        for f, i in p.at.items():
+            p.lb[i] = p.ub[i] = float(f in X)
+            p.lb[p.n + i], p.ub[p.n + i] = (.8 * X[f], min(6, 1.2 * X[f])) if f in X else (0, 0)
+            if f in X and X[f] > 6: p.lb[p.n + i] = 5
+        z, _ = p.solve({p.e: 1.}, float(limit))
+        print("stored point", point, "in the programme: status", z.status, "| least miss there", None if z.x is None else round(float(z.x[p.e]), 2)); return
     F.search(x0, w, ms, err, limit, tmax, up=up, down=down)
 
 

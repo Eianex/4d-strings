@@ -47,7 +47,8 @@ La última columna: M56 solo tiene cuatro parejas de color de más, y ninguna pu
 
 **Paso 5. El resultado.**
 
-@@RESULT@@
+- **Los 51 puntos guardados de M56:** en todos cabe el gravitino, y en *ninguno* se juntan las fuerzas. El mejor falla por 5,9 en 1/α. Se admitía 1.
+- **Todos los juegos posibles** de los 50 campos neutros que respetan la paridad del protón: un programa entero no encuentra ninguno con error de 0,5, ni a 10⁸ GeV con error de 1.
 
 **Qué significa.** El freno y nuestras fuerzas tiran de 1/α en sentidos opuestos. El freno pide fuerzas intensas en la cuerda. Con esas intensidades el color llega a baja energía demasiado fuerte, salvo que muchas parejas de color sean ligeras. M56 no las tiene.
 
@@ -111,7 +112,31 @@ Con el top, el Higgs y el freno, el gravitino es la escala m_S. Las tres fuerzas
 
 Se admitía 1. *Quien falla es el color.* El top de ese punto ya estaba calculado, 152 GeV (118 a 170), y no lo he rehecho: las fuerzas fallan antes.
 
-@@TABLES@@
+**Los puntos guardados, cada uno con su gravitino.** D = 0 y F = 0 hasta cuatro campos. La rebaja es una cota por cargas, generosa. Cada masa puede moverse como en la última columna de arriba.
+
+| Puntos | Cuántos | Valores mínimos para los octetes | Rebaja, como mucho | Gravitino en la ventana | Menor desvío |
+|---|---:|---:|---:|---:|---:|
+| `core-point56` | 4 | 27 | 0,02 a 0,05 | 4 | 7,8 a 8,6 |
+| `build-stairs56` | 35 | 8 a 24 | 0,03 a 0,24 | 35 | 5,9 a 13,7 |
+| `core-charm56` | 12 | 31 | 0,02 | 12 | 12,8 a 17,6 |
+| **Pasan** | **0 de 51** | | | | |
+
+*Varios de los 35 son casi el mismo punto. No son 51 casos independientes.*
+
+**Todos los juegos a la vez.** He usado el programa entero de `core-forces56` con dos cambios: los gauginos del freno, y los octetes tan pesados como pide ese gravitino. Pide D = 0, ningún término suelto en F hasta cuatro campos y solo nuestras fuerzas sobre la materia.
+
+| Gravitino | 1/α cubierto, entero entre suelo y techo | Error admitido | Respuesta |
+|---:|---|---:|---|
+| 4·10⁷ GeV | 17,9 a 23,5 | 0,5 | ninguno |
+| 7·10⁷ | 18,3 a 23,1 | 0,5 | ninguno |
+| 10⁸ | 19,2 a 22,6 | 0,5 | ninguno |
+| 10⁸ | 18,7 a 22,6 | 1 | ninguno |
+| 2·10⁸ | 20,0 a 22,0 | 0,5 | ninguno |
+| 3·10⁸ | 20,5 a 21,7 | 0,5 | ninguno |
+
+- La franja de 22 a 23,5 que `core-forces56` dejaba sin decidir a 10⁸ GeV queda cerrada *con este freno*, hasta su techo de 22,6. Sin la condición de los octetes, de 22,2 a 23,2 el programa no decide.
+- **Control.** Dos puntos guardados, metidos a mano con un 20 % de holgura en los tamaños, son admitidos, con error 7,3 y 7,1. El verdadero es 8,0 y 7,8: la cuenta es más generosa que la realidad, como debe. *Un control que no sirvió:* dejar buscar al programa con error 10; en 40 segundos no encontró ningún punto.
+- Entre los gravitinos de la tabla no he corrido nada.
 
 ## 4. Las condiciones de las partes 454 y 456 (punto 5, por cargas)
 
@@ -125,19 +150,32 @@ Mi razón **no** cierra el juego 3. Allí la materia oculta quedaba ligera por l
 
 ## 6. Límites
 
-- La posición de la ventana lleva un factor de 3 a 12 en el gravitino, que son de 1 a 2,5 unidades de 1/α. Con el factor de `build-brake` el techo baja a 20,4 para 10⁸ GeV, y el hueco es menor.
+- La posición de la ventana lleva un factor de 3 a 12 en el gravitino, que son de 1 a 2,5 unidades de 1/α. Con el factor de `build-brake` el techo baja a 20,4 para 10⁸ GeV, y el hueco es menor. Con uno tres veces mayor subiría a unos 23,5, y ahí el programa no lo cubre todo.
 - Las parejas de más usan el tamaño de `core-m56`, con coeficiente 1 y márgenes. No están calculadas.
 - La cota de 24 es para los 50 neutros pares de las paridades que protegen al protón. Con otros neutros encendidos bastan 9 por cargas. En esos casos solo he mirado los puntos guardados.
 - F = 0 solo hasta cuatro campos en los puntos guardados.
 - La corrección de la torre a nuestras fuerzas, unas décimas en el punto simétrico y en contra, no está incluida. En el vacío no se conoce.
 - La constante que frena sigue sin salir de M56.
-- La cuenta de `core-forces56` no se ha comprobado con un segundo programa.
+- El programa de `core-forces56` no se ha comprobado con un segundo programa.
 
-**Ejecutado:** `hand`, `budget`, `ends`, `why8`, `octets`, `point`, `stored` y `door` de `build_m56brake.py`; `masks` de `core_forces56.py`; `ruff`. Ni pytest ni Lean.
+**Ejecutado:** `hand`, `budget`, `ends`, `why8`, `octets`, `point`, `stored`, `door` y `control` de `build_m56brake.py`; `masks` de `core_forces56.py`; `ruff`. Ni pytest ni Lean.
 
 ## 7. Registro propuesto
 
-@@REG@@
+| ID | Title | Status |
+|---|---|---|
+| R17757 | The product of the three octet masses of M56 needs at least 21 values of the 50 even neutral fields, at every order, by charges alone (24 with the zero rules, 27 at the stored point) | numerical, linear programme |
+| R17758 | The same number bounds D = 0: the sizes X of any D-flat set of those fields add up to at least 21 | symbolic, from R17757 |
+| R17759 | At level one the product of all hidden masses carries the same charge -A/12 for every hidden group, so one number per string bounds the rebate of every condensate | symbolic; needs all that matter massive by neutral values |
+| R17770 | The rebate of the SO(8) of M56 is at most 0.2, and its gravitino reaches 4e7, 1e8, 2e8 GeV only for 1/alpha below 23.4, 22.6, 22.0 | heuristic, order-one factors |
+| R17771 | With the superpartners of the brake M56 is closed above about 4e8 GeV by hand: four colour pairs cannot supply what the strong force asks | heuristic |
+| R17772 | None of the 51 stored points of M56 with its gravitino from 4e7 to 1e9 GeV joins the forces: least miss 5.9 | numerical, one loop, sizes with margins |
+| R17773 | With the brake no set of the 50 even neutral fields of M56 joins the forces within 0.5 for a gravitino of 4e7, 7e7, 1e8, 2e8 or 3e8 GeV, nor within 1 at 1e8 | numerical, integer programme, floating point |
+| R17774 | The pure condensate W = C Lambda^3 with its factor x / 4 pi moves the 1/alpha windows of build-brake up by 1 to 3 units | heuristic; corrects R17618 |
+| R17775 | In M56 the octets are light because of the charges, not because F = 0 cancels their products (orders 8, 11, 12 at the stored point) | numerical, uses R12700 |
+| R17776 | M56 with this brake is set aside: exact matter parity, no light right-handed neutrino and 13 loose directions are also against it | VERDICT |
+
+R17777 a R17779 y R17860 a R17869 quedan libres.
 
 **Para el mapa.** M56: *apartada con este freno*. Falla en nuestras tres fuerzas, no en la oculta.
 

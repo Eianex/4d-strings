@@ -834,3 +834,12 @@
 ~trastaquion|trassindos|probable, no una ley
 ~trase6cubo|trasnueve|la misma cuerda, contada en heterótica
 ~trasdilaton|trassfold|quitarlo en vez de darle masa
+~trasfamilia|trasdos|las 11 con top tienen el punto
+~trastresvalores|m64|la cuerda donde se ha calculado
+~trascarrera|m65|le falta la segunda fuerza oculta
+~trascarrera|m64|sus dos SU(4) son iguales: no hay carrera
+~l60|m38|misma red y mismo filtro
+~trasprofunda|trassincuatro|ninguna de las 63 la cumple
+~trasprofunda|trassinuna|cuatro de las 18 la cumplen
+~trascopias3|m28|con un segundo giro salen las mismas cuentas
+~trastercios|trasregla|aquí la cuenta da 3 − 1 = 2

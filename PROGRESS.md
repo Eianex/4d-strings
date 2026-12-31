@@ -4,6 +4,80 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima quinta entrada) · M1 pasa a la reserva; quién está solo decide si hay un top o dos; por qué el Higgs de M72 ya no cuenta; y una cuerda con una fuerza que cuenta leptones
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Cerramos dos caminos y ha aparecido uno nuevo. *Ahora sabemos ver en segundos, solo con cargas, cuántos quarks top tiene una cuerda y si el bottom puede ir con él.*
+
+> **Lo mejor de hoy.** Una cuerda trae, sin que nadie se lo pida, una fuerza que entre la materia conocida solo sienten los leptones, y con ella tres neutrinos derechos.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido.**
+
+### Lo nuevo
+
+**1. M1 pasa a la reserva con el freno que tenemos** (R17946 a R17949 y R17970 a R17977). El freno es la fuerza oculta que sujeta la intensidad de todas las demás.
+
+1. **Los doce puntos caen.** El top pide un Higgs concreto. Su compañero da masa, con la misma fuerza, a un quark de abajo de *otra* pareja. La mezcla del top con el bottom sale 0,0001 como mucho, y se mide cerca de 1. Los dos choques son directos, así que ningún número pendiente lo arregla (*por código*).
+2. **Había otro Higgs mejor.** En la paridad 76 el quark de abajo sí va con el top. Contando cargas, bastan de 21 a 24 campos encendidos.
+3. **Lo cierran dos signos.** El equilibrio pide a la vez
+
+> −a + b + c = 0 &nbsp; y &nbsp; −a − b + c = 0
+
+   Al restar queda 2b = 0. Pero b es el producto de dos campos que tienen que estar encendidos para dar las masas (*a mano, y por código no queda ningún conjunto*). En la paridad 72 lo impiden ya las cargas.
+
+*Qué no está cerrado:* la paridad 2, y otras tres con una condición más suave. Se han mirado masas de hasta seis valores y ecuaciones de hasta cuatro campos. **M1 no está descartada.**
+
+**2. ¿Un top o dos?** (R17997 a R17999 y R18020 a R18029).
+
+1. El tercio de vuelta pone cada partícula en tres sitios.
+2. La media vuelta los reparte en 2 + 1.
+3. Tres partículas giradas un tercio solo chocan si dos van en pareja y una va sola: **2, 2 y 1**.
+
+| Quién va sola | Tops a primer orden | Ejemplo |
+|---|---|---|
+| el Higgs | dos, iguales | M73 |
+| la Q o la u | uno | M71 (la Q), M72 (la u) |
+
+- **M73 queda apartada.** Sus dos quarks pesados pesan lo mismo con cualquier mezcla del Higgs. En la naturaleza el segundo pesa unas 0,003 veces el primero (*por código*).
+- **M71 tiene un solo top.** La duda de la entrada anterior está cerrada. Sigue abierta, con un aviso: su choque directo de abajo está en otra pareja, como en M1.
+- *Lo que no sale:* la proporción de fuerzas 5/3, una fuerza oculta limpia y un solo top, las tres cosas a la vez. En 91 lecturas hay 58 con dos tops, 33 sin ninguno y **0 con uno**. Es una pauta, y no conocemos la razón.
+
+**3. M72: por qué su Higgs ya no cuenta** (R18003 a R18007 y R18031 a R18037).
+
+1. Con la escala que da su fuerza oculta y los dos valores del Higgs iguales, salía un Higgs de **124,2 GeV**. Se miden 125,1. Eran cotas cumplidas, no una predicción: entraban dos números elegidos y salían dos medidos.
+2. Esa cuenta pedía que siete parejas de tripletes de color pesaran 1,6 × 10¹⁰ GeV, *muy poco* para una cuerda.
+3. Esas masas se hacen multiplicando campos encendidos de tamaño x. Para que sean tan pequeñas, x tiene que rondar 0,013.
+4. Pero M72 tiene además **43 parejas de carga eléctrica 1/2**. Para que pesen bastante y no estorben, x tiene que ser 0,5 o más.
+
+*Los mismos valores no pueden tener dos tamaños.* En el punto calculado las fuerzas fallan por 10, y se admitía 0,5. Una regla de orden dos o tres puede guardar los siete tripletes, pero no arregla el resto. **M72 queda aparcada, no excluida**: faltan reglas de orden cuatro o mayor.
+
+*Lo que enseña:* antes de buscar un equilibrio, contar las parejas de carga 1/2 y con cuántos campos pesa cada una, y compararlo con las que tienen que quedar ligeras.
+
+**4. Una fuerza que cuenta leptones** (R18050 a R18055). La cuerda (29, 90, 254, 0, 445), aún sin nombre corto, tiene un solo top y pocas partículas de más. Sus fuerzas y su freno se encuentran con un error de 0,01 en 4 × 10¹⁰ GeV, con masas elegidas.
+
+| Partícula | Carga de la fuerza nueva |
+|---|---:|
+| electrón zurdo y neutrino | 1 |
+| antielectrón | −1 |
+| quarks y Higgs | 0 |
+| neutrinos derechos (tres de más) | −1 |
+
+- Es **consistente por sí sola**: todas las sumas que podrían romperla dan cero (*por código*).
+- Mientras está entera, el protón no puede acabar en un leptón y un pión.
+- *Por qué el tres:* una regla así tiene un orden que divide al número de familias. Con tres familias, tres (*a mano*). Dice por qué van juntos, no por qué hay tres familias.
+
+*Qué falla.* No se ve ninguna fuerza así, de modo que tiene que romperse, y al hacerlo no deja una regla que siga guardando los leptones. Y hay **dos partículas sueltas de carga 1/2** que no encuentran pareja con la que pesar. Si quedan ligeras, la cuerda muere. Tampoco está resuelto su equilibrio.
+
+**5. Las 27 cuerdas con SO(10) limpia** (R18008, R18009 y R18030). En 10 de 77 lecturas se juntan las fuerzas; en 17 hay top. *Ninguna tiene las dos cosas.*
+
+### Correcciones del día
+
+- **M1:** el fallo de sus dos mejores puntos es 2,8 y 3,5, no 2,7. Se contaban campos apagados (R17942 pasa a R17946).
+- **M1:** que las paridades 3, 12 y 79 fueran imposibles vale solo con una condición demasiado fuerte (R17949 pasa a R17977).
+- **M71** tiene un top, no dos.
+- **El Higgs de M72** deja de contar.
+
+**Qué viene.** En marcha, sin conclusiones: `build-lepton`, conservar la fuerza de los leptones y romperla a baja energía, empezando por las dos partículas sueltas; `build-m72vac`, un equilibrio para M72; y `build-turn123`, el giro con tres planos distintos.
+
 ## 31 de diciembre de 2026 (vigésima cuarta entrada) · Elegir una cuerda contando, antes de buscar su equilibrio; M1 vuelve a estar abierta; y tres cuerdas nuevas, M71, M72 y M73
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Buscar el equilibrio de una cuerda cuesta horas, y casi todas fallaban después. *Hoy sabemos descartar o conservar una cuerda antes, contando sus cargas.* Con esas cuentas M1 vuelve a estar abierta, y han aparecido cuerdas donde la escala de las supercompañeras no se elige.

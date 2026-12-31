@@ -547,7 +547,8 @@ def zeros(secs=55, most=10, *only):
                             r = tuple(on[k] for k in r); best.setdefault((iu[f[0]], iv[f[1]]), []).append((-sum(ls[at[k]] for k in r), f, r)); more[b].append((f, r))
                     for z in best.values(): z.sort(key=lambda q: q[0])
                 note[b] = dict(Counter(got)) | ({"zero, taken away": gone[b]} if gone[b] else {})
-            R.save(); l.neu, l.h, l.tab = np.array(o[0]), o[1], o[2]; d2 = d | {"blocks": {b: [t for t in (*z, *more[b]) if t not in dead] for b, z in d["blocks"].items()}}
+            R.save(); l.neu, l.h, l.tab = np.array(o[0]), o[1], o[2]; d2 = d | {"blocks": {b: [t for t in (*z, *more[b]) if t not in dead and set(t[1]) <= s] for b, z in d["blocks"].items()}}
+            cm.keep(f"after.{fn.stem}.{n}.pkl", {b: [t for t in z if set(t[1]) <= s] for b, z in d2["blocks"].items()} | {"dead": dead})
             w2 = Walk(l, d2, x, i); b2, m2, _ = at_point(w2, v)
             print("parity", i, len(on), "on | products that rule the pairs (answer, values):", note, "| asked before", np.round(b0, 1).tolist(), "with the zeros", np.round(b2, 1).tolist(), "" if full else "NOT ALL LOOKED AT", "| stopped by the clock", R.cut, round(time.time() - t0), "s", flush=True)
 

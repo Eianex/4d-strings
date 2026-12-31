@@ -57,8 +57,8 @@ def species(p, c, w, B):
     return out
 
 
-def solve(sp, n, t, order="QTLE", cap=6000):
-    """All affine spaces of Y: list of (particular solution, free directions).  t = sum of the charges of all the fermions: Y.t = 0 for three exact families (Green-Schwarz relation)."""
+def solve(sp, n, t, order="QTLE", cap=6000, kmax=None):
+    """kmax: only 2 Y^2 <= kmax (y is always the shortest point of its space, so the cut loses nothing).  All affine spaces of Y: list of (particular solution, free directions).  t = sum of the charges of all the fermions: Y.t = 0 for three exact families (Green-Schwarz relation)."""
     data = {k: (np.array([v for v, _ in sp[k]]).reshape(-1, n), np.array([m for _, m in sp[k]], int)) for k in order}
     out, seen, count = [], set(), [0]
 
@@ -84,6 +84,8 @@ def solve(sp, n, t, order="QTLE", cap=6000):
         return [e for e in cl.values() if e[2]]
 
     def rec(y, F):
+        if kmax and 2 * y @ y > kmax + 1e-6:
+            return
         count[0] += 1
         if count[0] > cap:
             return

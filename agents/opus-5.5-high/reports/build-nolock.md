@@ -54,7 +54,7 @@ El fallo es 0,12; mi margen era 1. El tamaño x de los campos es libre, pero *no
 3. *La masa de los escalares.* A un lazo puede salir con el signo malo. No está calculada, y el Higgs ligero se elige a mano.
 4. *Los neutrinos ligeros* salen a 0,001 eV como mucho. El dato es 0,05 eV: se quedan cortos por unas 60 veces con un solo Higgs.
 
-**Elegido y reproducido.** Elegidos: el giro, el paso, la operación, la regla de orden tres, el tamaño x y qué Higgs es el ligero. Reproducidos: tres familias, un solo quark pesado y una igualdad entre las fuerzas (las otras dos fijan M_R y la fuerza común). *Es una candidata, no una predicción confirmada: viene de una lista larga.*
+**Elegido y reproducido.** Elegidos: el giro, el paso, la operación, la regla de orden tres, el tamaño x y qué Higgs es el ligero. Reproducidos: tres familias, un solo quark pesado y una igualdad entre las fuerzas (las otras dos fijan M_R y la fuerza común). *Es una candidata, no una predicción confirmada: viene de una lista larga.* Una cuerda hermana, 9:0, da el mismo fallo de 0,12.
 
 ## 1. La cuerda
 
@@ -72,7 +72,9 @@ El fallo es 0,12; mi margen era 1. El tamaño x de los campos es libre, pero *no
 | Cuerda | Estado | Razón |
 |---|---|---|
 | 10:0 | **viva, D20 condicionada** | fallo 0,12 |
-| 9:0, 11:0, 8:0 | abiertas | mismos ochos; el mismo filtro está en marcha |
+| 9:0, V = (10, 21, 37) | viva, D20 condicionada | fallo 0,12 con 46 campos grandes, M_R = 10¹²; de 24 puntos, 4 por debajo de 1 |
+| 11:0, V = (10, 21, 37) | viva, más justa | fallo 0,78; de 24 puntos, 4 por debajo de 1 |
+| 8:0, V = (10, 15, 52) | muerta en esta lista | fuerzas: fallo mínimo 2,99 en los 10 tipos que podían cerrar |
 | 14:0, 15:0, 14:1, 15:1 | muertas | ochos (2_L; 8̄): SU(8) rompe la fuerza débil (`heuristic`) |
 | contenidos 12, 13 y otros con SU(6) | sin calcular | el candado vale, pero no hay SU(4) × SU(2) × SU(2) entera |
 | (8, 5, 4) con giro (1,2,3)/6 | sin calcular | pide otra red izquierda, E8 × E8 × D4 × A2, que este programa no tiene |
@@ -119,7 +121,7 @@ El fallo aguanta en todos. *M_R no: depende de los ochos, y va de 5 · 10¹⁰ a
 ## 5. Límites
 
 - *Fuerzas:* un lazo, sin umbrales de la cuerda. Los 764 escalares, salvo un Higgs y un (4,1,2), se suponen pesados en la cuerda. Si pesan 50 veces menos, el fallo puede cambiar en algunas décimas o más: es lo primero que hay que calcular.
-- *Lista de reglas:* completa en orden tres para el lugar 0 de 10:0. Las fuerzas exactas, solo en los dos conjuntos mayores de cada uno de los 41 tipos que podían cerrar: 82 puntos, de los que 5 tipos quedan por debajo de 1. Las masas miran hasta 4 campos grandes y 2 que rompen.
+- *Lista de reglas:* completa en orden tres para el lugar 0 de 10:0, 9:0, 11:0 y 8:0 (en 8:0 el programa de D = 0 falló en algunas, sin contar). En las hermanas solo hay un punto por tipo, x = 0,6, y en 9:0 y 11:0 solo 24 de 54 tipos. En 10:0, las fuerzas exactas solo en los dos conjuntos mayores de cada uno de los 41 tipos que podían cerrar: 82 puntos, de los que 5 tipos quedan por debajo de 1. Las masas miran hasta 4 campos grandes y 2 que rompen.
 - *La regla elige qué campos se encienden.* No he demostrado que el potencial los encienda.
 - *SU(8):* los dos finales los conozco por resúmenes de búsqueda; no he abierto los artículos.
 - *Frase de la lista de 32 que rompe:* la supersimetría del espacio y el tiempo.

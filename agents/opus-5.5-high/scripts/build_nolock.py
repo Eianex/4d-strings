@@ -802,6 +802,9 @@ def every(k, num, which="0", order="3", part="0", parts="1", clock="1000"):
         _U, S_, Vt = np.linalg.svd(p.b[on])
         perp = Vt[(S_ > 1e-6).sum():]
         r = linprog(np.r_[np.zeros(m), -np.ones(m)], A_ub=np.hstack([-np.eye(m), np.eye(m)]), b_ub=np.zeros(m), A_eq=np.hstack([perp @ p.b[ch].T, np.zeros((len(perp), m))]), b_eq=np.zeros(len(perp)), bounds=[(0, None)] * m + [(0, 1)] * m, method="highs")
+        if r.x is None:
+            n["solver failed, not counted"] += 1
+            continue
         br = ch[r.x[m:] > .5]
         if not len(br):
             continue

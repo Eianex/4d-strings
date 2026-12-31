@@ -1,10 +1,15 @@
-# ruff: noqa: E501, E731, E741, N803, N806
+# ruff: noqa: B007, E501, E731, E741, N803, N806, UP031
 r"""build-odd3: three light odd triplets and nothing else (report build-odd3.md)
 
 A finite rule of order N is a character of the charges of the visible fields (with the sector) that leaves colour and the weak force alone.  Every neutral field with a value must be neutral under it.
 finite LIST q reading N : every rule of order N, light pairs counted from below (build_odd3.cpp).
+refine LIST q reading N STORE : D = 0 for the sets that finite() keeps.
+ask LIST q reading ASKS secs first each : complete tree over sets of values, all conditions at once (build_odd3_tree.cpp); ASKS in problem().
+best LIST q reading first : the sets found, with true orders and miss.   charged / anomaly LIST q reading : W under exact rules; the premise of the sum rules.
+The two programs, compiled, are looked for in the folder $S.
 """
 import collections
+import itertools
 import subprocess
 import sys
 from pathlib import Path
@@ -156,9 +161,9 @@ def eights(M):
     return k(ones), k(np.flatnonzero(s.b == 1))
 
 
-def problem(M, odd, asks):
-    """one parity as text for build_odd3_tree.cpp.  asks, letters: T = the masses of every odd triplet pair forbidden; D = even triplets heavy; H = one even pair of doublets light at least; L = the others heavy; l = odd doublets heavy;
-    q = pairs Q, u, e heavy but for the eaten ones; t = a term Q u H_u for an even H_u; 8 = 28.8bar.8bar for two pairs of eights; 4 = 28^4"""
+def problem(M, odd, asks, top=None, pairing=None):
+    """one parity as text for build_odd3_tree.cpp.  asks, letters: T = exactly three odd triplet pairs light; D = even triplets heavy; H = one even pair of doublets light at least; L = the others heavy; l = odd doublets heavy;
+    q = pairs Q, u, e heavy but for the eaten ones; t = a term Q u H_u for an even H_u; f = top at first order: for each such term (top = its three fields) the three fields must be able to be light, that is, the heavy pairs are made without them; 8 = 28.8bar.8bar for two pairs of eights; 4 = 28^4"""
     s, NN = M.s, M.at["N"]
     on = NN[~odd[NN]]
     full = np.c_[M.pp, s.a]
@@ -175,13 +180,22 @@ def problem(M, odd, asks):
             E_.append(v)
         return idx[v]
     o = lambda k, p: [i for i in M.at[k] if odd[i] == p]
-    ban = sorted({ent(full[i] + full[j]) for i in o("d", 1) for j in o("~d", 1)}) if "T" in asks else []
+    ban = sorted({ent(full[i] + full[j]) for i in o("d", 1) for j in o("~d", 1)}) if "T" in asks and len(o("~d", 1)) == 3 else []
     W = []
 
     def pairs(k, p, need, name):
         X, Y = o(k, p), o("~" + k, p)
+        if need(len(X)) > 0 and top:                                         # the heavy pairs must leave the fields of the top term out
+            full_n = min(len(X), len(Y))
+            X, Y = [i for i in X if i not in top], [j for j in Y if j not in top]
+            if X and Y and need(full_n):
+                W.append((name, len(X), len(Y), need(full_n), [ent(full[i] + full[j]) for i in X for j in Y]))
+            return
         if X and Y and need(min(len(X), len(Y))):
             W.append((name, len(X), len(Y), need(min(len(X), len(Y))), [ent(full[i] + full[j]) for i in X for j in Y]))
+    if "T" in asks and len(o("~d", 1)) > 3:                                  # exactly three light among more
+        pairs("d", 1, lambda n: 2 - n, "three_light")
+        pairs("d", 1, lambda n: n - 3, "other_odd_triplets_heavy")
     if "D" in asks:
         pairs("d", 0, lambda n: n, "even_triplets_heavy")
     if "L" in asks:
@@ -210,12 +224,14 @@ def problem(M, odd, asks):
         for x, y in ((0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)):
             i, j = next((F[x][u], F[y][v]) for u in F[x] for v in F[y] if not (np.array(w0) + u + v).any())
             t[x, y] = ent(full[a0] + full[i] + full[j])
-        any_.append(("28.8.8", [[t[0, 1], t[2, 3]], [t[0, 2], t[1, 3]], [t[0, 3], t[1, 2]]]))
+        any_.append(("28.8.8", [[t[0, 1], t[2, 3]], [t[0, 2], t[1, 3]], [t[0, 3], t[1, 2]]][slice(None) if pairing is None else slice(pairing, pairing + 1)]))
     if "4" in asks:
         ws = list(A)
         q = next((ws[0], x, y, z) for x in ws for y in ws for z in [tuple(-(np.array(ws[0]) + x + y))] if z in A and len({ws[0], x, y, z}) == 4)
         any_.append(("28^4", [[ent(sum(full[A[w]] for w in q))]]))
     X = np.array(E_, np.int64)
+    must = [np.sum([X[e] for e in v[0]], 0) for _, v in any_ if len(v) == 1] + [X[e] for _, v in any_ if len(v) == 1 for e in v[0]]
+    must += [np.sum([X[e[i * ny + i]] for i in range(nx)], 0) for _, nx, ny, n, e in W if nx == ny == n]
     b = E.basis(np.r_[kinds[:, :33], X[:, :33]])
     zk, ze = E.coords(b, kinds[:, :33]), E.coords(b, X[:, :33])
     U = np.linalg.svd(np.r_[kinds[:, :33] / 72, X[:, :33].astype(float) / 72, M.t[None]], full_matrices=False)
@@ -225,9 +241,22 @@ def problem(M, odd, asks):
     txt = ["%d %d %d %d" % (len(kinds), len(U), len(b) + 1, len(X))]
     txt += [fl(k[:33] / 72) + " " + wh(z) + " %d %d" % (k[33], tuple(k) in hot) for k, z in zip(kinds, zk, strict=True)]
     txt += [fl(-k[:33].astype(float) / 72) + " " + wh(-z) + " %d" % -k[33] for k, z in zip(X, ze, strict=True)]
-    txt += [fl(-M.t), "%d %s" % (len(ban), wh(ban)), str(len(W))] + ["%s %d %d %d %s" % (n, x, y, z, wh(e)) for n, x, y, z, e in W]
+    txt += [fl(-M.t), str(len(must))] + [fl(-k[:33].astype(float) / 72) + " " + wh(-E.coords(b, k[None, :33])[0]) + " %d" % -k[33] for k in must] + ["%d %s" % (len(ban), wh(ban)), str(len(W))] + ["%s %d %d %d %s" % (n, x, y, z, wh(e)) for n, x, y, z, e in W]
     txt += [str(len(any_))] + ["%s %d %s" % (n, len(v), " ".join("%d %s" % (len(l), wh(l)) for l in v)) for n, v in any_]
     return "\n".join(txt) + "\n", kinds, on, full
+
+
+def tops(M, odd):
+    """different first-order terms Q u H_u with Q, u odd and H_u even"""
+    import build_colour as BC
+    T = BC.Terms(M, M.at["N"][:1], 0)
+    out = {}
+    for h in M.at["~L"]:
+        for i in M.at["Q"]:
+            for j in M.at["u"]:
+                if odd[i] and odd[j] and not odd[h] and T.least(i, j, h) == 0:
+                    out.setdefault((tuple(M.pp[i]), tuple(M.pp[j]), tuple(M.pp[h])), (int(i), int(j), int(h)))
+    return list(out.values())
 
 
 def tree(path, q, reading, asks="THDLqt84", secs="100", first="0", each="10", most="200"):
@@ -238,29 +267,87 @@ def tree(path, q, reading, asks="THDLqt84", secs="100", first="0", each="10", mo
     print("string", q, r, "reading", reading, "asks", asks, flush=True)
     seen, tot = set(), C()
     for a, (odd, _, _) in enumerate(E.rules(M)[2]):
-        txt, kinds, on, full = problem(M, odd, asks)
-        if txt in seen:
-            continue
-        seen.add(txt)
         if a < int(first):
             continue
         nd = [sum(odd[M.at[k]]) for k in ("d", "~d")]
-        if nd[1] != 3:
-            tot["odd ~d %d, not 3" % nd[1]] += 1
+        if nd[1] < 3:
+            tot["odd ~d %d, too few" % nd[1]] += 1
             continue
         if time.time() - t0 > float(secs):
             print("clock at parity", a)
             break
-        res = subprocess.run([str(EXE.with_name("tree")), each, most], input=txt, capture_output=True, text=True, check=True).stdout.splitlines()
-        tot[res[0].split()[0] + (", some" if any(l.startswith("set") for l in res) else ", none")] += 1
-        print("  parity", a, "values", len(kinds), res[0], "|", "; ".join(l[5:] for l in res if l.startswith("dead")), "| %.0f s" % (time.time() - t0), flush=True)
-        yield M, odd, [on[[tuple(full[i]) in {tuple(kinds[int(k)]) for k in l.split()[1:]} for i in on]] for l in res if l.startswith("set")]
+        for top, pairing in itertools.product(tops(M, odd) if "f" in asks else [None], range(3) if "8" in asks else [None]):
+            txt, kinds, on, full = problem(M, odd, asks, top, pairing)
+            if txt in seen:
+                continue
+            seen.add(txt)
+            res = subprocess.run([str(EXE.with_name("build_odd3_tree")), each, most], input=txt, capture_output=True, text=True, check=True).stdout.splitlines()
+            tot[res[0].split()[0] + (", some" if any(l.startswith("set") for l in res) else ", none")] += 1
+            print("  parity", a, "" if top is None else "top %d %d %d" % top, "" if pairing is None else "eights %d" % pairing, "values", len(kinds), res[0], "|", "; ".join(l[5:] for l in res if l.startswith("dead")), "| %.0f s" % (time.time() - t0), flush=True)
+            yield M, odd, [on[[tuple(full[i]) in {tuple(kinds[int(k)]) for k in l.split()[1:]} for i in on]] for l in res if l.startswith("set")]
     print("  sum", dict(tot), flush=True)
 
 
 def ask(*a):
     for _ in tree(*a):
         pass
+
+
+def look(path, q, reading, asks="THDLqt", first="0", last="99", each="10", show="4"):
+    """the sets found by the tree: orders, masses, hidden terms, light top and the miss"""
+    import build_colour as BC
+    got = []
+    for n, (M, odd, sets) in enumerate(tree(path, q, reading, asks, "100", first, each, "60")):
+        weak = round(float((np.abs(M.s.p[M.s.b == 1] @ M.c) > .5).sum() / 2))
+        for v in sets:
+            left, broken, _ = BC.visible(M, v)
+            T = BC.Terms(M, v, 4)
+            tab, lost = BC.table(M, T, v, odd, dict(broken) if left == 8 else {})
+            lam, pf = E.braking(M, T)[1]
+            got.append((BC.miss(tab, dict(broken), weak, E.loop_size(M, v), min(lam, 9) + min(pf, 5), 5 if "far" in asks else None), n, left - 8, len(v), int(np.linalg.matrix_rank(M.s.p[v], tol=1e-6)), {"".join(k) if k == "Higgs" else k[0] + " " + k[1]: w for k, w in tab.items()}, (lam, pf), tuple(map(float, E.light_top(M, T, odd))), M, odd, v))
+        if n >= int(last):
+            break
+    got.sort(key=lambda w: (w[2] > 0, w[0][0]))
+    for w in got[: int(show)]:
+        print("  miss %s\n     found %d, roots beyond ours %d, values %d, rank %d\n     masses %s\n     28.8bar.8bar twice, 28^4 (to four values) %s, top %s" % w[:8], flush=True)
+    return got
+
+
+def best(path, q, reading, first, each="12", most="12"):
+    """the found sets with the true orders beyond four values (integer programme by charges, sectors and planes), and the miss with them"""
+    import build_colour as BC
+    from scipy.optimize import linear_sum_assignment
+    M, odd, sets = next(iter(tree(path, q, reading, "THDLqt", "1", first, each, most)))
+    weak = round(float((np.abs(M.s.p[M.s.b == 1] @ M.c) > .5).sum() / 2))
+    seen = set()
+    for v in sets:
+        left, broken, _ = BC.visible(M, v)
+        T, memo = BC.Terms(M, v, 4), {}
+        tab, _ = BC.table(M, T, v, odd, dict(broken))
+
+        def order(*f, T=T, memo=memo, v=v):
+            k = T.P[list(f)].sum(), tuple(T.S[list(f)].sum(0))
+            if k not in memo:
+                n = T.least(*f)
+                memo[k] = n if n < 9 else BC.anyorder(M, v, f)
+            return memo[k]
+        for z, p in (("d", 0), ("L", 0), ("L", 1)):
+            name = z, ("even", "odd")[p]
+            if 9 not in tab.get(name, []):
+                continue
+            X, Y = [i for i in M.at[z] if odd[i] == p], [j for j in M.at["~" + z] if odd[j] == p]
+            o = np.array([[order(i, j) for j in Y] for i in X])
+            i, j = linear_sum_assignment(o)
+            w = sorted(9 if n >= 98 else min(n, 8) for n in o[i, j].tolist())       # 9 = never
+            tab[name] = w[:-1] if z == "L" and p == 0 else w
+        O = np.array([[order(i, j) for j in M.at["L"] if not odd[j]] for i in M.at["~L"] if not odd[i]])
+        top = [min(order(i, j, h) for i in M.at["Q"] if odd[i] for j in M.at["u"] if odd[j]) for h in M.at["~L"] if not odd[h]]
+        key = str(tab), str(top)
+        if key in seen:
+            continue
+        seen.add(key)
+        lam, pf = E.braking(M, T)[1]
+        print("  values", len(v), "| orders", {" ".join(k) if k != "Higgs" else k: w for k, w in tab.items()}, "| even ~L x L", O.tolist(), "| Q u H_u of each", top, "| hidden", (lam, pf), "| miss", BC.miss(tab, dict(broken), weak, E.loop_size(M, v), min(lam, 9) + min(pf, 5), None), flush=True)
 
 
 def charged(path, q, reading):
@@ -287,6 +374,20 @@ def charged(path, q, reading):
     print("  order of W in the quotient:", next((n for n in range(1, 73) if member(b0, n * W)), None), "| generators with W", len(b2), flush=True)
 
 
+def anomaly(path, q, reading):
+    """the premise of the sum rules: for every U(1) that commutes with our forces and SU(8), the anomaly with colour, weak, hypercharge x 3/5 and SU(8) is one number, minus the trace over 12 or so"""
+    r, s, M = model(path, q, reading)
+    y = E.null_y(M.S)
+    y = y / np.unique(np.round(np.abs(s.p[M.at["e"]] @ y), 9))[0]
+    fix = np.vstack([M.S, M.G8])
+    out = np.eye(33) - np.linalg.pinv(fix) @ fix
+    c = lambda r: (s.p.T * (s.p @ r) ** 2).sum(1) @ out
+    four = dict(colour=c(M.S[0]) / 2, weak=c(M.S[3] if abs(M.S[3] @ M.S[0]) < 1e-9 and abs(M.S[3] @ M.S[1]) < 1e-9 else M.S[1]) / 2, Y=1.2 * c(y), su8=c(M.G8[0] * (1 if abs(s.p @ M.G8[0]).max() < 2.5 else .5)) / 2)
+    t = M.t @ out
+    n = np.linalg.norm(t)
+    print("string", q, r, "reading", reading, "| anomaly / trace:", {k: round(float(v @ t / n**2), 5) for k, v in four.items()}, "| part not along the trace:", {k: round(float(np.linalg.norm(v - (v @ t) * t / n**2) / n), 6) for k, v in four.items()}, flush=True)
+
+
 def _rest(b, v):
     v = np.array(v, object).copy()
     for q in b:
@@ -300,4 +401,4 @@ def _rest(b, v):
 if __name__ == "__main__":
     import os
     EXE = Path(os.environ["S"]) / "build_odd3"
-    dict(finite=finite, refine=refine, ask=ask, charged=charged)[sys.argv[1]](*sys.argv[2:])
+    dict(finite=finite, refine=refine, ask=ask, charged=charged, look=look, best=best, anomaly=anomaly)[sys.argv[1]](*sys.argv[2:])

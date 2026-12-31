@@ -2,6 +2,7 @@
 // A product e is ALLOWED by the set S when minus its charge is in the cone of S (positive numbers) AND in the lattice of S with the sector (whole numbers).  This contains every sign, every U(1) and every finite rule of any order.
 // Conditions that need values (they only get worse when values go off): D = 0 with a breaker, matchings of heavy pairs, terms of the hidden force.  Conditions that need values off: forbidden entries, light Higgs.
 // Node: S is cut to the values that D = 0 can keep.  Then a needed condition that fails kills the node; a forbidden product still allowed gives a smallest set of values that allows it, and one of them must be off: one branch each, the earlier ones kept on.
+// Needed products count as values that are on (their charge is paid by any set that works): with them and the kept values, other values are forced off.
 // Input: numbers in the order read below.  Output: the largest sets that meet everything, nodes, and which condition killed.
 // Build: g++ -O3 -march=native -o build_odd3_tree build_odd3_tree.cpp ; run: ./build_odd3_tree SECONDS MOST < PROBLEM
 #include <algorithm>
@@ -17,7 +18,7 @@ typedef std::bitset<160> B;
 typedef long long I;
 typedef std::vector<double> D;
 typedef std::vector<I> V;
-int m, f, r;                                                                // values, plain dimension, whole dimension (sector last, modulo 6)
+int m, f, r, mm;                                                                // values, plain dimension, whole dimension (sector last, modulo 6)
 std::vector<D> P, Ef;
 std::vector<V> Z, Ez;
 B breaker;
@@ -83,14 +84,14 @@ void put(Lat &G, V v) {
     }
     for (size_t j = 0; j < G.b.size(); j++) for (size_t l = 0; l < j; l++) { I q = fl(G.b[l][G.p[j]], G.b[j][G.p[j]]); if (q) for (int k = 0; k < r; k++) G.b[l][k] -= q * G.b[j][k]; }
 }
-Lat lattice(const B &S) { Lat G; V v(r, 0); v[r - 1] = 6; put(G, v); for (int i = 0; i < m; i++) if (S[i] && !inside(G, Z[i])) put(G, Z[i]); return G; }
+Lat lattice(const B &S) { Lat G; V v(r, 0); v[r - 1] = 6; put(G, v); for (int i = 0; i < mm; i++) if (S[i] && !inside(G, Z[i])) put(G, Z[i]); return G; }
 // ---- allowed products, with memory of sets that allow and sets that do not
 struct Mem { std::vector<B> yes, no; };
 std::vector<Mem> memo;
 bool sub(const B &a, const B &b) { return (a & ~b).none(); }
 B conesup(const B &S, const D &b, bool &ok, const D *extra = 0) {
     std::vector<const D *> A; std::vector<int> id;
-    for (int i = 0; i < m; i++) if (S[i]) { A.push_back(&P[i]); id.push_back(i); }
+    for (int i = 0; i < mm; i++) if (S[i]) { A.push_back(&P[i]); id.push_back(i); }
     if (extra) A.push_back(extra);
     std::vector<double> x; ok = cone(A, b, x);
     B s; if (ok) for (size_t i = 0; i < id.size(); i++) if (x[i] > 1e-9) s[id[i]] = 1;
@@ -104,8 +105,8 @@ bool allowed(int e, const B &S, const Lat &G) {
     bool a = raw(e, S, G);
     if (a) {
         bool ok; B c = conesup(S, Ef[e], ok);                               // then values are added until the lattice holds it
-        for (int i = 0; i < m && !inside(lattice(c), Ez[e]); i++) if (S[i]) c[i] = 1;
-        for (int i = 0; i < m; i++) if (c[i]) { B d = c; d[i] = 0; if (raw(e, d, lattice(d))) c = d; }
+        for (int i = 0; i < mm && !inside(lattice(c), Ez[e]); i++) if (S[i]) c[i] = 1;
+        for (int i = 0; i < mm; i++) if (c[i]) { B d = c; d[i] = 0; if (raw(e, d, lattice(d))) c = d; }
         M.yes.push_back(c);
     } else { if (M.no.size() > 200) M.no.erase(M.no.begin()); M.no.push_back(S); }
     return a;
@@ -150,7 +151,14 @@ const char *needs(const B &S, const Lat &G) {                               // f
     for (auto &w : W) if (w.need > 0 && match(w, S, G) < w.need) return w.name.c_str();
     return 0;
 }
+B need;                                                                     // the needed products themselves: minus their charge is paid by any set that works, so they count as values that are on
 const char *lives(B &S, const B &keep) {
+    B k = keep | need; Lat Gk = lattice(k);
+    for (int e : ban) if (allowed(e, k, Gk)) return "kept values and needed masses allow a forbidden mass";
+    for (int i = 0; i < m; i++) if (S[i] && !keep[i]) {                     // a value that would do the same must be off
+        B c = k; c[i] = 1; Lat Gc = lattice(c);
+        for (int e : ban) if (allowed(e, c, Gc)) { S[i] = 0; break; }
+    }
     if (!flat(S)) return "D = 0 with a breaker";
     if (!sub(keep, S)) return "a kept value has no D = 0";
     return needs(S, lattice(S));
@@ -189,7 +197,8 @@ int main(int, char **av) {
     auto readV = [&] { V v(r); for (I &x : v) x = I_(); return v; };
     for (int i = 0; i < m; i++) { P.push_back(readD()); Z.push_back(readV()); if (I_()) breaker[i] = 1; }
     for (int i = 0; i < nE; i++) { Ef.push_back(readD()); Ez.push_back(readV()); }
-    memo.resize(nE); anom = readD();
+    memo.resize(nE); anom = readD(); mm = m;
+    for (int n = I_(); n--;) { P.push_back(readD()); Z.push_back(readV()); need[mm++] = 1; }
     auto name = [] { char c[64]; if (scanf("%63s", c) != 1) exit(3); return std::string(c); };
     nb = I_(); for (int i = 0; i < nb; i++) ban.push_back(I_());
     nw = I_(); for (int i = 0; i < nw; i++) { Match w; w.name = name(); w.nx = I_(); w.ny = I_(); w.need = I_(); for (int k = 0; k < w.nx * w.ny; k++) w.e.push_back(I_()); W.push_back(w); }

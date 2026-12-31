@@ -1,8 +1,8 @@
-**CIERRA CON 11 Y 8, en core-final @ 6cf0ca1e, con cuatro correcciones de texto (C1 a C4) que no añaden ninguna suposición.** Un signo; una propiedad de cuerdas pesadas usada en cuerdas sin masa, con su línea para D ≥ 5; una frase de «nuestro mundo» usada en todos los campos; y un «de la misma masa». *A mano, una pasada, un lector del mismo modelo que el autor. No es una certificación, y no dice que las ocho suposiciones sean ciertas.*
+**CIERRA CON 11 Y 8, en core-final @ 73ce3a25, con cuatro correcciones de texto (C1 a C4) que no añaden ninguna suposición.** Un signo; una propiedad de cuerdas pesadas usada en cuerdas sin masa, con su línea para D ≥ 5; una frase de «nuestro mundo» usada en todos los campos; y un «de la misma masa». *A mano, una pasada, un lector del mismo modelo que el autor. No es una certificación, y no dice que las ocho suposiciones sean ciertas.*
 
 - **Eslabón de la ley:** todos, 26 → 10 → 4. **Decisión en 4D que cambia:** la cuenta «11 y 8» puede escribirse sin «un paso por confirmar», *diciendo que quien lo confirma es del mismo modelo.*
 - **Impuesto:** 11 filas, F1 a F3, ocho suposiciones con nombre.
-- **Deducido:** sitio 24 o 12 en cada lado, topes 26 y 10, la antipartícula (sus cargas, con patas sin masa, solo para D ≥ 5) y D = 4 frente a 8.
+- **Deducido:** sitio 24 o 12 en cada lado, topes 26 y 10, la antipartícula (sus cargas, si hay patas sin masa, solo para D ≥ 5) y D = 4 frente a 8.
 - **Seguir o cerrar:** seguir. Se reabre si falla la regla blanda, la línea de C2, o la lista de campos del Lema 6, que aquí no he rehecho entera.
 
 # core-review34: lectura en frío del texto entero
@@ -13,79 +13,95 @@
 2. **He rehecho las dos cuentas a mano**, con todos sus signos. Salen igual: coste 1 con sitio 24, y coste 1/2 con sitio 12.
 3. **Luego se quitan dimensiones.** El antiquark quita 5, 6, 7, 9 y 10. La cuenta sin pagar quita el 8. Queda el 4.
 4. **No hay círculos.** Ningún paso usa algo que se demuestre después a partir de él.
-5. **He encontrado cuatro descuidos.** Uno es un signo: el antiquark del texto volaba con energía negativa. Otro es más serio: el texto demuestra cómo una fuerza muy suave toca a una partícula *pesada*, y lo usa con quarks *sin masa*. *Se arregla con una línea, y la escribo.*
+5. **He encontrado cuatro descuidos.** Uno es un signo: el antiquark del texto volaba con energía negativa. Otro es más serio: el texto demuestra cómo una fuerza muy suave toca a una partícula *pesada*, y lo usa con quarks *sin masa*. *Se arregla con una línea, y la escribo.* Astra lo vio también, por su cuenta.
 6. **Lo que no vi yo.** Astra encontró que un paso usaba un valor que las condiciones no dan. En mi lectura en frío lo di por bueno. El arreglo nuevo lo he leído y me parece correcto.
 
 *Confianza: a mano. Selecciona el 4; no explica por qué el mundo es así.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16420 a R16425, propuestas. Las notas en frío (parte A) se subieron en b899b3df, sobre 4a434eb2, antes de abrir la historia. La parte B se escribió después. No reclamo novedad.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16420 a R16426, propuestas. Las notas en frío (parte A) se subieron en b899b3df, sobre 4a434eb2, antes de abrir la historia. La parte B se escribió después. Programa exacto, de segundos, un control: [core_review34_massless.py](../scripts/core_review34_massless.py). No reclamo novedad.*
 
-## B. Después de abrir la historia, y sobre 6cf0ca1e
+## B. Después de abrir la historia, y sobre 73ce3a25
+
+*Leídos los dos cambios, 6cf0ca1e y 73ce3a25.*
 
 ### B1. The four corrections, on the newest text
-None had been raised in what I opened, and all four still apply to 6cf0ca1e.
 
-| | Where | State at 6cf0ca1e |
+| | Where | State at 73ce3a25 |
 |---|---|---|
-| C1 | L10, step 5 | the sign is still there: y has momentum **+q** |
-| C2 | L10, steps 6 and 7; so 4.1 and 4.3, step 1 | still open. The new soft rule takes its residues from L3, that is, from M ≠ 0, and step 6 uses it on massless legs. *4.3, step 4, is now covered:* it takes the massless vertices from (A0). 4.1 cannot, for (A0) is only for D = 8 |
-| C3 | 4.3, step 3, first line | still open |
-| C4 | L5, step 5 | still open, and more visible: step 4 now says that the two masses may differ |
+| C1 | L10, step 5 | the sign is still there: y has momentum **+q**. Raised by nobody in what I opened |
+| C2 | L10, steps 6 and 7; so 4.1 and 4.3, step 1 | **Astra found the same hole apart.** The author fills it by taking the coupling as data. *My line makes that unnecessary where the law uses it:* B2. For 4.3, step 4, (A0) is enough |
+| C3 | 4.3, step 3, first line | still open; raised by nobody in what I opened |
+| C4 | L5, step 5 | still open. Step 4 now says "both strings of the same mass, with every kind"; step 5 must say it too |
 
-**C2 leaves one limit.** For D = 4 the added line does not work, so the *charges* of the antiparticle, when some leg is massless, are not deduced there by it. They rest on the usual soft form. The selection of 4 does not use this: it needs L10, steps 6 and 7, only in the dimensions that it excludes. The header of L10 should say so: *"steps 6 and 7: D ≥ 5; for D = 4 the soft form on massless legs is taken as usual, and the law does not use it."*
+### B2. Is the coupling T_a of massless legs in row 8, or is it a 29th sentence?
+**Not in row 8 as written. Taken as data, it is one sentence more: 29. But it need not be data. With the line below the count stays at 28.**
 
-### B2. The changes from 4a434eb2 to 6cf0ca1e
-- **The soft rule: FOLLOWS for heavy legs; for massless legs, WITH C2.** Redone by hand.
-  1. With e fixed, the null q orthogonal to e form a cone over a quadric in D − 2 dimensions: normal for D ≥ 5, two planes for D = 4.
-  2. Near q = 0 only p_i·q = 0 is a pole, by the reworded row 2 and the finite list of masses. The point q = 0 has codimension D − 2 ≥ 2. So what is left after the subtraction extends there. *It is deduced.*
-  3. At q = λe, 𝓜 = 0, for e = (q − μf)/λ and the part along q is not felt. The sum of S is −λe²/(2λ) = 0. So C(e) = 0.
-  4. Changing e to e + μℓ at q = tℓ: the scalar parts give Σe·p = −q·e = 0 and Σℓ·p = −tℓ² = 0; the turn gives (iNμ/2)(ℓ∧e)·Σ(J + T′)𝒜. The J part is zero (9).
-- **L5, step 3: FOLLOWS.** It is rule (2).
-- **L5, step 4: FOLLOWS.** *Spins j ≥ 3:* the four powers (e·pᵢ)^(j−1) are independent on null e: for j = 3 a relation would have to equal a multiple of η, but forms in three vectors have rank ≤ 3 < D. Then G_bG_a† = 0, and b = a gives G_a = 0 by the norm. The order of limits (residue, t small, η large, continuity) is stated and right.
-- **L5, step 2** (already in 4a434eb2): FOLLOWS. *So crossing with gravity is not a ninth assumption.*
+1. *Row 8 says:* "gluons, W and quarks are states of that string". That is what exists, not how it couples. For gravity the text did not accept "it is a graviton" as enough: it named (P). The same rule must hold here.
+2. *Two things are inside "T_a e·p times the collision".* The **form**: constant term (e·p)·T_a, T_a blind to spin, nothing singular at q = 0. And that T_a is **not zero**, with the values of the charge.
+3. *The form is deduced for D ≥ 5.* **Exact words, after the proof of L3:**
+
+> *Massless legs, D ≥ 5.* Let p² = 0, p·q = 0, p and q not parallel. Take p\* and n null, p·p\* = q·n = 1, the other products zero, and v across the four. The states at p and at p + q are compared by exp(q∧p\*). The turns that fix p act on the strings through Spin(D − 2), on p^⊥/p, which holds q, n and at least one v; p∧v does nothing. *First e = (e·p)p\*.* Then H = q∧n and E = q∧v fix p, p\* and e, and respect the comparison. H gives t^H, and EV = 0. So V is made of highest weights, m ≥ 0: a polynomial in t, whose term m = 0 commutes with Spin(D − 2). *Any other e* with the same e·p ≠ 0 comes from this one by turns p∧v. They change the comparison only by turns q∧v, of first order in t. **So the constant term is (e·p)ʲG for every e, G blind to spin, and the soft rule (1) holds for massless legs too.**
+
+4. *My cold wording of this line was too strong.* It said V = (e·p)ʲĜ(q) for every e. That is true only for e along p\*; the rest is the ordinary spin term. The constant term, all that is used, is the same. *Control:* the known vertex of three gluons, D = 5, 6 and 8, exact: constant term (e·p)·1, exact for e along p\*, first order not zero otherwise.
+5. *That T_a is not zero is F2 and F3, not row 8.* "Colour is SU(3)", "weak is SU(2)" and "the weak force feels some quark" speak of measured charges, and a charge is this first coupling. A force that couples only through its curvature has no group. *Exact words for F3:* "a charge is the constant matrix T_a of L3".
+6. *D = 4.* There p^⊥/p has two dimensions and no v: the line fails. **The law does not use it:** 4.1 needs steps 6 and 7 for D = 5, 6, 7, 9, 10, and 4.3 for D = 8; L5 uses only steps 2 to 5. *Words for L10:* "steps 6 and 7: D ≥ 5. For D = 4, with massless legs, the usual soft form is taken; the law does not use it." Who wants the charges of the antiparticle also in D = 4 as part of the law pays the 29th sentence.
 
 ### B3. Row 2: the same condition, or more?
-**The same, said exactly. It is not to be counted again.** A pole of a function of several complex momenta is not a point; it fills a set with one dimension less. The old row already said that at a generic point of it the residue is a product of vertices between physical particles. The particle exchanged there is on its mass shell, so P² = −m² on that set, with m in the list. That is the new sentence.
+**Two parts, two answers. The count of rows and of assumptions does not change, 11 and 8.**
 
-*The only gap was in one word.* "At **a** generic complex pole" could be read as "at most poles", with exceptional ones left free. Read that way, the new sentence does ask for more. Exact words that close it: *"At a generic point of **every** pole the residue factorises…"* The new sentence is then a consequence. The soft rule needs it, as the report itself says.
+- *Where the poles are: the same, said exactly.* If at a generic point of every pole the residue is a product of vertices between physical particles, the exchanged one is on its mass shell, so P² = −m². *Better words:* "at a generic point of **every** pole", for "at a generic complex pole" could leave exceptions out.
+- *That they are simple: strictly, more than the old words.* Astra is right: 1/f + 1/f² has the residue of 1/f. But the old row already spoke of "the residue" as all that a pole leaves, and every edition used it so. *I would not count it apart, if the row says "the whole singular part factorises". It must be declared, as section 8 does.* Without it the soft rule falls, and with it 24, 12, 26, 10 and "no 8".
 
-### B4. What the cold reading found again, and what it missed
-| Found by others before | In my cold notes |
+### B4. The other changes from 4a434eb2 to 73ce3a25, redone by hand
+- **The soft rule: FOLLOWS for M ≠ 0;** for massless legs and D ≥ 5, with B2.
+  1. Fix e. The q live in a space of dimension D − 2, normal for D ≥ 5; two planes for D = 4. The point q = 0 has codimension D − 2 ≥ 2, so what is left after taking off the poles extends there. *It is deduced.*
+  2. At q = λe, 𝓜 = 0, for e = (q − μf)/λ and the part along q is not felt. The sum of S there is −λe²/(2λ) = 0. So C(e) = 0.
+  3. Change e to e + μℓ at q = tℓ. The scalar parts give Σe·p = −q·e = 0 and Σℓ·p = −tℓ² = 0. The turn gives (iNμ/2)(ℓ∧e)·Σ(J + T′)𝒜, and J drops by 9.
+- **L5, step 2: FOLLOWS.** *Crossing with gravity is not a ninth assumption.* **Step 3: FOLLOWS,** it is rule (2).
+- **L5, step 4: FOLLOWS.** *Spins j ≥ 3:* only the fourth power holds x₁^(r−1)x₂, so G₄𝒜 = 0, and then the others. The two traces give Σ_a |tr G_bG_a†|² = 0. The order of limits is right.
+- **4.3, step 4: FOLLOWS** from (A0).
+
+### B5. What the cold reading found again, and what it missed
+| Found by others | In my cold notes |
 |---|---|
 | L5, step 3, used a value at q = 0 (Astra) | **missed**: I marked it as following |
-| L5, step 4, spins j ≥ 3 needed an argument (author, twelfth pass) | **missed**: accepted as written |
-| Charges conserved, used without its source (core-anti2) | the text had it; I found the next hole, M = 0 (C2) |
+| Spins j ≥ 3 in L5, step 4 (author, Astra) | **missed**: accepted as written |
+| Poles must be simple (Astra) | **missed** |
+| L3 used on massless legs (Astra) | **found, C2**, before opening anything; one sentence of my repair was too strong |
 | The list of fields, D = 5 included | not redone in full; I followed the eliminations and 𝒢(∂C) |
-| (O), named by Astra and core-review32 | already in the text: not an independent finding |
+| (O) | already in the text: not an independent finding |
 
-*The two misses matter:* one reader of the same model overlooks things that Astra sees. The cold verdict on 4a434eb2, "four corrections", should have been five.
+*The three misses matter:* the verdict of the cold notes on 4a434eb2, "four corrections", was too kind. L5, step 3, had a real gap there. It is closed in 73ce3a25.
 
-### B5. Limits
-1. By hand, no program run; the formula of 𝒢 and L2 F were followed, not derived again. I opened none of the cited sources.
+### B6. Limits
+1. By hand; one small program, a control on one known vertex. The formula of 𝒢 and L2 F were followed, not derived again. I opened none of the cited sources.
 2. The truth of the eight assumptions is not examined.
-3. The coordinator told me which sections were being repaired before I read; not what was wrong.
-4. C2's line, C3 and C4 are mine and unread.
+3. The coordinator told me which sections were being repaired before I read; not what was wrong. While I wrote part B the coordinator asked about row 2 and about T_a.
+4. The line of B2, C3 and C4 are mine and unread.
 
 ## C. Registro propuesto
 
 | ID | Title | Status |
 |---|---|---|
-| R16420 | Cold reading of the whole of core-final @ 4a434eb2, then of 6cf0ca1e: the chain from the list to D = 4 closes with 11 rows and eight named assumptions, given four corrections of wording or missing lines; no circle | heuristic, by hand, one reader of the author's model |
+| R16420 | Cold reading of the whole of core-final @ 4a434eb2, then of its changes up to 73ce3a25: the chain from the list to D = 4 closes with 11 rows and eight named assumptions, given four corrections of wording or missing lines; no circle | heuristic, by hand, one reader of the author's model |
 | R16421 | In Lemma 10, step 5, the conjugate string has momentum +q, the same flight as x, not −q | symbolic, by hand |
-| R16422 | The leading soft coupling is (e·p)^j times a spin-blind matrix also on massless strings, for D ≥ 5, by the argument of Lemma 3 on p^⊥/p; for D = 4 the argument does not apply | symbolic, by hand, unread |
+| R16422 | On massless strings in D ≥ 5 the constant term of a soft massless coupling is (e·p)^j times a spin-blind matrix, by the argument of Lemma 3 on p^⊥/p; so the soft rule (1) and the conservation of charges hold there without taking the coupling as data; for D = 4 the argument does not apply | symbolic, by hand, unread; control on one vertex in core_review34_massless.py; amends R16299 |
 | R16423 | No massless field of any kind that the gluons' graviton does not pull equally has a lowest-order collision, alone, with gluons and W; this covers fields outside our world, for which the two sides are not shown | symbolic, by hand, unread; extends R16193 |
-| R16424 | The rewording of row 2, every pole is physical, is the old condition read at a generic point of every pole; the count does not change | bookkeeping, by reading |
-| R16425 | The soft rule (R16296, R16297), Lemma 5 steps 3 and 4, and the crossing step 2 follow, by a second reader of the same model | symbolic, by hand |
+| R16424 | In row 2, that every pole is physical is the old condition; that poles are simple is strictly more than the old words, and is not counted apart if the row says that the whole singular part factorises | bookkeeping, by reading |
+| R16425 | The soft rule for M ≠ 0 and Lemma 5, steps 2 to 4, follow, by a second reader of the author's model | symbolic, by hand |
+| R16426 | Row 8 as written does not contain the minimal coupling of massless legs; taken as data it is a 29th sentence; with R16422 and the charges of F2 and F3 it is not needed, and the count stays at 28 | bookkeeping, by reading; conditional on R16422 |
 
-**Dependencias:** R16420 de R16180, R16199 y R16421 a R16425; R16422 de R16294; R16423 de R16193 y R16196; R16425 de R16292, R16296 y R16297. Libres: R16426 a R16439. **Mapa:** ninguna cuerda cambia de estado; ley, tronco: *vivo*.
+**Dependencias:** R16420 de R16180, R16199 y R16421 a R16426; R16422 de R16294 y R16296; R16423 de R16193, R16196 y R16293; R16424 de R16298; R16425 de R16292, R16296 y R16297; R16426 de R16422 y R16299. Libres: R16427 a R16439. **Mapa:** ninguna cuerda cambia de estado; ley, tronco: *vivo*.
 
-**Siguiente paso:** poner C1 a C4 y «every pole» en la fila 2. Después, que Astra lea la línea de C2 y la regla blanda: *son lo más nuevo, y de C2 cuelga que caigan 5, 6, 7, 9 y 10.*
+**Siguiente paso:** poner C1, C3, C4, la línea de B2 y «every pole». Después, que Astra lea la línea de B2: *de ella cuelga que la cuenta sea 28 y no 29.*
 
 ## A. Notas en frío (2026-12-31 05:40 Madrid)
 
 Escritas y subidas **antes** de abrir las secciones 6 a 12 de core-final, los comentarios de #130 y #857, core-review32, core-anti2 y las partes 303 a 332. Leído: secciones 0 a 5. Mismo modelo que el autor. A mano, sin programas.
+
+*Corregido después: L5, paso 3, no seguía en esta versión, y la línea de C2 está mejor escrita en B2.*
 
 **Veredicto en frío: CIERRA CON 11 Y 8, con cuatro correcciones de texto. Ninguna pide una suposición nueva.**
 

@@ -1,0 +1,18 @@
+m_S 1e+06 central              tan b  1.410 Higgs off +0.0 top  179.8 M 4.79e+17 | y_t 0.9084 y_b 0.00999 y_tau 0.01324 | y_b/y_tau 0.7542 (+0.0%)  y_t/y_b 91 y_t/y_tau 69 y_b/g 0.01555 y_tau/g 0.02062
+m_S 1e+06 m_b + 0.006          tan b  1.410 Higgs off +0.0 top  179.8 M 4.79e+17 | y_t 0.9084 y_b 0.01001 y_tau 0.01324 | y_b/y_tau 0.7555 (+0.2%)  y_t/y_b 91 y_t/y_tau 69 y_b/g 0.01558 y_tau/g 0.02062
+m_S 1e+06 alpha_s + 0.0009     tan b  1.410 Higgs off +0.0 top  180.3 M 4.79e+17 | y_t 0.9088 y_b 0.00991 y_tau 0.01325 | y_b/y_tau 0.7477 (-0.9%)  y_t/y_b 92 y_t/y_tau 69 y_b/g 0.01541 y_tau/g 0.02061
+m_S 1e+06 alpha_s - 0.0009     tan b  1.410 Higgs off +0.0 top  179.3 M 4.78e+17 | y_t 0.9079 y_b 0.01007 y_tau 0.01324 | y_b/y_tau 0.7607 (+0.9%)  y_t/y_b 90 y_t/y_tau 69 y_b/g 0.01569 y_tau/g 0.02063
+m_S 1e+06 tan b = 1.5 fixed    tan b  1.500 Higgs off +0.0 top  182.1 M 4.79e+17 | y_t 0.9085 y_b 0.01045 y_tau 0.01386 | y_b/y_tau 0.7539 (-0.0%)  y_t/y_b 87 y_t/y_tau 66 y_b/g 0.01626 y_tau/g 0.02157
+m_S 1e+06 tan b = 3 fixed      tan b  3.000 Higgs off +0.0 top  197.7 M 4.79e+17 | y_t 0.9090 y_b 0.01871 y_tau 0.02491 | y_b/y_tau 0.7510 (-0.4%)  y_t/y_b 49 y_t/y_tau 36 y_b/g 0.02910 y_tau/g 0.03876
+m_S 1e+06 tan b = 10 fixed     tan b 10.000 Higgs off +0.0 top  203.3 M 4.79e+17 | y_t 0.9092 y_b 0.06036 y_tau 0.08064 | y_b/y_tau 0.7486 (-0.8%)  y_t/y_b 15 y_t/y_tau 11 y_b/g 0.09389 y_tau/g 0.12543
+m_S 1e+06 string scale / 3     tan b  1.410 Higgs off +0.0 top  180.1 M 1.23e+17 | y_t 0.9110 y_b 0.01026 y_tau 0.01350 | y_b/y_tau 0.7597 (+0.7%)  y_t/y_b 89 y_t/y_tau 67 y_b/g 0.01592 y_tau/g 0.02095
+   superpartner threshold of the bottom, all masses equal: 0.0079 tan b = 0.011 of y_b at most
+m_S 1e+08 central              tan b  1.109 Higgs off +0.0 top  175.6 M 4.56e+17 | y_t 0.8652 y_b 0.00868 y_tau 0.01211 | y_b/y_tau 0.7166 (+0.0%)  y_t/y_b 100 y_t/y_tau 71 y_b/g 0.01418 y_tau/g 0.01979
+m_S 1e+08 m_b + 0.006          tan b  1.109 Higgs off +0.0 top  175.6 M 4.56e+17 | y_t 0.8652 y_b 0.00869 y_tau 0.01211 | y_b/y_tau 0.7178 (+0.2%)  y_t/y_b 100 y_t/y_tau 71 y_b/g 0.01420 y_tau/g 0.01979
+m_S 1e+08 alpha_s + 0.0009     tan b  1.109 Higgs off +0.0 top  176.1 M 4.56e+17 | y_t 0.8656 y_b 0.00860 y_tau 0.01211 | y_b/y_tau 0.7104 (-0.9%)  y_t/y_b 101 y_t/y_tau 71 y_b/g 0.01406 y_tau/g 0.01979
+m_S 1e+08 alpha_s - 0.0009     tan b  1.109 Higgs off +0.0 top  175.1 M 4.56e+17 | y_t 0.8648 y_b 0.00875 y_tau 0.01210 | y_b/y_tau 0.7228 (+0.9%)  y_t/y_b 99 y_t/y_tau 71 y_b/g 0.01431 y_tau/g 0.01979
+m_S 1e+08 tan b = 1.5 fixed    tan b  1.500 Higgs off +0.0 top  187.4 M 4.56e+17 | y_t 0.8656 y_b 0.01068 y_tau 0.01500 | y_b/y_tau 0.7119 (-0.6%)  y_t/y_b 81 y_t/y_tau 58 y_b/g 0.01744 y_tau/g 0.02450
+m_S 1e+08 tan b = 3 fixed      tan b  3.000 Higgs off +0.0 top  200.8 M 4.56e+17 | y_t 0.8660 y_b 0.01920 y_tau 0.02724 | y_b/y_tau 0.7048 (-1.6%)  y_t/y_b 45 y_t/y_tau 32 y_b/g 0.03135 y_tau/g 0.04448
+m_S 1e+08 tan b = 10 fixed     tan b 10.000 Higgs off +0.0 top  205.6 M 4.56e+17 | y_t 0.8661 y_b 0.06193 y_tau 0.08839 | y_b/y_tau 0.7007 (-2.2%)  y_t/y_b 14 y_t/y_tau 10 y_b/g 0.10112 y_tau/g 0.14432
+m_S 1e+08 string scale / 3     tan b  1.109 Higgs off +0.0 top  176.0 M 1.23e+17 | y_t 0.8675 y_b 0.00888 y_tau 0.01232 | y_b/y_tau 0.7209 (+0.6%)  y_t/y_b 98 y_t/y_tau 70 y_b/g 0.01447 y_tau/g 0.02008
+   superpartner threshold of the bottom, all masses equal: 0.0065 tan b = 0.007 of y_b at most

@@ -5,6 +5,8 @@
 
 # core-d8join: quitar las 8 dimensiones sin la premisa 3
 
+> **Nota del 31 de diciembre de 2026, integración 95.** R15126 corregido: hace falta un nivel de color *que no sea cero*, izquierdo menos derecho, no uno positivo (R15380).
+
 > **Nota del 31 de diciembre de 2026, integración 94.** El recuento de condiciones de la sección 5 queda viejo: ver [core-law4](core-law4.md) (R15201).
 
 > **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15120 a R15128. Programa repetido, misma salida. *La ley no lo usa:* R15128 depende del paso 1 sin la premisa 3. **Correcciones de [core-review17](core-review17.md), segundo lector de la misma línea:** la prueba principal es la de los pesos (4 > 3) y basta en 24 + 12; la de fermiones libres pide además que J y ψχ vuelvan con el mismo signo (R15162). *La frase extra de 12 + 12 sobra* (R15163; R15124, superada). Son 15 condiciones, no 16. La cota ya estaba en SLAC-PUB-4282 (1987) para la clase habitual. La dependencia de R14949 se cambia por R15046.

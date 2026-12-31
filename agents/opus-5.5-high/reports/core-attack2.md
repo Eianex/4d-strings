@@ -7,6 +7,8 @@
 
 # core-attack2: cuerdas reales contra las premisas nuevas
 
+> **Nota del 31 de diciembre de 2026, integración 95.** 6 + 6 sale de la lista de lo más cercano sin la unión en un punto: cae por sus propios choques, con hipótesis (R15363). Queda el espectro 18 + 6, que pasa esa misma prueba (R15444). R15286, con el título corregido.
+
 > **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15280 a R15289. Programa repetido, misma salida. *Aguantar veintiocho clases no es una prueba,* y las lecturas de qué premisa falla son de un solo autor. Los tres retoques de la sección 5 están ya en el borrador [core-law4](core-law4.md).
 
 ## Una página para el propietario

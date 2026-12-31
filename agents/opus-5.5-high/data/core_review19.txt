@@ -1,0 +1,32 @@
+1. weight of the joining point: per side c/16 + w/2, c = 24 h; the boost asks for sum 3
+   24 + 24: 3/2 + 3/2 = 3
+   24 + 12: 3/2 + 3/2 = 3
+   12 + 12: 3/2 + 3/2 = 3
+   18 + 6, pair alone: 2 + 1 = 3
+   6 + 6, pair one level up: 3/2 + 3/2 = 3
+2. closure of the own push on a side of 12, worst miss over four states
+   G: 0
+   2 G: 24
+   half of G: 6
+3. leading gravity matrix on two strings, strings labelled by sector A, B
+   one graviton, two sectors with no other contact: diagonal AA, AB, BA, BB = [1. 1. 1. 1.], determinant 1
+   two gravitons, one per sector: diagonal AA, AB, BA, BB = [2. 0. 0. 2.], determinant 0
+   charges g_a p_a p_a conserved in a collision that turns: free solutions
+   none, D = 4, 6, 8, 10, masses (1, 1), (1, 2), (0, 0): no long-range pull of spin 3
+4. dimensions from 2 to 30 not excluded when one row goes
+   1: 4, 8, 12, 16, 20, 24, 28
+   2: 4, 8, 12, 16, 20, 24, 28
+   3: 2, 3, 4, 5, 6, 7, 8, 9, ...
+   4: 4, 8, 12, 16, 20, 24, 28
+   5: 4, 8, 12, 16, 20, 24, 28
+   6: 2, 4, 6, 8, 10
+   7: 4, 8, 12, 16, 20, 24, 28
+   8: 4, 8, 12, 16, 20, 24
+   9: 2, 3, 4, 5, 6, 7, 8, 9, ...
+   11: 4, 8, 12, 16, 20, 24, 28
+   12: 4, 8, 12, 16, 20, 24, 28
+   13: 4, 8
+   F1: 4, 8, 12, 16, 20, 24
+   F2: 2, 3, 4, 5, 6, 7, 8, 9, ...
+   F3: 4, 8
+   F4: 4, 8

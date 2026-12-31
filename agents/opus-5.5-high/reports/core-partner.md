@@ -7,6 +7,8 @@
 
 # core-partner: ¿basta la gravedad para fijar 24 y 12?
 
+> **Nota del 31 de diciembre de 2026, integración 95.** **Astra ha leído la sección 1.2, y nada más de este informe:** favorable al mecanismo, pero pide escribir unas juntas antes de quitar la premisa 3 de la ley (nota de [core-law4](core-law4.md)). **Corrección a la tabla 1.1, P5:** «observado en 4D» es cierto para la masa y para cuerpos que ruedan, *no para el giro propio de una partícula* (R15422). Y el tirón según el momento sobre cuerdas pesadas se deduce de la relatividad, a mano (R15421).
+
 > **Nota del 31 de diciembre de 2026, integración 94.** **Segundo lector, de la misma línea ([core-review18](core-review18.md)): la sección 1 aguanta con hipótesis.** Correcciones: en el paso 8 de 1.2, R *no puede* mezclar los dos lados (R15180); en el paso 3 no hace falta W = 0, basta con que no se vea a tres cuerdas; hacen falta normas positivas en el interior. La gravedad ve solo la suma de los dos giros: el reparto por lados sale de la unión en un punto (R15182). Que «J no mezcla familias», y el tirón igual sobre el giro, se deducen (R15241). *La ley en vigor no cambia;* cómo quedaría está en el borrador [core-law4](core-law4.md).
 
 > **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15080 a R15090. Programa repetido, misma salida. *Entran como heurísticos, por debajo de lo propuesto, R15083, R15084, R15086 y R15087.* Un autor; lo está leyendo `core-review18` (R15180 a R15199). **La ley no lo usa y la premisa 3 no se quita.** Sobre D = 8, ver [core-review17](core-review17.md).

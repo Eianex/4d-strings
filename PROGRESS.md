@@ -4,7 +4,62 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimotercera entrada) · La ley, séptima edición: la lista, probada en una cuerda de verdad
+
+**Dónde estamos.**
+
+> **D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla una de las dos que solo sirven para descartar el 8, sale 4 u 8.**
+
+Es un **argumento a mano**, con comprobaciones pequeñas por código. **Nadie ha comprobado si las ocho suposiciones son ciertas.** La ley está en [core-law](agents/opus-5.5-high/reports/core-law.md) y la prueba en [core-final](agents/opus-5.5-high/reports/core-final.md) (R16180).
+
+**1. Hemos puesto la lista a prueba, y ha fallado una frase nuestra.** Una lista que ninguna cuerda cumple no sirve de nada. Tomamos una de cuatro dimensiones que ya teníamos, M50-26. *Es un ejemplo, no nuestro mundo* (R16650 a R16657).
+
+1. *Qué pedíamos.* Una cuerda muy corta se une a una larga. La larga solo debe notar unos pocos detalles, cada uno más débil que el anterior.
+2. *Qué pasó.* Hicimos la corta mil, cien mil y diez millones de veces menor. Lo que sobra debía ir a cero. Si la energía de antes y la de después no son iguales, *crece:* 21, 35 y 49 *(por código)*.
+3. *Por qué.* Ese sobrante solo dice que la unión ocurrió un poco antes o un poco después.
+4. *El arreglo.* En un choque real la energía es la misma antes y después. Con esa condición, lo que sobra es 0,024, 0,0004 y 0,000005. Va a cero.
+
+La frase dice ahora «entre cuerdas en vuelo y de igual energía». **Pide menos que antes.** Hemos repasado sus usos uno a uno y la prueba no cambia (R16489). Con ese arreglo, M50-26 cumple lo que la ley usa en 4 dimensiones, a orden más bajo: parte por código, parte por teoremas publicados, parte a mano. *Con una fuerza como la que medimos, no lo sabemos.*
+
+**2. La cuenta sube a 30.** Usábamos callada otra frase: *lo que puede unirse se nota en algún choque.* Es decir, no hay uniones invisibles. Sin ella cae todo, así que se cuenta (R16484):
+
+> 19 trozos de las condiciones + 11 frases aparte = **30**
+
+Las condiciones siguen siendo 11, y las suposiciones con nombre, 8. Además hay tres frases dichas con más cuidado, que no cambian el resultado.
+
+**3. Tres propuestas para pedir menos.** *Ninguna está adoptada. La cuenta no cambia por ellas, y Astra no ha leído ninguna.*
+
+| Hoy pedimos | Se podría pedir | Cómo está |
+|---|---|---|
+| separarse es unirse, visto al revés | que la probabilidad se conserve en los choques reales | el autor de la prueba la ha leído: se sostiene (R16610) |
+| que lo que nota la larga empiece en un orden dado, el −2 | nada: ese número sale de estirar las dos cuerdas a la vez | lo mismo (R16518) |
+| que un trozo de cuerda no lleve una etiqueta escondida | nada: se deduce | un segundo lector, de nuestro modelo: se sostiene con cuatro arreglos (R16631) |
+
+*La primera versión de la segunda era falsa.* Proponía cambiar la suposición entera por otra más débil. Un lector nuestro encontró un caso exacto en que la receta lee 6 donde hay 0 (R16550). Está retirada (R16521).
+
+**4. Por qué quitar el 8 pide siempre mirar una vuelta cerrada.** Buscábamos quitar el 8 con menos frases. *No se puede solo con choques sencillos* (R16530 a R16536). Tomamos una cuerda real de 8 dimensiones y tiramos las que llevan cierta carga. Lo que queda tiene quarks de una sola mano y el color equilibrado, y pasa todos los choques sencillos *(a mano)*. Solo la delata una cuerda que da una vuelta cerrada: leída de dos maneras, da dos números que difieren en 0,93. En la cuerda entera difieren en 0,00000000000001 *(por código)*.
+
+**5. Qué tiene que haber en cualquier mundo de esta ley, en 4 dimensiones** (R16570 a R16576). *A mano, un autor. Está en los libros; aquí sale pidiendo menos.*
+
+- Todas las fuerzas viven en el lado de 24. El espacio usa 2 y quedan 22; las nuestras usan menos de 12.
+- El gravitón trae dos compañeros sin giro. Sin masa, a este orden. *Uno de ellos, sin masa, ya está descartado por los experimentos: algo tiene que darle peso, y la ley no dice qué.*
+- La gravedad y las fuerzas tienen una sola intensidad común.
+- Hay copias que giran más: 1/2 + 2 = 5/2, 1 + 2 = 3 y 2 + 2 = 4, a unos 10¹⁸ GeV.
+
+**Nada de esto se puede comprobar hoy,** ni distingue esta ley de otras cuerdas con quarks.
+
+**6. Las candidatas.** *Ningún número medido queda reproducido, y el orden no cambia: M1 sigue de referencia.*
+
+- **M62: sin decidir.** Le sobra una pareja parecida al Higgs, que tiene que pesar. Su masa más directa es la suma de dos números. Salen +0,009 y −0,006, con un error en la suma de 0,004: puede ser cero (R15903). Si no lo es, pesa como mucho entre 7 · 10⁹ y 10¹⁴ GeV según el punto, bastante menos de lo que dijimos (R15904).
+- **M56: el top sale corto.** 152 GeV, entre 118 y 170. Se mide 172,6 (R16594). El segundo quark sale a la mitad del top, y debería ser unas 300 veces más ligero.
+
+**7. Qué sigue abierto.** Si las ocho suposiciones son ciertas. Que otro modelo lea el texto entero: Astra ha leído partes de versiones anteriores, no las dos últimas. La ley **selecciona** el 4 a partir de quarks como los nuestros; no dice por qué el mundo es así, y **el factor 1 + 3 del tercer paso no se deduce.**
+
+**Qué viene.** Han terminado cuatro trabajos que entran en la próxima integración, *sin conclusiones aquí:* dos lecturas de los últimos arreglos (`core-review37` y `core-review38`) y dos intentos de pedir menos en las suposiciones sobre la superficie (`core-tremor` y `core-weigh`).
+
 ## 31 de diciembre de 2026 (duodécima entrada) · La ley, sexta edición: sale 4, y la cuenta está entera a la vista
+
+> *Nota de la decimotercera entrada:* la ley va por su séptima edición y cuenta 30 frases. La propuesta del punto 4 (R16517) está retirada.
 
 **Dónde estamos.**
 

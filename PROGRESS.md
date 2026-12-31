@@ -4,6 +4,69 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimoctava entrada) · La regla del top vale para toda la familia pesada; sujetar el dilatón pide dos frenos; y una manera de construir mundos sin taquión
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Teníamos una regla que deja un solo quark up pesado y dos preguntas: *¿qué hace con el bottom y el tau?, ¿y quién sujeta al dilatón, el campo que fija la intensidad de las fuerzas?* Hoy hay respuesta a la primera y un filtro para la segunda.
+
+> **Lo mejor de hoy.** Si el Higgs del bottom vive en el plano adecuado, en el primer escalón de masas pesa *solo el top*: ni bottom ni tau. Es el orden de la naturaleza, y **11 cuerdas tienen un punto así.** Los tamaños del bottom y del tau todavía salen mal.
+
+Un autor por resultado, **sin lector**, en la primera aproximación. **Ningún número medido queda reproducido.**
+
+**1. La regla, para toda la familia** (R17426 a R17436, *a mano y por código*).
+
+1. Cada Higgs deja 3 parejas.
+2. Una masa pide dos socios: Q y u para el up, Q y d para el down, L y e para el leptón. Si van corridos de forma distinta, se tachan dos parejas: 3 − 1 − 1 = 1. Si van iguales, se tacha una: 3 − 1 = 2.
+3. Uno de los tres planos se *gasta* en juntar las dos copias de nuestras fuerzas. Las parejas que usaban sus partículas desaparecen.
+
+| Higgs del bottom | up | down | leptón |
+|---|---:|---:|---:|
+| en el plano gastado, con el del top | 1 | 1 | 2 |
+| **en el plano del u del top**, con L y e del gastado pesados | 1 | **0** | **0** |
+
+- *Lo nuevo:* la fila de arriba queda apartada, y las 11 cuerdas de dos copias que tienen top admiten la cuenta 1, 0, 0 (en 10, justo con ese plano; en la otra el buscador no contestó a tiempo). Tres de las 11 parecen la misma.
+- *Lo elegido:* qué doblete es el Higgs del bottom, y qué campos se encienden.
+- **Lo que falla: los tamaños.** Bottom y tau llegan con *tres* campos encendidos. En la única cuerda calculada, M64, el bottom sale de 9 a 30 veces demasiado pesado y el tau de 3 a 10. Los coeficientes son prestados de otro giro.
+
+**2. Dos fuerzas ocultas para el dilatón, y un segundo freno** (R17417 a R17425, *cuenta a mano y estimaciones*). Una fuerza oculta empuja el dilatón siempre hacia el mismo lado. Dos pueden empujar una contra otra y pararlo. *Eso ya se sabía.* Con supercompañeras de 10⁶ a 10⁹ GeV caben 61 parejas de fuerzas.
+
+*Lo nuevo es la pega.* La misma carrera empuja un segundo tamaño, N, que no lleva ninguna carga. Las condiciones de equilibrio de las cargas no lo ven, así que **necesita su propio freno.** De ahí sale un filtro que se aplica contando: la fuerza oculta mayor tiene que llevar tanta materia por unidad de tamaño como la menor, o más. Lo cumplen 4 de 253 parejas guardadas.
+
+- Solo una cuerda guardada se equilibra, L60. Se para en 1/α = 8,6 y nuestras tres fuerzas fallan por 5: *no es nuestro mundo.*
+- La energía del vacío sale negativa y unas 10⁹⁷ veces demasiado grande, aquí y en cualquier carrera de este tipo.
+
+**3. M65, la hermana buena de M64, a la reserva** (R17313 a R17316, R17347 a R17356, R17477 a R17488, *por código*).
+
+- **El fallo de M64 era un accidente,** no culpa de la regla. M65 pasa los cuatro filtros que M64 suspendía, y sus fuerzas casi se juntan: ± 0,5 en 1/α en el mejor punto, *con tamaños elegidos*. M64 fallaba por 6 a 7.
+- **Le falta una segunda fuerza oculta.** Hemos mirado todas las partes ocultas de orden tres que admite: 95 parejas, 3 cierran, dan 9 cuerdas y ninguna sirve.
+- En la lista entera, de 72.594 cuerdas con dos copias, tres familias *nunca* vienen con dos fuerzas ocultas distintas. Es un recuento completo; no sabemos por qué pasa.
+- Tampoco casan las escalas, y el bottom sale demasiado fuerte en los 24 casos mirados.
+- *Queda abierta una hermana con las dos fuerzas buscadas,* SO(8) y SU(3), pero con **seis** familias.
+
+**4. Sin supercompañeras: cerrar la puerta del taquión** (R17321 a R17326, R17437 a R17446, R17497 a R17503). Un taquión avisa de que el vacío se cae. Aquí el 3 hace algo claro:
+
+1. sin giro, la puerta está abierta: energía −1/2;
+2. con un tercio de vuelta y un plano quieto, casi cerrada: −1/6;
+3. con un tercio de vuelta en los **tres** planos, cerrada: +1/6.
+
+El segundo giro, el que deja un solo top, vuelve a abrirla en 6 de 8 combinaciones. *La hemos cerrado con una condición que se comprueba antes de calcular:* que las cargas disponibles sean todas demasiado largas para un taquión. Con ella salen **10.302 espectros y ningún taquión.** Los 63 casos que teníamos sin taquión no la cumplen: fueron suerte.
+
+| Cuerda | Lo bueno | Lo que falla |
+|---|---|---|
+| N138, *apartada* | tres familias, proporción 5/3, un up pesado | nada puede apagar su fuerza débil de la mano derecha, que no se ve en la naturaleza |
+| N759, **abierta, no candidata** | lo mismo, y con el escalar que rompe la fuerza sobrante | al color le falta un 17 %; encender ese escalar cuesta energía; top a 188 GeV |
+
+*Una pista:* una fuerza débil derecha que se apagara cerca de 10¹⁰ GeV juntaría las tres fuerzas con un 1 % de fallo. El mecanismo es conocido. **Ninguna cuerda limpia de la lista lo tiene.**
+
+**5. El 3 que intercambia tres copias de una fuerza** (R17457 a R17466). Una sola operación pasa la copia 1 a la 2, la 2 a la 3 y la 3 a la 1, y gira los tres planos. *Nuevo:* las masas salen de una suma corta, carga × 1, carga × w y carga × w², donde w es un tercio de vuelta.
+
+- **No es madre de nuestra cuerda:** en 3573 casos da nueve familias o ninguna, nunca tres.
+- Si el campo que nace del intercambio apunta en una dirección real, charm y top pesan *exactamente* lo mismo. Eso no ocurre.
+- Hay una dirección con un solo up pesado, pero el muon sale a 0,58 veces el tau (se mide 0,06) y el bottom tan fuerte como el top.
+
+> **Corregido.** (a) Que N138 tenga un equilibrio sin fuerzas de más queda *abierto*: la cuenta usaba un término con el signo contrario al esperado (R17440). (b) Sus cargas sueltas de un tercio solo quedan encerradas *si* pesan ciertos campos ocultos (R17438). (c) En la cuenta de M64 faltaba parte de los bosones pesados. Si pesan parecido, el veredicto no cambia; la tabla no se ha rehecho.
+
+**Qué viene.** En marcha, sin conclusiones aquí: `build-btau`, el bottom y el tau con los coeficientes propios de la clase; `build-half6`, si la hermana de seis familias puede bajar a tres; y `build-lr10`, la fuerza débil derecha en otra red.
+
 ## 31 de diciembre de 2026 (decimoséptima entrada) · La regla del quark único, frente a dos masas medidas; y un 3 que sujeta la intensidad de las fuerzas, demasiado fuerte
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. La vez pasada teníamos una regla que deja un solo quark up pesado y una condición nueva: algo tiene que sujetar al dilatón, el campo que fija la intensidad de las fuerzas. *Hoy hemos puesto a prueba las dos cosas.*

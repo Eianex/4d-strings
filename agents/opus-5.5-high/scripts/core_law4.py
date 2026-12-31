@@ -13,6 +13,10 @@ sentence of core-review22; the draft is now the fourth edition.
 31 Dec 2026, integration 97: words of F2, F3 and F4 from core-review24, core-facts and
 core-lean2; a run of
 neighbouring dimensions is printed with its end, so that F2 reads 2 to 10 (R15766).
+31 Dec 2026, integration 98: "oriented" leaves row 1 (-1 piece, core-rows); the regular pull of
+row 2 is exchanged for covariant factorisation (0, core-regular) and the path to zero strength
+enters (+1, core-realforce); row 4 counts states also in the vacuum of the rest (+1, core-review26);
+row 11 says sums of pieces and one speed (+2, core-review25).  21 pieces become 24; rows stay 12.
 
 Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 """
@@ -24,20 +28,26 @@ DEDUCED = "deduced (R15241), not a condition"  # core-lasttwo, 31 Dec 2026
 
 # name -> (mark, number of separate pieces the row holds)
 NEW = {
-    "1 closed and oriented": (IMPOSED, 2),
-    "2 weak; collisions with poles only, soft pull regular": (IMPOSED, 3),
-    "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
-    "4 small part apart, also for the discards; finitely many states below each energy": (
+    "1 closed": (IMPOSED, 1),
+    "2 weak, not zero; poles that split into covariant vertices; a path to zero strength": (
         IMPOSED,
-        3,
+        4,
+    ),
+    "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
+    "4 small part apart, also for the discards; finitely many states, its vacuum included": (
+        IMPOSED,
+        4,
     ),
     "5 positive probabilities": (IMPOSED, 1),
     "6 antiparticles: local, positive energy": (EXTRA, 1),
-    "7 gravity is a vibration of that same string": (IMPOSED, 1),
+    "7 gravity, massless, is a vibration of that same string": (IMPOSED, 1),
     "8 forces and quarks are vibrations": (IMPOSED, 1),
     "9 collisions obey relativity, any mass and any D": (EXTRA, 1),
     "10 gravity reads no second conserved turn": (DEDUCED, 1),
-    "11 one fast observer: sum of local pieces, length = push": (IMPOSED, 4),
+    "11 one fast observer: three motions are sums of pieces, one speed, length = push": (
+        IMPOSED,
+        6,
+    ),
     "12 three strings join at a point, no mark": (IMPOSED, 2),
     "13 the handed one-loop part obeys rows 5, 6 and 9, so charge sums close": (IMPOSED, 1),
 }

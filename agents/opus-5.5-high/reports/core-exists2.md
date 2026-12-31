@@ -5,7 +5,7 @@
 - **Deducido:** (S′) y (J) se cumplen en M50-26, *y en toda cuerda de interior compacto normal*. A orden más bajo no falla ningún hecho.
 - **Seguir o cerrar:** se cierra. Ninguna frase de la lista se queda sin ejemplo a orden más bajo.
 
-> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16200 a R16207. Usa la lista de `core-final` @ d4d6117f, la primera versión; la integrada, 7d1d1b8c, añade (R) y cambia palabras de (J) y (S′), que aquí no se han mirado. (J), sección 2: que un sector entero no lleve etiqueta clásica no prueba que un trozo solo no la lleve (Astra); la prueba queda sin cerrar. Programa repetido, misma salida.
+> **Nota del 31 de diciembre de 2026, integración 99.** Registrado como R16200 a R16207. Usa la lista de `core-final` @ d4d6117f, la primera versión; la integrada, 55dbcbda, añade (R) y cambia palabras de (J) y (S′), que aquí no se han mirado. (J), sección 2: que un sector entero no lleve etiqueta clásica no prueba que un trozo solo no la lleve (Astra); la prueba queda sin cerrar. Programa repetido, misma salida.
 
 # core-exists2: ¿cumple M50-26 la lista de hoy?
 

@@ -10829,8 +10829,8 @@ Informe `core-proof.md`. *A mano. Astra leyó las secciones 0 a 4 de una versió
 
 - **La junta (R15960):** las filas 4 y 5 cuentan en el círculo; los Lₙ del resto se usan en la recta. Primera reparación, (L) y (M), *sustituida* (sección 640).
 - **Veredicto (R15963):** (1, 24) o (1/2, 12) por lado; topes 26 y 10; **D = 4 u 8**.
-- **Suposiciones con nombre:** (P), la gravedad tira; (W), pesos definidos y separados; (S′); (J), una unión no borra nada; (R), partirse es unirse al revés. Para el 8, también (U), la fila 13 antes de romperse la débil, y (A0), reglas ordinarias. *Si falla una de las cinco primeras, 24, 12, 26 y 10 se quedan sin prueba; si falla (U) o (A0), solo vuelve el 8.*
-- `core-final` @ 7d1d1b8c (R16180 a R16195) lo sustituye como texto. *Un autor, sin lector.* 11 filas, 27 trozos y frases, siete suposiciones con nombre. Retiradas R16182, R16183 y R16186. **No cambia la ley en vigor.**
+- **Suposiciones con nombre:** (P), la gravedad tira; (W), pesos definidos y separados; (S′); (J), una unión no borra nada; (R), partirse es unirse al revés; (O), una cuerda corta entra en la unión como una suma de campos locales. Para el 8, también (U), la fila 13 antes de romperse la débil, y (A0), reglas ordinarias. *Si falla una de las seis primeras, 24, 12, 26 y 10 se quedan sin prueba; si falla (U) o (A0), solo vuelve el 8.*
+- `core-final` @ 55dbcbda (R16180 a R16198) lo sustituye como texto. *Un autor, sin lector del texto entero.* 11 filas, 27 trozos y frases, siete suposiciones con nombre, *ocho con (O), que ha nombrado Astra*. Retiradas R16182, R16183 y R16186; sustituidas R16194 y R16195. **Texto superado, en corrección; no cambia la ley en vigor.** El texto de la prueba da 4 con 11 condiciones y 8 suposiciones con nombre. Un lector en frío del mismo modelo lo ha leído entero, y Astra una parte. Se están escribiendo las correcciones; hasta entonces la ley oficial es la cuarta edición y el resultado prudente es «4 u 8».
 
 ## 640. Del círculo a la recta (R16040 a R16048, R16120 a R16126)
 
@@ -10850,9 +10850,9 @@ Informes `core-shift.md` y `core-review30.md`. *A mano; Astra leyó las seccione
 - **24 + 24 cae por el giro; 12 + 12, porque un octeto pesa 1 y solo hay 1/2 (R16143).** Sin {G, G} = 2T.
 - **24 + 12, abierto.** Solo puede pagar B, el campo de dos índices, y el paso supone que B siente al gluón (k₃ ≠ 0) y es uno. *Está probada la parte simétrica del acoplo 6 × 6.* Astra, sobre la 4.3 de `core-final` @ 4f1c4a22: el paso de los índices la convence en la forma escrita, pero **la unicidad de B no está probada,** solo que sus acoplos a nivel árbol tienen rango 1. Un control algebraico con dos B pasa el argumento; no es una cuerda.
 
-- **Argumento escrito, sin aceptar (R16192, R16193, R16195):** cada B tiene los tirones de su gravitón; N_a δ_bc simétrico en las tres etiquetas da N = 0 con dos; una B de otro mundo cae por emisión blanda. *Camino de Astra; nadie ha leído el texto.* Lo más débil: que el tirón solo vea la etiqueta, también sin masa.
+- **Argumento escrito, en corrección (R16192, R16193, R16196 a R16198):** cada B tiene los tirones de su gravitón; N_a δ_bc simétrico en las tres etiquetas da N = 0 con dos; una B de otro mundo cae por emisión blanda. *Camino de Astra, favorable a los pasos 3 y 4 de 4.3 en 7d1d1b8c, dentro de la expansión declarada, no a la prueba entera.* Lo más débil: esa expansión, (O).
 
-**Resultado: «4 u 8»; hay un argumento escrito para el 4 que nadie ha revisado.** El 26 y el 10 no usan esta sección.
+**Resultado: «4 u 8»; hay un argumento escrito para el 4, y se está corrigiendo.** El 26 y el 10 no usan esta sección.
 
 ## 642. La antipartícula, y diez frases de más (R16020 a R16032, R16080 a R16087, R16100 a R16106, R16160 a R16166)
 
@@ -10880,7 +10880,7 @@ Informe `core-lean3.md`; archivos `CorePush.lean`, `CoreNorms.lean`, `CoreLawFin
 
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: que otros lean `core-final` 4.3, paso 4, que B sea único en D = 8 con lados 24 + 12 (sección 641): Astra y `core-review32` (R16240 a R16259); con ellos, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-final`, quinto repaso (R16199, R16280 a R16299), con las correcciones de `core-review32` (R16240 a R16259) y (O); los dos entran en la integración 100 (secciones 639 y 641). Con eso, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
 
 Anteriores (31 de diciembre, novena entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-line`, si la frase (L), el paso del círculo a la recta, se deduce o se evita (sección 633); `core-proof` (R15960 a R15979), que se repara con lo que ha visto Astra, entra con ella; y `core-pieces` (R16020 a R16039). Para atacar: R15081, y si hay un interior flojo en el que algo que no vibra pese mucho menos que M_s/g (sección 636). Después, `core-ratio62` (R15900 a R15919), el cociente de los dos productos de diez valores de M62 (sección 638). *Cerrado:* el tirón regular (634), el camino a fuerza cero (636), el camino corto y las cuerdas pesadas (637).
 

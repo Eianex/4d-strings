@@ -35,7 +35,7 @@ Un triplete de color con su pareja gasta 6 ochos. Con cuatro no cabe color; con 
 
 La idea ayuda de verdad: baja de 4,6 a 2,0. *Pero no llega.*
 
-**6. Por qué no llega.** Los ochos con color empujan el color el doble que la fuerza débil. Lo que haría falta es que empujen *casi igual* las dos, y poco la hipercarga. Falta fuerza débil, no color. Además pesan demasiado poco: con dos 28 y la masa elegida a mano, 10¹⁵ GeV, el fallo sería 1,06. Ni eligiéndola se llega a 0,5.
+**6. Por qué no llega.** Con dos 28, los ochos empujan el color el doble que la fuerza débil. Lo que haría falta es que empujen *casi igual* las dos, y poco la hipercarga. Falta fuerza débil, no color. Con tres 28 el empuje ya es igual, 8 y 8, pero los ochos pesan demasiado poco y se pasan de largo. También con dos pesan poco: con la masa elegida a mano, 10¹⁵ GeV, el fallo sería 1,06. Ni eligiéndola se llega a 0,5.
 
 **7. Otra pega.** El caso con dos 28 pide dos copias de cierto campo de E7. En nuestras cuerdas madre con seis familias siempre hay una o cinco, nunca dos. Es una observación sobre la lista, no una demostración.
 
@@ -99,7 +99,7 @@ Con la masa *libre*, los dos mejores darían 1,06 (a 9·10¹⁴ GeV) y 0,94 (a 3
 | e^(−S/16) | (5,2; 10,5; 11,9) | (2,8; 7,2; 8,5) | (0,8; 4,5; 5,7) |
 | e^(−S/14) | (4,5; 9,1; 10,4) | (2,5; 6,3; 7,4) | (0,7; 3,9; 5,0) |
 
-En las seis casillas el color pasa a la fuerza débil en 1,1 a 1,3 unidades, y ambas pasan bien a la hipercarga. El mejor juego real, (0,8; 4; 8), tiene el color 4 por encima. Le faltan unas 2 o 3 unidades de fuerza débil, y los ochos vienen en paquetes de ocho copias: un doblete más son 4.
+En las seis casillas el color pasa a la fuerza débil en 1,1 a 1,4 unidades, y ambas pasan bien a la hipercarga. El mejor juego de dos 28, (0,8; 4; 8), tiene el color 4 por encima. Le faltan unas 2 o 3 unidades de fuerza débil, y los ochos vienen en paquetes de ocho copias: un doblete más son 4.
 
 ## C. Qué hace SU(8) con dos 28 y ocho antiochos
 

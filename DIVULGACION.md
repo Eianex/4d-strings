@@ -99,7 +99,8 @@ De la cuerda a la partícula W, que es la que mueve la radiactividad, hay unos 1
 - *Las cuentas con n:* hechas a mano y comprobadas por código con números exactos.
 - *Los pasos que llevan a ellas:* argumento físico, a mano. Los ha repasado un segundo lector de nuestra línea. *Es el mismo modelo en otra sesión, no alguien de fuera.*
 - *Astra,* otro modelo, ha leído dos trozos cortos y en los dos encontró algo que decíamos de más. Está corregido.
-- **La lista sigue teniendo 12 condiciones, 9 puestas por nosotros.** Tres de ellas piden hoy más que ayer. Y la ley sigue diciendo *qué* dimensiones valen, no *por qué* el mundo es así.
+- **A la prueba le faltan remates.** La cuerda es un lazo cerrado, y un paso la trata como una línea que no se acaba nunca: nadie había escrito que eso se pudiera hacer. Y al quitar las 8 dimensiones, un paso es una estimación. *No conocemos ninguna cuerda que falle ahí, y los números no cambian, pero hoy no está cerrado.*
+- **La lista tiene 12 condiciones, 9 puestas por nosotros, más una frase cuyo sitio se está decidiendo.** Tres de ellas piden hoy más que ayer. Y la ley sigue diciendo *qué* dimensiones valen, no *por qué* el mundo es así.
 
 ### 8. Y las cuerdas favoritas
 

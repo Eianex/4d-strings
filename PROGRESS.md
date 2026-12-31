@@ -6,7 +6,9 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 31 de diciembre de 2026 (novena entrada) · El 24 y el 12, leídos línea a línea. Por qué hay 10 y no 14. Y la mitad de la ley que no necesita cuerdas
 
-**1. El primer paso de la ley, leído línea a línea por un segundo lector de nuestra línea (R15780 a R15786, R15840 a R15853, R15880 a R15885).** *Argumento a mano; las cuentas, comprobadas por código. Ninguna línea falla. El segundo lector es el mismo modelo en otra sesión, no alguien de fuera.*
+**1. El primer paso de la ley, leído línea a línea por un segundo lector de nuestra línea (R15780 a R15786, R15840 a R15853, R15880 a R15885).** *Argumento a mano; las cuentas, comprobadas por código. El segundo lector es el mismo modelo en otra sesión, no alguien de fuera.*
+
+**Pero la prueba tiene juntas abiertas, y las hemos visto después de esa lectura,** al escribir la ley entera de una sola vez. La cuerda es un círculo cerrado, y un paso la usa como si fuera una recta sin fin: *ninguna condición lo dice.* Hay que ordenar dos pasos sobre el empujón. Y en 8 dimensiones un paso es una estimación: **hoy «no 8» es condicional.** Astra ha leído el núcleo de esa prueba: varias juntas le parecen bien, y avisa de que una frase más no basta. Ningún número cambia. *Se está reparando.*
 
 El 26 y el 10 cuelgan de una cuenta. La cuerda vibra de muchas maneras, numeradas n = 1, 2, 3… La gravedad la empuja hacia un lado y luego hacia otro. *El orden importa,* y la relatividad dice cuánto. En cada n:
 
@@ -44,7 +46,7 @@ Otros tres pasos que solo tenía un lector aguantan también. En uno, el que qui
 
 **3. ¿Vale la ley en un mundo con fuerzas de verdad? (R15920 a R15928, R16000 a R16008).** *Argumento a mano, con un segundo lector de la misma línea, que lo ha corregido.*
 
-**Primero, la mitad más firme de la ley.** *Un quark al que la fuerza débil siente, sin ningún antiquark que vuele y gire igual, solo cabe en 4, 8, 12, 16… dimensiones.* Vale con cualquier intensidad y sin saber nada de cuerdas. La cuerda hace el resto: el tope 10 quita el 12 y los siguientes, y las cuentas de cargas quitan el 8.
+**Primero, la mitad más firme de la ley.** *Un quark al que la fuerza débil siente, sin ningún antiquark que vuele y gire igual, solo cabe en 4, 8, 12, 16… dimensiones.* Vale con cualquier intensidad y sin saber nada de cuerdas. La cuerda hace el resto: el tope 10 quita el 12 y los siguientes, y las cuentas de cargas quitan el 8, *con la reserva de arriba*.
 
 Esa segunda parte se demuestra con el primer término de una serie: primer término + correcciones pequeñas. ¿Habla de nosotros? Sí, *si la cuerda interactúa poco.* Otra dirección grande pediría infinitas partículas ligeras nuevas, y entonces las correcciones ya no serían pequeñas.
 
@@ -60,7 +62,7 @@ Creímos que esa frase se deducía. **No: se cambia una frase puesta a mano por 
 
 | la ley | ayer | hoy |
 |---|---:|---:|
-| condiciones | 12 | 12 |
+| condiciones | 12 | 12, *más una frase cuyo sitio se está decidiendo* |
 | puestas a mano | 9 | 9 |
 | medidas aquí y llevadas más lejos | 3 | 3 |
 | ideas sueltas dentro de ellas | 21 | **23** |
@@ -103,7 +105,7 @@ Hemos vuelto a comparar las cuatro contando solo lo exacto y lo calculado, sin l
 | el control del «no 8» es «mano + protón» | es el camino corto |
 | M1 va primera por lo que ya cumple | se apoyaba en casillas supuestas; sigue en su sitio solo de forma provisional |
 
-**Qué viene.** El cimiento primero. En marcha y sin conclusiones: `core-proof`, la ley entera escrita como una sola prueba que se pueda leer de una sentada, pensada para que la ataque otro modelo. Después, `core-ratio62`, el cociente que decide la pareja de M62.
+**Qué viene.** El cimiento primero: cerrar esas juntas (`core-line`, en marcha, sin conclusiones). `core-proof`, la ley entera como una sola prueba, entra reparada en la próxima integración. Después, `core-ratio62`, el cociente que decide la pareja de M62.
 
 ## 31 de diciembre de 2026 (octava entrada) · Los hechos de los quarks no llevan el 4 escondido. Y una máquina sigue la ley de hoy
 

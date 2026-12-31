@@ -10990,6 +10990,7 @@ Informes `core-law.md` y `core-final.md` @ 6215f48f. *A mano. Los arreglos de la
 - **Lo que sobraba es la hora de la unión (R16488):** ε ln ε [H, C₂]. En t = 0 los mismos elementos son series de potencias en ε.
 - **Lema 2:** el paso C lleva el campo local V de la fila 11 (R16481); el F, que peso izquierdo menos derecho es entero (R16482), con los adjuntos dichos (R16483). *Errata pendiente en F:* la línea buena es e^(2πi(h − b)) = 1. (J) habla del cierre (R16485).
 - **Pesos que no difieren en un entero (R16730):** nunca se leen en vuelo. En los lemas 4 y 6, «cero» es cero en los modos enteros.
+- **Al día:** en vigor, la octava edición (sección 661). Las frases son 32. La errata de F está puesta, y «sin (T) cae todo» vale solo para su primera mitad.
 
 ## 656. La lista, puesta a prueba en M50-26 (R16650 a R16657)
 
@@ -11000,6 +11001,7 @@ Informe `core-exists3.md`. *Un autor; parte por código, parte por teoremas publ
 - **En dos lugares:** con los valores apagados, la mano y las cargas (enteras en todo el espectro, R16657); encendidos, las masas.
 - **La unión crece como una potencia,** t^(−1/8) por campo y lado (R16653).
 - *Con la fuerza medida no se sabe. Es un ejemplo, no una candidata, y no deduce el 4.*
+- **Al día (R16928), sección 664:** con valores pequeños encendidos cumple la lista en un mismo punto, si cada hecho se lee a su energía.
 
 ## 657. Tres propuestas para pedir menos (R16610 a R16616, R16518 a R16522, R16630 a R16636, R16550 a R16557)
 
@@ -11010,6 +11012,7 @@ Informes `core-back.md`, `core-lesso.md`, `core-blind2.md` y `core-review36.md`.
 - **(J) fuera (R16631):** un polinomio nulo en un trozo de una cuerda lo es en toda cuerda unida al gravitón. *Leída por un segundo lector del mismo modelo, con cuatro arreglos (`core-review37`).*
 - **Retirada: (B) por (O).** En la primera pasada, 2.2 b leía 6 donde el elemento es 0 (R16550, exacto). Con arreglos crecía en tres cláusulas (R16557). «Valor y pendiente» tampoco basta: 0,272 en el lado opuesto (R16519).
 - **El lema 2, deducido otra vez (R16630),** mismo enunciado, en parte a ciegas.
+- **Al día, sección 665:** (O) sin su −2 ya está en la lista. (J) fuera no sale: Astra ve piezas que faltan (R16802).
 
 ## 658. «No 8» pide siempre una frase sobre un lazo (R16530 a R16536)
 
@@ -11019,6 +11022,7 @@ Informe `core-twocuts.md`. *Un autor.*
 - **Cumple todas las filas de primer orden (R16532, a mano).** La delata el lazo: los dos cortes difieren en 0,93, contra 10⁻¹⁴ en la cuerda entera.
 - **La segunda salida usa dos trozos, no tres (R16530),** y es una suposición nueva (R16536). La ley conserva su salida y cita la otra al lado.
 - *Aquí (T₀) es la frase de los dos cortes, no la (T) de la ley.*
+- **Al día (R16532):** «siempre» vale con F1 a F3 como únicos hechos. Con dos números medidos de la W, el 8 cae también a orden más bajo (R15800 a R15807), como control.
 
 ## 659. Lo que tiene cualquier mundo de la ley en D = 4 (R16570 a R16576)
 
@@ -11037,9 +11041,65 @@ Informes `core-ratio62.md` y `core-top56.md`. *Un autor, nivel árbol, por muest
 - **M56, un top corto.** Acoplo 0,52 g, y 0,43 g con la fuerza de sus propias masas (R16592). **152 GeV, de 118 a 170; se mide 172,6** (R16594). Frágil: la normalización lo mueve de 0,36 a 0,76 (R16593). El segundo quark up sale a 0,56 del top, y hace falta 0,003 (R16595).
 - *Ninguna medida reproducida. El orden de las candidatas no cambia.*
 
+## 661. La octava edición de la ley (R16180, R16732 a R16737, R16798 a R16807, R16888 a R16897, R16918 a R16923)
+
+Informes `core-law.md` y `core-final.md` @ a84e41ce. *A mano. El lema 2, paso A, como está escrito ahora, no lo ha leído nadie. Ningún otro modelo ha leído el texto entero.*
+
+- **En vigor:** D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla (U) o (A0), que solo sirven para descartar el 8, 4 u 8. *Nadie ha comprobado si las ocho son ciertas.*
+- **32 frases = 19 trozos + 13.** Las dos nuevas se usaban calladas y no se deducen: la familia finita, dentro de (O) (R16736), y los movimientos, dentro de (J) (R16920). Sin una u otra caen 24, 12, 26, 10 y «no 8»; sigue «4, 8, 12, 16…». Quien cuente aparte toda cláusula con contenido llega a 39 (R16923).
+- **Pide menos en cuatro sitios:** la fila 2, solo choques fuertes (R16897); F3, masa solo para el color distinto de su conjugado (R16918, R16919); (W₀) por (W) (R16710); y (O) sin su −2, que se deduce (R16518, R16732).
+- **(T) son dos mitades (R16778):** T1, una sola tabla de uniones; T2, que esa tabla es la de la fila 12. «4, 8, 12, 16…» usa solo T1.
+
+## 662. Tres huecos de la prueba, y cómo se cierran (R16670 a R16677, R16738 a R16743, R16778 a R16784, R16808 a R16813, R16868 a R16874, R16948 a R16954)
+
+Informes `core-review37`, `38`, `39`, `40`, `41` y `core-seen`. *Lectores de nuestro mismo modelo; Astra, por partes.*
+
+- **Lema 2, paso F. Lo vieron Astra y `core-seen`, cada uno por su lado.** Estirar un solo lado podía dar infinitos campos. Con la familia finita, los trozos tienen h − b entero en la parte real y no hay logaritmos (R16798, R16804). Astra, favorable, sobre 35e3469e. *Precio: una frase.*
+- **Lema 7. Lo vieron `core-review39` y `core-review40`.** Con T + λ∂j falla: 2a + k + κ + 2λ(U) = 2. Ejemplo, λ = 1/2: c = 24 + 12/4 = 27, a = 1 + 1/8, y 2a + 1/4 = 5/2. Eligiendo T sin número con ninguna corriente, c⁰ = c − 12d y a⁰ = a − d/2 vuelven a 24 y 1 (R16888, R16895). 108 casos exactos, repetidos por Astra; y una identidad con letras (R16954). *Precio: ninguno.*
+- **Lema 2, paso A. Lo vio `core-review41` (R16953).** Que los campos no saquen nada de una parte no basta: p = −i d/dx deja quietas las funciones suaves de dentro de (0, 1), y mueve la partícula. Hacen falta los movimientos e^(itB) (R16921). *Precio: una frase. Sin lector.*
+- **Lema 2, paso C:** se tiene (R16674, R16712, R16952). **Lema 4:** habla ahora de pesos enteros (R16951).
+
+## 663. Lo que comprueba la máquina (R16848 a R16856)
+
+Informe `core-lean5.md`, archivo `CoreWeight.lean`. *Lo compiló solo su autor; al integrar no se ha vuelto a compilar.*
+
+- **En Lean:** con dos escaleras que conmutan, normas positivas, subir adjunto de bajar y un suelo del peso total u, sale 0 ≤ R ≤ u y 0 ≤ R̄ ≤ u (R16848). La inducción es de Astra. No pide niveles finitos.
+- **Las hipótesis no sobran:** sin el adjunto, o sin el suelo, hay contraejemplos (R16850).
+- **También en Lean (R16854):** un nivel finito llevado por un mapa lineal da un polinomio que anula la familia; un estado por nivel no basta. *Los dos, de Astra.*
+- **Lo que no prueba:** que los campos de una unión cumplan las hipótesis (R16853). Es física. La ley no usa este teorema.
+
+## 664. Una condición que ningún mundo cumplía, y una cuerda que cumple la lista (R16928 a R16935)
+
+Informe `core-exists4.md`. *Un autor, sin lector.*
+
+- **«Se parece a todos los choques» es falso en D = 4 con gravedad (R16929):** los gravitones blandos hacen infinito el término siguiente (arXiv:1101.1524, 1703.06410). La prueba nunca usó esa parte.
+- **F2 y F3 no caben en un mismo fondo con la débil sin romper, en ningún mundo (R16930).** F2 se lee a energía alta y F3 a energía baja.
+- **M50-26, con v₁ y v₂ pequeños,** cumple a orden más bajo lo que se usa en D = 4 (R16928). 96 tripletes de giro 1/2 y ningún octete; los 48 estados con color tienen masa. *Ejemplo, nunca candidata. Los movimientos de (J) no se han mirado en ella.*
+
+## 665. (O) en el lado de los quarks, y lo que se intentó y no salió (R16690 a R16696, R16710 a R16716, R16758 a R16763, R16828 a R16834, R16962 a R16967)
+
+Informes `core-side12`, `core-opening`, `core-weigh`, `core-tremor` y `core-joint`. *Un autor cada uno.*
+
+- **Prueba de (O) (R16829):** 71.532 elementos exactos en el lado de 12, con cuerdas libres giradas 0, 1/2, 1/3, 1/6 y 2/3. 4.594 tienen primer orden. Ningún fallo. *Una prueba en ejemplos, no una demostración.*
+- **s = 3a + h_J − 1 = 2** en los dos lados: 3 + 0 − 1 y 3/2 + 3/2 − 1 (R16828).
+- **Partir crece como unir (R16758):** t^(−c/4) en la norma al cuadrado, por código en campos libres. No sale de las filas.
+- **No sale:** (J) fuera (R16802); (S′) deducida, con una posición en cuesta que rompe las dos mitades, y también la fila 4 (R16690); (T2) deducida (R16873); la familia finita (R16967). *En la recta en calma sí sale un reparto finito, sin la frase (R16964): falta que los trozos sean campos.* Línea cerrada.
+- **Abierto:** que las densidades no escondan una banda continua de tamaños (R16716).
+
+## 666. M61 y sus dos parejas (R16898 a R16906)
+
+Informe `core-pairs61.md`. *Un autor. No repetido al integrar: se ha leído la salida guardada.*
+
+- **Pueden pesar.** Los productos más cortos tienen 14 valores (quarks) y 15 (electrones). Con coeficiente 1, unos 6 · 10¹³ y 2 · 10¹³ GeV. *Hasta doce campos sigue sin haber ninguno (R13365).*
+- **Con ese peso las fuerzas fallan por 1,7 a 2,2; se admite 0,5** (R16904). Pasan solo con las parejas por debajo de 2 · 10⁹ a 2 · 10¹¹ GeV.
+- **Top:** de 172,2 a 168,7 GeV (R16905). *No es una predicción: el acoplo directo se exigió de antemano.*
+- M61 sigue de candidata, sin pasar delante. El punto de 38 valores se cierra.
+
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 6215f48f entero, empezando por el lema 2, pasos A, C y F, y por (T) (sección 655). Dentro de casa: la errata del lema 2, paso F. Acabados, para la 103 y sin conclusiones aquí: `core-review37` (R16670 a R16677), `core-review38` (R16738 a R16743), `core-tremor` (R16690 a R16696) y `core-weigh` (R16710 a R16716). Para atacar: (O), con su −2 y su tabla de usos. *Cerrado:* (B) (657), la segunda salida como camino con menos frases (658), más consecuencias de la ley (659) y los dos productos cortos de M62 (660).
+**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ a84e41ce entero, empezando por el lema 2, paso A (sección 662). *Pregunta exacta:* ¿se deduce de las filas que los campos de un trozo generan movimientos que conservan los estados buenos? Para la 104 y sin conclusiones aquí: `core-review42` (R16977 a R16981) y `core-exists5` (R16992 a R16998), acabados, y `core-clean` (R17007 a R17016), en marcha. *Cerrado:* deducir la familia finita (665), (S′) (665) y el punto de 38 valores de M61 (666).
+
+Anteriores (31 de diciembre, decimotercera entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 6215f48f entero, empezando por el lema 2, pasos A, C y F, y por (T) (sección 655). Dentro de casa: la errata del lema 2, paso F. Acabados, para la 103 y sin conclusiones aquí: `core-review37` (R16670 a R16677), `core-review38` (R16738 a R16743), `core-tremor` (R16690 a R16696) y `core-weigh` (R16710 a R16716). Para atacar: (O), con su −2 y su tabla de usos. *Cerrado:* (B) (657), la segunda salida como camino con menos frases (658), más consecuencias de la ley (659) y los dos productos cortos de M62 (660).
 
 Anteriores (31 de diciembre, duodécima entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2. Acabados, para la 102 y sin conclusiones aquí: `core-twocuts` (R16530 a R16536), si «no 8» se sostiene solo con la vuelta cerrada (651), y `core-ratio62` (R15900 a R15905), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
 

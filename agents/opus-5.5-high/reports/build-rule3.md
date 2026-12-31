@@ -1,5 +1,7 @@
 # build-rule3: one rule of order three for the light Higgs, the new quarks and the masses
 
+> **Corrected by [build-unit](build-unit.md), 31 December 2026.** The extra unit of colour (step 4, second column of section 1, section 5, R18184, R18185) was a counting error: those strings have a whole SO(10) and its other gauginos were left out. With them all forces have the same anomaly, and b2 − b3 = 2 holds everywhere. The contents and misses of section 6 also count as light three pairs that SO(10) swallows (2 Q and 1 d). Use the numbers of build-unit.
+
 - **Built**: the arithmetic that ties an order-three rule to the new pairs at m, and its test on the two E6 mothers (5,1) and (5,2) (four places). No string passes everything: no label, M75 stays free.
 - **What it changes**: with one anomaly for all forces the rule fixes b2 − b3 = 2 modulo three and the forces ask 3, so rule and forces exclude each other. In the four E6 places looked at, colour has exactly one unit more of anomaly, and there b2 − b3 = 3 is allowed. The 94 strings of build-noexo cannot have the rule.
 - **New / check**: new are the sum rule, the colour shift of the E6 mothers and the list it opens. The miss 0.3 of build-light25 and the universality of all U(1) are checks. **The hand part pushed first in this pass took equal anomalies as given; that is corrected here.**

@@ -577,12 +577,54 @@ def check():
         )
 
 
-if __name__ == "__main__":
-    {
-        "twist": twist,
-        "spectrum": spectrum,
-        "table": table,
-        "width": width,
-        "mixed": mixed,
-        "check": check,
-    }[sys.argv[1]]()
+def quartic():
+    """Superpotential couplings of four fields, one per sector 0, 1, 2, 3: G at zero momentum."""
+    from fractions import Fraction as Fr
+
+    from mpmath import gamma, mpf, rgamma
+
+    m = massless()
+    m[0] = m[0][~(m[0][:, 22:] == 3).all(1)]
+
+    def gam(v):
+        """v = four fields (fermion, fermion, picture -1, picture 0); (G, l, r)."""
+        a = [x[22:] + 3 for x in v]  # H charge of the scalar
+        lf = [Fr(int(ip_left(v[0][:16], v[n][:16])), 36) for n in (1, 2, 3)]
+        p = [int(v[0][16:22] @ C6 @ v[n][16:22]) for n in (1, 2)]
+        r = [Fr(p[0] + 9 * int(v[0][22:] @ v[1][22:]), 324) - Fr(3, 4)]
+        r.append(Fr(p[1] + 9 * int(v[0][22:] @ a[2]), 324) - Fr(1, 2))
+        r.append(-2 - r[0] - r[1])
+        g = mpf(1)
+        for x, y in zip(lf, r):
+            g *= gamma(1 + mpf(x.numerator) / x.denominator) * rgamma(-mpf(y.numerator) / y.denominator)
+        return float(abs(g)), tuple(map(str, lf)), tuple(map(str, r))
+
+    # start from a quark of sector 1 and one of sector 0, keep every completion
+    b = [x for x in matter(m) if x[0] == 1 and rep_dim(x[2]).startswith('(1,3b,2)')][0]
+    one = np.concatenate([b[2][0], b[1]])
+    out, n = Counter(), 0
+    three = {}
+    for x in m[3]:
+        three.setdefault(tuple(x[:16]), []).append(x)
+    for u in m[0]:
+        if '3b' not in block_label(u[None, :8]) and not np.any(dynkin(u[None, :8])[1]):
+            continue
+        for w in m[2]:
+            for z in three.get(tuple(-(one + u + w)[:16]), []):
+                v = [one, u, w, z]
+                h = sum(x[22:] + 3 for x in v) - 6
+                e = sum(x[16:22] for x in v)
+                if sorted(h) != [0, 0, 6] or e @ C6 @ e != 648:
+                    continue
+                vals = [gam([v[i] for i in p]) for p in it.permutations(range(4))]
+                g = {round(q[0], 9) for q in vals}
+                out[tuple(sorted(g)), tuple(sorted({tuple(sorted(q[1])) for q in vals})), tuple(int(t) for t in h)] += 1
+                n += 1
+    print('couplings (sector 1 quark fixed)', n)
+    for k, c in sorted(out.items(), key=str):
+        print('  G over the 24 orders', k[0], 'left exponents', k[1], 'plane', k[2], ':', c)
+
+
+if __name__ == '__main__':
+    {'twist': twist, 'spectrum': spectrum, 'table': table, 'width': width, 'mixed': mixed,
+     'check': check, 'quartic': quartic}[sys.argv[1]]()

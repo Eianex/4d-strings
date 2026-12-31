@@ -1,5 +1,7 @@
 **M50-26 CUMPLE LAS SEIS SUPOSICIONES QUE SE LEEN EN D = 4, A ORDEN MÁS BAJO, CON UN RETOQUE DE PALABRAS EN (O).** *Tal como está escrita, (O) falla en esa cuerda cuando la energía de antes y la de después no son iguales: aparece un logaritmo. En vuelo son iguales, y el logaritmo se va.* La ley no nota el cambio. (U) también se cumple, a un lazo; (A0) no se ha comprobado y en D = 4 no se usa. **Con la fuerza que medimos sigue sin saberse.**
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16650 a R16657. El retoque de (O) está en core-final @ 6215f48f y en la séptima edición de [core-law](core-law.md) (R16489). El ejemplo se leyó con las palabras de 461cbfb6; *lo que se añadió después, (T) y el campo V, no se ha comprobado una por una en esta cuerda.* Programa repetido: misma salida.
+
 - **Eslabón de la ley:** todos. Una lista que nadie cumple no dice nada. **Decisión en 4D que cambia:** qué palabras lleva (O), y si se puede decir que la ley tiene un ejemplo.
 - **Impuesto:** las palabras de core-final @ 461cbfb6; la cuerda M50-26, que es un ejemplo y no una candidata; y, donde se dice, la teoría usual de superficies.
 - **Deducido:** el estado de cada fila y cada suposición (sección 1); el retoque de (O); que la unión crece con la energía como una potencia.

@@ -1,5 +1,7 @@
 **SE CIERRA: (T) NO SALE DE LO QUE YA ESTÁ EN LA LISTA. Es una apuesta nueva. Se usa menos de lo que decía: dos trozos en vez de tres.** *Hay un contraejemplo exacto: una cuerda de D = 8 recortada, con una familia de quarks y color equilibrado. En lo comprobado cumple todas las filas de primer orden. Solo cae si se pide algo a un lazo: la fila 13, o (T).* Las dos salidas del 8 se quedan una al lado de la otra.
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16530 a R16536. **Un nombre se repite:** aquí (T) y (T₀) son la frase de los dos cortes de la vuelta cerrada. En la ley, (T) es hoy otra: *lo que puede unirse se nota en algún choque* (R16484). Sus cuentas, 27 contra 29, son de antes de esa frase; la ley cuenta 30. Programa repetido: 0,93 y 10⁻¹⁴.
+
 - **Eslabón de la ley:** el último, 8 → 4. **Decisión en 4D que cambia:** core-final no cambia la salida A por la B. «No 8» lleva siempre una frase a un lazo.
 - **Impuesto:** core-final @ 461cbfb6 (filas, suposiciones, F1 a F3, las cargas, lemas 1 a 8 y 10) y core-short5 @ 946882e1, 3.2 a 3.4.
 - **Deducido:** qué parte de (T) se usa; que ninguna fila de primer orden la paga.

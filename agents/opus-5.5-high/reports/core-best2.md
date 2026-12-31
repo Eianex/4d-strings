@@ -7,6 +7,8 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. R15740 a R15747. [Criterio](core-best2-criterion.md), escrito antes de la tabla.
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Calculado después el top de M56: 152 GeV, de 118 a 170, contra 172,6 ([core-top56](core-top56.md), R16594). Contaba seis productos y dos integrales; son dos más cinco, y faltaba una sola (R15742). El orden no cambia.
+
 ## Para el propietario
 
 **Respuesta: sin primera.** Contando solo lo exacto y lo calculado, las cuatro tienen algún fallo en sus puntos guardados. Ninguna queda descartada como cuerda.

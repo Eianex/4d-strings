@@ -1,5 +1,7 @@
 **LARGE, pero frágil. M56 da un acoplo del top de 0,52 g en su punto guardado, sin sortear nada. La masa que sale es 152 GeV (118 a 170), no 172,6: el acoplo es grande, el top no se reproduce.**
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16590 a R16596. Repetidas las partes «top» (0,5225) e «invariance»; el muestreo y la masa, no. *Medidas reproducidas: ninguna.*
+
 - **Eslabón de la ley:** ninguno; es el sitio de la candidata. **Decisión en 4D que cambia:** M56 pasa de «top sin calcular» a «acoplo calculado, masa corta».
 - **Impuesto:** M56, sus 28 valores, supersimetría, compañeras de 1,5 · 10⁷ a 10⁸ GeV.
 - **Deducido:** los dos números de la cuerda y el acoplo.

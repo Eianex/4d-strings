@@ -10822,6 +10822,7 @@ Informes `core-best2.md` y `core-pair62.md`. *Un autor, nivel árbol.*
 - **Ninguna va primera (R15747).** El orden M1, M56, M62, M61 queda igual, provisional.
 - **M61 (R15744):** top de 172,2 a 174,3 GeV con productos exactos; de 158 a 185 variando lo supuesto. *No es una prueba fuerte.*
 - **La pareja ligera de M62 puede pesar (R15821, exacto por cargas).** Primeros productos con diez valores (R15822); 6 · 10¹¹ a 8 · 10¹⁵ GeV con coeficiente uno (R15823). Los dos más cortos tienen igual tamaño y pueden anularse (R15824). Lo decide `core-ratio62`.
+- **Al día (R15902 a R15904, R16594), sección 660:** los dos coeficientes valen cerca de 0,01; como mucho 7 · 10⁹ a 10¹⁴ GeV, y no se sabe si se anulan. Top de M56: 152 GeV.
 
 ## 639. La prueba en un solo texto (R15960 a R15968)
 
@@ -10939,6 +10940,7 @@ Informes `core-law.md`, `core-final.md` @ 461cbfb6 y `core-review34.md`. *A mano
 - **Giros j ≥ 3 (R16297):** sin primer acoplo a cuerdas pesadas. Los que no se acoplan no se excluyen.
 - **Patas sin masa (R16422, R16299):** la forma (e·p)T sale para D ≥ 5. En D = 4 no se dice nada, y no hace falta.
 - **Lectores en frío del texto entero:** dos, los dos de nuestro modelo (R16240, R16420). Al segundo se le escaparon tres fallos que vio Astra.
+- **Al día:** en vigor, la séptima edición (sección 655). Las frases son 30.
 
 ## 651. La ley en siete frases, y una segunda salida del 8 (R16360 a R16374, R16400 a R16409)
 
@@ -10949,6 +10951,7 @@ Informes `core-short5.md` y `core-review33.md`. *A mano; el lector es del mismo 
 - **Sin regla de compañeras (R16371):** se comprime el conmutador del empujón a una ocupación fija de las X izquierdas, y tres vibraciones ausentes llevan el cierre a los estados que no vuelan.
 - **Comparten casi todo:** lemas 1 a 8 y 10, y seis suposiciones (R16372).
 - **El 26 y el 10 de los libros piden una regla de la superficie** que aquí no se pone (R16369, R16407).
+- **Al día (R16530 a R16536):** la vuelta cerrada con dos cortes no sale de lo ya pedido (sección 658).
 
 ## 652. Qué queda sin (O) (R16460 a R16467)
 
@@ -10958,6 +10961,7 @@ Informe `core-road2.md`. *Un autor; Astra ha leído R16460 y R16466.*
 - **Caen** los costes 1 y 1/2. *Contraejemplo (R16464), exacto por código:* tres posiciones y SU(2) de nivel 7 por lado, en diagonal: coste 2/9, contenido 16/3. R14881 cae si la unión conserva la trialidad (R16462), pero su coste, 1/3, vuelve con nivel 4.
 - **Abierto (Astra):** que alguna cuerda pesada sea tirada, y que todas las torres de X estén en el mismo bloque.
 - **Propuesta sin lector (R16510 a R16517, `core-lesso.md`):** para D ≥ 5, una frase más débil, (B), en el sitio de (O). *(O) sigue en la ley; ni sustituida ni deducida.*
+- **Al día (R16521):** (B) está retirada. La reemplaza una propuesta menor, (O) sin su −2 (sección 657).
 
 ## 653. «No 8» en cinco cuerdas de D = 8 (R16380 a R16383, R16440 a R16443)
 
@@ -10976,9 +10980,68 @@ Informe `core-blind6.md`. *Mismo modelo; no del todo a ciegas.*
 - **Con el coste libre:** a = 1 − (k + κ)/2 y contenido = 24a (R16491). El gravitón deja (1, 24) y (1/2, 12). En una línea: (2a − 1)² ≤ 0 si el giro es propio (R16514).
 - *(O) y los lemas 4 y 5 siguen siendo la entrada.*
 
+## 655. La séptima edición de la ley (R16180, R16481 a R16489, R16730, R16731)
+
+Informes `core-law.md` y `core-final.md` @ 6215f48f. *A mano. Los arreglos de las pasadas quince y dieciséis entran sin lector; `core-review37` y `core-review38`, lecturas parciales del mismo modelo, van en la 103.*
+
+- **En vigor:** D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla (U) o (A0), que solo sirven para descartar el 8, 4 u 8. *Nadie ha comprobado si las ocho son ciertas.*
+- **30 frases = 19 trozos + 11 (R16484).** La undécima, (T): toda unión que no es cero se ve en algún choque. Se usaba callada en los lemas 5 y 10, la regla blanda y 4.3. Sin ella cae todo.
+- **(O), entre estados en vuelo y de igual energía (R16489).** Pide menos que antes. Repasados sus usos: lemas 2 F y 4 a 8, 4.2, 4.3 y los adjuntos.
+- **Lo que sobraba es la hora de la unión (R16488):** ε ln ε [H, C₂]. En t = 0 los mismos elementos son series de potencias en ε.
+- **Lema 2:** el paso C lleva el campo local V de la fila 11 (R16481); el F, que peso izquierdo menos derecho es entero (R16482), con los adjuntos dichos (R16483). *Errata pendiente en F:* la línea buena es e^(2πi(h − b)) = 1. (J) habla del cierre (R16485).
+- **Pesos que no difieren en un entero (R16730):** nunca se leen en vuelo. En los lemas 4 y 6, «cero» es cero en los modos enteros.
+
+## 656. La lista, puesta a prueba en M50-26 (R16650 a R16657)
+
+Informe `core-exists3.md`. *Un autor; parte por código, parte por teoremas publicados, parte a mano.*
+
+- **(O), con las palabras de la sexta edición, falla (R16651)** si cambia la energía: la diferencia crece como −3 ln ε, de 21,4 a 48,9 entre ε = 10⁻³ y 10⁻⁷. Con energía igual va a cero: 0,024, 0,0004 y 0,000005.
+- **Con «de igual energía», la cuerda cumple lo que la ley usa en D = 4, a orden más bajo (R16650).** (A0) no se ha comprobado y ahí no se usa.
+- **En dos lugares:** con los valores apagados, la mano y las cargas (enteras en todo el espectro, R16657); encendidos, las masas.
+- **La unión crece como una potencia,** t^(−1/8) por campo y lado (R16653).
+- *Con la fuerza medida no se sabe. Es un ejemplo, no una candidata, y no deduce el 4.*
+
+## 657. Tres propuestas para pedir menos (R16610 a R16616, R16518 a R16522, R16630 a R16636, R16550 a R16557)
+
+Informes `core-back.md`, `core-lesso.md`, `core-blind2.md` y `core-review36.md`. *Ninguna está adoptada ni contada. Astra no ha leído ninguna.*
+
+- **(R0) por (R):** la probabilidad se conserva en los choques reales. Con (T), da que toda separación es la adjunta de su unión (R16610, R16611). *La ha leído el autor de core-final (R16486).* Los choques 2 → 2 no bastan: uniones × 3/2 y separaciones × 2/3 los pasan todos, y 2 → 3 lo ve (R16613, exacto).
+- **(O) sin su −2:** si todo campo entra como ε^(peso − s) con una sola s, estirar las dos longitudes y ver el tirón da s = 2 (R16518). *Leída por el mismo autor (R16487, R16731).* El número de suposiciones no baja.
+- **(J) fuera (R16631):** un polinomio nulo en un trozo de una cuerda lo es en toda cuerda unida al gravitón. *Leída por un segundo lector del mismo modelo, con cuatro arreglos (`core-review37`).*
+- **Retirada: (B) por (O).** En la primera pasada, 2.2 b leía 6 donde el elemento es 0 (R16550, exacto). Con arreglos crecía en tres cláusulas (R16557). «Valor y pendiente» tampoco basta: 0,272 en el lado opuesto (R16519).
+- **El lema 2, deducido otra vez (R16630),** mismo enunciado, en parte a ciegas.
+
+## 658. «No 8» pide siempre una frase sobre un lazo (R16530 a R16536)
+
+Informe `core-twocuts.md`. *Un autor.*
+
+- **Contraejemplo (R16531, por código):** la cuerda A de D = 8 recortada a lo neutro bajo un Z₆ de sus cargas. Queda (3,2) + 2 (3̄,1) + 2 (1,2), con S₃ = 0 y S₅ ÷ 5! = 2.
+- **Cumple todas las filas de primer orden (R16532, a mano).** La delata el lazo: los dos cortes difieren en 0,93, contra 10⁻¹⁴ en la cuerda entera.
+- **La segunda salida usa dos trozos, no tres (R16530),** y es una suposición nueva (R16536). La ley conserva su salida y cita la otra al lado.
+- *Aquí (T₀) es la frase de los dos cortes, no la (T) de la ley.*
+
+## 659. Lo que tiene cualquier mundo de la ley en D = 4 (R16570 a R16576)
+
+Informe `core-musts.md`. *A mano, un autor. Conocido en los libros; aquí, con menos hipótesis.*
+
+- **Todas las fuerzas en el lado de 24 (R16570).** Las nuestras usan menos de 12 de los 22 sitios libres (R16571).
+- **Dilatón y axión,** sin masa a orden más bajo (R16572), unidos a toda fuerza como el gravitón (R16573).
+- **k α = 8 G M_s² (R16574).** Primeras copias de giro 5/2, 3 y 4 a 2 M_s, unos 1,7 · 10¹⁸ GeV si k α = 1/25 (R16575).
+- *Nada se puede comprobar hoy, y nada distingue esta ley de otra cuerda cerrada con quarks (R16576).*
+
+## 660. M62 y M56 (R15900 a R15905, R16590 a R16596)
+
+Informes `core-ratio62.md` y `core-top56.md`. *Un autor, nivel árbol, por muestreo.*
+
+- **M62, sin decidir.** +0,0090 ± 0,0022 y −0,0056 ± 0,0033; suma, +0,0034 ± 0,0039 (R15902, R15903). Ninguna simetría de intercambio los une (R15900). Como mucho 7 · 10⁹ a 10¹⁴ GeV por esta vía (R15904). Quedan productos más largos.
+- **M56, un top corto.** Acoplo 0,52 g, y 0,43 g con la fuerza de sus propias masas (R16592). **152 GeV, de 118 a 170; se mide 172,6** (R16594). Frágil: la normalización lo mueve de 0,36 a 0,76 (R16593). El segundo quark up sale a 0,56 del top, y hace falta 0,003 (R16595).
+- *Ninguna medida reproducida. El orden de las candidatas no cambia.*
+
 ## Siguiente paso
 
-**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2. Acabados, para la 102 y sin conclusiones aquí: `core-twocuts` (R16530 a R16536), si «no 8» se sostiene solo con la vuelta cerrada (651), y `core-ratio62` (R15900 a R15905), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
+**Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 6215f48f entero, empezando por el lema 2, pasos A, C y F, y por (T) (sección 655). Dentro de casa: la errata del lema 2, paso F. Acabados, para la 103 y sin conclusiones aquí: `core-review37` (R16670 a R16677), `core-review38` (R16738 a R16743), `core-tremor` (R16690 a R16696) y `core-weigh` (R16710 a R16716). Para atacar: (O), con su −2 y su tabla de usos. *Cerrado:* (B) (657), la segunda salida como camino con menos frases (658), más consecuencias de la ley (659) y los dos productos cortos de M62 (660).
+
+Anteriores (31 de diciembre, duodécima entrada): **Lo primero.** Fundamentos: que otro modelo lea `core-final` @ 461cbfb6 entero (sección 650). En marcha, sin conclusiones: `core-review36` (R16550 a R16569), lectura hostil de la propuesta de la sección 652, por su apartado 2.2. Acabados, para la 102 y sin conclusiones aquí: `core-twocuts` (R16530 a R16536), si «no 8» se sostiene solo con la vuelta cerrada (651), y `core-ratio62` (R15900 a R15905), sección 638. Para atacar: (O) y su −2. *Cerrado:* el paso por confirmar (650) y las cuerdas de D = 8 (653).
 
 Anteriores (31 de diciembre, undécima entrada): **Lo primero.** Fundamentos: `core-final` @ 4a434eb2, con las precisiones de Astra al lema 5, paso 2 (R16292 a R16295, sección 645), entra en la integración 101; después, un lector del texto entero. Acabados, para la 101 y sin conclusiones aquí: `core-short5` (R16360 a R16367), `core-review33` (R16400 a R16409) y `core-real8` (R16380 a R16383). En marcha: `core-review34` (R16420 a R16439), lectura en frío, y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
 

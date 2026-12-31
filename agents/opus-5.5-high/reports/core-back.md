@@ -1,5 +1,7 @@
 **SÍ, DONDE LA PRUEBA CITA (R): «separarse es unirse al revés» SALE DE «la probabilidad se conserva en los choques reales» (R0).** *A mano, un autor, sin lector; el álgebra y los contraejemplos, comprobados por programa.* La cuenta no baja: 11 filas, 8 suposiciones, 29 frases. Cambia una frase grande por otra más pequeña. **Dos avisos.** (1) Hay que decir en voz alta algo que la fila 2 ya usa callada: *lo que puede unirse, se nota en algún choque*. (2) El Lema 2, parte F, parece usar (R) sin citarla, y ese uso no lo cubro.
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16610 a R16616. **Cambiar (R) por (R0) es una PROPUESTA** (R16610, R16611): el autor de core-final la ha leído y se sostiene (R16486); Astra, no. Sus dos avisos están atendidos en core-final @ 6215f48f: la frase callada se cuenta, (T), y son 30 (R16484); y el lema 2 cita ya (R) (R16483). Programa repetido: mismos números.
+
 - **Eslabón de la ley:** la suposición (R). De ella cuelgan L5 y L10: 24, 12, 26, 10, «no 8» y la antipartícula. **Decisión en 4D que cambia:** qué frase se pide en el camino al 4.
 - **Impuesto:** (R0); filas 2, 4, 5 (solo normas positivas) y 9 de core-final @ 461cbfb6; y la lectura (T) de la fila 2. Para saber qué cuerdas se ven, además (P) y el Lema 4, que no usa (R).
 - **Deducido:** (R), exacta y a momento complejo, para toda unión de tres cuerdas que participen en choques reales. También (R0) desde S†S = 1, orden a orden.

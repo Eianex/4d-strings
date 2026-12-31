@@ -1,5 +1,7 @@
 **EL LEMA 2 SALE OTRA VEZ, CON EL MISMO ENUNCIADO, Y (J) NO HACE FALTA. Hay que escribir mejor el paso C: la cita que usa pide algo que no está en nuestra lista.** *A mano, un autor del mismo modelo, sin lector.*
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16630 a R16636. **Quitar (J) es una PROPUESTA** (R16631): leída por un segundo lector del mismo modelo, con cuatro arreglos (core-review37, que entra en la integración siguiente); Astra no la ha leído. *Las suposiciones siguen siendo 8.* Del paso C, core-final toma su propio arreglo (R16481), no el de aquí (R16633).
+
 - **Eslabón:** «cada lado de la cuerda tiene sus Lₙ, con un número c». De ahí cuelgan 24, 12, 26 y 10.
 - **Impuesto:** filas 4, 5, 7, 9, 11 y 12 de core-final, con (W), (S′) y (O).
 - **Deducido:** el enunciado entero del Lema 2; que un trozo de cuerda no lleva etiqueta que cambie de una cuerda a otra (lo que se pedía a (J)); que los pesos separados del álgebra se ven también en el vacío.

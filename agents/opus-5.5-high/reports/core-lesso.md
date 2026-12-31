@@ -1,5 +1,7 @@
 **VEREDICTO, SEGUNDA Y ÚLTIMA PASADA: (O) SE QUEDA, PERO MÁS CORTA. Se le puede quitar el −2, y nada más.** *A mano, un autor, sin lector.* La frase sin el −2 está dentro de (O), cubre todos sus usos y vale también en D = 4. **Mi propuesta anterior, cambiar (O) por (B), queda retirada:** su paso 2.2 era falso como estaba escrito. **Mi reserva (O₁), «valor y pendiente», tampoco basta.**
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Primera pasada: R16510 a R16517; dos registros retirados, R16511 y R16516, y R16517 sustituido por R16521. Esta pasada: R16518 a R16522. **Quitar el −2 es una PROPUESTA:** el autor de core-final la ha leído y se sostiene (R16487, R16731); Astra, no. *La ley en vigor sigue llevando el −2.* Programa repetido: 0,272.
+
 - **Eslabón de la ley:** los pasos 1 y 2 (24, 12, 26, 10) y «no 8», que cuelgan de (O). **Decisión en 4D que cambia:** (O) sigue en la lista; solo pierde un número, el −2.
 - **Impuesto:** las 11 filas, las otras siete suposiciones y (O⁻), sección 1.
 - **Deducido:** el −2, y con él que la lista de campos acaba en peso 3.

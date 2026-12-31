@@ -1,5 +1,7 @@
 **NOT DECIDED. La suma de los dos coeficientes sale 0,003 ± 0,004: compatible con cero. No hay simetría que los obligue a anularse. Lo nuevo: los dos son muy pequeños, cerca de 0,01 y no de 1. La masa que dan estos dos productos baja al menos 80 veces.**
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R15900 a R15905. Corrige el tamaño de [core-pair62](core-pair62.md) (R15823): para los productos de diez valores, como mucho 7 · 10⁹ a 10¹⁴ GeV. *En la integración se han leído las salidas guardadas; el muestreo no se ha repetido.*
+
 - **Eslabón de la ley:** ninguno; es el sitio de la candidata. **Decisión en 4D que cambia:** M62 ya no puede apoyarse en sus dos productos más cortos para dar masa a la pareja de Higgs suelta.
 - **Impuesto:** la cuerda, los 34 valores, los ocho puntos guardados.
 - **Calculado:** los dos coeficientes, a nivel árbol, por muestreo.

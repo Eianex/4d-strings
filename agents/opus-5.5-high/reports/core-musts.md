@@ -5,6 +5,8 @@
 
 # core-musts: lo que tiene que contener cualquier mundo de la ley en 4 dimensiones
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16570 a R16576. Está hecho sobre 461cbfb6, con una lista de 29 frases; hoy son 30. Programa repetido: misma salida.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley da 4 dimensiones. Con esas mismas condiciones, sin elegir una cuerda, ¿qué más tiene que haber?

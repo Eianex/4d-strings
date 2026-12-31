@@ -1,5 +1,7 @@
 **VEREDICTO: 2.2 NO CIERRA COMO ESTÁ ESCRITA. LA LÍNEA b ES FALSA (HAY CONTRAEJEMPLO EXACTO), Y HAY DOS HUECOS QUE EL TEXTO NO VE. NINGUNA LÍNEA NECESITA (O).** Doy arreglos a mano para todas; con ellos cierra, *pero (B) tiene que crecer en tres cláusulas*, y una de ellas no sale de (O) leída a la letra. **core-final no debería tomar (B) todavía:** falta que alguien lea los arreglos, sobre todo R2 y R5.
 
+> **Nota del 31 de diciembre de 2026, integración 102.** Registrado como R16550 a R16557. Lee la *primera* versión de core-lesso (c7607ae6). Sus arreglos no se han usado: (B) se retiró (R16521). Programa repetido: pasa.
+
 - **Eslabón de la ley:** pasos 1 y 2 (24, 12, 26, 10) y «no 8», que cuelgan de (O). **Decisión en 4D que cambia:** core-final sigue con (O) por ahora.
 - **Impuesto:** las 11 filas, las otras siete suposiciones, L1 a L3 de core-final @ 461cbfb6, y (B) con tres cláusulas más, (B⁺), sección 3.
 - **Deducido:** qué líneas de 2.2 aguantan, cuáles no, y un arreglo de cada una.

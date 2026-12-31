@@ -1,6 +1,96 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima sexta entrada): el mismo mando para lo pesado y lo ligero, medias cargas que no pueden salir solas y cargas que llegan de tres en tres
+## Lo último (31 de diciembre, vigésima séptima entrada): un reloj de tres horas decide quién pesa y quién no, y uno de seis podría salvar además al protón
+
+**En una frase.** El giro de la cuerda reparte a cada partícula un número pequeño, y sumando esos números se sabe qué puede pesar y qué no. *Con él hemos dibujado un plano que cuadra a mano. Falta la cuerda que lo cumpla, y ningún número medido sale todavía.*
+
+### 1. Seis entre dos
+
+Partimos de cuerdas que traen **6** familias de quarks y leptones, con el color y la fuerza débil todavía unidos en una sola fuerza. Hacemos un paso de orden dos, media vuelta:
+
+> 6 ÷ 2 = **3** familias
+
+La misma media vuelta separa el color de la fuerza débil. Y corta una fuerza oculta, que nosotros no sentimos, hasta dejarla en una de ocho colores, SU(8). Ayer vimos para qué sirve: las partículas con media carga eléctrica llevan siempre un número *impar* de esos ochos. Si la fuerza oculta las encierra, como el color encierra a los quarks, **no se verá nunca una media carga suelta**. *Que encierre es lo esperado, no está demostrado.*
+
+Hay 108 cuerdas así. La más limpia, la **(8, 5, 4)**, tiene un solo quark top y una regla exacta que protege al protón.
+
+*Lo que falla:* las fuerzas. La intensidad de cada una se da con 1/α, y cambia con la energía. Muy arriba las tres deberían valer lo mismo, con un margen de 0,5. Aquí se quedan a **6,4**. Hacen falta más partículas ligeras. Pero ¿cuáles, sin elegirlas a dedo?
+
+### 2. Un reloj de tres horas
+
+Aquí llega lo mejor. El giro de la cuerda deja a cada partícula un número, que solo puede ser **0, 1 o 2**. Se suman como las horas de un reloj de tres: después del 2 viene otra vez el 0.
+
+> 1 + 1 = 2
+> 1 + 2 = 3 → 0
+> 2 + 2 = 4 → 1
+
+La regla es una sola: *una masa grande está permitida cuando la suma da 2.*
+
+**Paso 1.** Una pareja con números 1 y 1 suma 2. Pesa muchísimo y desaparece de nuestro mundo.
+
+**Paso 2.** Una pareja con números 1 y 2 suma 0. No puede tener esa masa. Espera a las supercompañeras, las parejas pesadas que predice la supersimetría, y pesa como ellas: unas 10¹⁰ veces lo que un protón, en vez de 10¹⁷.
+
+**Paso 3.** Los dos Higgs llevan 0. Suman 0, y también se quedan ligeros.
+
+El Higgs ligero es uno de los grandes misterios de la física. *Aquí lo guarda la misma cuenta que deja ligeros a unos quarks nuevos*, y son casi los que las fuerzas pedían: el fallo baja de 6,4 a **entre 0,45 y 0,72**.
+
+Hay que ser justos: miramos 154 resultados, y uno de cada cien contenidos posibles sería igual de bueno. Con tantos intentos, algún acierto por azar era de esperar.
+
+### 3. Un puente, y su precio
+
+El reloj también decide qué quarks chocan con el Higgs, que es lo que les da masa:
+
+> quark nuevo 1 + compañero 1 + Higgs 0 = 2 → permitido
+> quark nuestro 2 + compañero 1 + Higgs 0 = 3 → 0, prohibido
+
+¡Pesan los nuevos y no los nuestros! Hace falta un **puente**: una partícula sin carga, de número 1, que mezcla los nuestros con los nuevos. Es como dos péndulos unidos por un muelle: empujas uno y el otro también se mueve. Los nuestros toman prestada la masa.
+
+*Lo que falla:* por ese puente pasa también algo malo. Permite un choque en el que un quark se convierte en leptón, y el protón se desharía demasiado pronto. La amplitud sale unos nueve ceros mayor de lo permitido, según una estimación. En nuestro cuerpo hay protones de sobra para saber que duran muchísimo.
+
+### 4. Tres por dos: un reloj de seis horas
+
+Tenemos dos reglas, y cada una hace un trabajo:
+
+> la de tres guarda el Higgs ligero
+> la de dos guarda al protón
+> juntas: 3 × 2 = **6**
+
+Con un reloj de seis horas la regla sigue siendo «la suma tiene que dar 2». La materia lleva 1 y el Higgs 0:
+
+| Choque | Suma | ¿Se puede? |
+|---|---:|---|
+| quark, quark y Higgs (da masa) | 1 + 1 + 0 = 2 | sí |
+| Higgs con Higgs (lo haría pesado) | 0 + 0 = 0 | no |
+| tres quarks (rompe el protón) | 1 + 1 + 1 = 3 | no |
+| dos quarks y un leptón (rompe el protón) | 1 + 1 + 1 = 3 | no |
+
+**Las cuatro respuestas son las que queremos.** Y la cuenta fija qué hay de nuevo cerca de 10¹⁰ masas del protón: dos parejas de dobletes de quarks, cuatro de quarks de tipo d y una de dobletes como los leptones. Uno de nuestros quarks d lleva un 5 y pesa solo a través del puente.
+
+Los números cierran *a mano*. Dos trabajos separados han llegado a ese mismo contenido.
+
+*Lo que falta:* una cuerda que lo traiga. Tiene que dar 3 familias, pero de esta manera:
+
+> 5 familias − 2 contrarias = 3
+
+(8, 5, 4) trae una sola pieza contraria del tipo que hace falta. **Se cierra como mundo posible.** Su candado de los ochos se queda en la caja de herramientas.
+
+### 5. Un error que enseñó algo
+
+Durante unas horas pareció que en otras cuerdas el color rompía la regla de otra manera, y que ahí el plano salía solo. *Era una cuenta incompleta.* Una fuerza grande estaba entera y faltaban partículas suyas en la suma. Al ponerlas, la diferencia desaparece, y lo hemos retirado.
+
+Pero quedó algo útil. Cuando una fuerza grande se rompe en las nuestras, *se come* parejas de partículas para dar masa a sus portadores, igual que el Higgs hace con la W y la Z. En esas cuerdas había 3 piezas contrarias y se come 2:
+
+> 3 − 2 = 1, y hacen falta 2
+
+Con solo leer la lista de partículas ya se sabe que no llegan. Eso ahorra días de búsqueda.
+
+### 6. Qué nos llevamos
+
+Hasta hoy elegíamos cuerdas y mirábamos qué tal salían. Ahora tenemos un plano, y sabemos qué pedirle a la cuerda: *tres familias hechas de cinco menos dos, y un reloj de seis horas.* Puede que ninguna lo cumpla. Contarlo es lo siguiente.
+
+Todo es de un solo autor, sin que nadie más lo haya revisado.
+
+## 31 de diciembre (vigésima sexta entrada): el mismo mando para lo pesado y lo ligero, medias cargas que no pueden salir solas y cargas que llegan de tres en tres
 
 **En una frase.** Muchas de nuestras cuerdas caen por la misma razón, y al entenderla han aparecido dos maneras de construir que la evitan. *Ningún número medido sale todavía.*
 

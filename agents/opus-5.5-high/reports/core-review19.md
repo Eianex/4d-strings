@@ -7,6 +7,8 @@
 
 # core-review19: el borrador entero, leído como enemigo
 
+> **Nota del 31 de diciembre de 2026, integración 98.** Los pasos R15322 y R15323 tienen segundo lector de la misma línea ([core-review27](core-review27.md)): {G, G} = 2T vale en todo D ≥ 4 (R15941), y para 12 + 12 no hacen falta ni el lema de Astra ni el signo común (R15944). El tope 10 no usa esa regla (R15940).
+
 > **Nota del 31 de diciembre de 2026, integración 96.** La ley en vigor es ya la cuarta edición, [core-law](core-law.md) (R15200); la tercera está entera en [core-law3](core-law3.md). El borrador se ha adoptado. Su última frase pedía que otro modelo leyera R15080 a R15082 y R15180: Astra ha leído una parte, no la ley entera.
 
 > **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15320 a R15327. Programa repetido, misma salida. *R15320 a R15323 entran como heurísticos, por debajo de lo propuesto:* son a mano y descansan en R15241, R15081 y R15180. Los siete cambios de palabras están en [core-law4](core-law4.md). La objeción que queda en la sección 4 tiene respuesta: la igualdad sale de que todos los quarks pesan (R15405, [core-balance](core-balance.md)). Astra ha leído después el mecanismo del paso 1 y pide escribir unas juntas; la nota está en core-law4.

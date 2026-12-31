@@ -5,6 +5,8 @@
 
 # core-best: ¿qué cuerda guardamos si solo podemos guardar una?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** **«Primera, M1» se apoyaba en casillas supuestas.** Contando solo lo exacto y lo calculado, ninguna de las cuatro va primera ([core-best2](core-best2.md), R15747). *Correcciones:* en «parejas», M1 usa 8 de 18 coeficientes sorteados; sin el 104 su protón falla aun en el caso más favorable (R15746); con el 104 el charm sale 1,00 y 0,47 veces el top en lugar de cerca de 0,003 (R15745); el fallo de «fuerzas» de M56 es de su punto.
+
 > **Nota del 31 de diciembre de 2026, integración 96.** **El top falla en esos puntos:** 25 GeV en P1 y 124 (de 78 a 168) en P2, contra 172,6 ([core-topmass](core-topmass.md), R15563, R15564). La cuerda no queda decidida. M1 sigue primera, de forma provisional.
 
 > **Nota del 31 de diciembre de 2026, integración 93.** **Precisión ([core-lighthiggs](core-lighthiggs.md)):** la identidad vale para *simetrías*. Que una masa permitida tenga de verdad un producto de valores pide además que cada valor entre en algún producto neutro (R14908); P1 y P2 lo cumplen. La cuenta que quedaba pendiente está hecha: en P1 y P2 el Higgs sale con cinco valores y hay que ajustarlo a mano (R14902, R14903).

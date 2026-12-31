@@ -4,6 +4,8 @@
 
 # core-m62: M62 y M63 con la misma vara que M1
 
+> **Nota del 31 de diciembre de 2026, integración 98.** En el punto arreglado, la pareja que queda sin masa puede pesar desde productos de diez valores (R15821, R15822). Queda por calcular si los dos más cortos se anulan ([core-pair62](core-pair62.md)).
+
 > **Nota del 30 de diciembre de 2026, integración 86.** Los fallos de las fuerzas estaban inflados por ir a saltos en la intensidad común (R13925). El factor que hace falta es de 1,1 a 1,6, no de 1,3 a 2,1; «11 de 15» es una cota inferior, sin rehacer. Ese punto no es un equilibrio (R13442).
 
 > **Nota del 30 de diciembre de 2026, integración 84.** Sus 22 direcciones reales libres son 11 complejas que las ecuaciones no fijan (19 direcciones, 8 ecuaciones; R13502). No son botones para ajustar masas: son por donde el punto se pierde en el orden siguiente, y es lo que pasó a siete campos (R13442).

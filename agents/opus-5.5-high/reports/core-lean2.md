@@ -7,6 +7,8 @@
 
 # core-lean2: la prueba de máquina dice lo que dice la cuarta edición
 
+> **Nota del 31 de diciembre de 2026, integración 98.** El lema de Astra (R14666), que Lean lleva como hipótesis, ya no hace falta para 12 + 12 (R15944). *Las filas 2, 4 y 11 piden hoy más que la edición que sigue Lean;* sus frases nuevas van metidas en los pasos a mano. El archivo no se ha tocado.
+
 ## Una página para el propietario
 
 **La pregunta.** Una máquina comprobó que de una lista de frases sale el 4. Después cambiamos la ley. ¿La máquina comprueba la ley *de ahora*?

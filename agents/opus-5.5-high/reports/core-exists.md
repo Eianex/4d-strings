@@ -7,6 +7,8 @@
 
 # core-exists: ¿hay al menos una cuerda que cumpla toda la lista?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** La energía del vacío a un lazo no contradice lo medido: nuestro mundo es plano con un margen enorme. *Lo que no es plano son nuestras cuerdas sin supersimetría* ([core-realforce](core-realforce.md), R15920). Para aplicar la ley a nuestro mundo se supone que su fuerza se puede bajar hasta cero (R15927).
+
 > **Nota del 31 de diciembre de 2026, integración 97.** Un segundo programa da las mismas partículas de M50-26 ([core-review23](core-review23.md), R15700 a R15709; independiente solo en parte). Se sostiene, con cambios: es un orbifold simétrico, no asimétrico; ningún quark puede pesar más que la W; y con esas líneas las cargas fraccionarias son obligadas (R15462 era una elección, ahora es un hecho). *Sigue sin mirar el acoplo regular de la condición 2.*
 
 > **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15460 a R15468; R15460, R15464, R15465, R15467 y R15468, heurísticos. *Precisión de quien integra:* M50-26 se comprobó antes de que la condición 2 pidiera un tirón regular; esa frase no se ha mirado en ella. Programa repetido, misma salida.

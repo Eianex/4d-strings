@@ -791,3 +791,6 @@
 ~hechosquark|leyunica|cambia las palabras de sus cuatro hechos
 ~hechosquark|manorapida|la misma mano, contada por planos
 ~sumatotal|vacioplano|la suma siguiente fija la energía del vacío
+~leysincuerda|hechosquark|usa el hecho de la fuerza débil
+~caminocorto|leysincuerda|necesita la misma frase para quitar el 2 y el 3
+~cuerdaspesadas|sumatotal|cuentan todas las cuerdas de otra manera

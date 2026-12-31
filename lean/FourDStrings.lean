@@ -93,4 +93,5 @@ import FourDStrings.CoreSides
 import FourDStrings.CoreBoth
 import FourDStrings.CoreFit
 import FourDStrings.CoreWorld
+import FourDStrings.CoreWeight
 import FourDStrings.SharedCharge

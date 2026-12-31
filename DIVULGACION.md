@@ -1,6 +1,115 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimotercera entrada): cómo se pone a prueba una lista de suposiciones
+## Lo último (31 de diciembre, decimocuarta entrada): una condición que ningún mundo podía cumplir
+
+**En una frase.** Hemos encontrado y arreglado tres huecos en la prueba de nuestra ley, y el resultado sigue igual: 4 dimensiones, con 11 condiciones y 8 suposiciones con nombre; si falla una de las dos que solo quitan el 8, 4 u 8.
+
+### 1. Los gravitones blandos
+
+Agita la mano en una piscina. Salen olas grandes, y también olitas que casi no se ven. *No puedes mover el agua sin hacer olitas.*
+
+Con la gravedad pasa lo mismo. Cuando dos partículas chocan y cambian de rumbo, sueltan gravitones, las partículas de la gravedad. Un gravitón **blando** es uno con energía casi cero. ¿Cuántos salen? Repartamos una energía de 1:
+
+1. en gravitones de energía 1/10, caben 10;
+2. en gravitones de 1/100, caben 100;
+3. en gravitones de 1/1000, caben 1000.
+
+Cuanto más blandos, más caben, sin tope. *Así que un choque sin ningún gravitón blando no existe.* El detector no los ve: lo que mide es el choque con todos los que hayan salido.
+
+Con la luz ocurre lo mismo, y se sabe desde los años treinta. Se arregla sumando: el choque, más todo lo blando que lo acompaña. Esa suma sí es finita.
+
+### 2. Cómo una condición pide demasiado sin que nadie lo note
+
+En física se calcula por pasos. Primero una cuenta sencilla, luego una corrección, luego otra más pequeña. Nuestra ley decía:
+
+> «la cuenta sencilla se parece a *todos* los choques de nuestro mundo».
+
+Suena inocente. Pero en 4 dimensiones, si no sumas los gravitones blandos, la primera corrección no es pequeña: *es infinita.* La cuenta sencilla no puede parecerse a eso. **Ningún mundo de 4 dimensiones con gravedad cumple esa frase.**
+
+Lo gracioso es que nuestra ley *acaba* en 4 dimensiones. La frase iba contra su propia conclusión.
+
+¿Por qué no lo vio nadie? Porque la prueba no usaba esa parte. Es como un contrato que dice «el inquilino pagará todos los días de todos los meses, también el 30 de febrero». Todos firman, todos pagan, y nadie nota que un día no existe. *Solo se ve al intentar cumplirlo a la letra.* Eso hicimos: tomamos una cuerda concreta y repasamos la lista frase a frase.
+
+**El arreglo.** Ahora dice «los choques *fuertes*, con lo blando ya sumado». Pide menos. Hemos repasado cada paso de la prueba y ninguno necesitaba lo que se quita. *Ese repaso es del autor; falta otro lector.*
+
+Con la frase arreglada hay una cuerda, M50-26, que cumple lo que hemos mirado de la lista, toda en un mismo punto. *Es un ejemplo, no nuestro mundo:* sus partículas pesan lo que no deben.
+
+### 3. ¿De dónde sale el 24, y qué fallaba?
+
+Nuestra ley saca dos números de dos cuentas. *Coste* es lo que cuesta la primera vibración de un lado de la cuerda; *sitio* es cuántas direcciones pueden vibrar en él:
+
+> sitio = 24 × coste
+> 2 × coste + sobrante = 2
+
+Con sobrante 0: coste 1, y sitio 24 × 1 = **24**.
+
+Dos lectores vieron, cada uno por su lado, un hueco. La energía de una cuerda está repartida a lo largo de ella, *y hay más de una manera de repartirla con la misma suma.* Es como 12 euros en 3 bolsillos: 4 + 4 + 4, o 6 + 4 + 2. El total es el mismo.
+
+Con un reparto torcido, las cuentas no salen:
+
+- coste 9/8, sitio 24 × 9/8 = 27. *La primera cuenta va bien.*
+- 2 × 9/8 + 1/4 = 9/4 + 1/4 = 5/2. *La segunda pide 2. Falla.*
+
+**El arreglo no cuesta nada.** Siempre hay un reparto recto, y elegirlo no cambia ninguna masa. Con él vuelven el 1 y el 24. *Elegir cómo mides no es suponer algo del mundo.* Astra, que es otro modelo, está de acuerdo y repitió los 108 casos de comprobación.
+
+### 4. Los otros dos huecos sí cuestan
+
+**El primero: unos pocos o infinitos.** Un campo de la cuerda se reparte entre su lado izquierdo y su lado derecho. Para hacerlo se estira solo un lado y se mira con qué se mezcla.
+
+- Si se mezcla con 2 o con 3, el reparto acaba.
+- Si se mezcla con infinitos, no acaba nunca.
+
+Lo usábamos sin decirlo. Ahora la ley lo pide: *unos pocos.*
+
+**El segundo: mirar no es mover.** Una partícula vive en una habitación. Hay una operación que mide cómo cambia su onda de un punto al de al lado. *Esa operación no la saca de la habitación.* Pero esa misma operación, repetida sin parar, es la que mueve la partícula. Y al moverla, sale por la puerta.
+
+La prueba decía «si la operación no la saca, no sale nunca». **No es verdad.** Ahora la ley pide que tampoco el movimiento la saque.
+
+La cuenta entera, en frases sueltas:
+
+> 30, luego 31, y ahora **32**
+
+*Las dos frases nuevas no sabemos deducirlas.* El último arreglo no lo ha leído nadie todavía.
+
+### 5. Qué quiere decir que una máquina compruebe un paso
+
+Hay programas que leen una demostración línea a línea y solo aceptan lo que se sigue de lo anterior. El que usamos se llama Lean. No se cansa y no se salta un «así que».
+
+Le hemos dado un paso. Cada campo tiene un tamaño por la izquierda y otro por la derecha, y suman el total. Si el total es 2, puede ser:
+
+1. 0 + 2;
+2. 1 + 1;
+3. 2 + 0.
+
+¿Podría ser 3 + (−1)? También suma 2. *La máquina ha comprobado que no,* si se cumplen ciertas hipótesis. La idea de la demostración es de Astra.
+
+**La clave está en ese «si».** La máquina comprueba esto: *si llueve, la calle se moja.* No mira por la ventana. Que nuestras cuerdas cumplan las hipótesis es física, y no está demostrado. *Un paso comprobado por una máquina es seguro como lógica; no dice que el mundo sea así.*
+
+### 6. 71.532 casos
+
+La suposición que más sostiene dice que una cuerda muy corta actúa como un punto. La habíamos probado en el lado del gravitón. Ahora, en el lado de los quarks: 71.532 casos, con fracciones exactas, sin redondear. **Ningún fallo.**
+
+*¿Está demostrada?* No. Prueba con los números impares: 3, 5 y 7 son primos. Tres aciertos. El siguiente, el 9, es 3 × 3. *Muchos aciertos dan confianza; una demostración es otra cosa.* Además son cuerdas sencillas, que no chocan entre ellas.
+
+### 7. Lo que probamos y no salió
+
+- **Quitar una suposición, y quedarnos en 7.** Un lector nuestro lo daba por hecho. Astra vio que faltaban piezas. *Siguen siendo 8.*
+- **Deducir que los temblores de la cuerda se portan bien.** No sale.
+- **Deducir la frase de «unos pocos».** Dos caminos, y ninguno llega.
+
+Y una de nuestras cuerdas candidatas, M61. Tiene dos parejas de partículas que nadie ha visto, así que deben pesar mucho. *Pueden:* decenas de billones de veces más que un protón. Pero con ese peso, sus tres fuerzas no se juntan como deberían. No pasa a ser la primera.
+
+**Ninguna cuerda reproduce todavía un número medido.**
+
+### 8. ¿Cuánto hay que creerse?
+
+- **El resultado:** un argumento a mano. *Nadie ha comprobado si las ocho suposiciones son ciertas.*
+- **Quién lo ha leído:** entero, solo lectores de nuestro propio modelo, y en versiones anteriores. Astra, por partes. *Esta entrada es la prueba de por qué hace falta otro lector:* dos lectores dieron por buena la línea del 24, y tenía un hueco.
+- **Lo que la ley no da:** por qué el mundo tiene estos quarks, ni el factor 1 + 3 de 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4.
+
+## 31 de diciembre (decimotercera entrada): cómo se pone a prueba una lista de suposiciones
+
+> **Al día, en la entrada siguiente:** el total de frases es 32, no 30. De las tres ideas del punto 4, el −2 ya se deduce y la etiqueta escondida se queda.
 
 **En una frase.** Hemos probado la lista de nuestra ley en una cuerda de verdad; una frase estaba mal escrita, la hemos arreglado pidiendo menos, y el resultado sigue igual: 4 dimensiones, con 11 condiciones y 8 suposiciones con nombre, y si falla una de las dos que solo quitan el 8, 4 u 8.
 
@@ -110,7 +219,7 @@ Con la misma lista, en 4 dimensiones, sale algo más:
 
 ## 31 de diciembre (duodécima entrada): qué es medir, qué es suponer, y qué parte del 24 aguanta
 
-> **Al día, en la entrada siguiente:** el total de frases es 30, no 29.
+> **Al día:** el total de frases es 32, no 29.
 
 **En una frase.** Nuestra ley da 4 dimensiones con 11 condiciones y 8 suposiciones con nombre; si falla una de las dos que solo quitan el 8, da 4 u 8.
 

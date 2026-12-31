@@ -1,0 +1,3 @@
+M50-26, values off:        {('fermion', '3 or 3bar'): 96, ('vector', 'octet'): 12}
+standard Z3, supersymmetric: {('fermion', '3 or 3bar'): 972, ('fermion', 'octet'): 12, ('scalar', '3 or 3bar'): 972, ('vector', 'octet'): 12}
+massless spin-1/2 states with the charge of a force (partners of the forces): {'M50-26': 0, 'standard Z3': 636}

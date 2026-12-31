@@ -1,0 +1,33 @@
+1. D, planes, axis left over, classes of spin state, sign of one plane is invariant,
+   antiparticle can share the spin state of the particle
+    2  0  0  1  False  True
+    3  0  1  1  False  True
+    4  1  0  2  True   False
+    5  1  1  1  False  True
+    6  2  0  2  False  True
+    7  2  1  1  False  True
+    8  3  0  2  False  False
+    9  3  1  1  False  True
+   10  4  0  2  False  True
+   11  4  1  1  False  True
+   12  5  0  2  False  False
+2. scale of the string, D = 4 numbers
+   gravity / weak between two W, G m^2 / alpha_W = 1.3e-33
+   1/sqrt(alpha') = g M_Pl = 1.7e+18 GeV (g^2/4pi = 1/25, k = 1); m_W/M = 4.7e-17
+   R15584 limit on m_W/M: c g^5 = 2.9e-05; as gravity/weak, about (m_W/M)^2/2 = 4e-10
+   with m_W/M as ours the step needs g(string) > 3.1e-03, alpha > 8e-07
+3. strength of a force goes as E^(D-4) at lowest order. With alpha_W(m_W) = 1/30:
+   D = 5: alpha at the string 10^15; largest M/m_W with alpha <= 1: 30.0
+   D = 6: alpha at the string 10^31; largest M/m_W with alpha <= 1: 5.5
+   D = 7: alpha at the string 10^48; largest M/m_W with alpha <= 1: 3.1
+   D = 8: alpha at the string 10^64; largest M/m_W with alpha <= 1: 2.3
+   D = 9: alpha at the string 10^80; largest M/m_W with alpha <= 1: 2.0
+   D = 10: alpha at the string 10^97; largest M/m_W with alpha <= 1: 1.8
+   the other way, alpha(string) = 1/25 gives at the W
+   D = 5: 10^-18
+   D = 6: 10^-34
+   D = 8: 10^-67
+   D = 10: 10^-99
+   W width / mass = 0.026; bound (gravity/weak)^((D-4)/2): D = 4: 10^-0, D = 5: 10^-16, D = 6: 10^-33, D = 8: 10^-66, D = 10: 10^-99
+   D - 4 <= 0.10
+4. counts: 6 x 3/2 = 9.0 ; 12 - 9 = 3 < 8/2 = 4

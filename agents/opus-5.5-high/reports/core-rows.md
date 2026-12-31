@@ -7,6 +7,8 @@
 
 # core-rows: qué condiciones usa de verdad el paso 1
 
+> **Nota del 31 de diciembre de 2026, integración 98.** Integrado. **Corregido:** la velocidad única (3.1, R15782) no se deduce en general, solo si una mitad del gravitón es una vibración de posición y nada más (R15850); *se pone en la fila 11.* La línea 4 usa las filas 3, 4, 5 y 11 (R15840). Los trozos de hoy no son 20: son 24, con lo que añaden core-review25, core-review26 y core-realforce. Las líneas 5 a 21 tienen segundo lector de la misma línea (R15880).
+
 ## Una página para el propietario
 
 **La pregunta.** El 24 y el 12 salen de una lista de condiciones. ¿Trabajan todas?

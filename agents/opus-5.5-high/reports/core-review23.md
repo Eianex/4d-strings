@@ -7,6 +7,8 @@
 
 # core-review23: ¿de verdad cumple M50-26 la lista?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** **«Sin mirar», la casilla del tirón regular (R15709), queda cubierta** por un argumento general sobre vértices, también en sectores girados ([core-regular](core-regular.md), R15863). *No se ha calculado ningún acoplo de M50-26.*
+
 ## Una página para el propietario
 
 **La pregunta.** La ley dice «hay al menos una cuerda que lo cumple todo». Se apoyaba en una sola cuerda y en un solo autor. La he vuelto a calcular con un programa mío.

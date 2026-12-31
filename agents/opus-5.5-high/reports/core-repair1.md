@@ -7,6 +7,8 @@
 
 # core-repair1: las juntas del paso 1, escritas
 
+> **Nota del 31 de diciembre de 2026, integración 98.** La regularidad del tirón **se cambia** por otra frase impuesta, la factorización en vértices covariantes en el polo complejo genérico ([core-regular](core-regular.md), R15861, R15868); la regularidad sale de ella. En D = 4 la sección 4 usa que las dos manos tiran igual (R15865, sin lector). Las secciones 2.1, 2.2, 3.1, 5 y 6 aguantan un segundo lector de la misma línea, con dos precisiones: E3 usa solo L₁ y L₋₁, y en D = 6 los dos niveles de so(4) los iguala el gravitón, no los giros ([core-review27](core-review27.md), R15945). En 2.3, que existan las dos manos sale de la 2 y la 9 (R15783).
+
 > **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15500 a R15510. Lo que está solo a mano entra como heurístico: R15500, R15502, R15503, R15505, R15506, R15508, R15509 y R15510. Su texto está ya en [core-law](core-law.md), cuarta edición. Programa repetido, misma salida.
 
 > **Pasada de cierre, 31 de diciembre de 2026.** Astra ha leído las secciones 1, 2.3, 3.2 y 4 de la versión eb54aeed, *y solo esas.* **Corrige un error mío en 3.2:** faltaba el término C₀L₀ en la ecuación de G(∂C). El programa lo tenía; el texto y el mensaje impreso, no. La conclusión no cambia, y hay ahora un control que falla sin ese término. **Retiro el esbozo de 4, punto 8** (la carga q q† y el argumento de x^(3/2)): lo sustituye su prueba, rehecha aquí. También son suyas las mejoras de 4, puntos 1a, 5 y 7. *El caso mixto, 1b, lo pidió ella. La primera prueba era mía y tenía un salto. En una segunda lectura, solo de ese punto y en la versión e98fb351, lo encontró y lo reparó: la prueba de ahora lleva su paso.*

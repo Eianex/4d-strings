@@ -12894,7 +12894,10 @@ def test_r18081_r18262_integration_116() -> None:
     assert abs(first / d - 1) < 1e-9 and abs(c * b - first / (3 * b) * b) < 1e-12
     assert abs((first + c * b + h * a) / (5 * d / 3) - 1) < 1e-9
     # R18169, R18179: balance of sizes 5 and 6
-    assert abs(5 / 6 * exp(2 * pi * 25 / 30) - 157) < 1 and abs(30 * log(1.2 * 2.3) / 2 / pi - 4.9) < 0.1
+    assert (
+        abs(5 / 6 * exp(2 * pi * 25 / 30) - 157) < 1
+        and abs(30 * log(1.2 * 2.3) / 2 / pi - 4.9) < 0.1
+    )
     # R18172 replaces R18139
     lock = text("build_lock3.txt")
     wide = lock[lock.index("## wide") :]
@@ -12904,10 +12907,14 @@ def test_r18081_r18262_integration_116() -> None:
     rows = re.findall(r"\((\d+), (\d+), np\.float64\((\d)\.0\)\): (\d+)", eights.splitlines()[2])
     assert {int(n) for _, fam, n, _ in rows if fam == "6"} == {1, 5}
     best: dict[str, float] = {}
-    for net, x, y in re.findall(r"^net 28: (\d),.*?exp\(-S/b\): \(([\d.]+),.*?: \(([\d.]+),", eights, re.M):
+    for net, x, y in re.findall(
+        r"^net 28: (\d),.*?exp\(-S/b\): \(([\d.]+),.*?: \(([\d.]+),", eights, re.M
+    ):
         best[net] = min(best.get(net, 99.0), float(x), float(y))
     assert best == {"1": 4.67, "2": 2.04, "3": 1.57}
-    for y, w, col in re.findall(r"1/alpha 2[135]: slopes .*? \[([\d.]+), ([\d.]+), ([\d.]+)\]", eights):
+    for y, w, col in re.findall(
+        r"1/alpha 2[135]: slopes .*? \[([\d.]+), ([\d.]+), ([\d.]+)\]", eights
+    ):
         assert float(y) < float(w) < float(col) < float(w) + 2.3
     assert 2 * comb(8, 2) == 56 and 3 * comb(8, 2) == 84 > 8**2 - 1
     # R18200, R18201, R18208
@@ -12917,7 +12924,9 @@ def test_r18081_r18262_integration_116() -> None:
     assert light.count("contents 512 | below 0.5: 0 below 1: 0") == 6
     # R18202, R18203, R18204, R18205: the good set
     assert "orders [0, 0, 0, 0, 0, 0, 0, 3] | W [0, 0, 0, 0, 0, 0, 0, 1]" in light
-    assert "'3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)" in light
+    assert (
+        "'3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)" in light
+    )
     good = [float(x) for x in re.findall(r"brake x\^\(\d+/6\) miss ([\d.]+)", light)]
     assert (min(good), max(good)) == (0.45, 0.72)
     assert [(2 + u + 0) % 3 == 2 for u in (0, 1, 1)] == [True, False, False]
@@ -12938,7 +12947,11 @@ def test_r18081_r18262_integration_116() -> None:
             col = 2 * 3 * s + 3 * (2 * q + u + dn - 4 * s)
             weak = 2 * 2 * s + 3 * (3 * q + lep - 4 * s) + hu + hd - 2 * s
             # a pair at m adds -2 s: colour d + 2 Q, weak D + 3 Q; equal anomalies
-            need = [(x, y) for x, y in product(range(3), repeat=2) if (col - w * x - weak + w * y) % 3 == 0]
+            need = [
+                (x, y)
+                for x, y in product(range(3), repeat=2)
+                if (col - w * x - weak + w * y) % 3 == 0
+            ]
             assert need and all((x - y) % 3 == 2 for x, y in need)
     # R18182: classes that the rule allows, with and without the unit that was an error
     rule3 = text("build_rule3.txt")
@@ -12946,7 +12959,9 @@ def test_r18081_r18262_integration_116() -> None:
     found = {ast.literal_eval(x) for x in re.findall(r"(\(\d, \d\)): \d", shop)}
     settings = re.findall(r"below 0\.5: (\d+) of 2520", shop)
     assert len(settings) == 9 and max(map(int, settings)) == 50
-    assert found == {(0, 2), (2, 1), (1, 0)} and not found & {(-n % 3, (1 - n) % 3) for n in range(3)}
+    assert found == {(0, 2), (2, 1), (1, 0)} and not found & {
+        (-n % 3, (1 - n) % 3) for n in range(3)
+    }
     # R18183: number of W, minus the determinant of each block
     assert "(1,1,2)/6 on E6: determinant of each block [0.0]" in rule3
     assert (Fr(2, 6) + Fr(1, 6) + Fr(1, 6)).denominator == 3 and Fr(1 + 2 + 3, 6) == 1
@@ -12960,8 +12975,21 @@ def test_r18081_r18262_integration_116() -> None:
     assert "Q L d(2e) {'0o 2e 0o': {3: 4" in bridge and "Q Q dbar(1e) {'0o 1o 1e': {4: 2" in bridge
 
     def anomaly(fam: dict[str, tuple[int, ...]], d6: int, dub: int, q6: int) -> tuple[int, int]:
-        col = 6 + 2 * sum(x - 1 for x in fam["Q"]) + sum(x - 1 for x in fam["u"] + fam["d"]) - 2 * d6 - 4 * q6
-        weak = 4 + 3 * sum(x - 1 for x in fam["Q"]) + sum(x - 1 for x in fam["L"]) - 2 - 2 * dub - 6 * q6
+        col = (
+            6
+            + 2 * sum(x - 1 for x in fam["Q"])
+            + sum(x - 1 for x in fam["u"] + fam["d"])
+            - 2 * d6
+            - 4 * q6
+        )
+        weak = (
+            4
+            + 3 * sum(x - 1 for x in fam["Q"])
+            + sum(x - 1 for x in fam["L"])
+            - 2
+            - 2 * dub
+            - 6 * q6
+        )
         return col % 6, weak % 6
 
     one = (1, 1, 1)
@@ -12970,7 +12998,9 @@ def test_r18081_r18262_integration_116() -> None:
     assert anomaly({"Q": one, "u": one, "d": one, "L": one}, 5, 2, 2) == (0, 4)
     assert anomaly({"Q": one, "u": one, "d": one, "L": one}, 4, 1, 2) != (0, 0)
     assert (1 + 1 + 0) % 6 == 2 and (5 + 5 + 4) % 6 == 2  # direct mass, and through S
-    assert all(x % 6 != 2 for x in (0, 3, 4, 1 + 5 + 5, 1 + 1 + 5))  # mu, u d d, Q Q Q L, u d d', Q L d'
+    assert all(
+        x % 6 != 2 for x in (0, 3, 4, 1 + 5 + 5, 1 + 1 + 5)
+    )  # mu, u d d, Q Q Q L, u d d', Q L d'
     assert (1 + 1 + 5 + 1) % 6 == 2  # u u d e with the d of number 5 stays allowed
     # R18219: the odd fields come in twos, so both anomalies are even
     assert all(x % 2 == 0 for x in anomaly({"Q": one, "u": one, "d": (5, 1, 1), "L": one}, 4, 1, 2))
@@ -12980,7 +13010,9 @@ def test_r18081_r18262_integration_116() -> None:
     assert "('Qbar', 1, 1)" in order6 and "('Qbar', 1, 0)" in order6
     # R18188, R18189, R18260, R18261, R18262
     unit = text("build_unit.txt")
-    table = [ast.literal_eval(x) for x in re.findall(r"height in D4: 2 A modulo 36: (\{.*\})", unit)]
+    table = [
+        ast.literal_eval(x) for x in re.findall(r"height in D4: 2 A modulo 36: (\{.*\})", unit)
+    ]
     assert len(table) == 10 and all(len(set(row.values())) == 1 for row in table)
     assert 45 - 8 - 3 - 1 - 1 == 32 == 2 * (2 * 6 + 3 + 1)
     assert unit.count("'Q, Qbar', (6, 3), 'swallowed', 2, 'free', (4, 1)): 48}") == 2

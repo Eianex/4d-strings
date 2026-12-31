@@ -12580,3 +12580,90 @@ def test_r17602_r17903_integration_112() -> None:
     blocks = [b for b in light.split("== rules ")[1:] if re.match(r"\d+ \d 3 mix", b)]
     nets = [re.findall(r"by net \(N, S\): \{(.*)\}", b)[0] for b in blocks]
     assert len(nets) >= 5 and all(n.startswith("(0, 0): ") and n.count(":") == 1 for n in nets)
+
+
+def test_r17777_r18002_integration_113() -> None:
+    """Integration 113: ceiling of 1/alpha, nine to three, the constant, pure hidden forces."""
+    import json
+    import math
+    import re
+    from collections import Counter
+    from itertools import product
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17777, R17861, R17866: windows of 1/alpha of a pure hidden force
+    front = 5.27e17**3 * (4 * math.pi) ** 1.5 / 2.435e18**2
+
+    def window(mass: float, size: int, copies: int) -> float:
+        y = 5.0
+        for _ in range(200):
+            y = size / (2 * math.pi) * math.log(front * math.sqrt(y) / mass)
+        return copies * y
+
+    for mass, size, copies, stored in ((1e8, 3, 2, 23.2), (1e6, 3, 2, 27.7), (1e8, 6, 1, 23.6)):
+        assert abs(window(mass, size, copies) - stored) < 0.06
+    # R17930: 2 n + (two turned) - (one contrary) = 3 for Q, u and e; phases of an SU(5)
+    found = set()
+    for n in product(range(5), repeat=3):
+        for turned in product(range(3), repeat=3):
+            for c in range(3):
+                left = [2 * n[i] + turned[i] - (i == c) for i in range(3)]
+                if sum(n) == 4 and sum(turned) == 2 and left == [3, 3, 3]:
+                    # classes e, Q, u have phases 0, 1, 2 (thirds); the five add to a whole
+                    if (sum(i * n[i] for i in range(3)) + c) % 3 == 0:
+                        found.add((n, turned, c))
+    assert found == {((2, 1, 1), (0, 1, 1), 0)}
+
+    # R17981, R17987: phases that belong to no plane
+    def free(*turns: tuple[int, tuple[int, int, int]]) -> int:
+        orders = [n for n, _ in turns]
+        planes = {tuple(s * w[k] % n for n, w in turns) for k in range(3) for s in (1, -1)}
+        return math.prod(orders) - len(planes | {(0,) * len(orders)})
+
+    third, sixth, other = (3, (1, 1, 1)), (6, (1, 1, 4)), (3, (0, 1, 2))
+    assert [free(third), free(sixth), free((6, (1, 2, 3)))] == [0, 1, 0]
+    assert [free(third, other), free(sixth, other)] == [2, 11]
+    assert free((2, (1, 1, 0)), (2, (0, 1, 1))) == 0
+
+    # R17968: one product of n fields against m of n + 1
+    def small(m: int) -> list[int]:
+        good = []
+        for n in range(3, 60):
+            w = 0.0885 * (n / ((n + 1) * m)) ** n / (n + 1)
+            if 1.6e-11 <= w <= 4e-10:
+                good.append(n)
+        return good
+
+    assert small(1) == [] and small(3) == [15, 16] and small(4) == [12, 13]
+    assert set(range(22, 27)) >= set(small(2)) and small(2)
+    # R17961: two products of 18 and 19 fields
+    assert 3e-10 < 0.0885 * 0.4**18 / 19 < 3.5e-10
+
+    # R17886: W at the 558 vacua of M65
+    vacua = json.loads(text("build_w0.json"))
+    size = [abs(complex(*v["W3"]) + complex(*v["W6"])) for v in vacua.values()]
+    assert len(size) == 558 and sum(w < 1e-9 for w in size) == 532
+    assert sum(w > 0.08 for w in size) == 26
+    # R17868, R17940: parities and points of M1
+    m1 = json.loads(text("build_m1su3_sets.json"))
+    assert sorted(map(int, m1["parities"])) == [2, 3, 12, 72, 76, 77, 78, 79, 92]
+    assert Counter(s["parity"] for s in m1["sets"]).total() == 12
+    # R17964
+    first = Counter(v["breaks"] for v in json.loads(text("build_longweak_m1.json")).values())
+    assert first == {5: 4, 6: 10, 7: 7, 8: 15, 9: 2, 11: 1}
+    # R17897, R17899, R17931
+    line = text("build_line3.txt")
+    assert "'strings': 33843, 'three clean families in some place': 3602" in line
+    assert "places with three clean families: {12: 6238}" in line
+    assert "{'turn breaks SU(5)': 3436, 'line alone': 148}" in text("build_nine31.txt")
+    # R17985
+    pure = text("build_pure.txt")
+    rows = re.findall(r"^ +(\d+) \(k_Y.*\(\S+, \w+, (\d+), \((.*?)\), \(", pure, re.M)
+    ours = "'SO(10)', 'SU(3)', 'SU(2)'"
+    assert sum(int(n) for n, _, _ in rows) == 77
+    assert sum(int(n) for n, r, f in rows if r == "9" and f == ours) == 73

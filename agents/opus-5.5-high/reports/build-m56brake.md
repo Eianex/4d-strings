@@ -4,6 +4,8 @@
 
 # build-m56brake: M56 con un SO(8) oculto, tres octetes y el freno
 
+> **Corrección ([build-anombrake](build-anombrake.md), 31 de diciembre de 2026).** La ventana de SU(3) oculta con dos copias va de 23,2 a 27,7, no de 22 a 26,5: se usó la intensidad de nuestras fuerzas donde va la de la cuerda (R17866). M56 tiene una copia y no cambia.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. Un autor, sin lector, nivel árbol y un lazo. Cuatro dimensiones, por la cuerda elegida. Programa: [build_m56brake.py](../scripts/build_m56brake.py). Salidas: [build_m56brake.txt](../data/build_m56brake.txt).
 
 ## 1. La página corta

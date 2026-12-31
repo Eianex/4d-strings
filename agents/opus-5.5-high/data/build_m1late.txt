@@ -1,0 +1,84 @@
+== least largest value z = 12 X (D = 0), all even fields
+0 least largest X 3.33 x 0.64 least sum 42.0 on in it 23
+1 least largest X 6.0 x 0.85 least sum 58.29 on in it 11
+2 least largest X 2.73 x 0.57 least sum 24.0 on in it 25
+3 least largest X 4.8 x 0.76 least sum 48.0 on in it 20
+4 least largest X 4.5 x 0.74 least sum 60.0 on in it 21
+5 least largest X 3.33 x 0.64 least sum 39.0 on in it 20
+6 least largest X 5.14 x 0.79 least sum 52.0 on in it 15
+8 least largest X 3.33 x 0.64 least sum 45.0 on in it 19
+9 least largest X 3.43 x 0.64 least sum 24.0 on in it 18
+10 least largest X 3.0 x 0.6 least sum 42.0 on in it 22
+12 least largest X 5.14 x 0.79 least sum 48.0 on in it 20
+13 least largest X 3.46 x 0.65 least sum 36.0 on in it 24
+14 least largest X 6.0 x 0.85 least sum 39.0 on in it 9
+15 least largest X 6.0 x 0.85 least sum 24.0 on in it 13
+16 least largest X 4.0 x 0.7 least sum 42.0 on in it 22
+17 least largest X 3.53 x 0.65 least sum 24.0 on in it 21
+72 least largest X 3.69 x 0.67 least sum 24.0 on in it 23
+73 least largest X 3.33 x 0.64 least sum 42.0 on in it 24
+74 least largest X 4.94 x 0.77 least sum 48.0 on in it 22
+75 least largest X 6.0 x 0.85 least sum 58.29 on in it 11
+76 least largest X 2.93 x 0.6 least sum 38.0 on in it 25
+77 least largest X 2.73 x 0.57 least sum 24.0 on in it 25
+78 least largest X 4.8 x 0.76 least sum 48.0 on in it 20
+79 least largest X 4.0 x 0.7 least sum 48.0 on in it 20
+80 least largest X 4.67 x 0.75 least sum 39.43 on in it 19
+81 least largest X 3.33 x 0.64 least sum 39.0 on in it 20
+82 least largest X 5.14 x 0.79 least sum 52.0 on in it 15
+83 least largest X 5.33 x 0.8 least sum 63.0 on in it 17
+84 least largest X 6.0 x 0.85 least sum 54.0 on in it 13
+87 least largest X 3.33 x 0.64 least sum 45.0 on in it 19
+88 least largest X 7.76 x 0.97 least sum 72.0 on in it 18
+91 least largest X 6.0 x 0.85 least sum 44.0 on in it 13
+92 least largest X 5.14 x 0.79 least sum 48.0 on in it 20
+93 least largest X 3.5 x 0.65 least sum 42.0 on in it 21
+94 least largest X 3.46 x 0.65 least sum 36.0 on in it 24
+96 least largest X 6.0 x 0.85 least sum 72.0 on in it 17
+97 least largest X 6.0 x 0.85 least sum 39.0 on in it 9
+98 least largest X 4.29 x 0.72 least sum 48.0 on in it 20
+99 least largest X 3.53 x 0.65 least sum 24.0 on in it 21
+== late.17.X.6.4.100
+late.17.X.6.4.100.pkl 72 on 16 never to 40 fields never proved True
+late.17.X.6.4.100.pkl 3 on 19 | lengths in the balance [8, 15, 16, 23] c [4.0, 2.0, -1.0, -2.0] sum 3.0 | W with strengths one 0.47 (edge units) | left out of it (must vanish) [15, 19, 22] | second 23 proved True
+late.17.X.6.4.100.pkl 78 on 18 | lengths in the balance [8, 22, 23, 26] c [2.0, 1.5, -1.0, -1.0] sum 1.5 | W with strengths one 0.4 (edge units) | left out of it (must vanish) [22, 23, 26] | second 30 proved True
+72 16 on | orders [] | breaks None second None never proved True | F equations to 6 fields 3 with one product 3 | pairs {'X': '1112356', 'Q': '1', '8': '-', 'W': '-', 'e': '13', 'd': '11256---', 'L': '22---'} | X [1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+3 19 on | orders [8, 15, 15, 16, 19, 22, 23] | breaks 23 second 23 weight 2.5 proved True | F equations to 6 fields 4 with one product 2 | pairs {'X': '1236666', 'Q': '6', '8': '-', 'W': '-', 'e': '15', 'd': '111336--', 'L': '1223-'} | X [1.34, 1.34, 1.33, 1.0, 0.67, 0.67, 0.67, 0.67]
+78 18 on | orders [8, 22, 22, 23, 23, 26, 26] | breaks 26 second 30 weight 2.5 proved True | F equations to 6 fields 3 with one product 2 | pairs {'X': '1236666', 'Q': '6', '8': '-', 'W': '-', 'e': '15', 'd': '11336---', 'L': '1223-'} | X [1.51, 1.5, 1.5, 1.0, 1.0, 0.5, 0.5, 0.5]
+72 to 10 fields | on 16 free combinations 4 | equations of fields on 0 off 6 with one product 6 | products of the fields on 0 rank 0 that nothing balances 0
+3 to 10 fields | on 19 free combinations 7 | equations of fields on 8 off 12 with one product 14 | products of the fields on 1 rank 1 that nothing balances 1
+78 to 10 fields | on 18 free combinations 6 | equations of fields on 8 off 11 with one product 14 | products of the fields on 1 rank 1 that nothing balances 1
+== late.17.X.6.9.60
+late.17.X.6.9.60.pkl 72 on 17 | lengths in the balance [10, 25] c [2.5, -1.0] sum 1.5 | W with strengths one 0.33 (edge units) | left out of it (must vanish) [14, 20] | second 40 proved True
+72 17 on | orders [10, 14, 20, 25] | breaks 25 second 40 weight 2.5 proved True | F equations to 6 fields 2 with one product 2 | pairs {'X': '1112356', 'Q': '1', '8': '-', 'W': '-', 'e': '13', 'd': '124-----', 'L': '224--'} | X [1.5, 1.0, 1.0, 1.0, 1.0, 1.0, 0.5, 0.5]
+72 to 10 fields | on 17 free combinations 5 | equations of fields on 5 off 2 with one product 5 | products of the fields on 1 rank 1 that nothing balances 1
+== late.17.X8W.6.9.60
+late.17.X8W.6.9.60.pkl 72 on 18 | lengths in the balance [15, 18, 21, 33] c [-6.0, -1.0, 2.0, 2.0] sum -3.0 | W with strengths one 0.21 (edge units) | left out of it (must vanish) [18, 19, 19] | second None proved True
+72 18 on | orders [15, 18, 18, 19, 19, 21, 33] | breaks 33 second None weight 2.5 proved True | F equations to 6 fields 3 with one product 3 | pairs {'X': '1112356', 'Q': '1', '8': '2', 'W': '2', 'e': '13', 'd': '112455--', 'L': '2244-'} | X [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+72 to 10 fields | on 18 free combinations 6 | equations of fields on 0 off 3 with one product 0 | products of the fields on 0 rank 0 that nothing balances 0
+== late.17.XL.6.9.60
+late.17.XL.6.9.60.pkl 72 on 18 | lengths in the balance [10, 14, 14, 15, 26] c [-4.0, -1.0, -2.0, 2.0, 2.0] sum -3.0 | W with strengths one 0.75 (edge units) | left out of it (must vanish) [14, 16] | second 40 proved True
+72 18 on | orders [10, 14, 14, 14, 15, 16, 26] | breaks 26 second 40 weight 2.5 proved True | F equations to 6 fields 5 with one product 5 | pairs {'X': '1112366', 'Q': '-', '8': '-', 'W': '-', 'e': '11', 'd': '1124----', 'L': '22346'} | X [2.0, 1.5, 1.5, 1.5, 1.0, 1.0, 0.5, 0.5]
+72 to 10 fields | on 18 free combinations 6 | equations of fields on 10 off 7 with one product 12 | products of the fields on 1 rank 1 that nothing balances 1
+== late.17.Xe.6.9.60
+late.17.Xe.6.9.60.pkl 72 on 16 never to 40 fields never proved True
+72 16 on | orders [] | breaks None second None never proved True | F equations to 6 fields 3 with one product 3 | pairs {'X': '1112366', 'Q': '-', '8': '-', 'W': '-', 'e': '13', 'd': '112-----', 'L': '226--'} | X [1.5, 1.5, 1.5, 1.0, 1.0, 1.0, 1.0, 1.0]
+72 to 10 fields | on 16 free combinations 4 | equations of fields on 0 off 3 with one product 0 | products of the fields on 0 rank 0 that nothing balances 0
+== late.17.XdeLQ8W.6.4.100
+late.17.XdeLQ8W.6.4.100.pkl 72 on 22 | lengths in the balance [5, 5, 20] c [1.0, 3.0, -1.0] sum 3.0 | W with strengths one 1 (edge units) | left out of it (must vanish) [7, 11, 11, 14, 14, 17, 17] | second 24 proved True
+72 22 on | orders [5, 5, 7, 11, 11, 14, 14, 17, 17, 20] | breaks 20 second 24 weight 4 proved True | F equations to 6 fields 10 with one product 8 | pairs {'X': '1112356', 'Q': '1', '8': '2', 'W': '2', 'e': '12', 'd': '11224556', 'L': '22356'} | X [1.2, 0.8, 0.8, 0.6, 0.6, 0.6, 0.6, 0.4]
+72 to 10 fields | on 22 free combinations 10 | equations of fields on 12 off 12 with one product 4 | products of the fields on 4 rank 3 that nothing balances 0
+== late.17.XdeLQ8W.6.6.100
+late.17.XdeLQ8W.6.6.100.pkl 72 on 24 | lengths in the balance [7, 8, 9, 9, 10, 11, 11, 11, 13, 18] c [-6.0, -2.0, -2.0, -2.0, 2.0, 2.0, 2.0, 2.0, 2.0, -1.0] sum -3.0 | W with strengths one 0.21 (edge units) | left out of it (must vanish) [7, 11, 12] | second 19 proved True
+72 24 on | orders [7, 7, 8, 9, 9, 10, 11, 11, 11, 11, 12, 13, 18] | breaks 18 second 19 weight -2 proved True | F equations to 6 fields 8 with one product 0 | pairs {'X': '1112266', 'Q': '5', '8': '2', 'W': '2', 'e': '13', 'd': '11145566', 'L': '22335'} | X [1.0, 1.0, 0.5, 0.5, 0.5, 0.5, 0.5, 0.5]
+72 to 10 fields | on 24 free combinations 12 | equations of fields on 21 off 16 with one product 8 | products of the fields on 7 rank 6 that nothing balances 3
+== inside 9 3
+parity 72 products to 9 fields 448 | with longer ones made of their own fields, by gap {3: 11} | balances 0 [] 0 s
+parity 3 products to 9 fields 658 | with longer ones made of their own fields, by gap {3: 15, 2: 47, 1: 15} | balances 0 [] 0 s
+parity 78 products to 9 fields 658 | with longer ones made of their own fields, by gap {3: 15, 2: 47, 1: 15} | balances 0 [] 0 s
+parity 12 products to 9 fields 134 | with longer ones made of their own fields, by gap {2: 24} | balances 0 [] 1 s
+parity 92 products to 9 fields 134 | with longer ones made of their own fields, by gap {2: 24} | balances 0 [] 1 s
+parity 76 products to 9 fields 2841 | with longer ones made of their own fields, by gap {3: 86, 1: 14} | balances 0 [] 3 s
+parity 79 products to 9 fields 3243 | with longer ones made of their own fields, by gap {3: 116, 2: 56, 1: 138} | balances 0 [] 5 s
+parity 2 products to 9 fields 4052 | with longer ones made of their own fields, by gap {3: 159, 2: 69, 1: 195} | balances 0 [] 10 s
+parity 77 products to 9 fields 4052 | with longer ones made of their own fields, by gap {3: 159, 2: 69, 1: 195} | balances 0 [] 14 s

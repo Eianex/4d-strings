@@ -896,3 +896,13 @@
 ~traskc|trasgrupo|usa esas ventanas
 ~trasnfamilia|m65|una familia aparte
 ~trasunacopia|trascoste|falta contar
+~m1su3|traskc|dos copias × tamaño 3
+~m1su3|trasvarios|la constante, sin encontrar
+~trastecho|x0D0A9B|sin sitio para el freno
+~trastecho|x7FC835|sin sitio para el freno
+~trastecho|x8F71D8|sin sitio para el freno
+~trastecho|trasveintiuno|usa la misma cuenta de cargas
+~traslinea|trasunacopia|la línea que se propuso no deja tres
+~trasnueve31|trasregla|dos planos iguales, dos tops
+~m73|m71|dos tops frente a una fuerza de más
+~trasbrana27|trasnfamilia|cada familia con lo suyo, y otro precio

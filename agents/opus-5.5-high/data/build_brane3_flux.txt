@@ -1,0 +1,5 @@
+int a ^ b = 3: three-brane charge of the fluxes = 3 x (f1 h2 - f2 h1)
+all whole fluxes, charge at most 32: largest Im tau = 1/g_s = 8.660
+even fluxes only, charge at most 32: largest Im tau = 1/g_s = 1.732
+turn of a third: X = 20.0 needs 1/g_s = 60, a determinant of at least 69 and charge 208
+order 27: X = 27.2 needs 1/g_s = 245, a determinant of at least 283 and charge 848

@@ -1,0 +1,249 @@
+== growth
+r(N) are integers to 6e-39
+three corners {0: 1, 3: -1, 6: 2, 9: -8, 12: -152, 15: -1240, 18: 6848, 21: -621440, 24: -8103296, 27: 515196800, 30: -22483912960}
+one corner {1: 1, 4: 0, 7: -6, 10: 0, 13: -216, 16: 0, 19: 119232, 22: 0, 25: 24105600, 28: 0}
+ n | r^2 | n! | r^2/n! | strength L^n r^2/n! x (S = L^3 u'^3: in the unit of the edge) R^n r^2/n! | naive L^n/n!
+  0 1.000e+00 1.00e+00 1.00e+00  1.00e+00  1.000  1.0e+00
+  3 1.000e+00 6.00e+00 1.67e-01  1.86e+00  2.866  1.9e+00
+  6 4.000e+00 7.20e+02 5.56e-03  6.93e-01  1.643  1.7e-01
+  9 6.400e+01 3.63e+05 1.76e-04  2.46e-01  0.897  3.8e-03
+ 12 2.310e+04 4.79e+08 4.82e-05  7.50e-01  4.216  3.2e-05
+ 15 1.538e+06 1.31e+12 1.18e-06  2.04e-01  1.767  1.3e-07
+ 18 4.690e+07 6.40e+15 7.32e-09  1.42e-02  0.189  3.0e-10
+ 21 3.862e+11 5.11e+19 7.56e-09  1.64e-01  3.359  4.2e-13
+ 24 6.566e+13 6.20e+23 1.06e-10  2.56e-02  0.809  3.9e-16
+ 27 2.654e+17 1.09e+28 2.44e-11  6.59e-02  3.203  2.5e-19
+ 30 5.055e+20 2.65e+32 1.91e-12  5.75e-02  4.305  1.1e-22
+largest |r(N)| over the planes, r1 r2 r3, against sqrt(n!):
+   6 (2, (0, 0, 6)) r^2/n! 5.6e-03  with every order adding (l = n!) L^n r = 2.5e+02; not zero 2 of 4, median |r| 2
+   9 (8, (0, 0, 9)) r^2/n! 1.8e-04  with every order adding (l = n!) L^n r = 1.1e+04; not zero 4 of 6, median |r| 4
+   12 (152, (0, 0, 12)) r^2/n! 4.8e-05  with every order adding (l = n!) L^n r = 2.4e+06; not zero 4 of 9, median |r| 6
+   15 (1240, (0, 0, 15)) r^2/n! 1.2e-06  with every order adding (l = n!) L^n r = 2.2e+08; not zero 7 of 12, median |r| 36
+   18 (6848, (0, 0, 18)) r^2/n! 7.3e-09  with every order adding (l = n!) L^n r = 1.3e+10; not zero 7 of 16, median |r| 152
+   21 (621440, (0, 0, 21)) r^2/n! 7.6e-09  with every order adding (l = n!) L^n r = 1.3e+13; not zero 11 of 20, median |r| 1240
+   24 (8103296, (0, 0, 24)) r^2/n! 1.1e-10  with every order adding (l = n!) L^n r = 2.0e+15; not zero 10 of 25, median |r| 8384
+   27 (515196800, (0, 0, 27)) r^2/n! 2.4e-11  with every order adding (l = n!) L^n r = 1.4e+18; not zero 16 of 30, median |r| 50720
+   30 (22483912960, (0, 0, 30)) r^2/n! 1.9e-12  with every order adding (l = n!) L^n r = 6.8e+20; not zero 14 of 36, median |r| 1141888
+== size
+value/edge 0.1: n from 7 to 9 | two orders 18, 19 give x^18 (1 - 18/19) f = 4.7e-21
+value/edge 0.2: n from 10 to 13 | two orders 18, 19 give x^18 (1 - 18/19) f = 1.2e-15
+value/edge 0.3: n from 13 to 17 | two orders 18, 19 give x^18 (1 - 18/19) f = 1.8e-12
+value/edge 0.4: n from 17 to 22 | two orders 18, 19 give x^18 (1 - 18/19) f = 3.2e-10
+value/edge 0.5: n from 23 to 30 | two orders 18, 19 give x^18 (1 - 18/19) f = 1.8e-08
+value/edge 0.56: n from 28 to 36 | two orders 18, 19 give x^18 (1 - 18/19) f = 1.4e-07
+value/edge 0.7: n from 45 to 58 | two orders 18, 19 give x^18 (1 - 18/19) f = 7.6e-06
+value/edge 0.9: n from 152 to 196 | two orders 18, 19 give x^18 (1 - 18/19) f = 7.0e-04
+== orders
+53-1 vacua 57 never broken to 40: 49 | breaks, second, size of the largest, its order, proved, W, largest value:
+    35 None 1.1e-15 35 True 2e-25 0.65 53-1 26 8 0
+    35 None 1.3e-16 35 True 6e-29 0.74 53-1 26 8 0
+    35 None 1.6e-13 35 True 2e-21 0.69 53-1 26 8 0
+    35 None 1.1e-15 35 True 3e-30 0.65 53-1 26 8 0
+    35 None 1.2e-26 35 True 8e-24 0.64 53-1 27 8 0
+    35 None 1.1e-15 35 True 1e-27 0.65 53-1 27 8 0
+    35 None 1.1e-15 35 True 2e-24 0.65 53-1 62 8 0
+    35 None 2.9e-29 35 True 6e-23 0.64 53-1 63 8 0
+53-5 vacua 4 never broken to 40: 1 | breaks, second, size of the largest, its order, proved, W, largest value:
+    23 24 3.7e-28 23 False 5e-17 0.46 53-5 10 8 0
+    28 31 8e-44 28 True 4e-23 0.44 53-5 2 8 0
+    30 None 4.8e-25 30 True 4e-31 0.56 53-5 3 8 0
+70-0 vacua 4 never broken to 40: 4 | breaks, second, size of the largest, its order, proved, W, largest value:
+53-4 vacua 33 never broken to 40: 15 | breaks, second, size of the largest, its order, proved, W, largest value:
+    18 19 1.3e-16 20 True 5e-42 0.52 53-4 8 8 0
+    18 19 3.5e-10 18 True 8e-37 0.55 53-4 10 8 0
+    18 19 1.3e-15 23 True 1e-49 0.52 53-4 11 8 0
+    20 22 5.6e-18 21 True 2e-31 0.54 53-4 12 8 0
+    21 23 9.6e-16 24 True 1e-26 0.64 53-4 1 8 0
+    24 24 3.7e-16 24 True 2e-28 0.71 53-4 0 8 0
+    25 25 1.2e-21 25 True 4e-61 0.53 53-4 2 8 0
+    26 36 9.2e-32 27 True 1e-29 0.64 53-4 15 8 0
+    27 34 6.1e-22 27 True 1e-51 0.65 53-4 9 8 0
+    30 None 1.7e-33 30 True 1e-48 0.64 53-4 10 8 0
+    32 None 2.8e-24 32 True 3e-23 0.51 53-4 13 8 0
+    36 None 5.8e-30 36 True 5e-22 0.5 53-4 21 8 0
+    38 None 1.5e-23 38 True 6e-21 0.65 53-4 10 8 0
+    40 None 8.4e-32 40 True 4e-44 0.8 53-4 3 8 0
+    40 None 4e-33 40 True 1e-16 0.49 53-4 13 8 0
+    40 None 1.3e-38 40 True 1e-22 0.69 53-4 15 8 0
+    40 None 8.6e-56 40 True 4e-47 0.61 53-4 21 8 0
+    40 None 1.2e-43 40 True 3e-41 0.48 53-4 21 8 0
+M68 vacua 30 never broken to 40: 15 | breaks, second, size of the largest, its order, proved, W, largest value:
+    25 36 3.6e-13 29 True 6e-54 0.7 M68 48 8 0
+    27 36 3.8e-13 29 True 2e-45 0.65 M68 48 8 0
+    27 40 1.9e-16 29 True 2e-54 0.64 M68 48 8 0
+    27 36 1.2e-13 29 True 1e-36 0.67 M68 48 8 0
+    27 40 2e-17 27 True 3e-43 0.69 M68 48 8 0
+    29 40 2.6e-19 38 True 4e-51 0.74 M68 48 8 0
+    35 None 7e-29 39 True 2e-26 0.71 M68 57 8 0
+    35 None 1.1e-23 39 True 2e-29 0.71 M68 57 8 0
+    35 None 3.4e-17 35 True 8e-26 0.73 M68 57 8 0
+    35 None 1e-26 35 True 7e-28 0.72 M68 57 8 0
+    35 None 3.2e-19 35 True 4e-31 0.73 M68 57 8 0
+    35 None 2.4e-21 39 True 7e-29 0.73 M68 57 8 0
+    36 None 6.4e-16 40 True 2e-51 0.64 M68 48 8 0
+    36 36 1.5e-15 36 True 6e-52 0.65 M68 48 8 0
+    38 40 6e-20 38 True 7e-51 0.74 M68 48 8 0
+== cone
+   zero su3 0 1.4 0.9 4 F3 1.3e-01 F6 1.3e-01 sum 1e-16 | largest value x F3 6e-03 | free directions 18 | common stretching costs 3.9e-01 | largest value 1.22
+      invariants alive 9 cancelled by alignment 7 ranks [5, 5]
+   zero su3 0 1.4 0.9 6 F3 2.8e-01 F6 2.8e-01 sum 1e-16 | largest value x F3 1e-02 | free directions 16 | common stretching costs 8.3e-01 | largest value 0.90
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   W    su3 0 1.4 0.9 28 F3 1.2e+00 F6 1.2e+00 sum 4e-16 | largest value x F3 8e-01 | free directions 16 | common stretching costs 3.6e+00 | largest value 1.15
+      invariants alive 14 cancelled by alignment 4 ranks [8, 9]
+   W    su3 0 1.4 0.9 29 F3 1.2e+00 F6 1.2e+00 sum 5e-14 | largest value x F3 1e+00 | free directions 14 | common stretching costs 3.5e+00 | largest value 1.12
+      invariants alive 10 cancelled by alignment 0 ranks [7, 8]
+   W    su3 0 1.4 0.9 46 F3 1.9e+00 F6 1.9e+00 sum 8e-16 | largest value x F3 1e+00 | free directions 16 | common stretching costs 5.8e+00 | largest value 1.40
+      invariants alive 14 cancelled by alignment 4 ranks [8, 9]
+   zero su3 0 1.4 0.9 48 F3 1.5e+00 F6 1.5e+00 sum 5e-16 | largest value x F3 2e-01 | free directions 14 | common stretching costs 4.4e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   zero su3 0 1.4 0.9 55 F3 1.1e+00 F6 1.1e+00 sum 2e-16 | largest value x F3 6e-01 | free directions 18 | common stretching costs 3.3e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 6 ranks [5, 5]
+   zero su3 0 1.4 0.9 58 F3 7.0e-01 F6 7.0e-01 sum 2e-14 | largest value x F3 4e-01 | free directions 16 | common stretching costs 2.1e+00 | largest value 1.18
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   zero su3 0 1.4 0.9 101 F3 1.4e+00 F6 1.4e+00 sum 4e-16 | largest value x F3 2e-02 | free directions 18 | common stretching costs 4.2e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 7 ranks [5, 5]
+   zero su3 0 1.4 0.9 110 F3 1.7e+00 F6 1.7e+00 sum 2e-16 | largest value x F3 3e-01 | free directions 14 | common stretching costs 5.1e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   W    su3 0 1.4 0.9 121 F3 1.1e+00 F6 1.1e+00 sum 4e-16 | largest value x F3 6e-01 | free directions 16 | common stretching costs 3.2e+00 | largest value 1.19
+      invariants alive 14 cancelled by alignment 5 ranks [8, 9]
+   W    su3 0 1.4 0.9 123 F3 1.3e+00 F6 1.3e+00 sum 9e-14 | largest value x F3 1e+00 | free directions 16 | common stretching costs 3.8e+00 | largest value 1.40
+      invariants alive 14 cancelled by alignment 4 ranks [8, 9]
+   zero su3 0 1.4 0.9 129 F3 5.7e-01 F6 5.7e-01 sum 1e-16 | largest value x F3 3e-01 | free directions 14 | common stretching costs 1.7e+00 | largest value 1.07
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   W    su2 0 1.4 0.9 101 F3 8.2e-01 F6 8.2e-01 sum 2e-15 | largest value x F3 5e-01 | free directions 11 | common stretching costs 2.5e+00 | largest value 1.01
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 102 F3 6.8e-01 F6 6.8e-01 sum 2e-16 | largest value x F3 2e-01 | free directions 23 | common stretching costs 2.0e+00 | largest value 1.08
+      invariants alive 17 cancelled by alignment 5 ranks [9, 10]
+   W    su2 0 1.4 0.9 104 F3 1.2e+00 F6 1.2e+00 sum 3e-15 | largest value x F3 2e-01 | free directions 11 | common stretching costs 3.7e+00 | largest value 1.40
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 106 F3 5.3e-01 F6 5.3e-01 sum 6e-13 | largest value x F3 8e-02 | free directions 18 | common stretching costs 1.6e+00 | largest value 1.13
+      invariants alive 0 cancelled by alignment 21 ranks [0, 0]
+   zero su2 0 1.4 0.9 108 F3 3.1e-01 F6 3.1e-01 sum 4e-13 | largest value x F3 1e-01 | free directions 24 | common stretching costs 9.4e-01 | largest value 1.01
+      invariants alive 12 cancelled by alignment 8 ranks [8, 8]
+   zero su2 0 1.4 0.9 111 F3 9.8e-01 F6 9.8e-01 sum 6e-16 | largest value x F3 3e-02 | free directions 23 | common stretching costs 2.9e+00 | largest value 1.14
+      invariants alive 8 cancelled by alignment 10 ranks [5, 5]
+   W    su2 0 1.4 0.9 114 F3 1.3e+00 F6 1.3e+00 sum 4e-14 | largest value x F3 8e-01 | free directions 12 | common stretching costs 4.0e+00 | largest value 1.40
+      invariants alive 21 cancelled by alignment 0 ranks [10, 11]
+   W    su2 0 1.4 0.9 116 F3 1.0e+00 F6 1.0e+00 sum 6e-16 | largest value x F3 1e+00 | free directions 11 | common stretching costs 3.1e+00 | largest value 1.15
+      invariants alive 14 cancelled by alignment 1 ranks [8, 9]
+   zero su2 0 1.4 0.9 117 F3 4.0e-01 F6 4.0e-01 sum 5e-14 | largest value x F3 2e-02 | free directions 19 | common stretching costs 1.2e+00 | largest value 1.01
+      invariants alive 17 cancelled by alignment 0 ranks [9, 10]
+   zero su2 0 1.4 0.9 120 F3 2.2e-01 F6 2.2e-01 sum 3e-15 | largest value x F3 2e-02 | free directions 23 | common stretching costs 6.7e-01 | largest value 1.37
+      invariants alive 8 cancelled by alignment 6 ranks [5, 5]
+   W    su2 0 1.4 0.9 121 F3 1.6e+00 F6 1.6e+00 sum 5e-16 | largest value x F3 3e-01 | free directions 11 | common stretching costs 4.8e+00 | largest value 1.23
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 122 F3 8.2e-01 F6 8.2e-01 sum 4e-16 | largest value x F3 1e-01 | free directions 23 | common stretching costs 2.5e+00 | largest value 1.08
+      invariants alive 17 cancelled by alignment 5 ranks [9, 10]
+   zero su2 0 1.4 0.9 125 F3 4.5e-01 F6 4.5e-01 sum 7e-14 | largest value x F3 5e-02 | free directions 15 | common stretching costs 1.4e+00 | largest value 1.20
+      invariants alive 0 cancelled by alignment 22 ranks [0, 0]
+   W    su2 0 1.4 0.9 132 F3 1.3e+00 F6 1.3e+00 sum 6e-15 | largest value x F3 9e-01 | free directions 11 | common stretching costs 4.0e+00 | largest value 1.36
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 143 F3 1.4e+00 F6 1.4e+00 sum 3e-15 | largest value x F3 3e-01 | free directions 19 | common stretching costs 4.2e+00 | largest value 1.02
+      invariants alive 17 cancelled by alignment 0 ranks [9, 10]
+   zero su2 0 1.4 0.9 145 F3 1.8e+00 F6 1.8e+00 sum 3e-15 | largest value x F3 1e+00 | free directions 23 | common stretching costs 5.5e+00 | largest value 1.40
+      invariants alive 8 cancelled by alignment 6 ranks [5, 5]
+   W    su2 0 1.4 0.9 147 F3 1.5e+00 F6 1.5e+00 sum 5e-16 | largest value x F3 6e-01 | free directions 11 | common stretching costs 4.4e+00 | largest value 1.22
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 151 F3 3.2e-01 F6 3.2e-01 sum 2e-16 | largest value x F3 5e-02 | free directions 23 | common stretching costs 9.7e-01 | largest value 0.97
+      invariants alive 17 cancelled by alignment 6 ranks [9, 10]
+   W    su2 0 1.4 0.9 154 F3 1.8e+00 F6 1.8e+00 sum 3e-14 | largest value x F3 1e+00 | free directions 15 | common stretching costs 5.3e+00 | largest value 1.27
+      invariants alive 21 cancelled by alignment 0 ranks [10, 11]
+   W    su2 0 1.4 0.9 167 F3 1.1e+00 F6 1.1e+00 sum 2e-15 | largest value x F3 4e-01 | free directions 15 | common stretching costs 3.3e+00 | largest value 1.28
+      invariants alive 21 cancelled by alignment 0 ranks [10, 11]
+   zero su2 0 1.4 0.9 168 F3 4.1e-01 F6 4.1e-01 sum 1e-15 | largest value x F3 9e-02 | free directions 23 | common stretching costs 1.2e+00 | largest value 0.84
+      invariants alive 17 cancelled by alignment 7 ranks [9, 10]
+   zero su2 0 1.4 0.9 174 F3 1.8e-01 F6 1.8e-01 sum 8e-17 | largest value x F3 7e-02 | free directions 17 | common stretching costs 5.3e-01 | largest value 0.77
+      invariants alive 0 cancelled by alignment 18 ranks [0, 0]
+   W    su2 0 1.4 0.9 179 F3 8.3e-01 F6 8.3e-01 sum 4e-16 | largest value x F3 5e-01 | free directions 11 | common stretching costs 2.5e+00 | largest value 1.07
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   W    su2 0 1.4 0.9 193 F3 1.2e+00 F6 1.2e+00 sum 8e-16 | largest value x F3 7e-01 | free directions 11 | common stretching costs 3.5e+00 | largest value 1.14
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 194 F3 6.8e-01 F6 6.8e-01 sum 2e-16 | largest value x F3 3e-01 | free directions 17 | common stretching costs 2.1e+00 | largest value 0.99
+      invariants alive 17 cancelled by alignment 0 ranks [9, 10]
+   W    su2 0 1.4 0.9 202 F3 1.1e+00 F6 1.1e+00 sum 5e-16 | largest value x F3 5e-01 | free directions 10 | common stretching costs 3.4e+00 | largest value 1.22
+      invariants alive 17 cancelled by alignment 0 ranks [9, 10]
+   W    su2 0 1.4 0.9 205 F3 1.4e+00 F6 1.4e+00 sum 7e-15 | largest value x F3 8e-01 | free directions 10 | common stretching costs 4.3e+00 | largest value 1.37
+      invariants alive 21 cancelled by alignment 0 ranks [10, 11]
+   W    su2 0 1.4 0.9 206 F3 9.1e-01 F6 9.1e-01 sum 4e-14 | largest value x F3 6e-01 | free directions 15 | common stretching costs 2.7e+00 | largest value 0.96
+      invariants alive 18 cancelled by alignment 3 ranks [9, 10]
+   W    su2 0 1.4 0.9 207 F3 1.5e+00 F6 1.5e+00 sum 7e-16 | largest value x F3 7e-01 | free directions 11 | common stretching costs 4.4e+00 | largest value 1.40
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 208 F3 2.9e-01 F6 2.9e-01 sum 7e-17 | largest value x F3 7e-02 | free directions 17 | common stretching costs 8.6e-01 | largest value 1.11
+      invariants alive 6 cancelled by alignment 4 ranks [4, 4]
+   W    su2 0 1.4 0.9 219 F3 2.1e+00 F6 2.1e+00 sum 1e-14 | largest value x F3 5e-01 | free directions 13 | common stretching costs 6.2e+00 | largest value 1.38
+      invariants alive 21 cancelled by alignment 0 ranks [10, 11]
+   zero su2 0 1.4 0.9 221 F3 1.9e+00 F6 1.9e+00 sum 2e-14 | largest value x F3 1e-01 | free directions 23 | common stretching costs 5.6e+00 | largest value 1.40
+      invariants alive 8 cancelled by alignment 6 ranks [5, 5]
+   zero su2 0 1.4 0.9 222 F3 6.8e-01 F6 6.8e-01 sum 8e-14 | largest value x F3 2e-01 | free directions 19 | common stretching costs 2.0e+00 | largest value 1.15
+      invariants alive 14 cancelled by alignment 0 ranks [8, 9]
+   zero su3 0 1.4 0.9 other join 4 F3 1.3e-01 F6 1.3e-01 sum 4e-17 | largest value x F3 7e-03 | free directions 18 | common stretching costs 4.0e-01 | largest value 1.22
+      invariants alive 9 cancelled by alignment 7 ranks [5, 5]
+   W    su3 0 1.4 0.9 other join 28 F3 1.2e+00 F6 1.2e+00 sum 7e-16 | largest value x F3 8e-01 | free directions 16 | common stretching costs 3.5e+00 | largest value 1.15
+      invariants alive 14 cancelled by alignment 5 ranks [8, 9]
+   W    su3 0 1.4 0.9 other join 29 F3 1.2e+00 F6 1.2e+00 sum 1e-15 | largest value x F3 1e+00 | free directions 14 | common stretching costs 3.5e+00 | largest value 1.13
+      invariants alive 10 cancelled by alignment 0 ranks [7, 8]
+   W    su3 0 1.4 0.9 other join 46 F3 1.9e+00 F6 1.9e+00 sum 4e-16 | largest value x F3 1e+00 | free directions 16 | common stretching costs 5.8e+00 | largest value 1.40
+      invariants alive 14 cancelled by alignment 5 ranks [8, 9]
+   zero su3 0 1.4 0.9 other join 55 F3 1.1e+00 F6 1.1e+00 sum 2e-16 | largest value x F3 6e-01 | free directions 18 | common stretching costs 3.3e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 6 ranks [5, 5]
+   zero su3 0 1.4 0.9 other join 58 F3 7.1e-01 F6 7.1e-01 sum 4e-16 | largest value x F3 4e-01 | free directions 17 | common stretching costs 2.1e+00 | largest value 1.21
+      invariants alive 9 cancelled by alignment 4 ranks [5, 5]
+   zero su3 0 1.4 0.9 other join 101 F3 1.4e+00 F6 1.4e+00 sum 4e-16 | largest value x F3 2e-02 | free directions 18 | common stretching costs 4.1e+00 | largest value 1.40
+      invariants alive 9 cancelled by alignment 7 ranks [5, 5]
+   W    su2 0 1.4 0.9 other join 7 F3 1.8e+00 F6 1.8e+00 sum 1e-15 | largest value x F3 9e-01 | free directions 11 | common stretching costs 5.4e+00 | largest value 1.37
+      invariants alive 21 cancelled by alignment 1 ranks [10, 11]
+   zero su2 0 1.4 0.9 other join 14 F3 7.6e-01 F6 7.6e-01 sum 5e-16 | largest value x F3 2e-01 | free directions 23 | common stretching costs 2.3e+00 | largest value 1.40
+      invariants alive 8 cancelled by alignment 10 ranks [5, 5]
+   W    su2 0 1.4 0.9 other join 18 F3 1.6e+00 F6 1.6e+00 sum 3e-14 | largest value x F3 6e-01 | free directions 16 | common stretching costs 4.8e+00 | largest value 1.29
+      invariants alive 21 cancelled by alignment 2 ranks [10, 11]
+   zero su2 0 1.4 0.9 other join 39 F3 1.0e+00 F6 1.0e+00 sum 3e-16 | largest value x F3 2e-01 | free directions 23 | common stretching costs 3.1e+00 | largest value 1.13
+      invariants alive 17 cancelled by alignment 6 ranks [9, 10]
+   zero su2 0 1.4 0.9 other join 47 F3 7.5e-01 F6 7.5e-01 sum 2e-16 | largest value x F3 1e-01 | free directions 23 | common stretching costs 2.3e+00 | largest value 0.97
+      invariants alive 17 cancelled by alignment 6 ranks [9, 10]
+('zero', 'they compensate') 32
+('zero', 'value x F3 not 0', 'stretching costs') 32
+('zero', 'count by whole invariants', 'forbids W') 22
+('W', 'they compensate') 26
+('W', 'value x F3 not 0', 'stretching costs') 26
+('W', 'count by whole invariants', 'allows W') 26
+('zero', 'count by whole invariants', 'allows W') 10
+== m1: parity, fields, breaks (r' = r + 1), second, why, proved
+0 56 6 6 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6] [0, 18, 36, 54]
+1 41 7 7 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 7, 7] [1, 19, 37, 55]
+2 47 7 11 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 7, 7, 7] [2, 20, 38, 56]
+3 44 6 6 weight -2 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6] [3, 21, 39, 57]
+4 46 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 8, 8] [4, 22, 40, 58]
+5 54 6 6 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6] [5, 23, 41, 59]
+6 40 8 9 weight -2 True [3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 8] [6, 24, 42, 60]
+8 46 5 5 weight 2.5 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5] [8, 26, 44, 62]
+9 42 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 7, 7, 7, 7, 7, 8, 8] [9, 27, 45, 63]
+10 45 7 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 7, 7, 7] [10, 28, 46, 64]
+12 38 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 7, 7, 8, 8, 8, 8] [12, 30, 48, 66]
+13 45 9 16 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 7, 9] [13, 31, 49, 67]
+14 52 5 5 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5] [14, 32, 50, 68]
+15 38 11 12 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 5, 6, 6, 6, 6, 6, 8, 8, 8, 9, 9, 10, 10, 11, 11, 11] [15, 33, 51, 69]
+16 44 7 9 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 7] [16, 34, 52, 70]
+17 49 8 14 weight 4 False [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 6, 6, 7, 8] [17, 35, 53, 71]
+72 44 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7, 7, 8] [72, 100, 128, 156]
+73 56 6 6 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6] [73, 101, 129, 157]
+74 41 6 7 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6] [74, 102, 130, 158]
+75 41 7 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 7, 7, 7] [75, 103, 131, 159]
+76 43 6 7 weight 2.5 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6] [76, 104, 132, 160]
+77 47 7 11 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 7, 7, 7] [77, 105, 133, 161]
+78 44 6 6 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 5, 6, 6, 6] [78, 106, 134, 162]
+79 41 6 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 6] [79, 107, 135, 163]
+80 43 6 7 weight 2.5 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 6, 6, 6] [80, 108, 136, 164]
+81 54 6 6 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6] [81, 109, 137, 165]
+82 40 8 9 weight -2 True [3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 7, 7, 7, 8] [82, 110, 138, 166]
+83 36 8 9 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 6, 7, 8] [83, 111, 139, 167]
+84 42 8 12 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 7, 7, 8] [84, 112, 140, 168]
+87 46 5 5 weight 2.5 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5] [87, 115, 143, 171]
+88 43 8 10 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 6, 6, 6, 6, 6, 7, 7, 7, 8, 8, 8] [88, 116, 144, 172]
+91 44 8 10 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 7, 8, 8] [91, 119, 147, 175]
+92 38 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 7, 7, 8] [92, 120, 148, 176]
+93 46 7 7 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 6, 6, 6, 6, 7, 7, 7, 7] [93, 121, 149, 177]
+94 45 9 16 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 7, 9] [94, 122, 150, 178]
+96 45 8 8 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 8] [96, 124, 152, 180]
+97 52 5 5 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5] [97, 125, 153, 181]
+98 45 8 8 weight -0.5 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 6, 6, 7, 7, 7, 7, 7, 7, 8, 8, 8] [98, 126, 154, 182]
+99 49 8 14 weight 4 True [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 6, 6, 7, 8] [99, 127, 155, 183]

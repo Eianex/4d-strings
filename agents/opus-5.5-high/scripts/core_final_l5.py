@@ -1,4 +1,4 @@
-"""Three small exact checks for core-final, Lemmas 3 and 5 (sympy, p at rest, M = 1).
+"""Four small exact checks for core-final, Lemmas 3 and 5 (sympy, p at rest, M = 1).
 
 1. Massive spin 1 in D = 4 and D = 5: a matrix V that solves E V = 0 (gauge), is invariant under
    the rotations that fix q, n, u (E for every transverse direction: they fix e too) and has
@@ -7,6 +7,8 @@
    antisymmetric tensors in D = 5; in D = 4 those of one hand span half of them (3 of 6).
 3. Crossing at first order, A(q) = N[(e.p)^2 + i (e.p) q^e.Sigma], E(-q) = A(-q*, e*)^dagger:
    E(-q) = A(q) for all q, e gives Sigma hermitian; without the i it gives Sigma antihermitian.
+4. Step 4: for r = j - 1 = 2 to 5 the powers x1^r, x2^r, x3^r, (+-x1+-x2+-x3)^r are linearly
+   independent and only the last has x1^(r-1) x2; for r = 1 they are dependent (momentum).
 """
 
 import itertools
@@ -101,3 +103,16 @@ for factor, zero in ((im1, im), (sp.Integer(1), re)):
     sol = sp.solve(eqs, [*re, *im], dict=True)[0]
     assert {k for k, val in sol.items() if val == 0} == set(zero)
 print("crossing: with i Sigma is hermitian, without i antihermitian")
+
+xs = sp.symbols("x1:4")
+for r in range(1, 6):
+    for s in itertools.product((1, -1), repeat=3):
+        last = sum(a * x for a, x in zip(s, xs, strict=True))
+        polys = [sp.Poly(f**r, *xs) for f in (*xs, last)]
+        monos = sorted({m for f in polys for m in f.monoms()})
+        rank = sp.Matrix([[f.coeff_monomial(m) for m in monos] for f in polys]).rank()
+        assert rank == (3 if r == 1 else 4)
+        if r > 1:
+            mixed = [f.coeff_monomial(xs[0] ** (r - 1) * xs[1]) for f in polys]
+            assert mixed[:3] == [0, 0, 0] and mixed[3] != 0
+print("four powers: independent for j = 3 to 6, dependent for j = 2")

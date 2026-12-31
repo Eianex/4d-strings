@@ -10990,3 +10990,39 @@ def test_r14900_r15128_integration_93():
     assert Fr(3, 4 * (2 + 2)) == Fr(3, 16) > Fr(1, 2) - Fr(6, 16)  # doublet of SU(2), level 2
     eight = text("core_d8join")
     assert "levels that fit: []" in eight and "alpha = 0, and 1/12 stays unpaid" in eight
+
+
+def test_r15080_r15166_integration_93():
+    """Integration 93: core-partner and core-review17, counts by hand."""
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    partner = (data / "core_partner.txt").read_text()
+    review = (data / "core_review17.txt").read_text()
+
+    # own spin level s^2 / (2a) at least, against 2 - 2a allowed; second entry: level it has
+    sides = {24: (1, 0), 12: (Fr(1, 2), 1), 18: (Fr(3, 4), Fr(3, 2)), 6: (Fr(1, 4), Fr(5, 2))}
+    assert [c for c, (a, k) in sides.items() if 2 * a + k <= 2] == [24, 12]
+    assert all(c == 24 * a for c, (a, _) in sides.items())
+    assert "18 (with 6): has 3/2, allowed 1/2: FALLS" in partner
+    assert "6 (with 6), core-loop12: has 5/2, allowed 3/2: FALLS" in partner
+    # spin of a half at most 2 sqrt(a (1 - a)): 1 only at cost 1/2
+    assert [Fr(n, 24) for n in range(1, 24) if 4 * Fr(n, 24) * (1 - Fr(n, 24)) == 1] == [Fr(1, 2)]
+
+    # level of the graviton's partner m = 4 - 4A even; exchange of two joinings
+    assert [m for m in range(4) if m % 2 == 0 and 1 - Fr(m, 4) > 0] == [0, 2]
+    for a_l, a_r, gap in ((Fr(3, 4), Fr(1, 4), 2), (Fr(5, 8), Fr(3, 8), 1)):
+        assert (a_l + 3 * (1 + a_l)) - (a_r + 3 * (1 + a_r)) == gap  # joining 1 + a per side
+    assert "18 + 6: 2, even: True" in partner and "15 + 9: 1, even: False" in partner
+
+    # the loop with E7: 224 bosons and 224 fermions, both signs of helicity
+    assert 2 * (1 + 28) + 166 == 2 * (2 + 110) == 224
+    assert "massless bosons: helicity: number {'2': 1, '1': 28, '0': 166}" in partner
+    assert "massless fermions: helicity: number {'3/2': 2, '1/2': 110}" in partner
+
+    # content at least dim / 2 at level h, and the room 12 - 3 (D - 2) / 2
+    for dim, dual in ((3, 2), (8, 3), (10, 3), (14, 4)):
+        assert Fr(dual * dim, dual + dual) == Fr(dim, 2)
+    assert [12 - Fr(3, 2) * (d - 2) for d in (8, 6, 4)] == [3, 6, 9]
+    assert "D = 8: room 3, carriers at most 6, simple forces ['A1']" in review
+    assert 3 * Fr(1, 16) > Fr(1, 2) - Fr(6, 16) == Fr(1, 8)

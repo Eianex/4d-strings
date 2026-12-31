@@ -34,8 +34,8 @@
    the third row is singular on the 4 pairs, but on pairs of one world it is 1: invertible there
    spin 3 or more: the tensors PP, Pk', k'k', Pk, kk and the metric are independent in D = 4, 6, 8, 10: its pull is zero
 7. PULLS AT ORDER ZERO, D = 6, exact ranks over a finite field
-   one column of two: 15 polarisations, 15 killed by q in the second row: 0 left
-   shape (2, 1): 64 polarisations, 64 killed by q in the second row: 0 left
-   shape (2, 2): 84 polarisations, 84 killed by q in the second row: 0 left
-   CONTROL, symmetric of two (graviton): 20 polarisations, 19 killed: 1 left, the pull (e.p)^2
+   one column of two: 15 covariant tensors of SO(6), 15 reached with q in the second row: 0 left
+   shape (2, 1): 64 covariant tensors of SO(6), 64 reached with q in the second row: 0 left
+   shape (2, 2): 84 covariant tensors of SO(6), 84 reached with q in the second row: 0 left
+   CONTROL, symmetric of two (graviton): 20 covariant tensors, 19 reached: 1 left, the pull (e.p)^2
    fermion in the cut: t A -> 0 although A grows like 1/sqrt(t); CONTROL, boson: t A -> 13

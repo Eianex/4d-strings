@@ -3,11 +3,11 @@
 - **Eslabón de la ley:** 26 y 10. «El tirón de la gravedad sobre toda cuerda, más la unión en un punto, solo deja 24 y 12».
 - **Impuesto:** las 12 condiciones de core-law4. *Dos dicen más que antes:* la 4 (lo que se descarta no toca las direcciones grandes) y la 2 (el tirón de una cuerda blanda no tiene saltos).
 - **Deducido, con ellas:** las torres quedan completas, ningún campo invisible vuelve, y el choque de frente se puede invertir.
-- **Seguir o cerrar:** se cierra. No quedan juntas abiertas; la prueba de 4, punto 1b (solo D ≥ 6), no la ha leído nadie más.
+- **Seguir o cerrar:** se cierra. No quedan juntas abiertas; Astra ha leído también 4, punto 1b, y ha reparado un salto.
 
 # core-repair1: las juntas del paso 1, escritas
 
-> **Pasada de cierre, 31 de diciembre de 2026.** Astra ha leído las secciones 1, 2.3, 3.2 y 4 de la versión eb54aeed, *y solo esas.* **Corrige un error mío en 3.2:** faltaba el término C₀L₀ en la ecuación de G(∂C). El programa lo tenía; el texto y el mensaje impreso, no. La conclusión no cambia, y hay ahora un control que falla sin ese término. **Retiro el esbozo de 4, punto 8** (la carga q q† y el argumento de x^(3/2)): lo sustituye su prueba, rehecha aquí. También son suyas las mejoras de 4, puntos 1a, 5 y 7. *El caso mixto, 1b, lo pidió ella; la prueba es mía.*
+> **Pasada de cierre, 31 de diciembre de 2026.** Astra ha leído las secciones 1, 2.3, 3.2 y 4 de la versión eb54aeed, *y solo esas.* **Corrige un error mío en 3.2:** faltaba el término C₀L₀ en la ecuación de G(∂C). El programa lo tenía; el texto y el mensaje impreso, no. La conclusión no cambia, y hay ahora un control que falla sin ese término. **Retiro el esbozo de 4, punto 8** (la carga q q† y el argumento de x^(3/2)): lo sustituye su prueba, rehecha aquí. También son suyas las mejoras de 4, puntos 1a, 5 y 7. *El caso mixto, 1b, lo pidió ella. La primera prueba era mía y tenía un salto. En una segunda lectura, solo de ese punto y en la versión e98fb351, lo encontró y lo reparó: la prueba de ahora lleva su paso.*
 
 ## Una página para el propietario
 
@@ -156,7 +156,7 @@ Solo vale h = 0, y ese campo no tiene modos izquierdos no nulos. *Si hay varios 
 
 **La intento deducir. Sale.** Todo es a orden árbol y *en el límite de frente:* s fijo, fuera de sus polos, y t → 0 con la transferencia q → 0. R(s) = lím t A. Después, el coeficiente principal de R en s. *No digo nada de un punto complejo cualquiera con t = 0.*
 
-**Hipótesis de regularidad.** *El acoplo de tres cuerdas no tiene singularidades cuando una sin masa se ablanda, q → 0,* con estados pesados en una base lisa y normalización relativista. En D > 4 la pido con la polarización escrita con las filas del grupo de giros SO(D − 2), sin duales más altos. Va en la condición 2.
+**Hipótesis de regularidad.** Cuando una cuerda sin masa se ablanda, q → 0, el acoplo de tres cuerdas es V = V₀ + O(q), *con un mismo V₀ para todas las direcciones complejas de q.* Es polinómico en la polarización, escrita con tensores sin duales altos: como mucho ⌊(D − 2)/2⌋ filas. Los estados pesados van en una base lisa, con normalización relativista. *Que el límite sea solo acotado en cada dirección no basta* (Astra). Va en la condición 2.
 
 **1a. Giro entero, tensor simétrico** *(prueba de Astra, rehecha)*. Escribo la polarización e⊗…⊗e, con e² = 0 y e·q = 0.
 
@@ -164,13 +164,20 @@ Solo vale h = 0, y ese campo no tiene modos izquierdos no nulos. *Si hay varios 
 - Con e·p ≠ 0, el plano (p, e) no es degenerado: su determinante es −(e·p)². Su ortogonal tiene dimensión D − 2 ≥ 2, y los q nulos complejos lo llenan.
 - Esas son justo las direcciones que conservan e² = 0 y e·p. Ese conjunto es una esfera compleja, conexa. Luego V₀ solo depende de e·p, y por grado **V₀ = (e·p)^j G**, con G hermítica en las cuerdas H de esa masa.
 
-**1b. Simetría mixta: no tira a orden cero** *(D ≥ 6; en D = 4 y 5 no existe)*. Polarización con filas e₁, e₂, …, todos nulos y ortogonales entre sí y a q.
+**1b. Simetría mixta: no tira a orden cero** *(D ≥ 6; en D = 4 y 5 no existe)*. *Prueba con la reparación de Astra, rehecha.* La polarización tiene r filas e₁, …, e_r, con 2 ≤ r ≤ ⌊(D − 2)/2⌋: vectores nulos, ortogonales entre sí y a q, e independientes. La fila i entra con grado sᵢ.
 
-- **La identidad vale fila a fila, y se demuestra.** Las rotaciones de Lorentz que dejan q fijo incluyen unas «traslaciones» que hacen eᵢ → eᵢ + βᵢ q. Los eᵢ son independientes, luego los βᵢ también. Un estado de giro finito no nota esas traslaciones. *No hay que postular una identidad por columna.*
-- La forma de la tabla permite además e₂ → e₂ + c e₁. Con e₁·p ≠ 0, elijo c para que e₂·p = 0.
-- Ahora e₂ es nulo y ortogonal a p y a e₁. *Tomo q = λ e₂.* La polarización es pura gauge y el acoplo es exactamente cero: 0 = V(e₁, q, …) = λ^(s₂) (V₀ + O(λ)), con s₂ la longitud de la segunda fila. **V₀ = 0.** ∎
-- *Por código en D = 6:* las formas (1,1), (2,1) y (2,2) tienen 15, 64 y 84 polarizaciones, y caen todas. Control: en el gravitón caen 19 de 20, y queda (e·p)².
-- *Los tensores antisimétricos, el campo B entre ellos,* caen además en todo D ≥ 4 y con cualquier número de índices: en reposo, q ∧ f, con f ortogonal a q, llena todas las polarizaciones, las que llevan tiempo y las que no.
+- **La identidad vale fila a fila.** Las rotaciones de Lorentz que dejan q fijo incluyen unas «traslaciones», eᵢ → eᵢ + βᵢ q. Un estado de giro finito no las nota. Los βᵢ se eligen por separado *si las eᵢ son independientes módulo q*, no solo en el espacio total.
+- La forma de la tabla permite e₂ → e₂ + c e₁. Con e₁·p ≠ 0, elijo c para que e₂·p = 0. Fijo **q = λ e₂**, que cumple q² = q·p = 0.
+- *El salto que tenía:* ahí e₂ es cero módulo q, y el punto primero no se puede usar.
+- *La reparación:* las eᵢ llenan un espacio nulo de dimensión r, y en D dimensiones complejas caben ⌊D/2⌋ ≥ r + 1. Hay, pues, otro vector nulo f, independiente y ortogonal a todas. Pongo **e₂ + t f** en la segunda fila. Con t ≠ 0 las filas son independientes módulo q.
+- Con β₂ = −1/λ y los demás cero, la fila pasa a ser t f. Por el grado:
+
+      V(e₁, e₂ + t f, …; q) = t^(s₂) V(e₁, f, …; q)
+
+- **Primero t → 0 con λ fijo:** V(e₁, e₂, …; λe₂) = 0. **Después λ → 0:** V₀(e₁, e₂, …) = 0. Por continuidad vale también si e₁·p = 0. ∎
+- *D = 6 con dos filas:* caben tres vectores nulos, justo los que hacen falta. Hay dos f posibles, uno por cada mitad autodual del giro. Se toma el de la partícula que se mira.
+- *Por código en D = 6:* los tensores covariantes de SO(6) de formas (1,1), (2,1) y (2,2) tienen dimensión 15, 64 y 84, y los que llevan q en la segunda fila los llenan. *No son polarizaciones físicas de SO(4).* Control: en el simétrico de dos índices se llenan 19 de 20, y queda (e·p)². El programa no comprueba el límite en t y λ.
+- *Tensores antisimétricos, con representante regular:* caen en todo D ≥ 4, porque en reposo q ∧ f, con f ortogonal a q, llena todas las componentes. **En D = 4 el campo B es dual a un escalar.** Esto dice que el representante B regular no tira a orden cero; *no prohíbe un acoplo escalar cualquiera en otra descripción.* Un escalar así ya entra en 1a con j = 0, y no toca el primer coeficiente.
 
 **2. Giro semientero: no aparece en R** *(prueba de Astra, rehecha; sustituye a mi esbozo)*. La suma de polarizaciones contiene q̸. Lo que la acompaña es de grado cero en q, y sus piezas con una referencia fija son gauge. Los vértices son regulares. Luego el numerador es O(q) y **t A → 0 para cualquier fermión sin masa**, de giro 1/2, 3/2 o el que sea. *A puede crecer como 1/√|t|; t A, no.* No necesito excluir los de giro 5/2.
 
@@ -191,7 +198,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 **Qué usa:** choques con solo polos y tirones regulares (2), D ≥ 4 (3), número finito de cuerdas de cada masa, *incluida la masa cero* (4), normas positivas (5), relatividad y tirón (9). La identidad de Ward de core-lasttwo 1.1 la concede Astra; no la he rehecho. Si P5 se impone con J completo, P5′ sobra. *No supongo un solo gravitón.* Mejora R15320 y R15321.
 
-**¿Hay que limitar qué partículas sin masa se admiten? No.** *Siguen siendo 12 condiciones.* Lo que se añade es la regularidad, dentro de la 2, y se usa en todo D. La salvedad «sin duales más altos» solo cuenta con simetría mixta: **en D = 4 el caso está vacío.** Fuera de D = 4 importa porque el paso 1 da los topes 26 y 10 y se usa contra el 8. Si alguien rechazara 1b, habría que escribir «para D ≥ 6, las partículas sin masa que tiran a orden cero son tensores simétricos», y serían 13.
+**¿Hay que limitar qué partículas sin masa se admiten? No.** *Siguen siendo 12 condiciones.* Lo que se añade es la regularidad, dentro de la 2, y se usa en todo D. **En D = 4 el caso de simetría mixta está vacío.** Fuera de D = 4 importa porque el paso 1 da los topes 26 y 10 y se usa contra el 8. *Astra no añadiría una condición 13 si la 2 dice «regular» con un V₀ común.* Sin eso, habría que escribir «para D ≥ 6, las partículas sin masa que tiran a orden cero son tensores simétricos», y serían 13.
 
 ## 5. Las 69 (R15507)
 
@@ -219,7 +226,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 **Tabla 1.1, condición 2, columna «Dicho exacto»:**
 
-> orden más bajo, también por dentro; los choques, a ese orden, solo tienen polos, *y el acoplo de tres cuerdas es regular cuando una sin masa se ablanda*
+> orden más bajo, también por dentro; los choques, a ese orden, solo tienen polos, *y el acoplo de tres cuerdas es regular cuando una sin masa se ablanda: tiene un primer término de Taylor, el mismo para todas las direcciones complejas de q, con la polarización escrita en tensores sin duales altos*
 
 **Tabla 1.1, condición 4, columna «Dicho exacto»:**
 
@@ -227,7 +234,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 **Debajo de la tabla, punto «La 10, fuera de la lista». Texto entero:**
 
-> **La 10, fuera de la lista.** *Deducido (R15240, R15241, R15505, R15506, R15508 a R15510):* la gravedad no lee un segundo giro. Basta que el residuo del choque de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, con la gravedad como vibración (7), y sin suponer un solo gravitón. Si hay varios mundos, la prueba se hace dentro de cada uno. A mano. Astra ha leído la prueba y ha escrito parte de ella; el caso de simetría mixta, que solo existe en D ≥ 6, no lo ha leído.
+> **La 10, fuera de la lista.** *Deducido (R15240, R15241, R15505, R15506, R15508 a R15510):* la gravedad no lee un segundo giro. Basta que el residuo del choque de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, con la gravedad como vibración (7), y sin suponer un solo gravitón. Si hay varios mundos, la prueba se hace dentro de cada uno. A mano. Astra ha leído la prueba y ha escrito parte de ella, también en el caso de simetría mixta, que solo existe en D ≥ 6.
 
 **Punto «Quién hace qué en el paso 1».** Añadir al final:
 
@@ -241,7 +248,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 **Nota de Astra, al principio.** Sustituir entera por:
 
-> **Lo que ha leído Astra, y nada más.** Primero, core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2: favorable al mecanismo, con cuatro juntas por escribir. Después, las secciones 1, 2.3, 3.2 y 4 de core-repair1, en su versión eb54aeed. Da por válida la 1 con la frase que hoy está en la condición 4, y la 2.3 con dos precisiones. Corrigió una ecuación de la 3.2, que no cambia la conclusión. En la 4 encuentra razonable el paso con sus hipótesis, y aportó varias pruebas. *No ha leído las correcciones ya escritas, ni la prueba para simetría mixta en D ≥ 6, ni el resto de core-repair1.* **No es una revisión de la ley.** En sus palabras: «No he revisado toda la ley».
+> **Lo que ha leído Astra, y nada más.** Primero, core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2: favorable al mecanismo, con cuatro juntas por escribir. Después, las secciones 1, 2.3, 3.2 y 4 de core-repair1, en su versión eb54aeed. Da por válida la 1 con la frase que hoy está en la condición 4, y la 2.3 con dos precisiones. Corrigió una ecuación de la 3.2, que no cambia la conclusión. En la 4 encuentra razonable el paso con sus hipótesis, y aportó varias pruebas. Por último, el punto 1b de la sección 4 en la versión e98fb351: favorable, con un salto que ella misma reparó. *No ha auditado el resto de core-repair1 ni de este texto, y no ha repetido el programa.* **No es una revisión de la ley.** En sus palabras: «No he revisado toda la ley».
 
 **Encabezado.** Donde dice «y pide escribir unas juntas antes de quitar la premisa 3», poner «las juntas que pidió están escritas en core-repair1, y ha leído cuatro de sus secciones».
 
@@ -249,7 +256,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 **Sección 8, punto 1.** Sustituir por:
 
-> **No quedan juntas abiertas en el paso 1.** Sin segundo lector: la prueba para simetría mixta en D ≥ 6 (core-repair1, 4, punto 1b) y las secciones 2.1, 2.2, 3.1, 5 y 6 de ese informe.
+> **No quedan juntas abiertas en el paso 1.** Sin segundo lector: las secciones 2.1, 2.2, 3.1, 5 y 6 de core-repair1, y su programa.
 
 **Recuento: 12 condiciones, 9 impuestas y 3 extrapoladas.** *No pasa a 13.* La 2 y la 4 tienen un trozo más cada una: *son hipótesis, y pesan.* *La condición 13 se discute en otro informe; aquí no la toco.*
 
@@ -266,7 +273,7 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 | R15506 | That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string with couplings regular for soft massless strings: leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number | symbolic, by hand; small matrices by code |
 | R15507 | The 18 and 69 of R15180 are columns of an ansatz, 3 + 3 x 5 and 4 + 3 x 19 + 8, not independent operators nor a completeness theorem; eight columns with derivatives of mixed fields are redundant by parts | symbolic, count by code |
 | R15508 | At order zero a massless particle of integer spin j with symmetric polarisation pulls on massive strings as (e.p)^j times a hermitian matrix, for D >= 4 and couplings regular as q -> 0 | symbolic, by hand; proof by Astra, rederived |
-| R15509 | Massless particles of mixed symmetry (D >= 6) and antisymmetric tensors have no pull at order zero on massive strings: the shifts e_i -> e_i + b_i q of each row are independent because the little group of q acts trivially, and q can be taken along the second row; needs couplings regular in the polarisation of lowest height | symbolic, by hand, no second reader; ranks 15, 64, 84 in D = 6 by code |
+| R15509 | Massless particles of mixed symmetry (D >= 6) and antisymmetric tensors have no pull at order zero on massive strings: the shifts e_i -> e_i + b_i q of each row are independent when the rows are independent modulo q; with q = lambda e_2 and the row e_2 + t f, f one more null vector, t -> 0 and then lambda -> 0 give zero; needs one common Taylor term for all complex directions of q, in tensors without high duals; in D = 4 this speaks of a regular B field, not of a scalar in another description | symbolic, by hand; step t, lambda by Astra, rederived; covariant tensors of SO(6), dimensions 15, 64, 84, by code |
 | R15510 | In the forward limit t -> 0, q -> 0 at fixed s, t A receives nothing from the exchange of any massless fermion at tree level, for regular vertices and relativistic normalisation; A itself may grow as 1/sqrt(t) | symbolic, by hand; proof by Astra, rederived |
 
 **Dependencias:** R15501 y R15502 de R15500; R15503 y R15504 de R15502; R15505 de R15240; R15506 de R15505, R15508, R15509 y R15510. Libres: R15511 a R15519.
@@ -281,8 +288,8 @@ Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
 
 ## 9. Límites
 
-1. Un autor, y todo lo general está a mano. Astra ha leído 1, 2.3, 3.2 y 4 en la versión eb54aeed; *no esta versión.*
-2. **Donde lo atacaría yo:** 4, punto 1b, y la hipótesis de regularidad: *se pone, no se deduce de la 12.*
+1. Un autor, y todo lo general está a mano. Astra ha leído 1, 2.3, 3.2 y 4 en la versión eb54aeed, y 4, punto 1b, en la e98fb351; *no ha auditado el resto ni repetido el programa.*
+2. **Donde lo atacaría yo:** la hipótesis de regularidad. *Se pone, no se deduce de la 12.*
 3. *Tomado sin rehacer:* la expansión en ε y las coordenadas de core-partner, que P5 obliga a llevar ε·p a primer orden (R15181), la identidad de Ward, y el cierre de R14460 y R15183.
 4. El programa usa un plano y bosones libres por dentro. *Comprueba signos y ejemplos, no los lemas.*
 5. Orden más bajo, tres cuerdas. No he mirado el resto de core-law4.

@@ -540,7 +540,7 @@ def part7():
             q = null(rnd, dim, [axis])
             pure.append(outer(cols(null(rnd, dim, [q]), q)))
         a, b = rank(every), rank(pure)
-        print(f"   {text}: {a} polarisations, {b} killed by q in the second row: {a - b} left")
+        print(f"   {text}: {a} covariant tensors of SO(6), {b} reached with q in the second row: {a - b} left")
         assert a == b == want[text]
     every, pure = [], []
     for _ in range(40):
@@ -551,7 +551,7 @@ def part7():
         x, y = outer([(e,), (q,)]), outer([(q,), (e,)])
         pure.append([(u + v) % P for u, v in zip(x, y, strict=True)])
     a, b = rank(every), rank(pure)
-    print(f"   CONTROL, symmetric of two (graviton): {a} polarisations, {b} killed: {a - b} left, the pull (e.p)^2")
+    print(f"   CONTROL, symmetric of two (graviton): {a} covariant tensors, {b} reached: {a - b} left, the pull (e.p)^2")
     assert (a, b) == (20, 19)
     # a fermion in the cut: regular vertices times slash(q); real q with q^2 = - t scale
     lam = sp.symbols("lam", positive=True)

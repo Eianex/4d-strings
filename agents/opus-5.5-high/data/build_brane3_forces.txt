@@ -1,0 +1,40 @@
+measured at MZ: 1/a_Y 98.37  1/a_2 29.58  1/a_3 8.47 ; S = 3.96
+
+slopes of S and of (1/a2 - 1/a3); full 7-brane sets leave S unchanged only in the left-right content
+  SM                                    21    23/6
+  our forces, 3 Higgs pairs              6       6
+    + 3 triplet pairs                    6       3
+  our forces, 1 Higgs pair              10       4
+  left-right, 3 bidoublets               0       6
+    + 3 triplet pairs                    0       3
+    + 1 pair of right doublets           2       6
+    + 1 pair of left doublets           -2       7
+    + one of each                        0       6
+
+one loop, one scale m for superpartners (and right-handed force), nothing else
+  our forces, 3 Higgs pairs    ln(m/MZ)  -6.28  ln(Ms/m)  26.12  m 0.171  Ms 3.77e+10 GeV  X 14.0   NO: a scale out of order
+  our forces, 3 + 3 triplets   ln(m/MZ) -18.03  ln(Ms/m)  67.25  m 1.35e-06  Ms 2.17e+23 GeV  X -11.6   NO: a scale out of order
+  left-right                   ln(m/MZ)   1.19  ln(Ms/m)  21.35  m 298  Ms 5.58e+11 GeV  X 20.0
+  left-right + 3 triplets      ln(m/MZ)   1.19  ln(Ms/m)  42.70  m 298  Ms 1.04e+21 GeV  X 9.8
+  left-right + 1 right pair    ln(m/MZ)  -0.98  ln(Ms/m)  22.73  m 34.2  Ms 2.55e+11 GeV  X 18.2   NO: a scale out of order
+  left-right + 1 left pair     ln(m/MZ)   2.84  ln(Ms/m)  17.39  m 1.56e+03  Ms 5.59e+10 GeV  X 19.9
+  left-right + 2 left pairs    ln(m/MZ)   3.98  ln(Ms/m)  14.67  m 4.88e+03  Ms 1.15e+10 GeV  X 19.9
+  left-right + 3 left pairs    ln(m/MZ)   4.81  ln(Ms/m)  12.69  m 1.12e+04  Ms 3.63e+09 GeV  X 19.9
+
+left-right with superpartners at m and the right force at M_R (one Higgs pair in between): S left over at M_s, one loop
+  m     91:  M_R  1000   0.15 M_R  5000  -2.41 M_R 10000  -3.51
+  m    300:  M_R  1000  -1.93 M_R  5000  -4.50 M_R 10000  -5.60
+  m   1000:  M_R  1000  -4.04 M_R  5000  -6.60 M_R 10000  -7.71
+  m   2000:  M_R  5000  -7.82 M_R 10000  -8.92
+
+two loops, y(M_s) = g, m = M_R
+  own content: m 297 GeV, Ms 4.1e+11 GeV, X 20.01, g_s = 1/(3X) = 1/60
+  3 triplet pairs at 4.5e+04: m 303 GeV, Ms 3.4e+19 GeV, X 11.34
+  3 triplet pairs at 4.9e+07: m 298 GeV, Ms 8.56e+15 GeV, X 15.27
+  3 triplet pairs at 1.9e+10: m 297 GeV, Ms 1.1e+13 GeV, X 18.44
+  m = M_R =  1000 GeV: S left -4.06, Ms 6.1e+11, X 21.0
+  m = M_R =  2000 GeV: S left -6.38, Ms 7.7e+11, X 21.6
+  m = M_R =  5000 GeV: S left -9.44, Ms 1e+12, X 22.3
+  m = M_R = 10000 GeV: S left -11.76, Ms 1.3e+12, X 22.9
+  alpha_3(MZ) = 0.1171: m 293 GeV
+  alpha_3(MZ) = 0.1189: m 301 GeV

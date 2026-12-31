@@ -32,7 +32,7 @@ La he comprobado en todos los campos sin masa de las dieciséis cuerdas: ningún
 
 **9. Lo que no arregla.** Atar la carga no cambia cuánto pesa. Las parejas sueltas siguen contando en las fuerzas igual que antes, y las fuerzas no se juntan. Era el temor escrito a mano antes de contar, y se cumple.
 
-**10. Decisión.** El candado queda como *herramienta gratis* de diseño. Las cuerdas de (9,5) que lo llevan quedan apartadas: por las fuerzas y porque no hay una paridad que proteja el protón y deje el candado cerrado.
+**10. Decisión.** El candado queda como *herramienta gratis* de diseño. Las cuerdas de (9,5) que lo llevan quedan apartadas por las fuerzas. *(Corregido en build-six2: escribí también que ninguna paridad protegía el protón con el candado cerrado. Es falso para (49,29,5) y (16,47,5).)*
 
 ## A. A mano, escrito antes de contar
 
@@ -138,6 +138,8 @@ Con 1/α = 18 en la cuerda sube a 10³ y 0,02 GeV. SO(8) manda en el freno en to
 
 ## D. El protón
 
+**Corrección (build-six2).** Las cuentas de esta sección exigen que *todos* los Q y u sean impares. Basta con las tres familias netas. Con esa condición, (49,29,5) y (16,47,5) sí tienen paridad exacta: 24 neutros pares, D = 0, los 51 tripletes con masa y ninguna pareja nuestra sin ella. Las fuerzas fallan en 4,1 y 3,7. (75,29,8) no cambia. `numerical`, orden `wide`.
+
 `numerical`, `proton` y `parity`.
 
 - *(49,29,5) y (16,47,5):* de las 4096 reglas de signos con Q y u impares y un Higgs del top par, ninguna deja tres d, tres L y tres e impares. Hay u d d y Q L d a primer orden. En (16,47,5) aparece además u u d e sin ningún campo neutro, y en (49,29,5) Q Q Q L.
@@ -173,7 +175,7 @@ No he buscado paridades en los dos contenidos con dos tops iguales. Tampoco he m
 - R18136. In the five contents the group left is ours x SO(8) x SU(3), and charges allow a mass for every triplet. *numerical*
 - R18137. The joint SU(3) is at level three and binds between 1e-5 and 1 GeV for 1/alpha = 22. *heuristic*
 - R18138. With the lock kept the forces miss by 3.4 to 4.4, and by 2.9 at best after switching fields off. *numerical, heuristic masses*
-- R18139. (49,29,5) and (16,47,5) have no matter parity with three odd d, L, e. *numerical*
+- R18139. *Withdrawn as a statement on parity:* (49,29,5) and (16,47,5) have no sign rule with every Q and u odd; they do have an exact matter parity (R18172). *numerical*
 - R18160. In (75,29,8) every parity with D = 0 and the lock leaves at least 28 of 64 triplets massless. *numerical*
 
 R18161 a R18169 quedan libres.

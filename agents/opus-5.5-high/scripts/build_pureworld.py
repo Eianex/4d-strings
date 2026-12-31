@@ -2,10 +2,11 @@
 """build-pureworld: low-energy world of the 27 strings with a pure hidden SO(10)  (report build-pureworld.md)
 
 list OUT A B     : A, B = output of build_pure.py six (branch build-pure).  Every reading of the hypercharge: k_Y, matter by species, up quarks with a first-order mass and the sectors of the product, pairs H_u, H_d of opposite charges and where they live
+m72 ROWS         : the two strings of build-pure8 with a pure SO(8) (ROWS = data/build_pure8.txt of that branch), same questions, and what share of the light Higgs the measured top asks
 world            : for each k_Y the scale m of the brake, then the Higgs mass (measured top; ratio of values 1 and others), then the top deduced from y = g and the Higgs mass that follows
 forces OUT       : for each reading: can the vector pairs of the string, with masses between m and the string, join the three forces with m = brake(alpha of the string)?  linear programme at each alpha
 fine OUT, higher OUT : the readings with k_Y below 2.6: range of m where the forces join; top with neutral fields, first-order masses of the pairs
-ratio            : ratio of the two Higgs values when their masses are equal at the string
+ratio [M72]      : ratio of the two Higgs values when their masses are equal at the string
 One loop above m, two loops below it; every superpartner at m.
 """
 import collections
@@ -75,8 +76,11 @@ def inv(m):
 BS = np.array([-11., -1., 3.])                       # slopes of 1/alpha * 2 pi with superpartners
 
 
+SIZE_OF_FORCE = [8]                                  # C of the pure hidden force: 8 for SO(10), 6 for SO(8)
+
+
 def brake(y, f=1.):
-    return f * 1.1e18 * math.sqrt(y) * math.exp(-PI2 * y / 8)
+    return f * 1.1e18 * math.sqrt(y) * math.exp(-PI2 * y / SIZE_OF_FORCE[0])
 
 
 def string(y):
@@ -315,12 +319,58 @@ def higher(path):
         print("   pairs without a first-order mass:", {f"{x}({y:g}/6)": c for (x, y), c in P.items() if x != "1"}, f" least miss {w[0]:.2f} at m {w[2]:.0e}", w[3], f" within 0.5: m {ok[-1]:.0e} to {ok[0]:.0e}" if ok else " never within 0.5")
 
 
-def ratio():
+def m72(path):
+    import sixth_lattices_tests as T
+    from sixth_susy_scan import numbers
+    SIZE_OF_FORCE[0] = 6
+    for name, V, k, keep in (("M72", (17, 0, 78, 54, 95, 1), 13 / 6, (1, 4, 0)), ("M73", (17, 0, 65, 98, 41, 1), 5 / 3, None)):
+        for q in T.read(path):
+            if q["V"] != V or abs(q["kY"] - k) > 1e-3 or not q["up"] or keep and (q["xu"], q["xd"], q["xe"]) != keep:
+                continue
+            M = T.model("d4", q)
+            n = numbers(M.P, M.c, M.w, M.Y)
+            P, alone = pairs({"species": [[a, b, c] for (a, b), c in n.items()]})
+            sect = lambda i: f"T{M.K[i]}" if M.K[i] else f"U{1 + int(np.argmax(M.h[i]))}"      # noqa: E731
+            U, L_ = M.at["Hu-"], M.at["L+"]
+            print(f"{name} {V} k_Y {k:.3f}  coloured and weak pairs", {f"{a}({b:g}/6)": c for (a, b), c in P.items() if a != "1"}, "alone", alone, " neutral", len(M.at["N"]))
+            print("   sectors of H_u", collections.Counter(map(sect, U)), " of L and H_d", collections.Counter(map(sect, L_)), " opposite pairs", sum(bool(np.abs(M.P[i] + M.P[j]).max() < 1e-6) for i in U for j in L_))
+            print("   first-order tops (Q, u, H_u):", [(f"Q{i}:{sect(M.at['Q+'][i])}", f"u{j}:{sect(M.at['u'][j])}", f"H{h}:{sect(U[h])}") for i, j, h in M.cubic(M.at["Q+"], M.at["u"], U)])
+            y, m = least(k)
+            print(f"   hypercharge alone: m {m:.1e} ({least(k, .2)[1]:.0e} to {least(k, 5.)[1]:.0e}), 1/alpha {y:.1f}, Higgs for equal values {higgs(m):.1f}")
+            for f in (.2, 1., 5.):
+                r = [(z[0], y, z[2], z[1]) for y in np.arange(10, 30, .05) if (z := join(P, k, y, f))]
+                b, ok = min(r, key=lambda z: (round(z[0], 2), z[2])), [z for z in r if z[0] < .5]
+                span = f"below 0.5 for m {ok[-1][2]:.1e} to {ok[0][2]:.1e}" if ok else "never below 0.5"
+                e = ok[-1] if ok else b
+                y, m = e[1:3]
+                print(f"   brake x {f:g}: least miss {b[0]:.2f} at m {b[2]:.1e}, 1/alpha {b[1]:.1f}; {span}; pairs at m", {f"{a}({z:g}/6)": v for (a, z), v in e[3].items() if v and a != "1"})
+                print(f"      at m {m:.1e}: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5:", *(f"{higgs(m, t):.1f}" for t in (1, 1.1, 1.2, 1.3, 1.5, 2, 5)), f"; top +-0.27: {higgs(m, mt=172.87) - higgs(m):+.2f}, colour +-0.0009: {higgs(m, a3=.1189) - higgs(m):+.2f}, largest stop mixing {higgs(m, x=6.) - higgs(m):+.1f}")
+                K[0] = k
+                g = math.sqrt(4 * math.pi / y)
+                for near in (True, False):
+                    w = top_down(m, y, g, near)
+                    out = []
+                    for t in (1., 1.2, 1.5, 2., 5.):
+                        z = w * t / math.sqrt(1 + t * t)
+                        try:
+                            mt = brentq(lambda q: sm(m, q)[3] - z, 100, 230)
+                            out.append(f"{t:g}: {mt:.0f}, {higgs(m, t, mt=mt):.0f}")
+                        except ValueError:
+                            out.append(f"{t:g}: none")
+                    s = [brentq(lambda c: top_down(m, y, c * g, near) * t / math.sqrt(1 + t * t) - sm(m)[3], .05, 5) for t in (1., 1.2)]
+                    print(f"      top = g = {g:.2f}, pairs near {'string' if near else 'm'}: y_top at m {w:.3f}; ratio: top, Higgs:", "; ".join(out), f"; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: {s[0]:.2f}, {s[1]:.2f}")
+
+
+def ratio(which=""):
     """one loop: m_u^2 falls by the top; equal masses m0 at the string for the scalars; gauginos r m0; A = 0"""
     k = K[0]
     y, m = least(k)
+    if which:                                       # M72: C = 6, k_Y = 13/6, 1/alpha 18.7
+        SIZE_OF_FORCE[0], k, y = 6, 13 / 6, 18.7
+        m = brake(y)
     M, lo = string(y), inv(m)
     T = math.log(M / m)
+    print(f"m {m:.1e}; ratio of values that gives 125.13:", *(f"stop mixing {x:g}: {brentq(lambda t: higgs(m, t, x=x) - 125.13, 1, 5):.2f}" if higgs(m, 1., x=x) < 125.13 else f"stop mixing {x:g}: none" for x in (0., 6.)))
     yt = sm(m)[3] * math.sqrt(2)
     for near in (True, False):
         up = lo + BS * T / PI2 if near else np.array([k * y, y, y])
@@ -358,4 +408,4 @@ def _gaug(lo, up, T, r):
 
 if __name__ == "__main__":
     print("==", sys.argv[1], flush=True)
-    dict(list=lst, world=world, forces=forces, ratio=ratio, fine=fine, higher=higher)[sys.argv[1]](*sys.argv[2:])
+    dict(list=lst, world=world, forces=forces, ratio=ratio, fine=fine, higher=higher, m72=m72)[sys.argv[1]](*sys.argv[2:])

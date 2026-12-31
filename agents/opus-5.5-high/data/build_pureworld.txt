@@ -1,0 +1,467 @@
+== m72
+M72 (17, 0, 78, 54, 95, 1) k_Y 2.167  coloured and weak pairs {'3(-2/6)': 4, '3(4/6)': 1, '3(1/6)': 3, '2(0/6)': 7.0, '2(3/6)': 6} alone {}  neutral 93
+   sectors of H_u Counter({'T2': 5, 'T3': 2})  of L and H_d Counter({'T2': 4, 'T1': 3, 'U3': 1, 'U2': 1, 'U1': 1})  opposite pairs 0
+   first-order tops (Q, u, H_u): [('Q1:T2', 'u3:T2', 'H4:T2'), ('Q2:T2', 'u3:T2', 'H3:T2')]
+   hypercharge alone: m 1.1e+09 (3e+08 to 4e+09), 1/alpha 21.3, Higgs for equal values 122.2
+   brake x 0.2: least miss 0.09 at m 7.8e+09, 1/alpha 17.8; below 0.5 for m 3.5e+09 to 1.2e+10; pairs at m {'3(-2/6)': 3.12, '3(1/6)': 3.0, '2(0/6)': 5.47}
+      at m 3.5e+09: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 123.2 123.4 123.8 124.4 125.9 129.7 137.8 ; top +-0.27: +0.47, colour +-0.0009: -0.55, largest stop mixing +1.6
+      top = g = 0.82, pairs near string: y_top at m 0.782; ratio: top, Higgs: 1: 174, 126; 1.2: 182, 141; 1.5: 190, 159; 2: 196, 176; 5: 204, 200 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.97, 0.81
+      top = g = 0.82, pairs near m: y_top at m 0.844; ratio: top, Higgs: 1: 181, 139; 1.2: 189, 157; 1.5: 197, 175; 2: 203, 193; 5: 211, 217 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.80, 0.68
+   brake x 1: least miss 0.55 at m 1.6e+10, 1/alpha 18.7; never below 0.5; pairs at m {'3(-2/6)': 3.96, '3(1/6)': 3.0, '2(0/6)': 6.26}
+      at m 1.6e+10: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 124.2 124.4 124.8 125.4 126.9 130.6 138.4 ; top +-0.27: +0.48, colour +-0.0009: -0.57, largest stop mixing +1.4
+      top = g = 0.82, pairs near string: y_top at m 0.777; ratio: top, Higgs: 1: 176, 131; 1.2: 184, 147; 1.5: 191, 164; 2: 198, 181; 5: 205, 204 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.92, 0.79
+      top = g = 0.82, pairs near m: y_top at m 0.836; ratio: top, Higgs: 1: 183, 144; 1.2: 191, 161; 1.5: 198, 180; 2: 204, 197; 5: 211, 220 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.78, 0.67
+   brake x 5: least miss 0.99 at m 3.3e+10, 1/alpha 19.5; never below 0.5; pairs at m {'3(-2/6)': 3.97, '3(1/6)': 3.0, '2(0/6)': 6.24}
+      at m 3.3e+10: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 124.6 124.8 125.2 125.8 127.3 130.9 138.6 ; top +-0.27: +0.49, colour +-0.0009: -0.58, largest stop mixing +1.3
+      top = g = 0.80, pairs near string: y_top at m 0.767; ratio: top, Higgs: 1: 176, 131; 1.2: 184, 147; 1.5: 191, 165; 2: 197, 182; 5: 205, 204 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.92, 0.79
+      top = g = 0.80, pairs near m: y_top at m 0.822; ratio: top, Higgs: 1: 183, 144; 1.2: 190, 161; 1.5: 197, 179; 2: 203, 196; 5: 210, 218 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 0.80, 0.69
+M73 (17, 0, 65, 98, 41, 1) k_Y 1.667  coloured and weak pairs {'3(1/6)': 7, '3(-2/6)': 3, '2(3/6)': 4, '2(0/6)': 7.0} alone {}  neutral 107
+   sectors of H_u Counter({'T2': 4, 'T3': 1})  of L and H_d Counter({'T2': 4, 'U3': 2, 'T1': 1, 'T3': 1})  opposite pairs 0
+   first-order tops (Q, u, H_u): [('Q1:T2', 'u2:T2', 'H2:T2'), ('Q2:T2', 'u1:T2', 'H2:T2')]
+   hypercharge alone: m 9.1e+06 (3e+06 to 3e+07), 1/alpha 25.9, Higgs for equal values 116.7
+   brake x 0.2: least miss 0.00 at m 5.5e+06, 1/alpha 24.9; below 0.5 for m 3.4e+06 to 1.3e+11; pairs at m {'3(1/6)': 1.7, '2(0/6)': 1.24}
+      at m 3.4e+06: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 115.0 115.2 115.7 116.4 118.2 122.7 132.8 ; top +-0.27: +0.39, colour +-0.0009: -0.40, largest stop mixing +3.3
+      top = g = 0.70, pairs near string: y_top at m 0.787; ratio: top, Higgs: 1: 157, 95; 1.2: 166, 107; 1.5: 175, 122; 2: 183, 138; 5: 194, 165 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.90, 1.22
+      top = g = 0.70, pairs near m: y_top at m 0.818; ratio: top, Higgs: 1: 161, 100; 1.2: 170, 112; 1.5: 179, 128; 2: 187, 146; 5: 198, 173 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.56, 1.07
+   brake x 1: least miss 0.00 at m 1.7e+07, 1/alpha 25.3; below 0.5 for m 1.1e+07 to 2.0e+11; pairs at m {'3(1/6)': 1.85, '2(0/6)': 1.37}
+      at m 1.1e+07: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 116.9 117.1 117.6 118.3 120.1 124.4 134.0 ; top +-0.27: +0.41, colour +-0.0009: -0.43, largest stop mixing +2.9
+      top = g = 0.70, pairs near string: y_top at m 0.772; ratio: top, Higgs: 1: 158, 98; 1.2: 167, 110; 1.5: 176, 125; 2: 184, 142; 5: 194, 168 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.63, 1.16
+      top = g = 0.70, pairs near m: y_top at m 0.802; ratio: top, Higgs: 1: 162, 103; 1.2: 171, 116; 1.5: 180, 132; 2: 188, 150; 5: 198, 177 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.41, 1.03
+   brake x 5: least miss 0.00 at m 5.4e+07, 1/alpha 25.8; below 0.5 for m 3.6e+07 to 3.3e+11; pairs at m {'3(1/6)': 2.06, '2(0/6)': 1.56}
+      at m 3.6e+07: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 118.7 118.8 119.3 120.0 121.7 125.9 135.1 ; top +-0.27: +0.42, colour +-0.0009: -0.46, largest stop mixing +2.5
+      top = g = 0.69, pairs near string: y_top at m 0.758; ratio: top, Higgs: 1: 160, 101; 1.2: 169, 113; 1.5: 177, 129; 2: 185, 146; 5: 195, 172 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.47, 1.10
+      top = g = 0.69, pairs near m: y_top at m 0.787; ratio: top, Higgs: 1: 164, 106; 1.2: 173, 119; 1.5: 181, 136; 2: 189, 154; 5: 199, 180 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.30, 1.00
+M73 (17, 0, 65, 98, 41, 1) k_Y 1.667  coloured and weak pairs {'3(1/6)': 5, '3(-2/6)': 5, '2(0/6)': 7.0, '2(3/6)': 4} alone {}  neutral 123
+   sectors of H_u Counter({'T2': 3, 'T1': 2})  of L and H_d Counter({'T2': 5, 'T1': 2, 'T3': 1})  opposite pairs 0
+   first-order tops (Q, u, H_u): [('Q1:T2', 'u2:T2', 'H4:T2'), ('Q2:T2', 'u1:T2', 'H4:T2')]
+   hypercharge alone: m 9.1e+06 (3e+06 to 3e+07), 1/alpha 25.9, Higgs for equal values 116.7
+   brake x 0.2: least miss 0.00 at m 5.5e+06, 1/alpha 24.9; below 0.5 for m 3.4e+06 to 1.3e+11; pairs at m {'3(1/6)': 1.7, '2(0/6)': 1.24}
+      at m 3.4e+06: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 115.0 115.2 115.7 116.4 118.2 122.7 132.8 ; top +-0.27: +0.39, colour +-0.0009: -0.40, largest stop mixing +3.3
+      top = g = 0.70, pairs near string: y_top at m 0.787; ratio: top, Higgs: 1: 157, 95; 1.2: 166, 107; 1.5: 175, 122; 2: 183, 138; 5: 194, 165 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.90, 1.22
+      top = g = 0.70, pairs near m: y_top at m 0.818; ratio: top, Higgs: 1: 161, 100; 1.2: 170, 112; 1.5: 179, 128; 2: 187, 146; 5: 198, 173 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.56, 1.07
+   brake x 1: least miss 0.00 at m 1.7e+07, 1/alpha 25.3; below 0.5 for m 1.1e+07 to 2.0e+11; pairs at m {'3(1/6)': 1.85, '2(0/6)': 1.37}
+      at m 1.1e+07: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 116.9 117.1 117.6 118.3 120.1 124.4 134.0 ; top +-0.27: +0.41, colour +-0.0009: -0.43, largest stop mixing +2.9
+      top = g = 0.70, pairs near string: y_top at m 0.772; ratio: top, Higgs: 1: 158, 98; 1.2: 167, 110; 1.5: 176, 125; 2: 184, 142; 5: 194, 168 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.63, 1.16
+      top = g = 0.70, pairs near m: y_top at m 0.802; ratio: top, Higgs: 1: 162, 103; 1.2: 171, 116; 1.5: 180, 132; 2: 188, 150; 5: 198, 177 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.41, 1.03
+   brake x 5: least miss 0.00 at m 5.4e+07, 1/alpha 25.8; below 0.5 for m 3.6e+07 to 3.3e+11; pairs at m {'3(1/6)': 2.06, '2(0/6)': 1.56}
+      at m 3.6e+07: Higgs, ratio of values 1, 1.1, 1.2, 1.3, 1.5, 2, 5: 118.7 118.8 119.3 120.0 121.7 125.9 135.1 ; top +-0.27: +0.42, colour +-0.0009: -0.46, largest stop mixing +2.5
+      top = g = 0.69, pairs near string: y_top at m 0.758; ratio: top, Higgs: 1: 160, 101; 1.2: 169, 113; 1.5: 177, 129; 2: 185, 146; 5: 195, 172 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.47, 1.10
+      top = g = 0.69, pairs near m: y_top at m 0.787; ratio: top, Higgs: 1: 164, 106; 1.2: 173, 119; 1.5: 181, 136; 2: 189, 154; 5: 199, 180 ; share of the two Higgs of the top inside the light one, ratio 1 and 1.2: 1.30, 1.00
+== ratio
+m 1.5e+10; ratio of values that gives 125.13: stop mixing 0: 1.26 stop mixing 6: none
+measured top, extras near string, gaugino/scalar 0: y_top at the string / g = 0.93; m_u^2 0.22, m_d^2 1.00; ratio of values for higgsino^2 0, 1, 4: 2.14 -> Higgs 131.4; 1.28 -> Higgs 125.2; 1.09 -> Higgs 124.3
+measured top, extras near string, gaugino/scalar 1: y_top at the string / g = 0.93; m_u^2 0.20, m_d^2 1.23; ratio of values for higgsino^2 0, 1, 4: 2.50 -> Higgs 133.3; 1.37 -> Higgs 125.8; 1.12 -> Higgs 124.4
+measured top, extras near m, gaugino/scalar 0: y_top at the string / g = 0.78; m_u^2 0.27, m_d^2 1.00; ratio of values for higgsino^2 0, 1, 4: 1.94 -> Higgs 130.1; 1.26 -> Higgs 125.1; 1.08 -> Higgs 124.3
+measured top, extras near m, gaugino/scalar 1: y_top at the string / g = 0.78; m_u^2 0.20, m_d^2 1.18; ratio of values for higgsino^2 0, 1, 4: 2.41 -> Higgs 132.8; 1.35 -> Higgs 125.7; 1.11 -> Higgs 124.4
+== world
+k_Y 2.042  1/alpha 23.8  m 4.1e+10 (1e+10 to 1e+11)
+   Higgs mass, equal values, measured top: 124.7 (124.0 to 125.4); top +-0.27: +0.49; colour +-0.0009: -0.58; stop mixing up to largest: +1.2
+   ratio of values 1.2, 1.5, 2, 3, 10: 125.3 127.4 131.0 135.5 140.3
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [23.8 36.9 38.7]  missing: weak 13.1 colour 14.9  as a slope at m: [5.1 5.8]
+   top = g       at the string, extras near the string: light top coupling at m 0.516 (measured 0.520) -> top 171.9, Higgs 123.5
+   top = g       at the string, extras near m         : light top coupling at m 0.542 (measured 0.520) -> top 176.6, Higgs 132.1
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.601 (measured 0.520) -> top 186.0, Higgs 151.5
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.625 (measured 0.520) -> top 189.5, Higgs 159.5
+k_Y 2.167  1/alpha 22.7  m 9.6e+10 (3e+10 to 4e+11)
+   Higgs mass, equal values, measured top: 125.2 (124.5 to 125.7); top +-0.27: +0.49; colour +-0.0009: -0.59; stop mixing up to largest: +1.2
+   ratio of values 1.2, 1.5, 2, 3, 10: 125.8 127.8 131.4 135.8 140.5
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [22.7 37.5 39.3]  missing: weak 14.8 colour 16.6  as a slope at m: [6.1 6.9]
+   top = g       at the string, extras near the string: light top coupling at m 0.520 (measured 0.511) -> top 174.3, Higgs 128.3
+   top = g       at the string, extras near m         : light top coupling at m 0.549 (measured 0.511) -> top 179.1, Higgs 137.7
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.607 (measured 0.511) -> top 188.2, Higgs 157.3
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.634 (measured 0.511) -> top 191.9, Higgs 165.9
+k_Y 2.667  1/alpha 19.0  m 1.5e+12 (4e+11 to 6e+12)
+   Higgs mass, equal values, measured top: 126.3 (125.8 to 126.7); top +-0.27: +0.51; colour +-0.0009: -0.63; stop mixing up to largest: +0.9
+   ratio of values 1.2, 1.5, 2, 3, 10: 126.9 128.9 132.3 136.5 141.0
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [19.  39.3 41.1]  missing: weak 20.2 colour 22.1  as a slope at m: [10.1 11.1]
+   top = g       at the string, extras near the string: light top coupling at m 0.542 (measured 0.486) -> top 182.2, Higgs 145.8
+   top = g       at the string, extras near m         : light top coupling at m 0.576 (measured 0.486) -> top 187.3, Higgs 157.3
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.638 (measured 0.486) -> top 195.5, Higgs 177.3
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.670 (measured 0.486) -> top 199.2, Higgs 187.1
+k_Y 3.000  1/alpha 17.2  m 6.2e+12 (2e+12 to 2e+13)
+   Higgs mass, equal values, measured top: 126.7 (126.3 to 127.1); top +-0.27: +0.52; colour +-0.0009: -0.64; stop mixing up to largest: +0.8
+   ratio of values 1.2, 1.5, 2, 3, 10: 127.3 129.3 132.7 136.8 141.1
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [17.2 40.2 42.1]  missing: weak 23.0 colour 24.8  as a slope at m: [12.9 13.9]
+   top = g       at the string, extras near the string: light top coupling at m 0.559 (measured 0.474) -> top 186.5, Higgs 156.2
+   top = g       at the string, extras near m         : light top coupling at m 0.595 (measured 0.474) -> top 191.5, Higgs 168.2
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.660 (measured 0.474) -> top 199.3, Higgs 188.2
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.694 (measured 0.474) -> top 202.9, Higgs 198.0
+k_Y 3.042  1/alpha 17.0  m 7.2e+12 (2e+12 to 3e+13)
+   Higgs mass, equal values, measured top: 126.8 (126.4 to 127.1); top +-0.27: +0.52; colour +-0.0009: -0.64; stop mixing up to largest: +0.8
+   ratio of values 1.2, 1.5, 2, 3, 10: 127.4 129.3 132.7 136.9 141.2
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [17.  40.3 42.2]  missing: weak 23.3 colour 25.2  as a slope at m: [13.2 14.3]
+   top = g       at the string, extras near the string: light top coupling at m 0.561 (measured 0.473) -> top 187.0, Higgs 157.4
+   top = g       at the string, extras near m         : light top coupling at m 0.597 (measured 0.473) -> top 192.0, Higgs 169.4
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.663 (measured 0.473) -> top 199.7, Higgs 189.5
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.697 (measured 0.473) -> top 203.3, Higgs 199.3
+k_Y 3.167  1/alpha 16.4  m 1.1e+13 (3e+12 to 5e+13)
+   Higgs mass, equal values, measured top: 126.9 (126.5 to 127.2); top +-0.27: +0.52; colour +-0.0009: -0.65; stop mixing up to largest: +0.8
+   ratio of values 1.2, 1.5, 2, 3, 10: 127.5 129.4 132.8 136.9 141.2
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [16.4 40.6 42.4]  missing: weak 24.2 colour 26.0  as a slope at m: [14.3 15.4]
+   top = g       at the string, extras near the string: light top coupling at m 0.567 (measured 0.469) -> top 188.4, Higgs 160.9
+   top = g       at the string, extras near m         : light top coupling at m 0.605 (measured 0.469) -> top 193.3, Higgs 173.0
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.671 (measured 0.469) -> top 200.9, Higgs 193.1
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.706 (measured 0.469) -> top 204.4, Higgs 202.8
+k_Y 3.667  1/alpha 14.4  m 5.1e+13 (1e+13 to 2e+14)
+   Higgs mass, equal values, measured top: 127.3 (126.9 to 127.5); top +-0.27: +0.53; colour +-0.0009: -0.66; stop mixing up to largest: +0.7
+   ratio of values 1.2, 1.5, 2, 3, 10: 127.8 129.8 133.1 137.2 141.4
+   1/alpha at the string (hypercharge / k_Y, weak, colour), minimal matter: [14.4 41.6 43.4]  missing: weak 27.1 colour 29.0  as a slope at m: [18.6 19.9]
+   top = g       at the string, extras near the string: light top coupling at m 0.593 (measured 0.458) -> top 193.3, Higgs 173.9
+   top = g       at the string, extras near m         : light top coupling at m 0.632 (measured 0.458) -> top 197.9, Higgs 185.9
+   top = sqrt2 g at the string, extras near the string: light top coupling at m 0.704 (measured 0.458) -> top 205.1, Higgs 205.7
+   top = sqrt2 g at the string, extras near m         : light top coupling at m 0.742 (measured 0.458) -> top 208.3, Higgs 214.9
+== ratio
+m 4.1e+10; ratio of values that gives 125.13: stop mixing 0: 1.16 stop mixing 6: none
+measured top, extras near string, gaugino/scalar 0: y_top at the string / g = 1.01; m_u^2 0.28, m_d^2 1.00; ratio of values for higgsino^2 0, 1, 4: 1.90 -> Higgs 130.4; 1.25 -> Higgs 125.6; 1.08 -> Higgs 124.8
+measured top, extras near string, gaugino/scalar 1: y_top at the string / g = 1.01; m_u^2 0.28, m_d^2 1.22; ratio of values for higgsino^2 0, 1, 4: 2.07 -> Higgs 131.5; 1.31 -> Higgs 126.0; 1.10 -> Higgs 124.9
+measured top, extras near m, gaugino/scalar 0: y_top at the string / g = 0.92; m_u^2 0.31, m_d^2 1.00; ratio of values for higgsino^2 0, 1, 4: 1.81 -> Higgs 129.7; 1.24 -> Higgs 125.5; 1.08 -> Higgs 124.8
+measured top, extras near m, gaugino/scalar 1: y_top at the string / g = 0.92; m_u^2 0.28, m_d^2 1.18; ratio of values for higgsino^2 0, 1, 4: 2.04 -> Higgs 131.3; 1.30 -> Higgs 125.9; 1.10 -> Higgs 124.9
+== list
+110 readings of 27 strings; k_Y of all: [(2.0417, 3), (2.1667, 1), (2.6667, 9), (3.0, 2), (3.0417, 7), (3.1667, 25), (3.6667, 30), (4.0417, 1), (4.6667, 2), (5.6667, 15), (7.1667, 1), (11.6667, 5), (13.6667, 6), (15.1667, 1), (29.6667, 2)]
+3 22 137 4 10  k_Y 2.0417  loose 204  up quarks (0, 0) {}  Hu in {'T1': 1, 'T2': 3}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 2.0417  loose 224  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 2.0417  loose 224  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 22 137 4 10  k_Y 2.1667  loose 216  up quarks (0, 0) {}  Hu in {'U2': 3, 'U1': 3, 'T2': 1}  opposite Hu, Hd {}
+3 23 131 8 15  k_Y 2.6667  loose 60  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 15}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 2.6667  loose 220  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 2.6667  loose 220  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 2.6667  loose 220  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 2.6667  loose 220  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 2.6667  loose 148  up quarks (0, 0) {}  Hu in {'U2': 1, 'U1': 1, 'T2': 2, 'T3': 3}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 2.6667  loose 196  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 2.6667  loose 148  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 4}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 2.6667  loose 196  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 1}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 3.0  loose 228  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 3.0  loose 228  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 46 123 0 18  k_Y 3.0417  loose 136  up quarks (0, 0) {}  Hu in {'T2': 3, 'T3': 3}  opposite Hu, Hd {}
+3 46 123 0 18  k_Y 3.0417  loose 136  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 3}  opposite Hu, Hd {}
+3 46 123 0 18  k_Y 3.0417  loose 136  up quarks (0, 0) {}  Hu in {'T2': 3, 'T3': 3}  opposite Hu, Hd {}
+3 46 123 0 18  k_Y 3.0417  loose 136  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 3}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 3.0417  loose 212  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 119 123 8 11  k_Y 3.0417  loose 212  up quarks (0, 0) {}  Hu in {'T2': 3}  opposite Hu, Hd {}
+3 123 128 8 8  k_Y 3.0417  loose 212  up quarks (1, 1) {'222': 2}  Hu in {'T1': 1, 'T2': 4, 'T3': 1}  opposite Hu, Hd {}
+3 17 98 9 10  k_Y 3.1667  loose 0  up quarks (3, 2) {'33U': 1, 'UUU': 2}  Hu in {'U3': 1, 'T1': 3, 'T2': 11, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 17 129 1 20  k_Y 3.1667  loose 128  up quarks (2, 1) {'222': 4}  Hu in {'U2': 1, 'U1': 1, 'T1': 2, 'T2': 10}  opposite Hu, Hd {}
+3 18 131 3 23  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 9, 'T3': 3}  opposite Hu, Hd {}
+3 18 131 3 23  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 9, 'T3': 3}  opposite Hu, Hd {}
+3 21 22 2 12  k_Y 3.1667  loose 0  up quarks (2, 2) {'UUU': 2}  Hu in {'U3': 1, 'T1': 2, 'T2': 11}  opposite Hu, Hd {}
+3 21 22 2 12  k_Y 3.1667  loose 0  up quarks (2, 2) {'UUU': 2}  Hu in {'U3': 1, 'T2': 11, 'T3': 2}  opposite Hu, Hd {}
+3 22 47 9 14  k_Y 3.1667  loose 0  up quarks (3, 2) {'33U': 1, 'UUU': 2}  Hu in {'U3': 1, 'T1': 4, 'T2': 9, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 22 120 9 14  k_Y 3.1667  loose 0  up quarks (1, 1) {'33U': 1}  Hu in {'U2': 1, 'U1': 1, 'T1': 1, 'T2': 10, 'T3': 3}  opposite Hu, Hd {'T3-T3': 1}
+3 22 124 4 20  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 3, 'T2': 11, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 22 129 1 5  k_Y 3.1667  loose 0  up quarks (2, 2) {'UUU': 2}  Hu in {'U3': 1, 'T2': 11, 'T3': 2}  opposite Hu, Hd {}
+3 22 129 1 5  k_Y 3.1667  loose 0  up quarks (2, 2) {'UUU': 2}  Hu in {'U3': 1, 'T1': 2, 'T2': 11}  opposite Hu, Hd {}
+3 23 131 8 15  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 3, 'U1': 3, 'T2': 15}  opposite Hu, Hd {}
+3 24 127 5 16  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 16}  opposite Hu, Hd {}
+3 24 135 2 19  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 17}  opposite Hu, Hd {}
+3 26 131 3 15  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 6, 'T1': 6, 'T2': 3}  opposite Hu, Hd {}
+3 26 131 3 15  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 6, 'T1': 6, 'T2': 3}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 1, 'T2': 10}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T1': 1, 'T2': 11, 'T3': 1}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 1, 'U1': 1, 'T1': 1, 'T2': 6, 'T3': 3}  opposite Hu, Hd {'T3-T3': 2}
+3 120 126 2 12  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 1, 'U1': 1, 'T1': 1, 'T2': 6, 'T3': 3}  opposite Hu, Hd {'T3-T3': 2}
+3 120 127 10 9  k_Y 3.1667  loose 0  up quarks (1, 1) {'33U': 1}  Hu in {'U2': 6, 'U1': 6, 'T1': 2, 'T2': 6, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 120 127 10 9  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T1': 2, 'T2': 12, 'T3': 2}  opposite Hu, Hd {'T3-T3': 2}
+3 120 130 2 1  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 6, 'T1': 1, 'T2': 12}  opposite Hu, Hd {}
+3 120 130 2 1  k_Y 3.1667  loose 0  up quarks (3, 2) {'222': 4, '33U': 1}  Hu in {'U2': 1, 'U1': 1, 'T1': 2, 'T2': 8, 'T3': 3}  opposite Hu, Hd {'T3-T3': 1}
+3 120 130 2 16  k_Y 3.1667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 6, 'U2': 4, 'U1': 4, 'T1': 1}  opposite Hu, Hd {}
+3 17 129 1 20  k_Y 3.6667  loose 0  up quarks (2, 1) {'222': 4}  Hu in {'U2': 1, 'U1': 1, 'T1': 2, 'T2': 12}  opposite Hu, Hd {}
+3 18 131 3 23  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 6, 'U1': 6, 'T2': 3}  opposite Hu, Hd {}
+3 18 131 3 23  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 6, 'U1': 6, 'T2': 3}  opposite Hu, Hd {}
+3 21 22 2 12  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 2, 'T2': 10, 'T3': 2}  opposite Hu, Hd {}
+3 21 22 2 12  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 12, 'T3': 2}  opposite Hu, Hd {}
+3 21 121 2 25  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 16}  opposite Hu, Hd {}
+3 22 47 1 10  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 1, 'T2': 11}  opposite Hu, Hd {}
+3 22 47 1 10  k_Y 3.6667  loose 0  up quarks (1, 1) {'123': 1}  Hu in {'U3': 3, 'U2': 3, 'U1': 3, 'T2': 9, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 22 129 1 5  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 2, 'T2': 10, 'T3': 2}  opposite Hu, Hd {}
+3 22 137 1 17  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U2': 1, 'U1': 1, 'T2': 7, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 22 137 1 17  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 8, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 24 127 5 16  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 16}  opposite Hu, Hd {}
+3 24 135 2 19  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 17}  opposite Hu, Hd {}
+3 26 131 3 15  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 15}  opposite Hu, Hd {}
+3 26 131 3 15  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 15}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 1, 'T2': 8, 'T3': 2}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 12, 'T3': 1}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T1': 1, 'T2': 11, 'T3': 1}  opposite Hu, Hd {}
+3 38 133 2 16  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T1': 1, 'T2': 11, 'T3': 1}  opposite Hu, Hd {}
+3 92 119 3 8  k_Y 3.6667  loose 0  up quarks (2, 2) {'222': 2}  Hu in {'T1': 2, 'T2': 8}  opposite Hu, Hd {}
+3 92 119 3 8  k_Y 3.6667  loose 0  up quarks (2, 2) {'222': 2}  Hu in {'T1': 2, 'T2': 8}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 16}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 17}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T2': 17}  opposite Hu, Hd {}
+3 120 121 5 1  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T2': 16}  opposite Hu, Hd {}
+3 120 126 2 12  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'T1': 2, 'T2': 13, 'T3': 2}  opposite Hu, Hd {'T3-T3': 2}
+3 120 126 2 12  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 1, 'T1': 2, 'T2': 12, 'T3': 2}  opposite Hu, Hd {'T3-T3': 2}
+3 120 135 2 9  k_Y 3.6667  loose 0  up quarks (0, 0) {}  Hu in {'U3': 4, 'U2': 6, 'U1': 6, 'T1': 1, 'T3': 1}  opposite Hu, Hd {'T3-T3': 1}
+3 123 128 8 8  k_Y 3.6667  loose 216  up quarks (1, 1) {'222': 2}  Hu in {'T1': 3, 'T2': 4}  opposite Hu, Hd {}
+3 123 128 8 8  k_Y 3.6667  loose 0  up quarks (1, 1) {'222': 4}  Hu in {'U3': 2, 'U2': 4, 'U1': 4, 'T1': 4, 'T2': 8, 'T3': 2}  opposite Hu, Hd {}
+== forces
+3 22 137 4 10  k_Y 2.042  up [0, 0]  pairs 1(0/6):42.5 1(3/6):46 1(6/6):2 2(0/6):10 2(3/6):3 3(-2/6):5 3(1/6):12 Q(1/6):1  alone {}
+     whole charges only: miss 3.3 at m 2e+10;  all: miss 0.00 at m 2e+13; joined within 0.5 for m 8e+10 to 2e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 2.7, '3(1/6)': 4.44, 'Q(1/6)': 1.0}  1/alpha 23.0
+3 119 123 8 11  k_Y 2.042  up [0, 0]  pairs 1(0/6):35.5 1(3/6):43 1(6/6):4 2(0/6):18 2(3/6):2 3(-2/6):3 3(1/6):9 Q(-2/6):1  alone {}
+     whole charges only: miss 6.2 at m 2e+10;  all: miss 0.00 at m 6e+12; joined within 0.5 for m 8e+10 to 6e+12 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 5.7, '3(1/6)': 6.44}  1/alpha 23.0
+3 119 123 8 11  k_Y 2.042  up [0, 0]  pairs 1(0/6):35.5 1(3/6):43 1(6/6):4 2(0/6):18 2(3/6):2 3(-2/6):3 3(1/6):9 Q(-2/6):1  alone {}
+     whole charges only: miss 6.2 at m 2e+10;  all: miss 0.00 at m 6e+12; joined within 0.5 for m 8e+10 to 6e+12 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 5.7, '3(1/6)': 6.44}  1/alpha 23.0
+3 22 137 4 10  k_Y 2.167  up [0, 0]  pairs 1(0/6):34.5 1(3/6):52 1(6/6):4 2(0/6):7 2(3/6):6 3(-2/6):3 3(1/6):14 Q(1/6):1  alone {}
+     whole charges only: miss 4.1 at m 2e+10;  all: miss 0.00 at m 2e+13; joined within 0.5 for m 2e+11 to 2e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 3.54, '3(1/6)': 5.32, 'Q(1/6)': 1.0}  1/alpha 22.0
+3 23 131 8 15  k_Y 2.667  up [0, 0]  pairs 1(0/6):54.5 1(3/6):24 1(6/6):10 2(0/6):3 2(3/6):17 3(-2/6):12 Q(1/6):1  alone {}
+     whole charges only: miss 6.1 at m 3e+13;  all: miss 4.78 at m 5e+11; never joined within 0.5
+3 120 121 5 1  k_Y 2.667  up [0, 0]  pairs 1(0/6):40.5 1(3/6):56 1(6/6):3 2(0/6):15 2(3/6):1 3(-2/6):9 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.00 at m 4e+13; joined within 0.5 for m 7e+12 to 6e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 120 121 5 1  k_Y 2.667  up [0, 0]  pairs 1(0/6):40.5 1(3/6):56 1(6/6):3 2(0/6):15 2(3/6):1 3(-2/6):9 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.00 at m 4e+13; joined within 0.5 for m 7e+12 to 6e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 120 121 5 1  k_Y 2.667  up [0, 0]  pairs 1(0/6):40.5 1(3/6):56 1(6/6):3 2(0/6):15 2(3/6):1 3(-2/6):9 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.00 at m 4e+13; joined within 0.5 for m 7e+12 to 6e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 120 121 5 1  k_Y 2.667  up [0, 0]  pairs 1(0/6):40.5 1(3/6):56 1(6/6):3 2(0/6):15 2(3/6):1 3(-2/6):9 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.00 at m 4e+13; joined within 0.5 for m 7e+12 to 6e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 120 126 2 12  k_Y 2.667  up [0, 0]  pairs 1(0/6):58.5 1(3/6):34 1(6/6):5 2(0/6):5 2(3/6):6 3(-2/6):5 3(1/6):10 3(4/6):1  alone {}
+     whole charges only: miss 8.3 at m 3e+11;  all: miss 3.53 at m 2e+12; never joined within 0.5
+3 120 126 2 12  k_Y 2.667  up [0, 0]  pairs 1(0/6):38.5 1(3/6):44 1(6/6):5 2(0/6):15 2(3/6):1 3(-2/6):5 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.30 at m 1e+13; joined within 0.5 for m 7e+12 to 1e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 120 126 2 12  k_Y 2.667  up [0, 0]  pairs 1(0/6):58.5 1(3/6):34 1(6/6):5 2(0/6):5 2(3/6):6 3(-2/6):5 3(1/6):10 3(4/6):1  alone {}
+     whole charges only: miss 8.3 at m 3e+11;  all: miss 3.53 at m 2e+12; never joined within 0.5
+3 120 126 2 12  k_Y 2.667  up [0, 0]  pairs 1(0/6):38.5 1(3/6):44 1(6/6):5 2(0/6):15 2(3/6):1 3(-2/6):5 3(1/6):8 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 6.3 at m 1e+11;  all: miss 0.30 at m 1e+13; joined within 0.5 for m 7e+12 to 1e+13 GeV
+     lowest m: pairs needed at mass m (or more, heavier): {'2(0/6)': 9.97, '3(-2/6)': 4.03, '3(1/6)': 8.0, 'Q(1/6)': 1.0}  1/alpha 17.0
+3 119 123 8 11  k_Y 3.000  up [0, 0]  pairs 1(0/6):15.5 1(2/6):42 1(4/6):18 1(6/6):7 2(1/6):18 2(3/6):2 3(-2/6):6 3(0/6):6 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 5e+11;  all: miss 2.23 at m 1e+13; never joined within 0.5
+3 119 123 8 11  k_Y 3.000  up [0, 0]  pairs 1(0/6):15.5 1(2/6):42 1(4/6):18 1(6/6):7 2(1/6):18 2(3/6):2 3(-2/6):6 3(0/6):6 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 5e+11;  all: miss 2.23 at m 1e+13; never joined within 0.5
+3 46 123 0 18  k_Y 3.042  up [0, 0]  pairs 1(0/6):28.5 1(3/6):38 1(6/6):13 2(0/6):3 2(3/6):5 3(-2/6):3 3(1/6):8 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.5 at m 3e+11;  all: miss 4.33 at m 3e+12; never joined within 0.5
+3 46 123 0 18  k_Y 3.042  up [0, 0]  pairs 1(0/6):28.5 1(3/6):38 1(6/6):13 2(0/6):3 2(3/6):5 3(-2/6):3 3(1/6):8 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.5 at m 3e+11;  all: miss 4.33 at m 3e+12; never joined within 0.5
+3 46 123 0 18  k_Y 3.042  up [0, 0]  pairs 1(0/6):28.5 1(3/6):38 1(6/6):13 2(0/6):3 2(3/6):5 3(-2/6):3 3(1/6):8 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.5 at m 3e+11;  all: miss 4.33 at m 3e+12; never joined within 0.5
+3 46 123 0 18  k_Y 3.042  up [0, 0]  pairs 1(0/6):28.5 1(3/6):38 1(6/6):13 2(0/6):3 2(3/6):5 3(-2/6):3 3(1/6):8 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.5 at m 3e+11;  all: miss 4.33 at m 3e+12; never joined within 0.5
+3 119 123 8 11  k_Y 3.042  up [0, 0]  pairs 1(0/6):23.5 1(3/6):52 1(6/6):7 2(0/6):18 2(3/6):2 3(-2/6):6 3(1/6):6 Q(1/6):1  alone {}
+     whole charges only: miss 7.4 at m 5e+11;  all: miss 2.35 at m 1e+13; never joined within 0.5
+3 119 123 8 11  k_Y 3.042  up [0, 0]  pairs 1(0/6):23.5 1(3/6):52 1(6/6):7 2(0/6):18 2(3/6):2 3(-2/6):6 3(1/6):6 Q(1/6):1  alone {}
+     whole charges only: miss 7.4 at m 5e+11;  all: miss 2.35 at m 1e+13; never joined within 0.5
+3 123 128 8 8  k_Y 3.042  up [1, 1]  pairs 1(0/6):30.5 1(3/6):52 1(6/6):6 2(0/6):18 2(3/6):5 3(-2/6):7 3(1/6):6 3(4/6):1  alone {}
+     whole charges only: miss 9.1 at m 9e+11;  all: miss 2.99 at m 9e+12; never joined within 0.5
+3 17 98 9 10  k_Y 3.167  up [3, 2]  pairs 1(0/6):98.5 1(6/6):6 2(3/6):15 3(-2/6):11 3(4/6):1  alone {}
+     whole charges only: miss 8.5 at m 2e+13;  all: miss 8.52 at m 2e+13; never joined within 0.5
+3 17 129 1 20  k_Y 3.167  up [2, 1]  pairs 1(0/6):59.5 1(3/6):42 1(6/6):9 2(0/6):2 2(3/6):13 3(-2/6):10 3(1/6):6  alone {}
+     whole charges only: miss 8.7 at m 9e+12;  all: miss 6.60 at m 6e+13; never joined within 0.5
+3 18 131 3 23  k_Y 3.167  up [0, 0]  pairs 1(0/6):51.5 1(6/6):22 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 18 131 3 23  k_Y 3.167  up [0, 0]  pairs 1(0/6):51.5 1(6/6):22 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 21 22 2 12  k_Y 3.167  up [2, 2]  pairs 1(0/6):95.5 1(6/6):7 2(3/6):13 3(-2/6):10 3(4/6):2  alone {}
+     whole charges only: miss 8.7 at m 9e+12;  all: miss 8.67 at m 9e+12; never joined within 0.5
+3 21 22 2 12  k_Y 3.167  up [2, 2]  pairs 1(0/6):92.5 1(6/6):10 2(3/6):13 3(-2/6):11 3(4/6):1  alone {}
+     whole charges only: miss 8.5 at m 2e+13;  all: miss 8.52 at m 2e+13; never joined within 0.5
+3 22 47 9 14  k_Y 3.167  up [3, 2]  pairs 1(0/6):100.5 1(6/6):12 2(3/6):14 3(-2/6):12 3(4/6):1  alone {}
+     whole charges only: miss 8.4 at m 2e+13;  all: miss 8.38 at m 2e+13; never joined within 0.5
+3 22 120 9 14  k_Y 3.167  up [1, 1]  pairs 1(0/6):75.5 1(6/6):17 2(3/6):15 3(-2/6):16 3(4/6):2  alone {}
+     whole charges only: miss 8.0 at m 8e+13;  all: miss 7.98 at m 8e+13; never joined within 0.5
+3 22 124 4 20  k_Y 3.167  up [0, 0]  pairs 1(0/6):85.5 1(6/6):21 2(3/6):14 3(-2/6):9 3(4/6):4  alone {}
+     whole charges only: miss 8.8 at m 6e+12;  all: miss 8.78 at m 6e+12; never joined within 0.5
+3 22 129 1 5  k_Y 3.167  up [2, 2]  pairs 1(0/6):96.5 1(6/6):12 2(3/6):13 3(-2/6):11 3(4/6):1  alone {}
+     whole charges only: miss 8.5 at m 2e+13;  all: miss 8.52 at m 2e+13; never joined within 0.5
+3 22 129 1 5  k_Y 3.167  up [2, 2]  pairs 1(0/6):99.5 1(6/6):9 2(3/6):13 3(-2/6):10 3(4/6):2  alone {}
+     whole charges only: miss 8.7 at m 9e+12;  all: miss 8.67 at m 9e+12; never joined within 0.5
+3 23 131 8 15  k_Y 3.167  up [0, 0]  pairs 1(0/6):74.5 1(6/6):14 2(3/6):20 3(-2/6):11 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 24 127 5 16  k_Y 3.167  up [0, 0]  pairs 1(0/6):60.5 1(6/6):15 2(3/6):16 3(-2/6):6 3(4/6):2 Q(1/6):3  alone {}
+     whole charges only: miss 4.3 at m 3e+12;  all: miss 4.29 at m 3e+12; never joined within 0.5
+3 24 135 2 19  k_Y 3.167  up [0, 0]  pairs 1(0/6):60.5 1(6/6):15 2(3/6):16 3(-2/6):6 3(4/6):2 Q(1/6):3  alone {}
+     whole charges only: miss 4.3 at m 3e+12;  all: miss 4.29 at m 3e+12; never joined within 0.5
+3 26 131 3 15  k_Y 3.167  up [0, 0]  pairs 1(0/6):51.5 1(6/6):22 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 26 131 3 15  k_Y 3.167  up [0, 0]  pairs 1(0/6):51.5 1(6/6):22 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 38 133 2 16  k_Y 3.167  up [0, 0]  pairs 1(0/6):74.5 1(6/6):16 2(3/6):10 3(-2/6):12 3(4/6):7  alone {}
+     whole charges only: miss 8.5 at m 2e+13;  all: miss 8.50 at m 2e+13; never joined within 0.5
+3 38 133 2 16  k_Y 3.167  up [0, 0]  pairs 1(0/6):59.5 1(6/6):25 2(3/6):13 3(-2/6):11 3(4/6):6 Q(1/6):1  alone {}
+     whole charges only: miss 7.1 at m 2e+13;  all: miss 7.07 at m 2e+13; never joined within 0.5
+3 120 126 2 12  k_Y 3.167  up [0, 0]  pairs 1(0/6):80.5 1(6/6):17 2(3/6):11 3(-2/6):12 3(4/6):4  alone {}
+     whole charges only: miss 8.4 at m 2e+13;  all: miss 8.38 at m 2e+13; never joined within 0.5
+3 120 126 2 12  k_Y 3.167  up [0, 0]  pairs 1(0/6):80.5 1(6/6):17 2(3/6):11 3(-2/6):12 3(4/6):4  alone {}
+     whole charges only: miss 8.4 at m 2e+13;  all: miss 8.38 at m 2e+13; never joined within 0.5
+3 120 127 10 9  k_Y 3.167  up [1, 1]  pairs 1(0/6):77.5 1(6/6):17 2(3/6):20 3(-2/6):7 3(4/6):6  alone {}
+     whole charges only: miss 9.1 at m 2e+12;  all: miss 9.13 at m 2e+12; never joined within 0.5
+3 120 127 10 9  k_Y 3.167  up [0, 0]  pairs 1(0/6):80.5 1(6/6):13 2(3/6):16 3(-2/6):12 3(4/6):2 Q(1/6):1  alone {}
+     whole charges only: miss 7.0 at m 3e+13;  all: miss 7.00 at m 3e+13; never joined within 0.5
+3 120 130 2 1  k_Y 3.167  up [0, 0]  pairs 1(0/6):71.5 1(6/6):21 2(3/6):18 3(-2/6):7 3(4/6):6  alone {}
+     whole charges only: miss 9.1 at m 2e+12;  all: miss 9.13 at m 2e+12; never joined within 0.5
+3 120 130 2 1  k_Y 3.167  up [3, 2]  pairs 1(0/6):83.5 1(6/6):17 2(3/6):14 3(-2/6):11 3(4/6):2  alone {}
+     whole charges only: miss 8.5 at m 2e+13;  all: miss 8.52 at m 2e+13; never joined within 0.5
+3 120 130 2 16  k_Y 3.167  up [0, 0]  pairs 1(0/6):83.5 1(6/6):14 2(3/6):14 3(-2/6):10 3(4/6):5  alone {}
+     whole charges only: miss 8.7 at m 9e+12;  all: miss 8.67 at m 9e+12; never joined within 0.5
+3 17 129 1 20  k_Y 3.667  up [2, 1]  pairs 1(0/6):85.5 1(6/6):25 2(3/6):15 3(-2/6):14 3(4/6):2  alone {}
+     whole charges only: miss 8.7 at m 5e+13;  all: miss 8.75 at m 5e+13; never joined within 0.5
+3 18 131 3 23  k_Y 3.667  up [0, 0]  pairs 1(0/6):43.5 1(6/6):30 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.8 at m 3e+13;  all: miss 7.80 at m 3e+13; never joined within 0.5
+3 18 131 3 23  k_Y 3.667  up [0, 0]  pairs 1(0/6):43.5 1(6/6):30 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.8 at m 3e+13;  all: miss 7.80 at m 3e+13; never joined within 0.5
+3 21 22 2 12  k_Y 3.667  up [0, 0]  pairs 1(0/6):76.5 1(6/6):26 2(3/6):13 3(-2/6):9 3(4/6):3  alone {}
+     whole charges only: miss 9.5 at m 7e+12;  all: miss 9.50 at m 7e+12; never joined within 0.5
+3 21 22 2 12  k_Y 3.667  up [0, 0]  pairs 1(0/6):83.5 1(6/6):19 2(3/6):13 3(-2/6):8 3(4/6):4  alone {}
+     whole charges only: miss 9.7 at m 5e+12;  all: miss 9.71 at m 5e+12; never joined within 0.5
+3 21 121 2 25  k_Y 3.667  up [0, 0]  pairs 1(0/6):69.5 1(6/6):24 2(3/6):16 3(-2/6):17 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 2e+14;  all: miss 7.29 at m 2e+14; never joined within 0.5
+3 22 47 1 10  k_Y 3.667  up [0, 0]  pairs 1(0/6):82.5 1(6/6):18 2(3/6):11 3(-2/6):11 3(4/6):7  alone {}
+     whole charges only: miss 9.2 at m 2e+13;  all: miss 9.16 at m 2e+13; never joined within 0.5
+3 22 47 1 10  k_Y 3.667  up [1, 1]  pairs 1(0/6):69.5 1(6/6):26 2(3/6):18 3(-2/6):8 3(4/6):7  alone {}
+     whole charges only: miss 9.7 at m 5e+12;  all: miss 9.71 at m 5e+12; never joined within 0.5
+3 22 129 1 5  k_Y 3.667  up [0, 0]  pairs 1(0/6):86.5 1(6/6):22 2(3/6):13 3(-2/6):9 3(4/6):3  alone {}
+     whole charges only: miss 9.5 at m 7e+12;  all: miss 9.50 at m 7e+12; never joined within 0.5
+3 22 137 1 17  k_Y 3.667  up [0, 0]  pairs 1(0/6):81.5 1(6/6):17 2(3/6):9 3(-2/6):12 3(4/6):6  alone {}
+     whole charges only: miss 9.4 at m 1e+13;  all: miss 9.35 at m 1e+13; never joined within 0.5
+3 22 137 1 17  k_Y 3.667  up [0, 0]  pairs 1(0/6):81.5 1(6/6):17 2(3/6):9 3(-2/6):12 3(4/6):6  alone {}
+     whole charges only: miss 9.4 at m 1e+13;  all: miss 9.35 at m 1e+13; never joined within 0.5
+3 24 127 5 16  k_Y 3.667  up [0, 0]  pairs 1(0/6):53.5 1(6/6):22 2(3/6):16 3(-2/6):7 3(4/6):1 Q(1/6):3  alone {}
+     whole charges only: miss 5.5 at m 2e+13;  all: miss 5.50 at m 2e+13; never joined within 0.5
+3 24 135 2 19  k_Y 3.667  up [0, 0]  pairs 1(0/6):53.5 1(6/6):22 2(3/6):16 3(-2/6):7 3(4/6):1 Q(1/6):3  alone {}
+     whole charges only: miss 5.5 at m 2e+13;  all: miss 5.50 at m 2e+13; never joined within 0.5
+3 26 131 3 15  k_Y 3.667  up [0, 0]  pairs 1(0/6):43.5 1(6/6):30 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.8 at m 3e+13;  all: miss 7.80 at m 3e+13; never joined within 0.5
+3 26 131 3 15  k_Y 3.667  up [0, 0]  pairs 1(0/6):43.5 1(6/6):30 2(3/6):14 3(-2/6):11 3(4/6):3 Q(1/6):1  alone {}
+     whole charges only: miss 7.8 at m 3e+13;  all: miss 7.80 at m 3e+13; never joined within 0.5
+3 38 133 2 16  k_Y 3.667  up [0, 0]  pairs 1(0/6):72.5 1(6/6):18 2(3/6):10 3(-2/6):12 3(4/6):7  alone {}
+     whole charges only: miss 9.1 at m 2e+13;  all: miss 9.12 at m 2e+13; never joined within 0.5
+3 38 133 2 16  k_Y 3.667  up [0, 0]  pairs 1(0/6):61.5 1(6/6):23 2(3/6):13 3(-2/6):15 3(4/6):2 Q(1/6):1  alone {}
+     whole charges only: miss 7.4 at m 1e+14;  all: miss 7.43 at m 1e+14; never joined within 0.5
+3 38 133 2 16  k_Y 3.667  up [0, 0]  pairs 1(0/6):71.5 1(6/6):13 2(3/6):13 3(-2/6):13 3(4/6):4 Q(1/6):1  alone {}
+     whole charges only: miss 7.6 at m 6e+13;  all: miss 7.60 at m 6e+13; never joined within 0.5
+3 38 133 2 16  k_Y 3.667  up [0, 0]  pairs 1(0/6):58.5 1(6/6):26 2(3/6):13 3(-2/6):10 3(4/6):7 Q(1/6):1  alone {}
+     whole charges only: miss 7.9 at m 2e+13;  all: miss 7.91 at m 2e+13; never joined within 0.5
+3 92 119 3 8  k_Y 3.667  up [2, 2]  pairs 1(0/6):76.5 1(6/6):19 2(3/6):9 3(-2/6):16 3(4/6):2  alone {}
+     whole charges only: miss 9.4 at m 1e+13;  all: miss 9.35 at m 1e+13; never joined within 0.5
+3 92 119 3 8  k_Y 3.667  up [2, 2]  pairs 1(0/6):76.5 1(6/6):19 2(3/6):9 3(-2/6):16 3(4/6):2  alone {}
+     whole charges only: miss 9.4 at m 1e+13;  all: miss 9.35 at m 1e+13; never joined within 0.5
+3 120 121 5 1  k_Y 3.667  up [0, 0]  pairs 1(0/6):79.5 1(6/6):20 2(3/6):16 3(-2/6):17 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 2e+14;  all: miss 7.29 at m 2e+14; never joined within 0.5
+3 120 121 5 1  k_Y 3.667  up [0, 0]  pairs 1(0/6):79.5 1(6/6):20 2(3/6):16 3(-2/6):17 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 2e+14;  all: miss 7.29 at m 2e+14; never joined within 0.5
+3 120 121 5 1  k_Y 3.667  up [0, 0]  pairs 1(0/6):79.5 1(6/6):20 2(3/6):16 3(-2/6):17 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 2e+14;  all: miss 7.29 at m 2e+14; never joined within 0.5
+3 120 121 5 1  k_Y 3.667  up [0, 0]  pairs 1(0/6):79.5 1(6/6):20 2(3/6):16 3(-2/6):17 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.3 at m 2e+14;  all: miss 7.29 at m 2e+14; never joined within 0.5
+3 120 126 2 12  k_Y 3.667  up [0, 0]  pairs 1(0/6):71.5 1(6/6):16 2(3/6):16 3(-2/6):13 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.6 at m 6e+13;  all: miss 7.60 at m 6e+13; never joined within 0.5
+3 120 126 2 12  k_Y 3.667  up [0, 0]  pairs 1(0/6):71.5 1(6/6):16 2(3/6):16 3(-2/6):13 3(4/6):1 Q(1/6):1  alone {}
+     whole charges only: miss 7.6 at m 6e+13;  all: miss 7.60 at m 6e+13; never joined within 0.5
+3 120 135 2 9  k_Y 3.667  up [0, 0]  pairs 1(0/6):82.5 1(6/6):18 2(3/6):17 3(-2/6):7 3(4/6):5  alone {}
+     whole charges only: miss 9.9 at m 3e+12;  all: miss 9.90 at m 3e+12; never joined within 0.5
+3 123 128 8 8  k_Y 3.667  up [1, 1]  pairs 1(0/6):28.5 1(3/6):53 1(6/6):7 2(0/6):17 2(3/6):6 3(-5/6):1 3(-2/6):6 3(1/6):6 3(4/6):1  alone {}
+     whole charges only: miss 10.1 at m 2e+12;  all: miss 4.94 at m 9e+12; never joined within 0.5
+3 123 128 8 8  k_Y 3.667  up [1, 1]  pairs 1(0/6):67.5 1(6/6):21 2(3/6):23 3(-2/6):8 3(4/6):6  alone {}
+     whole charges only: miss 9.7 at m 5e+12;  all: miss 9.71 at m 5e+12; never joined within 0.5
+== fine
+3 22 137 4 10  k_Y 2.042
+   brake x 1, miss below 0.5: m 7.0e+10 to 2e+13 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.0, pairs at m {'2(0/6)': 2.57, '3(1/6)': 4.31, 'Q(1/6)': 1.0}
+   brake x 1, miss below 0.05: m 9.5e+10 to 2e+13 GeV; at the lowest 1/alpha 22.7, Higgs for equal values 125.2, pairs at m {'2(3/6)': 0.01, '2(0/6)': 3.08, '3(1/6)': 4.84, 'Q(1/6)': 1.0}
+   brake x 0.2, miss below 0.5: m 1.8e+10 to 1e+13 GeV; at the lowest 1/alpha 22.8, Higgs for equal values 124.3, pairs at m {'2(0/6)': 1.85, '3(1/6)': 3.54, 'Q(1/6)': 1.0}
+   brake x 0.2, miss below 0.05: m 2.6e+10 to 1e+13 GeV; at the lowest 1/alpha 22.3, Higgs for equal values 124.5, pairs at m {'2(3/6)': 0.01, '2(0/6)': 2.42, '3(1/6)': 4.13, 'Q(1/6)': 1.0}
+   brake x 5, miss below 0.5: m 2.6e+11 to 4e+13 GeV; at the lowest 1/alpha 23.5, Higgs for equal values 125.6, pairs at m {'2(0/6)': 3.28, '3(1/6)': 5.08, 'Q(1/6)': 1.0}
+   brake x 5, miss below 0.05: m 3.5e+11 to 3e+13 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.7, pairs at m {'2(0/6)': 3.87, '3(1/6)': 5.68, 'Q(1/6)': 1.0}
+   coloured or weak pairs 5 kinds, 31.0 pairs; check without removing any, 1/alpha 23: 0.3
+      without 2(3/6): least miss 0.00 at m 1e+11
+      without 2(0/6): least miss 2.24 at m 2e+11
+      without 3(-2/6): least miss 0.00 at m 1e+11
+      without 3(1/6): least miss 1.80 at m 2e+11
+      without Q(1/6): least miss 0.00 at m 1e+11
+3 119 123 8 11  k_Y 2.042
+   brake x 1, miss below 0.5: m 7.0e+10 to 7e+12 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.0, pairs at m {'2(0/6)': 5.57, '3(1/6)': 6.31}
+   brake x 1, miss below 0.05: m 9.5e+10 to 6e+12 GeV; at the lowest 1/alpha 22.7, Higgs for equal values 125.2, pairs at m {'2(0/6)': 6.07, '3(1/6)': 6.83, 'Q(-2/6)': 0.01}
+   brake x 0.2, miss below 0.5: m 1.8e+10 to 4e+12 GeV; at the lowest 1/alpha 22.8, Higgs for equal values 124.3, pairs at m {'2(0/6)': 4.85, '3(1/6)': 5.54}
+   brake x 0.2, miss below 0.05: m 2.6e+10 to 4e+12 GeV; at the lowest 1/alpha 22.3, Higgs for equal values 124.5, pairs at m {'2(0/6)': 5.39, '3(1/6)': 6.11, 'Q(-2/6)': 0.01}
+   brake x 5, miss below 0.5: m 2.6e+11 to 1e+13 GeV; at the lowest 1/alpha 23.5, Higgs for equal values 125.6, pairs at m {'2(0/6)': 6.28, '3(1/6)': 7.08}
+   brake x 5, miss below 0.05: m 3.5e+11 to 1e+13 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.7, pairs at m {'2(0/6)': 6.87, '3(1/6)': 7.68}
+   coloured or weak pairs 5 kinds, 33.0 pairs; check without removing any, 1/alpha 23: 0.3
+      without 2(3/6): least miss 0.00 at m 1e+11
+      without 2(0/6): least miss 3.06 at m 1e+11
+      without 3(-2/6): least miss 0.00 at m 1e+11
+      without 3(1/6): least miss 3.36 at m 6e+10
+      without Q(-2/6): least miss 0.00 at m 1e+11
+3 119 123 8 11  k_Y 2.042
+   brake x 1, miss below 0.5: m 7.0e+10 to 7e+12 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.0, pairs at m {'2(0/6)': 5.57, '3(1/6)': 6.31}
+   brake x 1, miss below 0.05: m 9.5e+10 to 6e+12 GeV; at the lowest 1/alpha 22.7, Higgs for equal values 125.2, pairs at m {'2(0/6)': 6.07, '3(1/6)': 6.83, 'Q(-2/6)': 0.01}
+   brake x 0.2, miss below 0.5: m 1.8e+10 to 4e+12 GeV; at the lowest 1/alpha 22.8, Higgs for equal values 124.3, pairs at m {'2(0/6)': 4.85, '3(1/6)': 5.54}
+   brake x 0.2, miss below 0.05: m 2.6e+10 to 4e+12 GeV; at the lowest 1/alpha 22.3, Higgs for equal values 124.5, pairs at m {'2(0/6)': 5.39, '3(1/6)': 6.11, 'Q(-2/6)': 0.01}
+   brake x 5, miss below 0.5: m 2.6e+11 to 1e+13 GeV; at the lowest 1/alpha 23.5, Higgs for equal values 125.6, pairs at m {'2(0/6)': 6.28, '3(1/6)': 7.08}
+   brake x 5, miss below 0.05: m 3.5e+11 to 1e+13 GeV; at the lowest 1/alpha 23.1, Higgs for equal values 125.7, pairs at m {'2(0/6)': 6.87, '3(1/6)': 7.68}
+   coloured or weak pairs 5 kinds, 33.0 pairs; check without removing any, 1/alpha 23: 0.3
+      without 2(3/6): least miss 0.00 at m 1e+11
+      without 2(0/6): least miss 3.06 at m 1e+11
+      without 3(-2/6): least miss 0.00 at m 1e+11
+      without 3(1/6): least miss 3.36 at m 6e+10
+      without Q(-2/6): least miss 0.00 at m 1e+11
+3 22 137 4 10  k_Y 2.167
+   brake x 1, miss below 0.5: m 1.6e+11 to 2e+13 GeV; at the lowest 1/alpha 22.0, Higgs for equal values 125.4, pairs at m {'2(0/6)': 3.54, '3(1/6)': 5.32, 'Q(1/6)': 1.0}
+   brake x 1, miss below 0.05: m 2.4e+11 to 2e+13 GeV; at the lowest 1/alpha 21.5, Higgs for equal values 125.6, pairs at m {'2(3/6)': 0.01, '2(0/6)': 4.24, '3(1/6)': 6.06, 'Q(1/6)': 1.0}
+   brake x 0.2, miss below 0.5: m 4.4e+10 to 1e+13 GeV; at the lowest 1/alpha 21.6, Higgs for equal values 124.8, pairs at m {'2(0/6)': 2.84, '3(1/6)': 4.56, 'Q(1/6)': 1.0}
+   brake x 0.2, miss below 0.05: m 6.4e+10 to 1e+13 GeV; at the lowest 1/alpha 21.1, Higgs for equal values 125.0, pairs at m {'2(3/6)': 0.04, '2(0/6)': 3.42, '3(1/6)': 5.2, 'Q(1/6)': 1.0}
+   brake x 5, miss below 0.5: m 6.4e+11 to 4e+13 GeV; at the lowest 1/alpha 22.3, Higgs for equal values 126.0, pairs at m {'2(0/6)': 4.54, '3(1/6)': 6.39, 'Q(1/6)': 1.0}
+   brake x 5, miss below 0.05: m 8.7e+11 to 3e+13 GeV; at the lowest 1/alpha 21.9, Higgs for equal values 126.1, pairs at m {'2(0/6)': 5.2, '3(1/6)': 7.07, 'Q(1/6)': 1.0}
+   coloured or weak pairs 5 kinds, 31.0 pairs; check without removing any, 1/alpha 23: 1.51
+      without 2(3/6): least miss 0.00 at m 2e+11
+      without 2(0/6): least miss 2.51 at m 2e+12
+      without 3(-2/6): least miss 0.00 at m 2e+11
+      without 3(1/6): least miss 3.36 at m 6e+10
+      without Q(1/6): least miss 0.09 at m 6e+12
+== higher
+3 22 137 4 10  k_Y 2.042  Q 4 u 3 Hu 4 neutral 85
+   with 1 neutral: allowed by the charges 40, also by the right-moving rule 40 {'12U+3': 8, '22U+2': 8}
+      4 products (1, 2, 3) unturned field is u plane 2 number 1.991
+      16 products (2, 2, 2) unturned field is u plane 2 number 1.581
+      4 products (1, 2, 3) unturned field is u plane 1 number 1.991
+      16 products (2, 2, 2) unturned field is u plane 1 number 1.581
+      Higgs 96 (sector T1): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1, 1, 1, 1, 1]
+      Higgs 256 (sector T2): 4 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [2, 2, 2, 2, 2, 2, 2, 2]
+      Higgs 257 (sector T2): 4 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [2, 2, 2, 2, 2, 2, 2, 2]
+      m 1.6e+11: measured top with equal Higgs values asks y_top / g at the string 0.94 (pairs near the string) to 0.85 (pairs at m)
+      m 7.0e+10: measured top with equal Higgs values asks y_top / g at the string 0.98 (pairs near the string) to 0.89 (pairs at m)
+   first-order masses of 3(1/6): rank 5 of 12
+   first-order masses of 2(0/6): rank 12 of 20
+   first-order masses of 3(-2/6): rank 3 of 5
+   first-order masses of Q(1/6): rank 1 of 1
+   first-order masses of 2(3/6): rank 2 of 4
+   pairs without a first-order mass: {'2(3/6)': 1, '2(0/6)': 4.0, '3(-2/6)': 2, '3(1/6)': 7}  least miss 1.62 at m 6e+10 ((('2', 3.0), 0.99), (('2', 0.0), 4.0), (('3', 1.0), 5.73))  never within 0.5
+3 119 123 8 11  k_Y 2.042  Q 3 u 3 Hu 3 neutral 71
+   with 1 neutral: allowed by the charges 0, also by the right-moving rule 0 {}
+   with 2 neutral: allowed by the charges 9, also by the right-moving rule 9 {'222+33': 3}
+   first-order masses of 3(1/6): rank 1 of 9
+   first-order masses of 2(0/6): rank 18 of 36
+   first-order masses of 3(-2/6): rank 2 of 3
+   first-order masses of 2(3/6): rank 0 of 3
+   pairs without a first-order mass: {'2(3/6)': 2, '2(0/6)': 9.0, '3(-2/6)': 1, '3(1/6)': 8, 'Q(-2/6)': 1}  least miss 0.00 at m 1e+12 ((('1', 3.0), 1.1), (('2', 3.0), 2.0), (('2', 0.0), 5.06), (('3', -2.0), 1.0), (('3', 1.0), 7.99), (('Q', -2.0), 1.0))  within 0.5: m 7e+10 to 2e+12
+3 119 123 8 11  k_Y 2.042  Q 3 u 3 Hu 3 neutral 71
+   with 1 neutral: allowed by the charges 0, also by the right-moving rule 0 {}
+   with 2 neutral: allowed by the charges 9, also by the right-moving rule 9 {'222+33': 3}
+   first-order masses of 3(1/6): rank 1 of 9
+   first-order masses of 2(0/6): rank 18 of 36
+   first-order masses of 3(-2/6): rank 2 of 3
+   first-order masses of 2(3/6): rank 0 of 3
+   pairs without a first-order mass: {'2(3/6)': 2, '2(0/6)': 9.0, '3(-2/6)': 1, '3(1/6)': 8, 'Q(-2/6)': 1}  least miss 0.00 at m 1e+12 ((('1', 3.0), 1.1), (('2', 3.0), 2.0), (('2', 0.0), 5.06), (('3', -2.0), 1.0), (('3', 1.0), 7.99), (('Q', -2.0), 1.0))  within 0.5: m 7e+10 to 2e+12
+3 22 137 4 10  k_Y 2.167  Q 4 u 3 Hu 7 neutral 69
+   with 1 neutral: allowed by the charges 24, also by the right-moving rule 24 {'23U+1': 4}
+      12 products (1, 2, 3) unturned field is Hu plane 2 number 1.991
+      12 products (1, 2, 3) unturned field is Hu plane 1 number 1.991
+      Higgs 32 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      Higgs 33 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      Higgs 44 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      Higgs 45 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      Higgs 46 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      Higgs 47 (sector T0): 2 neutral fields, up quarks with mass 1, neutral fields per pair (Q, u) [1, 1, 1, 1]
+      m 2.4e+11: measured top with equal Higgs values asks y_top / g at the string 0.92 (pairs near the string) to 0.83 (pairs at m)
+      m 1.6e+11: measured top with equal Higgs values asks y_top / g at the string 0.94 (pairs near the string) to 0.85 (pairs at m)
+   first-order masses of 3(1/6): rank 9 of 14
+   first-order masses of 2(0/6): rank 0 of 14
+   first-order masses of 3(-2/6): rank 0 of 3
+   first-order masses of Q(1/6): rank 1 of 1
+   first-order masses of 2(3/6): rank 2 of 7
+   pairs without a first-order mass: {'2(3/6)': 4, '2(0/6)': 7.0, '3(-2/6)': 3, '3(1/6)': 5}  least miss 1.13 at m 3e+11 ((('2', 0.0), 6.96), (('3', -2.0), 2.77), (('3', 1.0), 5.0))  never within 0.5

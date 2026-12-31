@@ -14,6 +14,7 @@ from nosusy_z3_class import e6_roots, kac, simple
 
 H = Fr(1, 2)
 ROOT = pathlib.Path(__file__).resolve().parents[3] / "local/ten"
+ROOT.mkdir(parents=True, exist_ok=True)
 FILE = ROOT / "parts.pkl"
 DS = [(0, 0, 0), (H, H, 0), (H, 0, H), (0, H, H)]
 
@@ -216,6 +217,9 @@ def turn6():
     good = np.argwhere(ok & vd & (np.abs(tot[..., 0] - 26) < .1))
     print("left", len(good))
     np.save(ROOT / "good.npy", good)
+    rest = np.argwhere(ok & vd & (tot[..., 0] > 26.1))
+    np.save(ROOT / "rest.npy", rest)
+    print("with least norm 38 or 50 (no 16 and no ten in class 1)", len(rest))
 
 
 VV, DV = np.array([0, 0, 0, 0, 0, 2, 3, 3]) / 6, np.array([.5, .5, 0, 0, 0, .5, .5, 0])
@@ -258,15 +262,16 @@ def rights():
                         h = r[i, 0]
                         g = -K[j] @ x - r[i] @ v
                         y = (int(c6[j]), g + aa / 2 * (x @ x + v @ v), -r[i] @ f + al / 2)
+                        lab = tuple(np.round(6 * np.r_[S @ K[j], r[i, 1:]]).astype(int).tolist())       # six labels of E6 and the three planes, in sixths
                         if e < .999:
                             T.append((*y, round(1 + e, 6)))
                         elif kind == "b" and abs(h) < .01:
-                            L.append(("s", *y))
+                            L.append(("s", *y, lab))
                         elif kind == "b":
                             if h > 0:
-                                L.append(("v", *y))
+                                L.append(("v", *y, lab))
                         elif h < 0:
-                            L.append(("f", *y))
+                            L.append(("f", *y, lab))
             out[a, al], tach[a, al] = L, T
     return out, tach
 
@@ -316,8 +321,8 @@ class Six:
                     if not len(J):
                         continue
                     p, c, pv, pd = J[:, :22], J[:, 22].astype(int), J[:, 23], J[:, 24]
-                    cnt = C((k, cl, round(g, 6), round(h, 6)) for k, cl, g, h in ((z if not st else ("t", *z[:3])) for z in lst if st == 0 or z[3] == top))
-                    for (k, cl, g, h), m in cnt.items():
+                    cnt = C((k, cl, round(g, 6), round(h, 6), q) for k, cl, g, h, q in ((z if not st else ("t", *z[:3], ())) for z in lst if st == 0 or z[3] == top))
+                    for (k, cl, g, h, q), m in cnt.items():
                         pg = pv + g - aa * V_2 / 2 - al * vd / 2 + eps * al / 2
                         ps = pd + h - aa * vd / 2 - al * d_2 / 2 + eps * aa / 2
                         ok = (c == cl) & (np.abs(pg - np.round(pg)) < 1e-4) & (np.abs(ps - np.round(ps)) < 1e-4)
@@ -325,7 +330,7 @@ class Six:
                         if k == "t":
                             self.tach += int(ok.sum()) * m
                         else:
-                            {"f": self.f, "s": self.b, "v": self.g}[k].extend((a, al, m, tuple(np.round(y, 9) + 0.)) for y in p[ok])
+                            {"f": self.f, "s": self.b, "v": self.g}[k].extend((a, al, m, (*(np.round(y, 9) + 0.), *q)) for y in p[ok])
         self.F, self.S, self.G = (self.pack(x) for x in (self.f, self.b, self.g))
 
     @staticmethod
@@ -349,7 +354,8 @@ class Six:
         o = type("Fields", (), {})()
         k = list(c)
         o.a, o.s, o.m = np.array([x[0] for x in k], int), np.array([x[1] for x in k], int), np.array([c[x] for x in k], int)
-        o.X = np.array([x[2] for x in k], float).reshape(len(k), 22)
+        o.X = np.array([x[2][:22] for x in k], float).reshape(len(k), 22)
+        o.R = np.array([x[2][22:] for x in k], int).reshape(len(k), 9)                # right labels
         return o
 
     def anomaly(self):
@@ -373,21 +379,301 @@ def show(st):
     return f, b, (f["4A"] - f["4bA"], f["4bB"] - f["4B"])
 
 
-def strings6(first="0", last="9999"):
+def strings6(first="0", last="9999", name="good"):
     """the hidden parts left by turn6, both signs: tachyons, anomaly, families, tens"""
     e8, r8, e6, c6, r6 = lat()
     (A, B), RT = parts(), rights()
     print("right movers, massless (kind: number) by class of turn and division", {k: dict(C(x[0] for x in v)) for k, v in RT[0].items()}, "\n energies of the tachyon doors (left norm)", {k: sorted({x[3] for x in v}) for k, v in RT[1].items() if v})
     out = C()
-    for i, j in np.load(ROOT / "good.npy")[int(first):int(last)]:
+    for i, j in np.load(ROOT / f"{name}.npy")[int(first):int(last)]:
         for eps in (0, 1):
             st = Six(A[i][0], A[i][1], B[j][0], B[j][1], eps, RT)
             f, b, fam = show(st)
+            assert abs(st.V[0] @ st.V[0] - 22 / 36) < 1e-9
             out[str((st.tach, fam)), str({k: (f[k], b[k]) for k in f if f[k] or b[k]})] += 1
             if not out.total() % 100:
                 print("control: anomaly", st.anomaly(), "roots", len(st.G.X), flush=True)
     for (k, c), n in sorted(out.items()):
         print(n, "x tachyons, families", k, c)
+
+
+def weights(o, alg):
+    """fields as highest weights: {(visible p5 as dimension label, hidden weight by factor): copies}, by class of turn and division"""
+    out = C()
+    for i in range(len(o.m)):
+        w = [np.round(a @ o.X[i]).astype(int) for _, a in alg]
+        if all((x >= 0).all() for x in w):
+            out[tuple(tuple(x.tolist()) for x in w), int(o.a[i]), int(o.s[i])] += int(o.m[i])
+    return out
+
+
+def three(tens="6"):
+    """three families, all tens of kind A: group, shifts and fields with their hidden charge"""
+    from nosusy_z3_class import algebra
+    (A, B), RT, n = parts(), rights(), 0
+    seen = C()
+    for i, j in np.load(ROOT / "good.npy"):
+        for eps in (0, 1):
+            st = Six(A[i][0], A[i][1], B[j][0], B[j][1], eps, RT)
+            f, b, fam = show(st)
+            if fam == (3, 3) and f["(6)"] == int(tens) and b["(6)"] == 0:
+                alg = algebra(st.G.X)
+                nm = [(k, len(a)) for k, a in alg]
+                F = {k: v for k, v in sorted(weights(st.F, alg).items())}
+                key = (str(nm), str(sorted((k[0], v) for k, v in F.items())))
+                seen[key] += 1
+                if seen[key] == 1:
+                    print("string", i, j, eps, "Kac labels", A[i][2], B[j][2], "group", nm, "anomaly", st.anomaly()[0] < 1e-6, "|trace|", round(st.anomaly()[1], 3))
+                    print("  V", [np.round(12 * x, 3).tolist() for x in st.V[:2]], "\n  d", [np.round(4 * x, 3).tolist() for x in st.d[:2]])
+                    if n < 2:
+                        for k, v in F.items():
+                            print("   ", v, "x", k)
+                    n += 1
+    print("different", len(seen), "of", seen.total())
+
+
+def d19(eps=0):
+    """the only content with three families and six tens of kind A"""
+    A, B = parts()
+    return Six(A[35][0], A[35][1], B[68][0], B[68][1], eps, rights())
+
+
+class Rule:
+    """exact selection rule: a mass term of two fermions with scalars exists at some order if left charges and right labels add to zero with picture changes f = (root; -+e_i) of the supercurrent, one for each scalar after the first"""
+
+    def __init__(self):
+        *_, r6 = lat()
+        self.S = simple(r6, np.random.default_rng(3).normal(size=6))
+        ht = np.round(np.linalg.solve(self.S, np.ones(6)) @ r6.T).astype(int)
+        self.F = []
+        for i, v in enumerate((1, 1, -2)):
+            for sg in (1, -1):
+                for r in r6[(ht + sg * v) % 6 == 0]:
+                    self.F.append([0] * 22 + np.round(6 * self.S @ r).astype(int).tolist() + [6 * sg * (i == j) for j in range(3)])
+        self.F = np.array(self.F)
+
+    def raw(self, o):
+        x = np.c_[12 * o.X[:, :16], 6 * o.X[:, 16:] @ self.S.T]
+        y = np.round(x).astype(int)
+        assert np.abs(x - y).max() < 1e-4
+        return np.c_[y, o.R]
+
+    def basis(self, G):
+        """echelon basis of the scalars G (raw rows)"""
+        n, out = 32, []
+        G = [[int(v) for v in x] + [1] for x in (*G, *self.F)] + [[0] * 31 + [2]]
+        for c in range(n):
+            piv = None
+            for g in [g for g in G if g[c]]:
+                if piv is None:
+                    piv = g
+                    continue
+                while g[c]:
+                    q = piv[c] // g[c]
+                    piv[:], g[:] = g[:], [x - q * y for x, y in zip(piv, g, strict=True)]
+            if piv is not None:
+                out.append((c, piv))
+                G = [g for g in G if g is not piv and any(g)]
+        return out
+
+    @staticmethod
+    def has(basis, t):
+        t = [-int(v) for v in t] + [1]
+        for c, b in basis:
+            if t[c] % b[c]:
+                return False
+            q = t[c] // b[c]
+            if q:
+                t = [x - q * y for x, y in zip(t, b, strict=True)]
+        return not any(t)
+
+
+def point(X):
+    """largest set of these scalars with D = 0 on the 22 Cartan charges, all sizes positive (linear program)"""
+    from scipy.optimize import linprog
+    n, on = len(X), np.zeros(len(X), bool)
+    z = linprog(-np.r_[np.zeros(n), np.ones(n)], A_eq=np.c_[X.T, np.zeros((22, n))], b_eq=np.zeros(22), A_ub=np.c_[-np.eye(n), np.eye(n)], b_ub=np.zeros(n), bounds=[(0, 100)] * n + [(0, 1)] * n)
+    if z.x is not None:
+        on = z.x[:n] > 1e-7
+    return on
+
+
+def look():
+    """D19: breakers, neutral scalars, tens, Yukawas at first order"""
+    from nosusy_z3_class import algebra
+    st, R = d19(), Rule()
+    print("anomaly", st.anomaly(), "| sum of charges of our forces", np.round(st.F.m @ st.F.X[:, :5], 6))
+    alg = algebra(st.G.X)
+    h = np.vstack([a for _, a in alg if np.abs(a[:, :5]).max() < 1e-6])
+    for nm, o in (("fermions", st.F), ("scalars", st.S)):
+        for k in ("4A", "4bA", "4B", "4bB", "(2,2)", "(6)"):
+            i = np.flatnonzero((np.abs(o.X[:, :5] - np.array(W5[k])) < 1e-4).all(1))
+            print(nm, k, [(int(o.a[j]), int(o.s[j]), int(o.m[j]), "hidden" if np.abs(h @ o.X[j]).max() > 1e-6 else "-") for j in i])
+    s = st.S
+    neu = (np.abs(s.X[:, :5]) < 1e-6).all(1)
+    print("neutral scalars (weights)", int(s.m[neu].sum()), "distinct", int(neu.sum()), "by class", dict(C(zip(s.a[neu].tolist(), s.s[neu].tolist(), strict=True))))
+    on = point(s.X[neu])
+    print("with D = 0:", int(on.sum()))
+    i = np.flatnonzero(neu)[on]
+    B = R.basis(R.raw(s)[i])
+    fr = R.raw(st.F)
+    for nm, w in {**{k: W5[k] for k in ("(6)", "(6,2,2)", "2A", "2B")}, "4": W5["4"], "4A": W5["4A"], "4B": W5["4B"]}.items():
+        I, J = (np.flatnonzero((np.abs(st.F.X[:, :5] - g * np.array(w)) < 1e-4).all(1)) for g in (1, -1))
+        ok = np.array([[R.has(B, fr[a] + fr[b]) for b in J] for a in I])
+        a, b = (np.repeat(np.arange(len(x)), st.F.m[x]) for x in (I, J))
+        rng = np.random.default_rng(1)
+        print("massive at some order:", nm, int(np.linalg.matrix_rank(ok[np.ix_(a, b)] * rng.normal(size=(len(a), len(b))))), "of", len(a), len(b), flush=True)
+
+
+def left(first="0", last="9999", name="good"):
+    """every content with three families: half-charged weak doublets that no product of neutral scalars and breakers can pair (rank over all orders, sizes positive for all scalars)"""
+    (A, B), RT, R, seen = parts(), rights(), Rule(), {}
+    for i, j in np.load(ROOT / f"{name}.npy")[int(first):int(last)]:
+        for eps in (0, 1):
+            st = Six(A[i][0], A[i][1], B[j][0], B[j][1], eps, RT)
+            f, b, fam = show(st)
+            key = (f["(6)"], b["(6)"], f["2A"], f["2B"], b["2A"], b["2B"], f["4"])
+            if fam != (3, 3) or key in seen:
+                continue
+            seen[key] = 1
+            s, chi = st.S, st.S.R[:, 6:].sum(1) == -6
+            v5 = lambda w: (np.abs(s.X[:, :5] - np.array(w)) < 1e-4).all(1)
+            on = np.flatnonzero(chi & (v5((0,) * 5) | v5(W5["4B"]) | v5(-np.array(W5["4B"]))))
+            Z, fr, out = R.basis(R.raw(s)[on]), R.raw(st.F), {}
+            for nm in ("2A", "2B", "4", "(6)"):
+                w = np.array(W5[nm])
+                I, J = (np.flatnonzero((np.abs(st.F.X[:, :5] - g * w) < 1e-4).all(1)) for g in (1, -1))
+                ok = np.array([[R.has(Z, fr[a] + fr[c]) for c in J] for a in I])
+                out[nm] = len(I) - (int(np.linalg.matrix_rank(ok * np.random.default_rng(1).normal(size=ok.shape))) if len(I) else 0), len(I)
+            print("(6) fermions, scalars", key[:2], "| without mass at any order, of", out, "| hidden part", i, j, eps, flush=True)
+
+
+def forces():
+    """D19 with nothing fitted: six light (6), three married to the breaker at M_R, three d pairs at v_B^2 e^n / Ms; every other spare at v = e Ms; (6,2,2) at e^3 Ms as in build-few2"""
+    import build_color as K
+    MS = 2.9e17
+    # coefficient (weak, SU(4), right) of spares at v: 28 (2L), 28 (2R), 4 of (4) or (4b), one pair F_L and one pair F_R
+    # three (2L;2h) and three (2R;2h) never get mass (command look): 2 of weak and 2 of right taken out of p; under M_R they are doublets with Y = 0 and singlets with |Y| = 1/2
+    p = 2 / 3 * np.array([14 + 4, 2 + 2 + 2, 14 + 4])
+    K.ABOVE["half"], K.BELOW["half"] = np.array([2., 0, 2]), np.array([2 * 3 / 5, 2, 0])
+    print("spares at v (weak, SU(4), right)", np.round(p, 2), "W", round(p[0] - p[1], 2))
+    K.ABOVE["p"], K.BELOW["p"] = p, np.zeros(3)
+
+    def run(e, n, k=3, big=3, c=1., half=None):
+        MR = 1e13
+        for _ in range(15):
+            m = max(1e3, min(MR, c * (MR / .55)**2 * e**n / MS))
+            if half:
+                K.ABOVE["p"] = p - K.ABOVE["half"]
+            r = K.stair([("half", int(bool(half)), int(bool(half)), half or MS), ("p", 1, 0, MS * e), ("big", 1, 1, MS * e**big), ("six", 6, 0, 1e3), ("six", 0, 6 - k, m)])
+            if r is None or abs(r[0] / MR - 1) < .01:
+                break
+            MR = r[0]
+        return "none" if r is None else f"{r[3] - r[2]:+.1f} (M_R {r[0]:.0e}, d {m:.0e})"
+    for e in (.06, .17, .5):
+        print(f"e {e}:", {n: run(e, n) for n in (0, 1, 2, 3, 5)})
+    print("e 0.17, n = 1, the half-charged doublets at", {f"{m:.0e}": run(.17, 1, half=m) for m in (1e3, 1e6, 1e9, 1e12, 1e15)})
+    K.ABOVE["p"] = p
+    print("e 0.17, all six married at M_R:", run(.17, 0, 6), "| (6,2,2) at v:", run(.17, 1, big=1), "| coefficients 3, 1/3 with n = 1:", run(.17, 1, c=3), run(.17, 1, c=1 / 3))
+
+
+def sister():
+    """forces of the clean string with two tens: 28 (2L), 28 (2R), 4 of (4) or (4b), two pairs F_L and two F_R at v, (6,2,2) at e^3, the two (6) married at M_R"""
+    import build_color as K
+    p = 2 / 3 * np.array([14 + 8, 2 + 4 + 4, 14 + 8])
+    K.ABOVE["p"], K.BELOW["p"] = p, np.zeros(3)
+    for e in (.06, .17, .5):
+        r = K.stair([("p", 1, 0, 2.9e17 * e), ("big", 1, 1, 2.9e17 * e**3), ("six", 2, 0, 1e3)])
+        print(f"e {e}: {K.tell(r)}")
+
+
+def room():
+    """two order-three turns: is there a hidden part deep enough for the two visible blocks of z33 that do not grow to E6?  Needs `build_deep.py blocks` in $NOSUSY13 (a minute)"""
+    import build_deep as D
+    B, P8, P6, *_ = D.store("depth")
+    a, b = (np.array([[*x[3], *(np.array(x[4]) % (216, 216, 108)), round(16 * x[2])] for x in B[six]]) for six in (False, True))
+    tot, done = a[:, None] + b[None], []
+    for nm, v1, v2, d in (("doors 32, 24, 24", (0, 0, 4), (1, 1, 0), (.5, 0, .5)), ("doors 28, 24, 24", (0, 1, 1), (1, 0, 3), (0, .5, .5))):
+        x, y = (6 * np.array(v) for v in (v1, v2))                       # units 1/18 as in build_deep
+        dep = [int(36 * low((H, H, 0, 0, 0), [Fr(k * p + q, 3) + Fr(r).limit_denominator(4) for p, q, r in zip(v1, v2, d, strict=True)])) for k in range(3)]
+        deep = (tot[..., :3] + dep >= 72).all(2)
+        lev = np.all([(tot[..., 3 + i] + z) % m == 0 for i, (z, m) in enumerate(((x @ x, 216), (y @ y, 216), (x @ y, 108)))], axis=0)
+        d2 = (tot[..., 6] % 16 == 0) & (tot[..., 6] >= 16)
+        keep = np.argwhere(deep & lev & d2)
+        np.save(ROOT / f"room{len(done)}.npy", keep)
+        done.append(nm)
+        print(nm, dep, "| hidden parts deep enough", int(deep.sum()), "of", deep.size, "; also with the levels", int((deep & lev).sum()), "; and d^2 whole", int((deep & lev & d2).sum()), "| deepest hidden part, least door", int(tot[..., :3].min(2).max()))
+
+
+BLOCK3 = (((0, 0, 4), (1, 1, 0), (2, 0, 2)), ((0, 1, 1), (1, 0, 3), (0, 2, 2)))
+
+
+def make3(k, i, j, tor, B, P8, P6):
+    from build_deep import rep
+    from build_nosusytop import NoSusy
+    from build_planefam import ROOTS
+    v1, v2, d = ([0] * 5 + [6 * x for x in BLOCK3[k][0]], [0] * 5 + [6 * x for x in BLOCK3[k][1]], [2, 2, 0, 0, 0, *BLOCK3[k][2]])
+    v1, v2, d = rep(np.array(v1)), np.array(v2), np.array(d)
+    p, q = B[False][i], B[True][j]
+    V1, V2 = [v1, P8[p[0]][0], P6[q[0]][0]], [v2, P8[p[0]][1], P6[q[0]][1]]
+    r0 = next(r for r in ROOTS if r @ v1 // 12 % 2)
+    if sum(int(x @ y) for x, y in zip(V1, V2, strict=True)) // 108 % 2:
+        V2[0] = V2[0] + 9 * r0
+    return NoSusy(V1, V2, tor, [d, p[1], q[1]])
+
+
+def strings3(k, first="0", last="9999", seconds="100"):
+    """today's lattice, aligned visible block k: families and tens for the three phases"""
+    import time
+    import build_deep as D
+    t0, k = time.time(), int(k)
+    B, P8, P6, *_ = D.store("depth")
+    out, L = C(), np.load(ROOT / f"room{k}.npy")
+    for n in range(int(first), min(int(last), len(L))):
+        for tor in range(3):
+            st = make3(k, *L[n], tor, B, P8, P6)
+            f, b = ({x: int(o.m[(np.abs(o.X[:, :5] - np.array(w)) < 1e-4).all(1)].sum()) for x, w in W5.items()} for o in (st.f, st.b))
+            fam = f["4A"] - f["4bA"], f["4bB"] - f["4B"]
+            if n == int(first):
+                print("control", tor, "tachyons", len(st.tachyons), "anomaly", st.anomaly()[0] < 1e-9, f)
+            out[fam, (f["(6)"], b["(6)"]), (f["(2,2)"], b["(2,2)"])] += 1
+            if abs(fam[0]) == abs(fam[1]) == 3 and b["(6)"] == 0:
+                print("HIT", k, n, tor, fam, {x: (f[x], b[x]) for x in f if f[x] or b[x]}, flush=True)
+        if time.time() - t0 > float(seconds):
+            break
+    print("block", k, "done", first, "to", n, round(time.time() - t0), "s")
+    for x, m in sorted(out.items(), key=str):
+        print("  ", m, "x families, (6), (2,2)", x)
+
+
+HITS = [(0, n, t) for n, t in ((135, 0), (354, 0), (355, 0), (356, 0), (381, 0), (387, 0), (393, 0), (412, 0), (441, 0), (445, 0), (449, 0), (481, 2), (781, 0), (1117, 0))] + [(1, 45, 2), (1, 55, 1), (1, 65, 2), (1, 465, 1)]
+
+
+def gate3():
+    """every aligned string with three families of today's lattice: all (6) light, three of them married at M_R, the other d pairs at v_B^2 e^n / Ms, every other spare at v = 0.17 Ms, (6,2,2) at e^3 Ms; nothing fitted"""
+    import build_color as K
+    import build_deep as D
+    from nosusy_z3_class import algebra
+    MS, e = 2.9e17, .17
+    B, P8, P6, *_ = D.store("depth")
+    K.BELOW["p"] = np.zeros(3)
+    for k, n, tor in HITS:
+        st = make3(k, *np.load(ROOT / f"room{k}.npy")[n], tor, B, P8, P6)
+        f = {x: int(st.f.m[(np.abs(st.f.X[:, :5] - np.array(w)) < 1e-4).all(1)].sum()) for x, w in W5.items()}
+        s = {x: int(st.b.m[(np.abs(st.b.X[:, :5] - np.array(w)) < 1e-4).all(1)].sum()) for x, w in W5.items()}
+        fl, fr = (f["4A"] + f["4bA"] - 3) / 2, (f["4B"] + f["4bB"] - 3) / 2
+        q = 2 / 3 * np.array([f["2A"] / 2 + 4 * fl, (f["4"] + f["4b"]) / 2 + 2 * fl + 2 * fr, f["2B"] / 2 + 4 * fr])
+        K.ABOVE["p"], six, row = q, f["(6)"], []
+        for x in (0, 1, 2, 3, 5):
+            MR = 1e13
+            for _ in range(15):
+                m = max(1e3, min(MR, (MR / .55)**2 * e**x / MS))
+                r = K.stair([("p", 1, 0, MS * e), ("big", 1, 1, MS * e**3), ("six", six, 0, 1e3), ("six", 0, max(six - 3, 0), m)])
+                if r is None or abs(r[0] / MR - 1) < .01:
+                    break
+                MR = r[0]
+            row.append("none" if r is None else f"{r[3] - r[2]:+.1f}")
+        print(f"{k} {n} {tor} | (6) {six} | W {q[0] - q[1]:+.1f} | off for n = 0, 1, 2, 3, 5:", *row, f"| M_R {MR:.0e} d {m:.0e} | half-charged doublets {f['2A']} {f['2B']}, (4) {f['4']} | scalars 4A,4bA,4B,4bB", s["4A"], s["4bA"], s["4B"], s["4bB"], "| group", " ".join(a for a, _ in algebra(st.roots)), flush=True)
 
 
 if __name__ == "__main__":

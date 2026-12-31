@@ -3,14 +3,18 @@
 
 flat : rank of the forces left by D = 0 with one or two opposites (numerical check of the argument by hand)
 hand : one loop; one opposite (SU(3)^3 -M3-> colour x SU(2)L x SU(2)R x U(1) -m-> ours) and two opposites (SU(3)^3 -M3-> ours); m from a hidden force of size C, M3 = M (m/M)^(1/(2k-2))
+count I,J,D,M OUT : matter under the SU(3)^3 of the E6 for every line of one E6 mother that leaves it (2 to 3 minutes)
+read OUT ... : strings with all net matter in whole 27, their opposites, other pairs charged under two forces, loose pairs
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/build_four27.py COMMAND
 """
+import collections
 import itertools
 import math
+import pickle
 import sys
 
 import numpy as np
-from build_cube import P2, Z, plain, super_
+from build_cube import P2, Z, mother, plain, super_
 
 
 def lr(n, tri=0):
@@ -67,5 +71,43 @@ def hand():
                     print(f"     loose sets light above M3 {sets}, hidden size {C}: miss {best[0]:.2f} with order (27 opposite)^{best[1]}, m {best[2]:.0e}, M3 {best[3]:.0e}, 1/alpha at the string {best[4]:.1f}")
 
 
+def count(a, path):
+    L = mother(a)
+    O = L.classes()
+    ok, roots, out = L.closing(O)[2], [L.roots1(w)[1] for w in O[0]], []
+    for i, j, m, e in itertools.product([i for i, r in enumerate(roots) if len(r) == 18], range(len(O[1])), range(len(O[2])), range(3)):
+        if not ok[i, j, m]:
+            continue
+        x = L.Line([O[0][i], O[1][j], O[2][m]], L.ZZ[e])
+        X = x.fields()[1]
+        w = [np.round(X @ np.hstack([L.simple(z), np.zeros((2, X.shape[1] - 12))]).T).astype(int) for z in L.blocks(roots[i])]
+        hi = np.all([(z >= 0).all(1) for z in w], axis=0)
+        out.append(((i, j, m, e), dict(collections.Counter(tuple(tuple(z[k].tolist()) for z in w) for k in np.flatnonzero(hi))), sorted(L.name(b) for b in L.blocks(x.gauge()))))
+    pickle.dump(out, open(path, "wb"))
+
+
+def read(*paths):
+    T, B, O = (1, 0), (0, 1), (0, 0)
+    bar = lambda k: tuple(q[::-1] for q in k)
+    for p in paths:
+        R, bad = collections.defaultdict(list), 0
+        Z_ = pickle.load(open(p, "rb"))
+        for o, n, g in Z_:
+            found = []
+            for s in itertools.product((1, -1), repeat=2):
+                f = [tuple(q if t > 0 else q[::-1] for q, t in zip(k, (1, *s), strict=True)) for k in ((T, B, O), (O, T, B), (B, O, T))]
+                F = [(n.get(k, 0), n.get(bar(k), 0)) for k in f]
+                rest = {k: v for k, v in n.items() if k not in f and bar(k) not in f and k != (O, O, O)}
+                if len({x - y for x, y in F}) == 1 and all(v == rest.get(bar(k), 0) for k, v in rest.items()):
+                    found.append((abs(F[0][0] - F[0][1]), min(F[0]), sum(v for k, v in rest.items() if sum(map(sum, k)) > 1) // 2, sum(v for k, v in rest.items() if sum(map(sum, k)) == 1) // 6))
+            if found:
+                R[max(found)].append((o, [z[0] for z in g]))
+            else:
+                bad += 1
+        print(p.split("/")[-1], "strings", len(Z_), "; with net matter outside whole 27:", bad)
+        for k, v in sorted(R.items()):
+            print("   net 27, opposites, other double pairs, loose pairs of each force", k, "strings", len(v), "forces", sorted({" ".join(q[1]) for q in v}), "e.g.", v[0][0])
+
+
 if __name__ == "__main__":
-    {"flat": flat, "hand": hand}[sys.argv[1]]()
+    {"flat": flat, "hand": hand, "count": count, "read": read}[sys.argv[1]](*sys.argv[2:])

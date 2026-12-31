@@ -294,7 +294,7 @@ def color(k="10", point="local/nolock/point_10_0_0_3_0_48_0.12.pkl", mfile="loca
     for i in np.flatnonzero(hi & (hel == 6)):
         by[tuple(lab[i])].append(i)
     good0 = g.zero(neu)
-    for nm, S_, B_ in (("the 48", list(on), list(br)), ("all neutral ones that D = 0 allows", list(good0), [])):
+    for nm, S_, _b in (("the 48", list(on), list(br)), ("all neutral ones that D = 0 allows", list(good0), [])):
         O, done = Hol(p.b[S_], p.br[S_], 4), set()
         print("== values on:", nm, len(S_))
         for l in by:
@@ -311,7 +311,7 @@ def color(k="10", point="local/nolock/point_10_0_0_3_0_48_0.12.pkl", mfile="loca
                     if c:
                         T[x, y] = O.least(-(p.b[i] + p.b[c[0]]), -(p.br[i] + p.br[c[0]] - 6 * np.r_[np.zeros(6, int), 1, 1, 1]))
             print("  ", g.name(l), len(A_), "m^2", np.round(m2[A_], 4).tolist(), "|", g.name(cb), len(J), "m^2", np.round(m2[J], 4).tolist(), "| least orders", T.tolist(), flush=True)
-    q, m = p.b, len(neu)
+    q = p.b
     for nm, idx in (("all neutral", neu), ("the 48", np.array(on)), ("neutral and breakers", np.r_[neu, chs])):
         r = linprog(m2[idx], A_eq=np.vstack([q[idx].T, np.ones(len(idx))]), b_eq=np.r_[np.zeros(33), 1], bounds=[(0, None)] * len(idx), method="highs")
         if r.x is None:
@@ -333,7 +333,6 @@ def shift(k="10", mfile="local/loop20/masses_10_0_8_0.pkl", point="local/nolock/
     lab = np.round(p.b @ g.all.T).astype(int)
     kind = {i: g.name(tuple(lab[i])) for i in np.flatnonzero(hi & (hel == 6))}
     U = p.b - p.b @ g.span                                                  # charges outside SU(4) x SU(2) x SU(2) x SU(8)
-    allon = np.vstack([p.b[on]])
     for nm, sel in (("(4,2,1) and conjugates", ("(4,2,1;1)", "(4b,2,1;1)")), ("those and (6,1,1)", ("(4,2,1;1)", "(4b,2,1;1)", "(6,1,1;1)")), ("only (4,2,1), without its conjugate", ("(4,2,1;1)",))):
         idx = np.array([i for i, n in kind.items() if n in sel])
         r = linprog(np.r_[np.zeros(33), -1], A_ub=np.c_[-U[idx], np.ones(len(idx))], b_ub=m2[idx], bounds=[(None, None)] * 33 + [(None, 1)], method="highs")
@@ -364,5 +363,43 @@ def old(k="10", path="local/nolock/point_10_0_0_3_0_48_0.12.pkl", x="0.3,0.6"):
         close(k, 0, 0, 1, 0, 1, x, loop=lo, mfile=m)
 
 
+def clean(k, path, out, low=.02):
+    """D = 0 outside the diagonal: pairs of values on that differ by a root of the forces (same right labels), and the largest part of the point with none of them, D = 0 on the diagonal and all its breakers (mixed integer programme, as in build-end8)"""
+    import itertools
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    M = Mother(int(k))
+    _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[0]
+    s = NoSusy(M, d, *e).spectrum()
+    p = Place(s, readings(s)[three[0]])
+    on, br, l = pickle.load(open(path, "rb"))
+    ex, n, m = np.r_[on, br], len(on), len(br)
+    w, K = np.round(72 * p.b).astype(int), n + m
+    roots = {tuple(np.round(72 * x).astype(int)) for x in s.roots}
+    bad = [(a, b) for a, b in itertools.combinations(range(K), 2) if (p.br[ex[a]] == p.br[ex[b]]).all() and tuple(w[ex[a]] - w[ex[b]]) in roots]
+    print(path, "| values", n, "breakers", m, "| pairs that differ by a root", len(bad))
+    unit = np.r_[np.ones(n), np.full(m, 1e-2)]
+    A = np.zeros((len(bad), 2 * K))
+    for i, (a, b) in enumerate(bad):
+        A[i, K + a] = A[i, K + b] = 1
+    con = [LinearConstraint(np.c_[(p.b[ex] * unit[:, None]).T, np.zeros((33, K))], -1e-10, 1e-10), LinearConstraint(np.c_[np.eye(K), -np.eye(K)], -np.inf, 0), LinearConstraint(np.c_[np.eye(K), -float(low) * np.eye(K)], 0, np.inf)]
+    con += [LinearConstraint(A, -np.inf, 1)] if bad else []
+    r = milp(-np.r_[np.zeros(K), np.ones(K)], constraints=con, integrality=np.r_[np.zeros(K), np.ones(K)], bounds=Bounds(np.r_[np.zeros(2 * K - m), np.ones(m)], np.r_[np.full(K, 1.), np.ones(K)]), options=dict(time_limit=60))
+    if r.x is None:
+        print("no part of it with D = 0:", r.message)
+        return
+    y = r.x[K:] > .5
+    on2 = [int(i) for i in np.array(on)[y[:n]]]
+    print("largest part without pairs:", len(on2), "values and", int(y[n:].sum()), "breakers | largest D", np.abs((p.b[ex] * unit[:, None]).T @ r.x[:K]).max(), "| rank", np.linalg.matrix_rank(p.b[on], tol=1e-6), "->", np.linalg.matrix_rank(p.b[on2], tol=1e-6), on2)
+    pickle.dump((on2, list(br), l), open(out, "wb"))
+
+
+def one(k, path, x="0.3,0.6"):
+    """forces of one point, all scalars with their one-loop masses"""
+    z = pickle.load(open(path, "rb"))
+    pickle.dump(([], [z]), open(f"local/loop20/every_{k}_0_0_1_0.pkl", "wb"))
+    pickle.dump({z[2]: (0, 0)}, open(f"local/loop20/bound_{k}_0_0_1_0.pkl", "wb"))
+    close(k, 0, 0, 1, 0, 1, x, loop=1, mfile=f"local/loop20/masses_{k}_0_8_0.pkl")
+
+
 if __name__ == "__main__":
-    dict(every=every, close=close, old=old, signs=signs, shift=shift, color=color)[sys.argv[1]](*sys.argv[2:])
+    dict(clean=clean, one=one, every=every, close=close, old=old, signs=signs, shift=shift, color=color)[sys.argv[1]](*sys.argv[2:])

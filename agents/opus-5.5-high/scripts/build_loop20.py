@@ -270,7 +270,7 @@ def current():
     rng = np.random.default_rng(7)
     X = np.zeros(n + 6, complex)
     X[np.flatnonzero(gr == 1)] = rng.normal(size=(gr == 1).sum()) + 1j * rng.normal(size=(gr == 1).sum())
-    for i in range(20000):
+    for i in range(20000):  # noqa: B007
         G = br(X, dag(X))
         if np.abs(G).max() < 1e-12:
             break
@@ -303,7 +303,7 @@ def picture(K, r, r6, cur, x):
     """zero-picture vectors of the scalar with right vectors K, r (6 + 4): {(K', r'): coefficient}, weights normalised"""
     v = np.array([0, 1, 1, -2]) / 6
     out = []
-    for (pl, sg), c in cur.items():
+    for (pl, _sg), c in cur.items():
         # psi with unit -sg e_pl must go with grade so that the product is neutral: b.x + g v = whole
         for i in np.flatnonzero(np.abs(c) > 1e-9):
             for g in (1, -1):
@@ -479,7 +479,7 @@ def count(k, num):
     print(collections.Counter((tuple(int(x) for x in sec[i]), nm) for i, _, nm in cl))
 
 
-def masses(k, num, part="0", parts="1", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3"):
+def masses(k, num, part="0", parts="1", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3", only=""):
     """I'' of every multiplet (one of each conjugate pair); positive I'' = negative mass squared: m^2 / (g^2 M_s^2) = - I'' / (128 pi^4)"""
     S = Loop(k, num)
     S.s.spectrum()
@@ -497,6 +497,9 @@ def masses(k, num, part="0", parts="1", n1="8", n2="16", nx="5", ny="3", NX="8",
             todo.append((key(R[i]), int(i), [int(x) for x in mem], [pos[key(-p[x]), key(-R[x])] for x in mem], nm))
     todo.sort(key=lambda z: z[0])
     todo = todo[int(part)::int(parts)] if int(parts) > 1 else todo
+    if only:
+        ask = {int(x) for x in only.split(",")}
+        todo = [z for z in todo if ask & ({z[1]} | set(z[2]) | set(z[3]))]
     print("multiplets", len(todo), "scalars covered", len(done), "points", len(G.z), flush=True)
     fr, last, out, t0 = (lambda P: np.r_[P[:6] @ S.FR, P[6:]]), None, [], time.time()
     for kR, i, mem, con, nm in todo:
@@ -521,6 +524,27 @@ def same(*names):
         n = [len(s.out[q][0]) for q in "fsv"]
         rank = 22
         print(nm, "V", S.M.V, "signs", s.e, "2d", np.unique(np.round(2 * s.D, 3)).tolist()[:4], "| Z", np.round(z, 6), "| fermions, scalars, vectors", n, "bosons - fermions", n[1] + 2 * (n[2] + rank) + 4 - 2 * n[0], "| group", "+".join(sorted(f"{x}" for x, _, w in s.G)), flush=True)
+
+
+def fine(k, num, only="254,471,18,227,440,327,22,67,443,467"):
+    """the masses that decide, moving one thing at a time: step of the differences near z = 0, z grid, tau grid, height of the tail (with a tail at 4 and a step of 2e-3 round-off spoils everything: exp(8 pi) x 1e-16 / d^2)"""
+    S = Loop(k, num)
+    S.s.spectrum()
+    p, R, _sec, _cl = classes(S)
+    _, r6, cur = current()
+    fr = lambda P: np.r_[P[:6] @ S.FR, P[6:]]
+    base, more = dict(nx=5, ny=3, NX=8, NY=6), dict(nx=7, ny=4, NX=12, NY=8)
+    for nm, n1, n2, tail, d, kw in (("table with step 5e-3", 8, 16, 3., 5e-3, base), ("z grid 12 x 24", 12, 24, 3., 5e-3, base), ("tau grid", 8, 16, 3., 5e-3, more), ("tail 2.5", 8, 16, 2.5, 5e-3, base), ("tail 3.5", 8, 16, 3.5, 1.5e-2, base)):
+        G = Grid(n1, n2, tail, **kw)
+        G.z.reshape(-1, G.n)[:, 1:4] *= d / G.d
+        G.d = d
+        Bl = Blocks(S, G)
+        for i in map(int, only.split(",")):
+            Bl.lt.memo.clear()
+            Bl.rt.memo.clear()
+            Ps, _ = picture(R[i, :6], R[i, 6:], r6, cur, S.x)
+            m, c, *_ = G.total(*Bl.join(p[i] @ S.FL, [Bl.right([(fr(P), w) for P, w in Ps]), Bl.right([(fr(R[i]), 1.)])]))
+            print(nm, "|", i, "main", round(m.real, 2), "contact", round(c.real, 2), "| m^2 / g^2 M_s^2", round(-(m + c).real / (128 * PI**4), 5), flush=True)
 
 
 if __name__ == "__main__":

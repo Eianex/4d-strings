@@ -1,0 +1,46 @@
+FERMION (Dirac, c = 1 on each side).  norm^2 ~ t^(-p), both sides
+  all rings NS                           joining 2 -> 1                     N=120,240,480: 0.2046 0.2341 0.2435 | hand 0.2500
+  all rings NS                           opening 1 -> 2                     N=120,240,480: 0.2138 0.2388 0.2458 | hand 0.2500
+  strings 1 and 3 turned a third         joining 2 -> 1                     N=120,240,480: 0.2647 0.2579 0.2535 | hand 0.2500
+  strings 1 and 3 turned a third         opening 1 -> 2                     N=120,240,480: 0.2968 0.2724 0.2603 | hand 0.2500
+  1 turned a third, 2 by minus a third   joining 2 -> 1                     N=120,240,480: 0.3398 0.2873 0.2660 | hand 0.2500
+  1 turned a third, 2 by minus a third   opening 1 -> 2                     N=120,240,480: 0.2490 0.2479 0.2480 | hand 0.2500
+  three turned a third                   joining 2 -> 1                     N=120,240,480: 0.2188 0.2400 0.2460 | hand 0.2500
+  three turned a third                   opening 1 -> 2                     N=120,240,480: 0.2031 0.2327 0.2423 | hand 0.2500
+  strings 1 and 3 nearly R               joining 2 -> 1                     N=120,240,480: 0.3400 0.2875 0.2660 | hand 0.2500
+  strings 1 and 3 nearly R               opening 1 -> 2                     N=120,240,480: 0.2512 0.2486 0.2482 | hand 0.2500
+ONE LEG KEPT IN ITS LOWEST STATE, opening, all rings NS: local power p(x), x = t/N, chain spacing sent to 0
+  leg 1 kept: p(x) = [0.0097 0.0043 0.0009] at x = [0.011 0.028 0.071]; limit x -> 0 with 2, 3, 4 corrections [0.0203 0.0262 0.0286] | hand 0.0278
+  leg 2 kept: p(x) = [0.0071 0.002  0.0001] at x = [0.011 0.028 0.071]; limit x -> 0 with 2, 3, 4 corrections [0.0174 0.0267 0.03  ] | hand 0.0278
+POSITION (c = 1 on each side).  norm^2 ~ t^(-p); an open momentum in the neck adds (ln(s/t))^(-1/2)
+  N= 150  no open momentum: joining 0.2265, joining 1/3 + 0 -> 1/3 0.2549 | hand .2500;  d(X) at the joint adds 0.9041, 1.1758 (joining, opening) | hand 1
+          open momentum, slope of 1/(2(1/4 - p_local)) against ln(1/t), must be 1:  opening [0.95 1.03 1.1 ]  joining 1/3 + 1/3 [0.9  0.97 1.04]  opening into 1/3 + 1/3 [ 0.48  0.3  -0.1 ]
+  N= 300  no open momentum: joining 0.2411, joining 1/3 + 0 -> 1/3 0.2518 | hand .2500;  d(X) at the joint adds 0.9598, 1.0745 (joining, opening) | hand 1
+          open momentum, slope of 1/(2(1/4 - p_local)) against ln(1/t), must be 1:  opening [0.89 1.01 1.11]  joining 1/3 + 1/3 [0.86 0.97 1.05]  opening into 1/3 + 1/3 [0.67 0.58 0.22]
+  N= 600  no open momentum: joining 0.2463, joining 1/3 + 0 -> 1/3 0.2507 | hand .2500;  d(X) at the joint adds 0.9827, 1.0328 (joining, opening) | hand 1
+          open momentum, slope of 1/(2(1/4 - p_local)) against ln(1/t), must be 1:  opening [0.86 0.99 1.11]  joining 1/3 + 1/3 [0.84 0.96 1.06]  opening into 1/3 + 1/3 [0.74 0.74 0.44]
+CONTROL: k fermions created at the joint.  Extra power: weight on the smooth sheet, 1/2, 1, 4 for k = 1, 2, 4
+  N=120 joining: extra 0.211 0.490 -1.427
+  N=120 opening: extra 0.071 0.421 1.599
+  N=240 joining: extra 0.422 0.904 2.432
+  N=240 opening: extra 0.386 0.822 3.571
+  N=480 joining: extra 0.467 0.963 3.733
+  N=480 opening: extra 0.451 0.916 3.886
+ALL STATES: || exp(-t(H_out-E)) V exp(-s(H_in-E)) ||, one Dirac field, as the shorter time m -> 0; hand: m^(-1/8)
+  N=120 s = t: power 0.1121 (plain slope at the end 0.0909) | hand .1250
+  N=120 t = 3s: power 0.0999 (plain slope at the end 0.0688) | hand .1250
+  N=120 s = 3t: power 0.0943 (plain slope at the end 0.0687) | hand .1250
+  N=240 s = t: power 0.1124 (plain slope at the end 0.1123) | hand .1250
+  N=240 t = 3s: power 0.1184 (plain slope at the end 0.0993) | hand .1250
+  N=240 s = 3t: power 0.1178 (plain slope at the end 0.0991) | hand .1250
+  N=480 s = t: power 0.1124 (plain slope at the end 0.1230) | hand .1250
+  N=480 t = 3s: power 0.1183 (plain slope at the end 0.1153) | hand .1250
+  N=480 s = 3t: power 0.1180 (plain slope at the end 0.1152) | hand .1250
+LEVEL BY LEVEL (continuum, one position, ONE side, momenta 0, lengths 1/2 + 1/2; exact for levels < 192)
+  joining: largest |eigenvalue| of the exponent 0.8529 (< 1), smallest weight -9.1e-16
+     norm^2 below level n, power of n, n = 6 ... 191 doubling: [0.1389 0.1318 0.1283 0.1267 0.1268] | hand 1/8
+     the same with exp(+sqrt(level)) put by hand:              [0.986 1.542 2.435 3.706 5.495] (runs away)
+  opening: largest |eigenvalue| of the exponent 0.6030 (< 1), smallest weight 2.6e-10
+     norm^2 below level n, power of n, n = 6 ... 191 doubling: [0.0405 0.0484 0.055  0.0606 0.0655] | hand 1/8 - 1/(2 ln)
+     logarithm: slope of 1/(2(1/8 - power)) against ln n, must be 1: [0.88  0.887 0.906 0.922]
+     the same with exp(+sqrt(level)) put by hand:              [0.537 1.25  2.382 3.759 5.492] (runs away)

@@ -7,3 +7,5 @@
 - **Fuerzas.** A mano, un lazo: d y L solo entran por su diferencia, y queda una condición sobre las parejas Q y el octeto, que pesa como el triplete. La media geométrica de sus dos masas debe estar cerca de 10¹⁴ GeV. *No hace falta un octeto de 2 · 10¹⁰ GeV: eso suponía la pareja Q en la cuerda.* Muere si Q y octeto pesan demasiado en todo conjunto que pase lo anterior.
 - **Freno.** Muere si el producto de las masas ocultas baja el techo de 1/α por debajo de lo que piden las fuerzas.
 - **Equilibrio.** Muere el conjunto si una ecuación F = 0 tiene un solo producto.
+
+**Avance (sin cerrar).** De las 156 paridades, 39 son distintas en lo que cuenta. En 30 queda sin masa al menos una pareja oculta, a cualquier orden. *Quedan 9.* Con D = 0 y tamaños libres, las tres fuerzas y el freno pueden pedir el mismo 1/α, cerca de 19. Falta F = 0 con los coeficientes exactos.

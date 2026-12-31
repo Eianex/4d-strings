@@ -12,6 +12,7 @@ import numpy as np
 import build_btau_mix as bm
 import build_onlyus as O
 from build_light import *
+from scipy.optimize import linprog
 
 
 def need(path, point):

@@ -100,10 +100,10 @@ Fila 102 160 164 0. SU(4) × SU(2)_L × SU(2)_R, SU(8) y SU(4) ocultas, y factor
 |---|---|
 | Campos de mano izquierda | 412, de ellos 32 fraccionarios: dos (2_R, 8) |
 | Anomalías | cero en las cúbicas y mixtas; hay una U(1) anómala, un solo axión |
-| Familias | tres; más 3 parejas Q y 7 parejas u |
+| Familias | tres; más 3 parejas Q, 2 parejas (4,1,2) y cinco (6,1,1) (corregido en build-eight) |
 | Pareja para el Higgs | sí, (2_L, 2_R) |
-| Tops a primer orden | cinco términos Q u H con cinco Higgs distintos: uno pesado si se enciende uno solo |
-| u d d, Q L d, L L e | prohibidos a tres campos por SU(4). Con SU(4) rota pueden volver con un valor delante |
+| Tops a primer orden | tres términos Q u H con tres Higgs distintos: uno pesado si se enciende uno solo (corregido en build-eight) |
+| u d d, Q L d, L L e | prohibidos a tres campos por SU(4) dentro de las familias. Con un d de (6,1,1) existen a primer orden (corregido en build-eight) |
 | Romper SU(4) × SU(2)_R | hay parejas (4,1,2); D = 0 no está mirado |
 | SU(8) | tres 28 y cuatro 8: b = 13; si dos 28 se emparejan, 19 |
 

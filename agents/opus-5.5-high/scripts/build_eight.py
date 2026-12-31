@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E731, E741, N803, N806, UP031
+# ruff: noqa: B007, B023, E501, E731, E741, N803, N806, UP031
 r"""build-eight: charges, D = 0, parities and least orders of a string of build_noexo_string.py with SU(8) kept whole (report build-eight.md)
 
 A term of n fields is allowed by charges when sum p = 0, sum a = 0 mod 6, sum b = 0 mod 2 and every plane has a whole number, at least one, of units of H momentum.  Lower bound of the true order.
@@ -42,6 +42,15 @@ class Model:
         P, m = self.s.p[on], len(on)
         r = linprog(np.r_[np.zeros(m), -np.ones(m), 0], A_ub=np.hstack([-np.eye(m), np.eye(m), np.zeros((m, 1))]), b_ub=np.zeros(m), A_eq=np.hstack([P.T, np.zeros((33, m)), self.t[:, None]]), b_eq=np.zeros(33), bounds=[(0, None)] * m + [(0, 1)] * m + [(1e-3, None)], method="highs")
         return on[r.x[m:2 * m] > .5] if r.status == 0 else on[:0]
+
+
+def loop_size(M, on):
+    """least possible size of the largest value: the one-loop term of the anomalous charge, sum n p = -t with x^2 = g^2 M_P^2 / (192 pi^2 M_s^2) n.  Returns n (0 when there is no anomalous charge)"""
+    if (M.t**2).sum() < 1e-6:
+        return 0.
+    P, m = M.s.p[on], len(on)
+    r = linprog(np.r_[np.zeros(m), 1], A_ub=np.c_[np.eye(m), -np.ones(m)], b_ub=np.zeros(m), A_eq=np.c_[P.T, np.zeros(33)], b_eq=-M.t, bounds=[(0, None)] * (m + 1), method="highs")
+    return r.fun if r.status == 0 else 1e9
 
 
 class Terms:
@@ -407,7 +416,7 @@ def fit(extra, weak=0, vmax=1e10, light=1, breaker=1, vmin=1e6):
     z = np.concatenate([p, y[None]])
     h = np.ptp(z, axis=0) / 2
     h[(z.min(0) < 1) | (m < 1e3)] = 99
-    i = np.argsort(h.ravel())[:20000]
+    i = np.argsort(h.ravel())
     return [w for w in zip(*(q.ravel()[i] for q in (h, x, v, y, m, v8, *p)), strict=True) if w[0] < 99]
 
 
@@ -443,7 +452,11 @@ def low(path, *row, proton=True):
                         c[q] -= t
                         drop -= t
                     extra[z] = c
-                b = fit(extra, weak)
+                size = loop_size(M, on)
+                b = [w for w in fit(extra, weak) if w[1] ** 2 >= 4 * np.pi / w[3] * (MP / MS) ** 2 / (192 * np.pi**2) * size]
+                if not b:
+                    print("   no size x meets the one-loop term")
+                    continue
                 best.append((b[0][0], weak, lad))
                 print("  ", keep, "| best half spread %.2f at x %.3f, v %.1e, 1/alpha of the brake %.1f, superpartners %.1e, eights %.1e; 1/alpha of 4, L, R: %.1f %.1f %.1f" % b[0])
                 if proton:
@@ -462,7 +475,7 @@ def others(path, first="0", last="999", secs="280"):
     import contextlib
     import io
     import time
-    t0, done = time.time(), {}
+    t0 = time.time()
     for q, (_, r, V, W) in enumerate(B.rows(path)):
         if not int(first) <= q < int(last):
             continue
@@ -487,15 +500,21 @@ def others(path, first="0", last="999", secs="280"):
 SMB = {"Q": (2, 3, .2), "u": (1, 0, 1.6), "e": (0, 0, 1.2), "d": (1, 0, .4), "L": (0, 1, .6)}         # b of a pair under colour, weak, hypercharge
 
 
-def fit2(cnt, weak=0, brake=0):
+def fit2(cnt, weak=0, brake=0, loop=0, late=None):
     """SU(4) x SU(2)_R breaks at x M_s with the parity whole.  cnt = {kind: pairs with a mass at n = 0 .. 4 values, never (weigh as the superpartners)}.
     Unknown: x and the 1/alpha of SU(8) at the string.  Sorted by half the spread of colour, weak, hypercharge and SU(8) at the string"""
     W, L = 2 * np.pi, np.log
-    x, y = np.meshgrid(np.geomspace(1e-3, 1, 121), np.arange(4, 34, .1), indexing="ij")
+    x, y = np.meshgrid(np.geomspace(1e-4, 1, 161) if late is None else np.geomspace(.1, 1, 41), np.arange(4, 34, .1 if late is None else .25), indexing="ij")
     m = np.maximum(K0 * np.sqrt(y) * np.exp(-W * y / 6) * x ** (brake / 6), 1e3)          # S^6 carries x^brake
     v = x * MS
     p = np.array([8.47, 29.57, 59.0])[:, None, None] - np.array([-7, -19 / 6, 4.1])[:, None, None] / W * L(m / 91.2) - np.array([-3, 1, 6.6])[:, None, None] / W * L(MS / m)
     v8 = np.clip((2 * m * MP**2 / 6 / x) ** (1 / 3), m, MS)
+    if late is not None:                                                     # SU(4) x SU(2)_R breaks at a scale of its own, v = late x M_s; late = {kind: pairs whose mass needs one breaking value}
+        v = v * late["v"]
+        for z in "QuedL":
+            for n, k in enumerate(late[z]):
+                if k:
+                    p -= k * np.array(SMB[z])[:, None, None] / W * L(MS / np.maximum(v * x ** (n - 1), m))
     p[1] -= weak / 2 * L(MS / v8) / W
     p[2] -= .6 * (16 - weak) / 2 * L(MS / v8) / W
     for z, c in cnt.items():
@@ -507,8 +526,8 @@ def fit2(cnt, weak=0, brake=0):
     p -= d[:, None, None] / W * L(MS / np.maximum(v, m))
     z = np.concatenate([p, y[None]])
     h = np.ptp(z, axis=0) / 2
-    h[z.min(0) < 1] = 99
-    i = np.argsort(h.ravel())
+    h[(z.min(0) < 1) | (x**2 < 4 * np.pi / y * (MP / MS) ** 2 / (192 * np.pi**2) * loop)] = 99
+    i = np.argsort(h.ravel()) if late is None else [np.argmin(h)]
     return [w for w in zip(*(q.ravel()[i] for q in (h, x, v, y, m, v8, *p)), strict=True) if w[0] < 99]
 
 
@@ -594,9 +613,18 @@ def light_top(M, T, odd):
         return 9, 9
     O = np.array(orders(T, up, dn), float)
     O[O == 9] = 30
-    t = np.array([min((T.least(i, j, h) for i in Q for j in U), default=9) for h in up])
     full = lambda c: c[linear_sum_assignment(c)].sum() if len(c) else 0.
     cut = lambda i, h: np.delete(np.delete(O, i, 0), h, 1)
+
+    def lost(X, Y):
+        """how many values it costs that field i of X is in a light state, when the partners Y take their best mates"""
+        if not Y:
+            return np.zeros(len(X))
+        o = np.array(orders(T, X, Y), float)
+        o[o == 9] = 30
+        return np.array([full(np.delete(o, i, 0).T) - full(o.T) for i in range(len(X))])
+    a, b = lost(Q, [i for i in M.at["~Q"] if odd[i]]), lost(U, [i for i in M.at["~u"] if odd[i]])
+    t = np.array([min((T.least(i, j, h) + a[x] + b[y] for x, i in enumerate(Q) for y, j in enumerate(U)), default=9) for h in up])
     n = range(len(up))
     rest = {(i, h): full(cut(i, h)) for i in n for h in n}
     low = min(rest.values())
@@ -625,7 +653,7 @@ def high(path, first="0", last="999", show="2"):
             N = M.at["N"]
             g = np.vstack([w for _, w, l in s.G if l == 1])
             nu = N[(np.abs(s.p[N] @ g.T) > 1e-6).any(1)]
-            out, near = [], 99.
+            out, near, tops = [], 99., collections.defaultdict(list)
             lr = rules(M)[2] if len(nu) else []
             for odd, on, k in lr:
                 if k < 11 or not np.isin(on, nu).any():
@@ -643,18 +671,19 @@ def high(path, first="0", last="999", show="2"):
                     cnt[z] = c.tolist()
                 top = C(T.least(i, j, h) for i in M.at["Q"] if odd[i] for j in M.at["u"] if odd[j] for h in M.at["~L"] if not odd[h])
                 kinds, (lam, pf) = braking(M, T)
-                b = fit2(cnt, weak, lam + min(pf, 5))
+                lt = light_top(M, T, odd)
+                b = fit2(cnt, weak, lam + min(pf, 5), loop_size(M, on))
+                tops[float(lt[1]), "brake" if max(lam, pf) < 9 else "no brake"].append(round(float(b[0][0]), 2) if b else 99)
                 if b:
                     good = [z for z in b if z[0] < .5]
                     if not good:
                         near = min(near, b[0][0])
                         continue
                     w5 = dim5(M, T, odd)
-                    lt = light_top(M, T, odd)
                     live = [z for z in good[::max(1, len(good) // 12)] if proton(w5, z[1], z[4])[5] < 1]
                     out.append((b[0], len(on), cnt, dict(sorted(top.items())), (kinds, lam, pf), good, live, w5, lt))
             out.sort(key=lambda w: (w[8][1], w[4][1] + w[4][2] > 12, not w[6], -max([z[1] for z in w[6]], default=0), w[0][0]))
-            print(q, r, V, "+".join(f), "weak eights", weak, "neutral breakers", len(nu), "| rules", len(lr), "leave no force", sum(w[2] == 11 for w in lr), "and break SU(4) with an even field", sum(w[2] == 11 and np.isin(w[1], nu).any() for w in lr), "| forces within 0.5:", len(out), "| and light families may leave the proton alive:", sum(bool(w[6]) for w in out), "| and top at first order with the light Higgs, and a brake:", sum(w[8][1] == 0 and w[4][2] < 9 and w[4][1] < 9 and bool(w[6]) for w in out), "| top orders", dict(sorted(C(float(w[8][1]) for w in out).items())), "| best of the rest %.2f" % near, flush=True)
+            print(q, r, V, "+".join(f), "weak eights", weak, "neutral breakers", len(nu), "| rules", len(lr), "leave no force", sum(w[2] == 11 for w in lr), "and break SU(4) with an even field", sum(w[2] == 11 and np.isin(w[1], nu).any() for w in lr), "| forces within 0.5:", len(out), "| and light families may leave the proton alive:", sum(bool(w[6]) for w in out), "| and top at first order with the light Higgs, and a brake:", sum(w[8][1] == 0 and w[4][2] < 9 and w[4][1] < 9 and bool(w[6]) for w in out), "| rules by order of the light top and brake, with the half spread of the forces", {k: sorted(v) for k, v in sorted(tops.items())}, "| best of the rest %.2f" % near, flush=True)
             for w in out[: int(show)]:
                 z = w[6][0] if w[6] else w[0]
                 print("   x within 0.5: %.4f to %.4f" % tuple(g(z[1] for z in w[5]) for g in (min, max)), "| proton: x", sorted({round(float(z[1]), 4) for z in w[6]}), "| at x %.4f: order five, six worst %.1f %.1f, light %.1f %.1f, over bound worst %.0e light %.0e" % (z[1], *proton(w[7], z[1], z[4])), "direct", w[7][5])
@@ -691,5 +720,116 @@ def best(path, *row):
             print("  odd neutrals", len(Nv), "with a mass by n = 0..4 values", ladder(T, Nv, Nv), "| Q odd with ~Q odd", orders(T, P("Q", 1), P("~Q", 1)), "| even breaker's own mass", orders(T, P("u", 0), P("~u", 0)), flush=True)
 
 
+def null_y(S):
+    """direction of hypercharge: in the span of the roots of SU(5), orthogonal to colour and weak"""
+    q = np.linalg.qr(np.array([S[0], S[1], S[3]], float).T)[0]
+    y = S[2] - q @ (q.T @ S[2])
+    return y / np.linalg.norm(y)
+
+
+def two(path, first="0", last="999", show="3"):
+    """as high, with the values that break SU(4) x SU(2)_R of a smaller size v, free, and the others at the size x that the one-loop term asks for"""
+    for q, (_, r, V, W) in enumerate(B.rows(path)):
+        if not int(first) <= q < int(last):
+            continue
+        s, R = load(path, *r)
+        f = sorted(n for n, _, w in s.G if w == 1)
+        if "A7" not in [n for n, _, w in s.G if w == 2] or "D3" not in f or f.count("A1") < 2:
+            continue
+        for rd in R:
+            M = Model(s, rd)
+            weak = round(float((np.abs(s.p[s.b == 1] @ M.c) > .5).sum() / 2))
+            N = M.at["N"]
+            Y = null_y(M.S)
+            g = np.vstack([w for n, w, l in s.G if l == 1 and np.abs(w @ Y).max() > 1e-6])          # SU(4) and SU(2)_R: the ones that carry hypercharge
+            nu = N[(np.abs(s.p[N] @ g.T) > 1e-6).any(1)]
+            out, no = [], 0
+            for odd, on, k in rules(M)[2]:
+                br = on[np.isin(on, nu)]
+                if k < 11 or not len(br):
+                    continue
+                big = M.flat(on[~np.isin(on, br)])
+                if not len(big) or np.linalg.matrix_rank(s.p[big], tol=1e-6) < 10:
+                    no += 1
+                    continue
+                T, F = Terms(M, big, 4), Terms(M, on, 4)
+                cnt, late = {}, {}
+                for z in "QuedL":
+                    c, l_ = np.zeros(6, int), np.zeros(6, int)
+                    for par in (0, 1):
+                        X, Y = [i for i in M.at[z] if odd[i] == par], [i for i in M.at["~" + z] if odd[i] == par]
+                        l, a = ladder(T, X, Y), ladder(F, X, Y)
+                        c += [l[0], *np.diff(l).tolist(), 0]
+                        t = min(len(X), len(Y))
+                        e = np.maximum(np.array(a) - l[-1], 0)               # pairs that only the breaking values can give a mass
+                        l_ += [e[0], *np.diff(e).tolist(), t - l[-1] - e[-1]]
+                    if z in "ueL":
+                        w = l_ if l_.any() else c
+                        w[np.flatnonzero(w)[-1]] -= 1
+                    cnt[z], late[z] = c.tolist(), l_.tolist()
+                lam, pf = braking(M, T)[1]
+                lt, lf, ls = light_top(M, T, odd), light_top(M, F, odd), loop_size(M, big)
+                fits = [(v, b[0]) for v in np.geomspace(1e-9, 1, 28) if (b := fit2(cnt, weak, lam + min(pf, 5), ls, {"v": v, **late}))]
+                if not fits:
+                    continue
+                v, best = min(fits, key=lambda w: w[1][0])
+                vs = [w for w, z in fits if z[0] < .5]
+                out.append((best, v, vs, len(big), cnt, late, (lam, pf), lt, lf, on, odd))
+            out.sort(key=lambda w: (max(w[6]) > 8, w[0][0]))
+            print(q, r, V, "+".join(f), "weak eights", weak, "| rules", len(out), "with the loop term met without the breaking values; not met:", no, "| (order of the light top without and with breaking values, brake, half spread):", [(float(w[7][1]), float(w[8][1]), max(w[6]) < 9, round(float(w[0][0]), 2)) for w in out], flush=True)
+            for w in out[: int(show)]:
+                z = w[0]
+                print("   half spread %.2f x %.3f 1/alpha brake %.1f superpartners %.1e eights %.1e; colour, weak, Y %.1f %.1f %.1f" % (z[0], z[1], z[3], z[4], z[5], *z[6:]), "v %.1e" % (w[1] * z[1] * MS), "| within 0.5 for v from", ["%.0e" % (g(w[2]) * z[1] * MS) for g in (min, max)] if w[2] else None, "| big values", w[3], "| pairs", w[4], "| only with v", w[5], "| 28.8.8 twice, 28^4", w[6], "| light doublets order, top", w[7], w[8], flush=True)
+
+
+def winner(path, *row):
+    """the rule with a first-order top for the light Higgs, forces within 0.5 and a brake: families, triplets, and the window of x"""
+    s, R = load(path, *row)
+    for rd in R:
+        M = Model(s, rd)
+        weak = round(float((np.abs(s.p[s.b == 1] @ M.c) > .5).sum() / 2))
+        g = np.vstack([w for _, w, l in s.G if l == 1])
+        nu = M.at["N"][(np.abs(s.p[M.at["N"]] @ g.T) > 1e-6).any(1)]
+        for odd, on, k in rules(M)[2]:
+            if k < 11 or not np.isin(on, nu).any():
+                continue
+            T = Terms(M, on, 4)
+            lam, pf = braking(M, T)[1]
+            if max(lam, pf) > 8 or light_top(M, T, odd)[1] > 0:
+                continue
+            P = lambda z, q, odd=odd, M=M: [i for i in M.at[z] if odd[i] == q]
+            cnt = {}
+            for z in "QuedL":
+                c = np.zeros(6, int)
+                for par in (0, 1):
+                    l = ladder(T, P(z, par), P("~" + z, par))
+                    c += [l[0], *np.diff(l).tolist(), min(len(P(z, par)), len(P("~" + z, par))) - l[-1]]
+                if z in "ueL":
+                    c[np.flatnonzero(c)[-1]] -= 1
+                cnt[z] = c.tolist()
+            b = [w for w in fit2(cnt, weak, lam + pf, loop_size(M, on)) if w[0] < .5]
+            if not b:
+                continue
+            print("counts of fields", M.n)
+            print("values on", len(on), "breakers", [int(i) for i in on if i in nu], "28.8.8 twice, 28^4", lam, pf, "pairs", cnt)
+            seen = {}
+            for w in b:
+                seen.setdefault(round(float(w[1]), 6), w)
+            for x in sorted(seen)[::3]:
+                w = seen[x]
+                n = 2 + np.log(w[4] / MS) / np.log(x)
+                print("   x %.5f half spread %.2f 1/alpha: brake %.1f, colour, weak, Y %.1f %.1f %.1f | SU(4) breaks at %.1e, superpartners %.1e, eights %.1e | light doublets x^4 M %.1e | x = (m/M)^(1/(n-2)) for n = %.2f" % (x, w[0], w[3], *w[6:], x * MS, w[4], w[5], x**4 * MS, n))
+            w5 = dim5(M, T, odd)
+            for nm, A in zip(("Q Q ~D", "u e ~D", "Q L D", "u d D"), w5[:4], strict=True):
+                print("  ", nm, "triplet by triplet", [A[:, :, h].tolist() for h in range(A.shape[2])])
+            print("   D with ~D", w5[4].tolist(), "direct", w5[5])
+            up, dn, d4 = P("~L", 0), P("L", 0), P("L4", 0)
+            print("   H_u with H_d", orders(T, up, dn), "Q ~Q", orders(T, P("Q", 1), P("~Q", 1)), "u ~u", orders(T, P("u", 1), P("~u", 1)), "e ~e", orders(T, P("e", 1), P("~e", 1)), "d ~d", orders(T, P("d", 1), P("~d", 1)), "L ~L", orders(T, P("L", 1), P("~L", 1)))
+            print("   Q u H_u", [orders(T, P("Q", 1), P("u", 1), h) for h in up])
+            print("   Q d H_d", [orders(T, P("Q", 1), P("d", 1), h) for h in d4])
+            print("   e L H_d", [orders(T, P("L", 1), P("e", 1), h) for h in d4])
+            print("   u d d with odd fields (must be 9)", min(T.least(i, j, h) for i in P("u", 1) for j in P("d2", 1) for h in P("d3", 1)), flush=True)
+
+
 if __name__ == "__main__":
-    dict(look=look, parity=parity, three=three, low=low, others=others, high=high, best=best)[sys.argv[1]](*sys.argv[2:])
+    dict(look=look, parity=parity, three=three, low=low, others=others, high=high, best=best, winner=winner, two=two)[sys.argv[1]](*sys.argv[2:])

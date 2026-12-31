@@ -1,0 +1,11 @@
+1. element at level n; expected (24 - c)/12 (n^2 - 1) - 2(n + e - 1),
+   with a = 1 and e = interior level
+   c =  4: n = 1, 2, 3 -> 0 3 28/3
+   c = 12: n = 1, 2, 3 -> 0 1 4
+   c = 24: n = 1, 2, 3 -> 0 -2 -4
+2. same, minus the value for c = 24: the content drops out at n = 1
+   c =  4: 0 5 40/3
+   c = 12: 0 3 8
+3. one interior quantum e = 1, 2 inside the push, c = 24, n = 1, 2: change = -2e
+   e = 1: -2 -2
+   e = 2: -4 -4

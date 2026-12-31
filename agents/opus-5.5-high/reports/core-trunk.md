@@ -1,5 +1,7 @@
 # LA LEY (texto para el propietario)
 
+> **Nota del 31 de diciembre de 2026, integración 94.** **PRECISIÓN a la sección 4, punto 2.** «No los dos» cubría solo el color y la débil en el mismo lado. Si se reparten, ver R15261 ([core-split12](core-split12.md)). *El 4 no necesita que la cuerda sea de 24 + 12;* eso dice cuál es la nuestra (R15265).
+
 > **Nota del 31 de diciembre de 2026, integración 92.** **CORRECCIÓN:** «con un número impar no existe la mano» vale para un quark rápido (R14963).
 
 > **Nota del 30 de diciembre de 2026, integración 84.** La página para el propietario sigue diciendo «cuatro frases a mano». Hoy lo puesto a mano en la frase son dos palabras (R13140). Y 8 − 6 = 2 es una cuenta, no una causa (R13642).

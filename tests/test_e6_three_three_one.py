@@ -11026,3 +11026,91 @@ def test_r15080_r15166_integration_93():
     assert [12 - Fr(3, 2) * (d - 2) for d in (8, 6, 4)] == [3, 6, 9]
     assert "D = 8: room 3, carriers at most 6, simple forces ['A1']" in review
     assert 3 * Fr(1, 16) > Fr(1, 2) - Fr(6, 16) == Fr(1, 8)
+
+
+def test_r15140_r15308_integration_94():
+    """Integration 94: the numbers of its eight reports by hand."""
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-newidea and core-oneway: ways of joining = products of the ways of each side
+    ways = {24: {"E", "K"}, 12: {"E"}}
+    hands = {"E": {(1, 1, -1), (1, -1, -1)}, "K": {(1, 1, 1), (-1, -1, -1)}}
+    pairs = ((24, 24), (24, 12), (12, 12))
+
+    def joinings(left, right):
+        return {"".join(sorted(x + y)) for x in ways[left] for y in ways[right]}
+
+    assert [len(joinings(*p)) for p in pairs] == [3, 2, 1]  # sides, not dimensions
+    waves = [{w for w in joinings(*p) if hands[w[0]] & hands[w[1]]} for p in pairs]
+    assert [len(w) for w in waves] == [2, 1, 1]  # D = 4: a wave has one hand for both sides
+    one = text("core_oneway")
+    assert "4 wave 2 1 1 False branch 1" in one and "4 all 3 2 1 True branch 1" in one
+    assert "4 | 2 1 1 | False" in text("core_newidea")
+
+    # core-review18: closure on a heavy string misses by (c/12 + k - 2) n^3 - (c/12 - 2a) n
+    def gap(content, cost, level, n):
+        return (Fr(content, 12) + level - 2) * n**3 - (Fr(content, 12) - 2 * cost) * n
+
+    rows = ((24, Fr(1), 0), (12, Fr(1, 2), 1), (6, Fr(1, 4), Fr(5, 2)), (18, Fr(3, 4), Fr(3, 2)))
+    assert [[gap(*row, n) for n in (1, 2)] for row in rows] == [[0, 0], [0, 0], [1, 8], [1, 8]]
+    assert [2 * a + k for _, a, k in rows] == [2, 2, 3, 3]
+    review = text("core_review18")
+    assert "order 1, the pull has (p+)^2 or p+: 69 operators" in review
+    assert "6 of 6 + 6, u = graviton half: n = 1, weight of u 1/4, commutator 3" in review
+    assert [a for a in (Fr(i, 48) for i in range(1, 48)) if 4 * a * (1 - a) >= 1] == [Fr(1, 2)]
+
+    # core-lasttwo: weight of the joining, and the total that would change with the direction
+    weights = {(24, 24): 0, (24, 12): Fr(3, 2), (12, 12): 3, (18, 6): 3, (6, 6): Fr(9, 2)}
+    assert all(6 - Fr(x + y, 8) == w for (x, y), w in weights.items())
+    assert all(6 - 3 * Fr(x + y, 24) == w for (x, y), w in weights.items())
+    assert round(2 * math.sqrt(1 + 1), 2) == 2.83
+    assert "24 positions: -3.0000" in text("core_lasttwo")
+
+    # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
+    law = text("core_law4")
+    assert "draft: rows 12, pieces 20; imposed 9 rows" in law
+    assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
+    assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
+
+    # core-split12: quark on 12 + 12, room 15 - 3D/2, spin side allows (10 - D)/16
+    def weight(n, casimir, level):
+        return casimir / (level + n)
+
+    assert weight(3, Fr(4, 3), 1) + weight(2, Fr(3, 4), 1) == Fr(7, 12)
+    assert weight(3, Fr(4, 3), 1) + weight(2, Fr(3, 4), 2) == Fr(25, 48) > Fr(1, 2)
+    weak, colour = Fr(3, 16), Fr(1, 2)  # three and eight whole-moded carriers, 1/16 each
+    room = {d: 15 - Fr(3 * d, 2) for d in range(4, 11)}
+    split = [d for d in room if weak <= Fr(10 - d, 16) and room[d] >= 6]
+    assert split == [4, 5, 6] and all(colour > Fr(10 - d, 16) for d in room)
+    assert room[8] == 3 < 6
+    planck = 1.22e19
+    least = math.sqrt(4 * math.pi / 45) * planck / math.sqrt(32 * math.pi)
+    assert round(least / 1e17, 1) == 6.4 and round(2 * least / 1e18, 1) == 1.3
+
+    # core-threepulls: price of a pair, D = 8, 6, 5, 4, and N waves
+    def price(mean, waves=1):
+        return Fr(waves, 8) + mean**2 / (2 * (1 - Fr(waves, 4)))
+
+    assert [price(Fr(m, 4)) for m in (1, 3, 5)] == [Fr(1, 6), Fr(1, 2), Fr(7, 6)]
+    assert price(Fr(0), 2) == Fr(1, 4) and Fr(1, 2) == Fr(1, 6) + Fr(1, 3)
+    even = {8: Fr(4, 8), 6: Fr(2, 8), 4: Fr(1, 8) + Fr(1, 24)}
+    assert all(v == Fr(1, 10 - d) for d, v in even.items()) and Fr(2, 8) != Fr(1, 5)
+    assert Fr(1, 72) + Fr(1, 144) == Fr(1, 48)
+    three = text("core_threepulls")
+    assert "charge -1/2: 101 states, spin + charge = 1/6" in three
+    assert "spin   0 charge    0 price    0 rest 1/2" in three
+
+    # core-attack2: longitudinal tower, and one side of Green-Schwarz strings in D dimensions
+    assert [(d - 2) + (26 - d) for d in (4, 10, 25)] == [24, 24, 24]
+    assert [Fr(3 * (d - 2), 2) + 15 - Fr(3 * d, 2) for d in (4, 8)] == [12, 12]
+    green = {d: (Fr(3 * (d - 2), 2), Fr(d - 2, 16), Fr(d - 2, 8)) for d in (4, 6, 10)}
+    assert all(c == 24 * a for c, a, _ in green.values())
+    assert [2 * a + k for _, a, k in green.values()] == [Fr(1, 2), 1, 2]
+    assert [gap(c, a, k, 1) for c, a, k in green.values()] == [Fr(-3, 2), -1, 0]
+    assert "D = 25 True" in text("core_attack2")

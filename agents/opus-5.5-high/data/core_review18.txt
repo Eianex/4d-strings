@@ -1,0 +1,44 @@
+1. ALL LOCAL OPERATORS, graviton of helicity +2; d = left, D = right; Phi[own spin, side], weight w
+   order 0, the pull is (p+)^2: 18 operators, 1 left
+     w = 0: 1 dX+ DX+ Phi[+0, one]: powers of p+ [2], oscillators [0]
+   order 1, the pull has (p+)^2 or p+: 69 operators, 20 left
+     w = 0: 1 dX+ ddX+ Phi[+0, one]: no matrix element at all (total derivative)
+     w = 0: 1 dX+ DDX+ Phi[+0, one]: no matrix element at all (total derivative)
+     w = 0: 1 ddX+ DX+ Phi[+0, one]: no matrix element at all (total derivative)
+     w = 0: 1 DX+ DDX+ Phi[+0, one]: no matrix element at all (total derivative)
+     w = 1: 1 DDX+ Phi[+1, left]: no matrix element at all (total derivative)
+     w = 1: 1 ddX+ Phi[+1, left] + 1 dX+ dPhi[+1, left]: no matrix element at all (total derivative)
+     w = 1: 1 DX+ dPhi[+1, left]: no matrix element at all (total derivative)
+     w = 1: 1 DDX- Phi[+3, left]: no matrix element at all (total derivative)
+     w = 1: 1 ddX- Phi[+3, left] + 1 dX- dPhi[+3, left]: no matrix element at all (total derivative)
+     w = 1: 1 DX- dPhi[+3, left]: no matrix element at all (total derivative)
+     w = 1: 1 dX+ DX+ Phi[+0, left]: powers of p+ [1, 2], oscillators [0, 1]
+     w = 1: 1 ddX+ Phi[+1, right]: no matrix element at all (total derivative)
+     w = 1: 1 dX+ dPhi[+1, right]: no matrix element at all (total derivative)
+     w = 1: 1 DDX+ Phi[+1, right] + 1 DX+ dPhi[+1, right]: no matrix element at all (total derivative)
+     w = 1: 1 ddX- Phi[+3, right]: no matrix element at all (total derivative)
+     w = 1: 1 dX- dPhi[+3, right]: no matrix element at all (total derivative)
+     w = 1: 1 DDX- Phi[+3, right] + 1 DX- dPhi[+3, right]: no matrix element at all (total derivative)
+     w = 1: 1 dX+ DX+ Phi[+0, right]: powers of p+ [1, 2], oscillators [0, 1]
+     w = 2: 1 DX+ Phi[+1, left]: powers of p+ [1], oscillators [0]
+     w = 2: 1 dX+ Phi[+1, right]: powers of p+ [1], oscillators [0]
+2. A HEAVY STATE: <a1_-n u| [push1, push2] |a2_-n u> against 2 (L0 - cost) x rotation
+   24, u = lowest: n = 1, weight of u 0, commutator 0, relativity asks 0, mismatch 0
+   24, u = lowest: n = 2, weight of u 0, commutator 4, relativity asks 4, mismatch 0
+   12, u = graviton half, own spin 1: n = 1, weight of u 1/2, commutator 2, relativity asks 2, mismatch 0
+   12, u = graviton half, own spin 1: n = 2, weight of u 1/2, commutator 8, relativity asks 8, mismatch 0
+   6 of 6 + 6, u = graviton half: n = 1, weight of u 1/4, commutator 3, relativity asks 2, mismatch 1
+   6 of 6 + 6, u = graviton half: n = 2, weight of u 1/4, commutator 16, relativity asks 8, mismatch 8
+   6 of 6 + 6, u = other lowest, spin 1/2: n = 1, weight of u 1/4, commutator 3, relativity asks 2, mismatch 1
+   6 of 6 + 6, u = other lowest, spin 1/2: n = 2, weight of u 1/4, commutator 16, relativity asks 8, mismatch 8
+   the same with a neutral current of level 1: n = 1, weight of u 1/4, commutator 4, relativity asks 2, mismatch 2
+   the same with a neutral current of level 1: n = 2, weight of u 1/4, commutator 24, relativity asks 8, mismatch 16
+   18 of 18 + 6, u = graviton half, spin 3/2: n = 1, weight of u 3/4, commutator 3, relativity asks 2, mismatch 1
+   18 of 18 + 6, u = graviton half, spin 3/2: n = 2, weight of u 3/4, commutator 16, relativity asks 8, mismatch 8
+3. ONE SIDE: spin s from own spin needs level >= s^2/(2 cost); closure leaves level <= 2 - 2 cost
+   s = 1/2: costs below 1 that fit: 1/12 to 11/12 (steps of 1/48)
+   s = 1: costs below 1 that fit: 1/2 to 1/2 (steps of 1/48)
+   s = 3/2: costs below 1 that fit: none
+   s = 2: costs below 1 that fit: none
+   cost 3/4, s = 3/2: positivity alone accepts level 3/2 (weight 3/4); closure allows 1/2, and then own spin
+   alone weighs 9/4, so the rest would weigh -3/2: negative norms or energies

@@ -5,6 +5,8 @@
 
 # core-mattercost: lo que cuesta la materia
 
+> **Nota del 31 de diciembre de 2026, integración 94.** El precio 1/(2n) de R14440 es para dimensiones pares. En D = 5 no vale 1/5, sino 1/4 (R15305).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** R14441 aguanta con la izquierda también girada (R14623), con los mismos signos en todas las operaciones. Que baste la carga entera sin planos ya no es conjetura: R14741, con hipótesis.
 
 > **Nota del 31 de diciembre de 2026, integración 90.** **PRECISIÓN a R14441 y R14447** (`core-noplanes`, R14684, R14686): el 1/6 no es de toda la materia de una mano. Con los tres planos vale la prueba de este informe; que baste una carga común con valores enteros en los bosones, sin planos, es una conjetura (R14684).

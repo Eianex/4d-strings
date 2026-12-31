@@ -71,7 +71,7 @@ def amplitude(j, s, legs, momenta, sign=1, n=N):
         for k in sub:
             e = 1 if legs[k][1] == "in" else -1
             p = [u + e * v for u, v in zip(p, momenta[k], strict=True)]
-        d = -p[0] ** 2 + sum(v * v for v in p[1:]) + MASS2[x]
+        d = -(p[0] ** 2) + sum(v * v for v in p[1:]) + MASS2[x]
         return G(Fr(sign) / d)
 
     @cache
@@ -135,44 +135,41 @@ def broken(j, s, nin, nout, rng, species=None, sign=1, trials=6, n=N):
     return f"{bad}/{seen}"
 
 
-def rank_test(sizes, rng, n=2, samples=12):
-    """Rank of (R0), linearised at a world with (R), on independent changes of J and S.
+def rank_test(sizes, rng, n=2):
+    """Rank of (R0), linearised at a world with (R), on changes of S with J fixed.
 
-    Half of the changes keep (R) (J and S move together), so the most it can be is half.
+    Changes of J and S together that keep (R) are never seen, so nothing is lost by fixing J.
+    Samples: 40 collisions 2->2 and 10 collisions 2->3 (too few give a rank that is too small).
     """
     j = random_joinings(rng, n)
     s = adjoint(j)
-    keys = [("J", c, a, b) for c in range(n) for a in range(n) for b in range(a, n)]
-    keys += [("S", a, b, c) for c in range(n) for a in range(n) for b in range(a, n)]
+    keys = [(a, b, c) for c in range(n) for a in range(n) for b in range(a, n)]
     data = []
     for nin, nout in sizes:
-        for _ in range(samples):
+        for _ in range(40 if nin + nout == 4 else 10):
             sp = [rng.randrange(n) for _ in range(nin + nout)]
             data.append((nin, sp, random_momenta(rng, nin, nout)))
 
-    def defect(jj, ss):
+    def defect(ss):
         out = []
         for nin, sp, mom in data:
             go = [(x, "in" if k < nin else "out") for k, x in enumerate(sp)]
             back = [(x, "out" if k < nin else "in") for k, x in enumerate(sp)]
-            z = amplitude(jj, ss, go, mom, 1, n) - amplitude(jj, ss, back, mom, 1, n).conj()
+            z = amplitude(j, ss, go, mom, 1, n) - amplitude(j, ss, back, mom, 1, n).conj()
             out += [z.r, z.i]
         return out
 
     h = Fr(1, 10**9)
     cols = []
-    for kind, x, y, z in keys:
+    for a, b, c in keys:
         for d in (G(h), G(0, h)):
-            jj, ss = dict(j), dict(s)
-            t = jj if kind == "J" else ss
-            if kind == "J":
-                t[x, y, z] = t[x, z, y] = t[x, y, z] + d
-            else:
-                t[x, y, z] = t[y, x, z] = t[x, y, z] + d
-            cols.append([float(v / h) for v in defect(jj, ss)])
-    a = np.array(cols).T
-    a /= np.abs(a).max(axis=1, keepdims=True) + 1e-300
-    sv = np.linalg.svd(a, compute_uv=False)
+            ss = dict(s)
+            ss[a, b, c] = ss[b, a, c] = ss[a, b, c] + d
+            cols.append([float(v / h) for v in defect(ss)])
+    mat = np.array(cols).T
+    mat = mat[np.abs(mat).max(axis=1) > 1e-6]
+    mat /= np.abs(mat).max(axis=1, keepdims=True)
+    sv = np.linalg.svd(mat, compute_uv=False)
     r = int((sv > 1e-6 * sv[0]).sum())
     return r, len(cols), sv[r - 1] / sv[0], (sv[r] / sv[0] if r < len(sv) else 0.0)
 
@@ -221,10 +218,10 @@ def main():
         row = [broken(jj, ss, a, b, rng, sp, sg) for a, b in ((2, 2), (2, 3), (3, 3))]
         print(f"{name:50s} " + " ".join(f"{x:>6s}" for x in row))
 
-    print("\nrank of (R0) at a world with (R); 24 changes of J and S, 12 break (R)")
+    print("\nrank of (R0) at a world with (R); 12 real changes that break (R)")
     for sizes in (((2, 2),), ((2, 2), (2, 3))):
         r, n, last, nxt = rank_test(sizes, rng)
-        print(f"{sizes}: sees {r} of {n // 2}   (last kept {last:.1e}, first dropped {nxt:.1e})")
+        print(f"{sizes}: sees {r} of {n}   (last kept {last:.1e}, first dropped {nxt:.1e})")
 
 
 if __name__ == "__main__":

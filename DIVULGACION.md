@@ -1,6 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, duodécima entrada): qué es medir, qué es suponer, y qué parte del 24 aguanta
+## Lo último (31 de diciembre, decimotercera entrada): cómo se pone a prueba una lista de suposiciones
+
+**En una frase.** Hemos probado la lista de nuestra ley en una cuerda de verdad; una frase estaba mal escrita, la hemos arreglado pidiendo menos, y el resultado sigue igual: 4 dimensiones, con 11 condiciones y 8 suposiciones con nombre, y si falla una de las dos que solo quitan el 8, 4 u 8.
+
+### 1. ¿Por qué probar una lista en un ejemplo?
+
+Te doy tres pistas de un número:
+
+1. es par;
+2. es mayor que 10;
+3. es menor que 13.
+
+Busco uno que las cumpla: el 12. *Bien: la lista no está vacía.*
+
+Ahora cambio la tercera por «es menor que 11». Entre 10 y 11 no hay ningún número entero. Con esa lista puedo «demostrar» lo que quiera, porque no habla de nada. **Un ejemplo es la vacuna contra eso.**
+
+Nuestra ley es una lista así: *si una cuerda cumple esto, vive en 4 dimensiones.* La pregunta es si alguna cuerda de 4 dimensiones lo cumple.
+
+Tomamos una, M50-26. Tiene quarks y fuerza débil. *No es nuestro mundo:* sus quarks pesan lo que no deben. Sirve de ejemplo, como el 12.
+
+*Ojo: que el 12 cumpla las pistas no dice que las pistas sean ciertas.* Solo dice que no se contradicen.
+
+### 2. La frase que falló
+
+**Lo que decíamos.** Una cuerda muy corta se une a una larga. Desde lejos, la corta es casi un punto. La larga solo nota unos pocos detalles, y lo que falta por contar se va a cero al encoger la corta.
+
+**Lo que hicimos.** Encoger la corta y mirar lo que falta:
+
+| Tamaño de la corta | Falta, si la energía cambia | Falta, si la energía es igual |
+|---|---:|---:|
+| 1 / 1000 | 21 | 0,024 |
+| 1 / 100 000 | 35 | 0,0004 |
+| 1 / 10 000 000 | 49 | 0,000005 |
+
+En la columna de la derecha va a cero, como decíamos. En la del medio crece: de 21 a 35 van 14, y de 35 a 49 otros 14. **La frase, tal como estaba escrita, era falsa.** *(Calculado por código.)*
+
+**¿Qué es ese sobrante?** Piensa en una foto de dos trenes que se enganchan. Si no sé la hora exacta, me equivoco en dónde estaban. *No he entendido mal los trenes: tengo mal el reloj.* Aquí pasa lo mismo: el sobrante solo dice que la unión ocurrió un poco antes o un poco después.
+
+**¿Cuándo da igual el reloj?** Cuando la energía de antes y la de después son la misma. En el mundo cuántico, un estado de energía E late con un ritmo que depende de E. Con dos energías distintas, los latidos se desfasan y la hora importa. Con la misma, no se desfasan.
+
+*Y en un choque de verdad la energía siempre se conserva.* Así que basta con pedir la frase para esos casos.
+
+### 3. Pedir menos es mejor
+
+Compara dos frases:
+
+1. «Todos los trenes llegan puntuales».
+2. «Los trenes de la mañana llegan puntuales».
+
+La segunda pide menos: si la primera es cierta, la segunda también, y puede ser cierta aunque la primera falle. *Si yo solo viajo por la mañana, me basta con la segunda.*
+
+**Eso hemos hecho.** La prueba de la ley solo mira cuerdas en vuelo, con energía igual. Hemos repasado cada sitio donde se usa la frase, y ninguno cambia. *Ese repaso es del autor.*
+
+De paso salió otra frase que usábamos sin decirla: **lo que puede unirse se nota en algún choque.** Sin ella podría haber uniones que nadie viera nunca, y la prueba se rompe. Ahora se cuenta. La cuenta entera, en frases sueltas:
+
+> 28, luego 29, y ahora **30**
+
+*Que suba no es que la ley empeore.* Es que ahora se ve todo lo que siempre pidió.
+
+### 4. ¿Se puede pedir todavía menos?
+
+Hay tres ideas. **Ninguna está aceptada, y la cuenta no cambia por ellas.**
+
+- **Tragar y soltar.** Pedimos que una cuerda suelte a otra con la misma facilidad con que la traga. Bastaría con algo más corriente: *que las probabilidades de todo lo que puede pasar en un choque sumen 1.*
+- **Un número, el −2.** Dice en qué punto se empieza a notar la cuerda corta. Podría salir solo, de estirar las dos cuerdas a la vez, el doble cada una. *Lo que se ve en vuelo no debe cambiar.*
+- **La etiqueta escondida.** Pedimos que un trozo de cuerda no lleve una marca secreta. Quizá se deduce.
+
+Las ha leído alguien de nuestro propio modelo, y se sostienen; la tercera, con arreglos. *Astra, que es otro modelo, no las ha leído. Hasta entonces son propuestas.*
+
+**La segunda empezó mal.** Su primera versión quería ir más lejos, y un lector nuestro encontró un caso en que la receta decía 6 y la respuesta era 0. *Un solo caso así basta para tirarla.*
+
+### 5. Por qué el 8 no se va con choques sencillos
+
+Imagina una baraja a la que alguien ha quitado todas las cartas rojas. Juegas con negras contra negras y nunca notas nada. *Solo lo descubres si cuentas la baraja entera.*
+
+Lo hemos hecho con una cuerda de 8 dimensiones:
+
+1. tiramos todas las cuerdas que llevan cierta carga y nos quedamos con las neutras;
+2. dos neutras se unen y dan otra neutra, porque 0 + 0 = 0. *Los choques sencillos no notan que falta algo;*
+3. y ahí quedan quarks de una sola mano, como los nuestros, en 8 dimensiones.
+
+¿Cómo se cuenta la baraja? Con una cuerda que da una vuelta y se cierra. El dibujo es un neumático, y se puede cortar de dos maneras. *Con la baraja entera las dos dan lo mismo. Con la recortada, no.* *(Comprobado por código; que pase los choques sencillos, a mano.)*
+
+**Por eso la ley pide algo sobre vueltas cerradas para quitar el 8.** Si no se acepta, queda «4 u 8».
+
+### 6. ¿Qué tendría que haber en un mundo así?
+
+Con la misma lista, en 4 dimensiones, sale algo más:
+
+- **Dos compañeros del gravitón.** Cada lado de la cuerda gira +1 o −1. Sumo: 1 + 1 = 2 y −1 − 1 = −2 son el gravitón. Pero 1 − 1 = 0 y −1 + 1 = 0 son otras dos partículas, *sin giro*. Se llaman dilatón y axión.
+- **Copias que giran más.** Una vibración más en cada lado añade 1 + 1 = 2. El quark pasa de 1/2 a 5/2, el gluon de 1 a 3, el gravitón de 2 a 4. Pesan unas cien billones de veces más de lo que alcanza el LHC.
+
+*Esto está en los libros desde hace décadas, y hoy no se puede comprobar.* Uno de los compañeros, si no pesara nada, ya se habría visto. Algo tiene que darle masa, y nuestra ley no dice qué.
+
+### 7. Dos cuerdas que intentan ser nuestro mundo
+
+- **M56 y el quark más pesado.** Su top sale a 152 GeV, con un margen de 118 a 170. El de verdad pesa 172,6. *Se queda corta, aunque el margen es ancho.*
+- **M62 y una pareja que sobra.** Tiene dos partículas parecidas al Higgs que no hemos visto, así que deben pesar mucho. Su masa es una suma: 0,009 − 0,006 = 0,003, con un error de 0,004. *El error es mayor que el resultado: puede ser cero.* No lo sabemos.
+
+**Ninguna reproduce todavía un número medido.**
+
+### 8. ¿Cuánto hay que creerse?
+
+- **El resultado:** un argumento a mano. *Nadie ha comprobado si las ocho suposiciones son ciertas.*
+- **El ejemplo:** cumple la lista a orden más bajo, es decir, con la fuerza muy débil. Con una fuerza como la nuestra no lo sabemos. Lo ha mirado un solo autor.
+- **Quién lo ha leído:** versiones anteriores, dos lectores de nuestro modelo enteras y Astra por partes. Los últimos arreglos entran aquí sin lector.
+- **Lo que la ley no da:** por qué el mundo tiene estos quarks, ni el factor 1 + 3 de 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4.
+
+## 31 de diciembre (duodécima entrada): qué es medir, qué es suponer, y qué parte del 24 aguanta
+
+> **Al día, en la entrada siguiente:** el total de frases es 30, no 29.
 
 **En una frase.** Nuestra ley da 4 dimensiones con 11 condiciones y 8 suposiciones con nombre; si falla una de las dos que solo quitan el 8, da 4 u 8.
 

@@ -1,172 +1,162 @@
-**VEREDICTO: SÍ, PERO SOLO A MANO Y PARA D ≥ 5. (O) se puede cambiar por una frase mucho más débil: «por corta que sea la cuerda que se une, su golpe no crece más deprisa que una potencia fija de 1/longitud».** La lista de campos, el −2 y el tirón igual dejan de suponerse: salen de la relatividad y de que la unión no toca lo lejano. *Un autor, sin lector. El paso nuevo es 2.2. En D = 4 está solo esbozado, y la ley no lo necesita para llegar al 4.*
+**VEREDICTO, SEGUNDA Y ÚLTIMA PASADA: (O) SE QUEDA, PERO MÁS CORTA. Se le puede quitar el −2, y nada más.** *A mano, un autor, sin lector.* La frase sin el −2 está dentro de (O), cubre todos sus usos y vale también en D = 4. **Mi propuesta anterior, cambiar (O) por (B), queda retirada:** su paso 2.2 era falso como estaba escrito. **Mi reserva (O₁), «valor y pendiente», tampoco basta.**
 
-> **Nota del 31 de diciembre de 2026, integración 101.** Registrado como R16510 a R16517, **como propuesta sin lector.** La ley en vigor conserva (O) entre sus ocho suposiciones: ni sustituida ni deducida. La lee ahora `core-review36`. Programa repetido: pasa.
+> **Nota del 31 de diciembre de 2026, integración 102.** Primera pasada: R16510 a R16517; dos registros retirados, R16511 y R16516, y R16517 sustituido por R16521. Esta pasada: R16518 a R16522. **Quitar el −2 es una PROPUESTA:** el autor de core-final la ha leído y se sostiene (R16487, R16731); Astra, no. *La ley en vigor sigue llevando el −2.* Programa repetido: 0,272.
 
-- **Eslabón de la ley:** los pasos 1 y 2 (24, 12, 26, 10) y «no 8», que colgaban enteros de (O). **Decisión en 4D que cambia:** si (O) sigue siendo la suposición más débil de las ocho.
-- **Impuesto:** las 11 filas; (P), (W), (S′), (J), (R); y (B), la frase de arriba, en lugar de (O). Para «no 8», además (U), (A0) y las cargas, como antes.
-- **Deducido:** los dos primeros términos de la unión corta, el −2 incluido, para el gravitón y para las fuerzas.
-- **Seguir o cerrar:** **sigue, a lectura.** Si 2.2 aguanta, (B) sustituye a (O). Si cae, queda (O₁), sección 4, que también es menor que (O).
+- **Eslabón de la ley:** los pasos 1 y 2 (24, 12, 26, 10) y «no 8», que cuelgan de (O). **Decisión en 4D que cambia:** (O) sigue en la lista; solo pierde un número, el −2.
+- **Impuesto:** las 11 filas, las otras siete suposiciones y (O⁻), sección 1.
+- **Deducido:** el −2, y con él que la lista de campos acaba en peso 3.
+- **Seguir o cerrar:** **se cierra.** Un cambio de media frase en core-final, sección 5. No hay tercera pasada.
 
 # core-lesso: ¿cuánto de (O) necesita la ley?
 
 ## Media página para el propietario
 
-**Paso 1. Qué suponíamos.** Una cuerda muy corta, vista de lejos, actúa como un punto. Suponíamos la lista entera de lo que nota la cuerda larga: primero que tira, luego que gira, y con qué fuerza cada cosa.
+**Paso 1. Qué suponemos.** Una cuerda muy corta, vista de lejos, actúa como un punto. La larga nota una lista de cosas, cada una más débil que la anterior. *Además suponíamos en qué renglón empieza la lista:* ese era el −2.
 
-**Paso 2. Lo que ya sabíamos sin suponerlo.** Entre cuerdas que vuelan, la relatividad fija cómo depende el golpe de la longitud del gravitón. Van potencias enteras: 1, ε, ε², … *Faltaba lo que ocurre entre estados que no vuelan.*
+**Paso 2. El renglón sale solo.** Cada cosa de la lista tiene una talla. Estira las dos cuerdas a la vez, el doble. La relatividad dice que lo que se ve en vuelo no cambia. Eso solo cuadra si la lista empieza en un renglón concreto. *Basta con ver una cosa de la lista, el tirón de la gravedad, para fijar el renglón de todas.*
 
-**Paso 3. El truco.** Pon en la cuerda larga una vibración más, que no toca a nadie: un testigo. Al unirse la corta, el testigo puede bajar unos peldaños. Si baja justo lo que le falta al resto, *el conjunto sí vuela*. Así, lo que no se veía pasa a verse, y la relatividad lo fija también.
+**Paso 3. Lo que no sale.** Intenté pedir solo que cada golpe tienda a un valor cuando la corta se encoge. No basta. Mirando los peldaños uno a uno, una lista de golpes en un punto puede tender a un golpe repartido por toda la cuerda. *Hay un ejemplo exacto.* Hay que decir que el golpe sigue siendo en un punto.
 
-**Paso 4. Lo que hay que suponer.** Que el golpe no sea infinitamente brusco cuando la corta se encoge. Puede crecer como 1/ε, como 1/ε², o como otra potencia fija. *No decimos cuál.* La cuenta sube peldaño a peldaño, y cada peldaño quita una potencia de más, hasta la que manda la relatividad.
+**Paso 4. Mi error.** Hace unas horas propuse algo más débil, con una vibración testigo. Otro lector encontró que mi lectura del testigo falla: da 6 donde hay 0. Tiene arreglo, pero la frase tendría que crecer, y ya no sería menor que la de antes.
 
-**Paso 5. Lo que sale.** «Tira» y «gira», cada uno en un punto. Con eso, la cuenta de siempre: lado de 24 o lado de 12.
-
-**Prueba con cinco cuerdas.** Pasan la de 26 y la de 10. Caen la de coste 1/3, la de coste 2/9 y la que une 3 y 3̄ a la vez. *La razón es una sola:* si el giro 1 lo pone algo que gira por su cuenta, ha de girar bastante para darlo, y no tanto que estropee los giros de la cuerda. Las dos cosas solo caben juntas con coste 1/2.
-
-**Confianza:** *idea con prueba a mano, de un autor. No está revisada. Por programa, solo el movimiento del testigo y la cuenta de las cinco cuerdas.*
+**Qué queda.** *La ley pierde un número supuesto. El número de suposiciones no baja: ocho.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16510 a R16517, propuestas. Lee core-final @ 461cbfb6, core-road2 @ f08f00ff, core-short5 @ 946882e1, core-review33 @ 1d5969fd, core-checkg @ 66ff83cc y la nota de Astra sobre R16466. Programa: [core_lesso.py](../scripts/core_lesso.py), un segundo, fracciones exactas. Sin pretensión de novedad.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16518 a R16522, propuestas. Lee core-final @ 461cbfb6, core-review36 @ 3d57e9c4 entero, core-review33 @ 1d5969fd y core-checkg @ 66ff83cc. Programas: [core_lesso_limit.py](../scripts/core_lesso_limit.py), sección 2, y [core_lesso.py](../scripts/core_lesso.py), sección 5. La primera pasada, con 2.2 como estaba: c7607ae6.*
 
-## 1. La frase (inglés, para atacarla)
+## 1. La frase que gana
 
-> **(B) Bounded blow.** *Fix two states of finite level, a fixed number of fields (∂X, ∂̄X, T, T̄), and a massless string without half turns. As its length ε → 0, the element of its joining between those states, with the positions of those fields read against smooth functions f, is at most C ε^(−q) times finitely many derivatives of f. The power q is one for all states and fields; C and the number of derivatives may depend on them.*
+### 1.1 Palabras exactas para core-final, sección 5 (inglés)
 
-*No pide:* que haya límite, ni un primer término; una lista de campos; que actúe en un punto; un −2; ni potencias enteras.
+> **(O), exactly.** *[…] For the emitters and sectors used here, between states of finite level,*
+>
+> V_ε = N(ε) [Σ_{w ≤ s+1} ε^(w−s) C_w + o(ε)],
+>
+> *with **one number s, not given,** the same for the whole sum, and N(ε) = 1 + λε + … common to all states; C_w local fields of weight w […the rest as it is…].*
+>
+> **The shift is deduced: s = 2** *[3, 7 with (P), 9, 11, 12; L3].* *Let V_(ε,ℓ) be the joining on a ring of length ℓ, and 𝒜 the relativistic amplitude, between two strings on their mass shell, at q_⊥ = q⁻ = 0. States are normalised with p⁺, and the joint may sit anywhere on the ring, so V_(ε,ℓ) = ℓ^(−2) ε^(−1/2) 𝒜 up to a function of ε/ℓ. A boost along the flight multiplies ε and ℓ alike and does not change 𝒜 (9): 𝒜 is a function of ε/ℓ. The ε^(−1/2) is the norm of the short string and is taken into its normalisation. A field of weight w goes as ℓ^(−w) (11, W), and 𝒢 depends only on ε/ℓ; so every term of the sum, and its 𝒢, enters 𝒜 as ε^(w−s) ℓ^(2−w) times a function of ε/ℓ. Under ε, ℓ → λε, λℓ the sum gains λ^(2−s). By L3 and (P) one element is not zero at order ε⁰. Hence s = 2.* ∎ *No list of fields is used. Weights are ≥ 0 (L2, D), so the powers run from ε^(−2) to ε.*
 
-**¿Menor que (O), o (O) dicha de menos objetos?** *Las dos cosas, y la primera pesa más.*
+Para una fuerza, lo mismo: 𝒜 también es un invariante, y su término (e·p)T no es cero.
 
-| | (O) | (B) |
-|---|---|---|
-| Emisores | los usados por la ley | los mismos: el gravitón y, solo para D = 8, gluón y W. *Para 24, 12, 26 y 10, solo el gravitón* |
-| Existen los términos ε⁰ y ε¹ | supuesto | deducido |
-| Son campos en un punto, con pesos | supuesto | deducido, con las filas 11 y 12 |
-| El −2 | supuesto | deducido |
-| Conmutan entre sí | supuesto | deducido de la fila 12 |
+### 1.2 Por qué ahora sí, si R16280 se retiró
 
-- *(O) da (B) entre niveles fijos,* con q = 2. Lo de las funciones suaves es lo que ya quiere decir «campo local».
-- *(B) sola no da (O):* un golpe ε^(4/9 − 2) cumple (B). Lo quita la relatividad.
-- *Con las demás filas,* (B) da todo lo que la ley usa de (O). No es una definición nueva de (O): es la parte que las otras filas no pagan.
-- *Un pariente ya en la lista:* (S′) dice que los temblores de una cuerda cada vez más larga no crecen nada. (B) deja que la unión crezca como una potencia. **Quizá (B) salga de (S′)** si se lee también para las uniones. *Conjetura: haría falta que la unión entera, no solo la que vuela, carezca de medida propia ((N) de core-review33).*
+- *La objeción de Astra a R16280* era justa: la lista se cortaba en peso 3 gracias al −2 que se quería probar. Podían faltar campos de más peso, o invisibles que 𝒢 sube un orden, como :TK:.
+- *Aquí no se mira ningún campo.* Los de más peso y los invisibles llevan la misma s. Se fija con **un** elemento visible, y vale para todos.
+- *core-review33 pedía aparte (N),* «la unión entera no tiene medida propia». No hace falta: que cada campo lleve la potencia de su peso ya lo dice, hasta el orden que se usa. *Eso ya estaba en (O).*
+- core-review36, 1.1, llega al peso k + 2 por el mismo camino, solo para lo visible. Con (O⁻) se extiende a lo invisible.
 
-## 2. La prueba
+### 1.3 ¿Es estrictamente menor?
 
-V_ε = unión, longitudes 1 y ε → 1 + ε. «Vuela» = los dos estados cumplen L₀ = a, L̄₀ = ā. Tamaños «salvo ε^(−δ), para todo δ > 0».
+**Sí.** Quien acepta (O) acepta (O⁻), con s = 2. Al revés no: una suma con s = 1 cumple (O⁻) y no (O); la quita la relatividad. *Es poco: un número.* La cuenta sigue en 11 filas, 8 suposiciones y 29 frases.
 
-### 2.1 Lo que da la relatividad (R16510)
+### 1.4 Cada uso de (O)
 
-Entre cuerdas con masa que vuelan, el Lema 3 da un polinomio en t. Pasar de su base a la del vuelo es un cambio analítico en ε. **Luego, para cada par, el elemento es analítico en ε = 0**, sin potencias negativas ni fraccionarias. Es función de ε/ℓ, por el empujón a lo largo del vuelo. *No usa (O), ni el Lema 4.*
+Con s = 2 deducida, (O⁻) es (O) palabra por palabra. **Todos los usos quedan cubiertos, en D = 4 también.**
 
-### 2.2 El testigo (R16511, R16512). *El paso nuevo*
-
-D ≥ 5. Hay una dirección f perpendicular a e y a p_⊥.
-
-**a. Hacer volar lo que no vuela.** Sean u → u′ sin vibraciones f, con un desajuste m ≠ 0 en el lado izquierdo. Pon α^f_(−N) a la entrada y α^f_(−N′) a la salida, con N − N′ = m y N grande. En el otro lado, lo mismo si hace falta. El conjunto vuela y tiene masa. Su elemento es
-
-> A(N′) = (N N′ ε/m + O(ε² ln ε)) V_m + Σ_(j, l ≥ 1) N′ʲ Nˡ M_jl.
-
-- *Primer sumando:* el testigo solo nota que el anillo ha crecido. Es el diente de sierra de 𝒢 (R16320).
-- *Segundo:* el testigo toca la unión. Por la fila 12, V_ε conmuta con ∂X^f fuera del trozo de longitud ε. Eso es una distribución con soporte en ese trozo. (B) la acota, y entonces sus momentos altos son tan pequeños como se quiera: **quedan finitos j, l.** *Aquí, y solo aquí, entra (B).*
-
-**b. Leer el coeficiente de N′¹,** tras dividir por N. Con unos cuantos N′ fijos se despeja:
-
-> ε V_m/m + M_m = (analítico) + O(ε² ln ε · V),  M_m = Σ_l m^(l−1) M_1l, *local en el trozo.*
-
-**c. Quitar una derivada.** V′ = V + ∂M/ε, con (∂M)_m = m M_m. Entre estados que vuelan, ∂M es un conmutador con L₀ y vale cero *exactamente, a todo orden en ε*. Así que V′ y V dan lo mismo en todo lo que vuela, y V′ también es local en el trozo. *No es un campo invisible que vuelva un orden después.*
-
-**d. Un peldaño.** Si V = O(ε^r), con r < −1, las líneas b y c dan V′_m = O(ε^min(r+1, −1)). *Con los dos lados desajustados sale ε²V/(m m̄), y el tope es −2.* Lo que queda en m = m̄ = 0 conmuta con L₀ y L̄₀ hasta ese orden. Un campo local que no se mueve conmuta con todo: es un número (Lema 2, D). Ese número se ve en las cuerdas que vuelan, y está acotado.
-
-**e. Pares con vibraciones f.** Ordena V por el número n de campos ∂X^f. Con lo menor ya reducido, solo queda un polinomio P(N₁…N_n; m) que es pequeño cuando ΣNᵢ = m. Luego, salvo algo pequeño, contiene el factor ΣNᵢ − m: *otra derivada*. Se quita igual.
-
-**f. Llegar.** Como q es la misma para todos, basta un número finito de peldaños. Quedan ε^(−2), ε^(−1), 1 y ε:
-- ε^(−2): peso 0, un número. Entre cuerdas que vuelan no hay ε^(−2): cero.
-- ε^(−1): peso 1. Llevaría N N′C_m/m al orden ε⁰, y ahí la relatividad solo admite z² (z para una fuerza). Es el argumento del Lema 4: cero.
-- ε⁰ y ε¹: se despejan de los dos coeficientes siguientes de lo que vuela. **Existen.** En el segundo se separa antes 𝒢 del primero.
-
-**g. Un punto y un peso.** El trozo se encoge a un punto, y el término límite conmuta con todo lo lejano (fila 12; (B) deja cambiar el orden de los límites). Como V′ se despeja de elementos que solo saben ε/ℓ, y la energía de unión va como 1/ℓ, el término ε^k tiene **peso k + 2**. *Ese es el −2.* Aplicada la fila 12 a V_ε en un punto y a un término límite en otro, salen también las conmutaciones entre ellos. (W) y (S′) valen para estos campos como para los demás. ∎
-
-*Queda la fórmula de (O) hasta orden ε, para V′.* El programa comprueba N N′/m exacto en 552 casos, y que el orden ε² no es un polinomio. *Por eso en b se usa como error y no se despeja.*
-
-### 2.3 D = 4
-
-Solo hay las direcciones e y ē, y las dos tocan el momento. Aparecen términos con p^e y p^ē. Se separarían por potencias de z y de M², como en el Lema 4. **No está hecho.** *Qué afecta:* que un lado de una cuerda de D = 4 sea 24 o 12. *Qué no:* la ley usa el Teorema 1 para quitar D ≥ 5; al 4 no hay que quitarlo.
-
-## 3. Cada uso de (O)
-
-| Sitio | Qué pedía | ¿Lo paga core-road2? | Con (B) |
-|---|---|---|---|
-| L2, F | que los campos de unión existan y conmuten | no | 2.2, f y g |
-| L4, por debajo de ε⁰ | lista de pesos 0 y 1 | no | 2.2, d a f |
-| L4, orden ε⁰ | lista de peso 2 | solo el tirón igual, *por bloques* | 2.2; luego el texto, igual |
-| **L5** | el tirón igual, del L4 | **sí, en cada bloque pesado activo** (Astra) | por L4, sin bloques |
-| L6 | términos de peso 3, **también entre estados que no vuelan** | **no: aquí está el último tramo** | 2.2; luego el texto |
-| L7, c = 24a | por L6 | sí (R16461) | las dos vías |
-| L7, 2a + k + κ = 2 | por L6 | **no** | por L6 |
-| 4.2 | el término ε⁰ del gluón | no | (B) para el gluón |
-| 4.3, pasos 3 y 4 | hasta ε¹ para una fuerza; L4 en cuerdas sin masa | no | (B) para la fuerza; el testigo da masa a cualquier par |
-
-**Las dos preguntas abiertas de R16466 (R16513).** He seguido el argumento de Astra: L5 sin (O), en cada bloque pesado activo, me sale igual.
-1. *¿Hay una cuerda pesada de la que se tira?* Con (B), sí, aunque (P) hable de una sin masa. El término ε⁰ es un solo operador, N ∂X^e ∂̄X^e: si N ≠ 0 en una, lo es en todas. **Sin (B), (P) debe decir «alguna cuerda con masa».**
-2. *¿Están todas las torres de X en el mismo bloque?* Con (B), sí: lo que multiplica a ∂X^e ∂̄X^e tiene peso (0, 0) y es un número. **Sin (B) no lo sé deducir:** el tirón igual permite listas perpendiculares, y nada en core-road2 dice que añadir una vibración no cambie de lista. *Sería una frase más.*
-
-*Luego R16466 es cierta en su forma restringida, y no ahorra nada para L6 y L7.* **(B) paga las dos preguntas; no hay que contar otra frase.**
-
-## 4. Los otros candidatos
-
-| Candidato | Veredicto |
+| Uso de (O) | Quién lo paga |
 |---|---|
-| **(O₁)**: la unión de *un* gravitón corto, entre estados de nivel fijo, tiene valor y pendiente en ε = 0 | **sirve,** también en D = 4, con la fila 12 y (N). Pide más que (B). *Es la reserva si cae 2.2* |
-| Solo entre cuerdas que vuelan | gratis (2.1), pero **no basta**: L6 necesita saber que la unión no toca lo lejano, y tocar lo lejano saca de las que vuelan |
-| La cuenta de tamaños (core-short5, 3.1) | da el −2, *no que el desarrollo exista*. Aquí sale de 2.2 g |
-| El gravitón cambiado entre dos pesadas, leído al revés | da N₊ = N₋ y Σ = J, *lo que ya usa el Lema 5*. En el polo solo hay cuerdas que vuelan: no da la forma del empujón |
-| (M) de core-road2 | mayor que (B): pide un campo para las tres cuerdas y a cualquier longitud |
+| L2, F: los campos de unión existen, conmutan con las densidades y entre sí | (O⁻), sin cambios |
+| L4, por debajo de ε⁰ y en ε⁰: hasta qué peso se mira | **s deducida**; antes, supuesta |
+| L4: N es un número; con él, el tirón igual y un solo bloque | (O⁻) y L2, D |
+| L6: los campos de peso 3, y ninguno más | **s deducida**, y (O⁻) |
+| L6 y L7: niveles k y κ de S y U | (O⁻): los campos conmutan entre sí |
+| 4.2 y 4.3: gluón y W cortos | lo mismo, con el gluón o la W como emisor |
 
-## 5. La prueba con las cuerdas (R16514)
+*Para 24, 12, 26 y 10 basta (O⁻) para **un** emisor, el gravitón que tira. Las fuerzas solo hacen falta para «no 8».*
 
-Si un lado pone su giro 1 sin posición, el Lema 8 pide 1 ≤ 2ka, y el Lema 7, k ≤ 2 − 2a. Juntas:
+## 2. (O₁), valor y pendiente: no basta
 
-> 1/(2a) ≤ k ≤ 2 − 2a,  o sea  **(2a − 1)² ≤ 0.  Solo a = 1/2, k = 1.**
+> *(O₁)* La unión de un gravitón corto, entre cada dos estados de nivel fijo, tiene valor y pendiente en ε = 0.
 
-| Lado | a | k real | hueco permitido | |
+**¿Es parte de (O)?** *A la letra, no.* (O) admite ε^(−2) y ε^(−1); quien los quita es el Lema 4. Lo es si se dice «una suma finita de potencias, más o(ε)».
+
+**¿Qué paga?** Que los términos existan, *para todo par*, también en D = 4 y en los desajustes no enteros. **No paga que sean campos en un punto.** Y de ahí cuelga lo demás.
+
+**Por qué.** La fila 12 vale para cada ε. Para pasarla al límite hay que cambiar el límite por una suma sobre infinitos niveles. (O₁) habla de los niveles de uno en uno.
+
+**Ejemplo exacto (R16519, programa).** Sea P_K el polinomio de grado 2K que vale g(n) = 1/(1 + n²) para |n| ≤ K. Toma como golpe P_K(−i∂)δ, y deja que K crezca al encogerse la corta.
+1. Para cada K, el golpe está *en un solo punto*.
+2. En el nivel n, vale g(n) en cuanto K ≥ |n|. **Hay valor, y pendiente cero.**
+3. El límite es Σ g(n)e^(inσ). En el lado opuesto de la cuerda vale π/sinh π = 0,272. **Toca lo lejano.**
+
+*Lo que falla* es que P_K crece con el nivel cada vez más deprisa. *Límite del ejemplo:* no es una unión relativista completa. Prueba que el paso de la fila 12 al límite no es gratis; no prueba que (O₁) sea falsa junto con todo lo demás.
+
+| Lo que la ley pide | ¿Sale de (O₁)? | Qué habría que añadir |
+|---|---|---|
+| términos ε⁰ y ε¹ para todo par | sí | – |
+| el peso de lo que se ve en vuelo, y el −2 | sí (R16555) | – |
+| el peso de lo invisible | no | que potencia y peso vayan juntos |
+| campos en un punto; conmutar con ∂X y T | **no** | decirlo, como (O) |
+| conmutar entre sí (L2 F, niveles de S y U) | **no** | decirlo, como (O) |
+| suma finita de campos | no por sí sola; sí con lo anterior, por L2, D y F | – |
+| N es un número; S y U | no por sí solos; sí con lo anterior, por L4 y L6 | – |
+
+**Con lo que hay que añadir, (O₁) es (O⁻).** No hay nada en medio que haya sabido encontrar.
+
+*Otra forma, no menor pero sí más breve:* «lo que falta es menor que ε, salvo una potencia fija del nivel». Con esa cota la fila 12 sí pasa al límite, y se ahorra decir que los términos conmutan. **(O) no la da a la letra:** fija primero los niveles. No la propongo.
+
+## 3. (B) con sus cláusulas: tampoco
+
+**¿Se puede quitar la cláusula de q_⊥ pequeño?** *No la sé quitar, pero sí decir qué es (R16520).* Un cambio de observador de lado lleva (q_⊥, p_⊥) a (0, p_⊥ − q_⊥/ε), con las mismas vibraciones. **Pedir la cota para q_⊥ hasta un valor c es pedirla con q_⊥ = 0 y momentos hasta c/ε.** O sea, una cota uniforme en el momento. (O) fija primero los estados, momento incluido, y luego encoge ε. Luego no la contiene, y el ejemplo de la sección 2, puesto en p en lugar de en n, avisa de que la cota a p fijo no la da.
+
+**Decisión:** (B⁺) no está dentro de (O), cambia una frase por otra del mismo tamaño, y su prueba (R1 a R5) no la ha leído nadie. **No entra.** *Se guarda como segundo camino para D ≥ 5.*
+
+## 4. Respuesta a core-review36, uno por uno
+
+| | ¿Aceptado? | |
+|---|---|---|
+| **R1**, un tamaño por número de vibraciones | **sí** | El fallo es mío. Di por pequeños todos los M_jl menos el primero, y solo es pequeña su suma sobre N − N′ = m. La corrección ε ln ε · M_jl es del tamaño de lo que se lee. *El contraejemplo es bueno:* V = [H, ∂X^f ∂X^f Y] no se ve en vuelo y no tiene parte sin f, y mi receta lee 6 |
+| **R2**, el momento | **sí** | Traté p² como fijo al subir N, y no lo es. Usa la cláusula de q_⊥ |
+| **R3**, energía y no L₀ | **sí** | Los dos anillos miden distinto. Con L₀ sobra un trozo que toca lo lejano, de orden relativo ε |
+| **R4**, restar soluciones exactas | **sí** | Restar solo 𝒢 deja un resto de segundo orden |
+| **R5**, desajustes no enteros | **sí, como mecanismo** | Ninguna vibración los alcanza; no lo vi. He rehecho la cinemática: ε(M² + p²) = M′² − M², luego p_f² ≈ ΔM²/ε. *No he rehecho los peldaños* |
+
+También acepto que los campos de unión deban estar en la lista de (B), y que el orden de la línea e iba al revés.
+
+## 5. Qué queda en pie de la primera pasada
+
+1. **2.1:** entre cuerdas con masa que vuelan, la unión es analítica en ε = 0, *sin (O)*. El lector lo confirma. Por eso cae la unión de coste 2/9: crecería como ε^(−14/9).
+2. **La cuenta de los giros (R16514),** con (O) y el Lema 6. Un lado que pone el giro 1 sin posición necesita 1/(2a) ≤ k ≤ 2 − 2a, o sea **(2a − 1)² ≤ 0: solo a = 1/2.**
+
+| Lado | a | k | hueco | |
 |---|---:|---:|---|---|
-| de la cuerda de 26 | 1 | 0 | el giro lo pone la posición: 2·1 + 0 = 2 | pasa |
+| de la cuerda de 26 | 1 | 0 | el giro lo pone la posición | pasa |
 | de la de 10 | 1/2 | 1 | de 1 a 1 | pasa |
-| R14881 | 1/3 | 2 | de 3/2 a 4/3: vacío | cae |
-| **el mismo, con 3 y 3̄ en la unión** | 1/3 | 2 | igual: *la cuenta no mira la trialidad* | cae |
+| R14881, también con 3 y 3̄ en la unión | 1/3 | 2 | de 3/2 a 4/3: vacío | cae |
 | SU(2) de nivel 7 | 2/9 | 7/2 | de 9/4 a 14/9: vacío | cae |
 
-- *No es por decreto:* (B) no nombra costes ni pesos. Una unión que cumpla (B) y la relatividad tiene el empujón del Lema 6, y con él los giros no cierran si a no es 1 o 1/2.
-- *Las de 26 y 10 cumplen (B):* sus uniones se conocen, y crecen como una potencia (*de memoria; en la cuerda libre, core-checkg*).
-- *Qué significa «cae»:* esas cuerdas no admiten una unión con todas las filas. Su lista de estados sigue siendo buena.
-- *La desigualdad ya estaba dentro del Lema 8;* solo la escribo en una línea.
-- *Coincide con core-blind6 @ c154ba77,* que deduce a ciegas el Lema 6 con (O) puesta: coste = 1 − (k + κ)/2, y contenido = 24 × coste. Ningún k de la tabla da ahí 1/3 ni 2/9.
+3. **Las dos preguntas de R16466:** sin una frase sobre la unión no se sabe si se tira de una cuerda pesada, ni si todas las torres de X van en un bloque. Las contesta el Lema 4 **con (O⁻)**. *Donde escribí «con (B)», léase «con (O⁻)».*
 
-## 6. Qué puede fallar
+## 6. Límites
 
-1. **2.2 b y d, lo primero.** *Pregunta exacta:* ¿es de verdad O(ε² ln ε · V) todo lo que el testigo nota sin tocar la unión, con el mismo resto para todos los peldaños? He comprobado el factor en la cuerda libre, y el resto a mano.
-2. **La q única.** Con una q distinta por estado, la escalera podría no acabar. *Es la parte de (B) que más pide.*
-3. *(B) no es la mínima:* un término e^(1/ε)·∂Y la rompe y no se nota nunca. No tengo ningún ejemplo que rompa (B) y se note.
-4. 2.2 g usa la densidad T en los límites, como el Lema 2. Las filas 11 y 12, (W), (S′) y (J) siguen haciendo falta enteras.
-5. D = 4, sin hacer. Gravitón y fuerzas sin medias vueltas.
-6. *No he rehecho* la lista de campos de L4 y L6, ni 4.3. Solo digo qué les entrega (B).
-7. Ejecutado: el programa y `ruff` sobre él. Ni pytest ni Lean. Ninguna fuente externa abierta.
-
-**La cuenta no baja:** (B) entra por (O), y siguen 11 filas, 8 suposiciones y 29 frases. *Lo que baja es lo que se pide.*
+1. Un autor, a mano. La deducción del −2 usa la misma cuenta de tamaños que R16361 y R16400; **lo nuevo es solo que (O) ya contiene lo que esa cuenta pedía.**
+2. *Convenio:* s se refiere al golpe con la corta normalizada como en 𝒜. Con otra norma cambia el número, no la conclusión.
+3. No he probado que (O⁻) sea la frase mínima, sino que no sé quitarle nada más.
+4. No he rehecho las listas de campos de L4 y L6, ni 4.3.
+5. Ejecutado: los dos programas y `ruff` sobre ellos. Ni pytest ni Lean. Ninguna fuente externa abierta.
 
 ## 7. Registro propuesto
 
-- **R16510** (heuristic): Between heavy strings on their mass shell the joining of a short massless string is analytic in its length at zero, from Lemma 3 alone, without (O)
-- **R16511** (heuristic): For D >= 5 a spectator vibration across the graviton puts any mismatched element of the joining on the mass shell with factor N N' eps/m, so relativity fixes the joining up to total derivatives, which are invisible to all orders
-- **R16512** (heuristic): (O) up to first order, its shift -2 included, follows for D >= 5 from the rows, (W), (S'), (J) and (B): the joining of a short massless string between fixed levels grows no faster than one fixed power of 1/length
-- **R16513** (heuristic): Lemma 5 without (O) holds on each active heavy block (Astra); without a statement on the joining, neither a pulled heavy string nor one block for all X towers is known; (B) gives both through Lemma 4
-- **R16514** (symbolic): A side whose graviton turns by its own current needs 1/(2a) <= k <= 2 - 2a, that is (2a - 1)^2 <= 0; cost 1/3, also with 3 and 3bar at the joint, and cost 2/9 fail, cost 1/2 with k = 1 passes; conditional on Lemma 6
-- **R16515** (heuristic): In D = 4 the spectator argument is only sketched; the law needs Theorem 1 only to exclude D >= 5
-- **R16516** (conjecture): (B) follows from (S') read for joinings, if the whole joining has no scale of its own
-- **R16517** (heuristic): VERDICT: (O) can be replaced by (B), weaker and with every use covered for D >= 5; the count of assumptions stays; fallback (O1), value and slope of the joining of one short graviton
+*Nuevos:*
+- **R16518** (symbolic, by hand): The shift -2 of (O) is deduced: if each field C_w enters as eps^(w-s) with one unknown s, boosts, the normalisation of states, the free position of the joint and one non-zero element on the mass shell give s = 2, for visible and unseen fields alike, in every D >= 4, with no list of fields
+- **R16519** (symbolic; core_lesso_limit.py): Value and slope level by level do not keep the joining local: point-supported blows with polynomials P_K, equal to 1/(1 + n^2) for abs(n) <= K, have a limit at every level that acts far from the joint; so (O1) alone does not pay for local fields
+- **R16520** (heuristic): The bound at small transverse momentum of the short string is, by a sideways change of observer, a bound at zero transverse momentum uniform in the momentum of the long one up to c/eps; (O) does not contain it
+- **R16521** (heuristic): VERDICT: (O) stays without its shift -2; this shorter sentence lies strictly inside (O), covers every use, D = 4 included, and leaves the count at 11, 8 and 29; (O1) needs the rest of (O), and (B) with its clauses is not inside (O)
+- **R16522** (bookkeeping): For 24, 12, 26 and 10 the sentence is needed for one emitter, the graviton that pulls; gluon and W only for the exclusion of D = 8
 
-Dependencias: R16511 de R16510 y R16320; R16512 de R16511; R16513 de R16460, R16466 y R16512; R16514 de R16180; R16515 de R16511; R16517 de R16512 a R16514. Libres: R16518 a R16529.
+*Correcciones, para quien integre:*
+- **R16511:** *retirada como estaba escrita.* La lectura con resto O(ε² ln ε · V) es falsa (R16550). La sustituye R16551, con R16552 a R16554.
+- **R16512:** *corregida:* no sale de (B), sino de (B) con tres cláusulas y los arreglos R1 a R5, sin leer (R16557).
+- **R16513:** donde dice (B), léase (O). Lo demás sigue.
+- **R16515:** sigue para el testigo; ya no importa, pues la frase que queda vale en D = 4.
+- **R16516:** *se retira la conjetura:* tal como está no da la cláusula de q_⊥.
+- **R16517:** *sustituida por R16521.*
+- **R16510 y R16514:** siguen.
+- **R16199 y R16280:** la clase «el −2 es parte de (O)» deja de valer si se acepta R16518. *R16280 sigue retirada:* su argumento era otro.
+
+Dependencias: R16518 de R16199, R16361 y R16400; R16521 de R16518 a R16520 y R16557; R16522 de R16180. Libres: R16523 a R16529.
 
 ## 8. Siguiente paso
 
-Que Astra ataque 2.2, líneas b y d. *Si aguantan, core-final cambia (O) por (B) en la sección 5, y pone 2.2 como lema antes del Lema 4.* Si no, probar con (O₁). **Mapa:** ninguna cuerda cambia de estado. Ley, tronco: *vivo*.
+Que el autor de core-final cambie en la sección 5 «ε^(w−2)» por «ε^(w−s)», ponga 1.1 debajo y borre «The common shift, −2, is inside (O), whole». **Que Astra lea antes 1.1.** *Pregunta exacta:* ¿lleva todo campo invisible la misma s que el visible, o lo estoy suponiendo en más de lo que (O) ya dice? **Mapa:** ninguna cuerda cambia de estado; ley, tronco: *vivo*.

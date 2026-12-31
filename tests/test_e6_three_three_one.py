@@ -11609,3 +11609,61 @@ def test_r16294_r16514_integration_101() -> None:
     # core-review35: the second program agrees
     check = (data / "core_review35_compare.json").read_text(encoding="utf-8")
     assert "280" in check and "304" in check
+
+
+def test_r15900_r16731_integration_102() -> None:
+    """Integration 102: count of the law, words of (O), limits of blows, M62's pair, M56's top."""
+    import json
+    from fractions import Fraction as Fr
+    from math import exp, log, pi, sinh, sqrt
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    # the count: 8 + 3 conditions, 19 pieces, 5 + 4 + 2 sentences
+    assert 8 + 3 == 11 and 19 + 5 + 4 + 2 == 30
+
+    # (O): the time of the joint carries eps ln eps, with the change of energy (3) as factor
+    def slope(eps: float) -> float:
+        tau = eps * log(eps) + (1 - eps) * log(1 - eps)
+        return (exp(-3 * tau) - 1) / eps
+
+    logs = (slope(1e-7) - slope(1e-5)) / (log(1e-7) - log(1e-5))
+    assert abs(logs + 3) < 1e-2
+    stored = (data / "core_exists3.txt").read_text(encoding="utf-8")
+    assert "left +3 (energy not equal): -2.9999996" in stored
+    assert "left +3, right -3 (energy equal): -1.41" in stored
+    assert stored.count("whole: True") == 3
+
+    # core-lesso: the level-by-level limit of blows at a point acts on the opposite side
+    far = sum((-1) ** n / (1 + n * n) for n in range(-4000, 4001))
+    assert abs(far - pi / sinh(pi)) < 1e-6 and round(far, 3) == 0.272
+
+    # core-twocuts: one light family in D = 8 with balanced colour, S3 = 0 and S5 not 0
+    colour, weak = (1, 1, -2), (1, -1)
+    charges = [c + w for c in colour for w in weak] + 2 * [-c for c in colour] + 2 * list(weak)
+    # in the program (3,2) has hand -1, and the other hand carries the conjugate charges
+    both = [(-1, x) for x in charges] + [(1, -x) for x in charges]
+    assert sum(s * x**3 for s, x in both) == 0
+    assert Fr(sum(s * x**5 for s, x in both), 120) == 2
+
+    # core-musts: places on the side of 24, k alpha = 8 G M_s^2, spins of the first copies
+    assert Fr(8 * 1, 1 + 3) + Fr(3 * 1, 1 + 2) + 1 == 4 and 8 + 3 + 1 == 12 < 24 - 2
+    assert 12 - 2 - 1 - Fr(11, 2) == Fr(7, 2)
+    planck = 1.2209e19  # GeV, G = 1 / planck^2
+    assert abs(planck * sqrt(1 / 25 / 8) / 8.63e17 - 1) < 1e-2
+    assert [Fr(1, 2) + 2, 1 + 2, 2 + 2] == [Fr(5, 2), 3, 4]
+
+    # core-ratio62: the sum of the two coefficients is not decided
+    pair = (data / "core_ratio62.txt").read_text(encoding="utf-8")
+    assert "c1 + c2 = +0.0034 +- 0.0039, 0.9 errors from zero -> NOT DECIDED" in pair
+    assert abs(sqrt(0.0022**2 + 0.0033**2) - 0.0039) < 1e-4
+
+    # core-top56: coupling over g and mass of the top at the stored point
+    top = json.loads((data / "core_top56.json").read_text(encoding="utf-8"))
+    cell = top["top"]["1/alpha 19.5"]
+    assert round(cell["coupling over g"], 2) == 0.52
+    assert round(cell["second"] / cell["coupling over g"], 2) == 0.56
+    assert round(top["mass"]["central"][0]) == 152
+    lam = 2.235260532105804
+    assert abs(lam**3 / 2 - 5.569) < 2 * 0.011

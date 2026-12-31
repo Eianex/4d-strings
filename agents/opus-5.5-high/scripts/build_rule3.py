@@ -2,9 +2,10 @@
 """build-rule3: one rule of order three for the light Higgs, the new pairs at m and the masses  (R18079, R18181-R18189, R18260-R18269)
 
 sum  : the sum rules, by trying every assignment of numbers (W, families, Higgs, neutrinos) and reading what the anomaly asks from the light pairs
-shop : contents at m that join the forces (one loop), then those the sum rules allow
+shop [MORE] : contents at m that join the forces (one loop), then those the sum rules allow; MORE = 1: colour has one W more of anomaly, as in the E6 mothers
 gap  : the same for a rule of any order M: weak minus colour of the anomaly against the difference b2 - b3 of the light content; least miss for each b2 - b3
 tilt : for the contents that the rule allows, how much later the heavy doublets must come in than the heavy triplets
+turns : for which turns the rule exists
 bridge : the sum rule when some masses go through the new pairs at m and a neutral with a value near m
 decay: with equal families, which couplings that break the proton the rule forbids
 Numbers modulo 3 for scalars; W has r = 1 or 2; a fermion has q - s with 2 s = r, a gaugino s.  2 A = 2 C s + sum of index (1 for a triplet or doublet) x (q - s).
@@ -60,10 +61,10 @@ def sum_():
         print("  pure hidden", n, "size", k, ": A =", -2 * k % 3, "r")
 
 
-def asks(H, A, free):
-    """residues (d + u + 2 Q, D - T) allowed: light pairs add - r x index"""
+def asks(H, A, free, more=0):
+    """residues (d + u + 2 Q, D - T) allowed: light pairs add - r x index; MORE = anomaly of colour above that of the other forces, in units of r"""
     v = {w for (h, nu), z in anomaly().items() if h == H and (free or nu == "three masses") for w in z}
-    return {((a - A) % 3, (b - A) % 3) for a, b in v}
+    return {((a - A - more) % 3, (b - A) % 3) for a, b in v}
 
 
 def string(y):
@@ -96,7 +97,8 @@ def forces(low, x0, rest=(0, 0)):
     return out
 
 
-def shop():
+def shop(more="0"):
+    more = int(more)
     U = [u for u in itertools.product(*[range(n + 1) for n in MOST]) if sum(u) <= 9]
     S = np.array([sum(n * SLOPE[k] for n, k in zip(u, KIND, strict=True)) for u in U])
     # the slope decides the miss: compute each different slope once
@@ -113,7 +115,7 @@ def shop():
             ok = [i for i in range(len(U)) if r[inv[i]][0] < .5]
             print(f"\n== {nm}; heavy pairs {rest}: below 0.5: {len(ok)} of {len(U)}, by (d + u + 2 Q, D - T) mod 3:", dict(sorted(C(((U[i][0] + U[i][1] + 2 * U[i][2]) % 3, (U[i][4] - U[i][5]) % 3) for i in ok).items())))
             for lab, H, A, free in (("Higgs at m, A = 0 (SO(8)), neutrinos assumed", 0, 0, False), ("the same, neutrinos free", 0, 0, True), ("Higgs at m, any A, neutrinos assumed", 0, None, False)):
-                al = [asks(H, a, free) for a in ((A,) if A is not None else (0, 1, 2))]
+                al = [asks(H, a, free, more) for a in ((A,) if A is not None else (0, 1, 2))]
                 fit = lambda u: any(((u[0] + u[1] + 2 * u[2]) % 3, (u[4] - u[5]) % 3) in z for z in al)    # noqa: B023
                 g = sorted((i for i in ok if fit(U[i])), key=lambda i: (sum(U[i]), r[inv[i]][0]))
                 print(f"  {lab}: {len(g)}, by chance {len(ok) * np.mean([fit(u) for u in U]):.1f}")
@@ -184,5 +186,20 @@ def decay():
         print(f"  hu = {h} r:", {k: "allowed" if v == {True} else "forbidden" if v == {False} else "depends" for k, v in ok.items()})
 
 
+def turns():
+    """which turns give W a number.  Block with Coxeter-type element: a field has number c x height(k) + b_i H_i; every change of picture must have number 0, so W gets minus the sum of c over the planes: the determinant of the turn in that block"""
+    # (name, blocks: list of the phases of the planes that rotate together)
+    for nm, blocks in (("(1,2,3)/6 on D4 + A2", [(1, 3), (2,)]), ("(1,1,2)/6 on E6", [(1, 1, -2)]), ("(1,1,2)/6 with the third plane apart", [(1, 1), (-2,)]), ("(1,2,3)/6 with three planes apart", [(1,), (2,), (3,)]), ("(1,1,2)/4 with the third plane apart", [(1.5, 1.5), (3,)])):
+        d = [sum(b) / 6 % 1 for b in blocks]
+        o = [next(n for n in range(1, 13) if abs(n * x - round(n * x)) < 1e-9) for x in d]
+        print(f"  {nm}: determinant of each block {[round(x, 3) for x in d]}, orders of the number of W {o}", "-> b2 - b3 = 2 modulo 3" if any(n % 3 == 0 for n in o) else "-> no order three")
+    # check on the lattices: c is a phase constant on the roots of one change of picture
+    import build_turn123 as T
+    for t, N, h in (("D4", 6, (1, 3)), ("A2", 3, (1,))):
+        r, w = T.comp(t)[:2]
+        ht = np.round(r @ w.sum(0)).astype(int)
+        print(f"  {t}: roots of one change of picture by plane", [sum(ht % N == k) for k in h], "heights", [sorted(set(ht[ht % N == k].tolist())) for k in h])
+
+
 if __name__ == "__main__":
-    {"sum": sum_, "shop": shop, "gap": gap, "tilt": tilt, "bridge": bridge, "decay": decay}[sys.argv[1]](*sys.argv[2:])
+    {"sum": sum_, "shop": shop, "gap": gap, "tilt": tilt, "bridge": bridge, "decay": decay, "turns": turns}[sys.argv[1]](*sys.argv[2:])

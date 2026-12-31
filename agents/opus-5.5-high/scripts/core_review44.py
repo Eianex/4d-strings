@@ -11,7 +11,7 @@ import itertools
 
 import sympy as sp
 
-I = sp.I
+IM = sp.I
 
 
 def wedge(a, b, eta):
@@ -41,10 +41,13 @@ def test(D, coef):
     M1, M2 = sp.Integer(1), sp.Integer(3)
     p1 = sp.Matrix([M1] + [0] * (D - 1))
     # Q = (0,1,i,0..), k = (0,a,ia,b,..) is orthogonal to Q
-    Q = sp.Matrix([0, 1, I] + [0] * (D - 3))
-    k = sp.Matrix([0, 2, 2 * I, 4] + [0] * (D - 4))
+    Q = sp.Matrix([0, 1, IM] + [0] * (D - 3))
+    k = sp.Matrix([0, 2, 2 * IM, 4] + [0] * (D - 4))
     p2 = k + sp.Matrix([5] + [0] * (D - 1))  # E^2 - 16 = 9
-    dot = lambda a, b: (a.T * eta * b)[0]
+
+    def dot(a, b):
+        return (a.T * eta * b)[0]
+
     assert dot(p2, p2) == -M2**2 and dot(Q, p1) == dot(Q, p2) == dot(Q, Q) == 0
     s = dot(p1, p2)
     w = wedge(p1, Q, eta) / M1**2
@@ -52,11 +55,11 @@ def test(D, coef):
     P = one + p1 * (p1.T * eta) / M1**2  # projector on the rest space of p1
 
     def S(th):
-        return kron(one, -I * th)
+        return kron(one, -IM * th)
 
     def J(th):  # total spin at rest: it reads only the part of theta orthogonal to p1
         r = P * th * P
-        return kron(-I * r, one) + kron(one, -I * r)
+        return kron(-IM * r, one) + kron(one, -IM * r)
 
     def T(th):
         return coef * S(th)
@@ -65,14 +68,14 @@ def test(D, coef):
         return J(th) + T(th)
 
     C = s**2 - M1**2 * M2**2 / sp.Integer(D - 2)
-    dV = I * s * Sig(wedge(Q, p2, eta)) + I * M2**2 / sp.Integer(D - 2) * Sig(wedge(Q, p1, eta))
+    dV = IM * s * Sig(wedge(Q, p2, eta)) + IM * M2**2 / sp.Integer(D - 2) * Sig(wedge(Q, p1, eta))
     ok = True
     for a, b in itertools.combinations(range(D), 2):
         th = wedge(one[:, a], one[:, b], eta)
         r = P * th * P
         # covariance: i [J_phi, T_theta] = T_[phi,theta] for rotations phi
         f = wedge(one[:, 1], one[:, 2], eta)
-        assert zero(I * comm(J(f), T(th)) - T(comm(f, th))), r
+        assert zero(IM * comm(J(f), T(th)) - T(comm(f, th))), r
         ok &= zero(-C * T(comm(w, th)) + comm(T(th), dV))
     return ok
 
@@ -82,9 +85,10 @@ if __name__ == "__main__":
         for c in (0, -1, 1, sp.Rational(1, 2), -2):
             print("D =", D, " T' =", c, "x S :", "allowed" if test(D, c) else "excluded")
         # the only survivor, T' = -S, is a finite representation of Lorentz: not hermitian
-        eta = sp.diag(-1, *[1] * (D - 1))
-        b = -I * wedge(sp.eye(D)[:, 0], sp.eye(D)[:, 1], eta)
-        r = -I * wedge(sp.eye(D)[:, 1], sp.eye(D)[:, 2], eta)
+        eta, u = sp.diag(-1, *[1] * (D - 1)), sp.eye(D)
+        b = -IM * wedge(u[:, 0], u[:, 1], eta)
+        r = -IM * wedge(u[:, 1], u[:, 2], eta)
         print("   S hermitian: rotation", r == r.H, " boost", b == b.H)
-        n = -I * wedge(sp.eye(D)[:, 1] + I * sp.eye(D)[:, 2], sp.eye(D)[:, 0] + sp.eye(D)[:, 3], eta)
-        print("   S on a null pair: nilpotent", (n**D).is_zero_matrix, " normal", zero(comm(n, n.H)))
+        n = -IM * wedge(u[:, 1] + IM * u[:, 2], u[:, 0] + u[:, 3], eta)
+        print("   S on a null pair: nilpotent", (n**D).is_zero_matrix, " normal",
+              zero(comm(n, n.H)))

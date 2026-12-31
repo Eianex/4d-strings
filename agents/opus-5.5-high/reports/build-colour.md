@@ -1,6 +1,8 @@
-**Qué se construye:** en (10,21,37), la materia de color que faltaba: cuatro parejas de tripletes que ninguna potencia de los valores puede hacer pesadas.
-**Qué cambia:** el fallo de las fuerzas baja de 2,0 a 0,85. Pero esos tripletes rompen el protón, así que *ninguna cuerda pasa y M75 sigue sin usar*. Lo que hay que buscar no es una u ligera, sino tripletes ligeros de signo −.
-**Nuevo y comprobación:** nuevo, la protección por el signo de las cargas y el choque entre fuerzas y protón. Comprobación, la regla del momento derecho en mi contador: cambia poco.
+**Qué se construye:** en (10,21,37), tres parejas de tripletes de color de signo −, como las familias. Ninguna potencia de los valores les da masa, y no tocan al protón.
+**Qué cambia:** el choque entre color y protón tiene salida. Pero en esa solución quedan ligeros dos dobletes de más: el fallo de las fuerzas es 2,75. *Ninguna cuerda pasa y M75 sigue sin usar.*
+**Nuevo y comprobación:** nuevo, la protección por el signo de las cargas, con signo + y con signo −. Comprobación, la regla del momento derecho en mi contador: cambia poco.
+
+*Corrige el borrador anterior de este informe,* que decía que no había tripletes ligeros de signo −. Solo era cierto con todos los valores encendidos.
 
 # Para el propietario
 
@@ -22,13 +24,19 @@ La u no sirve sola: baja la hipercarga más que el color. *La que sirve es la d.
 
 **Paso 4. Quién las protege.** La cuerda (10,21,37) tiene cuatro así. Las cargas de los valores encendidos tienen un signo que no puede pagar su masa, por muchos valores que se pongan. *Es una protección exacta, sin ninguna x pequeña.* Solo ganan masa cuando se rompe la supersimetría, y quedan como las supercompañeras.
 
-**Paso 5. Por qué no vale.** El fallo de las fuerzas baja a 0,85. Pero los cuatro tripletes tienen signo +. Dos de ellos se acoplan a Q Q y también a u e.
+**Paso 5. El primer intento muere por el protón.** El fallo baja a 0,85. Pero esos cuatro tripletes tienen signo +, el del Higgs. Dos se acoplan a Q Q y también a u e.
 
 - Ese intercambio rompe el protón. Con masa 8 · 10⁸ GeV, el producto de los dos acoplos debe ser menor que 2 · 10⁻¹⁴.
-- Entre las dos Q ligeras el término está prohibido. Con la Q del top existe, y las mezclas medidas entre quarks lo devuelven.
 - El producto queda cerca de 10⁻⁴. *El protón muere.*
 
-**Qué decide.** Los dos deseos chocan. Las fuerzas piden tripletes ligeros; el protón los pide por encima de unos 6 · 10¹³ GeV si tocan a las familias. La salida es que tengan signo −, como las familias. Entonces la misma regla que prohíbe u d d prohíbe esos términos. En las cuerdas miradas no hay ninguno ligero de signo −.
+**Paso 6. El segundo intento salva el protón.** Los tripletes deben tener signo −, el de las familias. Entonces la regla que prohíbe u d d prohíbe también esos términos.
+
+- Con todos los valores encendidos no sale ninguno. *Con algunos apagados salen tres.*
+- En la mejor solución de este tipo hay 45 valores. Los seis tripletes de signo + son pesados. El Higgs queda ligero y el top tiene su acoplo a primer orden.
+- Fallan las fuerzas. Quedan ligeros otros dos dobletes L, que la cuenta a mano ya castigaba: 1/α sale 23,7 (color), 18,3 (débil) y 18,3 (hipercarga). *El fallo es 2,75.*
+- Falla además la fuerza oculta. Las mismas cargas prohíben para siempre el término que le da un tamaño fijo.
+
+**Qué decide.** La materia que faltaba es d, no u, y con signo −. Sería una predicción: tres quarks pesados de carga −1/3, hacia 10⁹ GeV, que decaen mezclándose con la d. Falta una cuerda donde esa protección no arrastre a los dobletes ni a la fuerza oculta.
 
 ## A. A mano
 
@@ -111,14 +119,45 @@ Una cuerda por contenido, 20 cuerdas de las 94 (`numerical`). Supongo que las qu
 
 **Por qué SU(6) no baja** (`symbolic`). Romper SU(6) hasta nuestro color se come dos parejas u, dos e y una d. Hacen falta dos ū en la lista. Casi todas tienen una o ninguna. En las tres tablas con dos, todas las reglas dejan fuerzas de más. *Mi programa daba por buenas algunas de las que solo tienen una:* comprueba D = 0 carga a carga, y eso no basta cuando SU(6) mueve un neutro en otro. Las descarto a mano.
 
-**Signo − y ligero: ninguno**, en las 20 y con todas las reglas de orden dos que dejan como mucho una U(1).
+**Signo − y ligero:** ninguno en las 20 con todos los valores encendidos. Apagando algunos sí, y es la sección E.
+
+## E. Tripletes de signo − en (10,21,37), lectura B
+
+**La pregunta** (`numerical`, programa entero). Busco una parte de los valores de signo + que cumpla tres cosas:
+
+1. D = 0, con SU(4) rota.
+2. Existe una carga Q que es cero o positiva en todos los valores.
+3. Q es positiva en la masa de tres tripletes de signo −.
+
+Si existe, ningún producto de valores puede pagar esa masa. *Está prohibida a todos los órdenes.* De las 40 reglas distintas, la respuesta es sí en 16 y no en 24. Las 16 tienen seis D y tres D̄ de signo −. Las 16 reglas que tienen ocho y cinco dan todas no.
+
+| Solución | Tripletes + ligeros | Dobletes de más | Higgs protegido | Top | Fallo |
+|---|---:|---:|---|---|---:|
+| 63 valores | una pareja, según la tabla a cuatro valores | uno de signo − | no, masa con dos | con uno | 1,26 |
+| 45 valores, regla 15 | **una pareja** | uno | sí | con uno | **1,23** |
+| 48 valores, regla 15 | **una pareja** | ninguno | sí | con uno | 1,52 |
+| **45 valores, regla 10** | **ninguna** | **dos** | sí | **a primer orden** | **2,75** |
+
+**El protón decide otra vez.** En las dos soluciones de la regla 15 queda una pareja de signo + sin masa a ningún orden. Su D tiene Q L D a primer orden. La D̄ se mezcla con otras que tienen Q Q D̄ con un valor. Es la misma muerte que en C. (`numerical` para los órdenes, `heuristic` para la muerte)
+
+**La regla 10.** Todos los tripletes de signo + son pesados, con cuatro valores como mucho. Entre las soluciones halladas solo pasa en seis reglas: la 10 y la 19, que dan lo mismo, y otras cuatro, con fallo de 3,4 a 3,5.
+
+- Los tripletes ligeros no tienen ninguno de los cuatro términos del protón, a ningún orden. (`numerical`; también se sigue del signo)
+- x sale 0,44 y las supercompañeras en 10⁹ GeV. (`heuristic`)
+- Pedí además que los dos dobletes sobrantes pudieran ser pesados. *En la regla 10 no hay solución,* con el Higgs protegido y sin que Q prohíba los términos de la fuerza oculta. (`numerical`)
+- 28⁴ aparece con siete valores. 28 · 8̄ · 8̄ no aparece nunca para las dos parejas de ochos a la vez. (`numerical`) La regla 15 tiene el mismo defecto. Sin ese término la fuerza oculta no tiene un vacío fijo como el de build-eight. *Por eso los fallos de esta tabla son formales:* cuentan ese término como si pesara x⁹.
 
 ## Límites
 
 - Un lazo, umbrales bruscos, un solo tamaño x y acoplos de orden uno.
 - D = 0 se comprueba carga a carga. En SU(4) × SU(2)_R basta, porque ninguna de sus fuerzas une dos neutros. En las fuerzas ocultas rotas no lo he comprobado.
 - «A ningún orden» vale para W en perturbaciones. Los efectos de la fuerza oculta llevan la carga anómala y podrían dar una masa pequeña.
-- No miré F = 0, porque ninguna cuerda pasó el protón.
+- No miré F = 0, porque ninguna cuerda pasó todos los filtros.
+- La Q del programa es una sola carga. Que Q no prohíba un término no garantiza que exista: por eso miré después los términos uno a uno, solo en las reglas 10 y 15.
+- El programa guarda la solución con más valores encendidos, no la de menor fallo. Otra parte de los mismos valores podría fallar menos.
+- Con el Higgs protegido y además los dobletes pesados, el reloj paró en la regla 32 de 47.
+- En la regla 10 los tripletes pesados de signo + están cerca de x⁴ M. No estimé el protón por ese camino.
+- La sección E mira una sola cuerda.
 - Reglas de orden tres o más, sin mirar en (10,21,·).
 
 ## Títulos propuestos
@@ -131,13 +170,18 @@ Una cuerda por contenido, 20 cuerdas de las 94 (`numerical`). Supongo que las qu
 - R18155. The four protected triplets of (10,21,37) break the proton: product near 1e-4 against 2e-14. *heuristic, orders numerical*
 - R18156. In the turn (1,1,2)/6 on E6 the right-momentum rule keeps 363 of 387 two-field masses of (10,21,37) and changes no first-order term. *numerical*
 - R18157. Breaking SU(6) to colour at D = 0 needs two pairs u; no SU(6) x SU(2) string of the 94 is broken to our forces by even fields. *symbolic and numerical*
-- R18158. In one string of each content of the 94, no order-two parity leaves an odd triplet pair protected. *numerical*
+- R18158. In one string of each content of the 94, no order-two parity leaves an odd triplet pair protected while all even values are on. *numerical*
+- R18159. In (10,21,37), with part of the even values off at D = 0, three odd triplet pairs have no mass term at any order of W. *numerical*
+- R18190. One such choice (45 values) has every even triplet heavy, the Higgs massless and a first-order top; two extra light doublet pairs make the forces miss by 2.75. *orders numerical, miss heuristic*
+- R18191. In that choice 28 . 8bar . 8bar is forbidden at every order for two pairs of eights, so the hidden force loses its fixed vacuum. *numerical, consequence heuristic*
 
-R18159 y R18190 a R18199 quedan libres.
+R18192 a R18199 quedan libres.
 
 ## Siguiente paso exacto
 
-Buscar la protección al revés: que las familias y los tripletes compartan el signo. En (10,21,37) hay una vía barata: las reglas de orden tres y cuatro que dejan encendidos los 50 valores, o parte de ellos. *Se pregunta una sola cosa:* si alguna prohíbe Q Q D̄ y Q L D en los tripletes 0 y 1 y deja el top. Si ninguna lo hace, se deja esta lista de 94 y se pide desde el diseño una cuerda con tres (6,1,1) que no toquen a las familias.
+Hacer la pregunta de la sección E en las otras cuerdas (10,21,·) con SU(4) × SU(2) × SU(2), con todo a la vez: tres tripletes de signo − protegidos, y masa permitida para los de signo +, los dobletes sobrantes y las dos parejas de ochos. *Si ninguna lo da, se deja la lista de 94.* Entonces se pide desde el diseño una cuerda con seis d y tres D̄ de signo −, y un solo par de dobletes de signo + fuera de la materia pesada.
+
+El borrador proponía reglas de orden tres para quitar Q Q D̄ a los tripletes de signo +. *No sirve:* una simetría de la cuerda no puede prohibir un término que la cuerda ya tiene a primer orden.
 
 Archivos: `scripts/build_colour.py`; salida en `data/build_colour.txt`.
 

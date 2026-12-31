@@ -427,5 +427,157 @@ def odd_light(path, q, reading, no, loop, secs="110"):
     print("end after", round(time.time() - t0), "s: miss", now[0], "values", len(on), "odd triplets without mass", now[4].get(("d", "odd"), []).count(9))
 
 
+def fate(M, v, odd):
+    """for the values v: least order at any number of fields (99 = no product at all) of what the table calls 9, and the proton couplings of the even triplets and of the odd ones"""
+    T = Terms(M, v, 4)
+    far = lambda f: T.least(*f) if T.least(*f) < 9 else anyorder(M, v, f)
+    for z, par in (("d", 0), ("d", 1), ("L", 0)):
+        X, Y = [i for i in M.at[z] if odd[i] == par], [i for i in M.at["~" + z] if odd[i] == par]
+        print("       mass", z, "odd " if par else "even", [[far((i, j)) for j in Y] for i in X])
+    memo, r_, H8 = {}, M.S[0] + M.S[1], np.round(6 * M.s.h).astype(int)
+    s = M.s
+
+    def order(*f):
+        key = T.P[list(f)].sum(), tuple(T.S[list(f)].sum(0))
+        if key not in memo:
+            memo[key] = far(f)
+        return memo[key]
+
+    def turn(i, sg, z):
+        return next(j for j in M.at[z] if s.a[j] == s.a[i] and np.abs(s.p[j] - s.p[i] - sg * r_).max() < 1e-6 and (H8[j] == H8[i]).all() and T.K[j] == T.K[i])
+    o = lambda z: [i for i in M.at[z] if odd[i]]
+    for par in (0, 1):
+        Y, X = [i for i in M.at["~d"] if odd[i] == par], [i for i in M.at["d"] if odd[i] == par]
+        print("       proton, triplets", "odd " if par else "even", "| Q Q ~D", [min(order(i, j, turn(g, -1, "~d3")) for i in o("Q") for j in o("Q2")) for g in Y], "| u e ~D", [min(order(i, j, g) for i in o("u") for j in o("e")) for g in Y],
+              "| Q L D", [min(order(i, j, h) for i in o("Q") for j in o("L4")) for h in X], "| u d D", [min(order(i, j, turn(h, 1, "d3")) for i in o("u") for j in o("d2")) for h in X], flush=True)
+    e = [i for i in M.at["~L"] if not odd[i]]
+    print("       Q u H_u", [min(order(i, j, h) for i in o("Q") for j in o("u")) for h in e], flush=True)
+    one_ = type("T", (), dict(least=lambda self, *f: min(order(*f), 40) / 10))()                        # tenths: braking() stops at nine
+    print("       28.8bar.8bar for two pairs of eights, and 28^4 (40 or more: never)", [round(10 * w) for w in E.braking(M, one_)[1]], flush=True)
+
+
+def sign(path, q, reading, want="3", first="0", secs="110", brake="1", heavy="1", show="1", higgs="0", only="0"):
+    """exact question, by an integer programme for every distinct rule: is there a subset of the even values, with D = 0 and an even breaker on, and a charge Q >= 0 on all of them, such that Q > 0 on the mass of WANT odd partners ~d with every odd d?
+    Then those odd triplets have no mass term at any order.  The largest subset is kept; the table and the miss follow.
+    brake = 1: Q may not forbid 28.8bar.8bar for two pairs of eights nor 28^4.  heavy = 1: Q may not forbid the masses of all even triplets together, nor of the even Q.
+    heavy = 2: with higgs = 1, nor of the even doublets left when H_u and one L are taken out (one choice of L after the other).
+    higgs = 1: Q also forbids the mass of one even H_u with every even H_d, and allows its top (first order, or one value)"""
+    import time
+
+    import build_noexo_string as N
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    t0 = time.time()
+    _, r, V, W = next(w for i, w in enumerate(N.rows(path)) if i == int(q))
+    s, R = E.load(path, *r)
+    M = E.Model(s, R[int(reading)])
+    weak = round(float((np.abs(s.p[s.b == 1] @ M.c) > .5).sum() / 2))
+    NN = M.at["N"]
+    Y0 = E.null_y(M.S)
+    g = np.vstack([w for n, w, l in s.G if l == 1 and np.abs(w @ Y0).max() > 1e-6])
+    nu = set(NN[(np.abs(s.p[NN] @ g.T) > 1e-6).any(1)].tolist())
+    hw = M.G8
+    ones = [i for i in range(len(s.p)) if s.b[i] == 0 and (np.abs(s.p[i] @ hw.T) > 1e-6).any()]
+    proj = np.eye(33) - np.linalg.pinv(hw) @ hw
+    k28 = {(int(s.a[i]), *np.round(72 * s.p[i] @ proj).astype(int).tolist()) for i in ones}
+    k8 = sorted({(int(s.a[i]), *np.round(72 * s.p[i] @ proj).astype(int).tolist()) for i in np.flatnonzero(s.b == 1)})
+    big, eig = np.array([v[1:] for v in k28]) / 72, np.array([v[1:] for v in k8]) / 72
+    pay = [[big[0] + eig[i] + eig[j] for i, j in w] + [4 * big[0]] for w in (((0, 3), (1, 2)), ((0, 1), (2, 3)), ((0, 2), (1, 3)))]
+    seen = set()
+    U = np.linalg.svd(s.p[NN], full_matrices=False)
+    U = U[2][U[1] > 1e-6]                                                    # directions that the neutral values see
+    for no, (odd, on, k) in enumerate(E.rules(M)[2]):
+        X, Yd = [i for i in M.at["d"] if odd[i]], [i for i in M.at["~d"] if odd[i]]
+        mark = tuple(sorted(tuple(M.pp[i]) for i in X)), tuple(sorted(tuple(M.pp[i]) for i in NN[~odd[NN]]))
+        if no < int(first) or (int(only) and no > int(first)) or mark in seen or len(Yd) < int(want):
+            continue
+        seen.add(mark)
+        on = NN[~odd[NN]]
+        br = [a for a, i in enumerate(on) if int(i) in nu]
+        if not br:
+            continue
+        m, d = len(on), len(U)
+        P = s.p[on]
+        found = []
+        light = [None]
+        if int(higgs):
+            F = Terms(M, M.flat(on), 1)
+            light = {}
+            for h in M.at["~L"]:
+                if not odd[h]:
+                    for i, j in itertools.product([i for i in M.at["Q"] if odd[i]], [j for j in M.at["u"] if odd[j]]):
+                        n = F.least(i, j, h)
+                        if n < 2:
+                            light.setdefault((tuple(M.pp[h]), tuple(M.pp[[i, j, h]].sum(0))), (n, h, i, j))
+            light = sorted(light.values(), key=lambda w: w[0])
+            if int(heavy) == 2:
+                rest = {tuple(M.pp[l]): l for l in M.at["L"] if not odd[l]}
+                light = [(n, h, i, j, l) for n, h, i, j in light for l in rest.values()]
+        for Ys, terms, hl in itertools.product(itertools.combinations(Yd, int(want)), (pay[:1] if int(higgs) else pay) if int(brake) else [[]], light):
+            if time.time() - t0 > float(secs):
+                print("clock at rule", no)
+                return
+            # unknowns: z (m, whole), n (m), Q (d)
+            A, lo, hi = [], [], []
+            A.append(np.c_[np.eye(m) * -8, np.zeros((m, m)), P @ U.T])                       # Q.p >= -8 (1 - z)
+            lo.append(np.full(m, -8.))
+            hi.append(np.full(m, np.inf))
+            A.append(np.c_[np.eye(m) * -60, np.eye(m), np.zeros((m, d))])
+            lo.append(np.full(m, -np.inf))
+            hi.append(np.zeros(m))
+            A.append(np.c_[np.zeros((33, m)), P.T, np.zeros((33, d))])
+            lo.append(-M.t)
+            hi.append(-M.t)
+            Z = np.array([s.p[x] + s.p[y] for x in X for y in Ys])
+            A.append(np.c_[np.zeros((len(Z), 2 * m)), Z @ U.T])
+            lo.append(np.full(len(Z), .05))
+            hi.append(np.full(len(Z), np.inf))
+            if hl:
+                z = np.array([s.p[hl[1]] + s.p[l] for l in M.at["L"] if not odd[l]])
+                A.append(np.c_[np.zeros((len(z), 2 * m)), z @ U.T])
+                lo.append(np.full(len(z), .05))
+                hi.append(np.full(len(z), np.inf))
+                A.append(np.r_[np.zeros(2 * m), U @ s.p[list(hl[1:4])].sum(0)][None])
+                lo.append([-np.inf])
+                hi.append([0.])
+                if len(hl) == 5:
+                    z = [l for n in ("L", "~L") for l in M.at[n] if not odd[l] and l not in (hl[1], hl[4])]
+                    A.append(np.r_[np.zeros(2 * m), U @ s.p[z].sum(0)][None])
+                    lo.append([-np.inf])
+                    hi.append([0.])
+            if terms:
+                A.append(np.c_[np.zeros((len(terms), 2 * m)), np.array(terms) @ U.T])
+                lo.append(np.full(len(terms), -np.inf))
+                hi.append(np.zeros(len(terms)))
+            if int(heavy):
+                for z in "dQ":
+                    x, y = [i for i in M.at[z] if not odd[i]], [i for i in M.at["~" + z] if not odd[i]]
+                    if x and len(x) == len(y):
+                        A.append(np.r_[np.zeros(2 * m), U @ s.p[[*x, *y]].sum(0)][None])
+                        lo.append([-np.inf])
+                        hi.append([0.])
+            a = np.zeros(2 * m + d)
+            a[[m + b for b in br]] = 1
+            A.append(a[None])
+            lo.append([.2])
+            hi.append([np.inf])
+            w = milp(np.r_[-np.ones(m), np.zeros(m + d)], constraints=LinearConstraint(np.vstack(A), np.concatenate(lo), np.concatenate(hi)), integrality=np.r_[np.ones(m), np.zeros(m + d)],
+                     bounds=Bounds(np.r_[np.zeros(2 * m), np.full(d, -1.)], np.r_[np.ones(m), np.full(m, 60.), np.full(d, 1.)]), options={"time_limit": 6})
+            if w.x is not None:
+                found.append((round(-w.fun), on[w.x[:m] > .5]))
+            elif w.status == 1:
+                found.append((0, None))
+        good = [f for f in found if f[1] is not None]
+        print("rule", no, "odd d", len(X), "odd ~d", len(Yd), "even values", m, "| choices of", want, "partners:", len(found), "of", len(list(itertools.combinations(Yd, int(want)))) * ((1 if int(higgs) else 3) if int(brake) else 1) * len(light), "possible; undecided", sum(f[1] is None for f in found), flush=True)
+        for n, v in sorted(good, key=lambda f: -f[0])[: int(show)]:
+            v = M.flat(v)
+            left, broken, _ = visible(M, v)
+            T = Terms(M, v, 4)
+            tab, lost = table(M, T, v, odd, dict(broken) if left == 8 else {})
+            lam, pf = E.braking(M, T)[1]
+            print("     values", len(v), "rank", int(np.linalg.matrix_rank(s.p[v], tol=1e-6)), "roots beyond ours", left - 8, "| masses", {"".join(k) if k == "Higgs" else k[0] + " " + k[1]: w for k, w in tab.items()}, "| brake", (lam, pf), "| top", E.light_top(M, T, odd), "| miss", miss(tab, dict(broken), weak, E.loop_size(M, v), min(lam, 9) + min(pf, 5), None), flush=True)
+            if int(only):
+                fate(M, v, odd)
+
+
 if __name__ == "__main__":
-    dict(check=check, hand=hand, pick=pick, one=one, guard=guard, odd_light=odd_light)[sys.argv[1]](*sys.argv[2:])
+    dict(check=check, hand=hand, pick=pick, one=one, guard=guard, odd_light=odd_light, sign=sign)[sys.argv[1]](*sys.argv[2:])

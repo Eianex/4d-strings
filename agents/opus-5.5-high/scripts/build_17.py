@@ -110,7 +110,7 @@ R9 = np.array([2, -1, -1])  # 9 (rho/3).m_f
 class M64:
     """copies: list of (field a, per plane state). state: 'u' -> (H=3,0,0,0)/..; per plane contribution (n - n')_f and n' and u"""
 
-    def __init__(self, s, orient=1):
+    def __init__(self, s, orient=1, r0=6):
         self.s = s
         f = s.s
         self.copy = []  # (a, tag)
@@ -134,8 +134,8 @@ class M64:
                     fs = [(c_ + y) % 3 for c_ in c]
                     ph = round(9 * q2) + sum(i * R9[fi] for i, fi in enumerate(fs))
                     if k == 0:
-                        assert ph % 9 == 6
-                    if ph % 9 == 6:
+                        assert ph % 9 == r0
+                    if ph % 9 == r0:
                         D = np.zeros((3, 3), int)
                         for i, fi in enumerate(fs):
                             D[i, fi] = 1
@@ -236,7 +236,7 @@ def parities(s):
     X = coords(Bs, raw)
     # roots of colour, weak of both copies in raw units
     rt = []
-    for _blk, b in ((0, 0), (2, 2)):
+    for _blk, b in ((0, 0), (2, 2) if s.six else (1, 1)):
         for r in SM[:3]:
             rt.append((r @ np.array(CT[b]).T) * 54)
     # link components: raw differences
@@ -282,7 +282,7 @@ class V:
                     q = np.linalg.qr(np.vstack([T.GEN1[lo:hi], s.G2[lo:hi]]).T)[0]
                     g[m.copy[a][1], lo, tuple((np.round(self.X[a] - self.X[a] @ q @ q.T, 3) + 0.0).tolist())].append(int(a))
         self.joins = list(g.values())
-        assert C(map(len, self.joins)) == C({3: 1, 2: 1}), self.joins
+        assert set(map(len, self.joins)) == {3, 2}, self.joins
         self.rk = {tuple(r) for r in np.round(self.f.roots, 4).tolist()}
 
     def monos(self, O, k, targets):

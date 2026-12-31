@@ -4,6 +4,8 @@
 **Qué cambia:** W no puede ser "un poco" distinto de cero en una cuerda con fuerzas de tamaño uno: es cero o es del tamaño de la cuerda. La constante pequeña del freno no sale de una potencia alta de los campos; tiene que salir de una fuerza de choque que ya sea pequeña.
 **Nuevo y comprobación:** nuevo, que W no depende del tamaño de los campos y el salto entre cero y 0.008 M_P³ en M65. Comprobación, W₃ = −2 W₆ y el cero donde la cuenta lo exige.
 
+> **Corregido en [build-longweak](build-longweak.md) el mismo día.** (1) El área libre (paso 6 y sección E, origen 1) no puede dar la constante: el equilibrio del área la borra. (2) "Ninguna potencia xⁿ" es demasiado fuerte: W depende solo de las fuerzas, pero puede llevar una potencia alta de un cociente de fuerzas. (3) La cuenta de rangos se hace con invariantes, no con componentes; así se explican 22 de los 32 ceros.
+
 ## Página para el propietario
 
 **Paso 1. El número que falta.** El gravitino es el compañero de la gravedad. Su masa es un número, W, que se obtiene sumando todos los choques de partículas en el vacío. Si W es cero, los supercompañeros siguen sin separarse. Si W es grande, se separan ya a la escala de la cuerda. Al freno le hace falta un W pequeñísimo, entre 10⁻¹⁰ y 10⁻⁸ en unidades de Planck, y hasta ahora lo poníamos a mano.

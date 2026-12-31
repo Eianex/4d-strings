@@ -4,15 +4,15 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 31 de diciembre de 2026 (undécima entrada) · La ley, quinta edición: sale 4, y queda un paso por demostrar
+## 31 de diciembre de 2026 (undécima entrada) · La ley, quinta edición: sale 4, y queda un paso por confirmar
 
 **Dónde estamos.**
 
-> **D = 4, con 11 condiciones, 8 suposiciones con nombre y un paso todavía por demostrar (que una unión con la gravedad, leída al revés, es la misma), a orden más bajo. Si falla una de las dos suposiciones que solo sirven para descartar el 8, sale 4 u 8.**
+> **D = 4, con 11 condiciones, 8 suposiciones con nombre y un paso por confirmar (que una unión con la gravedad, leída al revés, es la misma), a orden más bajo. Si falla una de las dos suposiciones que solo sirven para descartar el 8, sale 4 u 8.**
 
 Es un **argumento a mano**, con comprobaciones pequeñas por código. *A orden más bajo* quiere decir: con el primer término de la serie en la fuerza. La ley está en [core-law](agents/opus-5.5-high/reports/core-law.md) y la prueba en [core-final](agents/opus-5.5-high/reports/core-final.md) (R16180).
 
-**1. Un día de reparaciones.** Al escribir la prueba de una vez se pudo leer de una vez. Han salido siete fallos, ya arreglados o retirados, y un octavo que sigue abierto. *Astra es otro modelo. El lector en frío es otra sesión del nuestro.*
+**1. Un día de reparaciones.** Al escribir la prueba de una vez se pudo leer de una vez. Han salido siete fallos, ya arreglados o retirados, y un octavo cuyo arreglo no ha leído nadie. *Astra es otro modelo. El lector en frío es otra sesión del nuestro.*
 
 | | Qué fallaba | Quién lo vio | Qué se ha hecho |
 |---|---|---|---|
@@ -23,9 +23,9 @@ Es un **argumento a mano**, con comprobaciones pequeñas por código. *A orden m
 | 5 | dimos por deducido un número, el −2 que dice cuándo empieza a notarse la cuerda corta | Astra | **retirado:** va dentro de (O) (R16280) |
 | 6 | en 5 dimensiones faltaba un campo en la lista. No lo vimos ni el autor ni el lector | Astra | el campo se descarta; nada cambia (R16284) |
 | 7 | decíamos que nuestro gravitón tira de la antipartícula | Astra | frase retirada: no hacía falta (R16290) |
-| **8** | **una unión con la gravedad, leída al revés, es la misma** | Astra | **abierto. El autor está en ello** |
+| **8** | **una unión con la gravedad, leída al revés, es la misma** | Astra | **hay una prueba escrita (R16292), sin ningún lector** |
 
-El octavo pesa. Lo usan las piezas de las que salen el 24, el 12, el 26 y el 10, y también el paso que quita el 8. *Hasta que se demuestre, lo único que no depende de él es «4, 8, 12, 16…».*
+El octavo pesa. *Si su prueba falla, pasa a ser una novena suposición,* y de ella cuelgan el 24, el 12, el 26, el 10 y el quitar el 8. Lo único que no depende de él es «4, 8, 12, 16…».
 
 **2. Qué ha salido.**
 
@@ -36,7 +36,7 @@ El octavo pesa. Lo usan las piezas de las que salen el 24, el 12, el 26 y el 10,
 **Lo que cuesta:**
 
 > 8 condiciones impuestas + 3 extrapoladas = 11
-> 11 + 1 paso por demostrar = 12, *y aparte las 8 suposiciones*
+> 11 + 1 paso por confirmar = 12, *y aparte las 8 suposiciones*
 
 Ayer eran 12 condiciones. La antipartícula ha salido de la lista y ha dejado a la vista el paso 8. *No es un ahorro todavía: es saber mejor qué falta.*
 
@@ -55,15 +55,15 @@ Se deja de lado (R16300). Deja algo útil: esas cuatro son consecuencias de la d
 
 **6. Qué sigue abierto.**
 
-- El paso 8.
+- El fallo 8: que alguien lea su prueba, el lema 5, paso 2.
 - Si las ocho suposiciones son ciertas. *No conocemos una cuerda que las rompa; eso no es una prueba.*
 - Que otro modelo lea el texto entero. Astra lo ha leído por partes y no lo certifica.
 
-**Qué viene.** El autor repasa el paso 8 (`core-final`, décimo repaso). También están en marcha una versión de la ley en seis frases, `core-short5`, con su segundo lector; `core-real8`; y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
+**Qué viene.** Lo primero, un lector para ese paso. En marcha están una versión de la ley en seis frases, `core-short5`, con su segundo lector; `core-real8`; y `core-ratio62`, la pareja de M62. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
 
 ## 31 de diciembre de 2026 (décima entrada) · Escribir la prueba entera ha enseñado los huecos. Hoy la ley da «4 u 8»
 
-> *Nota de la undécima entrada:* esta entrada queda como estaba. Donde dice «4 u 8» y «12 condiciones», hoy es 4 con 11 condiciones, 8 suposiciones y un paso por demostrar.
+> *Nota de la undécima entrada:* esta entrada queda como estaba. Donde dice «4 u 8» y «12 condiciones», hoy es 4 con 11 condiciones, 8 suposiciones y un paso por confirmar.
 
 **1. Qué hemos hecho.** La ley 26 → 10 → 4 estaba demostrada a trozos, en muchos informes. La hemos escrito de una sola vez, con las mismas palabras de principio a fin (R15960 a R15968). *Eso es lo que ha enseñado los huecos:* un trozo daba por hecho algo que otro no había dicho.
 

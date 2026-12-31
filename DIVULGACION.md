@@ -2,7 +2,7 @@
 
 ## Lo último (31 de diciembre, undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
 
-**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que todavía no sabemos demostrar.
+**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que todavía nadie ha confirmado.
 
 ### 1. ¿Por qué una cuerda diminuta parece un punto?
 
@@ -63,7 +63,7 @@ En cada plano el quark gira a un lado o al otro: + o −. La *mano* es el result
 
 Si sigues, cambia con 5 planos y no con 6. **La antipartícula gira con la otra mano en 4, 8, 12, 16… dimensiones, y con la misma en 6, 10, 14…**
 
-**¿Por qué importa?** Hay un hecho medido: la fuerza débil siente al quark que gira de una manera, y no siente a ningún antiquark que vuele y gire igual. *En 6 o en 10 dimensiones, ese antiquark existiría, y la fuerza débil lo sentiría.* No es nuestro mundo. En 4 no existe.
+**¿Por qué importa?** Hay un hecho medido: la fuerza débil siente al quark que gira de una manera, y no siente a ningún antiquark que vuele y gire igual. *En 6 o en 10 dimensiones, el antiquark giraría igual que su quark, y la fuerza débil lo sentiría.* No es nuestro mundo. En 4 gira al revés, y todo cuadra.
 
 Quedan el 4, el 8, el 12… El tope de 10 quita del 12 en adelante. Y el 8 cae porque las cargas de nuestros quarks no cuadran allí. **Queda el 4.**
 
@@ -71,15 +71,15 @@ Quedan el 4, el 8, el 12… El tope de 10 quita del 12 en adelante. Y el 8 cae p
 
 ### 4. ¿Qué falta?
 
-Durante el día han salido siete fallos en la prueba, varios nuestros y casi todos vistos por Astra. Están arreglados o retirados. **Queda uno.**
+Durante el día han salido siete fallos en la prueba, varios nuestros y casi todos vistos por Astra. Están arreglados o retirados. **Queda uno por confirmar.**
 
-Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usa. Pero no lo hemos demostrado. Y no es lo mismo que decir que la antipartícula existe: son dos frases distintas.
+Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usaba sin demostrarlo. *No es lo mismo que decir que la antipartícula existe: son dos frases distintas.* Hoy hemos escrito una demostración. **Todavía no la ha leído nadie.**
 
-De ese paso cuelgan el 24, el 12, el 26 y el 10, y también que caiga el 8. Sin él, solo queda en pie la serie 4, 8, 12, 16…
+De ese paso cuelgan el 24, el 12, el 26 y el 10, y también que caiga el 8. Si la demostración falla, habrá que ponerlo como una novena suposición. Sin él, solo queda en pie la serie 4, 8, 12, 16…
 
 La cuenta honrada es esta:
 
-> 11 condiciones + 1 paso por demostrar = 12 cosas que conceder, y aparte 8 suposiciones con nombre
+> 11 condiciones + 1 paso por confirmar = 12 cosas que conceder, y aparte 8 suposiciones con nombre
 
 *Todo es un argumento hecho a mano. Un programa que no acepta saltos, Lean, ha comprobado la lógica y las sumas, no la física.*
 

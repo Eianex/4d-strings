@@ -10825,6 +10825,8 @@ Informes `core-best2.md` y `core-pair62.md`. *Un autor, nivel árbol.*
 
 ## 639. La prueba en un solo texto (R15960 a R15968)
 
+> *Nota del 31 de diciembre, integración 100.* La ley en vigor es la quinta edición, sección 645: sale 4, con 11 condiciones, 8 suposiciones y un paso por confirmar.
+
 Informe `core-proof.md`. *A mano. Astra leyó las secciones 0 a 4 de una versión anterior (47eb633e); no es una certificación.*
 
 - **La junta (R15960):** las filas 4 y 5 cuentan en el círculo; los Lₙ del resto se usan en la recta. Primera reparación, (L) y (M), *sustituida* (sección 640).
@@ -10844,6 +10846,8 @@ Informes `core-line.md` y `core-settle.md`. *A mano, un autor.*
 
 ## 641. D = 8: sin la estimación, y con un punto abierto (R16060 a R16071, R16140 a R16147)
 
+> *Nota del 31 de diciembre, integración 100.* El punto abierto de 24 + 12 tiene argumento, y Astra es favorable a esos pasos: sección 645.
+
 Informes `core-shift.md` y `core-review30.md`. *A mano; Astra leyó las secciones 2 a 4 de una versión anterior de core-shift (b7eb820a).*
 
 - **Ningún escalar que se desplaza paga (R16063, R16071),** con (A0) y (U). R15584 queda como control. R16062, retirada.
@@ -10855,6 +10859,8 @@ Informes `core-shift.md` y `core-review30.md`. *A mano; Astra leyó las seccione
 **Resultado: «4 u 8»; hay un argumento escrito para el 4, y se está corrigiendo.** El 26 y el 10 no usan esta sección.
 
 ## 642. La antipartícula, y diez frases de más (R16020 a R16032, R16080 a R16087, R16100 a R16106, R16160 a R16166)
+
+> *Nota del 31 de diciembre, integración 100.* La antipartícula sale de la lista de condiciones: sección 646.
 
 Informes `core-pieces.md`, `core-review29.md`, `core-anti.md` y `core-review31.md`. *A mano, dos sesiones de la misma línea.*
 
@@ -10872,15 +10878,59 @@ Informe `core-exists2.md`. *Un autor; programa repetido, misma salida. Usa la li
 
 ## 644. La ecuación del paso 1, en Lean (R16220 a R16227)
 
+> *Nota del 31 de diciembre, integración 100.* La reserva del final está resuelta: hay operadores que cumplen `Push`, y las hipótesis son once: sección 649.
+
 Informe `core-lean3.md`; archivos `CorePush.lean`, `CoreNorms.lean`, `CoreLawFinal.lean`. *Lógica y aritmética, no física. Compilados uno a uno; no el proyecto entero.*
 
 - **La ecuación sale de los conmutadores y de la forma del empujón (R16220).** Bastan dos vibraciones (R16221).
 - **Doce hipótesis, cinco hechas a mano (R16226).** Una es «un solo campo puede pagar»: *el punto abierto de la sección 641 está ahí, y la máquina no lo ve.*
 - *Reserva:* no se construyen en Lean operadores que cumplan `Push`; si no los hubiera, el teorema sería vacío. Un programa lo prueba en estados bajos de tres lados (R16227).
 
+## 645. La quinta edición de la ley (R16180, R16199, R16240 a R16246, R16280 a R16293)
+
+Informes `core-law.md`, `core-final.md` @ 39c33a28 y `core-review32.md`. *A mano.*
+
+- **En vigor:** D = 4, con 11 condiciones (8 impuestas, 3 extrapoladas), 8 suposiciones con nombre y un paso por confirmar, a orden más bajo. Si falla (U) o (A0), 4 u 8. Sin (O), 4, 8, 12, 16…
+- **(O), la octava (R16199, R16246):** una cuerda corta entra en la unión como una suma finita de campos locales. La nombraron por separado Astra y el lector en frío. El corrimiento −2 va dentro: R16280, que lo daba por deducido, *retirada*.
+- **B es uno solo (R16192, R16193):** cada B^μ se une a dos fuerzas iguales si y solo si su h^μ tira; tres gravitones dejan uno por mundo. *Astra, favorable a esos pasos.*
+- **D = 5:** faltaba un campo de peso 3 en la lista, (e·∂X) ε e ∂X ∂̄X y su espejo. No tiene la z común y cae (R16284).
+- **El paso por confirmar (R16292):** el cruce de una unión con la gravedad, con cuerdas pesadas y a primer orden en q. Lo usa el lema 5, para que T′ sea hermítico. *Sin lector. Si falla, novena suposición: cuelgan 24, 12, 26, 10 y «no 8».* En la 4.3 el cruce sale de (A0) (R16293).
+
+## 646. La antipartícula, dos veces (R16286 a R16288, R16290, R16291, R16340 a R16344)
+
+Informes `core-final.md`, lema 10, y `core-anti2.md`, escrito a ciegas. *A mano, el mismo modelo; Astra es favorable a los pasos 2 a 7.*
+
+- **El argumento:** el residuo central se lleva entero de q a −q con Spin complejo; allí, energía positiva obliga a leerlo al revés, con ρ̄ y r̄. Con (R) y norma definida a q real, lo que se emite es lo que se absorbe (R16341).
+- **La mano:** contraria en D = 4, 8, 12…, igual en 6, 10… (R16344, por programa).
+- **Números iguales,** solo para cuerdas con carga, con el adjunto entero como fuerza (R16291). Que nuestro gravitón tire de la antipartícula *ni se demuestra ni se usa*.
+- **Existir no es cruzar:** el lema no da R16292.
+
+## 647. La forma de 𝒢 y la compacidad, con un segundo autor (R16320 a R16325)
+
+Informe `core-checkg.md`. *Mismo modelo; conocía la fórmula, así que no es a ciegas. Astra no lo ha leído.*
+
+- **Cuerda libre:** 260 elementos en el lado de 24 y 340 en el de 12 coinciden (R16321, R16322). Sin el término E fallan 68.
+- **El límite del lema 2 B existe** gracias a la parte de arriba de (S′) (R16324).
+
+## 648. Una sola frase en lugar de ocho: apartada (R16300 a R16307)
+
+Informe `core-onecut.md`. *Un autor, sin lector.*
+
+- «Cortar por cualquier anillo», pidiendo que crucen solo estados con los dos niveles iguales, es falso: −2514 contra −1535 (R16302).
+- Corregida son cinco cláusulas. Da (W), (S′), (J) y (O), y no (P), (R), (U) ni (A0). *Pide más de lo que paga, y es casi la definición habitual.*
+
+## 649. El teorema de Lean no está vacío (R16260 a R16268)
+
+Informe `core-lean4.md`. *Lógica y aritmética, no física.*
+
+- **Once hipótesis, cuatro por pasos a mano:** `Push`, `Lemma10`, `Gluon` y `OneField` (R16266).
+- **Un mundo de D = 4 las cumple todas** (R16264), con los números del color y de la débil a mano. *Su lado de 12 no es una cuerda relativista completa (R16268).*
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-final`, quinto repaso (R16199, R16280 a R16299), con las correcciones de `core-review32` (R16240 a R16259) y (O); los dos entran en la integración 100 (secciones 639 y 641). Con eso, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
+**Lo primero.** Fundamentos: un lector, mejor de otro modelo, para `core-final` @ 39c33a28, lema 5, paso 2 (R16292, sección 645); después, el texto entero. En marcha, sin conclusiones: `core-review33` (R16400 a R16419), segundo lector de `core-short5` (R16360 a R16379); `core-real8` (R16380 a R16399); y `core-ratio62` (R15900 a R15919), sección 638. Para atacar: (O) y su −2. *Cerrado:* una sola frase en lugar de ocho (648) y la antipartícula como condición (646).
+
+Anteriores (31 de diciembre, décima entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-final`, quinto repaso (R16199, R16280 a R16299), con las correcciones de `core-review32` (R16240 a R16259) y (O); los dos entran en la integración 100 (secciones 639 y 641). Con eso, la quinta edición. `core-lean4` (R16260 a R16279), en Lean. Para atacar: (S′) (R16125) y (W). Candidatas: `core-ratio62` (R15900 a R15919), sección 638. *Cerrado:* el escalar que se desplaza (641), el atajo por la relatividad (640) y el ejemplo a orden más bajo (643).
 
 Anteriores (31 de diciembre, novena entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-line`, si la frase (L), el paso del círculo a la recta, se deduce o se evita (sección 633); `core-proof` (R15960 a R15979), que se repara con lo que ha visto Astra, entra con ella; y `core-pieces` (R16020 a R16039). Para atacar: R15081, y si hay un interior flojo en el que algo que no vibra pese mucho menos que M_s/g (sección 636). Después, `core-ratio62` (R15900 a R15919), el cociente de los dos productos de diez valores de M62 (sección 638). *Cerrado:* el tirón regular (634), el camino a fuerza cero (636), el camino corto y las cuerdas pesadas (637).
 

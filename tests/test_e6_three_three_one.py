@@ -12233,8 +12233,8 @@ def test_r17447_r17558_integration_108() -> None:
     five = text("build_five2.txt")
     seen = five.split("stat 40 1 dflat")[1].split("==")[0]
     count = {0: 0, 2: 0}
-    for m, k in re.findall(r"(\d+) \('up values (\d)'", seen):
-        count[int(k)] += int(m)
+    for many, k in re.findall(r"(\d+) \('up values (\d)'", seen):
+        count[int(k)] += int(many)
     assert count == {0: 2, 2: 34}
     assert "7 ('up values 1', 'light Hu 1', 'light triplets 1'" in five
     turn = cmath.exp(2j * math.pi / 3)

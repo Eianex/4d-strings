@@ -1,0 +1,31 @@
+1. Equal pull on mass
+Ti-Pt error                                                         2.75e-15 
+Ti-Pt difference, electric energy / mass                            2.02e-03 
+Ti-Pt difference, total nuclear binding / mass                      8.48e-04 
+pull on electric energy, if it alone misbehaves                     1.36e-12 
+pull on nuclear binding, if it alone misbehaves                     3.24e-12 
+own gravity, Moon: 2.4e-14 over 4.4e-10                             5.45e-05 
+Rb hyperfine excitation / mass                                      3.49e-16 
+pull on that excitation from free fall 2.7e-10                      7.73e+05 
+
+2. Equal pull on turn
+GP-B geodetic: relative error                                       2.77e-03 
+GP-B dragging: relative error                                       1.84e-01 
+double pulsar B: relative error                                     1.30e-01 
+precession in low orbit, geodetic                                   1.01e-12 rad/s
+precession in low orbit, dragging                                   6.02e-15 rad/s
+precession at rest in an equatorial laboratory, order               7.61e-14 rad/s
+best spin-direction test, neutron                                   4.86e-09 rad/s
+   times the laboratory effect                                      6.39e+04 
+Rb, spin 1 up against down: relative change of fall in GR           1.78e-30 
+   best test 1.2e-7 over that                                       6.75e+22 
+
+3. Energies
+string mass from 2.3e-34 m                                          8.58e+17 GeV
+heaviest test nucleus, Pt, 182 GeV                                  15.7 powers of ten below the string
+LHC, 13 TeV                                                         13.8 powers of ten below the string
+Auger, 57 TeV per nucleon                                           13.2 powers of ten below the string
+speed of light changing as E^2, 6e-8 Planck                         6.1 powers of ten below the string
+speed of light changing as E, 10 Planck                            -2.2 powers of ten below the string
+size of the excited strings at the LHC, (E/M)^2                     2.30e-28 
+string mass in grams                                                1.53e-06 g

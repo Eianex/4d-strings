@@ -10621,6 +10621,8 @@ Informes `core-review19.md` (segundo lector, misma línea), `core-balance.md` y 
 
 ## 620. La aritmética y la lógica de la ley, en Lean (R15340 a R15348, R15380 a R15387)
 
+> **Nota, 31 de diciembre, octava entrada.** Archivo sustituido: sección 628. R15340, R15346, R15348, R15383 y R15386 quedan sustituidas.
+
 Informes `core-lean1.md` y `core-review20.md` (segundo lector, misma línea); archivo `lean/FourDStrings/CoreLaw.lean`. **`formal` solo para los teoremas citados por su nombre. Compilado otra vez al integrar: un archivo, en local, sin `sorry`, con los tres axiomas habituales. No prueba física.**
 
 - **`law_four` (R15340):** once hipótesis con nombre dan D = 4, más tres frases en los tipos (R15387). Ninguna de las once sobra (R15346): son números, no cuerdas.
@@ -10662,6 +10664,8 @@ Informes `core-thirteen.md` y `core-review22.md` (segundo lector, misma línea, 
 
 ## 624. La lista no está vacía: M50-26 (R15460 a R15468)
 
+> **Nota, 31 de diciembre, octava entrada.** Segundo programa y tres correcciones en la sección 629.
+
 Informe `core-exists.md`. *Un autor; el mismo código de espectro que core-m50.*
 
 - **M50-26** (fila 26 de «one line»): 48 estados con color, todos con masa sobre dos líneas planas exactas a nivel árbol; color entero, fotón sin masa. **Ejemplo, no candidata:** pesos repetidos, dos parejas de más, cargas como 0,056.
@@ -10671,6 +10675,8 @@ Informe `core-exists.md`. *Un autor; el mismo código de espectro que core-m50.*
 
 ## 625. Tres caminos cerrados: cuerdas enrolladas, choques y energía cero (R15480 a R15487, R15540 a R15545, R15620 a R15627)
 
+> **Nota, 31 de diciembre, octava entrada.** La energía término a término está releída: sección 631.
+
 Informes `core-history.md`, `core-collide.md` y `core-flat.md`; programas repetidos, misma salida.
 
 - **Enrolladas (R15486):** encuentros ÷ expansión en d = 3, 0,046 y 0,038, por debajo de 1 como en todas las d. Con el dilatón quieto hay una ventana para 3, pero las otras seis crecen: empujón 1/4 − 1/n, que en n = 6 da 1/12. En nuestras cuerdas no hay qué enrollar. *Cierra esta historia, no toda historia.* 2 + 2 = 4 sigue siendo coincidencia (R15487).
@@ -10679,6 +10685,8 @@ Informes `core-history.md`, `core-collide.md` y `core-flat.md`; programas repeti
 
 ## 626. El top de M1 con el campo 104 (R15560 a R15568)
 
+> **Nota, 31 de diciembre, octava entrada.** El cero es exacto por intercambio (R15646), y el 51.0 no puede ser el ligero en ningún punto resuelto: sección 632.
+
 Informe `core-topmass.md`. *Un motor, un autor. Órdenes ligeras repetidas; las integrales de los coeficientes, no.*
 
 - **CORRIGE R13769 y las secciones 562 y 564:** en P1 el top sale a 25 GeV (19 a 52); en P2, a 124 (78 a 168). Medido, 172,6.
@@ -10686,9 +10694,67 @@ Informe `core-topmass.md`. *Un motor, un autor. Órdenes ligeras repetidas; las 
 - **Acoplo exacto:** 2^(−1/6) g_st = 2^(1/3) g = 1,26 g (R15560). Con H_u = 51.0 daría 174 GeV, pero de 0,7 a 2 g todo da de 170 a 185 (R15566).
 - **La cuerda no queda decidida (R15568).** Se mira si 51.0 puede ser el ligero con 104 encendido (`core-top104`, sin conclusiones).
 
+## 627. Los hechos de los quarks no son circulares; palabras nuevas de F1 a F4 (R15680 a R15688, R15760 a R15767)
+
+Informes `core-facts.md` y `core-review24.md` (lectura entera de la cuarta edición, misma línea). **Donde no coinciden manda la tabla de la sección 6 de core-review24.** `core-law.md` sigue siendo la cuarta edición; sus frases corregidas, en su sección 13. *12 condiciones, 9 impuestas, 3 extrapoladas.*
+
+- **Clases de giro (R15760):** un estado rápido de giro 1/2 son (D − 2)/2 signos. Los giros del espacio los cambian de dos en dos; la antipartícula, todos. Con D par hay dos clases, separadas por el producto; con D impar, una. La antipartícula cambia de clase solo en D = 4, 8, 12.
+- **F2, texto en vigor (R15761, R15762):** mismo vuelo y mismo giro, la débil siente a algún quark y a ningún antiquark ni a otra cosa con color. No nombra la mano. *Habla de lo que no pesa antes de que la débil se rompa;* de todas las vibraciones sería falso en toda cuerda.
+- **«Un solo plano» es circular (R15681):** obliga a D − 2 = 2 para cualquier partícula. No se usa.
+- **El antiquark hay que medirlo (R15682):** σ_R/σ_L < 0,009 es de quarks. Top +0,91 ± 0,10 y antitop −0,79 ± 0,16 (arXiv:2202.11382, resumen), en reposo y con un solo tipo de quark.
+- **F3:** masa *propia*; con la que da el confinamiento vuelve el 8. «Solo 3 y 3̄» se acorta (R15684).
+- **F4 (R15685, R15763):** α se compara en la cuerda. Comparada en la W, 10⁻⁶⁷ en D = 8: la frase ya elegiría D ≤ 4. Gravedad entre débil para dos W, 1,3 · 10⁻³³.
+- **R15765, otro camino a D ≤ 4:** heurístico, *no propuesto para la ley.* Lo estudia `core-far`, pendiente de integrar.
+
+## 628. La prueba de máquina, al día con la cuarta edición (R15720 a R15728)
+
+Informe `core-lean2.md`; archivos `lean/FourDStrings/CoreLaw.lean` y `SharedCharge.lean`. **`formal` solo para los teoremas citados por su nombre. Compilados al integrar uno a uno, en local, sin `sorry`, con los tres axiomas habituales. La línea de importación no se ha compilado.**
+
+- **Trece hipótesis dan D = 4 (R15720).** Seis son puentes: pasos a mano que Lean recibe hechos. No son las doce condiciones. Siete condiciones y F4 no tienen número propio.
+- **Ninguna sobra (R15725):** contramodelos de números, no de cuerdas.
+- **La 13 sola no quita el 8:** hace falta que pague un solo campo (`BridgeOneField`). Con dos, D = 8 vuelve.
+- **`shared_charge` (R15727):** el lema 2.1 de core-flat, solo su parte de matrices.
+
+## 629. M50-26, con un segundo programa (R15700 a R15709)
+
+Informe `core-review23.md`. **SE SOSTIENE CON CAMBIOS.** *Independiente en parte: el programa se escribió aparte; la definición de la cuerda tuvo que mirarse.*
+
+- **Igual:** 504 bosones, 912 fermiones, 456 de Weyl, SU(3)² × SU(2)⁶ × U(1)⁶, los 48 estados con color pesados sobre dos líneas planas a nivel árbol.
+- **Faltaba la definición:** X = (−1, 1, 1, 1, 1, 1, 3, 9)/12 en cada E₈. Los totales no bastan para identificar una cuerda.
+- **M_W² = m₁² + m₂²:** ningún quark por encima de la W. **Fracciones obligadas** con esas líneas; corrige R15462. 360 de 456 fermiones de Weyl siguen sin masa.
+- **R15709, abierto:** el acoplo regular de la condición 2.
+
+## 630. La suma sobre todo el espectro (R15600 a R15611)
+
+Informe `core-sumrule.md`. *Astra ha revisado su sección 2 y aporta la prueba 2.2.*
+
+- **Hipótesis:** toro invariante, espectro discreto, y como único término que crece N q⁻¹. **Str 1 = −240 N** en D = 4. M50, punto E₆ y sin líneas: N = 2, **−480** (R15610).
+- **Por qué no es cero:** el teorema de equidistribución pide una función acotada, y q⁻¹ no lo es. Los artículos lo tratan como suposición, con una caja de volumen finito: *otro orden de límites.* No digo que su regla sea falsa.
+- **Otras D (dos por D − 2 estados):** 2016, −2880 y 2112 en 6, 8 y 10. No elige el 4.
+- *Sin demostrar:* M50-26 y otros tamaños del toro. Str M² en M50 depende además de una velocidad de convergencia citada de memoria.
+
+## 631. Cada término cero da el 1/6, y es supersimetría (R15660 a R15671)
+
+Informe `core-flatsix.md`. *A mano, con hipótesis.*
+
+- **Equivalencia (R15660):** cada término cero ⇔ la casilla (−1, 0) es cero ⇔ hay supercarga. Con materia de una mano, una sola; su carga es de nivel 3; el Higgs y los quarks pagan 1/6 (R15661 a R15664).
+- *No sale* el orden del giro, ni tres partes iguales, ni 1/72 y 1/144.
+- **No es «espacio plano» (R15670):** hoy no se cumple. De 118 potencias de diez, 58 en el mejor caso con compañeros a 3 TeV. **El 1/6 queda como consecuencia optativa**, 1.6 de la ley.
+
+## 632. M1: el 104 y un top pesado (R15640 a R15648)
+
+Informe `core-top104.md`. *Un autor, nivel árbol. Repetidos los productos exactos, los puntos y el cero; no las búsquedas de conjuntos.*
+
+- **51.0 · 39.1 · 3.0 · 104.0, coeficiente 1,987 (R15640):** levanta al 51.0. En P1 y P2 el ligero es el 14.0 (R15641).
+- **514 → 94 → 52** con paridad de la materia. Solo el **283** deja que 51.0 comparta el Higgs ligero, *por cargas*; F = 0 sin resolver, y una pareja d a 16 valores.
+- **Cero exacto (R15646):** 41.0 ↔ 42.0 cambia el signo del integrando. *Simetría comprobada con números.*
+- **M1 no tiene hoy un punto con fuerzas, protón y top.** No queda excluida.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-flatsix` (R15660 a R15679), si el espacio plano a un lazo pide una supercarga y, con ella, una carga entera común y el 1/6 (sección 625); `core-sumrule` (R15600 a R15619), la suma sobre el espectro. Después, que otro modelo lea `core-law.md` entera, empezando por el acoplo regular de la condición 2 y por R15502 (sección 622). M1: `core-top104` (R15640 a R15659), si 51.0 puede ser el Higgs ligero con el 104 encendido (sección 626). *Cerrado:* cuerdas enrolladas, choques en vez de superficie (625) y la condición 13 (623).
+**Lo primero.** Fundamentos: que otro modelo lea `core-law.md` entera, empezando por los seis puentes de `CoreLaw.lean` (sección 628) y el tirón regular de la condición 2, sin mirar en M50-26 (R15709, sección 629). Acabados, para la próxima integración y sin conclusiones aquí: `core-rows` (R15780 a R15799) y `core-review25` (R15840 a R15859), las filas del paso 1; `core-far` (R15800 a R15819), el camino de R15765 (sección 627); el último repaso de `core-sumrule` (sección 630); `core-best2` (R15740 a R15759) y `core-pair62` (R15820 a R15839), el orden de las candidatas. En marcha: `core-regular` (R15860 a R15879) y `core-review26` (R15880 a R15899). M1, una sola cuenta si se sigue: F = 0 en el conjunto 283 (sección 632). *Cerrado:* la circularidad de los hechos (627), el ejemplo salvo esa casilla (629), la suma (630) y el 1/6 por espacio plano (631).
+
+Anteriores (31 de diciembre, séptima entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-flatsix` (R15660 a R15679), si el espacio plano a un lazo pide una supercarga y, con ella, una carga entera común y el 1/6 (sección 625); `core-sumrule` (R15600 a R15619), la suma sobre el espectro. Después, que otro modelo lea `core-law.md` entera, empezando por el acoplo regular de la condición 2 y por R15502 (sección 622). M1: `core-top104` (R15640 a R15659), si 51.0 puede ser el Higgs ligero con el 104 encendido (sección 626). *Cerrado:* cuerdas enrolladas, choques en vez de superficie (625) y la condición 13 (623).
 
 Anteriores (31 de diciembre, sexta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-repair1` (R15500 a R15519), las juntas que pide Astra en el paso 1 (sección 619); `core-exists` (R15460 a R15479), si alguna cuerda cumple la lista entera del borrador; `core-history` (R15480 a R15499), una causa posible para el 4; `core-thirteen` (R15520 a R15539), si la condición 13 sale de la 5, la 6 y la 9. *Solo si las juntas se escriben y Astra está de acuerdo* se decide si `core-law4` sustituye a `core-law`; si alguna no se deduce, entra en la lista como condición. *Cerrado:* la lectura interna del borrador (619), Lean mientras no cambie la lista (620), las alternativas al 24 y al 12 (621), D = 8 (619).
 

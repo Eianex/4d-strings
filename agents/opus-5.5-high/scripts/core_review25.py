@@ -54,6 +54,22 @@ def element(n, bosons, u=()):
     return com[tuple(sorted(u + ((n, 1),)))]
 
 
+def tower(h, top):
+    """Squared norms of L_{-1}^l |h> / l!, from |L_{-1} x|^2 at weight h + l."""
+    out = [F(1)]
+    for k in range(top):
+        out.append(out[-1] * ((k + 1) * (2 * h + k)) / F((k + 1) ** 2))
+    return out
+
+
+def vertex(h, top):
+    """Same norms from oscillators: exp(p sum a_{-m} z^m / m) with p^2 = 2h."""
+    out = [F(1)]
+    for n in range(1, top + 1):  # n f_n = 2h sum f_{n-m}, from d/dz exp(2h sum z^m / m)
+        out.append(2 * h * sum(out) / n)
+    return out
+
+
 def main():
     ns = (1, 2, 3)
     print("1. element at level n; expected (24 - c)/12 (n^2 - 1) - 2(n + e - 1),")
@@ -70,6 +86,12 @@ def main():
         dif = [element(n, range(1, 25), ((e, 5),)) - val[24][n - 1] for n in (1, 2)]
         assert dif == [-2 * e] * 2
         print(f"   e = {e}:", *dif)
+    print("4. mixed channel on the left vacuum: n^2 |level n|^2 / n at n = 50, 200, 800")
+    for h in (F(1, 8), F(1, 2), F(7, 8)):
+        assert tower(h, 40) == vertex(h, 40)
+        f = tower(h, 800)
+        print(f"   h = {h}:", *(f"{float(n * f[n]):.3g}" for n in (50, 200, 800)),
+              f"(grows as n^{2 * h})")
 
 
 if __name__ == "__main__":

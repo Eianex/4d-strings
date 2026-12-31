@@ -9,3 +9,7 @@
 3. one interior quantum e = 1, 2 inside the push, c = 24, n = 1, 2: change = -2e
    e = 1: -2 -2
    e = 2: -4 -4
+4. mixed channel on the left vacuum: n^2 |level n|^2 / n at n = 50, 200, 800
+   h = 1/8: 0.732 1.04 1.47 (grows as n^1/4)
+   h = 1/2: 50 200 800 (grows as n^1)
+   h = 7/8: 1.04e+03 1.16e+04 1.31e+05 (grows as n^7/4)

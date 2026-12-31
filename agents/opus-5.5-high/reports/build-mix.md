@@ -212,6 +212,8 @@ R17173 a R17176 quedan libres.
 
 ### 9.5. Siguiente paso exacto
 
+> **CORRECCIÓN, 31 de diciembre de 2026 (`build-stairs56`).** La pregunta ya tenía respuesta: con las 192 paridades que protegen al protón, el 25 no puede encenderse (R11962, `core-charm56`). No lo había visto. Con otras paridades sí, y ahí el protón deja de estar protegido.
+
 En M56, encender el campo 25: ¿hay D = 0 y F = 0 hasta cuatro campos con el 25 encendido y las demás masas intactas? Es una pregunta de sí o no con el programa guardado (`core_m56.py`). El acoplo ya está fijado: 3,161 × g² √X / (4π) en suma cuadrática sobre las copias de Q.
 
 ## 10. Archivos

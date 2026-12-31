@@ -1,0 +1,158 @@
+$ build_halfcharge.py hand
+RIGHT: scalar that closes a pair at first order (a number: least number of scalars when one is not enough)
+        U1  U2  U3   t  w1  w2  w3  v1  v2  v3
+   U1    3  U3  U2   3  v1   3   3  w1   3   3
+   U2   U3   3  U1   3   3   3  v3   3   3  w3
+   U3   U2  U1   3   3   3  v2   3   3  w2   3
+    t    3   3   3   t  v2  v3  v1  w3  w1  w2
+   w1   v1   3   3  v2   3  w3  w2  U1   t   3
+   w2    3   3  v2  v3  w3   3  w1   3  U3   t
+   w3    3  v3   3  v1  w2  w1   3   t   3  U2
+   v1   w1   3   3  w3  U1   3   t   3  v3  v2
+   v2    3   3  w2  w1   t  U3   3  v3   3  v1
+   v3    3  w3   3  w2   3   t  U2  v2  v1   3
+LEFT: weight, norm n, hidden norm 2 - n, product h1.h2 = n - 1, cosine
+   (1,2) half charge, Y = 0 1/2 3/2 -1/2 -0.333
+   (1,1) |Y| = 1/2 3/10 17/10 -7/10 -0.412
+   (3,1) |Y| = 1/6 7/10 13/10 -3/10 -0.231
+   (1,1) |Y| = 1/3 2/15 28/15 -13/15 -0.464
+   (1,2) |Y| = 1/6 8/15 22/15 -7/15 -0.318
+   (3,1) Y = 0 2/3 4/3 -1/3 -0.250
+   (4) of SU(4) 3/4 5/4 -1/4 -0.200
+   (6) 1 1 0 +0.000
+   (2,2) 1 1 0 +0.000
+   (6,2,2) 2 0 1 -
+$ build_halfcharge.py price
+L = ln(1/e) / 2 pi: {0.17: 0.282, 0.3: 0.192, 0.4: 0.146}
+SU(4) x SU(2) x SU(2), M_R free, 0 light (6): weights of (weak, SU(4), right) [ 0.658 -0.863  0.205]
+   pair of (2L) per scalar: {0.17: 0.124, 0.3: 0.084, 0.4: 0.064} | n k that a margin of 1 allows at 0.17: 8
+   pair of (2R) per scalar: {0.17: 0.039, 0.3: 0.026, 0.4: 0.02} | n k that a margin of 1 allows at 0.17: 26
+   (4) + (4bar), or one (6) per scalar: {0.17: -0.162, 0.3: -0.11, 0.4: -0.084} | n k that a margin of 1 allows at 0.17: 6
+   D19, 20 (2L) and 20 (2R), from 1 to 4 scalars at 0.17: 4.9 | build-ten, full program: 7.7 - 2.5 = 5.2
+SU(4) x SU(2) x SU(2), M_R free, 4 light (6): weights of (weak, SU(4), right) [ 0.939 -0.976  0.037]
+   pair of (2L) per scalar: {0.17: 0.177, 0.3: 0.12, 0.4: 0.091} | n k that a margin of 1 allows at 0.17: 6
+   pair of (2R) per scalar: {0.17: 0.007, 0.3: 0.005, 0.4: 0.004} | n k that a margin of 1 allows at 0.17: 145
+   (4) + (4bar), or one (6) per scalar: {0.17: -0.183, 0.3: -0.125, 0.4: -0.095} | n k that a margin of 1 allows at 0.17: 5
+   D19, 20 (2L) and 20 (2R), from 1 to 4 scalars at 0.17: 5.5 | build-ten, full program: 7.7 - 2.5 = 5.2
+   control, coefficient 3 in weak from 1e17 to 1e15 GeV: full program 2.1 | formula 2.06
+   control, coefficient 3 in SU(4) from 1e17 to 1e15 GeV: full program -2.15 | formula -2.15
+   control, coefficient 3 in right from 1e17 to 1e15 GeV: full program 0.08 | formula 0.08
+Standard Model below Ms | scale free; weights of (Y, weak, colour) [-0.528  1.528 -1.   ]
+   one pair (1,2) Y 0 per scalar: {0.17: 0.287, 0.3: 0.195, 0.4: 0.149}
+   one pair (1,1) Y 1/2 per scalar: {0.17: -0.03, 0.3: -0.02, 0.4: -0.015}
+   one pair (3,1) Y 1/6 per scalar: {0.17: -0.198, 0.3: -0.134, 0.4: -0.102}
+   one pair (1,2) Y 1/6 per scalar: {0.17: 0.281, 0.3: 0.191, 0.4: 0.145}
+   one pair (1,1) Y 1/3 per scalar: {0.17: -0.013, 0.3: -0.009, 0.4: -0.007}
+   one pair (3,1) Y 0 per scalar: {0.17: -0.188, 0.3: -0.128, 0.4: -0.097}
+with superpartners | scale free; weights of (Y, weak, colour) [-0.714  1.714 -1.   ]
+   one pair (1,2) Y 0 per scalar: {0.17: 0.483, 0.3: 0.328, 0.4: 0.25}
+   one pair (1,1) Y 1/2 per scalar: {0.17: -0.06, 0.3: -0.041, 0.4: -0.031}
+   one pair (3,1) Y 1/6 per scalar: {0.17: -0.302, 0.3: -0.205, 0.4: -0.156}
+   one pair (1,2) Y 1/6 per scalar: {0.17: 0.47, 0.3: 0.319, 0.4: 0.243}
+   one pair (1,1) Y 1/3 per scalar: {0.17: -0.027, 0.3: -0.018, 0.4: -0.014}
+   one pair (3,1) Y 0 per scalar: {0.17: -0.282, 0.3: -0.192, 0.4: -0.146}
+$ build_halfcharge.py phase
+order three, H = (1,1,1) | up masses [1.6 0.7 0.7] | J +0.0e+00 | J with a second Higgs triplet (1, 0.5, 0.2) for the downs +0.0e+00
+order three, H = (1,1,w) | up masses [1.179 1.179 0.872] | J +0.0e+00 | J with a second Higgs triplet (1, 0.5, 0.2) for the downs -7.6e-23
+order three, H = (1,w,w^2) | up masses [1.6 0.7 0.7] | J +1.3e-51 | J with a second Higgs triplet (1, 0.5, 0.2) for the downs -9.5e-20
+order three, H = sizes 1, 0.6, 0.3 real | up masses [1.103 0.695 0.102] | J +0.0e+00 | J with a second Higgs triplet (1, 0.5, 0.2) for the downs +0.0e+00
+order three, H = sizes 1, 0.6, 0.3 with one phase w | up masses [1.032 0.721 0.355] | J -6.1e-06 | J with a second Higgs triplet (1, 0.5, 0.2) for the downs +9.7e-06
+$ build_halfcharge.py aligned
+(0, 135, 0) 2A {'U1': 6, 'U2': 4, 'U3': 6, 't': 18, 'w1': 6, 'w3': 12}: 32 of 52 | 2B {'U1': 6, 'U2': 6, 'U3': 4, 't': 18, 'v1': 6, 'v2': 12}: 32 of 52 | 4 {'G': 6}: 0 of 6 | (6) {'U1': 1, 't': 15}: 12 of 16
+(0, 354, 0) 2A {'U1': 4, 'U2': 2, 'U3': 4, 't': 16, 'w1': 6, 'w3': 12}: 20 of 44 | 2B {'U1': 4, 'U2': 4, 'U3': 2, 't': 16, 'v1': 6, 'v2': 12}: 20 of 44 | 4 {'G': 4, 't': 2}: 0 of 6 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 355, 0) 2A {'U1': 4, 'U2': 2, 'U3': 4, 't': 16, 'w1': 6, 'w3': 12}: 20 of 44 | 2B {'U1': 4, 'U2': 4, 'U3': 2, 't': 16, 'v1': 6, 'v2': 12}: 20 of 44 | 4 {'G': 4, 't': 2}: 0 of 6 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 356, 0) 2A {'U1': 4, 'U2': 2, 'U3': 4, 't': 16, 'w1': 6, 'w3': 12}: 20 of 44 | 2B {'U1': 4, 'U2': 4, 'U3': 2, 't': 16, 'v1': 6, 'v2': 12}: 20 of 44 | 4 {'G': 4, 't': 2}: 0 of 6 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 381, 0) 2A {'U1': 2, 'U3': 2, 't': 6, 'w1': 6, 'w3': 12}: 16 of 28 | 2B {'U1': 2, 'U2': 2, 't': 6, 'v1': 6, 'v2': 12}: 16 of 28 | 4 {'G': 2}: 0 of 2 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 387, 0) 2A {'U3': 2, 't': 12, 'v3': 18}: 24 of 32 | 2B {'U2': 2, 't': 12, 'w2': 18}: 24 of 32 | 4 {'U3': 2}: 2 of 2 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 393, 0) 2A {'U3': 2, 'w3': 18}: 0 of 20 | 2B {'U2': 2, 'v2': 18}: 0 of 20 | 4 {'U3': 2, 't': 12}: 14 of 14 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 412, 0) 2A {'U1': 2, 'U3': 2, 't': 6, 'w1': 6, 'w3': 12}: 4 of 28 | 2B {'U1': 2, 'U2': 2, 't': 6, 'v1': 6, 'v2': 12}: 4 of 28 | 4 {'G': 2}: 0 of 2 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 441, 0) 2A {'G': 4, 'U1': 2, 'U2': 2, 'U3': 4, 't': 6, 'v3': 18}: 4 of 36 | 2B {'G': 4, 'U1': 2, 'U2': 4, 'U3': 2, 't': 6, 'w2': 18}: 4 of 36 | 4 {'U1': 2, 'U2': 2, 'U3': 4, 't': 6}: 14 of 14 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 445, 0) 2A {'G': 2, 'U1': 6, 'U2': 3, 'U3': 5, 't': 18, 'w1': 9, 'w3': 9}: 37 of 52 | 2B {'G': 2, 'U1': 6, 'U2': 5, 'U3': 3, 't': 18, 'v1': 9, 'v2': 9}: 37 of 52 | 4 {'G': 5, 'U1': 1, 'U2': 1, 't': 3}: 4 of 10 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 449, 0) 2A {'U1': 4, 'U2': 4, 'U3': 6, 't': 12, 'w3': 18}: 16 of 44 | 2B {'U1': 4, 'U2': 6, 'U3': 4, 't': 12, 'v2': 18}: 16 of 44 | 4 {'G': 4, 'U3': 2}: 2 of 6 | (6) {'U1': 1, 't': 3}: 0 of 4
+(0, 481, 2) 2A {'U1': 6, 'U3': 8, 't': 12, 'v3': 18, 'w1': 6, 'w3': 6}: 42 of 56 | 2B {'U1': 6, 'U2': 8, 't': 12, 'v1': 6, 'v2': 6, 'w2': 18}: 42 of 56 | 4 {'G': 6, 'U3': 2}: 2 of 8 | (6) {'U1': 1, 't': 15}: 15 of 16
+(0, 781, 0) 2A {'U3': 2, 'v3': 18, 'w1': 12}: 0 of 32 | 2B {'U2': 2, 'v1': 12, 'w2': 18}: 0 of 32 | 4 {'U3': 2}: 2 of 2 | (6) {'U1': 1, 't': 9}: 9 of 10
+(0, 1117, 0) 2A {'U3': 2, 'v1': 3, 'v3': 9, 'w1': 6}: 6 of 20 | 2B {'U2': 2, 'v1': 6, 'w1': 3, 'w2': 9}: 6 of 20 | 4 {'U3': 2, 'v1': 3}: 2 of 5 | (6) {'U1': 1}: 0 of 1
+(1, 45, 2) 2A {'U2': 8, 'U3': 8, 't': 56}: 48 of 72 | 2B {'v2': 8, 'v3': 16}: 0 of 24 | 4 {'G': 8}: 0 of 8 | (6) {'U1': 2, 't': 4, 'v1': 2, 'v3': 1, 'w1': 5, 'w2': 2, 'w3': 2}: 18 of 18
+(1, 55, 1) 2A {'U2': 8, 'U3': 8, 't': 56}: 48 of 72 | 2B {'v2': 8, 'v3': 16}: 0 of 24 | 4 {'G': 8}: 0 of 8 | (6) {'U1': 2, 't': 4, 'v1': 2, 'v3': 1, 'w1': 5, 'w2': 2, 'w3': 2}: 18 of 18
+(1, 65, 2) 2A {'U2': 8, 'U3': 8, 't': 56}: 48 of 72 | 2B {'v2': 8, 'v3': 16}: 0 of 24 | 4 {'G': 8}: 0 of 8 | (6) {'U1': 2, 't': 4, 'v1': 2, 'v3': 1, 'w1': 5, 'w2': 2, 'w3': 2}: 18 of 18
+(1, 465, 1) 2A {'U2': 8, 'U3': 6, 't': 42}: 36 of 56 | 2B {'U3': 4, 't': 12, 'v2': 6, 'v3': 18}: 20 of 40 | 4 {'G': 6, 'U2': 2}: 2 of 8 | (6) {'U1': 2, 'v1': 3, 'w1': 6, 'w3': 3}: 14 of 14
+$ build_halfcharge.py test D16 D17 D18 D19
+== D16: fields 456, loose 32, their division label {1: 32}, neutral scalars 171
+   (0, 0, 1, 0) norm 0.500 x 32 | {'planes forbid': 32} | least by the planes {3: 32} | labels {'U1': 32} | disagreements with the stored rule 0
+== D17: fields 528, loose 64, their division label {1: 64}, neutral scalars 185
+   (0, 0, 0, 3) norm 0.300 x 32 | {'hidden angle forbids': 32} | least by the planes {1: 32} | labels {'t': 32} | disagreements with the stored rule 0
+   (0, 0, 1, 0) norm 0.500 x 32 | {'one scalar': 32} | least by the planes {1: 32} | labels {'U1': 16, 'w1': 16} | disagreements with the stored rule 0
+== D18: fields 576, loose 96, their division label {1: 96}, neutral scalars 171
+   (0, 0, 0, 3) norm 0.300 x 64 | {'one scalar': 48, 'hidden angle forbids': 16} | least by the planes {1: 64} | labels {'U3': 16, 'U1': 16, 't': 16, 'v1': 16} | disagreements with the stored rule 0
+   (0, 0, 1, 0) norm 0.500 x 32 | {'hidden angle forbids': 32} | least by the planes {1: 32} | labels {'t': 16, 'v2': 16} | disagreements with the stored rule 0
+== D19: fields 552, loose 192, their division label {1: 192}, neutral scalars 131
+   (0, -1, 0, 1) norm 0.700 x 28 | {'one scalar': 28} | least by the planes {1: 28} | labels {'U3': 2, 'U2': 2, 't': 24} | disagreements with the stored rule 0
+   (0, 0, 0, 3) norm 0.300 x 68 | {'planes forbid': 2, 'one scalar': 30, 'planes or angle, never both': 36} | least by the planes {3: 2, 1: 66} | labels {'U2': 6, 'U3': 2, 't': 24, 'v2': 36} | disagreements with the stored rule 0
+   (0, 0, 1, 0) norm 0.500 x 40 | {'planes forbid': 40} | least by the planes {3: 40} | labels {'U3': 4, 'w3': 36} | disagreements with the stored rule 0
+   (1, -1, 0, -1) norm 0.700 x 28 | {'one scalar': 28} | least by the planes {1: 28} | labels {'U3': 2, 'U2': 2, 't': 24} | disagreements with the stored rule 0
+   (1, 0, 0, 1) norm 0.700 x 28 | {'one scalar': 28} | least by the planes {1: 28} | labels {'U3': 2, 'U2': 2, 't': 24} | disagreements with the stored rule 0
+$ build_halfcharge.py test N138 N759 N153
+== N138: fields 620, loose 310, their division label {0: 182, 1: 128}, neutral scalars 72
+   (0, -1, -1, -3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (0, -1, -1, -1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (0, -1, 0, -4) norm 1.200 x 4 | {'one scalar': 2, 'hidden angle forbids': 2} | least by the planes {1: 4} | labels {'w1': 1, 'v1': 1, 'v2': 1, 'w3': 1} | disagreements with the stored rule 0
+   (0, -1, 0, 0) norm 0.667 x 6 | {'one scalar': 2, 'hidden angle forbids': 4} | least by the planes {1: 6} | labels {'v1': 1, 'w1': 2, 'v2': 2, 'w3': 1} | disagreements with the stored rule 0
+   (0, -1, 0, 2) norm 0.800 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'v1': 1, 'w3': 1} | disagreements with the stored rule 0
+   (0, -1, 1, -3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (0, -1, 1, -1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (0, 0, 0, 2) norm 0.133 x 174 | {'hidden angle forbids': 60, 'one scalar': 114} | least by the planes {1: 174} | labels {'v1': 18, 'w1': 17, 'w2': 52, 'v2': 17, 'v3': 52, 'w3': 18} | disagreements with the stored rule 0
+   (0, 0, 0, 4) norm 0.533 x 4 | {'hidden angle forbids': 4} | least by the planes {1: 4} | labels {'w1': 1, 'v2': 1, 'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (0, 0, 1, 1) norm 0.533 x 72 | {'hidden angle forbids': 8, 'one scalar': 64} | least by the planes {1: 72} | labels {'w1': 2, 'v1': 2, 'v2': 2, 'w3': 2, 'w2': 32, 'v3': 32} | disagreements with the stored rule 0
+   (1, -1, -1, 1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, -1, -1, 3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, -1, 0, -2) norm 0.800 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'v1': 1, 'w3': 1} | disagreements with the stored rule 0
+   (1, -1, 0, 0) norm 0.667 x 6 | {'one scalar': 2, 'hidden angle forbids': 4} | least by the planes {1: 6} | labels {'v1': 1, 'w1': 2, 'v2': 2, 'w3': 1} | disagreements with the stored rule 0
+   (1, -1, 0, 4) norm 1.200 x 4 | {'one scalar': 2, 'hidden angle forbids': 2} | least by the planes {1: 4} | labels {'w1': 1, 'v1': 1, 'v2': 1, 'w3': 1} | disagreements with the stored rule 0
+   (1, -1, 1, 1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, -1, 1, 3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, 0, -1, -3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, 0, -1, -1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, 0, 0, -4) norm 1.200 x 4 | {'one scalar': 2, 'hidden angle forbids': 2} | least by the planes {1: 4} | labels {'w1': 1, 'v1': 1, 'v2': 1, 'w3': 1} | disagreements with the stored rule 0
+   (1, 0, 0, 0) norm 0.667 x 6 | {'hidden angle forbids': 4, 'one scalar': 2} | least by the planes {1: 6} | labels {'w1': 2, 'v1': 1, 'v2': 2, 'w3': 1} | disagreements with the stored rule 0
+   (1, 0, 0, 2) norm 0.800 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'v1': 1, 'w3': 1} | disagreements with the stored rule 0
+   (1, 0, 1, -3) norm 1.467 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+   (1, 0, 1, -1) norm 1.200 x 2 | {'hidden angle forbids': 2} | least by the planes {1: 2} | labels {'w2': 1, 'v3': 1} | disagreements with the stored rule 0
+== N759: fields 416, loose 144, their division label {0: 72, 1: 72}, neutral scalars 90
+   (0, 0, 0, 2) norm 0.133 x 84 | {'one scalar': 54, 'hidden angle forbids': 30} | least by the planes {1: 84} | labels {'v1': 12, 'w1': 12, 'v2': 15, 'w2': 15, 'w3': 15, 'v3': 15} | disagreements with the stored rule 0
+   (0, 0, 1, 1) norm 0.533 x 60 | {'one scalar': 48, 'hidden angle forbids': 12} | least by the planes {1: 60} | labels {'w1': 12, 'v1': 12, 'w2': 6, 'v2': 12, 'v3': 6, 'w3': 12} | disagreements with the stored rule 0
+== N153: fields 440, loose 168, their division label {0: 84, 1: 84}, neutral scalars 93
+   (0, -1, 0, 0) norm 0.667 x 6 | {'planes forbid': 6} | least by the planes {3: 6} | labels {'v2': 3, 'w3': 3} | disagreements with the stored rule 0
+   (0, 0, 0, 2) norm 0.133 x 96 | {'one scalar': 78, 'hidden angle forbids': 18} | least by the planes {1: 96} | labels {'v1': 21, 'w2': 21, 'v2': 9, 'v3': 24, 'w3': 9, 'w1': 12} | disagreements with the stored rule 0
+   (0, 0, 0, 4) norm 0.533 x 18 | {'planes forbid': 12, 'no partner at all': 6} | least by the planes {3: 12, 9: 6} | labels {'v1': 9, 'w2': 3, 'v3': 6} | disagreements with the stored rule 0
+   (0, 0, 1, 1) norm 0.533 x 36 | {'planes forbid': 24, 'no partner at all': 12} | least by the planes {3: 24, 9: 12} | labels {'w1': 18, 'v3': 6, 'w2': 12} | disagreements with the stored rule 0
+   (1, -1, 0, 0) norm 0.667 x 6 | {'planes forbid': 6} | least by the planes {3: 6} | labels {'v2': 3, 'w3': 3} | disagreements with the stored rule 0
+   (1, 0, 0, 0) norm 0.667 x 6 | {'planes forbid': 6} | least by the planes {3: 6} | labels {'v2': 3, 'w3': 3} | disagreements with the stored rule 0
+$ build_halfcharge.py test S0 S5 S12
+== S0: fields 432, loose 162, their division label {0: 162}, neutral scalars 195
+   (0, -1, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'v1': 5, 'w1': 2, 'v2': 2, 'w2': 5, 'v3': 2, 'w3': 2}
+   (0, 0, 0, 2) norm 0.133 x 54 | {'one scalar': 54} | least by the planes {1: 54} | labels {'v1': 6, 'w1': 12, 'w2': 6, 'v2': 9, 'v3': 12, 'w3': 9}
+   (0, 0, 0, 4) norm 0.533 x 18 | {'one scalar': 18} | least by the planes {1: 18} | labels {'v1': 2, 'w1': 5, 'w2': 2, 'v2': 2, 'v3': 5, 'w3': 2}
+   (0, 0, 1, 1) norm 0.533 x 36 | {'hidden angle forbids': 4, 'one scalar': 32} | least by the planes {1: 36} | labels {'w1': 4, 'v1': 4, 'v2': 10, 'w2': 4, 'w3': 10, 'v3': 4}
+   (1, -1, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'v1': 5, 'w1': 2, 'w2': 5, 'v2': 2, 'v3': 2, 'w3': 2}
+   (1, 0, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'w1': 2, 'v1': 5, 'w2': 5, 'v2': 2, 'w3': 2, 'v3': 2}
+== S5: fields 432, loose 162, their division label {0: 162}, neutral scalars 195
+   (0, -1, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'v1': 1, 'w1': 4, 'v2': 4, 'w2': 1, 'v3': 4, 'w3': 4}
+   (0, 0, 0, 2) norm 0.133 x 54 | {'one scalar': 50, 'hidden angle forbids': 4} | least by the planes {1: 54} | labels {'v1': 12, 'w1': 6, 'w2': 12, 'v2': 9, 'w3': 9, 'v3': 6}
+   (0, 0, 0, 4) norm 0.533 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'v1': 4, 'w1': 1, 'w2': 4, 'v2': 4, 'w3': 4, 'v3': 1}
+   (0, 0, 1, 1) norm 0.533 x 36 | {'hidden angle forbids': 4, 'one scalar': 32} | least by the planes {1: 36} | labels {'v1': 8, 'w1': 8, 'w2': 8, 'v2': 2, 'v3': 8, 'w3': 2}
+   (1, -1, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'w1': 4, 'v1': 1, 'v2': 4, 'w2': 1, 'w3': 4, 'v3': 4}
+   (1, 0, 0, 0) norm 0.667 x 18 | {'one scalar': 16, 'hidden angle forbids': 2} | least by the planes {1: 18} | labels {'w1': 4, 'v1': 1, 'w2': 1, 'v2': 4, 'w3': 4, 'v3': 4}
+== S12: fields 486, loose 216, their division label {0: 216}, neutral scalars 195
+   (0, -1, 0, -4) norm 1.200 x 1 | {'no partner at all': 1} | least by the planes {9: 1} | labels {'v1': 1}
+   (0, -1, 0, 0) norm 0.667 x 21 | {'one scalar': 19, 'hidden angle forbids': 2} | least by the planes {1: 21} | labels {'v1': 9, 'w1': 3, 'v2': 3, 'w2': 6}
+   (0, -1, 0, 2) norm 0.800 x 2 | {'no partner at all': 2} | least by the planes {9: 2} | labels {'v1': 2}
+   (0, 0, 0, 2) norm 0.133 x 70 | {'one scalar': 67, 'hidden angle forbids': 3} | least by the planes {1: 70} | labels {'w1': 22, 'v1': 9, 'w2': 6, 'v2': 6, 'v3': 18, 'w3': 9}
+   (0, 0, 0, 4) norm 0.533 x 26 | {'hidden angle forbids': 7, 'one scalar': 19} | least by the planes {1: 26} | labels {'w1': 11, 'v1': 3, 'w2': 3, 'v3': 9}
+   (0, 0, 1, 1) norm 0.533 x 46 | {'one scalar': 44, 'hidden angle forbids': 2} | least by the planes {1: 46} | labels {'w1': 10, 'v1': 6, 'v2': 12, 'w3': 18}
+   (0, 0, 1, 5) norm 1.333 x 2 | {'no partner at all': 2} | least by the planes {9: 2} | labels {'w1': 2}
+   (1, -1, 0, -2) norm 0.800 x 2 | {'no partner at all': 2} | least by the planes {9: 2} | labels {'v1': 2}
+   (1, -1, 0, 0) norm 0.667 x 21 | {'one scalar': 19, 'hidden angle forbids': 2} | least by the planes {1: 21} | labels {'v1': 9, 'w1': 3, 'w2': 6, 'v2': 3}
+   (1, -1, 0, 4) norm 1.200 x 1 | {'no partner at all': 1} | least by the planes {9: 1} | labels {'v1': 1}
+   (1, 0, 0, -4) norm 1.200 x 1 | {'no partner at all': 1} | least by the planes {9: 1} | labels {'v1': 1}
+   (1, 0, 0, 0) norm 0.667 x 21 | {'one scalar': 19, 'hidden angle forbids': 2} | least by the planes {1: 21} | labels {'w1': 3, 'v1': 9, 'w2': 6, 'v2': 3}
+   (1, 0, 0, 2) norm 0.800 x 2 | {'no partner at all': 2} | least by the planes {9: 2} | labels {'v1': 2}

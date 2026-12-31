@@ -452,6 +452,66 @@ def test(k, num, mother="1", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", ta
             break
 
 
+def classes(S):
+    """scalars gathered by gauge multiplet and right vector, one of each complex pair: list of (index of the highest weight, members, name)"""
+    from build_noexo_string import dim
+    p, R, sec = scalars(S)
+    hi = np.all([(p @ r.T > -1e-6).all(1) for _, r, _ in S.s.G], axis=0)
+    al = np.vstack([r for _, r, _ in S.s.G])
+    rest = np.round(72 * (p - p @ np.linalg.pinv(al) @ al)).astype(int)
+    out = []
+    for i in np.flatnonzero(hi):
+        w = (rest == rest[i]).all(1) & (np.abs(R - R[i]).max(1) < 1e-6)
+        n = np.prod([dim(r, p[i]) for _, r, _ in S.s.G])
+        assert w.sum() == n, (w.sum(), n)
+        out.append((i, np.flatnonzero(w), " ".join(f"{m}@{x}:{dim(r, p[i])}" for m, r, x in S.s.G if (r @ p[i] > 1e-6).any()) or "1"))
+    return p, R, sec, out
+
+
+def count(k, num):
+    S = Loop(k, num)
+    S.s.spectrum()
+    p, R, sec, cl = classes(S)
+    print("scalars", len(p), "multiplets", len(cl), "right vectors", len({tuple(np.round(r, 4)) for r in R}))
+    h = R[:, 7:].sum(1)
+    print("helicity sums", np.unique(np.round(h, 4), return_counts=True))
+    import collections
+    print(collections.Counter((tuple(int(x) for x in sec[i]), nm) for i, _, nm in cl))
+
+
+def masses(k, num, part="0", parts="1", n1="8", n2="16", nx="5", ny="3", NX="8", NY="6", tail="3"):
+    """I'' of every multiplet (one of each conjugate pair); positive I'' = negative mass squared: m^2 / (g^2 M_s^2) = - I'' / (128 pi^4)"""
+    S = Loop(k, num)
+    S.s.spectrum()
+    p, R, sec, cl = classes(S)
+    _, r6, cur = current()
+    G = Grid(int(n1), int(n2), float(tail), nx=int(nx), ny=int(ny), NX=int(NX), NY=int(NY))
+    Bl = Blocks(S, G)
+    tr = S.s.out["f"][0].sum(0)
+    key = lambda v: tuple(np.round(v, 4) + 0.)
+    pos = {(key(p[i]), key(R[i])): i for i in range(len(p))}
+    done, todo = set(), []
+    for i, mem, nm in cl:
+        if i not in done:
+            done |= {int(x) for x in mem} | {pos[key(-p[x]), key(-R[x])] for x in mem}
+            todo.append((key(R[i]), int(i), [int(x) for x in mem], [pos[key(-p[x]), key(-R[x])] for x in mem], nm))
+    todo.sort(key=lambda z: z[0])
+    todo = todo[int(part)::int(parts)] if int(parts) > 1 else todo
+    print("multiplets", len(todo), "scalars covered", len(done), "points", len(G.z), flush=True)
+    fr, last, out, t0 = (lambda P: np.r_[P[:6] @ S.FR, P[6:]]), None, [], time.time()
+    for kR, i, mem, con, nm in todo:
+        if kR != last:
+            Ps, _ = picture(R[i, :6], R[i, 6:], r6, cur, S.x)
+            Bl.rt.memo.clear()
+            tab, last = [Bl.right([(fr(P), w) for P, w in Ps]), Bl.right([(fr(R[i]), 1.)])], kR
+        Bl.lt.memo.clear()
+        m, c, *_ = G.total(*Bl.join(p[i] @ S.FL, tab))
+        m2 = -(m + c).real / (128 * PI**4)
+        out.append(dict(i=i, members=mem, conj=con, name=nm, sector=tuple(int(x) for x in sec[i]), main=m.real, contact=c.real, m2=m2, pt=float(p[i] @ tr), hel=float(R[i, 7:].sum())))
+        print(i, out[-1]["sector"], nm, "| p.t", round(out[-1]["pt"], 2), "helicity", round(out[-1]["hel"], 2), "| main", round(m.real, 2), "contact", round(c.real, 2), "| m^2 / g^2 M_s^2", round(m2, 5), "|", round(time.time() - t0), "s", flush=True)
+        pickle.dump(out, open(f"local/loop20/masses_{k}_{num}_{n1}_{part}.pkl", "wb"))
+
+
 if __name__ == "__main__":
     t0 = time.time()
     globals()[sys.argv[1]](*sys.argv[2:])

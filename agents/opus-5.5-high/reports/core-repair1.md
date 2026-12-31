@@ -1,17 +1,19 @@
-**Decisión en 4D que cambia: ninguna de las juntas que señaló Astra se rompe. El borrador core-law4 puede volver a ella con las pruebas escritas; la tercera edición sigue en vigor hasta que las lea.**
+**Decisión en 4D que cambia: ninguna de las juntas que señaló Astra se rompe, y ella ha leído ya las secciones 1, 2.3, 3.2 y 4 de la primera versión. El texto de la sección 7 está listo para la cuarta edición. No es una revisión de la ley entera.**
 
 - **Eslabón de la ley:** 26 y 10. «El tirón de la gravedad sobre toda cuerda, más la unión en un punto, solo deja 24 y 12».
-- **Impuesto:** las 12 condiciones de core-law4. *Una se escribe mejor:* lo que se descarta no toca las direcciones grandes.
+- **Impuesto:** las 12 condiciones de core-law4. *Dos dicen más que antes:* la 4 (lo que se descarta no toca las direcciones grandes) y la 2 (el tirón de una cuerda blanda no tiene saltos).
 - **Deducido, con ellas:** las torres quedan completas, ningún campo invisible vuelve, y el choque de frente se puede invertir.
-- **Seguir o cerrar:** se cierra el encargo. Decide la lectura de Astra de las secciones 1 a 4.
+- **Seguir o cerrar:** se cierra. No quedan juntas abiertas; la prueba de 4, punto 1b (solo D ≥ 6), no la ha leído nadie más.
 
 # core-repair1: las juntas del paso 1, escritas
+
+> **Pasada de cierre, 31 de diciembre de 2026.** Astra ha leído las secciones 1, 2.3, 3.2 y 4 de la versión eb54aeed, *y solo esas.* **Corrige un error mío en 3.2:** faltaba el término C₀L₀ en la ecuación de G(∂C). El programa lo tenía; el texto y el mensaje impreso, no. La conclusión no cambia, y hay ahora un control que falla sin ese término. **Retiro el esbozo de 4, punto 8** (la carga q q† y el argumento de x^(3/2)): lo sustituye su prueba, rehecha aquí. También son suyas las mejoras de 4, puntos 1a, 5 y 7. *El caso mixto, 1b, lo pidió ella; la prueba es mía.*
 
 ## Una página para el propietario
 
 **La pregunta.** Astra leyó tres trozos del paso 1. Le gusta el mecanismo, pero faltaban pruebas en cuatro sitios. ¿Se pueden escribir, o hay que añadir condiciones?
 
-**Respuesta.** *Se pueden escribir. Siguen siendo 12 condiciones.*
+**Respuesta.** *Se pueden escribir. Siguen siendo 12 condiciones, y dos de ellas dicen un poco más que antes.*
 
 **1. ¿Quedan bastantes cuerdas para hacer la prueba?** Una teoría de cuerdas tira parte de sus vibraciones. Si tirase demasiadas, la gravedad no podría «ver» todo. *No pasa:* se tira según lo que ocurre en las direcciones pequeñas. Cada cuerda que queda puede vibrar a lo ancho de todas las maneras. Solo hay una regla: los dos lados deben pesar lo mismo. Y eso se arregla añadiendo a un lado una vibración pesada que no molesta.
 
@@ -31,11 +33,11 @@
 
 **Lo que no digo.** No explica el 4 ni el 1/6. Que las cuerdas se unan en un punto sigue puesto a mano.
 
-**Confianza:** *a mano, con los signos comprobados por código en ejemplos pequeños. Un autor. Astra ha leído tres secciones anteriores, no esto ni la ley entera.*
+**Confianza:** *a mano, con los signos comprobados por código en ejemplos pequeños. Un autor. Astra ha leído cuatro secciones de la primera versión y ha corregido una fórmula. No ha leído la ley entera.*
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15500 a R15507, propuestas. Programa: [core_repair1.py](../scripts/core_repair1.py), cinco segundos, fracciones exactas; salida: [core_repair1.txt](../data/core_repair1.txt). *Las objeciones, la extracción por modos y el atajo de P5′ son de Astra.* Leídos: core-partner, core-review18, core-lasttwo, core-law4, core-review19 (257c495f) y core-measured (76ca07ab). Números entre paréntesis: condiciones de core-law4.
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15500 a R15510, propuestas. Programa: [core_repair1.py](../scripts/core_repair1.py), veinte segundos, fracciones exactas; salida: [core_repair1.txt](../data/core_repair1.txt). *Las objeciones, la extracción por modos y el atajo de P5′ son de Astra.* Leídos: core-partner, core-review18, core-lasttwo, core-law4, core-review19 (257c495f) y core-measured (76ca07ab). Números entre paréntesis: condiciones de core-law4.
 
 | Punto de Astra | Resultado |
 |---|---|
@@ -43,7 +45,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15500 a R15507, p
 | 2a. Torres tras la proyección | **demostrado,** con una frase que se hace explícita en la 4 |
 | 2b. Símbolos Φ_nm y μ no independientes | **demostrado** por su camino |
 | 2c. Peso 1 y peso 2 invisibles | **demostrado:** nada vuelve |
-| 3. Polo frontal invertible | **demostrado,** con número finito de cuerdas de cada masa, incluida la masa cero |
+| 3. Polo frontal invertible | **demostrado,** con número finito de cuerdas de cada masa, incluida la masa cero, y tirones regulares cuando q → 0 |
 | 4. P2 + P3 no son la premisa antigua | **aceptado.** Cambia el texto |
 
 **Notación.** X^a: posiciones a lo ancho, a = +, −, m, con m las direcciones fuera del plano de giro. z = p⁺ en ese plano (no la longitud). ε = longitud del gravitón. Cuerda = estado con L₀ = L̄₀ = 0, costes incluidos. μ = M²/2, así que p⁻ = −(μ + p_m²/2)/z. K_nm = modo de un campo interior de pesos (h, b); baja el peso n a la izquierda y m a la derecha. Paréntesis (h, b): un campo «mixto» tiene los dos positivos.
@@ -64,7 +66,7 @@ Entonces el espacio, antes de igualar niveles, es *(todas las vibraciones de X) 
 3. T_int = T − T_X se hace con campos que sobreviven. Conmuta con α. Luego sus modos actúan en H: *los descendientes interiores están.*
 4. Solo queda L₀ = L̄₀ = 0. Dado un par con desajuste entero d, pongo un cuanto pesado a la izquierda, de modo N, y otro a la derecha, de modo N + d. Vale para todo N grande. ∎
 
-**¿De dónde sale T1?** El momento a lo ancho es la suma de los trozos de la cuerda (11), y está definido en *toda* cuerda, con cualquier valor (3). Su densidad, por tanto, vuelve a sí misma. Un descarte que gire X dejaría cuerdas atadas a un sitio, y uno que gire solo un lado pediría p = −p. Los dos chocan con la 3. *La parte par, los giros interiores y sus sectores actúan solo en el resto:* los fermiones ψ a lo ancho cuentan aquí como «resto». **Lo escribo dentro de la 4;** no es una condición nueva, pero antes no se leía.
+**T1 se escribe dentro de la condición 4: es parte de lo impuesto.** *Conservar el momento total no basta* (Astra): que un descarte conmute con el modo cero no implica que conmute con cada vibración. Hay razones para esperarlo. Un descarte que gire X dejaría cuerdas atadas a un sitio, y uno que gire solo un lado pediría p = −p; los dos chocan con la 3. *Pero eso no es una prueba de T1.* La parte par, los giros interiores y sus sectores la cumplen, porque actúan solo en el resto: los fermiones ψ a lo ancho cuentan aquí como «resto».
 
 **Por qué el corte en modos hasta 2 no lo daba.** Con cuerdas sin vibraciones no hay ni una ecuación sobre un K mixto (control del programa, parte 3).
 
@@ -105,8 +107,8 @@ Sin z queda −μ (C₀ + C̄₀) más términos que no saben de μ. Subiendo lo
 
 **No basta con esto:** una corriente sin carga lo cumple, y zα⁻C₋ₙ tiene la potencia permitida. *R15180 no lo veía.* Se cierra así:
 
-1. El gravitón de giro +2 y el de giro −2 leen (giro + fase) y (−giro + fase). La resta da que *el giro solo* es Σ₀ + Σ̄₀, corrientes locales por lados.
-2. C tiene giro 2 y no siente Σ̄. Luego [Σ₀, Cₙ] = 2Cₙ, y por ser corrientes [Σₙ, C₀] = 2Cₙ.
+1. Uso los gravitones de giro +2 y −2 *con la misma base de estados pesados y el mismo camino p → p + q*, y divido cada uno por su factor principal. Leen (giro + fase) y (−giro + fase). La fase viene del cambio de base a lo largo del camino: es idéntica en los dos y se resta. *El giro solo* es Σ₀ + Σ̄₀, corrientes locales por lados.
+2. Σ y C son corrientes *mutuamente locales dentro de los módulos accesibles*, y su producto tiene polos dobles como mucho. C tiene giro 2 y no siente Σ̄. Luego [Σ₀, Cₙ] = 2Cₙ, y [Σₙ, C₀] = 2Cₙ. El término central lleva n δₙ₀ y desaparece.
 3. Pero C₀ conmuta con Σₙ. **C = 0.** ∎
 
 El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la antisimétrica, que es el giro, y la traza, que es la fase.
@@ -130,30 +132,66 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 | Campo invisible | A primer orden |
 |---|---|
-| ∂C, ∂K; ∂̄C̄, ∂̄K | **se absorbe:** G(∂C) = (T C)₀ − C₀. Es un campo local de peso 3 y otro de peso 1 |
-| Φ de pesos (1, 1), con Φ₀₀ = 0 | z⁻¹ α⁺ₙ Φ₋ₙ,₀/n: se mueve como un campo de peso 0, y por E3 no lo compensa nadie. Φₙ₀ = Φ₀ₙ = 0. Lo que quede no se ve |
+| ∂C, ∂K; ∂̄C̄, ∂̄K | **se absorbe:** G(∂C) = (:T C:)₀ − C₀L₀ − C₀. En una cuerda L₀ = a: un campo local de peso 3 y (a + 1) veces otro de peso 1 |
+| Φ de pesos (1, 1), con Φ₀₀ = 0 | p⁻ α⁺ₙ Φ₋ₙ,₀/n, sin z suficiente. No lo compensa nadie (abajo): Φₙ₀ = Φ₀ₙ = 0. Lo que quede no se ve |
 | ∂̄X^a S_a + ∂X^a S̄_a, con S₀ = −S̄₀ | −μ α⁺ₙ S₋ₙ/n: lleva μ, y lo local no. **S = 0** |
 
-**La respuesta a Astra: absorber.** No hace falta transportar U y O aparte. En la suma, el término T C es ∂X⁺∂X⁻C + …, que es una fila de 2.2. *Su coeficiente total es cero.* La igualdad está comprobada por código entre las 575 cuerdas, con carga 1/2.
+**La respuesta a Astra: absorber.** No hace falta transportar U y O aparte. *La cuenta, con modos de plano y la ∂ del cilindro:*
+
+1. (∂C)ₙ = −n Cₙ, luego G(∂C) = Σₙ>₀ (C₋ₙLₙ + L₋ₙCₙ).
+2. (:T C:)₀ = Σₙ≥₋₁ C₋ₙLₙ + Σₙ≤₋₂ LₙC₋ₙ. Tiene dos piezas de más: C₀L₀, y [C₁, L₋₁] = C₀.
+3. **G(∂C) = (:T C:)₀ − C₀L₀ − C₀**, que en una cuerda es (:T C:)₀ − (a + 1) C₀. Con modos de cilindro, desplazados para que L₀ = 0, cambia el reparto y no la suma. Para K de peso h, el último término es h K₀₀.
+
+El término T C contiene ∂X⁺∂X⁻C, que es una fila de 2.2: *su coeficiente total es cero.* Las piezas con C₀ no llevan z ni μ y van a la fila «solo interior». **La ecuación anterior era falsa y la conclusión se mantiene.** *Por código, con a = 1 y a = 1/2:* ningún fallo entre 575 cuerdas; sin C₀L₀ fallan las 575.
+
+**Por qué Φ(1,1) no se compensa.** Subiendo los espectadores separo lo que lleva μ. Queda Φₙ₀/n contra un campo local de peso total 1. Pongamos Φₙ₀ = n Kₙ₀, con K de peso h. Aplico L_m:
+
+    −n Φₙ₊ₘ = n ((h − 1) m − n) Kₙ₊ₘ,   luego   h m n Kₙ₊ₘ = 0
+
+Solo vale h = 0, y ese campo no tiene modos izquierdos no nulos. *Si hay varios K a la vez, E3 los separa:* Φₙ₀/n se mueve como un peso 0, y ninguno de ellos lo tiene.
 
 ## 4. P5′ con el paso corto (R15505, R15506)
 
 **Condición suficiente.** *Para cada masa, el residuo del polo en t = 0 es una matriz invertible en un abierto de s.* Con eso el choque A(s, t) es invertible en ángulos pequeños. Dos ángulos cercanos bastan: T(k′) = A T(k) A⁻¹ da la misma traza del cuadrado, 2α + 2β p_⊥², luego β = 0. *No uso el choque lejos del polo.* Los pasos 4 y 5 de core-lasttwo siguen igual.
 
-**La intento deducir. Sale.** Primero t → 0 con s fijo, fuera de los polos en s. Después el coeficiente principal en s de ese residuo.
+**La intento deducir. Sale.** Todo es a orden árbol y *en el límite de frente:* s fijo, fuera de sus polos, y t → 0 con la transferencia q → 0. R(s) = lím t A. Después, el coeficiente principal de R en s. *No digo nada de un punto complejo cualquiera con t = 0.*
 
-1. **A orden cero, una partícula sin masa de giro j tira como (ε·p)^j G**, con G una matriz hermítica en las cuerdas H de esa masa. Otra forma no aguanta ε → ε + q. En particular, el campo B y los giros mixtos no tiran a ese orden.
-2. Hay un número finito de partículas sin masa (4). Las de giro entero dan un residuo que es un *polinomio* en x = p₁·p₂. Con J el giro mayor, su primer término es x^J Q, con Q = Σ_a G_a ⊗ G_a. *Las de giro semientero van aparte, en el punto 8.*
-3. La relatividad pide que Σ G_a p^(J−1) se conserve. Si J ≥ 3, los tensores P k′ y k′k′ son independientes y dan G₁A = 0. Luego G_b G_a = 0 para todo a, G_a² = 0, y G_a = 0. **J ≤ 2.**
-4. Si J = 2, P y k′ son independientes: (G_b ⊗ 1 − 1 ⊗ G_b) A = 0. En t → 0, (G_b ⊗ 1 − 1 ⊗ G_b) Q = 0.
-5. De ahí G_b G_a = Σ c_ba^c G_c, con c_ba^c = c_bc^a. Con G hermíticas, *conmutan*. Se diagonalizan a la vez: cada cuerda i lleva un vector g_i, y g_i = g_j o g_i·g_j = 0.
-6. **H se parte en mundos.** Nuestro gravitón tira de toda cuerda (9, por R15421; o por 7 y 12, porque a orden cero la unión es ∂X⁺∂̄X⁺ por la identidad), así que g_i ≠ 0. En cada mundo Q = |g|² × 1. El determinante es un polinomio en s con primer coeficiente no nulo: **invertible salvo en un número finito de s.**
-7. Un T′ entre mundos haría pasar una pareja que choca a otra que no choca: es cero. Dentro de cada mundo vale lo de arriba.
-8. **Giro semientero, esbozado.** Una de giro 3/2 crece como x^(3/2), menos que x²: no toca el primer coeficiente. Una de 5/2 o más daría una carga conservada q, y q q† sería un tirón como los del punto 3: (q q†)² = 0 y q = 0. *Es la parte menos escrita.* ∎
+**Hipótesis de regularidad.** *El acoplo de tres cuerdas no tiene singularidades cuando una sin masa se ablanda, q → 0,* con estados pesados en una base lisa y normalización relativista. En D > 4 la pido con la polarización escrita con las filas del grupo de giros SO(D − 2), sin duales más altos. Va en la condición 2.
 
-*No supongo un solo gravitón ni que falten los de giro mayor.* Esto mejora R15320 y R15321: allí se pedía que los tirones conmutaran.
+**1a. Giro entero, tensor simétrico** *(prueba de Astra, rehecha)*. Escribo la polarización e⊗…⊗e, con e² = 0 y e·q = 0.
 
-**Qué usa:** choques con solo polos (2), D ≥ 4 (3), número finito de cuerdas de cada masa, *incluida la masa cero* (4), normas positivas (5), relatividad y tirón (9). **No añade condición.** La identidad de Ward de core-lasttwo 1.1 la concede Astra; no la he rehecho. Si P5 se impone con J completo, P5′ sobra.
+- Cambiar e en e + βq no se nota. A primer orden en q: q·∂_e V₀(e, p) = 0, para todo q nulo ortogonal a p y a e.
+- Con e·p ≠ 0, el plano (p, e) no es degenerado: su determinante es −(e·p)². Su ortogonal tiene dimensión D − 2 ≥ 2, y los q nulos complejos lo llenan.
+- Esas son justo las direcciones que conservan e² = 0 y e·p. Ese conjunto es una esfera compleja, conexa. Luego V₀ solo depende de e·p, y por grado **V₀ = (e·p)^j G**, con G hermítica en las cuerdas H de esa masa.
+
+**1b. Simetría mixta: no tira a orden cero** *(D ≥ 6; en D = 4 y 5 no existe)*. Polarización con filas e₁, e₂, …, todos nulos y ortogonales entre sí y a q.
+
+- **La identidad vale fila a fila, y se demuestra.** Las rotaciones de Lorentz que dejan q fijo incluyen unas «traslaciones» que hacen eᵢ → eᵢ + βᵢ q. Los eᵢ son independientes, luego los βᵢ también. Un estado de giro finito no nota esas traslaciones. *No hay que postular una identidad por columna.*
+- La forma de la tabla permite además e₂ → e₂ + c e₁. Con e₁·p ≠ 0, elijo c para que e₂·p = 0.
+- Ahora e₂ es nulo y ortogonal a p y a e₁. *Tomo q = λ e₂.* La polarización es pura gauge y el acoplo es exactamente cero: 0 = V(e₁, q, …) = λ^(s₂) (V₀ + O(λ)), con s₂ la longitud de la segunda fila. **V₀ = 0.** ∎
+- *Por código en D = 6:* las formas (1,1), (2,1) y (2,2) tienen 15, 64 y 84 polarizaciones, y caen todas. Control: en el gravitón caen 19 de 20, y queda (e·p)².
+- *Los tensores antisimétricos, el campo B entre ellos,* caen además en todo D ≥ 4 y con cualquier número de índices: en reposo, q ∧ f, con f ortogonal a q, llena todas las polarizaciones, las que llevan tiempo y las que no.
+
+**2. Giro semientero: no aparece en R** *(prueba de Astra, rehecha; sustituye a mi esbozo)*. La suma de polarizaciones contiene q̸. Lo que la acompaña es de grado cero en q, y sus piezas con una referencia fija son gauge. Los vértices son regulares. Luego el numerador es O(q) y **t A → 0 para cualquier fermión sin masa**, de giro 1/2, 3/2 o el que sea. *A puede crecer como 1/√|t|; t A, no.* No necesito excluir los de giro 5/2.
+
+**3. El residuo.** Hay un número finito de partículas sin masa (4). Por 1 y 2, R es un polinomio en x = p₁·p₂. Con J el giro mayor que tira, su primer término es x^J Q, con Q = Σ_a G_a ⊗ G_a.
+
+**4. J ≤ 2.** La relatividad pide que Σ G_a p^(J−1), sin trazas, se conserve. Si J ≥ 3, los tensores P k′ y k′k′ son independientes, también de la métrica, y dan G₁A = 0. Luego G_b G_a = 0 para todo a, G_a² = 0 y G_a = 0. Si J = 2, P y k′ son independientes: (G_b ⊗ 1 − 1 ⊗ G_b) A = 0, y en el límite (G_b ⊗ 1 − 1 ⊗ G_b) Q = 0.
+
+**5. Los tirones conmutan** *(prueba de Astra, rehecha)*. Roto los gravitones entre sí y quito las combinaciones nulas, hasta que tr(G_a G_c) = d_a δ_ac, con d_a > 0. De 4 sale G_b G_a = Σ C_ca G_c, con C_ca = C_ac.
+
+- d_c C_ca = tr(G_c G_b G_a). Su conjugado es tr(G_a G_b G_c) = d_a C_ac = d_a C_ca. Luego d_c C_ca = d_a C_ca*.
+- Los d son positivos: C_ca es real. Entonces G_b G_a es hermítica, y **G_b G_a = G_a G_b.** *Mi cadena de índices anterior da lo mismo.*
+
+Cada cuerda i lleva un vector g_i, y (4) dice: g_i = g_j, o g_i·g_j = 0.
+
+**6. H se parte en mundos.** Nuestro gravitón tira de toda cuerda (9, por R15421; o por 7 y 12, porque a orden cero la unión es ∂X⁺∂̄X⁺ por la identidad), así que g_i ≠ 0. En cada mundo Q = |g|² × 1. El determinante de R es un polinomio en s con primer coeficiente no nulo: **invertible salvo en un número finito de s.**
+
+**7. T′ no une mundos** *(como lo escribe Astra)*. Sean g_i ≠ g_j. En un ángulo genérico P, k y k′ son independientes. La conservación de Σ g p da entonces cero para todo choque que empiece o acabe en el par (j, i), y para todo paso de (i, i) a (j, l). Proyecto la conservación de T′ de (i, i) a (j, i): solo queda T′_ji A_ii = 0. A_ii es invertible, luego **T′_ji = 0.** Dentro de cada mundo vale lo de arriba. ∎
+
+**Qué usa:** choques con solo polos y tirones regulares (2), D ≥ 4 (3), número finito de cuerdas de cada masa, *incluida la masa cero* (4), normas positivas (5), relatividad y tirón (9). La identidad de Ward de core-lasttwo 1.1 la concede Astra; no la he rehecho. Si P5 se impone con J completo, P5′ sobra. *No supongo un solo gravitón.* Mejora R15320 y R15321.
+
+**¿Hay que limitar qué partículas sin masa se admiten? No.** *Siguen siendo 12 condiciones.* Lo que se añade es la regularidad, dentro de la 2, y se usa en todo D. La salvedad «sin duales más altos» solo cuenta con simetría mixta: **en D = 4 el caso está vacío.** Fuera de D = 4 importa porque el paso 1 da los topes 26 y 10 y se usa contra el 8. Si alguien rechazara 1b, habría que escribir «para D ≥ 6, las partículas sin masa que tiran a orden cero son tensores simétricos», y serían 13.
 
 ## 5. Las 69 (R15507)
 
@@ -168,7 +206,7 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 | Lugar | ¿Un solo plano? | Qué se hace |
 |---|---|---|
 | La tabla de 69 | sí | sustituida |
-| Secciones 1, 3 y 4 | no | valen para todo D ≥ 4 |
+| Secciones 1, 3 y 4 | no | valen para todo D ≥ 4; el punto 1b de la 4 solo hace falta en D ≥ 6 |
 | Sección 2 | no | uso también p_m ≠ 0: ε·p sigue siendo z |
 | Tres X y Φ = 1 | solo en D = 5 cabe, con el tensor de tres índices | da α⁺₋ᵣα⁺ᵣ p₅ sin z: cae |
 | Cierre, 1.2 paso 9 | usa dos direcciones | basta un par; girar da los demás. S^{1k}, con k distinto de 1 y 2, no lleva α²₋ₙu a α¹₋ₙu |
@@ -179,13 +217,17 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 *No he tocado ese archivo. Los textos encajan en la edición limpia de la integración 95.*
 
+**Tabla 1.1, condición 2, columna «Dicho exacto»:**
+
+> orden más bajo, también por dentro; los choques, a ese orden, solo tienen polos, *y el acoplo de tres cuerdas es regular cuando una sin masa se ablanda*
+
 **Tabla 1.1, condición 4, columna «Dicho exacto»:**
 
-> X y un resto ajeno a X, *también después de los descartes: lo que se descarta y los sectores nuevos no tocan ∂X*. Por debajo de cada energía el resto tiene un número finito de estados; *así hay un número finito de cuerdas de cada masa, también de masa cero*. Si hay varios vacíos, se mira el mundo de nuestro quark
+> X y un resto ajeno a X, *también después de los descartes: ∂X y ∂̄X vuelven a sí mismos alrededor de toda cuerda, y los descartes conmutan con cada una de sus vibraciones*. Por debajo de cada energía el resto tiene un número finito de estados; *así hay un número finito de cuerdas de cada masa, también de masa cero*. Si hay varios vacíos, se mira el mundo de nuestro quark
 
 **Debajo de la tabla, punto «La 10, fuera de la lista». Texto entero:**
 
-> **La 10, fuera de la lista.** *Deducido (R15240, R15241, R15505, R15506):* la gravedad no lee un segundo giro. Basta que el residuo del choque de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, con la gravedad como vibración (7), y sin suponer un solo gravitón. Si hay varios mundos, la prueba se hace dentro de cada uno. A mano, un autor.
+> **La 10, fuera de la lista.** *Deducido (R15240, R15241, R15505, R15506, R15508 a R15510):* la gravedad no lee un segundo giro. Basta que el residuo del choque de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, con la gravedad como vibración (7), y sin suponer un solo gravitón. Si hay varios mundos, la prueba se hace dentro de cada uno. A mano. Astra ha leído la prueba y ha escrito parte de ella; el caso de simetría mixta, que solo existe en D ≥ 6, no lo ha leído.
 
 **Punto «Quién hace qué en el paso 1».** Añadir al final:
 
@@ -197,15 +239,19 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 **Sección 6, fila «Cae la lista de operadores de core-review18, 2.1».** Poner «Cae la extracción de core-repair1, secciones 1 a 3».
 
-**Nota de Astra, al principio.** Las cuatro juntas se quedan como están escritas, y se añade debajo:
+**Nota de Astra, al principio.** Sustituir entera por:
 
-> *Escritas en core-repair1, sin leer por ella:* la 1 y la 4, aceptadas; la 2 y la 3, deducidas a mano. Ninguna pasa a la lista.
+> **Lo que ha leído Astra, y nada más.** Primero, core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2: favorable al mecanismo, con cuatro juntas por escribir. Después, las secciones 1, 2.3, 3.2 y 4 de core-repair1, en su versión eb54aeed. Da por válida la 1 con la frase que hoy está en la condición 4, y la 2.3 con dos precisiones. Corrigió una ecuación de la 3.2, que no cambia la conclusión. En la 4 encuentra razonable el paso con sus hipótesis, y aportó varias pruebas. *No ha leído las correcciones ya escritas, ni la prueba para simetría mixta en D ≥ 6, ni el resto de core-repair1.* **No es una revisión de la ley.** En sus palabras: «No he revisado toda la ley».
+
+**Encabezado.** Donde dice «y pide escribir unas juntas antes de quitar la premisa 3», poner «las juntas que pidió están escritas en core-repair1, y ha leído cuatro de sus secciones».
+
+**Sección 6, primera fila.** Quitar «y ella está de acuerdo»; poner «*hecho,* con la lectura parcial que dice la nota del principio».
 
 **Sección 8, punto 1.** Sustituir por:
 
-> **Falta que Astra lea core-repair1.** Hasta hoy ha leído core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2, *y solo eso.*
+> **No quedan juntas abiertas en el paso 1.** Sin segundo lector: la prueba para simetría mixta en D ≥ 6 (core-repair1, 4, punto 1b) y las secciones 2.1, 2.2, 3.1, 5 y 6 de ese informe.
 
-**Recuento: 12 condiciones, 9 impuestas y 3 extrapoladas.** *No pasa a 13.* La 4 tiene un trozo más a la vista. *La condición 13 se discute en otro informe; aquí no la toco.*
+**Recuento: 12 condiciones, 9 impuestas y 3 extrapoladas.** *No pasa a 13.* La 2 y la 4 tienen un trozo más cada una: *son hipótesis, y pesan.* *La condición 13 se discute en otro informe; aquí no la toco.*
 
 ## 8. Registro propuesto
 
@@ -215,12 +261,15 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 | R15501 | Extraction by one changed occupation on each side with heavy common spectators: mixed inner fields fall at power zero of eps.p, and [L_-1,[Lbar_-1,K_11]] = h hbar K_00 recovers the zero mode; inner modes and the mass need not be independent symbols | symbolic, by hand; signs and 252 transitions by code |
 | R15502 | Among all local fields of total weight at most 3 and any D >= 4, a first-order pull proportional to eps.p leaves only (own spin or phase) times dX DX+ and one-sided pieces without oscillator; the current of own spin 2, without charge, needs both graviton helicities to be excluded | symbolic, by hand; replaces the proof of R15180 |
 | R15503 | No field of weight 1 invisible at leading order returns at first order: a mixed one vanishes, and a one-sided one without charge would already give a pole in eps.p at leading order | symbolic, by hand; example by code |
-| R15504 | Invisible fields of weight 2 are derivatives of weight 1 fields, (1,1) fields without zero mode, and pairs dX S with cancelling charges; the first are absorbed exactly as local fields T C and C, the second leave nothing visible, the third vanish by varying the mass | symbolic, by hand; identities on 575 strings by code |
+| R15504 | Invisible fields of weight 2 are derivatives of weight 1 fields, (1,1) fields without zero mode, and pairs dX S with cancelling charges; the first are absorbed exactly, G(dC) = (:TC:)_0 - C_0 L_0 - C_0, the second leave nothing visible, the third vanish by varying the mass | symbolic, by hand; identities on 575 strings by code |
 | R15505 | Sufficient condition for P5': the residue of the forward pole is invertible on an open set of s for each mass; two nearby angles are enough | symbolic, by hand |
-| R15506 | That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string (half-integer spin exchange only sketched): leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number | symbolic, by hand; small matrices by code |
+| R15506 | That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string with couplings regular for soft massless strings: leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number | symbolic, by hand; small matrices by code |
 | R15507 | The 18 and 69 of R15180 are columns of an ansatz, 3 + 3 x 5 and 4 + 3 x 19 + 8, not independent operators nor a completeness theorem; eight columns with derivatives of mixed fields are redundant by parts | symbolic, count by code |
+| R15508 | At order zero a massless particle of integer spin j with symmetric polarisation pulls on massive strings as (e.p)^j times a hermitian matrix, for D >= 4 and couplings regular as q -> 0 | symbolic, by hand; proof by Astra, rederived |
+| R15509 | Massless particles of mixed symmetry (D >= 6) and antisymmetric tensors have no pull at order zero on massive strings: the shifts e_i -> e_i + b_i q of each row are independent because the little group of q acts trivially, and q can be taken along the second row; needs couplings regular in the polarisation of lowest height | symbolic, by hand, no second reader; ranks 15, 64, 84 in D = 6 by code |
+| R15510 | In the forward limit t -> 0, q -> 0 at fixed s, t A receives nothing from the exchange of any massless fermion at tree level, for regular vertices and relativistic normalisation; A itself may grow as 1/sqrt(t) | symbolic, by hand; proof by Astra, rederived |
 
-**Dependencias:** R15501 y R15502 de R15500; R15503 y R15504 de R15502; R15505 de R15240; R15506 de R15505. Libres: R15508 a R15519.
+**Dependencias:** R15501 y R15502 de R15500; R15503 y R15504 de R15502; R15505 de R15240; R15506 de R15505, R15508, R15509 y R15510. Libres: R15511 a R15519.
 
 **Enmiendas propuestas**
 
@@ -232,8 +281,8 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 ## 9. Límites
 
-1. Un autor, y todo lo general está a mano. Nadie lo ha leído.
-2. **Donde lo atacaría yo:** 2.3, punto 1 (que las dos manos del gravitón separen giro y fase), y 4, puntos 1 y 8 (que a orden cero solo haya (ε·p)^j G, y las de giro semientero).
+1. Un autor, y todo lo general está a mano. Astra ha leído 1, 2.3, 3.2 y 4 en la versión eb54aeed; *no esta versión.*
+2. **Donde lo atacaría yo:** 4, punto 1b, y la hipótesis de regularidad: *se pone, no se deduce de la 12.*
 3. *Tomado sin rehacer:* la expansión en ε y las coordenadas de core-partner, que P5 obliga a llevar ε·p a primer orden (R15181), la identidad de Ward, y el cierre de R14460 y R15183.
 4. El programa usa un plano y bosones libres por dentro. *Comprueba signos y ejemplos, no los lemas.*
 5. Orden más bajo, tres cuerdas. No he mirado el resto de core-law4.
@@ -244,4 +293,4 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 ## 10. Siguiente paso
 
-Que Astra lea 1, 2.3, 3.2 y 4. Si aguantan, quien coordine aplica la sección 7 al borrador. *Nada más que hacer en el paso 1 desde esta línea.*
+Quien coordine aplica la sección 7 al borrador. *Nada más que hacer en el paso 1 desde esta línea.*

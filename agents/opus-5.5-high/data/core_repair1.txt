@@ -13,13 +13,17 @@
 4. CHANGE OF COORDINATES AT FIRST ORDER, strings up to level 3 on each side (one plane, one inner boson per side)
    575 strings. On dX+ DX+: powers of z [1, 2]: nothing without (eps.p)
    CONTROL, sign of the string that leaves changed: powers [0, 1, 2]
-   On the derivative of a current: powers [-1, 0, 1]; it EQUALS the local field T C of weight 3 plus C: True
+   L_0 = 1. G(dC) = (TC)_0 - C_0 L_0 - C_0: 0 failures; (TC)_0 - 2 C_0: 0 failures
+     CONTROLS: without C_0 L_0 (the equation of the first version) 575 failures; without the last C_0 575
+   L_0 = 1/2. G(dC) = (TC)_0 - C_0 L_0 - C_0: 0 failures; (TC)_0 - 3/2 C_0: 0 failures
+     CONTROLS: without C_0 L_0 (the equation of the first version) 575 failures; without the last C_0 575
    On a current C without charge, itself: at leading order [], at first order [-1, 0, 1]
    On a (1,1) field C Cbar without zero mode: at leading order [], at first order []
    On DX+ S with S without charge: powers [0, 1, 2]; the piece without z is -1 x mu, so heavier spectators see it
 5. SEPARATION: sum of X_n = 0 for all n > 0, each [L_k, X_n] = ((w - 1) k - n) X_(n+k)
    weights 1, 1/4, 3/4 and 0 (the last is Phi_n / n): determinant -9/512, so each one vanishes alone
    CONTROL, two fields of the same weight: determinant 0; only their sum vanishes, and only the sum acts
+   if Phi_(n,0) = n K_n with K of weight h, then (h*m*n) K_(n+m) = 0: only h = 0, which has no left modes
 6. FORWARD POLE: residue at t = 0, x = p1.p2, as a matrix on pairs
    two strings, one graviton, random light and dilaton pulls: determinant of degree 8, leading coefficient 1
    CONTROL, no graviton and one string without charge: determinant 0
@@ -29,3 +33,9 @@
    two gravitons that do not commute: conserved in collisions False; rank of the pole on 4 pairs 2
    the third row is singular on the 4 pairs, but on pairs of one world it is 1: invertible there
    spin 3 or more: the tensors PP, Pk', k'k', Pk, kk and the metric are independent in D = 4, 6, 8, 10: its pull is zero
+7. PULLS AT ORDER ZERO, D = 6, exact ranks over a finite field
+   one column of two: 15 polarisations, 15 killed by q in the second row: 0 left
+   shape (2, 1): 64 polarisations, 64 killed by q in the second row: 0 left
+   shape (2, 2): 84 polarisations, 84 killed by q in the second row: 0 left
+   CONTROL, symmetric of two (graviton): 20 polarisations, 19 killed: 1 left, the pull (e.p)^2
+   fermion in the cut: t A -> 0 although A grows like 1/sqrt(t); CONTROL, boson: t A -> 13

@@ -8,6 +8,7 @@
    on a current without charge, on a (1, 1) field without zero mode and on the pair dX S.
 5. Separation of fields of different weight in one relation between modes.
 6. The forward pole: determinant at fixed s, sectors, commuting pulls, and controls.
+7. Pulls at order zero: symmetric tensors leave one number, mixed symmetry leaves nothing; fermions vanish forward.
 Everything with fractions; fixed seeds.
 """
 
@@ -319,20 +320,30 @@ def part4():
     def dcur(t):
         return lambda side, n, v: {k: -n * c for k, c in t.osc("y", n, v).items()} if side == "L" else {}
 
-    def local(t, v, top=6):
-        """:T C: - C_0 L_0 as modes, minus the piece C_0 that the coordinates produce."""
+    def local(t, v, l0, c0, top=6):
+        """Plane modes: (:T C:)_0 - l0 C_0 L_0 - c0 C_0."""
         out = {}
         for n in range(-top, top + 1):
             merge(out, t.osc("y", -n, t.vir("L", n, v)) if n >= -1 else t.vir("L", n, t.osc("y", -n, v)))
-        merge(out, t.osc("y", 0, t.vir("L", 0, v)), -1)
-        merge(out, t.osc("y", 0, v), -1)
+        merge(out, t.osc("y", 0, t.vir("L", 0, v)), -l0)
+        merge(out, t.osc("y", 0, v), -c0)
         return clean(out)
 
-    tower = lambda n: Tower(n - 1 + q * q / 2, q, q)  # noqa: E731
-    one = elements(lambda t, v: t.geometry(dcur(t), v), st, tower)
-    two = elements(lambda t, v: diff(t.geometry(dcur(t), v), local(t, v)), st, tower)
-    print(f"   On the derivative of a current: powers {sorted(one)}; it EQUALS the local field T C of weight 3 plus C: {not two}")
-    assert not two and min(one) == -1
+    for a in (F(1), F(1, 2)):  # L_0 = a on both sides
+        def tower(n, a=a):
+            return Tower(n - a + q * q / 2, q, q)
+
+        def gap(l0, c0, tower=tower):
+            bad = elements(lambda t, v: diff(t.geometry(dcur(t), v), local(t, v, l0, c0)), st, tower)
+            return sum(len(x) for x in bad.values())
+
+        one = elements(lambda t, v: t.geometry(dcur(t), v), st, tower)
+        assert min(one) == -1
+        full, shell = gap(1, 1), gap(0, a + 1)
+        print(f"   L_0 = {a}. G(dC) = (TC)_0 - C_0 L_0 - C_0: {full} failures; (TC)_0 - {a + 1} C_0: {shell} failures")
+        assert full == shell == 0
+        print(f"     CONTROLS: without C_0 L_0 (the equation of the first version) {gap(0, 1)} failures; without the last C_0 {gap(1, 0)}")
+        assert gap(0, 1) and gap(1, 0)
 
     # a current without charge, and a (1,1) field without zero mode
     for text, w in (
@@ -379,6 +390,11 @@ def part5():
     bad = sp.Matrix(4, 4, lambda i, j: sp.Rational(ws[j] - 1) ** i).det()
     print(f"   CONTROL, two fields of the same weight: determinant {bad}; only their sum vanishes, and only the sum acts")
     assert det != 0 and bad == 0
+    h, m = sp.symbols("h m")
+    # Phi_n = n K_n, K of weight h: [L_m, Phi_n] = - n Phi_(n+m) against n ((h - 1) m - n) K_(n+m)
+    left = sp.factor(n * ((h - 1) * m - n) + n * (n + m))
+    print(f"   if Phi_(n,0) = n K_n with K of weight h, then ({left}) K_(n+m) = 0: only h = 0, which has no left modes")
+    assert left == h * m * n
 
 
 # ------------------------------------------------------------ 6. the forward pole
@@ -436,6 +452,120 @@ def part6():
     print("   spin 3 or more: the tensors PP, Pk', k'k', Pk, kk and the metric are independent in D = 4, 6, 8, 10: its pull is zero")
 
 
+# ------------------------------------------------------------ 7. pulls at order zero
+P = 10009  # prime, 1 mod 4: null vectors exist in every plane
+
+
+def rank(rows):
+    piv = {}
+    for row in rows:
+        row = [x % P for x in row]
+        for c in range(len(row)):
+            if not row[c]:
+                continue
+            if c not in piv:
+                inv = pow(row[c], -1, P)
+                piv[c] = [x * inv % P for x in row]
+                break
+            f = row[c]
+            row = [(x - f * y) % P for x, y in zip(row, piv[c], strict=True)]
+    return len(piv)
+
+
+def dot(a, b):
+    return sum(x * y for x, y in zip(a, b, strict=True)) % P
+
+
+def null(rnd, dim, ortho):
+    """Random null vector orthogonal to the given ones (p is the first axis, metric made Euclidean over the field)."""
+    while True:
+        # solve the linear conditions, then one quadratic along a random line
+        def proj(rows=ortho):
+            m = [list(o) for o in rows]
+            v = [rnd.randrange(P) for _ in range(dim)]
+            used = []
+            for row in m:
+                for c, w in used:
+                    row[:] = [(x - row[c] * y) % P for x, y in zip(list(row), w, strict=True)]
+                c = next((c for c in range(dim) if row[c]), None)
+                if c is None:
+                    continue
+                inv = pow(row[c], -1, P)
+                used.append((c, [x * inv % P for x in row]))
+            for c, w in reversed(used):
+                v[c] = 0
+                v[c] = -dot(v, w) % P
+            return v
+        a, b = proj(), proj()
+        assert all(dot(a, o) == 0 for o in ortho)
+        aa, bb, ab = dot(a, a), dot(b, b), dot(a, b)
+        disc = (ab * ab - aa * bb) % P
+        root = next((x for x in range(P) if x * x % P == disc), None) if bb else None
+        if root is None:
+            continue
+        t = (-ab + root) * pow(bb, -1, P) % P
+        v = [(x + t * y) % P for x, y in zip(a, b, strict=True)]
+        if any(v):
+            return v
+
+
+def outer(cols):
+    """Product of columns; each column is the wedge of its vectors (one or two)."""
+    res = [1]
+    for col in cols:
+        if len(col) == 1:
+            t = col[0]
+        else:
+            t = [(x * w - y * z) % P for x, z in zip(*col, strict=True) for y, w in zip(*col, strict=True)]
+        res = [x * y % P for x in res for y in t]
+    return res
+
+
+def part7():
+    rnd = random.Random(15508)
+    dim = 6
+    axis = [1] + [0] * (dim - 1)  # p at rest
+    print(f"7. PULLS AT ORDER ZERO, D = {dim}, exact ranks over a finite field")
+    shapes = {
+        "one column of two": lambda e, f: [(e, f)],
+        "shape (2, 1)": lambda e, f: [(e, f), (e,)],
+        "shape (2, 2)": lambda e, f: [(e, f), (e, f)],
+    }
+    want = {"one column of two": 15, "shape (2, 1)": 64, "shape (2, 2)": 84}
+    for text, cols in shapes.items():
+        every, pure = [], []
+        for _ in range(want[text] + 12):
+            e = null(rnd, dim, [])
+            every.append(outer(cols(e, null(rnd, dim, [e]))))
+            q = null(rnd, dim, [axis])
+            pure.append(outer(cols(null(rnd, dim, [q]), q)))
+        a, b = rank(every), rank(pure)
+        print(f"   {text}: {a} polarisations, {b} killed by q in the second row: {a - b} left")
+        assert a == b == want[text]
+    every, pure = [], []
+    for _ in range(40):
+        e = null(rnd, dim, [])
+        every.append(outer([(e,), (e,)]))
+        q = null(rnd, dim, [axis])
+        e = null(rnd, dim, [q])
+        x, y = outer([(e,), (q,)]), outer([(q,), (e,)])
+        pure.append([(u + v) % P for u, v in zip(x, y, strict=True)])
+    a, b = rank(every), rank(pure)
+    print(f"   CONTROL, symmetric of two (graviton): {a} polarisations, {b} killed: {a - b} left, the pull (e.p)^2")
+    assert (a, b) == (20, 19)
+    # a fermion in the cut: regular vertices times slash(q); real q with q^2 = - t scale
+    lam = sp.symbols("lam", positive=True)
+    sx, sz = sp.Matrix([[0, 1], [1, 0]]), sp.diag(1, -1)
+    slash = lam * (3 * sx + 4 * sz)
+    v1, v2 = sp.Matrix([[1 + lam, 2]]), sp.Matrix([3, 5 - lam])
+    num = (v1 * slash * v2)[0]
+    t = 25 * lam**2
+    assert sp.limit(num, lam, 0) == 0 and sp.limit(num / t, lam, 0) == sp.oo
+    bose = (v1 * v2)[0]
+    print(f"   fermion in the cut: t A -> {sp.limit(num, lam, 0)} although A grows like 1/sqrt(t); CONTROL, boson: t A -> {sp.limit(bose, lam, 0)}")
+    assert sp.limit(bose, lam, 0) != 0
+
+
 if __name__ == "__main__":
-    for part in (part1, part2, part3, part4, part5, part6):
+    for part in (part1, part2, part3, part4, part5, part6, part7):
         part()

@@ -114,6 +114,7 @@ def strings():
             assert abs(c - round(c)) < 1e-6
             out[i] = round(c) % 3, round(ph, 3) % 3
         return out
+    Terms.COPIES = False                                                    # the rule used until then: since build-thirdphase the common program has the copies
     f, b, T = st.f, st.b, Terms(st)
     F, S = info(f), info(b)
     neu = set(np.flatnonzero((np.abs(b.X[:, :5]) < 1e-6).all(1)).tolist())

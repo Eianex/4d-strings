@@ -119,3 +119,5 @@ Después, una pregunta a mano: *¿pueden pelearse los signos de varios productos
 | φ³ como origen de la fase de los quarks | *cerrada* a primer orden |
 | Una pareja de Higgs ligera por cada tres | hecho a primer orden; va unida a dos quarks pesados iguales |
 | Fase por términos en pelea o de seis campos | abierta, sin calcular |
+
+**31 de diciembre de 2026, más tarde.** Los dos pasos de la sección 5 están hechos en [build-thirdphase](build-thirdphase.md).

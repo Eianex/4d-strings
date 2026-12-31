@@ -91,3 +91,7 @@ El peso de un campo no necesita la recta: se lee en el círculo, con [Lₙ, O(σ
 ## 8. Pronóstico
 
 La cadena aguanta. Dos cosas que decir: el vacío de la superficie (7), y que «nivel entero» no se usa. La comparación +2 con −2 no parece hacer falta para quitar la corriente simétrica: basta el lema B.
+
+---
+
+**Fe de erratas, después de comparar (el texto de arriba queda como estaba).** Tres cosas mal o a medias: la sección 2 deja leer «R₀ = 0», y solo se lee R₀ + R̄₀ = 0; el lema A vale para campos primarios, y falta ∂C; el pronóstico sobre las dos manos es falso. Ver [core-review26](core-review26.md), sección 2.

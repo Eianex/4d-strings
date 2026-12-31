@@ -71,7 +71,7 @@ La 6 es la que obliga a que el arreglo sea un contacto o el polo de una partícu
 - *Columna de 3:* contra dos fuerzas solo cabe X(e₁, e₂, k₁; k₁ …). Al cambiar X → p ∧ Λ queda (e₁·k₂) Λ(e₂, k₁), que no es cero. **Fuera, con cualquier número de derivadas.** El programa lo repite en (1,1,1) y (2,1,1).
 - *Columna de 2 con más cajas:* con n cajas, el residuo tiene grado 2n − 1 o más, y el fallo pide 5. n ≥ 4 da 7 o más. n = 3 pediría un solo momento en el lado de dos fuerzas, y ahí no hay ninguno invariante (programa: 0 de 2; con tres momentos sí, y entonces sobra grado).
 - **Queda n = 2: el campo de dos índices, con un acoplo único** (programa: 1 de 2, con dos momentos).
-- *El lado de tres no tiene polos propios con ε:* harían falta 3 + 2 + 2 = 7 < 8. Por eso vale contar grados. *Si ese lado lleva además un lazo de materia que siente a X, la cuenta de n = 3 no está hecha.* En la cuerda no importa: cada lado gira 1 como mucho en lo que no pesa (R15184), y (2,1) no existe.
+- *El lado de tres no tiene polos propios con ε:* harían falta 3 + 2 + 2 = 7 < 8. Por eso vale contar grados. *Si ese lado lleva además un lazo de materia que siente a X, la cuenta de n = 3 no está hecha.* En la cuerda no importa: en 24 + 12 cada lado gira 1 como mucho en lo que no pesa (vibración 1 de una posición, R15384, y una ψ), y (2,1) no existe.
 
 **d. Neutro.** En {W W} | {C C C}, X tiene que ser a la vez cosa de dos W y de tres gluones: neutro. En los otros repartos podría llevar color. Pero una carga pide el acoplo (fuerza, X, X̄) con un momento, por el teorema del fotón blando. Programa:
 

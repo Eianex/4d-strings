@@ -1,6 +1,110 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima tercera entrada): los choques salen de un triángulo, tres mundos que suspenden con sus números de verdad y las cuentas que se hacen antes de empezar
+## Lo último (31 de diciembre, vigésima cuarta entrada): cómo elegir un mundo contando, nueve familias que se quedan en tres y una fuerza oculta completamente vacía
+
+**En una frase.** Hemos aprendido a descartar cuerdas en segundos, contando; al hacerlo, una vieja conocida vuelve a estar abierta y aparecen tres nuevas. *Ningún número medido sale todavía.*
+
+### 1. Elegir con los dedos, antes que con el ordenador
+
+Cada una de nuestras cuerdas describe un mundo posible. Para que sirva necesita un **freno**: una fuerza *oculta*, que nosotros no notamos, que se hace fuerte y sujeta el mando que fija la intensidad de todas las demás. Ese mando se llama **dilatón**.
+
+La intensidad de una fuerza se mide con un número, α. Usaremos 1/α: *cuanto más grande, más débil es la fuerza*. Nuestras tres fuerzas, vistas a la energía de la cuerda, piden 1/α entre 21 y 27. El freno tiene que pedir lo mismo.
+
+**Cuenta 1. Copias × tamaño.** Una cuerda puede traer nuestras fuerzas repetidas en varias copias, y su fuerza oculta tiene un tamaño (una SU(3) tiene tamaño 3). Multiplica las dos cosas:
+
+> producto 4 → 1/α = 15,5
+> producto 5 → 19,6
+> producto 6 → 23,4
+
+Cada paso suma unos cuatro. Para caer entre 21 y 27 hace falta un producto cerca de **6**: 1 × 6, 2 × 3 o 3 × 2.
+
+**Cuenta 2. Que nadie se quede sin pareja.** Las partículas ocultas tienen que pesar mucho. Para tener masa, una partícula de carga +1 necesita otra de carga −1. *Si sobra una, se queda sin peso y el freno se afloja.* Por esto caen doce cuerdas que ayer nos gustaban.
+
+**Cuenta 3. El techo.** Cada masa oculta se construye multiplicando campos encendidos, y cada campo debilita un poco el freno. Contando cuántos hacen falta como mínimo sale lo más que puede valer 1/α. En las cuerdas M2, M61 y M62 es de 13 a 15: *no llegan*. En M1 es de 21 a 23: **cabe**.
+
+### 2. M1 vuelve a la mesa
+
+M1 estaba en la reserva porque en sus dos puntos guardados la fuerza oculta se había roto. Hemos buscado otros con ella entera, y hay **doce**. En ellos ningún campo recibe un empujón, contando choques de hasta cuatro.
+
+¿Coinciden los números? Deberían ser cuatro iguales:
+
+> hipercarga 18,4 · débil 19,1 · color 17,3 · freno 16,4
+
+Del menor al mayor hay 19,1 − 16,4 = **2,7**. *Cerca, pero no.* Ahí falta un dato: la fuerza exacta de muchos choques, que hemos puesto en 1 por no saberla. 
+
+**Y una mala noticia de última hora.** En la naturaleza los quarks van en parejas: up con down, charm con strange, *top con bottom*. Un informe posterior, todavía por integrar, mira esos doce puntos y encuentra el bottom emparejado con otro quark. Así que **los doce se apartan**, y de paso corrige el 2,7 a 2,8. La cuerda M1 sigue abierta: quedan otras maneras de encender sus campos.
+
+### 3. Una fuerza oculta completamente vacía
+
+¿Y si la fuerza oculta no tuviera ninguna materia? No habría masas que contar, y el freno dependería solo de su tamaño.
+
+**Paso 1.** Las dimensiones pequeñas se doblan girándolas. Al girar, cada partícula recibe una fase, como la aguja de un reloj.
+
+**Paso 2.** Si la fase es cero, la partícula es una fuerza. Si coincide con la de uno de los tres planos, es materia. *Si no coincide con nada, desaparece.*
+
+**Paso 3.** ¿Cuántas fases quedan libres para hacer desaparecer materia?
+
+- Girando un tercio de vuelta hay 3 fases: una es la fuerza y las otras dos, los planos. 3 − 3 = **0** libres.
+- Girando un sexto hay 6 fases: una es la fuerza y cuatro, los planos. 6 − 5 = **1** libre, la media vuelta.
+
+Así que el tercio no puede limpiar nada, y el sexto sí. *El 3 trae las familias y el 2 limpia lo oculto*, pero solo cuando van juntos en el mismo giro.
+
+**Lo que sale.** 27 cuerdas con tres familias completas y una fuerza oculta vacía. En ellas no elegimos a qué energía están las supercompañeras, las parejas pesadas que tendría cada partícula: **sale sola**, 5 × 10¹⁰ GeV o más. Es altísima, millones de veces por encima del LHC, y ninguna de las 27 funciona del todo.
+
+Con una fuerza oculta más pequeña aparecen dos cuerdas:
+
+- **M72** tiene un solo quark top, como debe ser. Sus fuerzas fallan por 0,5, y admitimos 0,3. Le sobra una fuerza.
+- **M73** no tiene fuerzas de más, y las suyas se juntan. Pero tiene *dos* quarks top, y un informe posterior ha visto que pesan exactamente lo mismo. **La apartamos.**
+
+*Cada una falla donde la otra acierta.* M72 sigue abierta, con el equilibrio sin resolver.
+
+### 4. Nueve entre tres
+
+En la naturaleza hay tres familias de partículas. ¿Pueden salir de una división?
+
+**Paso 1.** En cierto momento, tres piezas viajan juntas en un bloque: **Q** (los quarks zurdos), **u** (el up diestro) y **e** (el positrón).
+
+**Paso 2.** Para llegar a nuestro mundo hay que separar la fuerza de color de la fuerza débil. Se hace con una *línea*: un camino cerrado que, al recorrerlo, gira las partículas un tercio.
+
+**Paso 3.** La línea trata distinto a Q, u y e, así que de cada bloque pasa una sola. Tres bloques dejan una Q, una u y una e: *una familia*.
+
+> 3 bloques → 1 familia
+> 6 bloques → 2 familias
+> 9 bloques → 3 familias
+
+**Nueve entre tres, tres.** La misma operación separa las fuerzas y reparte las familias. Hay una cuerda, la (13, 26, 31), que parte de nueve y lo hace.
+
+**Dónde falla.** Le salen dos quarks top con la misma masa. El motivo se ve en el giro: los tres planos giran 1, 1 y 4 sextos. *Los dos primeros son iguales, y lo que hace uno lo hace el otro.* Con planos que giraran 1, 2 y 3 sextos no pasaría. Es una idea, y no está calculada.
+
+De esa misma cuerda sale **M71**, que sí tiene un solo top, por otro camino. Le sobra una fuerza.
+
+### 5. El número diminuto que nadie nos da
+
+El freno necesita además una constante muy pequeña, de más o menos 0,0000000001. ¿De dónde sale?
+
+- **Prueba 1.** Con choques de tamaño normal. En 558 equilibrios: 532 dan cero y 26 dan algo enorme. *Nada en medio.*
+- **Prueba 2.** Con un choque muy largo. Muchos números menores que uno multiplicados dan algo diminuto. Pero ese choque empuja a los campos hasta apagarse, y *la constante se apaga con él*.
+- **Prueba 3.** Con varios choques largos que se frenen entre sí, como en un juego de la cuerda. Uno de 15 campos contra tres de 16 daría el tamaño justo. **Ninguna de nuestras cuerdas lo hace, de momento.**
+
+Hoy ese número lo ponemos nosotros. *Es una pregunta abierta.*
+
+### 6. Un mundo pegado a una membrana
+
+Probamos otra manera de construir: partículas pegadas a una membrana, en la punta de un cono girado un tercio. Tiene algo bonito: *hay tres familias porque hay tres planos*. Pero pide supercompañeras de 297 GeV, y el LHC las habría visto.
+
+Hay un punto más complicado, de orden 27 = 3 × 3 × 3. Ahí las fuerzas se juntan. A cambio, el top pesa de 207 a 261 GeV, y el de verdad 172,6. Y las compañeras del Higgs no pueden pesar: *todas tienen carga +1 y ninguna −1*, otra vez la cuenta 2. **Lo apartamos.**
+
+### 7. ¿Cuánto hay que creerse?
+
+- **Nueve entre tres, y qué giro limpia lo oculto:** razonado a mano y comprobado por código.
+- **Los doce puntos de M1 y las cuerdas nuevas:** por código. Los puntos se buscaron empezando al azar, así que puede haber más.
+- **El producto 6, el techo y las escalas de energía:** estimaciones.
+- **Lo que no encontramos** no es imposible; solo no ha aparecido donde hemos mirado.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** Partículas en un punto girado, con tres-branas: [hep-th/0005067](https://arxiv.org/abs/hep-th/0005067). Un modelo así dentro de un espacio cerrado: [1304.0022](https://arxiv.org/abs/1304.0022).
+
+## 31 de diciembre (vigésima tercera entrada): los choques salen de un triángulo, tres mundos que suspenden con sus números de verdad y las cuentas que se hacen antes de empezar
 
 **En una frase.** Hemos encontrado una regla corta que dice con qué fuerza chocan muchas partículas de nuestras cuerdas; al usarla, tres de nuestros mundos fallan, y ahora sabemos por qué. *Ningún número medido sale todavía.*
 

@@ -4,6 +4,93 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima cuarta entrada) · Elegir una cuerda contando, antes de buscar su equilibrio; M1 vuelve a estar abierta; y tres cuerdas nuevas, M71, M72 y M73
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Buscar el equilibrio de una cuerda cuesta horas, y casi todas fallaban después. *Hoy sabemos descartar o conservar una cuerda antes, contando sus cargas.* Con esas cuentas M1 vuelve a estar abierta, y han aparecido cuerdas donde la escala de las supercompañeras no se elige.
+
+> **Lo mejor de hoy.** Hay cuerdas con tres familias completas y, al lado, una fuerza oculta sin ninguna materia. En ellas la escala de las supercompañeras *sale de la cuerda*.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido.**
+
+### Lo nuevo
+
+**1. Tres cuentas para elegir una cuerda** (R17777 a R17779 y R17860 a R17866).
+
+El freno es una fuerza oculta que se hace fuerte y sujeta el dilatón, el campo que fija la intensidad de todas las fuerzas.
+
+1. **Copias × tamaño ≈ 6.** Con el freno corregido, la cuenta aguanta (*estimación*). Cada unidad más de ese producto sube 1/α en unos cuatro:
+
+| Copias × tamaño | 1/α que pide un gravitino de 10⁸ GeV |
+|---:|---:|
+| 4 | 15,5 |
+| 5 | 19,6 |
+| 6 | 23,4 |
+
+   Nuestras fuerzas piden de 21 a 27.
+2. **La materia oculta, solo en parejas.** Si una partícula oculta no tiene pareja de carga contraria, no puede pesar, y el freno no vale (*por código en las doce cuerdas de SU(6) de la entrada anterior: caen las doce*).
+3. **Un techo.** Cada valor que hace falta para dar masa a lo oculto debilita el freno. El número mínimo se cuenta con las cargas, y da lo más que puede valer 1/α:
+
+| Cuerda | Techo de 1/α | ¿Cabe? |
+|---|---:|---|
+| M2, M61, M62 | de 13 a 15 | no |
+| M56 | de 20,6 a 21,9 | justo por debajo |
+| M1, con su SU(3) entera | de 20,9 a 23,1 | sí |
+
+**2. M1, otra vez abierta** (R17867 a R17869 y R17940 a R17945). Guardando entera su SU(3) oculta hay **doce puntos** nuevos en equilibrio, exacto hasta cuatro campos por producto. Solo quedan nuestras fuerzas y la oculta, y todas las parejas de más pueden pesar. *Qué falla:* en el mejor punto los cuatro números que deberían coincidir no lo hacen.
+
+| Hipercarga | Débil | Color | Freno |
+|---:|---:|---:|---:|
+| 18,4 | 19,1 | 17,3 | 16,4 |
+
+De 16,4 a 19,1 hay **2,7**. Es con todos los coeficientes sin calcular puestos a uno. Si cada masa puede moverse un factor 1,5, queda en 1,2; con un factor 3 se cierra, pero eso ya sería ajustar. El Higgs ligero se pone a mano.
+
+*Después de este informe* ha terminado otro, `build-m1world`, que aún no está integrado. Corrige el 2,7 a 2,8 y **aparta los doce puntos**: donde el top pesa, el quark bottom queda en otra pareja, y en la naturaleza van juntos. La cuerda M1 sigue **abierta**, porque quedan paridades sin ese fallo a la vista.
+
+**3. Una fuerza oculta sin materia** (R17980 a R17996). El 3 da las familias; *el 2 limpia la fuerza oculta, pero solo dentro de un giro que lleva también el 3* (*a mano*).
+
+- Con dos giros de un tercio, o sale una fuerza limpia o salen tres familias, nunca las dos cosas (*lista completa en su clase*).
+- Con el giro de un sexto hay **27 cuerdas** con tres familias y SO(10) limpia. Su escala mínima es 5 × 10¹⁰ GeV en unas y 10¹³ en otras (*estimación, con un factor 5 de error*). Es alta, y a cada una le falla además algo: la primera no tiene top a primer orden.
+- En redes vecinas hay once más, con fuerzas más pequeñas. Dos tienen nombre:
+
+| | M72 | M73 |
+|---|---|---|
+| Fuerza oculta | SO(8), sin materia | SO(8), sin materia |
+| Quarks top a primer orden | uno | dos |
+| Nuestras fuerzas y el freno | fallan por 0,5 (se admite 0,3) | se juntan desde 2 × 10⁷ GeV |
+| Lo que le sobra | una fuerza, B − L | el segundo top |
+| Estado | abierta | **apartada** |
+
+   *M73 cae por un informe posterior, `build-m73`, aún sin integrar:* sus dos tops pesan exactamente lo mismo, con cualquier mezcla del Higgs.
+
+**4. De nueve familias a tres con una sola operación** (R17895 a R17899 y R17930 a R17938).
+
+1. Un bloque de diez partículas contiene Q, u y e.
+2. Una línea de orden tres que separa el color de la fuerza débil deja pasar solo una de las tres.
+3. Así que se queda con un tercio: 9 ÷ 3 = 3. *Hay que partir de nueve* (*a mano, comprobado en 288 lugares*).
+
+La cuerda (6, 14, 119), que era nuestra propuesta, parte de tres y queda **cerrada**. La (13, 26, 31) parte de nueve y funciona. *Qué falla:* los 20 lugares que pasan todas las pruebas tienen dos tops iguales, porque en este giro dos de los tres planos giran igual. De la misma cuerda sale **M71**, con un solo top, aunque en ella separa las fuerzas el giro y no la línea. Le sobra una fuerza parecida a B − L.
+
+*M71 y M72 están abiertas y no son candidatas:* en ninguna se han resuelto las ecuaciones de equilibrio, y las masas que acercan sus fuerzas se eligen.
+
+**5. La constante pequeña sigue sin fuente** (R17884 a R17888, R17956 a R17969 y R18000 a R18002). El freno necesita un número muy pequeño, cerca de una diezmilmillonésima.
+
+- Con choques de tamaño uno, en equilibrio, sale cero o enorme: en 558 equilibrios de M65, 532 veces cero y 26 veces grande (*por código*).
+- Un choque largo él solo da cero. Hacen falta dos o más de distinta longitud que se frenen. Por ejemplo, uno de 15 campos contra tres de 16 (*estimación*).
+- En M1 no lo hemos encontrado: la regla que anula la constante dura hasta 33 campos en un caso, pero al romperse sale grande.
+
+*Hoy es un número que elegimos.* No le dedicamos más pasadas por ahora.
+
+**6. Mundos en membranas: apartados** (R17904 a R17929 y R17950 a R17955). Pusimos nuestra materia en tres-branas sobre un punto girado un tercio. Hay tres familias porque hay tres planos. *Pero* las supercompañeras saldrían a 297 GeV, y el LHC ya lo excluye. Con el punto de orden 27 las fuerzas se juntan, a cambio de otros fallos: el top pesa de 207 a 261 GeV, y se miden 172,6; y ninguna compañera del Higgs puede pesar.
+
+### Correcciones del día
+
+- **La constante:** un área libre no puede darla, al revés de lo que proponíamos. Y sí puede aparecer una potencia alta de un número menor que uno; un informe de hoy decía que no (R17889 pasa a R17961).
+- **Las ventanas del freno:** para SU(3) con dos copias, 1/α va de 23,2 a 27,7, no de 22 a 26,5.
+- **M1:** su octeto no tiene que pesar 2 × 10¹⁰ GeV. Cuenta la media entre él y la pareja Q, unos 5 × 10¹³.
+- **La búsqueda de cuerdas con una copia** miró la fuerza oculta solo en un bloque. En otro hay cuerdas con SO(8).
+
+**Qué viene.** Integrar los tres informes que han llegado después: `build-m1world` y `build-m73`, ya citados, y `build-pureworld`, qué mundo daría una fuerza oculta sin materia. Y una prueba corta para cualquier cuerda, antes de resolverla: *¿es el bottom la pareja del top?*
+
 ## 31 de diciembre de 2026 (vigésima tercera entrada) · Una regla corta para los choques de las cuerdas; con los números verdaderos caen tres; y tres cuentas que se hacen antes de buscar un equilibrio
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hasta ahora calculábamos los choques de una cuerda uno a uno. *Hoy tenemos una regla que los da de golpe*, cuando chocan tres partículas giradas. Con esos números hemos vuelto a mirar tres cuerdas, y las tres fallan.

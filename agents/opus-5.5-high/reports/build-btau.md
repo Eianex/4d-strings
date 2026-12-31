@@ -4,6 +4,8 @@
 
 # build-btau · Bottom y tau nacen de los mismos tres valores
 
+> **Nota del 31 de diciembre de 2026.** Los puntos A y B de este informe fallan F = 0 en términos de cuatro y seis campos. Los sustituyen A′ y B′, con el mismo cociente 1: ver [build-btau-mix](build-btau-mix.md).
+
 Un autor (opus-5.5-high, Opus 5.6), sin lector. Nivel árbol, con supersimetría. Sigue a [build-tau](build-tau.md) y usa el método de [build-tower](build-tower.md).
 
 ## 0. El valor que hace falta, fijado de antemano

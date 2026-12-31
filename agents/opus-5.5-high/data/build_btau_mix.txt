@@ -1,0 +1,181 @@
+== check_curv
+l 0.3333 w 0.3333 gauge -0.333333 graviton 1.0 r from the amplitude -0.43194563 formula -0.43194562200144304
+l -0.6667 w 0.3333 gauge 0.666667 graviton 1.0 r from the amplitude 2.8638912 formula 2.863891244002885
+l -0.3333 w 0.6667 gauge 0.333333 graviton 1.0 r from the amplitude 1.4319456 formula 1.4319456220014428
+l 0.0 w 0.0 gauge 8.16e-18 graviton 1.0 r from the amplitude -3.3825e-9 formula 0.0
+l 0.0 w 1.0 gauge 8.8e-18 graviton 1.0 r from the amplitude 1.0 formula 1.0
+== flat two.pkl.list ../data/build_btau_mix_points.json
+point A ; terms with at most one field off, by number of fields: {} ; with that field also on {} ; fields pushed 0 ; seconds 0
+point B ; terms with at most one field off, by number of fields: {} ; with that field also on {} ; fields pushed 0 ; seconds 0
+== band two.pkl.list ../data/build_btau_mix_points.json
+point A fields on 27 rank 18 -> free sizes 9 ; weight c of the shared three [ 0. -0.  0.] ; of the others from -3.0 to 3.296
+   every value above 0.01 : least sum of |S|^2 0.082 ; the three [0.156 0.035 0.044] ; five largest [0.156 0.115 0.113 0.09  0.087] ; Z of Q, d, L, e at first order [1.005 1.003 1.002 1.003] ; factor 0.999
+      sum up to 1.02 times the least: factor 1 + c.S^2/2 from 0.998 to 0.999
+      sum up to 1.20 times the least: factor 1 + c.S^2/2 from 0.998 to 0.999
+      sum up to 1.50 times the least: factor 1 + c.S^2/2 from 0.992 to 1.000
+   every value above 0.02 : least sum of |S|^2 0.125 ; the three [0.18  0.02  0.064] ; five largest [0.18  0.137 0.137 0.09  0.08 ] ; Z of Q, d, L, e at first order [1.027 1.021 1.013 1.022] ; factor 0.993
+      sum up to 1.02 times the least: factor 1 + c.S^2/2 from 0.993 to 0.996
+      sum up to 1.20 times the least: factor 1 + c.S^2/2 from 0.993 to 0.996
+      sum up to 1.50 times the least: factor 1 + c.S^2/2 from 0.987 to 0.997
+   every value above 0.03 : least sum of |S|^2 0.28 ; the three [0.239 0.031 0.031] ; five largest [0.239 0.201 0.182 0.159 0.15 ] ; Z of Q, d, L, e at first order [1.092 1.075 1.066 1.077] ; factor 0.989
+      sum up to 1.02 times the least: factor 1 + c.S^2/2 from 0.984 to 0.988
+      sum up to 1.20 times the least: factor 1 + c.S^2/2 from 0.979 to 0.988
+      sum up to 1.50 times the least: factor 1 + c.S^2/2 from 0.979 to 0.988
+point B fields on 26 rank 18 -> free sizes 8 ; weight c of the shared three [ 0. -0.  0.] ; of the others from -3.0 to 3.296
+   every value above 0.01 : least sum of |S|^2 0.075 ; the three [0.156 0.031 0.049] ; five largest [0.156 0.132 0.12  0.065 0.063] ; Z of Q, d, L, e at first order [1.003 1.003 0.996 0.999] ; factor 0.995
+      sum up to 1.02 times the least: factor 1 + c.S^2/2 from 0.994 to 0.995
+      sum up to 1.20 times the least: factor 1 + c.S^2/2 from 0.988 to 0.996
+      sum up to 1.50 times the least: factor 1 + c.S^2/2 from 0.981 to 0.996
+   every value above 0.02 : least sum of |S|^2 0.094 ; the three [0.167 0.021 0.067] ; five largest [0.167 0.13  0.11  0.088 0.084] ; Z of Q, d, L, e at first order [1.012 1.012 0.999 1.006] ; factor 0.991
+      sum up to 1.02 times the least: factor 1 + c.S^2/2 from 0.990 to 0.991
+      sum up to 1.20 times the least: factor 1 + c.S^2/2 from 0.983 to 0.992
+      sum up to 1.50 times the least: factor 1 + c.S^2/2 from 0.983 to 0.992
+   every value above 0.03 : no solution with the right bottom size
+== pairs two.pkl.list ../data/build_btau_mix_points.json 6
+point A
+  Q: 5 fields, 2 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 3.0e-02 ; massless pairs 0
+     light part of the good one (54): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): []; seconds 4
+  u: 5 fields, 2 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 1.0e-02 ; massless pairs 0
+     light part of the good one (61): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): []; seconds 4
+  d: 18 fields, 15 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 1.2e-01 1.1e-01 1.1e-01 1.1e-01 3.2e-02 2.4e-02 1.0e-02 1.0e-02 1.0e-02 2.2e-03 1.3e-03 7.5e-04 1.0e-18 0.0e+00 ; massless pairs 2
+     mirror 0 U(plane 2)/1 marries [(410, 'wtt/1+2', 1, '3.0e-02', 1), (31, 'U(plane 0)/1', 1, '2.5e-02', 1), (300, 'w/1+2', 2, '1.4e-03', 1), (58, 'U(plane 0)/1', 4, '2.6e-04', 1)]
+     light part of the good one (58): 0.9999 (from 0.9999 to 0.9999); its own mass terms (order, size, mirror): [(4, 0.00026, 0)]; seconds 4
+  L: 19 fields, 16 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 4.4e-02 3.5e-02 2.5e-02 2.4e-02 2.4e-02 1.4e-03 7.6e-04 2.7e-04 1.8e-04 3.4e-20 1.6e-20 7.3e-37 5.0e-40 0.0e+00 0.0e+00 0.0e+00 ; massless pairs 7
+     light part of the good one (377): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): []; seconds 4
+  e: 13 fields, 10 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 4.7e-02 3.5e-02 2.5e-02 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 0.0e+00 ; massless pairs 7
+     mirror 338 wt/1+2 marries [(331, 'wt/1+2', 1, '2.5e-02', 1), (380, 'wt/1+2', 4, '2.6e-04', 1)]
+     light part of the good one (380): 0.9999 (from 0.9999 to 0.9999); its own mass terms (order, size, mirror): [(4, 0.00026, 338)]; seconds 4
+point B
+  Q: 5 fields, 2 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 1.0e-02 ; massless pairs 0
+     light part of the good one (54): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): []; seconds 3
+  u: 5 fields, 2 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 1.4e-02 ; massless pairs 0
+     light part of the good one (61): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): []; seconds 3
+  d: 18 fields, 15 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.6e-01 1.3e-01 1.3e-01 1.2e-01 5.7e-02 5.6e-02 1.7e-02 1.5e-02 1.4e-02 1.4e-02 1.9e-03 5.1e-04 1.1e-04 1.9e-19 0.0e+00 ; massless pairs 2
+     mirror 0 U(plane 2)/1 marries [(58, 'U(plane 0)/1', 1, '1.7e-02', 1), (410, 'wtt/1+2', 1, '1.0e-02', 1), (31, 'U(plane 0)/1', 4, '1.1e-04', 1)]
+     light part of the good one (31): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): [(4, 0.00011, 0)]; seconds 3
+  L: 19 fields, 16 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 1.2e-01 4.9e-02 2.0e-02 1.7e-02 1.4e-02 1.0e-02 1.0e-02 1.0e-02 6.9e-04 2.2e-04 1.4e-18 4.0e-19 1.4e-34 1.9e-70 1.1e-87 0.0e+00 ; massless pairs 6
+     mirror 419 wtt/1+2 marries [(316, 'w/1+2', 1, '4.9e-02', 1), (377, 'wt/1+2', 4, '2.2e-06', 1)]
+     light part of the good one (377): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): [(4, 0.0, 419)]; seconds 3
+  e: 13 fields, 10 mirrors; pair masses in g_st M_P (middle of 40 choices of phases): 6.3e-02 3.7e-02 1.7e-02 2.5e-18 3.2e-21 1.2e-39 0.0e+00 0.0e+00 0.0e+00 0.0e+00 ; massless pairs 7
+     mirror 338 wt/1+2 marries [(380, 'wt/1+2', 1, '1.7e-02', 1), (331, 'wt/1+2', 4, '1.1e-04', 1)]
+     mirror 414 wtt/1+2 marries [(368, 'wt/1+2', 1, '6.3e-02', 1), (331, 'wt/1+2', 4, '4.8e-05', 1)]
+     light part of the good one (331): 1.0000 (from 1.0000 to 1.0000); its own mass terms (order, size, mirror): [(4, 5e-05, 414), (4, 0.00011, 338)]; seconds 3
+== mixers two.pkl.list ../data/build_btau_mix_points.json
+point A
+   80 U(plane 1)/1 acts on de ; terms that break F = 0 with it on {}
+      d: mirror 0, already married to [(31, 'value', 17, 'twin of the good one by a gauge root', 'values are twins'), (410, 'value', 395, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82', 0.7: '0.77', 0.85: '0.74', 1.0: '0.71', 3.0: '0.50', 10.0: '0.30'}
+      e: mirror 338, already married to [(331, 'value', 17, 'twin of the good one by a gauge root', 'values are twins')]
+   325 w/1+2 acts on d ; terms that break F = 0 with it on {6: 1}
+      d: mirror 299, already married to [(408, 'value', 199, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82'}
+   327 w/1+2 acts on d ; terms that break F = 0 with it on {6: 1}
+      d: mirror 301, already married to [(410, 'value', 200, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82', 0.7: '0.77', 0.85: '0.74', 1.0: '0.71', 3.0: '0.50', 10.0: '0.30'}
+   328 w/1+2 acts on d ; terms that break F = 0 with it on {}
+      d: mirror 302, already married to [(411, 'value', 200, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82'}
+   329 w/1+2 acts on d ; terms that break F = 0 with it on {6: 1}
+      d: mirror 303, already married to [(407, 'value', 199, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82', 0.7: '0.77', 0.85: '0.74'}
+   365 wt/1+2 acts on L ; terms that break F = 0 with it on {}
+      L: mirror 11, already married to []
+   383 wt/1+2 acts on e ; terms that break F = 0 with it on {3: 1, 6: 1}
+      e: mirror 169, already married to []
+point B
+   17 U(plane 1)/1 acts on de ; terms that break F = 0 with it on {}
+      d: mirror 0, already married to [(58, 'value', 80, 'twin of the good one by a gauge root', 'values are twins'), (410, 'value', 395, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87', 0.5: '0.82', 0.7: '0.77', 0.85: '0.74'}
+      e: mirror 338, already married to [(380, 'value', 80, 'twin of the good one by a gauge root', 'values are twins')]
+   279 w/1+2 acts on d ; terms that break F = 0 with it on {}
+      d: mirror 299, already married to [(408, 'value', 199, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95'}
+   281 w/1+2 acts on d ; terms that break F = 0 with it on {}
+      d: mirror 301, already married to [(410, 'value', 200, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95', 0.33: '0.87'}
+   282 w/1+2 acts on d ; terms that break F = 0 with it on {}
+      d: mirror 302, already married to [(411, 'value', 200, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95'}
+   283 w/1+2 acts on d ; terms that break F = 0 with it on {}
+      d: mirror 303, already married to [(407, 'value', 199, '', '')]
+         light part of d = 1 / sqrt(1 + new^2/old^2); allowed by D = 0 with the right bottom size, |new|^2/|old|^2: {0.1: '0.95'}
+   334 wt/1+2 acts on e ; terms that break F = 0 with it on {3: 2}
+      e: mirror 169, already married to []
+   365 wt/1+2 acts on L ; terms that break F = 0 with it on {6: 2}
+      L: mirror 11, already married to []
+== run ../data/build_btau_mix_masses.json
+m_S 1e+06 tan b 1.41, no extra pairs                                     reaches 5.2e+17 GeV | 1/alpha 1,2,3: [24.4 29.3 31.7] | y_t 0.721 (sqrt2 g 0.908) y_b 0.00962 y_tau 0.01310 | needed y_b/y_tau 0.734
+     one pair at 1e14 GeV changes the needed ratio by {'Q': -0.0052, 'u': -0.0014, 'd': -0.0023, 'L': 0.0004, 'e': 0.0009}
+     right-handed neutrino of the tau, coupling 1.00 g, at 3e+14 GeV (0.05 eV): needed ratio 0.716, change -0.025
+     right-handed neutrino of the tau, coupling 1.41 g, at 6e+14 GeV (0.05 eV): needed ratio 0.698, change -0.049
+m_S 1e+06 point A, estimated masses, 42 pairs below the string           reaches 3.7e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.   9.6 19.7] | y_t 0.619 (sqrt2 g 1.395) y_b 0.00962 y_tau 0.01287 | needed y_b/y_tau 0.748
+     one loop, all masses times 0.1: hypercharge blows up at 2.0e+14 GeV (string 5.2e+17)
+     one loop, all masses times 1: hypercharge blows up at 6.4e+14 GeV (string 5.2e+17)
+     one loop, all masses times 10: hypercharge blows up at 1.8e+15 GeV (string 5.2e+17)
+     one loop, all masses times 100: hypercharge blows up at 5.3e+15 GeV (string 5.2e+17)
+m_S 1e+06 point A, only the coloured ones                                reaches 5.2e+17 GeV | 1/alpha 1,2,3: [17.4 28.4 14.8] | y_t 0.608 (sqrt2 g 1.136) y_b 0.00846 y_tau 0.01297 | needed y_b/y_tau 0.652
+m_S 1e+06 point A, only L and e                                          reaches 9.5e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.   7.8 28.6] | y_t 0.653 (sqrt2 g 1.433) y_b 0.00989 y_tau 0.01253 | needed y_b/y_tau 0.790
+m_S 1e+06 point A, none lighter than 1e+09                               reaches 2.0e+15 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  11.2 22. ] | y_t 0.661 (sqrt2 g 1.301) y_b 0.00982 y_tau 0.01303 | needed y_b/y_tau 0.754
+m_S 1e+06 point A, none lighter than 1e+12                               reaches 3.4e+16 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.4 24.5] | y_t 0.688 (sqrt2 g 1.205) y_b 0.00967 y_tau 0.01294 | needed y_b/y_tau 0.747
+m_S 1e+06 point A, none lighter than 1e+14                               reaches 2.7e+17 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  14.3 24. ] | y_t 0.703 (sqrt2 g 1.183) y_b 0.00949 y_tau 0.01299 | needed y_b/y_tau 0.731
+m_S 1e+06 point A, none lighter than 1e+15                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 3.2 15.8 23.9] | y_t 0.703 (sqrt2 g 1.149) y_b 0.00941 y_tau 0.01277 | needed y_b/y_tau 0.737
+m_S 1e+06 point A, none lighter than 1e+16                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 9.9 20.  25.3] | y_t 0.714 (sqrt2 g 1.060) y_b 0.00954 y_tau 0.01299 | needed y_b/y_tau 0.734
+m_S 1e+06 point B, estimated masses, 42 pairs below the string           reaches 7.5e+12 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.   9.6 17.6] | y_t 0.635 (sqrt2 g 1.422) y_b 0.01049 y_tau 0.01351 | needed y_b/y_tau 0.777
+     one loop, all masses times 0.1: hypercharge blows up at 9.5e+12 GeV (string 5.2e+17)
+     one loop, all masses times 1: hypercharge blows up at 1.3e+13 GeV (string 5.2e+17)
+     one loop, all masses times 10: hypercharge blows up at 1.6e+13 GeV (string 5.2e+17)
+     one loop, all masses times 100: hypercharge blows up at 2.1e+13 GeV (string 5.2e+17)
+m_S 1e+06 point B, only the coloured ones                                reaches 5.2e+17 GeV | 1/alpha 1,2,3: [15.8 27.8 10.2] | y_t 0.553 (sqrt2 g 1.297) y_b 0.00786 y_tau 0.01292 | needed y_b/y_tau 0.608
+m_S 1e+06 point B, only L and e                                          reaches 2.0e+13 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.   7.7 26.8] | y_t 0.663 (sqrt2 g 1.448) y_b 0.01070 y_tau 0.01306 | needed y_b/y_tau 0.820
+m_S 1e+06 point B, none lighter than 1e+09                               reaches 4.3e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  11.4 20.4] | y_t 0.667 (sqrt2 g 1.312) y_b 0.01015 y_tau 0.01328 | needed y_b/y_tau 0.764
+m_S 1e+06 point B, none lighter than 1e+12                               reaches 2.6e+16 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.4 22.7] | y_t 0.682 (sqrt2 g 1.221) y_b 0.00965 y_tau 0.01291 | needed y_b/y_tau 0.747
+m_S 1e+06 point B, none lighter than 1e+14                               reaches 2.8e+17 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.4 22.3] | y_t 0.700 (sqrt2 g 1.225) y_b 0.00945 y_tau 0.01299 | needed y_b/y_tau 0.728
+m_S 1e+06 point B, none lighter than 1e+15                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 3.6 15.2 22.5] | y_t 0.701 (sqrt2 g 1.177) y_b 0.00939 y_tau 0.01278 | needed y_b/y_tau 0.735
+m_S 1e+06 point B, none lighter than 1e+16                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 9.8 19.  24.6] | y_t 0.713 (sqrt2 g 1.083) y_b 0.00953 y_tau 0.01298 | needed y_b/y_tau 0.734
+m_S 1e+08 tan b 1.11, no extra pairs                                     reaches 5.2e+17 GeV | 1/alpha 1,2,3: [26.3 32.5 34.7] | y_t 0.795 (sqrt2 g 0.865) y_b 0.00854 y_tau 0.01202 | needed y_b/y_tau 0.711
+     one pair at 1e14 GeV changes the needed ratio by {'Q': -0.0043, 'u': -0.0011, 'd': -0.0019, 'L': 0.0004, 'e': 0.0008}
+     right-handed neutrino of the tau, coupling 1.00 g, at 3e+14 GeV (0.05 eV): needed ratio 0.693, change -0.025
+     right-handed neutrino of the tau, coupling 1.41 g, at 6e+14 GeV (0.05 eV): needed ratio 0.675, change -0.050
+m_S 1e+08 point A, estimated masses, 42 pairs below the string           reaches 1.9e+15 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  12.8 24.4] | y_t 0.702 (sqrt2 g 1.224) y_b 0.00859 y_tau 0.01186 | needed y_b/y_tau 0.725
+     one loop, all masses times 0.1: hypercharge blows up at 9.7e+14 GeV (string 5.2e+17)
+     one loop, all masses times 1: hypercharge blows up at 3.0e+15 GeV (string 5.2e+17)
+     one loop, all masses times 10: hypercharge blows up at 9.2e+15 GeV (string 5.2e+17)
+     one loop, all masses times 100: hypercharge blows up at 2.7e+16 GeV (string 5.2e+17)
+m_S 1e+08 point A, only the coloured ones                                reaches 5.2e+17 GeV | 1/alpha 1,2,3: [19.9 31.6 19.6] | y_t 0.727 (sqrt2 g 1.019) y_b 0.00798 y_tau 0.01193 | needed y_b/y_tau 0.669
+m_S 1e+08 point A, only L and e                                          reaches 4.2e+15 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  11.2 32.4] | y_t 0.723 (sqrt2 g 1.231) y_b 0.00867 y_tau 0.01161 | needed y_b/y_tau 0.747
+m_S 1e+08 point A, none lighter than 1e+09                               reaches 3.3e+15 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.4 25.1] | y_t 0.715 (sqrt2 g 1.198) y_b 0.00861 y_tau 0.01188 | needed y_b/y_tau 0.725
+m_S 1e+08 point A, none lighter than 1e+12                               reaches 5.3e+16 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  15.7 27.1] | y_t 0.751 (sqrt2 g 1.123) y_b 0.00850 y_tau 0.01183 | needed y_b/y_tau 0.719
+m_S 1e+08 point A, none lighter than 1e+14                               reaches 3.8e+17 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  16.4 26.5] | y_t 0.774 (sqrt2 g 1.113) y_b 0.00838 y_tau 0.01187 | needed y_b/y_tau 0.706
+m_S 1e+08 point A, none lighter than 1e+15                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 5.2 19.1 27. ] | y_t 0.778 (sqrt2 g 1.061) y_b 0.00839 y_tau 0.01175 | needed y_b/y_tau 0.714
+m_S 1e+08 point A, none lighter than 1e+16                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [11.8 23.2 28.4] | y_t 0.789 (sqrt2 g 0.991) y_b 0.00848 y_tau 0.01193 | needed y_b/y_tau 0.711
+m_S 1e+08 point B, estimated masses, 42 pairs below the string           reaches 1.9e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.1 22.5] | y_t 0.703 (sqrt2 g 1.233) y_b 0.00896 y_tau 0.01216 | needed y_b/y_tau 0.737
+     one loop, all masses times 0.1: hypercharge blows up at 2.3e+14 GeV (string 5.2e+17)
+     one loop, all masses times 1: hypercharge blows up at 3.1e+14 GeV (string 5.2e+17)
+     one loop, all masses times 10: hypercharge blows up at 4.1e+14 GeV (string 5.2e+17)
+     one loop, all masses times 100: hypercharge blows up at 5.4e+14 GeV (string 5.2e+17)
+m_S 1e+08 point B, only the coloured ones                                reaches 5.2e+17 GeV | 1/alpha 1,2,3: [18.7 31.1 15.9] | y_t 0.701 (sqrt2 g 1.093) y_b 0.00775 y_tau 0.01191 | needed y_b/y_tau 0.651
+m_S 1e+08 point B, only L and e                                          reaches 5.0e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  11.3 31.4] | y_t 0.720 (sqrt2 g 1.231) y_b 0.00900 y_tau 0.01182 | needed y_b/y_tau 0.761
+m_S 1e+08 point B, none lighter than 1e+09                               reaches 7.2e+14 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  13.6 23.4] | y_t 0.714 (sqrt2 g 1.208) y_b 0.00885 y_tau 0.01207 | needed y_b/y_tau 0.733
+m_S 1e+08 point B, none lighter than 1e+12                               reaches 4.2e+16 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  15.5 25.5] | y_t 0.743 (sqrt2 g 1.142) y_b 0.00847 y_tau 0.01177 | needed y_b/y_tau 0.720
+m_S 1e+08 point B, none lighter than 1e+14                               reaches 3.9e+17 GeV BLOWS UP | 1/alpha 1,2,3: [ 1.  15.5 24.7] | y_t 0.771 (sqrt2 g 1.149) y_b 0.00835 y_tau 0.01187 | needed y_b/y_tau 0.703
+m_S 1e+08 point B, none lighter than 1e+15                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [ 5.5 18.4 25.7] | y_t 0.777 (sqrt2 g 1.083) y_b 0.00838 y_tau 0.01176 | needed y_b/y_tau 0.712
+m_S 1e+08 point B, none lighter than 1e+16                               reaches 5.2e+17 GeV | 1/alpha 1,2,3: [11.7 22.2 27.7] | y_t 0.788 (sqrt2 g 1.010) y_b 0.00847 y_tau 0.01192 | needed y_b/y_tau 0.711
+== heavy two.pkl.list build_btau_mix_points.json
+point A ; 3.16 times the values: [0.03 0.03 0.03 0.03 0.03 0.03 0.03 0.03 0.04 0.08 0.08 0.08 0.08 0.08
+ 0.1  0.1  0.1  0.1  0.11 0.14 0.15 0.16 0.28 0.29 0.36 0.36 0.49]
+  Q: 5 fields, 2 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,175) 4e-02(1,358)
+  u: 5 fields, 2 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,174) 1e-02(1,364)
+  d: 18 fields, 15 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,363) 2e-01(1,303) 2e-01(1,299) 2e-01(1,302) 2e-01(1,301) 4e-02(1,1) 3e-02(1,0) 1e-02(1,379) 1e-02(1,330) 1e-02(1,213) 2e-03(4,2) 1e-03(4,180) 2e-09(12,237) 6e-14(17,192) 1e-14(18,409)
+  L: 19 fields, 16 mirrors; masses in g_st M_P (order, mirror): 6e-02(1,419) 3e-02(1,10) 3e-02(1,422) 3e-02(1,420) 3e-02(1,314) 3e-04(4,9) 1e-04(5,312) 7e-06(7,243) 1e-08(11,183) 1e-08(11,11) 2e-09(12,219) 8e-11(14,315) 2e-14(19,337) 5e-16(18,418) 2e-21(26,196) 1e-30(38,313)
+  e: 13 fields, 10 mirrors; masses in g_st M_P (order, mirror): 7e-02(1,304) 5e-02(1,305) 3e-04(4,338) 1e-05(7,413) 1e-06(8,169) 2e-08(11,412) 2e-09(11,415) 2e-09(11,414) 3e-17(20,306) 7e-31(37,308)
+  weights of L [ 0  0 -1 -3] and Hu [ 0  0 -1  3]
+  right-handed neutrinos of the good L at first order: [(365, 'wt/1+2', '', 'own mass term, values:', 'more than 6', 'with another neutral:', 'none up to 4')]
+point B ; 3.16 times the values: [0.03 0.03 0.03 0.03 0.03 0.03 0.03 0.03 0.03 0.04 0.04 0.04 0.04 0.05
+ 0.06 0.08 0.09 0.09 0.1  0.15 0.18 0.2  0.2  0.38 0.42 0.49]
+  Q: 5 fields, 2 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,175) 1e-02(1,358)
+  u: 5 fields, 2 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,174) 2e-02(1,364)
+  d: 18 fields, 15 mirrors; masses in g_st M_P (order, mirror): 2e-01(1,363) 2e-01(1,303) 2e-01(1,299) 8e-02(1,302) 8e-02(1,301) 2e-02(1,0) 2e-02(1,379) 2e-02(1,330) 2e-02(1,213) 2e-03(4,180) 5e-04(4,2) 3e-08(8,192) 1e-14(13,1) 9e-30(28,409) 4e-31(32,237)
+  L: 19 fields, 16 mirrors; masses in g_st M_P (order, mirror): 2e-02(1,10) 2e-02(1,422) 1e-02(1,420) 1e-02(1,418) 1e-02(1,314) 1e-02(1,312) 2e-06(4,419) 4e-08(7,219) 2e-14(14,243) 1e-18(19,196) 2e-22(23,183) 7e-37(40,337) 2e-37(38,9) 0e+00(0,315) 0e+00(0,313) 0e+00(0,11)
+  e: 13 fields, 10 mirrors; masses in g_st M_P (order, mirror): 9e-02(1,414) 3e-02(1,305) 2e-02(1,338) 2e-07(7,413) 2e-32(34,415) 2e-32(34,308) 2e-50(52,169) 0e+00(0,412) 0e+00(0,306) 0e+00(0,304)
+  weights of L [ 0  0 -1 -3] and Hu [ 0  0 -1  3]
+  right-handed neutrinos of the good L at first order: [(365, 'wt/1+2', '', 'own mass term, values:', 'more than 6', 'with another neutral:', (4, 204))]

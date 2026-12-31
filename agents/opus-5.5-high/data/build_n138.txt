@@ -1,0 +1,164 @@
+$ build_n138.py sum 20
+## first block depth 20 : spectra 459 ; tachyons 0 in all
+   clean, other number breaks 54
+   clean, other number no breaker 180
+   net Q 3, not clean breaks 2
+   net Q 3, not clean no breaker 6
+   other breaks 136
+   other no breaker 30
+   three clean no breaker 51
+   breakable with net Q 3: [("{'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27}", 2)]
+
+$ build_n138.py sum 16
+## first block depth 16 : spectra 66 ; tachyons 0 in all
+   clean, other number breaks 9
+   clean, other number no breaker 39
+   other breaks 18
+   breakable with net Q 3: []
+
+$ build_n138.py sum 28
+## first block depth 28 : spectra 9777 ; tachyons 0 in all
+   clean, other number breaks 726
+   clean, other number no breaker 1921
+   net Q 3, not clean breaks 677
+   net Q 3, not clean no breaker 847
+   other breaks 1670
+   other no breaker 1596
+   three clean breaks 531
+   three clean no breaker 1809
+   breakable with net Q 3: [("{'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}", 531), ("{'L': 6, 'd': 3, 'u': 3, 'Q': 3, 'e': 3, (0, 0, 0, -2): 6, (0, 0, 0, 4): 3, (0, 0, 1, 1): 9}", 82), ("{'L': 6, 'd': 3, 'u': 3, 'Q': 3, 'e': 3, (0, 0, 1, 1): 9, (0, 0, 0, -2): 6, (0, 0, 0, 4): 3}", 55), ("{'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3, (0, 0, 1, -1): 1, (0, 0, 0, 2): 2, (0, 0, 1, -5): 1, (0, 1, 0, 0): 2, (1, 0, 1, -1): 1, (1, 0, 1, 3): 1, (0, 1, 0, -2): 2, (0, 0, 0, 4): 2}", 33), ("{'d': 3, 'u': 3, 'Q': 3, 'e': 3, (0, 0, 0, 2): 6, (0, 0, 0, -4): 3, (0, 0, 1, -1): 9}", 33), ("{'d': 3, 'u': 3, 'Q': 3, 'e': 3, (0, 0, 1, -1): 9, (0, 0, 0, 2): 6, (0, 0, 0, -4): 3}", 27)]
+
+$ build_n138.py group 28
+clean and breakable 531 ; distinct contents 11
+(606, 0) x 9 SU(2) x SU(4) | SU(4) x SU(4) | SU(3) u1 10 | breakers 2 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(609, 0) x 27 SU(2) x SU(4) | SU(4) x SU(4) | SU(3) u1 10 | breakers 2 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(759, 0) x 9 SU(2) x SU(4) | SU(3) x SU(3) x SU(3) | - u1 12 | breakers 2 | confined by ['A2', 'A2', 'A2'] | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(972, 0) x 18 SU(2) x SU(4) | SU(2) x SU(5) | SU(2) x SU(2) x SU(2) x SU(2) u1 9 | breakers 2 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1157, 0) x 18 SU(2) x SU(4) | SO(8) x SU(2) x SU(2) | - u1 12 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1172, 0) x 108 SU(2) x SU(4) | SU(4) x SU(4) | SU(2) x SU(2) u1 10 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1401, 0) x 54 SU(2) x SU(4) | SU(3) x SU(3) | SU(2) x SU(2) u1 12 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1417, 0) x 54 SU(2) x SU(4) | SU(3) x SU(3) | SU(2) x SU(2) u1 12 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1601, 0) x 108 SU(2) x SU(4) | SU(2) x SU(2) x SU(2) x SU(4) | SU(2) x SU(2) u1 10 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1674, 0) x 108 SU(2) x SU(4) | SU(2) x SU(2) x SU(2) x SU(2) x SU(2) | SU(3) u1 11 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+(1952, 0) x 18 SU(2) x SU(4) | SU(2) x SU(2) x SU(3) | - u1 14 | breakers 1 | confined by None | masses {('up', 1): 3, ('down', 1): 3, ('lepton', 1): 3}
+
+$ build_n138.py why
+759 d^2 per block [1.0, 0.5, 0.5] breaker (sector, s, 36 x norm per block, parity per block in turns): number {('t', 0, (48, 8, 16), (0.5, 0.5, 0.0)): 2}
+759 d^2 per block [1.0, 0.5, 0.5] fermion (sector, s, 36 x norm per block, parity per block in turns): number {('U', 0, (72, 0, 0), (0.5, 0.0, 0.0)): 3}
+609 d^2 per block [1.0, 1.0, 1.0] breaker (sector, s, 36 x norm per block, parity per block in turns): number {('t', 0, (48, 8, 16), (0.5, 0.5, 0.0)): 2}
+609 d^2 per block [1.0, 1.0, 1.0] fermion (sector, s, 36 x norm per block, parity per block in turns): number {('U', 0, (72, 0, 0), (0.5, 0.0, 0.0)): 3}
+1401 d^2 per block [1.0, 0.5, 0.5] breaker (sector, s, 36 x norm per block, parity per block in turns): number {('t', 0, (48, 16, 8), (0.5, 0.5, 0.0)): 1}
+1401 d^2 per block [1.0, 0.5, 0.5] fermion (sector, s, 36 x norm per block, parity per block in turns): number {('U', 0, (72, 0, 0), (0.5, 0.0, 0.0)): 3}
+
+$ build_n138.py vac 759
+## 759 0 SU(2) x SU(4) | SU(3) x SU(3) x SU(3) | - | tachyons 0 | confined by ['A2', 'A2', 'A2']
+   fermions {'(0, 0, 0, -2)': 42, 'n': 153, '(0, 0, 0, 2)': 42, 'e': 3, 'L': 8, '(0, 0, 1, -1)': 15, '(0, 0, 1, 1)': 15, 'H': 5, 'u': 3, 'd': 10, 'Q*': 1, 'd*': 7, 'Q': 4}
+   scalars {'(0, 0, 0, -2)': 33, 'n': 90, '(0, 0, 0, 2)': 36, '(0, 0, 0, 4)': 3, 'e': 2, 'L': 8, 'H': 3, 'u': 2, '(0, 1, 0, -2)': 3, '(0, 1, 0, 0)': 3, 'd': 5, 'd*': 3, 'Q': 5}
+   visible factors ['A1', 'D3'] roots with Y 6 their 6Y [(-4, 3), (0, 26), (4, 3)]
+   breakers [('t', [2, 0], 1, 'hidden weight', [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0, -1.0]), ('t', [2, 0], 1, 'hidden weight', [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0, -1.0])]
+   neutral scalar weights 90 usable 63 | anomalous trace 89.8 tr along breaker [16.0, 16.0]
+   D = 0, breaker on : breaker 0.0 of 0.0 | fields on 0 | unbroken ['A1', 'A2', 'A2', 'A2', 'D3'] | U(1) left besides Y 11 | roots with Y left 6 | D along anomalous -0.0
+   D = 0, as many as possible : breaker 0.0 of 60.0 | fields on 47 | unbroken ['A1', 'A2', 'A2', 'A2', 'D3'] | U(1) left besides Y 2 | roots with Y left 6 | D along anomalous -0.0
+   hidden A2 T(fermions) 9.0 T(scalars) 12.0 b with all 1.0 | without scalars 5.0
+   hidden A2 T(fermions) 15.0 T(scalars) 6.0 b with all -1.0 | without scalars 1.0
+   hidden A2 T(fermions) 15.0 T(scalars) 6.0 b with all -1.0 | without scalars 1.0
+
+$ build_n138.py vac 609
+## 609 0 SU(2) x SU(4) | SU(4) x SU(4) | SU(3) | tachyons 0 | confined by None
+   fermions {'(0, 0, 0, -4)': 4, '(0, 0, 0, -2)': 36, 'n': 153, '(0, 0, 0, 2)': 36, '(0, 0, 0, 4)': 4, 'e': 3, 'L': 6, '(0, 0, 1, -1)': 19, '(0, 0, 1, 1)': 19, 'H': 3, 'u': 3, '(0, 1, 0, -2)': 2, '(0, 1, 0, 0)': 2, 'd': 8, 'Q*': 1, 'd*': 5, '(1, 0, 0, 0)': 2, '(1, 0, 0, 2)': 2, 'Q': 4}
+   scalars {'(0, 0, 0, -4)': 4, '(0, 0, 0, -2)': 27, 'n': 98, '(0, 0, 0, 2)': 30, '(0, 0, 0, 4)': 7, 'e': 2, 'L': 8, '(0, 0, 1, -1)': 4, '(0, 0, 1, 1)': 4, 'H': 3, 'u': 2, '(0, 1, 0, -2)': 5, '(0, 1, 0, 0)': 5, 'd': 5, 'd*': 3, '(1, 0, 0, 0)': 2, '(1, 0, 0, 2)': 2, 'Q': 5}
+   visible factors ['A1', 'D3'] roots with Y 6 their 6Y [(-4, 3), (0, 38), (4, 3)]
+   breakers [('t', [2, 0], 1, 'hidden weight', [-0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0, -1.0]), ('t', [2, 0], 1, 'hidden weight', [-0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0, -1.0])]
+   neutral scalar weights 98 usable 98 | anomalous trace 57.97 tr along breaker [16.0, -0.0]
+   D = 0, breaker on : breaker 0.0 of 0.0 | fields on 0 | unbroken ['A1', 'A2', 'D3', 'D3', 'D3'] | U(1) left besides Y 9 | roots with Y left 6 | D along anomalous -0.0
+   D = 0, as many as possible : breaker 0.0 of 125.5 | fields on 78 | unbroken ['A1', 'D3'] | U(1) left besides Y 0 | roots with Y left 6 | D along anomalous 0.125
+   hidden A2 T(fermions) 9.0 T(scalars) 14.0 b with all 0.33 | without scalars 5.0
+   hidden D3 T(fermions) 17.0 T(scalars) 4.0 b with all 2.0 | without scalars 3.33
+   hidden D3 T(fermions) 17.0 T(scalars) 4.0 b with all 2.0 | without scalars 3.33
+
+$ build_n138.py vac 1401
+## 1401 0 SU(2) x SU(4) | SU(3) x SU(3) | SU(2) x SU(2) | tachyons 0 | confined by None
+   fermions {'(0, 0, 0, -4)': 3, '(0, 0, 0, -2)': 49, 'n': 185, '(0, 0, 0, 2)': 49, '(0, 0, 0, 4)': 3, 'e': 3, 'L': 7, '(0, 0, 1, -1)': 12, '(0, 0, 1, 1)': 12, 'H': 4, 'u': 3, '(0, 1, 0, -2)': 1, '(0, 1, 0, 0)': 1, 'd': 6, 'Q*': 1, 'd*': 3, '(1, 0, 0, 0)': 1, '(1, 0, 0, 2)': 1, 'Q': 4}
+   scalars {'(0, 0, 0, -4)': 3, '(0, 0, 0, -2)': 39, 'n': 89, '(0, 0, 0, 2)': 39, '(0, 0, 0, 4)': 3, 'e': 1, 'L': 4, '(0, 0, 1, -1)': 2, '(0, 0, 1, 1)': 2, 'H': 3, 'u': 1, '(0, 1, 0, -2)': 2, '(0, 1, 0, 0)': 2, 'd': 4, 'd*': 3, '(1, 0, 0, 0)': 2, '(1, 0, 0, 2)': 2, 'Q': 1}
+   visible factors ['A1', 'D3'] roots with Y 6 their 6Y [(-4, 3), (0, 24), (4, 3)]
+   breakers [('t', [2, 0], 1, 'hidden weight', [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'sees SU(4)', [0.0, 0.0, -1.0])]
+   neutral scalar weights 89 usable 89 | anomalous trace 50.91 tr along breaker [24.0]
+   D = 0, breaker on : breaker 0.0 of 0.0 | fields on 0 | unbroken ['A1', 'A1', 'A1', 'A2', 'A2', 'D3'] | U(1) left besides Y 11 | roots with Y left 6 | D along anomalous -0.0
+   D = 0, as many as possible : breaker 0.0 of 134.0 | fields on 84 | unbroken ['A1', 'D3'] | U(1) left besides Y 0 | roots with Y left 6 | D along anomalous -0.125
+   hidden A1 T(fermions) 18.0 T(scalars) 7.0 b with all -7.0 | without scalars -4.67
+   hidden A1 T(fermions) 15.0 T(scalars) 5.0 b with all -4.33 | without scalars -2.67
+   hidden A2 T(fermions) 15.0 T(scalars) 10.0 b with all -2.33 | without scalars 1.0
+   hidden A2 T(fermions) 15.0 T(scalars) 10.0 b with all -2.33 | without scalars 1.0
+
+$ build_n138.py vac 138 0 20
+## 138 0 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) | tachyons 0 | confined by ['A2', 'A2', 'A2']
+   fermions {'e*': 1, '(0, 0, 0, -4)': 9, '(0, 0, 0, -2)': 45, 'n': 151, '(0, 0, 0, 2)': 45, '(0, 0, 0, 4)': 9, 'e': 4, 'L': 11, '(0, 0, 1, -1)': 9, '(0, 0, 1, 1)': 9, 'H': 8, 'u': 3, 'd': 6, 'd*': 3, 'Q': 3}
+   scalars {'(0, 0, 0, -2)': 18, 'n': 144, '(0, 0, 0, 2)': 18, 'L': 3, 'H': 3, '(0, 1, 0, 0)': 9, 'd': 3, 'd*': 3, '(1, 0, 0, 0)': 9}
+   visible factors ['A1', 'A2'] roots with Y 2 their 6Y [(-6, 1), (0, 30), (6, 1)]
+   breakers []
+   neutral scalar weights 144 usable 63 | anomalous trace 58.79 tr along breaker []
+   D = 0, breaker on : breaker 0.0 of 0.0 | fields on 0 | unbroken ['A1', 'A1', 'A1', 'A1', 'A2', 'A2', 'A2', 'A2'] | U(1) left besides Y 9 | roots with Y left 2 | D along anomalous -0.0
+   D = 0, as many as possible : breaker 0.0 of 126.0 | fields on 57 | unbroken ['A1', 'A1', 'A2', 'A2', 'A2', 'A2'] | U(1) left besides Y 0 | roots with Y left 2 | D along anomalous -0.58333
+   hidden A1 T(fermions) 14.0 T(scalars) 3.0 b with all -3.0 | without scalars -2.0
+   hidden A1 T(fermions) 14.0 T(scalars) 3.0 b with all -3.0 | without scalars -2.0
+   hidden A2 T(fermions) 11.0 T(scalars) 14.0 b with all -1.0 | without scalars 3.67
+   hidden A2 T(fermions) 11.0 T(scalars) 14.0 b with all -1.0 | without scalars 3.67
+   hidden A2 T(fermions) 11.0 T(scalars) 14.0 b with all -1.0 | without scalars 3.67
+
+$ build_n138.py hidden 138
+(138, 0) SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2)
+0 A1 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', -1, 1, -3): 7, ('1', 0, 1, -6): 1, ('1', 0, 1, -4): 18, ('1', 0, 1, -2): 9, ('1', 0, 1, 0): 4, ('1', 1, 1, -3): 7}
+0 A1 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', -1, 1, -3): 3, ('1', 1, 1, -3): 3}
+1 A1 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', -1, -1, 3): 2, ('1', -1, 1, -3): 2, ('1', 0, 0, 0): 20, ('1', 1, -1, 3): 2, ('1', 1, 1, -3): 2}
+1 A1 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', 0, 0, 0): 6}
+2 A1 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', -1, -1, 3): 2, ('1', -1, 1, -3): 2, ('1', 0, 0, 0): 20, ('1', 1, -1, 3): 2, ('1', 1, 1, -3): 2}
+2 A1 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('1', 0, 0, 0): 6}
+3 A2 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', -1, 0, -1): 1, ('01', 0, -1, 2): 1, ('01', 0, 0, 0): 3, ('01', 0, 0, 2): 4, ('01', 0, 1, -4): 1, ('01', 1, 0, -1): 1, ('10', -1, 0, 1): 1, ('10', 0, -1, 4): 1, ('10', 0, 0, -2): 4, ('10', 0, 0, 0): 3, ('10', 0, 1, -2): 1, ('10', 1, 0, 1): 1}
+3 A2 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', 0, 0, 0): 12, ('01', 0, 0, 2): 2, ('10', 0, 0, -2): 2, ('10', 0, 0, 0): 12}
+4 A2 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', -1, 0, 1): 1, ('01', 0, -1, 4): 1, ('01', 0, 0, -2): 4, ('01', 0, 0, 0): 3, ('01', 0, 1, -2): 1, ('01', 1, 0, 1): 1, ('10', -1, 0, -1): 1, ('10', 0, -1, 2): 1, ('10', 0, 0, 0): 3, ('10', 0, 0, 2): 4, ('10', 0, 1, -4): 1, ('10', 1, 0, -1): 1}
+4 A2 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', 0, 0, -2): 2, ('01', 0, 0, 0): 12, ('10', 0, 0, 0): 12, ('10', 0, 0, 2): 2}
+5 A2 fermions (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', -1, 0, 1): 1, ('01', 0, -1, 4): 1, ('01', 0, 0, -2): 4, ('01', 0, 0, 0): 3, ('01', 0, 1, -2): 1, ('01', 1, 0, 1): 1, ('10', -1, 0, -1): 1, ('10', 0, -1, 2): 1, ('10', 0, 0, 0): 3, ('10', 0, 0, 2): 4, ('10', 0, 1, -4): 1, ('10', 1, 0, -1): 1}
+5 A2 scalars (highest weight, 2 T3 left, 2 T3 right, 6Y): number {('01', 0, 0, -2): 2, ('01', 0, 0, 0): 12, ('10', 0, 0, 0): 12, ('10', 0, 0, 2): 2}
+
+$ build_n138.py dzero
+clean and breakable 531 ; (largest share of the breaker with D = 0, one-loop term can be cancelled at all): how many {(-0.0, True): 63, (-0.0, False): 468}
+
+$ build_n138.py old
+106 {'L': 6, 'd': 3, 'u': 3, 'Q': 3, 'e': 6, (1, 0, 0, 2): 3, (1, 0, 0, -4): 3, (0, 1, 1, 1): 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+106 {'L': 3, 'd': 6, 'u': 6, 'Q': 3, 'e': 3, (1, 0, 1, -1): 3, (0, 0, 0, -4): 3, (0, 0, 1, -1): 3, (0, 0, 0, -2): 45} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+116 {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+119 {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+120 {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+124 {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+129 {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+130 {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+138 {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} with the sign: size 1.0 False | free sign: size 1.0 | breaker -0.0
+
+$ build_n138.py meet
+N759, SU(4) x SU(2) x U(1) | known, one Higgs, breaker: b above M_R [-2.5, -3.17, -10.5] | M_R 3.0e+12, meeting 6.8e+14 GeV, 1/a 44.5, string scale there 2.8e+17
+      string scale imposed: best M_R 5.0e+11, scale 2.7e+17, 1/a_Y - 5/3 a_2 = -0.0, 1/a_2 47.6, 1/a_3 55.5 (colour off by +8.0)
+N759, SU(4) x SU(2) x U(1) | known, 2 Higgs doublets, breaker: b above M_R [-2.33, -3.0, -10.5] | M_R 3.3e+12, meeting 6.2e+14 GeV, 1/a 44.4, string scale there 2.8e+17
+      string scale imposed: best M_R 5.8e+11, scale 2.7e+17, 1/a_Y - 5/3 a_2 = +0.0, 1/a_2 47.2, 1/a_3 55.5 (colour off by +8.3)
+N759, SU(4) x SU(2) x U(1) | known, 6 Higgs doublets, breaker: b above M_R [-1.67, -2.33, -10.5] | M_R 4.4e+12, meeting 4.8e+14 GeV, 1/a 43.7, string scale there 2.8e+17
+      string scale imposed: best M_R 1.0e+12, scale 2.8e+17, 1/a_Y - 5/3 a_2 = +0.0, 1/a_2 45.9, 1/a_3 55.2 (colour off by +9.3)
+N759, SU(4) x SU(2) x U(1) | all the fermions of the string: b above M_R [11.5, 12.17, -4.5] | M_R 3.8e+13, meeting 2.3e+14 GeV, 1/a 39.6, string scale there 3.0e+17
+      string scale imposed: best M_R 8.0e+14, scale 3.3e+17, 1/a_Y - 5/3 a_2 = -0.0, 1/a_2 33.0, 1/a_3 46.0 (colour off by +13.0)
+N759, SU(4) x SU(2) x U(1) | every massless field of the string: b above M_R [18.78, 16.33, -0.33] | M_R 3.7e+13, meeting 2.2e+14 GeV, 1/a 38.4, string scale there 3.0e+17
+      string scale imposed: best M_R 7.5e+14, scale 3.5e+17, 1/a_Y - 5/3 a_2 = -0.0, 1/a_2 28.6, 1/a_3 42.0 (colour off by +13.3)
+N138, left-right (breaker added by hand) | known, one Higgs, breaker: b above M_R [-0.17, -3.17, -7.0] | M_R 1.3e+10, meeting 9.5e+16 GeV, 1/a 47.0, string scale there 2.7e+17
+      string scale imposed: best M_R 6.2e+09, scale 2.7e+17, 1/a_Y - 5/3 a_2 = -0.0, 1/a_2 47.6, 1/a_3 48.2 (colour off by +0.6)
+N138, left-right (breaker added by hand) | known, 2 Higgs doublets, breaker: b above M_R [0.0, -3.0, -7.0] | M_R 2.6e+10, meeting 5.1e+16 GeV, 1/a 46.3, string scale there 2.7e+17
+      string scale imposed: best M_R 8.1e+09, scale 2.7e+17, 1/a_Y - 5/3 a_2 = +0.0, 1/a_2 47.1, 1/a_3 48.2 (colour off by +1.1)
+N138, left-right (breaker added by hand) | known, 6 Higgs doublets, breaker: b above M_R [0.67, -2.33, -7.0] | M_R 1.7e+11, meeting 9.0e+15 GeV, 1/a 44.4, string scale there 2.8e+17
+      string scale imposed: best M_R 2.2e+10, scale 2.8e+17, 1/a_Y - 5/3 a_2 = -0.0, 1/a_2 45.4, 1/a_3 48.2 (colour off by +2.8)
+N138, left-right (breaker added by hand) | all the fermions of the string: b above M_R [20.5, 8.17, -5.0] | M_R 1.7e+12, meeting 4.1e+13 GeV, 1/a 37.4, string scale there 3.1e+17
+      string scale imposed: best M_R 8.7e+06, scale 1.4e+18, 1/a_Y - 5/3 a_2 = -1.3, 1/a_2 1.9, 1/a_3 41.8 (colour off by +39.9)
+N138, left-right (breaker added by hand) | every massless field of the string: b above M_R [23.33, 9.0, -1.0] | M_R 3.9e+11, meeting 4.6e+13 GeV, 1/a 34.0, string scale there 3.2e+17
+      string scale imposed: best M_R 1.8e+08, scale 8.3e+17, 1/a_Y - 5/3 a_2 = -8.4, 1/a_2 5.0, 1/a_3 28.2 (colour off by +23.2)
+
+$ build_n138.py top
+Standard Model up to 2.7e17: top 190.1
+N138, left-right: M_R 1.3e+10, string 2.7e+17: y_t at M_R 0.655, top 192.1 GeV (measured 172.6)
+N759, SU(4): M_R 5.0e+11, string 2.7e+17: y_t at M_R 0.592, top 188.1 GeV (measured 172.6)
+N759, SU(4), at the meeting point: M_R 3.0e+12, string 6.8e+14: y_t at M_R 0.577, top 188.2 GeV (measured 172.6)
+

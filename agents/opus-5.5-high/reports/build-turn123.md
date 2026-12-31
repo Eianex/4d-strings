@@ -8,6 +8,8 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17939, R18010 a R
 
 **Qué es nuevo y qué es comprobación:** nuevos son la red, la lista y la regla de un acoplamiento por Higgs aplicada a la línea. Comprobación, conocido en la literatura: el giro, el top de tamaño g, los dos Higgs en el plano de media vuelta y la separación de dobletes y tripletes.
 
+> **Aviso (en curso).** El punto «el b sale ligero sin elegir nada» de esta versión es *falso* para las 20 cuerdas con tres acoplamientos: miré la componente débil equivocada de H_d. Lo corrijo en la próxima subida.
+
 ## En una página
 
 **1. El problema.** La cuerda anterior dividía nueve familias entre tres con una sola línea. Pero su giro, (1, 1, 2)/6, tiene dos planos iguales. De ahí salían dos tops iguales.

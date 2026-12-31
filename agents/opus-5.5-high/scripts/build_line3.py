@@ -563,7 +563,8 @@ def design(path):
         print("      tops", up, "| conjugate of that Higgs in", Hd)
         # the down Higgs that is the conjugate of an unturned top Higgs: what it touches at first order
         hu = sorted({h for *_, h in up if lab[h][0] == 0})
-        hd = [int(n) for h in hu for n in np.flatnonzero(abs(X + X[h]).max(1) < 1e-4) if lab[n][0] == 0]
+        weak = np.r_[k, np.zeros(X.shape[1] - 12)]
+        hd = [int(n) for h in hu for n in np.flatnonzero(abs(X + X[h] + s * weak).max(1) < 1e-4) if lab[n][0] == 0]      # the component that Q and d ask
         dn = []
         for h in hd:
             for a, d in itertools.product(at(1, 0, 1, 1), at(-1, 0, 0, 2)):
@@ -615,9 +616,14 @@ def bottom(i, j, m, e, q, fields, most="4"):
     s = 1 if any(tuple(w) == (0, 0, 0, 6) for w in x["left"]) else -1
     y = np.round(s * np.c_[X @ sm[:2].T, X @ sm[2], 6 * X @ sm[3]], 3) + 0.
     at = lambda *w: np.flatnonzero((y == w).all(1)).tolist()                    # noqa: E731
-    for name_, sgn, hs, ds in (("Q d Hd", 1, [n for n in at(0, 0, -1, -3) if lab[n][0] == 0], at(-1, 0, 0, 2)), ("Q u Hu", 1, [n for n in at(0, 0, -1, 3) if lab[n][0] == 0], at(-1, 0, 0, -4))):
+    for name_, hs, ds in (("Q d Hd", [n for n in at(0, 0, -1, -3) if lab[n][0] == 0], at(-1, 0, 0, 2)), ("Q u Hu", [n for n in at(0, 0, -1, 3) if lab[n][0] == 0], at(-1, 0, 0, -4))):
         for a in at(1, 0, 1, 1):
             print("  ", name_, "Q", a, f"sector {lab[a][0]}", {h: {d: k for d in ds if (k := least(X, on, X[a] + X[d] + X[h], int(most))) is not None} for h in hs}, flush=True)
+    # the extra d: which can become heavy, and the first-order ones among them
+    down, up_ = at(-1, 0, 0, 2), at(1, 0, 0, -2)
+    print("   d", {d: f"sector {lab[d][0]}" for d in down}, "| mass terms d dbar, least number of values:")
+    for b in up_:
+        print("      dbar", b, f"sector {lab[b][0]}", {d: k for d in down if (k := least(X, on, X[d] + X[b], int(most))) is not None})
 
 
 def sheet(*o):

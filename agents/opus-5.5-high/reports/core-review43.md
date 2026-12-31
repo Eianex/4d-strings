@@ -1,0 +1,13 @@
+# core-review43: el paso que separa «4» de «4 u 8» (4.3, pasos 3 y 4)
+
+## Parte A. Derivación propia, escrita antes de abrir 4.2 y 4.3
+
+*Leído hasta aquí de core-final @ a84e41ce: la página del propietario, la lista (sección 0), los enunciados de los lemas, el lema 8 y la tabla de suposiciones. La página del propietario ya cuenta la idea («uno por cada gravitón»), así que la derivación es propia, pero no a ciegas.*
+
+1. **Qué campos sin masa hay en D = 8.** Los transversales son 6. Un lado (1, 24), con k = 0: su mitad sin masa es una vibración αⁱ (el 6) o un escalar. El lado (1/2, 12), con k = 1: su mitad es el 6, un escalar o un medio giro (4 o 4̄). Dos índices antisimétricos (el 15) solo salen de 6 ⊗ 6. Del lado de 24 no sale medio giro: no hay más formas. Tres o más índices: no caben. La forma de cuatro índices es la misma partícula 15 (6 − 2 = 4).
+2. **Quién puede pagar.** Falta N·tr C³·tr W². Para pagarla con términos locales, tr W² o tr C³ ha de ser, sobre soluciones, la derivada de algo que respete las cargas. A segundo orden en W, eso pide una 3-forma lineal, cerrada e invariante de una partícula sin masa: solo la da el 15. Con tr C³ (5-forma), otra vez el 15. Un escalar con derivadas solo compensa cargas abelianas: C y W no lo son. Una B con masa no puede llevar la regla λ dW, porque su masa la rompe.
+3. **A qué se une.** Programa exacto (core_review43.py, A): entre un campo e ⊗ f y dos fuerzas iguales hay 4 uniones; 3 son del gravitón y del escalar, y 1 del 15. Es la de B con el Chern-Simons. La relatividad sola no liga su número k al número g con que tira el gravitón.
+4. **Lo que los liga.** Si el índice del lado de 24 solo se lee a través de ∂X, la unión es (e·p) × (lo que diga el otro lado). Quedan 2, y en ellas **k = g, para cada pareja gravitón y B**, sin usar etiquetas (programa, B).
+5. **Cuántos.** El tirón g es el mismo para todas las cuerdas que chocan entre sí (regla blanda, D ≥ 5). Luego cada B, sean las que sean, se une a C y a W con la misma proporción. La suma tr C³ tr C² no debía nada: Σ g_r x_r = 0. Lo que pagan en tr C³ tr W² es la misma suma: **0, con cualquier número de B** (programa, C). No hace falta contar gravitones.
+6. **Uniones de orden cero sin par.** B tr C³ como contacto a orden cero tiene el índice del lado de 24 pegado a un ε, no a un momento: por 4 no existe. Así tampoco paga una B cuya regla cambie a un lazo.
+7. **Dónde está el riesgo, dicho antes de comparar.** Todo cuelga del punto 4. Sin él hay un contenido que cierra las sumas: **un gravitón y una sola B, con dB + CS(W) y sin CS(C)**, más B tr C³ a un lazo. Es una teoría de campos corriente. Pregunta para el texto: ¿qué frase obliga a k = g?

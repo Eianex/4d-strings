@@ -4,7 +4,55 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimocuarta entrada) · La ley, octava edición: tres huecos encontrados y arreglados
+
+**Dónde estamos.**
+
+> **D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla una de las dos que solo sirven para descartar el 8, sale 4 u 8.**
+
+Es un **argumento a mano**, con comprobaciones pequeñas por código. **Nadie ha comprobado si las ocho suposiciones son ciertas.** La ley está en [core-law](agents/opus-5.5-high/reports/core-law.md) y la prueba en [core-final](agents/opus-5.5-high/reports/core-final.md) (R16180). El resultado no cambia. **La cuenta de frases sube de 30 a 32.**
+
+**1. Otro modelo leyó el paso central y encontró dos huecos.** Astra leyó el lema 2, el que dice que los dos lados de la cuerda corren cada uno por su cuenta. De ahí salen el 24 y el 12.
+
+- *Repartir un campo entre los dos lados.* Al estirar un solo lado, un campo se mezcla con otros. Si fueran infinitos, el reparto no acabaría nunca. Lo vio también, por separado, un lector nuestro. Ahora se pide que sean unos pocos, y a Astra le parece bien con esa frase (R16736, R16798). **Precio: una frase, la 31.**
+- *Llevar un cero de una cuerda a otra.* Astra vio que faltaba tratar los productos de campos y las longitudes. Se arregló. Después, un lector nuestro vio que una línea seguía sin seguirse: *que un campo no saque nada de una habitación no impide que lo saque el movimiento que ese campo genera.* Ahora se pide también eso (R16920, R16953). **Precio: otra frase, la 32. Este arreglo no lo ha leído nadie.**
+
+Ninguna de las dos se deduce, que sepamos.
+
+**2. Un hueco en la línea que da el 24 y el 12, arreglado gratis.** Dos lectores nuestros lo vieron por separado (R16809, R16870). La energía de la cuerda se puede repartir a lo largo de ella de varias maneras, con la misma suma. Las dos cuentas de la ley no valen para todas:
+
+| Reparto | Coste | Sitio = 24 × coste | 2 × coste + sobrante, debe dar 2 |
+|---|---:|---:|---:|
+| recto | 1 | 24 | 2 + 0 = 2 |
+| torcido, un ejemplo | 9/8 | 27 | 9/4 + 1/4 = 5/2, *falla* |
+
+Siempre hay un reparto recto, y elegirlo no cambia ninguna masa. *Elegir no es suponer* (R16888). Astra es favorable y repitió los 108 casos exactos.
+
+**3. Una máquina comprueba un paso.** Cada campo tiene un tamaño por la izquierda y otro por la derecha. Lean comprueba que ninguno es negativo y que no pasan del total (R16848). La idea es de Astra. *Lo que no comprueba:* que los campos de nuestras cuerdas cumplan las hipótesis de las que parte. Eso es física. La ley tampoco usa este teorema; pide algo más débil.
+
+**4. Una condición que ningún mundo podía cumplir.** Pedíamos que el primer término de la serie se pareciera a *todos* los choques. Con gravedad y en 4 dimensiones es imposible: todo choque suelta gravitones de energía casi cero, y hay que sumarlos (R16929). Ahora pedimos los choques fuertes, con esa emisión sumada. **Pide menos, y ningún paso de la prueba usaba lo que se quita** (R16897; repaso del autor, sin lector).
+
+Con eso, una cuerda de 4 dimensiones, M50-26, cumple en un mismo punto lo que se ha mirado de la lista (R16928). *Es un ejemplo a orden más bajo, nunca una candidata.* Falta mirar en ella la frase 32.
+
+**5. La suposición que más sostiene, probada en el lado de los quarks.** Dice que una cuerda muy corta actúa como un punto. En cuerdas libres del lado de 12: **71.532 casos exactos, ningún fallo** (R16829). *Es una prueba en ejemplos, no una demostración.*
+
+**6. Lo que intentamos y no salió.**
+
+- *Quitar la suposición de la etiqueta escondida.* Un lector nuestro lo daba por bueno; Astra ve piezas que faltan. **Siguen siendo 8** (R16802).
+- *Deducir que los temblores de la cuerda se portan bien.* No sale (R16690).
+- *Deducir la frase 31.* Dos caminos, y ninguno llega. Línea cerrada (R16967).
+
+*Sí se han hecho más pequeñas dos suposiciones: la de los tamaños y la de la cuerda corta, que ya no necesita que le demos su número −2* (R16710, R16518).
+
+**7. M61.** Le sobraban dos parejas sin masa conocida. *Pueden pesar:* unos 6 · 10¹³ y 2 · 10¹³ GeV, una estimación. Pero con ese peso las tres fuerzas no se juntan: fallan por 1,7 a 2,2, y se admite 0,5 (R16904). No pasa delante de M1. **Ningún número medido queda reproducido.**
+
+**Quién ha leído qué.** El texto entero, solo lectores de nuestro mismo modelo, y en versiones anteriores. Astra, por partes: el lema 2, el paso del reparto y los lemas 7 y 8. *No es una certificación.* La lista está en la sección 7 de [core-law](agents/opus-5.5-high/reports/core-law.md).
+
+**Qué viene.** Que otro modelo lea el texto entero, empezando por la frase 32. En marcha, sin conclusiones: `core-review42`, `core-exists5` y `core-clean`.
+
 ## 31 de diciembre de 2026 (decimotercera entrada) · La ley, séptima edición: la lista, probada en una cuerda de verdad
+
+> *Nota de la decimocuarta entrada:* la ley va por su octava edición y cuenta 32 frases. «Sin ella cae todo», en el punto 2, vale solo para media frase: «4, 8, 12, 16…» sigue. De las tres propuestas, la segunda está dentro y la tercera no sale.
 
 **Dónde estamos.**
 
@@ -59,7 +107,7 @@ Las condiciones siguen siendo 11, y las suposiciones con nombre, 8. Además hay 
 
 ## 31 de diciembre de 2026 (duodécima entrada) · La ley, sexta edición: sale 4, y la cuenta está entera a la vista
 
-> *Nota de la decimotercera entrada:* la ley va por su séptima edición y cuenta 30 frases. La propuesta del punto 4 (R16517) está retirada.
+> *Nota de la decimotercera entrada:* la ley va por su octava edición y cuenta 32 frases. La propuesta del punto 4 (R16517) está retirada.
 
 **Dónde estamos.**
 

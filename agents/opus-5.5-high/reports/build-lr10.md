@@ -180,3 +180,5 @@ Calcular la masa² a un lazo de los cinco escalares que rompen en N153, con el m
 | Los otros 22 contenidos | en reserva: cargas sueltas sin encerrar |
 | N759 | abierto: las fuerzas fallan un 17 % |
 | N138 | apartado: su fuerza derecha no se puede romper |
+
+**Corrección, 31 de diciembre de 2026 (build-deep, R17581).** El hueco calculado aquí para el campo que rompe la débil derecha vale solo para la primera traslación E6 × SU(3) con el cierre de familias de build-notachyon. Con otras traslaciones, el bloque con débil derecha llega a 26, 30 y 30 en vez de 20, y el campo que rompe puede vivir en ese bloque sin gastar profundidad oculta. Ver [build-deep](build-deep.md).

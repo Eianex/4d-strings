@@ -1,0 +1,186 @@
+## count
+control against build-deep (sister, M_R 9.5e13, off +4.7): M_R 9.4e+13, string 2.9e+17, 1/a weak 41.4, SU(4) 46.1: off +4.7 (+11 %)
+clean: nothing hidden, no spare (2,2) | (6,2,2) massless | M_R 1.4e+14, string 2.9e+17, 1/a weak 42.6, SU(4) 48.7: off +6.1 (+14 %) | sextets needed by their mass: M_R: 8 (M_R 2e+13); 1e+10: 5 (M_R 1e+13); 1e+06: 3 (M_R 2e+13); 2e+03: 3 (M_R 1e+13)
+clean: nothing hidden, no spare (2,2) | (6,2,2) at 1e15 | M_R 1.3e+14, string 2.8e+17, 1/a weak 43.8, SU(4) 49.5: off +5.7 (+13 %) | sextets needed by their mass: M_R: 7 (M_R 2e+13); 1e+10: 4 (M_R 2e+13); 1e+06: 3 (M_R 1e+13); 2e+03: 2 (M_R 2e+13)
+clean: nothing hidden, no spare (2,2) | (6,2,2) at the string scale | M_R 9.4e+13, string 2.7e+17, 1/a weak 47.3, SU(4) 52.0: off +4.7 (+10 %) | sextets needed by their mass: M_R: 6 (M_R 2e+13); 1e+10: 3 (M_R 2e+13); 1e+06: 2 (M_R 2e+13); 2e+03: 2 (M_R 1e+13)
+sister: one spare (2,2) | (6,2,2) massless | M_R 1.8e+14, string 2.9e+17, 1/a weak 41.9, SU(4) 48.7: off +6.8 (+16 %) | sextets needed by their mass: M_R: 9 (M_R 2e+13); 1e+10: 5 (M_R 2e+13); 1e+06: 4 (M_R 1e+13); 2e+03: 3 (M_R 1e+13)
+sister: one spare (2,2) | (6,2,2) at 1e15 | M_R 1.6e+14, string 2.8e+17, 1/a weak 43.0, SU(4) 49.4: off +6.4 (+15 %) | sextets needed by their mass: M_R: 8 (M_R 2e+13); 1e+10: 5 (M_R 1e+13); 1e+06: 3 (M_R 2e+13); 2e+03: 3 (M_R 1e+13)
+sister: one spare (2,2) | (6,2,2) at the string scale | M_R 1.2e+14, string 2.7e+17, 1/a weak 46.5, SU(4) 51.9: off +5.4 (+12 %) | sextets needed by their mass: M_R: 7 (M_R 2e+13); 1e+10: 4 (M_R 2e+13); 1e+06: 3 (M_R 1e+13); 2e+03: 2 (M_R 2e+13)
+D16 reading 1: (2L;8) x 2 | (6,2,2) massless | M_R 2.1e+15, string 2.9e+17, 1/a weak 40.2, SU(4) 48.5: off +8.4 (+21 %) | sextets needed by their mass: M_R: 16 (M_R 3e+14); 1e+10: 7 (M_R 3e+14); 1e+06: 5 (M_R 2e+14); 2e+03: 4 (M_R 2e+14)
+D16 reading 1: (2L;8) x 2 | (6,2,2) at 1e15 | M_R 2.1e+15, string 2.9e+17, 1/a weak 40.2, SU(4) 48.5: off +8.4 (+21 %) | sextets needed by their mass: M_R: 16 (M_R 3e+14); 1e+10: 7 (M_R 2e+14); 1e+06: 4 (M_R 3e+14); 2e+03: 4 (M_R 2e+14)
+D16 reading 1: (2L;8) x 2 | (6,2,2) at the string scale | M_R 1.7e+15, string 2.8e+17, 1/a weak 43.1, SU(4) 50.7: off +7.6 (+18 %) | sextets needed by their mass: M_R: 14 (M_R 3e+14); 1e+10: 6 (M_R 3e+14); 1e+06: 4 (M_R 3e+14); 2e+03: 3 (M_R 3e+14)
+D16 reading 2: (2R;8) x 2 | (6,2,2) massless | M_R 3.7e+12, string 2.9e+17, 1/a weak 40.1, SU(4) 48.9: off +8.8 (+22 %) | sextets needed by their mass: M_R: 8 (M_R 2e+10); 1e+10: 7 (M_R 3e+10); 1e+06: 5 (M_R 2e+10); 2e+03: 4 (M_R 2e+10)
+D16 reading 2: (2R;8) x 2 | (6,2,2) at 1e15 | M_R 2.2e+12, string 2.8e+17, 1/a weak 43.7, SU(4) 51.5: off +7.8 (+18 %) | sextets needed by their mass: M_R: 6 (M_R 3e+10); 1e+10: 6 (M_R 2e+10); 1e+06: 4 (M_R 2e+10); 2e+03: 3 (M_R 3e+10)
+D16 reading 2: (2R;8) x 2 | (6,2,2) at the string scale | M_R 1.4e+12, string 2.7e+17, 1/a weak 47.2, SU(4) 54.0: off +6.8 (+14 %) | sextets needed by their mass: M_R: 6 (M_R 2e+10); 1e+10: 5 (M_R 3e+10); 1e+06: 4 (M_R 1e+10); 2e+03: 3 (M_R 2e+10)
+five-sextet content: (2R;8) x 2 and 3 spare (2,2) | (6,2,2) massless | M_R 1.2e+13, string 3.0e+17, 1/a weak 37.7, SU(4) 48.9: off +11.2 (+30 %) | sextets needed by their mass: M_R: 11 (M_R 2e+10); 1e+10: 10 (M_R 2e+10); 1e+06: 7 (M_R 2e+10); 2e+03: 6 (M_R 1e+10)
+five-sextet content: (2R;8) x 2 and 3 spare (2,2) | (6,2,2) at 1e15 | M_R 8.9e+12, string 2.9e+17, 1/a weak 40.4, SU(4) 50.8: off +10.4 (+26 %) | sextets needed by their mass: M_R: 9 (M_R 3e+10); 1e+10: 9 (M_R 2e+10); 1e+06: 6 (M_R 2e+10); 2e+03: 5 (M_R 2e+10)
+five-sextet content: (2R;8) x 2 and 3 spare (2,2) | (6,2,2) at the string scale | M_R 5.8e+12, string 2.8e+17, 1/a weak 43.9, SU(4) 53.4: off +9.5 (+22 %) | sextets needed by their mass: M_R: 9 (M_R 2e+10); 1e+10: 8 (M_R 3e+10); 1e+06: 5 (M_R 3e+10); 2e+03: 4 (M_R 4e+10)
+-- mass that closes the forces for the numbers the strings have
+   sister, 3 sextets | (6,2,2) mass 1e+00 | sextets at 7.0e+05 GeV: M_R 2.2e+13, string 2.9e+17, 1/a weak 40.3, SU(4) 40.3: off -0.0 (-0 %)
+   sister, 3 sextets | (6,2,2) mass 1e+15 | sextets at 1.0e+07 GeV: M_R 2.2e+13, string 2.9e+17, 1/a weak 42.7, SU(4) 42.7: off -0.0 (-0 %)
+   sister, 3 sextets | (6,2,2) mass 1e+19 | sextets at 4.9e+08 GeV: M_R 2.2e+13, string 2.7e+17, 1/a weak 46.3, SU(4) 46.3: off -0.0 (-0 %)
+   5 sextets, (2R;8) x 2, 3 spare (2,2) light | (6,2,2) mass 1e+00 | not even at 2 TeV: M_R 3.4e+10, string 3.3e+17, 1/a weak 31.9, SU(4) 31.9: off +0.0 (+0 %)
+   5 sextets, (2R;8) x 2, 3 spare (2,2) light | (6,2,2) mass 1e+15 | sextets at 1.5e+05 GeV: M_R 3.6e+10, string 3.0e+17, 1/a weak 38.5, SU(4) 38.5: off -0.0 (-0 %)
+   5 sextets, (2R;8) x 2, 3 spare (2,2) light | (6,2,2) mass 1e+19 | sextets at 1.7e+06 GeV: M_R 3.8e+10, string 2.9e+17, 1/a weak 42.1, SU(4) 42.1: off -0.0 (-0 %)
+   5 sextets, (2R;8) x 2, spare (2,2) at the string scale | (6,2,2) mass 1e+00 | sextets at 3.5e+07 GeV: M_R 3.6e+10, string 3.1e+17, 1/a weak 37.0, SU(4) 37.0: off -0.0 (-0 %)
+   5 sextets, (2R;8) x 2, spare (2,2) at the string scale | (6,2,2) mass 1e+15 | sextets at 2.5e+09 GeV: M_R 3.8e+10, string 2.8e+17, 1/a weak 43.6, SU(4) 43.6: off -0.0 (-0 %)
+   5 sextets, (2R;8) x 2, spare (2,2) at the string scale | (6,2,2) mass 1e+19 | sextets at 2.6e+10 GeV: M_R 4.0e+10, string 2.7e+17, 1/a weak 47.1, SU(4) 47.1: off -0.0 (-0 %)
+   3 sextets, (2R;8) x 2 (the one without ups) | (6,2,2) mass 1e+00 | not even at 2 TeV: M_R 7.0e+10, string 3.1e+17, 1/a weak 37.5, SU(4) 38.7: off +1.3 (+3 %)
+   3 sextets, (2R;8) x 2 (the one without ups) | (6,2,2) mass 1e+15 | sextets at 1.1e+04 GeV: M_R 3.8e+10, string 2.8e+17, 1/a weak 43.6, SU(4) 43.6: off -0.0 (-0 %)
+   3 sextets, (2R;8) x 2 (the one without ups) | (6,2,2) mass 1e+19 | sextets at 5.5e+05 GeV: M_R 4.0e+10, string 2.7e+17, 1/a weak 47.1, SU(4) 47.1: off -0.0 (-0 %)
+   3 sextets, (2L;8) x 2 | (6,2,2) mass 1e+00 | not even at 2 TeV: M_R 3.9e+14, string 3.0e+17, 1/a weak 37.5, SU(4) 38.3: off +0.8 (+2 %)
+   3 sextets, (2L;8) x 2 | (6,2,2) mass 1e+15 | not even at 2 TeV: M_R 3.7e+14, string 3.0e+17, 1/a weak 38.1, SU(4) 38.7: off +0.6 (+2 %)
+   3 sextets, (2L;8) x 2 | (6,2,2) mass 1e+19 | sextets at 1.0e+04 GeV: M_R 3.3e+14, string 2.9e+17, 1/a weak 41.6, SU(4) 41.6: off -0.0 (-0 %)
+## momentum
+('B', 16, 66, 280, 1, 0) {('old rule', 'kept'): 2876, ('old rule', 'momentum lost'): 42, ('new rule', 'kept'): 2876}
+('B', 16, 77, 2323, 2, 0) {('old rule', 'kept'): 3394, ('old rule', 'momentum lost'): 186, ('new rule', 'kept'): 3394}
+('B', 16, 239, 279, 0, 1) {('old rule', 'kept'): 2308, ('old rule', 'momentum lost'): 24, ('new rule', 'kept'): 2308}
+## orders D17
+== D17 ('B', 16, 77, 2323, 2, 0) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | -
+  -- hidden force kept | scalars on 142 of them hidden 0 | one-loop D term -0.062
+     (6,1,1) 9, massive by one scalar 4, by three 9 | classes {'t': 5, 'wt': 1, 'wtt': 3}
+     (2,1,2) 11, massive by one scalar 8, by three 11 | classes {'U': 1, 't': 7, 'w': 2, 'wtt': 1}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) 16, massive by one scalar 16, by three 16 | classes {'U': 8, 'w': 8}
+     hidden (2R;8) 16, massive by one scalar 0, by three 0 | classes {'t': 16}
+  -- SU(8) -> Sp(8): the scalar (28) on along the four weights that add to zero | scalars on 146 of them hidden 4 | one-loop D term -0.094
+     (6,1,1) 9, massive by one scalar 4, by three 9 | classes {'t': 5, 'wt': 1, 'wtt': 3}
+     (2,1,2) 11, massive by one scalar 8, by three 11 | classes {'U': 1, 't': 7, 'w': 2, 'wtt': 1}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) 16, massive by one scalar 16, by three 16 | classes {'U': 8, 'w': 8}
+     hidden (2R;8) 16, massive by one scalar 0, by three 16 | classes {'t': 16}
+## orders D16 first
+== D16 first ('B', 16, 66, 280, 1, 0) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | SU(2)
+  -- hidden force kept | scalars on 128 of them hidden 0 | one-loop D term -0.069
+     (6,1,1) 9, massive by one scalar 9, by three 9 | classes {'t': 6, 'wtt': 3}
+     (2,1,2) 7, massive by one scalar 2, by three 7 | classes {'U': 1, 'w': 6}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) 16, massive by one scalar 0, by three 0 | classes {'U': 16}
+     hidden (2R;8) none | classes 
+  -- SU(8) -> Sp(8): the scalar (28) on along the four weights that add to zero | scalars on 132 of them hidden 4 | one-loop D term -0.158
+     (6,1,1) 9, massive by one scalar 9, by three 9 | classes {'t': 6, 'wtt': 3}
+     (2,1,2) 7, massive by one scalar 2, by three 7 | classes {'U': 1, 'w': 6}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) 16, massive by one scalar 0, by three 0 | classes {'U': 16}
+     hidden (2R;8) none | classes 
+## orders D16 second
+== D16 second ('B', 16, 66, 280, 1, 0) 5 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | SU(2)
+  -- hidden force kept | scalars on 128 of them hidden 0 | one-loop D term -0.069
+     (6,1,1) 9, massive by one scalar 9, by three 9 | classes {'t': 6, 'wtt': 3}
+     (2,1,2) 7, massive by one scalar 2, by three 7 | classes {'U': 1, 'w': 6}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) none | classes 
+     hidden (2R;8) 16, massive by one scalar 0, by three 0 | classes {'U': 16}
+  -- SU(8) -> Sp(8): the scalar (28) on along the four weights that add to zero | scalars on 132 of them hidden 4 | one-loop D term -0.158
+     (6,1,1) 9, massive by one scalar 9, by three 9 | classes {'t': 6, 'wtt': 3}
+     (2,1,2) 7, massive by one scalar 2, by three 7 | classes {'U': 1, 'w': 6}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) none | classes 
+     hidden (2R;8) 16, massive by one scalar 0, by three 0 | classes {'U': 16}
+## orders sister
+== sister ('B', 16, 239, 279, 0, 1) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(2) x SU(6) | SU(2) x SU(2) x SU(2) x SU(2)
+  -- hidden force kept | scalars on 121 of them hidden 0 | one-loop D term -0.15
+     (6,1,1) 3, massive by one scalar 0, by three 0 | classes {'wt': 3}
+     (2,1,2) 1, massive by one scalar 0, by three 0 | classes {'U': 1}
+     (6,2,2) 1, massive by one scalar 0, by three 1 | classes {'G': 1}
+     hidden (2L;8) none | classes 
+     hidden (2R;8) none | classes 
+## contents (the 25 contents with SU(4) x SU(2) x SU(2)R, corrected rule)
+    SU(8) | SU(2) x SU(2) | ('B', 16, 11, 676, 1, 0) 0 | ups by Higgs {('w', 1): 2} | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 16 0 | left-right (2L, 4, 2R) {(1, 4, 2): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 2.4e+15, string 3.0e+17, 1/a weak 39.8, SU(4) 48.5: off +8.8 (+22 %)
+    SU(8) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 66, 279, 1, 0) 0 | ups by Higgs none | our vacuum: spare d 3 spare doublets 2 hidden-charged (2L), (2R) 16 0 | left-right (2L, 4, 2R) {(1, 4, 2): 3, (1, 6, 1): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 5, (2, 6, 2): 1} | M_R 2.6e+15, string 3.0e+17, 1/a weak 37.9, SU(4) 47.1: off +9.2 (+24 %)
+    SU(8) | SU(2) | ('B', 16, 66, 2449, 2, 0) 0 | ups by Higgs {('w', 1): 4, ('wt', 1): 3} | our vacuum: spare d 0 spare doublets 0 hidden-charged (2L), (2R) 16 48 | left-right (2L, 4, 2R) {(1, 1, 2): 48, (1, 4, 2): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 7.4e+11, string 3.6e+17, 1/a weak 26.5, SU(4) 49.2: off +22.7 (+86 %)
+    SU(8) | - | ('B', 16, 77, 2323, 2, 0) 0 | ups by Higgs {('t', 1): 2, ('wt', 1): 1} | our vacuum: spare d 4 spare doublets 3 hidden-charged (2L), (2R) 0 16 | left-right (2L, 4, 2R) {(1, 1, 2): 16, (1, 4, 2): 3, (1, 6, 1): 5, (2, -4, 1): 3, (2, 1, 2): 3, (2, 6, 2): 1} | M_R 1.3e+12, string 3.1e+17, 1/a weak 35.5, SU(4) 42.5: off +7.0 (+20 %)
+    SU(8) | SU(2) x SU(2) x SU(2) | ('B', 16, 77, 2382, 2, 0) 0 | ups by Higgs {('t', 1): 6, ('w', 1): 2, ('wt', 1): 1} | our vacuum: spare d 0 spare doublets 3 hidden-charged (2L), (2R) 16 32 | left-right (2L, 4, 2R) {(1, -4, 1): 8, (1, 1, 2): 32, (1, 4, 1): 8, (1, 4, 2): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 3, (2, 6, 2): 1} | M_R 1.2e+13, string 3.5e+17, 1/a weak 28.9, SU(4) 40.3: off +11.4 (+39 %)
+    SU(2) x SU(6) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 235, 279, 2, 1) 5 | ups by Higgs none | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 48 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (1, 6, 1): 3, (2, 1, 1): 48, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 1.0e+16, string 3.1e+17, 1/a weak 36.4, SU(4) 47.4: off +11.1 (+30 %)
+    SU(2) x SU(6) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 239, 279, 0, 1) 5 | ups by Higgs none | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 0 8 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 8, (1, 6, 1): 3, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 1.8e+13, string 2.9e+17, 1/a weak 40.1, SU(4) 45.7: off +5.6 (+14 %)
+    SU(8) | SU(2) x SU(2) | ('B', 16, 11, 676, 1, 0) 5 | ups by Higgs none | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 0 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 5.7e+12, string 3.0e+17, 1/a weak 39.2, SU(4) 48.9: off +9.6 (+25 %)
+    SU(8) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 66, 279, 1, 0) 5 | ups by Higgs none | our vacuum: spare d 3 spare doublets 5 hidden-charged (2L), (2R) 0 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (1, 6, 1): 3, (2, 1, 2): 5, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 8.6e+12, string 3.2e+17, 1/a weak 35.1, SU(4) 45.6: off +10.5 (+30 %)
+    SU(8) | SU(2) | ('B', 16, 66, 2449, 2, 0) 5 | ups by Higgs {('w', 1): 2, ('wt', 1): 2} | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 48 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (2, 1, 1): 48, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 1.2e+16, string 3.1e+17, 1/a weak 36.8, SU(4) 48.5: off +11.7 (+32 %)
+    SU(8) | SU(2) | ('B', 16, 77, 2326, 0, 0) 0 | ups by Higgs {('wt', 1): 1, ('wtt', 1): 2} | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 24 24 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 24, (1, 6, 1): 3, (2, 1, 1): 24, (2, 1, 2): 2, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 8.7e+14, string 3.2e+17, 1/a weak 35.0, SU(4) 46.8: off +11.8 (+34 %)
+    SU(8) | SU(2) x SU(2) x SU(2) | ('B', 16, 77, 2382, 2, 0) 5 | ups by Higgs {('t', 1): 6} | our vacuum: spare d 0 spare doublets 3 hidden-charged (2L), (2R) 32 24 | left-right (2L, 4, 2R) {(1, -4, 1): 8, (1, -4, 2): 3, (1, 1, 2): 16, (1, 4, 1): 8, (2, 1, 1): 32, (2, 1, 2): 3, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 2.8e+15, string 3.2e+17, 1/a weak 35.0, SU(4) 44.6: off +9.6 (+27 %)
+    SU(2) x SU(6) | SU(2) | ('B', 16, 235, 280, 1, 1) 0 | ups by Higgs {('t', 1): 6} | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 20 12 | left-right (2L, 4, 2R) {(1, 1, 2): 12, (1, 4, 2): 3, (1, 6, 1): 3, (2, -4, 1): 3, (2, 1, 1): 20, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 1.2e+15, string 3.1e+17, 1/a weak 37.5, SU(4) 46.9: off +9.4 (+25 %)
+    SU(8) | SU(3) | ('B', 16, 66, 228, 1, 0) 0 | ups by Higgs {('w', 1): 4, ('wtt', 1): 1} | our vacuum: spare d 1 spare doublets 0 hidden-charged (2L), (2R) 32 8 | left-right (2L, 4, 2R) {(1, -4, 1): 8, (1, 1, 2): 16, (1, 4, 1): 8, (1, 4, 2): 3, (1, 6, 1): 3, (2, -4, 1): 3, (2, 1, 1): 32, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 1.8e+15, string 3.2e+17, 1/a weak 34.9, SU(4) 42.6: off +7.7 (+22 %)
+    SU(8) | SU(2) | ('B', 16, 66, 280, 1, 0) 0 | ups by Higgs {('wtt', 1): 3} | our vacuum: spare d 0 spare doublets 2 hidden-charged (2L), (2R) 16 0 | left-right (2L, 4, 2R) {(1, 4, 2): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 5, (2, 6, 2): 1} | M_R 3.2e+15, string 3.0e+17, 1/a weak 38.4, SU(4) 48.6: off +10.2 (+27 %)
+    SU(8) | - | ('B', 16, 77, 2323, 0, 0) 0 | ups by Higgs {('t', 1): 2, ('wt', 1): 1, ('wtt', 1): 3} | our vacuum: spare d 1 spare doublets 3 hidden-charged (2L), (2R) 8 40 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 40, (1, 6, 1): 2, (2, 1, 1): 8, (2, 1, 2): 4, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 8.9e+10, string 3.8e+17, 1/a weak 24.7, SU(4) 46.1: off +21.5 (+87 %)
+    SU(8) | SU(2) x SU(2) | ('B', 16, 77, 2329, 2, 0) 0 | ups by Higgs {('t', 1): 4} | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 16 16 | left-right (2L, 4, 2R) {(1, 1, 2): 16, (1, 4, 2): 3, (1, 6, 1): 1, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 5.8e+14, string 3.1e+17, 1/a weak 37.5, SU(4) 48.0: off +10.5 (+28 %)
+    SU(2) x SU(2) x SU(6) | - | ('B', 16, 428, 1021, 0, 0) 0 | ups by Higgs {('wtt', 1): 3} | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 8 18 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 18, (2, 1, 1): 8, (2, 1, 2): 4, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 1.7e+14, string 3.1e+17, 1/a weak 36.2, SU(4) 48.7: off +12.5 (+35 %)
+    SU(2) x SU(6) | SU(2) | ('B', 16, 235, 280, 1, 1) 5 | ups by Higgs {('t', 1): 4} | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 12 20 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 20, (1, 6, 1): 3, (2, 1, 1): 12, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 9.6e+13, string 3.1e+17, 1/a weak 36.3, SU(4) 46.2: off +9.9 (+27 %)
+    SU(8) | SU(3) | ('B', 16, 66, 228, 1, 0) 5 | ups by Higgs {('w', 1): 2} | our vacuum: spare d 2 spare doublets 1 hidden-charged (2L), (2R) 16 32 | left-right (2L, 4, 2R) {(1, -4, 1): 8, (1, -4, 2): 3, (1, 1, 2): 32, (1, 4, 1): 8, (1, 6, 1): 3, (2, 1, 1): 16, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 1.3e+12, string 3.6e+17, 1/a weak 27.4, SU(4) 34.5: off +7.1 (+26 %)
+    SU(8) | SU(2) | ('B', 16, 66, 280, 1, 0) 5 | ups by Higgs {('wtt', 1): 2} | our vacuum: spare d 0 spare doublets 5 hidden-charged (2L), (2R) 0 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (2, 1, 2): 5, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 2.5e+13, string 3.1e+17, 1/a weak 36.4, SU(4) 48.8: off +12.5 (+34 %)
+    SU(8) | - | ('B', 16, 77, 2323, 0, 0) 5 | ups by Higgs {('t', 1): 2, ('wt', 1): 1, ('wtt', 1): 3} | our vacuum: spare d 1 spare doublets 4 hidden-charged (2L), (2R) 40 8 | left-right (2L, 4, 2R) {(1, 1, 2): 8, (1, 4, 2): 3, (1, 6, 1): 2, (2, -4, 1): 3, (2, 1, 1): 40, (2, 1, 2): 4, (2, 6, 2): 1} | M_R 1.0e+16, string 3.1e+17, 1/a weak 36.8, SU(4) 47.8: off +11.0 (+30 %)
+    SU(8) | SU(2) x SU(2) | ('B', 16, 77, 2329, 2, 0) 5 | ups by Higgs {('t', 1): 4} | our vacuum: spare d 0 spare doublets 1 hidden-charged (2L), (2R) 16 16 | left-right (2L, 4, 2R) {(1, -4, 2): 3, (1, 1, 2): 16, (1, 6, 1): 1, (2, 1, 1): 16, (2, 1, 2): 1, (2, 4, 1): 3, (2, 6, 2): 1} | M_R 5.8e+14, string 3.1e+17, 1/a weak 37.5, SU(4) 48.0: off +10.5 (+28 %)
+    SU(2) x SU(6) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 235, 279, 2, 1) 0 | ups by Higgs none | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 16 48 | left-right (2L, 4, 2R) {(1, 1, 2): 48, (1, 4, 2): 3, (1, 6, 1): 3, (2, -4, 1): 3, (2, 1, 1): 16, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 8.8e+10, string 3.9e+17, 1/a weak 23.0, SU(4) 44.5: off +21.6 (+94 %)
+    SU(2) x SU(6) | SU(2) x SU(2) x SU(2) x SU(2) | ('B', 16, 239, 279, 0, 1) 0 | ups by Higgs none | our vacuum: spare d 3 spare doublets 1 hidden-charged (2L), (2R) 8 0 | left-right (2L, 4, 2R) {(1, 4, 2): 3, (1, 6, 1): 3, (2, -4, 1): 3, (2, 1, 1): 8, (2, 1, 2): 1, (2, 6, 2): 1} | M_R 5.7e+14, string 2.9e+17, 1/a weak 40.1, SU(4) 46.6: off +6.5 (+16 %)
+## prune, order 0 of the list
+== D17 ('B', 16, 77, 2323, 2, 0) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | -
+  to be kept (number, one scalar, three scalars): {'(2,1,2)': (11, 8, 11), '(6,2,2)': (1, 0, 1), 'hidden (2L;8)': (16, 16, 16), 'hidden (2R;8)': (16, 0, 16), '(0, 0, 0, 1, 1)': (2, 2, 2), '(0, 0, 1, 0, 1)': (5, 2, 2), '(1, 0, 0, 1, 0)': (5, 2, 2), '(1, 0, 1, 0, 0)': (2, 2, 2)}
+  large scalars 25 of them hidden 4 | chunk 0 (0: finished) | classes {'U': 6, 't': 7, 'w': 9, 'wt': 1, 'wtt': 2} | D term -0.125 | roots, rank left 24 9 | (6,1,1) 9, massive by one scalar 0, by three 6
+## prune, order 1 of the list
+== D17 ('B', 16, 77, 2323, 2, 0) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | -
+  to be kept (number, one scalar, three scalars): {'(2,1,2)': (11, 8, 11), '(6,2,2)': (1, 0, 1), 'hidden (2L;8)': (16, 16, 16), 'hidden (2R;8)': (16, 0, 16), '(0, 0, 0, 1, 1)': (2, 2, 2), '(0, 0, 1, 0, 1)': (5, 2, 2), '(1, 0, 0, 1, 0)': (5, 2, 2), '(1, 0, 1, 0, 0)': (2, 2, 2)}
+  large scalars 23 of them hidden 4 | chunk 0 (0: finished) | classes {'wtt': 2, 'wt': 1, 'w': 3, 't': 5, 'U': 12} | D term 0.052 | roots, rank left 24 9 | (6,1,1) 9, massive by one scalar 0, by three 5
+## final
+== D17 ('B', 16, 77, 2323, 2, 0) 0 SU(2) x SU(2) x SU(2) x SU(4) | SU(8) | -
+  V1 [[3, 3, 3, 3, 3, -3, 9, 3], [3, 3, 3, 3, 3, 3, 3, 3], [6, 0, -12, -6, 0, 0, 0, 0]] V2 [[0, 0, 0, -6, 6, 0, 0, 0], [3, 3, 3, 3, 3, 3, 3, 3], [-3, 3, 3, 3, -3, 3, 3, 3]] d [[0, 0, 0, 0, 0, 2, 0, 2], [0, 0, 0, 0, 2, -2, 2, 2], [0, 0, 0, 2, -2, 0, 0, 0]] phase 2
+  tachyons in the three phases [0, 0, 0] ; cubic sums 2e-14; depth in w, wt, wtt by block [[26, 30, 30], [32, 32, 36], [14, 22, 18]]
+  net families of label 0 and 1 (Q u d L e): [3, 3, 3, 3, 3, 0, 0, 0, 0, 0] ; breakers {'U': 4, 'w': 1, 'wtt': 2}
+   large scalar wtt copies 1  8.0
+   large scalar wtt copies 1  8.0
+   large scalar wt copies 1  8.0
+   large scalar w copies 1  8.0
+   large scalar w copies 1  8.0
+   large scalar w copies 1  8.0
+   large scalar t copies 1  8.0
+   large scalar t copies 1  8.0
+   large scalar t copies 1  8.0
+   large scalar t copies 3  8.0
+   large scalar t copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1  8.0
+   large scalar U copies 1 hidden 8.0
+   large scalar U copies 1 hidden 8.0
+   large scalar U copies 1 hidden 8.0
+   large scalar U copies 1 hidden 8.0
+  with the breaker: scalars on 30 breakers on 7 | visible roots left 8 of them with Y 0 | hidden roots 8 | rank 8
+  light at first order (number, all): {'(0, 0, 0, -3)': (16, 16), 'n': (93, 237), '(0, 0, 0, 3)': (16, 16), 'e': (3, 5), 'L': (6, 16), 'H': (3, 13), 'u': (3, 5), 'd': (9, 14), '(0, 1, 1, 5)': (1, 1), 'd*': (6, 11), '(1, 0, 1, -5)': (1, 1), 'Q': (3, 6)}
+  masses from each Higgs component: {'up': {('t', 1): 2, ('t', 0): 3, ('wt', 1): 1, ('wtt', 0): 5}, 'down': {('t', 0): 5, ('wt', 1): 2, ('wt', 0): 1, ('wtt', 0): 5, ('wtt', 1): 1}, 'lepton': {('t', 1): 2, ('t', 0): 3, ('wt', 0): 2, ('wt', 1): 1, ('wtt', 0): 6}}
+   Q: 6 against 3 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   u: 5 against 2 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   d: 14 against 11 mirrors; pairs without mass after one scalar 6, after three large ones too 2
+   L: 16 against 13 mirrors; pairs without mass after one scalar 3, after three large ones too 0
+   e: 5 against 2 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   Q*: 3 against 6 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   u*: 2 against 5 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   d*: 11 against 14 mirrors; pairs without mass after one scalar 6, after three large ones too 2
+   H: 13 against 16 mirrors; pairs without mass after one scalar 3, after three large ones too 0
+   e*: 2 against 5 mirrors; pairs without mass after one scalar 0, after three large ones too 0
+   neutral fermions with weak right-handed isospin of sign 1 (nu^c or mirrors, neutral members of (2,1,2) are not here): 5, joined at first order to a partner 5; labels {0: 5}
+   neutral fermions with weak right-handed isospin of sign -1 (nu^c or mirrors, neutral members of (2,1,2) are not here): 2, joined at first order to a partner 2; labels {0: 2}
+## stairs
+everything spare at one mass m:
+   m 1e13: M_R 8.3e+11, string 3.1e+17, 1/a weak 37.4, SU(4) 40.2: off +2.8 (+7 %)
+   m 1e14: M_R 2.4e+12, string 3.0e+17, 1/a weak 39.7, SU(4) 42.9: off +3.2 (+8 %)
+   m 1e15: M_R 7.0e+12, string 2.9e+17, 1/a weak 41.9, SU(4) 45.5: off +3.6 (+9 %)
+   m 1e16: M_R 2.0e+13, string 2.8e+17, 1/a weak 44.1, SU(4) 48.2: off +4.0 (+9 %)
+   m 1e17: M_R 5.9e+13, string 2.7e+17, 1/a weak 46.4, SU(4) 50.8: off +4.5 (+10 %)
+four sextets lighter, where the forces meet:
+   m 1.0e+12: four sextets at 1.7e+07 | M_R 1.3e+11, string 3.2e+17, common 1/a 35.2 | m = v^3 / Ms^2 gives v / Ms 0.01; for the four 0.0004: 39 times less
+   m 1.0e+13: four sextets at 7.0e+07 | M_R 3.4e+11, string 3.1e+17, common 1/a 37.4 | m = v^3 / Ms^2 gives v / Ms 0.03; for the four 0.0006: 52 times less
+   m 1.0e+14: four sextets at 2.8e+08 | M_R 8.7e+11, string 3.0e+17, common 1/a 39.6 | m = v^3 / Ms^2 gives v / Ms 0.07; for the four 0.0010: 71 times less
+   m 3.2e+14: four sextets at 5.7e+08 | M_R 1.4e+12, string 2.9e+17, common 1/a 40.7 | m = v^3 / Ms^2 gives v / Ms 0.10; for the four 0.0012: 82 times less
+   m 1.0e+15: four sextets at 1.1e+09 | M_R 2.2e+12, string 2.9e+17, common 1/a 41.9 | m = v^3 / Ms^2 gives v / Ms 0.15; for the four 0.0016: 97 times less
+   m 3.2e+15: four sextets at 2.2e+09 | M_R 3.5e+12, string 2.8e+17, common 1/a 43.0 | m = v^3 / Ms^2 gives v / Ms 0.22; for the four 0.0020: 113 times less
+   m 1.0e+16: four sextets at 4.4e+09 | M_R 5.7e+12, string 2.8e+17, common 1/a 44.1 | m = v^3 / Ms^2 gives v / Ms 0.33; for the four 0.0025: 132 times less
+   m 3.2e+16: four sextets at 8.7e+09 | M_R 9.1e+12, string 2.8e+17, common 1/a 45.2 | m = v^3 / Ms^2 gives v / Ms 0.48; for the four 0.0032: 154 times less
+   m 1.0e+17: four sextets at 1.7e+10 | M_R 1.4e+13, string 2.7e+17, common 1/a 46.3 | m = v^3 / Ms^2 gives v / Ms 0.71; for the four 0.0040: 181 times less
+the coupling at M_Z of the strong force moved by its error (1/a 8.5 -> 8.4, 8.6), m 1e16:
+   8.4: four sextets at 7.4e+09, M_R 5.9e+12
+   8.6: four sextets at 2.6e+09, M_R 5.4e+12
+## old rule against new rule over the 63 contents of layer B
+contents 63 light changes in 32 up changes in 8 max up before Counter({1: 29, 0: 22, 2: 12}) now Counter({1: 29, 0: 22, 2: 12})

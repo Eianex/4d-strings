@@ -169,3 +169,5 @@ Las fuerzas señalan la débil derecha con M_R cerca de 10¹⁰ GeV. La condici�
 | N130 | apartado: igual |
 | Los otros 10 contenidos con SU(4) | en reserva: cargas sueltas sin encerrar |
 | Débil derecha a 10¹⁰ GeV sin supercompañeras | abierto: es lo que piden las fuerzas |
+
+**Corrección, 31 de diciembre de 2026 (build-deep, R17581).** El hueco calculado aquí para el campo que rompe la débil derecha vale solo para la primera traslación E6 × SU(3) con el cierre de familias de build-notachyon. Con otras traslaciones, el bloque con débil derecha llega a 26, 30 y 30 en vez de 20, y el campo que rompe puede vivir en ese bloque sin gastar profundidad oculta. Ver [build-deep](build-deep.md).

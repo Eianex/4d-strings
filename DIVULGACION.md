@@ -1,6 +1,114 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimonovena entrada): un muelle y una cuña, dos etiquetas que no se mezclan y un examen suspendido con honor
+## Lo último (31 de diciembre, vigésima entrada): un examen con la nota puesta antes, un freno que se puede refutar y tríos que hay que tratar por igual
+
+**En una frase.** Tenemos cuerdas sin supersimetría que ya no se caen y traen justo tres familias, pero sus fuerzas no se juntan; y el freno que sujeta la intensidad de las fuerzas aguanta un paso más. *Ningún número medido sale todavía.*
+
+### 1. Cerrar la puerta con pozos
+
+La **supersimetría** da a cada partícula una compañera que nadie ha visto. Queremos cuerdas sin ella. El peligro es el **taquión**, la señal de que el vacío se cae.
+
+**Paso 1. Qué es la profundidad.** Imagina un suelo con clavos puestos en orden. Pisas en un sitio cualquiera y mides la distancia al clavo más cercano. Esa distancia al cuadrado es la *profundidad*. La medimos en unidades pequeñas, de 1/36, para que salgan números enteros.
+
+**Paso 2. La regla.** La cuerda tiene tres suelos de estos, y el taquión puede entrar por tres puertas. Cada una se cierra si
+
+> profundidad 1 + profundidad 2 + profundidad 3 = 72 o más.
+
+**Paso 3. Un ejemplo.** En la cuerda que llamamos D16, la primera puerta suma
+
+> 26 + 36 + 22 = 84.
+
+84 es mayor que 72: *cerrada*. Las otras dos también dan 84.
+
+El primer suelo es el nuestro: ahí viven las fuerzas que conocemos. Creíamos que su profundidad no pasaba de 20. *Era un error nuestro, por mirar un solo tipo.* Puede llegar a 36, aunque las tres familias solo aparecen de 30 para abajo.
+
+### 2. Una carga pide su contraria
+
+Estas cuerdas traen una fuerza débil de más, la de la mano derecha, que en la naturaleza no se ve. Hay que apagarla encendiendo un campo con carga.
+
+Encender una carga sola cuesta energía, como cargar un condensador. Si hay otra igual y contraria, el coste se anula: +1 − 1 = 0. **Así que ese campo necesita un espejo.** D16 lo tiene.
+
+D16 cae por otra cosa. Una fuerza escondida agarra partículas que también sienten nuestra fuerza débil y no las deja pesar. *Las habríamos visto.* Su sucesora, **D17**, corrige eso.
+
+### 3. El examen: ¿se juntan las fuerzas?
+
+La intensidad de cada fuerza se mide con un número, α. Usamos 1/α: cuanto más grande, más débil. A las energías de los aceleradores, 1/α vale unos 30 para la fuerza débil y 8,5 para la de color. Al subir la energía esos números cambian y, en la escala de la cuerda, *deberían coincidir.*
+
+**Paso 1. Cada partícula empuja.** Las que tienen color acercan las dos fuerzas. Las que sienten la débil las separan. Para saber el resultado hay que saber cuánto pesan.
+
+**Paso 2. De dónde sale la masa.** Una partícula pesa al cruzarse con campos encendidos. Cada campo multiplica por 0,17, un tamaño que estimamos *antes* de calcular nada. Si hacen falta 5 campos:
+
+> 0,17 × 0,17 × 0,17 × 0,17 × 0,17 = 0,00014
+
+La escala de la cuerda es de unos 3 × 10¹⁷ GeV *(un GeV es más o menos la masa de un protón)*. Así que esa partícula pesa 0,00014 × 3 × 10¹⁷, unos 4 × 10¹³ GeV.
+
+**Paso 3. La nota, puesta de antemano.** Aprobamos si las dos fuerzas quedan a menos de 1 unidad. En D17:
+
+> 42,3 − 37,6 = 4,7. **Suspenso.**
+
+Una carga de la propia D17 mejora la cosa hasta 3,4. Sigue siendo suspenso, y además deja tres parejas de partículas sin masa.
+
+**Paso 4. La cuerda contraria.** Buscamos otra con más partículas de color, D18. Se pasa: entre 3,7 y 9,8 unidades *por el otro lado.* A D17 le falta color ligero y a D18 le sobra.
+
+**Lo que hemos aprendido.** Hay dos reglas detrás:
+
+1. **Un Higgs nunca viene solo.** Nace de una pieza que se parte en dos, y la otra mitad es una partícula de color.
+2. **El campo que apaga la fuerza derecha solo puede casar tres de esas partículas, una por familia.** Las demás se quedan ligeras.
+
+Con esas reglas, el punto justo está en 5 o 6 partículas de color ligeras. *Es un objetivo que esta mañana no conocíamos.*
+
+### 4. Un freno que se puede refutar
+
+El **dilatón** es el mando del volumen de todas las fuerzas. En la entrega anterior lo sujetamos con un muelle, que es una fuerza escondida, y una cuña, que es una constante pequeña. Faltaba un paso: el mundo que salía tenía energía negativa, y el nuestro la tiene casi cero.
+
+**Subimos la energía y el freno aguanta.** El mando se mueve un 1 % como mucho. *Aviso:* que la energía quede en cero lo ponemos nosotros, afinando unas 97 cifras. Eso no lo explica nadie todavía.
+
+Cada fuerza escondida pide un volumen distinto. Una hermana de la fuerza de color, con sus mismas tres cargas, pide 1/α entre 22 y 26, si la cuerda lleva dos copias de nuestras fuerzas. Es una estimación y puede fallar en dos unidades.
+
+**¿Cómo se podría tumbar?**
+
+- *Con las ondas del Big Bang.* Un comienzo demasiado violento soltaría el freno. Su huella se mide con un número, r. Hoy sabemos que r es menor que 0,036. Con este freno tendría que ser menor que una billonésima. *Si alguien mide r = 0,001, el freno cae,* salvo que la cuña fuera otra en aquel momento.
+- *Con la materia oscura.* La compañera más ligera, si no se desintegra, sobraría: entre cien y diez millones de veces más de lo que hay. Así que la próxima cuerda debe dejar que se desintegre.
+
+**Lo que falta.** En nuestras cuerdas no hemos encontrado quién sube la energía. Tampoco tenemos una con la cuña comprobada.
+
+### 5. Los dos tríos
+
+La fuerza escondida del freno sale mejor *rompiendo otra más grande.* Pero siempre se quedaban ligeras dos partículas. Hoy sabemos por qué.
+
+**Paso 1.** Hay seis piezas, en dos grupos de tres. Dentro de cada trío, las tres piezas se dan masa juntas: hacen falta las tres.
+
+**Paso 2.** Para llegar a tres familias añadimos una operación que se repite tres veces y vuelve al principio. A cada pieza le toca un número, 0, 1 o 2, y solo se queda la que saca un 0.
+
+**Paso 3.** Los tres números de un trío tienen que sumar 0, 3 o 6. Prueba todas las maneras:
+
+| Números | Suma | Se quedan |
+|---|---:|---:|
+| 0, 0, 0 | 0 | las tres |
+| 1, 1, 1 | 3 | ninguna |
+| 2, 2, 2 | 6 | ninguna |
+| 0, 1, 2 | 3 | **una** |
+
+Con el último reparto queda una sola, sin sus dos compañeras, y ya no puede pesar pronto. *Es lo que pasaba en las cuatro cuerdas miradas, una vez por trío:* dos tríos, dos partículas tardías. La próxima operación tiene que tratar igual a las tres.
+
+### 6. Lo que hemos corregido hoy
+
+- Dimos por bueno un punto de equilibrio de la cuerda M68 y *no lo era*. Al programa le faltaba un signo. Cae todo lo que contamos de él.
+- Usábamos una lista de uniones de tres campos con 252 de más, de 8830. No conservaban el movimiento. Algunas cuentas antiguas con esa lista están *sin repetir*.
+- Un primer cálculo decía que D17 juntaba sus fuerzas. Ponía demasiado pesadas algunas partículas. *No las junta.*
+
+### 7. ¿Cuánto hay que creerse?
+
+- **La puerta del taquión y las tres familias:** por código, en la primera aproximación.
+- **El espejo, los tríos y la regla de tres:** a mano. Las listas, por código.
+- **El examen de las fuerzas:** por código, con el tamaño 0,17 estimado.
+- **El freno:** a mano y en un modelo de juguete. La tabla de fuerzas escondidas es una estimación.
+- **Que D18 no tenga ningún equilibrio bueno:** no está demostrado; hemos mirado ocho clases.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** El freno con un campo de materia aguanta la subida: [arXiv:0802.1137](https://arxiv.org/abs/0802.1137). Inflación y supersimetría: [hep-th/0411011](https://arxiv.org/abs/hep-th/0411011). Partículas de color ligeras que juntan las fuerzas en la cuerda: [hep-th/9510094](https://arxiv.org/abs/hep-th/9510094).
+
+## 31 de diciembre (decimonovena entrada): un muelle y una cuña, dos etiquetas que no se mezclan y un examen suspendido con honor
 
 **En una frase.** Hemos encontrado una manera más sencilla de sujetar el mando del volumen de las fuerzas, y una regla que explica por qué se nos caen los mundos sin supersimetría. *Varios candidatos se han quedado por el camino, y ningún número medido sale todavía.*
 

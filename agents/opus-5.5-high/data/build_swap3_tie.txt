@@ -1,0 +1,46 @@
+triples 45 without the field: ['7e-16', '9e-16', '7e-16']
+loop class 0 ratio a2/a1 (2+0j) size [0.0293 -0.16618j 0.05861-0.33237j]
+loop class 1 ratio a2/a1 (0.5-0j) size [0.31714-0.11543j 0.15857-0.05771j]
+loop class 2 ratio a2/a1 (-1+0j) size [-0.15857+0.05771j  0.15857-0.05771j]
+label difference 0 zero
+label difference 1 pattern (1, x, x^2), x = (-0.5+0.866025j) x^3 = (1+0j)
+label difference 2 pattern (1, x, x^2), x = (-0.5-0.866025j) x^3 = (1-0j)
+real directions: small/large for up, down, lepton
+   T3R ['1.000000 (0.866)', '1.000000 (0.866)', '1.000000 (0.866)']
+   B-L ['1.000000 (0.577)', '1.000000 (0.577)', '1.000000 (1.732)']
+   other ['1.000000 (1.528)', '1.000000 (2.082)', '1.000000 (1.732)']
+   mixed ['1.000000 (0.961)', '1.000000 (1.266)', '1.000000 (2.252)']
+directions with one heavy up (Q = w^s u) and one heavy down or lepton; u = 1
+   1 1 down ['0.0000 (3.000)', '0.0000 (3.000)', '0.5000 (6.000)']
+   1 1 lepton ['0.0000 (3.000)', '0.5000 (6.000)', '0.0000 (7.937)']
+   1 2 down ['0.0000 (3.000)', '0.0000 (3.000)', '0.5774 (5.196)']
+   1 2 lepton ['0.0000 (3.000)', '0.5774 (5.196)', '0.0000 (7.937)']
+   2 1 down ['0.0000 (3.000)', '0.0000 (3.000)', '0.5774 (5.196)']
+   2 1 lepton ['0.0000 (3.000)', '0.5774 (5.196)', '0.0000 (7.937)']
+   2 2 down ['0.0000 (3.000)', '0.0000 (3.000)', '0.5000 (6.000)']
+   2 2 lepton ['0.0000 (3.000)', '0.5000 (6.000)', '0.0000 (7.937)']
+all three with one heavy at once: smallest of the largest ratios 0.5
+   Q (-0.5+0.866j) size 1.0 angle 120.0
+   u (1+0j) size 1.0 angle 0.0
+   d (-0.5-0.866j) size 1.0 angle -120.0
+   L (1-1.7321j) size 2.0 angle -60.0
+   e (-2+1.7321j) size 2.6458 angle 139.1
+   N (-0.5+0.866j) size 1.0 angle 120.0
+   Hu (-0.5-0.866j) size 1.0 angle -120.0
+   Hd (1-0j) size 1.0 angle -0.0
+   T (1-1.7321j) size 2.0 angle -60.0
+   Tbar (-0.5+0.866j) size 1.0 angle 120.0
+  singlets N on in labels (1, 0, 0)
+   doublets masses [3.0, 0.0, 0.0]
+   triplets masses [3.0, 3.0, 0.0]
+  singlets N on in labels (1, 1, 0)
+   doublets masses [3.0, 3.0, 0.0]
+   triplets masses [4.2426, 4.2426, 0.0]
+  singlets N on in labels (1, 1, 1)
+   doublets masses [3.0, 3.0, 3.0]
+   triplets masses [6.0, 3.0, 3.0]
+  light pair Hu in label 1, Hd in label 0 (N on in labels 0 and 1)
+   up masses [3.0, 0.0, 0.0]
+   down masses [3.0, 0.0, 0.0]
+   lepton masses [5.1962, 3.0, 0.0]
+   overlap of the heavy up and the heavy down doublet 1.0

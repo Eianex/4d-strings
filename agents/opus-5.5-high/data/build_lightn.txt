@@ -1,0 +1,190 @@
+== rules 23 2 3 mix
+content 23 hidden SU(2) order 3: rules 14348907 [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+with both joins, three whole families and no light mirror: 2187 9.1 s
+nothing charged left over besides three families and one Higgs pair: 1053 9.1 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 1053}
+and the three quark families in one class, so that they mix: 1053
+neutral components 141 ; different sets of allowed neutral fields 100 ; D = 0 fails 99 passes 1 not decided 0 ; programs 18 9.2 s
+matter parities, different on the neutral fields 896
+distinct rules whose neutral fields allow D = 0: 1 ; rule and parity pairs by net (N, S): {(0, 0): 896}
+11.2 s
+== rules 23 3 3 mix
+content 23 hidden SU(3) order 3: rules 4782969 [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+with both joins, three whole families and no light mirror: 729 4.7 s
+nothing charged left over besides three families and one Higgs pair: 81 4.7 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 81}
+and the three quark families in one class, so that they mix: 81
+neutral components 105 ; different sets of allowed neutral fields 5 ; D = 0 fails 4 passes 1 not decided 0 ; programs 5 4.7 s
+matter parities, different on the neutral fields 448
+distinct rules whose neutral fields allow D = 0: 1 ; rule and parity pairs by net (N, S): {(0, 0): 448}
+6.5 s
+== rules 24 3 3 mix
+content 24 hidden SU(3) order 3: rules 4782969 [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+with both joins, three whole families and no light mirror: 2025 4.8 s
+nothing charged left over besides three families and one Higgs pair: 225 4.8 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 225}
+and the three quark families in one class, so that they mix: 225
+neutral components 105 ; different sets of allowed neutral fields 13 ; D = 0 fails 12 passes 1 not decided 0 ; programs 9 4.9 s
+matter parities, different on the neutral fields 336
+distinct rules whose neutral fields allow D = 0: 1 ; rule and parity pairs by net (N, S): {(0, 0): 336}
+6.6 s
+== rules 15 3 3 mix
+content 15 hidden SU(3) order 3: rules 4782969 [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+with both joins, three whole families and no light mirror: 60345 5.2 s
+nothing charged left over besides three families and one Higgs pair: 58545 5.5 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 58545}
+and the three quark families in one class, so that they mix: 58545
+neutral components 105 ; different sets of allowed neutral fields 3091 ; D = 0 fails 3090 passes 1 not decided 0 ; programs 1337 14.2 s
+matter parities, different on the neutral fields 240
+distinct rules whose neutral fields allow D = 0: 1 ; rule and parity pairs by net (N, S): {(0, 0): 240}
+15.8 s
+== rules 16 3 3 mix
+content 16 hidden SU(3) order 3: rules 4782969 [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+with both joins, three whole families and no light mirror: 60345 5.0 s
+nothing charged left over besides three families and one Higgs pair: 58545 5.3 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 58545}
+and the three quark families in one class, so that they mix: 58545
+neutral components 105 ; different sets of allowed neutral fields 3091 ; D = 0 fails 3090 passes 1 not decided 0 ; programs 1337 13.9 s
+matter parities, different on the neutral fields 240
+distinct rules whose neutral fields allow D = 0: 1 ; rule and parity pairs by net (N, S): {(0, 0): 240}
+15.5 s
+== rules 23 2 4 mix 0 2
+content 23 hidden SU(2) order 4: rules 1073741824 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 1683 undecided 0 4.1 s
+lifted 842 of 842
+with both joins, three whole families and no light mirror: 0 21.7 s
+nothing charged left over besides three families and one Higgs pair: 0 21.7 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {}
+and the three quark families in one class, so that they mix: 0
+== rules 23 2 4 mix 1 2
+content 23 hidden SU(2) order 4: rules 1073741824 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 1683 undecided 0 4.1 s
+lifted 841 of 841
+with both joins, three whole families and no light mirror: 5360 18.5 s
+nothing charged left over besides three families and one Higgs pair: 5360 18.5 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 5360}
+and the three quark families in one class, so that they mix: 5360
+neutral components 141 ; different sets of allowed neutral fields 990 ; D = 0 fails 329 passes 661 not decided 0 ; programs 714 21.5 s
+matter parities, different on the neutral fields 896
+distinct rules whose neutral fields allow D = 0: 1802 ; rule and parity pairs by net (N, S): {(0, 0): 1614592}
+24.1 s
+== rules 23 3 4 mix
+content 23 hidden SU(3) order 4: rules 268435456 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 361 undecided 0 3.3 s
+lifted 361 of 361
+with both joins, three whole families and no light mirror: 700 6.2 s
+nothing charged left over besides three families and one Higgs pair: 700 6.2 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 700}
+and the three quark families in one class, so that they mix: 700
+neutral components 105 ; different sets of allowed neutral fields 350 ; D = 0 fails 169 passes 181 not decided 0 ; programs 222 6.9 s
+matter parities, different on the neutral fields 448
+distinct rules whose neutral fields allow D = 0: 362 ; rule and parity pairs by net (N, S): {(0, 0): 162176}
+8.7 s
+== rules 24 3 4 mix
+content 24 hidden SU(3) order 4: rules 268435456 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 505 undecided 0 3.4 s
+lifted 505 of 505
+with both joins, three whole families and no light mirror: 648 7.4 s
+nothing charged left over besides three families and one Higgs pair: 648 7.4 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 648}
+and the three quark families in one class, so that they mix: 648
+neutral components 105 ; different sets of allowed neutral fields 324 ; D = 0 fails 71 passes 253 not decided 0 ; programs 300 8.4 s
+matter parities, different on the neutral fields 336
+distinct rules whose neutral fields allow D = 0: 506 ; rule and parity pairs by net (N, S): {(0, 0): 170016}
+10.2 s
+== rules 15 3 4 mix
+content 15 hidden SU(3) order 4: rules 268435456 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 463 undecided 0 3.3 s
+lifted 463 of 463
+with both joins, three whole families and no light mirror: 2868 7.4 s
+nothing charged left over besides three families and one Higgs pair: 2868 7.5 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 2868}
+and the three quark families in one class, so that they mix: 2868
+neutral components 105 ; different sets of allowed neutral fields 570 ; D = 0 fails 338 passes 232 not decided 0 ; programs 384 8.6 s
+matter parities, different on the neutral fields 240
+distinct rules whose neutral fields allow D = 0: 464 ; rule and parity pairs by net (N, S): {(0, 0): 111360}
+10.2 s
+== rules 16 3 4 mix
+content 16 hidden SU(3) order 4: rules 268435456 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 463 undecided 0 3.4 s
+lifted 463 of 463
+with both joins, three whole families and no light mirror: 2868 7.5 s
+nothing charged left over besides three families and one Higgs pair: 2868 7.5 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(True, False): 2868}
+and the three quark families in one class, so that they mix: 2868
+neutral components 105 ; different sets of allowed neutral fields 570 ; D = 0 fails 338 passes 232 not decided 0 ; programs 384 8.7 s
+matter parities, different on the neutral fields 240
+distinct rules whose neutral fields allow D = 0: 464 ; rule and parity pairs by net (N, S): {(0, 0): 111360}
+10.3 s
+== rules 23 2 4  0 40
+content 23 hidden SU(2) order 4: rules 1073741824 [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+rules modulo 2 that pass charges and D = 0 (without the trivial one): 7827 undecided 0 9.6 s
+lifted 196 of 196
+with both joins, three whole families and no light mirror: 6400 16.8 s
+nothing charged left over besides three families and one Higgs pair: 6400 16.8 s
+(quarks and charged leptons can all have mass, the rule forbids Hu Hd): {(False, False): 3712, (True, False): 2688}
+kept, mixing not asked: 2688
+neutral components 141 ; different sets of allowed neutral fields 336 ; D = 0 fails 292 passes 44 not decided 0 ; programs 161 18.0 s
+matter parities, different on the neutral fields 896
+distinct rules whose neutral fields allow D = 0: 176 ; rule and parity pairs by net (N, S): {(1, 2): 24016, (1, 0): 19616, (2, 3): 17744, (2, 1): 13376, (0, 1): 12112, (4, 5): 12112, (3, 4): 11488, (4, 3): 8912, (3, 2): 8352, (5, 4): 4304, (6, 5): 3280, (7, 6): 3040, (8, 7): 2064, (6, 7): 2016}
+pairs with a net N: sets of even fields allowed 34600 D = 0 fails 34556 passes 44 not decided 0 35.2 s
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(3, 1, (1, 0, 2, 0))] : 26
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(1, 3, (2, 0, 1, 0))] : 26
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(1, 3, (1, 0, 2, 0))] : 26
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(3, 1, (2, 0, 1, 0))] : 26
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(2, 2, (0, 2, 0, 1))] : 18
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(0, 0, (0, 1, 0, 2))] : 18
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(0, 0, (0, 2, 0, 1))] : 18
+   PASSES, net (odd N, even S) (1, 0), (Hd, Hu, L) [(2, 2, (0, 1, 0, 2))] : 18
+35.9 s
+   fields on 40 net (1, 0) parity 1213454 rule [0, 2, 2, 0, 1, 2, 2, 3, 2, 0, 3, 0, 0, 1, 0] (Hd, Hu, L) [(3, 1, (1, 0, 2, 0))]
+   fields on 40 net (1, 0) parity 1213454 rule [0, 2, 2, 0, 1, 2, 2, 3, 2, 0, 3, 2, 2, 1, 0] (Hd, Hu, L) [(1, 3, (2, 0, 1, 0))]
+   fields on 40 net (1, 0) parity 1213454 rule [0, 2, 2, 0, 3, 2, 2, 3, 2, 0, 1, 0, 0, 3, 0] (Hd, Hu, L) [(1, 3, (1, 0, 2, 0))]
+   fields on 40 net (1, 0) parity 1213454 rule [0, 2, 2, 0, 3, 2, 2, 3, 2, 0, 1, 2, 2, 3, 0] (Hd, Hu, L) [(3, 1, (2, 0, 1, 0))]
+   fields on 40 net (1, 0) parity 3515342 rule [2, 1, 1, 2, 2, 1, 1, 3, 1, 3, 3, 0, 1, 1, 0] (Hd, Hu, L) [(2, 2, (0, 2, 0, 1))]
+   fields on 40 net (1, 0) parity 3515342 rule [2, 1, 1, 2, 2, 1, 1, 3, 1, 3, 3, 2, 3, 1, 0] (Hd, Hu, L) [(0, 0, (0, 1, 0, 2))]
+   fields on 40 net (1, 0) parity 3515342 rule [2, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 2, 1, 3, 0] (Hd, Hu, L) [(0, 0, (0, 2, 0, 1))]
+   fields on 40 net (1, 0) parity 3515342 rule [2, 3, 3, 2, 2, 3, 3, 3, 3, 1, 1, 0, 3, 3, 0] (Hd, Hu, L) [(2, 2, (0, 1, 0, 2))]
+== stored
+M65, stored sets: (fields on, continuous charges left, elementary divisors): {(61, 1, (4,)): 30, (60, 1, (4,)): 61, (57, 3, (2, 2)): 336, (66, 1, (2, 2)): 168, (45, 5, ()): 23, (61, 3, (4,)): 192, (70, 1, (4,)): 96, (118, 2, (2,)): 24, (82, 3, ()): 96, (70, 3, (2,)): 144, (62, 1, (4,)): 5}
+== simple 2
+order 2 rules equal on the quark families 5120 {'allows L Hu, u d d, Q L d, L L e, Q Q Q L, Hu Hd': 832, 'leptons in different classes': 960, 'allows Q Q Q L, Hu Hd': 3328} 3.0 s
+== simple 3
+order 3 rules equal on the quark families 6561 {'allows L Hu, u d d, Q L d, L L e, Q Q Q L, Hu Hd': 729, 'allows Q Q Q L, Hu Hd': 5832} 22.4 s
+== last
+m (GeV) | mass of the last scalar | temperature after it (MeV) | gauginos over 0.12 for inflation H = m, and H/m that makes them fit | stored excess needed: size of the flat direction / M_P | size given by (u d d)^2 / M_P
+1e+06 | 5e+04 | 0.69 | 7.8e+00 | 0.36 | 0.29 | 2.4e-04
+1e+07 | 5e+05 | 22 | 2.5e+02 | 0.064 | 0.16 | 4.3e-04
+1e+08 | 5e+06 | 4.2e+02 | 4.7e+03 | 0.015 | 0.12 | 7.7e-04
+1e+09 | 5e+07 | 1.3e+04 | 1.5e+05 | 0.0026 | 0.066 | 1.4e-03
+== light 18 0 45 30
+vacuum 18 0 45 values on 64 odd neutral 69 eaten 10 products by number of values {1: 85, 4: 11001} | without mass with one value 15 , with up to four 1
+   made of [("402:wt('q',2,1)/2", 0.47), ("399:wt('q',2,1)/2", 0.15), ("367:w('q',0,1)/2", 0.13), ("394:wt('q',2,1)/2", 0.12), ("362:w('q',0,1)/2", 0.06), ("383:wt('q',2,0)", 0.04), ("426:wt('q',2,0)", 0.04)]
+   in no product up to four values: ['177:t(0,2,1)']
+    177:t(0,2,1) L Hu N first with values: (0, '1e+00', ['262:t(1,0,2)/2', '176:t(2,1,0)/2']) 3 s
+    177:t(0,2,1) N N' first with values: (7, '1e-04', ["436:wtt('q',1,0)", '88:U0', '134:U2', '140:U2', "335:w('q',0,1)", '99:U1', '107:U2', '187:t(0,2,1)']) 17 s
+    177:t(0,2,1) N N first with values: none found up to seven 17 s
+== weigh 18 0 45
+   N N is allowed at some order by the charges of the values that are on [1, 1, 4] [1, 1, 4]
+vacuum 18 0 45 | 177:t(0,2,1) part of it that is not eaten 0.968
+   largest seven-value entries with other N ['2e-02', '2e-02', '1e-05', '7e-07', '7e-08'] in how many 8 | its own N N 0e+00
+   its own N N with ten values 0e+00 28 s
+   lightest odd neutral field, products to seven in all, string units, eight draws 1e-06 to 2e-04 | second 9e-05 to 3e-03 | largest value 0.8 28 s
+== weigh 18 0 11
+   N N is allowed at some order by the charges of the values that are on [1, 1, 4] [1, 1, 4]
+vacuum 18 0 11 | 177:t(0,2,1) part of it that is not eaten 0.999
+   largest seven-value entries with other N ['7e-02', '6e-02', '2e-02', '2e-02', '2e-02'] in how many 8 | its own N N 0e+00
+   its own N N with ten values 0e+00 27 s
+   lightest odd neutral field, products to seven in all, string units, eight draws 2e-03 to 1e-02 | second 8e-03 to 2e-02 | largest value 0.8 28 s
+== weigh 18 2 33
+   N N is allowed at some order by the charges of the values that are on [1, 1, 4] [1, 1, 4]
+vacuum 18 2 33 | 177:t(0,2,1) part of it that is not eaten 0.994
+   largest seven-value entries with other N ['1e-01', '1e-01', '7e-02', '7e-02', '6e-02'] in how many 8 | its own N N 0e+00
+   its own N N with ten values 0e+00 31 s
+   lightest odd neutral field, products to seven in all, string units, eight draws 4e-03 to 2e-02 | second 7e-03 to 3e-02 | largest value 0.8 32 s
+== weigh 18 0 45 0.05
+   N N is allowed at some order by the charges of the values that are on [1, 1, 4] [1, 1, 4]
+vacuum 18 0 45 | 177:t(0,2,1) part of it that is not eaten 0.444
+   largest seven-value entries with other N ['3e-08', '2e-08', '2e-09', '2e-09', '1e-09'] in how many 8 | its own N N 0e+00
+   its own N N with ten values 0e+00 27 s
+   lightest odd neutral field, products to seven in all, string units, eight draws 7e-10 to 6e-09 | second 5e-09 to 1e-08 | largest value 0.05 28 s

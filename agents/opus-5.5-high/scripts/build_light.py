@@ -13,8 +13,8 @@ import sys
 import time
 
 import numpy as np
-from build_onlyus import LAM, Str, parity_of_bosons
 from build_onetop import Two  # noqa: F401  the stored list of strings asks for it here
+from build_onlyus import LAM, Str
 
 
 class Group:
@@ -147,6 +147,13 @@ def ward(g, M, seed=0, tries=40):
         c = g.strength(np.array(rows), seed)
         bad, seen = max(bad, abs((np.array(sg) * c).sum()) / max(abs(c).max(), 1e-9)), seen + 1
     return bad, seen
+
+
+
+def even(S):
+    """proton parity asked with PAR=number: 1 for the odd fields; without PAR none"""
+    h = os.environ.get("PAR")
+    return next(p for q, p in S.good() if q == int(h)) if h else None
 
 
 UNIT = 2 * 4 * np.pi / 25 / (192 * np.pi**2)                                      # |S|^2 in M_P^2 per unit of x (x.P = - trace), 1/alpha = 25
@@ -493,12 +500,11 @@ class Vacuum:
         return float(sum(c)), 9.7 / 2 * sum(FIVE.get(k, 0) * max(0, z - (k == "L")) for k, z in v.zero.items())
 
 
-def survey(path, i, secs=40, seed=0, out=None, cap=.2, start=.08, least=.05, parity=None):
+def survey(path, i, secs=40, seed=0, out=None, cap=.2, start=.08, least=.05):
     """exact points of one string and what stays without mass in each"""
     t0 = time.time()
     S = Str(path, int(i))
-    par = next(p for h, p in S.good() if h == int(parity)) if parity else None
-    s = Sys(S, Group(S), par, int(seed))
+    s = Sys(S, Group(S), even(S), int(seed))
     m = Masses(s)
     print("string", i, "states", len(s.E), "terms", {n: len(x[0]) for n, x in s.terms.items()}, "net", m.net, "joins", {q: [S.s.tag(S.fa[s.E[x[0]]]) for x in v] for q, v in s.join.items()}, "; seconds", round(time.time() - t0, 1), flush=True)
     rng, t0, k, L = np.random.default_rng(int(seed)), time.time(), 0, []
@@ -560,7 +566,7 @@ def score(v, want=.5, one=0.):
 def climb(path, i, points, which=0, secs=45, seed=0, most=4, out=None, want=.5, one=0., cap=.2, least=.05):
     """from one exact point along the directions that D = 0, F = 0 and the massless Higgs leave free, towards a lower cost and a larger top"""
     S = Str(path, int(i))
-    s = Sys(S, Group(S), None, int(seed))
+    s = Sys(S, Group(S), even(S), int(seed))
     m = Masses(s)
     s.most, s.mu, want, one = int(most), m, float(want), float(one)
     p = np.load(points)[int(which)]
@@ -571,7 +577,10 @@ def climb(path, i, points, which=0, secs=45, seed=0, most=4, out=None, want=.5, 
     s.B[off] = 0
     s.n = s.B.shape[1]
     y = np.r_[(s.B.T @ p).real, (s.B.T @ p).imag]
-    at = lambda y: Vacuum(m, s.B @ (y[:s.n] + 1j * y[s.n:]), True)
+
+    def at(y):
+        return Vacuum(m, s.B @ (y[:s.n] + 1j * y[s.n:]), True)
+
     y, e = newton(s, y, float(cap))
     v = at(y)
     f, t, a = score(v, want, one)
@@ -614,6 +623,147 @@ def climb(path, i, points, which=0, secs=45, seed=0, most=4, out=None, want=.5, 
     return v
 
 
+def exact(path, i, point, which=0, seed=0, cap=.3, out=None, secs=100, higgs=1, par=None, least=.05):
+    """the six-field terms switched on little by little from a point that is exact without them"""
+    t0 = time.time()
+    S = Str(path, int(i))
+    s = Sys(S, Group(S), even(S), int(seed))
+    m = Masses(s)
+    p = np.load(point)[int(which)]
+    M, c = s.terms[6]
+    s.mu = m if int(higgs) else None
+    s.ask = [(max(x, key=lambda q: abs(p[q]).max()), float(least)) for x in s.join.values()]
+    y = np.r_[(s.B.T @ p).real, (s.B.T @ p).imag]
+    s.terms[6] = M, c
+    F, _ = s.W(p, False)
+    print("string", i, "six-field push on the point: largest", f"{abs(F).max():.1e}", "; the short terms one by one are of size", f"{np.median(abs(np.concatenate([(c3 * p[M3].prod(1)) / np.maximum(abs(p[M3[:, 0]]), 1e-9) for n, (M3, c3) in s.terms.items() if n < 6]))):.1e}", "; seconds", round(time.time() - t0), flush=True)
+    lam, step = 0., .1
+    while lam < 1 and time.time() - t0 < float(secs):
+        new = min(1., lam + step)
+        s.terms[6] = M, c * new
+        z, e = newton(s, y, float(cap), 15, 1e-11)
+        ok = e < 1e-9
+        print("   part of the six-field terms", round(new, 4), "miss", f"{e:.0e}", "moved", f"{np.linalg.norm(z - y):.1e}", "; seconds", round(time.time() - t0), flush=True)
+        if ok:
+            y, lam, step = z, new, step * 2
+        else:
+            step /= 4
+            if step < 1e-3:
+                break
+    p = s.B @ (y[:s.n] + 1j * y[s.n:])
+    if out:
+        np.save(out, np.array([p]))
+    v = Vacuum(m, p, bool(int(higgs)))
+    f, t, a = score(v)
+    print("   reached", lam, "without mass", {q: z for q, z in v.zero.items() if z}, "extra U(1)s", v.extra, "cost", np.round(v.cost(), 1), "top", t[1].round(3), "1/alpha", a.round(1), "lightest", " ".join(f"{k} {x:.0e}" for x, k in sorted(v.items)[:8]))
+
+
+OPS = {"Q u Hu": (("Q", 1, (0, 0, 0, 0)), ("u", 1, (0, 0, 0, 0)), ("L", -1, (0, 0, 0, 0))), "Q d L": (("Q", 1, (0, 0, 0, 0)), ("d", 1, None), ("L", 1, None)), "L L e": (("L", 1, (0, 0, 0, 0)), ("L", 1, None), ("e", 1, None)), "u d d": (("u", 1, (0, 0, 0, 0)), ("d", 1, None), ("d", 1, None))}
+
+
+def rotate(s, k, sg, w):
+    """the states of kind k (sg = -1: its mirrors) and, for each, the combination with weights w that our raising and lowering generators make of it: matrix (states of weight w) x (states of the standard weight)"""
+    S, g = s.S, s.g
+    w0 = sg * np.array(S.K[k])
+    A = np.nonzero((S.w == w0).all(1))[0]
+    if (w0 == np.array(w)).all():
+        return A, A, np.eye(len(A))
+    rw = np.round(g.roots @ S.s.D.T).astype(int)
+    simple = [np.array(x) * z for x in ((0, 0, 2, 0), (2, -1, 0, 0), (-1, 2, 0, 0)) for z in (1, -1)]
+    front = {tuple(w0): (A, np.eye(len(A)))}
+    while tuple(w) not in front:
+        new = {}
+        for x, (C, M) in front.items():
+            for r in simple:
+                y = tuple(np.array(x) + r)
+                D = np.nonzero((S.w == np.array(y)).all(1))[0]
+                if y in front or y in new or not len(D) or sum(abs(np.array(y)[:2])) > 2 or abs(y[2]) > 1:
+                    continue
+                ic, idd = {int(a): i for i, a in enumerate(C)}, {int(a): i for i, a in enumerate(D)}
+                E = np.zeros((len(D), len(C)))
+                for q in np.nonzero((rw == r).all(1))[0]:
+                    for a, b, e in g.R[q]:
+                        if a in ic and b in idd:
+                            E[idd[b], ic[a]] += e
+                new[y] = D, E @ M
+        front |= new
+    return A, front[tuple(w)][0], front[tuple(w)][1]
+
+
+def threes(path, i, point, seed=0, kmax=3, which=0):
+    """the couplings of three light fields at the point: up, Q d L (bottom, or lepton number), L L e (tau, or lepton number), u d d (baryon number), with 0 to kmax values"""
+    S = Str(path, int(i))
+    s = Sys(S, Group(S), even(S), int(seed))
+    m = Masses(s)
+    p = np.load(point)[int(which)]
+    v = Vacuum(m, p, True)
+    print("without mass", {q: z for q, z in v.zero.items() if z}, "extra U(1)s", v.extra)
+    W = {"Q u Hu": ((1, 0, -1, 1), (-1, 0, 0, -4), (0, 0, 1, 3)), "Q d L": ((1, 0, -1, 1), (-1, 0, 0, 2), (0, 0, 1, -3)), "L L e": ((0, 0, -1, -3), (0, 0, 1, -3), (0, 0, 0, 6)), "u d d": ((-1, 0, 0, -4), (1, -1, 0, 2), (0, 1, 0, 2))}
+    out = {}
+    for name, ws in W.items():
+        f, tot = [], 0
+        for (k, sg, _), w in zip(OPS[name], ws, strict=True):
+            A, B, R = rotate(s, k, sg, w)
+            N = v.null[k][0 if sg > 0 else 1]
+            f.append((B, R @ N))
+        for n in range(int(kmax) + 1):
+            R, at = [], []
+            for x in itertools.product(*(range(len(B)) for B, _ in f)):
+                a = [int(B[i]) for (B, _), i in zip(f, x, strict=True)]
+                if S.m.raw[a].sum(0).any() and not n:
+                    continue
+                M = products(S, s.E, n, a) if n else np.zeros((int(S.m.right(a)), 0), int)
+                R += [[*q, *a] for q in M]
+                at += [x] * len(M)
+            if not R:
+                continue
+            N = np.sort(np.searchsorted(s.E, np.array(R)[:, :n]), 1) if n else np.zeros((len(R), 0), int)
+            c = s.g.strength(np.array(R), s.seed) / np.array([np.prod([(x[:q] == x[q]).sum() + 1 for q in range(1, n)]) for x in N])
+            T = np.zeros([len(B) for B, _ in f], complex)
+            np.add.at(T, tuple(np.array(at).T), c * p[N].prod(1))
+            T = np.einsum("abc,ai,bj,ck->ijk", T, *(x for _, x in f))
+            tot = tot + T
+            print("  ", name, "with", n, "values: terms", len(R), "largest among light fields", f"{abs(T).max():.1e}", flush=True)
+        out[name] = tot
+    print("   up masses", np.linalg.svd(out["Q u Hu"][:, :, 0], compute_uv=False).round(5))
+    H = out["Q d L"]                                                              # which light doublet of the four is Hd is free: the one that couples most
+    U, e, V = np.linalg.svd(H.reshape(-1, H.shape[2]), full_matrices=False)
+    print("   Q d L as a map from the four light doublets: strengths", e.round(4), "; L L e", np.linalg.svd(np.moveaxis(out["L L e"], 1, 2).reshape(-1, H.shape[2]), compute_uv=False).round(4))
+    for h in range(min(2, len(V))):
+        x = V[h].conj()
+        print("   if Hd is the doublet number", h + 1, ": down masses", np.linalg.svd(H @ x, compute_uv=False).round(4), "lepton masses", np.linalg.svd(np.einsum("ijk,j->ik", out["L L e"], x), compute_uv=False).round(4))
+    print("   u d d: largest", f"{abs(out['u d d']).max():.1e}")
+    return out
+
+
+def parities(path, i, secs=5, seed=0, total=100, cap=.3, start=.1, least=.05, first_=0):
+    """each proton parity that D = 0 allows: a few exact points, one Higgs pair asked without mass"""
+    S, t0 = Str(path, int(i)), time.time()
+    g = Group(S)
+    for n, (h, par) in enumerate(S.good()):
+        on = S.neu[par[S.fa[S.neu]] == 0]
+        sup = S.support(on)
+        if n < int(first_) or sup is None or np.linalg.matrix_rank(S.X[on][sup], tol=1e-7) < 18:
+            continue
+        if time.time() - t0 > float(total):
+            print("to be continued at", n)
+            break
+        s = Sys(S, g, par, int(seed))
+        if not all(s.join.values()):
+            continue
+        m = Masses(s)
+        s.mu, s.most, rng, t1, L, k = m, int(os.environ.get("MOST", 6)), np.random.default_rng(int(seed)), time.time(), [], 0
+        while time.time() - t1 < float(secs):
+            k += 1
+            s.ask = [(x[int(rng.integers(len(x)))], float(least)) for x in s.join.values()]
+            y, e = newton(s, rng.normal(size=2 * s.n) * float(start), float(cap))
+            if e < 1e-10:
+                v = Vacuum(m, s.B @ (y[:s.n] + 1j * y[s.n:]))
+                L.append((sum(v.cost()) + 5 * v.extra, v, v.yukawa()))
+        L.sort(key=lambda x: x[0])
+        print("parity", n, h, "states", len(s.E), "terms", {q: len(x[0]) for q, x in s.terms.items()}, "starts", k, "points", len(L), *([f"| best cost {np.round(L[0][1].cost(), 1)} extra U(1)s {L[0][1].extra} without mass { {q: z for q, z in L[0][1].zero.items() if z} } top {L[0][2][0]:.0e}; largest top {max(x[2][0] for x in L):.0e}"] if L else []), flush=True)
+
+
 def check(path, *ns):
     for i in map(int, ns):
         S = Str(path, i)
@@ -628,4 +778,4 @@ def check(path, *ns):
 
 if __name__ == "__main__":
     print("==", *sys.argv[1:], flush=True)
-    dict(check=check, first=first, survey=survey, climb=climb)[sys.argv[1]](*sys.argv[2:])
+    dict(check=check, first=first, survey=survey, climb=climb, exact=exact, threes=threes, parities=parities)[sys.argv[1]](*sys.argv[2:])

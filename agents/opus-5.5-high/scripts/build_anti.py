@@ -8,11 +8,16 @@ places N OUT [A B] [e7] : (M in the environment = mother, or 13,26,31) every lin
 odd N IN Q,d,u,e,L [PLACES] [LIMIT] : for the places of IN with these opposites: every sign rule that leaves our forces alone, three net odd families and no net even one: odd and even opposites, and whether the even neutrals pay D = 0
 best N IN [LIMIT]  : one place for each content with two Qbar and three dbar and each table of sectors, after taking out the pairs that the broken bosons eat (string = more than our forces): the most odd Qbar and dbar that an exact parity with D = 0 allows
 still N IN         : unturned fields: for each content how many Q, Qbar, u, ubar of the sector 00, and the lone-sign rule of the report (A.7)
+lock N PLACES      : hidden SU(8): its matter, whether the loose charge is half its number of eights in every sector and at every level (a lost root y in the plane of SU(8) with V.(x + y) and W.(x + y) whole), and D = 0 with it whole
+six N PLACE OUT Q  : (Q = light quark doublet pairs wanted, u and e pairs heavy) ordinary rules of order six (order three with W neutral, times a parity) with SU(8) whole: which pairs may have a large mass, D = 0
+left N IN d,D,H [MAX] : for the sets of six with these light pairs: what the values leave exactly (whole numbers and a finite part), classes of the light fields, masses of quarks and leptons and proton couplings that it allows
+shop [C]           : light contents at m (d, D, Q, u, e pairs beyond one Higgs pair) that join the forces when the brake is a hidden force of size C (8 = SU(8)) without light matter, everything else at the string
 table IN ...      : how many places by numbers of opposites
 """
 import ast
 import collections
 import itertools
+import math
 import os
 import pathlib
 import pickle
@@ -148,7 +153,7 @@ def best(order, inp, limit="50", cap="19"):
             z = sorted(w.values(), key=lambda q: -q.sum()); yes = next((q for q in z[:20] if q.any() and L.flat(X[K["N"][q]], X.sum(0)) is not None), None)
             if yes is not None: out.append((min(v[0], 2), min(v[2], 4), v, int(yes.sum())))
         out.sort(reverse=True); done[sig] += [o, [(v, tuple(len(b) - e_ - x for (_, b), x, e_ in zip(pr, v, ne, strict=True)), n_) for _, _, v, n_ in out[:3]]]
-    hit = 0; print("  after the bosons have eaten: places with two Qbar and three dbar", sum(v[0] for v in done.values() if v[2] or v[2] is None), "| the kinds with too few, or with no parity whose signs let the bosons eat, are not printed")
+    hit = 0; print("  after the bosons have eaten: places with two Qbar and three dbar and some exact parity with D = 0", sum(v[0] for v in done.values() if v[2] or v[2] is None), "| the kinds with too few, or with no parity whose signs let the bosons eat, are not printed")
     print("  most odd (Qbar, dbar) -> places:", dict(sum((C({((v[2][0][0][0], v[2][0][0][2]) if v[2] else "none"): v[0]}) for v in done.values()), C())))
     for s, v in sorted(done.items(), key=lambda t: (-min(t[1][2][0][0][0], 2) if t[1][2] else 0, -t[1][2][0][0][2] if t[1][2] else 0)):
         if not v[2]: continue
@@ -159,14 +164,129 @@ def best(order, inp, limit="50", cap="19"):
 
 def still(order, inp, limit="45"):
     """the five numbers i of a ten under the hidden half SU(5)' of the first E8: what the unturned sector keeps of each"""
-    L = engine(int(order)); O = L.classes(); r = L.comp("E8")[0]; t0 = time.time(); n = C(); memo = {}
+    L = engine(int(order)); t0 = time.time(); n = C(); memo = {}
     for o, k in pickle.load(open(inp, "rb")):
         if time.time() - t0 > float(limit): print("clock"); break
         k = k if k[0] > k[1] else [k[i ^ 1] for i in range(10)]; i, q = o[0], o[4]
         if (i, q, k[0] - k[1]) not in memo:
-            X, lab, sm, g, K = seen(L, o); f = lambda a: sum(1 for j in K[a] if lab[j][0] == 0 and lab[j][1] == 0); h = np.flatnonzero((abs(g[:, 8:]) < 1e-6).all(1)); e = eaten(X, K, sm, g[h]); memo[i, q, 3] = f("Q"), f("Qbar"), len(e["Qbar"]), f("u"), f("ubar"), len(e["ubar"])
+            # each of the five tens: the part of its charge outside our forces, up to a sign (a ten of phase 1/2 gives a field and its opposite)
+            X, lab, sm, g, K = seen(L, o); e = eaten(X, K, sm, g); h = (abs(g[:, 12:]) < 1e-6).all(1); un = [j for j, z in enumerate(lab) if z[0] == 0 and z[1] == 0]; out = lambda v: v - v @ np.linalg.pinv(sm) @ sm
+            tens = lambda a, b: {max(tuple(np.round(z, 3) + 0.), tuple(np.round(-z, 3) + 0.)) for z in [out(X[j]) for j in un if j in set(K[a]) | set(K[b])] + [out(g[j]) for j in e[b] if h[j]]}
+            memo[i, q, 3] = len(tens("Q", "Qbar")), len(tens("u", "ubar"))
         n[(k[1], k[3], k[9]), memo[i, q, 3]] += 1
-    for (a, b), v in sorted(n.items(), reverse=True): print("   opposites Q u e", a, "| unturned Q Qbar boson, u ubar boson", b, "| five in all" if sum(b) == 5 else "| NOT FIVE", "| of kind u", "odd" if sum(b[3:]) % 2 else "even", "x", v)
+    for (a, b), v in sorted(n.items(), reverse=True): print("   opposites Q u e", a, "| unturned tens that leave Q, u and e:", b, "| five in all, those of u", "odd" if b[1] % 2 and sum(b) == 5 else "NOT ODD OR NOT FIVE", "x", v)
+
+
+def whole(L, g, sm):
+    """the hidden force that holds the loose charges: SU(8), or else every hidden SO(8)"""
+    H = [b for b in L.blocks(g) if not (abs(b @ sm.T) > 1e-6).any()]; z = [b for b in H if len(b) == 56]; return z[0] if z else np.vstack([b for b in H if L.name(b)[0] == "SO(8)"])
+
+
+def lock(order, only):
+    L = engine(int(order)); r = L.comp("E8")[0]; O = L.classes()
+    for o in [tuple(map(int, z.split(","))) for z in only.split("/")]:
+        X, lab, sm, g, K = seen(L, o); b = whole(L, g, sm); s = L.simple(b); y6 = 6 * X @ sm[3]; c = np.round(X @ sm[:3].T, 3); q = (y6 + 2 * (c[:, 0] - c[:, 1]) - 3 * c[:, 2]) / 6; half = abs(q - np.round(q)) > 1e-3
+        n = np.round(X @ s.T).astype(int); top = C(tuple(v) for v in n.tolist() if min(v) >= 0 and any(v)); on = n.any(1); a, w = L.VV, [O[0][o[0]], O[1][o[1]], O[2][o[2]]]
+        # the 70 of SU(8): weights of four fundamentals, in the plane of its roots; whole products with the roots of E8 + E8 + E6 = in the lattice
+        S8 = s; A = np.round(S8 @ S8.T); e = [i for i in range(7) if (A[i] == -1).sum() == 1]; ch = [e[0]]
+        while len(ch) < 7: ch.append(next(i for i in range(7) if A[ch[-1], i] == -1 and i not in ch))
+        h = S8[ch]; f1 = np.linalg.solve(h @ h.T, np.eye(7)[0]) @ h; E8_ = [f1]
+        for v in h: E8_.append(E8_[-1] - v)
+        ys = [sum(z) for z in itertools.combinations(E8_, 4)]; R33 = np.vstack([np.hstack([r, np.zeros((len(r), 21))]), np.hstack([np.zeros((len(r), 12)), r, np.zeros((len(r), 9))]), np.hstack([np.zeros((72, 24)), L.comp("E6")[0]])])
+        inside = [v for v in ys if abs(R33 @ v - np.round(R33 @ v)).max() < 1e-6]; Vf, Wf = np.concatenate(a), np.concatenate(w); Y = L.broken(w[0])[o[4]][2]; xs = r[np.round(6 * abs(r @ Y)) == 5]; bad = lambda z: abs(z - round(z)) > 1e-6
+        hit = [1 for x in xs for v in inside if not bad(x @ a[0] + v @ Vf) and not bad(x @ w[0] + v @ Wf)]
+        N = K["N"]; E = N[~on[N]]; f = L.flat(X[E], X.sum(0)); print("place", o, "SU(8) matter (highest weights)", dict(top), "fields of SU(8)", int(on.sum()), "loose", int(half.sum()), "the same fields", bool((on == half).all()), "| of the 70, in the lattice", len(inside), "| pairs (x, y) with both products whole", len(hit), "of", len(xs) * len(inside), "| neutral singlets of SU(8)", len(E), "on with D = 0", None if f is None else len(f), flush=True)
+
+
+def six(order, only, out="", nq="2", limit="50"):
+    """parities with odd families; for each, all numbers modulo three (W neutral, our forces and SU(8) neutral); large mass = both numbers sum to zero"""
+    from build_fewloose import solve
+    L = engine(int(order)); t0 = time.time(); o = tuple(map(int, only.split(","))); X, lab, sm, g, K = seen(L, o); b = whole(L, g, sm); s8 = b; on = (abs(X @ s8.T) > 1e-6).any(1); ours = g[abs(g - g @ np.linalg.pinv(sm[:3]) @ sm[:3]).max(1) < 1e-6]; keep = np.vstack([ours, b])
+    Z = L.integers(np.vstack([X, g, keep])); n = len(X); R, Z = Z[n + len(g):], Z[:n]; k2, k3 = [solve(R, [0] * len(R), q)[1] for q in (2, 3)]; N = K["N"][~on[K["N"]]]; t = X.sum(0)
+    pr = [("Q", "Qbar"), ("u", "ubar"), ("d", "dbar"), ("e", "ebar"), ("L", "Lbar")]; A2 = (Z @ k2.T) % 2; r = (np.arange(2**len(k2))[:, None] >> np.arange(len(k2))) & 1
+    for a, c in pr: f = lambda I: ((r @ A2[I].T) % 2).sum(1); r = r[f(K[a]) - f(K[c]) == len(K[a]) - len(K[c])]
+    P = {}
+    for v in r:
+        p = (Z @ (v @ k2 % 2)) % 2
+        if sum(p[K["Qbar"]]) >= int(nq): P.setdefault(p[np.concatenate([*[K[x] for q in pr for x in q], N])].tobytes(), p)
+    P = [p for p in P.values() if L.flat(X[N[p[N] == 0]], t) is not None]; print("place", o, "parities (kernel 2 to the", len(k2), ")", len(r), "| different on the fields, odd Qbar enough and D = 0:", len(P), "| numbers modulo three: 3 to the", len(k3), round(time.time() - t0), "s", flush=True)
+    # numbers modulo three: first those that keep both Qbar light and pair every ubar, ebar
+    m = len(k3); A3 = (Z @ k3.T) % 3; hist = lambda V: np.stack([(V == v).sum(1) for v in range(3)], 1); good = []
+    for part in range(0, 3**m, 3**10):
+        c = (np.arange(part, min(3**m, part + 3**10))[:, None] // 3**np.arange(m)) % 3; val = lambda I: (c @ A3[I].T) % 3; ok = np.ones(len(c), bool)
+        match = lambda a, z: (lambda h, q: np.minimum(h, q[:, [0, 2, 1]]).sum(1))(hist(val(K[a])), hist(val(K[z])))
+        ok &= match("Q", "Qbar") == len(K["Qbar"]) - int(nq); ok &= match("u", "ubar") == len(K["ubar"]); ok &= match("e", "ebar") == len(K["ebar"])
+        if ok.any(): good.append(c[ok])
+    good = np.vstack(good) if good else np.zeros((0, m), int); print("  numbers with the light Qbar wanted and every ubar, ebar heavy:", len(good), round(time.time() - t0), "s", flush=True); res, tests, memo = {}, 0, {}
+    v3 = (good @ A3.T) % 3
+    for p in P:
+        x = (3 * p[None] + 4 * v3) % 6; h = lambda I: np.stack([(x[:, I] == v).sum(1) for v in range(6)], 1); light = {}
+        for a, z in pr: light[z] = len(K[z]) - np.minimum(h(K[a]), h(K[z])[:, [0, 5, 4, 3, 2, 1]]).sum(1)
+        q = light["Qbar"] == int(nq); q &= (np.isin(x[:, K["Qbar"]], (0, 2, 4)).sum(1) == np.stack([np.minimum((x[:, K["Q"]] == v).sum(1), (x[:, K["Qbar"]] == (-v) % 6).sum(1)) for v in (0, 2, 4)], 1).sum(1)); q &= (light["ubar"] == 0) & (light["ebar"] == 0) & (light["dbar"] <= 7) & (light["Lbar"] <= 4); ev = np.isin(x, (0, 2, 4)); z = K["dbar"]
+        E3 = np.stack([np.minimum((x[:, K["d"]] == v).sum(1), (x[:, z] == (-v) % 6).sum(1)) for v in (0, 2, 4)], 1).sum(1); q &= ev[:, z].sum(1) - E3 == 0            # no even triplet light
+        for i in np.flatnonzero(q):
+            F = N[x[i, N] == 0]; key = F.tobytes()
+            if key not in memo:
+                if time.time() - t0 > float(limit): print("  clock: rules left", int(q.sum())); break
+                f = L.flat(X[F], t) if len(F) else None; memo[key] = None if f is None else F[f]; tests += 1
+            if memo[key] is None: continue
+            hv = sum(int(min((x[i, K["L"]] == v).sum(), (x[i, K["Lbar"]] == (-v) % 6).sum())) for v in (0, 2, 4)); even_h = int(np.isin(x[i, K["Lbar"]], (0, 2, 4)).sum()) - hv
+            on_ = memo[key]; rank = np.linalg.matrix_rank(X[on_], tol=1e-6); stay = int((abs(g @ X[on_].T) < 1e-6).all(1).sum()); res.setdefault((int(light["dbar"][i]), int(light["Lbar"][i]) - even_h, even_h, len(on_), int(rank), stay), []).append((p, v3[i], on_))
+    print("  sets of neutrals tested", tests, "with D = 0", sum(v is not None for v in memo.values()), "| results (light odd d pairs, light odd doublet pairs, light even doublet pairs = Higgs, values on, rank (12 = no U(1) left), roots left whole (64 = ours and SU(8); 56 = ours and two SO(8))):", {k: len(v) for k, v in sorted(res.items())}, round(time.time() - t0), "s")
+    if out: pickle.dump((o, res), open(out, "wb"))
+
+
+def grouper():
+    """group() of build_light25.py, without its imports (they fix the mother)"""
+    m = {"np": np}; b = ast.parse(pathlib.Path(__file__).with_name("build_light25.py").read_text()).body; exec(compile(ast.Module([f for f in b if getattr(f, "name", "") in ("pari", "group")], []), "group", "exec"), m); return m["group"]
+
+
+def exact(L, X, sm, g, on):
+    """classes of all fields modulo the values ON and the roots of our forces and SU(8), hypercharge apart; orders (0 = whole numbers)"""
+    b = whole(L, g, sm); ours = g[abs(g - g @ np.linalg.pinv(sm[:3]) @ sm[:3]).max(1) < 1e-6]; Z = L.integers(np.vstack([X, ours, b])); Z = np.c_[Z, 0 * Z[:, :1]]; n = len(X); at, o = grouper()(Z[:n], [0] * (Z.shape[1] - 1) + [1], np.vstack([Z[n:], Z[on]])); a = at(Z[:n]); return [tuple(int(v) % q if q else int(v) for v, q in zip(r, o, strict=True)) for r in a], o
+
+
+def left(order, inp, want, most="6", limit="50"):
+    from scipy.optimize import linear_sum_assignment as lsa
+    L = engine(int(order)); want = tuple(map(int, want.split(","))); o, res = pickle.load(open(inp, "rb")); X, lab, sm, g, K = seen(L, o); H = np.array([z[2] for z in lab]); seen_, t0 = {}, time.time(); pr = [("Q", "Qbar"), ("u", "ubar"), ("d", "dbar"), ("e", "ebar"), ("L", "Lbar")]
+    sets = {s[2].tobytes(): (s[0], s[2]) for k, v in res.items() if k[:len(want)] == want for s in v}; print("place", o, "light d, doublets", want, "| different sets of values", len(sets))
+    for p, on in sets.values():
+        if time.time() - t0 > float(limit): print("clock"); break
+        a, q = exact(L, X, sm, g, on); mod = lambda v: tuple(int(x) % m if m else int(x) for x, m in zip(v, q, strict=True)); zero = tuple([0] * len(q)); neg = lambda v: mod([-x for x in v]); lines = []; low = {}
+        for x, z in pr:
+            n, m = C((a[i], int(p[i])) for i in K[x]), C((a[i], int(p[i])) for i in K[z]); rest = {}
+            for (c, s), v in m.items(): rest[c, s] = v - min(v, n[neg(c), s])
+            free = {k: v - min(v, m[neg(k[0]), k[1]]) for k, v in n.items()}; low[x], low[z] = {k: v for k, v in free.items() if v}, {k: v for k, v in rest.items() if v}
+        hu = [c for (c, s), v in low["Lbar"].items() if s == 0]; hd = [c for (c, s), v in low["L"].items() if s == 0]
+        for u in hu:
+            def rank(A, B, h):
+                x = [c for (c, s), v in low[A].items() if s for _ in range(v)]; y = [c for (c, s), v in low[B].items() if s for _ in range(v)]; M = np.array([[mod(np.sum([c, d, h], 0)) == zero for d in y] for c in x]) * 1.; i, j = lsa(-M); return int(M[i, j].sum())
+            for h in hd:
+                low3 = [i for i in K["Q"] if (a[i], int(p[i])) in low["Q"]]; first = sum(1 for i in low3 for j in K["u"] for k in K["Lbar"] if (a[k], int(p[k])) == (u, 0) and abs(X[i] + X[j] + X[k] - ((X[i] + X[j] + X[k]) @ np.linalg.pinv(sm[:3]) @ sm[:3])).max() < 1e-4 and abs(H[i] + H[j] + H[k] - 1).max() < 1e-2)
+                udd = any(mod(np.sum([c, d, e], 0)) == zero for (c, _) in low["u"] for (d, _) in low["d"] for (e, _) in low["d"]); lines.append(("ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3)", rank("Q", "u", u), rank("Q", "d", h), rank("L", "e", h), "mu allowed large", mod(np.sum([u, h], 0)) == zero, "first-order tops", first, "u d d by the numbers alone", udd, "Hu", u, "Hd", h))
+        key = str((q, sorted((k, sorted(v.items())) for k, v in low.items()), lines)); seen_.setdefault(key, [0, on, q, low, lines]); seen_[key][0] += 1
+    print("  different results", len(seen_))
+    for n, on, q, low, lines in sorted(seen_.values(), key=lambda t: -max([sum(x[1:4]) for x in t[4]], default=-1))[:int(most)]:
+        print("  x", n, "values on", len(on), "| orders left", q, "| light (class, sign 1 = odd): number", {k: v for k, v in low.items() if v})
+        for x in lines: print("      ", *x)
+
+
+def shop(size="8"):
+    """SM below m, supersymmetric above; one loop; brake as build_pureworld.py with the size C, strength 1/5, 1, 5"""
+    sys.path.append(os.environ.get("PURE", "."))
+
+    import build_pureworld as PW
+    from build_onesize import INV
+    PW.SIZE_OF_FORCE[0] = float(size); S = dict(d=(.4, 0, 1), D=(.6, 1, 0), Q=(.2, 3, 2), u=(1.6, 0, 1), e=(1.2, 0, 0)); w = 1 / np.array([5 / 3, 1, 1]); pts = []
+    for y in np.arange(5, 27, .1):
+        for f in (.2, 1., 5.):
+            m = PW.brake(y, f)
+            if 1e3 <= m < PW.string(y) / 3: T = math.log(PW.string(y) / m); pts.append((y, m, T, *(INV(m) + PW.BS * T / PW.PI2)))
+    pts = np.array(pts); print("control, slope of d, Q as in build_onesize:", S["d"], S["Q"], "| points", len(pts)); res = []
+    for n in itertools.product(range(9), range(5), range(4), range(3), range(3)):
+        s = sum(a * np.array(v) for a, v in zip(n, S.values(), strict=True)) * np.array([5 / 3, 1, 1]); v = (pts[:, 3:] - np.outer(pts[:, 2], s) / PW.PI2) * w - pts[:, :1]; a = abs(v).max(1); i = int(a.argmin()); res.append((round(float(a[i]), 2), n, round(pts[i, 0], 1), f"{pts[i, 1]:.0e}"))
+    print("  contents", len(res), "below 1:", sum(r[0] < 1 for r in res)); show = lambda t, c: print("  ", t, sorted(r for r in res if c(r[1]))[:16])
+    show("(miss, (d, D, Q, u, e), 1/alpha, m) with two Q and no u, e:", lambda n: n[2:] == (2, 0, 0)); show("with two Q, one u, one e:", lambda n: n[2:] == (2, 1, 1)); show("with one Q and no u, e:", lambda n: n[2:] == (1, 0, 0)); show("one Q, all with two to four d:", lambda n: n[2:] == (1, 0, 0) and 1 <= n[0] <= 4); show("no Q:", lambda n: n[2:] == (0, 0, 0)); show("three Q, one u, one e:", lambda n: n[2:] == (3, 1, 1))
 
 
 def table(*files):
@@ -179,4 +299,4 @@ def table(*files):
     for k, v in sorted(n.items(), reverse=True): print("   Qbar dbar ubar ebar Lbar", k, "x", v, "e.g.", e[k])
 
 
-if __name__ == "__main__": {"mothers": mothers, "places": places, "odd": odd, "best": best, "still": still, "table": table}[sys.argv[1]](*sys.argv[2:])
+if __name__ == "__main__": {"mothers": mothers, "places": places, "odd": odd, "best": best, "still": still, "lock": lock, "six": six, "shop": shop, "left": left, "table": table}[sys.argv[1]](*sys.argv[2:])

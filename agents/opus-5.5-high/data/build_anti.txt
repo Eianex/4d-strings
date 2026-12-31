@@ -1,3 +1,5 @@
+# build-anti: outputs of build_anti.py
+## mothers
 strings x blocks 604
 E6     net   0 | tens 3+3 fives 9+9 | by sector 0..5 0/3,3/6 0/0,0/0 3/0,6/3 0/0,0/0 0/0,0/0 0/0,0/0 | 16 strings, e.g. (6, 7, 0, 0)
 E6     net   0 | tens 6+6 fives 18+18 | by sector 0..5 0/3,3/6 0/0,0/0 6/3,15/12 0/0,0/0 0/0,0/0 0/0,0/0 | 6 strings, e.g. (6, 26, 0, 0)
@@ -93,3 +95,296 @@ SU(5)  net  10 | tens 10+0 fives 42+32 | by sector 0..5 5/0,10/4 0/0,4/0 1/0,20/
 SU(5)  net  10 | tens 10+0 fives 26+16 | by sector 0..5 5/0,10/4 4/0,0/0 1/0,12/0 0/0,0/4 0/0,4/8 0/0,0/0 | 6 strings, e.g. (9, 8, 0, 1)
 SU(5)  net  10 | tens 10+0 fives 34+24 | by sector 0..5 5/0,10/4 4/0,0/0 1/0,12/0 0/0,8/12 0/0,4/8 0/0,0/0 | 6 strings, e.g. (9, 21, 0, 0)
 SU(5)  net  12 | tens 12+0 fives 44+32 | by sector 0..5 5/0,10/4 0/0,12/0 3/0,6/0 4/0,4/28 0/0,12/0 0/0,0/0 | 2 strings, e.g. (9, 2, 0, 5)
+SU(5)  net  12 | tens 12+0 fives 37+25 | by sector 0..5 5/0,10/4 6/0,1/6 1/0,20/0 0/0,2/15 0/0,4/0 0/0,0/0 | 6 strings, e.g. (9, 17, 0, 0)
+SU(5)  net  14 | tens 14+0 fives 32+18 | by sector 0..5 5/0,10/4 6/0,0/0 3/0,6/0 0/0,4/14 0/0,12/0 0/0,0/0 | 2 strings, e.g. (9, 19, 0, 5)
+## places 2 (order two), mothers of net six with two or more opposite tens
+mother 9,25,0,3 order 2 hidden SO(12) classes [15, 12, 16] used 12 places 80 4 s
+  places 80 | with two Qbar 24 | two Qbar and three dbar 24 | two Qbar and four dbar 24 | and at most one ubar, ebar 24
+   Qbar dbar ubar ebar Lbar (2, 8, 0, 0, 8) x 8 e.g. (6, 8, 3, 0, 9)
+   Qbar dbar ubar ebar Lbar (2, 7, 0, 0, 8) x 16 e.g. (5, 8, 1, 0, 3)
+   Qbar dbar ubar ebar Lbar (1, 9, 1, 1, 9) x 8 e.g. (10, 9, 3, 0, 9)
+   Qbar dbar ubar ebar Lbar (1, 8, 1, 1, 8) x 32 e.g. (3, 9, 1, 0, 9)
+   Qbar dbar ubar ebar Lbar (0, 4, 2, 2, 12) x 8 e.g. (8, 8, 0, 0, 9)
+   Qbar dbar ubar ebar Lbar (0, 4, 2, 2, 11) x 8 e.g. (8, 8, 0, 0, 0)
+mother 20,18,0,5 order 2 hidden SO(12) classes [18, 13, 16] used 13 places 420 4 s
+  places 420 | with two Qbar 384 | two Qbar and three dbar 384 | two Qbar and four dbar 384 | and at most one ubar, ebar 40
+   Qbar dbar ubar ebar Lbar (4, 8, 0, 0, 4) x 36 e.g. (8, 0, 1, 0, 0)
+   Qbar dbar ubar ebar Lbar (2, 8, 1, 1, 7) x 4 e.g. (9, 8, 0, 1, 3)
+   Qbar dbar ubar ebar Lbar (2, 7, 2, 2, 5) x 16 e.g. (4, 7, 0, 1, 2)
+   Qbar dbar ubar ebar Lbar (2, 6, 2, 2, 6) x 120 e.g. (8, 0, 1, 1, 0)
+   Qbar dbar ubar ebar Lbar (2, 5, 2, 2, 7) x 192 e.g. (4, 6, 1, 0, 2)
+   Qbar dbar ubar ebar Lbar (2, 4, 2, 2, 8) x 16 e.g. (4, 4, 0, 0, 2)
+   Qbar dbar ubar ebar Lbar (0, 4, 4, 4, 8) x 36 e.g. (7, 1, 1, 0, 4)
+mother 20,7,0,1 order 2 hidden SO(10) classes [18, 12, 12] used 12 places 240 3 s
+  places 240 | with two Qbar 40 | two Qbar and three dbar 40 | two Qbar and four dbar 40 | and at most one ubar, ebar 40
+   Qbar dbar ubar ebar Lbar (2, 6, 0, 0, 4) x 8 e.g. (8, 3, 1, 0, 0)
+   Qbar dbar ubar ebar Lbar (2, 5, 0, 0, 5) x 32 e.g. (1, 3, 1, 0, 3)
+   Qbar dbar ubar ebar Lbar (1, 5, 1, 1, 5) x 64 e.g. (5, 0, 1, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 4, 1, 1, 6) x 96 e.g. (4, 4, 1, 0, 2)
+   Qbar dbar ubar ebar Lbar (0, 7, 2, 2, 3) x 32 e.g. (1, 3, 1, 0, 15)
+   Qbar dbar ubar ebar Lbar (0, 4, 2, 2, 6) x 8 e.g. (7, 2, 1, 0, 4)
+mother 7,8,0,3 order 2 hidden SO(10) classes [12, 15, 16] used 15 places 240 3 s
+  places 240 | with two Qbar 32 | two Qbar and three dbar 32 | two Qbar and four dbar 32 | and at most one ubar, ebar 32
+   Qbar dbar ubar ebar Lbar (2, 6, 0, 0, 4) x 16 e.g. (1, 3, 1, 1, 6)
+   Qbar dbar ubar ebar Lbar (2, 4, 0, 0, 6) x 16 e.g. (5, 2, 1, 0, 0)
+   Qbar dbar ubar ebar Lbar (1, 5, 1, 1, 5) x 48 e.g. (2, 10, 0, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 4, 1, 1, 6) x 128 e.g. (5, 10, 1, 0, 0)
+   Qbar dbar ubar ebar Lbar (0, 8, 2, 2, 2) x 16 e.g. (1, 3, 1, 1, 12)
+   Qbar dbar ubar ebar Lbar (0, 6, 2, 2, 4) x 16 e.g. (5, 2, 1, 0, 12)
+mother 7,18,0,3 order 2 hidden SO(12) classes [12, 13, 16] used 13 places 272 3 s
+  places 272 | with two Qbar 48 | two Qbar and three dbar 48 | two Qbar and four dbar 48 | and at most one ubar, ebar 48
+   Qbar dbar ubar ebar Lbar (2, 8, 0, 0, 6) x 48 e.g. (2, 0, 1, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 7, 1, 1, 7) x 16 e.g. (1, 10, 0, 1, 6)
+   Qbar dbar ubar ebar Lbar (1, 6, 1, 1, 8) x 128 e.g. (5, 6, 1, 0, 0)
+   Qbar dbar ubar ebar Lbar (1, 5, 1, 1, 9) x 16 e.g. (5, 10, 3, 0, 0)
+   Qbar dbar ubar ebar Lbar (1, 3, 1, 1, 11) x 16 e.g. (5, 9, 0, 0, 0)
+   Qbar dbar ubar ebar Lbar (0, 6, 2, 2, 8) x 48 e.g. (3, 1, 1, 0, 2)
+mother 7,4,0,1 order 2 hidden E6 classes [12, 9, 12] used 9 places 112 2 s
+  places 112 | with two Qbar 0 | two Qbar and three dbar 0 | two Qbar and four dbar 0 | and at most one ubar, ebar 0
+   Qbar dbar ubar ebar Lbar (1, 9, 1, 1, 9) x 48 e.g. (2, 0, 1, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 8, 1, 1, 10) x 64 e.g. (5, 3, 1, 0, 0)
+mother 7,12,0,0 order 2 hidden SU(6) classes [12, 18, 8] used 18 places 96 2 s
+  places 96 | with two Qbar 0 | two Qbar and three dbar 0 | two Qbar and four dbar 0 | and at most one ubar, ebar 0
+   Qbar dbar ubar ebar Lbar (1, 10, 1, 1, 8) x 16 e.g. (5, 17, 1, 1, 0)
+   Qbar dbar ubar ebar Lbar (1, 9, 1, 1, 9) x 32 e.g. (10, 9, 0, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 8, 1, 1, 10) x 32 e.g. (5, 16, 0, 0, 0)
+   Qbar dbar ubar ebar Lbar (1, 6, 1, 1, 12) x 16 e.g. (5, 17, 1, 0, 0)
+mother 20,6,0,1 order 2 hidden E6 classes [18, 6, 12] used 6 places 112 2 s
+  places 112 | with two Qbar 0 | two Qbar and three dbar 0 | two Qbar and four dbar 0 | and at most one ubar, ebar 0
+   Qbar dbar ubar ebar Lbar (1, 9, 1, 1, 9) x 48 e.g. (5, 0, 1, 0, 4)
+   Qbar dbar ubar ebar Lbar (1, 8, 1, 1, 10) x 64 e.g. (4, 3, 1, 0, 2)
+mother 8,6,0,3 order 2 hidden E6 classes [15, 6, 16] used 6 places 176 2 s
+  places 176 | with two Qbar 0 | two Qbar and three dbar 0 | two Qbar and four dbar 0 | and at most one ubar, ebar 0
+   Qbar dbar ubar ebar Lbar (1, 9, 1, 1, 9) x 48 e.g. (2, 0, 1, 1, 4)
+   Qbar dbar ubar ebar Lbar (1, 8, 1, 1, 10) x 128 e.g. (11, 3, 1, 0, 0)
+mother 5,23,0,0 order 2 hidden SU(7) classes [12, 16, 8] used 16 places 768 2 s
+  places 768 | with two Qbar 192 | two Qbar and three dbar 192 | two Qbar and four dbar 96 | and at most one ubar, ebar 192
+   Qbar dbar ubar ebar Lbar (2, 7, 0, 0, 5) x 96 e.g. (9, 0, 1, 1, 0)
+   Qbar dbar ubar ebar Lbar (2, 3, 0, 0, 9) x 96 e.g. (10, 0, 0, 1, 6)
+   Qbar dbar ubar ebar Lbar (1, 6, 1, 1, 6) x 384 e.g. (10, 0, 0, 0, 1)
+   Qbar dbar ubar ebar Lbar (0, 9, 2, 2, 3) x 96 e.g. (7, 1, 1, 0, 5)
+   Qbar dbar ubar ebar Lbar (0, 5, 2, 2, 7) x 96 e.g. (10, 0, 0, 1, 1)
+mother 5,19,0,3 order 2 hidden SO(12) classes [12, 12, 16] used 12 places 528 3 s
+  places 528 | with two Qbar 352 | two Qbar and three dbar 352 | two Qbar and four dbar 352 | and at most one ubar, ebar 352
+   Qbar dbar ubar ebar Lbar (2, 8, 1, 1, 7) x 88 e.g. (9, 6, 0, 0, 0)
+   Qbar dbar ubar ebar Lbar (2, 6, 1, 1, 9) x 264 e.g. (1, 6, 0, 0, 5)
+   Qbar dbar ubar ebar Lbar (1, 7, 2, 2, 8) x 176 e.g. (1, 6, 0, 0, 1)
+mother 5,25,0,5 order 2 hidden SO(12) classes [12, 12, 16] used 12 places 528 6 s
+  places 528 | with two Qbar 352 | two Qbar and three dbar 352 | two Qbar and four dbar 352 | and at most one ubar, ebar 352
+   Qbar dbar ubar ebar Lbar (2, 8, 1, 1, 7) x 88 e.g. (3, 6, 0, 0, 0)
+   Qbar dbar ubar ebar Lbar (2, 6, 1, 1, 9) x 264 e.g. (4, 6, 1, 0, 6)
+   Qbar dbar ubar ebar Lbar (1, 7, 2, 2, 8) x 176 e.g. (4, 6, 1, 0, 1)
+mother 4,18,0,5 order 2 hidden SO(12) classes [9, 13, 16] used 13 places 388 3 s
+  places 388 | with two Qbar 252 | two Qbar and three dbar 252 | two Qbar and four dbar 252 | and at most one ubar, ebar 252
+   Qbar dbar ubar ebar Lbar (2, 8, 1, 1, 7) x 48 e.g. (3, 3, 0, 1, 0)
+   Qbar dbar ubar ebar Lbar (2, 6, 1, 1, 9) x 204 e.g. (4, 3, 1, 0, 6)
+   Qbar dbar ubar ebar Lbar (1, 7, 2, 2, 8) x 136 e.g. (4, 3, 1, 0, 1)
+mother 9,1,0,3 order 2 hidden E7 classes [15, 6, 16] used 6 places 28 6 s
+  hidden force left by the line: {'E6': 16, 'SU(8)': 12}
+  places 28 | with two Qbar 8 | two Qbar and three dbar 8 | two Qbar and four dbar 8 | and at most one ubar, ebar 8
+   Qbar dbar ubar ebar Lbar (2, 11, 0, 0, 12) x 4 e.g. (8, 5, 0, 0, 9)
+   Qbar dbar ubar ebar Lbar (2, 10, 0, 0, 13) x 4 e.g. (6, 4, 0, 1, 9)
+   Qbar dbar ubar ebar Lbar (1, 10, 1, 1, 13) x 8 e.g. (3, 4, 1, 0, 9)
+   Qbar dbar ubar ebar Lbar (1, 7, 1, 1, 16) x 8 e.g. (13, 5, 1, 1, 9)
+   Qbar dbar ubar ebar Lbar (0, 10, 2, 2, 13) x 4 e.g. (8, 4, 3, 1, 9)
+done
+## places 3, mother 13,26,31, all 24 parts
+  places 3584 | with two Qbar 120 | two Qbar and three dbar 120 | two Qbar and four dbar 120 | and at most one ubar, ebar 120
+   Qbar dbar ubar ebar Lbar (2, 19, 1, 1, 17) x 16 e.g. (82, 16, 1, 1, 1)
+   Qbar dbar ubar ebar Lbar (2, 13, 1, 1, 11) x 20 e.g. (38, 94, 48, 0, 21)
+   Qbar dbar ubar ebar Lbar (2, 12, 1, 1, 12) x 10 e.g. (74, 37, 52, 1, 0)
+   Qbar dbar ubar ebar Lbar (2, 10, 1, 1, 8) x 16 e.g. (77, 7, 18, 2, 15)
+   Qbar dbar ubar ebar Lbar (2, 9, 1, 1, 9) x 4 e.g. (80, 17, 28, 1, 22)
+   Qbar dbar ubar ebar Lbar (2, 7, 1, 1, 5) x 42 e.g. (42, 108, 48, 0, 0)
+   Qbar dbar ubar ebar Lbar (2, 6, 1, 1, 6) x 12 e.g. (2, 108, 48, 1, 9)
+   Qbar dbar ubar ebar Lbar (1, 12, 2, 2, 12) x 20 e.g. (36, 37, 52, 2, 1)
+   Qbar dbar ubar ebar Lbar (1, 11, 2, 2, 13) x 10 e.g. (50, 94, 48, 1, 1)
+   Qbar dbar ubar ebar Lbar (1, 9, 2, 2, 9) x 12 e.g. (50, 19, 30, 1, 1)
+   Qbar dbar ubar ebar Lbar (1, 8, 2, 2, 10) x 8 e.g. (36, 7, 30, 2, 1)
+   Qbar dbar ubar ebar Lbar (1, 6, 2, 2, 6) x 12 e.g. (1, 108, 48, 1, 7)
+   Qbar dbar ubar ebar Lbar (0, 13, 0, 0, 11) x 18 e.g. (34, 4, 48, 2, 3)
+   Qbar dbar ubar ebar Lbar (0, 12, 0, 0, 12) x 42 e.g. (27, 18, 12, 2, 3)
+   Qbar dbar ubar ebar Lbar (0, 11, 0, 0, 7) x 34 e.g. (73, 21, 52, 2, 8)
+   Qbar dbar ubar ebar Lbar (0, 9, 0, 0, 9) x 304 e.g. (13, 43, 6, 1, 4)
+   Qbar dbar ubar ebar Lbar (0, 8, 0, 0, 4) x 4 e.g. (31, 31, 3, 2, 0)
+   Qbar dbar ubar ebar Lbar (0, 7, 0, 0, 11) x 10 e.g. (10, 104, 48, 2, 3)
+   Qbar dbar ubar ebar Lbar (0, 7, 0, 0, 5) x 164 e.g. (73, 4, 24, 0, 8)
+   Qbar dbar ubar ebar Lbar (0, 6, 0, 0, 6) x 518 e.g. (10, 4, 24, 0, 3)
+   Qbar dbar ubar ebar Lbar (0, 6, 0, 0, 3) x 12 e.g. (22, 33, 18, 0, 4)
+   Qbar dbar ubar ebar Lbar (0, 5, 0, 0, 7) x 102 e.g. (31, 12, 48, 1, 0)
+   Qbar dbar ubar ebar Lbar (0, 5, 0, 0, 4) x 124 e.g. (31, 27, 30, 2, 0)
+   Qbar dbar ubar ebar Lbar (0, 4, 0, 0, 5) x 48 e.g. (19, 33, 18, 1, 7)
+   Qbar dbar ubar ebar Lbar (0, 4, 0, 0, 2) x 256 e.g. (34, 13, 18, 0, 3)
+   Qbar dbar ubar ebar Lbar (0, 3, 0, 0, 3) x 1256 e.g. (22, 29, 18, 1, 4)
+   Qbar dbar ubar ebar Lbar (0, 2, 0, 1, 2) x 148 e.g. (37, 75, 30, 1, 8)
+   Qbar dbar ubar ebar Lbar (0, 2, 0, 0, 1) x 362 e.g. (31, 10, 12, 0, 0)
+## places 2 e7, mother 10,15,52 (strings of build-noexo)
+  places 35 | with two Qbar 34 | two Qbar and three dbar 34 | two Qbar and four dbar 34 | and at most one ubar, ebar 4
+   Qbar dbar ubar ebar Lbar (4, 9, 1, 1, 6) x 4 e.g. (13, 5, 0, 0, 4)
+   Qbar dbar ubar ebar Lbar (3, 8, 2, 2, 7) x 3 e.g. (6, 5, 3, 1, 3)
+   Qbar dbar ubar ebar Lbar (3, 7, 2, 2, 8) x 12 e.g. (4, 5, 3, 0, 2)
+   Qbar dbar ubar ebar Lbar (2, 8, 3, 3, 7) x 12 e.g. (4, 5, 3, 0, 9)
+   Qbar dbar ubar ebar Lbar (2, 7, 3, 3, 8) x 3 e.g. (5, 5, 1, 1, 4)
+   Qbar dbar ubar ebar Lbar (1, 6, 4, 4, 9) x 1 e.g. (14, 5, 2, 0, 3)
+## still: the five unturned tens, counted by ten
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 24
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 40
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 16
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 4
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 4
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 8
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 8
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 4
+   opposites Q u e (4, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 36
+   opposites Q u e (2, 2, 2) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 36
+   opposites Q u e (2, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 308
+   opposites Q u e (2, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 4
+   opposites Q u e (0, 4, 4) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 36
+== 20,18,0,5
+   opposites Q u e (4, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 36
+   opposites Q u e (2, 2, 2) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 36
+   opposites Q u e (2, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 308
+   opposites Q u e (2, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 4
+   opposites Q u e (0, 4, 4) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 36
+== 20,7,0,1
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 24
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 16
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 32
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 128
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 24
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (0, 5) | five in all, those of u odd x 16
+== 5,19,0,3
+   opposites Q u e (2, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 80
+   opposites Q u e (2, 1, 1) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 248
+   opposites Q u e (2, 1, 1) | unturned tens that leave Q, u and e: (0, 5) | five in all, those of u odd x 24
+   opposites Q u e (1, 2, 2) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 16
+   opposites Q u e (1, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 160
+== 5,23,0,0
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 64
+   opposites Q u e (2, 0, 0) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 128
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 80
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 256
+   opposites Q u e (1, 1, 1) | unturned tens that leave Q, u and e: (0, 5) | five in all, those of u odd x 48
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (4, 1) | five in all, those of u odd x 16
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (2, 3) | five in all, those of u odd x 128
+   opposites Q u e (0, 2, 2) | unturned tens that leave Q, u and e: (0, 5) | five in all, those of u odd x 48
+## best (after the swallowed pairs)
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 32}
+mother 7,8,0,3 order 2 places with two Qbar and three dbar 32 kinds 4 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 48}
+mother 7,18,0,3 order 2 places with two Qbar and three dbar 48 kinds 11 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 24 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {(1, 3): 8, (1, 4): 16}
+   4 places, e.g. (5, 8, 1, 0, 3) opposites Q d u e L (2, 7, 0, 0, 8) eaten Q u d e L (0, 0, 1, 0, 0) SO(8)/SU(2)/SU(2)/SU(2)/SU(4)/SU(7) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 4, 0, 4), (1, 0, 2, 0, 4), 86) ((1, 0, 1, 0, 3), (1, 0, 5, 0, 5), 96) 
+   12 places, e.g. (5, 8, 5, 0, 3) opposites Q d u e L (2, 7, 0, 0, 8) eaten Q u d e L (0, 0, 1, 0, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 4, 0, 4), (1, 0, 2, 0, 4), 86) ((1, 0, 1, 0, 3), (1, 0, 5, 0, 5), 96) 
+   2 places, e.g. (6, 8, 3, 0, 9) opposites Q d u e L (2, 8, 0, 0, 8) eaten Q u d e L (0, 0, 0, 0, 0) SO(8)/SU(2)/SU(2)/SU(3)/SU(3)/SU(7) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 3, 0, 3), (1, 0, 5, 0, 5), 100) 
+   6 places, e.g. (6, 8, 7, 0, 9) opposites Q d u e L (2, 8, 0, 0, 8) eaten Q u d e L (0, 0, 0, 0, 0) SO(8)/SU(2)/SU(3)/SU(3)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 3, 0, 3), (1, 0, 5, 0, 5), 100) 
+mother 9,25,0,3 order 2 places with two Qbar and three dbar 24 kinds 4 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 5 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {(1, 5): 1, 'none': 3, (1, 7): 4}
+   1 places, e.g. (8, 5, 0, 0, 9) opposites Q d u e L (2, 11, 0, 0, 12) eaten Q u d e L (0, 0, 0, 0, 0) SO(8)/SU(11)/SU(2)/SU(3) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 7, 0, 3), (1, 0, 4, 0, 9), 88) 
+   3 places, e.g. (8, 5, 4, 0, 9) opposites Q d u e L (2, 11, 0, 0, 12) eaten Q u d e L (0, 0, 0, 0, 0) SO(8)/SU(2)/SU(3)/SU(3)/SU(8) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 7, 0, 3), (1, 0, 4, 0, 9), 104) 
+   1 places, e.g. (6, 4, 0, 1, 9) opposites Q d u e L (2, 10, 0, 0, 13) eaten Q u d e L (0, 0, 0, 0, 0) E6/SO(8)/SU(4)/SU(5) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 5, 0, 5), (1, 0, 5, 0, 8), 50) 
+mother 9,1,0,3 order 2 places with two Qbar and three dbar 8 kinds 4 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 194 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {(0, 2): 16, (0, 1): 12, (0, 0): 6, (1, 1): 84, 'none': 190, (0, 4): 48, (1, 2): 16, (1, 3): 12}
+   3 places, e.g. (8, 2, 1, 0, 0) opposites Q d u e L (4, 8, 0, 0, 4) eaten Q u d e L (1, 0, 0, 0, 0) SO(10)/SO(8)/SU(2)/SU(3)/SU(5) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 3, 0, 0), (2, 0, 5, 0, 4), 158) 
+   9 places, e.g. (8, 2, 5, 0, 0) opposites Q d u e L (4, 8, 0, 0, 4) eaten Q u d e L (1, 0, 0, 0, 0) SO(8)/SO(8)/SU(2)/SU(2)/SU(5) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 3, 0, 0), (2, 0, 5, 0, 4), 126) 
+   2 places, e.g. (4, 7, 0, 1, 9) opposites Q d u e L (2, 7, 2, 2, 5) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(4)/SU(6)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 2, 0, 1), (1, 1, 5, 1, 4), 120) ((0, 0, 4, 0, 2), (2, 1, 3, 1, 3), 124) 
+   6 places, e.g. (4, 7, 4, 1, 9) opposites Q d u e L (2, 7, 2, 2, 5) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(4)/SU(4) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 2, 0, 1), (1, 1, 5, 1, 4), 168) ((0, 0, 3, 0, 0), (2, 1, 4, 1, 5), 162) 
+   2 places, e.g. (4, 7, 0, 1, 2) opposites Q d u e L (2, 7, 2, 2, 5) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(4)/SU(6)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 2, 0, 1), (1, 1, 5, 1, 4), 120) ((0, 0, 4, 0, 2), (2, 1, 3, 1, 3), 124) 
+   6 places, e.g. (4, 7, 4, 1, 2) opposites Q d u e L (2, 7, 2, 2, 5) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(4)/SU(4) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 2, 0, 1), (1, 1, 5, 1, 4), 168) ((0, 0, 3, 0, 0), (2, 1, 4, 1, 5), 162) 
+   36 places, e.g. (4, 6, 5, 0, 9) opposites Q d u e L (2, 5, 2, 2, 7) eaten Q u d e L (0, 1, 0, 1, 0) SO(10)/SO(8)/SU(2)/SU(2)/SU(4) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 1, 0, 2), (1, 1, 4, 1, 5), 148) ((0, 0, 1, 0, 2), (2, 1, 4, 1, 5), 138) 
+   12 places, e.g. (4, 6, 1, 0, 2) opposites Q d u e L (2, 5, 2, 2, 7) eaten Q u d e L (0, 1, 0, 1, 0) SO(10)/SO(8)/SU(2)/SU(3)/SU(5) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 1, 0, 2), (1, 1, 4, 1, 5), 136) ((0, 0, 1, 0, 2), (2, 1, 4, 1, 5), 138) 
+   36 places, e.g. (4, 6, 5, 0, 2) opposites Q d u e L (2, 5, 2, 2, 7) eaten Q u d e L (0, 1, 0, 1, 0) SO(10)/SO(8)/SU(2)/SU(2)/SU(4) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((1, 0, 1, 0, 2), (1, 1, 4, 1, 5), 152) ((0, 0, 1, 0, 2), (2, 1, 4, 1, 5), 138) 
+   6 places, e.g. (4, 3, 1, 1, 9) opposites Q d u e L (2, 6, 2, 2, 6) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(3)/SU(3)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 4, 0, 2), (2, 1, 2, 1, 4), 154) ((0, 0, 3, 0, 3), (2, 1, 3, 1, 3), 166) 
+   18 places, e.g. (4, 3, 5, 1, 9) opposites Q d u e L (2, 6, 2, 2, 6) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 4, 0, 2), (2, 1, 2, 1, 4), 154) ((0, 0, 3, 0, 3), (2, 1, 3, 1, 3), 198) 
+   6 places, e.g. (4, 3, 1, 1, 2) opposites Q d u e L (2, 6, 2, 2, 6) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(3)/SU(3)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 4, 0, 2), (2, 1, 2, 1, 4), 154) ((0, 0, 3, 0, 3), (2, 1, 3, 1, 3), 166) 
+   18 places, e.g. (4, 3, 5, 1, 2) opposites Q d u e L (2, 6, 2, 2, 6) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 4, 0, 2), (2, 1, 2, 1, 4), 154) ((0, 0, 3, 0, 3), (2, 1, 3, 1, 3), 198) 
+   2 places, e.g. (4, 4, 0, 0, 9) opposites Q d u e L (2, 4, 2, 2, 8) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(10)/SU(3)/SU(3) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 2, 0, 4), (2, 1, 2, 1, 4), 146) ((0, 0, 0, 0, 3), (2, 1, 4, 1, 5), 158) 
+   6 places, e.g. (4, 4, 4, 0, 9) opposites Q d u e L (2, 4, 2, 2, 8) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 2, 0, 4), (2, 1, 2, 1, 4), 146) ((0, 0, 0, 0, 3), (2, 1, 4, 1, 5), 142) 
+   2 places, e.g. (4, 4, 0, 0, 2) opposites Q d u e L (2, 4, 2, 2, 8) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(10)/SU(3)/SU(3) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 2, 0, 4), (2, 1, 2, 1, 4), 146) ((0, 0, 0, 0, 3), (2, 1, 4, 1, 5), 158) 
+   6 places, e.g. (4, 4, 4, 0, 2) opposites Q d u e L (2, 4, 2, 2, 8) eaten Q u d e L (0, 1, 0, 1, 0) SO(8)/SU(2)/SU(2)/SU(4)/SU(6) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 2, 0, 4), (2, 1, 2, 1, 4), 146) ((0, 0, 0, 0, 3), (2, 1, 4, 1, 5), 142) 
+   12 places, e.g. (4, 6, 1, 0, 9) opposites Q d u e L (2, 5, 2, 2, 7) eaten Q u d e L (0, 1, 0, 1, 0) SO(10)/SO(8)/SU(2)/SU(3)/SU(5) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 0, 1, 0, 2), (2, 1, 4, 1, 5), 138) 
+   6 places, e.g. (4, 6, 1, 1, 9) opposites Q d u e L (2, 5, 2, 2, 7) eaten Q u d e L (0, 1, 0, 1, 0) SO(10)/SO(8)/SU(3)/SU(3)/SU(4) | (odd Qbar ubar dbar ebar Lbar), (even), even neutrals: ((0, 1, 0, 1, 3), (2, 0, 5, 0, 4), 218) 
+mother 20,18,0,5 order 2 places with two Qbar and three dbar 384 kinds 40 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 192}
+mother 5,23,0,0 order 2 places with two Qbar and three dbar 192 kinds 42 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 352}
+mother 5,19,0,3 order 2 places with two Qbar and three dbar 352 kinds 37 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 352}
+mother 5,25,0,5 order 2 places with two Qbar and three dbar 352 kinds 23 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 252}
+mother 4,18,0,5 order 2 places with two Qbar and three dbar 252 kinds 23 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 48}
+mother 5,1,0,5 order 2 places with two Qbar and three dbar 48 kinds 7 | with two odd Qbar and three odd dbar 0
+  after the bosons have eaten: places with two Qbar and three dbar 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 48}
+mother 5,2,0,3 order 2 places with two Qbar and three dbar 48 kinds 14 | with two odd Qbar and three odd dbar 0
+done
+Terminated
+  after the bosons have eaten: places with two Qbar and three dbar and some exact parity with D = 0 0 | the kinds with too few, or with no parity whose signs let the bosons eat, are not printed
+  most odd (Qbar, dbar) -> places: {'none': 34}
+mother 10,15,52 order 2 places with two Qbar and three dbar 34 kinds 8 | with two odd Qbar and three odd dbar 0
+## lock
+place (94, 18, 20, 1, 0) SU(8) matter (highest weights) {(0, 0, 0, 0, 0, 1, 0): 3, (0, 0, 0, 0, 1, 0, 0): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+place (42, 18, 6, 2, 0) SU(8) matter (highest weights) {(0, 0, 0, 0, 0, 0, 1): 3, (0, 0, 0, 1, 0, 0, 0): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+place (42, 16, 6, 2, 0) SU(8) matter (highest weights) {(0, 1, 0, 0, 0, 0, 0): 3, (0, 0, 0, 0, 1, 0, 0): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+place (67, 18, 20, 2, 1) SU(8) matter (highest weights) {(0, 0, 1, 0, 0, 0, 0): 3, (0, 0, 0, 0, 0, 0, 1): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+place (82, 16, 9, 1, 1) SU(8) matter (highest weights) {(0, 0, 1, 0, 0, 0, 0): 3, (0, 0, 0, 0, 0, 0, 1): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+place (97, 16, 9, 2, 1) SU(8) matter (highest weights) {(0, 1, 0, 0, 0, 0, 0): 3, (0, 0, 0, 0, 1, 0, 0): 3} fields of SU(8) 48 loose 48 the same fields True | of the 70, in the lattice 40 | pairs (x, y) with both products whole 480 of 480 | neutral singlets of SU(8) 179 on with D = 0 179
+## six 3 94,18,20,1,0 (one light Q pair)
+place (94, 18, 20, 1, 0) parities (kernel 2^13) 200 | different on the fields, odd Qbar enough and D = 0: 16 | numbers modulo three: 3^12 0 s
+  numbers with the light Qbar wanted and every ubar, ebar heavy: 78732 1 s
+  sets of neutrals tested 2072 with D = 0 944 | results (light odd d pairs, light odd doublet pairs, light even doublet pairs = Higgs, values on, rank (12 = no U(1) left), roots left whole (64 = ours and SU(8); 56 = ours and two SO(8))): {(0, 0, 0, 31, 8, 68): 288, (0, 0, 0, 32, 10, 64): 576, (0, 0, 0, 34, 10, 64): 576, (0, 0, 0, 40, 8, 68): 864, (0, 0, 3, 28, 10, 64): 288, (0, 0, 3, 38, 10, 64): 288, (0, 0, 3, 40, 10, 64): 144, (0, 1, 0, 32, 10, 64): 864, (0, 1, 0, 34, 10, 64): 3456, (0, 1, 3, 34, 10, 64): 96, (0, 2, 0, 32, 10, 64): 576, (1, 0, 0, 32, 10, 64): 576, (1, 0, 0, 34, 10, 64): 576, (1, 0, 3, 29, 10, 64): 288, (1, 0, 3, 37, 10, 64): 288, (1, 0, 3, 40, 10, 64): 144, (1, 1, 3, 37, 10, 64): 288, (1, 2, 0, 32, 10, 64): 288, (2, 1, 0, 32, 10, 64): 1152, (2, 1, 0, 34, 10, 64): 288, (2, 1, 3, 28, 10, 64): 576, (2, 1, 3, 29, 10, 64): 288, (2, 1, 3, 40, 10, 64): 144, (2, 2, 0, 34, 10, 64): 288, (3, 0, 0, 28, 10, 64): 432, (3, 0, 0, 34, 10, 64): 576, (3, 0, 3, 29, 10, 64): 288, (4, 2, 0, 31, 8, 68): 576, (4, 2, 0, 32, 10, 64): 288, (4, 2, 0, 34, 10, 64): 288, (4, 2, 0, 76, 9, 68): 288} 30 s
+## shop 8
+control, slope of d, Q as in build_onesize: (0.4, 0, 1) (0.2, 3, 2) | points 660
+  contents 1620 below 1: 70
+   (miss, (d, D, Q, u, e), 1/alpha, m) with two Q and no u, e: [(0.16, (7, 4, 2, 0, 0), (19.1), '1e+12'), (0.18, (6, 3, 2, 0, 0), (21.2), '1e+12'), (0.57, (5, 2, 2, 0, 0), (22.2), '7e+11'), (0.9, (5, 3, 2, 0, 0), (21.6), '1e+12'), (0.94, (6, 4, 2, 0, 0), (19.5), '1e+12'), (0.98, (4, 1, 2, 0, 0), (23.2), '3e+11'), (1.0, (4, 2, 2, 0, 0), (22.4), '6e+11'), (1.1, (8, 4, 2, 0, 0), (20.2), '3e+12'), (1.14, (7, 3, 2, 0, 0), (20.9), '2e+12'), (1.15, (6, 2, 2, 0, 0), (21.6), '1e+12'), (1.39, (3, 1, 2, 0, 0), (23.5), '3e+11'), (1.4, (5, 1, 2, 0, 0), (22.4), '6e+11'), (1.5, (3, 0, 2, 0, 0), (24.4), '1e+11'), (1.82, (2, 0, 2, 0, 0), (24.8), '1e+11'), (1.84, (4, 0, 2, 0, 0), (23.5), '3e+11'), (1.92, (5, 4, 2, 0, 0), (21.2), '1e+12')]
+   with two Q, one u, one e: [(1.57, (2, 0, 2, 1, 1), (20.9), '7e+10'), (1.79, (1, 0, 2, 1, 1), (21.7), '4e+10'), (1.88, (3, 1, 2, 1, 1), (19.8), '2e+11'), (2.03, (4, 2, 2, 1, 1), (18.7), '4e+11'), (2.07, (3, 0, 2, 1, 1), (20.7), '9e+10'), (2.12, (2, 1, 2, 1, 1), (20.4), '1e+11'), (2.31, (0, 0, 2, 1, 1), (22.6), '2e+10'), (2.34, (5, 3, 2, 1, 1), (17.7), '8e+11'), (2.36, (4, 1, 2, 1, 1), (19.5), '2e+11'), (2.46, (3, 2, 2, 1, 1), (19.3), '3e+11'), (2.52, (6, 4, 2, 1, 1), (16.9), '2e+12'), (2.54, (5, 2, 2, 1, 1), (18.5), '5e+11'), (2.62, (1, 1, 2, 1, 1), (21.3), '6e+10'), (2.66, (4, 3, 2, 1, 1), (18.3), '5e+11'), (2.71, (4, 0, 2, 1, 1), (20.4), '1e+11'), (2.76, (6, 3, 2, 1, 1), (17.6), '9e+11')]
+   with one Q and no u, e: [(0.66, (2, 0, 1, 0, 0), (25.4), '2e+09'), (0.87, (3, 1, 1, 0, 0), (23.8), '8e+09'), (1.01, (1, 0, 1, 0, 0), (26.2), '1e+09'), (1.06, (2, 1, 1, 0, 0), (24.6), '4e+09'), (1.27, (4, 2, 1, 0, 0), (22.3), '3e+10'), (1.48, (3, 2, 1, 0, 0), (23.0), '2e+10'), (1.57, (5, 3, 1, 0, 0), (20.9), '7e+10'), (1.73, (4, 1, 1, 0, 0), (24.4), '3e+10'), (1.79, (4, 3, 1, 0, 0), (21.7), '4e+10'), (1.8, (5, 2, 1, 0, 0), (22.0), '3e+10'), (1.86, (3, 0, 1, 0, 0), (26.8), '2e+10'), (1.88, (6, 4, 1, 0, 0), (19.8), '2e+11'), (2.07, (6, 3, 1, 0, 0), (20.7), '9e+10'), (2.12, (5, 4, 1, 0, 0), (20.4), '1e+11'), (2.31, (3, 3, 1, 0, 0), (22.6), '2e+10'), (2.33, (2, 2, 1, 0, 0), (25.0), '2e+10')]
+   one Q, all with two to four d: [(0.66, (2, 0, 1, 0, 0), (25.4), '2e+09'), (0.87, (3, 1, 1, 0, 0), (23.8), '8e+09'), (1.01, (1, 0, 1, 0, 0), (26.2), '1e+09'), (1.06, (2, 1, 1, 0, 0), (24.6), '4e+09'), (1.27, (4, 2, 1, 0, 0), (22.3), '3e+10'), (1.48, (3, 2, 1, 0, 0), (23.0), '2e+10'), (1.73, (4, 1, 1, 0, 0), (24.4), '3e+10'), (1.79, (4, 3, 1, 0, 0), (21.7), '4e+10'), (1.86, (3, 0, 1, 0, 0), (26.8), '2e+10'), (2.31, (3, 3, 1, 0, 0), (22.6), '2e+10'), (2.33, (2, 2, 1, 0, 0), (25.0), '2e+10'), (2.39, (1, 1, 1, 0, 0), (26.4), '6e+09'), (2.62, (4, 4, 1, 0, 0), (21.3), '6e+10'), (3.02, (4, 0, 1, 0, 0), (26.1), '4e+10'), (3.4, (2, 3, 1, 0, 0), (25.5), '6e+10'), (3.43, (3, 4, 1, 0, 0), (23.2), '6e+10')]
+   no Q: [(4.17, (3, 2, 0, 0, 0), (25.1), '3e+09'), (4.26, (2, 1, 0, 0, 0), (26.9), '8e+08'), (4.34, (4, 3, 0, 0, 0), (23.5), '1e+10'), (4.39, (2, 2, 0, 0, 0), (26.1), '1e+09'), (4.4, (5, 4, 0, 0, 0), (22.0), '3e+10'), (4.49, (3, 3, 0, 0, 0), (24.3), '6e+09'), (4.65, (3, 1, 0, 0, 0), (26.7), '9e+08'), (4.76, (4, 4, 0, 0, 0), (22.8), '2e+10'), (4.77, (4, 2, 0, 0, 0), (24.8), '4e+09'), (4.9, (5, 3, 0, 0, 0), (24.1), '3e+10'), (4.94, (6, 4, 0, 0, 0), (21.7), '4e+10'), (5.29, (2, 3, 0, 0, 0), (25.5), '2e+09'), (5.29, (4, 1, 0, 0, 0), (26.3), '1e+09'), (5.41, (5, 2, 0, 0, 0), (26.2), '3e+10'), (5.44, (3, 4, 0, 0, 0), (23.8), '8e+09'), (5.44, (6, 3, 0, 0, 0), (23.8), '4e+10')]
+   three Q, one u, one e: [(0.1, (5, 2, 3, 1, 1), (17.0), '1e+12'), (0.16, (4, 1, 3, 1, 1), (19.1), '1e+12'), (0.18, (3, 0, 3, 1, 1), (21.2), '1e+12'), (0.36, (6, 3, 3, 1, 1), (16.2), '3e+12'), (0.55, (7, 4, 3, 1, 1), (15.5), '4e+12'), (0.9, (2, 0, 3, 1, 1), (21.6), '1e+12'), (0.94, (3, 1, 3, 1, 1), (19.5), '1e+12'), (0.96, (7, 3, 3, 1, 1), (16.0), '3e+12'), (0.97, (5, 3, 3, 1, 1), (18.1), '3e+12'), (0.98, (6, 4, 3, 1, 1), (16.0), '3e+12'), (0.99, (6, 2, 3, 1, 1), (18.1), '3e+12'), (1.03, (4, 2, 3, 1, 1), (17.4), '1e+12'), (1.05, (8, 4, 3, 1, 1), (15.4), '5e+12'), (1.1, (5, 1, 3, 1, 1), (20.2), '3e+12'), (1.14, (4, 0, 3, 1, 1), (20.9), '2e+12'), (1.7, (8, 3, 3, 1, 1), (18.6), '1e+13')]
+## lock3 (scratch script): 38,62,20,2,21
+38,62,20,2,21 fractions {0.0: 402, 0.5: 48}
+     (0.0, '-') 168
+     (0.0, 'SO(8)#1') 40
+     (0.0, 'SO(8)#2') 56
+     (0.0, 'SU(4)#0') 138
+     (0.5, 'SO(8)#1') 16
+     (0.5, 'SO(8)#2') 32
+## hid3 (scratch script): 38,62,20,2,21
+38,62,20,2,21 fields 450 loose 48 visible ['SU(3)', 'SU(4)']
+   hidden ('SU(4)', 4) index alone 0.0 in pairs 18.0 3C 12 loose charged 0
+   hidden ('SO(8)', 6) index alone 0.0 in pairs 7.0 3C 18 loose charged 16
+   hidden ('SO(8)', 6) index alone 0.0 in pairs 11.0 3C 18 loose charged 32
+   neutral 203 singlets of every hidden force 29 D=0 16 U(1) 6
+## left 3, light 1,0,3
+place (94, 18, 20, 1, 0) light d, doublets (1, 0, 3) | different sets of values 120
+  different results 9
+  x 12 values on 40 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((1, 0, 0), 1): 2, ((1, 0, 8), 1): 2}, 'Qbar': {((-1, 0, 8), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 8), 1): 1, ((0, 1, 16), 1): 1}, 'd': {((-2, -1, 8), 1): 2, ((-2, -1, 0), 1): 1, ((6, 1, 8), 1): 2}, 'dbar': {((-6, -1, 0), 1): 2}, 'e': {((2, -1, 0), 1): 1, ((2, -1, 8), 1): 1, ((2, -1, 16), 1): 1}, 'L': {((-3, 0, 8), 1): 1, ((1, 1, 8), 0): 3, ((-3, 0, 0), 1): 2, ((5, 2, 8), 1): 1}, 'Lbar': {((-1, -1, 0), 0): 3, ((-5, -2, 0), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 4 u d d by the numbers alone False Hu (-1, -1, 0) Hd (1, 1, 8)
+  x 3 values on 40 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((1, 0, 16), 1): 2, ((1, 0, 0), 1): 2}, 'Qbar': {((-1, 0, 16), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 8), 1): 1, ((0, 1, 16), 1): 1}, 'd': {((-2, -1, 0), 1): 2, ((-2, -1, 16), 1): 1, ((6, 1, 8), 1): 2}, 'dbar': {((-6, -1, 0), 1): 2}, 'e': {((2, -1, 8), 1): 1, ((2, -1, 16), 1): 1, ((2, -1, 0), 1): 1}, 'L': {((-3, 0, 8), 1): 1, ((1, 1, 0), 0): 3, ((-3, 0, 0), 1): 2, ((5, 2, 16), 1): 1}, 'Lbar': {((-1, -1, 8), 0): 3, ((-5, -2, 16), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 4 u d d by the numbers alone False Hu (-1, -1, 8) Hd (1, 1, 0)
+  x 6 values on 40 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((-1, 1, 0), 1): 2, ((-1, 1, 8), 1): 2}, 'Qbar': {((1, -1, 8), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 8), 1): 1, ((0, 1, 16), 1): 1}, 'd': {((2, -3, 8), 1): 2, ((2, -3, 0), 1): 1, ((-6, 7, 8), 1): 2}, 'dbar': {((6, -7, 0), 1): 2}, 'e': {((-2, 1, 0), 1): 1, ((-2, 1, 8), 1): 1, ((-2, 1, 16), 1): 1}, 'L': {((3, -3, 8), 1): 1, ((-1, 2, 8), 0): 3, ((3, -3, 0), 1): 2, ((-5, 7, 8), 1): 1}, 'Lbar': {((1, -2, 0), 0): 3, ((5, -7, 0), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 4 u d d by the numbers alone False Hu (1, -2, 0) Hd (-1, 2, 8)
+  x 3 values on 40 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((1, 0, 6), 1): 2, ((1, 0, 22), 1): 2}, 'Qbar': {((-1, 0, 10), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 16), 1): 1, ((0, 1, 8), 1): 1}, 'd': {((-2, -1, 4), 1): 2, ((-2, -1, 12), 1): 1, ((6, 1, 4), 1): 2}, 'dbar': {((-6, -1, 12), 1): 2}, 'e': {((2, -1, 12), 1): 1, ((2, -1, 4), 1): 1, ((2, -1, 20), 1): 1}, 'L': {((-3, 0, 22), 1): 1, ((1, 1, 22), 0): 3, ((-3, 0, 6), 1): 2, ((5, 2, 22), 1): 1}, 'Lbar': {((-1, -1, 18), 0): 3, ((-5, -2, 18), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 4 u d d by the numbers alone False Hu (-1, -1, 18) Hd (1, 1, 22)
+  x 40 values on 37 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((1, 0, 0), 1): 2, ((1, 0, 8), 1): 2}, 'Qbar': {((-1, 0, 8), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 8), 1): 1, ((0, 1, 16), 1): 1}, 'd': {((-2, -1, 0), 1): 1, ((-2, -1, 16), 1): 1, ((-2, -1, 8), 1): 1, ((6, 1, 8), 1): 2}, 'dbar': {((-6, -1, 8), 1): 2}, 'e': {((2, -1, 0), 1): 1, ((2, -1, 8), 1): 1, ((2, -1, 16), 1): 1}, 'L': {((-3, 0, 16), 1): 2, ((1, 1, 0), 0): 3, ((-3, 0, 8), 1): 2, ((5, 2, 8), 1): 1}, 'Lbar': {((3, 0, 0), 1): 1, ((-1, -1, 8), 0): 3, ((-5, -2, 8), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 0 u d d by the numbers alone False Hu (-1, -1, 8) Hd (1, 1, 0)
+  x 8 values on 37 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((-1, 1, 0), 1): 2, ((-1, 1, 8), 1): 2}, 'Qbar': {((1, -1, 8), 1): 1}, 'u': {((0, 1, 0), 1): 1, ((0, 1, 8), 1): 1, ((0, 1, 16), 1): 1}, 'd': {((2, -3, 0), 1): 1, ((2, -3, 16), 1): 1, ((2, -3, 8), 1): 1, ((-6, 7, 8), 1): 2}, 'dbar': {((6, -7, 8), 1): 2}, 'e': {((-2, 1, 0), 1): 1, ((-2, 1, 8), 1): 1, ((-2, 1, 16), 1): 1}, 'L': {((-1, 2, 0), 0): 3, ((3, -3, 16), 1): 2, ((3, -3, 8), 1): 2, ((-5, 7, 8), 1): 1}, 'Lbar': {((-3, 3, 0), 1): 1, ((1, -2, 8), 0): 3, ((5, -7, 8), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 2 2 mu allowed large False first-order tops 0 u d d by the numbers alone False Hu (1, -2, 8) Hd (-1, 2, 0)
+  x 38 values on 29 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((-1, 1, 0), 1): 4}, 'Qbar': {((1, -1, 16), 1): 1}, 'u': {((0, 1, 0), 1): 2, ((0, 1, 8), 1): 1}, 'd': {((2, -3, 0), 1): 4, ((-6, 7, 16), 1): 2}, 'dbar': {((-2, 3, 16), 1): 1, ((6, -7, 0), 1): 2}, 'e': {((-2, 1, 0), 1): 2, ((-2, 1, 8), 1): 1}, 'L': {((3, -3, 0), 1): 2, ((3, -3, 8), 1): 1, ((-1, 2, 8), 0): 3, ((-5, 7, 16), 1): 1}, 'Lbar': {((1, -2, 0), 0): 3, ((5, -7, 0), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 0 1 mu allowed large False first-order tops 0 u d d by the numbers alone False Hu (1, -2, 0) Hd (-1, 2, 8)
+  x 4 values on 29 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((-1, 1, 12), 1): 4}, 'Qbar': {((1, -1, 4), 1): 1}, 'u': {((0, 1, 0), 1): 2, ((0, 1, 8), 1): 1}, 'd': {((2, -3, 0), 1): 4, ((-6, 7, 16), 1): 2}, 'dbar': {((-2, 3, 16), 1): 1, ((6, -7, 0), 1): 2}, 'e': {((-2, 1, 0), 1): 2, ((-2, 1, 8), 1): 1}, 'L': {((3, -3, 20), 1): 1, ((3, -3, 12), 1): 2, ((-1, 2, 20), 0): 3, ((-5, 7, 4), 1): 1}, 'Lbar': {((1, -2, 12), 0): 3, ((5, -7, 12), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 0 1 mu allowed large False first-order tops 0 u d d by the numbers alone False Hu (1, -2, 12) Hd (-1, 2, 20)
+  x 6 values on 29 | orders left [0, 0, 24] | light (class, sign 1 = odd): number {'Q': {((1, 0, 0), 1): 4}, 'Qbar': {((-1, 0, 16), 1): 1}, 'u': {((0, 1, 0), 1): 2, ((0, 1, 8), 1): 1}, 'd': {((-2, -1, 0), 1): 4, ((6, 1, 16), 1): 2}, 'dbar': {((2, 1, 16), 1): 1, ((-6, -1, 0), 1): 2}, 'e': {((2, -1, 0), 1): 2, ((2, -1, 8), 1): 1}, 'L': {((-3, 0, 8), 1): 1, ((-3, 0, 0), 1): 2, ((1, 1, 8), 0): 3, ((5, 2, 16), 1): 1}, 'Lbar': {((-1, -1, 0), 0): 3, ((-5, -2, 0), 1): 1}}
+       ranks up, down, lepton (of 4 Q x 3 u, 4 x 5, 3 x 3) 2 0 1 mu allowed large False first-order tops 0 u d d by the numbers alone False Hu (-1, -1, 0) Hd (1, 1, 8)

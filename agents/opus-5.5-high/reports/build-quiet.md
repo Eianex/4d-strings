@@ -1,3 +1,5 @@
+> **AVISO (integración 109).** *El punto guardado de M68 no es un vacío.* Las frases de este informe que lo dan por bueno caen con [build-sixthree](build-sixthree.md). Ver las dos correcciones de abajo.
+
 **Qué se ha construido:** M68, una cuerda de tres familias con las dos uniones y el top de la regla, y un vacío suyo con D = 0 y F = 0 (términos de hasta cinco campos) en el que solo quedan nuestras fuerzas y una SU(3) oculta.
 **Qué elección cambia:** la fuerza oculta conviene obtenerla *rompiendo una SU(6)*, no buscándola ya limpia. Pero M68 no sustituye a M65: dos de sus tripletes ocultos quedan demasiado ligeros y el freno no se puede aplicar.
 **Qué es nuevo y qué es comprobación:** nuevos aquí, los dos filtros sobre 468 cuerdas, la rebaja que se vuelve empujón al romper la SU(6), y el método que resuelve D y F a la vez con todos los campos. Comprobación: los 25 contenidos de dos operaciones salen idénticos con el programa nuevo.

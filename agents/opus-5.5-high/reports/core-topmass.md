@@ -5,6 +5,8 @@
 
 # core-topmass: ¿sale la masa del top de M1 sin elegirla?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15560 a R15568. Repetidos `control`, `summary`, `premise` de P1 y los dos `points`, misma salida. *No repetidas:* las integrales de los coeficientes.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15560 a R15568, solo propuestas. Un autor, sin revisar, nivel árbol en la cuerda. M1 = 551D40AD725A. Criterio previo: [core-topmass-criterion.md](core-topmass-criterion.md) (commit b8dde475). Programa: [core_topmass.py](../scripts/core_topmass.py). Datos: [core_topmass.json](../data/core_topmass.json), [core_topmass.txt](../data/core_topmass.txt). No había ningún número anterior en GeV para M1.
 
 ## Una página para el propietario

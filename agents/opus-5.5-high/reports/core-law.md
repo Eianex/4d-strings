@@ -16,7 +16,7 @@
 
 > **Lo que ha leído Astra, que es otro modelo, y nada más.** Primero, [core-partner](core-partner.md) 1.2, [core-review18](core-review18.md) sección 2 y [core-lasttwo](core-lasttwo.md) 1.2: favorable al mecanismo, con cuatro juntas por escribir. Después, las secciones 1, 2.3, 3.2 y 4 de [core-repair1](core-repair1.md), en su versión eb54aeed. Da por válida la 1 con la frase que hoy está en la condición 4, y la 2.3 con dos precisiones. Corrigió una ecuación de la 3.2, que no cambia la conclusión. En la 4 encuentra razonable el paso con sus hipótesis, y aportó varias pruebas. Por último, el punto 1b de la sección 4 en la versión e98fb351: favorable, con un salto que ella misma reparó. *No ha auditado el resto de core-repair1 ni de este texto, y no ha repetido el programa.* **No es una revisión de la ley.** En sus palabras: «No he revisado toda la ley». *Aparte,* leyó la sección 2 de [core-thirteen](core-thirteen.md) y encontró un hueco, hoy cerrado con hipótesis (R15582, R15583).
 
-> **Nota del 31 de diciembre de 2026, integración 96.** Este texto es la edición limpia de [core-law4](core-law4.md) más las palabras de cuatro informes: [core-repair1](core-repair1.md) (sección 7), [core-review22](core-review22.md) (sección 6), [core-exists](core-exists.md) (sección 6) y [core-collide](core-collide.md) (sección 7). La sección 12 dice qué cambió y dónde no coincidían. *Los números de sección son los de core-law4.* Contado otra vez a mano: **12 condiciones, 9 impuestas, 3 extrapoladas, 0 medidas donde la ley las usa.**
+> **Nota del 31 de diciembre de 2026, integración 96.** Este texto es la edición limpia de [core-law4](core-law4.md) más las palabras de cinco informes: [core-repair1](core-repair1.md) (sección 7), [core-review22](core-review22.md) (sección 6), [core-exists](core-exists.md) (sección 6), [core-collide](core-collide.md) (sección 7) y [core-flat](core-flat.md) (sección 7). La sección 12 dice qué cambió y dónde no coincidían. *Los números de sección son los de core-law4.* Contado otra vez a mano: **12 condiciones, 9 impuestas, 3 extrapoladas, 0 medidas donde la ley las usa.**
 
 ## Una página para el propietario
 
@@ -87,6 +87,8 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 | **13** | las cuentas de la mano cierran | en el primer efecto de un lazo que distingue la mano, los choques de las fuerzas sin masa también cumplen la 5, la 6 y la 9. *De ahí se deduce que las sumas de cargas cierran, contando lo que paga el campo de dos índices.* Solo se usa en D = 8 | impuesto |
 
 **A qué orden se lee.** *Todo se lee a orden más bajo, salvo la 13. No se pide que el vacío aguante a un lazo.* Las dos cosas se pueden pedir a la vez: la energía del vacío va con g² y se apaga con la fuerza; una cuenta de cargas que no cierra no se apaga nunca. **Pero nuestro mundo no tiene fuerza cero, y sin supersimetría la 3 falla a un lazo** (R15465). Ninguna cuerda conocida aquí cumple la 3 más allá del orden más bajo con todo lo demás.
+
+**Si alguien pide la 3 a un lazo, término a término, con lados 24 y 12, está pidiendo supersimetría** (R15620, R15621, un autor, sin revisar). *Por eso no se pide.* Tampoco serviría para deducir el orden del giro: con una supersimetría común valen el 3, el 4 y el 6. Queda sin excluir una energía que dé cero al sumar términos que no son cero; no conocemos ningún ejemplo en D = 4.
 
 **Debajo de la tabla, para leerla bien:**
 
@@ -301,7 +303,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 - El programa usa la tabla que escribí. Si a un lema le falta una condición, no lo ve. *Pasó con la 9 en la mano:* la vio core-review19.
 - **¿Choques en vez de superficie? No, por ahora (R15544).** Los teoremas publicados que dan una fórmula única son para partículas sin giro. El factor de giro del gravitón se pone a mano, y por él entran el 26 y el 10. Saldrían tres condiciones y entrarían cuatro.
 - **Lean no se ha tocado,** y sus frases no son ya, palabra por palabra, las de esta edición. Quedan abiertas: `HPays` supone que las sumas cierran con un solo campo, y aquí eso se deduce de la 13 y de los lados 24 + 12; su comentario lo llama «condición 12» y es la 13. `law_four_gravity` supone además que cierra la suma con curvatura, que no está en la lista. `HCloses` cita la condición 10, que se deduce, y le faltan en el comentario la 2 y la 12. `HBalance` sale de F3.
-- **Ejecutado al integrar:** `core_law4.py`, los programas de los seis informes del cimiento que entran con ella y `ruff`. *Ni pytest completo ni Lean.*
+- **Ejecutado al integrar:** `core_law4.py`, los programas de los siete informes del cimiento que entran con ella y `ruff`. *Ni pytest completo ni Lean.*
 
 ## 10. Registro
 
@@ -314,13 +316,13 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 | R15204 | Premise 3 does not vanish for free: one fast observer alone asks less, but with the pull of gravity, the extraction by modes and pointlike joining at small nonzero momentum the own turn and push of each side are rebuilt on physical strings; the full premise, for every observer, is not shown and not used | heuristic |
 | R15205 | Whatever the fate of step 1, the third edition can drop lemmas 1 and 2, parity and non-mixing for 24 + 12 in D = 8 and use that colour needs 4 against 3; premise 3 then works only in step 1 | symbolic, given R15160 to R15163 |
 
-*R15206, la pregunta por la covariancia general, está contestada (R15242).* **Cambios de estado:** R14792 (tercera edición) y R15128 pasan a sustituidas, por R15200 y R15201. **Nuevos en esta integración:** R15460 a R15468, R15480 a R15487, R15500 a R15510, R15520 a R15526, R15540 a R15545 y R15580 a R15587.
+*R15206, la pregunta por la covariancia general, está contestada (R15242).* **Cambios de estado:** R14792 (tercera edición) y R15128 pasan a sustituidas, por R15200 y R15201. **Nuevos en esta integración:** R15460 a R15468, R15480 a R15487, R15500 a R15510, R15520 a R15526, R15540 a R15545 R15580 a R15587 y R15620 a R15627.
 
 **Mapa:** ninguna cuerda cambia de estado por la ley. M50-26 entra como ejemplo de la lista.
 
 ## 11. Siguiente paso
 
-*Una pregunta del cimiento:* qué mantiene plano el espacio a un lazo sin supercompañeras. Es donde falla la condición 3, y sin eso la ley solo habla de cuerdas a orden más bajo. *En marcha, sin conclusiones: `core-flat` y `core-sumrule`.* Aparte, que otro modelo lea la lista entera.
+*Una pregunta del cimiento:* qué mantiene plano el espacio a un lazo sin supercompañeras. Es donde falla la condición 3, y sin eso la ley solo habla de cuerdas a orden más bajo. *Contestado en parte:* término a término, en 24 + 12, solo la supersimetría (R15620 a R15627, [core-flat](core-flat.md)). *En marcha, sin conclusiones: `core-flatsix` y `core-sumrule`.* Aparte, que otro modelo lea la lista entera.
 
 ## 12. Qué cambió en la cuarta edición
 
@@ -335,6 +337,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 | 1.4, punto 4 | de «segunda prueba» a control que pide algo de fuera | core-review22, core-thirteen |
 | 1.5 | el ejemplo M50-26 | core-exists |
 | Topes | control por choques | core-collide |
+| Orden de lectura | qué se estaría pidiendo si la 3 se leyera a un lazo | core-flat |
 | Sección 5 | «las tres no son la premisa 3» | core-repair1 |
 
 **Dónde no coincidían, y qué va aquí.** *Siempre lo más reciente.*

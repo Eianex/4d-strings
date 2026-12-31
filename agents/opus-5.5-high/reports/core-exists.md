@@ -7,6 +7,8 @@
 
 # core-exists: ¿hay al menos una cuerda que cumpla toda la lista?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15460 a R15468; R15460, R15464, R15465, R15467 y R15468, heurísticos. *Precisión de quien integra:* M50-26 se comprobó antes de que la condición 2 pidiera un tirón regular; esa frase no se ha mirado en ella. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley dice: «si una cuerda cumple esto, vive en 4 dimensiones». Si ninguna cuerda pudiera cumplirlo todo, la frase sería cierta y no serviría de nada.

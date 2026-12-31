@@ -5,6 +5,8 @@
 
 # core-d8join: quitar las 8 dimensiones sin la premisa 3
 
+> **Nota del 31 de diciembre de 2026, integración 96.** La ley en vigor es ya la cuarta edición, [core-law](core-law.md) (R15200); la tercera está entera en [core-law3](core-law3.md). Su recuento de condiciones (R15128) queda sustituido por R15201.
+
 > **Nota del 31 de diciembre de 2026, integración 95.** R15126 corregido: hace falta un nivel de color *que no sea cero*, izquierdo menos derecho, no uno positivo (R15380).
 
 > **Nota del 31 de diciembre de 2026, integración 94.** El recuento de condiciones de la sección 5 queda viejo: ver [core-law4](core-law4.md) (R15201).

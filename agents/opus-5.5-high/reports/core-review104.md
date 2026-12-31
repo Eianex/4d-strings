@@ -4,6 +4,8 @@
 
 # core-review104: lectura hostil de M1 con el campo 104
 
+> **Nota del 31 de diciembre de 2026, integración 96.** **El top falla en esos puntos:** 25 GeV en P1 y 124 (de 78 a 168) en P2, contra 172,6 ([core-topmass](core-topmass.md), R15563, R15564). La cuerda no queda decidida. «Fuerzas, Higgs y protón caben a la vez» sigue siendo lo calculado, pero ya no basta.
+
 > **Nota del 30 de diciembre de 2026, integración 88.** Los tamaños del empujón de once campos suponían un número de 0,3. Con los medidos, como mucho 3 · 10⁻⁵ en P1 y 1,2 · 10⁻³ en P2 (R13904).
 
 > **Nota del 30 de diciembre de 2026, integración 85.** Registrado como R13840 a R13849. Repetido con el mismo contenido: `control`, `lone`, `pushes` (de 9 a 12, todos encendidos), `absorb`, `small`, `forces`, `coefficient`, `running`, `higgs` y los dos suelos de 64 sorteos. No repetidos: `terms`, `long`, `ten`, `again` y los suelos en otros equilibrios.

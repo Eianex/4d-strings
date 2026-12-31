@@ -7,6 +7,8 @@
 
 # core-collide: ¿puede la ley hablar de choques en vez de superficie?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15540 a R15545; en la ley, un control en 1.1 y una línea en la 9. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley habla de la superficie de la cuerda, que nadie ha visto. Lo que se ve son choques. ¿Se puede escribir la ley solo con choques?

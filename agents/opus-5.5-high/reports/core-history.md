@@ -10,6 +10,8 @@
 
 # core-history: ¿una historia de cuerdas enrolladas nos deja en 4?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15480 a R15487; R15484 y R15486, heurísticos. Programa repetido, misma salida. Cierra las cuerdas enrolladas, no toda historia posible.
+
 ## Una página para el propietario
 
 **La idea.** Al principio las nueve direcciones son círculos pequeños. Hay cuerdas enrolladas que aprietan como gomas. Una dirección crece si sus gomas se sueltan, y para soltarse dos cuerdas tienen que encontrarse.

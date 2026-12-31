@@ -11196,6 +11196,7 @@ def test_r15320_r15407_integration_95():
 
 def test_r15460_r15587_integration_96() -> None:
     """Integration 96: the fourth edition of the law, its example, and the top of M1, by hand."""
+    import cmath
     import math
     from pathlib import Path
 
@@ -11255,3 +11256,25 @@ def test_r15460_r15587_integration_96() -> None:
     top = text("core_topmass")
     assert "A P1+0.05 top 25.0" in top and "A P2+0.2,56=0.01 top 124.3" in top
     assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in text("core_law4")
+
+    # core-flat: average of det(1 - g) = 2 + n6 - 2 n4, on diagonal turns of order 2 and 3
+    def average(turns: list[tuple[int, ...]], order: int) -> tuple[int, int, float]:
+        def det(turn: tuple[int, ...]) -> complex:
+            return math.prod(1 - cmath.exp(2j * math.pi * k / order) for k in turn)
+
+        four = sum(all(g[i] % order == 0 for g in turns) for i in range(4))
+        pairs = [(i, j) for i in range(4) for j in range(i)]
+        six = sum(all((g[i] + g[j]) % order == 0 for g in turns) for i, j in pairs)
+        return four, six, round((sum(map(det, turns)) / len(turns)).real, 9)
+
+    for turns, order in (
+        ([(0, 0, 0, 0), (0, 0, 1, 1), (0, 1, 0, 1), (0, 1, 1, 0)], 2),
+        ([(0, k, k, k) for k in range(3)], 3),
+        ([(0, 0, 0, 0), (1, 1, 1, 1)], 2),
+        ([(0, 0, k, -k) for k in range(3)], 3),
+    ):
+        four, six, mean = average(turns, order)
+        assert mean == 2 + six - 2 * four
+    assert "the sign alone                 |G|   2  common charges 0  n6 6  average  8.000" in text(
+        "core_flat"
+    )

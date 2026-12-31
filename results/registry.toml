@@ -82678,7 +82678,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R11109", "R6053"]
-assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["program run again while integrating: same output", "one author, one code, unreviewed from outside", "2026-12-31, integration 96: sharper (R15621): with sides 24 and 12, a one-loop energy that vanishes term by term needs a common supercharge"]
 evidence = ["agents/opus-5.5-high/reports/core-exists.md", "agents/opus-5.5-high/scripts/core_exists.py", "agents/opus-5.5-high/data/core_exists.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -83306,3 +83306,99 @@ date = "2026-12-31"
 depends_on = ["R15522", "R15582", "R15583", "R15586", "R15203"]
 assumptions = ["VERDICT", "second reader of core-thirteen, same line and same model: not an outside review", "by hand", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-review22.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15620"
+title = "A finite group acting on the four right-moving charges with determinant 1, each element fixing some charge, fixes a common one: the average of det(1 - g) is 2 + n6 - 2 n4, so n4 = 1 + n6/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["conjecture of arXiv:1710.09237; no written proof found, with one search; no novelty claimed", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:1710.09237", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15621"
+title = "In D = 4 with sides 24 and 12, a one-loop integrand that vanishes for every tau implies N = 1 + n/2 supercharges, n the inner weight-1/2 fields of the 12 side; hence no term-by-term cancellation without supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15620"]
+assumptions = ["by hand; the theorem of the proto-graviton for any interior", "it does not say that the integrated energy cannot vanish with a non-zero integrand: no example known in D = 4", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:1502.03087", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15622"
+title = "The heterotic Gepner orbifolds of arXiv:2102.00683, classes (1) and (2), have a supercharge in the sector 4K or 2K, which repeats the unturned left side with the sign (-1)^beta"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15621"]
+assumptions = ["CONTRADICTS THE SOURCE, not discussed with its authors: the first thing another reader should check", "theta functions compared to 1e-13; the Gepner part by hand", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2102.00683", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15623"
+title = "With sides 12 and 12 the mechanism works for the quaternion group of order 8 and for Z3 x Z3 with a non-commuting shift, so vanishing one-loop energy asks for no genuine order three and does not exclude it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["phases and commutation checked, not the lattice, the levels or the spectra", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "arXiv:2607.15349", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15624"
+title = "The order-4 phases printed in arXiv:2602.07113, section 5.2, leave f g^-1 without a supercharge; other order-4 phases satisfy the condition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["it looks like a misprint of the source", "one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["tests/test_e6_three_three_one.py::test_r15460_r15587_integration_96", "agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15625"
+title = "Quarks with colour and weak force, no equal-mass partners and term-by-term vanishing one-loop energy do not fit together in a weakly coupled closed string in D = 4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15621", "R11000", "R15260"]
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15626"
+title = "The one-loop zero of the order-2 type II models does not extend to a pointwise zero at two loops"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "by hand", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "arXiv:hep-th/9912074", "arXiv:hep-th/0312181", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15627"
+title = "For two commuting turns of prime order p the mechanism needs 1 + p charges out of 8, and torus lattices leave only p = 2 and 3; either one suffices"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["one author, not reviewed; being reread in core-flatsix", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+evidence = ["agents/opus-5.5-high/reports/core-flat.md", "agents/opus-5.5-high/scripts/core_flat.py", "agents/opus-5.5-high/data/core_flat.txt", "arXiv:2602.07113", "notes/e6-transposition-331.md"]

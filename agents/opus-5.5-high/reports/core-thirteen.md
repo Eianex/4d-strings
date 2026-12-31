@@ -7,6 +7,8 @@
 
 # core-thirteen: ¿hay que imponer que las cuentas cierran?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15520 a R15526, con las correcciones de [core-review22](core-review22.md). **La condición 13 se cambia, no se quita:** siguen siendo 12 condiciones, 9 impuestas (R15526 entra ya sustituido por R15587). El mundo de D = 8 cumple las condiciones, pero no el hecho F3 (R15585). La 5, la 6 y la 9 no se leen enteras a un lazo. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **La pregunta.** Para descartar un mundo de 8 dimensiones decimos: «las cuentas de cargas cierran». ¿Es una regla aparte, o sale de otras que ya teníamos?

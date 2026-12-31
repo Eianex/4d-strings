@@ -7,6 +7,8 @@
 
 # core-flat: ¿qué mantiene plano el espacio sin supercompañeros?
 
+> **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15620 a R15627; R15622, que contradice un artículo, y R15625, heurísticos. Lo está releyendo `core-flatsix`, sin conclusiones. Programa repetido, misma salida.
+
 ## Una página para el propietario
 
 **La pregunta.** Nuestro espacio es casi plano, y nadie ha visto partículas compañeras de la misma masa. *¿Hay cuerdas con las dos cosas? ¿Piden un giro de orden tres?*

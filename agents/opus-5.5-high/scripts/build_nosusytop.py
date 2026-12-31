@@ -6,21 +6,22 @@ s = 0 sectors: the supersymmetric fields, of which s keeps the FERMION if the la
 s = 1 sectors: left vectors of L* + V_g + d; the right movers change class, so only fermions of the opposite hand are massless; the only possible tachyons are listed in `tachyons`.
 Units: shifts 1/18, d in 1/4, vectors 1/108.
 
+right             : right-moving states and their phases
+best LIST A B ..  : the survivors kept by survey
+point LIST N SECONDS F|- A .. : survivor N (- : cubic terms not asked): D = 0 for the whole group with the scalars that are left, masses at first order
 parity            : by hand, checked: which members of the 27 of E6 are odd when Q and u are odd
 m50               : control, M50 at the E6 point of its torus (896 Weyl fermions, 630 + 135 + 135 scalars counted with their conjugates)
-level1 LIST.pkl   : the 27 strings of build_planefam, all d of the class
-two STR.json      : string 17 of build_onetop, all d of the class
+survey LIST A B   : groups A to B - 1 of the stored strings of build_planefam (27 with one copy) or build_onetop (25 with two copies), all d of the class
 """
 import collections
 import functools
 import itertools
-import json
 import pickle
 import sys
 import time
 
 import numpy as np
-from build_planefam import BASE, CT, G2, KIND, NAME, R6, ROOTS, SEC, SM, V1A, WW, E, F, Y0, forces, orbits, orth
+from build_planefam import BASE, CT, G2, KIND, NAME, R6, ROOTS, SEC, SM, Y0, E, F, forces, orth
 
 C = collections.Counter
 NAMES = {v: k for k, v in NAME.items()}
@@ -59,7 +60,12 @@ def block(v, six, norm36=72):
 
 def sector(g, d, V1, V2, norm36=72):
     """all left vectors of L* + g + d with this norm: (P [n, 3, 8], class)"""
-    B = [block(tuple((2 * g[b] + 9 * d[b]).tolist()), b == 2, norm36) for b in range(3)]
+    return _sector(tuple(tuple((2 * g[b] + 9 * d[b]).tolist()) for b in range(3)), norm36)
+
+
+@functools.lru_cache(maxsize=60)
+def _sector(gd, norm36):
+    B = [block(gd[b], b == 2, norm36) for b in range(3)]
     n = [36 * (p**2).sum(1) for p, _ in B]
     cap = norm36 * 108**2
     P, c, m = B[0][0][:, None], B[0][1], n[0]
@@ -101,7 +107,7 @@ class NoSusy:
             dd = d if s else O
             sg = -1 if s else 1
 
-            def put(nm, P, hand, m, s=s):
+            def put(nm, P, hand, m, s=s, fer=fer, sca=sca):
                 """hand +1: as in the supersymmetric code (field charges -P, sector -SEC)"""
                 odd = np.ones(len(P), bool) if s else parity(P)
                 for p, h, k, o in zip(P, hand, m, odd, strict=True):
@@ -336,49 +342,211 @@ def ds(V1, V2, copy2=None):
     return [(a[0], b[0], g[0]) for a in A for b in c[1] for g in c[2] if a[1] + b[1] + g[1] in (2, 3)], [len(A), len(c[1]), len(c[2])]
 
 
-def study(V1, V2, t, Y, D, copy2=None, verbose=False):
-    L, n = ds(V1, V2, copy2)
-    seen = {}
-    for d in L:
-        st = NoSusy(V1, V2, t, d)
-        cf, cb = content(st.f, D), content(st.b, D)
-        k = (st.name(), tuple(sorted(cf.items())), tuple(sorted(cb.items())), len(st.tachyons))
-        if k in seen:
-            seen[k][1] += 1
+def strings(path):
+    """strings of a stored list (build_planefam simple: one copy; build_onetop show: two copies), those that differ only in Y together"""
+    import __main__
+    try:
+        import build_onetop as O
+        __main__.Two = O.Two                                             # the list was stored by build_onetop as a main program
+    except ImportError:
+        pass                                                             # only needed for the list with two copies
+    out = {}
+    for i, x in enumerate(pickle.load(open(path, "rb"))):
+        if isinstance(x[0], tuple):
+            _, V1, V2, t, h, nm, _ = x
+            copy2, D = None, np.vstack([BASE, 6 * (Y0 + h)])
         else:
-            seen[k] = [st, 1]
-    return L, n, seen
+            s = x[0]
+            V1, V2, t, nm, copy2, D = s.V1, s.s.V2, s.t, s.s.name(), 2 if s.six else 1, s.D
+        out.setdefault(str((V1, V2, t)), (V1, V2, t, nm, copy2, []))[-1].append((i, D))
+    return list(out.values())
 
 
-def level1(path):
-    t0, tot = time.time(), C()
-    for i, (lab, V1, V2, t, h, nm, _) in enumerate(pickle.load(open(path, "rb"))):
-        Y = Y0 + h
-        D = np.vstack([BASE, 6 * Y])
-        L, n, seen = study(V1, V2, t, Y, D)
-        row = C()
-        for st, _ in seen.values():
-            cf = content(st.f, D)
-            assert st.anomaly()[0] < 1e-9
-            k = (net(cf) == FAM and all(net(cf).values()), loose(cf) + loose(content(st.b, D)) == 0, not st.tachyons)
-            row[k] += 1
-        tot += row
-        print(i, nm, "; choices", n, len(L), "; spectra", len(seen), "; (three clean families, whole charges, no tachyon):", dict(row), "; s", round(time.time() - t0), flush=True)
-    print("total", dict(tot))
+def survey(path, first, last):
+    """groups first..last-1 of the list, all d of the class; keeps the spectra with three clean families or without tachyon"""
+    t0, keep = time.time(), []
+    for V1, V2, t, nm, copy2, read in strings(path)[int(first):int(last)]:
+        L, n = ds(V1, V2, copy2)
+        seen, rows, worst = set(), {i: C() for i, _ in read}, 0
+        for d in L:
+            st = NoSusy(V1, V2, t, d)
+            worst = max(worst, st.anomaly()[0])
+            for i, D in read:
+                cf, cb = content(st.f, D), content(st.b, D)
+                k = (i, st.name(), tuple(sorted(cf.items())), tuple(sorted(cb.items())), len(st.tachyons))
+                if k in seen:
+                    continue
+                seen.add(k)
+                nf, whole = net(cf), loose(cf) + loose(cb) == 0
+                fam = nf == FAM
+                rows[i]["three" if fam else "complete" if set(nf) == set(KIND) and len(set(nf.values())) == 1 else "none" if not nf else "other", "whole" if whole else "loose", "tachyon" if st.tachyons else "no tachyon"] += 1
+                up = {k[1] for k in tops(st, D) if k[0] == "up"}
+                rows[i]["one up mass for each plane Higgs", up == {1}] += 1
+                if fam or not st.tachyons:
+                    keep.append((i, d, t, V1, V2, D, fam, whole, len(st.tachyons), nf))
+        print(nm, "; choices per block", n, "; d", len(L), f"; worst cubic sum {worst:.0e}", "; s", round(time.time() - t0))
+        for i, r in rows.items():
+            print("  ", i, "spectra", sum(v for k, v in r.items() if len(k) == 3), dict(r), flush=True)
+    pickle.dump(keep, open(f"{path}.keep{first}", "wb"))
 
 
-def two(path):
-    import build_onetop as O
-    q = json.load(open(path))
-    V1, V2 = [np.array(x) for x in q["V1_18"]], [np.array(x) for x in q["V2_18"]]
-    D = O.GEN1 + O.gen2(True)
-    L, n, seen = study(V1, V2, q["phase"], D[3] / 6, D, 2)
-    print("string 17:", q["forces"], "; choices per block", n, "; d tried", len(L), "; different spectra", len(seen))
-    for j, (st, m) in enumerate(sorted(seen.values(), key=lambda z: (len(z[0].tachyons), z[0].name()))):
-        cf, cb = content(st.f, D), content(st.b, D)
-        print(j, "x", m, "norms", [int(x @ x) / 16 for x in st.d], st.name(), "| cubic sums %.0e trace %.2f" % st.anomaly(), "| tachyons", len(st.tachyons), "| net", net(cf), "loose", loose(cf), loose(cb), "| D = 0", flat(st, D[3] / 6, D[:3]), "| tops", tops(st, D))
+def right():
+    """the right-moving states by hand made explicit: class, helicity, energy and 4 (r.phi_t - phi_g.phi_t / 2) in thirds, in the sectors 1, t, w, wt, wtt"""
+    from fractions import Fraction as Q
+    ft, fw = (Q(0), Q(1, 3), Q(1, 3), Q(-2, 3)), (Q(0), Q(0), Q(1, 3), Q(-1, 3))
+    for nm, a, b in (("1", 0, 0), ("t", 1, 0), ("w", 0, 1), ("wt", 1, 1), ("wtt", 2, 1)):
+        ph = [a * x + b * y for x, y in zip(ft, fw, strict=True)]
+        c = sum((x % 1) * (1 - x % 1) for x in ph) / 2
+        for cl in "VSOC":
+            out = C()
+            for r in itertools.product(*[[Q(k) + (Q(1, 2) if cl in "SC" else 0) - round(x) for k in range(-2, 3)] for x in ph]):
+                m = sum(1 for x in r if x == int(x)) and sum(r) % 2 if cl in "VO" else (sum(r) + 2) % 2     # S: sum even (contains the gravitino 1/2, 1/2, 1/2, 1/2)
+                if m != {"V": 1, "O": 0, "S": 0, "C": 1}[cl]:
+                    continue
+                v = [x + y for x, y in zip(r, ph, strict=True)]
+                en = sum(x * x for x in v) / 2 - Q(1, 2) + c
+                if en <= 0:
+                    k = [4 * (sum(x * y for x, y in zip(v, h, strict=True)) - sum(x * y for x, y in zip(ph, h, strict=True)) / 2) * 3 % 3 for h in (ft, fw)]
+                    out[str(en), {Q(1, 2): "+", Q(-1, 2): "-"}.get(v[0], "scalar" if v[0] == 0 else "vector"), str(k[0]), str(k[1])] += 1
+            print("sector", nm, "class", cl, "; (energy, helicity, phase of t, phase of w, in thirds): number", dict(out))
+
+
+def best(path, *files):
+    """the three-family tachyon-free ones: forces, fields, D = 0; one line per spectrum"""
+    n = 0
+    for f in files:
+        for i, d, t, V1, V2, D, fam, whole, tach, _ in pickle.load(open(path + ".keep" + f, "rb")):
+            if fam and not tach and whole:
+                st = NoSusy(V1, V2, t, d)
+                same = [len(NoSusy(V1, [x + y for x, y in zip(V1, V2, strict=True)], u, d).tachyons) for u in range(3)]
+                base = D[:3]
+                print(n, "string", i, "norms", [int(x @ x) / 16 for x in d], st.name(), "; k_Y", round(float(D[3] @ D[3]) / 18, 3), "; tachyons with t w for w, three phases", same, "; D = 0 (rank, roots left, fields on)", flat(st, D[3] / 6, base),
+                      "\n    fermions", short(content(st.f, D)), "\n    of them from s = 1", short(content(st.f, D, st.f.s == 1)), "\n    scalars", short(content(st.b, D)), "\n    first-order masses", tops(st, D), "; Weyl", int(st.f.m.sum()), "complex scalars", int(st.b.m.sum()), "vectors", len(st.roots) + 22)
+                n += 1
+
+
+class Terms:
+    """three-field terms at tree level.  s = 0 fields keep the couplings of the supersymmetric string; two s = 1 fermions take the conjugate scalar"""
+
+    def __init__(self, st):
+        self.st, self.key = st, collections.defaultdict(list)
+        self.rb, self.rf = [o.raw.reshape(len(o.nm), -1) for o in (st.b, st.f)]
+        for c, x in enumerate(self.rb.tolist()):
+            self.key[tuple(x)].append(c)
+
+    def ok(self, L):
+        """L: (fields, index, sign of the sector)"""
+        if (sum(z * o.sec[i] for o, i, z in L) % 3).any():
+            return False
+        u = [(o, i) for o, i, _ in L if o.nm[i] == "U"]
+        if len(u) == 3:
+            return len({int(o.ph[i, 1]) * z % 3 for (o, i), (_, _, z) in zip(u, L, strict=True)}) == 3
+        if len(u) == 1:
+            o, i, _ = next(x for x in L if x[0].nm[x[1]] != "U")
+            return o.sec[i] @ u[0][0].ph[u[0][1]] % 3 == 0
+        return True
+
+    def scalars(self, a, b):
+        B = self.st.b
+        return [c for c in self.key.get(tuple((-self.rb[a] - self.rb[b]).tolist()), []) if self.ok([(B, a, 1), (B, b, 1), (B, c, 1)])]
+
+    def mass(self, a, b):
+        """scalars whose value joins the fermions a and b"""
+        f, B = self.st.f, self.st.b
+        g = (f.nm[a] == "G") + (f.nm[b] == "G")
+        if f.s[a] != f.s[b] or g == 2:
+            return []
+        z = 1 if (f.s[a] == 0) == (g == 0) else -1                       # +1: the scalar itself, -1: its conjugate
+        out = self.key.get(tuple((-z * (self.rf[a] + self.rf[b])).tolist()), [])
+        if g:
+            i = b if f.nm[a] == "G" else a
+            return [c for c in out if f.nm[i] == B.nm[c] and ((f.sec[i] + z * B.sec[c]) % 3 == 0).all()]
+        return [c for c in out if self.ok([(f, a, 1), (f, b, 1), (B, c, z)])]
+
+
+def solve(st, D, tl=20, cubic=True):
+    """as `vacuum` of build_planefam, with the scalars that are left: D = 0 for the whole group and no cubic term with two or three of the values"""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    from scipy.sparse import csr_matrix
+    T, b, X = Terms(st), st.b, st.b.X
+    N = [a for a in np.nonzero((np.abs(X @ D.T) < 1e-7).all(1))[0] if not (cubic and T.scalars(a, a))]
+    P, K, rk = X[N], len(N), {tuple(r) for r in np.round(st.roots, 3).tolist()}
+    q3 = np.linalg.qr(D[:3].T)[0]
+    out = [r for r in st.roots if np.abs(r - q3 @ (q3.T @ r)).max() > 1e-7]
+    assert len(st.roots) - len(out) == 8
+    E2 = [(x, y) for x in range(K) for y in range(x + 1, K) if (cubic and T.scalars(N[x], N[y])) or (b.nm[N[x]] == b.nm[N[y]] and min(b.m[N[x]], b.m[N[y]]) < 2 and tuple(np.round(P[x] - P[y], 3).tolist()) in rk)]
+    cov, tr, rng = [(abs(P @ r) > 1e-7).astype(float) for r in out], st.f.m @ st.f.X, np.random.default_rng(7)
+    A = csr_matrix((np.ones(2 * len(E2)), (np.repeat(np.arange(len(E2)), 2), K + np.array(E2, int).ravel())), shape=(len(E2), 2 * K + 1))
+    I, O, an, t0, msg = np.eye(K), np.zeros((K, 1)), np.linalg.norm(tr) > 1e-6, time.time(), "time"
+    for sg in (1, -1):                                                   # the sign of the one-loop term of the anomalous force is not fixed by supersymmetry: both
+        cv = list(cov)
+        while time.time() - t0 < tl * (1 if sg == 1 else 2):
+            r = milp(np.r_[np.zeros(K), rng.random(K) - .35, 0], integrality=np.r_[np.zeros(K), np.ones(K), 0], options={"time_limit": tl / 2, "mip_rel_gap": .9},
+                     bounds=Bounds(np.r_[np.zeros(2 * K), 1e-3 * an], np.r_[np.ones(2 * K), 1. * an]),
+                     constraints=[LinearConstraint(A, -np.inf, 1), LinearConstraint(np.hstack([P.T, np.zeros((22, K)), sg * tr[:, None]]), 0, 0), LinearConstraint(np.hstack([I, -I, O]), -np.inf, 0),
+                                  LinearConstraint(np.hstack([I, -.03 * I, O]), 0, np.inf), LinearConstraint(np.hstack([np.zeros((len(cv), K)), np.array(cv), np.zeros((len(cv), 1))]), 1, np.inf)])
+            if r.x is None:
+                msg = r.message[:50]
+                break
+            on = np.nonzero(r.x[K:2 * K] > .5)[0]
+            null = np.linalg.svd(P[on])[2][np.linalg.matrix_rank(P[on], tol=1e-7):]
+            if len(null) == 4:
+                return np.array(N)[on], r.x[on], sg, float(abs(r.x[on] @ P[on] + sg * r.x[2 * K] * tr).max()), T
+            q = np.linalg.qr(D.T)[0]
+            cv.append((abs(P @ np.linalg.svd(null - null @ q @ q.T)[2][0]) > 1e-7).astype(float))
+    return None, msg, K, len(E2), T
+
+
+def point(path, n, tl, cubic, *files):
+    """the n-th survivor of `best`"""
+    L = [x for f in files for x in pickle.load(open(path + ".keep" + f, "rb")) if x[6] and x[7] and not x[8]]
+    i, d, t, V1, V2, D = L[int(n)][:6]
+    st = NoSusy(V1, V2, t, d)
+    t0, r = time.time(), solve(st, D, float(tl), cubic == "F")
+    print("==", n, "string", i, st.name(), end=" ")
+    if r[0] is None:
+        print("no point:", r[1:4], "s", round(time.time() - t0))
+        return
+    on, v, sg, err, T = r
+    print("; scalars on", len(on), dict(C(st.b.nm[a] for a in on)), "; sign", sg, f"; D {err:.0e}", "; rank left", 22 - np.linalg.matrix_rank(st.b.X[on]), "; roots left", int((abs(st.roots @ st.b.X[on].T) < 1e-7).all(1).sum()),
+          "; cubic terms with two on", sum(len(T.scalars(a, b)) for a in on for b in on), "; s", round(time.time() - t0))
+    ons, f, W, rng = set(on.tolist()), st.f, np.round(st.f.X @ D.T).astype(int), np.random.default_rng(3)
+    light = {}
+    for k, w in {**KIND, "nu": (0, 0, 0, 0)}.items():
+        A1 = [a for a in range(len(W)) if tuple(W[a]) == w for _ in range(f.m[a])]
+        B1 = [a for a in range(len(W)) if tuple(W[a]) == (tuple(-x for x in w)) for _ in range(f.m[a])]
+        if k == "nu":
+            continue
+        M = np.array([[rng.normal() if ons & set(T.mass(a, b)) else 0. for b in B1] for a in A1]).reshape(len(A1), len(B1))
+        u, s, _ = np.linalg.svd(M) if M.size else (np.eye(len(A1)), np.zeros(0), 0)
+        rank = int((s > 1e-9).sum())
+        light[k] = (len(A1), len(B1), rank)
+        light[k, "v"] = A1, u[:, rank:]
+    print("    fields, mirrors, pairs heavy at first order at most:", {k: v for k, v in light.items() if isinstance(k, str)})
+    B = np.round(st.b.X @ D.T).astype(int)
+    for nm, x, y, g in (("up", "Q", "u", (0, 0, -1, 3)), ("down", "Q", "d", (0, 0, 1, -3)), ("lepton", "e", "L", (0, 0, 1, -3))):
+        res = C()
+        for h in np.nonzero((B == g).all(1))[0]:
+            (A1, u1), (B1, u2) = light[x, "v"], light[y, "v"]
+            low = [tuple(W[a]) for a in A1]
+            assert len(set(low)) == 1
+            # move the second field and the first to the weights that add to zero with this Higgs
+            sh = {a: [c for c in range(len(W)) if f.nm[c] == f.nm[a] and tuple(W[c]) == ((1, 0, -g[2], 1) if x == "Q" else tuple(W[a])) and _same(st, a, c, D)] for a in set(A1)}
+            yy = (-1, 0, 0, KIND[y][3]) if y in "ud" else (0, 0, -g[2], -3)
+            sy = {b: [c for c in range(len(W)) if f.nm[c] == f.nm[b] and tuple(W[c]) == yy and _same(st, b, c, D)] for b in set(B1)}
+            M = np.array([[float(any(h in T.mass(p, q) for p in sh[a] for q in sy[b])) for b in B1] for a in A1])
+            s = np.linalg.svd(u1.T @ M @ u2)[1] if M.any() else np.zeros(1)
+            res[st.b.nm[h], int((s > 1e-6).sum())] += int(st.b.m[h])
+        print("   ", nm, "masses from one Higgs component (class, how many): number of such components", dict(res))
+
+
+def _same(st, a, c, D):
+    """fields that differ only by colour and weak weights of ours"""
+    q = np.linalg.qr(D[:3].T)[0]
+    z = st.f.X[a] - st.f.X[c]
+    return np.abs(z - q @ (q.T @ z)).max() < 1e-7 and st.f.s[a] == st.f.s[c] and (st.f.sec[a] == st.f.sec[c]).all()
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"parity": parity_, "m50": m50, "level1": level1, "two": two}[a[0]](*a[1:])
+    {"parity": parity_, "m50": m50, "survey": survey, "right": right, "best": best, "point": point}[a[0]](*a[1:])

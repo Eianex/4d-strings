@@ -546,18 +546,18 @@ def design(path):
             for n, w in KINDS.items():
                 g = int(np.allclose(f, w)) - int(np.allclose(f, (w[1], w[0], w[2], -w[3])))
                 if g:
-                    c[n][("U%d" % (1 + int(np.argmax(h))) if a == 0 else "T%d" % a) + ("" if not b else "'" * b)] += g
+                    c[n][(f"U{1 + int(np.argmax(h))}" if a == 0 else f"T{a}") + "'" * b] += g
         s = 1 if sum(c["Q"].values()) > 0 else -1
         z = z * s
-        at = lambda *w: np.flatnonzero((z == w).all(1))                            # noqa: E731
+        at = lambda *w, z=z: np.flatnonzero((z == w).all(1))                       # noqa: E731
         H, K = np.array([w[2] for w in lab]), np.array([w[3] for w in lab])
-        pl = lambda n: ("U%d" % (1 + int(np.argmax(H[n]))) if lab[n][0] == 0 else "T%d" % lab[n][0]) + "'" * lab[n][1]    # noqa: E731
+        pl = lambda n, H=H, lab=lab: (f"U{1 + int(np.argmax(H[n]))}" if lab[n][0] == 0 else f"T{lab[n][0]}") + "'" * lab[n][1]    # noqa: E731
         up, Hd = [], []
         for a, b in itertools.product(at(1, 0, 1, 1), at(-1, 0, 0, -4)):
             d = at(0, 0, -1, 3)
             for h in d[(abs(X[d] + X[a] + X[b]).max(1) < 1e-4) & (abs(H[d] + H[a] + H[b] - 1).max(1) < 1e-2) & (abs(K[d] + K[a] + K[b]).max(1) < 1e-2)]:
                 up.append((pl(a), pl(b), pl(h), int(a), int(b), int(h)))
-                Hd.append([pl(n) for n in np.flatnonzero((abs(X + X[h]).max(1) < 1e-4))])
+                Hd.append([pl(n) for n in np.flatnonzero(abs(X + X[h]).max(1) < 1e-4)])
         tot[who, tuple(sorted(x["tops"]))] += 1
         print(o, who, x["force"], "values", x["values"], "| net by sector", {n: {a: s * b for a, b in sorted(w.items()) if b} for n, w in c.items()})
         print("      tops", up, "| conjugate of that Higgs in", Hd)
@@ -571,6 +571,53 @@ def design(path):
                     dn.append((int(a), int(d), h, pl(a), pl(d)))
         print("      unturned up Higgs", hu, "down", hd, "couplings Q d Hd of these", dn, "| doublets (0,0,-1,3) by place", dict(C(pl(n) for n in at(0, 0, -1, 3))), "of the other hand", dict(C(pl(n) for n in at(0, 0, -1, -3))))
     print(dict(tot))
+
+
+def bare(path, a="0", b="1"):
+    """strict mass test with no parity at all, for one place of each content of exam with exactly three families and an unturned pair of Higgs doublets with a first-order top"""
+    seen = {}
+    for x in (y for f in path.split(",") for y in pickle.load(open(f, "rb"))):
+        if tuple(x["left"]) == (3,) * 5 and x["up"]:
+            seen.setdefault((tuple(sorted(x["kinds"].items())), tuple(x["tops"]), x["down"], x["udd"], x["lle"], x["values"]), []).append(x["o"])
+    for n, (k, os_) in enumerate(sorted(seen.items(), key=str)[int(a)::int(b)]):
+        t0, x = time.time(), look(os_[0], classes())[1]
+        X, sm = x["X"], x["sm"]
+        s = 1 if any(tuple(w) == (0, 0, 0, 6) for w in x["left"]) else -1
+        y = np.round(s * np.c_[X @ sm[:2].T, X @ sm[2], 6 * X @ sm[3]], 3) + 0.
+        at = lambda *w: np.flatnonzero((y == w).all(1))                        # noqa: E731,B023
+        print(n, os_[0], "strings", len(os_), "tops", k[1], "down udd LLe", k[2:5], "pairs", sum(v for _, v in k[0]), "| unpaid, hidden, values, fields on", *strict(x, y, integers(X), np.zeros(len(X), int), at), round(time.time() - t0), "s", flush=True)
+
+
+def dterm(*o):
+    """equal soft masses m for all fields, only D = 0 to pay: the neutral values settle where the cost sum of |N|^2 is least, and the D-terms left shift every mass by m^2 (1 - y.X), y = dual of that program.  Shift of the unturned Higgs doublets, over all dual solutions"""
+    from scipy.optimize import linprog
+    x = look(tuple(map(int, o)), classes())[1]
+    X, lab, sm = x["X"], x["lab"], x["sm"]
+    z = np.round(np.c_[X @ sm[:2].T, X @ sm[2], 6 * X @ sm[3]], 3) + 0.
+    B = np.linalg.svd(X, full_matrices=False)[2][:22]
+    A, t = X[x["N"]] @ B.T, -X.sum(0) @ B.T / 12
+    still = np.linalg.svd(np.vstack([sm, x["root"]]) @ B.T, full_matrices=False)     # the forces that stay whole have no D-term
+    E = still[2][still[1] > 1e-6]
+    fix = dict(A_eq=E, b_eq=np.zeros(len(E)), bounds=[(None, None)] * 22, method="highs")
+    best = linprog(-t, A_ub=A, b_ub=np.ones(len(A)), **fix)
+    print("least cost", round(-best.fun, 4), "of the primal", x["values"])
+    for n in np.flatnonzero((z[:, :2] == 0).all(1) & (abs(z[:, 2]) == 1) & (z[:, 2] == 1) & (abs(z[:, 3]) == 3)):
+        if lab[n][0] == 0 and lab[n][2][2] > .9:
+            v = X[n] @ B.T
+            r = [linprog(s * v, A_ub=np.vstack([A, -t]), b_ub=np.r_[np.ones(len(A)), best.fun + 1e-7], **fix) for s in (1, -1)]
+            print("   unturned doublet", n, "6Y", int(z[n, 3]), "anomalous charge", round(float(X[n] @ X.sum(0)) / 12, 3), "mass^2 / m^2 between", [round(float(1 - s * q.fun), 3) if q.status == 0 else "free" for s, q in zip((-1, 1), r[::-1], strict=True)])
+
+
+def bottom(i, j, m, e, q, fields, most="4"):
+    """with the even neutral fields given (comma list): least number of values in each term Q d Hd, for the unturned Hd, by charges alone"""
+    x = look(tuple(map(int, (i, j, m, e, q))), classes())[1]
+    X, lab, sm, on = x["X"], x["lab"], x["sm"], list(map(int, fields.split(",")))
+    s = 1 if any(tuple(w) == (0, 0, 0, 6) for w in x["left"]) else -1
+    y = np.round(s * np.c_[X @ sm[:2].T, X @ sm[2], 6 * X @ sm[3]], 3) + 0.
+    at = lambda *w: np.flatnonzero((y == w).all(1)).tolist()                    # noqa: E731
+    for name_, sgn, hs, ds in (("Q d Hd", 1, [n for n in at(0, 0, -1, -3) if lab[n][0] == 0], at(-1, 0, 0, 2)), ("Q u Hu", 1, [n for n in at(0, 0, -1, 3) if lab[n][0] == 0], at(-1, 0, 0, -4))):
+        for a in at(1, 0, 1, 1):
+            print("  ", name_, "Q", a, f"sector {lab[a][0]}", {h: {d: k for d in ds if (k := least(X, on, X[a] + X[d] + X[h], int(most))) is not None} for h in hs}, flush=True)
 
 
 def sheet(*o):
@@ -753,7 +800,7 @@ def parity(*o, higgs=None, only=None):
     N = np.flatnonzero(x["N"])
     used = sorted({k for n, A, B in (("Q", Q, Qb), ("u", u, ub)) for i in A for j in B for k in N if ok(i, j, k)})
     if higgs is not None:
-        top = [z for z in top if z[2] == sorted({q[2] for q in top})[higgs]]
+        top = [z for z in top if (lab[z[2]][0] == 0 if higgs == "unturned" else z[2] == sorted({q[2] for q in top})[higgs])]
     v = ((np.arange(2**r)[:, None] >> np.arange(r)) & 1).astype(np.uint8)       # every sign rule
     odd = lambda i: (v @ c[i].astype(np.uint8)) & 1                        # noqa: E731
     keep = np.ones(len(v), bool)
@@ -777,7 +824,7 @@ def parity(*o, higgs=None, only=None):
     if only:
         return None, v[order[0]]
     for w in v[order]:
-        if time.time() - t0 > 60:
+        if time.time() - t0 > float(os.environ.get("LIMIT", "60")):
             print("   STOPPED after", sum(res.values()))
             break
         P = (c @ w) % 2
@@ -789,9 +836,13 @@ def parity(*o, higgs=None, only=None):
         j = judge(z)
         bad = {k: q for k, q in j["light"].items()}
         res["D = 0", "forces left beyond ours and the hidden one: " + str(14 - j["rank"]), "without mass " + str({tuple(int(a) for a in k): q for k, q in bad.items()})] += 1
+        got = strict(z, y, whole, P, at)
+        if not got[0] and not sum(q for (f, b), q in tight.items() if b == str(got)):
+            Hd = lambda A: [int(i) for i in A if lab[i][0] == 0]                # noqa: E731
+            print("   passes: even neutral fields", np.flatnonzero(z["N"]).tolist(), "| first-order terms by parity (total sign 0 = allowed): u d d", dict(C(int(P[i] ^ P[q] ^ P[k]) for i in u for q, k in itertools.combinations(at(1, -1, 0, 2).tolist() + at(0, 1, 0, 2).tolist() + at(-1, 0, 0, 2).tolist(), 2) if ok(i, q, k))), "unturned Hu, Hd parity", [int(P[i]) for i in Hd(h)], [int(P[i]) for i in Hd(at(0, 0, -1, -3))], flush=True)
         if best is None or (14 - j["rank"], len(bad)) < best[0]:
             best = ((14 - j["rank"], len(bad)), w, int(z["N"].sum()), j["on"], j["values"])
-        tight[14 - j["rank"], str(strict(z, y, whole, P, at))] += 1
+        tight[14 - j["rank"], str(got)] += 1
     for k, q in res.most_common(8):
         print("   ", q, k)
     print("   strict test, (forces left beyond ours and the hidden one; what stays without mass, hidden components paid, values asked, even fields on): sets")
@@ -878,5 +929,5 @@ def nolines(path):
 if __name__ == "__main__":
     print("==", *sys.argv[1:], flush=True)
     t0 = time.time()
-    {"list": lines, "count": count, "rules": rules, "exam": exam, "onetop": onetop, "sheet": sheet, "design": design, "doublets": doublets, "parity": parity, "leftover": leftover, "parity1": lambda *o: [parity(*o, higgs=n) for n in (0, 1)], "nolines": nolines, "bosons": bosons, "total": total}[sys.argv[1]](*sys.argv[2:])
+    {"list": lines, "count": count, "rules": rules, "exam": exam, "onetop": onetop, "sheet": sheet, "bottom": bottom, "dterm": dterm, "bare": bare, "design": design, "doublets": doublets, "parity": parity, "parity0": lambda *o: parity(*o, higgs="unturned"), "leftover": leftover, "parity1": lambda *o: [parity(*o, higgs=n) for n in (0, 1)], "nolines": nolines, "bosons": bosons, "total": total}[sys.argv[1]](*sys.argv[2:])
     print(round(time.time() - t0), "s")

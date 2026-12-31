@@ -103,7 +103,7 @@ R15906 a R15919 quedan libres.
 
 ## 9. Siguiente paso exacto
 
-No seguir con esta suma: para verla a 5 errores si vale 0,003 harían falta unas 40 veces más muestras. Si M62 sigue interesando, calcular **un** coeficiente con el mismo programa: el producto de doce valores sin gemelo, 64.0 · 96.0 · 1.1 · 10.3² · 11.1 · 42 · 43 · 56² · 62 · 109 · 119 · 120. Lleva dos campos girados y no se puede anular con otro. Son dos posiciones más, once en total; antes hay que mirar su margen.
+No seguir con esta suma: para verla a 5 errores si vale 0,003 harían falta unas 30 veces más muestras. Si M62 sigue interesando, calcular **un** coeficiente con el mismo programa: el producto de doce valores sin gemelo, 64.0 · 96.0 · 1.1 · 10.3² · 11.1 · 42 · 43 · 56² · 62 · 109 · 119 · 120. Lleva dos campos girados y no se puede anular con otro. Son dos posiciones más, once en total; antes hay que mirar su margen.
 
 **Nota para el mapa.** M62: *candidato, pareja de Higgs sin decidir*. Sus dos productos más cortos dan como mucho una centésima de lo estimado; top supuesto.
 

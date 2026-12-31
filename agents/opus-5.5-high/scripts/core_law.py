@@ -4,7 +4,9 @@
    the lemmas of the report; the program checks who uses what, NOT the lemmas themselves.
 2. In the covariant class (ghosts x X x psi x interior) the change of phase of an inner carrier
    follows from locality of the whole operator; no common factor has to be assumed.
-3. Exact fractions: cost, content and bounds in every even D, and the owner's formula.
+3. The hand of a quark and of its antiquark, fast (SO(D-2)) and at rest (SO(D-1)), from the signs
+   of the spinor weights; and the weights that make linear closure a consequence.
+4. Exact fractions: cost, content and bounds in every even D, and the owner's formula.
 
 Run: python agents/opus-5.5-high/scripts/core_law.py   (less than a second)
 """
@@ -12,15 +14,16 @@ Run: python agents/opus-5.5-high/scripts/core_law.py   (less than a second)
 from fractions import Fraction as F
 
 # name -> what it uses. Anything that is not a key is a premise or a fact.
-STRING = ["weak", "flat and constant", "interior apart", "separate energies", "one vacuum"]
+SPACE = ["flat and constant, no walls", "one time"]
+STRING = ["weak", *SPACE, "oriented", "interior apart", "separate energies", "one vacuum"]
 NORMS = ["positive probabilities", "positive after rotating time"]
-RULES = ["local rules, weight <= 2", "one energy", "usual ghosts, Q^2 = 0",
+RULES = ["local rules, weight <= 2", "one energy", "usual ghosts, Q^2 = 0, Q polynomial",
          "hermitian Q, nondegenerate pairing"]
 LEMMAS = {
     "form": [*STRING, *NORMS, *RULES, "graviton at a point", "overlap with J",
-             "same surface, local own spin", "projector keeps S, J, pairs of G"],
-    "content": ["form", "linear closure"],
-    "class": ["form", "linear closure", "forces and quarks too"],  # local vertices, NS -1, R -1/2
+             "same surface, local own spin", "projector respects sides, motions, turns"],
+    "content": ["form"],
+    "class": ["form", "forces and quarks too"],  # local vertices, NS -1, R -1/2
     "carriers <= 6": ["class", "content", "path irrelevant"],
     "carriers <= 2": ["class", "content", "path irrelevant", "quark spin 1/2"],
     "parity": ["class"],
@@ -29,14 +32,17 @@ LEMMAS = {
     "one two-form": ["closed", "class"],
     "26": ["content"],
     "10": ["content", "quark spin 1/2", "forces and quarks too"],
-    "odd": ["flat and constant", "weak force tells left quark from left antiquark"],
-    "2, 6, 10": ["flat and constant", "weak force tells left quark from left antiquark"],
+    "hand": [*SPACE, "weak force tells left quark from left antiquark"],
+    "3, 7, 11": ["hand"],
+    "5, 9, 13": ["hand", "hand seen along the flight of a fast quark"],
+    "2, 6, 10": ["hand", "antiparticle: local, positive energy"],
     "8": ["colour on 24", "carriers <= 2", "one two-form", "charge sums close (loops)",
-          "weak force tells left quark from left antiquark", "weak force is SU(2)",
+          "hand", "antiparticle: local, positive energy", "weak force is SU(2)",
           "as many left antiquarks as quarks", "handed colour only 3 and 3bar"],
 }
 UNUSED = ["P4: each side counts separately", "P3: local density of the push",
-          "gravity waves turn 2", "D >= 3 or 4", "no tachyon"]
+          "gravity waves turn 2", "D >= 4 (only inside step 1)",
+          "no tachyon", "linear closure (now a consequence)", "light has two waves"]
 TOP = 40
 
 
@@ -54,9 +60,10 @@ def holds(name, removed):
 
 
 def survivors(removed=None):
-    ok = {x: holds(x, removed) for x in ("26", "10", "odd", "2, 6, 10", "8")}
+    ok = {x: holds(x, removed) for x in ("26", "10", "3, 7, 11", "5, 9, 13", "2, 6, 10", "8")}
     return [d for d in range(2, TOP + 1)
-            if not (ok["26"] and d > 26 or ok["10"] and d > 10 or ok["odd"] and d % 2
+            if not (ok["26"] and d > 26 or ok["10"] and d > 10
+                    or ok["3, 7, 11"] and d % 4 == 3 or ok["5, 9, 13"] and d % 4 == 1
                     or ok["2, 6, 10"] and d % 4 == 2 or ok["8"] and d == 8)]
 
 
@@ -85,6 +92,18 @@ def far_side_12(ramond):
     return [ghost + x for x in ((F(-1, 2), F(1, 2)) if ramond else (F(-1), F(0), F(1)))]
 
 
+def hands(n, at_rest):
+    """Hands of (quark, antiquark) under SO(n), or None when SO(n) has a single spinor.
+
+    A hand is the parity of the number of minus signs in the weights (+-1/2, ...). Conjugation
+    turns every sign. At rest the antiquark also comes from the other sign of the energy, which has
+    the other hand in odd D.
+    """
+    if n % 2 or n == 0:
+        return None
+    return 0, (n // 2 + at_rest) % 2
+
+
 def main():
     assert survivors() == [4]
     print("1. all premises and facts: D =", survivors())
@@ -105,7 +124,18 @@ def main():
     assert all(x.denominator == 1 for r in (True, False) for x in far_side_12(r))
     print("   far side of 12, around spin 1/2: ghost + psi =", *map(str, far_side_12(True)))
 
-    print("3. side of 12: D, inner content, spin + inner cost, carriers <=, with spin 1/2 <=")
+    print("3. hand of the antiquark against the quark: fast, at rest with a mass")
+    word = {None: "no hand", (0, 0): "same", (0, 1): "opposite"}
+    for d in range(3, 13):
+        fast, rest = hands(d - 2, False), hands(d - 1, True)
+        assert (fast == (0, 1)) == (d % 4 == 0) and (rest == (0, 1)) == (d % 4 == 1)
+        print(f"   D = {d:2d}: {word[fast]:9s} {word[rest]}")
+    top_pole = {"GG": F(3) - 1, "TG": F(7, 2) - 1, "TT": F(4) - 1}
+    products = {"TG": F(7, 2), "TT": F(4)}  # the normal product (GG) is dT, not a new one
+    assert max(top_pole.values()) < min(products.values())
+    print("   heaviest field in a pole 3, lightest product of rules 7/2: closure is linear")
+
+    print("4. side of 12: D, inner content, spin + inner cost, carriers <=, with spin 1/2 <=")
     for d in (10, 8, 6, 4):
         n = d - 2
         c = 12 - F(3, 2) * n

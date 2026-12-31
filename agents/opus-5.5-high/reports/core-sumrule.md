@@ -135,11 +135,17 @@ No basta con derivar «algo que se anula más deprisa»: su derivada podría no 
 3. Si ΔH es acotado: primero y → 0, luego δ → 0. Queda y h′ → 0.
 4. Como S = −240N + y h, sale S′(0) = h(0) = (3/π) I + 48πN.
 
-**Un retoque para M50.** *Ahí ΔH no es acotado.* Hay 1360 estados netos con lados +1/2 y −1/2. No crecen, pero al aplicar Δ dan algo proporcional a y.
+**En M50 falta un paso.** *Ahí ΔH no es acotado.* Hay 1360 estados netos con lados +1/2 y −1/2. No crecen, pero al aplicar Δ dan algo proporcional a y.
 
-- La media de algo así crece como mucho como log(1/y).
-- El paso 2 sigue sirviendo si h llega a su límite más deprisa que 1/log². *H es acotada y su pendiente también. Para funciones así se conoce una velocidad de potencia de y.* Ese resultado lo uso de memoria; no he abierto la fuente.
-- Por eso Str 1 queda demostrado, y Str M² en M50 depende además de esa velocidad.
+**Lo cierra un corte.** *El argumento es de Astra; lo he rehecho a mano.* Solo usa el mismo teorema de medias de funciones acotadas. Y es la altura del punto una vez llevado a la región fundamental, y χ una función suave que vale 1 hasta 1 y 0 desde 2.
+
+1. Se corta H a la altura R: H_R = χ(Y/R) H, con media h_R. Para R fijo, ΔH_R es acotado. Por los pasos de arriba, y h_R′ → 0.
+2. La pendiente hiperbólica de H, Y |∂H|, es acotada: el término exp(±2πix)/Y da 2π más algo menor, y el resto decae con sus derivadas. La de χ(Y/R) también: como mucho 2 × máximo de |χ′|.
+3. Lo cortado, H − H_R, solo vive en Y > R. Por eso |y (h − h_R)′| ≤ C × (media de «1 si Y > R»), *con la misma C para todo R*.
+4. Esa media se acota con un corte continuo que vale 1 desde R y 0 por debajo de R/2. Al bajar y tiende, como mucho, a (3/π) × 2/R, por el área.
+5. Primero y → 0, luego R → ∞. **Queda y h′ → 0, aunque ΔH no sea acotado.**
+
+*Así quedan demostradas Str 1 y Str M² en M50, en el punto E₆ y sin líneas.*
 
 ### 2.4 ¿Cumple M50 la hipótesis? Sí, en el punto E₆ y sin líneas
 
@@ -276,7 +282,7 @@ Para una cuerda 24 + 12 en D = 4, con las hipótesis de 2.1:
 | R15603 | SO(16) x SO(16), D = 10: S(0.03) = 1466.64225 against 1466.64221 from R15602 and -0.00056 from the published limit; S(0.1) = 485.8217905779 by exact levels and by the tau1 mean | numerical |
 | R15604 | M50 at the E6 point: S(y) stays within 10 of -480 - 43.05 y for nine values of y from 0.2 to 0.057, with an oscillation fitted by the first two Riemann zeros | numerical; the slope is not resolved |
 | R15605 | Without spacetime supersymmetry N = 2 + n >= 2 in D = 4 (core-flat), so Str 1 is not zero when the hypotheses of R15601 hold; not a statement about every compactification, since a momentum term q^-1 abs(q)^(2 delta), 0 < delta < 1/2, breaks them | symbolic, uses R15601 and core-flat |
-| R15606 | Flat space at one loop in this class: V = 0 is Str M^2 = -48 N/alpha' (-96/alpha' for N = 2), since Str M^2 = 96 pi^2 alpha' V - 48 N/alpha'; plus no slope in any massless field; hypotheses of R15601 | symbolic, uses R15601 and Astra's inequality; for M50 also a power rate of equidistribution, quoted from memory |
+| R15606 | Flat space at one loop in this class: V = 0 is Str M^2 = -48 N/alpha' (-96/alpha' for N = 2), since Str M^2 = 96 pi^2 alpha' V - 48 N/alpha'; plus no slope in any massless field; hypotheses of R15601 | symbolic, uses R15601 and Astra's inequality; M50 at the E6 point without lines is covered by her cut-off argument (section 2.3), with Str M^2 = +13.7/alpha' from the stored V |
 | R15607 | The sums do not single out D = 4: a fixed non-zero number exists for D = 4, 6, 8, 10 | symbolic |
 | R15608 | The 24 in the constant term is the number of left vibrations (1/Delta = q^-1 + 24 + ...); the 24 in the published coefficient depends on units and comes from the area pi/3 | symbolic |
 | R15609 | One-loop energy of SO(16) x SO(16): (2 pi alpha')^5 V = 0.03707, published 0.0371 | numerical, literature hep-th/9707148 |
@@ -288,4 +294,4 @@ R15612 a R15619 quedan libres. **Dependencias:** R15601 y R15602: ninguna. R1560
 
 **Mapa.** Ninguna cuerda cambia de estado. M50: *laboratorio*, con Str 1 = −480.
 
-**Siguiente paso.** Ninguno en esta línea. *Abierto:* repetir la cuenta de 2.4 en M50-26, y abrir una fuente para la velocidad de 2.3.
+**Siguiente paso.** Ninguno en esta línea. *Abierto:* repetir la cuenta de 2.4 en M50-26.

@@ -70167,7 +70167,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13240"]
-assumptions = ["OPEN: no example known", "run again while integrating: same output", "one author, unreviewed"]
+assumptions = ["2026-12-31, integration 98, core-review28: the same gap is what keeps R16008 open", "OPEN: no example known", "run again while integrating: same output", "one author, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-weakall.md", "agents/opus-5.5-high/data/core_weakall.txt", "agents/opus-5.5-high/scripts/core_weakall.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84938,7 +84938,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15200", "R15921", "R15922", "R15923", "R15924", "R15925"]
-assumptions = ["VERDICT; the path is ASSUMED, not proved, for our world (R15928)", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: the path is not needed; the law uses the first term of the series with the interior held fixed (R16000), and N and b are read in our world (R16003)", "VERDICT; the path is ASSUMED, not proved, for our world (R15928)", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84962,7 +84962,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15760"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "known; the firmest step of the law", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: written as the independent half of the law in R16006", "ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "known; the firmest step of the law", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84974,7 +84974,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R11109", "R15465"]
-assumptions = ["ORDER OF MAGNITUDE, one loop, classical action quoted from memory; not a bound", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: a check that the series works in M50, not a proof: it restates weak coupling and fails if the first order cancels against loops (R16004)", "ORDER OF MAGNITUDE, one loop, classical action quoted from memory; not a bound", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84986,7 +84986,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["literature for the second (hep-th/9704185, read in part); the tower statement is a conjecture (hep-th/0605264, abstract)", "continuity of N and b is that of an index, not proved for strings at finite strength", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: the law needs no equality of N and b between our world and its first term (R16003)", "literature for the second (hep-th/9704185, read in part); the tower statement is a conjecture (hep-th/0605264, abstract)", "continuity of N and b is that of an index, not proved for strings at finite strength", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "arXiv:hep-th/9704185", "arXiv:hep-th/0605264", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -84998,7 +84998,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15924"]
-assumptions = ["WEAKEST STEP of the report: its section 4a, lowering the strength with the interior still and N and b unchanged", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: the path is not used by the law; following the vacuum it can fail in good worlds while the first term keeps D = 4 (R16001)", "WEAKEST STEP of the report: its section 4a, lowering the strength with the interior still and N and b unchanged", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85019,10 +85019,12 @@ title = "The count stays 12 = 9 imposed + 3 extrapolated, with one more imposed 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+superseded_by = "R16000"
+reason = "the path to zero strength is not a new premise: the law needs only the first term of the series, which is what row 2 says"
 date = "2026-12-31"
 depends_on = ["R15200", "R15920"]
-assumptions = ["bookkeeping", "one author, by hand, no reader; whether it is a new premise or already in row 2 is being read in core-review28, no conclusions"]
+assumptions = ["2026-12-31, integration 98, core-review28: no extra piece; row 2 already said weak, also inside", "bookkeeping", "one author, by hand; read by core-review28, same line and model"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85034,7 +85036,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-31"
 depends_on = []
-assumptions = ["OPEN: written beside every use of the law on our world", "one author, by hand, no reader"]
+assumptions = ["2026-12-31, integration 98, core-review28: the law does not need the answer; what stays open is whether our world is weak also inside (R16008)", "OPEN: written beside every use of the law on our world", "one author, by hand, no reader"]
 evidence = ["agents/opus-5.5-high/reports/core-realforce.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -85204,3 +85206,111 @@ date = "2026-12-31"
 depends_on = ["R15981"]
 assumptions = ["reading; a search without success is not an impossibility", "LINE CLOSED", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-heat.md", "agents/opus-5.5-high/scripts/core_heat.py", "agents/opus-5.5-high/data/core_heat.txt", "arXiv:hep-th/9612146", "arXiv:hep-th/0508218", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16000"
+title = "VERDICT: 'the strength can be lowered to zero with the same D, N and b' is not a new premise; the law needs only that the first term of the series, with the interior held fixed, approximates our world up to the string energy, which is what row 2 says in words; count 12 = 9 + 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15200", "R16001", "R16002", "R16003", "R16004"]
+assumptions = ["VERDICT; replaces R15927 and amends R15920", "whoever read row 2 as 'we look only at lowest order' must count one more piece", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16001"
+title = "First term and path of vacua differ: where the interior size grows as the exponential of 1/g, following the vacuum to g = 0 opens the interior, while the first term keeps D = 4; a world held by exp(-1/g^2) has a first term at rest"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["the example is of another class of string, IIB, read in part; it only separates the two readings", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "arXiv:hep-th/0505076", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16002"
+title = "The ceilings need only D(world) <= D(first term); a new endless direction would need an infinite light tower, from order-one corrections or from objects of mass M_s/g, and then the first term no longer approximates collisions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15200"]
+assumptions = ["AN ARGUMENT, NOT A THEOREM: it supposes that what is not a vibration weighs M_s/g or more, not proved for every interior", "this is where to attack", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16003"
+title = "N and b need not agree between the world and its first term: they are read, and the charge sums required, in the world itself; only the room for colour, at most one paying two-form and its nonzero integer colour level are taken from the first term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15200", "R16002"]
+assumptions = ["one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "arXiv:hep-th/9704185", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16004"
+title = "The gap argument compares like with like (3 alpha' 8 pi G V against content 1) but restates weak coupling; it survives cancellation inside one order and fails if the first order cancels against loops; at 1/alpha = 25 a mismatch 1 needs V of about 2.7 M_s^4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15923"]
+assumptions = ["A CHECK, NOT A PROOF; classical action and one-loop V", "that the first term is enough at 1/alpha = 25 has not been shown in any stored string", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16005"
+title = "Published examples opened with strength fixed at order one: none has quarks like ours, a frozen strength and D > 4 together"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["PARTIAL READING, mostly abstracts; not a no-go", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "arXiv:hep-th/9606044", "arXiv:hep-th/9712166", "arXiv:1512.06434", "arXiv:1212.0555", "arXiv:1612.06874", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16006"
+title = "Independent half of the law: in a flat relativistic world with one time, if the weak force feels some fast quark and no antiquark of the same flight and turn, only D = 4, 8, 12, 16, ... are left, at any strength and without strings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15760", "R15922"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic): by hand", "known; uses rows 3, 6 and 9 and F2, which is measured in our world only", "it needs a loose quark of high energy: not with colour strong at all energies", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16007"
+title = "A path to zero strength does work only as an exchange for 'weak also inside', not on top of it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13240"]
+assumptions = ["hep-th/9406132 read as an abstract", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "arXiv:hep-th/9406132", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R16008"
+title = "OPEN: whether our world is weak also inside; if not, whether D = 8 stays closed with a non-geometric interior"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13249"]
+assumptions = ["OPEN; nobody has measured it", "one author, by hand, second reader of the same line and model as core-realforce; not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review28.md", "notes/e6-transposition-331.md"]

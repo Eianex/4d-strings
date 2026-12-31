@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 24; imposed 9 rows" in law  # since integration 98
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law  # since integration 98
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11134,7 +11134,7 @@ def test_r15320_r15407_integration_95():
             for x, y in (((1,), (1,)), ((1, 1), (1, 1)), ((1, 1), (1, -1)))] == [1, 2, 0]
     assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 24; imposed 9 rows" in law
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law
     assert "9 collisions obey relativity, any mass and any D: all from 2" in law
 
     # core-lean1: closure on n = 1, 2; the sign of the hand
@@ -11255,7 +11255,7 @@ def test_r15460_r15587_integration_96() -> None:
     assert round(mean, 4) == -0.0018 and round(sum(weight) ** -0.5, 4) == 0.0009
     top = text("core_topmass")
     assert "A P1+0.05 top 25.0" in top and "A P2+0.2,56=0.01 top 124.3" in top
-    assert "fourth edition: rows 12, pieces 24; imposed 9 rows" in text("core_law4")
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in text("core_law4")
 
     # core-flat: average of det(1 - g) = 2 + n6 - 2 n4, on diagonal turns of order 2 and 3
     def average(turns: list[tuple[int, ...]], order: int) -> tuple[int, int, float]:

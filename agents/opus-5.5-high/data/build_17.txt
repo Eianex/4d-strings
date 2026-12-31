@@ -1,0 +1,230 @@
+== rule
+states 450 neutral 187
+three fields: exact 942 rule of build_onetop 954 common 942
+== parity
+order-two symmetries 65536 with three odd of each and even joins 87 even neutral contents Counter({90: 72, 112: 12, 168: 2, 162: 1})
+  first order u d d 12
+  first order Q d L 14
+  first order L L e 18
+  first order Q Q D 6
+  first order u e D 10
+== terms
+3 fields: by charges 90 exact 70 0.0
+4 fields: by charges 0 exact 0 0.0
+5 fields: by charges 0 exact 0 0.1
+6 fields: by charges 10205 exact 2400 0.6
+minimal forbidden sets 1162 Counter({5: 952, 2: 210})
+== orders
+fields on 24 xi 0.0010 error of D 1e-14 smallest / largest value^2 0.125
+U(1) directions left 4 roots left 0 besides ours, which are sums of two copies
+F terms (one field off) with 3..8 fields [0, 0, 0, 0, 0, 0]
+broken generators {'other even': 17, 'other odd': 7, 'e odd': 1, 'neutral odd': 18, 'e even': 1, 'L odd': 2, 'neutral even': 8}
+  Q odd: fields 4 mirrors 1, values needed [1] 
+  Q even: fields 1 mirrors 1, values needed [1] 
+  u odd: fields 5 mirrors 2, values needed [1, 1] 
+  d odd: fields 11 mirrors 8, values needed [1, 1, 1, 1, 1, 1, 2, 16] 
+  d even: fields 7 mirrors 7, values needed [1, 1, 1, 1, 1, 4, 7] 
+  L odd: fields 8 mirrors 5, values needed [1, 10, 13, 16, 22] 
+  L even: fields 11 mirrors 10, values needed [1, 1, 1, 1, 1, 2, 2, 2, 7, 13] ; Higgs of the top (copy 14): first mass term with 8 values
+  e odd: fields 8 mirrors 5, values needed [1, 1, 4, 16, 25] 
+  e even: fields 5 mirrors 5, values needed [1, 1, 1, 1, 19] 
+### search 70 seconds, seed 0 (values at most four; not the stored point)
+    pairs 29 bound 49.27 on 24 forces left 4 70.1
+0 pairs 29 bound 49.27 70.2
+  on 24 new F terms 4
+    pairs 29 bound 48.85 on 24 forces left 4 70.2
+1 pairs 29 bound 48.85 150.9
+### stored point, large values (SIZE=size)
+== forces
+1/alpha 25: values / M_P from 0.126 to 0.357 string scale 5.3e+17 GeV
+   Q odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['3e+17'] of 1
+   Q even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed [] of 1
+   u odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed [] of 2
+   d odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['5e+17', '4e+17', '1e+17'] of 8
+   d even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['5e+17', '2e+17', '1e+17'] of 7
+   L odd broken gauge pairs inside 2 ; masses (GeV), those above the string scale not listed ['5e+17', '4e+17', '2e+17', '2e+17'] of 7
+   L even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['5e+17', '3e+17', '1e+17', '4e+16'] of 10
+   e odd broken gauge pairs inside 1 ; masses (GeV), those above the string scale not listed ['5e+17', '4e+17', '1e+17', '1e+17'] of 6
+   e even broken gauge pairs inside 1 ; masses (GeV), those above the string scale not listed ['4e+17', '1e+17', '1e+16'] of 6
+  m_S 3e+03 miss 6.2 at 1/alpha 27.0 ; combination r_Y - 2/3 r_3 - r_2 = -9.0
+  m_S 1e+06 miss 6.1 at 1/alpha 27.0 ; combination r_Y - 2/3 r_3 - r_2 = -9.0
+  m_S 1e+08 miss 6.0 at 1/alpha 27.0 ; combination r_Y - 2/3 r_3 - r_2 = -9.0
+  m_S 1e+10 miss 6.0 at 1/alpha 27.0 ; combination r_Y - 2/3 r_3 - r_2 = -9.0
+== light
+weight of each pair in r_Y - 2/3 r_3 - r_2 {'Q': -4.0, 'u': 2.0, 'd': 0.0, 'e': 2.0, 'L': 0.0}
+  m_S 3e+03 needed -7.63 | any masses miss 0.00 1/alpha 2.0 {'Q': 7.97, 'u': 10.68, 'e': 0.24} | Q and u heavy miss 2.89 1/alpha 23.0 {'d': 2.15, 'L': 0.22} | one Q pair at 3e+12 GeV, two at 1e+15
+  m_S 1e+07 needed -7.63 | any masses miss 0.00 1/alpha 2.0 {'Q': 8.26, 'u': 8.26, 'd': 4.43, 'L': 1.93, 'e': 3.24} | Q and u heavy miss 2.85 1/alpha 26.0 {'d': 1.75, 'L': 0.07} | one Q pair at 3e+12 GeV, two at 1e+15
+  m_S 1e+10 needed -7.63 | any masses miss 0.00 1/alpha 2.0 {'Q': 6.06, 'u': 6.06, 'd': 13.22, 'L': 10.91, 'e': 1.04} | Q and u heavy miss 2.82 1/alpha 28.5 {'d': 1.46} | one Q pair at 3e+12 GeV, two at 1e+15
+== proton
+  QQQL: combinations 512, tested 512, least orders [(5, 6), (8, 3), (11, 22), (14, 16), (17, 61), (20, 50)] none 0 undecided 0 first ((51, 64, 74, 433), (145, 179, 189, 207, 298))
+  uude: combinations 2200, tested 700, least orders [(5, 1), (8, 2), (11, 8), (14, 12), (17, 21), (18, 5)] none 0 undecided 0 first ((44, 49, 312, 323), (145, 179, 189, 397, 448))
+  QQD: combinations 112, tested 112, least orders [(0, 6), (3, 3), (6, 3), (9, 2), (12, 21), (15, 1)] none 0 undecided 0 first ((51, 67, 8), ())
+  QLE: combinations 224, tested 224, least orders [(0, 6), (3, 3), (6, 9), (9, 3), (12, 14), (15, 20)] none 0 undecided 0 first ((51, 23, 58), ())
+  ueD: combinations 280, tested 280, least orders [(0, 5), (3, 3), (6, 7), (9, 2), (12, 18), (15, 18)] none 0 undecided 0 first ((60, 76, 2), ())
+  udE: combinations 385, tested 385, least orders [(0, 6), (3, 4), (6, 14), (9, 9), (10, 3), (12, 12)] none 0 undecided 0 first ((42, 28, 59), ())
+  udd, forbidden by the parity: combinations 605, tested 605, least orders [] none 605 undecided 0 first -
+  exchange with first-order couplings, even d pair at 1e+17 GeV, every mixing 1: m_S at least 4e+07 GeV
+  exchange with first-order couplings, even d pair at 2e+14 GeV, every mixing 1: m_S at least 9e+08 GeV
+== yukawa
+  Q u H12: combinations 20, tested 20, least orders [(0, 1), (18, 1), (21, 2), (24, 2), (30, 1), (33, 2)] none 0 undecided 0 first ((52, 62, 12), ())
+  Q u H13: combinations 20, tested 20, least orders [(0, 1), (6, 2), (12, 3), (15, 1), (18, 4), (24, 1)] none 0 undecided 0 first ((53, 60, 13), ())
+  Q u H14: combinations 20, tested 20, least orders [(0, 1), (3, 1), (12, 5), (15, 3), (18, 2), (21, 2)] none 0 undecided 0 first ((51, 61, 14), ())
+  Q u H184: combinations 20, tested 20, least orders [(3, 2), (15, 2), (18, 2), (21, 2), (27, 3), (30, 1)] none 0 undecided 0 first ((52, 62, 184), (137, 198, 207))
+  Q u H197: combinations 20, tested 20, least orders [(18, 1), (24, 1), (27, 1), (33, 1), (36, 2), (39, 1)] none 0 undecided 0 first ((53, 163, 197), (80, 84, 137, 137, 145, 155, 156, 179, 179, 186, 186, 205, 207, 298, 357, 364, 383, 448))
+  Q u H224: combinations 20, tested 20, least orders [(21, 1), (24, 1), (30, 1), (33, 3), (42, 4), (45, 1)] none 0 undecided 0 first ((53, 163, 224), (84, 84, 137, 137, 155, 155, 155, 179, 179, 186, 203, 205, 207, 293, 357, 357, 364, 364, 368, 383, 397))
+  Q u H254: combinations 20, tested 20, least orders [(12, 1), (15, 1), (18, 1), (21, 2), (24, 1), (27, 4)] none 0 undecided 0 first ((53, 163, 254), (84, 137, 137, 155, 198, 198, 205, 207, 207, 357, 364, 383))
+  Q u H329: combinations 20, tested 20, least orders [(12, 1), (15, 1), (18, 2), (21, 4), (24, 5), (27, 4)] none 0 undecided 0 first ((53, 163, 329), (84, 137, 137, 155, 198, 198, 205, 207, 357, 364, 383, 387))
+  Q u H330: combinations 20, tested 20, least orders [(12, 1), (15, 1), (21, 3), (24, 4), (27, 2), (30, 1)] none 0 undecided 0 first ((53, 62, 330), (137, 137, 145, 156, 179, 186, 186, 186, 198, 298, 397, 448))
+  Q u H438: combinations 20, tested 20, least orders [(9, 1), (18, 4), (21, 1), (24, 4), (27, 2), (30, 2)] none 0 undecided 0 first ((53, 163, 438), (84, 137, 155, 198, 205, 357, 364, 383, 387))
+  Q u H439: combinations 20, tested 20, least orders [(18, 1), (21, 1), (24, 1), (27, 2), (30, 2), (33, 4)] none 0 undecided 0 first ((278, 62, 439), (84, 137, 137, 145, 155, 156, 179, 179, 186, 186, 205, 207, 298, 357, 364, 368, 397, 448))
+  Q d h36: combinations 44, tested 44, least orders [(0, 1), (9, 1), (18, 3), (21, 3), (24, 5), (25, 1)] none 0 undecided 0 first ((52, 32, 36), ())
+  Q d h37: combinations 44, tested 44, least orders [(0, 1), (6, 3), (10, 1), (12, 4), (15, 4), (16, 2)] none 0 undecided 0 first ((53, 30, 37), ())
+  Q d h38: combinations 44, tested 44, least orders [(0, 1), (3, 1), (6, 1), (9, 1), (10, 2), (12, 5)] none 0 undecided 0 first ((51, 31, 38), ())
+  Q d h248: combinations 44, tested 44, least orders [(1, 1), (4, 1), (7, 2), (10, 1), (11, 2), (13, 6)] none 0 undecided 0 first ((51, 312, 248), (383,))
+  Q d h249: combinations 44, tested 44, least orders [(7, 1), (10, 3), (13, 3), (14, 1), (16, 1), (17, 2)] none 0 undecided 0 first ((53, 369, 249), (137, 140, 155, 179, 186, 186, 383))
+  Q d h250: combinations 44, tested 44, least orders [(4, 3), (7, 2), (10, 3), (11, 1), (13, 1), (14, 1)] none 0 undecided 0 first ((52, 369, 250), (137, 198, 207, 383))
+  Q d h273: combinations 44, tested 44, least orders [(3, 2), (12, 1), (15, 4), (18, 6), (19, 1), (21, 4)] none 0 undecided 0 first ((52, 32, 273), (137, 198, 207))
+  Q d h328: combinations 44, tested 44, least orders [(0, 1), (15, 2), (16, 1), (18, 2), (21, 2), (24, 1)] none 0 undecided 0 first ((53, 312, 328), ())
+  Q d h381: combinations 44, tested 44, least orders [(0, 2), (3, 1), (7, 1), (9, 1), (12, 5), (15, 1)] none 0 undecided 0 first ((52, 369, 381), ())
+  Q d h429: combinations 44, tested 44, least orders [(0, 1), (3, 2), (6, 1), (7, 1), (9, 1), (10, 1)] none 0 undecided 0 first ((51, 419, 429), ())
+  Q d h436: combinations 44, tested 44, least orders [(0, 1), (6, 1), (7, 2), (12, 2), (15, 3), (16, 2)] none 0 undecided 0 first ((51, 423, 436), ())
+  L e h36: combinations 64, tested 64, least orders [(0, 2), (6, 1), (12, 1), (15, 3), (18, 2), (21, 1)] none 0 undecided 0 first ((19, 77, 36), ())
+  L e h37: combinations 64, tested 64, least orders [(0, 2), (3, 3), (6, 6), (9, 4), (12, 5), (15, 2)] none 0 undecided 0 first ((18, 77, 37), ())
+  L e h38: combinations 64, tested 64, least orders [(0, 3), (3, 2), (6, 4), (9, 2), (12, 5), (15, 8)] none 0 undecided 0 first ((18, 76, 38), ())
+  L e h248: combinations 64, tested 64, least orders [(7, 3), (13, 6), (16, 3), (19, 5), (22, 7), (25, 3)] none 0 undecided 0 first ((20, 77, 248), (155, 179, 189, 203, 203, 293, 383))
+  L e h249: combinations 64, tested 64, least orders [(10, 1), (16, 1), (19, 8), (22, 10), (25, 7), (28, 7)] none 0 undecided 0 first ((443, 168, 249), (80, 137, 137, 156, 186, 198, 198, 207, 383, 448))
+  L e h250: combinations 64, tested 64, least orders [(4, 1), (10, 3), (13, 2), (16, 4), (19, 6), (22, 7)] none 0 undecided 0 first ((384, 168, 250), (137, 198, 207, 383))
+  L e h273: combinations 64, tested 64, least orders [(3, 4), (6, 1), (9, 1), (15, 8), (18, 3), (21, 8)] none 0 undecided 0 first ((19, 77, 273), (137, 198, 207))
+  L e h328: combinations 64, tested 64, least orders [(15, 1), (18, 4), (21, 1), (24, 2), (30, 7), (33, 3)] none 0 undecided 0 first ((443, 168, 328), (80, 80, 137, 137, 145, 156, 156, 179, 179, 186, 186, 186, 298, 448, 448))
+  L e h381: combinations 64, tested 64, least orders [(0, 1), (6, 1), (9, 2), (12, 1), (15, 4), (18, 1)] none 0 undecided 0 first ((384, 168, 381), ())
+  L e h429: combinations 64, tested 64, least orders [(6, 3), (9, 2), (12, 3), (15, 2), (18, 7), (21, 11)] none 0 undecided 0 first ((19, 322, 429), (80, 156, 179, 203, 293, 448))
+  L e h436: combinations 64, tested 64, least orders [(12, 1), (15, 5), (18, 4), (21, 10), (24, 3), (27, 4)] none 0 undecided 0 first ((443, 168, 436), (80, 155, 156, 179, 179, 189, 203, 203, 351, 383, 387, 448))
+== top
+  superpartners at 3e+03 tan beta: m_t [(1.0, 149.4), (1.5, 170.8), (2.0, 181.1), (3.0, 189.8), (5.0, 194.9), (20.0, 197.7)] ; half the coupling, tan beta 3: 167.7
+  superpartners at 1e+05 tan beta: m_t [(1.0, 159.6), (1.5, 179.6), (2.0, 188.8), (3.0, 196.4), (5.0, 200.8), (20.0, 203.2)] ; half the coupling, tan beta 3: 170.9
+  superpartners at 1e+07 tan beta: m_t [(1.0, 170.2), (1.5, 187.9), (2.0, 195.8), (3.0, 202.0), (5.0, 205.5), (20.0, 207.5)] ; half the coupling, tan beta 3: 172.8
+  superpartners at 1e+09 tan beta: m_t [(1.0, 178.3), (1.5, 193.7), (2.0, 200.3), (3.0, 205.5), (5.0, 208.3), (20.0, 209.8)] ; half the coupling, tan beta 3: 173.4
+  tan beta from the Higgs mass, m_S 1e+05 m_t 182.2 tan beta 1.61
+  tan beta from the Higgs mass, m_S 1e+06 m_t 178.2 tan beta 1.29
+  tan beta from the Higgs mass, m_S 1e+07 m_t 175.1 tan beta 1.10
+  tan beta from the Higgs mass, m_S 1e+08 m_t 174.5 tan beta 1.00
+  tan beta from the Higgs mass, m_S 1e+09 m_t 178.3 tan beta 1.00
+  tan beta from the Higgs mass, m_S 1e+10 m_t 181.6 tan beta 1.00
+  no superpartners, coupling / ours = 1.41 m_t 209.2
+  no superpartners, coupling / ours = 0.71 m_t 164.6
+== sizes
+{80: 0.149, 84: 0.309, 137: 0.324, 140: 0.126, 145: 0.149, 155: 0.357, 156: 0.149, 179: 0.324, 186: 0.126, 189: 0.126, 198: 0.126, 203: 0.178, 205: 0.282, 207: 0.357, 293: 0.126, 298: 0.149, 351: 0.126, 357: 0.282, 364: 0.282, 368: 0.282, 383: 0.126, 387: 0.126, 397: 0.126, 448: 0.149}
+  up: Q 51 [(60, 33, '1.7e-01'), (61, 0, '1.0e+00'), (62, 18, '1.1e-02'), (163, 45, '2.2e-01'), (281, 33, '2.1e-01')]
+  up: Q 52 [(60, 24, '1.0e-01'), (61, 12, '4.5e-02'), (62, 12, '4.8e-03'), (163, 21, '3.4e-03'), (281, 15, '8.9e-01')]
+  up: Q 53 [(60, 12, '5.0e-01'), (61, 18, '6.8e-02'), (62, 3, '1.2e-01'), (163, 27, '5.1e-03'), (281, 15, '4.4e-01')]
+  up: Q 278 [(60, 21, '2.9e+00'), (61, 12, '8.6e-03'), (62, 15, '7.0e-02'), (163, 39, '3.0e-03'), (281, 12, '5.5e-03')]
+  Higgs of the top with 33 values 13 mass 2e+17 GeV
+  Higgs of the top with 34 values 13 mass 2e+15 GeV
+  Higgs of the top with 35 values 10 mass 1e+16 GeV
+  Higgs of the top with 245 values 8 mass 2e+16 GeV
+  Higgs of the top with 246 values 20 mass 4e+15 GeV
+  Higgs of the top with 247 values 17 mass 2e+14 GeV
+  Higgs of the top with 272 values 16 mass 1e+17 GeV
+  Higgs of the top with 333 values 31 mass 2e+13 GeV
+  Higgs of the top with 386 values 31 mass 3e+15 GeV
+  Higgs of the top with 437 values 22 mass 1e+15 GeV
+  Higgs of the top with 444 values 16 mass 5e+16 GeV
+== least
+   all even neutral fields | any | least largest value / M_P 0.069
+   all even neutral fields | each join and a mass for Q and u on at least 0.1 of the largest | least largest value / M_P 0.070
+   the fields of the stored point | any | least largest value / M_P 0.138
+   the fields of the stored point | each join and a mass for Q and u on at least 0.1 of the largest | least largest value / M_P 0.146
+#### values: size
+== stairs
+  up, Higgs 14: light quarks 3, median ['1.1e+00', '6.6e-01', '3.2e-01'] from ['8e-01', '4e-01', '1e-01'] to ['1e+00', '9e-01', '6e-01']
+  down, Higgs 36: light quarks 3, median ['3.0e+00', '3.3e-01', '2.2e-02'] from ['1e+00', '1e-01', '5e-03'] to ['4e+00', '7e-01', '1e-01']
+  down, Higgs 37: light quarks 3, median ['1.1e+00', '5.2e-01', '1.1e-01'] from ['7e-01', '3e-01', '2e-02'] to ['3e+00', '8e-01', '3e-01']
+  down, Higgs 38: light quarks 3, median ['9.1e-01', '3.9e-01', '8.8e-02'] from ['5e-01', '2e-01', '2e-02'] to ['1e+00', '9e-01', '2e-01']
+  down, Higgs 248: light quarks 3, median ['7.8e-01', '3.1e-01', '2.2e-02'] from ['4e-01', '1e-01', '5e-03'] to ['1e+00', '5e-01', '7e-02']
+  down, Higgs 249: light quarks 3, median ['1.1e+00', '2.6e-01', '2.9e-02'] from ['5e-01', '1e-01', '5e-03'] to ['2e+00', '4e-01', '6e-02']
+  down, Higgs 250: light quarks 3, median ['1.4e+00', '4.0e-01', '4.8e-02'] from ['5e-01', '2e-01', '1e-02'] to ['3e+00', '6e-01', '1e-01']
+  down, Higgs 273: light quarks 3, median ['4.6e+00', '1.2e+00', '3.9e-01'] from ['2e+00', '8e-01', '5e-02'] to ['8e+00', '2e+00', '8e-01']
+  down, Higgs 328: light quarks 3, median ['2.0e+00', '5.9e-01', '5.8e-02'] from ['1e+00', '3e-01', '2e-02'] to ['3e+00', '1e+00', '2e-01']
+  down, Higgs 381: light quarks 3, median ['1.9e+00', '4.1e-01', '2.4e-02'] from ['7e-01', '2e-01', '4e-03'] to ['3e+00', '9e-01', '8e-02']
+  down, Higgs 429: light quarks 3, median ['8.0e-01', '2.2e-01', '1.5e-02'] from ['4e-01', '1e-01', '4e-03'] to ['1e+00', '4e-01', '6e-02']
+  down, Higgs 436: light quarks 3, median ['1.1e+00', '4.7e-01', '3.9e-02'] from ['6e-01', '2e-01', '6e-03'] to ['2e+00', '8e-01', '1e-01']
+#### values: size_small
+== stairs
+  up, Higgs 14: light quarks 3, median ['9.4e-01', '1.4e-02', '8.2e-06'] from ['7e-01', '1e-02', '6e-06'] to ['1e+00', '2e-02', '1e-05']
+  down, Higgs 36: light quarks 3, median ['5.2e-07', '2.1e-07', '2.5e-20'] from ['4e-07', '1e-08', '5e-21'] to ['6e-07', '4e-07', '1e-19']
+  down, Higgs 37: light quarks 3, median ['5.6e-03', '2.7e-05', '7.5e-08'] from ['6e-04', '2e-05', '5e-08'] to ['9e-03', '3e-05', '1e-07']
+  down, Higgs 38: light quarks 3, median ['1.4e-02', '3.2e-05', '6.9e-06'] from ['1e-02', '9e-06', '3e-06'] to ['2e-02', '6e-05', '1e-05']
+  down, Higgs 248: light quarks 3, median ['8.5e-07', '5.6e-08', '6.1e-13'] from ['3e-07', '5e-09', '1e-13'] to ['1e-06', '4e-07', '3e-12']
+  down, Higgs 249: light quarks 3, median ['7.1e-08', '1.8e-08', '4.5e-11'] from ['5e-08', '1e-08', '3e-11'] to ['9e-08', '2e-08', '7e-11']
+  down, Higgs 250: light quarks 3, median ['1.9e-03', '8.5e-07', '3.6e-08'] from ['1e-03', '9e-08', '2e-08'] to ['2e-03', '2e-06', '6e-08']
+  down, Higgs 273: light quarks 3, median ['4.7e-02', '1.1e-08', '7.5e-11'] from ['3e-02', '8e-09', '5e-11'] to ['6e-02', '2e-08', '1e-10']
+  down, Higgs 328: light quarks 3, median ['2.3e-07', '3.4e-13', '3.6e-17'] from ['3e-08', '4e-14', '4e-18'] to ['1e-06', '3e-12', '5e-16']
+  down, Higgs 381: light quarks 3, median ['1.0e-04', '3.3e-10', '3.0e-15'] from ['9e-06', '3e-11', '2e-16'] to ['3e-04', '5e-09', '5e-14']
+  down, Higgs 429: light quarks 3, median ['1.5e-02', '1.4e-07', '2.8e-13'] from ['1e-02', '3e-08', '2e-14'] to ['2e-02', '8e-07', '4e-12']
+  down, Higgs 436: light quarks 3, median ['4.6e-03', '1.2e-03', '2.4e-09'] from ['3e-03', '3e-04', '2e-10'] to ['5e-03', '4e-03', '6e-09']
+### stored point, small values (SIZE=size_small)
+== forces
+1/alpha 25: values / M_P from 0.062 to 0.195 string scale 5.3e+17 GeV
+   Q odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['2e+17'] of 1
+   Q even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed [] of 1
+   u odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['3e+17'] of 2
+   d odd broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['5e+17', '3e+17', '3e+17', '2e+17', '2e+17', '2e+17', '1e+17', '2e+09'] of 8
+   d even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['4e+17', '3e+17', '3e+17', '2e+17', '2e+17', '3e+15', '2e+12'] of 7
+   L odd broken gauge pairs inside 2 ; masses (GeV), those above the string scale not listed ['2e+17', '2e+17', '2e+17', '9e+16', '9e+16', '3e+14', '1e+13'] of 7
+   L even broken gauge pairs inside 0 ; masses (GeV), those above the string scale not listed ['5e+17', '4e+17', '3e+17', '2e+17', '2e+17', '2e+17', '2e+17', '7e+16', '7e+14', '8e+12'] of 10
+   e odd broken gauge pairs inside 1 ; masses (GeV), those above the string scale not listed ['2e+17', '2e+17', '2e+17', '2e+17', '1e+16', '5e+09'] of 6
+   e even broken gauge pairs inside 1 ; masses (GeV), those above the string scale not listed ['3e+17', '2e+17', '2e+17', '2e+17', '2e+17', '1e+17'] of 6
+  m_S 3e+03 miss 7.3 at 1/alpha 7.0 ; combination r_Y - 2/3 r_3 - r_2 = -10.4
+  m_S 1e+06 miss 7.2 at 1/alpha 7.0 ; combination r_Y - 2/3 r_3 - r_2 = -10.4
+  m_S 1e+08 miss 7.1 at 1/alpha 7.0 ; combination r_Y - 2/3 r_3 - r_2 = -10.4
+  m_S 1e+10 miss 7.1 at 1/alpha 7.0 ; combination r_Y - 2/3 r_3 - r_2 = -10.4
+== sizes
+{80: 0.062, 84: 0.151, 137: 0.195, 140: 0.062, 145: 0.062, 155: 0.175, 156: 0.062, 179: 0.195, 186: 0.124, 189: 0.062, 198: 0.062, 203: 0.087, 205: 0.138, 207: 0.175, 293: 0.062, 298: 0.062, 351: 0.062, 357: 0.138, 364: 0.138, 368: 0.138, 383: 0.062, 387: 0.062, 397: 0.062, 448: 0.062}
+  up: Q 51 [(60, 33, '1.2e-11'), (61, 0, '1.0e+00'), (62, 18, '4.7e-08'), (163, 45, '8.8e-15'), (281, 33, '4.3e-11')]
+  up: Q 52 [(60, 24, '8.5e-09'), (61, 12, '2.6e-05'), (62, 12, '5.9e-07'), (163, 21, '3.3e-09'), (281, 15, '3.7e-05')]
+  up: Q 53 [(60, 12, '2.9e-04'), (61, 18, '3.4e-07'), (62, 3, '1.4e-02'), (163, 27, '4.3e-11'), (281, 15, '1.9e-05')]
+  up: Q 278 [(60, 21, '2.1e-06'), (61, 12, '2.7e-06'), (62, 15, '5.9e-06'), (163, 39, '1.8e-14'), (281, 12, '8.4e-06')]
+  Higgs of the top with 33 values 13 mass 4e+13 GeV
+  Higgs of the top with 34 values 13 mass 9e+10 GeV
+  Higgs of the top with 35 values 10 mass 1e+14 GeV
+  Higgs of the top with 245 values 8 mass 6e+13 GeV
+  Higgs of the top with 246 values 20 mass 8e+09 GeV
+  Higgs of the top with 247 values 17 mass 2e+09 GeV
+  Higgs of the top with 272 values 16 mass 4e+12 GeV
+  Higgs of the top with 333 values 31 mass 5e+04 GeV
+  Higgs of the top with 386 values 31 mass 3e+06 GeV
+  Higgs of the top with 437 values 22 mass 7e+08 GeV
+  Higgs of the top with 444 values 16 mass 6e+11 GeV
+### stairs with other floors
+== floor 0.03
+  values / M_P from 0.026 to 0.150
+  up, Higgs 14: light quarks 3, median ['1.0e+00', '1.0e-03', '4.7e-08'] from ['7e-01', '7e-04', '3e-08'] to ['1e+00', '1e-03', '6e-08']
+  down, Higgs 38: light quarks 3, median ['1.0e-03', '5.3e-08', '6.1e-10'] from ['7e-04', '3e-08', '8e-11'] to ['1e-03', '6e-08', '9e-10']
+  down, Higgs 381: light quarks 3, median ['5.4e-09', '3.6e-21', '2.1e-22'] from ['5e-10', '9e-22', '4e-23'] to ['2e-08', '2e-20', '4e-22']
+== floor 0.06
+  values / M_P from 0.040 to 0.165
+  up, Higgs 14: light quarks 3, median ['1.0e+00', '3.8e-03', '5.8e-07'] from ['7e-01', '3e-03', '4e-07'] to ['1e+00', '5e-03', '8e-07']
+  down, Higgs 38: light quarks 3, median ['3.8e-03', '6.6e-07', '1.6e-07'] from ['3e-03', '4e-07', '2e-08'] to ['5e-03', '8e-07', '2e-07']
+  down, Higgs 381: light quarks 3, median ['7.9e-07', '7.8e-16', '1.0e-20'] from ['7e-08', '9e-17', '5e-22'] to ['3e-06', '7e-15', '5e-20']
+== floor 0.13
+no solution: with 24 fields the smallest value^2 cannot exceed about 0.12 of the largest
+== floor 0.16
+no solution: with 24 fields the smallest value^2 cannot exceed about 0.12 of the largest
+== hidden
+hidden root systems by number of roots [2, 12, 12]
+-- 2 roots, rank 1: index of its matter 21.0; least index at any order, our forces and this one whole: 9.0
+     without partner, one weight [('L', 4), ('d', 3), ('e', 1)]
+     without partner, the opposite weight [('L', 4), ('d', 3), ('e', 1)]
+     net content of the fields blind to it {'Q': 3, 'u': 3, 'd': -3, 'L': -5, 'e': 1}
+-- 12 roots, rank 3: index of its matter 18.0; least index at any order, our forces and this one whole: 4.0
+     without partner, one weight [('neutral', 2), ('e*', 2)]
+     without partner, the opposite weight [('L*', 2)]
+     net content of the fields blind to it {'Q': 3, 'u': 3, 'd': 3, 'L': 11, 'e': 11}
+     proton parity, all 34 even fields blind to it on, no F asked: light index with up to 1, 2, 3, 4 values [8.0, 8.0, 8.0, 4.0]
+-- 12 roots, rank 3: index of its matter 18.0; least index at any order, our forces and this one whole: 6.0
+     without partner, one weight [('neutral', 3), ('e', 1), ('L', 1)]
+     without partner, the opposite weight [('d*', 1), ('d', 1)]
+     net content of the fields blind to it {'Q': 3, 'u': 3, 'd': 3, 'L': -1, 'e': -1}
+     proton parity, all 44 even fields blind to it on, no F asked: light index with up to 1, 2, 3, 4 values [8.0, 8.0, 8.0, 7.0]
+### the other class of parities (52 even fields), working script
+parity 1648460: light index with up to 1..4 values: first SU(4) 8, 8, 8, 4; second SU(4) 7, 6, 6, 6

@@ -807,3 +807,13 @@
 ~familiafinita|leyunica|es una de las dos frases nuevas
 ~segundasalida|leycorta|se propuso en ese texto
 ~segundasalida|cincocuerdas|la recortada sale de la primera
+~trascolor|dostresuno|otra vez no: misma cuenta, distinta operación
+~trascolor|leytresmasuno|atarlos deja diez colores
+~trasplanos|trascolor|los planos pueden ser familias
+~trastriplete|trasmano|las copias son una fuerza escondida
+~trasescalon|m30|el número se calculó aquí
+~trasescalon|m56|el campo 25, apagado
+~trasplanos|leyunapesada|allí era azar; aquí tiene causa
+~tras|leyunica|la ley queda congelada
+~trasorden|leyunica|ejemplo para su lista
+~trasmano|m55|allí las familias salen de una copia del color

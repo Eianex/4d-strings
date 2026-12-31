@@ -10736,3 +10736,160 @@ def test_r14480_r14667_integration_90():
     for u in (Fr(3), Fr(5, 2)):
         assert h + 1 / (u - 1) == (u + 1) / (2 * (u - 1)) == -(h + 1 / (1 / u - 1))
     assert "mixed U = 3 psi + 5 (foreign fermion) gives 3 |p>: True" in text("core_timelike2")
+
+
+def test_r14620_r14869_integration_91():
+    """Integration 91: the counts of its reports by hand."""
+    import itertools
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    h = Fr(1, 2)
+
+    # core-law: steps, what a fermion spends on the side of 12, what the hand leaves
+    assert 24 // 1 + 2 == 26 and 12 / (1 + h) + 2 == 10 and 24 / Fr(1 + 2) == 8
+    assert all(Fr(d - 2, 16) + (12 - Fr(3, 2) * (d - 2)) / 24 == h for d in (4, 6, 8, 10))
+    hand = [d for d in range(2, 27) if d % 4 == 0]
+    assert hand == [4, 8, 12, 16, 20, 24] and [d for d in hand if d <= 10] == [4, 8]
+    assert [n for n in (1, 2, 3) if Fr(24, 2 * n) == 10 - 2 * n] == [2, 3]
+    assert "all premises and facts: D = [4]" in text("core_law")
+    assert "without 'closed': D = 4, 8\n" in text("core_law")
+
+    # core-price: string B, 96 / 4 / 2; cost with a whole charge; constant and level of the current
+    assert Fr(96, 4) / 2 == 12 and Fr(1, 8) + Fr(1, 24) == Fr(1, 6)
+    assert Fr(1, 4) * 8 == 2 and h * 4 == 2  # starts lifted by loops^2 x size^2 / 4: size^2 = 8, 2
+    casimir = {16: Fr(45, 4), 120: Fr(21), 210: Fr(24)}
+    assert (casimir[120] - 2 * casimir[16]) / 2 == -Fr(3, 4)
+    assert casimir[16] / 18 + Fr(3, 8) == 1 and min(casimir[120], casimir[210]) / 18 > 1
+    assert (Fr(3, 2) / Fr(3, 4)) ** 2 * Fr(3, 4) == 3 and Fr(3, 4) / 2 == Fr(3, 8)
+    even = [s for s in itertools.product((h, -h), repeat=5) if math.prod(s) > 0]
+    assert len(even) == 16 and 40 + 2 * len(even) == 72 and Fr(5, 4) + Fr(3, 4) == 2
+
+    # core-attack: SU(16) on 3 + 2z + rest; D8-branes; clocks; carriers
+    for z in range(1, 7):
+        assert 2 * z + (13 - 2 * z) - 1 == 12
+    piles = {"a": (3, (1, 0)), "b": (2, (0, 1)), "c": (1, (-1, -1)), "d": (1, (-2, -1))}
+    assert [sum(n * w[i] for n, w in piles.values()) for i in (0, 1)] == [0, 0]
+    angle, crossings = {}, {}
+    for x, y in itertools.combinations(piles, 2):
+        (p, q), (r, s) = piles[x][1], piles[y][1]
+        crossings[x + y] = abs(p * s - q * r)
+        t = abs(math.atan2(q, p) - math.atan2(s, r)) / math.pi % 1
+        angle[x + y] = t
+        assert crossings[x + y] and max(-t / 2, -(1 - t) / 2) < 0
+    assert crossings == {"ab": 1, "ac": 1, "ad": 1, "bc": 1, "bd": 2, "cd": 1}
+    assert "ab: copies 1, Y 1/6, angle 0.500, energy -0.250" in text("core_closed")
+    assert abs(2 / 1.38e10 / 1.4e-10 - 1) < 0.05
+    assert {d: 3 * (10 - d) for d in (9, 8, 4)} == {9: 3, 8: 6, 4: 18}
+
+    # core-closed: B field on a square torus and the best case
+    side = 0.931
+    lowest = min(
+        ((p + w / 2) / side) ** 2 + (side * w) ** 2
+        for p, w in itertools.product(range(-5, 6), repeat=2)
+        if p % 2
+    )
+    assert abs(lowest / 4 - 1 / (2 * math.sqrt(3))) < 2e-3
+    assert abs(1 / (2 * math.sqrt(3)) - 0.5 + 0.211) < 5e-4
+
+    # core-review13: spin 2, so(N) control, weights 1/2 + 1/2 and 1 + 1
+    assert [(d - 2) * (d - 1) // 2 - 1 for d in (3, 4)] == [0, 2]
+    assert [2 - 2 * (n - 2) for n in range(2, 9)] == [-2 * (n - 3) for n in range(2, 9)]
+
+    # core-review12: 21 strings with a rule, 15 lose it, 6 stay, 3 with every pair massive
+    assert 21 - 15 == 6 and "'heavy': [23, 45, 49]} strings {'safe': 6, 'heavy': 3}" in text(
+        "core_review12"
+    )
+    assert (-1) ** 5 == (-1) ** 3 == -1 and "stored, differences 0" in text("core_review12")
+
+    # core-best: the identity holds and every control fails, in the three strings
+    best = text("core_best")
+    assert best.count("Hu + Hd - W : True") == 3
+    assert all(f"control, one field left out: 0 of {n} hold" in best for n in (46, 50, 48))
+
+    # core-lightroad: what matters far away, waves, size of the closed directions, strength
+    def dims(d):  # mass dimension of a force on a quark, of scalar^3 and of scalar^4
+        s = Fr(d - 2, 2)
+        return 2 - Fr(d, 2), d - 3 * s, d - 4 * s
+
+    assert [d for d in range(3, 13) if dims(d)[0] >= 0] == [3, 4]
+    assert [d for d in range(3, 13) if dims(d)[1] >= 0] == [3, 4, 5, 6]
+    assert [d for d in range(2, 13) if d - 2 >= 2] == [d for d in range(2, 13) if d >= 4]
+    assert [round(50 ** (1 / n), 1) for n in (1, 2, 3, 4, 6)] == [50, 7.1, 3.7, 2.7, 1.9]
+    assert [round(math.log10(1 / 50) - 18 * (d - 4)) for d in (5, 8)] == [-20, -74]
+    assert abs(0.84 * 938 / 197.3 - 4) < 0.02 and "Checks: 10 of 10" in text("core_lightroad")
+
+
+def test_r14792_r14986_integration_92():
+    """Integration 92: the counts of its reports by hand."""
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-review14: spinors of SO(n) are their own conjugates for n = 0, 4, 8, ...
+    def fast(d):  # turn along the flight, SO(d - 2)
+        return None if d % 2 else ("same" if (d - 2) % 4 == 0 else "opposite")
+
+    def rest(d):  # own mass, at rest, SO(d - 1): the other sign of energy flips once more
+        return None if d % 2 == 0 else ("opposite" if (d - 1) % 4 == 0 else "same")
+
+    dims = range(2, 13)
+    assert [d for d in dims if fast(d) == "opposite"] == [4, 8, 12]
+    assert [d for d in dims if rest(d) == "opposite"] == [5, 9]
+    review = text("core_review14")
+    for d in dims:
+        assert not fast(d) or f"D={d:2d}  " in review
+    assert "D=5: doublet quark +1, antiquark -1; singlet quark -1, antiquark +1" in review
+    assert "hands of weak doublets: {'3': {-1}, '3bar': {1}}" in review
+    assert 3 * 4 + 3 * 2 == 18 and 3 * 6 + 3 + 3 * 2 * 4 == 45  # coloured halves of 56 and 133
+    assert Fr(2) + Fr(3, 2) == Fr(7, 2) > 3 and 4**4 * 3 == 768
+
+    # core-law, third edition: what comes back without each word
+    law = text("core_law")
+    assert "all premises and facts: D = [4]" in law
+    assert "without 'hand seen along the flight of a fast quark': D = 4, 5, 9" in law
+    assert "without 'antiparticle: local, positive energy': D = 2, 4, 6, 8, 10" in law
+
+    # core-nobind and core-weight: missing weight of three quarks, g^2 = 4 pi
+    def eps(big_d, g2):
+        d = big_d - 1
+        c = 2 * (math.gamma((d + 1) / 4) / math.gamma((d - 1) / 4)) ** 2
+        return Fr(4, 3) * g2 * math.gamma(d / 2 - 1) / (4 * math.pi ** (d / 2)) / (2 * c)
+
+    assert [round(eps(d, 4 * math.pi), 3) for d in (5, 6, 8)] == [0.194, 0.068, 0.020]
+    assert [round(1 / eps(d, 1)) for d in (5, 6, 7, 8)] == [65, 186, 383, 632]
+    assert 0.018 < eps(5, 4 * math.pi) ** 2 / 2 < 0.02  # the 2 per cent
+    assert [round(math.sqrt((d - 5) / (d - 7)) ** 2, 3) for d in (8, 9, 10)] == [3, 2, 1.667]
+    # a force that never fades: x -> x / sqrt(sigma) gives weight 2 sqrt(d sigma), any D
+    assert [round(2 * math.sqrt((d - 1) * 1e-6), 4) for d in (5, 8)] == [0.004, 0.0053]
+    assert round(6 / 4.5, 2) == 1.33 and round(6 / 4.2, 2) == 1.43  # beta = 4.35(15)
+    assert 6 / 4.2 < 4 * math.pi < 1 / eps(5, 1)  # weak for eps, confining on the lattice
+    up, down, proton = 2.16, 4.70, 938.27
+    assert round(2 * up + down, 2) == 9.02 and round(proton / (2 * up + down)) == 104
+    assert "46 of 46 checks" in text("core_nobind") and "21 of 21 checks" in text("core_weight")
+
+    # core-observer and core-joining: weight of the joining, relatives, light against graviton
+    def joining(left, right):
+        return 6 - 3 * (left + right)
+
+    assert [joining(*x) for x in ((1, 1), (1, Fr(1, 2)), (Fr(1, 2),) * 2)] == [0, Fr(3, 2), 3]
+    cost = {k: Fr(2, k + 2) for k in range(2, 9)}
+    assert [k for k, a in cost.items() if 3 - 3 * a == 1 + a] == [2]
+    assert [k for k, a in cost.items() if (2 - 4 * a).denominator == 1] == [2, 6]
+    assert [k for k, a in cost.items() if 24 * a - 3 - Fr(3 * k, k + 2) >= 0] == [2, 3, 4, 5, 6, 7]
+    assert 24 * cost[6] - 3 - Fr(18, 8) == Fr(3, 4) < 1
+    whole = [a for a in (Fr(1, 2), Fr(1, 3), Fr(1, 4)) if (4 * a).denominator == 1]
+    assert whole == [Fr(1, 2), Fr(1, 4)]  # the graviton, own spin 2
+    assert [a for a in whole if (2 * a).denominator == 1] == [Fr(1, 2)]  # light, own spin 1
+    # first massive level (d - 16 a) u^2 + 8 a (1 - 2 a) u + 8 a^2 is round only for a = 1/2, d = 8
+    a = Fr(1, 2)
+    assert 8 - 16 * a == 0 == 8 * a * (1 - 2 * a) and "{a: 1/2, d: 8}" in text("core_joining")

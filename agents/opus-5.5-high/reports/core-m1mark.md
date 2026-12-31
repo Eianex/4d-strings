@@ -5,6 +5,8 @@
 
 # core-m1mark: ¿lleva M1 la marca del tercer paso?
 
+> **Nota del 31 de diciembre de 2026, integración 91.** Las 82 lecturas de `core_filter70.py`, repetidas con los dos arreglos: 0 diferencias (R14620). «Guardan el protón 6, no 21» estaba mal dicho: la regla la tienen 21.
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14360 a R14368. `core_m1mark.py` repetido, misma salida; las lecturas de `core_filter70.py`, no.
 
 ## Una página para el propietario

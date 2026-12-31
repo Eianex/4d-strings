@@ -764,3 +764,13 @@
 ~familiasplanos|tresplanos|la misma imagen, con el tercio
 ~primostodas|leycadena|no explica su 2 × 3
 ~marcam1|cargatres|la carga que se buscaba
+~ley26|gravedadpasos|la prueba de los dos lados
+~ley10|gravedadpasos|la prueba de los dos lados
+~ley4|cadenaentera|la cadena que la sostiene
+~ley4|leyfrase|la misma frase, corregida
+~ley16|costemateria|de ahí venía el 1/6
+~contraejemplob|pasotresuniversal|es el contraejemplo B
+~caminocorto|leyproton|usa el mismo hecho
+~m1higgsregla|ecuaciones|cierra lo que quedaba sin mirar
+~manorapida|cadenaentera|corrige su primera fila
+~relevopremisa|gravedadpasos|sería otra prueba de los dos lados

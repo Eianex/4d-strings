@@ -1,0 +1,23 @@
+PART 1. string B, second reading
+  point group 16 ; clashes of shift or spinor sign in all 256 products: 0
+  norm of the 8 inner spinors 4.0 ; of the 4 of one hand 1.0
+  kept 2-forms 0 ; kept 1-forms 0
+  elements without shift 4 ; the others 12 , with a half step in a still direction 12
+  tau (0.13+0.93j): Z = 2032.89+483.871j; error under S 2e-15, under T 3e-15; pairs that close as motions but not on spinors: 0
+  tau (-0.31+1.12j): Z = 469.077+1202.99j; error under S 6e-15, under T 4e-15; pairs that close as motions but not on spinors: 0
+  net 16 of SO(10), up to the unit i^3 of three zero modes: (12-0j)
+  sectors (turned directions, -, left start, right start): least loops^2 -> size^2/alpha' that lifts the start
+    0 -1 0 | loops^2 0 | no need
+    0 -1/2 -1/2 | loops^2 1 | size^2 >= 2 from the sum of both sides
+    2 -3/4 -1/4 | loops^2 1/4 | size^2 >= 8 from the sum of both sides
+    4 -1/2 0 | loops^2 0 | no need
+PART 2. the flow on M50 (common charge whole on bosons)
+  periods: (1, -1) 1e-15  (1, 1) 1e-15  (1, 0) must fail: 0.7
+  flow (dq, ds) = (3, -1): 3e-11
+  flow (dq, ds) = (3, +1): 3e-11
+  M50, bosons - fermions: all 1902079250.5980; kept half 1508232935.0580; made half -1508232935.0579; kept + made 3e-04
+PART 3. what a loop does to the half-spin operator exp(i pi (r.v)) of each string
+   third of a turn, no sign | phases in turns: 0 1/3 2/3 | best: 0
+   M50: third and sign | phases in turns: 1/6 1/2 5/6 | best: 1/2
+   R9591: half turn of three planes | phases in turns: 1/4 3/4 | best: 1/4
+   B: the four operators of one hand mix; commuting lifts? False

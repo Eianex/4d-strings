@@ -10281,6 +10281,8 @@ Informe `core-torsion.md`; programa repetido, misma salida. *Descansa en la conj
 
 ## 592. M1 lleva la marca del tres solo en parte; core_filter70 corregido (R14360 a R14368)
 
+> **31 de diciembre de 2026, integración 91.** La frase «pasan por alguna protección 6 cuerdas, no 21» se corrige en la sección 602.
+
 Informe `core-m1mark.md`. *Un autor, lista guardada de 272 campos y 959 acoplos. Repetido `core_m1mark.py`, misma salida; las 82 lecturas de `core_filter70.py`, no: leídos los recuentos guardados.*
 
 - La hipótesis de R14165 se cumple en M1. En el plano 3 llevan resto 0 once de los 31 Q, u, d, L y e con mano. Con cinco cuentas de tres, ninguna de las 264 componentes con mano queda en cero; con una sola siempre se escapa alguna, con dos no.
@@ -10303,6 +10305,8 @@ Informe `core-whole.md`. *Un autor, a mano, sin programa. Leído por Astra (suyo
 - *Conjetura, R14508:* con D ≥ 6 el gravitón parece no hacer falta para el 4.
 
 ## 594. El paso 1 con cuatro premisas, forzado con hipótesis (R14520 a R14529, R14600 a R14608, R14720 a R14732)
+
+> **31 de diciembre de 2026, integración 91.** Leído por un segundo lector de la misma línea; D ≥ 4 y no D ≥ 3; lista en vigor, en la sección 599.
 
 Informes `core-local.md`, `core-timelike.md` y `core-timelike2.md`, que sustituye a las secciones 1, 2 y 5 del segundo; programas repetidos, misma salida. *Un autor, a mano; espera un segundo lector.*
 
@@ -10350,6 +10354,8 @@ Informe `core-tetra.md`; programa repetido, misma salida. *Un autor, nivel árbo
 
 ## 597. De los quarks a D = 4, cerrada con hipótesis (R14580 a R14588, R14660 a R14667, R14700 a R14711)
 
+> **31 de diciembre de 2026, integración 91.** P4 se deduce en la clase covariante; texto de referencia de toda la ley, en la sección 599.
+
 **Texto de referencia: `core-joints3.md`.** Sustituye en la lectura a `core-whole`, `core-joints` y `core-joints2`. *A mano, un autor. Astra (suyo) dio varias reparaciones y ha leído el texto: ningún contraejemplo con sus condiciones. No ha revisado P1, P3 ni las referencias; el repaso final no lo ha leído nadie.*
 
 - **Impuesto.** P1: cerrada y débil. P2: gravedad, fuerzas y quarks son vibraciones y se tocan en puntos. P3: cada lado gira y se empuja punto a punto. **P4: cada lado hace su cuenta por separado, con un factor común a portadores y gravitones.** La localidad sola no da P4 (R14700); sale en la clase fantasmas × (X, ψ) × interior.
@@ -10364,6 +10370,8 @@ Informe `core-tetra.md`; programa repetido, misma salida. *Un autor, nivel árbo
 
 ## 598. El 1/6 de la materia no es universal (R14680 a R14687)
 
+> **31 de diciembre de 2026, integración 91.** R14684 está sustituida por R14741 y la cuerda B, comprobada: sección 600.
+
 Informe `core-noplanes.md`; programa repetido, misma salida. *Un autor, a mano y con código; orden más bajo.*
 
 - Todo fermión sin masa paga 3/24 + 9/24 = 1/2. La mano neta es el índice del interior con una supercarga de superficie: pide un signo, no una carga (R14680).
@@ -10374,9 +10382,110 @@ Informe `core-noplanes.md`; programa repetido, misma salida. *Un autor, a mano y
 - **Lo que queda del paso 3 (R14686):** materia = estados de energía cero del interior, contados con signo. No elige D = 4 ni el tercio.
 - Conocido (Banks, Dixon, Friedan y Martinec, 1988): k_Y/k₂ no cambia de forma continua mientras sobrevivan la hipercarga y la mano (R14687).
 
+## 599. La ley 26 → 10 → 4 en un texto (R14780 a R14791, R14820 a R14826)
+
+> **31 de diciembre de 2026, integración 92.** Hay tercera edición, sección 605: el desajuste de «linealmente» está resuelto (sobra), entran «orientada», «un solo tiempo», «sin paredes» y «energías positivas», y la mano es la de un quark rápido. La lista en vigor es R14792.
+
+**Texto de referencia: `core-law.md`, con la lista técnica de su sección 1.** Informes `core-law.md` y `core-review13.md`; programas repetidos, misma salida. *A mano, un autor. Astra (suyo) ha leído 2.2: a favor, sin contraejemplo; pidió tres hipótesis, ya puestas (R14789). El repaso final no lo ha leído nadie. `core-review13` es segundo lector de la misma línea.*
+
+- **Impuesto, cuatro frases.** 1, cuerda cerrada y débil, plano, misma fuerza en todo lugar y momento, interior aparte, normas positivas. 2, gravedad, fuerzas y quarks son vibraciones con representantes locales y correladores de un solo valor. 3, una superficie para todos, giro propio local en cada lado, también en 0i, que sobrevive al proyector. 4, reglas locales de peso 2 como mucho, una energía, cierre lineal, fantasmas habituales, Q hermítica con producto no degenerado.
+- **Las cuatro líneas (R14780, heurístico: descansa en veredictos).** Lados (24, 1) o (12, 1/2) y D ≤ 26; con espín 1/2, D ≤ 10; con la mano del quark (en el 8, también el color equilibrado y solo 3 y 3̄), D = 4; el 1/6 se elige.
+- **P4 (R14782).** En la clase covariante se deduce: la fase de los portadores interiores se fija canal a canal, la vuelta entera de ψ es una paridad exacta, y g₁g₁g₂ = 0 con un solo cambio de forma (R14790, R14791; el atajo es de Astra). *Fuera de esa clase, P4 sigue impuesta.* P3: el giro es la premisa 3; el empujón no se usa y sigue en conjetura (R14606, R14781).
+- **Quién usa qué (R14783).** Sin una premisa del paso 1 vuelven 4, 8, 12, 16… Sin «cerrada», «el camino no importa», un lazo o el color equilibrado vuelve solo el 8.
+- **La fórmula (R14787).** 24 y 1 + 2 = 2 × (1 + 1/2), deducciones con hipótesis; 1 + 3, tope en una clase (R11285, R14420), si no descripción.
+- **Un fermión sin masa** gasta (D − 2)/16 + contenido interior/24 = 1/2 en D = 4, 6, 8 y 10 (R14788).
+- **Segunda lectura del paso 1 (R14820).** 1.3, 1.4, 1.5 A, B, D y 1.6 aguantan. **CORRECCIÓN a la sección 594:** D ≥ 4 y no D ≥ 3, porque en D = 3 el giro 2 no tiene polarización (R14824). No se usa el camino del gravitón vacío en D = 4; lo sostiene la premisa 3 (R14825). Con dos tiempos, lo que excluye n = 2 es la falta de índices (R14826).
+- **DESAJUSTE, sin alisar: «linealmente».** R14821 y R14822: con cualquier cierre polinómico no hay reglas de peso 1/2 ni 1, así que el paso 1 y sus topes no lo necesitan. *Astra (suyo) ha leído esa cuenta y la da por buena para el paso 1, con Q polinómica y sin inversos, base independiente de reglas, parte sin b igual a c por regla salvo derivadas, y fantasmas sin reducibilidad.* `core-law` lo usa además en D = 8, en P4 y en parte del proyector (R14784). Se queda en la lista hasta comparar.
+
+## 600. Qué es el 1/6 (R14740 a R14754)
+
+Informe `core-price.md`; los dos programas repetidos, misma salida. *Un autor, a mano; paso A y varias correcciones, de Astra. Línea cerrada.*
+
+- **La cuerda B se mantiene (R14740).** 256 productos cierran sobre espinores, invariante a un lazo (10⁻¹⁴), índice 12, sin corriente derecha. **CORRECCIÓN a la sección 598:** basta radio² ≥ 8α′, no 16; con radio₄² < 2α′ tiene taquión.
+- **Carga entera ⇒ 1/6 (R14741, R14749).** *Sustituye a R14684.* Traza refinada con periodos (1, ∓1), flujo (3, ∓1): los |q| = 3/2 no tienen mano neta. Hipótesis: un vacío, traza completa covariante, J y s conservadas.
+- **P (R14742, R14743).** Carga entera ⇔ el operador de medio espín vuelve igual o con un signo ⇔ supersimetría, o su cociente por un signo. Hipótesis: H1, interior completo con fermiones; H2, el signo respeta todos los productos. J no se supone: sale con nivel 3 (R14751, R14753). Con 10 fermiones exteriores, media E₆ (R14750, R14754).
+- **Conjetura (R14752):** que baste el signo sobre la lista de estados. Más lazos, sin calcular.
+- «Sin taquión a todo tamaño» y «un precio para todos» no equivalen a P (R14745, R14746). Sin consecuencia medible encontrada (R14747). **Nada observado pide el 1/6 (R14748).**
+
+## 601. Diez clases de cuerdas, y la palabra «cerrada» (R14760 a R14770, R14840 a R14847)
+
+Informes `core-attack.md` y `core-closed.md`; programas repetidos, misma salida. *Un autor cada uno, sin revisión de fuera.*
+
+- **Redacción:** «misma fuerza en todo lugar y momento» (dilatón lineal en el tiempo: sin tope de 26 ni 10, R14761; en el tiempo se mide, 1,4 · 10⁻¹⁰ al año contra unas 2 · 10⁻¹⁸, R14762), «reglas locales» (peso 4/3 en D = 3, R14763) y cuentas que cierran con lazos.
+- **La cuenta de D = 8 acierta (R14766).** La garganta con SU(16) cumple b k₂ = 12 N k₃ con b = 12. La rama b > 0 existe; solo la quita que haya tantos quarks como antiquarks zurdos.
+- **Cuerdas abiertas (R14767, R14841).** Cuatro montones de D8 dan una familia y una pareja L en D = 8, con todas las sumas pagadas. *Es un caso de R13022:* taquión en los seis cruces. **CORRECCIÓN a `core-attack`:** «cerrada» no es imprescindible en D = 8; en un plano, liso o en punta (R13020), basta «un mundo que dure».
+- **Ampliado (R14840, R14843 a R14845).** También en todo interior con N = 2 de superficie a los dos lados que las hojas respeten: es un toro dividido por giros. Giros iguales, taquión en la punta; distintos, cada hoja se cruza con su copia.
+- **CORRECCIÓN a R13024 y R13026:** faltaba el campo B; el mejor caso es −0,211 y no −1/4 (R14842). Con el espejo 0′ en Z₃ queda el taquión de −1/3, no el de −1/6.
+- **Abierto (R14846):** interiores con una supercorriente por lado. La palabra «cerrada» sigue. *No se trabaja más en hojas.*
+
+## 602. La frase del protón y tres segundas lecturas (R14620 a R14627)
+
+Informe `core-review12.md`. *Misma línea que los autores. `signs` repetido al integrar; las lecturas, no: salida guardada.*
+
+- **CORRECCIÓN a la sección 592 (R14620).** 21 de 70 cuerdas tienen una regla que frena la desintegración del protón. En 15 deja partículas de más sin masa. Quedan 6 (23, 45, 49, 60, 62 y 78). En 3 (23, 45 y 49) toda pareja puede pesar, mirados todos los casos (R14621). En ninguna se ha hallado un equilibrio: búsqueda, no prueba. La 45 solo quita la desintegración rápida.
+- La paridad bariónica o leptónica no se salva con un reloj de orden mayor (R14622).
+- **R14441 aguanta con la izquierda girada (R14623),** con los mismos signos en todas las operaciones; para giros que conmutan siempre los hay (R14624).
+- **PRECISIÓN a la sección 594 (R14625 a R14627).** En D = 4, con solo vibraciones físicas, el argumento del gravitón está vacío. Lo sostiene poder girar un trozo de cuerda; el empujón es otra hipótesis.
+
+## 603. Un segundo camino al 4, más corto (R14860 a R14869)
+
+> **31 de diciembre de 2026, integración 92.** Cerrado como estimación, sección 606. «En los impares no hay mano» vale para un quark rápido (R14963); contar dos ondas de luz no da D ≥ 4 (R14964).
+
+Informe `core-lightroad.md`; programa repetido, misma salida. *Un autor, sin revisar. En ataque (`core-nobind`): ni cerrado ni frase principal.*
+
+- La mano deja D = 4, 8, 12… (exacto). Un protón mucho mayor que la cuerda, ligero sin deberlo a sus quarks, con el color débil en la cuerda, deja D ≤ 4 (**estimación**: 10⁻⁷⁴ de fuerza a un fermi en D = 8). Juntos, 4 (R14865).
+- No pide «cerrada», giro local, cierre, lazos ni color equilibrado. Pide espacio plano (AdS₅ escapa, R14868) y fuerzas débiles en la cuerda (R14867).
+- «Seis quarks» ya no hace falta en R13526 y R13549, y hay que decir también el tamaño del protón.
+- *No une el 4 con 26 y 10 y no sustituye a la sección 599 (R14869).*
+
+## 604. M1 sigue primera; ninguna simetría protege su Higgs (R14800 a R14805)
+
+Informe `core-best.md`. *Un autor. Identidad repetida al integrar en M1, M61 y M62; los recuentos de orden 4, no.*
+
+- **R14800, exacto con enteros:** determinante de los d − determinante de los leptones + 3 × octeto = H_u + H_d − W. Con esas masas permitidas, la del Higgs también, para simetrías de todo orden y clase. En M61 y M62, con 4 octetos − tripletes (R14801). Cierra los órdenes 4, 8 y 9 de R13507 y R13509. M56 no está cubierta.
+- *No descarta ninguna cuerda:* «permitida» no es «grande». Falta contar con cuántos valores aparece.
+- Fallos exactos de la cuerda, con la regla del protón encendida, solo en M59, M58, 60 y 62 (R14804). Orden sin cambio: M1, M56, M62, M61 (R14805).
+
+## 605. La ley, tercera edición: la mano de un quark rápido (R14792, R14793, R14960 a R14970)
+
+**Texto de referencia: `core-law.md`, tercera edición; sustituye a la lista de la sección 599.** Informes `core-law.md` y `core-review14.md` (segundo lector de la misma línea, con su deducción aparte); programas repetidos, misma salida. *A mano, con hipótesis. La edición entera no la ha leído nadie más; Astra (suyo) leyó partes de las anteriores y no ha visto la corrección de los impares.*
+
+- **CORRECCIÓN a la línea 3a (R14961, R14963).** «En D impar no hay mano» es falso para un quark quieto con masa propia: lleva SO(D − 1), y en D = 5 y 9 su antiquark tiene la mano contraria. Doblete con +m y singletes con −m dan la tabla entera en D = 5 sin romper la débil; lo realiza E₈ × E₈ en K3 × S¹ por debajo de los peldaños del círculo (R14962; espectro de K3 de memoria, un lazo sin calcular). *Arreglo:* mano = giro a lo largo del vuelo de un quark rápido, SO(D − 2). Entonces caen todos los impares. Se traslada la tabla de cuatro casillas, no solo la columna del quark (R8382, R8383).
+- **2, 6 y 10 fuera (R14960):** aguanta para cualquier espín y grupo.
+- **Premisas que faltaban:** cuerda orientada (R14969), un solo tiempo, localidad y energías positivas, sin paredes (R14965, entra como heurístico). La luz pide D ≥ 4 solo si sus dos ondas se convierten una en otra al girar alrededor del rayo (R14964).
+- **DESAJUSTE de la sección 599, resuelto: «linealmente» sobra (R14968, sustituye a R14784).** Quedan T y G, y el producto más ligero, TG, pesa 7/2, por encima de todo polo (3). El precio son las hipótesis de R14822. Astra (suyo) leyó esa cuenta para el paso 1; los otros dos usos, solo la misma línea.
+- **3′ (R14966, R14967).** Para descartes que son medias de simetrías que respetan cada lado, las traslaciones y los giros totales, sobreviven J, las parejas de G y también S. El paso «norma cero, luego W = 0» era falso: (ψ⁰ + ψ³)ψ². *Que S exista punto a punto sigue impuesto.*
+- **Quién usa qué (R14783).** Sin «orientada» vuelven 4, 8, 12…; sin antipartícula, 2, 6, 8 y 10; sin «rápido», 5 y 9. «Cerrada» se queda por R14846.
+- R14970: segunda lectura de R14753 y R14754, aguantan con H1 y H2.
+
+## 606. «Mano + protón → 4» es una estimación (R14920 a R14929, R14980 a R14986)
+
+Informes `core-nobind.md` y `core-weight.md`, que lo corrige; programas repetidos, misma salida (46 y 21 comprobaciones). *Misma línea. Camino cerrado como estimación.*
+
+- **En un modelo de potencial (R14920 a R14925):** con fuerza instantánea ≤ κ/r^(D−3) y U → 0 lejos, la energía más baja está entre √(1 − ε²) y 1 veces la suma de las masas. Con g² = 4π, ε = 0,194, 0,068 y 0,020 en D = 5, 6 y 8.
+- **CORRECCIÓN (R14982; el control es de Astra, suyo).** U → 0 *es* decir que no hay confinamiento. Con H = Σ|pᵢ| + σΣ|xᵢ − xⱼ|, un σ diminuto cumple el suelo y ata en toda D. Refuta la inferencia, no el resultado. R14921 pide además la cota de la pendiente a toda distancia; R14924, para cuerpos grandes, solo vale en ondas recortadas (R14984).
+- **Hipótesis que falta:** por encima de D = 4, un color débil en la cuerda ni confina lejos ni da peso propio a los quarks. Apoyos (R14983): recuento; red SU(3) en D = 5 con potencial de Coulomb (hep-lat/9709120); SU(2) en D = 6, 7 y 8, solo un salto de primer orden (arXiv:1503.06431). g² = 4π *no* es débil en la red (R14981).
+- **Hecho sin masas de quarks (R14985):** si se pudieran separar, el protón se desharía o soltaría quarks con un golpe pequeño.
+- **Uso (R14986):** segunda frase para personas, detrás de la ley. No da 26 ni 10.
+- *El «9 %» (R14928):* son los términos de masa; el movimiento de los quarks pone otro 33 %, y las tres masas suman 9,02 de 938,27 MeV, el 1 %.
+
+## 607. Un posible recambio de la premisa 3, sin usar (R14880 a R14888, R14940 a R14949)
+
+Informes `core-observer.md` y `core-joining.md`, que lo corrige; programas repetidos, misma salida. *Conjetura. La ley no cambia y D = 8 sigue pidiendo la premisa antigua (R14782).*
+
+- **El espectro no basta (R14881):** contenido 8, coste 1/3, giro propio SO(3) ⊂ SU(3), todos los niveles llenos en D = 4.
+- **Unión en un punto (R14940):** h_izq + h_der = 6 − 3(a_izq + a_der). Por lado es una hipótesis más.
+- **Con el gravitón solo no se elige (R14884, conjetura).** Objeciones de Astra (suyas): O6 no es equivalencia física; las razones de 3.3.3 y 3.3.4 no bastaban; con a = 1/4 en los dos lados, −4v₂ − 3v₁² = 1 es exacta y tira igual de toda partícula sin giro (R14943).
+- **Con la luz (R14945, entra como heurístico):** queda β^(−2as); con s = 1 hace falta 2a entero y cae 1/4. Impuesto nuevo: luz y gravitón llevan el giro propio en el mismo campo.
+- **Sin cerrar:** mezclas 2 + 0, 1 + 1 y 0 + 2 (R14942); a_izq + a_der = 1 con el giro repartido por igual (R14947); R14885, s′ = 0, sin segundo lector.
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-price` (R14740 a R14759), comprobar la cuerda B, reparar R14684 y buscar la propiedad física que equivale a la carga común entera (sección 598); `core-attack` (R14760 a R14779), romper las pruebas nuevas; en `core-timelike2` (sección 594) faltan por leer 1.3 y 1.5 B, y en `core-joints3` (sección 597), P1, P3 y el repaso final. Comprobación: `core-review12` (R14620 a R14639). **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Fundamentos, corta, sin prisa)** Medias vueltas que toquen el segundo E8: ¿hay un cinco girado que sobreviva? Si no, y tampoco con líneas de orden dos, se cierra la ronda (sección 596). *Cerrado:* buscar más prohibiciones (sección 595).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-loop12` (R15000 a R15019), si un lazo y los hechos observados dan 24 + 12; `core-lightspin` (R15020 a R15039), si puede haber un segundo campo de giro 1 que lleve la luz (sección 607, R14945). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, revisión de fuera)** El paso 3 de 1.3 en `core-law`, que S sobreviva a los descartes (R14967), y el paso «canal a canal» de 2.2. *Cerrado:* el camino corto (sección 606), salvo prueba de la hipótesis que falta; el 1/6 (sección 600).
+
+Anteriores (31 de diciembre, segunda entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-nobind` (R14920 a R14939), demostrar o romper que un color débil en la cuerda no hace cuerpos grandes de quarks en D = 8 (sección 603); `core-observer` (R14880 a R14899). M1: `core-lighthiggs` (R14900 a R14919), con cuántos valores aparece la primera masa del Higgs en los conjuntos guardados (sección 604). **(Fundamentos, corta)** Comparar «linealmente» en `core-law` 2.2 y 3′ con R14822, y quitarlo de la lista o dejarlo con su razón (sección 599). **(Fundamentos, revisión de fuera)** La deducción de 3′ y el paso «canal a canal» de `core-law`. *Cerrado:* el 1/6 (sección 600) y las hojas en D = 8 (sección 601).
+
+Anteriores (31 de diciembre, primera entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-price` (R14740 a R14759), comprobar la cuerda B, reparar R14684 y buscar la propiedad física que equivale a la carga común entera (sección 598); `core-attack` (R14760 a R14779), romper las pruebas nuevas; en `core-timelike2` (sección 594) faltan por leer 1.3 y 1.5 B, y en `core-joints3` (sección 597), P1, P3 y el repaso final. Comprobación: `core-review12` (R14620 a R14639). **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). **(Fundamentos, corta, sin prisa)** Medias vueltas que toquen el segundo E8: ¿hay un cinco girado que sobreviva? Si no, y tampoco con líneas de orden dos, se cierra la ronda (sección 596). *Cerrado:* buscar más prohibiciones (sección 595).
 
 Anteriores (30 de diciembre, vigesimocuarta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-local` (R14520 a R14539), si la unión local de dos cuerdas obliga a que el giro propio sea una corriente de cada lado (sección 585, R14467); `core-joints` (R14580 a R14599), la junta que falta en la cadena entera (sección 593, R14501); `core-mustsee` (R14540 a R14559) y `core-round` (R14560 a R14579). `core-tetra` (R14480 a R14494) está acabado y espera a la próxima integración. **(Fundamentos)** Una causa para Cero, o un camino al 4 sin él (sección 589). Para el 4, mirar el interior de contenido 9, no los lados. **(Fundamentos, corta)** Un segundo lector para la prueba de R14441 cuando la izquierda también gira. **(Medias vueltas, a mano)** ¿Se llega a nuestras fuerzas sin distinguir los tres planos, con una familia en cada uno? No seguir por el orden ocho, la cota, la marca de M1, los primos de todas las cuerdas ni el 1/6 como causa. Aparcados: `core-tan1` y `core-leftover`.
 

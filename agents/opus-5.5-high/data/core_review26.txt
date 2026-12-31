@@ -1,0 +1,25 @@
+1. bosons only: coefficient of a1_-n in ([Q1,Q2] + 2(L0-a)J) a2_-n|0>,
+   checked against (2-c/12) n^2 + (c/12-2a)
+   c=2, a=1: n=1..4 -> 0, 11/2, 44/3, 55/2
+   c=12, a=1/2: n=1..4 -> 1, 4, 9, 16
+   c=24, a=1: n=1..4 -> 0, 0, 0, 0
+   c=23, a=1: n=1..4 -> 0, 1/4, 2/3, 5/4
+   c=24, a=3/4: n=1..4 -> 1/2, 1/2, 1/2, 1/2
+2. whole operator identity, all states made of directions 1, 2, 3
+   24 bosons: content 24, cost 1: states 35, failures 0
+   8 bosons + 8 fermions (k = 1): content 12, cost 1/2: states 50, failures 0
+   11 bosons + neutral current (kappa = 1): content 12, cost 1/2: states 59, failures 0
+3. controls that must fail
+   23 bosons: content 23, cost 1: states 35, failures 10
+   24 bosons, cost 3/4: content 24, cost 3/4: states 35, failures 28
+   7 bosons + 7 fermions: content 21/2, cost 1/2: states 50, failures 10
+   12 bosons, cost 1/2, no spin: content 12, cost 1/2: states 35, failures 28
+   24 bosons, 1 instead of 1/n: content 24, cost 1: states 35, failures 13
+4. most spin of half a graviton, s^2 <= k (2 - k - kappa), kappa = 0, no X vibration
+   cost 0, level 2, content 0: s^2 <= 0
+   cost 1/4, level 3/2, content 6: s^2 <= 3/4
+   cost 1/3, level 4/3, content 8: s^2 <= 8/9
+   cost 1/2, level 1, content 12: s^2 <= 1
+   cost 2/3, level 2/3, content 16: s^2 <= 8/9
+   cost 3/4, level 1/2, content 18: s^2 <= 3/4
+   cost 1, level 0, content 24: s^2 <= 0

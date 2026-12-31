@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law  # since integration 96
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law  # since integration 98
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11134,7 +11134,7 @@ def test_r15320_r15407_integration_95():
             for x, y in (((1,), (1,)), ((1, 1), (1, 1)), ((1, 1), (1, -1)))] == [1, 2, 0]
     assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law
     assert "9 collisions obey relativity, any mass and any D: all from 2" in law
 
     # core-lean1: closure on n = 1, 2; the sign of the hand
@@ -11255,7 +11255,7 @@ def test_r15460_r15587_integration_96() -> None:
     assert round(mean, 4) == -0.0018 and round(sum(weight) ** -0.5, 4) == 0.0009
     top = text("core_topmass")
     assert "A P1+0.05 top 25.0" in top and "A P2+0.2,56=0.01 top 124.3" in top
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in text("core_law4")
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in text("core_law4")
 
     # core-flat: average of det(1 - g) = 2 + n6 - 2 n4, on diagonal turns of order 2 and 3
     def average(turns: list[tuple[int, ...]], order: int) -> tuple[int, int, float]:
@@ -11358,3 +11358,79 @@ def test_r15600_r15767_integration_97() -> None:
     assert round(1.405 / 1.987, 2) == 0.71
     top = text("core_top104")
     assert "51.0 39.1 3.0 104.0 1.987" in top and "37.0 39.1 [['7.0 111.0', 1.405]]" in top
+
+
+def test_r15740_r15987_integration_98() -> None:
+    """Integration 98: the closure, half a graviton, the weight 3 field, the short road, M62."""
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-review25 and core-review26: (c/12 + k + kappa - 2) n^3 = (c/12 - 2a) n at n = 1, 2
+    def closes(c, a, k, kappa=0) -> bool:
+        return all((c / 12 + k + kappa - 2) * n**3 == (c / 12 - 2 * a) * n for n in range(1, 9))
+
+    assert closes(Fr(24), Fr(1), 0) and closes(Fr(12), Fr(1, 2), 1)
+    assert closes(Fr(12), Fr(1, 2), 0, 1)  # closes too: only the graviton removes it (R15885)
+    assert not closes(Fr(23), Fr(1), 0) and not closes(Fr(12), Fr(1, 2), 0)
+    # at n = 1 the content cancels: 2a + k + kappa = 2 whatever c is (R15845)
+    assert all(c / 12 + 0 - 2 == c / 12 - 2 for c in (Fr(4), Fr(12), Fr(24)))
+    assert "states 59, failures 0" in text("core_review26")
+
+    # half a graviton turns s with s^2 <= k (2 - k); one whole unit only at k = 1 (R15884)
+    levels = [Fr(x, 12) for x in range(25)]
+    assert [k for k in levels if k * (2 - k) >= 1] == [1]
+    assert 12 / (1 + Fr(1, 2)) + 2 == 10 and 24 + 2 == 26
+
+    # the push: two sums n^2 (n - 1) against (content / 12) n^3 (the step by hand of the reports)
+    for n in range(1, 9):
+        assert 2 * n**2 * (n - 1) - 2 * (n**3 - n) == -2 * n**2 + 2 * n
+
+    # chiral free field of weight 3: states with modes 3, 4, 5, ... (R15841)
+    count = [1] + [0] * 6
+    for mode in range(3, 7):
+        for level in range(mode, 7):
+            count[level] += count[level - mode]
+    assert count[:4] == [1, 0, 0, 1]
+
+    # core-far: 8 pi G m^2 / g^2 between two W, and what is missing at the W in D dimensions
+    ratio = 8 * math.pi * 6.709e-39 * 80.37**2 / 0.426
+    assert 2.4e-33 < ratio < 2.8e-33
+    steps = -math.log10(ratio) / 2
+    seen = math.log10(2.085 * 0.1071 / 80.37)
+    fade = {d: (d - 4) * steps for d in (5, 6, 8, 10)}
+    assert [round(x) for x in fade.values()] == [16, 33, 65, 98] and round(seen, 1) == -2.6
+    assert all(f"{m}" in text("core_far") for m in ("15.7", "32.6", "67.0", "101.5"))
+
+    # core-realforce: mismatch (3/4) g^2 V of M50, against 1 for one more direction
+    push = [0.75 * g * g * 0.116 for g in (0.5, 0.7)]
+    assert [round(x, 3) for x in push] == [0.022, 0.043]
+    # core-sumrule: Str M^2 of M50 in units of 1 / alpha'
+    assert 13 < 96 * math.pi**2 * 0.116 - 96 < 15
+
+    # core-regular: seven tables of weights, no fixed vector with negative weight
+    regular = text("core_regular")
+    assert regular.count("fixed with negative weight: 0") == 7
+    assert "Wick differs 0, not gauge invariant 0, other limit 0" in regular
+
+    # core-pair62 and core-best2
+    pair = text("core_pair62")
+    assert "rank of the charges of the 34 values 14 | of all neutral fields 14" in pair
+    assert "to 9 values, GeV at the eight points: None" in pair
+    ten = [float(x) for x in "4e+14 3e+14 8e+15 2e+13 1e+14 4e+14 3e+15 6e+11".split()]
+    assert "to 10 values, GeV at the eight points: 4e+14 3e+14 8e+15" in pair
+    assert sum(x > 1e12 for x in ten) == 7
+    best = text("core_best2")
+    assert "coupling 0.403 g_st = 0.57 g: top [174.3, 172.2] GeV" in best
+    assert "coupling 0.043 g_st = 0.06 g: top [35.5, 35.0] GeV" in best
+
+    # core-heat: what rests and what is hot, and the growth of 24 + 12
+    assert Fr(1, 24) * 24 == 1 and 8 * (Fr(1, 24) + Fr(1, 48)) == Fr(1, 2)
+    assert 2 * sum(Fr(1, 24 * n) for n in (1, 2, 3, 6)) == Fr(1, 6)
+    assert Fr(2 * (1 + 2 + 3 + 6), 24) == 1
+    assert round(2 * math.pi * (1 + math.sqrt(0.5)), 2) == 10.73
+    assert "boson turned 0.1667             zero-point -0.00694444" in text("core_heat")

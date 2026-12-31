@@ -1,0 +1,75 @@
+== modes
+one vibration, beta = 0.05: energy x (beta/2 pi)^2, the 1/(2 beta) term of bosons removed; 1/24 = 0.0416667, 1/48 = 0.0208333
+  boson, whole modes               zero-point -0.0416667   heat coefficient 0.04166666667
+  fermion, half modes              zero-point -0.0208333   heat coefficient 0.02083333333
+  fermion, whole modes             zero-point  0.0416667   heat coefficient 0.02083333333
+  boson turned 0.1667             zero-point -0.00694444   heat coefficient 0.04166666667
+  boson turned 0.3333             zero-point  0.0138889   heat coefficient 0.04166666667
+  boson turned 0.5                zero-point  0.0208333   heat coefficient 0.04166666667
+towers of step 1, 1/2, 1/3, 1/6: zero-point s/24 and heat 1/(24 s)
+  step 1/1: zero-point -1/24   heat 0.04166666667 = 1/24
+  step 1/2: zero-point -1/48   heat 0.08333333333 = 2/24
+  step 1/3: zero-point -1/72   heat 0.125 = 3/24
+  step 1/6: zero-point -1/144   heat 0.25 = 6/24
+== ten
+D = 10, E8 x E8:   N   exact left x right      formula          ratio     ratio with 1/6 in place of 1/2
+    1              18883584.0           18876240.5405     1.000389032  1396.0
+    2            6209372160.0            6209425297.8    0.9999914424  5040.0
+    3          841048012800.0          841045260200.0     1.000003273  1.458e+4
+    5       3.46305464101e+15       3.46305147061e+15     1.000000915  8.441e+4
+   10       4.48858271149e+22       4.48858272457e+22    0.9999999971  2.378e+6
+   20       1.98430101269e+33       1.98430101269e+33             1.0  2.947e+8
+   40       9.30808900549e+48       9.30808900549e+48             1.0  2.887e+11
+   59       5.11037917863e+60       5.11037917863e+60             1.0  4.574e+13
+== turn
+first left coefficients with the phase: ['1.0', '74.0', '421.0', '1780.0', '5457.0']  E6: [1, 72, 270, 720]
+first right coefficients with the phase: ['6.0', '36.0', '144.0', '468.0', '1332.0']
+  N   left/formula(1/6)   right/formula(1/6)   phase-weighted / all
+    1      0.97142917      0.99681093   0.0005366
+    2        1.029131      0.99906652   1.366e-5
+    3      0.97202675       1.0003486   6.179e-7
+    5      0.99038383       1.0000535   4.345e-9
+   10       1.0028607       1.0000001   3.527e-13
+   15      0.99906151       1.0000001   2.163e-16
+   20        1.000346             1.0   3.969e-19
+   30       1.0000741             1.0   9.182e-24
+   38       1.0000275             1.0   5.884e-27
+== towers
+towers 1, 1/2, 1/3, 1/6, twice: [1, 2, 7, 16, 39, 80, 175]  level = (k - 1)/6
+  level    1.0  exact/formula with cost 1:   0.98441427   with cost 1/6: 3.955e+5
+  level    5.0  exact/formula with cost 1:    0.9998106   with cost 1/6: 1.818e+9
+  level   10.0  exact/formula with cost 1:   0.99999348   with cost 1/6: 1.465e+12
+  level   20.0  exact/formula with cost 1:   0.99999995   with cost 1/6: 2.166e+16
+  level   50.0  exact/formula with cost 1:          1.0   with cost 1/6: 4.742e+24
+  level 99.833  exact/formula with cost 1:          1.0   with cost 1/6: 1.207e+34
+== size
+per side: sum over modes of 2 n_k / k (exact) over (pi/6) sqrt(N/a); next term -log(N/a)/2; share of the level in one position (exact) against 1/content
+  N =  10   side 24: size 0.404694, size - leading + log(N/a)/2 = 0.1656, share x content 1.0   side 12: size 0.418618, size - leading + log(N/a)/2 = 0.1365, share x content 0.882555
+  N =  25   side 24: size 0.494311, size - leading + log(N/a)/2 = 0.2855, share x content 1.0   side 12: size 0.53104, size - leading + log(N/a)/2 = 0.2197, share x content 0.920274
+  N =  50   side 24: size 0.566343, size - leading + log(N/a)/2 = 0.3504, share x content 1.0   side 12: size 0.610578, size - leading + log(N/a)/2 = 0.2636, share x content 0.941576
+  N = 100   side 24: size 0.636302, size - leading + log(N/a)/2 = 0.3983, share x content 1.0   side 12: size 0.682128, size - leading + log(N/a)/2 = 0.2954, share x content 0.957633
+  N = 198   side 24: size 0.699843, size - leading + log(N/a)/2 = 0.4327, share x content 1.0   side 12: size 0.743489, size - leading + log(N/a)/2 = 0.318, share x content 0.969357
+== four 0.7
+y = 0.7, 14 points, formula 86051.91874
+  no operation           total/formula   1.0660467   share of each class 1.0
+  sign alone             total/formula   1.0267889   share of each class 0.519117 0.480883
+  third alone            total/formula   1.0164741   share of each class 0.349453 0.325274 0.325274
+  sign and third (M50)   total/formula   1.0038659   share of each class 0.176921 0.164898 0.16468 0.163924 0.16468 0.164898
+== four 0.5
+y = 0.5, 25 points, formula 4754659.034
+  no operation           total/formula  0.99970766   share of each class 1.0
+  sign alone             total/formula  0.99941899   share of each class 0.500144 0.499856
+  third alone            total/formula   0.9997541   share of each class 0.333315 0.333342 0.333342
+  sign and third (M50)   total/formula  0.99967891   share of each class 0.16667 0.166694 0.166684 0.166575 0.166684 0.166694
+== four 0.35
+y = 0.35, 43 points, formula 3412727029.0
+  no operation           total/formula  0.99999885   share of each class 1.0
+  sign alone             total/formula  0.99999907   share of each class 0.5 0.5
+  third alone            total/formula  0.99999952   share of each class 0.333333 0.333333 0.333333
+  sign and third (M50)   total/formula  0.99999963   share of each class 0.166667 0.166667 0.166667 0.166667 0.166667 0.166667
+== four 0.25
+y = 0.25, 83 points, formula 3.62745236e+13
+  no operation           total/formula         1.0   share of each class 1.0
+  sign alone             total/formula         1.0   share of each class 0.5 0.5
+  third alone            total/formula         1.0   share of each class 0.333333 0.333333 0.333333
+  sign and third (M50)   total/formula         1.0   share of each class 0.166667 0.166667 0.166667 0.166667 0.166667 0.166667

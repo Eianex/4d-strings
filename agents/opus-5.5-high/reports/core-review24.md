@@ -6,6 +6,8 @@
 
 # core-review24: la cuarta edición leída entera por un enemigo
 
+> **Nota del 31 de diciembre de 2026, integración 98.** El camino corto (R15765) está recogido y corregido en [core-far](core-far.md): usa las condiciones 1 a 9, también la 4 y la 5; *cuenta dimensiones disfrazadas* y se queda como control del «no 8» (R15800 a R15807).
+
 ## Una página para el propietario
 
 **La pregunta.** ¿Se puede leer la ley de principio a fin y colar un mundo que no tenga 4 dimensiones?

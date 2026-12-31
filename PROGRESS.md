@@ -4,6 +4,80 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (decimoséptima entrada) · La regla del quark único, frente a dos masas medidas; y un 3 que sujeta la intensidad de las fuerzas, demasiado fuerte
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. La vez pasada teníamos una regla que deja un solo quark up pesado y una condición nueva: algo tiene que sujetar al dilatón, el campo que fija la intensidad de las fuerzas. *Hoy hemos puesto a prueba las dos cosas.*
+
+> **Lo mejor de hoy.** La regla ya puede fallar, y en una de sus dos versiones **falla**: si top y bottom nacen a la vez, el top sale a 190 GeV o más, y pesa 172,6. En la otra, con el bottom más tarde, **sigue viva** y pide supercompañeras por encima de un millón de GeV.
+
+Un autor por resultado, **sin lector**, en la primera aproximación. **Ningún número medido queda reproducido.**
+
+**1. El top contra el bottom** (R17377 a R17386, *por código, con las ecuaciones publicadas; el acoplo inicial es una estimación*).
+
+1. La regla da el acoplo del top en la cuerda: √2 veces nuestra fuerza g.
+2. Si los dos Higgs viven en el mismo plano, el bottom nace con *el mismo* acoplo.
+3. Queda un número libre, cómo se reparten los dos Higgs, y hay dos masas medidas. *Sobra una, y sirve de prueba.*
+
+| Masa de las supercompañeras | Bottom a la vez | Bottom más tarde |
+|---|---:|---:|
+| 3 × 10³ GeV | 190 | 193 |
+| 10⁵ GeV | 195 | 183 |
+| 10⁶ GeV | – | 180 |
+| 10⁸ GeV | 202 | 176 (173 a 178 con errores) |
+| 10⁹ GeV | – | 174 |
+| *medido* | 172,6 | 172,6 |
+
+- **A la vez: descartado.** Con todos los errores dentro, el top nunca baja de 186.
+- **Más tarde: puede encajar.** El bottom tiene que empezar entre 50 y 100 veces más débil. Hay camino para eso, pero el tamaño se elige.
+- **Sin supercompañeras,** la regla da 209 GeV: demasiado, salvo que el Higgs se mezcle con otros campos.
+
+![Masa del top según el acoplo inicial](progress/build-topbottom.png)
+
+*El top solo no demuestra la regla.* La línea azul es casi plana: empiece donde empiece un acoplo grande, acaba cerca del mismo sitio. Con supercompañeras en 10⁸ GeV, empezar entre 0,7 g y 2 g da de 167 a 180 GeV.
+
+**2. M64 queda apartada como cuerda de trabajo** (R17268 a R17276, R17307 a R17312). Lo adelantamos en la entrada anterior; ahora entran sus fichas.
+
+- *La fuerza oculta.* Para dar masa al dilatón haría falta una fuerza oculta entera. En M64 las dos que podrían valer van atadas a materia con nuestras cargas y sin pareja. Si se conservan enteras, sobran electrones sin masa, *con cualquier número de campos encendidos* (*cuenta de cargas*).
+- *Nuestras fuerzas.* Fallan por 6 a 7 puntos en 1/α, y se admite 0,5. Solo lo arreglaría una pareja ligera de quarks Q, y las de M64 son pesadas.
+- *El protón.* Hace falta una regla añadida que lo proteja y supercompañeras por encima de unos 4 × 10⁷ GeV (*orden de magnitud*).
+
+Queda lo bueno: la regla del top y dos filtros baratos para la siguiente cuerda.
+
+**3. ¿Y si el 3 sujeta la intensidad?** (R17357 a R17369, *cuentas a mano; el contenido de la cuerda es un argumento físico*).
+
+1. La intensidad de las fuerzas se comporta como la forma de un dónut.
+2. El dónut hexagonal es el único que queda igual al girarlo un tercio de vuelta.
+3. Dividimos la cuerda por ese giro. *Solo queda el dónut hexagonal, y con él una sola intensidad:* el dilatón desaparece.
+
+Hemos encontrado una cuerda así. Su cuenta de carga da −3, y la compensa **exactamente** una pila con **tres familias** de una sola mano. *Falla:* sus fuerzas salen con 1/α = 0,29, y las nuestras necesitan unos 25. Son unas 85 veces demasiado intensas. Tampoco se dejan romper hasta el Modelo Estándar, y salen dos quarks pesados iguales.
+
+**La variante con fuerzas débiles** (R17370 a R17376, R17397 a R17399) pone nuestras fuerzas en otro sitio de la misma cuerda. Allí pueden ser tan débiles como haga falta. *Pero al traducirla resulta ser nuestra cuerda heterótica de siempre,* y el dilatón vuelve con otro nombre: es un tamaño, y nadie lo fija. La traducción se apoya en dos cuentas que casan; no está demostrada.
+
+**4. Tres familias con una razón** (R17400 a R17409, *a mano y por código*). En esa cuerda las familias nacen en puntos quietos:
+
+1. hay dos dónuts con tres puntos quietos cada uno: 3 × 3 = 9 sitios, nueve familias;
+2. una línea de campo en el primer dónut estropea dos de cada tres sitios;
+3. quedan 9 ÷ 3 = **3**, los tres puntos del dónut que la línea no toca.
+
+Pasa en 58 860 de 59 049 casos. *No explica por qué son tres en general:* antes hay que elegir un punto de partida que dé familias, y solo lo da el 0,5 %. Tampoco sirve de madre: si las cargas son enteras, color y fuerza débil no se separan; si se separan, aparecen cargas sueltas. Y el top no sale a primer orden.
+
+**5. Sin supercompañeras, ninguna cuerda guardada lo tiene todo** (R17299 a R17306, R17317 a R17320). Un taquión avisa de que el vacío se cae. Ahora sabemos cuántos esperar *antes* de calcular: hace falta un vector de longitud² 5/3 en la red de cargas, y de media salen unos cuatro. Hemos dividido cuatro cuerdas de todas las maneras de una clase, 3728:
+
+| | Casos |
+|---|---:|
+| sin taquión | 63 |
+| tres familias limpias, con la hipercarga guardada | 31 |
+| las dos cosas | **0** |
+| sin taquión y tres familias, *cambiando la hipercarga* | 9, todas con cargas sueltas |
+
+La más cercana, una división de M47, tiene además un solo quark up pesado. Le fallan las cargas de 1/4 y 1/2 y la proporción de fuerzas. *La cuerda de trabajo sigue siendo supersimétrica, y solo por eso: nada reúne todo a la vez.*
+
+> **Corregido.** Dijimos que con dos copias *siempre* hay taquión. Es **probable, no una ley**: en esa clase se esperan casi ocho por caso, así que no encontrar ninguno limpio entre 115 no necesita razón especial. Y los dos taquiones neutros eran de las cuerdas 6 a 8 de aquella lista, no de M64.
+
+**6. S2: top y charm del mismo Higgs, sin fijar el charm** (R17277 a R17283, *por código*). Los tres campos que pedía el charm sí pueden estar encendidos a la vez. Top y charm salen de un mismo Higgs ligero. *Falla:* queda un tamaño libre, y charm ÷ top puede valer cualquier cosa. En el centro sale de 0,07 a 0,16, y se mide 0,003. Si se fija con el top, sale 0,017, unas seis veces de más. Sobran además muchas parejas ligeras. S2 queda en reserva.
+
+**Qué viene.** Las hermanas de M64, con tres filtros de contar cargas: una fuerza oculta sin materia nuestra suelta, una pareja Q ligera y el Higgs del bottom fuera del plano gastado. En marcha, sin conclusiones aquí: `build-sisters` (las otras 24 cuerdas), `build-tau` (la regla para toda la familia pesada) y `build-notachyon` (si hay una regla que evite el taquión). `build-race`, dos fuerzas ocultas que sujeten a la vez el dilatón y las supercompañeras, ha acabado mientras se escribía esto y entra en la próxima entrega.
+
 ## 31 de diciembre de 2026 (decimosexta entrada) · Un solo quark pesado en una cuerda con la buena proporción de fuerzas, y una condición nueva: sujetar al compañero de la gravedad
 
 **Dónde estamos.** Seguimos construyendo. La cadena 26 → 10 → 4 no se toca. En la entrada anterior teníamos una regla bonita, la que deja un solo quark up pesado, en una cuerda cuyas fuerzas no casaban. *Ahora la regla vive también en una cuerda con la proporción buena, 5/3.*
@@ -39,7 +113,7 @@ Queda 3 − 1 − 1 = 1. Si familias y planos van igual de desplazados, las dos 
 Un taquión es la señal de que ese vacío se cae. *Qué se paga* (R17291 a R17296, *por código, salvo la cuenta de fuerzas, a mano*):
 
 - las 18 tienen la proporción 17/3, y las fuerzas no se juntan por encima de 5 × 10¹³ GeV con ninguna elección de masas;
-- con dos copias, que darían 5/3, *siempre* hay taquión: al menos dos;
+- con dos copias, que darían 5/3, los 115 casos tienen taquión: al menos dos. *Corregido después:* aquí decía «siempre»; es probable, no una ley (entrada decimoséptima);
 - nada protege al Higgs, y la energía del vacío no está calculada.
 
 *Veredicto:* para la mano, las tres familias y el top único no hace falta supersimetría. Quitarla cuesta otras cosas.

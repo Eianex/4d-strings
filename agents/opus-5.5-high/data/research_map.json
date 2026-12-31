@@ -2,10 +2,10 @@
  "date": "2026-12-31",
  "counts": {
   "abierto": 269,
-  "resultado": 247,
-  "apartado": 489,
-  "descartado": 240,
-  "en reserva": 203,
+  "resultado": 249,
+  "apartado": 493,
+  "descartado": 244,
+  "en reserva": 206,
   "candidato": 5,
   "fuera de alcance": 20
  },
@@ -17,7 +17,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "¿Hay una teoría de cuerdas propia de 4 dimensiones que dé nuestro mundo?",
-   "cases": "más de 7700 resultados registrados",
+   "cases": "más de 7800 resultados registrados",
    "dates": "7–31 dic",
    "sources": [
     "MANDATE.md",
@@ -33,7 +33,7 @@
    "state": "abierto",
    "certainty": "mezcla: parte demostrada o calculada, parte estimada",
    "name": "Después de la supercuerda: ¿qué física nueva trae el 3?",
-   "cases": "veinticinco piezas; ningún número medido todavía",
+   "cases": "treinta y ocho piezas; ningún número medido todavía",
    "dates": "31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/build-three.md",
@@ -41,10 +41,12 @@
     "agents/opus-5.5-high/reports/build-steps.md",
     "agents/opus-5.5-high/reports/build-onetop.md",
     "agents/opus-5.5-high/reports/build-partner.md",
+    "agents/opus-5.5-high/reports/build-topbottom.md",
+    "agents/opus-5.5-high/reports/build-sfold.md",
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: el frente de trabajo desde el 31 de diciembre. La ley 26 → 10 → 4 queda congelada como estaba, y ahora se construye.",
-   "text": "Paso 1: la primera cuerda no tiene operación extra. Paso 2: la segunda añade una de orden dos, y trae los fermiones. Paso 3: la siguiente añade una de orden tres. Aquí se mira qué trae, qué huella deja, y qué masas obliga. Todo está en la primera aproximación y con supersimetría, con un autor por resultado y sin lector. Lo mejor hasta hoy: con una familia por plano, separar el color y la fuerza débil deja un solo quark up pesado, también con la proporción de fuerzas 5/3 y también sin supercompañeras. Condición nueva para cualquier cuerda: algo tiene que dar masa al dilatón, el compañero de la gravedad, y sujetarlo."
+   "text": "Paso 1: la primera cuerda no tiene operación extra. Paso 2: la segunda añade una de orden dos, y trae los fermiones. Paso 3: la siguiente añade una de orden tres. Aquí se mira qué trae, qué huella deja, y qué masas obliga. Todo está en la primera aproximación y con supersimetría, con un autor por resultado y sin lector. Lo mejor hasta hoy: con una familia por plano, separar el color y la fuerza débil deja un solo quark up pesado, también con la proporción de fuerzas 5/3 y también sin supercompañeras. Condición nueva para cualquier cuerda: algo tiene que dar masa al dilatón, el compañero de la gravedad, y sujetarlo. Novedad: la regla del quark único se ha probado con dos masas medidas; sigue viva si el bottom nace más tarde. En marcha, sin conclusiones: las hermanas de M64, la regla para toda la familia pesada, y si hay otra que evite el taquión. Dos fuerzas ocultas que sujeten el dilatón: cuenta acabada, entra en la próxima entrega."
   },
   {
    "id": "trasmano",
@@ -172,7 +174,62 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado, y sirve de criterio para elegir cuerda: un Higgs da masa a un solo quark up si familia y plano van atados y desplazados de forma distinta.",
-   "text": "Paso 1: las cargas dejan tres parejas. Paso 2: las familias tienen que ser distintas, y eso tacha una. Paso 3: los planos tienen que ser distintos, y eso tacha otra. Separar el color de la fuerza débil es lo que hace que no sea la misma. Ninguna mezcla con parejas pesadas añade otro quark pesado, por un argumento a mano; un Higgs repartido entre varios planos sí puede. No protege a los leptones."
+   "text": "Paso 1: las cargas dejan tres parejas. Paso 2: las familias tienen que ser distintas, y eso tacha una. Paso 3: los planos tienen que ser distintos, y eso tacha otra. Separar el color de la fuerza débil es lo que hace que no sea la misma. Ninguna mezcla con parejas pesadas añade otro quark pesado, por un argumento a mano; un Higgs repartido entre varios planos sí puede. No protege a los leptones. Sigue viva tras la prueba con las masas del top y del bottom, que tiene su propia ficha."
+  },
+  {
+   "id": "trastopbottom",
+   "parent": "trasregla",
+   "type": "condition",
+   "state": "abierto",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La prueba con dos masas: el bottom tiene que nacer más tarde",
+   "cases": "a la vez, top de 190 a 202 GeV; más tarde, de 193 a 174; medido, 172,6",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-topbottom.md",
+    "R17377",
+    "R17382-R17384",
+    "R17386",
+    "agents/opus-5.5-high/reports/build-17.md",
+    "R17275",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Abierta y en pie: con solo el top a primer orden la regla puede encajar, y pide supercompañeras por encima de un millón de GeV.",
+   "text": "Con las supercompañeras en 10⁶ GeV el top sale a 180, en 10⁸ a 176 (de 173 a 178 con errores) y en 10⁹ a 174. El bottom tiene que empezar entre 50 y 100 veces más débil; hay camino, pero el tamaño se elige. El top solo no demuestra la regla: empezar entre 0,7 y 2 veces nuestra fuerza da de 167 a 180 GeV. La bajada está calculada con ecuaciones publicadas; el acoplo inicial, √2 veces nuestra fuerza, es una estimación. No cuenta las parejas de más ni la corrección de la cuerda."
+  },
+  {
+   "id": "trasiguales",
+   "parent": "trastopbottom",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Top y bottom a la vez, con √2 veces nuestra fuerza",
+   "cases": "top de 190, 195 y 202 GeV; borde más bajo, 186; medido, 172,6",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-topbottom.md",
+    "R17378-R17381",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartado: si el bottom pesa lo medido, el top sale al menos 13 GeV por encima.",
+   "text": "Al revés es peor: si el top acierta, el bottom pesa de 130 a 240 GeV, y pesa 4,2. Haría falta empezar en 0,75 veces nuestra fuerza, la mitad de lo que da la regla."
+  },
+  {
+   "id": "trastopsin",
+   "parent": "trastopbottom",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "La regla con √2 y sin supercompañeras",
+   "cases": "209 GeV con un Higgs; 202 con dos ligeros",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-topbottom.md",
+    "R17385",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada si el Higgs no se mezcla con otros campos: el top sale demasiado pesado.",
+   "text": "Con una sola copia, el acoplo es menor y salen 190 o 184 GeV. También es demasiado. Los datos piden 0,78 veces nuestra fuerza."
   },
   {
    "id": "trasdos",
@@ -189,7 +246,7 @@
     "R17216",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: junta la regla del único quark pesado con la buena proporción de fuerzas. La primera mirada a fondo, M64, ha quedado apartada; faltan las otras 24.",
+   "reason": "Abierta: junta la regla del único quark pesado con la buena proporción de fuerzas. La primera mirada a fondo, M64, ha quedado apartada. Las otras 24 se están mirando, sin conclusiones todavía.",
    "text": "Las dos copias se funden en una. El campo que las funde gasta uno de los tres planos, y por eso el top sale solo se mezcle como se mezcle el Higgs. Los puntos están en equilibrio hasta tres campos. Las cargas son enteras en las 25. También salen 0, 4, 6, 8 y 12 familias: no explica por qué son tres."
   },
   {
@@ -199,18 +256,41 @@
    "state": "apartado",
    "certainty": "calculado con código",
    "name": "Modelo M64",
-   "cases": "tres familias; cargas enteras; k_Y/k₂ = 5/3; un solo up pesado por regla; ligeras a primer orden 5 parejas de d, 4 de e y 9 de dobletes",
+   "cases": "tres familias; cargas enteras; k_Y/k₂ = 5/3; un solo up pesado por regla; las fuerzas fallan por 6 a 7 y se admite 0,5",
    "dates": "31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/build-onetop.md",
     "R17215",
     "R17216",
-    "agents/opus-5.5-high/reports/build-partner.md",
-    "R17333-R17336",
+    "agents/opus-5.5-high/reports/build-17.md",
+    "R17268-R17276",
+    "R17307-R17312",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Apartada como cuerda de trabajo por una cuenta recién acabada, build-17, cuyas fichas entran en la próxima entrega: su fuerza oculta va atada a materia cargada que no podría pesar, y sus tres fuerzas no se juntan. La regla del top sigue en pie.",
-   "text": "Es la número 17 de la lista de dos copias. Lo bueno: el top y el bottom salen en la misma pareja, y no le sobran quarks Q ni u. Corregido: se dijo que su acoplo del top, cerca de 1, era el doble del necesario; con supercompañeras baja hasta 174 a 182 GeV, y se mide 172,6."
+   "reason": "Apartada como cuerda de trabajo: su fuerza oculta va atada a materia con nuestras cargas que no podría pesar nunca, y sus tres fuerzas no se juntan. La regla del top sigue en pie.",
+   "text": "Es la número 17 de la lista de dos copias. Si se conserva entera una de sus dos fuerzas SU(4), quedan electrones y dobletes de más sin masa, con cualquier número de campos encendidos: es una cuenta de cargas. Para juntar las fuerzas haría falta una pareja ligera de quarks Q, y las suyas pesan a primer orden. Corregido: se dijo que su acoplo del top, cerca de 1, era el doble del necesario; con supercompañeras baja hasta 174 a 182 GeV, y se mide 172,6."
+  },
+  {
+   "id": "m64punto24",
+   "parent": "m64",
+   "type": "vacuum",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "M64, punto de 24 campos con el protón protegido",
+   "cases": "D = 0; ninguna condición F hasta ocho campos; up con 0, 3 y 12 valores",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-17.md",
+    "R17270",
+    "R17271",
+    "R17274",
+    "R17276",
+    "R17307",
+    "R17308",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartado con la cuerda: es un vacío limpio, pero no le queda ninguna fuerza oculta que sujete al dilatón.",
+   "text": "Todas las parejas de más tienen término de masa, algunas con muchos valores. Los tres quarks up salen en escalera: uno pesado, uno medio y uno muy ligero, con tamaños elegidos. Nada protege al Higgs. El protón pide supercompañeras por encima de unos 4 × 10⁷ GeV, en orden de magnitud."
   },
   {
    "id": "m64punto",
@@ -227,7 +307,7 @@
     "R17335",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Descartado: nada le da masa al dilatón, y sin masa los metales caerían de forma distinta.",
+   "reason": "Descartado: nada le da masa al dilatón, y sin masa los metales caerían de forma distinta. Además, sin una regla añadida, el protón se deshace en seguida.",
    "text": "En ese punto solo quedan nuestras fuerzas y la supersimetría está entera. Tiene además tres tamaños libres, que tirarían de un protón entre 65 y 93 veces más que la gravedad. Lo que se descarta es el punto, por un dato medido y un argumento físico."
   },
   {
@@ -242,9 +322,11 @@
    "sources": [
     "agents/opus-5.5-high/reports/build-partner.md",
     "R17334",
+    "agents/opus-5.5-high/reports/build-17.md",
+    "R17310-R17312",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Apartados: a esa fuerza le sobra materia para hacerse fuerte, y la cuenta de build-17 dice que siempre le sobrará.",
+   "reason": "Apartados: a esa fuerza le sobra materia para hacerse fuerte, y le sobrará siempre: su índice no baja de 6, ni de 4 en la otra SU(4).",
    "text": "Existen con las fuerzas nuestras enteras y equilibrio hasta tres campos. La otra SU(4), o las dos a la vez, no se han podido conservar en la forma buscada."
   },
   {
@@ -263,7 +345,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Resultado: para la mano, las tres familias y el top único no hace falta supersimetría.",
-   "text": "Se divide la cuerda por la operación que distingue cada partícula de su compañera. Si Q y u se quedan como materia, el Higgs queda obligado como Higgs. Lo que se paga está en las dos fichas de abajo. La energía del vacío no está calculada, y nada protege la masa del Higgs."
+   "text": "Se divide la cuerda por la operación que distingue cada partícula de su compañera. Si Q y u se quedan como materia, el Higgs queda obligado como Higgs. Lo que se paga está en las fichas de abajo. La energía del vacío no está calculada, y nada protege la masa del Higgs."
   },
   {
    "id": "trassinuna",
@@ -282,7 +364,7 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "En reserva: muestra que se puede, pero su proporción de fuerzas es 17/3 y no se juntan por encima de 5 × 10¹³ GeV.",
-   "text": "Las 18 salen de una sola cuerda madre. Un taquión avisa de que el vacío se cae; aquí no hay ninguno en la primera aproximación. No se ha mostrado un punto en equilibrio. Sin supercompañeras y solo con lo conocido, la proporción buena sería 1,3 y no 5/3."
+   "text": "Las 18 salen de una sola cuerda madre. Un taquión avisa de que el vacío se cae; aquí no hay ninguno en la primera aproximación. No se ha mostrado un punto en equilibrio. Sin supercompañeras y solo con lo conocido, la proporción buena sería 1,3 y no 5/3. Además, su top saldría a 190 GeV si el Higgs no se mezcla."
   },
   {
    "id": "trassindos",
@@ -299,8 +381,83 @@
     "R17293",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Apartada en esta lista: la proporción es la buena, 5/3, pero siempre hay al menos dos taquiones.",
-   "text": "Los casos que más se acercan tienen dos taquiones que no sienten nuestras fuerzas. Encender un campo podría apagarlos, pero a esa escala no sabemos calcularlo. Vale para 25 cuerdas, no para todas."
+   "reason": "Apartada en esta lista: la proporción es la buena, 5/3, pero las 115 tienen al menos dos taquiones. Corregido: es lo probable, no una ley.",
+   "text": "En esta clase se esperan casi ocho taquiones por caso, así que no encontrar ninguno limpio no pide una razón especial. Los que más se acercan, de las cuerdas 6 a 8 de la lista y no de M64, tienen dos taquiones que no sienten nuestras fuerzas. Encender un campo podría apagarlos, pero a esa escala no sabemos calcularlo. Vale para 25 cuerdas, no para todas."
+  },
+  {
+   "id": "trastaquion",
+   "parent": "trasparidad",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Cuántos taquiones esperar antes de calcular",
+   "cases": "hace falta un vector de longitud² 5/3; de media, 3,9 o 7,7; contados, de 4,1 a 4,3",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nosusy13.md",
+    "R17299",
+    "R17300",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: que haya taquión sin supercompañeras es lo normal, no una ley. Se libra más o menos uno de cada cincuenta.",
+   "text": "La condición es exacta y está hecha a mano. La media sale del volumen de una esfera de 22 dimensiones, y la cuenta por código la confirma en cuatro cuerdas. Leerla como una probabilidad es un argumento, no una demostración. Se está mirando si hay una regla que lo evite."
+  },
+  {
+   "id": "trassincuatro",
+   "parent": "trasparidad",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "M39, M40, M46 y M47 sin supercompañeras",
+   "cases": "3728 divisiones; 63 sin taquión; 31 con tres familias; ninguna con las dos cosas",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nosusy13.md",
+    "R17301",
+    "R17302",
+    "R17304",
+    "R17306",
+    "R17317-R17320",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartadas como cuerda de trabajo: ninguna reúne a la vez «sin taquión», «cargas encerradas» y «fuerzas que se juntan».",
+   "text": "Lista completa dentro de su clase. Con otra hipercarga hay 9 sin taquión y con tres familias, todas con cargas sueltas. Con la proporción 7/5 y solo las partículas conocidas, las fuerzas casi se juntan: al color le falta un 4 %, pero muy por debajo de la escala de la cuerda. No se han comprobado la energía del vacío ni un punto en equilibrio."
+  },
+  {
+   "id": "trasm40s",
+   "parent": "trassincuatro",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M40 y M46 sin supercompañeras",
+   "cases": "divisiones 719 y 782: tres familias, cargas encerradas, un taquión neutro",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nosusy13.md",
+    "R17303",
+    "R17318",
+    "R17319",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: les queda un solo taquión, que no siente nuestras fuerzas. No sabemos si al caer encuentra un vacío estable.",
+   "text": "En M40 salen dos quarks up pesados e iguales; en M46, ninguno a primer orden. Los campos de más empeoran las fuerzas cuanto más ligeros son."
+  },
+  {
+   "id": "trasm47s",
+   "parent": "trassincuatro",
+   "type": "model",
+   "state": "en reserva",
+   "certainty": "calculado con código",
+   "name": "M47 sin supercompañeras, división 586",
+   "cases": "sin taquión; tres familias; un solo up pesado; k_Y = 5/3; cargas sueltas de 1/4 y 1/2",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nosusy13.md",
+    "R17305",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "En reserva: es la que más cosas reúne sin supercompañeras, y le fallan las cargas sueltas y la proporción de fuerzas.",
+   "text": "Su único up pesado no viene de la regla 3 − 1 − 1: es que solo una Q llega al Higgs. No hay down a primer orden. Lo siguiente sería ver si las partículas de carga rara pueden pesar todas."
   },
   {
    "id": "trasdilaton",
@@ -318,7 +475,100 @@
     "notes/e6-transposition-331.md"
    ],
    "reason": "Abierta: toda cuerda de trabajo necesita algo que dé masa al dilatón y lo sujete. Ninguna guardada lo tiene.",
-   "text": "El dilatón fija la intensidad de todas las fuerzas. Sin masa, el titanio y el platino caerían con una diferencia de 3 milésimas, y el experimento MICROSCOPE deja 7 milbillonésimas. Darle esa masa es fácil: en M50 empuja un lazo y en M56 su fuerza oculta. Sujetarlo es lo difícil: es un problema conocido, y con dos potencias de la intensidad la única parada con energía positiva es una cima. El tirón es una estimación a un lazo. Corregido: antes se daba 5,1 meV."
+   "text": "El dilatón fija la intensidad de todas las fuerzas. Sin masa, el titanio y el platino caerían con una diferencia de 3 milésimas, y el experimento MICROSCOPE deja 7 milbillonésimas. Darle esa masa es fácil: en M50 empuja un lazo y en M56 su fuerza oculta. Quitarlo con una operación de orden tres se puede, pero fija fuerzas demasiado intensas. Sujetarlo es lo difícil: es un problema conocido, y con dos potencias de la intensidad la única parada con energía positiva es una cima. El tirón es una estimación a un lazo. Corregido: antes se daba 5,1 meV."
+  },
+  {
+   "id": "trassfold",
+   "parent": "trasdilaton",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "Una operación de orden tres que quita el dilatón",
+   "cases": "intensidad fija: 1/α = 0,289 por fuerza; hacen falta unos 25; carga −3 + 3 = 0",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-sfold.md",
+    "R17357-R17369",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada para nuestras fuerzas: quita el dilatón y trae tres familias de una mano, pero las fuerzas salen unas 85 veces demasiado intensas.",
+   "text": "La intensidad se comporta como la forma de un dónut, y solo el hexagonal queda igual al girarlo un tercio. Se ha construido una cuerda compacta donde la carga cuadra exactamente con una sola pila SU(3)³ de tres familias. Tampoco se deja romper hasta el Modelo Estándar, y salen dos quarks pesados iguales. Las cuentas de carga son exactas; el contenido de la pila es un argumento físico. Los tamaños que quedan sin masa siguen tirando. Operaciones parecidas eran conocidas."
+  },
+  {
+   "id": "trase6cubo",
+   "parent": "trassfold",
+   "type": "class",
+   "state": "descartado",
+   "certainty": "mezcla: parte demostrada o calculada, parte estimada",
+   "name": "E₆³ sobre siete-branas, con fuerzas débiles",
+   "cases": "intensidad libre otra vez; ocultas con b = −18, −18, −18 y −27",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-e6cube.md",
+    "R17370-R17376",
+    "R17397-R17399",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como construcción distinta: es nuestra cuerda heterótica con otro nombre, y el dilatón vuelve como un tamaño.",
+   "text": "La traducción se apoya en dos cuentas que casan, siete campos neutros y carga 21; no está demostrada. Lo que el 3 sujetaba era la forma de un dónut, no la intensidad de nuestras fuerzas. Las fuerzas ocultas del ejemplo se debilitan y no sujetan nada. Queda el diccionario entre las dos lenguas."
+  },
+  {
+   "id": "trastrescopias",
+   "parent": "trassfold",
+   "type": "condition",
+   "state": "descartado",
+   "certainty": "demostrado",
+   "name": "Tres copias de una fuerza permutadas por el 3",
+   "cases": "fija S₁ : S₂ : S₃ = 1 : 1 : 1; el tamaño común sigue libre",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nine3.md",
+    "R17409",
+    "agents/opus-5.5-high/reports/build-sfold.md",
+    "R17361",
+    "R17363",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Descartada como forma de sujetar la intensidad: la operación iguala las tres, pero no dice cuánto valen.",
+   "text": "Cuenta de una página, a mano. La suma de las tres no cambia al permutarlas, así que nada la fija."
+  },
+  {
+   "id": "trasnueve",
+   "parent": "tras",
+   "type": "condition",
+   "state": "resultado",
+   "certainty": "demostrado",
+   "name": "Tres familias de nueve: los tres puntos quietos de un dónut",
+   "cases": "58 860 de 59 049 casos; excepciones, 3 × 3 × 21 = 189",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nine3.md",
+    "R17400-R17403",
+    "agents/opus-5.5-high/reports/build-e6cube.md",
+    "R17374",
+    "R17375",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Resultado: en esa cuerda el tres tiene una razón que se cuenta a mano. No explica por qué hay tres familias en general.",
+   "text": "Paso 1: dos dónuts con tres puntos quietos cada uno dan 3 × 3 = 9 sitios. Paso 2: una línea en el primero estropea dos de cada tres. Paso 3: quedan los tres del otro. Pero antes hay que elegir un punto de partida que dé familias, y solo lo da el 0,5 %. Que este tipo de giro da tres ya se sabía."
+  },
+  {
+   "id": "trasnuevemadre",
+   "parent": "trasnueve",
+   "type": "class",
+   "state": "apartado",
+   "certainty": "calculado con código",
+   "name": "Esa clase como madre de nuestra cuerda, con una sola copia",
+   "cases": "282 tipos de línea; con cargas enteras queda SU(5) o más; SU(3)³ siempre con cargas sueltas",
+   "dates": "31 dic",
+   "sources": [
+    "agents/opus-5.5-high/reports/build-nine3.md",
+    "R17404-R17408",
+    "R2100",
+    "notes/e6-transposition-331.md"
+   ],
+   "reason": "Apartada: o las cargas son enteras y el color no se separa de la fuerza débil, o se separan y aparecen cargas sueltas.",
+   "text": "Es un choque conocido cuando hay una sola copia de las fuerzas. Las tres familias aguantan. El top no sale a primer orden: pide al menos dos campos encendidos. Todas sus fuerzas ocultas se debilitan."
   },
   {
    "id": "trastriplete",
@@ -453,10 +703,10 @@
    "id": "trass2",
    "parent": "trasescalon",
    "type": "model",
-   "state": "abierto",
+   "state": "en reserva",
    "certainty": "calculado con código",
    "name": "La cuerda S2",
-   "cases": "S ÷ M_P = 0,056 en su equilibrio más sencillo; 1224 términos con tres campos, 670 vivos",
+   "cases": "top y charm del mismo Higgs; un tamaño libre; charm ÷ top de 0,07 a 0,16 en el centro; medido, 0,003",
    "dates": "31 dic",
    "sources": [
     "agents/opus-5.5-high/reports/build-ladder.md",
@@ -465,10 +715,12 @@
     "agents/opus-5.5-high/reports/build-tower.md",
     "R17265",
     "R17266",
+    "agents/opus-5.5-high/reports/build-charm2.md",
+    "R17277-R17283",
     "notes/e6-transposition-331.md"
    ],
-   "reason": "Abierta: la propia cuerda fija el tamaño de los campos encendidos, y con tres o cuatro de ellos saldría la masa del charm. Falta ver si pueden estar encendidos a la vez.",
-   "text": "Es hermana de M30. En su equilibrio más sencillo los dos quarks up ligeros pesan lo mismo, unas 90 veces el charm: ese no es nuestro mundo. Otros campos dan masa a uno solo, pero entonces el tamaño se elige. El equilibrio solo está mirado en las cargas que conmutan."
+   "reason": "En reserva: los tres campos del charm pueden estar encendidos a la vez, pero queda un tamaño libre y la masa del charm no se fija.",
+   "text": "Es hermana de M30. En su equilibrio más sencillo los dos quarks up ligeros pesan lo mismo, unas 90 veces el charm: ese no es nuestro mundo. Otros campos dan masa a uno solo, pero entonces el tamaño se elige. El equilibrio solo está mirado en las cargas que conmutan. Novedad: hay un punto con 14 campos, en equilibrio hasta nueve, donde el up queda sin masa hasta cuatro valores. Con el top en su sitio, el charm sale unas seis veces de más. Le sobran además muchas parejas ligeras."
   },
   {
    "id": "trasneutrino",
@@ -32582,6 +32834,46 @@
    "a": "trasceros",
    "b": "m56",
    "label": "sus cuentas por cargas son un mínimo"
+  },
+  {
+   "a": "trastopbottom",
+   "b": "m64",
+   "label": "la misma escala que pide su protón, por otra razón"
+  },
+  {
+   "a": "trassincuatro",
+   "b": "m39",
+   "label": "la misma cuerda, sin supercompañeras"
+  },
+  {
+   "a": "trasm40s",
+   "b": "m40",
+   "label": "la misma cuerda, sin supercompañeras"
+  },
+  {
+   "a": "trasm40s",
+   "b": "m46",
+   "label": "la misma cuerda, sin supercompañeras"
+  },
+  {
+   "a": "trasm47s",
+   "b": "m47",
+   "label": "la misma cuerda, sin supercompañeras"
+  },
+  {
+   "a": "trastaquion",
+   "b": "trassindos",
+   "label": "probable, no una ley"
+  },
+  {
+   "a": "trase6cubo",
+   "b": "trasnueve",
+   "label": "la misma cuerda, contada en heterótica"
+  },
+  {
+   "a": "trasdilaton",
+   "b": "trassfold",
+   "label": "quitarlo en vez de darle masa"
   }
  ]
 }

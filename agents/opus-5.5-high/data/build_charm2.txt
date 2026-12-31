@@ -1,0 +1,27 @@
+build-charm2: outputs of agents/opus-5.5-high/scripts/build_charm2.py, string S2 (2026-12-31)
+
+data      490 distinct triples of values behind 1340 non-zero three-value terms (670 for each light Q); 42 fields; none has a cubic or root conflict inside
+flat      first point, five fields: X = {54: 2, 74: 1, 78: 1, 170: 1, 357: 1}; rank 5 (nothing free); no F condition to 13 fields.
+          Light up term through Higgs 314 (Q 28, 55 with u 309, 310); top through 413, 414; 314 not joined to them to five values
+classes 1 53 classes of (triple + Higgs bridge) with one u column: 1 with one-value bridges (Higgs 314, H_d 96), 52 with a two-value bridge (Higgs 120, H_d 81 or 96)
+quartic   7088 four-field terms among neutral fields, 4900 exclusion sets
+checks    class 0 (values 417, 340, 21, 26, 341): impossible, least X 0.1 or 0.001, with 5151 exclusion sets
+search    bounded list, classes 0 to 10 with charm and top u kept light: 0, 3 and 4 impossible; 5 flat to nine fields; the rest not decided in five tries
+          class 5 without that request: another flat point {24,58,89,170,189,212,268,270,341,351,355,359,393,407}, where 359 makes u 295 heavy: rejected
+POINT     X = {24: 1.433, 31: 1.767, 89: .433, 170: 2.767, 189: .1, 208: 1, 212: 1, 268: .233, 270: 3.2, 341: 4.867, 351: 2.433, 355: 2.433, 393: 1.333, 407: 1.767}
+freedom   14 fields, rank 13, one free size; X189 from 0 to 1/3, X89 = 1/3 + X189, X268 = 1/3 - X189, X24 = 4/3 + X189, X341 = 14/3 + 2 X189
+F         none to nine fields; allowed by charges and rule, not computed: 1 with ten fields, 6 with eleven, 8 with fourteen
+matrices  (413,81,189) N 1; (122,81,208,268) N 2.828; (120,81,212,268) N 2.805; (6,400,413) N 1
+          (28,295,120,24,89,341) N 61.2 +- 0.5; (55,295,120,...) N 48.7 +- 0.4; (28,292,122,...) 61.6; (55,292,122,...) 49.0
+line      X189   top    charm    charm/top
+          .0001  .707   1.1e-3   .0016
+          .0003  .703   1.9e-3   .0027
+          .001   .689   3.4e-3   .0050
+          .01    .558   9.1e-3   .016
+          .011   .548   9.4e-3   .017
+          .03    .412   1.3e-2   .030
+          .1     .230   1.7e-2   .072
+          .2     .128   2.0e-2   .16
+          .3     .053   2.3e-2   .44
+ranks 5   pairs left with up to five values: Q 1 of 1, u 2 of 5, d 5 of 14, Higgs (with L) 8 of 11 (one of them is needed), e 8 of 12
+checks    u d d: none without values, 4 with one value (31; u 400, the u of the top); Q d (L or H_d): 2 without values, 38 with one

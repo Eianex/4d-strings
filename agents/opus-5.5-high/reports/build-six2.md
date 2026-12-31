@@ -155,7 +155,7 @@ El tamaño sale de la carga anómala, como en build-eight: el mayor valor no pue
 - En el mínimo, h a = κ b = D ÷ 3, con D el primer término. Sale D⁵ = 9 Λ¹⁹ h κ y W = 5D ÷ 3.
 - Λ¹⁹ lleva e^(−S), con S = 8π²s = 2π/α. Luego **W va como e^(−S/5)**. Sin paridad era e^(−S/6).
 
-Con SO(8) pura, e^(−S/6), hay dos exponentes distintos. El equilibrio cae en S = 30 · ln(6B ÷ 5A), con A y B los números de delante. En (8,5,4), con x = 0,37, sale S ≈ 1; hace falta S ≈ 130. Con x = 0,001 saldría 125, pero D = 0 no lo permite. *La puerta existe y esta cuerda no pasa por ella.* `heuristic`
+Con SO(8) pura, e^(−S/6), hay dos exponentes distintos. El equilibrio cae en S = 30 · ln(6B ÷ 5A), con A y B los números de delante. En (8,5,4), con x = 0,37, sale S ≈ 31, o sea 1/α ≈ 5; hace falta S ≈ 157 para 1/α = 25. Con x ≈ 0,03 saldría, pero D = 0 no lo permite. (*Corregido en build-eights2: aquí ponía S ≈ 1 y x = 0,001, porque la cuenta usaba dos veces el coste de las masas de SU(8). La conclusión no cambia.*) *La puerta existe y esta cuerda no pasa por ella.* `heuristic`
 
 En (13,5,5) no encuentro el cuadrado con cuatro campos o menos en dos de sus paridades; en las otras dos mi programa no da respuesta.
 

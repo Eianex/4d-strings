@@ -1,4 +1,4 @@
-**LA LEY EN VIGOR. Cuarta edición, 31 de diciembre de 2026 (integración 96, R15200).** *Sustituye a la tercera, que se guarda entera en [core-law3](core-law3.md).*
+**LA LEY EN VIGOR. Cuarta edición, 31 de diciembre de 2026 (integración 96, R15200), con frases corregidas ese mismo día en la integración 97.** *Sustituye a la tercera, que se guarda entera en [core-law3](core-law3.md). La lista de frases cambiadas está en la sección 13; las condiciones siguen siendo 12.*
 
 - **Eslabón de la ley:** todos a la vez: los lados de 24 y de 12, los topes 26 y 10, y el 4, con *una* lista. **Decisión en 4D que cambia:** la premisa más rara, «la superficie es la misma para todos los observadores», ya no se impone. *Lo que la prueba usaba de ella sale de cómo tira la gravedad y de que las cuerdas se unen en un punto.*
 - **Impuesto:** 9 condiciones sobre la cuerda. **Extrapolado:** 3. **Medido justo donde la ley lo usa:** 0.
@@ -10,9 +10,9 @@
 > **Cuatro avisos, antes de leer.**
 >
 > 1. **La ley SELECCIONA el 4; no da una causa.** Dice que unos quarks como los nuestros no caben en otro número de dimensiones. No dice por qué el mundo es así.
-> 2. **No usa el 1/6.** La materia lo paga en una clase de cuerdas; es optativo (R15308) y no elige el 4.
+> 2. **No usa el 1/6.** Es una consecuencia optativa de pedir supersimetría (R15308, R15670; sección 1.6) y no elige el 4. *El espacio plano no obliga al 1/6.*
 > 3. **Todo se lee a orden más bajo,** salvo las cuentas de cargas de la 13. *Sin supersimetría, a un lazo el vacío tiene energía y falla la condición 3* (R15465): el espacio deja de ser plano. Nuestro mundo no enseña supersimetría.
-> 4. **Nadie de otro modelo ha leído la ley entera.** Lo leído está en la nota siguiente.
+> 4. **Nadie de otro modelo ha leído la ley entera.** Lo leído está en la nota siguiente. *Con las palabras de hoy la ha leído entera, como enemigo, un segundo lector de esta misma línea ([core-review24](core-review24.md)): se sostiene.*
 
 > **Lo que ha leído Astra, que es otro modelo, y nada más.** Primero, [core-partner](core-partner.md) 1.2, [core-review18](core-review18.md) sección 2 y [core-lasttwo](core-lasttwo.md) 1.2: favorable al mecanismo, con cuatro juntas por escribir. Después, las secciones 1, 2.3, 3.2 y 4 de [core-repair1](core-repair1.md), en su versión eb54aeed. Da por válida la 1 con la frase que hoy está en la condición 4, y la 2.3 con dos precisiones. Corrigió una ecuación de la 3.2, que no cambia la conclusión. En la 4 encuentra razonable el paso con sus hipótesis, y aportó varias pruebas. Por último, el punto 1b de la sección 4 en la versión e98fb351: favorable, con un salto que ella misma reparó. *No ha auditado el resto de core-repair1 ni de este texto, y no ha repetido el programa.* **No es una revisión de la ley.** En sus palabras: «No he revisado toda la ley». *Aparte,* leyó la sección 2 de [core-thirteen](core-thirteen.md) y encontró un hueco, hoy cerrado con hipótesis (R15582, R15583).
 
@@ -20,14 +20,14 @@
 
 ## Una página para el propietario
 
-**La ley en una frase.** *Si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada que interactúa poco y se une en un punto, y todos sus choques cumplen la relatividad, un mundo con quarks como los nuestros solo puede tener 4 dimensiones.*
+**La ley en una frase.** *Si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada que interactúa poco y se une en un punto, y todos sus choques cumplen la relatividad, un mundo con quarks como los nuestros solo puede tener 4 dimensiones grandes.* Con las condiciones de la lista, 1.1.
 
 **La ley en cuatro líneas.**
 
-1. **26.** La gravedad tira de la masa y del giro de toda cuerda, también de las pesadas (*medido en cosas ligeras; en las pesadas se deduce de la relatividad*). Como las cuerdas se unen en un punto, eso ata cada lado por separado. Con 4 dimensiones o más solo quedan dos clases: sitio 24 o sitio 12. Una posición ocupa 1. Caben 24, y 24 + 2 = **26**, como mucho.
+1. **26.** La gravedad tira de la masa y del giro de toda cuerda, también de las pesadas (*medido en cosas ligeras; en las pesadas se deduce de la relatividad*). Como las cuerdas se unen en un punto, eso ata cada lado por separado. Con 4 dimensiones o más solo quedan dos clases: sitio 24 o sitio 12. *Las reglas son dos: sitio = 24 × coste, y 2 × coste + giro propio = 2. Giro propio 0: coste 1, sitio 24. Giro propio 1: coste 1/2, sitio 12.* Una posición ocupa 1. Caben 24, y 24 + 2 = **26**, como mucho.
 2. **10.** Hay partículas que giran 1/2, como el quark. Piden un lado de 12. Allí cada posición trae pareja y ocupa 1 + 1/2 = 3/2. Caben 12 ÷ 3/2 = 8, y 8 + 2 = **10**, como mucho.
-3. **No 8.** En 8 dimensiones hay 6 posiciones a lo ancho, que ocupan 6 × 3/2 = 9. Quedan 12 − 9 = 3. El color tiene 8 portadores y pide 8 ÷ 2 = 4. *No cabe.* Va entero al otro lado. Y como todos los quarks pesan, a cada quark zurdo le toca un antiquark zurdo. Con las dos cosas, las cuentas de cargas no salen.
-4. **4.** La fuerza débil siente al quark zurdo rápido y a ningún antiquark zurdo rápido. En dimensiones impares no hay zurdos rápidos. En 10, 6 y 2 el antiquark tiene la misma mano que su quark. El 8 ya ha caído. Queda el **4**.
+3. **No 8.** En 8 dimensiones hay 6 posiciones a lo ancho, que ocupan 6 × 3/2 = 9. Quedan 12 − 9 = 3. Allí cada portador ocupa 1/2: en 3 caben 6, y el color tiene 8. *No cabe.* Va entero al otro lado, si es de 24. Si es de 12, tampoco cabe allí. Y como todo lo que tiene color pesa, salvo los gluones, a cada quark zurdo le toca un antiquark zurdo. Con las dos cosas, las cuentas de cargas no salen.
+4. **4.** La fuerza débil siente a un quark rápido que gira de cierta manera, y a ningún antiquark que vuele y gire igual. En 10, 6, 2 y en todas las impares, hay un antiquark que gira igual que el quark y la sentiría igual. El 8 ya ha caído. Queda el **4**.
 
 **Qué cambia respecto a la tercera edición.** Antes se imponía cómo ve la superficie *cualquier* observador. Ahora se parte de tres frases, y lo que hacía falta *sale* de ellas:
 
@@ -49,21 +49,21 @@
 
 *La cuenta depende de cómo se agrupen las frases.* Lo que de verdad desaparece son las reglas de superficie y la forma de los descartes.
 
-**¿Hay alguna cuerda que cumpla la lista?** *La lista no está vacía, a orden más bajo.* Una cuerda guardada, **M50-26**, la cumple en lo que se ha mirado. **Es un ejemplo, no una candidata:** da la misma masa a varios quarks, le sobran otros y lleva cargas raras (sección 1.5).
+**¿Hay alguna cuerda que cumpla la lista?** *La lista no está vacía, a orden más bajo.* Una cuerda guardada, **M50-26**, la cumple en lo que se ha mirado, con dos programas. **Es un ejemplo, no una candidata:** ninguno de sus quarks puede pesar más que la W, y el top pesa más del doble; y siempre lleva partículas con carga fraccionaria (sección 1.5).
 
 **Tu fórmula, 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4.** Sin cambios: *el 24 y el (1 + 2) son deducción, el (1 + 3) es descripción* (R14787; [core-law3](core-law3.md), sección 5).
 
 **Lo que no dice.** No explica *por qué* hay 4 dimensiones: compara nuestros quarks, medidos en 4, con otros mundos. *Hemos buscado una causa y no la tenemos.* La historia de cuerdas enrolladas, con nuestra intensidad, no lo es (R15486).
 
-**Lo que ha comprobado una máquina.** Escritas las frases como once hipótesis, Lean confirma que de ellas sale el 4. *Es la lógica y la aritmética, no la física* ([CoreLaw.lean](../../../lean/FourDStrings/CoreLaw.lean), `law_four`, comprobado en local, un archivo).
+**Lo que ha comprobado una máquina.** Escritas las frases como trece hipótesis, seis de ellas pasos hechos a mano, Lean confirma que de ellas sale el 4. *Es la lógica y la aritmética, no la física* ([CoreLaw.lean](../../../lean/FourDStrings/CoreLaw.lean), `law_four`, comprobado en local, archivo por archivo). *No comprueba esos seis pasos, y siete condiciones y F4 van metidas dentro de ellos (R15728).*
 
-**Confianza.** *Demostrado a mano con hipótesis, por partes. El borrador lo leyó entero un segundo lector de nuestra misma línea; los cambios de hoy, no todos. De otro modelo, solo lo que dice la nota de arriba.*
+**Confianza.** *Demostrado a mano con hipótesis, por partes. El borrador y esta edición los ha leído enteros un segundo lector de nuestra misma línea. De otro modelo, solo lo que dice la nota de arriba.*
 
 ---
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. Programa: [core_law4.py](../scripts/core_law4.py), menos de un segundo; salida: [core_law4.txt](../data/core_law4.txt). *El programa lleva la cuenta de quién usa qué, según una tabla escrita a mano. No demuestra los lemas.* Sin física nueva. No reclamo novedad.
 
-**Textos que junta:** core-partner, core-d8join, core-review15, core-review17, core-review18, core-lasttwo, core-attack2, core-review19, core-review20, core-four66, core-review21, core-balance y core-measured; y en esta edición core-repair1 @ 5a2fc821, core-thirteen @ c3861ee6 con core-review22 @ 5345a936, core-exists @ 91518f75, core-collide @ 6eba3a50, core-history @ cc3ced76 y core-flat @ 6b27a40d.
+**Textos que junta:** core-partner, core-d8join, core-review15, core-review17, core-review18, core-lasttwo, core-attack2, core-review19, core-review20, core-four66, core-review21, core-balance y core-measured; y en esta edición core-repair1 @ 5a2fc821, core-thirteen @ c3861ee6 con core-review22 @ 5345a936, core-exists @ 91518f75, core-collide @ 6eba3a50, core-history @ cc3ced76 y core-flat @ 6b27a40d. *Integración 97:* core-review24 @ 7c314525, cuya tabla manda en las palabras, core-facts @ 1c9b2cdd, core-lean2 @ 357edf82, core-review23 @ 734233c0, core-flatsix @ e18eb9fd y core-sumrule @ 83e21478.
 
 ## 1. La lista
 
@@ -84,11 +84,11 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 | **9** | los choques cumplen la relatividad | con cualquier masa y en cualquier D. *Que la gravedad tire de toda cuerda según su momento, y por igual del giro, se deduce* | **extrapolado** |
 | **11** | un observador muy rápido ve una suma de trozos | superficie local, sin escala propia, con longitud = p⁺; girar a lo ancho es una simetría | impuesto |
 | **12** | *tres* cuerdas se unen en un punto | un operador local fijo, sin marca, también con una cuerda corta de p⁺ pequeño *no nulo* | impuesto |
-| **13** | las cuentas de la mano cierran | en el primer efecto de un lazo que distingue la mano, los choques de las fuerzas sin masa también cumplen la 5, la 6 y la 9. *De ahí se deduce que las sumas de cargas cierran, contando lo que paga el campo de dos índices.* Solo se usa en D = 8 | impuesto |
+| **13** | las cuentas de la mano cierran | en el primer efecto de un lazo que distingue la mano, los choques de las fuerzas sin masa también cumplen la 5, la 6 y la 9. *De ahí se deduce que las sumas de cargas cierran, contando lo que pagan los campos neutros de dos índices. Con lados 24 + 12 hay exactamente uno (R15203); sin eso la 13 no quita el 8 (R15726).* Solo se usa en D = 8 | impuesto |
 
-**A qué orden se lee.** *Todo se lee a orden más bajo, salvo la 13. No se pide que el vacío aguante a un lazo.* Las dos cosas se pueden pedir a la vez: la energía del vacío va con g² y se apaga con la fuerza; una cuenta de cargas que no cierra no se apaga nunca. **Pero nuestro mundo no tiene fuerza cero, y sin supersimetría la 3 falla a un lazo** (R15465). Ninguna cuerda conocida aquí cumple la 3 más allá del orden más bajo con todo lo demás.
+**A qué orden se lee.** *Todo se lee a orden más bajo, salvo la 13. No se pide que el vacío aguante a un lazo.* Las dos cosas se pueden pedir a la vez: el empujón del vacío cumple la relatividad por sí solo y no toca la cuenta (R15586). Una cuenta que no cierra la incumple por floja que sea la fuerza. **Pero nuestro mundo no tiene fuerza cero, y sin supersimetría la 3 falla a un lazo** (R15465). Ninguna cuerda conocida aquí cumple la 3 más allá del orden más bajo con todo lo demás.
 
-**Si alguien pide la 3 a un lazo, término a término, con lados 24 y 12, está pidiendo supersimetría** (R15620, R15621, un autor, sin revisar). *Por eso no se pide.* Tampoco serviría para deducir el orden del giro: con una supersimetría común valen el 3, el 4 y el 6. Queda sin excluir una energía que dé cero al sumar términos que no son cero; no conocemos ningún ejemplo en D = 4.
+**Si alguien pide la 3 a un lazo, término a término, con lados 24 y 12, está pidiendo supersimetría** (R15620, R15621; segunda derivación de la misma línea, R15660: *es lo mismo dicho de otra manera*). *Por eso no se pide.* Tampoco serviría para deducir el orden del giro: con una supersimetría común valen el 3, el 4 y el 6. Queda sin excluir una energía que dé cero al sumar términos que no son cero; no conocemos ningún ejemplo en D = 4.
 
 **Debajo de la tabla, para leerla bien:**
 
@@ -109,25 +109,34 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 
 | | Hecho | Marca | Dónde trabaja |
 |---|---|---|---|
-| **F1** | los quarks giran 1/2 | observado | tope 10 y D = 8 |
-| **F2** | la W siente al quark zurdo rápido y a ningún antiquark zurdo rápido | observado | 4 contra impares, 2, 6, 10; y el 8 |
-| **F3** | color SU(3) y débil SU(2). Todos los quarks pesan, y el color sigue entero. Color con mano, solo 3 y 3̄ | observado | solo el 8 |
-| **F4** | quarks y W pesan poco, *pero no cero,* frente a la cuerda; F2 y F3 se leen con la débil sin romper | extrapolado | solo el 8 |
+| **F1** | los quarks giran 1/2: en cada plano, +1/2 o −1/2 | observado | tope 10 y D = 8 |
+| **F2** | a gran velocidad hay giros con los que la débil siente a algún quark, y giros con los que no. Con los primeros no siente a ningún antiquark que vuele y gire igual, ni a otra cosa con color. *Se mira lo que no pesa antes de que la débil se rompa* | observado; mejor en el quark que en el antiquark | 4 contra impares, 2, 6, 10; y el 8 |
+| **F3** | color SU(3) y débil SU(2). Todo lo que tiene color, salvo los gluones, tiene masa propia, y el color sigue entero | observado | solo el 8 |
+| **F4** | quarks y W pesan, pero muchísimo menos que la cuerda: entre dos W la gravedad tira 10³³ veces menos que la débil. *A la energía de la cuerda,* la débil no es mucho más floja que la nuestra allí. F2 y la cuenta de quarks se leen antes de que la débil se rompa; las masas, después | el cociente, medido; la fuerza en la cuerda, extrapolada | solo el 8 |
 
-**De F3 sale la igualdad (R15405).** *De que todos pesan sale que hay tantos quarks como antiquarks zurdos: cada masa junta uno con otro.* El color queda entero cuando la débil se rompe, así que la cuenta vale también antes. En 4 dimensiones, además, lo obligan las cuentas. En 8, no: una cuerda publicada, sin taquiones, tiene 3 dobletes y 36 quarks zurdos sin pareja (R15403).
+**Debajo de F2 (R15680 a R15682, R15760 a R15762).** *Mano* es el nombre de esa clase de giros. En D par hay dos, y las separa el producto de los signos de todos los planos que cruzan el vuelo. En D impar hay una.
+
+- La mitad del antiquark se toma del antiquark top (−0,79 ± 0,16, contra +0,91 ± 0,10 del top). No se toma de «la antipartícula cambia de mano», que es falso en 6 y 10.
+- F2 no se debe leer como «todos giran hacia el mismo lado»: eso ya es contar 2 direcciones a lo ancho.
+- Leída sobre *todos* los estados es falsa en toda cuerda: entre las vibraciones pesadas hay quarks de las dos manos. Por eso dice de qué lista habla.
+
+**Debajo de F3 (R15683).** El color entero está medido solo hasta unos pocos MeV, el tamaño de la masa del up. La conservación de la carga eléctrica da la misma igualdad por otro camino. *Masa propia:* no la que da el color al encerrar al quark; con esa, vuelve el 8.
+
+**De F3 sale la igualdad (R15405).** *De que toda la materia con color pesa sale que hay tantos quarks como antiquarks zurdos: cada masa junta uno con otro* (el álgebra, en Lean: `balance_of_masses`, R15724). El color queda entero cuando la débil se rompe, así que la cuenta vale también antes. En 4 dimensiones, además, lo obligan las cuentas. En 8, no: una cuerda publicada, sin taquiones, tiene 3 dobletes y 36 quarks zurdos sin pareja (R15403).
 
 *Límites del ejemplo:* es la cuerda SU(9) × SU(9) de D = 8 en una dirección plana, a primer orden; su contenido no se ha recalculado; allí la débil va dentro de un SU(3); el dilatón no está quieto; y lejos de ese punto otros campos sí bajan. *Basta para ver que hace falta algún dato, no para llamarla mundo.*
 
-**F4 tiene margen (R15584, estimación).** Un campo que se desplaza podría pagar la suma de D = 8 si da masa a la W. Con la fuerza que medimos, eso pide una W por encima de unas 3 · 10⁻⁵ masas de cuerda, más o menos un factor diez. La real está unas 16 potencias de diez por debajo.
+**F4 tiene margen (R15584, estimación).** Un campo que se desplaza podría pagar la suma de D = 8 si da masa a la W. Con la fuerza que medimos, eso pide una W por encima de unas 3 · 10⁻⁵ masas de cuerda, más o menos un factor diez. La real está unas 16 potencias de diez por debajo. *La cuerda no se ha visto: solo se han descartado las que pesan menos de unos 8 · 10³ GeV, y el paso del 8 pide más de 3 · 10⁶ (R15685).* Su masa sale de la 1, 2, 7 y 8: (m_W/M)² es, salvo un número pequeño, la gravedad entre dos W dividida por su fuerza débil, en cualquier D (R15763). *No se compara la fuerza a la energía de la W:* en D > 4 sería minúscula, y esa frase daría el 4 sola (R15764).
 
-**Ninguno de los cuatro supone el 4 (R15326).** Juntos dicen «nuestros quarks, tal como son». *F4 no entra en la cuenta de ninguna edición.* Llevar F1 a F4 a otra D es comparar mundos, no dar una causa.
+**Ninguno de los cuatro supone el 4, leídos con estas palabras (R15326, R15688).** Un físico de 8 dimensiones podría ver cada uno por separado, y no los cuatro a la vez. Juntos dicen «nuestros quarks, tal como son». *F4 no entra en la cuenta de ninguna edición.* Llevar F1 a F4 a otra D es comparar mundos, no dar una causa.
 
 ### 1.3 Qué vuelve si quito una
 
 | Quito | Quedan sin excluir |
 |---|---|
 | 1, 2, 4, 5, 7, 11 o 12 | 4, 8, 12, 16, 20, 24… *(para la 12, un ejemplo sobre el papel: 18 + 6, no 6 + 6)* |
-| 3, 9 o F2 | la mano deja de servir: desde 2 |
+| 3 o 9 | la mano y los topes dejan de servir: todas desde 2 |
+| F2 | de 2 a 10: los topes siguen (R15766) |
 | 6 | 2, 4, 6, 8 y 10 |
 | 8, o F1 | 4, 8, 12, 16, 20 y 24 |
 | 13, F3 o F4 | 4 y 8 |
@@ -140,27 +149,43 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 
 1. **Con lados 24 + 12.** El color no cabe en el de 12: pide 4 y hay 3. Va entero en el de 24.
 2. **El campo que paga** lee el nivel del lado izquierdo *menos* el del derecho, porque cambia de signo al cambiar los lados (R15380). «4 > 3» hace falta para que el color de un lado no se reste del color del otro.
-3. Con tantos quarks como antiquarks zurdos, color³ × débil² vale 1/12 por familia y nadie lo paga (R15126). *Usa la 13 y que ese campo sea uno solo.* **Esta es la prueba.**
+3. Con tantos quarks como antiquarks zurdos, color³ × débil² vale 1/12 por familia y nadie lo paga (R15126), porque pagar algo con color³ estropearía color⁵, que ya suma cero. *Usa la 13 y que ese campo sea uno solo.* **Esta es la prueba.**
 4. *Un control, solo en 24 + 12 (R15382, heurístico):* el giro propio tiene nivel 0 en un lado y 1 en el otro. La resta no es cero, 0 − 1 = −1, y la suma no se paga, viva donde viva el color. **Pide algo que no está en la lista:** que cierre también la suma con curvatura, tomada de la literatura con el lazo de la cuerda completo (R15524).
-5. **Con lados 12 + 12 (R15323):** el lado que da el giro 1/2 al quark no lleva ninguna fuerza no abeliana (R15260). En el otro, el color pide 4 y caben 3. Repartido entre los dos, su parte par sería una fuerza no abeliana que ocupa un lado (lema de Astra, R14666); en ese lado no quedarían los estados de giro 1/2 sin masa que esos portadores necesitan. *Aquí no se usa la 13.*
+5. **Con lados 12 + 12 (R15323):** el color entero no cabe en ningún lado: pide 4 y hay 3. Repartido, su parte par es una fuerza no abeliana en un lado con estados sin masa de giro 1/2 (lema de Astra, R14666), y R15260 lo prohíbe. *Aquí no se usa la 13.*
 
-*Lean comprueba 1 a 4 y, para 12 + 12, el camino anterior:* tres portadores cuestan 3/16 y hay 1/8. Las tres frases del punto 5 están solo a mano.
+*Lean comprueba el camino de la edición, también el punto 5 (`no_twelve_twelve`, `no_split`). R15260 y R14666 entran como hipótesis.*
 
-### 1.5 La lista no está vacía, a orden más bajo: M50-26 (R15460 a R15468)
+### 1.5 La lista no está vacía, a orden más bajo: M50-26 (R15460 a R15468, R15700 a R15709)
 
-*Una ley que ninguna cuerda pudiera cumplir sería cierta y no serviría de nada.* **M50-26** es una hija guardada de M50, sin supersimetría, en 4 dimensiones.
+*Una ley que ninguna cuerda pudiera cumplir sería cierta y no serviría de nada.* **M50-26** es una hija guardada de M50, sin supersimetría, en 4 dimensiones. *Una cuerda guardada, M50-26, cumple a orden más bajo lo que se ha mirado de la lista, comprobado con dos programas. Sin mirar: el acoplo regular de la 2. Es un ejemplo: sus quarks pesan menos que la W, y trae cargas fraccionarias.*
 
 | | |
 |---|---|
-| Hechos F1 a F4 | los cuatro, en un mismo punto exacto a nivel árbol. Pesan 48 de 48 estados con color; el color queda entero y el fotón sin masa |
-| Calculado | espectro, cargas, masas y sumas de cargas. *Un autor, un código, que es el de M50* |
-| A mano | la 4, la 6, la 9, la 12 y un paso de la 5 y la 11, en los sectores girados |
-| **Sin mirar** | la frase nueva de la 2, el tirón regular. *Este ejemplo se cerró antes de escribirla.* La frase nueva de la 4 la cumplen los giros interiores (core-repair1, 1) |
+| Hechos F1 a F4 | los cuatro, también con las palabras nuevas, en un mismo punto exacto a nivel árbol. Pesan 48 de 48 estados con color, y son (8 + 8) × 3: solo quarks y antiquarks. El color queda entero y el fotón sin masa |
+| Calculado | espectro, cargas y masas, con dos programas. *Independientes solo en parte:* el segundo se escribió aparte, conociendo los resultados; su primera definición de la cuerda dio 0 dobletes de quarks, y entonces miró la del primero (R15700) |
+| A mano | la 4, la 6, la 9, la 12 y un paso de la 5 y la 11. *Es un orbifold corriente, simétrico, y esos pasos son en gran parte los conocidos* (R15708) |
+| **Sin mirar** | la frase nueva de la 2, el tirón regular (R15709). La frase nueva de la 4 la cumplen los giros interiores (core-repair1, 1) |
 | La 13 | sus sumas *no son cero*: cierran, porque paga el campo de dos índices |
 
-**Ejemplo, no candidata.** Los tres quarks de arriba pesan igual, y los tres de abajo también; sobran dos parejas de quarks; las partículas sin color llevan cargas como 0,056. *Y sin supersimetría la 3 falla a un lazo.* **No deduce el 4:** ya se había elegido en 4.
+**La cuerda, definida (R15700).** El desplazamiento es (X, X), con X = (−1, 1, 1, 1, 1, 1, 3, 9)/12 en cada E₈; a la derecha gira (1, 1/3, 1/3, −2/3), donde el 1 es el signo de los fermiones; y la línea es la guardada en la fila 26, en el primer plano. *Los totales, 504 y 912, no bastan para identificarla.*
+
+**Ejemplo, no candidata, por dos razones que no se pueden arreglar con esas líneas:**
+
+1. *Ningún quark pesa más que la W.* La mitad de los estados con color pesa m₁ y la otra mitad m₂, y M_W² = m₁² + m₂² (R15703, a nivel árbol). El top pesa 173 GeV y la W, 80.
+2. *Siempre hay partículas sin color con carga fraccionaria:* tercios, o algo peor (R15706).
+
+Además sobran dos parejas de quarks. *Y sin supersimetría la 3 falla a un lazo.* **No deduce el 4:** ya se había elegido en 4.
 
 **M1 no sirve de ejemplo exacto (R15467).** En su punto simétrico falla F2, por un doblete espejo; con valores encendidos solo está resuelta hasta un orden finito.
+
+### 1.6 Consecuencias optativas, fuera de la lista
+
+**El 1/6 (R15660 a R15670).** *Si además la cuerda, antes de encender sus valores, compensa bosones y fermiones en cada nivel, entonces es supersimétrica: tiene una sola supercarga, las fuerzas pagan 0, y el Higgs y los quarks pagan 1/6.*
+
+- «Compensa en cada nivel» se pone. No es lo que se mide, y hoy es falso: nadie ha visto compañeros de la misma masa. **No se escribe «el espacio plano obliga al 1/6».**
+- No salen de ahí el orden del giro, ni 1/72 y 1/144, ni el 4. Como condición quitaría el ejemplo M50-26 (R15671).
+
+**Una suma sobre todas las partículas (R15600 a R15611).** Bosones menos fermiones, ligeros y pesados, con un freno que se afloja, da −240 × N en D = 4 con lados 24 + 12; en M50, −480. *Hipótesis:* toro completo, espectro discreto, y que lo único que crezca sea N q⁻¹. **No elige el 4:** hay un número así para 6, 8 y 10. En M50-26 no está demostrada.
 
 ## 2. La tercera edición, línea a línea
 
@@ -283,7 +308,7 @@ Laddha y Sen, [arXiv:1706.00759](https://arxiv.org/abs/1706.00759), resumen, int
 | 11 | una cuerda buena que un observador rápido no pueda cortar en trozos |
 | 12 | una cuerda buena que se una en una zona y no en un punto |
 | 13 | un mundo relativista en el que las cargas no cierren ni con lo que paga el campo de dos índices |
-| F1 a F4 | un quark sin masa, un antiquark zurdo rápido que sienta la W, otra materia de color de una mano, o una W tan pesada como la cuerda |
+| F1 a F4 | un quark sin masa, un antiquark que vuele y gire como el quark y sienta la W, otra materia con color que sienta la débil con ese giro, o una W tan pesada como la cuerda |
 | **La ley entera** | *una cuerda que cumpla la lista en D = 8, o con un lado que no sea de 24 ni de 12* |
 
 Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con teoría. *No ver nada no confirma la ley.*
@@ -293,7 +318,7 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 1. **No quedan juntas abiertas en el paso 1.** Sin segundo lector: las secciones 2.1, 2.2, 3.1, 5 y 6 de core-repair1, y su programa.
 2. En el paso 1: el tirón sobre cuerdas pesadas (R15421) y {G, G} = 2T (R15322).
 3. En el 8: el camino corto de 12 + 12 (R15323) y las secciones 3 a 5 de core-review22. *Quién puede pagar cuando hay un lazo de materia del lado de tres fuerzas se cierra con la cuerda, no con los choques.*
-4. En el ejemplo: si la unión de dos cuerdas giradas es el mismo operador en todos los sectores cuando el giro mueve distinto los dos lados (core-exists, 2.1), y la frase nueva de la 2.
+4. En el ejemplo: la frase nueva de la 2 (R15709). *La unión de cuerdas giradas es la habitual, porque el giro mueve igual los dos lados (R15708).*
 5. **La ley entera, por otro modelo.**
 
 ## 9. Límites
@@ -302,8 +327,8 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 - La 2, la 4, la 11 y la 12 dicen a mano qué es la cuerda. La regularidad de la 2 se pone.
 - El programa usa la tabla que escribí. Si a un lema le falta una condición, no lo ve. *Pasó con la 9 en la mano:* la vio core-review19.
 - **¿Choques en vez de superficie? No, por ahora (R15544).** Los teoremas publicados que dan una fórmula única son para partículas sin giro. El factor de giro del gravitón se pone a mano, y por él entran el 26 y el 10. Saldrían tres condiciones y entrarían cuatro.
-- **Lean no se ha tocado,** y sus frases no son ya, palabra por palabra, las de esta edición. Quedan abiertas: `HPays` supone que las sumas cierran con un solo campo, y aquí eso se deduce de la 13 y de los lados 24 + 12; su comentario lo llama «condición 12» y es la 13. `law_four_gravity` supone además que cierra la suma con curvatura, que no está en la lista. `HCloses` cita la condición 10, que se deduce, y le faltan en el comentario la 2 y la 12. `HBalance` sale de F3.
-- **Ejecutado al integrar:** `core_law4.py`, los programas de los siete informes del cimiento que entran con ella y `ruff`. *Ni pytest completo ni Lean.*
+- **Lean dice ya lo que dice esta edición (R15720 a R15728),** con trece hipótesis y tres frases en los tipos. *Seis son pasos a mano que la máquina recibe hechos:* la ecuación del paso 1, el teorema de las antipartículas, que todo quepa, dónde viven los gluones, R15260 y el campo único. La primera reúne nueve filas de la lista: es el punto con más peso y menos vigilancia. Para F2 usa la palabra «zurdo», no la definición nueva.
+- **Ejecutado en la integración 97:** `core_law4.py`, `core_facts.py`, `core_review23.py`, `core_review24.py`, `core_flatsix.py`, `core_sumrule.py`, `core_sumrule_close.py` y los dos archivos de Lean, uno a uno. **En la 96:** `core_law4.py`, los programas de los siete informes del cimiento que entran con ella y `ruff`. *Ni pytest completo ni Lean.*
 
 ## 10. Registro
 
@@ -316,13 +341,15 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 | R15204 | Premise 3 does not vanish for free: one fast observer alone asks less, but with the pull of gravity, the extraction by modes and pointlike joining at small nonzero momentum the own turn and push of each side are rebuilt on physical strings; the full premise, for every observer, is not shown and not used | heuristic |
 | R15205 | Whatever the fate of step 1, the third edition can drop lemmas 1 and 2, parity and non-mixing for 24 + 12 in D = 8 and use that colour needs 4 against 3; premise 3 then works only in step 1 | symbolic, given R15160 to R15163 |
 
-*R15206, la pregunta por la covariancia general, está contestada (R15242).* **Cambios de estado:** R14792 (tercera edición) y R15128 pasan a sustituidas, por R15200 y R15201. **Nuevos en esta integración:** R15460 a R15468, R15480 a R15487, R15500 a R15510, R15520 a R15526, R15540 a R15545 R15580 a R15587 y R15620 a R15627.
+*R15206, la pregunta por la covariancia general, está contestada (R15242).* **Cambios de estado:** R14792 (tercera edición) y R15128 pasan a sustituidas, por R15200 y R15201. **Nuevos en esta integración:** R15460 a R15468, R15480 a R15487, R15500 a R15510, R15520 a R15526, R15540 a R15545, R15580 a R15587 y R15620 a R15627. **En la integración 97:** R15600 a R15611, R15660 a R15671, R15680 a R15688, R15700 a R15709, R15720 a R15728 y R15760 a R15767.
 
 **Mapa:** ninguna cuerda cambia de estado por la ley. M50-26 entra como ejemplo de la lista.
 
 ## 11. Siguiente paso
 
-*Una pregunta del cimiento:* qué mantiene plano el espacio a un lazo sin supercompañeras. Es donde falla la condición 3, y sin eso la ley solo habla de cuerdas a orden más bajo. *Contestado en parte:* término a término, en 24 + 12, solo la supersimetría (R15620 a R15627, [core-flat](core-flat.md)). *En marcha, sin conclusiones: `core-flatsix` y `core-sumrule`.* Aparte, que otro modelo lea la lista entera.
+*Que otro modelo lea la lista entera,* empezando por la ecuación del paso 1: qué fila se usa en cada línea. *En marcha, sin conclusiones: `core-rows`,* que lo mira desde esta línea, y `core-far`, que estudia otro camino hacia D ≤ 4 (R15765, heurístico, **no propuesto para la ley**).
+
+*Contestado:* qué mantiene plano el espacio a un lazo. Término a término, en 24 + 12, solo la supersimetría (R15620 a R15627, R15660). No obliga al 1/6 en nuestro mundo (R15670).
 
 ## 12. Qué cambió en la cuarta edición
 
@@ -350,3 +377,27 @@ Las filas 3, 6, 9 y F1 a F4 se prueban con experimentos. Las demás, solo con te
 6. **La causa del 4.** core-history cierra las cuerdas enrolladas, no toda historia. *No se escribe «ninguna historia puede serlo».*
 
 *De antes, y sigue igual:* F3 dice «todos los quarks pesan» (core-balance), D ≥ 4 es un aviso y no una condición (core-review19), y para 12 + 12 va el camino más corto (R15323), que Lean no ha visto.
+
+## 13. Frases corregidas el 31 de diciembre de 2026 (integración 97)
+
+*Donde los informes no coincidían manda la tabla de [core-review24](core-review24.md), sección 6. La cuenta no cambia: 12 condiciones, 9 impuestas (1, 2, 4, 5, 7, 8, 11, 12 y 13) y 3 extrapoladas (3, 6 y 9). Contada otra vez a mano y con `core_law4.py`.*
+
+| Sitio | Decía | Dice | De |
+|---|---|---|---|
+| Frase grande | «4 dimensiones» | «4 dimensiones *grandes*», con las condiciones de 1.1 | core-review24 |
+| Página, línea 1 | dos clases de lado, sin razón | las dos reglas que las dan | core-review24 |
+| Página, línea 3 | el color «va entero al otro lado» | solo si es de 24; si es de 12, tampoco cabe | core-review24 |
+| Página, línea 4 | «en dimensiones impares no hay zurdos rápidos» | en 10, 6, 2 y las impares hay un antiquark que gira igual que el quark | core-review24 |
+| Página, máquina | once hipótesis | trece, seis de ellas pasos a mano | core-lean2 |
+| 13 | lo que paga *el* campo | los campos neutros de dos índices; en 24 + 12, exactamente uno | core-lean2 |
+| Orden de lectura | la energía del vacío «se apaga con la fuerza» | cumple la relatividad por sí sola y no toca la cuenta | core-review24 |
+| F1 | giran 1/2 | en cada plano, +1/2 o −1/2 | core-facts |
+| F2 | la W siente al quark zurdo rápido y a ningún antiquark zurdo rápido | mismo vuelo y mismo giro: a algún quark sí, a ningún antiquark ni a otra cosa con color; y de qué lista habla | core-review24, core-facts, core-lean2 |
+| F3 | todos los quarks pesan; color con mano, solo 3 y 3̄ | todo lo que tiene color, salvo los gluones, tiene masa propia | core-facts, core-lean2 |
+| F4 | pesan poco frente a la cuerda | gravedad entre dos W, 10³³ veces menor; la fuerza se compara en la cuerda | core-review24 |
+| 1.3, F2 | «desde 2» | de 2 a 10 | core-review24 |
+| 1.4, punto 3 | nadie lo paga | por qué: estropearía color⁵ | core-review24 |
+| 1.4, punto 5 | el lado del giro 1/2 no lleva fuerza no abeliana | el color entero no cabe en ninguno; repartido, lo prohíbe R15260 | core-lean2 |
+| 1.5 | un código; cargas como 0,056 | dos programas, en parte independientes; quarks por debajo de la W; fracciones obligadas | core-review23 |
+| 1.6 | – | el 1/6 y la suma −240 N, como consecuencias optativas | core-flatsix, core-sumrule |
+| 7, F1 a F4 | otra materia de color de una mano | otra materia con color que sienta la débil con ese giro | core-review24 |

@@ -4,6 +4,8 @@
 
 # core-m50: la cuerda que sale de la ley
 
+> **Nota del 31 de diciembre de 2026, integración 97.** Su suma de bosones menos fermiones sobre todas las masas es −480, no cero, en el punto E₆ y sin líneas ([core-sumrule](core-sumrule.md), R15610).
+
 Línea opus-5.5-high (Opus 5.6), 29 de diciembre de 2026. IDs R11100 a R11111, solo propuestas. Rama `opus-5.5-high/core-m50`. Un autor, sin revisar. Programas: [core_m50.py](../scripts/core_m50.py) (listas, media hora) y [core_m50_energy.py](../scripts/core_m50_energy.py) (energía, dos minutos). Salidas: [core_m50.txt](../data/core_m50.txt) y [core_m50.json](../data/core_m50.json).
 
 ## 1. En una página

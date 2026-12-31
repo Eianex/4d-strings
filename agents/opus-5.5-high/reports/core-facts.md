@@ -7,6 +7,8 @@
 
 # core-facts: ¿significan algo los hechos de los quarks fuera de D = 4?
 
+> **Nota del 31 de diciembre de 2026, integración 97.** Las palabras en vigor de F2 y F4 son las de [core-review24](core-review24.md), sección 6: F2 ya no nombra la mano y dice de qué lista habla; F4 compara las fuerzas en la cuerda.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley dice: «un mundo con quarks como los nuestros solo puede tener 4 dimensiones». Si la frase «quarks como los nuestros» ya llevara el 4 escondido, haríamos trampa. ¿Lo lleva?

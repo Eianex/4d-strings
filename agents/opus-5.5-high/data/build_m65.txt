@@ -1,0 +1,158 @@
+== list
+M65 label [1, 1, 0, 28, 53, 0] ; hidden pairs of shifts in the second E8, one per orbit: 95
+{'first shift closes': 29, 'all close': 3, 'strings': 9, 'three families': 2, 'three families and both joins': 2}
+   pair 2 phase 0 net (0, 0, 0, 0, 0) joins True SO(14) | h1.h1, h2.h2, h1.h2 in 1/9: [0.0, 4.0, 0.0] | left by each shift alone SU(9) , SO(14) | index, least, ours without partner [(0, 0, {}), (27, 0, {}), (27, 0, {})]
+   pair 2 phase 1 net (0, 0, 0, 0, 0) joins True SO(14) | h1.h1, h2.h2, h1.h2 in 1/9: [0.0, 4.0, 0.0] | left by each shift alone SU(9) , SO(14) | index, least, ours without partner [(0, 0, {}), (27, 0, {}), (27, 0, {})]
+   pair 2 phase 2 net (0, 0, 0, 0, 0) joins True SO(14) | h1.h1, h2.h2, h1.h2 in 1/9: [0.0, 4.0, 0.0] | left by each shift alone SU(9) , SO(14) | index, least, ours without partner [(0, 0, {}), (27, 0, {}), (27, 0, {})]
+   pair 53 phase 0 net (3, 3, 3, 3, 3) joins True SU(6) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 3.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 18, {}), (27, 13, {'L': 6, 'd': 12, 'e*': 6}), (9, 6, {'d*': 6, 'e': 6})]
+   pair 53 phase 1 net (12, 12, 12, 12, 12) joins False SU(6) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 3.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 18, {}), (27, 22, {'L': 18, 'd': 18}), (9, 7, {'d': 6, 'L': 6})]
+   pair 53 phase 2 net (3, 3, 3, 3, 3) joins True SU(6) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 3.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 18, {}), (27, 12, {'L': 12, 'd': 6, 'e': 6}), (9, 4, {'e*': 6, 'L*': 6})]
+   pair 70 phase 0 net (6, 6, 6, 6, 6) joins True SO(8) x SU(3) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 0.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 0, {}), (27, 25, {'d*': 3, 'L*': 3, 'L': 6, 'd': 6, 'u': 3, 'Q': 3, 'e': 3}), (27, 15, {'L': 12, 'd': 12}), (9, 0, {})]
+   pair 70 phase 1 net (6, 6, 6, 6, 6) joins True SO(8) x SU(3) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 0.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 0, {}), (27, 25, {'d*': 3, 'L*': 3, 'L': 6, 'd': 6, 'u': 3, 'Q': 3, 'e': 3}), (27, 15, {'L': 12, 'd': 12}), (9, 0, {})]
+   pair 70 phase 2 net (6, 6, 6, 6, 6) joins True SO(8) x SU(3) | h1.h1, h2.h2, h1.h2 in 1/9: [6.0, 4.0, 0.0] | left by each shift alone E6 x SU(3) , SO(14) | index, least, ours without partner [(18, 0, {}), (27, 25, {'d*': 3, 'L*': 3, 'L': 6, 'd': 6, 'u': 3, 'Q': 3, 'e': 3}), (27, 15, {'L': 12, 'd': 12}), (9, 0, {})]
+net (Q, u, d, L, e), hidden forces of the second E8:
+   3 ((0, 0, 0, 0, 0), True, 'SO(14)')
+   3 ((6, 6, 6, 6, 6), True, 'SO(8) x SU(3)')
+   2 ((3, 3, 3, 3, 3), True, 'SU(6)')
+   1 ((12, 12, 12, 12, 12), False, 'SU(6)')
+== all two.pkl
+strings 72594 ; both joins and as many Q, u, d, L, e: copy 2 in, net families, hidden block
+   E6 0 E6 : 54
+   E6 0 E7 : 486
+   E6 0 SO(14) : 162
+   E6 0 SU(7) : 108
+   E6 0 SU(9) : 324
+   E6 1 SU(7) : 54
+   E6 2 SO(10) x SU(2) : 216
+   E6 2 SO(12) : 54
+   E6 3 SU(4) x SU(4) : 108
+   E6 3 SU(6) : 36
+   E6 4 SO(10) x SU(2) : 108
+   E6 4 SO(12) : 54
+   E6 4 SU(3) x SU(6) : 162
+   E6 4 SU(4) x SU(4) : 108
+   E6 6 E6 : 216
+   E6 6 E6 x SU(3) : 324
+   E6 6 SO(8) x SU(3) : 126
+   E6 6 SU(3) x SU(6) : 162
+   E6 6 SU(6) : 72
+   second E8 0 E6 : 1728
+   second E8 0 SO(8) : 288
+   second E8 0 SU(2) x SU(2) x SU(2) : 54
+   second E8 0 SU(3) : 108
+   second E8 0 SU(3) x SU(3) : 288
+   second E8 0 SU(3) x SU(3) x SU(3) : 162
+   second E8 0 SU(4) : 162
+   second E8 0 SU(6) : 576
+   second E8 1 SU(2) x SU(2) x SU(2) : 54
+   second E8 1 SU(3) x SU(3) : 216
+   second E8 1 SU(4) : 324
+   second E8 1 SU(6) : 216
+   second E8 2 SU(2) x SU(2) x SU(2) : 108
+   second E8 2 SU(3) x SU(3) : 378
+   second E8 2 SU(4) : 324
+   second E8 2 SU(6) : 432
+   second E8 3 SU(3) : 36
+   second E8 3 SU(3) x SU(3) : 360
+   second E8 4 SO(8) : 378
+   second E8 4 SU(2) x SU(2) x SU(2) : 108
+   second E8 4 SU(3) x SU(3) : 270
+   second E8 4 SU(3) x SU(3) x SU(3) : 162
+   second E8 4 SU(4) : 1080
+   second E8 5 SU(2) x SU(2) x SU(2) : 108
+   second E8 5 SU(3) x SU(3) : 54
+   second E8 5 SU(4) : 216
+   second E8 5 SU(6) : 108
+   second E8 6 E6 : 108
+   second E8 6 SU(2) x SU(2) x SU(2) : 54
+   second E8 6 SU(3) : 126
+   second E8 6 SU(3) x SU(3) : 432
+   second E8 6 SU(4) : 162
+   second E8 7 SU(2) x SU(2) x SU(2) : 54
+   second E8 7 SU(4) : 216
+   second E8 8 SU(4) : 54
+   second E8 9 SU(6) : 72
+   second E8 10 SU(4) : 54
+   second E8 10 SU(6) : 324
+   second E8 12 E6 : 162
+   second E8 12 SO(8) : 126
+   second E8 12 SU(3) x SU(3) : 90
+   second E8 12 SU(6) : 54
+== inside
+   SU(3) x SU(3) | C [3, 3] | T of all [18.0, 18.0] | T without partner [18.0, 18.0] | T per C after the eaten part [5.0, 5.0] | b when the rest is heavy [-9.0, -9.0]
+   SU(4) x SU(2) | C [4, 2] | T of all [18.0, 18.0] | T without partner [12.0, 12.0] | T per C after the eaten part [4.0, 7.0] | b when the rest is heavy [0.0, -6.0]
+   SU(3) x SU(2) | C [3, 2] | T of all [18.0, 18.0] | T without partner [12.0, 9.0] | T per C after the eaten part [5.0, 7.0] | b when the rest is heavy [-3.0, -3.0]
+   SU(2) x SU(2) | C [2, 2] | T of all [18.0, 18.0] | T without partner [0.0, 0.0] | T per C after the eaten part [7.0, 7.0] | b when the rest is heavy [6.0, 6.0]
+   Sp(4) x SU(2) | C [3.0, 2] | T of all [18.0, 18.0] | T without partner [0.0, 0.0] | T per C after the eaten part [5.0, 7.0] | b when the rest is heavy [9.0, 6.0]
+   Sp(6) | C [4.0] | T of all [18.0] | T without partner [0.0] | T per C after the eaten part [4.0] | b when the rest is heavy [12.0]
+== symplectic
+weights {-1: 72, 2: 90}
+no parity asked, singlets and 15s on: extra U(1)s left by D = 0 6
+no parity asked, singlets, 15s and 6bars (one component each, U(1) charges only) on: extra U(1)s left by D = 0 0
+   768 parities: joins 3 15s even/odd 4 2 6bars (4, 8) 6bar without partner 0 a 15 can be on True extra U(1)s left 7 ; one: 795138
+   768 parities: joins 2 15s even/odd 4 2 6bars (4, 8) 6bar without partner 0 a 15 can be on True extra U(1)s left 7 ; one: 795150
+   128 parities: joins 6 15s even/odd 6 0 6bars (12,) 6bar without partner 0 a 15 can be on True extra U(1)s left 7 ; one: 1851406
+== scale
+  C 2 largest gravitino (GeV) at our 1/alpha {16: '6e+05', 18: '2e+04', 20: '8e+02', 21: '2e+02', 22: '3e+01', 23: '6e+00', 24: '1e+00'} ; 1e8 GeV needs 1/alpha below 12.9 ; reduction left at 21: 2e-06
+  C 3 largest gravitino (GeV) at our 1/alpha {16: '3e+09', 18: '3e+08', 20: '3e+07', 21: '9e+06', 22: '3e+06', 23: '1e+06', 24: '3e+05'} ; 1e8 GeV needs 1/alpha below 18.9 ; reduction left at 21: 9e-02
+  C 4 largest gravitino (GeV) at our 1/alpha {16: '2e+11', 18: '3e+10', 20: '5e+09', 21: '2e+09', 22: '9e+08', 23: '4e+08', 24: '2e+08'} ; 1e8 GeV needs 1/alpha below 24.6 ; reduction left at 21: 2e+01
+  C 6 largest gravitino (GeV) at our 1/alpha {16: '1e+13', 18: '3e+12', 20: '1e+12', 21: '5e+11', 22: '3e+11', 23: '2e+11', 24: '9e+10'} ; 1e8 GeV needs 1/alpha below 35.9 ; reduction left at 21: 5e+03
+== joint POINT=su3 (B)
+superpartners 1e+08; 11 sets of sizes; seconds 15; miss each way, 1/alpha, largest gravitino, gravitino with the masses found, share of the first-order bottom, largest value
+   0.32  21.4  6e+06  2e+02  0.914  0.40  357:w('q',0,2) up
+   1.09  21.5  5e+06  2e+02  0.955  0.40  378:wt('q',2,0) up
+   1.61  21.6  5e+06  4e+02  0.954  0.36  340:w('q',0,0)/2 up
+   0.51  21.7  4e+06  1e+03  0.254  0.40  329:w('q',0,2) up
+   1.95  22.3  2e+06  2e+02  0.969  0.36  114:U2 up
+   1.38  22.3  2e+06  5e+02  0.566  0.36  235:t(1,0,2) up
+   0.63  22.8  1e+06  5e+03  0.878  0.40  208:t(0,2,1) up
+   0.72  22.9  1e+06  1e+02  0.986  0.40  179:t(2,1,0) up
+   0.90  23.1  9e+05  6e+02  0.944  0.40  stored
+   1.26  23.7  4e+05  3e+02  0.965  0.40  107:U2 up
+   1.10  23.8  4e+05  4e+02  0.863  0.48  89:U1 up
+   forces within 1.2 7
+   1e8 GeV below the ceiling 0
+   both 0
+   gravitino found at least 1e8 0
+   bottom share below 0.02 0
+   forces and bottom 0
+== joint POINT=late (C)
+superpartners 1e+08; 13 sets of sizes; seconds 13; miss each way, 1/alpha, largest gravitino, gravitino with the masses found, share of the first-order bottom, largest value
+   0.61  21.6  5e+06  4e+01  0.851  0.32  99:U1 up
+   1.35  22.2  2e+06  3e-01  0.994  0.32  335:w('q',0,1) up
+   1.47  22.3  2e+06  2e-01  0.946  0.32  470:wtt('q',1,0)/2 up
+   1.43  22.4  2e+06  7e-01  0.935  0.32  181:t(2,1,0) up
+   1.31  22.6  2e+06  5e-01  0.996  0.32  84:U2 up
+   1.29  22.8  1e+06  4e-01  0.994  0.32  89:U1 up
+   1.25  23.0  1e+06  1e+00  0.801  0.32  179:t(2,1,0) up
+   1.32  23.3  7e+05  4e-01  0.979  0.32  431:wt('q',2,0) up
+   1.37  23.5  6e+05  4e-01  0.988  0.32  416:wt('q',2,2)/2 up
+   1.77  23.5  6e+05  5e-01  0.972  0.32  484:wtt('q',1,0) up
+   1.57  23.8  4e+05  9e-01  0.991  0.32  321:t(0,2,1) up
+   1.47  23.9  4e+05  3e+00  0.973  0.32  stored
+   1.19  24.5  2e+05  8e+00  0.978  0.36  181:t(2,1,0) down
+   forces within 1.2 2
+   1e8 GeV below the ceiling 0
+   both 0
+   gravitino found at least 1e8 0
+   bottom share below 0.02 0
+   forces and bottom 0
+== joint 1e7 POINT=su3 (B)
+superpartners 1e+07; 11 sets of sizes; seconds 15; miss each way, 1/alpha, largest gravitino, gravitino with the masses found, share of the first-order bottom, largest value
+   0.32  20.6  1e+07  4e+02  0.914  0.40  357:w('q',0,2) up
+   1.61  20.8  1e+07  9e+02  0.954  0.36  340:w('q',0,0)/2 up
+   1.09  20.8  1e+07  5e+02  0.955  0.40  378:wt('q',2,0) up
+   0.47  20.9  1e+07  3e+03  0.254  0.40  329:w('q',0,2) up
+   1.95  21.5  5e+06  4e+02  0.969  0.36  114:U2 up
+   1.37  21.5  5e+06  1e+03  0.566  0.36  235:t(1,0,2) up
+   0.63  22.0  3e+06  1e+04  0.878  0.40  208:t(0,2,1) up
+   0.71  22.1  3e+06  3e+02  0.986  0.40  179:t(2,1,0) up
+   0.89  22.3  2e+06  2e+03  0.944  0.40  stored
+   1.25  22.9  1e+06  8e+02  0.965  0.40  107:U2 up
+   1.10  23.0  1e+06  1e+03  0.863  0.48  89:U1 up
+   forces within 1.2 7
+   1e8 GeV below the ceiling 0
+   both 0
+   gravitino found at least 1e8 0
+   bottom share below 0.02 0
+   forces and bottom 0

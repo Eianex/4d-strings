@@ -4,6 +4,8 @@
 
 # build-lr10: la fuerza débil derecha a 10¹⁰ GeV
 
+> **Nota (integración 108, 31 de diciembre).** N153 está *descartada*, y las otras 22 también: ver [build-wr](build-wr.md). El 1,3 % de este informe suponía pesados todos los campos de más, y eso es falso. Las fichas R17518, R17519 y R17522 están sustituidas por R17530.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17504 a R17506 y R17517 a R17536, solo propuestas. Un autor, sin lector. Programas: [build_lr10.py](../scripts/build_lr10.py) y [build_lr10_energy.py](../scripts/build_lr10_energy.py). Salida: [build_lr10.txt](../data/build_lr10.txt). Los 23 contenidos: [build_lr10.json](../data/build_lr10.json). Sin sorteos. Viene de [build-n138](build-n138.md).
 
 ## 1. Una página para el propietario

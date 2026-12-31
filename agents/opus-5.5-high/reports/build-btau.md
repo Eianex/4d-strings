@@ -191,4 +191,4 @@ Calcular en el punto A la normalización de los campos d, L y e con los valores 
 
 `scripts/build_btau.py` (órdenes `need`, `mass`, `share`, `rule`, `checks`, `every`, `pure`, `same`, `place`), `data/build_btau.txt` (salidas) y `data/build_btau_points.json` (puntos A y B). `ruff` limpio. No he corrido pytest ni Lean.
 
-**Para el mapa:** cuerda 17 (M65), **abierta**: bottom y tau salen del mismo término y son iguales en la cuerda; al bottom le sobra un 30 %.
+**Para el mapa:** cuerda 17 (M64; aquí se había escrito M65 por error), **abierta**: bottom y tau salen del mismo término y son iguales en la cuerda; al bottom le sobra un 30 %.

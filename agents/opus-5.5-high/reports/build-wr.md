@@ -57,7 +57,7 @@ Después he mirado uno a uno los 1578 espectros de tres familias de aquella list
 | Por profundidad, con SU(4) (N759…) | 11 | 11 |
 | Por fase, con débil derecha (N153…) | 23 | **0** |
 
-De las 18 cuerdas de build-nosusytop, las 4 que cumplían la profundidad están en equilibrio y las otras 14 no.
+De las 18 cuerdas de build-nosusytop están en equilibrio 6: las 4 que cumplían la profundidad (14 a 17) y otras 2 cerradas por fase (7 y 8). Las otras 12 no. *Corregido en la integración 108: aquí se decía «las otras 14 no». El precio de la fase es lo normal, no una ley.*
 
 **Veredicto.** *N153 cae por una razón exacta.* La pregunta por el signo de la masa² del escalar deja de decidir nada para ella, y no la he calculado. Un M_R natural o ajustado queda sin contestar.
 

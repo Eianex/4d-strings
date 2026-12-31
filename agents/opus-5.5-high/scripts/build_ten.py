@@ -1,3 +1,4 @@
+# ruff: noqa: B023, E501, E731, E741, I001
 """build-ten: one division that opens every SO(10) ten the same way (report build-ten.md).
 In E8 write SO(16) = SO(10) x SO(6): shifts V = (0^5; a), division d = (1/2, 1/2, 0, 0, 0; d6, d7, d8).  A ten is (+-e_i; h) with h outside SO(10).
 s = (-1)^F exp 2 pi i d.P = 1: the (6) has phase d.h, the (2,2) d.h + 1/2.  Fermion (6) with scalar (2,2) (kind A) if d.h = 1/2; fermion (2,2) with scalar (6) (kind B) if d.h = 0.

@@ -7,6 +7,8 @@
 
 # core-realforce: ¿habla la ley de un mundo con fuerzas de verdad?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** La sección 6 no se usa: la sustituye la sección 6 de [core-review28](core-review28.md). «Bajar la fuerza hasta cero» no es una premisa nueva; el hueco de la sección 3 es una comprobación, no una prueba. La ley queda en 12 condiciones, sin este trozo.
+
 ## Una página para el propietario
 
 **La pregunta.** La ley se leyó con fuerza casi cero. Nuestro mundo no la tiene. ¿Sigue valiendo?

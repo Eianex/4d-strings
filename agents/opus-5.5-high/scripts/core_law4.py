@@ -13,10 +13,11 @@ sentence of core-review22; the draft is now the fourth edition.
 31 Dec 2026, integration 97: words of F2, F3 and F4 from core-review24, core-facts and
 core-lean2; a run of
 neighbouring dimensions is printed with its end, so that F2 reads 2 to 10 (R15766).
-31 Dec 2026, integration 98: "oriented" leaves row 1 (-1 piece, core-rows); the regular pull of
-row 2 is exchanged for covariant factorisation (0, core-regular) and the path to zero strength
-enters (+1, core-realforce); row 4 counts states also in the vacuum of the rest (+1, core-review26);
-row 11 says sums of pieces and one speed (+2, core-review25).  21 pieces become 24; rows stay 12.
+31 Dec 2026, integration 98: "oriented" leaves row 1 (-1 piece, core-rows); the regular pull of row
+2 is exchanged for covariant factorisation (0, core-regular); that the first term of the series
+approximates our world only spells out "weak, also inside" (0, core-review28); row 4 counts states
+also in the vacuum of the rest (+1, core-review26); row 11 says sums of pieces and one speed (+2,
+core-review25). 21 pieces become 23; rows stay 12.
 
 Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 """
@@ -29,10 +30,7 @@ DEDUCED = "deduced (R15241), not a condition"  # core-lasttwo, 31 Dec 2026
 # name -> (mark, number of separate pieces the row holds)
 NEW = {
     "1 closed": (IMPOSED, 1),
-    "2 weak, not zero; poles that split into covariant vertices; a path to zero strength": (
-        IMPOSED,
-        4,
-    ),
+    "2 weak, not zero, also inside; poles that split into covariant vertices": (IMPOSED, 3),
     "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
     "4 small part apart, also for the discards; finitely many states, its vacuum included": (
         IMPOSED,

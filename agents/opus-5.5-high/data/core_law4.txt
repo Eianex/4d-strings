@@ -1,6 +1,6 @@
 1. remove one row: dimensions not excluded by this chain (up to 40)
    1 closed: 4, 8, 12, 16, 20, 24, ...
-   2 weak, not zero; poles that split into covariant vertices; a path to zero strength: 4, 8, 12, 16, 20, 24, ...
+   2 weak, not zero, also inside; poles that split into covariant vertices: 4, 8, 12, 16, 20, 24, ...
    3 flat, constant, one time and one space at least, no walls: all from 2
    4 small part apart, also for the discards; finitely many states, its vacuum included: 4, 8, 12, 16, 20, 24, ...
    5 positive probabilities: 4, 8, 12, 16, 20, 24, ...
@@ -35,7 +35,7 @@
    4e hermitian Q, nothing lost [imposed]: out
    one loop: charge sums close [imposed]: stays
    third edition: rows 17, pieces 32; imposed 15 rows, 30 pieces; observed in 4D, extrapolated 2 rows, 2 pieces
-   fourth edition: rows 12, pieces 24; imposed 9 rows, 21 pieces; observed in 4D, extrapolated 3 rows, 3 pieces
+   fourth edition: rows 12, pieces 23; imposed 9 rows, 20 pieces; observed in 4D, extrapolated 3 rows, 3 pieces
    F4 (R15065) is in both lists and in neither count
 3. numbers
    2 x cost + least level of own spin that carries the graviton, allowed 2

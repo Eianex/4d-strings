@@ -4,7 +4,70 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (duodécima entrada) · La ley, sexta edición: sale 4, y la cuenta está entera a la vista
+
+**Dónde estamos.**
+
+> **D = 4, con 11 condiciones y 8 suposiciones con nombre, a orden más bajo. Si falla una de las dos que solo sirven para descartar el 8, sale 4 u 8.**
+
+Es un **argumento a mano**, con comprobaciones pequeñas por código. *A orden más bajo* quiere decir: con el primer término de la serie en la fuerza. **Nadie ha comprobado si las ocho suposiciones son ciertas.** La ley está en [core-law](agents/opus-5.5-high/reports/core-law.md) y la prueba en [core-final](agents/opus-5.5-high/reports/core-final.md) (R16180).
+
+**1. Los fallos de las últimas pasadas.** *Astra es otro modelo. Los lectores en frío son otras sesiones del nuestro.*
+
+| | Qué fallaba | Quién lo vio | Qué se ha hecho |
+|---|---|---|---|
+| 1 | una unión con la gravedad leída al revés: faltaban tres precisiones, entre ellas una i | Astra | puestas; le parece bien (R16292) |
+| 2 | un paso usaba el valor de un choque justo cuando la partícula floja deja de moverse. Ninguna condición lo da | Astra | se deduce, con una idea suya (R16296) |
+| 3 | no estaba bien excluido que tire algo que gire 3 o más | nosotros; la prueba corta es de Astra | excluido (R16297) |
+| 4 | no decíamos que los picos de un choque son simples | Astra | la condición 2 lo dice ya. *Pide algo más que antes* (R16298) |
+| 5 | algo demostrado para cuerdas pesadas se usaba con quarks sin masa | Astra, y aparte el segundo lector en frío | deducido para 5 dimensiones o más, que es donde se usa (R16422) |
+| 6 | un signo, y dos frases sin precisar | el segundo lector en frío | corregidos (R16420, R16421) |
+| 7 | usábamos callada una frase: *las cargas de nuestros quarks valen para todas las cuerdas* | Astra | **se cuenta: de 28 frases a 29** (R16480) |
+| 8 | dijimos que en ocho dimensiones, con el color equilibrado, no queda ningún doblete de quarks | nuestro segundo programa | vale solo si cada fuerza va por separado, no si se juntan dos (R16443) |
+
+*Al segundo lector en frío se le escaparon los fallos 2, 3 y 4.* Un lector de nuestro mismo modelo no basta.
+
+**2. Qué ha salido.**
+
+1. *Cada lado de la cuerda tiene sitio 24 o sitio 12:* 24 × 1 = 24 y 24 × 1/2 = 12.
+2. *Los topes:* 24 + 2 = 26 y, con un quark, 12 ÷ (3/2) + 2 = 10.
+3. *Los quarks:* la mano quita 5, 6, 7, 9 y 10. Las cuentas de cargas quitan el 8. Queda **4**.
+
+El paso que ayer estaba por confirmar ya no se cuenta aparte. Lo ha leído Astra, y también nuestro segundo lector. La cuenta sube en una frase, y es a propósito:
+
+> 19 trozos de las condiciones + 10 frases aparte = **29**
+
+La nueva es una *extrapolación:* las cargas están medidas en los quarks, y la usamos en todas las cuerdas. Sin ella vuelven de 5 a 10 dimensiones. *El 24, el 12, el 26 y el 10 siguen.*
+
+La ley **selecciona** el 4 a partir de quarks como los nuestros. No dice por qué el mundo es así. 26 y 10 son topes, y **el factor 1 + 3 del tercer paso no se deduce.**
+
+**3. Una versión corta (R16368).** La misma ley cabe en siete frases, con 19 trozos. *Es un texto hermano, no un sustituto:* cada frase pide más. Trae algo nuevo, **una segunda salida del 8** (R16363). Una cuerda que da una vuelta cerrada se puede leer de dos maneras, y las dos deben coincidir. De ahí sale cero quarks sobrantes de una mano. De las dos suposiciones del 8 solo usa la mitad de una, y pide a cambio esa coincidencia. *Las dos salidas comparten casi todo lo demás.* A mano.
+
+**4. ¿Y si falla la suposición que más sostiene?** Es la que dice que, vista de lejos, una cuerda corta es un punto. *Argumento a mano de un autor; Astra ha leído dos trozos (R16460 a R16467).*
+
+- **Queda en pie:** sitio = 24 × coste, y que la gravedad tira igual de todas las cuerdas pesadas. *Astra es favorable a lo segundo con una reserva: por grupos de cuerdas de las que se tira.*
+- **Cae:** que el coste sea 1 o 1/2. Hay una cuerda en papel con coste 2/9 y sitio 24 × 2/9 = 16/3 que cumple lo demás. *Comprobado por código.* Con ella caen 24, 12, 26, 10 y quitar el 8.
+
+Hay además una propuesta para pedir algo más débil en su lugar (R16517). *No la ha leído nadie, y la ley no cambia por ella.*
+
+**5. Cinco cuerdas de verdad en ocho dimensiones (R16380 a R16383, R16440 a R16443).** *Comprobado por código, con dos programas y dos métodos del mismo modelo.* La ley dice que en 8 dimensiones las cuentas solo cierran si «tripletes de color × nivel de la débil = 12 × dobletes de quarks».
+
+- **Ninguna de las cinco rompe la regla.** En una hay fuerzas de dos niveles, 2 y 1, y el pago sale justo 2 a 1.
+- El segundo programa coincide en las dos cuerdas que ha rehecho, B y D, y en la suma global de las cinco.
+- *Que cinco cumplan no es una demostración.* Son de un solo tipo, cuatro son inestables y no prueban las dos suposiciones del 8. Son de laboratorio, y la línea se cierra.
+
+**6. La fórmula del empujón, deducida otra vez (R16490, R16491).** Otra sesión nuestra llegó a la misma fórmula sin abrir la prueba. *No del todo a ciegas: había visto la notación.*
+
+**7. Qué sigue abierto.**
+
+- Si las ocho suposiciones son ciertas. *No conocemos una cuerda que las rompa; eso no es una prueba.*
+- Que otro modelo lea el texto entero. Astra ha leído partes, versión a versión, y no certifica. La versión final, montada, no la ha leído.
+
+**Qué viene.** Sigue en marcha `core-review36`, que intenta tumbar la propuesta del punto 4. Acaban de cerrarse `core-twocuts`, sobre la segunda salida del 8, y `core-ratio62`, la pareja de M62: entran en la próxima integración. *De ninguno hay conclusiones aquí.* Las candidatas a ser nuestro mundo no cambian: M1 sigue de referencia.
+
 ## 31 de diciembre de 2026 (undécima entrada) · La ley, quinta edición: sale 4, y queda un paso por confirmar
+
+> *Nota de la duodécima entrada:* esta entrada queda como estaba. El paso por confirmar ya está leído, y la cuenta de frases es 29, no 28.
 
 **Dónde estamos.**
 

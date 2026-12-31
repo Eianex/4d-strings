@@ -12429,3 +12429,87 @@ def test_r17632_r17735_integration_110() -> None:
     exact = ten.split("## forces19")[1].split("## look19")[0]
     offs = [float(v) for v in re.findall(r"all on, \(6\) at 3, 3, 5, 5: (\+[\d.]+)", exact)]
     assert min(offs) > 5 and "e 0.17: all on, (6) at 3, 3, 5, 5: +7.7" in exact
+
+
+def test_r17591_r17844_integration_111() -> None:
+    """Integration 111: couplings of M65, one light neutrino, the quark phase, strings 24 and 17."""
+    import itertools
+    import json
+    import math
+    import re
+    from collections import Counter
+    from pathlib import Path
+
+    import numpy as np
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17785: three fields, only g and a sign
+    three = json.loads(text("build_m65coef.json"))["terms"]
+    assert len(three) == 1224 and {abs(x[3]) for x in three} == {1}
+    # R17822, R17823: six fields, 570 of 1287 are not zero, in four sizes
+    six = json.loads(text("build_sixcoef.json"))["six"]
+    sizes = Counter(abs(x[-1]) for x in six)
+    assert sizes == {1: 441, 2: 108, 3: 9, 6: 12}
+    assert sum(sizes.values()) == 570 == 1287 - 717
+    # R17828: the size 1 is Lambda^3 / 3!, with Lambda from the area of the hexagonal torus
+    lam = (math.gamma(1 / 3) / math.gamma(2 / 3)) ** 3 / (2 * math.sqrt(3))
+    assert abs(lam - 2.23526) < 1e-5 and abs(lam**3 / 6 - 1.8614) < 1e-4
+    assert abs(lam**6 / 720 - 0.1732) < 1e-4
+    # R17825: in the unit of the stored vacua
+    for x, want in ((14.5, 0.344), (20, 0.213)):
+        g = math.sqrt(8 * math.pi / x)
+        assert abs(0.433**3 * g**3 * lam**3 / 6 - want) < 0.002
+    # R17841: the edge, S = (2 Lambda u / sqrt 3)^3
+    assert abs((2 * lam / math.sqrt(3)) ** 3 - 17.1946) < 1e-3
+    # R17788: no stored point solves the three-field part by itself
+    stored = re.findall(r"vanishes \(< 1e-6\) in (\d+)", text("build_m65coef.txt"))
+    assert stored == ["0"] * 3
+
+    # R17714: with (1,1,1) as the sum, only the class (1,1,1)/3 closes with itself
+    right = [p for q in ((3, 0, 0), (1, 1, 1), (0, 1, 2)) for p in set(itertools.permutations(q))]
+    assert len(right) == 10
+    own = [r for r in right if tuple(3 - 2 * x for x in r) in right]
+    assert own == [(1, 1, 1)]
+    # R17721: price per scalar, 0.28 = ln(1/0.17)/(2 pi)
+    assert abs(math.log(1 / 0.17) / (2 * math.pi) - 0.28) < 0.003
+
+    # R17762: masses (m, m, 0) and no CP invariant with an antisymmetric matrix
+    rng = np.random.default_rng(3)
+    eps = np.zeros((3, 3, 3))
+    for s in itertools.permutations(range(3)):
+        eps[s] = np.linalg.det(np.eye(3)[list(s)])
+    h, k = rng.normal(size=(2, 3)) + 1j * rng.normal(size=(2, 3))
+    up, down = eps @ h, eps @ k
+    m = np.linalg.svd(up)[1]
+    assert abs(m[0] - m[1]) < 1e-12 and m[2] < 1e-12
+    a, b = up @ up.conj().T, down @ down.conj().T
+    assert abs(np.linalg.det(a @ b - b @ a)) < 1e-9
+    # R17768: an allowed third product moves the phase away from a sixth of a turn
+    turns = [abs(np.angle(z)) / (2 * math.pi) for z in np.roots([1, 0, 0, 1])]
+    moved = [abs(np.angle(z)) / (2 * math.pi) for z in np.roots([1, 0, 0.2, 1])]
+    assert abs(min(turns) - 1 / 6) < 1e-9 and abs(min(moved) - 1 / 6) > 0.005
+
+    # R17795: with exact matter parity, too many gauginos for every gravitino mass
+    early = text("build_excess.txt")
+    over = [float(x) for x in re.findall(r"Yann \S+ excess (\S+)", early)]
+    assert len(over) == 4 and min(over) >= 1e6 and max(over) < 1e11
+    missing = [float(x) for x in re.findall(r"alpha  1 m .* missing (\S+)", early)]
+    assert len(missing) == 4 and min(missing) >= 160
+    # R17806: the window of L Hu; R17809: the complete list
+    crack = text("build_crack.txt")
+    low, high = map(float, re.search(r"m 1e\+07 \| mu'/mu from (\S+) \(nuclei\) to (\S+) ", crack).groups())  # noqa: E501
+    assert low == 1e-13 and high == 8e-5
+    assert "matter parity order 2: elements tried 65536, found 1792" in crack
+    assert len(re.findall(r"(?:lepton|baryon) .*, found 0$", crack, re.M)) == 4
+    assert abs(2**16 - 65536) + abs(3**16 - 43046721) == 0
+    # R17807: a neutrino of 1e7 GeV with coupling 1e-4
+    assert 0.01 < (1e-4 * 174) ** 2 / 1e7 * 1e9 < 0.05
+
+    # R17595, R17599: the two stored points
+    p24, p17 = (json.loads(text(f"build_onlyus_string{n}.json")) for n in (24, 17))
+    assert (p24["string"], p24["parity"]) == (24, 0)
+    assert (p17["string"], p17["parity"]) == (17, 1647693)

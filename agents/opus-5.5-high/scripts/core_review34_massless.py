@@ -10,7 +10,8 @@ import sympy as sp
 
 t, z = sp.symbols("t z")
 
-for dim in (5, 6, 8):
+
+def check(dim):
     across = dim - 4
     metric = sp.eye(dim)
     metric[:4, :4] = sp.Matrix([[0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1], [0, 0, 1, 0]])
@@ -19,7 +20,7 @@ for dim in (5, 6, 8):
     q = t * q0
     g = sp.symbols(f"g0:{across}")
 
-    def dot(a, b, metric=metric):
+    def dot(a, b):
         return (a.T * metric * b)[0]
 
     e = z * ps
@@ -32,7 +33,7 @@ for dim in (5, 6, 8):
     boost = sp.eye(dim) + turn + turn**2 / 2
     assert boost * p == p + q
 
-    def vertex(a, c, e, dot=dot, p=p, q=q):
+    def vertex(a, c, e):
         return dot(a, c) * dot(e, p) - dot(e, c) * dot(q, a) + dot(e, a) * dot(q, c)
 
     pols = unit[2:]
@@ -45,3 +46,7 @@ for dim in (5, 6, 8):
     assert full.subs(dict.fromkeys(g, 0)) == one
     assert full.diff(t).subs(t, 0) != sp.zeros(size)
     print(f"D = {dim}: constant term z * 1; exact if e is along ps; first order in q otherwise")
+
+
+for size_of_space in (5, 6, 8):
+    check(size_of_space)

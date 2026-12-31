@@ -3,6 +3,7 @@
 
 each LIST N PARITY  : the rule by itself: how many pairs of each kind one single value marries at first order, by class of the value
 read LIST POINT.json [FLOORS] : masses of all pairs and bosons in one matrix, and what stays light
+couple LIST POINT.json [FLOOR [KMAX]] : up masses, Q d L, L L e and u d d among the light fields
 forces LIST POINT.json [FLOORS] : measured couplings taken up to the string with those masses
 gate LIST N...      : for every useful proton parity, or none: greatest number of pairs of each kind that get mass with 1, 2, 3, 4 values (all allowed neutral fields on, no F asked: an upper bound), against the number that must
 clash LIST N PARITY TOP SECONDS : which masses cannot live with D = 0 and F = 0 at three fields
@@ -24,6 +25,7 @@ from build_onetop import Two  # noqa: F401  the stored list of strings asks for 
 
 C = collections.Counter
 KMAX = int(os.environ.get("KMAX", 4))                        # longest product allowed for a mass
+WHOLE = bool(os.environ.get("WHOLE"))                                   # the top and its Higgs without any mixture
 KINDS = ("Q", "u", "d", "L", "e")
 
 
@@ -193,6 +195,46 @@ def f_terms(S, on, targets, orders=(2, 5)):
     return out
 
 
+def six_terms(S, copies, pairs):
+    """every product of five values that pushes some sixth neutral copy, as sets of fields; pairs: two fields that already cannot be on together"""
+    on, f = np.asarray(copies), S.fa
+    D, N, h = S.m.D.reshape(len(f), 9), np.repeat(S.m.N, 3, 1), S.h
+    n = len(f)
+    bad = np.zeros((n, n), bool)
+    for a, b in pairs:
+        for x in np.nonzero(f == a)[0]:
+            for y in np.nonzero(f == b)[0]:
+                bad[x, y] = bad[y, x] = True
+    T3 = np.array(list(itertools.combinations_with_replacement(on, 3)), np.int32)
+    T3 = T3[~(bad[T3[:, 0], T3[:, 1]] | bad[T3[:, 0], T3[:, 2]] | bad[T3[:, 1], T3[:, 2]])]
+    i, j = np.triu_indices(len(on))
+    T2 = np.c_[on[i], on[j]].astype(np.int32)
+    T2 = T2[~bad[T2[:, 0], T2[:, 1]]]
+    H = h[T3].sum(1)
+    o = np.argsort(H)
+    H, T3 = H[o], T3[o]
+    out = set()
+    for t in on:                                                         # the field that is pushed
+        w = -h[t] - h[T2].sum(1)
+        lo, hi = np.searchsorted(H, w, "left"), np.searchsorted(H, w, "right")
+        q = np.nonzero(hi > lo)[0]
+        cnt = (hi - lo)[q]
+        if not len(q):
+            continue
+        x, y = T2[np.repeat(q, cnt)], T3[np.arange(cnt.sum()) - np.repeat(np.cumsum(cnt) - cnt, cnt) + np.repeat(lo[q], cnt)]
+        ok = (x[:, 1] <= y[:, 0]) & ~bad[x[:, :, None], y[:, None, :]].any((1, 2))
+        c = np.c_[x, y][ok]
+        v = D[t] + D[c].sum(1) - 1 + N[t] + N[c].sum(1)
+        c = c[((v % 3 == 0) & (v >= 0)).all(1)]
+        out |= {tuple(sorted(set(z))) for z in f[c].tolist()}
+    small = sorted(out, key=len)
+    keep = set()
+    for c in small:                                                      # only the minimal ones
+        if not any(q in keep for k in range(1, len(c)) for q in itertools.combinations(c, k)):
+            keep.add(c)
+    return keep
+
+
 def mixing(S, on, A, B, V):
     """entries (row, column, field) of the heavy bosons V in the mass matrix of A against B: the value `field` joins the boson to a field of A (its column) or to a mirror of B (its row)"""
     st, m = S.s.s, S.m
@@ -210,6 +252,18 @@ def mixing(S, on, A, B, V):
     return G
 
 
+def partner(S, f):
+    """the same doublet field in the weak component that L-type mass terms use"""
+    mixing(S, [], [], [], [])
+    m, d = S.m, -np.array(S.K["L"]) - S.s.w[f]
+    x = np.nonzero(S.fa == f)[0][0]
+    if not d.any():
+        return f
+    c = {S.right.get(((m.raw[x] + S.raw[q]).tobytes(), m.D[x].tobytes(), m.N[x].tobytes())) for q in np.nonzero((np.round(S.s.s.roots @ S.s.D.T).astype(int) == d).all(1))[0]} - {None}
+    assert len(c) == 1
+    return int(S.fa[c.pop()])
+
+
 class Builder:
     def __init__(self, S, p, top, kmax=4):
         """p: parity of every field; top = (Hu, Q, u) fields"""
@@ -222,7 +276,9 @@ class Builder:
         self.cub = f_terms(S, self.E, self.E, (2,))
         self.self3 = {c[0] for t, c in self.cub if len(c) == 1}
         # masses: {(kind, parity): (fields, mirrors, need, {(i, j): sets})}
-        hu, q, u = top
+        hu, q, u = partner(S, top[0]), top[1], top[2]
+        self.higgs = {}
+        self.light = set()                                               # sets of values that would marry the Higgs of the top
         import build_tau as T
         low = {q, T.lower(s, q)}
         self.mass, ban = {}, set()
@@ -236,14 +292,23 @@ class Builder:
                 for (i, a), (j, b) in itertools.product(enumerate(A), enumerate(B)):
                     w = mass_terms(S, self.E, a, b, kmax)
                     if fa[b] == hu or fa[a] in low or (k == "u" and fa[a] == u):
+                        if not WHOLE:                                    # a mixture is allowed: the row or column is just not used to marry the others
+                            if fa[b] == hu:
+                                self.higgs[i, j] = w
+                            continue
                         ban |= {x[0] for x in w if len(x) == 1}          # the top and its Higgs stay whole at first order
+                        if fa[b] == hu:                                  # and the Higgs light with up to kmax values
+                            self.light |= {x for x in w if len(x) > 1}
                         continue
                     if w:
                         M[i, j] = w
                 e = S.eaten_by[k][z]
                 for i, j, a in mixing(S, self.E, A, B, S.bos[k][z]):
                     if i < len(A) and (fa[A[i]] in low or k == "u" and fa[A[i]] == u) or j < len(B) and fa[B[j]] == hu:
-                        ban.add(a)
+                        if WHOLE:
+                            ban.add(a)
+                        elif j < len(B) and fa[B[j]] == hu:
+                            self.higgs.setdefault((i, j), set()).add((a,))
                     else:
                         M.setdefault((i, j), set()).add((a,))
                 net = len(A) - len(B)
@@ -251,7 +316,7 @@ class Builder:
                 self.mass[k, z] = A, B, need, M
                 print("  ", k, "odd" if z else "even", "fields", len(A), "mirrors", len(B), "net", net, "need", need, "; entries", len(M), "; terms", sum(map(len, M.values())), flush=True)
         self.ban = ban
-        print("   fields", len(self.fld), "banned", len(ban), "in a cube", len(self.self3), "; F terms of three fields", len(self.cub), "; seconds", round(time.time() - t0), flush=True)
+        print("   fields", len(self.fld), "banned", len(ban), "; sets that would marry the Higgs of the top", len(self.light), "; in a cube", len(self.self3), "; F terms of three fields", len(self.cub), "; seconds", round(time.time() - t0), flush=True)
 
     def solve(self, cuts, tl, floor=.01, goal=None, slack=0):
         from build_onetop import GEN1
@@ -332,6 +397,24 @@ class Builder:
                 add(tot, need, np.inf)
         if slack:
             add({m: 1 for m in miss}, -np.inf, slack)
+        for c in self.light:
+            if all(a in pos for a in c):
+                add({k + pos[a]: 1 for a in c}, -np.inf, len(c) - 1)
+        if self.higgs and "L" in {z[0] for z in self.mass}:              # one combination with the Higgs of the top stays light: rows and columns that cover every term, one fewer than the columns
+            (_, _, need, M), jh = self.mass["L", int(self.p[self.top[0]])], next(iter(self.higgs))[1]
+            row, col = {}, {}
+            for (i, j), w in {**M, **self.higgs}.items():
+                for q, d in ((i, row), (j, col)):
+                    if q not in d and not (d is col and q == jh):
+                        d[q] = n
+                        n += 1
+                for c in w:
+                    if all(a in pos for a in c):
+                        q = {k + pos[a]: -1 for a in c} | {row[i]: 1}
+                        if j != jh:
+                            q[col[j]] = 1
+                        add(q, 1 - len(c), np.inf)
+            add({v: 1 for v in (*row.values(), *col.values())}, -np.inf, need)
         t0, rng = time.time(), np.random.default_rng(3)
         free = 0
         while time.time() - t0 < tl:
@@ -348,7 +431,7 @@ class Builder:
                 ub[m] = slack
             lb = np.zeros(n)
             lb[2 * k] = 1e-3
-            r = milp(c, integrality=integ, bounds=Bounds(lb, ub), constraints=LinearConstraint(A, lo, hi), options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": .1 if miss else .5})
+            r = milp(c, integrality=integ, bounds=Bounds(lb, ub), constraints=LinearConstraint(A, lo, hi), options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": .1 if miss else 1e6})
             if r.x is None:
                 return None, "impossible" if r.status == 2 else "time"
             on = np.nonzero(r.x[k:2 * k] > .5)[0]
@@ -414,6 +497,14 @@ def build(path, i, out, seconds, parity=None, slack=0, turn=None):
         cuts, keep = {c for _, c in B.cub}, Path(f"{out}.cuts{n}")            # terms already found are kept between runs
         if keep.exists():
             cuts |= set(map(tuple, json.loads(keep.read_text())))
+        if os.environ.get("ALL"):
+            cuts = {c for _, c in B.cub}
+            six = six_terms(S, [x for x in B.E if S.fa[x] not in B.ban], [c for c in cuts if len(c) == 2])
+            print("   minimal sets of values that break F = 0 with six fields", len(six), C(map(len, six)), "; seconds", round(time.time() - t0), flush=True)
+            cuts |= six
+            if os.environ["ALL"] == "count":
+                continue
+        seen = set()
         for step in range(300):
             left = float(seconds) - (time.time() - t0)
             r, msg = B.solve(cuts, left, slack=int(slack)) if left > 1 else (None, "out of time")
@@ -422,7 +513,7 @@ def build(path, i, out, seconds, parity=None, slack=0, turn=None):
                 break
             on = [x for a in r["on"] for x in cp[a]]
             V = f_terms(S, on, B.E)
-            if step % 3 == 0 or not V:
+            if step % 1 == 0 or not V:
                 print("   round", step, "fields on", len(r["on"]), "terms that break F = 0", len(V), "pairs left", r["miss"], "; seconds", round(time.time() - t0), flush=True)
             if not V:
                 r |= {"string": int(i), "parity": h, "top": list(map(int, top)), "tags": [S.s.tag(a) for a in r["on"]]}
@@ -430,6 +521,10 @@ def build(path, i, out, seconds, parity=None, slack=0, turn=None):
                 print("   FOUND", {k: v for k, v in r.items() if k != "size"})
                 return
             cuts |= {c for _, c in V}
+            seen |= set(r["on"])
+            if len(seen) <= 62:                                          # all the terms among every field used so far, at once
+                cuts |= {c for _, c in f_terms(S, [x for a in seen for x in cp[a]], B.E, (5,))}
+            cuts = {c for c in cuts if len(c) == 2 or not any(q in cuts for q in itertools.combinations(c, 2))}
             keep.write_text(json.dumps(sorted(cuts)))
 
 
@@ -572,7 +667,67 @@ def read(path, js, floors="0.01,0.02,0.03"):
         light[k] = A, N[:len(A)]
         w = (abs(N[:len(A)]) ** 2).sum(1)
         print("   light", k, N.shape[1], ":", {int(S.fa[a]): round(float(x), 2) for a, x in zip(A, w, strict=True) if x > .02})
-    print("   the top: Q", top[1], "u", top[2], "Higgs", top[0], "; mirror row of the Higgs has a mass term:", any(S.fa[R.block["L"][1][j]] == top[0] for _, j in R.block["L"][3]))
+    print("   the top: Q", top[1], "u", top[2], "Higgs", top[0], "; mirror row of the Higgs has a mass term:", any(S.fa[R.block["L"][1][j]] == partner(S, top[0]) for _, j in R.block["L"][3]))
+
+
+def close(S, on, fixed, kmax):
+    """{number of values: sets (with repetition) of the copies `on`} that close an exact term with the copies `fixed`"""
+    D, N, h, f = S.m.D.reshape(len(S.fa), 9), np.repeat(S.m.N, 3, 1), S.h, list(fixed)
+    out = {0: [()] if (S.m.raw[f].sum(0) == 0).all() and S.m.right(f) else []}
+    for k in range(1, kmax + 1):
+        if ("c", k) not in S.sets:
+            A = np.array(list(itertools.combinations_with_replacement(on, k)), np.int32)
+            H = h[A].sum(1)
+            o = np.argsort(H, kind="stable")
+            S.sets["c", k] = H[o], A[o]
+        H, A = S.sets["c", k]
+        t = -h[f].sum()
+        c = A[np.searchsorted(H, t, "left"):np.searchsorted(H, t, "right")]
+        v = D[f].sum(0) + D[c].sum(1) - 1 + N[f].sum(0) + N[c].sum(1)
+        out[k] = [tuple(S.fa[x].tolist()) for x in c[((v % 3 == 0) & (v >= 0)).all(1)]]
+    return out
+
+
+def couple(path, js, floor="0.05", kmax=3):
+    """three-field couplings among the light fields with 0 to kmax values: up masses, Q d L and L L e (bottom, tau and lepton breaking, not told apart here), u d d"""
+    R = Read(path, js)
+    S = R.S
+    m, rng = S.m, np.random.default_rng(5)
+    v = resize(S, R.on, float(floor))
+    val = dict(zip(R.on, v.tolist(), strict=True))
+    mixing(S, [], [], [], [])
+    light = {}
+    for k in KINDS:
+        A, B, n, _, _ = R.block[k]
+        u, q, _ = np.linalg.svd(R.matrix(k, val, rng))
+        light[k] = A, u[:, int((q > 1e-9 * q[0]).sum()):][:len(A)]
+    light["Hu"] = np.nonzero(S.fa == R.r["top"][0])[0], np.ones((1, 1))
+
+    def turn(k, w):
+        """the same light fields in another colour or weak component"""
+        A, N = light[k]
+        w, B = np.array(w), []
+        for a in A:
+            d = w - S.w[a]
+            c = {int(a)} if not d.any() else {S.right.get(((m.raw[a] + S.raw[q]).tobytes(), m.D[a].tobytes(), m.N[a].tobytes())) for q in np.nonzero((R.rw == d).all(1))[0]} - {None}
+            assert len(c) == 1, (k, w, a, c)
+            B.append(c.pop())
+        return B, N
+    ops = {"up masses Q u Hu": (("Q", (1, 0, 1, 1)), ("u", (-1, 0, 0, -4)), ("Hu", (0, 0, -1, 3))), "Q d L": (("Q", (1, 0, -1, 1)), ("d", (-1, 0, 0, 2)), ("L", (0, 0, 1, -3))),
+           "L L e": (("L", (0, 0, 1, -3)), ("L", (0, 0, -1, -3)), ("e", (0, 0, 0, 6))), "u d d": (("u", (-1, 0, 0, -4)), ("d", (1, -1, 0, 2)), ("d", (0, 1, 0, 2)))}
+    print("values above", floor, "; light fields", {k: x[1].shape[1] for k, x in light.items()})
+    for nm, op in ops.items():
+        f = [turn(k, w) for k, w in op]
+        for k in range(int(kmax) + 1):
+            T, n = np.zeros([len(x[0]) for x in f], complex), 0
+            for ijk in itertools.product(*(range(len(x[0])) for x in f)):
+                if all((abs(x[1][i]) > 1e-6).any() for x, i in zip(f, ijk, strict=True)):
+                    w = close(S, R.O, [x[0][i] for x, i in zip(f, ijk, strict=True)], int(kmax))[k]
+                    n += len(w)
+                    T[ijk] = sum((2**.5 * LAM ** k if k else 1) * np.prod([val[a] for a in c]) * np.exp(2j * np.pi * rng.random()) for c in w)
+            T = np.einsum("abc,ai,bj,ck->ijk", T, *(x[1].conj() for x in f))
+            sv = [np.linalg.svd(T[:, :, z], compute_uv=False).round(5).tolist() for z in range(T.shape[2])] if nm != "u d d" else ""
+            print("  ", nm, "; values", k, "; terms", n, "; largest coupling / g_st", f"{abs(T).max():.1e}", "; masses for each light third field" if sv else "", sv, flush=True)
 
 
 def content(R, val):

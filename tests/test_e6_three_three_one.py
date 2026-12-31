@@ -12820,3 +12820,170 @@ def test_r17939_r18160_integration_115() -> None:
     assert cube.count("(14, 14) heavy with at most n fields {1: 8, 2: 12, 3: 14}") == 3
     asked = re.findall(r"^\(21,\d+\).*$", cube, re.M)
     assert max(float(x) for row in asked for x in re.findall(r", m ([\de+.-]+)", row)) == 7e4
+
+
+def test_r18081_r18262_integration_116() -> None:
+    """Integration 116: six over two, a rule of order three from the turn, the bridge, order six."""
+    import ast
+    import re
+    from fractions import Fraction as Fr
+    from itertools import product
+    from math import comb, exp, log, pi
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R18081: with x = (m/M)^(1/(n-2)) a pair that needs n - 2 small values weighs m
+    m, big = 4e10, 5e17
+    sizes = {n: (m / big) ** (1 / (n - 2)) for n in (4, 5, 6)}
+    assert all(abs(big * x ** (n - 2) / m - 1) < 1e-9 for n, x in sizes.items())
+    assert abs(sizes[4] - 2.8e-4) < 1e-5 and abs(sizes[6] - 1.7e-2) < 2e-3
+    # R18082, R18083, R18085
+    two = text("build_twosizes.txt")
+    assert two.count("COMPLETE: least miss 0.500") == 2
+    assert "sets 798" in two and "under 1: 78" in two and "'miss': {0.2: (0.7445" in two
+    # R18084: products without left charge
+    assert two.count("H whole True | sector 0 mod 6 True") == 2
+    # R18146: rank of the values and bosons left without mass
+    four = text("build_four27.txt")
+    assert "opposites 1: rank of the values 1" in four and "without mass 7 of 16" in four
+    assert "opposites 2: rank of the values 2" in four and "without mass 4 of 16" in four
+    # R18147, R18148, R18149, R18180
+    assert "miss 0.05 with order (27 opposite)^5, m 4e+11, M3 6e+16" in four
+    pure = four[four.index("two opposites: ") : four.index("## count")]
+    last = [ln for ln in pure.splitlines() if "hidden size 6: miss" in ln and "M3 0" in ln]
+    assert [float(re.findall(r"miss ([\d.]+)", ln)[0]) for ln in last] == [0.99, 0.82, 0.66, 0.91]
+    clean = re.findall(r"\(3, (\d), \d, \d+\) strings (\d+) forces \['(\w+)", four)
+    whole = [(int(o), int(n)) for o, n, group in clean if group == "SO"]
+    assert sum(n for _, n in whole) == 30 and {o for o, _ in whole} == {0}
+    assert all(group in ("E6", "SO") and (group == "E6") == (o != "0") for o, _, group in clean)
+    # R18150: pushes of one pair on colour, weak force and hypercharge / (5/3)
+    k = Fr(5, 3)
+
+    def push(col: int, weak: int, y: Fr) -> tuple[Fr, Fr, Fr]:
+        return Fr(weak if col == 3 else 0), Fr(col if weak == 2 else 0), 2 * col * weak * y**2 / k
+
+    assert push(3, 1, Fr(1, 3)) == (1, 0, Fr(2, 5)) and push(3, 1, Fr(2, 3)) == (1, 0, Fr(8, 5))
+    assert push(3, 2, Fr(1, 6)) == (2, 3, Fr(1, 5))
+    # R18152, R18154, R18156, R18159, R18190, R18191
+    colour = text("build_colour.txt")
+    assert "two-field masses by charges and H 387 kept by the right rule 363" in colour
+    assert "d even [[99, 99, 99, 99], [99, 99, 99, 99], [99, 99, 99, 99]" in colour
+    odd = 1
+    assert (odd + odd + 0) % 2 == 0 and (odd + odd + odd) % 2 == 1  # F F 6 with an odd 6
+    ten = colour[colour.index("== sign, r10") : colour.index("== sign, fate")]
+    assert "values 45" in ten and "miss (2.75" in ten and "'d odd': [9, 9, 9]" in ten
+    assert "for two pairs of eights, and 28^4 (40 or more: never) [80, 7]" in ten
+    # R18161: norm of the cut of E7 with its U(1)
+    assert all((Fr(7, 8) + Fr(j * j, 8)).denominator == 1 for j in (1, 3, 5, 7))
+    # R18163, R18164, R18165, R18166, R18170, R18171
+    six2 = text("build_six2.txt")
+    assert "places with three families 12 ; strings 12" in six2
+    assert 12 + 48 + 48 == 108 and set(re.findall(r"lock fails in (\d+)", six2)) == {"0"}
+    assert "3 PASS SO(8)/SU(2)/SU(3)/SU(3)/SU(8) SU(8) in SU(8) fields 384" in six2
+    assert "{'SU(8)': 8.0, 'SO(8)': 14.0, 'weak': 24.0, 'colour': 30.0}" in six2
+    assert "least miss by x: {0.37: 6.42}" in six2 and "least miss by x: {0.74: 0.71}" in six2
+    # R18168: D^5 = 9 L h c and W = 5 D / 3 at the extremum of (L/(a b))^(1/3) + c b + h a
+    lam, h, c = 1.7e-6, 0.6, 1.3
+    d = (9 * lam * h * c) ** 0.2
+    a, b = d / (3 * h), d / (3 * c)
+    first = (lam / (a * b)) ** (1 / 3)
+    assert abs(first / d - 1) < 1e-9 and abs(c * b - first / (3 * b) * b) < 1e-12
+    assert abs((first + c * b + h * a) / (5 * d / 3) - 1) < 1e-9
+    # R18169, R18179: balance of sizes 5 and 6
+    assert abs(5 / 6 * exp(2 * pi * 25 / 30) - 157) < 1 and abs(30 * log(1.2 * 2.3) / 2 / pi - 4.9) < 0.1
+    # R18172 replaces R18139
+    lock = text("build_lock3.txt")
+    wide = lock[lock.index("## wide") :]
+    assert wide.count("with D = 0 32") == 2 and wide.count("51 of 51 | miss 4.1") == 3
+    # R18173, R18174, R18175, R18176, R18177
+    eights = text("build_eights2.txt")
+    rows = re.findall(r"\((\d+), (\d+), np\.float64\((\d)\.0\)\): (\d+)", eights.splitlines()[2])
+    assert {int(n) for _, fam, n, _ in rows if fam == "6"} == {1, 5}
+    best: dict[str, float] = {}
+    for net, x, y in re.findall(r"^net 28: (\d),.*?exp\(-S/b\): \(([\d.]+),.*?: \(([\d.]+),", eights, re.M):
+        best[net] = min(best.get(net, 99.0), float(x), float(y))
+    assert best == {"1": 4.67, "2": 2.04, "3": 1.57}
+    for y, w, col in re.findall(r"1/alpha 2[135]: slopes .*? \[([\d.]+), ([\d.]+), ([\d.]+)\]", eights):
+        assert float(y) < float(w) < float(col) < float(w) + 2.3
+    assert 2 * comb(8, 2) == 56 and 3 * comb(8, 2) == 84 > 8**2 - 1
+    # R18200, R18201, R18208
+    light = text("build_light25.txt")
+    assert "light pairs at the m | contents 432 | below 0.5: 3 below 1: 4" in light
+    assert light.count("contents 432 | below 0.5: 0 below 1: 0") == 4
+    assert light.count("contents 512 | below 0.5: 0 below 1: 0") == 6
+    # R18202, R18203, R18204, R18205: the good set
+    assert "orders [0, 0, 0, 0, 0, 0, 0, 3] | W [0, 0, 0, 0, 0, 0, 0, 1]" in light
+    assert "'3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)" in light
+    good = [float(x) for x in re.findall(r"brake x\^\(\d+/6\) miss ([\d.]+)", light)]
+    assert (min(good), max(good)) == (0.45, 0.72)
+    assert [(2 + u + 0) % 3 == 2 for u in (0, 1, 1)] == [True, False, False]
+    # R18206: no set allows the nine masses
+    lacks = re.findall(r"masses lack \((.*?)\)", light)
+    assert lacks and "0.0, 0.0, 0.0" not in lacks
+    # R18207, R18181: what a family-equal rule asks from the light pairs, modulo three
+    for d3, dub, q3 in ((3, 0, 2), (4, 1, 2), (5, 2, 2)):
+        assert (d3 + 2 * q3 - dub) % 3 == 1
+    for q, w, hu, hd in product(range(3), (1, 2), range(3), range(3)):
+        if (hu + hd) % 3:
+            continue
+        s = 2 * w % 3  # 2 s = w
+        u, dn = (w - q - hu) % 3, (w - q - hd) % 3
+        for lep in range(3):
+            if (2 * (lep + hu) - w) % 3:  # neutrino masses L H L H in W
+                continue
+            col = 2 * 3 * s + 3 * (2 * q + u + dn - 4 * s)
+            weak = 2 * 2 * s + 3 * (3 * q + lep - 4 * s) + hu + hd - 2 * s
+            # a pair at m adds -2 s: colour d + 2 Q, weak D + 3 Q; equal anomalies
+            need = [(x, y) for x, y in product(range(3), repeat=2) if (col - w * x - weak + w * y) % 3 == 0]
+            assert need and all((x - y) % 3 == 2 for x, y in need)
+    # R18182: classes that the rule allows, with and without the unit that was an error
+    rule3 = text("build_rule3.txt")
+    shop = rule3[rule3.index("## shop") : rule3.index("## bridge")]
+    found = {ast.literal_eval(x) for x in re.findall(r"(\(\d, \d\)): \d", shop)}
+    settings = re.findall(r"below 0\.5: (\d+) of 2520", shop)
+    assert len(settings) == 9 and max(map(int, settings)) == 50
+    assert found == {(0, 2), (2, 1), (1, 0)} and not found & {(-n % 3, (1 - n) % 3) for n in range(3)}
+    # R18183: number of W, minus the determinant of each block
+    assert "(1,1,2)/6 on E6: determinant of each block [0.0]" in rule3
+    assert (Fr(2, 6) + Fr(1, 6) + Fr(1, 6)).denominator == 3 and Fr(1 + 2 + 3, 6) == 1
+    # R18209, R18212, R18217, R18218: numbers of the bridge and of order six
+    assert (2 + 2 + 1) % 3 == 2 and (1 + 0 + 0) % 3 != 2 and (1 + 1 + 0 + 0) % 3 == 2
+    bridge = text("build_bridge.txt")
+    assert "off: {0: 0, 1: 10, 2: 13}" in bridge and "'>7': 21" in bridge
+    near = [float(x) for x in re.findall(r"brake x\^\(\d+/6\) miss (0\.\d+)", bridge)]
+    assert (min(near), max(near)) == (0.83, 0.92)
+    assert "{(0, 1, 1): {4: 4, 7: 2, '>7': 10}}" in bridge
+    assert "Q L d(2e) {'0o 2e 0o': {3: 4" in bridge and "Q Q dbar(1e) {'0o 1o 1e': {4: 2" in bridge
+
+    def anomaly(fam: dict[str, tuple[int, ...]], d6: int, dub: int, q6: int) -> tuple[int, int]:
+        col = 6 + 2 * sum(x - 1 for x in fam["Q"]) + sum(x - 1 for x in fam["u"] + fam["d"]) - 2 * d6 - 4 * q6
+        weak = 4 + 3 * sum(x - 1 for x in fam["Q"]) + sum(x - 1 for x in fam["L"]) - 2 - 2 * dub - 6 * q6
+        return col % 6, weak % 6
+
+    one = (1, 1, 1)
+    assert anomaly({"Q": one, "u": one, "d": (5, 1, 1), "L": one}, 4, 1, 2) == (0, 0)
+    assert anomaly({"Q": one, "u": one, "d": (5, 5, 1), "L": (5, 1, 1)}, 3, 0, 2) == (0, 0)
+    assert anomaly({"Q": one, "u": one, "d": one, "L": one}, 5, 2, 2) == (0, 4)
+    assert anomaly({"Q": one, "u": one, "d": one, "L": one}, 4, 1, 2) != (0, 0)
+    assert (1 + 1 + 0) % 6 == 2 and (5 + 5 + 4) % 6 == 2  # direct mass, and through S
+    assert all(x % 6 != 2 for x in (0, 3, 4, 1 + 5 + 5, 1 + 1 + 5))  # mu, u d d, Q Q Q L, u d d', Q L d'
+    assert (1 + 1 + 5 + 1) % 6 == 2  # u u d e with the d of number 5 stays allowed
+    # R18219: the odd fields come in twos, so both anomalies are even
+    assert all(x % 2 == 0 for x in anomaly({"Q": one, "u": one, "d": (5, 1, 1), "L": one}, 4, 1, 2))
+    # R18250, R18251
+    order6 = text("build_six.txt")
+    assert "sets of values 88 | different results 17" in order6
+    assert "('Qbar', 1, 1)" in order6 and "('Qbar', 1, 0)" in order6
+    # R18188, R18189, R18260, R18261, R18262
+    unit = text("build_unit.txt")
+    table = [ast.literal_eval(x) for x in re.findall(r"height in D4: 2 A modulo 36: (\{.*\})", unit)]
+    assert len(table) == 10 and all(len(set(row.values())) == 1 for row in table)
+    assert 45 - 8 - 3 - 1 - 1 == 32 == 2 * (2 * 6 + 3 + 1)
+    assert unit.count("'Q, Qbar', (6, 3), 'swallowed', 2, 'free', (4, 1)): 48}") == 2
+    least = [float(x) for x in re.findall(r"\(1, 2\): \(([\d.]+)", unit)]
+    bridged = [float(x) for x in re.findall(r"\(1, 3\): \(([\d.]+)", unit)]
+    assert (min(least), min(bridged)) == (1.86, 0.57)

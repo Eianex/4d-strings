@@ -803,6 +803,7 @@
 ~leycorta|noocho|otra manera de quitar el 8
 ~sinpunto|ley26|sin la suposición, el 24 no está obligado
 ~cincocuerdas|d8su9|la primera de las cinco es esta
-~trespropuestas|octava|una le quitaría el −2
+~trespropuestas|octava|una le ha quitado el −2
+~familiafinita|leyunica|es una de las dos frases nuevas
 ~segundasalida|leycorta|se propuso en ese texto
 ~segundasalida|cincocuerdas|la recortada sale de la primera

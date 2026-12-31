@@ -929,3 +929,16 @@
 ~trasochos|trasdosmedidas|otra manera de evitarla
 ~trastresiguales|trascuna|pide un freno mayor
 ~trasguardal|trasordenfam|la misma fuerza
+~trasseis2|trasochos|el mismo candado
+~trasreglatres|trasgiro123|sale del mismo giro
+~tras854|trasreglatres|donde se encontró
+~tras854|trasqlibre|la cierra
+~tras1355|trasqlibre|la cierra
+~trasmadrese6|trasqlibre|las aparta
+~traspuente|trasreglaseis|le hace falta
+~trasimpares|traspuente|la misma lección
+~trasimpares|trasreglaseis|lo impone la paridad
+~trascincoseis|trassp4|tamaños 5 y 6
+~trasdostam|trasleptones|la aparta
+~trasdostam|m72|tampoco pasa
+~trassumados|traspuente|por qué hace falta

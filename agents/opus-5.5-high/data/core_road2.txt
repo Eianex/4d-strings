@@ -1,0 +1,18 @@
+1. SAME INSERTION ON THE FOUR LEGS OF THE FORWARD RESIDUE
+   one graviton, equal pull: True
+   two worlds, one graviton each: True
+   one graviton, unequal pull: False
+   two gravitons on the same strings: False
+   charge 1 of Z3 (mixes three sectors): False
+   charges 1 and 2 of Z3: False
+   charges 0, 1 and 2 of Z3 (three worlds, rotated): True
+2. R14881, ONE SIDE: weight, triality, own turn
+   weight 1/3 and turn +-1: [(1, -1), (1, 1), (2, -1), (2, 1)]
+   triality 0 below weight 1 (weight, turn): [('0', 0)]
+3. SU(2) LEVEL K: cost, content, room left, massless 2j, weight missing at the joint
+   K=2: 1/2, 12, room 15/2, 2j=[2], missing 0, full turns (True, 15)
+   K=3: 2/5, 48/5, room 24/5, 2j=[2], missing 4/5, full turns (True, 21)
+   K=4: 1/3, 8, room 3, 2j=[2], missing 4/3, full turns (True, 27)
+   K=5: 2/7, 48/7, room 12/7, 2j=[2], missing 12/7, full turns (True, 33)
+   K=6: 1/4, 6, room 3/4, 2j=[2], missing 2, full turns (True, 39)
+   K=7: 2/9, 16/3, room 0, 2j=[2], missing 20/9, full turns (True, 45)

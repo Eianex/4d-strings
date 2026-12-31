@@ -1,0 +1,144 @@
+{
+ "A": {
+  "name": "A: third; SU(9)^2 x U(1)^2",
+  "roots": 144,
+  "charged fermions of hand +/-": [
+   414,
+   414
+  ],
+  "net charges": 828,
+  "tachyons": {},
+  "T1 = 0": true,
+  "T3 not 0": true,
+  "ten-form = -(T3/144)(p1 - sum k z^2)": true,
+  "pairs tried": 102816,
+  "b k2 = 12 N in all": true,
+  "cases (k3, k2, b, N): one content, R minus its conjugate": {
+   "(1, 1, 36, 3)": {
+    "(3,2)": -3,
+    "(3,1)": -30,
+    "(3b,2)": 3,
+    "(3b,1)": 30
+   }
+  }
+ },
+ "B": {
+  "name": "B: half; SU(8) x SU(2) and E7 x U(1), SU(2)^2",
+  "roots": 188,
+  "charged fermions of hand +/-": [
+   280,
+   280
+  ],
+  "net charges": 560,
+  "tachyons": {
+   "1: -1/4": 48,
+   "3: -1/4": 48
+  },
+  "T1 = 0": true,
+  "T3 not 0": true,
+  "ten-form = -(T3/144)(p1 - sum k z^2)": true,
+  "pairs tried": 236544,
+  "b k2 = 12 N in all": true,
+  "cases (k3, k2, b, N): one content, R minus its conjugate": {
+   "(1, 1, 0, 0)": {}
+  }
+ },
+ "C": {
+  "name": "C: order 6; exp(2 pi i Y) in both E8, SU(3)",
+  "roots": 82,
+  "charged fermions of hand +/-": [
+   288,
+   288
+  ],
+  "net charges": 576,
+  "tachyons": {
+   "1: -1/6": 36,
+   "2: -1/3": 9,
+   "3: -1/2": 4,
+   "4: -1/3": 9,
+   "5: -1/6": 36
+  },
+  "T1 = 0": true,
+  "T3 not 0": false,
+  "ten-form = -(T3/144)(p1 - sum k z^2)": true,
+  "pairs tried": 15288,
+  "b k2 = 12 N in all": true,
+  "cases (k3, k2, b, N): one content, R minus its conjugate": {
+   "(1, 1, 0, 0)": {}
+  }
+ },
+ "D": {
+  "name": "D: half + exchange in E6^3; SU(6) at level 2, SU(5) at level 1",
+  "roots": 52,
+  "charged fermions of hand +/-": [
+   304,
+   304
+  ],
+  "net charges": 256,
+  "tachyons": {
+   "1: -1/4": 8,
+   "3: -1/4": 8
+  },
+  "T1 = 0": true,
+  "T3 not 0": true,
+  "ten-form = -(T3/144)(p1 - sum k z^2)": true,
+  "pairs tried": 5400,
+  "b k2 = 12 N in all": true,
+  "cases (k3, k2, b, N): one content, R minus its conjugate": {
+   "(1, 1, 12, 1)": {
+    "(3,2)": 1,
+    "(3,1)": 10,
+    "(3b,2)": -1,
+    "(3b,1)": -10
+   },
+   "(1, 2, 12, 2)": {
+    "(3,3)": 1,
+    "(3,2)": -2,
+    "(3,1)": 13,
+    "(3b,3)": -1,
+    "(3b,2)": 2,
+    "(3b,1)": -13
+   },
+   "(2, 1, 24, 2)": {
+    "(6,1)": 1,
+    "(6b,1)": -1,
+    "(3,2)": 2,
+    "(3,1)": 13,
+    "(3b,2)": -2,
+    "(3b,1)": -13
+   },
+   "(2, 2, 24, 4)": {
+    "(6,1)": 1,
+    "(6b,1)": -1,
+    "(3,2)": 4,
+    "(3,1)": 9,
+    "(3b,2)": -4,
+    "(3b,1)": -9
+   }
+  }
+ },
+ "E": {
+  "name": "E: order 6; exp(2 pi i Y) in one E8, E6 x SU(2) x U(1) in the other, SU(3)",
+  "roots": 118,
+  "charged fermions of hand +/-": [
+   336,
+   336
+  ],
+  "net charges": 672,
+  "tachyons": {
+   "1: -1/6": 54,
+   "2: -1/3": 9,
+   "3: -1/2": 4,
+   "4: -1/3": 9,
+   "5: -1/6": 54
+  },
+  "T1 = 0": true,
+  "T3 not 0": true,
+  "ten-form = -(T3/144)(p1 - sum k z^2)": true,
+  "pairs tried": 54384,
+  "b k2 = 12 N in all": true,
+  "cases (k3, k2, b, N): one content, R minus its conjugate": {
+   "(1, 1, 0, 0)": {}
+  }
+ }
+}

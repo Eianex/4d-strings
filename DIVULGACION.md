@@ -1,6 +1,104 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
+## Lo último (31 de diciembre, duodécima entrada): qué es medir, qué es suponer, y qué parte del 24 aguanta
+
+**En una frase.** Nuestra ley da 4 dimensiones con 11 condiciones y 8 suposiciones con nombre; si falla una de las dos que solo quitan el 8, da 4 u 8.
+
+### 1. Tres cosas que se parecen: medir, alargar y suponer
+
+Cuelgo pesos de un muelle y mido cuánto se estira:
+
+1. 1 kilo: 2 centímetros.
+2. 2 kilos: 4 centímetros.
+3. 3 kilos: 6 centímetros.
+
+La regla es *estirón = 2 × peso*. Ahora miro tres frases distintas:
+
+- **«Con 3 kilos se estira 6».** Es un *hecho medido*. Lo he visto.
+- **«Con 100 kilos se estirará 200».** Es *alargar* lo medido, o extrapolar. Quizá sí. Quizá el muelle se rompe antes.
+- **«La cinta métrica no encoge mientras mido».** Es una *suposición*. No la he comprobado. Pero si falla, falla todo lo que venía después.
+
+**En nuestra ley hay de las tres.**
+
+- *Medido:* un quark gira 1/2. La fuerza débil distingue al quark del antiquark que gira igual. Hay tres colores.
+- *Alargado:* que la relatividad vale también a energías que nadie ha alcanzado. Y una frase que usábamos sin decirla: **las cargas que vemos en los quarks valen para todas las cuerdas.** Nos la señaló Astra, que es otro modelo. Ahora se cuenta, y el total de frases pasa de 28 a 29.
+- *Supuesto:* ocho frases, cada una con su nombre. Por ejemplo, que una cuerda diminuta, vista de lejos, actúa como un punto.
+
+*Que la cuenta suba no estropea la ley. Antes también la usábamos; solo que no lo decíamos.*
+
+### 2. ¿De dónde sale «sitio = 24 × coste»?
+
+En cada lado de una cuerda cerrada corren ondas. Llamo **sitio** a cuántas cosas vibran allí: cada dirección cuenta 1.
+
+**Una cuerda en calma no tiene energía cero.** En el mundo cuántico, lo que puede vibrar nunca está del todo quieto. En una cuerda, cada unidad de sitio *baja* la energía de la calma en 1/24. Es un número conocido desde hace décadas. Voy sumando:
+
+1. sitio 1: −1/24.
+2. sitio 2: −2/24.
+3. sitio 12: −12/24 = −1/2.
+4. sitio 24: −24/24 = **−1**.
+
+**Ahora, el gravitón.** Es la partícula de la gravedad y no pesa nada. Para hacerlo hay que dar a la cuerda una vibración, y esa vibración cuesta energía. La llamo **coste**. Como al final el total es cero, el coste tiene que tapar justo lo que baja la calma:
+
+> coste = sitio ÷ 24, es decir, **sitio = 24 × coste**
+
+¿Y cuál es el coste? La gravedad gira 2, y cada lado de la cuerda pone 1. Hay dos maneras de poner ese 1:
+
+1. la cuerda entera ondea una vez. Coste 1, luego sitio 24 × 1 = **24**;
+2. lo pone algo que gira por su cuenta. Coste 1/2, luego sitio 24 × 1/2 = **12**.
+
+De ahí los topes. Con el lado de 24 caben 24 direcciones, más el tiempo y la dirección del vuelo: 24 + 2 = 26. Un quark necesita el lado de 12. Allí cada dirección trae compañera y ocupa 1 + 1/2 = 3/2, así que caben 12 ÷ (3/2) = 8, y 8 + 2 = 10.
+
+### 3. ¿Qué parte aguanta si la cuerda corta no es un punto?
+
+Esa es la suposición que más sostiene. La hemos quitado a propósito, para ver qué se cae.
+
+- **La regla aguanta.** «Sitio = 24 × coste» sale por otro camino, con la energía de la calma y la relatividad, que no usa esa suposición. *Sí usa otras de las ocho.*
+- **También aguanta que la gravedad tire igual** de todas las cuerdas pesadas. Es lo que vio Galileo con las bolas, pero para cuerdas. *Con una reserva que ha puesto Astra: está visto por grupos de cuerdas, no para todas a la vez.*
+- **Lo que se cae es saber el coste.** Aplico la regla a varios costes:
+
+> coste 1: 24 × 1 = 24
+> coste 1/2: 24 ÷ 2 = 12
+> coste 1/3: 24 ÷ 3 = 8
+> coste 2/9: 24 × 2 ÷ 9 = 16/3, unas 5,3
+
+Los cuatro cumplen la regla. Y el último no es un juego de números: hay una cuerda escrita en papel, con ese coste, que pasa todo lo que no usa la suposición. *No decimos que exista. Enseña que, sin la suposición, el 24 y el 12 no están obligados.*
+
+**Es como una receta que dice «24 gramos de harina por cada huevo».** La receta sigue siendo buena aunque no sepas cuántos huevos hay. Pero no sabes el tamaño del pastel.
+
+*Es un argumento a mano de una sola sesión nuestra, y el ejemplo de 2/9 está comprobado por código.*
+
+### 4. Cinco cuerdas de ocho dimensiones, puestas a prueba
+
+Nuestra ley dice que en 8 dimensiones no caben quarks como los nuestros. ¿Por qué no construir cuerdas de 8 dimensiones y mirar? Lo hemos hecho con cinco.
+
+En 8 dimensiones, las cargas dejan una cuenta sin pagar. Solo puede pagarla un campo, pariente del gravitón. Y solo cuadra con esta regla:
+
+> tripletes de color que sobran × nivel de la fuerza débil = 12 × parejas de quarks que sobran
+
+(*Sobrar* es tener más de una mano que de la otra. El *nivel* es un número entero que dice cuánto sitio ocupa una fuerza en la cuerda.)
+
+Miro la cuerda que tiene fuerzas de dos niveles:
+
+1. nivel 1 y 1 pareja: hacen falta 12 × 1 ÷ 1 = 12 tripletes. Hay 2 + 10 = 12. **Cuadra.**
+2. nivel 2 y 2 parejas: 12 × 2 ÷ 2 = 12. Hay 12. **Cuadra.**
+3. nivel 2 y 4 parejas: 12 × 4 ÷ 2 = 24. Hay 8 + 9 + 7 = 24. **Cuadra.** *El 7 es de una partícula de color más complicada, que cuenta por siete.*
+
+En nuestro mundo el color está equilibrado: sobran 0 tripletes. Entonces 0 = 12 × parejas, y no sobra ninguna pareja de quarks. *Pero nosotros las vemos.* Por eso el 8 no es nuestro mundo.
+
+**Ninguna de las cinco cuerdas rompe la regla.** Lo ha confirmado un segundo programa, escrito por otra sesión y con otro método. *Cinco casos buenos no son una demostración; uno malo sí la habría tumbado.*
+
+El segundo programa también encontró un exceso nuestro. Habíamos dicho que con el color equilibrado nunca sobran parejas de quarks. Si la fuerza débil se fabrica juntando dos, hay una cuerda con 4 parejas sobrantes, compensadas por otra partícula con color. *Esa partícula no la vemos en nuestro mundo, y la ley ya lo pedía.*
+
+### 5. ¿Cuánto hay que creerse?
+
+- **El resultado:** 4 dimensiones, con 11 condiciones y 8 suposiciones. Es un argumento a mano. *Nadie ha comprobado si las ocho suposiciones son ciertas.*
+- **Quién lo ha leído:** dos lectores que no habían participado en él han leído el texto entero, cada uno en una versión. Son de nuestro mismo modelo, y al segundo se le escaparon tres fallos que encontró Astra. Astra ha leído muchas partes, no el texto entero.
+- **Lo que quedaba por confirmar en la entrada anterior,** que una unión con la gravedad es la misma con la película al revés: Astra lo ha leído ya con sus retoques y le parece bien.
+- **Lo que la ley no da:** por qué el mundo tiene estos quarks. Tampoco el factor 1 + 3 de nuestra fórmula, 2 + 24 ÷ [(1 + 2) × (1 + 3)] = 4. El 24, el 1 y el 1 + 2 salen de la ley. *El 4 llega por otro camino, el de los quarks.*
+
+## 31 de diciembre (undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
+
+> **Al día, duodécima entrada.** El paso que quedaba por confirmar ya está leído y no se cuenta aparte.
 
 **En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que está por confirmar.
 

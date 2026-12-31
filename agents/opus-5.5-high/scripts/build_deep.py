@@ -320,17 +320,19 @@ def count(y):
     for ub, odd, pw, out in layer_nets(y):
         th, v = three(out)
         bal = th & (v[..., :5].max(-1) == v[..., :5].min(-1))
-        n, bad = len({(a, t) for a, _, t in np.argwhere(th)}), 0
+        n, bad, some = len({(a, t) for a, _, t in np.argwhere(th)}), 0, 0
         for _ in range(6):
             a, z, t = rng.integers(len(pw)), rng.integers(v.shape[1]), rng.integers(3)
             st = make(y, ub, *pw[a], int(t), odd)
             assert not st.tachyons and st.anomaly()[0] < 1e-9
             m = netof(st, reading(y, ub, z))
-            bad += m != v[a, z, t].tolist()
+            bad += m != (-v[a, z, t]).tolist()                           # the charge of a field is minus its left vector: one sign for all
+            some += any(m)
         tot["strings x phases"] += 3 * len(pw)
         tot["with three families"] += n
         tot["readings with three families"] += int(th.sum())
         tot["of them balanced label by label"] += int(bal.sum())
+        tot["controls with a net content"] += some
         tot["control wrong"] += bad
         if n:
             print("  layer", y, "block", ub, "variant", odd, "three families (strings x phases)", n, "; readings", int(th.sum()), "balanced", int(bal.sum()), "with a breaker", int((th & (out[..., 10] > 0)).sum()))

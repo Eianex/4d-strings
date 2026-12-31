@@ -63,7 +63,7 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. Programa: [core_law4.py](../scripts/core_law4.py), menos de un segundo; salida: [core_law4.txt](../data/core_law4.txt). *El programa lleva la cuenta de quién usa qué, según una tabla escrita a mano. No demuestra los lemas.* Sin física nueva. No reclamo novedad.
 
-**Textos que junta:** core-partner, core-d8join, core-review15, core-review17, core-review18, core-lasttwo, core-attack2, core-review19, core-review20, core-four66, core-review21, core-balance y core-measured; y en esta edición core-repair1 @ 5a2fc821, core-thirteen @ c3861ee6 con core-review22 @ 5345a936, core-exists @ 91518f75, core-collide @ 6eba3a50 y core-history @ cc3ced76.
+**Textos que junta:** core-partner, core-d8join, core-review15, core-review17, core-review18, core-lasttwo, core-attack2, core-review19, core-review20, core-four66, core-review21, core-balance y core-measured; y en esta edición core-repair1 @ 5a2fc821, core-thirteen @ c3861ee6 con core-review22 @ 5345a936, core-exists @ 91518f75, core-collide @ 6eba3a50, core-history @ cc3ced76 y core-flat @ 6b27a40d.
 
 ## 1. La lista
 

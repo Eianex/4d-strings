@@ -783,3 +783,8 @@
 ~leymaquina|relevopremisa|usa sus frases como hipótesis
 ~seisseis|restadoce|el ejemplo de 6 + 6
 ~quarkspesan|ley4|el dato que quita el 8
+~m5026|m50hija|una de estas hijas
+~cargascierran|ley4|el paso que quita el 8
+~solochoques|ley26|el mismo tope por otro camino
+~solochoques|ley10|el mismo tope por otro camino
+~vacioplano|ley16|otra manera de pedir supersimetría

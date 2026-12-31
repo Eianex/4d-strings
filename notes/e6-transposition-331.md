@@ -9977,6 +9977,8 @@ Informe `core-rulepoint.md`; leído del archivo, no repetido.
 
 ## 562. El campo 104.0 en P1 y P2 (R13760 a R13769), precisado en 569: el suelo es el de mezcla total
 
+> *31 de diciembre, integración 96:* el top falla en esos dos puntos, 25 y 124 GeV contra 172,6: sección 626.
+
 Informe `core-dpair.md`; `doors` y `second` repetidos. *Comprobado hasta ocho campos por un segundo programa de la misma línea y modelo (sección 564), que corrige las cifras de las fuerzas. No es todavía un vacío.*
 
 - La matriz de tipo d se parte en 4 × 7 y 4 × 4. La pareja ligera es la fila 50.0; su masa directa pide clase 2, que ninguno de los 37 lleva.
@@ -10450,6 +10452,8 @@ Informe `core-best.md`. *Un autor. Identidad repetida al integrar en M1, M61 y M
 
 ## 605. La ley, tercera edición: la mano de un quark rápido (R14792, R14793, R14960 a R14970)
 
+> *31 de diciembre, integración 96:* la ley en vigor es la cuarta edición (sección 622); esta tercera está en `core-law3.md`.
+
 > *Corrección, 31 de diciembre, integración 93:* a la lista le faltaban tres frases, y el paso 1 es para D ≥ 4 (sección 610). El espectro de K3 de R14962 ya tiene fuente abierta.
 
 **Texto de referencia: `core-law.md`, tercera edición; sustituye a la lista de la sección 599.** Informes `core-law.md` y `core-review14.md` (segundo lector de la misma línea, con su deducción aparte); programas repetidos, misma salida. *A mano, con hipótesis. La edición entera no la ha leído nadie más; Astra (suyo) leyó partes de las anteriores y no ha visto la corrección de los impares.*
@@ -10564,6 +10568,8 @@ Informe `core-attack2.md`; programa repetido, misma salida. *Un autor; la mayor�
 
 ## 615. Borrador condicional de la ley sin imponer la premisa 3 (R15200 a R15206)
 
+> *31 de diciembre, integración 96:* el borrador es la ley en vigor desde la integración 96: sección 622.
+
 > *31 de diciembre, integración 95:* edición limpia, con las palabras de seis informes: sección 619.
 
 Informe `core-law4.md`, con el texto de `core-lasttwo` 5 y de `core-attack2` 5 ya puesto. **BORRADOR. La referencia sigue siendo `core-law.md`, tercera edición.**
@@ -10602,6 +10608,8 @@ Informe `core-threepulls.md`; programa repetido, misma salida. *Un autor. Hipót
 
 ## 619. El borrador de la ley, leído entero, y sus palabras nuevas (R15320 a R15327, R15400 a R15407, R15420 a R15426)
 
+> *31 de diciembre, integración 96:* el borrador es la ley en vigor; las tres juntas de Astra están escritas a mano: sección 622.
+
 Informes `core-review19.md` (segundo lector, misma línea), `core-balance.md` y `core-measured.md`; programas repetidos, misma salida. *Heurístico en conjunto. La referencia sigue siendo `core-law.md`, tercera edición.* `core-law4.md` tiene edición limpia: su sección 12 dice qué cambió y dónde los informes no coincidían.
 
 - **Aguanta con cambios de palabras (R15327).** 12 condiciones, 9 impuestas y 3 extrapoladas. La mano usa también la 9 (R15325). «D ≥ 4» es el alcance del paso 1, no una condición.
@@ -10631,9 +10639,58 @@ Informes `core-four66.md` y `core-review21.md` (segundo lector, misma línea, qu
 - **18 + 6 no cae por aquí (R15444):** dos partículas de giro 3/2, y pasa en los 25 pares de niveles. *Es un espectro; sus choques no están hechos.* R15446 queda abierta, sin asignar.
 - **La unión en un punto sigue impuesta (R15366, R15445).** Compra la exclusión de 18 + 6. *Línea cerrada.*
 
+## 622. La ley, cuarta edición: la premisa 3 sale de la lista (R15200, R15500 a R15510)
+
+Informes `core-law.md` (cuarta edición, en vigor; la tercera, entera, en `core-law3.md`) y `core-repair1.md`; programas repetidos, misma salida. *Heurístico en conjunto. Astra ha leído core-partner 1.2, core-review18 2, core-lasttwo 1.2, core-repair1 1, 2.3, 3.2 y 4 (primera versión) y el punto 4.1b; ni la redacción final ni la ley entera.*
+
+- **12 condiciones: 9 impuestas, 3 extrapoladas (3, 6 y 9), 0 medidas donde se usan.** Selecciona el 4, no da una causa, no usa el 1/6. Sin supersimetría la 3 falla a un lazo (R15465).
+- **Torres (R15500):** si los descartes conmutan con ∂X y ∂̄X, el espacio es (todas las vibraciones de X) ⊗ H. Es la frase nueva de la 4.
+- **Extracción sin tabla (R15501, R15502):** espectadores pesados comunes; [L₋₁, [L̄₋₁, K₁₁]] = h h̄ K₀₀. Sobrevive (giro propio o fase) × ∂X ∂X⁺. Las 69 son 4 + 3 × 19 + 8 columnas de un ansatz (R15507); R15180 baja a heurístico.
+- **Nada invisible vuelve (R15503, R15504).** G(δC) = (:TC:)₀ − C₀L₀ − C₀.
+- **Sin segundo giro (R15505, R15506):** residuo del polo frontal invertible en un abierto de s, dentro de cada mundo. Pide acoplo regular con una cuerda blanda, impuesto en la 2: es donde atacaría su autor. R15508 a R15510, pruebas de Astra rehechas.
+- *Lean no se ha tocado:* sus hipótesis no son ya palabra por palabra las de esta edición.
+
+## 623. La condición 13 se cambia, no se quita (R15520 a R15526, R15580 a R15587)
+
+Informes `core-thirteen.md` y `core-review22.md` (segundo lector, misma línea, que lo corrige).
+
+- **Contraejemplo a orden más bajo (R15521):** los estados neutros de SU(9)² en D = 8 cumplen las demás condiciones y dejan tr C³ tr W²/12 sin pagar. *No cumplen F3* (R15585).
+- **Texto nuevo:** en el primer efecto de un lazo que distingue la mano, los choques de las fuerzas sin masa cumplen la 5, la 6 y la 9. Las sumas *cierran*; no son cero.
+- **Quién paga (R15582, R15583):** solo un campo sin masa, neutro, de dos índices. Que haya *uno solo* sale de 24 + 12, no de los choques. Signos: +2 por pata del trío, −3 por pata del par; 3 × 4 − 2 × 6 = 0 (R15581).
+- **Curvatura:** no está en la lista; literatura en 24 + 12 (R15524). La segunda prueba del 8 (R15382) queda en control.
+- **F4 (R15584, estimación):** un escalar que se desplaza pagaría solo con m_W por encima de unas 3 · 10⁻⁵ masas de cuerda.
+
+## 624. La lista no está vacía: M50-26 (R15460 a R15468)
+
+Informe `core-exists.md`. *Un autor; el mismo código de espectro que core-m50.*
+
+- **M50-26** (fila 26 de «one line»): 48 estados con color, todos con masa sobre dos líneas planas exactas a nivel árbol; color entero, fotón sin masa. **Ejemplo, no candidata:** pesos repetidos, dos parejas de más, cargas como 0,056.
+- *Sin mirar:* la frase del acoplo regular de la 2, posterior a este informe. A mano: 4, 6, 9, 12 y parte de 5 y 11.
+- **M1 no sirve de ejemplo exacto (R15467):** en su punto simétrico falla F2.
+- De 65 lecturas sin doblete espejo, ninguna lo consigue con la carga eléctrica guardada (R15463).
+
+## 625. Tres caminos cerrados: cuerdas enrolladas, choques y energía cero (R15480 a R15487, R15540 a R15545, R15620 a R15627)
+
+Informes `core-history.md`, `core-collide.md` y `core-flat.md`; programas repetidos, misma salida.
+
+- **Enrolladas (R15486):** encuentros ÷ expansión en d = 3, 0,046 y 0,038, por debajo de 1 como en todas las d. Con el dilatón quieto hay una ventana para 3, pero las otras seis crecen: empujón 1/4 − 1/n, que en n = 6 da 1/12. En nuestras cuerdas no hay qué enrollar. *Cierra esta historia, no toda historia.* 2 + 2 = 4 sigue siendo coincidencia (R15487).
+- **Choques (R15540, R15541):** (26 − D)(D − 2)²/8(D − 1) con coste 1; 4(10 − D)(D − 2)²/(D − 1) con coste 1/2. Con gravitones solos, 11 en lo mirado. Los teoremas de fórmula única valen sin giro: saldrían tres condiciones y entrarían cuatro (R15544).
+- **Energía a un lazo (R15620, R15621):** la media de det(1 − g) es 2 + n₆ − 2n₄; término a término cero en 24 + 12 obliga a una supercarga común. En 12 + 12 no, y ahí no caben los quarks (R15625). No pide orden tres: vale Q₈ (R15623). *R15622 contradice arXiv:2102.00683 y se está releyendo.* No excluido: cero al integrar; sin ejemplo en D = 4.
+
+## 626. El top de M1 con el campo 104 (R15560 a R15568)
+
+Informe `core-topmass.md`. *Un motor, un autor. Órdenes ligeras repetidas; las integrales de los coeficientes, no.*
+
+- **CORRIGE R13769 y las secciones 562 y 564:** en P1 el top sale a 25 GeV (19 a 52); en P2, a 124 (78 a 168). Medido, 172,6.
+- **Por qué:** el H_u ligero es 14.0, no 51.0, y el coeficiente de 41 · 42 · 14 · (52, 109, 131) es −0,0018 ± 0,0009, donde se ponía 1. *Cero numérico, sin demostrar.* Los acoplos guardados 0,27 y 0,67 a 0,70 salían de ahí (R15567).
+- **Acoplo exacto:** 2^(−1/6) g_st = 2^(1/3) g = 1,26 g (R15560). Con H_u = 51.0 daría 174 GeV, pero de 0,7 a 2 g todo da de 170 a 185 (R15566).
+- **La cuerda no queda decidida (R15568).** Se mira si 51.0 puede ser el ligero con 104 encendido (`core-top104`, sin conclusiones).
+
 ## Siguiente paso
 
-**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-repair1` (R15500 a R15519), las juntas que pide Astra en el paso 1 (sección 619); `core-exists` (R15460 a R15479), si alguna cuerda cumple la lista entera del borrador; `core-history` (R15480 a R15499), una causa posible para el 4; `core-thirteen` (R15520 a R15539), si la condición 13 sale de la 5, la 6 y la 9. *Solo si las juntas se escriben y Astra está de acuerdo* se decide si `core-law4` sustituye a `core-law`; si alguna no se deduce, entra en la lista como condición. *Cerrado:* la lectura interna del borrador (619), Lean mientras no cambie la lista (620), las alternativas al 24 y al 12 (621), D = 8 (619).
+**Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-flatsix` (R15660 a R15679), si el espacio plano a un lazo pide una supercarga y, con ella, una carga entera común y el 1/6 (sección 625); `core-sumrule` (R15600 a R15619), la suma sobre el espectro. Después, que otro modelo lea `core-law.md` entera, empezando por el acoplo regular de la condición 2 y por R15502 (sección 622). M1: `core-top104` (R15640 a R15659), si 51.0 puede ser el Higgs ligero con el 104 encendido (sección 626). *Cerrado:* cuerdas enrolladas, choques en vez de superficie (625) y la condición 13 (623).
+
+Anteriores (31 de diciembre, sexta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-repair1` (R15500 a R15519), las juntas que pide Astra en el paso 1 (sección 619); `core-exists` (R15460 a R15479), si alguna cuerda cumple la lista entera del borrador; `core-history` (R15480 a R15499), una causa posible para el 4; `core-thirteen` (R15520 a R15539), si la condición 13 sale de la 5, la 6 y la 9. *Solo si las juntas se escriben y Astra está de acuerdo* se decide si `core-law4` sustituye a `core-law`; si alguna no se deduce, entra en la lista como condición. *Cerrado:* la lectura interna del borrador (619), Lean mientras no cambie la lista (620), las alternativas al 24 y al 12 (621), D = 8 (619).
 
 Anteriores (31 de diciembre, quinta entrada): **Lo primero (en marcha, sin conclusiones).** Fundamentos: `core-review19` (R15320 a R15339), lectura del borrador entero (sección 615); `core-lean1` (R15340 a R15359), la aritmética y la lógica de la ley en Lean, con cada premisa física como hipótesis escrita; `core-four66` (R15360 a R15379). **(Fundamentos, revisión de fuera)** La lista de operadores de `core-review18` 2.1 y la prueba de `core-lasttwo` 1.2, sobre todo su paso 1 (sección 613). *Solo si aguantan* se decide si el borrador sustituye a `core-law`. **(Fundamentos, corta)** ¿Sale {G, G} = 2T con un solo observador rápido y unión en un punto? (sección 617). *Cerrado:* el paso 1 salvo esa lectura, «una sola manera» (616), 12 + 12 (617) y el 1/6 (618).
 

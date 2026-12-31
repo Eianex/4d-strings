@@ -7,6 +7,8 @@
 
 # core-review21: última lectura de las escapatorias del 24 y del 12
 
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15440 a R15446. Programa repetido, misma salida. El texto de la sección 4 está en [core-law4](core-law4.md), y las correcciones, en core-four66. *R15442:* en el título he añadido el par (0, 1), que da el programa y es el espejo de (1, 0).
+
 ## Una página para el propietario
 
 **La pregunta.** La ley dice que cada lado de la cuerda tiene sitio 24 o 12. Sobre el papel quedaban dos escapatorias: 6 + 6 y 18 + 6. ¿Caen sin suponer que las cuerdas se unen en un punto?

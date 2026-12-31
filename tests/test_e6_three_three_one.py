@@ -11159,6 +11159,22 @@ def test_r15320_r15407_integration_95():
     assert "share of spin 2 and of spin 1 asked by the collision: 1/4 3/4" in four
     assert "6 + 6, levels (0, 0): FAILS" in four and "12 + 12, levels (3, 3): ok" in four
 
+    # core-review21: one spin 3/2 particle groups j x (1/2 + 0 + 0), so j -> 2 j, j + 1/2, j - 1/2
+    def groups(spins):
+        left, out = dict(spins), {}
+        for two_j in range(max(left) - 1, -1, -1):  # keys are twice the spin
+            n = left.get(two_j + 1, 0)
+            for key, many in ((two_j + 1, n), (two_j, 2 * n), (two_j - 1, n)):
+                if key >= 0:
+                    left[key] = left.get(key, 0) - many
+            out[two_j] = n
+        assert not any(left.values())
+        return {k: v for k, v in out.items() if v}
+
+    assert groups({4: 1, 3: 2, 2: 0, 1: 0, 0: 3}) == {3: 1, 1: -1, 0: 2}
+    assert groups({4: 1, 3: 2, 2: 27, 1: 108, 0: 138}) == {3: 1, 1: 26, 0: 56}
+    assert "18 + 6: one spin 3/2 fails at none" in text("core_review21")
+
     # core-balance: b k2 = 12 N with b = 2N + n, never b = 0
     def cases(doublets):
         total = 12 * doublets

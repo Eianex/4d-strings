@@ -16,7 +16,7 @@
 >
 > *No ha mirado* todos los sectores tras los descartes, ni D > 4, ni el resto de este texto. **No es una revisión de la ley.** Si alguna junta no se deduce, pasará a la lista y el recuento subirá.
 
-> **Nota del 31 de diciembre de 2026, integración 95.** *Sigue siendo un borrador condicional.* Entran las palabras de cinco informes: [core-review19](core-review19.md) (sección 6), [core-review20](core-review20.md) (sección 4), [core-four66](core-four66.md) (sección 5), [core-balance](core-balance.md) (sección 6) y [core-measured](core-measured.md) (sección 7). El recuento no cambia: **12 condiciones, 9 impuestas y 3 extrapoladas. Ninguna está medida donde la ley la usa (R15420).** La sección 12 dice qué cambió y dónde los informes no coincidían. Registro: R15200 a R15206, más los de esos informes.
+> **Nota del 31 de diciembre de 2026, integración 95.** *Sigue siendo un borrador condicional.* Entran las palabras de seis informes: [core-review19](core-review19.md) (sección 6), [core-review20](core-review20.md) (sección 4), [core-review21](core-review21.md) (sección 4, que corrige a [core-four66](core-four66.md)), [core-balance](core-balance.md) (sección 6) y [core-measured](core-measured.md) (sección 7). El recuento no cambia: **12 condiciones, 9 impuestas y 3 extrapoladas. Ninguna está medida donde la ley la usa (R15420).** La sección 12 dice qué cambió y dónde los informes no coincidían. Registro: R15200 a R15206, más los de esos informes.
 >
 > *Lo que sigue más flojo:* las juntas de la nota de arriba, sobre todo la tabla de 69 términos de [core-review18](core-review18.md) 2.1; que los tirones de giro 2 se puedan medir a la vez (core-review19, 2); y que lo que hay en el punto de unión no dependa del momento, que en la lista se pide.
 
@@ -60,7 +60,7 @@
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. Programa: [core_law4.py](../scripts/core_law4.py), menos de un segundo; salida: [core_law4.txt](../data/core_law4.txt). *El programa lleva la cuenta de quién usa qué, según una tabla escrita a mano. No demuestra los lemas.*
 
-**Textos que junta, leídos en su rama:** [core-partner @ 2048403e](https://github.com/Eianex/4d-strings/blob/2048403edc7a11fd67a214d7f3327cd91145564e/agents/opus-5.5-high/reports/core-partner.md), [core-d8join @ c64711ef](https://github.com/Eianex/4d-strings/blob/c64711ef9f604f769b363408268a9295e78c223e/agents/opus-5.5-high/reports/core-d8join.md), [core-review17 @ 5454f3b5](https://github.com/Eianex/4d-strings/blob/5454f3b5fa279dadccb363c2a53bd3b68cf6bc96/agents/opus-5.5-high/reports/core-review17.md), [core-review18 @ 35dbbd70](https://github.com/Eianex/4d-strings/blob/35dbbd70/agents/opus-5.5-high/reports/core-review18.md) y core-review15 @ fe9c1399. Después: core-lasttwo, core-attack2, core-review19 @ 257c495f, core-review20 @ 45b3a2f9, core-four66 @ ebcbeffb, core-balance @ b6951d81 y core-measured @ 76ca07ab.
+**Textos que junta, leídos en su rama:** [core-partner @ 2048403e](https://github.com/Eianex/4d-strings/blob/2048403edc7a11fd67a214d7f3327cd91145564e/agents/opus-5.5-high/reports/core-partner.md), [core-d8join @ c64711ef](https://github.com/Eianex/4d-strings/blob/c64711ef9f604f769b363408268a9295e78c223e/agents/opus-5.5-high/reports/core-d8join.md), [core-review17 @ 5454f3b5](https://github.com/Eianex/4d-strings/blob/5454f3b5fa279dadccb363c2a53bd3b68cf6bc96/agents/opus-5.5-high/reports/core-review17.md), [core-review18 @ 35dbbd70](https://github.com/Eianex/4d-strings/blob/35dbbd70/agents/opus-5.5-high/reports/core-review18.md) y core-review15 @ fe9c1399. Después: core-lasttwo, core-attack2, core-review19 @ 257c495f, core-review20 @ 45b3a2f9, core-four66 @ ebcbeffb, core-review21 @ c811b36a, core-balance @ b6951d81 y core-measured @ 76ca07ab.
 
 ## 1. La lista más corta
 
@@ -91,7 +91,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 - **El tirón según el momento se deduce (R15421, a mano):** si dos cuerdas ligeras pueden dar una pesada, las dos reciben el mismo tirón. *Deja fuera las cuerdas que nunca se puedan hacer con lo nuestro.*
 - **El tirón igual está medido** en la masa (3 · 10⁻¹⁵) y en el giro de cuerpos que ruedan (0,28 % y 18 %). *En el giro propio de una partícula no está medido (R15422):* ahí descansa entero en R15241.
 - **La 10, fuera de la lista.** *Deducido (R15240, R15241, con la reparación de R15320):* la gravedad no lee un segundo giro. Usa la 2, la 3, la 4, la 5, la 7 y la 9. Vale también si hubiera varios mundos, cada uno con su gravedad: la prueba se hace dentro de cada uno. A mano, y con la junta 3 de la nota de Astra por escribir.
-- **La 12 pide más que la 2a de la tercera edición.** Que la gravedad quieta toque en puntos no basta (R15243). *Parece* ser 2b y 2c, vistas por el observador rápido (R15244, heurístico). 6 + 6 cumple la 2a a tres cuerdas y no se une así; *sus choques de cuatro lo echan sin esta condición* (R15363, con hipótesis): no es una teoría honesta fuera de la ley. La condición sigue impuesta, porque la prueba del 24 y el 12 la usa.
+- **La 12 no sale de que la gravedad quieta toque en puntos (2a):** 6 + 6 lo cumple *a tres cuerdas* y no se une así. **Sigue impuesta, porque la prueba del 24 y el 12 la usa.** *Qué compra:* sin ella queda en pie el espectro 18 + 6 (R15089). El 6 + 6 cae solo: su partícula sin masa de giro 3/2 pide en cada masa una pareja que le falta (R15363, R15440). 18 + 6 es una lista de partículas; nadie conoce sus choques. *Parece* que la 12 es 2b y 2c vistas por el observador rápido (R15244, heurístico).
 - **La regla de los compañeros, {G, G} = 2T, no se pone.** Sale de la lista en un lado de 12 (R15322, a mano, si aguantan R15081 y R15180). Con ella sobra la frase del signo que se pedía solo en 12 + 12 (R15323).
 - **Quién hace qué en el paso 1.** *La gravedad ve solo la suma* de los giros de los dos lados (9 y 10). *El reparto por lados sale de la 11 y la 12:* lo que lee el giro vive en un punto de la superficie y pesa 1, y algo así va por un solo lado.
 
@@ -116,7 +116,7 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15200 a R15206. P
 
 | Quito | Quedan sin excluir |
 |---|---|
-| 1, 2, 4, 5, 7, 11 o 12 | 4, 8, 12, 16, 20, 24… |
+| 1, 2, 4, 5, 7, 11 o 12 | 4, 8, 12, 16, 20, 24… *(para la 12, un ejemplo sobre el papel: 18 + 6, no 6 + 6)* |
 | 3, 9 o F2 | la mano deja de servir: desde 2 |
 | 6 | 2, 4, 6, 8 y 10 |
 | 8, o F1 | 4, 8, 12, 16, 20 y 24 |
@@ -329,7 +329,7 @@ Las juntas de la nota de Astra (`core-repair1`). Si se escriben y ella está de 
 | 4 | número finito de estados por debajo de cada energía; se va «un vacío» | core-review19 |
 | 7 | «de esa misma cuerda» (ya estaba) | core-attack2, core-review19 |
 | 9 | «con cualquier masa y en cualquier D»; trabaja también en la mano. El tirón según el momento sale de la fila: se deduce | core-review19, core-measured |
-| 12 | *tres* cuerdas; se van la frase del signo y «no es una premisa nueva»; 6 + 6 cae solo | core-review19, core-four66 |
+| 12 | *tres* cuerdas; se van la frase del signo y «no es una premisa nueva»; 6 + 6 cae solo, 18 + 6 no | core-review19, core-four66, core-review21 |
 | 13 | también las sumas con curvatura | core-review20 |
 | No 8 | los niveles de los dos lados se restan; segunda prueba en 24 + 12 | core-review20 |
 | Sección 7 | filas 3 y 9, que prometían demasiado | core-measured |
@@ -341,6 +341,7 @@ Las juntas de la nota de Astra (`core-repair1`). Si se escriben y ella está de 
 2. **«Una vibración de la posición cuesta 1 y gira 1».** core-lean1 la pedía como condición. core-review20 la saca de la 3 y la 11. *Va como consecuencia.* En Lean está dentro de `HGraviton`.
 3. **D ≥ 4.** core-lasttwo y core-attack2 la ponían en la 3. core-review19 y core-review20 la dejan fuera. *Va como aviso.*
 4. **Condición 9.** core-review19 dejaba dentro el tirón según el momento. core-measured lo deduce. *Va core-measured.*
-5. **12 + 12.** core-review20 y Lean siguen el camino de 3/16 contra 1/8; core-review19, el de R15260. *No se contradicen:* la lista va con el más corto, y se dice cuál ha visto la máquina.
+5. **Condición 12.** core-four66 y core-review21 proponen textos distintos. *Va el de core-review21,* que dice qué compra la frase.
+6. **12 + 12.** core-review20 y Lean siguen el camino de 3/16 contra 1/8; core-review19, el de R15260. *No se contradicen:* la lista va con el más corto, y se dice cuál ha visto la máquina.
 
 *Lean pide once hipótesis con nombre y tres frases más que van dentro de los tipos (R15387).* No son las doce condiciones: la 2, «orientada» y F4 no dejan número propio.

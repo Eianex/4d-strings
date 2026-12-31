@@ -7,7 +7,15 @@
 
 # core-four66: ¿aguantan los choques del 6 + 6?
 
-> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15360 a R15366. Programa repetido, misma salida. *R15363 entra como heurístico:* descansa en R15362, la extensión a cuerdas pesadas, que es a mano. `core-review21` la está leyendo; sin conclusiones. La unión en un punto sigue impuesta.
+> **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15360 a R15366. Programa repetido, misma salida. *R15363 entra como heurístico:* descansa en R15362, la extensión a cuerdas pesadas, que es a mano. **Correcciones de su segundo lector, [core-review21](core-review21.md), que lo da por bueno con hipótesis:**
+>
+> 1. *3.1, punto 2:* la fórmula vale solo si la cuerda pesada no gira. En general es a/(s − M²) − b/(u − M²), con a + b = 1. No cambia nada.
+> 2. *3.1, punto 3, y 3.2:* donde dice «probabilidad», léase «fuerza con que la partícula blanda actúa».
+> 3. *3.1, punto 4, y límite 1:* el caso pesado **está publicado** (arXiv:2608.04080, R15440), y no hace falta R15241.
+> 4. **R15364 decía demasiado:** vale para tamaños genéricos de los círculos (R15443). Con el giro propio de R15005, la prueba vale para cualquier tamaño.
+> 5. *Sección 5:* el texto para la condición 12 se cambia por el de core-review21, 4. **18 + 6 no cae por este camino (R15444).**
+>
+> La unión en un punto sigue impuesta.
 
 ## Una página para el propietario
 

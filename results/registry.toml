@@ -81913,7 +81913,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15005"]
-assumptions = ["a search without success is not a proof of impossibility", "tree level; readings of which premise fails are by hand, one author", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: TITLE CORRECTED: the 6 + 6 spectrum leaves the list of the nearest, it falls by its own collisions (R15363); the 18 + 6 spectrum, removed so far with the pointlike joining, takes its place"]
+assumptions = ["a search without success is not a proof of impossibility", "tree level; readings of which premise fails are by hand, one author", "one author, one code, unreviewed from outside", "2026-12-31, integration 95: TITLE CORRECTED: the 6 + 6 spectrum leaves the list of the nearest, it falls by its own collisions (R15363); the 18 + 6 spectrum, removed so far with the pointlike joining, takes its place (confirmed, R15445)"]
 evidence = ["agents/opus-5.5-high/reports/core-attack2.md", "agents/opus-5.5-high/scripts/core_attack2.py", "agents/opus-5.5-high/data/core_attack2.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-four66.md"]
 
 [[result]]
@@ -82189,31 +82189,31 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15241"]
-assumptions = ["WEAKEST STEP: section 3.1, points 2 and 4, the extension to heavy strings; the program does not check it", "core-review21 is reading it; no verdict yet", "one author, one code, unreviewed from outside"]
-evidence = ["agents/opus-5.5-high/reports/core-four66.md", "arXiv:1311.2938", "notes/e6-transposition-331.md"]
+assumptions = ["WEAKEST STEP: section 3.1, points 2 and 4, the extension to heavy strings; the program does not check it", "second reader core-review21, same line: it holds with hypotheses, and the heavy case is published (R15440)", "CORRECTED: the formula of 3.1 point 2 is only for a heavy string without spin; in general a/(s - M^2) - b/(u - M^2) with a + b = 1, and nothing changes"]
+evidence = ["agents/opus-5.5-high/reports/core-four66.md", "arXiv:1311.2938", "arXiv:2608.04080", "agents/opus-5.5-high/reports/core-review21.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15363"
-title = "6 + 6 falls without a pointlike joining, with hypotheses: the collision of its spin 3/2 particle with its lightest circling string asks 3/4 of the probability in spin 1, which is absent; no free number enters"
+title = "6 + 6 falls without a pointlike joining, with hypotheses: the collision of its spin 3/2 particle with its lightest circling string asks 3/4 of the strength of the soft spin 3/2 particle in spin 1, which is absent; no free number enters"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15360", "R15362", "R15241"]
-assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic given R15362): it rests on R15362", "the shares 1/4 and 3/4 and the count are by code", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic given R15362): it rests on R15362", "the shares 1/4 and 3/4 and the count are by code, and recounted by another program (R15442)", "TITLE CORRECTED (core-review21): strength, not probability", "it holds also with mass equal to charge (R15441)", "program run again while integrating: same output", "second reader core-review21, same line: not an outside review"]
 evidence = ["agents/opus-5.5-high/reports/core-four66.md", "agents/opus-5.5-high/scripts/core_four66.py", "agents/opus-5.5-high/data/core_four66.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15364"
-title = "No other assignment of own spin on the second circle, nor a helicity carried by circle momentum, repairs R15363"
+title = "No other assignment of own spin on the second circle, nor a helicity carried by circle momentum, repairs R15363, for generic sizes of the circles"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "symbolic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15363"]
-assumptions = ["helicities of the massless states by code, the rest by hand", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
+assumptions = ["helicities of the massless states by code, the rest by hand", "TITLE CORRECTED (R15443): it claimed every size; on a hexagonal torus an invented helicity repairs the first shell and fails at the second", "program run again while integrating: same output", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-four66.md", "agents/opus-5.5-high/scripts/core_four66.py", "agents/opus-5.5-high/data/core_four66.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -82237,7 +82237,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15243", "R15363"]
-assumptions = ["VERDICT; never write that the premise is redundant: the proof of 24 and 12 uses it", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "one author, one code, unreviewed from outside"]
+assumptions = ["VERDICT; never write that the premise is redundant: the proof of 24 and 12 uses it", "18 + 6 has been looked at since (R15444): the spin 3/2 test does not remove it", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-four66.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -82431,6 +82431,90 @@ date = "2026-12-31"
 depends_on = ["R14706", "R15403", "R15405"]
 assumptions = ["ENTERED AS HEURISTIC while integrating (proposed as symbolic given R14706 and R15403): a verdict that rests on an example at lowest order", "it changes one datum for a better one; it does not explain the 4", "one author, one code, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-balance.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15440"
+title = "At tree level in flat D = 4 a massless spin 3/2 particle pulled by gravity pairs every mass level, heavy ones included: {Q, Q+} = 2M on all states of that mass, with no use of pointlike joining"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+assumptions = ["arXiv:2608.04080 for one particle (read: abstract, 2.2.1 to 2.2.3 and the start of 2.2.4); own derivation by hand, not checked by the program", "HYPOTHESES: positive norms, finitely many strings of each mass, collisions with poles only, spin 3/2 particle exactly massless, pull by momentum without mixing strings of equal mass", "second reader, same line and model as the authors: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "arXiv:2608.04080", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15441"
+title = "Short groups (mass = charge) do not rescue 6 + 6: the central charge lives between two spin 3/2 particles, so each short group is a full group of one of them, and all four cases of charges ask for a negative number of groups"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15440", "R15442"]
+assumptions = ["by hand and by code", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "agents/opus-5.5-high/scripts/core_review21.py", "agents/opus-5.5-high/data/core_review21.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15442"
+title = "Independent recount: the lightest 6 + 6 string with circle momentum has spins 2, 3/2 twice and 0 three times; one spin 3/2 particle fails only at levels (0, 0), (1, 0) and (0, 1) up to level 4; the same contradiction holds for any separate interior of content 2 + 2 without extra currents"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15005"]
+assumptions = ["own program, exact; the last clause uses Hellerman's bound, read as an abstract", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "agents/opus-5.5-high/scripts/core_review21.py", "agents/opus-5.5-high/data/core_review21.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "arXiv:0902.2790", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15443"
+title = "R15364 holds for generic circles, helicity 1/2 per momentum included; on a hexagonal torus an invented helicity repairs the first shell and fails at the second"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15442"]
+assumptions = ["it changes the spectrum R15005; with the own spin of R15005 the proof holds for every size", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "agents/opus-5.5-high/scripts/core_review21.py", "agents/opus-5.5-high/data/core_review21.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15444"
+title = "The 18 + 6 spectrum of R15089 has two massless spin 3/2 particles and passes the pairing test at all 25 pairs of levels; with both particles its strings with the side of 6 at rest must have mass equal to charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15089", "R15440"]
+assumptions = ["levels 0 to 4 on each side, one spectrum (the one with E7)", "a list of particles: its collisions were not done, nobody knows whether it works as a string", "second reader, same line and model as the authors: not an outside review", "program run again while integrating: same output"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "agents/opus-5.5-high/scripts/core_review21.py", "agents/opus-5.5-high/data/core_review21.txt", "tests/test_e6_three_three_one.py::test_r15320_r15407_integration_95", "arXiv:0712.2976", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15445"
+title = "VERDICT on the escapes from 24 and 12: 6 + 6 falls without pointlike joining, 18 + 6 does not; the premise stays imposed, and what it still buys is the exclusion of the 18 + 6 spectrum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15082", "R15441", "R15444"]
+assumptions = ["VERDICT; no more work on alternatives to 24 and 12 from this line", "CONDITIONAL DRAFT only (R15200); the law in force (R14792) does not use it", "second reader, same line and model as the authors: not an outside review"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R15446"
+title = "OPEN: which massless spin 1 particle of 18 + 6 reads the circle momentum of the side of 6, as two spin 3/2 particles demand"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R15444"]
+assumptions = ["open question, not assigned"]
+evidence = ["agents/opus-5.5-high/reports/core-review21.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R15420"

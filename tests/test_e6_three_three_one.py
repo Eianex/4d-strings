@@ -11989,3 +11989,148 @@ def test_r17268_r17409_integration_106() -> None:
     assert (tops[0], tops[-1]) == (193.0, 174.3) and tops == sorted(tops, reverse=True)
     pull = [float(x.split()[-1]) for x in lines if x.startswith("m_S 1e+08 start")]
     assert [round(x) for x in pull] == [167, 174, 176, 180]
+
+
+def test_r17313_r17503_integration_107() -> None:
+    """Integration 107: rule for the heavy family, race of two forces, no tachyon by rule."""
+    import cmath
+    import itertools
+    import json
+    import math
+    import re
+    from collections import Counter
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / name).read_text(encoding="utf-8")
+
+    # R17426 to R17428: planes all different and families all different, with the offsets
+    def cells(x: int, y: int, plane: int = 0, spent: tuple = ((), ())) -> int:
+        z = -x - y
+        return sum(
+            len({p, q, plane}) == 3
+            and len({(p - x) % 3, (q - y) % 3, (plane - z) % 3}) == 3
+            and p not in spent[0]
+            and q not in spent[1]
+            for p, q in itertools.product(range(3), repeat=2)
+        )
+
+    tables = Counter()
+    for q, u, d in itertools.product(range(3), repeat=3):
+        lepton, e, third = (u + d - q) % 3, -(q + u) % 3, -(u + d) % 3
+        masses = (cells(q, u), cells(q, d), cells(lepton, e))
+        assert masses == (2 - (q != u), 2 - (q != d), 2 - (u != d))
+        assert (q not in (u, d, third)) == (masses == (1, 1, 2))
+        tables[masses] += 1
+    assert tables == {(2, 2, 2): 3, (2, 1, 1): 6, (1, 2, 1): 6, (1, 1, 1): 6, (1, 1, 2): 6}
+    # R17429: Q and u of plane 0 are spent, the top is Q of plane 1 with u of plane 2
+    assert cells(2, 1, 0, ((0,), (0,))) == 1
+    down = [cells(2, 1, h, ((0,), ())) for h in range(3)]
+    assert down == [1, 1, 0]
+    assert [cells(0, 0, 2, x) for x in (((), ()), ((0,), ()), ((0,), (0,)))] == [2, 1, 0]
+    # R17431 to R17434
+    tau = text("build_tau.txt")
+    points = json.loads(text("build_tau_points.json"))
+    assert {x["string"] for x in points["good"]} == {0, 1, 2, 3, 4, 5, 17, 19, 22, 23, 24}
+    three = points["string17_three_values"]
+    assert len(three["on_field"]) == 29 and abs(three["D"]) < 1e-15
+    line = r"^string (\d+) ; .*: (True|False) .*bottom \[(.*)\] ; tau .*\[(.*)\]"
+    orders = re.findall(line, tau, re.M)
+    assert len(orders) == 11 and {x[0] for x in orders if x[1] == "True"} == {"23", "24"}
+    assert all(x[3].endswith(", 0, 0") and x[2].split(", ")[2] == "0" for x in orders)
+    assert sum(x[2].split(", ")[1] != "0" for x in orders) == 6
+    # R17435: mass / top = N S^3 / sqrt 2 with N from 63.2 to 109.4
+    size = [(goal * math.sqrt(2) / n) ** (1 / 3) for goal, n in ((0.010, 109.4), (0.020, 63.2))]
+    assert 0.050 < size[0] < 0.052 and 0.075 < size[1] < 0.078
+    low, high = (n * 0.251 * 0.153 * 0.104 / math.sqrt(2) for n in (63.2, 109.4))
+    assert math.isclose(low, 0.178, abs_tol=2e-3) and math.isclose(high, 0.309, abs_tol=2e-3)
+
+    # R17417 to R17424: two hidden forces
+    race = text("build_race.txt")
+    assert [round(3 ** (b / (b - a))) for a, b in ((8, 9), (6, 9), (3, 4))] == [19683, 27, 81]
+    assert "pairs 61 ;" in race and "pairs 29 ;" in race and 218 + 35 == 253 and 9 + 2 == 11
+    neutral = [float(x) for x in re.findall(r"D_2 / D_1 under any U\(1\): (\S+)", race)]
+    assert len(neutral) == 5 and max(neutral) < 1e-13
+    assert "L60 x 8.63 m_3/2 6.2e+06" in race and 6 / 3 == 8 / 4
+    assert 1e97 < 5.1e12**4 / 2.5e-47 < 5e97  # observed vacuum energy, GeV^4
+    assert "switch on: 20 ; with one product alone 14" in race
+
+    # R17313, R17316, R17347 to R17354: the sisters of M64
+    sisters = text("build_sisters.txt")
+    blocks = re.split(r"^== (?=\d+ reading)", sisters.split("== bottom")[0], flags=re.M)[1:]
+    assert len(blocks) == 25
+    clean = {i for i, b in enumerate(blocks) if re.search(r"SU\([3-6]\)  index.*partner \{\}", b)}
+    assert clean == {9, 10, 11, 12, 13, 14, 15, 16, 23, 24}
+    assert "with D = 0 1152" in sisters and "with D = 0 1344" in sisters
+    kept = json.loads(text("build_sisters_points.json"))
+    assert [len(kept[k]["fields"]) for k in ("su4", "su3", "late")] == [22, 24, 23]
+    assert "superpartners 1e+07: miss 0.47" in sisters
+    assert "23 SU(3)xSU(3) in SU(6) 6 6 ([18.0, 18.0]" in sisters
+    # R17477 to R17485: no second clean force for M65
+    m65 = text("build_m65.txt")
+    assert "one per orbit: 95" in m65 and "'all close': 3, 'strings': 9, 'three families': 2" in m65
+    assert m65.count("net (6, 6, 6, 6, 6) joins True SO(8) x SU(3)") == 3 and 18 / 6 == 9 / 3
+    whole = re.findall(r"^   (?:E6|second E8) 3 (.*) : \d+$", m65, re.M)
+    assert "strings 72594" in m65 and len(whole) == 4
+    assert set(whole) == {"SU(4) x SU(4)", "SU(6)", "SU(3)", "SU(3) x SU(3)"}
+    joint = [x for x in m65.split("== joint") if "superpartners 1e+08" in x]
+    asked = [float(x) for b in joint for x in re.findall(r"^   \d\.\d\d  (\d\d\.\d)  ", b, re.M)]
+    assert len(asked) == 24 and (min(asked), max(asked)) == (21.4, 24.5)
+
+    # R17321, R17322: the open doors
+    def energy(turn: tuple) -> float:
+        return sum(abs(x) for x in turn) / 2 - 1 / 2
+
+    assert energy((0, 0, 0)) == -1 / 2
+    assert math.isclose(energy((1 / 3, 1 / 3, 2 / 3)), 1 / 6)
+    assert math.isclose(energy((1 / 3, 1 / 3, 0)), -1 / 6) and math.isclose(2 - 2 / 6, 60 / 36)
+    turns = [t for t in itertools.product(range(3), repeat=3) if sum(t) % 3 == 0 and any(t)]
+    assert len(turns) == 8 and sum(0 in t for t in turns) == 6
+    # R17324, R17325, R17437, R17438, R17497 to R17501
+    rule, broken = text("build_notachyon.txt"), text("build_n138.txt")
+    assert "7043" in rule and 2 * (153 + 22 + 3259) + 175 == 7043 and 56 + 7 == 63
+    assert "strings done 153 of 153 ; spectra 459 ; tachyons 0" in rule
+    assert "spectra 9777 ; tachyons 0" in broken and 9777 == 3 * 3259
+    assert 459 + 66 + 9777 == 10302 and 531 + 1809 == 2340
+    assert "three clean breaks 531" in broken and "three clean no breaker 51\n" in broken
+    first = broken.split("sum 16")[0]
+    assert "three clean breaks" not in first
+    assert "distinct contents 11" in broken
+    assert broken.count("b with all -1.0 | without scalars 3.67") == 3
+    # R17444, R17445: norms of the scalar and of the tachyon
+    assert 1 / 2 + 3 / 4 == 5 / 4 and (48 + 8 + 16) / 36 == 2 > 5 / 3
+
+    # R17501: one loop by hand, scales of the report
+    def run(a: float, b: float, lo: float, hi: float) -> float:
+        return a - b * math.log(hi / lo) / (2 * math.pi)
+
+    string = 2.7e17
+    weak = run(29.6, -19 / 6, 91.2, string)
+    left_right = run(8.5, -7, 91.2, string)
+    four = run(run(8.5, -7, 91.2, 5e11), -10.5, 5e11, string)
+    assert 0.005 < (left_right - weak) / weak < 0.02 and 0.15 < (four - weak) / weak < 0.18
+
+    # R17457, R17458: nine or none
+    swap = json.loads(text("build_swap3.json"))
+    assert 3**9 // 3**7 == 9 and 3 * 8 > 22 >= 3 * 6 and swap["count"]["strings"] == 3573
+    assert {x["net Q"] for x in swap["kinds"] if x["reading"].startswith("families")} == {0, 9}
+    # R17460 to R17466: charge times 1, w, w^2
+    w = cmath.exp(2j * math.pi / 3)
+
+    def mass(a: complex, b: complex, h: complex, labels: tuple) -> float:
+        return abs(sum(x * w**k for x, k in zip((a, b, h), labels, strict=True)))
+
+    for a, b in ((0.3, 1.1), (1.0, -0.2), (0.5, 0.5)):  # real charges: charm = top
+        one, two = mass(a, b, -a - b, (1, 2, 0)), mass(a, b, -a - b, (2, 1, 0))
+        assert math.isclose(one, two)
+    q, u, d, hu, hd, n = w, 1, w**2, w**2, 1, w
+    lepton, e = -2 * w, 2 * w - 1
+    zero = (q + u + hu, q + d + hd, lepton + e + hd, n + w * hu + w**2 * hd)
+    assert max(abs(x) for x in zero) < 1e-12
+    ups = sorted(mass(q, u, hu, x) for x in ((0, 2, 1), (2, 0, 1)))
+    downs = sorted(mass(q, d, hd, x) for x in ((1, 2, 0), (2, 1, 0)))
+    leptons = sorted(mass(lepton, e, hd, x) for x in ((1, 2, 0), (2, 1, 0)))
+    assert ups[0] < 1e-12 > downs[0] and math.isclose(ups[1], 3) and math.isclose(downs[1], 3)
+    assert math.isclose(leptons[0] / leptons[1], 1 / math.sqrt(3))

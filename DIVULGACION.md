@@ -1,6 +1,130 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimocuarta entrada): una condición que ningún mundo podía cumplir
+## Lo último (31 de diciembre, decimoquinta entrada): por qué un quark pesa mucho más que sus hermanos
+
+**En una frase.** Hemos dejado de demostrar y hemos vuelto a construir: el 3 trae materia de una sola mano, y si cada familia vive en un plano escondido, lo mismo que separa dos fuerzas deja un solo quark muy pesado. *Es una pista, no nuestro mundo todavía.*
+
+### 1. Qué es la mano de una partícula
+
+Un tornillo avanza al girarlo. Los normales avanzan si giras hacia la derecha. Hay otros, raros, que avanzan si giras hacia la izquierda.
+
+Un electrón o un quark también gira sobre sí mismo mientras vuela. Si gira como el tornillo normal, es de mano derecha. Si gira al revés, de mano izquierda.
+
+**¿Y un espejo?** Pon un tornillo normal delante de un espejo. El reflejo avanza girando al revés: *el espejo cambia la mano.* Por eso llamamos **espejo** de una partícula a otra con las mismas cargas y la mano contraria.
+
+En 1956 y 1957 se descubrió algo muy raro: *la fuerza débil solo siente las partículas de mano izquierda.* Nuestro mundo y su reflejo no son iguales.
+
+**¿Por qué importa tanto?** Porque una masa une una mano con la otra. Si una partícula tiene espejo, los dos pueden juntarse sin ayuda y pesar muchísimo. Desaparecen de lo que vemos. *Las que quedan ligeras son las que no tienen espejo.* De esas estamos hechos.
+
+### 2. Qué añade el 3
+
+La historia de la cuerda va por pasos, y cada paso añade una operación:
+
+1. la primera cuerda no tiene ninguna, y solo hay partículas como la luz y la gravedad;
+2. la segunda añade una de orden **dos**: hecha dos veces, vuelve al principio. *Trae los fermiones,* los ladrillos de la materia;
+3. la tercera añade una de orden **tres**: hecha tres veces, vuelve al principio. *¿Qué trae?*
+
+Para verlo hemos construido la misma cuerda dos veces, con el 3 y sin él, y hemos restado.
+
+- Sin el 3, cada partícula de materia tiene su espejo.
+- Con el 3 aparecen 306 campos nuevos, y muchos no lo tienen.
+
+**El 3 no trae otra clase de partícula. Trae la mano.** *(Calculado por código, en una cuerda.)*
+
+También trae copias, que recuerdan a las tres familias. *Pero en esta cuerda salen seis, y en la naturaleza hay tres.*
+
+### 3. Su huella: una partícula hecha por dos quarks distintos
+
+Una cuerda vibra como la de una guitarra, y cada vibración es una partícula. Llamemos M₁ a la masa de la primera vibración corriente. Con el 2 y el 3 juntos aparecen peldaños intermedios. Se cuentan con la masa al cuadrado:
+
+> 1/6 de M₁², luego 2/6, luego 3/6… hasta 6/6, que es el corriente
+
+Para tener la masa se hace la raíz. El primero:
+
+> √(1/6) = 0,41, así que pesa 0,41 × M₁
+
+Esa partícula aparece al chocar **dos quarks distintos**, y nunca al chocar dos gluones. *Sería una firma muy clara.*
+
+**¿Podemos verla?** No. Pesa unos 750.000 billones de veces lo que un protón, y el mayor acelerador llega a unas 14.000 veces. *Es una huella sobre el papel.*
+
+### 4. ¿Los tres planos son los tres colores?
+
+En nuestras cuerdas hay tres planos escondidos que giran un tercio de vuelta, y el espacio que vemos, que no gira. Son 3 + 1. Los quarks tienen tres colores, y el electrón ninguno. También 3 + 1.
+
+*¿Y si fuera lo mismo?* Era una idea preciosa. **No lo es.** Lo hemos visto por dos caminos:
+
+- si los atas, aparece una partícula sin masa con diez colores, y nadie la ha visto;
+- la pieza que los ataría cambia el color de una partícula sin cambiar su carga. Saldrían partículas sueltas con carga de 2/3, y todas las sueltas que conocemos llevan carga entera.
+
+Pero hay otro tres: **las familias.** El quark up tiene dos hermanos iguales y más pesados, el charm y el top. *Ese tres sí se puede atar a los planos.*
+
+### 5. Un quark pesado y dos ligeros
+
+El top pesa unas 180 veces lo que un protón. El charm, algo más que uno. El up, casi nada. Redondeando: (0, 0, m). *¿Por qué uno solo?*
+
+Un quark pesa porque tres cosas se juntan en un punto: su mitad izquierda Q, su mitad derecha u, y el Higgs. En esta cuerda cada una lleva dos números, el de su familia (1, 2 o 3) y el de su plano (1, 2 o 3). La regla es:
+
+> los tres números de familia, distintos; y los tres planos, distintos
+
+Encendemos el Higgs de la familia 3. Quedan dos maneras de repartir las familias entre Q y u: la 1 y la 2, o la 2 y la 1.
+
+**Caso A. Cada familia en su plano: plano = familia.** Si las familias son distintas, los planos también. *Las dos maneras valen.* Salen dos quarks pesados iguales. Mal.
+
+**Caso B. Q va dos planos por delante, u uno, y el Higgs ninguno.** Después del plano 3 se vuelve al 1.
+
+| Q | u | Higgs | Planos | ¿Vale? |
+|---|---|---|---|---|
+| familia 1: 1 + 2 = 3 | familia 2: 2 + 1 = 3 | familia 3: 3 | 3, 3, 3 | no |
+| familia 2: 2 + 2 = 4, o sea 1 | familia 1: 1 + 1 = 2 | familia 3: 3 | 1, 2, 3 | **sí** |
+
+*Solo vale una.* **Sale un solo quark pesado.**
+
+¿Y quién decide si estamos en A o en B? Aquí viene lo bonito. En estas cuerdas el color y la fuerza débil empiezan siendo una sola fuerza. Una operación las separa, *y es la misma que adelanta a Q y a u de manera distinta.* Si siguen juntas, A. Si se separan, B.
+
+> **Hay dos fuerzas distintas, y hay un solo quark muy pesado: aquí las dos cosas tienen la misma causa.**
+
+*(A mano, y comprobado por código en las 27 formas de atar.)*
+
+### 6. Lo que falla
+
+- **Las fuerzas.** Las tres fuerzas cambian con la energía, y se espera que se junten muy arriba. Para eso, un número que compara la hipercarga con las otras debería ser 5/3 = 1,67. En estas cuerdas es 17/3 = 5,67. *No se juntan.*
+- **Los leptones.** Salen dos iguales. El tau pesa 17 veces lo que el muon.
+- **El número tres.** Atar familias y planos da tres muchas veces, y otras 0, 4 o 6. *No explica por qué hay tres.*
+
+Teníamos otras ocho cuerdas donde un solo quark podía pesar, por otro mecanismo. *Las hemos mirado una a una, y fallan las ocho.*
+
+### 7. Por qué contar campos hace ligero a un quark
+
+El charm no pesa cero. ¿De dónde saca su masa? De un rodeo: necesita que esté encendido un campo más, S.
+
+Cada campo encendido tiene un tamaño. Lo que cuenta es ese tamaño dividido entre M_P, la escala de la gravedad, que es enorme. Pongamos que sale 1/10:
+
+1. con ningún campo de más: 1. Es el top;
+2. con uno: 1/10;
+3. con dos: 1/10 × 1/10 = 1/100.
+
+*Cada campo de más divide otra vez.* Es como una fotocopia de una fotocopia: cada paso pierde un poco. **Así, contando campos, salen masas muy distintas sin poner ningún número minúsculo.**
+
+Faltaba saber cuánto vale el número de delante. Lo hemos calculado para un campo de más: entre 3 y 4. Con eso, el charm pide S ÷ M_P de unas 5 diezmilésimas.
+
+### 8. El charm y el neutrino
+
+Los neutrinos pesan poquísimo: el mayor, al menos 0,050 eV, diez millones de veces menos que un electrón. Una explicación conocida es el **balancín**: el neutrino tiene un compañero muy pesado, y cuanto más pesa el compañero, menos pesa él.
+
+¿Y si el mismo campo S diera masa al charm y al compañero del neutrino? Entonces S se va de la cuenta y queda una relación entre los dos:
+
+> calculado: 0,015 a 0,018 eV; medido: 0,050 eV
+
+*Se queda unas tres veces corto.* Aun así, llama la atención: el charm pesa unos 25.000 millones de veces más que un neutrino, y la cuenta falla solo por tres. **No es una predicción cumplida.** Hemos elegido un camino entre tres, y las cuerdas que tenemos guardadas todavía no lo usan.
+
+### 9. ¿Cuánto hay que creerse?
+
+- **Las cuentas de una cuerda:** hechas por programa, y repetidas casi todas al reunirlas. Cada una tiene un solo autor y *nadie más la ha leído.*
+- **Que sea nuestro mundo:** no. Ninguna de estas cuerdas lo es, y *ningún número medido sale todavía.*
+- **Lo que nos llevamos:** una regla para elegir la próxima cuerda. *Atar cada familia a un plano, separar las dos fuerzas, y buscar ahí el 5/3.* Es lo que estamos construyendo ahora.
+- **La cadena 26 → 10 → 4** queda como estaba, con sus condiciones. No la seguimos puliendo.
+
+## 31 de diciembre (decimocuarta entrada): una condición que ningún mundo podía cumplir
 
 **En una frase.** Hemos encontrado y arreglado tres huecos en la prueba de nuestra ley, y el resultado sigue igual: 4 dimensiones, con 11 condiciones y 8 suposiciones con nombre; si falla una de las dos que solo quitan el 8, 4 u 8.
 

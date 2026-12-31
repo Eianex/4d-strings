@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** Registrado como R17118 a R17126 y R17167 a R17172. Un autor, sin lector. R10322 queda precisado como aquí se pide.
+
 **Qué se ha construido:** la matriz de masas de los quarks ligeros de M30, en el vacío guardado S1a, con acoplos de cuatro campos calculados en la cuerda. Ningún coeficiente es libre.
 **Qué predicción cambia:** el polo de 1/6 sí llega a los quarks ligeros en M30, pero a través de Higgs que en S1a son pesados. Los dos Q ligeros quedan sin masa de tipo up. En los down aparece una sola masa, con un solo campo encendido, y su doblete **no** es el del top: eso va contra lo observado.
 **Qué es nuevo y qué es comprobación:** nuevos son los dos números universales de los acoplos de M30, su reparto entre polos y la matriz de S1a. La fórmula de cuatro campos ya estaba (`m30-couplings`), con el coeficiente que después usó también `m43-proton`. La idea de que se tomaban «de orden uno» solo vale para los términos de cinco campos o más.

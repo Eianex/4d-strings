@@ -1,3 +1,5 @@
+> **Nota del 31 de diciembre de 2026, integración 104.** El programa no se puede repetir solo con el repositorio: pide una carpeta WORK con 7FC8358B7819.pkl, que hace `generic_count_labels.py 7FC8358B7819:0:2`.
+
 **Las dos parejas de M61 no son un fallo: la cuerda permite que pesen, unos 10¹³ a 10¹⁴ GeV. Pero con ese peso las tres fuerzas no se juntan (fallan por 1,2 a 2,5; se admite 0,5). M61 no pasa a ser la cuerda de trabajo en este punto. Paro aquí.**
 
 > **Nota del 31 de diciembre de 2026, integración 103.** Registrado como R16898 a R16906. El programa no se ha vuelto a ejecutar al integrar: pide archivos de trabajo que no están en el repositorio.

@@ -133,6 +133,8 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 3. Ejemplo. Una partícula vive entre 0 y 1 en una recta. Mirar cuánto cambia su onda en cada punto no la saca de ahí. *Moverla, sí:* un paso basta.
 4. Hay que pedir que tampoco los movimientos completos saquen nada. No sabemos deducirlo.
 
+> *31 de diciembre de 2026, duda abierta, sin veredicto ([core-review45](core-review45.md)):* esta frase puede fallar para los campos de unión de peso total 3. Falla en un modelo de tres corrientes, a mano; en M50-26 no se sabe.
+
 *Sin cualquiera de las dos caen 24, 12, 26, 10 y «no 8». Sigue «4, 8, 12, 16…».*
 
 **La cuenta entera:**

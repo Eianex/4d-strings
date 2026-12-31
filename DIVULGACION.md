@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, séptima entrada): de dónde salen el 24 y el 12, y qué parte ponemos nosotros
+## Lo último (31 de diciembre, octava entrada): la mano de un quark, y por qué hay que mirar también al antiquark
+
+**En una frase.** Hemos comprobado que la ley no hace trampa: «quarks como los nuestros» no lleva el 4 escondido.
+
+### 1. La sospecha
+
+Nuestra ley dice que un mundo con quarks como los nuestros solo puede tener 4 dimensiones. Un lector desconfiado preguntaría: *¿y si al describir los quarks ya habéis dicho «4» sin daros cuenta?* Sería como «todo soltero está sin casar»: verdad, pero no enseña nada.
+
+El hecho sospechoso es la *mano*. Vamos a construirla desde cero.
+
+### 2. La mano, paso a paso
+
+Un quark rápido vuela y a la vez gira. Gira de lado a lado, en los planos que *cruzan* su vuelo. ¿Cuántos planos hay? El tiempo gasta 1 dimensión y el vuelo otra. Quedan D − 2, donde D es el número de dimensiones. Un plano gasta 2:
+
+1. **4 dimensiones:** 4 − 2 = 2. Un plano.
+2. **6 dimensiones:** 6 − 2 = 4. Dos planos.
+3. **8 dimensiones:** 8 − 2 = 6. Tres planos.
+4. **10 dimensiones:** 10 − 2 = 8. Cuatro planos. *Y así sigue.*
+
+En cada plano el quark gira en un sentido o en el otro: + o −. **La mano es el producto de los signos.** Con (+) sale +. Con (+, −) sale −. Con (+, −, −) sale +.
+
+*¿Por qué el producto y no un signo suelto?* Porque con dos planos puedo dar media vuelta al aparato y cambiar los dos signos a la vez. El producto no se entera.
+
+### 3. El antiquark
+
+El antiquark es el quark con todo al revés: carga contraria y, volando igual, giro contrario en *todos* los planos. Cada signo que cambia multiplica por −1:
+
+1. **Un plano:** −1. *La otra mano.*
+2. **Dos planos:** (−1) × (−1) = +1. *La misma mano.*
+3. **Tres planos:** −1. *La otra mano.*
+4. **Cuatro planos:** +1. *La misma mano.*
+
+Con un número impar de planos, el antiquark tiene la otra mano. Con un número par, la misma.
+
+La fuerza débil es la que cambia un quark en otro, en la radiactividad. Vemos que siente al quark de una mano y no al antiquark de esa misma mano. *Con 2 o 4 planos no podría:* si siente al quark, siente también a su antiquark, y los dos tienen la misma mano. **Fuera el 6 y el 10. Quedan el 4 y el 8.** El 8 cae por otra cuenta: el color no cabe.
+
+La definición sirve en 4, 6, 8 y 10. *No dice «4» en ninguna parte.*
+
+### 4. Dónde sí habría trampa
+
+**Primera.** Decir «todos los quarks que siente la débil giran hacia el mismo lado». Con más de un plano, media vuelta al aparato cambia ese lado. La frase solo puede ser verdad con *un* plano. *Es contar dimensiones con otras palabras.* No la usamos.
+
+**Segunda, más escondida.** Los mejores experimentos miran quarks. Para hablar del antiquark se suele decir «tendrá la otra mano». Pero acabamos de ver que eso vale en 4 y en 8, y no en 6 ni en 10. *Usarlo sería dar por hecho lo que queremos probar.* Hay que haber visto antiquarks.
+
+Se han visto. El quark más pesado, el top, se deshace antes de que nada lo moleste, y sus restos cuentan cómo giraba. El detector ATLAS mide:
+
+> quark top: **+0,91 ± 0,10**
+> antiquark top: **−0,79 ± 0,16**
+
+Un +1 sería girar siempre hacia un lado, y un −1, siempre hacia el otro. Van al revés, como toca. *Con dos reservas:* es un solo tipo de quark, y se mide con él quieto.
+
+**Confianza.** *Los signos son exactos. Las medidas están publicadas. Que la débil no distingue direcciones es relatividad. Lo han leído dos lectores de nuestra misma línea. Y sigue sin ser una causa:* la ley dice qué dimensiones no valen, no por qué el mundo es así.
+
+### 5. Una máquina sigue la ley de hoy
+
+Lean es un programa que comprueba demostraciones sin dejar saltar ningún paso. Le hemos dado la edición de hoy, escrita en trece frases. De ellas sale el 4. Si quita una, la que sea, aparece otra dimensión que cumple las demás.
+
+**Comprueba la lógica, no la física.** Es como revisar una factura: mira que la suma esté bien, no si te vendieron lo que pone. *Seis de las trece frases son pasos que hicimos a mano, y la máquina se los cree.*
+
+### 6. La cuerda de ejemplo, contada dos veces
+
+Una ley sobre algo que no existe no serviría. Tenemos una cuerda de ejemplo, **M50-26**, y un segundo programa ha vuelto a contar sus partículas. *Salen las mismas.*
+
+También se ve por qué no es nuestro mundo. En ella los pesos cumplen un Pitágoras:
+
+> (peso de la W)² = (peso de unos quarks)² + (peso de los otros)²
+
+En un triángulo así, ningún lado corto gana al largo. Ningún quark puede pesar más que la W. *El nuestro sí:* el top pesa 173 GeV y la W 80.
+
+### 7. Sumar todas las partículas
+
+Hay dos clases de partículas: *bosones*, como la luz, y *fermiones*, como los quarks. Imagina que cada bosón suma 1 y cada fermión resta 1, y que contamos todas las de una cuerda, también las pesadísimas. Son infinitas, así que a las muy pesadas les ponemos un freno y lo soltamos poco a poco.
+
+Los artículos dicen que el total es cero, *si se puede olvidar* un estado raro. Ese estado no es una partícula: aparece solo en las cuentas del vacío. En nuestra cuerda M50 no se puede olvidar. Hay 2 en 4 dimensiones, uno por cada forma de vibrar una onda de gravedad, y cada uno aporta 24 − 264 = −240:
+
+> 2 × (−240) = **−480**
+
+El 24 es el mismo de la ley: las 24 direcciones en que vibra la cuerda. *Es bonito, pero no elige el 4:* en 6 dimensiones sale 2016, y en 8, −2880. Y hoy nadie puede medirlo. Astra, otro modelo, ha revisado la prueba y ha aportado una segunda. *Vale con las hipótesis escritas, no para cualquier cuerda.*
+
+### 8. Dos cosas que no han salido
+
+**El 1/6.** Los precios de la ley son 1, 1/2 y, para quien quiera, 1/6. Esperábamos que un espacio plano obligara al 1/6. *No obliga.* Lo que obliga es pedir que cada bosón tenga un fermión con su mismo peso. Nadie ha visto eso en nuestro mundo. El 1/6 sigue siendo optativo.
+
+**Nuestra cuerda favorita.** A M1 le encendimos un campo, el 104, para que cuadraran las fuerzas y el protón durara. Ese campo hace pesadísimo al Higgs que da su peso al top. *Una cosa quita la otra.* De 514 maneras de encender campos, solo una, la 283, deja sitio para las dos, y nadie la ha resuelto. **Hoy M1 no tiene ningún punto con todo a la vez.** No queda descartada, pero estamos comparando otra vez las cuatro favoritas.
+
+## 31 de diciembre (séptima entrada): de dónde salen el 24 y el 12, y qué parte ponemos nosotros
+
+*Corrección, octava entrada: el paso 7 está escrito con más cuidado arriba, y el «casi nada, quizá cero» del top de M1 es un cero.*
 
 **En una frase.** La ley que lleva de 26 a 10 y a 4 tiene texto nuevo. Su frase más rara ya no se impone: sale de que la gravedad tira de todo y de que las cuerdas se unen en un punto.
 

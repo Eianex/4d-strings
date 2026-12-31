@@ -4,7 +4,87 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (octava entrada) · Los hechos de los quarks no llevan el 4 escondido. Y una máquina sigue la ley de hoy
+
+**1. ¿Hacíamos trampa? (R15680 a R15688, R15760 a R15767).** *Los signos, exactos por código; las medidas, de fuentes publicadas, varias solo por el resumen; el resto a mano. Dos lectores de nuestra misma línea.*
+
+La ley dice: «un mundo con quarks como los nuestros solo puede tener 4 dimensiones». Si «como los nuestros» ya llevara el 4 dentro, no diría nada. **No lo lleva.**
+
+El hecho delicado es la *mano* del quark. Un quark rápido gira en los planos que cruzan su vuelo. El tiempo y el vuelo gastan 2 dimensiones, y cada plano gasta otras 2. En cada plano el giro es + o −, y la mano es el producto de los signos. El antiquark gira al revés en todos:
+
+| dimensiones | planos | cambian de signo | mano del antiquark |
+|---:|---:|---:|---|
+| 4 | 1 | 1, impar | **la otra** |
+| 6 | 2 | 2, par | la misma |
+| 8 | 3 | 3, impar | **la otra** |
+| 10 | 4 | 4, par | la misma |
+
+Vemos que la fuerza débil siente a un quark y no a un antiquark que vuele y gire igual. Con 6 o 10 dimensiones eso es imposible. Quedan 4 y 8, y el 8 cae por el color y las cargas.
+
+*Tres cuidados que faltaban:*
+
+- **Hay que haber mirado antiquarks.** «Si el quark es zurdo, el antiquark es diestro» es una regla que solo vale en 4 y en 8. Usarla sería la trampa. Se ha medido: el quark top da +0,91 ± 0,10 y el antiquark top −0,79 ± 0,16, en reposo y para un solo tipo de quark.
+- **De qué partículas se habla.** Entre las vibraciones pesadas hay quarks de los dos giros. La frase vale para las que no pesan antes de que la débil se rompa.
+- **Dónde se comparan las fuerzas.** Por encima de 4 dimensiones toda fuerza se apaga al bajar la energía. Se comparan en la cuerda, no en la W. *Que los quarks sean ligeros frente a la cuerda no está medido: se deduce de la gravedad.*
+
+**Cambian palabras de la ley, no la cuenta:** 12 condiciones, 9 puestas a mano, 3 llevadas más lejos de lo medido. Sigue siendo una comparación, no una causa. La lista de frases está en la sección 13 de `core-law.md`.
+
+**2. Una máquina sigue ya la edición de hoy (R15720 a R15728).** *Comprobado en Lean, en local, archivo por archivo.*
+
+La prueba que teníamos seguía la edición anterior. La nueva parte de **trece hipótesis** y saca el 4. Si se quita una cualquiera, hay números que cumplen las otras doce con otra dimensión. *Son números, no cuerdas.*
+
+**Lo que no comprueba: la física.** Seis de las trece son pasos hechos a mano que la máquina se cree. Siete condiciones solo entran ahí dentro. *Es donde hay que atacar la ley.*
+
+También ha enseñado algo: «las cuentas de cargas cierran» no basta para quitar el 8. Tiene que pagarlas *un solo* campo. Con dos, el 8 vuelve.
+
+**3. La cuerda de ejemplo aguanta un segundo programa (R15700 a R15709).** *Dos programas, independientes solo en parte. Orden más bajo.*
+
+M50-26 es la cuerda que enseña que la lista no está vacía. Salen las mismas partículas: 504 estados que son bosones, 912 que son fermiones, y sus 48 estados con color pesan. **Y ahora se ve mejor por qué no es nuestro mundo:**
+
+- en ella M_W² = m₁² + m₂², donde m₁ y m₂ son los pesos de sus dos clases de quarks. *Ningún quark puede pesar más que la W.* El top pesa más del doble;
+- con esas líneas, las cargas fraccionarias son obligadas. *Decíamos que eran una elección;*
+- 360 de sus 456 fermiones siguen sin peso.
+
+*Sin mirar en ella:* el tirón suave de la condición 2.
+
+**4. La suma de todas las partículas: −480 (R15600 a R15611).** *Demostrada con hipótesis, por dos caminos; uno es de Astra, que ha revisado esa sección. Por código, 8 cifras en 10 dimensiones y un 2 % de oscilación en 4.*
+
+Cada bosón suma 1 y cada fermión resta 1, ligeros y pesados. A los muy pesados se les pone un freno, y el freno se suelta poco a poco. Los artículos suponen que se puede olvidar un estado que no es partícula y solo cuenta dentro del lazo. *Entonces sale cero.* En M50 no se puede olvidar:
+
+> 24 − 264 = −240 por cada estado así; en 4 dimensiones hay 2: 2 × (−240) = **−480**
+
+*Vale para M50 en su punto simétrico y sin líneas.* En otra cuerda hay que comprobar antes las hipótesis; en M50-26 no está demostrado. **No elige el 4:** cada dimensión tiene su número (2016 en 6, −2880 en 8, 2112 en 10). Y hoy no se puede medir.
+
+**5. Lo que no ha salido.**
+
+- **El espacio plano no da el 1/6 (R15660 a R15671).** Si se pide que bosones y fermiones se compensen en *cada* nivel, sale una supercarga y con ella el precio 1/6. La cadena aguanta un segundo lector. Pero esa frase *es* la supersimetría dicha de otra manera, y hoy no se cumple. De las 118 potencias de diez que hay que explicar, explica 58 en el mejor caso. *El 1/6 sigue siendo optativo.*
+- **M1 pierde su ventana conjunta (R15640 a R15648).** *Numérico, un autor.* El campo 104 arregla las fuerzas y el protón, pero deja muy pesado al Higgs que da peso al top:
+
+| M1 con el campo 104 | cuántos |
+|---|---:|
+| conjuntos de campos guardados | 514 |
+| aguantan el 104 | 94 |
+| dejan que el Higgs ligero sea a medias el del top | **1** |
+
+Ese uno, el 283, es una lista de campos que cumple por cargas. *No es un punto resuelto,* y le queda una pareja de quarks ligera, el mismo defecto que el 104 venía a curar.
+
+**6. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| la W siente al quark zurdo y a ningún antiquark zurdo | a algún quark, y a ningún antiquark *con el mismo vuelo y el mismo giro* |
+| la máquina parte de once frases | de trece, seis de ellas pasos a mano |
+| «solo quarks y antiquarks» por la lista de R8304 | esa lista ya la quitaba la mano; la razón es otra (R15684) |
+| las cargas fraccionarias de M50-26, una elección | obligadas |
+| −0,002 ± 0,001 en el top de M1, «quizá cero» | cero: al intercambiar dos campos cambia de signo |
+
+**Decisión, provisional: en esta entrada el orden no se toca: M1, M56, M62 y M61.** Pero M1 *no tiene hoy ningún punto con las fuerzas, el protón y el top a la vez*, y ese orden se está comparando de nuevo (`core-best2`, `core-pair62`). Medidas reproducidas sin elegirlas: ninguna.
+
+**Qué viene.** El cimiento: los seis pasos a mano que la máquina se cree, y una lectura de otro modelo. Acabados y a la espera de la próxima integración, sin conclusiones aquí: `core-rows` y `core-review25`, sobre qué condiciones trabajan en el 24 y el 12; `core-far`, sobre otro camino hasta el 4; y `core-best2`. En marcha: `core-regular` y `core-review26`.
+
 ## 31 de diciembre de 2026 (séptima entrada) · La ley estrena cuarta edición: la frase más rara sobre la superficie ya no se impone. Y al top de M1 le falta peso
+
+> **Correcciones, 31 de diciembre, octava entrada.** Han cambiado palabras de los cuatro hechos; la cuenta de condiciones, no. El −0,002 del top de M1 es un cero, y con el 104 M1 no tiene punto con todo a la vez. Las cargas fraccionarias de M50-26 son obligadas. `core-flatsix`, `core-sumrule` y `core-top104` están integrados.
 
 **1. La ley, cuarta edición (R15200, con R15500 a R15510 y R15580 a R15587).** *Argumento a mano, con hipótesis. Astra ha leído trozos; nadie de otro modelo ha leído la ley entera.*
 

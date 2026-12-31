@@ -2,7 +2,11 @@
 """build-cube: SU(3) x SU(3) x SU(3) whole from the string down to M3  (R18079, R18140-R18149, R18180-R18189)
 
 hand            : one loop; where the three forces meet for each number of light Higgs doublets, with the superpartners at m <= M3
-exchange PLACE ... : one string of the E6 mother: matter under SU(3)^3, and whether the exchange colour -> left -> right is a map of the lattice that keeps turn, line and spectrum
+exchange PLACE ... : one string of the E6 mother: matter under SU(3)^3, and whether the exchange colour -> left -> right is a map of the lattice that keeps turn, line and spectrum; what it does to the three relative phases of turn and line
+top PLACE ...   : least number of neutral fields (only singlets of SU(3)^3, D = 0) in Q Q^c L, QQQ, LLL, Q^cQ^cQ^c, family by family; masses of the loose sets; matter of the hidden force
+scale           : 1/alpha at the string and scale of the hidden SO(8) against M3 = m
+big I,J,D,M ... : lines that keep a hidden E7 whole on another E6 mother: net matter under SU(3)^3
+top needs build_count74.py, build_onesize.py and build_pureworld.py of the branch build-count74 on PYTHONPATH (strict rule plane by plane) and C74 = this folder
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/build_cube.py COMMAND ...
 """
 import collections
@@ -126,6 +130,11 @@ def exchange(*places):
         print("   maps of the fourth plane that make turn and line stay (order of the whole map):", [k for k, _ in found])
         for k, G in found:
             print("     order", k, "spectrum goes to itself:", {nm: spectrum(X @ G.T, f) == spectrum(X, f) for nm, f in (("sector, planes, right momentum", fine), ("sector", [z[:2] for z in lab]))})
+        if found:
+            F = [L.Line([O[0][i], O[1][j], O[2][m]], z).fields() for z in L.ZZ]
+            F = [(q, [(*z[:2], *np.round(6 * np.r_[z[2], z[3]]).astype(int).tolist()) for z in b]) for b, q in F]
+            for k, G in found:
+                print("     order", k, "relative phase -> phase after the exchange:", {p: [q for q in range(3) if spectrum(F[p][0] @ G.T, F[p][1]) == spectrum(*F[q])] for p in range(3)})
 
 
 def moved(roots, d):
@@ -139,5 +148,98 @@ def spectrum(X, tags):
     return collections.Counter((*t, *q) for t, q in zip(tags, np.round(X * 72).astype(int).tolist(), strict=True))
 
 
+def planes(L, s, place):
+    """simple roots of (colour, left, right) of the SU(3)^3 inside the E6 of the first E8, also when each SU(3) sits in a larger force"""
+    keep = L.roots1(L.classes()[0][place])[1]
+    b, sm, X = [np.hstack([L.simple(z), np.zeros((2, 21))]) for z in L.blocks(keep)], s.x["sm"], s.X
+    if len(b) != 3 or any(len(z) != 2 for z in b):
+        return None
+    col = next((k for k, z in enumerate(b) if (abs(z @ sm[:2].T) > 1e-6).any()), None)
+    left = next((k for k, z in enumerate(b) if (abs(z @ sm[2]) > 1e-6).any()), None)
+    if None in (col, left) or col == left:
+        return None
+    w = lambda z: np.round(X @ z.T).astype(int)                                # noqa: E731
+    n = lambda P, Q, O: int(((P == (1, 0)).all(1) & (Q == (0, 1)).all(1) & (O == 0).all(1)).sum())      # noqa: E731
+    for l_, r_ in itertools.product((b[left], b[left][::-1]), (b[3 - col - left], b[3 - col - left][::-1])):
+        A, B, D = w(b[col]), w(l_), w(r_)
+        if n(A, B, D) and n(B, D, A) and n(D, A, B):
+            return b[col], l_, r_
+    return None
+
+
+def top(*places):
+    import build_count74 as T
+    from scipy.optimize import linear_sum_assignment
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.csgraph import maximum_bipartite_matching as match
+    size = lambda M: int((match(csr_matrix(M), "column") >= 0).sum())          # noqa: E731
+    O, W3, Wb = (0, 0), [(1, 0), (-1, 1), (0, -1)], [(-1, 0), (1, -1), (0, 1)]
+    for o in places:
+        s = T.String(o)
+        t = planes(T.L, s, s.o[0])
+        if t is None:
+            print(o, "no SU(3)^3 of the E6 that holds ours")
+            continue
+        w, cube = [np.round(s.X @ z.T).astype(int) for z in t], np.vstack(t)
+        s.set(np.array([i for i in s.A if abs(s.X[i] @ cube.T).max() < 1e-6]))
+        f = lambda A, B, D: np.flatnonzero((w[0] == A).all(1) & (w[1] == B).all(1) & (w[2] == D).all(1))      # noqa: B023, E731
+        Q, Le, Qc = ([f(*g(k)) for k in range(3)] for g in (lambda k: (W3[k], Wb[k], O), lambda k: (O, W3[k], Wb[k]), lambda k: (Wb[k], O, W3[k])))
+        print("place", o, s.x["group"], "neutral singlets on", len(s.N), "rank", len(s.B), "sectors of the 27", [s.sec[i].tolist() for i in Q[0]], flush=True)
+        for nm, z in (("Q Qc L", (Q[0], f(Wb[0], O, W3[0]), f(O, W3[0], Wb[0]))), ("QQQ", Q), ("LLL", Le), ("QcQcQc", Qc)):
+            print("  ", nm, [[[s.find(i, j, k, most=3)[0] for k in z[2]] for j in z[1]] for i in z[0]], flush=True)
+        for k, nm in enumerate(("colour", "left", "right")):
+            a, b = [O] * 3, [O] * 3
+            a[k], b[k] = (1, 0), (-1, 0)
+            M = np.array([[s.find(i, j, most=3)[0] for j in f(*b)] for i in f(*a)])
+            print("   loose sets of", nm, M.shape, "heavy with at most n fields", {n: size(M <= n) for n in (1, 2, 3)}, flush=True)
+        hid = np.flatnonzero((abs(s.X @ s.x["root"].T) > 1e-6).any(1))
+        M = np.array([[min(s.find(i, j, most=2)[0], 3) if s.paid(i, j) else 60 for j in hid] for i in hid])
+        a, b = linear_sum_assignment(M)
+        print("   matter of the hidden", s.x["force"][0], len(hid), "components by n (3 = 3 or more)", dict(collections.Counter(M[a, b].tolist())), "exponent at least", M[a, b].sum() / 8, flush=True)
+
+
+def scale():
+    """sets {n: number}: light from g x^n of the string down; hidden matter takes x^(e / C)"""
+    def solve(M3, y3, sets, e, C, x, f):
+        l, y = -math.log(x), y3
+        for _ in range(200):
+            T = math.log(5.27e17 * math.sqrt(4 * math.pi / y) / M3)
+            y = .5 * y + .5 * (y3 - sum(v * min(T, n * l) for n, v in sets.items()) / P2)
+        return y, f * 1.1e18 * math.sqrt(y) * math.exp(-P2 * y / C) * x**(e / C)
+    for nm, sets, e in (("(21,14): 8, 4, 2 sets", {1: 8, 2: 4, 3: 2}, 21), ("the same without hidden matter", {1: 8, 2: 4, 3: 2}, 0), ("(21,46): 12, 5 sets, hidden matter at least", {1: 12, 2: 5}, 12), ("17 sets light all the way, no hidden matter", {99: 17}, 0)):
+        for d in (6, 9):
+            s, M3, v = best(None, d, 1)
+            r = [(*solve(M3, v.mean(), sets, e, 6, x, 1.), x) for x in (.001, .01, .03, .1, .2, .3)]
+            print(f"{nm}; d {d}, M3 = m asked {M3:.1e}:", "; ".join(f"x {x}: 1/alpha {y:.1f}, m {m:.0e}" for y, m, x in r))
+    print("M3 = m: least miss with up to 9 doublets", {f"{m:.0e}": round(min(float(np.ptp(at(m, m, d, 1))) / 2 for d in range(1, 10)), 1) for m in 10.**np.arange(5, 15)})
+    print("size C of a pure hidden force that gives m = 6.9e13:", {y: round(P2 * y / math.log(1.1e18 * math.sqrt(y) / 6.9e13), 1) for y in (10, 15, 20, 25, 30, 35, 39)})
+
+
+def big(*mothers):
+    for a in mothers:
+        L = mother(a)
+        O = L.classes()
+        ok, R, seen, good = L.closing(O)[2], L.comp("E8")[0], set(), 0
+        keep = lambda w, v: max([0, *map(len, L.blocks(R[(abs(R @ v - np.round(R @ v)) < 1e-6) & (abs(R @ w - np.round(R @ w)) < 1e-6)]))])     # noqa: B023, E731
+        I = [i for i, w in enumerate(O[0]) if sorted(map(len, L.blocks(L.roots1(w)[1]))) == [6, 6, 6]]
+        J = [j for j, w in enumerate(O[1]) if keep(w, L.VV[1]) >= 126]
+        for i, j, m, e in itertools.product(I, J, range(len(O[2])), range(3)):
+            if not ok[i, j, m]:
+                continue
+            x = L.Line([O[0][i], O[1][j], O[2][m]], L.ZZ[e])
+            X = x.fields()[1]
+            w = [np.round(X @ np.hstack([L.simple(z), np.zeros((2, 21))]).T).astype(int) for z in L.blocks(L.roots1(O[0][i])[1])]
+            hi = np.all([(z >= 0).all(1) for z in w], axis=0)
+            n = collections.Counter(tuple(tuple(z[k].tolist()) for z in w) for k in np.flatnonzero(hi))
+            net = {k: v - n[tuple(q[::-1] for q in k)] for k, v in n.items() if v > n[tuple(q[::-1] for q in k)]}
+            h = max(L.blocks(x.gauge()), key=len)
+            charged = int((abs(X @ h.T) > 1e-6).any(1).sum())
+            two = sorted(v for k, v in net.items() if sum(map(sum, k)) == 2)
+            clean = two == [3, 3, 3] and len(net) == 3 and all(sorted(k[p] for k in net) == [(0, 0), (0, 1), (1, 0)] for p in range(3))
+            good += clean
+            seen.add((tuple(two), len(net), charged, clean))
+        print("mother", a, "places of three SU(3)", I, "lines that keep E7", J, "; strings with exactly three net sets:", good, "| (net of each pair, kinds with net, matter of the E7, clean):", sorted(seen), flush=True)
+
+
 if __name__ == "__main__":
-    {"hand": hand, "exchange": exchange}[sys.argv[1]](*sys.argv[2:])
+    {"hand": hand, "exchange": exchange, "top": top, "scale": scale, "big": big}[sys.argv[1]](*sys.argv[2:])

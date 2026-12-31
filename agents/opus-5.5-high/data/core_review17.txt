@@ -1,0 +1,22 @@
+1. Adjoint of weight h/(k+h) <= 1/2 asks k >= h, content k dim/(k+h) >= dim/2
+   A1: dim 3, least content 3/2
+   A2: dim 8, least content 4
+   C2: dim 10, least content 5
+   G2: dim 14, least content 7
+   D = 8: room 3, carriers at most 6, simple forces ['A1']
+   D = 6: room 6, carriers at most 12, simple forces ['A1', 'A2', 'C2']
+   D = 4: room 9, carriers at most 18, simple forces ['A1', 'A2', 'A3', 'C2', 'G2']
+   sums over several forces add up, so the same bound holds for products
+2. Control: carriers that ARE free fermions, current J = f chi chi / 2
+   SU(2), 3 fermions: level 2, content 3/2, weight 1/2
+   SU(2) x SU(2) in D = 8: content 3/2 + 3/2 = 3, it fills the room: allowed
+   SU(3), 8 fermions: level 3 (error 4e-16), content 4, weight 1/2
+3. Colour as currents on a side of content 3: 8k/(k+3) <= 3 gives k <= 9/5
+   lightest coloured 5/18 > 1/8; octet 5/8 > 1/2
+4. Corner of 12 + 12: SU(2) carriers on one side, current of level >= 4 on the other
+   doublet at level 4 weighs 1/8: fits in 1/8 on the other side
+   three whole-moded carriers on their own side: 3/16 > 1/8: out
+   if their sign were opposite to psi: energy 0, it stays (needs the sign)
+5. R11000 in D = 8, 12 + 12: quark = (inner 1/2 on NS side) x (inner 1/8 on R side)
+   sides (colour, weak) that pass, 0 = NS side, 1 = R side: [(0, 1)]
+   least weak level there: 4; both on one side: 7/12, out

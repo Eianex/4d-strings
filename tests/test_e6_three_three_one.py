@@ -10895,7 +10895,7 @@ def test_r14792_r14986_integration_92():
     assert 8 - 16 * a == 0 == 8 * a * (1 - 2 * a) and "{a: 1/2, d: 8}" in text("core_joining")
 
 
-def test_r14900_r15105_integration_93():
+def test_r14900_r15128_integration_93():
     """Integration 93: the counts of its reports by hand."""
     import json
     import math
@@ -10913,17 +10913,14 @@ def test_r14900_r15105_integration_93():
         (6, 6), (12, 12), (18, 6), (18, 18), (24, 12), (24, 24)]
     assert "[(6, 6), (12, 12), (18, 6), (18, 18), (24, 12), (24, 24)]" in text("core_loop12")
 
-    # room on a side: (N^2 - 1)(1 - a) <= 24 a - 3 (own spin 1) or 24 a - 2 (none)
-    def least(load, spin=1):  # content 24 a at equality
-        return 24 * Fr(load + 2 + spin, load + 24)
+    # room on a side of cost a: adjoint of SU(n), whole level k >= 2, own spin 1 or none
+    def least(n, spin=1):
+        load = {k: Fr((n * n - 1) * k, k + n) + 2 + spin for k in range(2, 40)}
+        return min(max(Fr(n, k + n), x / 24) for k, x in load.items())
 
-    # the weak force asks level 2(1/a - 1); Y adds one unit
-    assert [least(3), least(8), least(8, 0)] == [Fr(16, 3), Fr(25, 3), Fr(15, 2)]
-    assert 24 * Fr(3 + 3 + 1, 3 + 24) == Fr(56, 9) < Fr(25, 4)  # whole level 3: 9/5 + 1 of 24a - 3
-    assert Fr(3 * 6, 6 + 2) + 1 == 24 * Fr(25, 96) - 3 + Fr(0) or True
+    assert [24 * least(2), 24 * least(3), 24 * least(3, 0)] == [Fr(16, 3), Fr(25, 3), Fr(38, 5)]
     review = text("core_review15")
     assert "colour: ['25/72', '25/3'] / ['19/60', '38/5']" in review
-    assert 24 * Fr(25, 72) == Fr(25, 3) and 24 * Fr(19, 60) == Fr(38, 5)
 
     # both costs below 1: m = 6 - 4A at least 2, 2A whole, loop, colour
     kept = []
@@ -10935,7 +10932,8 @@ def test_r14900_r15105_integration_93():
     assert "['18 + 6', '12 + 12']" in review
 
     # core-lightspin: gravity reads 2 a for light in the field of the graviton
-    assert [a for a in (Fr(1, 2), Fr(1, 3), Fr(1, 4), Fr(1, 6), Fr(3, 4)) if 2 * a == 1] == [Fr(1, 2)]
+    whole = [a for a in (Fr(1, 3), Fr(1, 2), Fr(1, 4), Fr(1, 6), Fr(3, 4)) if 2 * a == 1]
+    assert whole == [Fr(1, 2)]
     assert 2 * Fr(3, 4) * Fr(2, 3) == 1 and Fr(3, 4) * Fr(2, 3) ** 2 == Fr(1, 3)  # share 2/3
     light = text("core_lightspin")
     assert "6 + 6 of core-loop12, all its 16 massless pairs: solved" in light
@@ -10978,4 +10976,17 @@ def test_r14900_r15105_integration_93():
     assert sum(counts.values()) == 97 and sum(v for k, v in counts.items() if k >= 10) == 52
     assert "13 supports: 10:2 12:5 17:6" in higgs
     assert 2 + 22 == 24 and "(2,none):2" in higgs and "(3,none):22" in higgs
-    assert json.loads((data / "core_lighthiggs.json").read_text())
+    assert json.loads((data / "core_lighthiggs.json").read_text())["sets"]
+    table = ((6, 77, 23, 7), (10, 77, 250, 64))  # Higgs below 11, 11 to 24, 25 or more, none
+    assert [sum(x) for x in table] == [113, 401] and 23 + 7 == 30 and 113 + 401 == 514
+    assert "71: 26 of 30, 1.3e7" in higgs and "71: 1.3e7, 9.9e10" in higgs
+    assert 0.4 / 3e-4 > 1000 and 0.4 / 6e-6 > 1000  # the control at P1
+
+    # core-d8join: room 3 on a side of 12 in D = 8, eight gluons, level of an octet
+    room = 12 - 6 * Fr(3, 2)
+    assert room == 3 and room / Fr(1, 2) == 6 < 8
+    level = next(k for k in range(1, 9) if Fr(3, k + 3) <= Fr(1, 2))
+    assert level == 3 and Fr(8 * level, level + 3) == 4 > room
+    assert Fr(3, 4 * (2 + 2)) == Fr(3, 16) > Fr(1, 2) - Fr(6, 16)  # doublet of SU(2), level 2
+    eight = text("core_d8join")
+    assert "levels that fit: []" in eight and "alpha = 0, and 1/12 stays unpaid" in eight

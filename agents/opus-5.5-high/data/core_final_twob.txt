@@ -1,0 +1,6 @@
+control: all sums closed with two copies; the old step 5 does not exclude it
+1 copies in one world, pull: free
+2 copies in one world, pull: [{N0: 0, N1: 0}]
+3 copies in one world, pull: [{N0: 0, N1: 0, N2: 0}]
+three gravitons: only (x + y + w)^2, symmetric in the three legs
+contact B' tr C^3: colour -6  product 8/5

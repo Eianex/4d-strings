@@ -5,6 +5,8 @@
 
 # core-topmass: ¿sale la masa del top de M1 sin elegirla?
 
+> **Nota del 31 de diciembre de 2026, integración 97.** El cero de −0,0018 tiene razón: al intercambiar 41.0 y 42.0 el integrando cambia de signo (R15646, simetría numérica). Es de la cuerda, no del punto. Con el 104 encendido, el 51.0 no puede ser el Higgs ligero en ningún punto resuelto; queda abierto un conjunto de 94, por cargas ([core-top104](core-top104.md)).
+
 > **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15560 a R15568. Repetidos `control`, `summary`, `premise` de P1 y los dos `points`, misma salida. *No repetidas:* las integrales de los coeficientes.
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15560 a R15568, solo propuestas. Un autor, sin revisar, nivel árbol en la cuerda. M1 = 551D40AD725A. Criterio previo: [core-topmass-criterion.md](core-topmass-criterion.md) (commit b8dde475). Programa: [core_topmass.py](../scripts/core_topmass.py). Datos: [core_topmass.json](../data/core_topmass.json), [core_topmass.txt](../data/core_topmass.txt). No había ningún número anterior en GeV para M1.

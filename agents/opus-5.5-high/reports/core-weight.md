@@ -5,6 +5,8 @@
 
 # core-weight: ¿puede «mano + protón → 4» ser la frase principal?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** «Mano + protón» (R14986) deja de ser el control del paso «no 8». Lo sustituye el camino corto de [core-far](core-far.md) (R15807), que no supone nada de cómo encierra el color.
+
 > **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14980 a R14986. Programa repetido, misma salida. R14981 entra como heurístico, la etiqueta más débil de las dos que propone.
 
 ## Una página para el propietario

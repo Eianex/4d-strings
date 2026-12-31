@@ -1,6 +1,378 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, séptima entrada): de dónde salen el 24 y el 12, y qué parte ponemos nosotros
+## Lo último (31 de diciembre, undécima entrada): por qué una cuerda parece un punto, y hacia dónde gira la antipartícula
+
+**En una frase.** Nuestra ley vuelve a dar 4 dimensiones, con 11 condiciones, 8 suposiciones con nombre y un paso que está por confirmar.
+
+### 1. ¿Por qué una cuerda diminuta parece un punto?
+
+Una cuerda tiene longitud y forma. Pero nadie ha visto nunca la forma de un electrón. ¿Cómo puede ser una cuerda?
+
+**Prueba con una foto.** Llamo L al tamaño del objeto y λ (lambda) al detalle más pequeño que ve la cámara. Lo que se nota de la forma va como L ÷ λ. Con un objeto de 1 milímetro:
+
+1. detalle de 10 milímetros: 1 ÷ 10 = 0,1. *Se nota un poco.*
+2. detalle de 100 milímetros: 1 ÷ 100 = 0,01.
+3. detalle de 1000 milímetros: 1 ÷ 1000 = 0,001. *Es una mota.*
+
+Cada vez que me alejo diez veces, la forma se nota diez veces menos. **Lo que no se borra es lo que se suma entero: la masa y la carga.** Por eso una mota tiene peso, pero no tiene cara.
+
+**Con las cuerdas hacemos lo mismo.** Una cuerda muy corta se pega a una muy larga. La larga nota tres cosas, de más a menos:
+
+1. que ha llegado algo en *este* punto;
+2. cuánto empuja y cómo gira;
+3. la forma, que se va borrando con cada paso.
+
+De ahí salen nuestros números. El empujón de la gravedad está en el segundo escalón. La relatividad fija cuánto vale, y solo caben dos lados de cuerda: uno con sitio para 24 y otro con sitio para 12.
+
+> 24 + 2 = 26 dimensiones como mucho, y con quarks 12 ÷ (3/2) + 2 = 8 + 2 = 10
+
+*Que la cuerda corta se comporte como la mota es una suposición.* Parece razonable, y no conocemos ninguna cuerda que la rompa. Pero no la hemos demostrado, y sin ella el 24 y el 12 se quedan sin prueba. Se llama (O).
+
+### 2. ¿Por qué tiene que existir la antipartícula?
+
+La entrada anterior lo contaba con dos personas que miran el mismo viaje. Aquí va la versión de la prueba, en cuatro pasos:
+
+1. **Algo vuela.** A la izquierda, un choque suelta un quark. A la derecha, otro lo recoge.
+2. **Deja huella.** Hay una fórmula que dice cómo de probable es todo el proceso. Cuando lo que vuela es una partícula de verdad, la fórmula se dispara. *Ese pico es su huella.*
+3. **Damos la vuelta.** La relatividad deja cambiar los números de la fórmula poco a poco hasta invertir a la vez el tiempo y el vuelo. La fórmula es la misma, y el pico sigue ahí.
+4. **Se lee otra vez.** Lo que vuela tendría energía negativa, y eso no existe. Solo queda una lectura: algo con energía positiva va de derecha a izquierda.
+
+¿Y qué carga lleva? *Quitar +2/3 es lo mismo que añadir −2/3.* Es otra partícula, con la misma masa y la carga contraria: el antiquark.
+
+**Antes esto era una condición nuestra. Ahora se deduce.** Lo han demostrado dos sesiones por separado, y la segunda no había visto la primera. Son del mismo modelo, así que no vale como un examen de fuera. Astra, que es otro modelo, ha leído casi todos los pasos de una de las pruebas y le parecen bien.
+
+### 3. ¿Y hacia dónde gira? Aquí aparece el 4
+
+Un quark gira sobre sí mismo mientras vuela. ¿En qué plano puede girar?
+
+**Cuento los planos.** Quito el tiempo y la dirección del vuelo, que son 2. Las direcciones que quedan se agrupan de dos en dos, y cada pareja es un plano de giro:
+
+1. con 4 dimensiones: 4 − 2 = 2 direcciones, **1 plano**;
+2. con 6: 6 − 2 = 4, **2 planos**;
+3. con 8: 8 − 2 = 6, **3 planos**;
+4. con 10: 10 − 2 = 8, **4 planos**.
+
+En cada plano el quark gira a un lado o al otro: + o −. La *mano* es el resultado de multiplicar todos los signos.
+
+**Al pasar a la antipartícula cambian todos los signos,** porque lo que salía ahora entra. ¿Cambia la mano? Empiezo con un quark que gira siempre en +:
+
+1. un plano: + pasa a −. **La mano cambia.**
+2. dos planos: (−) × (−) = +. *La mano se queda igual.*
+3. tres planos: (−) × (−) × (−) = −. **Cambia.**
+4. cuatro planos: vuelve a salir +. *Igual.*
+
+Si sigues, cambia con 5 planos y no con 6. **La antipartícula gira con la otra mano en 4, 8, 12, 16… dimensiones, y con la misma en 6, 10, 14…**
+
+**¿Por qué importa?** Hay un hecho medido: la fuerza débil siente al quark que gira de una manera, y no siente a ningún antiquark que vuele y gire igual. *En 6 o en 10 dimensiones, el antiquark giraría igual que su quark, y la fuerza débil lo sentiría.* No es nuestro mundo. En 4 gira al revés, y todo cuadra.
+
+Quedan el 4, el 8, el 12… El tope de 10 quita del 12 en adelante. Y el 8 cae porque las cargas de nuestros quarks no cuadran allí. **Queda el 4.**
+
+*La ley dice qué dimensiones admiten quarks como los nuestros. No dice por qué el mundo tiene esos quarks.*
+
+### 4. ¿Qué falta?
+
+Durante el día han salido siete fallos en la prueba, varios nuestros y casi todos vistos por Astra. Están arreglados o retirados. **Queda uno por confirmar.**
+
+Piensa en una cuerda que se traga un gravitón, la partícula de la gravedad. Ahora pasa la película al revés: la cuerda lo suelta. *¿Es exactamente la misma unión, con el mismo número?* Parece que sí, y la prueba lo usaba sin demostrarlo. *No es lo mismo que decir que la antipartícula existe: son dos frases distintas.* Hoy hemos escrito una demostración. **A Astra le parece buena la idea, y ha pedido tres retoques.**
+
+De ese paso cuelgan el 24, el 12, el 26 y el 10, y también que caiga el 8. Si la demostración falla, habrá que ponerlo como una novena suposición. Sin él, solo queda en pie la serie 4, 8, 12, 16…
+
+La cuenta honrada es esta:
+
+> 11 condiciones + 1 paso por confirmar = 12 cosas que conceder, y aparte 8 suposiciones con nombre
+
+*Todo es un argumento hecho a mano. Un programa que no acepta saltos, Lean, ha comprobado la lógica y las sumas, no la física.*
+
+### 5. Una idea bonita que hemos dejado
+
+¿Y si las ocho suposiciones fueran una sola? Probamos esta: *una cuerda se puede cortar por cualquier sitio, y el resultado no depende de por dónde.*
+
+Suena bien, pero así dicha es falsa: en un ejemplo, un corte da −2514 y otro −1535. Al corregirla se vuelve larga, y pide más cosas de las que quita. **La hemos dejado.** Lo que sí enseña es que cuatro de las ocho son una misma idea vista por cuatro lados: *la superficie de la cuerda se porta bien.*
+
+## 31 de diciembre (décima entrada): el mismo viaje visto por dos personas, y qué es una prueba con suposiciones
+
+**En una frase.** Hemos escrito nuestra ley de una sola vez, han aparecido huecos, y hoy hay que decir «4 u 8 dimensiones» en lugar de «4».
+
+### 1. ¿Por qué tiene que haber antipartículas?
+
+Cada partícula tiene una gemela con la carga contraria. La del electrón es el positrón, y se ve en los hospitales. ¿Es una casualidad, o tenía que ser así?
+
+Vamos a verlo con dos sucesos y dos personas.
+
+**Qué quiere decir «antes».** Sale una partícula de A y llega a B. Si entre A y B le ha dado tiempo a llegar a un rayo de luz, todos los observadores dicen que A fue antes. *Si a la luz no le ha dado tiempo, el orden depende de quién mire.* Es relatividad de primero.
+
+La cuenta, con años y años luz. Llamo t al tiempo entre A y B, x a la distancia y v a la velocidad de quien mira, como fracción de la luz. El tiempo que mide esa persona lleva el signo de
+
+> t − v × x
+
+Pongo x = 5 y t = 3. A la luz le harían falta 5 años, y solo han pasado 3:
+
+1. **v = 0:** 3 − 0 = 3. *A fue antes.*
+2. **v = 0,2:** 3 − 1 = 2. *A fue antes.*
+3. **v = 0,4:** 3 − 2 = 1. *A fue antes, por poco.*
+4. **v = 0,6:** 3 − 3 = 0. *A la vez.*
+5. **v = 0,8:** 3 − 4 = −1. **B fue antes.**
+
+**Pero ¿puede ir algo de A a B sin que la luz llegue?** Una bola, no. En el mundo cuántico, el choque de A y el de B se influyen un poco también así. Es un efecto pequeño y no sirve para mandar mensajes, pero está en las fórmulas.
+
+**Ahora miro la carga.** Un electrón, de carga −1, sale de A y llega a B:
+
+- la primera persona ve: A pierde −1, y *después* B gana −1;
+- la última ve: *primero* B gana −1, y después A pierde −1.
+
+Para la última, algo salió de B y llegó a A. Al salir dejó en B un −1 de más, así que se llevó +1. **Lo que vio volar tenía carga +1 y la misma masa: un positrón.**
+
+Las dos personas tienen razón. *Si la relatividad vale para las dos, el electrón obliga a que exista el positrón.*
+
+Esta es la imagen. La demostración que hemos hecho usa choques: entran y salen las mismas partículas, se cambian solo las velocidades, y la misma fórmula describe el viaje de ida y el de vuelta. *La idea se conoce desde los años sesenta. Lo nuestro es comprobar que sale de las condiciones que ya habíamos puesto.*
+
+**¿Y para qué sirve aquí?** Nuestra ley quita el 10 comparando un quark con su antiquark. Que hubiera antiquark lo poníamos como una condición. *Ahora parece que sobra.* Astra, que es otro modelo, cree que el argumento es bueno y ha pedido retoques. Hasta que estén, la condición se queda en la lista.
+
+### 2. ¿Qué quiere decir que una prueba tiene suposiciones con nombre?
+
+Una prueba es una escalera. Cada peldaño se apoya en el anterior, y el primero en el suelo. El suelo son las suposiciones.
+
+Un ejemplo del colegio: *los ángulos de un triángulo suman 180 grados.* ¿Siempre? En una hoja plana, sí. En un globo, no: sal del polo, baja hasta el ecuador, recorre un cuarto de vuelta y sube otra vez. Son tres ángulos de 90, y 90 + 90 + 90 = 270. **La prueba era buena; suponía «la hoja es plana» y a veces no lo decimos.**
+
+Ponerle nombre a esa suposición no estropea la prueba. *Dice dónde vale, y a quien dude le enseña dónde mirar.*
+
+Con nuestra ley ha pasado lo mismo. La teníamos en trozos sueltos. Al escribirla seguida han salido suposiciones que nadie había dicho. Seis sostienen el 24 y el 12, y con ellos el 26 y el 10:
+
+1. **La gravedad tira de verdad de las cuerdas.** Si no tirase, no habría cuenta que hacer.
+2. **Cada vibración pequeña tiene un tamaño bien definido.** Como las notas de un piano, separadas, y no como una sirena que se desliza.
+3. **Un trozo de una cuerda muy larga tiembla de forma normal.** Hacemos la cuerda 10, 100, 1000 veces más larga y miramos siempre el mismo trozo. El temblor no puede crecer sin fin ni apagarse.
+4. **Al unirse dos cuerdas, lo que está lejos no se borra.**
+5. **Partirse es unirse, visto al revés.** Como una película hacia atrás.
+6. **Una cuerda muy corta actúa como un punto.** De lejos, una mota no enseña su forma. *Esta la ha señalado Astra hoy: la usábamos sin decirlo.*
+
+*Son razonables, y no conocemos ninguna cuerda que las incumpla. Pero no están demostradas.* Hay dos más, que solo hacen falta para quitar el 8.
+
+### 3. El hueco que queda: el 8
+
+En 8 dimensiones, las cargas de quarks como los nuestros no cuadran. Es como una caja que al cerrar no da cero. ¿Podría pagar alguien la diferencia? Solo un candidato: B, un campo pariente del *gravitón*, la partícula de la gravedad.
+
+Imagina que B tiene una sola moneda y dos cajas delante:
+
+1. La caja «color y débil» tiene un agujero. B puede taparlo.
+2. Pero su moneda cuenta en las dos cajas a la vez. La caja «color y color» ya estaba en cero, y ahora se descuadra.
+3. Luego B no puede pagar, y el 8 cae.
+
+**¿Y si hubiera dos B?** Con dos monedas distintas, una podría compensar en la segunda caja lo que estropea la otra. Nuestra prueba suponía que hay uno solo. *Astra se dio cuenta, y ha escrito un ejemplo de papel con dos.* No es una cuerda de verdad, y quizá ninguna cuerda pueda hacerlo. Hay ya un argumento escrito para descartarlo: cada B va con su gravitón, y en un mismo mundo solo cabría un gravitón. Astra ha leído ese paso y le parece bien. Un lector en frío, que es otra sesión de nuestro mismo modelo, ha leído la prueba entera y ha pedido correcciones. **Se están escribiendo, y hasta entonces lo prudente es decir 4 u 8.**
+
+El 26 y el 10 no usan este paso.
+
+### 4. Lo que hemos limpiado
+
+La lista de la ley se componía de 30 frases pequeñas. Seis estaban dichas dos veces: 30 − 6 = 24. Cuatro salen de las demás: 24 − 4 = **20**. Una de las cuatro es bonita: *solo puede haber un tiempo.* Con dos, algunas vibraciones tendrían probabilidad negativa, y eso no significa nada.
+
+### 5. ¿Cuánto hay que creerse?
+
+- *La antipartícula:* a mano, dos lectores de nuestra línea. Son el mismo modelo en otra sesión.
+- *Las suposiciones:* son eso, suposiciones. Cada una se puede atacar.
+- *El 8:* abierto.
+- *¿Hay alguna cuerda que cumpla la lista?* Sí, una de ejemplo, M50-26, en lo que hemos mirado y con fuerzas muy flojas. No es nuestro mundo. *Con fuerzas como las de verdad no lo sabemos de ninguna.*
+- La ley dice *qué* dimensiones valen para unos quarks como los nuestros, no *por qué* el mundo es así.
+
+## 31 de diciembre (novena entrada): por qué una dirección ocupa 1, o 1 + 1/2, y de ahí 26 y 10
+
+> **Corrección, décima entrada.** Al quitar las 8 dimensiones ya no hay una estimación, pero falta demostrar otra cosa: arriba, apartado 3. Hoy la ley dice «4 u 8».
+
+**En una frase.** Hoy hemos repasado con lápiz de dónde salen el 24 y el 12, y por qué el segundo lleva a 10 dimensiones y no a 14.
+
+### 1. Una cuerda es un sitio con aforo
+
+Una cuerda cerrada es un lazo pequeñísimo. Sus ondas corren en los dos sentidos, y a cada sentido lo llamamos *lado*. En cada lado cabe una cantidad fija de cosas vibrando: su *contenido*. Es como el aforo de una sala.
+
+¿Quién entra? Cada dirección del espacio en la que la cuerda puede moverse. Tomamos esa dirección como unidad: **ocupa 1**.
+
+Dos dimensiones no cuentan: el tiempo y la dirección en que vuela la cuerda. Por eso al final siempre se suma 2.
+
+### 2. ¿Por qué el aforo es 24?
+
+Las ondas van numeradas. La número 1 hace una ondulación en la cuerda, la 2 hace dos, la 3 hace tres. Llamo n a ese número.
+
+Ahora doy a la cuerda un empujón hacia la derecha y otro hacia arriba. Luego al revés: primero arriba y después a la derecha. *No da lo mismo.* La diferencia es un pequeño giro, y la relatividad dice cuánto tiene que valer. Hago la cuenta para cada n:
+
+> lo que ponen las dos ondas: 2 × n² × (n − 1)
+> lo que resta la energía de la cuerda: (aforo ÷ 12) × (n³ − n)
+> lo que pide la relatividad: −2 × n² + 2 × coste × n
+
+El *coste* es la energía que gasta la primera onda. No sé el coste ni el aforo. Vamos por pasos:
+
+1. **n = 1.** Las ondas ponen 2 × 1 × 0 = 0. La cuerda resta (aforo ÷ 12) × 0 = 0. La relatividad pide −2 + 2 × coste. Tiene que ser 0, luego **coste = 1**.
+2. **n = 2.** Las ondas ponen 2 × 4 × 1 = 8. La cuerda resta (aforo ÷ 12) × 6. La relatividad pide −8 + 4 = −4. Entonces 6 × aforo ÷ 12 = 12, luego **aforo = 24**.
+3. **n = 3.** Ya no queda nada que elegir. 2 × 9 × 2 = 36, menos 2 × 24 = 48, da −12. La relatividad pide −18 + 6 = −12. *Cuadra.*
+4. **n = 4.** 96 − 120 = −24, y la relatividad pide −32 + 8 = −24. *Cuadra. Prueba tú con n = 5: tiene que salir −40.*
+
+Con 24 sitios y cada dirección ocupando 1, caben 24 ÷ 1 = 24. Más las 2 de antes, **26**. Es un tope: menos sí, más no.
+
+### 3. ¿Y el 1/2?
+
+El quark, el electrón y casi toda la materia giran 1/2. *Una dirección que solo se mueve no puede dar un giro 1/2.* La cuerda necesita *giro propio*: girar sin que nada se desplace.
+
+En ese caso cambia la cuenta. El giro propio pone su parte, el coste baja a 1/2 y el aforo baja a **12**.
+
+El giro propio también ocupa sitio. ¿Cuánto? Se gira en un plano, y un plano son dos direcciones:
+
+1. Con 3 direcciones hay 3 planos. Ocupan 3 ÷ 2 = 3/2: **1/2 por dirección**.
+2. Con 4 hay 6 planos. Ocupan 6 ÷ 3 = 2: **1/2 por dirección**.
+3. Con 5 hay 10 planos. Ocupan 10 ÷ 4 = 5/2: **1/2 por dirección**.
+
+La regla es dividir los planos entre las direcciones menos una. *Sigue tú: con 6 son 15 planos, 15 ÷ 5 = 3, otra vez 1/2 por dirección.* (La regla viene de un resultado conocido; aquí solo la usamos.)
+
+Así que una dirección con su giro ocupa **1 + 1/2 = 3/2**. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
+
+### 4. La trampa del 14
+
+Aquí hay una pregunta buena. Si el aforo es 12, ¿por qué no meter 12 direcciones sin giro propio? Ocuparían 12 × 1 = 12, y 12 + 2 = 14 dimensiones.
+
+*Las cuentas del apartado 2 también cierran así.* Lo que falla es otra cosa: **esa cuerda no tiene gravedad.**
+
+1. La partícula de la gravedad, el *gravitón*, gira 2. Los dos lados ponen la mitad: 1 cada uno.
+2. En un lado de aforo 12, la mitad del gravitón solo puede gastar 1/2.
+3. Mover una dirección gasta 1. *Demasiado caro.*
+4. Queda el giro propio, que sí gira 1 gastando 1/2. Pero ocupa ese 1/2 por dirección.
+
+Sin giro propio no hay gravitón, y sin gravitón no es nuestro mundo. *Es la gravedad quien cambia el 14 por el 10.*
+
+¿Y un coste intermedio, por ejemplo 3/4? La mitad del gravitón giraría 0,87 como mucho. No llega a 1. **Solo valen 1 y 1/2.**
+
+### 5. ¿Vale en un mundo con fuerzas de verdad?
+
+Todo lo anterior se calcula con fuerzas casi nulas. Las nuestras no lo son. ¿Se estropea?
+
+Piensa en una escalera y en una rampa. Si empujas un poco una bola que está en la rampa, sube un poco. En la escalera, no: o sube un escalón entero o se queda.
+
+- **El número de dimensiones es una escalera.** No hay 4,03 dimensiones.
+- **La cuenta de quarks también.** No puede haber tres familias y un poquito.
+- **El 24 y el 12 son una rampa.** Con fuerzas de verdad se mueven. En una de nuestras cuerdas, unas 4 centésimas. *Para que quepa otra dirección hace falta 1 entero.*
+
+Queda una suposición, y hay que decirla: que la cuerda interactúa poco *también en sus direcciones pequeñas*, las que no vemos. **Nadie lo ha medido.** Si allí fuera fuerte, podría abrirse otra dirección: con fuerza infinita, una cuerda conocida pasa de 10 dimensiones a 11.
+
+**Hay una mitad de la ley que ni siquiera necesita cuerdas.** Un quark rápido gira en los planos que cruzan su vuelo. En cada plano el giro es + o −, y su *mano* es el producto de los signos. El antiquark lleva todos los signos cambiados:
+
+1. Con 4 dimensiones hay 1 plano. Se cambia un signo, y la mano cambia.
+2. Con 6 hay 2 planos. Se cambian dos, y la mano queda igual.
+3. Con 8 hay 3 planos. Cambia otra vez. *Sigue tú: con 10 queda igual, con 12 cambia.*
+
+La fuerza débil distingue a algún quark de todo antiquark que vuele y gire como él. Para eso la mano tiene que cambiar: **4, 8, 12, 16…** (con un número impar de dimensiones tampoco vale). *Es un argumento a mano, con ideas conocidas, y da igual lo intensas que sean las fuerzas.* La cuerda quita después el 12 y los siguientes, con el tope 10, y el 8, con las cuentas de cargas.
+
+### 6. Un atajo que cuenta lo mismo con otro nombre
+
+Hay un camino mucho más corto al 4. Una fuerza que sale de un punto se reparte por el espacio. Con más dimensiones hay más sitio, y se debilita más deprisa. Cada vez que te alejas diez veces de la cuerda, comparando la fuerza con la energía que hay en juego:
+
+1. con 4 dimensiones, queda igual;
+2. con 5, se divide entre 10;
+3. con 6, entre 100. *Con 7, entre 1000.*
+
+De la cuerda a la partícula W, que es la que mueve la radiactividad, hay unos 16 pasos de diez. Con 5 dimensiones la W apenas sentiría nada y duraría muchísimo. *Se deshace enseguida.* Fuera el 5, el 6, el 8 y el 10.
+
+¿Por qué no es esta nuestra ley? Porque es la regla de siempre: *mira cómo se debilita una fuerza y sabrás cuántas dimensiones hay.* Sale lo mismo con una bombilla. Es un buen control, pero no dice nada nuevo de los quarks, ni da el 26 o el 10.
+
+### 7. ¿Cuánto hay que creerse?
+
+- *Las cuentas con n:* hechas a mano y comprobadas por código con números exactos.
+- *Los pasos que llevan a ellas:* argumento físico, a mano. Los ha repasado un segundo lector de nuestra línea. *Es el mismo modelo en otra sesión, no alguien de fuera.*
+- *Astra,* otro modelo, ha leído dos trozos cortos y en los dos encontró algo que decíamos de más. Está corregido.
+- **A la prueba le faltan remates.** La cuerda es un lazo cerrado, y un paso la trata como una línea que no se acaba nunca: nadie había escrito que eso se pudiera hacer. Y al quitar las 8 dimensiones, un paso es una estimación. *No conocemos ninguna cuerda que falle ahí, y los números no cambian, pero hoy no está cerrado.*
+- **La lista tiene 12 condiciones, 9 puestas por nosotros, más una frase cuyo sitio se está decidiendo.** Tres de ellas piden hoy más que ayer. Y la ley sigue diciendo *qué* dimensiones valen, no *por qué* el mundo es así.
+
+### 8. Y las cuerdas favoritas
+
+Tenemos cuatro cuerdas que se parecen a nuestro mundo: M1, M56, M61 y M62. Las hemos comparado otra vez, contando solo lo que está calculado de verdad. **Hoy ninguna gana.**
+
+En M62 sobraba una pareja de partículas parecidas al Higgs, sin masa. Eso ya se habría visto. ¿Puede pesar? Una masa nace de un producto de varios campos encendidos, y sus cargas tienen que sumar cero. *Hemos buscado y existe:* hacen falta diez campos a la vez. Cada uno es un número pequeño, pero aun así saldría una masa enorme.
+
+Hay una pega. Ese producto tiene un gemelo del mismo tamaño. Si uno lleva signo más y el otro signo menos, 1 − 1 = 0, y la pareja se queda sin masa. *Falta calcular ese signo.* El orden de las cuatro no cambia mientras tanto.
+
+## 31 de diciembre (octava entrada): la mano de un quark, y por qué hay que mirar también al antiquark
+
+**En una frase.** Hemos comprobado que la ley no hace trampa: «quarks como los nuestros» no lleva el 4 escondido.
+
+### 1. La sospecha
+
+Nuestra ley dice que un mundo con quarks como los nuestros solo puede tener 4 dimensiones. Un lector desconfiado preguntaría: *¿y si al describir los quarks ya habéis dicho «4» sin daros cuenta?* Sería como «todo soltero está sin casar»: verdad, pero no enseña nada.
+
+El hecho sospechoso es la *mano*. Vamos a construirla desde cero.
+
+### 2. La mano, paso a paso
+
+Un quark rápido vuela y a la vez gira. Gira de lado a lado, en los planos que *cruzan* su vuelo. ¿Cuántos planos hay? El tiempo gasta 1 dimensión y el vuelo otra. Quedan D − 2, donde D es el número de dimensiones. Un plano gasta 2:
+
+1. **4 dimensiones:** 4 − 2 = 2. Un plano.
+2. **6 dimensiones:** 6 − 2 = 4. Dos planos.
+3. **8 dimensiones:** 8 − 2 = 6. Tres planos.
+4. **10 dimensiones:** 10 − 2 = 8. Cuatro planos. *Y así sigue.*
+
+En cada plano el quark gira en un sentido o en el otro: + o −. **La mano es el producto de los signos.** Con (+) sale +. Con (+, −) sale −. Con (+, −, −) sale +.
+
+*¿Por qué el producto y no un signo suelto?* Porque con dos planos puedo dar media vuelta al aparato y cambiar los dos signos a la vez. El producto no se entera.
+
+### 3. El antiquark
+
+El antiquark es el quark con todo al revés: carga contraria y, volando igual, giro contrario en *todos* los planos. Cada signo que cambia multiplica por −1:
+
+1. **Un plano:** −1. *La otra mano.*
+2. **Dos planos:** (−1) × (−1) = +1. *La misma mano.*
+3. **Tres planos:** −1. *La otra mano.*
+4. **Cuatro planos:** +1. *La misma mano.*
+
+Con un número impar de planos, el antiquark tiene la otra mano. Con un número par, la misma.
+
+La fuerza débil es la que cambia un quark en otro, en la radiactividad. Vemos que siente al quark de una mano y no al antiquark de esa misma mano. *Con 2 o 4 planos no podría:* si siente al quark, siente también a su antiquark, y los dos tienen la misma mano. **Fuera el 6 y el 10. Quedan el 4 y el 8.** El 8 cae por otra cuenta: el color no cabe.
+
+La definición sirve en 4, 6, 8 y 10. *No dice «4» en ninguna parte.*
+
+### 4. Dónde sí habría trampa
+
+**Primera.** Decir «todos los quarks que siente la débil giran hacia el mismo lado». Con más de un plano, media vuelta al aparato cambia ese lado. La frase solo puede ser verdad con *un* plano. *Es contar dimensiones con otras palabras.* No la usamos.
+
+**Segunda, más escondida.** Los mejores experimentos miran quarks. Para hablar del antiquark se suele decir «tendrá la otra mano». Pero acabamos de ver que eso vale en 4 y en 8, y no en 6 ni en 10. *Usarlo sería dar por hecho lo que queremos probar.* Hay que haber visto antiquarks.
+
+Se han visto. El quark más pesado, el top, se deshace antes de que nada lo moleste, y sus restos cuentan cómo giraba. El detector ATLAS mide:
+
+> quark top: **+0,91 ± 0,10**
+> antiquark top: **−0,79 ± 0,16**
+
+Un +1 sería girar siempre hacia un lado, y un −1, siempre hacia el otro. Van al revés, como toca. *Con dos reservas:* es un solo tipo de quark, y se mide con él quieto.
+
+**Confianza.** *Los signos son exactos. Las medidas están publicadas. Que la débil no distingue direcciones es relatividad. Lo han leído dos lectores de nuestra misma línea. Y sigue sin ser una causa:* la ley dice qué dimensiones no valen, no por qué el mundo es así.
+
+### 5. Una máquina sigue la ley de hoy
+
+Lean es un programa que comprueba demostraciones sin dejar saltar ningún paso. Le hemos dado la edición de hoy, escrita en trece frases. De ellas sale el 4. Si quita una, la que sea, aparece otra dimensión que cumple las demás.
+
+**Comprueba la lógica, no la física.** Es como revisar una factura: mira que la suma esté bien, no si te vendieron lo que pone. *Seis de las trece frases son pasos que hicimos a mano, y la máquina se los cree.*
+
+### 6. La cuerda de ejemplo, contada dos veces
+
+Una ley sobre algo que no existe no serviría. Tenemos una cuerda de ejemplo, **M50-26**, y un segundo programa ha vuelto a contar sus partículas. *Salen las mismas.*
+
+También se ve por qué no es nuestro mundo. En ella los pesos cumplen un Pitágoras:
+
+> (peso de la W)² = (peso de unos quarks)² + (peso de los otros)²
+
+En un triángulo así, ningún lado corto gana al largo. Ningún quark puede pesar más que la W. *El nuestro sí:* el top pesa 173 GeV y la W 80.
+
+### 7. Sumar todas las partículas
+
+Hay dos clases de partículas: *bosones*, como la luz, y *fermiones*, como los quarks. Imagina que cada bosón suma 1 y cada fermión resta 1, y que contamos todas las de una cuerda, también las pesadísimas. Son infinitas, así que a las muy pesadas les ponemos un freno y lo soltamos poco a poco.
+
+Los artículos dicen que el total es cero, *si se puede olvidar* un estado raro. Ese estado no es una partícula: aparece solo en las cuentas del vacío. En nuestra cuerda M50 no se puede olvidar. Hay 2 en 4 dimensiones, uno por cada forma de vibrar una onda de gravedad, y cada uno aporta 24 − 264 = −240:
+
+> 2 × (−240) = **−480**
+
+El 24 es el mismo de la ley: las 24 direcciones en que vibra la cuerda. *Es bonito, pero no elige el 4:* en 6 dimensiones sale 2016, y en 8, −2880. Y hoy nadie puede medirlo. Astra, otro modelo, ha revisado la prueba y ha aportado una segunda. *Vale con las hipótesis escritas, no para cualquier cuerda.*
+
+### 8. Dos cosas que no han salido
+
+**El 1/6.** Los precios de la ley son 1, 1/2 y, para quien quiera, 1/6. Esperábamos que un espacio plano obligara al 1/6. *No obliga.* Lo que obliga es pedir que cada bosón tenga un fermión con su mismo peso. Nadie ha visto eso en nuestro mundo. El 1/6 sigue siendo optativo.
+
+**Nuestra cuerda favorita.** A M1 le encendimos un campo, el 104, para que cuadraran las fuerzas y el protón durara. Ese campo hace pesadísimo al Higgs que da su peso al top. *Una cosa quita la otra.* De 514 maneras de encender campos, solo una, la 283, deja sitio para las dos, y nadie la ha resuelto. **Hoy M1 no tiene ningún punto con todo a la vez.** No queda descartada, pero estamos comparando otra vez las cuatro favoritas.
+
+## 31 de diciembre (séptima entrada): de dónde salen el 24 y el 12, y qué parte ponemos nosotros
+
+*Corrección, octava entrada: el paso 7 está escrito con más cuidado arriba, y el «casi nada, quizá cero» del top de M1 es un cero.*
 
 **En una frase.** La ley que lleva de 26 a 10 y a 4 tiene texto nuevo. Su frase más rara ya no se impone: sale de que la gravedad tira de todo y de que las cuerdas se unen en un punto.
 

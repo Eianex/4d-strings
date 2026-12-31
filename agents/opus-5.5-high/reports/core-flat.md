@@ -7,6 +7,8 @@
 
 # core-flat: ¿qué mantiene plano el espacio sin supercompañeros?
 
+> **Nota del 31 de diciembre de 2026, integración 97.** Releído por un segundo lector de la misma línea ([core-flatsix](core-flatsix.md), 1.5 y 6): se sostiene. Faltaba escribir que la lista es completa y local, y la regla de bosones y fermiones. Basta una casilla, y vale la vuelta: es una equivalencia. El lema 2.1 está entero en Lean, solo la parte de matrices (R15727). *La frase no da el orden del giro, pero sí el precio 1/6; no es nuestro espacio plano (R15670).*
+
 > **Nota del 31 de diciembre de 2026, integración 96.** Registrado como R15620 a R15627; R15622, que contradice un artículo, y R15625, heurísticos. Lo está releyendo `core-flatsix`, sin conclusiones. Programa repetido, misma salida.
 
 ## Una página para el propietario

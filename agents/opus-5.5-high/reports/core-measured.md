@@ -7,6 +7,10 @@
 
 # core-measured: ¿qué premisas de la ley están medidas?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** El tirón sobre cuerdas pesadas (1.1, R15421) tiene segundo lector de la misma línea: se sostiene. *La excepción es más pequeña:* solo lo que ni se puede hacer con lo nuestro ni siente nuestra gravedad (R15942, R15943).
+
+> **Nota del 31 de diciembre de 2026, integración 97.** La escala de F4 no está medida: se ha visto hasta unos 8 · 10³ GeV y el paso del 8 pide más de 3 · 10⁶. Lo demás se deduce (R15685, R15763).
+
 > **Nota del 31 de diciembre de 2026, integración 95.** Registrado como R15420 a R15426. Programa repetido, misma salida. *R15421 entra como heurístico:* el teorema es conocido, pero se ha leído solo el resumen y el paso a cuerdas pesadas es a mano. R15425 y R15426, órdenes de magnitud, también. Los cinco cambios de la sección 7 están en [core-law4](core-law4.md).
 
 ## Una página para el propietario

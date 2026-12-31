@@ -788,3 +788,15 @@
 ~solochoques|ley26|el mismo tope por otro camino
 ~solochoques|ley10|el mismo tope por otro camino
 ~vacioplano|ley16|otra manera de pedir supersimetría
+~hechosquark|leyunica|cambia las palabras de sus cuatro hechos
+~hechosquark|manorapida|la misma mano, contada por planos
+~sumatotal|vacioplano|la suma siguiente fija la energía del vacío
+~leysincuerda|hechosquark|usa el hecho de la fuerza débil
+~caminocorto|leysincuerda|necesita la misma frase para quitar el 2 y el 3
+~cuerdaspesadas|sumatotal|cuentan todas las cuerdas de otra manera
+~noocho|quarkspesan|usa que todo lo que tiene color pese
+~noocho|cargascierran|el mismo paso, con lo que falta
+~antiparticula|hechosquark|da el antiquark que se compara
+~octava|noocho|el paso del 8 también la usa
+~unafrase|octava|es una de las cuatro que pagaría
+~antiparticula|leysincuerda|le da su único hecho sobre antiquarks

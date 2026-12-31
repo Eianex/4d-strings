@@ -11074,7 +11074,7 @@ def test_r15140_r15308_integration_94():
 
     # core-law4: 12 conditions, 9 imposed, once the second turn is deduced
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law  # since integration 96
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law  # since integration 98
     assert "third edition: rows 17, pieces 32; imposed 15 rows" in law
     assert "10 gravity reads no second conserved turn: deduced, not a condition" in law
 
@@ -11134,8 +11134,8 @@ def test_r15320_r15407_integration_95():
             for x, y in (((1,), (1,)), ((1, 1), (1, 1)), ((1, 1), (1, -1)))] == [1, 2, 0]
     assert "   9: 2, 3, 4, 5, 6, 7, 8, 9, ..." in text("core_review19")
     law = text("core_law4")
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in law
-    assert "9 collisions obey relativity, any mass and any D: 2, 3, 4, 5" in law
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in law
+    assert "9 collisions obey relativity, any mass and any D: all from 2" in law
 
     # core-lean1: closure on n = 1, 2; the sign of the hand
     def gap(content, cost, level, n):
@@ -11255,7 +11255,7 @@ def test_r15460_r15587_integration_96() -> None:
     assert round(mean, 4) == -0.0018 and round(sum(weight) ** -0.5, 4) == 0.0009
     top = text("core_topmass")
     assert "A P1+0.05 top 25.0" in top and "A P2+0.2,56=0.01 top 124.3" in top
-    assert "fourth edition: rows 12, pieces 21; imposed 9 rows" in text("core_law4")
+    assert "fourth edition: rows 12, pieces 23; imposed 9 rows" in text("core_law4")
 
     # core-flat: average of det(1 - g) = 2 + n6 - 2 n4, on diagonal turns of order 2 and 3
     def average(turns: list[tuple[int, ...]], order: int) -> tuple[int, int, float]:
@@ -11278,3 +11278,285 @@ def test_r15460_r15587_integration_96() -> None:
     assert "the sign alone                 |G|   2  common charges 0  n6 6  average  8.000" in text(
         "core_flat"
     )
+
+
+def test_r15600_r15767_integration_97() -> None:
+    """Integration 97: hand by planes, the sum over all particles, the example string, by hand."""
+    import itertools
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-facts and core-review24: can an antiquark turn like the quark?  Signs, one per plane
+    def shared(d: int) -> bool:
+        planes, spare = (d - 2) // 2, d % 2
+        seen = {(1,) * planes}
+        todo = list(seen)
+        while todo:
+            state = todo.pop()
+            pairs = itertools.combinations(range(planes), 1 if spare else 2)
+            for flip in pairs:
+                new = tuple(-s if i in flip else s for i, s in enumerate(state))
+                if new not in seen:
+                    seen.add(new)
+                    todo.append(new)
+        return (-1,) * planes in seen
+
+    assert [d for d in range(2, 13) if not shared(d)] == [4, 8, 12]
+    assert "all from 2 to 10" in text("core_law4")
+
+    # core-facts: 7 (3,2) + 14 (3bar,1) + (6bar,2) + 2 (6,1) closes the sums of D = 8
+    three = (3, 5, -8)
+    six = [three[i] + three[j] for i in range(3) for j in range(i, 3)]
+
+    def power(weights, n: int, sign: int = 1) -> int:
+        return sum((sign * w) ** n for w in weights)
+
+    for n in (3, 5):
+        whole = 14 * power(three, n) + 14 * power(three, n, -1)
+        assert whole + 2 * power(six, n, -1) + 2 * power(six, n) == 0
+    assert 7 * power(three, 3) + power(six, 3, -1) == 0 and power(six, 3) == 7 * power(three, 3)
+
+    # core-sumrule: 24 plus the first coefficient of E_(14 - D), against 2 D (D - 2) / B_D
+    first = {4: -264, 6: 480, 8: -504, 10: 240}
+    bernoulli = {4: Fr(-1, 30), 6: Fr(1, 42), 8: Fr(-1, 30), 10: Fr(5, 66)}
+    totals = {d: (d - 2) * (24 + e) for d, e in first.items()}
+    assert totals == {4: -480, 6: 2016, 8: -2880, 10: 2112}
+    assert all(totals[d] == 2 * d * (d - 2) / b for d, b in bernoulli.items())
+    y, pi = 0.1, math.pi
+    one = 264 - 960 * pi * y + 1152 * (pi * y) ** 2 - 512 * (pi * y) ** 3 + 51.2 * (pi * y) ** 4
+    assert round(8 * one - 693.2475878 * y**4, 3) == 485.758
+    assert "485.821791" in text("core_sumrule") and "2 vectors and 0 spinors" in text(
+        "core_sumrule_close"
+    )
+
+    # core-flatsix: the one net number, the price, and a zero total that is not zero term by term
+    assert [2 + n - 2 * (1 + Fr(n, 2)) for n in range(4)] == [0] * 4 and 2 + 0 - 2 * 0 == 2
+    assert Fr(1, 8) + Fr(1, 4) / 6 == Fr(1, 6) == Fr(1, 2) - Fr(1, 3)
+    assert math.isclose(-8 * pi + 24 * pi / 3, 0, abs_tol=1e-12)
+
+    # core-review23: the shift, the count of M50-26, the masses and the forced fractions
+    shift = [Fr(x, 12) for x in (-1, 1, 1, 1, 1, 1, 3, 9)]
+    assert sum(x * x for x in shift) == Fr(2, 3)
+    assert 102 + 126 + 126 + 102 == 456 and 3 * 2 + 2 == 5 + 3 and 3 * (8 + 8) == 48
+    assert math.hypot(1, 1) > 1 and 172.6 > 2 * 80.4  # the top is above any M_W^2 = m1^2 + m2^2
+    review = text("core_review23")
+    assert review.count("| all | smallest denominator of a colourless charge: [3]") == 4
+    assert "coloured states heavy: {24: 96, 48: 4}" in review
+
+    # core-review24: gravity over weak force between two W, and the strength carried to the string
+    ratio = (80.4 / 1.22e19) ** 2 * 30
+    assert round(ratio * 1e33, 1) == 1.3
+    climb = math.log10(math.sqrt(4 * math.pi / 25) * 2.435e18 / 80.4)
+    assert [round((d - 4) * climb - math.log10(30)) for d in (5, 6, 8, 10)] == [15, 31, 64, 97]
+
+    # core-top104: where 51.0 can be half of the light Higgs in support 283
+    assert round(1.405 / 1.987, 2) == 0.71
+    top = text("core_top104")
+    assert "51.0 39.1 3.0 104.0 1.987" in top and "37.0 39.1 [['7.0 111.0', 1.405]]" in top
+
+
+def test_r15740_r15987_integration_98() -> None:
+    """Integration 98: the closure, half a graviton, the weight 3 field, the short road, M62."""
+    import math
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-review25 and core-review26: (c/12 + k + kappa - 2) n^3 = (c/12 - 2a) n at n = 1, 2
+    def closes(c, a, k, kappa=0) -> bool:
+        return all((c / 12 + k + kappa - 2) * n**3 == (c / 12 - 2 * a) * n for n in range(1, 9))
+
+    assert closes(Fr(24), Fr(1), 0) and closes(Fr(12), Fr(1, 2), 1)
+    assert closes(Fr(12), Fr(1, 2), 0, 1)  # closes too: only the graviton removes it (R15885)
+    assert not closes(Fr(23), Fr(1), 0) and not closes(Fr(12), Fr(1, 2), 0)
+    # at n = 1 the content cancels: 2a + k + kappa = 2 whatever c is (R15845)
+    assert all(c / 12 + 0 - 2 == c / 12 - 2 for c in (Fr(4), Fr(12), Fr(24)))
+    assert "states 59, failures 0" in text("core_review26")
+
+    # half a graviton turns s with s^2 <= k (2 - k); one whole unit only at k = 1 (R15884)
+    levels = [Fr(x, 12) for x in range(25)]
+    assert [k for k in levels if k * (2 - k) >= 1] == [1]
+    assert 12 / (1 + Fr(1, 2)) + 2 == 10 and 24 + 2 == 26
+
+    # the push: two sums n^2 (n - 1) against (content / 12) n^3 (the step by hand of the reports)
+    for n in range(1, 9):
+        assert 2 * n**2 * (n - 1) - 2 * (n**3 - n) == -2 * n**2 + 2 * n
+
+    # chiral free field of weight 3: states with modes 3, 4, 5, ... (R15841)
+    count = [1] + [0] * 6
+    for mode in range(3, 7):
+        for level in range(mode, 7):
+            count[level] += count[level - mode]
+    assert count[:4] == [1, 0, 0, 1]
+
+    # core-far: 8 pi G m^2 / g^2 between two W, and what is missing at the W in D dimensions
+    ratio = 8 * math.pi * 6.709e-39 * 80.37**2 / 0.426
+    assert 2.4e-33 < ratio < 2.8e-33
+    steps = -math.log10(ratio) / 2
+    seen = math.log10(2.085 * 0.1071 / 80.37)
+    fade = {d: (d - 4) * steps for d in (5, 6, 8, 10)}
+    assert [round(x) for x in fade.values()] == [16, 33, 65, 98] and round(seen, 1) == -2.6
+    assert all(f"{m}" in text("core_far") for m in ("15.7", "32.6", "67.0", "101.5"))
+
+    # core-realforce: mismatch (3/4) g^2 V of M50, against 1 for one more direction
+    push = [0.75 * g * g * 0.116 for g in (0.5, 0.7)]
+    assert [round(x, 3) for x in push] == [0.022, 0.043]
+    # core-sumrule: Str M^2 of M50 in units of 1 / alpha'
+    assert 13 < 96 * math.pi**2 * 0.116 - 96 < 15
+
+    # core-regular: seven tables of weights, no fixed vector with negative weight
+    regular = text("core_regular")
+    assert regular.count("fixed with negative weight: 0") == 7
+    assert "Wick differs 0, not gauge invariant 0, other limit 0" in regular
+
+    # core-pair62 and core-best2
+    pair = text("core_pair62")
+    assert "rank of the charges of the 34 values 14 | of all neutral fields 14" in pair
+    assert "to 9 values, GeV at the eight points: None" in pair
+    ten = [float(x) for x in "4e+14 3e+14 8e+15 2e+13 1e+14 4e+14 3e+15 6e+11".split()]
+    assert "to 10 values, GeV at the eight points: 4e+14 3e+14 8e+15" in pair
+    assert sum(x > 1e12 for x in ten) == 7
+    best = text("core_best2")
+    assert "coupling 0.403 g_st = 0.57 g: top [174.3, 172.2] GeV" in best
+    assert "coupling 0.043 g_st = 0.06 g: top [35.5, 35.0] GeV" in best
+
+    # core-heat: what rests and what is hot, and the growth of 24 + 12
+    assert Fr(1, 24) * 24 == 1 and 8 * (Fr(1, 24) + Fr(1, 48)) == Fr(1, 2)
+    assert 2 * sum(Fr(1, 24 * n) for n in (1, 2, 3, 6)) == Fr(1, 6)
+    assert Fr(2 * (1 + 2 + 3 + 6), 24) == 1
+    assert round(2 * math.pi * (1 + math.sqrt(0.5)), 2) == 10.73
+    assert "boson turned 0.1667             zero-point -0.00694444" in text("core_heat")
+
+
+def test_r15960_r16207_integration_99() -> None:
+    """Integration 99: the antiquark by planes, colour in a room of 3, long rings, M50-26."""
+    import re
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # core-anti and core-review31: every turn changes sign, one per plane across the flight
+    hand = {d: (-1) ** ((d - 2) // 2) for d in (4, 6, 8, 10)}
+    assert hand == {4: -1, 6: 1, 8: -1, 10: 1}
+    for d, sign in hand.items():
+        turn = "same" if sign == 1 else "opposite"
+        assert f"D = {d}: antiparticle hand {turn}" in text("core_anti")
+        like = "like X" if sign == 1 else "opposite to X"
+        assert re.search(rf"D = {d}: \d states, Y turns {like}", text("core_review31"))
+    assert "k+ = -0.7: slopes -0.7000, -0.0000" in text("core_anti")
+
+    # core-review30: SU(3) at level k takes 8k / (k + 3); at k = 1 an octet weighs 1, not 1/2
+    room = 12 - 6 - 6 * Fr(1, 2)
+    fits = [k for k in range(1, 9) if Fr(8 * k, k + 3) <= room]
+    assert room == 3 and fits == [1]
+    assert Fr(4, 3) / (1 + 3) == Fr(1, 3) and 8 * Fr(1, 2) > room
+    review = text("core_review30")
+    assert "[(1, Fraction(2, 1), Fraction(1, 3), Fraction(1, 1))]" in review
+    shifts = re.findall(r"^   SU\(.*?\((\d+), (\d+)\)$", review, re.M)
+    assert len(shifts) == 11 and all(a == b for a, b in shifts)
+    assert "U(1) neutral: (1, 0)" in review
+
+    # core-review29: pieces said twice and pieces deduced
+    assert 30 - 6 - 4 == 20
+
+    # core-settle: a folded position settles at 1/2 on long rings, in both sectors
+    last = re.findall(r"w (\S+) l 10000.0 periodic (\S+) antiperiodic (\S+)", text("core_settle"))
+    assert len(last) == 3 and all(abs(float(x) - 0.5) < 0.01 for row in last for x in row[1:])
+
+    # core-exists2: M50-26 with the values off, and the lowest weight 2 / (3 L^2)
+    exists = text("core_exists2")
+    assert "N = 3, b = 0, weak doublets of one hand = 50" in exists
+    assert "largest sum of one charge 36" in exists
+    assert [round(2 / (3 * size), 3) for size in (2, 3)] == [0.333, 0.222]
+    assert "pure momentum 0.333" in exists and "pure momentum 0.222" in exists
+
+
+def test_r16180_r16227_integration_99():
+    """core-final and core-lean3: stored outputs, the control with two fields, light octets."""
+    import re
+    from fractions import Fraction as Fr
+    from itertools import product
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # one order of the indices only: half the symmetric part plus half the antisymmetric one
+    bgg = text("core_final_bgg")
+    assert "gauge invariance: ok" in bgg and "one entry -1/14+0i  the other 0+0i" in bgg
+
+    # N_a delta_bc totally symmetric: free with one label, zero with two or three
+    def symmetric(pull: tuple[int, ...]) -> bool:
+        n = range(len(pull))
+        return all(pull[a] * (b == c) == pull[b] * (a == c) for a, b, c in product(n, n, n))
+
+    assert symmetric((1,)) and symmetric((0, 0))
+    assert not any(symmetric(p) for p in product(range(-2, 3), repeat=2) if any(p))
+    twob = text("core_final_twob")
+    assert "the old step 5 does not exclude it" in twob
+    assert "2 copies in one world, pull: [{N0: 0, N1: 0}]" in twob
+
+    # core-lean3: no failure on the tested states; room 3 gives level 9/5 and an octet 5/8 > 1/2
+    tests = re.findall(r" (\d+)/(\d+)", text("core_lean3").replace("1/2, k", "", 1))
+    assert len(tests) > 20
+    assert all(int(bad) == 0 for bad, total in tests if int(total) > 2)
+    level = Fr(9, 5)
+    assert 8 * level / (level + 3) == 3 and Fr(3) / (level + 3) == Fr(5, 8) > Fr(1, 2)
+
+
+def test_r16240_r16344_integration_100() -> None:
+    """Integration 100: stored outputs, the two accounts, the branches of null legs, the joining."""
+    import re
+    from fractions import Fraction as Fr
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name: str) -> str:
+        return (data / f"{name}.txt").read_text(encoding="utf-8")
+
+    # room = 24 x cost and 2 x cost + own turn = 2, with own turn 0 or 1
+    sides = [(Fr(2 - turn, 2), 24 * Fr(2 - turn, 2)) for turn in (0, 1)]
+    assert sides == [(1, 24), (Fr(1, 2), 12)]
+    assert 24 + 2 == 26 and Fr(12) / Fr(3, 2) + 2 == 10
+
+    # core-anti2: hands of the antiparticle, and which branches of four null legs are generic
+    anti = text("core_anti2")
+    for d, hand in ((4, "opposite"), (6, "same"), (8, "opposite"), (10, "same"), (12, "opposite")):
+        assert re.search(rf"D= ?{d}: states +\d+, antiparticle has the {hand} hand", anti)
+        assert ((-1) ** ((d - 2) // 2) == 1) == (hand == "same")
+    assert anti.count("s = 0 NOT generic") == 2 and anti.count("s = 4 generic") == 2
+
+    # core-final: two branches in D = 4, the extra field of D = 5
+    assert "two conjugate branches in D = 4 only; D = 5 term -i p3" in text("core_final_l10")
+
+    # core-checkg: the joining of the free string on both sides, and the control that must fail
+    joint = text("core_checkg")
+    assert "elements 260" in joint and "elements 340" in joint
+    assert "mismatch where W_0 = 0: 68" in joint and "states 76, differences 0" in joint
+
+    # core-onecut: both cuts agree only when every state of the ring crosses
+    rows = [line.split(" | ") for line in text("core_onecut").splitlines()[1:]]
+    assert len(rows) == 3
+    for _, one, two, _, flying in rows:
+        a, b = complex(one), complex(two)
+        assert abs(a - b) < 1e-6 * abs(a)
+        x, y = (float(v) for v in flying.split(","))
+        assert abs(x - y) > 100
+
+    # core-lean4: the side of 12 built there is not a complete relativistic string
+    lean = text("core_lean4")
+    assert "failures 0/34" in lean and "failures 25/58" in lean

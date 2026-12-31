@@ -5,7 +5,7 @@
 - **Deducido:** sitio 24 o sitio 12 en cada lado; 26 y 10; la antipartícula; y D = 4.
 - **Seguir o cerrar:** se cierra el arreglo; *falta que otro modelo lea el texto entero.*
 
-> **TEXTO SUPERADO, EN CORRECCIÓN, CON 8 SUPOSICIONES CON NOMBRE, NO 7. Nota del 31 de diciembre de 2026, integración 99.** El texto de la prueba da 4 con 11 condiciones y 8 suposiciones con nombre. Un lector en frío del mismo modelo lo ha leído entero, y Astra una parte. Se están escribiendo las correcciones; hasta entonces la ley oficial es la cuarta edición y el resultado prudente es «4 u 8». Registrado como R16180 a R16198; retiradas R16182, R16183 y R16186; sustituidas R16194 y R16195. **Donde este texto dice «4», fuera de él se escribe «4 u 8»:** hay un argumento escrito para el 4, y se está corrigiendo (R16192, R16193). **Suposiciones: este texto cuenta siete; con (O) son ocho.** (O): al unirse, una cuerda muy corta actúa como una suma de campos locales. La nombró Astra al leer 55dbcbda; mientras no se deduzca, es una más. Sigue en vigor la cuarta edición, [core-law](core-law.md), con 12 condiciones. Lo hecho a mano entra como heurístico. Los dos programas, repetidos: misma salida.
+> *Nota.* La integración 99 marcó como superada la versión 55dbcbda. **Esta es la sexta pasada, con esas correcciones ya escritas.** Mientras no se integre, la ley oficial sigue siendo la cuarta edición, y el resultado prudente, «4 u 8».
 
 # core-final: la ley 26 → 10 → 4, edición final de la prueba
 

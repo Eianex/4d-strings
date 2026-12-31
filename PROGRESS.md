@@ -4,6 +4,80 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima sexta entrada) · Por qué caen hoy las cuerdas, y dos curas: medias cargas atadas a una fuerza oculta, y cargas sueltas en juegos de tres
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Varias cuerdas han caído hoy por la misma causa, y ya la entendemos. *De ella salen dos maneras de construir que la evitan.* Ninguna está terminada.
+
+> **Lo mejor de hoy.** Hay cuerdas con tres familias donde media carga eléctrica es siempre un número impar de piezas de una fuerza oculta. Si esa fuerza las encierra, *no hay medias cargas libres, ni ligeras ni pesadas*.
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido y ningún equilibrio está resuelto del todo.**
+
+### Lo nuevo
+
+**1. Por qué caen** (R18041 a R18049, R18056 a R18058, R18080 y R18090 a R18095).
+
+1. Una masa hecha con n campos de tamaño x vale xⁿ en unidades de la cuerda.
+2. Las partículas *sueltas*, con carga eléctrica fraccionaria y sin color ni fuerza débil, tienen que pesar mucho. Eso pide un x grande.
+3. Algunas partículas con color o fuerza débil tienen que quedar ligeras para que nuestras fuerzas se junten. Eso pide un x pequeño.
+
+*Es el mismo x.* La cuenta se hace en segundos. El fallo se mide en 1/α, y se admite 0,5:
+
+| Cuerda | Fallo con un solo tamaño | Queda |
+|---|---:|---|
+| (29, 90, 254, 0, 445), la de los leptones | de 8,9 a 10,5 | aparcada |
+| (69, 31, 24, 2, 3) | 2,9 | muerta, por el protón |
+| M71 | 2,1 | abierta, detrás |
+| M74 (49, 38, 2) | 5,6 | apartada |
+
+- El 0,01 de la entrada anterior dejaba libre la masa de cada pareja. *Era una condición necesaria, no un acierto.*
+- (69, 31, 24, 2, 3) tenía justo lo que faltaba: sus propias cargas guardan ligeras tres familias extra. Pero tiene 45 parejas sueltas, y el protón se desharía unos trece ceros demasiado deprisa en la amplitud (*a mano*).
+- En 904 lugares mirados, *pocas parejas sueltas y piezas protegidas no van nunca juntas* (*por código, una sola cuerda madre*).
+
+**2. Primera cura: atar las medias cargas** (R18100 a R18119).
+
+1. Un paso de orden dos separa el color de la fuerza débil, y con él aparecen las medias cargas.
+2. En 94 cuerdas ese mismo paso corta también una fuerza oculta, de E₇ a SU(8).
+3. Por eso las dos cosas van atadas: **media carga = número impar de ochos de SU(8)**, a cualquier masa (*a mano, y comprobado en las 94*).
+4. SU(8) se rompe por sí sola hasta Sp(4), una fuerza oculta más pequeña. Sujeta el dilatón igual que el freno que ya usábamos y conserva la atadura (*a mano, con una fórmula de la literatura*).
+
+*Predicción, si Sp(4) encierra:* nadie encontrará una media carga libre.
+
+De esas cuerdas se han mirado dos grupos:
+
+- **(10, 15, 52)**, apartada: el campo que rompe su fuerza de más rompe también la regla que protege al protón.
+- **(10, 21, 37)**, abierta. A la misma energía, 1/α vale 26,4 para la débil, 26,8 para la hipercarga y 26,5 para el freno. *Tres de cuatro van juntas.* El color se queda en 30,4. El fallo es 2,0.
+
+Quedan 58 de las 94 sin contar.
+
+**3. Una operación de orden tres para dos cosas** (R17939, R18010 a R18019, R18070 a R18073 y R18131 a R18139).
+
+1. Una línea de orden tres separa las fuerzas y deja nueve familias en 9 ÷ 3 = **3**.
+2. Con el giro (1, 2, 3)/6 los tres planos son distintos, y sale **un solo top**. Con el de antes salían dos iguales.
+3. En 16 cuerdas esa misma línea ata los tercios de carga sueltos a una fuerza oculta, como el paso de orden dos ataba las medias cargas.
+
+*Qué falla.* La atadura de los tercios es débil: encerraría entre 10⁻⁵ y 1 GeV (*estimación*). La cuerda mejor estudiada, M74, falla en las fuerzas por 5,6, y las atadas por 2,9 en el mejor caso. **M74 se aparta; el diseño sigue.** En M74, con una dirección elegida, el top y el bottom van juntos: la mezcla puede pasar de 0,9. *No se predice.*
+
+**4. Segunda cura: cargas sueltas en juegos de tres** (R18074 a R18078 y R18140 a R18145).
+
+1. En las cuerdas con una E₆ completa, las partículas sueltas llegan en juegos: una para el color, una para la débil izquierda y otra para la derecha.
+2. Cada juego pesa **1, 1, 1** en nuestras tres fuerzas. Las mueve a la vez, y no estropea el encuentro.
+3. Pasa en 324 de 504 lugares.
+4. Lleva a tres fuerzas SU(3) iguales, que con seis dobletes de Higgs se juntan hacia 7 · 10¹³ GeV con un fallo de 0,42.
+
+*Qué falla.* Los seis dobletes se eligen. Con tres 27 sin ninguna opuesta, las tres SU(3) solo se rompen a la escala de las supercompañeras, y el freno de estas cuerdas da 70 000 GeV como mucho. **Hace falta un freno mucho más fuerte, o una 27 más y su opuesta.** Queda en reserva.
+
+**5. La fuerza de los leptones, como pieza.** Dando valor a campos de carga 1 y −1, las dos partículas sueltas que podían matarla ganan masa. Queda una ventana a mano, de 10⁸ a 4 · 10¹⁰ GeV, para romperla sin perder el protón (R18056, R18057). La cuerda está aparcada; *la fuerza se puede llevar a otra*.
+
+### Correcciones del día
+
+- **(29, 90, 254, 0, 445):** el encuentro a 0,01 no era un acierto (R18050 con R18058).
+- **M72:** tres de sus Higgs de abajo son leptones cuando se exige proteger al protón (R17978 con R18049).
+- **M74:** el Higgs de abajo no es el compañero exacto del de arriba, así que el bottom sí puede ir con el top (R18013 con R18019).
+- **(10, 15, 52):** tiene tres choques directos para masas de quarks de arriba, no cinco.
+- **Dos pasadas contaron con una regla de menos** (R18096). Sus masas pueden necesitar más campos.
+
+**Qué viene.** En marcha, sin conclusiones: `build-twosizes`, `build-six2` y `build-colour`. La pregunta más concreta: *qué puede bajar el 30,4 del color en (10, 21, 37) hasta las otras tres.*
+
 ## 31 de diciembre de 2026 (vigésima quinta entrada) · M1 pasa a la reserva; quién está solo decide si hay un top o dos; por qué el Higgs de M72 ya no cuenta; y una cuerda con una fuerza que cuenta leptones
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Cerramos dos caminos y ha aparecido uno nuevo. *Ahora sabemos ver en segundos, solo con cargas, cuántos quarks top tiene una cuerda y si el bottom puede ir con él.*

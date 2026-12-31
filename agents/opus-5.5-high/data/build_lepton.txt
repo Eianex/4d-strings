@@ -1,0 +1,47 @@
+build-lepton: string (29, 90, 254, 0, 445). Outputs of scripts/build_lepton.py. In 'loose' the doublets are counted with both components: 6 means 3 values. The searches of 'keep' are random with improvement (time-limited), not complete; the block of one and two forces was cut by the time limit
+== count 3
+lepton force whole | (3,1) 6Y=-2 (d) copies 2 mirrors 5 L {0.0: 2} {0.0: 5} | fields per pair (100: more than asked) {2.0: 2} | entries {2.0: 8, 3.0: 2}
+lepton force whole | (3,1) 6Y=1 copies 8 mirrors 8 L {-0.5: 6, 0.5: 2} {-0.5: 2, 0.5: 6} | fields per pair (100: more than asked) {1.0: 1, 2.0: 6, 100.0: 1} | entries {1.0: 4, 2.0: 28, 3.0: 4, 100.0: 28}
+lepton force whole | (1,2) 6Y=0 copies 10 mirrors 10 L {-1.5: 2, -0.5: 4, 0.5: 4} {-1.5: 2, -0.5: 4, 0.5: 4} | fields per pair (100: more than asked) each pair twice {2.0: 4, 100.0: 6} | entries {2.0: 10, 100.0: 90}
+lepton force whole | (1,2) 6Y=3 (H, L) copies 7 mirrors 10 L {-1.0: 2, 0.0: 5} {0.0: 5, 1.0: 5} | fields per pair (100: more than asked) {1.0: 5, 2.0: 2} | entries {1.0: 9, 2.0: 16, 100.0: 45}
+lepton force whole | (1,1) 6Y=3 copies 44 mirrors 44 L {-1.5: 4, -0.5: 26, 0.5: 12, 1.5: 2} {-0.5: 12, 0.5: 26, 1.5: 6} | fields per pair (100: more than asked) {0.0: 2, 1.0: 10, 2.0: 17, 3.0: 8, 100.0: 7} | entries {0.0: 2, 1.0: 51, 2.0: 163, 3.0: 57, 100.0: 1663}
+all neutral fields | (3,1) 6Y=-2 (d) copies 2 mirrors 5 L {0.0: 2} {0.0: 5} | fields per pair (100: more than asked) {2.0: 2} | entries {2.0: 8, 3.0: 2}
+all neutral fields | (3,1) 6Y=1 copies 8 mirrors 8 L {-0.5: 6, 0.5: 2} {-0.5: 2, 0.5: 6} | fields per pair (100: more than asked) {1.0: 1, 2.0: 7} | entries {1.0: 5, 2.0: 44, 3.0: 10, 100.0: 5}
+all neutral fields | (1,2) 6Y=0 copies 10 mirrors 10 L {-1.5: 2, -0.5: 4, 0.5: 4} {-1.5: 2, -0.5: 4, 0.5: 4} | fields per pair (100: more than asked) each pair twice {2.0: 6, 3.0: 4} | entries {2.0: 24, 3.0: 16, 100.0: 60}
+all neutral fields | (1,2) 6Y=3 (H, L) copies 7 mirrors 10 L {-1.0: 2, 0.0: 5} {0.0: 5, 1.0: 5} | fields per pair (100: more than asked) {1.0: 5, 2.0: 2} | entries {1.0: 18, 2.0: 36, 100.0: 16}
+all neutral fields | (1,1) 6Y=3 copies 44 mirrors 44 L {-1.5: 4, -0.5: 26, 0.5: 12, 1.5: 2} {-0.5: 12, 0.5: 26, 1.5: 6} | fields per pair (100: more than asked) {0.0: 1, 1.0: 21, 2.0: 22} | entries {0.0: 2, 1.0: 89, 2.0: 388, 3.0: 176, 100.0: 1281}
+== size
+lepton force whole | free factor 1.0 | least miss 8.11 x 0.3981 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [31.7, 29.1, 16.1] | at 4e10: miss 10.45 x 0.0398 [28.2, 25.2, 8.0]
+lepton force whole | free factor 3.0 | least miss 6.36 x 0.3981 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [30.0, 29.1, 17.9] | at 4e10: miss 8.51 x 0.0316 [26.2, 24.9, 9.2]
+lepton force whole | free factor 10.0 | least miss 4.68 x 0.3981 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [28.3, 28.3, 18.9] | at 4e10: miss 6.7 x 0.0316 [24.4, 24.4, 11.0]
+lepton force whole | two sizes: triplets 1/6 and doublets 0 with their own: 1.6 x 0.7943 theirs 0.0006 m 4.0e+09
+all neutral fields | free factor 1.0 | least miss 7.56 x 0.3162 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [31.2, 29.4, 16.5] | at 4e10: miss 8.87 x 0.02 [26.6, 24.5, 9.1]
+all neutral fields | free factor 3.0 | least miss 5.68 x 0.2512 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [29.3, 28.8, 17.9] | at 4e10: miss 7.12 x 0.02 [24.9, 24.7, 11.1]
+all neutral fields | free factor 10.0 | least miss 4.41 x 0.3162 m 1.0e+08 1/alpha brake, colour, weak, Y 23.6 [28.0, 28.0, 19.2] | at 4e10: miss 5.3 x 0.02 [23.0, 23.0, 12.4]
+all neutral fields | two sizes: triplets 1/6 and doublets 0 with their own: 1.59 x 0.7943 theirs 0.0016 m 1.6e+09
+== keep (lepton force) and loose
+lepton force and one more | steps 32142 starts 55
+    kept light (d, t, w, h, s) (0.0, 5.0, 3.0, 2.0, 3.0) miss 3.88 m 5.6e+09 L of the fields on {0.0: 25} all on in D = 0 False
+    kept light (d, t, w, h, s) (1.0, 5.0, 3.0, 2.0, 5.0) miss 4.3 m 1.8e+10 L of the fields on {0.0: 19} all on in D = 0 False
+    kept light (d, t, w, h, s) (1.0, 6.0, 3.0, 2.0, 5.0) miss 4.34 m 1.8e+10 L of the fields on {0.0: 29} all on in D = 0 False
+    kept light (d, t, w, h, s) (0.0, 6.0, 5.0, 1.0, 10.0) miss 4.51 m 3.2e+10 L of the fields on {0.0: 27} all on in D = 0 False
+    kept light (d, t, w, h, s) (0.0, 7.0, 2.0, 4.0, 6.0) miss 4.69 m 5.6e+10 L of the fields on {0.0: 23} all on in D = 0 False
+lepton force and two more | steps 33427 starts 65
+    kept light (d, t, w, h, s) (0.0, 6.0, 3.0, 2.0, 6.0) miss 4.3 m 1.8e+10 L of the fields on {0.0: 23} all on in D = 0 False
+    kept light (d, t, w, h, s) (0.0, 5.0, 4.0, 1.0, 7.0) miss 4.37 m 1.0e+10 L of the fields on {0.0: 20} all on in D = 0 False
+    kept light (d, t, w, h, s) (1.0, 6.0, 3.0, 3.0, 7.0) miss 4.69 m 5.6e+10 L of the fields on {0.0: 22} all on in D = 0 False
+    kept light (d, t, w, h, s) (1.0, 5.0, 3.0, 2.0, 6.0) miss 4.76 m 1.8e+10 L of the fields on {0.0: 25} all on in D = 0 False
+    kept light (d, t, w, h, s) (0.0, 6.0, 3.0, 2.0, 7.0) miss 4.76 m 1.8e+10 L of the fields on {0.0: 23} all on in D = 0 False
+doublets 10 singlets 44 44 kinds of breakers: L = 1 14 L = -1 14
+all neutral fields | doublets: total of breakers, pairs without mass (6.0, 0.0) | singlets (6.0, 0.0)
+     single entries: values needed by L of the two, doublets {(-1.5, -1.5, 3.0): 4, (-1.5, -0.5, 2.0): 16, (-1.5, 0.5, 1.0): 16, (-0.5, -0.5, 1.0): 16, (-0.5, 0.5, 0.0): 32, (0.5, 0.5, 1.0): 16}
+only L = -1 (right-handed sneutrinos) | doublets: total of breakers, pairs without mass (0.0, 2.0) | singlets (6.0, 0.0)
+     single entries: values needed by L of the two, doublets {(-1.5, -1.5, inf): 4, (-1.5, -0.5, inf): 16, (-1.5, 0.5, inf): 16, (-0.5, -0.5, inf): 16, (-0.5, 0.5, 0.0): 32, (0.5, 0.5, 1.0): 16}
+only L = 1 | doublets: total of breakers, pairs without mass (6.0, 0.0) | singlets (0.0, 2.0)
+     single entries: values needed by L of the two, doublets {(-1.5, -1.5, 3.0): 4, (-1.5, -0.5, 2.0): 16, (-1.5, 0.5, 1.0): 16, (-0.5, -0.5, 1.0): 16, (-0.5, 0.5, 0.0): 32, (0.5, 0.5, inf): 16}
+== keep, first cases, 90 s
+one force, any | steps 2373 starts 22
+    kept light (d, t, w, h, s) (2.0, 5.0, 4.0, 3.0, 1.0) miss 2.73 m 3.2e+10 L of the fields on {-1.0: 9, 0.0: 15, 1.0: 10} all on in D = 0 False
+    kept light (d, t, w, h, s) (0.0, 7.0, 3.0, 3.0, 3.0) miss 3.06 m 3.2e+10 L of the fields on {-1.0: 14, 0.0: 21, 1.0: 8} all on in D = 0 False
+two forces, any | steps 2382 starts 19
+    kept light (d, t, w, h, s) (0.0, 6.0, 3.0, 3.0, 2.0) miss 3.02 m 1.8e+10 L of the fields on {-1.0: 10, 0.0: 18, 1.0: 9} all on in D = 0 False

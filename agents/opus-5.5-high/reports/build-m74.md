@@ -1,4 +1,6 @@
 **Qué se construye:** el sitio 1, la regla de orden tres que guarda el protón en la cuerda (29, 90, 254, 0, 445), k_Y = 13/6, un top, solo nuestras fuerzas y SO(8).
+
+> **Corrección del 31 de diciembre de 2026 (build-lepton, integración 115).** El encuentro de las fuerzas a 0,01 de (29,90,254,0,445) dejaba libre la masa de cada pareja: es una condición necesaria, no un acierto. Con un solo tamaño de los valores fallan por 8,9 a 10,5 (R18058). La cuerda queda aparcada; su fuerza de leptones se guarda como pieza.
 **Qué cambia:** la regla no queda sola. Llega siempre dentro de una fuerza de largo alcance que cuenta leptones. La cuerda se aparta y no lleva la etiqueta M74. *Queda una medida de longitud que dice qué cuerda sí podría tenerla.*
 **Nuevo y comprobación, elegido:** nuevo, la fuerza que cuenta leptones, la lista completa y la medida de longitud. Conocido, que las reglas de orden tres existen en el Modelo Estándar con compañeras. Elegido, nada en la lista; los límites del protón son de memoria.
 

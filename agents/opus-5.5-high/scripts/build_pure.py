@@ -6,6 +6,8 @@ turns         : for each turn with one supersymmetry, which phases of a root are
 one SCAN OUT  : one copy of our forces, every closing string (SCAN = output of build_planefam.py scan): matter of every hidden force, families
 line SECONDS SEED OUT : an order-three line that splits E6 x SU(3) inside the second E8, the first turn only in the SU(3), the second turn cuts the E6: matter of the hidden force and families, strings drawn at random
 six LIST OUT  : turn (1,1,2)/6, left lattice N(E6^4) minus an A2 (LIST = output of nosusy_e6_list.py scan): an E6 block whose roots only have the phases 0 and 1/2, pure forces and families
+scale         : the superpartner scale fixed by k_Y and k x C, one loop
+final A B ... : for the strings of `six` with three families: top at first order, what the flat directions leave, pairs without a partner, triplets and octets
 Counts of charges only.
 """
 import collections
@@ -47,7 +49,7 @@ def parts(R):
         while st:
             a = st.pop()
             c.append(a)
-            n = [b for b in left if abs(R[a] @ R[b]) > 1e-6]
+            n = [b for b in left if abs(R[a] @ R[b]) > 1e-4]
             left = [b for b in left if b not in n]
             st += n
         out.append(R[c])
@@ -55,7 +57,7 @@ def parts(R):
 
 
 def kind(r):
-    k = len(r), int(np.linalg.matrix_rank(r, tol=1e-6))
+    k = len(r), int(np.linalg.matrix_rank(r, tol=1e-4))
     return NAME.get(k, f"SU({k[1] + 1})"), COX[k]
 
 
@@ -233,7 +235,6 @@ def line(secs, seed, out):
         if k not in KEEP:
             KEEP[k] = block(V, b, cols)
         return KEEP[k]
-    n2 = {tuple(x): int(x @ x) for x in np.vstack([a_, E6])}
     while time.time() - t0 < float(secs):
         i, j, k = int(rng.integers(len(LL))), int(rng.integers(len(P8))), int(rng.integers(len(P6)))
         v1, v2, h = P8[j]
@@ -311,6 +312,71 @@ def six(lst, out, secs="100", a="0", b="1"):
     pickle.dump(rows, open(out, "wb"))
 
 
+def scale():
+    """extra matter can only lower 1/alpha_Y at the string, and a lower 1/alpha makes the brake stronger: with no extra matter the scale m is the least one"""
+    L = math.log
+    MZ, MS = 91.19, 5e17
+    ay = 127.95 * (1 - .23122)                                                     # measured, at M_Z
+
+    def y(m, k):
+        return (ay - 41 / 6 / (2 * math.pi) * L(m / MZ) - 11 / (2 * math.pi) * L(MS / m)) / k
+
+    def brake(x, c):
+        return 1.1e18 * math.sqrt(x) * math.exp(-2 * math.pi * x / c)
+    print("1/alpha_Y / (5/3) at the string with m = 1e8:", round(y(1e8, 5 / 3), 1))
+    for k in (5 / 3, 49 / 24, 13 / 6, 19 / 6, 11 / 3):
+        for c in (5, 6, 8, 12):
+            lo, hi = 1., 1e18
+            for _ in range(200):
+                m = math.sqrt(lo * hi)
+                lo, hi = (m, hi) if brake(y(m, k), c) > m else (lo, m)
+            print(f"  k_Y {k:.3f}  k C {c:2d}  least scale {m:.1e} GeV  1/alpha {y(m, k):.1f}", " with the factor of 5 of the brake:", *(f"{z:.0e}" for z in ends(y, brake, k, c)))
+
+
+def ends(y, brake, k, c):
+    out = []
+    for f in (.2, 5.):
+        lo, hi = 1., 1e19
+        for _ in range(200):
+            m = math.sqrt(lo * hi)
+            lo, hi = (m, hi) if f * brake(y(m, k), c) > m else (lo, m)
+        out.append(m)
+    return out
+
+
+def final(*paths):
+    from nosusy_e6_scan import fractional
+    from scipy.optimize import linprog
+    from sixth_susy_yukawa import KIND, Model, masses, pick
+    c = C()
+    for f in paths:
+        for V, _, fam, _, o in pickle.load(open(f, "rb")):
+            for r in o["sm"] if fam else []:
+                for z in r.get("sol", []):
+                    if z["free"] or z["kY"] > 3.7:
+                        continue
+                    M = Model("e6", V, r["c"], r["w"], z["Y"])
+                    X, Y, g = M.P, np.array(z["Y"]), M.g
+                    seen = np.vstack([M.c, M.w, Y])
+                    N = np.array([x for x in X if (abs(seen @ x) < 1e-6).all()])
+                    n = len(N)
+                    q = linprog(np.r_[np.zeros(n), -np.ones(n)], A_ub=np.hstack([-np.eye(n), np.eye(n)]), b_ub=np.zeros(n), A_eq=np.hstack([N.T, np.zeros((N.shape[1], n))]), b_eq=np.zeros(N.shape[1]), bounds=[(0, None)] * n + [(0, 1)] * n, method="highs")
+                    on = N[q.x[n:] > .5] if q.status == 0 else N[:0]
+                    rank = 22 - int(np.linalg.matrix_rank(on, tol=1e-5)) if len(on) else 22
+                    left = g[(abs(g @ on.T) < 1e-5).all(1)] if len(on) else g
+                    al = tuple(kind(a)[0] for a in parts(left))
+                    fr = fractional(X, M.c, M.w, Y)
+                    w = C(map(tuple, (np.round(np.c_[X @ M.c.T, X @ M.w.T, 6 * (X @ Y)], 2)[fr] + 0.).tolist()))
+                    alone = sum(max(0, b - w[tuple(-t + 0. for t in a)]) for a, b in w.items())
+                    k = len(pick(X, M.c, M.w, Y, KIND["Hu-"])), masses(M)["up"][:2]
+                    row = tuple(V), z["kY"], "mirror Q", z["mirror Q"], "extra d", z["extra d"], "extra u", z["extra u"], "loose", z["fractional"], "loose without a partner", alone, "neutral", n, "on", len(on), "rank left", rank, "forces left", al, "trace", round(float(abs(X.sum(0)).max()), 6), "Hu, up quarks with a first-order mass (any Higgs, one Higgs)", k
+                    c[z["kY"], z["fractional"] > 0, rank, al, k[1]] += 1
+                    if z["kY"] < 2.5 or k[1] == (1, 1):
+                        print(*row, flush=True)
+    for k, n in sorted(c.items(), key=str):
+        print("  ", n, "(k_Y, loose charges, rank left, forces left, up quarks)", k)
+
+
 if __name__ == "__main__":
     print("==", sys.argv[1], flush=True)
-    dict(turns=turns, one=one, line=line, six=six)[sys.argv[1]](*sys.argv[2:])
+    dict(turns=turns, one=one, line=line, six=six, scale=scale, final=final)[sys.argv[1]](*sys.argv[2:])

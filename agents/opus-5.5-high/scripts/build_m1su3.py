@@ -332,6 +332,112 @@ def orders():
     for k, v in sorted(st.items(), key=lambda q: -len(q[1])): print(len(v), "parities; pairs with no mass at any order:", k, v)
 
 
+class Walk:
+    """D = F = 0 with all the even fields of one parity available and W exact to four fields (string units, g = 1.12)"""
+
+    def __init__(s, l, d, x, i, N=4):
+        z = l.c.d["chars"][i]; s.ev = [k for k, j in enumerate(l.neu) if z["field"][j] == 0]; at = {k: a for a, k in enumerate(s.ev)}; n = s.n = len(s.ev)
+        s.z = Sizes(l, d, i); s.l, s.i = l, i; s.fs, I, C, G = [], [], [], []
+        for f, ps in sorted(equations(d, s.ev, N).items()):
+            for r in ps:
+                t = tuple(sorted((*r, f))); v = x["W"].get(t)
+                if v is None: continue                                          # the only unknown one of four fields has oscillators
+                I.append([at[k] for k in r] + [n] * (3 - len(r))); C.append(v * t.count(f)); G.append(len(s.fs))
+            s.fs.append(f)
+        s.I, s.C, s.G = np.array(I), np.array(C), np.array(G); s.m = len(s.fs)
+        # generators that join two even fields (roots of a broken hidden SU(2)) are met by D of the whole multiplet
+        c = l.c; s.R = []
+        for a in range(n):
+            for b in range(n):
+                if a != b and c.comp[l.neu[s.ev[a]]][0] == c.comp[l.neu[s.ev[b]]][0]:
+                    s.R.append((a, b, tuple((c.q[l.neu[s.ev[a]]] - c.q[l.neu[s.ev[b]]]).tolist())))
+        s.roots = sorted({r for _, _, r in s.R if r > tuple(-v for v in r)})
+
+    def F(s, v, J=False):
+        p = np.r_[v[:s.n] + 1j * v[s.n:], 1.]; m = p[s.I]; f = np.zeros(s.m, complex); np.add.at(f, s.G, s.C * m.prod(1))
+        k = 48 * np.pi**2 / 12; X = k * abs(p[:s.n])**2; dt = s.z.D @ X - s.z.t
+        rt = [sum(p[a].conj() * p[b] for a, b, r in s.R if r == q) * 40 for q in s.roots]; res = np.r_[30 * f.real, 30 * f.imag, dt, np.real(rt), np.imag(rt)]
+        if not J: return res
+        A = np.zeros((s.m, s.n + 1), complex)
+        for q in range(3): np.add.at(A, (s.G, s.I[:, q]), s.C * m[:, [w for w in range(3) if w != q]].prod(1))
+        A = A[:, :s.n] * 30; jr = np.zeros((2 * len(s.roots), 2 * s.n))
+        for h, q in enumerate(s.roots):
+            for a, b, r in s.R:
+                if r == q:
+                    g = np.zeros(2 * s.n, complex); g[a] += p[b]; g[s.n + a] += -1j * p[b]; g[b] += p[a].conj(); g[s.n + b] += 1j * p[a].conj(); jr[h] += 40 * g.real; jr[len(s.roots) + h] += 40 * g.imag
+        return np.vstack([np.c_[A.real, -A.imag], np.c_[A.imag, A.real], 2 * k * np.c_[s.z.D * p[:s.n].real, s.z.D * p[:s.n].imag], jr])
+
+    def go(s, seed):
+        from scipy.optimize import least_squares
+        rng = np.random.default_rng(seed); off = rng.random(s.n) < rng.uniform(.2, .6)
+        v = rng.normal(size=(2, s.n)) * rng.choice([.05, .1]) * ~off
+        o = least_squares(s.F, v.ravel(), lambda q: s.F(q, True), xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=150)
+        return o.x, float(np.abs(o.fun).max())
+
+    def polish(s, v, on):
+        """solve again with only the fields ON"""
+        from scipy.optimize import least_squares
+        k = np.flatnonzero(np.r_[on, on]); full = np.zeros(2 * s.n)
+        def put(q): full[:] = 0; full[k] = q; return full
+        if not len(k): return full, 1.
+        o = least_squares(lambda q: s.F(put(q)), v[k], lambda q: s.F(put(q), True)[:, k], xtol=1e-15, ftol=1e-15, gtol=1e-15, max_nfev=100)
+        return put(o.x).copy(), float(np.abs(o.fun).max())
+
+
+def at_point(w, v):
+    """what the four ask at a point, nothing moved: 1/alpha from the mean of our three forces, and what the brake asks there"""
+    a = abs(v[:w.n] + 1j * v[w.n:]); u = 2 * np.log(np.maximum(a, 1e-7)) + np.log(4 * np.pi**2); y = 10.
+    for _ in range(60): y = .5 * y + .25 * float(np.mean(w.z.ask(u, y)[0][:3]))
+    r, _, m = w.z.ask(u, y); return r, m, y
+
+
+def walk(i=2, secs=45, first=0, small=3e-3):
+    """many starts of the exact D = F = 0 (to four fields): values under SMALL are not accepted (off, or the zero does not count); how many leave only our forces and SU(3), how many give every pair a product to six values, and what the forces and the brake ask there"""
+    import time
+    t = time.time(); cm, l = tools(); d, x = alive(cm), cm.get("exact.pkl"); w = Walk(l, d, x, int(i)); n, st, out = 0, Counter(), []
+    e, y, h = np.random.default_rng(1).normal(size=2 * w.n), np.random.default_rng(0).normal(size=2 * w.n) * .1, 1e-6
+    assert np.abs((w.F(y + h * e) - w.F(y - h * e)) / 2 / h - w.F(y, True) @ e).max() < 1e-4, "jacobian"
+    while time.time() - t < float(secs):
+        try: v, r = w.go(int(first) + n)
+        except np.linalg.LinAlgError: n += 1; continue
+        n += 1
+        for _ in range(8):                                                      # tiny values are switched off for good and the rest solved again
+            a = abs(v[:w.n] + 1j * v[w.n:]); tiny = (a > 0) & (a < float(small))
+            if not tiny.any(): break
+            v, r = w.polish(v, a >= float(small))
+        if r > 1e-9: st["no zero"] += 1; continue
+        a = abs(v[:w.n] + 1j * v[w.n:])
+        if ((a > 1e-7) & (a < float(small))).any(): st["zero with tiny values"] += 1; continue
+        on = [k for k, b in zip(w.ev, a, strict=True) if b > float(small)]; rk = int(np.linalg.matrix_rank(w.z.D[:, a > float(small)], tol=1e-5))
+        if rk < 12: st["zero, a force left"] += 1; continue
+        c = cost(l, d, on); left = sum(u > 1e3 for q in c.values() for u in q); st["only our forces and SU(3), " + ("some pair without mass" if left else "every pair with mass")] += 1
+        if not left:
+            ask, m, yy = at_point(w, v); out.append((on, v, ask, c)); st["1/alpha within 2"] += np.ptp(ask) < 2
+    out.sort(key=lambda o: np.ptp(o[2]))
+    print("parity", i, w.n, "fields,", w.m, "F equations,", n, "starts", dict(st), "| fields on, where all pass:", dict(sorted(Counter(len(o[0]) for o in out).items())))
+    if out: print("  spread of what the four ask, least median most", np.round(np.percentile([np.ptp(o[2]) for o in out], [0, 50, 100]), 1).tolist())
+    for on, v, ask, c in out[:2]: a = abs(v[:w.n] + 1j * v[w.n:]); print("  ", len(on), "on | hypercharge, weak, colour, brake ask", np.round(ask, 1).tolist(), "| values", f"{a[a > 1e-4].min():.3f} to {a.max():.3f}", {b: "".join(str(int(v)) for v in q) for b, q in c.items()}, " ".join(d["names"][k] for k in on))
+    cm.keep(f"walk.{i}.{first}.pkl", out)
+
+
+def names():
+    """store the parities that pass (all hidden and extra pairs with a mass at some order) with their even neutral fields by name -> data/build_m1su3_sets.json"""
+    import json
+    cm, l = tools(); full = cm.get("M1.terms.pkl"); out = {"key": cm.NAME["M1"], "note": "parity = number in chars of allorders_labels.py; fields = component names of Content; all are neutral and do not feel the hidden SU(3)", "parities": {}, "sets": []}
+    for i in (2, 3, 12, 72, 76, 77, 78, 79, 92):
+        z = l.c.d["chars"][i]; out["parities"][i] = {"even": [full["names"][k] for k, j in enumerate(l.neu) if z["field"][j] == 0], "chi": [int(v) for v in z["chi"]]}
+    for f in sorted(cm.WORK.glob("signed4.*.pkl")):
+        i = int(f.name.split(".")[1])
+        for on, b, r, got in cm.get(f.name)[0]:
+            out["sets"].append({"parity": i, "fields": [full["names"][k] for k in on], "D = F = 0 to four fields solved": len(got)}) if got else None
+    for f in sorted(cm.WORK.glob("walk.*.pkl")):
+        for on, v, ask, _ in cm.get(f.name):
+            out["sets"].append({"parity": int(f.name.split(".")[1]), "fields": [full["names"][k] for k in on], "1/alpha asked by hypercharge, weak, colour, brake": np.round(ask, 2).tolist()})
+    out["sets"].sort(key=lambda s: len(s["fields"]))
+    p = Path(__file__).resolve().parents[1] / "data" / "build_m1su3_sets.json"; p.write_text(json.dumps(out, indent=0) + "\n")
+    print("parities", len(out["parities"]), {i: len(v["even"]) for i, v in out["parities"].items()}, "sets", len(out["sets"]))
+
+
 def signed(q0=0, t0=0, i=2, many=3, K=4, secs=8, N=6, least=.2, clock=80):
     """as `whole`, and no two exact F equations may ask different numbers for the same ratio (cuts added as they appear); then D = F = 0 is solved with the exact coefficients"""
     import time

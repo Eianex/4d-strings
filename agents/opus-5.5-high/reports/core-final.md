@@ -1,4 +1,4 @@
-**SALE «4», A MANO, DE UN SOLO AUTOR, POR EL CAMINO QUE PROPUSO ASTRA, Y SIN QUE NADIE LO HAYA LEÍDO.** *Hasta que se lea, lo prudente es decir «4 u 8».* Astra ha leído partes de dos versiones anteriores (d4d6117f y 4f1c4a22) y no promovió ninguna. En la segunda vio que no estaba probado que solo haya una B, y dio un control con dos B que pasaba todos los pasos: *tenía razón*. Ahora la unicidad se prueba con tres gravitones (4.3, paso 4). **No se añade ninguna suposición:** siguen siendo 11 filas y siete con nombre.
+**SALE «4», A MANO, DE UN SOLO AUTOR, POR EL CAMINO QUE PROPUSO ASTRA. Astra es favorable a los pasos 3 y 4 de 4.3 y a la parte del Lema 4 que usan, dentro de la expansión de la unión que el texto declara; no ha leído la tabla entera de campos de los lemas 4 y 6, ni las clases de δ₁, ni toda la ley. No es una certificación.** *Hasta que llegue la lectura en frío, lo prudente es decir «4 u 8».* Astra leyó 7d1d1b8c; esta versión cambia un argumento por otro suyo, y esas líneas no las ha leído nadie más que su autor. **No se añade ninguna suposición:** 11 filas y siete con nombre.
 
 - **Eslabón de la ley:** los tres pasos, 26 → 10 → 4, en un solo texto. **Decisión en 4D que cambia:** qué texto se da a leer a otro modelo.
 - **Impuesto:** las 11 filas de la sección 0, los hechos F1 a F4 y las siete suposiciones de la sección 5.
@@ -24,11 +24,11 @@ La gravedad gira 2, y cada lado pone 1. Solo hay dos maneras:
 
 **Qué se pide.** 11 condiciones, y ocho frases más, dichas con su nombre. *Ninguna está medida justo donde se usa.*
 
-**Lo que no dice.** *Selecciona el 4; no explica por qué el mundo es así.* **Confianza:** a mano, por partes. Astra, que es otro modelo, leyó una parte de la versión anterior y todavía no la da por cerrada. Después vio otro hueco en el 8, que aquí se cierra por un camino suyo. *Nadie ha revisado los arreglos.*
+**Lo que no dice.** *Selecciona el 4; no explica por qué el mundo es así.* **Confianza:** a mano, por partes. Astra, que es otro modelo, leyó una parte de la versión anterior y todavía no la da por cerrada. Después vio otro hueco en el 8, que se cerró por un camino suyo; esa parte le parece bien. *El resto de los arreglos no lo ha revisado nadie.*
 
 ---
 
-*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16195, propuestas. Tercera pasada, tras dos lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
+*Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R16180 a R16198, propuestas. Cuarta pasada, tras tres lecturas parciales de Astra. Programas exactos, de segundos: [core_final_bgg.py](../scripts/core_final_bgg.py) y [core_final_twob.py](../scripts/core_final_twob.py). No reclamo novedad. Los números de los lemas son los de core-proof @ 64ec7234; ya no hay lema 9.*
 
 # The proof
 
@@ -111,7 +111,13 @@ Proof. By row 12 the short string enters as Σ ε^(w−2)W(point), W local of to
 
 *Below ε⁰.* By L3 every matrix element is zero, and E1, E2 give zero field by field. In weight 1: ∂X^a has zero mode p^a, so its coefficient is zero. A mixed K has [Lₙ, K₀₀] = (h − 1)nKₙ₀ and its mirror, so K = 0. What is unseen is C (1, 0) and C̄ (0, 1) with C₀ + C̄₀ = 0. At order ε⁰, 𝒢 gives p^ē α^eₙC₋ₙ/n when a vibration is raised on the left only, with p^ē ∝ 1/z. No local field of weight 2 has that 1/n, and L3 allows only z². So Cₙ = 0 for n ≠ 0; the level of C is then 0, and C = 0 by the norm. In the same way C̄ = 0.
 *Order ε⁰.* Only fields of weight 2 are left, and every element must be z² times a spin-blind matrix. E1–E3 leave ∂X^e∂̄X^e times a field of weights (0, 0), which is a number N (L2), and fields unseen at this order. N ≠ 0 by (P). ∎
-*Massless strings too.* The remainder of a massless string also carries heavy towers (L1). Add the same spectators, in directions other than e and p, on both sides of the joining: they ride along. So a term that acted only on the massless level would show on heavy strings, and there is none. The operator N ∂X·e ∂̄X·e acts there with the same N.
+*Massless strings too: read only the coefficient of ε⁰z² (Astra).* Keep the polarisations fixed and transverse.
+- *On a massless string,* p_⊥ = zē, or zē + ug, with p_⊥² = 0. A field of weight 2 gives z² only with two X, both in their zero mode. The rest then has weight (0, 0) and the oscillators are not touched. The two X may be on different sides or on the same one: all add up to one operator, Φ_a.
+- *Weight 1, through 𝒢.* 𝒢 gives at most one momentum, in p·αₙ; L₀ adds only p_⊥² = 0. So the field must bring an X, and its rest has weight 0. But one X takes one index e, and nothing is left to take the other. *Weight 0:* a number, and 𝒢 of a number is zero.
+- *On a heavy string,* p_⊥ = zē − (M²/2z)e, so e·p = z and p_⊥² = −M². Every other momentum has degree 0 or −1 in z. The coefficient of the highest degree, z², is the same Φ_a, and above it is N.
+- Φ_a is a scalar of rotations and commutes with α. On α₋₁ⁱ|vʲ, μ⟩ it is the identity in i, by commutation, and in j, by Schur, times a matrix in μ.
+
+*Nothing is said about other matrix elements.*
 
 **Lemma 5 (gravity reads no second spin) [2, 4, 5, 7, 9; L3, L4, L10].** *Σ = J, the total spin.*
 Proof. Write Σ = J + T′.
@@ -170,17 +176,20 @@ Proof. Contents are ≥ 0, and each side holds d coordinates, so d ≤ 24. On a 
 3. *Which fields, and how B joins two equal forces.* A massless boson is a scalar or a 6 on each side. So with two antisymmetric indices there is only 6 × 6, both interiors with weight 0. Let μ run over those interiors: the free towers (L1) give for each μ a graviton h^μ, symmetric, and a B^μ, antisymmetric.
  - *The two indices are made on different sides.* Take a colour force on a colour force of the same kind, the short one with polarisation e and p⁺ = ε. The long one is w^a ⊗ |v⟩. Let p be its momentum, with p_⊥ = zē + g: ē is null with e·ē = 1, g is null and perpendicular to e and ē, so p_⊥² = 0 and e·p = z. Take v perpendicular to e, ē, g and its dual. The joining is ∂̄X·e J^b, and one order higher 𝒢(∂̄X·e J^b) and local fields of total weight 3. The term −L₋₁J₁^b of 𝒢, with L₋₁ ∋ p·α₋₁, gives
  > w^a ⊗ |v⟩ → −εz (p·α₋₁) m_μ δ^ab ⊗ |v⟩,  J₁^b w^a = δ^ab Σ m_μ|μ⟩.
- So index g on the left and v on the right appears, with number m_μ. *Index v on the left and g on the right does not.* Let g → ug, with v and the dual vector that reads g fixed: we need the coefficient of zu. For type L that takes one oscillator α₋₁·v and two zero modes, z and u: three X. A field of total weight 3 with three X has the identity as its rest, and the identity does not take a coloured w^a to a neutral |μ⟩. For type R, taking α₋₁·v to α₋₁·g needs two oscillators besides the two zero modes: worse.
- - *Fields unseen at earlier orders (weight w ≤ 2).* They enter through 𝒢. There momentum comes with an oscillator of the same index, p·α₋ₙ, and p·v = 0. So the missing v, or the missing u, must again come from X inside the field, and with its coloured rest it weighs more than 2. At second order in 𝒢, only weight 1 enters: a coloured field without X. It gives no v either. *By hand, unread.*
+ So index g on the left and v on the right appears. *Let m_μ stand for the whole of that entry, with any other field that adds to it:* its value is not needed. *Index v on the left and g on the right does not.* Let g → ug, with v and the dual vector that reads g fixed: we need the coefficient of zu, of degree 2 in momentum. *(Count by Astra.)*
+   - *Weight 3, no 𝒢.* The coloured rest has weight above 0, so at most two X. Type L needs three (create v; z; u). Type R needs four (remove v, create g; z; u).
+   - *Weight 2, one 𝒢.* At most one X in the field. 𝒢 gives one momentum, as p·αₙ, so the X must give the other: then nothing makes or removes v, for p·v = 0. If the X acts on v, one momentum is missing.
+   - *Weight 1, second order of the change of coordinates.* The coloured field has no X. The geometry of X is unchanged when the single component X^v is reflected. The entry is odd under it: type L goes from no oscillator v to one, and type R from one to none. So it is zero.
+   - *What this uses:* X free and apart from the rest (rows 3, 4); no hidden momentum in the coefficients (a fixed local operator, 11, 12; and with q_⊥ = 0, X enters only with derivatives, 3); 𝒢 as the change of coordinates made with Lₙ (11, 12, L2); no inverse derivatives (local, 12; weights ≥ 0, L2). *All are in the list.*
  - *So the symmetric and the antisymmetric part have the same number, m_μ, up to a sign.* For a force of type R the sides change places (the field is ∂X·e ∂̄X^cF̄^c, F̄^c of weight 1) and only the sign changes.
  - *The symmetric part is the pull.* At second order in the momenta, gauge invariance leaves one vertex of h^μ with two equal forces. With the graviton short it is N_μz² (L4); here it is the same number times −εz. **So m_μ ∝ N_μ: B^μ joins two equal forces if and only if h^μ pulls.** *(Astra proposed the same restriction on the left index, and the scaling in u.)* So for the graviton that pulls, k₃ ≠ 0 and k₂ ≠ 0 by (P).
  - *Astra's first control,* gravity and forces with a free B: its vertex has both entries, (g, v) and (v, g), equal. Row 12 forbids the second. By (A0) this vertex of B, second order in momenta, is H = dB − (k₃ CS(C) + k₂ CS(W)).
 4. *One B in our world [L1, L2, L4, 5, 9, (R), (A0)].* That the other B join no pair of forces does not say that they do not exist, nor that they have no term B ∧ tr C³. *Three gravitons decide it (route by Astra).*
- - *Every B has its h.* On the side of 24 a massless index costs the whole weight 1, and on the side of 12 the whole 1/2. Two indices on one side would cost 2, or an own-turn current of weight 1 on the side of 12; the side of 24 has no spinors. So every two-index field is α₋₁ⁱ|vʲ, μ⟩ antisymmetrised, and h^μ is the same states symmetrised. By L4 the pull of any graviton h^a on them is z² times Φ_a, a field of weights (0, 0) of the remainder. Φ_a commutes with all α and sees only μ. **So B^μ and h^μ have the same pulls.**
+ - *Every B has its h.* On the side of 24 a massless index costs the whole weight 1, and on the side of 12 the whole 1/2. Two indices on one side would cost 2, or an own-turn current of weight 1 on the side of 12; the side of 24 has no spinors. So every two-index field is α₋₁ⁱ|vʲ, μ⟩ antisymmetrised, and h^μ is the same states symmetrised. By L4, read on massless strings, the pull of any graviton h^a on them is z² times Φ_a, the identity in both indices and a matrix in μ. **So B^μ and h^μ have the same pulls.**
  - *Numbers.* The labels μ form a finite space with positive norm (4, 5). Take a real orthonormal basis (L10). In one world Φ_a = N_a, real by (R).
  - *The vertex of three gravitons.* Its part of second order in the momenta contains the pull. Call it g_abc. With zᵢ = e_{i+1}·e_{i+2} and yᵢ = eᵢ·p_{i+1}, it is a quadratic form in the three products yᵢzᵢ; changing each eᵢ by pᵢ must not show, and only (y₁z₁ + y₂z₂ + y₃z₃)² is left. Five vectors do not fill an eight-index symbol. That form is symmetric in the three legs, so **g_abc is totally symmetric** (A0).
  - *The contradiction.* Suppose a world with two orthogonal labels. With h_a short, g_abc = N_a δ_bc. So N_a δ_bc = N_b δ_ac for all a, b, c. Take b = c ≠ a: N_a = 0, for every a. Then no graviton pulls that world, against (P). There is at least one: the graviton that pulls the gluons collides with them, so by the next point it shares their pulls. *So our world has one label, one graviton and one B.* (Same conclusion, with fields and up to two derivatives: [hep-th/0007220](https://arxiv.org/abs/hep-th/0007220), abstract opened.)
- - *The B of other worlds do not reach us.* Let some h_a pull B′ with N′ and the gluons with N ≠ N′. In a collision at lowest order of one B′ with gluons and W, soft emission of h_a (9) requires N′p′ + N Σ p = 0. Together with p′ + Σ p = 0 this gives (N′ − N) p′ = 0, so the momentum of B′ vanishes. For generic momenta the collision is zero: **k₃′ = k₂′ = 0, and no term α₀′B′ ∧ tr C³ at lowest order.**
+ - *The B of other worlds do not reach us.* Let some h_a pull B′ with N′ and the gluons with N ≠ N′. In a collision at lowest order of one B′ with gluons and W, soft emission of h_a (9) requires N′p′ + N Σ p = 0. Together with p′ + Σ p = 0 this gives (N′ − N) p′ = 0, so the momentum of B′ vanishes. For generic momenta the collision is zero: **k₃′ = k₂′ = 0, and no term α₀′B′ ∧ tr C³ at lowest order.** *Such a term would be seen (Astra):* four generic massless momenta fill 3 dimensions; put the three polarisations and the two indices of B′ in the other 5, and the three gluons in the colour direction diag(1, 1, −2), with tr C³ = −6. The product is not zero.
  - *The control with two B* (Astra): k₃ = (1, 0), k₂ = (1, 0), α₀ = (0, 1), and δ₁B₂ ∝ N/12 of the W. It pays, and every step of 4f1c4a22 lets it pass. Here it falls: B₂ meets three gluons, so it has their pulls; so does its h₂; then our world has two gravitons.
 5. *K₁.* Without B it gives contacts, which move the failure between legs, +2 against −3: total zero. A term with φ, a fermion or gravity stays zero, for δ₀ is linear in them. With one B, K₁ = B ∧ Y₆ with Y₆ closed: Y₆ = α tr C³. δ₀B turns by k₃ tr C² + k₂ tr W², so it pays (k₃ tr C² + k₂ tr W²) · α tr C³.
 6. *New rules δ₁Y.* One factor holds the symbol. The other is then: for a scalar, a constant; for a vector, one bare field, a mass term; for B, tr F = 0; for gravity, the vacuum energy, zero in flat space. If S₀ holds the symbol, a term α₀B tr C³ would need k₃α₀ = 0, so α₀ = 0 for our B; for the others α₀′ = 0 by step 4. *With two B this line alone fails.* *What is left is a constant shift of scalars, s(ε), against a term φ·W tr C³ in S₀.* Closure of the rules, which may hold only up to equations of motion, is used at zero fields, where these vanish (3); with Whitehead's lemma it gives s(ε) = T(ε)v. Invariance of S₀ turns it into −δ₀(v·∂S₀/∂φ): again a contact.
@@ -222,9 +231,11 @@ Seven. Each is something that some line needs and no row gave before.
 
 **What Astra's reading of 4f1c4a22 changed.** *The restriction on the index convinced her within the written list of fields.* The uniqueness of B did not follow: rank one of the couplings B–force–force is not one B, and k₃·α₀ = 0 does not give α₀ = 0. **R16186 is withdrawn as a reason why nothing pays.** Step 4 of 4.3 is new. Three things were checked besides: the pull on massless strings, that no two-index field lacks its h, and the unseen fields.
 
+**What changed after 7d1d1b8c, by section** *(for a reader of that version)*. First lines. **Section 2, Lemma 4:** the last paragraph; the spectators that "ride along" are gone, for that was not shown for every matrix element. **Section 4, 4.3, step 3:** m_μ is the whole entry; the count for the empty entry, now with its premises. **Step 4:** the pull quoted from Lemma 4, and why α₀′ would be seen. **Sections 6, 7, 10, 11 and 12:** this list, the table, the limits, the registry, the next step. *Nothing else.*
+
 ## 7. Status of each lemma: who has read it
 
-"Line" = a second reader of this same line and model. **Nobody has read this version.** Astra read d4d6117f *focally*: section 0, L2, L10, 4.2 and 4.3; *not* L1, L3 to L8 or Theorem 2 in that edition. Then 4.3, steps 3 to 5, of 4f1c4a22. Before, she read core-proof @ 47eb633e, sections 0 to 4, once, without programs or all sources: *"favourable to several joints"*, not a certification.
+"Line" = a second reader of this same line and model. **Nobody has read this whole version.** Astra read d4d6117f *focally*: section 0, L2, L10, 4.2 and 4.3; *not* L1, L3 to L8 or Theorem 2 in that edition. Then 4.3, steps 3 to 5, of 4f1c4a22. Then 4.3, steps 3 and 4, of 7d1d1b8c, with the part of L4 they use: **favourable, within the declared joining expansion; not the whole field table of L4 and L6, nor the classes of δ₁, nor the whole law.** Before, she read core-proof @ 47eb633e, sections 0 to 4, once, without programs or all sources: *"favourable to several joints"*, not a certification.
 
 | Step | Line | Astra, exactly |
 |---|---|---|
@@ -232,15 +243,15 @@ Seven. Each is something that some line needs and no row gave before.
 | L2 | A, B: core-settle on core-line. **Repaired A and B: none** | d4d6117f: gaps in A and B, repairs hers; step C is hers; *F not validated for joining fields* |
 | L3 | core-review27 | 47eb633e; short proof is hers |
 | L10 | core-review31, an earlier wording. **This one: none** | d4d6117f: plausible for the generic rank, with the changes now made |
-| L4 | core-review29, section 4 | 47eb633e, *before* the order of the unseen fields changed at her request; the pair C, C̄: no |
+| L4 | core-review29, section 4 | 47eb633e, *before* the order of the unseen fields changed at her request; the pair C, C̄: no. The pull on massless strings: 7d1d1b8c, favourable; the extraction now in the text is hers |
 | L5 | core-review26, line 10, with a single graviton | 47eb633e; steps 2 to 4 partly hers |
 | L6 | core-review26; order of L4 and L6, core-review29 | 47eb633e |
 | L7, L8, Theorem 2 | core-review26, lines 16 to 21; ceiling 10, core-review27 | 47eb633e |
 | 4.1 | core-review24 | 47eb633e, with the antiparticle as a row; not in d4d6117f |
 | 4.2 | 24 + 12 and 12 + 12: core-review29, 30, by three roads. **The last point, one side per force: none** | d4d6117f, no gap reported there; an older road, 47eb633e |
-| 4.3 | core-review30 on core-shift. **Steps 3 and 4: none** | d4d6117f: step 3 did not follow. 4f1c4a22: index restriction convincing within the written fields; uniqueness not proved. *Step 4 is written from her route; the text is unread.* The constant shift works, given (A0), (U) and local closure; she has not redone all the classes of δ₁ |
+| 4.3 | core-review30 on core-shift. Steps 3 and 4: none | **7d1d1b8c, steps 3 and 4: favourable, within the declared joining expansion.** Before, she found that step 3 (d4d6117f) and the uniqueness of B (4f1c4a22) did not follow. The constant shift works, given (A0), (U) and local closure; *she has not redone all the classes of δ₁* |
 
-*Small programs* (earlier reports, not run again): E1, geometry of L6, the closure of L7, the zones of L10, the counting of 4.3. *New, run today:* core_final_bgg.py, for step 3 of 4.3; core_final_twob.py, for the control and the algebra of step 4.
+*Small programs* (earlier reports, not run again): E1, geometry of L6, the closure of L7, the zones of L10, the counting of 4.3. *New, run today:* core_final_bgg.py, for step 3 of 4.3; core_final_twob.py, for the control, the algebra of step 4 and the visible contact.
 
 ## 8. The three steps I would attack first
 
@@ -260,7 +271,7 @@ Seven. Each is something that some line needs and no row gave before.
 ## 10. Límites
 
 1. Un autor ha pegado el texto, a mano. *La prueba ocupa algo más de las 7 páginas pedidas:* no he quitado pasos para acortar. *Dos programas pequeños:* la forma del vértice de dos índices en una cinemática, y el control con dos B con el álgebra de los tres gravitones. No comprueban que la lista de campos esté completa. Ni pytest ni Lean.
-2. He seguido cada cita de filas y lemas, y rehecho a mano las cuentas de los lemas 2C, 7 y 8. **No he rehecho entera** la lista de campos de los lemas 4 y 6, ni la tabla de 4.3. *La lista de campos sostiene ahora también 4.3, pasos 3 y 4.*
+2. He seguido cada cita de filas y lemas, y rehecho a mano las cuentas de los lemas 2C, 7 y 8. **No he rehecho entera** la lista de campos de los lemas 4 y 6, ni la tabla de 4.3. *La lista de campos sostiene ahora también 4.3, pasos 3 y 4.* Que una cuerda corta entre como una suma de campos locales, Σ ε^(w−2)W, es la manera de leer la fila 12 con (W) desde el Lema 4; *no pruebo que esa expansión exista*.
 3. Rigor de físico: dominios, productos de campos y compacidad, como en los libros.
 4. No explica el 4, ni usa el 1/6.
 
@@ -283,9 +294,12 @@ Seven. Each is something that some line needs and no row gave before.
 | R16192 | Our world has one graviton and one two-index field: each B has the interior, so the pulls, of its graviton; and N_a delta_bc totally symmetric leaves no pull if there are two labels | symbolic, by hand; algebra exact in core_final_twob.py; route by Astra; unread; conditional on (P), (R), (A0), R15962 |
 | R16193 | A two-index field with other pulls than the gluons has no lowest-order collision with gluons and W, contacts included, by soft emission of the graviton that tells them apart | symbolic, by hand; route by Astra; unread |
 | R16194 | The unseen fields of earlier orders do not give the forbidden entry (v, g): the coefficient zu needs three oscillators or zero modes of X besides a coloured rest | symbolic, by hand; scaling by Astra; unread |
-| R16195 | The pull N of L4 is the same on massless strings, since spectators in other directions carry any massless matrix element to a heavy one | symbolic, by hand; unread |
+| R16195 | *Replaced by R16196.* The conclusion, the same pull on massless strings, stays; the argument with spectators in every matrix element is not used | replaced |
+| R16196 | The coefficient of z² at order ε⁰ in the joining of a short graviton is one operator of weights (0, 0), the same on massless and heavy strings: the identity on the oscillators and on the right vector, times a matrix in the interior label | symbolic, by hand; argument by Astra, rederived; uses the declared joining expansion |
+| R16197 | In the joining of two equal forces in D = 8 the entry (v, g) vanishes at first order, unseen fields included: by counting X at weights 3 and 2, and by reflecting one component of X at weight 1; with the symmetric vertex this fixes the antisymmetric one | symbolic, by hand; argument by Astra, rederived; replaces R16194 |
+| R16198 | A lowest-order term B' tr C³ would be seen in a collision of four massless particles in D = 8 | symbolic; core_final_twob.py; Astra |
 
-**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16195; R16193 de R16192 y R15861; R16194 de R16185 y R15881; R16195 de R15500 y R15962; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* Libres: R16196 a R16199.
+**Dependencias:** R16180 de R16181, R16185, R16187 a R16189, R16192, R16193, R16122, R16145, R15861, R16086 y R14460; R16181 de R16085 y R16122; R16184 de R16166 y R16181; R16185 de R15502, R15861 y R15962; R16186 de R16185 y R15962; R16192 de R15962, R16185, R16189 y R16196; R16193 de R16192, R16198 y R15861; R16194 de R16185 y R15881; R16196 de R15500 y R15962; R16197 de R16185 y R15881; R16198 de ninguna; R16187 de R16120; R16188 de R16122; R16189 de R16160; R16190 de R16185. *R16145 (4.3, paso 3) depende ahora de R16185, R16192 y R16193.* Libre: R16199.
 
 **De dónde viene cada pieza:** core-proof @ 64ec7234; core-line @ 6c46a28e; core-settle @ cdfc43f5; core-review29 @ a828271b; core-shift @ 610441fa; core-review30 @ bdee4028; core-review31 @ 209f9258.
 
@@ -293,4 +307,4 @@ Seven. Each is something that some line needs and no row gave before.
 
 ## 12. Siguiente paso
 
-Que Astra lea 4.3, paso 4, y después el 3 y los lemas 2 (A y B) y 10. *Hasta entonces no se cambia core-law con este texto.*
+Esperar la lectura en frío (core-review32), hecha sobre 7d1d1b8c. Después, que alguien lea los lemas 2 (A y B) y 10 y la tabla de campos de los lemas 4 y 6. *Hasta entonces no se cambia core-law con este texto.*

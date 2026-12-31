@@ -1,0 +1,18 @@
+1. bosonic side, first massive level; 6 complex directions of q each
+   D=4: Wick differs 0, not gauge invariant 0, other limit 0; largest limit 1.51e+03
+   D=5: Wick differs 0, not gauge invariant 0, other limit 0; largest limit 540
+   D=6: Wick differs 0, not gauge invariant 0, other limit 0; largest limit 212
+   D=10: Wick differs 0, not gauge invariant 0, other limit 0; largest limit 1.8e+03
+2. superstring side, massive three-form; 6 complex directions of q each
+   D=4: not gauge invariant 0, other limit 0; largest limit 8.18e+03
+   D=5: not gauge invariant 0, other limit 0; largest limit 3.89e+04
+   D=6: not gauge invariant 0, other limit 0; largest limit 2.15e+04
+   D=10: not gauge invariant 0, other limit 0; largest limit 1.83e+05
+3. vectors fixed by the translations that keep p and q, by boost weight: (all, fixed)
+   D=4, 2 indices: {-2: (1, 0), -1: (2, 0), 0: (3, 1), 1: (2, 1), 2: (1, 1)}; fixed with negative weight: 0
+   D=4, 3 indices: {-3: (1, 0), -2: (3, 0), -1: (6, 0), 0: (7, 1), 1: (6, 3), 2: (3, 2), 3: (1, 1)}; fixed with negative weight: 0
+   D=4, 4 indices: {-4: (1, 0), -3: (4, 0), -2: (10, 0), -1: (16, 0), 0: (19, 3), 1: (16, 6), 2: (10, 6), 3: (4, 3), 4: (1, 1)}; fixed with negative weight: 0
+   D=5, 2 indices: {-2: (1, 0), -1: (4, 0), 0: (6, 1), 1: (4, 2), 2: (1, 1)}; fixed with negative weight: 0
+   D=5, 3 indices: {-3: (1, 0), -2: (6, 0), -1: (15, 0), 0: (20, 0), 1: (15, 4), 2: (6, 4), 3: (1, 1)}; fixed with negative weight: 0
+   D=6, 2 indices: {-2: (1, 0), -1: (6, 0), 0: (11, 1), 1: (6, 3), 2: (1, 1)}; fixed with negative weight: 0
+   D=6, 3 indices: {-3: (1, 0), -2: (9, 0), -1: (30, 0), 0: (45, 0), 1: (30, 6), 2: (9, 6), 3: (1, 1)}; fixed with negative weight: 0

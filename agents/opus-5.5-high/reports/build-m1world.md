@@ -98,6 +98,8 @@ En el punto de 25, la 51–128 da top 1.0, bottom 1.0 y V_tb 0.0001. Los otros p
 
 `bottom`: para cada Higgs down que puede acompañar al 51, productos del bottom con el doblete del top (Q 34).
 
+**Corrección (31 de diciembre, build-m1p76).** La condición "el 51 sin masa con otro Higgs hasta seis valores" es demasiado fuerte y además prohíbe la masa de la pareja extra Q hasta seis valores. Los "imposible" de esta tabla valen solo con ella; R17949 debe leerse así.
+
 `way`: programa de números enteros. Pide D = 0 con solo nuestras fuerzas y la SU(3), ninguna ecuación F con un solo producto a cuatro campos, y masas de hasta seis valores para la materia oculta y las parejas de Higgs. Pide además que el 51 no tenga masa con otro Higgs hasta seis valores, y un bottom en Q 34 con tres valores o menos. Control: el punto guardado de 27 campos cumple el programa sin las dos últimas condiciones.
 
 | Paridad (reflejo) | Higgs del bottom | Producto más corto | Programa |

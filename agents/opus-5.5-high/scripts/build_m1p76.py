@@ -6,6 +6,11 @@ count PARITY SECS STEP ... : whole-number programme (core_m62.Set as in build_m1
    m : no product to six values of 51.0 with a down-type Higgs other than 82.0;  n : also none of 82.0 with another up-type one;
    a digit q (not 8) : 51.0 tied to a down-type Higgs other than 82.0 only by products of q values or more, and the other three up-type Higgs paired with the other three down-type ones by products of fewer than q;
    b : a product 34.0 d 82.0 with one to three values, d not 74.0;  h : 74.0 is in the matching of the heavy d
+Other commands:
+twins : fields with the same neutral charge, sector and right labels as the extra pair Q, and their lists of products
+sets : sets of parity 76 with every condition;   starts PARITY FIRST LAST ASK SECS : exact starts F = D = 0 to four fields
+signs PARITY ASK SECS : the programme with the contradictions of F = 0 to four fields (function forced) added as rules, round after round
+control : forced on the 12 exact points of M1, the 10 zeros of parity 76 and the 20 sets
 Needs what build_m1world.py needs.
 """
 import sys
@@ -74,6 +79,55 @@ def sets(i=76, ask="XLdeQ86Wbh", many=20, secs=80):
         if not r: print("no more:", s.status); break
         out.append(r[0]); s.ban(r[0]); print(len(r[0]), " ".join(full["names"][k] for k in r[0]), round(time.time() - t), "s", flush=True)
     cm.keep(f"p76.sets.{i}.pkl", out)
+
+
+def forced(full, x, on, N=4):
+    """groups of F equations that no nonzero values solve: every equation is divided by the values common to all its products; the rest is linear in the remaining products with exact numbers; if the system makes one product zero, contradiction.  [(equations, fields of their products)], each group with no equation to spare"""
+    E = []
+    for f, ps in M.equations(full, on, N).items():
+        ps = sorted(ps); com = list(ps[0])
+        for q in ps[1:]:
+            left = list(q); com = [k for k in com if k in left and not left.remove(k)]
+        row = {}
+        for q in ps:
+            t = tuple(sorted((*q, f)))
+            if t not in x["W"]: break
+            r = list(q); [r.remove(k) for k in com]; row[tuple(r)] = x["W"][t] * t.count(f)
+        else: E.append((f, row, set().union(*map(set, ps))))
+    def dead(E):
+        m = sorted({r for _, row, _ in E for r in row}); A = np.array([[row.get(r, 0.) for r in m] for _, row, _ in E])
+        if not len(m): return False
+        _, sv, vt = np.linalg.svd(A); null = vt[int((sv > 1e-9 * sv[0]).sum()):]; return not len(null) or bool((abs(null).max(0) < 1e-9).any())
+    out = []
+    while dead(E):
+        G = list(E)
+        for e in E:
+            H = [g for g in G if g is not e]
+            if H and dead(H): G = H
+        out.append(([g[0] for g in G], set().union(*(g[2] for g in G)))); E = [e for e in E if e is not G[0]]
+        if not E: break
+    return out
+
+
+def signs(i=76, ask="XLdeQ86Wbh", secs=95, N=4):
+    """the programme again, with F = 0 to N fields read exactly: every contradiction found by `forced` in a set is forbidden unless a further product enters one of its equations; until nothing is left or a set passes"""
+    cm, l = M.tools(); full, x = M.alive(cm), cm.get("exact.pkl"); i = int(i); s = programme(cm, l, full, i, ask); every, n = M.equations(full, s.even, int(N)), full["names"]; t, seen, k = time.time(), set(), 0
+    while time.time() - t < float(secs):
+        r = s.solve(max(5., float(secs) - time.time() + t)); k += 1
+        if not r: print("parity", i, ask, "| rounds", k, "rules", len(seen), "|", s.status, round(time.time() - t), "s"); break
+        on = set(r[0]); C = forced(full, x, r[0], int(N))
+        if not C: print("parity", i, ask, "| rounds", k, "rules", len(seen), "| set without contradiction:", len(on), " ".join(n[q] for q in r[0]), round(time.time() - t), "s"); cm.keep(f"p76.signs.{i}.pkl", r[0]); break
+        for fs, u in C:
+            more = {frozenset(q) for e in fs for q in every[e] if not set(q) <= on}; key = (frozenset(u), frozenset(more)); assert key not in seen; seen.add(key)
+            s.rows.append(({s.at[q]: 1. for q in u} | {s.y(q): -float(len(u)) for q in more}, -np.inf, len(u) - 1.)) if not {s.y(q) for q in more} & {s.at[q] for q in u} else None
+        print("   round", k, len(on), "on, contradictions", len(C), "first:", [n[f] for f in C[0][0]], "with", [n[q] for q in sorted(C[0][1])], round(time.time() - t), "s", flush=True)
+    else: print("clock, rounds", k, "rules", len(seen))
+
+
+def control():
+    """`forced` must find nothing at the zeros solved exactly: the twelve points of build-m1su3 and the zeros of `starts`"""
+    cm, l = M.tools(); full, x = M.alive(cm), cm.get("exact.pkl"); R = [o[0] for f in sorted(cm.WORK.glob("walk.*.pkl")) for o in cm.get(f.name)]; Z = [o[0] for f in sorted(cm.WORK.glob("p76.starts.76.*.pkl")) for o in cm.get(f.name)]
+    print("points with a contradiction:", sum(bool(forced(full, x, on)) for on in R), "of", len(R), "| zeros of parity 76:", sum(bool(forced(full, x, on)) for on in Z), "of", len(Z), "| programme's first sets:", sum(bool(forced(full, x, on)) for on in cm.get("p76.sets.76.pkl")), "of", len(cm.get("p76.sets.76.pkl")))
 
 
 def starts(i=76, first=0, last=400, ask="XLdeQ86Wbh", secs=100, small=3e-3):

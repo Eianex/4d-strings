@@ -71,3 +71,66 @@ parity 72 asked XLdeQ86Wbh | The problem is infeasible. |  0 s
 22 2.0 16.0 25.0 32.0 54.0 60.0 61.1 62.0 63.0 64.0 79.0 86.0 87.1 89.0 90.0 91.0 93.0 111.0 113.0 118.0 123.0 131.0 24 s
 23 2.0 16.0 25.0 32.0 54.0 60.0 61.0 62.0 63.0 64.0 67.0 79.0 86.0 87.0 89.0 90.0 91.0 93.0 111.1 113.0 118.0 123.1 131.0 26 s
 22 2.0 16.0 25.0 32.0 54.0 60.0 61.0 62.0 63.0 64.0 79.0 86.0 87.0 89.0 90.0 91.0 93.0 111.1 113.0 118.0 123.1 131.0 27 s
+## starts 0-200
+neutral fields 86 | pairs of hidden matter without our charges 7 | {'eb': 2, 'db': 8, 'T1,1,0,0': 1, 'H': 6, 'L': 9, 'Qb': 1, 'Q': 4, 'e': 5, 'u': 3, '1': 128, 'T0,0,2,0': 1, 'd': 11, 'X': 7, 'Y': 7}
+starts 0 to 200
+   set and more zero, 1 forces left 59
+   set zero, 2 forces left 42
+   set zero, 1 forces left 24
+   set and more zero, 2 forces left 23
+   set zero, 4 forces left 20
+   set zero, 5 forces left 12
+   set and more zero, 3 forces left 9
+   set and more zero, 4 forces left 3
+   set and more only our forces and SU(3); without mass: X3 Q1 81 W1 d3 L1 1
+   set and more only our forces and SU(3); without mass: X2 Q1 e1 d2 1
+   set zero, 3 forces left 1
+   set and more only our forces and SU(3); without mass: X3 Q1 d2 1
+   set and more only our forces and SU(3); without mass: X3 Q1 d3 1
+   set and more only our forces and SU(3); without mass: X3 Q1 81 W1 d2 1
+   set failed 1
+   set and more zero, 5 forces left 1
+## starts 200-400
+neutral fields 86 | pairs of hidden matter without our charges 7 | {'L': 9, 'Qb': 1, 'u': 3, 'T0,0,2,0': 1, 'd': 11, 'T1,1,0,0': 1, 'db': 8, 'Q': 4, '1': 128, 'eb': 2, 'H': 6, 'e': 5, 'X': 7, 'Y': 7}
+starts 200 to 400
+   set and more zero, 1 forces left 73
+   set zero, 2 forces left 43
+   set zero, 1 forces left 33
+   set and more zero, 2 forces left 19
+   set zero, 4 forces left 10
+   set zero, 5 forces left 9
+   set and more zero, 3 forces left 4
+   set zero, 6 forces left 2
+   set zero, 3 forces left 1
+   set and more only our forces and SU(3); without mass: X3 Q1 d3 1
+   set only our forces and SU(3); without mass: X2 1
+   set zero, 8 forces left 1
+   set and more only our forces and SU(3); without mass: X2 Q1 d2 1
+   set and more only our forces and SU(3); without mass: X2 Q1 d1 1
+   set and more only our forces and SU(3); without mass: X2 Q1 d2 L1 1
+## signs, everything
+neutral fields 86 | pairs of hidden matter without our charges 7 | {'e': 5, '1': 128, 'Q': 4, 'H': 6, 'T0,0,2,0': 1, 'u': 3, 'eb': 2, 'd': 11, 'db': 8, 'L': 9, 'T1,1,0,0': 1, 'Qb': 1, 'X': 7, 'Y': 7}
+   round 1 22 on, contradictions 5 first: ['20.0', '79.0'] with ['16.0', '60.0', '63.0', '86.0', '90.0', '93.0'] 3 s
+   round 2 24 on, contradictions 8 first: ['20.0', '79.0'] with ['16.0', '60.0', '63.0', '64.0', '86.0', '89.0', '90.0', '93.0'] 5 s
+   round 3 24 on, contradictions 6 first: ['63.0', '89.0'] with ['16.0', '20.0', '64.0', '79.0', '86.0', '90.0'] 8 s
+   round 4 24 on, contradictions 6 first: ['20.0', '79.0'] with ['16.0', '60.0', '61.0', '63.0', '86.0', '87.1', '90.0', '93.0'] 11 s
+   round 5 26 on, contradictions 7 first: ['20.0', '79.0'] with ['16.0', '60.0', '61.1', '63.0', '64.0', '86.0', '87.0', '89.0', '90.0', '93.0'] 15 s
+   round 6 26 on, contradictions 9 first: ['20.0', '79.0'] with ['16.0', '60.0', '61.0', '63.0', '64.0', '86.0', '87.1', '89.0', '90.0', '93.0'] 18 s
+   round 7 27 on, contradictions 9 first: ['20.0', '79.0'] with ['16.0', '60.0', '61.0', '61.1', '63.0', '86.0', '87.0', '87.1', '90.0', '93.0'] 20 s
+   round 8 28 on, contradictions 9 first: ['20.0', '79.0'] with ['16.0', '60.0', '61.0', '61.1', '63.0', '64.0', '86.0', '87.0', '87.1', '89.0', '90.0', '93.0'] 22 s
+parity 76 XLdeQ86Wbh | rounds 9 rules 59 | The problem is infeasible. 24 s
+## signs, parts
+parity 76 b | rounds 1 rules 0 | found 4 s
+parity 76 Qb | rounds 2 rules 2 | set without contradiction: 16 17.0 20.0 24.0 25.0 32.0 60.0 63.0 64.0 67.0 70.0 87.1 88.0 90.0 93.0 118.0 122.0 7 s
+parity 76 6b | rounds 9 rules 16 | The problem is infeasible. 5 s
+parity 76 XLdeQ86Wh | rounds 12 rules 62 | The problem is infeasible. 44 s
+parity 76 XLdeQ6bh | rounds 9 rules 59 | The problem is infeasible. 22 s
+parity 76 XLde86Wbh | rounds 9 rules 59 | The problem is infeasible. 25 s
+parity 76 XLdeQ86Wb | rounds 9 rules 59 | The problem is infeasible. 28 s
+parity 76 LdeQ86Wbh | rounds 9 rules 52 | The problem is infeasible. 18 s
+parity 76 XdeQ86Wbh | rounds 9 rules 53 | The problem is infeasible. 19 s
+parity 76 XLeQ86Wbh | rounds 9 rules 59 | The problem is infeasible. 14 s
+parity 76 XLdQ86Wbh | rounds 9 rules 58 | Time limit reached. 63 s
+parity 76 Q6b | rounds 9 rules 37 | The problem is infeasible. 27 s
+## control
+points with a contradiction: 0 of 12 | zeros of parity 76: 0 of 10 | programme's first sets: 20 of 20

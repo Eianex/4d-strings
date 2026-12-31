@@ -2,6 +2,8 @@
 
 # core-review4: ¿es sólida la segunda ruta al 4?
 
+> **Nota del 31 de diciembre de 2026, integración 92.** R13549 lleva la misma precisión que [core-lowmass](core-lowmass.md): el «9 %» son los términos de masa (R14928), y el camino es una estimación (R14986).
+
 > **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13540 a R13549. Los dos programas repetidos, misma salida. Es una revisión del mismo modelo que las cuentas; falta una de fuera.
 
 ## Una página para el propietario

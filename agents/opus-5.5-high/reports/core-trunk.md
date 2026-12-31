@@ -1,5 +1,7 @@
 # LA LEY (texto para el propietario)
 
+> **Nota del 31 de diciembre de 2026, integración 92.** **CORRECCIÓN:** «con un número impar no existe la mano» vale para un quark rápido (R14963).
+
 > **Nota del 30 de diciembre de 2026, integración 84.** La página para el propietario sigue diciendo «cuatro frases a mano». Hoy lo puesto a mano en la frase son dos palabras (R13140). Y 8 − 6 = 2 es una cuenta, no una causa (R13642).
 
 > **Nota del 30 de diciembre de 2026, integración 80.** **CORRECCIÓN** (R13140, `core-hyp`): de las cuatro frases impuestas queda una, la (a). «Un interior continuo es otra dirección sin fin» no es siempre cierto (R13142). Sección 5: una escalera vista solo por la gravedad tumbaría «cerrada y poco» juntas (R13181, R13223). Con el nivel libre, la cuerda mide entre 5 · 10⁻³⁵ y 3 · 10⁻³⁴ m (R13182).

@@ -4,7 +4,102 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (tercera entrada) · La ley, tercera edición: la mano que cuenta es la de un quark rápido. Y el camino corto al 4 se queda en estimación
+
+**1. La ley, tercera edición (R14792, R14793, R14960 a R14970).** Un segundo lector ha repasado las partes exactas. No cae nada del todo, pero una frase nuestra era falsa como estaba escrita.
+
+*Decíamos: «en dimensiones impares no hay zurdos ni diestros».* Es verdad para un quark rápido. Para uno quieto y con masa propia, no.
+
+La mano es un giro que ningún cambio de postura puede convertir en el contrario. Existe si el número de direcciones donde se gira es par: 2, 4, 6… Y ese número no es el mismo en vuelo que en reposo:
+
+- *En vuelo* se quitan el tiempo y la dirección del vuelo: D − 2.
+- *En reposo* se quita solo el tiempo: D − 1.
+
+| dimensiones | quark casi a la velocidad de la luz | quark quieto, con masa propia |
+|---:|---|---|
+| 3 | sin mano | el antiquark, la misma |
+| **4** | **el antiquark, la contraria** | sin mano |
+| 5 | sin mano | *el antiquark, la contraria* |
+| 6 | el antiquark, la misma | sin mano |
+
+*Sigue tú:* se repite de cuatro en cuatro. El 7 es como el 3, y el 8 como el 4.
+
+Mira la fila del 5. Quieto, un quark de 5 dimensiones puede parecer uno de los nuestros. Basta dar masa +m a los quarks que sienten la fuerza débil y −m a los que no. Sale entera la tabla que vemos aquí, y hay una cuerda cerrada que lo hace. *Con la frase antigua, nuestra ley dejaba pasar el 5.*
+
+El arreglo es decir cómo miramos la mano: **en vuelo, casi a la velocidad de la luz**, que es como se mide. A esa velocidad los dos quarks giran igual, y el 5 y el 9 caen. El 10, el 8, el 6 y el 2 siguen fuera por lo mismo que antes.
+
+*Cuatro cosas que usábamos sin decirlas* ya están escritas:
+
+1. La cuerda distingue sus dos lados.
+2. Hay un solo tiempo. Con 4 direcciones de espacio y 2 de tiempo, la mano funcionaría como aquí.
+3. El espacio no tiene paredes. En una pared puede nacer una mano.
+4. Las energías son positivas. De ahí, y de que todo ocurra en puntos, sale que cada partícula tiene antipartícula.
+
+*Y dos que sobran:*
+
+- **«Linealmente».** Era el desajuste que dejamos a la vista en la entrada anterior. Resuelto: las reglas de la superficie se cierran así porque no cabe otra cosa. El producto de reglas más ligero pesa 7/2, y solo hay sitio hasta 3.
+- **Que el giro aguante los descartes.** Se deduce, si lo que se descarta respeta cada lado y los movimientos y giros del mundo. *Que el giro exista repartido trozo a trozo sigue puesto a mano. Es lo más débil de la lista.*
+
+> **La ley, en una frase.** Si la gravedad, las fuerzas y los quarks son vibraciones de una cuerda cerrada así, un mundo donde la fuerza débil siente a los quarks rápidos zurdos y a ningún antiquark rápido zurdo, con tantos quarks como antiquarks zurdos y sin otra materia de color de una sola mano, solo puede tener 4 dimensiones.
+
+Lo demás no cambia: el 26 y el 10 son topes, el 1/6 se elige, y la ley *une nuestros quarks con el 4 sin explicar el 4*.
+
+**Confianza.** *Demostrado a mano, con hipótesis.* El segundo lector es de nuestra misma línea. Astra, que es otro modelo, ha leído partes de las ediciones anteriores; esta, entera, no la ha leído nadie más. La cuerda de 5 dimensiones usa una tabla conocida, citada de memoria.
+
+**2. «Mano + protón → 4»: la historia del día (R14920 a R14929, R14980 a R14986).** En la entrada anterior había un segundo camino, más corto, y decíamos que se estaba intentando romper. Ha pasado esto:
+
+1. **Parecía más corto y mejor.** La mano deja 4, 8, 12… Y un protón como el nuestro no podría existir por encima de 4, porque allí el color se gasta al alejarse. Queda el 4, sin tantas premisas.
+2. **Durante un rato lo llamamos demostración en un modelo.** La cuenta dice: si la fuerza es débil y se apaga lejos, un cuerpo pesa casi lo mismo que sus piezas sueltas. El protón pesa unas cien veces más que las masas de sus tres quarks. Luego no puede ser un cuerpo así.
+3. **Astra vio el hueco, y es suyo.** «Se apaga lejos» ya quiere decir «los quarks se pueden separar». *Eso era lo que había que demostrar.* Su ejemplo: añade un tirón diminuto que no se apague nunca. En la cuerda ni se nota, cumple la condición escrita, y lejos gana. Ata a los quarks en 5 dimensiones, en 8 o en las que quieras.
+4. **Un segundo lector lo ha rehecho y le da la razón.** Las cuentas están bien. La conclusión estaba metida a mano.
+
+> **Se queda en estimación.** *La mano del quark pide 4, 8, 12… dimensiones. Por encima de 4, un color débil en la cuerda no retiene a los quarks (lo indican simulaciones; no está demostrado). El protón sí los retiene. Queda el 4.*
+
+Qué apoya la frase que falta:
+
+| dimensiones | el color, cada vez que me alejo diez veces | qué dicen las simulaciones con color débil |
+|---:|---|---|
+| **4** | **crece un poquito** | **retiene a los quarks** |
+| 5 | se divide por 10 | no los retiene, con nuestro color |
+| 6 | se divide por 100 | cambio brusco a otra fase, con dos colores |
+| 7 | se divide por 1000 | lo mismo |
+| 8 | se divide por 10 000 | lo mismo |
+
+Son simulaciones pequeñas y sin quarks ligeros. Que nadie tenga un contraejemplo no es una prueba.
+
+*Es una segunda manera de contarlo, detrás de la ley.* Casi no usa la cuerda, y no da el 26 ni el 10. Este camino se cierra; solo se reabre si alguien demuestra la frase que falta.
+
+**3. Mirado aparte: ¿se puede aflojar la premisa más débil? (R14880 a R14888, R14940 a R14949).** *Conjetura, y la ley no la usa.* La premisa 3 pide que la superficie de la cuerda sea igual para todos los observadores. ¿Bastaría con pedir relatividad a los *choques*, que es donde se ha medido?
+
+- Con las partículas sueltas no basta. Hay un ejemplo con 8 de sitio y coste 1/3 que cumple todo lo que se pide al espectro.
+- Con la gravedad sola tampoco, si los dos lados son pequeños. Astra encontró que el coste 1/4 pasa. Tenía razón.
+- Añadiendo la *luz*, el 1/4 cae. En el choque aparece la longitud elevada a 2 × coste × giro, que tiene que ser entero:
+
+| coste | gravedad, giro 2 | luz, giro 1 |
+|---:|---|---|
+| **1/2** | 2 | **1, vale** |
+| 1/3 | 4/3, no | 2/3, no |
+| 1/4 | 1 | **1/2, no** |
+
+Pide hipótesis nuevas, como que la luz y la gravedad lleven el giro en la misma pieza. Queda una alternativa sin cerrar, y para quitar el 8 sigue haciendo falta la premisa antigua. *Astra pide no darle más peso, y no se lo damos.*
+
+**4. Lo que corregimos.**
+
+| decíamos | es |
+|---|---|
+| en dimensiones impares no hay mano | un quark *rápido* no la tiene; quieto y con masa propia, sí (R14961, R14963) |
+| la luz tiene dos ondas, luego hay 4 dimensiones o más | hay que pedir que una se convierta en la otra al girar alrededor del rayo (R14964) |
+| los quarks aportan un 9 % del peso del protón | eso son los términos de masa; su movimiento pone otro 33 %, y las tres masas suman cerca del 1 % (R14928) |
+| «linealmente» sigue en la lista (R14784) | sobra (R14968) |
+| la lista en vigor es la de la segunda edición (R14780) | la de la tercera (R14792) |
+
+**Decisión, provisional: ninguna cuerda cambia de puesto. M1, M56, M62 y M61.** Ninguna medida nueva se reproduce ni se predice.
+
+**Qué viene.** En marcha, sin conclusiones: `core-loop12`, si las cuentas a un lazo y lo que se observa dan juntos el 24 y el 12; `core-lightspin`, si la luz y la gravedad llevan el giro en la misma pieza; y `core-lighthiggs`, si la masa del Higgs de M1 puede salir pequeña por necesitar muchos valores.
+
 ## 31 de diciembre de 2026 (segunda entrada) · La ley 26 → 10 → 4 en un solo texto: cuatro premisas y cuatro líneas. El 1/6 es una elección
+
+> **Correcciones, 31 de diciembre, tercera entrada.** *Punto 1.* La lista en vigor es la de la tercera edición. «Zurdo» es el giro visto en vuelo, casi a la velocidad de la luz: un quark quieto con masa propia sí tiene mano en 5 y 9 dimensiones. «Linealmente» sobra en todos sus usos. *Punto 5.* El segundo camino se cierra como estimación: falta demostrar que un color débil no retiene a los quarks por encima de 4.
 
 **1. La ley entera (R14780 a R14791, R14820 a R14826).** Hasta hoy estaba repartida en varios informes, con listas de premisas distintas. Ahora hay un texto, `core-law.md`, y una lista.
 
@@ -99,6 +194,8 @@ Si lo de la izquierda está permitido, lo de la derecha también. Vale para regl
 **Qué viene.** En marcha, sin conclusiones: `core-nobind`, que intenta demostrar o romper el camino corto; `core-lighthiggs`, si la masa del Higgs de M1 puede salir pequeña por necesitar muchos valores; y `core-observer`.
 
 ## 31 de diciembre de 2026 (primera entrada) · El paso 1, forzado con cuatro premisas, y la cadena hasta el 4 en un solo texto
+
+> **Corrección, 31 de diciembre, tercera entrada.** «En 9, 7 y 5 no hay zurdos ni diestros» vale para un quark rápido, no para uno quieto con masa propia (R14961, R14963).
 
 > **Correcciones, 31 de diciembre, segunda entrada.** *Punto 1.* El giro sí se pone a mano: está en la premisa 3, y en cuatro dimensiones el gravitón solo la apoya. La premisa 1 pide 4 dimensiones o más y la misma fuerza en todo lugar y momento. En la 4, que las reglas no se cierren con productos no hace falta para el paso 1. Ya lo ha leído un segundo lector, de nuestra misma línea. *Punto 4.* La carga común entera basta, demostrado con hipótesis (R14741), y la cuerda B está comprobada. *Punto 5.* La cuarta premisa se deduce en una clase de cuerdas (R14782). La lista en vigor es la de la entrada de arriba.
 
@@ -806,6 +903,8 @@ Una sola pareja d, de unos 10¹² GeV, estropea las fuerzas y el protón. Haría
 **Qué viene.** `core-onehiggs`, en marcha: releer las trece cuerdas guardadas en las que una simetría deja un solo Higgs ligero por una razón. En marcha también `core-small60`. Sin conclusiones todavía.
 
 ## 30 de diciembre de 2026 (decimoctava entrada) · Corrección: los átomos ligeros no eligen el 4; lo elige el protón, que es ligero sin que sus quarks lo sean. Y el equilibrio de M62 cae: M1 vuelve a ir delante
+
+> **Precisión, 31 de diciembre, tercera entrada.** El 9 % son los términos de masa de los quarks; su energía de movimiento es otro 33 % (R14928). Que con más de cuatro dimensiones un color débil no los retenga se supone, no está demostrado (R14986).
 
 > **Precisión, 30 de diciembre, decimonovena entrada.** El mínimo que pide el protón en P1 y P2 de M1, con los puntos resueltos a ocho campos, es de 8,3 · 10⁹ a 1,6 · 10¹⁰ GeV (R13665). Y apagar uno de los diez campos no lo arregla todo (R13620 a R13627).
 

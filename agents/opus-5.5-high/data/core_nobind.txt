@@ -1,0 +1,89 @@
+1. Few quarks. |p| >= c/r, and the critical strength by computer (two massless pieces)
+   D   c_d    2 c_d  theorem kappa<1   computed critical kappa
+   5  1.094  2.188      1             3.93
+  [ok] D=5: critical 3.93 > 2 c_d > 1
+   6  1.571  3.142      1             5.58
+  [ok] D=6: critical 5.58 > 2 c_d > 1
+   7  2.056  4.113      1             7.05
+  [ok] D=7: critical 7.05 > 2 c_d > 1
+   8  2.546  5.093      1             8.43
+  [ok] D=8: critical 8.43 > 2 c_d > 1
+  10  3.534  7.069      1             11.04
+  [ok] D=10: critical 11.04 > 2 c_d > 1
+  [ok] c_3 = 2/pi
+  [ok] c_d >= (d-2)/2 for d = 3..12
+2. Massive: binding needs kappa^2 (1 + (2m/(D-3))^2) > 1
+  [ok] D=5 m=   1: theorem 0.7071 < computed 1.3504
+  [ok] D=5 m=   5: theorem 0.1961 < computed 0.2908
+  [ok] D=5 m=  20: theorem 0.0499 < computed 0.0729
+  [ok] D=6 m=   1: theorem 0.8321 < computed 3.3446
+  [ok] D=6 m=   5: theorem 0.2873 < computed 0.9731
+  [ok] D=6 m=  20: theorem 0.0748 < computed 0.2499
+  [ok] D=8 m=   1: theorem 0.9285 < computed 6.3505
+  [ok] D=8 m=   5: theorem 0.4472 < computed 2.5973
+  [ok] D=8 m=  20: theorem 0.1240 < computed 0.7117
+3. Any number of fermions, q states each: kappa_any (sufficient, far from sharp)
+   D    q=1       q=72      q=288     needed if neighbours are 10^18 apart (q=72)
+   4  3.1e-03  4.9e-05  1.2e-05   5e-05
+  [ok] D=4: ball form gives |p| (found 1.0000)
+   5  1.7e-03  2.8e-05  7.0e-06   3e+13
+  [ok] D=5: ball form gives |p| (found 1.0000)
+   6  8.5e-04  1.5e-05  3.8e-06   2e+31
+  [ok] D=6: ball form gives |p| (found 1.0000)
+   7  4.3e-04  7.9e-06  2.0e-06   8e+48
+  [ok] D=7: ball form gives |p| (found 1.0000)
+   8  2.1e-04  4.1e-06  1.0e-06   4e+66
+  [ok] D=8: ball form gives |p| (found 1.0000)
+   9  1.1e-04  2.1e-06  5.2e-07   2e+84
+  [ok] D=9: ball form gives |p| (found 1.0000)
+  10  5.2e-05  1.1e-06  2.7e-07   1e+102
+  [ok] D=10: ball form gives |p| (found 1.0000)
+4. Colour: sum T_i.T_j w >= -(C/2) w(0) sum max(1, delta)^(2-d), 5 quarks
+  [ok] D=4: bound/(largest attraction) >= 1.302, 150 positions
+  [ok] D=5: bound/(largest attraction) >= 1.383, 150 positions
+  [ok] D=8: bound/(largest attraction) >= 1.457, 150 positions
+   Weight of a bound pair against sqrt(1 - eps^2) times its pieces
+  [ok] D=5 m=5 kappa=0.5: 0.9736 < 0.9972 < 1
+  [ok] D=5 m=20 kappa=0.2: 0.9958 < 0.9991 < 1
+  [ok] D=6 m=20 kappa=0.5: 0.9873 < 0.9968 < 1
+  [ok] D=8 m=20 kappa=1.5: 0.9556 < 0.9854 < 1
+5. Halo of two slow clusters tuned to zero energy (square well, radius 1)
+   D   x = 0.1, 0.01, 0.001: rms            P(r>3) at 0.001   bound 3^-(D-5)
+   4       7.436     71.065    707.460        0.9950          1.0000
+  [ok] D=4: P(r>3) below bound
+   5       5.234     37.577    308.086        0.7724          1.0000
+  [ok] D=5: P(r>3) below bound
+   6       2.949      9.149     28.874        0.2214          0.3333
+  [ok] D=6: P(r>3) below bound
+   7       1.688      2.260      2.722        0.0556          0.1111
+  [ok] D=7: P(r>3) below bound
+   8       1.211      1.250      1.254        0.0148          0.0370
+  [ok] D=8: P(r>3) below bound
+  [ok] D=8: rms < sqrt(3.000), outer part tends to it
+   9       1.041      1.044      1.045        0.0041          0.0123
+  [ok] D=9: P(r>3) below bound
+  [ok] D=9: rms < sqrt(2.000), outer part tends to it
+  10       0.969      0.970      0.970        0.0012          0.0041
+  [ok] D=10: P(r>3) below bound
+  [ok] D=10: rms < sqrt(1.667), outer part tends to it
+6. Three quarks: eps = (4/3) g^2 G_d / (2 c_d), G_d = Gamma(d/2-1)/(4 pi^(d/2))
+   4  eps = 8.33e-02 g^2; massless quarks need g^2 > 12
+   5  eps = 1.54e-02 g^2; massless quarks need g^2 > 65
+      with g^2 = 4 pi: eps = 0.194; any number is covered once neighbours are 15177 (q=72) or 60569 (q=288) strings apart
+  [ok] D=5: that distance is far below 10^18 strings
+   6  eps = 5.38e-03 g^2; massless quarks need g^2 > 186
+      with g^2 = 4 pi: eps = 0.068; any number is covered once neighbours are 119 (q=72) or 237 (q=288) strings apart
+  [ok] D=6: that distance is far below 10^18 strings
+   7  eps = 2.61e-03 g^2; massless quarks need g^2 > 383
+      with g^2 = 4 pi: eps = 0.033; any number is covered once neighbours are 26 (q=72) or 41 (q=288) strings apart
+  [ok] D=7: that distance is far below 10^18 strings
+   8  eps = 1.58e-03 g^2; massless quarks need g^2 > 632
+      with g^2 = 4 pi: eps = 0.020; any number is covered once neighbours are 13 (q=72) or 18 (q=288) strings apart
+  [ok] D=8: that distance is far below 10^18 strings
+   9  eps = 1.13e-03 g^2; massless quarks need g^2 > 888
+      with g^2 = 4 pi: eps = 0.014; any number is covered once neighbours are 8 (q=72) or 11 (q=288) strings apart
+  [ok] D=9: that distance is far below 10^18 strings
+  10  eps = 9.08e-04 g^2; massless quarks need g^2 > 1102
+      with g^2 = 4 pi: eps = 0.011; any number is covered once neighbours are 7 (q=72) or 8 (q=288) strings apart
+  [ok] D=10: that distance is far below 10^18 strings
+46 of 46 checks

@@ -10823,3 +10823,73 @@ def test_r14620_r14869_integration_91():
     assert [round(50 ** (1 / n), 1) for n in (1, 2, 3, 4, 6)] == [50, 7.1, 3.7, 2.7, 1.9]
     assert [round(math.log10(1 / 50) - 18 * (d - 4)) for d in (5, 8)] == [-20, -74]
     assert abs(0.84 * 938 / 197.3 - 4) < 0.02 and "Checks: 10 of 10" in text("core_lightroad")
+
+
+def test_r14792_r14986_integration_92():
+    """Integration 92: the counts of its reports by hand."""
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-review14: spinors of SO(n) are their own conjugates for n = 0, 4, 8, ...
+    def fast(d):  # turn along the flight, SO(d - 2)
+        return None if d % 2 else ("same" if (d - 2) % 4 == 0 else "opposite")
+
+    def rest(d):  # own mass, at rest, SO(d - 1): the other sign of energy flips once more
+        return None if d % 2 == 0 else ("opposite" if (d - 1) % 4 == 0 else "same")
+
+    dims = range(2, 13)
+    assert [d for d in dims if fast(d) == "opposite"] == [4, 8, 12]
+    assert [d for d in dims if rest(d) == "opposite"] == [5, 9]
+    review = text("core_review14")
+    for d in dims:
+        assert not fast(d) or f"D={d:2d}  " in review
+    assert "D=5: doublet quark +1, antiquark -1; singlet quark -1, antiquark +1" in review
+    assert "hands of weak doublets: {'3': {-1}, '3bar': {1}}" in review
+    assert 3 * 4 + 3 * 2 == 18 and 3 * 6 + 3 + 3 * 2 * 4 == 45  # coloured halves of 56 and 133
+    assert Fr(2) + Fr(3, 2) == Fr(7, 2) > 3 and 4**4 * 3 == 768
+
+    # core-law, third edition: what comes back without each word
+    law = text("core_law")
+    assert "all premises and facts: D = [4]" in law
+    assert "without 'hand seen along the flight of a fast quark': D = 4, 5, 9" in law
+    assert "without 'antiparticle: local, positive energy': D = 2, 4, 6, 8, 10" in law
+
+    # core-nobind and core-weight: missing weight of three quarks, g^2 = 4 pi
+    def eps(big_d, g2):
+        d = big_d - 1
+        c = 2 * (math.gamma((d + 1) / 4) / math.gamma((d - 1) / 4)) ** 2
+        return Fr(4, 3) * g2 * math.gamma(d / 2 - 1) / (4 * math.pi ** (d / 2)) / (2 * c)
+
+    assert [round(eps(d, 4 * math.pi), 3) for d in (5, 6, 8)] == [0.194, 0.068, 0.020]
+    assert [round(1 / eps(d, 1)) for d in (5, 6, 7, 8)] == [65, 186, 383, 632]
+    assert 0.018 < eps(5, 4 * math.pi) ** 2 / 2 < 0.02  # the 2 per cent
+    assert [round(math.sqrt((d - 5) / (d - 7)) ** 2, 3) for d in (8, 9, 10)] == [3, 2, 1.667]
+    # a force that never fades: x -> x / sqrt(sigma) gives weight 2 sqrt(d sigma), any D
+    assert [round(2 * math.sqrt((d - 1) * 1e-6), 4) for d in (5, 8)] == [0.004, 0.0053]
+    assert round(6 / 4.5, 2) == 1.33 and round(6 / 4.2, 2) == 1.43  # beta = 4.35(15)
+    assert 6 / 4.2 < 4 * math.pi < 1 / eps(5, 1)  # weak for eps, confining on the lattice
+    up, down, proton = 2.16, 4.70, 938.27
+    assert round(2 * up + down, 2) == 9.02 and round(proton / (2 * up + down)) == 104
+    assert "46 of 46 checks" in text("core_nobind") and "21 of 21 checks" in text("core_weight")
+
+    # core-observer and core-joining: weight of the joining, relatives, light against graviton
+    def joining(left, right):
+        return 6 - 3 * (left + right)
+
+    assert [joining(*x) for x in ((1, 1), (1, Fr(1, 2)), (Fr(1, 2),) * 2)] == [0, Fr(3, 2), 3]
+    cost = {k: Fr(2, k + 2) for k in range(2, 9)}
+    assert [k for k, a in cost.items() if 3 - 3 * a == 1 + a] == [2]
+    assert [k for k, a in cost.items() if (2 - 4 * a).denominator == 1] == [2, 6]
+    assert [k for k, a in cost.items() if 24 * a - 3 - Fr(3 * k, k + 2) >= 0] == [2, 3, 4, 5, 6, 7]
+    assert 24 * cost[6] - 3 - Fr(18, 8) == Fr(3, 4) < 1
+    whole = [a for a in (Fr(1, 2), Fr(1, 3), Fr(1, 4)) if (4 * a).denominator == 1]
+    assert whole == [Fr(1, 2), Fr(1, 4)]  # the graviton, own spin 2
+    assert [a for a in whole if (2 * a).denominator == 1] == [Fr(1, 2)]  # light, own spin 1
+    # first massive level (d - 16 a) u^2 + 8 a (1 - 2 a) u + 8 a^2 is round only for a = 1/2, d = 8
+    a = Fr(1, 2)
+    assert 8 - 16 * a == 0 == 8 * a * (1 - 2 * a) and "{a: 1/2, d: 8}" in text("core_joining")

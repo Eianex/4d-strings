@@ -1,0 +1,38 @@
+1. WEIGHT OF THE JOINING
+   only the total is fixed: h_L + h_R = -3*a_L - 3*a_R + 6
+   bosonic: h_L + h_R = 0
+   24 + 12: h_L + h_R = 3/2
+   12 + 12: h_L + h_R = 3
+   both sides 1 + a: a_L + a_R = 1 ; orientation (h_L-h_R)/2 + (c_L-c_R)/16 = 2(a_L - a_R)
+2. SU(2)_K RELATIVES, a = 2/(K+2): is (3 - 3a) - (1 + a) = 2 - 4a a whole number?
+   K=2: a=1/2, content=12, gap=0, whole=True, content left=15/2, positive=True
+   K=3: a=2/5, content=48/5, gap=2/5, whole=False, content left=24/5, positive=True
+   K=4: a=1/3, content=8, gap=2/3, whole=False, content left=3, positive=True
+   K=5: a=2/7, content=48/7, gap=6/7, whole=False, content left=12/7, positive=True
+   K=6: a=1/4, content=6, gap=1, whole=True, content left=3/4, positive=False
+   K=7: a=2/9, content=16/3, gap=10/9, whole=False, content left=0, positive=True
+3. EXTRA DESCENDANTS WITH ONE LEVEL (a_L = 1, a_R = 1/4)
+   dX dU pulls as -(2*x - 1)/(3*sqrt(-x*(x - 1))) ; d2X U as (2*x - 1)/(3*sqrt(-x*(x - 1)))
+4. COST 1/4, TWO LEVELS
+   Astra's identity and her two operators: exact
+   full L_-2 (c = 6) with its momenta adds to zero on shell: only the c = 4 form is an operator
+   same constant from phi alone: V = 2 J_-2/q - J_-1^2/q^2 (blind to the rest of the interior)
+   scalars + three gravitons, all operators: [{A: 5/2, B: -1/2, g: 1, k: 0, s1: -1, s2: -1}]
+   the same, with equal pull on scalars of any inner weight (g = 0): no solution
+   (A, B, g) = (5/2, -1/2, 1) passes scalars, ++- and +-+ ; a scalar of inner weight H adds (2H/c') / y
+5. PULL ON A PARTICLE OF OWN HELICITY s: extra power (length)^(-2 a s) times whole powers
+   a = 1/2: scalars 4a = 2, photon 2a = 1, whole: True
+   a = 1/3: scalars 4a = 4/3, photon 2a = 2/3, whole: False
+   a = 1/4: scalars 4a = 1, photon 2a = 1/2, whole: False
+   a = 2/9: scalars 4a = 8/9, photon 2a = 4/9, whole: False
+   a = 1/6: scalars 4a = 2/3, photon 2a = 1/3, whole: False
+6. TWO MOMENTA ON THE SAME SIDE, on strings 1 and 2 with one alpha_-1 each
+   (turn by 2) / (pull on a scalar) = P**(-2) with length 3 = 1: the pull is (P/l3)^2,
+   the turn by 2 is 1, and it stays when string 3 gets short
+   all level-two operators with both momenta on one side, blind to the inner weight (one number k in d3X dX):
+   soft pull = -k - 1 ; soft turn by 2 = -4*k/3 - 1
+   k = -2 (same strength for emission and pair): turn = 5/3, not zero
+   k = 0 (same strength for emission and pair): turn = -1, not zero
+7. CONTROL: two ground strings make the first massive level; the sum over its states must be round
+   u^2: -16*a + d | u: -8*a*(2*a - 1) | 1: 8*a**2
+   flat only for [{a: 0, d: 0}, {a: 1/2, d: 8}] (d = directions carrying the partner)

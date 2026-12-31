@@ -1,0 +1,43 @@
+1. MASSLESS, EVEN D: hand of particle, antiparticle
+   D= 2  -1 -1  same
+   D= 4  -1 +1  opposite
+   D= 6  +1 +1  same
+   D= 8  +1 -1  opposite
+   D=10  -1 -1  same
+   D=12  -1 +1  opposite
+   ODD D, REAL MASS, AT REST
+   D= 3  mass +: +1 +1   mass -: -1 -1  same
+   D= 5  mass +: +1 -1   mass -: -1 +1  opposite
+   D= 7  mass +: +1 +1   mass -: -1 -1  same
+   D= 9  mass +: +1 -1   mass -: -1 +1  opposite
+   D=11  mass +: +1 +1   mass -: -1 -1  same
+   D=5: doublet quark +1, antiquark -1; singlet quark -1, antiquark +1
+2. WEYL AND ITS CONJUGATE WITH t TIMES (omega^2 = +1 same, -1 opposite)
+   space 3, time 1: opposite
+   space 5, time 1: same
+   space 7, time 1: opposite
+   space 9, time 1: same
+   space 2, time 2: same
+   space 4, time 2: opposite
+   space 6, time 2: same
+   space 10, time 2: same
+3. E7 UNDER SU(3) x SU(2) x U(1), charges c
+   roots commuting with SU(3) x SU(2): 12 (SU(4) has 12)
+   56, matter: (3,1) charge -1  copies 4  hand +1
+   56, matter: (3,2) charge +2  copies 1  hand -1
+   56, matter: (3bar,1) charge +1  copies 4  hand -1
+   56, matter: (3bar,2) charge -2  copies 1  hand +1
+   133, partners of forces: (3,1) charge +2  copies 6  hand +1
+   133, partners of forces: (3,1) charge -4  copies 1  hand -1
+   133, partners of forces: (3,2) charge -1  copies 4  hand -1
+   133, partners of forces: (3bar,1) charge +4  copies 1  hand +1
+   133, partners of forces: (3bar,1) charge -2  copies 6  hand -1
+   133, partners of forces: (3bar,2) charge +1  copies 4  hand +1
+   hands of weak doublets: {'3': {-1}, '3bar': {1}}
+4. PROJECTOR
+   W = (psi0 + psi3) psi2: norm -0.0  charge matrix is zero: False
+   currents W with W0 = 0 on S: free parameters 0
+   lightest product of rules, TG: 7/2. Poles reach GG 2, TG 5/2, TT 3
+5. SIGNS OF SHIFTED PRODUCTS
+   fusion and exchange right in 768 cases, all parities
+ALL CHECKS PASSED

@@ -1,13 +1,15 @@
-"""Bookkeeping for reports/core-law4.md: the law without premise 3 (conditional draft).
+"""Bookkeeping for reports/core-law.md, fourth edition: the law without imposing premise 3.
 
 1. Which dimensions survive when one condition or fact is removed. The table of who uses what is
    written by hand from the reports; the program follows it, it does NOT prove the lemmas.
-2. What becomes of each condition of the third edition (reports/core-law.md), and both counts under
+2. What becomes of each condition of the third edition (reports/core-law3.md), and both counts under
    the same marks and the same splitting.
 3. Exact numbers of the four lines: sides, ceilings, room of colour in even D, the 12 + 12 corner.
 
 31 Dec 2026, integration 95: rows 2, 3, 4, 7, 9, 12, 13 and F3, F4 follow core-review19,
 core-review20, core-balance and core-measured; the hand now also uses row 9.
+31 Dec 2026, integration 96: rows 2 and 4 have one more piece each (core-repair1) and row 13 is the
+sentence of core-review22; the draft is now the fourth edition.
 
 Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 """
@@ -20,9 +22,12 @@ DEDUCED = "deduced (R15241), not a condition"  # core-lasttwo, 31 Dec 2026
 # name -> (mark, number of separate pieces the row holds)
 NEW = {
     "1 closed and oriented": (IMPOSED, 2),
-    "2 weak; collisions with poles only": (IMPOSED, 2),
+    "2 weak; collisions with poles only, soft pull regular": (IMPOSED, 3),
     "3 flat, constant, one time and one space at least, no walls": (EXTRA, 1),
-    "4 small part apart, finitely many states below each energy": (IMPOSED, 2),
+    "4 small part apart, also for the discards; finitely many states below each energy": (
+        IMPOSED,
+        3,
+    ),
     "5 positive probabilities": (IMPOSED, 1),
     "6 antiparticles: local, positive energy": (EXTRA, 1),
     "7 gravity is a vibration of that same string": (IMPOSED, 1),
@@ -31,7 +36,7 @@ NEW = {
     "10 gravity reads no second conserved turn": (DEDUCED, 1),
     "11 one fast observer: sum of local pieces, length = push": (IMPOSED, 4),
     "12 three strings join at a point, no mark": (IMPOSED, 2),
-    "13 charge sums close (one loop), curvature too": (IMPOSED, 1),
+    "13 the handed one-loop part obeys rows 5, 6 and 9, so charge sums close": (IMPOSED, 1),
 }
 FACTS = {
     "F1 quarks have spin 1/2": OBS,
@@ -120,7 +125,7 @@ def main():
     print("2. fate of the third edition")
     for name, (mark, _, fate) in OLD.items():
         print(f"   {name} [{mark}]: {fate}")
-    for label, rows in (("third edition", OLD), ("draft", NEW)):
+    for label, rows in (("third edition", OLD), ("fourth edition", NEW)):
         c = count({k: v for k, v in rows.items() if v[0] != DEDUCED})
         total = tuple(map(sum, zip(*c.values(), strict=True)))
         print(f"   {label}: rows {total[0]}, pieces {total[1]};",

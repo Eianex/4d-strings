@@ -1,0 +1,44 @@
+== one
+one line 26 A1+A1+A1+A1+A1+A1+A2+A2 ; left Weyl fermions 456
+line 3A = [[-1.0, -2.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0], [-1.5, -0.5, -0.5, 0.5, 0.5, 1.5, -0.5, 0.5]]
+lowest left energy of the turned sectors -0.1667 ; lightest wound scalar |P|^2 = 1.0
+no tachyon from windings for any B when L^2 > 2.0 (SU(3) point = 1)
+lowest right energy of the turned sectors, every class of weights: 0.0
+sums of three charges: not factorised 1e-12 ; paid by the two-index field 0.25 ; largest sum of one charge 36.0
+colour other than 3, 3bar: 0 ; triplets as (weak doublet, 6Y, quark?)
+  all {(0, -4, False): 3, (0, -2, True): 2, (0, 2, False): 5, (1, 1, True): 6}
+flat lines 20 ; on together [12, 15] ; coloured states massive 48 of 48 ; massless {}
+  line 12 Gram [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]] weak [1, 0, -1]
+    gives mass to {(0, -4, False): 3, (0, -2, True): 1, (0, 2, False): 1, (1, 1, True): 3}
+  line 15 Gram [[2.0, -1.0, -1.0], [-1.0, 2.0, -1.0], [-1.0, -1.0, 2.0]] weak [1, -1, 0]
+    gives mass to {(0, -2, True): 1, (0, 2, False): 4, (1, 1, True): 3}
+photon: error of the linear system 7e-15 ; e.e = 1.5556
+  charges of the coloured singlets {('antiquark', -0.6667): 4, ('antiquark', 0.3333): 4, ('quark', -0.3333): 1, ('quark', 0.6667): 1}
+  charges with more left than right states: none
+== list
+stored readings: 364 ; 3 quark doublets and no mirror doublet: 293
+readings with all of Q, u, d in sectors 0 and 3: 120
+mirror doublets | Q | b | colour not 3, 3bar | massive/coloured | massless in doublets | massless singlets | 3 k_Y | list | readings | first rows
+0 | 3 | 0 | 0 | 0/54 | 6 | 12 | 17 | one line | 10 | [89, 91, 104, 107]
+0 | 3 | 0 | 0 | 0/60 | 6 | 14 | 17 | one line | 6 | [32, 34, 78, 82]
+0 | 3 | 0 | 0 | 0/72 | 6 | 18 | 17 | one line | 4 | [38, 83, 140, 152]
+0 | 3 | 0 | 0 | 0/72 | 6 | 18 | 17 | two lines | 5 | [14, 62, 65, 77]
+0 | 3 | 0 | 0 | 0/78 | 6 | 20 | 17 | one line | 2 | [12, 21]
+0 | 3 | 0 | 0 | 0/102 | 6 | 28 | 17 | one line | 2 | [173, 174]
+0 | 3 | 0 | 0 | 24/66 | 6 | 8 | 17 | one line | 2 | [120, 123]
+0 | 3 | 0 | 0 | 48/102 | 6 | 12 | 17 | one line | 10 | [49, 64, 84, 85]
+0 | 3 | 0 | 0 | 24/48 | 3 | 5 | 17 | one line | 4 | [26, 28, 71, 73]
+0 | 3 | 0 | 0 | 48/60 | 0 | 4 | 17 | two lines | 16 | [9, 10, 12, 13]
+0 | 3 | 0 | 0 | 72/84 | 0 | 4 | 17 | one line | 4 | [92, 109, 186, 237]
+1 | 4 | 0 | 0 | 0/60 | 10 | 10 | 17 | one line | 2 | [142, 155]
+1 | 4 | 0 | 0 | 24/96 | 10 | 14 | 17 | one line | 1 | [193]
+1 | 4 | 0 | 0 | 48/108 | 0 | 20 | 17 | one line | 2 | [52, 67]
+1 | 4 | 0 | 0 | 48/48 | 0 | 0 | 17 | one line | 4 | [8, 18, 198, 221]
+1 | 4 | 0 | 0 | 48/48 | 0 | 0 | 17 | two lines | 44 | [2, 7, 8, 15]
+1 | 4 | 0 | 0 | 96/96 | 0 | 0 | 17 | one line | 2 | [199, 220]
+no mirror doublet, b = 0, only 3 and 3bar: 65
+... and every doublet quark massive on one line: 20
+... and every coloured fermion massive: 0
+== bound
+no mirror doublet, lines with any electric charge, massive/coloured:
+  [('0/102 one line', 2), ('0/54 one line', 2), ('0/60 one line', 6), ('0/72 one line', 4), ('0/72 two lines', 5), ('0/78 one line', 2), ('24/54 one line', 8), ('24/66 one line', 2), ('48/102 one line', 4), ('48/48 one line', 4), ('48/60 two lines', 16), ('72/102 one line', 6), ('72/84 one line', 4)]

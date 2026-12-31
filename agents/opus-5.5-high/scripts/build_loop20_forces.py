@@ -115,12 +115,34 @@ def every(k, num, which="0", order="3", part="0", parts="1", clock="1000"):
     print("content", k, "number", num, "place", which, "order", P0, "part", part, "of", parts, "| scalars", len(on0), "breakers", len(ch), "|", dict(n), "| sizes", C(len(a[0]) for a in out).most_common(8), "|", round(time.time() - t0), "s", flush=True)
 
 
-def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each="2", target="1.0"):
+def pairs(g, O):
+    """like Gate.masses, but the whole matrix of least orders of every kind"""
+    p, out, done = g.p, {}, set()
+    for l, A_ in g.by.items():
+        cb = (*l[:3][::-1], l[3], l[4], *l[5:][::-1])
+        if l in done:
+            continue
+        done |= {l, cb}
+        J = g.by.get(cb, [])
+        t = np.full((len(A_), len(J)), 9)
+        for i, (a, _) in enumerate(A_):
+            want = -(p.f[a] @ g.span)
+            for j, (_b, v) in enumerate(J):
+                q = v[np.abs(p.f[v] @ g.span - want).max(1) < 1e-6]
+                t[i, j] = O.least(p.f[a] + p.f[q[0]], p.fr[a] + p.fr[q[0]])
+        if l == cb and (l[3] + l[4] + l[0] + l[2]) % 2 == 1:
+            np.fill_diagonal(t, 9)
+        out[l, cb] = len(A_), len(J), t, l == cb
+    return out
+
+
+def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each="2", target="1.0", loop="1", mfile="none"):
     """points of every() with bound under TARGET: for each kind of what is left light the EACH largest sets of scalars; exact masses M x^n v^b of all pairs of our charges, top on the light families, forces"""
     import mpmath as mp
     from build_nolock_hand import MS, A, SM, above
     mp.mp.dps = 60
     PUSH = {"d": (2 / 9, 0, 1 / 3), "L": (1 / 3, 1 / 3, 0), "Q": (1 / 9, 1, 2 / 3), "u": (8 / 9, 0, 1 / 3), "e": (2 / 3, 0, 0)}
+    ELL = float(loop) and .37 / 16 / np.pi**2                                # terms that superpartners forbid at tree level come at one loop; 0 switches them off
     M = Mother(int(k))
     _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
     s = NoSusy(M, d, *e).spectrum()
@@ -140,14 +162,24 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
     uo = np.array([-1, 0, 1, 0])
     I = {"d": (at(KIND["d"]), at(-KIND["d"])), "L": (at(KIND["L"]), at(-KIND["L"])), "Q": (at(KIND["Q"]), at(-KIND["Q"])), "u": (at(uo), at(-uo)), "e": (at(KIND["e"]), at(-KIND["e"]))}
     _n, _r, terms = p.tops()
+    SC = np.zeros(3)
+    if mfile != "none":                                                     # scalars at their one-loop size instead of at the string; one Higgs and one breaker are already counted
+        for z in pickle.load(open(mfile, "rb")):
+            lab = np.round(g.all @ p.b[z["members"]].T).astype(int).T
+            for y in lab[(lab >= 0).all(1)]:
+                SC += g.slopes(tuple(y))[:3] / 2 / (2 * np.pi) * np.log(5e17 / (np.sqrt(abs(z["m2"]) * .37) * 7.4e17))
+        print("push of the scalars on 1/alpha:", SC.round(2))
     for l, on, br in todo[int(first):int(last)]:
-        O = Hol(p.b[on], p.br[on], 4)
+        O, OL = Hol(p.b[on], p.br[on], 4), Orders(p.b[on], p.br[on], 4)
+        both = {tuple(np.round(72 * sg * p.b[i]).astype(int)) + tuple(sg * p.br[i]): (sg * p.b[i], sg * p.br[i]) for i in br for sg in (1, -1)}
+        L1 = list(both.values())
+        L2 = list({tuple(np.round(72 * (a + c)).astype(int)) + tuple(b + f): (a + c, b + f) for (a, b), (c, f) in itertools.combinations_with_replacement(L1, 2)}.values())
         B1 = {tuple(np.round(72 * p.b[i]).astype(int)) + tuple(p.br[i]): (p.b[i], p.br[i]) for i in br}
         star, B1 = set(B1), [(-a, -c) for a, c in B1.values()]
         B2 = {tuple(np.round(72 * (a + c)).astype(int)) + tuple(b + f): (a + c, b + f) for (a, b), (c, f) in itertools.combinations_with_replacement(B1, 2)}
         B2 = list(B2.values())
 
-        def mass(i, j, O=O, B1=B1, B2=B2, star=star):
+        def mass(i, j, O=O, B1=B1, B2=B2, star=star, OL=OL, L1=L1, L2=L2):
             q, h = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
             out = [(O.least(q, h), 0)]
             if h[6:].sum() == -6:                                          # partner of a separated force: only the conjugate scalar, once
@@ -155,12 +187,25 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
                     out.append((0, 1))
             elif h[6:].sum() == 6 and out[0][0] == 9:
                 out += [(min((O.after(q + a, h + c, b) for a, c in L_), default=9), b) for b, L_ in ((1, B1), (2, B2))]
+            out = [(*z, 0) for z in out if z[0] < 9]
+            if ELL:
+                n = OL.least(q, h)
+                out.append((n, 0, 1))
+                if n == 9:
+                    out += [(min((OL.after(q + a, h + c, b) for a, c in L_), default=9), b, 1) for b, L_ in ((1, L1), (2, L2))]
             return [z for z in out if z[0] < 9]
         T = {nm: [[mass(i, j) for j in J] for i in I_] for nm, (I_, J) in I.items()}
-        m = g.masses(O)
-        push = [((g.slopes(a) if real else g.slopes(a) + g.slopes(b))[:3], n) for (a, b), (_x, _y, o, real) in m.items() for n in o]
+        mt, ml = pairs(g, O), pairs(g, OL)
+        m = mt
         E8 = sum(((g.slopes(a) if x_ > y_ else g.slopes(b))[:3] * abs(x_ - y_) for (a, b), (x_, y_, _o, real) in m.items() if any(a[5:]) and not real), np.zeros(3))
         for xx in map(float, x.split(",")):
+            lx, le = -np.log(xx), -np.log(ELL) if ELL else 1e6
+            push = []
+            for (a, b), (_x, _y, tt, real) in mt.items():
+                tl = ml[a, b][2]
+                cost = np.minimum(np.where(tt < 9, tt * lx, 1e3), np.where(tl < 9, tl * lx + le, 1e3))
+                if cost.size:
+                    push += [((g.slopes(a) if real else g.slopes(a) + g.slopes(b))[:3], q) for q in sizes(cost) if q > -1]
             best = (99,)
             for q in range(400, 880, 5):
                 MR = 10**(q / 50)
@@ -169,7 +214,7 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
                     if not t or not t[0]:
                         ms[nm] = []
                         continue
-                    ms[nm] = sorted(MS * np.exp(-sizes(np.array([[min((-n * np.log(xx) - b * np.log(v) for n, b in m_), default=99.) for m_ in r_] for r_ in t]))))
+                    ms[nm] = sorted(MS * np.exp(-sizes(np.array([[min((-n * np.log(xx) - b * np.log(v) + e_ * le for n, b, e_ in m_), default=99.) for m_ in r_] for r_ in t]))))
                 a = np.array([A[0] * 5 / 3, A[1], A[2]]) - np.array([SM[0] * 5 / 3, SM[1], SM[2]]) / (2 * np.pi) * np.log(MR / 91.19)
                 for nm, z in ms.items():
                     for w_ in z:
@@ -178,8 +223,8 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
                 lg = np.log(MS / MR)
                 r3 = np.array([a[2], a[1], a[0] - 2 / 3 * a[2]]) - np.array(above()) / (2 * np.pi) * lg
                 for z, n in push:
-                    r3 = r3 - z / (2 * np.pi) * (min(lg, -n * np.log(xx)) if n < 9 else lg)
-                r3 = strong(r3, E8, MR, MS)
+                    r3 = r3 - z / (2 * np.pi) * (min(lg, n))
+                r3 = strong(r3 - SC, E8, MR, MS)
                 if min(w_ for z in ms.values() for w_ in z) > 1e3:
                     best = min(best, ((r3.max() - r3.min()) / 2, MR, r3.round(1).tolist(), {nm: [f"{w_:.0e}" for w_ in z] for nm, z in ms.items()}), key=lambda z: z[0])
             if len(best) == 1:
@@ -190,7 +235,7 @@ def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each=
                 R, U = np.random.default_rng(seed), {}
                 for nm in ("Q", "u"):
                     t = T[nm]
-                    W = mp.matrix([[max((xx**n * v**b for n, b in m_), default=0.) * R.uniform(.5, 1.5) * R.choice([-1, 1]) for m_ in r_] for r_ in t])
+                    W = mp.matrix([[max((xx**n * v**b * np.exp(-e_ * le) for n, b, e_ in m_), default=0.) * R.uniform(.5, 1.5) * R.choice([-1, 1]) for m_ in r_] for r_ in t])
                     n, c = len(t), len(t[0])
                     U[nm] = np.eye(n) if c == 0 else (lambda Q_: np.array([[float(Q_[a, b]) for a in range(n)] for b in range(c, n)]))(mp.qr(W, mode="full")[0])
                 y = {}
@@ -314,7 +359,9 @@ def old(k="10", path="local/nolock/point_10_0_0_3_0_48_0.12.pkl", x="0.3,0.6"):
     on, br, l = pickle.load(open(path, "rb"))
     pickle.dump(([], [(on, br, l)]), open(f"local/loop20/every_{k}_0_0_1_0.pkl", "wb"))
     pickle.dump({l: (0, 0)}, open(f"local/loop20/bound_{k}_0_0_1_0.pkl", "wb"))
-    close(k, 0, 0, 1, 0, 1, x)
+    for lo, m in ((0, "none"), (1, "none"), (1, f"local/loop20/masses_{k}_0_8_0.pkl")):
+        print("== one-loop mass terms", bool(lo), "| scalars", m)
+        close(k, 0, 0, 1, 0, 1, x, loop=lo, mfile=m)
 
 
 if __name__ == "__main__":

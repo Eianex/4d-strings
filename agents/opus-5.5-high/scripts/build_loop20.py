@@ -512,6 +512,17 @@ def masses(k, num, part="0", parts="1", n1="8", n2="16", nx="5", ny="3", NX="8",
         pickle.dump(out, open(f"local/loop20/masses_{k}_{num}_{n1}_{part}.pkl", "wb"))
 
 
+def same(*names):
+    """Z at two points and massless content of several strings K:NUM"""
+    for nm in names:
+        S = Loop(*nm.split(":"))
+        z = Zfun(S, [.23 + 1.07j, .11 + 1.3j])
+        s = S.s.spectrum()
+        n = [len(s.out[q][0]) for q in "fsv"]
+        rank = 22
+        print(nm, "V", S.M.V, "signs", s.e, "2d", np.unique(np.round(2 * s.D, 3)).tolist()[:4], "| Z", np.round(z, 6), "| fermions, scalars, vectors", n, "bosons - fermions", n[1] + 2 * (n[2] + rank) + 4 - 2 * n[0], "| group", "+".join(sorted(f"{x}" for x, _, w in s.G)), flush=True)
+
+
 if __name__ == "__main__":
     t0 = time.time()
     globals()[sys.argv[1]](*sys.argv[2:])

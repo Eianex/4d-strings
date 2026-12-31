@@ -12,3 +12,559 @@ m 7e+05 GeV, life 0.1 s: coupling to (light quark)(Higgs) above 2e-14; or a four
 m 7e+05 GeV, life 1.0 s: coupling to (light quark)(Higgs) above 7e-15; or a four-fermion operator 1/L^2 with L below 3e+12 GeV
 m 6e+06 GeV, life 0.1 s: coupling to (light quark)(Higgs) above 7e-15; or a four-fermion operator 1/L^2 with L below 2e+13 GeV
 m 6e+06 GeV, life 1.0 s: coupling to (light quark)(Higgs) above 2e-15; or a four-fermion operator 1/L^2 with L below 4e+13 GeV
+
+######## WITH THE INHERITED RULE (sections 1 to 7)
+lists of fields (numbers of build_nolock.py)
+P42 (build-loop20) | large 42 [26, 27, 54, 55, 96, 109, 110, 459, 467, 476, 485, 492, 493, 553, 557, 558, 571, 573, 580, 584, 585, 588, 590, 591, 599, 601, 602, 620, 624, 626, 636, 637, 647, 651, 658, 662, 674, 675, 680, 681, 688, 699] | small [548, 575, 615, 653, 667]
+F20 = 10:0 point 2062 | large 43 [23, 27, 51, 55, 56, 96, 460, 467, 468, 475, 486, 491, 492, 493, 494, 553, 560, 567, 568, 570, 580, 587, 590, 591, 598, 601, 602, 609, 611, 621, 626, 634, 635, 637, 645, 646, 651, 659, 670, 675, 676, 679, 696] | small [548, 667]
+F40 = 10:0 point 4819 | large 40 [25, 27, 53, 55, 56, 96, 110, 111, 459, 466, 469, 476, 485, 554, 558, 560, 566, 570, 581, 585, 587, 588, 590, 592, 598, 599, 601, 603, 609, 620, 633, 635, 644, 646, 648, 650, 658, 671, 697, 699] | small [548, 667]
+D9 = 9:0 point 2893 | large 37 [12, 21, 22, 38, 47, 48, 52, 103, 106, 439, 460, 483, 488, 539, 551, 557, 563, 564, 568, 580, 585, 598, 610, 612, 626, 631, 637, 642, 647, 649, 656, 659, 675, 676, 680, 696, 698] | small [11, 451]
+D20 = the 48 of build-nolock | large 48 [12, 25, 26, 27, 40, 53, 54, 55, 96, 111, 112, 459, 468, 491, 494, 553, 557, 558, 559, 560, 567, 569, 571, 573, 580, 584, 585, 586, 587, 588, 598, 599, 609, 611, 625, 634, 636, 645, 647, 662, 663, 670, 678, 683, 688, 691, 697, 699] | small [548, 575, 615, 653, 667]
+
+$ build_fam20.py real P42 0.17,0.3,0.6,1.0
+push of the scalars [2.   3.63 1.89]
+P42 x 0.17: miss 0.23 MR 1.6e+13 1/alpha [29.7, 29.6, 30.0] masses {'Q': ['7e+12', '3e+13'], 'u': ['8e+16', '8e+16'], 'd': ['2e+06', '2e+06', '5e+08', '5e+08', '5e+08', '5e+08', '2e+13', '8e+16', '8e+16'], 'L': ['1e+09', '5e+11', '8e+16', '8e+16', '8e+16', '9e+16', '9e+16', '9e+16'], 'e': ['8e+16', '8e+16']}
+P42 x 0.3: miss 0.21 MR 2.5e+13 1/alpha [31.1, 30.9, 30.7] masses {'Q': ['6e+12', '1e+14'], 'u': ['2e+17', '2e+17'], 'd': ['3e+07', '3e+07', '1e+09', '1e+09', '1e+09', '1e+09', '3e+13', '2e+17', '2e+17'], 'L': ['5e+09', '2e+12', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+P42 x 0.6: miss 0.10 MR 3.2e+13 1/alpha [32.5, 32.3, 32.3] masses {'Q': ['2e+12', '4e+14'], 'u': ['3e+17', '3e+17'], 'd': ['4e+08', '4e+08', '2e+09', '2e+09', '2e+09', '2e+09', '3e+13', '3e+17', '3e+17'], 'L': ['3e+10', '1e+13', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+P42 x 1.0: miss 0.12 MR 4.0e+13 1/alpha [33.5, 33.4, 33.3] masses {'Q': ['1e+12', '1e+15'], 'u': ['5e+17', '5e+17'], 'd': ['3e+09', '3e+09', '3e+09', '3e+09', '3e+09', '3e+09', '4e+13', '5e+17', '5e+17'], 'L': ['9e+10', '4e+13', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'e': ['5e+17', '5e+17']}
+
+$ build_fam20.py charge P42
+P42 Q [[212], [289, 303, 349, 387]] | labels {212: [0, 1, 0, 1, -1], 289: [0, 1, -1, 1, 0]} | order of the differences (0: none) [[1, 0], [0, 1]]
+P42 u [[64, 403], [65], [98, 122]] | labels {64: [0, -1, 1, 0, 1], 65: [0, -1, 1, 0, 1], 98: [0, -1, 1, 0, 1]} | order of the differences (0: none) [[1, 3, 3], [3, 1, 3], [3, 3, 1]]
+P42 d [[76, 400], [77], [87, 111], [258, 267, 277, 324, 337, 360, 373]] | labels {76: [0, -1, 1, 0, -1], 77: [0, -1, 1, 0, -1], 87: [0, -1, 1, 0, -1], 258: [0, -1, 0, 0, 0]} | order of the differences (0: none) [[1, 3, 3, 0], [3, 1, 3, 0], [3, 3, 1, 0], [0, 0, 0, 1]]
+P42 L [[79, 435], [95, 119, 436], [96, 120], [291, 305, 351, 389]] | labels {79: [0, 0, 0, 1, 1], 95: [0, 0, 0, 1, 1], 96: [0, 0, 0, 1, 1], 291: [0, 0, 1, 1, 0]} | order of the differences (0: none) [[1, 3, 3, 0], [3, 1, 3, 0], [3, 3, 1, 0], [0, 0, 0, 1]]
+P42 e [[70, 398], [71], [101, 125]] | labels {70: [0, 0, -1, 0, -1], 71: [0, 0, -1, 0, -1], 101: [0, 0, -1, 0, -1]} | order of the differences (0: none) [[1, 3, 3], [3, 1, 3], [3, 3, 1]]
+P42 ~Q [[209], [245]] | labels {209: [0, -1, 0, -1, 1], 245: [0, -1, 1, -1, 0]} | order of the differences (0: none) [[1, 0], [0, 1]]
+P42 ~u [[410], [427]] | labels {410: [0, 1, -1, 0, -1], 427: [0, 1, -1, 0, -1]} | order of the differences (0: none) [[1, 3], [3, 1]]
+P42 ~d [[260, 269, 279, 326, 339, 362, 375], [404], [421]] | labels {260: [0, 1, 0, 0, 0], 404: [0, 1, -1, 0, 1], 421: [0, 1, -1, 0, 1]} | order of the differences (0: none) [[1, 0, 0], [0, 1, 3], [0, 3, 1]]
+P42 ~L [[72, 429], [89, 113, 430], [90, 114], [241]] | labels {72: [0, 0, 0, -1, -1], 89: [0, 0, 0, -1, -1], 90: [0, 0, 0, -1, -1], 241: [0, 0, -1, -1, 0]} | order of the differences (0: none) [[1, 3, 3, 0], [3, 1, 3, 0], [3, 3, 1, 0], [0, 0, 0, 1]]
+P42 ~e [[409], [426]] | labels {409: [0, 0, 1, 0, 1], 426: [0, 0, 1, 0, 1]} | order of the differences (0: none) [[1, 3], [3, 1]]
+P42 H [[18, 46], [92, 527], [93, 489, 513], [246, 254, 327, 373, 384, 408, 419], [562, 594, 605, 629, 640, 684, 692]] | labels {18: [0, 0, -1, -1, 0], 92: [0, 0, -1, -1, 0], 93: [0, 0, -1, -1, 0], 246: [0, 0, 0, -1, -1], 562: [0, 0, 0, -1, -1]} | order of the differences (0: none) [[1, 3, 3, 0, 0], [3, 1, 3, 0, 0], [3, 3, 1, 0, 0], [0, 0, 0, 1, 3], [0, 0, 0, 3, 1]]
+P42 breakers [[548, 575, 615, 653], [667]] | labels {548: [0, 0, 1, 0, -1], 667: [0, 0, -1, 0, 1]} | order of the differences (0: none) [[1, 0], [0, 1]]
+
+$ build_fam20.py truth P42 0.6 6e-5 5
+P42 x 0.6 v 6e-5 Higgs 18 (4,2,1) (conjugate): up 2e-07 6e-08 5e-17 | down 6e-10 1e-14 7e-17 | lepton 1e-05 2e-14 7e-16
+P42 x 0.6 v 6e-5 Higgs 46 (4,2,1) (conjugate): up 1e-07 7e-08 8e-17 | down 3e-10 2e-14 3e-17 | lepton 2e-05 2e-14 2e-15
+P42 x 0.6 v 6e-5 Higgs 92 (4,2,1) (conjugate): up 7e-08 2e-16 3e-17 | down 8e-08 4e-08 7e-13 | lepton 1e-04 8e-08 8e-14
+P42 x 0.6 v 6e-5 Higgs 93 (4,2,1) (conjugate): up 1e-07 6e-08 1e-08 | down 8e-01 5e-05 4e-06 | lepton 1e-04 4e-05 4e-06
+P42 x 0.6 v 6e-5 Higgs 246 (1,2,2) (field): up 7e-01 2e-09 9e-10 | down 4e-04 2e-04 5e-08 | lepton 4e-04 3e-04 2e-12
+P42 x 0.6 v 6e-5 Higgs 254 (1,2,2) (field): up 5e-01 2e-09 6e-10 | down 4e-04 2e-04 3e-08 | lepton 4e-04 2e-04 5e-12
+P42 x 0.6 v 6e-5 Higgs 327 (1,2,2) (field): up 2e-01 8e-12 5e-13 | down 2e-03 3e-04 3e-08 | lepton 2e-03 3e-04 3e-12
+P42 x 0.6 v 6e-5 Higgs 373 (1,2,2) (field): up 2e-01 2e-09 2e-13 | down 1e-03 2e-04 3e-08 | lepton 1e-03 4e-04 6e-13
+P42 x 0.6 v 6e-5 Higgs 384 (1,2,2) (field): up 4e-01 1e-09 4e-13 | down 1e-03 3e-04 3e-08 | lepton 1e-03 3e-04 1e-12
+P42 x 0.6 v 6e-5 Higgs 408 (1,2,2) (field): up 5e-01 1e-09 2e-13 | down 1e-03 2e-04 5e-08 | lepton 1e-03 3e-04 1e-12
+P42 x 0.6 v 6e-5 Higgs 419 (1,2,2) (field): up 5e-01 2e-09 5e-13 | down 1e-03 2e-04 4e-08 | lepton 1e-03 1e-04 4e-12
+P42 x 0.6 v 6e-5 Higgs 489 (4,2,1) (conjugate): up 2e-07 1e-07 2e-08 | down 4e-01 1e-05 9e-09 | lepton 6e-05 4e-06 8e-08
+P42 x 0.6 v 6e-5 Higgs 513 (4,2,1) (field): up 4e-05 1e-05 4e-08 | down 2e-03 8e-08 1e-08 | lepton 9e-08 2e-08 9e-09
+P42 x 0.6 v 6e-5 Higgs 527 (4,2,1) (field): up 8e-06 2e-14 3e-17 | down 3e-08 1e-08 7e-13 | lepton 3e-07 1e-08 8e-17
+P42 x 0.6 v 6e-5 Higgs 562 (1,2,2) (conjugate): up 1e-03 9e-04 1e-13 | down 2e-05 1e-09 5e-13 | lepton 3e-01 6e-12 2e-12
+P42 x 0.6 v 6e-5 Higgs 594 (1,2,2) (conjugate): up 1e-03 3e-04 4e-13 | down 3e-05 2e-09 9e-13 | lepton 3e-01 2e-09 6e-10
+P42 x 0.6 v 6e-5 Higgs 605 (1,2,2) (conjugate): up 1e-03 2e-04 3e-13 | down 3e-05 2e-09 1e-12 | lepton 5e-01 2e-09 5e-10
+P42 x 0.6 v 6e-5 Higgs 629 (1,2,2) (conjugate): up 8e-04 4e-04 3e-13 | down 2e-05 2e-09 6e-13 | lepton 3e-01 2e-09 7e-10
+P42 x 0.6 v 6e-5 Higgs 640 (1,2,2) (conjugate): up 1e-03 1e-04 2e-13 | down 2e-05 2e-09 1e-12 | lepton 4e-01 2e-09 4e-10
+P42 x 0.6 v 6e-5 Higgs 684 (1,2,2) (conjugate): up 4e-04 2e-04 4e-13 | down 6e-05 3e-09 6e-10 | lepton 8e-01 4e-09 6e-10
+P42 x 0.6 v 6e-5 Higgs 692 (1,2,2) (conjugate): up 4e-04 2e-04 1e-13 | down 5e-05 6e-09 7e-10 | lepton 6e-01 3e-09 8e-10
+
+$ build_fam20.py truth P42 0.3 5e-5 5
+P42 x 0.3 v 5e-5 Higgs 18 (4,2,1) (conjugate): up 4e-08 1e-08 2e-18 | down 1e-11 7e-17 1e-18 | lepton 3e-06 2e-16 5e-17
+P42 x 0.3 v 5e-5 Higgs 46 (4,2,1) (conjugate): up 3e-08 1e-08 2e-18 | down 7e-12 1e-16 5e-19 | lepton 3e-06 3e-16 2e-17
+P42 x 0.3 v 5e-5 Higgs 92 (4,2,1) (conjugate): up 1e-08 1e-17 1e-18 | down 2e-08 6e-09 9e-15 | lepton 3e-05 3e-08 6e-15
+P42 x 0.3 v 5e-5 Higgs 93 (4,2,1) (conjugate): up 2e-08 1e-08 1e-09 | down 4e-01 6e-06 3e-07 | lepton 1e-04 2e-05 5e-06
+P42 x 0.3 v 5e-5 Higgs 246 (1,2,2) (field): up 8e-01 4e-10 1e-10 | down 1e-05 6e-06 4e-09 | lepton 1e-05 8e-06 3e-13
+P42 x 0.3 v 5e-5 Higgs 254 (1,2,2) (field): up 6e-01 4e-10 9e-11 | down 1e-05 6e-06 4e-09 | lepton 1e-05 7e-06 4e-13
+P42 x 0.3 v 5e-5 Higgs 327 (1,2,2) (field): up 3e-02 3e-12 2e-14 | down 4e-04 3e-05 3e-09 | lepton 4e-04 4e-05 1e-13
+P42 x 0.3 v 5e-5 Higgs 373 (1,2,2) (field): up 3e-02 3e-10 4e-15 | down 3e-04 6e-06 3e-09 | lepton 3e-04 9e-06 2e-13
+P42 x 0.3 v 5e-5 Higgs 384 (1,2,2) (field): up 5e-02 3e-10 9e-15 | down 2e-04 9e-06 6e-09 | lepton 2e-04 1e-05 4e-13
+P42 x 0.3 v 5e-5 Higgs 408 (1,2,2) (field): up 6e-02 3e-10 6e-15 | down 3e-04 6e-06 1e-08 | lepton 3e-04 8e-06 3e-13
+P42 x 0.3 v 5e-5 Higgs 419 (1,2,2) (field): up 7e-02 3e-10 1e-14 | down 2e-04 7e-06 9e-09 | lepton 2e-04 5e-06 4e-13
+P42 x 0.3 v 5e-5 Higgs 489 (4,2,1) (conjugate): up 7e-08 3e-08 6e-09 | down 5e-02 5e-07 3e-10 | lepton 8e-06 4e-08 6e-09
+P42 x 0.3 v 5e-5 Higgs 513 (4,2,1) (field): up 7e-06 3e-06 5e-08 | down 4e-04 6e-09 3e-10 | lepton 2e-08 6e-10 2e-10
+P42 x 0.3 v 5e-5 Higgs 527 (4,2,1) (field): up 5e-07 4e-16 6e-19 | down 7e-10 3e-10 8e-15 | lepton 3e-08 4e-10 6e-18
+P42 x 0.3 v 5e-5 Higgs 562 (1,2,2) (conjugate): up 4e-04 2e-04 4e-15 | down 2e-06 1e-11 1e-14 | lepton 4e-02 2e-12 6e-13
+P42 x 0.3 v 5e-5 Higgs 594 (1,2,2) (conjugate): up 2e-04 1e-05 1e-14 | down 4e-06 5e-11 2e-14 | lepton 4e-02 4e-10 5e-11
+P42 x 0.3 v 5e-5 Higgs 605 (1,2,2) (conjugate): up 3e-04 7e-06 1e-14 | down 2e-06 4e-11 1e-14 | lepton 6e-02 4e-10 5e-11
+P42 x 0.3 v 5e-5 Higgs 629 (1,2,2) (conjugate): up 2e-04 1e-05 7e-15 | down 2e-06 6e-11 1e-14 | lepton 4e-02 3e-10 8e-11
+P42 x 0.3 v 5e-5 Higgs 640 (1,2,2) (conjugate): up 3e-04 4e-06 7e-15 | down 3e-06 2e-11 2e-14 | lepton 5e-02 3e-10 3e-11
+P42 x 0.3 v 5e-5 Higgs 684 (1,2,2) (conjugate): up 1e-05 6e-06 7e-15 | down 4e-05 7e-10 9e-11 | lepton 8e-01 5e-10 2e-10
+P42 x 0.3 v 5e-5 Higgs 692 (1,2,2) (conjugate): up 1e-05 5e-06 5e-15 | down 5e-05 5e-10 2e-10 | lepton 6e-01 4e-10 2e-10
+
+$ build_fam20.py who P42 0.6 6e-5 6
+P42 x 0.6 Higgs 246: V_tb 0.77 (0.1 to 0.9) | V_cs 0.52 (0.1 to 0.8) | V_us 0.54 (0.4 to 1) | b/tau 0.97 (0.7 to 1) | s/mu 0.99 (0.2 to 1e+01) | d/e 1.8e+04 (2e+03 to 4e+04) | c/t 3.3e-09 (3e-09 to 1e-08) | b/t 0.00056 (0.0003 to 0.0007)
+P42 x 0.6 Higgs 254: V_tb 0.43 (0.04 to 0.9) | V_cs 0.7 (0.2 to 1) | V_us 0.24 (0.08 to 0.5) | b/tau 1.2 (0.6 to 4) | s/mu 0.61 (0.3 to 1) | d/e 7.6e+03 (1e+03 to 3e+04) | c/t 4.5e-09 (8e-10 to 9e-09) | b/t 0.00065 (0.0003 to 0.001)
+P42 x 0.6 Higgs 327: V_tb 0.33 (0.02 to 0.9) | V_cs 0.57 (0.3 to 0.9) | V_us 0.41 (0.1 to 0.8) | b/tau 0.94 (0.8 to 1) | s/mu 0.82 (0.5 to 2) | d/e 1.9e+04 (7e+03 to 5e+05) | c/t 3.3e-11 (1e-11 to 7e-11) | b/t 0.0049 (0.003 to 0.01)
+P42 x 0.6 Higgs 373: V_tb 0.42 (0.08 to 0.8) | V_cs 0.41 (0.02 to 0.9) | V_us 0.7 (0.1 to 1) | b/tau 0.92 (0.8 to 1) | s/mu 1.1 (0.4 to 2) | d/e 6.6e+03 (3e+02 to 8e+04) | c/t 5e-09 (2e-09 to 1e-08) | b/t 0.0029 (0.001 to 0.01)
+P42 x 0.6 Higgs 384: V_tb 0.36 (0.06 to 0.5) | V_cs 0.43 (0.2 to 0.9) | V_us 0.61 (0.2 to 0.8) | b/tau 0.92 (0.8 to 1) | s/mu 1.2 (0.8 to 2) | d/e 2e+04 (2e+02 to 6e+04) | c/t 3.6e-09 (6e-10 to 8e-09) | b/t 0.0024 (0.001 to 0.004)
+P42 x 0.6 Higgs 408: V_tb 0.56 (0.1 to 0.9) | V_cs 0.31 (0.04 to 1) | V_us 0.38 (0.03 to 0.9) | b/tau 1.1 (0.8 to 2) | s/mu 0.98 (0.7 to 3) | d/e 8e+03 (3e+02 to 4e+04) | c/t 3.6e-09 (2e-09 to 7e-09) | b/t 0.0027 (0.002 to 0.003)
+P42 x 0.6 Higgs 419: V_tb 0.34 (0.3 to 0.5) | V_cs 0.39 (0.3 to 0.9) | V_us 0.51 (0.3 to 0.9) | b/tau 1.1 (0.9 to 3) | s/mu 1.2 (0.4 to 2) | d/e 7.3e+03 (9e+02 to 1e+06) | c/t 4.1e-09 (3e-09 to 1e-08) | b/t 0.0026 (0.002 to 0.005)
+
+$ build_fam20.py who P42 0.3 5e-5 6
+P42 x 0.3 Higgs 246: V_tb 0.69 (0.2 to 1) | V_cs 0.62 (0.1 to 0.8) | V_us 0.58 (0.1 to 1) | b/tau 0.97 (0.7 to 1) | s/mu 1 (0.2 to 9) | d/e 5.9e+04 (6e+03 to 1e+05) | c/t 5.2e-10 (3e-10 to 1e-09) | b/t 1.4e-05 (9e-06 to 2e-05)
+P42 x 0.3 Higgs 254: V_tb 0.35 (0.07 to 0.7) | V_cs 0.29 (0.06 to 1) | V_us 0.35 (0.06 to 0.6) | b/tau 1.2 (0.5 to 4) | s/mu 0.76 (0.4 to 1) | d/e 4.8e+04 (2e+04 to 9e+05) | c/t 4.8e-10 (2e-10 to 9e-10) | b/t 1.9e-05 (1e-05 to 4e-05)
+P42 x 0.3 Higgs 327: V_tb 0.2 (0.004 to 0.8) | V_cs 0.47 (0.01 to 1) | V_us 0.44 (0.01 to 0.9) | b/tau 0.97 (0.9 to 1) | s/mu 1 (0.7 to 1) | d/e 6.8e+04 (4e+03 to 9e+05) | c/t 7.7e-11 (8e-12 to 2e-10) | b/t 0.01 (0.005 to 0.02)
+P42 x 0.3 Higgs 373: V_tb 0.41 (0.1 to 0.9) | V_cs 0.32 (0.1 to 1) | V_us 0.7 (0.01 to 1) | b/tau 0.93 (0.8 to 1) | s/mu 1.1 (0.4 to 3) | d/e 9.3e+03 (2e+03 to 2e+05) | c/t 6.1e-09 (3e-09 to 1e-08) | b/t 0.0051 (0.003 to 0.02)
+P42 x 0.3 Higgs 384: V_tb 0.35 (0.005 to 0.7) | V_cs 0.51 (0.3 to 0.9) | V_us 0.62 (0.3 to 0.8) | b/tau 0.94 (0.8 to 1) | s/mu 1.5 (1 to 2) | d/e 2.7e+04 (7e+02 to 5e+04) | c/t 4.4e-09 (4e-10 to 1e-08) | b/t 0.0044 (0.003 to 0.006)
+P42 x 0.3 Higgs 408: V_tb 0.65 (0.4 to 1) | V_cs 0.34 (0.2 to 1) | V_us 0.51 (0.02 to 0.9) | b/tau 1.1 (0.9 to 1) | s/mu 1 (0.8 to 2) | d/e 4.2e+04 (6e+03 to 8e+04) | c/t 4.5e-09 (2e-09 to 9e-09) | b/t 0.0049 (0.004 to 0.005)
+P42 x 0.3 Higgs 419: V_tb 0.29 (0.04 to 0.6) | V_cs 0.3 (0.1 to 0.9) | V_us 0.6 (0.06 to 0.9) | b/tau 1.1 (0.9 to 1) | s/mu 1.1 (0.4 to 2) | d/e 1.4e+04 (1e+04 to 2e+05) | c/t 4.5e-09 (4e-09 to 1e-08) | b/t 0.0045 (0.003 to 0.009)
+
+$ build_fam20.py decay P42 0.6 3.2e13 246 3
+P42 x 0.6 MR 3e+13 Higgs 246 seed 0: light down masses ['0.071', '0.031', '1.5e-5'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['1e-14', '3e-14', '1e-14']
+      extra quark 4e+08 GeV: coupling to (light quark)(Higgs) 7e-08, life 2e-17 s
+      extra quark 8e+08 GeV: coupling to (light quark)(Higgs) 7e-08, life 8e-18 s
+      proton to K neutrino through SU(4): about 5e+52 years
+P42 x 0.6 MR 3e+13 Higgs 246 seed 1: light down masses ['0.084', '0.034', '1.6e-5'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-14', '4e-14', '3e-14']
+      extra quark 5e+08 GeV: coupling to (light quark)(Higgs) 1e-07, life 7e-18 s
+      extra quark 6e+08 GeV: coupling to (light quark)(Higgs) 1e-07, life 5e-18 s
+      proton to K neutrino through SU(4): about 5e+52 years
+P42 x 0.6 MR 3e+13 Higgs 246 seed 2: light down masses ['0.077', '0.038', '1.4e-5'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['3e-14', '9e-14', '2e-14']
+      extra quark 2e+08 GeV: coupling to (light quark)(Higgs) 8e-08, life 3e-17 s
+      proton to K neutrino through SU(4): about 8e+51 years
+
+$ build_fam20.py decay P42 0.3 2.5e13 246 3
+P42 x 0.3 MR 2e+13 Higgs 246 seed 0: light down masses ['0.0022', '0.00096', '1.8e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-14', '6e-14', '2e-14']
+      extra quark 4e+07 GeV: coupling to (light quark)(Higgs) 9e-09, life 9e-15 s
+      extra quark 8e+07 GeV: coupling to (light quark)(Higgs) 2e-08, life 1e-15 s
+      extra quark 6e+08 GeV: coupling to (light quark)(Higgs) 1e-08, life 3e-16 s
+      proton to K neutrino through SU(4): about 7e+51 years
+P42 x 0.3 MR 2e+13 Higgs 246 seed 1: light down masses ['0.0026', '0.0011', '2.4e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['5e-14', '1e-13', '4e-14']
+      extra quark 3e+07 GeV: coupling to (light quark)(Higgs) 2e-08, life 3e-15 s
+      extra quark 6e+07 GeV: coupling to (light quark)(Higgs) 8e-09, life 8e-15 s
+      extra quark 7e+08 GeV: coupling to (light quark)(Higgs) 1e-08, life 4e-16 s
+      proton to K neutrino through SU(4): about 2e+51 years
+P42 x 0.3 MR 2e+13 Higgs 246 seed 2: light down masses ['0.0024', '0.0012', '3.3e-6'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['4e-14', '4e-14', '8e-14']
+      extra quark 5e+07 GeV: coupling to (light quark)(Higgs) 2e-08, life 1e-15 s
+      extra quark 1e+08 GeV: coupling to (light quark)(Higgs) 1e-08, life 2e-15 s
+      extra quark 1e+09 GeV: coupling to (light quark)(Higgs) 2e-08, life 1e-16 s
+      proton to K neutrino through SU(4): about 3e+51 years
+
+$ build_fam20.py real D20
+push of the scalars [2.   3.63 1.89]
+D20 x 0.17: miss 0.81 MR 4.0e+11 1/alpha [24.4, 23.1, 22.8] masses {'Q': ['5e+09', '3e+13'], 'u': ['2e+03', '8e+16'], 'd': ['2e+03', '3e+05', '3e+07', '3e+07', '3e+07', '7e+10', '4e+11', '4e+14', '8e+16'], 'L': ['3e+07', '2e+09', '2e+09', '1e+12', '8e+16', '8e+16', '8e+16', '9e+16'], 'e': ['2e+03', '8e+16']}
+D20 x 0.3: miss 0.67 MR 3.2e+11 1/alpha [25.5, 24.2, 25.5] masses {'Q': ['9e+08', '1e+14'], 'u': ['5e+03', '2e+17'], 'd': ['5e+03', '2e+05', '7e+07', '7e+07', '7e+07', '9e+10', '3e+11', '4e+15', '2e+17'], 'L': ['7e+07', '9e+09', '9e+09', '9e+12', '1e+17', '2e+17', '2e+17', '2e+17'], 'e': ['5e+03', '2e+17']}
+D20 x 0.6: miss 0.73 MR 6.3e+11 1/alpha [28.0, 26.5, 27.5] masses {'Q': ['9e+08', '4e+14'], 'u': ['2e+05', '3e+17'], 'd': ['2e+05', '8e+05', '5e+08', '5e+08', '5e+08', '4e+11', '6e+11', '6e+16', '3e+17'], 'L': ['5e+08', '1e+11', '1e+11', '2e+14', '3e+17', '3e+17', '3e+17', '3e+17'], 'e': ['2e+05', '3e+17']}
+D20 x 1.0: miss 0.77 MR 7.9e+11 1/alpha [29.4, 27.9, 29.4] masses {'Q': ['5e+08', '1e+15'], 'u': ['1e+06', '5e+17'], 'd': ['1e+06', '1e+06', '2e+09', '2e+09', '2e+09', '8e+11', '8e+11', '5e+17', '5e+17'], 'L': ['2e+09', '8e+11', '8e+11', '1e+15', '5e+17', '5e+17', '5e+17', '5e+17'], 'e': ['1e+06', '5e+17']}
+
+$ build_fam20.py truth D20 0.6 1e-6 3
+D20 x 0.6 v 1e-6 Higgs 18 (4,2,1) (conjugate): up 4e-07 8e-10 3e-10 | down 1e-12 2e-13 2e-14 | lepton 1e-01 2e-09 6e-10
+D20 x 0.6 v 1e-6 Higgs 46 (4,2,1) (conjugate): up 3e-07 1e-09 3e-10 | down 2e-12 1e-13 3e-14 | lepton 6e-02 2e-09 6e-10
+D20 x 0.6 v 1e-6 Higgs 92 (4,2,1) (conjugate): up 4e-07 1e-09 5e-10 | down 3e-10 8e-13 6e-14 | lepton 4e-01 1e-09 5e-10
+D20 x 0.6 v 1e-6 Higgs 93 (4,2,1) (conjugate): up 2e-07 1e-09 3e-10 | down 9e-01 4e-01 3e-13 | lepton 6e-01 2e-04 4e-07
+D20 x 0.6 v 1e-6 Higgs 246 (1,2,2) (field): up 5e-01 4e-13 7e-14 | down 9e-07 4e-08 3e-09 | lepton 2e-04 3e-05 3e-09
+D20 x 0.6 v 1e-6 Higgs 254 (1,2,2) (field): up 7e-01 4e-13 1e-13 | down 5e-07 1e-07 4e-09 | lepton 3e-04 7e-05 1e-09
+D20 x 0.6 v 1e-6 Higgs 327 (1,2,2) (field): up 2e-01 9e-05 3e-16 | down 3e-06 1e-07 3e-10 | lepton 1e-06 3e-07 2e-10
+D20 x 0.6 v 1e-6 Higgs 373 (1,2,2) (field): up 6e-02 4e-13 1e-13 | down 1e-06 3e-07 5e-08 | lepton 1e-03 2e-04 4e-09
+D20 x 0.6 v 1e-6 Higgs 384 (1,2,2) (field): up 1e-01 3e-13 1e-14 | down 1e-06 3e-07 1e-08 | lepton 9e-04 7e-05 4e-09
+D20 x 0.6 v 1e-6 Higgs 408 (1,2,2) (field): up 3e-01 2e-13 4e-15 | down 2e-06 2e-07 2e-08 | lepton 9e-04 2e-04 1e-09
+D20 x 0.6 v 1e-6 Higgs 419 (1,2,2) (field): up 2e-01 2e-13 4e-15 | down 9e-07 2e-07 2e-08 | lepton 1e-03 2e-04 1e-09
+D20 x 0.6 v 1e-6 Higgs 489 (4,2,1) (conjugate): up 8e-07 1e-09 7e-11 | down 4e-01 8e-02 1e-13 | lepton 7e-01 5e-05 1e-07
+D20 x 0.6 v 1e-6 Higgs 513 (4,2,1) (field): up 6e-07 7e-08 2e-09 | down 1e-03 5e-04 3e-13 | lepton 2e-04 2e-07 2e-10
+D20 x 0.6 v 1e-6 Higgs 527 (4,2,1) (field): up 2e-07 6e-08 1e-10 | down 1e-03 3e-04 3e-14 | lepton 2e-09 7e-10 3e-14
+D20 x 0.6 v 1e-6 Higgs 562 (1,2,2) (conjugate): up 8e-04 6e-04 5e-16 | down 2e-04 5e-07 5e-08 | lepton 3e-04 4e-07 7e-10
+D20 x 0.6 v 1e-6 Higgs 594 (1,2,2) (conjugate): up 7e-04 3e-04 3e-05 | down 2e-07 1e-07 2e-08 | lepton 1e-01 2e-10 3e-13
+D20 x 0.6 v 1e-6 Higgs 605 (1,2,2) (conjugate): up 1e-03 2e-04 1e-04 | down 4e-07 9e-08 3e-09 | lepton 2e-01 4e-10 3e-13
+D20 x 0.6 v 1e-6 Higgs 629 (1,2,2) (conjugate): up 1e-03 6e-04 1e-04 | down 5e-07 2e-07 1e-08 | lepton 1e-01 9e-10 7e-13
+D20 x 0.6 v 1e-6 Higgs 640 (1,2,2) (conjugate): up 9e-04 4e-04 5e-05 | down 4e-07 1e-07 1e-08 | lepton 3e-01 6e-10 6e-13
+D20 x 0.6 v 1e-6 Higgs 684 (1,2,2) (conjugate): up 3e-04 2e-04 9e-05 | down 2e-06 2e-07 7e-08 | lepton 1e+00 3e-10 8e-13
+D20 x 0.6 v 1e-6 Higgs 692 (1,2,2) (conjugate): up 3e-04 2e-04 6e-05 | down 1e-06 7e-07 1e-07 | lepton 8e-01 7e-10 4e-13
+
+$ build_fam20.py real F20
+push of the scalars [2.   3.63 1.89]
+F20 x 0.17: miss 2.47 MR 5.0e+13 1/alpha [32.9, 33.4, 28.4] masses {'Q': ['5e+13', '2e+15'], 'u': ['8e+16', '8e+16'], 'd': ['2e+03', '2e+03', '1e+04', '2e+11', '1e+16', '1e+16', '1e+16', '8e+16', '8e+16'], 'L': ['1e+12', '2e+15', '8e+16', '8e+16', '8e+16', '9e+16', '9e+16', '9e+16'], 'e': ['8e+16', '8e+16']}
+F20 x 0.3: miss 1.29 MR 1.3e+13 1/alpha [34.7, 34.9, 32.3] masses {'Q': ['1e+14', '1e+16'], 'u': ['2e+17', '2e+17'], 'd': ['2e+03', '2e+03', '2e+03', '3e+11', '4e+16', '4e+16', '5e+16', '2e+17', '2e+17'], 'L': ['1e+12', '1e+16', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+F20 x 0.6: miss 0.22 MR 2.5e+12 1/alpha [37.5, 37.0, 37.1] masses {'Q': ['4e+14', '1e+17'], 'u': ['3e+17', '3e+17'], 'd': ['2e+03', '2e+03', '2e+03', '5e+11', '2e+17', '2e+17', '2e+17', '3e+17', '3e+17'], 'L': ['9e+11', '1e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+F20 x 1.0: miss 0.47 MR 1.3e+12 1/alpha [39.6, 38.7, 39.6] masses {'Q': ['1e+15', '5e+17'], 'u': ['5e+17', '5e+17'], 'd': ['7e+03', '7e+03', '7e+03', '1e+12', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'L': ['1e+12', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'e': ['5e+17', '5e+17']}
+
+$ build_fam20.py truth F20 0.6 5e-6 3
+F20 x 0.6 v 5e-6 Higgs 18 (4,2,1) (conjugate): up 9e-03 6e-09 2e-09 | down 3e-07 5e-10 5e-15 | lepton 3e-08 1e-09 7e-12
+F20 x 0.6 v 5e-6 Higgs 46 (4,2,1) (conjugate): up 5e-03 8e-09 2e-09 | down 7e-07 1e-09 4e-15 | lepton 4e-08 2e-09 1e-12
+F20 x 0.6 v 5e-6 Higgs 92 (4,2,1) (conjugate): up 2e-03 5e-09 9e-13 | down 6e-01 1e-02 2e-06 | lepton 7e-01 3e-08 1e-09
+F20 x 0.6 v 5e-6 Higgs 93 (4,2,1) (conjugate): up 1e-09 5e-10 1e-16 | down 3e-01 2e-09 4e-19 | lepton 5e-01 7e-07 2e-11
+F20 x 0.6 v 5e-6 Higgs 246 (1,2,2) (field): up 6e-01 3e-01 4e-02 | down 4e-04 6e-05 1e-13 | lepton 4e-04 6e-05 6e-09
+F20 x 0.6 v 5e-6 Higgs 254 (1,2,2) (field): up 6e-01 2e-01 3e-02 | down 3e-04 5e-05 6e-13 | lepton 3e-04 5e-05 7e-09
+F20 x 0.6 v 5e-6 Higgs 327 (1,2,2) (field): up 5e-02 3e-04 2e-04 | down 1e-03 9e-04 1e-13 | lepton 1e-03 9e-04 3e-09
+F20 x 0.6 v 5e-6 Higgs 373 (1,2,2) (field): up 3e-01 2e-14 6e-15 | down 3e-03 8e-04 5e-11 | lepton 4e-06 7e-09 5e-15
+F20 x 0.6 v 5e-6 Higgs 384 (1,2,2) (field): up 3e-01 5e-14 2e-14 | down 2e-03 9e-04 7e-11 | lepton 2e-06 5e-09 2e-15
+F20 x 0.6 v 5e-6 Higgs 408 (1,2,2) (field): up 3e-01 2e-14 3e-15 | down 1e-03 6e-04 2e-10 | lepton 5e-06 5e-09 5e-15
+F20 x 0.6 v 5e-6 Higgs 419 (1,2,2) (field): up 4e-01 6e-14 1e-15 | down 2e-03 5e-04 1e-10 | lepton 4e-06 5e-09 3e-15
+F20 x 0.6 v 5e-6 Higgs 489 (4,2,1) (conjugate): up 7e-03 1e-08 9e-13 | down 2e-03 2e-05 6e-09 | lepton 3e-01 3e-09 9e-10
+F20 x 0.6 v 5e-6 Higgs 513 (4,2,1) (field): up 5e-06 3e-06 3e-07 | down 1e-03 2e-05 1e-09 | lepton 3e-04 2e-09 1e-09
+F20 x 0.6 v 5e-6 Higgs 527 (4,2,1) (field): up 5e-07 6e-09 2e-16 | down 6e-04 3e-12 2e-19 | lepton 1e-03 2e-09 2e-12
+F20 x 0.6 v 5e-6 Higgs 562 (1,2,2) (conjugate): up 2e-03 4e-04 2e-04 | down 3e-04 2e-04 8e-11 | lepton 8e-04 2e-04 1e-06
+F20 x 0.6 v 5e-6 Higgs 594 (1,2,2) (conjugate): up 9e-04 3e-11 2e-15 | down 1e-09 6e-11 2e-14 | lepton 3e-01 2e-09 1e-13
+F20 x 0.6 v 5e-6 Higgs 605 (1,2,2) (conjugate): up 9e-04 2e-11 2e-15 | down 1e-09 5e-11 2e-14 | lepton 3e-01 1e-09 7e-14
+F20 x 0.6 v 5e-6 Higgs 629 (1,2,2) (conjugate): up 9e-04 9e-12 6e-15 | down 1e-09 6e-11 1e-14 | lepton 3e-01 1e-09 3e-14
+F20 x 0.6 v 5e-6 Higgs 640 (1,2,2) (conjugate): up 1e-03 9e-11 5e-15 | down 3e-09 2e-11 7e-14 | lepton 3e-01 1e-09 2e-13
+F20 x 0.6 v 5e-6 Higgs 684 (1,2,2) (conjugate): up 4e-04 3e-04 3e-06 | down 3e-01 5e-02 2e-09 | lepton 3e-01 5e-02 8e-06
+F20 x 0.6 v 5e-6 Higgs 692 (1,2,2) (conjugate): up 3e-04 2e-04 8e-05 | down 3e-01 2e-01 3e-10 | lepton 3e-01 2e-01 3e-05
+
+$ build_fam20.py who F20 0.6 5e-6 6 246,254,327
+F20 x 0.6 Higgs 246: V_tb 1.4e-07 (6e-09 to 3e-07) | V_cs 0.4 (0.1 to 1) | V_us 0.91 (0.03 to 1) | b/tau 1 (1 to 1) | s/mu 1 (1 to 1) | d/e 5.6e-05 (2e-05 to 0.0004) | c/t 0.29 (0.2 to 0.9) | b/t 0.00045 (0.0003 to 0.001)
+F20 x 0.6 Higgs 254: V_tb 1.8e-07 (2e-08 to 0.4) | V_cs 0.81 (0.4 to 1) | V_us 0.47 (4e-07 to 0.7) | b/tau 1 (1 to 1) | s/mu 1 (1 to 1) | d/e 2.2e-05 (7e-06 to 4e-05) | c/t 0.58 (0.2 to 0.7) | b/t 0.00075 (0.0004 to 0.002)
+F20 x 0.6 Higgs 327: V_tb 6e-08 (6e-09 to 2e-06) | V_cs 0.8 (0.1 to 1) | V_us 0.6 (0.01 to 1) | b/tau 1 (1 to 1) | s/mu 1 (1 to 1) | d/e 2.2e-05 (3e-06 to 0.002) | c/t 0.0011 (0.0007 to 0.02) | b/t 0.0046 (0.004 to 0.07)
+
+$ build_fam20.py decay F20 0.6 2.5e12 246 4
+F20 x 0.6 MR 2e+12 Higgs 246 seed 0: light down masses ['0.054', '0.038', '4.8e-12'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-06', '1e-06', '4e-14']
+      extra quark 1e+03 GeV: coupling to (light quark)(Higgs) 1e-05, life 3e-16 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 1e-08, life 3e-11 s
+      extra quark 8e+03 GeV: coupling to (light quark)(Higgs) 3e-08, life 4e-12 s
+      proton to K neutrino through SU(4): about 2e+33 years
+F20 x 0.6 MR 2e+12 Higgs 246 seed 1: light down masses ['0.056', '0.03', '1.0e-11'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.01, 1.0] | amplitude of (6,1,1) in the left-handed ones ['2e-06', '1e-06', '7e-15']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 2e-05, life 6e-17 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 1e-05, life 8e-17 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 6e-06, life 1e-16 s
+      proton to K neutrino through SU(4): about 1e+33 years
+F20 x 0.6 MR 2e+12 Higgs 246 seed 2: light down masses ['0.062', '0.031', '1.2e-10'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['1e-07', '1e-07', '4e-14']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 1e-06, life 6e-15 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 5e-07, life 3e-14 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 4e-07, life 3e-14 s
+      proton to K neutrino through SU(4): about 2e+35 years
+F20 x 0.6 MR 2e+12 Higgs 246 seed 3: light down masses ['0.059', '0.0029', '7.0e-11'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['3e-10', '2e-10', '5e-14']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 4e-09, life 1e-09 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 6e-09, life 2e-10 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 4e-09, life 4e-10 s
+      proton to K neutrino through SU(4): about 5e+40 years
+
+$ build_fam20.py real F40
+push of the scalars [2.   3.63 1.89]
+F40 x 0.17: miss 1.60 MR 5.0e+13 1/alpha [31.8, 31.7, 28.6] masses {'Q': ['5e+13', '7e+13'], 'u': ['8e+16', '8e+16'], 'd': ['2e+03', '2e+03', '2e+03', '2e+11', '1e+16', '1e+16', '1e+16', '8e+16', '8e+16'], 'L': ['1e+12', '7e+13', '8e+16', '8e+16', '8e+16', '9e+16', '9e+16', '9e+16'], 'e': ['8e+16', '8e+16']}
+F40 x 0.3: miss 0.56 MR 1.3e+13 1/alpha [33.4, 32.3, 32.5] masses {'Q': ['1e+14', '1e+15'], 'u': ['2e+17', '2e+17'], 'd': ['2e+03', '2e+03', '2e+03', '3e+11', '4e+16', '4e+16', '5e+16', '2e+17', '2e+17'], 'L': ['1e+12', '1e+15', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'e': ['2e+17', '2e+17']}
+F40 x 0.6: miss 0.89 MR 5.0e+12 1/alpha [36.3, 34.5, 35.9] masses {'Q': ['4e+14', '4e+16'], 'u': ['3e+17', '3e+17'], 'd': ['9e+03', '9e+03', '9e+03', '1e+12', '2e+17', '2e+17', '2e+17', '3e+17', '3e+17'], 'L': ['2e+12', '4e+16', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17', '3e+17'], 'e': ['3e+17', '3e+17']}
+F40 x 1.0: miss 1.14 MR 3.2e+12 1/alpha [38.5, 36.2, 38.0] masses {'Q': ['1e+15', '5e+17'], 'u': ['5e+17', '5e+17'], 'd': ['5e+04', '5e+04', '5e+04', '3e+12', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'L': ['3e+12', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'e': ['5e+17', '5e+17']}
+
+$ build_fam20.py truth F40 0.3 2.5e-5 3
+F40 x 0.3 v 2.5e-5 Higgs 18 (4,2,1) (conjugate): up 1e-01 9e-09 4e-09 | down 3e-10 5e-11 1e-15 | lepton 2e-09 2e-10 5e-12
+F40 x 0.3 v 2.5e-5 Higgs 46 (4,2,1) (conjugate): up 1e-01 9e-09 3e-09 | down 2e-10 1e-10 3e-15 | lepton 4e-09 3e-10 7e-12
+F40 x 0.3 v 2.5e-5 Higgs 92 (4,2,1) (conjugate): up 6e-10 2e-10 1e-13 | down 1e-01 9e-07 3e-18 | lepton 5e-01 1e-09 2e-11
+F40 x 0.3 v 2.5e-5 Higgs 93 (4,2,1) (conjugate): up 1e-02 7e-09 6e-13 | down 3e-01 3e-03 5e-09 | lepton 5e-01 9e-08 5e-09
+F40 x 0.3 v 2.5e-5 Higgs 246 (1,2,2) (field): up 4e-01 1e-05 6e-06 | down 1e-05 6e-06 3e-14 | lepton 1e-05 6e-06 4e-09
+F40 x 0.3 v 2.5e-5 Higgs 254 (1,2,2) (field): up 1e+00 4e-04 2e-04 | down 9e-06 4e-06 8e-14 | lepton 9e-06 4e-06 2e-09
+F40 x 0.3 v 2.5e-5 Higgs 327 (1,2,2) (field): up 3e-02 1e-05 2e-06 | down 1e-05 3e-06 5e-14 | lepton 1e-05 3e-06 1e-10
+F40 x 0.3 v 2.5e-5 Higgs 373 (1,2,2) (field): up 3e-02 2e-13 6e-14 | down 1e-02 1e-05 6e-11 | lepton 2e-08 3e-09 3e-15
+F40 x 0.3 v 2.5e-5 Higgs 384 (1,2,2) (field): up 4e-02 8e-14 4e-14 | down 4e-02 5e-06 4e-11 | lepton 2e-08 9e-09 4e-15
+F40 x 0.3 v 2.5e-5 Higgs 408 (1,2,2) (field): up 4e-02 1e-13 3e-14 | down 6e-02 7e-06 6e-11 | lepton 1e-08 2e-09 3e-15
+F40 x 0.3 v 2.5e-5 Higgs 419 (1,2,2) (field): up 5e-02 3e-13 6e-14 | down 7e-02 1e-05 1e-11 | lepton 2e-08 5e-09 3e-15
+F40 x 0.3 v 2.5e-5 Higgs 489 (4,2,1) (conjugate): up 2e-01 2e-08 4e-13 | down 7e-03 1e-04 3e-09 | lepton 1e-01 2e-09 1e-10
+F40 x 0.3 v 2.5e-5 Higgs 513 (4,2,1) (field): up 3e-05 2e-08 2e-12 | down 2e-04 4e-06 2e-10 | lepton 3e-05 3e-10 5e-11
+F40 x 0.3 v 2.5e-5 Higgs 527 (4,2,1) (field): up 5e-09 2e-10 8e-12 | down 1e-04 2e-09 2e-18 | lepton 5e-04 8e-10 2e-13
+F40 x 0.3 v 2.5e-5 Higgs 562 (1,2,2) (conjugate): up 1e-05 4e-06 2e-06 | down 1e-05 1e-06 9e-11 | lepton 4e-05 1e-05 4e-07
+F40 x 0.3 v 2.5e-5 Higgs 594 (1,2,2) (conjugate): up 7e-06 2e-09 3e-15 | down 1e-09 4e-12 5e-14 | lepton 3e-02 3e-10 9e-14
+F40 x 0.3 v 2.5e-5 Higgs 605 (1,2,2) (conjugate): up 7e-06 9e-09 3e-15 | down 2e-09 4e-12 8e-14 | lepton 2e-02 3e-10 5e-14
+F40 x 0.3 v 2.5e-5 Higgs 629 (1,2,2) (conjugate): up 6e-06 7e-09 3e-15 | down 5e-10 4e-12 1e-13 | lepton 4e-02 2e-10 1e-13
+F40 x 0.3 v 2.5e-5 Higgs 640 (1,2,2) (conjugate): up 9e-06 3e-09 5e-15 | down 4e-10 4e-12 1e-13 | lepton 4e-02 2e-10 2e-13
+F40 x 0.3 v 2.5e-5 Higgs 684 (1,2,2) (conjugate): up 9e-06 8e-06 3e-06 | down 4e-04 4e-05 3e-09 | lepton 9e-04 4e-04 1e-05
+F40 x 0.3 v 2.5e-5 Higgs 692 (1,2,2) (conjugate): up 1e-05 8e-06 5e-07 | down 2e-05 3e-06 3e-10 | lepton 2e-03 1e-05 2e-06
+
+$ build_fam20.py who F40 0.3 2.5e-5 6 246,254,327
+F40 x 0.3 Higgs 246: V_tb 0.0015 (0.001 to 0.006) | V_cs 0.67 (0.2 to 1) | V_us 0.64 (0.002 to 1) | b/tau 1 (1 to 1) | s/mu 1 (1 to 1) | d/e 2.4e-05 (1e-06 to 0.0001) | c/t 3.4e-05 (2e-05 to 7e-05) | b/t 4.4e-05 (2e-05 to 6e-05)
+F40 x 0.3 Higgs 254: V_tb 0.00047 (0.0002 to 0.0007) | V_cs 0.87 (0.3 to 1) | V_us 0.47 (0.09 to 1) | b/tau 1 (1 to 1) | s/mu 1 (1 to 1) | d/e 1.2e-05 (6e-07 to 0.0006) | c/t 0.00052 (0.0004 to 0.0009) | b/t 1.6e-05 (1e-05 to 2e-05)
+F40 x 0.3 Higgs 327: V_tb 0.00088 (7e-05 to 0.07) | V_cs 0.89 (0.04 to 1) | V_us 0.39 (0.06 to 1) | b/tau 1 (1 to 1) | s/mu 0.99 (0.9 to 1) | d/e 1.3e-05 (5e-07 to 8e-05) | c/t 0.00036 (0.0003 to 0.01) | b/t 0.00044 (0.0003 to 0.02)
+
+$ build_fam20.py decay F40 0.3 1.3e13 254 3
+F40 x 0.3 MR 1e+13 Higgs 254 seed 0: light down masses ['0.0014', '0.00086', '2.1e-11'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['4e-08', '4e-10', '1e-14']
+      extra quark 5e+02 GeV: coupling to (light quark)(Higgs) 1e-07, life 5e-12 s
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 1e-07, life 9e-13 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 9e-09, life 7e-11 s
+      proton to K neutrino through SU(4): about 1e+43 years
+F40 x 0.3 MR 1e+13 Higgs 254 seed 1: light down masses ['0.0015', '0.0014', '1.8e-11'] GeV | share of (6,1,1) in the right-handed ones [0.01, 0.04, 1.0] | amplitude of (6,1,1) in the left-handed ones ['5e-07', '1e-06', '3e-14']
+      extra quark 3e+02 GeV: coupling to (light quark)(Higgs) 2e-06, life 5e-14 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 2e-07, life 3e-13 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 2e-08, life 3e-11 s
+      proton to K neutrino through SU(4): about 2e+36 years
+F40 x 0.3 MR 1e+13 Higgs 254 seed 2: light down masses ['0.0016', '0.0013', '1.1e-11'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 1.0] | amplitude of (6,1,1) in the left-handed ones ['3e-09', '5e-09', '6e-14']
+      extra quark 1e+03 GeV: coupling to (light quark)(Higgs) 3e-08, life 3e-11 s
+      extra quark 3e+03 GeV: coupling to (light quark)(Higgs) 3e-08, life 2e-11 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 7e-09, life 2e-10 s
+      proton to K neutrino through SU(4): about 7e+40 years
+
+$ build_fam20.py real D9
+push of the scalars [2.3  3.57 1.99]
+D9 x 0.17: miss 4.94 MR 5.0e+13 1/alpha [33.6, 33.1, 23.8] masses {'Q': ['5e+13', '1e+16'], 'u': ['4e+14', '2e+15'], 'd': ['2e+03', '1e+04', '2e+07', '4e+14', '2e+15', '1e+16', '1e+16', '8e+16', '8e+16'], 'L': ['7e+13', '2e+15', '2e+15', '1e+16', '1e+16', '1e+16', '1e+16', '1e+16'], 'e': ['4e+14', '2e+15']}
+D9 x 0.3: miss 3.08 MR 1.3e+13 1/alpha [35.3, 34.8, 29.1] masses {'Q': ['1e+14', '4e+16'], 'u': ['4e+15', '1e+16'], 'd': ['2e+03', '2e+03', '9e+04', '4e+15', '1e+16', '4e+16', '4e+16', '2e+17', '2e+17'], 'L': ['1e+15', '1e+16', '1e+16', '4e+16', '4e+16', '4e+16', '5e+16', '5e+16'], 'e': ['4e+15', '1e+16']}
+D9 x 0.6: miss 1.07 MR 2.5e+12 1/alpha [38.2, 37.5, 36.0] masses {'Q': ['4e+14', '2e+17'], 'u': ['6e+16', '1e+17'], 'd': ['2e+03', '2e+03', '2e+03', '6e+16', '1e+17', '2e+17', '2e+17', '3e+17', '3e+17'], 'L': ['4e+16', '1e+17', '1e+17', '2e+17', '2e+17', '2e+17', '2e+17', '2e+17'], 'e': ['6e+16', '1e+17']}
+D9 x 1.0: miss 0.60 MR 1.0e+12 1/alpha [40.6, 39.4, 40.5] masses {'Q': ['1e+15', '5e+17'], 'u': ['5e+17', '5e+17'], 'd': ['5e+03', '5e+03', '5e+03', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'L': ['5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17', '5e+17'], 'e': ['5e+17', '5e+17']}
+
+$ build_fam20.py truth D9 0.6 5e-6 3
+D9 x 0.6 v 5e-6 Higgs 1 (1,2,2) (conjugate): up 1e-03 4e-04 1e-04 | down 9e-01 4e-01 1e-01 | lepton 9e-01 4e-01 1e-01
+D9 x 0.6 v 5e-6 Higgs 27 (1,2,2) (conjugate): up 1e-03 3e-04 1e-04 | down 1e+00 4e-01 8e-02 | lepton 1e+00 4e-01 8e-02
+D9 x 0.6 v 5e-6 Higgs 82 (4,2,1) (conjugate): up 6e-03 7e-09 2e-10 | down 3e-05 4e-06 2e-06 | lepton 7e-06 1e-06 3e-07
+D9 x 0.6 v 5e-6 Higgs 95 (1,2,2) (conjugate): up 2e-03 3e-04 1e-04 | down 5e-01 2e-01 4e-02 | lepton 5e-01 2e-01 4e-02
+D9 x 0.6 v 5e-6 Higgs 150 (1,2,2) (field): up 5e-01 2e-01 2e-02 | down 2e-03 4e-04 1e-04 | lepton 2e-03 4e-04 1e-04
+D9 x 0.6 v 5e-6 Higgs 170 (1,2,2) (field): up 1e+00 4e-01 2e-01 | down 1e-03 3e-04 7e-05 | lepton 1e-03 3e-04 7e-05
+D9 x 0.6 v 5e-6 Higgs 196 (1,2,2) (field): up 1e+00 4e-01 4e-02 | down 1e-03 4e-04 1e-04 | lepton 1e-03 4e-04 1e-04
+D9 x 0.6 v 5e-6 Higgs 218 (4,2,1) (field): up 5e-16 7e-20 2e-20 | down 2e-12 1e-16 2e-17 | lepton 1e-18 1e-19 1e-20
+D9 x 0.6 v 5e-6 Higgs 246 (1,2,2) (field): up 1e+00 2e-01 5e-02 | down 4e-04 2e-04 8e-05 | lepton 4e-04 2e-04 8e-05
+D9 x 0.6 v 5e-6 Higgs 367 (1,2,2) (field): up 2e-11 4e-12 7e-15 | down 9e-04 1e-10 4e-12 | lepton 1e-14 8e-15 5e-15
+D9 x 0.6 v 5e-6 Higgs 378 (1,2,2) (field): up 3e-11 2e-12 2e-15 | down 1e-04 3e-10 2e-12 | lepton 1e-14 8e-15 2e-15
+D9 x 0.6 v 5e-6 Higgs 444 (1,2,2) (conjugate): up 7e-11 8e-15 5e-15 | down 4e-10 1e-11 4e-12 | lepton 1e-10 9e-12 2e-12
+D9 x 0.6 v 5e-6 Higgs 479 (4,2,1) (conjugate): up 2e-08 9e-09 1e-09 | down 5e-02 3e-03 4e-04 | lepton 3e-08 4e-09 1e-09
+D9 x 0.6 v 5e-6 Higgs 503 (4,2,1) (field): up 4e-06 1e-06 2e-07 | down 9e-05 4e-06 4e-07 | lepton 9e-09 4e-09 9e-10
+D9 x 0.6 v 5e-6 Higgs 526 (1,2,2) (field): up 8e-11 2e-12 3e-15 | down 3e-04 4e-11 2e-12 | lepton 1e-14 6e-15 2e-15
+D9 x 0.6 v 5e-6 Higgs 546 (4,2,1) (conjugate): up 9e-03 7e-09 3e-09 | down 1e-05 3e-06 7e-07 | lepton 8e-06 1e-06 2e-07
+D9 x 0.6 v 5e-6 Higgs 575 (4,2,1) (conjugate): up 7e-03 7e-09 3e-09 | down 1e-05 2e-06 2e-07 | lepton 3e-06 1e-06 2e-07
+D9 x 0.6 v 5e-6 Higgs 619 (4,2,1) (conjugate): up 2e-15 1e-19 1e-20 | down 1e-09 2e-16 1e-17 | lepton 8e-16 1e-16 2e-18
+D9 x 0.6 v 5e-6 Higgs 629 (1,2,2) (conjugate): up 6e-11 8e-15 4e-15 | down 9e-11 2e-11 2e-12 | lepton 3e-11 6e-12 9e-13
+D9 x 0.6 v 5e-6 Higgs 640 (1,2,2) (conjugate): up 1e-10 1e-14 6e-16 | down 1e-10 2e-11 2e-12 | lepton 2e-11 5e-12 1e-12
+D9 x 0.6 v 5e-6 Higgs 684 (1,2,2) (conjugate): up 5e-04 3e-04 6e-05 | down 9e-01 6e-01 7e-02 | lepton 9e-01 6e-01 7e-02
+
+$ build_fam20.py who D9 0.6 5e-6 6 150,170,196,246
+D9 x 0.6 Higgs 150: V_tb 0.38 (0.1 to 0.8) | V_cs 0.39 (0.09 to 0.8) | V_us 0.57 (0.4 to 0.9) | b/tau 1 (0.9 to 1) | s/mu 1 (0.9 to 1) | d/e 1 (0.1 to 1) | c/t 0.48 (0.2 to 0.7) | b/t 0.0037 (0.003 to 0.005)
+D9 x 0.6 Higgs 170: V_tb 0.16 (0.05 to 0.4) | V_cs 0.5 (0.1 to 0.8) | V_us 0.2 (0.03 to 0.6) | b/tau 1 (0.8 to 1) | s/mu 1 (0.8 to 1) | d/e 1 (0.2 to 1) | c/t 0.3 (0.2 to 0.4) | b/t 0.00088 (0.0006 to 0.001)
+D9 x 0.6 Higgs 196: V_tb 0.27 (0.04 to 0.5) | V_cs 0.49 (0.1 to 1) | V_us 0.44 (0.1 to 0.7) | b/tau 1 (1 to 1) | s/mu 1 (0.7 to 1) | d/e 0.99 (0.1 to 1) | c/t 0.4 (0.3 to 0.5) | b/t 0.0011 (0.0008 to 0.002)
+D9 x 0.6 Higgs 246: V_tb 0.44 (0.2 to 0.9) | V_cs 0.5 (0.07 to 0.7) | V_us 0.63 (0.3 to 1) | b/tau 1 (0.7 to 1) | s/mu 1 (0.8 to 1) | d/e 1 (0.2 to 1) | c/t 0.59 (0.3 to 0.7) | b/t 0.00054 (0.0003 to 0.0006)
+
+$ build_fam20.py decay D9 0.6 2.5e12 170 4
+D9 x 0.6 MR 2e+12 Higgs 170 seed 0: light down masses ['0.18', '0.056', '0.053'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 0.0] | amplitude of (6,1,1) in the left-handed ones ['1e-06', '2e-07', '1e-06']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 2e-05, life 5e-17 s
+      extra quark 3e+03 GeV: coupling to (light quark)(Higgs) 4e-06, life 8e-16 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 1e-05, life 6e-17 s
+      proton to K neutrino through SU(4): about 3e+35 years
+D9 x 0.6 MR 2e+12 Higgs 170 seed 1: light down masses ['0.26', '0.043', '0.034'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 0.01] | amplitude of (6,1,1) in the left-handed ones ['2e-06', '3e-07', '1e-06']
+      extra quark 3e+03 GeV: coupling to (light quark)(Higgs) 2e-05, life 3e-17 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 1e-05, life 6e-17 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 4e-05, life 5e-18 s
+      proton to K neutrino through SU(4): about 1e+35 years
+D9 x 0.6 MR 2e+12 Higgs 170 seed 2: light down masses ['0.2', '0.038', '0.033'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.0, 0.0] | amplitude of (6,1,1) in the left-handed ones ['7e-07', '1e-06', '7e-07']
+      extra quark 2e+03 GeV: coupling to (light quark)(Higgs) 1e-05, life 1e-16 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 7e-06, life 1e-16 s
+      extra quark 5e+03 GeV: coupling to (light quark)(Higgs) 9e-06, life 9e-17 s
+      proton to K neutrino through SU(4): about 4e+35 years
+D9 x 0.6 MR 2e+12 Higgs 170 seed 3: light down masses ['0.17', '0.069', '0.018'] GeV | share of (6,1,1) in the right-handed ones [0.0, 0.03, 0.54] | amplitude of (6,1,1) in the left-handed ones ['2e-05', '1e-04', '1e-04']
+      extra quark 2e+02 GeV: coupling to (light quark)(Higgs) 1e-04, life 1e-17 s
+      extra quark 4e+03 GeV: coupling to (light quark)(Higgs) 4e-06, life 4e-16 s
+      extra quark 6e+03 GeV: coupling to (light quark)(Higgs) 9e-06, life 6e-17 s
+      proton to K neutrino through SU(4): about 4e+29 years
+
+$ build_fam20.py truth D9 0.3 2.6e-5 3
+D9 x 0.3 v 2.6e-5 Higgs 1 (1,2,2) (conjugate): up 3e-04 1e-05 5e-06 | down 8e-02 1e-02 3e-03 | lepton 7e-01 5e-02 1e-02
+D9 x 0.3 v 2.6e-5 Higgs 27 (1,2,2) (conjugate): up 4e-04 9e-06 3e-06 | down 6e-02 3e-02 5e-03 | lepton 9e-01 6e-02 2e-02
+D9 x 0.3 v 2.6e-5 Higgs 95 (1,2,2) (conjugate): up 4e-04 3e-04 6e-06 | down 3e-02 6e-03 2e-04 | lepton 6e-02 3e-02 3e-03
+D9 x 0.3 v 2.6e-5 Higgs 150 (1,2,2) (field): up 6e-02 2e-02 1e-03 | down 4e-04 5e-05 1e-07 | lepton 4e-04 5e-05 5e-06
+D9 x 0.3 v 2.6e-5 Higgs 170 (1,2,2) (field): up 1e+00 5e-02 5e-03 | down 2e-04 8e-06 1e-07 | lepton 3e-04 1e-05 6e-06
+D9 x 0.3 v 2.6e-5 Higgs 196 (1,2,2) (field): up 7e-01 4e-02 8e-03 | down 3e-04 7e-06 4e-07 | lepton 3e-04 1e-05 6e-06
+D9 x 0.3 v 2.6e-5 Higgs 246 (1,2,2) (field): up 2e-01 9e-02 1e-02 | down 1e-05 7e-06 2e-07 | lepton 1e-05 8e-06 8e-07
+D9 x 0.3 v 2.6e-5 Higgs 684 (1,2,2) (conjugate): up 1e-05 1e-05 7e-06 | down 2e-01 8e-02 1e-04 | lepton 2e-01 1e-01 8e-03
+
+$ build_fam20.py light (P42, F20, D9, D20 at x 0.6)
+D20 tree-level masses of the doublets, rows [246, 254, 327, 373, 384, 408, 419, 513, 527] columns [18, 46, 92, 93, 489, 562, 594, 605, 629, 640, 684, 692]
+      246 ['[]', '[]', '[]', '[(1,1)]', '[(1,0)]', '[(2,0)]', '[(2,0)]', '[(2,0)]', '[]', '[]', '[(2,3)]', '[]']
+      254 ['[]', '[]', '[]', '[(1,1)]', '[(1,0)]', '[(2,0)]', '[(2,4)]', '[(2,4)]', '[(2,0)]', '[(2,0)]', '[(2,4)]', '[(2,3)]']
+      327 ['[]', '[]', '[(1,3)]', '[]', '[]', '[(0,4)]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[(2,0)]', '[(2,0)]']
+      373 ['[]', '[]', '[]', '[(1,1)]', '[(1,4)]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[]', '[]', '[(2,0)]', '[]']
+      384 ['[]', '[]', '[]', '[(1,1)]', '[(1,4)]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[]', '[]', '[(2,0)]', '[]']
+      408 ['[]', '[]', '[]', '[(1,1)]', '[(1,4)]', '[(2,4)]', '[]', '[]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[(2,0)]']
+      419 ['[]', '[]', '[]', '[(1,1)]', '[(1,4)]', '[(2,4)]', '[]', '[]', '[(2,4)]', '[(2,4)]', '[(2,4)]', '[(2,0)]']
+      513 ['[(2,2)]', '[(2,2)]', '[(2,3)]', '[(0,1)]', '[(0,3)]', '[(1,0)]', '[]', '[]', '[]', '[]', '[]', '[]']
+      527 ['[(2,3)]', '[(2,3)]', '[(2,3)]', '[]', '[]', '[]', '[(1,3)]', '[(1,3)]', '[(1,4)]', '[(1,4)]', '[(1,1)]', '[(1,1)]']
+  x 0.6 seed 0: doublets left 17; the light one {246: -0.88, 384: -0.48, 408: -0.05, 254: -0.04} | up 6e-01 4e-12 3e-13 | down 1e-06 4e-07 7e-08 | lepton 5e-04 6e-05 8e-10
+  x 0.6 seed 1: doublets left 17; the light one {92: -0.71, 46: -0.68, 18: 0.17, 419: 0.0} | up 6e-07 4e-07 9e-11 | down 8e-11 2e-12 8e-14 | lepton 7e-01 3e-09 1e-09
+  x 0.6 seed 2: doublets left 17; the light one {384: -0.94, 419: 0.21, 408: -0.18, 246: 0.15} | up 1e-01 1e-12 4e-13 | down 3e-07 7e-08 8e-09 | lepton 7e-04 9e-05 1e-06
+  x 0.6 seed 3: doublets left 17; the light one {594: 0.54, 640: 0.53, 684: -0.51, 692: -0.4} | up 6e-04 5e-04 2e-04 | down 1e-06 5e-07 9e-08 | lepton 6e-01 4e-08 7e-12
+P42 tree-level masses of the doublets, rows [246, 254, 327, 373, 384, 408, 419, 513, 527] columns [18, 46, 92, 93, 489, 562, 594, 605, 629, 640, 684, 692]
+      246 ['[]', '[]', '[]', '[(1,1)]', '[(1,0)]', '[(2,0)]', '[(2,0)]', '[(2,0)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]']
+      254 ['[]', '[]', '[]', '[(1,1)]', '[(1,0)]', '[(2,0)]', '[(2,2)]', '[(2,2)]', '[(2,0)]', '[(2,0)]', '[(2,3)]', '[(2,3)]']
+      327 ['[]', '[]', '[]', '[(1,1)]', '[]', '[]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,0)]', '[(2,0)]']
+      373 ['[]', '[]', '[]', '[(1,1)]', '[(1,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,0)]', '[(2,3)]']
+      384 ['[]', '[]', '[]', '[(1,1)]', '[(1,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,0)]', '[(2,3)]']
+      408 ['[]', '[]', '[]', '[(1,1)]', '[(1,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,2)]', '[(2,0)]']
+      419 ['[]', '[]', '[]', '[(1,1)]', '[(1,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,3)]', '[(2,2)]', '[(2,0)]']
+      513 ['[(2,2)]', '[(2,2)]', '[]', '[(0,1)]', '[(0,3)]', '[(1,0)]', '[(1,3)]', '[(1,3)]', '[(1,3)]', '[(1,3)]', '[(1,3)]', '[(1,3)]']
+      527 ['[]', '[]', '[(0,1)]', '[(2,4)]', '[(2,4)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]']
+  x 0.6 seed 0: doublets left 17; the light one {605: -0.72, 594: -0.6, 692: -0.22, 640: -0.2} | up 4e-04 1e-04 3e-10 | down 4e-05 3e-09 7e-10 | lepton 5e-01 5e-09 3e-10
+  x 0.6 seed 1: doublets left 17; the light one {408: -0.72, 384: -0.56, 373: 0.27, 419: -0.25} | up 3e-01 2e-09 5e-10 | down 1e-03 3e-04 1e-06 | lepton 1e-03 4e-04 2e-09
+  x 0.6 seed 2: doublets left 17; the light one {692: -0.68, 594: -0.49, 562: 0.41, 629: 0.25} | up 9e-04 2e-04 1e-10 | down 5e-05 2e-09 8e-10 | lepton 4e-01 3e-09 6e-10
+  x 0.6 seed 3: doublets left 17; the light one {419: 0.83, 408: -0.51, 384: 0.18, 327: -0.13} | up 3e-01 4e-09 8e-10 | down 1e-03 3e-04 2e-06 | lepton 1e-03 3e-04 9e-09
+F20 tree-level masses of the doublets, rows [246, 254, 327, 373, 384, 408, 419, 513, 527] columns [18, 46, 92, 93, 489, 562, 594, 605, 629, 640, 684, 692]
+      246 ['[(1,4)]', '[(1,4)]', '[]', '[]', '[]', '[(0,2)]', '[(2,0)]', '[(2,0)]', '[(2,3)]', '[(2,3)]', '[(0,2)]', '[(0,3)]']
+      254 ['[(1,4)]', '[(1,4)]', '[]', '[]', '[]', '[(0,2)]', '[(2,3)]', '[(2,3)]', '[(2,0)]', '[(2,0)]', '[(0,3)]', '[(0,2)]']
+      327 ['[]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(0,2)]', '[(0,2)]']
+      373 ['[]', '[]', '[(1,1)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(2,0)]', '[(2,3)]']
+      384 ['[]', '[]', '[(1,1)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(2,0)]', '[(2,3)]']
+      408 ['[]', '[]', '[(1,1)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(2,3)]', '[(2,0)]']
+      419 ['[]', '[]', '[(1,1)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(2,3)]', '[(2,0)]']
+      513 ['[(2,2)]', '[(2,2)]', '[(0,1)]', '[]', '[(0,3)]', '[(1,0)]', '[]', '[]', '[]', '[]', '[(1,3)]', '[(1,3)]']
+      527 ['[]', '[]', '[(2,4)]', '[(0,1)]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[]']
+  x 0.6 seed 0: doublets left 13; the light one {605: 0.81, 594: 0.49, 640: 0.26, 629: -0.19} | up 1e-03 1e-08 1e-12 | down 2e-09 3e-11 1e-12 | lepton 1e-01 1e-09 3e-12
+  x 0.6 seed 1: doublets left 13; the light one {327: 0.62, 246: 0.59, 254: 0.5, 684: 0.04} | up 3e-01 3e-02 9e-03 | down 2e-02 5e-03 5e-11 | lepton 2e-02 5e-03 3e-06
+  x 0.6 seed 2: doublets left 13; the light one {384: -0.89, 373: 0.43, 408: -0.15, 419: -0.02} | up 3e-01 3e-11 5e-15 | down 1e-02 1e-03 1e-08 | lepton 3e-06 3e-08 1e-12
+  x 0.6 seed 3: doublets left 11; the light one {605: -0.73, 640: -0.62, 594: 0.28, 629: 0.05} | up 6e-04 2e-08 9e-13 | down 2e-09 2e-11 2e-12 | lepton 2e-01 6e-10 1e-11
+D9 tree-level masses of the doublets, rows [150, 170, 196, 218, 246, 367, 378, 503, 526] columns [1, 27, 82, 95, 444, 479, 546, 575, 619, 629, 640, 684]
+      150 ['[(0,1)]', '[(0,1)]', '[(1,3)]', '[(0,4)]', '[(2,3)]', '[]', '[(1,5)]', '[(1,5)]', '[]', '[]', '[]', '[(0,2)]']
+      170 ['[(0,4)]', '[(0,4)]', '[(1,0)]', '[(0,1)]', '[(2,3)]', '[]', '[(1,3)]', '[(1,3)]', '[]', '[(2,3)]', '[(2,3)]', '[(0,2)]']
+      196 ['[(0,4)]', '[(0,4)]', '[(1,2)]', '[(0,1)]', '[(2,3)]', '[]', '[(1,3)]', '[(1,3)]', '[]', '[(2,3)]', '[(2,3)]', '[(0,2)]']
+      218 ['[]', '[]', '[]', '[]', '[]', '[]', '[]', '[]', '[(0,4)]', '[]', '[]', '[]']
+      246 ['[(0,2)]', '[(0,2)]', '[(1,4)]', '[(0,2)]', '[(2,4)]', '[]', '[(1,2)]', '[(1,2)]', '[]', '[(2,0)]', '[(2,0)]', '[(0,3)]']
+      367 ['[(2,3)]', '[(2,3)]', '[]', '[]', '[]', '[(1,5)]', '[]', '[]', '[]', '[]', '[]', '[(2,0)]']
+      378 ['[(2,3)]', '[(2,3)]', '[]', '[]', '[]', '[(1,5)]', '[]', '[]', '[]', '[]', '[]', '[(2,0)]']
+      503 ['[(1,3)]', '[(1,3)]', '[(2,3)]', '[(1,0)]', '[]', '[(0,3)]', '[(2,2)]', '[(2,2)]', '[]', '[]', '[]', '[(1,4)]']
+      526 ['[(2,3)]', '[(2,3)]', '[]', '[(2,3)]', '[]', '[(1,3)]', '[]', '[]', '[]', '[]', '[]', '[(2,4)]']
+  x 0.6 seed 0: doublets left 9; the light one {82: -0.73, 546: 0.64, 575: -0.24, 27: 0.0} | up 1e-02 2e-08 4e-09 | down 2e-05 8e-06 5e-06 | lepton 2e-05 1e-05 8e-06
+  x 0.6 seed 1: doublets left 9; the light one {575: -0.83, 82: -0.56, 546: 0.03, 444: 0.0} | up 6e-03 2e-08 3e-09 | down 2e-05 7e-06 6e-07 | lepton 1e-05 5e-06 3e-06
+  x 0.6 seed 2: doublets left 11; the light one {575: 0.78, 546: 0.59, 82: -0.19, 1: 0.0} | up 8e-03 8e-09 4e-10 | down 2e-05 1e-06 3e-07 | lepton 6e-06 1e-06 9e-08
+  x 0.6 seed 3: doublets left 11; the light one {640: -0.78, 444: 0.59, 629: -0.21, 546: -0.0} | up 4e-08 2e-12 9e-13 | down 1e-10 3e-11 7e-12 | lepton 1e-09 8e-11 3e-11
+
+$ chk: explicit products for u 65 with 410 at the 48-field point
+fermions 65 410 scalars 548 667 468 634 678 left sum zero, right rest [-6, 0, -6, 0, 6, 0, 6, 6, 12] = 4 picture changes
+fermions 65 410 scalars 548 667 468 636 688 left sum zero, right rest [-6, 0, -6, 0, 6, 0, 6, 6, 12] = 4 picture changes
+fermions 65 410 scalars 548 667 468 645 678 left sum zero, right rest [-6, -6, 0, 6, 6, -6, 6, 6, 12] = 4 picture changes
+products 24
+
+$ chk: light u and Q at P42, tree-level down terms
+u [64, 65, 98, 122, 403] weight of each field in the three light ones [0.104 0.    1.    1.    0.896]
+Q [212, 289, 303, 349, 387] weight of each field in the three light ones [0.    0.678 0.669 0.756 0.897]
+u [64, 65, 98, 122, 403] weight of each field in the three light ones [0.065 0.    1.    1.    0.935]
+Q [212, 289, 303, 349, 387] weight of each field in the three light ones [0.    0.623 0.877 0.715 0.785]
+246 [(212, [[], [], [], [], [(0, 0)], [], [], [], [], [], [], []]), (289, [[], [], [], [], [], [], [], [], [], [], [], []]), (303, [[], [], [], [], [], [], [], [], [], [], [], []]), (349, [[], [], [], [], [], [], [], [], [], [], [], []]), (387, [[], [], [], [], [], [], [], [], [], [], [], []])]
+327 [(212, [[], [], [], [], [], [], [(0, 0)], [], [], [], [], []]), (289, [[], [], [], [], [], [], [], [], [], [], [], []]), (303, [[], [], [], [], [], [], [], [], [], [], [], []]), (349, [[], [], [], [], [], [], [], [], [], [], [], []]), (387, [[], [], [], [], [], [], [], [], [], [], [], []])]
+
+$ build_fam20.py redo 9 ; redo 10
+content 9 representatives 46
+(0, 6, 1, 1, 2, 0, 0, 0) point 4276 on 43 small [101, 451] x 0.3: miss 3.79 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '2e+03']
+(0, 6, 1, 1, 2, 0, 0, 0) point 4276 on 43 small [101, 451] x 0.6: miss 3.18 MR 2e+13 d ['9e+04', '9e+04', '9e+04', '9e+04']
+(0, 6, 1, 1, 2, 0, 0, 0) point 4310 on 39 small [101, 451] x 0.3: miss 3.45 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '2e+03']
+(0, 6, 1, 1, 2, 0, 0, 0) point 4310 on 39 small [101, 451] x 0.6: miss 3.01 MR 2e+13 d ['9e+04', '9e+04', '9e+04', '9e+04']
+(0, 4, 1, 1, 2, 0, 0, 0) point 10564 on 47 small [11, 451] x 0.3: miss 4.69 MR 1e+13 d ['2e+03', '2e+03', '3e+05', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 10564 on 47 small [11, 451] x 0.6: miss 2.56 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 9236 on 45 small [11, 451] x 0.3: miss 4.07 MR 1e+13 d ['2e+03', '2e+03', '1e+06', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 9236 on 45 small [11, 451] x 0.6: miss 1.36 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 9268 on 41 small [11, 451] x 0.3: miss 5.05 MR 1e+13 d ['2e+03', '2e+03', '3e+05', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 9268 on 41 small [11, 451] x 0.6: miss 2.51 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 7090 on 39 small [11, 451] x 0.3: miss 4.87 MR 1e+13 d ['2e+03', '2e+03', '3e+04', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 7090 on 39 small [11, 451] x 0.6: miss 2.50 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 4717 on 37 small [11, 451] x 0.3: miss 5.16 MR 1e+13 d ['2e+03', '2e+03', '8e+03', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 4717 on 37 small [11, 451] x 0.6: miss 3.36 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 4685 on 35 small [11, 451] x 0.3: miss 4.56 MR 1e+13 d ['2e+03', '2e+03', '3e+04', '3e+09']
+(0, 4, 1, 1, 2, 0, 0, 0) point 4685 on 35 small [11, 451] x 0.6: miss 2.36 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 5, 1, 1, 2, 0, 0, 0) point 7571 on 39 small [11, 451] x 0.3: miss 3.78 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '3e+04']
+(0, 5, 1, 1, 2, 0, 0, 0) point 7571 on 39 small [11, 451] x 0.6: miss 1.53 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+03']
+(0, 5, 1, 1, 2, 0, 0, 0) point 1550 on 35 small [11, 451] x 0.3: miss 3.69 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '3e+04']
+(0, 5, 1, 1, 2, 0, 0, 0) point 1550 on 35 small [11, 451] x 0.6: miss 1.12 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+03']
+(0, 5, 1, 1, 4, 0, 0, 0) point 4781 on 37 small [11, 451] x 0.3: miss 6.91 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '3e+04']
+(0, 5, 1, 1, 4, 0, 0, 0) point 4781 on 37 small [11, 451] x 0.6: miss 5.40 MR 5e+12 d ['9e+03', '9e+03', '9e+03', '9e+03']
+(0, 3, 0, 0, 0, 0, 0, 0) point 2893 on 37 small [11, 451] x 0.3: miss 3.08 MR 1e+13 d ['2e+03', '2e+03', '9e+04', '4e+15']
+(0, 3, 0, 0, 0, 0, 0, 0) point 2893 on 37 small [11, 451] x 0.6: miss 1.07 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '6e+16']
+(0, 3, 0, 0, 0, 0, 0, 0) point 2893 on 37 small [11, 451, 655] x 0.3: miss 3.28 MR 1e+13 d ['2e+03', '7e+04', '9e+04', '4e+15']
+(0, 3, 0, 0, 0, 0, 0, 0) point 2893 on 37 small [11, 451, 655] x 0.6: miss 1.16 MR 3e+12 d ['2e+03', '2e+03', '1e+04', '6e+16']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8304 on 46 small [11, 101, 451] x 0.3: miss 2.76 MR 1e+13 d ['2e+03', '2e+03', '7e+05', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8304 on 46 small [11, 101, 451] x 0.6: miss 1.14 MR 3e+12 d ['2e+03', '2e+03', '3e+04', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8304 on 46 small [11, 451] x 0.3: miss 2.59 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8304 on 46 small [11, 451] x 0.6: miss 1.06 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3129 on 45 small [11, 101, 451] x 0.3: miss 3.41 MR 1e+13 d ['2e+03', '3e+04', '7e+05', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3129 on 45 small [11, 101, 451] x 0.6: miss 1.32 MR 3e+12 d ['2e+03', '2e+03', '3e+04', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3129 on 45 small [11, 451] x 0.3: miss 3.41 MR 1e+13 d ['2e+03', '2e+03', '3e+04', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3129 on 45 small [11, 451] x 0.6: miss 1.48 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8277 on 42 small [11, 101, 451] x 0.3: miss 3.48 MR 1e+13 d ['2e+03', '3e+06', '8e+06', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8277 on 42 small [11, 101, 451] x 0.6: miss 1.58 MR 3e+12 d ['2e+03', '2e+03', '8e+04', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8277 on 42 small [11, 451] x 0.3: miss 3.46 MR 1e+13 d ['2e+03', '6e+03', '3e+06', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8277 on 42 small [11, 451] x 0.6: miss 1.56 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3091 on 39 small [11, 101, 451] x 0.3: miss 2.55 MR 8e+12 d ['2e+03', '2e+04', '1e+06', '7e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3091 on 39 small [11, 101, 451] x 0.6: miss 0.81 MR 3e+12 d ['2e+03', '2e+03', '5e+04', '9e+11']
+      Higgs 246 up 9e-01 6e-01 2e-02 | down 4e-04 8e-05 2e-12 | lepton 4e-04 9e-05 3e-10
+      Higgs 150 up 2e-01 2e-01 9e-02 | down 2e-03 3e-04 9e-13 | lepton 2e-03 3e-04 6e-10
+(0, 4, 0, 0, 1, 0, 0, 0) point 3091 on 39 small [11, 451] x 0.3: miss 3.03 MR 1e+13 d ['2e+03', '8e+03', '9e+04', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 3091 on 39 small [11, 451] x 0.6: miss 0.94 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+      Higgs 503 up 4e-06 2e-06 7e-07 | down 3e-04 1e-05 1e-08 | lepton 7e-09 9e-10 3e-13
+      Higgs 150 up 3e-01 8e-02 5e-02 | down 1e-03 1e-04 2e-13 | lepton 2e-03 1e-04 2e-05
+(0, 4, 0, 0, 1, 0, 0, 0) point 8301 on 38 small [11, 101, 451] x 0.3: miss 2.85 MR 1e+13 d ['2e+03', '3e+04', '2e+06', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8301 on 38 small [11, 101, 451] x 0.6: miss 0.76 MR 3e+12 d ['2e+03', '2e+03', '5e+04', '9e+11']
+      Higgs 503 up 5e-06 2e-06 2e-07 | down 1e-04 5e-06 3e-10 | lepton 7e-05 9e-09 3e-09
+      Higgs 246 up 7e-01 6e-01 7e-02 | down 4e-04 4e-05 4e-12 | lepton 2e-04 3e-05 4e-09
+(0, 4, 0, 0, 1, 0, 0, 0) point 8301 on 38 small [11, 451] x 0.3: miss 2.56 MR 1e+13 d ['2e+03', '2e+03', '3e+04', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8301 on 38 small [11, 451] x 0.6: miss 0.61 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+      Higgs 503 up 5e-06 2e-06 2e-07 | down 8e-05 8e-07 7e-09 | lepton 2e-04 6e-09 5e-09
+      Higgs 150 up 2e-02 2e-03 9e-04 | down 2e-03 1e-03 9e-13 | lepton 2e-03 1e-03 5e-09
+(0, 4, 0, 0, 1, 0, 0, 0) point 8332 on 35 small [11, 101, 451] x 0.3: miss 2.53 MR 8e+12 d ['2e+03', '7e+03', '1e+06', '7e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8332 on 35 small [11, 101, 451] x 0.6: miss 1.12 MR 3e+12 d ['2e+03', '2e+03', '5e+04', '9e+11']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8332 on 35 small [11, 451] x 0.3: miss 2.81 MR 1e+13 d ['2e+03', '8e+03', '3e+04', '1e+12']
+(0, 4, 0, 0, 1, 0, 0, 0) point 8332 on 35 small [11, 451] x 0.6: miss 1.00 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '9e+11']
+      Higgs 503 up 6e-06 3e-06 5e-07 | down 4e-04 8e-07 1e-09 | lepton 5e-04 5e-09 3e-09
+      Higgs 150 up 2e-01 1e-02 5e-03 | down 1e-03 1e-03 2e-13 | lepton 1e-03 1e-03 7e-09
+(0, 4, 0, 1, 2, 0, 0, 0) point 132 on 47 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 2, 0, 0, 0) point 132 on 47 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 2, 0, 0, 0) point 136 on 46 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 2, 0, 0, 0) point 136 on 46 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 2, 0, 0, 0) point 139 on 36 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 2, 0, 0, 0) point 139 on 36 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 8035 on 49 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 8035 on 49 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 8017 on 47 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 8017 on 47 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 7987 on 46 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 3, 0, 0, 0) point 7987 on 46 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10068 on 44 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10068 on 44 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10051 on 42 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10051 on 42 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10048 on 41 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 4, 0, 1, 4, 0, 0, 0) point 10048 on 41 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4222 on 55 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4222 on 55 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4187 on 48 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4187 on 48 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4191 on 47 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4191 on 47 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 9575 on 45 small [451, 655] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 9575 on 45 small [451, 655] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 9513 on 44 small [451, 655] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 9513 on 44 small [451, 655] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 3850 on 41 small [11, 451] x 0.3: miss 7.73 MR 1e+13 d ['2e+03', '2e+03', '9e+04', '3e+09']
+(0, 3, 0, 1, 2, 0, 0, 0) point 3850 on 41 small [11, 451] x 0.6: miss 7.29 MR 6e+12 d ['3e+03', '1e+04', '1e+04', '5e+09']
+(0, 3, 0, 1, 2, 0, 0, 0) point 3850 on 41 small [11, 451, 655] x 0.3: miss 7.67 MR 1e+13 d ['2e+03', '2e+03', '9e+04', '3e+09']
+(0, 3, 0, 1, 2, 0, 0, 0) point 3850 on 41 small [11, 451, 655] x 0.6: miss 7.20 MR 6e+12 d ['3e+03', '1e+04', '1e+04', '5e+09']
+(0, 3, 0, 1, 2, 0, 0, 0) point 9517 on 37 small [451, 655] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 9517 on 37 small [451, 655] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4214 on 34 small [101, 451] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 3, 0, 1, 2, 0, 0, 0) point 4214 on 34 small [101, 451] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 4, 1, 1, 4, 0, 0, 0) point 722 on 46 small [11, 451] x 0.3: miss 7.60 MR 1e+13 d ['2e+03', '2e+03', '3e+05', '3e+09']
+(0, 4, 1, 1, 4, 0, 0, 0) point 722 on 46 small [11, 451] x 0.6: miss 5.44 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 4, 0, 0, 0) point 704 on 38 small [11, 451] x 0.3: miss 9.11 MR 1e+13 d ['2e+03', '2e+03', '3e+05', '3e+09']
+(0, 4, 1, 1, 4, 0, 0, 0) point 704 on 38 small [11, 451] x 0.6: miss 7.13 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']
+(0, 4, 1, 1, 5, 0, 0, 0) point 6322 on 35 small [11, 451] x 0.3: miss 7.96 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '9e+04']
+(0, 4, 1, 1, 5, 0, 0, 0) point 6322 on 35 small [11, 451] x 0.6: miss 6.77 MR 6e+12 d ['3e+03', '1e+04', '1e+04', '1e+04']
+content 10 representatives 14
+(0, 0, 1, 4, 0, 0, 1, 5) point 1401 on 33 small [548, 667] x 0.3: miss 6.94 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '8e+03']
+(0, 0, 1, 4, 0, 0, 1, 5) point 1401 on 33 small [548, 667] x 0.6: miss 5.55 MR 5e+12 d ['9e+03', '9e+03', '9e+03', '9e+03']
+(0, 0, 0, 1, 0, 0, 0, 4) point 2062 on 43 small [548, 615, 667] x 0.3: miss 1.42 MR 1e+13 d ['2e+03', '2e+03', '7e+04', '3e+11']
+(0, 0, 0, 1, 0, 0, 0, 4) point 2062 on 43 small [548, 615, 667] x 0.6: miss 0.30 MR 3e+12 d ['2e+03', '2e+03', '1e+04', '5e+11']
+      Higgs 513 up 6e-06 3e-06 2e-06 | down 1e-03 1e-05 1e-09 | lepton 2e-04 5e-09 8e-10
+      Higgs 327 up 2e-01 4e-04 5e-05 | down 2e-03 1e-03 5e-13 | lepton 1e-03 6e-04 3e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 2062 on 43 small [548, 667] x 0.3: miss 1.29 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '3e+11']
+(0, 0, 0, 1, 0, 0, 0, 4) point 2062 on 43 small [548, 667] x 0.6: miss 0.22 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '5e+11']
+      Higgs 513 up 5e-06 2e-06 1e-07 | down 8e-04 2e-05 3e-09 | lepton 4e-04 2e-09 4e-10
+      Higgs 246 up 1e+00 2e-01 3e-02 | down 2e-04 1e-04 6e-14 | lepton 2e-04 1e-04 4e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 4819 on 40 small [548, 615, 667] x 0.3: miss 0.75 MR 1e+13 d ['2e+03', '2e+03', '7e+04', '3e+11']
+      Higgs 327 up 1e-02 1e-05 5e-07 | down 8e-06 7e-06 3e-10 | lepton 8e-06 7e-06 1e-08
+      Higgs 254 up 6e-01 2e-04 2e-04 | down 1e-05 6e-07 3e-10 | lepton 1e-05 2e-06 3e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 4819 on 40 small [548, 615, 667] x 0.6: miss 0.96 MR 4e+12 d ['6e+03', '6e+03', '3e+04', '9e+11']
+      Higgs 513 up 1e-05 2e-08 6e-10 | down 5e-04 8e-08 1e-11 | lepton 2e-04 4e-09 1e-09
+      Higgs 327 up 6e-02 4e-04 2e-05 | down 3e-04 2e-04 2e-12 | lepton 3e-04 1e-04 1e-08
+(0, 0, 0, 1, 0, 0, 0, 4) point 4819 on 40 small [548, 667] x 0.3: miss 0.56 MR 1e+13 d ['2e+03', '2e+03', '2e+03', '3e+11']
+      Higgs 513 up 3e-05 3e-08 3e-12 | down 2e-04 1e-06 1e-10 | lepton 4e-05 3e-10 2e-11
+      Higgs 254 up 8e-01 4e-04 8e-05 | down 9e-06 6e-06 2e-13 | lepton 9e-06 6e-06 3e-10
+(0, 0, 0, 1, 0, 0, 0, 4) point 4819 on 40 small [548, 667] x 0.6: miss 0.89 MR 5e+12 d ['9e+03', '9e+03', '9e+03', '1e+12']
+      Higgs 513 up 8e-06 2e-08 7e-12 | down 8e-04 2e-07 2e-09 | lepton 5e-04 4e-09 2e-10
+      Higgs 246 up 6e-01 4e-04 7e-06 | down 4e-04 2e-04 1e-12 | lepton 4e-04 2e-04 1e-08
+(0, 0, 0, 1, 0, 0, 0, 4) point 803 on 38 small [548, 615, 667] x 0.3: miss 0.83 MR 1e+13 d ['2e+03', '8e+03', '7e+04', '3e+11']
+      Higgs 254 up 6e-01 2e-01 5e-02 | down 1e-05 4e-07 1e-09 | lepton 1e-05 2e-06 4e-09
+      Higgs 327 up 1e-02 5e-03 4e-04 | down 1e-05 7e-08 8e-10 | lepton 1e-05 2e-06 2e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 803 on 38 small [548, 615, 667] x 0.6: miss 0.96 MR 4e+12 d ['6e+03', '6e+03', '3e+04', '9e+11']
+      Higgs 513 up 1e-05 1e-08 9e-09 | down 9e-04 2e-06 6e-09 | lepton 4e-04 3e-09 7e-12
+      Higgs 254 up 8e-01 8e-01 2e-01 | down 4e-04 9e-05 6e-12 | lepton 3e-04 8e-05 6e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 803 on 38 small [548, 667] x 0.3: miss 0.64 MR 1e+13 d ['2e+03', '2e+03', '8e+03', '3e+11']
+      Higgs 327 up 1e-02 4e-03 3e-03 | down 8e-06 3e-07 8e-14 | lepton 9e-06 8e-06 3e-09
+      Higgs 246 up 7e-01 1e-01 1e-01 | down 7e-06 5e-07 5e-14 | lepton 1e-05 7e-06 4e-09
+(0, 0, 0, 1, 0, 0, 0, 4) point 803 on 38 small [548, 667] x 0.6: miss 0.89 MR 5e+12 d ['9e+03', '9e+03', '9e+03', '1e+12']
+      Higgs 513 up 2e-05 1e-08 3e-14 | down 8e-04 1e-04 7e-09 | lepton 2e-04 3e-09 3e-09
+      Higgs 254 up 8e-01 3e-01 9e-02 | down 2e-04 2e-04 3e-14 | lepton 2e-04 2e-04 3e-09
+(0, 0, 1, 2, 0, 0, 0, 4) point 5617 on 36 small [615, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 4) point 5617 on 36 small [615, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 3, 0, 0, 0, 4) point 1208 on 40 small [615, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 3, 0, 0, 0, 4) point 1208 on 40 small [615, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 4330 on 46 small [615, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 4330 on 46 small [615, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 742 on 44 small [653, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 742 on 44 small [653, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 740 on 43 small [615, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 740 on 43 small [615, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 1369 on 41 small [615, 667] x 0.3: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 2, 0, 0, 0, 3) point 1369 on 41 small [615, 667] x 0.6: miss 99.00 MR 0e+00 d []
+(0, 0, 1, 4, 0, 0, 1, 4) point 5643 on 40 small [548, 667] x 0.3: miss 7.95 MR 1e+13 d ['2e+03', '9e+04', '3e+05', '3e+09']
+(0, 0, 1, 4, 0, 0, 1, 4) point 5643 on 40 small [548, 667] x 0.6: miss 5.58 MR 3e+12 d ['2e+03', '2e+03', '2e+03', '2e+09']

@@ -11,6 +11,11 @@ charge KEY   : classes of the fields under the finite charge that the large scal
 sift K       : the stored list of points of content K: powers of v of the nine masses for each class of Higgs doublets
 fewer K      : the same with every smaller set of breakers
 neutral K     : the cure: neutral scalars with the finite charge at the value of the breakers
+truth KEY X V : the nine couplings with the rule inherited at tree level (one hand only) and conjugates at one loop
+real KEY X   : forces with that rule
+light KEY X V : the Higgs that stays light (tree masses, then one-loop mixing) and its nine couplings
+who KEY X V   : |V_tb| and the quotients b/tau, s/mu, d/e
+redo K X     : the stored sets of fewer() with the inherited rule
 again K X    : the sets of fewer(), as they are and with neutral small scalars, forces with every allowed product
 miss KEY X   : forces with every product the lattice allows
 level KEY    : D = 0 and the forces left at a point
@@ -29,7 +34,8 @@ import numpy as np
 
 C = collections.Counter
 MS = 5e17
-KEYS = {"D20": (10, 0, 0, "point_10_0_0_3_0_48_0.12.pkl"), "9:0": (9, 0, 0, "point_9_0_0_3_0_46_0.12.pkl"), "9:0b": (9, 0, 0, "point_9_0_0_3_0_54_0.23.pkl"), "F20": (10, 0, 0, "point_10_2062_two.pkl"), "D9": (9, 0, 0, "point_9_2893_two.pkl"), "F20five": (10, 0, 0, "point_10_2062_five.pkl")}
+KEYS = {"D20": (10, 0, 0, "point_10_0_0_3_0_48_0.12.pkl"), "9:0": (9, 0, 0, "point_9_0_0_3_0_46_0.12.pkl"), "9:0b": (9, 0, 0, "point_9_0_0_3_0_54_0.23.pkl"), "F20": (10, 0, 0, "point_10_2062_two.pkl"), "D9": (9, 0, 0, "point_9_2893_two.pkl"), "F20five": (10, 0, 0, "point_10_2062_five.pkl"),
+        "F40": (10, 0, 0, "point_10_4819_two.pkl"), "P42": (10, 0, 0, "../loop20/point_10_0_0_3_0_42_0.41.pkl"), "P46": (10, 0, 0, "../loop20/point_10_0_0_3_0_46_0.82.pkl"), "P40": (10, 0, 0, "../loop20/point_10_0_0_3_0_40_0.86.pkl")}
 
 
 class Lattice:
@@ -99,6 +105,7 @@ class Point:
         self.I = {n: (at(w), at(-w)) for n, w in self.weights.items()}
         H8b = np.abs(p.b @ g.H.T).max(1) < 1e-6
         self.higgs = [int(h) for h in p.B["H_u"] if H8b[h]]
+        self.T = Tree(self)
         self.c = p.S[3] * p.g                                                # root of the weak force, sign in which labels are read
         self.memo = {}
 
@@ -124,7 +131,7 @@ class Point:
         self.memo[k] = out
         return out
 
-    def entry(self, m, i, j, H):
+    def entry(self, m, i, j, H, both=False):
         """least (b, n) of the coupling of fields i, j with Higgs doublet H (up) or its conjugate (down, lepton), on matching components"""
         p = self.p
         q, h = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
@@ -133,15 +140,88 @@ class Point:
         else:
             q, h = q - p.b[H], h - p.br[H]
             q = q - np.round(q @ self.c) / 2 * self.c                        # other member of the weak doublet: Q goes down, L up
-        return self.least(q, h, 1)
+        return self.least(q, h, 1) if not both else (q, h, 1)
+
+
+ELL = .37 / 16 / np.pi**2                                                    # what superpartners forbid at tree level comes at one loop (same size as in build-loop20)
+
+
+class Tree:
+    """products of fields of one hand only: one inserts the opposite of (p, r) of each scalar; N of them in total need N - 1 picture changes of the same sign.  Up to six scalars in all"""
+    def __init__(self, P):
+        p, rng = P.p, np.random.default_rng(12)
+        self.P, self.w, self.q, self.memo = P, rng.integers(1, 2**61, 33, dtype=np.int64), rng.integers(1, 2**61, 9, dtype=np.int64), {}
+        with np.errstate(over="ignore"):
+            U = np.unique(np.c_[self.left(-p.b[P.on]), -p.br[P.on] @ self.q], axis=0)
+            S = [np.zeros((1, 2), np.int64), U]
+            for _ in range(2):
+                S.append(np.unique((S[-1][:, None] + U[None]).reshape(-1, 2), axis=0))
+            self.S = S
+            c = K.changes()
+            c = c[c[:, 6:].sum(1) == 6] @ self.q
+            self.C = [np.array([0], np.int64)]
+            for _ in range(5):
+                self.C.append(np.unique((self.C[-1][:, None] + c[None]).ravel()))
+        one = [(-p.b[i], -p.br[i]) for i in P.br]
+        self.B = [[(np.zeros(33), np.zeros(9, int))]]
+        for _ in range(2):
+            self.B.append(list({tuple(np.round(72 * (a + q)).astype(int)) + tuple(r + h): (a + q, r + h) for a, r in self.B[-1] for q, h in one}.values()))
+
+    def left(self, p):
+        with np.errstate(over="ignore"):
+            return np.round(72 * p).astype(np.int64) @ self.w
+
+    def hit(self, a, r, n, k):
+        """n large scalars that bring the left sum a and the right sum r, with k picture changes, to zero"""
+        m = min(n, 3)
+        A, B_ = self.S[m], self.S[n - m]
+        with np.errstate(over="ignore"):
+            z = -a - B_[:, 0]
+            lo, hi = np.searchsorted(A[:, 0], z), np.searchsorted(A[:, 0], z, side="right")
+            t = [int(u) for i in np.flatnonzero(hi > lo) for u in A[lo[i]:hi[i], 1] + B_[i, 1]]
+            return bool(t) and bool(np.isin(-(np.unique(np.array(t, np.int64)) + r), self.C[k]).any())
+
+    def options(self, q, h, extra=0, pair=6):
+        """all (b, n) worth keeping: one more breaker only if it saves large scalars"""
+        k = (*self.P.row(q, h, extra), pair)
+        if k in self.memo:
+            return self.memo[k]
+        out = []
+        if pair == -6 and extra:                                               # the same with the Higgs as the conjugate scalar
+            out = [] if np.any(np.round(72 * q)) or np.any(h) else [(0, 0)]
+        elif pair == -6:                                     # partner of a separated force with matter: one conjugate scalar
+            for b, I in ((0, self.P.on), (1, self.P.br)):
+                if any(not np.any(np.round(72 * (q + self.P.p.b[i]))) and not np.any(h + self.P.p.br[i]) for i in I):
+                    out.append((b, 1 - b))
+        elif pair == 6 and h[6:].sum() == 6 - 6 * extra:
+            most = 9
+            for b, L in enumerate(self.B):
+                for n in range(7 - b - extra):
+                    N = n + b + extra
+                    if n < most and N and any(self.hit(self.left((q + a)[None])[0], (h + r) @ self.q, n, N - 1) for a, r in L):
+                        out.append((b, n))
+                        most = n
+                        break
+        self.memo[k] = out
+        return out
+
+    def parts(self, q, h, extra, x, v, pair=6):
+        """sizes of the tree part and of the one-loop part"""
+        z = self.P.least(q, h, extra)
+        return max((v**b * x**n for b, n in self.options(q, h, extra, pair)), default=0.), 0. if z is None else ELL * v**z[0] * x**z[1]
+
 
 
 PAIR = {"up": ("Q", "u"), "down": ("Q", "d"), "lepton": ("L", "e")}
 
 
-@functools.cache
+NOW = {}
+
+
 def point(key):
-    return Point(key)
+    if key not in NOW:
+        NOW[key] = Point(key)
+    return NOW[key]
 
 
 def show(z):
@@ -418,7 +498,7 @@ def decay(key="D20", x=".6", MR="1e12", H="254", seeds="4"):
     x, MR, H = float(x), float(MR), int(H)
     v, hbar = MR / MS, 6.582e-25
     for seed in range(int(seeds)):
-        L = Light(key, x, v, seed)
+        L = Real(key, x, v, seed)
         mp, P = L.mp, L.P
         p = P.p
         (Q, Qb), (d, db) = P.I["Q"], P.I["d"]
@@ -426,8 +506,7 @@ def decay(key="D20", x=".6", MR="1e12", H="254", seeds="4"):
         A = mp.zeros(len(Q) + len(db), len(d) + len(Qb))
         for r, i in enumerate(Q):
             for c, j in enumerate(d):
-                z = P.entry("down", i, j, H)
-                A[r, c] = L.number(i, j, (H, True), z) * size(z, x, v) * 174 / MS
+                A[r, c] = L.term(i, j, H, "down") * 174 / MS
             for c in range(len(Qb)):
                 A[r, len(d) + c] = L.heavy["Q"][r][c]
         for r in range(len(db)):
@@ -541,7 +620,7 @@ SPLIT = {"d": (2 / 9, 0, 1 / 3), "L": (1 / 3, 1 / 3, 0), "Q": (1 / 9, 1, 2 / 3),
 
 def spread(P, x, long, floor=1.5e3):
     """one loop as in build_nolock.close, with every product the lattice allows (its list stopped at two large scalars when a breaker enters): long = number of large scalars given to the longer ones"""
-    from build_nolock_hand import A, SM, above
+    from build_nolock_hand import SM, A, above
     p, g = P.p, P.g
     if not hasattr(P, "tab"):
         P.tab = {n: [[P.least(p.f[i] + p.f[j], p.fr[i] + p.fr[j]) for j in B_] for i in A_] for n, (A_, B_) in P.I.items()}
@@ -602,5 +681,206 @@ def again(k, x="0.2,0.6", first="0", last="1000", plain="0"):
             print(l, "point", i, "on", len(on), "small", list(sub), nm, add, "| good Higgs classes", good, "|", " ; ".join(f"x {y}: miss {z[0]:.2f} MR {z[1]:.0e} d {z[3].get('d', [])[:4]}" for y, z in zip(x.split(","), r, strict=True)), flush=True)
 
 
+class Real:
+    """matrices with what D20 inherits: tree part with fields of one hand, one-loop part with conjugates (ELL), generic numbers of order one, one for each invariant when no breaker enters"""
+    def __init__(self, key, x, v, seed):
+        import mpmath as mp
+        mp.mp.dps = 60
+        self.P, self.x, self.v, self.R, self.num, self.mp = point(key), x, v, np.random.default_rng(seed), {}, mp
+        self.block = {int(i): m for m, (_l, _i, w) in enumerate(self.P.g.M) for i in w}
+        self.U, self.heavy = {}, {}
+        for n, (A, B_) in self.P.I.items():
+            self.heavy[n] = [[self.term(i, j, None, "") for j in B_] for i in A]
+            self.U[n] = mp.qr(mp.matrix(self.heavy[n]), mode="full")[0][:, len(B_):].T if len(B_) else mp.eye(len(A))
+
+    def term(self, i, j, H, m):
+        P, p = self.P, self.P.p
+        q, h, e = P.entry(m, i, j, H, True) if m else (p.f[i] + p.f[j], p.fr[i] + p.fr[j], 0)
+        t = P.T.parts(q, h, e, self.x, self.v, int((p.fr[i] + p.fr[j])[6:].sum()))
+        z, a, b = P.least(q, h, e), self.block[int(i)], self.block[int(j)]
+        out = 0.
+        for w, y in enumerate(t):
+            if y:
+                k = (min(a, b), max(a, b), H, m == "up", w) if z is not None and z[0] == 0 else (int(i), int(j), H, m, w)
+                if k not in self.num:
+                    self.num[k] = self.R.uniform(.5, 1.5) * self.R.choice([-1, 1])
+                out += self.num[k] * y
+        return out
+
+    def yukawa(self, m, mix):
+        a, b = PAIR[m]
+        A, B_ = self.P.I[a][0], self.P.I[b][0]
+        Y = self.mp.matrix([[sum(w * self.term(i, j, H, m) for H, w in mix.items() if w) for j in B_] for i in A])
+        return self.U[a] * Y * self.U[b].T
+
+    def values(self, m, mix):
+        return sorted((float(z) for z in self.mp.svd_r(self.yukawa(m, mix), compute_uv=False)), reverse=True)
+
+
+def truth(key="D20", x="0.3,0.6", v="1e-5", seeds="3", only=""):
+    """the nine couplings for every Higgs doublet alone, with the inherited rule"""
+    P = point(key)
+    for y in map(float, x.split(",")):
+        L = [Real(key, y, float(v), s) for s in range(int(seeds))]
+        for H in P.higgs:
+            if only and str(H) not in only.split(","):
+                continue
+            med = lambda m: " ".join(f"{z:.0e}" for z in np.exp(np.median([np.log(np.array(l.values(m, {H: 1.})) + 1e-30) for l in L], 0)))
+            print(f"{key} x {y} v {v} Higgs {H} {'(1,2,2)' if round(float(P.p.b[H] @ P.g.all[4])) else '(4,2,1)'} ({'field' if P.p.br[H][6:].sum() < 0 else 'conjugate'}):", " | ".join(f"{m} {med(m)}" for m in PAIR), flush=True)
+
+
+def spread2(P, x, floor=1.5e3, loop=True, SC=0.):
+    """forces at one loop with the inherited masses, tree and one-loop part; multiplets of SU(4) x SU(2) x SU(2) as in build_loop20_forces"""
+    import build_loop20_forces as W
+    from build_nolock_hand import SM, A, above
+    p, g = P.p, P.g
+    if not hasattr(P, "tt"):
+        P.tt = {n: [[(P.T.options(q := p.f[i] + p.f[j], h := p.fr[i] + p.fr[j], 0, int(h[6:].sum())), P.least(q, h)) for j in B_] for i in A_] for n, (A_, B_) in P.I.items()}
+        P.mt, P.ml = W.pairs(g, W.Hol(p.b[P.on], p.br[P.on], 4)), W.pairs(g, P.O)
+    lx, le = -np.log(x), -np.log(ELL) if loop else 1e6
+    push = []
+    for (a, b), (_x, _y, t, real) in P.mt.items():
+        u = P.ml[a, b][2]
+        cost = np.minimum(np.where(t < 9, t * lx, 1e3), np.where(u < 9, u * lx + le, 1e3))
+        if cost.size:
+            push += [((g.slopes(a) if real else g.slopes(a) + g.slopes(b))[:3], q) for q in K.sizes(cost) if q > -1]
+    E8 = sum(((g.slopes(a) if x_ > y_ else g.slopes(b))[:3] * abs(x_ - y_) for (a, b), (x_, y_, _o, real) in P.mt.items() if any(a[5:]) and not real), np.zeros(3))
+    best = (99., 0, None, {})
+    for q in range(400, 880, 5):
+        MR = 10**(q / 50)
+        lv, lg = -np.log(MR / MS), np.log(MS / MR)
+        ms = {n: sorted(MS * np.exp(-K.sizes(np.array([[min([b * lv + k * lx for b, k in o] + ([z[0] * lv + z[1] * lx + le] if z else []), default=99.) for o, z in r] for r in t])))) if t and t[0] else [] for n, t in P.tt.items()}
+        a = np.array([A[0] * 5 / 3, A[1], A[2]]) - np.array([SM[0] * 5 / 3, SM[1], SM[2]]) / (2 * np.pi) * np.log(MR / 91.19)
+        for n, z in ms.items():
+            for w in z:
+                if w < MR:
+                    a -= 2 * np.array(SPLIT[n]) / (2 * np.pi) * np.log(MR / max(w, 91.19))
+        r3 = np.array([a[2], a[1], a[0] - 2 / 3 * a[2]]) - np.array(above()) / (2 * np.pi) * lg
+        for z, n in push:
+            r3 = r3 - z / (2 * np.pi) * min(lg, n)
+        r3 = K.strong(r3 - SC, E8, MR, MS)
+        if min(w for z in ms.values() for w in z) > floor and (r3.max() - r3.min()) / 2 < best[0]:
+            best = float((r3.max() - r3.min()) / 2), MR, r3.round(1).tolist(), {n: [f"{w:.0e}" for w in z] for n, z in ms.items()}
+    return best
+
+
+@functools.cache
+def scalars(k):
+    """push on 1/alpha of the scalars at their one-loop masses (stored by build_loop20), one Higgs and one breaker already counted"""
+    p, g = place(k, 0, 0)
+    out = np.zeros(3)
+    for z in pickle.load(open(f"local/loop20/masses_{k}_0_8_0.pkl", "rb")):
+        lab = np.round(g.all @ p.b[z["members"]].T).astype(int).T
+        for y in lab[(lab >= 0).all(1)]:
+            out += g.slopes(tuple(y))[:3] / 2 / (2 * np.pi) * np.log(5e17 / (np.sqrt(abs(z["m2"]) * .37) * 7.4e17))
+    return out
+
+
+def real(key="D20", x="0.17,0.3,0.6,1.0", sc="1"):
+    SC = scalars(KEYS[key][0]) if int(sc) else np.zeros(3)
+    print("push of the scalars", SC.round(2))
+    for y in map(float, x.split(",")):
+        b = spread2(point(key), y, SC=SC)
+        print(f"{key} x {y}: miss {b[0]:.2f} MR {b[1]:.1e} 1/alpha {b[2]} masses {b[3]}", flush=True)
+
+
+def doublets(P):
+    """tree-level masses of the doublets as fields of one hand (rows: those that give mass to up quarks; columns: to down quarks), and least (b, n) of the one-loop mixing of any two"""
+    p, H = P.p, P.higgs
+    if not hasattr(P, "mu"):
+        U, W = [h for h in H if p.br[h][6:].sum() < 0], [h for h in H if p.br[h][6:].sum() > 0]
+        half, mu, mix = np.r_[np.zeros(6, int), 3, 3, 3], {}, {}
+        for a in U:
+            for b in W:
+                q = p.b[a] - p.b[b]
+                mu[a, b] = P.T.options(q - np.round(q @ P.c) / 2 * P.c, p.br[a] - p.br[b] + 2 * half)
+        for a, b in itertools.combinations(H, 2):
+            q, h = p.b[a] - p.b[b], p.br[a] - p.br[b]
+            q = q - np.round(q @ P.c) / 2 * P.c
+            mix[a, b] = None
+            for k, L in enumerate(P.sums[:4]):
+                z = [(u, r) for u, r in L if P.Lat.has(-P.row(q + u, h + r, k))]
+                if z:
+                    n = min(P.O.after(q + u, h + r, k + 1) for u, r in z)
+                    mix[a, b] = k, 3 if n == 9 else int(n)
+                    break
+        P.mu = U, W, mu, mix
+    return P.mu
+
+
+def light(key="F20", x="0.3,0.6", v="5e-6", seeds="6", show_="1"):
+    """the Higgs that stays light: doublets without a tree-level mass, mixed by one-loop masses of the size the rules allow (generic numbers), lowest combination; then the nine couplings with it"""
+    P = point(key)
+    U, W, mu, mix = doublets(P)
+    H, v = P.higgs, float(v)
+    if int(show_):
+        print(key, "tree-level masses of the doublets, rows", U, "columns", W)
+        for a in U:
+            print("     ", a, [str(mu[a, b]).replace(" ", "") for b in W])
+    sz = lambda z, y: 0. if z is None else v**z[0] * y**z[1]
+    for y in map(float, x.split(",")):
+        res = {m: [] for m in PAIR}
+        for seed in range(int(seeds)):
+            L = Real(key, y, v, seed)
+            c = lambda: L.R.uniform(.5, 1.5) * L.R.choice([-1, 1])
+            T = np.array([[c() * max((v**b * y**n for b, n in mu[a, w]), default=0.) for w in W] for a in U])
+            u, s, vt = np.linalg.svd(T)
+            s = np.r_[s, np.zeros(max(T.shape))]
+            keep = [np.r_[u[:, i], np.zeros(len(W))] for i in range(len(U)) if s[i]**2 < ELL] + [np.r_[np.zeros(len(U)), vt[i]] for i in range(len(W)) if s[i]**2 < ELL]
+            B_, idx = np.array(keep), {h: i for i, h in enumerate(U + W)}
+            M2 = np.zeros((len(H), len(H)))
+            for h in H:
+                M2[idx[h], idx[h]] = c()
+            for (a, b), z in mix.items():
+                M2[idx[a], idx[b]] = M2[idx[b], idx[a]] = c() * sz(z, y)
+            _e, V = np.linalg.eigh(B_ @ M2 @ B_.T)
+            h = V[:, 0] @ B_
+            w = {q: float(h[idx[q]]) for q in H if abs(h[idx[q]]) > 1e-12}
+            out = {m: L.values(m, w) for m in PAIR}
+            for m in PAIR:
+                res[m].append(out[m])
+            big = sorted(w, key=lambda q: -abs(w[q]))[:4]
+            print(f"  x {y} seed {seed}: doublets left {len(keep)}; the light one", {q: round(w[q], 2) for q in big}, "|", " | ".join(f"{m} " + " ".join(f"{z:.0e}" for z in out[m]) for m in PAIR), flush=True)
+
+
+def redo(k, x="0.3,0.6", first="0", last="1000", target="1.0"):
+    """the sets of fewer(), one of each (kind, number of breakers, number of large ones, powers), with the inherited rule: forces; for the ones under TARGET the nine couplings of the best Higgs (largest least coupling)"""
+    k = int(k)
+    KEYS[f"list{k}"] = (k, 0, 0, None)
+    _names, out = pickle.load(open(K.D + f"few_{k}_0.pkl", "rb"))
+    _n, pts = pickle.load(open(K.D + f"every_{k}_0_0_3_0.pkl", "rb"))
+    p = place(k, 0, 0)[0]
+    rep, SC = {}, scalars(k)
+    for i, sub, _sig, l, _c, o, _m, b in sorted(out, key=lambda z: (z[7], z[3], -len(pts[z[0]][0]), z[0], z[1])):
+        rep.setdefault((l, len(sub), len(pts[i][0])), (i, sub, b))
+    print("content", k, "representatives", len(rep), flush=True)
+    for (l, _a, _b), (i, sub, b) in list(rep.items())[int(first):int(last)]:
+        P = Point(f"list{k}", (pts[i][0], list(sub), l))
+        for y in map(float, x.split(",")):
+            z = spread2(P, y, SC=SC)
+            print(l, "point", i, "on", len(P.on), "small", list(sub), f"x {y}: miss {z[0]:.2f} MR {z[1]:.0e} d {z[3].get('d', [])[:4]}", flush=True)
+            if z[0] < float(target):
+                NOW["now"] = P
+                L = Real("now", y, z[1] / MS, 0)
+                R = {H: [L.values(m, {H: 1.}) for m in PAIR] for H in P.higgs if p.br[H][6:].sum() < 0}
+                for H, r in sorted(R.items(), key=lambda q: -min(map(min, q[1])))[:2]:
+                    print("      Higgs", H, " | ".join(f"{m} " + " ".join(f"{q:.0e}" for q in w) for m, w in zip(PAIR, r, strict=True)), flush=True)
+
+
+def who(key="P42", x="0.6", v="6e-5", seeds="6", only="246,254,327,373,384,408,419"):
+    """does b go with t and tau with b: |V_tb|, |V_cs|, |V_us| at the scale MR and the quotients of down quarks and leptons, median and range over the seeds"""
+    y = float(x)
+    L = [Real(key, y, float(v), s) for s in range(int(seeds))]
+    for H in map(int, only.split(",")):
+        R = []
+        for l in L:
+            A, B_, E = (l.yukawa(m, {H: 1.}) for m in PAIR)
+            (ua, sa, _), (ub, sb, _), (_u, se, _) = (l.mp.svd_r(z) for z in (A, B_, E))
+            V = ua.T * ub                                                    # both kinds ordered from heavy to light
+            R.append([abs(float(V[0, 0])), abs(float(V[1, 1])), abs(float(V[2, 1])), *(float(sb[i] / se[i]) for i in range(3)), float(sa[1] / sa[0]), float(sb[0] / sa[0])])
+        R = np.array(R)
+        print(f"{key} x {y} Higgs {H}:", " | ".join(f"{n} {np.median(c):.2g} ({c.min():.1g} to {c.max():.1g})" for n, c in zip(("V_tb", "V_cs", "V_us", "b/tau", "s/mu", "d/e", "c/t", "b/t"), R.T, strict=True)), flush=True)
+
+
 if __name__ == "__main__":
-    dict(rule=rule, table=table, rank=rank, charge=charge, sift=sift, fewer=fewer, forces=forces, decay=decay, neutral=neutral, hierarchy=hierarchy, level=level, miss=miss, again=again)[sys.argv[1]](*sys.argv[2:])
+    dict(rule=rule, table=table, rank=rank, charge=charge, sift=sift, fewer=fewer, forces=forces, decay=decay, neutral=neutral, hierarchy=hierarchy, level=level, miss=miss, again=again, truth=truth, real=real, light=light, redo=redo, who=who)[sys.argv[1]](*sys.argv[2:])

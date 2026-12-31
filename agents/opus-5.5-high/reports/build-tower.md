@@ -1,3 +1,5 @@
+> **NOTA, 31 de diciembre de 2026 (integración 106).** Los tres valores del charm en S2 pueden estar encendidos a la vez con D = 0, pero queda un tamaño libre y la masa del charm no se fija (R17280, R17281, `build-charm2`).
+
 **Qué se ha construido:** la regla que dice, sin calcular integrales, qué peldaños permitidos por las cargas valen cero, y el cuarto peldaño (tres valores encendidos) con su número: exacto en una clase, por muestreo en otra.
 **Qué elección de modelo cambia:** en la cuerda S2, el quark up con tres valores existe para las dos familias ligeras. De 1224 términos por cargas quedan 670. Con S = 0,033 ese peldaño tiene el tamaño del charm. Contar solo por cargas da siempre un número mínimo demasiado optimista.
 **Qué es nuevo y qué es comprobación:** nuevos en este repositorio, la regla, N₃ y la cota para un valor repetido. Conocidas: la fórmula estrella-triángulo y las normalizaciones. **No** ha salido el término general ni la suma de la serie.

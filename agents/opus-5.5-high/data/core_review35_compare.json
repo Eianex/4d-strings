@@ -1,0 +1,68 @@
+{
+ "A": {
+  "each hand": 414,
+  "whole torus against their states, relative": 3.4047426446387587e-12
+ },
+ "B": {
+  "each hand": 280,
+  "whole torus against their states, relative": 1.930391967499421e-11,
+  "same list up to a rotation (five exact invariants)": true,
+  "different net charges, theirs and ours": [
+   560,
+   560
+  ]
+ },
+ "C": {
+  "each hand": 288,
+  "whole torus against their states, relative": 3.220914149386826e-10
+ },
+ "D": {
+  "each hand": 304,
+  "whole torus against their states, relative": 5.4069626245294684e-12,
+  "same list up to a rotation (five exact invariants)": true,
+  "different net charges, theirs and ours": [
+   256,
+   256
+  ]
+ },
+ "E": {
+  "each hand": 336,
+  "whole torus against their states, relative": 1.0976714693883084e-11
+ },
+ "C without the Gauss sign": {
+  "each hand": [
+   288,
+   360
+  ],
+  "whole torus, relative": 1.0000045109051203
+ },
+ "E without the Gauss sign": {
+  "each hand": [
+   336,
+   396
+  ],
+  "whole torus, relative": 1.0189105681255366
+ },
+ "B without the class shift": {
+  "each hand": [
+   272,
+   272
+  ],
+  "whole torus, relative": 9.614326768078085
+ },
+ "D without the two copies": {
+  "each hand": [
+   208,
+   208
+  ],
+  "whole torus, relative": 0.582263486290335
+ },
+ "D without the quarter phase": "their own check stops: ('D: half + exchange in E6^3; SU(6) at level 2, SU(5) at level 1', Fraction(-1, 4))",
+ "D without the sign of the quarter phase": {
+  "each hand": [
+   304,
+   304
+  ],
+  "whole torus, relative": 0.8267478020879838
+ }
+}

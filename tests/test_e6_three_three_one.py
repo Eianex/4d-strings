@@ -11560,3 +11560,52 @@ def test_r16240_r16344_integration_100() -> None:
     # core-lean4: the side of 12 built there is not a complete relativistic string
     lean = text("core_lean4")
     assert "failures 0/34" in lean and "failures 25/58" in lean
+
+
+def test_r16294_r16514_integration_101() -> None:
+    """Integration 101: the D = 8 strings, the costs without (O), the closure with the cost free."""
+    import json
+    from fractions import Fraction as Fr
+    from math import comb, factorial
+    from pathlib import Path
+
+    data = Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+
+    # content = 24 x cost and 2 x cost + k + kappa = 2, from the modes n = 1, 2, 3 of core-blind6
+    for k in range(4):
+        for kappa in range(3):
+            a, c = 1 - Fr(k + kappa, 2), 24 - 12 * Fr(k + kappa)
+            assert c == 24 * a
+            assert -(k + kappa) == -2 * (1 - a)
+            assert -c / 4 - 4 * (k + kappa) + 4 == -2 * (2 - a)
+            assert -2 * c / 3 - 9 * (k + kappa) + 12 == -2 * (3 - a)
+
+    # core-road2: three positions and SU(2) at level K; level 7 passes what does not use (O)
+    for level, cost, content in ((2, Fr(1, 2), 12), (4, Fr(1, 3), 8), (7, Fr(2, 9), Fr(16, 3))):
+        assert Fr(2, level + 2) == cost and 24 * cost == content
+        # own turn needs 1/(2a) <= k <= 2 - 2a: only cost 1/2 has room
+        assert (1 / (2 * cost) <= 2 - 2 * cost) == (cost == Fr(1, 2))
+    assert 3 + Fr(3 * 7, 7 + 2) == Fr(16, 3)
+    stored = (data / "core_road2.txt").read_text(encoding="utf-8")
+    assert "K=7: 2/9, 16/3, room 0" in stored and "missing 20/9" in stored
+
+    # core-real8: five strings with one payment, T1 = 0, and b k2 = 12 N
+    real = json.loads((data / "core_real8.json").read_text(encoding="utf-8"))
+    blob = json.dumps(real)
+    assert blob.count('"b k2 = 12 N in all": true') >= 5
+    assert '"T1 = 0": false' not in blob and '"b k2 = 12 N in all": false' not in blob
+
+    # one family of doublets: S5/5! = tr C^3 tr W^2 / (3! 2!), the unpaid 1/12
+    colour, weak = (1, 1, -2), (1, -1)
+    fifth = Fr(sum((x + y) ** 5 for x in colour for y in weak), factorial(5))
+    cubes, squares = sum(x**3 for x in colour), sum(y**2 for y in weak)
+    trace5 = 2 * sum(x**5 for x in colour)
+    assert fifth == Fr(trace5 + comb(5, 2) * cubes * squares, 120)
+    assert Fr(comb(5, 2), 120) == Fr(1, 12)
+
+    # joined weak force: 4 (3,2) + (3b,3) has balanced colour and no net doublets
+    assert 4 * 2 - 1 * 3 - 5 == 0 and 4 * 1 - 1 * 4 == 0
+
+    # core-review35: the second program agrees
+    check = (data / "core_review35_compare.json").read_text(encoding="utf-8")
+    assert "280" in check and "304" in check

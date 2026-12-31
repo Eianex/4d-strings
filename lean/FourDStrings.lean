@@ -83,4 +83,7 @@ import FourDStrings.Math.FiniteShtuka
 import FourDStrings.TwoCodes
 import FourDStrings.GluedGap
 import FourDStrings.CoreLaw
+import FourDStrings.CorePush
+import FourDStrings.CoreNorms
+import FourDStrings.CoreLawFinal
 import FourDStrings.SharedCharge

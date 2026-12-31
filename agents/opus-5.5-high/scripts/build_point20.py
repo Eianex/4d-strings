@@ -1,0 +1,288 @@
+# ruff: noqa: E501, E731, E741, N803, N806
+r"""build-point20: one point of D20 (10:0) or its twins (9:0, 11:0) with forces and families at once (report build-point20.md)
+
+Needs build_fam20.py (same folder), build_nolock.py and build_loop20_forces.py (branch build-nosusytop) and their inputs in local/nolock and local/loop20.
+
+anomaly          : sum of charges for each force, all generators of the rules of order three
+rules K          : conditions (a), (b), (c) on all rules of order three of content K; the points left go to rules_K.pkl
+chance K         : condition (a) with random charges for the same fields
+cut              : the mass matrix of u at the 48-field point, with and without the products of three large scalars
+families K       : nine masses without breakers for every point of rules_K.pkl, all smaller sets of breakers
+judge K X        : (d), (e) for the points left
+"""
+import collections
+import itertools
+import pickle
+import sys
+
+import build_fam20 as F
+import build_nolock as K
+import numpy as np
+from sixth_susy_parity import coordinates
+
+C = collections.Counter
+NAMES = {"F": "(4b,2,1;1)", "~F": "(4,2,1;1)", "Fc": "(4,1,2;1)", "~Fc": "(4b,1,2;1)", "6": "(6,1,1;1)", "H": "(1,2,2;1)", "8": "(1,1,2;8b)", "28": "(1,1,1;28)", "70": "(1,1,1;70)", "622": "(6,2,2;1)"}
+
+
+class Rules:
+    def __init__(self, k):
+        self.k = int(k)
+        self.p, self.g = p, g = F.place(self.k, 0, 0)
+        A = np.vstack([p.f, p.b])
+        E_, f = coordinates(A, g.all)
+        self.B = K.kernel(f(g.all), len(E_), 3)
+        Q = f(A) @ self.B.T % 3
+        self.Qf, self.Qb = Q[:len(p.f)], Q[len(p.f):]
+        by = {g.name(l): [i for i, _ in v] for l, v in g.by.items()}
+        self.kind = {n: np.array(by.get(m, []), int) for n, m in NAMES.items()}
+        co = np.array(list(itertools.product(range(3), repeat=len(self.B))))
+        self.co = co[co[np.arange(len(co)), np.argmax(co != 0, 1)] == 1]
+        H8 = np.abs(p.b @ g.H.T).max(1) < 1e-6
+        self.H = np.array([h for h in p.B["H_u"] if H8[h]])
+        self.H22 = np.array([h for h in self.H if abs(p.b[h] @ g.all[4]) > .5])
+
+
+def left(q, a, b):
+    """charges of the a that find no opposite partner among the b, and of the b"""
+    x, y = C(q[a].tolist()), C((-q[b] % 3).tolist())
+    return sorted((x - y).elements()), sorted((-z) % 3 for z in (y - x).elements())
+
+
+def real(q, a):
+    x = C(q[a].tolist())
+    return [1] * max(0, x[1] - x[2]) + [2] * max(0, x[2] - x[1])
+
+
+def match(f, c):
+    x, y = C(f), C((-z) % 3 for z in c)
+    return sum((x & y).values())
+
+
+def families(q, R, qH):
+    """how many families find Q u H and Q d H* with a Higgs without charge; F left, Fc left, 6 left"""
+    f, _ = left(q, R.kind["F"], R.kind["~F"])
+    c, _ = left(q, R.kind["Fc"], R.kind["~Fc"])
+    six = real(q, R.kind["6"])
+    return match(f, c) if (qH == 0).any() else 0, f, c, six
+
+
+def anomaly():
+    for k in (10, 9, 11):
+        R = Rules(k)
+        rows = [(np.round(R.p.f @ R.g.all[i]).astype(int)**2) @ R.Qf % 3 for i in (0, 3, 4, 5)]
+        print("content", k, {n: len(v) for n, v in R.kind.items()}, "| rules", len(R.co), "| SU(4), SU(2)L, SU(2)R, SU(8) for each generator", [r.tolist() for r in rows], "equal:", all((r == rows[0]).all() for r in rows), flush=True)
+
+
+def rules(k, keep="1"):
+    R = Rules(k)
+    n, six_a, six, fam = C(), C(), C(), C()
+    good = []
+    QF, QH = R.Qf @ R.co.T % 3, R.Qb[R.H22] @ R.co.T % 3
+    for r in range(len(R.co)):
+        q = QF[:, r]
+        m, f, c, s6 = families(q, R, QH[:, r])
+        n["rules"] += 1
+        n["families matched", m] += 1
+        six[len(s6)] += 1
+        if m >= 3:
+            six_a[len(s6)] += 1
+            fam[tuple(f), tuple(c)] += 1
+            good.append(r)
+    print("content", k, dict(n)), print("   coloured (6,1,1) left: all rules", sorted(six.items()), "| with (a)", sorted(six_a.items()))
+    print("   charges of F and Fc left with (a)", fam.most_common(8), flush=True)
+    if int(keep):
+        pickle.dump(R.co[good], open(f"local/loop20/rules_{k}.pkl", "wb"))
+
+
+def chance(k, many="29524"):
+    R, G = Rules(k), np.random.default_rng(1)
+    n, z = C(), 0
+    for _ in range(int(many)):
+        q = np.zeros(len(R.p.f), int)
+        for v in R.kind.values():
+            q[v] = G.integers(0, 3, len(v))
+        m, *_ , s6 = families(q, R, G.integers(0, 3, len(R.H22)))
+        n[m >= 3] += 1
+        z += m >= 3 and not s6
+    print("content", k, "random charges: (a) in", n[True], "of", sum(n.values()), "| and no (6,1,1) left", z, flush=True)
+
+
+def points(k, part="0", parts="1"):
+    """(b) a first-order top on the light families with a Higgs field without charge; (c) D = 0 on the diagonal, small sets of breakers with their mirror, only our forces and SU(8), no U(1); then nine masses without breakers (exact charges, breakers allowed in the masses of the pairs)"""
+    from scipy.optimize import linprog
+    k = int(k)
+    R, s = Rules(k), F.Sift(int(k))
+    p, g = R.p, R.g
+    co = pickle.load(open(f"local/loop20/rules_{k}.pkl", "rb"))[int(part)::int(parts)]
+    tp = K.Top(p, g)
+    chi = p.fr[:, 6:].sum(1) == 3
+    tp.ok = [o & (chi[A_][:, None] & chi[J][None]) for (A_, J), o in zip(tp.I, tp.ok, strict=True)]
+    al, _ = p.neutral()
+    no = np.abs(p.b[al] @ g.all.T).max(1) < 1e-6
+    on0, ch = al[no], al[~no]
+    base = np.vstack([p.S, g.H])
+    n, out, first, seen = C(), [], tp.t, set()
+    n["rules with (a)"] = len(co)
+    for c in co:
+        qf, qb = R.Qf @ c % 3, R.Qb @ c % 3
+        lab = {(tuple(np.round(p.b[h] @ g.all.T).astype(int)), h) for h in R.H22 if qb[h] == 0}
+        if not lab:
+            n["no Higgs"] += 1
+            continue
+        tp.t = [z for z in first if qb[z[2]] == 0]
+        tp.H = sorted({z[2] for z in tp.t})
+        if not tp.H or tp.size([((qf[A_][:, None] + qf[J][None]) % 3 == 0) * 1. for A_, J in tp.I]) < .2:
+            continue
+        n["(b) first-order top"] += 1
+        on = g.zero(on0[qb[on0] == 0])
+        if not len(on):
+            continue
+        n["(c1) D = 0 with something on"] += 1
+        _U, S_, Vt = np.linalg.svd(p.b[on])
+        perp = Vt[(S_ > 1e-6).sum():]
+        got = False
+        s.cf, s.cb = qf, qb
+        nine = False
+        sig = set()
+        for m in range(2, len(ch) + 1):
+            for sub in itertools.combinations(ch.tolist(), m):
+                t = tuple(sorted({(int(s.rb[j]), int(qb[j])) for j in sub}))
+                if len({r for r, _ in t}) < 2 or t in sig:
+                    continue
+                r = linprog(np.zeros(m), A_eq=perp @ p.b[list(sub)].T, b_eq=np.zeros(len(perp)), bounds=[(1, 9)] * m, method="highs")
+                if r.x is None:
+                    continue
+                every = np.r_[on, sub].astype(int)
+                if np.linalg.matrix_rank(np.vstack([base, p.b[every]]), tol=1e-6) < 22 or int((np.abs(p.s.roots @ p.b[every].T).max(1) < 1e-6).sum()) != 64:
+                    continue
+                got = True
+                sig.add(t)
+                table(s, sub)
+                for h, (o, many) in s.orders().items():
+                    if max(max(y) for y in o) == 0:
+                        nine = True
+                        out.append((tuple(on.tolist()), sub, h, many, tuple(c.tolist()), len(real(qf, R.kind["6"]))))
+        n["(c2) breakers with mirror, only our forces"] += got
+        n["(a) again with the breakers: nine masses without v"] += nine
+        if nine:
+            seen.add(tuple(on.tolist()))
+    n["different sets of scalars"] = len(seen)
+    pickle.dump(out, open(f"local/loop20/nine_{k}_{part}.pkl", "wb"))
+    print("content", k, "part", part, "of", parts, dict(n), "| (6,1,1) left in the last ones", sorted(C({(z[0], z[5]) for z in out} and [y for _, y in {(z[0], z[5]) for z in out}]).items()), "| sets of breakers", len({(z[0], z[1]) for z in out}), "of sizes", C(len(z[1]) for z in {(z[0], z[1]) for z in out}), flush=True)
+
+
+def table(s, sub):
+    """least number of breakers for each (charge of the third right generator, finite charge)"""
+    one = {(int(sg * s.rb[i]), int(sg * s.cb[i] % 3)) for i in sub for sg in (1, -1)}
+    sums, at = {(0, 0)}, {(0, 0): 0}
+    for b in range(1, 7):
+        sums = {(r + a, (q + z) % 3) for r, q in sums for a, z in one}
+        for z in sums:
+            at.setdefault(z, b)
+    s.T = np.full((13, 3), 99)
+    for (r, q), b in at.items():
+        if abs(r) <= 6:
+            s.T[r + 6, q] = b
+
+
+def short(P, i, j):
+    """the products that build_loop20 lists: up to four large scalars without breakers, up to two with one or two breakers; tree part, one-loop part"""
+    p, T = P.p, P.T
+    q, h = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
+    tree = [z for z in T.options(q, h, 0, int(h[6:].sum())) if z[1] <= (2 if z[0] else 4)]
+    n = P.O.least(q, h)
+    loop = [(0, n)] if n < 9 else [(b, m) for b in (1, 2) if (m := min((P.O.after(q + a, h + r, b) for a, r in P.sums[b]), default=9)) < 9]
+    return tree, loop
+
+
+def cut(x="0.6"):
+    """the disagreement on the 48-field point: the matrix of u entry by entry with both lists, then the forces with both"""
+    P, x = F.point("D20"), float(x)
+    p, (A, B_) = P.p, P.I["u"]
+    for i in A:
+        for j in B_:
+            q, h = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
+            print("  u", int(i), "with", int(j), "| all products (breakers, large): tree", P.T.options(q, h), "loop", P.least(q, h), "| list of build_loop20: tree", short(P, i, j)[0], "loop", short(P, i, j)[1])
+    SC = F.scalars(10)
+    for nm in ("all products", "list of build_loop20"):
+        for loop in (True, False):
+            z = F.spread2(P, x, SC=SC, loop=loop)
+            print("  ", nm, "one-loop masses" if loop else "tree only", f"x {x}: miss {z[0]:.2f} MR {z[1]:.1e}", {n: v[:3] for n, v in z[3].items()}, flush=True)
+        for n, (I, J) in P.I.items():
+            for a, i in enumerate(I):
+                for b, j in enumerate(J):
+                    t, l = short(P, i, j)
+                    P.tt[n][a][b] = t, min(l, key=lambda z: z[0] * 13 + z[1] * .5) if l else None
+
+
+def quick(R, s, c, sub, A0):
+    """first sieve of the forces: pairs with b breakers at M v^b (tree) or 0.0023 M v^b, the rest at M; least miss over MR"""
+    from build_nolock_hand import SM
+    A1, SC, ab = A0
+    qf = R.Qf @ c % 3
+    s.cf, s.cb = qf, R.Qb @ c % 3
+    table(s, sub)
+    g = R.g
+    b = {n: [int(round(z)) for z in K.sizes(np.minimum(s.matrix(I, J), 9.)) if z > -1] if len(J) else [] for n, (I, J) in s.I.items()}
+    push, E8 = np.zeros(3), np.zeros(3)
+    for l, v in g.by.items():                                              # what finds no partner above MR
+        cb = (*l[:3][::-1], l[3], l[4], *l[5:][::-1])
+        if l > cb:
+            continue
+        i, j = [z for z, _ in v], [z for z, _ in g.by.get(cb, [])]
+        if l == cb:
+            push += g.slopes(l)[:3] * len(real(qf, np.array(i, int)))
+        else:
+            x, y = left(qf, np.array(i, int), np.array(j, int))
+            k = min(len(x), len(y))
+            push += (g.slopes(l) + g.slopes(cb))[:3] * k
+            if any(l[5:]):
+                E8 += (g.slopes(l) if len(i) > len(j) else g.slopes(cb))[:3] * abs(len(i) - len(j))
+    best = (99., 0., 0)
+    for e in (1., F.ELL):
+        for q in np.arange(9.5, 14.6, .1):
+            MR = 10**q
+            v, lg = MR / F.MS, np.log(F.MS / MR)
+            a = np.array([A1[0] * 5 / 3, A1[1], A1[2]]) - np.array([SM[0] * 5 / 3, SM[1], SM[2]]) / (2 * np.pi) * np.log(MR / 91.19)
+            low = 1e20
+            for n, z in b.items():
+                for w in z:
+                    if w:
+                        m = F.MS * e * v**w
+                        low = min(low, m)
+                        if m < MR:
+                            a -= 2 * np.array(F.SPLIT[n]) / (2 * np.pi) * np.log(MR / max(m, 91.19))
+            if low < 1e3:
+                continue
+            r = np.array([a[2], a[1], a[0] - 2 / 3 * a[2]]) - ab / (2 * np.pi) * lg - push / (2 * np.pi) * lg - SC
+            r = K.strong(r, E8, MR, F.MS)
+            best = min(best, (float(r.max() - r.min()) / 2, MR, e))
+    return best
+
+
+def sieve(k, target="1.0"):
+    """quick() for every set of points(k)"""
+    from build_nolock_hand import A, above
+    k = int(k)
+    R, s = Rules(k), F.Sift(k)
+    A0 = np.array(A), F.scalars(k) if k != 11 else np.zeros(3), np.array(above())
+    out, n = {}, C()
+    for part in range(10):
+        for on, sub, h, _many, c, six in pickle.load(open(f"local/loop20/nine_{k}_{part}.pkl", "rb")):
+            out.setdefault((on, sub), [c, six, []])[2].append(h)
+    got = []
+    for (on, sub), (c, six, h) in out.items():
+        z = quick(R, s, np.array(c), sub, A0)
+        n["sets"] += 1
+        n["(6,1,1) left", six] += 1
+        n["miss by halves", min(8, int(2 * z[0]))] += 1
+        got.append((z, on, sub, c, six, h))
+    got.sort(key=lambda z: z[0][0])
+    pickle.dump(got, open(f"local/loop20/sieve_{k}.pkl", "wb"))
+    print("content", k, dict(sorted(n.items(), key=str)))
+    for z in got[:12]:
+        print("   miss", round(z[0][0], 2), f"MR {z[0][1]:.0e} factor {z[0][2]:.4f}", "| large", len(z[1]), "small", z[2], "| (6,1,1) left", z[4], flush=True)
+
+
+if __name__ == "__main__":
+    dict(anomaly=anomaly, rules=rules, chance=chance, points=points, cut=cut, sieve=sieve)[sys.argv[1]](*sys.argv[2:])

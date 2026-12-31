@@ -143,12 +143,13 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 **La intento deducir. Sale.** Primero t → 0 con s fijo, fuera de los polos en s. Después el coeficiente principal en s de ese residuo.
 
 1. **A orden cero, una partícula sin masa de giro j tira como (ε·p)^j G**, con G una matriz hermítica en las cuerdas H de esa masa. Otra forma no aguanta ε → ε + q. En particular, el campo B y los giros mixtos no tiran a ese orden.
-2. Hay un número finito de partículas sin masa (4). El residuo es un *polinomio* en x = p₁·p₂. Con J el giro mayor, su primer término es x^J Q, con Q = Σ_a G_a ⊗ G_a.
+2. Hay un número finito de partículas sin masa (4). Las de giro entero dan un residuo que es un *polinomio* en x = p₁·p₂. Con J el giro mayor, su primer término es x^J Q, con Q = Σ_a G_a ⊗ G_a. *Las de giro semientero van aparte, en el punto 8.*
 3. La relatividad pide que Σ G_a p^(J−1) se conserve. Si J ≥ 3, los tensores P k′ y k′k′ son independientes y dan G₁A = 0. Luego G_b G_a = 0 para todo a, G_a² = 0, y G_a = 0. **J ≤ 2.**
 4. Si J = 2, P y k′ son independientes: (G_b ⊗ 1 − 1 ⊗ G_b) A = 0. En t → 0, (G_b ⊗ 1 − 1 ⊗ G_b) Q = 0.
 5. De ahí G_b G_a = Σ c_ba^c G_c, con c_ba^c = c_bc^a. Con G hermíticas, *conmutan*. Se diagonalizan a la vez: cada cuerda i lleva un vector g_i, y g_i = g_j o g_i·g_j = 0.
-6. **H se parte en mundos.** Nuestro gravitón tira de toda cuerda (9), así que g_i ≠ 0. En cada mundo Q = |g|² × 1. El determinante es un polinomio en s con primer coeficiente no nulo: **invertible salvo en un número finito de s.**
-7. Un T′ entre mundos haría pasar una pareja que choca a otra que no choca: es cero. Dentro de cada mundo vale lo de arriba. ∎
+6. **H se parte en mundos.** Nuestro gravitón tira de toda cuerda (9, por R15421; o por 7 y 12, porque a orden cero la unión es ∂X⁺∂̄X⁺ por la identidad), así que g_i ≠ 0. En cada mundo Q = |g|² × 1. El determinante es un polinomio en s con primer coeficiente no nulo: **invertible salvo en un número finito de s.**
+7. Un T′ entre mundos haría pasar una pareja que choca a otra que no choca: es cero. Dentro de cada mundo vale lo de arriba.
+8. **Giro semientero, esbozado.** Una de giro 3/2 crece como x^(3/2), menos que x²: no toca el primer coeficiente. Una de 5/2 o más daría una carga conservada q, y q q† sería un tirón como los del punto 3: (q q†)² = 0 y q = 0. *Es la parte menos escrita.* ∎
 
 *No supongo un solo gravitón ni que falten los de giro mayor.* Esto mejora R15320 y R15321: allí se pedía que los tirones conmutaran.
 
@@ -176,31 +177,35 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 ## 7. Texto para core-law4
 
-*No he tocado ese archivo. Se suma a los cambios de core-review19, sección 6, y core-measured, sección 7.*
+*No he tocado ese archivo. Los textos encajan en la edición limpia de la integración 95.*
 
-**Condición 4, texto entero:**
+**Tabla 1.1, condición 4, columna «Dicho exacto»:**
 
-> X y un resto ajeno a X, *también después de los descartes: lo que se descarta y los sectores nuevos no tocan ∂X*. Por debajo de cada energía el resto tiene un número finito de estados; *así hay un número finito de cuerdas de cada masa, también de masa cero*. Si hay varios vacíos, se mira el mundo de nuestro quark.
+> X y un resto ajeno a X, *también después de los descartes: lo que se descarta y los sectores nuevos no tocan ∂X*. Por debajo de cada energía el resto tiene un número finito de estados; *así hay un número finito de cuerdas de cada masa, también de masa cero*. Si hay varios vacíos, se mira el mundo de nuestro quark
 
-**Condición 10, fuera de la lista. Texto entero:**
+**Debajo de la tabla, punto «La 10, fuera de la lista». Texto entero:**
 
-> *Deducido (R15240, R15241, R15505, R15506):* la gravedad no lee un segundo giro. Basta que el residuo del polo de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, sin suponer un solo gravitón. A mano, un autor.
+> **La 10, fuera de la lista.** *Deducido (R15240, R15241, R15505, R15506):* la gravedad no lee un segundo giro. Basta que el residuo del choque de frente se pueda invertir en un abierto de energías, para cada masa. Eso sale de la 2, la 3, la 4, la 5 y la 9, con la gravedad como vibración (7), y sin suponer un solo gravitón. Si hay varios mundos, la prueba se hace dentro de cada uno. A mano, un autor.
 
-**Sección 1.1, último punto.** Donde dice «y algo así va por un solo lado», añadir:
+**Punto «Quién hace qué en el paso 1».** Añadir al final:
 
-> *(R15501 a R15504: con torres completas de X, y contando lo que no se ve a orden principal).*
+> *La extracción está en core-repair1 (R15500 a R15504): usa torres completas de X y cuenta lo que no se ve a orden cero. Vale para todo D ≥ 4.*
 
-**Sección 5, «Las tres juntas devuelven la premisa 3 en la forma del cono de luz».** Sustituir por:
+**Sección 5, punto «Las tres juntas devuelven…». Sustituir por:**
 
-> **Las tres no son la premisa 3 escrita de otro modo.** La 12 pide una unión local y fija con un gravitón de longitud pequeña no nula. La gravedad ve solo la suma de los lados. *Al añadir la extracción por modos y la conservación en los choques,* se reconstruyen el giro y el empujón de cada lado sobre las torres de cuerdas físicas. La forma para todos los observadores no está probada, y no se usa.
+> **Las tres no son la premisa 3 escrita de otro modo.** La 12 pide una unión local y fija con una cuerda corta de p⁺ no nulo. La gravedad ve solo la suma de los lados. *Al añadir la extracción por modos y la conservación en los choques,* se reconstruyen el giro y el empujón de cada lado sobre las cuerdas físicas. Que valga para todos los observadores no está probado, y no se usa.
 
 **Sección 6, fila «Cae la lista de operadores de core-review18, 2.1».** Poner «Cae la extracción de core-repair1, secciones 1 a 3».
 
+**Nota de Astra, al principio.** Las cuatro juntas se quedan como están escritas, y se añade debajo:
+
+> *Escritas en core-repair1, sin leer por ella:* la 1 y la 4, aceptadas; la 2 y la 3, deducidas a mano. Ninguna pasa a la lista.
+
 **Sección 8, punto 1.** Sustituir por:
 
-> **Falta que Astra lea core-repair1.** Ha leído core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2, *y solo eso.* Es favorable al mecanismo y pidió cuatro juntas, que están escritas allí.
+> **Falta que Astra lea core-repair1.** Hasta hoy ha leído core-partner 1.2, core-review18 sección 2 y core-lasttwo 1.2, *y solo eso.*
 
-**Recuento: 12 condiciones, 9 impuestas y 3 extrapoladas.** *No pasa a 13.* La 4 tiene un trozo más a la vista.
+**Recuento: 12 condiciones, 9 impuestas y 3 extrapoladas.** *No pasa a 13.* La 4 tiene un trozo más a la vista. *La condición 13 se discute en otro informe; aquí no la toco.*
 
 ## 8. Registro propuesto
 
@@ -212,7 +217,7 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 | R15503 | No field of weight 1 invisible at leading order returns at first order: a mixed one vanishes, and a one-sided one without charge would already give a pole in eps.p at leading order | symbolic, by hand; example by code |
 | R15504 | Invisible fields of weight 2 are derivatives of weight 1 fields, (1,1) fields without zero mode, and pairs dX S with cancelling charges; the first are absorbed exactly as local fields T C and C, the second leave nothing visible, the third vanish by varying the mass | symbolic, by hand; identities on 575 strings by code |
 | R15505 | Sufficient condition for P5': the residue of the forward pole is invertible on an open set of s for each mass; two nearby angles are enough | symbolic, by hand |
-| R15506 | That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string: leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number | symbolic, by hand; small matrices by code |
+| R15506 | That condition follows from tree poles, finitely many strings of each mass including zero, positive norms, D >= 4, relativity and the pull of gravity on every string (half-integer spin exchange only sketched): leading pulls of spin 3 or more vanish, spin 2 pulls commute and split strings into worlds, and inside each world the leading residue is a positive number | symbolic, by hand; small matrices by code |
 | R15507 | The 18 and 69 of R15180 are columns of an ansatz, 3 + 3 x 5 and 4 + 3 x 19 + 8, not independent operators nor a completeness theorem; eight columns with derivatives of mixed fields are redundant by parts | symbolic, count by code |
 
 **Dependencias:** R15501 y R15502 de R15500; R15503 y R15504 de R15502; R15505 de R15240; R15506 de R15505. Libres: R15508 a R15519.
@@ -221,14 +226,14 @@ El mismo argumento quita toda parte simétrica sin traza de K en D > 4. Queda la
 
 - **R15180:** «69 local operators» pasa a «69 columns of an ansatz»; la prueba es ahora R15502.
 - **R15181, R15187:** añadir R15505 y R15506. **R15241:** el paso 1 es R15506.
-- **R15186, R15204:** quitar «returns premise 3 in light-cone form»; texto de la sección 7.
+- **R15186, R15204:** matizar «returns premise 3 in light-cone form»; texto de la sección 7.
 - **R15320, R15321:** «superseded in the proof by R15506».
 - **R15080 a R15082:** dependen además de R15500, R15502 y R15504.
 
 ## 9. Límites
 
 1. Un autor, y todo lo general está a mano. Nadie lo ha leído.
-2. **Donde lo atacaría yo:** 2.3, punto 1 (que las dos manos del gravitón separen giro y fase), y 4, punto 1 (que a orden cero solo haya (ε·p)^j G).
+2. **Donde lo atacaría yo:** 2.3, punto 1 (que las dos manos del gravitón separen giro y fase), y 4, puntos 1 y 8 (que a orden cero solo haya (ε·p)^j G, y las de giro semientero).
 3. *Tomado sin rehacer:* la expansión en ε y las coordenadas de core-partner, que P5 obliga a llevar ε·p a primer orden (R15181), la identidad de Ward, y el cierre de R14460 y R15183.
 4. El programa usa un plano y bosones libres por dentro. *Comprueba signos y ejemplos, no los lemas.*
 5. Orden más bajo, tres cuerdas. No he mirado el resto de core-law4.

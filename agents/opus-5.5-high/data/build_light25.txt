@@ -1,0 +1,83 @@
+# build-light25: outputs of build_light25.py
+## sets 8,5,4,0,9 (M=9,1,0,3)
+string (9, 1, 0, 3) 8,5,4,0,9 x 0.37 SO(8) exponent 27.0 | pairs to choose from, the light Higgs pair out: {'3(-2/6)': 11, '2(3/6)': 11, 'Q(1/6)': 2} | no light pair: miss 6.42 | and the rest at the string: 7.25
+rest at x^n | light pairs at the scale of SU(8) | contents 432 | below 0.5: 0 below 1: 0 | choices of pairs below 0.5: 0 of 16777216 = 0.0e+00
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): []
+rest at x^n | light pairs at the m | contents 432 | below 0.5: 3 below 1: 4 | choices of pairs below 0.5: 29205 of 16777216 = 1.7e-03
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): [(0.34, (3, 0, 2), np.float64(15.4), '5e+09', '5e+09'), (0.33, (4, 1, 2), np.float64(13.4), '7e+09', '7e+09'), (0.39, (5, 2, 2), np.float64(12.5), '2e+10', '2e+10')]
+rest at x^n | light pairs at the sqrt(m M) | contents 432 | below 0.5: 0 below 1: 0 | choices of pairs below 0.5: 0 of 16777216 = 0.0e+00
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): []
+rest at the string | light pairs at the scale of SU(8) | contents 432 | below 0.5: 0 below 1: 0 | choices of pairs below 0.5: 0 of 16777216 = 0.0e+00
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): []
+rest at the string | light pairs at the m | contents 432 | below 0.5: 1 below 1: 4 | choices of pairs below 0.5: 3630 of 16777216 = 2.2e-04
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): [(0.49, (4, 1, 2), np.float64(15.1), '7e+09', '7e+09')]
+rest at the string | light pairs at the sqrt(m M) | contents 432 | below 0.5: 0 below 1: 0 | choices of pairs below 0.5: 0 of 16777216 = 0.0e+00
+    (miss, ['3(-2/6)', '2(3/6)', 'Q(1/6)'] , 1/alpha, m, mass of the light pairs): []
+## seek 8,5,4,0,9 .37 3
+string (9, 1, 0, 3) 8,5,4,0,9 singlets 37 | couplings that obey the linear rules 349 | group of the singlets, the pairs and W: orders [0, 0, 0, 0, 0, 0, 0, 3] | W [0, 0, 0, 0, 0, 0, 0, 1]
+  parities (even fields): [24, 24] | x .37 SO(8) exponent 24.0 load 5.0 | kinds that only SU(8) can weigh {'1(3/6)': 16.0}
+  rules 4374 | different results 408
+  results with D = 0 and all seven U(1) broken: 154
+  (miss, 1/alpha, m), light by the rule as (at m, never); brake: SO(8) if all its matter weighs, else SU(8)
+    0.62 15.9 6e+09 no parity Higgs by the rule sets 3 {'3(-2/6)': (3.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (24, 0)}
+    0.68 16.4 4e+09 no parity Higgs by hand sets 3 {'3(-2/6)': (2.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (24, 0)}
+    1.08 13.9 5e+10 no parity Higgs by the rule sets 1 {'3(-2/6)': (5.0, 0.0), '2(3/6)': (2.0, 1.0), 'Q(1/6)': (1.0, 1.0), 'SO(8)': (24, 0)}
+    1.47 14.4 3e+10 no parity Higgs by the rule sets 3 {'3(-2/6)': (4.0, 0.0), '2(3/6)': (3.0, 0.0), 'Q(1/6)': (1.0, 1.0), 'SO(8)': (40, 0)}
+    1.91 18.8 8e+09 no parity Higgs by the rule sets 3 {'3(-2/6)': (1.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (24, 0)}
+    1.91 18.8 8e+09 no parity Higgs by hand sets 6 {'3(-2/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (8, 0)}
+    1.91 18.8 8e+09 no parity Higgs by the rule sets 3 {'3(-2/6)': (1.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (32, 0)}
+    1.91 18.8 8e+09 parity Higgs by the rule sets 3 {'3(-2/6)': (1.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (32, 0)}
+    1.91 18.8 8e+09 parity Higgs by the rule sets 3 {'3(-2/6)': (1.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (32, 0)}
+    1.91 18.8 8e+09 no parity Higgs by hand sets 3 {'3(-2/6)': (1.0, 0.0), 'Q(1/6)': (2.0, 0.0), 'SO(8)': (24, 0)}
+    1.91 18.8 8e+09 no parity Higgs by hand sets 3 {'3(-2/6)': (1.0, 0.0), 'Q(1/6)': (1.0, 1.0), 'SO(8)': (40, 0)}
+    1.91 18.8 8e+09 no parity Higgs by the rule sets 3 {'3(-2/6)': (1.0, 0.0), '2(3/6)': (1.0, 0.0), 'Q(1/6)': (1.0, 1.0), 'SO(8)': (40, 0)}
+  best with all SO(8) matter heavy:
+    (6.401607874809429, 21.6, '3e+06', 'no parity', 'Higgs by the rule', 'sets', 12, {'2(3/6)': (1.0, 0.0)})
+    (6.401607874809429, 21.6, '3e+06', 'no parity', 'Higgs by hand', 'sets', 12, {})
+    (6.4994808041548495, 19.6, '2e+07', 'no parity', 'Higgs by the rule', 'sets', 2, {'3(-2/6)': (1.0, 0.0), '2(3/6)': (2.0, 0.0)})
+    (6.575524545073673, 20.9, '6e+06', 'no parity', 'Higgs by hand', 'sets', 24, {'3(-2/6)': (1.0, 0.0)})
+
+real	0m21.606s
+user	0m20.838s
+sys	0m0.266s
+## live 8,5,4,0,9 3,1,2,24 3
+RULE [1, 0, 1, 2, 2, 0, 1, 1] 
+   values 14 rank 7 | least size 0.52 | what is left [12] W [4] | (superpotential, only m, never): {'1(3/6)': (16.0, 0.0, 16.0), '3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)} | SO(8) matter that weighs 48 or at m 16 of 72 | (89, 274, 285, 291, 302, 309, 310, 313, 314, 347, 356, 359, 364, 376)
+   powers of the values {'1(3/6)': {3: 8.0, 4: 8.0}, '3(-2/6)': {1: 5.0, 3: 1.0, 5: 1.0, 7: 4.0}, '2(3/6)': {1: 7.0, 3: 3.0, 5: 1.0, 7: 1.0}, 'Q(1/6)': {7: 2.0}} | never {'1(3/6)': 16.0} | SU(8) pairs {(0, 0, 1, 0, 0, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 6, 2], (0, 0, 0, 0, 1, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 2, 6]} load 7.0 | size 0.52
+   brake x^(8/6) miss 0.62 1/alpha 16.6 m 1.1e+10 M 4.6e+17 SU(8) at 1e+15
+   brake x^(13/6) miss 0.37 1/alpha 16.3 m 8.3e+09 M 4.6e+17 SU(8) at 2e+15
+   brake x^(18/6) miss 0.23 1/alpha 16.0 m 6.5e+09 M 4.7e+17 SU(8) at 2e+15
+   brake x^(27/6) miss 0.23 1/alpha 15.5 m 4.1e+09 M 4.7e+17 SU(8) at 2e+15
+   tops at first order [(24, 40, 17, 'W'), (24, 78, 9, 'W'), (24, 86, 0, 'W')]
+   Q d Lm (Yukawa of d, or Q L d) {'forbidden to all orders': 704, 'charges allow it': 294, 'found with 3': 26, 'found with 0': 11, 'found with 2': 13, 'found with 1': 2}
+   u d d {'forbidden to all orders': 396, 'found with 0': 6, 'found with 3': 12, 'charges allow it': 160, 'found with 2': 10, 'found with 1': 4}
+   L L e {'charges allow it': 150, 'forbidden to all orders': 453, 'found with 0': 12, 'found with 2': 12, 'found with 3': 36, 'found with 1': 12}
+   Q u H {'forbidden to all orders': 113, 'found with 0': 3, 'found with 2': 5, 'charges allow it': 59}
+RULE [1, 0, 1, 1, 1, 2, 0, 1] 
+   values 14 rank 7 | least size 0.52 | what is left [12] W [4] | (superpotential, only m, never): {'1(3/6)': (16.0, 0.0, 16.0), '3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)} | SO(8) matter that weighs 48 or at m 16 of 72 | (89, 274, 280, 291, 297, 309, 311, 314, 317, 350, 356, 359, 367, 379)
+   powers of the values {'1(3/6)': {3: 8.0, 4: 8.0}, '3(-2/6)': {1: 5.0, 3: 1.0, 5: 1.0, 7: 4.0}, '2(3/6)': {1: 7.0, 3: 3.0, 5: 1.0, 7: 1.0}, 'Q(1/6)': {7: 2.0}} | never {'1(3/6)': 16.0} | SU(8) pairs {(0, 0, 1, 0, 0, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 6, 2], (0, 0, 0, 0, 1, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 2, 6]} load 7.0 | size 0.52
+   brake x^(8/6) miss 0.62 1/alpha 16.6 m 1.1e+10 M 4.6e+17 SU(8) at 1e+15
+   brake x^(13/6) miss 0.37 1/alpha 16.3 m 8.3e+09 M 4.6e+17 SU(8) at 2e+15
+   brake x^(18/6) miss 0.23 1/alpha 16.0 m 6.5e+09 M 4.7e+17 SU(8) at 2e+15
+   brake x^(27/6) miss 0.23 1/alpha 15.5 m 4.1e+09 M 4.7e+17 SU(8) at 2e+15
+   tops at first order [(24, 40, 17, 'W'), (24, 78, 9, 'W'), (24, 86, 0, 'W')]
+   Q d Lm (Yukawa of d, or Q L d) {'forbidden to all orders': 704, 'charges allow it': 294, 'found with 3': 26, 'found with 0': 11, 'found with 2': 13, 'found with 1': 2}
+   u d d {'forbidden to all orders': 396, 'found with 2': 10, 'found with 0': 6, 'charges allow it': 160, 'found with 3': 12, 'found with 1': 4}
+   L L e {'forbidden to all orders': 453, 'charges allow it': 150, 'found with 0': 12, 'found with 2': 12, 'found with 3': 36, 'found with 1': 12}
+   Q u H {'forbidden to all orders': 113, 'found with 2': 5, 'found with 0': 3, 'charges allow it': 59}
+RULE [0, 1, 0, 0, 0, 0, 1, 1] 
+   values 14 rank 7 | least size 0.52 | what is left [12] W [8] | (superpotential, only m, never): {'1(3/6)': (16.0, 0.0, 16.0), '3(-2/6)': (8.0, 3.0, 0.0), '2(3/6)': (11.0, 1.0, 0.0), 'Q(1/6)': (0.0, 2.0, 0.0)} | SO(8) matter that weighs 48 or at m 16 of 72 | (89, 280, 285, 297, 302, 310, 311, 313, 317, 347, 350, 359, 370, 382)
+   powers of the values {'1(3/6)': {3: 8.0, 4: 8.0}, '3(-2/6)': {1: 5.0, 3: 1.0, 5: 1.0, 7: 4.0}, '2(3/6)': {1: 7.0, 3: 3.0, 5: 1.0, 7: 1.0}, 'Q(1/6)': {7: 2.0}} | never {'1(3/6)': 16.0} | SU(8) pairs {(0, 0, 1, 0, 0, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 6, 2], (0, 0, 0, 0, 1, 0, 0, 0): [0, 0, 1, 1, 0, 'never', 0, 'of', 2, 6]} load 7.0 | size 0.52
+   brake x^(8/6) miss 0.62 1/alpha 16.6 m 1.1e+10 M 4.6e+17 SU(8) at 1e+15
+   brake x^(13/6) miss 0.37 1/alpha 16.3 m 8.3e+09 M 4.6e+17 SU(8) at 2e+15
+   brake x^(18/6) miss 0.23 1/alpha 16.0 m 6.5e+09 M 4.7e+17 SU(8) at 2e+15
+   brake x^(27/6) miss 0.23 1/alpha 15.5 m 4.1e+09 M 4.7e+17 SU(8) at 2e+15
+   tops at first order [(24, 40, 17, 'W'), (24, 78, 9, 'W'), (24, 86, 0, 'W')]
+   Q d Lm (Yukawa of d, or Q L d) {'forbidden to all orders': 704, 'charges allow it': 294, 'found with 3': 26, 'found with 0': 11, 'found with 2': 13, 'found with 1': 2}
+   u d d {'forbidden to all orders': 396, 'found with 0': 6, 'found with 2': 10, 'charges allow it': 160, 'found with 3': 12, 'found with 1': 4}
+   L L e {'forbidden to all orders': 453, 'charges allow it': 150, 'found with 0': 12, 'found with 2': 12, 'found with 3': 36, 'found with 1': 12}
+   Q u H {'found with 2': 5, 'forbidden to all orders': 113, 'found with 0': 3, 'charges allow it': 59}
+
+real	0m22.966s
+user	0m22.620s
+sys	0m0.297s

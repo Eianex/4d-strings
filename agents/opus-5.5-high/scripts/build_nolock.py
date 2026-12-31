@@ -1,4 +1,4 @@
-# ruff: noqa: E501, E731, E741, N803, N806
+# ruff: noqa: B023, E501, E731, E741, I001, N803, N806, UP031
 r"""build-nolock: strings of build-noexo (turn V of order six, step W of order two, hidden SU(8)) divided by s = (-1)^F exp 2 pi i d.p (report build-nolock.md)
 
 Sector (a, b, c): p in I* + aV + bW + cd.  Phases, all whole (z, e1, e2 = 0, 1 are the relative signs; right phases g, h of build_ten.rights):
@@ -822,7 +822,7 @@ def every(k, num, which="0", order="3", part="0", parts="1", clock="1000"):
 def stage(k, num, which="0", first="0", last="6", x="0.5"):
     """points of keep with the breakers on: D = 0, forces left, tops, and the mass of every pair of our own charges, M x^n v^b with b breakers of size v = MR / M; then the forces with nothing at a mass put by hand"""
     from build_nolock_hand import MS, A, SM, above
-    from scipy.optimize import linear_sum_assignment, linprog
+    from scipy.optimize import linprog
     M = Mother(int(k))
     _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
     s = NoSusy(M, d, *e).spectrum()
@@ -901,8 +901,8 @@ def stage(k, num, which="0", first="0", last="6", x="0.5"):
                 print(f"    x {xx} {nm}:", f"miss {z[0]:.2f}, MR {z[1]:.1e}, 1/alpha {z[2]}, masses {z[3]}" if len(z) > 1 else "no point", flush=True)
 
 
-def light(k, num, which="0", point="2", x="0.5", MR="1e12", seeds="3"):
-    """top and neutrinos at one point of keep: mass matrices with generic numbers times x^n v^b, light families, first-order Q u H_u on them, and the masses of the neutral fermions"""
+def light(k, num, which="0", point="point.pkl", x="0.5", MR="1e12", seeds="3"):
+    """top and neutrinos at one point saved by close(): mass matrices with generic numbers times x^n v^b, light families, first-order Q u H_u on them, and the masses of the neutral fermions"""
     import mpmath as mp
     from build_nolock_hand import MS
     from scipy.optimize import linprog
@@ -912,15 +912,11 @@ def light(k, num, which="0", point="2", x="0.5", MR="1e12", seeds="3"):
     s = NoSusy(M, d, *e).spectrum()
     p = Place(s, readings(s)[three[int(which)]])
     g = Gate(p, 4).order()
-    y = pickle.load(open(D + f"keep_{k}_{num}_{which}.pkl", "rb"))[int(point)]
-    allon, _ = p.neutral()
-    ch = allon[np.abs(p.b[allon] @ g.all.T).max(1) > 1e-6]
-    on0, m = np.array(y[5]), len(ch)
+    on0, br, kind = pickle.load(open(D + point, "rb"))
     P0 = p.b[on0]
-    _U, S_, Vt = np.linalg.svd(P0)
-    perp = Vt[(S_ > 1e-6).sum():]
-    r = linprog(np.r_[np.zeros(m), -np.ones(m)], A_ub=np.hstack([-np.eye(m), np.eye(m)]), b_ub=np.zeros(m), A_eq=np.hstack([perp @ p.b[ch].T, np.zeros((len(perp), m))]), b_eq=np.zeros(len(perp)), bounds=[(0, None)] * m + [(0, 1)] * m, method="highs")
-    br = ch[r.x[m:] > .5]
+    r = linprog(np.r_[np.zeros(len(on0)), -1], A_ub=np.hstack([-np.eye(len(on0)), np.ones((len(on0), 1))]), b_ub=np.zeros(len(on0)), A_eq=np.hstack([P0.T, np.zeros((33, 1))]), b_eq=np.zeros(33), bounds=[(0, 1)] * len(on0) + [(0, 1)], method="highs")
+    q = np.linalg.pinv(P0.T) @ -p.b[br].sum(0)                             # answer of the large values to the breakers
+    print("    D = 0: smallest value squared over largest", round(float(r.x[-1]), 3), "| largest D left", float(np.abs(P0.T @ r.x[:-1]).max()), "| breakers alone, D not answered by the large ones", float(np.abs(P0.T @ q + p.b[br].sum(0)).max()), "| their labels in units of the roots", [np.round(p.b[i] @ g.all[:5].T).astype(int).tolist() for i in br])
     O = Orders(P0, p.br[on0], 4)
     B1 = {tuple(np.round(72 * sg * p.b[i]).astype(int)) + tuple(sg * p.br[i]): (sg * p.b[i], sg * p.br[i]) for i in br for sg in (1, -1)}
     B2 = {tuple(np.round(72 * (a + c)).astype(int)) + tuple(b + f): (a + c, b + f) for (a, b), (c, f) in itertools.combinations_with_replacement(B1.values(), 2)}
@@ -954,7 +950,7 @@ def light(k, num, which="0", point="2", x="0.5", MR="1e12", seeds="3"):
         MN[a, b] = MN[b, a] = size(p.f[N[a]] + p.f[N[b]], p.fr[N[a]] + p.fr[N[b]])
     isnu = np.abs(p.f[N] @ g.all.T).max(1) > 1e-6                        # charged under SU(4) x SU(2)_R: right-handed neutrinos
     H = sorted({l for *_, l in terms})
-    print("content", k, "point", round(y[0][0], 2), "x", x, "MR", MR, "| breakers", len(br), "| first-order Q u H_u", n_t, "with", len(H), "scalars of", len(p.B["H_u"]), "| neutral fermions", len(N), "of them right-handed neutrinos", int(isnu.sum()), "not reached by any mass", int((MN.max(1) == 0).sum()), flush=True)
+    print("content", k, "point", kind, "x", x, "MR", MR, "| breakers", len(br), "| first-order Q u H_u", n_t, "with", len(H), "scalars of", len(p.B["H_u"]), "| neutral fermions", len(N), "of them right-handed neutrinos", int(isnu.sum()), "not reached by any mass", int((MN.max(1) == 0).sum()), flush=True)
     DIR = {}
     for seed in range(int(seeds)):
         R = np.random.default_rng(seed)
@@ -974,7 +970,7 @@ def light(k, num, which="0", point="2", x="0.5", MR="1e12", seeds="3"):
                 if z == l:
                     Yt[list(I["Q"][0]).index(i), list(I["u"][0]).index(j)] = R.uniform(.5, 1.5)
             sv = np.linalg.svd(U["Q"] @ Yt @ U["u"].T)[1]
-            if l not in DIR and len(DIR) < 1 and sv[0] > .2:                  # neutrinos only for the first scalar that gives a heavy quark
+            if l not in DIR and len(DIR) < 1 and sv[0] > .55:                  # neutrinos only for the first scalar that gives a heavy quark
                 DIR[l] = np.array([[size(p.f[i] + p.f[j] + p.b[l], p.fr[i] + p.fr[j] + p.br[l], 1) for j in N] for i in I["L"][0]])
             if l not in DIR:
                 print(f"  seed {seed} Higgs {l}: up sizes on the light families {sv.round(3).tolist()}", flush=True)
@@ -990,7 +986,7 @@ def light(k, num, which="0", point="2", x="0.5", MR="1e12", seeds="3"):
                     A[a + 3, b] = A[b, a + 3] = float(m[b, a])
             E_, V_ = mp.eigsy(A)
             z = sorted((abs(E_[a]) * MS, sum(V_[b, a]**2 for b in range(3))) for a in range(len(N) + 3))
-            print(f"  seed {seed} Higgs {l}: up sizes on the light families {sv.round(3).tolist()} | neutral masses, GeV (share of left-handed neutrino):", [(mp.nstr(a, 2), round(float(b), 2)) for a, b in z[:10]], flush=True)
+            print(f"  seed {seed} Higgs {l}: up sizes on the light families {sv.round(3).tolist()} | neutral masses, GeV (share of left-handed neutrino):", [(mp.nstr(a, 2), round(float(b), 2)) for a, b in z[:6]], "| states that are right-handed neutrinos (more than 0.3), GeV:", [mp.nstr(abs(E_[a]) * MS, 2) for a in range(len(N) + 3) if sum(V_[b + 3, a]**2 for b in np.flatnonzero(isnu)) > .3], flush=True)
 
 
 def close(k, num, which="0", order="3", first="0", last="10", x="0.3,0.6", each="2", target="1.0"):

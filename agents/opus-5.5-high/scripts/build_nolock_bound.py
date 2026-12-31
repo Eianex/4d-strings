@@ -1,9 +1,14 @@
+# ruff: noqa: E501, E701, E702, E731, E741, B007, B905
 """necessary condition of forces: light pairs of each kind at MR v^t, t = 0, 1/2, 1 freely by kind; the others at M"""
-import sys, pickle, itertools, collections
+import collections
+import itertools
+import pickle
+import sys
+
 sys.path.insert(0,"agents/opus-5.5-high/scripts")
 import numpy as np
-from build_nolock_hand import MS, A, SM, above
-from build_nolock import strong
+from build_nolock_hand import MS, SM, A, above
+
 PU=dict(d=(2/9,0,1/3),L=(1/3,1/3,0),Q=(1/9,1,2/3),u=(8/9,0,1/3),e=(2/3,0,0))
 S=lambda **k: 2*sum(n*np.array(PU[a]) for a,n in k.items())
 B={"(6,1,1;1)":((2/3,0,0),S(d=1)),"(4,1,2;1)":((4/3,0,8/3),S(d=1,u=1,e=1)),"(4b,1,2;1)":((4/3,0,8/3),S(d=1,u=1,e=1)),"(1,2,2;1)":((0,2/3,2/3),S(L=1)),"(4,2,1;1)":((4/3,8/3,0),S(Q=1,L=1)),"(4b,2,1;1)":((4/3,8/3,0),S(Q=1,L=1)),"(1,1,2;1)":((0,0,1/3),S(e=.5)),"(1,2,1;1)":((0,1/3,0),(0,1/3,0))}

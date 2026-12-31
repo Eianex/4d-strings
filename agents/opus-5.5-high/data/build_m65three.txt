@@ -1,0 +1,144 @@
+== charges
+M65, hidden SU(3) kept: neutral fields 105 on 105 whole forces left {} extra U(1)s 0
+sets 504 kinds (fields, extra U(1)s, whole forces left, class of the Q of the top): number, first
+   (82, 1, '{}', 't') 12 37
+   (82, 1, '{}', 'U') 12 34
+   (58, 2, '{}', 't') 36 49
+   (58, 2, '{}', 'U') 36 46
+   (50, 0, '{}', 't') 36 83
+   (50, 0, '{}', 'U') 36 9
+   (46, 0, '{}', 't') 48 95
+   (46, 0, '{}', 'U') 48 1
+   (41, 2, '{(6, True): 1}', 't') 72 82
+   (41, 2, '{(6, True): 1}', 'U') 72 8
+   (31, 4, '{(2, True): 1, (6, True): 1}', 't') 48 94
+   (31, 4, '{(2, True): 1, (6, True): 1}', 'U') 48 0
+== orders 9
+set 9 cubic invariants (each may carry U(1) charge) 810 with their currents 20406 ; allowed by the planes, by number of fields: [products, with one exchange] {3: [28, 0], 6: [647, 865], 9: [28471, 0]} seconds 2
+   for F: cubics 1217 terms {3: 7, 6: 1293, 9: 1067} seconds 0
+   gauge change of W, largest over the roots 8e-16 typical F 3e-01 short against whole 0e+00
+   any values: hidden pairs without mass 0 of 15 ; ours [] seconds 0.1
+   sets of six multiplets that the charges allow for a mass of ours, and how many are not there {'Q': 12, 'u': 12, 'd': 163, 'L': 123, 'e': 14, 'octet': 1, 'triplet': 1} {'Q': 0, 'u': 0, 'd': 0, 'L': 0, 'e': 0, 'octet': 0, 'triplet': 0} seconds 2.5
+== rules su3
+su3 fields 50 products of the fields on: of three 12 of six 60
+   15:U0[3]  three 1 ["328:w('q',0,2)[37]", "335:w('q',0,1)[39]"] | six 2 ['243:t(2,1,0)[31]', "328:w('q',0,2)[37]", "335:w('q',0,1)[39]"]
+   16:U1[4] OFF three 0 [] | six 0 []
+   17:U2[5] OFF three 0 [] | six 0 []
+   84:U2[9]  three 1 ['133:U1[13]', '155:U0[17]'] | six 12 []
+   88:U0[10]  three 2 [] | six 12 []
+   89:U1[11]  three 0 [] | six 14 []
+   99:U1[15]  three 1 ['88:U0[10]', '107:U2[14]'] | six 13 []
+   106:U1[13]  three 1 ['114:U2[9]', '155:U0[17]'] | six 13 []
+   107:U2[14]  three 1 ['88:U0[10]', '99:U1[15]'] | six 13 []
+   108:U0[12]  three 0 [] | six 6 []
+   114:U2[9]  three 1 ['106:U1[13]', '155:U0[17]'] | six 12 []
+   133:U1[13]  three 1 ['84:U2[9]', '155:U0[17]'] | six 13 []
+   134:U2[14]  three 1 ['88:U0[10]', '147:U1[15]'] | six 13 []
+   147:U1[15]  three 1 ['88:U0[10]', '134:U2[14]'] | six 13 []
+   154:U2[16]  three 0 [] | six 14 []
+   155:U0[17]  three 2 [] | six 12 []
+   179:t(2,1,0)[23]  three 0 [] | six 2 ['108:U0[12]', "328:w('q',0,2)[37]", "335:w('q',0,1)[39]"]
+   181:t(2,1,0)[24]  three 1 ['216:t(1,0,2)[28]', '240:t(0,2,1)[32]'] | six 12 []
+   186:t(1,0,2)[26]  three 1 ['208:t(0,2,1)[27]', '243:t(2,1,0)[31]'] | six 8 []
+   189:t(0,2,1)[25]  three 2 [] | six 16 []
+   191:t(2,1,0)[24]  three 1 ['216:t(1,0,2)[28]', '256:t(0,2,1)[32]'] | six 12 []
+   202:t(1,0,2)[26]  three 1 ['218:t(0,2,1)[27]', '243:t(2,1,0)[31]'] | six 8 []
+   208:t(0,2,1)[27]  three 1 ['186:t(1,0,2)[26]', '243:t(2,1,0)[31]'] | six 9 []
+   213:t(2,1,0)[29]  three 1 ['189:t(0,2,1)[25]', '235:t(1,0,2)[30]'] | six 10 []
+   216:t(1,0,2)[28]  three 2 [] | six 16 []
+   218:t(0,2,1)[27]  three 1 ['202:t(1,0,2)[26]', '243:t(2,1,0)[31]'] | six 9 []
+   229:t(2,1,0)[29]  three 1 ['189:t(0,2,1)[25]', '245:t(1,0,2)[30]'] | six 10 []
+   235:t(1,0,2)[30]  three 1 ['189:t(0,2,1)[25]', '213:t(2,1,0)[29]'] | six 10 []
+   240:t(0,2,1)[32]  three 1 ['181:t(2,1,0)[24]', '216:t(1,0,2)[28]'] | six 8 []
+   243:t(2,1,0)[31]  three 2 [] | six 18 []
+   245:t(1,0,2)[30]  three 1 ['189:t(0,2,1)[25]', '229:t(2,1,0)[29]'] | six 10 []
+   256:t(0,2,1)[32]  three 1 ['191:t(2,1,0)[24]', '216:t(1,0,2)[28]'] | six 8 []
+   321:t(0,2,1)[21]  three 0 [] | six 0 []
+   322:t(1,0,2)[22]  three 1 ["335:w('q',0,1)[39]", "430:wt('q',2,1)[43]"] | six 4 ["335:w('q',0,1)[39]"]
+   328:w('q',0,2)[37]  three 1 ['15:U0[3]', "335:w('q',0,1)[39]"] | six 4 ["335:w('q',0,1)[39]"]
+   329:w('q',0,2)[36]  three 0 [] | six 0 []
+   335:w('q',0,1)[39]  three 2 [] | six 10 []
+   340:w('q',0,0)/2[40]  three 0 [] | six 0 []
+   345:w('q',0,0)/2[40]  three 0 [] | six 0 []
+   348:w('q',0,0)/2[40]  three 0 [] | six 0 []
+   357:w('q',0,2)[36]  three 0 [] | six 2 ['108:U0[12]', "432:wtt('q',1,1)[48]", "485:wtt('q',1,1)[48]"]
+   372:w('q',0,2)[36]  three 0 [] | six 0 []
+   378:wt('q',2,0)[42]  three 0 [] | six 0 []
+   416:wt('q',2,2)/2[45]  three 0 [] | six 0 []
+   421:wt('q',2,2)/2[45]  three 0 [] | six 0 []
+   430:wt('q',2,1)[43]  three 1 ['322:t(1,0,2)[22]', "335:w('q',0,1)[39]"] | six 2 ['89:U1[11]', '322:t(1,0,2)[22]', "335:w('q',0,1)[39]"]
+   431:wt('q',2,0)[42]  three 0 [] | six 0 []
+   432:wtt('q',1,1)[48]  three 0 [] | six 2 ['108:U0[12]', "357:w('q',0,2)[36]", "485:wtt('q',1,1)[48]"]
+   470:wtt('q',1,0)/2[51]  three 0 [] | six 2 ['108:U0[12]', "335:w('q',0,1)[39]", "475:wtt('q',1,0)/2[51]"]
+   475:wtt('q',1,0)/2[51]  three 0 [] | six 2 ['108:U0[12]', "335:w('q',0,1)[39]", "470:wtt('q',1,0)/2[51]"]
+   484:wtt('q',1,0)[49]  three 0 [] | six 2 ['154:U2[16]', '322:t(1,0,2)[22]', "335:w('q',0,1)[39]"]
+   485:wtt('q',1,1)[48]  three 0 [] | six 2 ['108:U0[12]', "357:w('q',0,2)[36]", "432:wtt('q',1,1)[48]"]
+== why su3 8
+   strengths of six fields {'drawn': 735, 'zero by class': 166, 'fixed': 93, 'free in sets partly fixed': 518}; worst miss of the table 2e-13; sets of the table without invariant 0
+su3 hidden pairs without mass: number of vacua; F = 0 of three fields only {1: 1, 2: 1, 3: 8, 4: 13, 5: 5} ; same fields on, any values {1: 18, 2: 9, 3: 1}
+== why su2 8
+   strengths of six fields {'drawn': 735, 'zero by class': 166, 'fixed': 93, 'free in sets partly fixed': 518}; worst miss of the table 2e-13; sets of the table without invariant 0
+su2 hidden pairs without mass: number of vacua; F = 0 of three fields only {0: 4, 1: 11, 2: 10} ; same fields on, any values {0: 25}
+== join su3
+su3 weak join ["416:wt('q',2,2)/2", "421:wt('q',2,2)/2"] starts 84 vacua 73 clean 56
+su3 weak join ["470:wtt('q',1,0)/2", "475:wtt('q',1,0)/2"] starts 44 vacua 17 clean 15
+trusted 74 off in all ['88:U0 88', '322:t(1,0,2) 322', "328:w('q',0,2) 328"] ; field 335 on in 74 ; lightest hidden where none is under 1e-9 [2e-09, 7e-08]
+== join su2
+su2 weak join ["416:wt('q',2,2)/2", "421:wt('q',2,2)/2"] starts 43 vacua 37 clean 27
+su2 weak join ["470:wtt('q',1,0)/2", "475:wtt('q',1,0)/2"] starts 28 vacua 17 clean 15
+trusted 38 off in all ['322:t(1,0,2) 322', "328:w('q',0,2) 328"] ; field 335 on in 38 ; lightest hidden where none is under 1e-9 []
+== tally su3
+su3 vacua 342 ; values at 1/alpha 14.5 = stored times 1.427 ; largest value (0, 10, 25, 50, 75, 90, 100 %) ['0.063', '0.27', '0.95', '1.5', '2', '2', '2'] ; largest norm of a plane ['0.051', '0.35', '1.4', '2.4', '2.8', '3', '3.4'] inside the trusted 124 ; fields on ['11', '32', '37', '39', '42', '45', '48']
+   no force left over and both joins 98 ; real free directions, turns included ['37', '41', '43', '43', '45', '47', '53']
+   draw 0 of the masses not in the table: of 98 ; hidden pairs under 1e-9: {0: 2, 1: 17, 2: 36, 3: 19, 4: 10, 5: 12, 6: 2} ; log10 of P ['-40', '-28', '-23', '-18', '-15', '-14', '-10'] ; ours without mass ['6', '6.7', '8', '9', '10', '11', '15']
+     all hidden matter above its scale 0 | forces within 1 0 | superpartners 4e7 to 1e9 0 | no cancellation 0 | forces and superpartners 0 | all 0 | separation [] | gravitino [] | 1/alpha [] | rebate [] | largest true value []
+== tally su3  6 14.5 3.51
+su3 vacua 342 ; values at 1/alpha 14.5 = stored times 1.427 ; largest value (0, 10, 25, 50, 75, 90, 100 %) ['0.063', '0.27', '0.95', '1.5', '2', '2', '2'] ; largest norm of a plane ['0.051', '0.35', '1.4', '2.4', '2.8', '3', '3.4'] inside the trusted 342 ; fields on ['11', '32', '37', '39', '42', '45', '48']
+   no force left over and both joins 291 ; real free directions, turns included ['37', '41', '43', '45', '45', '47', '53']
+   draw 0 of the masses not in the table: of 291 ; hidden pairs under 1e-9: {0: 96, 1: 66, 2: 75, 3: 28, 4: 11, 5: 13, 6: 2} ; log10 of P ['-40', '-22', '-16', '-11', '-2.9', '-0.79', '0.84'] ; ours without mass ['5', '7', '8', '9', '10', '11', '15']
+     all hidden matter above its scale 60 | forces within 1 0 | superpartners 4e7 to 1e9 0 | no cancellation 10 | forces and superpartners 0 | all 0 | separation ['3', '3.8', '5.4', '6.1', '7.2', '8.8', '19'] | gravitino ['1.8e+10', '6.9e+10', '1.3e+11', '3e+11', '8.7e+11', '2.4e+12', '7.7e+12'] | 1/alpha ['9.5', '10', '12', '13', '14', '16', '16'] | rebate ['0.00021', '0.011', '0.052', '0.23', '1.2', '2.2', '21'] | largest true value ['1', '1.3', '1.4', '1.8', '2', '2.1', '2.1']
+       su3 0 1.4 0.9 155 on 45 m 1.2e+11 1/a 14.5 rebate 3e-01 spread 3.0 [-1.5, 1.5, -0.6] true max 1.66 floor 22 clean 5e-03 nine/six 1e+01 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.2, 0.2, 0.05, 0.05]
+       su3 0 1.4 0.9 55 on 46 m 2.1e+11 1/a 15.6 rebate 2e+00 spread 3.0 [-1.5, 1.5, 0.8] true max 2.07 floor 14 clean 2e-03 nine/six 5 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.4, 0.3, 0.2, 0.04]
+       su3 0 1.4 0.9 other join 55 on 46 m 2.1e+11 1/a 15.7 rebate 2e+00 spread 3.0 [-1.5, 1.5, 0.8] true max 2.08 floor 16 clean 2e-03 nine/six 5 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.4, 0.3, 0.2, 0.04]
+       su3 0 1.4 0.9 98 on 45 m 9.6e+10 1/a 13.2 rebate 6e-02 spread 3.6 [-1.8, 1.8, -1.5] true max 1.4 floor 9 clean 2e-03 nine/six 1e+01 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.2, 0.2, 0.1, 0.02]
+       su3 0 1.4 0.9 other join 98 on 45 m 1.2e+11 1/a 13.0 rebate 5e-02 spread 3.8 [-1.9, 1.9, -0.9] true max 1.39 floor 8 clean 1e-03 nine/six 1e+01 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.2, 0.2, 0.1, 0.02]
+       su3 0 1.4 0.9 other join 91 on 45 m 2.6e+11 1/a 10.1 rebate 4e-03 spread 3.6 [-0.2, 1.8, -1.8] true max 1.25 floor 3 clean 6e-03 nine/six 3 late ['Q', 'u', 'd', 'e-', 'e', 'e', 'octet-', 'octet-', 'triplet-', 'triplet'] hidden [0.1, 0.08, 0.02, 0.007]
+== tally su2
+su2 vacua 216 ; values at 1/alpha 14.5 = stored times 1.427 ; largest value (0, 10, 25, 50, 75, 90, 100 %) ['0.26', '0.81', '1.2', '1.4', '1.8', '2', '2'] ; largest norm of a plane ['0.34', '1', '1.6', '2.3', '2.6', '2.9', '3.8'] inside the trusted 84 ; fields on ['18', '50', '54', '58', '60', '64', '67']
+   no force left over and both joins 71 ; real free directions, turns included ['50', '52', '54', '56', '56', '59', '60']
+   draw 0 of the masses not in the table: of 71 ; hidden pairs under 1e-9: {1: 4, 2: 64, 3: 3} ; log10 of P ['-26', '-19', '-18', '-18', '-17', '-16', '-11'] ; ours without mass ['5', '6', '7', '10', '10', '11', '14']
+     all hidden matter above its scale 0 | forces within 1 0 | superpartners 4e7 to 1e9 0 | no cancellation 0 | forces and superpartners 0 | all 0 | separation [] | gravitino [] | 1/alpha [] | rebate [] | largest true value []
+== tally su2  6 14.5 3.51
+su2 vacua 216 ; values at 1/alpha 14.5 = stored times 1.427 ; largest value (0, 10, 25, 50, 75, 90, 100 %) ['0.26', '0.81', '1.2', '1.4', '1.8', '2', '2'] ; largest norm of a plane ['0.34', '1', '1.6', '2.3', '2.6', '2.9', '3.8'] inside the trusted 215 ; fields on ['18', '50', '54', '58', '60', '64', '67']
+   no force left over and both joins 183 ; real free directions, turns included ['36', '48', '52', '54', '56', '60', '62']
+   draw 0 of the masses not in the table: of 183 ; hidden pairs under 1e-9: {0: 13, 1: 21, 2: 120, 3: 7, 4: 7, 5: 15} ; log10 of P ['-41', '-31', '-19', '-17', '-15', '-8.4', '0.083'] ; ours without mass ['5', '5', '7', '10', '10', '11', '16']
+     all hidden matter above its scale 12 | forces within 1 0 | superpartners 4e7 to 1e9 4 | no cancellation 0 | forces and superpartners 0 | all 0 | separation ['2.2', '4.8', '6.6', '7.1', '8.2', '8.6', '8.9'] | gravitino ['2.9e+08', '6.1e+08', '8.8e+08', '1.4e+09', '2.8e+09', '2.9e+10', '3.2e+10'] | 1/alpha ['10', '11', '11', '13', '13', '13', '14'] | rebate ['0.0023', '0.0071', '0.058', '0.4', '0.58', '1.3', '3.1'] | largest true value ['1.2', '1.4', '1.4', '1.7', '1.9', '1.9', '1.9']
+       su2 0 1.4 0.9 202 on 62 m 7.7e+08 1/a 14.1 rebate 1e+00 spread 2.2 [0.8, 1.1, -1.1] true max 1.72 floor 68 clean 5e-04 nine/six 9 late ['Q', 'u', 'e', 'octet-', 'triplet-'] hidden [0.5, 0.3, 0.1, 0.02]
+       su2 0 1.4 0.9 205 on 64 m 1.4e+09 1/a 13.0 rebate 5e-01 spread 4.6 [1.8, 2.3, -2.3] true max 1.85 floor 32 clean 2e-04 nine/six 8 late ['Q', 'u', 'e', 'octet-', 'triplet-'] hidden [0.5, 0.3, 0.1, 0.01]
+       su2 0 1.4 0.9 116 on 63 m 5.9e+08 1/a 11.0 rebate 6e-03 spread 6.8 [3.4, -3.4, 0.9] true max 1.43 floor 12 clean 6e-05 nine/six 6 late ['Q', 'u', 'e', 'octet-', 'triplet-', 'triplet'] hidden [0.2, 0.2, 0.07, 0.004]
+       su2 0 1.4 0.9 179 on 66 m 1.7e+09 1/a 12.3 rebate 2e-01 spread 6.6 [3.3, -3.3, -0.3] true max 1.4 floor 40 clean 2e-04 nine/six 9 late ['Q', 'u', 'e', 'octet-', 'triplet-', 'triplet'] hidden [0.3, 0.2, 0.1, 0.02]
+       su2 0 1.4 0.9 147 on 66 m 9.1e+08 1/a 11.2 rebate 1e-02 spread 7.2 [-3.6, 3.6, 1.7] true max 1.53 floor 5 clean 5e-05 nine/six 2e+01 late ['Q', 'u', 'e-', 'e', 'e', 'octet-', 'triplet-'] hidden [0.3, 0.1, 0.02, 0.002]
+       su2 0 1.4 0.9 other join 7 on 66 m 1.5e+09 1/a 12.9 rebate 4e-01 spread 7.0 [3.5, -3.5, 0.5] true max 1.85 floor 50 clean 4e-04 nine/six 5 late ['Q', 'u', 'e', 'octet-', 'triplet-', 'triplet'] hidden [0.5, 0.2, 0.08, 0.02]
+== need su3
+su3 pairs without mass 1 vacua 17 ; mass needed for 1e-3 and 1e-4 (least, median) [['2e+03', '3e+12'], ['2', '3e+09']] ; seven values of the largest field, strength k6^2 (median, most) 0.06 0.4 ; vacua where that is enough for 1e-4 0
+su3 pairs without mass 2 vacua 36 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.05', '4e+03'], ['0.002', '1e+02']] ; seven values of the largest field, strength k6^2 (median, most) 0.09 5 ; vacua where that is enough for 1e-4 6
+su3 pairs without mass 3 vacua 19 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.3', '2e+02'], ['0.03', '2e+01']] ; seven values of the largest field, strength k6^2 (median, most) 0.04 0.4 ; vacua where that is enough for 1e-4 2
+su3 pairs without mass 4 vacua 10 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.03', '2e+02'], ['0.005', '3e+01']] ; seven values of the largest field, strength k6^2 (median, most) 1e-06 0.4 ; vacua where that is enough for 1e-4 2
+su3 pairs without mass 5 vacua 12 ; mass needed for 1e-3 and 1e-4 (least, median) [['0', '6'], ['0', '1']] ; seven values of the largest field, strength k6^2 (median, most) 6e-09 0.0008 ; vacua where that is enough for 1e-4 1
+su3 pairs without mass 6 vacua 2 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.3', '0.3'], ['0.09', '0.09']] ; seven values of the largest field, strength k6^2 (median, most) 7e-08 1e-07 ; vacua where that is enough for 1e-4 0
+== need su2
+su2 pairs without mass 1 vacua 4 ; mass needed for 1e-3 and 1e-4 (least, median) [['3', '3e+03'], ['0.03', '3e+01']] ; seven values of the largest field, strength k6^2 (median, most) 2 5 ; vacua where that is enough for 1e-4 2
+su2 pairs without mass 2 vacua 64 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.005', '0.2'], ['0.0005', '0.02']] ; seven values of the largest field, strength k6^2 (median, most) 0.2 8 ; vacua where that is enough for 1e-4 46
+su2 pairs without mass 3 vacua 3 ; mass needed for 1e-3 and 1e-4 (least, median) [['0.04', '0.05'], ['0.009', '0.01']] ; seven values of the largest field, strength k6^2 (median, most) 0.3 0.4 ; vacua where that is enough for 1e-4 3
+== apart su3 0 1e8 30
+   strengths of six fields {'drawn': 735, 'zero by class': 166, 'fixed': 93, 'free in sets partly fixed': 518}; worst miss of the table 2e-13; sets of the table without invariant 0
+su3 trusted draw 0 superpartners 1e8 vacua 98 ; separation ['1.3', '5.18', '11.4', '15.3', '21.8'] within 1: 0 within 2: 2 ; 1/alpha ['3', '3', '3', '3', '6.7'] ; weak less colour ['-2.5', '5.18', '11.1', '15.2', '21.8'] ; hypercharge less both ['-4.95', '-1.84', '1.95', '6.8', '12'] ; within 1 and hidden heavy 0
+su3 to the edge draw 0 superpartners 1e8 vacua 173 ; separation ['1.9', '3.44', '8.7', '16.5', '27'] within 1: 0 within 2: 5 ; 1/alpha ['3', '3', '3', '3', '5.6'] ; weak less colour ['-6.1', '0.7', '8.6', '16.4', '27'] ; hypercharge less both ['-8.6', '-3.39', '1.2', '5.73', '13.5'] ; within 1 and hidden heavy 0
+== apart su2 0 1e8 25
+   strengths of six fields {'drawn': 735, 'zero by class': 166, 'fixed': 93, 'free in sets partly fixed': 518}; worst miss of the table 2e-13; sets of the table without invariant 0
+su2 trusted draw 0 superpartners 1e8 vacua 71 ; separation ['0.8', '3.6', '9.7', '12.7', '18.6'] within 1: 1 within 2: 3 ; 1/alpha ['3', '3', '3', '3', '6.3'] ; weak less colour ['-3.1', '2.2', '9.5', '12.5', '15.9'] ; hypercharge less both ['-5.05', '-1.6', '2.6', '5', '12.3'] ; within 1 and hidden heavy 0
+su2 to the edge draw 0 superpartners 1e8 vacua 113 ; separation ['1.9', '4.62', '8.4', '12.8', '15.8'] within 1: 0 within 2: 1 ; 1/alpha ['3', '3', '3', '7.66', '11.3'] ; weak less colour ['-5.9', '1.62', '6.9', '12.8', '15.8'] ; hypercharge less both ['-8.35', '-3.54', '1.9', '5.7', '9.5'] ; within 1 and hidden heavy 0
+== apart su3 1 1e8 28
+   strengths of six fields {'drawn': 735, 'zero by class': 166, 'fixed': 93, 'free in sets partly fixed': 518}; worst miss of the table 2e-13; sets of the table without invariant 0
+su3 trusted draw 1 superpartners 1e8 vacua 97 ; separation ['1.4', '5.32', '11.4', '15.3', '21.8'] within 1: 0 within 2: 2 ; 1/alpha ['3', '3', '3', '3', '6.8'] ; weak less colour ['-1.3', '5.32', '11', '15.2', '21.8'] ; hypercharge less both ['-5', '-1.82', '1.85', '6.76', '12'] ; within 1 and hidden heavy 0
+su3 to the edge draw 1 superpartners 1e8 vacua 157 ; separation ['1.8', '3.36', '9.1', '16.6', '29.8'] within 1: 0 within 2: 1 ; 1/alpha ['3', '3', '3', '3', '5.4'] ; weak less colour ['-6.1', '0.92', '8.6', '16.4', '29.8'] ; hypercharge less both ['-8.6', '-3.59', '0.6', '5.79', '13.6'] ; within 1 and hidden heavy 0

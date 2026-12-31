@@ -167,3 +167,5 @@ R17845 a R17849 quedan libres.
 |---|---|---|
 | M65 | en estudio, sin descartar | la parte sin girar de la serie converge a los tamaños esperados; falta la de seis t |
 | Límite de valores en cuerdas con giro a la derecha | nuevo, como criterio | norma sin girar por plano: fiable hasta 0,56 M_P con giro de orden tres; borde en M_P |
+
+**31 de diciembre de 2026, más tarde.** [build-allorders](build-allorders.md) suma la serie entera y explica los 486 ceros de seis t. También precisa la constante derecha R: no siempre es ±1; con seis campos sin girar en un plano es ±2. Los números de aquí ya la incluían. Seis t con un campo sin girar de cada plano sí se acoplan.

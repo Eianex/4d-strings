@@ -4,6 +4,8 @@
 
 # build-m70two: M70 con la fuerza oculta SU(2)
 
+> **Nota (build-m65three, 31 de diciembre de 2026).** Los productos de seis campos de este programa son solo productos de dos cúbicos: falta la traza única. Que esos productos destruyan los vacíos de M70 queda *sin confirmar*. El cierre de M70 no depende de ello: se apoya en la SU(3) derecha que queda entera, que es una cuenta de cargas.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17641 a R17644 y R17700 a R17706, solo propuestas. Un autor, un programa, sin lector. Programa: [build_m70two.py](../scripts/build_m70two.py). Salida: [build_m70two.txt](../data/build_m70two.txt). Vacíos guardados: [build_m70two_points.json](../data/build_m70two_points.json).
 
 **Elegido:** M70, su paridad y su top, la SU(2) oculta dentro de SU(6) y el tope de 0,8 para los valores. **Calculado:** el conjunto de campos encendidos, los vacíos, las masas y qué fuerzas quedan. **No calculado:** los coeficientes, sorteados entre 0,7 y 1,4 (dos sorteos). Las masas de los pares visibles usan el producto más corto de cada pareja. Las cuatro dimensiones y las seis compactas están puestas de antemano.

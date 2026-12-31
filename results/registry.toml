@@ -62301,7 +62301,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R11904", "R11909", "R11807", "R12146"]
-assumptions = ["VERDICT; the report put M59 first behind M56 as a candidate, core-charm59 moved it to reserve (R12146)", "unequal comparison: M56 has a tuned set with F to four fields, the others have untuned points with cubic F", "one author, one code, unreviewed", "2026-12-30, integration 78: M56 no longer has the forces in its favour: it needs almost the largest spread of fifteen strings (R12863). It stays the working string because every family has a mass; M59 and M58 stay in reserve for other reasons", "2026-12-30, integration 88: verdict unchanged; new reason for the reserve of M59 and M58: the clock that keeps their proton leaves two weak doublets of charge 1/2 without mass (R14246)", "2026-12-30, integration 89: verdict unchanged; the program is corrected and none of the 70 passes the whole filter (R14367, R14368)"]
+assumptions = ["2026-12-31, integration 112: M56 is no longer a working string: set aside with the brake (R17776)", "VERDICT; the report put M59 first behind M56 as a candidate, core-charm59 moved it to reserve (R12146)", "unequal comparison: M56 has a tuned set with F to four fields, the others have untuned points with cubic F", "one author, one code, unreviewed", "2026-12-30, integration 78: M56 no longer has the forces in its favour: it needs almost the largest spread of fifteen strings (R12863). It stays the working string because every family has a mass; M59 and M58 stay in reserve for other reasons", "2026-12-30, integration 88: verdict unchanged; new reason for the reserve of M59 and M58: the clock that keeps their proton leaves two weak doublets of charge 1/2 without mass (R14246)", "2026-12-30, integration 89: verdict unchanged; the program is corrected and none of the 70 passes the whole filter (R14367, R14368)"]
 evidence = ["agents/opus-5.5-high/reports/core-filter70.md", "agents/opus-5.5-high/scripts/core_filter70.py", "agents/opus-5.5-high/data/core_filter70.txt", "agents/opus-5.5-high/data/core_filter70.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66793,7 +66793,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12400"]
-assumptions = ["the masses use drawn coefficients of size 1", "run again while integrating: same output", "one author, one code, unreviewed"]
+assumptions = ["2026-12-31, integration 112: the coefficient of that eight-value term is computed: 134 +- 9 (R17870)", "the masses use drawn coefficients of size 1", "run again while integrating: same output", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -66805,7 +66805,7 @@ status = "conjecture"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12700"]
-assumptions = ["OPEN: the exact test asks for 29 to 50 million terms and was not done", "one author, one code, unreviewed"]
+assumptions = ["2026-12-31, integration 112: still without a number; list to 14 values in R17872", "OPEN: the exact test asks for 29 to 50 million terms and was not done", "one author, one code, unreviewed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r12560_r12690_stored_data_of_integration_76", "agents/opus-5.5-high/reports/core-hidden.md", "agents/opus-5.5-high/scripts/core_hidden.py", "agents/opus-5.5-high/data/core_hidden.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -67837,7 +67837,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R12845"]
-assumptions = ["VERDICT", "its first failure is the three forces (R12582)", "one author, one code, unreviewed"]
+assumptions = ["2026-12-31, integration 112: M56 is now set aside with the brake, by our three forces and not by its half-charged pairs (R17776)", "VERDICT", "its first failure is the three forces (R12582)", "one author, one code, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-zeros56.md", "agents/opus-5.5-high/scripts/core_zeros56.py", "agents/opus-5.5-high/data/core_zeros56.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -70888,7 +70888,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13360", "R13363"]
-assumptions = ["CHOSEN: which two fields are switched off; a bounded repair, not a search", "seven and eight fields have solutions in five draws with 32 to 48 drawn coefficients, two equations left out", "run again while integrating: same output", "one author, unreviewed"]
+assumptions = ["2026-12-31, integration 112: the point is set aside by the forces (R17877, R17903)", "CHOSEN: which two fields are switched off; a bounded repair, not a search", "seven and eight fields have solutions in five draws with 32 to 48 drawn coefficients, two equations left out", "run again while integrating: same output", "one author, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-m61vac.md", "agents/opus-5.5-high/scripts/core_m61vac.py", "agents/opus-5.5-high/data/core_m61vac.json", "agents/opus-5.5-high/data/core_m61vac.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71214,7 +71214,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13421", "R13284"]
-assumptions = ["the family factor 0.04 is ASSUMED, not computed", "NO string has the forces, the Higgs and the proton together at a solved point: M56 misses the forces by 4.3 to 4.4, and M61 at 38 values leaves one Q pair and one e pair without mass (R13365)", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed", "2026-12-30, integration 83: the row of M62 is for a point that is no vacuum beyond six fields (R13442)", "2026-12-30, integration 84: still no room in M1 at the eight-field points (R13665); a possible reduction is only a conjecture (R13667)", "2026-12-30, integration 85: 'none in M1' holds for its 37 fields; with 104.0 on see R13764 and R13765, checked by a second program of the same line (R13846)", "2026-12-30, integration 86: full mixing is the worst case; for M1 the factor computed is 0.02 in amplitude between top and up (R13884), not computed in M56, M61 and M62. The conjecture cited, R13667, is replaced by R13888"]
+assumptions = ["2026-12-31, integration 112: M62: with its exact zeros the floor of the proton rises to 1.9e8 GeV or more (R17900)", "the family factor 0.04 is ASSUMED, not computed", "NO string has the forces, the Higgs and the proton together at a solved point: M56 misses the forces by 4.3 to 4.4, and M61 at 38 values leaves one Q pair and one e pair without mass (R13365)", "ESTIMATE: drawn coefficients of typical size, eight draws, every mixing the largest, no gauge coupling: a pessimistic ruler", "the products were NOT listed again while integrating; floors and lives were recomputed from the stored couplings", "one author, unreviewed", "2026-12-30, integration 83: the row of M62 is for a point that is no vacuum beyond six fields (R13442)", "2026-12-30, integration 84: still no room in M1 at the eight-field points (R13665); a possible reduction is only a conjecture (R13667)", "2026-12-30, integration 85: 'none in M1' holds for its 37 fields; with 104.0 on see R13764 and R13765, checked by a second program of the same line (R13846)", "2026-12-30, integration 86: full mixing is the worst case; for M1 the factor computed is 0.02 in amplitude between top and up (R13884), not computed in M56, M61 and M62. The conjecture cited, R13667, is replaced by R13888"]
 evidence = ["tests/test_e6_three_three_one.py::test_r13300_r13569_integration_83", "agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high/scripts/core_proton.py", "agents/opus-5.5-high/data/core_proton.json", "agents/opus-5.5-high/data/core_proton.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71286,7 +71286,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13422", "R13365", "R13442", "R13446"]
-assumptions = ["VERDICT, provisional; CORRECTED before registering: core-proton put M62 first for work, and its vacuum falls at seven fields (R13442)", "M1 keeps the map button: its points P1 and P2 are solved to eight fields, further than any other", "one author, unreviewed", "2026-12-30, integration 84: the order for work does not change (R13669)"]
+assumptions = ["2026-12-31, integration 112: order out of date: M1 in reserve, M56 and the 38-value point of M61 set aside, M62 in tension (R17776, R17902, R17903)", "VERDICT, provisional; CORRECTED before registering: core-proton put M62 first for work, and its vacuum falls at seven fields (R13442)", "M1 keeps the map button: its points P1 and P2 are solved to eight fields, further than any other", "one author, unreviewed", "2026-12-30, integration 84: the order for work does not change (R13669)"]
 evidence = ["agents/opus-5.5-high/reports/core-proton.md", "agents/opus-5.5-high/scripts/core_proton.py", "agents/opus-5.5-high/data/core_proton.json", "agents/opus-5.5-high/data/core_proton.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -71346,7 +71346,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-30"
 depends_on = ["R13441", "R13443"]
-assumptions = ["34 fields, 25 equations, eight starts and eight solutions; which fields are on is CHOSEN", "eight fields not looked at", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "the commands point, swap and fall of core_pairtest.py were run again while integrating: same output", "one author, unreviewed"]
+assumptions = ["2026-12-31, integration 112: of its eight stored points only 1 and 5 stay, in tension with the proton (R17902)", "34 fields, 25 equations, eight starts and eight solutions; which fields are on is CHOSEN", "eight fields not looked at", "sampled integrals, errors 1 to 4 per cent, NOT run again while integrating; tree level", "the commands point, swap and fall of core_pairtest.py were run again while integrating: same output", "one author, unreviewed"]
 evidence = ["agents/opus-5.5-high/reports/core-pairtest.md", "agents/opus-5.5-high/scripts/core_pairtest.py", "agents/opus-5.5-high/data/core_pairtest.json", "agents/opus-5.5-high/data/core_pairtest.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -79245,7 +79245,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R14804", "R14800"]
-assumptions = ["VERDICT", "chosen in M1: the string, 38 fields on, two or three values, one tuned Higgs, tan beta near 1, superpartner masses, one phase; balance to nine fields, fails at ten; with field 104 on, to eight", "verdicts on stored results; the table inherits the limits of each report", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: the light Higgs by order was looked at (R14909): P1 and P2 need one tuned number; the order of the candidates does not change", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)", "2026-12-31, integration 98: \"M1 first\" rested on assumed cells: counting only exact or computed ones none comes first (R15747)"]
+assumptions = ["2026-12-31, integration 112: order out of date: M1 in reserve, M56 and the 38-value point of M61 set aside, M62 in tension (R17776, R17902, R17903)", "VERDICT", "chosen in M1: the string, 38 fields on, two or three values, one tuned Higgs, tan beta near 1, superpartner masses, one phase; balance to nine fields, fails at ten; with field 104 on, to eight", "verdicts on stored results; the table inherits the limits of each report", "one author, one code, unreviewed from outside", "2026-12-31, integration 93: the light Higgs by order was looked at (R14909): P1 and P2 need one tuned number; the order of the candidates does not change", "2026-12-31, integration 96: the top fails at these points: 25 GeV at P1 and 124 GeV (78 to 168) at P2, against 172.6 (R15563, R15564); the string is not decided (R15568)", "2026-12-31, integration 98: \"M1 first\" rested on assumed cells: counting only exact or computed ones none comes first (R15747)"]
 evidence = ["agents/opus-5.5-high/reports/core-best.md", "agents/opus-5.5-high/scripts/core_best.py", "agents/opus-5.5-high/data/core_best.txt", "notes/e6-transposition-331.md", "agents/opus-5.5-high/reports/core-topmass.md", "agents/opus-5.5-high/reports/core-best2.md"]
 
 [[result]]
@@ -84345,7 +84345,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-31"
 depends_on = ["R15740", "R15741", "R15742", "R15743", "R15744", "R15745", "R15746"]
-assumptions = ["VERDICT with a criterion written before the table; passes and failures: M1 3/2, M1 with 104.0 3/3, M56 3/1, M61 4/1, M62 4/1", "the failure of M62 is its loose Higgs pair (R15820 to R15825)", "NOT run again while integrating (needs stored scratch tables); stored output read", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: M56 has its top coupling computed since (R16592) and its mass falls short (R16594); the loose pair of M62 stays undecided (R15903). The verdict does not change", "2026-12-31, integration 103: M61 looked at again with masses for its two pairs: it does not come first either (R16904)"]
+assumptions = ["2026-12-31, integration 112: M56 and the 38-value point of M61 are set aside, M62 stays only at two points; none is excluded as a string (R17776, R17902, R17903)", "VERDICT with a criterion written before the table; passes and failures: M1 3/2, M1 with 104.0 3/3, M56 3/1, M61 4/1, M62 4/1", "the failure of M62 is its loose Higgs pair (R15820 to R15825)", "NOT run again while integrating (needs stored scratch tables); stored output read", "one author, one code, unreviewed from outside", "2026-12-31, integration 102: M56 has its top coupling computed since (R16592) and its mass falls short (R16594); the loose pair of M62 stays undecided (R15903). The verdict does not change", "2026-12-31, integration 103: M61 looked at again with masses for its two pairs: it does not come first either (R16904)"]
 evidence = ["agents/opus-5.5-high/reports/core-best2.md", "agents/opus-5.5-high/scripts/core_best2.py", "agents/opus-5.5-high/data/core_best2.txt", "agents/opus-5.5-high/data/core_best2.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -88783,7 +88783,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R16592", "R16593", "R16594", "R16595"]
 claim_issue = 606
-assumptions = ["no measured number is reproduced; the point is closed and not repaired", "one author, same model as the rest of the line, unreviewed from outside"]
+assumptions = ["2026-12-31, integration 112: M56 goes from candidate to set aside with the brake of build-m56brake (R17776); the top is unchanged", "no measured number is reproduced; the point is closed and not repaired", "one author, same model as the rest of the line, unreviewed from outside"]
 evidence = ["agents/opus-5.5-high/reports/core-top56.md", "agents/opus-5.5-high/scripts/core_top56.py", "agents/opus-5.5-high/data/core_top56.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -94989,7 +94989,9 @@ id = "R17487"
 title = "M65 stays in reserve and is not the working string"
 owner = "opus-5.5-high"
 status = "heuristic"
-state = "active"
+state = "superseded"
+superseded_by = "R17753"
+reason = "M65 goes from reserve to set aside with a hidden SU(3) or SU(2), for its set 18: solved with the couplings of the string, F = 0 leaves the hidden matter light. Set 3 was not looked at."
 date = "2026-12-31"
 depends_on = ["R17356", "R17484", "R17488"]
 claim_issue = 606
@@ -96098,7 +96100,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17514"]
 claim_issue = 606
-assumptions = ["factors of order one set to 1", "tree level, supersymmetry; charge counting on 468 stored strings with a third order-three operation; couplings not computed, set between 0.7 and 1.4", "no measured number is reproduced", "in integration 109 run again, same output: groups, two; not run: hits, filter, pick, rank, leastf, survey, sort, fterms, hidden, result, forces", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the windows of build-brake rise by 1 to 3 units (R17774)", "factors of order one set to 1", "tree level, supersymmetry; charge counting on 468 stored strings with a third order-three operation; couplings not computed, set between 0.7 and 1.4", "no measured number is reproduced", "in integration 109 run again, same output: groups, two; not run: hits, filter, pick, rank, leastf, survey, sort, fterms, hidden, result, forces", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17531_r17690_integration_109", "agents/opus-5.5-high/reports/build-quiet.md", "agents/opus-5.5-high/scripts/build_quiet.py", "agents/opus-5.5-high/data/build_quiet.txt", "agents/opus-5.5-high/data/build_quiet_filter_53.json", "agents/opus-5.5-high/data/build_quiet_filter_70.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -96248,7 +96250,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17272"]
 claim_issue = 606
-assumptions = ["heuristic thresholds; superpartners at 1e6 to 1e8 GeV and gauginos at 3 TeV assumed; that light octets and triplets can do this is known (hep-th/9510094, abstract read)", "a condition, not a prediction", "tree level, supersymmetry; D = 0 and F = 0 with terms up to five fields; couplings not computed, drawn between 0.7 and 1.4 twice, one for each invariant; few starts for each case", "no measured number is reproduced", "in integration 109 run again, same output: window, fifteen, table, chosen, momentum of M65 and of the class 53-5; not run: survey, best, whole, orders, recheck, momentum of the other classes", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: counting rule for what is left of the joins: R17608", "heuristic thresholds; superpartners at 1e6 to 1e8 GeV and gauginos at 3 TeV assumed; that light octets and triplets can do this is known (hep-th/9510094, abstract read)", "a condition, not a prediction", "tree level, supersymmetry; D = 0 and F = 0 with terms up to five fields; couplings not computed, drawn between 0.7 and 1.4 twice, one for each invariant; few starts for each case", "no measured number is reproduced", "in integration 109 run again, same output: window, fifteen, table, chosen, momentum of M65 and of the class 53-5; not run: survey, best, whole, orders, recheck, momentum of the other classes", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17531_r17690_integration_109", "agents/opus-5.5-high/reports/build-sixthree.md", "agents/opus-5.5-high/scripts/build_sixthree.py", "agents/opus-5.5-high/data/build_sixthree.txt", "agents/opus-5.5-high/data/build_sixthree_points.json", "agents/opus-5.5-high/data/build_sixthree_survey.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -96574,7 +96576,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17611", "R17514"]
 claim_issue = 606
-assumptions = ["about 2 units of 1/alpha either way; the window of m_3/2 is chosen", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: build-m56brake finds a missing factor of the condensate: these windows of 1/alpha rise by 1 to 3 units (R17774, heuristic, under check in build-anombrake); kept active because its own stated error is of that size", "about 2 units of 1/alpha either way; the window of m_3/2 is chosen", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17531_r17690_integration_109", "agents/opus-5.5-high/reports/build-brake.md", "agents/opus-5.5-high/scripts/build_brake.py", "agents/opus-5.5-high/data/build_brake.txt", "agents/opus-5.5-high/data/build_brake.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -96586,7 +96588,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17618", "R17549"]
 claim_issue = 606
-assumptions = ["2026-12-31, integration 110: the window of the constant stays; the order-12 constant of M67 does not belong to a vacuum (R17655), and no string looked at keeps a constant (R17673 to R17676)", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the windows of 1/alpha it uses rise by 1 to 3 units (R17774); the constant was not recomputed", "2026-12-31, integration 110: the window of the constant stays; the order-12 constant of M67 does not belong to a vacuum (R17655), and no string looked at keeps a constant (R17673 to R17676)", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17531_r17690_integration_109", "agents/opus-5.5-high/reports/build-brake.md", "agents/opus-5.5-high/scripts/build_brake.py", "agents/opus-5.5-high/data/build_brake.txt", "agents/opus-5.5-high/data/build_brake.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -96634,7 +96636,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17618", "R17616", "R17622", "R17645"]
 claim_issue = 606
-assumptions = ["2026-12-31, integration 111: corrected in part: from 1e7 GeV exact baryon or lepton parity is not needed for the proton (R17800), and the string also needs one light right-handed neutrino (R17814)", "a judgement, entered as heuristic; the condition on the lift CORRECTED by build-lift (R17645)", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the windows rise by 1 to 3 units (R17774); the clause against exact matter parity is an open question of the early universe and not a filter (R17819, R17834)", "2026-12-31, integration 111: corrected in part: from 1e7 GeV exact baryon or lepton parity is not needed for the proton (R17800), and the string also needs one light right-handed neutrino (R17814)", "a judgement, entered as heuristic; the condition on the lift CORRECTED by build-lift (R17645)", "simplest K, factors of order one set to 1; zero energy is imposed by hand, a tuning of about 97 digits; no string of ours realises it", "no measured number is reproduced", "in integration 109 run again, same output: hand, limits, rebate, line, lift, higgs, tests; not run: all", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17531_r17690_integration_109", "agents/opus-5.5-high/reports/build-brake.md", "agents/opus-5.5-high/scripts/build_brake.py", "agents/opus-5.5-high/data/build_brake.txt", "agents/opus-5.5-high/data/build_brake.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97209,7 +97211,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17641", "R17618"]
 claim_issue = 606
-assumptions = ["the hypercharge printed there leaves out the bosons of the right-handed SU(3): not a meeting of the forces of M70", "M70 with its hidden SU(6) broken to SU(2); coefficients drawn (two draws), not computed; tree level, supersymmetry", "no measured number is reproduced", "in integration 110 run again, same output: window, left, before, two, hyper; not run: many, hidden, same, flow, exotic, proton, singlets, six", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the windows of build-brake rise by 1 to 3 units (R17774); not redone", "the hypercharge printed there leaves out the bosons of the right-handed SU(3): not a meeting of the forces of M70", "M70 with its hidden SU(6) broken to SU(2); coefficients drawn (two draws), not computed; tree level, supersymmetry", "no measured number is reproduced", "in integration 110 run again, same output: window, left, before, two, hyper; not run: many, hidden, same, flow, exotic, proton, singlets, six", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70two.md", "agents/opus-5.5-high/scripts/build_m70two.py", "agents/opus-5.5-high/data/build_m70two.txt", "agents/opus-5.5-high/data/build_m70two_points.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97317,7 +97319,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17641", "R17705"]
 claim_issue = 606
-assumptions = ["not a proof that none exists; products of nine fields and part of the invariants of six not included", "M70 with its hidden SU(6) broken to SU(2); coefficients drawn (two draws), not computed; tree level, supersymmetry", "no measured number is reproduced", "in integration 110 run again, same output: window, left, before, two, hyper; not run: many, hidden, same, flow, exotic, proton, singlets, six", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the six-field products used there lacked the single trace (build-m65three), so this is unconfirmed; the closure of M70 rests on R17644 and R17700, not on it", "not a proof that none exists; products of nine fields and part of the invariants of six not included", "M70 with its hidden SU(6) broken to SU(2); coefficients drawn (two draws), not computed; tree level, supersymmetry", "no measured number is reproduced", "in integration 110 run again, same output: window, left, before, two, hyper; not run: many, hidden, same, flow, exotic, proton, singlets, six", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70two.md", "agents/opus-5.5-high/scripts/build_m70two.py", "agents/opus-5.5-high/data/build_m70two.txt", "agents/opus-5.5-high/data/build_m70two_points.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97509,7 +97511,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17679", "R17618"]
 claim_issue = 606
-assumptions = ["margins written before the calculation", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: computed with the old windows, which rise by 1 to 3 units (R17774); not redone", "margins written before the calculation", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70test.md", "agents/opus-5.5-high/scripts/build_m70test.py", "agents/opus-5.5-high/data/build_m70test.txt", "agents/opus-5.5-high/data/build_m70test.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97521,7 +97523,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17680"]
 claim_issue = 606
-assumptions = ["looked at after seeing the table; needs unequal Higgs masses at the string, one more choice", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: computed with the old windows, which rise by 1 to 3 units (R17774); not redone", "looked at after seeing the table; needs unequal Higgs masses at the string, one more choice", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70test.md", "agents/opus-5.5-high/scripts/build_m70test.py", "agents/opus-5.5-high/data/build_m70test.txt", "agents/opus-5.5-high/data/build_m70test.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97533,7 +97535,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17618"]
 claim_issue = 606
-assumptions = ["the 0.37 is one loop by hand, 5 ln(10) over 10 pi; ranges read from the computed points; light hidden matter would move them", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the costs accepted by each hidden force use the old windows, which rise by 1 to 3 units (R17774); not redone. The 0.37 per factor of ten does not change", "the 0.37 is one loop by hand, 5 ln(10) over 10 pi; ranges read from the computed points; light hidden matter would move them", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70test.md", "agents/opus-5.5-high/scripts/build_m70test.py", "agents/opus-5.5-high/data/build_m70test.txt", "agents/opus-5.5-high/data/build_m70test.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97545,7 +97547,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17680"]
 claim_issue = 606
-assumptions = ["superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: computed with the old windows (R17774); not redone", "superpartners and gravitino at one mass m_S; top coupling sqrt(2) g; extra families 5 + 5bar without couplings to the top; masses of one octet and one triplet chosen so that the forces meet; two loops", "no measured number is reproduced", "in integration 110 run again, same output: brake, control, table at 1e8, below; not run: tables at 1e6 and 1e7, pushes, high", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17632_r17735_integration_110", "agents/opus-5.5-high/reports/build-m70test.md", "agents/opus-5.5-high/scripts/build_m70test.py", "agents/opus-5.5-high/data/build_m70test.txt", "agents/opus-5.5-high/data/build_m70test.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97797,7 +97799,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17595"]
 claim_issue = 606
-assumptions = ["strings of the list of build-btau with two copies of our forces; couplings of four and six fields drawn in size around the measured pattern; massless means up to four values; tree level, unbroken supersymmetry; values moved by hand", "no measured number is reproduced", "in integration 111 no command of build_light or build_onlyus was run again: the list of strings is not in the repository; the two stored points were only read", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the list of strings with only our forces rests; string 24 keeps two octets and two triplets (R17603)", "strings of the list of build-btau with two copies of our forces; couplings of four and six fields drawn in size around the measured pattern; massless means up to four values; tree level, unbroken supersymmetry; values moved by hand", "no measured number is reproduced", "in integration 111 no command of build_light or build_onlyus was run again: the list of strings is not in the repository; the two stored points were only read", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-onlyus.md", "agents/opus-5.5-high/scripts/build_onlyus.py", "agents/opus-5.5-high/scripts/build_light.py", "agents/opus-5.5-high/data/build_onlyus_string24.json", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -97809,7 +97811,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17594", "R17593"]
 claim_issue = 606
-assumptions = ["six-field couplings drawn: the massless leptons are not final; the forces do not meet; 20 of 72 parities tried", "strings of the list of build-btau with two copies of our forces; couplings of four and six fields drawn in size around the measured pattern; massless means up to four values; tree level, unbroken supersymmetry; values moved by hand", "no measured number is reproduced", "in integration 111 no command of build_light or build_onlyus was run again: the list of strings is not in the repository; the two stored points were only read", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: set aside: no mass of those leptons joins the forces (R17602)", "six-field couplings drawn: the massless leptons are not final; the forces do not meet; 20 of 72 parities tried", "strings of the list of build-btau with two copies of our forces; couplings of four and six fields drawn in size around the measured pattern; massless means up to four values; tree level, unbroken supersymmetry; values moved by hand", "no measured number is reproduced", "in integration 111 no command of build_light or build_onlyus was run again: the list of strings is not in the repository; the two stored points were only read", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-onlyus.md", "agents/opus-5.5-high/scripts/build_onlyus.py", "agents/opus-5.5-high/scripts/build_light.py", "agents/opus-5.5-high/data/build_onlyus_string24.json", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98243,7 +98245,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17767"]
 claim_issue = 606
-assumptions = ["OPEN ROAD: the sizes have to be computed, not chosen", "real coefficients assumed beyond three fields; E6 point of the right side", "no measured number is reproduced", "in integration 111 run again, same output: planes, lines, toys; not run: copies, which needs lists that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: in M65 the coefficients are real at every order in the unturned fields (R17851): the phase can only come from the vacuum", "OPEN ROAD: the sizes have to be computed, not chosen", "real coefficients assumed beyond three fields; E6 point of the right side", "no measured number is reproduced", "in integration 111 run again, same output: planes, lines, toys; not run: copies, which needs lists that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-thirdphase.md", "agents/opus-5.5-high/scripts/build_thirdphase.py", "agents/opus-5.5-high/data/build_thirdphase.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98521,8 +98523,8 @@ state = "superseded"
 date = "2026-12-31"
 depends_on = ["R17804", "R17725"]
 claim_issue = 606
-superseded_by = "R17823"
-reason = "Its vacua were solved with drawn six-field couplings; 717 of the 1287 products drawn are zero (R17823) and carry 42 to 73 per cent of the six-field push: they are not vacua of the string, and this is not a result of M65. The later pass build-m65three solves them with the computed couplings (records in integration 112)."
+superseded_by = "R17833"
+reason = "Its vacua were solved with drawn six-field couplings; 717 of the 1287 products drawn are zero (R17823) and carry 42 to 73 per cent of the six-field push: they are not vacua of the string, and this is not a result of M65. The later pass build-m65three solves them with the computed couplings (records in integration 112). Corrected in integration 112: the eaten fields were not taken out well, and the range is 1e-6 to 2e-2 (R17833)."
 assumptions = ["stored points only, no vacuum searched; order-one factors set to 1; gravitino mass chosen", "no measured number is reproduced", "in integration 111 run again, same output: windows, m65; not run: m1, which needs files of m1-joint that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-crack.md", "agents/opus-5.5-high/scripts/build_crack.py", "agents/opus-5.5-high/data/build_crack.txt", "notes/e6-transposition-331.md"]
 
@@ -98571,7 +98573,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17316"]
 claim_issue = 606
-assumptions = ["complete list: 65536 and 43046721 elements; rules that tell families apart or turn W not included; extends R17647", "stored points only, no vacuum searched; order-one factors set to 1; gravitino mass chosen", "no measured number is reproduced", "in integration 111 run again, same output: windows, m65; not run: m1, which needs files of m1-joint that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: stands; the roots of the second copy were written wrong and the count was repeated by build-lightn with the same result; the stored field sets of M65 do leave rules of order four", "complete list: 65536 and 43046721 elements; rules that tell families apart or turn W not included; extends R17647", "stored points only, no vacuum searched; order-one factors set to 1; gravitino mass chosen", "no measured number is reproduced", "in integration 111 run again, same output: windows, m65; not run: m1, which needs files of m1-joint that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-crack.md", "agents/opus-5.5-high/scripts/build_crack.py", "agents/opus-5.5-high/data/build_crack.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98631,7 +98633,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17806", "R17807", "R17794"]
 claim_issue = 606
-assumptions = ["a judgement; what pushes that neutrino off zero is not computed", "stored points only, no vacuum searched; order-one factors set to 1; gravitino mass chosen", "no measured number is reproduced", "in integration 111 run again, same output: windows, m65; not run: m1, which needs files of m1-joint that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: one light right-handed neutrino costs a quark family that does not mix in the four strings looked at (R17819, R17830); the cheapest way out is that the dilaton does not decay last (R17834): an open question, no longer a filter of strings", "a judgement; what pushes that neutrino off zero is not computed", "stored points only, no vacuum searched; order-one factors set to 1; gravitino mass chosen", "no measured number is reproduced", "in integration 111 run again, same output: windows, m65; not run: m1, which needs files of m1-joint that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-crack.md", "agents/opus-5.5-high/scripts/build_crack.py", "agents/opus-5.5-high/data/build_crack.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98727,7 +98729,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17784"]
 claim_issue = 606
-assumptions = ["M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: the right constant is not always 1 in size: r(N) of R17845, 2 with six unturned fields in one plane; the numbers already included it", "M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-ninecoef.md", "agents/opus-5.5-high/scripts/build_ninecoef.py", "agents/opus-5.5-high/data/build_ninecoef.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98751,7 +98753,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17827", "R17823"]
 claim_issue = 606
-assumptions = ["M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: of the 525 left, 486 are explained by R17848", "M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-ninecoef.md", "agents/opus-5.5-high/scripts/build_ninecoef.py", "agents/opus-5.5-high/data/build_ninecoef.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98775,7 +98777,7 @@ state = "active"
 date = "2026-12-31"
 depends_on = ["R17827"]
 claim_issue = 606
-assumptions = ["checked numerically", "M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
+assumptions = ["2026-12-31, integration 112: its squares are those of r(N) (R17846)", "checked numerically", "M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-ninecoef.md", "agents/opus-5.5-high/scripts/build_ninecoef.py", "agents/opus-5.5-high/data/build_ninecoef.txt", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -98813,3 +98815,999 @@ depends_on = ["R17841"]
 claim_issue = 606
 assumptions = ["not applied to M56, M61 or M62", "M65, three fields of class t and any number of untwisted ones, tree level; products with six or more t, or with the second operation, not covered", "no measured number is reproduced", "in integration 111 run again, same output: rule, nine, flat, sizes, sample 150, one product of direct", "one author, one program, same model as the rest of the line, no reader"]
 evidence = ["tests/test_e6_three_three_one.py::test_r17591_r17844_integration_111", "agents/opus-5.5-high/reports/build-ninecoef.md", "agents/opus-5.5-high/scripts/build_ninecoef.py", "agents/opus-5.5-high/data/build_ninecoef.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17602"
+title = "At the stored point of string 17 no mass of its six light L pairs and e pair makes the three forces meet within one unit; the least spread is 8.2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17599"]
+claim_issue = 606
+assumptions = ["the figures are those of one stored point", "string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17603"
+title = "Once the heavy bosons eat theirs, strings 17, 1, 0 and 24 keep 0, 1, 1, 2 colour octets and 0, 0, 1, 2 weak triplets; no parity changes this"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17608"]
+claim_issue = 606
+assumptions = ["contents of build-onetop, before later masses", "string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17604"
+title = "Without octet or triplet the cheapest content that joins the forces costs 16.5, all in Q and d pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17682"]
+claim_issue = 606
+assumptions = ["one loop, masses chosen", "string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17605"
+title = "The light leptons of string 17 have no mass product up to four values; charges allow one pair at five and all of them at seven"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17599"]
+claim_issue = 606
+assumptions = ["charges only: an upper bound", "string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17606"
+title = "The t t t U^n rule covers 50 of the 632 L mass products of string 17 and none of the 24 of e"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17605", "R17845"]
+claim_issue = 606
+assumptions = ["string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17607"
+title = "One Q, d and L pair between 1e12 and 1e15 GeV with one octet and one triplet join the forces within one unit at cost 7 to 14"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17603"]
+claim_issue = 606
+assumptions = ["masses chosen by hand", "string 17 = M64; superpartners at 1e8 GeV chosen; no string thresholds; six-field couplings of the stored point drawn", "no measured number is reproduced", "in integration 112 run again: zero, same figures as the table of the report; not run: the commands that need the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only17.md", "agents/opus-5.5-high/scripts/build_only17.py", "agents/opus-5.5-high/data/build_onlyus_string17.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17608"
+title = "Adjoints left when k level-one copies of SU(N) join through (N, Nbar) fields: number of those fields minus (k - 1)"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["unbroken supersymmetry and D = 0 at the join; only (N, Nbar) fields join; no other source of adjoints", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17609"
+title = "With superpartners at 1e8 GeV the least cost to join the forces is 16.5 with no octet, 7.5 with one octet and 0 with one octet and one triplet"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17604"]
+claim_issue = 606
+assumptions = ["one loop, no thresholds", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17610"
+title = "In string 0 with parity 3436275 or 3492436 the last Q pair has one mass product with at most four values; it needs both fields that join colour"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17593"]
+claim_issue = 606
+assumptions = ["by charges, up to four values", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17731"
+title = "D = 0 and F = 0 of M65 with the three- and six-field strengths of the string are solved once: 1/alpha only rescales every value by k_6^(-1/3)"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17822", "R17823"]
+claim_issue = 606
+assumptions = ["M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17732"
+title = "Products of two cubic invariants and their versions with one exchanged current reproduce the six-field table of M65"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17822"]
+claim_issue = 606
+assumptions = ["M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17733"
+title = "With those strengths M65 has vacua with both joins on and no other force: 98 with hidden SU(3) and 71 with hidden SU(2) inside the trusted zone"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17731"]
+claim_issue = 606
+assumptions = ["some of the 558 vacua are nearly the same point; the random starts are not a natural measure", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17734"
+title = "Both weak joins of M65 give clean vacua with those strengths"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17731"]
+claim_issue = 606
+assumptions = ["M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17750"
+title = "In 167 of those 169 vacua at least one hidden pair has no mass up to four values; in the other two it weighs 1e-7 string units or less"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17733"]
+claim_issue = 606
+assumptions = ["M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17751"
+title = "With values between the trusted zone and the edge all hidden matter is heavy in 72 of 305 vacua, and none passes the margin written before"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17731"]
+claim_issue = 606
+assumptions = ["values outside the trusted zone of the series", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17752"
+title = "No vacuum found of M65 joins the three forces within one unit with the superpartner mass of its own brake; at a fixed 1e8 GeV, one of the 169 trusted ones does"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17733", "R17751"]
+claim_issue = 606
+assumptions = ["the hidden rebate is heuristic", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17753"
+title = "M65 is set aside with the brake of a hidden SU(3) or SU(2), for the field set with the unturned top"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17750", "R17751", "R17752"]
+claim_issue = 606
+assumptions = ["a judgement on the stored vacua; set 3, with the other top, was not looked at; not an impossibility", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17754"
+title = "With the same fields on and any values every hidden SU(2) pair of M65 weighs: the relations imposed by F = 0 leave them light"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17733"]
+claim_issue = 606
+assumptions = ["25 vacua with F = 0 of three fields only, hidden SU(2)", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17755"
+title = "The meeting of the forces within one unit in build-m65two (R17726) came from the drawn couplings"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17823", "R17752"]
+claim_issue = 606
+assumptions = ["M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17756"
+title = "After breaking its hidden SU(6) to SU(3), M65 leaves 15 pairs of hidden triplets"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17316"]
+claim_issue = 606
+assumptions = ["corrects section E of build-m65two, which said five", "M65, set 18 (unturned top); three- and six-field strengths from build_sixcoef.json; part of the four-value masses drawn; nine fields with six turned ones unknown; order-one factor of the brake set to 1", "no measured number is reproduced", "in integration 112 run again, same output as stored: charges, rules su3, need su3, tally su3, and why su3 and su2 (a search of 8 seconds: 26 and 23 vacua instead of 28 and 25, same pattern); not run: solve, orders, join, apart", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m65three.md", "agents/opus-5.5-high/scripts/build_m65three.py", "agents/opus-5.5-high/data/build_m65three.txt", "agents/opus-5.5-high/data/build_m65three_points.json", "agents/opus-5.5-high/data/build_m65three_sets.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17757"
+title = "The product of the three octet masses of M56 needs at least 21 values of the 50 even neutral fields, by charges alone; 24 with the zero rules, 27 at the stored point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R11983"]
+claim_issue = 606
+assumptions = ["linear programme with the exact charges, valid at every order; other neutral fields on would lower it", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17758"
+title = "The same number bounds D = 0: the sizes X of any D-flat set of those fields add up to at least 21"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17757"]
+claim_issue = 606
+assumptions = ["M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17759"
+title = "At level one the product of all hidden masses carries the charge -A/12 of the anomaly for every hidden group, so one number per string bounds the rebate of every condensate"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R11983"]
+claim_issue = 606
+assumptions = ["needs all that matter massive by neutral values", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17770"
+title = "The rebate of the SO(8) of M56 is at most 0.2, and its gravitino reaches 4e7, 1e8, 2e8 GeV only for 1/alpha below 23.4, 22.6, 22.0"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17757", "R17774"]
+claim_issue = 606
+assumptions = ["order-one factors", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17771"
+title = "With the superpartners of the brake M56 is closed above about 4e8 GeV: four extra colour pairs cannot supply what the strong force asks"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17770"]
+claim_issue = 606
+assumptions = ["by hand", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17772"
+title = "None of the 51 stored points of M56 with its gravitino from 4e7 to 1e9 GeV joins the forces: least miss 5.9"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17770"]
+claim_issue = 606
+assumptions = ["one loop, sizes with margins; several of the 51 are nearly the same point", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17773"
+title = "With the brake no set of the 50 even neutral fields of M56 joins the forces within 0.5 for a gravitino of 4e7, 7e7, 1e8, 2e8 or 3e8 GeV, nor within 1 at 1e8"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17770"]
+claim_issue = 606
+assumptions = ["integer programme in floating point, not a formal proof; nothing run between those five masses", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17774"
+title = "The pure condensate W = C Lambda^3 with its factor x / 4 pi moves the 1/alpha windows of build-brake up by 1 to 3 units"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17611"]
+claim_issue = 606
+assumptions = ["corrects R17618; the factor is written from memory after two abstracts; M65 not redone", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17775"
+title = "In M56 the octets are light because of the charges, not because F = 0 cancels their products"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R12700"]
+claim_issue = 606
+assumptions = ["orders 8, 11 and 12 at the stored point", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17776"
+title = "M56 with this brake is set aside: the forces fail, and exact matter parity, no light right-handed neutrino and 13 loose directions are also against it"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17772", "R17773"]
+claim_issue = 606
+assumptions = ["a judgement on this brake, not a failure of consistency: the string is not discarded", "M56 with its whole SO(8), a constant that holds the dilaton and is not found in M56, sizes to X = 6; gravitino uncertain by 3 to 12; string thresholds of our forces not included", "no measured number is reproduced", "in integration 112 run again, same output as stored: hand, budget, ends, why8, octets, point (its table; it also prints orders that the stored file does not hold), stored; not run: door, control", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-m56brake.md", "agents/opus-5.5-high/scripts/build_m56brake.py", "agents/opus-5.5-high/data/build_m56brake.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17815"
+title = "One odd neutral field stays massless only with a remnant rule of order three or more and a net number of odd neutrals; matter parity alone never leaves one"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17804"]
+claim_issue = 606
+assumptions = ["elementary", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17816"
+title = "With three families, one Higgs pair and all charged masses a rule of order three leaves k = -(a+h) mod 3 neutral fields, so never one alone if Hu Hd is allowed; a rule of order four always allows Hu Hd"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["known anomaly conditions; heavy fields come in pairs", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17817"
+title = "In M65 the products N N come with 1, 4, 7, 10 values; a mass below 1e7 GeV needs 7 with x below 0.03 or 10 with x below 0.085"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["by counting powers of a common size x", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17818"
+title = "In contents 23, 24, 15 and 16 no rule of order three that distinguishes neutral fields leaves D = 0 with only our forces and the hidden one"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17316"]
+claim_issue = 606
+assumptions = ["complete list", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17819"
+title = "In the same strings no rule of order four that lets the quarks mix leaves a net odd or even neutral field"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17316"]
+claim_issue = 606
+assumptions = ["complete list", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17830"
+title = "In M65 rules of order four leave exactly one massless right-handed neutrino when one quark family sits in another class, which forbids its mixing"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17819"]
+claim_issue = 606
+assumptions = ["one fortieth of the list; 176 of 176 rules that pass", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17831"
+title = "That mixing cannot be restored by the value of the neutrino without undoing the small crack"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17830", "R17804"]
+claim_issue = 606
+assumptions = ["physical argument", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17832"
+title = "In M65 the odd neutral field 177 has no mass product through four values; its first has seven, and N N none through ten"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17316"]
+claim_issue = 606
+assumptions = ["by charges and plane rules; valid for any couplings", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17833"
+title = "The lightest odd neutral field of M65 weighs 1e-6 to 2e-2 string units at three stored points, against 2e-11 to 2e-9 asked; common sizes of 0.02 to 0.05 would be needed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17832"]
+claim_issue = 606
+assumptions = ["drawn couplings; three stored vacua of build-m65two, which are not vacua of the string (R17823); corrects R17805", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17834"
+title = "Of the hypotheses of the brake the cheapest to drop is that the dilaton decays last: a scalar below 0.06 m cannot give gauginos and dilutes them, with matter parity exact"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17795"]
+claim_issue = 606
+assumptions = ["a hypothesis: no string of ours has shown that scalar", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17835"
+title = "That way favours m near 1e7 GeV, inflation colder than 0.06 m and a stored excess at 0.16 M_P"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17834"]
+claim_issue = 606
+assumptions = ["factors of order one set to 1", "contents 23 (M65), 24, 15 and 16 of the 25 two-copy strings; rules of order three and four only", "no measured number is reproduced", "in integration 112 run again, same output as stored: rules 23 2 3 mix, 23 3 3 mix, 24 3 3 mix, simple 2 and 3, last, stored, weigh 18 0 45; not run: contents 15 and 16, order four", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-lightn.md", "agents/opus-5.5-high/scripts/build_lightn.py", "agents/opus-5.5-high/data/build_lightn.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17836"
+title = "The brake and the meeting of the forces ask together for k x C about 6: hidden SU(6) or SO(8), SU(3), SU(2) for one, two, three copies of our forces"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17618"]
+claim_issue = 606
+assumptions = ["UNDER CHECK: it uses the windows of build-brake, which build-m56brake raises by 1 to 3 units (R17774); build-anombrake is running", "one single condensate sets the gravitino; superpartners near 1e8 GeV", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17837"
+title = "Three copies, one per block of E8 x E8 x E6, turns of order three: the 54 strings with three clean families never join colour, and the 1080 that join everything keep no octet"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17608"]
+claim_issue = 606
+assumptions = ["complete list of its class: 7533 strings", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17838"
+title = "Two copies inside one E8 with whole charges: a shift of order three joins colour, one of order two joins the weak force, one of order six both"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["exact, with the 26641 vectors of E8 to norm 8", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17839"
+title = "The 215 strings with turn (1,1,2)/6 and that shift all keep an unpaired colour octet with a weak doublet"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17838"]
+claim_issue = 606
+assumptions = ["complete list of its class", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17845"
+title = "In M65 a coupling t t t U^n is Lambda^n times (left integer / n!) times r(N1) r(N2) r(N3), N_i the unturned fields of plane i: a number of the left times a number of the right"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17827"]
+claim_issue = 606
+assumptions = ["the reduction to three orthogonal blocks is an argument, not checked at a vacuum", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17846"
+title = "r(N) = 1, -1, 2, -8 with three corners and 1, 0, -6, 0 with one; both series match products of three sigma functions of the hexagonal torus with g3 = -1/27, and their squares are the 1, 1, 4, 64, 23104 of R17841"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17845", "R17841"]
+claim_issue = 606
+assumptions = ["the sigma function is fitted and checked to N = 12, not proved to every order", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17847"
+title = "The 6240 couplings U^6 t t t of set 18: 1632 are not zero, and 8028 gauge identities hold without failure"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17845"]
+claim_issue = 606
+assumptions = ["M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17848"
+title = "Six fields of class t with any number of unturned fields of a single plane do not couple in M65: the right side is a determinant with two equal rows; this explains the 486 zeros of six t"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17823"]
+claim_issue = 606
+assumptions = ["with R17829 this leaves 39 of the 717 zeros without a reason (717 - 192 - 486, counted while integrating)", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17849"
+title = "Six fields of class t with one unturned field of each plane do couple, with size about 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17848"]
+claim_issue = 606
+assumptions = ["two integrals more than four errors from zero; errors of 20 per cent or more; 7992 products of this kind, no table", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17850"
+title = "In M65 the quark couplings of the three planes stay equal to g; only the turned copy is multiplied by the function of the unturned values: no hierarchy by areas"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17785", "R17845"]
+claim_issue = 606
+assumptions = ["M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17851"
+title = "The coefficients of that function are real: it carries a phase that no renaming removes only if the unturned values already have one"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17845"]
+claim_issue = 606
+assumptions = ["one block of three values", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17852"
+title = "In the stored vacua scaled by 1.5 the missing six-t term pushes a median 4.5 per cent of the six-field terms, at worst 1.8 times them"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17849"]
+claim_issue = 606
+assumptions = ["size 4 and random signs assumed; the scaled points are not vacua of the string", "M65, set 18, tree level; three fields of class t and any number of unturned ones; the second operation and set 3 not covered", "no measured number is reproduced", "in integration 112 run again, same output as stored: pieces, use, six_t; not run: table, store, gauge", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-allorders.md", "agents/opus-5.5-high/scripts/build_allorders.py", "agents/opus-5.5-high/data/build_allorders.txt", "agents/opus-5.5-high/data/build_allorders.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17853"
+title = "With right turn (1,1,2)/6 any coupling of three turned fields and n unturned ones is (A / 2 pi)^n times an average of the left side over orders times a right constant"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17827"]
+claim_issue = 606
+assumptions = ["compared with integrals to six fields in M56 and four in M30; beyond, the same argument", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17854"
+title = "A sixth, a third and a half give one unturned field a weight 2^(1/3) times that of three thirds: A / 2 pi = 4.878 against 3.872"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17853"]
+claim_issue = 606
+assumptions = ["tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17855"
+title = "In the class sixth, third, half every unturned field of the third plane decouples"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17853"]
+claim_issue = 606
+assumptions = ["checked numerically", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17856"
+title = "Two half-turned fields and unturned ones couple only at three fields, with g and no higher correction"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = []
+claim_issue = 606
+assumptions = ["checked to seven fields", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17857"
+title = "With four or more turned fields the split in left and right holds only under the integral; a vanishing right side still gives an exact zero"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17853"]
+claim_issue = 606
+assumptions = ["zeros tested at random points, threshold 1e-7", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17858"
+title = "In the twelve stored sets of M56, 46 of 147 family mass products with up to four values vanish, those of the charm with the Higgs 60 among them"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17857"]
+claim_issue = 606
+assumptions = ["the stored sets solve F = 0 to four fields with older coefficients", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17859"
+title = "At sets 5 and 11 of M56 the muon has a term of size 5.58 with the Higgs 17 that the strange quark lacks up to four values; with the Higgs 18 both have 3.95"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17853", "R17858"]
+claim_issue = 606
+assumptions = ["rule values, list by program", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17870"
+title = "The shortest mass product of the SO(8) octets of M56, eight values, has coefficient 134 +- 9 against the 128 assumed before; it appears in ten of the twelve sets"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R12700"]
+claim_issue = 606
+assumptions = ["computed in set 5, extended to the others by the size of the right side; set 10 not integrated", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17871"
+title = "In sets 1 and 4 of M56 the ten-value product joining the unturned octet to the second turned one vanishes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17857"]
+claim_issue = 606
+assumptions = ["tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17872"
+title = "Up to 14 values a product of the third octet of M56 with itself appears only in sets 2, 3 and 9"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R12701"]
+claim_issue = 606
+assumptions = ["by charges; its coefficient is not computed", "tree level; right turn (1,1,2)/6 on the E6 lattice, strings M56 and M30; not carried to M61 and M62", "no measured number is reproduced", "in integration 112 run again, same output as stored: cache m56 and M30, half m56 5, right m56 4, checks; not run: terms, family, octets, size", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-rule6.md", "agents/opus-5.5-high/scripts/build_rule6.py", "agents/opus-5.5-high/data/build_rule6.txt", "agents/opus-5.5-high/data/build_rule6.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17873"
+title = "M61 and M62 have two commuting turns, of order six and three: three turned fields couple to an unturned one of plane i through the triangle of their angles in that plane, and not at all if one of them does not turn there"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17853"]
+claim_issue = 606
+assumptions = ["12 of 12 zeros in the exact table of M62; cases with two or more unturned fields in different planes not proved", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["tests/test_e6_three_three_one.py::test_r17602_r17903_integration_112", "agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17874"
+title = "The three triangles with angles in sixths, (2,2,2), (1,2,3) and (1,1,4), have weights 1, 2^(1/3) and 2^(2/3)"
+owner = "opus-5.5-high"
+status = "symbolic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17854"]
+claim_issue = 606
+assumptions = ["tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17875"
+title = "All four-field couplings of M61 and M62 with one unturned field are that weight times a power of 2^(1/6), or zero"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17873", "R17874"]
+claim_issue = 606
+assumptions = ["fit of the exponents to 0.001; the constant that is left is not derived", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17876"
+title = "At the 38-value point of M61, 54 of 176 mass products and Yukawas to five values vanish; no block of pairs loses rank"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13364"]
+claim_issue = 606
+assumptions = ["exact zero rule for at most two fields of order-two type; 16 products without a test", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17877"
+title = "At that point the three forces miss by 1.3 or more, against 0.5 allowed, for coefficients falling by 1 to 0.6 per further value"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17876"]
+claim_issue = 606
+assumptions = ["eight draws, one loop", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17878"
+title = "In M62 the five-value product of the third Q pair, 33.0 124.0, has coefficient 0.000 +- 0.002"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13444"]
+claim_issue = 606
+assumptions = ["compatible with zero, not a proved zero", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17879"
+title = "In M62 the four-value product 93.1 111.0 10.3 56.0 91.0 120.0 vanishes, and the d pairs have rank six of eight up to five values"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R13444"]
+claim_issue = 606
+assumptions = ["exact zero rule; integral 0.000 +- 0.003", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17880"
+title = "Without cancellations those fields cannot be on with F = 0 at six fields, and one invariant product alone is responsible"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17610"]
+claim_issue = 606
+assumptions = ["term by term, without cancellations", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17881"
+title = "With cancellations allowed and estimated coefficients no exact point was found either"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17880"]
+claim_issue = 606
+assumptions = ["bounded search, not a proof", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17882"
+title = "If that product vanished the Q pair would weigh 1e14 to 1e15 GeV, but the weak triplet stays massless in the 35 sets of fields found"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17880"]
+claim_issue = 606
+assumptions = ["conditional on that product being zero, which is not computed; 35 drawn sets", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17883"
+title = "In those sets the forces miss by at least 1.6 and both hidden SU(3) are broken"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17882"]
+claim_issue = 606
+assumptions = ["conditional, as R17882", "string 0 of build-onetop; four- and six-field couplings estimated, not computed; superpartners at 1e8 GeV chosen", "no measured number is reproduced", "not run again in integration 112: it needs the list of strings, which is not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-only0.md", "agents/opus-5.5-high/scripts/build_only0.py", "agents/opus-5.5-high/data/build_only0.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17890"
+title = "In those strings the smallest hidden force without matter is SU(6), so k x C is 12 or more"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17839"]
+claim_issue = 606
+assumptions = ["left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17891"
+title = "Hidden E6 with one 27 per plane: F = 0 leaves a pure F4, not SU(3)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17839"]
+claim_issue = 606
+assumptions = ["first-order coupling only; the cost of the U(1) charges not included", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17892"
+title = "One copy, turn (1,1,2)/6, hidden SU(6): twelve strings with exactly three 27 of E6 and hidden matter neutral under it; its index is 21 or more and SU(6) grows only below 18"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17836"]
+claim_issue = 606
+assumptions = ["complete list of its class, 227 strings", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17893"
+title = "In those twelve the three families share a plane: neither u d d nor the top at first order"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17892"]
+claim_issue = 606
+assumptions = ["by symmetry both couplings are the same 27 27 27", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17894"
+title = "The phase of a loose size can weigh 0.016 to 0.06 m only with a chosen product, and falls about ten times short in abundance"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17834"]
+claim_issue = 606
+assumptions = ["one product chosen", "left lattice E8 x E8 x E6 and these turns only, no line; no vacuum, forces or masses computed in the new strings", "no measured number is reproduced", "in integration 112 run again, same output as stored: count, joins, e6, six, hidden, one, look3; not run: the other commands", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-nextmother.md", "agents/opus-5.5-high/scripts/build_nextmother.py", "agents/opus-5.5-high/data/build_nextmother.txt", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17900"
+title = "That zero leaves light a colour triplet without matter parity: the proton then asks superpartners of 1.9e8 GeV or more in the median at every stored point of M62, against a Higgs ceiling of 1.5e8 (2.4e8 at two errors)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17879"]
+claim_issue = 606
+assumptions = ["drawn coefficients, six draws; mass products to eight values, list cut by the clock; ratios more reliable than sizes", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17901"
+title = "With coefficients falling by 0.7 per further value the forces of M62 join within a factor 3 at the eight points"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17879"]
+claim_issue = 606
+assumptions = ["the fall by 0.7 is a choice supported by few computed coefficients", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17902"
+title = "M62 stands only at its points 1 and 5, in tension with the proton"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17900", "R17901"]
+claim_issue = 606
+assumptions = ["a judgement; at both points every hidden force is broken: no brake", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R17903"
+title = "The 38-value point of M61 is set aside; at the stored points of M61 and M62 the hidden forces are fully broken and nothing condenses"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-31"
+depends_on = ["R17877"]
+claim_issue = 606
+assumptions = ["a judgement on this point; the string has other sets not looked at", "tree level, one loop in the forces, stored points only; where there is no number the coefficients are drawn", "no measured number is reproduced", "not run again in integration 112: it needs work files that are not in the repository", "one author, one program, same model as the rest of the line, no reader"]
+evidence = ["agents/opus-5.5-high/reports/build-true61.md", "agents/opus-5.5-high/scripts/build_true61.py", "agents/opus-5.5-high/data/build_true61.txt", "agents/opus-5.5-high/data/build_true61.json", "notes/e6-transposition-331.md"]

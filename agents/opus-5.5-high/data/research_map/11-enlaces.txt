@@ -886,3 +886,13 @@
 ~trasborde|trasfuente|cuánto pueden crecer los valores
 ~m64p|trasacoplos|falta calcular los suyos igual
 ~c24|trasacoplos|falta calcular los suyos igual
+~trastriangulo|trasacoplos|la suma de toda la serie
+~trastriangulo|x8F71D8|un triángulo en cada plano
+~trastriangulo|m56|46 de 147 productos valen cero
+~trasareas|trascp|la fase, solo desde los valores
+~trasveintiuno|m56|21 valores como poco
+~trascuenta|m64p|cero octetos y cero tripletes
+~trascuenta|trasoctete|qué piezas quedan
+~traskc|trasgrupo|usa esas ventanas
+~trasnfamilia|m65|una familia aparte
+~trasunacopia|trascoste|falta contar

@@ -1,6 +1,6 @@
 # build-anti: cinco familias y dos antifamilias
 
-**Qué se ha construido:** la regla que dice qué cuerda puede dar cinco familias y dos antifamilias, y la primera cuerda que las tiene, con tres familias netas y las cargas sueltas encerradas de forma exacta. No es un mundo completo: *no hay etiqueta nueva, M75 sigue libre*.
+**Qué se ha construido:** la regla que dice qué cuerda puede dar cinco familias y dos antifamilias, y la primera cuerda que encuentro con ellas, con tres familias netas y las cargas sueltas encerradas de forma exacta. No es un mundo completo: *no hay etiqueta nueva, M75 sigue libre*.
 **Qué cambia:** el paso de orden dos queda descartado con solo dos antifamilias. El trabajo pasa a la madre (13,26,31), giro (1,1,2)/6 y paso de orden tres.
 **Nuevo y comprobación:** nuevos, la cuenta de los cinco dieces (A.7), el cierre exacto con SU(8) y el motivo por el que u y e siguen a Q (C.3). Comprobación: los bosones que se comen parejas, hallado a la vez en build-unit.
 
@@ -27,7 +27,7 @@
 | (9,5) y (7,14) | tres | 0 |
 | (13,26,31), 3584 lugares | tres | **62** |
 
-Los ceros son lo que dice el paso 3.
+Los ceros de orden dos son los que anuncia el paso 3. Los de orden tres, porque esas madres traen un solo contrario.
 
 **Paso 6. Un regalo.** En 16 de esos 62 lugares hay una fuerza oculta SU(8) con muy poca materia: tres parejas. Todas las partículas de media carga la sienten, y nada más la siente. Si SU(8) encierra, *no queda ninguna carga suelta*.
 
@@ -48,7 +48,7 @@ Los ceros son lo que dice el paso 3.
 | θ³ | (1,0,1)/2 | sí, el segundo |
 
 - Con un plano quieto, la mitad de izquierda y la de derecha llegan juntas. Sale siempre una pareja, campo y contrario, y θ solo decide cuántos quedan de cada uno. *Ahí viven los contrarios.*
-- Con (1,1,2)/6 solo θ³ deja un plano quieto. θ² es (1,1,2)/3 y no deja ninguno. Hay menos sitios.
+- Con (1,1,2)/6 solo θ³ deja un plano quieto. θ² es (1,1,2)/3 y no deja ninguno. Hay menos sitios. *Excepción encontrada después:* en la cuerda de C los contrarios están en θ² con el paso, junto a los campos de su misma mano. Un sector sin plano quieto fija la mano, no la carga.
 
 En las 18 clases de madres SU(5) con giro (1,2,3)/6, todos los dieces contrarios están en θ⁴. En las SO(10) y E6 los hay también sin torcer y en θ (`numerical`, orden `mothers`).
 

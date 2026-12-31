@@ -1,4 +1,4 @@
-**Decisión en 4D que cambia: el paso 1 (24 y 12) ya no necesita la premisa 3 si un lector hostil confirma la sección 1. Basta con que la gravedad tire bien de las cuerdas *pesadas*. Sobran el lazo, el color, la luz y W. Para descartar D = 8, la premisa 3 sigue puesta.**
+**Decisión en 4D que cambia: el paso 1 (24 y 12) ya no necesita la premisa 3 si un lector hostil confirma la sección 1. Basta con que la gravedad tire bien de las cuerdas *pesadas*. Sobran el lazo, el color, la luz y W. Para descartar D = 8, core-law la sigue usando; core-d8join, sin revisar, propone quitarla también ahí.**
 
 - **Eslabón de la ley:** la premisa 3 de core-law, la más débil, en la raíz del paso 1.
 - **Impuesto:** cuerda cerrada y débil, espacio plano, un solo observador muy rápido, unión en un punto, gravedad como vibración.
@@ -38,13 +38,13 @@
 
 **Un hallazgo que corrige lo dicho.** 18 + 6 no era una rareza de papel. Tiene *un* gravitón, no doce, y sus vibraciones llenan los giros en los dos primeros niveles pesados. *El espectro solo no la quita.*
 
-**Lo que no digo.** No explica el 4 ni el 1/6. D = 8 sigue usando la premisa antigua.
+**Lo que no digo.** No explica el 4 ni el 1/6. D = 8 sigue usando la premisa antigua en la ley de hoy.
 
 **Confianza:** *la cuenta del paso 4, comprobada por código por trozos. Los pasos 1 a 3, a mano, un autor, sin revisar.* Las piezas son conocidas; no digo que sea nuevo.
 
 ---
 
-Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15080 a R15090, solo propuestas. Programa: [core_partner.py](../scripts/core_partner.py), dos segundos, exacto; salida: [core_partner.txt](../data/core_partner.txt). Leídos sin fusionar: core-lightspin (c2285782), core-review15 (fe9c1399), core-loop12 (49b085df) y core-onecharge (885ec103). *Orden:* mi versión de los puntos 1 y 2 y del choque está en [core-partner-derivation.md](core-partner-derivation.md) (commit e42c6a49), anterior a abrir core-onecharge; de él conocía solo el mensaje con «W», «10 y 6» y «1». La sección 1 vino después.
+Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R15080 a R15090, solo propuestas. Programa: [core_partner.py](../scripts/core_partner.py), dos segundos, exacto; salida: [core_partner.txt](../data/core_partner.txt). Leídos sin fusionar: core-lightspin (c2285782), core-review15 (fe9c1399), core-loop12 (49b085df) y core-onecharge (885ec103). *Orden:* mi versión de los puntos 1 y 2 y del choque está en [core-partner-derivation.md](core-partner-derivation.md) (commit e42c6a49), anterior a abrir core-onecharge; de él conocía solo el mensaje con «W», «10 y 6» y «1». La sección 1 no está en esa nota: la escribí después de abrirlo.
 
 **Notación.** a = coste de un lado, A = suma de los dos, c = contenido, k = nivel del giro propio, κ = nivel de una corriente neutra. U = parte del gravitón. O = operador de la unión. ε = longitud del gravitón, con la cuerda larga de longitud 1.
 
@@ -175,12 +175,12 @@ R15008 daba 12 gravitones o más al lazo con E₇. Usaba giros ±1 por lado. Con
 | ¿Medido? | no | el tirón, sí en 4D; se extrapola. Lo demás, no |
 | Explica 24 y 12 | sí | sí |
 | Explica por qué el giro es local | no, lo pone | **sí** |
-| D = 8 | sí | **no:** pide representantes para todos los observadores (R14782) |
+| D = 8 | sí | **no por sí solo.** core-d8join (c64711ef, propuesto) dice que con lados 24 + 12 basta un observador; con 12 + 12 pide una frase más. *No lo he revisado* |
 | Lectores | varios, y Astra | ninguno |
 
 **Lista completa de hipótesis del paso 1 por choques:** P1 a P5. *Ya no hacen falta:* un lazo, bosón o fermión, color, luz, W, la pareja del gravitón, un solo canal, «el punto no sabe las longitudes», energía por trozos como frase aparte, ni las reglas de superficie.
 
-**¿Cambiar core-law?** *De acuerdo con core-lightspin en no cambiarla hoy,* por dos razones: nadie ha leído la sección 1 y D = 8 seguiría necesitando la premisa 3. *En desacuerdo con dejarla para siempre:* si la sección 1 aguanta, la premisa 3 deja de sostener el 24 y el 12, y queda solo para el 8. Mientras tanto propongo una línea al lado, con la etiqueta «sin segundo lector».
+**¿Cambiar core-law?** *De acuerdo con core-lightspin en no cambiarla hoy,* por dos razones: nadie ha leído la sección 1, y tampoco core-d8join, del que dependería D = 8. *En desacuerdo con dejarla para siempre:* si la sección 1 aguanta, la premisa 3 deja de sostener el 24 y el 12. *Si aguanta además core-d8join, podría salir de la ley.* Mientras tanto propongo una línea al lado, con la etiqueta «sin segundo lector».
 
 **Regla de cierre.** Se pedía que lo que quede sean hechos de gravedad y relatividad en los choques. *P5 lo es. P2 y P3 no:* dicen qué es una cuerda que se une en un punto, y la ley ya impone algo así en sus premisas 1 y 2. Lo cierro como «alternativa con cinco hipótesis», pendiente de lector.
 
@@ -222,7 +222,7 @@ R15008 daba 12 gravitones o más al lazo con E₇. Usaba giros ±1 por lado. Con
 - **R15087** (symbolic): Second derivation of R15042 to R15045 by total norms: 10, 6 and 70 for two gravitons, 1 for graviton and W; W needs a complete loop and is not given by the graviton alone
 - **R15088** (symbolic): Control: two gravitons into the first massive level on a side without joining operator give a direction-independent total only for content 24
 - **R15089** (symbolic; exact up to level 2): The E7 x E7 loop of 18 + 6 has one graviton when its halves turn by 3/2 and 1/2: massless helicities 1, 2, 28, 110, 166 and complete massive spin groups; the "at least 12 gravitons" of R15008 is wrong for this reading
-- **R15090** (heuristic): VERDICT: for step 1 premise 3 can be replaced by one light-front observer, a pointlike joining and the universal pull of gravity on heavy strings, pending a hostile reader; D = 8 still uses premise 3
+- **R15090** (heuristic): VERDICT: for step 1 premise 3 can be replaced by one light-front observer, a pointlike joining and the universal pull of gravity on heavy strings, pending a hostile reader; in core-law D = 8 still uses premise 3
 
 Dependencias: R15081 de R15080; R15082 de R15080, R15081, R14460 y R14464; R15083 de R14940; R15084 de R15080 y R15083; R15085 de R15020; R15087 de R15043 y R15044; R15090 de R15082 y R14782. Libres: R15091 a R15099.
 

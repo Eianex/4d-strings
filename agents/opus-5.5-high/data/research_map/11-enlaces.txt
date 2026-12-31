@@ -855,3 +855,18 @@
 ~traspesar|m66|14 campos
 ~traspesar|n153|doce dobletes sin masa
 ~traspesar|m64ab|la hipercarga se hace infinita
+~trasespejo|n759|por eso no hay equilibrio con el campo encendido
+~trashonda|trasprofunda|la suma de 72 en cada puerta
+~d16|trasetiquetas|todas las familias con la misma etiqueta
+~d17|traspesar|quedan tres parejas sin masa
+~d18|traspesar|tripletes por debajo de lo ya visto
+~trasblanco|d17|no llega
+~trasblanco|d18|se pasa
+~trasgrupo|m65|pide una SU(3) oculta sin materia ligera
+~traslevanta|m65|dos puntos mirados, ninguno sirve
+~trasrefuta|trasdilaton|una prueba con las ondas del Big Bang
+~trastrios|m65|las seis piezas son suyas
+~trastrios|m69|queda una pieza de cada trío
+~trasoctete|m65|sus octetos ligeros podrían ayudar
+~trasoctete|m69|el octeto sale demasiado ligero
+~m69|traspesar|parejas ligeras que gastan 25 a 33 unidades

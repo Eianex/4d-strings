@@ -4,6 +4,68 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima entrada) · Un mundo sin supercompañeras pasa casi todos los filtros y suspende el de las fuerzas; el freno del dilatón aguanta hasta energía cero; y por qué llegan tarde dos partículas ocultas
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Dos caminos siguen abiertos: *un mundo sin supercompañeras* y *un mundo con ellas y con el dilatón bien sujeto*. Hoy avanzan los dos y ninguno llega. Sabemos mejor qué hay que pedir a la próxima cuerda.
+
+> **Lo mejor de hoy.** Escribimos antes de calcular cuánto podían fallar las fuerzas: 1 unidad. La cuerda D17 falla por 3,4 a 4,7. Suspende, pero ahora es *un examen* y no un ajuste, y nos dice qué falta.
+
+Un autor por resultado, **sin lector**. Las cuentas van en la primera aproximación, y las fuerzas a un lazo. **Ningún número medido queda reproducido.**
+
+### Lo nuevo
+
+**1. Sin supercompañeras** (R17531 a R17536, R17577 a R17590 y R17659 a R17690, *por código salvo donde se dice*).
+
+1. **El taquión, fuera por profundidad.** Un taquión avisa de que el vacío se cae. No entra si las profundidades de tres bloques de la cuerda suman 72 o más. El bloque donde viven nuestras fuerzas puede llegar a 36; creíamos que se quedaba en 20.
+2. **El campo que rompe necesita su espejo** (*a mano*). Encender un campo con carga cuesta energía, salvo que otro lleve la carga contraria.
+3. **D16** cumple las dos cosas: suma 84 en cada puerta y tiene tres familias exactas. Cae porque una fuerza oculta agarra partículas que sienten nuestra fuerza débil y no las deja pesar. Eso último es *un argumento físico*.
+4. **D17** lo arregla: su materia oculta sí puede pesar. Quedan solo nuestras fuerzas y una oculta, y pesa un solo quark up por cada Higgs.
+5. **La prueba.** El tamaño de los campos encendidos se fija antes, en 0,17 de la escala de la cuerda (*estimado*). Con él salen las masas y con ellas las fuerzas:
+
+| Cuerda | Distancia entre las fuerzas, en 1/α | Permitido | Qué le pasa |
+|---|---:|---:|---|
+| D17, primer camino | +4,7 | 1 | le falta color ligero |
+| D17, protegida por una carga suya | +3,4 a +3,8 | 1 | además, tres parejas con carga sin masa |
+| D18 | −3,7 a −9,8 | 1 | le sobra color ligero |
+
+*Las dos suspenden, una por cada lado.* De ahí salen dos reglas. Un Higgs trae siempre consigo un triplete doble de color, porque nacen de la misma pieza. Y el campo que rompe puede casar *a tres como mucho*, uno por familia (*a mano*). Rehecha la cuenta, el blanco son cinco o seis tripletes dobles ligeros. Quedan nueve contenidos con sitio, sin equilibrio calculado.
+
+**2. El freno del dilatón, hasta energía cero** (R17611 a R17625, R17630 y R17645 a R17650). El dilatón fija lo intensas que son las fuerzas. La vez pasada lo sujetaban una fuerza oculta y una constante, pero en un universo de energía negativa.
+
+1. Al subir la energía a cero, el dilatón se mueve un 1 % como mucho. *Fórmula a mano, comprobada en un modelo de juguete.* La energía cero se pone a mano, con unas 97 cifras.
+2. Cada fuerza oculta pide una intensidad para las nuestras (*estimación, dos unidades arriba o abajo; el gravitino, de 10⁶ a 10⁸ GeV, se ha elegido*):
+
+| Copias de nuestras fuerzas | Fuerza oculta | 1/α en la cuerda |
+|---|---|---|
+| dos | SU(3) | 22 a 26 |
+| una | SU(4) | 14 a 17 |
+| una | SU(5) | 18 a 21 |
+| una | SU(6) o SO(8) | 21 a 25 |
+
+3. **Se puede refutar.** Si alguien mide ondas gravitatorias del Big Bang con r = 0,001, este freno cae; aquí r queda por debajo de 0,000000000001. La salida sería que la constante hubiera sido otra durante la inflación. Y si la compañera más ligera es estable, sobra materia oscura, de cien a diez millones de veces: la próxima cuerda debe dejar que se desintegre.
+4. **Lo que falta.** Nadie sube la energía en los dos puntos guardados de M65: no hay elevador. Tiene que ser un grupo de campos con las cargas compensadas. *Tampoco tenemos ninguna cuerda con su constante comprobada.*
+
+**3. La regla de los dos tríos** (R17571 a R17576 y R17631). La fuerza oculta sale mejor *rompiendo una grande* que buscándola ya limpia. Pero siempre quedaban dos partículas ocultas demasiado ligeras. Ya sabemos por qué:
+
+1. Las seis piezas grandes de M65 van en dos tríos, y cada trío se da masa a sí mismo.
+2. Una operación de orden tres da a los tres miembros fases que suman cero. O son iguales, o son 0, 1 y 2.
+3. Si son iguales, quedan los tres o ninguno. Si son distintas, *queda uno solo, y ya no tiene con quién pesar pronto.*
+
+Las cuatro hijas miradas dejan uno de cada trío. Hay que pedir la misma fase a los tres. La regla es *a mano* y las listas son *del programa*.
+
+También hemos fijado, antes de mirar, qué deben pesar las sobras: un octeto de color cerca de 5 × 10¹² GeV y un triplete débil cerca de 3 × 10¹². **M69** es la primera con toda su materia oculta por encima de la fuerza oculta. Aun así queda *apartada*: su octeto sale diez mil veces más ligero de lo pedido y las fuerzas no se juntan.
+
+### Correcciones del día
+
+- **M68 queda apartada.** El punto que guardamos *no es un equilibrio*: al programa le faltaba un signo. Cae todo lo que se dijo de él.
+- **«69 cuerdas pasan los dos filtros» no vale.** Uno de los filtros contaba dos veces.
+- **D16 falla un 27 %, no un 21 %.** Se admitían 252 uniones de tres campos que no conservan el momento, de 8830. Con la misma lista antigua se hicieron `build-planefam`, `build-onetop` y `build-partner`, y sin supercompañeras `build-nosusytop` y `build-wr`. *No se han vuelto a pasar.* Lo usado desde M65 ya cumplía la regla.
+- **D17 no junta sus fuerzas.** Un primer cálculo decía que sí, ajustando una masa y poniendo demasiado pesadas otras partículas.
+- **El sitio para el campo que rompe** no faltaba: lo habíamos medido con una sola traslación.
+- **El elevador** tiene que ser neutro para *todas* las fuerzas rotas que sienta nuestra materia, no solo para una.
+
+**Qué viene.** En marcha, sin conclusiones aquí: `build-trio`, la operación que trata igual a los tres de cada trío; `build-const`, la constante contada en el equilibrio de verdad; y `build-onlyus`, una cuerda donde pese todo lo que no es nuestro. Sin supercompañeras, lo siguiente es buscar una división que oriente igual todas las piezas de las que nacen los Higgs. *No sabemos si existe.*
+
 ## 31 de diciembre de 2026 (decimonovena entrada) · Una sola fuerza oculta puede sujetar el dilatón; sin supercompañeras, una masa solo une etiquetas iguales; y bottom ÷ tau sale 1
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Teníamos tres preguntas: *¿quién sujeta al dilatón, el campo que fija la intensidad de las fuerzas?, ¿hay un mundo sin supercompañeras que aguante?, ¿salen bien el bottom y el tau?* La primera mejora. En las otras dos hemos perdido candidatas, pero sabemos por qué.

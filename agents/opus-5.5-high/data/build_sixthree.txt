@@ -1,0 +1,165 @@
+== window
+superpartners (GeV), gauginos and higgsinos (GeV) | 1/alpha, string scale | n octets, m triplets: octet, triplet mass (geometric mean, GeV); over the string scale; number of values of 0.5, 0.4, 0.3
+  1e+06 3e+03 | 24.2 5.4e+17 | weak has 3.9 too much, colour 5.7
+      1 1: 4e+12 3e+12 | 7e-06 5e-06 | octet [np.float64(17.1), np.float64(12.9), np.float64(9.8)] triplet [np.float64(17.6), np.float64(13.3), np.float64(10.2)]
+      2 1: 1e+15 3e+12 | 3e-03 5e-06 | octet [np.float64(8.5), np.float64(6.5), np.float64(4.9)] triplet [np.float64(17.6), np.float64(13.3), np.float64(10.2)]
+      3 1: 1e+16 3e+12 | 2e-02 5e-06 | octet [np.float64(5.7), np.float64(4.3), np.float64(3.3)] triplet [np.float64(17.6), np.float64(13.3), np.float64(10.2)]
+      2 2: 1e+15 1e+15 | 3e-03 2e-03 | octet [np.float64(8.5), np.float64(6.5), np.float64(4.9)] triplet [np.float64(8.8), np.float64(6.7), np.float64(5.1)]
+  1e+07 3e+03 | 25.0 5.3e+17 | weak has 3.9 too much, colour 5.6
+      1 1: 4e+12 3e+12 | 8e-06 5e-06 | octet [np.float64(16.9), np.float64(12.8), np.float64(9.7)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      2 1: 2e+15 3e+12 | 3e-03 5e-06 | octet [np.float64(8.4), np.float64(6.4), np.float64(4.9)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      3 1: 1e+16 3e+12 | 2e-02 5e-06 | octet [np.float64(5.6), np.float64(4.3), np.float64(3.2)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      2 2: 2e+15 1e+15 | 3e-03 2e-03 | octet [np.float64(8.4), np.float64(6.4), np.float64(4.9)] triplet [np.float64(8.8), np.float64(6.7), np.float64(5.1)]
+  1e+08 3e+03 | 25.8 5.2e+17 | weak has 3.9 too much, colour 5.5
+      1 1: 5e+12 2e+12 | 9e-06 5e-06 | octet [np.float64(16.7), np.float64(12.6), np.float64(9.6)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      2 1: 2e+15 2e+12 | 3e-03 5e-06 | octet [np.float64(8.4), np.float64(6.3), np.float64(4.8)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      3 1: 1e+16 2e+12 | 2e-02 5e-06 | octet [np.float64(5.6), np.float64(4.2), np.float64(3.2)] triplet [np.float64(17.7), np.float64(13.4), np.float64(10.2)]
+      2 2: 2e+15 1e+15 | 3e-03 2e-03 | octet [np.float64(8.4), np.float64(6.3), np.float64(4.8)] triplet [np.float64(8.9), np.float64(6.7), np.float64(5.1)]
+  1e+06 1e+06 | 24.6 5.3e+17 | weak has 5.4 too much, colour 7.1
+      1 1: 2e+11 3e+10 | 3e-07 5e-08 | octet [np.float64(21.5), np.float64(16.3), np.float64(12.4)] triplet [np.float64(24.3), np.float64(18.4), np.float64(14.0)]
+      2 1: 3e+14 3e+10 | 6e-04 5e-08 | octet [np.float64(10.8), np.float64(8.1), np.float64(6.2)] triplet [np.float64(24.3), np.float64(18.4), np.float64(14.0)]
+      3 1: 4e+15 3e+10 | 7e-03 5e-08 | octet [np.float64(7.2), np.float64(5.4), np.float64(4.1)] triplet [np.float64(24.3), np.float64(18.4), np.float64(14.0)]
+      2 2: 3e+14 1e+14 | 6e-04 2e-04 | octet [np.float64(10.8), np.float64(8.1), np.float64(6.2)] triplet [np.float64(12.2), np.float64(9.2), np.float64(7.0)]
+  1e+08 1e+08 | 26.5 5.1e+17 | weak has 6.6 too much, colour 8.2
+      1 1: 2e+10 6e+08 | 4e-08 1e-09 | octet [np.float64(24.7), np.float64(18.7), np.float64(14.2)] triplet [np.float64(29.7), np.float64(22.5), np.float64(17.1)]
+      2 1: 1e+14 6e+08 | 2e-04 1e-09 | octet [np.float64(12.3), np.float64(9.3), np.float64(7.1)] triplet [np.float64(29.7), np.float64(22.5), np.float64(17.1)]
+      3 1: 2e+15 6e+08 | 3e-03 1e-09 | octet [np.float64(8.2), np.float64(6.2), np.float64(4.7)] triplet [np.float64(29.7), np.float64(22.5), np.float64(17.1)]
+      2 2: 1e+14 2e+13 | 2e-04 3e-05 | octet [np.float64(12.3), np.float64(9.3), np.float64(7.1)] triplet [np.float64(14.8), np.float64(11.2), np.float64(8.5)]
+== fifteen
+M65 ; 6 or 6bar 12 ; 15 or 15bar 6
+     94:U0 weight outside SU(6), nonzero entries {12: 0.67, 13: -0.33, 14: -0.33}
+     96:U1 weight outside SU(6), nonzero entries {12: -0.33, 13: 0.67, 14: -0.33}
+     98:U2 weight outside SU(6), nonzero entries {12: -0.33, 13: -0.33, 14: 0.67}
+     185:t(0,2,1) weight outside SU(6), nonzero entries {5: 0.67, 6: -0.33, 7: -0.33}
+     212:t(1,0,2) weight outside SU(6), nonzero entries {5: -0.33, 6: 0.67, 7: -0.33}
+     239:t(2,1,0) weight outside SU(6), nonzero entries {5: -0.33, 6: -0.33, 7: 0.67}
+     15 15 15 allowed: [['94:U0', '96:U1', '98:U2'], ['185:t(0,2,1)', '212:t(1,0,2)', '239:t(2,1,0)']]
+53-1 ; 6 or 6bar 8 ; 15 or 15bar 2
+     44:U0 weight outside SU(6), nonzero entries {12: 0.67, 13: -0.33, 14: -0.33}
+     128:t210k0 weight outside SU(6), nonzero entries {5: -0.33, 6: -0.33, 7: 0.67}
+     15 15 15 allowed: []
+M68 ; 6 or 6bar 8 ; 15 or 15bar 2
+     44:U0 weight outside SU(6), nonzero entries {12: 0.67, 13: -0.33, 14: -0.33}
+     113:t021k0 weight outside SU(6), nonzero entries {5: 0.67, 6: -0.33, 7: -0.33}
+     15 15 15 allowed: []
+53-4 ; 6 or 6bar 8 ; 15 or 15bar 2
+     44:U0 weight outside SU(6), nonzero entries {12: 0.67, 13: -0.33, 14: -0.33}
+     128:t210k0 weight outside SU(6), nonzero entries {5: 0.67, 6: -0.33, 7: -0.33}
+     15 15 15 allowed: []
+53-5 ; 6 or 6bar 8 ; 15 or 15bar 2
+     44:U0 weight outside SU(6), nonzero entries {12: 0.67, 13: -0.33, 14: -0.33}
+     128:t210k0 weight outside SU(6), nonzero entries {5: 0.67, 6: -0.33, 7: -0.33}
+     15 15 15 allowed: []
+== table
+53-5 types 8 with a vacuum 8 ; starts 274 vacua 166 ; hidden triplets without mass {2: 108, 3: 43, 4: 3, 5: 8, 6: 1, 7: 3} ; gauge check 5e-05
+    two without mass, extra U(1)s 1 : vacua 20 least largest value and set (0.42, '2')
+    two without mass, extra U(1)s 2 : vacua 1 least largest value and set (0.53, '3')
+53-4 types 71 with a vacuum 49 ; starts 1820 vacua 473 ; hidden triplets without mass {2: 50, 3: 237, 4: 77, 5: 38, 6: 61, 7: 6, 8: 4} ; gauge check 6e-05
+    two without mass, extra U(1)s 0 : vacua 25 least largest value and set (0.52, '166')
+    two without mass, extra U(1)s 1 : vacua 22 least largest value and set (0.44, '184')
+53-1 types 18 with a vacuum 16 ; starts 308 vacua 135 ; hidden triplets without mass {2: 42, 3: 64, 4: 28, 6: 1} ; gauge check 3e-05
+    two without mass, extra U(1)s 0 : vacua 27 least largest value and set (0.63, '20')
+    two without mass, extra U(1)s 1 : vacua 9 least largest value and set (0.64, '20')
+    two without mass, extra U(1)s 2 : vacua 2 least largest value and set (0.64, '60')
+70-0 types 4 with a vacuum 2 ; starts 51 vacua 31 ; hidden triplets without mass {2: 1, 3: 29, 4: 1} ; gauge check 3e-05
+M68 types 39 with a vacuum 1 ; starts 554 vacua 6 ; hidden triplets without mass {4: 6} ; gauge check 5e-16
+== chosen
+top ['21:U1/2', '85:U0/2', '38:U2/2'] ; fields that would give the octets a mass with one value ['349:t212k2']
+ couplings 0 miss 7e-17 equations F 63 terms 502 ; added to 1/alpha (hypercharge, weak, colour) by the pairs {'Q': [0.4, 6.7, 4.5], 'u': [8.8, 0.0, 5.5], 'd': [4.9, 0.0, 12.4], 'L': [5.7, 9.5, 0.0], 'e': [7.3, 0.0, 0.0], 'octet': [0.0, 0.0, 10.1], 'triplet': [0.0, 8.9, 0.0]} sum [27.2, 25.2, 32.5]
+    free real directions 44 of which turns of phase 15 ; change of ln P along the free directions (per unit value) 13.5 ; those fields that are on: [] ; P 1.1e-01
+    on {'50:U2': 0.005, '56:U2': 0.014, '59:U0': 0.16, '63:U2': 0.006, '64:U0': 0.401, '68:U0': 0.182, '104:U2': 0.107, '113:t021k0': 0.17, '114:t021k0': 0.142, '115:t021k0': 0.18, '152:t102k0': 0.348, '153:t102k0': 0.026, '154:t102k0': 0.252, '177:w021k0/2': 0.053, '181:w021k0/2': 0.053, '194:wt120k0': 0.096, '201:wt120k0/2': 0.06, '205:wt120k0/2': 0.06, '214:wt210k0/2': 0.012, '218:wt210k0/2': 0.012, '225:wt210k0/2': 0.012, '230:wtt000k0': 0.055, '247:wtt102k0': 0.131, '251:wtt102k0': 0.0, '255:t100k1': 0.012, '256:t100k1': 0.002, '257:t100k1': 0.009, '258:t211k1': 0.536, '259:t211k1': 0.163, '266:t022k1': 0.264, '267:t022k1': 0.182, '268:t022k1': 0.173, '275:t022k1': 0.009, '281:t220k1': 0.005, '282:t010k1': 0.413, '310:w001k1/2': 0.05, '314:w001k1/2': 0.05, '321:w001k1/2': 0.05, '331:wt220k1': 0.021, '340:wtt100k1': 0.022, '350:t212k2': 0.6, '354:t020k2': 0.047, '355:t020k2': 0.073, '356:t020k2': 0.177, '361:t101k2': 0.073, '362:t101k2': 0.098, '363:t101k2': 0.25, '377:t110k2': 0.42, '407:wt110k2': 0.002, '427:wtt101k2': 0.11}
+ couplings 1 miss 5e-16 equations F 63 terms 502 ; added to 1/alpha (hypercharge, weak, colour) by the pairs {'Q': [0.6, 8.8, 5.8], 'u': [19.0, 0.0, 11.9], 'd': [12.0, 0.0, 29.9], 'L': [24.0, 40.1, 0.0], 'e': [16.7, 0.0, 0.0], 'octet': [0.0, 0.0, 15.7], 'triplet': [0.0, 12.5, 0.0]} sum [72.3, 61.3, 63.4]
+    free real directions 39 of which turns of phase 14 ; change of ln P along the free directions (per unit value) 46.5 ; those fields that are on: [] ; P 2.2e-01
+    on {'50:U2': 0.004, '56:U2': 0.001, '59:U0': 0.139, '63:U2': 0.008, '64:U0': 0.05, '68:U0': 0.381, '113:t021k0': 0.188, '114:t021k0': 0.117, '115:t021k0': 0.06, '152:t102k0': 0.076, '153:t102k0': 0.39, '154:t102k0': 0.065, '163:w012k0': 0.143, '170:w021k0': 0.003, '177:w021k0/2': 0.003, '181:w021k0/2': 0.003, '194:wt120k0': 0.3, '201:wt120k0/2': 0.102, '205:wt120k0/2': 0.102, '214:wt210k0/2': 0.053, '218:wt210k0/2': 0.053, '225:wt210k0/2': 0.053, '247:wtt102k0': 0.128, '255:t100k1': 0.001, '256:t100k1': 0.003, '257:t100k1': 0.001, '258:t211k1': 0.503, '259:t211k1': 0.176, '266:t022k1': 0.219, '267:t022k1': 0.137, '268:t022k1': 0.071, '282:t010k1': 0.378, '310:w001k1/2': 0.0, '314:w001k1/2': 0.0, '321:w001k1/2': 0.0, '331:wt220k1': 0.001, '350:t212k2': 0.492, '354:t020k2': 0.047, '355:t020k2': 0.214, '356:t020k2': 0.114, '361:t101k2': 0.267, '362:t101k2': 0.161, '363:t101k2': 0.106, '377:t110k2': 0.471, '403:wt110k2': 0.206}
+== momentum M65
+M65 closed charges: {('not in our list', 'other momentum', 'one still plane'): 171, ('in our list', 'momentum (1,1,1)', 'rest'): 1224, ('not in our list', 'momentum (1,1,1)', 'rest'): 171}
+   tops 1 with momentum (1,1,1) 1
+== momentum 53-1
+53-1 closed charges: {('not in our list', 'other momentum', 'one still plane'): 81, ('in our list', 'momentum (1,1,1)', 'rest'): 1029, ('not in our list', 'momentum (1,1,1)', 'rest'): 2}
+   tops 6 with momentum (1,1,1) 6
+   terms with 3 fields 10 ; whole units of momentum True ; units over (1,1,1) [0] least per plane 1
+   terms with 4 fields 3 ; whole units of momentum True ; units over (1,1,1) [1] least per plane 1
+   terms with 5 fields 9 ; whole units of momentum True ; units over (1,1,1) [2] least per plane 1
+   terms with 6 fields 2 ; whole units of momentum True ; units over (1,1,1) [3] least per plane 1
+== momentum M68
+M68 closed charges: {('not in our list', 'other momentum', 'one still plane'): 81, ('in our list', 'momentum (1,1,1)', 'rest'): 990, ('not in our list', 'momentum (1,1,1)', 'rest'): 2}
+   tops 6 with momentum (1,1,1) 6
+   terms with 3 fields 4 ; whole units of momentum True ; units over (1,1,1) [0] least per plane 1
+   terms with 5 fields 2 ; whole units of momentum True ; units over (1,1,1) [2] least per plane 1
+== momentum 53-4
+53-4 closed charges: {('not in our list', 'other momentum', 'one still plane'): 81, ('in our list', 'momentum (1,1,1)', 'rest'): 990, ('not in our list', 'momentum (1,1,1)', 'rest'): 2}
+   tops 9 with momentum (1,1,1) 9
+   terms with 3 fields 12 ; whole units of momentum True ; units over (1,1,1) [0] least per plane 1
+   terms with 5 fields 7 ; whole units of momentum True ; units over (1,1,1) [2] least per plane 1
+   terms with 6 fields 16 ; whole units of momentum True ; units over (1,1,1) [3] least per plane 1
+== momentum 53-5
+53-5 closed charges: {('not in our list', 'other momentum', 'one still plane'): 81, ('in our list', 'momentum (1,1,1)', 'rest'): 1011, ('not in our list', 'momentum (1,1,1)', 'rest'): 2}
+   tops 4 with momentum (1,1,1) 4
+   terms with 3 fields 37 ; whole units of momentum True ; units over (1,1,1) [0] least per plane 1
+   terms with 4 fields 3 ; whole units of momentum True ; units over (1,1,1) [1] least per plane 1
+   terms with 5 fields 73 ; whole units of momentum True ; units over (1,1,1) [2] least per plane 1
+   terms with 6 fields 129 ; whole units of momentum True ; units over (1,1,1) [3] least per plane 1
+== momentum 70-0
+70-0 closed charges: {('not in our list', 'other momentum', 'one still plane'): 81, ('in our list', 'momentum (1,1,1)', 'rest'): 717, ('not in our list', 'momentum (1,1,1)', 'rest'): 50}
+   tops 2 with momentum (1,1,1) 2
+   terms with 3 fields 16 ; whole units of momentum True ; units over (1,1,1) [0] least per plane 1
+   terms with 4 fields 4 ; whole units of momentum True ; units over (1,1,1) [1] least per plane 1
+   terms with 5 fields 3 ; whole units of momentum True ; units over (1,1,1) [2] least per plane 1
+   terms with 6 fields 39 ; whole units of momentum True ; units over (1,1,1) [3] least per plane 1
+== orders 53-5 0
+SU(6) matter with more than one box: [(('0', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '44:U0'), (("('t', 0, (2, 1, 0))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '128:t210k0')]
+  octet matter even 2 bosons 2 ['226:wt210k0/2', '309:w001k1/2'] 
+      {('226:wt210k0/2', '213:wt210k0/2'): 7, ('226:wt210k0/2', '322:w001k1/2'): 1, ('309:w001k1/2', '213:wt210k0/2'): 1, ('309:w001k1/2', '322:w001k1/2'): 4}
+  triplet matter even 3 bosons 2 ['180:w021k0/2', '204:wt120k0/2', '240:wtt000k0/2'] 
+      {('180:w021k0/2', '178:w021k0/2'): 6, ('180:w021k0/2', '202:wt120k0/2'): 4, ('180:w021k0/2', '238:wtt000k0/2'): 4, ('204:wt120k0/2', '178:w021k0/2'): 4, ('204:wt120k0/2', '202:wt120k0/2'): 4, ('204:wt120k0/2', '238:wtt000k0/2'): 4, ('240:wtt000k0/2', '178:w021k0/2'): 4, ('240:wtt000k0/2', '202:wt120k0/2'): 4, ('240:wtt000k0/2', '238:wtt000k0/2'): 4}
+   lone hidden 46:U0 [('6', '131:t210k0'), ('6', '134:t210k0'), ('6', '138:t210k0'), ('6', '252:t100k1')]
+   lone hidden 130:t210k0 [('6', '131:t210k0'), ('6', '134:t210k0'), ('6', '138:t210k0'), ('6', '252:t100k1')]
+== orders 53-4 165
+SU(6) matter with more than one box: [(('0', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '44:U0'), (("('t', 0, (2, 1, 0))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '128:t210k0')]
+  octet matter odd 1 bosons 0 ['423:w002k2/2'] 
+      {('423:w002k2/2', '436:w002k2/2'): 7}
+  octet matter even 1 bosons 2 ['208:wt210k0/2'] 
+      {('208:wt210k0/2', '195:wt210k0/2'): 10}
+  triplet matter even 3 bosons 2 ['186:wt120k0/2', '222:wtt000k0/2', '282:w022k1/2'] 
+      {('186:wt120k0/2', '184:wt120k0/2'): 8, ('186:wt120k0/2', '220:wtt000k0/2'): 6, ('186:wt120k0/2', '280:w022k1/2'): 6, ('222:wtt000k0/2', '184:wt120k0/2'): 6, ('222:wtt000k0/2', '220:wtt000k0/2'): 4, ('222:wtt000k0/2', '280:w022k1/2'): 4, ('282:w022k1/2', '184:wt120k0/2'): 6, ('282:w022k1/2', '220:wtt000k0/2'): 4, ('282:w022k1/2', '280:w022k1/2'): 7}
+   lone hidden 46:U0 [('6', '131:t210k0'), ('6', '138:t210k0'), ('7', '47:U0'), ('7', '60:U0')]
+   lone hidden 130:t210k0 [('6', '131:t210k0'), ('6', '138:t210k0'), ('6', '47:U0'), ('6', '60:U0')]
+== orders 53-1 20
+SU(6) matter with more than one box: [(('0', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '44:U0'), (("('t', 0, (2, 1, 0))", (0.0, 0.0, 0.0, 0.0, 0.0, -0.333, -0.333, 0.667, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '128:t210k0')]
+  octet matter odd 1 bosons 0 ['231:wtt201k0/2'] 
+      {('231:wtt201k0/2', '244:wtt201k0/2'): 5}
+  octet matter even 1 bosons 2 ['165:w000k0/2'] 
+      {('165:w000k0/2', '178:w000k0/2'): 8}
+  triplet matter odd 4 bosons 0 ['202:wt120k0/2', '220:wtt000k0/2', '323:w010k1/2', '427:w020k2/2'] 
+      {('202:wt120k0/2', '204:wt120k0/2'): 9, ('202:wt120k0/2', '222:wtt000k0/2'): 6, ('202:wt120k0/2', '325:w010k1/2'): 1, ('202:wt120k0/2', '425:w020k2/2'): 9, ('220:wtt000k0/2', '204:wt120k0/2'): 6, ('220:wtt000k0/2', '222:wtt000k0/2'): 5, ('220:wtt000k0/2', '325:w010k1/2'): 6, ('220:wtt000k0/2', '425:w020k2/2'): 4, ('323:w010k1/2', '204:wt120k0/2'): 1, ('323:w010k1/2', '222:wtt000k0/2'): 6, ('323:w010k1/2', '325:w010k1/2'): 9, ('323:w010k1/2', '425:w020k2/2'): 2, ('427:w020k2/2', '204:wt120k0/2'): 9, ('427:w020k2/2', '222:wtt000k0/2'): 4, ('427:w020k2/2', '325:w010k1/2'): 2, ('427:w020k2/2', '425:w020k2/2'): 8}
+  triplet matter even 1 bosons 2 ['304:w001k1/2'] 
+      {('304:w001k1/2', '306:w001k1/2'): 10}
+   lone hidden 46:U0 [('6', '131:t210k0'), ('6', '134:t210k0'), ('6', '138:t210k0'), ('6', '47:U0')]
+   lone hidden 130:t210k0 [('6', '47:U0'), ('6', '54:U0'), ('6', '60:U0'), ('7', '131:t210k0')]
+== orders M68 57
+SU(6) matter with more than one box: [(('0', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '44:U0'), (("('t', 0, (0, 2, 1))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.667, -0.333, -0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.33, 0), 15, '113:t021k0')]
+  octet matter odd 2 bosons 0 ['177:wt210k0/2', '297:w010k1/2'] 
+      {('177:wt210k0/2', '190:wt210k0/2'): 6, ('177:wt210k0/2', '310:w010k1/2'): 5, ('297:w010k1/2', '190:wt210k0/2'): 5, ('297:w010k1/2', '310:w010k1/2'): 10}
+  octet matter even 1 bosons 2 ['213:wtt201k0/2'] 
+      {('213:wtt201k0/2', '226:wtt201k0/2'): 7}
+  triplet matter even 2 bosons 2 ['202:wtt000k0/2', '408:w011k2/2'] 
+      {('202:wtt000k0/2', '204:wtt000k0/2'): 6, ('202:wtt000k0/2', '406:w011k2/2'): 1, ('408:w011k2/2', '204:wtt000k0/2'): 1, ('408:w011k2/2', '406:w011k2/2'): 4}
+   lone hidden 46:U0 [('6', '119:t021k0'), ('6', '123:t021k0'), ('7', '378:t122k2'), ('7', '47:U0')]
+   lone hidden 115:t021k0 [('12', '116:t021k0'), ('6', '255:t220k1'), ('6', '54:U0'), ('6', '60:U0')]
+== orders 70-0 4
+SU(6) matter with more than one box: [(('2', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.125, 0.125, -0.625, 0.375, -0.042, -0.042, -0.042, 0.125, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.42, 0), 12, '42:U2'), (('1', (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.125, -0.125, -0.375, -0.375, -0.292, -0.292, -0.292, -0.125, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.42, 0), 12, '48:U1'), (("('t', 0, (0, 2, 1))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.17, 0), 6, '108:t021k0/2'), (("('t', 0, (0, 2, 1))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.17, 0), 6, '111:t021k0/2'), (("('t', 0, (0, 2, 1))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.17, 0), 6, '120:t021k0'), (("('t', 0, (2, 1, 0))", (0.0, 0.0, 0.0, 0.0, 0.0, -0.333, 0.667, -0.333, -0.25, -0.25, 0.25, 0.25, 0.083, 0.083, 0.083, -0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0), 1.0, 0), 6, '146:t210k0'), (("('w', 1, (0, 1, 0))", (0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.333, -0.333, 0.0, 0.0, -0.333, 0.333, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.289, -0.224, 0.298, 0.0), 1.17, 0), 6, '289:w010k1'), (("('t', 2, (2, 1, 2))", (0.0, 0.0, 0.0, 0.0, 0.0, -0.333, -0.333, 0.667, 0.083, 0.083, 0.25, -0.083, 0.083, 0.083, 0.083, 0.083, 0.0, 0.0, 0.0, 0.0, 0.373, 0.289), 1.0, 0), 6, '368:t212k2')]
+  octet matter even 1 bosons 2 ['213:wt210k0/2'] 
+      {('213:wt210k0/2', '226:wt210k0/2'): 6}
+  triplet matter odd 2 bosons 0 ['202:wt120k0/2', '240:wtt000k0/2'] 
+      {('202:wt120k0/2', '204:wt120k0/2'): 4, ('202:wt120k0/2', '238:wtt000k0/2'): 1, ('240:wtt000k0/2', '204:wt120k0/2'): 1, ('240:wtt000k0/2', '238:wtt000k0/2'): 4}
+  triplet matter even 2 bosons 2 ['334:wtt001k1/2', '353:wtt202k1/2'] 
+      {('334:wtt001k1/2', '336:wtt001k1/2'): 6, ('334:wtt001k1/2', '355:wtt202k1/2'): 2, ('353:wtt202k1/2', '336:wtt001k1/2'): 2, ('353:wtt202k1/2', '355:wtt202k1/2'): 4}
+== whole 53-5 0,1,2,3 0.6 2, couplings 0 and 1 (stored points)
+53-5 set 0 | largest 0.6 fields 50 extra U(1)s 1 check 1e-16 | hidden ['5e-01', '4e-01', '5e-02', '2e-03', '9e-04'] P 1e-01 | Q 6e-01 1e-01 7e-02 5e-02 3e-03; u 1e-01 3e-02 1e-02 2e-11; d 8e-01 1e-01 1e-01 8e-02 6e-02 5e-02 5e-02 3e-02 3e-02 3e-02 2e-02 1e-02 1e-06 9e-07 2e-07; L 2e-01 1e-01 7e-02 5e-02 4e-02 5e-03 4e-03 4e-03 4e-03 1e-03 2e-04 5e-05; e 3e-01 2e-01 1e-01 1e-02 3e-06 1e-07; octet 6e-10; triplet 2e-05 3e-08 | {1000000.0: (3.0, [-5.7, 2.0, -2.6]), 100000000.0: (3.0, [-4.2, 3.6, -1.1])}
+53-5 set 1 | largest 0.6 fields 42 extra U(1)s 1 check 9e-06 | hidden ['3e-01', '1e-01', '3e-02', '4e-04', '4e-07'] P 9e-03 | Q 8e-01 1e-01 7e-02 5e-04 3e-06; u 5e-02 5e-04 2e-05 0e+00; d 8e-01 3e-01 2e-01 2e-01 9e-02 6e-02 5e-02 4e-02 3e-02 2e-02 1e-02 3e-03 1e-05 1e-06 4e-07; L 5e-01 3e-01 1e-01 1e-01 6e-02 1e-02 1e-02 8e-03 6e-03 3e-04 2e-04 2e-04; e 6e-01 5e-01 3e-01 1e-03 7e-04 1e-07; octet 0e+00; triplet 2e-04 3e-52 | {1000000.0: (3.0, [-10.3, -7.6, -15.5]), 100000000.0: (3.0, [-8.7, -6.0, -14.0])}
+53-5 set 2 | largest 0.39 fields 48 extra U(1)s 1 check 5e-12 | hidden ['3e-01', '2e-02', '7e-04', '3e-05', '2e-05'] P 6e-02 | Q 4e-01 4e-01 1e-01 5e-02 6e-03; u 5e-01 6e-02 6e-02 4e-23; d 6e-01 4e-01 4e-01 4e-01 3e-01 8e-02 6e-02 6e-02 3e-02 1e-02 1e-02 1e-04 1e-06 1e-09 2e-11; L 5e-01 4e-01 3e-01 2e-01 3e-02 1e-03 9e-04 3e-05 2e-06 2e-06 3e-07 2e-08; e 5e-01 4e-01 2e-03 2e-05 3e-06 1e-06; octet 2e-20; triplet 1e-07 2e-08 | {1000000.0: (3.0, [-13.4, -3.9, -12.1]), 100000000.0: (3.0, [-11.9, -2.3, -10.6])}
+53-5 set 3 | largest 0.57 fields 41 extra U(1)s 2 check 2e-18 | hidden ['3e-01', '2e-01', '1e-03', '1e-03', '3e-04'] P 2e-01 | Q 3e-01 2e-01 8e-02 7e-02 1e-04; u 7e-02 3e-02 0e+00 0e+00; d 7e-01 5e-01 2e-01 2e-01 7e-02 5e-02 4e-02 3e-05 2e-06 3e-14 5e-18 2e-19 3e-21 1e-35 0e+00; L 2e-01 1e-01 3e-02 2e-05 2e-11 4e-14 9e-20 1e-20 0e+00 0e+00 0e+00 0e+00; e 4e-01 8e-02 2e-04 9e-06 7e-06 0e+00 0e+00; octet 0e+00; triplet 3e-04 9e-18 | {1000000.0: (3.0, [-62.3, -40.2, -42.9]), 100000000.0: (3.0, [-60.7, -38.6, -41.5])}
+53-5 set 0 | largest 0.5 fields 45 extra U(1)s 2 check 1e-16 | hidden ['7e-01', '6e-01', '7e-02', '1e-03', '1e-03'] P 2e-01 | Q 5e-01 2e-01 1e-01 1e-01 7e-06; u 7e-02 5e-02 2e-16 1e-16; d 7e-01 3e-01 2e-01 9e-02 6e-02 5e-02 4e-02 4e-02 2e-02 2e-03 3e-10 1e-16 8e-17 6e-19 1e-21; L 3e-01 2e-01 6e-02 1e-02 2e-06 9e-10 6e-18 5e-19 0e+00 0e+00 0e+00 0e+00; e 3e-01 2e-01 2e-01 2e-02 5e-05 0e+00 0e+00; octet 5e-15; triplet 2e-08 5e-10 | {1000000.0: (3.0, [-52.5, -34.9, -34.0]), 100000000.0: (3.0, [-51.0, -33.3, -32.5])}
+53-5 set 1 | largest 0.51 fields 41 extra U(1)s 1 check 5e-05 | hidden ['6e-01', '2e-01', '2e-01', '4e-04'] P 4e+01 | Q 5e-01 3e-01 9e-02 8e-02 3e-02; u 6e-02 5e-02 2e-10 7e-15; d 8e-01 4e-01 3e-01 3e-01 1e-01 7e-02 6e-02 4e-02 2e-03 4e-04 8e-07 5e-07 3e-07 2e-10 2e-10; L 5e-01 2e-01 2e-02 1e-02 4e-03 2e-03 2e-04 6e-05 6e-05 3e-05 3e-05 4e-07; e 5e-01 3e-01 7e-02 2e-03 2e-05 9e-06; octet 6e-22; triplet 5e-05 4e-05 | {1000000.0: (3.0, [-16.7, 2.0, -18.4]), 100000000.0: (3.0, [-15.2, 3.6, -16.9])}
+53-5 set 2 | largest 0.58 fields 46 extra U(1)s 1 check 1e-16 | hidden ['9e-01', '8e-01', '2e-01', '4e-03', '4e-03'] P 4e-01 | Q 6e-01 1e-01 7e-02 6e-02 5e-09; u 1e-01 3e-02 3e-02 3e-13; d 7e-01 1e-01 1e-01 9e-02 8e-02 4e-02 3e-02 3e-02 3e-02 2e-02 2e-02 6e-03 6e-03 2e-05 5e-10; L 1e-01 9e-02 8e-02 5e-02 6e-03 7e-04 6e-04 9e-05 2e-05 1e-05 1e-06 4e-07; e 1e-01 9e-02 7e-02 2e-02 2e-03 2e-05; octet 1e-12; triplet 7e-06 3e-07 | {1000000.0: (3.0, [-7.5, -8.3, -10.0]), 100000000.0: (3.0, [-5.9, -6.7, -8.5])}
+53-5 set 3 | largest 0.5 fields 45 extra U(1)s 2 check 2e-16 | hidden ['6e-01', '2e-01', '1e-02', '3e-04', '8e-05'] P 1e-01 | Q 4e-01 2e-01 7e-02 6e-02 1e-02; u 1e-01 8e-02 8e-15 5e-15; d 6e-01 5e-01 5e-01 3e-01 1e-01 8e-02 5e-02 2e-03 3e-06 2e-10 2e-11 6e-15 1e-18 3e-19 3e-23; L 4e-01 3e-02 2e-04 3e-05 2e-05 1e-05 4e-18 5e-22 0e+00 0e+00 0e+00 0e+00; e 2e-01 4e-02 4e-04 2e-05 1e-07 0e+00 0e+00; octet 4e-13; triplet 5e-06 8e-17 | {1000000.0: (3.0, [-56.8, -34.4, -33.4]), 100000000.0: (3.0, [-55.3, -32.8, -31.9])}

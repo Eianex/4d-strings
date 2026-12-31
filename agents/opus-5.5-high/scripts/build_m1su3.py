@@ -1,12 +1,20 @@
-# ruff: noqa: E501, E702
-"""build-m1su3: M1 with its hidden SU(3) whole (report build-m1su3.md).  By charges only.
+# ruff: noqa: B007, B023, E501, E701, E702, E731, E741
+"""build-m1su3: M1 with its hidden SU(3) whole (report build-m1su3.md).  Commands parities to forces use charges only; walk and after, the exact couplings.
 
 parities [NAME [C]] : every matter parity of the string (complete list of allorders_labels.py) with the hidden force of size C whole: is D = 0 possible with even neutral fields, and how many forces are left
 rules [NAME [C [p]]] : every rule of prime order p on the neutral fields that do not feel the hidden force (all characters of the lattice of their charges and of their sector numbers), protecting the proton or not: with how many is D = 0 possible
-forces : what the forces ask of the pairs, the octet and the triplet of M1
-Needs CORE_TMP/<NAME>.pkl from allorders_labels.py.  Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/build_m1su3.py COMMAND
+forces : what the forces ask of the pairs, the octet and the triplet of M1 (one loop)
+terms 6, exact : products to six fields and the exact table to four, -> WORK/M1.terms.pkl, exact.pkl (first, for all that follows)
+allon, orders : do the seven hidden pairs find a product, with all even fields on: to six values; at any order (classes of charges)
+sets, signed, whole, solve : integer programmes for sets of fields and a solution on them (slow, not used for the results; kept because they show the clash of signs)
+fit : the four asks with free sizes and only D = 0
+walk PARITY SECS SEED : random starts of D = F = 0 with W exact to four fields, -> WORK/walk.*.pkl
+top, slide, zeros, late : at those points: the top and the scale; products of five and six fields and free directions; the exact zero rule; where W = 0 breaks (needs build_longweak.py of branch build-phase3 on the path)
+names, then late : write data/build_m1su3_sets.json
+Needs CORE_TMP/<NAME>.pkl from allorders_labels.py, WORK/551D40AD725A.pkl (the same file as M1.pkl) and WORK/f.pkl (data/core_octet_inputs.tar.gz).  Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/build_m1su3.py COMMAND
 """
 
+import functools
 import itertools
 import os
 import pickle
@@ -213,7 +221,7 @@ class Sizes:
             r = r - np.array(h) * m[b][0].sum() / 2 / np.pi; J[:3] -= np.outer(h, m[b][1]) / 2 / np.pi
         lnP = -m["X"][0].sum() / 3
         yb = y
-        for _ in range(40): yb = 3 / 2 / np.pi * (np.log(K0 * s.boost / s.mS) + .5 * np.log(yb) + lnP)
+        for _ in range(40): yb = max(3 / 2 / np.pi * (np.log(K0 * s.boost / s.mS) + .5 * np.log(yb) + lnP), 1e-3)
         J[3] = -2 * 3 / 2 / np.pi * m["X"][1] / 3
         return np.r_[r, 2 * yb], J, m
 
@@ -337,7 +345,7 @@ class Walk:
 
     def __init__(s, l, d, x, i, N=4):
         z = l.c.d["chars"][i]; s.ev = [k for k, j in enumerate(l.neu) if z["field"][j] == 0]; at = {k: a for a, k in enumerate(s.ev)}; n = s.n = len(s.ev)
-        s.z = Sizes(l, d, i); s.l, s.i = l, i; s.fs, I, C, G = [], [], [], []
+        s.z = Sizes(l, d, i); s.z.LOST = 60.; s.l, s.i = l, i; s.fs, I, C, G = [], [], [], []
         for f, ps in sorted(equations(d, s.ev, N).items()):
             for r in ps:
                 t = tuple(sorted((*r, f))); v = x["W"].get(t)
@@ -420,6 +428,174 @@ def walk(i=2, secs=45, first=0, small=3e-3):
     cm.keep(f"walk.{i}.{first}.pkl", out)
 
 
+def slide(top=6):
+    """at the points of `walk`: products of five to TOP fields that stand alone in an F equation (with no shorter one); free directions; and whether moving along D = F = 0 the four can ask the same 1/alpha"""
+    from scipy.optimize import least_squares
+    cm, l = tools(); d, x = alive(cm), cm.get("exact.pkl"); keep = []
+    for fn in sorted(cm.WORK.glob("walk.*.pkl")):
+        i = int(fn.name.split(".")[1]); w = Walk(l, d, x, i)
+        for on, v, _, _ in cm.get(fn.name):
+            ask = at_point(w, v)[0]; m0 = at_point(w, v)[1]
+            alone = {}
+            for n in range(5, int(top) + 1):
+                for f, ps in equations(d, on, n).items():
+                    if f not in alone and f not in equations(d, on, 4) and len(ps) == 1 and all(len(p) == n - 1 for p in ps): alone[f] = n
+            still = [f for f in alone if len(equations(d, on, int(top))[f]) == 1]
+            k = np.flatnonzero(np.isin(w.ev, on)); k = np.r_[k, k + w.n]
+            J = w.F(v, True)[:, k]; sv = np.linalg.svd(J, compute_uv=False); free = len(k) - int((sv > 1e-7 * sv[0]).sum()) - 12
+            def put(q, k=k, n=w.n): z = np.zeros(2 * n); z[k] = q; return z
+            q, half = v[k], len(k) // 2
+            def soft(q, y, jac=False, k=k, half=half):
+                h2 = q[:half]**2 + q[half:]**2; z = put(q); a2 = np.full(w.n, 1e-14); a2[k[:half]] = np.maximum(h2, 1e-14)
+                r, J, _ = w.z.ask(np.log(a2) + np.log(4 * np.pi**2), y)
+                if not jac: return np.r_[w.F(z), .02 * (r - r.mean())]
+                J = J[:, k[:half]]; J = J - J.mean(0); return np.vstack([w.F(z, True)[:, k], .02 * np.c_[J * 2 * q[:half] / a2[k[:half]], J * 2 * q[half:] / a2[k[:half]]]])
+            for _ in range(8):
+                y = at_point(w, put(q))[2]; q = least_squares(lambda q, y=y: soft(q, y), q, lambda q, y=y: soft(q, y, True), max_nfev=25).x
+            u, r = w.polish(put(q), np.isin(w.ev, on))
+            a = abs(u[:w.n] + 1j * u[w.n:]); a = a[a > 0]; b, m, _ = at_point(w, u)
+            print("parity", i, len(on), "on | alone at five to", top, "fields:", {d["names"][f]: n for f, n in alone.items()}, "still alone", len(still), "| free real directions", free, "| asked, nothing moved", np.round(ask, 1).tolist(), {q: np.round(np.log10(6e17) - z[0] / 2.3026, 1).tolist() for q, z in m0.items()}, "| moved along D = F = 0", np.round(b, 1).tolist(), f"error {r:.0e} values {a.min():.4f} to {a.max():.2f}", "masses", {q: np.round(np.log10(6e17) - z[0] / 2.3026, 1).tolist() for q, z in m.items()}, flush=True)
+            keep.append((i, on, v, u, ask, b, r, free, alone))
+    cm.keep("slide.pkl", keep)
+
+
+def top():
+    """at every stored point of `walk`: the direct top (is its Q left out of the heavy Q, can its Higgs be the one tuned light), size of W to four fields, F to four fields again, and the least spread of the four when every mass may be MARGIN times larger or smaller"""
+    from scipy.optimize import linear_sum_assignment, linprog
+    cm, l = tools(); d, x = alive(cm), cm.get("exact.pkl"); print("m_S 4e7, 1e8, 1e9 GeV: 1/alpha asked by hypercharge, weak, colour, brake")
+    for fn in sorted(cm.WORK.glob("walk.*.pkl")):
+        i = int(fn.name.split(".")[1]); w = Walk(l, d, x, i); ph = l.c.d["chars"][i]; z = ph["phases"]
+        tops = [f for f, r in d["blocks"]["yu"] if not r and [ph["field"][k] for k in f] == [z["Q"], z["u"], z["Hu"]]]
+        for on, v, *_ in cm.get(fn.name):
+            a = np.maximum(abs(v[:w.n] + 1j * v[w.n:]), 1e-12); lg = dict(zip(w.ev, np.log(4) + np.log(a * np.sqrt(4 * np.pi**2) / np.sqrt(4 * np.pi * 9.)), strict=True)); s = set(on); note = []
+            for q0, _, h0 in tops:
+                m = {}
+                for f, r in d["blocks"]["Q"]:
+                    if set(r) <= s: m[f[1]] = max(m.get(f[1], -99), sum(lg[k] for k in r))
+                U, V = l.T["H"], l.T["L"]; M = np.full((len(U), len(V)), 99.)
+                for f, r in d["blocks"]["L"]:
+                    if set(r) <= s: M[U.index(f[0]), V.index(f[1])] = min(M[U.index(f[0]), V.index(f[1])], -sum(lg[k] for k in r))
+                rest = [k for k, j in enumerate(U) if j != h0]; r1, c1 = linear_sum_assignment(M[rest])
+                q = f"{np.exp(m[q0] - max(m.values())):.1e}" if q0 in m else "0"; o = [np.exp(-M[U.index(h0)].min() + max(M[a, b] for a, b in zip(np.array(rest)[r1], c1, strict=True)))]
+                note.append(f"share of the top's Q in the heavy Q {q}; the other five Higgs pairs {'have' if M[rest][r1, c1].max() < 90 else 'lack'} a mass; strongest mass of the top's Higgs over the weakest of the rest {o[0]:.1e}")
+            W = [t for t in d["W"] if len(t) <= 4 and set(t) <= s]; asks = []
+            for mS in (4e7, 1e8, 1e9):
+                w.z.mS = mS; ask, m, y = at_point(w, v); asks.append(np.round(ask, 1).tolist())
+                if mS != 1e8: continue
+                span = {}
+                for marg in (1.5, 3):
+                    # ask + sum of shifts: every pair of a block moves alone within ln(marg)/2pi
+                    n = {b: len(m[b][0]) for b in m}; g = np.log(marg) / 2 / np.pi; B = {b: np.r_[h, 0] for b, h in Sizes.B3.items()} | {"X": np.r_[0, 0, 0, 2 * 3 / 2 / np.pi / 3 * 2 * np.pi]}
+                    A = np.array([-B[b] for b in B]).T; bd = [(-n[b] * g, n[b] * g) for b in B]
+                    r = linprog(np.r_[np.zeros(len(B)), -1, 1], A_ub=np.r_[np.c_[-A, np.ones(4), np.zeros(4)], np.c_[A, np.zeros(4), -np.ones(4)]], b_ub=np.r_[ask, -ask], bounds=[*bd, (None, None), (None, None)]); span[marg] = round(float(r.fun), 1)
+            w.z.mS = 1e8
+            print("parity", i, len(on), "on |", *asks, "| least spread with every mass free within a factor", span, "| terms of W among the fields that are on, to four fields", len(W), "| F and D error", f"{np.abs(w.F(v)).max():.0e}", "|", *note, "|", " ".join(d["names"][k] for k in on), flush=True)
+
+
+def zeros(secs=55, most=10, *only):
+    """the exact zero rule (generic_count_zeros.Rule; fields of the string in WORK/f.pkl, unpacked from data/core_octet_inputs.tar.gz) on the products that give the masses at the stored points: the product that rules each pair is tested;
+    if it is zero it is taken away and the next one rules, until nothing changes; where nothing is left, products of up to MOST values among the fields that are on (octet, triplet, Q; 8 for d and L).  many: four or more fields of order-two type, no test.  Then what the four ask"""
+    import time
+    from collections import Counter
+
+    import coefficient_rule_pictures as cp
+    from generic_count_zeros import Rule
+    from scipy.optimize import linear_sum_assignment
+    cm, l = tools(); d, x = alive(cm), cm.get("exact.pkl"); c = l.c; R = Rule(str(cm.WORK / "f.pkl"), str(cm.WORK / "zero.json")); sym = R.symmetric; R.symmetric = lambda ids: sym(ids, 3.); t0 = time.time(); del cp
+    key = lambda q: tuple(int(v) for v in q)
+    neu = [int(j) for j in l.neu]
+
+    @functools.lru_cache(None)
+    def rule(f, r):
+        if len(r) > 6 and not (len(r) == 8 and f[0] == f[1] == l.T["T1,1,0,0"][0]): return "not tested"       # minutes each
+        ch, nt = [int(j) for j in f], [neu[k] for k in r]; goal = -c.q[nt].sum(0)
+        legs = [list(c.legs[j]) if c.legs[j] is not None else [key(c.q[j])] for j in ch]
+        for ws in itertools.product(*legs):
+            if (np.sum(ws, 0) == goal).all():
+                q = [*ws, *(key(c.q[j]) for j in nt)]; z = R(q)
+                if z != "none": return z
+        return "none"
+    for fn in sorted(cm.WORK.glob("walk.*.pkl")):
+        i = int(fn.name.split(".")[1]); w = Walk(l, d, x, i); at = {k: a for a, k in enumerate(w.ev)}
+        for n, (on, v, *_) in enumerate(cm.get(fn.name)):
+            if only and f"{i}:{len(on)}" not in only: continue
+            a = np.maximum(abs(v[:w.n] + 1j * v[w.n:]), 1e-12); u = 2 * np.log(a) + np.log(4 * np.pi**2); b0, m0, y = at_point(w, v); ls = np.log(4) + .5 * (u - np.log(4 * np.pi * y)); s = set(on); note, dead = {}, set()
+            full, more = True, {b: [] for b in d["blocks"]}; o = list(l.neu), l.h, l.tab; l.neu, l.h, l.tab = l.neu[on], l.h[on], {}
+            for b, (cell, E, sh, co) in list(w.z.b.items()):
+                U, V = (l.T["X"], l.T["Y"]) if b == "X" else [l.T[t] for t in __import__("core_m62").B[b]]; iu, iv = {q: k for k, q in enumerate(U)}, {q: k for k, q in enumerate(V)}
+                best = {}
+                for f, r in d["blocks"][b]:
+                    if set(r) <= s: best.setdefault((iu[f[0]], iv[f[1]]), []).append((-sum(ls[at[k]] for k in r), f, r))
+                for z in best.values(): z.sort(key=lambda q: q[0])
+                gone, top = Counter(), 6
+                while True:
+                    M = np.full(sh, 60.)
+                    for k, z in best.items():
+                        if z: M[k] = min(z[0][0], 60.)
+                    p, q = linear_sum_assignment(M); again = False; got = []
+                    for k in zip(p, q, strict=True):
+                        if not best.get(k): got.append("no product"); continue
+                        if time.time() - t0 > float(secs): full = False; got.append("not looked at"); continue
+                        z = rule(best[k][0][1], best[k][0][2])
+                        if z == "zero": dead.add(best[k].pop(0)[1:]); gone[b] += 1; again = True
+                        got.append(f"{z} {len(best[k][0][2]) if best[k] else 0}")
+                    if again: continue
+                    if "no product" not in got or top >= (int(most) if b in "8WQ" else 8) or b == "X": break
+                    top += 1
+                    for f in itertools.product(U, V):
+                        for r in l.rows(f, top):
+                            r = tuple(on[k] for k in r); best.setdefault((iu[f[0]], iv[f[1]]), []).append((-sum(ls[at[k]] for k in r), f, r)); more[b].append((f, r))
+                    for z in best.values(): z.sort(key=lambda q: q[0])
+                note[b] = dict(Counter(got)) | ({"zero, taken away": gone[b]} if gone[b] else {})
+            R.save(); l.neu, l.h, l.tab = np.array(o[0]), o[1], o[2]; d2 = d | {"blocks": {b: [t for t in (*z, *more[b]) if t not in dead] for b, z in d["blocks"].items()}}
+            w2 = Walk(l, d2, x, i); b2, m2, _ = at_point(w2, v)
+            print("parity", i, len(on), "on | products that rule the pairs (answer, values):", note, "| asked before", np.round(b0, 1).tolist(), "with the zeros", np.round(b2, 1).tolist(), "" if full else "NOT ALL LOOKED AT", "| stopped by the clock", R.cut, round(time.time() - t0), "s", flush=True)
+
+
+def late(secs=100):
+    """at the stored points: by charges, at every order, the number of fields at which W = 0 stops being forced (class Rule of build_longweak.py, branch build-phase3), and the largest product of values x = 4 |phi| / M_P among the products that break it; -> data/build_m1su3_sets.json"""
+    import json
+    import time
+
+    import build_longweak as lw
+    from e62f_set_rules import Content
+    from scipy.optimize import Bounds, LinearConstraint, milp
+    cm, l = tools(); d, x = alive(cm), cm.get("exact.pkl"); c = Content(str(Path(os.environ["CORE_TMP"]) / "M1.pkl"), 0); neu = np.array(l.neu); t0, out = time.time(), []
+    def largest(R, lg, row, lo, hi):
+        cut = []
+        while len(cut) < 7:
+            z = milp(np.r_[-lg, np.zeros(R.e)], integrality=np.ones(R.k + R.e), bounds=Bounds(R.lo, R.hi), constraints=[LinearConstraint(R.A, R.b, R.b), LinearConstraint(R.G, 0, np.inf), LinearConstraint(np.r_[np.ones(R.k), np.zeros(R.e)][None], 1, 30), LinearConstraint(row, lo, hi), *cut], options={"time_limit": 20})
+            if z.x is None: return None
+            n = np.round(z.x[:R.k]).astype(int)
+            if R.c.allowed([a for a, m in zip(R.F, n, strict=True) for _ in range(m)]): return n
+            on = np.flatnonzero(n); v = np.zeros(R.k + R.e); v[on] = -1; w = np.ones(R.k + R.e); w[R.k:] = 0; w[on] = 0; cut.append(LinearConstraint(v[None], 1 - n.sum(), np.inf) if not w.any() else LinearConstraint(w[None], 1, np.inf))
+    for fn in sorted(cm.WORK.glob("walk.*.pkl")):
+        i = int(fn.name.split(".")[1]); w = Walk(l, d, x, i)
+        for on, v, *_ in cm.get(fn.name):
+            if time.time() - t0 > float(secs): print("to be continued"); return
+            b, _, y = at_point(w, v); a = 4 * abs(v[:w.n] + 1j * v[w.n:]) * np.sqrt(np.pi / y); val = dict(zip(w.ev, a, strict=True)); on = sorted(on); lg = np.log([val[k] for k in on]); R = lw.Rule(c, neu[on])
+            rows, first, rng, share = np.zeros((0, R.k + 1)), [], np.random.default_rng(1), None
+            while True:
+                nl = np.linalg.svd(rows, full_matrices=True)[2][np.linalg.matrix_rank(rows, tol=1e-7):] if len(rows) else np.eye(R.k + 1)
+                if abs(nl[:, -1]).max() < 1e-7: break
+                u = rng.normal(size=len(nl)) @ nl; share = -u / u[-1]; best, sure = None, True
+                for q in (u, -u):
+                    m, ok = R.find([LinearConstraint(np.r_[q[:R.k], np.zeros(R.e)][None], 1e-3 - q[R.k], np.inf)], 40 if best is None else best[0], 5, first[-1] if first else 1); sure &= ok
+                    if m is not None and (best is None or m.sum() < best[0]): best = (int(m.sum()), m)
+                assert sure; rows = np.vstack([rows, np.r_[best[1], 1]]); first.append(best[0])
+            s, big = np.r_[share[:R.k], np.zeros(R.e)][None], []
+            for lo, hi in ((1.001, 99), (-99, .999)):
+                for _ in range(2):
+                    m = largest(R, lg, s, lo, hi)
+                    if m is None: break
+                    p = float(share[:R.k] @ m); big.append([round(p, 2), int(m.sum()), float(f"{np.exp(m @ lg):.1e}"), {d["names"][on[k]]: int(m[k]) for k in np.flatnonzero(m)}])
+                    if lo > 1: lo = p + .01
+                    else: hi = p - .01
+            row = dict(parity=i, on=[d["names"][k] for k in on], v=[[round(float(v[w.ev.index(k)]), 9), round(float(v[w.n + w.ev.index(k)]), 9)] for k in on], asks_1_over_alpha=dict(zip(("hypercharge", "weak", "colour", "brake"), np.round(b, 1).tolist(), strict=True)), independent_products=first, W_free_up_to=first[-1] - 1, breaking=big); out.append(row)
+            print("parity", i, len(on), "on | x from", np.round(np.exp(lg.min()), 3), "to", np.round(np.exp(lg.max()), 2), "| orders of the independent products", first, "| W = 0 forced up to", first[-1] - 1, "fields | largest that break it (weight, fields, product of x)", [q[:3] for q in big], round(time.time() - t0), "s", flush=True)
+    p = Path(__file__).parents[1] / "data/build_m1su3_sets.json"; j = json.loads(p.read_text()); j["points"] = out; j["points_note"] = "D = F = 0 with the exact three- and four-field couplings; v = real and imaginary part in string units (48 pi^2 v^2 = 12 X, |phi|^2 = X M_P^2 / (4 pi y)); weights: common weight 1 of all shorter products"; p.write_text(json.dumps(j, indent=0) + "\n")
+
+
 def names():
     """store the parities that pass (all hidden and extra pairs with a mass at some order) with their even neutral fields by name -> data/build_m1su3_sets.json"""
     import json
@@ -431,8 +607,8 @@ def names():
         for on, b, r, got in cm.get(f.name)[0]:
             out["sets"].append({"parity": i, "fields": [full["names"][k] for k in on], "D = F = 0 to four fields solved": len(got)}) if got else None
     for f in sorted(cm.WORK.glob("walk.*.pkl")):
-        for on, v, ask, _ in cm.get(f.name):
-            out["sets"].append({"parity": int(f.name.split(".")[1]), "fields": [full["names"][k] for k in on], "1/alpha asked by hypercharge, weak, colour, brake": np.round(ask, 2).tolist()})
+        for on, *_ in cm.get(f.name):
+            out["sets"].append({"parity": int(f.name.split(".")[1]), "fields": [full["names"][k] for k in on], "D = F = 0 to four fields solved": 1})
     out["sets"].sort(key=lambda s: len(s["fields"]))
     p = Path(__file__).resolve().parents[1] / "data" / "build_m1su3_sets.json"; p.write_text(json.dumps(out, indent=0) + "\n")
     print("parities", len(out["parities"]), {i: len(v["even"]) for i, v in out["parities"].items()}, "sets", len(out["sets"]))

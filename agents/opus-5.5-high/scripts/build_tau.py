@@ -111,8 +111,8 @@ def scan_cells(path, kind):
         print(i, "Hu (class, up masses from planes, all):", dict(nu), "; Hd (class, down, lepton from planes, lepton all):", dict(sorted(nd.items())))
 
 
-def solve(s, want, ban, dead, tl, three=()):
-    """as solve of build_onetop, plus: for every cell (a, b) of dead, a or b gets a mass with a mirror that no other field on can touch; three: lists of sets of fields, one whole set of each list on"""
+def solve(s, want, ban, dead, tl, three=(), cuts=(), near=None, caps=None, floor=.03):
+    """as solve of build_onetop, plus: for every cell (a, b) of dead, a or b gets a mass with a mirror that no other field on can touch; three: lists of sets of fields, one whole set of each list on; cuts: sets of fields never all on; near: fields to keep on if possible; caps: largest x / xi of some fields; floor: smallest over largest x"""
     from scipy.optimize import Bounds, LinearConstraint, milp
     from scipy.sparse import lil_matrix
     X, m = s.s.X, s.s.m
@@ -179,7 +179,8 @@ def solve(s, want, ban, dead, tl, three=()):
         return k + x if x >= 0 else 2 * k - x                           # -1 - o -> 2k + 1 + o
     lc([[(k + x, 1), (k + y, 1)] for x, y in E2], -np.inf, 1)
     lc([[(x, 1), (k + x, -1)] for x in range(k)], -np.inf, 0)
-    lc([[(x, 1), (k + x, -.03)] for x in range(k)], 0, np.inf)
+    lc([[(x, 1), (k + x, -floor)] for x in range(k)], 0, np.inf)
+    lc([[(pos[a], 1), (2 * k, -c)] for a, c in (caps or {}).items() if a in pos], -np.inf, 0)
     lc([[(o + g[0], 1), (o + y, -1)] for g in whole for y in g[1:] for o in (0, k)] + [[(k + x, 1)] for x in drop], 0, 0)
     lc([[(x, P[x, i]) for x in range(k) if abs(P[x, i]) > 1e-9] + [(2 * k, tr[i])] for i in range(22)], 0, 0)
     lc([[(col(x), 1) for x in q] for q in W], 1, np.inf)
@@ -187,9 +188,11 @@ def solve(s, want, ban, dead, tl, three=()):
     lc([[(k + x, 1) for x in range(k) if abs(P[x] @ r) > 1e-7] for r in s.s.roots if s.links or np.linalg.norm(r - ours @ (ours.T @ r)) > 1e-6], 1, np.inf)
     lc([[(2 * k + 1 + j, 1)] + [(k + x, -1) for x in f] for j, f in need], -np.inf, 0)
     lc([[(2 * k + 1 + j, 1), (k + x, 1)] for j, x in off], -np.inf, 1)
+    lc([[(k + pos[a], 1) for a in c] for c in cuts if all(a in pos for a in c)], -np.inf, np.array([len(c) - 1 for c in cuts if all(a in pos for a in c)]))
     t0, rng = time.time(), np.random.default_rng(7)
+    goal = None if near is None else np.where(np.isin(N, list(near)), -1., 1.)
     while time.time() - t0 < tl:
-        r = milp(np.r_[np.zeros(k), rng.random(k) - .35, 0, np.zeros(nz)], integrality=np.r_[np.zeros(k), np.ones(k), 0, np.ones(nz)], constraints=cons, options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": .9},
+        r = milp(np.r_[np.zeros(k), rng.random(k) - .35 if near is None else goal, 0, np.zeros(nz)], integrality=np.r_[np.zeros(k), np.ones(k), 0, np.ones(nz)], constraints=cons, options={"time_limit": max(1, tl - time.time() + t0), "mip_rel_gap": .9 if near is None else .3},
                  bounds=Bounds(np.r_[np.zeros(2 * k), 1e-3 * an, np.zeros(nz)], np.r_[np.ones(2 * k), 1. * an, np.ones(nz)]))
         if r.x is None:
             return None, "impossible" if r.status == 2 else "time"

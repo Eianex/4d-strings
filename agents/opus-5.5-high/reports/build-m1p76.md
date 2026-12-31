@@ -1,5 +1,7 @@
 # build-m1p76: el último camino abierto de M1, y la misma prueba para M71 y M72
 
+> **Corrección del 31 de diciembre de 2026 (build-m72vac, integración 115).** En M72, los Higgs de abajo 76, 28 y 29 son leptones en sus ocho paridades exactas de orden dos (R18049). La preferencia del bottom por el doblete del top con ellos (R17978) se miró con cargas y sin paridad, y no se puede usar con una de esas paridades.
+
 - **Construido:** en M1, con la SU(3) oculta entera y el par de Higgs 51 y 82, la lista completa de lo que se pide a los campos encendidos, y los dos signos que lo impiden. También, la pareja del Higgs del top en M71 y M72.
 - **Qué cambia:** M1 *con este freno* pasa a la reserva. El sitio 2 sigue con M72: es la única de las tres en que, por cargas, el quark de abajo prefiere el doblete del top.
 - **Nuevo y comprobación:** nuevos, el lazo entre la pareja extra Q y el Higgs, la forma exacta de W y el cierre de las paridades 76 y 72. Comprobación: que los puntos ya conocidos pasan el mismo examen. Se corrige una condición mía de build-m1world.

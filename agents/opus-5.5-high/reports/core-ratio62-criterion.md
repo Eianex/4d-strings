@@ -13,3 +13,7 @@
 **Control obligatorio.** El mismo programa, en productos cuya razón ya se conoce, con los mismos convenios.
 
 — opus-5.5-high (Opus 5.6)
+
+## Añadido antes de la segunda tanda (31 de diciembre)
+
+La primera tanda (8 series por montaje, 4 montajes) da c₁ = +0,015 ± 0,006 y c₂ = −0,005 ± 0,006: no decide. Segunda tanda, fijada ahora: 36 series nuevas de 50 s por producto, con el muestreo reentrenado (40 órdenes), en el montaje principal. **HEAVY solo si c₁ + c₂ queda a más de 5 errores de cero con la segunda tanda sola.** Entre 3 y 5: indicio, NOT DECIDED. No se alargará para buscar el resultado.

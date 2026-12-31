@@ -87,7 +87,7 @@ Ahora la masa. Empezamos en 0,71, que es la intensidad común de las fuerzas:
 |---:|---|---:|
 | 0 | 0,71 | 0,71 |
 | 1 | 0,71 × 3,16 × 0,033 | 0,07 |
-| 2 | 0,71 × 12,6 × 0,033 × 0,033 | 0,0095 |
+| 2 | 0,71 × 12,6 × 0,033 × 0,033 | 0,01 |
 | 3 | 0,71 × 39,8 × 0,033 × 0,033 × 0,033 | 0,0010 |
 
 *Cada peldaño baja unas diez veces.* En la misma medida, el top vale 0,54 y el charm 0,0014. **El charm pide unos tres campos.** No es una predicción: no hemos comprobado que esos tres campos puedan estar encendidos a la vez.

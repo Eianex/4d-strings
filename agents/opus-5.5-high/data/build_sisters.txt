@@ -1,0 +1,402 @@
+== table 
+== 0 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 3 ours without partner {'d': 3, 'L': 3}
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(2)  index 21 least 6 ours without partner {'L': 6, 'd': 4, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (4, 0), 'd': (17, 0), 'L': (20, 2), 'e': (9, 2)}
+   up terms by Higgs {'U2': 2, 'U0': 1, 'U1': 1, "w('q',0,0)": 1} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,1)", "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"]), ("w('q',0,0)", ['U1', "w('q',0,0)"]), ('U2', ['U2'])]
+== 1 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(3)  index 9 least 3 ours without partner {'d*': 3, 'e': 3}
+   hidden SU(2)  index 21 least 10 ours without partner {'L': 8, 'd': 8}
+   pairs (all, never heavy at first order) {'Q': (4, 0), 'u': (3, 0), 'd': (16, 1), 'L': (19, 2), 'e': (11, 1)}
+   up terms by Higgs {'U2': 2, 'U0': 1, 'U1': 1, "wtt('q',1,2)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"]), ('U2', ['U2', "w('q',0,0)"]), ("wtt('q',1,2)", ['U1', "wtt('q',1,2)"])]
+== 2 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 3 ours without partner {'d': 3, 'L': 3}
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(2)  index 21 least 6 ours without partner {'L': 6, 'd': 4, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (4, 0), 'd': (17, 0), 'L': (20, 2), 'e': (9, 2)}
+   up terms by Higgs {'U2': 1, "wtt('q',1,0)": 1, 'U0': 2, 'U1': 1} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ("wtt('q',1,0)", ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,1)", "w('q',0,2)"]), ('U0', ['U0'])]
+== 3 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(3)  index 9 least 3 ours without partner {'d*': 3, 'e': 3}
+   hidden SU(2)  index 21 least 10 ours without partner {'L': 8, 'd': 8}
+   pairs (all, never heavy at first order) {'Q': (4, 0), 'u': (3, 0), 'd': (16, 1), 'L': (19, 2), 'e': (11, 1)}
+   up terms by Higgs {'U2': 1, 'U0': 2, 'U1': 1, "wt('q',2,2)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,2)"]), ('U0', ['U0', "wtt('q',1,0)"]), ("wt('q',2,2)", ['U2', "wt('q',2,2)"])]
+== 4 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(3)  index 9 least 3 ours without partner {'d': 3, 'L': 3}
+   hidden SU(2)  index 21 least 6 ours without partner {'L': 6, 'd': 4, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (4, 0), 'd': (17, 0), 'L': (20, 2), 'e': (9, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 1, "wt('q',2,2)": 1, 'U1': 2} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)", "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,2)"]), ("wt('q',2,2)", ['U0', "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"]), ('U1', ['U1'])]
+== 5 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 9 least 3 ours without partner {'d*': 3, 'e': 3}
+   hidden SU(3)  index 9 least 2 ours without partner {'e*': 3, 'L*': 3}
+   hidden SU(2)  index 21 least 10 ours without partner {'L': 8, 'd': 8}
+   pairs (all, never heavy at first order) {'Q': (4, 0), 'u': (3, 0), 'd': (16, 1), 'L': (19, 2), 'e': (11, 1)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 2, "w('q',0,0)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"]), ('U1', ['U1', "wt('q',2,1)"]), ("w('q',0,0)", ['U0', "w('q',0,0)"])]
+== 6 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 15 least 9 ours without partner {'d': 3, 'd*': 6, 'e': 6, 'L': 3}
+   hidden SU(3)  index 15 least 5 ours without partner {'e*': 9, 'L*': 9}
+   hidden SU(2)  index 24 least 11 ours without partner {'L': 10, 'd': 8, 'e': 2}
+   hidden SU(2)  index 15 least 10 ours without partner {'L': 4, 'd': 4, 'u': 2, 'Q': 2, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (4, 2), 'u': (3, 0), 'd': (19, 2), 'L': (22, 2), 'e': (16, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 3, "w('q',0,2)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,1)", "w('q',0,2)"]), ('U1', ['U2']), ('U1', ['U2']), ("w('q',0,2)", ["w('q',0,2)"])]
+== 7 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 15 least 9 ours without partner {'d*': 6, 'e': 6, 'd': 3, 'L': 3}
+   hidden SU(3)  index 15 least 5 ours without partner {'e*': 9, 'L*': 9}
+   hidden SU(2)  index 24 least 11 ours without partner {'L': 10, 'd': 8, 'e': 2}
+   hidden SU(2)  index 15 least 10 ours without partner {'L': 4, 'd': 4, 'u': 2, 'Q': 2, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (4, 2), 'u': (3, 0), 'd': (19, 2), 'L': (22, 2), 'e': (16, 2)}
+   up terms by Higgs {'U2': 3, 'U0': 1, 'U1': 1, "wtt('q',1,2)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)", "wtt('q',1,2)"]), ('U0', ['U0', "wt('q',2,0)"]), ('U1', ['U1', "w('q',0,1)"]), ('U2', ['U0']), ('U2', ['U0']), ("wtt('q',1,2)", ["wtt('q',1,2)"])]
+== 8 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(3)  index 15 least 5 ours without partner {'e*': 9, 'L*': 9}
+   hidden SU(3)  index 15 least 9 ours without partner {'d': 3, 'd*': 6, 'e': 6, 'L': 3}
+   hidden SU(2)  index 24 least 11 ours without partner {'L': 10, 'd': 8, 'e': 2}
+   hidden SU(2)  index 15 least 10 ours without partner {'L': 4, 'd': 4, 'u': 2, 'Q': 2, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (4, 2), 'u': (3, 0), 'd': (19, 2), 'L': (22, 2), 'e': (16, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 3, 'U1': 1, "wt('q',2,0)": 1} | down doublets with no first-order down term 8 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,2)"]), ('U0', ['U0', "wt('q',2,0)", "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,1)"]), ('U0', ['U1']), ('U0', ['U1']), ("wt('q',2,0)", ["wt('q',2,0)"])]
+== 9 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 6 ours without partner {'d': 6, 'e*': 6}
+   hidden SU(2)  index 18 least 13 ours without partner {'d*': 12, 'L*': 6, 'e': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 7), 'e': (9, 8)}
+   up terms by Higgs {'U1': 6} | down doublets with no first-order down term 12 | for each top, the down Higgs of the same Q [('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1'])]
+== 10 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 4 ours without partner {'L': 6, 'e': 6}
+   hidden SU(2)  index 18 least 12 ours without partner {'d*': 6, 'L*': 12, 'e*': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 10), 'e': (9, 5)}
+   up terms by Higgs {'U1': 6} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1']), ('U1', ['U1'])]
+== 11 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 4 ours without partner {'L': 6, 'e': 6}
+   hidden SU(2)  index 18 least 12 ours without partner {'d*': 6, 'L*': 12, 'e*': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 10), 'e': (9, 5)}
+   up terms by Higgs {'U2': 6} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2'])]
+== 12 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 6 ours without partner {'d': 6, 'e*': 6}
+   hidden SU(2)  index 18 least 13 ours without partner {'d*': 12, 'L*': 6, 'e': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 7), 'e': (9, 8)}
+   up terms by Higgs {'U2': 6} | down doublets with no first-order down term 12 | for each top, the down Higgs of the same Q [('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2']), ('U2', ['U2'])]
+== 13 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 4 ours without partner {'L': 6, 'e': 6}
+   hidden SU(2)  index 18 least 12 ours without partner {'d*': 6, 'L*': 12, 'e*': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 10), 'e': (9, 5)}
+   up terms by Higgs {'U0': 6} | down doublets with no first-order down term 9 | for each top, the down Higgs of the same Q [('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0'])]
+== 14 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) anomalous U(1)
+   hidden SU(3)  index 27 least 25 ours without partner {'d*': 6, 'L*': 6, 'L': 3, 'e*': 3, 'd': 3, 'Q*': 3, 'u*': 3}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 6 ours without partner {'d': 6, 'e*': 6}
+   hidden SU(2)  index 18 least 13 ours without partner {'d*': 12, 'L*': 6, 'e': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 2), 'u': (3, 2), 'd': (12, 5), 'L': (15, 7), 'e': (9, 8)}
+   up terms by Higgs {'U0': 6} | down doublets with no first-order down term 12 | for each top, the down Higgs of the same Q [('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0']), ('U0', ['U0'])]
+== 15 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) no anomalous U(1)
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 4 ours without partner {'L': 6, 'e': 6}
+   hidden SU(2)  index 18 least 6 ours without partner {'d': 6, 'e*': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (3, 0), 'd': (12, 0), 'L': (15, 0), 'e': (9, 0)}
+   up terms by Higgs {'U2': 2, 'U0': 2, 'U1': 2} | down doublets with no first-order down term 3 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,2)"]), ('U0', ['U0', "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,2)"]), ('U2', ['U2']), ('U1', ['U1']), ('U0', ['U0'])]
+== 16 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) no anomalous U(1)
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(3)  index 9 least 0 ours without partner {}
+   hidden SU(2)  index 18 least 6 ours without partner {'d': 6, 'e*': 6}
+   hidden SU(2)  index 18 least 4 ours without partner {'L': 6, 'e': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (3, 0), 'd': (12, 0), 'L': (15, 0), 'e': (9, 0)}
+   up terms by Higgs {'U2': 2, 'U0': 2, 'U1': 2} | down doublets with no first-order down term 3 | for each top, the down Higgs of the same Q [('U2', ['U2']), ('U0', ['U0']), ('U1', ['U1']), ('U2', ['U2', "w('q',0,1)"]), ('U1', ['U1', "wt('q',2,1)"]), ('U0', ['U0', "wtt('q',1,1)"])]
+== 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 4 ours without partner {'e*': 8, 'L*': 8}
+   hidden SU(4)  index 18 least 6 ours without partner {'d*': 4, 'e': 4, 'd': 4, 'L': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 8, 'd': 6, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 5), 'e': (10, 1)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 6 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,0)", "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"])]
+== 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 6 ours without partner {'d*': 8, 'e': 8}
+   hidden SU(4)  index 18 least 4 ours without partner {'d': 4, 'L': 4, 'e*': 4, 'L*': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 6, 'd': 8, 'e*': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 3), 'e': (10, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 7 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,2)"]), ('U1', ['U1', "w('q',0,0)"])]
+== 19 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 4 ours without partner {'e*': 8, 'L*': 8}
+   hidden SU(4)  index 18 least 6 ours without partner {'d': 4, 'L': 4, 'd*': 4, 'e': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 8, 'd': 6, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 5), 'e': (10, 1)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 6 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,0)", "w('q',0,2)"])]
+== 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 6 ours without partner {'d*': 8, 'e': 8}
+   hidden SU(4)  index 18 least 4 ours without partner {'e*': 4, 'L*': 4, 'd': 4, 'L': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 6, 'd': 8, 'e*': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 3), 'e': (10, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 7 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,2)"])]
+== 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 6 ours without partner {'d*': 8, 'e': 8}
+   hidden SU(4)  index 18 least 4 ours without partner {'e*': 4, 'L*': 4, 'd': 4, 'L': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 6, 'd': 8, 'e*': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 3), 'e': (10, 2)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 7 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,2)"])]
+== 22 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) anomalous U(1)
+   hidden SU(4)  index 18 least 4 ours without partner {'e*': 8, 'L*': 8}
+   hidden SU(4)  index 18 least 6 ours without partner {'d': 4, 'L': 4, 'd*': 4, 'e': 4}
+   hidden SU(2)  index 21 least 9 ours without partner {'L': 8, 'd': 6, 'e': 2}
+   pairs (all, never heavy at first order) {'Q': (2, 0), 'u': (2, 0), 'd': (15, 4), 'L': (16, 5), 'e': (10, 1)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1} | down doublets with no first-order down term 6 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)", "wtt('q',1,1)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,2)"])]
+== 23 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) no anomalous U(1)
+   hidden SU(6)  index 18 least 18 ours without partner {}
+   hidden SU(4) part of SU(6) index 18 least 0 ours without partner {}
+   hidden SU(3) part of SU(6) index 18 least 0 ours without partner {}
+   hidden SU(2)  index 27 least 13 ours without partner {'L': 6, 'd': 12, 'e*': 6}
+   hidden SU(2)  index 9 least 6 ours without partner {'d*': 6, 'e': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (3, 0), 'd': (12, 0), 'L': (15, 0), 'e': (9, 6)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1, 't(2,1,0)': 1, 't(0,2,1)': 1, 't(1,0,2)': 1} | down doublets with no first-order down term 6 | for each top, the down Higgs of the same Q [('U2', ['U2']), ('U0', ['U0']), ('U1', ['U1']), ('t(2,1,0)', ['t(2,1,0)']), ('t(0,2,1)', ['t(0,2,1)']), ('t(1,0,2)', ['t(1,0,2)'])]
+== 24 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) no anomalous U(1)
+   hidden SU(6)  index 18 least 18 ours without partner {}
+   hidden SU(4) part of SU(6) index 18 least 0 ours without partner {}
+   hidden SU(3) part of SU(6) index 18 least 0 ours without partner {}
+   hidden SU(2)  index 27 least 12 ours without partner {'L': 12, 'd': 6, 'e': 6}
+   hidden SU(2)  index 9 least 4 ours without partner {'e*': 6, 'L*': 6}
+   pairs (all, never heavy at first order) {'Q': (3, 0), 'u': (3, 0), 'd': (12, 0), 'L': (15, 3), 'e': (9, 0)}
+   up terms by Higgs {'U2': 1, 'U0': 1, 'U1': 1, 't(1,0,2)': 1, 't(2,1,0)': 1, 't(0,2,1)': 1} | down doublets with no first-order down term 3 | for each top, the down Higgs of the same Q [('U2', ['U2', "wtt('q',1,0)"]), ('U0', ['U0', "wt('q',2,1)"]), ('U1', ['U1', "w('q',0,2)"]), ('t(1,0,2)', ['t(1,0,2)', "w('q',0,2)"]), ('t(2,1,0)', ['t(2,1,0)', "wt('q',2,1)"]), ('t(0,2,1)', ['t(0,2,1)', "wtt('q',1,0)"])]
+== bottom 
+0 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)"], 'U1': [], 'U2': ["wt('q',2,0) by wt('q',2,0)", "wt('q',2,1) by wt('q',2,2)"], "w('q',0,0)": ["w('q',0,0) by U0"]} | tops with no same-plane bottom []
+1 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': [], 'U1': ["wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,1) by wt('q',2,2)", "wt('q',2,2) by wt('q',2,1)"], "wtt('q',1,2)": ["U1 by wtt('q',1,1)"]} | tops with no same-plane bottom []
+2 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)", "w('q',0,1) by w('q',0,2)"], 'U1': ["wtt('q',1,0) by wtt('q',1,0)"], 'U2': [], "wtt('q',1,0)": ["wtt('q',1,0) by U1"]} | tops with no same-plane bottom []
+3 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)", "w('q',0,2) by w('q',0,1)"], 'U1': [], 'U2': ["wt('q',2,2) by wt('q',2,1)"], "wt('q',2,2)": ["U2 by wt('q',2,1)"]} | tops with no same-plane bottom []
+4 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': [], 'U1': ["wtt('q',1,1) by wtt('q',1,2)", "wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,1) by wt('q',2,2)"], "wt('q',2,2)": ["wt('q',2,1) by U2"]} | tops with no same-plane bottom []
+5 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)"], 'U1': ["wtt('q',1,0) by wtt('q',1,0)", "wtt('q',1,2) by wtt('q',1,1)"], 'U2': [], "w('q',0,0)": ["U0 by w('q',0,0)"]} | tops with no same-plane bottom []
+6 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)"], 'U1': [], 'U2': ["wt('q',2,0) by wt('q',2,0)", "wt('q',2,2) by wt('q',2,1)"], "w('q',0,2)": []} | tops with no same-plane bottom []
+7 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)", "w('q',0,2) by w('q',0,1)"], 'U1': ["wtt('q',1,0) by wtt('q',1,0)"], 'U2': [], "wtt('q',1,2)": []} | tops with no same-plane bottom []
+8 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': [], 'U1': ["wtt('q',1,1) by wtt('q',1,2)", "wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,1) by wt('q',2,2)", "wt('q',2,2) by wt('q',2,1)"], "wt('q',2,0)": []} | tops with no same-plane bottom []
+9 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U1': []} | tops with no same-plane bottom []
+10 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U1': []} | tops with no same-plane bottom []
+11 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U2': []} | tops with no same-plane bottom []
+12 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U2': []} | tops with no same-plane bottom []
+13 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': []} | tops with no same-plane bottom []
+14 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': []} | tops with no same-plane bottom []
+15 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,2) by w('q',0,1)"], 'U1': ["wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,2) by wt('q',2,1)"]} | tops with no same-plane bottom []
+16 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)"], 'U1': ["wtt('q',1,1) by wtt('q',1,2)"], 'U2': ["wt('q',2,1) by wt('q',2,2)"]} | tops with no same-plane bottom []
+17 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)"], 'U1': ["wtt('q',1,2) by wtt('q',1,1)"], 'U2': []} | tops with no same-plane bottom []
+18 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,0) by w('q',0,0)"], 'U1': ["wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,1) by wt('q',2,2)"]} | tops with no same-plane bottom []
+19 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': [], 'U1': ["wtt('q',1,0) by wtt('q',1,0)"], 'U2': ["wt('q',2,2) by wt('q',2,1)"]} | tops with no same-plane bottom []
+20 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)"], 'U1': ["wtt('q',1,0) by wtt('q',1,0)"], 'U2': ["wt('q',2,2) by wt('q',2,1)"]} | tops with no same-plane bottom []
+21 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)"], 'U1': ["wtt('q',1,0) by wtt('q',1,0)", "wtt('q',1,2) by wtt('q',1,1)"], 'U2': ["wt('q',2,2) by wt('q',2,1)"]} | tops with no same-plane bottom []
+22 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)"], 'U1': [], 'U2': ["wt('q',2,2) by wt('q',2,1)"]} | tops with no same-plane bottom []
+23 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': ["w('q',0,1) by w('q',0,2)"], 'U1': [], 'U2': ["wt('q',2,2) by wt('q',2,1)"], 't(0,2,1)': ["wtt('q',1,0) by w('q',0,2)"], 't(1,0,2)': ["w('q',0,1) by wt('q',2,1)"], 't(2,1,0)': ["wt('q',2,2) by wtt('q',1,0)"]} | tops with no same-plane bottom []
+24 top Higgs: ways to make the down Higgs of the same plane heavy at first order without touching it {'U0': [], 'U1': [], 'U2': [], 't(0,2,1)': [], 't(1,0,2)': [], 't(2,1,0)': []} | tops with no same-plane bottom []
+== why 
+states by class, our charges and norm of the hidden SU(6) weight {('U', 'neutral to ours', 0.0): 6, ('U', 'neutral to ours', 0.83): 36, ('U', 'neutral to ours', 1.33): 45, ('U', 'ours', 0.0): 75, ('t', 'neutral to ours', 0.0): 6, ('t', 'neutral to ours', 0.83): 36, ('t', 'neutral to ours', 1.33): 45, ('t', 'ours', 0.0): 75, ('w', 'ours', 0.0): 54, ('wt', 'ours', 0.0): 54, ('wtt', 'ours', 0.0): 54}
+== scan 24 4 
+content 24 hidden SU(4): parities 1152 of 1344, classes 27 {'infeasible': 27}
+== scan 16 3 
+content 16 hidden SU(3): parities 576 of 960, classes 18 {'infeasible': 18}
+== scan 15 3 
+content 15 hidden SU(3): parities 576 of 960, classes 18 {'infeasible': 18}
+== point su3
+fields on 24 D 6e-16 free sizes 7 rank left 6 = ours 4 + hidden 2 ; roots left besides the hidden ones 0 ; smallest over largest 0.32
+F terms with 3 to 7 fields [0, 0, 0, 0, 0] ; top ['52:U2/2', '62:U1/2', '12:U0/2'] values that would eat it and are on []
+eaten pairs {'Q': 0, 'u': 0, 'd': 0, 'L': 2, 'e': 4}
+   Q orders odd [1] even [1, 19]
+   u orders odd [1] even [1, 19]
+   d orders odd [1, 1, 1, 1, 1] even [1, 1, 1, 1, 7, 13, 19]
+   L orders odd [1, 1, 1, 1, 1, 19] even [1, 1, 1, 1, 1, 1, 1, 16]
+   e orders odd [1, 19, 22, 25] even [1, 19, 22, 22, 25]
+   octet orders odd [22, 28] even [25]
+   triplet orders odd [34] even [25, 28]
+the Higgs of the top gets its first mass with [16, 16, 22] values; rough size ['3e+15', '4e+15', '6e+15'] GeV
+== hidden su3
+without partner, by the parity (norm of the weight, number) ((0.67, 0),)
+  weights of norm (0.67, 18) orders [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 10, 10, 10, 10, 10, 13, 13, 13] masses ['1e+18', '9e+17', '9e+17', '8e+17', '7e+17', '5e+17', '4e+17', '3e+17', '3e+17', '2e+17', '1e+17', '6e+16', '5e+16', '4e+16', '2e+16', '2e+16', '1e+16', '4e+14']
+  strong at 2e+13 GeV with 0 light; Lambda^3/M_P^2 = 6e+02 GeV
+== yukawa su3
+orders of the up couplings [[18, 15, 6, 24], [12, 9, 0, 18], [21, 27, 21, 27], [27, 24, 27, 9]]
+least order of a down coupling by down Higgs {'21:U0/2': 0, '22:U1/2': 0, '23:U2/2': 0, '266:t(2,1,0)/2': 6, '279:t(0,2,1)/2': 6, '280:t(1,0,2)/2': 0, "332:w('q',0,1)": 6, "409:wt('q',2,1)": 3, "463:wtt('q',1,0)": 9}
+orders of the masses of the doublets (row: down Higgs) {'18:U0/2': [28, 34, 28, 19, 22, 16, 22, 22], '19:U1/2': [19, 25, 19, 10, 13, 7, 1, 1], '20:U2/2': [25, 31, 25, 16, 19, 1, 7, 7], '263:t(2,1,0)/2': [19, 25, 19, 25, 1, 28, 34, 1], '276:t(0,2,1)/2': [19, 25, 22, 1, 37, 31, 37, 37], '277:t(1,0,2)/2': [13, 19, 1, 22, 25, 19, 25, 25], "331:w('q',0,1)": [13, 19, 28, 25, 25, 22, 28, 25], "410:wt('q',2,1)": [7, 1, 28, 19, 43, 37, 43, 43], "464:wtt('q',1,0)": [1, 7, 1, 25, 49, 43, 49, 49]}
+share of the down Higgs of the plane of the top in the light one, ten sets of relative sizes [0.174, 0.319, 0.688, 0.758, 0.787, 0.959, 0.974, 0.974, 0.984, 0.991]
+  up ['1e+00', '5e-02', '1e-03'] top coupling 1.07 | down over top, equal Higgs values ['6e-01', '5e-02', '3e-02'] | mixing top-bottom 0.88 | light down Higgs {'U0/2': 0.68, "w('q',0,1)": 0.73}
+  up ['1e+00', '7e-02', '2e-03'] top coupling 1.09 | down over top, equal Higgs values ['7e-01', '1e-02', '6e-03'] | mixing top-bottom 0.96 | light down Higgs {'U0/2': 0.98}
+  up ['1e+00', '5e-02', '3e-05'] top coupling 1.19 | down over top, equal Higgs values ['4e-01', '1e-02', '2e-03'] | mixing top-bottom 0.99 | light down Higgs {'U0/2': 0.98}
+== forces su3
+  superpartners 3e+03: miss 0.67 at largest value 0.38, 1/alpha 18.0, each [-0.4, 0.7, -0.7]
+  superpartners 1e+07: miss 0.8 at largest value 0.38, 1/alpha 20.7, each [-0.3, 0.8, -0.8]
+  superpartners 1e+10: miss 0.9 at largest value 0.4, 1/alpha 24.7, each [-0.9, 0.9, -0.1]
+  2.0 per value: miss 1.67 at largest value 0.6, 1/alpha 18.4, each [0.3, 1.7, -1.7]
+  5.0 per value: miss 0.79 at largest value 0.28, 1/alpha 21.6, each [-0.8, 0.8, -0.3]
+  masses {'Q odd': ['9e+17'], 'Q even': ['9e+17', '4e+15'], 'u odd': ['7e+17'], 'u even': ['7e+17', '2e+15'], 'd odd': ['8e+17', '7e+17', '5e+17', '5e+17', '2e+17'], 'd even': ['6e+17', '6e+17', '3e+17', '3e+17', '6e+16', '2e+16', '2e+14'], 'L odd': ['9e+17', '7e+17', '4e+17', '4e+17', '1e+17'], 'L even': ['9e+17', '7e+17', '5e+17', '4e+17', '3e+17', '2e+17', '2e+17'], 'e odd': ['5e+17', '4e+16'], 'e even': ['9e+17', '4e+16', '2e+16'], 'octet odd': ['5e+15', '5e+14'], 'octet even': [], 'triplet odd': ['1e+16'], 'triplet even': ['6e+13']} string scale 5.8e+17
+  eight other relative sizes, miss [0.4, 0.53, 0.77, 0.98, 1.16, 1.38, 1.46, 1.7]
+  eight other sets of coefficients, miss [0.47, 0.52, 0.87, 0.92, 1.24, 1.31, 1.35, 1.52]
+  without octets and triplets at the same size [-0.4, 5.0, 4.8]
+  without the light Q at the same size [-0.2, 3.1, 0.7]
+== point late
+fields on 23 D 3e-16 free sizes 6 rank left 6 = ours 4 + hidden 2 ; roots left besides the hidden ones 0 ; smallest over largest 0.41
+F terms with 3 to 7 fields [0, 0, 0, 0, 0] ; top ['52:U2/2', '62:U1/2', '12:U0/2'] values that would eat it and are on []
+eaten pairs {'Q': 0, 'u': 0, 'd': 0, 'L': 2, 'e': 4}
+   Q orders odd [1] even [1, 16]
+   u orders odd [1] even [1, 22]
+   d orders odd [1, 1, 1, 1, 1] even [1, 1, 1, 1, 10, 10, 16]
+   L orders odd [1, 1, 1, 1, 1, 16] even [1, 1, 1, 1, 1, 1, 1, 16]
+   e orders odd [1, 7, 7, 19] even [1, 7, 7, 16, 19]
+   octet orders odd [22, 25] even [19]
+   triplet orders odd [28] even [16, 16]
+the Higgs of the top gets its first mass with [4, 4, 16] values; rough size ['5e+16', '2e+16', '6e+15'] GeV
+== plane late
+   18:U0/2 <- top's plane least orders [4, 4, 4, 4]
+   19:U1/2  least orders [1, 1, 1, 4]
+   20:U2/2  least orders [1, 1, 1, 4]
+   263:t(2,1,0)/2  least orders [1, 1, 4, 4]
+   276:t(0,2,1)/2  least orders [1, 1, 1, 4]
+   277:t(1,0,2)/2  least orders [1, 4, 4, 7]
+   331:w('q',0,1)  least orders [1, 1, 4, 4]
+   410:wt('q',2,1)  least orders [1, 4, 4, 4]
+   464:wtt('q',1,0)  least orders [1, 1, 4, 4]
+   bottom of the top's Q on 21:U0/2 0
+   bottom of the top's Q on 22:U1/2 6
+   bottom of the top's Q on 23:U2/2 3
+   bottom of the top's Q on 266:t(2,1,0)/2 3
+   bottom of the top's Q on 279:t(0,2,1)/2 3
+   bottom of the top's Q on 280:t(1,0,2)/2 3
+   bottom of the top's Q on 332:w('q',0,1) 6
+   bottom of the top's Q on 409:wt('q',2,1) 6
+   bottom of the top's Q on 463:wtt('q',1,0) 3
+== hidden late
+without partner, by the parity (norm of the weight, number) ((0.67, 0),)
+  weights of norm (0.67, 18) orders [1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 10, 13, 13, 16, 16, 19, 19, 19] masses ['8e+17', '7e+17', '6e+17', '6e+17', '6e+17', '5e+17', '3e+17', '3e+17', '2e+17', '2e+17', '9e+16', '2e+16', '2e+16', '2e+16', '1e+16', '1e+15', '4e+14', '7e+13']
+  strong at 2e+12 GeV with 0 light; Lambda^3/M_P^2 = 3e+00 GeV
+== yukawa late
+orders of the up couplings [[33, 21, 24, 12], [18, 9, 0, 18], [27, 18, 15, 24], [9, 18, 15, 9]]
+least order of a down coupling by down Higgs {'21:U0/2': 0, '22:U1/2': 0, '23:U2/2': 0, '266:t(2,1,0)/2': 3, '279:t(0,2,1)/2': 6, '280:t(1,0,2)/2': 0, "332:w('q',0,1)": 6, "409:wt('q',2,1)": 3, "463:wtt('q',1,0)": 9}
+orders of the masses of the doublets (row: down Higgs) {'18:U0/2': [22, 4, 4, 13, 25, 22, 28, 25], '19:U1/2': [25, 25, 25, 10, 25, 19, 1, 1], '20:U2/2': [25, 25, 25, 13, 25, 1, 7, 7], '263:t(2,1,0)/2': [25, 25, 25, 13, 1, 4, 4, 1], '276:t(0,2,1)/2': [13, 16, 16, 1, 31, 25, 31, 31], '277:t(1,0,2)/2': [25, 25, 1, 19, 22, 22, 25, 22], "331:w('q',0,1)": [13, 16, 16, 25, 16, 16, 16, 16], "410:wt('q',2,1)": [19, 1, 4, 13, 22, 19, 25, 22], "464:wtt('q',1,0)": [1, 7, 1, 16, 22, 22, 25, 22]}
+share of the down Higgs of the plane of the top in the light one, ten sets of relative sizes [0.006, 0.007, 0.621, 0.733, 0.905, 0.94, 0.971, 0.978, 0.997, 1.0]
+  up ['1e+00', '9e-02', '8e-04'] top coupling 1.06 | down over top, equal Higgs values ['1e+00', '5e-02', '4e-03'] | mixing top-bottom 1.0 | light down Higgs {'U0/2': 0.99}
+  up ['1e+00', '7e-02', '5e-04'] top coupling 1.08 | down over top, equal Higgs values ['9e-01', '4e-02', '5e-03'] | mixing top-bottom 1.0 | light down Higgs {'U0/2': 0.97}
+  up ['1e+00', '6e-02', '9e-04'] top coupling 1.18 | down over top, equal Higgs values ['6e-01', '4e-02', '2e-03'] | mixing top-bottom 1.0 | light down Higgs {'U0/2': 0.98}
+== forces late
+  superpartners 3e+03: miss 1.15 at largest value 0.3, 1/alpha 19.0, each [-1.1, 1.1, -1.0]
+  superpartners 1e+07: miss 1.2 at largest value 0.3, 1/alpha 21.8, each [-1.1, 1.2, -1.2]
+  superpartners 1e+10: miss 1.31 at largest value 0.3, 1/alpha 24.1, each [-1.0, 1.3, -1.3]
+  2.0 per value: miss 1.39 at largest value 0.52, 1/alpha 22.8, each [-1.4, 1.4, -1.1]
+  5.0 per value: miss 1.17 at largest value 0.22, 1/alpha 21.8, each [-1.2, 1.2, -0.3]
+  masses {'Q odd': ['4e+17'], 'Q even': ['4e+17', '7e+15'], 'u odd': ['7e+17'], 'u even': ['6e+17', '2e+14'], 'd odd': ['8e+17', '8e+17', '5e+17', '2e+17', '1e+17'], 'd even': ['6e+17', '3e+17', '3e+17', '3e+17', '1e+16', '7e+15', '2e+15'], 'L odd': ['7e+17', '6e+17', '5e+17', '4e+17', '2e+17'], 'L even': ['8e+17', '7e+17', '6e+17', '4e+17', '3e+17', '2e+17', '2e+17'], 'e odd': ['6e+17', '2e+17'], 'e even': ['1e+18', '1e+17', '9e+16'], 'octet odd': ['6e+15', '4e+15'], 'octet even': [], 'triplet odd': ['2e+15'], 'triplet even': ['3e+16']} string scale 5.7e+17
+  eight other relative sizes, miss [0.32, 0.37, 0.39, 0.55, 0.74, 0.81, 1.37, 1.41]
+  eight other sets of coefficients, miss [1.03, 1.08, 1.42, 1.47, 1.54, 1.67, 1.89, 2.12]
+  without octets and triplets at the same size [-1.1, 4.0, 3.4]
+  without the light Q at the same size [-1.0, 3.6, 0.4]
+== proton late
+  u d d: combinations 256, tested 256, least orders [] none 256 undecided 0 first -
+  Q Q Q L: combinations 576, tested 576, least orders [(8, 3), (11, 12), (14, 31), (17, 62), (20, 37), (23, 76)] none 0 undecided 0 first ((52, 64, 317, 36), (84, 89, 134, 335, 357, 372, 431, 484))
+  u u d e: combinations 896, tested 700, least orders [(8, 10), (11, 13), (14, 43), (17, 53), (20, 47), (23, 136)] none 0 undecided 0 first ((44, 50, 273, 462), (89, 99, 134, 181, 181, 243, 329, 357))
+  Q Q with an even d pair: combinations 112, tested 112, least orders [(0, 6), (3, 3), (6, 3), (9, 7), (12, 2), (15, 24)] none 0 undecided 0 first ((51, 67, 8), ())
+  Q L with an even d pair: combinations 252, tested 252, least orders [(0, 4), (3, 3), (6, 4), (9, 11), (12, 16), (15, 30)] none 0 undecided 0 first ((51, 38, 31), ())
+== point su4
+fields on 22 D 4e-16 free sizes 6 rank left 7 = ours 4 + hidden 3 ; roots left besides the hidden ones 0 ; smallest over largest 0.28
+F terms with 3 to 7 fields [0, 0, 0, 0, 0] ; top ['52:U2/2', '62:U1/2', '12:U0/2'] values that would eat it and are on []
+eaten pairs {'Q': 0, 'u': 0, 'd': 0, 'L': 2, 'e': 4}
+   Q orders odd [1] even [1, 7]
+   u orders odd [1] even [1, 16]
+   d orders odd [1, 1, 1, 1, 1] even [1, 1, 1, 1, 7, 10, 16]
+   L orders odd [1, 1, 1, 1, 1, 7] even [1, 1, 1, 1, 1, 1, 1, 7]
+   e orders odd [1, 7, 7, 7] even [1, 7, 7, 7, 7]
+   octet orders odd [16, 16] even [25]
+   triplet orders odd [43] even [16, 16]
+the Higgs of the top gets its first mass with [10, 16, 16] values; rough size ['1e+16', '6e+15', '1e+14'] GeV
+== hidden su4
+without partner, by the parity (norm of the weight, number) ((0.75, 2), (1.0, 2))
+  weights of norm (0.75, 12) orders [1, 1, 1, 1, 1, 4, 4, 4, 7, 7] masses ['9e+17', '8e+17', '8e+17', '4e+17', '3e+17', '3e+17', '2e+17', '6e+16', '4e+16', '2e+16', '6e+01', '1e+00']
+  weights of norm (1.0, 6) orders [1, 1, 13, 13] masses ['8e+17', '5e+17', '3e+16', '3e+16', '2e-02', '9e-04']
+  strong at 2e+13 GeV with 4 light; Lambda^3/M_P^2 = 1e+03 GeV
+== yukawa su4
+orders of the up couplings [[27, 21, 15, 24], [12, 15, 0, 9], [24, 9, 30, 21], [9, 30, 15, 24]]
+least order of a down coupling by down Higgs {'21:U0/2': 0, '22:U1/2': 0, '23:U2/2': 0, '266:t(2,1,0)/2': 15, '279:t(0,2,1)/2': 6, '280:t(1,0,2)/2': 0, "332:w('q',0,1)": 6, "409:wt('q',2,1)": 3, "463:wtt('q',1,0)": 9}
+orders of the masses of the doublets (row: down Higgs) {'18:U0/2': [16, 19, 34, 10, 16, 22, 25, 16], '19:U1/2': [25, 37, 34, 22, 19, 16, 1, 1], '20:U2/2': [37, 22, 37, 25, 22, 1, 22, 22], '263:t(2,1,0)/2': [34, 37, 34, 40, 1, 16, 19, 1], '276:t(0,2,1)/2': [4, 7, 22, 1, 25, 22, 43, 25], '277:t(1,0,2)/2': [19, 22, 1, 25, 22, 37, 22, 22], "331:w('q',0,1)": [22, 43, 40, 37, 16, 22, 16, 7], "410:wt('q',2,1)": [16, 1, 16, 4, 37, 16, 37, 37], "464:wtt('q',1,0)": [1, 22, 1, 7, 22, 37, 22, 22]}
+share of the down Higgs of the plane of the top in the light one, ten sets of relative sizes [0.218, 0.831, 0.937, 0.941, 0.946, 0.983, 0.989, 0.999, 0.999, 1.0]
+  up ['1e+00', '1e-01', '6e-05'] top coupling 1.07 | down over top, equal Higgs values ['1e+00', '5e-02', '5e-04'] | mixing top-bottom 1.0 | light down Higgs {'U0/2': 1.0}
+  up ['1e+00', '7e-02', '3e-04'] top coupling 1.09 | down over top, equal Higgs values ['9e-01', '3e-02', '6e-03'] | mixing top-bottom 0.98 | light down Higgs {'U0/2': 0.95, "w('q',0,1)": 0.31}
+  up ['1e+00', '7e-02', '1e-04'] top coupling 1.17 | down over top, equal Higgs values ['6e-01', '4e-02', '2e-03'] | mixing top-bottom 0.99 | light down Higgs {'U0/2': 1.0}
+== forces su4
+  superpartners 3e+03: miss 0.35 at largest value 0.32, 1/alpha 18.7, each [-0.4, 0.4, -0.3]
+  superpartners 1e+07: miss 0.47 at largest value 0.32, 1/alpha 21.4, each [-0.3, 0.5, -0.5]
+  superpartners 1e+10: miss 0.58 at largest value 0.32, 1/alpha 23.7, each [-0.2, 0.6, -0.6]
+  2.0 per value: miss 0.64 at largest value 0.54, 1/alpha 22.0, each [-0.5, 0.6, -0.6]
+  5.0 per value: miss 0.52 at largest value 0.22, 1/alpha 19.8, each [0.4, 0.5, -0.5]
+  masses {'Q odd': ['3e+17'], 'Q even': ['3e+17', '2e+16'], 'u odd': ['5e+17'], 'u even': ['5e+17', '1e+15'], 'd odd': ['8e+17', '6e+17', '5e+17', '1e+17', '8e+16'], 'd even': ['4e+17', '3e+17', '2e+17', '2e+17', '2e+16', '2e+15', '6e+14'], 'L odd': ['8e+17', '7e+17', '5e+17', '4e+17', '3e+17'], 'L even': ['9e+17', '8e+17', '8e+17', '5e+17', '3e+17', '3e+17', '1e+17'], 'e odd': ['6e+17', '2e+17'], 'e even': ['1e+18', '3e+17', '8e+16'], 'octet odd': ['9e+15', '6e+15'], 'octet even': [], 'triplet odd': ['8e+12'], 'triplet even': ['1e+17']} string scale 5.7e+17
+  eight other relative sizes, miss [0.31, 0.35, 0.47, 0.54, 1.0, 1.07, 1.29, 1.54]
+  eight other sets of coefficients, miss [0.4, 0.42, 0.6, 0.64, 0.69, 0.7, 0.74, 0.77]
+  without octets and triplets at the same size [-0.3, 4.5, 3.7]
+  without the light Q at the same size [-0.1, 2.8, 1.1]
+== parity 
+hidden SU(4) whole: symmetries 65536, three odd of each 1792, with D = 0 1152; joins {3: 576, 2: 576} ; hidden multiplets left without partner (norm of weight, number) {((0.75, 2), (1.0, 2)): 768, ((0.75, 4), (1.0, 0)): 384}
+hidden SU(3) whole: symmetries 65536, three odd of each 1792, with D = 0 1344; joins {3: 672, 2: 672} ; hidden multiplets left without partner (norm of weight, number) {((0.67, 4),): 768, ((0.67, 0),): 576}
+== down 3 
+SU(3) joins 3 top on U-type Higgs, hidden without partner ((0.67, 0),): first-order masses of the down Higgs of the same plane 0; cases 144, one: parity 795266 U0/2
+SU(3) joins 3 top on U-type Higgs, hidden without partner ((0.67, 4),): first-order masses of the down Higgs of the same plane 0; cases 192, one: parity 795138 U0/2
+SU(3) joins 3 top on t-type Higgs, hidden without partner ((0.67, 0),): first-order masses of the down Higgs of the same plane 0; cases 144, one: parity 114754 t(1,0,2)/2
+SU(3) joins 3 top on t-type Higgs, hidden without partner ((0.67, 4),): first-order masses of the down Higgs of the same plane 0; cases 192, one: parity 114882 t(1,0,2)/2
+== top 
+SU(4) parity 795138 joins ('wc', 'wttw', 'wtw') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(4) parity 795138 joins ('wc', 'wttw', 'wtw') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(4) parity 795138 joins ('wc', 'wttw', 'wtw') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(4) parity 795150 joins ('wc', 'ww') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(4) parity 795150 joins ('wc', 'ww') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(4) parity 795150 joins ('wc', 'ww') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(4) parity 795202 joins ('wc', 'wttw', 'wtw') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(4) parity 795202 joins ('wc', 'wttw', 'wtw') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(4) parity 795202 joins ('wc', 'wttw', 'wtw') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(4) parity 795214 joins ('wc', 'ww') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(4) parity 795214 joins ('wc', 'ww') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(4) parity 795214 joins ('wc', 'ww') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(4) parity 1212482 joins ('wc', 'wttw', 'ww') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(4) parity 1212482 joins ('wc', 'wttw', 'ww') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(4) parity 1212482 joins ('wc', 'wttw', 'ww') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(4) parity 1212494 joins ('wc', 'wtw') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(4) parity 1212494 joins ('wc', 'wtw') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(4) parity 1212494 joins ('wc', 'wtw') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(4) parity 1212610 joins ('wc', 'wttw', 'ww') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(4) parity 1212610 joins ('wc', 'wttw', 'ww') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(4) parity 1212610 joins ('wc', 'wttw', 'ww') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(4) parity 1212622 joins ('wc', 'wtw') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(4) parity 1212622 joins ('wc', 'wtw') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(4) parity 1212622 joins ('wc', 'wtw') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(3) parity 795138 joins ('wc', 'wttw', 'wtw') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(3) parity 795138 joins ('wc', 'wttw', 'wtw') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(3) parity 795138 joins ('wc', 'wttw', 'wtw') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(3) parity 795150 joins ('wc', 'ww') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(3) parity 795150 joins ('wc', 'ww') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(3) parity 795150 joins ('wc', 'ww') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(3) parity 795266 joins ('wc', 'wttw', 'wtw') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(3) parity 795266 joins ('wc', 'wttw', 'wtw') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(3) parity 795266 joins ('wc', 'wttw', 'wtw') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(3) parity 795278 joins ('wc', 'ww') top ['51:U1/2', '61:U0/2', '14:U2/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(3) parity 795278 joins ('wc', 'ww') top ['52:U2/2', '62:U1/2', '12:U0/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(3) parity 795278 joins ('wc', 'ww') top ['53:U0/2', '60:U2/2', '13:U1/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(3) parity 1212482 joins ('wc', 'wttw', 'ww') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(3) parity 1212482 joins ('wc', 'wttw', 'ww') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(3) parity 1212482 joins ('wc', 'wttw', 'ww') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(3) parity 1212494 joins ('wc', 'wtw') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(3) parity 1212494 joins ('wc', 'wtw') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(3) parity 1212494 joins ('wc', 'wtw') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+SU(3) parity 1212610 joins ('wc', 'wttw', 'ww') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 2] D = 0 with only ours and the hidden force: True
+SU(3) parity 1212610 joins ('wc', 'wttw', 'ww') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 3] LOST, a join gives the mass
+SU(3) parity 1212610 joins ('wc', 'wttw', 'ww') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 3] D = 0 with only ours and the hidden force: False
+SU(3) parity 1212622 joins ('wc', 'wtw') top ['294:t(1,0,2)/2', '304:t(0,2,1)/2', '176:t(2,1,0)/2'] off for Q, u, Higgs [0, 0, 3] LOST, a join gives the mass
+SU(3) parity 1212622 joins ('wc', 'wtw') top ['295:t(2,1,0)/2', '305:t(1,0,2)/2', '174:t(0,2,1)/2'] off for Q, u, Higgs [1, 0, 2] LOST, a join gives the mass
+SU(3) parity 1212622 joins ('wc', 'wtw') top ['296:t(0,2,1)/2', '303:t(2,1,0)/2', '175:t(1,0,2)/2'] off for Q, u, Higgs [0, 1, 2] D = 0 with only ours and the hidden force: False
+== two hidden forces whole at once (scratch check, function loose of the program with both root sets)
+15 both SU(3) whole: least index of each ([9.0, 9.0], [(0, 0, 0, 0)])
+16 both SU(3) whole: least index of each ([9.0, 9.0], [(0, 0, 0, 0)])
+23 SU(3)xSU(3) in SU(6) 6 6 ([18.0, 18.0], [(0, 0, 0, 0)])
+23 SU(4)xSU(2) in SU(6) 12 2 ([12.0, 12.0], [(0, 0, 0, 0)])
+ceiling 18.0 1e+15 3e+08
+ceiling 20.7 4e+14 1e+07
+ceiling 21.8 3e+14 4e+06
+ceiling 24.0 1e+14 3e+05
+== down 4 
+SU(4) joins 3 top on U-type Higgs, hidden without partner ((0.75, 2), (1.0, 2)): first-order masses of the down Higgs of the same plane 0; cases 192, one: parity 795138 U0/2
+SU(4) joins 3 top on U-type Higgs, hidden without partner ((0.75, 4), (1.0, 0)): first-order masses of the down Higgs of the same plane 0; cases 96, one: parity 795202 U0/2
+SU(4) joins 3 top on t-type Higgs, hidden without partner ((0.75, 2), (1.0, 2)): first-order masses of the down Higgs of the same plane 0; cases 192, one: parity 114754 t(1,0,2)/2
+SU(4) joins 3 top on t-type Higgs, hidden without partner ((0.75, 4), (1.0, 0)): first-order masses of the down Higgs of the same plane 0; cases 96, one: parity 114882 t(1,0,2)/2

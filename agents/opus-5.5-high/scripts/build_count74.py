@@ -24,7 +24,7 @@ import numpy as np
 sys.path[:0] = [os.environ.get("C74", "."), str(pathlib.Path(__file__).resolve().parent), os.environ.get("PURE", ".")]
 import build_turn123 as TT
 
-TT.patch(); os.environ.update(THIRD="D4A2", MOTHER=",".join(map(str, TT.index(9, 5, 0, 3))))
+TT.patch(); os.environ.update(THIRD="D4A2", MOTHER=",".join(map(str, TT.index(*map(int, os.environ.get("MADRE", "9,5,0,3").split(","))))))
 import build_line3 as L
 from build_onesize import INV, kinds, slope
 from scipy.optimize import linear_sum_assignment

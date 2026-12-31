@@ -1,6 +1,93 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima quinta entrada): una fuerza que solo sienten los leptones, dos signos que cierran una puerta y un Higgs que parecía bueno
+## Lo último (31 de diciembre, vigésima sexta entrada): el mismo mando para lo pesado y lo ligero, medias cargas que no pueden salir solas y cargas que llegan de tres en tres
+
+**En una frase.** Muchas de nuestras cuerdas caen por la misma razón, y al entenderla han aparecido dos maneras de construir que la evitan. *Ningún número medido sale todavía.*
+
+### 1. Un solo mando
+
+En una cuerda, una masa se fabrica multiplicando campos encendidos. Si cada campo vale x, y x es menor que 1:
+
+> 1 campo → x
+> 2 campos → x × x
+> 3 campos → x × x × x
+
+Con x = 0,1 salen 0,1, luego 0,01 y luego 0,001. *Cada campo de más quita un cero.*
+
+Ahora hay dos peticiones.
+
+**La primera.** Casi todas nuestras cuerdas traen partículas *sueltas*: tienen un trozo de carga eléctrica, como 1/2 o 1/3, y no sienten el color. Nadie las ha visto. Además estropean las cuentas de abajo. Tienen que pesar mucho, y para eso **x tiene que ser grande**.
+
+**La segunda.** El color, la fuerza débil y la hipercarga tienen hoy intensidades distintas. Cambian con la energía, y queremos que arriba del todo sean iguales. Que lo consigan depende de qué partículas ligeras haya por el camino. Algunas tienen que ser ligeras, y para eso **x tiene que ser pequeño**.
+
+Es el mismo mando. *No se puede girar a los dos lados.*
+
+Así ha caído la cuerda de ayer, la que trae una fuerza de leptones. Sus fuerzas parecían encontrarse con un error de 0,01, pero habíamos dejado elegir cada masa por separado. Con un solo mando el error es de 9 o 10, y admitimos 0,5. Queda **aparcada**. Su fuerza de leptones la guardamos para otra.
+
+### 2. Primera salida: que no puedan estar solas
+
+Un quark tiene carga 2/3 o −1/3, y tampoco se ha visto nunca un quark suelto. La fuerza de color los encierra: solo salen en grupos con carga entera, como el protón:
+
+> 2/3 + 2/3 − 1/3 = 1
+
+*¿Y si a las medias cargas les pasa lo mismo, con otra fuerza?*
+
+**Paso 1.** Para separar el color de la fuerza débil usamos una operación de orden dos, media vuelta. Con ella aparecen las medias cargas.
+
+**Paso 2.** En 94 cuerdas con tres familias, esa media vuelta corta también una fuerza *oculta*, que nuestras partículas no sienten. La deja en una que se llama SU(8). El color tiene tres colores; esta tiene ocho.
+
+**Paso 3.** Como el corte es el mismo, las dos cosas quedan atadas. Una partícula con un número *impar* de ochos lleva media carga. Con un número *par*, carga entera:
+
+> 1 ocho → 1/2
+> 2 ochos → 1/2 + 1/2 = 1
+> 3 ochos → 1 + 1/2
+
+Si la fuerza oculta encierra los ochos como el color encierra los quarks, solo salen juntos en número par. **Entonces nunca se verá una media carga libre**, ni en un acelerador ni en los rayos cósmicos. Es una predicción que se puede tumbar con una sola partícula. *Que la fuerza encierre es lo que se espera, no está demostrado.*
+
+Esta fuerza hace además otro trabajo. La intensidad de todas las fuerzas depende de un campo, el **dilatón**, y algo tiene que sujetarlo. Una parte de la fuerza oculta lo hace.
+
+**¿Cuánto falta?** La fuerza de una interacción se da con un número, 1/α: cuanto mayor, más débil. En la mejor de estas cuerdas, y a la misma energía:
+
+| Fuerza | 1/α |
+|---|---:|
+| débil | 26,4 |
+| la oculta | 26,5 |
+| hipercarga | 26,8 |
+| color | **30,4** |
+
+Tres casi juntas y el color lejos. Tendrían que caber en un margen de 1 entre la mayor y la menor, y hay 4. *Abierta.*
+
+### 3. El tres hace dos trabajos
+
+En otro grupo de cuerdas se parte de **9** familias. Una operación de orden tres separa las fuerzas y, de paso, deja pasar una de cada tres:
+
+> 9 ÷ 3 = **3**
+
+Eso ya lo teníamos, pero salían dos quarks top iguales, y en la naturaleza hay uno. La causa: dos de los tres planos ocultos giraban igual, y el choque que hace pesado al top aparecía dos veces.
+
+Ahora los tres giran distinto: 1/6, 2/6 y 3/6 de vuelta. La suma, 1 + 2 + 3 = 6, da una vuelta entera. Y sale **un solo top**.
+
+*Lo que falla:* estas cuerdas traen decenas de partículas sueltas con tercios de carga, y se estropea el encuentro de las fuerzas. En algunas, los tercios están atados a una fuerza oculta, como las medias cargas de antes, pero es una fuerza débil. Se aparta la cuerda; el dibujo sigue.
+
+### 4. Segunda salida: que lleguen de tres en tres
+
+Si una partícula empuja solo a una de las tres fuerzas, las descuadra. Si llegan tres y cada una empuja lo suyo, el empujón total puede ser igual:
+
+> color +1, débil +1, hipercarga +1
+
+*Es como subir los tres platos de una balanza la misma altura.* En 324 de 504 lugares de una cuerda, todas las cargas sueltas que pueden pesar llegan así, en 14 o 17 juegos completos. Ya no importa si pesan poco o mucho.
+
+Con esa idea, las tres fuerzas de arriba son tres copias de la misma, cada una con tres colores. Se encuentran cerca de 7 × 10¹³ GeV con un error de 0,42.
+
+*Lo que falla:* para eso hemos elegido que haya seis dobletes de Higgs ligeros. Y pide supercompañeras muy pesadas, cerca de 7 × 10¹³ GeV, cuando la fuerza oculta de estas cuerdas da como mucho 70 000. Hace falta una fuerza oculta mucho mayor, o una familia más con su contraria. **En reserva.**
+
+### 5. Qué nos llevamos
+
+Ayer la pregunta era *¿caben lo pesado y lo ligero en un solo tamaño?* Hoy hay dos respuestas nuevas: que las cargas raras no puedan salir solas, o que empujen a las tres fuerzas por igual. *Ninguna cuerda lo cumple todo.* Lo siguiente es ver qué puede acercar el color a las otras.
+
+Todo es de un solo autor, sin que nadie más lo haya revisado.
+
+## 31 de diciembre (vigésima quinta entrada): una fuerza que solo sienten los leptones, dos signos que cierran una puerta y un Higgs que parecía bueno
 
 **En una frase.** Un mundo nuestro trae de serie una fuerza que cuenta leptones; otro se guarda en el cajón por dos signos; y un tercero acertaba casi la masa del Higgs, hasta que miramos lo demás. *Ningún número medido sale todavía.*
 

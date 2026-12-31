@@ -5,7 +5,8 @@ control    four fields: Tree with the signs of core_charm56.Exact, against its c
 six SAMPLES ORDERS : coefficient of Q(220, 221) u(140, 141) 100 (164, 165) (267, 268) 297 for the 16 choices of copies, each with ORDERS orders of the fields; kept in ../data/core_top56.json
 top        the block (220, 221) x (140, 141) at the stored values and phases, coupling in units of g, errors; spreads one at a time
 fine WHICH SAMPLES ORDERS : those that are not zero again, other seeds and orders
-invariance the five numbers against the 24 turns of core_check70.py, an independent rule
+invariance the five numbers and their signs against the 24 turns of core_check70.py, with the phases tied by exact shorter couplings
+frames     the same numbers in other frames of the copies (does not test the signs)
 rest       with the other products (size one, drawn phases) and the mixed light Higgs of core_check70.py
 mass       top mass with the running of core_topmass.py and the stored pairs of this point
 Coefficients mu: W = g (g / 2 pi)^k mu x fields, k values.
@@ -16,6 +17,7 @@ import json
 import os
 import sys
 import warnings
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -151,42 +153,87 @@ def setup():
 
 
 def invariance():
-    """are the five numbers one invariant of the 24 turns?  The turns are written in a basis that differs from ours by one phase per field: four phases against five complex numbers and the four-field products"""
+    """are the five numbers one invariant of the 24 turns of core_check70.py, with the SAME phases of the copies as the exact shorter couplings of those fields (one of them is the F equation of 186 that the stored values solve)?
+    The turns are written in a basis that differs from ours by one phase per doublet: four phases.  All 32 choices of signs are tried"""
     import core_check70 as K
+    from core_charm56 import Exact
+    from core_ratio56 import setup as base
     from scipy.optimize import least_squares
-    four, six_, *_ = setup()
-    T = np.zeros((2,) * 4, complex)
-    for (q, u, a, b), m in six_.items():
-        T[QS.index(q), US.index(u), a - 164, b - 267] = m
-    A = np.array([[four[q, u] for u in US] for q in QS])
-    f = [220, 140, 164, 267]
-    for t, l in ((T, f), (A, f[:2])):                                       # first component first in the basis of the turns
-        for k, i in enumerate(l):
-            if K.UP[i]:
-                t[...] = np.flip(t, k)
-    s6, s4 = (int(K.S3[[*x, H, y]].sum()) for x, y in ((f, ONE), (f[:2], 110)))
+    C = base()[0]
+    W, F, D = Exact(C.M), (QS, US, *PAIRS), []
+    L = C.terms(np.zeros(len(C.M.P), bool), [i for f in F for i in f], 2)
+    six_, v, g = setup()[1], values(), (4 * np.pi / 19.5)**.5
+    four = {(q, u): W(q, u, H, 110) for q in QS for u in US}
+
+    def add(m, f, rest):
+        """the 2 x 2 table of the coupling of the doublets f[0], f[1] with the single fields REST, first component of the turns first"""
+        A = np.array([[W(x, y, *rest) if K.why((x, y, *rest)) is None else 0 for y in F[f[1]]] for x in F[f[0]]])
+        for k in (0, 1):
+            if K.UP[F[f[k]][0]]:
+                A = np.flip(A, k)
+        D.append((A, f, int(K.S3[[F[f[0]][0], F[f[1]][0], *rest]].sum())))
+        print("   used", m, [F[k] for k in f], rest, "| moduli", np.round(abs(A), 3).tolist(), flush=True)
+    add("four fields", (0, 1), (H, 110))
+    add("four fields", (0, 3), (132, 60))
+    assert L.coupled((186,), top=2) == {2: [(164, 268), (165, 267)]}
+    add("F of 186", (2, 3), (186,))
+
+    @lru_cache(None)
+    def out(n, s):
+        """projector on what the turns do not leave invariant, on tensors with n doublets"""
+        P = 0
+        for h, z in zip(K.G4, K.DET, strict=True):
+            M = np.eye(1)
+            for _ in range(n):
+                M = np.kron(M, h.T)
+            P = P + z**(s - 1) * M / 24
+        return P - np.eye(2**n)
 
     def off(t, s):
-        x = 0
-        for g, z in zip(K.G4, K.DET, strict=True):
-            y = t
-            for k in range(t.ndim):
-                y = np.moveaxis(np.tensordot(g, y, (0, k)), 0, k)
-            x = x + z**(s - 1) * y / 24
-        return (x - t).ravel() / np.linalg.norm(t)
+        return out(t.ndim, s) @ t.ravel() / np.linalg.norm(t)
 
-    def res(p, T=T):
+    def tensor(e):
+        T = np.zeros((2,) * 4, complex)
+        for t, ((q, u, a, b), m) in zip(e, six_.items(), strict=True):
+            T[q - 220, u - 140, a - 164, b - 267] = t * m
+        for k in range(4):
+            if K.UP[F[k][0]]:
+                T = np.flip(T, k)
+        return T
+    s6 = int(K.S3[[220, 140, H, 164, 267, ONE]].sum())
+
+    def res(p, T, short=True):
         ph = [np.array([1, np.exp(1j * x)]) for x in p]
-        r = np.r_[off(np.einsum("abcd,a,b,c,d->abcd", T, *ph), s6), off(np.einsum("ab,a,b->ab", A, *ph[:2]), s4)]
+        r = [off(np.einsum("abcd,a,b,c,d->abcd", T, *ph), s6)] if T is not None else []
+        r += [off(A * np.outer(ph[f[0]], ph[f[1]]), s) for A, f, s in D]
+        r = np.concatenate(r)
         return np.r_[r.real, r.imag]
-    best = lambda T: min((least_squares(res, x, args=(T,)) for x in np.random.default_rng(0).uniform(0, 6.3, (30, 4))), key=lambda z: z.cost)   # noqa: E731
-    z = best(T)
-    print("part of the numbers that is not invariant:", round((2 * z.cost)**.5, 4), "phases", np.round(z.x % (2 * np.pi), 3))
-    for k in range(4):
-        B = T.copy()
-        i = np.argwhere(abs(T) > 1)[k]
-        B[tuple(i)] *= -1
-        print("   with the sign of one of them changed", i, round((2 * best(B).cost)**.5, 3))
+    x0 = np.random.default_rng(0).uniform(0, 6.3, (12, 4))
+    best = lambda T: min((least_squares(res, x, args=(T,)) for x in x0), key=lambda z: z.cost)   # noqa: E731
+    print("shorter couplings alone: not invariant", round((2 * best(None).cost)**.5, 6))
+    keep = {}
+    for e in itertools.product((1, -1), repeat=5):
+        z = best(tensor(e))
+        c = np.linalg.svd(block(four, {k: t * m for t, (k, m) in zip(e, six_.items(), strict=True)}, v, g))[1][0]
+        keep[str(e)] = [float((2 * z.cost)**.5), float(c)]
+        if sum(e) == 5 or keep[str(e)][0] < .1:
+            print("signs", e, "not invariant", round(keep[str(e)][0], 4), "| coupling", round(float(c), 4), flush=True)
+    print("least among the rest", round(min(r for r, _ in keep.values() if r > .1), 3), "| choices left", sum(r < .1 for r, _ in keep.values()), "of 32")
+    store("signs", keep)
+
+
+def frames(seeds="0 3"):
+    """the 16 numbers in other frames of the copies (Quartic with SEED instead of the frame of Exact): each number changes, the singular values of the tensor, signs included, must not"""
+    from m30_quartic import Quartic
+    S = Signed()
+    for seed in (None, *map(int, seeds.split())):
+        if seed is not None:
+            S.T.q, S.T.opt, S.T.n = Quartic(S.T.q.s, seed), {}, S.T.q.np
+        T = np.zeros((2,) * 4, complex)
+        for i, (q, u, a, b) in enumerate(itertools.product(QS, US, *PAIRS)):
+            w = [ONE, b, H, u, a, q]
+            T[np.unravel_index(i, T.shape)] = S(w, 300000)[0]
+        print("frame", seed, "nonzero", int((abs(T) > 1e-6).sum()), "| norm", round(float(np.linalg.norm(T)), 3), "| unfoldings", [np.round(np.linalg.svd(np.moveaxis(T, k, 0).reshape(2, -1))[1], 3).tolist() for k in range(4)], "| pairs", [np.round(np.linalg.svd(np.moveaxis(T, (0, k), (0, 1)).reshape(4, 4))[1], 3).tolist() for k in (1, 2, 3)], flush=True)
 
 
 def top(x="19.5"):

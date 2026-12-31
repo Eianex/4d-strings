@@ -4,6 +4,8 @@
 
 # build-anombrake: la carga de la anomalía fija el freno
 
+> **Corrección ([build-m1su3](build-m1su3.md), 31 de diciembre de 2026).** El octeto de M1 a 2 × 10¹⁰ GeV estaba mal como exigencia: suponía la pareja Q en la escala de la cuerda. Lo que piden las fuerzas es la media geométrica de la pareja Q y el octeto, cerca de 5 × 10¹³ GeV (R17869). Y con la paridad del protón la materia oculta cuesta 14 o 15 valores en los puntos resueltos, no 7.
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17777 a R17779 y R17860 a R17866, solo propuestas. Un autor, sin lector, nivel árbol. Programa: [build_anombrake.py](../scripts/build_anombrake.py). Salida: [build_anombrake.txt](../data/build_anombrake.txt). Viene de [build-m56brake](build-m56brake.md).
 
 ## En una página

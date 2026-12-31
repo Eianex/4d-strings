@@ -1,5 +1,7 @@
 # build-nextmother: ¿caben juntas las reglas de hoy, y qué cuerda piden?
 
+> **Correcciones ([build-line3](build-line3.md) y [build-anombrake](build-anombrake.md), 31 de diciembre de 2026).** (1) Aquí solo se buscó la fuerza oculta en el segundo E₈: el tercer bloque también tiene SO(8) y SU(6) (R17899). (2) En las doce cuerdas la SU(6) conserva materia *sin pareja*, y no basta con bajar su índice de 18 (R17862). (3) La línea de orden tres propuesta para (6,14,119) queda cerrada: no deja tres familias con las fuerzas separadas (R17897). (4) k × C ≈ 6 se mantiene, como estimación, con el factor corregido del freno (R17861).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17836 a R17839 y R17890 a R17899, solo propuestas.
 
 **Qué se ha construido:** la cuenta que une las reglas de hoy, y tres listas completas de cuerdas hechas para cumplirla: tres copias, dos copias dentro de un solo E8, y una copia con una SU(6) oculta.

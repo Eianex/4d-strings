@@ -145,7 +145,7 @@ Tomo los 780 casos de tres familias con SU(3)³ en el primer E8, salvo un cambio
 **Con la hipercarga de costumbre, k_Y = 5/3.** *Numerical, los 42.*
 - Tres familias netas. En 30 hay además campos con mano y carga suelta en tercios.
 - D = 0 deja SU(3)³ entera. *Razón:* todo campo neutro sin girar empuja en el mismo sentido en una carga de SU(3) izquierda, y ningún otro neutro lo compensa.
-- Con SU(6) en el primer E8 pasa lo mismo: 48 contenidos mirados con la lista antigua. Al añadir un trozo oculto, toda lectura con tres familias limpias deja un SU(5). *Color y débil no se separan.*
+- Con SU(6) en el primer E8 tampoco se llega. De 48 contenidos mirados con la lista antigua, 40 se quedan en la fuerza grande y 8 no tienen D = 0. Al añadir un trozo oculto, toda lectura con tres familias limpias deja un SU(5). *Color y débil no se separan.*
 
 **Con un trozo oculto en la hipercarga.** Sumo a Y una raíz h de otro bloque, elegida para que toda carga sea entera. Lista completa de raíces:
 - En **16 de los 42** contenidos hay una h que da **tres familias limpias**: cargas enteras y nada más neto. Son 27 espectros distintos. En los otros 26 no la hay.

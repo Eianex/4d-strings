@@ -11554,9 +11554,45 @@ Informes `build-anombrake`, `build-m1su3`, `build-pure`, `build-pure8`, `build-l
 
 **6. Tres-branas, apartadas.** C³/Z₃: 1/α_Y − 3/α₂ − (2/3)/α₃ = 0 en la cuerda y sin correr (R17910) ⇒ 297 GeV (R17911), excluido; dos quarks pesados iguales salvo en doce valores (R17915). C³/Δ(27): encuentro con 2,5 · 10⁶ y 9 · 10¹² GeV, tres números por tres (R17922); top de 207 a 261 GeV (R17906); V_cb ≈ 1,5 · 10⁻⁴ (R17925); kaones contra Higgs (R17950, R17954); sin masa de Higgsino a ningún orden (R17907). Conclusión, R17955, *heuristic*.
 
+## 677. M1 con su freno, a la reserva; copias 2 · 2 · 1; M72 y sus dos tamaños; una fuerza de leptones sin anomalía (R17946 a R18055)
+
+Informes `build-m1world`, `build-m1p76`, `build-m73`, `build-pure53`, `build-m74`, `build-pureworld` y `build-m72`. *Un autor por resultado, sin lector. Ningún número medido queda reproducido. F = 0 sin resolver en M71, M72 y (29, 90, 254, 0, 445). La ley sigue congelada.*
+
+**1. M1, SU(3) oculta entera.** Sin contar campos apagados, los dos mejores puntos piden 17,8, 19,3, 16,8 y 16,5, y 18,0, 19,8, 16,2 y 16,9 (Y, SU(2), SU(3), freno): separación 2,8 y 3,5 (R17946, sustituye a R17942). Cuatro coeficientes con un factor 3 no bajan de 1 (R17947, *heuristic*).
+
+- Top directo Q34 u98 H51; el 128 acompaña al 51 y da Q41 d22 directo: V_tb ≤ 10⁻⁴ (R17948). *Los doce puntos, apartados.*
+- La pareja Q (49–126) y 51–128 tienen los mismos productos hasta seis valores (R17971). Por eso la condición de R17949 era demasiado fuerte: pasa a R17977.
+- Paridad 72, imposible por cargas (R17973). Paridad 76 con el Higgs 82: posible por cargas con 21 a 24 campos (R17972), 0 de 400 partidas (R17974).
+- W ⊃ 60·93 (−a + b + c) + 63·90 (−a − b + c), con b = 79·86: F₆₀ y F₆₃ dan b = 0 (R17975, *symbolic*). Con los signos en el programa no queda ningún conjunto (R17976). *Límites:* masas a seis valores, F a cuatro campos; sin mirar la 2 y su reflejo 77, y la condición suave en 3, 12 y 79.
+
+**2. Copias.** Con (1, 1, 2)/6 en el punto E₆, un campo de tercio tiene dos copias si 6 p·V es impar y una si es par (R18023). Las uniones de tres campos de tercio, o de tres sin girar, son 2 · 2 · 1 (R17997) con coeficiente g ε (R17998).
+
+- M73: W = g H (Q_A u_B − Q_B u_A), valores 1, 1, 0 (R17999). Para un cociente r hace falta ‖E‖ ≥ (1 − r) ÷ (1 + r) (R18020, *symbolic*). *Apartada.*
+- 30 lecturas de SO(8) pura con top: la copia sola es H en 24 y u en 6, desde k_Y = 19/9 (R18021).
+- Si k_Y = 5/3 viene de una SU(5) de la red, la rompe la media vuelta y las familias son (2Q, u, e) + (Q, 2u, 2e): dos tops iguales o ninguno sin pares de más (R18024, R18025, *symbolic*).
+- N(A5⁴D4) sin un A2 de un A5: 336 896 desplazamientos, 2872 puros; con k_Y = 5/3, 58 lecturas con dos tops, 33 sin top, 0 con uno (R18027, R18028). Todo top único a 5/3 está en una cuerda con anomalía: pauta sin razón (R18029).
+- M71: un top, la copia sola es Q (R18026). *Aviso:* el choque directo de abajo está en los dobletes sin top (R17979).
+
+**3. M72.** Con la escala de freno y fuerzas, 1,6 · 10¹⁰ GeV, valores iguales dan 124,2 GeV (R18003, *heuristic*) y un top de 183 como máximo (R18004). *Condicionado a siete pares de tripletes ligeros, y no cuenta como acierto.*
+
+- Punto de 54 campos, D = 0, solo B − L: tripletes con cuatro campos, x ≈ 0,013 (R18033). 43 pares de carga 1/2 quedan ligeros y las fuerzas fallan por 10 (R18034).
+- Con un solo tamaño x: fallo de 7,2 a x = 0,01 y 1,6 a x = 0,5 (R18035).
+- Sin regla R diagonal (R18031, *symbolic*). Reglas de carga: 4 de orden 2 y 252 de orden 3 guardan los siete; ninguna deja a la vez pesar los 43 y como mucho una U(1) de más (R18036). *Sin hacer:* orden 4; orden 5, incompleto.
+- Con H_d 76, 28 o 29, Q_top d H_d pide dos valores y el tercer doblete tres (R17978, por cargas).
+- H_u y H_d opuestos en un plano piden f = −f: imposible con (1, 1, 2)/6 (R18005, *symbolic*).
+- Las 27 con SO(10): 10 de 77 lecturas juntan las fuerzas, 17 tienen top, ninguna las dos (R18008).
+
+**4. (29, 90, 254, 0, 445), k_Y = 13/6.** Un top, dos pares d de más, sin u d d, Q L d ni L L e a primer orden, encuentro a 0,01 en 4 · 10¹⁰ GeV, sin paridad de orden dos (R18050).
+
+- Orden de una regla ciega a la familia y sin anomalía: divide a n (R18051, *symbolic*). Lista completa, 3¹⁵: seis reglas; ninguna prohíbe u d d, cuatro guardan leptones (R18052); todas dejan una U(1) (R18053).
+- Esa U(1) es L: L 1, e −1, Q, u, d, H 0, tres N netos, sin anomalía; dos dobletes de carga 1/2 con −3/2 quedan sin pareja (R18054).
+- Una regla de orden tres pide un neutro de carga 3, con dirección de longitud 9/2; aquí hay 3,52 (R18055, *symbolic*). *Una fuerza de más no es un defecto: falta ver si se rompe abajo.*
+
 ## Siguiente paso
 
-**Lo primero.** M1 en otra paridad (sección 676, punto 2). *Pregunta exacta:* en las paridades 2, 72, 76 y 77, ¿hay un punto con D = F = 0, la SU(3) oculta entera y el quark d pesado en el mismo doblete que el top? Se mira antes con cargas: qué Higgs de tipo d acompaña al del top, y si se une a su doblete. Por integrar: `build-m1world` y `build-m73`, y `build-pureworld` (una fuerza oculta sin materia). *Por comprobar:* `build-m73` habla de dos tops en M71 y `build-nine31` da uno (R17935). *Idea sin calcular:* el giro (1, 2, 3)/6, con tres planos distintos. *Cerrado o apartado:* la cuerda (6, 14, 119) con una línea de orden tres, M73, los doce puntos de M1, las tres-branas en Z₃ y Δ(27), y el área libre como origen de la constante. La ley no se toca salvo que un error cambie algo que usamos.
+**Lo primero.** La fuerza de leptones de (29, 90, 254, 0, 445) (sección 677, punto 4). *Pregunta exacta:* si la rompe un neutrino derecho a una escala v baja, ¿pueden pesar más de 1000 GeV los dos dobletes de carga eléctrica 1/2 con carga −3/2, sin que Q L d pase del límite del protón? Es lo que mira `build-lepton`. En marcha también `build-m72vac` (un punto de M72 con H_d 76 y los signos de F = 0 en el programa) y `build-turn123` (el giro (1, 2, 3)/6). *Antes de cualquier cuerda:* quién es la copia sola, qué H_d acompaña al del top, y si las parejas de carga 1/2 y las que deben quedar ligeras aceptan un mismo x. *En reserva o apartado:* M1 con este freno, M72 hasta tener una regla de orden cuatro o mayor o un punto, M73. La ley no se toca salvo que un error cambie algo que usamos.
+
+Anteriores (31 de diciembre, vigésima cuarta entrada): **Lo primero.** M1 en otra paridad (sección 676, punto 2). *Pregunta exacta:* en las paridades 2, 72, 76 y 77, ¿hay un punto con D = F = 0, la SU(3) oculta entera y el quark d pesado en el mismo doblete que el top? Se mira antes con cargas: qué Higgs de tipo d acompaña al del top, y si se une a su doblete. Por integrar: `build-m1world` y `build-m73`, y `build-pureworld` (una fuerza oculta sin materia). *Por comprobar:* `build-m73` habla de dos tops en M71 y `build-nine31` da uno (R17935). *Idea sin calcular:* el giro (1, 2, 3)/6, con tres planos distintos. *Cerrado o apartado:* la cuerda (6, 14, 119) con una línea de orden tres, M73, los doce puntos de M1, las tres-branas en Z₃ y Δ(27), y el área libre como origen de la constante. La ley no se toca salvo que un error cambie algo que usamos. *(Respondido en la sección 677: M1, a la reserva con este freno.)*
 
 Anteriores (31 de diciembre, vigésima tercera entrada): **Lo primero.** Los valores que pide la anomalía, cuerda por cuerda (sección 675, puntos 2 y 3; `build-anombrake`, con informe aún sin integrar). *Pregunta exacta:* con el factor corregido del freno (R17774) y el número mínimo de valores de cada cuerda guardada, contado solo con cargas, ¿en cuál queda sitio entre el techo de 1/α que pone el gravitino y el suelo que ponen nuestras tres fuerzas? Si en ninguna, k × C ≈ 6 se rehace antes de proponer otra madre. También sin conclusiones aquí: `build-line3` (una línea de orden tres en el tercer plano de la cuerda (6, 14, 119)) y `build-brane3` (tres-branas en un punto girado un tercio). *Apartadas:* M56 con este freno, el punto de 38 valores de M61, M65 en su conjunto 18, y las cuerdas 0 y 17. *Sin mirar:* el conjunto 3 de M65. La ley no se toca salvo que un error cambie algo que usamos.
 

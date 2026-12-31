@@ -1,0 +1,33 @@
+turns/12, class, h: elements; with first order; space-fermion jumps; lam; failures
+(0,) NS h=0: 3786; 216; 0; ['1']; 0
+(0,) R h=1/4: 3632; 160; 39; ['1']; 0
+(6,) NS h=1/4: 4888; 219; 0; ['1']; 0
+(6,) R h=1/4: 4888; 268; 80; ['1']; 0
+(4,) NS h=1/6: 7062; 736; 0; ['1']; 0
+(4,) R h=1/4: 6368; 427; 117; ['1']; 0
+(2,) NS h=1/12: 5990; 511; 0; ['1']; 0
+(2,) R h=1/4: 7064; 602; 165; ['1']; 0
+(8,) NS h=1/6: 4894; 545; 0; ['1']; 0
+(8,) R h=1/4: 3968; 306; 86; ['1']; 0
+(6, 6, 0) R h=1/2: 2832; 85; 35; ['1']; 0
+(4, 4, 4) NS h=1/2: 4332; 140; 0; ['1']; 0
+(4, 4, 4) R h=1/2: 3096; 107; 41; ['1']; 0
+(2, 2, 8) NS h=1/3: 3796; 56; 0; ['1']; 0
+(2, 2, 8) R h=1/2: 4936; 216; 93; ['1']; 0
+ALL: 71532 elements, lam ['1'], failures 0
+strength of S from each element with W_0 = 0: ['1'], so level 1
+control, S with half its strength: values of lam 9, failures where W_0 = 0: 341
+control, no S: values of lam 9, failures where W_0 = 0: 341
+control, no R: values of lam 1, failures where W_0 = 0: 1958
+control, no geometry: values of lam 5, failures where W_0 = 0: 969
+control, S of half the level (strength 0.7071): values of lam 9, failures where W_0 = 0: 341
+gluon, side of 24: 44935 elements, with first order 828, lam ['0'], failures 0
+cost 1, field at the joint of weight 0: s = 2, extra power of length 0
+cost 1/2, field at the joint of weight 3/2: s = 2, extra power of length 0
+cost 1/2, field at the joint of weight 1: s = 3/2, extra power of length 0
+cost 1/2, field at the joint of weight 2: s = 5/2, extra power of length 0
+cost 1/2, field at the joint of weight 0: s = 1/2, extra power of length 0
+PASS
+contours at eps = 1/40: 180 elements, 106 larger than 0.001, worst difference 3.8e-13 (the series is cut at eps^9)
+unequal energy, time 0: 4500 elements, 821 with first order, failures 0
+PASS

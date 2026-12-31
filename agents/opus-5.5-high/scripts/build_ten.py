@@ -1,7 +1,13 @@
 """build-ten: one division that opens every SO(10) ten the same way (report build-ten.md).
 In E8 write SO(16) = SO(10) x SO(6): shifts V = (0^5; a), division d = (1/2, 1/2, 0, 0, 0; d6, d7, d8).  A ten is (+-e_i; h) with h outside SO(10).
 s = (-1)^F exp 2 pi i d.P = 1: the (6) has phase d.h, the (2,2) d.h + 1/2.  Fermion (6) with scalar (2,2) (kind A) if d.h = 1/2; fermion (2,2) with scalar (6) (kind B) if d.h = 0.
-Commands: z33, z6 (visible blocks, by hand made exhaustive)"""
+Commands
+z6, z33          : visible blocks with no ten of kind B unturned, for the order-six turn and for the two order-three turns; phases of every ten
+turn6            : hidden parts for the block of z6 (writes local/ten);  strings6, three, look, left, forces, sister : their spectra, D = 0, spares without mass, forces
+room             : hidden parts for the blocks of z33 (first run `NOSUSY13=<repo>/local/ten build_deep.py blocks`, half a minute);  strings3 BLOCK FIRST LAST : spectra;  gate3 : forces of the aligned three-family strings
+look19, orders19, exact19, forces19, higgs19 : string D19 (writes data/build_ten.json)
+Run with NOSUSY13=<repo>/local/ten PYTHONPATH=src:agents/opus-5.5-high/scripts.
+"""
 import itertools as it
 import pathlib
 import pickle
@@ -674,6 +680,153 @@ def gate3():
                 MR = r[0]
             row.append("none" if r is None else f"{r[3] - r[2]:+.1f}")
         print(f"{k} {n} {tor} | (6) {six} | W {q[0] - q[1]:+.1f} | off for n = 0, 1, 2, 3, 5:", *row, f"| M_R {MR:.0e} d {m:.0e} | half-charged doublets {f['2A']} {f['2B']}, (4) {f['4']} | scalars 4A,4bA,4B,4bB", s["4A"], s["4bA"], s["4B"], s["4bB"], "| group", " ".join(a for a, _ in algebra(st.roots)), flush=True)
+
+
+def string19(k=0, n=393, tor=0):
+    import build_deep as D
+    B, P8, P6, *_ = D.store("depth")
+    return make3(k, *np.load(ROOT / f"room{k}.npy")[n], tor, B, P8, P6)
+
+
+def rank_any(st, lat_, nm, W=None):
+    """spare fields of visible weight nm that pair at some order: (how many without mass, how many)"""
+    import build_color as K
+    fr, hf = st.f.raw.reshape(len(st.f.nm), -1), K.right(st.f, True)
+    w = np.array(W5[nm])
+    I, J = (np.flatnonzero((np.abs(st.f.X[:, :5] - g * w) < 1e-4).all(1)) for g in (1, -1))
+    if not len(I) or not len(J):
+        return int(st.f.m[I].sum()), int(st.f.m[I].sum())
+    ok = np.array([[lat_.has(fr[a] + fr[c], hf[a] + hf[c]) for c in J] for a in I])
+    a, c = (np.repeat(np.arange(len(x)), st.f.m[x]) for x in (I, J))
+    ok = ok[np.ix_(a, c)]
+    return len(a) - int(np.linalg.matrix_rank(ok * np.random.default_rng(1).normal(size=ok.shape))), len(a)
+
+
+def look19(k="0", n="393", tor="0"):
+    """D19: group, neutral scalars with D = 0, spares without mass at any order, breakers"""
+    import build_color as K
+    import build_deep as D
+    import build_tie6 as T6
+    from nosusy_z3_class import algebra
+    st = string19(int(k), int(n), int(tor))
+    print("tachyons", len(st.tachyons), "anomaly", st.anomaly(), "group", [a for a, _ in algebra(st.roots)])
+    v5 = lambda o, w: (np.abs(o.X[:, :5] - np.array(w)) < 1e-4).all(1)
+    neu = np.flatnonzero(v5(st.b, (0,) * 5))
+    on, xi = D.point(st, st.b.X[neu])
+    rt, rk = D.stay(st, neu[on])
+    print("PS-neutral scalars", len(neu), "on with D = 0", int(on.sum()), "roots left", len(rt), "of them hidden", int((np.abs(rt[:, :8]) < 1e-6).all(1).sum()), "rank", rk)
+    raw, hb = st.b.raw.reshape(len(st.b.nm), -1), K.right(st.b, False)
+    names = ("(6)", "(6,2,2)", "2A", "2B", "4", "4b", "4A", "4B", "4bA", "4bB")
+    x = T6.Lattice(raw[neu[on]], hb[neu[on]])
+    print("without mass at any order, of:", {q: rank_any(st, x, q) for q in names})
+    for rd in ("B", "A"):
+        br = np.flatnonzero(v5(st.b, W5["4" + rd]) | v5(st.b, -np.array(W5["4" + rd])))
+        s = np.r_[neu, br]
+        al, xi = D.point(st, st.b.X[s])
+        rt, rk = D.stay(st, s[al])
+        print("right = SU(2)", rd, "| breakers", len(br), "on", int(al[len(neu):].sum()), "signs", sorted(np.round(2 * st.b.X[s[al]][len(s[al]) - int(al[len(neu):].sum()):, 0]).astype(int).tolist()), "| roots left", len(rt), "hidden", int((np.abs(rt[:, :8]) < 1e-6).all(1).sum()), "rank", rk, "D", round(xi, 2))
+        x = T6.Lattice(raw[s[al]], hb[s[al]])
+        print("   without mass:", {q: rank_any(st, x, q) for q in names[:6]})
+
+
+def orders19(which="all"):
+    """D19 with every PS-neutral scalar on: how many spares pair with one scalar, with up to three; the (6) to all orders"""
+    import build_color as K
+    import build_deep as D
+    import build_few2 as F2
+    import build_nosusytop as N
+    import build_tie6 as T6
+    st = string19()
+    hb, hf, tm = K.right(st.b, False), K.right(st.f, True), N.Terms(st)
+    v5 = lambda o, w: (np.abs(o.X[:, :5] - np.array(w)) < 1e-4).all(1)
+    on = np.flatnonzero(v5(st.b, (0,) * 5))
+    pr = D.matrix(st, on, tm)
+    for q in ("(6,2,2)", "4A", "4B", "2A", "2B", "4", "(6)"):
+        I, J = (np.flatnonzero(v5(st.f, g * np.array(W5[q]))) for g in (1, -1))
+        print(q, "fields, by one scalar, by up to three:", K.ranks(st, on, I.tolist(), J.tolist(), pr, hf, hb), flush=True)
+    I, J = (np.flatnonzero(v5(st.f, g * np.array(W5["(6)"]))) for g in (1, -1))
+    O = np.full((len(I), len(J)), np.inf)
+    for a, i in enumerate(I):
+        for c, j in enumerate(J):
+            z = T6.shortest(st.f.X[i] + st.f.X[j], hf[i] + hf[j], st.b.X[on], hb[on])
+            O[a, c] = np.inf if z is None else (z[0] + z[1]).sum()
+    a, c = (np.repeat(np.arange(len(x)), st.f.m[x]) for x in (I, J))
+    print("(6): classes", [(st.f.nm[i], int(st.f.m[i])) for i in I], "orders", O.tolist(), "masses", F2.square(O[np.ix_(a, c)]))
+
+
+def exact19(kind="2A", breakers="0", cb="5.8", k="0", n="393", tor="0"):
+    """orders of all masses of one kind in D19 with every PS-neutral scalar on (and the breaker, each costing cb), equal sums asked once"""
+    import time
+    import build_color as K
+    import build_few2 as F2
+    import build_tie6 as T6
+    t0, st, cb = time.time(), string19(int(k), int(n), int(tor)), float(cb)
+    v5 = lambda o, w: (np.abs(o.X[:, :5] - np.array(w)) < 1e-4).all(1)
+    on = np.flatnonzero(v5(st.b, (0,) * 5))
+    br = np.flatnonzero(v5(st.b, W5["4B"]) | v5(st.b, -np.array(W5["4B"]))) if int(breakers) else on[:0]
+    s = np.r_[on, br]
+    # a scalar and its copies or conjugates once
+    fr, raw, hb, hf = st.f.raw.reshape(len(st.f.nm), -1), st.b.raw.reshape(len(st.b.nm), -1), K.right(st.b, False), K.right(st.f, True)
+    c, lat_ = np.where(np.arange(len(s)) < len(on), 1., cb), T6.Lattice(raw[s], hb[s])
+    w = np.array(W5[kind])
+    I, J = (np.flatnonzero(v5(st.f, g * w)) for g in (1, -1))
+    O, seen = np.full((len(I), len(J)), np.inf), {}
+    for a, i in enumerate(I):
+        for b, j in enumerate(J):
+            y = tuple(np.r_[fr[i] + fr[j], hf[i] + hf[j]].tolist())
+            if y not in seen:
+                z = T6.shortest(st.f.X[i] + st.f.X[j], hf[i] + hf[j], st.b.X[s], hb[s], c, 12) if lat_.has(fr[i] + fr[j], hf[i] + hf[j]) else None
+                seen[y] = np.inf if z is None else float(c @ (z[0] + z[1]))
+            O[a, b] = seen[y]
+    a, b = (np.repeat(np.arange(len(x)), st.f.m[x]) for x in (I, J))
+    print(kind, "classes", dict(C({(st.f.nm[i], int(st.f.s[i])): 0 for i in I} | {})) and C({(st.f.nm[i], int(st.f.s[i])): int(st.f.m[[x for x in I if (st.f.nm[x], st.f.s[x]) == (st.f.nm[i], st.f.s[i])]].sum()) for i in I}), "| asked", len(seen), "| least entries", sorted(C(O[np.isfinite(O)].tolist()).items()), "| masses", [round(float(x), 1) for x in F2.square(O[np.ix_(a, b)])], round(time.time() - t0), "s", flush=True)
+
+
+def forces19():
+    """D19 with every PS-neutral scalar on: masses Ms e^n with the exact orders; nothing chosen"""
+    import build_color as K
+    MS = 2.9e17
+    K.ABOVE |= {"halfL": 2 / 3 * np.array([.5, 0, 0]), "halfR": 2 / 3 * np.array([0, 0, .5]), "four": 2 / 3 * np.array([0, .5, 0]), "fam": 2 / 3 * np.array([4, 4, 4])}
+    K.BELOW |= {k: np.zeros(3) for k in ("halfL", "halfR", "four", "fam")}
+
+    def run(e, six, n=4, d=None, c=1.):
+        MR = 1e13
+        for _ in range(15):
+            F = [("halfL", 20, 0, c * MS * e**n), ("halfR", 20, 0, c * MS * e**n), ("four", 28, 0, min(MS, c * MS * e)), ("fam", 1, 0, min(MS, c * MS * e)), ("big", 1, 1, c * MS * e**3)]
+            F += [("six", 1, 0, c * MS * e**x if x else 1e3) for x in six]
+            if d is not None:                                            # protected: three married, the fourth with two breakers
+                F.append(("six", 0, 1, max(1e3, min(MR, (MR / .55)**2 * e**d / MS))))
+            r = K.stair(F)
+            if r is None or abs(r[0] / MR - 1) < .01:
+                break
+            MR = r[0]
+        return "none" if r is None else f"{r[3] - r[2]:+.1f} (M_R {r[0]:.0e})"
+    for e in (.06, .1, .17, .3, .5, .7):
+        print(f"e {e}: all on, (6) at 3, 3, 5, 5: {run(e, (3, 3, 5, 5))} | four (6) protected, d of the fourth at n = 0: {run(e, (0, 0, 0, 0), d=0)}, 3: {run(e, (0, 0, 0, 0), d=3)}")
+    print("e 0.17, coefficients 3 and 1/3:", run(.17, (3, 3, 5, 5), c=3), run(.17, (3, 3, 5, 5), c=1 / 3), "| doublets at order 1, 2, 3 instead of 4:", *(run(.17, (3, 3, 5, 5), n=n) for n in (1, 2, 3)))
+
+
+def higgs19():
+    """D19 with neutral scalars and breaker on: light ups, downs and leptons that each Higgs component makes heavy at first order; scalar triplets; writes data/build_ten.json"""
+    import json
+    import build_deep as D
+    import build_nosusytop as N
+    st = string19()
+    v5 = lambda o, w: (np.abs(o.X[:, :5] - np.array(w)) < 1e-4).all(1)
+    s = np.flatnonzero(v5(st.b, (0,) * 5) | v5(st.b, W5["4B"]) | v5(st.b, -np.array(W5["4B"])))
+    al, _ = D.point(st, st.b.X[s])
+    s = s[al]
+    q = np.zeros((4, 22))
+    q[0, 2:4], q[1, 3:5], q[2, :2] = (1, -1), (1, -1), (1, 1)
+    q[3, :5] = .5, -.5, -1 / 3, -1 / 3, -1 / 3
+    assert np.abs(st.b.X[s] @ q.T).max() < 1e-6
+    tm = N.Terms(st)
+    print("net families by label", D.netof(st, q))
+    for k, v in D.higgs(st, q, D.matrix(st, s, tm), tm).items():
+        print("  ", k, v)
+    f, b = ({x: int(o.m[v5(o, w)].sum()) for x, w in W5.items()} for o in (st.f, st.b))
+    (ROOT.parents[1] / "agents/opus-5.5-high/data/build_ten.json").write_text(json.dumps({"name": "D19", "lattice": "E8 + E8 + E6*, turns (1,1,1)/3 and (0,1,2)/3, division (-1)^F exp(2 pi i d.P)", "phase": 0,
+        "V1 x 18": [x.tolist() for x in st.V1], "V2 x 18": [x.tolist() for x in st.V2], "d x 4": [x.tolist() for x in st.d], "fermions": f, "scalars": b}, indent=0))
 
 
 if __name__ == "__main__":

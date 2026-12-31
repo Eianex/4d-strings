@@ -1,0 +1,33 @@
+1. Room on a side of 12 in D = 8
+   12 - 6 x 3/2 = 3; spin 1/2 costs 3/8; inner weight left 1/8
+   free fermions of content 1/2 that fit: 6
+2. Colour on that side: octet of weight at most 1/2 AND content at most 3
+   first level with octet weight <= 1/2: 3, content 4
+   levels that fit: []
+3. An SU(2) whose three carriers are free fermions (level 2) plus a rest of level r
+   levels of the rest that fit in 3 - 3/2: [1, 2]
+   lightest state that feels it: 3/16; room for it: 1/8
+   WITHOUT its carriers on that side the doublet fits at levels [4, 5, 6, 7, 8]...
+   that is the corner of 12 + 12
+4. Bracket alone does not forbid colour with odd carriers: su(3) = even + odd
+   SO(3) + 5: even part 3 <= 6 carriers, passes the count
+      its odd part feels an SU(2): excluded by 3
+   SU(2) x U(1) + 4: even part 4 <= 6 carriers, passes the count
+      its odd part feels an SU(2): excluded by 3
+5. A second own spin SO(6) inside the content 3
+   levels that fit: [1], content 3: it fills the inside
+   inner weights, plus whole numbers: {'nothing': '0', 'spinor': '3/8', 'vector': '1/2'}
+   massless quark with own spin of psi needs 1/8: none
+   massless quark with the spinor inside needs 1/2: none
+6. Signs around a joining: psi changes by e1 e2 e3 = 1 around three strings
+   strings with half own spin, if allowed: [0, 2, 2, 2]
+   joining point: z0 = b2/(b1 + b2); z0 - 1 = -b1/(b1 + b2)
+7. A short carrier leaves an operator of weights (1, 1) on a side of 12
+   momentum psi chi: weight 1, distance to the power -1
+   charge J = G' on chi: weight 1, distance to the power -1
+   the vacuum: weight 0, distance to the power -2
+   the vacuum needs G' and chi of equal weight, 3/2 against 1/2: absent
+8. The sum in D = 8 (five forces), one left quark doublet, b = triplets - antitriplets
+   quark + two antiquarks = tr C^3 tr W^2 / 12: True
+   one two-index field pays tr C^3 x (alpha*k2*w + alpha*k3*t), t = tr C^2, w = tr W^2
+   b = 0 asks for no t term: alpha = 0, and 1/12 stays unpaid

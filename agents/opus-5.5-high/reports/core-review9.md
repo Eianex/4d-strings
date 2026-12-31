@@ -5,6 +5,8 @@
 
 # core-review9: el ocho y el número entero (revisión de R8399, de Astra)
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Segunda comprobación de R8399 con otros métodos en R15100 a R15105.
+
 > **Nota del 30 de diciembre de 2026, integración 89.** Registrado como R14340 a R14343. Programa repetido, misma salida. R8399 es de Astra; aún no está en nuestro registro.
 
 ## Para el propietario

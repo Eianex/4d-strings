@@ -1,0 +1,27 @@
+0. contracted mode (dX- in the joining, opposite X mode outside): amplitude 0
+1. GRAVITON(+2) + GRAVITON(-2) -> first level. Only spin 4 fits: 1, 8, 28, 56, 70
+   costs 1/2 + 1/2: helicity 4 -> 1, 3 -> 8, 2 -> 16 of 28, missing 12
+     extra pieces of the joining: own spin on L 0, on R 0; helicity 1: 4 n_R + 4 n_L + 8 = 56; solution [{n_L: 12 - n_R}]
+   costs 3/4 + 1/4: helicity 4 -> 1, 3 -> 8, 2 -> 12 of 28, missing 16
+     extra pieces of the joining: own spin on L 1/2, on R -1/2; helicity 1: 6 n_R + 2 n_L + 0 = 56; solution [{n_L: 10, n_R: 6}]
+2. WHY OTHER CHARGES ARE EXCLUDED: helicity-1 states must vanish like (1-x)^3
+   phi mode at x -> 1 is p - q : zero only if the piece has exactly the charge of the graviton half
+   derivative pieces d(phi) x (piece of charge p), with the chart term p (1-2x)/3, amplitude at x -> 1 times (1-x):
+     right side of 6, p = -q: -4/3, not zero: excluded
+     left side of 18, p = q/3: -8/9, not zero: excluded
+   both momenta on one side (s, t): must vanish [{s: 0, t: 0}]
+3. THE STRING CLOSED AFTER ONE FULL TURN: W = U+ Ub-, weights (a, b), massless, helicity 2a - 2b
+   costs 1/2 + 1/2: helicity 0
+   costs 3/4 + 1/4: helicity 1
+   GRAVITON(+2) + W(-1) -> first level. Only spin 3 fits: 1, 6, 15, 20, 15, 6, 1
+     graviton pull alone: helicity -3 -> 1, -2 -> 6: right, nothing adjusted
+     helicity 3 -> 1 n_R of 1; helicity 2 -> 6 n_R of 6: n_R = 1
+   section 1 asks n_R = 6; section 3 asks n_R = 1. CONTRADICTION: True
+4. CONTROL 12 + 12: W is a scalar; G(+2) + W(0), left spin-2 sum 1,4,6,4,1 times one round right state
+     left: end 1, middle 1 n = 6, so n = 6; right: 1 (constant). Section 1 also asks 6: no contradiction
+5. ROOM: adjoint of SU(N), level k, weight N/(k+N), content (N^2-1)k/(k+N)
+   left side of 18, SU(3), own spin (1/2, 1/2): adjoint may weigh 2/3, level >= 2, content 16/5 of 15
+   left side of 18, SU(3), own spin (1, 0): adjoint may weigh 5/12, level >= 5, content 5 of 15
+   left side of 18, SU(2), own spin (1/2, 1/2): adjoint may weigh 2/3, level >= 2, content 3/2 of 15
+   left side of 18, SU(2), own spin (1, 0): adjoint may weigh 5/12, level >= 3, content 9/5 of 15
+   right side of 6: 3 free; SU(3) levels [1], its triplet weighs 1/3 > 1/4: the massless carriers are neutral there

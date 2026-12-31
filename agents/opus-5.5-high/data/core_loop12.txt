@@ -1,0 +1,46 @@
+1. SIGN ONLY: difference of contents, coefficients of NS- and R+
+   {0: (1, 1), 12: (-1, -1), 24: (1, 1)}
+   24 + 24: difference 0, sign: yes, least order 1
+   12 + 12: difference 0, sign: yes, least order 1
+   24 + 12: difference 12, sign: yes, least order 2
+   24 + 6: difference 18, sign: no, least order 4
+   12 + 6: difference 6, sign: no, least order 4
+   18 + 6: difference 12, sign: yes, least order 2
+   6 + 6: difference 0, sign: yes, least order 1
+   24 + 8: difference 16, sign: no, least order 3
+   24 + 24/5: difference 96/5, sign: no, least order 5
+   8 + 8: difference 0, sign: yes, least order 1
+   16/3 + 16/3: difference 0, sign: yes, least order 1
+
+2. ONE CHANNEL AND ONE GRAVITON: 2(aL + aR) whole, aL - aR in halves
+   [(6, 6), (12, 12), (18, 6), (18, 18), (24, 12), (24, 24)]
+
+3. EXAMPLE 6 + 6 (and 18 + 6 with E7 x E7)
+   {'rank one': True, 'S v = -v': True, 'T on the side of 6': True, 'T on the side of 18': True}
+   massless, doubled helicity: how many; bosons, fermions: [{-4: 1, 0: 4, 4: 1, -2: 1, 2: 1}, {-3: 2, -1: 2, 1: 2, 3: 2}]
+   bosons = fermions at every level up to 14
+   levels not complete on one side alone: [0, 2]
+   pairs of levels not complete with both sides: []
+   E7: states, norm, charges, sum of squares: (56, {Fraction(3, 2)}, {Fraction(-1, 1): 12, Fraction(0, 1): 32, Fraction(1, 1): 12}, Fraction(24, 1))
+
+4. ROOM ON A SIDE OF COST a < 1 (needed, available)
+   a = 2/9, content 16/3, free 7/3: colour 44/7 NO; weak 7/3 fits; weak+Y 10/3 NO; all 202/21 NO
+   a = 1/4, content 6, free 3: colour 6 NO; weak 9/4 fits; weak+Y 13/4 NO; all 37/4 NO
+   a = 2/7, content 48/7, free 27/7: colour 64/11 NO; weak 15/7 fits; weak+Y 22/7 fits; all 690/77 NO
+   a = 1/3, content 8, free 5: colour 16/3 NO; weak 2 fits; weak+Y 3 fits; all 25/3 NO
+   a = 2/5, content 48/5, free 33/5: colour 5 fits; weak 9/5 fits; weak+Y 14/5 fits; all 39/5 NO
+   a = 1/2, content 12, free 9: colour 4 fits; weak 3/2 fits; weak+Y 5/2 fits; all 13/2 fits
+   a = 3/4, content 18, free 15: colour 2 fits; weak 1 fits; weak+Y 2 fits; all 4 fits
+   colour: least cost 0.3473, content 8.34
+   weak: least cost 0.2223, content 5.34
+   weak+Y: least cost 0.2605, content 6.25
+   all: least cost 0.4322, content 10.37
+
+5. JOINING, 18 + 6: excess power for (s, s'); it must be whole
+   graviton           (1, 1): 0 ok
+   force on one side  (0, 1): -1/2 NO
+   the same           (1, 0): 1/2 NO
+   force shared       (1/2, 1/2): 0 ok
+   quark              (1/2, 0): 1/4 NO
+   quark              (0, 1/2): -1/4 NO
+   quark shared       (1/4, 1/4): 0 ok

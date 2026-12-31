@@ -1,0 +1,442 @@
+# build_onetop.py rule
+offsets of Q, u, H: (0, 0, 0) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 2)
+offsets of Q, u, H: (0, 1, 2) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (0, 2, 1) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (1, 0, 2) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (1, 1, 1) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 2)
+offsets of Q, u, H: (1, 2, 0) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (2, 0, 1) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (2, 1, 0) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 1)
+offsets of Q, u, H: (2, 2, 2) ; masses with the label rule alone, the plane rule alone, both: (2, 2, 2)
+
+# two OUT.pkl
+reading A sense 1 : locks 9 ; pairs for copy 2 143 (81, 81, 20) ; hidden pairs 208
+   strings that close (with repetitions) 31275 ; net (Q,u,d,L,e) [((0, 0, 0, 0, 0), 3888), ((4, 4, 4, 4, 4), 3132), ((6, 6, 6, 6, 6), 1773), ((8, 8, 8, 8, 8), 1134), ((8, 4, 4, 8, 5), 1026), ((12, 12, 12, 12, 12), 945)]
+   three families: (net, joins colour, joins weak, both at once): {(3, False, True, False): 288, (3, False, False, False): 72, (3, True, True, False): 180, (3, True, False, False): 18, (-3, True, True, False): 18} ; seconds 13
+reading A sense 2 : locks 9 ; pairs for copy 2 143 (81, 81, 20) ; hidden pairs 208
+   strings that close (with repetitions) 31275 ; net (Q,u,d,L,e) [((0, 0, 0, 0, 0), 3888), ((4, 4, 4, 4, 4), 3132), ((6, 6, 6, 6, 6), 1773), ((8, 8, 8, 8, 8), 1134), ((8, 4, 4, 8, 5), 1026), ((12, 12, 12, 12, 12), 945)]
+   three families: (net, joins colour, joins weak, both at once): {(3, False, False, False): 72, (3, False, True, False): 288, (3, True, True, False): 180, (3, True, False, False): 18, (-3, True, True, False): 18} ; seconds 24
+reading B sense 1 : locks 9 ; pairs for copy 2 45 (9, 9, 2) ; hidden pairs 95
+   strings that close (with repetitions) 5022 ; net (Q,u,d,L,e) [((6, 6, 6, 6, 6), 1080), ((0, 0, 0, 0, 0), 972), ((4, 4, 4, 4, 4), 702), ((4, 8, 8, 4, 7), 243), ((6, 2, 2, 6, 3), 189), ((2, 2, 2, 2, 2), 162)]
+   three families: (net, joins colour, joins weak, both at once): {(3, True, True, False): 72} ; seconds 27
+reading B sense 2 : locks 9 ; pairs for copy 2 45 (9, 9, 2) ; hidden pairs 95
+   strings that close (with repetitions) 5022 ; net (Q,u,d,L,e) [((6, 6, 6, 6, 6), 1080), ((0, 0, 0, 0, 0), 972), ((4, 4, 4, 4, 4), 702), ((4, 8, 8, 4, 7), 243), ((6, 2, 2, 6, 3), 189), ((2, 2, 2, 2, 2), 162)]
+   three families: (net, joins colour, joins weak, both at once): {(3, True, True, False): 72} ; seconds 28
+
+# show OUT.pkl
+0 x 18 reading A (False, 1, 0, 39, 134, 1) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 129, 'e': 12, 'L': 23, 'H': 20, (0, 0, 2, 0): 2, 'u': 7, 'd': 20, 'Q*': 3, 'd*': 17, 'u*': 4, 'Q': 6, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 2)/2', {'U(plane 1)/2': ['neutral'], 'U(plane 0)/2': ['neutral']}), ('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['join']})]
+     mirror of u : [('U(plane 1)/2', {'U(plane 2)/2': ['neutral']}), ('U(plane 0)/2', {'U(plane 2)/2': ['neutral'], 'U(plane 1)/2': ['neutral'], 'w/1+2': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['neutral'], 't/1': ['join']})]
+1 x 18 reading A (False, 1, 0, 39, 134, 2) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wtt', 'colour'): 3}
+     {'e*': 11, 'n': 131, 'e': 14, 'L': 22, 'H': 19, (0, 0, 2, 0): 1, 'u': 6, 'd': 19, 'Q*': 4, 'd*': 16, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 2)/2', {'U(plane 1)/2': ['neutral'], 'U(plane 0)/2': ['neutral'], 'wtt/1+2': ['join']}), ('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['join'], 't/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {'U(plane 2)/2': ['neutral']}), ('U(plane 0)/2', {'U(plane 2)/2': ['neutral'], 'U(plane 1)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral'], 'U(plane 2)/2': ['join']})]
+2 x 18 reading A (False, 1, 0, 40, 143, 1) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 129, 'e': 12, 'L': 23, 'H': 20, (0, 0, 2, 0): 2, 'u': 7, 'd': 20, 'Q*': 3, 'd*': 17, 'u*': 4, 'Q': 6, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 1)/2', {'U(plane 0)/2': ['neutral'], 'U(plane 2)/2': ['neutral']}), ('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['join']})]
+     mirror of u : [('U(plane 0)/2', {'U(plane 1)/2': ['neutral']}), ('U(plane 2)/2', {'U(plane 1)/2': ['neutral'], 'U(plane 0)/2': ['neutral'], 'wtt/1+2': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['neutral'], 't/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+3 x 18 reading A (False, 1, 0, 40, 143, 2) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 4e-14 ; joins {('wt', 'colour'): 3, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 11, 'n': 131, 'e': 14, 'L': 22, 'H': 19, (0, 0, 2, 0): 1, 'u': 6, 'd': 19, 'Q*': 4, 'd*': 16, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 1)/2', {'U(plane 0)/2': ['neutral'], 'U(plane 2)/2': ['neutral'], 'wt/1+2': ['join']}), ('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['join'], 't/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {'U(plane 1)/2': ['neutral']}), ('U(plane 2)/2', {'U(plane 1)/2': ['neutral'], 'U(plane 0)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral'], 'U(plane 1)/2': ['join']})]
+4 x 18 reading A (False, 1, 0, 44, 133, 0) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2}
+     {'e*': 9, 'n': 129, 'e': 12, 'L': 23, 'H': 20, (0, 0, 2, 0): 2, 'u': 7, 'd': 20, 'Q*': 3, 'd*': 17, 'u*': 4, 'Q': 6, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 0)/2', {'U(plane 2)/2': ['neutral'], 'U(plane 1)/2': ['neutral']}), ('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['join']})]
+     mirror of u : [('U(plane 2)/2', {'U(plane 0)/2': ['neutral']}), ('U(plane 1)/2', {'U(plane 0)/2': ['neutral'], 'U(plane 2)/2': ['neutral'], 'wt/1+2': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['neutral'], 't/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+5 x 18 reading A (False, 1, 0, 44, 133, 1) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'colour'): 3, ('wt', 'colour'): 3, ('wt', 'weak'): 2}
+     {'e*': 11, 'n': 131, 'e': 14, 'L': 22, 'H': 19, (0, 0, 2, 0): 1, 'u': 6, 'd': 19, 'Q*': 4, 'd*': 16, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 2}
+     mirror of Q : [('U(plane 0)/2', {'U(plane 2)/2': ['neutral'], 'U(plane 1)/2': ['neutral'], 'w/1+2': ['join']}), ('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['join'], 't/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {'U(plane 0)/2': ['neutral']}), ('U(plane 1)/2', {'U(plane 0)/2': ['neutral'], 'U(plane 2)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['neutral'], 'U(plane 0)/2': ['join']})]
+6 x 18 reading A (False, 1, 0, 63, 145, 1) SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 16, 'n': 151, 'e': 19, 'L': 25, 'H': 22, (0, 0, 2, 0): 1, 'u': 6, 'd': 22, 'Q*': 4, 'd*': 19, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 0)/2', {}), ('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('U(plane 0)/2', {'U(plane 1)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['neutral']})]
+7 x 18 reading A (False, 1, 0, 64, 148, 1) SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+     {'e*': 16, 'n': 151, 'e': 19, 'L': 25, 'H': 22, (0, 0, 2, 0): 1, 'u': 6, 'd': 22, 'Q*': 4, 'd*': 19, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 2)/2', {}), ('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('U(plane 2)/2', {'U(plane 0)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral']})]
+8 x 18 reading A (False, 1, 0, 68, 149, 1) SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 4e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+     {'e*': 16, 'n': 151, 'e': 19, 'L': 25, 'H': 22, (0, 0, 2, 0): 1, 'u': 6, 'd': 22, 'Q*': 4, 'd*': 19, 'u*': 3, 'Q': 7, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 1)/2', {}), ('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('U(plane 1)/2', {'U(plane 2)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral']})]
+9 x 3 reading A (False, 1, 0, 73, 96, 0) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 2e-14 ; joins {('w', 'weak'): 6, ('wtt', 'colour'): 9}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('wt/1+2', {'U(plane 1)/1': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral']})]
+10 x 3 reading A (False, 1, 0, 73, 96, 2) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'weak'): 6, ('wtt', 'colour'): 9}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+11 x 3 reading A (False, 1, 0, 79, 96, 0) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 2e-14 ; joins {('wt', 'colour'): 9, ('wtt', 'weak'): 6}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+12 x 3 reading A (False, 1, 0, 79, 96, 1) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 5e-14 ; joins {('wt', 'colour'): 9, ('wtt', 'weak'): 6}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('U(plane 0)/2', {}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('w/1+2', {'U(plane 0)/1': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['neutral']})]
+13 x 3 reading A (False, 1, 0, 82, 96, 1) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 5e-14 ; joins {('w', 'colour'): 9, ('wt', 'weak'): 6}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+14 x 3 reading A (False, 1, 0, 82, 96, 2) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) | net {'d*': 3, 'H': 3, 'e*': 3, 'Q*': 3, 'u*': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 3e-14 ; joins {('w', 'colour'): 9, ('wt', 'weak'): 6}
+     {'e*': 12, 'n': 159, 'e': 9, 'L': 15, 'H': 18, (0, 0, 2, 0): 3, 'u': 3, 'd': 12, 'Q*': 6, 'd*': 15, 'u*': 6, 'Q': 3, (1, 1, 0, 0): 3}
+     mirror of Q : [('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('U(plane 2)/2', {}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('U(plane 1)/2', {}), ('wtt/1+2', {'U(plane 2)/1': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral']})]
+15 x 9 reading A (False, 1, 0, 94, 123, 1) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 8e-15 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 159, 'e': 12, 'L': 18, 'H': 15, (0, 0, 2, 0): 3, 'u': 6, 'd': 15, 'Q*': 3, 'd*': 12, 'u*': 3, 'Q': 6, (1, 1, 0, 0): 3}
+     mirror of Q : [('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['join']})]
+     mirror of u : [('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['neutral']})]
+16 x 9 reading A (False, 1, 0, 94, 123, 2) SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 8e-15 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 159, 'e': 12, 'L': 18, 'H': 15, (0, 0, 2, 0): 3, 'u': 6, 'd': 15, 'Q*': 3, 'd*': 12, 'u*': 3, 'Q': 6, (1, 1, 0, 0): 3}
+     mirror of Q : [('w/1+2', {'U(plane 0)/1': ['join'], 'U(plane 0)/2': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 'U(plane 1)/2': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 'U(plane 2)/2': ['join']})]
+     mirror of u : [('w/1+2', {'U(plane 0)/1': ['neutral'], 'U(plane 0)/2': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['neutral'], 'U(plane 1)/2': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral'], 'U(plane 2)/2': ['join']})]
+17 x 9 reading B (True, 1, 0, 6, 46, 0) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 9e-15 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {'U(plane 0)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+18 x 9 reading B (True, 1, 0, 6, 46, 1) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 1e-14 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 0)/2', {'U(plane 2)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['join']})]
+     mirror of u : [('U(plane 2)/2', {'U(plane 0)/2': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral']})]
+19 x 9 reading B (True, 1, 0, 7, 47, 0) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 2e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {'U(plane 2)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+20 x 9 reading B (True, 1, 0, 7, 47, 1) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 1e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 2)/2', {'U(plane 1)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['join']})]
+     mirror of u : [('U(plane 1)/2', {'U(plane 2)/2': ['neutral']}), ('w/1+2', {'U(plane 0)/1': ['neutral']})]
+21 x 9 reading B (True, 1, 0, 14, 49, 0) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 9e-15 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {'U(plane 1)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral']})]
+22 x 9 reading B (True, 1, 0, 14, 49, 2) SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 1e-14 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 10, 'n': 187, 'e': 13, 'L': 19, 'H': 16, (0, 0, 2, 0): 1, 'u': 5, 'd': 18, 'Q*': 2, 'd*': 15, 'u*': 2, 'Q': 5, (1, 1, 0, 0): 1}
+     mirror of Q : [('U(plane 1)/2', {'U(plane 0)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+     mirror of u : [('U(plane 0)/2', {'U(plane 1)/2': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['join']})]
+23 x 9 reading B (True, 1, 0, 28, 53, 0) SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 2e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 213, 'e': 12, 'L': 18, 'H': 15, (0, 0, 2, 0): 3, 'u': 6, 'd': 15, 'Q*': 3, 'd*': 12, 'u*': 3, 'Q': 6, (1, 1, 0, 0): 3}
+     mirror of Q : [('w/1+2', {'U(plane 0)/1': ['join'], 't/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 't/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 't/1': ['join']})]
+     mirror of u : [('w/1+2', {'U(plane 0)/1': ['neutral'], 't/1': ['neutral']}), ('wt/1+2', {'U(plane 1)/1': ['neutral'], 't/1': ['neutral']}), ('wtt/1+2', {'U(plane 2)/1': ['neutral'], 't/1': ['neutral']})]
+24 x 9 reading B (True, 1, 0, 28, 53, 2) SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} ; loose 0 ; levels [2.0, 2.0, 3.333] ; cubic sums 2e-14 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+     {'e*': 9, 'n': 213, 'e': 12, 'L': 18, 'H': 15, (0, 0, 2, 0): 3, 'u': 6, 'd': 15, 'Q*': 3, 'd*': 12, 'u*': 3, 'Q': 6, (1, 1, 0, 0): 3}
+     mirror of Q : [('w/1+2', {'U(plane 0)/1': ['join'], 't/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 't/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 't/1': ['join']})]
+     mirror of u : [('w/1+2', {'U(plane 0)/1': ['join'], 't/1': ['join']}), ('wt/1+2', {'U(plane 1)/1': ['join'], 't/1': ['join']}), ('wtt/1+2', {'U(plane 2)/1': ['join'], 't/1': ['join']})]
+
+# point OUT.pkl N 0, N = 0 to 24: summary lines
+== string 0 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.1
+   fields on 31 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (14, 11), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 1 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 1 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 2.6
+   fields on 27 ; D for 22 charges 7e-17 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'weak'): 2, ('wtt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (4, 1), 'd': (14, 11), 'L': (12, 9), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 2 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 2.8
+   fields on 29 ; D for 22 charges 7e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'weak'): 2, ('wtt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (4, 1), 'u': (3, 0), 'd': (9, 6), 'L': (13, 10), 'e': (7, 4)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 1
+== string 2 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 3.8
+   fields on 29 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (17, 14), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 3 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.7
+   fields on 27 ; D for 22 charges 5e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (12, 9), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 1
+== string 3 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 3 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 3.6
+   fields on 28 ; D for 22 charges 2e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (4, 1), 'd': (13, 10), 'L': (14, 11), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 4 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.4
+   fields on 28 ; D for 22 charges 9e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (17, 14), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 1
+== string 4 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 3.9
+   fields on 29 ; D for 22 charges 2e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (4, 1), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (8, 5)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 1
+== string 4 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 3.9
+   fields on 29 ; D for 22 charges 4e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (4, 1), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (8, 5)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 5 reading A SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 2.5
+   fields on 30 ; D for 22 charges 2e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (4, 1), 'd': (12, 9), 'L': (13, 10), 'e': (11, 8)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 6 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 6 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 6 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 7 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 7 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 7 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 8 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 8 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 8 reading A SU(3) x SU(3) x SU(3) | SU(7) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 9 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 9 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 9 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 10 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 10 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 10 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 11 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 11 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 11 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 12 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 12 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 12 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 13 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 13 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 13 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 14 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 0)/1 ; a wanted mass has no field
+== string 14 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 2)/1 ; a wanted mass has no field
+== string 14 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) x SU(3) | SU(3) ; Higgs kept light: U(plane 1)/1 ; a wanted mass has no field
+== string 15 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 15 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 15 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 16 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 16 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 16 reading A SU(3) x SU(3) x SU(3) | SU(3) x SU(3) x SU(3) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 4.9
+   fields on 27 ; D for 22 charges 6e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 4.9
+   fields on 27 ; D for 22 charges 4e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 5.1
+   fields on 28 ; D for 22 charges 2e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (14, 11), 'e': (11, 8)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.2
+   fields on 30 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (12, 9), 'L': (10, 7), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 3.2
+   fields on 30 ; D for 22 charges 2e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (12, 9), 'L': (10, 7), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 19 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 2.7
+   fields on 30 ; D for 22 charges 6e-13 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (13, 10), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 3.4
+   fields on 32 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 3.4
+   fields on 32 ; D for 22 charges 1e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (13, 10), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.9
+   fields on 28 ; D for 22 charges 5e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (13, 10), 'L': (12, 9), 'e': (8, 5)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 3.8
+   fields on 32 ; D for 22 charges 4e-13 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (12, 9), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 22 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 4.1
+   fields on 30 ; D for 22 charges 3e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (15, 12), 'e': (9, 6)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 1
+== string 22 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 3.7
+   fields on 30 ; D for 22 charges 5e-14 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (14, 11), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 23 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 3.3
+   fields on 34 ; D for 22 charges 5e-13 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (5, 2), 'L': (8, 5), 'e': (10, 7)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+== string 24 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 0 of 0, bound 2.8
+   fields on 32 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (5, 2), 'L': (10, 7), 'e': (7, 4)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 24 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 0 of 0, bound 2.5
+   fields on 33 ; D for 22 charges 2e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (4, 1), 'L': (10, 7), 'e': (7, 4)}
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 24 reading B SU(3) x SU(3) x SU(3) | SU(6) | SU(3) x SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 0 of 0, bound 3.0
+   fields on 30 ; D for 22 charges 6e-16 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'weak'): 2, ('wt', 'colour'): 3, ('wt', 'weak'): 2, ('wtt', 'colour'): 3}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (6, 3), 'L': (9, 6), 'e': (7, 4)}
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+
+# point OUT.pkl N 12, N = 17 to 22
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 26 of 33, bound 26.0
+   fields on 23 ; D for 22 charges 1e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (11, 8), 'e': (8, 5)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 0)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 0.44 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1'), ('wt/1+2', 'wt/1+2')]
+         wt/1+2 light part 0.56 masses [1.0] from [('U(plane 1)/2', 'wt/1+2'), ('wt/1+2', 'U(plane 1)/1'), ('wt/1+2', 'U(plane 1)/1')]
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 28 of 33, bound 28.0
+   fields on 24 ; D for 22 charges 1e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (10, 7), 'e': (9, 6)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 0)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 7 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+     lepton e L Hd : 10 light doublets of this kind; those that give a mass:
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 17 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 26 of 33, bound 26.0
+   fields on 21 ; D for 22 charges 1e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (13, 10), 'e': (7, 4)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 0)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 10 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+     down   Q d Hd : 13 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+     lepton e L Hd : 13 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1'), ('wt/1+2', 'wt/1+2')]
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         U(plane 1)/1 light part 1.0 masses [0.78] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1'), ('wt/1+2', 'wt/1+2')]
+         wt/1+2 light part 1.0 masses [1.0] from [('U(plane 1)/2', 'wt/1+2'), ('wt/1+2', 'U(plane 1)/1'), ('wt/1+2', 'U(plane 1)/1')]
+         wt/1+2 light part 1.0 masses [0.63] from [('U(plane 1)/2', 'wt/1+2')]
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+   seconds 6
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 27 of 34, bound 27.0
+   fields on 24 ; D for 22 charges 9e-14 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (11, 8), 'e': (7, 4)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 0)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 0.82 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 28 of 34, bound 28.0
+   fields on 24 ; D for 22 charges 2e-14 ; rank left 4 ; terms with two of them 0 ; joins {('wt', 'colour'): 3, ('wt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (11, 8), 'L': (10, 7), 'e': (7, 4)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 0)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 7 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+     lepton e L Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 2)/1 light part 1.0 masses [0.57] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         U(plane 0)/1 light part 0.32 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         wt/1+2 light part 0.7 masses [0.83] from [('U(plane 1)/1', 'wt/1+2')]
+         wt/1+2 light part 0.68 masses [0.83] from [('U(plane 1)/1', 'wt/1+2')]
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 18 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+   seconds 4
+== string 19 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 26 of 33, bound 26.0
+   fields on 21 ; D for 22 charges 1e-15 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (8, 5), 'L': (13, 10), 'e': (7, 4)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 1)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 10 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 1)/1', 'U(plane 2)/1')]
+     down   Q d Hd : 13 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 1)/1', 'U(plane 2)/1')]
+     lepton e L Hd : 13 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [0.78] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1'), ('w/1+2', 'w/1+2')]
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')]
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1'), ('w/1+2', 'w/1+2')]
+         w/1+2 light part 1.0 masses [1.0] from [('U(plane 0)/2', 'w/1+2'), ('w/1+2', 'U(plane 0)/1'), ('w/1+2', 'U(plane 0)/1')]
+         w/1+2 light part 1.0 masses [0.63] from [('U(plane 0)/2', 'w/1+2')]
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+   seconds 2
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 27 of 34, bound 27.0
+   fields on 24 ; D for 22 charges 1e-15 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (11, 8), 'e': (7, 4)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 1)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+         U(plane 1)/1 light part 0.73 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 20 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 28 of 34, bound 28.0
+   fields on 24 ; D for 22 charges 8e-17 ; rank left 4 ; terms with two of them 0 ; joins {('w', 'colour'): 3, ('w', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (10, 7), 'e': (8, 5)}
+     light Q : {'U(plane 2)/1': 1.0, 'U(plane 1)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 2)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 7 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 0)/1')]
+     lepton e L Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         U(plane 1)/1 light part 1.0 masses [0.85] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')]
+         U(plane 2)/1 light part 0.73 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1')]
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')]
+         w/1+2 light part 0.64 masses [0.52] from [('U(plane 0)/1', 'w/1+2')]
+         w/1+2 light part 0.27 masses [0.8] from [('U(plane 0)/1', 'w/1+2')]
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+   seconds 4
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 28 of 34, bound 28.0
+   fields on 23 ; D for 22 charges 3e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (10, 7), 'e': (9, 6)}
+     light Q : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 7 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 1)/1', 'U(plane 2)/1')]
+     lepton e L Hd : 10 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [0.86] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 1)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')]
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 1)/1 light part 0.75 masses [1.0] from [('U(plane 0)/1', 'U(plane 2)/1'), ('U(plane 2)/1', 'U(plane 0)/1')]
+         wtt/1+2 light part 0.52 masses [0.5] from [('U(plane 2)/1', 'wtt/1+2')]
+         wtt/1+2 light part 0.25 masses [0.72] from [('U(plane 2)/1', 'wtt/1+2')]
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; The problem is infeasible. (HiGHS Status 8: model_status is 
+== string 21 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 1)/1 ; wishes 27 of 34, bound 27.0
+   fields on 24 ; D for 22 charges 2e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (10, 7), 'L': (11, 8), 'e': (7, 4)}
+     light Q : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 0.7 masses [1.0] from [('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 1)/1', 'U(plane 2)/1')]
+         wt/1+2 light part 1.0 masses [1.0] from [('U(plane 1)/1', 'wt/1+2')]
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+   seconds 3
+== string 22 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 0)/1 ; wishes 28 of 33, bound 28.0
+   fields on 27 ; D for 22 charges 4e-15 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (9, 6), 'L': (11, 8), 'e': (9, 6)}
+     light Q : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 0.74 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 2)/1 light part 1.0 masses [0.86] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1'), ('wtt/1+2', 'wtt/1+2')]
+   ==> the Higgs kept light gives a mass to 0 up quark; plane Higgs of copy 1 that do: 0
+== string 22 reading B SU(3) x SU(3) x SU(3) | SU(4) x SU(4) | SU(3) x SU(3) ; Higgs kept light: U(plane 2)/1 ; wishes 26 of 33, bound 26.0
+   fields on 21 ; D for 22 charges 8e-16 ; rank left 4 ; terms with two of them 0 ; joins {('wtt', 'colour'): 3, ('wtt', 'weak'): 2}
+   light and mirrors left at first order: {'Q': (3, 0), 'u': (3, 0), 'd': (7, 4), 'L': (11, 8), 'e': (8, 5)}
+     light Q : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     light u : {'U(plane 1)/1': 1.0, 'U(plane 0)/1': 1.0, 't/1': 1.0}
+     up     Q u Hu : 8 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+     down   Q d Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1')]
+     lepton e L Hd : 11 light doublets of this kind; those that give a mass:
+         U(plane 0)/1 light part 1.0 masses [1.0] from [('U(plane 2)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 2)/1')]
+         U(plane 2)/1 light part 1.0 masses [1.0] from [('U(plane 0)/1', 'U(plane 1)/1'), ('U(plane 1)/1', 'U(plane 0)/1'), ('wtt/1+2', 'wtt/1+2')]
+   ==> the Higgs kept light gives a mass to 1 up quark; plane Higgs of copy 1 that do: 1
+   seconds 5

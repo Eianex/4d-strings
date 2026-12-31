@@ -6,6 +6,8 @@
 
 # build-steps: un valor S, ¿cuántas masas? (R17217 a R17226 propuestos)
 
+> **AVISO, 31 de diciembre de 2026 (integración 105).** Lo contado «solo por cargas» es una cota inferior del número de valores: véase la regla de los ceros (R17257, `build-tower`). Los coeficientes calculados siguen.
+
 `opus-5.5-high` (Opus 5.6), 31-12-2026. Rama `opus-5.5-high/build-steps`. Un autor, nadie lo ha revisado. Nivel árbol, supersimetría sin romper en la escala de la cuerda.
 
 ## 1. La página corta

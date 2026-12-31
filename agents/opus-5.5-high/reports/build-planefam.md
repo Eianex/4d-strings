@@ -6,6 +6,8 @@
 
 # build-planefam: los tres planos atados a las tres familias
 
+> **NOTA, 31 de diciembre de 2026 (integración 105).** La salida por dos copias existe: k_Y/k₂ = 5/3 con la misma regla del top (R17212 a R17215, `build-onetop`).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17197 a R17209, solo propuestas. Un autor, sin lector, nivel árbol, con supersimetría. Programa: [build_planefam.py](../scripts/build_planefam.py). Salida: [build_planefam.txt](../data/build_planefam.txt). Puntos con D = 0 y F = 0: [build_planefam.json](../data/build_planefam.json). Sin sorteos de modelos y sin ajustar masas.
 
 ## 1. Una página para el propietario

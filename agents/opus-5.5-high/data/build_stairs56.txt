@@ -1,0 +1,514 @@
+#### build_stairs56.py links
+[27 s] parities 2048 extra d even 1536
+[135 s] classes 12 with the extra d even 48
+[135 s] even neutral fields 50 F equations 44 terms 114
+[135 s] terms allowed by charge with coefficient zero: 0 {}
+    ['25s0', '295s3[A1.1(-1,)]', '308s3[A1.1(1,)]'] |C| = 1.00000
+    ['103s1[A1.2(1,)][A2.3(-1, 1)]', '111s1[A1.1(-1,)]', '164p2[A1.1(1,)][A1.2(-1,)]', '198p2[A2.3(1, -1)]'] |C| = 1.99139
+    ['103s1[A1.2(1,)][A2.3(-1, 1)]', '111s1[A1.1(-1,)]', '165p2[A1.1(1,)][A1.2(-1,)]', '199p2[A2.3(1, -1)]'] |C| = 1.99139
+    ['67s1[A1.2(-1,)]', '186s2[A1.1(-1,)][A1.2(1,)]', '302s3[A1.1(1,)]'] |C| = 1.00000
+    ['103s1[A1.2(1,)][A2.3(-1, 1)]', '162s2[A2.3(1, -1)]', '293s3[A1.2(-1,)]'] |C| = 1.00000
+    ['26s0[A2.3(-1, 1)]', '287s3[A1.1(-1,)][A2.3(1, -1)]', '302s3[A1.1(1,)]'] |C| = 1.00000
+terms with 25: [(25, 121, 166, 260), (25, 121, 167, 261), (25, 122, 166, 258), (25, 122, 167, 259), (25, 295, 308)]
+#### build_stairs56.py coefficients
+[34 s] four-field terms Counter({'neutral': 148, 'down': 24, 'lepton': 20, 'up': 10}) | least picture-change coefficient {'neutral': np.float64(0.4082), 'down': np.float64(0.4082), 'lepton': np.float64(0.4082), 'up': np.float64(0.4082)}
+[34 s] |lambda| / pi, second program says zero Counter({('neutral', 3.161, False): 76, ('neutral', 3.983, False): 72, ('down', 3.161, False): 18, ('lepton', 3.161, False): 12, ('lepton', 3.983, False): 8, ('up', 3.161, False): 6, ('up', 3.983, False): 4, ('down', 3.983, False): 4, ('down', 4.471, False): 2})
+[34 s] Q u H 25 [('up', [220, 132, 182, 25], np.float64(0.408248290463863), 3.1611357599413297, False), ('up', [221, 132, 183, 25], np.float64(0.408248290463863), 3.1611357599413297, False)]
+#### build_stairs56.py small 6 F
+W of the 50 even neutral fields, terms allowed by the charges: {(3, 'not zero'): 14, (4, 'not zero'): 18, (5, 'zero'): 8, (6, 'not zero'): 7, (6, 'zero'): 102}
+[48 s] fields 50 F equations 46 terms by values {2: 42, 3: 72, 4: 0, 5: 42}
+   F of 295s3 {2: [], 3: [], 4: [], 5: []} {2: 0, 3: 0, 4: 0, 5: 0}
+   F of 308s3 {2: [], 3: [], 4: [], 5: []} {2: 0, 3: 0, 4: 0, 5: 0}
+   F of 121s2 {2: [], 3: [['25s0', '166p2', '260p2'], ['25s0', '167p2', '261p2'], ['46s0', '260p2', '267p2'], ['46s0', '261p2', '268p2']], 4: [], 5: []} {2: 0, 3: 4, 4: 0, 5: 0}
+   F of 122s2 {2: [], 3: [], 4: [], 5: []} {2: 0, 3: 0, 4: 0, 5: 0}
+   F of 166p2 {2: [['191p2', '266s2'], ['195p2', '264s2']], 3: [['25s0', '120s2', '262p2'], ['25s0', '121s2', '260p2']], 4: [], 5: []} {2: 2, 3: 2, 4: 0, 5: 0}
+   F of 167p2 {2: [['190p2', '266s2'], ['194p2', '264s2']], 3: [['25s0', '120s2', '263p2'], ['25s0', '121s2', '261p2']], 4: [], 5: []} {2: 2, 3: 2, 4: 0, 5: 0}
+   F of 258p2 {2: [], 3: [], 4: [], 5: []} {2: 0, 3: 0, 4: 0, 5: 0}
+   F of 259p2 {2: [], 3: [], 4: [], 5: []} {2: 0, 3: 0, 4: 0, 5: 0}
+   F of 260p2 {2: [], 3: [['25s0', '121s2', '166p2'], ['46s0', '121s2', '267p2'], ['46s0', '190p2', '197s2'], ['103s1', '106s1', '129p2']], 4: [], 5: []} {2: 0, 3: 4, 4: 0, 5: 0}
+   F of 261p2 {2: [], 3: [['25s0', '121s2', '167p2'], ['46s0', '121s2', '268p2'], ['46s0', '191p2', '197s2'], ['103s1', '106s1', '128p2']], 4: [], 5: []} {2: 0, 3: 4, 4: 0, 5: 0}
+   F of 25s0 {2: [['294s3', '309s3']], 3: [['120s2', '166p2', '262p2'], ['120s2', '167p2', '263p2'], ['121s2', '166p2', '260p2'], ['121s2', '167p2', '261p2']], 4: [], 5: []} {2: 1, 3: 4, 4: 0, 5: 0}
+[49 s]     {'answer': 'none, proved', 'cuts': {}, 's': 1}
+#### build_stairs56.py free 6 F (first form)
+  step 0 values 32 lone F [('268p2', 5), ('267p2', 5), ('216p2', 5), ('217p2', 5)] pairs without mass {} 0 s
+  step 1 values 31 lone F [] pairs without mass {} 0 s
+[32 s]    values 31 ['4s0', '25s0', '27s0', '46s0', '93s1', '103s1', '106s1', '110s1', '112s1', '121s2', '128p2', '129p2', '161s2', '164p2', '165p2', '194p2', '195p2', '202p2', '203p2', '216p2', '217p2', '248s2', '257s2', '262p2', '263p2', '266s2', '267p2', '268p2', '288s3', '289s3', '309s3']
+[32 s]     {'answer': 'set', 'cuts': {'F': 4}, 's': 0}
+[32 s] rows 670 214
+   F of 294s3 has ['25s0', '309s3'] | others to four fields [] | longer terms without 25, by values {9: 11}
+#### build_stairs56.py free 6 all
+[191 s]    values 31 ['25s0', '27s0', '46s0', '74s1', '93s1', '103s1', '106s1', '110s1', '112s1', '121s2', '128p2', '129p2', '161s2', '164p2', '165p2', '194p2', '195p2', '202p2', '203p2', '216p2', '217p2', '248s2', '257s2', '262p2', '263p2', '266s2', '267p2', '268p2', '287s3', '289s3', '309s3']
+[191 s]     {'answer': 'set', 'cuts': {'F': 4, 'mass': 15}, 's': 170}
+[191 s] rows 685 214
+   F of 294s3 has ['25s0', '309s3'] | others to four fields [] | longer terms without 25, by values {5: 1, 9: 14}
+[193 s] balance of the terms with 25, not zero: 9 [('294s3', ['46s0', '46s0', '121s2', '194p2', '262p2', '266s2', '268p2', '268p2', '309s3']), ('294s3', ['46s0', '46s0', '121s2', '194p2', '263p2', '266s2', '267p2', '267p2', '309s3']), ('294s3', ['46s0', '46s0', '121s2', '195p2', '262p2', '266s2', '267p2', '268p2', '309s3']), ('294s3', ['46s0', '46s0', '121s2', '195p2', '263p2', '266s2', '268p2', '268p2', '309s3']), ('294s3', ['46s0', '103s1', '106s1', '128p2', '194p2', '262p2', '266s2', '268p2', '309s3']), ('294s3', ['46s0', '103s1', '106s1', '128p2', '195p2', '262p2', '266s2', '267p2', '309s3']), ('294s3', ['46s0', '103s1', '106s1', '128p2', '195p2', '263p2', '266s2', '268p2', '309s3']), ('294s3', ['46s0', '103s1', '106s1', '129p2', '194p2', '263p2', '266s2', '267p2', '309s3']), ('294s3', ['46s0', '103s1', '106s1', '129p2', '195p2', '262p2', '266s2', '268p2', '309s3'])]
+#### build_stairs56.py induced 8 3000
+[25 s] F of 294s3 balance of 25 x 309s3 | values 4 terms 4 tested 4 not zero 0 []
+[25 s] F of 294s3 balance of 25 x 309s3 | values 5 terms 7 tested 7 not zero 0 []
+[25 s] F of 294s3 balance of 25 x 309s3 | values 6 terms 8 tested 8 not zero 0 []
+[25 s] F of 294s3 balance of 25 x 309s3 | values 7 terms 145 tested 145 not zero 5 [['75s1', '164p2', '202p2', '216p2', '267p2', '297s3', '301s3'], ['75s1', '164p2', '203p2', '216p2', '268p2', '297s3', '301s3'], ['75s1', '164p2', '203p2', '217p2', '267p2', '297s3', '301s3']]
+[25 s] F of 294s3 balance of 25 x 309s3 | values 8 terms 467 tested 467 not zero 240 [['46s0', '75s1', '190p2', '216p2', '260p2', '268p2', '283s3', '301s3'], ['46s0', '75s1', '190p2', '217p2', '260p2', '267p2', '283s3', '301s3'], ['46s0', '75s1', '190p2', '217p2', '261p2', '268p2', '283s3', '301s3']]
+[25 s] F of 309s3 balance of 25 x 294s3 | values 5 terms 0 tested 0 not zero 0 []
+[25 s] F of 309s3 balance of 25 x 294s3 | values 6 terms 24 tested 24 not zero 6 [['27s0', '46s0', '190p2', '266s2', '268p2', '283s3'], ['27s0', '46s0', '191p2', '266s2', '267p2', '283s3'], ['27s0', '46s0', '194p2', '264s2', '268p2', '283s3']]
+[25 s] F of 309s3 balance of 25 x 294s3 | values 7 terms 33 tested 33 not zero 32 [['27s0', '46s0', '110s1', '120s2', '202p2', '264s2', '267p2'], ['27s0', '46s0', '110s1', '120s2', '203p2', '264s2', '268p2'], ['27s0', '46s0', '110s1', '121s2', '202p2', '266s2', '267p2']]
+[25 s] F of 309s3 balance of 25 x 294s3 | values 8 terms 9 tested 9 not zero 0 []
+#### build_stairs56.py tied 7 all -1 309 294
+[23 s] products that can balance 38 kinds of pairs 8
+[23 s]     {'answer': 'none, proved', 'cuts': {}, 's': 0}
+#### build_stairs56.py tied 7 F -1 309 294 0
+[21 s] products that can balance 38 kinds of pairs 0
+[21 s]     {'answer': 'none, proved', 'cuts': {}, 's': 0}
+#### build_stairs56.py tied 8 F -1 294 309 0
+[21 s] products that can balance 245 kinds of pairs 0
+[21 s]     {'answer': 'none, proved', 'cuts': {}, 's': 0}
+#### build_stairs56.py wide
+[18 s] different 48 sets of even neutral fields 48
+    ('forces of more by charges, pairs without mass', (1, 0)) 25
+    ('forces of more by charges, pairs without mass', (0, 0)) 18
+    ('forces of more by charges, pairs without mass', (1, 5)) 5
+[95 s] good 18 sets 18 {56, 72, 64}
+#### build_stairs56.py joint 0 18
+[25 s] parity 0 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 1} 0
+[25 s] parity 0 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[25 s] parity 0 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 39
+[26 s] parity 0 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 1} 0
+[26 s] parity 1 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[26 s] parity 1 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[27 s] parity 1 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 1} 41
+[27 s] parity 1 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[27 s] parity 2 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[28 s] parity 2 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[28 s] parity 2 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[28 s] parity 2 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[30 s] parity 3 fields 64 extra L odd 1 F and forces, 25 on | {'answer': 'set', 'cuts': {'force': 6}, 's': 2} 35
+[31 s] parity 3 fields 64 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 43
+[31 s] parity 3 fields 64 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 52
+[121 s] parity 3 fields 64 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'set', 'cuts': {'force': 7, 'mass': 3}, 's': 90} 31
+[122 s] parity 4 fields 72 extra L odd 0 F and forces, 25 on | {'answer': 'set', 'cuts': {'force': 4}, 's': 1} 34
+[122 s] parity 4 fields 72 extra L odd 0 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 61
+[122 s] parity 4 fields 72 extra L odd 0 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 61
+[130 s] parity 4 fields 72 extra L odd 0 and every extra pair heavy, 25 on | {'answer': 'set', 'cuts': {'force': 4}, 's': 8} 34
+[130 s] parity 5 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[131 s] parity 5 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[131 s] parity 5 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 32
+[131 s] parity 5 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[131 s] parity 6 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[131 s] parity 6 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[132 s] parity 6 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[132 s] parity 6 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[132 s] parity 7 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[132 s] parity 7 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[133 s] parity 7 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[133 s] parity 7 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[134 s] parity 8 fields 64 extra L odd 1 F and forces, 25 on | {'answer': 'set', 'cuts': {'force': 3}, 's': 2} 34
+[134 s] parity 8 fields 64 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 43
+[135 s] parity 8 fields 64 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 52
+[280 s] parity 8 fields 64 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'set', 'cuts': {'force': 4, 'mass': 15}, 's': 146} 31
+[280 s] parity 9 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[280 s] parity 9 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[281 s] parity 9 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[281 s] parity 9 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[281 s] parity 10 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[281 s] parity 10 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[281 s] parity 10 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[281 s] parity 10 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[281 s] parity 11 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[282 s] parity 11 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[282 s] parity 11 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[282 s] parity 11 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[285 s] parity 12 fields 64 extra L odd 1 F and forces, 25 on | {'answer': 'set', 'cuts': {'force': 5}, 's': 3} 34
+[285 s] parity 12 fields 64 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 43
+[285 s] parity 12 fields 64 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 52
+[440 s] parity 12 fields 64 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'open', 'cuts': {'force': 5, 'mass': 15}, 's': 155} 0
+[440 s] parity 13 fields 64 extra L odd 2 F and forces, 25 on | {'answer': 'set', 'cuts': {}, 's': 0} 35
+[440 s] parity 13 fields 64 extra L odd 2 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 60
+[440 s] parity 13 fields 64 extra L odd 2 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 60
+[447 s] parity 13 fields 64 extra L odd 2 and every extra pair heavy, 25 on | {'answer': 'set', 'cuts': {}, 's': 6} 35
+[447 s] parity 14 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[447 s] parity 14 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[447 s] parity 14 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[448 s] parity 14 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[448 s] parity 15 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[448 s] parity 15 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[448 s] parity 15 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 37
+[448 s] parity 15 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[448 s] parity 16 fields 56 extra L odd 1 F and forces, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[448 s] parity 16 fields 56 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {}, 's': 0} 31
+[449 s] parity 16 fields 56 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {}, 's': 0} 41
+[449 s] parity 16 fields 56 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'none, proved', 'cuts': {'force': 2}, 's': 0} 0
+[450 s] parity 17 fields 64 extra L odd 1 F and forces, 25 on | {'answer': 'set', 'cuts': {'force': 3}, 's': 1} 34
+[450 s] parity 17 fields 64 extra L odd 1 the same, two components of a hidden multiplet may be on | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 42
+[450 s] parity 17 fields 64 extra L odd 1 the same with 25 free | {'answer': 'set', 'cuts': {'force': 1}, 's': 0} 52
+[632 s] parity 17 fields 64 extra L odd 1 and every extra pair heavy, 25 on | {'answer': 'open', 'cuts': {'force': 3, 'mass': 15}, 's': 181} 0
+#### build_stairs56.py vacuum 5 0.00027 4
+[34 s] parity 3 | and every extra pair heavy, 25 on | values 31 ['25s0', '66s1', '78s1', '111s1', '112s1', '123s2', '133p2', '134p2', '135s2', '158p2', '159p2', '160s2', '164p2', '180p2', '181p2', '188p2', '197s2', '203p2', '210p2', '216p2', '217p2', '251p2', '252p2', '259p2', '262p2', '266s2', '267p2', '287s3', '301s3', '306s3', '309s3'] | F equations 4 rank of D 14
+[34 s]    seed 0 violation 3e-30 least X 1.1e-04 largest 3.78
+[35 s]    seed 1 violation 1e-30 least X 9.6e-07 largest 3.02
+[35 s]    seed 2 violation 4e-30 least X 1.7e-05 largest 4.58
+[35 s]    seed 3 violation 6e-30 least X 2.7e-04 largest 6.33
+[35 s] D of the whole hidden group 1e-14 forces left 40 X {'25s0': 0.0003, '66s1': 3.0113, '78s1': 0.0009, '111s1': 0.5304, '112s1': 0.4116, '123s2': 0.3548, '133p2': 0.2759, '134p2': 0.2429, '135s2': 0.0008, '158p2': 0.0276, '159p2': 0.1202, '160s2': 0.0001, '164p2': 3.78, '180p2': 0.0276, '181p2': 0.1202, '188p2': 1.1236, '197s2': 0.3653, '203p2': 0.0047, '210p2': 1.1236, '216p2': 0.2125, '217p2': 0.1273, '251p2': 1.8022, '252p2': 0.843, '259p2': 0.0047, '262p2': 0.0065, '266s2': 0.0001, '267p2': 3.2581, '287s3': 0.0065, '301s3': 1.2626, '306s3': 0.0163, '309s3': 1.6407}
+[37 s] orders {'(3,1) -2 even': [2, 4, 4], '(3,1) 1 even': [6], '(1,2) 3 odd': [4], '(1,2) 3 even': [1, 1, 1], '(1,1) 3 odd': [1, 2, 2, 4, 4, 4, 5, 5, 5, 6, 8, 8, 10, 12], '(1,1) 3 even': [2, 2, 2, 2, 3, 4, 4, 4, 5, 6, 6], '(1,2) 0 odd': [2, 2, 2, 2, 2, 2, 2, 2, 2, 2], '(1,2) 0 even': [2, 2, 2, 2, 2, 2]} lightest 1.1e+12 GeV
+[37 s] miss of the forces {'1e7': 1.31, '1e9': 2.31, '1e11': 3.6} proton ({'QQQL': (0.0, None), 'uude': (0.005386871236329272, 4), 'QQ~d': (0.034456883119836454, 4), 'QLd': (0.4653424976601452, 1), 'ue~d': (0.34608766481077474, 1), 'udd': (0.34608766481077474, 1)}, {'lightest even d pair': 822788552724041.8, 'least m_S (GeV)': {'direct': 1863224.606627678, 'exchange': 200520273.01338834}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.3286, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.3286, 0.0, 0.0] | longer terms {}
+   up Higgs 102s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.167, 0.0], [0.0, 0.0, 0.167], [0.0, 0.0, 0.0]] | singular [0.167, 0.167, 0.0] | longer terms {(4, 'not zero'): 5}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 2}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 1}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 1}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 2}
+   down Higgs 299s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.398], [0.0, 0.398, 0.0], [0.0, 0.0, 0.0]] | singular [0.398, 0.398, 0.0] | longer terms {(4, 'not zero'): 3, (4, 'zero'): 2}
+   lepton Higgs 232s2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.3286, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.3286, 0.0, 0.0] | longer terms {}
+   lepton Higgs 277p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.11, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.11, 0.0] | longer terms {(3, 'zero'): 2}
+   lepton Higgs 278p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.11, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.11, 0.0] | longer terms {(3, 'zero'): 1}
+   lepton Higgs 299s3 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.1471, 0.0], [0.0, 0.0, 0.1471], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.1471, 0.1471, 0.0] | longer terms {(4, 'not zero'): 5, (2, 'not zero'): 2}
+[38 s] Higgs mass matrix: exact to two values, longer terms counted
+[38 s] rows ['60s0', '102s1', '182p2', '183p2'] columns ['232s2', '277p2', '278p2', '299s3'] [[0.1726, 0.0578, 0.0542, 0.1276], [1.1237, 0.0, 0.0, 0.0], [0.0016, 0.0, 0.0289, 0.0], [0.0015, 0.0289, 0.0, 0.0]] rank 4 singular [1.13706, 0.14925, 0.0289, 0.02442] longer {('102s1', '277p2', 4): 2, ('102s1', '278p2', 4): 1, ('102s1', '299s3', 4): 3, ('182p2', '277p2', 4): 3, ('182p2', '278p2', 4): 2, ('182p2', '299s3', 4): 3, ('183p2', '277p2', 4): 2, ('183p2', '299s3', 4): 2}
+   entry 60s0 299s3 from 0.12761 to 0.0 | light H_u {60: 0.3422, 102: 0.0526, 182: 0.6419, 183: 0.6842} H_d {232: 0.0, 277: 0.0, 278: 0.0, 299: 1.0} | next pair 0.0289 | {'up': [0.93821, 0.111, 0.00648], ('up', 'share of the third Q in the heaviest'): 0.9999, 'down': [0.39797, 0.39797, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.14714, 0.14714, 0.0]}
+   entry 102s1 232s2 from 1.12365 to 0.0 | light H_u {60: 0.0, 102: 1.0, 182: 0.0, 183: 0.0} H_d {232: 0.5939, 277: 0.0303, 278: 0.0323, 299: 0.8033} | next pair 0.027 | {'up': [0.16702, 0.16702, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0, 'down': [0.31969, 0.31969, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.23117, 0.12231, 0.02634]}
+   entry 102s1 277p2 from 0.0 to 22.0308 | light H_u {60: 0.0, 102: 0.0013, 182: 0.0, 183: 1.0} H_d {232: 0.5939, 277: 0.0303, 278: 0.0323, 299: 0.8033} | next pair 0.0278 | {'up': [1.0, 0.003, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.31969, 0.31969, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.23117, 0.12231, 0.02634]}
+   entry 102s1 278p2 from 0.0 to 20.66966 | light H_u {60: 0.0, 102: 0.0014, 182: 1.0, 183: 0.0} H_d {232: 0.5939, 277: 0.0303, 278: 0.0323, 299: 0.8033} | next pair 0.0281 | {'up': [1.0, 0.003, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.31969, 0.31969, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.23117, 0.12231, 0.02634]}
+   entry 102s1 299s3 from 0.0 to 0.83083 | light H_u {60: 0.3422, 102: 0.0526, 182: 0.6419, 183: 0.6842} H_d {232: 0.5939, 277: 0.0303, 278: 0.0323, 299: 0.8033} | next pair 0.0289 | {'up': [0.93821, 0.111, 0.00648], ('up', 'share of the third Q in the heaviest'): 0.9999, 'down': [0.31969, 0.31969, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.23117, 0.12231, 0.02634]}
+   entry 182p2 278p2 from 0.0289 to 0.0 | light H_u {60: 0.0, 102: 0.0014, 182: 1.0, 183: 0.0} H_d {232: 0.0, 277: 0.0, 278: 0.9204, 299: 0.391} | next pair 0.0266 | {'up': [1.0, 0.003, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.15563, 0.15563, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.92217, 0.11646, 0.0]}
+   entry 182p2 299s3 from 0.0 to 0.06802 | light H_u {60: 0.3422, 102: 0.0526, 182: 0.6419, 183: 0.6842} H_d {232: 0.0, 277: 0.0, 278: 0.9204, 299: 0.391} | next pair 0.0376 | {'up': [0.93821, 0.111, 0.00648], ('up', 'share of the third Q in the heaviest'): 0.9999, 'down': [0.15563, 0.15563, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.92217, 0.11646, 0.0]}
+   entry 183p2 277p2 from 0.0289 to 0.0 | light H_u {60: 0.0, 102: 0.0013, 182: 0.0, 183: 1.0} H_d {232: 0.0, 277: 0.9109, 278: 0.0, 299: 0.4125} | next pair 0.0269 | {'up': [1.0, 0.003, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.16418, 0.16418, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.91296, 0.11717, 0.0]}
+   entry 183p2 299s3 from 0.0 to 0.06382 | light H_u {60: 0.3422, 102: 0.0526, 182: 0.6419, 183: 0.6842} H_d {232: 0.0, 277: 0.9109, 278: 0.0, 299: 0.4125} | next pair 0.0359 | {'up': [0.93821, 0.111, 0.00648], ('up', 'share of the third Q in the heaviest'): 0.9999, 'down': [0.16418, 0.16418, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.91296, 0.11717, 0.0]}
+[38 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {66: 1, 111: 1, 134: 1, 164: 1, 203: 1, 259: 1, 267: 1}, (220, 141): {66: 1, 111: 2, 133: 1, 164: 2, 188: 1, 203: 1, 210: 1, 259: 1, 267: 2, 306: 1}, (221, 132): {66: 1, 164: 1, 203: 1, 259: 1, 267: 1, 301: 1}, (221, 140): {66: 1, 111: 1, 133: 1, 164: 1, 203: 1, 259: 1, 267: 1}, (221, 141): {66: 1, 111: 1, 134: 1, 164: 1, 203: 1, 259: 1, 267: 1}}
+[38 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {25: 1, 66: 1, 133: 1, 164: 1, 262: 1, 267: 1, 287: 1}, (220, 140): {66: 1, 111: 2, 133: 1, 164: 2, 188: 1, 203: 1, 210: 1, 259: 1, 267: 2, 306: 1}, (220, 141): {66: 1, 111: 1, 133: 1, 164: 1, 203: 1, 259: 1, 267: 1}, (221, 132): {25: 1}, (221, 140): {66: 1, 111: 1, 134: 1, 164: 1, 203: 1, 259: 1, 267: 1}, (221, 141): {66: 1, 111: 1, 112: 1, 133: 1, 164: 2, 188: 1, 203: 1, 210: 1, 259: 1, 267: 2, 301: 1}}
+[38 s] D = 0 alone: free sizes 17 range of X25 [1e-06, 'no limit'] least X {'66s1': 3.0, '164p2': 3.0}
+[38 s] F equations {'208s2': [['111s1', '306s3'], ['112s1', '301s3'], ['217p2', '267p2']], '257s2': [['158p2', '181p2'], ['159p2', '180p2']], '293s3': [['78s1', '197s2'], ['112s1', '135s2']], '294s3': [['25s0', '309s3'], ['111s1', '135s2']]}
+[38 s] F equations with terms of four values that are not zero {}
+[38 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py exact-zero test of the long up and down terms of set 5
+(221, 140, 182) values: (by charges, not zero) {7: (1, 1), 8: (1, 1)}
+(220, 140, 182) values: (by charges, not zero) {7: (2, 2), 8: (1, 1)}
+(221, 132, 182) values: (by charges, not zero) {6: (1, 1), 7: (4, 4), 8: (1, 1)}
+(220, 141, 183) values: (by charges, not zero) {7: (1, 1), 8: (1, 1)}
+(221, 141, 183) values: (by charges, not zero) {}
+(220, 132, 183) values: (by charges, not zero) {7: (1, 1)}
+(269, 8, 277) values: (by charges, not zero) {}
+(269, 42, 277) values: (by charges, not zero) {7: (1, 1), 8: (1, 1)}
+(269, 43, 277) values: (by charges, not zero) {8: (1, 1)}
+(269, 8, 278) values: (by charges, not zero) {4: (1, 1)}
+(269, 42, 278) values: (by charges, not zero) {}
+(269, 43, 278) values: (by charges, not zero) {7: (1, 1), 8: (1, 1)}
+(269, 8, 299) values: (by charges, not zero) {4: (1, 1), 7: (2, 2), 8: (3, 3)}
+(269, 42, 299) values: (by charges, not zero) {7: (2, 2), 8: (3, 3)}
+(269, 43, 299) values: (by charges, not zero) {7: (4, 4)}
+(269, 8, 232) values: (by charges, not zero) {5: (1, 1)}
+(269, 42, 232) values: (by charges, not zero) {7: (1, 1), 8: (1, 1)}
+(269, 43, 232) values: (by charges, not zero) {8: (1, 1)}
+#### build_stairs56.py vacuum 14 0.00027 6
+[33 s] parity 8 | and every extra pair heavy, 25 on | values 31 ['25s0', '66s1', '78s1', '110s1', '112s1', '123s2', '133p2', '134p2', '135s2', '158p2', '159p2', '160s2', '168p2', '180p2', '181p2', '188p2', '197s2', '199p2', '210p2', '218p2', '219p2', '251p2', '252p2', '258p2', '263p2', '266s2', '267p2', '283s3', '302s3', '306s3', '308s3'] | F equations 4 rank of D 14
+[34 s]    seed 0 violation 2e-30 least X 6.7e-07 largest 3.80
+[34 s]    seed 1 violation 2e-30 least X 3.3e-07 largest 3.00
+[34 s]    seed 2 violation 1e-29 least X 1.6e-05 largest 4.70
+[34 s]    seed 3 violation 6e-30 least X 2.7e-04 largest 6.15
+[35 s]    seed 4 violation 2e-30 least X 4.9e-07 largest 3.66
+[35 s]    seed 5 violation 6e-30 least X 3.0e-05 largest 3.43
+[35 s] D of the whole hidden group 9e-15 forces left 40 X {'25s0': 0.0003, '66s1': 3.2639, '78s1': 0.0, '110s1': 1.9424, '112s1': 0.1582, '123s2': 0.8561, '133p2': 1.5426, '134p2': 0.4799, '135s2': 0.0002, '158p2': 0.9309, '159p2': 0.0639, '160s2': 0.0219, '168p2': 3.4347, '180p2': 0.9309, '181p2': 0.0639, '188p2': 1.0487, '197s2': 0.9247, '199p2': 0.161, '210p2': 1.0487, '218p2': 0.004, '219p2': 0.0078, '251p2': 0.8845, '252p2': 1.2595, '258p2': 0.0811, '263p2': 0.161, '266s2': 0.0219, '267p2': 3.3946, '283s3': 0.0811, '302s3': 0.141, '306s3': 0.0007, '308s3': 1.2584}
+[37 s] orders {'(3,1) -2 even': [2, 5, 5], '(3,1) 1 even': [5], '(1,2) 3 odd': [4], '(1,2) 3 even': [1, 2, 4], '(1,1) 3 odd': [1, 2, 2, 4, 4, 4, 5, 5, 5, 6, 8, 8, 10, 12], '(1,1) 3 even': [2, 2, 2, 2, 3, 4, 4, 4, 5, 6, 6], '(1,2) 0 odd': [2, 2, 2, 2, 2, 2, 2, 2, 2, 2], '(1,2) 0 even': [2, 2, 2, 2, 2, 2]} lightest 2.0e+12 GeV
+[37 s] miss of the forces {'1e7': 0.9, '1e9': 1.91, '1e11': 3.19} proton ({'QQQL': (0.0, None), 'uude': (0.005093391265460852, 4), 'QQ~d': (0.03056801201778544, 4), 'QLd': (0.4749837309520096, 1), 'ue~d': (0.2893223712679008, 1), 'udd': (0.2893223712679008, 1)}, {'lightest even d pair': 1117126239569339.4, 'least m_S (GeV)': {'direct': 1811759.0249413124, 'exchange': 143862358.7272989}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.3354, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.3354, 0.0, 0.0] | longer terms {}
+   up Higgs 100s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.3196, 0.0], [0.0, 0.0, 0.3196], [0.0, 0.0, 0.0]] | singular [0.3196, 0.3196, 0.0] | longer terms {(4, 'not zero'): 5}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 2}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 1}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 1}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 2}
+   down Higgs 299s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.4143], [0.0, 0.4143, 0.0], [0.0, 0.0, 0.0]] | singular [0.4143, 0.4143, 0.0] | longer terms {(4, 'not zero'): 3, (4, 'zero'): 2}
+   lepton Higgs 232s2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.3354, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.3354, 0.0, 0.0] | longer terms {}
+   lepton Higgs 277p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.175, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.175, 0.0] | longer terms {(3, 'zero'): 2}
+   lepton Higgs 278p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.175, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.175, 0.0] | longer terms {(3, 'zero'): 1}
+   lepton Higgs 299s3 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.0912, 0.0], [0.0, 0.0, 0.0912], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.0912, 0.0912, 0.0] | longer terms {(4, 'not zero'): 5, (2, 'not zero'): 2}
+[38 s] Higgs mass matrix: exact to two values, longer terms counted
+[38 s] rows ['60s0', '100s1', '182p2', '183p2'] columns ['232s2', '277p2', '278p2', '299s3'] [[0.4165, 0.2174, 0.1213, 0.0259], [0.3755, 0.0, 0.0, 0.0], [0.0037, 0.0, 0.0132, 0.0], [0.0021, 0.0132, 0.0, 0.0]] rank 4 singular [0.59339, 0.15889, 0.01323, 0.00136] longer {('100s1', '277p2', 4): 2, ('100s1', '278p2', 4): 1, ('100s1', '299s3', 4): 3, ('182p2', '277p2', 4): 3, ('182p2', '278p2', 4): 2, ('182p2', '299s3', 4): 3, ('183p2', '277p2', 4): 2, ('183p2', '299s3', 4): 2}
+   entry 60s0 299s3 from 0.02586 to 0.0 | light H_u {60: 0.053, 100: 0.0587, 182: 0.4856, 183: 0.8706} H_d {232: 0.0, 277: 0.0, 278: 0.0, 299: 1.0} | next pair 0.0132 | {'up': [0.99704, 0.02241, 0.013], ('up', 'share of the third Q in the heaviest'): 0.9996, 'down': [0.41433, 0.41433, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.09123, 0.09123, 0.0]}
+   entry 100s1 232s2 from 0.37554 to 0.0 | light H_u {60: 0.0, 100: 1.0, 182: 0.0, 183: 0.0} H_d {232: 0.0619, 277: 0.0097, 278: 0.0174, 299: 0.9979} | next pair 0.0109 | {'up': [0.31962, 0.31962, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0, 'down': [0.41345, 0.41345, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.09518, 0.09138, 0.00378]}
+   entry 100s1 277p2 from 0.0 to 2.39708 | light H_u {60: 0.0, 100: 0.0055, 182: 0.0, 183: 1.0} H_d {232: 0.0619, 277: 0.0097, 278: 0.0174, 299: 0.9979} | next pair 0.0125 | {'up': [0.99999, 0.00347, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.41345, 0.41345, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.09518, 0.09138, 0.00378]}
+   entry 100s1 278p2 from 0.0 to 1.33703 | light H_u {60: 0.0, 100: 0.0099, 182: 1.0, 183: 0.0} H_d {232: 0.0619, 277: 0.0097, 278: 0.0174, 299: 0.9979} | next pair 0.0117 | {'up': [0.99996, 0.00435, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.41345, 0.41345, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.09518, 0.09138, 0.00378]}
+   entry 100s1 299s3 from 0.0 to 0.02331 | light H_u {60: 0.053, 100: 0.0587, 182: 0.4856, 183: 0.8706} H_d {232: 0.0619, 277: 0.0097, 278: 0.0174, 299: 0.9979} | next pair 0.0132 | {'up': [0.99704, 0.02241, 0.013], ('up', 'share of the third Q in the heaviest'): 0.9996, 'down': [0.41345, 0.41345, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.09518, 0.09138, 0.00378]}
+   entry 182p2 278p2 from 0.01323 to 0.0 | light H_u {60: 0.0, 100: 0.0099, 182: 1.0, 183: 0.0} H_d {232: 0.0, 277: 0.0, 278: 0.2085, 299: 0.978} | next pair 0.0065 | {'up': [0.99996, 0.00435, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.40522, 0.40522, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.22682, 0.0964, 0.0]}
+   entry 182p2 299s3 from 0.0 to 0.00282 | light H_u {60: 0.053, 100: 0.0587, 182: 0.4856, 183: 0.8706} H_d {232: 0.0, 277: 0.0, 278: 0.2085, 299: 0.978} | next pair 0.0135 | {'up': [0.99704, 0.02241, 0.013], ('up', 'share of the third Q in the heaviest'): 0.9996, 'down': [0.40522, 0.40522, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.22682, 0.0964, 0.0]}
+   entry 183p2 277p2 from 0.01323 to 0.0 | light H_u {60: 0.0, 100: 0.0055, 182: 0.0, 183: 1.0} H_d {232: 0.0, 277: 0.1181, 278: 0.0, 299: 0.993} | next pair 0.0116 | {'up': [0.99999, 0.00347, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.41143, 0.41143, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.14884, 0.09292, 0.0]}
+   entry 183p2 299s3 from 0.0 to 0.00157 | light H_u {60: 0.053, 100: 0.0587, 182: 0.4856, 183: 0.8706} H_d {232: 0.0, 277: 0.1181, 278: 0.0, 299: 0.993} | next pair 0.0132 | {'up': [0.99704, 0.02241, 0.013], ('up', 'share of the third Q in the heaviest'): 0.9996, 'down': [0.41143, 0.41143, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.14884, 0.09292, 0.0]}
+[38 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {66: 1, 110: 1, 134: 1, 168: 1, 199: 1, 263: 1, 267: 1}, (220, 141): {66: 1, 110: 2, 133: 1, 168: 2, 188: 1, 199: 1, 210: 1, 263: 1, 267: 2, 306: 1}, (221, 132): {66: 1, 168: 1, 199: 1, 263: 1, 267: 1, 302: 1}, (221, 140): {66: 1, 110: 1, 133: 1, 168: 1, 199: 1, 263: 1, 267: 1}, (221, 141): {66: 1, 110: 1, 134: 1, 168: 1, 199: 1, 263: 1, 267: 1}}
+[38 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {25: 1, 66: 1, 133: 1, 168: 1, 258: 1, 267: 1, 283: 1}, (220, 140): {66: 1, 110: 2, 133: 1, 168: 2, 188: 1, 199: 1, 210: 1, 263: 1, 267: 2, 306: 1}, (220, 141): {66: 1, 110: 1, 133: 1, 168: 1, 199: 1, 263: 1, 267: 1}, (221, 132): {25: 1}, (221, 140): {66: 1, 110: 1, 134: 1, 168: 1, 199: 1, 263: 1, 267: 1}, (221, 141): {66: 1, 78: 1, 110: 1, 133: 1, 168: 2, 188: 1, 210: 1, 258: 1, 267: 3, 283: 1}}
+[38 s] D = 0 alone: free sizes 17 range of X25 [1e-06, 'no limit'] least X {'66s1': 3.0, '168p2': 3.0}
+[38 s] F equations {'209s2': [['110s1', '306s3'], ['112s1', '302s3'], ['219p2', '267p2']], '257s2': [['158p2', '181p2'], ['159p2', '180p2']], '293s3': [['78s1', '197s2'], ['112s1', '135s2']], '295s3': [['25s0', '308s3'], ['110s1', '135s2']]}
+[38 s] F equations with terms of four values that are not zero {}
+[38 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py vacuum 22 0.00027 6
+[34 s] parity 13 | and every extra pair heavy, 25 on | values 35 ['25s0', '75s1', '103s1', '123s2', '128p2', '129p2', '133p2', '134p2', '135s2', '163s2', '164p2', '165p2', '174p2', '175p2', '187s2', '188p2', '189p2', '193p2', '194p2', '196s2', '197s2', '209s2', '210p2', '211p2', '214s2', '215s2', '216p2', '217p2', '246s2', '248s2', '251p2', '252p2', '257s2', '283s3', '288s3'] | F equations 3 rank of D 14
+[34 s]    seed 0 violation 1e-30 least X 2.7e-04 largest 2.57
+[34 s]    seed 1 violation 7e-31 least X 1.7e-04 largest 2.78
+[35 s]    seed 2 violation 3e-30 least X 2.7e-04 largest 5.79
+[35 s]    seed 3 violation 3e-30 least X 5.2e-05 largest 2.79
+[35 s]    seed 4 violation 6e-30 least X 2.7e-04 largest 4.76
+[35 s]    seed 5 violation 7e-31 least X 1.0e-04 largest 3.75
+[35 s] D of the whole hidden group 1e-14 forces left 40 X {'25s0': 0.0003, '75s1': 0.0167, '103s1': 0.0896, '123s2': 2.5711, '128p2': 0.3492, '129p2': 0.5816, '133p2': 0.0118, '134p2': 0.008, '135s2': 1.7096, '163s2': 0.105, '164p2': 0.2405, '165p2': 1.0506, '174p2': 1.4675, '175p2': 0.5226, '187s2': 0.0719, '188p2': 0.0147, '189p2': 0.0617, '193p2': 0.8508, '194p2': 1.819, '196s2': 0.586, '197s2': 0.4204, '209s2': 0.1615, '210p2': 0.0147, '211p2': 0.0617, '214s2': 1.0099, '215s2': 0.105, '216p2': 0.4335, '217p2': 0.8743, '246s2': 0.586, '248s2': 0.0097, '251p2': 1.1625, '252p2': 1.9362, '257s2': 0.7099, '283s3': 1.8357, '288s3': 1.7294}
+[35 s] orders {'(3,1) -2 even': [2, 2, 2], '(3,1) 1 odd': [6], '(1,2) 3 odd': [2, 6], '(1,2) 3 even': [1, 2], '(1,1) 3 odd': [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 4, 4], '(1,1) 3 even': [1, 1, 2, 2, 2, 2, 2, 3, 3, 4, 5, 5, 6], '(1,2) 0 odd': [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], '(1,2) 0 even': [2, 2, 6, 6]} lightest 1.1e+11 GeV
+[36 s] miss of the forces {'1e7': 0.0, '1e9': 0.77, '1e11': 1.73} proton ({'QQQL': (0.010667118752086943, 4), 'uude': (0.007035979623598951, 5), 'QQ~d': (0.3123036005344287, 1), 'QLd': (0.21721378925976667, 1), 'ue~d': (0.4133776451979461, 1), 'udd': (0.4133776451979461, 1)}, {'lightest even d pair': 4998355048739736.0, 'least m_S (GeV)': {'direct': 2621926.292830295, 'exchange': 97173920.10521346}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.1534, 0.0], [0.0, 0.0, 0.1534], [0.0, 0.0, 0.0]] | singular [0.1534, 0.1534, 0.0] | longer terms {(4, 'not zero'): 11}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(4, 'not zero'): 9, (3, 'not zero'): 3, (3, 'zero'): 4, (4, 'zero'): 1}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 4, (3, 'not zero'): 4, (4, 'not zero'): 7, (4, 'zero'): 1}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.1316, 0.2205]] | singular [0.2568, 0.0, 0.0] | longer terms {(4, 'zero'): 9, (4, 'not zero'): 13}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.1829, 0.0, 0.1316], [0.0, 0.1316, 0.2205], [0.0, 0.0, 0.0]] | singular [0.2972, 0.1684, 0.0] | longer terms {(4, 'not zero'): 19, (4, 'zero'): 5}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.3118, 0.0], [0.1829, 0.0, 0.1316], [0.0, 0.0, 0.0]] | singular [0.3118, 0.2253, 0.0] | longer terms {(4, 'not zero'): 14, (4, 'zero'): 4}
+   lepton Higgs 232s2 rows [15, 16, 213, 291, 298] columns [234, 244, 245] | y / g [[0.0, 0.1534, 0.0], [0.0, 0.0, 0.1534], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.1534, 0.1534, 0.0] | longer terms {(4, 'zero'): 1, (4, 'not zero'): 8, (3, 'zero'): 3, (3, 'not zero'): 2}
+   lepton Higgs 277p2 rows [15, 16, 213, 291, 298] columns [234, 244, 245] | y / g [[0.118, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.118, 0.0] | longer terms {(4, 'not zero'): 12, (4, 'zero'): 1, (3, 'zero'): 1}
+   lepton Higgs 278p2 rows [15, 16, 213, 291, 298] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.118, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.118, 0.0] | longer terms {(4, 'not zero'): 9, (4, 'zero'): 1, (3, 'zero'): 1}
+[40 s] Higgs mass matrix: exact to two values, longer terms counted
+[40 s] rows ['60s0', '182p2', '183p2'] columns ['232s2', '277p2', '278p2'] [[0.0, 0.0128, 0.0106], [0.0003, 0.0, 1.3075], [0.0003, 1.3075, 0.0]] rank 2 singular [1.30764, 1.30753, 0.0] longer {}
+   entry 60s0 232s2 from 0.0 to 0.0 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 60s0 277p2 from 0.01282 to 0.01282 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 60s0 278p2 from 0.01056 to 0.01056 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 182p2 232s2 from 0.00032 to 0.00032 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 182p2 277p2 from 0.0 to 0.0 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 182p2 278p2 from 1.30753 to 1.30753 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 183p2 232s2 from 0.00027 to 0.00027 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 183p2 277p2 from 1.30753 to 1.30753 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+   entry 183p2 278p2 from 0.0 to 0.0 | light H_u {60: 0.9999, 182: 0.0081, 183: 0.0098} H_d {232: 1.0, 277: 0.0002, 278: 0.0002} | next pair 1.3075 | {'up': [0.15388, 0.15335, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0068, 'down': [0.25679, 0.0001, 2e-05], ('down', 'share of the third Q in the heaviest'): 1.0, 'lepton': [0.15337, 0.15337, 0.0]}
+[40 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {128: 1, 193: 1, 251: 1}, (220, 141): {129: 1, 193: 1, 251: 1}, (221, 132): {25: 1, 123: 1, 133: 1, 194: 1, 283: 1, 288: 1}, (221, 140): {129: 1, 193: 1, 252: 1}, (221, 141): {128: 1, 193: 1, 251: 1}}
+[40 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {25: 1, 128: 1, 163: 1, 188: 1, 193: 1, 197: 1, 252: 1}, (220, 140): {129: 1, 193: 1, 251: 1}, (220, 141): {129: 1, 193: 1, 252: 1}, (221, 132): {25: 1}, (221, 140): {128: 1, 193: 1, 251: 1}, (221, 141): {128: 1, 193: 1, 252: 1}}
+[40 s] D = 0 alone: free sizes 21 range of X25 [1e-06, 'no limit'] least X {}
+[40 s] F equations {'122s2': [['128p2', '252p2'], ['129p2', '251p2']], '267p2': [['163s2', '189p2'], ['211p2', '215s2']], '268p2': [['163s2', '188p2'], ['210p2', '215s2']]}
+[40 s] F equations with terms of four values that are not zero {'123s2': {4: 1}, '133p2': {4: 1}, '194p2': {4: 1}, '195p2': {4: 1}, '283s3': {4: 1}, '284s3': {4: 1}, '288s3': {4: 1}}
+[40 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py vacuum 29 0 4
+[34 s] parity good | free all | values 30 ['27s0', '46s0', '74s1', '93s1', '103s1', '106s1', '110s1', '112s1', '121s2', '128p2', '129p2', '161s2', '164p2', '165p2', '194p2', '195p2', '202p2', '203p2', '216p2', '217p2', '248s2', '257s2', '262p2', '263p2', '266s2', '267p2', '268p2', '287s3', '289s3', '309s3'] | F equations 8 rank of D 13
+[35 s]    seed 0 violation 5e-30 least X 1.2e-05 largest 3.92
+[35 s]    seed 1 violation 3e-30 least X 1.1e-06 largest 3.96
+[35 s]    seed 2 violation 2e-30 least X 2.5e-05 largest 3.91
+[35 s]    seed 3 violation 5e-30 least X 7.4e-05 largest 3.90
+[35 s] D of the whole hidden group 9e-15 forces left 41 X {'27s0': 3.0061, '46s0': 3.2878, '74s1': 0.6642, '93s1': 0.201, '103s1': 3.2655, '106s1': 3.9007, '110s1': 3.2073, '112s1': 0.0011, '121s2': 0.1229, '128p2': 0.0613, '129p2': 0.0008, '161s2': 0.0002, '164p2': 0.0002, '165p2': 0.0018, '194p2': 0.0021, '195p2': 0.1629, '202p2': 0.0058, '203p2': 0.0001, '216p2': 0.0106, '217p2': 0.8267, '248s2': 0.1744, '257s2': 0.0164, '262p2': 0.1629, '263p2': 0.0021, '266s2': 3.3594, '267p2': 0.0393, '268p2': 3.0691, '287s3': 0.029, '289s3': 0.0003, '309s3': 3.0072}
+[35 s] factor of every value {'27s0': 0.398, '46s0': 0.416, '74s1': 0.187, '93s1': 0.103, '103s1': 0.415, '106s1': 0.453, '110s1': 0.411, '112s1': 0.008, '121s2': 0.08, '128p2': 0.057, '129p2': 0.006, '161s2': 0.004, '164p2': 0.003, '165p2': 0.01, '194p2': 0.01, '195p2': 0.093, '202p2': 0.017, '203p2': 0.002, '216p2': 0.024, '217p2': 0.209, '248s2': 0.096, '257s2': 0.029, '262p2': 0.093, '263p2': 0.01, '266s2': 0.42, '267p2': 0.045, '268p2': 0.402, '287s3': 0.039, '289s3': 0.004, '309s3': 0.398}
+[35 s] products that fix 25 9 sizes ['9.2e-07', '1.3e-09', '9.2e-07', '9.2e-07', '7.3e-07', '7.3e-07', '7.3e-07', '1.1e-09', '7.3e-07'] | 25 as a factor (coefficients of size 1, sum in quadrature) 2.15e-06 | charm step y / g = 1.71e-06
+[39 s] orders {'(3,1) -2 odd': [1, 1, 8], '(3,1) 1 even': [6], '(1,2) 3 odd': [5], '(1,2) 3 even': [1, 2, 6], '(1,1) 3 odd': [1, 1, 2, 2, 2, 3, 3, 4, 4, 5, 7, 8, 9], '(1,1) 3 even': [1, 1, 2, 2, 3, 4, 5, 6, 7, 7, 7, 9], '(1,2) 0 odd': [2, 2, 6, 6, 7, 7, 7, 7], '(1,2) 0 even': [5, 5, 5, 5, 7, 8, 11, 12]} lightest 3.4e+11 GeV
+[40 s] miss of the forces {'1e7': 2.39, '1e9': 3.77, '1e11': 4.86} proton ({'QQQL': (0.0023006185351891082, 6), 'uude': (0.0, None), 'QQ~d': (0.0, None), 'QLd': (0.0, None), 'ue~d': (0.0, None), 'udd': (0.0, None)}, {'lightest even d pair': None, 'least m_S (GeV)': {'direct': 1217640.8818660232, 'exchange': 0.0}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0361, 0.0233, 0.0], [0.3189, 0.0, 0.0233], [0.0, 0.0, 0.0]] | singular [0.3218, 0.0233, 0.0] | longer terms {(4, 'zero'): 1, (4, 'not zero'): 4}
+   up Higgs 100s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.4107, 0.0], [0.0, 0.0, 0.4107], [0.0, 0.0, 0.0]] | singular [0.4107, 0.4107, 0.0] | longer terms {(4, 'not zero'): 2}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 16, (4, 'zero'): 6}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 18, (4, 'zero'): 3}
+   down Higgs 17p0 rows [222, 223, 269] columns [8, 42, 43, 239, 240, 243] | y / g [[0.0, 0.0, 0.0, 0.451, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0361, 0.0233], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]] | singular [0.451, 0.043, 0.0] | longer terms {(4, 'not zero'): 3}
+   down Higgs 18p0 rows [222, 223, 269] columns [8, 42, 43, 239, 240, 243] | y / g [[0.0, 0.0, 0.0, 0.0, 0.0361, 0.0233], [0.0, 0.0, 0.0, 0.0361, 0.3189, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]] | singular [0.3229, 0.0235, 0.0] | longer terms {(4, 'not zero'): 5}
+   down Higgs 212s2 rows [222, 223, 269] columns [8, 42, 43, 239, 240, 243] | y / g [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 17, (4, 'zero'): 1}
+   down Higgs 292s3 rows [222, 223, 269] columns [8, 42, 43, 239, 240, 243] | y / g [[0.0, 0.0, 0.4529, 0.0, 0.0, 0.0], [0.0, 0.4529, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]] | singular [0.4529, 0.4529, 0.0] | longer terms {(4, 'not zero'): 7, (4, 'zero'): 1}
+   lepton Higgs 17p0 rows [233, 275, 276, 298] columns [234, 244, 245] | y / g [[0.0361, 0.0233, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0075, 0.0]] | singular [0.0432, 0.0063, 0.0] | longer terms {(4, 'not zero'): 4}
+   lepton Higgs 18p0 rows [233, 275, 276, 298] columns [234, 244, 245] | y / g [[0.3189, 0.0, 0.0233], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0075]] | singular [0.3197, 0.0075, 0.0] | longer terms {(4, 'not zero'): 7}
+   lepton Higgs 212s2 rows [233, 275, 276, 298] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 1.0, 0.0] | longer terms {(4, 'not zero'): 15, (4, 'zero'): 8}
+   lepton Higgs 292s3 rows [233, 275, 276, 298] columns [234, 244, 245] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+[43 s] Higgs mass matrix: exact to two values, longer terms counted
+[43 s] rows ['60s0', '100s1', '182p2', '183p2'] columns ['17p0', '18p0', '212s2', '292s3'] [[0.0, 0.0, 0.0, 0.0168], [0.0, 0.0, 0.0, 0.0], [0.0012, 0.0008, 0.0, 0.0], [0.0048, 0.0011, 0.0, 0.0]] rank 3 singular [0.01682, 0.00516, 0.0005, 0.0] longer {}
+   entry 100s1 212s2 from 0.0 to 0.0 | light H_u {60: 0.0, 100: 1.0, 182: 0.0, 183: 0.0} H_d {17: 0.0, 18: 0.0, 212: 1.0, 292: 0.0} | next pair 0.0005 | {'up': [0.41072, 0.41072, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0, 'down': [0.0, 0.0, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [1.0, 1.0, 0.0]}
+[43 s] F equations with terms of four values that are not zero {}
+[43 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.0 ; g 0.7236
+#### build_stairs56.py natural
+[23 s] parity 3 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[29 s] parity 3 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'set')]
+[31 s] parity 4 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[33 s] parity 4 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'set')]
+[36 s] parity 8 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[42 s] parity 8 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'set')]
+[46 s] parity 12 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[53 s] parity 12 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'set')]
+[54 s] parity 13 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[54 s] parity 13 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'none, proved'), (0.03, 'none, proved'), (0.3, 'none, proved'), (6.0, 'set')]
+[57 s] parity 17 values that weigh the Higgs of the top ['135s2'] free | largest X25 allowed: answer [(0.001, 'set')]
+[61 s] parity 17 values that weigh the Higgs of the top ['135s2'] off | largest X25 allowed: answer [(0.001, 'set')]
+#### build_stairs56.py pairing 13 135
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+[21 s]     {'answer': 'none, proved', 'cuts': {}, 's': 0}
+#### build_stairs56.py pairing 4 135
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 60s0 292s3 {1: [['289s3']]}
+   Higgs mass 60s0 299s3 {1: [['306s3']]}
+   Higgs mass 100s1 232s2 {1: [['302s3']]}
+   Higgs mass 102s1 232s2 {1: [['301s3']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+  step 3 values 32 lone F [] pairs without mass {'(3,1) -2 False': 1} 12 s
+  step 4 values 30 lone F [] pairs without mass {'(3,1) -2 False': 1} 27 s
+  step 6 values 33 lone F [] pairs without mass {} 35 s
+[56 s]    values 33 ['25s0', '66s1', '74s1', '111s1', '120s2', '123s2', '125p2', '128p2', '133p2', '134p2', '163s2', '164p2', '165p2', '174p2', '175p2', '187s2', '188p2', '189p2', '190p2', '193p2', '196s2', '197s2', '209s2', '210p2', '211p2', '214s2', '215s2', '216p2', '217p2', '246s2', '247s2', '257s2', '308s3']
+[56 s]     {'answer': 'set', 'cuts': {'force': 4, 'mass': 6}, 's': 35}
+#### build_stairs56.py pairing 3 135
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 60s0 299s3 {1: [['306s3']]}
+   Higgs mass 102s1 232s2 {1: [['301s3']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+  step 7 values 32 lone F [] pairs without mass {'(1,1) 3 True': 2, '(1,2) 0 True': 2} 59 s
+  step 8 values 28 lone F [] pairs without mass {} 65 s
+[86 s]    values 28 ['25s0', '66s1', '111s1', '112s1', '123s2', '133p2', '134p2', '158p2', '159p2', '162s2', '164p2', '180p2', '181p2', '188p2', '197s2', '201p2', '210p2', '216p2', '217p2', '251p2', '252p2', '258p2', '261p2', '264s2', '267p2', '286s3', '301s3', '306s3']
+[86 s]     {'answer': 'set', 'cuts': {'force': 7, 'mass': 6}, 's': 65}
+#### build_stairs56.py pairing 8 135
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 60s0 299s3 {1: [['306s3']]}
+   Higgs mass 100s1 232s2 {1: [['302s3']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+  step 9 values 32 lone F [] pairs without mass {'(1,1) 3 True': 2, '(1,2) 0 True': 2} 80 s
+  step 10 values 28 lone F [] pairs without mass {} 86 s
+[107 s]    values 28 ['25s0', '66s1', '110s1', '112s1', '123s2', '133p2', '134p2', '158p2', '159p2', '161s2', '169p2', '180p2', '181p2', '189p2', '197s2', '200p2', '211p2', '218p2', '219p2', '251p2', '252p2', '260p2', '263p2', '265s2', '268p2', '284s3', '302s3', '306s3']
+[107 s]     {'answer': 'set', 'cuts': {'force': 9, 'mass': 6}, 's': 86}
+#### build_stairs56.py vacuum 31 0.00027 8
+[34 s] parity 4 | every extra pair heavy, 25 on, off 135 | values 33 ['25s0', '66s1', '74s1', '111s1', '120s2', '123s2', '125p2', '128p2', '133p2', '134p2', '163s2', '164p2', '165p2', '174p2', '175p2', '187s2', '188p2', '189p2', '190p2', '193p2', '196s2', '197s2', '209s2', '210p2', '211p2', '214s2', '215s2', '216p2', '217p2', '246s2', '247s2', '257s2', '308s3'] | F equations 5 rank of D 14
+[34 s]    seed 0 violation 1e-29 least X 6.3e-46 largest 4.64
+[35 s]    seed 1 violation 2e-30 least X 7.8e-44 largest 3.96
+[35 s]    seed 2 violation 9e-30 least X 9.7e-36 largest 4.89
+[35 s]    seed 3 violation 3e-30 least X 2.9e-47 largest 4.13
+[35 s]    seed 4 violation 1e-30 least X 9.7e-31 largest 3.05
+[35 s]    seed 5 violation 2e-30 least X 1.2e-04 largest 3.50
+[36 s]    seed 6 violation 3e-30 least X 3.8e-31 largest 6.43
+[36 s]    seed 7 violation 3e-30 least X 3.4e-05 largest 4.10
+[36 s] D of the whole hidden group 8e-15 forces left 40 X {'25s0': 0.0003, '66s1': 1.5555, '74s1': 1.2408, '111s1': 0.8425, '120s2': 0.0494, '123s2': 3.4975, '125p2': 0.2594, '128p2': 0.1886, '133p2': 0.0418, '134p2': 0.2593, '163s2': 0.0432, '164p2': 0.4272, '165p2': 0.1436, '174p2': 0.1732, '175p2': 1.9706, '187s2': 0.3463, '188p2': 0.0077, '189p2': 0.0088, '190p2': 0.2594, '193p2': 0.1886, '196s2': 0.1875, '197s2': 1.7191, '209s2': 1.6007, '210p2': 0.0077, '211p2': 0.0088, '214s2': 0.0001, '215s2': 0.0432, '216p2': 0.2479, '217p2': 0.0218, '246s2': 0.7289, '247s2': 0.0494, '257s2': 0.241, '308s3': 0.555}
+[36 s] orders {'(3,1) -2 even': [2, 6, 6], '(3,1) 1 odd': [6], '(1,2) 3 even': [2, 4, 5, 5], '(1,1) 3 odd': [1, 1, 2, 2, 2, 2, 2, 2, 5, 5, 6, 6], '(1,1) 3 even': [1, 1, 2, 2, 2, 2, 2, 2, 2, 4, 5, 5, 6], '(1,2) 0 even': [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 4, 4, 5, 5]} lightest 2.6e+09 GeV
+[37 s] miss of the forces {'1e7': 1.95, '1e9': 3.0, '1e11': 3.96} proton ({'QQQL': (1.4238157373250148e-05, 6), 'uude': (0.0, None), 'QQ~d': (0.3618976575657593, 1), 'QLd': (0.33801548891759303, 1), 'ue~d': (0.4821310471397735, 1), 'udd': (0.4821310471397735, 1)}, {'lightest even d pair': 58575409373.92391, 'least m_S (GeV)': {'direct': 95790.80173747081, 'exchange': 33107296627.582905}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0894, 0.0], [0.0, 0.0, 0.0894], [0.0, 0.0, 0.0]] | singular [0.0894, 0.0894, 0.0] | longer terms {(4, 'not zero'): 8}
+   up Higgs 100s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 4}
+   up Higgs 102s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.2105, 0.0], [0.0, 0.0, 0.2105], [0.0, 0.0, 0.0]] | singular [0.2105, 0.2105, 0.0] | longer terms {(4, 'zero'): 4, (4, 'not zero'): 4}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(4, 'not zero'): 10, (4, 'zero'): 1, (3, 'zero'): 2}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(4, 'not zero'): 8, (4, 'zero'): 1, (3, 'zero'): 2}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.2555, 0.0757]] | singular [0.2665, 0.0, 0.0] | longer terms {(4, 'zero'): 3, (4, 'not zero'): 4}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.002, 0.0, 0.2555], [0.0, 0.2555, 0.0757], [0.0, 0.0, 0.0]] | singular [0.2962, 0.2204, 0.0] | longer terms {(4, 'not zero'): 21, (4, 'zero'): 5}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.1071, 0.0], [0.002, 0.0, 0.2555], [0.0, 0.0, 0.0]] | singular [0.2555, 0.1071, 0.0] | longer terms {(4, 'not zero'): 16, (4, 'zero'): 4}
+   down Higgs 292s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 4}
+   down Higgs 299s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.286], [0.0, 0.286, 0.0], [0.0, 0.0, 0.0]] | singular [0.286, 0.286, 0.0] | longer terms {(4, 'zero'): 4, (4, 'not zero'): 8}
+   lepton Higgs 232s2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.0, 0.0894, 0.0], [0.0, 0.0, 0.0894], [0.0, 0.0, 0.0]] | singular [0.0894, 0.0894, 0.0] | longer terms {(4, 'not zero'): 8}
+   lepton Higgs 277p2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.2387, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.2387, 0.0] | longer terms {(4, 'not zero'): 9, (4, 'zero'): 1, (3, 'zero'): 2}
+   lepton Higgs 278p2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.2387, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.2387, 0.0] | longer terms {(4, 'not zero'): 7, (4, 'zero'): 1, (3, 'zero'): 2}
+   lepton Higgs 292s3 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   lepton Higgs 299s3 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+[41 s] Higgs mass matrix: exact to two values, longer terms counted
+[41 s] rows ['60s0', '100s1', '102s1', '182p2', '183p2'] columns ['232s2', '277p2', '278p2', '292s3', '299s3'] [[0.0, 0.0488, 0.1215, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0], [0.0006, 0.0, 0.0, 0.0, 0.0], [0.0015, 0.0, 0.0, 0.0, 0.0]] rank 2 singular [0.13096, 0.00164, 0.0, 0.0, 0.0] longer {('182p2', '299s3', 4): 1, ('183p2', '299s3', 4): 1}
+   nothing moved by hand  | light H_u {60: 0.0, 100: 0.6495, 102: 0.4744, 182: 0.5515, 183: 0.2214} H_d {232: 0.0, 277: 0.0, 278: 0.0, 292: 1.0, 299: 0.0} | next pair 0.0 | {'up': [0.60258, 0.09987, 0.0], ('up', 'share of the third Q in the heaviest'): 0.9725, 'down': [0.0, 0.0, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.0, 0.0, 0.0]}
+[41 s] Higgs mass, least number of values by charges, to 24 {('60s0', '232s2'): 6, ('60s0', '277p2'): 2, ('60s0', '278p2'): 2, ('60s0', '292s3'): 8, ('60s0', '299s3'): 8, ('100s1', '232s2'): 6, ('100s1', '277p2'): 5, ('100s1', '278p2'): 5, ('100s1', '292s3'): 5, ('100s1', '299s3'): 5, ('102s1', '232s2'): 6, ('102s1', '277p2'): 5, ('102s1', '278p2'): 5, ('102s1', '292s3'): 5, ('102s1', '299s3'): 5, ('182p2', '232s2'): 2, ('182p2', '277p2'): 5, ('182p2', '278p2'): 5, ('182p2', '292s3'): 10, ('182p2', '299s3'): 4, ('183p2', '232s2'): 2, ('183p2', '277p2'): 5, ('183p2', '278p2'): 5, ('183p2', '292s3'): 10, ('183p2', '299s3'): 4}
+[41 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {25: 1, 163: 1, 188: 1, 257: 1}, (220, 141): {25: 1, 123: 1, 128: 1, 189: 1, 193: 1, 197: 1, 211: 2, 215: 1, 257: 1}, (221, 132): {25: 1, 123: 1, 125: 1, 189: 1, 190: 1, 197: 1, 210: 1}, (221, 140): {25: 1, 163: 1, 189: 1, 257: 1}, (221, 141): {25: 1, 210: 1, 215: 1, 257: 1}}
+[42 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {25: 1, 123: 1, 125: 1, 189: 1, 190: 1, 197: 1, 211: 1}, (220, 140): {25: 1, 123: 1, 128: 1, 189: 1, 193: 1, 197: 1, 211: 2, 215: 1, 257: 1}, (220, 141): {25: 1, 163: 1, 189: 1, 257: 1}, (221, 132): {25: 1}, (221, 140): {25: 1, 210: 1, 215: 1, 257: 1}, (221, 141): {25: 1, 123: 1, 125: 1, 189: 1, 190: 1, 197: 1, 210: 1, 211: 1, 215: 1, 257: 1}}
+[42 s] D = 0 alone: free sizes 19 range of X25 [1e-06, 'no limit'] least X {'123s2': 3.0}
+[42 s] F equations {'67s1': [['74s1', '174p2', '216p2'], ['74s1', '175p2', '217p2']], '267p2': [['163s2', '189p2'], ['211p2', '215s2']], '268p2': [['163s2', '188p2'], ['210p2', '215s2']], '289s3': [['66s1', '196s2'], ['111s1', '187s2']], '295s3': [['25s0', '308s3'], ['74s1', '214s2']]}
+[42 s] F equations with terms of four values that are not zero {}
+[42 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py vacuum 32 0.00027 8
+[34 s] parity 3 | every extra pair heavy, 25 on, off 135 | values 28 ['25s0', '66s1', '111s1', '112s1', '123s2', '133p2', '134p2', '158p2', '159p2', '162s2', '164p2', '180p2', '181p2', '188p2', '197s2', '201p2', '210p2', '216p2', '217p2', '251p2', '252p2', '258p2', '261p2', '264s2', '267p2', '286s3', '301s3', '306s3'] | F equations 2 rank of D 14
+[34 s]    seed 0 violation 2e-30 least X 4.7e-06 largest 3.44
+[34 s]    seed 1 violation 2e-30 least X 2.9e-08 largest 3.05
+[34 s]    seed 2 violation 2e-29 least X 2.7e-04 largest 4.60
+[35 s]    seed 3 violation 1e-30 least X 3.4e-07 largest 3.62
+[35 s]    seed 4 violation 5e-30 least X 2.7e-04 largest 3.89
+[35 s]    seed 5 violation 3e-30 least X 1.1e-04 largest 3.06
+[35 s]    seed 6 violation 1e-30 least X 4.9e-05 largest 3.89
+[35 s]    seed 7 violation 3e-30 least X 3.5e-09 largest 3.02
+[35 s] D of the whole hidden group 9e-15 forces left 40 X {'25s0': 0.0003, '66s1': 3.0271, '111s1': 2.0808, '112s1': 0.0064, '123s2': 1.0093, '133p2': 0.145, '134p2': 1.945, '158p2': 0.0075, '159p2': 0.0509, '162s2': 0.0042, '164p2': 3.0595, '180p2': 0.0075, '181p2': 0.0509, '188p2': 1.0459, '197s2': 2.018, '201p2': 0.0135, '210p2': 1.0459, '216p2': 0.0199, '217p2': 0.006, '251p2': 1.7549, '252p2': 0.2358, '258p2': 0.0094, '261p2': 0.0135, '264s2': 0.0042, '267p2': 1.1393, '286s3': 0.0094, '301s3': 0.9434, '306s3': 0.0001}
+[37 s] orders {'(3,1) -2 even': [2, 4, 4], '(3,1) 1 even': [6], '(1,2) 3 odd': [4], '(1,2) 3 even': [1, 2, 4], '(1,1) 3 odd': [1, 2, 4, 4, 5, 6, 6, 6, 6, 6, 8, 8, 8, 10], '(1,1) 3 even': [2, 2, 2, 4, 4, 4, 6, 6, 6, 6, 6], '(1,2) 0 odd': [2, 2, 2, 2, 2, 2, 2, 2, 2, 2], '(1,2) 0 even': [2, 2, 2, 2, 2, 2]} lightest 4.8e+11 GeV
+[37 s] miss of the forces {'1e7': 2.11, '1e9': 3.3, '1e11': 4.35} proton ({'QQQL': (0.0, None), 'uude': (0.0011785717917425873, 4), 'QQ~d': (0.0099038337735087, 5), 'QLd': (0.36622463082887957, 1), 'ue~d': (0.3415168368703955, 1), 'udd': (0.3415168368703955, 1)}, {'lightest even d pair': 52084212231492.195, 'least m_S (GeV)': {'direct': 871515.1376656644, 'exchange': 786457677.7374592}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.1943, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.1943, 0.0, 0.0] | longer terms {}
+   up Higgs 102s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.3308, 0.0], [0.0, 0.0, 0.3308], [0.0, 0.0, 0.0]] | singular [0.3308, 0.3308, 0.0] | longer terms {(4, 'not zero'): 5}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 2}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(3, 'zero'): 1}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   down Higgs 299s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.399], [0.0, 0.399, 0.0], [0.0, 0.0, 0.0]] | singular [0.399, 0.399, 0.0] | longer terms {(4, 'not zero'): 3, (4, 'zero'): 2}
+   lepton Higgs 232s2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.1943, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.1943, 0.0, 0.0] | longer terms {}
+   lepton Higgs 277p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.2586, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.2586, 0.0] | longer terms {(3, 'zero'): 2}
+   lepton Higgs 278p2 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.2586, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0]] | singular [1.0, 0.2586, 0.0] | longer terms {(3, 'zero'): 1}
+   lepton Higgs 299s3 rows [15, 16, 213, 291] columns [234, 244, 245] | y / g [[0.0, 0.0183, 0.0], [0.0, 0.0, 0.0183], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]] | singular [0.0183, 0.0183, 0.0] | longer terms {(4, 'not zero'): 5, (2, 'not zero'): 2}
+[38 s] Higgs mass matrix: exact to two values, longer terms counted
+[38 s] rows ['60s0', '102s1', '182p2', '183p2'] columns ['232s2', '277p2', '278p2', '299s3'] [[0.074, 0.0985, 0.3606, 0.0105], [0.9713, 0.0, 0.0, 0.0], [0.0011, 0.0, 0.0, 0.0], [0.0042, 0.0, 0.0, 0.0]] rank 2 singular [0.97461, 0.37271, 0.0, 0.0] longer {('102s1', '299s3', 4): 3, ('182p2', '277p2', 4): 3, ('182p2', '278p2', 4): 2, ('182p2', '299s3', 4): 1, ('183p2', '277p2', 4): 2, ('183p2', '299s3', 4): 1}
+   nothing moved by hand  | light H_u {60: 0.0, 102: 0.0009, 182: 0.9454, 183: 0.326} H_d {232: 0.0, 277: 0.0268, 278: 0.0304, 299: 0.9992} | next pair 0.0 | {'up': [1.0, 0.00301, 0.0], ('up', 'share of the third Q in the heaviest'): 1.0, 'down': [0.39869, 0.39869, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [0.04445, 0.02108, 0.0]}
+[38 s] Higgs mass, least number of values by charges, to 24 {('60s0', '232s2'): 2, ('60s0', '277p2'): 2, ('60s0', '278p2'): 2, ('60s0', '299s3'): 1, ('102s1', '232s2'): 1, ('102s1', '277p2'): 5, ('102s1', '278p2'): 5, ('102s1', '299s3'): 4, ('182p2', '232s2'): 2, ('182p2', '277p2'): 4, ('182p2', '278p2'): 4, ('182p2', '299s3'): 4, ('183p2', '232s2'): 2, ('183p2', '277p2'): 4, ('183p2', '278p2'): 4, ('183p2', '299s3'): 4}
+[38 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {66: 1, 111: 1, 134: 1, 164: 1, 201: 1, 261: 1, 267: 1}, (220, 141): {66: 1, 111: 1, 112: 1, 133: 1, 164: 2, 188: 1, 201: 1, 210: 1, 261: 1, 267: 2, 301: 1}, (221, 132): {66: 1, 164: 1, 201: 1, 261: 1, 267: 1, 301: 1}, (221, 140): {66: 1, 111: 1, 133: 1, 164: 1, 201: 1, 261: 1, 267: 1}, (221, 141): {66: 1, 111: 1, 134: 1, 164: 1, 201: 1, 261: 1, 267: 1}}
+[38 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {25: 1, 66: 1, 133: 1, 164: 1, 258: 1, 267: 1, 286: 1}, (220, 140): {66: 1, 111: 1, 112: 1, 133: 1, 164: 2, 188: 1, 201: 1, 210: 1, 261: 1, 267: 2, 301: 1}, (220, 141): {66: 1, 111: 1, 133: 1, 164: 1, 201: 1, 261: 1, 267: 1}, (221, 132): {25: 1}, (221, 140): {66: 1, 111: 1, 134: 1, 164: 1, 201: 1, 261: 1, 267: 1}, (221, 141): {66: 2, 111: 1, 133: 1, 134: 1, 164: 2, 201: 1, 258: 1, 261: 1, 267: 2, 286: 1}}
+[38 s] D = 0 alone: free sizes 14 range of X25 [1e-06, 'no limit'] least X {'66s1': 3.0, '111s1': 2.0, '164p2': 3.0, '197s2': 2.0}
+[38 s] F equations {'208s2': [['111s1', '306s3'], ['112s1', '301s3'], ['217p2', '267p2']], '257s2': [['158p2', '181p2'], ['159p2', '180p2']]}
+[39 s] F equations with terms of four values that are not zero {}
+[39 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py pairing 4 '135 133 134'
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 60s0 292s3 {1: [['289s3']]}
+   Higgs mass 60s0 299s3 {1: [['306s3']]}
+   Higgs mass 100s1 232s2 {1: [['302s3']]}
+   Higgs mass 102s1 232s2 {1: [['301s3']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+  step 4 values 29 lone F [] pairs without mass {'(3,1) -2 False': 1} 10 s
+  step 6 values 30 lone F [] pairs without mass {'(3,1) -2 False': 2} 24 s
+  step 7 values 30 lone F [] pairs without mass {} 30 s
+[52 s]    values 30 ['25s0', '74s1', '106s1', '110s1', '122s2', '123s2', '124p2', '127p2', '164p2', '165p2', '174p2', '175p2', '188p2', '189p2', '190p2', '195p2', '197s2', '210p2', '211p2', '214s2', '216p2', '217p2', '246s2', '248s2', '257s2', '267p2', '268p2', '289s3', '301s3', '308s3']
+[52 s]     {'answer': 'set', 'cuts': {'force': 5, 'mass': 6}, 's': 30}
+#### build_stairs56.py vacuum 34 0.00027 8
+[35 s] parity 4 | every extra pair heavy, 25 on, off 135 133 134 | values 30 ['25s0', '74s1', '106s1', '110s1', '122s2', '123s2', '124p2', '127p2', '164p2', '165p2', '174p2', '175p2', '188p2', '189p2', '190p2', '195p2', '197s2', '210p2', '211p2', '214s2', '216p2', '217p2', '246s2', '248s2', '257s2', '267p2', '268p2', '289s3', '301s3', '308s3'] | F equations 6 rank of D 14
+[35 s]    seed 0 violation 2e-30 least X 9.7e-50 largest 3.63
+[39 s]    seed 1 violation 7e-30 least X 1.4e-07 largest 3.29
+[39 s]    seed 2 violation 5e-30 least X 2.7e-04 largest 4.33
+[39 s]    seed 3 violation 1e-30 least X 2.7e-04 largest 3.27
+[40 s]    seed 4 violation 3e-30 least X 2.7e-04 largest 3.84
+[40 s]    seed 5 violation 3e-30 least X 5.3e-41 largest 3.06
+[40 s]    seed 6 violation 2e-30 least X 5.3e-05 largest 4.57
+[42 s]    seed 7 violation 1e-30 least X 7.7e-06 largest 4.37
+[42 s] D of the whole hidden group 9e-15 forces left 40 X {'25s0': 0.0003, '74s1': 0.4642, '106s1': 1.3547, '110s1': 0.5783, '122s2': 0.0129, '123s2': 3.2667, '124p2': 0.2275, '127p2': 0.0263, '164p2': 0.0045, '165p2': 0.262, '174p2': 1.4264, '175p2': 0.1404, '188p2': 0.1782, '189p2': 1.8114, '190p2': 0.2275, '195p2': 0.0263, '197s2': 0.8026, '210p2': 0.1782, '211p2': 1.8114, '214s2': 0.0005, '216p2': 0.1485, '217p2': 1.5088, '246s2': 0.5422, '248s2': 0.0129, '257s2': 0.0066, '267p2': 0.21, '268p2': 2.1337, '289s3': 0.0361, '301s3': 0.5422, '308s3': 0.8905}
+[44 s] orders {'(3,1) -2 even': [5, 5, 8], '(3,1) 1 odd': [6], '(1,2) 3 even': [1, 1, 4, 5], '(1,1) 3 odd': [1, 1, 1, 2, 2, 2, 2, 2, 5, 5, 5, 5], '(1,1) 3 even': [1, 1, 1, 2, 2, 2, 2, 2, 2, 4, 4, 5, 5], '(1,2) 0 even': [2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 5, 5, 7, 7, 8, 8]} lightest 2.4e+12 GeV
+[45 s] miss of the forces {'1e7': 0.12, '1e9': 1.2, '1e11': 2.23} proton ({'QQQL': (6.0151739801048615e-06, 6), 'uude': (0.0, None), 'QQ~d': (0.3079025608075173, 1), 'QLd': (0.3765816360387774, 1), 'ue~d': (0.4659524963059124, 1), 'udd': (0.4659524963059124, 1)}, {'lightest even d pair': 19152853209833.3, 'least m_S (GeV)': {'direct': 62261.70513456007, 'exchange': 1769461793.8640318}})
+   up Higgs 60s0 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0834, 0.0148, 0.0], [0.2659, 0.0, 0.0148], [0.0, 0.0, 0.0]] | singular [0.2791, 0.0148, 0.0] | longer terms {(4, 'not zero'): 4}
+   up Higgs 100s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.1744, 0.0], [0.0, 0.0, 0.1744], [0.0, 0.0, 0.0]] | singular [0.1744, 0.1744, 0.0] | longer terms {(4, 'zero'): 2}
+   up Higgs 102s1 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   up Higgs 182p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.003, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.003, 0.0] | longer terms {(4, 'not zero'): 8, (3, 'zero'): 1}
+   up Higgs 183p2 rows [220, 221, 270] columns [132, 140, 141] | y / g [[0.0, 0.0, 0.0], [0.003, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.003, 0.0] | longer terms {(4, 'not zero'): 6, (3, 'zero'): 1}
+   down Higgs 232s2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0682, 0.2174]] | singular [0.2278, 0.0, 0.0] | longer terms {(4, 'zero'): 3, (4, 'not zero'): 14}
+   down Higgs 277p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0041, 0.0, 0.0682], [0.0, 0.0682, 0.2174], [0.0, 0.0, 0.0]] | singular [0.237, 0.02, 0.0] | longer terms {(4, 'not zero'): 25, (4, 'zero'): 11}
+   down Higgs 278p2 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.3074, 0.0], [0.0041, 0.0, 0.0682], [0.0, 0.0, 0.0]] | singular [0.3074, 0.0683, 0.0] | longer terms {(4, 'not zero'): 27, (4, 'zero'): 8}
+   down Higgs 292s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0.0, 0.0, 0.2669], [0.0, 0.2669, 0.0], [0.0, 0.0, 0.0]] | singular [0.2669, 0.2669, 0.0] | longer terms {(4, 'not zero'): 7, (4, 'zero'): 3}
+   down Higgs 299s3 rows [222, 223, 269] columns [8, 42, 43] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {(4, 'not zero'): 2}
+   lepton Higgs 232s2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.0834, 0.0148, 0.0], [0.2659, 0.0, 0.0148], [0.0, 0.0, 0.0]] | singular [0.2791, 0.0148, 0.0] | longer terms {(4, 'not zero'): 8}
+   lepton Higgs 277p2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.1631, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]] | singular [1.0, 0.1631, 0.0] | longer terms {(4, 'not zero'): 2, (3, 'zero'): 1}
+   lepton Higgs 278p2 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0.0, 0.0, 0.0], [0.1631, 0.0, 0.0], [0.0, 1.0, 0.0]] | singular [1.0, 0.1631, 0.0] | longer terms {(4, 'not zero'): 2, (3, 'zero'): 1}
+   lepton Higgs 292s3 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+   lepton Higgs 299s3 rows [15, 16, 213] columns [234, 244, 245] | y / g [[0, 0, 0], [0, 0, 0], [0, 0, 0]] | singular [0.0, 0.0, 0.0] | longer terms {}
+[49 s] Higgs mass matrix: exact to two values, longer terms counted
+[49 s] rows ['60s0', '100s1', '102s1', '182p2', '183p2'] columns ['232s2', '277p2', '278p2', '292s3', '299s3'] [[0.0, 0.0, 0.0, 0.1901, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0], [0.7363, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0, 0.0]] rank 2 singular [0.73634, 0.1901, 0.0, 0.0, 0.0] longer {('182p2', '277p2', 4): 1, ('182p2', '278p2', 4): 1, ('182p2', '299s3', 4): 1, ('183p2', '277p2', 4): 1, ('183p2', '278p2', 4): 2, ('183p2', '299s3', 4): 1}
+   nothing moved by hand  | light H_u {60: 0.0, 100: 1.0, 102: 0.0, 182: 0.0, 183: 0.0} H_d {232: 0.0, 277: 1.0, 278: 0.0, 292: 0.0, 299: 0.0} | next pair 0.0 | {'up': [0.17441, 0.17441, 0.0], ('up', 'share of the third Q in the heaviest'): 0.0, 'down': [0.23702, 0.02002, 0.0], ('down', 'share of the third Q in the heaviest'): 0.0, 'lepton': [1.0, 0.16307, 0.0]}
+[49 s] Higgs mass, least number of values by charges, to 24 {('60s0', '232s2'): 5, ('60s0', '277p2'): 7, ('60s0', '278p2'): 7, ('60s0', '292s3'): 1, ('60s0', '299s3'): 11, ('100s1', '232s2'): 5, ('100s1', '277p2'): 5, ('100s1', '278p2'): 5, ('100s1', '292s3'): 5, ('100s1', '299s3'): 11, ('102s1', '232s2'): 1, ('102s1', '277p2'): 7, ('102s1', '278p2'): 7, ('102s1', '292s3'): None, ('102s1', '299s3'): 5, ('182p2', '232s2'): 8, ('182p2', '277p2'): 4, ('182p2', '278p2'): 4, ('182p2', '292s3'): 4, ('182p2', '299s3'): 4, ('183p2', '232s2'): 8, ('183p2', '277p2'): 4, ('183p2', '278p2'): 4, ('183p2', '292s3'): 7, ('183p2', '299s3'): 4}
+[49 s] third step, Higgs 182p2 least number of values by charges {(220, 132): {25: 1}, (220, 140): {74: 1, 106: 1, 216: 1, 257: 1}, (220, 141): {123: 1, 127: 1, 188: 1, 195: 1, 210: 1, 268: 1}, (221, 132): {74: 1, 106: 1, 217: 1, 267: 1}, (221, 140): {74: 1, 106: 1, 217: 1, 257: 1}, (221, 141): {74: 1, 106: 1, 216: 1, 257: 1}}
+[49 s] third step, Higgs 183p2 least number of values by charges {(220, 132): {74: 1, 106: 1, 217: 1, 268: 1}, (220, 140): {123: 1, 127: 1, 188: 1, 195: 1, 210: 1, 268: 1}, (220, 141): {74: 1, 106: 1, 217: 1, 257: 1}, (221, 132): {25: 1}, (221, 140): {74: 1, 106: 1, 216: 1, 257: 1}, (221, 141): {123: 1, 124: 1, 188: 1, 190: 1, 210: 1, 268: 1}}
+[49 s] D = 0 alone: free sizes 16 range of X25 [1e-06, 'no limit'] least X {'123s2': 3.0}
+[49 s] F equations {'67s1': [['74s1', '174p2', '216p2'], ['74s1', '175p2', '217p2']], '163s2': [['188p2', '268p2'], ['189p2', '267p2']], '186s2': [['110s1', '289s3'], ['164p2', '268p2'], ['165p2', '267p2']], '208s2': [['216p2', '268p2'], ['217p2', '267p2']], '215s2': [['210p2', '268p2'], ['211p2', '267p2']], '295s3': [['25s0', '308s3'], ['74s1', '214s2']]}
+[49 s] F equations with terms of four values that are not zero {}
+[49 s] one value: y / g = 1.5806 g / 2 pi sqrt X = 0.00299 ; g 0.7236
+#### build_stairs56.py pairing 4 '135 133 134 301 302'
+   Higgs mass 60s0 232s2 {2: [['133p2', '267p2'], ['134p2', '268p2']]}
+   Higgs mass 60s0 277p2 {2: [['133p2', '197s2']]}
+   Higgs mass 60s0 278p2 {2: [['134p2', '197s2']]}
+   Higgs mass 60s0 292s3 {1: [['289s3']]}
+   Higgs mass 60s0 299s3 {1: [['306s3']]}
+   Higgs mass 100s1 232s2 {1: [['302s3']]}
+   Higgs mass 102s1 232s2 {1: [['301s3']]}
+   Higgs mass 182p2 232s2 {2: [['25s0', '133p2']]}
+   Higgs mass 182p2 278p2 {1: [['135s2']]}
+   Higgs mass 183p2 232s2 {2: [['25s0', '134p2']]}
+   Higgs mass 183p2 277p2 {1: [['135s2']]}
+  step 4 values 31 lone F [] pairs without mass {'(3,1) -2 False': 2} 10 s
+  step 5 values 31 lone F [] pairs without mass {'(3,1) -2 False': 2} 18 s
+[46 s]     {'answer': 'none, proved', 'cuts': {'force': 12, 'mass': 6}, 's': 26}

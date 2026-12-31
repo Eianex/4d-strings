@@ -7,7 +7,7 @@
 
 # core-onecharge: ¿puede el mundo ser de 18 + 6?
 
-> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15040 a R15049. Programa repetido, misma salida. *Entra como heurístico, por debajo de lo propuesto, todo lo que cuelga de «la gravedad tira igual de todo giro» o del lazo completo (R15040, R15041, R15043 a R15045 y R15049):* core-partner es su lector hostil y no ha terminado. La ley no lo usa.
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15040 a R15049. Programa repetido, misma salida. *Entra como heurístico, por debajo de lo propuesto, todo lo que cuelga de «la gravedad tira igual de todo giro» o del lazo completo (R15040, R15041, R15043 a R15045 y R15049):* [core-partner](core-partner.md), segundo lector de la misma línea, ha confirmado las normas 6 y 1 y ha cerrado un hueco (un campo a medias entre los dos lados, sección 2). W pide el lazo completo; el gravitón solo no la da. *Propone además un camino que no necesita este choque* (R15082, heurístico, sin segundo lector). La ley no lo usa.
 
 ## Una página para el propietario
 

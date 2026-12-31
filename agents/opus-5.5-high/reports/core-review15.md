@@ -5,7 +5,7 @@
 
 # core-review15: segunda lectura de core-loop12 y de la ley en su tercera edición
 
-> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15060 a R15068. Programa repetido, misma salida. Las tres frases están ya en [core-law](core-law.md). La objeción a los círculos libres del 6 + 6 entra como nota heurística en R15062.
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15060 a R15068. Programa repetido, misma salida. *Corrección de [core-partner](core-partner.md) (R15085):* que la luz gire mitad y mitad en 18 + 6 no sale obligado; solo saldría si cada mitad del gravitón girara 1, y allí es falso. Las tres frases están ya en [core-law](core-law.md). La objeción a los círculos libres del 6 + 6 entra como nota heurística en R15062.
 
 ## Una página para el propietario
 

@@ -5,6 +5,8 @@
 
 # core-review17: lectura hostil de «el color no cabe»
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15160 a R15166. Programa repetido, misma salida. Sus siete correcciones están en el registro. *core-law.md no cambia por esto:* la premisa 3 sigue en la lista mientras el paso 1 sin ella (R15082) no tenga segundo lector.
+
 ## Una página para el propietario
 
 **La pregunta.** Para descartar un mundo de 8 dimensiones se usaba una frase que nadie ha medido. core-d8join dice que no hace falta. ¿Es verdad?

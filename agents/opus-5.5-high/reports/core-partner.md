@@ -7,6 +7,8 @@
 
 # core-partner: ¿basta la gravedad para fijar 24 y 12?
 
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15080 a R15090. Programa repetido, misma salida. *Entran como heurísticos, por debajo de lo propuesto, R15083, R15084, R15086 y R15087.* Un autor; lo está leyendo `core-review18` (R15180 a R15199). **La ley no lo usa y la premisa 3 no se quita.** Sobre D = 8, ver [core-review17](core-review17.md).
+
 ## Una página para el propietario
 
 **La pregunta.** Con los choques quedaban vivas dos parejas raras de lados, 18 + 6 y 6 + 6. Las quitaban el color y un lazo completo. ¿Puede quitarlas la gravedad sola?

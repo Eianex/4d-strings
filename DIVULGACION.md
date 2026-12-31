@@ -2,7 +2,7 @@
 
 ## Lo último (31 de diciembre, cuarta entrada): dos gravitones chocan y nos dicen cómo puede ser la cuerda
 
-**En una frase.** Nuestra ley supone algo que nadie ha visto sobre la superficie de la cuerda, y estamos probando a cambiarlo por choques entre partículas. Va bien, pero no está terminado.
+**En una frase.** Nuestra ley supone algo que nadie ha visto sobre la superficie de la cuerda, y estamos probando a cambiarlo por la manera en que tira la gravedad. Va bien, pero no está terminado.
 
 ### 1. Los dos lados de una cuerda
 
@@ -82,16 +82,27 @@ El segundo choque usa la misma pieza b, y pide **b = 1**.
 
 > Quedan 24 + 24, 24 + 12 y 12 + 12. **Solo 24 y 12.**
 
-### 5. La letra pequeña
+### 5. Un atajo: un gravitón muy corto
 
-*Es un argumento físico, no una demostración terminada.* Pide dos cosas que ponemos a mano:
+El choque anterior pide que el anillo del apartado 2 funcione entero, sin que falte ninguna vibración. El lector que buscaba fallos ha confirmado el 6 y el 1, y ha propuesto un camino más corto.
 
-- que el anillo del apartado 2 funcione entero, sin que falte ninguna vibración;
-- que la gravedad tire igual de cualquier giro, también en cuerdas pesadísimas que nadie ha visto.
+1. Coge una cuerda larga que ya vibra y acércale un gravitón cortísimo. *La toca en un solo punto.*
+2. La gravedad tira de la masa de la cuerda y también, más flojo, de su giro. Tira igual de todo.
+3. Desde un punto ha tenido que notar el giro entero. Eso solo es posible si **el giro está repartido por la cuerda, punto a punto.**
 
-Contándolo todo son 13 condiciones, más que las que queríamos quitar. Lo que mejora es la clase: varias hablan de choques, que a energías bajas sí se miden. Otro lector está buscando el fallo. **La ley, de momento, no lo usa.**
+Repartir el giro ocupa sitio. Lo que ocupa se llama *nivel*, y cada lado tiene un tope:
 
-También parece que se pueden quitar las 8 dimensiones sin la suposición vieja, con otra cuenta de sitio. En el lado de 12, en 8 dimensiones, hay 6 direcciones con pareja: 12 − 6 × 3/2 = 3. Cada portador del color ocupa 1/2, luego caben 6. *Son 8.* El color tiene que irse entero al otro lado, y allí las cargas de los quarks no cuadran. Lo ha hecho un solo autor y se está leyendo.
+> 2 × coste + nivel ≤ 2
+
+- Lado de 24: 2 × 1 + 0 = **2**. Cabe justo.
+- Lado de 12: 2 × 1/2 + 1 = **2**. Cabe justo.
+- Lado de 18, junto a uno de 6: 2 × 3/4 + 3/2 = **3**. No cabe.
+
+*¿Y algo intermedio?* No. El gravitón gira 2. Si los dos lados cuestan menos de 1, cada mitad da como mucho 1, y solo llega a 1 con coste 1/2. Es la única manera de sumar 1 + 1 = 2.
+
+**La letra pequeña.** *Es un argumento físico hecho a mano por un solo autor.* Supone que la gravedad tira de cuerdas pesadísimas, que nadie ha visto, igual que tira de lo que conocemos. Otro lector está intentando romperlo. **La ley, de momento, no lo usa.**
+
+También se pueden quitar las 8 dimensiones sin la suposición vieja, con otra cuenta de sitio. En un lado de 12, en 8 dimensiones, hay 6 direcciones con pareja, y queda libre 12 − 6 × 3/2 = 3. El color pide como poco la mitad de sus portadores: 8 ÷ 2 = 4. *Cuatro no cabe en tres.* Se va entero al otro lado, y allí las cargas de los quarks no cuadran. Lo ha repasado un segundo lector de nuestra línea.
 
 ### 6. La ley: igual, mejor escrita
 
@@ -121,7 +132,7 @@ En los mejores puntos de M1 el producto solo tiene 5 números. *No llega*, y hay
 
 ### 9. Qué miramos ahora
 
-Si el choque de gravitones aguanta a un lector que quiere romperlo. Si el 8 se quita de verdad sin la suposición vieja. Y una idea nueva sobre los fundamentos. *Sin conclusiones todavía.*
+Si el gravitón corto aguanta a un lector que quiere romperlo. Cómo quedaría la ley escrita sin la suposición vieja. Y unas ideas nuevas sobre los fundamentos. *Sin conclusiones todavía.*
 
 ## 31 de diciembre (tercera entrada): para saber de qué mano es un quark hay que verlo volar
 

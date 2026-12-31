@@ -7,7 +7,7 @@
 
 # core-loop12: ¿fijan el lazo y nuestro mundo los números 24 y 12?
 
-> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15000 a R15009. Programa repetido, misma salida. Correcciones de [core-review15](core-review15.md): 1.3 necesita además que el dilatón y el axión sean vibraciones de la misma cuerda (R15061); el nivel del color es al menos 2, y su lado tiene giro propio (R15063); que los costes sumen 1 es un resultado, y la luz no hace falta (R15064). En 18 + 6, que la luz solo pueda ir mitad y mitad está *abierto*: core-lightspin admite también (1, 0).
+> **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15000 a R15009. Programa repetido, misma salida. Correcciones de [core-review15](core-review15.md): 1.3 necesita además que el dilatón y el axión sean vibraciones de la misma cuerda (R15061); el nivel del color es al menos 2, y su lado tiene giro propio (R15063); que los costes sumen 1 es un resultado, y la luz no hace falta (R15064). En 18 + 6, la luz puede ir mitad y mitad o entera en el lado de 18, (1, 0): core-lightspin tenía razón (R15085, tercera lectura de la misma línea). *Los «12 gravitones o más» del lazo con E₇ se retiran:* leído con mitades 3/2 y 1/2 tiene uno solo (R15089).
 
 ## Una página para el propietario
 

@@ -331,7 +331,9 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003, must=(), alt=()):
         for a in on:
             if len(on) < len(g): lc([(k + pos[a], 1)], 0, 0)
             elif a != g[0]: lc([(pos[g[0]], 1), (pos[a], -1)], 0, 0); lc([(k + pos[g[0]], 1), (k + pos[a], -1)], 0, 0)
-    for i in range(22): lc([(x, P[x, i]) for x in range(k) if abs(P[x, i]) > 1e-9], 0, 0)
+    Pd = getattr(v, "PD", v.X)[N]                                         # with an anomalous U(1) (build_su4) its own charge only has to be negative
+    for i in range(22): lc([(x, Pd[x, i]) for x in range(k) if abs(Pd[x, i]) > 1e-9], 0, 0)
+    if hasattr(v, "an"): lc([(x, v.an[N[x]]) for x in range(k)], -np.inf, -1e-2)
     for r in np.delete(v.f.roots, v.K, 0): lc([(k + x, 1) for x in range(k) if abs(P[x] @ r) > 1e-7], 1, np.inf)
     for c in cuts:
         if all(a in pos for a in c): lc([(k + pos[a], 1) for a in c], -np.inf, len(c) - 1)
@@ -339,7 +341,7 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003, must=(), alt=()):
         z0 = n; n += len(alt); lc([(z0 + i, 1) for i in range(len(alt))], 1, np.inf)
         for i, a in enumerate(alt):
             for x in a: lc([(z0 + i, 1), (k + pos[x], -1)], -np.inf, 0)
-    q = np.linalg.svd(np.vstack([v.s.D, v.f.roots[v.K]]))[2][: 4 + v.kr]; rng, t0 = np.random.default_rng(0), time.time()
+    kr = v.kr + len(getattr(v, "extra", [])); q = np.linalg.svd(np.vstack([v.s.D, v.f.roots[v.K], *getattr(v, "extra", [])]))[2][: 4 + kr]; rng, t0 = np.random.default_rng(0), time.time()
     cost = np.zeros(n); cost[k : 2 * k] = 0.004 * (1 + 0.3 * rng.random(k)); ig = np.ones(n); ig[:k] = 0
     for z, w in wz.items(): cost[z] = -w
     while True:
@@ -347,7 +349,7 @@ def vacuum(v, E, cuts, tl, hu, MS=None, floor=0.003, must=(), alt=()):
         r = milp(cost, integrality=ig, constraints=LinearConstraint(A, lo, hi), bounds=Bounds(0, 1), options={"time_limit": max(3, tl - (time.time() - t0)), "mip_rel_gap": 0.02})
         if r.x is None: return None, r.message
         on = np.nonzero(r.x[k : 2 * k] > 0.5)[0]; null = np.linalg.svd(P[on])[2][np.linalg.matrix_rank(P[on], tol=1e-7) :]
-        if len(null) == 4 + v.kr: return (N[on].tolist(), r.x[on].tolist()), "ok"
+        if len(null) == 4 + kr: return (N[on].tolist(), r.x[on].tolist()), "ok"
         ex = np.linalg.svd(null - null @ q.T @ q)[2][0]; lc([(k + x, 1) for x in range(k) if abs(P[x] @ ex) > 1e-7], 1, np.inf)
         if time.time() - t0 > tl: return None, "time"
 

@@ -1,0 +1,234 @@
+== dilaton
+   x   a s   W0/(P e^-as)   |W0| (P = 1, string units)   gravitino GeV: runaway value, value with the constant   |phi|^2 for n = 1
+     14  11.0    -23.0      3.9e-04        1.0e+12      2.1e+13      0.045
+     17  13.4    -27.7      4.4e-05        7.1e+10      1.6e+12      0.037
+     20  15.7    -32.4      4.9e-06        5.2e+09      1.3e+11      0.032
+     21  16.5    -34.0      2.3e-06        2.2e+09      5.7e+10      0.030
+     22  17.3    -35.6      1.1e-06        9.4e+08      2.5e+10      0.029
+   23.5  18.5    -37.9      3.7e-07        2.6e+08      7.1e+09      0.027
+     25  19.6    -40.3      1.2e-07        7.4e+07      2.1e+09      0.025
+closed solution: D_S W, D_phi W over W ['1e-16', '-6e-17', '-3e-17']
+== brake
+   M67, constant of order 12, its own hidden masses (sextets 26 values, pairs 10, over C = 4) : 1/alpha 7.0, constant 7e-06, gravitino 1e+12 GeV
+   the same without rebate : 1/alpha 19.6, constant 7e-06, gravitino 2e+11 GeV
+   M66 all on, constant of order 6, no rebate, values 0.37 put by hand : 1/alpha 11.3, constant 3e-03, gravitino 2e+14 GeV
+== rule
+M65: states 486 486 ; same charges True
+three fields with closed charges 1566 1566 ; allowed 1224 1224 ; the same term by term True
+four neutral fields: allowed 0 0 ; the same True
+== look M66
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 states 540 neutral 183 ; joins [3, 2, 2, 3, 2, 2, 3, 2] ; hidden matter 88
+three fields with closed charges, (classes, allowed by the planes): {('UUU', False): 90, ('UUU', True): 213, ('Uww', True): 405, ('ttt', True): 288, ('ttt', False): 27, ('tww', True): 216} ; closed charges with the classes of a plane open 0
+symmetries 65536 three odd 176 with D = 0 and only ours and SU(4) 32 ; hidden left without partner and fields on {(((0.75, 4), (1.0, 0)), 46): 16, (((0.75, 4), (1.0, 0)), 47): 16}
+== look M67
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 states 432 neutral 75 ; joins [2, 3] ; hidden matter 44
+three fields with closed charges, (classes, allowed by the planes): {('UUU', False): 90, ('UUU', True): 213, ('Uww', True): 387, ('ttt', True): 93, ('tww', True): 237, ('ttt', False): 9, ('www', False): 36} ; closed charges with the classes of a plane open 0
+symmetries 65536 three odd 768 with D = 0 and only ours and SU(4) 0 ; hidden left without partner and fields on {}
+== parities M66
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+(hidden multiplets without partner, extra U(1)s, fields on, joins): parities
+   (0, 1, 69, 8) 16 one: 1851398
+   (0, 1, 71, 8) 16 one: 540699
+   (4, 0, 46, 6) 16 one: 2016770
+   (4, 0, 47, 6) 16 one: 706079
+   (4, 1, 37, 4) 8 one: 2262534
+   (4, 1, 39, 5) 24 one: 575003
+== parities M67
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+(hidden multiplets without partner, extra U(1)s, fields on, joins): parities
+   (0, 1, 24, 2) 48 one: 1654788
+== allon M66 7 540699
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 fields that D = 0 lets on 71 ; terms by order {3: 26, 4: 6, 5: 24, 6: 233, 7: 429}
+   up to order 3 best common weight misses by 0.0 rank 25
+   up to order 4 best common weight misses by 0.0 rank 29
+   up to order 5 best common weight misses by 0.0 rank 34
+   up to order 6 best common weight misses by 0.582474 rank 38
+   up to order 7 best common weight misses by 0.63284 rank 42
+== allon M66 6 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 fields that D = 0 lets on 94 ; terms by order {3: 45, 4: 24, 5: 60, 6: 465}
+   up to order 3 best common weight misses by 0.0 rank 42
+   up to order 4 best common weight misses by 0.0 rank 50
+   up to order 5 best common weight misses by 0.0 rank 54
+   up to order 6 best common weight misses by 0.542378 rank 58
+== allon M67 12 1654788
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 fields that D = 0 lets on 24 ; terms by order {3: 3, 4: 0, 5: 0, 6: 6, 7: 0, 8: 0, 9: 11, 10: 0, 11: 0, 12: 36}
+   up to order 3 best common weight misses by 0.0 rank 3
+   up to order 4 best common weight misses by 0.0 rank 3
+   up to order 5 best common weight misses by 0.0 rank 3
+   up to order 6 best common weight misses by 0.0 rank 5
+   up to order 7 best common weight misses by 0.0 rank 5
+   up to order 8 best common weight misses by 0.0 rank 5
+   up to order 9 best common weight misses by 0.0 rank 6
+   up to order 10 best common weight misses by 0.0 rank 6
+   up to order 11 best common weight misses by 0.0 rank 6
+   up to order 12 best common weight misses by 0.731079 rank 7
+== choices M66 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 seconds 25
+(values that eat Q, u, Higgs; fields left; joins; extra U(1)s; plane of the Higgs): cases, one
+   ((0, 1, 1), 69, 'cccwwww', np.int64(1), 't202k1/2') 32 1851398 (109, 430, 291)
+   ((0, 1, 1), 69, 'cccwwww', np.int64(1), 't102k0/2') 16 1851398 (397, 286, 147)
+   ((0, 1, 1), 69, 'cccwwww', np.int64(1), 't002k2/2') 16 1851398 (397, 430, 435)
+   ((0, 1, 1), 67, 'cccwwww', np.int64(1), 't102k0/2') 16 1851398 (109, 142, 147)
+   ((0, 1, 1), 67, 'cccwwww', np.int64(1), 't002k2/2') 16 1851398 (253, 142, 435)
+   ((0, 1, 3), 67, 'cccwwwww', np.int64(1), 'w002k2') 16 1851398 (501, 85, 495)
+   ((0, 1, 1), 66, 'cccwwww', np.int64(1), 't202k1/2') 32 540699 (109, 430, 291)
+   ((0, 1, 1), 66, 'cccwwww', np.int64(1), 't102k0/2') 16 540699 (397, 286, 147)
+   ((0, 1, 1), 66, 'cccwwww', np.int64(1), 't002k2/2') 16 540699 (397, 430, 435)
+   ((0, 1, 1), 65, 'cccww', np.int64(1), 't102k0/2') 16 540699 (109, 142, 147)
+   ((0, 1, 1), 65, 'cccww', np.int64(1), 't002k2/2') 16 540699 (253, 142, 435)
+   ((0, 1, 3), 62, 'cccwww', np.int64(1), 'w002k2') 16 540699 (501, 85, 495)
+   ((0, 1, 5), 61, 'cccww', np.int64(1), 'U2/2') 32 540699 (21, 85, 38)
+   ((0, 3, 4), 0, '', 99, 'U0/2') 32 540699 (22, 86, 36)
+   ((4, 0, 2), 0, '', 99, 'U1/2') 32 540699 (23, 84, 37)
+   ((4, 0, 0), 0, '', 99, 'w001k1/2') 32 540699 (23, 339, 333)
+== choices M66 4
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 seconds 3
+(values that eat Q, u, Higgs; fields left; joins; extra U(1)s; plane of the Higgs): cases, one
+   ((0, 1, 2), 0, '', 99, 'U2/2') 32 575003 (21, 85, 38)
+   ((0, 0, 4), 0, '', 99, 'U0/2') 32 575003 (22, 86, 36)
+   ((4, 0, 2), 0, '', 99, 'U1/2') 32 575003 (23, 84, 37)
+   ((4, 0, 0), 0, '', 99, 'w001k1/2') 32 575003 (23, 339, 333)
+   ((0, 1, 0), 0, '', 99, 'w002k2') 32 575003 (501, 85, 495)
+   ((0, 1, 5), 0, '', 99, 'U2/2') 32 2016770 (21, 85, 38)
+   ((0, 0, 3), 0, '', 99, 'U0/2') 32 2016770 (22, 86, 36)
+   ((3, 0, 2), 0, '', 99, 'U1/2') 32 2016770 (23, 84, 37)
+   ((3, 0, 0), 0, '', 99, 'w001k1/2') 32 2016770 (23, 339, 333)
+== choices M67 0
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 seconds 5
+(values that eat Q, u, Higgs; fields left; joins; extra U(1)s; plane of the Higgs): cases, one
+   ((0, 0, 0), 24, 'cw', np.int64(1), 't021k0/2') 48 1654788 (127, 160, 111)
+   ((0, 0, 2), 22, 'cw', np.int64(1), 'U2/2') 48 1654788 (21, 85, 38)
+   ((0, 0, 2), 22, 'cw', np.int64(1), 'U0/2') 48 1654788 (22, 86, 36)
+   ((1, 1, 2), 0, '', 99, 'U1/2') 16 1654788 (23, 84, 37)
+   ((1, 1, 3), 0, '', 99, 'U1/2') 32 1654790 (23, 84, 37)
+== search M66 540699 21,85,38 7
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 parity 540699 order 7 fields 62 off 6 F conditions 593 result ok 1
+{"string": "M66", "parity": 540699, "top": [21, 85, 38], "fields": [41, 66, 203, 207, 211, 310, 314, 321, 387, 408, 422, 472, 523, 536], "size": [0.012247, 0.04899, 0.028577, 0.028577, 0.028577, 0.03266, 0.03266, 0.03266, 0.036742, 0.085732, 0.012247, 0.012247, 0.024495, 0.036742]}
+== search M67 1654788 21,85,38 3
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 parity 1654788 order 3 fields 22 off 2 F conditions 5 result The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) 0
+== search M67 1654788 22,86,36 3
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 parity 1654788 order 3 fields 22 off 2 F conditions 5 result The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) 0
+== sizes M66 540699 21,85,38
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 trace 88.18 D asks 0.0557 M_P^2 ; least sum of squares 0.318 ; least largest value 0.261 M_P = 1.1 string units, with 12 fields
+== sizes M67 1654788 21,85,38
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 trace 29.39 D asks 0.0186 M_P^2 ; least sum of squares 0.068 ; least largest value 0.087 M_P = 0.37 string units, with 12 fields
+== why67
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+terms of three to six fields {3: [['103:U1', '202:wtt102k0', '214:wtt102k0'], ['103:U1', '203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0', '152:t102k0']], 6: [['46:U0', '52:U0', '66:U0', '103:U1', '202:wtt102k0', '214:wtt102k0'], ['46:U0', '52:U0', '66:U0', '103:U1', '203:wtt102k0', '215:wtt102k0'], ['46:U0', '52:U0', '66:U0', '121:t021k0', '131:t210k0', '152:t102k0'], ['103:U1', '131:t210k0', '138:t210k0', '139:t210k0', '202:wtt102k0', '214:wtt102k0'], ['103:U1', '131:t210k0', '138:t210k0', '139:t210k0', '203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0', '131:t210k0', '138:t210k0', '139:t210k0', '152:t102k0']]}
+F conditions of order two [['202:wtt102k0', '214:wtt102k0'], ['121:t021k0', '152:t102k0'], ['131:t210k0', '152:t102k0'], ['203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0']]
+least size (string units) of the values that F asks to be zero: (0.318, ['121:t021k0', '131:t210k0', '152:t102k0', '202:wtt102k0', '203:wtt102k0'])
+== why67 22,86,36
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+terms of three to six fields {3: [['103:U1', '202:wtt102k0', '214:wtt102k0'], ['103:U1', '203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0', '152:t102k0']], 6: [['46:U0', '52:U0', '66:U0', '103:U1', '202:wtt102k0', '214:wtt102k0'], ['46:U0', '52:U0', '66:U0', '103:U1', '203:wtt102k0', '215:wtt102k0'], ['46:U0', '52:U0', '66:U0', '121:t021k0', '131:t210k0', '152:t102k0'], ['103:U1', '131:t210k0', '138:t210k0', '139:t210k0', '202:wtt102k0', '214:wtt102k0'], ['103:U1', '131:t210k0', '138:t210k0', '139:t210k0', '203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0', '131:t210k0', '138:t210k0', '139:t210k0', '152:t102k0']]}
+F conditions of order two [['202:wtt102k0', '214:wtt102k0'], ['121:t021k0', '152:t102k0'], ['131:t210k0', '152:t102k0'], ['203:wtt102k0', '215:wtt102k0'], ['121:t021k0', '131:t210k0']]
+least size (string units) of the values that F asks to be zero: (0.45, ['121:t021k0', '131:t210k0', '152:t102k0', '202:wtt102k0', '203:wtt102k0'])
+== bound M66 540699 21,85,38 3
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 fields 61
+   Q odd pairs 4 heavy with up to 1.. 3 values [1, 1, 4]
+   u odd pairs 4 heavy with up to 1.. 3 values [2, 2, 3]
+   d odd pairs 4 heavy with up to 1.. 3 values [2, 2, 3]
+   d even pairs 11 heavy with up to 1.. 3 values [6, 6, 8]
+   L odd pairs 10 heavy with up to 1.. 3 values [6, 7, 7]
+   L even pairs 12 heavy with up to 1.. 3 values [8, 11, 12]
+   e odd pairs 10 heavy with up to 1.. 3 values [6, 9, 10]
+   e even pairs 5 heavy with up to 1.. 3 values [2, 4, 5]
+   octet even pairs 3 heavy with up to 1.. 3 values [0, 0, 0]
+   triplet even pairs 5 heavy with up to 1.. 3 values [0, 0, 0]
+   SU(4) 0.75 even pairs 8 heavy with up to 1.. 3 values [6, 6, 6]
+   SU(4) 1.0 even pairs 4 heavy with up to 1.. 3 values [0, 0, 0]
+   terms of order 3 24 ; common weight misses by 0.0
+   terms of order 4 3 ; common weight misses by 0.0
+   terms of order 5 18 ; common weight misses by 0.0
+   terms of order 6 210 ; common weight misses by 0.543
+   terms of order 7 327 ; common weight misses by 0.502
+== bound M67 1654788 21,85,38 5
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 fields 22
+   Q odd pairs 1 heavy with up to 1.. 5 values [1, 1, 1, 1, 1]
+   u odd pairs 1 heavy with up to 1.. 5 values [1, 1, 1, 1, 1]
+   d odd pairs 1 heavy with up to 1.. 5 values [1, 1, 1, 1, 1]
+   d even pairs 5 heavy with up to 1.. 5 values [4, 4, 4, 4, 4]
+   L odd pairs 3 heavy with up to 1.. 5 values [1, 1, 1, 1, 1]
+   L even pairs 3 heavy with up to 1.. 5 values [2, 2, 2, 2, 2]
+   e odd pairs 2 heavy with up to 1.. 5 values [1, 1, 1, 1, 1]
+   e even pairs 1 heavy with up to 1.. 5 values [0, 0, 0, 0, 0]
+   octet even pairs 1 heavy with up to 1.. 5 values [0, 0, 0, 0, 0]
+   triplet even pairs 1 heavy with up to 1.. 5 values [0, 0, 0, 0, 0]
+   SU(4) 0.75 even pairs 4 heavy with up to 1.. 5 values [2, 2, 2, 4, 4]
+   SU(4) 1.0 even pairs 2 heavy with up to 1.. 5 values [0, 0, 0, 0, 0]
+   terms of order 3 1 ; common weight misses by 0.0
+   terms of order 4 0 ; common weight misses by 0.0
+   terms of order 5 0 ; common weight misses by 0.0
+   terms of order 6 2 ; common weight misses by 0.0
+   terms of order 7 0 ; common weight misses by 0.0
+   terms of order 8 0 ; common weight misses by 0.0
+   terms of order 9 3 ; common weight misses by 0.0
+   terms of order 10 0 ; common weight misses by 0.0
+   terms of order 11 0 ; common weight misses by 0.0
+   terms of order 12 7 ; common weight misses by 0.667
+== sextets M66 540699 21,85,38
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 top 21,85,38 fields 61 ; sextets [('59:U0', [0, 0, 0]), ('116:t021k0', [1, 0, 0]), ('260:t121k1', [1, 0, 1]), ('403:t221k2', [1, 0, 2])] ; partners ['60:U0', '117:t021k0', '261:t121k1', '404:t221k2']
+   least orders of the sextet masses [[15, 14, 14, 14], [14, 15, 15, 15], [14, 15, 15, 15], [14, 15, 15, 15]]
+   octet ['165:w000k0/2', '309:w022k1/2', '453:w011k2/2'] [[14, 5, 12], [5, 5, 7], [12, 7, 14]]
+   triplet ['208:w021k0/2', '226:wt120k0/2', '354:w010k1/2', '370:wt220k1/2', '514:wt020k2/2'] [[7, 10, 7, 10, 10], [10, 15, 12, 15, 15], [7, 12, 11, 12, 12], [10, 15, 12, 15, 15], [10, 15, 12, 15, 15]]
+== heavy M66 20
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 fields 69 ; sextet masses, (order found, proved at least):
+    59:U0 60:U0 (15, 15)
+    59:U0 117:t021k0 (14, 14)
+    59:U0 261:t121k1 (14, 14)
+    59:U0 404:t221k2 (14, 14)
+    116:t021k0 117:t021k0 (15, 15)
+    116:t021k0 261:t121k1 (15, 15)
+    116:t021k0 404:t221k2 (15, 15)
+    260:t121k1 261:t121k1 (15, 15)
+    260:t121k1 404:t221k2 (15, 15)
+    403:t221k2 404:t221k2 (15, 15)
+== heavy M67 40
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 fields 24 ; sextet masses, (order found, proved at least):
+    59:U0 60:U0 (16, 16)
+    59:U0 135:t210k0 (13, 13)
+    134:t210k0 135:t210k0 (13, 13)
+== allsizes
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M66 (hidden without partner, extra U(1)s), least largest value in string units: {('no parity', 0.78): 1, ((0, 1), 1.1): 32, ((4, 1), 1.1): 32, ((4, 0), 1.1): 32}
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+M67 (hidden without partner, extra U(1)s), least largest value in string units: {('no parity', 0.32): 1, ((0, 1), 0.37): 16, ((0, 1), 0.45): 32}
+== forces A
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+  superpartners 1e+06: overall size free, miss 70.85 at largest value 0.42 M_P, 1/alpha 2.0, each [-21.9, -70.8, -36.0]
+  superpartners 1e+08: overall size free, miss 69.26 at largest value 0.42 M_P, 1/alpha 2.0, each [-20.4, -69.3, -34.5]
+  superpartners 1e+10: overall size free, miss 67.67 at largest value 0.42 M_P, 1/alpha 2.0, each [-18.9, -67.7, -33.0]
+  size fixed by the anomalous U(1): largest value 1.58 M_P = 2.9 string units; 1/alpha 4.0, missing [-17.1, -74.0, -42.9]
+== point A
+pair 53 SU(6) : orbits on the hidden E8 252 ; on the block of copy 2 27 ; shifts that close 342 = 6075
+fields on 14 ['41:U2', '66:U0', '203:w021k0', '207:w021k0/2', '211:w021k0/2', '310:w022k1/2', '314:w022k1/2', '321:w022k1/2', '387:wtt202k1', '408:t221k2', '422:t110k2', '472:w020k2', '523:wtt002k2', '536:wtt002k2']
+D 1e-16 anomalous sum -0.12 (negative) ; free sizes 0 ; extra U(1)s 1 ; smallest over largest 0.38
+F terms, any even field, with 3 to 6 fields [0, 0, 0, 0] ; least term of the fields on alone (the constant) none
+   Q pairs odd [1, 35] even [] of 4 0
+   u pairs odd [1, 1, 19] even [] of 4 0
+   d pairs odd [1, 1, 19] even [1, 1, 1, 1, 19, 33, 112, 112, 112, 112, 112] of 4 11
+   L pairs odd [1, 1, 1, 1, 17, 17, 17, 31, 54, 103] even [1, 1, 1, 1, 1, 1, 1, 1, 7, 15, 53, 53] of 10 12
+   e pairs odd [1, 1, 1, 1, 1, 1, 7, 53] even [1, 1] of 10 5
+   octet pairs odd [] even [35, 35] of 0 3
+   triplet pairs odd [] even [17, 17] of 0 5
+   hidden, weights of norm (0.75, 8) against 8 orders [1, 1, 2, 7, 7, 8, 13]
+   hidden, weights of norm (1.0, 4) against 4 orders []
+the Higgs of the top gets its first mass with ['none', 'none', 'none'] values
+extra U(1): charges of the odd families {'Q': {-0.158: 7}, 'u': {-0.158: 7}, 'd': {0.474: 7}, 'L': {0.474: 13}, 'e': {-0.158: 13}} ; of the Higgs of the top 0.316 ; neutral odd fields charged {-0.791: 13, 0.791: 10} ; neutral even {-0.0: 72}

@@ -1,0 +1,31 @@
+core_ratio62.py, outputs (31 Dec 2026)
+
+$ exact
+F(40), coefficient of 28.1 82.0 -0.890899
+F(40), coefficient of 26.1 91.0 0.890899
+renaming of the twelve points that takes the exponents (mod 1) of product 1 to product 2: False | to the conjugate: False | 1 to itself (control): True
+product 1: ten fields at w = 1, largest relative difference of the integrand 5e-08 | smallest margin over 1013 collisions away from the twist fields, best picture for each 0.33, in one picture 0.00 | other component of the doublets / this one [1.0, 1.0, 1.0, 1.0]
+product 2: ten fields at w = 1, largest relative difference of the integrand 6e-08 | smallest margin over 1013 collisions away from the twist fields, best picture for each 0.33, in one picture 0.33 | other component of the doublets / this one [1.0, 1.0, 1.0, 1.0]
+
+$ summary
+first t10 +0.0241 +- 0.0055 chi2 2.7 runs 8
+first t11 +0.0058 +- 0.0113 chi2 11.7 runs 8
+first t20 -0.0090 +- 0.0083 chi2 2.1 runs 8
+first t21 -0.0016 +- 0.0074 chi2 7.1 runs 8
+second t10 +0.0090 +- 0.0022 chi2 57.2 runs 36
+second t20 -0.0056 +- 0.0033 chi2 31.4 runs 36
+second batch: c1 + c2 = +0.0034 +- 0.0039, 0.9 errors from zero -> NOT DECIDED
+c1, everything: +0.0108 +- 0.0020
+c2, everything: -0.0054 +- 0.0028
+c1 + c2, everything: +0.0054 +- 0.0035; |c1 + c2| below 0.0124 (two errors)
+mass from the two products, GeV at the points 0 to 7, below: 5e+12 4e+12 1e+14 2e+11 1e+12 5e+12 4e+13 7e+09
+
+$ control 0 99 3
+54.0 10.3 41.0 45.0 112.0 119.0 129.0 | stored -0.061(2) | here -0.0630 +- 0.0014
+73.0 11.1 26.1 28.1 88.0 109.0 112.0 | stored 0.632(5) | here +0.6272 +- 0.0015
+51.0 23.0 38.0 41.0 43.0 52.1 102.0 | stored -0.795(7) | here -0.7926 +- 0.0023
+36.0 23.0 38.0 74.1 102.0 102.0 109.0 | stored -0.305(8) | here -0.3114 +- 0.0046
+36.0 23.0 38.0 74.1 102.0 104.0 108.0 | stored 0.147(7) | here +0.1608 +- 0.0031
+25.1 42.0 72.0 75.0 102.0 109.0 | stored -0.092(2), -0.094(2), -0.099(2) | here -0.0948 +- 0.0007
+25.1 42.0 72.0 75.0 104.0 108.0 | stored -0.0925(20), -0.092(2), -0.098(2) | here -0.0948 +- 0.0008
+25.1 42.0 72.0 79.0 102.0 104.0 | stored 0.1895(20), 0.189(2), 0.187(2) | here +0.1895 +- 0.0005

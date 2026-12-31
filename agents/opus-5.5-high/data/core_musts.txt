@@ -1,0 +1,16 @@
+short graviton on gluon    : N0*z**2/2
+short gluon on graviton    : sqrt(2)*N1*sqrt(k)*z**2/4 x eps
+short gluon on equal gluon : -sqrt(2)*N1*sqrt(k)*z**2/4 x eps, right label +1 or -1 not touched
+same vertex, so N1 = sqrt(2)*N0/sqrt(k)
+covariant form, short graviton: p**2 + O(epsilon)
+covariant form, short gluon   : epsilon*p**2 + O(epsilon**2)
+g^2 k = 4*kappa**2 (alpha' = 1), kappa^2 = 8 pi G
+1 carriers: sum [C+, C-] = 1 S; |flip|^2 = 1/2; interior cost 1/16 against 3/8: fits
+3 carriers: sum [C+, C-] = 3 S; |flip|^2 = 3/2; interior cost 3/16 against 3/8: fits
+4 carriers: sum [C+, C-] = 4 S; |flip|^2 = 4/2; interior cost 1/4 against 3/8: fits
+8 carriers: sum [C+, C-] = 8 S; |flip|^2 = 8/2; interior cost 1/2 against 3/8: NO massless quark
+room for the extra currents of colour and weak: 7/2
+  levels 1 1 quark doublet costs 7/12 against 1/2
+  levels 1 2 quark doublet costs 25/48 against 1/2
+k alpha = 1/25: M_s = 8.63e+17, first copies 1.73e+18 GeV
+k alpha = 1/45: M_s = 6.43e+17, first copies 1.29e+18 GeV

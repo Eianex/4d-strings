@@ -1,5 +1,7 @@
 **PESA. Las reglas permiten darle masa a la pareja con diez valores encendidos (doce campos). El tamaño es de 6 · 10¹¹ a 8 · 10¹⁵ GeV según el punto, y pasa de 10¹² GeV en siete de los ocho; con once valores, en los ocho. Falta saber si los coeficientes son cero o se cancelan entre sí.**
 
+> **Nota del 31 de diciembre de 2026, integración 102.** La primera línea supone coeficientes iguales a 1. **Calculados, valen cerca de 0,01** ([core-ratio62](core-ratio62.md), R15902): los dos productos de diez valores dan como mucho 7 · 10⁹ a 10¹⁴ GeV (R15904), y no se sabe si se anulan (R15903). Que las cargas permiten la masa sigue en pie.
+
 - **Eslabón de la ley:** ninguno; es el sitio de la candidata. **Decisión en 4D que cambia:** M62 no cae por esta pareja y, con la regla del encargo, pasa a ir primera, con su top todavía supuesto.
 - **Impuesto:** la cuerda, los 34 campos encendidos, los ocho puntos guardados, coeficiente 1 para el tamaño.
 - **Deducido:** ninguna carga prohíbe la masa; el producto más corto tiene diez valores.

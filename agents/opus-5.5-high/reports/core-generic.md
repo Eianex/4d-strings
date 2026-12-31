@@ -4,6 +4,8 @@
 
 # core-generic: puntos que aguantan todos los órdenes
 
+> **Nota del 31 de diciembre de 2026, integración 93.** El ajuste a mano no es la única salida para el Higgs en M1: en otros conjuntos guardados sale ligero por necesitar muchos valores, pero solo con equilibrio hasta cuatro campos y con otra masa mal (R14909).
+
 > **Nota del 31 de diciembre de 2026, integración 91.** Cerrado para todo orden y clase de simetría en M1, M61 y M62 (R14800, R14801): no contar los órdenes 4, 8 y 9.
 
 > **Nota del 30 de diciembre de 2026, integración 84.** Registrado como R13500 a R13511; un autor. Al integrar solo se repitió el ejemplo pequeño; las búsquedas largas se leyeron de la salida guardada.

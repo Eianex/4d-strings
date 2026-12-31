@@ -5,6 +5,8 @@
 
 # core-review14: segunda lectura de las mitades exactas
 
+> **Nota del 31 de diciembre de 2026, integración 93.** El espectro de K3 y las manos opuestas ya no van de memoria: fuentes abiertas en R15067. Para G hace falta además que cada simetría respete las reglas de la superficie (R15066).
+
 > **Nota del 31 de diciembre de 2026, integración 92.** Registrado como R14960 a R14970. Programa repetido, misma salida. R14965 entra como heurístico: el teorema de la antipartícula se cita de memoria. Sus correcciones están en la tercera edición de [core-law](core-law.md).
 
 ## Una página para el propietario

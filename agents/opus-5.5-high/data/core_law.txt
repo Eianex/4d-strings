@@ -15,7 +15,7 @@
    without 'graviton at a point': D = 4, 8, 12, 16, 20, 24, ...
    without 'overlap with J': D = 4, 8, 12, 16, 20, 24, ...
    without 'same surface, local own spin': D = 4, 8, 12, 16, 20, 24, ...
-   without 'projector respects sides, motions, turns': D = 4, 8, 12, 16, 20, 24, ...
+   without 'projector respects sides, motions, turns, rules': D = 4, 8, 12, 16, 20, 24, ...
    without 'forces and quarks too': D = 4, 8, 12, 16, 20, 24
    without 'path irrelevant': D = 4, 8
    without 'quark spin 1/2': D = 4, 8, 12, 16, 20, 24
@@ -26,6 +26,7 @@
    without 'antiparticle: local, positive energy': D = 2, 4, 6, 8, 10
    without 'charge sums close (loops)': D = 4, 8
    without 'weak force is SU(2)': D = 4, 8
+   without 'weak force unbroken, quarks and W light against the string': D = 4, 8
    without 'as many left antiquarks as quarks': D = 4, 8
    without 'handed colour only 3 and 3bar': D = 4, 8
    not used by any lemma: P4: each side counts separately; P3: local density of the push; gravity waves turn 2; D >= 4 (only inside step 1); no tachyon; linear closure (now a consequence); light has two waves

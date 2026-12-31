@@ -10893,3 +10893,136 @@ def test_r14792_r14986_integration_92():
     # first massive level (d - 16 a) u^2 + 8 a (1 - 2 a) u + 8 a^2 is round only for a = 1/2, d = 8
     a = Fr(1, 2)
     assert 8 - 16 * a == 0 == 8 * a * (1 - 2 * a) and "{a: 1/2, d: 8}" in text("core_joining")
+
+
+def test_r14900_r15128_integration_93():
+    """Integration 93: the counts of its reports by hand."""
+    import json
+    import math
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+
+    def text(name):
+        return (data / f"{name}.txt").read_text()
+
+    # core-loop12: exp(4 pi i (cL - cR) / 24) = 1, then one graviton in a single channel
+    sides = (6, 12, 18, 24)
+    pairs = [(x, y) for x in sides for y in sides if x >= y]
+    assert [p for p in pairs if (p[0] - p[1]) % 12 == 0] == [
+        (6, 6), (12, 12), (18, 6), (18, 18), (24, 12), (24, 24)]
+    assert "[(6, 6), (12, 12), (18, 6), (18, 18), (24, 12), (24, 24)]" in text("core_loop12")
+
+    # room on a side of cost a: adjoint of SU(n), whole level k >= 2, own spin 1 or none
+    def least(n, spin=1):
+        load = {k: Fr((n * n - 1) * k, k + n) + 2 + spin for k in range(2, 40)}
+        return min(max(Fr(n, k + n), x / 24) for k, x in load.items())
+
+    assert [24 * least(2), 24 * least(3), 24 * least(3, 0)] == [Fr(16, 3), Fr(25, 3), Fr(38, 5)]
+    review = text("core_review15")
+    assert "colour: ['25/72', '25/3'] / ['19/60', '38/5']" in review
+
+    # both costs below 1: m = 6 - 4A at least 2, 2A whole, loop, colour
+    kept = []
+    for x, y in ((3, 3), (15, 3), (6, 6), (18, 6), (9, 9), (12, 12), (18, 18)):
+        cost = Fr(x + y, 24)
+        if 6 - 4 * cost >= 2 and (2 * cost).denominator == 1 and x >= Fr(25, 3):
+            kept.append((x, y))
+    assert kept == [(18, 6), (12, 12)]
+    assert "['18 + 6', '12 + 12']" in review
+
+    # core-lightspin: gravity reads 2 a for light in the field of the graviton
+    whole = [a for a in (Fr(1, 3), Fr(1, 2), Fr(1, 4), Fr(1, 6), Fr(3, 4)) if 2 * a == 1]
+    assert whole == [Fr(1, 2)]
+    assert 2 * Fr(3, 4) * Fr(2, 3) == 1 and Fr(3, 4) * Fr(2, 3) ** 2 == Fr(1, 3)  # share 2/3
+    light = text("core_lightspin")
+    assert "6 + 6 of core-loop12, all its 16 massless pairs: solved" in light
+    assert "helicity 1: (1/2, 1/2) (3/4, 1/4) (1, 0) (5/4, -1/4) (3/2, -1/2)" in light
+
+    # core-onecharge: spin 4 in the graviton collision, spin 3 with the companion W
+    for left, right, companion in ((Fr(1, 2), Fr(1, 2), 0), (Fr(3, 4), Fr(1, 4), 1)):
+        assert left + right == 1 and 2 * left - 2 * right == companion
+        assert 64 * left * right == (12 if companion else 16)
+    assert [math.comb(8, k) for k in range(5)] == [1, 8, 28, 56, 70]
+    assert [math.comb(6, k) for k in range(4)] == [1, 6, 15, 20]
+    first, second = 10, 6
+    assert 12 + first + second == 28 and 2 * first + 6 * second == 56 and second != 1
+    assert "CONTRADICTION: True" in text("core_onecharge")
+    for level, room in ((2, Fr(2, 3)), (5, Fr(5, 12))):  # adjoint of SU(3), weight 3 / (k + 3)
+        assert Fr(3, level + 3) <= room < Fr(3, level + 2)
+
+    # core-review16: 24 / ways, and sqrt(det(1 - g)) x 2^4 states without the lattice factor
+    ways = {1: 1, 2: 3, 3: 4, 4: 6, 5: 6, 6: 12, 8: 12, 9: 12}
+    assert [24 // w + 2 for w in ways.values()] == [26, 10, 8, 6, 6, 4, 4, 4]
+    three = text("core_review16")
+    assert "order 6, turn (2, 2, 2): count 108.0" in three
+    assert "{'matched': 252, 'Zero holds': 0, 'no tachyon possible': 12}" in three
+    assert round(32 * math.sqrt(2), 2) == 45.25 and round(64 * math.sqrt(2), 2) == 90.51
+    assert [81 * 3, 32 * 4, 25 * 5, 27 * 16] == [243, 128, 125, 432]
+
+    # core-law: the three phrases are in the list, and D = 4 is still the only one left
+    law = text("core_law")
+    assert "all premises and facts: D = [4]" in law
+    assert "without 'weak force unbroken, quarks and W light against the string': D = 4, 8" in law
+    assert "without 'projector respects sides, motions, turns, rules': D = 4, 8, 12" in law
+
+    # core-lighthiggs: bounds of the identity, and what the 24 stored supports show
+    higgs = text("core_lighthiggs")
+    rows = [x for x in higgs.splitlines() if "identity: from" in x]
+    lows, highs = zip(*((int(x.split()[-3]), int(x.split()[-1])) for x in rows), strict=True)
+    assert len(rows) == 9 and (min(lows), max(lows)) == (-49, -22)
+    assert (min(highs), max(highs)) == (81, 96)
+    counts = {6: 7, 7: 6, 8: 12, 9: 20, 10: 15, 11: 5, 12: 9, 13: 14, 14: 4, 16: 2, 17: 2, 21: 1}
+    assert sum(counts.values()) == 97 and sum(v for k, v in counts.items() if k >= 10) == 52
+    assert "13 supports: 10:2 12:5 17:6" in higgs
+    assert 2 + 22 == 24 and "(2,none):2" in higgs and "(3,none):22" in higgs
+    assert json.loads((data / "core_lighthiggs.json").read_text())["sets"]
+    table = ((6, 77, 23, 7), (10, 77, 250, 64))  # Higgs below 11, 11 to 24, 25 or more, none
+    assert [sum(x) for x in table] == [113, 401] and 23 + 7 == 30 and 113 + 401 == 514
+    assert "71: 26 of 30, 1.3e7" in higgs and "71: 1.3e7, 9.9e10" in higgs
+    assert 0.4 / 3e-4 > 1000 and 0.4 / 6e-6 > 1000  # the control at P1
+
+    # core-d8join: room 3 on a side of 12 in D = 8, eight gluons, level of an octet
+    room = 12 - 6 * Fr(3, 2)
+    assert room == 3 and room / Fr(1, 2) == 6 < 8
+    level = next(k for k in range(1, 9) if Fr(3, k + 3) <= Fr(1, 2))
+    assert level == 3 and Fr(8 * level, level + 3) == 4 > room
+    assert Fr(3, 4 * (2 + 2)) == Fr(3, 16) > Fr(1, 2) - Fr(6, 16)  # doublet of SU(2), level 2
+    eight = text("core_d8join")
+    assert "levels that fit: []" in eight and "alpha = 0, and 1/12 stays unpaid" in eight
+
+
+def test_r15080_r15166_integration_93():
+    """Integration 93: core-partner and core-review17, counts by hand."""
+    import pathlib
+
+    data = pathlib.Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    partner = (data / "core_partner.txt").read_text()
+    review = (data / "core_review17.txt").read_text()
+
+    # own spin level s^2 / (2a) at least, against 2 - 2a allowed; second entry: level it has
+    sides = {24: (1, 0), 12: (Fr(1, 2), 1), 18: (Fr(3, 4), Fr(3, 2)), 6: (Fr(1, 4), Fr(5, 2))}
+    assert [c for c, (a, k) in sides.items() if 2 * a + k <= 2] == [24, 12]
+    assert all(c == 24 * a for c, (a, _) in sides.items())
+    assert "18 (with 6): has 3/2, allowed 1/2: FALLS" in partner
+    assert "6 (with 6), core-loop12: has 5/2, allowed 3/2: FALLS" in partner
+    # spin of a half at most 2 sqrt(a (1 - a)): 1 only at cost 1/2
+    assert [Fr(n, 24) for n in range(1, 24) if 4 * Fr(n, 24) * (1 - Fr(n, 24)) == 1] == [Fr(1, 2)]
+
+    # level of the graviton's partner m = 4 - 4A even; exchange of two joinings
+    assert [m for m in range(4) if m % 2 == 0 and 1 - Fr(m, 4) > 0] == [0, 2]
+    for a_l, a_r, gap in ((Fr(3, 4), Fr(1, 4), 2), (Fr(5, 8), Fr(3, 8), 1)):
+        assert (a_l + 3 * (1 + a_l)) - (a_r + 3 * (1 + a_r)) == gap  # joining 1 + a per side
+    assert "18 + 6: 2, even: True" in partner and "15 + 9: 1, even: False" in partner
+
+    # the loop with E7: 224 bosons and 224 fermions, both signs of helicity
+    assert 2 * (1 + 28) + 166 == 2 * (2 + 110) == 224
+    assert "massless bosons: helicity: number {'2': 1, '1': 28, '0': 166}" in partner
+    assert "massless fermions: helicity: number {'3/2': 2, '1/2': 110}" in partner
+
+    # content at least dim / 2 at level h, and the room 12 - 3 (D - 2) / 2
+    for dim, dual in ((3, 2), (8, 3), (10, 3), (14, 4)):
+        assert Fr(dual * dim, dual + dual) == Fr(dim, 2)
+    assert [12 - Fr(3, 2) * (d - 2) for d in (8, 6, 4)] == [3, 6, 9]
+    assert "D = 8: room 3, carriers at most 6, simple forces ['A1']" in review
+    assert 3 * Fr(1, 16) > Fr(1, 2) - Fr(6, 16) == Fr(1, 8)

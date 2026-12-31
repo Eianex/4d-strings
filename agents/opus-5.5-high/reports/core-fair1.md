@@ -4,6 +4,8 @@
 
 # core-fair1: la misma regla para M1 y para M56
 
+> **Nota del 31 de diciembre de 2026, integración 93.** «Toda masa permitida» es por clases: en 4 de los 24 conjuntos contados aparte falta el producto de alguna (R14908). Los 514 se han contado enteros en R14910.
+
 > **Nota del 30 de diciembre de 2026, integración 84.** Las 22 direcciones reales libres del punto de M1 son por donde puede caer en el orden siguiente (R13501), no botones para ajustar masas.
 
 > **Nota del 30 de diciembre de 2026, integración 81.** **PRECISIÓN:** «las fuerzas fallan en M1» vale para este punto. Con los mismos campos hay otros dos, P1 y P2, donde se juntan (`core-m1both`, R13267). El 124.0 no hace falta (R13201). Su convenio, gauginos a 3 TeV con m_S de 10⁹ GeV o más, no da la masa medida del Higgs (R13284).

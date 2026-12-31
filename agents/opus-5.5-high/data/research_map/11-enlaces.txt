@@ -906,3 +906,14 @@
 ~trasnueve31|trasregla|dos planos iguales, dos tops
 ~m73|m71|dos tops frente a una fuerza de más
 ~trasbrana27|trasnfamilia|cada familia con lo suyo, y otro precio
+~m1signos|m1su3|el otro Higgs de abajo tampoco sirve
+~trassola|m73|la sola es el Higgs: dos tops
+~trassola|m71|la sola es la Q: un top
+~trassola|m72|la sola es la u: un top
+~trassola|trasnueve31|la sola es el Higgs: dos tops
+~trasdosmedidas|m72|la aparca
+~trasdosmedidas|trastecho|otra cuenta hecha antes
+~trasplanoigual|m72|sus dos valores se eligen
+~trasparejatop|m1su3|los aparta
+~trasparejatop|m71|el mismo aviso
+~trascarga3|m72|por mirar ahí

@@ -1,5 +1,7 @@
 # build-m1su3: M1 con su SU(3) oculta entera
 
+> **Corrección del 31 de diciembre de 2026 (build-m1world).** La lectura «con los ceros» de la sección D estaba mal: un campo apagado contaba con un valor mínimo. Lo correcto es 17.8, 19.3, 16.8 y 16.5 en el punto de 27 campos, y 18.0, 19.8, 16.2 y 16.9 en el de 25. Además, **los doce puntos mueren**: el bottom no comparte doblete con el top.
+
 - **Construido:** doce puntos de M1 con D = F = 0 hasta choques de cuatro campos (coeficientes exactos), que dejan solo nuestras fuerzas y la SU(3) oculta, con paridad de materia y con masa para toda la materia oculta.
 - **Qué cambia:** M1 vuelve a ser cuerda de trabajo. El primer fallo es el encuentro de las fuerzas con el freno, y es *del punto*: falta conocer unos coeficientes, no falta nada en la cuerda.
 - **Nuevo y comprobación:** nuevos, las 9 paridades que dan masa a la materia oculta, los puntos exactos, los ceros del octeto y que W = 0 aguanta hasta 11 campos y se rompe a 12. Comprobación: las 39 paridades distintas ya estaban en R7520 a R7527, y los coeficientes de tres y cuatro campos son los guardados.
@@ -94,7 +96,7 @@ Octetos: hay uno, y queda. No se encienden campos con color, así que ningún bo
 - **La materia oculta:** ningún producto que mande es cero.
 - **La Q extra:** su producto tiene cuatro o más campos de media vuelta. Ahí la regla no decide.
 
-Con los ceros dentro, el punto de 27 pide 18.0, 19.2, 17.3 y 16.4, y el primero de 25 pide 18.2, 19.7, 17.0 y 16.8. Casi igual: el producto de ocho valores usa campos grandes.
+Con los ceros dentro la lectura publicada aquí era errónea; la correcta está en build-m1world, sección A.
 
 La regla de un triángulo por plano (build-true61) no llega a los productos que mandan en Q, L y parte de d. *No se hizo ninguna integral.*
 

@@ -1,6 +1,119 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, vigésima cuarta entrada): cómo elegir un mundo contando, nueve familias que se quedan en tres y una fuerza oculta completamente vacía
+## Lo último (31 de diciembre, vigésima quinta entrada): una fuerza que solo sienten los leptones, dos signos que cierran una puerta y un Higgs que parecía bueno
+
+**En una frase.** Un mundo nuestro trae de serie una fuerza que cuenta leptones; otro se guarda en el cajón por dos signos; y un tercero acertaba casi la masa del Higgs, hasta que miramos lo demás. *Ningún número medido sale todavía.*
+
+### 1. El top y el bottom van juntos, y en M1 no
+
+En la naturaleza los quarks van en parejas: up con down, charm con strange, **top con bottom**. Cuando un top se desintegra, casi siempre deja un bottom. Lo que mide eso es un número, la mezcla, que vale casi 1.
+
+Las masas las reparte el **Higgs**. En nuestras cuerdas hay dos: uno da masa a los quarks de arriba y otro a los de abajo, y vienen en pareja.
+
+**M1**, una de nuestras cuerdas más antiguas, tenía doce maneras prometedoras de *encender sus campos*, es decir, de dar un valor a sus partículas neutras. Donde el top sale pesado, el Higgs que se lo da llega con un compañero equivocado: da masa a un quark de abajo de *otra* pareja.
+
+> mezcla en M1: 0,0001 como mucho
+> mezcla medida: casi 1
+
+En las demás el top sale demasiado ligero. **Las doce se apartan.**
+
+### 2. Dos signos
+
+Quedaba otro compañero posible, y con él sí iban juntos. Contando, todo cabía. Pero un mundo tiene que estar en *equilibrio*: ningún campo puede recibir un empujón. Eso da ecuaciones. Dos de ellas son
+
+> −a + b + c = 0
+> −a − b + c = 0
+
+Aquí a, b y c son productos de campos. **Resta la segunda de la primera:** se van la a y la c, y queda 2 × b = 0. Así que b = 0.
+
+El problema es que b es el producto de dos campos que hacen falta encendidos para dar masa a lo que sobra. *No puede ser cero y no serlo.*
+
+Es una manera curiosa de perder una puerta: no por un número que no encaja, sino por un signo. M1 pasa a **la reserva**. No está descartada, porque hay encendidos que no hemos mirado a fondo.
+
+### 3. ¿Por qué hay un solo top?
+
+El top pesa unas 180 veces lo que un protón, y su hermano el charm, poco más que un protón. Muchas de nuestras cuerdas sacan *dos* tops iguales. Ya sabemos por qué.
+
+**Paso 1.** Al girar un tercio de vuelta, cada partícula puede sentarse en **3** sitios.
+
+**Paso 2.** Al girar además media vuelta, esos sitios se separan: 3 = **2 + 1**. Unas partículas ocupan la pareja de sitios y otras el sitio suelto.
+
+**Paso 3.** Para que choquen tres, dos tienen que venir de la pareja y una del sitio suelto. El top nace de un choque de tres: la Q (quark zurdo), la u (quark diestro) y el Higgs. *¿Quién va suelto?*
+
+- Va suelto **el Higgs**: hay dos Q y dos u, y salen dos uniones iguales. **Dos tops.**
+- Va suelta **la u** (o la Q): una sola u no puede dar masa a dos Q. **Un top.**
+
+Con esta cuenta, que se hace en segundos:
+
+| Cuerda | Quién va suelto | Tops | Estado |
+|---|---|---:|---|
+| M71 | la Q | 1 | abierta |
+| M72 | la u | 1 | aparcada, por otra razón |
+| M73 | el Higgs | 2 | apartada |
+
+*Otra vez el 2 y el 3 juntos:* el 3 pone los sitios y el 2 los reparte.
+
+### 4. El Higgs que parecía bueno
+
+**M72** tiene una fuerza oculta sin materia, y por eso ella misma dice a qué energía están las supercompañeras: 1,6 × 10¹⁰ GeV. Con ese dato y los dos Higgs con el mismo valor, su masa sale
+
+> 124,2 GeV, y se miden 125,1.
+
+Parece un acierto. **No lo es**, por dos razones.
+
+*La primera.* Habíamos elegido dos números para sacar dos. Y esa cuenta perdona mucho: con escalas casi cien veces distintas también sale cerca de 125.
+
+*La segunda es peor.* La cuenta necesitaba que siete parejas de partículas con color fueran bastante ligeras. En una cuerda, una masa se fabrica multiplicando campos encendidos. Si cada uno vale x:
+
+> 1 campo → x, &nbsp; 2 campos → x × x, &nbsp; 3 campos → x × x × x…
+
+Para que esas siete salgan ligeras, con cuatro campos, x tiene que ser pequeño: **0,013**.
+
+Pero M72 tiene también **43 parejas** de partículas con *media* carga eléctrica. Esas tienen que pesar mucho, porque ligeras estropean el encuentro de las fuerzas. Para eso x tiene que ser grande: **0,5 o más**.
+
+Es el mismo x. *No puede ser grande y pequeño a la vez.* En el punto que calculamos, las fuerzas fallan por 10 unidades, y admitíamos media. M72 queda **aparcada**: haría falta una regla que proteja a las siete, y las que hemos probado no bastan.
+
+**Lo que nos llevamos:** una pregunta barata para cualquier cuerda, antes de calcular nada. *¿Lo que tiene que pesar y lo que tiene que ser ligero aceptan el mismo tamaño?*
+
+### 5. Una fuerza que cuenta leptones
+
+Los **leptones** son el electrón, sus dos hermanos pesados y los neutrinos. Los quarks no lo son. En todos los experimentos hechos hasta hoy, el número de leptones se conserva: si aparece uno, aparece también un antileptón. El Modelo Estándar no lo pone como una ley; sale así.
+
+Ha aparecido una cuerda donde ese número es la carga de una **fuerza**, igual que la carga eléctrica lo es del electromagnetismo:
+
+- un leptón zurdo lleva +1
+- el antielectrón, −1
+- los quarks y los Higgs, 0
+
+**¿Es una fuerza sana?** Una fuerza nueva puede ser contradictoria: hay unas sumas de cargas que tienen que dar cero, y casi nunca lo dan. Aquí dan cero todas. En parte es gracias a tres partículas neutras con carga −1, que son justo **tres neutrinos derechos**, uno por familia. *Nadie los ha puesto ahí.*
+
+**¿Y el protón?** Para romperse tendría que convertir quarks en un leptón y algo más. Mientras la fuerza esté entera, no puede.
+
+**¿Por qué va de tres en tres?** La fuerza débil tiene un proceso rarísimo que toca a todas las familias a la vez. Una regla exacta tiene que cuadrar en él. Si la regla cuenta de N en N, el número de familias tiene que ser múltiplo de N:
+
+> 1 familia → solo N = 1, es decir, ninguna regla
+> 2 familias → N = 2
+> 3 familias → **N = 3**
+
+*Ojo:* esto une los dos treses, pero no explica por qué hay tres familias.
+
+**Lo que puede matarla.**
+
+1. No se ve ninguna fuerza así entre los átomos. Tiene que romperse, y al romperse pierde su protección.
+2. Para que las sumas den cero hay también **dos partículas sueltas con media carga eléctrica**. No encuentran pareja, y sin pareja no pesan. Si fueran ligeras, ya las habríamos visto.
+
+Ahora mismo estamos construyendo con ella: queremos romper la fuerza a baja energía con uno de esos neutrinos derechos, y ver primero qué pasa con las dos sueltas.
+
+### 6. ¿Cuánto hay que creerse?
+
+- **Los dos signos y la cuenta de tres en tres:** a mano. Los signos, comprobados además por código.
+- **Quién va suelto:** comprobado entero en M72 y M73. En las demás cuerdas de este giro es lo que esperamos.
+- **La fuerza de los leptones:** las cargas, por código. El equilibrio de esa cuerda no está resuelto.
+- **Las energías y las masas del Higgs:** estimaciones, con un factor 5 en la fuerza oculta.
+- **Lo que no encontramos** no es imposible.
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+## 31 de diciembre (vigésima cuarta entrada): cómo elegir un mundo contando, nueve familias que se quedan en tres y una fuerza oculta completamente vacía
 
 **En una frase.** Hemos aprendido a descartar cuerdas en segundos, contando; al hacerlo, una vieja conocida vuelve a estar abierta y aparecen tres nuevas. *Ningún número medido sale todavía.*
 

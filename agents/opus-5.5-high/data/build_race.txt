@@ -1,0 +1,194 @@
+== tally
+daughters of M30 and M31 (sixth_shifts, short list) : strings 195 pairs 218 ; larger group with more matter 9 ; with more matter per unit of C 3
+     (('A2', 3, 12.0, None), ('D3', 4, 19.0, None), ('M30', 2))
+     (('A2', 3, 5.0, None), ('D3', 4, 9.0, None), ('M30', 3))
+     (('A2', 3, 12.0, None), ('D3', 4, 19.0, None), ('M30', 3))
+survivors of three lattices (sixth_lattices) : strings 77 pairs 35 ; larger group with more matter 2 ; with more matter per unit of C 0
+== map
+one copy: x = 1/alpha from 20 to 30, hidden rank up to 18 
+  fast x slow | rank | x range | m_3/2 there (GeV) | P2/P1 asked | relative step (C2-C1)/C2 | m_3/2 moves by, if P2/P1 moves by 3 | least heavy T2 at mass 0.1, 0.01 M_s
+  SU(5) x SU(6) | 9 | 20-20 | 1e+06 to 1e+06 | 1.5e-02 to 1.5e-02 | 0.17 | 8e+02 | 10.9, 5.5
+  SU(5) x SU(7) | 10 | 20-20.5 | 2e+06 to 1e+06 | 7.6e-04 to 6.3e-04 | 0.29 | 5e+01 | 22.1, 11.1
+  SU(5) x SU(8) | 11 | 20-20.75 | 3e+06 to 1e+06 | 8.0e-05 to 5.6e-05 | 0.38 | 2e+01 | 33.4, 16.7
+  SU(5) x SU(9) | 12 | 20-21 | 5e+06 to 1e+06 | 1.4e-05 to 7.9e-06 | 0.44 | 1e+01 | 44.8, 22.4
+  SU(5) x SU(10) | 13 | 20-21.25 | 6e+06 to 1e+06 | 3.4e-06 to 1.6e-06 | 0.50 | 9e+00 | 56.4, 28.2
+  SU(5) x SU(11) | 14 | 20-21.25 | 7e+06 to 1e+06 | 1.1e-06 to 4.6e-07 | 0.55 | 8e+00 | 67.6, 33.8
+  SU(5) x SU(12) | 15 | 20-21.5 | 8e+06 to 1e+06 | 4.2e-07 to 1.4e-07 | 0.58 | 7e+00 | 79.4, 39.7
+  SU(5) x SO(8) | 8 | 20-20 | 1e+06 to 1e+06 | 1.5e-02 to 1.5e-02 | 0.17 | 8e+02 | 10.9, 5.5
+  SU(5) x SO(10) | 9 | 20-20.75 | 3e+06 to 1e+06 | 8.0e-05 to 5.6e-05 | 0.38 | 2e+01 | 33.4, 16.7
+  SU(5) x SO(12) | 10 | 20-21.25 | 6e+06 to 1e+06 | 3.4e-06 to 1.6e-06 | 0.50 | 9e+00 | 56.4, 28.2
+  SU(5) x E6 | 10 | 20-21.5 | 8e+06 to 1e+06 | 4.2e-07 to 1.4e-07 | 0.58 | 7e+00 | 79.4, 39.7
+  SU(5) x E7 | 11 | 20-22 | 1e+07 to 1e+06 | 1.2e-08 to 2.0e-09 | 0.72 | 5e+00 | 149.4, 74.7
+  SU(6) x SU(7) | 11 | 20-24 | 8e+07 to 1e+06 | 5.0e-02 to 2.7e-02 | 0.14 | 3e+03 | 10.0, 5.0
+  SU(6) x SU(8) | 12 | 20-24.5 | 2e+08 to 1e+06 | 5.3e-03 to 1.6e-03 | 0.25 | 9e+01 | 20.3, 10.1
+  SU(6) x SU(9) | 13 | 20-25 | 2e+08 to 1e+06 | 9.2e-04 to 1.6e-04 | 0.33 | 3e+01 | 30.7, 15.4
+  SU(6) x SU(10) | 14 | 20-25.25 | 3e+08 to 1e+06 | 2.3e-04 to 2.5e-05 | 0.40 | 2e+01 | 41.2, 20.6
+  SU(6) x SU(11) | 15 | 20-25.5 | 4e+08 to 1e+06 | 7.2e-05 to 5.3e-06 | 0.45 | 1e+01 | 51.8, 25.9
+  SU(6) x SU(12) | 16 | 20-25.5 | 4e+08 to 1e+06 | 2.8e-05 to 1.6e-06 | 0.50 | 9e+00 | 62.2, 31.1
+  SU(6) x SO(10) | 10 | 20-24.5 | 2e+08 to 1e+06 | 5.3e-03 to 1.6e-03 | 0.25 | 9e+01 | 20.3, 10.1
+  SU(6) x SO(12) | 11 | 20-25.25 | 3e+08 to 1e+06 | 2.3e-04 to 2.5e-05 | 0.40 | 2e+01 | 41.2, 20.6
+  SU(6) x E6 | 11 | 20-25.5 | 4e+08 to 1e+06 | 2.8e-05 to 1.6e-06 | 0.50 | 9e+00 | 62.2, 31.1
+  SU(6) x E7 | 12 | 20-26.25 | 9e+08 to 1e+06 | 8.2e-07 to 1.1e-08 | 0.67 | 5e+00 | 126.5, 63.3
+  SU(7) x SU(8) | 13 | 20.5-27.75 | 1e+09 to 1e+06 | 1.0e-01 to 4.4e-02 | 0.12 | 8e+03 | 9.4, 4.7
+  SU(7) x SU(9) | 14 | 21.25-28.5 | 9e+08 to 1e+06 | 1.4e-02 to 3.4e-03 | 0.22 | 2e+02 | 19.4, 9.7
+  SU(7) x SU(10) | 15 | 21.75-29 | 9e+08 to 1e+06 | 2.8e-03 to 4.0e-04 | 0.30 | 4e+01 | 29.7, 14.9
+  SU(7) x SU(11) | 16 | 22-29.25 | 9e+08 to 1e+06 | 7.5e-04 to 7.1e-05 | 0.36 | 2e+01 | 40.0, 20.0
+  SU(7) x SU(12) | 17 | 22.25-29.5 | 9e+08 to 1e+06 | 2.4e-04 to 1.6e-05 | 0.42 | 1e+01 | 50.5, 25.3
+  SU(7) x SO(10) | 11 | 20.5-27.75 | 1e+09 to 1e+06 | 1.0e-01 to 4.4e-02 | 0.12 | 8e+03 | 9.4, 4.7
+  SU(7) x SO(12) | 12 | 21.75-29 | 9e+08 to 1e+06 | 2.8e-03 to 4.0e-04 | 0.30 | 4e+01 | 29.7, 14.9
+  SU(7) x E6 | 12 | 22.25-29.5 | 9e+08 to 1e+06 | 2.4e-04 to 1.6e-05 | 0.42 | 1e+01 | 50.5, 25.3
+  SU(7) x E7 | 13 | 23.25-30 | 8e+08 to 2e+06 | 2.8e-06 to 6.9e-08 | 0.61 | 6e+00 | 114.4, 57.2
+  SU(8) x SU(9) | 15 | 23.5-30 | 8e+08 to 5e+06 | 1.3e-01 to 7.3e-02 | 0.11 | 3e+04 | 9.1, 4.6
+  SU(8) x SU(10) | 16 | 24.25-30 | 9e+08 to 9e+06 | 2.2e-02 to 8.9e-03 | 0.20 | 3e+02 | 18.5, 9.3
+  SU(8) x SU(11) | 17 | 24.75-30 | 9e+08 to 1e+07 | 4.9e-03 to 1.6e-03 | 0.27 | 6e+01 | 28.1, 14.0
+  SU(8) x SU(12) | 18 | 25-30 | 1e+09 to 2e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 37.6, 18.8
+  SU(8) x SO(12) | 13 | 24.25-30 | 9e+08 to 9e+06 | 2.2e-02 to 8.9e-03 | 0.20 | 3e+02 | 18.5, 9.3
+  SU(8) x E6 | 13 | 25-30 | 1e+09 to 2e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 37.6, 18.8
+  SU(8) x E7 | 14 | 26.25-30 | 9e+08 to 4e+07 | 1.0e-05 to 2.0e-06 | 0.56 | 8e+00 | 96.1, 48.1
+  SU(9) x SU(10) | 17 | 26.25-30 | 9e+08 to 6e+07 | 1.6e-01 to 1.2e-01 | 0.10 | 8e+04 | 8.5, 4.3
+  SU(9) x SU(11) | 18 | 27.25-30 | 9e+08 to 1e+08 | 3.1e-02 to 2.2e-02 | 0.18 | 5e+02 | 17.4, 8.7
+  SU(9) x SO(12) | 14 | 26.25-30 | 9e+08 to 6e+07 | 1.6e-01 to 1.2e-01 | 0.10 | 8e+04 | 8.5, 4.3
+  SU(9) x E6 | 14 | 27.75-30 | 9e+08 to 2e+08 | 7.8e-03 to 5.3e-03 | 0.25 | 9e+01 | 26.3, 13.2
+  SU(9) x E7 | 15 | 29.25-30 | 9e+08 to 5e+08 | 3.6e-05 to 2.8e-05 | 0.50 | 9e+00 | 81.0, 40.5
+  SO(8) x SU(7) | 10 | 20-24 | 8e+07 to 1e+06 | 5.0e-02 to 2.7e-02 | 0.14 | 3e+03 | 10.0, 5.0
+  SO(8) x SU(8) | 11 | 20-24.5 | 2e+08 to 1e+06 | 5.3e-03 to 1.6e-03 | 0.25 | 9e+01 | 20.3, 10.1
+  SO(8) x SU(9) | 12 | 20-25 | 2e+08 to 1e+06 | 9.2e-04 to 1.6e-04 | 0.33 | 3e+01 | 30.7, 15.4
+  SO(8) x SU(10) | 13 | 20-25.25 | 3e+08 to 1e+06 | 2.3e-04 to 2.5e-05 | 0.40 | 2e+01 | 41.2, 20.6
+  SO(8) x SU(11) | 14 | 20-25.5 | 4e+08 to 1e+06 | 7.2e-05 to 5.3e-06 | 0.45 | 1e+01 | 51.8, 25.9
+  SO(8) x SU(12) | 15 | 20-25.5 | 4e+08 to 1e+06 | 2.8e-05 to 1.6e-06 | 0.50 | 9e+00 | 62.2, 31.1
+  SO(8) x SO(10) | 9 | 20-24.5 | 2e+08 to 1e+06 | 5.3e-03 to 1.6e-03 | 0.25 | 9e+01 | 20.3, 10.1
+  SO(8) x SO(12) | 10 | 20-25.25 | 3e+08 to 1e+06 | 2.3e-04 to 2.5e-05 | 0.40 | 2e+01 | 41.2, 20.6
+  SO(8) x E6 | 10 | 20-25.5 | 4e+08 to 1e+06 | 2.8e-05 to 1.6e-06 | 0.50 | 9e+00 | 62.2, 31.1
+  SO(8) x E7 | 11 | 20-26.25 | 9e+08 to 1e+06 | 8.2e-07 to 1.1e-08 | 0.67 | 5e+00 | 126.5, 63.3
+  SO(10) x SU(9) | 13 | 23.5-30 | 8e+08 to 5e+06 | 1.3e-01 to 7.3e-02 | 0.11 | 3e+04 | 9.1, 4.6
+  SO(10) x SU(10) | 14 | 24.25-30 | 9e+08 to 9e+06 | 2.2e-02 to 8.9e-03 | 0.20 | 3e+02 | 18.5, 9.3
+  SO(10) x SU(11) | 15 | 24.75-30 | 9e+08 to 1e+07 | 4.9e-03 to 1.6e-03 | 0.27 | 6e+01 | 28.1, 14.0
+  SO(10) x SU(12) | 16 | 25-30 | 1e+09 to 2e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 37.6, 18.8
+  SO(10) x SO(12) | 11 | 24.25-30 | 9e+08 to 9e+06 | 2.2e-02 to 8.9e-03 | 0.20 | 3e+02 | 18.5, 9.3
+  SO(10) x E6 | 11 | 25-30 | 1e+09 to 2e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 37.6, 18.8
+  SO(10) x E7 | 12 | 26.25-30 | 9e+08 to 4e+07 | 1.0e-05 to 2.0e-06 | 0.56 | 8e+00 | 96.1, 48.1
+  SO(12) x SU(11) | 16 | 29-30 | 1e+09 to 5e+08 | 1.9e-01 to 1.8e-01 | 0.09 | 3e+05 | 8.1, 4.0
+  pairs 61 ; with P2/P1 of at least 1/10 somewhere: 5
+two copies: x from 10 to 15, hidden rank up to 14 
+  fast x slow | rank | x range | m_3/2 there (GeV) | P2/P1 asked | relative step (C2-C1)/C2 | m_3/2 moves by, if P2/P1 moves by 3 | least heavy T2 at mass 0.1, 0.01 M_s
+  SU(3) x SU(4) | 5 | 10-12 | 1e+08 to 1e+06 | 5.3e-03 to 1.9e-03 | 0.25 | 9e+01 | 10.0, 5.0
+  SU(3) x SU(5) | 6 | 10-12.5 | 2e+08 to 1e+06 | 2.3e-04 to 2.8e-05 | 0.40 | 2e+01 | 20.5, 10.2
+  SU(3) x SU(6) | 7 | 10-12.5 | 3e+08 to 2e+06 | 2.8e-05 to 2.0e-06 | 0.50 | 9e+00 | 30.8, 15.4
+  SU(3) x SU(7) | 8 | 10-12.75 | 4e+08 to 1e+06 | 6.2e-06 to 2.3e-07 | 0.57 | 7e+00 | 41.5, 20.7
+  SU(3) x SU(8) | 9 | 10-12.75 | 5e+08 to 1e+06 | 2.0e-06 to 5.5e-08 | 0.62 | 6e+00 | 51.8, 25.9
+  SU(3) x SU(9) | 10 | 10-13 | 6e+08 to 1e+06 | 8.2e-07 to 1.3e-08 | 0.67 | 5e+00 | 62.9, 31.5
+  SU(3) x SU(10) | 11 | 10-13 | 7e+08 to 1e+06 | 4.1e-07 to 5.1e-09 | 0.70 | 5e+00 | 73.4, 36.7
+  SU(3) x SU(11) | 12 | 10-13 | 8e+08 to 1e+06 | 2.3e-07 to 2.4e-09 | 0.73 | 5e+00 | 83.9, 42.0
+  SU(3) x SU(12) | 13 | 10-13 | 9e+08 to 2e+06 | 1.4e-07 to 1.3e-09 | 0.75 | 4e+00 | 94.5, 47.2
+  SU(3) x SO(8) | 6 | 10-12.5 | 3e+08 to 2e+06 | 2.8e-05 to 2.0e-06 | 0.50 | 9e+00 | 30.8, 15.4
+  SU(3) x SO(10) | 7 | 10-12.75 | 5e+08 to 1e+06 | 2.0e-06 to 5.5e-08 | 0.62 | 6e+00 | 51.8, 25.9
+  SU(3) x SO(12) | 8 | 10-13 | 7e+08 to 1e+06 | 4.1e-07 to 5.1e-09 | 0.70 | 5e+00 | 73.4, 36.7
+  SU(3) x E6 | 8 | 10-13 | 9e+08 to 2e+06 | 1.4e-07 to 1.3e-09 | 0.75 | 4e+00 | 94.5, 47.2
+  SU(3) x E7 | 9 | 10.25-13.25 | 8e+08 to 1e+06 | 1.5e-08 to 8.3e-11 | 0.83 | 4e+00 | 161.1, 80.5
+  SU(4) x SU(5) | 7 | 12-15 | 8e+08 to 6e+06 | 2.3e-02 to 8.9e-03 | 0.20 | 3e+02 | 9.2, 4.6
+  SU(4) x SU(6) | 8 | 12.5-15 | 7e+08 to 1e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 18.8, 9.4
+  SU(4) x SU(7) | 9 | 12.75-15 | 7e+08 to 2e+07 | 1.8e-04 to 4.1e-05 | 0.43 | 1e+01 | 28.4, 14.2
+  SU(4) x SU(8) | 10 | 12.75-15 | 9e+08 to 3e+07 | 4.4e-05 to 7.5e-06 | 0.50 | 9e+00 | 37.9, 19.0
+  SU(4) x SU(9) | 11 | 13-15 | 8e+08 to 3e+07 | 1.1e-05 to 2.0e-06 | 0.56 | 8e+00 | 47.9, 23.9
+  SU(4) x SU(10) | 12 | 13-15 | 9e+08 to 4e+07 | 4.6e-06 to 7.0e-07 | 0.60 | 7e+00 | 57.4, 28.7
+  SU(4) x SU(11) | 13 | 13.25-15 | 7e+08 to 4e+07 | 1.7e-06 to 3.0e-07 | 0.64 | 6e+00 | 67.6, 33.8
+  SU(4) x SU(12) | 14 | 13.25-15 | 8e+08 to 5e+07 | 9.0e-07 to 1.4e-07 | 0.67 | 5e+00 | 77.3, 38.7
+  SU(4) x SO(8) | 7 | 12.5-15 | 7e+08 to 1e+07 | 1.4e-03 to 3.8e-04 | 0.33 | 3e+01 | 18.8, 9.4
+  SU(4) x SO(10) | 8 | 12.75-15 | 9e+08 to 3e+07 | 4.4e-05 to 7.5e-06 | 0.50 | 9e+00 | 37.9, 19.0
+  SU(4) x SO(12) | 9 | 13-15 | 9e+08 to 4e+07 | 4.6e-06 to 7.0e-07 | 0.60 | 7e+00 | 57.4, 28.7
+  SU(4) x E6 | 9 | 13.25-15 | 8e+08 to 5e+07 | 9.0e-07 to 1.4e-07 | 0.67 | 5e+00 | 77.3, 38.7
+  SU(4) x E7 | 10 | 13.5-15 | 9e+08 to 8e+07 | 6.4e-08 to 1.0e-08 | 0.78 | 4e+00 | 136.7, 68.3
+  SU(5) x SU(6) | 9 | 14.75-15 | 1e+09 to 7e+08 | 4.5e-02 to 4.3e-02 | 0.17 | 9e+02 | 8.1, 4.1
+  SU(5) x SO(8) | 8 | 14.75-15 | 1e+09 to 7e+08 | 4.5e-02 to 4.3e-02 | 0.17 | 9e+02 | 8.1, 4.1
+  pairs 29 ; with P2/P1 of at least 1/10 somewhere: 0
+== charge
+M38 chiral components 332 A.A 5952.0
+   D3:4 C 4 level 1.0 T 9.0 b 3.0 charge of D along A: -0.08333
+   D4:5 C 6 level 1.0 T 7.0 b 11.0 charge of D along A: -0.08333
+   largest charge of D_2 / D_1 under any U(1): 3.2e-15 ; size of the charge of D_1: 3.1111
+M38b chiral components 332 A.A 5952.0
+   D3:4 C 4 level 1.0 T 9.0 b 3.0 charge of D along A: -0.08333
+   D4:5 C 6 level 1.0 T 7.0 b 11.0 charge of D along A: -0.08333
+   largest charge of D_2 / D_1 under any U(1): 3.1e-15 ; size of the charge of D_1: 3.1111
+M35 chiral components 332 A.A 2880.0
+   A2:5 C 3 level 1.0 T 8.0 b 1.0 charge of D along A: -0.08333
+   A4:6 C 5 level 1.0 T 7.0 b 8.0 charge of D along A: -0.08333
+   largest charge of D_2 / D_1 under any U(1): 3.5e-14 ; size of the charge of D_1: 2.5
+M39 chiral components 322 A.A 3840.0
+   D3:4 C 4 level 1.0 T 8.0 b 4.0 charge of D along A: -0.08333
+   A4:3 C 5 level 1.0 T 6.0 b 9.0 charge of D along A: -0.08333
+   largest charge of D_2 / D_1 under any U(1): 1.1e-14 ; size of the charge of D_1: 2.7778
+L60 chiral components 292 A.A 3648.0
+   A2:4 C 3 level 1.0 T 6.0 b 3.0 charge of D along A: -0.08333
+   D3:6 C 4 level 1.0 T 8.0 b 4.0 charge of D along A: -0.08333
+   largest charge of D_2 / D_1 under any U(1): 3.3e-15 ; size of the charge of D_1: 2.4444
+== slide STRING 1e-2 1e7 4 70
+# M35
+M35 step 0 P1, P2 ['2.6e-03', '3.1e-02'] x of the race None m_3/2 None ; least X 1.000 ; lightest hidden mass, both groups ['1.9e-02', '3.1e-02'] strong scale 4.7e-05 ; largest pair value of the slow group None
+   largest value in string units 0.69 at x 8.0
+   end: X at the floor 7 of 42 ; residue of D = 0 2e-14 ; charge of N 2e-14 ; exponents of N {32: -1.0, 48: 1.0, 56: 1.0, 82: 2.0, 104: 1.0, 171: 1.0, 259: 2.0, 276: -1.0, 310: 1.0}
+   masses in M_s [[0.02, 0.06, 0.2, 0.3, 0.3, 0.3, 0.3, 0.3], [0.006, 0.02, 0.02, 0.02, 0.2, 0.3]]
+# M38
+M38 step 0 P1, P2 ['5.1e-04', '6.3e-02'] x of the race None m_3/2 None ; least X 0.900 ; lightest hidden mass, both groups ['2.4e-03', '4.9e-03'] strong scale 2.9e-05 ; largest pair value of the slow group None
+M38 step 44 P1, P2 ['7.2e-04', '1.9e-02'] x of the race None m_3/2 None ; least X 0.010 ; lightest hidden mass, both groups ['3.8e-03', '9.9e-04'] strong scale 3.2e-05 ; largest pair value of the slow group None
+   largest value in string units 0.58 at x 15.15
+   end: X at the floor 20 of 40 ; residue of D = 0 5e-14 ; charge of N 2e-15 ; exponents of N {7: -3.0, 26: 2.0, 29: -5.0, 32: -3.0, 33: -4.0, 113: 1.0, 168: 2.0, 169: -1.0, 171: -4.0, 177: -1.0, 178: -1.0, 197: -1.0, 284: -1.0}
+   masses in M_s [[0.004, 0.004, 0.02, 0.04, 0.05, 0.1, 0.2, 0.2], [0.001, 0.006, 0.2]]
+# M38b
+M38b step 0 P1, P2 ['4.0e-04', '6.9e-02'] x of the race None m_3/2 None ; least X 0.812 ; lightest hidden mass, both groups ['4.5e-03', '9.3e-03'] strong scale 2.7e-05 ; largest pair value of the slow group None
+M38b step 49 P1, P2 ['5.3e-04', '3.8e-02'] x of the race None m_3/2 None ; least X 0.010 ; lightest hidden mass, both groups ['1.2e-03', '5.2e-03'] strong scale 2.9e-05 ; largest pair value of the slow group None
+   largest value in string units 0.58 at x 15.15
+   end: X at the floor 16 of 44 ; residue of D = 0 3e-14 ; charge of N 2e-15 ; exponents of N {6: -1.0, 27: -1.0, 31: -2.0, 42: -2.0, 56: -1.0, 167: -1.0, 169: 2.0, 170: -1.0, 175: -3.0, 216: -1.0, 241: -1.0, 242: -1.0, 327: -4.0, 328: 2.0, 330: 1.0}
+   masses in M_s [[0.001, 0.007, 0.02, 0.04, 0.04, 0.1, 0.2, 0.2], [0.005, 0.02, 0.2]]
+# M39
+M39 step 0 P1, P2 ['4.6e-03', '5.2e-02'] x of the race None m_3/2 None ; least X 2.214 ; lightest hidden mass, both groups ['2.4e-02', '6.5e-02'] strong scale 7.5e-05 ; largest pair value of the slow group None
+M39 step 51 P1, P2 ['2.9e-03', '1.2e-02'] x of the race None m_3/2 None ; least X 0.010 ; lightest hidden mass, both groups ['7.4e-03', '5.8e-03'] strong scale 6.4e-05 ; largest pair value of the slow group None
+   largest value in string units 0.59 at x 14.72
+   end: X at the floor 11 of 32 ; residue of D = 0 2e-14 ; charge of N 1e-14 ; exponents of N {88: 1.0, 135: 1.0, 136: -2.0, 148: 1.0, 155: -1.0, 162: -2.0, 163: -1.0, 195: 1.0, 209: 1.0, 320: -1.0}
+   masses in M_s [[0.007, 0.03, 0.05, 0.06, 0.08, 0.09, 0.1], [0.006, 0.007, 0.009, 0.06, 0.1, 0.1]]
+# L60
+L60 step 0 P1, P2 ['1.0e-02', '5.2e-03'] x of the race 1.23 m_3/2 2.4e+14 ; least X 1.600 ; lightest hidden mass, both groups ['3.5e-02', '2.3e-02'] strong scale 9.4e-05 ; largest pair value of the slow group 3.3e-02
+L60 step 18 P1, P2 ['3.3e-03', '2.8e-05'] x of the race 9.1 m_3/2 2.5e+06 ; least X 0.010 ; lightest hidden mass, both groups ['3.7e-03', '3.9e-04'] strong scale 3.8e-04 ; largest pair value of the slow group 4.5e-08
+L60 step 21 P1, P2 ['3.0e-03', '3.3e-05'] x of the race 8.64 m_3/2 6.0e+06 ; least X 0.010 ; lightest hidden mass, both groups ['8.7e-03', '5.6e-04'] strong scale 4.4e-04 ; largest pair value of the slow group 7.5e-08
+   largest value in string units 0.78 at x 8.3
+   end: X at the floor 7 of 38 ; residue of D = 0 1e-13 ; charge of N 2e-15 ; exponents of N {16: 2.0, 20: -1.0, 34: 1.0, 65: -1.0, 80: -1.0, 82: 2.0, 102: 1.0, 167: -1.0, 169: 1.0, 179: 1.0, 180: 2.0, 181: 2.0, 195: 1.0, 250: 1.0, 253: -1.0, 259: 1.0, 270: -1.0, 290: 2.0}
+   masses in M_s [[0.009, 0.01, 0.06, 0.1, 0.2, 0.2], [0.0006, 0.0007, 0.001, 0.004, 0.008, 0.4, 0.4]]
+== verify
+M38 P1, P2 ['7.23e-04', '1.87e-02'] P2/P1 26 x of the race None m_3/2 None ; hidden masses [[0.004, 0.004, 0.02, 0.04, 0.05, 0.1, 0.2, 0.2], [0.001, 0.006, 0.2]] ; largest value 0.58 ; residue of D = 0 4e-14 ; at the floor 20 of 40
+M38b P1, P2 ['5.34e-04', '3.83e-02'] P2/P1 72 x of the race None m_3/2 None ; hidden masses [[0.001, 0.007, 0.02, 0.04, 0.04, 0.1, 0.2, 0.2], [0.005, 0.02, 0.2]] ; largest value 0.58 ; residue of D = 0 2e-14 ; at the floor 16 of 44
+M35 P1, P2 ['8.25e-03', '5.77e-03'] P2/P1 0.7 x of the race None m_3/2 None ; hidden masses [[0.02, 0.06, 0.2, 0.3, 0.3, 0.3, 0.3, 0.3], [0.004, 0.02, 0.02, 0.02, 0.2, 0.3]] ; largest value 0.69 ; residue of D = 0 1e-13 ; at the floor 7 of 42
+M39 P1, P2 ['2.95e-03', '1.19e-02'] P2/P1 4 x of the race None m_3/2 None ; hidden masses [[0.007, 0.03, 0.05, 0.06, 0.08, 0.09, 0.1], [0.005, 0.006, 0.009, 0.09, 0.1, 0.1]] ; largest value 0.59 ; residue of D = 0 1e-13 ; at the floor 11 of 32
+L60 P1, P2 ['2.50e-03', '2.70e-05'] P2/P1 0.011 x of the race 8.63 m_3/2 5.0e+06 ; hidden masses [[0.007, 0.01, 0.05, 0.1, 0.2, 0.2], [0.0005, 0.0006, 0.001, 0.003, 0.008, 0.3, 0.3]] ; largest value 0.77 ; residue of D = 0 5e-14 ; at the floor 7 of 38
+== check L60
+L60 x 8.63 m_3/2 6.2e+06 GeV; masses of S / m_3/2 [1042, 1045] ; V / (m_3/2 M_P)^2 -3.0 ; |V|^(1/4) 5.1e+12 GeV
+   lifted by hand to V = 0: x 8.628 gaugino mass from F_S / m_3/2 0.0058
+   P2/P1 times 0.1 : x 13.03 m_3/2 5.0e+02
+   P2/P1 times 0.33 : x 10.73 m_3/2 6.8e+04
+   P2/P1 times 3 : x 6.52 m_3/2 5.8e+08
+   P2/P1 times 10 : x 4.21 m_3/2 8.8e+10
+   superpartners at 3e+03 GeV, k_Y 2.667 : x where the visible forces meet within e: {0.5: (1.5, 3.0), 1: (1.0, 4.5), 2: (1.0, 7.5), 3: (1.0, 10.5), 4: (1.0, 13.5), 5: (1.0, 15.0), 6: (1.0, 15.5)}
+   superpartners at 1e+05 GeV, k_Y 2.667 : x where the visible forces meet within e: {0.5: None, 1: None, 2: None, 3: (4.0, 7.5), 4: (3.0, 10.5), 5: (2.0, 13.5), 6: (1.0, 15.5)}
+   superpartners at 6e+06 GeV, k_Y 2.667 : x where the visible forces meet within e: {0.5: None, 1: None, 2: None, 3: None, 4: None, 5: (8.0, 10.0), 6: (7.0, 13.0)}
+   superpartners at 1e+08 GeV, k_Y 2.667 : x where the visible forces meet within e: {0.5: None, 1: None, 2: None, 3: None, 4: None, 5: None, 6: None}
+   cubic F terms that the values switch on: 20 ; with one product alone 14 ; largest product 5.7e-01
+== slide L60 with other caps (4, 2.5, 1.8), library not refreshed on the way
+L60 step 0 P1, P2 ['1.0e-02', '5.2e-03'] x of the race 1.23 m_3/2 2.4e+14 ; least X 1.600 ; lightest hidden mass, both groups ['3.5e-02', '2.3e-02'] strong scale 9.4e-05 ; largest pair value of the slow group 3.3e-02
+L60 step 13 P1, P2 ['4.9e-03', '4.4e-05'] x of the race 8.95 m_3/2 4.9e+06 ; least X 0.038 ; lightest hidden mass, both groups ['8.1e-03', '7.8e-05'] strong scale 4.9e-04 ; largest pair value of the slow group 4.4e-07
+L60 step 19 P1, P2 ['6.6e-03', '5.8e-05'] x of the race 9.04 m_3/2 5.6e+06 ; least X 0.010 ; lightest hidden mass, both groups ['1.9e-02', '7.5e-04'] strong scale 7.0e-04 ; largest pair value of the slow group 5.3e-08
+L60 step 21 P1, P2 ['4.1e-03', '4.2e-05'] x of the race 8.75 m_3/2 6.5e+06 ; least X 0.010 ; lightest hidden mass, both groups ['1.5e-02', '5.0e-04'] strong scale 5.3e-04 ; largest pair value of the slow group 9.1e-08
+L60 step 22 P1, P2 ['4.1e-03', '4.4e-05'] x of the race 8.66 m_3/2 7.9e+06 ; least X 0.010 ; lightest hidden mass, both groups ['1.5e-02', '5.0e-04'] strong scale 5.3e-04 ; largest pair value of the slow group 1.1e-07
+   largest value in string units 0.79 at x 8.2
+   end: X at the floor 6 of 38 ; residue of D = 0 1e-13 ; charge of N 3e-15 ; exponents of N {17: 1.0, 25: 1.0, 34: 2.0, 82: 1.0, 102: 1.0, 179: 1.0, 180: 1.0, 181: 1.0, 195: 1.0, 230: 1.0, 250: 1.0, 253: 1.0, 260: 1.0, 270: 1.0, 290: 1.0}
+   masses in M_s [[0.01, 0.01, 0.06, 0.09, 0.2, 0.2], [0.0005, 0.0007, 0.001, 0.002, 0.004, 0.01, 0.4, 0.4]]
+L60 step 0 P1, P2 ['1.0e-02', '5.2e-03'] x of the race 1.23 m_3/2 2.4e+14 ; least X 1.600 ; lightest hidden mass, both groups ['3.5e-02', '2.3e-02'] strong scale 9.4e-05 ; largest pair value of the slow group 3.3e-02
+L60 step 14 P1, P2 ['1.9e-03', '2.1e-05'] x of the race 8.62 m_3/2 4.0e+06 ; least X 0.029 ; lightest hidden mass, both groups ['2.3e-03', '3.8e-05'] strong scale 4.0e-04 ; largest pair value of the slow group 7.3e-07
+no step
+   largest value in string units 0.7 at x 8.0
+   end: X at the floor 0 of 38 ; residue of D = 0 1e-13 ; charge of N 2e-15 ; exponents of N {7: -1.0, 34: -2.0, 59: 2.0, 65: 4.0, 81: 2.0, 167: 2.0, 179: 1.0, 181: -2.0, 195: 1.0, 230: -1.0, 250: -1.0, 259: 2.0, 275: 2.0, 288: 1.0, 290: -1.0}
+   masses in M_s [[0.007, 0.02, 0.08, 0.1, 0.2, 0.2], [0.002, 0.006, 0.008, 0.01, 0.03, 0.3, 0.3]]
+L60 step 0 P1, P2 ['1.0e-02', '5.2e-03'] x of the race 1.23 m_3/2 2.4e+14 ; least X 1.600 ; lightest hidden mass, both groups ['3.5e-02', '2.3e-02'] strong scale 9.4e-05 ; largest pair value of the slow group 3.3e-02
+L60 step 14 P1, P2 ['1.9e-03', '2.1e-05'] x of the race 8.62 m_3/2 4.0e+06 ; least X 0.029 ; lightest hidden mass, both groups ['2.3e-03', '3.8e-05'] strong scale 4.0e-04 ; largest pair value of the slow group 7.3e-07
+no step
+   largest value in string units 0.7 at x 8.0
+   end: X at the floor 0 of 38 ; residue of D = 0 1e-13 ; charge of N 2e-15 ; exponents of N {7: -1.0, 34: -2.0, 59: 2.0, 65: 4.0, 81: 2.0, 167: 2.0, 179: 1.0, 181: -2.0, 195: 1.0, 230: -1.0, 250: -1.0, 259: 2.0, 275: 2.0, 288: 1.0, 290: -1.0}
+   masses in M_s [[0.007, 0.02, 0.08, 0.1, 0.2, 0.2], [0.002, 0.006, 0.008, 0.01, 0.03, 0.3, 0.3]]

@@ -1,0 +1,116 @@
+$ build_notachyon.py doors
+none                       E = -0.5  open: needs p^2 = 1.0
+order 2, one plane still   E = 0     massless at most
+order 3, all planes        E = 1/6   closed
+order 3, one plane still   E = -1/6  open: needs p^2 = 5/3
+order 6                    E = -1/6  open: needs p^2 = 5/3
+order 6 squared            E = 1/6   closed
+order 6 cubed              E = 0     massless at most
+order 6'                   E = 0     massless at most
+order 4                    E = 0     massless at most
+groups of two independent order-three turns with sum 0: 1 ; planes still in each non-trivial element [{1: 6, 0: 2}]
+
+$ build_notachyon.py depth
+36 x least norm in the doors w, wt, wtt; the rule asks a sum of 72 or more in each (60 is the tachyon)
+first E8 (lock and R-parity): 2 d ; {(20, 20, 20): 18, (16, 16, 16): 24, (28, 28, 28): 12}
+second E8 95 pairs x 256 d; least of the three doors: number of (pair, depths) {0: 13, 2: 49, 4: 73, 6: 103, 8: 147, 10: 143, 12: 119, 14: 165, 16: 126, 18: 85, 20: 91, 22: 51, 24: 39, 26: 19, 28: 12, 30: 3, 32: 6, 36: 1}
+E6, least over the three classes 208 pairs x 64 d; least of the three doors: number of (pair, depths) {0: 54, 2: 225, 4: 201, 6: 150, 8: 342, 10: 186, 12: 130, 14: 153, 16: 78, 18: 40, 20: 18, 22: 6, 24: 4}
+
+$ build_notachyon.py list
+kinds of first block: [((0, 'E6', (20, 20, 20), 72),), ((0, 'SU(6)', (16, 16, 16), 144),), ((1, 'SU(3) x SU(3) x SU(3)', (20, 20, 20), 72),), ((1, 'SU(6)', (16, 16, 16), 144),), ((1, 'SU(6)', (28, 28, 28), 144),), ((2, 'SU(3) x SU(3) x SU(3)', (20, 20, 20), 72),), ((2, 'SU(6)', (28, 28, 28), 144),), ((2, 'SU(6)', (16, 16, 16), 144),)]
+second E8 (pair, d up to reflections): 1663
+E6 (pair, d up to reflections): 3583
+strings inside the rule (before the three phases): 7043 ; by first block {(0, 20): 153, (0, 16): 22, (1, 20): 153, (1, 16): 22, (1, 28): 3259, (2, 20): 153, (2, 28): 3259, (2, 16): 22} ; by depth of the shallowest door x 36 {72: 6999, 84: 44}
+
+$ build_notachyon.py hand
+M39 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 0, 4: 3, 5: 0}
+M39 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 0, 4: 5, 5: 0}
+M39 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 2, 4: 1, 5: 0}
+M39 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 0, 4: 4, 5: 0}
+M39 (how, orbits of vectors of norm 5/3): {('empty at 5/3', 0): 4, ('phase only', 1): 5, ('phase only', 3): 3, ('phase only', 4): 1}
+M40 (how, orbits of vectors of norm 5/3): {('phase only', 1): 1, ('phase only', 2): 1, ('phase only', 3): 1, ('phase only', 4): 4}
+M46 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 0, 4: 2, 5: 0}
+M46 (how, orbits of vectors of norm 5/3): {('empty at 5/3', 0): 1, ('phase only', 1): 3, ('phase only', 2): 6, ('phase only', 3): 4, ('phase only', 4): 1, ('phase only', 5): 4, ('phase only', 7): 1}
+M47 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 1, 3: 1, 4: 1, 5: 0}
+M47 no vector of norm 5/3; vectors of norm j/3: {0: 0, 1: 0, 2: 0, 3: 0, 4: 2, 5: 0}
+M47 (how, orbits of vectors of norm 5/3): {('empty at 5/3', 0): 2, ('phase only', 1): 3, ('phase only', 2): 7, ('phase only', 3): 6, ('phase only', 4): 1, ('phase only', 5): 1, ('phase only', 6): 2, ('phase only', 7): 1}
+the 63: {('phase only', 1): 12, ('phase only', 4): 7, ('phase only', 3): 14, ('empty at 5/3', 0): 7, ('phase only', 2): 14, ('phase only', 5): 5, ('phase only', 7): 2, ('phase only', 6): 2} ; orbits when saved by the phase {1: 12, 2: 14, 3: 14, 4: 7, 5: 5, 6: 2, 7: 2}
+the 18 (how, 36 x depth in the three doors, orbits): {('phase only', (48, 48, 48), (6, 6, 6)): 4, ('phase only', (48, 60, 60), (12, 3, 3)): 2, ('phase only', (48, 60, 60), (12, 3, 6)): 1, ('phase only', (60, 48, 60), (3, 12, 3)): 2, ('phase only', (60, 60, 48), (3, 6, 12)): 1, ('phase only', (60, 48, 60), (3, 4, 3)): 4, ('depth', (72, 72, 72), (0, 0, 0)): 4}
+
+$ build_notachyon.py spectra 16 0 120
+first block depth 16 : strings done 22 of 22 ; spectra 66 ; tachyons 0 in all ; worst cubic sum 1e-13
+   {'whole families 0': 36, 'net Q 10, other': 6, 'net Q 7, other': 12, 'whole families 8': 9, 'whole families 12': 3}
+   three clean families with the usual Y: 0 ; loose [] []
+
+$ build_notachyon.py spectra 20 0 400
+first block depth 20 : strings done 153 of 153 ; spectra 459 ; tachyons 0 in all ; worst cubic sum 1e-13
+   {'whole families 0': 108, 'net Q 9, other': 11, 'net Q 18, other': 1, 'net Q 7, other': 54, 'net Q 10, other': 18, 'whole families 12': 24, 'whole families 8': 27, 'net Q 15, other': 7, 'net Q 12, other': 7, 'net Q 5, other': 27, 'net Q 4, other': 36, 'net Q 3, other': 8, 'net Q 6, other': 5, 'whole families 4': 18, 'whole families 6': 57, 'whole families 3': 51}
+   three clean families with the usual Y: 51 ; loose [(234, 51)] [((116, 0), 'SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | -', 234), ((116, 1), 'SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | -', 234), ((116, 2), 'SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | -', 234), ((120, 0), 'SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) x SU(2) | -', 234)]
+
+$ build_notachyon.py spectra 28 991 0   (the first 991 of the list, stopped there on purpose; done in several runs)
+first block depth 28 : strings done 991 of 3259 ; spectra 2973 ; tachyons 0 in all ; worst cubic sum 2e-13
+   {'whole families 0': 477, 'net Q 18, other': 56, 'net Q 9, other': 112, 'net Q 10, other': 96, 'net Q 7, other': 318, 'net Q 14, other': 27, 'net Q 5, other': 621, 'whole families 12': 157, 'whole families 8': 63, 'net Q 8, other': 216, 'net Q 12, other': 62, 'net Q 3, other': 281, 'net Q 4, other': 324, 'whole families 5': 54, 'whole families 3': 55, 'net Q 6, other': 18, 'whole families 4': 36}
+   three clean families with the usual Y: 55 ; loose [(234, 9), (306, 46)] [((606, 0), 'SU(2) x SU(4) | SU(4) x SU(4) | SU(3)', 306), ((609, 0), 'SU(2) x SU(4) | SU(4) x SU(4) | SU(3)', 306), ((614, 0), 'SU(2) x SU(4) | SU(4) x SU(4) | SU(3)', 306), ((615, 0), 'SU(2) x SU(4) | SU(4) x SU(4) | SU(3)', 306)]
+   colour is part of an unbroken SU(4) in the 55
+
+$ build_notachyon.py read 1.7
+(106, 0) x 3 SU(2) x SU(2) x SU(3) | SO(8) x SU(4) | SU(2) x SU(2) x SU(2) u1 8 | usual Y: fractions {0.0: 404, 0.333: 204} confined by None | net {'L': 6, 'd': 3, 'u': 3, 'Q': 3, 'e': 6, (1, 0, 0, 2): 3, (1, 0, 0, -4): 3, (0, 1, 1, 1): 3} | 0 hypercharges all []
+(106, 1) x 3 SU(2) x SU(2) x SU(3) | SO(8) x SU(4) | SU(2) x SU(2) x SU(2) u1 8 | usual Y: fractions {0.0: 362, 0.333: 246} confined by None | net {'L': 3, 'd': 6, 'u': 6, 'Q': 3, 'e': 3, (1, 0, 1, -1): 3, (0, 0, 0, -4): 3, (0, 0, 1, -1): 3, (0, 0, 0, -2): 45} | 0 hypercharges all []
+(116, 0) x 3 SU(2) x SU(2) x SU(3) | SU(2) x SU(4) | - u1 14 | usual Y: fractions {0.0: 312, 0.333: 144} confined by None | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | 0 hypercharges all []
+(119, 0) x 1 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) x SU(2) | SU(3) x SU(3) x SU(3) u1 7 | usual Y: fractions {0.0: 392, 0.333: 216} confined by ['A2', 'A2', 'A2'] | net {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27} | 0 hypercharges all []
+(120, 0) x 3 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) x SU(2) | - u1 13 | usual Y: fractions {0.0: 344, 0.333: 144} confined by None | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | 0 hypercharges all []
+(124, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) | SU(2) u1 13 | usual Y: fractions {0.0: 248, 0.333: 144} confined by None | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | 0 hypercharges all []
+(129, 0) x 1 SU(2) x SU(2) x SU(3) | SU(2) x SU(3) x SU(3) x SU(3) | SU(2) x SU(2) x SU(2) x SU(2) u1 7 | usual Y: fractions {0.0: 296, 0.333: 216} confined by ['A2', 'A2', 'A2'] | net {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27} | 0 hypercharges all []
+(130, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(3) x SU(3) x SU(3) | SU(2) u1 10 | usual Y: fractions {0.0: 314, 0.333: 144} confined by ['A2', 'A2', 'A2'] | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | 0 hypercharges all []
+(138, 0) x 27 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) u1 10 | usual Y: fractions {0.0: 248, 0.333: 144} confined by ['A2', 'A2', 'A2'] | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | 0 hypercharges all []
+
+$ build_notachyon.py right
+106 x 3 | scalars with right-handed weak charge 24 | Higgs components 24 | neutral 0 {} | net {'L': 6, 'd': 3, 'u': 3, 'Q': 3, 'e': 6, (1, 0, 0, 2): 3, (1, 0, 0, -4): 3, (0, 1, 1, 1): 3}
+106 x 3 | scalars with right-handed weak charge 24 | Higgs components 24 | neutral 0 {} | net {'L': 3, 'd': 6, 'u': 6, 'Q': 3, 'e': 3, (1, 0, 1, -1): 3, (0, 0, 0, -4): 3, (0, 0, 1, -1): 3, (0, 0, 0, -2): 45}
+116 x 3 | scalars with right-handed weak charge 12 | Higgs components 12 | neutral 0 {} | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}
+119 x 1 | scalars with right-handed weak charge 36 | Higgs components 24 | neutral 6 {'t': 2} | net {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27}
+120 x 3 | scalars with right-handed weak charge 12 | Higgs components 12 | neutral 0 {} | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}
+124 x 9 | scalars with right-handed weak charge 12 | Higgs components 12 | neutral 0 {} | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}
+129 x 1 | scalars with right-handed weak charge 36 | Higgs components 24 | neutral 6 {'t': 2} | net {'L': 12, 'd': 3, 'u': 3, 'Q': 3, 'e': 12, (0, 0, 0, -4): 27, (0, 0, 1, 1): 27, (0, 0, 0, 2): 27}
+130 x 9 | scalars with right-handed weak charge 12 | Higgs components 12 | neutral 0 {} | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}
+138 x 27 | scalars with right-handed weak charge 12 | Higgs components 12 | neutral 0 {} | net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3}
+
+$ build_notachyon.py look 130 138
+## (130, 0) x 9 SU(2) x SU(2) x SU(3) | SU(2) x SU(3) x SU(3) x SU(3) | SU(2) | depths x 36 (72, 72, 72) | tachyons 0 | fractions confined by ['A2', 'A2', 'A2']
+   fermions {'e*': 1, 'n': 217, 'e': 4, 'L': 11, 'H': 8, 'u': 3, 'd': 6, 'd*': 3, 'Q': 3} 
+   scalars (complex) {'n': 72, 'L': 3, 'H': 3, 'd': 3, 'd*': 3}
+   with other charges: fermions {(0, 0, 0, -4): 9, (0, 0, 0, -2): 45, (0, 0, 0, 2): 45, (0, 0, 0, 4): 9, (0, 0, 1, -1): 9, (0, 0, 1, 1): 9} scalars {(0, 0, 0, -2): 18, (0, 0, 0, 2): 18, (0, 1, 0, 0): 9, (1, 0, 0, 0): 9}
+   net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | first-order masses (kind, number for one Higgs component): how many {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+   D = 0 with neutral scalars (rank left, roots left, fields): (5, 10, 62)
+## (138, 0) x 27 SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) | depths x 36 (72, 72, 72) | tachyons 0 | fractions confined by ['A2', 'A2', 'A2']
+   fermions {'e*': 1, 'n': 151, 'e': 4, 'L': 11, 'H': 8, 'u': 3, 'd': 6, 'd*': 3, 'Q': 3} 
+   scalars (complex) {'n': 144, 'L': 3, 'H': 3, 'd': 3, 'd*': 3}
+   with other charges: fermions {(0, 0, 0, -4): 9, (0, 0, 0, -2): 45, (0, 0, 0, 2): 45, (0, 0, 0, 4): 9, (0, 0, 1, -1): 9, (0, 0, 1, 1): 9} scalars {(0, 0, 0, -2): 18, (0, 0, 0, 2): 18, (0, 1, 0, 0): 9, (1, 0, 0, 0): 9}
+   net {'L': 3, 'd': 3, 'u': 3, 'Q': 3, 'e': 3} | first-order masses (kind, number for one Higgs component): how many {('up', 1): 3, ('down', 1): 3, ('lepton', 2): 3}
+   D = 0 with neutral scalars (rank left, roots left, fields): (5, 10, 138)
+
+$ build_notachyon.py vacuum 138
+(138, 0) SU(2) x SU(2) x SU(3) | SU(3) x SU(3) x SU(3) | SU(2) x SU(2) confined by ['A2', 'A2', 'A2'] with 3 hidden SU(3)
+   Higgs scalars by sector {('U', (0, 0), 1): 12}
+   neutral scalars 144 ; also neutral under the three SU(3) 63 of which with right-handed weak charge 0 {('U', (0.0, 0.0, 0.0)): 6, ('U', (0.0, 1.0, -1.0)): 3, ('U', (0.0, -1.0, -1.0)): 3, ('U', (0.0, 1.0, 1.0)): 3, ('U', (0.0, -1.0, 1.0)): 3, ('t', (0.0, -0.0, -0.0)): 39}
+   anomalous U(1) trace 58.788 ; D = 0 (Cartan part): yes
+   fields on 57 ; unbroken roots ['A1', 'A1', 'A2', 'A2', 'A2', 'A2'] ; rank left 11 ; U(1) left besides Y: 0
+
+$ build_notachyon.py vacuum 130
+(130, 0) SU(2) x SU(2) x SU(3) | SU(2) x SU(3) x SU(3) x SU(3) | SU(2) confined by ['A2', 'A2', 'A2'] with 3 hidden SU(3)
+   Higgs scalars by sector {('U', (0, 0), 1): 12}
+   neutral scalars 72 ; also neutral under the three SU(3) 45 of which with right-handed weak charge 0 {('U', (0.0, 0.0, 0.0)): 12, ('t', (0.0, 0.0, 0.0)): 19, ('t', (0.0, 1.0, -1.0)): 1, ('t', (0.0, 1.0, 1.0)): 1, ('t', (0.0, -1.0, -1.0)): 1, ('t', (0.0, -1.0, 1.0)): 1}
+   anomalous U(1) trace 65.727 ; D = 0 (Cartan part): yes
+   fields on 8 ; unbroken roots ['A1', 'A1', 'A2', 'A2', 'A2', 'A2'] ; rank left 16 ; U(1) left besides Y: 5
+
+$ build_notachyon.py forces 138
+138 {'fermions': [27.333, 15.333, 6.0], 'scalars': [3.0, 1.0, 4.0], 'W_R': [-7.333, -0.0, -0.0]} | beyond the known particles [16.167, 12.167, 6.0] | massless bosons - fermions 640 - 784 = -144
+   extra fields at 1e+03: a coupling blows up at 2.2e+12 GeV
+   extra fields at 1e+10: string scale 5.1e+17, 1/a [13.3, 13.5, 31.9], 1/a_Y asked 22.5, misses +9.2; 1/a_3 - 1/a_2 +18.4
+   extra fields at 1e+13: string scale 3.6e+17, 1/a [32.4, 27.4, 38.5], 1/a_Y asked 45.7, misses +13.3; 1/a_3 - 1/a_2 +11.1
+   extra fields at 1e+15: string scale 3.1e+17, 1/a [44.8, 36.5, 42.9], 1/a_Y asked 60.9, misses +16.1; 1/a_3 - 1/a_2 +6.3
+   extra fields at 1e+16: string scale 2.9e+17, 1/a [50.9, 41.1, 45.1], 1/a_Y asked 68.4, misses +17.5; 1/a_3 - 1/a_2 +4.0
+   extra fields at 1e+17: string scale 2.8e+17, 1/a [57.0, 45.6, 47.2], 1/a_Y asked 76.0, misses +19.0; 1/a_3 - 1/a_2 +1.6
+
+$ build_notachyon.py save agents/opus-5.5-high/data/build_notachyon.json
+

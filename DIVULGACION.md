@@ -1,6 +1,138 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, decimoséptima entrada): una idea bonita se examina con dos quarks, y un dónut que fija el volumen
+## Lo último (31 de diciembre, decimoctava entrada): por qué el top va primero, un mando con dos muelles y una puerta que se cierra girando
+
+**En una frase.** La regla que dejaba un solo quark pesado explica ahora también por qué el bottom y el tau se quedan atrás, y hemos aprendido a construir cuerdas sin supersimetría que no se caen a la primera. *Los números medidos todavía no salen.*
+
+### 1. Tres partículas pesadas, y una mucho más
+
+La tercera familia tiene tres partículas con carga y masa grande:
+
+| Partícula | Masa |
+|---|---:|
+| top | 172,6 GeV |
+| bottom | 4,2 GeV |
+| tau | 1,8 GeV |
+
+*(Un GeV es más o menos la masa de un protón.)* El top pesa unas 40 veces más que el bottom: 172,6 ÷ 4,2 = 41. ¿Por qué?
+
+Una partícula pesa cuando su mitad izquierda y su mitad derecha se encuentran con el campo de Higgs. Son *tres* piezas que tienen que coincidir. En nuestras cuerdas hay dos Higgs: uno para el top y otro para el bottom y el tau.
+
+### 2. La cuenta: 3 − 1 − 1
+
+Cada pieza lleva dos etiquetas, las dos del 1 al 3: su **familia** y su **plano** escondido. Para que haya masa, las tres piezas tienen que llevar tres familias distintas *y* tres planos distintos. Fijamos el Higgs y contamos parejas posibles:
+
+1. las cargas dejan **3** parejas;
+2. «familias distintas» tacha 1;
+3. «planos distintos» tacha 1. Si es otra, queda 3 − 1 − 1 = **1** masa. Si es la misma que ya estaba tachada, quedan 3 − 1 = **2** masas iguales.
+
+¿Cuándo es la misma? *Cuando las dos mitades tienen las etiquetas desplazadas igual.* Hasta aquí, lo que ya sabíamos para el top. Lo nuevo es hacerlo para los tres.
+
+**El primer intento sale mal.** Si ponemos los dos Higgs en el mismo plano, la cuenta da:
+
+> 1 top, 1 bottom, 2 taus
+
+El bottom saldría tan pesado como el top, y habría dos taus iguales. No es nuestro mundo.
+
+**El segundo intento.** Estas cuerdas tienen dos copias de nuestras fuerzas, y hay que fundirlas en una. Hacerlo *gasta* uno de los tres planos: las partículas que vivían allí se vuelven pesadísimas y desaparecen de la cuenta. Ahora ponemos el Higgs del bottom en otro plano. El único socio que le quedaba al bottom era justo el gastado:
+
+> 1 − 1 = 0
+
+Con el tau pasa lo mismo si se gastan también sus dos socios. Queda:
+
+> 1 top, 0 bottom, 0 tau
+
+**En el primer escalón pesa solo el top.** El bottom y el tau tienen que esperar a un escalón más débil, y por eso pesan menos. *Once de nuestras cuerdas admiten esa disposición* (tres de ellas parecen la misma). Que sea esa y no otra lo elegimos nosotros: permitido no es lo mismo que obligado.
+
+### 3. ¿Cuánto más débil es el siguiente escalón?
+
+En estas cuerdas, para que el bottom pese hacen falta **tres campos encendidos** a la vez. Cada uno multiplica por un número pequeño, digamos S:
+
+> masa del bottom ÷ masa del top = N × S × S × S
+
+N ronda entre 45 y 77 en una cuenta que tomamos prestada de una cuerda parecida. Con S = 0,06:
+
+> 60 × 0,06 × 0,06 × 0,06 = 0,013
+
+Es justo el tamaño que se necesita a esas energías, entre 0,010 y 0,020. **Pero no podemos elegir S libremente.** En la cuerda que hemos calculado, M64, los campos tienen que equilibrarse entre sí y no se dejan hacer tan pequeños. El resultado: el bottom sale *de 9 a 30 veces* demasiado pesado y el tau *de 3 a 10*.
+
+*El orden es bueno; los tamaños, no.*
+
+### 4. El mando del volumen necesita dos muelles
+
+Hay un campo, el **dilatón,** que funciona como el mando del volumen de todas las fuerzas. Si queda suelto, los metales caerían de forma distinta unos de otros, y los experimentos dicen que no. Hay que sujetarlo.
+
+**Paso 1.** Una fuerza escondida, de las que no notamos, empuja el mando siempre hacia el mismo lado. *Un solo muelle no deja nada quieto.*
+
+**Paso 2.** Dos fuerzas escondidas distintas pueden empujar una contra otra. Entonces hay un punto donde se compensan. Esta idea tiene más de treinta años.
+
+**Paso 3, lo que hemos visto.** Al mirar qué materia lleva cada fuerza en cuerdas de verdad, aparece *otro mando.* Llamémoslo N: dice cuánto más fuerte es un muelle que el otro. Las dos fuerzas sujetan el volumen, pero de paso empujan N. Y N no tiene ninguna carga eléctrica ni parecida, así que las reglas que equilibran las cargas no lo notan.
+
+> Dos mandos piden dos frenos.
+
+Es una cuenta a mano. Nos deja un filtro barato para elegir cuerdas, y es exigente: de 253 parejas de fuerzas escondidas que teníamos guardadas, lo pasan 4.
+
+**Lo que sigue mal.** La energía del vacío que sale de esta idea es unas 10⁹⁷ veces mayor que la medida (un 1 con 97 ceros), y con el signo contrario. *Es un problema conocido, y no lo hemos arreglado.*
+
+### 5. M65: casi, pero no
+
+M64 suspendía cuatro exámenes. Hemos mirado a sus hermanas y una, **M65,** los aprueba. Sus tres fuerzas casi se juntan a energías enormes: el fallo entre la que más y la que menos es de 1, cuando en M64 era de 6 a 7. *Los tamaños están elegidos para que salga bien,* así que no es una predicción.
+
+Suspende el examen nuevo, el de los dos muelles: tiene una sola fuerza escondida útil. Probamos todas las maneras de cambiarle la parte escondida con giros de un tercio:
+
+1. hay 95;
+2. solo 3 son consistentes;
+3. cada una tiene 3 versiones: 3 × 3 = 9 cuerdas;
+4. ninguna de las nueve tiene a la vez tres familias y dos fuerzas escondidas limpias.
+
+M65 queda en reserva. Una pariente suya sí tiene las dos fuerzas, pero trae **seis** familias. *La dejamos abierta:* quizá otra operación la parta por la mitad.
+
+### 6. Una puerta que se cierra girando
+
+La **supersimetría** dice que cada partícula tiene una compañera. Nadie ha visto ninguna. ¿Se puede construir una cuerda sin ellas? Sí, pero casi siempre aparece un **taquión:** la señal de que el vacío se cae, como un lápiz de pie sobre su punta.
+
+Para que haya taquión tiene que haber una «puerta» con energía negativa. Y esa energía depende de cuánto giran los planos escondidos. La cuenta es la mitad de la suma de los giros, menos un medio:
+
+1. **sin girar:** 0/2 − 1/2 = −1/2. Puerta abierta.
+2. **un tercio de vuelta en dos planos, el otro quieto:** (1/3 + 1/3)/2 − 1/2 = 1/3 − 1/2 = −1/6. Entreabierta.
+3. **girando los tres:** (1/3 + 1/3 + 2/3)/2 − 1/2 = 2/3 − 1/2 = **+1/6.** Cerrada.
+
+*Girar los tres planos un tercio cierra la puerta.* Es una de las cosas más claras que hemos visto hacer al 3.
+
+La pega: para que pese un solo top hace falta un segundo giro, y ese deja planos quietos. Entonces cerramos la puerta de otra manera. El taquión necesita una flecha de cargas con longitud × longitud = 5/3. Elegimos la cuerda de modo que todas las flechas midan 2 o más, y como 2 es mayor que 5/3, *no hay flecha que sirva.*
+
+Lo hemos comprobado en 10.302 casos: **ningún taquión.** Antes esperábamos a tener suerte; ahora se construye.
+
+### 7. Lo que les falta a esos mundos
+
+**N138** tiene tres familias, las cargas buenas y un solo quark up pesado. Pero trae una fuerza débil de más, igual que la nuestra y para la mano derecha. Nadie la ha visto, así que tendría que apagarse. *El campo que podría apagarla ha desaparecido junto con las supercompañeras.* N138 queda apartada.
+
+**N759** sí tiene ese campo. Está **abierta, y no es candidata,** por dos razones: las fuerzas no se encuentran, porque al color le falta un 17 %, y encender el campo cuesta una energía que no sabemos pagar.
+
+**La pista que queda.** Si esa segunda fuerza débil se apagara cerca de 10.000 millones de GeV, las tres fuerzas se juntarían con un error del 1 %. El mecanismo ya se conocía. *Ninguna de nuestras cuerdas lo consigue todavía.*
+
+### 8. Tres copias que se pasan el sitio
+
+Última pieza. Imagina tres copias idénticas de una fuerza sentadas en corro. Una operación mueve a cada una al asiento de al lado; tras tres pasos, todo vuelve a su sitio. De ese intercambio nace un campo nuevo, y con él las masas salen de una suma con tres flechas:
+
+> masa = carga 1 + carga 2 girada 120 grados + carga 3 girada 240 grados
+
+Si las tres cargas son iguales, las flechas forman un triángulo cerrado y la suma es cero: *no hay masa.* Si las cargas son números corrientes, charm y top salen **exactamente** iguales, y el top pesa más de cien veces más. Para que pese uno solo, las propias cargas tienen que estar giradas 120 grados entre sí. Se puede, pero nada lo obliga.
+
+Además esta cuerda da **nueve** familias o ninguna: 0 o 9 en los 3573 casos probados. *No es la madre de la nuestra.* Nos quedamos con la regla de las tres flechas.
+
+### 9. ¿Cuánto hay que creerse?
+
+- **La cuenta 1, 0, 0:** hecha a mano y comprobada por código en las 27 maneras de desplazar etiquetas. Que las once cuerdas la admitan, por código y mirando solo qué está permitido.
+- **Los dos frenos:** a mano, y comprobado en cinco cuerdas. Las energías son estimaciones.
+- **La puerta del taquión:** a mano y por código. Vale en la primera aproximación; la energía del vacío de esos mundos no está calculada.
+- **M65 y su lista:** por código. Es un recuento, no una explicación.
+- **Corrección:** habíamos calculado que N138 podía estar en equilibrio sin fuerzas de más. Usaba un término con el signo contrario al esperado, así que *queda como pregunta abierta.*
+- **En todo:** un solo autor, y nadie más lo ha leído. *Ningún número medido sale todavía.*
+
+**Para leer más.** Dos fuerzas escondidas con materia: [hep-th/9204012](https://arxiv.org/abs/hep-th/9204012). Partículas intermedias que juntan las fuerzas: [hep-th/9510094](https://arxiv.org/abs/hep-th/9510094). Tres copias en corro: [hep-th/9610106](https://arxiv.org/abs/hep-th/9610106) y [hep-ph/9705202](https://arxiv.org/abs/hep-ph/9705202).
+
+## 31 de diciembre (decimoséptima entrada): una idea bonita se examina con dos quarks, y un dónut que fija el volumen
 
 **En una frase.** La regla que deja un solo quark pesado ya se puede suspender con números medidos: una de sus dos versiones suspende y la otra sigue viva. Y hemos construido una cuerda sin mando del volumen, *pero suena unas 85 veces demasiado fuerte.*
 

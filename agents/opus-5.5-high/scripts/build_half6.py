@@ -316,7 +316,7 @@ def third(V, with3=True):
                     R[:, 0] += sum(m * x * x for m, x in zip(turn, c, strict=True))                         # the turn acts on the class x of its plane
                     R[:, 1] += c[1] ** 2 * turn[1] + 2 * c[2] ** 2 * turn[2]
                     if with3: R[:, 2] += g1[0] - k
-                    out.append(("t" if n == (1, 0) else "w" + "t" * n[0], (*n, k), P[at], R % 3, None))
+                    out.append(("t" if n == (1, 0) else "w" + "t" * n[0], (*n, k), P[at], R % 3, c))
     return out
 
 

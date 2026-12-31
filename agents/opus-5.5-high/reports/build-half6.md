@@ -5,6 +5,8 @@
 
 # build-half6: ¿falta el 2, o falta otro 3?
 
+> **Nota (build-su4, 31 de diciembre).** «SU(4) limpia» quiere decir aquí limpia *por cargas*. Al contar las masas, sus sextetes necesitan 13 campos o más, y las dos cuerdas caen. Ver [build-su4](build-su4.md).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17489 a R17496 y R17507 a R17516, solo propuestas. Un autor, un programa, sin lector. Programa: [build_half6.py](../scripts/build_half6.py). Salida entera: [build_half6.txt](../data/build_half6.txt).
 
 ## 1. Dónde viven las seis familias

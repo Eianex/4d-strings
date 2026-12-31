@@ -4,6 +4,8 @@
 
 # core-pairtest: ¿se cancelan de verdad los productos en M62 y en M1?
 
+> **Nota del 31 de diciembre de 2026, integración 98.** La pareja parecida al Higgs que queda sin masa en el punto arreglado de M62 *puede* pesar: ninguna carga lo prohíbe (R15821) y sus primeros productos llevan diez valores (R15822). Los dos más cortos tienen el mismo tamaño y podrían anularse; sin decidir ([core-pair62](core-pair62.md)).
+
 > **Nota del 30 de diciembre de 2026, integración 84.** Las fuerzas y el protón de P1 y P2, que aquí no se recalcularon, ya están en `core-m1sheet`: las fuerzas pasan solo con el factor 3 (R13662) y el protón pide de 8,3 · 10⁹ a 1,6 · 10¹⁰ GeV (R13665). Los 1,9 · 10⁹ GeV citados son del punto de siete campos.
 
 > **Nota del 30 de diciembre de 2026, integración 83.** Registrado como R13440 a R13449; un autor. Repetidos `point`, `swap` y `fall`, misma salida; un test rehace la razón −1, los cinco productos sueltos y las cinco relaciones de signos. No repetidas las integrales.

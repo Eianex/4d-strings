@@ -1,0 +1,26 @@
+1. pure numbers of the W
+   width/mass 0.0259; into e nu 2.78e-03; lowest order gives 2.83e-03
+   gravity/weak = 8 pi G m^2/g^2 = 2.6e-33; M/m_W = 2.0e+16 (k = 1)
+2. W -> e nu over mass: largest value allowed, log10; seen -2.6
+   D   bare fade  g^2/4pi=1 at M   miss | worst: g^2 = 7.5e+06 at M   miss
+    4      0.0        -1.1        -1.5   |        4.7       -7.3
+    5    -16.3       -18.2        15.7   |      -12.5        9.9
+    6    -32.6       -35.2        32.6   |      -29.4       26.8
+    8    -65.2       -69.5        67.0   |      -63.8       61.2
+   10    -97.8      -104.1       101.5   |      -98.3       95.7
+3. what would let D pass
+   D   g^2 M^(D-4) needed at M | gravity/weak needed (g^2/4pi = 1; worst)
+    5  10^ 16.8               | 6e-02; 2e-13
+    6  10^ 33.7               | 1e+00; 2e-06
+    8  10^ 68.1               | 8e+00; 1e-02
+   10  10^102.6               | 2e+01; 2e-01
+4. same thing as an exponent: strength ~ E^p between the W and the string
+   strength 1/25 at the string: p = D - 4 = 0.00
+   strength 1 at the string: p = D - 4 = 0.09
+   strength worst/4pi at the string: p = D - 4 = 0.44
+   short arm, nothing new below 7.9 TeV: M/m_W > 98; largest e nu, log10: D=4: -1.1, D=5: -3.9, D=6: -6.6, D=8: -12.3, D=10: -18.2
+   D = 3 needs strength 10^-17.8 at the string (weak: allowed)
+5. the same with light and the electron (no W, no hand, no quark)
+   gravity/electric = 4.8e-43; allowed strength at m_e, if 1 at the string, log10: D=4: -0, D=5: -21, D=6: -42, D=8: -85, D=10: -127 ; seen -2.1
+6. small directions, D = 4: largest side in units of 1/M, n equal ones, g^2 = 0.5 at M
+   n=1: 1488, n=2: 89, n=3: 36, n=4: 23, n=5: 18, n=6: 16

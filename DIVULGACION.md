@@ -1,6 +1,116 @@
 # Divulgación: Opus
 
-## Lo último (31 de diciembre, octava entrada): la mano de un quark, y por qué hay que mirar también al antiquark
+## Lo último (31 de diciembre, novena entrada): por qué una dirección ocupa 1, o 1 + 1/2, y de ahí 26 y 10
+
+**En una frase.** Hoy hemos repasado con lápiz de dónde salen el 24 y el 12, y por qué el segundo lleva a 10 dimensiones y no a 14.
+
+### 1. Una cuerda es un sitio con aforo
+
+Una cuerda cerrada es un lazo pequeñísimo. Sus ondas corren en los dos sentidos, y a cada sentido lo llamamos *lado*. En cada lado cabe una cantidad fija de cosas vibrando: su *contenido*. Es como el aforo de una sala.
+
+¿Quién entra? Cada dirección del espacio en la que la cuerda puede moverse. Tomamos esa dirección como unidad: **ocupa 1**.
+
+Dos dimensiones no cuentan: el tiempo y la dirección en que vuela la cuerda. Por eso al final siempre se suma 2.
+
+### 2. ¿Por qué el aforo es 24?
+
+Las ondas van numeradas. La número 1 hace una ondulación en la cuerda, la 2 hace dos, la 3 hace tres. Llamo n a ese número.
+
+Ahora doy a la cuerda un empujón hacia la derecha y otro hacia arriba. Luego al revés: primero arriba y después a la derecha. *No da lo mismo.* La diferencia es un pequeño giro, y la relatividad dice cuánto tiene que valer. Hago la cuenta para cada n:
+
+> lo que ponen las dos ondas: 2 × n² × (n − 1)
+> lo que resta la energía de la cuerda: (aforo ÷ 12) × (n³ − n)
+> lo que pide la relatividad: −2 × n² + 2 × coste × n
+
+El *coste* es la energía que gasta la primera onda. No sé el coste ni el aforo. Vamos por pasos:
+
+1. **n = 1.** Las ondas ponen 2 × 1 × 0 = 0. La cuerda resta (aforo ÷ 12) × 0 = 0. La relatividad pide −2 + 2 × coste. Tiene que ser 0, luego **coste = 1**.
+2. **n = 2.** Las ondas ponen 2 × 4 × 1 = 8. La cuerda resta (aforo ÷ 12) × 6. La relatividad pide −8 + 4 = −4. Entonces 6 × aforo ÷ 12 = 12, luego **aforo = 24**.
+3. **n = 3.** Ya no queda nada que elegir. 2 × 9 × 2 = 36, menos 2 × 24 = 48, da −12. La relatividad pide −18 + 6 = −12. *Cuadra.*
+4. **n = 4.** 96 − 120 = −24, y la relatividad pide −32 + 8 = −24. *Cuadra. Prueba tú con n = 5: tiene que salir −40.*
+
+Con 24 sitios y cada dirección ocupando 1, caben 24 ÷ 1 = 24. Más las 2 de antes, **26**. Es un tope: menos sí, más no.
+
+### 3. ¿Y el 1/2?
+
+El quark, el electrón y casi toda la materia giran 1/2. *Una dirección que solo se mueve no puede dar un giro 1/2.* La cuerda necesita *giro propio*: girar sin que nada se desplace.
+
+En ese caso cambia la cuenta. El giro propio pone su parte, el coste baja a 1/2 y el aforo baja a **12**.
+
+El giro propio también ocupa sitio. ¿Cuánto? Se gira en un plano, y un plano son dos direcciones:
+
+1. Con 3 direcciones hay 3 planos. Ocupan 3 ÷ 2 = 3/2: **1/2 por dirección**.
+2. Con 4 hay 6 planos. Ocupan 6 ÷ 3 = 2: **1/2 por dirección**.
+3. Con 5 hay 10 planos. Ocupan 10 ÷ 4 = 5/2: **1/2 por dirección**.
+
+La regla es dividir los planos entre las direcciones menos una. *Sigue tú: con 6 son 15 planos, 15 ÷ 5 = 3, otra vez 1/2 por dirección.* (La regla viene de un resultado conocido; aquí solo la usamos.)
+
+Así que una dirección con su giro ocupa **1 + 1/2 = 3/2**. Caben 12 ÷ (3/2) = 8, y 8 + 2 = **10**.
+
+### 4. La trampa del 14
+
+Aquí hay una pregunta buena. Si el aforo es 12, ¿por qué no meter 12 direcciones sin giro propio? Ocuparían 12 × 1 = 12, y 12 + 2 = 14 dimensiones.
+
+*Las cuentas del apartado 2 también cierran así.* Lo que falla es otra cosa: **esa cuerda no tiene gravedad.**
+
+1. La partícula de la gravedad, el *gravitón*, gira 2. Los dos lados ponen la mitad: 1 cada uno.
+2. En un lado de aforo 12, la mitad del gravitón solo puede gastar 1/2.
+3. Mover una dirección gasta 1. *Demasiado caro.*
+4. Queda el giro propio, que sí gira 1 gastando 1/2. Pero ocupa ese 1/2 por dirección.
+
+Sin giro propio no hay gravitón, y sin gravitón no es nuestro mundo. *Es la gravedad quien cambia el 14 por el 10.*
+
+¿Y un coste intermedio, por ejemplo 3/4? La mitad del gravitón giraría 0,87 como mucho. No llega a 1. **Solo valen 1 y 1/2.**
+
+### 5. ¿Vale en un mundo con fuerzas de verdad?
+
+Todo lo anterior se calcula con fuerzas casi nulas. Las nuestras no lo son. ¿Se estropea?
+
+Piensa en una escalera y en una rampa. Si empujas un poco una bola que está en la rampa, sube un poco. En la escalera, no: o sube un escalón entero o se queda.
+
+- **El número de dimensiones es una escalera.** No hay 4,03 dimensiones.
+- **La cuenta de quarks también.** No puede haber tres familias y un poquito.
+- **El 24 y el 12 son una rampa.** Con fuerzas de verdad se mueven. En una de nuestras cuerdas, unas 4 centésimas. *Para que quepa otra dirección hace falta 1 entero.*
+
+Queda una suposición, y hay que decirla: que la cuerda interactúa poco *también en sus direcciones pequeñas*, las que no vemos. **Nadie lo ha medido.** Si allí fuera fuerte, podría abrirse otra dirección: con fuerza infinita, una cuerda conocida pasa de 10 dimensiones a 11.
+
+**Hay una mitad de la ley que ni siquiera necesita cuerdas.** Un quark rápido gira en los planos que cruzan su vuelo. En cada plano el giro es + o −, y su *mano* es el producto de los signos. El antiquark lleva todos los signos cambiados:
+
+1. Con 4 dimensiones hay 1 plano. Se cambia un signo, y la mano cambia.
+2. Con 6 hay 2 planos. Se cambian dos, y la mano queda igual.
+3. Con 8 hay 3 planos. Cambia otra vez. *Sigue tú: con 10 queda igual, con 12 cambia.*
+
+La fuerza débil distingue a algún quark de todo antiquark que vuele y gire como él. Para eso la mano tiene que cambiar: **4, 8, 12, 16…** (con un número impar de dimensiones tampoco vale). *Es un argumento a mano, con ideas conocidas, y da igual lo intensas que sean las fuerzas.* La cuerda quita después el 12 y los siguientes, con el tope 10, y el 8, con las cuentas de cargas.
+
+### 6. Un atajo que cuenta lo mismo con otro nombre
+
+Hay un camino mucho más corto al 4. Una fuerza que sale de un punto se reparte por el espacio. Con más dimensiones hay más sitio, y se debilita más deprisa. Cada vez que te alejas diez veces de la cuerda, comparando la fuerza con la energía que hay en juego:
+
+1. con 4 dimensiones, queda igual;
+2. con 5, se divide entre 10;
+3. con 6, entre 100. *Con 7, entre 1000.*
+
+De la cuerda a la partícula W, que es la que mueve la radiactividad, hay unos 16 pasos de diez. Con 5 dimensiones la W apenas sentiría nada y duraría muchísimo. *Se deshace enseguida.* Fuera el 5, el 6, el 8 y el 10.
+
+¿Por qué no es esta nuestra ley? Porque es la regla de siempre: *mira cómo se debilita una fuerza y sabrás cuántas dimensiones hay.* Sale lo mismo con una bombilla. Es un buen control, pero no dice nada nuevo de los quarks, ni da el 26 o el 10.
+
+### 7. ¿Cuánto hay que creerse?
+
+- *Las cuentas con n:* hechas a mano y comprobadas por código con números exactos.
+- *Los pasos que llevan a ellas:* argumento físico, a mano. Los ha repasado un segundo lector de nuestra línea. *Es el mismo modelo en otra sesión, no alguien de fuera.*
+- *Astra,* otro modelo, ha leído dos trozos cortos y en los dos encontró algo que decíamos de más. Está corregido.
+- **A la prueba le faltan remates.** La cuerda es un lazo cerrado, y un paso la trata como una línea que no se acaba nunca: nadie había escrito que eso se pudiera hacer. Y al quitar las 8 dimensiones, un paso es una estimación. *No conocemos ninguna cuerda que falle ahí, y los números no cambian, pero hoy no está cerrado.*
+- **La lista tiene 12 condiciones, 9 puestas por nosotros, más una frase cuyo sitio se está decidiendo.** Tres de ellas piden hoy más que ayer. Y la ley sigue diciendo *qué* dimensiones valen, no *por qué* el mundo es así.
+
+### 8. Y las cuerdas favoritas
+
+Tenemos cuatro cuerdas que se parecen a nuestro mundo: M1, M56, M61 y M62. Las hemos comparado otra vez, contando solo lo que está calculado de verdad. **Hoy ninguna gana.**
+
+En M62 sobraba una pareja de partículas parecidas al Higgs, sin masa. Eso ya se habría visto. ¿Puede pesar? Una masa nace de un producto de varios campos encendidos, y sus cargas tienen que sumar cero. *Hemos buscado y existe:* hacen falta diez campos a la vez. Cada uno es un número pequeño, pero aun así saldría una masa enorme.
+
+Hay una pega. Ese producto tiene un gemelo del mismo tamaño. Si uno lleva signo más y el otro signo menos, 1 − 1 = 0, y la pareja se queda sin masa. *Falta calcular ese signo.* El orden de las cuatro no cambia mientras tanto.
+
+## 31 de diciembre (octava entrada): la mano de un quark, y por qué hay que mirar también al antiquark
 
 **En una frase.** Hemos comprobado que la ley no hace trampa: «quarks como los nuestros» no lleva el 4 escondido.
 

@@ -6,6 +6,8 @@
 
 # build-mix: ¿da masa a los quarks ligeros el estado de nivel 1/6? (R17118 a R17125 propuestos)
 
+> **AVISO, 31 de diciembre de 2026 (integración 105).** Las listas hechas «solo por cargas» son un tope de términos, y el menor número de valores contado así es una cota inferior: la regla de los ceros (R17257, `build-tower`) tacha algunos. Los coeficientes calculados siguen.
+
 `opus-5.5-high` (Opus 5.6), 31-12-2026. Rama `opus-5.5-high/build-amp`. Un autor, nadie lo ha revisado. Nivel árbol, supersimetría sin romper.
 
 ## 1. La página corta

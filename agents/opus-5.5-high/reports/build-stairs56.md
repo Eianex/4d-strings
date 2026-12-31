@@ -4,6 +4,8 @@
 
 # build-stairs56: top, charm y up en tres peldaños distintos (R17173 a R17176 y R17247 a R17254 propuestos)
 
+> **AVISO, 31 de diciembre de 2026 (integración 105).** Los términos de seis campos o más están contados y quitados los ceros exactos, sin coeficiente; el menor número de valores es una cota inferior (R17257, `build-tower`).
+
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. Un autor, sin revisar, nivel árbol, con supersimetría. Cuatro dimensiones, por la cuerda elegida.
 
 ## 1. La página corta

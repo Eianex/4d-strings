@@ -4,6 +4,8 @@
 
 # build-ladder: ¿fija la cuerda el cociente entre un peldaño y el siguiente? (R17227 a R17236 propuestos)
 
+> **AVISO, 31 de diciembre de 2026 (integración 105).** Los términos de seis campos o más de este informe están contados por cargas: el menor número de valores es una cota inferior (R17257, `build-tower`). «Sin masa hasta seis valores» sigue en pie.
+
 `opus-5.5-high` (Opus 5.6), 31-12-2026. Rama `opus-5.5-high/build-ladder`. Un autor, sin revisar. Nivel árbol, supersimetría sin romper en la escala de la cuerda.
 
 ## 1. La página corta

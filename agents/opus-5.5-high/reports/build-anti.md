@@ -45,3 +45,18 @@ En las 18 clases de madres SU(5) con giro (1,2,3)/6, todos los dieces contrarios
 *Ninguna madre de nueve tiene dos.* El camino de orden tres se cierra en este giro, salvo que el sector del propio paso traiga contrarios. El de orden dos queda abierto.
 
 **6. El seguro de las cargas sueltas** pide E7 oculta. Con neto seis solo hay tres madres así: la SU(5) (9,1) y las E6 (5,1) y (5,2). Son las de los 108 lugares ya guardados.
+
+**7. Una cuenta que obliga** (`symbolic`). Dentro de E8 hay cinco dieces sin torcer. Son i = 1…5, uno por cada valor del índice de la otra SU(5). Cada uno sale como campo, como contrario o como bosón, según el giro.
+
+- *El paso.* Con orden dos, el diez número i deja Q si su fase wᵢ es 1/2, y u con e si es 0. Las cinco fases suman un entero. Luego el número de Q es par (0, 2 o 4) y el de u es impar (5, 3 o 1).
+- *La paridad.* El producto Q Q Q Q u, con los cinco índices distintos, no lleva ninguna carga. Sus signos multiplican +1. Con dos Q y tres u ocurre igual.
+- *Resultado:* **de los cinco, los impares son siempre un número par.** Al menos uno es par.
+
+Con paso de orden tres, cada i deja Q, u o e, con x, y y z veces y x − y múltiplo de tres. Los cinco pueden ser impares solo si x es impar: (1,1,3), (3,0,2) o (1,4,0).
+
+**8. Qué pide eso.** Con orden dos, uno de los cinco es par y no puede ser de una familia. Hay dos casos:
+
+- es un campo: necesita una pareja par propia, además de las dos impares;
+- es un bosón de una fuerza mayor que la nuestra: al pesar se come una pareja par, que también debe existir.
+
+Así que dos dieces contrarios no bastan. **Hacen falta tres:** dos impares y uno par y pesado.

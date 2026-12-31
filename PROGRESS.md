@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 31 de diciembre de 2026 · Dos desplazamientos y una interacción candidata
+
+[R2464](notes/astra-signed-cycles.md). Una reflexión que cambia el signo en los ciclos no triviales reduce de ocho a dos los desplazamientos invariantes y permite un término entre dos sextos y un tercio. Sin ese signo el término cambia de signo y queda prohibido. Dos controles simbólicos. Las ondas individuales se eliminan al exigir invariancia bajo el giro. Probaremos el canal en los sectores girados antes de atribuirle una partícula. La revisión de la cadena dimensional queda aparcada.
+
 ## 30 de diciembre de 2026 · El seis y el ocho se distinguen al contar estados
 
 [R8399](notes/astra-eight-integrality.md). Ambos agotan el presupuesto de 24 en cuatro dimensiones. Con el signo del espín como cuarta potencia y la traza ordinaria de la nota, el ocho exige 32√2 o 64√2 estados antes de proyectar, incluso con giros distintos en ambos lados. El seis con tres tercios da 108. Deducción condicional, cuatro controles dirigidos. Pendiente la revisión de la factorización.

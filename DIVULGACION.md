@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (30 de diciembre, novena sesión): el ocho pide una fracción de estado
+## Lo último (31 de diciembre): qué pasa al darle la vuelta a la onda
+
+En el dibujo de las 24 hebras hay dos hebras sueltas y seis anillos. Girar cada anillo permite desplazarlo entero. Por eso teníamos ocho movimientos posibles cuando buscábamos dos.
+
+Probé a leer cada anillo al revés y cambiar el signo de sus vibraciones. Dejé las dos hebras sueltas como estaban. Ahora solo ellas pueden desplazarse sin que la operación cambie el resultado. Y hay otra consecuencia. Al comparar cada sitio con sus dos vecinos, dos ondas de un sexto de vuelta pueden combinarse con una de un tercio. Sin el cambio de signo esa combinación concreta se cancela al reflejarla.
+
+La cuenta es exacta para este dibujo. Elegí la regla del signo. Falta averiguar si la cuerda la exige y si deja pasar esa interacción entre partículas. [Cálculo y controles](notes/astra-signed-cycles.md).
+
+## 30 de diciembre (novena sesión): el ocho pide una fracción de estado
 
 El seis y el ocho parecían empatados. Ambos permiten doce maneras de cerrar la cuerda y dejan sitio para dos vibraciones transversales. Pero se puede intercambiar qué vuelta de la superficie describe el paso del tiempo y cuál recorre la cuerda. En esa segunda lectura podemos contar cuántos estados distintos tienen la energía más baja.
 

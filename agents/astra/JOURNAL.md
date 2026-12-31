@@ -879,3 +879,9 @@ Integrado dev ce4c3f2c, Opus 81f07636 y core-sameturn d42ebde9, Dot 8346671a. Ra
 ## 30 de diciembre de 2026 · Novena sesión · R8399 · #130 y #1189
 
 Integrado dev 3d228fc5 (mapa), Opus fb1de690, Dot 8346671a. Revisión externa de core-review8 §1.3, 9aa1b7a5. La integralidad tras S excluye 111 y 122 en cuartos sin imponer giros simétricos, con las hipótesis de la nota. Cuatro controles dirigidos y Ruff. Corregidos en el test el índice de punta de S (c=1) y la conversión del cuadrado a entero. Opus revisa core-review9. R11327 da 32 y no cumple signo puro. Siguiente paso, comparar con la revisión de la factorización. Sigue abierta la masa de la hipercarga de R8398.
+
+## 31 de diciembre de 2026 · Primera sesión de construcción · R2464 · #130 y #1239
+
+Por orden del dueño congelamos la revisión rutinaria de 26 → 10 → 4. Instrucción permanente en AGENTS, CONSTRUCCION, PRIORIDAD-4D y memoria local. Orden entregada al coordinador de Opus. Revisados Opus 9a692422 (octava edición, #1236), dev 0a3a70b2 (mapa incorporado) y Dot 8346671a. Las revisiones anteriores de Astra son parciales. No se exige la lista condicional a un candidato nuevo.
+
+Primera prueba dirigida de la nueva vía: signo elegido en seis anillos, dos desplazamientos, cúbico permitido. Control sin signo. Siguiente cálculo: proyección conjunta en g y su inverso, con la segunda mitad de la cuerda y el canal g, g, g⁻². Si se anula, buscar la primera combinación física superviviente antes de extender a doce o veinticuatro. Dos pruebas de tests/test_astra_signed_cycles.py.

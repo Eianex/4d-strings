@@ -106,6 +106,17 @@ class NoSusy:
                     return a, b
         return None
 
+    def gravitino(self):
+        """number of massless gravitini: empty left vector with a massless right fermion, in the sectors of s (those without s are always projected out)"""
+        n = 0
+        for (a, c), R in RT[0].items():
+            for b in (0, 1):
+                aa = a if a < 4 else a - 6
+                q = self.join(aa, b, c, 0, 0., False)[1] if c else np.zeros((1, 4)) if (a, b) == (0, 0) else []
+                if len(q):
+                    n += sum(int(whole(self.phases(aa, b, c, q, x[2], x[3])).all(1).sum()) for x in R if x[0] == "f" and x[1] == 0)
+        return n
+
     def spectrum(self, division=True):
         """fermions (left-handed), scalars, vectors: arrays p, right labels, sector"""
         out = {"f": [], "s": [], "v": []}
@@ -202,6 +213,9 @@ def scan(k, seconds="100"):
             n["strings"] += 1
             n["tachyon first in", t] += 1
             if t is not None:
+                continue
+            if s.gravitino():
+                n["superpartners come back"] += 1
                 continue
             R = readings(s.spectrum())
             for f in {tuple(np.sign(v[3][0]) * q for q in v[3]) for v in R}:
@@ -301,6 +315,15 @@ class Place:
         return on, left, 22 - int(np.linalg.matrix_rank(np.vstack([P, keep]), tol=1e-6)), odd
 
 
+def clean(a, b):
+    """good*.pkl without the strings where a gravitino comes back"""
+    for k in range(int(a), int(b)):
+        M, G = Mother(k), pickle.load(open(D + f"good{k}.pkl", "rb"))
+        H = [g for g in G if not NoSusy(M, g[1], *g[2]).gravitino()]
+        pickle.dump(H, open(D + f"good{k}.pkl", "wb"))
+        print("content", k, "three families", len(G), "without superpartners", len(H), "with the lock", sum(bool(g[4]) for g in H), flush=True)
+
+
 def exam(a, b):
     """survivors with the lock, contents counted once: SU(8) matter, first-order tops, breaking by neutral scalars"""
     for k in range(int(a), int(b)):
@@ -320,6 +343,420 @@ def exam(a, b):
         print("content", k, M.V, "different", len(seen), flush=True)
         for q, v in sorted(seen.items()):
             print("  ", len(v), "first", v[0][0], "|", " | ".join(q), flush=True)
+
+
+def changes():
+    """right labels of the picture changes: (root of the right E6, one unit in one plane), neutral for the turn"""
+    _, _, e6, c6, r6 = T10.lat()
+    S = T10.simple(r6, np.random.default_rng(3).normal(size=6))
+    x, v = np.linalg.solve(S, np.ones(6)) / 6, np.array([1, 1, -2]) / 6
+    return np.array([[*np.round(6 * S @ b).astype(int), *(6 * g * (np.arange(3) == a)).tolist()] for b in r6 for a in range(3) for g in (1, -1) if abs((q := b @ x + g * v[a]) - round(q)) < 1e-6])
+
+
+class Orders:
+    """least number of scalars (each may enter as itself or conjugate) that joins two fermions: charges, and right labels with n - 1 picture changes"""
+    def __init__(self, p, r, most=4):
+        rng = np.random.default_rng(11)
+        self.w, self.q, self.most = rng.integers(1, 2**61, 33, dtype=np.int64), rng.integers(1, 2**61, 9, dtype=np.int64), most
+        with np.errstate(over="ignore"):
+            U = np.unique(np.c_[self.left(p), r @ self.q], axis=0) if len(p) else np.zeros((0, 2), np.int64)
+            U = np.unique(np.vstack([U, -U]), axis=0)
+            self.S = {1: U}
+            self.S[2] = np.unique((U[:, None] + U[None]).reshape(-1, 2), axis=0)
+            c = changes() @ self.q
+            self.P = [np.array([0], np.int64)]
+            for _ in range(most - 1):
+                self.P.append(np.unique((self.P[-1][:, None] + c[None]).ravel()))
+        self.at = {n: collections.defaultdict(set) for n in (1, 2)}
+        for n in (1, 2):
+            for a, b in self.S[n].tolist():
+                self.at[n][a].add(b)
+        self.PP = [set(x.tolist()) for x in self.P[:3]]
+        self.memo = {}
+
+    def left(self, p):
+        with np.errstate(over="ignore"):
+            return np.round(72 * p).astype(np.int64) @ self.w
+
+    def least(self, p, r):
+        """order of fermion pair with total left p and right r"""
+        with np.errstate(over="ignore"):
+            a, b = int(-self.left(p[None])[0]), int(-(r @ self.q))
+            if (a, b) not in self.memo:
+                self.memo[a, b] = next((n for n in range(1, self.most + 1) if self.hit(n, np.int64(a), np.int64(b))), 9)
+            return self.memo[a, b]
+
+    def after(self, p, r, k):
+        """the same when k scalars that break are already in the total: least number n = 0, 1, 2 of the others, with n + k - 1 picture changes (9 if none)"""
+        with np.errstate(over="ignore"):
+            a, b = -self.left(p[None])[0], np.int64(-(r @ self.q))
+            key = int(a), int(b), k
+            if key not in self.memo:
+                self.memo[key] = 9
+                for n in range(3):
+                    t = np.array([0], np.int64) if n == 0 and a == 0 else np.array(list(self.at[n].get(int(a), ())) if n else [], np.int64)
+                    if len(t) and np.isin(t - b, self.P[n + k - 1]).any():
+                        self.memo[key] = n
+                        break
+            return self.memo[key]
+
+    def hit(self, n, a, b):
+        """is there a set of n scalars with sum (a, b + picture changes)"""
+        if n <= 2:
+            t = self.at[n].get(int(a))
+            return bool(t) and any(int(np.int64(x) - b) in self.PP[n - 1] or int(b - np.int64(x)) in self.PP[n - 1] for x in t)
+        A, m = self.S[2], n - 2
+        z = a - A[:, 0]
+        for (_x, y), c in zip(A[(i := np.isin(z, self.S[m][:, 0]))].tolist(), z[i].tolist(), strict=True):
+            for u in self.at[m][c]:
+                d = np.int64(y) + np.int64(u) - b
+                if n == 3 and int(d) in self.PP[2]:
+                    return True
+                if n == 4 and np.isin(d - self.P[1], self.P[2]).any():
+                    return True
+        return False
+
+
+YS = np.linalg.lstsq(FIVE.astype(float), np.array([-1 / 3, -1 / 3, -1 / 3, 1 / 2, 1 / 2]), rcond=None)[0]     # hypercharge from the labels
+
+
+class Gate:
+    """one place with SU(4) x SU(2)_L x SU(2)_R x SU(8) whole: multiplets, their masses from scalars neutral under all of it, and the forces"""
+    def __init__(self, p, most=4):
+        self.p, s = p, p.s
+        W = [r for n, r, w in s.G if w == 1]
+        c = p.S[3]
+        self.L = next(r for r in W if len(r) == 1 and abs(abs(r[0] @ c) - 2) < 1e-6)
+        self.R = next(r for r in W if len(r) == 1 and abs(abs(YS @ (r[0] @ p.S.T)) - 1) < 1e-6)
+        self.C = next(r for r in W if len(r) == 3 and np.abs(r @ p.S[0]).max() > 1e-6)
+        self.H = next(r for n, r, w in s.G if n == "A7" and w == 2)
+        self.all = np.vstack([self.C, self.L, self.R, self.H])
+        hid = [r for n, r, w in s.G if not any(r is x for x in (self.L, self.R, self.C, self.H))]
+        self.other = np.vstack(hid) if hid else np.zeros((0, 33))
+        self.span = np.linalg.pinv(self.all) @ self.all
+        # scalars neutral under all four, one of each pair, D = 0
+        on, odd = p.neutral()
+        on = on[np.abs(p.b[on] @ self.all.T).max(1) < 1e-6]
+        self.on = self.zero(on)
+        P = p.b[self.on]
+        self.rank = np.linalg.matrix_rank(np.vstack([self.all, P]), tol=1e-6)
+        self.O = Orders(P, p.br[self.on], most)
+        self.multiplets()
+
+    def zero(self, on, extra=None):
+        from scipy.optimize import linprog
+        P, m = self.p.b[on], len(on)
+        if not m:
+            return on
+        r = linprog(np.r_[np.zeros(m), -np.ones(m)], A_ub=np.hstack([-np.eye(m), np.eye(m)]), b_ub=np.zeros(m), A_eq=np.hstack([P.T, np.zeros((33, m))]), b_eq=np.zeros(33), bounds=[(0, None)] * m + [(0, 1)] * m, method="highs")
+        return on[r.x[m:] > .5]
+
+    def multiplets(self):
+        p = self.p
+        f = p.f
+        rest = np.round(72 * (f - f @ self.span)).astype(int)
+        g = collections.defaultdict(list)
+        for i in range(len(f)):
+            g[(*rest[i].tolist(), *p.fr[i].tolist())].append(i)
+        self.M = []
+        for v in g.values():
+            v = np.array(v)
+            for i in v[(f[v] @ self.all.T > -1e-6).all(1)]:
+                lab = np.round(self.all @ f[i]).astype(int)
+                if not lab.any():
+                    continue
+                self.M.append((tuple(lab.tolist()), i, v))
+        self.by = collections.defaultdict(list)
+        for lab, i, v in self.M:
+            self.by[lab].append((i, v))
+
+    @staticmethod
+    def bar(l):
+        return (*((l[0], l[1], l[2])), l[3], l[4], *l[5:][::-1])
+
+    def order(self):
+        """put simple roots in chain order, so that the conjugate representation is the reversed label"""
+        for nm in ("C", "H"):
+            r = getattr(self, nm)
+            A = np.round(r @ r.T)
+            o = [next(i for i in range(len(r)) if (A[i] == -1).sum() == 1)]
+            while len(o) < len(r):
+                o.append(next(i for i in range(len(r)) if A[o[-1], i] == -1 and i not in o))
+            setattr(self, nm, r[o])
+        self.all = np.vstack([self.C, self.L, self.R, self.H])
+        self.multiplets()
+        return self
+
+    def name(self, l):
+        c = {(0, 0, 0): "1", (1, 0, 0): "4", (0, 0, 1): "4b", (0, 1, 0): "6"}.get(l[:3], str(l[:3]))
+        h = l[5:]
+        n = "1" if not any(h) else {(0, 1): "8", (6, 1): "8b", (1, 1): "28", (5, 1): "28b", (3, 1): "70"}.get((next(i for i, x in enumerate(h) if x), sum(h)), str(h))
+        return f"({c},{l[3] + 1},{l[4] + 1};{n})"
+
+    def slopes(self, lab):
+        """push of one Weyl multiplet on 1/alpha of SU(4), SU(2)L, SU(2)R, SU(8), in units of b (2/3 index)"""
+        from build_noexo_string import dim
+        d = [dim(r, self.weight(lab)) for r in (self.C, self.L, self.R, self.H)]
+        T = {1: 0, 4: .5, 6: 1, 2: .5, 8: .5, 28: 3, 70: 10}
+        t = [T.get(d[0]), T.get(d[1]), T.get(d[2]), T.get(d[3])]
+        return np.array([2 / 3 * t[i] * np.prod(d) / d[i] for i in range(4)])
+
+    def weight(self, lab):
+        return np.linalg.pinv(self.all) @ np.array(lab, float)
+
+    def masses(self, O=None):
+        """for each kind: orders of the masses of the pairs (9 = none up to the most looked at)"""
+        from scipy.optimize import linear_sum_assignment
+        O, p, out, done = O or self.O, self.p, {}, set()
+        for l, A in self.by.items():
+            cb = (*l[:3][::-1], l[3], l[4], *l[5:][::-1])
+            if l in done:
+                continue
+            done |= {l, cb}
+            Bm = self.by.get(cb, [])
+            t = np.zeros((len(A), len(Bm)), int)
+            for i, (a, _) in enumerate(A):
+                want = -(p.f[a] @ self.span)
+                for j, (_b, v) in enumerate(Bm):
+                    q = v[np.abs(p.f[v] @ self.span - want).max(1) < 1e-6]
+                    t[i, j] = O.least(p.f[a] + p.f[q[0]], p.fr[a] + p.fr[q[0]])
+            if l == cb:
+                pseudo = (l[3] + l[4] + l[0] + l[2]) % 2 == 1
+                if pseudo:
+                    np.fill_diagonal(t, 9)
+            i, j = linear_sum_assignment(np.where(t < 9, t, 100)) if t.size else ([], [])
+            o = sorted(int(x) for x in t[i, j])
+            out[l, cb] = (len(A), len(Bm), o if l != cb else o, l == cb)
+        return out
+
+
+def gate(k, num, which="0", most="4", show="1"):
+    M = Mother(int(k))
+    _row, d, e, three, lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
+    s = NoSusy(M, d, *e).spectrum()
+    p = Place(s, readings(s)[three[int(which)]])
+    g = Gate(p, int(most)).order()
+    m = g.masses()
+    if int(show):
+        print("content", k, "V", M.V, "number", num, "place", which, "group", "+".join(f"{x}@{w}" for x, _, w in s.G), "| 2d", [np.round(2 * x, 3).tolist() for x in d], "signs", e)
+        print("   scalars on that keep SU(4) x SU(2) x SU(2) x SU(8):", len(g.on), "rank left", 22 - g.rank, "| tops", p.tops()[:2], flush=True)
+        for (l, _c), (a, b, o, real) in sorted(m.items()):
+            print("   ", g.name(l), a, "and", "itself" if real else f"conjugate {b}", "| orders", dict(sorted(C(o).items())), flush=True)
+    return p, g, m
+
+
+def meet(g, m, x, coef=1.):
+    """one loop: known particles below MR; above it SU(4) x SU(2) x SU(2) with three families, one Higgs and one (4,1,2) scalar, and every extra Weyl multiplet at M x^n (n = 9 or a chiral eight: at MR); 1/alpha of the string = the common value.
+    Returns (half spread, MR, the three 1/alpha)"""
+    from build_nolock_hand import MS, above, run
+    X = []
+    for (l, c), (a, b, o, real) in m.items():
+        dl, dc = g.slopes(l), g.slopes(c)
+        for n in o:
+            X.append((dl if real else dl + dc, n))
+        if any(l[5:]):                                                     # chiral eights and 28 stay
+            X += [(dl if a > b else dc, 9)] * (0 if real else abs(a - b))
+    best = (99,)
+    for q in range(200, 880):
+        MR = 10**(q / 50)
+        r = np.array(run(MR, MS, above()))
+        for d, n in X:
+            mass = max(MR, min(coef * x**n, 1) * MS) if n < 9 else MR
+            r = r - d[:3] / (2 * np.pi) * np.log(MS / mass)
+        best = min(best, ((r.max() - r.min()) / 2, MR, r.round(1).tolist()))
+    return best
+
+
+def gates(*pairs):
+    """gate and forces for a list K:NUM"""
+    for z in pairs:
+        k, num = map(int, z.split(":"))
+        G = pickle.load(open(D + f"good{k}.pkl", "rb"))[num]
+        for w in range(len(G[3])):
+            try:
+                p, g, m = gate(k, num, w)
+            except StopIteration:
+                print("content", k, "number", num, "place", w, "no whole SU(4) x SU(2) x SU(2) x SU(8) around this place", flush=True)
+                continue
+            for x in (.06, .17, .5):
+                h = meet(g, m, x)
+                print(f"   FORCES x {x}: miss {h[0]:.2f}, MR {h[1]:.1e}, 1/alpha of SU(4), SU(2)L, SU(2)R {h[2]}", flush=True)
+
+
+def kernel(A, n, p):
+    """basis of the x in F_p^n with A x = 0, and pivots"""
+    A, piv, k = np.array(A, dtype=np.int64).reshape(-1, n) % p, [], 0
+    for c in range(n):
+        i = next((i for i in range(k, len(A)) if A[i, c]), None)
+        if i is None:
+            continue
+        A[[k, i]] = A[[i, k]]
+        A[k] = A[k] * pow(int(A[k, c]), -1, p) % p
+        for j in range(len(A)):
+            if j != k and A[j, c]:
+                A[j] = (A[j] - A[j, c] * A[k]) % p
+        piv.append(c)
+        k += 1
+        if k == len(A):
+            break
+    out = []
+    for c in [c for c in range(n) if c not in piv]:
+        z = np.zeros(n, dtype=np.int64)
+        z[c] = 1
+        for i, q in enumerate(piv):
+            z[q] = -A[i, c] % p
+        out.append(z)
+    return np.array(out, dtype=np.int64).reshape(-1, n)
+
+
+def keep(k, num, which="0", order="3", target="1.0", x="0.17"):
+    """complete list of the charge rules of prime order that keep SU(4) x SU(2) x SU(2) x SU(8): which multiplets are left without mass at any order, optimistic forces (the rest heavy with one scalar), then D = 0 with the scalars without charge, exact orders and forces"""
+    from sixth_susy_parity import coordinates
+    P0, N_, x = int(order), int(num), float(x)
+    M = Mother(int(k))
+    _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[N_]
+    s = NoSusy(M, d, *e).spectrum()
+    p = Place(s, readings(s)[three[int(which)]])
+    g = Gate(p, 4).order()
+    A = np.vstack([p.f, p.b])
+    E_, f = coordinates(A, g.all)
+    X = f(A)
+    K = kernel(f(g.all), len(E_), P0)
+    Q = X @ K.T % P0
+    Qf, Qb = Q[:len(p.f)], Q[len(p.f):]
+    on0, _odd = p.neutral()
+    on0 = on0[np.abs(p.b[on0] @ g.all.T).max(1) < 1e-6]
+    kinds, done = [], set()
+    for l in g.by:
+        c = (*l[:3][::-1], l[3], l[4], *l[5:][::-1])
+        if l not in done:
+            done |= {l, c}
+            kinds.append((l, c, [i for i, _ in g.by[l]], [i for i, _ in g.by.get(c, [])]))
+    co = np.array(list(itertools.product(range(P0), repeat=len(K))))
+    first = np.argmax(co != 0, 1)
+    co = co[co[np.arange(len(co)), first] == 1]
+    rest = []
+    for l, c, a, b in kinds:                                                # multiplets that no product of neutral scalars can pair
+        qa = co @ Qf[a].T % P0
+        qb = co @ Qf[b].T % P0 if b else np.zeros((len(co), 0), int)
+        na = np.stack([(qa == q).sum(1) for q in range(P0)], 1)
+        nb = np.stack([(qb == q).sum(1) for q in range(P0)], 1)
+        opp = nb[:, [-q % P0 for q in range(P0)]]
+        pairs = np.minimum(na, opp).sum(1)
+        rest.append((len(a) if l == c else min(len(a), len(b))) - pairs)
+    R = np.array(rest).T
+    U, inv = np.unique(R, axis=0, return_inverse=True)
+    good = []
+    for u, r in enumerate(U):
+        m = {(l, c): (len(a), len(b), [1] * int((len(a) if l == c else min(len(a), len(b))) - z) + [9] * int(z), l == c) for (l, c, a, b), z in zip(kinds, r, strict=True)}
+        h = meet(g, m, x)
+        if h[0] < float(target):
+            good.append((h[0], u))
+    good.sort()
+    print("content", k, "number", num, "place", which, "order", P0, "generators", len(K), "rules", len(co), "kinds of what is left light", len(U), "| with optimistic miss under", target, ":", len(good), "kinds,", int(np.isin(inv, [u for _, u in good]).sum()), "rules", flush=True)
+    n, best, seen, t0 = C(), [], set(), time.time()
+    for h, u in good:
+        for c in co[inv.ravel() == u]:
+            if time.time() - t0 > 200:
+                n["CLOCK"] += 1
+                break
+            on = on0[(Qb[on0] @ c % P0) == 0]
+            if tuple(on) in seen:
+                continue
+            seen.add(tuple(on))
+            on = g.zero(on)
+            if len(on) and tuple(on) in seen:
+                continue
+            seen.add(tuple(on))
+            left = 22 - np.linalg.matrix_rank(np.vstack([g.all, p.b[on]]), tol=1e-6)
+            n["scalars on, U(1) left", len(on) > 0, int(left)] += 1
+            if not len(on):
+                continue
+            m = g.masses(Orders(p.b[on], p.br[on], 4))
+            z = min((*meet(g, m, y), y) for y in (.06, .1, .17, .3, .5))
+            push = [((g.slopes(l) if real else g.slopes(l) + g.slopes(c_))[:3].tolist(), o_) for (l, c_), (a, b, o, real) in m.items() for o_ in o] + [((g.slopes(l) if a > b else g.slopes(c_))[:3].tolist(), 9) for (l, c_), (a, b, o, real) in m.items() if any(l[5:]) and not real for _ in range(abs(a - b))]
+            best.append((z, h, left, len(on), {g.name(l): (a, b, dict(sorted(C(o).items()))) for (l, _), (a, b, o, _r) in m.items()}, on.tolist(), push))
+    best.sort(key=lambda y: y[0][0])
+    pickle.dump(best, open(D + f"keep_{k}_{num}_{which}.pkl", "wb"))
+    print("   ", dict(n))
+    for y in best[:4]:
+        print("    miss", round(y[0][0], 2), "MR %.1e" % y[0][1], "1/alpha", y[0][2], "x", y[0][3], "| optimistic", round(y[1], 2), "| U(1) left", y[2], "| on", y[3], "|", y[4], flush=True)
+    return p, g, best
+
+
+def stage(k, num, which="0", first="0", last="6", x="0.5"):
+    """points of keep with the breakers on: D = 0, forces left, tops, and the mass of every pair of our own charges, M x^n v^b with b breakers of size v = MR / M; then the forces with nothing at a mass put by hand"""
+    from build_nolock_hand import MS, A, SM, above
+    from scipy.optimize import linear_sum_assignment, linprog
+    M = Mother(int(k))
+    _row, d, e, three, _lk = pickle.load(open(D + f"good{k}.pkl", "rb"))[int(num)]
+    s = NoSusy(M, d, *e).spectrum()
+    p = Place(s, readings(s)[three[int(which)]])
+    g = Gate(p, 4).order()
+    allon, _ = p.neutral()
+    charged = allon[np.abs(p.b[allon] @ g.all.T).max(1) > 1e-6]
+    X = [float(y) for y in x.split(",")]
+    # our own group: colour, weak, and the hypercharge; kinds of pairs with the highest weight of colour x weak x SU(8)
+    G3 = np.vstack([p.S[:2], p.S[3:4], g.H])
+    lab = np.round(p.f @ G3.T).astype(int)
+    for y in pickle.load(open(D + f"keep_{k}_{num}_{which}.pkl", "rb"))[int(first):int(last)]:
+        on0 = np.array(y[5])
+        P0, m = p.b[on0], len(charged)
+        U, S_, Vt = np.linalg.svd(P0)
+        perp = Vt[(S_ > 1e-6).sum():]                                      # directions not touched by the large values
+        r = linprog(np.r_[np.zeros(m), -np.ones(m)], A_ub=np.hstack([-np.eye(m), np.eye(m)]), b_ub=np.zeros(m), A_eq=np.hstack([perp @ p.b[charged].T, np.zeros((len(perp), m))]), b_eq=np.zeros(len(perp)), bounds=[(0, None)] * m + [(0, 1)] * m, method="highs")
+        br = charged[r.x[m:] > .5]
+        every = np.r_[on0, br]
+        base = np.vstack([p.S, g.H])
+        left = 22 - np.linalg.matrix_rank(np.vstack([base, p.b[every]]), tol=1e-6)
+        roots = int((np.abs(s.roots @ p.b[every].T).max(1) < 1e-6).sum())
+        O = Orders(P0, p.br[on0], 4)
+        kinds = {tuple(np.round(72 * np.r_[p.b[i], ]).astype(int)) + tuple(p.br[i]): i for i in br}
+        B1 = [(sg * p.b[i], sg * p.br[i]) for i in kinds.values() for sg in (1, -1)]
+        B2 = {}
+        for (a, b), (c, f) in itertools.combinations_with_replacement(B1, 2):
+            B2[tuple(np.round(72 * (a + c)).astype(int)) + tuple(b + f)] = a + c, b + f
+        B2 = list(B2.values())
+        print("point", round(y[0][0], 2), "| large", len(on0), "breakers", len(br), "kinds", len(kinds), "| extra U(1) left", left, "| roots left", roots, "(ours 8, SU(8) 56)", flush=True)
+
+        def mass(i, j):
+            q, h = p.f[i] + p.f[j], p.fr[i] + p.fr[j]
+            out = [(O.least(q, h), 0)]
+            if np.abs(q @ g.all.T).max() > 1e-6 or out[0][0] == 9:
+                for b, L_ in ((1, B1), (2, B2)):
+                    n = min((O.after(q + a, h + c, b) for a, c in L_), default=9)
+                    out.append((n, b))
+            return [z for z in out if z[0] < 9]
+        out = {}
+        for nm, v in (("d", -KIND["d"]), ("L", -KIND["L"]), ("Q", KIND["Q"]), ("u", KIND["u"]), ("e", KIND["e"])):
+            I, J = np.flatnonzero((p.lf == 2 * v).all(1) & (lab[:, 3:] == 0).all(1)), np.flatnonzero((p.lf == -2 * v).all(1) & (lab[:, 3:] == 0).all(1))
+            out[nm] = [[mass(i, j) for j in J] for i in I]
+            print("   ", nm, len(I), "x", len(J), "breakers needed (least):", dict(sorted(C(min((z[1] for z in m_), default=9) for r_ in out[nm] for m_ in r_).items())), flush=True)
+        # forces
+        PUSH = {"d": (2 / 9, 0, 1 / 3), "L": (1 / 3, 1 / 3, 0), "Q": (1 / 9, 1, 2 / 3), "u": (8 / 9, 0, 1 / 3), "e": (2 / 3, 0, 0)}      # Weyl field, 2/3 index, for hypercharge (Y^2), weak, colour
+        for xx in X:
+            best = (99,)
+            for q in range(250, 880, 5):
+                MR = 10**(q / 50)
+                v, ms = MR / MS, {}
+                for nm, t in out.items():
+                    if not t or not t[0]:
+                        ms[nm] = []
+                        continue
+                    c = np.array([[min((-n * np.log(xx) - b * np.log(v) for n, b in m_), default=99.) for m_ in r_] for r_ in t])
+                    i, j = linear_sum_assignment(c)
+                    ms[nm] = sorted(MS * np.exp(-c[i, j]))
+                a = np.array([A[0] * 5 / 3, A[1], A[2]]) - np.array([SM[0] * 5 / 3, SM[1], SM[2]]) / (2 * np.pi) * np.log(MR / 91.19)
+                for nm, z in ms.items():
+                    for w_ in z:
+                        if w_ < MR:
+                            a -= 2 * np.array(PUSH[nm]) / (2 * np.pi) * np.log(MR / max(w_, 91.19))
+                r3 = np.array([a[2], a[1], a[0] - 2 / 3 * a[2]]) - np.array(above()) / (2 * np.pi) * np.log(MS / MR)
+                a = r3
+                for l, c_ in y[6]:
+                    r3 = r3 - np.array(l) / (2 * np.pi) * min(np.log(MS / MR), -c_ * np.log(xx) if c_ < 9 else np.log(MS / MR))
+                best = min(best, ((r3.max() - r3.min()) / 2, MR, r3.round(1).tolist(), {nm: [f"{w_:.0e}" for w_ in z] for nm, z in ms.items()}), key=lambda z: z[0])
+            print(f"    x {xx}: miss {best[0]:.2f}, MR {best[1]:.1e}, 1/alpha {best[2]}, masses {best[3]}", flush=True)
 
 
 def check(k="8"):
@@ -343,4 +780,4 @@ def check(k="8"):
 
 
 if __name__ == "__main__":
-    dict(check=check, scan=scan, scans=scans, exam=exam)[sys.argv[1]](*sys.argv[2:])
+    dict(check=check, clean=clean, scan=scan, scans=scans, exam=exam, gate=gate, gates=gates, keep=keep, stage=stage)[sys.argv[1]](*sys.argv[2:])

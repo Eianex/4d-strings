@@ -330,3 +330,141 @@ place 36 56 51 2 1 rank 22 ; sign rules with Q, u odd and the top Higgs even 131
       dbar {0: {2.0: 7}, 1: {-3.0: 4}}
       ebar {0: {}, 1: {1.0: 2}}
 1 s
+## who separates the forces (sign = hand of the fields)
+mother fields 474
+Q u d L e of the mother for the 3584 places
+   1335 ('turn', 'in two blocks', (-4, -5, -5, -4, -5))
+   702 ('turn', 'in two blocks', (-6, -3, -3, -6, -3))
+   478 ('turn', 'in two blocks', (6, 3, 3, 6, 3))
+   305 ('turn', 'in two blocks', (4, 5, 5, 4, 5))
+   154 ('turn', 'in two blocks', (-3, 3, 2, 0, 0))
+   148 ('line', 'weak and colour in one block of the mother', (9, 9, 9, 9, 9))
+   122 ('turn', 'in two blocks', (-2, 4, 1, 0, 0))
+   104 ('turn', 'in two blocks', (4, -3, -3, -1, 1))
+   88 ('turn', 'in two blocks', (-4, 3, 3, 1, -1))
+   48 ('turn', 'weak and colour in one block of the mother', (-5, 1, -2, 0, 0))
+   16 ('turn', 'in two blocks', (7, -2, -4, 9, -5))
+   14 ('turn', 'in two blocks', (-6, 1, 4, -8, 5))
+   14 ('turn', 'in two blocks', (2, -4, -1, 0, 0))
+   14 ('turn', 'in two blocks', (3, -3, -2, 0, 0))
+   14 ('turn', 'in two blocks', (6, -1, -4, 8, -5))
+   12 ('turn', 'in two blocks', (-7, 2, 4, -9, 5))
+   8 ('turn', 'in two blocks', (-5, 4, 2, -3, 1))
+   8 ('turn', 'in two blocks', (5, -4, -2, 3, -1))
+for the 904
+   362 ('turn', 'in two blocks', (-4, -5, -5, -4, -5))
+   198 ('turn', 'in two blocks', (-6, -3, -3, -6, -3))
+   122 ('turn', 'in two blocks', (6, 3, 3, 6, 3))
+   94 ('turn', 'in two blocks', (4, 5, 5, 4, 5))
+   70 ('turn', 'in two blocks', (-3, 3, 2, 0, 0))
+   32 ('turn', 'in two blocks', (-2, 4, 1, 0, 0))
+   20 ('line', 'weak and colour in one block of the mother', (9, 9, 9, 9, 9))
+   4 ('turn', 'in two blocks', (5, -4, -2, 3, -1))
+   2 ('turn', 'in two blocks', (3, -3, -2, 0, 0))
+(36, 1) ('turn', 'in two blocks', (6, 3, 3, 6, 3))
+(42, 0) ('turn', 'in two blocks', (-4, -5, -5, -4, -5))
+(1, 7) ('turn', 'in two blocks', (6, 3, 3, 6, 3))
+(94, 0) ('turn', 'in two blocks', (-4, -5, -5, -4, -5))
+(2, 9) ('turn', 'in two blocks', (4, 5, 5, 4, 5))
+(50, 1) ('turn', 'in two blocks', (6, 3, 3, 6, 3))
+## net fields by sector (turn, line)
+line alone, passing 20
+   4 (('SO(8)', 7.0), (2,), 0, 0, 0, 14, 2496, 0, 0, 'all can be heavy')
+   4 (('SO(8)', 9.0), (2,), 0, 0, 0, 14, 7488, 0, 0, 'all can be heavy')
+   4 (('SO(8)', 7.0), (2,), 0, 0, 0, 14, 1344, 0, 0, 'light')
+   4 (('SO(8)', 9.0), (2,), 0, 0, 0, 13, 5568, 0, 0, 'light')
+   4 (('SO(8)', 13.0), (2,), 0, 0, 0, 14, 4224, 0, 0, 'light')
+[(37, 87, 38, 1, 8), (51, 87, 38, 1, 8), (37, 87, 47, 1, 8), (51, 87, 47, 1, 8)]
+(36, 56, 51, 2, 1)
+   Q -3 {('sector', 0, 'line', 2): -1, ('sector', 2, 'line', 1): -2}
+   u -3 {('sector', 0, 'line', 2): -2, ('sector', 2, 'line', 1): -1}
+   d -3 {('sector', 0, 'line', 1): 1, ('sector', 0, 'line', 2): 2, ('sector', 2, 'line', 0): 7, ('sector', 2, 'line', 1): -13}
+   L -3 {('sector', 0, 'line', 1): 2, ('sector', 0, 'line', 2): 1, ('sector', 2, 'line', 0): 8, ('sector', 2, 'line', 1): -14}
+   e -3 {('sector', 0, 'line', 2): -2, ('sector', 2, 'line', 1): -1}
+(37, 87, 38, 1, 8)
+   Q 3 {('sector', 0, 'line', 0): 2, ('sector', 1, 'line', 0): 1}
+   u 3 {('sector', 0, 'line', 0): 2, ('sector', 1, 'line', 0): 1}
+   d 3 {('sector', 0, 'line', 0): -2, ('sector', 2, 'line', 0): 5}
+   L 3 {('sector', 0, 'line', 0): -2, ('sector', 2, 'line', 0): 5}
+   e 3 {('sector', 0, 'line', 0): 3}
+## the short scripts that read the pickles of count and exam: fin.py, mom.py, m71.py, cmp.py
+--- fin.py
+import build_line3 as L, numpy as np, pickle, collections
+from nosusy_e6_engine import comp
+C=collections.Counter; O=L.classes(); W2,vw,ok=L.closing(O); r=comp("E8")[0]
+has=[bool(L.broken(w)) for w in O[0]]; print("strings with a place",3*int(ok[has].sum()),"of",3*int(ok.sum()))
+def kind(o):
+    a,k,Y=L.broken(O[0][o[0]])[o[4]]; v=r[np.round(6*abs(r@Y))==5]
+    return "turn breaks SU(5)" if abs(v@L.VV[0]-np.round(v@L.VV[0])).max()>1e-6 else "line alone"
+c=C(); s=set(); al=[]
+for n in range(8):
+    al+=pickle.load(open(f"n{n}.pkl","rb"))
+for o in al: s.add(o[:4])
+kk={k:kind((k[0],0,0,0,k[1])) for k in {(o[0],o[4]) for o in al}}
+print("three clean:",len(s),"places",len(al),C(kk[o[0],o[4]] for o in al)); print("M71 place",kind((36,56,51,2,1)))
+r_=[]
+for n in range(8): r_+=pickle.load(open(f"v{n}.pkl","rb"))
+print("passing",len(r_),"strings",len({x["o"][:4] for x in r_}),C((kk[x["o"][0],x["o"][4]],tuple(x["tops"])) for x in r_))
+k=lambda x:{tuple(int(a) for a in z):v for z,v in x["kinds"].items()}
+print("kin of M71",[x["o"] for x in r_ if x["values"]==5.33 and k(x).get((1,0,1,1))==1 and k(x).get((1,0,0,4))==2])
+print("pure SO(8) without anomaly, strings",len({x["o"][:4] for x in r_ if x["anomalous"]<1e-6}))
+--- mom.py
+import build_line3 as L, numpy as np, pickle, collections
+import sixth_susy_engine as SS
+from nosusy_e6_engine import comp
+C=collections.Counter; O=L.classes(); r=comp("E8")[0]
+lat=SS.left("E8E8E6"); V=np.concatenate(L.VV); X=np.array([p for _,p,_,_ in SS.chirals(lat,L.START)]); print("mother fields",len(X))
+G=r[abs(r@L.VV[0]-np.round(r@L.VV[0])).max(-1)<1e-6] if 0 else r[abs(r@L.VV[0]-np.round(r@L.VV[0]))<1e-6]
+def net(X,p):
+    col,k,Y=p; q=np.round(np.c_[X[:,:12]@col.T,X[:,:12]@k,6*X[:,:12]@Y],3); return tuple(int((q==w).all(1).sum()-(q==(w[1],w[0],w[2],-w[3])).all(1).sum()) for w in L.KINDS.values())
+    return tuple(int((q==w).all(1).sum()-(q==(w[1],w[0],w[2],-w[3])).all(1).sum()) for w in L.KINDS.values())
+def kind(p):
+    v=r[np.round(6*abs(r@p[2]))==5]; return "turn" if abs(v@L.VV[0]-np.round(v@L.VV[0])).max()>1e-6 else "line"
+al=[]
+for n in range(8): al+=pickle.load(open(f"n{n}.pkl","rb"))
+ps=[]
+for n in range(8): ps+=[x["o"] for x in pickle.load(open(f"v{n}.pkl","rb"))]
+D={}
+for o in {(o[0],o[4]) for o in al}:
+    p=L.broken(O[0][o[0]])[o[1]]; D[o]=(kind(p),"weak and colour in one block of the mother" if any((abs((b@p[1]))>1e-6).any() and (abs(b@p[0].T)>1e-6).any() for b in L.blocks(G)) else "in two blocks",net(X,p))
+print("Q u d L e of the mother for the 3584 places"); 
+for a,b in C(D[o[0],o[4]] for o in al).most_common(): print("  ",b,a)
+print("for the 904")
+for a,b in C(D[o[0],o[4]] for o in ps).most_common(): print("  ",b,a)
+for o in ((36,1),(42,0),(1,7),(94,0),(2,9),(50,1)): print(o,D.get(o))
+--- m71.py
+import build_line3 as L, numpy as np, pickle, collections
+from nosusy_e6_engine import comp
+C=collections.Counter; O=L.classes(); r=comp("E8")[0]
+def kind(p):
+    v=r[np.round(6*abs(r@p[2]))==5]; return "turn" if abs(v@L.VV[0]-np.round(v@L.VV[0])).max()>1e-6 else "line"
+R=[]
+for n in range(8): R+=pickle.load(open(f"v{n}.pkl","rb"))
+a=[x for x in R if kind(L.broken(O[0][x["o"][0]])[x["o"][4]])=="line"]
+print("line alone, passing",len(a)); 
+for k,v in C((x["force"],tuple(x["tops"]),x["down"],x["udd"],x["lle"],x["rank"],round(x["anomalous"]),x["kinds"].get((1,0,1,1),0),x["kinds"].get((1,0,0,4),0),"light" if x["light"] else "all can be heavy") for x in a).most_common(): print("  ",v,k)
+print([x["o"] for x in a][:4])
+def by(o):
+    i,j,m,e,q=o; l=L.Line([O[0][i],O[1][j],O[2][m]],L.ZZ[e]); lab,X=l.fields(); col,k,Y=L.broken(O[0][i])[q]
+    z=np.round(np.c_[X[:,:12]@col.T,X[:,:12]@k,6*X[:,:12]@Y],3)
+    out={}
+    for nme,w in L.KINDS.items():
+        c=C()
+        for f,(A,b,h,_) in zip(z,lab):
+            s=int(np.allclose(f,w))-int(np.allclose(f,(w[1],w[0],w[2],-w[3])))
+            if s: c["sector",A,"line",b]+=s
+        out[nme]={k:v for k,v in sorted(c.items()) if v}
+    return out
+for o in ((36,56,51,2,1),tuple(a[0]["o"])):
+    print(o); [print("  ",k,sum(v.values()),v) for k,v in by(o).items()]
+--- cmp.py
+import pickle,collections,os
+C=collections.Counter
+L=lambda f: pickle.load(open(f,"rb"))
+S={"31":sum((L(f"n{n}.pkl") for n in range(8)),[])}
+for k in ("34","73"):
+    if os.path.exists(f"w{k}.pkl"): S[k]=L(f"w{k}.pkl")
+f=lambda s:(len(s),len({o[:4] for o in s}))
+g=lambda s:C((o[0],o[1],o[4]) for o in s); h=lambda s:sorted(C((o[0],o[1],o[2]) for o in s).values())
+for k,s in S.items():
+    print("sister",k,"places, strings",f(s),"same number for every (first line, second line, place):",g(s)==g(S["31"]),"; same without the names of the lines:",h(s)==h(S["31"]), sorted(C(C((o[0],o[4]) for o in s).values()).items())==sorted(C(C((o[0],o[4]) for o in S["31"]).values()).items()))

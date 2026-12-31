@@ -1,10 +1,10 @@
-# build-nine31: una sola línea separa las fuerzas y deja tres familias
+# build-nine31: nueve entre tres sale, pero con dos tops iguales
 
 Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17930 a R17939 y R18010 a R18019, solo propuestas.
 
-**Qué se ha construido:** la lista completa de líneas de orden tres para la cuerda (13,26,31), y una candidata, M71, con tres familias, una SO(8) oculta y un solo top.
+**Qué se ha construido:** la lista completa de líneas de orden tres para la cuerda (13,26,31). En ella hay cuerdas donde una sola línea separa las fuerzas y deja tres familias, y una candidata distinta, M71, con un solo top.
 
-**Qué predicción o elección cambia:** los diseños con una copia siguen abiertos: el número tres y la separación de las fuerzas pueden venir de *una* operación. El problema pasa a otro sitio: M71 no puede conservar a la vez la paridad de la materia, dar masa a todo lo exótico y no dejar otro fotón.
+**Qué predicción o elección cambia:** «una operación para el tres y para la separación» funciona, pero en este giro da al quark c la masa del top. M71 lo evita, y paga: en ella el tres *no* sale de 9 ÷ 3, y su paridad de la materia no puede ser exacta.
 
 **Qué es nuevo y qué es comprobación:** nuevos son el reparto único 9 → 3, la razón de los dos tops iguales y una cancelación exacta del top. Comprobación: que con una copia salen cargas fraccionarias ya se sabía.
 
@@ -18,19 +18,21 @@ Línea opus-5.5-high (Opus 5.6), 31 de diciembre de 2026. IDs R17930 a R17939 y 
 - Paso 2. De cada bloque pasa una pieza de las tres.
 - Paso 3. Nueve bloques dejan nueve piezas: 3 Q + 3 u + 3 e.
 
-A mano solo hay *un* modo de repartirlas así. El ordenador lo encuentra en 2874 cuerdas. **El tres sale de 9 ÷ 3.** El nueve viene de la cuerda de partida, que se eligió.
+A mano solo hay *un* modo de repartirlas así: Q = 2 + 1, u = 2 + 1, e = 4 − 1. El ordenador encuentra ese diseño en 148 lugares, y las cuentas coinciden. **Ahí el tres sale de 9 ÷ 3, y la misma operación separa las fuerzas.** El nueve viene de la cuerda de partida, que se eligió.
 
-**3. Lo que pasa el primer examen.** Pido una fuerza oculta fuerte, su materia en parejas, hipercarga sana y ningún campo de carga fraccionaria sin su contrario. Pasan 760 cuerdas.
+**3. El examen.** Pido una fuerza oculta fuerte, su materia en parejas, hipercarga sana y ningún campo de carga fraccionaria sin su contrario. De los 148 pasan 20. En la mejor, todo lo exótico puede pesar, y no hay ningún término de primer orden que rompa el protón.
 
-**4. El top.** Aquí aparece el fallo que más se repite. El giro es (1, 1, 2)/6. Los planos 1 y 2 giran igual, así que son copias.
+**4. El top.** Los 20 fallan aquí, y siempre por lo mismo. El giro es (1, 1, 2)/6. Los planos 1 y 2 giran igual, así que son copias.
 
 - La Q del plano 1 se une con la u del plano 2.
 - La Q del plano 2 se une con la u del plano 1.
 - Las dos uniones valen lo mismo.
 
-El quark c pesaría como el top. En la naturaleza el top pesa más de cien veces más. Para evitarlo hace falta un par extra de Q o de u que se lleve una de las dos.
+El quark c pesaría como el top. En la naturaleza el top pesa más de cien veces más. Para evitarlo hace falta un par extra de Q o de u que se lleve una de las dos. Ninguno de los 20 lo tiene.
 
-**5. La que queda.** Llamo M71 a la cuerda (13,26,31) con la línea (36,56,51). Tiene un par Q y dos pares u de más. Al darles masa queda *exactamente un top*, con la fuerza de las demás interacciones de la cuerda. Los otros quarks de tipo u no tienen masa en ese orden.
+**5. Otra familia de cuerdas.** La lista trae más lugares, 3436. En ellos el *giro* separa las fuerzas, y la línea solo ajusta el número de familias. Ahí el tres no es 9 ÷ 3, y no tengo una regla que lo explique. Pasan 884. Solo en una de ellas, y en su gemela, he comprobado que sale un solo top.
+
+Llamo M71 a la cuerda (13,26,31) con la línea (36,56,51). Tiene un par Q y dos pares u de más. Al darles masa queda *exactamente un top*, con la fuerza de las demás interacciones de la cuerda. Los otros quarks de tipo u no tienen masa en ese orden.
 
 **6. Lo primero que puede matarla.** El protón debe durar. Lo protege una paridad: la materia cambia de signo y el Higgs no. En M71 hay que elegir.
 
@@ -40,7 +42,7 @@ El quark c pesaría como el top. En la naturaleza el top pesa más de cien veces
 
 La tercera salida es la única abierta. Una estimación a mano da sitio si ese fotón gana masa entre unos 10⁴ y 10⁸ GeV, cerca de la escala de las supercompañeras. Es una masa *elegida*. M70 tenía la misma enfermedad.
 
-**7. Qué enseña.** El siguiente diseño debe tener tres planos distintos. El giro (1, 2, 3)/6 los tiene, y también está hecho de 2 y 3. Ahí no hay dos planos copia, y un solo top puede salir sin pares extra. Es una idea; no está calculada.
+**7. Qué enseña.** La idea de una sola operación es buena; falla el giro con dos planos iguales. El siguiente diseño debe tener tres planos distintos. El giro (1, 2, 3)/6 los tiene, y también está hecho de 2 y 3. Ahí no hay dos planos copia, y un solo top puede salir sin pares extra. Es una idea; no está calculada.
 
 ## A. A mano, antes de contar ninguna línea
 
@@ -108,6 +110,25 @@ Un *lugar* es una manera de poner nuestras fuerzas en la cuerda ya con la línea
 
 *Numerical*, `scripts/build_line3.py`, órdenes `count`, `rules` y `exam`, con `MOTHER=13,26,31`.
 
+**Quién separa las fuerzas.** *Numerical*, comparando cada lugar con la cuerda sin línea:
+
+| Quién separa color y débil | Q, u, d, L, e netas sin la línea | Lugares | Pasan |
+|---|---|---:|---:|
+| Solo la línea | 9, 9, 9, 9, 9 | 148 | 20 |
+| El giro | otras; la más repetida, 4, 5, 5, 4, 5 | 3436 | 884 |
+
+La cuenta a mano de la sección A vale para la primera fila. Ejemplo, línea (37,87,38), fase 1, lugar 8, con todos los campos en sectores sin línea:
+
+| Pieza | Sin girar | Un giro | Dos giros | Total |
+|---|---:|---:|---:|---:|
+| Q | 2 | 1 | 0 | 3 |
+| u | 2 | 1 | 0 | 3 |
+| e | 4 − 1 | 0 | 0 | 3 |
+| d | −2 | 0 | 5 | 3 |
+| L | −2 | 0 | 5 | 3 |
+
+Es lo que pedía la sección A, pieza a pieza. Tiene SO(8) oculta con índice 7, D = 0 posible y masa permitida por cargas para todos los pares. No hay u d d, L L e ni términos de tipo d a primer orden. Falla solo por los dos tops iguales. Los otros 19 dan también dos tops con el mismo Higgs y ningún par extra de Q o u.
+
 **Por qué caen los lugares** (por el primer motivo que falla):
 
 | Motivo | Lugares |
@@ -150,6 +171,8 @@ Vale para cualquier valor de los coeficientes c. Solo he mirado productos de has
 **6. El cuarto contenido,** línea (2,108,48): el par de u de la otra mano no gana masa hasta tres valores. Sin decidir.
 
 ## C. La candidata M71
+
+En M71 el giro separa ya color y débil. Sin la línea, sus fuerzas ven 6 Q, 3 u, 3 e, 3 d y 6 L netas. Con ella quedan 3 de cada. Las tres Q, las tres u y las tres e llegan de los sectores que trae la línea: ninguna es una de las nueve familias de partida.
 
 | Dato | Valor |
 |---|---|
@@ -240,13 +263,17 @@ Queda sitio entre unos 10⁴ y 10⁸ GeV. Las cotas de aceleradores y del protó
 
 ## D. Condiciones escritas antes, y qué pasó
 
-- a. Otro reparto: *pasa*, 3 de cada.
+Para M71:
+
+- a. Otro reparto: *pasa*, 3 de cada, aunque no por el camino de la sección A.
 - b. SO(8) entera con materia en parejas: *pasa*, índice 3.
 - c. Hipercarga, D = 0 y SU(5) rota por neutros: *pasa*.
 - d. Carga fraccionaria sin contraria: *pasa*. Pero con paridad y solo nuestras fuerzas, ocho pares quedan sin masa.
 - e. Un Q u H de primer orden: *pasa*, y es uno.
 
-Por eso le doy el nombre M71, como candidata. **No es un vacío establecido.**
+Para los 20 lugares del diseño de la sección A: pasan de a hasta d. En e salen *dos* Q u H iguales, y eso los cierra a primer orden.
+
+Por eso doy el nombre M71 a la otra, como candidata. **No es un vacío establecido.**
 
 ## E. Las otras dos cuerdas
 
@@ -267,7 +294,7 @@ Lo leo así: son *la misma cuerda* escrita con la E6 girada. No he construido la
 ## G. Títulos propuestos
 
 - **R17930** (*symbolic*): una línea de orden tres reparte los nueve bloques de (13,26,31) en 3 Q, 3 u y 3 e de un solo modo, con fases (0, 0, 1/3, 2/3; 0).
-- **R17931** (*numerical*): de 211 464 cuerdas (13,26,31) con línea, 2874 tienen tres familias limpias y las fuerzas separadas; 904 lugares cumplen además fuerza oculta, parejas, hipercarga y D = 0.
+- **R17931** (*numerical*): de 211 464 cuerdas (13,26,31) con línea, 2874 tienen tres familias limpias y las fuerzas separadas; 904 lugares cumplen además fuerza oculta, parejas, hipercarga y D = 0. En 148 de los 3584 la línea sola separa las fuerzas y divide 9 entre 3; pasan 20, todos con dos tops iguales.
 - **R17932** (*symbolic*): con el giro (1,1,2)/6, un Q u H entre los planos 1 y 2 da dos tops iguales si no hay pares extra de Q o u.
 - **R17933** (*numerical*): 86 de esas cuerdas tienen SO(8) oculta sin materia y ninguna carga anómala; 74 con dos tops iguales y 12 sin top.
 - **R17934** (*symbolic*, hasta tres valores): en tres de los cinco contenidos con pares extra el top se cancela exactamente a primer orden.
@@ -281,7 +308,7 @@ R17939 y R18010 a R18019 quedan libres.
 ## H. Siguiente paso exacto
 
 1. **En M71:** calcular el primer Q Q Q L y el primer u u d e entre campos ligeros, sin ningún neutro impar, y su tamaño con las masas de los pares extra. Si salen sin freno, el protón dura poco y M71 cae.
-2. **Diseño siguiente:** giro (1,2,3)/6, con tres planos distintos. Buscar primero nueve familias de SU(5) y una SO(8) con materia en parejas, y solo entonces poner la línea.
+2. **Diseño siguiente:** giro (1,2,3)/6, con tres planos distintos. Buscar primero nueve familias de SU(5) y una SO(8) con materia en parejas, y solo entonces poner la línea. Es donde «una operación para las dos cosas» puede dar un solo top.
 
 Datos: `data/build_nine31.txt`. Programa: `scripts/build_line3.py`. He pasado `ruff` y las comprobaciones de anomalías. No he corrido pytest ni Lean.
 

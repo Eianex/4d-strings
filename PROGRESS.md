@@ -4,6 +4,77 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 31 de diciembre de 2026 (vigésima séptima entrada) · Seis entre dos: un top y ninguna media carga libre; y una regla de orden tres, salida del giro, que decide qué queda ligero
+
+**Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Hay un diseño nuevo que acierta en muchas cosas y falla en las fuerzas. *Al intentar arreglarlo ha salido una regla que viene de la propia cuerda.* Ahora sabemos qué tiene que traer una cuerda para usarla. No tenemos todavía ninguna que lo traiga.
+
+> **Lo mejor de hoy.** Una sola regla de números, de orden seis, protege a la vez el Higgs ligero, unos quarks nuevos hacia 10¹⁰ GeV y el protón. Cierra a mano. *Es un plano, no una cuerda.*
+
+Un autor por resultado, **sin lector**. **Ningún número medido queda reproducido y ningún equilibrio está resuelto.** Los fallos de las fuerzas se miden en 1/α, y se admite 0,5.
+
+### Lo nuevo
+
+**1. Seis entre dos** (R18161 a R18179).
+
+1. Hay cuerdas con el giro (1, 2, 3)/6, seis familias y las fuerzas aún unidas.
+2. Un paso de orden dos deja 6 ÷ 2 = **3** familias y separa el color de la fuerza débil.
+3. El mismo paso corta una fuerza oculta hasta SU(8). Por eso *toda media carga lleva un número impar de ochos de SU(8)*. Si SU(8) encierra, no hay ninguna libre.
+
+Salen 108 cuerdas, y el candado se cumple en todas (*por código*). La más limpia es **(8, 5, 4)**: 384 campos, un solo top, 25 parejas de más donde M74 tenía 117, una paridad exacta que protege al protón y ninguna fuerza de más.
+
+*Qué falla.* Sus fuerzas no se juntan, por **6,4**. Los ochos pesan unos 3 · 10¹⁴ GeV y solo empujan la hipercarga. ¿Y unos ochos con color y fuerza débil? Ayudan y no bastan: el fallo es 2,0 con ocho de ellos y 1,6 con doce, sin elegir ninguna masa. La cuerda (3, 5, 5, 1) baja a 0,7, pero sin paridad que guarde al protón y con valores demasiado grandes.
+
+**2. Una regla de orden tres que viene del giro** (R18200 a R18208).
+
+1. El giro de la cuerda deja a cada campo un número: 0, 1 o 2.
+2. Una masa grande solo está permitida si los números suman **2**, contando de tres en tres.
+3. Los que suman 0 esperan a las supercompañeras, y pesan como ellas, unos 10¹⁰ GeV.
+
+En (8, 5, 4), con 14 campos encendidos, la regla deja ligeros el Higgs, dos parejas de quarks Q y tres de tipo d. Nadie los elige. El fallo baja de 6,4 a **entre 0,45 y 0,72**.
+
+*Cuidado:* la cuerda ofrece 154 resultados y uno de cada cien contenidos es así de bueno. **Se esperaba algún acierto por azar**, y no lo contamos como señal. Además la regla deja sin masa dos quarks de carga 2/3, y tampoco da la suya a los de tipo d.
+
+**3. El puente, y el precio** (R18209 a R18216).
+
+1. Los quarks de siempre llevan 2 y los nuevos llevan 1. Con el Higgs, que lleva 0, chocan los nuevos: 1 + 1 + 0 = 2.
+2. Un campo neutro de número 1 mezcla unos con otros. Los de siempre toman prestada la masa de los nuevos.
+3. Así están permitidas las tres masas de cada clase, y el Higgs sigue ligero.
+
+*Qué falla.* La misma mezcla abre un choque que rompe el protón, unos nueve órdenes de magnitud por encima de lo permitido (*estimación*). Hay otro juego de (8, 5, 4) con paridad exacta y fallo de 0,83 a 0,92. Cae también: sus tripletes ligeros son *pares*, como un Higgs con color, y tocan quarks por un lado y leptones por el otro. **La condición que faltaba:** los tripletes ligeros tienen que ser *impares*, como un quark.
+
+**4. Orden seis = tres × dos** (R18217 a R18219, R18250 a R18252, R18181 a R18189 y R18260 a R18262).
+
+La regla de tres guarda el Higgs y la paridad guarda el protón. Juntas son una regla de orden seis, y los números cierran a mano:
+
+| Campo | Número | Qué se consigue |
+|---|---:|---|
+| quarks y leptones | 1 | con el Higgs, 1 + 1 + 0 = 2: pesan |
+| los dos Higgs | 0 | 0 + 0 no es 2: quedan ligeros |
+| tres quarks u d d | 1 + 1 + 1 = 3 | prohibido: el protón aguanta |
+| parejas nuevas | 1 y 5 | suman 6, que es 0: pesan unos 10¹⁰ GeV |
+
+Un quark d lleva 5 en vez de 1 y pesa solo a través del puente. Lo nuevo sería: **dos parejas Q, cuatro de tipo d y una de dobletes**. Dos agentes han llegado a ese contenido por separado.
+
+*Qué tiene que traer la cuerda:* tres familias netas, pero hechas con cinco y dos opuestas, y más piezas opuestas de tipo d. (8, 5, 4) trae una sola pieza opuesta impar de tipo Q, y (13, 5, 5) ninguna. **Las dos quedan cerradas como universo;** el candado con SU(8) se guarda como herramienta.
+
+- *Un error, encontrado y retirado.* En las cuerdas que nacen de E₆, el color parecía romper la regla una unidad más que las otras fuerzas. Era una cuenta mal hecha: su fuerza visible es una SO(10) entera, y faltaban compañeros de sus bosones. Con todos, las cuentas son iguales en las diez cuerdas miradas.
+- *Lo que enseñó.* Al romperse, SO(10) se come dos parejas de tipo Q. Quedan 3 − 2 = 1, y hacen falta 2. Pasa en los 96 lugares contados. **Esas cuerdas madre se apartan.** El filtro se lee en la lista de campos, antes de buscar nada.
+
+**5. Tres cosas más.**
+
+- **Tres fuerzas iguales** (R18146 a R18149 y R18180). Para romperlas en las nuestras hacen falta dos familias opuestas; con ellas el fallo es de 0,66 a 0,99. *Ninguna cuerda mirada con las tres fuerzas enteras tiene una sola opuesta.* El diseño sigue en reserva, sin cuerda.
+- **(10, 21, 37)** (R18150 a R18159, R18190 y R18191). Le faltaba materia con color, y puede guardar ligeros tres tripletes impares que no tocan al protón. Pero quedan ligeros también dos dobletes, el fallo es 2,75 y la fuerza oculta pierde un término que la sujetaba. *Sigue abierta.*
+- **(29, 90, 254, 0, 445)** (R18081 a R18085), la de los leptones, queda **apartada**. Tampoco con dos tamaños de valores hay ningún conjunto que baje de 0,5 (*búsqueda completa*). M72 tampoco pasa; M71 está sin decidir.
+
+### Correcciones del día
+
+- **(49, 29, 5) y (16, 47, 5)** sí tienen una paridad exacta de la materia. Pedíamos demasiado. Siguen apartadas por las fuerzas, 4,1 y 3,7 (R18172 sustituye a R18139). (46, 56, 5) hay que mirarla otra vez.
+- **El top de la regla de tres** era de los quarks nuevos, no de los nuestros. Sin puente no hay top (R18211).
+- **R18184 y R18185,** retirados: son la unidad de más del color. R18186 contaba parejas que SO(10) se come, y lo sustituye R18262.
+- **El equilibrio de dos fuerzas ocultas** en (8, 5, 4) cae en 1/α cerca de 5, no de 0,2. Sigue sin valer: hace falta algo como 25 (R18179).
+
+**Qué viene.** En marcha, sin conclusiones: `build-odd3`, `build-anti` y `build-nolock`. La pregunta más concreta: *¿qué cuerda trae al menos dos piezas opuestas impares de tipo Q libres, y cuatro de tipo d?*
+
 ## 31 de diciembre de 2026 (vigésima sexta entrada) · Por qué caen hoy las cuerdas, y dos curas: medias cargas atadas a una fuerza oculta, y cargas sueltas en juegos de tres
 
 **Dónde estamos.** Seguimos construyendo; la cadena 26 → 10 → 4 no se toca. Varias cuerdas han caído hoy por la misma causa, y ya la entendemos. *De ella salen dos maneras de construir que la evitan.* Ninguna está terminada.

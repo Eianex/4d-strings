@@ -7,6 +7,8 @@
 
 # core-lasttwo: ¿se pueden deducir las dos últimas frases del paso 1?
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15240 a R15247. Programa repetido, misma salida. *R15240 y R15241 entran como heurísticos, por debajo de lo propuesto:* el programa no comprueba 1.1 ni 1.2, pasos 1 a 3, y nadie más los ha leído. **Los dos pasos más débiles:** que la matriz del choque se pueda invertir (1.2, paso 1) y que lo que hay en el punto de unión no dependa del momento (2.2, paso 4). El texto de la sección 5 está ya en [core-law4](core-law4.md).
+
 ## Una página para el propietario
 
 **La pregunta.** El 24 y el 12 salen de cómo tira la gravedad de las cuerdas pesadas. Quedaban dos frases puestas a mano. ¿Sobran?

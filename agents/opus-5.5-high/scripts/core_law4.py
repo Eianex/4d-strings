@@ -12,6 +12,7 @@ Run: python agents/opus-5.5-high/scripts/core_law4.py   (less than a second)
 from fractions import Fraction as F
 
 IMPOSED, EXTRA, OBS = "imposed", "observed in 4D, extrapolated", "observed"
+DEDUCED = "deduced (R15241), not a condition"  # core-lasttwo, 31 Dec 2026
 
 # name -> (mark, number of separate pieces the row holds)
 NEW = {
@@ -23,8 +24,8 @@ NEW = {
     "6 antiparticles: local, positive energy": (EXTRA, 1),
     "7 gravity is a vibration": (IMPOSED, 1),
     "8 forces and quarks are vibrations": (IMPOSED, 1),
-    "9 relativity and equal pull of gravity in every collision": (EXTRA, 1),
-    "10 gravity reads no second conserved turn": (IMPOSED, 1),
+    "9 relativity of collisions; gravity pulls every string by its momentum": (EXTRA, 1),
+    "10 gravity reads no second conserved turn": (DEDUCED, 1),
     "11 one fast observer: sum of local pieces, length = push": (IMPOSED, 4),
     "12 strings join at a point, one rule, no mark": (IMPOSED, 3),
     "13 charge sums close (one loop)": (IMPOSED, 1),
@@ -46,7 +47,7 @@ OLD = {
     "2a gravity at a point, overlap with J": (IMPOSED, 2, "shorter: rows 7 and 9"),
     "2b local representatives with ghosts": (IMPOSED, 2, "shorter: row 8"),
     "2c the path does not matter": (IMPOSED, 1, "shorter: row 12"),
-    "3 one surface for all, own spin local": (IMPOSED, 2, "now a consequence of rows 9 to 12"),
+    "3 one surface for all, own spin local": (IMPOSED, 2, "now a consequence of rows 9, 11 and 12"),
     "3' discards respect sides, motions, turns": (IMPOSED, 2, "out"),
     "4a local rules, no index, weight <= 2": (IMPOSED, 3, "out"),
     "4b one energy": (IMPOSED, 1, "out: inside row 11"),
@@ -58,6 +59,7 @@ OLD = {
 
 ROW = {name.split()[0]: name for name in (*NEW, *FACTS)}
 LEMMAS = {
+    "10": ["2", "3", "4", "5", "7", "9"],  # R15241: no second conserved turn
     "sides": ["1", "2", "3", "4", "5", "7", "9", "10", "11", "12"],
     "ceiling 26": ["sides"],
     "ceiling 10": ["sides", "8", "F1"],
@@ -105,6 +107,9 @@ def main():
     print("1. remove one row: dimensions not excluded by this chain (up to 40)")
     assert survivors() == [4]
     for key, name in ROW.items():
+        if key == "10":
+            print(f"   {name}: deduced, not a condition")
+            continue
         left = survivors(key)
         assert 4 in left and left != [4], key
         print(f"   {name}: {short(left)}")
@@ -113,7 +118,7 @@ def main():
     for name, (mark, _, fate) in OLD.items():
         print(f"   {name} [{mark}]: {fate}")
     for label, rows in (("third edition", OLD), ("draft", NEW)):
-        c = count(rows)
+        c = count({k: v for k, v in rows.items() if v[0] != DEDUCED})
         total = tuple(map(sum, zip(*c.values(), strict=True)))
         print(f"   {label}: rows {total[0]}, pieces {total[1]};",
               "; ".join(f"{m} {n} rows, {p} pieces" for m, (n, p) in c.items()))

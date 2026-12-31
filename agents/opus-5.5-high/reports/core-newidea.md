@@ -5,6 +5,8 @@
 
 # core-newidea: doce ideas para el paso de 10 a 4
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15140 a R15146. Programa repetido, misma salida. **CORRECCIÓN ([core-oneway](core-oneway.md)): «26 → 10 → 4 es 3 → 2 → 1» no se sostiene y no se usa.** La cuenta es exacta solo entre ondas de gravedad. Con sus dos compañeros, el dilatón y el axión, la segunda manera existe también en 4 dimensiones. *Queda como segundo selector del 4, impuesto; no como causa.* El paso 5.2 tiene ya prueba: R15261.
+
 ## Una página para el propietario
 
 **La mejor idea.** *Cuando tres ondas de gravedad se juntan en un punto, solo pueden hacerlo de una manera: la de Einstein.* Así se cuenta:
@@ -14,7 +16,7 @@
 3. Un lado de 24 y otro de 12, en 10 dimensiones: **2** maneras. La segunda es un tirón nuevo de la gravedad.
 4. Los mismos lados en 4 dimensiones: la segunda se anula sola. Queda **1**.
 
-**26 → 10 → 4 es 3 → 2 → 1.**
+~~26 → 10 → 4 es 3 → 2 → 1.~~ *Corregido: ver la nota de arriba.*
 
 **¿Por qué se anula en 4?** Una onda de gravedad estira en una dirección y encoge en la otra. En 4 dimensiones solo hay *dos* direcciones para eso, y lo que gana una lo pierde la otra: no queda ninguna señalada. En 5 o más sobra una dirección, y ya se puede señalar. Entonces dos ondas distintas tardarían tiempos distintos al pasar junto a una estrella.
 

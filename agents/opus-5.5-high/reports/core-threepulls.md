@@ -7,6 +7,8 @@
 
 # core-threepulls: ¿salen 1, 1/2 y 1/6 de lo mismo?
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15300 a R15308. Programa repetido, misma salida. Un autor, sin revisar. *La onda de giro 3/2 no se ha visto nunca,* y los pasos 2 a 5 de 1.2 no los comprueba el programa. P5′, que aquí figura como impuesto, se deduce con hipótesis (R15241).
+
 ## Una página para el propietario
 
 **La pregunta.** La gravedad, al tirar de todas las cuerdas, fija los costes 1 y 1/2. ¿Sale el 1/6 del mismo modo, con otra onda?

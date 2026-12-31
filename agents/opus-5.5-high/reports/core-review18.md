@@ -7,6 +7,8 @@
 
 # core-review18: lectura hostil del paso 1 por la gravedad
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15180 a R15187. Programa repetido, misma salida. *Mismo modelo que el autor: no es una revisión de fuera.* **P5′ ya se deduce, con hipótesis** ([core-lasttwo](core-lasttwo.md), R15241). «P3 pide más que 2a» sigue siendo cierto, y está ya en 2b y 2c de core-law (R15244).
+
 ## Una página para el propietario
 
 **La pregunta.** core-partner dice que la gravedad, al tirar de cuerdas *pesadas*, solo deja lados de 24 y de 12. ¿Es verdad?

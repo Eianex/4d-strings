@@ -5,6 +5,8 @@
 
 # core-oneway: ¿se une la gravedad de una sola manera?
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15220 a R15229. Programa repetido, misma salida. El paso de 12 + 12, que aquí se deja sin revisar, está en [core-split12](core-split12.md) (R15261).
+
 ## Una página para el propietario
 
 **La pregunta.** ¿Hay un solo principio, «la gravedad tira igual de todo, también de sí misma», que dé 26, 10 y 4?

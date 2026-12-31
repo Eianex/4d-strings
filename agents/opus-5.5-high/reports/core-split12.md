@@ -5,6 +5,8 @@
 
 # core-split12: el quark no se puede repartir entre dos lados de 12
 
+> **Nota del 31 de diciembre de 2026, integración 94.** Registrado como R15260 a R15266. Programa repetido, misma salida. Un autor, sin revisar; la parte de 4 dimensiones es de una fuente publicada (Dixon, Kaplunovsky y Vafa, SLAC-PUB-4282). *Queda sin comprobar* que {G, G} = 2T salga en la versión de la ley sin la premisa 3.
+
 ## Una página para el propietario
 
 **La pregunta.** Decimos que el quark exige una cuerda con un lado de 24 y otro de 12. Eso pide descartar 12 + 12. Teníamos la prueba cuando el color y la fuerza débil van en el *mismo* lado. ¿Y si se reparten?

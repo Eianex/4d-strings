@@ -5,6 +5,8 @@
 
 # core-review17: lectura hostil de «el color no cabe»
 
+> **Nota del 31 de diciembre de 2026, integración 94.** R15164 sigue siendo cierto por pesos, pero no es un hueco: esa fuerza débil trae compañeros (R15263). El «mismo signo» de J y ψχ se deduce donde cada lado tiene su regla G (R15263, R15266).
+
 > **Nota del 31 de diciembre de 2026, integración 93.** Registrado como R15160 a R15166. Programa repetido, misma salida. Sus siete correcciones están en el registro. *core-law.md no cambia por esto:* la premisa 3 sigue en la lista mientras el paso 1 sin ella (R15082) no tenga segundo lector.
 
 ## Una página para el propietario

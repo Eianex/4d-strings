@@ -5,6 +5,8 @@
 
 # core-law: la ley 26 → 10 → 4 en un solo texto
 
+> **Nota del 31 de diciembre de 2026, integración 94.** *Este texto no cambia y sigue siendo la ley en vigor.* Hay un borrador condicional de cómo quedaría sin imponer la premisa 3: [core-law4](core-law4.md) (R15200 a R15206). Pide 9 frases impuestas en lugar de 15, según se agrupen, y espera una lectura de fuera.
+
 > **Nota del 31 de diciembre de 2026, integración 93.** Tres frases que la prueba usaba y la lista no decía, y nada más. Las señala [core-review15](core-review15.md), segundo lector de la misma línea, que da por buena la edición (R15065, R15066, R15068):
 >
 > 1. *El paso del 8 mira la débil antes de romperse,* con quarks y W ligeros frente a la cuerda (fila F4 de 1.2).

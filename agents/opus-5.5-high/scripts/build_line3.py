@@ -30,8 +30,9 @@ import sixth_susy_engine as SS
 from nosusy_e6_engine import comp, lattice
 
 C = collections.Counter
-T = ("E8", "E8", "E6")
+T = ("E8", "E8", os.environ.get("THIRD", "E6"))                             # D4A2: build_turn123.py puts its own third block and right turn
 START = tuple(map(int, os.environ.get("MOTHER", "6,14,119").split(",")))   # indices of the three shifts of the string without the line
+OLD = T[2] == "E6" and START[0] == 6
 VV = [comp(t)[4][i][1] for t, i in zip(T, START, strict=True)]
 V2 = sum(float(v @ v) for v in VV) - SS.ST.x @ SS.ST.x - SS.ST.s @ SS.ST.s
 ZZ = (0, 2 / 3, 4 / 3)
@@ -56,7 +57,8 @@ def orbits(t, V):
             lab = np.minimum(lab, lab[g])
         if (lab == old).all():
             break
-    return [w @ s / 3 for w in W[np.unique(lab)]]
+    out = [w @ s / 3 for w in W[np.unique(lab)]]
+    return out if t != "D4A2" else [w for w in out if not (abs(w[:4]) > 1e-6).any()]     # the SO(8) stays whole
 
 
 def near(t, g, s):
@@ -86,7 +88,7 @@ def broken(w):
     """the places where no boson of the SU(5) of the place is left in the first E8 (with one of them the string is dead: no adjoint)"""
     r = comp("E8")[0]
     R = r[(abs(r @ VV[0] - np.round(r @ VV[0])) < 1e-6) & (abs(r @ w - np.round(r @ w)) < 1e-6)]
-    return [q for q in places(w) if not (np.round(6 * abs(R @ q[2])) == 5).any()] if START[0] != 6 else places(w)
+    return [q for q in places(w) if not (np.round(6 * abs(R @ q[2])) == 5).any()] if not OLD else places(w)
 
 
 def places(w):
@@ -145,7 +147,7 @@ def lines():
     O = classes()
     W2, vw, ok = closing(O)
     print("mother", START, "classes of W in each block", [len(o) for o in O], "; triples that close", int(ok.sum()), "of", ok.size)
-    if START[0] != 6:
+    if not OLD:
         return
     for i, w in enumerate(O[0]):
         big, R = roots1(w)
@@ -204,8 +206,8 @@ def count(path, a="0", b="1", limit="100"):
             B[j, s, u] = np.unique(table("E8", 1, w, s, u, 0)[1], return_counts=True)
     for m, w in enumerate(O[2]):
         for s, u in SEC:
-            for g in range(3):
-                D[m, s, u, g] = np.unique(table("E6", 2, w, s, u, g)[1], return_counts=True)
+            for g in range(3 if T[2] == "E6" else 12):
+                D[m, s, u, g] = np.unique(table(T[2], 2, w, s, u, g)[1], return_counts=True)
     print("tables", round(time.time() - t0), "s; places of our forces for each W of the first block", [len(x) for x in pl], flush=True)
     out, tot, S23 = [], C(), [(j, m) for j in range(len(O[1])) for m in range(len(O[2]))][int(a)::int(b)]
     for n, (j, m) in enumerate(S23):
@@ -526,6 +528,51 @@ def onetop(*o):
     print("  two largest up couplings for each H, over g; median of 200 drawn strengths:", np.round(np.median(np.array(out), 0), 3).tolist(), "; 10 and 90 % of the second:", np.round(np.quantile(np.array(out)[:, :, 1], (.1, .9), axis=0), 3).tolist())
 
 
+def design(path):
+    """for the places of exam with exactly three families: who separates the forces, where the families sit, which sectors and planes make the first-order top, and the down Higgs that comes with it"""
+    O, r = classes(), comp("E8")[0]
+    tot = C()
+    for x in (y for f in path.split(",") for y in pickle.load(open(f, "rb"))):
+        if tuple(x["left"]) != (3,) * 5:
+            continue
+        i, j, m, e, q = o = x["o"]
+        col, k, Y = broken(O[0][i])[q]
+        v = r[np.round(6 * abs(r @ Y)) == 5]
+        who = "turn" if abs(v @ VV[0] - np.round(v @ VV[0])).max() > 1e-6 else "line"
+        lab, X = Line([O[0][i], O[1][j], O[2][m]], ZZ[e]).fields()
+        z = np.round(np.c_[X[:, :12] @ col.T, X[:, :12] @ k, 6 * X[:, :12] @ Y], 3) + 0.
+        c = {n: C() for n in KINDS}
+        for f, (a, b, h, _) in zip(z, lab, strict=True):
+            for n, w in KINDS.items():
+                g = int(np.allclose(f, w)) - int(np.allclose(f, (w[1], w[0], w[2], -w[3])))
+                if g:
+                    c[n][("U%d" % (1 + int(np.argmax(h))) if a == 0 else "T%d" % a) + ("" if not b else "'" * b)] += g
+        s = 1 if sum(c["Q"].values()) > 0 else -1
+        z = z * s
+        at = lambda *w: np.flatnonzero((z == w).all(1))                            # noqa: E731
+        H, K = np.array([w[2] for w in lab]), np.array([w[3] for w in lab])
+        pl = lambda n: ("U%d" % (1 + int(np.argmax(H[n]))) if lab[n][0] == 0 else "T%d" % lab[n][0]) + "'" * lab[n][1]    # noqa: E731
+        up, Hd = [], []
+        for a, b in itertools.product(at(1, 0, 1, 1), at(-1, 0, 0, -4)):
+            d = at(0, 0, -1, 3)
+            for h in d[(abs(X[d] + X[a] + X[b]).max(1) < 1e-4) & (abs(H[d] + H[a] + H[b] - 1).max(1) < 1e-2) & (abs(K[d] + K[a] + K[b]).max(1) < 1e-2)]:
+                up.append((pl(a), pl(b), pl(h), int(a), int(b), int(h)))
+                Hd.append([pl(n) for n in np.flatnonzero((abs(X + X[h]).max(1) < 1e-4))])
+        tot[who, tuple(sorted(x["tops"]))] += 1
+        print(o, who, x["force"], "values", x["values"], "| net by sector", {n: {a: s * b for a, b in sorted(w.items()) if b} for n, w in c.items()})
+        print("      tops", up, "| conjugate of that Higgs in", Hd)
+        # the down Higgs that is the conjugate of an unturned top Higgs: what it touches at first order
+        hu = sorted({h for *_, h in up if lab[h][0] == 0})
+        hd = [int(n) for h in hu for n in np.flatnonzero(abs(X + X[h]).max(1) < 1e-4) if lab[n][0] == 0]
+        dn = []
+        for h in hd:
+            for a, d in itertools.product(at(1, 0, 1, 1), at(-1, 0, 0, 2)):
+                if abs(X[a] + X[h] + X[d]).max() < 1e-4 and abs(H[a] + H[h] + H[d] - 1).max() < 1e-2 and abs(K[a] + K[h] + K[d]).max() < 1e-2:
+                    dn.append((int(a), int(d), h, pl(a), pl(d)))
+        print("      unturned up Higgs", hu, "down", hd, "couplings Q d Hd of these", dn, "| doublets (0,0,-1,3) by place", dict(C(pl(n) for n in at(0, 0, -1, 3))), "of the other hand", dict(C(pl(n) for n in at(0, 0, -1, -3))))
+    print(dict(tot))
+
+
 def sheet(*o):
     """the data of one string: shift, line, anomalies, first-order mass terms of the extra Q and u, ceiling of the brake, room for the forces"""
     from scipy.optimize import linprog
@@ -831,5 +878,5 @@ def nolines(path):
 if __name__ == "__main__":
     print("==", *sys.argv[1:], flush=True)
     t0 = time.time()
-    {"list": lines, "count": count, "rules": rules, "exam": exam, "onetop": onetop, "sheet": sheet, "doublets": doublets, "parity": parity, "leftover": leftover, "parity1": lambda *o: [parity(*o, higgs=n) for n in (0, 1)], "nolines": nolines, "bosons": bosons, "total": total}[sys.argv[1]](*sys.argv[2:])
+    {"list": lines, "count": count, "rules": rules, "exam": exam, "onetop": onetop, "sheet": sheet, "design": design, "doublets": doublets, "parity": parity, "leftover": leftover, "parity1": lambda *o: [parity(*o, higgs=n) for n in (0, 1)], "nolines": nolines, "bosons": bosons, "total": total}[sys.argv[1]](*sys.argv[2:])
     print(round(time.time() - t0), "s")

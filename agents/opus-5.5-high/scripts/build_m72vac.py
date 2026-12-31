@@ -51,12 +51,20 @@ def base():
     for o in R: print("  even", {k: [int(i) for i in a[k] if not o[i]] for k in ("Hu-", "L+", "d", "~d", "u", "~u")}, "neutral", int((~o[a["N"]]).sum()), "half", int((~o[a["half+"]]).sum()), "t", int((~o[a["t"]]).sum()), "w", int((~o[a["w+"]]).sum()))
 
 
-def exact():
-    """W to four neutral fields, frame 0 of the copies; coefficients in units g and g^2 alpha'^(1/2), the symmetric factor 1/m! included"""
+def exact(which="m72"):
+    """W to four neutral fields, frame 0 of the copies; coefficients in units g and g^2 alpha'^(1/2), the symmetric factor 1/m! included.  which = m72, or the pickle of build_onesize.place (its sector is the turn; the line is a second number)"""
     import build_m73 as B
     from build_rule6 import rule, triangle
-    M, b, t0 = model(), get("base.pkl"), time.time()
-    N = [int(i) for i in b["at"]["N"]]
+    if which == "m72": M, b = model(), get("base.pkl"); N = [int(i) for i in b["at"]["N"]]; line = np.zeros(len(b["K"]), int); out = "W.pkl"
+    else:
+        import sixth_susy_engine as SS
+        b0 = get(which); N = [int(i) for i in b0["A"]]; K, line = b0["lab"][0].T
+        ks = {(a, tuple(np.round(k, 4) + 0.)): k for a in range(6) for _, k, r, bo, _, _ in SS.RIGHT[a] if not bo}      # exact right momenta behind the rounded ones
+
+        class M: pass
+        M.P, M.g, M.h, M.K, M.k = b0["X"], b0["g"], b0["lab"][1] / 6, K, np.array([ks[a, tuple(np.array(q) + 0.)] for a, q in zip(K, b0["k"], strict=True)])
+        b = dict(Q=np.round(M.P * 72).astype(np.int32), K=K, h=b0["lab"][1], k=M.k, g=M.g, c=b0["sm"][:2], w=b0["sm"][2:3]); out = "W27.pkl"
+    t0 = time.time()
     import m30_quartic
     box = {}
     q0 = m30_quartic.Quartic.__init__
@@ -72,7 +80,7 @@ def exact():
         for t in itertools.combinations_with_replacement(range(len(N)), n - 1):
             for j in at.get((-Q[list(t)].sum(0)).astype(np.int32).tobytes(), ()):
                 f = (*t, j); z = h[list(f)].sum(0)
-                if j < t[-1] or K[list(f)].sum() % 6 or (z % 6).any() or (z < 6).any(): continue
+                if j < t[-1] or K[list(f)].sum() % 6 or line[[N[i] for i in f]].sum() % 3 or (z % 6).any() or (z < 6).any(): continue
                 m = math.prod(math.factorial(v) for v in C(f).values()); T = [i for i in f if K[i]]; U = [i for i in f if not K[i]]
                 if n == 3: v = sum(s.pieces(f)[1].values()); w = "three"
                 elif len(T) == 3 and triangle(s, T): v = rule(s, (*T, *U))["nu"]; w = "rule"
@@ -88,7 +96,7 @@ def exact():
                         v = complex(v) / 2 / math.pi * s.eps(s.cfp[g[0]] - s.cb[g[0]], s.cb[g[0]]) * s.eps(s.cfm[g[1]] - s.cb[g[1]], s.cb[g[1]])      # sign of the two fermion vertices: with it the number does not depend on the order
                 how[w, tuple(sorted(int(x) for x in K[list(f)])), round(abs(v), 3)] += 1
                 if abs(v) > 1e-8: W[tuple(sorted(f))] = v / m
-    keep("W.pkl", {tuple(N[i] for i in f): v for f, v in W.items()})
+    keep(out, {tuple(N[i] for i in f): v for f, v in W.items()})
     # control: the hidden rotations (roots that move one neutral field into another) leave every product sum unchanged
     worst, tested, R = 0., 0, np.round(s.d[:s.NP] * 0 + 1)                         # noqa: F841
     where = {(Q[i].tobytes(), K[i], tuple(np.round(b["k"][N[i]] * 720).astype(int)), tuple(h[i])): i for i in range(len(N))}
@@ -115,8 +123,8 @@ def exact():
 class Products:
     """neutral products (multisets of given fields) by charge, sector and H momentum, to MOST values"""
     def __init__(s, b, N, most=4):
-        s.b, s.N, s.most = b, np.array(N), most
-        s.lab = np.c_[b["Q"], b["K"] % 6, b["h"]].astype(np.int32)               # 6 x H
+        s.b, s.N, s.most, s.mods = b, np.array(N), most, b.get("mods", (6,))
+        s.lab = np.c_[b["Q"], b["K"], b["h"]].astype(np.int32)               # 6 x H
         s.T = {0: {s.key(np.zeros((1, s.lab.shape[1]), np.int32))[0]: [((), np.zeros(3, int))]}}
         L, last, S, F = s.lab[s.N], np.arange(len(N)), s.lab[s.N], s.N[:, None]
         for n in range(1, min(most, 2) + 1):
@@ -129,7 +137,7 @@ class Products:
         s.memo = {}
 
     def key(s, S):
-        S = np.asarray(S, np.int32).copy(); S[:, -4] %= 6
+        S = np.asarray(S, np.int32).copy(); S[:, -3 - len(s.mods):-3] %= np.array(s.mods, np.int32)
         return [x.tobytes() for x in S[:, :-3]]
 
     def of(s, *f, most=None, first=False):
